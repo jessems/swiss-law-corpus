@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20090601-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.10
 
 (LAMal)
-du 18 mars 1994 (Etat le 1er juin 2009)
+du 18 mars 1994 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1,2
@@ -1995,21 +1995,53 @@ par lui en vertu de l’art. 46, al. 4.
 
 Art. 55a114
 
-Limitation de l’admission de pratiquer à la charge
+Limitation de l’admission à pratiquer à la charge
 de l’assurance-maladie
 
 1 Le Conseil fédéral peut, pour une durée limitée, faire dépendre de la preuve d’un
 
 besoin l’admission des fournisseurs de prestations exerçant une activité dépendante
 ou indépendante à pratiquer à la charge de l’assurance obligatoire des soins au sens
-des art. 36 à 38. Il fixe les critères correspondants.
+des art. 36 et 37, ainsi que l’activité des médecins au sein des institutions au sens de
+l’art. 36a et dans le domaine ambulatoire des hôpitaux au sens de l’art. 39. Il fixe les
+critères correspondants. Sont exclues les personnes au bénéfice d’un des titres postgrades fédéraux suivants:
+a.
+
+médecine générale;
+
+b.
+
+médecin praticien, pour autant que le praticien concerné ne soit pas au bénéfice d’un autre titre postgrade;
+
+c.
+
+médecine interne, pour autant que le praticien concerné ne soit pas au bénéfice d’un autre titre postgrade;
+
+d.
+
+pédiatrie.
+
 2 Les cantons et les fédérations de fournisseurs de prestations et d’assureurs doivent
 
 être consultés au préalable.
-3 Les cantons désignent les fournisseurs de prestations conformément à l’al. 1.
-4 L’admission, une fois délivrée, expire lorsqu’il n’en est pas fait usage pendant un
+3 Les cantons désignent les fournisseurs de prestations et les médecins visés à l’al. 1.
 
-certain délai. Le Conseil fédéral fixe les conditions.
+Ils peuvent assortir l’admission à pratiquer de conditions.
+4 L’admission délivrée expire lorsqu’il n’en est pas fait usage dans un certain délai.
+
+Le Conseil fédéral fixe les conditions.
+
+114
+
+Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur du 1er janv. 2010
+au 31 déc. 2011 (RO 2009 5265; FF 2009 2977 2987).
+
+29
+
+832.10
+
+Assurance-maladie
 
 Section 6
 Contrôle du caractère économique et de la qualité des prestations
@@ -2024,18 +2056,6 @@ l’intérêt de l’assuré et le but du traitement.
 
 fournisseur de prestations peut être tenu de restituer les sommes reçues à tort au sens
 de la présente loi. Ont qualité pour demander la restitution:
-114
-
-Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Nouvelle
-teneur selon le ch. I de la LF du 13 juin 2008 (Admission selon le besoin), en vigueur du
-14 juin 2008 au 31 déc. 2009 (RO 2008 2917; FF 2004 4055).
-
-29
-
-832.10
-
-Assurance-maladie
-
 a.
 
 l’assuré ou, conformément à l’art. 89, al. 3, l’assureur dans le système du
@@ -3925,7 +3945,19 @@ chaque année de 2 points de pour-cent au plus, à partir du taux initial, jusqu
 
 d’introduction des forfaits prévue à l’al. 1.
 
+Disposition transitoire de la modification du 12 juin 2009241
+1 Les admissions à pratiquer existant avant le 1er janvier 2010 sont maintenues.
+2 L’activité des médecins qui, jusqu’au 1er janvier 2010, pratiquaient au sein d’une
+
+institution au sens de l’art. 36a ou dans le domaine ambulatoire d’un hôpital au sens
+de l’art. 39 et qui continuent de pratiquer dans le même cadre au-delà du 1er janvier
+2010 n’est pas soumise à la preuve du besoin.
+
+241
+
 58
+
+RO 2009 5265; FF 2009 2977 2987
 
 Loi fédérale
 
@@ -3933,9 +3965,9 @@ Loi fédérale
 Annexe
 
 Abrogation et modification de lois fédérales
-1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie241
+1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie242
 est abrogée.
-2. La loi du 23 juin 1978 sur la surveillance des assurances242
+2. La loi du 23 juin 1978 sur la surveillance des assurances243
 est modifiée comme suit:
 Art. 4, al. 1, let. f et g
 …
@@ -3944,22 +3976,22 @@ Abrogé
 Art. 47, al. 2 à 4
 …
 
-3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance243
+3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance244
 est modifiée comme suit:
 Art. 100, al. 2
 …
 Art. 101, al. 1, ch. 2
 …
 
-241
+242
 
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-242 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+243 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
 ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-243 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+244 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 59
 
@@ -3967,13 +3999,13 @@ ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch
 
 Assurance-maladie
 
-4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents244
+4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents245
 est modifiée comme suit:
 Art. 68, al. 1, let. c
 …
 
 5. La loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité245
+à l’assurance-vieillesse, survivants et invalidité246
 est modifiée comme suit:
 Art. 3, al 4, let. d, et al. 4bis
 …
@@ -3981,19 +4013,19 @@ Disposition transitoire
 …
 
 6. La loi fédérale du 24 juin 1977 sur la compétence en matière
-d’assistance des personnes dans le besoin246 (LAS) est modifiée
+d’assistance des personnes dans le besoin247 (LAS) est modifiée
 comme suit:
 Art. 3, al. 2, let. b
 …
 
-244
 245
+246
 
 RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 701 ch. I 6 3371 annexe
 ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
 RO 2007 6055 art. 35]
-246 RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+247 RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 60
