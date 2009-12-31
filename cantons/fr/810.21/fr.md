@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/180690/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/180693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "pdf"
 ---
@@ -38,12 +38,15 @@ quantités par les ménages.
 Elle peut aussi prescrire l’application de certaines normes
 professionnelles.
 Art. 2
-Plan cantonal de gestion des déchets
-1 La procédure prévue aux articles 21 à 24 de la loi du 9 mai 1983 sur
-l’aménagement du territoire et les constructions (LATeC) est applicable
-par analogie à l’adoption, la modification et la révision du plan cantonal de
-gestion des déchets (ci-après : le plan).
 
+Plan cantonal de gestion des déchets
+
+1 La procédure prévue aux articles 17 à 19 de la loi du 2 décembre 2008
+
+sur l’aménagement du territoire et les constructions (LATeC) et aux
+articles 10 à 14 du règlement du 1er décembre 2009 d’exécution de cette loi
+(ReLATeC) est applicable par analogie à l’adoption, la modification et la
+révision du plan cantonal de gestion des déchets (ci-après : le plan).
 1
 
 Gestion des déchets – R
@@ -102,7 +105,7 @@ verts par an.
 décharges contrôlées sont réservées.
 Art. 7
 b) Demande d’autorisation
-1 Le demande d’autorisation d’exploiter doit être déposée auprès de la
+demande d’autorisation d’exploiter doit être déposée auprès de la
 Direction et doit contenir les éléments suivants :
 a) la justification du projet, en particulier sa conformité au plan ;
 b) la description du fonctionnement de l’installation et sa durée de vie
@@ -113,6 +116,8 @@ d) les informations exigées à l’article 19 de l’ordonnance fédérale du 1
 décembre 1990 sur le traitement des déchets (OTD).
 2 L’autorité peut demander des informations supplémentaires ou accepter
 une demande simplifiée pour certains cas.
+1 Le
+
 Art. 8
 c) Décision
 1 La Direction décide de l’octroi ou du rejet de l’autorisation.
@@ -125,7 +130,7 @@ Art. 9
 d) Coordination
 Lorsque l’installation doit faire l’objet d’une demande de permis de
 construire, l’autorisation d’exploiter est délivrée simultanément,
-conformément à l’article 175a al. 2 LATeC.
+conformément à l’article 1 al. 4 ReLATeC.
 Art. 10
 
 Vidange et transport de déchets spéciaux
@@ -205,9 +210,12 @@ Abrogation
 L’arrêté du 11 novembre 1996 fixant la taxe pour l’élimination des
 véhicules hors d’usage (RSF 812.17) est abrogé.
 Art. 18
+
 Entrée en vigueur et publication
+
 1 Le présent règlement entre en vigueur le 1er février 1998.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 Annexe

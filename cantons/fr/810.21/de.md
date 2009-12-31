@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/180690/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/180693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "pdf"
 ---
@@ -38,11 +38,11 @@ Sonderabfällen, die in kleinen Mengen in den Haushalten anfallen.
 Normen vorschreiben.
 Art. 2
 Kantonale Abfallplanung
-1 Das Verfahren nach den Artikeln 21–24 des Raumplanungs- und
-Baugesetzes (RPBG) vom 9. Mai 1983 gilt auch für die Annahme, die
-Änderung und die Revision der kantonalen Abfallplanung (die
-Abfallplanung).
-
+1 Das Verfahren nach den Artikeln 17 - 19 des Raumplanungs- und
+Baugesetzes vom 2. Dezember 2008 (RPBG) und den Artikeln 10–14 des
+Ausführungsreglements vom 1. Dezember 2009 zu diesem Gesetz (RPBR)
+gilt auch für die Annahme, die Änderung und die Revision der kantonalen
+Abfallplanung (die Abfallplanung).
 1
 
 Abfallbewirtschaftung – R
@@ -100,10 +100,12 @@ Abfallbewirtschaftung – R
 
 Die für die Bewilligung von Deponien gültigen bundesrechtlichen
 Vorschriften bleiben vorbehalten.
-
 Art. 7
+
 b) Bewilligungsgesuch
+
 1 Das Betriebsbewilligungsgesuch muss der Direktion eingereicht werden
+
 und mindestens enthalten:
 a) die Begründung des Projektes, insbesondere dessen Übereinstimmung
 mit der Abfallplanung;
@@ -127,8 +129,7 @@ behandeln, finanzielle Garantien verlangen.
 Art. 9
 d) Koordination
 Braucht die Anlage eine Baubewilligung, so wird die Betriebsbewilligung
-gemäss Artikel 175a Abs. 2 RPBG gleichzeitig mit der Baubewilligung
-erteilt.
+gemäss Artikel 1 Abs. 4 RPBR gleichzeitig mit der Baubewilligung erteilt.
 Art. 10
 
 Entleerung und Transport von Sonderabfällen
@@ -154,8 +155,8 @@ b) Das Material muss dem Stand der Technik entsprechen.
 c) Das Personal muss über eine den Anforderungen entsprechende
 Ausbildung verfügen.
 d) Ein genügender Versicherungsschutz muss abgeschlossen sein, damit
-die mit der Haftpflicht des Unternehmens verbundenen Risiken gedeckt
-sind.
+die mit der Haftpflicht des Unternehmens verbundenen Risiken
+gedeckt sind.
 Art. 11
 b) Bewilligungsgesuch
 Das Bewilligungsgesuch muss folgende Angaben enthalten:
@@ -214,9 +215,12 @@ Der Beschluss vom 11. November 1996 über die Gebühr für die
 Beseitigung von ausser Gebrauch stehenden Fahrzeugen (SGF 812.17)
 wird aufgehoben.
 Art. 18
+
 Inkrafttreten und Veröffentlichung
+
 1 Dieses Reglement tritt am 1. Februar 1998 in Kraft.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 Anhang
