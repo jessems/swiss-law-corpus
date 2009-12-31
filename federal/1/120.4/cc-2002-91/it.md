@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 1° gennaio 2009)
+del 19 dicembre 2001 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -343,8 +343,10 @@ Sicurezza della Confederazione
 
 b.7 per i militari: lo Stato maggiore di condotta dell’esercito (SMCOEs) in seno
 all’Aggruppamento Difesa del DDPS o i comandanti di Grandi Unità, stati
-maggiori di comando, corpi di truppa, centri di competenza, settori «Istruzione e supporto», servizi di perfezionamento della truppa e servizi d’istruzione di base nonché i comandanti/i capi del quartiere generale dell’esercito
-e degli stati maggiori del Consiglio federale per il tramite dello SMCOEs.
+maggiori di comando, corpi di truppa, centri di competenza, settori «Istruzione e supporto», servizi di perfezionamento della truppa e servizi
+d’istruzione di base nonché i comandanti/i capi del quartiere generale
+dell’esercito e degli stati maggiori del Consiglio federale per il tramite dello
+SMCOEs.
 c.
 
 …8
@@ -399,7 +401,6 @@ ognuna delle persone da interrogare.
 3 L’autorizzazione per la raccolta dei dati è valevole sei mesi e può essere revocata
 
 in qualsiasi momento per scritto dalla persona interessata.
-
 7
 8
 
@@ -471,7 +472,7 @@ Nuovo testo giusta il n. I 3 dell’O del 15 ott. 2008 sugli adeguamenti alla LF
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 Cfr. RS 361.0
-Cfr. RS 120.3
+Cfr. RS 121.2
 Nuovo testo giusta il n. I 3 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
@@ -829,11 +830,11 @@ Ufficio federale di statistica
 –
 
 Ufficio federale delle assicurazioni sociali
-
 Nuovo testo giusta il n. II dell’O del 7 set. 2005 (RU 2005 4571). Aggiornato dal
 n. 2 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare
-(RS 732.21) e dal n. 4 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+(RS 732.21), dal n. 4 dell’all. all’O del 12 dic. 2008 (RU 2008 6305) e dal n. II 2 dell'all.
+4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RS 121.1).
 Conformemente all’art. 2 cpv. 5 OCSP la Cancelleria federale e i Dipartimenti tengono,
 per i propri settori, elenchi dettagliati delle funzioni. Tali elenchi enumerano le singole
 funzioni soggette al controllo e informano in merito alla procedura di controllo e alla
@@ -1019,69 +1020,23 @@ Capisezione e sost
 Collaboratori tecnici di tutte le sezioni dello stato
 maggiore del personale
 Ufficio federale di polizia
-Tutte le unità organizzative
-
-Collaboratori di progetti classificati di fedpol
-Apprendisti di commercio
-
 Stato maggiore di direzione
 
-Capo dello Stato maggiore
-Assistenti
-Relatori
-Capo e collaboratori dell’Office Management
-Capo dell’unità Politica dell’ufficio e direzione
-Collaboratori, addetto al controlling e
-coordinatore della polizia dell’unità
-Pianificazione dell’Ufficio
-Capo e capo supplente Servizio di coordinazione
-contro la tratta di esseri umani e il traffico di
-migranti
-Capo e capo supplente Servizi linguistici
-Traduttori
-Capo e capo supplente dell’Ufficio stampa/
-Comunicazione
-Redattori online
-Capo e capo supplente Servizio giuridico
-Consulente per la protezione dei dati
-Capo del servizio psicologico
-Collaboratori scientifici e giuridici
 Capo e capo supplente nonché collaboratori
 dell’Ufficio di comunicazione in materia di
 riciclaggio di denaro
-Capo e collaboratori dell’archivio e della
-documentazione (POLDOK)
+Capo e collaboratori dell’archivio e della documentazione (POLDOK)
 
-Cooperazione internazionale
-di polizia
+Cooperazione internazionale di
+polizia
 
 Capodivisione principale e sost
 Assistente della segreteria
 Capidivisione
 Collaboratori Interventi all’estero, Cooperazione
 internazionale di polizia, Centrale operativa,
-Ufficio SIRENE, Centri di cooperazione CCPD,
+Centri di cooperazione CCPD,
 Addetti di polizia: Paesi, Interpol, Europol
-
-16
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
-Unità organizzative
-
-Funzioni
-
-Stato maggiore per lo sviluppo
-internazionale e la gestione
-dello stato di crisi
-
-Capo e capo supplente SINDEC
-Assistente della segreteria
-Collaboratori Situazioni di crisi, Interventi
-all’estero, Cooperazione internazionale in materia
-di polizia
 
 Polizia giudiziaria federale
 
@@ -1106,48 +1061,45 @@ polizia
 Capo del Servizio di controllo e sost
 Collaboratori SCOCI e Analisi
 
+16
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+Unità organizzative
+
+Funzioni
+
 Servizio federale di sicurezza
 
 Capodivisione principale SFS e sost
 Capi dei commissariati e sost
 Capidivisione
 Capisezione e sost
-Commissari e ispettori
-Capo del servizio d’allarme e sost
+Commissari
+Capo della Centrale d’allarme della Confederazione e sost
 Capoturno
 Specialisti
 Consulenti specializzati
-Capi d’intervento del servizio diurno e notturno
-Personale della portineria
-Redattori
 Assistenti
 Collaboratori della segreteria
-Collaboratori giuridici
-Collaboratori del servizio notturno
-Collaboratori per le situazioni di crisi
+Assistenti alla sicurezza
 
 Servizi
 
 Capodivisione principale Servizi e sost
 Assistenti
-17
-
-120.4
-
-Unità organizzative
-
-Sicurezza della Confederazione
-
-Funzioni
-
 Capidivisione
 Capisezione e sost
 Responsabili dei servizi e sost
 Responsabili dei settori e sost
-Capo e collaboratori della sezione Informatica
-Collaboratori scientifici, tecnici, giuridici
-e di polizia
+Responsabile e collaboratori della divisione
+Gestione e servizi TIC
+Collaboratori scientifici, tecnici, giuridici e di
+polizia
 Collaboratori Uffici centrali
+
 Risorse
 
 Capodivisione Risorse e sost
@@ -1175,11 +1127,21 @@ Assistenti dei procuratori federali della
 Confederazione
 Attuari/verbalisti dei procuratori pubblici della
 Confederazione
+
+17
+
+120.4
+
+Unità organizzative
+
+Sicurezza della Confederazione
+
+Funzioni
+
 Consulenti in materia di criminalità organizzata
 negli Stati baltici
 Segretario di direzione
 Addetto stampa e sost
-
 Servizio giuridico
 
 Capo del Servizio giuridico e sost
@@ -1204,12 +1166,6 @@ Servizio degli esperti finanziari
 
 Capo
 Esperti finanziari
-
-18
-
-Controlli di sicurezza relativi alle persone
-
-120.4
 
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
@@ -1267,6 +1223,14 @@ Informatica DDPS
 
 Capo, sost e collaboratori
 
+18
+
+Controlli di sicurezza relativi alle persone
+
+Unità organizzative
+
+Funzioni
+
 Politica di assetto territoriale e
 politica ambientale
 
@@ -1293,39 +1257,12 @@ Capo e sost
 Capo e sost
 Capo e sost
 
-Servizio di analisi e
-prevenzione (SAP)
-
-Direttore del SAP e sost
-Assistenti di segreteria
-Traduttori
-Relatori
-Capidivisione e sost
-Capisezione e sost
-Capi dei commissariati e sost
-Commissari
-19
-
 120.4
 
-Unità organizzative
-
-Sicurezza della Confederazione
-
-Funzioni
-
-Capi e collaboratori Servizio degli stranieri,
-Controllo delle foto dei passaporti,
-Centro federale di situazione, Uffici centrali,
-Controlli di sicurezza relativi alle persone,
-collaboratori scientifici, tecnici e giuridici
+Servizio delle attività informative Collaboratori
+della Confederazione (SIC)
 Direzione della politica
 di sicurezza
-
-Collaboratori
-
-Servizio informazioni
-strategico
 
 Collaboratori
 
@@ -1367,6 +1304,16 @@ operativa
 
 Collaboratori
 
+19
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità organizzative
+
+Funzioni
+
 Relazioni internazionali D
 
 Collaboratori
@@ -1380,16 +1327,6 @@ Stato maggiore di condotta
 dell’esercito
 
 Collaboratori
-
-20
-
-Controlli di sicurezza relativi alle persone
-
-Unità organizzative
-
-120.4
-
-Funzioni
 
 Forze terrestri
 Stato maggiore delle Forze
@@ -1429,6 +1366,13 @@ della logistica
 
 Capo dell’istruzione FT (capo istr FT), sost e
 collaboratori cdo/SM
+Cdt FOA fant, sost e collaboratori cdo/SM
+Cdt FOA bl, sost e collaboratori cdo/SM
+Cdt FOA art, sost e collaboratori cdo/SM
+Cdt FOA G/salv, sost e collaboratori cdo/SM
+Cdt FOA trm/aiuto cond, sost e collaboratori
+cdo/SM
+Cdt FOA log, sost e collaboratori cdo/SM
 
 Regioni territoriali
 
@@ -1444,14 +1388,6 @@ Forze terrestri
 Capo SM impg FT, sost e collaboratori cdo/SM
 Capo brigate, sost e collaboratori cdo/SM
 
-Cdt FOA fant, sost e collaboratori cdo/SM
-Cdt FOA bl, sost e collaboratori cdo/SM
-Cdt FOA art, sost e collaboratori cdo/SM
-Cdt FOA G/salv, sost e collaboratori cdo/SM
-Cdt FOA trm/aiuto cond, sost e collaboratori
-cdo/SM
-Cdt FOA log, sost e collaboratori cdo/SM
-
 Forze aeree
 Stato maggiore del comandante
 delle Forze aeree
@@ -1462,7 +1398,17 @@ Stato maggiore delle Forze aeree Capo, sost e collaboratori
 Stato maggiore d’impiego
 delle Forze aeree
 
+20
+
 Capo, sost e collaboratori
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+Unità organizzative
+
+Funzioni
 
 Servizi centrali delle Forze
 aeree
@@ -1474,16 +1420,6 @@ Capo Personale FA
 Assistenti Servizio del personale
 Capo Assistenza al personale
 Capi settori del personale
-21
-
-120.4
-
-Unità organizzative
-
-Sicurezza della Confederazione
-
-Funzioni
-
 Capo Comunicazione, sost, collaboratori e
 content master
 Capo Finanze
@@ -1498,6 +1434,7 @@ Coordinatori dei beneficiari di prestazioni
 Pianificatori informatici/controller
 Responsabili dei progetti informatici
 Incaricato della sicurezza informatica
+
 Stato maggiore del Comando
 dell’istruzione delle Forze aeree
 
@@ -1538,6 +1475,16 @@ Operazioni logistiche
 
 Capo, sost e collaboratori
 
+21
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità organizzative
+
+Funzioni
+
 Sviluppo aziendale
 
 Capo, sost e collaboratori
@@ -1558,14 +1505,6 @@ Capo, sost e collaboratori
 Informatica
 
 Capo, sost e collaboratori
-
-22
-
-Controlli di sicurezza relativi alle persone
-
-Unità organizzative
-
-Funzioni
 
 Brigata logistica
 
@@ -1590,8 +1529,6 @@ Capo, sost e collaboratori
 Farmacia dell’esercito
 
 Capo, sost e collaboratori
-
-120.4
 
 Istruzione superiore dei quadri Collaboratori cdo/SM
 dell’esercito
@@ -1642,6 +1579,16 @@ Veicoli da trasporto, materiale del genio e di
 salvataggio, Equipaggiamento e materiale di
 protezione ABC
 
+22
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+Unità organizzative
+
+Funzioni
+
 Settore aziendale Costruzioni
 
 Capo del settore aziendale e sost
@@ -1650,16 +1597,6 @@ Pianificazione, Controlling, Commercio,
 Costruzioni, Basi tecniche delle costruzioni,
 Costruzioni per la difesa, Costruzioni per
 l’istruzione e l’esercizio, Immobili militari
-
-23
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità organizzative
-
-Funzioni
 
 Settore aziendale Scienza
 e tecnologia
@@ -1723,13 +1660,12 @@ Capo Archiviazione centralizzata e sost
 Sport
 Ufficio federale dello sport
 
-24
-
 Nessuna funzione supplementare
-
-Controlli di sicurezza relativi alle persone
+23
 
 120.4
+
+Sicurezza della Confederazione
 
 Dipartimento federale delle finanze
 Unità organizzative
@@ -1776,6 +1712,8 @@ Divisione Gestione progetti
 – GPr Protezione delle acque
 – GPr Estero
 
+24
+
 Capodivisione
 Assistenti GPF, NIm e P
 Capocomparto
@@ -1802,11 +1740,8 @@ Capocomparto Svizzera ed estero
 Capiprogetto Svizzera ed estero
 Capocomparto Svizzera ed estero
 Capiprogetto Svizzera ed estero
-25
 
-120.4
-
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 Unità organizzative
 
@@ -1829,6 +1764,8 @@ opere e degli immobili
 federale
 – Gestione infrastrutturale
 degli edifici
+
+120.4
 
 Capocomparto
 Amministratori dati e superfici
@@ -1878,9 +1815,11 @@ Divisione Acquisti
 Capodivisione
 Segretari
 
-26
+25
 
-Controlli di sicurezza relativi alle persone
+120.4
+
+Sicurezza della Confederazione
 
 Unità organizzative
 
@@ -1900,8 +1839,6 @@ Distribuzione
 
 Capodivisione
 Responsabili del processo
-
-120.4
 
 Capocomparto
 Acquirenti strategici
@@ -1932,6 +1869,8 @@ Gestione dei magazzini
 Divisione Centro media della
 Confederazione
 
+26
+
 Capocomparto
 Collaboratori specialisti Smistamento
 Responsabili dell’applicazione SAP/SD
@@ -1954,11 +1893,7 @@ Capo Trasporto, Smaltimento
 Conducenti di autoveicoli
 Capodivisione e collaboratori
 
-27
-
-120.4
-
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 Unità organizzative
 
@@ -1969,6 +1904,8 @@ sorveglianza dei mercati
 finanziari25
 
 Presidente del consiglio d’amministrazione
+
+120.4
 
 Controllo federale delle finanze Collaboratori
 Dipartimento federale dell’economia
@@ -2017,18 +1954,18 @@ Tutti i collaboratori
 25
 26
 
-28
-
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Controlli di sicurezza relativi alle persone
+27
+
+120.4
 
 Unità organizzative
 
-120.4
+Sicurezza della Confederazione
 
 Funzioni
 
@@ -2062,11 +1999,11 @@ sulla protezione delle informazioni o da altri accordi internazionali. Ciò può
 caso ad esempio quando la persona interessata deve poter accedere, all’estero, a
 informazioni classificate o a zone militari vietate.
 
-29
+28
 
 120.4
 
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 Allegato 227
 (art. 2 cpv. 2)
@@ -2126,13 +2063,13 @@ Tutte
 
 27
 
-30
-
 Nuovo testo giusta il n. II dell’O del 7 set. 2005 (RU 2005 4571).
+
+29
 
 120.4
 
-Controlli di sicurezza relativi alle persone
+Sicurezza della Confederazione
 
 4. Truppe d’aviazione (trp av)
 Formazioni
@@ -2199,11 +2136,11 @@ Bat infra
 
 Tutte
 
-31
+30
 
 120.4
 
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 9. Truppe sanitarie (trp san)
 Formazioni
@@ -2263,11 +2200,11 @@ l’incorporazione / l’istruzione in una formazione o funzione di questo elenc
 (conformemente alla pertinente lettera)
 OCSP: art. 10 lett. b e d
 
-32
-
-Controlli di sicurezza relativi alle persone
+31
 
 120.4
+
+Sicurezza della Confederazione
 
 Ulteriori funzioni
 
@@ -2285,10 +2222,4 @@ soggetti al controllo sulla base degli articoli 10 o 11 OCSP (conformemente al
 pertinente articolo)
 OCSP: art. 10 lett. b e d, 11 lett. b–h
 
-33
-
-120.4
-
-34
-
-Sicurezza della Confederazione
+32
