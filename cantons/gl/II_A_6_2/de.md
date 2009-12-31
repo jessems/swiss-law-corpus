@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/38172/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/38174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
@@ -216,8 +216,7 @@ beachten sind, gelten die folgenden Arbeitszeiten:
 7.15 –11.45 Uhr und 13.30 –17.30 Uhr
 – Freitag
 7.15 –11.45 Uhr und 13.30 –17.00 Uhr
-3
-Am Vortag der Näfelser Fahrt, des Karfreitags, der Auffahrt, des 1. August
+3 Am Vortag der Näfelser Fahrt, des Karfreitags, der Auffahrt, des 1. August
 und des 1. Novembers wird die Arbeitszeit um eine Stunde reduziert; die
 gleiche Reduktion gilt für das Datum einer Veranstaltung des Glarner
 Staats- und Gemeindepersonalverbandes pro Jahr.
@@ -225,10 +224,10 @@ Staats- und Gemeindepersonalverbandes pro Jahr.
 
 Art. 14
 Teilzeitarbeit
-1
-Eine Stelle oder ein Aufgabenbereich kann in Teilzeitstellen aufgeteilt oder
+1 Eine Stelle oder ein Aufgabenbereich kann in Teilzeitstellen aufgeteilt oder
 an zwei oder mehr Personen in Jobsharing vergeben werden.
-2 Für die Mitglieder einer Jobsharing-Gruppe besteht kein Anspruch auf
+2
+Für die Mitglieder einer Jobsharing-Gruppe besteht kein Anspruch auf
 Fortsetzung des Arbeitsverhältnisses, wenn ein Mitglied kündigt.
 
 Art. 15
@@ -236,7 +235,8 @@ Mehrstunden
 1 Die über die wöchentliche Normalarbeitszeit hinaus geleistete Arbeitszeit
 
 wird als Mehrstundenarbeit bezeichnet.
-2 Mitarbeiterinnen und Mitarbeiter können angewiesen werden, Mehrstunden zu leisten.
+2
+Mitarbeiterinnen und Mitarbeiter können angewiesen werden, Mehrstunden zu leisten.
 3
 Geleistete Mehrstunden sind mit Freizeit von gleicher Dauer zu kompensieren. Ist eine Kompensation mit Freizeit nicht möglich, kann beim Regierungsrat oder der Verwaltungskommission der Gerichte für angeordnete
 oder nachträglich bewilligte Mehrstunden jeweils auf Jahresende eine Entschädigung beantragt werden.
@@ -244,12 +244,13 @@ oder nachträglich bewilligte Mehrstunden jeweils auf Jahresende eine Entschädi
 Eine allfällige Entschädigung entspricht dem Stundenansatz der Einreihung gemäss Besoldungsverordnung2) (ohne Zuschlag); es kann auch eine
 Pauschalvergütung beschlossen werden.
 5 Soweit die Vorschriften des Arbeitszeitreglements zu beachten sind, werden geleistete Mehrstunden dem Gleitzeitsaldo angerechnet.
+
 1) GS II A/6/7
 2)
 
 GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 
-1. 7. 2008 – 33
+7. 1. 2010 – 35
 
 5
 
@@ -258,7 +259,7 @@ II A/6/2
 Personalverordnung
 
 IV. Zusätzliche Entschädigungen, Spesen
-Art. 16
+Art. 16*
 Grundsatz
 1
 
@@ -268,6 +269,9 @@ Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtu
 Die Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung
 kann nur geltend gemacht werden, wenn Kosten angefallen sind.
 3
+Auslagen mit überwiegend nicht dienstlichem Charakter, wie Kosten für
+Geschenke (z. B. Geburtstag), Pausenverpflegung (z. B. Kaffee) und dergleichen, können nicht geltend gemacht werden.
+4
 Aus Gründen der Praktikabilität und des administrativen Aufwandes können Verpflegungskosten pauschal vergütet werden.
 Art. 17
 Verpflegungspauschale
@@ -275,14 +279,11 @@ Für jede auswärts eingenommene Hauptmahlzeit (Mittag- und/oder Nachtessen) kan
 werden.
 Art. 18
 Reiseentschädigung
-1
-
-Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet.
-Kadermitarbeiterinnen und -mitarbeiter (Hauptabteilungs-/Abteilungsleiter)
+1 Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet.
+2 Kadermitarbeiterinnen und -mitarbeiter (Hauptabteilungs-/Abteilungsleiter)
 werden die Fahrspesen für die Bahn 1. Klasse vergütet; dies gilt auch bei
 Begleitung von Personen, die 1. Klasse reisen.
-3
-Es ist ein Halbtax-Abonnement zu lösen, wenn damit die gesamten Reiseentschädigungen reduziert werden können.
+3 Es ist ein Halbtax-Abonnement zu lösen, wenn damit die gesamten Reiseentschädigungen reduziert werden können.
 4
 Ist die Reise mit den öffentlichen Verkehrsmitteln sehr umständlich oder
 reisen mehrere Personen zusammen, werden bei Benützung eines privaten
@@ -290,21 +291,20 @@ Motorfahrzeugs 60 Rappen pro Kilometer vergütet.
 5
 Bei Benützung des privaten Motorfahrzeugs für berufliche Fahrten besteht
 eine Dienstfahrtenkasko.
-2
 
 Art. 19
 Übernachtung
 Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen
 vergütet, soweit sich diese in angemessenem Rahmen halten.
-Art. 20
-Auslandreise
-Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird.
 6
 
 Personalverordnung
 
 II A/6/2
 
+Art. 20
+Auslandreise
+Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird.
 Art. 21
 Spesenrechnung
 Die Spesenrechnungen sind vierteljährlich auf einem besonderen Formular
@@ -314,35 +314,30 @@ V. Arbeitsverhinderung, Lohnfortzahlung
 Art. 22
 Arbeitsverhinderung
 1 Krankheit, Unfall oder sonstige Arbeitsverhinderung ist der vorgesetzten
-
 Stelle zu melden. Bei Abwesenheit von mehr als drei Tagen infolge Krankheit, Unfalls oder Schwangerschaft ist der vorgesetzten Stelle unaufgefordert ein Arztzeugnis zuzustellen.
 2 Das Arztzeugnis soll sich zur Ursache (Krankheit oder Unfall), zum Grad
 und zur voraussichtlichen Dauer der Arbeitsunfähigkeit äussern.
-3
-Die vorgesetzte Stelle ist fortlaufend über die voraussichtliche Wiederaufnahme der Arbeit zu orientieren und über die definitive Arbeitsaufnahme
+3 Die vorgesetzte Stelle ist fortlaufend über die voraussichtliche Wiederaufnahme der Arbeit zu orientieren und über die definitive Arbeitsaufnahme
 in Kenntnis zu setzen. Sie sorgt dafür, dass die Meldekarte für den Erwerbsersatz oder der Unfallschein an den Personaldienst weitergeleitet
 wird.
 4
 Allfällige Leistungen für Lohnersatz aus Kranken- oder anderen Sozialversicherungen oder von haftpflichtigen Dritten sowie Einkünfte aus einem
 Ersatzerwerb werden angerechnet bzw. fallen für die Dauer der Lohnfortzahlung dem Arbeitgeber zu.
+
 Art. 23
 Lohnfortzahlung bei Krankheit oder Unfall
 1
-
 Bei fortdauernder Arbeitsunfähigkeit nach Ablauf eines Jahres kann 80
 Prozent des Lohnes für längstens weitere zwölf Monate zur Auszahlung
 gelangen. Der Arbeitgeber tritt im Rahmen der Lohnfortzahlung in die
 Ansprüche der Mitarbeiterin oder des Mitarbeiters gegenüber haftpflichtigen
 Dritten und der Sozialversicherungen ein und ist berechtigt, diese insbesondere bei den Sozialversicherungsträgern selbstständig und direkt geltend zu
 machen.
-2
-Bei Mitarbeiterinnen oder Mitarbeitern, die infolge Krankheit oder Unfalls
+2 Bei Mitarbeiterinnen oder Mitarbeitern, die infolge Krankheit oder Unfalls
 ihre Stelle nicht antreten können, wird der volle Lohn bis auf die Dauer eines
 Monats ausgerichtet.
-3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den
-letzten sechs Monaten bezogene Lohn massgebend.
 
-1. 7. 2007– 32
+7. 1. 2010 – 35
 
 7
 
@@ -350,6 +345,9 @@ II A/6/2
 
 Personalverordnung
 
+3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den
+
+letzten sechs Monaten bezogene Lohn massgebend.
 Art. 24
 Lohnfortzahlung bei Mutterschaft
 1 Bei
@@ -362,10 +360,10 @@ b. ab dem zweiten Dienstjahr 14 Wochen.
 2 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 Art. 25
 Lohnfortzahlung bei Militärdienst und anderweitigen Dienstpflichten
-1
-Während der Rekrutenschule sowie obligatorischen Diensten bis zu fünf
+1 Während der Rekrutenschule sowie obligatorischen Diensten bis zu fünf
 Wochen im Jahr erhalten die Angestellten das volle Gehalt.
-2 Bei anderweitigen Dienstleistungen wird das Gehalt wie folgt ausgerichtet:
+2
+Bei anderweitigen Dienstleistungen wird das Gehalt wie folgt ausgerichtet:
 a. 100 Prozent des Gehalts während der Dauer einer Rekrutenschule für
 Durchdiener;
 b. 80 Prozent des Gehalts für Alleinstehende oder 90 Prozent des Gehalts
@@ -374,7 +372,8 @@ für Verheiratete oder Unterstützungspflichtige:
 – bei zivilem Ersatzdienst,
 – bei gleichwertigen Einsätzen im Dienste der Allgemeinheit, insbesondere bei Rettungs- und Hilfsdiensten (auch im Ausland), während
 längstens vier Wochen pro Jahr.
-3 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
+3
+Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 
 VI. Ferien, Urlaub und Feiertage
 Art. 26
@@ -385,7 +384,6 @@ a. bis und mit dem Kalenderjahr, in dem das 20. Lebensjahr erfüllt wird,
 b. ab dem Kalenderjahr, in dem das 21. Lebensjahr erfüllt wird, 20 Arbeitstage;
 c. ab dem Kalenderjahr, in dem das 50. Lebensjahr erfüllt wird, 25 Arbeitstage;
 d. ab dem Kalenderjahr, in dem das 60. Lebensjahr erfüllt wird, 30 Arbeitstage.
-
 8
 
 Personalverordnung
@@ -480,10 +478,12 @@ Feiertage
 1 Neben den Sonntagen haben die Angestellten Anspruch auf die folgenden
 gesetzlichen Feiertage: Neujahr, Fahrtsfest, Karfreitag, Ostermontag, Auffahrt,
 Pfingstmontag, 1. August, 1. November, Weihnachten und 26. Dezember.
-2 Neben den Samstagen sind überdies die nachstehenden Tage arbeitsfrei:
+2
+Neben den Samstagen sind überdies die nachstehenden Tage arbeitsfrei:
 2. Januar, Fasnachtsmontag, Landsgemeindemontag, Nachmittage des 24.
 und 31. Dezember.
-3 Feiertage sowie arbeitsfreie Tage können nicht zu einem späteren Zeitpunkt nachbezogen werden.
+3
+Feiertage sowie arbeitsfreie Tage können nicht zu einem späteren Zeitpunkt nachbezogen werden.
 
 Art. 32
 Unbezahlter Urlaub
@@ -632,7 +632,7 @@ befristetes Arbeitsverhältnis kann vorzeitig auf jedes Monatsende,
 unter Einhaltung einer einmonatigen Kündigungsfrist, beendet werden,
 soweit im Arbeitsvertrag nicht vereinbart worden ist, dass es vor Ablauf der
 Dauer nur aus wichtigen Gründen fristlos gekündigt werden kann.
-1. 7. 2007– 32
+7. 1. 2010 – 35
 
 13
 
@@ -666,5 +666,8 @@ f. das Reglement vom 14. November 1989 über die Anstellungsbedingungen der von 
 Art. 46
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+Änderung der Verordnung:
+RR 22. Dez. 2009 (SBE 11. Bd. Heft 4 S. 289)
+Art. 16 Abs. 3 (n), Abs. 3 bisher zu 4 in Kraft ab 1. Januar 2010
 
 14
