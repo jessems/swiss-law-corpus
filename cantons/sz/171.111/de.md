@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82064/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/82065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Schwyz folgenden Organen übertragen:
 3. dem kantonalen Finanzdepartement und seinem EDV-Dienst;
 4. den Bezirken und Gemeinden;
 5. dem kantonalen Verwaltungsgericht.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -87,8 +87,8 @@ die Bezeichnung des kantonalen Vertreters in der Eidgenössischen Erlasskommissi
 9.
 die Vertretung des Staates im Beschwerdeverfahren sowie die Erhebung
 von Beschwerden (Art. 140 ff. und 146 DBG);
-10. die Anzeige an die Strafuntersuchungsbehörden in Fällen von Steuerbetrug
-und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG) und die Vertretung des Staates vor Strafuntersuchungsbehörden und Gerichten;
+10. die Anzeige an die Strafuntersuchungsbehörden und die Vertretung des
+Staates in den mit Steuerforderungen zusammenhängenden Strafverfahren;
 11. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG);
 12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG);
 13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten
@@ -168,7 +168,7 @@ Die Grundbuchämter geben der kantonalen Steuerverwaltung von jeder angemeldeten
 ausschliesslich aufgrund von Grundbesitz (Art. 4 Abs. 1 lit. c und Art. 51 Abs. 1
 lit. c DBG) steuerpflichtig sind (Art. 172 Abs. 1 DBG).
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -201,10 +201,7 @@ soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung einer
 direkten Bundessteuer vom 9. Dezember 1940 anwendbar bleiben.
 § 14a 15
 
-b)
-Personen
-
-Wechsel der zeitlichen Bemessung bei natürlichen
+b) Wechsel der zeitlichen Bemessung bei natürlichen Personen
 
 Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen
 Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen
@@ -220,22 +217,23 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.17 Sie wird im Amtsblatt
 veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS
-21-170) und vom 23. Dezember 2008 (GS 22-55).
+21-170), vom 23. Dezember 2008 (GS 22-55) und vom 15. Dezember 2009 (GS 22-85c).
 2
 Ingress in der Fassung vom 16. Januar 2001.
+3
+SR 642.11.
 
 4
 
 171.111
-3
+4
 
-SR 642.11.
 SRSZ 172.200.
-5
 Ziffer 3 in der Fassung vom 16. Januar 2001.
 6
-Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008
-und Ziffer 13 neu eingefügt am 18. Dezember 2007.
+Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008,
+Ziffer 10 in der Fassung vom 15. Dezember 2009 und Ziffer 13 neu eingefügt am 18. Dezember
+2007.
 7
 SR 822.41.
 8
@@ -258,10 +256,11 @@ Neu eingefügt am 16. Januar 2001.
 SRSZ 172.219.
 17
 In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar
-2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) und vom 23.
-Dezember 2008 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
-4
+2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23.
+Dezember 2008 am 1. Januar 2009 (Abl 2008 2697) und vom 15. Dezember 2009 am 1.
+Januar 2010 (Abl 2009 2933) in Kraft getreten.
+5
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
