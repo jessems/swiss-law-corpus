@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)"
 short: "LIFD"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’impôt fédéral direct
 642.11
 
 (LIFD)
-du 14 décembre 1990 (Etat le 1er janvier 2009)
+du 14 décembre 1990 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 41ter et 42quinquies de la constitution1,2
@@ -440,8 +440,7 @@ les retraites, rentes et pensions de source suisse;
 f.
 
 les revenus pour lesquels le contribuable requiert un dégrèvement partiel ou
-total d’impôts étrangers en application d’une convention conclue par la
-Suisse en vue d’éviter les doubles impositions.
+total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.
 
 7
 
@@ -749,9 +748,10 @@ l’art. 20, al. 1, let. c:
 
 a.
 
-Le produit de la vente d’une participation d’au moins 20 % au capitalactions ou au capital social d’une société de capitaux ou d’une société
-coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une autre personne physique ou d’une personne morale, pour autant que de la substance non nécessaire à l’exploitation, existante et susceptible d’être distribuée au sens du droit commercial au moment de la vente,
-soit distribuée dans les cinq ans avec la participation du vendeur; il en va de
+Le produit de la vente d’une participation d’au moins 20 % au capitalactions ou au capital social d’une société de capitaux ou d’une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une autre personne physique ou d’une personne morale, pour autant
+que de la substance non nécessaire à l’exploitation, existante et susceptible
+d’être distribuée au sens du droit commercial au moment de la vente, soit
+distribuée dans les cinq ans avec la participation du vendeur; il en va de
 même lorsque plusieurs participants procèdent en commun à la vente d’une
 telle participation ou que plusieurs participations représentant ensemble au
 moins 20 % sont vendues dans les cinq ans; si de la substance est distribuée,
@@ -1111,11 +1111,15 @@ Art. 32
 
 d’administration par des tiers et les impôts à la source étrangers qui ne peuvent être
 ni remboursés ni imputés.
-2 Le contribuable qui possède des immeubles privés peut déduire les frais nécessai-
+2 Le contribuable qui possède des immeubles privés peut déduire les frais néces-
 
-res à leur entretien, les primes d’assurances relatives à ces immeubles et les frais
-d’administration par des tiers. Le Département fédéral des finances détermine dans
-quelle mesure les investissements destinés à économiser l’énergie et à ménager l’environnement peuvent être assimilés aux frais d’entretien.
+saires à leur entretien, les frais de remise en état d’immeubles acquis récemment, les
+primes d’assurances relatives à ces immeubles et les frais d’administration par des
+tiers.35 Le Département fédéral des finances détermine dans quelle mesure les inves35
+
+Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur le traitement fiscal des frais de
+remise en état des immeubles, en vigueur depuis le 1er janv. 2010 (RO 2009 1515 1516;
+FF 2007 7501 7517).
 
 17
 
@@ -1123,6 +1127,8 @@ quelle mesure les investissements destinés à économiser l’énergie et à m�
 
 Impôts
 
+tissements destinés à économiser l’énergie et à ménager l’environnement peuvent
+être assimilés aux frais d’entretien.
 3 Sont en outre déductibles les frais occasionnés par des travaux de restauration de
 
 monuments historiques que le contribuable entreprend en vertu de dispositions
@@ -1137,7 +1143,7 @@ Section 5
 
 Déductions générales
 
-Art. 3335
+Art. 33
 
 Intérêts passifs et autres réductions36
 
@@ -1159,8 +1165,6 @@ fondée sur le droit de la famille;
 d.39 les primes, cotisations et montants légaux, statutaires ou réglementaires versés à l’assurance-vieillesse et survivants, à l’assurance-invalidité et à des institutions de la prévoyance professionnelle;
 e.
 
-35
-
 36
 37
 38
@@ -1174,9 +1178,6 @@ Conseil fédéral détermine, en collaboration avec les cantons, quelles formes
 de prévoyance peuvent être prises en considération et décide dans quelle
 mesure les cotisations pourront être déduites du revenu;
 
-Pour l’al. 1, let. d, e et g et l’al. 2, voir aussi l’art. 3 de l’O du 4 mars 1996 sur
-la compensation des effets de la progression à froid pour les personnes physiques
-en matière d’impôt fédéral direct (RS 642.119.2).
 Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), en vigueur
 depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 Nouvelle teneur selon le ch. I 5 de la LF du 19 mars 1999 sur le programme de
@@ -1201,22 +1202,23 @@ et d’assurances accidents qui ne tombent pas sous le coup de la let. f, ainsi
 que les intérêts des capitaux d’épargne du contribuable et des personnes à
 l’entretien desquelles il pourvoit, jusqu’à concurrence d’un montant global
 de:
-– 2300 francs pour les personnes mariées vivant en ménage commun;
-– 1200 francs pour les autres contribuables;
+– 3000 francs40 pour les personnes mariées vivant en ménage commun;
+– 1500 francs41 pour les autres contribuables;
 ces montants sont augmentés de moitié pour les contribuables qui ne versent
-pas de cotisations selon les let. d et e. Ils sont augmentés de 500 francs pour
-chaque enfant ou personne nécessiteuse pour lesquels le contribuable peut
-faire valoir la déduction prévue à l’art. 35, al. 1, let. a ou b;
+pas de cotisations selon les let. d et e. Ils sont augmentés de 600 francs42
+pour chaque enfant ou personne nécessiteuse pour lesquels le contribuable
+peut faire valoir la déduction prévue à l’art. 35, al. 1, let. a ou b;
 
-h.40 les frais provoqués par la maladie et les accidents du contribuable ou d’une
-personne à l’entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5 % des revenus imposables diminués des déductions prévues aux art. 26 à 33;
-hbis.41 les frais liés au handicap du contribuable ou d’une personne à l’entretien de
+h.43 les frais provoqués par la maladie et les accidents du contribuable ou d’une
+personne à l’entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5 % des revenus imposables
+diminués des déductions prévues aux art. 26 à 33;
+hbis.44 les frais liés au handicap du contribuable ou d’une personne à l’entretien de
 laquelle il subvient lorsque le contribuable ou cette personne est handicapé
-au sens de la loi du 13 décembre 2002 sur l’égalité pour les handicapés42 et
+au sens de la loi du 13 décembre 2002 sur l’égalité pour les handicapés45 et
 que le contribuable supporte lui-même les frais;
 i.
 
-…43
+…46
 
 2 Lorsque les époux vivent en ménage commun et exercent chacun une activité
 
@@ -1226,15 +1228,26 @@ est constitué du revenu imposable de l’activité lucrative salariée ou indé
 diminué des charges visées aux art. 26 à 31 et des déductions générales prévues à
 l’al. 1, let. d à f. La moitié du revenu global des époux est attribuée à chaque époux
 lorsque l’un des conjoints fournit un travail important pour seconder l’autre dans sa
-profession, son commerce ou son entreprise ou lorsqu’ils exercent une activité
-lucrative indépendante commune. Les époux peuvent justifier une autre répartition.44
-
 40
+
 41
+
 42
+
 43
 44
+45
+46
 
+En application de l'art. 39 al. 2 LIFD, ce montant a été adapté selon l’art. 3 al. 1 let. a
+ch. 1 de l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour
+les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+En application de l'art. 39 al. 2 LIFD, ce montant a été adapté selon l’art. 3 al. 1 let. a
+ch. 2de l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour
+les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+En application de l'art. 39 al. 2 LIFD, ce montant a été adapté selon l’art. 3 al. 2 de l’O du
+4 mars 1996 sur la compensation des effets de la progression à froid pour les personnes
+physiques en matière d’impôt fédéral direct (RS 642.119.2).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
 handicapés, en vigueur depuis le 1er janv. 2005 (RS 151.3).
 Introduite par le ch. 2 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour
@@ -1242,9 +1255,6 @@ les handicapés, en vigueur depuis le 1er janv. 2005 (RS 151.3).
 RS 151.3
 Abrogée par le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), avec effet
 au 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
-l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
-FF 2006 4259).
 
 19
 
@@ -1252,7 +1262,9 @@ FF 2006 4259).
 
 Impôts
 
-Art. 33a45
+profession, son commerce ou son entreprise ou lorsqu’ils exercent une activité
+lucrative indépendante commune. Les époux peuvent justifier une autre répartition.47
+Art. 33a48
 
 Dons
 
@@ -1301,16 +1313,23 @@ Art. 35
 1 Sont déduits du revenu net:
 
 a.
+47
 
-45
+48
+49
 
 20
 
-4300 francs pour chaque enfant mineur, ou faisant un apprentissage ou des
+5600 francs49 pour chaque enfant mineur, ou faisant un apprentissage ou des
 études, dont le contribuable assure l’entretien;
-
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
+l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
+FF 2006 4259).
 Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), en vigueur
 depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+En application de l'art. 39 al. 2 LIFD, ce montant a été adapté selon l’art. 4 let. a de l’O du
+4 mars 1996 sur la compensation des effets de la progression à froid pour les personnes
+physiques en matière d’impôt fédéral direct (RS 642.119.2).
 
 642.11
 
@@ -1318,12 +1337,12 @@ Impôt fédéral direct
 
 b.
 
-4300 francs pour chaque personne totalement ou partiellement incapable
+5600 francs50 pour chaque personne totalement ou partiellement incapable
 d’exercer une activité lucrative, à l’entretien de laquelle le contribuable
 pourvoit, à condition que son aide atteigne au moins le montant de la déduction; cette déduction n’est pas accordée pour l’épouse, ni pour les enfants
 pour lesquels la déduction selon la let. a est accordée;
 
-c.46 2300 francs pour les époux qui vivent en ménage commun.47
+c.51 2300 francs pour les époux qui vivent en ménage commun.
 2 Les déductions sociales sont fixées en fonction de la situation du contribuable au
 
 début de la période fiscale (art. 40) ou de l’assujettissement.
@@ -1337,98 +1356,70 @@ Section 1
 Calcul de l’impôt
 Barèmes
 
-Art. 3648
+Art. 3652
 1 L’impôt dû pour une année fiscale s’élève:
+Francs
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-46
+jusqu’à 12 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+27 400 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+35 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+47 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+62 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+67 700 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+89 800 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+116 800 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+152 700 francs de revenu, à
+et, par 100 francs de revenu en plus,
+50
 
-47
-48
+51
 
-jusqu’à
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-pour
-et, par
+52
 
-9 600 francs de revenu, à
-100 francs de revenu en plus,
-21 000 francs de revenu, à
-100 francs de revenu en plus,
-27 500 francs de revenu, à
-100 francs de revenu en plus,
-36 700 francs de revenu, à
-100 francs de revenu en plus,
-48 200 francs de revenu, à
-100 francs de revenu en plus,
-51 900 francs de revenu, à
-100 francs de revenu en plus,
-68 800 francs de revenu, à
-100 francs de revenu en plus,
-89 400 francs de revenu, à
-100 francs de revenu en plus,
-116 900 francs de revenu, à
-100 francs de revenu en plus,
-501 600 francs de revenu, à
-501 700 francs de revenu, à
-100 francs de revenu en plus,
+0
+–.77;
+113.95
+–.88 de plus;
+188.75
+2.64 de plus;
+505.55
+2.97 de plus;
+951.05
+5.94 de plus;
+1 236.15
+6.60 de plus;
+2 694.75
+8.80 de plus;
+5 070.75
+11.— de plus;
+9 019.75
+13.20 de plus;
 
-0 franc
-0.77 franc
-87.75 francs
-0.88 franc de plus;
-144.95 francs
-2.64 francs de plus;
-387.80 francs
-2.97 francs de plus;
-729.35 francs
-5.94 francs de plus;
-949.10 francs
-6.60 francs de plus;
-2 064.50 francs
-8.80 francs de plus;
-3 877.30 francs
-11.00 francs de plus;
-6 902.30 francs
-13.20 francs de plus;
-57 682.70 francs
-57 695.50 francs
-11.50 francs de plus.
-
+En application de l'art. 39 al. 2 LIFD, ce montant a été adapté selon l’art. 4 let. b de l’O du
+4 mars 1996 sur la compensation des effets de la progression à froid pour les personnes
+physiques en matière d’impôt fédéral direct (RS 642.119.2).
 Introduite par le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
 l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
 FF 2006 4259).
-Voir aussi l’art. 4 de l’O du 4 mars 1996 sur la compensation des effets de la progression
-à froid pour les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
-Voir aussi l’art. 2 de l’O du 4 mars 1996 sur la compensation des effets de la progression
-à froid pour les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+En application de l'art. 39 al. 2 LIFD, cette disposition a été adaptée selon l’art. 2 de
+l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour les
+personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
 
 21
 
@@ -1436,114 +1427,107 @@ Voir aussi l’art. 2 de l’O du 4 mars 1996 sur la compensation des effets de 
 
 Impôts
 
+Francs
+
+pour
+pour
+
+655 000 francs de revenu, à
+655 100 francs de revenu, à
+et, par 100 francs de revenu en plus,
+
+75 323.35;
+75 336.50
+11.50 de plus.
+
 2 Pour les époux vivant en ménage commun ainsi que pour les contribuables veufs,
 
 séparés, divorcés et célibataires qui vivent en ménage commun avec des enfants ou
 des personnes nécessiteuses dont ils assument pour l’essentiel l’entretien, l’impôt
 annuel s’élève:
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+Francs
 
-jusqu’à
-et, par
+jusqu’à 24 500 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+44 000 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+50 500 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+65 200 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+78 200 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+89 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+99 400 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+107 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+114 100 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+118 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+122 200 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+123 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+125 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+775 800 francs de revenu, à
+pour
+775 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 
-18 800 francs de revenu, à
-100 francs de revenu en plus,
-33 800 francs de revenu, à
-100 francs de revenu en plus,
-38 800 francs de revenu, à
-100 francs de revenu en plus,
-50 000 francs de revenu, à
-100 francs de revenu en plus,
-60 000 francs de revenu, à
-100 francs de revenu en plus,
-68 700 francs de revenu, à
-100 francs de revenu en plus,
-76 200 francs de revenu, à
-100 francs de revenu en plus,
-82 500 francs de revenu, à
-100 francs de revenu en plus,
-87 500 francs de revenu, à
-100 francs de revenu en plus,
-91 200 francs de revenu, à
-100 francs de revenu en plus,
-93 800 francs de revenu, à
-100 francs de revenu en plus,
-95 100 francs de revenu, à
-100 francs de revenu en plus,
-96 400 francs de revenu, à
-100 francs de revenu en plus,
-595 200 francs de revenu, à
-100 francs de revenu en plus,
-
-0 franc
-1.–– franc
-150.–– francs
-2.–– franc de plus;
-250.–– francs
-3.–– francs de plus;
-586.–– francs
-4.–– francs de plus;
-986.–– francs
-5.–– francs de plus;
-1 421.–– francs
-6.–– francs de plus;
-1 871.–– francs
-7.–– francs de plus;
-2 312.–– francs
-8.–– francs de plus;
-2 712.–– francs
-9.–– francs de plus;
-3 045.–– francs
-10.–– francs de plus;
-3 305.–– francs
-11.–– francs de plus;
-3 448.–– francs
-12.–– francs de plus;
-3 604.–– francs
-13.–– francs de plus;
-68 448.–– francs
-11.50. francs de plus.
+0
+1.—;
+195.—
+2.— de plus;
+325.—
+3.— de plus;
+766.—
+4.— de plus;
+1 286.—
+5.— de plus;
+1 856.—
+6.— de plus;
+2 444.—
+7.— de plus;
+3 018.—
+8.— de plus;
+3 538.—
+9.— de plus;
+3 970.—
+10.— de plus;
+4 300.—
+11.— de plus;
+4 487.—
+12.— de plus;
+4 691.—
+13.— de plus;
+89 217.—
+89 228.50
+11.50 de plus.
 
 3 Les montants d’impôt inférieurs à 25 francs ne sont pas perçus.
+
+22
+
+Impôt fédéral direct
+
+642.11
 
 Section 2
 
@@ -1557,14 +1541,7 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 périodiques, l’impôt se calcule compte tenu des autres revenus et des déductions
 autorisées, au taux qui serait applicable si une prestation annuelle était servie en lieu
 et place de la prestation unique.
-
-22
-
-Impôt fédéral direct
-
-Art. 37a49
-
-642.11
+Art. 37a53
 
 Procédure simplifiée
 
@@ -1573,7 +1550,7 @@ Procédure simplifiée
 est prélevé au taux de 0,5 % sans tenir compte des autres revenus, ni d’éventuels
 frais professionnels ou déductions sociales, à la condition que l’employeur paie
 l’impôt dans le cadre de la procédure simplifiée prévue aux art. 2 et 3 de la loi du
-17 juin 2005 sur le travail au noir50. L’impôt sur le revenu est ainsi acquitté.
+17 juin 2005 sur le travail au noir54. L’impôt sur le revenu est ainsi acquitté.
 2 L’art. 88, al. 1, let. a, est applicable par analogie.
 3 Le débiteur de la prestation imposable a l’obligation de verser périodiquement les
 
@@ -1600,18 +1577,8 @@ imposées séparément. Elles sont dans tous les cas soumises à un impôt annue
 crits à l’art. 36.
 3 Les déductions sociales prévues à l’art. 35 ne sont pas autorisées.
 
-Chapitre 6
-
-Compensation des effets de la progression à froid
-
-Art. 39
-1 Les effets de la progression à froid sur l’impôt frappant le revenu des personnes
-
-physiques seront compensés intégralement par une adaptation équivalente des barèmes et des déductions en francs opérées sur le revenu. Les montants doivent être
-arrondis aux 100 francs supérieurs ou inférieurs.
-
-49
-50
+53
+54
 
 Introduit par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
 en vigueur depuis le 1er janv. 2008 (RS 822.41).
@@ -1621,13 +1588,22 @@ RS 822.41
 
 642.11
 
+Chapitre 6
+
 Impôts
 
+Compensation des effets de la progression à froid
+
+Art. 39
+1 Les effets de la progression à froid sur l’impôt frappant le revenu des personnes
+
+physiques seront compensés intégralement par une adaptation équivalente des barèmes et des déductions en francs opérées sur le revenu. Les montants doivent être
+arrondis aux 100 francs supérieurs ou inférieurs.
 2 Le Conseil fédéral décide l’adaptation lorsque l’indice suisse des prix à la consom-
 
 mation a augmenté de 7 % depuis l’entrée en vigueur de la présente loi ou depuis la
 dernière adaptation. Est déterminant le niveau de l’indice une année avant le début
-de la période fiscale51, la première fois au 31 décembre de l’année de l’entrée en
+de la période fiscale55, la première fois au 31 décembre de l’année de l’entrée en
 vigueur de la présente loi.
 3 Le Conseil fédéral informe l’Assemblée fédérale de l’adaptation qu’il a décidée.
 
@@ -1659,6 +1635,14 @@ Les cantons sont libres, en dérogation à l’art. 40, de fixer pour l’imposi
 temps une période fiscale annuelle correspondant à une année civile; dans ce cas, ils
 prendront comme base de calcul cette même année civile. Sont valables alors les dispositions prévues sous le chap. 3 (art. 208 à 220) des dispositions transitoires.
 
+55
+
+24
+
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+
+Impôt fédéral direct
+
 Chapitre 2
 
 Taxation ordinaire
@@ -1666,6 +1650,8 @@ Taxation ordinaire
 Art. 42
 
 Moment
+
+642.11
 
 La taxation ordinaire est faite:
 a.
@@ -1686,16 +1672,6 @@ dant les deux années civiles ayant précédé la période fiscale.
 2 Le revenu de l’activité lucrative indépendante est déterminé sur la base du résultat
 
 moyen des exercices commerciaux clos pendant la période de calcul.
-51
-
-24
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-
-Impôt fédéral direct
-
-642.11
-
 3 Lorsque l’exercice commercial comprend plus ou moins de douze mois, le résultat
 
 est converti en un revenu annuel.
@@ -1746,7 +1722,12 @@ c.
 
 de dévolution pour cause de mort.
 
+25
+
+642.11
 Art. 46
+
+Impôts
 
 Effets
 
@@ -1761,12 +1742,6 @@ déterminés selon les règles applicables au début de l’assujettissement.
 
 ensuite de la taxation intermédiaire ne sont plus pris en considération; les éléments
 qui ont été ajoutés sont déterminés selon les règles applicables au début de l’assujettissement.
-
-25
-
-642.11
-
-Impôts
 
 Chapitre 4
 
@@ -1798,6 +1773,12 @@ Les impôts sur les prestations en capital provenant de la prévoyance et sur le
 sommes dont il est question à l’art. 38 sont fixés pour l’année fiscale au cours de
 laquelle ces revenus ont été acquis.
 
+26
+
+Impôt fédéral direct
+
+642.11
+
 Troisième partie Imposition des personnes morales
 Titre 1
 Assujettissement à l’impôt
@@ -1816,22 +1797,9 @@ les associations, fondations et autres personnes morales.
 
 2 Les placements collectifs qui possèdent des immeubles en propriété directe au sens
 
-de l’art. 58 LPCC52 sont assimilés aux autres personnes morales. Les sociétés
+de l’art. 58 LPCC56 sont assimilés aux autres personnes morales. Les sociétés
 d’investissement à capital fixe au sens de l’art 110 LPCC sont imposées comme des
-sociétés de capitaux.53
-52
-53
-
-26
-
-RS 951.31
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-
-Impôt fédéral direct
-
-642.11
-
+sociétés de capitaux.57
 3 Les personnes morales étrangères ainsi que les sociétés commerciales et les communautés étrangères de personnes imposables selon l’art. 11, sont assimilées aux
 personnes morales suisses dont elles se rapprochent le plus par leur forme juridique
 ou leur structure effective.
@@ -1852,6 +1820,10 @@ Rattachement économique
 1 Les personnes morales qui n’ont ni leur siège ni leur administration effective en
 
 Suisse sont assujetties à l’impôt en raison de leur rattachement économique, lorsque:
+
+56
+57
+
 a.
 
 elles sont associées à une entreprise établie en Suisse;
@@ -1872,6 +1844,15 @@ elles sont titulaires ou usufruitières de créances garanties par un gage immob
 e.
 
 elles font le commerce d’immeubles sis en Suisse ou servent d’intermédiaires dans des opérations immobilières.
+RS 951.31
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+
+27
+
+642.11
+
+Impôts
 
 2 On entend par établissement stable toute installation fixe dans laquelle s’exerce
 
@@ -1887,20 +1868,7 @@ toutefois pas aux entreprises, aux établissements stables et aux immeubles situ
 l’étranger.
 2 L’assujettissement fondé sur un rattachement économique est limité au bénéfice
 
-imposable en Suisse au sens de l’art. 51.54
-
-54
-
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-
-27
-
-642.11
-
-Impôts
-
+imposable en Suisse au sens de l’art. 51.58
 3 Dans les relations internationales, l’étendue de l’assujettissement d’une entreprise,
 
 d’un établissement stable ou d’un immeuble est définie conformément aux règles du
@@ -1912,13 +1880,39 @@ cours des sept années suivantes, l’impôt sera récupéré pendant ces exerci
 mesure où les reports de pertes sont compensés dans l’Etat ou il est sis. Les pertes
 portant sur des immeubles à l’étranger ne seront prises en considération que si un
 établissement stable est exploité dans le pays concerné. Les dispositions prévues
-dans les conventions de double imposition sont réservées.55
+dans les conventions de double imposition sont réservées.59
 4 Les contribuables qui ont leur siège et leur administration effective à l’étranger
 
-doivent l’impôt sur le bénéfice qu’ils réalisent en Suisse.56
-Art. 5357
+doivent l’impôt sur le bénéfice qu’ils réalisent en Suisse.60
+Art. 5361
+
+58
+
+59
+
+60
+
+61
+
+28
+
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+
+Impôt fédéral direct
 
 Chapitre 3
+
+642.11
 
 Début et fin de l’assujettissement
 
@@ -1940,28 +1934,7 @@ morale reprenante.
 sens de la législation fédérale sur l’approvisionnement économique du pays ne sont
 pas assimilés à la fin de l’assujettissement.
 
-55
-
-56
-
-57
-
-28
-
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
-
-Impôt fédéral direct
-
 Chapitre 4
-
-642.11
 
 Responsabilité solidaire
 
@@ -1997,6 +1970,12 @@ morale en raison de son activité d’intermédiaire.
 droit étranger sans personnalité juridique répondent solidairement des impôts dus
 par ces sociétés et communautés.
 
+29
+
+642.11
+
+Impôts
+
 Chapitre 5
 
 Exonérations
@@ -2015,18 +1994,10 @@ c.
 
 les communes, les paroisses et les autres collectivités territoriales des cantons, ainsi que leurs établissements;
 
-d.
-
-les entreprises de transport concessionnaires, dans la mesure où elles revêtent de l’importance du point de vue de la politique des transports et à condition qu’elles n’aient réalisé aucun bénéfice net pendant l’année fiscale ou
-que, pendant celle-ci et les deux années précédentes, elles n’aient distribué
-aucun dividende ni aucune part aux bénéfices similaires;
-
-29
-
-642.11
-
-Impôts
-
+d.62 les entreprises de transport et d’infrastructure titulaires d’une concession de
+la Confédération qui reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l’année un service d’importance nationale; les gains qui sont issus d’une activité soumise à concession
+et sont disponibles librement sont également exonérés de l’impôt; les exploitations annexes et les biens fonciers qui n’ont pas de relation nécessaire avec
+l’activité soumise à concession sont cependant exclus de cette exonération;
 e.
 
 les institutions de prévoyance professionnelle d’entreprises qui ont leur
@@ -2044,50 +2015,47 @@ g.
 
 les personnes morales qui poursuivent des buts de service public ou d’utilité
 publique, sur le bénéfice exclusivement et irrévocablement affecté à ces
-buts.58 Des buts économiques ne peuvent être considérés en principe comme
+buts.63 Des buts économiques ne peuvent être considérés en principe comme
 étant d’intérêt public. L’acquisition et l’administration de participations en
 capital importantes à des entreprises ont un caractère d’utilité publique lorsque l’intérêt au maintien de l’entreprise occupe une position subalterne par
 rapport au but d’utilité publique et que des activités dirigeantes ne sont pas
 exercées;
 
-h.59 les personnes morales qui poursuivent, sur le plan national, des buts cultuels,
+h.64 les personnes morales qui poursuivent, sur le plan national, des buts cultuels,
 sur le bénéfice exclusivement et irrévocablement affecté à ces buts;
-i.60 les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à
-l’usage direct de leurs représentations diplomatiques et consulaires, ainsi que
-les bénéficiaires institutionnels d’exemptions fiscales visés à l’art. 2, al. 1, de
-la loi du 22 juin 2007 sur l’Etat hôte61, pour les immeubles dont ils sont propriétaires et qui sont occupés par leurs services;
-j.62 les placements collectifs qui possèdent des immeubles en propriété directe,
-dans la mesure où les investisseurs sont exclusivement des institutions de
-prévoyance professionnelle au sens de la let. e ou des caisses indigènes
-d’assurance sociale et de compensation au sens de la let. f, qui sont exonérées de l’impôt.
 
-58
-59
-
-60
-61
 62
+
+63
+64
 
 30
 
+Nouvelle teneur selon le ch. II 10 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations),
 en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
 l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
 FF 1997 II 1058).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
-en vigueur depuis le 1er janv. 2008 (RS 192.12).
-RS 192.12
-Introduite par le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 Impôt fédéral direct
+
+642.11
+
+i.65 les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à
+l’usage direct de leurs représentations diplomatiques et consulaires, ainsi que
+les bénéficiaires institutionnels d’exemptions fiscales visés à l’art. 2, al. 1, de
+la loi du 22 juin 2007 sur l’Etat hôte66, pour les immeubles dont ils sont propriétaires et qui sont occupés par leurs services;
+j.67 les placements collectifs qui possèdent des immeubles en propriété directe,
+dans la mesure où les investisseurs sont exclusivement des institutions de
+prévoyance professionnelle au sens de la let. e ou des caisses indigènes
+d’assurance sociale et de compensation au sens de la let. f, qui sont exonérées de l’impôt.
 
 Titre 2
 Chapitre 1
 Section 1
-
-642.11
 
 Impôt sur le bénéfice
 Objet de l’impôt
@@ -2106,6 +2074,10 @@ En général
 
 1 Le bénéfice net imposable comprend:
 
+65
+66
+67
+
 a.
 
 le solde du compte de résultats, compte tenu du solde reporté de l’exercice
@@ -2121,10 +2093,24 @@ commercial;
 – les versements aux fonds de réserve;
 – la libération du capital propre au moyen de fonds appartenant à la personne morale, à condition qu’ils proviennent de réserves constituées par
 des bénéfices qui n’ont pas été imposés;
-– les distributions ouvertes ou dissimulées de bénéfice et les avantages
-procurés à des tiers qui ne sont pas justifiés par l’usage commercial;
 
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+en vigueur depuis le 1er janv. 2008 (RS 192.12).
+RS 192.12
+Introduite par le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
+en vigueur depuis le 1er janv. 2007 (RS 951.31).
+
+31
+
+642.11
+
+Impôts
+
+–
 c.
+
+les distributions ouvertes ou dissimulées de bénéfice et les avantages
+procurés à des tiers qui ne sont pas justifiés par l’usage commercial;
 
 les produits qui n’ont pas été comptabilisés dans le compte de résultats, y
 compris les bénéfices en capital, les bénéfices de réévaluation et de liquidation, sous réserve de l’art. 64. Le transfert à l’étranger du siège, de l’administration, d’une entreprise ou d’un établissement stable est assimilé à une
@@ -2138,13 +2124,6 @@ de résultats se détermine d’après l’al. 1 qui est applicable par analogie
 rêt public fournissent, de manière prépondérante, à des entreprises qui leur sont proches sont évaluées au prix actuel du marché, à leur coût actuel de production majoré
 d’une marge appropriée ou à leur prix de vente final actuel diminué d’une marge de
 bénéfice; le résultat de chaque entreprise est ajusté en conséquence.
-
-31
-
-642.11
-
-Impôts
-
 Art. 59
 
 Charges justifiées par l’usage commercial
@@ -2160,12 +2139,12 @@ b.
 les versements à des institutions de prévoyance en faveur du personnel de
 l’entreprise, à condition que toute utilisation contraire à leur but soit exclue;
 
-c.63 Les dons en espèces et sous forme d’autres valeurs patrimoniales, jusqu’à
+c.68 les dons en espèces et sous forme d’autres valeurs patrimoniales, jusqu’à
 concurrence de 20 % du bénéfice net, en faveur de personnes morales qui
 ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts
 de service public ou d’utilité publique (art. 56, let. g) ou en faveur de la
 Confédération, des cantons, des communes et de leurs établissements
-(art. 56, let. a à c).
+(art. 56, let. a à c);
 d.
 
 les rabais, escomptes, bonifications et ristournes accordés sur la contrevaleur de livraisons et de prestations, ainsi que les parts de bénéfice des
@@ -2174,8 +2153,24 @@ compagnies d’assurances destinées à être réparties entre les assurés.
 2 Les commissions occultes, au sens du droit pénal suisse, versées à des agents
 
 publics suisses ou étrangers, ne font pas partie des charges justifiées par l’usage
-commercial.64
+commercial.69
+
+68
+69
+
+32
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations),
+en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+Introduit par le ch. I de la LF du 22 déc. 1999 sur l’interdiction de déduire fiscalement les
+commissions occultes, en vigueur depuis le 1er janv. 2001 (RO 2000 2147 2148;
+FF 1997 II 929, IV 1195).
+
+Impôt fédéral direct
+
 Art. 60
+
+642.11
 
 Eléments sans influence sur le résultat
 
@@ -2195,7 +2190,7 @@ c.
 les augmentations de fortune provenant d’une succession, d’un legs ou d’une
 donation.
 
-Art. 6165
+Art. 6170
 
 Restructurations
 
@@ -2205,25 +2200,6 @@ rations, notamment lors d’une fusion, d’une scission ou d’une transformati
 autant que la personne morale reste assujettie à l’impôt en Suisse et que les éléments
 commerciaux soient repris à leur dernière valeur déterminante pour l’impôt sur le
 bénéfice:
-63
-64
-
-65
-
-32
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations),
-en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
-Introduit par le ch. I de la LF du 22 déc. 1999 sur l’interdiction de déduire fiscalement les
-commissions occultes, en vigueur depuis le 1er janv. 2001 (RO 2000 2147 2148;
-FF 1997 II 929, IV 1195).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
-depuis le 1er juillet 2004 (RS 221.301).
-
-Impôt fédéral direct
-
-642.11
-
 a.
 
 en cas de transformation en une société de personnes ou en une autre personne morale;
@@ -2259,6 +2235,17 @@ latentes correspondantes imposées comme bénéfice.
 
 capital social d’une autre société de capitaux ou d’une société coopérative, mais
 aussi des exploitations ou des parties distinctes d’exploitation ainsi que des éléments
+70
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
+depuis le 1er juillet 2004 (RS 221.301).
+
+33
+
+642.11
+
+Impôts
+
 qui font partie des biens immobilisés de l’exploitation, peuvent être transférées, à
 leur dernière valeur déterminante pour l’impôt sur le bénéfice, entre des sociétés de
 capitaux ou des sociétés coopératives suisses, qui, à la lumière des circonstances et
@@ -2277,13 +2264,7 @@ du rappel d’impôt.
 ou d’une société coopérative subit une perte comptable sur la participation qu’elle
 détient dans cette société, ne peut déduire cette perte sur la plan fiscal; tout bénéfice
 comptable sur la participation est imposable.
-
-33
-
-642.11
 Art. 62
-
-Impôts
 
 Amortissements
 
@@ -2301,9 +2282,20 @@ moment de l’amortissement.
 4 Les
 
 corrections de valeur ainsi que les amortissements effectués sur le coût
-d’investissement des participations d’au moins 20 % sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.66
+d’investissement des participations d’au moins 20 % sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.71
+
+71
+
+34
+
+Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+
+Impôt fédéral direct
 
 Art. 63
+
+642.11
 
 Provisions
 
@@ -2339,39 +2331,41 @@ de fortune situés hors de Suisse n’est pas admis.
 1bis En cas de remplacement de participations, les réserves latentes peuvent être
 reportées sur une nouvelle participation si la participation aliénée était égale à 20 %
 au moins du capital-actions ou du capital social de l’autre société et si la société de
-capitaux ou la société coopérative l’a détenue pendant au moins un an.67
-
-66
-67
-
-34
-
-Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-Introduit par le ch. 7 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
-1er juillet 2004 (RS 221.301).
-
-Impôt fédéral direct
-
-642.11
-
+capitaux ou la société coopérative l’a détenue pendant au moins un an.72
 2 Lorsque le remploi n’intervient pas pendant le même exercice, une provision cor-
 
 respondant aux réserves latentes peut être constituée. Cette provision doit être dissoute et utilisée pour l’amortissement de l’élément acquis en remploi ou portée au
-crédit du compte68 de résultats, dans un délai raisonnable.
+crédit du compte73 de résultats, dans un délai raisonnable.
 3 Seuls les biens immobilisés qui servent directement à l’exploitation sont considérés
 
 comme nécessaires à celle-ci; n’en font pas partie, notamment, les biens qui ne sont
 utiles à l’entreprise que par leur valeur de placement ou leur rendement.
-Art. 6569
+Art. 6574
 
 Intérêts sur le capital propre dissimulé
 
 Les intérêts passifs imputables à la part de capital étranger économiquement assimilable au capital propre font partie du bénéfice imposable des sociétés de capitaux
 et des sociétés coopératives.
+
+72
+73
+74
+
+Introduit par le ch. 7 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
+1er juillet 2004 (RS 221.301).
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+
+35
+
+642.11
 Art. 66
 
-Associations, fondations et placements collectifs de capitaux70
+Impôts
+
+Associations, fondations et placements collectifs de capitaux75
 
 1 Les cotisations versées aux associations par leurs membres et les apports à la for-
 
@@ -2383,7 +2377,7 @@ dans la mesure où elles excèdent les cotisations des membres.
 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété
 
 directe sont soumis à l’impôt sur le bénéfice pour le rendement de leurs immeubles
-en propriété directe.71
+en propriété directe.76
 Art. 67
 
 Déduction des pertes
@@ -2398,34 +2392,13 @@ fice peuvent également être défalquées des prestations qui sont destinées �
 un bilan déficitaire dans le cadre d’un assainissement, à condition que celles-ci ne
 constituent pas des apports selon l’art. 60, let. a.
 
-68
-69
-
-70
-71
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-
-35
-
-642.11
-
-Impôts
-
 Chapitre 2
 Section 1
 
 Calcul de l’impôt
 Sociétés de capitaux et coopératives
 
-Art. 6872
+Art. 6877
 L’impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de
 8.5 % du bénéfice net.
 
@@ -2441,7 +2414,25 @@ Lorsqu’une société de capitaux ou une société coopérative possède 20 % a
 du capital-actions ou du capital social d’une autre société ou une participation représentant une valeur vénale d’au moins 2 millions de francs, l’impôt sur le bénéfice est
 réduit proportionnellement au rapport entre le rendement net de ces participations et
 le bénéfice net total.
+75
+76
+77
+
+36
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+
+Impôt fédéral direct
+
 Art. 70
+
+642.11
 
 Rendement net des participations
 
@@ -2453,49 +2444,23 @@ la preuve de frais d’administration effectifs inférieurs ou supérieurs à ce
 réputés frais de financement les intérêts passifs ainsi que les autres frais qui sont
 économiquement assimilables à des intérêts passifs. Font également partie du revenu
 des participations les bénéfices en capital provenant de participations ainsi que le
-produit de la vente de droits de souscription y relatifs. L’art. 207a est réservé.73
+produit de la vente de droits de souscription y relatifs. L’art. 207a est réservé.78
 2 Ne font pas partie du rendement des participations:
 
 a.
 
-…74
+…79
 
 b.
 
 les recettes qui représentent des charges justifiées par l’usage commercial
 pour la société de capitaux ou la société coopérative qui les verse;
 
-c.75 les bénéfices de réévaluation provenant de participations.
-
-72
-
-73
-
-74
-75
-
-36
-
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Abrogée par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-
-Impôt fédéral direct
-
-642.11
-
+c.80 les bénéfices de réévaluation provenant de participations.
 3 Le rendement d’une participation n’entre dans le calcul de la réduction que dans la
 
 mesure où cette participation ne fait pas l’objet d’un amortissement qui est lié à ce
-rendement et porté en diminution du bénéfice net imposable (art. 58 ss).76
+rendement et porté en diminution du bénéfice net imposable (art. 58 ss).81
 4 Les bénéfices en capital n’entrent dans le calcul de la réduction que:
 
 a.
@@ -2507,26 +2472,58 @@ b.
 
 si la participation aliénée était égale à 20 % au moins du capital-actions ou
 du capital social de l’autre société et si la société de capitaux ou la société
-coopérative l’a détenue pendant un an au moins.77
+coopérative l’a détenue pendant un an au moins.82
 
 5 Les transactions qui se traduisent au sein du groupe par une économie d’impôt
 
 injustifiée entraînent une rectification du bénéfice imposable ou une diminution de la
 réduction. L’économie d’impôt est injustifiée lorsque les bénéfices en capital et les
 pertes en capital ou les amortissements relatifs à des participations au sens des
-art. 62, 69 et 70 sont en relation de cause à effet.78
+art. 62, 69 et 70 sont en relation de cause à effet.83
+
+78
+
+79
+80
+
+81
+
+82
+83
+
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Abrogée par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+
+37
+
+642.11
 
 Section 3
+
+Impôts
 
 Associations, fondations et autres personnes morales
 
 Art. 71
 1 L’impôt sur le bénéfice des associations, fondations et autres personnes morales est
 
-de 4,25 % du bénéfice net.79
+de 4,25 % du bénéfice net.84
 2 Le bénéfice n’est pas imposé lorsqu’il n’atteint pas 5000 francs.
 
-Section 480
+Section 485
 
 Placements collectifs de capitaux
 
@@ -2534,36 +2531,9 @@ Art. 72
 L’impôt sur le bénéfice des placements collectifs de capitaux qui possèdent des
 immeubles en propriété directe est de 4,25 % du bénéfice net.
 
-76
-
-77
-78
-79
-
-80
-
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-
-37
-
-642.11
-
 Titre 3
 
-Impôts
-
-81…
+86…
 
 Art. 73 à 78
 
@@ -2575,7 +2545,7 @@ Art. 79
 
 Période fiscale
 
-1 L’impôt sur le bénéfice net est fixé et prélevé pour chaque période fiscale.82
+1 L’impôt sur le bénéfice net est fixé et prélevé pour chaque période fiscale.87
 2 La période fiscale correspond à l’exercice commercial.
 3 Chaque année civile, excepté l’année de fondation, les comptes doivent être clos et
 
@@ -2588,35 +2558,39 @@ Calcul du bénéfice net
 1 L’impôt sur le bénéfice net est calculé sur la base du bénéfice net réalisé pendant la
 
 période fiscale.
-2 Lors de la liquidation d’une personne morale ou du transfert à l’étranger de son
+84
 
-siège, de son administration, d’une entreprise ou d’un établissement stable, les réserves latentes constituées au moyen de bénéfices non soumis à l’impôt sont imposées
-avec le bénéfice net du dernier exercice.
-Art. 8183
-Art. 82
-
-Taux d’imposition
-
-Sont applicables les taux d’imposition en vigueur à la fin de la période fiscale.
-
-81
-82
-
-83
+85
+86
+87
 
 38
 
+Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés (RO 1998 669; FF 1997 II 1058).
 Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
 l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
 FF 1997 II 1058).
-Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
 
 Impôt fédéral direct
 
 642.11
+
+2 Lors de la liquidation d’une personne morale ou du transfert à l’étranger de son
+
+siège, de son administration, d’une entreprise ou d’un établissement stable, les réserves latentes constituées au moyen de bénéfices non soumis à l’impôt sont imposées
+avec le bénéfice net du dernier exercice.
+Art. 8188
+Art. 82
+
+Taux d’imposition
+
+Sont applicables les taux d’imposition en vigueur à la fin de la période fiscale.
 
 Quatrième partie
 Imposition à la source des personnes physiques et morales
@@ -2631,7 +2605,7 @@ Personnes soumises à l’impôt à la source
 
 sont, au regard du droit fiscal, domiciliés ou en séjour en Suisse, sont assujettis à un
 impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont
-exclus les revenus soumis à l’imposition selon l’art. 37a.84
+exclus les revenus soumis à l’imposition selon l’art. 37a.89
 2 Les époux qui vivent en ménage commun sont imposés selon la procédure ordi-
 
 naire si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d’établissement.
@@ -2649,7 +2623,21 @@ d’assurances-maladie, d’assurances contre les accidents ou de l’assurance-
 3 Les prestations en nature et les pourboires sont évalués, en règle générale, selon les
 
 normes de l’assurance-vieillesse et survivants fédérale.
+
+88
+89
+
+Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+Phrase introduite par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RS 822.41).
+
+39
+
+642.11
 Art. 85
+
+Impôts
 
 Principe régissant l’établissement du barème
 
@@ -2667,18 +2655,6 @@ Structure du barème
 
 tions d’assurances (art. 33, al. 1, let. d, f et g) sous forme de forfait, ainsi que des
 charges de famille du contribuable (art. 35 et 36).
-
-84
-
-Phrase introduite par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
-en vigueur depuis le 1er janv. 2008 (RS 822.41).
-
-39
-
-642.11
-
-Impôts
-
 2 Les retenues opérées sur le revenu des époux vivant en ménage commun qui exer-
 
 cent tous deux une activité lucrative sont calculées selon des barèmes qui tiennent
@@ -2730,6 +2706,12 @@ Décompte avec la Confédération
 
 L’autorité fiscale cantonale établit chaque année le décompte de l’impôt fédéral
 direct perçu à la source.
+40
+
+642.11
+
+Impôt fédéral direct
+
 Art. 90
 
 Procédure ordinaire
@@ -2742,12 +2724,6 @@ est du calcul du taux de l’impôt, l’art. 7 s’applique par analogie.
 
 qui vit en ménage commun avec lui excède par an un montant à fixer par le Département fédéral des finances, une taxation ordinaire est faite ultérieurement avec
 imputation de l’impôt perçu à la source.
-
-40
-
-642.11
-
-Impôt fédéral direct
 
 Titre 2
 Personnes physiques et morales qui ne sont ni domiciliées
@@ -2803,7 +2779,13 @@ de l’impôt.
 5 Le Département fédéral des finances est habilité à fixer, en accord avec les can-
 
 tons, des montants de perception minimaux.
+
+41
+
+642.11
 Art. 93
+
+Impôts
 
 Administrateurs
 
@@ -2818,12 +2800,7 @@ la direction d’entreprises étrangères ayant un établissement stable en Suis
 l’impôt sur les tantièmes, les jetons de présence, les indemnités fixes et autres rémunérations qui leur sont versés par l’intermédiaire de l’établissement stable.
 3 Le taux de l’impôt est fixé à 5 % du revenu brut.
 
-41
-
-642.11
 Art. 94
-
-Impôts
 
 Créanciers hypothécaires
 
@@ -2832,7 +2809,7 @@ Créanciers hypothécaires
 res de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis en Suisse doivent l’impôt sur les intérêts qui leur sont versés.
 2 Le taux de l’impôt est fixé à 3 % du revenu brut.
 
-Art. 9585
+Art. 9590
 
 Bénéficiaires de prestations de prévoyance découlant de rapports
 de travail de droit public
@@ -2853,7 +2830,19 @@ formes reconnues de prévoyance individuelle liée doivent l’impôt sur ces pr
 2 Le taux de l’impôt est fixé pour les rentes à un pour cent du revenu brut; pour les
 
 prestations en capital, il est calculé selon l’art. 38, al. 2.
+
+90
+
+42
+
+Nouvelle teneur selon le ch. I 5 de la LF du 19 mars 1999 sur le programme de
+stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
+
+Impôt fédéral direct
+
 Art. 97
+
+642.11
 
 Travailleurs dans une entreprise de transports internationaux
 
@@ -2874,18 +2863,7 @@ Impôt pris en considération
 
 L’impôt à la source se substitue à l’impôt fédéral direct perçu selon la procédure
 ordinaire.
-85
-
-42
-
-Nouvelle teneur selon le ch. I 5 de la LF du 19 mars 1999 sur le programme de
-stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-
-Impôt fédéral direct
-
 Art. 100
-
-642.11
 
 Collaboration du débiteur des prestations imposables
 
@@ -2921,6 +2899,12 @@ Décompte avec la Confédération
 L’autorité fiscale cantonale établit chaque année le décompte de l’impôt fédéral
 direct perçu à la source.
 
+43
+
+642.11
+
+Impôts
+
 Cinquième partie Procédure
 Titre 1
 Autorités fiscales
@@ -2944,13 +2928,6 @@ des de remise d’impôt qui ne ressortissent pas à l’autorité cantonale. El
 représentant de l’Administration fédérale des contributions et d’un représentant de
 l’administration de l’impôt fédéral direct du canton où le requérant a été imposé. Le
 Département fédéral des finances édicte un règlement fixant la procédure.
-
-43
-
-642.11
-
-Impôts
-
 Art. 103
 
 Surveillance
@@ -2981,8 +2958,14 @@ quate, le Département fédéral des finances peut prendre les mesures nécessai
 proposition de l’Administration fédérale des contributions. En présentant sa proposition, l’Administration fédérale des contributions enjoint au canton d’interrompre la
 notification des taxations.
 
+44
+
+Impôt fédéral direct
+
 Chapitre 2
 Section 1
+
+642.11
 
 Autorités cantonales
 Organisation
@@ -3010,13 +2993,6 @@ Rattachement personnel
 
 physiques qui, au regard du droit fiscal, sont domiciliées dans le canton au début de
 la période fiscale ou de l’assujettissement. Les art. 3, al. 5, et 107 sont réservés.
-
-44
-
-Impôt fédéral direct
-
-642.11
-
 2 Les enfants sous autorité parentale doivent l’impôt sur le produit de leur activité
 lucrative (art. 9, al. 2) dans le canton qui est en droit d’imposer ce revenu au début
 de la période fiscale ou de l’assujettissement, d’après les règles du droit fédéral concernant l’interdiction de la double imposition intercantonale.
@@ -3048,6 +3024,12 @@ sont réservées les dispositions de l’art. 107.
 
 sées dans plusieurs cantons, l’impôt est perçu par le canton où se trouve la plus
 grande partie des éléments imposables.
+45
+
+642.11
+
+Impôts
+
 Art. 107
 
 Impôts à la source
@@ -3076,13 +3058,6 @@ effective en Suisse, l’impôt est perçu par le canton où se trouve l’étab
 3 La taxation ordinaire prévue à l’art. 90 est effectuée par le canton compétent selon
 
 l’art. 105.
-
-45
-
-642.11
-
-Impôts
-
 Art. 108
 
 Décision en cas de for incertain ou litigieux
@@ -3093,7 +3068,7 @@ qu’il est litigieux, il est fixé soit par l’administration cantonale de l�
 direct, si les autorités de taxation de ce canton sont seules en cause, soit par
 l’Administration fédérale des contributions, si plusieurs cantons sont en cause. Le
 recours contre les décisions de l’Administration fédérale des contributions est régi
-par les dispositions générales de la procédure fédérale.86
+par les dispositions générales de la procédure fédérale.91
 2 La désignation du for peut être demandée par l’autorité de taxation, par l’adminis-
 
 tration cantonale de l’impôt fédéral direct et par les contribuables.
@@ -3115,16 +3090,25 @@ Récusation
 
 nante à l’élaboration d’une décision ou d’un prononcé, en application de la présente
 loi, est tenue de se récuser:
+
+91
+
+46
+
+Nouvelle teneur de la phrase selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Impôt fédéral direct
+
 a.
+
+642.11
 
 si elle a un intérêt personnel dans l’affaire;
 
-b.87
-
-Si elle est le conjoint ou le partenaire enregistré d’une partie ou mène de fait
+b.92 Si elle est le conjoint ou le partenaire enregistré d’une partie ou mène de fait
 une vie de couple avec elle;
-
-bbis.88 Si elle est parente ou alliée d’une partie en ligne directe ou en ligne collatérale jusqu’au troisième degré;
+bbis.93 Si elle est parente ou alliée d’une partie en ligne directe ou en ligne collatérale jusqu’au troisième degré;
 c.
 
 si elle représente une partie ou a agi pour une partie dans la même affaire;
@@ -3139,25 +3123,7 @@ si, pour d’autres raisons, elle pourrait avoir une opinion préconçue dans l�
 droit cantonal s’il s’agit d’un fonctionnaire cantonal et par le Département fédéral
 des finances s’il s’agit d’un fonctionnaire fédéral. Le recours est réservé dans les
 deux cas.
-
-86
-87
-88
-
-46
-
-Nouvelle teneur de la phrase selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 24 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-Introduite par le ch. 24 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
-
-Impôt fédéral direct
-
 Art. 110
-
-642.11
 
 Secret fiscal
 
@@ -3188,7 +3154,21 @@ Collaboration d’autres autorités
 
 1 Les autorités de la Confédération, des cantons, des districts, des cercles et des
 
-communes communiquent, sur demande, tout renseignement nécessaire à l’application de la présente loi aux autorités chargées de son exécution. Elles peuvent spontanément signaler à celles-ci les cas qui pourraient avoir fait l’objet d’une imposition
+communes communiquent, sur demande, tout renseignement nécessaire à l’application de la présente loi aux autorités chargées de son exécution. Elles peuvent spon92
+93
+
+Nouvelle teneur selon le ch. 24 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Introduite par le ch. 24 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+
+47
+
+642.11
+
+Impôts
+
+tanément signaler à celles-ci les cas qui pourraient avoir fait l’objet d’une imposition
 incomplète.
 2 Les organes des collectivités et établissements auxquels ont été déléguées des
 
@@ -3197,8 +3177,8 @@ devoir de collaborer, aux autorités mentionnées à l’al. 1.
 3 Les organes de La Poste Suisse et des établissements publics de crédit sont libérés
 
 de l’obligation de donner des renseignements et des informations concernant les faits
-sur lesquels ils doivent garder le secret en vertu de dispositions légales spéciales.89
-Art. 112a90
+sur lesquels ils doivent garder le secret en vertu de dispositions légales spéciales.94
+Art. 112a95
 
 Traitement des données
 
@@ -3208,24 +3188,9 @@ fédérale des contributions gère, pour l’accomplissement des
 tâches qui lui incombent en vertu de la présente loi, un système d’information.
 Celui-ci peut contenir des données sensibles portant sur des sanctions administratives ou pénales importantes en matière fiscale.
 
-89
-90
-
-Nouvelle teneur selon le ch. 14 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Introduit par le ch. VI 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-47
-
-642.11
-
-Impôts
-
 1bis L’administration fédérale des contributions et les autorités visées à l’art. 111 sont
 habilitées à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants91.92
+l’assurance-vieillesse et survivants96.97
 2 L’Administration
 
 fédérale des contributions et les autorités citées à l’art. 111
@@ -3240,6 +3205,15 @@ est gratuite.
 4 Est obligatoire la communication de toutes les données qui peuvent servir à la
 
 taxation et à la perception des impôts, notamment:
+
+94
+95
+
+96
+97
+
+48
+
 a.
 
 l’identité;
@@ -3257,6 +3231,19 @@ d.
 
 les prestations des collectivités publiques.
 
+Nouvelle teneur selon le ch. 14 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+Introduit par le ch. VI 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+RS 831.10
+Introduit par le ch. 5 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+
+Impôt fédéral direct
+
+642.11
+
 5 Les données personnelles et les équipements utilisés, tels que les supports de don-
 
 nées, les programmes informatiques et la documentation concernant ces programmes, doivent être protégés de toute manipulation, modification ou destruction non
@@ -3269,27 +3256,9 @@ saisir, l’accès aux données ainsi que les autorisations de traitement, la du
 
 raux portant sur la communication de données. Dans les autres cas, le Tribunal
 fédéral tranche conformément à l’art. 120 de la loi du 17 juin 2005 sur le Tribunal
-fédéral93.94
-
-91
-92
-93
-94
-
-48
-
-RS 831.10
-Introduit par le ch. 5 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
-RS 173.110
-Nouvelle teneur de la phrase selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-Impôt fédéral direct
+fédéral98.99
 
 Chapitre 2
-
-642.11
 
 Situation des époux dans la procédure
 
@@ -3322,9 +3291,21 @@ réciproque.
 2 Le contribuable peut prendre connaissance des autres pièces une fois les faits éta-
 
 blis et à condition qu’aucune sauvegarde d’intérêts publics ou privés ne s’y oppose.
-3 Lorsqu’une autorité refuse au contribuable le droit de consulter une pièce du dos-
 
-sier, elle ne peut se baser sur ce document pour trancher au détriment du contribuable que si elle lui a donné connaissance, oralement ou par écrit, du contenu essentiel
+98
+99
+
+RS 173.110
+Nouvelle teneur de la phrase selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+49
+
+642.11
+
+Impôts
+
+3 Lorsqu’une autorité refuse au contribuable le droit de consulter une pièce du dossier, elle ne peut se baser sur ce document pour trancher au détriment du contribuable que si elle lui a donné connaissance, oralement ou par écrit, du contenu essentiel
 de la pièce et qu’elle lui a au surplus permis de s’exprimer et d’apporter ses propres
 moyens de preuve.
 4 L’autorité qui refuse au contribuable le droit de consulter son dossier confirme, à la
@@ -3346,12 +3327,6 @@ indiquer les voies de droit.
 2 Lorsque le contribuable n’a pas de domicile connu ou qu’il se trouve à l’étranger,
 
 sans avoir de représentant en Suisse, les décisions et prononcés peuvent lui être notifiés valablement par publication dans la Feuille officielle du canton.
-49
-
-642.11
-
-Impôts
-
 Art. 117
 
 Représentation contractuelle
@@ -3382,6 +3357,13 @@ Délais
 
 Art. 119
 1 Les délais fixés dans la présente loi ne peuvent être prolongés.
+
+50
+
+Impôt fédéral direct
+
+642.11
+
 2 Les délais impartis par l’autorité peuvent être prolongés s’il existe des motifs
 
 sérieux et que la demande de prolongation est présentée avant l’expiration de ces
@@ -3400,8 +3382,6 @@ Prescription du droit de taxer
 période fiscale. Les art. 152 et 184 sont réservés.
 2 La prescription ne court pas ou est suspendue:
 
-50
-
 a.
 
 pendant les procédures de réclamation, de recours ou de révision;
@@ -3415,10 +3395,6 @@ c.
 
 aussi longtemps que le contribuable ou une personne solidairement responsable avec lui du paiement de l’impôt n’a pas de domicile en Suisse ou n’y
 est pas en séjour.
-
-Impôt fédéral direct
-
-642.11
 
 3 Un nouveau délai de prescription commence à courir:
 
@@ -3458,8 +3434,14 @@ applicable par analogie.
 
 au cours de laquelle la taxation est entrée en force.
 
+51
+
+642.11
+
 Titre 3
 Chapitre 1
+
+Impôts
 
 Procédure de taxation ordinaire
 Travaux préparatoires
@@ -3485,13 +3467,8 @@ Art. 123
 1 Les autorités de taxation établissent les éléments de fait et de droit permettant une
 
 taxation complète et exacte, en collaboration avec le contribuable.
-51
-
-642.11
-
-Impôts
-
 2 Elles peuvent en particulier ordonner des expertises, procéder à des inspections et
+
 examiner sur place les comptes et les pièces justificatives. Tout ou partie des frais
 entraînés par ces mesures d’instruction peuvent être mis à la charge du contribuable
 ou de toute autre personne astreinte à fournir des renseignements, lorsque ceux-ci les
@@ -3514,12 +3491,19 @@ qui n’ont pas reçu de formule doivent en demander une à l’autorité compé
 forme à la vérité et complète; il doit la signer personnellement et la remettre à l’autorité compétente avec les annexes prescrites dans le délai qui lui est imparti.
 3 Le contribuable qui omet de déposer la formule de déclaration d’impôt, ou qui
 dépose une formule incomplète, est invité à remédier à l’omission dans un délai raisonnable.
+
+52
+
+Impôt fédéral direct
+
+642.11
+
 4 Le contribuable qui dépasse le délai imparti pour remettre sa déclaration ou la
 
 retourner lorsqu’elle lui a été renvoyée pour qu’il la complète est excusé s’il établit
 que, par suite de service militaire, de service civil, d’absence du pays, de maladie ou
 pour d’autres motifs sérieux, il a été empêché de remplir cette obligation en temps
-utile et qu’il s’en est acquitté dans les 30 jours après la fin de l’empêchement.95
+utile et qu’il s’en est acquitté dans les 30 jours après la fin de l’empêchement.100
 Art. 125
 
 Annexes
@@ -3545,21 +3529,10 @@ l’état complet des titres et des créances, ainsi que celui des dettes.
 dante et les personnes morales doivent joindre à leur déclaration les extraits de
 comptes signés (bilan, compte de résultats) de la période fiscale ou, à défaut d’une
 comptabilité tenue conformément à l’usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
-95
-
-52
-
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
-
-Impôt fédéral direct
-
-642.11
-
 3 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés
 
 coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital propre comprend le capitalactions ou le capital social libéré, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est
-économiquement assimilable au capital propre.96
+économiquement assimilable au capital propre.101
 Art. 126
 
 Collaboration ultérieure
@@ -3575,8 +3548,22 @@ autres attestations ainsi que les pièces concernant ses relations d’affaires.
 
 personnes morales doivent conserver pendant dix ans les livres ou les relevés prévus
 à l’art. 125, al. 2, ainsi que les pièces justificatives en relation avec leur activité. Le
+
+100
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
+101 Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+
+53
+
+642.11
+
+Impôts
+
 mode de tenue, de conservation et de production de ces documents est régi par les
-dispositions du code des obligations97 (art. 957 et 963, al. 2).98
+dispositions du code des obligations102 (art. 957 et 963, al. 2).103
 
 Section 3
 
@@ -3614,21 +3601,6 @@ sur leurs prétentions et prestations réciproques.
 
 ses, l’autorité fiscale peut les exiger directement du tiers. Le secret professionnel
 protégé légalement est réservé.
-96
-97
-98
-
-Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-RS 220
-Nouvelle teneur selon le ch. II 1 de la LF de la LF du 22 déc. 1999, en vigueur depuis le
-1er juin 2002 (RO 2002 949 952; FF 1999 4753).
-
-53
-
-642.11
-
-Impôts
 
 Section 4
 
@@ -3647,6 +3619,20 @@ Art. 129
 1 Doivent produire une attestation à l’autorité de taxation pour chaque période fis-
 
 cale:
+
+102
+103
+
+54
+
+RS 220
+Nouvelle teneur selon le ch. II 1 de la LF de la LF du 22 déc. 1999, en vigueur depuis le
+1er juin 2002 (RO 2002 949 952; FF 1999 4753).
+
+Impôt fédéral direct
+
+642.11
+
 a.
 
 les personnes morales, sur les prestations versées aux membres de l’administration ou d’autres organes; les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
@@ -3667,7 +3653,7 @@ les parts de ces derniers au revenu et à la fortune de la société.
 
 directe doivent remettre aux autorités fiscales, pour chaque période fiscale, une
 attestation portant sur tous les éléments déterminants pour l’imposition de ces
-immeubles.99
+immeubles.104
 
 Chapitre 3
 
@@ -3684,18 +3670,7 @@ nécessaires.
 
 malgré sommation, le contribuable n’a pas satisfait à ses obligations de procédure ou
 que les éléments imposables ne peuvent être déterminés avec toute la précision voulue en l’absence de données suffisantes. Elle peut prendre en considération les coefficients expérimentaux, l’évolution de fortune et le train de vie du contribuable.
-99
-
-54
-
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-
-Impôt fédéral direct
-
 Art. 131
-
-642.11
 
 Notification
 
@@ -3704,10 +3679,25 @@ Notification
 (revenu imposable, bénéfice net imposable), le taux et le montant de l’impôt. En
 outre, elle indique aux sociétés de capitaux et aux sociétés coopératives le montant
 du capital propre établi après la taxation de l’impôt sur le bénéfice et la prise en
-compte des distributions de bénéfice.100
+compte des distributions de bénéfice.105
 2 Elle communique au contribuable les modifications apportées à sa déclaration au
 
 plus tard lors de la notification de la décision de taxation.
+
+104
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+105 Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
+l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
+FF 1997 II 1058).
+
+55
+
+642.11
+
+Impôts
+
 3 La décision de taxation doit être notifiée également à l’administration cantonale de
 
 l’impôt fédéral direct ainsi qu’à l’Administration fédérale des contributions lorsque
@@ -3747,24 +3737,11 @@ samedi, un dimanche ou un jour férié officiel, le délai expire le premier jou
 à l’autorité de taxation compétente. Le délai de réclamation est considéré comme
 respecté lorsque la réclamation a été remise à une autorité incompétente ou à un
 office de poste suisse le dernier jour ouvrable du délai au plus tard.
-
-100
-
-Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
-l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
-FF 1997 II 1058).
-
-55
-
-642.11
-
-Impôts
-
 3 Passé le délai de 30 jours, une réclamation n’est recevable que si le contribuable
 
 établit que par suite de service militaire, de service civil, de maladie, d’absence du
 pays ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en
-temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.101
+temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.106
 Art. 134
 
 Compétences des autorités fiscales
@@ -3773,6 +3750,18 @@ Compétences des autorités fiscales
 
 ministration fédérale des contributions jouissent des mêmes compétences dans la
 procédure de réclamation que dans celle de taxation.
+
+106
+
+56
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
+
+Impôt fédéral direct
+
+642.11
+
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des cir-
 
 constances, que la taxation était inexacte. En outre, la procédure de réclamation ne
@@ -3815,18 +3804,6 @@ Décision
 cipe même ou le montant de la retenue d’impôt, il peut, jusqu’à la fin mars de
 l’année qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende
 une décision relative à l’existence et l’étendue de l’assujettissement.
-
-101
-
-56
-
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
-
-Impôt fédéral direct
-
-642.11
-
 2 Le débiteur de la prestation imposable est tenu d’opérer la retenue jusqu’à l’entrée
 
 en force de la décision.
@@ -3841,6 +3818,13 @@ pas été retenu. Le droit du débiteur de se retourner contre le contribuable e
 2 Lorsque le débiteur de la prestation imposable a opéré une retenue d’impôt trop
 
 élevée, il doit restituer la différence au contribuable.
+
+57
+
+642.11
+
+Impôts
+
 Art. 139
 
 Voies de droit
@@ -3866,7 +3850,7 @@ Conditions à remplir par le contribuable
 
 1 Le contribuable peut s’opposer à la décision sur réclamation de l’autorité de taxa-
 
-tion en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à une commission de recours indépendante des autorités fiscales.102 L’art. 132,
+tion en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à une commission de recours indépendante des autorités fiscales.107 L’art. 132,
 al. 2, est réservé.
 2 Il doit indiquer, dans l’acte de recours, ses conclusions et les faits sur lesquels elles
 
@@ -3876,16 +3860,6 @@ doivent être joints à l’acte ou décrits avec précision. Lorsque le recours
 
 motifs de recours.
 4 L’art. 133 s’applique par analogie.
-
-102
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-
-57
-
-642.11
-
-Impôts
 
 Art. 141
 
@@ -3898,6 +3872,10 @@ recours contre toute décision de taxation ou décision sur réclamation de l’
 taxation.
 2 Le délai de recours est de:
 
+107
+
+58
+
 a.
 
 30 jours à compter de la notification dans le cas où la décision de taxation ou
@@ -3907,7 +3885,13 @@ b.
 
 60 jours à compter de la notification au contribuable dans les autres cas.
 
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+
+Impôt fédéral direct
+
 Art. 142
+
+642.11
 
 Procédure
 
@@ -3951,22 +3935,25 @@ répartis proportionnellement.
 lorsqu’en se conformant aux obligations qui lui incombaient, il aurait pu obtenir
 satisfaction dans la procédure de taxation ou de réclamation déjà ou lorsqu’il a
 entravé l’instruction de la commission cantonale de recours par son attitude dilatoire.
-
-58
-
-Impôt fédéral direct
-
-642.11
-
 3 La commission cantonale de recours peut renoncer à prononcer des frais lorsque
 
 des circonstances spéciales le justifient.
 4 Pour l’allocation des dépens, l’art. 64, al. 1 à 3, de la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative103 s’applique par analogie.
+1968 sur la procédure administrative108 s’applique par analogie.
 5 Le montant des frais de la procédure devant la commission cantonale de recours est
 
 fixé par la législation cantonale.
+
+108
+
+RS 172.021
+
+59
+
+642.11
+
+Impôts
 
 Chapitre 2
 
@@ -3982,7 +3969,7 @@ Chapitre 3
 
 Recours devant le Tribunal fédéral
 
-Art. 146104
+Art. 146109
 La décision de la commission cantonale de recours ou celle d’une autre instance
 cantonale de recours au sens de l’art. 145 peut faire l’objet d’un recours devant le
 Tribunal fédéral. L’administration cantonale de l’impôt fédéral direct a également
@@ -4001,10 +3988,6 @@ Motifs
 1 Une décision ou un prononcé entré en force peut être révisé en faveur du contri-
 
 buable, à sa demande ou d’office:
-
-103
-104
-
 a.
 
 lorsque des faits importants ou des preuves concluantes sont découverts;
@@ -4018,23 +4001,28 @@ c.
 
 lorsqu’un crime ou un délit a influé sur la décision ou le prononcé.
 
-RS 172.021
-Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-59
-
-642.11
-
-Impôts
-
 2 La révision est exclue lorsque le requérant a invoqué des motifs qu’il aurait déjà pu
 
 faire valoir au cours de la procédure ordinaire s’il avait fait preuve de toute la diligence qui pouvait raisonnablement être exigée de lui.
 3 La révision des arrêts du Tribunal fédéral est régie par la loi du 17 juin 2005 sur le
 
-Tribunal fédéral105.106
+Tribunal fédéral110.111
+
+109
+
+Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+110 RS 173.110
+111 Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+60
+
+Impôt fédéral direct
+
 Art. 148
+
+642.11
 
 Délai
 
@@ -4072,26 +4060,13 @@ suivent la notification par l’autorité qui les a commises.
 
 mêmes voies de droit que la décision ou le prononcé.
 
-105
-106
-
-60
-
-RS 173.110
-Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-Impôt fédéral direct
-
 Chapitre 3
 
 Rappel d’impôt
 
 Art. 151
 
-Conditions
-
-642.11
+Rappel d’impôt ordinaire112
 
 1 Lorsque des moyens de preuve ou des faits jusque là inconnus de l’autorité fiscale
 
@@ -4099,11 +4074,24 @@ lui permettent d’établir qu’une taxation n’a pas été effectuée, alors 
 l’être, ou qu’une taxation entrée en force est incomplète ou qu’une taxation non
 effectuée ou incomplète est due à un crime ou à un délit commis contre l’autorité fiscale, cette dernière procède au rappel de l’impôt qui n’a pas été perçu, y compris les
 intérêts.
+
+112
+
+Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel
+d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non
+punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+
+61
+
+642.11
+
+Impôts
+
 2 Lorsque le contribuable a déposé une déclaration complète et précise concernant
 
 son revenu, sa fortune et son bénéfice net, qu’il a déterminé son capital propre de
 façon adéquate et que l’autorité fiscale en a admis l’évaluation, tout rappel d’impôt
-est exclu, même si l’évaluation était insuffisante.107
+est exclu, même si l’évaluation était insuffisante.113
 Art. 152
 
 Péremption
@@ -4128,7 +4116,7 @@ contribuable est avisé par écrit de l’ouverture d’une procédure en rappel
 d’impôt.
 
 1bis Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction d’impôt n’est ouverte ni pendante ni ne peut être
-exclue d’emblée, le contribuable sera avisé qu’une procédure pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.108
+exclue d’emblée, le contribuable sera avisé qu’une procédure pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.114
 2 Lorsqu’au
 
 décès du contribuable, la procédure n’est pas encore introduite ou
@@ -4137,22 +4125,55 @@ qu’elle n’est pas terminée, elle peut être ouverte ou continuée contre le
 3 Au surplus, les dispositions concernant les principes généraux de procédure, les
 
 procédures de taxation et de recours s’appliquent par analogie.
+Art. 153a115
 
-107
+Rappel d’impôt simplifié pour les héritiers
+
+1 Chacun des héritiers a droit, indépendamment des autres, au rappel d’impôt simpli-
+
+fié sur les éléments de la fortune et du revenu soustraits par le défunt, à condition:
+
+113
+
+a.
+
+qu’aucune autorité fiscale n’ait connaissance de la soustraction d’impôt;
+
+b.
+
+qu’il collabore sans réserve avec l’administration pour déterminer les éléments de la fortune et du revenu soustraits;
+
+c.
+
+qu’il s’efforce d’acquitter le rappel d’impôt dû.
 
 Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de
 l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
 FF 1997 II 1058).
-108 Introduit par le ch. I 1 de la LF du 20 déc. 2006 portant modification de la procédure de
+114 Introduit par le ch. I 1 de la LF du 20 déc. 2006 portant modification de la procédure de
 rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière
 d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973 2975;
 FF 2006 3843 3861).
+115 Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
 
-61
+62
+
+Impôt fédéral direct
 
 642.11
 
-Impôts
+2 Le rappel d’impôt est calculé sur les trois périodes fiscales précédant l’année du
+
+décès conformément aux dispositions sur la taxation ordinaire et perçu avec les
+intérêts moratoires.
+3 Le rappel d’impôt simplifié est exclu en cas de liquidation officielle de la succes-
+
+sion ou de liquidation de la succession selon les règles de la faillite.
+4 L’exécuteur testamentaire ou l’administrateur de la succession peuvent également
+
+demander le rappel d’impôt simplifié.
 
 Titre 7
 Chapitre 1
@@ -4203,6 +4224,12 @@ Obligation de collaborer
 1 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession
 
 et l’exécuteur testamentaire doivent:
+63
+
+642.11
+
+Impôts
+
 a.
 
 donner, conformément à la vérité, tous renseignements utiles à la détermination des éléments imposables ayant appartenu au défunt;
@@ -4219,13 +4246,6 @@ donner accès à tous les locaux et meubles dont disposait le défunt.
 2 Les héritiers et les représentants légaux d’héritiers qui faisaient ménage commun
 
 avec le défunt ou avaient la garde ou l’administration de certains de ses biens, doivent également permettre la visite de leurs propres locaux et meubles.
-
-62
-
-Impôt fédéral direct
-
-642.11
-
 3 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession
 
 ou l’exécuteur testamentaire qui, après l’établissement de l’inventaire, apprennent
@@ -4263,20 +4283,20 @@ doit en être communiquée à l’autorité compétente. Celle-ci peut reprendre
 tente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se
 trouvait en séjour au moment de son décès (art. 3).
 
+64
+
+Impôt fédéral direct
+
 Titre 8
 Chapitre 1
+
+642.11
 
 Perception de l’impôt et garanties
 Canton de perception
 
 Art. 160
 L’impôt est perçu par le canton dans lequel la taxation a été effectuée.
-
-63
-
-642.11
-
-Impôts
 
 Chapitre 2
 
@@ -4335,6 +4355,12 @@ au décès du contribuable.
 date, qu’un calcul provisoire de l’impôt ou qu’il a déposé une réclamation ou un
 recours contre la taxation.
 
+65
+
+642.11
+
+Impôts
+
 Chapitre 3
 
 Perception de l’impôt
@@ -4351,13 +4377,6 @@ selon une estimation du montant dû.
 2 Les impôts perçus à titre provisoire sont imputés sur les impôts dus selon la taxa-
 
 tion définitive.
-
-64
-
-Impôt fédéral direct
-
-642.11
-
 3 Si les montants perçus sont insuffisants, la différence est exigée; les montants per-
 
 çus en trop sont restitués. Le Département fédéral des finances arrête les conditions
@@ -4404,7 +4423,14 @@ produisent les mêmes effets qu’un jugement exécutoire.
 4 Il n’est pas nécessaire de produire les créances d’impôt dans les inventaires offi-
 
 ciels et les appels aux créanciers.
+
+66
+
+Impôt fédéral direct
+
 Art. 166
+
+642.11
 
 Facilités de paiement
 
@@ -4417,14 +4443,9 @@ montants dont le paiement est différé.
 2 Les facilités de paiement peuvent être subordonnées à l’obtention de garanties
 
 appropriées.
+3 Les facilités de paiement qui ont été accordées sont révoquées lorsque les circons-
 
-65
-
-642.11
-
-Impôts
-
-3 Les facilités de paiement qui ont été accordées sont révoquées lorsque les circonstances qui justifiaient leur octroi n’existent plus ou que les conditions auxquelles
+tances qui justifiaient leur octroi n’existent plus ou que les conditions auxquelles
 elles sont subordonnées ne sont pas remplies.
 
 Chapitre 4
@@ -4443,7 +4464,7 @@ Dans les cas d’impôt à la source, la demande doit être adressée, conjointe
 la requête en remise déposée en matière d’impôts cantonaux et communaux à l’autorité compétente pour cette procédure. Celle-ci détermine la part de l’impôt fédéral
 et transmet un double de la demande en remise à l’autorité compétente pour statuer
 sur la remise de l’impôt fédéral direct, lorsqu’elle n’est pas autorisée à entrer ellemême en matière.
-3 …109
+3 …116
 4 La procédure de remise est gratuite. Cependant, les frais peuvent être mis à la
 
 charge du requérant, en totalité ou partiellement, si sa demande est manifestement
@@ -4457,6 +4478,18 @@ Art. 168
 1 Le contribuable peut demander la restitution d’un montant d’impôt payé par erreur,
 
 s’il ne devait pas l’impôt ou ne le devait qu’en partie.
+
+116
+
+Abrogé par le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+67
+
+642.11
+
+Impôts
+
 2 Les montants d’impôt qui sont restitués plus de 30 jours après leur paiement por-
 
 tent intérêt dès la date de leur paiement, au taux fixé par le Département fédéral des
@@ -4468,15 +4501,6 @@ laquelle le paiement a eu lieu. Le rejet de la demande en restitution ouvre les 
 voies de droit qu’une décision de taxation (art. 132). Le droit à la restitution s’éteint
 dix ans après la fin de l’année au cours de laquelle a eu lieu le paiement.
 
-109
-
-66
-
-Abrogé par le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Impôt fédéral direct
-
 Chapitre 6
 
 Garanties
@@ -4484,8 +4508,6 @@ Garanties
 Art. 169
 
 Sûretés
-
-642.11
 
 1 Si le contribuable n’a pas de domicile en Suisse ou que les droits du fisc paraissent
 
@@ -4499,8 +4521,8 @@ forme du cautionnement d’une banque.
 3 Le contribuable peut s’opposer à la demande de sûretés en formant un recours
 
 devant la commission cantonale de recours dans un délai de 30 jours à compter de la
-notification. L’art. 146 est applicable.110
-4 Le recours contre une demande de sûretés n’a pas d’effet suspensif.111
+notification. L’art. 146 est applicable.117
+4 Le recours contre une demande de sûretés n’a pas d’effet suspensif.118
 
 Art. 170
 
@@ -4509,12 +4531,29 @@ Séquestre
 1 La
 
 demande de sûretés est assimilée à l’ordonnance de séquestre au sens de
-l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite112. Le séquestre est opéré par l’office des poursuites compétent.
+l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite119. Le séquestre est opéré par l’office des poursuites compétent.
 
 2 L’opposition à l’ordonnance de séquestre prévue à l’art. 278 de la loi fédérale du
 
-11 avril 1889 sur la poursuite pour dettes et la faillite n’est pas recevable.113
+11 avril 1889 sur la poursuite pour dettes et la faillite n’est pas recevable.120
+
+117
+
+Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+118 Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+119 RS 281.1
+120 Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+
+68
+
+Impôt fédéral direct
+
 Art. 171
+
+642.11
 
 Radiation du registre du commerce
 
@@ -4530,23 +4569,6 @@ ment en raison d’un élément immobilier (art. 4, al. 1, let. c, et art. 51, a
 aliène un immeuble sis en Suisse, l’acquéreur ne peut être inscrit au registre foncier
 en qualité de propriétaire qu’avec l’accord écrit de l’administration cantonale de
 l’impôt fédéral direct compétente.
-
-110
-
-Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-111 Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-112 RS 281.1
-113 Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-
-67
-
-642.11
-
-Impôts
-
 2 L’administration cantonale de l’impôt fédéral direct remet à l’aliénateur, à l’intention du préposé au registre foncier, une attestation confirmant son accord lorsque les
 impôts liés à la possession ou à l’aliénation de l’immeuble sont acquittés ou garantis
 par des sûretés, lorsqu’il est établi qu’aucun impôt n’est dû ou que l’aliénateur offre
@@ -4577,6 +4599,12 @@ a.
 
 en ne déposant pas une déclaration d’impôt ou les annexes qui doivent l’accompagner,
 
+69
+
+642.11
+
+Impôts
+
 b.
 
 en ne fournissant pas les attestations, renseignements ou informations qu’il
@@ -4590,10 +4618,6 @@ d’inventaire, en sa qualité d’héritier ou de tiers.
 2 L’amende est de 1000 francs au plus; elle est de 10 000 francs au plus dans les cas
 graves ou en cas de récidive.
 
-68
-
-Impôt fédéral direct
-
 Chapitre 2
 
 Soustraction d’impôt
@@ -4601,8 +4625,6 @@ Soustraction d’impôt
 Art. 175
 
 Soustraction consommée
-
-642.11
 
 1 Le contribuable qui, intentionnellement ou par négligence, fait en sorte qu’une
 
@@ -4616,14 +4638,47 @@ est puni d’une amende.
 
 est légère, l’amende peut être réduite jusqu’au tiers de ce montant; si la faute est
 grave, elle peut au plus être triplée.
-3 Lorsque le contribuable dénonce spontanément la soustraction, avant que l’autorité
+3 Lorsque le contribuable dénonce spontanément et pour la première fois une sous-
 
-fiscale en ait connaissance, l’amende est réduite au cinquième de l’impôt soustrait.
+traction d’impôt, il est renoncé à la poursuite pénale (dénonciation spontanée non
+punissable), à condition:
+a.
+
+qu’aucune autorité fiscale n’en ait connaissance;
+
+b.
+
+qu’il collabore sans réserve avec l’administration pour déterminer le montant
+du rappel d’impôt;
+
+c.
+
+qu’il s’efforce d’acquitter le rappel d’impôt dû.121
+
+4 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de
+
+l’impôt soustrait si les conditions prévues à l’al. 3 sont remplies.122
 Art. 176
 
 Tentative de soustraction
 
 1 Celui qui tente de se soustraire à l’impôt sera puni d’une amende.
+
+121
+
+Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel
+d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non
+punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+122 Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+
+70
+
+Impôt fédéral direct
+
+642.11
+
 2 L’amende est fixée aux deux tiers de la peine qui serait infligée si la soustraction
 avait été commise intentionnellement et consommée.
 
@@ -4635,33 +4690,25 @@ Instigation, complicité, participation
 
 tance, la commet en qualité de représentant du contribuable ou y participe, sera puni
 d’une amende fixée indépendamment de la peine encourue par le contribuable; en
-outre, il répond solidairement de l’impôt soustrait.114
+outre, il répond solidairement de l’impôt soustrait.123
 2 L’amende est de 10 000 francs au plus; elle est de 50 000 francs au plus dans les
 
-cas graves ou en cas de récidive.115
+cas graves ou en cas de récidive.124
+3 Lorsqu’une personne au sens de l’al. 1 se dénonce spontanément et pour la premiè-
+
+re fois et que les conditions prévues à l’art. 175, al. 3, let. a et b sont remplies, il est
+renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.125
 Art. 178
 
 Dissimulation ou distraction de biens successoraux
 dans la procédure d’inventaire
 
-1 Celui qui, en sa qualité d’héritier, de représentant des héritiers, d’exécuteur testa-
+1 Celui qui dissimule ou distrait des biens successoraux dont il est tenu d’annoncer
+l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à
+l’inventaire,
 
-mentaire ou de tiers, dissimule ou distrait des biens successoraux dont il est tenu
-d’annoncer l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire,
-celui qui incite à un tel acte ou y prête son assistance,
-sera puni d’une amende.
-114
-115
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-
-69
-
-642.11
-
-Impôts
-
+celui qui incite à un tel acte ou y prête assistance,
+sera puni d’une amende.126
 2 L’amende est de 10 000 francs au plus; elle est de 50 000 francs au plus dans les
 
 cas graves ou en cas de récidive.
@@ -4669,8 +4716,42 @@ cas graves ou en cas de récidive.
 
 punissable. Une peine plus légère que celle encourue en cas d’infraction consommée
 peut être prononcée.
-Art. 179116
-Art. 180117
+4 Lorsqu’une personne visée à l’al. 1 se dénonce spontanément et pour la première
+
+fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens
+successoraux dans la procédure d’inventaire et pour les autres infractions commises
+dans le cadre de cette procédure (dénonciation spontanée non punissable), à condition:
+
+123
+124
+125
+
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+126 Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel
+d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non
+punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+
+71
+
+642.11
+
+Impôts
+
+a.
+
+qu’aucune autorité fiscale n’ait connaissance de l’infraction;
+
+b.
+
+que la personne concernée collabore sans réserve avec l’administration pour
+corriger l’inventaire.127
+
+Art. 179128
+Art. 180129
 
 Responsabilité des époux en cas de soustraction
 
@@ -4682,6 +4763,9 @@ Chapitre 3
 Personnes morales
 
 Art. 181
+
+En général130
+
 1 Lorsque des obligations de procédure ont été violées ou qu’une soustraction ou une
 tentative de soustraction d’impôt a été commise au profit d’une personne morale,
 celle-ci est punie d’une amende.
@@ -4696,20 +4780,95 @@ vertu de l’art. 177 est réservée.
 
 étranger et aux communautés de personnes étrangères sans personnalité juridique.
 
-116
+127
 
-Abrogé par le ch. I 1 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des
+Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+128 Abrogé par le ch. I 1 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des
 héritiers pour les amendes fiscales, avec effet au 1er mars 2005 (RO 2005 1051 1052;
 FF 2004 1315 1329). Voir aussi les disp. fin. de cette modification, à la fin de la présente
 loi.
-117 Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2006 portant modification de la
+129 Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2006 portant modification de la
 procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en
 matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973 2975;
 FF 2006 3843 3861).
+130 Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
 
-70
+72
 
 Impôt fédéral direct
+
+Art. 181a131
+
+642.11
+
+Dénonciation spontanée
+
+1 Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et pour la
+
+première fois une soustraction d’impôt commise dans son exploitation commerciale,
+il est renoncé à la poursuite pénale (dénonciation spontanée non punissable), à
+condition:
+a.
+
+qu’aucune autorité fiscale n’en ait connaissance;
+
+b.
+
+que la personne concernée collabore sans réserve avec l’administration pour
+déterminer le montant du rappel d’impôt;
+
+c.
+
+qu’elle s’efforce d’acquitter le rappel d’impôt dû.
+
+2 La dénonciation spontanée non punissable peut également être déposée:
+
+a.
+
+après une modification de la raison sociale ou un déplacement du siège à
+l’intérieur du territoire suisse;
+
+b.
+
+après une transformation au sens des art. 53 à 68 de la loi du 3 octobre 2003
+sur la fusion (LFus)132, par la nouvelle personne morale, en ce qui concerne
+les soustractions d’impôt commises avant la transformation;
+
+c.
+
+après une absorption (art. 3, al. 1, let. a, LFus) ou une scission (art. 29, let. b,
+LFus), par la personne morale qui subsiste, en ce qui concerne les soustractions d’impôt commises avant l’absorption ou la scission.
+
+3 La dénonciation spontanée non punissable doit être déposée par les organes ou les
+
+représentants de la personne morale. La responsabilité solidaire de ces organes ou de
+ces représentants est supprimée et il est renoncé à la poursuite pénale.
+4 Lorsque d’anciens membres des organes ou d’anciens représentants de la personne
+
+morale dénoncent pour la première fois une soustraction d’impôt dont aucune autorité fiscale n’a connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est supprimée.
+5 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de
+
+l’impôt soustrait lorsque les conditions prévues à l’al. 1 sont remplies.
+6 Lorsqu’une personne morale cesse d’être assujettie à l’impôt en Suisse, elle ne peut
+
+plus déposer de dénonciation spontanée.
+
+131
+
+Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+132 RS 221.301
+
+73
+
+642.11
+
+Impôts
 
 Chapitre 4
 
@@ -4719,14 +4878,12 @@ Art. 182
 
 En général
 
-642.11
-
 1 L’instruction terminée, l’autorité rend une décision, qui est notifiée par écrit à
 
-l’intéressé.118
+l’intéressé.133
 2 Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours en
 matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin
-2005 sur le Tribunal fédéral119. La voie pénale est exclue.120
+2005 sur le Tribunal fédéral134. La voie pénale est exclue.135
 3 Les dispositions sur les principes généraux de procédure et les procédures de taxa-
 
 tion et de recours s’appliquent par analogie.
@@ -4740,29 +4897,31 @@ En cas de soustraction d’impôt
 1 L’ouverture d’une procédure pénale pour soustraction d’impôt est communiquée
 
 par écrit à la personne concernée. Celle-ci est invitée à s’exprimer sur les griefs
-retenus à son encontre et informée de son droit de refuser de déposer et de collaborer.121
+retenus à son encontre et informée de son droit de refuser de déposer et de collaborer.136
 1bis Les moyens de preuve rassemblés dans le cadre de la procédure en rappel
 d’impôt ne peuvent être utilisés dans la procédure pénale pour soustraction d’impôt
 que s’ils n’ont été rassemblés ni sous la menace d’une taxation d’office (art. 130,
 al. 2) avec inversion du fardeau de la preuve au sens de l’art. 132, al. 3, ni sous la
-menace d’une amende en cas de violation d’une obligation de procédure.122
+menace d’une amende en cas de violation d’une obligation de procédure.137
 2 L’Administration fédérale des contributions peut requérir la poursuite pour sous-
 
 traction d’impôt. L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale123 est applicable par analogie.
+pénale138 est applicable par analogie.
 3 Lorsque l’Administration fédérale des contributions a demandé la poursuite pour
 une soustraction ou qu’elle a participé à la procédure, la décision de condamnation
 ou de non-lieu rendue par l’autorité cantonale lui est également notifiée.
 
-118
+133
 
-119
-120
-121
+134
+135
+136
 
-122
+137
 
-123
+138
+
+74
 
 Nouvelle teneur selon l’art. 3 ch. 7 de l’AF du 17 déc. 2004 portant approbation et mise
 en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
@@ -4780,11 +4939,9 @@ d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973 2975;
 FF 2006 3843 3861).
 RS 312.0
 
-71
+Impôt fédéral direct
 
 642.11
-
-Impôts
 
 4 Les frais occasionnés par des mesures spéciales d’instruction (expertise comptable,
 
@@ -4816,7 +4973,7 @@ procédure d’inventaire.
 
 2 La prescription est interrompue par tout acte de procédure tendant à la poursuite du
 
-contribuable ou de l’une des personnes visées à l’art. 177124. L’interruption est
+contribuable ou de l’une des personnes visées à l’art. 177139. L’interruption est
 opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai commence à courir à chaque interruption; la prescription ne peut toutefois être prolongée
 de plus de la moitié de sa durée initiale.
 
@@ -4830,13 +4987,15 @@ Art. 185
 positions des art. 160 et 163 à 172.
 2 Pour la prescription, l’art. 121 s’applique par analogie.
 
-124
-
-72
+139
 
 Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
 
-Impôt fédéral direct
+75
+
+642.11
+
+Impôts
 
 Titre 2
 
@@ -4846,23 +5005,32 @@ Art. 186
 
 Usage de faux
 
-642.11
-
 1 Celui qui, dans le but de commettre une soustraction d’impôt au sens des art. 175 à
 
 177, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des
 livres comptables, des bilans, des comptes de résultat ou des certificats de salaire et
 autres attestations de tiers dans le dessein de tromper l’autorité fiscale,
-sera puni de l’emprisonnement ou de l’amende jusqu’à 30 000 francs.125
+sera puni de l’emprisonnement ou de l’amende jusqu’à 30 000 francs.140
 2 La répression de la soustraction d’impôt demeure réservée.
+3 En cas de dénonciation spontanée au sens des art. 175, al. 3, ou 181a, al. 1, il est
 
+renoncé à la poursuite pénale pour toutes les infractions commises dans le but de
+soustraire des impôts. Cette disposition s’applique également aux cas visés aux
+art. 177, al. 3, et 181a, al. 3 et 4. 141
 Art. 187
 
 Détournement de l’impôt à la source
 
-Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son
+1 Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son
+
 profit ou à celui d’un tiers est puni de l’emprisonnement ou de l’amende jusqu’à
 30 000 francs.
+2 En cas de dénonciation spontanée au sens des art. 175, al. 3, ou 181a, al. 1, il est
+
+renoncé à la poursuite pénale pour détournement de l’impôt à la source et pour les
+autres infractions commises dans le but de détourner des impôts à la source. Cette
+disposition s’applique également aux cas visés aux art. 177, al. 3, et 181a, al. 3 et
+4.142
 Art. 188
 
 Procédure
@@ -4877,11 +5045,29 @@ cédure pénale.
 
 cantonal, le délit commis en matière d’impôt fédéral direct est sanctionné par une
 peine privative de liberté complémentaire; le jugement cantonal de dernière instance
+
+140
+141
+
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+142 Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
+
+76
+
+Impôt fédéral direct
+
+642.11
+
 peut faire l’objet d’un recours en matière pénale devant le Tribunal fédéral selon les
-art. 78 à 81 de la loi du 17 juin 2005 sur le Tribunal fédéral126.127
+art. 78 à 81 de la loi du 17 juin 2005 sur le Tribunal fédéral143.144
 4 L’Administration fédérale des contributions peut requérir l’introduction de la pour-
 
-suite pénale. L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale128
+suite pénale. L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale145
 est applicable.
 Art. 189
 
@@ -4890,23 +5076,6 @@ Prescription de la poursuite pénale
 1 La poursuite pénale des délits fiscaux se prescrit par dix ans, à compter du jour où
 
 le délinquant a exercé son activité coupable.
-
-125
-126
-127
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-RS 173.110
-Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-128 RS 312.0
-
-73
-
-642.11
-
-Impôts
-
 2 La prescription est interrompue par tout acte de procédure tendant à la poursuite du
 
 délit introduit à l’encontre de l’auteur, de l’instigateur ou du complice. L’interruption est opposable à chacune de ces personnes. Un nouveau délai commence à
@@ -4934,17 +5103,31 @@ Procédure contre les auteurs, complices et instigateurs
 1 La procédure dirigée contre les auteurs, complices et instigateurs est réglée d’après
 
 les dispositions des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal
-administratif129. Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi
+administratif146. Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi
 fédérale du 22 mars 1974 sur le droit pénal administratif.
 2 L’art. 126, al. 2, s’applique par analogie à l’obligation de renseigner.
 
+143
+144
+
+RS 173.110
+Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+145 RS 312.0
+146 RS 313.0
+
+77
+
+642.11
 Art. 192
+
+Impôts
 
 Mesures d’enquête contre les tiers non impliqués dans la procédure
 
 1 Les mesures d’enquête dirigées contre les tiers sont réglées d’après les dispositions
 
-des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif130.
+des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif147.
 Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi fédérale du 22 mars
 1974 sur le droit pénal administratif.
 2 Sont réservées les dispositions des art. 127 à 129 sur l’obligation faite au tiers de
@@ -4958,20 +5141,8 @@ rale du 22 mars 1974 sur le droit pénal administratif peuvent être invitées �
 des documents et autres objets en leur possession qui sont de nature à élucider les
 faits. Si un témoin s’y refuse, sans qu’existe l’un des motifs de refuser de témoigner
 mentionnés aux art. 75, 77 et 79 de la loi fédérale du 15 juin 1934 sur la procédure
-129
-130
-
-74
-
-RS 313.0
-RS 313.0
-
-Impôt fédéral direct
-
-642.11
-
-pénale131, l’autorité fiscale lui signalera qu’il encourt la peine prévue à l’art. 292 du
-code pénal132; il peut dès lors être déféré, le cas échéant, au juge pénal pour insoumission à une décision de l’autorité.
+pénale148, l’autorité fiscale lui signalera qu’il encourt la peine prévue à l’art. 292 du
+code pénal149; il peut dès lors être déféré, le cas échéant, au juge pénal pour insoumission à une décision de l’autorité.
 Art. 193
 
 Clôture de l’enquête
@@ -4993,7 +5164,22 @@ tenu. Le rejet d’une requête en complément d’enquête peut être attaqué 
 5 Lorsqu’un inculpé n’a pas de représentant ou de domicile élu en Suisse et que son
 
 lieu de séjour est inconnu ou que son domicile ou lieu de séjour se trouve à l’étranger, il n’est pas nécessaire de lui notifier le rapport.
+
+147
+148
+149
+
+78
+
+RS 313.0
+RS 312.0
+RS 311.0
+
+Impôt fédéral direct
+
 Art. 194
+
+642.11
 
 Requête concernant la suite de la procédure
 
@@ -5004,7 +5190,7 @@ compétente de l’impôt fédéral direct d’engager la procédure en soustrac
 2 Lorsque l’Administration fédérale des contributions estime qu’un délit a été com-
 
 mis, elle le dénonce à l’autorité pénale cantonale compétente.
-3 L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale133 s’applique
+3 L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale150 s’applique
 
 dans les deux cas.
 Art. 195
@@ -5017,27 +5203,12 @@ applicables.
 2 Les fonctionnaires de l’Administration fédérale des contributions chargés de l’exé-
 
 cution des mesures spéciales d’enquête sont soumis aux règles sur la récusation inscrites à l’art. 109.
-
-131
-132
-133
-
-RS 312.0
-RS 311.0
-RS 312.0
-
-75
-
-642.11
-
-Impôts
-
 3 Les frais occasionnés par les mesures spéciales d’enquête sont perçus conformé-
 
 ment à l’art. 183, al. 4.
 4 L’allocation éventuelle d’indemnités aux inculpés ou à des tiers est réglée par les
 
-art. 99 et 100 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif134.
+art. 99 et 100 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif151.
 5 Un émolument allant de 10 à 500 francs est prélevé pour les décisions rendues sur
 
 plainte d’après l’art. 27 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
@@ -5051,20 +5222,35 @@ Part de la Confédération
 1 Les cantons versent à la Confédération 83 % des impôts encaissés, des amendes
 
 infligées pour soustraction fiscale ou violation de règles de procédure ainsi que des
-intérêts qu’ils ont perçus.135
+intérêts qu’ils ont perçus.152
 2 Sur les montants recouvrés dans le courant d’un mois, les cantons versent à la Confédération, jusqu’à la fin du mois suivant, la part lui revenant.
 3 Ils établissent un compte de répartition annuel de l’impôt fédéral direct perçu à la
 source.
 
+150
+151
+152
+
+RS 312.0
+RS 313.0
+Nouvelle teneur selon le ch. II 11 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+
+79
+
+642.11
 Art. 197
+
+Impôts
 
 Répartition entre les cantons
 
 1 Les cantons se répartissent, selon les règles du droit fédéral concernant l’interdic-
 
-tion de la double imposition, les impôts, les amendes infligées ensuite de soustraction d’impôt ou de violation de règles de procédure et les intérêts dus par les contribuables qui ont des éléments imposables dans plusieurs cantons. ...136
+tion de la double imposition, les impôts, les amendes infligées ensuite de soustraction d’impôt ou de violation de règles de procédure et les intérêts dus par les contribuables qui ont des éléments imposables dans plusieurs cantons. …153
 2 Si un différend surgit entre les cantons, le Tribunal fédéral tranche en instance
-unique.137
+unique.154
 
 Art. 198
 
@@ -5072,25 +5258,6 @@ Frais des cantons
 
 Les cantons supportent les frais afférents à la perception de l’impôt fédéral direct,
 dans la mesure où celle-ci leur incombe.
-
-134
-135
-
-RS 313.0
-Nouvelle teneur selon le ch. II 11 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
-136 Phrase abrogée par le ch. II 11 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-avec effet au 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641
-137 Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-76
-
-Impôt fédéral direct
-
-642.11
 
 Huitième partie Dispositions finales
 Titre 1
@@ -5114,40 +5281,39 @@ Art. 201
 
 Abrogation de l’AIFD
 
-L’arrêté du Conseil fédéral du 9 décembre 1940138 sur la perception d’un impôt
+L’arrêté du Conseil fédéral du 9 décembre 1940155 sur la perception d’un impôt
 fédéral direct est abrogé.
+
+153
+
+Phrase abrogée par le ch. II 11 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec
+effet au 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641
+154 Nouvelle teneur selon le ch. 57 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+155 [RS 6 352; RO 1948 1103 art. 1, 1950 1511 art. 1, 1954 1349 art. 1, 1958 412,
+1971 946, 1975 1213, 1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222,
+1988 878, 1992 1072]
+
+80
+
+Impôt fédéral direct
+
 Art. 202
+
+642.11
 
 Modification de la LAM
 
-L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949139 sur l’assurance militaire
+L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949156 sur l’assurance militaire
 n’est pas applicable aux rentes et aux prestations en capital qui ont commencé à courir ou sont devenues exigibles après l’entrée en vigueur de la présente loi.
 Art. 203
 
 Modification de la LAVS
 
 La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
-(LAVS)140 est modifiée comme il suit:
-Art. 50, al. 1bis141
-
-138
-
-[RS 6 352; RO 1948 1103 art. 1, 1950 1511 art. 1, 1954 1349 art. 1, 1958 412,
-1971 946, 1975 1213, 1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222,
-1988 878, 1992 1072]
-139 [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1,
-1973 1756, 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9,
-1991 362 ch. II 414. RO 1993 3043 annexe ch. 1]. Actuellement, voir l’art. 116 de la LF
-du 19 juin 1992 sur l’assurance militaire (RS 833.1)
-140 RS 831.10
-141 Modification déjà introduite par la LF du 14 déc. 1990 sur l’harmonisation des impôts
-directs des cantons et des communes (RS 642.14).
-
-77
-
-642.11
-
-Impôts
+(LAVS)157 est modifiée comme il suit:
+Art. 50, al. 1bis158
 
 Titre 4
 Chapitre 1
@@ -5183,13 +5349,29 @@ entièrement, dans les autres cas.
 2 Sont assimilées aux prestations du contribuable au sens de l’al. 1, let. a et b, les
 
 prestations de ses proches; il en est de même des prestations de tiers, si le contribuable a acquis le droit à l’assurance par dévolution, legs ou donation.
+
+156
+
+[RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1,
+1973 1756, 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9,
+1991 362 ch. II 414. RO 1993 3043 annexe ch. 1]. Actuellement, voir l’art. 116 de la LF
+du 19 juin 1992 sur l’assurance militaire (RS 833.1)
+157 RS 831.10
+158 Modification déjà introduite par la LF du 14 déc. 1990 sur l’harmonisation des impôts
+directs des cantons et des communes (RS 642.14).
+
+81
+
+642.11
 Art. 205
+
+Impôts
 
 Rachat d’années d’assurance
 
 Les contributions de l’assuré pour le rachat d’années d’assurance sont déductibles,
 pour autant que les prestations de vieillesse commencent à courir ou deviennent exigibles après le 31 décembre 2001.
-Art. 205a142
+Art. 205a159
 
 Assurances de capitaux acquittées au moyen d’une prime unique
 conclues avant la fin de 1993
@@ -5203,22 +5385,8 @@ ans ou que l’assuré a accompli sa 60e année.
 
 entre le 1er janvier 1994 et le 31 décembre 1998, demeurent exonérés si, lorsque
 l’assuré touche la prestation, le contrat a duré au moins cinq ans et que l’assuré a
-60 ans révolus.143
-
-142
-
-Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 1445; FF 1993 I 1120).
-143 Introduit par le ch. I 5 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
-en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-
-78
-
-Impôt fédéral direct
-
-Art. 205b144
-
-642.11
+60 ans révolus.160
+Art. 205b161
 
 Modifications urgentes de l’imposition des entreprises;
 effet rétroactif
@@ -5246,6 +5414,22 @@ années civiles n-2 et n-1 sont soumis à un impôt spécial calculé conformém
 l’art. 68, à condition qu’ils ne servent pas à couvrir des pertes dont la déduction est
 autorisée.
 
+159
+
+Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 1445; FF 1993 I 1120).
+160 Introduit par le ch. I 5 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
+en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
+161 Introduit par le ch. I 1 de la LF du 23 juin 2006 sur des modifications urgentes de
+l’imposition des entreprises, en vigueur depuis le 1er janv. 2007 (RO 2006 4883 4885;
+FF 2005 4469).
+
+82
+
+Impôt fédéral direct
+
+642.11
+
 3 Les bénéfices extraordinaires comprennent les bénéfices en capital réalisés, les
 
 réévaluations comptables d’éléments de fortune, les provisions dissoutes, ainsi que
@@ -5267,29 +5451,16 @@ tionnaire, par une société immobilière fondée avant l’entrée en vigueur d
 même proportion.
 3 La liquidation et la radiation de la société immobilière doivent intervenir au plus
 
-tard au 31 décembre 2003.145
+tard au 31 décembre 2003.162
 4 Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires,
 en propriété par étages et contre cession de ses droits de participation, la part de
 l’immeuble dont l’usage est lié aux droits cédés, l’impôt sur le bénéfice en capital
-144
-
-Introduit par le ch. I 1 de la LF du 23 juin 2006 sur des modifications urgentes de
-l’imposition des entreprises, en vigueur depuis le 1er janv. 2007 (RO 2006 4883 4885;
-FF 2005 4469).
-145 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 324; FF 1999 5286).
-
-79
-
-642.11
-
-Impôts
-
 réalisé par la société est réduit de 75 % si la société a été fondée avant le 1er janvier
 1995. En outre, le transfert de l’immeuble à l’actionnaire doit être inscrit au registre
 foncier au plus tard au 31 décembre 2003. A ces conditions, l’impôt sur l’excédent
-de liquidation obtenu par l’actionnaire est réduit dans la même proportion.146
-Art. 207a147
+de liquidation obtenu par l’actionnaire est réduit dans la même proportion.163
+
+Art. 207a164
 
 Disposition transitoire relative à la modification du 10 octobre 1997
 
@@ -5307,6 +5478,21 @@ l’année civile 1997, sont considérées comme coût d’investissement (art. 
 
 qu’elle détenait avant le 1er janvier 1997 à une société du même groupe sise à
 l’étranger et que cette participation est égale à 20 % au moins du capital-actions ou
+162
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 324; FF 1999 5286).
+163 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 324; FF 1999 5286).
+164 Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+
+83
+
+642.11
+
+Impôts
+
 du capital social d’une autre société, la différence entre la valeur déterminante pour
 l’impôt sur le bénéfice et la valeur vénale de cette participation est ajoutée au bénéfice net imposable. Dans ce cas, les participations en cause sont considérées comme
 ayant été acquises avant le 1er janvier 1997. Simultanément, la société de capitaux
@@ -5330,20 +5516,7 @@ Art. 208
 Champ d’application
 
 Les dispositions prévues sous ce chapitre sont valables pour les cantons qui prélèvent l’impôt dû par les personnes physiques selon l’art. 41.
-146
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 324; FF 1999 5286).
-147 Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-
-80
-
-Impôt fédéral direct
-
 Art. 209
-
-642.11
 
 Période fiscale, année fiscale
 
@@ -5369,14 +5542,21 @@ l’exercice commercial clos pendant la période fiscale.
 3 Les contribuables qui exercent une activité lucrative indépendante doivent procé-
 
 der à la clôture de leurs comptes à chaque période fiscale.
+
+84
+
+Impôt fédéral direct
+
 Art. 211
+
+642.11
 
 Déduction des pertes
 
 Les pertes des sept exercices précédant la période fiscale (art. 209) peuvent être
 déduites, à condition qu’elles n’aient pas été prises en considération lors du calcul
 du revenu imposable de ces années.
-Art. 212148
+Art. 212
 
 Déductions générales
 
@@ -5387,30 +5567,16 @@ al. 1, let. f, ainsi que les intérêts des capitaux d’épargne du contribuabl
 de:
 –
 
-2500 francs pour les personnes mariées vivant en ménage commun;
+3300 francs165 pour les personnes mariées vivant en ménage commun;
 
 –
 
-1300 francs pour les autres contribuables;
+1700 francs166 pour les autres contribuables;
 
 ces montants sont augmentés de moitié pour les contribuables qui ne versent pas de
-cotisations selon l’art. 33, al. 1, let. d et e.
-Ils sont augmentés de 600 francs pour chaque enfant ou personne nécessiteuse pour
-lesquels le contribuable peut faire valoir la déduction prévue à l’art. 213, al. 1, let. a
-ou b.
-
-148
-
-Pour les al. 1 et 2, voir aussi l’art. 6 de l’O du 4 mars 1996 sur la compensation des effets
-de la progression à froid pour les personnes physiques en matière d’impôt fédéral direct
-(RS 642.119.2).
-
-81
-
-642.11
-
-Impôts
-
+cotisations selon l’art. 33, al. 1, let. d et e. Ils sont augmentés de 700 francs167 pour
+chaque enfant ou personne nécessiteuse pour lesquels le contribuable peut faire
+valoir la déduction prévue à l’art. 213, al. 1, let. a ou b.
 2 Lorsque les époux vivent en ménage commun et exercent chacun une activité
 
 lucrative, 50 % du produit de l’activité lucrative la moins rémunérée sont déduits,
@@ -5421,8 +5587,29 @@ l’art. 33, al. 1, let. d à f. La moitié du revenu global des époux est attr
 époux lorsque l’un des conjoints fournit un travail important pour seconder l’autre
 dans sa profession, son commerce ou son entreprise ou lorsqu’ils exercent une
 activité lucrative indépendante commune. Les époux peuvent justifier d’une autre
-répartition.149
+répartition.168
 3 Pour les autres déductions, c’est l’art. 33 qui fait règle.
+
+165
+
+En application de l'art. 215 al. 2 LIFD, ce montant a été adapté selon l’art. 6 al. 1 let. a
+ch. 1 de l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour
+les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+166 En application de l'art. 215 al. 2 LIFD, ce montant a été adapté selon l’art. 6 al. 1 let. a
+ch. 2 de l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour
+les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+167 En application de l'art. 215 al. 2 LIFD, ce montant a été adapté selon l’art. 6 al. 2 de
+l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour les
+personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+168 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
+l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
+FF 2006 4259).
+
+85
+
+642.11
+
+Impôts
 
 Art. 213
 
@@ -5433,252 +5620,193 @@ Déductions sociales
 a.
 
 pour chaque enfant mineur, ou faisant un apprentissage ou des études, dont
-le contribuable assure l’entretien, 4700 francs;
+le contribuable assure l’entretien, 6100 francs169;
 
 b.
 
 pour chaque personne totalement ou partiellement incapable d’exercer une
-activité lucrative, à l’entretien de laquelle le contribuable pourvoit, à condition que son aide atteigne au moins le montant de la déduction, 4700 francs;
-cette déduction n’est pas accordée pour l’épouse, ni pour les enfants pour
-lesquels la déduction selon la let. a est accordée;
+activité lucrative, à l’entretien de laquelle le contribuable pourvoit, à condition que son aide atteigne au moins le montant de la déduction, 6100
+francs170; cette déduction n’est pas accordée pour l’épouse, ni pour les enfants pour lesquels la déduction selon la let. a est accordée;
 
-c.150 2500 francs pour les époux qui vivent en ménage commun.151
+c.171 2500 francs pour les époux qui vivent en ménage commun.
 2 Les déductions sociales sont fixées d’après la situation existant à la fin de la
 
 période fiscale (art. 209) ou de l’assujettissement.
 3 En cas d’assujettissement partiel, les déductions sociales sont accordées propor-
 
 tionnellement.
-Art. 214152
+Art. 214172
 
 Barèmes
 
 1 L’impôt dû pour une année fiscale s’élève:
+Francs
 
-–
-–
-–
-149
-
-jusqu’à
-et, par
+jusqu’à 13 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+29 800 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
+39 000 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+52 000 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+68 300 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+73 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+97 700 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+127 100 francs de revenu, à
+169
 
-10 600 francs de revenu, à
-100 francs de revenu en plus,
-23 100 francs de revenu, à
-100 francs de revenu en plus,
-30 300 francs de revenu, à
+0
+–.77;
+124.70
+–.88 de plus;
+205.65
+2.64 de plus;
+548.85
+2.97 de plus;
+1 032.95
+5.94 de plus;
+1 347.75
+6.60 de plus;
+2 938.35
+8.80 de plus;
+5 525.55
 
-0 franc
-0.77 franc;
-96.25 francs
-0.88 francs de plus;
-159.60 francs
-
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
+En application de l'art. 215 al. 2 LIFD, ce montant a été adapté selon l’art. 7 let. a de
+l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour les
+personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+170 En application de l'art. 215 al. 2 LIFD, ce montant a été adapté selon l’art. 7 let. b de
+l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour les
+personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+171 Introduite par le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
 l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
 FF 2006 4259).
-150 Introduite par le ch. I de la LF du 6 oct. 2006 (Mesures immédiates concernant
-l’imposition des couples mariés), en vigueur depuis le 1er janv. 2008 (RO 2007 615 616;
-FF 2006 4259).
-151 Voir aussi l’art. 7 de l’O du 4 mars 1996 sur la compensation des effets de la progression
-à froid pour les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
-152 Voir aussi l’art. 5 de l’O du 4 mars 1996 sur la compensation des effets de la progression
-à froid pour les personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
+172 En application de l'art. 215 al. 2 LIFD, cette disposition a été adaptée selon l’art. 5 de
+l’O du 4 mars 1996 sur la compensation des effets de la progression à froid pour les
+personnes physiques en matière d’impôt fédéral direct (RS 642.119.2).
 
-82
+86
 
 642.11
 
 Impôt fédéral direct
 
-–
-–
-–
-–
-–
-–
-–
-–
+Francs
 
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
-pour
-et, par
 pour
 pour
-et, par
+pour
 
-100 francs de revenu en plus,
-40 400 francs de revenu, à
-100 francs de revenu en plus,
-53 100 francs de revenu, à
-100 francs de revenu en plus,
-57 200 francs de revenu, à
-100 francs de revenu en plus,
-75 800 francs de revenu, à
-100 francs de revenu en plus,
-98 500 francs de revenu, à
-100 francs de revenu en plus,
-128 800 francs de revenu, à
-100 francs de revenu en plus,
-552 700 francs de revenu, à
-552 800 francs de revenu, à
-100 francs de revenu en plus,
+et, par 100 francs de revenu en plus,
+166 200 francs de revenu, à
+et, par 100 francs de revenu en plus,
+712 400 francs de revenu, à
+712 500 francs de revenu, à
+et, par 100 francs de revenu en plus,
 
-2.64 francs de plus;
-426.20 francs
-2.97 francs de plus;
-803.35 francs
-5.94 francs de plus;
-1 046.85 francs
-6.60 francs de plus;
-2 274.45 francs
-8.80 francs de plus;
-4 272.05 francs
-11.— francs de plus;
-7 605.05 francs
-13.20 francs de plus;
-63 559.85 francs
-63 572.— francs
-11.50 francs de plus.
+11.— de plus;
+9 826.55
+13.20 de plus;
+81 924.95;
+81 937.50
+11.50 de plus.
 
 2 Pour les époux vivant en ménage commun ainsi que pour les contribuables veufs,
 
 séparés, divorcés et célibataires qui vivent en ménage commun avec des enfants ou
 des personnes nécessiteuses dont ils assument pour l’essentiel l’entretien, l’impôt
 annuel s’élève:
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+Francs
 
-jusqu’à
-et, par
+jusqu’à 26 700 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+47 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+54 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+70 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+85 100 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+97 400 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+108 100 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+117 000 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+124 000 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+129 300 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+132 900 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
-et, par
+134 700 francs de revenu, à
+et, par 100 francs de revenu en plus,
 pour
+136 500 francs de revenu, à
+et, par 100 francs de revenu en plus,
+pour
+843 600 francs de revenu, à
+et, par 100 francs de revenu en plus,
 
-20 700 francs de revenu, à
-100 francs de revenu en plus,
-37 200 francs de revenu, à
-100 francs de revenu en plus,
-42 700 francs de revenu, à
-100 francs de revenu en plus,
-55 000 francs de revenu, à
-100 francs de revenu en plus,
-66 000 francs de revenu, à
-100 francs de revenu en plus,
-75 600 francs de revenu, à
-100 francs de revenu en plus,
-83 900 francs de revenu, à
-100 francs de revenu en plus,
-90 800 francs de revenu, à
-100 francs de revenu en plus,
-96 300 francs de revenu, à
-100 francs de revenu en plus,
-100 400 francs de revenu, à
-100 francs de revenu en plus,
-103 300 francs de revenu, à
-100 francs de revenu en plus,
-104 700 francs de revenu, à
-100 francs de revenu en plus,
-106 100 francs de revenu, à
-
-0 franc
-1.— franc
-165.— francs
-2.— francs de plus;
-275.— francs
-3.— francs de plus;
-644.— francs
-4.— francs de plus;
-1 084.— francs
-5.— francs de plus;
-1 564.— francs
-6.— francs de plus;
-2 062.— francs
-7.— francs de plus;
-2 545.— francs
-8.— francs de plus;
-2 985.— francs
-9.— francs de plus;
-3 354.— francs
-10.— francs de plus;
-3 644.— francs
-11.— francs de plus;
-3 798.— francs
-12.— francs de plus;
-3 966.— francs
-
-83
-
-642.11
-
-–
-–
-
-Impôts
-
-et, par
-pour
-pour
-et, par
-
-100 francs de revenu en plus,
-655 100 francs de revenu, à
-655 200 francs de revenu, à
-100 francs de revenu en plus,
-
-13.— francs de plus;
-75 336.— francs
-75 348.— francs
-11.50 francs de plus.
+0
+1.—;
+212.—
+2.— de plus;
+352.—
+3.— de plus;
+832.—
+4.— de plus;
+1 400.—
+5.— de plus;
+2 015.—
+6.— de plus;
+2 657.—
+7.— de plus;
+3 280.—
+8.— de plus;
+3 840.—
+9.— de plus;
+4 317.—
+10.— de plus;
+4 677.—
+11.— de plus;
+4 875.—
+12.— de plus;
+5 091.—
+13.— de plus;
+97 014.—
+11.50 de plus.
 
 3 Les montants d’impôt inférieurs à 25 francs ne sont pas perçus.
 
+87
+
+642.11
 Art. 215
+
+Impôts
 
 Compensation des effets de la progression à froid
 
@@ -5691,7 +5819,7 @@ aux 100 francs supérieurs ou inférieurs.
 
 mation a augmenté de 7 % depuis l’entrée en vigueur de la présente loi ou depuis la
 dernière adaptation. Est déterminant l’indice en vigueur une année avant le début de
-la période fiscale.153
+la période fiscale.173
 3 Le Conseil fédéral informe l’Assemblée fédérale de l’adaptation qu’il a décidée.
 
 Art. 216
@@ -5721,20 +5849,7 @@ l’art. 4 à la fin de la période fiscale (art. 209) ou de l’assujettissemen
 2 Lorsque les conditions d’assujettissement mentionnées à l’art. 4 sont réalisées dans
 
 plusieurs cantons, l’impôt est perçu par le canton où se trouvent les éléments imposables les plus importants.
-
-153
-
-84
-
-Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 15 déc. 2000 sur la coordination
-et la simplification des procédures de taxation des impôts directs dans les rapports
-intercantonaux (RO 2001 1050; FF 2000 3587).
-
-Impôt fédéral direct
-
-Art. 218154
-
-642.11
+Art. 218174
 
 Modification de l’imposition dans le temps
 
@@ -5742,6 +5857,20 @@ Modification de l’imposition dans le temps
 
 la taxation relative à l’impôt sur le revenu des personnes physiques est régie par le
 nouveau droit.
+173
+
+Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 15 déc. 2000 sur la coordination
+et la simplification des procédures de taxation des impôts directs dans les rapports
+intercantonaux (RO 2001 1050; FF 2000 3587).
+174 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 1308; FF 1998 4325 4348).
+
+88
+
+Impôt fédéral direct
+
+642.11
+
 2 Les revenus extraordinaires réalisés durant les années n-1 et n-2 ou lors d’un exer-
 
 cice clos au cours de ces années sont soumis à un impôt annuel entier pour l’année
@@ -5784,7 +5913,7 @@ pris en compte.
 
 6 Les autorités fiscales cantonales déterminent le revenu provenant d’une activité
 
-lucrative indépendante conformément à l’art. 9, al. 2, LAVS155 pour les années n-1
+lucrative indépendante conformément à l’art. 9, al. 2, LAVS175 pour les années n-1
 et n-2 et communiquent ce revenu aux caisses de compensation.
 7 En cas de modification de l’imposition dans le temps en vertu de l’art. 41, les al. 1
 à 6 sont applicables pour la première fois à compter du 1er janvier 1999.
@@ -5796,18 +5925,7 @@ Uniformisation de l’imposition dans le temps
 A l’expiration d’un délai de huit ans après l’entrée en vigueur de la présente loi, le
 Conseil fédéral fait rapport à l’Assemblée fédérale et propose l’uniformisation du
 calcul de l’impôt dans le temps.
-154
-
-Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1308; FF 1998 4325 4348).
-155 RS 831.10
-
-85
-
-642.11
 Art. 220
-
-Impôts
 
 Dispositions d’exécution
 
@@ -5815,11 +5933,28 @@ Dispositions d’exécution
 
 tions arrêtées aux art. 209 à 218. Il règle en particulier les problèmes qui se posent
 dans les rapports entre les cantons appliquant une réglementation différente en ce
+
+175
+
+RS 831.10
+
+89
+
+642.11
+
+Impôts
+
 qui concerne le calcul dans le temps (changement de domicile, indépendants possédant des établissements stables dans plusieurs cantons et autres situations similaires).
 2 Le Conseil fédéral veille à ce que la charge fiscale soit équilibrée dans les cantons,
 
 quel que soit le système d’imposition dans le temps. A cette fin, en cas de différences disproportionnées par rapport au système de taxation bisannuelle praenumerando, il corrige les déductions prévues aux art. 212 et 213 ainsi que les barèmes de
 l’art. 214.
+Art. 220a176
+
+Disposition transitoire de la modification du 20 mars 2008
+
+Les dispositions sur le rappel d’impôt de l’ancien droit s’appliquent aux successions
+ouvertes avant l’entrée en vigueur de la modification du 20 mars 2008.
 
 Titre 5
 
@@ -5830,21 +5965,29 @@ Art. 221
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 La suppression de sa base constitutionnelle emporte son abrogation.
 
-Art. 222156
-Date de l’entrée en vigueur: 1er janvier 1995157
+Art. 222177
+Date de l’entrée en vigueur: 1er janvier 1995178
 
-Dispositions finales de la modification du 8 octobre 2004158
-1 Les amendes au sens de l’art. 179159 ne sont plus exécutoires et les autorités fisca-
+Dispositions finales de la modification du 8 octobre 2004179
+1 Les amendes au sens de l’art. 179180 ne sont plus exécutoires et les autorités fisca-
 
 les ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
 2 Les personnes concernées peuvent exiger que les inscriptions relatives à ces amendes soient radiées du registre des poursuites.
 
-156
+176
 
+177
+178
+179
+180
+
+90
+
+Introduit par le ch. I 1 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt
+en cas de succession et sur l’introduction de la dénonciation spontanée non punissable,
+en vigueur depuis le 1er janv. 2010 (RO 2008 4453 4459; FF 2006 8347).
 Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés (RO 1998 669; FF 1997 II 1058).
-157 ACF du 3 juin 1991 (RO 1991 1254).
-158 RO 2005 1051; FF 2004 1315 1329
-159 RO 1991 1184
-
-86
+ACF du 3 juin 1991 (RO 1991 1254).
+RO 2005 1051; FF 2004 1315 1329
+RO 1991 1184
