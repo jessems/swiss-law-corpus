@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2007-09-01"
-source: "https://zh.odat.ch/cc/172.1-058.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/172.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -106,7 +106,11 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 ###### § 10 Konstituierung und Amtsantritt
 
-Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. Sie treten damit ihr Amt an.
+<sup>1</sup> Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. Sie treten damit ihr Amt an.
+
+<sup>2</sup> Nach einer Erneuerungswahl konstituiert sich der Regierungsrat vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.[^4]
+
+<sup>3</sup> Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der Regierungsrat definitiv.[^4]
 
 ###### § 11 Kollegium und Direktionen
 
@@ -166,7 +170,7 @@ Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des
 
 <sup>1</sup> Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber treten bei der Beratung und Beschlussfassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz haben, vor dem Regierungsrat angefochten werden.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^4].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^5].
 
 ###### § 19 Ausschluss der Öffentlichkeit
 
@@ -324,7 +328,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
 
-<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^5].
+<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^6].
 
 <sup>3</sup> Er beachtet dabei insbesondere folgende Kriterien:
 
@@ -346,7 +350,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders geregelte Zuständigkeiten.
 
-<sup>2</sup> Im Rahmen der Verordnung[^5] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+<sup>2</sup> Im Rahmen der Verordnung[^6] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
 
 ###### § 41 Generalsekretariat
 
@@ -392,7 +396,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständi
 
 <sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^6] keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^7] keine abweichenden Bestimmungen enthält.
 
 # Dritter Teil: Übergangs- und Schlussbestimmungen
 
@@ -414,15 +418,16 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Kantonsratsgesetz vom 5. April 1981[^7]: . . .[^8]
-- b. Das Planungs- und Baugesetz vom 7. September 1975[^9]: . . .[^8]
+- a. Das Kantonsratsgesetz vom 5. April 1981[^8]: . . .[^9]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^10]: . . .[^9]
 
 [^1]: OS 60, 334.
 [^2]: Inkrafttreten: 1. September 2007 (OS 62, 272). § 48 lit. b in Kraft seit 1. Januar 2006 (OS 60, 344).
 [^3]: ABl 2004, 41.
-[^4]: LS 175.2.
-[^5]: LS 172.11.
-[^6]: LS 173.1.
-[^7]: LS 171.1.
-[^8]: Text siehe OS 60, 334.
-[^9]: LS 700.1.
+[^4]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^5]: LS 175.2.
+[^6]: LS 172.11.
+[^7]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
+[^8]: LS 171.1.
+[^9]: Text siehe OS 60, 334.
+[^10]: LS 700.1.
