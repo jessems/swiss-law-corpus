@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Loi du 20 mars 1998 sur les Chemins de fer fédéraux (LCFF)"
 short: "LCFF"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20050101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur les Chemins de fer fédéraux
 742.31
 
 (LCFF)
-du 20 mars 1998 (Etat le 25 octobre 2005)
+du 20 mars 1998 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 26 de la constitution1,
 vu le message du Conseil fédéral du 13 novembre 19962,
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Objet
@@ -33,19 +36,20 @@ Art. 2
 
 Raison sociale, forme juridique et siège
 
-1 Une société anonyme de droit public sise à Berne, est constituée sous la raison so-
+1 Une société anonyme de droit public sise à Berne, est constituée sous la raison
 
-ciale «Schweizerische Bundesbahnen SBB, Chemins de fer fédéraux CFF, Ferrovie
-federali svizzere FFS».
+sociale «Schweizerische Bundesbahnen SBB, Chemins de fer fédéraux CFF, Ferrovie federali svizzere FFS».
 2 Elle est inscrite au registre du commerce.
+3 Les CFF sont une entreprise ferroviaire au sens de l’art. 1, al. 2, de la loi fédérale
 
+du 20 décembre 1957 sur les chemins de fer3.4
 Art. 3
 
 But et principes de gestion
 
-1 La tâche essentielle des CFF est d’offrir des prestations de transports publics, no-
+1 La tâche essentielle des CFF est d’offrir des prestations de transports publics,
 
-tamment dans le domaine de l’infrastructure, du trafic voyageurs régional ou à
+notamment dans le domaine de l’infrastructure, du trafic voyageurs régional ou à
 grande distance, et du trafic marchandises et les secteurs annexes.
 2 Les CFF peuvent accomplir tous les actes juridiques qui sont directement ou indi-
 
@@ -53,15 +57,16 @@ rectement liés au but de l’entreprise, ou qui sont propres à le promouvoir. 
 notamment fonder des sociétés, prendre des participations ou coopérer d’une autre
 manière avec des tiers. Ils peuvent acquérir, gérer et aliéner des immeubles et des
 installations.
-3 La gestion des CFF obéit aux principes de l’économie d’entreprise. Les CFF main-
-
-tiennent l’infrastructure en bon état et l’adaptent aux exigences du trafic et aux progrès de la technique.
-
 RO 1998 2847
 1
 [RS 1 3]
 2
 FF 1997 I 853
+3
+RS 742.101
+4
+Introduit par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
 
 1
 
@@ -69,30 +74,14 @@ FF 1997 I 853
 
 Chemins de fer
 
+3 La gestion des CFF obéit aux principes de l’économie d’entreprise. Les CFF main-
+
+tiennent l’infrastructure en bon état et l’adaptent aux exigences du trafic et aux progrès de la technique.
 4 S’agissant d’investissements et de prestations qui ne répondent pas à ces critères, il
 
 incombe aux tiers qui y sont particulièrement intéressés et qui les demandent d’y
 participer dans une juste mesure.
-Art. 4
-
-Infrastructure
-
-1 Les CFF ne sont pas tenus d’être titulaires d’une concession au sens de l’art. 5 de
-
-la loi fédérale du 20 décembre 1957 sur les chemins de fer3.
-2 Ils ont l’obligation de permettre aux entreprises de transport qui ont obtenu l’accès
-au réseau d’accéder sans discrimination à l’infrastructure, conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer.
-3 La construction et l’acquisition de nouveaux tronçons ferroviaires sont soumises à
-
-l’approbation de l’Assemblée fédérale.
-4 Le Conseil fédéral statue sur la fermeture, l’aliénation et l’affermage des tronçons.
-
-Art. 5
-
-Transport régulier de voyageurs
-
-Le droit de transporter régulièrement des voyageurs est conféré aux CFF en vertu de
-l’art. 4 de la loi fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport par route4.
+Art. 4 et 55
 
 Chapitre 2
 
@@ -116,29 +105,38 @@ Chapitre 3
 
 Convention sur les prestations et plafond des dépenses
 
+Art. 7a6
+
+Objectifs stratégiques
+
+Tous les quatre ans, le Conseil fédéral fixe les objectifs stratégiques des CFF sur la
+base d’une convention sur les prestations.
 Art. 8
 1 Tous les quatre ans, le Conseil fédéral définit les objectifs élaborés en collabora-
 
 tion avec les CFF dans une convention sur les prestations; les cantons sont entendus
 lors de l’élaboration de cette convention.
-3
-4
+2 Il soumet la convention sur les prestations, conjointement avec un rapport des CFF
+
+sur la période en cours, à l’approbation de l’Assemblée fédérale.
+3 Si des raisons importantes et imprévisibles le justifient, le Conseil fédéral peut
+
+modifier la convention sur les prestations pendant sa période de validité.
+
+5
+6
 
 2
 
-RS 742.101
-RS 744.10
+Abrogés par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+Introduit par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
 
 Chemins de fer fédéraux – Loi
 
 742.31
 
-2 Il soumet la convention sur les prestations, conjointement avec un rapport des CFF
-
-sur la période en cours, à l’approbation de l’Assemblée fédérale.
-3 Si des raisons importantes et imprévisibles le justifient, le Conseil fédéral peut mo-
-
-difier la convention sur les prestations pendant sa période de validité.
 4 L’Assemblée fédérale fixe, en fonction de la convention de prestations et pour la
 
 même période de quatre ans, un plafond de dépenses pour la gestion financière des
@@ -149,7 +147,7 @@ Confédération.
 tout à maintenir l’infrastructure en bon état et à adapter celle-ci aux besoins du trafic
 ainsi qu’aux progrès de la technique. Les investissements plus ambitieux peuvent
 être assurés par les financements spéciaux de la Confédération et des cantons ou
-peuvent être réglementés expressément dans la convention sur les prestations.5
+peuvent être réglementés expressément dans la convention sur les prestations.7
 
 Chapitre 4
 
@@ -159,14 +157,15 @@ Art. 9
 
 Organes
 
-Les organes des CFF sont l’assemblée générale, le conseil d’administration, la direction générale et l’organe de révision.
+Les organes des CFF sont l’assemblée générale, le conseil d’administration, la
+direction générale et l’organe de révision.
 Art. 10
 
 Assemblée générale
 
 1 Les attributions de l’assemblée générale sont régies par les dispositions du code
 
-des obligations6 sur la société anonyme.
+des obligations8 sur la société anonyme.
 2 Tant que la Confédération est l’unique actionnaire, le Conseil fédéral exerce les
 
 pouvoirs de l’assemblée générale.
@@ -180,15 +179,22 @@ Conseil d’administration
 1 Sauf disposition contraire de la présente loi, le conseil d’administration exerce les
 
 attributions inaliénables et intransmissibles définies à l’art. 716a, al. 1, du code des
-obligations7.
+obligations9.
 2 Les membres du conseil d’administration ne sont pas tenus d’être actionnaires.
 3 Le personnel de l’entreprise doit être représenté de manière appropriée au sein du
 
 conseil d’administration.
+Art. 12
 
-5
-6
+Gestion de l’entreprise
+
+1 Le conseil d’administration édicte un règlement d’organisation, par lequel il délè-
+
+gue la gestion de l’entreprise à la direction générale. Le règlement d’organisation
+fixe les modalités de la gestion, détermine les postes nécessaires, en définit les attributions et règle l’obligation de faire rapport ainsi que la représentation des CFF.
 7
+8
+9
 
 Introduit par le ch. I de la LF du 17 juin 2005, en vigueur depuis le 1er janv. 2005
 (RO 2005 4777; FF 2004 4977).
@@ -198,16 +204,9 @@ RS 220
 3
 
 742.31
-Art. 12
 
 Chemins de fer
 
-Gestion de l’entreprise
-
-1 Le conseil d’administration édicte un règlement d’organisation, par lequel il délè-
-
-gue la gestion de l’entreprise à la direction générale. Le règlement d’organisation
-fixe les modalités de la gestion, détermine les postes nécessaires, en définit les attributions et règle l’obligation de faire rapport ainsi que la représentation des CFF.
 2 La direction générale peut déléguer le pouvoir de représentation à d’autres person-
 
 nes.
@@ -218,13 +217,13 @@ Organe de révision
 1 L’assemblée générale nomme un organe de révision.
 2 Les tâches de l’organe de révision sont déterminées par les art. 728 ss du code des
 
-obligations8.
+obligations10.
 Art. 14
 
 Responsabilité
 
 La responsabilité des membres du conseil d’administration, de la direction générale
-des CFF et de l’organe de révision est régie par les art. 752 ss du code des obligations9.
+des CFF et de l’organe de révision est régie par les art. 752 ss du code des obligations11.
 
 Chapitre 5
 
@@ -240,7 +239,7 @@ Rapports de service
 2 Le Conseil fédéral peut autoriser les CFF à modifier ou à compléter les rapports de
 
 service dans des conventions collectives de travail.
-3 La conclusion de contrats régis par le code des obligations10 est autorisée dans les
+3 La conclusion de contrats régis par le code des obligations12 est autorisée dans les
 
 cas où elle se justifie.
 Art. 16
@@ -253,10 +252,12 @@ Prévoyance professionnelle
 revêtir la forme juridique d’une fondation ou d’une coopérative ou être administrée
 comme un établissement de droit public. Moyennant l’approbation du Conseil fédéral, elle peut s’affilier à une autre caisse de pension.
 3 Après une période transitoire de six ans à compter de l’entrée en vigueur de la présente loi, le principe de l’établissement du bilan en caisse fermée doit être respecté.
+La Confédération garantit jusqu’à l’échéance de la période transitoire un versement
+des prestations conforme au règlement.
 
-8
-9
 10
+11
+12
 
 4
 
@@ -268,44 +269,18 @@ Chemins de fer fédéraux – Loi
 
 742.31
 
-La Confédération garantit jusqu’à l’échéance de la période transitoire un versement
-des prestations conforme au règlement.
-4 La Confédération prend à sa charge jusqu’à six ans au plus après l’entrée en vi-
+4 La Confédération prend à sa charge jusqu’à six ans au plus après l’entrée en
 
-gueur de la présente loi le découvert accumulé jusqu’à la fin de 1997 par les CFF
-auprès de la caisse de pensions et de secours. La charge supplémentaire qui en résulte pour la Confédération est portée au débit de son compte capital et amortie par
+vigueur de la présente loi le découvert accumulé jusqu’à la fin de 1997 par les CFF
+auprès de la caisse de pensions et de secours. La charge supplémentaire qui en
+résulte pour la Confédération est portée au débit de son compte capital et amortie par
 le compte de résultats des années suivantes.
 
 Chapitre 6
 
 Comptabilité
 
-Art. 17
-
-Comptes
-
-1 Les CFF tiennent une comptabilité distincte pour le secteur de l’infrastructure et
-
-pour celui des transports.
-2 La comptabilité est soumise à l’approbation du Conseil fédéral. Celui-ci détermine
-
-l’emploi du bénéfice.
-Art. 18
-
-Budget
-
-1 Les CFF établissent chaque année un budget dans lequel le secteur de l’infra-
-
-structure est séparé de celui des transports.
-2 Le budget est soumis à l’approbation du Conseil fédéral.
-
-Art. 19
-
-Etablissement des comptes
-
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (département) édicte les dispositions d’exécution concernant
-l’établissement des comptes.
+Art. 17 à 1913
 Art. 20
 
 Financement des investissements
@@ -322,26 +297,17 @@ par des contributions à fonds perdu à hauteur du montant des amortissements.
 sont financés par des prêts remboursables, intégralement rémunérés, accordés par la
 Confédération. D’entente avec l’Administration fédérale des finances, les CFF
 peuvent utiliser d’autres modalités de financement, dans les cas où de telles modalités peuvent se révéler économiquement plus avantageuses.
+4 La
 
-5
+convention sur les prestations fixe le montant maximal autorisé pour les
+emprunts auprès de la Confédération. Elle définit également si et dans quelle mesure
+les prêts conditionnellement remboursables de la Confédération peuvent être remboursés à l’aide de fonds d’amortissements non réinvestis.14
 
-742.31
-
-Chemins de fer
-
-4 La convention sur les prestations fixe le montant maximal autorisé pour les em-
-
-prunts auprès de la Confédération. Elle définit également si et dans quelle mesure les
-prêts conditionnellement remboursables de la Confédération peuvent être remboursés à l’aide de fonds d’amortissements non réinvestis. 11
 Art. 21
 
-Exonération fiscale et dispense de l’obligation de s’assurer
+Dispense de l’obligation de s’assurer15
 
-1 Dans le cadre de leurs activités de fournisseurs de l’infrastructure et d’entreprise de
-
-transports, les CFF sont exempts de tout impôt cantonal ou communal. Cette exonération s’étend aux services accessoires et auxiliaires entrant dans le champ d’activité
-d’une entreprise de transports, tels que les usines électriques, les ateliers et les entrepôts, mais ne concerne pas les immeubles qui ne sont pas nécessaires à
-l’exploitation.
+1 …16
 2 Les
 
 CFF ne sont pas soumis aux dispositions cantonales et communales sur
@@ -350,19 +316,44 @@ l’assurance obligatoire.
 3 L’indemnité
 
 à verser en vertu de la loi fédérale du 22 décembre 1916 sur
-l’utilisation des forces hydrauliques12 est réservée.
+l’utilisation des forces hydrauliques17 est réservée.
+
+13
+14
+15
+
+16
+17
+
+Abrogés par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2005, en vigueur depuis
+le 1er janv. 2005 (RO 2005 4777; FF 2004 4977).
+Nouvelle teneur selon le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+Abrogé par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, avec
+effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+RS 721.80
+
+5
+
+742.31
+
+Chemins de fer
 
 Chapitre 7
 
 Droit applicable
 
-Art. 22
+Art. 2218
 1 Sauf disposition contraire de la présente loi, les dispositions du code des obliga-
 
-tions13 sur la société anonyme s’appliquent par analogie aux CFF.
-2 Si la présente loi ou les ordonnances qui en découlent ne prévoient pas de disposi-
+tions19 sur les sociétés anonymes ainsi que la loi du 3 octobre 2003 sur la fusion20, à
+l’exception de ses art. 99 à 101, sont applicables par analogie aux CFF.
+2 Sauf disposition contraire de la présente loi, la législation ferroviaire s’applique
 
-tion contraire, la législation ferroviaire s’applique aussi aux CFF.
+aussi aux CFF.
 
 Chapitre 8
 
@@ -383,21 +374,8 @@ société anonyme de droit public.
 2 En vue de l’entrée en vigueur de la présente loi, les mesures suivantes sont prises:
 
 a.
-11
-12
-13
-
-6
 
 le Conseil fédéral arrête le bilan d’ouverture des CFF;
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2005, en vigueur depuis
-le 1er janv. 2005 (RO 2005 4777; FF 2004 4977).
-RS 721.80
-RS 220
-
-Chemins de fer fédéraux – Loi
-
-742.31
 
 b.
 
@@ -425,7 +403,25 @@ les rapports de service actuels.
 5 Les CFF sont exonérés de la taxe d’émission relative au capital-actions du bilan de
 
 fondation.
+
+18
+
+19
+20
+
+6
+
+Nouvelle teneur selon le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+RS 220
+RS 221.301
+
+Chemins de fer fédéraux – Loi
+
 Art. 25
+
+742.31
 
 Personnalité juridique
 
@@ -437,7 +433,7 @@ Reprise de l’actif et du passif
 
 1 Dès l’entrée en vigueur de la présente loi, les CFF reprennent l’actif et le passif de
 
-l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux14.
+l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux21.
 2 Les mutations au registre foncier des droits de propriété immobilière et des autres
 
 droits réels transférés aux CFF ou aux sociétés qu’ils ont désignées et dans lesquelles ils détiennent la majorité sont effectuées conformément à l’annonce qui en est
@@ -449,13 +445,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 1er janvier 1999
+Date de l’entrée en vigueur: 22 1er janvier 1999
 Art. 16: 1er décembre 1998
 
-14
-15
+21
+22
 
-RS 742.30
+[RO 1998 2845. RO 2008 3437 ch.I 13]
 ACF du 25 nov. 1998 (RO 1998 2853).
 
 7
@@ -467,76 +463,93 @@ Chemins de fer
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux16
+1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux23
 Abrogée
 
-2. Le statut des fonctionnaires du 30 juin 192717 est modifié comme suit:
+2. Le statut des fonctionnaires du 30 juin 192724 est modifié comme suit:
 Art. 62b
-...
+…
 
-3. La loi fédérale sur l’organisation judiciaire du 16 décembre 194318
+3. La loi fédérale sur l’organisation judiciaire du 16 décembre 194325
 est modifiée comme suit:
 Art. 119, al. 1
-...
+…
 
-4. La loi du 9 octobre 1992 sur la statistique fédérale19 est modifiée
+4. La loi du 9 octobre 1992 sur la statistique fédérale26 est modifiée
 comme suit:
 Art. 2, al. 1, let. b
-...
+…
+23
+24
+25
 
-5. La loi fédérale du 6 octobre 1989 sur les finances de la
-Confédération20 est modifiée comme suit:
-Art. 1, al. 2
-Abrogé
-
-16
-17
-18
-19
-20
+26
 
 8
 
 [RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69,
 1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017]
-RS 172.221.10. A l’exception des art. 6 al. 3, 14a et 36 al. 2 ce statut est abrogé.
-RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1].
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1].
 RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 611.0
 
 Chemins de fer fédéraux – Loi
 
 742.31
 
-6. La loi fédérale du 27 juin 1973 sur les droits de timbre21 est modifiée
+5. La loi fédérale du 6 octobre 1989 sur les finances de la
+Confédération27 est modifiée comme suit:
+Art. 1, al. 2
+Abrogé
+
+6. La loi fédérale du 27 juin 1973 sur les droits de timbre28 est modifiée
 comme suit:
 Art. 6, al. 1, let. c
-...
+…
 
-7. La loi du 23 décembre 1953 sur la Banque nationale22 est modifiée
+7. La loi du 23 décembre 1953 sur la Banque nationale29 est modifiée
 comme suit:
 Art. 53, al. 4
-...
+…
 
-8. La loi du 23 mars 1962 sur les rapports entre les conseils23 est
+8. La loi du 23 mars 1962 sur les rapports entre les conseils30 est
 modifiée comme suit:
 Art. 45, al. 1
-...
+…
 
 9. La loi fédérale du 4 octobre 1974 instituant des mesures destinées
-à améliorer les finances fédérales24 est modifiée comme suit:
+à améliorer les finances fédérales31 est modifiée comme suit:
 Art. 2, al. 1
-...
+…
+27
 
-21
-22
-23
-24
+28
+29
+30
+31
 
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64].
 RS 641.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 2000 1144 annexe ch. 4.
 RO 2004 1985 annexe ch. I 2]
-RS 171.11. A l’exception de l’art. 8septies, cette loi est abrogée.
+[RO 1962 811, 1984 768, 1989 257, 1984 768, 1985 452, 1987 600 art. 16 ch. 3,
+1990 1642, 1992 2344, 2000 273, 2003 3543 annexe ch. I 3].
 RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 9
