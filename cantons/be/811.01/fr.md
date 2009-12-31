@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/105868/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -153,25 +153,7 @@ de mettre à la disposition de la Direction de la santé publique et de la prév
 planification et à l'évaluation. Lorsque les institutions non subventionnées fournissent spontanément les
 informations nécessaires, elles peuvent recevoir une indemnité appropriée pour le travail effectué.
 Art. 11
-3. Tâches du préfet ou de la préfète [Teneur du 6. 2. 2001]
-Le préfet ou la préfète [Teneur du 6. 2. 2001]
-a
-
-surveille l'activité des communes de son district dans le domaine de la santé publique;
-
-b
-
-... [Abrogée le 6. 2. 2001]
-
-c
-
-... [Abrogée le 6. 2. 2001]
-
-d
-
-tranche les différends qui sont de sa compétence en vertu des dispositions figurant dans la VIe
-partie de la présente loi.
-
+... [Abrogé le 28. 3. 2006]
 Art. 12
 4. Tâches des communes
 1 Les communes sont chargées des tâches relevant des soins de la santé publique et de la police
@@ -228,6 +210,7 @@ Art. 15 [Teneur du 6. 2. 2001]
 
 qualité des soins médicaux doit requérir l'autorisation au service compétent de la Direction de la santé
 publique et de la prévoyance sociale.
+
 2 Le Conseil-exécutif désigne les activités ou professions qui requièrent une autorisation.
 
 Art. 15a [Introduit le 6. 2. 2001]
@@ -304,7 +287,6 @@ d'exploiter au service compétent de la Direction de la santé publique et de la
 de qualité.
 Art. 16a [Introduit le 6. 2. 2001]
 3.2 Exceptions
-
 Les entreprises titulaires d'une autorisation d'exploiter en vertu de la législation sur les hôpitaux ou les
 œuvres sociales ou d'autres dispositions spéciales cantonales ou fédérales sont dispensées d'une
 autorisation au sens de la présente loi.
@@ -383,7 +365,6 @@ de la Direction de la santé publique et de la prévoyance sociale.
 
 de prescription plus longs prévus par le droit pénal s'appliquent à la mesure de surveillance.
 Art. 19 [Teneur du 6. 2. 2001]
-
 5. Libre exercice
 5.1 Principe et limites
 1 Les activités sanitaires non soumises à autorisation au sens de l'article 15 peuvent en principe être
@@ -453,7 +434,6 @@ responsabilité, les professionnels de la santé doivent veiller à ce qu'elles 
 définis ci-après.
 Art. 23 [Teneur du 6. 2. 2001]
 2. Domaine de compétence, liberté de conscience
-
 1 Les professionnels de la santé sont autorisés à offrir ou à fournir des prestations uniquement s'ils
 
 possèdent la formation et l'expérience requises.
@@ -461,6 +441,7 @@ possèdent la formation et l'expérience requises.
 
 doivent engager leur patient ou leur patiente à solliciter l'aide d'un professionnel ou d'une professionnelle
 de la santé compétent(e) en la matière.
+
 2 Les professionnels de la santé peuvent refuser de s'associer à un traitement contraire à leurs
 
 convictions éthiques ou religieuses, sauf si le traitement est nécessaire pour écarter un danger grave et
@@ -521,7 +502,6 @@ patients et patientes dans le cadre de leur traitement et toutes les observation
 
 Direction de la santé publique et de la prévoyance sociale les autorisent à donner des renseignements ou
 lorsqu'une disposition légale prévoit un droit ou une obligation d'informer.
-
 Art. 28 [Teneur du 6. 2. 2001]
 7. Droit et obligation d'informer
 1 Les professionnels de la santé sont tenus de déclarer immédiatement aux autorités compétentes de
@@ -594,11 +574,11 @@ Art. 30b [Introduit le 6. 2. 2001]
 1 L'obligation de participer au service des urgences disparaît si, pour de justes motifs, les organisateurs
 
 du service en ont libéré une personne à sa demande ou l'en ont exclue.
-
 2 Les personnes dispensées ou exclues du service des urgences peuvent être obligées d'y participer
 
 ultérieurement si le motif de la dispense ou de l'exclusion devient caduc ou si cela s'avère nécessaire pour
 assurer l'assistance médicale.
+
 3 Les professionnels de la santé dispensés ou exclus du service des urgences peuvent être contraints de
 
 verser une indemnité. Celle-ci ne doit pas dépasser les coûts proportionnels occasionnés par le service,
@@ -667,11 +647,11 @@ au choix, à la composition, aux tâches et au mode de travail de la Commission 
 d'éthique.
 
 Art. 35 [Teneur du 6. 2. 2001]
-
 13. Autopsie
 1 Une autopsie peut être pratiquée à condition que la personne décédée, sa famille ou ses proches aient
 
 donné leur consentement exprès.
+
 2 Il est possible d'effectuer le prélèvement d'un organe pour garantir le diagnostic si les personnes
 
 directement concernées n'en ont pas décidé autrement.
@@ -738,6 +718,7 @@ sur les autres traitements envisageables.
 3 Les informations doivent être fournies au patient ou à la patiente avec tous les égards requis lorsqu'il est
 
 probable qu'elles perturberont par trop ce dernier ou cette dernière ou qu'elles nuiront à l'évolution de la
+
 maladie. Elles peuvent exceptionnellement être différées si une action immédiate s'impose. Dans ce cas,
 le patient ou la patiente doit être informé(e) sitôt que son état le permet.
 Art. 39a [Introduit le 6. 2. 2001]
@@ -799,10 +780,10 @@ discernement.
 lorsqu'il ou elle apprend que le patient ou la patiente a changé d'avis.
 Art. 40c [Introduit le 6. 2. 2001]
 4. Dispositions d'exécution
-
 Le Conseil-exécutif édicte des dispositions d'exécution concernant les droits et les devoirs des patients.
 2. Mesures médicales de contrainte [Introduit le 6. 2. 2001]
 Art. 41 [Teneur du 6. 2. 2001]
+
 1. Champ d'application, principe
 1 Les dispositions sur les mesures médicales de contrainte ci-après s'appliquent aux personnes placées
 
@@ -865,10 +846,10 @@ Art. 41e [Introduit le 6. 2. 2001]
 6. Dispositions d'exécution
 Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution requises pour ordonner,
 exécuter et lever les mesures médicales de contrainte.
-
 IV. Aspects financiers [Teneur du 6. 2. 2001]
 Art. 42
 Frais de la police sanitaire et de l'administration
+
 L'Etat et les communes assument les frais occasionnés par l'application de la présente loi en matière de
 police sanitaire et d'administration.
 Art. 43
@@ -922,12 +903,12 @@ Art. 48 [Teneur du 14. 12. 2004]
 Celui qui enfreint d’autres dispositions de la présente loi ou des actes législatifs s’y rapportant est puni de
 l’amende. Les infractions graves ou répétées peuvent être punies d’une amende de 50 000 francs au plus.
 Art. 49
-
 2.3 Infractions commises dans une entreprise par un mandataire
 1 Lorsqu'une infraction est commise dans la gestion d'une personne morale, d'une société en nom collectif
 
 ou en commandite, d'une entreprise individuelle ou d'une collectivité sans personnalité juridique ou de
 quelque autre manière dans l'exercice d'une activité pour un tiers, les dispositions pénales sont
+
 applicables aux personnes physiques qui ont commis l'acte.
 2 Le chef d'entreprise, l'employeur, le mandant ou le représenté qui, intentionnellement ou par négligence
 
@@ -983,9 +964,9 @@ supplémentaire entraîne la suppression des conditions ayant déterminé l'auto
 pharmacie privée existante, le médecin a le droit de maintenir cette dernière pendant 10 ans au plus.
 3. Dispositions finales
 Art. 53
-
 Entrée en vigueur
 Le Conseil-exécutif fixe la date de l'entrée en vigueur [ACE no 4718 du 19 décembre 1984:
+
 1. La loi sur la santé publique entre en vigueur le 1er janvier 1985, sous réserve du point 2.
 2. Les dispositions relatives aux ergothérapeutes (art. 38, lit. d), aux diététiciens (art. 38, lit. e), aux
 chefs de laboratoires médicaux, autorisation d'exploiter comprise (art. 17 et art. 38, lit.h) et aux
@@ -1031,10 +1012,10 @@ vigueur dès le 1. 8. 2001
 6.2.2001 L
 ROB 01–83; en vigueur dès le 1. 1. 2002
 Dispositions transitoires
-
 1. Les dispositions de la présente loi et de ses textes d'exécution valables pour les médecins
 s'appliquent par analogie aux vétérinaires, aussi longtemps que ces derniers ne seront pas
 soumis à une législation spéciale du canton ou de la Confédération.
+
 2. Les autorisations délivrées avant l'entrée en vigueur de la présente loi gardent leur validité. Sont
 réservées
 a
@@ -1051,6 +1032,10 @@ d'ordonnance.
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 28.11.2006 L
 ROB 07–51; en vigueur dès le 1. 7. 2007
 31.3.2008 L
