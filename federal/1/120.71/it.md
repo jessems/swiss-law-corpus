@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Ordinanza del 24 ottobre 2007 sull'organizzazione della condotta in materia di politica di sicurezza del Consiglio federale"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di politica di sicurezza del Consiglio federale
 
 120.71
 
-del 24 ottobre 2007 (Stato 1° gennaio 2009)
+del 24 ottobre 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 della legge federale del 21 marzo 19971 sulle misure
@@ -107,12 +107,9 @@ a.
 valuta la situazione rilevante in materia di sicurezza e definisce le misure
 necessarie negli ambiti di competenza del DFAE, del DFGP e del DDPS;
 
-b.
-
-coordina mandati specifici e interdipartimentali, a breve e medio termine,
-rilevanti per la sicurezza della Svizzera, assegnati ai servizi d’informazione e
-alla Segreteria politica del DFAE;
-
+b.5 coordina mandati specifici e interdipartimentali, a breve e medio termine,
+rilevanti per la sicurezza della Svizzera, assegnati al Servizio delle attività
+informative della Confederazione e alla Segreteria politica del DFAE;
 c.
 
 prende atto delle pianificazioni preventive per la gestione di situazioni di
@@ -133,7 +130,12 @@ materia di sicurezza (ODSic) per la gestione di gravi situazioni di crisi.
 
 della GSic. Richiedono l’approvazione del capo del Dipartimento competente.
 
+5
+
 2
+
+Nuovo testo giusta il n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Organizzazione della condotta in materia
 di politica di sicurezza del Consiglio federale
@@ -197,8 +199,7 @@ gestisce i segretariati della GSic e dell’ODSic;
 
 h.
 
-assiste i Dipartimenti rappresentati in seno alla GSic nella preparazione di
-affari interdipartimentali relativi ai servizi d’informazione;
+...6
 
 i.
 
@@ -217,6 +218,11 @@ Organo direttivo in materia di sicurezza
 politica di sicurezza e alla consulenza a favore della GSic.
 2 L’ODSic consta di membri permanenti e non permanenti.
 
+6
+
+Abrogata dal n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative
+della Confederazione, con effetto dal 1° gen. 2010 (RS 121.1).
+
 3
 
 120.71
@@ -231,15 +237,15 @@ il portavoce del Consiglio federale;
 
 b.
 
-il segretario di Stato del DFAE;
+il direttore dell’Ufficio federale di polizia ;
 
 c.
 
-il capo della Segreteria politica del DFAE;
+il segretario di Stato del DFAE;
 
 d.
 
-il direttore dell’Ufficio federale di polizia;
+il capo della Segreteria politica del DFAE;
 
 e.
 
@@ -249,14 +255,17 @@ f.
 
 il direttore dell’Ufficio federale della migrazione;
 
-g.5 il direttore del Servizio di analisi e prevenzione;
+g.
+
+il capo dello Stato maggiore della GSic;
+
 h.
 
-il direttore della Direzione della politica di sicurezza;
+l’ambasciatore del settore della politica di sicurezza del DDPS;
 
 i.
 
-il direttore del Servizio informazioni strategico;
+il direttore del servizio informazioni della Confederazione;
 
 j.
 
@@ -273,15 +282,13 @@ il direttore generale delle dogane;
 m. il segretario di Stato del Dipartimento federale dell’economia;
 n.
 
-una rappresentanza dello Stato maggiore del presidente della Confederazione;
+un rappresentante dello Stato maggiore del presidente della Confederazione;
 
 o.
 
-il capo dello Stato maggiore della GSic;
-
-p.
-
-una rappresentanza dei Cantoni; essa è disciplinata tra la GSic e la Conferenza dei Governi cantonali e in situazione normale comprende una delegazione di due persone. In caso di evento è adeguata alle necessità.
+una rappresentanza dei Cantoni; essa è stabilita congiuntamente dalla GSic e
+dalla Conferenza dei Governi cantonali; in situazione normale comprende
+una delegazione di due persone; in caso di evento è adeguata alle necessità.7
 
 4 Sono membri non permanenti:
 
@@ -310,12 +317,12 @@ dell’ODSic; essi stessi possono chiedere di parteciparvi.
 
 DFAE o dal direttore dell’Ufficio federale di polizia.
 
-5
+7
 
 4
 
-Nuovo testo giusta il n. 6 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Organizzazione della condotta in materia
 di politica di sicurezza del Consiglio federale
@@ -386,7 +393,7 @@ Sicurezza della Confederazione
 
 d.
 
-l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 17 ottobre 20076 concernente l’organizzazione d’intervento in caso di aumento della radioattività;
+l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 17 ottobre 20078 concernente l’organizzazione d’intervento in caso di aumento della radioattività;
 
 e.
 
@@ -439,7 +446,7 @@ rale incombono alle unità amministrative competenti.
 
 derazione e con gli altri fornitori d’informazioni della Confederazione.
 
-6
+8
 
 6
 
@@ -456,7 +463,7 @@ Obbligo d’annuncio e obbligo di dare informazioni
 
 Al capo dello Stato maggiore della GSic sono comunicate tutte le informazioni che
 questi richiede negli ambiti della sicurezza interna e della sicurezza esterna. Sono
-fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 19957 e all’articolo 17 della legge federale
+fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 19959 e all’articolo 17 della legge federale
 del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 Art. 12
 
@@ -470,13 +477,13 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-Le istruzioni del 5 luglio 20068 sull’organizzazione della condotta in materia di
+Le istruzioni del 5 luglio 200610 sull’organizzazione della condotta in materia di
 politica di sicurezza del Consiglio federale sono abrogate.
 Art. 14
 
 Modifica del diritto vigente
 
-L’ordinanza del 7 marzo 20039 sull’organizzazione del Dipartimento federale della
+L’ordinanza del 7 marzo 200311 sull’organizzazione del Dipartimento federale della
 difesa, della protezione della popolazione e dello sport è modificata come segue:
 Art. 6
 ...
@@ -486,9 +493,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 2007.
 
-7
-8
 9
+10
+11
 
 RS 510.10
 FF 2006 6123
