@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.21"
 title: "Verordnung über Verfahrenskoordination und Fristen in Bausachen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74249/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/74253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14701"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Hafenanlagen10;
 b) Konzessionsverfahren nach dem Gesetz über den Bergbau vom 7. April
 191911;
 c) Einspracheverfahren nach dem Strassengesetz vom 12. Juni 198812 und nach
-dem Wasserbaugesetz vom 23. März 196913.
+dem Wasserbaugesetz vom 17. Mai 200913.
 3 Die federführende Stelle des Kantons setzt in den Verfahren nach Art. 3 Abs. 2
 dieser Verordnung zur zügigen Abwicklung Fristen.
 2. Rechtsmittelverfahren
@@ -256,15 +256,15 @@ Art. 24: Konzessionen für die Sondernutzung
 von Strassen
 Art. 39 ff.: Genehmigungen von
 Kantonsstrassenprojekten
-11. Wasserbaugesetz vom 23. März 1969 (sGS Art. 35 ff.: Genehmigungen von
+11. Wasserbaugesetz vom 17. Mai 2009 (sGS Art. 32: Genehmigung von
 Wasserbauprojekten
-734.11)
-Art. 50: Wasserbaupolizeiliche
-Bewilligungen
+734.1)
 12. Meliorationsgesetz vom 31. März 1977
-Art. 31bis Abs. 3: Genehmigung des
 (sGS 633.1)
+
+Art. 31bis Abs. 3: Genehmigung des
 generellen Projektes bei Meliorationen
+
 13. Naturschutzverordnung vom 17. Juni 1975 Art. 3: Ausnahmebewilligungen für
 (sGS 671.1)
 Massnahmen, die Biotope vermindern,
@@ -286,7 +286,6 @@ keine Mitwirkung von
 Stellen des Kantons
 erfordert
 1.1. Wenn keine Einsprachen
-eingehen:
 
 8 Wochen
 
@@ -307,6 +306,8 @@ Gemeinde
 
 vollständige
 Gesuchsunterlagen
+
+eingehen:
 
 - Eingangskontrolle und
 Prüfung der
@@ -345,12 +346,11 @@ Einsprachen und der
 Stellungnahme des
 Gesuchstellers dazu an
 die federführende Stelle
-
 2.2. Aufgaben nach Art. 5 lit. b und c
 des Gesetzes über die
 Verfahrenskoordination in
-25
-Bausachen vom 18. Juni 1998
+Bausachen vom 18. Juni 199825
+
 a) wenn eine Stelle des Kantons
 mitwirkt
 
@@ -359,6 +359,16 @@ mitwirkt
 federführende
 Stelle des
 Kantons
+
+1. vollständige
+Gesuchsunterlagen
+2. unbenutzt
+abgelaufene
+Einsprachefrist
+oder
+Stellungnahme
+Gesuchsteller zu
+Einsprachen
 
 b) wenn mehrere Stellen des
 Kantons mitwirken
@@ -372,37 +382,6 @@ federführende
 Stelle des
 Kantons
 
-c) wenn eine
-5 Monate
-Umweltverträglichkeitsprüfung
-durchzuführen ist
-
-federführende
-Stelle des
-Kantons
-
-2.3. Entscheid Schiedsstelle
-
-3 Wochen
-
-Schiedsstelle
-
-2.4. Gesamtentscheid
-
-3 Wochen
-
-politische
-Gemeinde
-
-1. vollständige
-Gesuchsunterlagen
-2. unbenutzt
-abgelaufene
-Einsprachefrist
-oder
-Stellungnahme
-Gesuchsteller zu
-Einsprachen
 1. vollständige
 Gesuchsunterlagen
 2. unbenutzt
@@ -428,6 +407,29 @@ Stelle
 2. Stellungnahme der
 mitwirkenden
 Stellen
+
+c) wenn eine
+5 Monate
+Umweltverträglichkeitsprüfung
+durchzuführen ist
+
+federführende
+Stelle des
+Kantons
+
+2.3. Entscheid Schiedsstelle
+
+3 Wochen
+
+Schiedsstelle
+
+2.4. Gesamtentscheid
+
+3 Wochen
+
+politische
+Gemeinde
+
 Verfügungen,
 Stellungnahmen und
 Gebührenforderungen der
@@ -437,7 +439,7 @@ Bund und Kanton
 3. Genehmigungsverfahren
 nach Art. 31 des
 Baugesetzes vom 6. Juni
-1972
+197226
 3.1. Teilrevisionen der Ortsplanung
 (Baureglemente, Zonenpläne,
 Sondervorschriften) sowie von
@@ -451,63 +453,60 @@ b) mit Vorprüfung und ohne
 4 Wochen
 Differenzen zum Ergebnis der
 Vorprüfung
-
-vollständige
-Gesuchsunterlagen
-
-Amt für
-Raumentwicklung
-und
-Geoinformation
-Amt für
-Raumentwicklung
-und
-Geoinformation
-
 3.2. Gesamtrevisionen der
 Ortsplanung (Baureglemente,
 Zonenpläne, Sondervorschriften)
 oder von Deponie- und
 Abbauplänen:
-
-vollständige
-Gesuchsunterlagen
-
 a) ohne Vorprüfung oder mit
 16 Wochen
 Differenzen zum Ergebnis der
 Vorprüfung
-
-Amt für
-Raumentwicklung
-und
-Geoinformation
-
 b) mit Vorprüfung und ohne
 10 Wochen
 Differenzen zum Ergebnis der
 Vorprüfung
 
+vollständige
+Gesuchsunterlagen
+
+Amt für
+Raumentwicklung
+und
+Geoinformation
+Amt für
+Raumentwicklung
+und
+Geoinformation
+vollständige
+Gesuchsunterlagen
+
+Amt für
+Raumentwicklung
+und
+Geoinformation
 Amt für
 Raumentwicklung
 und
 Geoinformation
 
-1 nGS 34-13. In Vollzug ab 1. April 1999. Geändert durch Nachtrag vom
+1 nGS 34-13. In Vollzug ab 1. April1999. Geändert durch Nachtrag vom
 21. Dezember 2004, nGS 40-28; Abschnitt II Ziff. 46 des VI. Nachtrags zum
-GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); Art. 24 der
+Wasserbauverordnung vom 10. November 2009, nGS 45-18 (sGS 734.11).
 2 sGS 731.2.
 3 sGS 731.1.
 4 Fassung gemäss Nachtrag.
 5 Fassung gemäss Nachtrag
 6 Eingefügt durch Nachtrag.
-7 Fassung gemäss Nachtrag.
-8 Vgl. Art. 13 GNG, sGS 751.1.
-9 Vgl. Art. 13 Abs. 1 Ziff. 3 GNG, sGS 751.1.
+7 Geändert durch WBV (sGS 734.11).
+8 Art. 13 GNG, sGS 751.1.
+9 Art. 13 Abs. 1 Ziff. 3 GNG, sGS 751.1.
 10 Art. 9 GNG, sGS 751.1.
 11 sGS 852.1.
 12 sGS 732.1.
-13 sGS 734.11.
+13 sGS 734.1.
 14 Fassung gemäss Nachtrag.
 15 sGS 672.11.
 16 sGS 672.531.
@@ -515,7 +514,7 @@ GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 18 sGS 752.21.
 19 Geändert durch VI. Nachtrag zum GeschR.
 20 sGS 731.21.
-21 Fassung gemäss Nachtrag.
+21 Geändert durch WBV (sGS 734.11).
 22 sGS 731.21.
 23 Geändert durch VI. Nachtrag zum GeschR.
 24 sGS 731.21.
