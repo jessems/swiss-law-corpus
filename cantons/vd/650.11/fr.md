@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "650.11"
 title: "LOI sur les impôts communaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109413/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20541"
 format: "pdf"
 ---
 
-Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2009 (en vigueur)
+Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 sur les impôts communaux
@@ -21,48 +21,66 @@ du 5 décembre 1956
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 82 de la constitution A
+vu l'article 82 de la constitution
+
+A
+
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 TITRE I
+Art. 1
 
 DISPOSITIONS GÉNÉRALES
+Divers impôts communaux
 
-Art. 1
-Divers impôts communaux 14, 15, 16, 17
+14, 15, 16, 17
+
 1
+
 Avec l'autorisation du Conseil d'Etat et en se conformant aux dispositions de la présente loi, les communes et fractions de
 communes dont les revenus ne suffisent pas à couvrir les dépenses peuvent percevoir les impôts et taxes suivants :
-a. un impôt sur le revenu et un impôt sur la fortune des personnes physiques;
-b. un impôt sur le bénéfice et un impôt sur le capital des personnes morales;
-c. un impôt minimum sur les recettes brutes et les capitaux investis des personnes morales qui exploitent une
+ un impôt sur le revenu et un impôt sur la fortune des personnes physiques;
+ un impôt sur le bénéfice et un impôt sur le capital des personnes morales;
+ un impôt minimum sur les recettes brutes et les capitaux investis des personnes morales qui exploitent une
 entreprise;
-d. un impôt spécial dû par les étrangers;
-e. un impôt foncier proportionnel sans défalcation des dettes;
-f. un impôt personnel fixe;
-g. des droits de mutation;
-h. un impôt complémentaire sur les immeubles appartenant aux sociétés et fondations;
-i. un impôt sur les loyers;
-j. un impôt sur les divertissements;
-k. un impôt sur les chiens;
-l. ...
-m. des centimes additionnels aux autres impôts cantonaux prévus par la loi annuelle d'impôt A, à l'exception du
-droit de timbre Bet de la taxe sur les véhicules automobiles C.
+ un impôt spécial dû par les étrangers;
+ un impôt foncier proportionnel sans défalcation des dettes;
+ un impôt personnel fixe;
+ des droits de mutation;
+ un impôt complémentaire sur les immeubles appartenant aux sociétés et fondations;
+ un impôt sur les loyers;
+ un impôt sur les divertissements;
+ un impôt sur les chiens;
+ ...
+A
+ des centimes additionnels aux autres impôts cantonaux prévus par la loi annuelle d'impôt , à l'exception du
+B
+C
+droit de timbre et de la taxe sur les véhicules automobiles .
 Art. 2
-Simultanéité d'imposition 17
+
+Simultanéité d'imposition
+
+17, 30
+
 1
+
 Les communes ne peuvent percevoir l'un sans l'autre l'impôt sur le revenu et sur la fortune des personnes physiques, d'une
 part, et l'impôt sur le bénéfice et sur le capital des sociétés, ainsi que l'impôt minimum sur les personnes morales exploitant
 une entreprise, d'autre part.
 2
 
 Les communes ne peuvent imposer les successions et les donations que si elles perçoivent l'impôt sur le revenu et sur la
-fortune.
+fortune. L'article 27, alinéa 2, lettres b et c est réservé.
 Art. 3
-Autorisation du Conseil d'Etat
 1
-L'autorisation du Conseil d'Etat Aest accordée pour une durée de cinq ans au maximum.
+
+Autorisation du Conseil d'Etat
+A
+
+L'autorisation du Conseil d'Etat est accordée pour une durée de cinq ans au maximum.
+
 2
 
 Elle porte effet le 1er janvier qui suit sa promulgation et ne peut avoir d'effet rétroactif, sauf dans le cas de l'article 34,
@@ -72,26 +90,36 @@ alinéa 2.
 Elle est renouvelable.
 
 Art. 3bis
-Taxes communales 6, 21, 26
 1
-Les communes peuvent notamment percevoir :
-a.
 
-une taxe communale de séjour, lorsqu’elles affirment leur vocation touristique. Le produit de cette taxe doit
-être affecté à des dépenses profitant à l’ensemble des touristes ;
-b. une taxe communale de promotion touristique, lorsqu’elles affirment leur vocation touristique ;
-c. une taxe communale sur les résidences secondaires. Le produit de cette taxe doit être affecté à des dépenses
-profitant directement ou indirectement à ceux qui l’acquittent ;
-d. une taxe communale pour la promotion et le développement d’activités économiques, lorsqu’elles affirment
-leur vocation économique et commerciale.
-2
-Ces taxes font l’objet d’un règlement adopté par le conseil général ou communal et soumis à l’approbation du chef de
-département concerné.
+Taxes communales
+
+6, 21, 26
+
+Les communes peuvent notamment percevoir :
+
+
+une taxe communale de séjour, lorsqu’elles affirment leur vocation touristique. Le produit de cette taxe doit être
+affecté à des dépenses profitant à l’ensemble des touristes ;
 
 650.11
 
 L. impôts communaux
 
+
+
+
+une taxe communale de promotion touristique, lorsqu’elles affirment leur vocation touristique ;
+une taxe communale sur les résidences secondaires. Le produit de cette taxe doit être affecté à des dépenses
+profitant directement ou indirectement à ceux qui l’acquittent ;
+une taxe communale pour la promotion et le développement d’activités économiques, lorsqu’elles affirment
+leur vocation économique et commerciale.
+
+
+2
+
+Ces taxes font l’objet d’un règlement adopté par le conseil général ou communal et soumis à l’approbation du chef de
+département concerné.
 3
 
 Ces règlements doivent notamment contenir des dispositions fixant les conditions d’assujettissement à la taxe concernée,
@@ -101,9 +129,16 @@ le mode de calcul et le montant de celle-ci, la procédure de perception, ainsi 
 Le produit de ces taxes doit être distinct des recettes générales de la commune.
 
 Art. 4
-Taxes spéciales 6, 21, 26
+
+Taxes spéciales
+
+6, 21, 26
+
 1
-Indépendamment des impôts énumérés à l’article premier et des taxes prévues par l’article 3 bis, les communes peuvent
+
+bis
+
+Indépendamment des impôts énumérés à l’article premier et des taxes prévues par l’article 3 , les communes peuvent
 percevoir des taxes spéciales en contrepartie de prestations ou avantages déterminés ou de dépenses particulières.
 2
 
@@ -118,12 +153,17 @@ dont elles constituent la contrepartie.
 Leur montant doit être proportionné à ces prestations, avantages ou dépenses.
 
 Art. 4a
-Base de calcul 13
+
+Base de calcul
+
+13
+
 1
+
 Si les communes utilisent la valeur d'assurance incendie (valeur ECA) pour le calcul des taxes de raccordement et
 d'introduction aux réseaux publics de distribution et d'évacuation d'eau, elles doivent le faire aux conditions suivantes:
-– La valeur ECA déterminante est celle de l'immeuble au moment du raccordement.
-– Une taxe complémentaire de raccordement ou d'introduction ne peut être perçue que si des travaux ont été
+ La valeur ECA déterminante est celle de l'immeuble au moment du raccordement.
+ Une taxe complémentaire de raccordement ou d'introduction ne peut être perçue que si des travaux ont été
 entrepris dans l'immeuble.
 
 TITRE II
@@ -136,15 +176,21 @@ Impôts sur le revenu et sur la fortune, sur le bénéfice et sur le capital; im
 minimum
 
 Art. 5
-Principes généraux 17, 23
+
+Principes généraux
+
+17, 23
+
 1
+
 Les impôts communaux sur le revenu et la fortune des personnes physiques ainsi que sur le bénéfice et le capital et l'impôt
 minimum dus par les personnes morales se perçoivent sur les mêmes bases et avec les mêmes défalcations que les impôts
 cantonaux correspondants.
 2
 
 Les décisions prises pour l'impôt cantonal en matière d'assujettissement, de taxation, de révision, de rappels d'impôt ou
-d'amendes - à l'exception des amendes prévues à l'article 241 de la loi du 4 juillet 2000 sur les impôts directs cantonaux Asont également valables pour l'impôt communal.
+A
+d'amendes - à l'exception des amendes prévues à l'article 241 de la loi du 4 juillet 2000 sur les impôts directs cantonaux sont également valables pour l'impôt communal.
 3
 
 …
@@ -154,32 +200,44 @@ d'amendes - à l'exception des amendes prévues à l'article 241 de la loi du 4 
 Elles peuvent accorder des remises d'impôt aux conditions fixées par l'arrêté communal d'imposition.
 
 Art. 6
-Taux d'imposition
 1
-L'impôt communal se perçoit en pour-cent de l'impôt cantonal de base.
 2
-
-Ce pour-cent doit être le même pour tous les impôts faisant l'objet du présent chapitre.
-
 3
+
+Taux d'imposition
+
+L'impôt communal se perçoit en pour-cent de l'impôt cantonal de base.
+Ce pour-cent doit être le même pour tous les impôts faisant l'objet du présent chapitre.
 
 Les communes peuvent décréter en pour-cent à l'impôt cantonal de base des impôts spéciaux particulièrement affectés à
 des dépenses déterminées.
-Art. 7 8
+
+650.11
+
+Impôts communaux
+
+Art. 7
+
+8
 
 …
 
 Art. 8
-Maximum d'imposition 5, 7, 8, 17, 28
+
+Maximum d'imposition
+
+5, 7, 8, 17, 28
+
 1
+
 L'impôt cantonal et l'impôt communal ne peuvent excéder ensemble, y compris les impôts spéciaux prévus à l'article 6,
 alinéa 3:
-– le 30% pour l'impôt sur le revenu,
-– le 10°/oo pour l'impôt sur la fortune,
-– le 30% pour l'impôt sur le bénéfice,
-– le 7°/oo pour l'impôt sur le capital,
-– le 1°/oo pour l'impôt minimum calculé sur les capitaux investis,
-– le 2°/oo pour l'impôt minimum calculé sur les recettes brutes.
+ le 30% pour l'impôt sur le revenu,
+ le 10°/oo pour l'impôt sur la fortune,
+ le 30% pour l'impôt sur le bénéfice,
+ le 7°/oo pour l'impôt sur le capital,
+ le 1°/oo pour l'impôt minimum calculé sur les capitaux investis,
+ le 2°/oo pour l'impôt minimum calculé sur les recettes brutes.
 2
 
 L'impôt foncier sans défalcation des dettes n'intervient pas dans le calcul des maxima fixés au premier alinéa.
@@ -187,46 +245,59 @@ L'impôt foncier sans défalcation des dettes n'intervient pas dans le calcul de
 3
 
 L'impôt cantonal et communal sur le revenu et sur la fortune ne peut dépasser au total le 60% du revenu net au sens de
-l'article 29 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI A), augmenté des déductions prévues à l'article 37,
+A
+l'article 29 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI ), augmenté des déductions prévues à l'article 37,
 lettres h, hbis et i LI. Toutefois, pour ce calcul, le revenu net de la fortune ne peut être inférieur au taux fixé dans la loi
 annuelle d'impôt.
 4
 
 Si l'application des alinéas 1 et 3 donne lieu à une réduction d'impôt, l'Etat et les communes la supportent
 proportionnellement à leurs droits.
-
-Impôts communaux
-
-650.11
-
-For d'imposition 20
-a) en général
-1
-Sous réserve des articles 10 à 15, le contribuable est soumis à l'impôt communal dans la commune où il paie l'impôt
-cantonal.
 Art. 9
 
-b) immeubles 2
-Art. 10
+For d'imposition
+a) en général
+
+20
+
 1
+
+Sous réserve des articles 10 à 15, le contribuable est soumis à l'impôt communal dans la commune où il paie l'impôt
+cantonal.
+b) immeubles
+
+Art. 10
+
+2
+
+1
+
 Lorsque le contribuable possède des immeubles dans une autre commune que celle où il paie l'impôt cantonal, ces
 immeubles, leurs accessoires et leurs revenus ne sont imposables que dans la commune où ils se trouvent.
 2
 
 Les gains immobiliers réalisés dans le cadre de l'activité professionnelle du contribuable ou sur des immeubles affectés à
 l'exercice de cette activité sont également imposables dans la commune où se trouvent ces immeubles.
-c) activité lucrative indépendante 1
+c) activité lucrative indépendante
+
 Art. 11
+
 1
+
+1
+
 Le contribuable qui exerce une activité lucrative indépendante n'est imposable, pour le produit de cette activité et pour les
 éléments de fortune qui y sont affectés, que dans la commune où elle s'exerce au moyen d'un établissement stable.
-Art. 12 1
+Art. 12
+Art. 13
+
+1
 
 …
-
 e) entreprises intercommunales
-Art. 13
+
 1
+
 Le contribuable qui exploite une entreprise au moyen d'établissements stables situés dans plusieurs communes du canton
 est soumis à l'impôt dans chacune de ces communes pour une fraction des éléments imposables.
 2
@@ -234,19 +305,34 @@ est soumis à l'impôt dans chacune de ces communes pour une fraction des élém
 Est considérée comme établissement stable toute installation permanente dans laquelle s'exerce une partie notable, en
 qualité et en quantité, de l'activité de l'entreprise. Sont réputés tels, en particulier, le siège de la direction, les succursales,
 ateliers, comptoirs d'achat et de vente, ainsi que les représentations permanentes.
-f) séjour saisonnier 1
 Art. 14
+
+f) séjour saisonnier
+
 1
+
+1
+
 Le contribuable qui séjourne plus de nonante jours par an dans une autre commune que celle de son domicile, en y
 occupant un logement lui appartenant ou pris à bail pour une longue durée, paie l'impôt dans cette commune
 proportionnellement à la durée de son séjour, sous réserve des articles 10 et 11.
 Art. 15
-Modification de l'assujettissement 1, 15, 18, 20
 1
+
+Modification de l'assujettissement
+
+1, 15, 18, 20
+
 Si, au cours d'une année, une personne physique déplace son domicile d'une commune du canton dans une autre, la
 situation au 31 décembre fait règle pour l'assujettissement à l'impôt de l'année entière. Toutefois, les prestations en capital
-au sens de l'article 49 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI) Asont imposables dans la commune de
+A
+au sens de l'article 49 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI) sont imposables dans la commune de
 domicile du contribuable au moment de leur réalisation.
+
+650.11
+
+L. impôts communaux
+
 2
 
 …
@@ -257,8 +343,13 @@ L'assujettissement à raison du rattachement économique dans une autre commune 
 période fiscale entière, même s'il est créé, modifié ou supprimé pendant l'année. Dans ce cas, la valeur des éléments de
 fortune est réduite proportionnellement à la durée du rattachement.
 Art. 16
-Bases et taux d'imposition en cas de répartition 20
+
+Bases et taux d'imposition en cas de répartition
+
+20
+
 1
+
 Pour la répartition des éléments imposables ou de l'impôt entre les communes intéressées, dans les cas prévus aux articles
 10 à 15, les règles découlant de l'interdiction de la double imposition intercantonale s'appliquent par analogie.
 2
@@ -266,8 +357,13 @@ Pour la répartition des éléments imposables ou de l'impôt entre les communes
 Chacune des communes intéressées perçoit l'impôt au taux correspondant à la totalité des éléments imposables.
 
 Art. 17
-Procédure de répartition 18, 20
+
+Procédure de répartition
+
+18, 20
+
 1
+
 L'autorité de taxation pour l'impôt cantonal procède d'office à la répartition prévue aux articles 10 à 15, dès que les
 conditions en sont réalisées.
 2
@@ -276,22 +372,27 @@ Le contribuable et les communes intéressées ont un délai de trois mois dès l
 faire valoir leur prétention à la répartition auprès de l'autorité de taxation pour l'impôt cantonal, si cette autorité n'y a pas
 procédé d'office.
 Art. 18
-Abandon d'impôt 17
+
+Abandon d'impôt
+
+17
+
 1
+
 Lorsque les éléments imposables revenant à une commune représentent un impôt de base sur le revenu et la fortune ou sur
 le bénéfice et le capital inférieur à vingt francs, ces éléments sont abandonnés au profit de la commune où se paie l'impôt
 cantonal.
 Art. 18a
-Dirigeants de sociétés 1
+
+Dirigeants de sociétés
+
 1
+
+1
+
 Lorsqu'un contribuable de condition dépendante exerce une activité dirigeante dans une autre commune que celle où il
 paie l'impôt cantonal, cette dernière ristourne à la commune du lieu de travail le 50 % de l'impôt afférent au produit de cette
 activité.
-
-650.11
-
-L. impôts communaux
-
 2
 
 Est considéré comme dirigeant celui qui, par l'étendue de ses pouvoirs de décision et de ses responsabilités, joue à la tête
@@ -301,16 +402,15 @@ d'une société un rôle semblable à celui du contribuable qui exploite sa prop
 L'article 17 s'applique par analogie.
 
 Chapitre II
+Art. 19
+1
+2
 
 Impôt foncier sans défalcation des dettes
 
-Art. 19 4, 17, 11, 21, 25, 29
-1
+4, 17, 11, 21, 25, 29
 
 L'impôt foncier sans défalcation des dettes a pour objet les immeubles sis dans la commune.
-
-2
-
 Il est proportionnel et ne peut excéder 1,5°/oo de l'estimation fiscale.
 
 3
@@ -323,24 +423,29 @@ Il se calcule pour toute l'année d'après l'estimation fiscale déterminante au
 entière par le propriétaire ou l'usufruitier de l'immeuble au début de l'année.
 5
 
+6
+7
+
 Sont exonérés de l'impôt foncier:
-a. les immeubles de la Confédération et de ses établissements dans les limites fixées par la législation fédérale A;
-b. les immeubles de l'Etat, des communes, des associations de communes, des fédérations de communes ou des
+A
+ les immeubles de la Confédération et de ses établissements dans les limites fixées par la législation fédérale ;
+ les immeubles de l'Etat, des communes, des associations de communes, des fédérations de communes ou des
 agglomérations vaudoises, et de leurs établissements et fonds sans personnalité juridique, ainsi que les
 immeubles de personnes morales de droit public cantonal qui sont directement affectés à des services publics
 improductifs.
-c. les immeubles des Eglises reconnues de droit public (art. 170, al. 1 Cst-VD B), des paroisses et des personnes
+B
+ les immeubles des Eglises reconnues de droit public (art. 170, al. 1 Cst-VD ), des paroisses et des personnes
 juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement de leurs
 tâches, et des communautés religieuses reconnues d'intérêt public (art. 171Cst-VD).
-
-6
-
 Les communes peuvent étendre l'exonération aux immeubles des institutions privées de bienfaisance ou d'utilité publique.
-
-7
 
 L'impôt n'est pas perçu lorsque le total de l'estimation fiscale des biens-fonds d'un même propriétaire ou usufruitier
 représente un impôt inférieur à 5 francs.
+
+650.11
+
+Impôts communaux
+
 Art. 20
 1
 
@@ -350,14 +455,18 @@ registre foncier, notamment les installations techniques et industrielles qui co
 distribution à des tiers, de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.).
 2
 
-Les accessoires sur terrain d'autrui des installations techniques et industrielles ci-dessus (CC, art. 676) A, ne sont
+A
+
+Les accessoires sur terrain d'autrui des installations techniques et industrielles ci-dessus (CC, art. 676) , ne sont
 cependant pas pris en considération pour le calcul de l'impôt foncier sans défalcation des dettes.
 
 Chapitre III
+Art. 21
 
 Impôt personnel
 
-Art. 21 24
+24
+
 1
 
 Les communes peuvent soumettre à un impôt personnel fixe de dix francs par an au maximum toute personne majeure qui
@@ -391,36 +500,36 @@ l'impôt cantonal.
 Les articles 5, 6, 9, 14, 15, 17 et 18 s'appliquent par analogie.
 
 Chapitre V
-
-Droits de mutation
-
 Art. 23
-Bases d'imposition
 1
-Les communes peuvent percevoir des droits de mutation par centimes additionnels à tous les droits perçus par l'Etat.
 2
 
+Droits de mutation
+Bases d'imposition
+
+Les communes peuvent percevoir des droits de mutation par centimes additionnels à tous les droits perçus par l'Etat.
 L'article 5 s'applique par analogie.
-
-650.11
-
-Impôts communaux
 
 Art. 24
 
 Taux:
 a) actes de transfert autres que les successions et donations
+
 1
+
 Le droit de mutation communal sur les actes de transfert autres que les successions et donations ne peut dépasser
 cinquante centimes par franc d'impôt ordinaire perçu par l'Etat.
-b) successions et donations 22
 Art. 25
 1
-L'impôt communal sur les successions et donations ne peut dépasser un franc par franc d'impôt ordinaire perçu par l'Etat.
 2
 
-Dans cette limite, le nombre de centimes additionnels peut être d'autant plus élevé que le degré de parenté est plus
-éloigné.
+b) successions et donations
+
+22
+
+L'impôt communal sur les successions et donations ne peut dépasser un franc par franc d'impôt ordinaire perçu par l'Etat.
+Dans cette limite, le nombre de centimes additionnels peut être d'autant plus élevé que le degré de parenté est plus éloigné.
+
 3
 
 L'arrêté communal d'imposition peut exonérer complètement ou partiellement certaines catégories de successions et de
@@ -428,43 +537,57 @@ donations.
 4
 
 La commune peut prévoir dans son arrêté d'imposition que l'impôt sur les successions et donations peut être acquitté par
-dation en paiement, au sens de la loi sur la dation en paiement d'impôts sur les successions et donations A.
+A
+dation en paiement, au sens de la loi sur la dation en paiement d'impôts sur les successions et donations .
 5
 
 Si la commune fait usage de cette possibilité, elle arrête les principes de procédure applicables à la dation en paiement.
 
-c) maximum d'imposition
 Art. 26
+
+c) maximum d'imposition
+
 1
-Le montant des droits de mutation cantonaux et communaux réunis, y compris les centimes additionnels perçus par l'Etat
-à un titre quelconque, ne peut dépasser les maxima fixés par la législation cantonale.
+
+Le montant des droits de mutation cantonaux et communaux réunis, y compris les centimes additionnels perçus par l'Etat à
+un titre quelconque, ne peut dépasser les maxima fixés par la législation cantonale.
 2
 
 S'il y a lieu à réduction, le canton et la commune la supportent proportionnellement à leurs droits.
+
+650.11
+
+L. impôts communaux
 
 3
 
 Si le droit de mutation communal intéresse plusieurs communes, la part de réduction leur incombant est répartie
 proportionnellement au montant du droit perçu par chacune d'elles.
 Art. 27
+
 For d'imposition
+
 1
+
 En tant qu'il a pour objet des immeubles, le droit de mutation communal se paie à la commune de situation de ces
 derniers.
 2
 
 Pour les autres biens, l'impôt se paie:
-a. sur les successions de personnes domiciliées ou en résidence dans le canton, à la commune de domicile ou de
+ sur les successions de personnes domiciliées ou en résidence dans le canton, à la commune de domicile ou de
 résidence;
-b. sur les successions dont les bénéficiaires demandent l'ouverture dans le canton, à la commune où s'ouvre la
+ sur les successions dont les bénéficiaires demandent l'ouverture dans le canton, à la commune où s'ouvre la
 succession;
-c. sur les biens mobiliers qui dépendent de successions ouvertes hors de Suisse et qui, se trouvant dans le canton,
+ sur les biens mobiliers qui dépendent de successions ouvertes hors de Suisse et qui, se trouvant dans le canton,
 sont destinés soit à l'usage, soit à l'ornement des appartements ou habitations, à la commune de situation;
-d. sur les donations, à la commune de domicile ou de résidence du donateur.
+ sur les donations, à la commune de domicile ou de résidence du donateur.
 
 Art. 28
+
 Répartition entre communes
+
 1
+
 Lorsque le droit de mutation doit se répartir entre plusieurs communes en vertu des articles qui précèdent, les articles 16 à
 18 s'appliquent par analogie.
 2
@@ -507,10 +630,6 @@ leur territoire.
 
 L'impôt est dû par le locataire, ou par le propriétaire qui occupe lui-même son immeuble.
 
-650.11
-
-L. impôts communaux
-
 3
 
 S'agissant de loyers non commerciaux, l'arrêté communal d'imposition doit prévoir des défalcations pour charges de
@@ -525,15 +644,19 @@ Art. 31
 
 Les communes peuvent percevoir un impôt frappant les divertissements publics payants qui sont organisés sur leur
 territoire, notamment:
-a. les concerts, conférences, expositions, représentations théâtrales ou cinématographiques et autres
+ les concerts, conférences, expositions, représentations théâtrales ou cinématographiques et autres
 manifestations musicales, artistiques ou littéraires;
-b. les manifestations sportives avec spectateurs;
-c. les bals, kermesses, dancings;
-d. les jeux, à l'exclusion des sports.
+ les manifestations sportives avec spectateurs;
+ les bals, kermesses, dancings;
+ les jeux, à l'exclusion des sports.
 2
 
 L'impôt est dû par l'organisateur de la manifestation, qui peut en reporter la charge sur le public prenant part au
 divertissement.
+
+650.11
+
+Impôts communaux
 
 Chapitre IX
 
@@ -566,10 +689,13 @@ Chapitre I
 Etablissement de l'impôt
 
 Art. 33
+
 Demande d'approbation des arrêtés communaux d'imposition
+
 1
-Les arrêtés communaux d'imposition doivent être soumis à l'approbation du Conseil d'Etat, en trois exemplaires, avant le
-30 septembre; le Département de l'intérieur Apeut exceptionnellement prolonger ce délai sur demande motivée de la
+
+Les arrêtés communaux d'imposition doivent être soumis à l'approbation du Conseil d'Etat, en trois exemplaires, avant
+le 30 septembre ; le Département de l'intérieur peut exceptionnellement prolonger ce délai sur demande motivée de la
 commune.
 2
 
@@ -580,27 +706,34 @@ Département de l'intérieur un avis préalable sur la légalité de leur projet
 Cet avis ne lie pas le Conseil d'Etat.
 
 Art. 34
-Prononcé du Conseil d'Etat
 1
+
+Prononcé du Conseil d'Etat
+
 L'approbation d'un arrêté communal d'imposition par le Conseil d'Etat est définitive.
+
 2
 
 Si le Conseil d'Etat refuse son approbation, il fixe un délai à la commune pour présenter éventuellement un projet modifié
 ou pour décider de mettre le nouvel arrêté en vigueur sans les dispositions dont l'approbation a été refusée.
 Art. 35
+
 Prorogation de l'ancien arrêté
+
 1
+
 Lorsque la demande d'approbation a été présentée après le 30 septembre ou après le délai fixé par le Département de
-l'intérieur Aen application de l'article 33 alinéa 1 ou encore lorsque le délai prévu à l'article 34 alinéa 2 n'a pas été utilisé,
+l'intérieur en application de l'article 33 alinéa 1 ou encore lorsque le délai prévu à l'article 34 alinéa 2 n'a pas été utilisé,
 l'ancien arrêté d'imposition est prorogé de plein droit pour une année.
 
 Chapitre II
+Art. 36
 
 Taxation, recouvrement, contraventions
-
-Art. 36
 Obligation de renseigner
+
 1
+
 Les contribuables sont tenus de fournir aux autorités fiscales communales tous les renseignements nécessaires à la
 perception des impôts propres aux communes.
 2
@@ -611,29 +744,46 @@ fournissent aux communes les indications nécessaires à l'établissement de leu
 
 Pour ce travail, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le montant par arrêté.
 
-Impôts communaux
-
-650.11
-
 Art. 36a
-Valeur ECA 13
+
+Valeur ECA
+
+13
+
 1
+
 L'Etablissement cantonal d'assurance contre l'incendie fournit aux communes qui en font la demande, contre émoluments,
-la valeur d'assurance incendie des bâtiments situés sur leur territoire A.
+A
+la valeur d'assurance incendie des bâtiments situés sur leur territoire .
 Art. 37
-Intervention des municipalités dans la taxation 23
 1
+
+Intervention des municipalités dans la taxation
+
+23
+
 S'agissant des impôts communaux qui se perçoivent par centimes additionnels à l'impôt cantonal ou en pour-cent de cet
 impôt, les communes ne peuvent intervenir dans la taxation ni dans le prononcé des amendes fiscales, si ce n'est par la voix
 du représentant que la loi cantonale leur permet de déléguer dans les Offices d'impôt.
+
+650.11
+
+L. impôts communaux
+
 Art. 38
-Recouvrement des impôts communaux 4, 10, 15, 17, 19
 1
+
+Recouvrement des impôts communaux
+
+4, 10, 15, 17, 19
+
 Les communes pourvoient elles-mêmes à la perception de leurs taxes et impôts. L'article 38a est réservé.
+
 2
 
 Elles peuvent prévoir le paiement de leurs impôts par tranches dans les limites et aux conditions prévues par la loi sur les
-impôts directs cantonaux et ses dispositions d'application A.
+A
+impôts directs cantonaux et ses dispositions d'application .
 3
 
 A la demande des communes, l'Administration cantonale des impôts peut être chargée du recouvrement des impôts
@@ -642,20 +792,30 @@ communaux mentionnés à l'article premier, lettres a, d, e, g, k et m.
 4
 
 Pour l'exécution du mandat prévu ci-dessus, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le
-montant par arrêté B.
+B
+montant par arrêté .
 5
 
 Les communes doivent exiger de leur percepteur des garanties suffisantes.
 
-Art. 38a 15
+Art. 38a
+
+15
+
 1
 
 Les impôts des personnes morales mentionnées à l'article 1er, lettres b, c et h sont perçus par le canton, aux échéances et
-selon les modalités de perception prévues pour les impôts cantonaux A.
+A
+selon les modalités de perception prévues pour les impôts cantonaux .
 Art. 39
-Droits et privilèges 3, 17
 1
+
+Droits et privilèges
+
+3, 17
+
 Les communes ont, pour leurs impôts, les mêmes droits que l'Etat.
+
 2
 
 Lorsque l'Etat formule une opposition à la délivrance d'une succession ou d'un legs, la ou les communes intéressées
@@ -664,21 +824,28 @@ bénéficient de cette opposition.
 
 Le paiement des impôts communaux est garanti par une hypothèque légale privilégiée, pour la part qui se rapporte à un
 immeuble, conformément aux articles 188 à 190 de la loi du 30 novembre 1910 d'introduction dans le Canton de Vaud du
-Code civil suisse (LVCC) A.
+Code civil suisse (LVCC).
 4
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de la municipalité
 indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie
 du bordereau certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 Art. 40
+
 Force exécutoire des décisions fiscales
+
 1
+
 Les bordereaux établis par le percepteur communal et tous autres prononcés relatifs aux impôts communaux ont force
-exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite A, dès qu'ils ne sont plus
+A
+exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite , dès qu'ils ne sont plus
 susceptibles de recours.
 Art. 41
+
 Secret de fonction
+
 1
+
 Les autorités et les fonctionnaires qui concourent à l'exécution de la présente loi sont tenus de garder le secret sur les
 pièces et renseignements qui leur sont parvenus dans l'exercice de leurs fonctions.
 2
@@ -690,43 +857,60 @@ autorités publiques qui ont légalement le droit d'en obtenir.
 Les rôles communaux d'impôts ne peuvent faire l'objet d'aucune publicité, sous quelque forme que ce soit.
 
 Art. 42
-Révision, prescription, répétition de l'indu 17
+
+Révision, prescription, répétition de l'indu
+
+17
+
 1
+
 Les dispositions de la loi sur les impôts directs cantonaux concernant la révision des décisions de taxation, le rappel
 d'impôt, la prescription des créances d'impôt et la répétition de l'indu s'appliquent par analogie aux impôts communaux.
 Art. 43
+
 Soustraction d'impôt
+
 1
+
 Pour les impôts et taxes qui leur sont propres, les communes peuvent prévoir dans leur arrêté d'imposition des amendes
 applicables en cas de soustraction d'impôt.
 2
-
-Ces amendes sont au maximum de huit fois le montant de l'impôt soustrait, indépendamment de celui-ci.
-
 3
 
+Ces amendes sont au maximum de huit fois le montant de l'impôt soustrait, indépendamment de celui-ci.
 Elles sont prononcées par les municipalités, sous réserve du recours prévu à l'article 45.
 
 650.11
-Chapitre III
 
-L. impôts communaux
+Impôts communaux
+
+Chapitre III
+Art. 44
 
 Voies de recours
 
-Art. 44
-En cas de répartition intercommunale 12
+En cas de répartition intercommunale
+
+12
+
 1
+
 Les décisions prises par l'autorité cantonale de taxation en application des articles 17 et 28 de la présente loi peuvent faire
 l'objet d'une réclamation auprès de l'Administration cantonale des impôts. Les dispositions de la loi sur les impôts directs
-cantonaux Arelatives aux procédures de réclamation et de recours s'appliquent par analogie.
+A
+cantonaux relatives aux procédures de réclamation et de recours s'appliquent par analogie.
 2
 
 …
 
 Art. 45
-Commission communale de recours 6, 12, 26
+
+Commission communale de recours
+
+6, 12, 26
+
 1
+
 Chaque commune doit instituer une commission de recours de trois membres au moins, nommés par le conseil communal
 ou général au début de chaque législature pour la durée de celle-ci.
 2
@@ -738,9 +922,15 @@ prise en matière d’impôts ou taxes communaux et de taxes spéciales.
 …
 
 Art. 46
-Formes et délais de recours 4, 12, 29
 1
-Le recours prévu par la présente loi s'exerce conformément à la loi sur la procédure administrative A.
+
+Formes et délais de recours
+
+4, 12, 29
+A
+
+Le recours prévu par la présente loi s'exerce conformément à la loi sur la procédure administrative .
+
 2
 
 …
@@ -750,17 +940,29 @@ Le recours prévu par la présente loi s'exerce conformément à la loi sur la p
 …
 
 Art. 47
-Audition du recourant 29
 1
+
+Audition du recourant
+
+29
+
 La commission de recours convoque le recourant et ordonne toutes mesures d'instruction qu'elle juge nécessaires.
+
 2
 
 …
 
 Art. 47a
-Recours au Tribunal cantonal 12, 27, 29
+
+Recours au Tribunal cantonal
+
+12, 27, 29
+
 1
-Les dispositions de la loi sur les impôts directs cantonaux Arelatives au droit de recours s'appliquent par analogie au
+
+A
+
+Les dispositions de la loi sur les impôts directs cantonaux relatives au droit de recours s'appliquent par analogie au
 recours contre les décisions de la commission communale de recours. Pour le surplus, la loi sur la procédure administrative
 Best applicable.
 2
@@ -773,15 +975,11 @@ DISPOSITIONS TRANSITOIRES ET FINALES
 
 Art. 48
 1
-
-Les communes soumettront leur nouvel arrêté d'imposition à l'approbation du Conseil d'Etat jusqu'au 15 avril 1957.
-
 2
-
-Les arrêtés d'imposition approuvés par le Conseil d'Etat auront effet rétroactif au 1er janvier 1957.
-
 3
 
+Les communes soumettront leur nouvel arrêté d'imposition à l'approbation du Conseil d'Etat jusqu'au 15 avril 1957.
+Les arrêtés d'imposition approuvés par le Conseil d'Etat auront effet rétroactif au 1er janvier 1957.
 La procédure de l'article 34 demeure réservée.
 
 Art. 49
@@ -799,6 +997,11 @@ Art. 50
 
 Avant l'approbation, par le Conseil d'Etat, de leur nouvel arrêté d'imposition, les communes pourront établir, pour 1957,
 des bordereaux provisoires, notamment dans le cas des contribuables qui cessent d'être imposables dans la commune.
+
+650.11
+
+L. impôts communaux
+
 Art. 51
 1
 
@@ -807,49 +1010,48 @@ de la présente loi.
 Art. 52
 1
 
-Les règlements instituant des taxes ou des contributions spéciales cesseront de porter effet à partir du 1er janvier 1958 si
-le Conseil d'Etat n'a pas confirmé son approbation avant cette date.
-
-Impôts communaux
-
-650.11
-
+Les règlements instituant des taxes ou des contributions spéciales cesseront de porter effet à partir du 1er janvier 1958 si le
+Conseil d'Etat n'a pas confirmé son approbation avant cette date.
 Art. 53
 1
 
-Jusqu'à l'entrée en vigueur de la nouvelle loi sur les droits de mutation A, l'impôt communal sur les successions et
+A
+
+Jusqu'à l'entrée en vigueur de la nouvelle loi sur les droits de mutation , l'impôt communal sur les successions et
 donations en ligne directe descendante ou ascendante ne peut, en aucun cas, dépasser cinquante centimes par franc d'impôt
 ordinaire perçu par l'Etat.
-Art. 54 11
+Art. 54
+Art. 55
+Art. 56
+Art. 57
+Art. 58
+
+11
+
+11
+
+9
+
+11
+
+11
 
 …
-
-Art. 55 11
-
 …
-
-Art. 56 9
-
 …
-
-Art. 57 11
-
 …
-
-Art. 58 11
-
 …
 
 Art. 59
 1
 
 Sont abrogés:
-1. La loi du 19 mai 1925 sur les impositions communales.
-2. La loi du 24 novembre 1926 complétant l'article 12 de la loi du 19 mai 1925 sur les impositions communales.
-3. La loi du 23 décembre 1930 complétant celle du 19 mai 1925 sur les impositions communales.
-4. L'article 4 de la loi du 16 décembre 1947 modifiant et complétant, à son chiffre 4, la loi du 19 mai 1925 sur les
+ La loi du 19 mai 1925 sur les impositions communales.
+ La loi du 24 novembre 1926 complétant l'article 12 de la loi du 19 mai 1925 sur les impositions communales.
+ La loi du 23 décembre 1930 complétant celle du 19 mai 1925 sur les impositions communales.
+ L'article 4 de la loi du 16 décembre 1947 modifiant et complétant, à son chiffre 4, la loi du 19 mai 1925 sur les
 impositions communales.
-5. La loi du 8 septembre 1954 modifiant la loi du 19 mai 1925 sur les impositions communales.
+ La loi du 8 septembre 1954 modifiant la loi du 19 mai 1925 sur les impositions communales.
 
 Art. 60
 1
@@ -861,7 +1063,7 @@ Tableau des modifications ( LICom )
 650.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 Actes liés
 
 Loi sur les impôts communaux (LICom)
@@ -1807,13 +2009,51 @@ ev le 01.01.2007
 
 (RA/FAO 09.03.2007)
 
-2ème débat :
-09.01.2007, pm 7403
-
 3ème débat :
-09.01.2007, pm 7403
+09.01.2007 pm 7392
 
 Actes liés
+
+bloc le 09.01.2007
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6638
+
+2ème débat :
+19.12.2006 7105
+
+Art.
+21
+
+En vigueur le
+
+Etat
+Modification
+
+Alinéa(s)
+2
+
+historique
+
+21
+
+2bis
+
+650.11-25
+
+Introduction
+
+modif. en
+
+(RA/FAO 23.01.2007)
+
+historique
+
+ev le 01.01.2007
+
+(RA/FAO 16.03.2007)
 
 bloc le 09.01.2007
 EMPL :
@@ -1824,53 +2064,27 @@ EMPL :
 19.12.2006 pm 7131,
 20.12.2006 am 7179
 
+2ème débat :
+09.01.2007, pm 7403
+
 Art.
-
-Alinéa(s)
-
-21
-21
-
-2
-2bis
-
-650.11-25
+19
 
 En vigueur le
 
 Etat
-Modification
 Introduction
-
-modif. en
-
-(RA/FAO 23.01.2007)
-
-historique
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 16.03.2007)
-
-bloc le 09.01.2007
-Actes liés
-Art.
-19
 
 Alinéa(s)
 5c
 
 650.11-26
 
-En vigueur le
-
 modif. en
 
-Etat
-Introduction
-
 (RA/FAO 29.06.2007)
+
+Actes liés
 
 historique
 
@@ -1982,7 +2196,11 @@ Alinéa(s)
 1
 2
 
+650.11-30
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -1993,12 +2211,59 @@ Abrogation
 Modification
 Abrogation
 
+(RA/FAO 25/29.12.2009)
+
 historique
 historique
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 19.02.2010)
+
+bloc le 09.12.2009
+Actes liés
+Art.
+2
+
+650.11-31
+
+Alinéa(s)
+2
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.01.2010)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+
+Art.
+39
+
+Alinéa(s)
+3
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 Tableau des commentaires (LICom)
@@ -2051,7 +2316,7 @@ Art. 19
 
 lien vers article
 
-Comm. A : Voir notamment Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
+Comm. A : Voir notamment la loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
 Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 20
@@ -2066,18 +2331,6 @@ lien vers article
 
 Comm. A : Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations ( RSV
 648.21)
-
-Art. 33
-
-lien vers article
-
-Comm. A : Actuellement Département des relations et des institutions extérieures
-
-Art. 35
-
-lien vers article
-
-Comm. A : Actuellement Département des relations et des institutions extérieures
 
 Art. 36a
 
@@ -2106,7 +2359,7 @@ Art. 39
 
 lien vers article
 
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 40
 
@@ -2124,14 +2377,14 @@ Art. 46
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 47a
 
 lien vers article
 
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 53
 
