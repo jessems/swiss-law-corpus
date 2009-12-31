@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2009-12-16"
-source: "https://www.lexfind.ch/tolv/171176/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/171177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -38,64 +38,9 @@ d) de la police rurale;
 e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population. (24)
 2 Le corps de police assure en outre l’exécution des décisions prises par les autorités judiciaires et administratives.
 3 Le corps de police est également chargé de la coordination des préparatifs et de la conduite en cas de catastrophe et en matière de défense générale. (24)
-Art. 4 (35) Agents de sécurité municipaux, agents municipaux et gardes auxiliaires des communes
-1 Les communes peuvent avoir :
-a) des agents de sécurité municipaux qualifiés et dotés de pouvoirs d’autorité, en matière d’application de prescriptions cantonales de police et de certaines prescriptions
-fédérales sur la circulation routière;
-b) des agents municipaux affectés exclusivement au contrôle des véhicules en stationnement, en application des prescriptions fédérales sur la circulation routière;
-c) des gardes auxiliaires en matière de police rurale.
-Statut
-
-2 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires sont aux frais des communes. Leur nomination doit être approuvée par le département. Ils ne sont
-pas armés.
-Rattachement organique
-
-3 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires sont engagés par les communes et soumis à l’autorité du maire ou du Conseil administratif.
-Compétence territoriale
-
-4 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires exercent leurs attributions sur l’ensemble du territoire de leur commune. En vertu d’accords
-intercommunaux, l’exercice des attributions des agents de sécurité municipaux peut être étendu au territoire d’une ou de plusieurs autres communes.
-Exercice des compétences
-
-5 Le Conseil d’Etat fixe, en accord avec chaque commune concernée, les conditions dans lesquelles les agents de sécurité municipaux et les agents municipaux peuvent exercer leurs
-compétences, notamment en ce qui concerne :
-a) les relations entre les services de police et les organes communaux;
-b) les conditions de sélection et de formation de ces agents;
-c) les dispositions relatives à l’habillement et à l’équipement de ces agents;
-d) les conditions et modalités de recouvrement, d’attribution et de répartition du produit des amendes relatives aux contraventions sanctionnées par ces agents; (40)
-e) les dispositions transitoires du règlement d’exécution justifiées par l’abandon du régime conventionnel d’attributions de police conférées aux agents municipaux des communes.
-Procédure ordinaire en matière d'amendes d'ordre (43)
-5bis Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du Service des contraventions, qui procède alors au recouvrement,
-à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées sur leur territoire par leurs
-agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétence peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent(43).
-Compétence matérielle
-
-6 Le Conseil d’Etat fixe, en accord avec chaque commune concernée :
-a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l’Etat, relevant de :
-1° la tranquillité publique et l’exercice des libertés publiques,
-2° l’affichage public,
-3° la circulation routière,
-4° l’exercice des professions permanentes, ambulantes et temporaires,
-5° la propreté, la salubrité et la sécurité publiques,
-6° l'interdiction de fumer dans les lieux publics, (50)
-7° les enseignes et les réclames, (50)
-8° la police rurale,(50)
-9° les mesures à prendre pour combattre les épizooties, (50)
-10° la surveillance des chiens; (50)
-b) les prescriptions fédérales sur la circulation routière que les agents de sécurité municipaux sont habilités à faire appliquer;
-c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer.
-Contestation
-
-7 Les formules relatives aux amendes d’ordre et aux contraventions doivent mentionner les modalités de contestation.
-Engagements mixtes
-
-8 Le Conseil d’Etat fixe, en accord avec chaque commune concernée, les modalités d’accomplissement de missions des agents de sécurité municipaux en commun avec la police.
-Dans ce cas, la compétence territoriale de ces agents s’étend à l’ensemble du territoire cantonal.
-Contrôle d’identité
-
-9 Les agents de sécurité municipaux sont habilités à exiger de toute personne qu’ils interpellent qu’elle justifie de son identité si ce contrôle se révèle nécessaire à l’exercice des
-compétences qui leur sont attribuées. Si la personne n’est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. Les articles 114A et
-114B du code de procédure pénale s'appliquent (43).
+Art. 4 (52) Agents de la police municipale, contrôleurs municipaux du stationnement et gardes auxiliaires des communes
+Les attributions de police conférées aux agents de la police municipale, aux contrôleurs municipaux du stationnement et aux gardes auxiliaires des communes sont régies par la loi sur
+les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009.
 Art. 5 Compétence des maires
 Les attributions de police conférées aux maires sont fixées par les dispositions légales en vigueur, notamment par celles contenues dans le code de procédure pénale.
 Art. 5A (37) Compétence de la Fondation des parkings
@@ -107,7 +52,6 @@ Chapitre II Organisation du corps de police
 Art. 6 (39) Services de police
 1 Le corps de police comprend :
 a) le chef de la police;
-
 b) le chef de la police adjoint, officier de police, remplaçant du chef de la police, nommé avec l'accord de ce dernier;
 c) le chef d'état-major, officier de police;
 d) 10 officiers de police au maximum, dont 8 choisis dans les rangs de la gendarmerie et de la police judiciaire. A titre exceptionnel, notamment en cas d'absence prolongée du
@@ -151,6 +95,7 @@ Art. 10(28) Chef de la police
 Le chef de la police dirige le corps selon les instructions du département et conformément aux dispositions de la présente loi. Ses tâches sont celles que l’article 3 énumère.
 Art. 11(28) Compétence territoriale
 Le chef et les officiers de police exercent leurs diverses attributions sur tout le territoire du canton.
+
 Art. 12(28) Affectation des officiers
 En règle générale, chaque officier de police a une tâche déterminée. Chacun d’eux peut toutefois être appelé par le chef de la police à accomplir n’importe quel service de police.
 Art. 13(28) Police judiciaire
@@ -190,7 +135,6 @@ a) sont arrêtées ou mises à disposition d’un officier de police en vue de l
 b) sont soupçonnées d’avoir commis un crime ou un délit et de détenir le produit de leur infraction ou les instruments de sa commission;
 c) sont soupçonnées de porter des armes;
 d) sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité.
-
 2 Ils peuvent fouiller, si des raisons de sécurité le justifient, les personnes retenues aux fins de vérification d’identité, dans le cadre de l’article 17.
 3 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. (30)
 4 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des fonctionnaires de police du même sexe.
@@ -203,7 +147,7 @@ Chapitre IVA(51) Mesures d’éloignement
 Art. 22A(51) Motifs
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (52)
+b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (53)
 c) elle se livre à la mendicité;
 d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 Art. 22B(51) Décision
@@ -228,6 +172,7 @@ Art. 24(28) Equipement des cellules
 1 Chaque cellule est équipée d’un dispositif d’appel, d’un matelas et de couvertures.
 2 Les violons comprennent des installations sanitaires adéquates.
 Art. 25(28) Interrogatoires et transferts
+
 1 Les interrogatoires ont lieu, en règle générale, dans des salles d’audition aménagées à cet effet.
 2 Tout incident lors de l’interrogatoire d’une personne retenue ou durant son transfert doit être consigné dans le rapport de police.
 Art. 25A(31) Rétention à l’aéroport
@@ -268,7 +213,6 @@ Art. 26B(44) Protection de la personnalité
 Art. 26C(44) Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel de la police l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
-
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 27(39) Promotions
 1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
@@ -309,6 +253,7 @@ Activité hors service
 2 Ils ne peuvent, sans l’autorisation du Conseil d’Etat, exercer une activité étrangère à leur service.
 Mutations
 3 Le commandant de la gendarmerie, le chef de la police judiciaire et le chef de la police de la sécurité internationale décident de l'affectation de leurs collaborateurs selon leurs
+
 aptitudes et les besoins. La durée de l'affectation à un poste de travail dépend des exigences du service.(39)
 Art. 30A(36) Heures supplémentaires
 1 Les fonctionnaires de police interviennent, au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service.
@@ -343,11 +288,10 @@ Art. 35A(44) Résiliation des rapports de service
 1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de police pour motif fondé, notamment en raison de l'inaptitude à remplir les
 exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement du corps de police.
 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
-3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois.
+3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois.
 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997,
 s'appliquent par analogie.
 5 L'article 42 de la présente loi demeure réservé.
-
 Art. 36(39) Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées aux fonctionnaires mentionnés à l'article 6, alinéa 1, lettres a à j, sont, suivant la gravité du cas :
 a) le blâme;
@@ -389,6 +333,7 @@ Art. 39(28) Suspension provisoire
 1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement
 le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
+
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine.
 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des
@@ -429,7 +374,6 @@ Art. 43B(39) Statut
 Art. 43C(39) Traitements et autres prestations
 1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du
 personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
-
 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
 l’exclusion du 13e salaire.(49)
@@ -466,6 +410,7 @@ proposition du département, avec l’approbation de l’office du personnel de 
 connaissances et responsabilités spéciales. Cette indemnité est fixée annuellement par le Conseil d’Etat, compte tenu des connaissances des intéressés et de leurs responsabilités.
 3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité journalière pour leurs débours. Cette indemnité, dont le montant est fixé par le
 Conseil d’Etat au début de l’année civile, est due pour chaque jour de service effectif.(29)
+
 Art. 50(28) Interdiction des casuels
 Les casuels ne sont pas admis.
 Art. 51(28) Visite médicale
@@ -639,7 +584,8 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 49. n.t. : 43C/3, 47
 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6°
 51. n. : chap. IVA, 22A, 22B, 22C
-52. n.t. : 22A/b (ATF 1C_226/2009)
+52. n.t. : 4
+53. n.t. : 22A/b (ATF 1C_226/2009)
 
 Modifications et commentaires :
 
@@ -723,6 +669,7 @@ Modifications et commentaires :
 13.11.2008
 22.01.2009
 19.02.2009
+20.02.2009
 16.12.2009
 
 01.07.2008
@@ -732,4 +679,5 @@ Modifications et commentaires :
 01.01.2009
 31.10.2009
 28.04.2009
+01.01.2010
 16.12.2009
