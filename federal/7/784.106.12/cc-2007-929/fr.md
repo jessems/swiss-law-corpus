@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des télécommunications
 
 784.106.12
 
-du 7 décembre 2007 (Etat le 1er janvier 2008)
+du 7 décembre 2007 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -45,7 +45,7 @@ Calcul des émoluments en fonction du temps consacré
 1 Lorsque la présente ordonnance ne prévoit pas de tarifs particuliers, les émolu-
 
 ments sont calculés en fonction du temps consacré.
-2 Le tarif appliqué est de 260 francs par heure.
+2 Le tarif appliqué est de 210 francs par heure.4
 
 Chapitre 2
 Section 1
@@ -61,7 +61,6 @@ Fournisseurs soumis à l’obligation d’annoncer
 
 tion enregistrés et pour la gestion de leurs données s’élève à 960 francs par année et
 par fournisseur.
-
 RO 2007 7101
 1
 RS 784.10
@@ -69,6 +68,9 @@ RS 784.10
 RS 784.106
 3
 RS 172.041.1
+4
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
 
 1
 
@@ -78,7 +80,8 @@ Télécommunications
 
 2 Si la surveillance d’un fournisseur de services de télécommunication engendre une
 
-charge excessive, un émolument supplémentaire calculé en fonction du temps consacré est perçu pour les frais non couverts.
+charge excessive, un émolument supplémentaire calculé en fonction du temps
+consacré est perçu pour les frais non couverts.
 Art. 4
 
 Concessions de service universel
@@ -88,7 +91,7 @@ Concessions de service universel
 de la mise au concours de concessions de service universel, les frais
 d’acquisition de logiciels peuvent être ajoutés aux émoluments fixés en fonction du
 temps consacré et aux débours au sens de l’art. 6, al. 2, de l’ordonnance générale du
-8 septembre 2004 sur les émoluments4.
+8 septembre 2004 sur les émoluments5.
 
 2 Les émoluments pour le traitement des candidatures relatives à une concession de
 
@@ -120,7 +123,7 @@ gestion et le contrôle technique du spectre des fréquences s’élève à:
 a.
 
 84 francs par année et par liaison au sens de l’art. 8, al. 1, let. a et b,
-OREDT5.
+OREDT6.
 
 b.
 
@@ -134,8 +137,8 @@ S’agissant de raccordements sans fil à large bande, l’émolument pour la ge
 contrôle technique du spectre des fréquences s’élève à 80 francs par année et par
 émetteur d’une station centrale, mais au minimum à 2000 francs.
 
-4
 5
+6
 
 2
 
@@ -187,32 +190,41 @@ pour une utilisation des fréquences:
 3 Lorsque des largeurs de bande autres que 12,5 kHz sont attribuées, la somme totale
 
 est divisée par 12,5 kHz, et le résultat arrondi au nombre entier supérieur.
-Art. 10
+4 En cas de co-utilisation d’une installation fixe par plusieurs concessionnaires sans
+
+relation clients entre eux dans le domaine des télécommunications, l’émolument
+pour les fréquences duplex utilisées en commun ne doit être acquitté qu’une seule
+fois. Le débiteur de l’émolument est le principal exploitant de l’installation.7
+Art. 108
 
 Radiocommunications mobiles terrestres sur des fréquences
 de la classe B
 
-1 L’émolument pour l’octroi ou la modification des droits d’utilisation relatifs aux
+S’agissant de radiocommunications mobiles terrestres sur des fréquences de la
+classe B (y compris le canal de coordination), l’émolument pour la gestion et le
+contrôle technique s’élève à 72 francs par année et par concession.
 
-fréquences de la classe B (y compris le canal de coordination) s’élève à 130 francs
-par concession.
-2 L’émolument pour la gestion et le contrôle technique des fréquences de la classe B
+7
+8
 
-(y compris le canal de coordination) s’élève à 72 francs par année et par concession.
+Introduit par le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+
+3
+
+784.106.12
 Art. 11
+
+Télécommunications
 
 Radiocommunications sur ondes courtes et sur ondes longues
 
 S’agissant de radiocommunications sur ondes courtes et de radiocommunications sur
 ondes longues, l’émolument pour la gestion et le contrôle technique du spectre des
 fréquences s’élève à 110 francs par année et par canal attribué.
-
-3
-
-784.106.12
 Art. 12
-
-Télécommunications
 
 Diffusion analogique de programmes de radio ou de télévision
 
@@ -232,8 +244,9 @@ Art. 13
 
 Transmission analogique de la parole et de données sur OUC
 
-S’agissant de la transmission analogique de la parole et de données sur OUC, l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à
-40 francs par année et par canal.
+S’agissant de la transmission analogique de la parole et de données sur OUC,
+l’émolument pour la gestion et le contrôle technique du spectre des fréquences
+s’élève à 40 francs par année et par canal.
 Art. 14
 
 Diffusion numérique de programmes de radio ou de télévision et
@@ -241,12 +254,12 @@ transmission numérique à sens unique de données dans le domaine
 VHF/UHF et sur OUC
 
 1 S’agissant de la diffusion numérique de programmes de radio ou de télévision et
-de la transmission numérique à sens unique de données dans la procédure DVB6,
+de la transmission numérique à sens unique de données dans la procédure DVB9,
 l’émolument pour la gestion et le contrôle technique du spectre des fréquences
-s’élève à 12 000 francs par année et par canal destiné à desservir une région géographique déterminée7.
+s’élève à 12 000 francs par année et par canal destiné à desservir une région géographique déterminée10.
 2 S’agissant de la diffusion numérique de programmes de radio ou de télévision et de
 
-la transmission numérique à sens unique de données dans la procédure DAB8,
+la transmission numérique à sens unique de données dans la procédure DAB11,
 l’émolument pour la gestion et le contrôle technique du spectre des fréquences
 s’élève à 2250 francs par année et par canal de fréquences destiné à desservir une
 région géographique déterminée.
@@ -255,24 +268,10 @@ région géographique déterminée.
 fréquences OUC, un émolument annuel de 15 francs par canal et par millier de
 personnes situées dans la zone de desserte vient s’ajouter à l’émolument prévu à
 l’art. 12, let. a.
-Art. 15
 
-Radars terrestres
-
-S’agissant de radars terrestres, l’émolument pour la gestion et le contrôle technique
-du spectre des fréquences s’élève à 144 francs par année et par concession.
-Art. 16
-
-Radiocommunications aériennes
-
-1 S’agissant
-
-de radiocommunications aériennes, l’émolument pour l’octroi ou la
-modification d’une concession s’élève à 130 francs.
-
-6
-7
-8
+9
+10
+11
 
 4
 
@@ -283,52 +282,48 @@ Cf. art. 2, let. b, des directives VHF/UHF du Conseil fédéral.
 
 Tarifs des émoluments
 
+Art. 15
+
 784.106.12
 
-2 L’émolument pour la gestion et le contrôle technique du spectre des fréquences
+Radars terrestres
 
-s’élève à 96 francs par année et par concession.
-Art. 17
+S’agissant de radars terrestres, l’émolument pour la gestion et le contrôle technique
+du spectre des fréquences s’élève à 144 francs par année et par concession.
+Art. 1612
+
+Radiocommunications aériennes
+
+S’agissant de radiocommunications aériennes, l’émolument pour la gestion et le
+contrôle technique du spectre des fréquences s’élève à 96 francs par année et par
+concession.
+Art. 1713
 
 Radiocommunications maritimes ou rhénanes et radars
 sur des bateaux de la navigation intérieure
 
-1 S’agissant de radiocommunications maritimes ou rhénanes, ou de radars sur des
-bateaux de la navigation intérieure, l’émolument pour l’octroi ou la modification
-d’une concession s’élève à 130 francs.
-2 L’émolument pour la gestion et le contrôle technique du spectre des fréquences
-
-s’élève à 144 francs par année et par concession.
-Art. 18
+S’agissant de radiocommunications maritimes ou rhénanes, ou de radars sur des
+bateaux de la navigation intérieure, l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à 144 francs par année et par concession.
+Art. 1814
 
 Radiocommunications d’amateurs
 
-1 S’agissant de radiocommunications d’amateurs, l’émolument pour l’octroi ou la
+1 S’agissant de radiocommunications d’amateurs, l’émolument pour la gestion et le
 
-modification d’une concession s’élève à 130 francs.
+contrôle technique du spectre des fréquences s’élève à 96 francs par année et par
+concession.
 2 L’émolument
-
-pour l’attribution d’une concession limitée à trois mois au plus
-s’élève à 65 francs.
-
-3 L’émolument pour la gestion et le contrôle technique du spectre des fréquences
-
-s’élève à 96 francs par année et par concession.
-4 L’émolument
 
 pour l’établissement d’un duplicata de la concession s’élève à
 
 50 francs.
-Art. 19
+Art. 1915
 
 Radiocommunications à usage général
 
-1 S’agissant de radiocommunications à usage général, l’émolument pour l’octroi ou
-
-la modification d’une concession s’élève à 65 francs.
-2 L’émolument pour la gestion et le contrôle technique du spectre des fréquences
-
-s’élève à 60 francs par année et par concession.
+S’agissant de radiocommunications à usage général, l’émolument pour la gestion et
+le contrôle technique du spectre des fréquences s’élève à 60 francs par année et par
+concession.
 Art. 20
 
 Essais de radiocommunication
@@ -336,30 +331,42 @@ Essais de radiocommunication
 S’agissant d’essais de radiocommunication, l’émolument pour la gestion et le
 contrôle technique du spectre des fréquences s’élève à 312 francs par année et par
 concession.
-Art. 21
 
-Présentations et contrôles de fonctionnement
+12
+13
+14
+15
 
-1 S’agissant de présentations et de contrôles de fonctionnement, l’émolument pour
-
-l’octroi ou la modification d’une concession s’élève à 130 francs.
-2 L’émolument pour la gestion et le contrôle technique du spectre des fréquences
-
-s’élève à 72 francs par année et par concession.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
 
 5
 
 784.106.12
-Art. 22
+Art. 2116
 
 Télécommunications
 
-Balises de détresse
+Présentations et contrôles de fonctionnement d’installations
+de radiocommunication
 
-1 L’émolument pour l’enregistrement d’une balise de détresse s’élève à 130 francs.
-2 Aucun émolument n’est perçu pour une balise de détresse à usage maritime si elle
+S’agissant de présentations et de contrôles de fonctionnement d’installations de
+radiocommunication, l’émolument pour la gestion et le contrôle technique du spectre
+des fréquences s’élève à 72 francs par année et par concession.
+Art. 2217
 
-fait partie d’une concession de radiocommunication maritime.
+Installations de télécommunication perturbatrices,
+systèmes de localisation et de surveillance
+
+S’agissant d’installations de télécommunication perturbatrices ainsi que de systèmes
+de localisation et de surveillance, l’art. 9 s’applique par analogie. La largeur de
+bande maximale facturée par autorisation est de 50 kHz.
 Art. 23
 
 Réduction des émoluments pour la diffusion de programmes
@@ -368,7 +375,7 @@ de radio ou de télévision
 1 Lorsqu’une concession de radiocommunication sert à diffuser des programmes de
 
 radio ou de télévision avec droit d’accès au sens de l’art. 53, let. b, de la loi fédérale
-du 24 mars 2006 sur la radio et la télévision9, l’autorité réduit de 60 % les émoluments pour la mise au concours, l’attribution, la modification et l’abrogation de la
+du 24 mars 2006 sur la radio et la télévision18, l’autorité réduit de 60 % les émoluments pour la mise au concours, l’attribution, la modification et l’abrogation de la
 concession ainsi que pour la gestion et le contrôle technique du spectre des fréquences.
 2 En mode numérique, la réduction est valable pour la partie de la capacité de trans-
 
@@ -376,7 +383,7 @@ mission requise, dans la concession de radiocommunication, pour la diffusion de
 programmes avec droit d’accès.
 3 L’émolument peut être réduit davantage s’il s’agit des programmes des diffuseurs
 
-visés à l’art. 79, al. 2, de l’ordonnance du 9 mars 2007 sur la radio et la télévision10.
+visés à l’art. 79, al. 2, de l’ordonnance du 9 mars 2007 sur la radio et la télévision19.
 
 Section 3
 
@@ -389,6 +396,14 @@ pour la navigation de plaisance (Short Range Certificate)
 
 Les émoluments pour l’examen en vue de l’obtention du Short Range Certificate
 s’élèvent à:
+
+16
+17
+18
+19
+
+6
+
 a.
 
 90 francs au titre de l’émolument de base;
@@ -400,40 +415,37 @@ b.
 c.
 
 40 francs par discipline théorique.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+RS 784.40
+RS 784.401
+
+Tarifs des émoluments
 
 Art. 25
+
+784.106.12
 
 Examen pour l’obtention du certificat général d’opérateur
 pour la navigation de plaisance (Long Range Certificate)
 
 Les émoluments pour l’examen en vue de l’obtention du Long Range Certificate
 s’élèvent à:
-
-9
-10
-
-6
-
 a.
 
 90 francs au titre de l’émolument de base;
 
-b.
+b.20
 
-100 francs pour l’examen pratique;
+75 francs pour l’examen pratique;
 
 c.
 
 40 francs par discipline théorique.
 
-RS 784.40
-RS 784.401
-
-Tarifs des émoluments
-
 Art. 26
-
-784.106.12
 
 Examen pour l’obtention du certificat de radiotéléphoniste OUC
 pour les radiocommunications de la navigation intérieure
@@ -476,7 +488,7 @@ Art. 29
 
 Attribution de ressources d’adressage
 
-1 L’émolument pour l’attribution d’une ressource d’adressage s’élève à 520 francs.
+1 L’émolument pour l’attribution d’une ressource d’adressage s’élève à 420 francs.21
 2 L’émolument pour l’attribution d’un numéro attribué individuellement s’élève à
 
 60 francs.
@@ -484,25 +496,13 @@ Attribution de ressources d’adressage
 
 libre choix du fournisseur des liaisons nationales et internationales, se calcule en
 fonction du temps consacré.
-4 Les émoluments pour la réattribution immédiate de ressources d’adressage au sens
+20
+21
 
-de l’art. 7, al. 2, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
-dans le domaine des télécommunications11 sont calculés en fonction du temps consacré si le montant obtenu sur la base de l’al. 1 ou 2 s’avère excessif.
-Art. 30
-
-Gestion de ressources d’adressage12
-
-1 L’émolument pour la gestion d’un indicatif, d’un bloc de numéros ou d’un DNIC
-
-s’élève à 200 francs par année.
-
-11
-12
-
-RS 784.104
-Les abréviations utilisées dans le présent article sont explicitées dans l’annexe de l’O du
-6 oct. 1997 sur les ressources d’adressage dans le domaine des télécommunications
-(RS 784.104).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
 
 7
 
@@ -510,6 +510,18 @@ Les abréviations utilisées dans le présent article sont explicitées dans l�
 
 Télécommunications
 
+4 Les émoluments pour la réattribution immédiate de ressources d’adressage au sens
+
+de l’art. 7, al. 2, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
+dans le domaine des télécommunications22 sont calculés en fonction du temps
+consacré si le montant obtenu sur la base de l’al. 1 ou 2 s’avère excessif.
+Art. 30
+
+Gestion de ressources d’adressage23
+
+1 L’émolument pour la gestion d’un indicatif, d’un bloc de numéros ou d’un dixième
+
+de DNIC s’élève à 200 francs par année. 24
 2 Les émoluments pour la gestion d’un numéro attribué individuellement s’élèvent à:
 
 a.
@@ -542,28 +554,51 @@ Art. 32
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
+
+22
+23
+
+24
+25
+26
+
+8
+
 a.
 
 l’ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le
-domaine des télécommunications13;
+domaine des télécommunications25;
 
 b.
 
 l’ordonnance de l’Office fédéral de la communication du 22 décembre 1997
-sur les redevances dans le domaine des télécommunications14.
+sur les redevances dans le domaine des télécommunications26.
+
+RS 784.104
+Les abréviations utilisées dans le présent article sont explicitées dans l’annexe de l’O du
+6 oct. 1997 sur les ressources d’adressage dans le domaine des télécommunications
+(RS 784.104).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+[RO 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
+2004 4273, 2005 5037, 2007 1053 3459]
+[RO 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
+2006 4671, 2007 1051]
+
+Tarifs des émoluments
 
 Art. 33
+
+784.106.12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-13
-14
+9
 
-8
+784.106.12
 
-[RO 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
-2004 4273, 2005 5037, 2007 1053 3459]
-[RO 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
-2006 4671, 2007 1051]
+10
+
+Télécommunications

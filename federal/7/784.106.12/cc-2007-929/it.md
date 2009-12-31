@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ nel settore delle telecomunicazioni
 
 784.106.12
 
-del 7 dicembre 2007 (Stato 1° gennaio 2008)
+del 7 dicembre 2007 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
-visto l’articolo 41 capoverso 2 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC),
+visto l’articolo 41 capoverso 2 della legge del 30 aprile 19971
+sulle telecomunicazioni (LTC),
 ordina:
 
 Capitolo 1: In generale
@@ -42,18 +43,7 @@ Calcolo in funzione del tempo impiegato
 1 Se la presente ordinanza non prevede tariffe particolari, le tasse amministrative
 
 sono calcolate in funzione del tempo impiegato.
-2 Per il calcolo è applicata una tariffa oraria di 260 franchi.
-
-Capitolo 2: Disposizioni particolari
-Sezione 1: Servizi di telecomunicazione
-Art. 3
-
-Fornitori sottoposti all’obbligo di notifica
-
-1 La tassa amministrativa annua per la sorveglianza dei fornitori di servizi di teleco-
-
-municazione registrati e per la gestione dei loro dati ammonta a 960 franchi per ogni
-fornitore.
+2 La tariffa oraria ammonta a 210 franchi.4
 
 RU 2007 7101
 1
@@ -62,6 +52,9 @@ RS 784.10
 RS 784.106
 3
 RS 172.041.1
+4
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
 
 1
 
@@ -69,6 +62,16 @@ RS 172.041.1
 
 Telecomunicazioni
 
+Capitolo 2: Disposizioni particolari
+Sezione 1: Servizi di telecomunicazione
+Art. 3
+
+Fornitori sottoposti all’obbligo di notifica
+
+1 La tassa amministrativa annua per la sorveglianza dei fornitori di servizi di tele-
+
+comunicazione registrati e per la gestione dei loro dati ammonta a 960 franchi per
+ogni fornitore.
 2 Se la sorveglianza di un fornitore di servizi di telecomunicazione comporta un
 
 onere eccessivo, viene riscossa una tassa amministrativa supplementare per i costi
@@ -80,13 +83,13 @@ Concessioni per il servizio universale
 1 In caso di messa a concorso di concessioni per il servizio universale, alle tasse
 
 amministrative calcolate in funzione del tempo impiegato e agli esborsi ai sensi
-dell’articolo 6 capoverso 2 dell’ordinanza generale sugli emolumenti dell’8 settembre 20044 possono essere aggiunti i costi per l’acquisizione di software.
+dell’articolo 6 capoverso 2 dell’ordinanza generale sugli emolumenti dell’8 settembre 20045 possono essere aggiunti i costi per l’acquisizione di software.
 2 Le tasse amministrative per il trattamento delle candidature per una concessione
 
 per il servizio universale sono ripartite in parti uguali tra i candidati.
-3 Le tasse amministrative sono ripartite in parti uguali tra i candidati. Se un candida-
+3 Le tasse amministrative sono ripartite in parti uguali tra i candidati. Se un candi-
 
-to si ritira dalla procedura prima della decisione, la sua parte viene calcolata in
+dato si ritira dalla procedura prima della decisione, la sua parte viene calcolata in
 funzione dei costi insorti fino al momento del ritiro.
 4 La tassa amministrativa annua per la sorveglianza della concessione ammonta a
 
@@ -105,15 +108,28 @@ Ponti radio
 
 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
 delle frequenze utilizzato per i ponti radio ammonta a:
+
+5
+6
+
+2
+
 a.
 
-84 franchi per ogni collegamento ai sensi dell’articolo 8 capoverso 1 lettere a e b OTST5;
+84 franchi per ogni collegamento ai sensi dell’articolo 8 capoverso 1 lettere a e b OTST6;
 
 b.
 
 168 franchi per ogni collegamento ai sensi dell’articolo 8 capoverso 1 lettera c OTST.
 
+RS 172.041.1
+RS 784.106
+
+Tariffe per le tasse amministrative
+
 Art. 7
+
+784.106.12
 
 Collegamenti senza filo a banda larga
 
@@ -121,20 +137,7 @@ La tassa amministrativa annua per la gestione e il controllo tecnico dello spett
 delle frequenze utilizzato per i collegamenti senza filo a banda larga ammonta a
 80 franchi per ogni trasmettitore di una stazione centrale, ma in ogni caso a un
 minimo di 2000 franchi.
-
-4
-5
-
-2
-
-RS 172.041.1
-RS 784.106
-
-Tariffe per le tasse amministrative
-
 Art. 8
-
-784.106.12
 
 Radiocomunicazioni via satellite
 
@@ -146,9 +149,9 @@ Art. 9
 
 Radiocomunicazioni mobili terrestri su frequenze della classe A
 
-1 Sono considerate frequenze armonizzate, le frequenze attribuite a livello interna-
+1 Sono considerate frequenze armonizzate, le frequenze attribuite a livello inter-
 
-zionale a precise condizioni per un’utilizzazione uniforme.
+nazionale a precise condizioni per un’utilizzazione uniforme.
 2 Per le radiocomunicazioni mobili terrestri su frequenze della classe A, la tassa
 
 amministrativa annua per la gestione e il controllo tecnico dello spettro delle frequenze, riscossa per ogni larghezza di banda di 12,5 kHz attribuita, ammonta a:
@@ -175,18 +178,28 @@ per un’utilizzazione delle frequenze:
 3 Se vengono attribuite larghezze di banda diverse da 12,5 kHz, l’intera somma è
 
 suddivisa per 12,5 kHz e arrotondata al numero intero superiore.
-Art. 10
+4 In caso di coutenza di un impianto di radiocomunicazione fisso da parte di più
+
+concessionari senza relazioni con la clientela nel settore delle telecomunicazioni, la
+tassa per le frequenze duplex utilizzate in comune è versata solo una volta. Il debitore della tassa è il gestore principale dell’impianto.7
+
+7
+
+Introdotto dal n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+
+3
+
+784.106.12
+Art. 108
+
+Telecomunicazioni
 
 Radiocomunicazioni mobili terrestri su frequenze della classe B
 
-1 La tassa amministrativa per il rilascio o la modifica di diritti d’utilizzazione su
-
-frequenze della classe B (canale di coordinamento incluso) ammonta a 130 franchi
-per ogni concessione.
-2 La tassa amministrativa annua per la gestione e il controllo tecnico delle frequenze
-
-della classe B (canale di coordinamento incluso) ammonta a 72 franchi per ogni
-concessione.
+Per le radiocomunicazioni mobili terrestri su frequenze della classe B (canale di
+coordinamento incluso) la tassa annua per la gestione e il controllo tecnico ammonta
+a 72 franchi per ogni concessione.
 Art. 11
 
 Radiocomunicazioni su onde corte e onde lunghe
@@ -194,13 +207,7 @@ Radiocomunicazioni su onde corte e onde lunghe
 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
 delle frequenze utilizzato per le radiocomunicazioni su onde corte e onde lunghe
 ammonta a 110 franchi per ogni canale attribuito.
-
-3
-
-784.106.12
 Art. 12
-
-Telecomunicazioni
 
 Diffusione analogica di programmi radiofonici e televisivi
 
@@ -229,16 +236,36 @@ UHF e su OUC
 
 1 Per la diffusione digitale di programmi radiofonici e televisivi e la trasmissione
 
-digitale unidirezionale di dati mediante la procedura DVB6, la tassa amministrativa
+digitale unidirezionale di dati mediante la procedura DVB9, la tassa amministrativa
 annua per la gestione e il controllo tecnico dello spettro delle frequenze, riscossa per
 ogni canale di frequenza destinato alla copertura di una regione geografica ben
-definita7, ammonta a 12 000 franchi.
+definita10, ammonta a 12 000 franchi.
 2 Per la diffusione digitale di programmi radiofonici e televisivi e la trasmissione
 
-digitale unidirezionale di dati mediante la procedura DAB8, la tassa amministrativa
+digitale unidirezionale di dati mediante la procedura DAB11, la tassa amministrativa
 annua per la gestione e il controllo tecnico dello spettro delle frequenze, riscossa per
 ogni canale di frequenza destinato alla copertura di una regione geografica ben
 definita, ammonta a 2250 franchi.
+8
+9
+
+10
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+Cfr. art. 2 lett. a delle direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di
+frequenze per la radio e la televisione nelle bande VHF e UHF (Direttive VHF/UHF;
+FF 2007 3133).
+Cfr. art. 2 lett. c delle direttive VHF/UHF del CF.
+Cfr. art. 2 lett. b delle direttive VHF/UHF del CF.
+
+Tariffe per le tasse amministrative
+
+784.106.12
+
 3 Per la gestione e il controllo tecnico dell’utilizzazione digitale dello spettro delle
 frequenze OUC, in aggiunta alla tassa amministrativa di cui all’articolo 12 lettera a
 viene riscossa una tassa amministrativa annua pari a 15 franchi per ogni utilizzazione delle frequenze e ogni migliaio di persone presenti nella zona di copertura.
@@ -249,71 +276,33 @@ Radar terrestri
 
 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
 delle frequenze utilizzato per i radar terrestri ammonta a 144 franchi per ogni concessione.
-
-6
-
-7
-8
-
-4
-
-Cfr. art. 2 lett. a delle direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di
-frequenze per la radio e la televisione nelle bande VHF e UHF (Direttive VHF/UHF;
-FF 2007 3133).
-Cfr. art. 2 lett. c delle direttive VHF/UHF del CF.
-Cfr. art. 2 lett. b delle direttive VHF/UHF del CF.
-
-Tariffe per le tasse amministrative
-
-Art. 16
-
-784.106.12
+Art. 1612
 
 Radiocomunicazioni aeronautiche
 
-1 La tassa amministrativa per il rilascio o la modifica di una concessione per le
+Per le radiocomunicazioni aeronautiche la tassa annua per la gestione e il controllo
+tecnico dello spettro delle frequenze ammonta a 96 franchi per ogni concessione.
+Art. 1713
 
-radiocomunicazioni aeronautiche ammonta a 130 franchi.
-2 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
+Radiocomunicazioni marittime e renane, radar a bordo
+di imbarcazioni della navigazione interna
 
-delle frequenze ammonta a 96 franchi per ogni concessione.
-Art. 17
-
-Radiocomunicazioni marittime e renane, radar a bordo di imbarcazioni della navigazione interna
-
-1 La tassa amministrativa per il rilascio o la modifica di una concessione per le
-radiocomunicazioni marittime e renane nonché per i radar a bordo di imbarcazioni
-della navigazione interna ammonta a 130 franchi.
-2 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
-
-delle frequenze ammonta a 144 franchi per ogni concessione.
-Art. 18
+Per le radiocomunicazioni marittime e renane nonché per i radar a bordo di imbarcazioni della navigazione interna la tassa annua per la gestione e il controllo tecnico
+dello spettro delle frequenze ammonta a 144 franchi per ogni concessione.
+Art. 1814
 
 Radiocomunicazioni amatoriali
 
-1 La tassa amministrativa per il rilascio o la modifica di una concessione per radioa-
+1 Per le radiocomunicazioni amatoriali la tassa annua per la gestione e il controllo
 
-matori ammonta a 130 franchi.
-2 La tassa amministrativa per il rilascio di una concessione della durata massima di
+tecnico dello spettro delle frequenze ammonta a 96 franchi per ogni concessione.
+2 La tassa per l’allestimento di un duplicato della concessione ammonta a 50 franchi.
 
-tre mesi ammonta a 65 franchi.
-3 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
-
-delle frequenze ammonta a 96 franchi per ogni concessione.
-4 La
-
-tassa amministrativa per l’allestimento di un duplicato della concessione
-ammonta a 50 franchi.
-Art. 19
+Art. 1915
 
 Radiocomunicazioni ad uso generale
 
-1 La tassa amministrativa per il rilascio o la modifica di una concessione per le
-
-radiocomunicazioni ad uso generale ammonta a 65 franchi.
-2 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
-
-delle frequenze ammonta a 60 franchi per ogni concessione.
+Per le radiocomunicazioni ad uso generale la tassa annua per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a 60 franchi per ogni concessione.
 Art. 20
 
 Prove di radiocomunicazione
@@ -321,31 +310,39 @@ Prove di radiocomunicazione
 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
 delle frequenze utilizzato per le prove di radiocomunicazione ammonta a 312 franchi
 per ogni concessione.
-Art. 21
+12
+13
+14
+15
 
-Dimostrazioni di radiocomunicazione e controlli delle funzioni
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
 
-1 La tassa amministrativa per il rilascio o la modifica della concessione per le dimo-
-
-strazioni di radiocomunicazione e i controlli delle funzioni ammonta a 130 franchi.
-2 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
-
-delle frequenze ammonta a 72 franchi per ogni concessione.
 5
 
 784.106.12
-Art. 22
+Art. 2116
 
 Telecomunicazioni
 
-Radiofari d’emergenza
+Dimostrazioni e controlli delle funzioni di radiocomunicazione
 
-1 La tassa amministrativa per la registrazione di un radiofaro d’emergenza ammonta
+Per le dimostrazioni e i controlli delle funzioni di radiocomunicazione la tassa annua
+per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a
+72 franchi per ogni concessione.
+Art. 2217
 
-a 130 franchi.
-2 Se il radiofaro d’emergenza è parte integrante di una concessione per le radioco-
+Sistemi di localizzazione e di sorveglianza nonché impianti di
+telecomunicazione che provocano interferenze
 
-municazioni marittime, non è riscossa alcuna tassa amministrativa.
+Per i sistemi di localizzazione e di sorveglianza e per gli impianti di telecomunicazione che provocano interferenze l’articolo 9 si applica per analogia. Viene fatturata
+una larghezza di banda massima di 50 kHz per ogni autorizzazione.
 Art. 23
 
 Riduzione delle tasse amministrative per la diffusione
@@ -354,7 +351,7 @@ di programmi radiofonici e televisivi
 1 Se, nell’ambito della diffusione di programmi, le emittenti radiotelevisive con
 
 diritto d’accesso ai sensi dell’articolo 53 lettera b della legge federale del 24 marzo
-20069 sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse
+200618 sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse
 amministrative per la messa a concorso, il rilascio, la modifica e la revoca di concessioni di radiocomunicazione nonché per la gestione e il controllo tecnico dello
 spettro delle frequenze, l’autorità riduce queste tasse amministrative del 60 per
 cento.
@@ -363,7 +360,7 @@ trasmissiva che, secondo la concessione di radiocomunicazione, viene richiesta p
 diffondere programmi con diritto d’accesso.
 3 La tassa amministrativa può essere ulteriormente ridotta per i programmi delle
 
-emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 200710 sulla
+emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 200719 sulla
 radiotelevisione.
 
 Sezione 3: Esami e duplicati dei certificati
@@ -373,6 +370,23 @@ Esame per l’ottenimento del certificato limitato per la
 navigazione da diporto (Short Range Certificate)
 
 Le tasse relative all’esame per l’ottenimento del Short Range Certificate ammontano a:
+
+16
+17
+18
+19
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+RS 784.40
+RS 784.401
+
+Tariffe per le tasse amministrative
+
 a.
 
 tassa di base: 90 franchi;
@@ -387,35 +401,22 @@ per ogni materia teorica: 40 franchi.
 
 Art. 25
 
+784.106.12
+
 Esame per l’ottenimento del certificato generale
 per la navigazione da diporto (Long Range Certificate)
 
 Le tasse relative all’esame per l’ottenimento del Long Range Certificate ammontano a:
 a.
 
-9
-10
-
-6
-
 tassa di base: 90 franchi;
 
-RS 784.40
-RS 784.401
-
-Tariffe per le tasse amministrative
-
-b.
-
-esame pratico: 100 franchi;
-
+b.20 esame pratico: 75 franchi;
 c.
 
 per ogni materia teorica: 40 franchi.
 
 Art. 26
-
-784.106.12
 
 Esame per l’ottenimento del certificato di radiotelefonista
 OUC per le radiocomunicazioni della navigazione interna
@@ -458,7 +459,19 @@ Attribuzione di elementi d’indirizzo
 
 1 La tassa amministrativa per l’attribuzione di un elemento d’indirizzo ammonta a
 
-520 franchi.
+420 franchi.21
+
+20
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+
+7
+
+784.106.12
+
+Telecomunicazioni
+
 2 La tassa amministrativa per l’attribuzione di un numero attribuito individualmente
 
 ammonta a 60 franchi.
@@ -468,26 +481,17 @@ codici per la libera scelta del fornitore di servizio per i collegamenti naziona
 internazionali, è calcolata in base al tempo impiegato.
 4 Per la riattribuzione immediata di elementi d’indirizzo ai sensi dell’articolo 7
 
-capoverso 2 dell’ordinanza del 6 ottobre 199711 concernente gli elementi d’indirizzo
+capoverso 2 dell’ordinanza del 6 ottobre 199722 concernente gli elementi d’indirizzo
 nel settore delle telecomunicazioni, la tassa amministrativa è calcolata in base al
 tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 o 2 si
 rivelano eccessive.
-
-11
-
-RS 784.104
-
-7
-
-784.106.12
 Art. 30
 
-Telecomunicazioni
-
-Gestione degli elementi d’indirizzo12
+Gestione degli elementi d’indirizzo23
 
 1 La tassa amministrativa annua per la gestione di un indicativo, di una serie di
-numeri o di un DNIC ammonta a 200 franchi.
+
+numeri o di un decimo di DNIC ammonta a 200 franchi.24
 2 La tassa amministrativa per la gestione di un numero attribuito individualmente
 
 ammonta a:
@@ -514,6 +518,25 @@ Delega dei compiti di gestione degli elementi d’indirizzo
 Se i compiti di gestione degli elementi d’indirizzo sono delegati a terzi mediante
 messa a concorso, si applica per analogia l’articolo 4 capoversi 1 e 2.
 
+21
+22
+23
+24
+
+8
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+RS 784.104
+Le abbreviazioni utilizzate in questo art. sono esplicitate nell’all. all’O del 6 ott. 1997
+concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (RS 784.104).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+
+Tariffe per le tasse amministrative
+
+784.106.12
+
 Capitolo 3: Disposizioni finali
 Art. 32
 
@@ -522,27 +545,30 @@ Abrogazione del diritto vigente
 Sono abrogate le seguenti ordinanze:
 a.
 
-Ordinanza del DATEC del 22 dicembre 199713 sulle tasse amministrative
+Ordinanza del DATEC del 22 dicembre 199725 sulle tasse amministrative
 nel settore delle telecomunicazioni;
 
 b.
 
-Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199714
+Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199726
 sulle tasse nel settore delle telecomunicazioni.
 
 Art. 33
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-12
-13
-14
+25
+26
 
-8
-
-Le abbreviazioni utilizzate in questo art. sono esplicitate nell’all. all’O del 6 ott. 1997
-concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (RS 784.104).
 [RU 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
 [RU 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
 2006 4671, 2007 1051]
+
+9
+
+784.106.12
+
+10
+
+Telecomunicazioni
