@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Verordnung über die Gebühren der kantonalen Verwaltung"
 lang: "de"
-version: "2009-03-23"
-source: "https://www.lexfind.ch/tolv/5510/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/5514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
@@ -25,12 +25,27 @@ gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 beschliesst:
 I.
 Für die Tätigkeiten der kantonalen Verwaltung werden, sofern nicht in einem anderen gesetzlichen Erlass geregelt, die nachfolgenden Gebühren erhoben:
+Allgemeine Gebühren2
+- Gebühr für Verrichtungen zugunsten Privater
+oder in kostenpflichtigen Verfahren, für die kein
+genereller Erlass eine Kostenregelung enthält
+oder Kostenfreiheit vorschreibt
+- Einfache Fotokopien auf Verlangen von Privaten
+oder in kostenpflichtigen Verfahren, pro Seite
+- Farbkopien auf Verlangen von Privaten oder in
+kostenpflichtigen Verfahren pro Seite
 1000
+
+1.–
+2.–
 
 Grosser Rat
 Bewilligung oder Verfügung
 
-2000
+20003
+
+nach Aufwand plus
+Materialauslagen
 
 60.–
 
@@ -48,6 +63,37 @@ bis 120.–
 bis 360.–
 bis 1200.–
 
+Standeskommission
+- Entlassung aus dem Schweizerbürger- und Landrecht
+- Entlassung aus dem Landrecht (durch Erwerb eines Kantonsbürgerrechtes)
+- Namensänderung (Art. 30 ZGB)
+- Bewilligung einer Adoption (Art. 264 ff. ZGB)
+
+1 Mit Revisionen vom 23. März 2009 und 30. November 2009.
+2 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+3 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+2
+
+- Bewilligung eines öffentlichen Inventars (Art. 398
+und 580 ff. ZGB)
+- Zustimmung als vormundschaftliche Aufsichtsbehörde (Art. 422 ZGB)
+- Bewilligung für Fortleitung von Quellen ausserhalb des Bezirkes
+- Bewilligung für Fortleitung von Quellen oder
+Grundwasser über die Kantonsgrenze
+- Ausnahmebewilligung nach Art. 64 Baugesetz
+- Bewilligung oder Verfügung im Interesse eines
+Privaten, für welche nicht eine anderweitige Gebühr festgesetzt ist
+- Rekursentscheid
+Bei mutwilligen Rekursen kann eine Gebühr bis
+auf das Doppelte erhöht werden
+
+2010
+
 60.–
 
 bis 120.–
@@ -61,73 +107,34 @@ bis 240.–
 bis 6000.–
 
 60.–
+60.–
 
 bis 6000.–
-
-30.–
-60.–
-
-bis 2000.–
 bis 2000.–
 
-Standeskommission
-- Entlassung aus dem Schweizerbürger- und Landrecht
-- Entlassung aus dem Landrecht (durch Erwerb eines Kantonsbürgerrechtes)
-- Namensänderung (Art. 30 ZGB)
-- Bewilligung einer Adoption (Art. 264 ff. ZGB)
-- Bewilligung eines öffentlichen Inventars (Art. 398
-und 580 ff. ZGB)
-- Zustimmung als vormundschaftliche Aufsichtsbehörde (Art. 422 ZGB)
-- Bewilligung für Fortleitung von Quellen ausserhalb des Bezirkes
-- Bewilligung für Fortleitung von Quellen oder
-Grundwasser über die Kantonsgrenze
-- Bewilligung einer Lotterie oder Tombola, 2 % der
-Lossumme
-- Ausnahmebewilligung nach Art. 64 Baugesetz
-
-1 Mit Revision vom 23. März 2009.
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-2
-
-- Bewilligung oder Verfügung im Interesse eines
-Privaten, für welche nicht eine anderweitige Gebühr festgesetzt ist
-- Rekursentscheid
-
-60.–
-60.–
-
-bis 3000.–
-bis 5000.–
-
+60.– bis 3000.–
+60.– bis 5000.–
 zuzüglich allfällige
-
-Bei mutwilligen Rekursen kann eine Gebühr bis
-auf das Doppelte erhöht werden
-2010
-
-Kosten eines Augenscheines und Auslagen
+Kosten eines
+Augenscheines und
+Auslagen
 
 Ratskanzlei
 Apostille / Legalisation
-
-20.–
 
 21
 
 Bau- und Umweltdepartement
 
-2110
+21101
 
 Departement und Amtsstellen allgemein
 - Entscheide, Verfügungen, Bewilligungen
-60.– bis 5000.–
-- Durchführung von Sachabklärungen, Umweltverträglichkeitsprüfungen, Augenscheinen, Erstellung von Gutachten, Expertisen, Umweltverträglichkeitsberichten und dgl. durch Amtsstellen oder
-nach Aufwand
-deren Beauftragte
+- Infolge besonderer Verhältnisse (z. B. Grossbauten oder ungenügende Baueingaben) erforderliche zusätzliche Kosten für Abklärungen
+- Umweltverträglichkeitsprüfungen und -berichte,
+Augenscheine, Baukontrollen, Erstellung von
+Gutachten, Expertisen und dgl. durch Amtsstellen
+oder Beauftragte
 
 2120
 
@@ -136,16 +143,32 @@ Jagdverwaltung
 
 - Einschreibegebühr Jagd
 - Spezialeinsätze, Stundenansatz
-2130
 
-Fischereiverwaltung
-- Verfügungen, Bewilligungen
+20.–
+
+60.– bis 5000.–
+nach Aufwand
+
+nach Aufwand
 
 60.– bis 500.–
 oder gemäss
 Vorschriften
 200.–
 120.–
+
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+3
+
+2130
+
+Fischereiverwaltung
+- Verfügungen, Bewilligungen
 
 60.– bis 500.–
 oder gemäss
@@ -155,43 +178,27 @@ Vorschriften
 Bedienungsperson
 120.–
 - Fischereipatent
-gemäss Vorschriften
+oder gemäss
+Vorschriften
 2140
+
+221
 
 Fachkommission Heimatschutz
 - Begutachtungen
-30.– bis 500.–
 - Umfangreichere Abklärungen, Augenscheine,
 Gutachten und dergleichen durch die Kommission
 oder ihre Beauftragten
+
 nach Aufwand
 
-22
-
-Erziehungsdepartement
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-3
-
-Fachkommission Denkmalpflege
-
-23
-
 30.–
 
 bis 500.–
 
-30.–
 20.–
 
-bis 200.–
-
-60.–
-
-bis 500.–
+bis 100.–
 
 Finanzdepartement
 - Mahnung, wobei vorerst eine gebührenfreie Zahlungserinnerung zugestellt wird
@@ -199,83 +206,129 @@ Finanzdepartement
 Begehren um Rechtsöffnung, dem der Richter
 entspricht
 
-2310
+23102
+
+bis 500.–
+
+Erziehungsdepartement
+- Fachkommission Denkmalpflege
+- Unentschuldigtes Nichterscheinen zu Abklärungen, Therapien, Förderlektionen oder zu Besprechungen bei der Berufsberatung, beim schulpsychologischen Dienst oder einer eingesetzten
+Fachkraft; die Rechnungsstellung erfolgt an die
+Eltern
+
+23
+
+30.–
+
+30.–
+20.– bis 200.–
+60.–
 
 Steuerverwaltung
 - Ausstellung eines Steuerausweises (Art. 122 Abs.
 2 StG)
-30.- Auskunft an Verwaltungsbehörden und Gerichte
+- Auskunft an Verwaltungsbehörden und Gerichte
 inkl. Fotokopien (Art. 122 Abs. 3 StG), sofern eine
 Weiterbelastung durch diese nicht möglich ist
-gebührenfrei
 (andernfalls gelten die üblichen Gebühren)
-- Fotokopien aus Steuerakten für Private pro Seite
-1.–
-- Allgemeine Auskünfte für private Zwecke, wenn
-der Aufwand über das normale Mass hinausgeht
-(wird erst bei einem Zeitaufwand ab 20 Min. benach Aufwand
-rechnet)
-- Mahngebühr bei Zahlungsverzug (Art. 160 StG
-und Art. 53 StVO)
-30.–
-- Anhebung der Betreibung (Art. 163 StG)
-20.– bis 200.–
-- Begehren um Rechtsöffnung, dem der Richter
-entspricht
-60.– bis 500.–
-- Steuerstundungsentscheid inkl. Erstellung eines
-allfälligen Abzahlungsplanes (Art. 161 StG)
-20.– bis 200.–
-- Steuererlassentscheid, bei Ablehnung mangels
-Erlassvoraussetzung oder bei Nichteintreten
-(Art. 167 StG)
-100.– bis 200.–
-- Ausstellung individueller Bestätigungen nach Aufwand
-mind. 30.–
 
-2315
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Grundstückschätzungen
-- Erstmalige Schätzungen eines Grundstückes einschliesslich Erlass von Anzeigen und Mitteilungen
-1 ‰ des Verkehrswertes bis Fr. 700'000.– zuzüglich 0,2 ‰ des darüberliegenden Verkehrswertes
-Minimalgebühr
+bis 500.–
 
-60.–
+30.-
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+gebührenfrei
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
 4
 
+- Allgemeine Auskünfte für private Zwecke, wenn
+der Aufwand über das normale Mass hinausgeht
+(wird erst bei einem Zeitaufwand ab 20 Min. berechnet)
+- Mahngebühr bei Zahlungsverzug (Art. 160 StG
+und Art. 53 StVO)
+- Anhebung der Betreibung (Art. 163 StG)
+- Begehren um Rechtsöffnung, dem der Richter
+entspricht
+- Steuerstundungsentscheid inkl. Erstellung eines
+allfälligen Abzahlungsplanes (Art. 161 StG)
+- Steuererlassentscheid, bei Ablehnung mangels
+Erlassvoraussetzung oder bei Nichteintreten
+(Art. 167 StG)
+- Ausstellung individueller Bestätigungen nach Aufwand
+23151
+
+Grundstückschätzungen
+- Erstmalige Schätzungen eines Grundstückes einschliesslich Erlass von Anzeigen und Mitteilungen
+1 ‰ des Verkehrswertes bis Fr. 700'000.– zuzüglich 0,2 ‰ des darüberliegenden Verkehrswertes
+Minimalgebühr
 - Nachschätzungen von Um- oder Erweiterungsbauten oder Neuschätzung auf Begehren des Eigentümers (Die Gebühr beträgt 1 ‰ der Differenz
 bis Fr. 700'000.– zuzüglich 0,2 ‰ des darüberliegenden Betrages. Für eingereichte kubische Berechnungen sowie Bauabrechnungen kann von
-60.– bis 1000.–
 der Gebühr 20 % abgezogen werden.)
 - Für eine bestehende Schätzung, für welche die in
 Lemma 1 und 2 aufgeführten Gründe nicht zutreffen, aber von Amtes wegen infolge veränderter
 Baukosten und Geldwertverhältnisse usw. neu
-10.– bis 300.–
-überprüft wird, entfallen die Gebühren.
+überprüft wird, betragen die Gebühren
 - Schriftliche Auskunft oder Auszug aus dem
 Schätzungskataster
-10.– bis 30.–
 - Einspracheentscheid
-60.– bis 300.–
 - Rekursentscheid exkl. Augenschein
-60.– bis 1000.–
 - Begutachtung durch Fachexperten
+
 nach Aufwand
+30.–
+20.– bis 200.–
+60.–
+
+bis 500.–
+
+20.–
+
+bis 200.–
+
+100.–
+
+bis 200.–
+
+mind. 30.–
+
+60.–
+
+60.–
+
+bis 1000.–
+
+10.–
+
+bis 300.–
+
+10.– bis 30.–
+60.– bis 300.–
+60.– bis 1000.–
+nach Aufwand
+
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+5
+
 24
 
 Gesundheits- und Sozialdepartement
 
-2400
+24001
 
 Departement / Vormundschaftswesen
 Inventar / Rechnungsablage
-- Inventaraufnahme gemäss Art. 398 ZGB je Mitglied pro Stunde exkl. Expertenkosten (die Kosten
-für einen Experten sind separat zu bezahlen)
+- Inventaraufnahme gemäss Art. 398 ZGB je Mitglied pro Stunde exkl. Expertenkosten (die Kosten für einen Experten sind separat zu bezahlen)
 - Prüfung der Verwaltungsrechnung von Bevormundeten, Verbeiständeten (sofern der Mündel
 volljährig ist oder über Fr. 20'000.– Vermögen
 verfügt) pro Stunde
@@ -289,14 +342,15 @@ bis 120.–
 bis 120.–
 
 Handlungsfähigkeitszeugnis
-
-30.–
-
 Vormundschaftliche Geschäfte
 - Zustimmung zu Rechtsgeschäften aller Art und
 gemäss Art. 421 und 422 ZGB
 - Entscheid über die Aufhebung der elterlichen Obhut, Entziehung oder Wiederherstellung der elterlichen Sorge, Anordnung von Kindesschutzmassnahmen (Art. 310 - 315 ZGB)
 - Verwaltung von Vermögen für Personen unbekannten Aufenthaltes pro Jahr
+- Beschlussfassung über Anordnung oder Aufhebung einer Vormundschaft, Beiratschaft, Beistandschaft, vormundschaftliche Aufsicht, vorläufige Fürsorge gemäss Art. 386 ZGB exkl. Kosten
+für Gutachten und Kosten der Erbenermittlung
+
+30.–
 
 60.–
 
@@ -309,30 +363,39 @@ bis 1000.–
 60.–
 
 bis 500.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-5
-
-- Beschlussfassung über Anordnung oder Aufhebung einer Vormundschaft, Beiratschaft, Beistandschaft, vormundschaftliche Aufsicht, vorläufige Fürsorge gemäss Art. 386 ZGB exkl. Kosten
-für Gutachten und Kosten der Erbenermittlung
 
 60.–
 
 bis 2000.–
 
+Persönliche Betreuung und Rechnungslegung im
+Rahmen von Vormund-, Beistand- oder Beiratschaften sowie von Kinderschutzmassnahmen, jährlich
+- bei geringem Aufwand
 200.–
+- bei durchschnittlichem Aufwand
 300.–
-400.–
+- bei überdurchschnittlichem Aufwand
+600.–
 
-bis 400.–
-bis 800.–
+bis 300.–
+bis 600.–
+bis 1200.–
 
-200.–
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-bis 500.–
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+6
+
+Die Standeskommission kann Näheres zur Gebührenerhebung und zur Entschädigung regeln, insbesondere für pauschal nicht abgegoltene besondere
+Verrichtungen oder Auslagen die Gebührenhöhe
+festlegen, die Fälle von Gebührenbefreiung regeln
+oder bestimen, in welchen Fällen der Staat oder der
+Nachlass die Entschädigung trägt oder vorschiesst.
+
+2410
 
 Pflegekinder
 - Amtshandlungen für Pflegekinder, Genehmigung
@@ -362,118 +425,132 @@ Verschollene
 
 bis 1000.–
 
-Persönliche Betreuung und Rechnungslegung
-- bei geringem Aufwand
-- bei durchschnittlichem Aufwand
-- bei überdurchschnittlichem Aufwand
-- Entschädigung für Erziehungsbeistandschaften
-jährlich je nach Aufwand
-Können die Eltern für den Aufwand nicht aufkommen, geht die Entschädigung z.L. des Staates.
-Die Entschädigung beinhaltet eine übliche persönliche Betreuung, wie z.B. regelmässige Kontaktnahme mit Heimen und anderen Institutionen, die Mitwirkung bei der Inventaraufnahme, Einkommensund Vermögensverwaltung, Rechnungsführung,
-Rechnungsablage und Berichterstattung, Anträge
-bei Sozialversicherungsstellen, Organisation von
-Haushaltführung und die Erledigung von Todesfallformalitäten. In der Pauschale nicht enthalten sind
-Barauslagen, die Anschaffung von Kleidern, Porti,
-Fahrspesen etc.
-Beträgt das Vermögen weniger als Fr. 10'000.– wird
-die Entschädigung aus der Staatskasse entrichtet.
-Im Todesfalle werden die Entschädigungen und Barauslagen zu Lasten des Nachlasses erhoben. Ein
-allfälliger Fehlbetrag geht zu Lasten des Staates.
+500.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+bis 2000.–
 
-172.510
+200.–
+200.–
 
-6
+bis 1000.–
+bis 1000.–
 
-In Härtefällen oder bei besonderen Umständen
-kann die Vormundschaftsbehörde/das Vormundschaftssekretariat die Gebühr erlassen
-2410
+200.–
+
+bis 1000.–
+
+200.–
+
+bis 2000.–
+
+200.–
+
+bis 2000.–
+
+200.–
+
+bis 1000.–
+
+200.–
+
+bis 2000.–
 
 Gesundheitsvorsorge und Aufsicht
 Bewilligungen
 - Bewilligung für die Ausübung eines medizinischen
 Berufes
-500.– bis 2000.–
 - Bewilligung für einen Stellvertreter / Fortführung
 einer Praxis
-200.– bis 1000.–
 - Inspektionen von (tier-)ärztlichen Praxen
-200.– bis 1000.–
 - Bewilligung für die Ausübung von anderen Berufen im Gesundheitswesen (die Inspektion von
 Räumlichkeiten und Einrichtungen wird separat in
-200.– bis 1000.–
 Rechnung gestellt)
 - Bewilligung für die Herstellung von (Tier-)Arzneimitteln
-200.–
-bis 2000.–
 - Bewilligung für die Abgabe von (Tier-)Arzneimitteln im Detailhandel und im Rahmen der Berufsausübung
-200.– bis 2000.–
 - Bewilligung zur Lagerung von Blut oder Blutprodukten
-200.– bis 1000.–
 - Bewilligung zum Inverkehrbringen von durch den
 Bundesrat als bewilligungspflichtig erklärten Medizinprodukten
-200.– bis 2000.–
-- Bewilligung gestützt auf das Bundesgesetz über
-die Betäubungsmittel
-150.– bis 1000.–
-- Bewilligung zur Führung einer (tier-)ärztlichen Privatapotheke, Apotheke oder Drogerie
-250.– bis 2500.–
-- Inspektionen in (tier-)ärztlichen Privatapotheken,
-Apotheken, Drogerien und anderen Detailhandelsbetrieben, die (Tier-)Arzneimittel abgeben
-200.– bis 1000.–
-- ohne wesentliche Beanstandungen
-- ausserordentliche Inspektion, mit wesentlichen
-nach Aufwand
-Beanstandungen oder Nachinspektion
-- Prüfung und Bewilligung der Schmerzausschaltung durch das Veterinäramt
-150.– bis 250.–
-- Bewilligung für den Betrieb einer Einrichtung der
-Gesundheitsversorgung
-500.– bis 2500.–
-- Verlängerung von befristeten Bewilligungen im
-Gesundheitswesen
-100.– bis 1500.–
-- Abweisungen von Bewilligungen
-250.– bis 1000.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
 7
 
+- Bewilligung gestützt auf das Bundesgesetz über
+die Betäubungsmittel
+- Bewilligung zur Führung einer (tier-)ärztlichen Privatapotheke, Apotheke oder Drogerie
+- Inspektionen in (tier-)ärztlichen Privatapotheken,
+Apotheken, Drogerien und anderen Detailhandelsbetrieben, die (Tier-)Arzneimittel abgeben
+- ohne wesentliche Beanstandungen
+- ausserordentliche Inspektion, mit wesentlichen
+Beanstandungen oder Nachinspektion
+- Prüfung und Bewilligung der Schmerzausschaltung durch das Veterinäramt
+- Bewilligung für den Betrieb einer Einrichtung der
+Gesundheitsversorgung
+- Verlängerung von befristeten Bewilligungen im
+Gesundheitswesen
+- Abweisungen von Bewilligungen
 25
 
 Justiz-, Polizei- und Militärdepartement
 
-2510
+25101
 
 Departementssekretariat
 - Bewilligung für Arbeiten an Sonn- und Feiertagen
-60.– bis 300.–
 - Signalisationsverfügungen
-60.– bis 300.–
 - Kantonale Zusatzprüfung für Wirte
-40.– bis 120.–
-- Signalisationskommission
-Bewilligung Baugesuch (Tischentscheide)
-keine Gebühr
-Behandlung privatrechtlicher Begehren, ohne Inseratekosten
-60.–
-Behandlung Reklamegesuche, Tischentscheid
-keine Gebühr
-Polizeiliche Entfernung unbewilligter Reklame,
+- Bewilligung einer Lotterie oder Tombola
+Signalisationskommission
+- Behandlung Reklamegesuche, Tischentscheid
+- Polizeiliche Entfernung unbewilligter Reklame,
 weil die Reklame trotz Aufforderung nicht entfernt
 wurde
-100.–
-Bewilligung ausserkantonale Gesuche, pro Standort
-20.–
+- Bewilligung ausserkantonale Gesuche, pro
+Standort
 
-25321
+25322
 
 Verwaltungspolizei
 - Reisendenbewilligung
+
+150.–
+
+bis 1000.–
+
+250.–
+
+bis 2500.–
+
+200.–
+
+bis 1000.–
+
+nach Aufwand
+150.–
+
+bis 250.–
+
+500.–
+
+bis 2500.–
+
+100.–
+250.–
+
+bis 1500.–
+bis 1000.–
+
+60.– bis 300.–
+60.– bis 300.–
+40.– bis 120.–
+2 % der Lossumme
+
+keine Gebühr
+
+100.–
+20.–
 
 Gebühren gemäss
 Verordnung über das
@@ -481,11 +558,17 @@ Gewerbe der
 Reisenden
 (SR 943.11)
 
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch Ausländerverordnung vom 23. März 2009. Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+8
+
 - Umfangreiche Abklärungen etc., welche durch die
 der Verwaltungspolizei angegliederten Abteilungen durchgeführt werden müssen
-nach Aufwand
-- Kopien, pro Stück
-1.–
 Einwohnerkontrolle
 - Heimatausweis für ein Jahr (Neuausstellung)
 Verlängerung für ein weiteres Jahr
@@ -498,6 +581,14 @@ Verlängerung für ein weiteres Jahr
 - Zivilstandsänderung, Adressänderung, Umregistrierung
 - Adressauskünfte, Überprüfen der Personalien
 Bestätigungen
+Passbüro
+- Reisepass
+- biometrischer Reisepass
+- provisorischer Reisepass
+- Identitätskarte
+- Zuschläge
+
+nach Aufwand
 
 15.–
 10.–
@@ -510,60 +601,49 @@ Bestätigungen
 1.– bis 8.–
 pro Adresse
 
-1 Abgeändert durch Ausländerverordnung vom 23. März 2009.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-8
-
-Passbüro
-- Reisepass
-- biometrischer Reisepass
-- provisorischer Reisepass
-- Identitätskarte
-- Zuschläge
-
 Gebühren gemäss
 Ausweisverordnung
 Anhang 2
 (VAwG, SR 143.11)
 
 Amt für Ausländerfragen
-- Verfügungen und Amtshandlungen, für die das Gemäss
+- Verfügungen und Amtshandlungen, für die das
+Gemäss
 Bundesrecht Höchstgebühren vorsieht
 Gebührenverordnung
-ANAG (SR 142.241)
+AuG (SR 142.209)
 - Reisedokumente für ausländische Personen
-Gebühren gemäss VO
-über die Ausstellung
-von Reisedokumenten
-für
+Gebühren gemäss
+VO über die
+Ausstellung von
+Reisedokumenten für
 ausländische
 Personen (RDV; SR
 143.5)
 - Provisorische Bewilligung
 20.– bis 70.–
-- Ausweisung oder Androhung der Ausweisung
+- Androhung der Ausweisung
 100.– bis 1000.–
-- Verwarnung oder Androhung der Wegweisung
+- Androhung der Wegweisung
 60.– bis 500.–
 - Vorübergehende Einstellung oder Aufhebung
 20.– bis 100.–
 - Erstreckung einer Ausreisefrist
 20.– bis 70.–
-- Eintrag einer Anmeldung, Zivilstands- oder Ad10.– bis 20.–
-ressänderung
-- Bestätigungen, Prüfung Garantieerklärung
-20.– bis 70.–
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+9
+
+- Eintrag einer Anmeldung, Zivilstands- oder
+Adressänderung
+- Bestätigungen, Prüfung Verpflichtungserklärung
 - Erteilung von Auskünften (schriftlich)
-10.– bis 70.–
-- Erlass einer Verfügung
-60.– bis 1000.–
-- Verwarnungen
-bis 250.–
+- Verfügung
+- Verwarnung
 Arbeitsbewilligung
 - Jahresaufenthalter (pro Einheit)
 - Praktikanten, Au-pairs, andere Kurzaufenthalter
@@ -571,39 +651,38 @@ Arbeitsbewilligung
 - Grenzgänger
 - Ersatzgesuche
 - Bewilligung zum Stellenantritt/-wechsel
-- Jahresaufenthalter ab BFM-Kontingent gemäss
-eidg. Tarif zuzüglich Fr. 50.– Grundgebühr +
-Fr. 20.– Bearbeitungsgebühr pro bewilligte Einheit
-- Höchstgebühr pro Gesuch resp. Verfügung
-
-150.–
-60.–
-35.–
-35.–
-35.–
-35.–
-
-bis 150.–
-bis 70.–
-bis 70.–
-bis 70.–
-bis 70.–
-
-70.– + eidg. Tarif
-300.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-9
-
 Für besonders aufwändige Entscheide kann die
 Gebühr angemessen erhöht werden. Die Gebühren
 werden unabhängig davon erhoben, ob eine Bewilligung erteilt wird oder nicht. Bei ablehnendem Entscheid wird die Gebühr in der Regel um 50 % ermässigt.
 Zur Bezahlung der Gebühren ist ausschliesslich der
 Arbeitgeber verpflichtet.
 2534
+
+10.–
+
+bis
+
+20.–
+10.–
+60.–
+
+bis 70.–
+bis 70.–
+bis 1000.–
+bis 250.–
+
+60.–
+35.–
+35.–
+35.–
+35.–
+
+150.–
+bis 150.–
+bis 70.–
+bis 70.–
+bis 70.–
+bis 70.–
 
 Eichwesen
 - Nebst den eidg. Eichgebühren werden Fahrspesen, vor allem für Gewichtstransporte, in Rechnung gestellt:
@@ -636,6 +715,15 @@ bis
 1500
 bis
 2000 kg
+- Ist in einem Betrieb mehr als eine Waage gleichzeitig zu eichen, so wird die Spesenvergütung für
+die grösste Waage berechnet. Für jede weitere
+Waage wird ein Zuschlag von 10 % des für sie
+gültigen Ansatzes verrechnet.
+- Tanksäule
+Für jede weitere Tanksäule wird ein Zuschlag von
+10 % des für sie gültigen Ansatzes verrechnet.
+
+20.–
 
 15.–
 19.–
@@ -646,63 +734,40 @@ bis
 62.–
 78.–
 
-- Ist in einem Betrieb mehr als eine Waage gleichzeitig zu eichen, so wird die Spesenvergütung für
-die grösste Waage berechnet. Für jede weitere
-Waage wird ein Zuschlag von 10 % des für sie
-gültigen Ansatzes verrechnet.
-- Tanksäule
 25.–
-Für jede weitere Tanksäule wird ein Zuschlag von
-10 % des für sie gültigen Ansatzes verrechnet.
-- Abgasmessgeräte
-25.–
-- Durchlaufzähler mit grossen Durchflussleistungen nach Aufwand
-- Weitere Auslagen im Sinne von Art. 6 Abs. 4 der
-Verordnung über die Eich- und Kontrollgebühren
-im Messwesen vom 23. November 2005 (Eichgenach Aufwand
-bührenverordnung)
-2540
 
-Kantonspolizei
-Fahrzeuge, auswärtige Dienste, Gewahrsam
-- Personenwagen pro km
-- Motorräder pro km
-- Spezialfahrzeuge (Pinzgauer) für Bergrettung
-- andere Einsätze pro km
-- Beizug auswärtiger Dienste oder Material
-
-2.50
-2.–
-150.–
-4.–, mind. 60.–
-nach Aufwand
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
 10
 
+- Abgasmessgeräte
+- Durchlaufzähler mit grossen Durchflussleistungen
+- Weitere Auslagen im Sinne von Art. 6 Abs. 4 der
+Verordnung über die Eich- und Kontrollgebühren
+im Messwesen vom 23. November 2005 (Eichgebührenverordnung)
+25401
+
+25.–
+nach Aufwand
+
+nach Aufwand
+
+Kantonspolizei
+Fahrzeuge, auswärtige Dienste, Gewahrsam
+- Personenwagen pro km
+- Motorräder pro km
+- Spezialfahrzeuge für Bergrettung
+- andere Einsätze pro km
+- Beizug auswärtiger Dienste oder Material
 - Polizeilicher Gewahrsam pro Tag
 Ausnüchterung ohne Verpflegung
 Gewahrsam mit Verpflegung
 - Transport Betrunkener an Wohnort
-
-200.–
-300.–
-300.–
-
-Verbrauchsmaterial, Barauslagen, Kopien
+Verbrauchsmaterial, Barauslagen
 - Verbrauchsmaterial für Spezialeinsätze
 - Telefonspesen, Porti
-- Erstellen von Kopien pro Stück
-
-nach Aufwand
-nach Aufwand
-1.–
-
-bis 500.–
-
 Tatbestandsaufnahmen
 - StGB-Rapporte / AgT / Arbeitsunfälle / SVGRapporte, bekannte oder unbekannte Täterschaft
 Tatbestandsrapport klein
@@ -712,24 +777,48 @@ ED-Behandlung
 Plan: masstäblich Elcovision (Unfall oder anderer
 Tatbestand)
 
-gemäss Rechnung
+2.50
+2.–
+150.–
+4.–, mind. 60.–
+nach Aufwand
+200.–
+300.–
+300.– bis 500.–
 
-Kripo / KTD
-- Schlussbericht über kriminalpolizeiliche Ermittlungen
-- KTD-Bericht klein
-- KTD-Bericht mittel
-- KTD-Bericht gross
-- ED-Behandlung
-- Erkennungsdienstliche Auswertungen
-- WSA (Wangenschleimhaut-Abstrich)
+nach Aufwand
+nach Aufwand
 
-80.– pro Stunde, max.
-400.– pro Tag
 100.–
 250.–
 500.–
-250.–
 nach Aufwand
+gemäss Rechnung
+
+Kripo / KTD
+- Schlussbericht über kriminalpolizeiliche Ermittlun- 80.– pro Stunde, max.
+gen
+400.– pro Tag
+- KTD-Bericht klein
+100.–
+- KTD-Bericht mittel
+250.–
+- KTD-Bericht gross
+500.–
+- ED-Behandlung
+250.–
+- Erkennungsdienstliche Auswertungen
+nach Aufwand
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+11
+
+- WSA (Wangenschleimhaut-Abstrich)
+
 nach Rechnung
 
 Untersuchung von technischen Geräten im Auftrag
@@ -747,28 +836,15 @@ Häusliche Gewalt
 - Intervention mit Internierung und Info-Rapport
 - Intervention mit Internierung, Anzeigerapport und
 Wegweisung
-
-100.–
-250.–
-250.–
-500.–
-
-Interventionen ohne Rapporterstattung
+Polizeieinsatz ohne Rapporterstattung
 - Fotografien, Pläne, Skizzen
 
 100.–
-nach Aufwand
-
-100.–
+250.–
 250.–
 500.–
+100.–
 nach Aufwand
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-11
 
 Alcotest bei positivem Ergebnis
 
@@ -799,12 +875,10 @@ Polizeiliche Zuführung von Personen an Amtsstellen
 Mietgebühr nach Materialumfang
 - Fundgegenstände
 Vermittlung und Betreuung von Findelhunden
-- Sprengmittelerwerbsscheine
-- Gefahrenmeldeanlagen
-Aufschaltung, Betrieb Gefahrenmeldeanlagen
 
-2544
-
+80.–
+400.–
+nach Aufwand
 Ansätze SAC
 80.–
 400.–
@@ -820,59 +894,47 @@ bis
 20.– bis 200.–
 gebührenfrei
 20.–
-gemäss Bundesrecht
-Vereinbarungen
-zwischen
-JPMD/IGTUS
-Anlagebesitzer
 
-und
-
-Straf- und Massnahmevollzug
-Verfügungen Landesfähnrich
-Verfügungen Straf- und Massnahmevollzug oder
-Bewährungshilfe
-
-2550
-
-80.–
-400.–
-nach Aufwand
-
-Staatsanwaltschaft und Jugendanwaltschaft
-
-bis 250.–
-bis 250.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
 12
 
+- Sprengmittel- und Waffenerwerbsscheine
+- Gefahrenmeldeanlagen
+Aufschaltung, Betrieb Gefahrenmeldeanlagen
+
+25441
+
+gemäss Bundesrecht
+Vereinbarungen
+zwischen
+JPMD/IGTUS und
+Anlagebesitzer
+
+Straf- und Massnahmenvollzug
+Verfügungen Landesfähnrich
+Verfügungen Straf- und Massnahmenvollzug oder
+Bewährungshilfe
+
+25502
+
+bis 250.–
+bis 250.–
+
+Staatsanwaltschaft und Jugendanwaltschaft
 Allgemeine Gebühren, Verfügungen
 - Führungs- und Vorstrafenberichte
-je 20.–
 - Peremtorische Vorladung
-10.–
 - Akteneinsichtgabe an Versicherungen
-10.– bis 500.–
 - Einvernahmen pro Mann pro Stunde
-gemäss StKB
 - Augenschein, Hausdurchsuchung (exkl. Fahrspesen)
-60.– bis 1000.–
 - Verfügungen (Rechtshilfegesuche, Abschlussverfügungen, Expertenaufträge, Korrespondenzen
 usw.)
-60.– bis 1000.–
 - Anlage eines Dossiers und des Aktenverzeichnisses
-20.– bis 500.–
-- Fotokopie pro Seite
-1.—
 - Haftkosten pro Mann und Tag
-Gemäss
-Beschluss
-der
-Standeskommission
+
 Erledigung des Verfahrens, Verfahren vor Gericht,
 Rechtsmittel
 - Strafbefehl (Ausfertigung und Entscheid)
@@ -885,7 +947,22 @@ Vernehmlassungen
 im
 Rechtsmittelverfahren, Antragstellung gemäss
 StPO Art. 127 f.
-- Nachträgliche richterliche Anordnung
+
+je 20.–
+10.–
+10.– bis 500.–
+gemäss StKB
+60.–
+
+bis 1000.–
+
+60.–
+
+bis 1000.–
+
+20.– bis 500.–
+Gemäss Beschluss
+der Standeskommission
 
 20.–
 20.–
@@ -898,10 +975,29 @@ bis 3500.–
 bis 3500.–
 
 50.–
-20.–
 
 bis 1000.–
+
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+13
+
+- Nachträgliche richterliche Anordnung
+
+20.–
+
 bis 500.–
+
+60.–
+100.–
+
+bis 1000.–
+bis 2000.–
 
 60.–
 30.–
@@ -911,6 +1007,13 @@ bis 500.–
 
 In besonders aufwändigen Fällen können die Gebühren verdoppelt, in Bagatellsachen bis auf die
 Hälfte des Mindestansatzes ermässigt werden.
+25761
+
+Zivilschutz
+Schutzraumbewilligungen
+- Dispensation
+- materielle Prüfung und Bewilligungsentscheid
+
 26
 
 Land- und Forstwirtschaftsdepartement
@@ -922,217 +1025,214 @@ Departement allgemein / Kommissionen
 - Kommissionsentscheide
 - Spesen, Porti, Leistungen von Dritten, Verbrauchsmaterial und andere Auflagen
 
-2616
-
-Direktzahlungen
-- Administration und Kontrolle
-
-nach Aufwand
-
-60.–
-
-bis 500.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-13
+26162
 
 2618
 
-Milchwirtschaft
-- Kontroll- und Laborkosten (Hemmstoffe)
-
-gebührenfrei
-
 2622
 
+Direktzahlungen
+- Administration und Kontrolle
+- Nachkontrollen
+
+nach Aufwand
+
+60.– bis 500.–
+nach Aufwand
+
+Milchwirtschaft
+- Kontroll- und Laborkosten (Hemmstoffe)
 Veterinärwesen
 - Verrichtung durch Tierarzt
 - für Inspektionen, Kontrollen, Probenahmen,
 Abnahme von Prüfungen, Expertisen, Berichte,
 Verfügungen, Genehmigungen, Bewilligungen,
-130.– pro Stunde
 Zeugnisse und andere Verrichtungen
 - tierärztliche Abklärungen im Sinne von Art. 10
 und 13 des Hundegesetzes
-140.– pro Stunde
 - Zuschlag an Werktagen zwischen 20.00 Uhr
 und 06.00 Uhr, an Samstagen ab 12.00 Uhr
 sowie an Sonn- und Feiertagen
-65.– pro Stunde
 - Verrichtung durch nicht tierärztliche Inspektoren,
 Kontrolleure und Beauftragte
-100.– pro Stunde
 - Verrichtung durch Administration
+
+gebührenfrei
+
+130.– pro Stunde
+140.– pro Stunde
+
+65.– pro Stunde
+100.– pro Stunde
 90.– pro Stunde
+
+1 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+14
+
 - Grundgebühr pro Besuch auf einem Betrieb im
 Kanton
-40.–
-- Wegentschädigung, mit Auto, je Kilometer (ausserhalb des Kantons)
-2.–
-- Schreibgrundgebühr für Bewilligungen, Verfügungen, Verwarnungen, Ermahnungen und andere
-schriftliche Bescheinigungen (inkl. geringe Abklä60.–
-rungen)
+- Wegentschädigung, mit Auto, je Kilometer
+(ausserhalb des Kantons)
+- Schreibgrundgebühr für Bewilligungen, Verfügungen, Verwarnungen, Ermahnungen und andere schriftliche Bescheinigungen (inkl. geringe Abklärungen)
 - Unterzeichnung von Zeugnissen und Beglaubigungen
-20.–
 - Mahngebühr für ausstehende Viehhandelskontrollen
-250.–
 - Bewilligung Besamungstechniker
-80.–
 - Bewilligung Eigenbestandesbesamer
-50.–
 - Inspektion der Milchproduktion nach Milchsperre
-250.–
 - Administration und Inspektionen im Rahmen von
 Exporten oder Importen von Tieren oder Waren
-50.– bis 2000.–
-- Laborkosten, Spesen, Porti, Leistungen von Drit- nach belegtem Auften, Verbrauchsmaterial und andere Auslagen
-wand
-
+- Laborkosten, Spesen, Porti, Leistungen von Dritten, Verbrauchsmaterial und andere Auslagen
 2644
+
+2660
+
+2688
 
 Hoch- und Tiefbauten
 - Meliorationswesen
 
-2660
-
 Natur- und Landschaftsschutz
 - Kontrollen und andere Verrichtungen in Ausführung der Natur- und Heimatschutzgesetzgebung
-
-0
-
-0
-
-2 /00 bis 10 /00 (max.
-Fr. 3'000.–)
-
-30.–
-
-bis 500.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
-
-172.510
-
-2688
-
-14
-
 Fachstelle GIS
 - Bearbeitungsgebühr für Planabgabe
-
-20.– bis 500.–
-(Grössere Aufträge
-nach Aufwand)
 
 27
 
 Volkswirtschaftsdepartement
 
-2700
+27001
 
-Stiftungs- und BVG-Aufsicht
-- Prüfung der Jahresrechnung einer Stiftung
-Registrierte BVG-Stiftung
-Patronale Stiftung
-Klassische Stiftung
+Stiftungsaufsicht
+Verfügungen der Aufsichtsbehörde
 
-1000.–
-200.–
+27122
+
+40.–
+2.–
+
+60.–
+20.–
+250.–
+80.–
+50.–
+250.–
+50.– bis 2000.–
+nach belegtem
+Aufwand
+
+0
+
+0
+
+2 /00 bis 10 /00
+(max. Fr. 3'000.–)
+
+30.–
+
+bis 500.–
+
+20.– bis 500.–
+(Grössere Aufträge
+nach Aufwand)
+
 100.–
-
-bis10000.–
-bis 4000.–
-bis 2000.–
-
-- Sonstige Verfügungen der Aufsichtsbehörde
-
-100.–
-
-bis 2000.–
 
 Handelsregisteramt
 - Handelsregisterauszug
 beglaubigt
-unbeglaubigt ab Internet durch Kunden
-unbeglaubigt auf Papier
-vorzeitige Ausstellung
-- Prüfen von Belegen und Entwürfen
-- Abklärungen
-- unbeglaubigte Kopie
-- beglaubigte Kopie
-- Verfügungen des Handelsregisteramtes
+
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+bis 2000.–
 
 30.–
-keine Gebühr
-20.–
-150.–
-nach Aufwand
-nach Aufwand
-1.– pro Seite*
-5.– pro Seite
-200.– bis 2000.–
 
-2712
-
-2726
-
-Arbeitsinspektorat
-- Planungsgenehmigung industrieller Neu- und
-Umbauten
-Umbauter Raum in m3 Basisgebühr
-
-bis 2000
-100.–
-2001 - 5000
-150.–
-5001 - 7500
-200.–
-7501 - 10000
-300.–
-je weitere 1000 m3 zusätzlich
-- Betriebsbewilligung eines industriellen Betriebes
-- Temporäre Arbeitsbewilligung für Nacht- oder
-Sonntagsarbeit, drei- oder mehrschichtige Arbeit,
-ununterbrochener Betrieb nach ArG
-* unter Fr. 10.– erfolgt keine Rechnungsstellung
-
-Gebührenbereich bei
-Berücksichtigung des
-Arbeitsaufwandes
-80.– bis 120.–
-120.– bis 180.–
-160.– bis 240.–
-240.– bis 360.–
-20.–
-50 % der Plangenehmigungsgebühr
-
-60.–
-
-bis 250.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
 15
 
-- Bewilligung zur Aufstellung und Inbetriebnahme
-von Druckbehältern, Dampfgefässen und Maschinen mit Druckbehältern
-Zuschlag für jedes weitere Objekt
+unbeglaubigt ab Internet durch Kunden
+unbeglaubigt auf Papier
+vorzeitige Ausstellung
+- Prüfen von Belegen und Entwürfen
+- Abklärungen
+- beglaubigte Kopie
+- Verfügungen des Handelsregisteramtes
+27261
+
+Arbeitsinspektorat
+- Planungsgenehmigung
+industrieller Neu- und
+Umbauten
+Umbauter Raum in m3
+
+Richtgebühr
+
+bis 2000
+250.–
+2001 - 5000
+400.–
+5001 - 7500
+600.–
+7501 - 10000
+700.–
+3
+je weitere 1000 m zusätzlich
+- Betriebsbewilligung eines industriellen Betriebes
+
+- Temporäre Arbeitsbewilligung für Nacht- oder
+Sonntagsarbeit, drei- oder mehrschichtige Arbeit,
+ununterbrochener Betrieb nach ArG
 - Bewilligung für die Beschäftigung von Jugendlichen
 2728
 
-60.–
-10.–
-60.–
+keine Gebühr
+20.–
+150.–
+nach Aufwand
+nach Aufwand
+5.– pro Seite
+200.– bis 2000.–
+
+Gebührenbereich bei
+Berücksichtigung des
+Arbeitsaufwandes
+200.– bis 300.–
+300.– bis 500.–
+500.– bis 700.–
+600.– bis 800.–
+50.–
+50 % der
+Plangenehmigungsge
+bühr
+
+100.–
 
 Grundbuchwesen
 Kommt die Unterzeichnung oder die Grundbucheintragung eines Rechtsgeschäftes nicht zustande,
 kann die Gebühr angemessen ermässigt werden.
 Grundbuch
+
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+
+bis 300.–
+100.–
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+172.510
+
+16
+
 Eintragung von Handänderungen
 - Eintragung einer Handänderung infolge Kauf,
 Tausch, Schenkung, freiwilliger Versteigerung,
@@ -1147,46 +1247,41 @@ einer Gemeinschaft zur gesamten Hand oder wegen Änderungen der Gesellschaftsfor
 Firmennamens oder in anderen Fällen der Gesamtnachfolge.
 - Gantgebühr bei Grundstückversteigerungen
 (Nach Erteilung des Zuschlages gleiche Gebühren wie bei den übrigen Verträgen auf Eigentumsübertragung)
+- Eigentumsübertragungen aufgrund des Fusionsgesetzes
 
-0
+Grundpfandrechte
 
-1 /00 des Handänderungswertes
-mind.
-50.–, sofern die Handänderung der öffentlichen Beurkundung
-bedarf; sofern für die
-Handänderung keine
+1 0/00 des
+Handänderungswertes mind. 50.–,
+sofern die Handänderung der
+öffentlichen Beurkundung bedarf;
+sofern für die Handänderung keine
 öffentliche Beurkundung erforderlich ist,
-0
-2 /00 des Handänderungswertes,
-mind.
+2 0/00 des Handänderungswertes, mind.
 100. –
 100.–
-0
-2 /00 des Handänderungswertes,
-mind.
+2 0/00 des Handänderungswertes, mind.
 100.–
 
 50.–
 
 bis 500.–
 
-500.–
+500.– bis 5000.–
+2 0/00 des Handänderungswertes, mind.
+100.–
 
-bis 5000.–
-
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
-16
+17
 
-- Eigentumsübertragungen aufgrund des Fusionsgesetzes
-
-Grundpfandrechte
 - Eintragung einer Gült oder eines Schuldbriefes
 (Bei Neuerrichtung von Gülten oder Schuldbriefen
 unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf die Differenz zwischen
-er bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50 – sofern eine öffentliche Beurkundung erforderlich bzw. 100.– sofern keine öffentliche Beurkundung erforderlich
+er bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50 – sofern eine öffentliche Beurkundung erforderlich bzw. 100.–
+sofern keine öffentliche Beurkundung erforderlich
 ist.)
 
 - Eintragung einer Grundpfandverschreibung (Bei
@@ -1211,26 +1306,22 @@ Pfandrecht
 Stückzahl der Pfandtitel können nach Ermessen
 des Grundbuchverwalters gebührenfrei erfolgen.
 - Zustimmungserklärung der vertraglich nachgehenden Grundpfandgläubiger
+Dienstbarkeiten und Grundlasten
+- Eintragung von Dienstbarkeiten und Grundlasten,
+je Servitut
 
-0
+1 0/00 des
+Pfandrechtsbe-trages,
+mind. 50.–, sofern die
+Errichtung der öffentlichen Beurkundung
+bedarf; sofern für die
+Errichtung keine
+öffentliche Beurkundung erforderlich ist,
+2 0/00 des Pfandrechts-betrages,
+mind. 100.–, max.
+4000.–
 
-2 /00 des Handänderungswertes,
-mind.
-100.–
-
-0
-
-1 /00 des Pfandrechtsbetrages, mind. 50.–,
-sofern die Errichtung
-der öffentlichen Beurkundung bedarf; sofern für die Errichtung
-keine öffentliche Beurkundung erforderlich
-0
-ist, 2 /00 des Pfandrechtsbetrages, mind.
-100.–, max. 4000.–
-
-0
-
-1 /00 des zu
+1 0/00 des zu
 sichernden Betrages
 mind 50.–, max.
 2000.–
@@ -1250,17 +1341,17 @@ gebührenfrei
 
 10.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+60.–
+
+bis 1000.–
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
-17
+18
 
-Dienstbarkeiten und Grundlasten
-- Eintragung von Dienstbarkeiten und Grundlasten,
-je Servitut
-- Beurkundung selbständiges und dauerndes
-Baurecht
+- Beurkundung selbständiges und dauerndes Baurecht
 - Textliche Änderungen bestehender Dienstbarkeiten oder Nachträge zu solchen, je Dienstbarkeit
 - Prüfung und Bereinigung eingetragener Dienstbarkeiten bei Grenzmutationen
 - Löschung, je Dienstbarkeit bzw. Grundlast
@@ -1286,10 +1377,14 @@ Miteintragungen
 - Eintragung des Eigentumsüberganges
 - Grundpfandrechte
 - Dienstbarkeiten, Grundlasten, Vor- und Anmerkungen
-
-60.–
-
-bis 1000.–
+Begründung von Mit- und Stockwerkeigentum
+Anpassungen, Nachträge zu Mit- und Stockwerkeigentum
+Übrige Handlungen
+- Teilung, Vereinigung oder Grenzänderung von
+Grundstücken
+- Grundbuchauszüge
+- Bescheinigungen
+- Eröffnung und Schliessung von Grundbuchblättern
 
 200.–
 
@@ -1298,44 +1393,32 @@ bis 2000.–
 20.–
 
 bis 400.–
-
 10.–
 10.–
 
 60.–
-60.–
-60.–
-60.–
-10.–
-30.–
-30.–
-10.–
 
 bis 500.–
-
 60.–
-100.–
+60.–
+60.– bis 500.–
+10.–
+30.– bis 300.–
+30.– bis 300.–
+10.–
+
 60.–
 
 bis 100.–
-
-bis 500.–
-bis 300.–
-bis 300.–
-
-bis 400.–
-
+100.–
+60.– bis 400.–
 10.–
 
 60.–
 60.–
 
 bis 200.–
-
 60.–
-
-Begründung von Mit- und Stockwerkeigentum
-Anpassungen, Nachträge zu Mit- und Stockwerkeigentum
 
 500.–
 
@@ -1345,27 +1428,20 @@ bis 5000.–
 
 bis 1000.–
 
-Übrige Handlungen
-- Teilung, Vereinigung oder Grenzänderung von
-Grundstücken
-- Grundbuchauszüge
-
 200.–
 30.–
+20.–
 
 bis 2000.–
 bis 600.–
+bis 200.–
+20.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+19
 
 172.510
 
-18
-
-- Bescheinigungen
-20.– bis 200.–
-- Eröffnung und Schliessung von Grundbuchblättern
-20.–
 - Schuldübernahmeanzeigen
 10.–
 - Vermessungsauftrag an den Grundbuchgeometer
@@ -1387,6 +1463,8 @@ Erbenermittlung
 - öffentlicher Erbenaufruf; pro Media (+ Kosten der
 Inserate)
 
+60.–
+7.–
 100.–
 
 Inventaraufnahme nach Zeitaufwand
@@ -1406,33 +1484,29 @@ Ganten, Bildung von Losen, Erbschaftsverwaltungen nach Zeitaufwand
 
 120.– pro Stunde
 
-60.–
-7.–
-
 Aufstellung des öffentlichen Inventars, Ausarbeitung
-des Teilungsvertrages, Vorarbeiten, Besprechungen
-und Liquidationsarbeiten
-120.– pro Stunde
-Annahme- und Ausschlagungserklärungen und Voll30.– pro Seite
-machten
-Amtliche Liquidation (Art. 593 ZGB und Art. 82
-EGzZGB)
+des Teilungsvertrages, Vorarbeiten, Besprechungen und Liquidationsarbeiten
+Annahme- und Ausschlagungserklärungen und
+Vollmachten
+Amtliche Liquidation (Art. 593 ZGB und Art. 82 EGzZGB)
 - Anordnung
 - Durchführung
 
 Willensvollstreckerbescheinigung
 
+120.– pro Stunde
+30.– pro Seite
+
 150.– bis 750.–
-3 - 5 % der
-Nachlassaktiven
-mind. aber 750.–
+3 - 5 % der Nachlassaktiven mind. aber
+750.–
 75.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
-19
+20
 
 Entgegennahme, Registrierung, Aufbewahrung und
 Herausgabe letztwilliger Verfügungen und Erbverträge inkl. Bescheinigung; einmalige Gebühr pro
@@ -1453,6 +1527,24 @@ Beurkundungen im Gesellschaftsrecht
 - Statutenänderung ohne Kapitalveränderung
 - Stammanteilsübertragung etc.
 - Gemäss Fusionsgesetz
+Beurkundungen im Ehe- und Erbrecht sowie gemäss Partnerschaftsgesetz
+- Abschluss, Abänderung oder Aufhebung eines
+Ehevertrages (Art. 182 ZGB)
+- Erbvertrag
+- Öffentliche letztwillige Verfügungen
+- Entwurf für eigenhändige letztwillige Verfügungen
+Beurkundungen im Sachenrecht
+- Handänderungsvertrag
+
+- Vorvertrag zu einem Handänderungsvertrag
+- Errichtung Gült und Schuldbrief
+
+- Errichtung von Grundpfandverschreibungen (Bei
+Neuerrichtung von Grundpfandverschreibungen
+unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf der Differenz zwischen
+der bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50.–)
+- Erhöhung der Pfandsumme je Grundpfandverschreibung
+- Vorgangsänderung je Pfandrecht
 
 400.–
 
@@ -1470,13 +1562,6 @@ bis 1000.–
 bis 500.–
 bis 4000.–
 
-Beurkundungen im Ehe- und Erbrecht sowie gemäss Partnerschaftsgesetz
-- Abschluss, Abänderung oder Aufhebung eines
-Ehevertrages (Art. 182 ZGB)
-- Erbvertrag
-- Öffentliche letztwillige Verfügungen
-- Entwurf für eigenhändige letztwillige Verfügungen
-
 150.–
 150.–
 150.–
@@ -1487,59 +1572,33 @@ bis 1200.–
 bis 1200.–
 bis 1200.–
 
-Beurkundungen im Sachenrecht
-- Handänderungsvertrag
-
-- Vorvertrag zu einem Handänderungsvertrag
-- Errichtung Gült und Schuldbrief
-
-- Errichtung von Grundpfandverschreibungen (Bei
-Neuerrichtung von Grundpfandverschreibungen
-unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf der Differenz zwischen
-der bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50.–)
-- Erhöhung der Pfandsumme je Grundpfandverschreibung
-- Vorgangsänderung je Pfandrecht
-
-0
-
-1 /00 des Handänderungswertes,
-mind.
-60.–
-0
-1 /00, mind. 60.–
+1 0/00 des
+Handänderungswertes, mind. 60.–
+1 0/00, mind. 60.–
 0
 1 /00 des Pfandrechtbetrages, mind. 60.–,
 max. 2000.–
 
-0
-
-1 /00 des zu
+1 0/00 des zu
 sichernden Betrages
 mind. 60.–, max.
 2000.–
-0
-1 /00 der Differenz,
-mind.
-60.–,
-max.
+1 0/00 der Differenz,
+mind. 60.–, max.
 2000.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
-20
+21
 
 - Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen, je Pfandrecht
 - Wiederauszahlungsklausel, je Pfandrecht
 - Dienstbarkeiten und Grundlasten, je Servitut (gilt
 auch für Vorverträge)
 - Kaufs-, Rückkaufs- und Vorkaufsrechte, je Recht
-
-20.–
-20.–
-
 - Rückfallsrecht bei Schenkungen
 - Nachrückungsrecht bei Grundpfandrechten
 - Begründung oder Abänderung von Mit- oder
@@ -1548,15 +1607,17 @@ Stockwerkeigentum
 Weitere Beurkundungen
 - Bürgschaften
 
+20.–
+20.–
 100.–
 
 bis 1000.–
 
 100.–
-60.–
-60.–
 
 bis 1000.–
+60.–
+60.–
 
 300.–
 
@@ -1566,9 +1627,7 @@ bis 3000.–
 
 bis 1000.–
 
-0
-
-1 /00 des
+1 0/00 des
 Haftungsbetrages
 
 + für jede Unterschrift des zustimmenden Ehegatten oder eingetragenen Partners
@@ -1576,49 +1635,47 @@ Haftungsbetrages
 - Ersatz der Unterschrift
 - Dokumente / Willensäusserungen verschiedener
 Art
-Beglaubigungen
-- Beglaubigung einer Unterschrift
-- Beglaubigung einer Fotokopie
-- Lebensbescheinigungen
+
+40.–
 
 10.–
-40.–
-60.–
-
 bis 150.–
+60.–
 
 20.–
 
 bis 200.–
 
+Beglaubigungen
+- Beglaubigung einer Unterschrift
+- Beglaubigung einer Fotokopie
+- Lebensbescheinigungen
+
 20.–
 10.–
 10.–
 
-II.
-1. Für Aufwendungen (Gutachten, Fakturierungen etc.), Begehungen usw., die über
-das normale Mass hinausgehen, werden zusätzlich die effektiven Kosten in
+II. 1
+1. Für Aufwendungen (Gutachten, Fakturierungen etc.), Begehungen usw., die
+über das normale Mass hinausgehen, werden zusätzlich die effektiven Kosten in
 Rechnung gestellt.
 2. Zur Sicherstellung der voraussichtlichen Gebühren und Amtskosten kann in nicht
 streitigen Verfahren ein Kostenvorschuss, der innert angemessener Frist zu leisten ist, festgelegt werden. Wird dieser Aufforderung nicht entsprochen, so kann
-die anbegehrte Amtshandlung unterbleiben. Ein Kostenvorschuss ist insbesondere zu fordern, wenn ein Begehren offensichtlich aussichtslos ist und keine Gewähr für die Bezahlung der Gebühr und der Amtskosten besteht. Die Erhebung
-eines Kostenvorschusses im Einsprache- und Rekursverfahren ist ausgeschlossen.
-3. Die Zustellungskosten sind in den Gebühren nicht enthalten.
+die anbegehrte Amtshandlung unterbleiben. Ein Kostenvorschuss ist insbesondere zu fordern, wenn ein Begehren offensichtlich aussichtslos ist und keine
+Gewähr für die Bezahlung der Gebühr und der Amtskosten besteht. Die Erhebung eines Kostenvorschusses im Einsprache- und Rekursverfahren ist ausgeschlossen.
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – März 2009
-21
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 172.510
 
-III.
-1
+22
 
+3. Die Zustellungskosten sind in den Gebühren nicht enthalten.
+4. Bei Vorliegen spezieller Verhältnisse kann die Gebühr dem Aufwand entsprechend angemessen angepasst werden, in Härtefällen oder bei Kosten unter
+Fr. 10.-- kann auf eine Gebührenerhebung verzichtet werden.
+5. Die Standeskommission ist berechtigt, in ihren Erlassen gegenstandsbezogen
+und auf der Grundlage des Aufwandes weitere Gebühren bis zu einer Maximalhöhe von Fr. 1'000.-- festzulegen und deren Erhebung zu regeln.
+III.
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Juli 2007 in
 Kraft.
-2
-
-Sie ersetzt die Verordnung über die Gebühren der kantonalen Verwaltung (GebV)
-vom 26. März 2001.
-3
-
-Die Standeskommission hebt die Abs. 2 und 3 von Ziff. III nach deren Vollzug auf.
