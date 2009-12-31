@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/66289/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/66291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -770,8 +770,8 @@ Berufsbildung von diesem Grundsatz abweichen.9
 2
 
 Die Entschädigung der Kommission für Qualifikationsverfahren und der
-Prüfungsexperten beträgt Fr. 30.– pro Stunde. Die Spesenentschädigung
-richtet sich nach den Bestimmungen für die kantonale Verwaltung.
+Prüfungsexperten beträgt Fr. 40.– pro Stunde. Die Spesenentschädigung
+richtet sich nach den Bestimmungen für die kantonale Verwaltung.10
 3
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag wird das erforderliche
@@ -809,22 +809,22 @@ Durch diese Ausführungsbestimmungen werden im Sinne von Art. 132
 Abs. 3 Bst. b BiG und Art. 25 Abs. 2 BiV folgende Erlasse abgelöst und
 ausser Kraft gesetzt:
 a. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung (Berufsbildungsverordnung) vom 8. September 199510,
+Berufsbildung (Berufsbildungsverordnung) vom 8. September 199511,
 b. die Verordnung über die Berufsbildung des Landwirts und der Bäuerin
-vom 30. Juni 197811,
+vom 30. Juni 197812,
 c. die Verordnung über die hauswirtschaftliche Weiterbildung vom
-13. November 198712.
+13. November 198713.
 2
 
 Es werden aufgehoben:
 a. die Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die
-Zuständigkeiten) vom 4. Juli 200613,
+Zuständigkeiten) vom 4. Juli 200614,
 b. die Ausführungsbestimmungen über Gebühren und Entschädigungen im
-Berufsbildungsbereich vom 14. Oktober 199714,
+Berufsbildungsbereich vom 14. Oktober 199715,
 c. die Ausführungsbestimmungen über die Kostgelder an der
-landwirtschaftlichen Schule in Giswil vom 15. September 199215,
+landwirtschaftlichen Schule in Giswil vom 15. September 199216,
 d. die Ausführungsbestimmungen über Kurs- und Schulgelder an der
-hauswirtschaftlichen Fachschule vom 28. Juni 199416.
+hauswirtschaftlichen Fachschule vom 28. Juni 199417.
 Art. 53
 
 Inkrafttreten
@@ -848,11 +848,13 @@ Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 14
 15
 16
+17
 
 ABl 2007, 492; geändert durch Nachtrag vom 19. August 2008, in Kraft rückwirkend
 seit 1. August 2008 (ABl 2008, 1360), die Ausführungsbestimmungen über die
 Kantonsschule vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1998),
-und Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (ABl 2009, 815)
+Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (ABl 2009, 815), und
+Nachtrag vom 17. März 2009, in Kraft seit 1. Januar 2010 (ABl 2009, 469)
 SR 412.10
 GDB 410.1
 GDB 410.11
@@ -861,6 +863,7 @@ GDB 416.212
 Eingefügt durch die AB über die Kantonsschule vom 25. November 2008 (Art. 16)
 Geändert durch Nachtrag vom 12. Mai 2009
 Geändert durch Nachtrag vom 19. August 2008
+Geändert durch Nachtrag vom 17. März 2009
 LB XXIII 427, XXV, 309, XXV, 381, ABl 2001, Anhang S. 48, ABl 2006, 1014
 LB XVI, 180, XXII, 235, XXV, 309, ABl 2001, 109
 LB XX, 97, XXIII, 427
