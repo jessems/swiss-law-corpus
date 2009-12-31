@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordonnance du 26 novembre 2003 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 26 novembre 2003 (Etat le 1er janvier 2009)
+du 26 novembre 2003 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 3, 102, al. 1bis, et 150, al. 1, de la loi du 3 février 1995 sur l’armée
@@ -160,7 +160,8 @@ Ordonnance
 
 3 Les brigades, les régions territoriales, les formations d’application et la sécurité
 
-militaire sont considérées comme des Grandes Unités.5
+militaire sont considérées comme des Grandes Unités, les régions de police militaire
+comme des corps de troupe et les détachements comme des unités de troupe.5
 4 Le DDPS règle les subordinations particulières des corps de troupes et des forma-
 
 tions dans les domaines de l’instruction et des affaires personnelles.
@@ -230,7 +231,8 @@ b.
 
 l’ordonnance du 22 juin 1994 concernant l’état-major de l’armée9.
 
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5047).
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6499).
 RS 321.0
 RS 172.220.1
 [RO 1995 706, 1996 163, 2000 85 2860, 2001 3333, 2002 723 appendice 2 ch. 5]
@@ -257,8 +259,9 @@ Appendice10
 
 10
 
-Cet appendice et ses modifications ne sont pas publiés dans le RO (voir RO 2004 5047,
-2005 5253, 2007 79 5253, 2008 6449).
+Cet appendice et ses modifications ne sont pas publiés dans le RO selon l’art. 6 de la loi
+du 18 juin 2004 sur les publications officielles (RS 170.512; voir RO 2004 5047,
+2005 5253, 2007 79 5253, 2008 6449, 2009 6499).
 
 5
 
