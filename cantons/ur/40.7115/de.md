@@ -1,206 +1,115 @@
 ---
 jurisdiction: "UR"
 number: "40.7115"
-title: "REGLEMENT über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen"
+title: "Reglement über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/90412/de"
+version: "2010-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.7115/versions/822/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18206"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.7115
-REGLEMENT
-über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen (Smog-Reglement)
-(vom 4. September 20071; Stand am 1. September 2007)
+
+Reglement<br>über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen
+
+(Smog-Reglement)
+
+Vom 04.09.2007 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 3 Absatz 6 des Strassenverkehrsgesetzes vom 19.
-Dezember 1958 (SVG)2, Artikel 64 des Kantonalen Umweltgesetzes vom
-11. März 2007 (KUG)3 und Artikel 94 Absatz 1 der Kantonsverfassung4,
+
+gestützt auf Artikel 3 Absatz 6 des Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG, SR 741.01), Artikel 64 des Kantonalen Umweltgesetzes vom 11. März 2007 (KUG, RB 40.7011) und Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-Artikel 1
 
-Geltungsbereich
+###### Artikel 1 Geltungsbereich
 
-1 Dieses
+<sup>1</sup> Dieses Reglement bestimmt die Massnahmen und das Verfahren zur kurzfristigen Bekämpfung gesundheitsgefährdender Luftbelastungen, insbesondere bei ungünstigen Wetterlagen.
 
-Reglement bestimmt die Massnahmen und das Verfahren zur
-kurzfristigen Bekämpfung gesundheitsgefährdender Luftbelastungen,
-insbesondere bei ungünstigen Wetterlagen.
-2 Vorbehalten bleiben anderweitige zeitlich begrenzte Sofortmassnahmen,
-die der Regierungsrat bei übermässigen Belastungen der Luft mit Schadstoffen anordnet.
-Artikel 2
+<sup>2</sup> Vorbehalten bleiben anderweitige zeitlich begrenzte Sofortmassnahmen, die der Regierungsrat bei übermässigen Belastungen der Luft mit Schadstoffen anordnet.
 
-Koordination
+###### Artikel 2 Koordination
 
-Die Gesundheits-, Sozial- und Umweltdirektion stellt bei der kurzfristigen
-Bekämpfung gesundheitsgefährdender Luftbelastungen die Koordination mit
-den Zentralschweizer Kantonen, den Nachbarkantonen und den kantonalen
-Stellen sicher.
-Artikel 3
+<sup>1</sup> Die Gesundheits-, Sozial- und Umweltdirektion stellt bei der kurzfristigen Bekämpfung gesundheitsgefährdender Luftbelastungen die Koordination mit den Zentralschweizer Kantonen, den Nachbarkantonen und den kantonalen Stellen sicher.
 
-Informationsstufe und Interventionsstufen
+###### Artikel 3 Informationsstufe und Interventionsstufen
 
-1 Je
+<sup>1</sup> Je nach Höhe der Luftbelastung wird zwischen verschiedenen Belastungsstufen unterschieden. Eine bestimmte Belastungsstufe ist erreicht, wenn der entsprechende Schwellenwert für Luftschadstoffe gemäss nachfolgender Tabelle bei mindestens zwei Messstationen überschritten und für die nächsten drei Tage eine stabile Wetterlage vorhergesagt wird:
 
-nach Höhe der Luftbelastung wird zwischen verschiedenen Belastungsstufen unterschieden. Eine bestimmte Belastungsstufe ist erreicht,
-wenn der entsprechende Schwellenwert für Luftschadstoffe gemäss nachfolgender Tabelle bei mindestens zwei Messstationen überschritten und für
-die nächsten drei Tage eine stabile Wetterlage vorhergesagt wird.
+| Schadstoff | Schwellenwert der Belastungsstufen: Informationsstufe | Schwellenwert der Belastungsstufen: Interventionsstufe I | Schwellenwert der Belastungsstufen: Interventionsstufe II |
+|---|---|---|---|
+| Feinstaub (PM10), Tagesmittelwert | 75 μg/m³ | 100 μg/m³ | 150 μg/m³ |
+| Ozon (O³), max. Stundenmittelwert | 180 μg/m³ |  |  |
 
-___________
-1
+<sup>2</sup> Für die Bestimmung der Luftbelastung sind die Messwerte der offiziellen Luftmessstationen der Region massgebend. Die Gesundheits-, Sozial- und Umweltdirektion legt die Region in Absprache mit den Nachbarkantonen fest.
 
-AB vom 14. September 2007
-SR 741.01
-3
-RB 40.7011
-4
-RB 1.1101
-2
+<sup>3</sup> Die Gesundheits-, Sozial- und Umweltdirektion stellt fest, ob für die nächsten drei Tage eine stabile Wetterlage vorhergesagt wird.
 
-1
+###### Artikel 4 Massnahmen der Informationsstufe
 
-40.7115
-Schadstoff
+<sup>1</sup> Ist die Informationsstufe erreicht, informiert die Gesundheits-, Sozial- und Umweltdirektion die Öffentlichkeit insbesondere über:
 
-Schwellenwert der Belastungsstufen
-Informationsstufe
+- a) die Belastungssituation und ‑entwicklung
+- b) die möglichen Auswirkungen auf die Gesundheit
+- c) das für gesundheitlich besonders gefährdete Menschen empfohlene Verhalten, sowie
+- d) persönliche Beiträge und allgemeine Vorkehren zur Verbesserung der Umweltsituation
 
-Interventionsstufe I
+<sup>2</sup> Sie ruft die Bevölkerung, die Wirtschaft und die Behörden dazu auf, die Schadstoffemissionen zu vermindern und entsprechende Vorkehren zu treffen.
 
-Interventionsstufe II
+###### Artikel 5 Verbote der Interventionsstufen
 
-Feinstaub (PM10)
-Tagesmittelwert
+<sup>1</sup> Ist die Interventionsstufe I erreicht, ist es im belasteten Gebiet verboten:
 
-75 μg/m
+- a) Holzfeuerungen zu betreiben, wenn eine Heizung mit geringeren Schadstoffemissionen zur Verfügung steht, ausgenommen sind Anlagen mit Filtern zur Feinstaubreduktion und solche, die mit dem Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind
+- b) Feuer jeder Art im Freien zu entfachen, ausgenommen Grill- und Brauchtumsfeuer
 
-3
+<sup>2</sup> Ist die Interventionsstufe II erreicht, ist es im belasteten Gebiet zudem verboten, auf Baustellen sowie in der Land- und Forstwirtschaft dieselbetriebene Maschinen, Geräte und Fahrzeuge einzusetzen, die nicht mit einem Partikelfilter ausgerüstet sind. \*
 
-100 μg/m
+<sup>3</sup> Die Gesundheits-, Sozial- und Umweltdirektion bezeichnet die belasteten Gebiete und informiert die Bevölkerung über die dort geltenden Verbote.
 
-3
+<sup>4</sup> Die Gesundheits-, Sozial- und Umweltdirektion kann im Einzelfall Erleichterungen gewähren, wenn die Einhaltung der Verbote unverhältnismässig wäre.
 
-150 μg/m
+###### Artikel 6 Verkehrsbeschränkungen
 
-3
+<sup>1</sup> Ist eine der Interventionsstufen erreicht, ordnet die Kantonspolizei nach Absprache mit der Gesundheits-, Sozial- und Umweltdirektion und der Baudirektion Massnahmen nach Artikel 3 Absatz 6 des Strassenverkehrsgesetzes an, insbesondere Geschwindigkeitsbeschränkungen und Überholverbote für LKW auf zu bezeichnenden Abschnitten von Autobahnen und Autostrassen. Über Art, Standort und Ausführung der Signalisation entscheidet die Kantonspolizei.
 
-Ozon (O3)
-max.
-Stundenmittelwert
+###### Artikel 7 Kontrolle
 
-180 μg/m
+<sup>1</sup> Die Gesundheits-, Sozial- und Umweltdirektion kontrolliert in Zusammenarbeit mit der Kantonspolizei und den Gemeinden die Einhaltung und die Wirkung der Massnahmen.
 
-3
+###### Artikel 8 Aufhebung der Verbote und Massnahmen
 
-2 Für die Bestimmung der Luftbelastung sind die Messwerte der offiziellen
+<sup>1</sup> Wird der Tagesmittelwert von 50 μg/m³ für Feinstaub (PM10) nicht mehr erreicht, hebt die Gesundheits-, Sozial- und Umweltdirektion die Verbote nach Artikel 5 und die Kantonspolizei die Verkehrsbeschränkungen auf. Die Gesundheits-, Sozial- und Umweltdirektion informiert die Bevölkerung über die Aufhebung.
 
-Luftmessstationen der Region massgebend. Die Gesundheits-, Sozial- und
-Umweltdirektion legt die Region in Absprache mit den Nachbarkantonen
-fest.
-3 Die Gesundheits-, Sozial- und Umweltdirektion stellt fest, ob für die
-nächsten drei Tage eine stabile Wetterlage vorhergesagt wird.
-Artikel 4
+###### Artikel 9 Vorbereitungen
 
-Massnahmen der Informationsstufe
+<sup>1</sup> Baudirektion, Sicherheitsdirektion und Gesundheits-, Sozial- und Umweltdirektion treffen die Vorbereitungen, damit die Verbote und Massnahmen im Bedarfsfall rasch und wirksam umgesetzt werden können.
 
-1 Ist die Informationsstufe erreicht, informiert die Gesundheits-, Sozial- und
+###### Artikel 10 Strafbestimmung
 
-Umweltdirektion die Öffentlichkeit insbesondere über:
-a) die Belastungssituation und -entwicklung;
-b) die möglichen Auswirkungen auf die Gesundheit;
-c) das für gesundheitlich besonders gefährdete Menschen empfohlene
-Verhalten, sowie
-d) persönliche Beiträge und allgemeine Vorkehren zur Verbesserung der
-Umweltsituation.
-2 Sie ruft die Bevölkerung, die Wirtschaft und die Behörden dazu auf, die
-Schadstoffemissionen zu vermindern und entsprechende Vorkehren zu
-treffen.
-Artikel 5
+<sup>1</sup> Wer ein gestützt auf dieses Reglement erlassenes Verbot missachtet, wird mit Busse bis zu 50'000 Franken bestraft.
 
-Verbote der Interventionsstufen
+<sup>2</sup> Vorbehalten bleiben Sanktionen nach dem Strassenverkehrsrecht.
 
-1 Ist die Interventionsstufe I erreicht, ist es im belasteten Gebiet verboten:
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung.
 
-a) Holzfeuerungen zu betreiben, wenn eine Heizung mit geringeren
-Schadstoffemissionen zur Verfügung steht, ausgenommen sind Anlagen
-mit Filtern zur Feinstaubreduktion und solche, die mit dem
-Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind;
-b) Feuer jeder Art im Freien zu entfachen, ausgenommen Grill- und
-Brauchtumsfeuer.
-2 Ist die Interventionsstufe II erreicht, ist es im belasteten Gebiet zudem
-verboten, auf Baustellen sowie in der Land- und Forstwirtschaft dieselbetriebene Maschinen, Geräte und Fahrzeuge einzusetzen, die nicht mit
-einem Partikelfilter ausgerüstet sind.
-2
+###### Artikel 11 Inkrafttreten
 
-40.7115
-3 Die Gesundheits-, Sozial- und Umweltdirektion bezeichnet die belasteten
+<sup>1</sup> Artikel 5 Absatz 2 tritt am 1. Januar 2010, die übrigen Bestimmungen treten am 1. September 2007 in Kraft.
 
-Gebiete und informiert die Bevölkerung über die dort geltenden Verbote.
+AB 14.09.2007
 
-4 Die Gesundheits-, Sozial- und Umweltdirektion kann im Einzelfall Erleich-
+# Änderungstabelle - Nach Beschluss
 
-terungen gewähren, wenn die Einhaltung der Verbote unverhältnismässig
-wäre.
-Artikel 6
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 04.09.2007 | 01.09.2007 | Erlass | Erstfassung | AB 14.09.2007 |
+| 04.09.2007 | 01.01.2010 | Artikel 5 Abs. 2 | eingefügt | AB 14.09.2007 |
 
-Verkehrsbeschränkungen
+# Änderungstabelle - Nach Artikel
 
-Ist eine der Interventionsstufen erreicht, ordnet die Kantonspolizei nach
-Absprache mit der Gesundheits-, Sozial- und Umweltdirektion und der
-Baudirektion Massnahmen nach Artikel 3 Absatz 6 des Strassenverkehrsgesetzes an, insbesondere Geschwindigkeitsbeschränkungen und Überholverbote für LKW auf zu bezeichnenden Abschnitten von Autobahnen und
-Autostrassen. Über Art, Standort und Ausführung der Signalisation entscheidet die Kantonspolizei.
-Artikel 7
-
-Kontrolle
-
-Die Gesundheits-, Sozial- und Umweltdirektion kontrolliert in Zusammenarbeit mit der Kantonspolizei und den Gemeinden die Einhaltung und die
-Wirkung der Massnahmen.
-Artikel 8
-
-Aufhebung der Verbote und Massnahmen
-
-Wird der Tagesmittelwert von 50 μg/m3 für Feinstaub (PM10) nicht mehr
-erreicht, hebt die Gesundheits-, Sozial- und Umweltdirektion die Verbote
-nach Artikel 5 und die Kantonspolizei die Verkehrsbeschränkungen auf. Die
-Gesundheits-, Sozial- und Umweltdirektion informiert die Bevölkerung über
-die Aufhebung.
-Artikel 9
-
-Vorbereitungen
-
-Baudirektion, Sicherheitsdirektion und Gesundheits-, Sozial- und Umweltdirektion treffen die Vorbereitungen, damit die Verbote und Massnahmen im
-Bedarfsfall rasch und wirksam umgesetzt werden können.
-Artikel 10
-
-Strafbestimmung
-
-1 Wer ein gestützt auf dieses Reglement erlassenes Verbot missachtet, wird
-
-mit Busse bis zu 50 000 Franken bestraft.
-
-2 Vorbehalten bleiben Sanktionen nach dem Strassenverkehrsrecht.
-3 Das
-
-Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung5.
-
-___________
-5
-
-RB 3.9222
-
-3
-
-40.7115
-Artikel 11
-
-Inkrafttreten
-
-Artikel 5 Absatz 2 tritt am 1. Januar 2010, die übrigen Bestimmungen treten
-am 1. September 2007 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Dr. Markus Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-
-4
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.09.2007 | 01.09.2007 | Erstfassung | AB 14.09.2007 |
+| Artikel 5 Abs. 2 | 04.09.2007 | 01.01.2010 | eingefügt | AB 14.09.2007 |
