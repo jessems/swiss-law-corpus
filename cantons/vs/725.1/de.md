@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94656/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -508,10 +508,9 @@ b) Einsprachen
 Die Einsprachen sind innert 30 Tagen seit Bekanntmachung im Amtsblatt dem
 Gemeinderat schriftlich und begründet einzureichen. In der Publikation ist
 darauf hinzuweisen.
-Art. 442
-c) Summarisches Verfahren
+Art. 442,8 c) Summarisches Verfahren
 In dringenden Fällen können die in diesem Gesetz vorgesehenen Fristen auf
-zehn Tage herabgesetzt werden, sofern die betroffenen Eigentümer vorgängig
+20 Tage herabgesetzt werden, sofern die betroffenen Eigentümer vorgängig
 hierüber informiert werden.
 Art. 452
 
@@ -1208,7 +1207,7 @@ sowie für ihre Übernahme durch die Gemeinde festzulegen.
 725.1
 - 26 -
 
-3. Kapitel: Öffentliche Transportmittel
+3. Kapitel: Öffentliche Trans portmittel
 Art. 1272
 
 Ersetzung eines Verkehrsweges durch ein öffentliches
@@ -1220,7 +1219,7 @@ ein zu erstellender oder zu ändernder kantonaler Verkehrsweg im Gebirge
 ganz oder teilweise durch ein öffentliches Transportmittel ersetzt werden, das
 in seinem Ausbau den zu erwartenden Verkehrsbedürfnissen entspricht.
 2
-Nach Anhören der Gemeinden beschliesst die ge mäss Artikel 17 zuständige
+Nach Anhören der Gemeinden beschliesst die gemäss Artikel 17 zuständige
 Behörde hierüber.
 Art. 1282,4 Bau
 Die Bestimmungen des kantonalen Gesetzes über den öffentlichen Verkehr
@@ -2422,7 +2421,9 @@ erfolgt.
 So angenommen in zweiter Lesung in der Sitzung vom 3. September 1965.
 Der Präsident des Grossen Rates: A. Copt
 Die Schriftführer: H. Parchet, Dr. W. Perrig
-Titel und Änderungen
+
+725.1
+- 53 Titel und Änderungen
 Strassengesetz vom 5. September 1965
 
 Publikation
@@ -2457,9 +2458,13 @@ GS/VS 2007, 170
 
 1.1.2008
 
-Abl. Nr. 23/2008
+GS/VS 2007, 46
 
 1.1.2009
+
+Abl. Nr. 1/2010
+
+1.1.2010
 
 1
 
@@ -2492,4 +2497,7 @@ G über den öffentlichen Verkehr vom 28. September 1998: n.W.: Art. 128, 136
 7
 Änderung vom 8. Mai 2008: a.: Art. 53, 226,
 227, 227bis; n.W.: Art. 52, 69, 133
+8
+Änderung vom 12. November 2009: n.W.: Art.
+44
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
