@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/36117/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/36121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
@@ -103,7 +103,8 @@ geeignet und notwendig sein.
 Allgemeinheit voraussichtlich am wenigsten beeinträchtigt.
 3 Eine Massnahme oder der polizeiliche Zwang darf nicht zu einem Nachteil
 führen, der zum verfolgten Zweck in einem vorher erkennbaren Missverhältnis steht.
-4 Eine Massnahme ist aufzuheben oder der polizeiliche Zwang ist zu
+4
+Eine Massnahme ist aufzuheben oder der polizeiliche Zwang ist zu
 beenden, wenn der Zweck erreicht ist oder sich zeigt, dass dieser nicht
 mehr erreicht werden kann.
 
@@ -186,15 +187,14 @@ Polizeigesetz
 V A/11/1
 
 2 Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme
-
 von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriften- und
 Stimmproben sowie DNA-Proben nach den Vorschriften des Bundes.
+
 Art. 14
 Befragung, Vorladung, Vorführung
 1 Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme
 in Kenntnis zu setzen und sie über ihre Rechte zu belehren.
-2
-Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen
+2 Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen
 schriftlich oder mündlich vorladen.
 3 Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden
 Grund nicht Folge oder ist ernsthaft zu befürchten, sie werde nicht
@@ -203,7 +203,8 @@ Vorführung ist, sofern keine besonderen Umstände vorliegen, vorgängig
 hinzuweisen.
 Art. 15
 Wegweisung, Fernhaltung
-1 Die Kantonspolizei darf eine Person vorübergehend von einem Ort wegweisen oder vorübergehend fernhalten, wenn
+1
+Die Kantonspolizei darf eine Person vorübergehend von einem Ort wegweisen oder vorübergehend fernhalten, wenn
 a. sie oder eine Ansammlung von Personen, der sie angehört, die öffentliche
 Sicherheit und Ordnung gefährdet;
 b. sie oder eine Ansammlung von Personen, der sie angehört, Dritte erheblich belästigt, gefährdet oder unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raumes hindert;
@@ -213,12 +214,12 @@ behindert oder gefährdet;
 d. sie selber ernsthaft und unmittelbar gefährdet ist.
 Art. 16
 Wegweisung und Zutrittsverbot bei häuslicher Gewalt
-1 Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen
+1
+Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen
 gegen Gewalt, Drohungen oder Nachstellungen vorläufig aus deren
 Wohnung und deren unmittelbaren Umgebung wegweisen oder ihr den
 Zutritt verbieten.
-2
-Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die
+2 Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die
 notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt
 die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse
 anzugeben.
@@ -230,21 +231,19 @@ V A/11/1
 
 Polizeigesetz
 
-3 Die
-
-Polizei informiert die weggewiesene Person über den räumlichen
+3 Die Polizei informiert die weggewiesene Person über den räumlichen
 Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und
 über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes
 gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die
 gefährdete Person über den unmittelbaren Fortgang des Verfahrens und
 über geeignete Beratungsstellen aufzuklären.
-4 Die Regelung des übrigen Verfahrens in Fällen häuslicher Gewalt richtet
+4
+Die Regelung des übrigen Verfahrens in Fällen häuslicher Gewalt richtet
 sich nach den Artikeln 57b und 57 c Strafprozessordnung.
+
 Art. 17
 Polizeigewahrsam
-1 Die
-
-Kantonspolizei darf eine Person vorübergehend in polizeilichen
+1 Die Kantonspolizei darf eine Person vorübergehend in polizeilichen
 Gewahrsam nehmen, wenn
 a. dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für
 die physische, psychische oder sexuelle Unversehrtheit sowie für die
@@ -259,12 +258,13 @@ erforderlich ist.
 2 Die in Gewahrsam genommene Person ist von der Kantonspolizei über
 den Grund dieser Massnahme in Kenntnis zu setzen und über ihre Rechte
 zu belehren.
-3 Die Person darf nicht länger als unbedingt notwendig in polizeilichem
+3
+Die Person darf nicht länger als unbedingt notwendig in polizeilichem
 Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
+
 Art. 18
 Ausschreibung
 1 Die Kantonspolizei darf eine Person, deren Aufenthaltsort unbekannt ist,
-
 ausschreiben, wenn
 a. die Voraussetzungen für eine Vor- oder Zuführung oder den polizeilichen
 Gewahrsam gegeben sind;
@@ -275,6 +275,7 @@ d. begründeter Verdacht besteht, sie werde ein schweres Verbrechen
 begehen oder bereite ein solches vor;
 e. ihr amtliche Dokumente polizeilich zugestellt werden müssen.
 2 Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+
 6
 
 Polizeigesetz
@@ -326,18 +327,18 @@ V A/11/1
 
 Polizeigesetz
 
-3 Erfolgt
-
-die Massnahme in Abwesenheit einer solchen Person, wird ein
+3 Erfolgt die Massnahme in Abwesenheit einer solchen Person, wird ein
 Protokoll erstellt.
+
 Art. 22
 Betreten von nicht öffentlichen Grundstücken
 Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, darf die
 Kantonspolizei nicht öffentlich zugängliche Grundstücke betreten.
 Art. 23
 Betreten und Durchsuchen von nicht öffentlichen Räumlichkeiten
-1 Die Kantonspolizei darf nicht öffentlich zugängliche Räumlichkeiten ohne
+1
 
+Die Kantonspolizei darf nicht öffentlich zugängliche Räumlichkeiten ohne
 Einwilligung von berechtigten Personen nur betreten und durchsuchen,
 wenn
 a. dies zur Abwehr einer gegenwärtigen erheblichen Gefahr für Leib und
@@ -345,14 +346,17 @@ Leben oder die Freiheit einer Person notwendig ist;
 b. der Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam zu nehmen ist;
 c. dies zum Schutz von Tieren oder Gegenständen von namhaftem Wert
 notwendig ist.
-2 Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, die die Sachherrschaft ausübt. Es wird ein Protokoll erstellt.
+2
+Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, die die Sachherrschaft ausübt. Es wird ein Protokoll erstellt.
 Art. 24
 Sicherstellen von Tieren, Gegenständen
 1 Die Kantonspolizei darf Tiere und Gegenstände sicherstellen,
+
 a. um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren;
 b. um die Person, die das Eigentum oder den rechtmässigen Besitz daran
 hat, vor Verlust oder Beschädigung zu schützen.
-2 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat
+2
+Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat
 die Kantonspolizei das Tier oder den Gegenstand zurückzugeben. Die
 Rückgabe darf von der Zahlung der Kosten abhängig gemacht werden.
 3
@@ -363,8 +367,8 @@ die Sicherstellung erfolgte.
 4 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden,
 entscheidet die Kantonspolizei über das weitere Vorgehen unter Beizug des
 Kantonstierarztes.
-5 Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung
-
+5
+Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung
 8
 
 Polizeigesetz
@@ -604,7 +608,7 @@ bestraft.
 
 GS II F/2
 
-1. 7. 2007– 32
+3. 5. 2009 – 33
 
 13
 
@@ -620,7 +624,6 @@ Regelungen erlassen.
 Art. 42
 Verbot
 1 Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-,
-
 Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig
 tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen,
 wenn
@@ -628,9 +631,10 @@ a. sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
 b. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
 c. die öffentliche Sicherheit und Ordnung dies erfordert;
 d. sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
-2
-Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
-3 Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+2 Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
+3
+Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+
 Art. 43
 Verhältnis zur Kantonspolizei
 1
@@ -641,21 +645,29 @@ Aufsicht der Kantonspolizei.
 Kantonspolizei verpflichtet.
 
 X. Rechtsschutz
-Art. 44
-1 Gegen die Anordnung und Durchführung polizeilicher Massnahmen und
-von polizeilichem Zwang kann beim zuständigen Departement Beschwerde
-erhoben werden.
+Art. 44 *
+1 Wer
+
+ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
+Durchführung polizeilicher Massnahmen und von polizeilichem Zwang,
+welche Rechte und Pflichten begründen oder aufheben, eine Verfügung
+verlangen, wonach
+a. die Widerrechtlichkeit der Handlungen festzustellen,
+b. die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen oder
+c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
 2
-Im Übrigen richtet sich das Verfahren und der Rechtsschutz nach den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
-
-1) GS III G/1
-
+Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den
+Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden.
 14
 
 Polizeigesetz
 
 V A/11/1
+
+3 Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende
+
+Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird
+und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
 
 XI. Schlussbestimmungen
 Art. 45
@@ -667,7 +679,8 @@ Art. 46
 Es werden folgende Erlasse geändert:
 a. Strafprozessordnung des Kantons Glarus vom 2. Mai 1965:
 Art. 14 Abs. 2
-2 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die
+2
+Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die
 Bestimmungen gemäss den Titeln II.– IV. des Polizeigesetzes sinngemäss
 auf die Tätigkeit der Kantonspolizei in der Strafrechtspflege Anwendung.
 Art. 57a
@@ -677,7 +690,20 @@ Aufgehoben.
 Art. 47
 Inkrafttreten
 Der Regierungsrat bestimmt das Inkrafttreten.
+Datum des Inkrafttretens: 1. Mai 2008 2)
+Änderungen des Gesetzes:
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 516)
+Art. 44 Abs. 1 in Kraft ab 1. Januar 2009 (Rechtsweggarantie);
+Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
+S. 521 Ziff. III
+LG 3. Mai 2009
+(SBE 11. Bd. Heft 2 S. 143)
+Art. 44 Abs. 2 und 3 (n) in Kraft ab 1. Januar 2010
 
-1. 7. 2007– 32
+1) GS III G/1
+2) B des RR vom 29. April 2008
+
+1. 7. 2009 – 34
 
 15
