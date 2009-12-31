@@ -3,98 +3,89 @@ jurisdiction: "BE"
 number: "215.321.3"
 title: "Direktionsverordnung über die Führung des Grundbuches mit elektronischer Datenverarbeitung"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/121196/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/253742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21921"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-215.321.3
-22 avril 1998
+Ordonnance de Direction sur la tenue du registre foncier informatisé \* (ODRFI)
 
-Ordonnance
-de Direction sur la tenue du registre foncier informatisé (ODRFI) [Teneur
-du 9. 5. 2005]
+du 22.04.1998 (état au 01.01.2010)
 
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques du canton de Berne,
-vu les articles 64, 4e alinéa, 108, 2e alinéa, 109, 3e alinéa et 111 ss de l'ordonnance fédérale du 22 février
-1910 sur le registre foncier (ORF) [RS 211.432.1], l'article 121 a de la loi du 28 mai 1911 sur l'introduction
-du Code civil suisse (LiCCS) [RSB 211.1] et l'article 43 de la loi du 20 juin 1995 sur l'organisation du
-Conseil-exécutif et de l'administration (loi d'organisation, LOCA) [RSB 152.01],
+
+vu les articles 64, 4e alinéa, 108, 2e alinéa, 109, 3e alinéa et 111 ss de l'ordonnance fédérale du 22 février 1910 sur le registre foncier (ORF)[^1], l'article 121 a de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS)[^2] et l'article 43 de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)[^3],
+
 arrête:
-Article premier
-Principe
-1 Le registre foncier est tenu sur support informatique dans le canton de Berne.
-2 Les rubriques et les différents registres sont tenus selon les prescriptions de l'ordonnance fédérale sur le
 
-registre foncier.
-3 Le service de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+###### Art. 1 Principe
 
-responsable du registre foncier veille à la protection globale des données au sens de l'article 8, 2e alinéa
-de la loi sur la protection des données [RSB 152.04].
-Art. 2
-Registre spécial
-En plus des registres accessoires autorisés dans l'ordonnance sur le registre foncier, est tenu un registre
-des «autres ayants droit» dans lequel sont inscrits les bénéficiaires de servitudes, de charges foncières
-ainsi que d'annotations et de mentions.
-Art. 3
-Parts spéciales de copropriété, places de stationnement pour automobiles et autres cas semblables
-Les immeubles en copropriété de conjoints, ainsi que les places de stationnement pour automobiles et
-autres cas semblables ne doivent pas être inscrits comme des immeubles à part entière.
-Art. 4
-Données personnelles
-Outre les données personnelles prévues à l'article 108, 4e alinéa ORF [RS 211.432.1], les données
-suivantes sont reprises de la Gestion centrale des personnes de l'Intendance des impôts (GCP) dans le
-registre foncier:
-a
+<sup>1</sup> Le registre foncier est tenu sur support informatique dans le canton de Berne.
 
-le numéro AVS
+<sup>2</sup> Les rubriques et les différents registres sont tenus selon les prescriptions de l'ordonnance fédérale sur le registre foncier.
 
-b
+<sup>3</sup> Le service de la Direction de la justice, des affaires communales et des affaires ecclésiastiques responsable du registre foncier veille à la protection globale des données au sens de l'article 8, 2e alinéa de la loi sur la protection des données[^4].
 
-le numéro GCP
+###### Art. 2 Registre spécial
 
-c
+<sup>1</sup> En plus des registres accessoires autorisés dans l'ordonnance sur le registre foncier, est tenu un registre des «autres ayants droit» dans lequel sont inscrits les bénéficiaires de servitudes, de charges foncières ainsi que d'annotations et de mentions.
 
-le lieu d'origine
+###### Art. 3 Parts spéciales de copropriété, places de stationnement pour automobiles et autres cas semblables
 
-d
+<sup>1</sup> Les immeubles en copropriété de conjoints, ainsi que les places de stationnement pour automobiles et autres cas semblables ne doivent pas être inscrits comme des immeubles à part entière.
 
-l'indication si la personne est mariée ou non.
+###### Art. 4 Données personnelles
 
-Art. 5
-Accès par appel des données
-1 L'Office de l'information géographique [Teneur du 9. 5. 2005] du canton de Berne ainsi que les bureaux
+<sup>1</sup> Outre les données personnelles prévues à l'article 108, 4e alinéa ORF[^5], les données suivantes sont reprises de la Gestion centrale des personnes de l'Intendance des impôts (GCP) dans le registre foncier:
 
-de géomètres autorisés à effectuer les premiers relevés, les renouvellements et les mises à jour peuvent
-accéder directement aux données du grand livre qui leur sont nécessaires pour accomplir leurs tâches.
-2 Les autorités fiscales cantonales peuvent accéder directement aux données du grand livre qui leur sont
+- a le numéro AVS
+- b le numéro GCP
+- c le lieu d'origine
+- d l'indication si la personne est mariée ou non.
 
-nécessaires pour accomplir leurs tâches.
+###### Art. 5 Accès par appel des données
 
-Art. 6
-Titres de gage
-Les titres de gage cancellés sont remis d'office aux ayants droit.
-Art. 7
-Introduction
-1 Le registre foncier informatisé est en principe introduit commune par commune à l'occasion d'un jour
+<sup>1</sup> L'Office de l'information géographique du canton de Berne ainsi que les bureaux de géomètres autorisés à effectuer les premiers relevés, les renouvellements et les mises à jour peuvent accéder directement aux données du grand livre qui leur sont nécessaires pour accomplir leurs tâches. \*
 
-déterminé, conformément aux directives de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques. Les bureaux d'arrondissement du registre foncier annoncent à la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques chaque introduction partielle.
-2 L'ancien droit reste en vigueur dans les communes dans lesquelles le registre foncier informatisé n'a pas
+<sup>2</sup> Les autorités fiscales cantonales peuvent accéder directement aux données du grand livre qui leur sont nécessaires pour accomplir leurs tâches.
 
-encore été introduit.
-Art. 8
-Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 1998.
-Berne, 22 avril 1998
-Le directeur de la justice, des affaires communales et des
-affaires ecclésiastiques:
-Annoni
-Appendice
-22.4.1998 O
-ROB 98–38; en vigueur dès le 1. 1. 1998
-Modification
-9.5.2005 O
-ROB 05–39; en vigueur dès le 1. 7. 2005
+###### Art. 6 Titres de gage
+
+<sup>1</sup> Les titres de gage cancellés sont remis d'office aux ayants droit.
+
+###### Art. 7 Introduction
+
+<sup>1</sup> Le registre foncier informatisé est en principe introduit commune par commune à l'occasion d'un jour déterminé, conformément aux directives de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. Les bureaux du registre foncier annoncent à la Direction de la justice, des affaires communales et des affaires ecclésiastiques chaque introduction partielle. \*
+
+<sup>2</sup> L'ancien droit reste en vigueur dans les communes dans lesquelles le registre foncier informatisé n'a pas encore été introduit.
+
+###### Art. 8 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 1998.
+
+Berne, le 22 avril 1998 Le directeur de la justice, des affaires communales et des affaires ecclésiastiques: Annoni
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 22.04.1998 | 01.01.1998 | Texte législatif | première version | 98-38 |
+| 09.05.2005 | 01.07.2005 | Titre de l'acte législatif | modifié | 05-39 |
+| 09.05.2005 | 01.07.2005 | Art. 5 al. 1 | modifié | 05-39 |
+| 06.10.2009 | 01.01.2010 | Art. 7 al. 1 | modifié | 09-114 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 22.04.1998 | 01.01.1998 | première version | 98-38 |
+| Titre de l'acte législatif | 09.05.2005 | 01.07.2005 | modifié | 05-39 |
+| Art. 5 al. 1 | 09.05.2005 | 01.07.2005 | modifié | 05-39 |
+| Art. 7 al. 1 | 06.10.2009 | 01.01.2010 | modifié | 09-114 |
+
+[^1]: RS 211.432.1
+[^2]: RSB 211.1
+[^3]: RSB 152.01
+[^4]: RSB 152.04
+[^5]: RS 211.432.1
