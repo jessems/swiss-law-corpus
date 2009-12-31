@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/102530/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les prestations d'insertion sociale (OPIS)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 71, alinéa 3 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) [RSB 860.1],
+vu l'article 71, alinéa 3 de la loi du 11 juin 2001 sur l'aide sociale (LASoc) [RSB 860.1],
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 1. Généralités
@@ -166,8 +166,8 @@ régulièrement à un controlling.
 2 La SAP contrôle les prestations sur la base des rapports établis par les communes.
 3 Les communes assurent la surveillance des fournisseurs de prestations.
 
-3. Structures d’accueil extrafamilial
-3.1 Objet, objectifs d’effet et surveillance
+3. Structures d'accueil extrafamilial
+3.1 Objet, objectifs d'effet et surveillance
 Art. 15
 Objet
 1 Sont considérées comme structures d’accueil extrafamilial au sens de la présente ordonnance les
@@ -589,23 +589,23 @@ repas.
 Art. 51
 Coûts normatifs
 1. Prise en charge
-1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 6. 4. 2009]
+1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 26. 2. 2010]
 
 a
 
-11,10 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
+11,20 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
 année,
 
 b à ... [Abrogées le 28. 5. 2008]
 d
-e 8,55 francs chez les parents de jour.
-2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d’ouverture
+e 8,60 francs chez les parents de jour.
+2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d'ouverture
 
 soient au minimum de 11,5 heures par jour pendant au moins 235 jours par année pour les garderies.
 [Teneur du 28. 5. 2008]
-3 Les structures d’accueil extrafamilial ayant des horaires réduits sont rétribuées au prorata des heures
+3 Les structures d'accueil extrafamilial ayant des horaires réduits sont rétribuées au prorata des heures
 
-d’ouverture.
+d'ouverture.
 Art. 52
 ... [Abrogé le 23. 4. 2008]
 Art. 53
@@ -819,16 +819,27 @@ ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en 
 6.4.2009 O
 ROB 09–45; en vigueur dès le 1. 1. 2009 et le 1. 8. 2009
 Dispositions transitoires
-1. Le tarif maximal par heure de prise en charge pouvant être facturée dans les structures d’accueil
-exploitées durant la période transitoire mais jusqu’au 31 juillet 2010 au plus tard conformément
-aux dispositions de la législation sur l’aide sociale selon l’article 19 de l’ordonnance du 28 mai
+1. Le tarif maximal par heure de prise en charge pouvant être facturée dans les structures d'accueil
+exploitées durant la période transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément
+aux dispositions de la législation sur l'aide sociale selon l'article 19 de l'ordonnance du 28 mai
 2008 sur les écoles à journée continue (OEC) [RSB 432.211.2] se monte à:
 11,20 francs dans les écoles à journée continue et les écoles gardiennes,
-5,35 francs dans les unités d’accueil de l’après-midi,
+5,35 francs dans les unités d'accueil de l'après-midi,
 4,35 francs dans les cantines.
-2. Les coûts normatifs par heure et par enfant dans les structures d’accueil exploitées durant la
-période transitoire mais jusqu’au 31 juillet 2010 au plus tard conformément aux dispositions de la
-législation sur l’aide sociale selon l’article 19 OEC se monte à:
+2. Les coûts normatifs par heure et par enfant dans les structures d'accueil exploitées durant la
+période transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément aux dispositions de la
+législation sur l'aide sociale selon l'article 19 OEC se monte à:
 11,20 francs dans les écoles à journée continue et les écoles gardiennes,
-5,35 francs dans les unités d’accueil de l’après-midi,
+5,35 francs dans les unités d'accueil de l'après-midi,
 4,35 francs dans les cantines.
+
+26.2.2010 O
+ROB 10–26; en vigueur dès le 1. 1. 2010
+Dispositions transitoires
+Les coûts normatifs par heure et par enfant dans les structures d'accueil exploitées durant la période
+transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément aux dispositions de la législation sur
+l'aide sociale selon l'article 19 de l'ordonnance du 28 mai 2008 sur les écoles à journée continue (OEC)
+[RSB 432.211.2] se montent à:
+11,30 francs dans les écoles à journée continue et les écoles gardiennes,
+5,40 francs dans les unités d'accueil de l'après-midi,
+4,40 francs dans les cantines.
