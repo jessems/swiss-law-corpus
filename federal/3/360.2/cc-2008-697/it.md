@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul sistema d’informazione della Polizia giudiziaria federale
 (Ordinanza JANUS)
-del 15 ottobre 2008 (Stato 1° gennaio 2009)
+del 15 ottobre 2008 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13 capoverso 1 e 15 della legge federale del 7 ottobre 19941
@@ -107,9 +107,7 @@ della Confederazione;
 c.
 
 la cooperazione della Polizia giudiziaria federale con i servizi delle guardie
-di confine e gli organi doganali, le autorità cantonali di perseguimento
-penale e i servizi di polizia giudiziaria dei Cantoni, nella misura in cui partecipino, nell’ambito delle loro competenze, alla lotta contro la criminalità
-intercantonale e internazionale;
+di confine e gli organi doganali, le autorità cantonali di perseguimento penale e i servizi di polizia giudiziaria dei Cantoni, nella misura in cui partecipino, nell’ambito delle loro competenze, alla lotta contro la criminalità intercantonale e internazionale;
 
 d.
 
@@ -152,8 +150,7 @@ l’individuazione e la lotta contro la criminalità organizzata secondo gli art
 
 c.
 
-la lotta contro la falsificazione di monete secondo la Convenzione internazionale del 20 aprile 19297 per la lotta contro la falsificazione delle
-monete;
+la lotta contro la falsificazione di monete secondo la Convenzione internazionale del 20 aprile 19297 per la lotta contro la falsificazione delle monete;
 
 RS 312.0
 RS 812.121
@@ -168,14 +165,14 @@ d.
 
 la lotta contro la tratta di esseri umani secondo l’Accordo internazionale del
 18 maggio 19048 inteso a garantire una protezione efficace contro il traffico
-criminale conosciuto sotto il nome di tratta delle bianche, la Convenzione
-internazionale del 4 maggio 19109 per la repressione della tratta delle bianche, la Convenzione internazionale del 30 settembre 192110 per la repressione della tratta delle donne e dei fanciulli e la Convenzione dell’11 ottobre 193311 concernente la repressione della tratta delle donne maggiorenni;
+criminale conosciuto sotto il nome di tratta delle bianche, la Convenzione internazionale del 4 maggio 19109 per la repressione della tratta delle bianche,
+la Convenzione internazionale del 30 settembre 192110 per la repressione
+della tratta delle donne e dei fanciulli e la Convenzione dell’11 ottobre 193311 concernente la repressione della tratta delle donne maggiorenni;
 
 e.
 
-la lotta contro la diffusione di pubblicazioni oscene secondo l’Accordo
-internazionale del 4 maggio 191012 per reprimere la diffusione delle pubblicazioni oscene e la Convenzione internazionale del 12 settembre 192313 per
-la repressione della circolazione e del traffico delle pubblicazioni oscene;
+la lotta contro la diffusione di pubblicazioni oscene secondo l’Accordo internazionale del 4 maggio 191012 per reprimere la diffusione delle pubblicazioni oscene e la Convenzione internazionale del 12 settembre 192313 per la
+repressione della circolazione e del traffico delle pubblicazioni oscene;
 
 f.
 
@@ -229,7 +226,7 @@ RS 0.311.33
 RS 0.311.34
 RS 0.311.41
 RS 0.311.42
-RS 0.360.268.2
+RS 0.362.2
 RS 362.0
 RS 312.0
 
@@ -271,8 +268,7 @@ da fonti accessibili al pubblico;
 b.
 
 «Giornale» (JO), in cui sono registrate informazioni in riferimento ai singoli
-casi raccolte nell’ambito di indagini preliminari, di indagini di polizia giudiziaria o da fonti accessibili al pubblico (in particolare sorveglianza delle
-telecomunicazioni, verbali d’osservazione, verbali d’indagine);
+casi raccolte nell’ambito di indagini preliminari, di indagini di polizia giudiziaria o da fonti accessibili al pubblico (in particolare sorveglianza delle telecomunicazioni, verbali d’osservazione, verbali d’indagine);
 
 c.
 
@@ -286,8 +282,7 @@ d.
 e.
 
 «Informazioni generali» (ER), in cui sono registrate altre informazioni utili e
-necessarie all’adempimento dei compiti, quali indicazioni da elenchi telefonici, estratti di giornale, descrizione delle competenze degli uffici oppure
-informazioni tratte da fonti accessibili al pubblico;
+necessarie all’adempimento dei compiti, quali indicazioni da elenchi telefonici, estratti di giornale, descrizione delle competenze degli uffici oppure informazioni tratte da fonti accessibili al pubblico;
 
 f.
 
@@ -328,8 +323,7 @@ i dati di base con informazioni su persone, organizzazioni e persone giuridiche;
 
 b.
 
-i precedenti, ovvero dati relativi a fatti, classificati secondo categorie di
-reati;
+i precedenti, ovvero dati relativi a fatti, classificati secondo categorie di reati;
 
 c.
 
@@ -372,8 +366,8 @@ a documenti specifici, memorizzati in forma di testo o immagine, che si riferisc
 
 b.
 
-a dati relativi alla trasmissione e al trattamento di documenti e fascicoli
-come pure a eventuali ricerche effettuate nei sistemi d’informazione accessibili alla Polizia giudiziaria federale;
+a dati relativi alla trasmissione e al trattamento di documenti e fascicoli come pure a eventuali ricerche effettuate nei sistemi d’informazione accessibili
+alla Polizia giudiziaria federale;
 
 c.
 
@@ -532,37 +526,32 @@ Accesso in generale
 1 Hanno accesso a JANUS, mediante una procedura di richiamo (accesso online),
 
 nella misura in cui sia necessario all’adempimento dei loro compiti legali:
-a.
+a.18 la Polizia giudiziaria federale, la divisione Centrale operativa e la divisione
+Cooperazione operativa di polizia in seno alla divisione principale Coopera18
 
-la Polizia giudiziaria federale, le divisioni Interventi e ricerche e Cooperazione operativa di polizia in seno alla divisione principale Cooperazione
-internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione
-principale Servizi;
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
-b.
-
-il Ministero pubblico della Confederazione;
 7
 
 360.2
 
 Coordinamento e prestazioni di servizio della polizia
 
-c.
+zione internazionale di polizia nonché la sezione Sistemi di polizia in seno
+alla divisione principale Servizi;
+b.
 
-i servizi di polizia giudiziaria dei Cantoni che, nell’ambito delle loro competenze, collaborano con la Polizia giudiziaria federale, con la divisione Analisi di fedpol e con la divisione Analisi del Servizio di analisi e prevenzione
-(SAP) (art. 10 cpv. 4 lett. c e 11 cpv. 5 lett. c LSIP);
+il Ministero pubblico della Confederazione;
 
-d.
-
-la divisione Analisi di fedpol nonché la divisione Analisi del SAP;
-
-e.
-
-il SAP per l’esame delle misure di respingimento per la salvaguardia della
+c.19 i servizi di polizia giudiziaria dei Cantoni che, nell’ambito delle loro competenze, collaborano con la Polizia giudiziaria federale e con la divisione Analisi
+dell’ufficio federale e la divisione Analisi del Servizio delle attività informative della Confederazione (SIC) (art. 10 cpv. 4 lett. c e 11 cpv. 5 lett. c LSIP);
+d.20 la divisione Analisi dell’ufficio federale nonché l’ambito Valutazione del
+SIC per allestire analisi nel quadro della sua attività secondo la LMSI;
+e.21 il SIC per l’esame delle misure di respingimento per la salvaguardia della
 sicurezza interna ed esterna della Svizzera conformemente agli articoli 67
-capoverso 2 e 68 della legge federale del 16 dicembre 200518 sugli stranieri
+capoverso 2 e 68 della legge federale del 16 dicembre 200522 sugli stranieri
 (LStr);
-
 f.
 
 il Servizio giuridico di fedpol per pronunciare misure di respingimento per la
@@ -572,18 +561,15 @@ g.
 
 il Servizio di controllo;
 
-h.
-
-i consulenti per la protezione dei dati di fedpol e del SAP;
-
+h.23 i consulenti per la protezione dei dati dell’ufficio federale e del SIC;
 i.
 
 il responsabile di progetto e gli amministratori del sistema;
 
 j.
 
-l’ambito direzionale Assistenza giudiziaria internazionale dell’Ufficio federale di giustizia, esclusivamente in riferimento a procedure di assistenza giudiziaria internazionale secondo la legge federale del 20 marzo 198119
-sull’assistenza internazionale in materia penale.20
+l’ambito direzionale Assistenza giudiziaria internazionale dell’Ufficio federale di giustizia, esclusivamente in riferimento a procedure di assistenza giudiziaria internazionale secondo la legge federale del 20 marzo 198124
+sull’assistenza internazionale in materia penale.25
 
 2 Ai servizi di fedpol che non svolgono compiti di perseguimento penale ma a cui
 
@@ -595,6 +581,34 @@ legali.
 all’articolo 10 LSIP che concernono i suoi procedimenti penali pendenti. Detti dati
 sono contrassegnati in JANUS, strutturati elettronicamente secondo i rispettivi
 procedimenti penali e separati dagli altri dati mediante mezzi tecnici.
+
+19
+20
+21
+22
+23
+24
+25
+
+8
+
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+RS 142.20
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+RS 351.1
+Nuovo testo giusta il n. 15 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+
+Ordinanza JANUS
+
+360.2
+
 4 Per procedimenti concreti e su richiesta, l’accesso alla sottocategoria «Giornale»
 
 può essere concesso anche ad autorità cantonali di perseguimento penale. Fedpol ne
@@ -605,23 +619,7 @@ dati relativi a determinati procedimenti può essere limitato. Tali dati sono co
 6 L’allegato 2 disciplina i diritti d’accesso ai diversi dati in JANUS per categorie di
 
 utenti.
-
-18
-19
-20
-
-8
-
-RS 142.20
-RS 351.1
-Nuovo testo giusta il n. 15 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-
-Ordinanza JANUS
-
 Art. 12
-
-360.2
 
 Accesso alle sottocategorie «Persone e precedenti» e «Giornale»
 
@@ -650,10 +648,22 @@ Introduzione dei dati
 
 introducono essi stessi in JANUS i dati che hanno raccolto. Determinano le categorie dei precedenti e li qualificano come attendibili o poco attendibili a seconda della
 loro provenienza, del modo di acquisizione, del loro contenuto e dei dati già disponibili.
-2 Ad eccezione dei dati di cui all’articolo 3 capoverso 5, i dati destinati alle sottoca-
+2 Ad eccezione dei dati di cui all’articolo 3 capoverso 5, i dati destinati alla sottoca-
 
-tegorie «Persone e precedenti» e «Giornale» sono rilevati provvisoriamente sino al
-loro esame da parte del Servizio di controllo.
+tegoria «Persone e precedenti» sono rilevati provvisoriamente sino al loro esame da
+parte del Servizio di controllo.26
+
+26
+
+Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+
+9
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 14
 
 Attualità e integralità dei dati
@@ -673,12 +683,6 @@ Controllo dei dati
 1 Il Servizio di controllo provvede affinché i dati raccolti in JANUS, ad eccezione
 
 dei dati del sottosistema di cui all’articolo 2 capoverso 3, corrispondano alle disposizioni della presente ordinanza e siano utilizzabili per l’analisi tecnica e di polizia.
-9
-
-360.2
-
-Coordinamento e prestazioni di servizio della polizia
-
 2 Esso conferma l’inserimento definitivo dei dati registrati provvisoriamente nel
 sistema, dopo aver verificato la loro esattezza, la loro corretta attribuzione alle
 categorie di reati e la loro corretta classificazione in merito ad attendibilità e stato
@@ -707,11 +711,17 @@ registrazione del primo dato.
 
 a.
 
+10
+
 i dati registrati di ogni singolo precedente sono conformi alle disposizioni
 della presente ordinanza. Verifica conformemente all’articolo 8 se il precedente può ancora fornire, in considerazione dell’affidabilità e dell’età, elementi di sospetto nei confronti della persona interessata. Se ciò non è il caso
 i dati sono corretti o cancellati;
 
+Ordinanza JANUS
+
 b.
+
+360.2
 
 l’insieme delle informazioni contenute in un blocco di dati è ancora proporzionale e i dati costituiscono un motivo di sospetto sufficiente per ulteriori
 accertamenti. Se non adempie dette condizioni, tutto il blocco di dati è cancellato.
@@ -731,13 +741,7 @@ Interfacce
 possono copiare in JANUS i dati contenuti nei loro sistemi.
 2 Fedpol definisce le modalità nel regolamento sul trattamento dei dati.
 
-10
-
-Ordinanza JANUS
-
 Art. 18
-
-360.2
 
 Comunicazione di dati ad autorità tenute a fornire informazioni
 
@@ -785,8 +789,12 @@ nali registrati in JANUS alle seguenti autorità, nella misura in cui i dati ser
 all’adempimento dei compiti legali dell’autorità richiedente:
 a.
 
-autorità di cui al capoverso 1 lettera a, per i loro procedimenti penali, le
-indagini di polizia giudiziaria e le procedure d’assistenza giudiziaria;
+autorità di cui al capoverso 1 lettera a, per i loro procedimenti penali, le indagini di polizia giudiziaria e le procedure d’assistenza giudiziaria;
+11
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
 
 b.
 
@@ -794,26 +802,16 @@ autorità di cui al capoverso 1 lettere b e c, per le loro indagini di polizia g
 
 c.
 
-autorità di cui al capoverso 1 lettera d, per l’adempimento di compiti in
-materia di diritto degli stranieri nonché per la prevenzione e il perseguimento degli abusi contro le disposizioni in materia d’entrata e di soggiorno e
-contro la legislazione sull’asilo.
+autorità di cui al capoverso 1 lettera d, per l’adempimento di compiti in materia di diritto degli stranieri nonché per la prevenzione e il perseguimento
+degli abusi contro le disposizioni in materia d’entrata e di soggiorno e contro
+la legislazione sull’asilo.
 
 3 Le condizioni per la comunicazione di informazioni da parte delle autorità di cui al
 
 capoverso 2 risultano per analogia dall’articolo 4 capoversi 220134 dell’ordinanza
-del 30 novembre 200121 sull’adempimento di compiti di polizia giudiziaria in seno
+del 30 novembre 200127 sull’adempimento di compiti di polizia giudiziaria in seno
 all’Ufficio federale di polizia.
-
-21
-
-RS 360.1
-
-11
-
-360.2
 Art. 19
-
-Coordinamento e prestazioni di servizio della polizia
 
 Comunicazione di dati ad altri destinatari
 
@@ -821,10 +819,18 @@ Comunicazione di dati ad altri destinatari
 
 per motivare le sue domande d’assistenza amministrativa, la Polizia giudiziaria
 federale può comunicare i dati personali registrati in JANUS ai seguenti destinatari:
+
+27
+28
+
+29
+
+12
+
 a.
 
-autorità di altri Paesi che svolgono funzioni di perseguimento penale e di
-polizia, nella misura in cui siano adempiute le condizioni di cui all’articolo 13 capoverso 2 LUC;
+autorità di altri Paesi che svolgono funzioni di perseguimento penale e di polizia, nella misura in cui siano adempiute le condizioni di cui all’articolo 13
+capoverso 2 LUC;
 
 b.
 
@@ -842,11 +848,11 @@ Amministrazione federale delle finanze;
 
 e.
 
-Autorità di vigilanza dei mercati finanziari22;
+Autorità federale di vigilanza sui mercati finanziari28;
 
 f.
 
-Autorità di controllo per la lotta contro il riciclaggio di denaro;
+Autorità federale di vigilanza sui mercati finanziari 29;
 
 g.
 
@@ -865,6 +871,20 @@ j.
 
 Ufficio federale dell’aviazione civile;
 
+RS 360.1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
+è stato tenuto conto in tutto il presente testo. Precedentemente: Commissione federale
+delle banche.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
+è stato tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in
+materia di riciclaggio di denaro.
+
+Ordinanza JANUS
+
+360.2
+
 k.
 
 autorità competenti in materia di acquisto di fondi da parte di persone residenti all’estero;
@@ -880,11 +900,6 @@ m. autorità di vigilanza della Confederazione e dei Cantoni.
 
 nali registrati in JANUS alle seguenti autorità, nella misura in cui i dati servano
 all’adempimento dei compiti legali dell’autorità richiedente:
-
-22
-
-12
-
 a.
 
 autorità di altri Paesi che svolgono funzioni di perseguimento penale, per le
@@ -897,17 +912,9 @@ tribunali e organizzazioni internazionali che svolgono compiti in materia di
 perseguimento penale e di polizia (segnatamente Europol e Interpol), per il
 trattamento di casi concreti, nella misura in cui siano adempiute le condizioni di cui all’articolo 13 capoverso 2 LUC;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-
-Ordinanza JANUS
-
-360.2
-
 c.
 
-autorità federali e cantonali competenti in materia finanziaria, per le loro
-indagini di polizia giudiziaria nell’ambito fiscale;
+autorità federali e cantonali competenti in materia finanziaria, per le loro indagini di polizia giudiziaria nell’ambito fiscale;
 
 d.
 
@@ -916,15 +923,16 @@ penale amministrativo;
 
 e.
 
-Autorità di vigilanza dei mercati finanziari, a sostegno dell’attività di vigilanza svolta nell’ambito della legislazione su banche, borse e fondi d’investimento, nella misura in cui si tratti di informazioni attendibili, necessarie in
-sede di procedimento o atte ad avviare un procedimento;
+Autorità federale di vigilanza sui mercati finanziari30, a sostegno dell’attività
+di vigilanza svolta nell’ambito della legislazione su banche, borse e fondi
+d’investimento, nella misura in cui si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
 
 f.
 
-Servizio di controllo in materia di riciclaggio di denaro, a sostegno
-dell’attività di vigilanza nell’ambito della legge del 10 ottobre 199723 sul
-riciclaggio di denaro, nella misura in cui si tratti di informazioni attendibili
-necessarie in sede di procedimento o atte ad avviare un procedimento;
+Autorità federale di vigilanza sui mercati finanziari31, a sostegno dell’attività
+di vigilanza nell’ambito della legge del 10 ottobre 199732 sul riciclaggio di
+denaro, nella misura in cui si tratti di informazioni attendibili necessarie in
+sede di procedimento o atte ad avviare un procedimento;
 
 g.
 
@@ -934,12 +942,25 @@ vigilanza nell’ambito della legislazione sui giochi d’azzardo;
 h.
 
 autorità federali incaricate dei controlli di sicurezza relativi alle persone e di
-misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c e d della LMSI, per i loro accertamenti, nella misura in cui si tratti di
-informazioni attendibili.
+misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c e d della LMSI, per i loro accertamenti, nella misura in cui si tratti di informazioni attendibili.
 
 3 Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della
 Confederazione e dei Cantoni, nonché all’Incaricato federale della protezione dei
 dati e della trasparenza per l’adempimento delle loro funzioni di controllo.
+
+30
+31
+32
+
+Precedentemente: Commissione federale delle banche.
+Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
+RS 955.0
+
+13
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
 
 Art. 20
 
@@ -965,17 +986,6 @@ attualità dei dati di JANUS. Essi possono utilizzare i dati soltanto per lo sco
 quale sono stati loro comunicati. Sono avvertiti delle restrizioni d’uso e del fatto che
 la Polizia giudiziaria federale si riserva il diritto di informarsi in merito all’impiego
 di tali dati.
-
-23
-
-RS 955.0
-
-13
-
-360.2
-
-Coordinamento e prestazioni di servizio della polizia
-
 5 La comunicazione nonché il destinatario, l’oggetto e il motivo della domanda
 
 d’informazione sono registrati in JANUS.
@@ -988,9 +998,8 @@ Trattamento di dati in sistemi d’analisi esterni
 eseguire un mandato d’analisi il cui contenuto e durata sono stabiliti:
 a.
 
-dalla direzione della Polizia giudiziaria federale; un simile mandato può
-essere eseguito soltanto da specialisti autorizzati della Polizia giudiziaria
-federale. Per la trasmissione di dati che vanno oltre il semplice obiettivo della visualizzazione, deve essere richiesto l’accordo del consulente per la protezione dei dati dell’ufficio;
+dalla direzione della Polizia giudiziaria federale; un simile mandato può essere eseguito soltanto da specialisti autorizzati della Polizia giudiziaria federale. Per la trasmissione di dati che vanno oltre il semplice obiettivo della visualizzazione, deve essere richiesto l’accordo del consulente per la
+protezione dei dati dell’ufficio;
 
 b.
 
@@ -1011,6 +1020,13 @@ Durata di conservazione
 
 in JANUS scade otto anni dopo la registrazione del primo precedente o della prima
 iscrizione appartenenti a detto blocco di dati.
+
+14
+
+Ordinanza JANUS
+
+360.2
+
 2 Ogni registrazione di un nuovo precedente o iscrizione nelle sottocategorie «Per-
 
 sone e precedenti» o «Giornale» (art. 6) comporta un nuovo termine di quattro anni.
@@ -1019,29 +1035,18 @@ quest’ultima è prolungata.
 3 È fatta salva la cancellazione secondo gli articoli 15 e 16.
 4 I dati delle sottocategorie connessi alla cooperazione con Europol sono cancellati
 
-conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 200424 tra
+conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 200433 tra
 la Confederazione svizzera e l’Ufficio europeo di polizia.
 5 I dati delle sottocategorie che sono trasmessi come informazioni complementari
-nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 200825.
+nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 200834.
 6 I dati delle sottocategorie «Gestione delle pratiche e degli atti» e «Sistema dei
 
 rapporti di polizia» non connessi ad altri sottosistemi o sottocategorie sono cancellati
 tre anni dopo la registrazione.
 7 I dati delle sottocategorie di cui all’articolo 5 lettere i e j non connessi ad altri
 sottosistemi o sottocategorie sono cancellati dieci anni dopo la registrazione.
-24
-25
-
-14
-
-RS 0.360.268.2
-RS 362.0
-
-Ordinanza JANUS
 
 Art. 23
-
-360.2
 
 Comunicazione della cancellazione dei dati
 
@@ -1051,9 +1056,9 @@ Art. 24
 
 Archiviazione
 
-1 In virtù dell’articolo 21 della legge federale del 19 giugno 199226 sulla protezione
+1 In virtù dell’articolo 21 della legge federale del 19 giugno 199235 sulla protezione
 
-dei dati, la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 199827 sull’archiviazione.
+dei dati, la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 199836 sull’archiviazione.
 2 Al più tardi in occasione della cancellazione di un intero blocco di dati, la Polizia
 
 giudiziaria federale offre all’Archivio federale i relativi dati e documenti.
@@ -1069,20 +1074,33 @@ Diritto d’accesso delle persone interessate
 
 Le domande d’informazione concernenti JANUS sono rette:
 a.
+33
+34
+35
+36
 
 dall’articolo 8 LSIP per i dati registrati secondo l’articolo 3 capoverso 1;
+RS 0.362.2
+RS 362.0
+RS 235.1
+RS 152.1
+
+15
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
 
 b.
 
 dall’articolo 8 LSIP per i dati registrati secondo l’articolo 3 capoverso 3. La
-consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 200428 tra la Confederazione
+consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 200437 tra la Confederazione
 svizzera e l’Ufficio europeo di polizia è eseguita nell’ambito della verifica di
 cui all’articolo 8 capoverso 1 lettera a LSIP;
 
 c.
 
-dall’articolo 7 capoverso 4 LSIP per i dati registrati secondo l’articolo 3
-capoverso 2;
+dall’articolo 7 capoverso 4 LSIP per i dati registrati secondo l’articolo 3 capoverso 2;
 
 d.
 
@@ -1093,28 +1111,10 @@ Art. 26
 Sicurezza dei dati
 
 Per la salvaguardia della sicurezza dei dati si applicano l’ordinanza del 14 giugno
-199329 relativa alla legge sulla protezione dei dati, l’ordinanza del 26 settembre
-200330 concernente l’informatica e la telecomunicazione nell’Amministrazione
+199338 relativa alla legge sulla protezione dei dati, l’ordinanza del 26 settembre
+200339 concernente l’informatica e la telecomunicazione nell’Amministrazione
 federale e le istruzioni del Consiglio informatico della Confederazione del 27 settembre 2004 sulla sicurezza informatica nell’Amministrazione federale.
-
-26
-27
-28
-29
-30
-
-RS 235.1
-RS 152.1
-RS 0.360.268.2
-RS 235.11
-RS 172.010.58
-
-15
-
-360.2
 Art. 27
-
-Coordinamento e prestazioni di servizio della polizia
 
 Verbalizzazione
 
@@ -1150,39 +1150,48 @@ Esigenze tecniche
 Confederazione.
 2 Fedpol definisce i particolari nel regolamento sul trattamento dei dati.
 
+37
+38
+39
+
+16
+
+RS 0.362.2
+RS 235.11
+RS 172.010.58
+
+Ordinanza JANUS
+
+360.2
+
 Sezione 6: Disposizioni finali
 Art. 30
 
 Diritto previgente: abrogazione
 
-L’ordinanza JANUS del 30 novembre 200131 è abrogata.
+L’ordinanza JANUS del 30 novembre 200140 è abrogata.
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 dicembre 2008.
 
-31
-
-16
+40
 
 [RU 2002 96, 2006 941, 2007 6707]
-
-Ordinanza JANUS
-
-360.2
-Allegati 1 e 232
-
-32
-
-Gli all. 1 e 2 alla presente O non sono pubblicati né nella RU, né nella RS. Gli stampati
-separati sono disponibili presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 
 17
 
 360.2
 
+Coordinamento e prestazioni di servizio della polizia
+
+Allegati 1 e 241
+
+41
+
 18
 
-Coordinamento e prestazioni di servizio della polizia
+Gli all. 1 e 2 alla presente O non sono pubblicati né nella RU, né nella RS. Gli stampati
+separati sono disponibili presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna.
