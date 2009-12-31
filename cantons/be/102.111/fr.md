@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130112/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Le Conseil-exécutif du canton de Berne,
 vu les articles 31, lettres f et g, 33, alinéa 3 et 68 de la loi du 13 septembre 2004 sur le statut particulier du
 Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le statut particulier, LStP)
 [RSB 102.1] ,
-sur proposition de la Chancellerie d’Etat,
+sur proposition de la Chancellerie d'Etat,
 arrête:
 1. Conseil du Jura bernois (CJB)
 Art. 1
@@ -118,7 +118,7 @@ séparément dans le compte du fonds.
 3 Le solde de l’enveloppe financière selon l’article 17 LStP [RSB 102.1] qui n’a pas été dépensé durant
 
 une année reste disponible pour les années suivantes.
-5. Subventions cantonales prélevées sur les moyens budgétaires de la Direction de l’instruction
+5. Subventions cantonales prélevées sur les moyens budgétaires de la Direction de l'instruction
 publique
 
 Art. 12
@@ -224,18 +224,17 @@ adjointe de langue française de la Direction de l’instruction publique,
 
 c
 
-conservateur ou conservatrice du registre foncier de l’arrondissement I,
+conservateur ou conservatrice de la région administrative du Jura bernois, [Teneur du 14. 10.
+2009]
 
 d
 
-préposé ou préposée au registre du commerce de la région Jura bernois-Seeland ou suppléant
-ou suppléante du préposé ou de la préposée,
+... [Abrogée le 14. 10. 2009]
 
 e
 
-chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’office des poursuites et des
-faillites de la région Jura bernois–Seeland ainsi que chefs ou cheffes d’agence dans le Jura
-bernois,
+chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office des poursuites et des
+faillites de la région du Jura bernois, [Teneur du 14. 10. 2009]
 
 f
 
@@ -333,22 +332,23 @@ déposées avant la mise en place complète du Conseil du Jura bernois.
 LStP) sont réduites du montant des subventions octroyées avant la mise en place complète du Conseil du
 Jura bernois.
 Art. 23
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 10 décembre 1980 sur les droits politiques (ODP) [RSB 141.112]:
-2. Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Chancellerie d’Etat
-(Ordonnance d’organisation CHA, OO CHA) [RSB 152.211]:
-3. Ordonnance du 27 novembre 1995 sur l’organisation et les tâches de la Direction de l’instruction
-publique (Ordonnance d’organisation INS, OO INS) [RSB 152.221.181]:
+2. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Chancellerie d'Etat
+(Ordonnance d'organisation CHA, OO CHA) [RSB 152.211]:
+3. Ordonnance du 27 novembre 1995 sur l'organisation et les tâches de la Direction de l'instruction
+publique (Ordonnance d'organisation INS, OO INS) [RSB 152.221.181]:
 4. Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) [RSB 423.411.1] :
-5. Ordonnance du 29 octobre 2003 sur le Fonds du sport [RSB 437.63]:
+5. Ordonnance du 29 octobre 2003 sur le Fonds du sport [Abrogée par O du 24. 3. 2010 sur le Fonds
+du sport; RSB 437.63]:
 6. Ordonnance du 20 octobre 2004 sur les loteries (OL) [RSB 935.520]:
 Art. 24
 Abrogation d’un acte législatif
 L'ordonnance du 25 mai 1994 sur le renforcement de la participation politique du Jura bernois et de la
 population francophone du district de Bienne (ordonnance sur la participation politique; OPJB) (RSB
-104.111) est abrogée.
 
+104.111) est abrogée.
 Art. 25
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2006.
@@ -359,3 +359,7 @@ le chancelier: Nuspliger
 Appendice
 2.11.2005 O
 ROB 05–130; en vigueur dès le 1. 1. 2006
+Modification
+14.10.2009 O
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
