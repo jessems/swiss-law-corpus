@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Dolmetscherverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/211.17-053.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/211.17-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -211,16 +211,16 @@ Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
 # Anhang: Entschädigungstarif
 
 - 1. Ansätze für Dolmetschen (einschliesslich Wartezeit)
-  - a. Werktage zwischen 06.00 Uhr und 20.00 Uhr Fr. 70/Std.
+  - a. [^7] Werktage zwischen 06.00 Uhr und 20.00 Uhr Fr. 75/Std.
 - b. Reisezeit höchstens 30 Min. pro Weg
-- c. Ausserordentlich schwierige Übersetzungen (besondere Gerichtsverfahren, komplexe Fachsprachen) Fr. 90/Std.
+- c. [^7] Ausserordentlich schwierige Übersetzungen (besondere Gerichtsverfahren, komplexe Fachsprachen) Fr. 95/Std.
 - d. Einsatz zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
-- e. Übersetzung besonders seltener Sprachen Fr. 90/Std. oder nach Vereinbarung
+- e. [^7] Übersetzung besonders seltener Sprachen Fr. 95/Std. oder nach Vereinbarung
 - f. Übersetzung auf Dienstreisen nach Vereinbarung
 - g. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung
-  - 2. Ansätze für schriftliche Übersetzungen
-- a. Entschädigung pro produzierte A4-Seite (mittleres Schriftbild; Aufrundung auf halbe bzw. ganze Seite) Fr. 70
-- b. Ausserordentlich schwierige Übersetzungen Fr. 90/Seite
+- 2. Ansätze für schriftliche Übersetzungen
+  - a. [^7] Entschädigung pro produzierte A4-Seite (mittleres Schriftbild; Aufrundung auf halbe bzw. ganze Seite) Fr. 75
+- b. [^7] Ausserordentlich schwierige Übersetzungen Fr. 95/Seite
 - c. Angeordnete Übersetzungen zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
 - d. Übersetzung besonders seltener Sprachen oder Gross-aufträge nach Vereinbarung
 - e. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung Die Ansätze verstehen sich ohne Mehrwertsteuer.
@@ -231,3 +231,4 @@ Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
 [^4]: Heute: Sicherheitsdirektion (OS 61, 112).
 [^5]: SR 220.
 [^6]: SR 311.0.
+[^7]: Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009, 2277). In Kraft seit 1. Januar 2010.
