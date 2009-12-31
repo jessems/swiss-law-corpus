@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120720/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -187,15 +187,15 @@ Anmeldung und Aufhebung von projektierten Geschäften
 
 Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die
 Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggebenden darüber.
-2 Die Grundbuchverwalterin oder der Grundbuchverwalter kann die Anmeldungsfrist aus wichtigen
+2 Das Grundbuchamt [Fassung vom 14. 10. 2009] kann die Anmeldungsfrist aus wichtigen Gründen
 
-Gründen verlängern. Die Auftraggebenden oder, bei deren Fehlen, die Grundeigentümerinnen und
+verlängern. Die Auftraggebenden oder, bei deren Fehlen, die Grundeigentümerinnen und
 Grundeigentümer stellen das Verlängerungsgesuch schriftlich vor Ablauf der einjährigen Frist beim
-zuständigen Kreisgrundbuchamt.
+zuständigen Grundbuchamt [Fassung vom 14. 10. 2009] .
 3 Die Nachführungsgeometerin oder der Nachführungsgeometer hebt Geschäfte auf, die nicht innerhalb
 
-der einjährigen oder der verlängerten Frist angemeldet worden sind, wenn die Grundbuchverwalterin oder
-der Grundbuchverwalter sie dazu auffordert
+der einjährigen oder der verlängerten Frist angemeldet worden sind, wenn das Grundbuchamt [Fassung
+vom 14. 10. 2009] sie dazu auffordert
 4 Die Kosten der Aufhebung der Mutation und der allfälligen Rückvermarkung tragen die
 
 Auftraggebenden.
@@ -3697,3 +3697,6 @@ BAG 01–73, in Kraft am 1. 1. 2002
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010

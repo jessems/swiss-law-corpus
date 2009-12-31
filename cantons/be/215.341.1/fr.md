@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120720/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -190,12 +190,12 @@ Réquisition d'inscription et suppression des affaires en cours
 
 doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou
 la géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
-2 Le conservateur ou la conservatrice du registre foncier peut, pour de justes motifs, prolonger le délai de
+2 Le bureau [Teneur du 14. 10. 2009] du registre foncier peut, pour de justes motifs, prolonger le délai de
 
 réquisition d'inscription sur demande du mandant ou de la mandante, ou, à défaut, du propriétaire foncier
-ou de la propriétaire foncière. La demande de prolongation doit être adressée par écrit au bureau
-d'arrondissement du registre foncier compétent avant l'échéance du délai d'une année.
-3 Sur injonction du conservateur ou de la conservatrice du registre foncier, le géomètre conservateur ou la
+ou de la propriétaire foncière. La demande de prolongation doit être adressée par écrit au bureau [Teneur
+du 14. 10. 2009] du registre foncier compétent avant l'échéance du délai d'une année.
+3 Sur injonction du bureau [Teneur du 14. 10. 2009] du registre foncier, le géomètre conservateur ou la
 
 géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune réquisition d'inscription
 dans le délai prescrit ou prolongé.
@@ -3880,3 +3880,6 @@ l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
