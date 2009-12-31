@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Verordnung vom 15. Februar 2006 über das Schweizerische Handelsamtsblatt (Verordnung SHAB, VSHAB)"
 lang: "de"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20060301-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 221.415
 
 (Verordnung SHAB)
-vom 15. Februar 2006 (Stand am 21. Februar 2006)
+vom 15. Februar 2006 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 931 Absätze 2bis und 3 des Obligationenrechts1,
@@ -59,7 +59,7 @@ abhanden gekommene Werttitel;
 
 g.
 
-öffentliches Beschaffungswesen;
+…2
 
 h.
 
@@ -76,6 +76,9 @@ andere gesetzliche Publikationen.
 AS 2006 573
 1
 SR 220
+2
+Aufgehoben durch Ziff. III 1 der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6149).
 
 1
 
@@ -103,7 +106,7 @@ licht werden.
 
 3. Abschnitt: Herausgeber
 Art. 5
-Das SHAB wird vom Staatssekretariat für Wirtschaft (seco) herausgegeben.
+Das SHAB wird vom Staatssekretariat für Wirtschaft (SECO) herausgegeben.
 
 4. Abschnitt: Erscheinungsweise und massgebende Fassung
 Art. 6
@@ -117,7 +120,7 @@ nungstages.
 
 Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bundesfeiertag,
 Weihnachten und der Stephanstag.
-3 Das seco kann aus wichtigen Gründen an einzelnen Tagen auf das Erscheinen des
+3 Das SECO kann aus wichtigen Gründen an einzelnen Tagen auf das Erscheinen des
 
 SHAB verzichten.
 Art. 7
@@ -149,7 +152,7 @@ Verordnung SHAB
 221.415
 
 Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom
-19. Dezember 20032 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
+19. Dezember 20033 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
 Art. 9
 
 Massgebende Fassung
@@ -159,10 +162,10 @@ Die elektronische Fassung ist massgebend.
 5. Abschnitt:
 Zustellung von Meldungen zur Veröffentlichung im SHAB
 Art. 10
-1 Die Meldungen, die im SHAB bekannt gemacht werden sollen, werden dem seco
+1 Die Meldungen, die im SHAB bekannt gemacht werden sollen, werden dem SECO
 
-elektronisch zugestellt. Das seco stellt dazu interaktive Formulare bereit.
-2 Das seco kann mit Meldestellen, welche wiederkehrend grössere Datenvolumen
+elektronisch zugestellt. Das SECO stellt dazu interaktive Formulare bereit.
+2 Das SECO kann mit Meldestellen, welche wiederkehrend grössere Datenvolumen
 
 anliefern, direkte Schnittstellen zwischen den Systemen einrichten.
 3 Für Meldungen, die in anderer Form zugestellt werden, wird ein Gebührenzuschlag
@@ -174,11 +177,10 @@ Art. 11
 
 Veröffentlichung im Internet
 
-1 Das seco veröffentlicht das SHAB im Internet.
+1 Das SECO veröffentlicht das SHAB im Internet.
 2 Es führt ein Online-Archiv mit einem auf maximal drei Jahre beschränkten Such-
 
-zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr
-zugänglich.
+zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr zugänglich.
 3 Es stellt Zugriffshilfen zur Verfügung, die eine selektive Suche nach Rubriken und
 
 Einzelmeldungen ermöglichen.
@@ -186,18 +188,17 @@ Art. 12
 
 Abonnements von SHAB-Daten in elektronischer Form
 
-1 Das seco bietet Abonnements von SHAB-Daten in elektronisch aufbereiteter und
+1 Das SECO bietet Abonnements von SHAB-Daten in elektronisch aufbereiteter und
 
 strukturierter Form an.
 2 Es ermöglicht eine Auswahl der zu abonnierenden Rubriken, des Intervalls der
 
 Zustellung und des Formats der Daten.
-3 Das
+3 Das SECO kann die Daten professionellen Datenanbietern einen Tag vor dem
 
-seco kann die Daten professionellen Datenanbietern einen Tag vor dem
 Erscheinungstag abgeben.
 
-2
+3
 
 SR 943.03
 
@@ -228,7 +229,7 @@ Die Daten sind so darzustellen, dass sie sich optisch deutlich von Kommentaren o
 
 d.
 
-Angaben, welche das seco zur Qualität der gelieferten Daten macht, sind
+Angaben, welche das SECO zur Qualität der gelieferten Daten macht, sind
 ebenfalls zu veröffentlichen.
 
 2 Für die Verwertung von Daten, die nicht mit einer qualifizierten elektronischen
@@ -237,7 +238,7 @@ Signatur versehen sind, gelten zusätzlich folgende Auflagen:
 a.
 
 Die Daten sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche
-Veröffentlichung. Massgebend sind die vom seco mit einer elektronischen
+Veröffentlichung. Massgebend sind die vom SECO mit einer elektronischen
 Signatur versehenen SHAB-Daten.»
 
 b.
@@ -276,9 +277,9 @@ Gebühren für Veröffentlichungen
 2 Soweit diese Verordnung keine besonderen Gebührenregelungen für Veröffentli-
 
 chungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung
-vom 8. September 20043.
+vom 8. September 20044.
 
-3
+4
 
 4
 
@@ -294,7 +295,7 @@ Abonnementsgebühren
 
 1 Die Gebühren für die Abonnements des SHAB in gedruckter oder elektronischer
 
-Form bestimmen sich nach der Verordnung vom 23. November 2005 4 über die
+Form bestimmen sich nach der Verordnung vom 23. November 2005 5 über die
 Gebühren für den Vertrieb von Publikationen des Bundes.
 2 Die
 
@@ -306,7 +307,7 @@ Art. 17
 
 Aufhebung des bisherigen Rechts
 
-Die Verordnung vom 7. Juni 19375 über das Schweizerische Handelsamtsblatt wird
+Die Verordnung vom 7. Juni 19376 über das Schweizerische Handelsamtsblatt wird
 aufgehoben.
 Art. 18
 
@@ -314,8 +315,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2006 in Kraft.
 
-4
 5
+6
 
 SR 172.041.11
 [BS 2 725; AS 2000 187 Art. 21 Ziff. 2]
@@ -392,10 +393,10 @@ zahlen ermässigte Pauschalbeträge.
 Handelsregistereintragungen
 
 Die Gebühren für die Veröffentlichung von Handelsregistereintragungen im SHAB
-sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember 19546
+sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember 19547
 über die Gebühren für das Handelsregister enthalten.
 
-6
+7
 
 6
 

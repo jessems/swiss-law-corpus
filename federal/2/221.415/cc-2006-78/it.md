@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordinanza del 15 febbraio 2006 sul Foglio ufficiale svizzero di commercio (Ordinanza FUSC, OFUSC)"
 lang: "it"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20060301-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Foglio ufficiale svizzero di commercio
 221.415
 
 (Ordinanza FUSC)
-del 15 febbraio 2006 (Stato 21 febbraio 2006)
+del 15 febbraio 2006 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 931 capoversi 2bis e 3 del Codice delle obbligazioni1,
@@ -58,7 +58,7 @@ titoli smarriti;
 
 g.
 
-acquisti pubblici;
+... 2
 
 h.
 
@@ -75,6 +75,9 @@ altre pubblicazioni legali.
 RU 2006 573
 1
 RS 220
+2
+Abrogata dal n. III 1 dell'O del 18 nov. 2009, con effetto dal 1° gen. 2010
+(RU 2009 6149).
 
 1
 
@@ -103,7 +106,7 @@ tali annunci.
 
 Sezione 3: Editore
 Art. 5
-Il FUSC è pubblicato dal Segretariato di Stato dell’economia (Seco).
+Il FUSC è pubblicato dalla Segreteria di Stato dell’economia (SECO)3.
 
 Sezione 4: Modalità di pubblicazione e versione facente fede
 Art. 6
@@ -116,7 +119,7 @@ pubblicazione.
 2 Il FUSC non è pubblicato nei giorni festivi generali. Sono considerati giorni festivi
 
 generali il Capodanno, il 2 gennaio, il Venerdì Santo, il lunedì di Pasqua, l’Ascensione, il lunedì di Pentecoste, il 1° agosto, il Natale e il 26 dicembre.
-3 Per gravi motivi il Seco può rinunciare a pubblicare il FUSC in giorni determinati.
+3 Per gravi motivi la SECO può rinunciare a pubblicare il FUSC in giorni determinati.
 
 Art. 7
 
@@ -127,6 +130,18 @@ Lingua
 no) in cui pervengono al FUSC.
 2 In casi motivati le comunicazioni possono essere pubblicate in inglese.
 
+3
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
+è tenuto conto in tutto il presente testo.
+
+221.415
+
+Ordinanza FUSC
+
 Art. 8
 
 Forma e data della pubblicazione
@@ -134,15 +149,7 @@ Forma e data della pubblicazione
 1 Il FUSC è pubblicato lo stesso giorno in forma cartacea e in forma elettronica.
 2 L’editore munisce i dati del FUSC di una firma elettronica. Quest’ultima deve es-
 
-sere fondata su un certificato qualificato emesso da un fornitore di servizi di certifi-
-
-2
-
-221.415
-
-Ordinanza FUSC
-
-cazione riconosciuto ai sensi della legge federale del 19 dicembre 20032 sui servizi
+sere fondata su un certificato qualificato emesso da un fornitore di servizi di certificazione riconosciuto ai sensi della legge federale del 19 dicembre 20034 sui servizi
 di certificazione nel campo della firma elettronica.
 Art. 9
 
@@ -153,12 +160,12 @@ Fa fede la versione elettronica.
 Sezione 5:
 Trasmissione delle comunicazioni per la pubblicazione nel FUSC
 Art. 10
-1 Le comunicazioni da pubblicare nel FUSC sono trasmesse al Seco per via elettro-
+1 Le comunicazioni da pubblicare nel FUSC sono trasmesse alla SECO per via
 
-nica. A tale scopo il Seco mette a disposizione formulari interattivi.
-2 Il Seco può installare interfacce dirette tra i suoi sistemi e i servizi che trasmettono
+elettronica. A tale scopo la SECO mette a disposizione formulari interattivi.
+2 La SECO può installare interfacce dirette tra i suoi sistemi e i servizi che trasmet-
 
-periodicamente un grande volume di dati.
+tono periodicamente un grande volume di dati.
 3 Per le comunicazioni trasmesse in altra forma è percepito un supplemento.
 
 Sezione 6: Forme della pubblicazione elettronica
@@ -166,7 +173,7 @@ Art. 11
 
 Pubblicazione in Internet
 
-1 Il Seco pubblica il FUSC in Internet.
+1 La SECO pubblica il FUSC in Internet.
 2 Tiene un archivio online dotato di una funzione di ricerca limitata a tre anni al
 
 massimo. Le comunicazioni concernenti i fallimenti di privati sono accessibili al
@@ -179,26 +186,27 @@ Art. 12
 Abbonamenti per l’ottenimento dei dati del FUSC
 in forma elettronica
 
-1 Il Seco offre abbonamenti per l’ottenimento dei dati del FUSC elaborati in forma
+1 La SECO offre abbonamenti per l’ottenimento dei dati del FUSC elaborati in
 
-elettronica e strutturata.
+forma elettronica e strutturata.
 2 Permette di scegliere le rubriche comprese nell’abbonamento come pure la fre-
 
 quenza e il formato dei dati.
-3 Il Seco può trasmettere i dati a servizi che si occupano della diffusione professio-
 
-nale di dati al più presto il giorno precedente la data di pubblicazione.
-
-2
+4
 
 RS 943.03
 
 3
 
 221.415
-Art. 13
 
 Disposizioni di complemento e d'applicazione del Codice delle obbligazioni
+
+3 La SECO può trasmettere i dati a servizi che si occupano della diffusione profes-
+
+sionale di dati al più presto il giorno precedente la data di pubblicazione.
+Art. 13
 
 Condizioni per l’utilizzo dei dati
 
@@ -221,8 +229,7 @@ questi ultimi da commenti o altre aggiunte simili;
 
 d.
 
-devono essere pubblicate anche le indicazioni apportate dal Seco concernenti
-la qualità dei dati forniti.
+devono essere pubblicate anche le indicazioni apportate dalla SECO concernenti la qualità dei dati forniti.
 
 2 Per l’utilizzo di dati che non sono muniti di firma elettronica qualificata si applica-
 
@@ -231,7 +238,7 @@ a.
 
 i dati devono essere accompagnati dall’indicazione seguente: «La presente
 non è una pubblicazione ufficiale. Fanno fede soltanto i dati del FUSC che
-sono stati muniti di firma elettronica dal Seco.»;
+sono stati muniti di firma elettronica dalla SECO.»;
 
 b.
 
@@ -265,9 +272,9 @@ Emolumento per la pubblicazione
 1 Gli emolumenti per la pubblicazione sono calcolati in base alle tariffe dell’allegato.
 2 Salvo disposizione contraria della presente ordinanza, si applicano le disposizioni
 
-dell’ordinanza generale dell’8 settembre 20043 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti.
 
-3
+5
 
 4
 
@@ -283,7 +290,7 @@ Emolumenti per gli abbonamenti
 
 1 Gli emolumenti per gli abbonamenti alla versione cartacea o elettronica del FUSC
 
-sono stabiliti conformemente all’ordinanza del 23 novembre 20054 sugli emolumenti
+sono stabiliti conformemente all’ordinanza del 23 novembre 20056 sugli emolumenti
 per le pubblicazioni.
 2 Le unità dell’amministrazione federale decentralizzata, le autorità intercantonali, i
 
@@ -294,15 +301,15 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 giugno 19375 sul Foglio ufficiale svizzero di commercio è abrogata.
+L’ordinanza del 7 giugno 19377 sul Foglio ufficiale svizzero di commercio è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2006.
 
-4
-5
+6
+7
 
 RS 172.041.11
 [CS 2 712; RU 2000 187 art. 21 n. II]
@@ -372,10 +379,10 @@ capoverso 2 pagano importi forfetari ridotti.
 
 Iscrizioni provenienti dal registro di commercio
 
-Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 19546 sulle tasse
+Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 19548 sulle tasse
 in materia di registro di commercio.
 
-6
+8
 
 6
 
