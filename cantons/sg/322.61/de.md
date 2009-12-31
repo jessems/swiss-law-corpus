@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "322.61"
-title: "Tarif der Wohnheime für geistig und psychisch Behinderte der Heimstätten Wil"
+title: "Tarif der Wohnheime für Menschen mit geistiger und psychischer Behinderung der Heimstätten Wil"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/70765/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/70766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14016"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 322.61
 
 Tarif
-der Wohnheime für geistig und psychisch Behinderte der
-Heimstätten Wil
-vom 24. Februar 2009 1
+der Wohnheime für Menschen mit geistiger und psychischer
+Behinderung der Heimstätten Wil
+vom 13. April 2010 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
@@ -27,13 +27,13 @@ Fr.
 
 1
 
-220.-
+219.-
 
-Wohnheim für geistig Behinderte (mit Wohnsitz im Kanton St.Gallen,
-je Tag)
+Wohnheim für Menschen mit geistiger Behinderung (mit Wohnsitz im
+Kanton St.Gallen, je Tag)
 2
-Wohnheim für psychisch Behinderte (mit Wohnsitz im Kanton
-St.Gallen, je Tag)
+Wohnheim für Menschen mit psychischer Behinderung (mit Wohnsitz
+im Kanton St.Gallen, je Tag)
 3
 Mahlzeitenrückvergütung (je Tag)
 3.1 Reduktion bei Urlaub oder Spitalaufenthalt
@@ -56,7 +56,7 @@ Stunde)
 Kostengutsprache, Transporte nach Fahrkosten, Toilettenartikel,
 Coiffeur)
 
-118.-
+133.-
 
 25.9.228.570.912.-
 
@@ -66,15 +66,15 @@ Coiffeur)
 
 II.
 Der Tarif der Wohnheime für geistig und psychisch Behinderte der
-Heimstätten Wil vom 5. Februar 20083 wird aufgehoben.
+Heimstätten Wil vom 24. Februar 20093 wird aufgehoben.
 III.
-Dieser Erlass wird ab 1. Januar 2009 angewendet.
-Die Präsidentin der Regierung:
-Heidi Hanselmann
+Dieser Erlass wird ab 1. Januar 2010 angewendet.
+Der Präsident der Regierung:
+Josef Keller
 Der Staatssekretär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 9. März 2009, ABl 2009, 762; in Vollzug
-ab 1. Januar2009.
+1 Im Amtsblatt veröffentlicht am 26. April 2010, ABl 2010, 1239; in
+Vollzug ab 1. Januar2010.
 2 sGS 311.1.
-3 nGS 43-59 (sGS 322.61).
+3 nGS 44-41 (sGS 322.61).
