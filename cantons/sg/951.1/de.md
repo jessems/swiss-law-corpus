@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/74030/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/74032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -683,35 +683,32 @@ Gleichstellung der Geschlechter werde geltend gemacht.
 ...
 b) gegen Entscheide über:
 1. Beschwerden gegen die konfessionellen Oberbehörden in rein kirchlichen
-Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung60;
+Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung;60
 2.
 3.
-
-...
-Minderheitsbeschwerden nach Art. 245 des Gemeindegesetzes61.
-
 4.
 
+...
+...
 des zuständigen Departementes und der Regierung nach dem
-Gemeindevereinigungsgesetz.
+Gemeindevereinigungsgesetz.61
 
-3
+3 Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen
 
-Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen
 Verfügungen des zuständigen Departementes über die unentgeltliche
 Rechtspflege und Rechtsverbeiständung sowie die notwendige und die
 amtliche Verteidigung.
 
 c) vorsorgliche und Vollstreckungsmassnahmen
 Art. 60.62
-1 Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen
+1
+Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen
 vorsorgliche Massnahmen und gegen Vollstreckungsmassnahmen,
 eingeschlossen die Androhung des Vollstreckungszwanges:
 a) der Verwaltungsrekurskommission und des Versicherungsgerichtes;
 b) der Regierung und der Departemente, wenn die Hauptsache beim
 Verwaltungsgericht anfechtbar ist.
-2
-Er beurteilt Beschwerden gegen Entscheide der Departemente über
+2 Er beurteilt Beschwerden gegen Entscheide der Departemente über
 vorsorgliche Massnahmen, wenn die Hauptsache beim Verwaltungsgericht
 anfechtbar ist.
 Beschwerdeberechtigung der Regierung63
@@ -729,7 +726,8 @@ unvollständig festgestellten Sachverhalt.
 3 Neue Begehren sind unzulässig.
 Stellungnahme zum Beweisergebnis
 Art. 62.
-1 Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des
+1
+Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des
 Beweisverfahrens zu äussern.
 Entscheid
 Art. 63.
@@ -737,15 +735,16 @@ Art. 63.
 nicht hinausgehen und die angefochtene Verfügung oder den angefochtenen
 Entscheid nicht zu dessen Nachteil ändern.
 Ergänzende Vorschriften
-
 Art. 64.
-1
-Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich die
+
+1 Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich die
+
 Beschwerde sachgemäss nach den Vorschriften über den Rekurs und
 ergänzend nach den Vorschriften des zweiten Teiles dieses Gesetzes über das
 Verfahren vor den Verwaltungsbehörden. Die Verfahrensvorschriften des
 Gerichtsgesetzes67 bleiben vorbehalten. 68
-2 ...69
+2 69
+...
 
 D. Öffentlich-rechtliche Klage
 1. Klage vor dem Versicherungsgericht
@@ -756,8 +755,7 @@ Art. 65.70
 Das Versicherungsgericht beurteilt:
 a) Streitigkeiten nach Art. 57 Abs. 3 und 6 sowie Art. 59 und 89 des
 Bundesgesetzes über die Krankenversicherung71;
-bis
-a ) Streitigkeiten nach Art. 55 und 57 des Bundesgesetzes über die
+abis) Streitigkeiten nach Art. 55 und 57 des Bundesgesetzes über die
 Unfallversicherung72;
 b) Streitigkeiten nach Art. 26 Abs. 4 des Bundesgesetzes über die
 Invalidenversicherung73;
@@ -766,7 +764,8 @@ Militärversicherung74;
 d) Streitigkeiten zwischen Familienausgleichskassen;
 e) Streitigkeiten aus öffentlich-rechtlichen Versicherungen für
 Behördenmitglieder, Beamte und öffentliche Angestellte;
-ebis) Streitigkeiten nach Art. 73 des Bundesgesetzes über die berufliche
+bis
+e ) Streitigkeiten nach Art. 73 des Bundesgesetzes über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge75;
 f) weitere Streitigkeiten, für welche die Regierung, wenn nicht besondere
 gesetzliche Vorschriften entgegenstehen, durch Verordnung die
@@ -799,7 +798,8 @@ entschieden hat.
 
 Klagefälle
 Art. 71a.80
-1 Die Verwaltungsrekurskommission beurteilt als oberstes Gericht
+1
+Die Verwaltungsrekurskommission beurteilt als oberes Gericht
 Anfechtungen:
 a) der fürsorgerischen Freiheitsentziehung nach Art. 314a, 397a bis 397f,
 405a und 406 des Schweizerischen Zivilgesetzbuches81;
@@ -1498,9 +1498,10 @@ Rechtsschutz gegen Zwangsmassnahmen im Ausländerrecht vom
 19. Dezember 2006, nGS 42-29 (sGS 951.11); V. Nachtrag vom 23. Januar
 2007, nGS 42-55; Art. 63 des Gemeindevereinigungsgesetzes vom
 20. Februar 2007, nGS 42-60 (sGS 151.3); VI. Nachtrag vom 17. Juni 2007,
-nGS 42-99; Abschnitt II des X. Nachtraags zum GesG vom 15. April 2008,
+nGS 42-99; Abschnitt II des X. Nachtrags zum GesG vom 15. April 2008,
 nGS 43-95 (sGS 311.1); Abschnitt II Ziff. 5 des IV. Nachtrags zum GerG
-vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
+vom 1. Juni 2008, nGS 44-52 (sGS 941.1); Abschnitt X, Art. 166 des GG
+vom 17. Februar 2009, nGS 44-102 (sGS 151.2).
 2 ABl 1963, 429.
 3 Geändert durch GG.
 4 Fassung gemäss V. Nachtrag.
@@ -1558,14 +1559,14 @@ vom 10. Dezember 1907, SR 210.
 52 Fassung gemäss V. Nachtrag.
 53 Fassung gemäss III. NG.
 54 Fassung gemäss V. Nachtrag.
-55 Art. 50 ff. GerG, sGS 941.1.
 
+55 Art. 50 ff. GerG, sGS 941.1.
 56 Zweiter Satz eingefügt durch GerG.
 57 Fassung gemäss V. Nachtrag.
 58 Art. 258 Abs. 2 des Steuergesetzes, sGS 811.1.
-59 Geändert durch Gemeindevereinigungsgesetz, sGS 151.3.
+59 Geändert durch GG.
 60 sGS 111.1.
-61 sGS 151.2.
+61 sGS 151.3.
 62 Fassung gemäss V. Nachtrag.
 63 Fassung gemäss III. NG.
 64 Eingefügt durch II. NG.
@@ -1631,8 +1632,8 @@ vom 10. Dezember 1907, SR 210.
 122 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 123 Geändert durch EntG.
-124 Geändert durch EntG.
 
+124 Geändert durch EntG.
 125 Eingefügt durch EntG.
 126 Eingefügt durch EntG; geändert durch ZPG.
 127 Art. 260 ff., insbesondere Art. 263 ZPG, sGS 961.2.
