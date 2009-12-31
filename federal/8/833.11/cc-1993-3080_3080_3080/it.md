@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2009)
+del 10 novembre 1993 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
-visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
-diritto delle assicurazioni sociali (LPGA);
+visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
+del diritto delle assicurazioni sociali (LPGA);
 visti gli articoli 81 capoverso 2 e 108 della legge federale del 19 giugno 19922
 sull’assicurazione militare (legge),3
 ordina:
@@ -36,18 +36,15 @@ un servizio militare obbligatorio o volontario ai sensi dell’articolo 1a
 capoverso 1 lettera a della legge, chiunque adempie gli obblighi militari conformemente alla legge militare del 3 febbraio 19954 e all’ordinanza del 19 novembre
 20035 concernente l’obbligo di prestare servizio militare.6
 
-2 ...7
+2 …7
 3 Compie
 
 un servizio di protezione civile obbligatorio o volontario ai sensi
 dell’articolo 1a capoverso 1 lettera a della legge, chiunque adempie gli obblighi di
 protezione civile conformemente alla legge federale del 4 ottobre 20028 sulla protezione della popolazione e sulla protezione civile e all’ordinanza del 5 dicembre
 20039 sulla protezione civile.10
-4 Non sono considerati servizio militare o servizio di protezione civile, segnatamen-
+4 Non sono considerati servizio militare o servizio di protezione civile, segnatamente, l’adempimento degli obblighi fuori servizio per la manutenzione del vestiario, dell’equipaggiamento personale e dell’armamento nonché i lavori di preparazione in vista del servizio militare o di protezione civile.
 
-te, l’adempimento degli obblighi fuori servizio per la manutenzione del vestiario,
-dell’equipaggiamento personale e dell’armamento nonché i lavori di preparazione in
-vista del servizio militare o di protezione civile.
 RU 1993 3080
 1
 RS 830.1
@@ -103,9 +100,8 @@ c.
 gli alti ufficiali superiori che esercitano la loro funzione o il loro comando a
 titolo principale e che sono considerati in servizio militare permanente.
 
-2 Sono considerati istruttori della protezione civile ai sensi dell’articolo 1a capoverso
+2 Sono considerati istruttori della protezione civile ai sensi dell’articolo 1a capoverso 1 lettera b numero 7 della legge:
 
-1 lettera b numero 7 della legge:
 a.
 
 il capo dell’aggruppamento dell’istruzione;
@@ -202,9 +198,9 @@ Art. 414
 
 Esercizi di tiro fuori servizio
 
-1 È considerato partecipante agli esercizi di tiro fuori servizio ai sensi dell’artico-
+1 È considerato partecipante agli esercizi di tiro fuori servizio ai sensi dell’arti-
 
-lo 1a capoverso 1 lettera g numero 2 della legge chiunque, in qualità di persona
+colo 1a capoverso 1 lettera g numero 2 della legge chiunque, in qualità di persona
 obbligata al tiro o di persona autorizzata secondo l’ordinanza del 5 dicembre 200315
 sul tiro fuori del servizio, è ammesso a partecipare:
 a.
@@ -388,12 +384,11 @@ del 12 % se il loro stipendio supera l’importo massimo seconda la lettera b
 ed è pari o inferiore all’importo massimo previsto nella classe di stipendio
 16 per il livello di valutazione A.
 
-3 Lo
+3 Lo stipendio determinante per la riduzione è quello definito nell’articolo 36 del-
 
-stipendio determinante per la riduzione è quello definito nell’articolo 36
-dell’ordinanza del 3 luglio 200129 sul personale federale (OPers), comprese
-l’indennità di funzione, l’indennità speciale e l’indennità in funzione del mercato del
-lavoro secondo gli articoli 46, 48 e 50 OPers.
+l’ordinanza del 3 luglio 200129 sul personale federale (OPers), comprese l’indennità
+di funzione, l’indennità speciale e l’indennità in funzione del mercato del lavoro
+secondo gli articoli 46, 48 e 50 OPers.
 4 Il premio è esigibile mensilmente ed è dedotto direttamente dallo stipendio.30
 5 La parte dei premi relativa al rischio di malattia degli assicurati a titolo professio-
 
@@ -437,11 +432,13 @@ Introdotto dal n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2
 
 Assicurazione militare
 
-3 Il premio annuo degli assicurati ammonta al 2,3 % dell’importo massimo del
+3 Il
 
+premio annuo degli assicurati ammonta al 2,3 % dell’importo massimo del
 guadagno annuo assicurato secondo l’articolo 15. È dedotto direttamente dalla
 rendita di vecchiaia versata dalla cassa pensioni PUBLICA oppure, se l’importo non
 è sufficiente, dalla rendita dell’assicurazione militare.
+
 4 Il
 
 recesso dall’assicurazione di base facoltativa è possibile in ogni momento
@@ -453,8 +450,7 @@ Sospensione dell’assicurazione
 
 La sospensione dell’assicurazione secondo l’articolo 3 capoverso 2 della legge si
 limita agli infortuni professionali che sono assicurati obbligatoriamente secondo la
-legge federale del 20 marzo 198134 sull’assicurazione contro gli infortuni (LAINF).
-L’assicurazione militare copre il percorso di andata e ritorno dal lavoro.
+legge federale del 20 marzo 198134 sull’assicurazione contro gli infortuni. L’assicurazione militare copre il percorso di andata e ritorno dal lavoro.
 
 Sezione 2: Prestazioni assicurative
 Art. 10
@@ -509,12 +505,11 @@ Art. 11
 Stabilimenti ospedalieri, di cura e di ricovero nonché centri
 d’accertamento medico
 
-1 Sono considerati stabilimenti ospedalieri conformemente all’articolo 22 capover-
+1 Sono
 
-so 3 della legge gli stabilimenti svizzeri e i loro reparti destinati alla cura ospedaliera
-o semiospedaliera di affezioni, se sono posti sotto una direzione medica permanente,
-dispongono del necessario personale curante specializzato e delle installazioni
+considerati stabilimenti ospedalieri conformemente all’articolo 22 capoverso 3 della legge gli stabilimenti svizzeri e i loro reparti destinati alla cura ospedaliera o semiospedaliera di affezioni, se sono posti sotto una direzione medica permanente, dispongono del necessario personale curante specializzato e delle installazioni
 mediche adeguate allo scopo.
+
 2 Sono considerati stabilimenti di cura le istituzioni destinate alla terapia successiva
 
 o alla riabilitazione in ambito ospedaliero o semiospedaliero che, poste sotto
@@ -547,7 +542,7 @@ Convenzioni
 
 della legge stipulate tra l’assicurazione militare e i medici, i dentisti, i chiropratici e
 il personale paramedico vanno concluse a livello nazionale.
-2 ...41
+2 …41
 3 Il termine per la disdetta delle convenzioni sulla collaborazione o sulle tariffe è di
 
 almeno sei mesi.42
@@ -672,17 +667,14 @@ Contributi dei dipendenti alle assicurazioni sociali
 salario, deve includerla nel conteggio per la competente Cassa di compensazione,
 come se fosse un elemento del salario determinante secondo l’AVS. L’assicurazione
 militare risarcisce al datore di lavoro, insieme all’indennità giornaliera, i contributi
-del datore di lavoro e del lavoratore inerenti a quest’ultima per l’AVS,
-l’assicurazione per l’invalidità, l’ordinamento delle indennità di perdita di guadagno
-e l’assicurazione contro la disoccupazione.47
+del datore di lavoro e del lavoratore inerenti a quest’ultima per l’AVS, l’assicurazione per l’invalidità, l’ordinamento delle indennità di perdita di guadagno e l’assicurazione contro la disoccupazione.47
 2 Se, in via eccezionale, l’indennità giornaliera è versata direttamente all’assicurato,
 
 l’assicurazione militare versa i contributi del datore di lavoro e del lavoratore alla
 Cassa federale di compensazione e li conteggia con quest’ultima.48
-3 Le disposizioni dell’articolo 6quater e dell’articolo 8bis dell’ordinanza del 31 ottobre
-
-194749 sull’assicurazione per la vecchiaia e per i superstiti (OAVS) concernenti i
-contributi dovuti dagli assicurati attivi dopo i 65 rispettivamente dopo i 64 anni e
+3
+Gli articoli 6quater e 34d dell’ordinanza del 31 ottobre 194749 sull’assicurazione per
+la vecchiaia e per i superstiti (OAVS) concernenti i contributi dovuti dagli assicurati
 
 47
 48
@@ -700,7 +692,8 @@ RS 831.101
 
 Assicurazione militare
 
-concernenti le rimunerazioni di scarsa importanza provenienti da un’attività accessoria non sono applicabili.50
+attivi dopo i 65 rispettivamente dopo i 64 anni e il salario di poco conto non sono
+applicabili.50
 Art. 20
 
 Contributi alle assicurazioni sociali per gli indipendenti e le persone
@@ -759,8 +752,8 @@ b.
 ma al massimo 30 franchi per i coniugati e le persone sole con obblighi di
 sostentamento o di assistenza.
 
-Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2885).
+Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5189).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5645).
 RS 831.101
@@ -941,7 +934,7 @@ Coordinamento con l’assicurazione contro gli infortuni
 legge, l’assicuratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.
 2 Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione,
 
-l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadu59
+l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le rica59
 60
 61
 62
@@ -960,7 +953,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 Assicurazione militare
 
-te di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
+dute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
 3 Se il beneficiario di una rendita accordata per un infortunio precedente è vittima di
 
 un nuovo infortunio che modifica il grado d’invalidità, l’assicuratore tenuto alle
@@ -979,7 +972,7 @@ al momento del nuovo infortunio è tenuto a versare prestazioni solo per le cons
 tuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica
 all’assicurazione militare l’ammontare della propria rendita o della rendita suppletiva. Ambedue gli assicuratori determinano la loro rendita secondo le rispettive
 disposizioni legali in vigore.
-6 ...63
+6 …63
 
 Art. 3264
 
@@ -1028,8 +1021,7 @@ Ordinanza
 
 cui si fonda la rendita dell’assicurazione militare o su cui si fonderebbe ove non
 fosse tenuto conto del limite di guadagno di cui all’articolo 28 capoverso 4 della
-legge. Questo limite di riduzione sottostà agli adeguamenti giusta l’articolo 43
-capoverso 3 della legge e non può essere riveduto separatamente.
+legge. Questo limite di riduzione sottostà agli adeguamenti giusta l’articolo 43 capoverso 3 della legge e non può essere riveduto separatamente.
 3 Le disposizioni sulla riduzione delle rendite sono applicabili per analogia anche
 
 all’indennità giornaliera.
