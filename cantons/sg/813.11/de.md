@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/71698/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/71701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
@@ -296,8 +296,9 @@ Reingewinns der unselbstständigen öffentlich-rechtlichen Unternehmen
 und Buchgewinne auf Liegenschaften des Finanzvermögens. Der Betrieb
 von Betagten- und Pflegeheimen ist in der Regel kostendeckend zu führen.
 c) Abschreibungen auf dem Verwaltungsvermögen
-Art. 28.
-1 Die Voraussetzung ist erfüllt, wenn Abschreibungen von höchstens 15
+Art. 28.11
+1
+Die Voraussetzung ist erfüllt, wenn Abschreibungen von höchstens 15
 Prozent des Buchwerts des Verwaltungsvermögens vorgenommen werden.
 Massgebend ist der Bestand bei Rechnungsabschluss des dem Ausgleichsjahr
 vorangehenden Jahres.
@@ -305,17 +306,24 @@ vorangehenden Jahres.
 Höhere Abschreibungen sind vorzunehmen:
 a) soweit Vorschriften des Gemeindegesetzes einzuhalten sind;
 b) wenn Vorfinanzierungen aufgehoben werden.
+3
+Der Abschreibungssatz nach Abs. 1 dieser Bestimmung kann höchstens im
+Umfang realisierter Buchgewinne auf dem Finanzvermögen überschritten
+werden, wenn diese im Voranschlag aufgeführt sind. Vorbehalten bleibt die
+Verwendung der Buchgewinne für notwendige Wertberichtigungen des
+
+Finanzvermögens.
+
 d) Abschreibungen auf dem Finanzvermögen
 Art. 29.
 1
 Die Voraussetzung ist erfüllt, wenn Abschreibungen höchstens im Umfang
-
 vorgenommen werden, in dem dauernde Wertverminderungen und Verluste
 eingetreten sind.
-
 e) Zuweisungen an Sondervermögen
 Art. 30.
-1 Die Voraussetzung ist erfüllt, wenn keine Zuweisungen an Sondervermögen
+1
+Die Voraussetzung ist erfüllt, wenn keine Zuweisungen an Sondervermögen
 aus Mitteln des allgemeinen Haushalts vorgenommen werden.
 
 3. Individueller Sonderlastenausgleich
@@ -356,14 +364,12 @@ V. Schlussbestimmungen
 Übergangsausgleich
 a) Schulgemeinden
 Art. 35.
-1
-Die Bestimmungen über den Übergangsausgleich werden sachgemäss auf
+1 Die Bestimmungen über den Übergangsausgleich werden sachgemäss auf
 die auf dem Gebiet der politischen Gemeinde bestehenden Schulgemeinden
 angewendet.
 b) ordentliche Aufgaben
 Art. 36.
-1
-Als ordentliche Aufgaben gelten Aufgaben, die:
+1 Als ordentliche Aufgaben gelten Aufgaben, die:
 a) der Gemeinde durch die Gesetzgebung vorgeschrieben sind;
 b) die Gemeinde im unmittelbaren öffentlichen Interesse selbst wählt, wie
 Kulturförderung, Wanderwege, Sport, Tourismus, Entwicklungsförderung
@@ -373,21 +379,20 @@ Departementes.
 2
 Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer
 Dringlichkeit zu erfüllen.
-3
-Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen
+3 Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen
 Angemessenheit einer Ausgabe wird die Finanzplanung der Gemeinde
 beigezogen.
 c) Abschreibungen auf dem Verwaltungsvermögen
 Art. 37.
 1
 Die Abschreibungen auf dem Buchwert betragen höchstens:
+
 a) auf Mobilien, Maschinen, Fahrzeugen und Planungsausgaben 35 Prozent;
 b) auf Gemeindestrassen 15 Prozent;
 c) auf dem übrigen Verwaltungsvermögen 10 Prozent.
 2
 Bei Abschreibungen auf dem Anschaffungs- oder dem Erstellungswert
 werden die ordentlichen Abschreibungssätze nach Abs. 1 dieser Bestimmung
-
 halbiert.
 
 d) Abschreibungen auf dem Finanzvermögen
@@ -397,51 +402,47 @@ Die Abschreibungen auf dem Finanzvermögen sind im Rahmen der
 Wertverminderungen oder Verluste vorzunehmen, soweit sie dauernd sind.
 e) Investitionsausgaben
 Art. 39.
-1
-Das zuständige Departement setzt die Investitionsausgaben fest.
+1 Das zuständige Departement setzt die Investitionsausgaben fest.
 2
 Übersteigen die anrechenbaren Investitionsausgaben den Betrag von
 Fr. 1 000 000.-, ist die Zustimmung der Regierung erforderlich.
 f) Reserve zur Entwicklung der Infrastruktur
 Art. 40.
-1
-Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig,
+1 Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig,
 soweit sie die Zinsvergünstigungen des Bundes nach dem Bundesgesetz über
-die Investitionshilfe für Berggebiete vom 21. März 199711 nicht übersteigen.
+die Investitionshilfe für Berggebiete vom 21. März 199712 nicht übersteigen.
 2 Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des
 Bundes begrenzt.
-3
-Die Reserve ist für Aufwendungen der politischen Gemeinde und der
+3 Die Reserve ist für Aufwendungen der politischen Gemeinde und der
 Schulgemeinden ausserhalb des Übergangsausgleichs zu verwenden. Sie wird
 durch die politische Gemeinde verwaltet.
 g) Globalkredit
 Art. 41.
-1
-Der Globalkredit gilt als Voranschlagskredit.
-2 Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder
+1 Der Globalkredit gilt als Voranschlagskredit.
+2
+Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder
 einer Produktegruppe. Er ist mit einem Leistungsauftrag verknüpft.
-3
-Das zuständige Departement regelt das Verfahren bei
+3 Das zuständige Departement regelt das Verfahren bei
 Globalkreditabweichungen.
 h) Einnahmequellen
 Art. 42.
-1
-Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
+1 Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
 hat die gemeindeeigenen Einnahmequellen angemessen auszuschöpfen.
 Art. 27 dieses Erlasses wird sachgemäss angewendet.
 i) Festsetzung des Ausgleichsbeitrags
 Art. 43.
-1 Der Ausgleichsbeitrag wird aufgrund der Jahresrechnung festgesetzt. Die
+1
+Der Ausgleichsbeitrag wird aufgrund der Jahresrechnung festgesetzt. Die
 zuständige Stelle des Kantons ermittelt ihn aufgrund des Voranschlags
 provisorisch.
-2 Sie teilt den definitiven Beitrag der politischen Gemeinde spätestens sechs
+2
+Sie teilt den definitiven Beitrag der politischen Gemeinde spätestens sechs
 Wochen nach der Prüfung der Jahresrechnung mit.
 3 Weicht der definitive vom provisorischen Beitrag ab, wird die Differenz mit
 Nachzahlungen oder Rückerstattungen ausgeglichen.
 j) Nachweis der zumutbaren Anstrengungen
 Art. 44.
-1
-Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
+1 Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
 hat auf Verlangen der zuständigen Stelle des Kantons in einem Bericht
 darzulegen, welche zumutbaren eigenen Anstrengungen sie unternimmt, um
 die künftige Steuerbelastung zu senken.
@@ -452,45 +453,17 @@ dieses Erlasses abweichende Fristen.
 Änderungen bisherigen Rechts
 a) Haushaltverordnung
 Art. 46.
-Die Haushaltverordnung vom 12. Oktober 1981 12 wird wie folgt geändert:
-Angemessenheit der Ausgaben der Schulgemeinde
+Die Haushaltverordnung vom 12. Oktober 1981 13 wird wie folgt geändert:
 
-Art. 2bis.13
-1
-Der Schulrat hat die Beschlüsse über Anträge an die
-Bürgerschaft oder an das Parlament an den Gemeinderat
-zuzustellen, spätestens:
-
-a)für den Voranschlag, bei Beschlussfassung nach Art. 44
-Abs. 1 des Gemeindegesetzes vom 23. August 197914 bis
-31. Dezember des Vorjahres oder bei Beschlussfassung vor
-Jahresbeginn fünf Tage nach dem Beschluss des Schulrates;
-b)für den Finanzplan jährlich bis 30. September;
-c)für besondere Beschlüsse fünf Tage nach dem Beschluss des
-Schulrates.
-2 Innert 21 Tagen nach Zustellung gibt der Gemeinderat dem
-Schulrat von seinem Beschluss Kenntnis, bestimmte Ausgaben
-auf die Angemessenheit nach Art. 179quater des
-Gemeindegesetzes vom 23. August 197915 überprüfen zu
-wollen. Der Schulrat informiert die Bürgerschaft oder das
-Parlament über den Beschluss des Gemeinderates.
-3 Das Gesuch kann erst nach dem Zeitpunkt des Beschlusses der
-Bürgerschaft oder des Parlamentes der Schulgemeinde
-eingereicht werden.
-Rückstellungen
-
-Art. 20.16
-1 Rückstellungen sind feststehende, in ihrer Höhe aber noch
-nicht genau bekannte Verpflichtungen, die zur Feststellung des
-Aufwands am Ende einer Rechnungsperiode berücksichtigt
-werden müssen.
 b) Strassenverordnung
+
 Art. 47.
-Die Strassenverordnung vom 22. November 1988 17 wird wie folgt geändert:
+Die Strassenverordnung vom 22. November 1988 14 wird wie folgt geändert:
 Berechnung der Pauschalbeiträge
 
-Art. 9.18
-1 Die Pauschalbeiträge werden je Kilometer mit folgenden
+Art. 9.15
+1
+Die Pauschalbeiträge werden je Kilometer mit folgenden
 Kostenansätzen berechnet für:
 a)die Unterhaltskosten des Betriebs der Beleuchtung an
 Kantonsstrassen zweiter Klasse innerhalb der Bauzonen
@@ -499,16 +472,15 @@ b)Reinigung und Winterdienst der Geh- und Radwege entlang
 den Kantonsstrassen Fr. 4000.-;
 c)die Entsorgung des Meteorwassers von Kantonsstrassen
 zweiter Klasse innerhalb der Bauzonen Fr. 4300.-.
-2
-Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss
+2 Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss
 des Kantonsrates im Rahmen des Strassenbauprogramms wird
 für die allgemeinen Auswirkungen des Strassenverkehrs
-innerhalb der Bauzonen19 anteilmässig je Kilometer an die
+innerhalb der Bauzonen16 anteilmässig je Kilometer an die
 politischen Gemeinden ausgerichtet.
 Art. 10 wird aufgehoben.
 Kontrolle
 
-Art. 11.20
+Art. 11.17
 1 Das Baudepartement überprüft:
 a)die Längen der Kantonsstrassen zweiter Klasse innerhalb der
 Bauzonen;
@@ -516,19 +488,21 @@ b)die Längen der Geh- und Radwege entlang den
 Kantonsstrassen.
 Aufhebung bisherigen Rechts
 Art. 48.
-1 Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober
-198521 wird aufgehoben.
+1
+Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober
+198518 wird aufgehoben.
 Vollzugsbeginn
 Art. 49.
-1 Dieser Erlass wird ab 1. Januar 2008 angewendet.
+1
+Dieser Erlass wird ab 1. Januar 2008 angewendet.
 Die Präsidentin der Regierung:
 lic. phil. Kathrin Hilber
 Der Staatssekretär:
-
 lic. iur. Martin Gehrer
 
 1 Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in
-Vollzug ab 1. Januar2008.
+Vollzug ab 1. Januar2008. Geändert durch Nachtrag vom 6. Oktober 2009,
+nGS 44-122.
 2 sGS 813.1.
 3 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
 4 sGS 813.1.
@@ -538,14 +512,11 @@ Vollzug ab 1. Januar2008.
 8 sGS 151.2.
 9 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
 10 sGS 811.1.
-11 SR 901.1.
-12 sGS 151.53.
-13 Eingefügt durch VV zum Finanzausgleichsgesetz.
-14 sGS 151.2.
-15 sGS 151.2.
-16 Geändert durch VV zum Finanzausgleichsgesetz.
-17 sGS 732.11.
-18 Geändert durch VV zum Finanzausgleichsgesetz.
-19 Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
-20 Geändert durch VV zum Finanzausgleichsgesetz.
-21 nGS 41-34 (sGS 813.11).
+11 Fassung gemäss Nachtrag.
+12 SR 901.1.
+13 sGS 151.53.
+14 sGS 732.11.
+15 Geändert durch VV zum Finanzausgleichsgesetz.
+16 Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
+17 Geändert durch VV zum Finanzausgleichsgesetz.
+18 nGS 41-34 (sGS 813.11).
