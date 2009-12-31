@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.1"
 title: "Loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/62491/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/62493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11812"
 format: "pdf"
 ---
@@ -21,10 +21,12 @@ et huitième bis du code des obligations
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale du 15 décembre 19891) modifiant le code des obligations (bail
+1)
+
+vu la loi fédérale du 15 décembre 1989 modifiant le code des obligations (bail
 à loyer et bail à ferme);
 vu l'ordonnance sur le bail à loyer et le bail à ferme d'habitations et de locaux
 commerciaux (OBLF), du 9 mai 19902);
@@ -36,7 +38,12 @@ Autorité de conciliation
 Section 1: Organisation
 Constitution
 
-Article premier3) 1L'autorité de conciliation prévue par les dispositions du
+3)
+
+1
+
+Article premier
+L'autorité de conciliation prévue par les dispositions du
 code des obligations en matière de bail à loyer et de bail à ferme est
 constituée sous la forme de deux autorités régionales ayant leur siège:
 – l'une à Neuchâtel, pour les districts de Neuchâtel, de Boudry, du Val-deTravers et du Val-de-Ruz;
@@ -46,10 +53,12 @@ Locle.
 
 Les deux autorités peuvent toutefois siéger en dehors de Neuchâtel et de La
 Chaux-de-Fonds.
+
 3
 
 Elles sont présidées par un président et comprennent en outre un
 représentant des bailleurs et un représentant des locataires.
+
 Présidents
 
 Art. 24) 1Les présidents des autorités régionales de conciliation appartiennent
@@ -59,15 +68,19 @@ au pouvoir judiciaire.
 La présidence des autorités régionales de conciliation représente l'équivalent
 d'un poste et demi.
 
-FO 1993 No 51
+o
+
+FO 1993 N 51
 1)
 RS 220
 2)
 RS 213.11
 3)
-Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+er
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1 janvier 2008
 4)
-Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+er
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1 janvier 2008
 
 1
 
@@ -80,25 +93,27 @@ locataires
 autorité régionale de
 ou des groupements
 professionnels intéressés, les représentants des bailleurs et des locataires.
-
 2
 
 Il en détermine le nombre et tient compte d'une représentation équitable des
 différentes régions du canton.
+
 3
 
 Les représentants des bailleurs et des locataires sont nommés pour une
 période de fonction judiciaire. Ils ont droit aux indemnités fixées par le Conseil
 d'Etat.
+
 Eligibilité
 
-Art. 3a5) Peuvent être nommées en qualité de représentants des bailleurs et
+5)
+Art. 3a Peuvent être nommées en qualité de représentants des bailleurs et
 des locataires les personnes:
+
 a) de nationalité suisse ou au bénéfice d'une autorisation d'établissement en
 vertu de la législation fédérale et qui sont domiciliées dans le canton depuis
 au moins 5 ans;
 b) âgées de moins de 70 ans et ayant l'exercice des droits civils.
-
 Secrétariat
 
 Art. 4 Les autorités régionales de conciliation ont un secrétariat commun.
@@ -106,13 +121,13 @@ Art. 4 Les autorités régionales de conciliation ont un secrétariat commun.
 Aide et conseils
 aux parties
 
-Art. 5 1A Neuchâtel et à La Chaux-de-Fonds, l'autorité communale désigne
+Art. 56) 1A Neuchâtel et à La Chaux-de-Fonds, l'autorité communale désigne
 un service chargé de conseiller les parties, même indépendamment d'une
 procédure de contestation, et de les aider à accomplir les démarches qu'elles
 ne sont pas en mesure de faire elles-mêmes.
 2
 
-L'Etat participe aux frais inhérents à cette activité.
+Abrogé
 
 Section 2: Tâches
 Tâches
@@ -144,15 +159,19 @@ La requête est adressée à l'autorité de conciliation.
 Elle est introductive d'instance.
 
 5)
+6)
 
 2
 
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+Teneur selon L du 2 décembre 2009 (FO 2009 N° 49)
 
 224.1
 Citation
 
-Art. 86) 1Aussitôt qu'il est en possession de la requête, le président la notifie
+Art. 87) 1Aussitôt qu'il est en possession de la requête, le président la notifie
 au défendeur, désigne le représentant des bailleurs et le représentant des
 locataires appelés à siéger avec lui et cite les parties à une audience. Il les
 invite à produire toutes les pièces dont elles entendent faire état.
@@ -161,14 +180,18 @@ invite à produire toutes les pièces dont elles entendent faire état.
 Lorsqu'il résulte de la requête ou du dossier que les locaux loués servent de
 logement de famille et que le litige a trait au congé ou à la prolongation du bail,
 une copie de la citation est adressée au conjoint du preneur sous pli séparé.
+
 3
 
 L’alinéa 2 s’applique par analogie au logement commun des partenaires
 enregistrés au sens de la loi fédérale sur le partenariat.
+
 Décisions
 préliminaires
 
-Art. 9 1Le président peut
+1
+
+Art. 9 Le président peut
 manifestement irrecevables.
 
 écarter
@@ -193,13 +216,16 @@ b) inviter les parties à se prononcer par écrit sur certains points particulie
 litige.
 Représentation
 
-Art. 10 1Les parties ont la faculté de se faire assister ou représenter par un
+1
+
+Art. 10 Les parties ont la faculté de se faire assister ou représenter par un
 mandataire, qui peut être choisi en dehors des avocats à plaider dans le
 canton.
 2
 
 L'autorité de conciliation peut toutefois exiger la comparution personnelle des
 parties.
+
 Défaut
 
 Art. 11 1Si le demandeur ne comparaît pas, ni personne en son nom, la
@@ -213,14 +239,18 @@ Si le défendeur fait défaut, le président renvoie la cause à une prochaine
 audience en informant le défaillant que, faute par lui de comparaître à cette
 audience, la conciliation sera réputée avoir échoué et l'autorité pourra prendre
 les décisions qui lui incombent nonobstant son absence.
+
 3
 
 Le défaillant peut être condamné à payer les frais et les dépens occasionnés
 par son défaut. En cas de second défaut, la condamnation aux frais et aux
 dépens est de règle.
+
 Conciliation
 
-Art. 12 1A l'audience, l'autorité de conciliation s'efforce d'amener les parties à
+1
+
+Art. 12 A l'audience, l'autorité de conciliation s'efforce d'amener les parties à
 un accord.
 2
 
@@ -232,11 +262,11 @@ L'accord vaut transaction judiciaire.
 
 4
 
-Si aucun accord n'est trouvé, et que l'autorité de conciliation n'est pas appelée
-à rendre une décision, la partie qui persiste dans sa demande doit saisir
-l'autorité judiciaire dans un délai de trente jours. A défaut, l'instance est
+Si aucun accord n'est trouvé, et que l'autorité de conciliation n'est pas
+appelée à rendre une décision, la partie qui persiste dans sa demande doit
+saisir l'autorité judiciaire dans un délai de trente jours. A défaut, l'instance est
 réputée non introduite.
-6)
+7)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
@@ -247,9 +277,10 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 Le procès-verbal qui constate l'échec de la conciliation rappelle cette
 obligation à la partie qui doit saisir l'autorité judiciaire.
+
 Décision
 
-Art. 137)
+Art. 138)
 
 1
 
@@ -261,7 +292,7 @@ Sa décision est sommairement motivée.
 
 Voies de droit
 
-Art. 148) Toutes les décisions des autorités régionales de conciliation et de
+Art. 149) Toutes les décisions des autorités régionales de conciliation et de
 leur président-e rappellent aux parties qu'elles ont le droit de porter leur litige
 devant l'autorité judiciaire compétente dans un délai de trente jours.
 
@@ -303,6 +334,7 @@ c) annulation du congé et prolongation de bail.
 
 Il connaît des autres litiges portant sur les baux d'habitations et de locaux
 commerciaux, lorsque la valeur litigieuse ne dépasse pas 20.000 francs.
+
 3
 
 Il prononce l'expulsion des locataires et des fermiers.
@@ -316,8 +348,8 @@ en application de l'article 17.
 
 Les dispositions des articles 19 et 20 sont réservées.
 
-7)
 8)
+9)
 
 4
 
@@ -335,17 +367,19 @@ Art. 19 Lorsque la valeur litigieuse permet un recours en réforme au Tribunal
 fédéral:
 a) la procédure devant le Tribunal de district et la rédaction de ses jugements
 sont soumises aux exigences de l'article 51 de la loi fédérale d'organisation
-judiciaire, du 16 décembre 19439);
+judiciaire, du 16 décembre 194310);
 b) la cour de cassation civile statue avec plein pouvoir d'examen.
 
 c) expulsion en
-Art. 20 1Lorsque le congé à été donné en raison de la demeure du locataire,
-cas de demeure
+cas de
+demeure du
+locataire
+
+1
+
+Art. 20 Lorsque le congé à été donné en raison de la demeure du locataire,
 au sens de l'article 257d du code des obligations, la procédure d'expulsion est
-du locataire
-
 soumise aux règles de la procédure sommaire.
-
 2
 
 Le tribunal saisi en avise immédiatement l'autorité régionale de conciliation,
@@ -359,8 +393,8 @@ peut être choisi en dehors des avocats autorisés à plaider dans le canton.
 Section 3: Cour civile
 Compétences
 
-Art. 22 L'une des cours civiles du Tribunal cantonal connaît des litiges portant
-sur les baux d'habitations et de locaux commerciaux qui excèdent la
+Art. 22 L'une des cours civiles du Tribunal cantonal connaît des litiges
+portant sur les baux d'habitations et de locaux commerciaux qui excèdent la
 compétence du Tribunal de district.
 
 Procédure
@@ -379,7 +413,7 @@ consignation
 
 Art. 25 Est désigné comme office de consignation, au sens de l'article 259g
 du code des obligations, tout établissement soumis à la loi fédérale sur les
-banques et les caisses d'épargne, du 8 novembre 193410), ayant son siège ou
+banques et les caisses d'épargne, du 8 novembre 193411), ayant son siège ou
 une agence dans le canton.
 
 Formalités
@@ -392,9 +426,8 @@ c) l'identité et l'adresse du bailleur, éventuellement celles de son mandatair
 d) le montant du loyer convenu, sont échéance, ainsi que le lieu où il devrait
 normalement être payé;
 e) la part du loyer qu'il entend consigner.
-
-9)
 10)
+11)
 
 RS 173.110
 RS 952.0
@@ -406,10 +439,12 @@ RS 952.0
 
 La formule rappelle au locataire qu'il doit saisir l'autorité régionale de
 conciliation dans les trente jours dès l'échéance du loyer consigné.
+
 3
 
 Elle est conservée par l'office de consignation, qui en délivre une copie au
 locataire et au bailleur.
+
 Frais et intérêts
 
 Art. 27
@@ -422,10 +457,13 @@ La consignation s'opère sans frais.
 
 Elle ne porte intérêt, au taux fixé par le Conseil d'Etat, que si elle se prolonge
 plus de trois mois et si le montant consigné atteint au moins 5000 francs.
+
 Sort des loyers
 consignés
 
-Art. 28 1Lorsque, conformément à l'article 259h, alinéa 1, du code des
+1
+
+Art. 28 Lorsque, conformément à l'article 259h, alinéa 1, du code des
 obligations, les loyers consignés sont acquis au bailleur, l'office de
 consignation les verse à ce dernier sur présentation d'une attestation de
 l'autorité régionale de conciliation certifiant que le locataire n'a pas présenté sa
@@ -451,11 +489,13 @@ tout nouveau bail d'habitation.
 
 La formule doit parvenir au locataire au plus tard à réception de la chose
 louée.
+
 3
 
 Si elle lui parvient plus tard, le délai prévu par l'article 270 du code des
 obligations pour contester le montant du loyer initial ne commence à courir que
 le jour où elle lui est effectivement remise.
+
 b) en cas de
 hausse
 échelonnée
@@ -481,8 +521,8 @@ Taux de référence
 de l'intérêt
 hypothécaire
 
-Art. 32 1Le taux de référence déterminant pour le calcul des augmentations et
-des diminutions de loyer motivées par la variation du taux de l'intérêt
+Art. 32 1Le taux de référence déterminant pour le calcul des augmentations
+et des diminutions de loyer motivées par la variation du taux de l'intérêt
 hypothécaire est le taux pratiqué, pour les prêts hypothécaires en premier
 rang, par l'établissement bancaire désigné par le Conseil d'Etat.
 2
@@ -508,7 +548,9 @@ Dispositions transitoires et finales
 Dispositions
 transitoires
 
-Art. 34 1La présente loi s'applique aux procédures introduites après son
+1
+
+Art. 34 La présente loi s'applique aux procédures introduites après son
 entrée en vigueur, même pour les litiges nés antérieurement.
 2
 
@@ -516,44 +558,48 @@ Les procédures en cours lors de l'entrée en vigueur de la présente loi resten
 soumises aux autorités qui en sont saisies, mais celles-ci appliquent le
 nouveau droit. La procédure orale reste toutefois applicable aux causes
 instruites devant les tribunaux de district, quelle que soit la valeur litigieuse.
+
 3
 
 Les montants consignés en application de l'article 14 de l'arrêté concernant
 l'exécution provisoire de la loi fédérale, du 15 décembre 1989, modifiant le
-code des obligations (bail à loyer et bail à ferme), du 4 juillet 199011), auprès
-d'autres établissements bancaires que la Banque cantonale neuchâteloise, ses
-succursales ou ses agences restent consignés auprès des établissements
+code des obligations (bail à loyer et bail à ferme), du 4 juillet 199012), auprès
+d'autres établissements bancaires que la Banque cantonale neuchâteloise,
+ses succursales ou ses agences restent consignés auprès des établissements
 choisis.
+
 Modification du
 droit antérieur
 
 Art. 35 1L'article 4 de la loi d'organisation judiciaire neuchâteloise (OJN), du
-27 juin 197912), est complété par la lettre e suivante:
-Art. 413)
+27 juin 197913), est complété par la lettre e suivante:
+14)
+
+Art. 4
 2
 
 Le titre premier de la loi d'organisation judiciaire neuchâteloise (OJN), du 27
 juin 1979, est complété par le chapitre 5 suivant:
-CHAPITRE 514)
+CHAPITRE 515)
+
 3
 
 Les articles 25, alinéas 1 et 4, 26, alinéa 2, et 27, alinéa 1, de la loi
 d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979, sont abrogés et
 remplacés par les dispositions suivantes:
-Art. 2515)
-Art. 2616)
-Art. 2717)
-Abrogation du droit Art. 36
-antérieur
+Art. 2516)
+Art. 2617)
+Art. 2718)
 
-Sont abrogés dès l'entrée en vigueur de la présente loi:
+Abrogation du
+droit antérieur
 
-11)
+Art. 36 Sont abrogés dès l'entrée en vigueur de la présente loi:
+
+12)
 
 RLN XV 121
 RSN 161.1
-13)
-Texte inséré dans ladite L
 14)
 Texte inséré dans ladite L
 15)
@@ -562,16 +608,19 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 17)
 Texte inséré dans ladite L
-12)
+18)
+Texte inséré dans ladite L
+13)
 
 7
 
 224.1
-a) le décret et l'arrêté concernant l'exécution provisoire de la loi fédérale, du 15
-décembre 1989, modifiant le code des obligations (bail à loyer et bail à
-ferme), du 26 juin18) et du 4 juillet 199019);
+a) le décret et l'arrêté concernant l'exécution provisoire de la loi fédérale, du
+15 décembre 1989, modifiant le code des obligations (bail à loyer et bail à
+ferme), du 26 juin19) et du 4 juillet 199020);
 b) la loi d'introduction de la loi fédérale modifiant le code des obligations
-(restriction du droit de résilier les baux), du 18 novembre 197020).
+21)
+(restriction du droit de résilier les baux), du 18 novembre 1970 .
 Disposition finale
 
 Art. 37
@@ -588,24 +637,25 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 18 août 1993.
 L'entrée en vigueur est fixée avec effet au 1er novembre 1993.
 
-Dispositions transitoires de la modification du 30 janvier 200721)
+Dispositions transitoires de la modification du 30 janvier 200722)
 1
 
 L'organisation actuelle des autorités régionales de conciliation subsiste sans
 changement jusqu'aux prochaines élections précédant la période judiciaire.
+
 2
 
 Jusque-là, les magistrats sont remplacés selon la procédure de l'ancien droit.
 
-18)
+19)
 
 RLN XV 113
 RLN XV 116
-20)
-RLN IV 433
 21)
+RLN IV 433
+22)
 FO 2007 N° 11
-19)
+20)
 
 8
 
@@ -623,19 +673,43 @@ Autorité de conciliation
 Section 1
 
 Organisation
-Constitution ............................................................
-Présidents ..............................................................
-Représentants des bailleurs et des locataires ........
-Eligibilité .................................................................
-Secrétariat ..............................................................
+Constitution ................................................................
+1
+Présidents ................................................................
+2
+Représentants des bailleurs et des locataires ...............................
+3
+Eligibilité ................................................................
+3a
+Secrétariat ................................................................
+4
 Aide et conseils aux parties
+5
 
 Section 2
 
 Tâches
-Tâches ....................................................................
+Tâches ..........................................................................................
+6
 
 Section 3
+
+Procédure
+Introduction de l'instance ...............................................................
+7
+Citation ..........................................................................................
+8
+Décisions préliminaires ................................................................
+9
+Représentation ................................................................ 10
+Défaut ............................................................................................
+11
+Conciliation ................................................................
+12
+Décision .........................................................................................
+13
+Voies de droit ................................................................ 14
+Autres règles ................................................................ 15
 
 CHAPITRE 2
 
@@ -644,80 +718,41 @@ Autorité judiciaire
 Section 1
 
 Procédure obligatoire de conciliation
-Principe ..................................................................
-
+Principe .........................................................................................
 16
-17
-18
-19
-20
-21
-
-Cour civile
-Compétences .........................................................
-Procédure ...............................................................
-Représentation .......................................................
-
-CHAPITRE 3
-
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-Tribunal de district
-Compétence ...........................................................
-Procédure
-a) principe ..............................................................
-b) lorsque la valeur litigieuse permet un recours
-en réforme .........................................................
-c) expulsion en cas de demeure du locataire ........
-Représentation .......................................................
-
-Section 3
-
-6
-
-Procédure
-Introduction de l'instance ........................................
-Citation ...................................................................
-Décisions préliminaires ..........................................
-Représentation .......................................................
-Défaut .....................................................................
-Conciliation .............................................................
-Décision ..................................................................
-Voies de droit .........................................................
-Autres règles ..........................................................
 
 Section 2
 
-1
-2
-3
-3a
-4
-5
+Tribunal de district
+Compétence ................................................................ 17
+Procédure
+a) principe ................................................................
+18
+b) lorsque la valeur litigieuse permet un recours
+en réforme ................................................................ 19
+c) expulsion en cas de demeure du locataire ................................
+20
+Représentation ................................................................ 21
 
-22
+Section 3
+
+Cour civile
+Compétences ................................................................ 22
+Procédure ................................................................
 23
-24
+Représentation ................................................................ 24
+
+CHAPITRE 3
 
 Consignation du loyer
-Office de consignation ............................................
-Formalités ...............................................................
-Frais et intérêts
-Sort des loyers consignés ......................................
-
+Office de consignation ................................................................
 25
+Formalités ................................................................
 26
+Frais et intérêts
 27
+Sort des loyers consignés ..............................................................
 28
-
 9
 
 224.1
@@ -725,33 +760,30 @@ CHAPITRE 4
 
 Dispositions diverses
 Formule officielle
-a) lors de la conclusion du bail ...............................
-b) en cas de hausse échelonnée ...........................
+a) lors de la conclusion du bail ................................
+29
+b) en cas de hausse échelonnée ................................
+30
 Dépôt obligatoire des sûretés fournies par le
-locataire ..................................................................
-Taux de référence de l'intérêt hypothécaire ...........
-Communication des jugements ..............................
+31
+locataire .........................................................................................
+Taux de référence de l'intérêt hypothécaire ................................
+32
+Communication des jugements ................................
+33
 
 CHAPITRE 5
 
-32
-33
-
 Dispositions transitoires et finales
-Dispositions transitoires .........................................
+Dispositions transitoires ................................................................
+34
 Modification du droit antérieur ................................
-Abrogation du droit antérieur ..................................
-Disposition finale ....................................................
+35
+Abrogation du droit antérieur .........................................................
+36
+Disposition finale ................................................................
+37
 Dispositions transitoires de la modification du
 30 janvier 2007
 
 10
-
-29
-30
-31
-
-34
-35
-36
-37
