@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Verordnung betreffend Fernwärmetarife"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/12165/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/12166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ der Netzbelastung der angeschlossenen Apparate richtet.
 
 1.2.1.
 
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . 7.00 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . 7.30 Rp./kWh
 zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober
 1999.
 
@@ -59,15 +59,17 @@ Die Abrechnung erfolgt in der Regel jährlich.
 Zusätzlich sind Akontozahlungen zu leisten.
 
 1)
+
 2)
 
-SG 772.300.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. 2. 2009 (SG 772.300).
 § 1: Ziff. 1.2, 1.3.1 und 1.3.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam
 seit 1. 1. 1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
-Ziff. 1.2.1 in der Fassung des RRB vom 30. 6. 2009 (wirksam seit 1. 7. 2009, publiziert am 4. 7. 2009).
+Ziff. 1.2.1 in der Fassung des RRB vom 13. 10. 2009 (wirksam seit 1. 10. 2009,
+publiziert am 17. 10. 2009).
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 772.630
 
@@ -84,14 +86,10 @@ festgelegt werden.
 
 2.2.
 
-Der Vertrag unterliegt der Genehmigung des für die Industriellen Werke Basel zuständigen Departements.
-
 § 3.4)
-
-Allgemeine Bestimmungen
-
 3.1.
 
+Allgemeine Bestimmungen
 Messung und Verrechnung
 Der Fernwärmebezug wird in Kilowattstunden verrechnet. Die
 Verrechnung beruht auf dem gemessenen Volumenstrom des
@@ -119,7 +117,8 @@ Fernwärme und tritt auf den 1. Oktober 1989 in Kraft. Sie ist zu publizieren.
 3)
 
 § 2: Titel und Ziff. 2.1 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1.
-1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
+1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt. Ziff. 2.2. aufgehoben durch Abschn. I Ziff. 6 der V zur Einführung des neuen IWB-Gesetzes
+vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
 4)
 § 3 Ziff. 3.3 beigefügt durch RRB vom 29. 11. 1994 (wirksam seit 1. 1. 1995);
 Abschn. II enthält folgende Übergangsbestimmung: Die Einheitspreise und die
