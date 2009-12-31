@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128725/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -69,17 +69,18 @@ les membres des autorités judiciaires cantonales,
 
 c
 
-le personnel de l’administration centrale et de l’administration de district,
+le personnel de l’administration centrale et de l’administration décentralisée du canton, [Teneur
+du 28. 3. 2006]
 
 d
 
-le personnel des unités administratives régionales du canton,
+... [Abrogée le 28. 3. 2006]
 
 e
 
 les agents et agentes du Contrôle des finances.
 
-2 L’alinéa 1, lettre d ne s’applique pas aux membres du Conseil du Jura bernois.
+2 ... [Abrogé le 28. 3. 2006]
 
 2. Les députés
 Art. 4 [Teneur du 9. 2. 2004]
@@ -142,6 +143,7 @@ Art. 8
 4. Finances [Titre selon teneur du 1. 11. 1993]
 Art. 9 [Teneur du 1. 11. 1993]
 Ressources financières
+
 1 Des ressources financières sont mises à la disposition du Grand Conseil dans le budget pour ses
 
 besoins propres.
@@ -213,8 +215,8 @@ Ajournement et clôture
 Le Grand Conseil ajourne ses délibérations et clôt ses séances à son gré.
 6. Publicité
 Art. 14 [Teneur du 9. 2. 2004]
-Publicité
 
+Publicité
 Les séances du Grand Conseil sont publiques.
 Art. 15
 Médias
@@ -299,7 +301,6 @@ concerne les affaires de nature générale.
 3 La suppléance du président ou de la présidente est assurée par l'un ou l'une des vice-présidents ou
 
 vice-présidentes, qui exerce toutes les fonctions présidentielles.
-
 4 Durant la même législature, la présidence ne peut revenir qu'une seule fois au même groupe.
 
 Art. 16b [Introduit le 17. 6. 1996]
@@ -392,8 +393,8 @@ population francophone du district de Bienne ne réunissent pas la majorité des
 Députation, celle-ci peut demander qu'une autre réglementation soit soumise au vote.
 2. Commissions
 2.1 Dispositions générales
-Art. 17
 
+Art. 17
 Activité et procédure
 1 Les commissions assument les tâches qui leur sont déléguées, examinent les affaires qui leur sont
 
@@ -465,8 +466,8 @@ nombre des membres des petits groupes qui, sinon, n'auraient pas droit à un si�
 nombre de leurs membres est additionné. [Teneur du 9. 2. 2004]
 2.3 Commissions permanentes [Teneur du 9. 2. 2004]
 Art. 21 [Teneur du 9. 2. 2004]
-1. Commission de pilotage [Teneur du 9. 2. 2004]
 
+1. Commission de pilotage [Teneur du 9. 2. 2004]
 1 La Commission de pilotage se compose de 17 membres. Elle s’occupe du pilotage des finances et des
 
 prestations et de la haute surveillance sur les finances.
@@ -583,10 +584,10 @@ décision de la Confédération.
 
 au sujet des affaires du Grand Conseil qui ont des incidences significatives sur la haute surveillance ou sur
 les relations extérieures.
+
 4 En ce qui concerne les consultations fédérales, le Grand Conseil peut prendre ses décisions sans le
 
 préavis de la commission s’il y a urgence.
-
 Art. 23
 Commission de justice [Teneur du 9. 2. 2004]
 1 La Commission de justice se compose de 15 membres. Elle contrôle, dans le cadre de la haute
@@ -649,8 +650,8 @@ Grand Conseil qui définit le mandat et désigne les membres, la présidence et 
 3 L'institution de la commission d'enquête n'empêche pas le déroulement des autres procédures prévues
 
 par la loi, les procédures disciplinaires notamment.
-Art. 26
 
+Art. 26
 Procédure
 1 La commission d'enquête détermine les mesures touchant à la procédure et au personnel, nécessitées
 
@@ -708,6 +709,7 @@ Art. 30a [Introduit le 9. 2. 2004]
 Mission
 Les délégations des relations extérieures représentent le Grand Conseil dans les institutions
 parlementaires intercantonales
+
 a
 
 qui sont chargées de prendre position sur les négociations devant aboutir à des traités
@@ -932,10 +934,10 @@ IV. Services du parlement
 1. Chancelier
 Art. 43
 Le chancelier assiste la présidence du Grand Conseil et celle du Conseil-exécutif dans la coordination des
+
 activités et il veille à la préparation administrative et au bon déroulement des sessions.
 2. Secrétariat du parlement
 Art. 44
-
 Statut [Teneur du 9. 2. 2004]
 1 Le Secrétariat du parlement est un office de la Chancellerie d'Etat [Teneur du 17. 6. 1996] , à laquelle il
 
@@ -1013,13 +1015,13 @@ Art. 51
 et à la systématique. Si une commission parlementaire en fait la demande, elle examine également les
 projets de décret. Elle apporte des modifications rédactionnelles, assure la concordance des textes
 allemand et français et formule une proposition.
+
 2 Elle peut proposer des modifications matérielles à la commission consultative; celles-ci doivent être
 
 signalées comme telles et motivées.
 3 Elle procède aux rectifications conformément aux dispositions de la loi sur les publications officielles
 
 [RSB 103.1] . [Teneur du 18. 1. 1993]
-
 4 La procédure et la composition de la Commission de rédaction ainsi que les indemnités versées à ses
 
 membres sont régies par le règlement du Grand Conseil. [Teneur du 9. 2. 2004]
@@ -1069,11 +1071,11 @@ mesure prise ou un rapport rédigé et de soumettre une proposition au Grand Con
 3. Interpellation [Titre selon teneur du 17. 6. 1996]
 Art. 54
 L'interpellation demande au Conseil-exécutif de donner des renseignements écrits sur toute affaire
+
 relative à l'administration cantonale ou de répondre à des questions d'actualité concernant le canton de
 Berne.
 4. Heure des questions [Titre selon teneur du 17. 6. 1996]
 Art. 55
-
 1 Une heure des questions est ouverte pour permettre le traitement des questions d'actualité concernant
 
 le canton de Berne. [Teneur du 17. 6. 1996]
@@ -1126,11 +1128,11 @@ informé de la suite qui lui a été donnée.
 Art. 57d [Introduit le 9. 2. 2004]
 Requêtes
 Les requêtes sont traitées par la commission compétente à raison de la matière qui y répond directement.
+
 VI. Rapports entre le Conseil-exécutif et le Grand Conseil
 1. Rapports [Teneur du 9. 2. 2004]
 Art. 58 [Teneur du 26. 3. 2002]
 Programme gouvernemental de législature [Teneur du 9. 2. 2004]
-
 Le Conseil-exécutif soumet au Grand Conseil, en règle générale dans les six premiers mois de la
 législature, son programme gouvernemental, établi conformément aux prescriptions de la loi
 d’organisation.
@@ -1188,13 +1190,13 @@ Conseil au plus tard dix jours avant le début de la session.
 Art. 63
 ... [Abrogé le 26. 3. 2002]
 4. Budget
+
 Art. 64 [Teneur du 26. 3. 2002]
 1 Le Conseil-exécutif soumet chaque année un budget au Grand Conseil.
 2 L’aspect financier du budget est traité comme une proposition d’arrêté. Les éléments relatifs aux effets
 
 et aux prestations ainsi que le calcul des coûts, des prestations et des rentrées financières sont traités
 comme un rapport (art. 61).
-
 3 Le budget est soumis à la commission compétente deux mois et demi et au Grand Conseil un mois
 
 avant le début de la session.
@@ -1331,13 +1333,13 @@ Le Grand Conseil édicte un règlement qui définit son fonctionnement et qui pr
 présente loi.
 Art. 71
 Modification de textes législatifs
+
 Les textes législatifs ci-après sont modifiés comme suit:
 1. Loi du 7 février 1954 sur les rapports de service des membres des autorités et du personnel de
 l'administration de l'Etat de Berne (Loi sur les fonctionnaires) [RSB 153.01]:
 2. Loi du 19 février 1986 sur la protection des données [RSB 152.04]:
 3. Loi du 10 novembre 1987 sur les finances de l'Etat de Berne (Loi sur les finances) [Abrogée par L
 du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0]:
-
 Art. 72
 Entrée en vigueur
 1 La présente loi entre en vigueur le 1er juin 1990.
@@ -1382,9 +1384,13 @@ défendent leurs dossiers.
 ACE no 1999 du 23 juin 2004:
 D'entente avec le Bureau du Grand Conseil, la révision partielle du 9 février 2004 de la loi sur le Grand
 Conseil (LGC) entrera en vigueur comme suit:
-a au 1er septembre 2004:
+
+a
+
+au 1er septembre 2004:
 tous les articles de l'acte législatif soumis à la modification, à l'exception des articles mentionnés
 ci-après aux lettres b et c,
+
 b
 
 au 1er janvier 2005:
@@ -1403,5 +1409,9 @@ ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la min
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
 13.6.2005 L
 ROB 05–137, en vigueur dès le 1. 6. 2006
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
