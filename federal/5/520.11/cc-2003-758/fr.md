@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordonnance du 5 décembre 2003 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection civile
 520.11
 
 (OPCi)
-du 5 décembre 2003 (Etat le 1er juillet 2008)
+du 5 décembre 2003 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -560,9 +560,11 @@ b.
 
 se situent dans des zones très menacées.
 
-3 Si des abris publics répondant aux exigences minimales sont désaffectés, les con-
+3 Si
 
-tributions fédérales perçues pour leur réalisation doivent être restituées.
+des abris publics répondant aux exigences minimales sont désaffectés, les
+contributions fédérales perçues pour leur réalisation doivent être restituées.
+
 4 L’office fédéral statue sur les désaffectations d’abris situés dans des immeubles
 
 appartenant à la Confédération et d’abris pour biens culturels.
@@ -762,10 +764,9 @@ Conseil fédéral à la révision totale de la procédure fédérale, avec effet
 11
 
 520.11
+Art. 38
 
 Protection de la population et protection civile
-
-Art. 38
 
 Entretien
 (art. 57 LPPCi)
@@ -794,10 +795,69 @@ Répartition des coûts
 ges conformément à l’art. 60, al. 2, de la loi.
 2 Les cantons règlent la répartition des coûts entre eux et les communes.
 
-Chapitre 6
+Chapitre 67 Protection des données
+Section 1
+Système d’information central de la protection civile
+Art. 40a
 
-Dispositions finales
+Organe responsable
 
+L’office fédéral exploite le Système d’information central de la protection civile
+(SICEP).
+Art. 40b
+
+Données
+
+Les données contenues dans le SICEP figurent dans l’annexe.
+Art. 40c
+
+Collecte des données
+
+L’office fédéral collecte les données destinées à être versées au SICEP auprès du
+commandement du recrutement et des personnes astreintes.
+
+7
+
+12
+
+Introduit par le ch. 7 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
+de l'armée, en vigueur depuis le 1er janv. 2010 (RS 510.911).
+
+520.11
+
+Ordonnance
+
+Art. 40d
+
+Communication des données
+
+L’office fédéral communique les données du SICEP aux offices cantonaux responsables de la protection civile. Il peut aussi donner accès en ligne aux données.
+Art. 40e
+
+Conservation des données
+
+Les données personnelles du SICEP sont conservées pendant dix ans à compter de la
+libération de l’obligation de servir dans la protection civile.
+
+Section 2
+
+Cours d’instruction de la Confédération
+
+Art. 40f
+
+Evaluation
+
+Les personnes participant à un cours d’instruction de la Confédération peuvent, à la
+fin du cours, être évaluées au moyen d’un formulaire quant à leur aptitude à servir
+comme cadres ou comme spécialistes.
+Art. 40g
+
+Communication des données
+
+L’office fédéral peut mettre les évaluations visées à l’art. 40f à la disposition des
+services cantonaux responsables de l’instruction.
+
+Chapitre 78 Dispositions finales
 Art. 41
 
 Exécution, prescriptions et contrôles
@@ -818,59 +878,58 @@ Art. 42
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-7
-8
-
-12
-
 a.
 
-l’ordonnance du 19 octobre 1994 sur la protection civile7;
+8
+9
+
+l’ordonnance du 19 octobre 1994 sur la protection civile9;
+
+Anciennement chap. 6.
+[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
+2002 723 appendice 2 ch. 6]
+
+13
+
+520.11
+
+Protection de la population et protection civile
 
 b.
 
 l’ordonnance du 29 novembre 1996 concernant le personnel de réserve de la
-protection civile8;
-
-[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
-2002 723 appendice 2 ch. 6]
-[RO 1997 199, 1999 1380]
-
-520.11
-
-Ordonnance
+protection civile10;
 
 c.
 
 l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions
-fédérales en matière de protection civile9;
+fédérales en matière de protection civile11;
 
 d.
 
 l’ordonnance du 27 novembre 1978 sur les constructions de protection
-civile10;
+civile12;
 
 e.
 
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile11;
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile13;
 
 f.
 
 l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
-montants de la solde dans la protection civile12;
+montants de la solde dans la protection civile14;
 
 g.
 
-l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile13;
+l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile15;
 
 h.
 
-l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile14;
+l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile16;
 
 i.
 
-l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile15.
+l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile17.
 
 Art. 43
 
@@ -878,14 +937,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-9
 10
 11
 12
 13
 14
 15
+16
+17
 
+14
+
+[RO 1997 199, 1999 1380]
 [RO 1994 2739, 1996 208 art. 3 let. a, 1998 2831]
 [RO 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [RO 1994 2676]
@@ -894,10 +957,87 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 [RO 1994 2741, 1995 787, 1998 220]
 [RO 1994 2763, 1998 2832, 2001 1899]
 
-13
+Ordonnance
+
+520.11
+Annexe18
+(art. 40b)
+
+Le SICEP contient les données suivantes
+Données d’identité
+1.
+
+Numéro d’assuré AVS
+
+2.
+
+Numéro de sécurité sociale
+
+3.
+
+Date de naissance
+
+4.
+
+Nom
+
+5.
+
+Prénom
+
+6.
+
+Sexe
+
+7.
+
+Profession
+
+8.
+
+Adresse de domicile
+
+9.
+
+Lieu de domicile
+
+10. Lieu d’origine
+11. Canton
+12. Langue maternelle
+13. Gaucher
+Données sur le recrutement
+14. Date de recrutement
+15. Aptitude
+Incorporation, grade, fonction, instruction et prestations
+16. Organisation de protection civile / canton
+17. Arme
+18. Fonction
+19. Recommandation en vue d’une fonction de cadre
+20. Ecole
+21. Date d’entrée au cours
+22. Date de libération du cours
+23. Lieu d’entrée au service
+24. Nombre de points en sport
+25. Distinction sportive
+18
+
+Introduite par le ch. 7 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
+de l'armée, en vigueur depuis le 1er janv. 2010 (RS 510.911).
+
+15
 
 520.11
 
-14
-
 Protection de la population et protection civile
+
+Données médicales
+26. Aptitude réduite à soulever des charges
+27. Aptitude réduite à marcher
+28. Aptitude réduite à porter des charges
+29. Porteur de lunettes
+30. Porteur de lentilles de contact
+31. Vision chromatique
+32. Vision nocturne
+33. Vision stéréoscopique
+
+16

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 1° luglio 2008)
+del 5 dicembre 2003 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
@@ -759,10 +759,9 @@ effetto dal 1° gen. 2007 (RU 2006 4705).
 11
 
 520.11
+Art. 39
 
 Protezione della popolazione e protezione civile
-
-Art. 39
 
 Utilizzazione estranea alla protezione civile
 
@@ -781,7 +780,68 @@ Ripartizione dei costi
 lo 60 capoverso 2 della legge.
 2 I Cantoni regolano la ripartizione dei costi tra loro e i Comuni.
 
-Capitolo 6: Disposizioni finali
+Capitolo 6:7 Protezione dei dati
+Sezione 1: Sistema informatico centralizzato della protezione civile
+Art. 40a
+
+Organo responsabile
+
+L’Ufficio federale gestisce il Sistema informatico centralizzato della protezione
+civile (ZEZIS).
+Art. 40b
+
+Dati
+
+I dati contenuti nel sistema ZEZIS sono indicati nell’allegato.
+Art. 40c
+
+Raccolta dei dati
+
+L’Ufficio federale raccoglie i dati per il sistema ZEZIS presso il Comando del
+reclutamento e le persone soggette all’obbligo di prestare servizio di protezione
+civile.
+Art. 40d
+
+Comunicazione dei dati
+
+L’Ufficio federale trasmette i dati del sistema ZEZIS agli organi responsabili della
+protezione civile in seno ai Cantoni. I dati possono essere resi accessibili anche
+mediante procedura di richiamo.
+
+7
+
+12
+
+Introdotto dal n. 7 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari,
+in vigore dal 1° gen. 2010 (RS 510.911).
+
+520.11
+
+Ordinanza
+
+Art. 40e
+
+Conservazione dei dati
+
+I dati personali del sistema ZEZIS sono conservati per dieci anni a decorrere dal
+proscioglimento dall’obbligo di prestare servizio di protezione civile.
+
+Sezione 2: Corsi d’istruzione della Confederazione
+Art. 40f
+
+Valutazione
+
+Al termine dell’istruzione, le persone che partecipano a corsi d’istruzione della
+Confederazione possono essere valutate, mediante formulario, relativamente alla
+loro idoneità per funzioni di quadro o di specialista.
+Art. 40g
+
+Comunicazione dei dati
+
+L’Ufficio federale può mettere a disposizione degli organi cantonali competenti per
+l’istruzione le valutazioni di cui all’articolo 40f.
+
+Capitolo 7:8 Disposizioni finali
 Art. 41
 
 Esecuzione, emanazione di prescrizioni, controlli
@@ -803,61 +863,59 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-7
 8
 9
 10
-
-12
+11
 
 a.
 
-l’ordinanza del 19 ottobre 19947 sulla protezione civile;
+l’ordinanza del 19 ottobre 19949 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 19968 concernente il personale di riserva della
+l’ordinanza del 29 novembre 199610 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 19949 concernente il calcolo forfettario dei sussidi
-federali per la protezione civile;
-
-d.
-
-l’ordinanza del 27 novembre 197810 sull’edilizia di protezione civile;
-
+l’ordinanza del 19 ottobre 199411 concernente il calcolo forfettario dei sussidi federali per la protezione civile;
+Originario Cap. 6.
 [RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
 2002 723 all. 2 n. 6]
 [RU 1997 199, 1999 1380]
 [RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
-[RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
+
+13
 
 520.11
 
-Ordinanza
+Protezione della popolazione e protezione civile
+
+d.
+
+l’ordinanza del 27 novembre 197812 sull’edilizia di protezione civile;
 
 e.
 
-l’ordinanza del 19 ottobre 199411 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
+l’ordinanza del 19 ottobre 199413 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
 
 f.
 
-l’ordinanza del 19 ottobre 199412 concernente le classi di funzione e il soldo
+l’ordinanza del 19 ottobre 199414 concernente le classi di funzione e il soldo
 nella protezione civile;
 
 g.
 
-l’ordinanza del 19 ottobre 199413 sui controlli nella protezione civile;
+l’ordinanza del 19 ottobre 199415 sui controlli nella protezione civile;
 
 h.
 
-l’ordinanza del 19 ottobre 199414 concernente l’esonero dal servizio di protezione civile;
+l’ordinanza del 19 ottobre 199416 concernente l’esonero dal servizio di protezione civile;
 
 i.
 
-l’ordinanza del 19 ottobre 199415 sull’elenco del materiale della protezione
+l’ordinanza del 19 ottobre 199417 sull’elenco del materiale della protezione
 civile.
 
 Art. 43
@@ -866,22 +924,104 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-11
 12
 13
 14
 15
+16
+17
 
+14
+
+[RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [RU 1994 2676]
 [RU 1994 2683, 1998 2624, 1999 1235]
 [RU 1994 2688, 1998 2678]
 [RU 1994 2741, 1995 787, 1998 220]
 [RU 1994 2763, 1998 2832, 2001 1899]
 
-13
+Ordinanza
+
+520.11
+Allegato18
+(art. 40b)
+
+Il sistema ZEZIS contiene i seguenti dati
+Dati personali
+1.
+
+Numero d’assicurato AVS
+
+2.
+
+Numero d’assicurazione sociale
+
+3.
+
+Data di nascita
+
+4.
+
+Cognome
+
+5.
+
+Nome
+
+6.
+
+Sesso
+
+7.
+
+Professione
+
+8.
+
+Indirizzo di residenza
+
+9.
+
+Domicilio
+
+10. Luogo d’origine
+11. Cantone
+12. Lingua materna
+13. Mancino
+Dati del reclutamento
+14. Data del reclutamento
+15. Idoneità
+Incorporazione, grado, funzione, istruzione e servizi
+16. Organizzazione di protezione civile / Cantone
+17. Arma
+18. Funzione
+19. Raccomandazione per una funzione di quadro
+20. Scuola
+21. Corso: data d’entrata in servizio
+22. Corso: data di licenziamento
+23. Luogo d’entrata in servizio
+
+18
+
+Introdotto dal n. 7 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari,
+in vigore dal 1° gen. 2010 (RS 510.911).
+
+15
 
 520.11
 
-14
-
 Protezione della popolazione e protezione civile
+
+24. Sport: punteggio
+25. Distinzione sportiva
+Dati medici
+26. Restrizione per il sollevamento di pesi
+27. Restrizione per la marcia
+28. Restrizione per il trasporto di pesi
+29. Portatore di occhiali
+30. Portatore di lenti a contatto
+31. Daltonismo
+32. Cecità notturna
+33. Ambliopia
+
+16
