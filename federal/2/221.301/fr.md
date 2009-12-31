@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Loi fédérale du 3 octobre 2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (Loi sur la fusion, LFus)"
 short: "LFus"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et le transfert de patrimoine
 221.301
 
 (Loi sur la fusion, LFus)
-du 3 octobre 2003 (Etat le 1er janvier 2008)
+du 3 octobre 2003 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 122, al. 1, de la Constitution1,
@@ -537,8 +537,9 @@ Vérification du contrat de fusion et du rapport de fusion
 
 1 Les sociétés qui fusionnent doivent faire vérifier le contrat de fusion, le rapport de
 
-fusion et le bilan sur lequel se base la fusion par un expert-réviseur agréé si la société reprenante est une société de capitaux ou une société coopérative avec des parts
-sociales. Elles peuvent désigner un expert-réviseur commun.10
+fusion et le bilan sur lequel se base la fusion par un expert-réviseur agréé si la
+société reprenante est une société de capitaux ou une société coopérative avec des
+parts sociales. Elles peuvent désigner un expert-réviseur commun.10
 2 Les petites et moyennes entreprises peuvent renoncer à la vérification moyennant
 
 l’approbation de tous les associés.
@@ -697,7 +698,8 @@ d.
 
 pour les sociétés coopératives, au moins deux tiers des voix émises ou, en
 cas d’introduction ou d’extension d’une obligation de faire des versements
-supplémentaires, d’une obligation de fournir d’autres prestations personnelles ou de la responsabilité personnelle, au moins trois quarts de tous les coopérateurs;
+supplémentaires, d’une obligation de fournir d’autres prestations personnelles ou de la responsabilité personnelle, au moins trois quarts de tous les
+coopérateurs;
 
 e.
 
@@ -1216,8 +1218,8 @@ h.
 les répercussions de la scission sur les créanciers des sociétés qui y participent.
 
 4 En cas de fondation d’une nouvelle société dans le cadre d’une scission, le projet
-
 de statuts de la nouvelle société est annexé au rapport de scission.
+
 Art. 40
 
 Vérification du contrat ou du projet de scission
@@ -1680,8 +1682,7 @@ le cas échéant, l’obligation de faire des versements supplémentaires, l’o
 
 f.
 
-les obligations qui peuvent être imposées aux associés dans la nouvelle
-forme juridique.
+les obligations qui peuvent être imposées aux associés dans la nouvelle forme juridique.
 
 Art. 62
 
@@ -2366,8 +2367,8 @@ Décision de fusion
 
 1 La fusion est soumise à l’approbation de l’organe supérieur de direction et, en
 
-outre, dans le cas d’une société coopérative, à celle de l’assemblée générale. L’art.
-18, al. 1, let. d, s’applique aux majorités requises.
+outre, dans le cas d’une société coopérative, à celle de l’assemblée générale.
+L’art. 18, al. 1, let. d, s’applique aux majorités requises.
 2 Dans le cas des institutions de prévoyance de droit public, l’art. 100, al. 3, est
 
 réservé.
@@ -2487,7 +2488,8 @@ Droit applicable
 droit privé avec des instituts de droit public, à la transformation de tels instituts en
 sujets de droit privé et à tout transfert de patrimoine auquel participe un sujet de
 droit public. En cas de fusion et de transformation au sens de l’art. 99, al. 1, le droit
-public peut prévoir d’autres dispositions pour les instituts de droit public participants. Les art. 99 à 101 sont cependant applicables dans tous les cas.
+public peut prévoir d’autres dispositions pour les instituts de droit public participants. Les art. 99 à 101 sont cependant applicables dans tous les cas, sauf aux entreprises de transports et d’infrastructure concessionnaires dans la mesure où le droit
+public prévoit une réglementation dérogatoire.44
 2 Les instituts de droit public établissent un inventaire qui désigne clairement et
 
 évalue les objets du patrimoine actif et passif touchés par la fusion, la transformation
@@ -2495,23 +2497,19 @@ ou le transfert de patrimoine. Les immeubles, les papiers-valeurs et les valeurs
 immatérielles sont mentionnés individuellement. L’inventaire est vérifié par un
 expert-réviseur agréé s’il n’est pas garanti d’une autre manière que l’établissement et
 l’évaluation de l’inventaire correspondent aux principes reconnus de l’établissement
-des comptes.44
+des comptes.45
 3 La décision du sujet de droit public relative à la fusion, à la transformation ou au
 
 transfert de patrimoine est régie par les dispositions et les principes de droit public
 de la Confédération, des cantons et des communes.
-Art. 101
-
-Responsabilité de la Confédération, des cantons et des communes
-
-1 Les fusions, les transformations et les transferts de patrimoine d’instituts de droit
-
-public ne doivent pas porter préjudice aux créanciers. La Confédération, les cantons
-et les communes prennent les mesures nécessaires afin que les prétentions au sens
-des art. 26, 68, al. 1, et 75 puissent être satisfaites.
 
 44
 
+45
+
+Nouvelle teneur de la phrase selon le ch. II 4 de la loi du 20 mars 2009 sur la réforme des
+chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628;
+FF 2005 2269, 2007 2517).
 Nouvelle teneur de la phrase selon le ch. 2 de l'annexe à la LF du 16 déc. 2005 (Droit de
 la société à responsabilité limitée; adaptation des droits de la société anonyme, de la
 société coopérative, du registre du commerce et des raisons de commerce), en vigueur
@@ -2520,9 +2518,17 @@ depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 35
 
 221.301
+Art. 101
 
 Dispositions complémentaires et d’exécution du CO
 
+Responsabilité de la Confédération, des cantons et des communes
+
+1 Les fusions, les transformations et les transferts de patrimoine d’instituts de droit
+
+public ne doivent pas porter préjudice aux créanciers. La Confédération, les cantons
+et les communes prennent les mesures nécessaires afin que les prétentions au sens
+des art. 26, 68, al. 1, et 75 puissent être satisfaites.
 2 La Confédération, les cantons et les communes répondent, en vertu du droit appli-
 
 cable, du dommage consécutif à des mesures insuffisantes.
@@ -2551,7 +2557,7 @@ Droits de mutation
 Art. 103
 La perception de droits de mutation cantonaux ou communaux est exclue en cas de
 restructuration au sens des art. 8, al. 3, et 24, al. 3 et 3quater, de la loi fédérale du
-14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes45. Les émoluments couvrant les frais occasionnés sont réservés.
+14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes46. Les émoluments couvrant les frais occasionnés sont réservés.
 
 Section 3
 
@@ -2567,10 +2573,15 @@ mois à compter de la date à laquelle ces opérations déploient leurs effets.
 2 Le sujet reprenant requiert, auprès de l’office du registre foncier l’inscription du
 
 transfert de propriété d’un immeuble immédiatement après la date à laquelle l’opération déploie ses effets si:
-
-45
+46
 
 36
+
+RS 642.14
+
+221.301
+
+Loi sur la fusion
 
 a.
 
@@ -2584,12 +2595,6 @@ l’immeuble lui a été transféré par séparation;
 c.
 
 l’immeuble lui a été transféré par transfert de patrimoine.
-
-RS 642.14
-
-221.301
-
-Loi sur la fusion
 
 3 Dans les cas prévus à l’al. 2, let. a et b, le transfert de la propriété des immeubles
 
@@ -2633,6 +2638,13 @@ Principe
 participants qui n’ont pas approuvé la décision de fusion, de scission ou de transformation peuvent l’attaquer en justice dans le délai de deux mois à compter de la
 publication dans la Feuille officielle suisse du commerce. Si la publication n’est pas
 requise, le délai court à compter de la date de la décision.
+
+37
+
+221.301
+
+Dispositions complémentaires et d’exécution du CO
+
 2 Les associés peuvent également attaquer la décision si elle a été prise par l’organe
 
 supérieur de direction ou d’administration.
@@ -2643,12 +2655,6 @@ Conséquences d’une irrégularité
 1 S’il peut être remédié à une irrégularité, le juge accorde aux sujets concernés un
 
 délai pour le faire.
-37
-
-221.301
-
-Dispositions complémentaires et d’exécution du CO
-
 2 S’il n’a pas été remédié à l’irrégularité dans le délai imparti, ou s’il ne peut pas y
 
 être remédié, le juge annule la décision et ordonne les mesures nécessaires.
@@ -2667,7 +2673,7 @@ intentionnellement ou par négligence à leurs devoirs. La responsabilité des f
 
 ou de la transformation répondent envers les sujets, de même qu’envers chaque
 associé et chaque créancier, du dommage qu’ils leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
-3 Les art. 756, 759 et 760 CO46 sont applicables. En cas de faillite d’une société de
+3 Les art. 756, 759 et 760 CO47 sont applicables. En cas de faillite d’une société de
 capitaux ou d’une société coopérative, les art. 757, 764, al. 2, 827 et 920 CO sont
 applicables par analogie.
 4 La responsabilité des personnes qui agissent pour le compte d’un institut de droit
@@ -2688,7 +2694,7 @@ La présente loi s’applique aux fusions, aux scissions, aux transformations et
 transferts de patrimoine dont l’inscription au registre du commerce est requise après
 son entrée en vigueur.
 
-46
+47
 
 38
 
@@ -2707,10 +2713,10 @@ Référendum et entrée en vigueur
 3 L’art. 103 entre en vigueur cinq ans après l’entrée en vigueur des autres disposi-
 
 tions de la présente loi.
-Date de l’entrée en vigueur: 1er juillet 200447
+Date de l’entrée en vigueur: 1er juillet 200448
 Art. 103: 1er juillet 2009
 
-47
+48
 
 ACF du 21 avril 2004 (RO 2004 2653).
 
@@ -2726,28 +2732,28 @@ Annexe
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 4 octobre 1991 sur le droit foncier rural48
+1. Loi fédérale du 4 octobre 1991 sur le droit foncier rural49
 Art. 62, let. g
-...
+…
 
-2. Code des obligations49
+2. Code des obligations50
 Art. 181, al. 2 et 4
-...
+…
 Art. 182
 Abrogé
 Art. 704, al. 1, ch. 8
 Abrogé
 Art. 727c, al. 1
-...
+…
 Art. 738
-...
+…
 Art. 748 à 750
 Abrogés
 Art. 770, al. 3
 Abrogé
 
-48
 49
+50
 
 40
 
@@ -2761,29 +2767,29 @@ Loi sur la fusion
 Art. 824 à 826
 Abrogés
 Art. 888, al. 2
-...
+…
 Art. 893, al. 2
-...
+…
 Art. 914
 Abrogé
 Art. 936a
-...
+…
 
 Dispositions finales et transitoires des titres vingt-quatrième
 à trente-troisième
 Art. 4
 Abrogé
 
-3. Loi du 24 mars 2000 sur les fors50
+3. Loi du 24 mars 2000 sur les fors51
 Art. 29a
-...
+…
 
-4. Loi fédérale du 18 décembre 1987 sur le droit international privé51
+4. Loi fédérale du 18 décembre 1987 sur le droit international privé52
 Art. 161, titre marginal
-...
+…
 
-50
 51
+52
 
 RS 272. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 291. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2795,31 +2801,31 @@ RS 291. Les modifications mentionnées ci-dessous sont insérées dans ladite lo
 Dispositions complémentaires et d’exécution du CO
 
 Art. 162, titre marginal et al. 3
-...
+…
 Art. 163
-...
+…
 Art. 163a à 163d
-...
+…
 Art. 164
-...
+…
 Art. 164a à 164b
-...
+…
 Art. 165, titre marginal
-...
+…
 
-5. Code pénal52
+5. Code pénal53
 Art. 326ter
-...
+…
 
-6. Loi fédérale du 27 juin 1973 sur les droits de timbre53
+6. Loi fédérale du 27 juin 1973 sur les droits de timbre54
 Art. 6, al. 1, let. abis
 Ne concerne que le texte allemand
 Art. 9, al. 1, let. e
-...
+…
 Art. 14, al. 1, let. b, i et j
-...
-52
+…
 53
+54
 
 42
 
@@ -2830,32 +2836,32 @@ Loi sur la fusion
 
 221.301
 
-7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct54
+7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct55
 Art. 19, titre et al. 1 et 2
-...
+…
 Art. 61
-...
+…
 Art. 64, al. 1bis
-...
+…
 
 8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes55
+directs des cantons et des communes56
 Art. 8, al. 3 et 3bis
-...
+…
 Art. 12, al. 4, let. a
-...
+…
 Art. 24, al. 3, 3ter, 3quater, 3quinquies et 4bis
-...
+…
 Art. 72e
-...
+…
 
-9. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé56
+9. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé57
 Art. 5, al. 1, let. a
-...
+…
 
-54
 55
 56
+57
 
 RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 642.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2868,23 +2874,23 @@ RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
 Dispositions complémentaires et d’exécution du CO
 
 10. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité57
+vieillesse, survivants et invalidité58
 Art. 62, al. 3
-...
+…
 
-11. Loi du 8 novembre 1934 sur les banques58
+11. Loi du 8 novembre 1934 sur les banques59
 Art. 14
 Abrogé
 
-12. Loi du 23 juin 1978 sur la surveillance des assurances59
+12. Loi du 23 juin 1978 sur la surveillance des assurances60
 Art. 9a
-...
+…
 Art. 42, al. 1, let. a, ch. 1
-...
+…
 
-57
 58
 59
+60
 
 44
 
