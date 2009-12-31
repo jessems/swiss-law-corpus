@@ -3,135 +3,27 @@ jurisdiction: "LU"
 number: "714a"
 title: "Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60656/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11479"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-714a
-
-Titel
-
-Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau
-
-Abkürzung
-Datum
-
-4. Juli 1969
-
-Inkrafttreten
-
-15. Juli 1969
-
-Fundstelle
-
-V XVII 727
-
-Änderungen
-
-Tabelle (20KB)
-
-Rechtstext
-
-HTML
-
-PDF (100KB)
-
-Tabelle der Änderungen der Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde
-Schongau, vom 4. Juli 1969 (V XVII 727)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-13. 12. 76
-
-—
-
-G 1976 255
-
-geändert
-
-2.
-
-Änderung
-
-23. 3. 04
-
-—
-
-G 2004 176
-
-3.
-4.
-
-Änderung
-Änderung
-
-12. 12. 06
-11. 12. 07
-
-—
-—
-
-G 2006 451
-G 2007 445
-
-§§ 1–6
-Die Randtitel
-(Marginalien) werden
-zu Sachüberschriften
-Ingress, §§ 2, 5, 6, Titel
-vor § 7, § 7
-§§ 5a, 5b
-§7
-§2
-
-1
-
-geändert
-eingefügt
-geändert
-geändert
-
-SRL Nr. 714a
+Nr. 714a
 Verordnung
 zum Schutze des Hangmoors im Gitzitobel,
 Gemeinde Schongau
-vom 4. Juli 1969*
+vom 4. Juli 1969* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901,2
+18. September 19901, 2
 beschliesst:
 
 I. Geschütztes Gebiet
 § 13
 
 Zweck
-
 Das Hangmoor Bachtalen mit angrenzendem Wald im Gitzitobel wird zur Sicherung der
 Landschaft vor Verunstaltung sowie zur Erhaltung des Pflanzenbestandes unter Schutz
 gestellt und zum Naturschutzreservat erklärt.
@@ -139,39 +31,37 @@ gestellt und zum Naturschutzreservat erklärt.
 §2
 
 Schutzgebiet
+Das Schutzgebiet umfasst die Grundstücke Nrn. 1038, 1119 und 1120 mit Wiesen- und
+Waldfläche in der Gemeinde Schongau. 4
 
 1
 
-Das Schutzgebiet umfasst die Grundstücke Nrn. 1038, 1119 und 1120 mit Wiesen- und
-Waldfläche in der Gemeinde Schongau.4
 2
 
 Das Schutzgebiet ist in einem Plan 1:1000 eingezeichnet, welcher Bestandteil dieser
 Verordnung ist.
 
-*
-
-V XVII 727
+* V XVII 727
+1
 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2
 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
 (G 2004 176).
 3
 Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
 4
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-1
-2
 
 2
 
 Nr. 714a
 
 3
-Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Umwelt und Energie
-zur Einsicht auf.5
+Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Landwirtschaft und
+Wald5 zur Einsicht auf. 6
 
 II. Schutzvorschriften
-§ 36
+§ 37
 
 Untersagte Massnahmen
 a. allgemein
@@ -180,7 +70,7 @@ Art errichtet, keine Masten, Freileitungen und festen Einfriedungen angelegt sow
 des Wasserhaushaltes vorgenommen werden. Die Waldwiese darf nicht aufgeforstet
 werden. Vorbehalten bleibt § 5 Abs. 3.
 
-§ 47
+§ 48
 
 b. im besondern
 Im besondern sind im Schutzgebiet verboten:
@@ -191,94 +81,95 @@ Art;
 4. das Anzünden von Feuern;
 5. jede Düngung.
 
-§ 58
+§ 59
 
 Nutzung
-Die landwirtschaftliche Nutzung ist auf den jährlichen Streuschnitt im Herbst beschränkt und gilt als Pflegemassnahme.
+
 1
 
+Die landwirtschaftliche Nutzung ist auf den jährlichen Streuschnitt im Herbst beschränkt und gilt als Pflegemassnahme.
 2
 
 Die forstwirtschaftliche Nutzung bleibt im Rahmen des Schutzzweckes gewährleistet.
 Bäume und Gebüschgruppen ausserhalb des Waldgebietes dürfen nur mit Bewilligung
-der Dienststelle Umwelt und Energie entfernt werden.
+der Dienststelle Landwirtschaft und Wald entfernt werden.
 3
 
 Bewilligt werden können Anlagen für die land- und forstwirtschaftliche Nutzung und
 Pflege.
 
 5
-
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 2, 5 und 5b die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+6
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
+7
 Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
 8
+Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
+9
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-6
-7
 
 Nr. 714a
 
-§ 5a9
-
 3
+
+§ 5a10
+
 Ausnahmebewilligungen
-
-1
-
 Ausnahmen von den Schutzvorschriften können bewilligt werden
 a. im Interesse der Schutzziele oder
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
 werden.
+1
+
 2
 
 Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom
-22. Juni 197910 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom
-7. März 198911.
+22. Juni 197911 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom
+7. März 198912.
 
-§ 5b12
+§ 5b13
 
 Zuständigkeit
-
 Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200113,
-b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200114,
+b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-§ 614
+§ 615
 
 Pflege
+
 Die Pflege des Schutzgebietes obliegt dem Verein Pro Natura Luzern.
 
-III. Straf- und Schlussbestimmungen15
-§ 716
+III. Straf- und Schlussbestimmungen16
+§ 717
 
 Strafbestimmungen
-
-1
-
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
 bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist
-die Strafe Busse bis 40 000 Franken.17
+die Strafe Busse bis 40 000 Franken. 18
+1
 
-9
+10
 
 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-11
-SRL Nr. 735
 12
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+SRL Nr. 735
 13
-SRL Nr. 736
+Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 14
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+SRL Nr. 736
 15
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 16
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 17
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+18
 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-10
+11
 
 4
 
@@ -292,7 +183,6 @@ in leichten Fällen bis zu 5000 Franken bestraft.
 §8
 
 Inkrafttreten
-
 Die Verordnung tritt am 15. Juli 1969 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 4. Juli 1969
