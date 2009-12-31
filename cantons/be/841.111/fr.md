@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.111"
 title: "Verordnung über die Ausgleichskasse des Kantons Bern und ihre Zweigstellen"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/103725/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19968"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Ordonnance
 sur la Caisse de compensation du canton de Berne et ses agences
 (OCCB)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 6, 2 e alinéa, 7, 5 e alinéa, 9, 11, 2 e alinéa, 21, 2 e alinéa et 24 de la loi du 23 juin 1993
-portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants (LiLAVS) [RSB 841.11] ,
+vu les articles 6, 2e alinéa, 7, 5e alinéa, 9, 11, 2e alinéa, 21, 2e alinéa et 24 de la loi du 23 juin 1993 portant
+introduction de la loi fédérale sur l'assurance-vieillesse et survivants (LiLAVS) [RSB 841.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 I. Caisse de compensation du canton de Berne (CCB)
@@ -31,26 +31,29 @@ ou du droit cantonal.
 employeuses qui lui sont affiliés.
 Art. 2
 Organisation 1. Conseil de surveillance
-En plus des tâches fixées à l'article 12 LiLAVS [RSB 841.11] , le conseil de surveillance est notamment
+En plus des tâches fixées à l'article 12 LiLAVS [RSB 841.11], le conseil de surveillance est notamment
 chargé
 a
+
+de désigner l'organe de révision de la CCB;
+
 b
+
+de traiter les plaintes et les dénonciations à l'autorité de surveillance contre le directeur ou la
+directrice de la CCB;
+
 c
+
+... [Abrogée le 14. 10. 2009]
 
 d
 
-de désigner l'organe de révision de la CCB;
-de traiter les plaintes et les dénonciations à l'autorité de surveillance contre le directeur ou la
-directrice de la CCB;
-de connaître des recours contre les décisions relatives au personnel rendues par le directeur ou
-la directrice de la CCB, l'instruction de tels recours incombant à la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques;
 de décider s'il y a lieu de recourir contre les responsables en cas de prétentions en dommagesintérêts conformément à l'article 70 de la loi du 20 décembre 1946 sur l'assurance-vieillesse et
-survivants (LAVS) [RS 831.10] ;
+survivants (LAVS) [RS 831.10];
 
 e
 
-d'ordonner des mesures urgentes au sens de l'article 72, 2 e et 3 e alinéas LAVS;
+d'ordonner des mesures urgentes au sens de l'article 72, 2e et 3e alinéas LAVS;
 
 f
 
@@ -92,9 +95,7 @@ les employées agricoles.
 l'Intendance cantonale des impôts du secret fiscal. L'Intendance cantonale des impôts peut effectuer des
 contrôles adéquats.
 Art. 7
-3. Avec les préfectures
-La CCB et les préfectures s'informent réciproquement du résultat des contrôles effectués dans les
-agences ou dans les communes.
+... [Abrogé le 14. 10. 2009]
 II. Agences
 Art. 8
 Organes responsables
@@ -108,8 +109,8 @@ Tâches
 1. Principe
 1 Les agences assistent la CCB dans l'exécution des tâches liées aux assurances sociales. Elles
 
-exécutent notamment les tâches prévues à l'article 116, 1 er alinéa du règlement du Conseil fédéral du 31
-octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) [RS 831.101] .
+exécutent notamment les tâches prévues à l'article 116, 1er alinéa du règlement du Conseil fédéral du 31
+octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) [RS 831.101].
 2 Elles exécutent également les tâches énumérées à l'article 10.
 3 La CCB peut, par contrat de droit public, déléguer d'autres tâches à certaines agences, notamment la
 
@@ -124,17 +125,24 @@ toutes les modifications importantes.
 
 a
 
-b
-c
-d
-e
-
 au décompte des cotisations versées par les employeurs ou les employeuses, ainsi qu'au
 contrôle qui y est lié du respect par ces derniers ou ces dernières de l'obligation d'assurer leur
 personnel en matière de prévoyance professionnelle et contre les accidents;
+
+b
+
 à la tenue des registres de la CCB;
+
+c
+
 à l'ouverture et à la tenue des comptes individuels;
+
+d
+
 au contrôle du droit aux prestations et des décomptes de prestations;
+
+e
+
 au contrôle des employeurs et des employeuses non soumis au contrôle obligatoire.
 
 Art. 11
@@ -179,13 +187,17 @@ deux et demi pour cent du total des cotisations AVS/AI/APG dues sur les salaires
 3 Aucune contribution aux frais d'administration n'est perçue sur les cotisations si
 
 a
-b
-c
 
 les personnes tenues de les verser en sont dispensées conformément aux prescriptions de la
 législation sur l'AVS et que les cotisations sont acquittées par la commune de domicile;
+
+b
+
 elles sont acquittées par des travailleurs ou des travailleuses dont l'employeur ou l'employeuse
 n'est pas tenue de payer des cotisations à l'AVS;
+
+c
+
 elles sont prélevées directement sous forme de cotisation minimum par les établissements
 d'enseignement auprès de leurs élèves, étudiants et étudiantes, ainsi que par les établissements
 pénitentiaires ou d'exécution des peines et par les maisons d'éducation auprès de leurs détenus
@@ -194,16 +206,16 @@ ou de leurs détenues.
 Art. 17
 Subsides pour frais d'administration
 1. Type
-1 La CCB dédommage les organes responsables des agences en leur versant une indemnité financière.
 
+1 La CCB dédommage les organes responsables des agences en leur versant une indemnité financière.
 2 Elle peut en outre mettre à disposition des agences qui s'y prêtent un équipement spécifique destiné à
 
 faciliter le traitement des affaires.
 Art. 18
 2. Montant
-1 Les organes responsables des agences reçoivent chaque année pour l'accomplissement de leurs tâches
+1 Les organes responsables des agences reçoivent chaque année pour l'accomplissement de leurs
 
-générales 15 pour cent au total des frais d'administration encaissés par la CCB.
+tâches générales 15 pour cent au total des frais d'administration encaissés par la CCB.
 2 Les organes responsables reçoivent en outre, pour la mise en œuvre du régime cantonal des allocations
 
 pour enfants, un demi à un pour cent au total des cotisations d'employeurs et d'employeuses encaissées
@@ -213,10 +225,12 @@ Art. 19
 1 La part revenant à chaque organe responsable d'une agence tient compte
 
 a
-b
 
 pour trois quarts du montant des cotisations encaissées par l'agence pour la CCB au cours de
 l'exercice et
+
+b
+
 pour un quart du nombre des personnes qui, à la fin de l'exercice, ont droit à une rente, sont
 enregistrées et dont l'agence suit les dossiers au nom de la CCB.
 
@@ -224,17 +238,21 @@ enregistrées et dont l'agence suit les dossiers au nom de la CCB.
 3 Le taux de pondération est le suivant:
 
 a
-b
-c
 
 100 pour cent pour les 120 agences ayant les valeurs les plus élevées,
+
+b
+
 75 pour cent pour les 50 agences suivantes,
+
+c
+
 50 pour cent pour le reste des agences.
 
 Art. 20
 4. Exception
 L'indemnisation de l'organe responsable d'une agence à laquelle certaines tâches ont été déléguées au
-sens de l'article 9, 3 e alinéa a lieu indépendamment des articles 18 et 19. Elle doit être fixée dans un
+sens de l'article 9, 3e alinéa a lieu indépendamment des articles 18 et 19. Elle doit être fixée dans un
 contrat de droit public.
 Art. 21
 5. Réduction
@@ -244,7 +262,7 @@ l'organe de révision doivent effectuer des travaux particuliers pour l'agence.
 IV. Dispositions transitoires et finales
 Art. 22
 Encouragement des organes responsables à gérer des agences en commun
-1 Pour tout regroupement d'agences effectué depuis le 1 er janvier 1997 et jusqu'à quatre ans [Teneur du
+1 Pour tout regroupement d'agences effectué depuis le 1er janvier 1997 et jusqu'à quatre ans [Teneur du
 
 25. 10. 2000] après l'entrée en vigueur de la présente disposition, chaque organe responsable concerné
 
@@ -258,18 +276,22 @@ comme une seule agence face aux tiers et à la CCB.
 devront être intégralement remboursées à la CCB.
 Art. 23
 Abrogation d'un texte législatif
-L'ordonnance du 9 décembre 1983 sur la Caisse de compensation du canton de Berne et ses agences est
-abrogée.
 
+L'ordonnance du 9 décembre 1983 sur la Caisse de compensation du canton de Berne et ses agences
+est abrogée.
 Art. 24
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 1999.
+La présente ordonnance entre en vigueur le 1er janvier 1999.
 Berne, 4 novembre 1998
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
-4. 11. 1998 O
+4.11.1998 O
 ROB 98–80; en vigueur dès le 1. 1. 1999
-Modification
-25. 10. 2000 O ROB 00–108; en vigueur dès le 1. 1. 2001
+Modifications
+25.10.2000 O
+ROB 00–108; en vigueur dès le 1. 1. 2001
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
