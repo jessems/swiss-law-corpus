@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Einbürgerungsverfahren"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/129516/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -42,8 +42,9 @@ Art. 3
 Rapport, renseignements et obligation d’annoncer
 1 La commune établit un rapport détaillé sur la base des documents remis et de l’enquête réalisée
 
-conformément aux recommandations de l’Office de la population et des migrations. Elle se prononce sur
-l’aptitude des requérants et requérantes à être naturalisés.
+conformément aux recommandations du Service de l’état civil et des naturalisations du canton de Berne
+en matière de procédure de naturalisation [Teneur du 12. 8. 2009] . Elle se prononce sur l’aptitude des
+requérants et requérantes à être naturalisés.
 2 Les requérants et requérantes sont tenus de communiquer aux autorités compétentes tous les
 
 renseignements nécessaires concernant leur curriculum vitae, leur état civil, leur situation familiale ainsi
@@ -51,8 +52,9 @@ que leurs éventuels dettes et antécédents judiciaires.
 3 Le requérant ou la requérante doit informer au plus tôt la commune auprès de laquelle la demande a été
 
 déposée lorsque les événements suivants surviennent au cours de la procédure, et fournir les documents
-s’y rapportant, ceci afin de permettre à la commune de corriger le formulaire ou d’en informer le canton si
-la demande lui a déjà été transmise:
+s’y rapportant, ceci afin de permettre à la commune de corriger le formulaire ou d’en informer l’Office de la
+population et des migrations (Service de l’état civil et des naturalisations) [Teneur du 12. 8. 2009] si la
+demande lui a déjà été transmise:
 a
 
 changement d’état civil ou de la situation familiale,
@@ -70,14 +72,16 @@ départ de la commune.
 le respect de la vie privée. Les autorités communales peuvent renoncer à procéder à l’interrogatoire
 lorsqu’elles connaissent personnellement et de longue date le requérant ou la requérante et que rien ne
 s’oppose à l’approbation de la demande.
-Art. 4
 
+Art. 4
 Emoluments
 1. Calcul
 1 Un émolument couvrant les frais de traitement de la demande est perçu.
-2 La commune perçoit, conformément à l’alinéa 1, un émolument réduit pour les demandes présentées
+2 Les jeunes ressortissants et ressortissantes étrangers qui déposent leur demande en vertu de l’article 8,
 
-par de jeunes ressortissants et ressortissantes étrangers en vertu de l’article 8, alinéa 2 LDC [RSB 121.1].
+alinéa 2 LDC [RSB 121.1], ainsi que les enfants de onze ans révolus à quinze ans révolus qui se font
+naturaliser de façon autonome versent à la commune un émolument réduit, conformément à l’alinéa 1.
+[Teneur du 12. 8. 2009] .
 3 Lorsque la demande concerne également des enfants mineurs, ceux-ci ne doivent pas verser
 
 d’émolument, même s’ils deviennent majeurs au cours de la procédure.
@@ -121,8 +125,7 @@ actes de défaut de biens délivrés dans les cinq dernières années,
 
 e
 
-une attestation de paiement des impôts, y compris la taxe sur la valeur ajoutée et les cotisations
-d’assurances sociales pour les personnes exerçant une activité lucrative indépendante.
+une attestation de paiement des impôts. [Teneur du 12. 8. 2009]
 
 2 Seuls un certificat individuel d’état civil et une attestation de domicile sont nécessaires pour les enfants
 
@@ -148,7 +151,6 @@ ou de promettre le droit de cité communal ou le droit de bourgeoisie.
 
 parents. Un rapport séparé les concernant est établi conformément à l’article 3 s’ils ont déjà atteint l’âge
 de 16 ans révolus ou s’ils vont probablement l’atteindre au cours de la procédure.
-
 3 D’entente avec les personnes concernées, la demande peut être ajournée pendant deux ans au plus si
 
 les conditions d’admission au droit de cité ne sont pas encore intégralement remplies.
@@ -203,7 +205,7 @@ un acte attestant de son nom actuel et de son état civil,
 
 c
 
-a un acte attestant du mariage ou du partenariat enregistré pour les couples qui présentent une
+un acte attestant du mariage ou du partenariat enregistré pour les couples qui présentent une
 demande commune,
 
 d
@@ -229,7 +231,7 @@ d’attestations de résidence pour la durée prescrite légalement,
 c
 
 d’un relevé des lieux de résidence connus, des écoles fréquentées et des emplois occupés
-jusqu’alors,
+jusqu'alors,
 
 d
 
@@ -242,20 +244,122 @@ actes de défaut de biens délivrés dans les cinq dernières années,
 
 f
 
-d’une attestation de paiement des impôts, y compris la taxe sur la valeur ajoutée et les
-cotisations d’assurances sociales pour les personnes exerçant une activité lucrative
-indépendante.
+d’une attestation de paiement des impôts, [Teneur du 12. 8. 2009]
+
+g
+
+d’une attestation de participation au cours de naturalisation au sens de l’article 11a, [Introduite le
+12. 8. 2009]
+
+h
+
+d’une attestation de capacité de communication dans la langue officielle de l’arrondissement
+administratif concerné, conformément à l’article 11b. [Introduite le 12. 8. 2009]
 
 3 Seuls un acte de naissance faisant apparaître la filiation, un acte attestant du nom actuel et de la
 
 nationalité sont nécessaires pour les enfants mineurs compris dans la demande d’un de leurs parents. La
 demande présentée aux autorités communales sera accompagnée d’une attestation de résidence et d’un
-relevé des lieux de résidence connus et des écoles fréquentées jusqu’alors.
+relevé des lieux de résidence passés et des écoles fréquentées jusqu’alors. Les articles 11a et 11b sont
+réservés. [Teneur du 12. 8. 2009]
+Art. 11a [Introduit le 12. 8. 2009]
+Cours de naturalisation
+1 Dans le cadre de la procédure de naturalisation, les personnes étrangères doivent suivre un cours de
+
+naturalisation organisé par la commune. Les cours traitent des thèmes suivants:
+a
+
+structure et organisation de l’Etat démocratique,
+
+b
+
+conditions de vie, travail et formation en Suisse,
+
+c
+
+droit au quotidien.
+
+2 Le cours ne doit pas durer plus de trois mois et doit compter douze à dix-huit leçons de 45 minutes.
+3 Les communes doivent reconnaître les cours équivalents déjà suivis.
+4 Les communes peuvent organiser les cours avec d’autres communes ou déléguer cette tâche à des
+
+prestataires publics ou privés.
+5 Une attestation de participation est délivrée.
+6 Les coûts du cours sont intégralement pris en charge par les participants.
+7 Sont dispensés du cours de naturalisation
+
+a
+
+les enfants âgés de moins de seize ans au moment du dépôt de la demande,
+
+b
+
+les personnes ayant fréquenté l’école obligatoire en Suisse pendant au moins trois ans sans
+interruption ou achevé une formation du degré secondaire II ou du degré tertiaire.
+
+8 La procédure à suivre concernant les personnes présentant un handicap mental ou ne sachant pas lire
+
+ou écrire doit être réglée au cas par cas.
+9 La preuve de participation à un cours de naturalisation ne dispense pas les communes de l’examen
+
+d’aptitude prévu à l’article 14, lettres a et b de la loi fédérale du 29 septembre 1952 sur l’acquisition et la
+perte de la nationalité suisse (loi sur la nationalité, LN) [RS 141.0].
+Art. 11b [Introduit le 12. 8. 2009]
+Capacité de communication
+1 La capacité de communication dans la langue officielle de l’arrondissement administratif concerné est
+
+reconnue lorsque le requérant ou la requérante dispose de connaissances linguistiques suffisantes pour
+communiquer avec les autorités ainsi qu’avec les concitoyens et concitoyennes.
+2 La commune contrôle, dans le cadre de la procédure de naturalisation, la capacité de communication
+
+par un examen individuel des connaissances linguistiques d’une ou deux leçons de 45 minutes. L’examen
+des connaissances linguistiques comporte une partie écrite et une partie orale.
+3 Les communes peuvent organiser l'examen des connaissances linguistiques avec d’autres communes
+
+ou déléguer cette tâche à des prestataires publics ou privés.
+4 Une attestation relative à l'examen des connaissances linguistiques est délivrée. Elle contient des
+
+informations sur la capacité de communication à l’écrit ainsi qu’à l’oral de la personne qui demande la
+naturalisation.
+
+5 Si les exigences linguistiques requises à l’alinéa 1 ne sont pas remplies, la personne candidate est
+
+invitée à suivre un cours de langue.
+6 Les coûts de l’examen des connaissances linguistiques et des cours de langue sont intégralement pris
+
+en charge par la personne qui demande la naturalisation.
+7 Sont dispensés de l’examen des connaissances linguistiques
+
+a
+
+les personnes candidates dont la langue maternelle est la langue officielle de l’arrondissement
+administratif concerné,
+
+b
+
+les enfants âgés de moins de seize ans au moment du dépôt de la demande,
+
+c
+
+les personnes ayant fréquenté l’école obligatoire en Suisse pendant au moins trois ans sans
+interruption ou achevé une formation du degré secondaire II ou du degré tertiaire,
+
+d
+
+les personnes ayant réussi un examen linguistique de niveau A2 dans la langue officielle de
+l’arrondissement administratif concerné, conformément au cadre européen commun de référence
+pour les langues défini par le Conseil de l’Europe.
+
+8 La procédure à suivre concernant les personnes présentant un handicap mental, ne sachant pas lire ou
+
+écrire ou ne remplissant pas les exigences linguistiques après avoir suivi un cours de langue doit être
+réglée au cas par cas.
 Art. 12
 Recevabilité
-1 Une demande de naturalisation est recevable lorsqu’il s’avère que les conditions légales fédérales et
+1 Une demande de naturalisation est recevable lorsqu’il s’avère que la compétence à raison du lieu est
 
-cantonales de résidence sont remplies.
+donnée et que les conditions légales fédérales et cantonales de résidence sont remplies. [Teneur du 12. 8.
+2009]
 2 Si les conditions légales cantonales de résidence ne sont pas remplies, la procédure de naturalisation
 
 peut être entamée pour autant que l’autorisation mentionnée à l’article 8, alinéa 3 LDC ait été délivrée.
@@ -268,7 +372,7 @@ Enquête et proposition
 
 a
 
-s'est intégrée dans la communauté suisse,
+s'est intégrée dans la communauté suisse
 
 b
 
@@ -304,6 +408,7 @@ dossier au Service de l’état civil et des naturalisations de l'Office de la p
 
 au requérant ou à la requérante, et le Service de l’état civil et des naturalisations de l’Office de la
 population et des migrations doit en être informé. En pareil cas, le requérant ou la requérante ne peut
+
 présenter une nouvelle demande de naturalisation que si la situation de fait ou de droit s’est modifiée.
 Art. 15
 Autorisation fédérale de naturalisation
@@ -311,7 +416,6 @@ Le Service de l’état civil et des naturalisations de l’Office de la populat
 l'autorisation de naturalisation de l'Office fédéral des migrations (art. 13 de la loi fédérale du 29 septembre
 1952 sur l’acquisition et la perte de la nationalité suisse [loi sur la nationalité, LN [RS 141.0]] ).
 Art. 16
-
 Octroi du droit de cité cantonal
 1 Le Service de l’état civil et des naturalisations de l’Office de la population et des migrations examine
 
@@ -361,19 +465,27 @@ ainsi que les dispositions régissant les archives publiques sont réservées.
 Art. 20
 Modification d’un acte législatif
 L’annexe VA de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
-(ordonnance sur les émoluments, OEmo [RSB 154.21]) est modifiée comme suit:
+(ordonnance sur les émoluments, OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 21
 Abrogation d’un acte législatif
+
 L’ordonnance du 22 janvier 1997 sur la procédure de naturalisation et d’admission au droit de cité
 (ordonnance sur la naturalisation, ONat; RSB 121.111) est abrogée.
 Art. 22
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juin 2006.
 Berne, le 1er mars 2006
-
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
 1.3.2006 O
 ROB 06–36; en vigueur dès le 1. 6. 2006
+Modification
+12.8.2009 O
+ROB 09–92; en vigueur dès le 1. 1. 2010
+Dispositions transitoires
+1. Les demandes déposées auprès de la commune avant l’entrée en vigueur de la présente
+modification sont soumises à l’ancien droit.
+2. Les autorités communales doivent clore les procédures engagées suite aux demandes déposées
+au sens du chiffre 1 deux ans au plus tard après l’entrée en vigueur de la présente modification.
