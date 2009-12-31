@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "165.115"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67632/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/67635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13183"
 format: "pdf"
 ---
 
-165.115 Vollzugsverordnung zum Personalgesetz betreffend die Benützung von
-Parkplätzen (Parkplatzbenützungsverordnung)
+165.115 Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen
+(Parkplatzbenützungsverordnung)
 vom 01. Dezember 1998 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Ziff. 15 des Gesetzes vom 3. Juni
@@ -80,9 +80,11 @@ Haftpflicht
 
 Für Schäden an parkierten Fahrzeugen haftet der Kanton nur im Rahmen seiner Haftpflicht.
 III.
-§ 6
 
 VERFAHREN UND GEBÜHREN
+
+§ 6
+
 Gesuche 4
 
 Die Berechtigung zur Benützung der Parkplätze und die Zuteilung der oberirdischen Parkplätze beziehungsweise
@@ -109,28 +111,24 @@ Tiefgaragen Fr. 60.–.
 
 1.
 
-bis zu einem 1/3-Pensum
-
-Fr. 110.– bzw. Fr. 220.–;
+bis zu einem 1/3-Pensum, max. 700 Stunden: Fr. 110.– bzw. Fr. 220.–;
 
 2.
 
-bis zu einem 2/3-Pensum
-
-Fr. 220.– bzw. Fr. 440.–;
+bis zu einem 2/3-Pensum, max. 1‘400 Stunden: Fr. 220.– bzw. Fr. 440.–;
 
 3.
 
-über einem 2/3-Pensum
+über einem 2/3-Pensum, max. 2‘100 Stunden: Fr. 330.– bzw. 660.–. 5
 
-Fr. 330.– bzw. Fr. 660.–.
-
-3 Die Benützungsberechtigung für einen Parkplatz in einer Tiefgarage schliesst die zeitlich begrenzte Benützung eines
-oberirdischen Parkplatzes ein.
-4 Für Mitarbeiterinnen und Mitarbeiter, die aufgrund einer dauernden körperlichen Behinderung auf die
+3 Mehrstunden je Jahr in den Tiefgaragen sind mit Fr. –.50 je Stunde separat zu entschädigen, wobei Beträge unter Fr.
+10.– nicht erhoben werden. 5
+4 Die Benützungsberechtigung für einen Parkplatz in einer Tiefgarage schliesst die zeitlich begrenzte Benützung eines
+oberirdischen Parkplatzes ein. 5
+5 Für Mitarbeiterinnen und Mitarbeiter, die aufgrund einer dauernden körperlichen Behinderung auf die
 Fahrzeugbenützung angewiesen sind, können die Gebühren durch die Liegenschaftsverwaltung im Einvernehmen mit
-dem Personalamt ganz oder teilweise erlassen werden.
-5 Die Gebühren werden mit der Entlöhnung verrechnet.
+dem Personalamt ganz oder teilweise erlassen werden. 5
+6 Die Gebühren werden mit der Entlöhnung verrechnet. 5
 
 IV.
 
@@ -143,8 +141,8 @@ Inkrafttreten
 1 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
 2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 21. Juli
-1997 betreffend die Benützung von Parkplätzen durch das Personal des Kantons (Parkplatzbenützungsreglement) 3 .
 
+1997 betreffend die Benützung von Parkplätzen durch das Personal des Kantons (Parkplatzbenützungsreglement) 3 .
 Endnoten
 1
 
@@ -161,3 +159,7 @@ A 1997, 1181
 4
 
 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1878; in Kraft seit 1. Januar 2008
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 22. Dezember 2009, A 2010, 12; in Kraft seit 1. Januar 2010
