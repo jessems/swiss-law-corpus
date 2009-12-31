@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 9. März 2007 (Stand am 1. Januar 2008)
+vom 9. März 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 20061 über Radio und Fernsehen
@@ -36,7 +36,8 @@ Qualität empfangen werden können.
 
 a.
 
-sich auf die redaktionell unbearbeitete, entgeltliche oder unentgeltliche Wiedergabe insbesondere folgender Daten beschränken:
+sich auf die redaktionell unbearbeitete, entgeltliche oder unentgeltliche
+Wiedergabe insbesondere folgender Daten beschränken:
 1. Zeitangaben und Umweltmessdaten,
 2. stehende oder bewegte Wetter- und Meteo-Bilder,
 3. Notfallnummern,
@@ -56,9 +57,9 @@ Art. 2
 Meldepflicht
 (Art. 3 Bst. a RTVG)
 
-1 Meldepflichtige Veranstalter haben dem Bundesamt für Kommunikation (Bun-
+1 Meldepflichtige Veranstalter haben dem Bundesamt für Kommunikation (Bundes-
 
-desamt) insbesondere folgende Angaben zu liefern:
+amt) insbesondere folgende Angaben zu liefern:
 AS 2007 787
 1
 SR 784.40
@@ -427,8 +428,8 @@ Eintritt in das kommerzielle Umfeld bestätigen.
 c.
 
 Die der Bestätigung unmittelbar folgende Oberfläche darf keine Werbung für
-Produkte oder Dienstleistungen enthalten, für welche nach Artikel 10 Absätze
-1 und 2 RTVG ein Werbeverbot besteht.
+Produkte oder Dienstleistungen enthalten, für welche nach Artikel 10
+Absätze 1 und 2 RTVG ein Werbeverbot besteht.
 
 2 Wird das Signet, das in das interaktive Werbeumfeld führt, im redaktionellen Teil
 
@@ -561,15 +562,16 @@ Andere Sendungen dürfen höchstens alle 20 Minuten unterbrochen werden.
 2 Bei der Übertragung von Anlässen, die Pausen enthalten, ist zusätzlich zu Absatz 1
 
 das Einfügen von Werbung in den Pausen erlaubt.
-3 In Sendungen, die aus eigenständigen Teilen bestehen, ist das Einfügen von Wer-
 
-bung nach Absatz 1 nur zwischen diesen Teilen zulässig.
 8
 
 Radio- und Fernsehverordnung
 
 784.401
 
+3 In Sendungen, die aus eigenständigen Teilen bestehen, ist das Einfügen von Wer-
+
+bung nach Absatz 1 nur zwischen diesen Teilen zulässig.
 4 Die
 
 Übertragung von Gottesdiensten darf nicht durch Werbung unterbrochen
@@ -635,16 +637,17 @@ Produkteplatzierung
 
 Sendung integriert werden (Produkteplatzierung). Die Produkteplatzierung gilt als
 Sponsoring. Sie darf keine Werbewirkung für den Sponsor oder für Dritte erzeugen.
-2 Sendungen mit Produkteplatzierung müssen am Anfang der Sendung entsprechend
 
-gekennzeichnet sein. Insbesondere ist in der Sponsornennung darauf hinzuweisen,
-welche Produkte die Sponsoren zur Verfügung stellen.
 9
 
 784.401
 
 Fernmeldeverkehr
 
+2 Sendungen mit Produkteplatzierung müssen am Anfang der Sendung entsprechend
+
+gekennzeichnet sein. Insbesondere ist in der Sponsornennung darauf hinzuweisen,
+welche Produkte die Sponsoren zur Verfügung stellen.
 3 In Kindersendungen ist die Produkteplatzierung unzulässig.
 
 Art. 22
@@ -697,23 +700,22 @@ der SRG
 
 Im Übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehprogrammen zur Erfüllung des Programmauftrags notwendig ist und aus den Empfangsgebühren finanziert wird (Art. 25 Abs. 3 Bst. b RTVG), sind Werbung und
 Sponsoring unzulässig, mit folgenden Ausnahmen:
+a.
 
 10
 
-a.
-
 Im Programm ausgestrahlte gesponserte Sendungen, die zum Abruf bereitgehalten werden, müssen mit der dazugehörigen Sponsornennung angeboten
 werden.
+
+Radio- und Fernsehverordnung
+
+784.401
 
 b.
 
 Sendungen, die zum Abruf bereitgehalten werden und Werbung auf geteiltem
 Bildschirm oder virtuelle Werbung enthalten, dürfen unverändert angeboten
 werden.
-
-Radio- und Fernsehverordnung
-
-784.401
 
 c.
 
@@ -762,7 +764,13 @@ Beteiligungen.
 4 Ausgenommen von der Meldepflicht nach diesem Artikel sind nicht konzessionierte
 
 Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 200 000 Franken.
+
+11
+
+784.401
 Art. 26
+
+Fernmeldeverkehr
 
 Auskunftspflicht
 (Art. 17 Abs. 2 Bst. a RTVG)
@@ -770,13 +778,6 @@ Auskunftspflicht
 Der Auskunftspflicht nach Artikel 17 Absatz 2 Buchstabe a RTVG unterliegen auch
 juristische und natürliche Personen, die im Radio- und Fernsehmarkt oder in einem
 verwandten Markt tätig sind, und:
-
-11
-
-784.401
-
-Fernmeldeverkehr
-
 a.
 
 von denen ein konzessionierter Veranstalter mindestens 20 Prozent bzw. ein
@@ -794,13 +795,16 @@ Art. 27
 Jahresbericht und Jahresrechnung von Veranstaltern
 (Art. 18 RTVG)
 
-1 Einen Jahresbericht einzureichen haben alle konzessionierten Veranstalter sowie
+1 Einen Jahresbericht einzureichen haben alle konzessionierten Veranstalter sowie an-
 
-andere Veranstalter, deren jährlicher Betriebsaufwand mehr als 200 000 Franken
+dere Veranstalter, deren jährlicher Betriebsaufwand mehr als 200 000 Franken
 beträgt.
 2 Der Jahresbericht eines konzessionieren Veranstalters muss namentlich folgende
 
 Angaben enthalten:
+
+12
+
 a.
 
 den Namen und den Wohnsitz bzw. Sitz des Veranstalters;
@@ -812,9 +816,8 @@ die Identität der Mitglieder des Verwaltungsrats und der Geschäftsleitung;
 c.
 
 die Identität und die Kapital- bzw. Stimmrechtsanteile der Aktionäre und
-anderer Teilhaber, welche mindestens 5 Prozent des Kapitals bzw. der
-Stimmrechte des Veranstalters besitzen, sowie deren Beteiligungen von
-mindestens 20 Prozent an anderen Unternehmen im Medienbereich;
+anderer Teilhaber, welche mindestens 5 Prozent des Kapitals bzw. der Stimmrechte des Veranstalters besitzen, sowie deren Beteiligungen von mindestens
+20 Prozent an anderen Unternehmen im Medienbereich;
 
 d.
 
@@ -858,19 +861,17 @@ l.
 den Gesamtertrag sowie die Teilerträge in den Bereichen Werbung und
 Sponsoring.
 
+Radio- und Fernsehverordnung
+
+784.401
+
 3 Der
 
 Jahresbericht eines nicht konzessionierten Veranstalters muss namentlich
 folgende Angaben enthalten:
 a.
 
-12
-
 die Angaben nach Absatz 2 Buchstaben a, b und f–l;
-
-Radio- und Fernsehverordnung
-
-784.401
 
 b.
 
@@ -882,9 +883,8 @@ mindestens einem Drittel an anderen Unternehmen im Medienbereich;
 c.
 
 die Beteiligungen des Veranstalters an anderen Unternehmen von mindestens
-einem Drittel des Kapitals bzw. der Stimmrechte sowie die Beteiligungen
-dieser Unternehmen von mindestens einem Drittel an anderen Unternehmen
-im Medienbereich;
+einem Drittel des Kapitals bzw. der Stimmrechte sowie die Beteiligungen dieser Unternehmen von mindestens einem Drittel an anderen Unternehmen im
+Medienbereich;
 
 d.
 
@@ -922,18 +922,15 @@ Organisation
 Das Bundesamt stellt die Erhebung und Bearbeitung der Daten und die weiteren
 statistischen Arbeiten sicher, die für die Erstellung der Statistik nach Artikel 19
 Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in
-Anwendung der Verordnung vom 30. Juni 19933 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
-
-3
-
-SR 431.011
 
 13
 
 784.401
-Art. 30
 
 Fernmeldeverkehr
+
+Anwendung der Verordnung vom 30. Juni 19933 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+Art. 30
 
 Beschaffung der Daten
 (Art. 19 RTVG)
@@ -980,17 +977,19 @@ Veröffentlichung statistischer Ergebnisse
 1 Das Bundesamt publiziert die statistischen Ergebnisse, die von öffentlichem Inte-
 
 resse sind. Es kann sie durch ein Abrufverfahren zugänglich machen.
-2 Die Ergebnisse nach Absatz 1 müssen eine Form aufweisen, welche jede Identifi-
+2 Die Ergebnisse nach Absatz 1 müssen eine Form aufweisen, welche jede Identifizie-
 
-zierung einer natürlichen oder juristischen Person ausschliesst, es sei denn, die
-bearbeiteten Daten seien vom Bundesamt oder von der betroffenen Person selbst der
-Öffentlichkeit zugänglich gemacht worden oder die Person stimme der Veröffentlichung zu.
+rung einer natürlichen oder juristischen Person ausschliesst, es sei denn, die bearbeiteten Daten seien vom Bundesamt oder von der betroffenen Person selbst der Öffentlichkeit zugänglich gemacht worden oder die Person stimme der Veröffentlichung zu.
 3 Die
 
 Verwendung oder die Reproduktion von statistischen Ergebnissen nach
 Absatz 1 ist unter Quellenangabe gestattet. Das Bundesamt kann Ausnahmen vorsehen.
 
+3
+
 14
+
+SR 431.011
 
 Radio- und Fernsehverordnung
 
@@ -1303,8 +1302,7 @@ Informationen für den elektronischen Programmführer.
 
 2 Verbreitet eine Fernmeldedienstanbieterin ein nicht zugangsberechtigtes Programm,
 
-so sind auch die damit gekoppelten Dienste für Sinnesbehinderte im Sinne der Artikel
-7 Absatz 3 und 24 Absatz 3 RTVG zu verbreiten.
+so sind auch die damit gekoppelten Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absatz 3 und 24 Absatz 3 RTVG zu verbreiten.
 3 Das Departement kann technische Vorschriften erlassen und für bestimmte Tech-
 
 nologien Ausnahmen von der Verbreitungspflicht für gekoppelte Dienste vorsehen.
@@ -1582,15 +1580,16 @@ Offene Schnittstellen und technische Ausgestaltung
 als der Veranstalter, so sind die Programme und die daran gekoppelten Dienste so
 auszustrahlen, dass das Publikum sie in einer den Anforderungen von Artikel 45
 entsprechenden Qualität nutzen kann.
-2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
 
-bereitung von Programmen dienen oder bezüglich offener Schnittstellen, kann das
 23
 
 784.401
 
 Fernmeldeverkehr
 
+2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
+
+bereitung von Programmen dienen oder bezüglich offener Schnittstellen, kann das
 Departement diese Standards für verbindlich erklären, soweit dies für die Sicherung
 der Meinungsvielfalt erforderlich ist.
 3 Die Fernmeldedienstanbieterin hat dem Veranstalter die Verwaltung seiner Kun-
@@ -1809,7 +1808,8 @@ Dienst- und Aufenthaltsräumen;
 
 d.9 diplomatische Missionen, ständige Missionen oder andere Vertretungen bei
 zwischenstaatlichen Organisationen, konsularische Posten sowie institutionelle Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, i, j, k, l und m des
-Gaststaatgesetzes vom 22. Juni 200710, die ein Sitzabkommen mit dem Bundesrat geschlossen haben;
+Gaststaatgesetzes vom 22. Juni 2007 10 , die ein Sitzabkommen mit dem
+Bundesrat geschlossen haben;
 e.11 das diplomatische Personal, das Verwaltungs- und technische Personal sowie
 das Dienstpersonal der diplomatischen Missionen, der ständigen Missionen
 oder anderen Vertretungen bei zwischenstaatlichen Organisationen und der
@@ -1939,7 +1939,8 @@ zum Zwecke der Erhebung von Benutzungsgebühren für den drahtlos-terrestrischen
 
 Gebührenerhebungsstelle muss einer allfälligen Nachfolgerin die für die
 Gebührenerhebung notwendigen Daten unentgeltlich übergeben und rechtzeitig in
-elektronischer Form zugänglich machen. Sie ist insbesondere verpflichtet, der Nachfolgerin gegen angemessenes Entgelt die für die Weiterführung der übertragenen
+elektronischer Form zugänglich machen. Sie ist insbesondere verpflichtet, der
+Nachfolgerin gegen angemessenes Entgelt die für die Weiterführung der übertragenen
 Aufgabe unerlässliche personelle und organisatorische Unterstützung zu leisten und
 die dafür benötigte technische Infrastruktur bereitzustellen. Die Höhe des Entgelts
 wird auf Verlangen vom Bundesamt festgesetzt.
@@ -2083,26 +2084,27 @@ Unternehmen unterliegen der Auskunftspflicht nach Artikel 17 Absatz 1 RTVG.
 2 Die von der Stiftung nach Artikel 79 Absatz 1 RTVG jährlich zu veröffentlichenden
 
 wichtigsten Ergebnisse umfassen mindestens:
-a.
 
 30
+
+a.
 
 die Möglichkeiten zum Empfang von Radio- und Fernsehprogrammen und
 den Gebrauch dieser Möglichkeiten durch die in der Schweiz wohnhafte
 Bevölkerung;
 
-Radio- und Fernsehverordnung
-
 b.
-
-784.401
 
 die Nutzung der konzessionierten und anderer Radio- und Fernsehprogramme, die in der Schweiz zu empfangen sind. Die Nutzungsdaten sind
 auszudrücken in Reichweite, Nutzungsdauer und Marktanteil. Die Aufschlüsselung der Nutzungsdaten nach Wochentagen, Programmgruppen
+
+Radio- und Fernsehverordnung
+
+784.401
+
 sowie soziodemografischen Merkmalen muss nach Sprachregionen erfolgen.
 Die Daten der konzessionierten Radio- und Fernsehprogramme sind für deren
 Versorgungsräume auszuweisen.
-
 3 Das Departement regelt die Einzelheiten.
 4 Das Reglement der Stiftung muss festlegen, welche Daten:
 
@@ -2146,12 +2148,6 @@ Zeitaufwand in Rechnung.
 
 3 Es gilt ein Stundenansatz von 200 Franken.
 
-31
-
-784.401
-
-Fernmeldeverkehr
-
 7. Titel: Verwaltungsgebühren
 Art. 78
 
@@ -2163,7 +2159,13 @@ Grundsatz
 nach Artikel 100 RTVG erhobene Verwaltungsgebühr bemisst sich nach
 Zeitaufwand.
 
-2 Es gilt ein Stundenansatz von 260 Franken.
+31
+
+784.401
+
+Fernmeldeverkehr
+
+2 Es gilt ein Stundenansatz von 210 Franken.14
 3 Für die Festlegung der Konzessionsabgabe wird eine Verwaltungsgebühr erhoben,
 
 wenn der Programmveranstalter durch sein Verhalten ausserordentlichen Aufwand
@@ -2186,8 +2188,8 @@ Reduktion der Verwaltungsgebühr
 
 1 Für die Erteilung, Änderung oder Aufhebung einer Konzession für die Veranstal-
 
-tung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundenansatz von
-104 Franken.
+tung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundensatz von
+84 Franken.15
 2 Die Verwaltungsgebühr nach Absatz 1 kann weiter reduziert und diejenige für die
 
 übrigen gebührenpflichtigen Tätigkeiten reduziert werden für:
@@ -2207,25 +2209,34 @@ Anwendbarkeit der Allgemeinen Gebührenverordnung
 (Art. 100 RTVG)
 
 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-8. September 200414.
-
-14
-
-32
-
-SR 172.041.1
-
-Radio- und Fernsehverordnung
-
-784.401
+8. September 200416.
 
 8. Titel: Schlussbestimmungen
 Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 199715 wird aufgehoben.
+Die Radio- und Fernsehverordnung vom 6. Oktober 199717 wird aufgehoben.
+14
+15
+16
+17
+
+32
+
+Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5855).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5855).
+SR 172.041.1
+[AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
+2006 959 4395]
+
+Radio- und Fernsehverordnung
+
 Art. 82
+
+784.401
 
 Übergangsbestimmungen
 
@@ -2239,18 +2250,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-15
-
-[AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
-2006 959 4395]
-
 33
 
 784.401
 
 Fernmeldeverkehr
 
-Anhang 116
+Anhang 118
 (Art. 38 Bst. a)
 
 Radioveranstalter mit Leistungsauftrag; Versorgungsgebiete
@@ -2310,7 +2316,7 @@ der objektiven Beurteilung) gemessen. Die OBB-Messungen erfolgen für den mobile
 der Messungen fest. Es unterteilt die Empfangsqualität in fünf Stufen: sehr gut, gut,
 genügend, schlecht und sehr schlecht.
 
-16
+18
 
 34
 
@@ -2354,7 +2360,8 @@ Einwohnern ausgebaut.
 grammes der SRG in rätoromanischer Sprache wird nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und Einwohnern ausgebaut.
 3 In ihren Sprachregionen gewährleistet die SRG den stationären, portablen und
 
-mobilen Empfang der sprachregionalen Programme in der Regel in guter oder genügender Qualität.
+mobilen Empfang der sprachregionalen Programme in der Regel in guter oder
+genügender Qualität.
 
 3.3
 
@@ -2368,18 +2375,17 @@ Qualität gewährleistet. Im gesamten lokalen oder regionalen Versorgungsgebiet 
 möglichst flächendeckend eine genügende Versorgungs- und Empfangsqualität zu
 gewährleisten.
 
-35
-
-784.401
-
-Fernmeldeverkehr
-
 2 Das
 
 Radioprogramm eines lokalen oder regionalen Veranstalters muss in der
 Kernzone seines Versorgungsgebietes in mindestens so guter Qualität zu empfangen
 sein wie das bestempfangbare Radioprogramm eines konzessionierten lokalen oder
 regionalen Veranstalters aus einem benachbarten Versorgungsgebiet.
+35
+
+784.401
+
+Fernmeldeverkehr
 
 3 Erhalten mehrere Veranstalter dasselbe lokale oder regionale Versorgungsgebiet
 
@@ -2405,8 +2411,10 @@ Aufgaben verbleiben, werden für die Verbreitung je eines sprachregionalen Radio
 
 für die Verbreitung je eines sprachregionalen Radioprogramms der SRG aus der
 deutsch- und der französischsprachigen Schweiz nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und Einwohnern ausgebaut.
-3 Im Kanton Wallis wird eine vierte Senderkette für die Verbreitung eines Radioprogramms der SRG aus der französischsprachigen Schweiz im deutschsprachigen
-Teil des Kantons sowie für die Verbreitung eines Radioprogramms der SRG aus der
+3 Im Kanton Wallis wird eine vierte Senderkette für die Verbreitung eines Radiopro-
+
+gramms der SRG aus der französischsprachigen Schweiz im deutschsprachigen Teil
+des Kantons sowie für die Verbreitung eines Radioprogramms der SRG aus der
 deutschsprachigen Schweiz im französischsprachigen Teil des Kantons nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit
 über 200 Einwohnerinnen und Einwohnern ausgebaut.
 
@@ -2458,9 +2466,8 @@ Versorgungsgebiet: Kantone Genf und Waadt (ohne Bezirke Pays-d’Enhaut
 und Aigle); Bezirk La Broye (FR); Gemeinde Villeneuve
 (VD)
 Kernzone:
-Agglomerationen Genf, Lausanne und Yverdon-les-Bains; Bezirk Vevey; Gemeinden Payerne und
-Villeneuve; Autobahnen A1 Nyon – Yverdons-les-Bains
-und A9 Vevey – Vallorbe
+Agglomerationen Genf, Lausanne und Yverdon- lesBains; Bezirk Vevey; Gemeinden Payerne und Villeneuve; Autobahnen A1 Nyon – Yverdons-les-Bains und
+A9 Vevey – Vallorbe
 
 3.
 
@@ -2634,12 +2641,6 @@ Gstaad, Schönried, Zweisimmen, Lenk, Adelboden,
 Frutigen, Kandersteg, Lauterbrunnen, Wengen, Mürren,
 Grindelwald und Meiringen
 
-39
-
-784.401
-
-Fernmeldeverkehr
-
 13.
 
 Region Emmental
@@ -2651,10 +2652,17 @@ Versorgungsgebiet: Bezirke Fraubrunnen, Burgdorf, Trachselwald,
 Konolfingen, Signau und Entlebuch; Bezirke Wangen
 und Aarwangen südlich der Kantonsstrasse Herzogenbuchsee – Langenthal; südlicher Teil des Bezirks
 Willisau, begrenzt durch die Kantonsstrasse Huttwil –
+39
+
+784.401
+
+Kernzone:
+
+Fernmeldeverkehr
+
 Ettiswil; Gemeinde Wolhusen; Autobahn A6/A1
 Thun-Nord – Bern-Wankdorf – Schönbühl sowie die
 östlich davon liegenden Gemeinden im Bezirk Bern
-Kernzone:
 Bezirke Entlebuch, Signau und Trachselwald;
 Gemeinden Rohrbach, Burgdorf und Oberburg; Strecke
 Signau – Oberdiessbach
@@ -2667,16 +2675,12 @@ Veranstalter:
 Konzession:
 mit Leistungsauftrag
 Versorgungsgebiet: Kanton Solothurn ohne Bezirke Thierstein und Dorneck;
-Bezirke Wangen a. A. und Büren (ohne Gemeinden
-südwestlich von Büren a. A.); Bezirke Aarwangen und
-Fraubrunnen nördlich der Linie Langenthal – Fraubrunnen; Gemeinden Aarau, Aarburg, Rothrist,
-Oftringen und Zofingen; Autobahn A1 Bern-Wankdorf –
-Suhr
+Bezirke Wangen a. A. und Büren (ohne Gemeinden südwestlich von Büren a. A.); Bezirke Aarwangen und
+Fraubrunnen nördlich der Linie Langenthal – Fraubrunnen; Gemeinden Aarau, Aarburg, Rothrist, Oftringen und
+Zofingen; Autobahn A1 Bern-Wankdorf – Suhr
 Kernzone:
 Jurasüdfuss von Grenchen bis Olten; Gemeinden
-Herzogenbuchsee, Langenthal, Aarburg, Rothrist,
-Oftringen und Zofingen; Autobahn A1 Oftringen –
-Rüdtligen
+Herzogenbuchsee, Langenthal, Aarburg, Rothrist, Oftringen und Zofingen; Autobahn A1 Oftringen – Rüdtligen
 
 15.
 
@@ -2695,12 +2699,6 @@ der Linie Trimbach – Rothrist); Gemeinden im Limmattal
 von Neuenhof bis Spreitenbach; Autobahn A3 von der
 Verzweigung Birrfeld bis Stein AG
 
-40
-
-Radio- und Fernsehverordnung
-
-784.401
-
 16.
 
 Region Aargau-Mitte
@@ -2717,6 +2715,12 @@ Agglomerationen Aarau, Lenzburg, Baden – Brugg und
 Olten – Zofingen (ohne Gemeinden westlich der Linie
 Trimbach – Rothrist); Autobahn A1 Aarburg –
 Wettingen/Baden
+
+40
+
+Radio- und Fernsehverordnung
+
+784.401
 
 17.
 
@@ -2765,12 +2769,6 @@ Autobahn A2 Dagmersellen – Altdorf; Strecken Brunnen
 – Altdorf, Hergiswil – Brünigpass, Stans – Sarnen, Stans
 – Engelberg
 
-41
-
-784.401
-
-Fernmeldeverkehr
-
 20.
 
 Region Luzern
@@ -2790,6 +2788,13 @@ Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag
+
+41
+
+784.401
+
+Fernmeldeverkehr
+
 Versorgungsgebiet: Kantone Zug, Nidwalden und Schwyz (ohne Bezirke
 Höfe und March); Ämter Luzern, Willisau, Sursee und
 Hochdorf (LU); Bezirke Affoltern (ZH) und Muri (AG);
@@ -2802,7 +2807,6 @@ Affoltern, Küssnacht a. R. und Einsiedeln;
 Agglomeration Schwyz; Autobahn A2 Dagmersellen –
 Altdorf; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
 Stans – Sarnen, Stans – Wolfenschiessen
-
 22.
 
 Region Innerschweiz Süd
@@ -2837,13 +2841,7 @@ Winterthur, Rapperswil-Jona und Glarus, Autobahn
 A3/A53 Wollerau – Tuggen – Ziegelbrücke, Strecke
 Ziegelbrücke – Linthal
 
-42
-
-Radio- und Fernsehverordnung
-
 24.
-
-784.401
 
 Region Zürich
 Veranstalter:
@@ -2860,16 +2858,24 @@ Bülach (ohne Gemeinden nördlich von Hochfelden und
 Bülach bzw. nordöstlich der Linie Bülach – Winkel –
 Nürensdorf), Pfäffikon (nur Gemeinden Lindau und
 Effretikon-Illnau), Uster, Meilen (ohne Gemeinden
-südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich von Hirzel und Horgen) und Affoltern (ohne
+südöstlich von Meilen), Horgen (ohne Gemeinden süd42
+
+Radio- und Fernsehverordnung
+
+Kernzone:
+
+784.401
+
+östlich von Hirzel und Horgen) und Affoltern (ohne
 Gemeinden südlich der Linie Affoltern – Aeugst);
 Limmattal bis Neuenhof; Autobahn A1 Zürich – Neuenhof
-Kernzone:
 Bezirke Zürich (sowie die umliegenden Gemeinden
 begrenzt durch Rümlang, Kloten, Bassersdorf, Lindau,
 Effretikon), Dietikon, Meilen (ohne Gemeinden südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich
 von Hirzel und Horgen) und Affoltern (ohne Gemeinden
 südlich der Linie Affoltern – Aeugst); Limmattal bis
 Neuenhof
+
 25.
 
 Region Stadt Zürich
@@ -2906,12 +2912,6 @@ Kernzone:
 Agglomeration Schaffhausen; Bezirk Diessenhofen;
 Strecke Rheinklingen – Eschenz; Autobahn A4 Schaffhausen – Winterthur-Wülflingen
 
-43
-
-784.401
-
-Fernmeldeverkehr
-
 28.
 
 Region Stadt Schaffhausen
@@ -2935,6 +2935,12 @@ der Veranstalter wird konzessionsrechtlich verpflichtet,
 für die bedienten Regionen in den Kantonen Zürich/
 Schaffhausen, Thurgau sowie St. Gallen je ein in der
 entsprechenden Region produziertes, tägliches Fensterprogramm auszustrahlen.
+43
+
+784.401
+
+Fernmeldeverkehr
+
 Versorgungsgebiet: Kanton Thurgau; Bezirke Winterthur, Bülach (ohne
 Gemeinden nördlich der Linie Eglisau – Glattfelden),
 Andelfingen, Pfäffikon, Uster und Hinwil (ZH); Wahlkreise Toggenburg, St. Gallen, Wil, Rorschach,
@@ -2949,7 +2955,6 @@ Gemeinden Weinfelden, Amriswil, Bischofszell, Arbon
 und Romanshorn; Strecken Winterthur – Andelfingen,
 Frauenfeld – Kreuzlingen, Frauenfeld – Amriswil,
 Weinfelden – Kreuzlingen – Amriswil
-
 30.
 
 Region Ostschweiz Ost
@@ -2970,12 +2975,6 @@ Agglomerationen St. Gallen und Arbon-Rorschach;
 Wahlkreise Sarganserland, Werdenberg und Rheintal;
 Strecke St. Gallen – Appenzell; Gemeinden am linken
 Ufer des Walensees
-
-44
-
-Radio- und Fernsehverordnung
-
-784.401
 
 31.
 
@@ -2998,13 +2997,22 @@ Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Gebührenanteil
+
+44
+
+Radio- und Fernsehverordnung
+
 Auflagen:
+
+784.401
+
 a. der Veranstalter wird konzessionsrechtlich
 verpflichtet, für die Bezirke Maloja, Bernina und Inn
 ein in der Region produziertes, tägliches Fensterprogramm auszustrahlen;
 b. der Veranstalter wird konzessionsrechtlich verpflichtet, einen bestimmten Mindestanteil von Sendungen in
 rätoromanischer und italienischer Sprache zu verbreiten sowie die Zusammenarbeit mit den sprachlich-kulturellen Organisationen Lia Rumantscha und
 Pro Grigioni Italiano zu pflegen.
+
 Versorgungsgebiet: Kantone Graubünden und Glarus (ohne Gemeinde
 Bilten); Autobahn A 13 Landquart – Sargans, Autobahn
 A3 Sargans – Walenstadt – Walensee
@@ -3015,7 +3023,6 @@ Tamins; Gemeinden Langwies, Arosa, Klosters, Davos,
 Lenzerheide, Zernez, Scuol, Tarasp, Samnaun,
 Poschiavo und Glarus; Strecken Ardez – Ramosch und
 Tschierv – Müstair
-
 33.
 
 Region Sopraceneri
@@ -3040,14 +3047,16 @@ mit Leistungsauftrag und Gebührenanteil
 Versorgungsgebiet: Sottoceneri; Agglomerationen Locarno und Bellinzona;
 Autobahn A2 Airolo – Bellinzona
 Kernzone:
-Agglomerationen Lugano und Chiasso-Mendrisio; Autobahn A2 Monte Ceneri – Chiasso
+Agglomerationen Lugano und Chiasso-Mendrisio;
+Autobahn A2 Monte Ceneri – Chiasso
+
 45
 
 784.401
 
 Fernmeldeverkehr
 
-Anhang 217
+Anhang 219
 (Art. 38 Bst. b)
 
 Regionale Fernsehveranstalter mit Gebührenanteil;
@@ -3098,7 +3107,7 @@ und kulturellen Besonderheiten dieses Gebietes bezieht.
 Dieses Programm ist im entsprechenden Kanton zu
 produzieren.
 
-17
+19
 
 46
 
@@ -3133,9 +3142,9 @@ Courtelary, Moutier (BE), Grandson und Yverdon (VD)
 Region Bern
 Versorgungsgebiet: Kanton Bern (ohne Bezirke La Neuveville, Courtelary
 und Moutier); Bezirke Solothurn, Lebern, Wasseramt;
-Bucheggberg (SO), See, Sense, Greyerz, Saane und La
-Broye (FR), Avenches und Payerne (VD); Amt Entlebuch
-(LU)
+Bucheggberg (SO), See, Sense, Greyerz, Saane und
+La Broye (FR), Avenches und Payerne (VD); Amt
+Entlebuch (LU)
 
 6.
 
@@ -3147,7 +3156,8 @@ Auflagen:
 Der Veranstalter wird konzessionsrechtlich verpflichtet,
 je für den deutsch- und den französischsprachigen Teil
 des Versorgungsgebietes Informationsleistungen zu
-erbringen, welche sich auf die politischen, wirtschaftlichen und kulturellen Besonderheiten des Teilgebietes beziehen.
+erbringen, welche sich auf die politischen, wirtschaftlichen und kulturellen Besonderheiten des Teilgebietes
+beziehen.
 
 7.
 
@@ -3159,7 +3169,8 @@ Dorneck (SO)
 8.
 
 Region Aargau – Solothurn
-Versorgungsgebiet: Kantone Aargau und Solothurn; Bezirke Wangen, Aarwangen (BE), Willisau, Sursee (LU), Dielsdorf und
+Versorgungsgebiet: Kantone Aargau und Solothurn; Bezirke Wangen,
+Aarwangen (BE), Willisau, Sursee (LU), Dielsdorf und
 Dietikon (ZH)
 
 9.
@@ -3220,7 +3231,7 @@ Verbreitung:
 Radio- und Fernsehverordnung
 
 784.401
-Anhang 318
+Anhang 320
 (Art. 52 Abs. 2)
 
 Liste der über Leitungen zu verbreitenden
@@ -3257,7 +3268,7 @@ Rai Uno
 In der Sprache der jeweiligen Sprachregion:
 –
 
-18
+20
 
 Euronews
 

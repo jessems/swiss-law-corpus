@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordonnance du 9 mars 2007 sur la radio et la télévision (ORTV)"
 short: "ORTV"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radio et la télévision
 784.401
 
 (ORTV)
-du 9 mars 2007 (Etat le 1er janvier 2008)
+du 9 mars 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)1,
@@ -263,9 +263,10 @@ Art. 9
 Obligation de diffuser
 (art. 8, al. 1 à 3, LRTV)
 
-1 La diffusion de communiqués urgents de la police, ainsi que d’alertes et d’instruc-
+1 La
 
-tions de comportement émanant des autorités, peut être ordonnée par:
+diffusion de communiqués urgents de la police, ainsi que d’alertes et
+d’instructions de comportement émanant des autorités, peut être ordonnée par:
 
 4
 
@@ -305,9 +306,9 @@ Art. 10
 Information en situation de crise
 (art. 8, al. 4, LRTV)
 
-1 Lorsque, en situation de crise, l’accès direct aux sources d’information des autori-
+1 Lorsque, en situation de crise, l’accès direct aux sources d’information des auto-
 
-tés de la Confédération ne peut plus être assuré dans la même mesure à tous les
+rités de la Confédération ne peut plus être assuré dans la même mesure à tous les
 diffuseurs pour des raisons techniques ou territoriales, les premiers programmes de
 radio de la SSR ont la priorité.
 2 La Chancellerie fédérale garantit que les diffuseurs non accrédités peuvent accéder
@@ -442,9 +443,10 @@ c.
 la surface venant immédiatement après la confirmation ne doit contenir aucune publicité pour des produits ou des services soumis à une interdiction
 publicitaire selon l’art. 10, al. 1 et 2, LRTV.
 
-2 Les dispositions relatives à l’art. 13 s’appliquent au symbole menant à l’environ-
+2 Les
 
-nement publicitaire interactif inséré dans la partie rédactionnelle du programme.
+dispositions relatives à l’art. 13 s’appliquent au symbole menant à
+l’environnement publicitaire interactif inséré dans la partie rédactionnelle du programme.
 Art. 15
 
 Publicité virtuelle
@@ -599,14 +601,14 @@ Durée de la publicité
 
 1 Le temps consacré à la publicité sans formes publicitaires de longue durée (spots
 
-publicitaires) ne doit pas dépasser 15 % du temps d’émission quotidien et
-douze minutes par heure d’horloge.
+publicitaires) ne doit pas dépasser 15 % du temps d’émission quotidien et douze
+minutes par heure d’horloge.
 2 Le temps consacré aux spots publicitaires et aux formes publicitaires de longue
 
 durée ne doit, au total, pas dépasser 20 % du temps d’émission quotidien. Les émissions de vente ne sont pas prises en compte ici.
-3 Les émissions de vente ne doivent pas excéder trois heures de diffusion quoti-
+3 Les émissions de vente ne doivent pas excéder trois heures de diffusion quotidien-
 
-dienne. Huit émissions de vente au maximum sont autorisées par jour.
+ne. Huit émissions de vente au maximum sont autorisées par jour.
 4 Dans les programmes de vente, la durée d’autres formes de publicité que les offres
 
 de vente ne doit pas dépasser 15 % du temps d’émission quotidien.
@@ -1464,14 +1466,13 @@ Conditions requises
 1 Des contributions aux investissements dans les nouvelles technologies au sens de
 
 l’art. 58 LRTV peuvent être versées aux diffuseurs qui, aux termes des art. 38, 43 ou
-107 LRTV, diffusent ou font diffuser dans le cadre de leur concession un pro21
+107 LRTV, diffusent ou font diffuser dans le cadre de leur concession un program21
 
 784.401
 
 Télécommunications
 
-gramme de radio ou de télévision par un nouveau mode de transmission hertzienne
-terrestre très important pour la diffusion future de programmes.
+me de radio ou de télévision par un nouveau mode de transmission hertzienne terrestre très important pour la diffusion future de programmes.
 2 Le département désigne les modes de transmission dignes d’être encouragés selon
 
 l’al. 1 et fixe la période durant laquelle un soutien est accordé.
@@ -1788,9 +1789,10 @@ au remboursement de la somme due.
 
 Télécommunications
 
-3 Le délai de prescription pour la redevance de réception court à compter de l’exigi-
+3 Le
 
-bilité de la redevance; il est de cinq ans.
+délai de prescription pour la redevance de réception court à compter de
+l’exigibilité de la redevance; il est de cinq ans.
 Art. 62
 
 Indemnités de rappel et de poursuite
@@ -1930,9 +1932,9 @@ montants dus au titre des droits d’auteur pour la réception de programmes de 
 
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 701 ch. I 6 3371 annexe
-ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007
-6055 6068].Voir actuellement la loi du 6 oct. 2006 sur les prestations complémentaires
-(RS 831.30).
+ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
+RO 2007 6055 6068].Voir actuellement la loi du 6 oct. 2006 sur les prestations
+complémentaires (RS 831.30).
 
 27
 
@@ -2045,7 +2047,13 @@ demande doit être soumise au plus tard 48 heures avant l’événement.
 
 comprennent les dépenses relatives à la technique et au personnel, ainsi qu’un
 dédommagement pour les frais supplémentaires découlant du droit à l’extrait.
+
+29
+
+784.401
 Art. 71
+
+Télécommunications
 
 Libre accès aux événements d’importance majeure pour la société
 (art. 73, al. 1, LRTV)
@@ -2053,17 +2061,12 @@ Libre accès aux événements d’importance majeure pour la société
 1 Le libre accès à un événement d’importance majeure pour la société est assuré
 
 lorsque, dans chaque région linguistique, au moins 80 % des ménages sont en
-29
-
-784.401
-
-Télécommunications
-
 mesure de capter l’émission en question sans avoir à consentir à des dépenses supplémentaires.
 2 Les événements d’importance majeure pour la société doivent en règle générale
 
 être accessibles au public en direct, que ce soit dans leur entier ou en partie. La
-transmission complète ou partielle en différé d’un événement suffit si elle sert l’intérêt du public.
+transmission complète ou partielle en différé d’un événement suffit si elle sert
+l’intérêt du public.
 3 Si un diffuseur titulaire d’un contrat d’exclusivité pour la diffusion d’un événement
 
 ne peut garantir le libre accès, il doit mettre le signal de transmission à la disposition
@@ -2132,12 +2135,10 @@ sur les possibilités de réception de programmes de radio et de télévision ai
 b.
 
 sur l’utilisation des programmes de radio et de télévision des diffuseurs au
-bénéfice d’une concession et des diffuseurs sans concession, captés en
-Suisse. Les données doivent être exprimées en termes de pénétration, de
-durée d’utilisation et de part de marché. La répartition des données par jours
-de semaine, groupes de programmes et caractéristiques socio-démographiques, doit être établie selon la région linguistique. Les données relatives
-aux programmes de radio et de télévision des diffuseurs au bénéfice d’une
-concession doivent concerner leurs zones de desserte.
+bénéfice d’une concession et des diffuseurs sans concession, captés en Suisse. Les données doivent être exprimées en termes de pénétration, de durée
+d’utilisation et de part de marché. La répartition des données par jours de
+semaine, groupes de programmes et caractéristiques socio-démographiques,
+doit être établie selon la région linguistique. Les données relatives aux programmes de radio et de télévision des diffuseurs au bénéfice d’une concession doivent concerner leurs zones de desserte.
 
 3 Le département règle les détails.
 4 Le règlement de la fondation doit déterminer quelles données:
@@ -2200,7 +2201,7 @@ Principe
 1 Les émoluments perçus selon l’art. 100 LRTV sont calculés en fonction du temps
 
 consacré.
-2 Le tarif à l’heure est de 260 francs.
+2 Le tarif à l’heure est de 210 francs.14
 3 Un émolument est perçu pour la détermination de la redevance de concession
 
 lorsque le comportement du diffuseur génère une charge extraordinaire.
@@ -2211,25 +2212,31 @@ l’obligation d’annoncer selon l’art. 2 de la présente ordonnance lorsque 
 5 Un émolument est perçu pour le traitement des demandes lorsque la demande
 
 génère une charge extraordinaire. L’office informe au préalable la personne concernée de la perception de l’émolument.
+
+14
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5855).
+
+Radio et télévision – O
+
 Art. 79
+
+784.401
 
 Réduction de l’émolument
 (art. 100 LRTV)
 
 1 Pour l’octroi, la modification ou l’annulation d’une concession relative à la diffu-
 
-sion d’un programme de radio ou de télévision le tarif à l’heure applicable est de
-104 francs (tarif réduit).
+sion d’un programme de radio ou de télévision, le tarif à l’heure applicable est de
+84 francs (tarif réduit). 15
 2 Peuvent bénéficier d’une réduction supplémentaire de l’émolument visé à l’al. 1,
 
 ainsi que d’une réduction des émoluments relatifs l’accomplissement d’autres
 tâches:
-32
-
-Radio et télévision – O
-
-784.401
-
 a.
 
 les diffuseurs au bénéfice d’une concession pour la diffusion d’un programme sans publicité;
@@ -2247,7 +2254,7 @@ Champ d’application de l’ordonnance générale sur les émoluments
 (art. 100 LRTV)
 
 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
-émoluments14 sont applicables.
+émoluments16 sont applicables.
 
 Titre 8
 
@@ -2257,7 +2264,7 @@ Art. 81
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur la radio et la télévision15 est abrogée.
+L’ordonnance du 6 octobre 1997 sur la radio et la télévision17 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2272,9 +2279,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-14
 15
+16
+17
 
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5855).
 RS 172.041.1
 [RO 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531,
 2006 959 4395]
@@ -2285,12 +2295,12 @@ RS 172.041.1
 
 Télécommunications
 
-Annexe 116
+Annexe 118
 (art. 38, let. a)
 
-Diffuseurs de programmes radiophoniques bénéficiant
-d’une quote-part de la redevance; zones de desserte pour
-la diffusion dans la bande OUC
+Diffuseurs de programmes radiophoniques chargés d’un mandat
+de prestations; zones de desserte pour la diffusion
+dans la bande OUC
 1
 
 Définitions
@@ -2344,11 +2354,11 @@ automatique de l’analyse objective). Les mesures AO sont effectuées pour la r
 
 mesures. Il détermine cinq niveaux de qualité de réception: très bonne, bonne, suffisante, mauvaise et très mauvaise.
 
-16
+18
 
 34
 
-Introduite par le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3555).
+Introduite par le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3555, 2008 2419).
 
 Radio et télévision – O
 
@@ -2866,7 +2876,8 @@ Diffuseurs:
 Concession:
 Avec mandat de prestations
 Zone de desserte:
-Cantons de Zoug, de Nidwald et de Schwyz (sans districts de Höfe et de March); districts de Lucerne, de
+Cantons de Zoug, de Nidwald et de Schwyz (sans
+districts de Höfe et de March); districts de Lucerne, de
 Willisau, de Sursee et de Hochdorf (LU); districts de
 Affoltern (ZH) et de Muri (AG); commune d’Engelberg;
 autoroute A2 Beckenried – Altdorf; axes Brunnen –
@@ -3161,7 +3172,7 @@ A2 Monte Ceneri – Chiasso
 
 Radio et télévision – O
 
-Annexe 217
+Annexe 219
 (art. 38, let. b)
 
 Diffuseurs régionaux de programmes de télévision bénéficiant
@@ -3194,7 +3205,7 @@ Les concessions sont octroyées à des diffuseurs de programmes de télévision 
 
 2.
 
-17
+19
 
 Zone Genève
 Zone de desserte:
@@ -3260,9 +3271,9 @@ Zone de desserte:
 
 Canton de Berne, sauf districts de La Neuveville, de
 Courtelary et de Moutier; districts de Soleure, de Lebern,
-de Wasseramt (SO), du Lac, de La Singine, de La
-Gruyère, de La Sarine, de La Broye (FR), d’Avenches et
-de Payerne (VD)
+de Wasseramt (SO), du Lac, de La Singine, de
+La Gruyère, de La Sarine, de La Broye (FR), d’Avenches
+et de Payerne (VD)
 Districts de Bienne, de Nidau, d’Erlach, d’Aarberg, de
 Büren, de La Neuveville, de Courtelary, de Moutier
 (BE), du Lac (FR); agglomération de Granges
@@ -3297,8 +3308,7 @@ Radio et télévision – O
 10.
 
 Zone Zurich – Suisse du nord-est
-Zone de desserte:
-Cantons de Zurich, de Schaffhouse et de Thurgovie;
+Zone de desserte: Cantons de Zurich, de Schaffhouse et de Thurgovie;
 circonscription de Wil (SG)
 Obligations:
 En vertu de la concession, le diffuseur est tenu de
@@ -3347,7 +3357,7 @@ Sur des lignes et par voie hertzienne terrestre numérique
 
 Télécommunications
 
-Annexe 318
+Annexe 320
 (art. 52, al. 2)
 
 Liste des programmes étrangers devant être diffusés
@@ -3384,7 +3394,7 @@ Rai Uno
 Dans la langue de la région linguistique correspondante:
 –
 
-18
+20
 
 50
 
