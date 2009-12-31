@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 lang: "fr"
-version: "2009-07-14"
-source: "https://www.lexfind.ch/tolv/178463/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/178464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -43,6 +43,12 @@ Art. 2 Principes de la gestion administrative
 1 L’administration doit agir conformément aux exigences du droit, de la proportionnalité, de l’efficacité et de la rationalité.
 2 Le principe de la proportionnalité veut que tout acte administratif soit nécessaire et approprié à la réalisation du but fixé.
 3 Le principe de l’efficacité et de la rationalité exige un choix et une organisation des moyens administratifs garantissant la meilleure gestion administrative possible.
+Art. 2A (19) Communication interne des documents
+1 Pour l’examen des requêtes dont ils sont saisis, les départements, offices et services se procurent eux-mêmes les documents nécessaires à cette fin directement auprès des
+départements, offices ou services de l’Etat qui ont la responsabilité de leur établissement, dans la mesure où lesdits documents ne contiennent pas de données personnelles.
+2 La communication de données personnelles est régie par l’article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
+octobre 2001.
+3 La fourniture de ces documents ou données intervient sans frais pour l’administration. Elle peut avoir lieu par l’octroi d’un accès à un système d’information.
 Art. 3 Principes de la gestion financière
 Les principes de la gestion financière comprennent les règles de la légalité, de l’emploi judicieux et économique des moyens, de l’équilibre budgétaire, de la non-affectation des impôts
 principaux, du paiement par l’utilisateur et de la rémunération des avantages économiques.
@@ -82,6 +88,7 @@ Chapitre II La gestion comptable
 Art. 11(13) Principes et définitions
 1 La planification financière, le budget et les comptes sont établis dans le respect des principes prévus par les normes IPSAS ou IFRS.
 2 La planification financière, le budget et les comptes doivent donner une image fidèle du patrimoine, de la situation financière et des résultats, en conformité avec les normes IPSAS ou
+
 IFRS.
 3 Le respect des normes IPSAS ou IFRS doit garantir la transparence à travers une information immédiatement compréhensible et complète et fournir une présentation fidèle de la
 situation financière, afin de faciliter la prise de décision.
@@ -89,7 +96,6 @@ situation financière, afin de faciliter la prise de décision.
 pertinence, la comparabilité et la fiabilité qui se basent sur les principes de l’image fidèle, de la prééminence de la substance sur la forme, de la neutralité, de la prudence et de
 l’exhaustivité.
 5 Pour le surplus, les principes de l’annualité, de l’antériorité du vote, de la publicité, des spécialités qualitatives, quantitatives et temporelles et de l’échéance sont applicables.
-
 Art. 12 Annualité
 Le budget et les comptes sont établis pour l’année civile.
 Art. 13 Antériorité
@@ -160,13 +166,13 @@ réservées les dispositions du droit cantonal ou fédéral, ainsi que des cas s
 les normes IPSAS ou IFRS.(13)
 3 Les comptes annuels présentent, en annexe, une liste des principaux types d’actifs avec le taux d’amortissement pratiqué. Cette liste est auditée chaque année par les organes de
 contrôle.
+
 Art. 33(13)
 Art. 34 Remboursement des dettes
 1 Dans la mesure où la situation financière et la conjoncture le permettent, des réserves doivent être constituées.
 2 La trésorerie qu’elles dégagent doit être utilisée au remboursement de la dette.
 
 Section 3 Les subventions
-
 Art. 35 Définition
 1 Les subventions sont des aides financières, des indemnités, des allocations accordées à des tiers.
 2 Les allocations à des tiers sont soumises à la présente loi. Les indemnités et les aides financières sont régies par la loi sur les indemnités et les aides financières, du 15 décembre
@@ -189,15 +195,15 @@ Art. 39(15) Modifications
 Des modifications importantes ou génératrices de frais supplémentaires ne peuvent être apportées aux projets d’allocations accordées à des tiers qu’avec l’accord de l’autorité
 compétente au niveau du département concerné.
 Art. 40(15) Prescription
-1 Les créances afférentes à des allocations à des tiers se prescrivent par cinq ans.
+1 Les créances afférentes à des allocations à des tiers se prescrivent par 5 ans.
 2 La prescription est interrompue par toute sommation de paiement formulée par écrit.
 Art. 41(15) Intérêts
 Les allocations à des tiers décalées dans le temps ne bénéficient pas d’intérêts moratoires.
 Art. 42(15) Remboursement
 Lorsque l’objectif visé par l’octroi d’une allocation à des tiers est modifié, l’Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
-Section 4 L’établissement et la présentation du budget (19)
-Art. 42A(19) Forme du budget
+Section 4 L’établissement et la présentation du budget (20)
+Art. 42A(20) Forme du budget
 1 Le budget est établi par prestation et par programme.
 2 Il est présenté et voté au Grand Conseil par programme. Un programme contient au minimum la liste des prestations et des indicateurs de performance permettant de mesurer
 l’efficacité et l’efficience de l’action publique.
@@ -229,20 +235,20 @@ Art. 48 Crédit budgétaire
 3 Lorsqu’une dépense prévisible n’a pas encore de base légale au moment du vote du budget, les crédits budgétaires correspondants peuvent néanmoins, à titre exceptionnel, figurer
 au budget. Il ne pourra toutefois en être fait usage qu’après l’entrée en vigueur des dispositions légales précitées.
 Art. 49 Crédit supplémentaire
-1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (19)
+1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (20)
 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées.
 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice.
 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget.
 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale.
 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
+
 a) aux lois votées pour les investissements;
-b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (19)
+b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (20)
 c) aux amortissements;
 d) aux dépréciations d'actifs;
 e) aux dotations à provisions;
 f) aux éléments d’ajustements. (16)
 7 Les dépassements de crédits concernant les lettres c à f de l’alinéa 6 sont présentés et régularisés par le Grand Conseil dans le cadre de la loi de bouclement des comptes. (16)
-
 8 Les tranches annuelles d’investissement votées par le Grand Conseil doivent être respectées. La commission des finances est informée des dépassements prévus, avant que de
 nouvelles dépenses ne puissent être engagées.(16)
 Art. 50 Crédit cadre
@@ -321,6 +327,7 @@ f) un tableau de flux de trésorerie;
 g) les notes annexes.
 2 Les annexes aux comptes de l'Etat de Genève comprennent :
 a) la liste et la justification des crédits supplémentaires;
+
 b) les engagements conditionnels;
 c) la liste des crédits d’investissement utilisés et encore disponibles;
 d) la liste des prêts et participations permanentes;
@@ -328,7 +335,6 @@ e) la classification fonctionnelle;
 f) le mouvement des fonds spéciaux;
 g) les comptes des établissements et fondations de droit public.
 Art. 59 Clôture
-
 Lors du bouclement des comptes, il convient de présenter les soldes suivants :
 a) compte de fonctionnement : excédent de revenus ou de charges;
 b) compte d’investissement :
@@ -407,13 +413,15 @@ a) la préparation des directives relatives à la gestion économique financièr
 b) la réunion des informations relatives à l’élaboration du plan financier global et pluriannuel, du budget, des crédits supplémentaires, complémentaires et extraordinaires ainsi que
 des comptes;
 c) la rédaction d’avis au Conseil d’Etat sur les affaires ayant une incidence financière;
-d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale.
+d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale;
 e) l’instauration d’un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d’édicter des normes et des procédures de contrôle
+
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la
 gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
 
 Titre VI(4) Dispositions finales et transitoires
 Art. 72(13) Dispositions transitoires
+Loi n° 8932 du 20 mai 2005 (19)
 
 1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS.
 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à
@@ -421,7 +429,10 @@ l’application par celles-ci des normes IPSAS ou IFRS.
 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles
 légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS.
 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS.
-5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (19)
+5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (20)
+Loi n° 9870 du 9 octobre 2008
+
+6 L’Etat de Genève dispose d’un délai de 2 ans à dater de l’entrée en vigueur de l’article 2A de la présente loi pour sa mise en œuvre. (19)
 Art. 73 Abrogation
 La loi générale sur le financement des travaux d’utilité publique, du 11 janvier 1964, est abrogée.
 Art. 74 Entrée en vigueur
@@ -486,10 +497,12 @@ Entrée en vigueur
 
 29.04.2008
 23.05.2008
+09.10.2008
 15.05.2009
 
 01.07.2008
 29.07.2008
+01.01.2010
 14.07.2009
 
 Modifications :
@@ -520,5 +533,6 @@ a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5
 (d. : 64/4, 64/6 >> 64/2-3), 66, 67
 17. n.t. : 7
 18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60
-19. n. : 42A, 72/5;
+19. n. : 2A; 72/1 (sous-note), 72/6
+20. n. : 42A, 72/5;
 n.t. : section 4 du chap. II du titre III, 49/1, 49/6b
