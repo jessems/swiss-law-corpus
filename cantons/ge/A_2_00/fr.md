@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2009-03-07"
-source: "https://www.lexfind.ch/tolv/176711/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/176713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -260,10 +260,11 @@ Art. 47 Compétences
 2 Il vote sur tous les changements et additions à la constitution, ainsi que sur les changements à la constitution fédérale.
 Art. 48 Votations et élections
 1 Dans toutes les votations et élections, l’électeur exerce son droit de vote dans la commune sur les registres électoraux de laquelle il est inscrit.
-2 Les élections cantonales ont lieu au scrutin secret et de liste.
-3 La récapitulation des votes se fait, en séance publique, dès le lendemain de l’opération électorale, par les soins de la chancellerie d’Etat et sous le contrôle d’au moins cinq électeurs
-choisis par le Conseil d’Etat dans des partis ou groupements différents.
-4 Le résultat des opérations électorales est constaté par le Conseil d’Etat qui, dans la mesure de sa compétence, en prononce la validité.
+2 L’électeur peut voter dans un local de vote, par correspondance ou, dans la mesure prévue par la loi, par la voie électronique. (124)
+3 Les élections cantonales ont lieu au scrutin secret et de liste. (124)
+4 Les opérations électorales sont contrôlées par une commission électorale centrale nommée par le Conseil d’Etat. (124)
+5 La chancellerie d'Etat est chargée de consolider les résultats des votations et, en outre, pour les élections, de procéder à un dépouillement centralisé. (124)
+6 Le résultat des opérations électorales est constaté par le Conseil d’Etat qui, dans la mesure de sa compétence, en prononce la validité. (124)
 Art. 49(56) Entrée en fonctions
 1 Les députés au Grand Conseil, les membres du Conseil d’Etat, les magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les
 magistrats communaux entrent en fonctions après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas
@@ -324,8 +325,8 @@ Art. 56(52) Référendum financier
 1 Sont soumises obligatoirement au référendum facultatif toutes les lois entraînant, pour le canton et pour un même objet, une dépense unique de plus de 125 000 F ou une dépense
 annuelle de plus de 60 000 F.(89)
 2 En cas de référendum, ces lois sont soumises au vote populaire concurremment avec leur couverture financière.
-Art. 57(52) Exclusion de l’urgence
 
+Art. 57(52) Exclusion de l’urgence
 L’urgence ne peut être prononcée par le Grand Conseil pour les lois prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
 Art. 58(52) Votation
 1 Dans le cas où le nombre de 7 000 signatures valables exigé par la constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire. (53)
@@ -403,9 +404,9 @@ e) 4 000 électeurs dans la Ville de Genève.
 2 Elle doit être munie d’une clause de retrait total et sans réserve.
 Art. 68C(95) Invalidation
 1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre.
+
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
 l’initiative nulle.
-
 3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
 l’initiative nulle.
 Art. 68D(95) Prise en considération
@@ -481,6 +482,7 @@ Le Grand Conseil reçoit annuellement le compte rendu par le Conseil d’Etat de
 il statue.
 Art. 83 Traitements des fonctionnaires
 Le Grand Conseil statue par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution.
+
 Art. 84 Mandats impératifs
 Les députés ne peuvent être liés par des mandats impératifs.
 
@@ -554,9 +556,9 @@ Art. 102 (56) Mode d’élection et durée du mandat
 Art. 103 (56)
 Art. 104 Eligibilité
 Sont éligibles au Conseil d’Etat les électeurs laïques, âgés de vingt-sept ans accomplis.
+
 Art. 105 (53) Incompatibilités d’ordre familial
 Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi que des alliés au premier degré.
-
 Art. 106 (71) Autres incompatibilités
 1 La charge de conseiller d’Etat est incompatible :
 a) avec toute autre fonction publique salariée;
@@ -632,9 +634,9 @@ Art. 125 Règlements de police
 1 Le Conseil d’Etat édicte les règlements de police dans les limites fixées par la loi.
 2 Il en ordonne et en surveille l’exécution.
 Art. 125A(106)
+
 1 La police est exercée dans tout le canton par un seul corps de police placé sous la haute surveillance du Conseil d’Etat.
 2 La loi règle ce qui a trait à cet exercice, notamment les attributions, l’organisation et les modes d’intervention de la police.
-
 3 La loi peut aussi déléguer au personnel qualifié des communes des pouvoirs de police limités.
 Art. 126 Force armée
 1 Le Conseil d’Etat dispose de la force armée pour le maintien de l’ordre public et de la sûreté de l’Etat. Il ne peut employer à cet effet que des corps organisés par la loi.
@@ -709,6 +711,7 @@ chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’
 canton. Sont également éligibles les employeurs et les salariés étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au
 moins dans le canton.
 6 La loi règle les modalités d’élection ainsi que les conditions à remplir pour être élu comme juge employeur ou salarié. Elle fixe également l’organisation de la juridiction des
+
 prud’hommes (juridiction du travail).
 
 Titre IXA(114) Cour des comptes
@@ -787,16 +790,16 @@ puis aux plus anciens conseillers administratifs. A ancienneté égale, le plus 
 9 Les conseillers administratifs doivent, dans les six mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article. (70)
 Art. 156 Compétences
 Les compétences du Conseil municipal et du Conseil administratif de la Ville sont déterminées par la loi.
+
 Art. 157 Dépenses
 1 Les dépenses résultant des travaux exécutés dans le territoire de la Ville sont supportées par cette dernière.
-
 2 Elles sont soumises à l’approbation du Conseil municipal de la Ville, si la loi cantonale sur les routes n’en dispose autrement.
 
 Titre XA(68) Services industriels de Genève
 Art. 158 (119) Principes – But – Siège – Surveillance nouvelle
 1 L’approvisionnement et la distribution d’eau sont un monopole public exercé par les Services industriels de Genève.
 2 L’approvisionnement et la distribution d’électricité sont un monopole public exercé par les Services industriels de Genève.
-3 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public doté de la personnalité juridique, autonome dans les limites des présentes
+3 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public doté de la personnalité juridique, autonome dans les limites des présentes
 dispositions constitutionnelles et de la loi qui en détermine le statut, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, dans le respect
 de l’article 160E fixant la politique énergétique du canton, ainsi que de traiter les déchets. Les Services industriels ont également pour tâches d’évacuer et de traiter les eaux polluées
 dans le cadre fixé par la loi : cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer
@@ -812,7 +815,7 @@ proportion pour chacune d’elles du chiffre de sa population comparé à celui 
 5 En cas d’augmentation du capital de dotation, il est procédé à sa nouvelle répartition selon les mêmes principes. Toutefois, en ce qui concerne les 15% attribués aux communes
 genevoises autres que la Ville de Genève, les participations ne peuvent être réduites.
 Art. 158B(68) Propriété – Responsabilité
-1 Les Services industriels sont propriétaire des biens et sont titulaires des droits affectés à leur but, sous réserve des terrains de l'usine des Cheneviers, de ceux des installations du
+1 Les Services industriels sont propriétaires des biens et sont titulaires des droits affectés à leur but, sous réserve des terrains de l'usine des Cheneviers, de ceux des installations du
 réseau primaire et de ceux de la station de réalimentation de la nappe du Genevois, qui restent propriété de l'Etat. Ils répondent personnellement et exclusivement de leurs dettes et
 engagements.(118)
 2 En cas de cessation de cette affectation pour cause de dissolution des Services industriels, le produit net de la liquidation revient à l’Etat, à la Ville de Genève et aux autres
@@ -969,9 +972,9 @@ Art. 164 Liberté des cultes
 1 La liberté des cultes est garantie.
 2 L’Etat et les communes ne salarient ni ne subventionnent aucun culte.
 3 Nul ne peut être tenu de contribuer par l’impôt aux dépenses d’un culte.
+
 Art. 165 Organisation des Eglises
 1 Les cultes s’exercent et les Eglises s’organisent en vertu de la liberté de réunion et du droit d’association. Leurs adhérents sont tenus de se conformer aux lois générales ainsi qu’aux
-
 règlements de police sur leur exercice extérieur.
 2 Les Eglises peuvent, en se conformant aux prescriptions du code fédéral des obligations, acquérir la personnalité civile avec toutes les conséquences juridiques qui en découlent.
 Elles peuvent se constituer en fondation.
@@ -1048,9 +1051,9 @@ Art. 176 Congrégations
 1 Aucune corporation, soit congrégation, ne peut s’établir dans le canton, sans l’autorisation du Grand Conseil, qui statue après avoir entendu le préavis du Conseil d’Etat.
 2 Cette autorisation est toujours révocable.
 Art. 177 (96) Banque cantonale de Genève
+
 1 La Banque cantonale de Genève, créée par la fusion de la Caisse d’épargne de la République et canton de Genève, fondée en 1816, et de la Banque hypothécaire du canton de
 Genève, fondée en 1847, est une société anonyme de droit public.
-
 2 La Banque cantonale de Genève a pour but principal de contribuer au développement économique du canton et de la région.
 3 Le canton et les communes détiennent la majorité des voix attachées au capital social de la banque.
 4 La loi et les statuts règlent l’organisation et les activités de la banque.
@@ -1683,6 +1686,8 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 121. n. : 178B
 122. n. : (d. : 174A >> 174B) 174A
 123. n. : 106/1c, 182/5; a. : 106/4, 106/5
+124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5;
+a. : 48/3
 
 21.05.2006
 24.09.2006
@@ -1699,6 +1704,7 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 24.02.2008
 30.11.2008
 08.02.2009
+08.02.2009
 
 —
 05.07.2007
@@ -1707,3 +1713,4 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 01.07.2008
 13.01.2009
 07.03.2009
+01.01.2010
