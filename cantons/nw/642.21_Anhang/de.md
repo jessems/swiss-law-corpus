@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/181376/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/181377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
 
-642.21_Anhang
-PREISKONDITIONEN 2009 – EINSPEISUNG
+642.21_Anhang 1
+PREISKONDITIONEN 2010 – EINSPEISUNG
 Vergütungstarif – Tarif R
 
 Vergütungshöhe Wirkenergie
@@ -34,7 +34,7 @@ Einfachtarif (ET) Rp./kWh
 
 7.0
 
-PREISKONDITIONEN 2009 – ENERGIE
+PREISKONDITIONEN 2010 – ENERGIE
 Energie
 
 Tarif N
@@ -115,20 +115,6 @@ Niedertarif (Rp./kWh)
 
 15%*
 
-Einfachtarif
-
-Doppeltarif
-
-Abgabe in Mittelspannung 30 kV
-Doppeltarif
-
-*
-
-gültig für einen jährlichen Energiebezug = 100'000 kWh < 1'000'000 kWh
-
-PREISKONDITIONEN 2009 – NETZNUTZUNG
-Netznutzung
-
 Tarif N
 
 Tarif L
@@ -181,19 +167,30 @@ Grundpreis (CHF/Monat)
 
 97.00
 
+Einfachtarif
+
+Doppeltarif
+
+Abgabe in Mittelspannung 30 kV
+Doppeltarif
+
+*gültig für einen jährlichen Energiebezug = 100'000 kWh < 1'000'000 kWh
+
+PREISKONDITIONEN 2010 – NETZNUTZUNG
+Netznutzung
+
 Abgabe in Niederspannung 0.4 kV
 Einfach- /Doppeltarif und Leistung
 
 Abgabe in Mittelspannung 30 kV
 Doppeltarif und Leistung
-
 Arbeitspreis Hochtarif (Rp./kWh)
 
 –
 
 –
 
-2.50
+2.90
 
 Arbeitspreis Niedertarif (Rp./kWh)
 
@@ -201,7 +198,7 @@ Arbeitspreis Niedertarif (Rp./kWh)
 
 –
 
-1.70
+2.00
 
 Leistungspreis (CHF/kW/Monat)
 
@@ -225,7 +222,7 @@ Arbeitspreis Hochtarif (Rp./kWh)
 
 –
 
-1.40
+1.90
 
 Arbeitspreis Niedertarif (Rp./kWh)
 
@@ -233,7 +230,7 @@ Arbeitspreis Niedertarif (Rp./kWh)
 
 –
 
-0.70
+0.95
 
 Leistungspreis (CHF/kW/Monat)
 
@@ -251,19 +248,14 @@ Grundpreis (CHF/Monat)
 
 882.00
 
-Abgaben an Kanton Nidwalden
+0.92
+
+0.92
+
+0.92
+
+Systemdienstleistungen swissgrid SDL 0.40
 (Rp./kWh)
-
-0.92
-
-0.92
-
-0.92
-
-Systemdienstleistungen swissgrid
-SDL (Rp./kWh)
-
-0.40
 
 0.40
 
@@ -285,5 +277,12 @@ Blindenergie (Rp./kVarh)
 Abgabe in Hochspannung 50 kV
 
 Zuzügliche Abgaben
+Abgaben an Kanton Nidwalden
+(Rp./kWh)
 
 4.50
+
+Endnoten
+1
+
+Fassung gemäss Beschluss vom 27. August 2009, A 2009, 1725; in Kraft seit 1. Januar 2010
