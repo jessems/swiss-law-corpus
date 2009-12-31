@@ -1,23 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2009"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2010"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/54738/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/54739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-23
+22
 décembre
-2008
+2009
 
 Arrêté
 fixant les normes de classification et le montant des
-subsides en matière d'assurance-maladie obligatoire
-des soins pour l'année 2009
+subsides en matière d'assurance-maladie obligatoire des
+soins pour l'année 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -26,9 +26,8 @@ vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (LILAM
 vu le règlement d’application de la loi d’introduction de la loi fédérale sur
 l’assurance-maladie (RALILAMal), du 31 janvier 19963);
 vu la loi sur les contributions directes (LCdir), du 21 mars 20004);
-vu le préavis de la commission de l'assurance-maladie;
-sur la proposition du conseiller d'Etat, chef du Département de la santé et des
-affaires sociales,
+sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
+des affaires sociales,
 arrête:
 
 Classification
@@ -37,8 +36,8 @@ de référence
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2009 sur la base des données
-disponibles résultant de leur déclaration fiscale 2008.
+classifiées dans le courant de l'année 2010 sur la base des données
+disponibles résultant de leur déclaration fiscale 2009.
 
 Cercle des
 bénéficiaires
@@ -50,28 +49,25 @@ une personne seule et 57.400 francs pour un couple, bénéficient de subsides
 pour le paiement de leurs primes, au sens des articles 9 et 10.
 2
 
-Les limites de revenu déterminant sont augmentées, par enfant mineur à
-charge, d'un supplément de
-– 10.240 francs
-– 9.000 francs
-– 8.600 francs
-– 7.000 francs
-– 6.000 francs
-– 5.000 francs
-b) autres revenus
+Les limites de revenu déterminant par enfant mineur à charge sont identiques
+à l’année 2009 soit:
+– 10.240 francs pour le premier enfant
+– 9.000 francs pour second
+– 8.600 francs pour le troisième
+– 7.000 francs pour le quatrième
+– 6.000 francs pour le cinquième
+– 5.000 francs dès le sixième
 
-pour le premier enfant
-pour le second
-pour le troisième
-pour le quatrième
-pour le cinquième
-dès le sixième.
+b) autres revenus
 
 Art. 3 L’enfant mineur ou le jeune adulte en formation initiale issu d’une
 famille dont le revenu déterminant est au maximum de 11.300 francs plus
 élevé que les limites prévues à l'article 2, est classifié dans la catégorie "OSL"
 (objectif social LAMal).
-FO 2008 No 59
+
+o
+
+FO 2010 N 2
 1)
 RS 832.10
 2)
@@ -86,13 +82,8 @@ RSN 631.0
 821.102
 c) enfant mineur
 
-Art. 4
-ans.
-
-1
-
-Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à 18
-
+Art. 4 1Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à
+18 ans.
 2
 
 La catégorie de classification correspond à celle obtenue par le ou les parents
@@ -109,12 +100,14 @@ définie à l'article 7.
 Le revenu déterminant du ou des parents débiteur(s) de l'obligation d'entretien
 du jeune adulte en formation, augmenté par analogie du supplément prévu à
 l'article 2, alinéa 2, fixe, cas échéant, le droit au subside de la catégorie OSL.
-En concours avec des d'enfants mineurs, le supplément est celui prévu pour
+En concours avec des enfants mineurs, le supplément est celui prévu pour
 l'enfant mineur suivant.
+
 3
 
 Cas échéant, le calcul du revenu déterminant tient compte des éventuels
 revenus et fortune propres du jeune adulte.
+
 4
 
 Le subside correspond à celui prévu pour les "jeunes adultes en formation
@@ -131,14 +124,17 @@ Le revenu déterminant du ou des parents débiteur(s) de l'obligation d'entretie
 de l'adulte en formation initiale, augmenté par analogie du supplément prévu à
 l'article 2, alinéa 2, fixe sa catégorie de classification. En concours avec des
 enfants mineurs, le supplément est celui prévu pour l'enfant mineur suivant.
+
 3
 
 Cas échéant, le calcul du revenu déterminant tient compte des éventuels
 revenus et fortune propres de l'adulte en formation initiale.
+
 4
 
 Le subside correspond à celui prévu pour les "adultes en formation initiale dès
 26 ans".
+
 f) définition de la
 formation
 initiale
@@ -169,10 +165,10 @@ classification
 
 Art. 8 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle
 ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires
-
-821.102
 de subsides sont répartis en fonction de leur revenu déterminant dans l'une
 des catégories de classification.
+
+821.102
 2
 
 La catégorie de classification détermine le montant maximum des subsides,
@@ -235,7 +231,7 @@ dont ils dépendent se situe dans les limites suivantes:
 a) un parent seul avec
 Nombre
 d'enfant(s)
-et/ou Jeune(s)
+et/ou jeune(s)
 adulte(s) en
 formation
 initiale
@@ -277,29 +273,29 @@ Fr.
 84.440.–
 90.440.–
 95.440.–
-104.440.–
+100.440.–
 105.440.–
 110.440.–
 
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
 
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
 
 Limites de revenu déterminant
 
@@ -312,7 +308,7 @@ enfant
 b) un couple avec
 Nombre
 d'enfant(s)
-et/ou Jeune(s)
+et/ou jeune(s)
 adulte(s) en
 formation
 initiale
@@ -360,25 +356,25 @@ Fr.
 124.540.–
 129.540.–
 
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
-43.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
+55.–
 
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
 
 Limites de revenu déterminant
 
@@ -386,18 +382,8 @@ Subside pour
 enfant
 
 Art. 12 1Les montants maximums des subsides, par catégorie, pour la
-franchise annuelle au sens de l'article 103, alinéa 1, OAMal, sont les suivants:
-
-Catégories
-
-1
-2
-3
-4
-5
-OSL
-Aide sociale
-PC AVS/AI
+franchise annuelle au sens de l'article 103, alinéa 1, OAMal5), sont les
+suivants:
 
 Enfants
 (jusqu'à
@@ -405,14 +391,15 @@ Enfants
 
 Jeunes
 adultes en
-Jeunes
 formation
-adultes
 initiale
-actifs (de 19
 (de 19 à
-à 25 ans)
 25 ans)
+
+Jeunes
+adultes
+actifs (de 19
+à 25 ans)
 
 Adultes en
 formation
@@ -433,81 +420,102 @@ Fr.
 
 Fr.
 
+1
+2
+3
+4
+5
+OSL
+Aide sociale
+
 55.–
-43.–
-43.–
-43.–
-43.–
-43.–
-83.–
-83.–
+55.–
+55.–
+55.–
+55.–
+55.–
+88.–
 
-154.–
-154.–
-154.–
-154.–
-154.–
-154.–
-308.–
-308.–
+168.–
+168.–
+168.–
+168.–
+168.–
+168.–
+336.–
 
-167.–
-124.–
-84.–
-44.–
-22.–
-–.–
-308.–
-308.–
+175.–
+130.–
+88.–
+46.–
+23.–
+-.336.–
 
-185.–
-185.–
-185.–
-185.–
-185.–
-185.–
-369.–
-369.–
+191.–
+191.–
+191.–
+191.–
+191.–
+191.–
+382.–
 
-202.–
-152.–
-102.–
-54.–
-27.–
-–.–
-369.–
-369.–
+212.–
+160.–
+107.–
+57.–
+28.–
+-.382.–
+
+PC AVS/AI
+
+88.–
+
+336.–
+
+336.–
+
+382.–
+
+382.–
+
+Catégories
 
 2
 
 Les montants prévus à l'alinéa 1 sont diminués dans la même mesure que les
 réductions accordées par les assureurs en cas de formes particulières
 d'assurances au sens de l'article 62 LAMal.
+
 3
 
 Les primes des assurés bénéficiaires de l'aide sociale matérielle, dépassant le
 montant prévu à l'alinéa 1, sont provisoirement prises en charge intégralement
 jusqu'au terme de résiliation de l'assurance le plus proche, à partir duquel le
 montant maximum prévu est en principe applicable.
+
 4
 
-Pour les cas de rigueur reconnus au sens de l'article 42, alinéa 2, RALILAMal,
+Pour les cas de rigueur reconnus au sens de l'article 42, alinéa 2 RALILAMal,
 le subside correspond à celui prévu pour les adultes en formation initiale.
+
 Revenu
 déterminant
 
 Art. 13 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la déclaration fiscale 2008 et se compose:
+résultant de la déclaration fiscale 2009 et se compose:
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion des valeurs locatives privées (chiffres 4.1 et
 4.2), et sous seules déductions des cotisations AVS/AI/APG/AC versées par
-des assurés sans activité lucrative (chiffre 6.7), des dépenses
-professionnelles liées au revenu d'une activité dépendante principale
-(chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
+5)
 
 4
 
+RS 832.102
+
 821.102
+des assurés sans activité lucrative (chiffre 6.7), des dépenses
+professionnelles liées au revenu d'une activité dépendante principale
+(chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
 des pensions alimentaires versées au conjoint divorcé et/ou pour enfants
 (chiffre 6.10). Les alinéas 3, 4 et 5 du présent article sont réservés;
 b) du dixième de la fortune effective selon le chiffre 6.13 (colonne fortune)
@@ -518,6 +526,7 @@ un couple et 5000 francs par enfant mineur à charge.
 Le revenu effectif des assurés bénéficiant de rentes de vieillesse, de retraite,
 d'invalidité, viagères, d'accident ou de rentes militaires est calculé en prenant
 en compte la totalité des rentes versées.
+
 3
 
 Les loyers, fermages et autres rendements au sens des chiffres 4.1 et 4.2 de
@@ -528,11 +537,13 @@ et d'intérêts passifs (chiffre 6.2) y afférents.
 
 Les pertes commerciales découlant d'une activité indépendante de l'un des
 conjoints ne sont pas déductibles des revenus de l'autre conjoint.
+
 5
 
 Les déductions admises aux chiffres 6.4 et 6.5 de la déclaration fiscale sont
 prises en considération à concurrence des montants effectifs, mais au
 maximum 10.000 francs.
+
 Assurés soumis à
 l'impôt à la source
 
@@ -543,6 +554,7 @@ décision de taxation fiscale définitive de l'année précédente.
 
 Pour le surplus, les dispositions du présent arrêté sont applicables par
 analogie au calcul du revenu déterminant.
+
 Classification des
 jeunes adultes et
 des adultes en
@@ -557,10 +569,12 @@ L’assuré est tenu de déposer, à l'appui de sa demande, tous les justificati
 utiles à établir notamment:
 a) sa formation;
 b) la situation financière de ses parents.
+
 3
 
-En cas de cessation de la formation initiale, l'assuré est tenu d'en informer le
-SAM sans délai afin que la classification soit adaptée en conséquence.
+En cas de cessation de la formation initiale, l'assuré est tenu d'en informer
+l'OCAM sans délai afin que la classification soit adaptée en conséquence.
+
 Classification
 présumée des
 adultes
@@ -579,57 +593,62 @@ classification selon la procédure prévue à l’article 22.
 
 La limite fixée à l'alinéa 1 est augmentée de 3000 francs par enfant mineur à
 charge.
-Dates d'effet de la
-classification
-
-Art. 17 1Lorsque la déclaration fiscale 2008 a été déposée par l'assuré dans
-le délai ordinaire prescrit par le service des contributions, la classification
 
 5
 
 821.102
-prend effet au 1er janvier 2009 si elle est en sa faveur, au 1er du mois suivant si
+Dates d'effet de la
+classification
+
+Art. 17 1Lorsque la déclaration fiscale 2009 a été déposée par l'assuré dans
+le délai ordinaire prescrit par le service des contributions, la classification
+prend effet au 1er janvier 2010 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2008, la classification prend effet au
-1er janvier 2009 si elle est en faveur de l'assuré, au 1er avril 2009 si elle est en
+pour le dépôt de la déclaration fiscale 2009, la classification prend effet au
+1er janvier 2010 si elle est en faveur de l'assuré, au 1er avril 2010 si elle est en
 sa défaveur.
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2008 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2009 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2009. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2010. L'assuré peut
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3, LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2008 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2009 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
 d'office dans la catégorie des personnes non bénéficiaires avec effet au
-1er avril 2009. L'assuré peut demander à bénéficier d'une classification
+1er avril 2010. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3, LILAMal.
-Communication de Art. 18 1Le SAM communique aux assurés de condition indépendante au
+
+Communication de Art. 18 1L'office
+cantonal de l’assurance-maladie (ci-après: OCAM)
 la classification
-sens fiscal leur éventuelle qualité de bénéficiaires potentiels dès que les
+communique aux assurés de condition indépendante au sens fiscal leur
 annuelle
-données déterminantes résultant de leur déclaration fiscale 2008 sont établies.
+éventuelle qualité de bénéficiaires potentiels dès que les données
 a) assurés
+déterminantes résultant de leur déclaration fiscale 2009 sont établies.
 indépendants
 2
 
 Une liste de mutations est adressée à l’assureur conventionné dès que la
-demande prévue à l’article 33a, alinéa 3, RALILAMal est déposée.
+demande prévue à l’article 33a alinéa 3 RALILAMal est déposée.
+
 3
 
 L'assuré qui n'agit pas dans le délai de l'alinéa 2 reste "non-bénéficiaire" pour
 toute l'année courante.
+
 b) autres assurés
 
-Art. 19 1Le SAM communique aux assurés bénéficiaires leur classification
-dès que les données déterminantes résultant de leur déclaration fiscale 2008
+Art. 19 1L'OCAM communique aux assurés bénéficiaires leur classification
+dès que les données déterminantes résultant de leur déclaration fiscale 2009
 sont établies.
 2
 
@@ -639,56 +658,57 @@ Comparaison et
 restitution de
 subside
 
-Art. 20 1Le SAM procède, sur la base des données de la taxation définitive
-2008 rendue par le service des contributions dès l'année 2009, à une
+Art. 20 1L'OCAM procède, sur la base des données de la taxation définitive
+2009 rendue par le service des contributions dès l'année 2010, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2008 (déclaration 2007) et le droit
-résultant des données de la taxation définitive valable pour l'année 2008.
+données de la déclaration fiscale remplie en 2009 (déclaration 2008) et le droit
+résultant des données de la taxation définitive valable pour l'année 2009.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
-dépasse 20%, le SAM peut exiger la restitution du subside indu.
+dépasse 20%, l'OCAM peut exiger la restitution du subside indu.
+
 Dérogation aux
 critères fiscaux
 
-Art. 21 Lors d'une révision de classification, le SAM peut déroger aux critères
+Art. 21 Lors d'une révision de classification, l'OCAM peut déroger aux critères
 fiscaux lorsque leur application conduirait à une classification manifestement
 inéquitable.
 
 Formule
 
 Art. 22 1La demande de révision de la classification doit être présentée au
-moyen de la formule officielle éditée par le SAM.
-2
-
-Cette formule doit être remplie, datée, signée, indiquer ses motifs et être
-accompagnée de toutes pièces justificatives utiles.
+moyen de la formule officielle éditée par l'OCAM.
 
 6
 
 821.102
+2
+
+Cette formule doit être remplie, datée, signée, indiquer ses motifs et être
+accompagnée de toutes pièces justificatives utiles.
 Abrogation
 
 Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins, du 19 décembre 20075),
-est abrogé dès l'entrée en vigueur du présent arrêté.
+en matière d'assurance-maladie obligatoire des soins, du 23 décembre 2008
+est abrogé6).
 
 Entrée en vigueur
 et publication
 
-Art. 24 1Le présent arrêté, qui annule et remplace l'arrêté fixant les normes
-de classification et le montant des subsides en matière d'assurance-maladie
-obligatoire des soins pour l'année 2009, du 15 décembre 20086), entre en
-vigueur avec effet au 1er janvier 2009.
+Art. 24
+
+1
+
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2010.
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
 6)
 
-FO 2007 N° 97
-FO 2008 N° 57
+FO 2008 N° 59
 
 7
