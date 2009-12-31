@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20080401-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über eine leistungsabhängige Schwerverkehrsabgabe
 (Schwerverkehrsabgabeverordnung, SVAV)
-vom 6. März 2000 (Stand am 1. April 2008)
+vom 6. März 2000 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Schwerverkehrsabgabegesetz vom 19. Dezember 19971 (SVAG)
@@ -116,7 +116,8 @@ Ausnahmen von der Abgabepflicht
 a.
 
 Militärfahrzeuge, die für die Armee gekauft, gemietet oder requiriert worden
-sind und mit Militärkontrollschildern oder mit Zivilkontrollschildern und einem Aufkleber M+ verkehren;
+sind und mit Militärkontrollschildern oder mit Zivilkontrollschildern und
+einem Aufkleber M+ verkehren;
 
 b.5 Fahrzeuge der Polizei, der Feuer-, Öl- und Chemiewehr, des Zivilschutzes
 sowie Ambulanzen;
@@ -273,12 +274,13 @@ Steuern
 Franken
 
 a.
-b.
 
 Lieferwagen, Personenwagen, Kleinbusse und Wohnmotorwagen
 mit einer Anhängelast von mehr als 3,5 t pro 100 kg Anhängelast
 
 22
+
+b.
 
 Motorkarren, Traktoren sowie Motorfahrzeuge für den Sachentransport mit einer Höchstgeschwindigkeit bis 45 km/h mit einer
 Anhängelast von mehr als 3,5 t pro 100 kg Anhängelast14
@@ -311,7 +313,8 @@ a.
 die Zollverwaltung für:
 1. Fahrzeuge des Bundes,
 2. der leistungsabhängigen Abgabeerhebung unterliegende inländische
-Fahrzeuge, soweit es sich um die Veranlagung und den Bezug der Abgabe handelt,
+Fahrzeuge, soweit es sich um die Veranlagung und den Bezug der
+Abgabe handelt,
 3. ausländische Fahrzeuge, einschliesslich der Nachbelastung der Abgabe
 für provisorisch immatrikulierte Fahrzeuge nach Artikel 4 Absatz 3;
 
@@ -371,7 +374,8 @@ für die Fahrten im Vor- und Nachlauf des UKV von der Zollverwaltung auf Antrag
 eine Rückerstattung.
 2 Pro Ladebehälter oder Sattelanhänger, der von der Strasse auf die Bahn oder das
 
-Schiff oder von der Bahn oder dem Schiff auf die Strasse umgeschlagen wird, beträgt die Rückerstattung:
+Schiff oder von der Bahn oder dem Schiff auf die Strasse umgeschlagen wird,
+beträgt die Rückerstattung:
 Franken
 
 a.
@@ -579,9 +583,11 @@ Ausrüstung
 Messgerät ermittelt. Dieses besteht aus dem im Fahrzeug eingebauten Fahrtschreiber
 bzw. Wegimpulsaufnehmer sowie einem Erfassungsgerät, das die massgebende
 Fahrleistung ermittelt und registriert. Dieses muss den Anforderungen der Messmittelverordnung vom 15. Februar 200626 genügen.27
-2 Die zulässigen Fehlergrenzen für den Fahrtschreiber richten sich nach den Be-
+2 Die
 
-stimmungen über den Einbau von Fahrtschreibern (Art. 100 Abs. 2 VTS28).
+zulässigen Fehlergrenzen für den Fahrtschreiber richten sich nach den
+Bestimmungen über den Einbau von Fahrtschreibern (Art. 100 Abs. 2 VTS28).
+
 3 Mit dem Erfassungsgerät sind auf Kosten der Halterin oder des Halters folgende
 
 im Inland immatrikulierte (inländische) Fahrzeuge auszurüsten:
@@ -604,9 +610,7 @@ rium ausnehmen.
 
 sen mit einem von der Zollverwaltung zugelassenen, funktionstüchtigen elektronischen Identifikationsmittel ausgerüstet werden. Die Zollverwaltung entscheidet über
 Ausnahmen.
-7 Motorfahrzeuge, die nicht der Abgabe unterliegen, können auf Antrag der Halterin
 
-oder des Halters mit dem elektronischen Identifikationsmittel ausgerüstet werden.
 25
 26
 27
@@ -624,6 +628,9 @@ Schwerverkehrsabgabeverordnung
 
 641.811
 
+7 Motorfahrzeuge, die nicht der Abgabe unterliegen, können auf Antrag der Halterin
+
+oder des Halters mit dem elektronischen Identifikationsmittel ausgerüstet werden.
 Das EFD kann das Identifikationsmittel für weitere Fahrzeugkategorien vorschreiben.
 Art. 15a29
 
@@ -669,7 +676,8 @@ sungsgerät ausgerüstet, so verweigert die kantonale Vollzugsbehörde die Zulas
 des betreffenden Motorfahrzeugs.
 6 Auf Messgeräte für die Abgabeerhebung nach Artikel 15 Absatz 1 sind die Straf-
 
-bestimmungen des Bundesgesetzes vom 9. Juni 197731 über das Messwesen anwendbar.
+bestimmungen des Bundesgesetzes vom 9. Juni 197731 über das Messwesen
+anwendbar.
 
 29
 30
@@ -696,7 +704,8 @@ der Fahrzeugführer alle erforderlichen Angaben am Erfassungsgerät deklarieren.
 
 landwirtschaftlichen Anhänger stellt die Zollverwaltung eine Chipkarte aus, die alle
 für die Erfassung erforderlichen Daten enthält. Für landwirtschaftliche Anhänger
-sowie Anhänger mit einem Gesamtgewicht bis 3,5 t wird die Chipkarte nur in besonderen Fällen oder auf Antrag der Halterin oder des Halters ausgestellt.
+sowie Anhänger mit einem Gesamtgewicht bis 3,5 t wird die Chipkarte nur in
+besonderen Fällen oder auf Antrag der Halterin oder des Halters ausgestellt.
 3 Die Abgabe für mitgeführte Anhänger ist von der Halterin oder vom Halter des
 
 Zugfahrzeugs zu deklarieren und zu bezahlen.
@@ -782,7 +791,8 @@ Abgabe erforderlichen Angaben innerhalb von 20 Tagen nach Ablauf der Abgabeperio
 2 Für Motorfahrzeuge mit Erfassungsgerät sind die durch dieses Gerät ermittelten
 
 Kilometer massgebend. Sind Fehlermeldungen aufgetreten oder sind nach Auffassung der abgabepflichtigen Person die Daten des Erfassungsgeräts aus anderen
-Gründen falsch, so muss sie dies mit der Deklaration schriftlich mitteilen und begründen.
+Gründen falsch, so muss sie dies mit der Deklaration schriftlich mitteilen und
+begründen.
 3 Für Motorfahrzeuge ohne Erfassungsgerät sind die Angaben des Fahrtschreibers
 
 massgebend.
@@ -865,9 +875,9 @@ ausgerüstet werden.
 von der Zollverwaltung abgegebenen Chipkarte sofort nach Erhalt, jedoch spätestens
 vor der nächsten Einfahrt in die Schweiz initialisieren oder initialisieren lassen. Auf
 Antrag kann die Zollverwaltung eine Chipkarte für den Anhänger ausstellen.
-3 Im Übrigen gelten die Artikel 15–19, 21, 22 Absatz 2, 23 Absatz 3 sowie 25 Ab-
+3 Im Übrigen gelten die Artikel 15–19, 21, 22 Absatz 2, 23 Absatz 3 sowie 25
 
-satz 1.
+Absatz 1.
 4 Für Motorfahrzeuge, deren Erfassungsgerät bei der Einfahrt in die Schweiz defekt
 
 ist, gelten die Artikel 27 und 28.
@@ -896,9 +906,9 @@ Art. 28
 
 Anhänger an Zugfahrzeugen ohne Erfassungsgerät
 
-1 Führen Zugfahrzeuge ohne Erfassungsgerät Anhänger mit, so gilt das Gesamtge-
+1 Führen Zugfahrzeuge ohne Erfassungsgerät Anhänger mit, so gilt das Gesamt-
 
-wicht der Fahrzeugkombination bei der Ein- bzw. Wiederausfahrt für die ganze
+gewicht der Fahrzeugkombination bei der Ein- bzw. Wiederausfahrt für die ganze
 Fahrt im Inland als massgebendes Gewicht.
 2 Wird während des Aufenthalts im Inland ein Anhänger an-, ab- oder umgekuppelt,
 
@@ -932,9 +942,10 @@ Art. 30
 
 Allgemeines
 
-1 Die Abgabeperiode für inländische Fahrzeuge, die der pauschalen Abgabeerhe-
+1 Die
 
-bung unterliegen, ist das Kalenderjahr.
+Abgabeperiode für inländische Fahrzeuge, die der pauschalen Abgabeerhebung unterliegen, ist das Kalenderjahr.
+
 2 Die Abgabe ist im Voraus zahlbar. Sie wird mit der amtlichen Zulassung oder zu
 
 Jahresbeginn fällig.
@@ -973,10 +984,11 @@ Rückerstattung für Auslandfahrten
 
 Halterin oder der Halter Anspruch auf die Rückerstattung von 1/360 der Jahresabgabe. Für Tage, an denen das Fahrzeug im Ausland und in der Schweiz verkehrt,
 besteht Anspruch auf den halben Rückerstattungsbetrag.
-2 Rückerstattungsgesuche sind innerhalb eines Jahres nach Ablauf der Abgabeperi-
+2 Rückerstattungsgesuche
 
-ode mit den entsprechenden Fahrtenkontrollen der Zollverwaltung einzureichen.
+sind innerhalb eines Jahres nach Ablauf der Abgabeperiode mit den entsprechenden Fahrtenkontrollen der Zollverwaltung einzureichen.
 Diese kann weitere Beweismittel verlangen.
+
 3 Beträge unter 50 Franken je Gesuch werden nicht zurückerstattet.
 
 2. Abschnitt: Ausländische Fahrzeuge
@@ -1178,19 +1190,19 @@ Art. 38
 
 Verteilung des Anteils der Kantone
 
-1 20 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit
+1 10 Prozent des Kantonsanteils werden nach Massgabe von Artikel 14 Absatz 1 des
 
-Berg- und Randgebieten verteilt.
-2 Zu den Berg- und Randgebieten gehören die Berggebiete nach dem Bundesgesetz
+Infrastrukturfondsgesetzes vom 6. Oktober 200643 verteilt.44
+2 13,5 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit
 
-vom 21. März 199743 über Investitionshilfe für Berggebiete, einschliesslich der
-Regionen Davos und Oberengadin.
-3 Die verbleibenden 80 Prozent des Kantonsanteils werden nach dem Verteilungs-
+Berg- und Randgebieten verteilt. Als Berg- und Randgebiete gelten die Regionen
+nach Anhang 2.45
+3 Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungs-
 
-schlüssel in Artikel 40 auf alle Kantone verteilt.
+schlüssel in Artikel 40 auf alle Kantone verteilt.46
 4 Die Verteilung und Verwendung der Mittel, die den Kantonen aus der Erhöhung
 
-der Abgabe ab 2008 zusätzlich zustehen, richtet sich nach Artikel 14 des Infrastrukturfondsgesetzes vom 6. Oktober 200644.45
+der Abgabe ab 2008 zusätzlich zustehen, richtet sich nach Artikel 14 des Infrastrukturfondsgesetzes vom 6. Oktober 200647.48
 Art. 39
 
 Verteilung auf Kantone mit Berg- und Randgebieten
@@ -1210,33 +1222,40 @@ c.
 des Strassengütertransportgewerbes in Berg- und Randgebieten.
 
 2 Alle drei Indikatoren werden gleich gewichtet.
-3 Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem
-
-Modell in Anhang 2.46
-
 43
 44
 45
 46
+47
+48
 
-SR 901.1
+SR 725.13
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
 SR 725.13
 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
-Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 769).
 
 17
 
 641.811
-Art. 40
 
 Steuern
+
+3 Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem
+
+Modell in Anhang 3.49
+Art. 40
 
 Verteilungsschlüssel für den verbleibenden Anteil
 
 1 Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese ver-
 
-teilt (vgl. Berechnungsmodell Anhang 3):
+teilt (vgl. Berechnungsmodell Anhang 4):50
 a.
 
 20 Prozent nach Strassenlänge:
@@ -1265,30 +1284,36 @@ keine Hauptstrassen ablösen;
 b.
 
 das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November
-200747 über die Verwendung der zweckgebundenen Mineralölsteuer
+200751 über die Verwendung der zweckgebundenen Mineralölsteuer
 (MinVV);
 
 c.
 
 die Kantonsstrassen, abzüglich der Hauptstrassen und der geplanten Nationalstrassen, die Hauptstrassen ablösen, sowie die übrigen dem Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für
-Statistik.48
+Statistik.52
 
-3 Bezüglich der Strassenlasten gilt Artikel 30 MinVV.49
+3 Bezüglich der Strassenlasten gilt Artikel 30 MinVV.53
 4 Massgebend für die Zahl der Wohnbevölkerung ist die letzte Erhebung über die
 
-mittlere Wohnbevölkerung.50
+mittlere Wohnbevölkerung.54
 5 Massgebend für die steuerliche Belastung des Motorfahrzeugverkehrs durch die
 
-Kantone ist der Totalindex der Motorfahrzeugsteuern. Die Eidgenössische Steuerverwaltung ermittelt diese Indexzahl jährlich.51
+Kantone ist der Totalindex der Motorfahrzeugsteuern. Die Eidgenössische Steuerverwaltung ermittelt diese Indexzahl jährlich.55
 
-47
-48
 49
 50
 51
+52
+53
+54
+55
 
 18
 
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
 SR 725.116.21
 Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (SR 725.116.21).
 Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (SR 725.116.21).
@@ -1307,7 +1332,8 @@ Vorgehen
 1 Die Vollzugsbehörden können Kontrollen durchführen, namentlich bei Personen,
 
 die infolge ihrer Tätigkeit für die Veranlagung der Abgabe wesentliche Unterlagen
-besitzen oder ausstellen oder die sonstwie am Vollzug mitwirken. Sofern die Umstände es erlauben, sind Betriebskontrollen während der Geschäftszeiten durchzuführen.
+besitzen oder ausstellen oder die sonstwie am Vollzug mitwirken. Sofern die
+Umstände es erlauben, sind Betriebskontrollen während der Geschäftszeiten durchzuführen.
 2 Die
 
 Vollzugsbehörden können zur Durchführung von Kontrollen Grundstücke
@@ -1417,12 +1443,12 @@ die abgabepflichtige Person mit der Zahlung der Abgabe in Verzug ist.
 2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
 zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom
-11. April 188952 über Schuldbetreibung und Konkurs.
+11. April 188956 über Schuldbetreibung und Konkurs.
 3 Die Beschwerde gegen Sicherstellungsverfügungen richtet sich nach Artikel 23
 
 SVAG. Sie hat keine aufschiebende Wirkung.
 
-52
+56
 
 20
 
@@ -1456,13 +1482,13 @@ die Weiterfahrt mit dem Fahrzeug verweigern; oder
 b.
 
 das Fahrzeug beschlagnahmen, soweit dies unter den gegebenen Umständen
-verhältnismässig ist.53
+verhältnismässig ist.57
 
 2 Wird die Abgabe für ein ausländisches Fahrzeug nicht bezahlt, so verweigert die
 
 Zollverwaltung die Weiterfahrt. Sie kann das Fahrzeug beschlagnahmen, soweit dies
 unter den gegebenen Umständen verhältnismässig ist.
-Art. 50a54
+Art. 50a58
 
 Verweigerung und Entzug von Fahrzeugausweis und
 Kontrollschildern
@@ -1482,7 +1508,7 @@ Art. 51
 Revision
 
 Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den
-Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196855.
+Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196859.
 Art. 52
 
 Erlass der Abgabe
@@ -1490,9 +1516,9 @@ Erlass der Abgabe
 1 Mit dem Erlassgesuch müssen der zuständigen Vollzugsbehörde sämtliche zur
 
 Beurteilung erforderlichen Unterlagen vorgelegt werden.
-53
-54
-55
+57
+58
+59
 
 Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 769).
 Eingefügt durch Ziff. I der V vom 7. März 2008 (AS 2008 769).
@@ -1568,18 +1594,18 @@ Aufbewahrungspflicht
 Die Vollzugsbehörden müssen die erhobenen Daten während des laufenden Jahres
 und weiterer fünf Jahre unverändert lesbar machen können. Nach Ablauf der Frist
 werden die Daten vernichtet bzw. im Bundesarchiv aufbewahrt.
-Art. 57
-
-Zugriff auf Daten
-
-Die Halterin oder der Halter hat Zugriff auf die vom Erfassungsgerät aufgezeichneten Daten. Davon ausgenommen sind diejenigen Daten, welche ausschliesslich den
 
 22
 
 Schwerverkehrsabgabeverordnung
 
+Art. 57
+
 641.811
 
+Zugriff auf Daten
+
+Die Halterin oder der Halter hat Zugriff auf die vom Erfassungsgerät aufgezeichneten Daten. Davon ausgenommen sind diejenigen Daten, welche ausschliesslich den
 Vollzugsbehörden bei der Bekämpfung des Missbrauchs der Schwerverkehrsabgabegesetzgebung dienen.
 
 4. Abschnitt: Aufhebung und Änderung bisherigen Rechts
@@ -1590,38 +1616,37 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 199956 über den Einbau von Geräten für
+die Verordnung vom 23. Dezember 199960 über den Einbau von Geräten für
 den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000;
 
 b.
 
-die Verordnung vom 25. Juni 199757 über die Umladestationen des kombinierten Verkehrs.
+die Verordnung vom 25. Juni 199761 über die Umladestationen des kombinierten Verkehrs.
 
 Art. 59
 
 Änderung bisherigen Rechts
 
-1. Die Verkehrsregelnverordnung vom 13. November 196258 wird wie folgt
+1. Die Verkehrsregelnverordnung vom 13. November 196262 wird wie folgt
 geändert:
 Art. 83
-...
-2. Die Verordnung vom 22. August 198459 über die Gebühren der Zollverwaltung
+…
+2. Die Verordnung vom 22. August 198463 über die Gebühren der Zollverwaltung
 wird wie folgt geändert:
 Anhang Ziffer 93
-...
+…
 Die Ziffern 93–983 werden neu zu Ziffern 94–993
-3. Die Verordnung vom 27. Oktober 197660 über die Zulassung von Personen und
+3. Die Verordnung vom 27. Oktober 197664 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 115 Abs. 1 Bst. d
-...
+…
 Art. 150 Abs. 8
-...
-
-56
-57
-58
-59
+…
 60
+61
+62
+63
+64
 
 [AS 2000 341 937]
 [AS 1997 1633, 1998 1648 2051]
@@ -1643,35 +1668,36 @@ Zollausschlussgebiet Samnaun
 Inländische und ausländische Fahrzeuge, die der leistungsabhängigen Abgabeerhebung unterliegen, sowie vom Ausland direkt in die Talschaften Samnaun und
 Sampuoir einfahrende ausländische Fahrzeuge, die der pauschalen Abgabeerhebung
 unterliegen, sind bis zur Eröffnung eines Zollamts auf dem Gebiet dieser Talschaften von der Schwerverkehrsabgabe ausgenommen.
-Art. 6161
+Art. 6165
 
 Verwendung des Erfassungsgeräts
 
 Die von der Oberzolldirektion kostenlos abgegebenen Erfassungsgeräte dürfen
 weder verschenkt noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit Busse bis 5000 Franken geahndet.
-Art. 6262
-Art. 62a63
+Art. 6266
+Art. 62a67
 
 Fahrzeuge der Abgabekategorie 2
 
 Fahrzeuge der Abgabekategorie 2 (EURO 3) werden bis zum 31. Dezember 2008
 zum Tarif der Abgabekategorie 3 veranlagt.
-Art. 62b64
+Art. 62b68
 
 Solidarhaftung
 
 Die Solidarhaftung der Eigentümerin oder des Eigentümers, der Vermieterin oder
-des Vermieters, der Leasinggeberin oder des Leasinggebers nach Artikel 36 Absatz 1bis gilt nur für Verträge, die nach Inkrafttreten der Änderung vom 7. März 2008
-dieser Verordnung abgeschlossen worden sind.
+des Vermieters, der Leasinggeberin oder des Leasinggebers nach Artikel 36
+Absatz 1bis gilt nur für Verträge, die nach Inkrafttreten der Änderung vom 7. März
+2008 dieser Verordnung abgeschlossen worden sind.
 
 6. Abschnitt: Inkrafttreten
 Art. 63
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-61
-62
-63
-64
+65
+66
+67
+68
 
 24
 
@@ -1686,7 +1712,7 @@ Eingefügt durch Ziff I der V vom 7. März 2008 (AS 2008 769 1653).
 Schwerverkehrsabgabeverordnung
 
 641.811
-Anhang 165
+Anhang 169
 (Art. 14)
 
 Abgabekategorien
@@ -1696,12 +1722,12 @@ Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der Abgabekat
 Abgabekategorie 2 (EURO 3):
 Abgasvorschriften
 
-– Richtlinie 88/77/EWG66 in der Fassung der Richtlinie 1999/96/EG Grenzwerte
+– Richtlinie 88/77/EWG70 in der Fassung der Richtlinie 1999/96/EG Grenzwerte
 Zeile A oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile A
 (inkl. Gasmotoren)
 – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte
 Zeile A
-– ECE-Reglement Nr. 4967 Änderung 03 Grenzwerte Zeile A oder Änderung 04
+– ECE-Reglement Nr. 4971 Änderung 03 Grenzwerte Zeile A oder Änderung 04
 Grenzwerte Zeile A (inkl. Gasmotoren)
 – ECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
 Abgabekategorie 3 (EURO 4, 5 oder später):
@@ -1718,10 +1744,10 @@ oder Änderung 04 Grenzwerte Zeile B1 (inkl. Gasmotoren) oder Änderung 05
 Grenzwerte Zeile B1
 – ECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
 
-65
-66
+69
+70
 
-67
+71
 
 Fassung gemäss Ziff. II der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
@@ -1769,20 +1795,355 @@ Zeile B1
 
 Schwerverkehrsabgabeverordnung
 
-Anhang 2
-(Art. 39, Abs. 3)
+Anhang 272
+(Art. 38 Abs. 2)
 
-Kantonsanteile an der leistungsabhängigen
-Schwerverkehrsabgabe
-Berechnungsmodell für den Vorabanteil (20 %)
+Zugehörigkeit der Gemeinden zum Berg- und Randgebiet
+(Berechnungen zum LSVA-Verteilschlüssel basierend auf regional aggregierten
+Daten)
+Code
+
+Vorabanteilsberechtige Region
+
+Anzahl
+Gemeinden
+
+Gemeindenummern
+
+1
+
+Erlach-Seeland
+
+32
+
+2
+3
+
+Biel/Bienne
+Jura bernois
+
+25
+40
+
+4
+5
+6
+7
+8
+9
+10
+
+Oberes Emmental
+Schwarzwasser
+Thun
+Saanen-Obersimmental
+Kandertal
+Oberland-Ost
+Willisau
+
+10
+11
+40
+7
+5
+29
+28
+
+11
+12
+13
+
+Entlebuch
+Uri
+Innerschwyz
+
+8
+20
+16
+
+14
+15
+16
+17
+
+Einsiedeln
+Sarneraatal
+Nidwalden
+Glarner Hinterland
+
+7
+6
+12
+17
+
+18
+19
+20
+
+La Gruyère
+Sense
+Glâne-Veveyse
+
+40
+19
+58
+
+21
+22
+23
+24
+25
+
+Thal
+Appenzell A.Rh.
+Appenzell I.Rh.
+Sarganserland
+Toggenburg
+
+9
+21
+5
+13
+17
+
+301–306, 308–312, 382, 384–386, 394,
+491–502, 548, 734, 754–755
+371–372, 392, 731–733, 735–753
+431, 433, 436, 438–440, 442, 444, 447,
+681–684, 687, 690–692, 694, 696–697,
+699–704, 706–715, 721–725
+613, 901–909
+357, 851–854, 864, 877, 879–880, 882, 887
+562, 566, 761–769, 871, 885, 921–947
+791–794, 841–843
+561, 563–565, 567
+571–582, 584–594, 781–786
+1009, 1083, 1086, 1098, 1107, 1121–1124,
+1126–1133, 1135–1138, 1143–1146,
+1148–1150
+1001–1008
+1201–1220
+1056, 1068–1069, 1311, 1331, 1362–1367,
+1369, 1371–1374
+1301, 1343, 1348, 1361, 1368, 1370, 1375
+1401, 1403–1407
+1402, 1501–1511
+1601, 1603–1606, 1610–1616, 1621,
+1626–1629
+2121–2156, 2158–2161
+2291–2296, 2298–2310
+2061–2072, 2074–2075, 2077, 2079,
+2081–2083, 2085–2097, 2099–2103, 2105,
+2107–2113, 2321–2333, 2335–2336
+2421–2429
+3001–3007, 3021–3025, 3031–3038, 3111
+3101–3105
+1608, 1618, 1624, 3291–3298, 3311, 3316
+3351–3352, 3354–3357, 3371–3377, 3391,
+
+72
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+
+27
+
+641.811
+
+Steuern
+
+Code
+
+Vorabanteilsberechtige Region
+
+Anzahl
+Gemeinden
+
+26
+
+Prättigau
+
+15
+
+27
+28
+29
+
+Davos
+Schanfigg
+Mittelbünden
+
+1
+12
+25
+
+30
+
+Viamala
+
+41
+
+31
+
+Surselva
+
+48
+
+32
+
+Engiadina bassa
+
+18
+
+33
+34
+
+Oberengadin
+Mesolcina
+
+18
+17
+
+35
+
+Tre Valli
+
+47
+
+36
+
+Locarno
+
+63
+
+37
+38
+39
+40
+41
+
+Aigle
+Pays-d’Enhaut
+Yverdon
+La Vallée
+Goms
+
+15
+3
+61
+5
+21
+
+42
+
+Brig
+
+16
+
+43
+44
+45
+46
+
+Visp
+Leuk
+Sierre
+Sion
+
+32
+15
+19
+21
+
+47
+
+Martigny
+
+22
+
+48
+49
+
+Monthey
+La Chaux-de-Fonds
+
+14
+19
+
+50
+51
+
+Val-de-Travers
+Jura
+
+11
+83
+
+28
+
+Gemeindenummern
+
+3394, 3403, 3406
+3861–3863, 3871, 3881–3883, 3891–3893,
+3961, 3962, 3971–3973
+3851
+3914–3915, 3921–3930
+3501–3502, 3504–3506, 3511–3515,
+3521–3523, 3531–3534, 3536, 3538–3541,
+3911–3913
+3503, 3631–3642, 3661–3670, 3681,
+3691–3695, 3701–3712
+3571–3584, 3586–3587, 3591–3596,
+3598–3606, 3611–3616, 3651–3652, 3732,
+3734, 3981–3987
+3741–3746, 3751–3753, 3761–3763,
+3841–3846
+3551, 3561, 3771, 3773–3776, 3781–3791
+3801, 3803–3806, 3808, 3810–3811,
+3821–3823, 3831–3836
+5006, 5012, 5015, 5031–5047, 5061–5081,
+5281–5286
+5091–5099, 5102, 5104–5123, 5125,
+5127–5136, 5301–5322
+5401–5415
+5841–5843
+5551–5570, 5745, 5766, 5901–5939
+5744, 5764, 5871–5873
+6051–6052, 6054–6067, 6070–6071, 6073,
+6177–6178
+6001–6002, 6006–6011, 6171–6176,
+6179–6180
+6004, 6191–6202, 6281–6283, 6285–6300
+6101–6105, 6107, 6109–6117
+6231–6235, 6237–6245, 6247–6251
+6021–6025, 6081–6089, 6246, 6261,
+6263–6267
+6031–6036, 6131–6137, 6139–6142,
+6211–6212, 6214, 6218–6219
+6151–6159, 6213, 6215–6217, 6220
+432, 434–435, 437, 441, 443, 445–446, 448,
+6421–6423, 6431–6437
+6501–6511
+6701–6728, 6741–6759, 6771–6806
+
+641.811
+
+Schwerverkehrsabgabeverordnung
+
+Anhang 373
+(Art. 39 Abs. 3)
+
+Kantonsanteile
+an der leistungsabhängigen Schwerverkehrsabgabe
+Berechnungsmodell für den Vorabanteil (13,5 %)
 Berg- und Randgebiete
-Vorabanteil (20 %)
+Vorabanteil (13,5 %)
+
 Gewichtetes Mittel
-(in Prozent)
-
 in 1000 Fr.
+(in Prozent) (Beispielrechnung)
 
-in Fr./E.
+in Fr./E. *
 
 ZH
 BE
@@ -1812,136 +2173,104 @@ GE
 JU
 
 0,0
-18,4
-4,2
+24,0
+1,6
+0,7
+1,2
+0,4
+0,5
+0,1
+0,0
 1,7
-2,6
 0,2
+0,0
+0,0
+0,0
 0,4
-0,4
+0,2
+1,1
+21,6
 0,0
-2,1
-0,6
 0,0
-0,0
+9,6
+3,5
+30,5
+1,5
 0,0
 1,2
-0,5
-2,9
-26,2
-0,0
-0,0
-5,6
-4,2
-25,0
-0,9
-0,0
-2,9
 
-–
-3 680
-840
-340
-520
-40
-80
-80
-–
-420
-120
-–
-–
-–
-240
-100
-580
-5 240
-–
-–
-1 120
-840
-5 000
-180
-580
+0
+3 240
+216
+94,5
+162
+54
+67,5
+13,5
+0
+229,5
+27
+0
+0
+0
+54
+27
+148,5
+2916
+0
+0
+1296
+472,5
+4 117,5
+202,5
+0
+162
 
-–
-4
-2
-10
-4
+0
+3
+1
+3
 1
 2
 2
-–
+0
+0
+1
+0
+0
+0
+0
+1
 2
-1
-–
-–
-–
-4
-7
-1
-28
-–
-–
+0
+16
+0
+0
 4
 1
-19
+15
 1
-9
+0
+2
 
 Total
 
-100,0
+100
 
-20 000
+13 500
 
-3
+55
 
-27
+73
 
-641.811
-
-Steuern
-
-Für die Berechnung der besonderen Betroffenheit von Bevölkerung und Wirtschaft
-in Berg- und Randgebieten (Art. 39) sind folgende drei Sammelindikatoren massgebend, die für jede Region ermittelt werden:
-I. Sammelindikator Bevölkerung:
-
-Summe der Teilindikatoren Treibstoffe sowie
-Heizöl. Die regionalen Teilindikatoren
-ergeben sich aus dem Produkt, das gebildet
-wird aus den spezifischen Transportdistanzen,
-dem Grad der Nicht-Erreichbarkeit mit
-40t-Fahrzeugen, dem Anteil am Haushaltsbudget und der Einwohnerzahl.
-
-II. Sammelindikator Wirtschaft
-
-Summe der Teilindikatoren Steine und Erden/
-Bauhauptgewerbe, Holzverarbeitung sowie
-Papierherstellung und –verarbeitung. Die
-regionalen Teilindikatoren ergeben sich aus
-dem Produkt, das gebildet wird aus den
-spezifischen Transportdistanzen, dem Grad der
-Nicht-Erreichbarkeit mit 40t-Fahrzeugen, der
-direkten Strassentransportintensität und der
-Anzahl Arbeitsplätze in der entsprechenden
-Branche.
-
-III. Sammelindikator
-Strassengütertransportgewerbe
-
-Der Indikator ergibt sich aus dem Produkt, das
-gebildet wird aus dem Grad der Nicht-Erreichbarkeit mit 40t-Fahrzeugen und der Anzahl
-Arbeitsplätze im Strassengütertransportgewerbe.
-
-Für die Ermittlung der kantonalen Punktewerte der drei Sammelindikatoren werden
-nur die Punktewerte derjenigen Regionen berücksichtigt, die nach Artikel 38 Absatz 2 zu den Berg- und Randgebieten gehören. Aus diesen Werten wird der prozentuale Anteil der einzelnen Kantone am Total jedes Sammelindikators berechnet.
-Der Verteilungsschlüssel ergibt sich aus dem Mittel der Prozentwerte. Die Indikatoren werden alle gleich gewichtet.
-
-28
+Fassung gemäss Ziff. II Abs. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333). Vormals: Anhang 2.
 
 29
+
+30
+
+74
 
 ZH
 BE
@@ -1954,485 +2283,287 @@ GL
 ZG
 FR
 SO
-BS
-BL
-SH
-AR
-AI
-SG
-GR
-AG
 
-199
-525
-130
-165
-123
-42
-37
-55
-31
-141
-68
-13
-75
-36
-42
-14
-273
-624
-206
-
-384
-1012
-251
-318
-237
-81
-71
-106
-60
-272
-131
-25
-145
-69
-81
-27
-526
-1203
-397
-
-7 020
-11 259
-3 100
-203
-766
-475
-201
-358
-530
-3 272
-2 428
-362
-1 977
-1 577
-392
-125
-2 640
-3 053
-5 379
-
-839
-1345
-370
-24
-92
-57
-24
-43
-63
-391
-290
-43
-236
-188
-47
-15
-315
 365
-643
+939
+249
+309
+222
+80
+66
+103
+52
+257
+125
 
-1 222
-2 357
-621
+7 229
+11 721
+3 170
+301
+839
+500
+214
+394
+537
+3 359
+2 459
+
+794
+1 288
+348
+33
+92
+55
+24
+43
+59
+369
+270
+
+1 160
+2 227
+598
 342
-329
-138
-95
-149
-123
-663
-421
-68
-381
-258
-128
-42
-842
-1 568
-1 040
+315
+135
+89
+146
+111
+626
+395
 
-1 685 236
-1 447 331
-451 766
-75 015
-165 540
-62 546
-41 594
-65 235
-163 778
-335 359
-336 137
-370 298
-412 434
-135 141
-112 725
-17 435
-698 254
-694 925
-689 317
+2 498 004
+1 650 543
+513 878
+78 694
+229 464
+58 109
+54 520
+56 177
+212 740
+452 791
+474 114
 
-1 676
-1 439
-449
-75
-165
-62
-41
-65
-163
-333
-334
-368
-410
-134
-112
-17
-694
-691
-685
+2 020
+1 335
+416
+64
+186
+47
+44
+45
+172
+366
+383
 
-Kantonsanteil
-in
-1000 Fr.
+1 293 367
+964 016
+355 971
+34 664
+136 615
+33 178
+39 070
+38 124
+106 127
+255 727
+246 851
 
-Strassenausgaben netto
-(1992–1994)
-in
-1000 Fr.
+Kantons- Mittlere
+anteil in Wohn1000 Fr. bevölkerung
+2004–2006
 
-National- Kantons- Kantonsund
-anteil
-und
-Hauptin
-Gemeindestrassen 1000 Fr. strassen
-km
-km
-
-Kantons- Kantonsanteil
-anteil
-in
-total
-1000 Fr. in
-1000 Fr.
-
-Strassenlasten (15 %)
-
-Strassenlänge
-(20 %)
-
-Berechnungsmodell für den verbleibenden Anteil (80 %)
-
-1194,1
-950,7
-340,9
-35,0
-122,6
-31,4
-35,8
-39,0
-93,2
-228,8
-238,6
-198,8
-251,5
-73,6
-53,8
-14,4
-443,4
-189,3
-528,9
-
-Mittlere
-Wohnbevölkerung 1996
-
-8 067
-6 422
-2 303
-236
-828
+7 911
+5 896
+2 177
 212
-242
-263
-630
-1 546
-1 612
-1 343
-1 699
-497
-363
-97
-2 995
-1 279
-3 573
+836
+203
+239
+233
+649
+1 564
+1 510
 
-Kantonsanteil
-in
+Kantonsanteil in
 1000 Fr.
 
 Bevölkerung (60 %)
 
-Kantonsanteile an der leistungsabhängigen Schwerverkehrsabgabe
+870 121
+722 959
+250 649
+23 993
+107 773
+26 948
+30 468
+27 326
+81 538
+194 804
+183 572
 
-Schwerverkehrsabgabeverordnung
+Bestand
+Motorfahrzeuge und
+Anhänger
+2006
 
-711 448
-560 320
-203 691
-18 352
-84 470
-19 289
-22 248
-21 657
-61 745
-150 695
-150 060
-82 460
-149 532
-48 388
-30 013
-8 133
-262 011
-121 075
-349 541
+96
+136
+96
+80
+96
+89
+81
+102
+82
+112
+88
 
-100,4
-130,9
-98,2
-80,5
-90,4
-77,2
-85,2
-110,4
-86,4
-107,9
-92,5
-85,4
-112,3
-66,5
-107,0
-103,1
-109,7
-132,2
-78,3
+MFZSteuerbelastungsindex
+2006
 
-71 429 379
-73 345 888
-20 002 456
-1 477 336
-7 636 088
-1 489 111
-1 895 530
-2 390 933
-5 334 768
-16 259 991
-13 880 550
-7 042 084
-16 792 444
-3 217 802
-3 211 391
-838 512
-28 742 607
-16 006 115
-27 369 060
+83 270 580
+98 611 608
+24 112 434
+1 926 638
+10 292 322
+2 406 456
+2 467 908
+2 776 322
+6 677 962
+21 720 646
+16 117 622
 
-Bestand Motor- MFZMasszahl
-fahrzeuge
-Steuer
+Masszahl
 Bestand*
-und Anhänger Belastungs- Belastung
-1996
-index 1994
+Belastung
 
 Motorfahrzeugsteuerbelastung (5 %)
 
-646
-664
-181
+Eingefügt durch Ziff. II Abs. 2 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
+
+192
+494
+131
+162
+117
+42
+35
+54
+27
+135
+66
+
+Kantonsanteil
+total in
+1000 Fr.
+
+Strassenausgaben netto
+in 1000 Fr.
+2004–2006
+
+Kantonsanteil in
+1000 Fr.
+
+Nationalund
+Hauptstrassen
+km 2007
+
+Kantons- Kantonsanteil in und
+1000 Fr. Gemeindestrassen
+km 2007
+
+Strassenlasten (15 %)
+
+Strassenlänge (20 %)
+
+Berechnungsmodell für den verbleibenden Anteil (76,5 %)
+
+Kantonsanteile an der leistungsabhängigen Schwerverkehrsabgabe*
+
+Steuern
+
+580
+687
+168
 13
-69
-13
+72
 17
-22
-48
-147
-126
-64
-152
-29
-29
-8
-260
-145
-248
-
-11 611
-10 882
-3 554
-667
-1 391
-425
-396
-499
-964
-2 689
-2 493
-1 843
-2 642
-918
-632
-164
-4 791
-3 682
-5 546
-
-Kantons- in
-anteil
-1000 Fr.
-in
-1000 Fr.
-
-10
-11
-10
+17
 19
-11
-14
-11
-13
-10
-12
-10
+47
+151
+112
+
+11 671
+10 145
+3 359
+631
+1 408
+402
+389
+444
+979
+2 708
+2 400
+
+Kanin
+tonsan- 1000 Fr.
+teil in
+1000 Fr.
+
 9
 11
+9
+18
+10
 12
+10
 12
+9
 11
-11
-19
 10
 
-in
-Fr./E.
+in Fr./E.
 
-Kantonsanteil gemäss
-Masszahlen total (80 %)
+Kantonsanteil
+gemäss Masszahlen
+total (76,5 %)
 
-Anhang 3
+Anhang 474
 (Art. 40 Abs. 1)
 
 641.811
 
-8000
+4 025
 
-Total 4150
+Total
 
-30
+* Beispielrechnung
 
-278
-495
-644
-680
-226
+12
+74
+31
+43
+13
+280
+618
+207
+141
+252
+328
+326
 112
-170
+60
+72
 
-66 967
-
-3 032
-2 883
-7 350
-4 026
-1 724
-1 297
-1 538
-
-8000
-
-362
-344
-878
-481
-206
-155
-184
-
-16 000
-
-640
-840
-1 522
-1 161
-431
-267
-353
-12 069 457
-
-357 066
-679 435
-1 117 865
-731 659
-401 964
-685 770
-135 633
-12 000
-
-355
-676
-1 111
-727
-400
-682
-135
-
-Kantonsanteil
-in
-1000 Fr.
-
-Strassenausgaben netto
-(1992–1994)
-in
-1000 Fr.
-
-National- Kantons- Kantonsund
-anteil
-und
-Hauptin
-Gemeindestrassen 1000 Fr. strassen
-km
-km
-
-Kantons- Kantonsanteil
-anteil
-in
-total
-1000 Fr. in
-1000 Fr.
-
-Strassenlasten (15 %)
-
-Strassenlänge
-(20 %)
-
-144
-257
-334
-353
-117
-58
-88
-
+BS
+BL
+SH
+AR
+AI
+SG
+GR
+AG
 TG
 TI
 VD
@@ -2441,116 +2572,315 @@ NE
 GE
 JU
 
-Steuern
-
-7105,4
-
-224,3
-301,4
-616,8
-269,4
-166,1
-396,0
-67,6
-
-Mittlere
-Wohnbevölkerung 1996
-
-48 000
-
-1 515
-2 036
-4 167
-1 820
-1 122
-2 675
-457
+31
 
 Kantonsanteil
-in
+total in
+1000 Fr.
+
+7 650
+
+23
+141
+59
+82
+25
+531
+1 174
+394
+268
+479
+623
+619
+214
+114
+138
+
+69 606
+
+365
+2 025
+1 596
+431
+141
+2 790
+3 518
+5 494
+3 137
+3 010
+7 493
+4 082
+1 842
+1 331
+1 628
+
+7 650
+
+40
+223
+175
+47
+15
+307
+387
+604
+345
+331
+824
+449
+202
+146
+179
+
+421 174
+513 793
+124 694
+140 378
+30 708
+810 835
+856 548
+936 322
+384 927
+698 392
+1 061 684
+839 486
+352 788
+598 412
+138 234
+
+15 300 14 187 406
+
+63
+363
+235
+129
+41
+838
+1 561
+998
+613
+810
+1 447
+1 068
+416
+261
+316
+11 475
+
+341
+416
+101
+114
+25
+656
+693
+757
+311
+565
+859
+679
+285
+484
+112
+7 504 325
+
+190 603
+264 840
+74 205
+52 410
+14 934
+461 105
+191 452
+567 760
+234 299
+322 125
+663 789
+289 793
+169 114
+436 247
+67 939
+
+86 695
+181 140
+56 167
+39 267
+11 784
+327 461
+145 235
+439 206
+191 953
+268 425
+466 931
+242 815
+114 544
+296 753
+53 654
+
+Bestand
+Motorfahrzeuge und
+Anhänger
+2006
+
+9 241 687
+20 215 224
+3 634 005
+4 511 778
+1 131 264
+33 728 483
+19 592 202
+32 589 085
+13 417 515
+28 855 688
+55 844 948
+13 743 329
+11 351 310
+23 354 461
+7 157 444
+
+Masszahl
+Bestand*
+Belastung
+
+2 435 548 748 921
+
+107
+112
+65
+115
+96
+103
+135
+74
+70
+108
+120
+57
+99
+79
+133
+
+MFZSteuerbelastungsindex
+2006
+
+Motorfahrzeugsteuerbelastung (5 %)
+
+45 900 5 442 181
+
+1 166
+1 620
+454
+321
+91
+2 820
+1 171
+3 473
+1 433
+1 970
+4 060
+1 773
+1 034
+2 668
+416
+
+Kantonsanteil in
 1000 Fr.
 
 Bevölkerung (60 %)
 
-4 403 646
+Kantons- Mittlere
+anteil in Wohn1000 Fr. bevölkerung
+2004–2006
 
-151 303
-221 571
-386 391
-187 692
-103 749
-253 221
-44 591
-100,0
+Strassenausgaben netto
+in 1000 Fr.
+2004–2006
 
-73,3
-92,1
-123,9
-56,0
-97,8
-71,7
-124,9
+Kantonsanteil in
+1000 Fr.
 
-442 115 854
+Nationalund
+Hauptstrassen
+km 2007
 
-11 090 510
-20 406 689
-47 873 845
-10 510 752
-10 146 652
-18 155 946
-5 569 416
+Kantons- Kantonsanteil in und
+1000 Fr. Gemeindestrassen
+km 2007
 
-Bestand Motor- MFZMasszahl
-fahrzeuge
-Steuer
-Bestand*
-und Anhänger Belastungs- Belastung
-1996
-index 1994
+Strassenlasten (15 %)
 
-Motorfahrzeugsteuerbelastung (5 %)
+Strassenlänge (20 %)
 
-4000
+Schwerverkehrsabgabeverordnung
 
-100
-185
-433
-95
-92
-164
+3 825
+
+64
+141
+25
+31
+8
+235
+137
+227
+94
+201
+389
+96
+79
+163
 50
 
-80 000
+76 500
 
-2 610
-3 736
-7 233
-3 804
-2 045
-3 788
-995
+1 634
+2 540
+815
+595
+165
+4 549
+3 561
+5 455
+2 451
+3 546
+6 755
+3 615
+1 815
+3 576
+894
 
-Kantons- in
-anteil
+Kanin
+tonsan- 1000 Fr.
+teil in
 1000 Fr.
-in
-1000 Fr.
 
-11
+276
 
-12
-12
-12
-14
-12
+9
 10
-15
+11
+11
+11
+10
+19
+10
+10
+11
+10
+12
+11
+8
+13
 
-in
-Fr./E.
+in Fr./E.
 
-Kantonsanteil gemäss
-Masszahlen total (80 %)
+Kantonsanteil
+gemäss Masszahlen
+total (76,5 %)
+
+641.811
+
+32
+
+Steuern
 
 641.811
