@@ -1,32 +1,32 @@
 ---
 jurisdiction: "NE"
 number: "561.160"
-title: "Règlement d'application des dispositions de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure en matière de violence lors de manifestations sportives"
+title: "Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63669/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12151"
 format: "pdf"
 ---
 
 561.160
-19
-février
-2007
+22
+décembre
+2009
 
 Règlement d'application
-des dispositions de la loi fédérale instituant des mesures
-visant au maintien de la sûreté intérieure
-en matière de violence lors de manifestations sportives
+du concordat instituant des mesures contre la violence
+lors de manifestations sportives (RE-CVMS)
 
 Etat au
-1er mars 2008
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 24a à 24h de la loi fédérale instituant des mesures visant au
-maintien de la sûreté intérieure, du 21 mars 19971);
-vu les articles 21a à 21g de l'ordonnance du Conseil fédéral sur les mesures
-visant au maintien de la sûreté intérieure, du 27 juin 20012);
+vu le décret portant ratification au concordat instituant les mesures contre la
+violence lors de manifestations sportives, du 28 janvier 20091);
+vu le concordat instituant des mesures contre la violence lors de
+manifestations sportives, du 15 novembre 2007;
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances,
 arrête:
@@ -35,26 +35,18 @@ Compétences
 
 Article premier 1Le Département de la justice, de la sécurité et des finances
 (ci-après: DJSF) est compétent pour définir le périmètre des zones sujettes à
-interdiction (art. 24b de la loi fédérale et 21d de l'ordonnance).
+interdiction (art. 4 al. 1 dernière phrase du concordat).
 2
 
-Les officiers de la police cantonale sont compétents pour:
+Les officiers de la police neuchâteloise sont compétents pour:
 
-a) prononcer l'interdiction de périmètre (art. 24b de la loi fédérale et 21c de
-l'ordonnance);
-b) prononcer l'obligation de se présenter à la police (art. 24d de la loi fédérale
-et 21f de l'ordonnance);
-c) prononcer la garde à vue (art. 24e de la loi fédérale et 21g de
-l'ordonnance).
+a) prononcer l'interdiction de périmètre (art. 4 du concordat);
+b) prononcer l'obligation de se présenter à la police (art. 6 du concordat);
+c) prononcer la garde à vue (art. 8 du concordat).
 Recours
 
-Art. 23)
-DJSF.
-
-1
-
-La décision de l'officier de police peut faire l'objet d'un recours au
-
+Art. 22) 1La décision de l'officier de police peut faire l'objet d'un recours au
+DJSF dans les trente jours qui suivent sa notification.
 2
 
 La décision du DJSF peut faire l'objet d'un recours au Tribunal administratif.
@@ -62,44 +54,41 @@ La décision du DJSF peut faire l'objet d'un recours au Tribunal administratif.
 3
 
 Le recours au DJSF ou au Tribunal administratif n'a pas d'effet suspensif, sauf
-décision contraire de l'autorité de recours (art. 24g de la loi fédérale).
+décision contraire de l'autorité de recours (art. 12 du concordat).
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794), est applicable pour le surplus.
-Garde à vue
+19793), est applicable pour le surplus.
+Abrogation
 
-Art. 2a5) Les juges d’instruction sont compétents pour vérifier, sur requête
-écrite ou orale de la personne concernée, la légalité de la garde à vue
+Art. 3 Le règlement d'application des dispositions de la loi fédérale instituant
+des mesures visant au maintien de la sûreté intérieure en matière de violence
+lors de manifestations sportives, du 19 février 20074) est abrogé.
 
-FO 2007 No 15
-1)
-RS 120
-2)
-RS 120.1
-3)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-4)
-RSN 152.130
-5)
-Introduit par A du 22 août 2007 (FO 2007 N° 63)
-
-1
-
-561.160
-prononcée à son encontre par l’officier de la police cantonale (art. 24 de la loi
-fédérale et 21g de l’ordonnance).
 Entrée en vigueur
-et publication
 
-Art. 3
-2
+Art. 4
 
 1
 
-Le présent règlement entre en vigueur le 1er mars 2007.
+Le présent règlement entre en vigueur le 1er janvier 2010.
+
+2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2
+o
+
+FO 2009 N 51
+1)
+RSN 560.160.0
+2)
+er
+Teneur selon R du 24 mars 2010 (FO 2010 N° 12) avec effet au 1 janvier 2010
+3)
+RSN 152.130
+4)
+FO 2007 N° 15
+
+1
