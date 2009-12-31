@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Ordinanza del 14 novembre 2007 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst)"
 short: "OCEst"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i contributi d’estivazione
 910.133
 
 (Ordinanza sui contributi d’estivazione, OCEst)
-del 14 novembre 2007 (Stato 1° gennaio 2009)
+del 14 novembre 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 77 capoversi 2 e 3, 168, 170 capoverso 3 e 177 capoverso 1
@@ -406,37 +406,43 @@ carico usuale di cui all’articolo 7 capoverso 2 lettera a.
 ed esigere un riesame della decisione presentando un piano di gestione. Deve presentare il piano entro 12 mesi.
 
 Sezione 3: Calcolo dei contributi
-Art. 10
+Art. 102
 
 Contributi di estivazione
 
-1 Il contributo d’estivazione è calcolato in base al carico usuale stabilito e ammonta
+Il contributo d’estivazione è calcolato in base al carico usuale stabilito e ammonta a:
+a.
 
-a:
+2
+
+per carico normale per gli ovini, eccettuate le pecore lattifere:
+– gregge permanentemente sorvegliato
+330 franchi
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2010
+(RU 2010 2321).
 
 5
 
 910.133
 
+–
+–
+
 Agricoltura
 
-a.
+pascoli da rotazione
+altri pascoli
 
-per carico normale per gli ovini, eccettuate le pecore lattifere:
-– gregge permanentemente sorvegliato
-320 franchi
-– pascoli da rotazione
-240 franchi
-– altri pascoli
+250 franchi
 120 franchi
 
 b.
 
-per UBGFG per le vacche munte, le pecore lattifere e le capre lattifere estivate da 56 a 100 giorni: 320 franchi;
+per UBGFG per le vacche munte, le pecore lattifere e le capre lattifere estivate da 56 a 100 giorni: 330 franchi;
 
 c.
 
-per carico normale per le altre UBGFG: 320 franchi.
+per carico normale per le altre UBGFG: 330 franchi.
 
 Art. 11
 
@@ -512,7 +518,7 @@ registro.
 4 Per i residui provenienti da impianti di depurazione non agricoli delle acque di
 
 scarico con un massimo di 200 abitanti-equivalenti e da pozzi neri non agricoli senza
-scarico si applica l’allegato 2.6 numero 3.2.3 dell’ordinanza del 18 maggio 20052
+scarico si applica l’allegato 2.6 numero 3.2.3 dell’ordinanza del 18 maggio 20053
 sulla riduzione dei rischi inerenti ai prodotti chimici.
 Art. 16
 
@@ -547,7 +553,7 @@ Manutenzione di edifici, impianti e accessi
 
 Gli edifici, gli impianti e gli accessi devono essere conservati in condizioni adeguate
 e deve essere effettuata la relativa manutenzione.
-2
+3
 
 RS 814.81
 
@@ -670,7 +676,7 @@ dati sul traffico di animali e i Cantoni.
 4 In
 
 materia di controlli sono determinanti le disposizioni dell’ordinanza del
-14 novembre 20073 sul coordinamento dei controlli.
+14 novembre 20074 sul coordinamento dei controlli.
 
 Sezione 7: Sanzioni amministrative e notifica delle decisioni
 Art. 25
@@ -679,8 +685,8 @@ Riduzione o rifiuto dei contributi
 
 1 Il Cantone riduce o rifiuta il contributo se il richiedente:
 
-3
 4
+5
 
 a.
 
@@ -697,7 +703,7 @@ non presenta tempestivamente la domanda di contributi;
 d.
 
 non può presentare i documenti sul traffico di animali secondo l’ordinanza
-BDTA del 23 novembre 20054;
+BDTA del 23 novembre 20055;
 
 RS 910.15
 RS 916.404
@@ -715,9 +721,9 @@ non rispetta o non rispetta interamente le disposizioni della presente ordinanza
 f.
 
 non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del
-4 ottobre 19915 sulle foreste, della legge federale del 24 gennaio 19916 sulla
-protezione delle acque, della legge federale del 7 ottobre 19837 sulla protezione dell’ambiente, della legge federale del 1° luglio 19668 sulla protezione
-della natura e del paesaggio o della legge federale del 9 marzo 19789 sulla
+4 ottobre 19916 sulle foreste, della legge federale del 24 gennaio 19917 sulla
+protezione delle acque, della legge federale del 7 ottobre 19838 sulla protezione dell’ambiente, della legge federale del 1° luglio 19669 sulla protezione
+della natura e del paesaggio o della legge federale del 9 marzo 197810 sulla
 protezione degli animali e che dette violazioni sono state constatate con una
 decisione esecutiva;
 
@@ -742,11 +748,11 @@ essere adempiute o lo sono soltanto parzialmente, il Cantone può rinunciare all
 riduzione o al rifiuto dei contributi.
 2 Sono considerati casi di forza maggiore, in particolare:
 
-5
 6
 7
 8
 9
+10
 
 10
 
@@ -823,39 +829,36 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 200010 concernente i contributi d’estivazione è abrogata.
+L’ordinanza del 29 marzo 200011 concernente i contributi d’estivazione è abrogata.
 Art. 30
 
 Modifica del diritto vigente
 
-L’ordinanza dell’8 novembre 200611 concernente le designazioni «montagna» e
-«alpe» per i prodotti agricoli e per i prodotti agricoli trasformati è modificata come
-segue:
-Art. 9 cpv. 1
-…
+… 12
 Art. 31
 
 Disposizioni transitorie
 
-Il carico usuale stabilito in base all’ordinanza del 29 marzo 200012 sui contributi
+Il carico usuale stabilito in base all’ordinanza del 29 marzo 200013 sui contributi
 d’estivazione rimane applicabile fintanto che non è operato alcun adeguamento
 secondo l’articolo 9.
-Art. 31a13
+Art. 31a14
 Art. 32
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
-10
+
 11
 12
 13
+14
 
 [RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
-RS 910.19. La modifica qui appresso é inserita nell’O menzionata.
+La modifica può essere consultata alla RU 2007 6139.
 [RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
-Introdotto dal n. II 1 dell’O del 25 giu. 2008 (RU 2008 3777). Abrogato dal n. II 1 dell'O
-del 6 mag. 2009, con effetto dal 1° gen. 2009 (RU 2009 2575).
+Introdotto dal n. II 1 dell’O del 25 giu. 2008 (RU 2008 3777). Abrogato dal n. II 1
+dell'O del 6 mag. 2009, con effetto dal 1° gen. 2009 (RU 2009 2575).
 
 11
 
@@ -1112,17 +1115,15 @@ max. 2500 fr.
 50 %, min. 200 fr.,
 max. 10 000 fr.
 
-In caso di recidiva
-sull’arco di 4 anni
-
-raddoppio della
-riduzione
-
 raddoppio della
 riduzione
 
 esclusione dai
 contributi
+
+raddoppio della
+In caso di recidiva
+sull’arco di quattro anni riduzione
 
 14
 

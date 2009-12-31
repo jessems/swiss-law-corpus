@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Verordnung vom 14. November 2007 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV)"
 short: "SöBV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.133
 
 (Sömmerungsbeitragsverordnung, SöBV)
-vom 14. November 2007 (Stand am 1. Januar 2009)
+vom 14. November 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 77 Absätze 2 und 3, 168, 170 Absatz 3 und 177 Absatz 1
@@ -399,31 +399,30 @@ den Plan innerhalb eines Jahres vorlegen.
 Landwirtschaft
 
 3. Abschnitt: Berechnung der Beiträge
-Art. 10
+Art. 102
 
 Sömmerungsbeiträge
 
-1 Der Sömmerungsbeitrag wird ausgehend vom festgelegten Normalbesatz berechnet
-
+Der Sömmerungsbeitrag wird ausgehend vom festgelegten Normalbesatz berechnet
 und beträgt:
 a.
 
 pro Normalstoss für Schafe, ausgenommen Milchschafe:
 – bei ständiger Behirtung
-320 Franken
+330 Franken
 – bei Umtriebsweiden
-240 Franken
+250 Franken
 – bei übrigen Weiden
 120 Franken
 
 b.
 
 pro RGVE für gemolkene Kühe, Milchschafe und Milchziegen mit einer
-Sömmerungsdauer von 56–100 Tagen: 320 Franken;
+Sömmerungsdauer von 56–100 Tagen: 330 Franken;
 
 c.
 
-pro Normalstoss für die anderen RGVE: 320 Franken.
+pro Normalstoss für die anderen RGVE: 330 Franken.
 
 Art. 11
 
@@ -460,7 +459,12 @@ Haltung der Sömmerungstiere
 Die Sömmerungstiere müssen in eingezäunter Weide gehalten oder einmal pro
 Woche kontrolliert werden.
 
+2
+
 6
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2321).
 
 Sömmerungsbeitragsverordnung
 
@@ -498,7 +502,7 @@ Düngerzufuhr (Zeitpunkt, Art, Menge, Herkunft) ist in einem Journal festzuhalte
 
 Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit
 höchstens 200 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben
-ohne Abfluss gilt Anhang 2.6 Ziffer 3.2.3 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20052.
+ohne Abfluss gilt Anhang 2.6 Ziffer 3.2.3 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20053.
 Art. 16
 
 Problempflanzen und Pflanzenschutzmittel
@@ -524,7 +528,7 @@ werden.
 
 100 kg Dürrfutter und 100 kg Kraftfutter pro NST und Sömmerungsperiode zulässig.
 
-2
+3
 
 SR 814.81
 
@@ -667,7 +671,7 @@ Landwirtschaft
 
 4 Für die Kontrolle sind die Bestimmungen der Inspektionskoordinationsverordnung
 
-vom 14. November 20073 massgebend.
+vom 14. November 20074 massgebend.
 
 7. Abschnitt: Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 25
@@ -692,7 +696,7 @@ das Beitragsgesuch nicht rechtzeitig einreicht;
 d.
 
 die Dokumente über den Tierverkehr nach der TVD-Verordnung vom
-23. November 20054 nicht vorlegen kann;
+23. November 20055 nicht vorlegen kann;
 
 e.
 
@@ -703,9 +707,9 @@ teilweise einhält;
 f.
 
 landwirtschaftsrelevante Vorschriften des Waldgesetzes vom 4. Oktober
-19915, des Gewässerschutzgesetzes vom 24. Januar 19916, des Umweltschutzgesetzes vom 7. Oktober 19837, des Bundesgesetzes vom 1. Juli 19668
+19916, des Gewässerschutzgesetzes vom 24. Januar 19917, des Umweltschutzgesetzes vom 7. Oktober 19838, des Bundesgesetzes vom 1. Juli 19669
 über den Natur- und Heimatschutz oder des Tierschutzgesetzes vom 9. März
-19789 nicht einhält und die Nichteinhaltung dieser Vorschriften mit einem
+197810 nicht einhält und die Nichteinhaltung dieser Vorschriften mit einem
 rechtskräftigen Entscheid festgestellt worden sind;
 
 g.
@@ -720,13 +724,13 @@ die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
 
 werden.
 
-3
 4
 5
 6
 7
 8
 9
+10
 
 10
 
@@ -812,9 +816,9 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. März 200010 über Sömmerungsbeiträge wird aufgehoben.
+Die Verordnung vom 29. März 200011 über Sömmerungsbeiträge wird aufgehoben.
 
-10
+11
 
 [AS 2000 1105, 2002 1140, 2005 2695 Ziff. II 17]
 
@@ -827,31 +831,27 @@ Landwirtschaft
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 8. November 200611 über die Kennzeichnungen «Berg» und
-«Alp» für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche
-Erzeugnisse wird wie folgt geändert:
-Art. 9 Abs. 1
-…
+…12
 Art. 31
 
 Übergangsbestimmung
 
-Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200012 festgelegte
+Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200013 festgelegte
 Normalbesatz gilt, solange keine Anpassung nach Artikel 9 erfolgt.
-Art. 31a13
+Art. 31a14
 Art. 32
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-11
 12
 13
+14
 
 12
 
-SR 910.19. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderungen können unter AS 2007 6139 konsultiert werden.
 [AS 2000 1105, 2002 1140, 2005 2695 Ziff. II 17]
 Eingefügt durch Ziff. II 1 der V vom 25. Juni 2008 (AS 2008 3777). Aufgehoben durch
 Ziff. II 1 der V vom 6. Mai 2009, mit Wirkung seit 1. Jan. 2009 (AS 2009 2575).
