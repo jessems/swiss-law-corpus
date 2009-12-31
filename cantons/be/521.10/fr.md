@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Verordnung über den Bevölkerungsschutz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/111899/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ Ordonnance
 sur la protection de la population (OPP)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 78 de la loi cantonale du 24 juin 2004 sur la protection de la population et sur la protection civile
-(LCPPCi) [RSB 521.1],
+(LCPPCi) [Abrogée par L cantonale du 19. 3. 2014 sur la protection de la population et sur la protection civile
+(LCPPCi); RSB 521.1],
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 1. Généralités
@@ -138,16 +139,21 @@ coordination des tâches concernant plusieurs domaines.
 6 Le bureau de l'OCCant est tenu par un agent de l'Office de la sécurité civile, du sport et des affaires
 
 militaires (OSSM).
-Art. 3
-Organes de conduite de district (OCDi)
-1 Les préfets et les préfètes assurent la direction des organes de conduite de district (OCDi). Ils nomment
+Art. 3 [Teneur du 14. 10. 2009]
+Organes de conduite d’arrondissement (OCAA) [Teneur du 14. 10. 2009]
+1 En leur qualité de responsables politiques, les préfets et les préfètes assurent la conduite lors de
 
-un chef ou une cheffe d'état-major ainsi que le personnel spécialisé nécessaire.
-2 Les domaines spécialisés sont généralement les suivants:
+catastrophes et de situations d’urgence et assument la responsabilité générale de la maîtrise de telles
+situations dans leur arrondissement administratif. Ils assurent le lien avec le gouvernement cantonal ainsi
+que l’information de la population.
+2 Ils disposent de l’organe de conduite de l’arrondissement (OCAA) placé sous la direction d’un chef ou
+
+d’une cheffe et d’un chef ou d’une cheffe d’état-major.
+3 Les responsables des domaines spécialisés suivants sont impérativement représentés:
 
 a
 
-police,
+situation,
 
 b
 
@@ -155,44 +161,58 @@ information,
 
 c
 
-protection civile et protection des biens culturels,
+sécurité publique,
 
 d
 
-soins hospitaliers et sauvetage,
+protection et sauvetage,
 
 e
 
-sapeurs-pompiers,
+santé,
 
 f
 
-renseignements,
+logistique,
 
 g
 
-transmissions et alarme,
+infrastructure.
 
-h
+4 Les préfets et les préfètes nomment le chef ou la cheffe de l’OCAA, ainsi que le chef ou la cheffe d’état-
 
-logistique.
+major.
+5 Ils nomment les responsables des domaines spécialisés sur proposition du chef ou de la cheffe de
 
-3 Les préfets et préfètes peuvent nommer en fonction des besoins spécifiques de la région d'autres
+l’OCAA.
+6 Le chef ou la cheffe de l’OCAA affecte au soutien à la conduite les personnes astreintes à la protection
 
-membres de l'OCDi et engager des personnes astreintes à servir dans la protection civile chargées
-d'apporter un soutien à la conduite.
-4 Ils informent l'OSSM une fois par année sur le personnel de leur organe de conduite.
+civile qui lui sont attribuées.
+7 Les responsables des domaines spécialisés nomment les experts et les expertes techniques et les
 
-Art. 4
+spécialistes après avoir consulté le chef ou la cheffe de l’OCAA.
+8 Le chef ou la cheffe de l’OCAA présente chaque année un rapport d’activité à l’OSSM jusqu’au 31
+
+décembre.
+Art. 4 [Teneur du 14. 10. 2009]
 Organes de conduite communaux (OCCne)
-1 Le conseil communal nomme un chef ou une cheffe d'état-major ainsi que le personnel spécialisé
+1 En sa qualité d’instance politique responsable, le conseil communal assure la conduite lors de
 
-nécessaire.
-2 Les domaines spécialisés sont généralement les suivants:
+catastrophes et de situations d’urgence et assume la responsabilité générale de la maîtrise de telles
+situations sur le territoire communal. Il assure l’information de la population.
+
+2 Il veille au respect des limites des arrondissements administratifs lorsqu’il s’agit de constituer
+
+l’organisation de la protection civile et l’organe de conduite. Des organisations qui touchent plusieurs
+arrondissements doivent constituer l’exception.
+3 Il dispose de l’organe de conduite communal (OCCne) placé sous la direction d’un chef ou d’une cheffe
+
+et d’un chef ou d’une cheffe d’état-major.
+4 Les responsables des domaines spécialisés suivants sont impérativement représentés:
 
 a
 
-police,
+situation,
 
 b
 
@@ -200,32 +220,37 @@ information,
 
 c
 
-protection civile et protection des biens culturels,
+sécurité publique,
 
 d
 
-soins hospitaliers et sauvetage,
+protection et sauvetage,
 
 e
 
-sapeurs-pompiers,
+santé,
 
 f
 
-renseignements,
+logistique,
 
 g
 
-transmissions et alarme,
+infrastructure.
 
-h
+5 Le conseil communal nomme le chef ou la cheffe de l’OCCne, ainsi que le chef ou la cheffe d’état-major.
+6 Il nomme les responsables des domaines spécialisés sur proposition du chef ou de la cheffe de
 
-logistique.
+l’OCCne.
+7 Le chef ou la cheffe de l’OCCne affecte au soutien à la conduite les personnes astreintes à la protection
 
-3 Le conseil communal peut nommer en fonction des besoins spécifiques de la région d'autres membres
+civile qui lui sont attribuées.
+8 Les responsables des domaines spécialisés nomment les experts et les expertes techniques et les
 
-de l'organe de conduite communal (OCCne) et engager des personnes astreintes à servir dans la
-protection civile chargées d'apporter un soutien à la conduite.
+spécialistes après avoir consulté le chef ou la cheffe de l’OCCne.
+9 Le conseil communal informe le préfet ou la préfète une fois par année sur le personnel de son organe
+
+de conduite.
 Art. 5
 Double fonction
 Aucune personne exerçant des fonctions incompatibles avec ses tâches lors d'une intervention ne doit
@@ -246,31 +271,39 @@ parer aux dommages qui peuvent en résulter et à assurer le maintien provisoire
 nécessaires au rétablissement des conditions normales.
 Art. 7
 Catastrophes et situations d'urgence à l'échelon du canton
-1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [RSB 521.1] se
+1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [Abrogée par L cantonale
 
-produisant à l'échelon du canton, le Conseil-exécutif assume la conduite et coordonne l'utilisation des
-moyens et l'application des mesures à l'échelon du district et des communes. Le soutien de la conduite est
-confié à l'OCCant ou à un état-major spécial institué à cet effet (art. 15, al. 5 LCPPCi).
+du 19. 3. 2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1] se produisant à
+
+l'échelon du canton, le Conseil-exécutif assume la conduite et coordonne l'utilisation des moyens et
+l'application des mesures à l'échelon de l'arrondissement administratif [Teneur du 14. 10. 2009] et des
+communes. Le soutien de la conduite est confié à l'OCCant ou à un état-major spécial institué à cet effet
+(art. 15, al. 5 LCPPCi).
 2 Le Conseil-exécutif choisit le moment où le canton assume la conduite et en informe les préfets et les
 
 préfètes.
 Art. 8
-Catastrophes et situations d'urgence à l'échelon du district
-1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [RSB 521.1] se
 
-produisant à l'échelon du district, le préfet ou la préfète assume la conduite et s'acquitte des tâches de
-coordination. Il ou elle coordonne les mesures des communes ainsi que les besoins en moyens
-supplémentaires. L'OCDi le ou la soutient dans l'accomplissement de cette tâche. L'article 15, alinéa 3
-LPCCi est réservé.
+Catastrophes et situations d'urgence à l'échelon de l'arrondissement administratif [Teneur du 14. 10. 2009]
+1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [Abrogée par L cantonale
+
+du 19. 3. 2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1] se produisant à
+l'échelon de l'arrondissement administratif [Teneur du 14. 10. 2009] , le préfet ou la préfète assume la
+
+conduite et s'acquitte des tâches de coordination. Il ou elle coordonne les mesures des communes ainsi
+que les besoins en moyens supplémentaires. L'OCAA [Teneur du 14. 10. 2009] le ou la soutient dans
+l'accomplissement de cette tâche. L'article 15, alinéa 3 LPCCi est réservé.
 2 Le préfet ou la préfète informe les communes concernées ainsi que le chef ou la cheffe de l'OCCant et
 
 l'OSSM.
 Art. 9
 Catastrophes et situations d'urgence à l'échelon de la commune
-1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [RSB 521.1] se
+1 En cas de catastrophe ou en situation d'urgence au sens de l'article 2 LCPPCi [Abrogée par L cantonale
 
-produisant à l'échelon de la commune, le conseil communal assume la conduite avec le soutien de
-l'OCCne et informe le préfet ou la préfète compétent ainsi que l'OSSM.
+du 19. 3. 2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1] se produisant à
+
+l'échelon de la commune, le conseil communal assume la conduite avec le soutien de l'OCCne et informe
+le préfet ou la préfète compétent ainsi que l'OSSM.
 2 Lorsque plusieurs communes placées sous la direction d'un organe de conduite commun sont touchées
 
 par un événement, les priorités de l'intervention et l'attribution des moyens doivent être fixées sur le plan
@@ -278,7 +311,6 @@ intercommunal en fonction des besoins de la situation.
 2.3 Conduite à l'échelon du canton
 Art. 10
 Evénement majeur inattendu
-
 1 En cas d'événement majeur inattendu, le Conseil-exécutif engage l'OCCant.
 2 La Police cantonale (POCA) assure la direction générale d'intervention et désigne le coordinateur ou la
 
@@ -289,7 +321,8 @@ Conseil-exécutif, lequel annonce dès que possible qu'il assume la conduite.
 Art. 11
 Autres cas de catastrophe et situations d'urgence
 Dans tous les autres cas de catastrophe et dans toutes les autres situations d'urgence, le Conseil-exécutif
-institue un état-major spécial (art. 15, al. 5 LCPPCi [RSB 521.1]) pour soutenir la conduite.
+institue un état-major spécial (art. 15, al. 5 LCPPCi [Abrogée par L cantonale du 19. 3. 2014 sur la protection
+de la population et sur la protection civile (LCPPCi); RSB 521.1]) pour soutenir la conduite.
 Art. 12
 Délégation du Conseil-exécutif dans les cas de catastrophe ou en situation d'urgence
 1 Le délégué ou la déléguée du Conseil-exécutif dans les cas de catastrophe ou en situation d'urgence
@@ -298,7 +331,8 @@ assure la liaison avec le Conseil-exécutif et avec les Directions. Il ou elle v
 arrêtés urgents du Conseil-exécutif et au traitement des affaires interdirectionnelles.
 2 Il ou elle est membre de l'OCCant ainsi que des états-majors spéciaux, au sens de l'article 15, alinéa 5
 
-LCPPCi [RSB 521.1], et dispose d'une voix consultative.
+LCPPCi [Abrogée par L cantonale du 19. 3. 2014 sur la protection de la population et sur la protection civile
+(LCPPCi); RSB 521.1], et dispose d'une voix consultative.
 2.4 Préparatifs
 2.4.1 Principes, tâches et compétences
 Art. 13
@@ -308,6 +342,7 @@ d'urgence selon l'appréciation des dangers potentiels dans leur domaine de comp
 Art. 14
 Etat de préparation des organes de conduite
 Les chefs et les cheffes des organes de conduite sont responsables de l'instruction des membres de leur
+
 organe de conduite et vérifient périodiquement leur état de préparation à l'engagement.
 Art. 15
 Directions et Chancellerie d'Etat
@@ -334,17 +369,18 @@ Instruction des organes de conduite
 
 des OCCnes. Il coordonne l'instruction du personnel de la protection de la population selon l'article 1,
 alinéa 4.
+2 Il soutient les OCAA [Teneur du 14. 10. 2009] i lors des préparatifs des exercices combinés et il est
 
-2 Il soutient les OCDi lors des préparatifs des exercices combinés et il est l'autorité chargée d'accorder les
-
-autorisations pour les cours d'instruction.
+l'autorité chargée d'accorder les autorisations pour les cours d'instruction.
 3 Il vérifie périodiquement, en collaboration avec les préfets et les préfètes, l'état de préparation des
 
 OCCne et de leurs formations d'intervention.
 2.4.2 Alarme et communication
 Art. 18
 Système d'alarme et de communication
-1 Le système d'alarme et de transmission au sens de l'article 45 LCPPCi [RSB 521.1] comprend
+1 Le système d'alarme et de transmission au sens de l'article 45 LCPPCi [Abrogée par L cantonale du 19. 3.
+
+2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1] comprend
 
 a
 
@@ -386,10 +422,12 @@ Mise en place, exploitation et modernisation
 1 La POM est responsable, en collaboration avec les organes concernés, du système d'alarme et de
 
 transmission cantonal, en particulier de la mise en place, de l'exploitation et de la modernisation de la
+
 plate-forme d'alarme cantonale.
 2 Elle édicte, d'entente avec les organisations partenaires directement concernées et selon l'article 46
 
-LCPPCi [RSB 521.1], les consignes concernant
+LCPPCi [Abrogée par L cantonale du 19. 3. 2014 sur la protection de la population et sur la protection civile
+(LCPPCi); RSB 521.1], les consignes concernant
 a
 
 le droit d'utilisation,
@@ -423,8 +461,9 @@ Réseaux de communication
 1 Les réseaux ordinaires doivent servir de moyens de communication aussi longtemps que possible lors
 
 de catastrophes ou de situations d'urgence.
-2 Les OCCant et OCDi utilisent en premier lieu les installations de transmission de la POCA.
+2 Les OCCant et OCAA [Teneur du 14. 10. 2009] utilisent en premier lieu les installations de transmission
 
+de la POCA.
 3 La Direction des finances règle, d'entente avec la Direction de la police et des affaires militaires, la
 
 défense contre les dérangements intentionnels des transmissions de données et des communications
@@ -455,8 +494,8 @@ l'information périodique du public sur l'alarme et le comportement adéquat à 
 
 Art. 22
 Système de courrier
-Les Directions, la Chancellerie d'Etat, l'OCCant et les OCDi préparent un système de courrier fiable à
-même d'être utilisé en cas de défaillance des systèmes techniques.
+Les Directions, la Chancellerie d'Etat, l'OCCant et les OCAA [Teneur du 14. 10. 2009] préparent un
+système de courrier fiable à même d'être utilisé en cas de défaillance des systèmes techniques.
 Art. 23
 Alarme de la population par des sirènes
 1 L'alarme de la population, en particulier le déclenchement des sirènes locales, doit être assurée par les
@@ -466,6 +505,7 @@ communes.
 
 2.4.3
 Art. 24
+
 Conduite et information
 1 Pour les événements qui concernent les champs d'activité de plusieurs Directions, le Conseil-exécutif
 
@@ -496,14 +536,15 @@ Confédération, du canton et, le cas échéant, des communes.
 
 d'effet fixés pour les moyens d'intervention et la conduite ont été atteints.
 3. Soins hospitaliers et sauvetage
-
 3.1 Principes, notions, structures
 Art. 27
 Principes
-1 Les institutions compétentes selon la loi du 22 avril 2004 sur les soins hospitaliers créent les conditions
+1 Les institutions compétentes selon la loi du 22 avril 2004 sur les soins hospitaliers [Abrogée, actuellement
 
-nécessaires pour que les patients et les patientes puissent, en cas de catastrophe ou en situation
-d'urgence également et selon les possibilités,
+L du 13. 6. 2013 sur les soins hospitaliers (LSH); RSB 812.11] créent les conditions nécessaires pour que les
+
+patients et les patientes puissent, en cas de catastrophe ou en situation d'urgence également et selon les
+possibilités,
 a
 
 être traités, soignés et assistés selon les principes de la médecine individuelle;
@@ -531,6 +572,7 @@ Service sanitaire coordonné
 2 Avec le concours de la centrale d’appels sanitaires urgents, il coordonne l’occupation des lits d’hôpitaux
 
 en cas de catastrophe ou en situation d’urgence.
+
 3.2 Organisation
 Art. 29
 Chef ou cheffe du service sanitaire
@@ -599,6 +641,7 @@ le suivi.
 2 Le suivi intervient à la demande de la personne qui a assumé l’assistance psychologique et spirituelle
 
 d’urgence.
+
 Art. 35
 Compétence
 1 L'OSSM dispose d'un organe chargé d'établir les préparatifs et les mesures de coordination nécessaires
@@ -625,7 +668,6 @@ Art. 38
 Personnes en quête de protection
 Les personnes en quête de protection sont des civils sans logis qui doivent être assistés par suite d'une
 catastrophe ou d'une situation d'urgence ou qui demandent l'asile politique.
-
 Art. 39
 Services concernés
 1 L'assistance aux civils en quête de protection est assurée par la collaboration
@@ -664,6 +706,7 @@ cantonal et édicte les directives y relatives. Elle collabore, ce faisant, avec
 notamment la création et la direction de centres d'assistance, pour lesquels elle édicte les directives
 d'exploitation, et règle le trafic des paiements selon la législation sur l'asile en vigueur et les directives
 d'exécution de la Confédération.
+
 3 Elle conseille les organes d'exécution et soutient la formation des cadres et du personnel qualifié.
 
 Art. 42
@@ -742,6 +785,7 @@ Préfets et préfètes
 1 Les préfets et les préfètes assument les tâches de coordination et reprennent les tâches de direction
 
 lorsque les communes ne sont plus en mesure de les accomplir.
+
 2 Ils ou elles vérifient périodiquement les travaux préparatoires des OAE selon les prescriptions de
 
 l'OCAE.
@@ -766,9 +810,9 @@ fonction des besoins.
 Art. 51
 Compétences financières
 Les chefs et les cheffes des organes cantonaux de conduite disposent de compétences financières d'un
-montant de 100 000 francs à l'échelon cantonal, et de 25 000 francs à l'échelon du district, pour assumer
-des tâches de direction et de coordination pressantes en cas de catastrophe ou en situation d'urgence.
-
+montant de 100 000 francs à l'échelon cantonal, et de 25 000 francs à l'échelon de l’arrondissement
+administratif [Teneur du 14. 10. 2009] , pour assumer des tâches de direction et de coordination pressantes
+en cas de catastrophe ou en situation d'urgence.
 Art. 52
 Frais de formation
 Les organisations partenaires de la protection de la population ainsi que les communes prennent à leur
@@ -793,6 +837,7 @@ Services au profit de tiers
 
 Art. 55
 Assurance-accidents
+
 1 Les personnes qui touchent des indemnités journalières bénéficient des prestations prévues par la loi
 
 fédérale du 20 mars 1981 sur l'assurance–accidents (LAA) [RS 832.20].
@@ -821,7 +866,6 @@ Les voies de recours, les dispositions pénales et le maintien du secret sont r�
 la LCPPCi.
 9. Dispositions finales
 Art. 60
-
 Modification de textes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 26 octobre 1994 sur l'information du public (Ordonnance sur l'information, OIn)
@@ -836,7 +880,9 @@ dans les situations extraordinaires (Ordonnance concernant les frais d'intervent
 521.14]
 
 5. Ordonnance du 30 juin 1999 sur le service sanitaire dans les situations extraordinaires
-(Ordonnance sur le service sanitaire, OSS) [RSB 521.15; ROB 05–13]
+(Ordonnance sur le service sanitaire, OSS) [Abrogée, actuellement O du 23. 10. 2013 sur les soins
+hospitaliers (OSH); RSB 812.112]
+
 Art. 61
 Abrogation d'actes législatifs
 Les actes législatifs et arrêtés suivants sont abrogés:
@@ -844,6 +890,7 @@ Les actes législatifs et arrêtés suivants sont abrogés:
 la conduite, OCSE; RSB 521.10),
 2. ordonnance du 30 juin 1999 sur l'assistance dans les situations extraordinaires (ordonnance sur
 l'assistance, OASE; RSB 521.12),
+
 3. ... [Abrogé le 2. 2. 2005; ROB 05–13]
 4. ordonnance du 30 juin 1999 sur l'approvisionnement économique (OAEc; RSB 541.111).
 Art. 62
@@ -861,3 +908,6 @@ Modifications
 ROB 05–13; en vigueur dès le 1. 1. 2005
 30.11.2005 O
 ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
+14.10.2009 O
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
