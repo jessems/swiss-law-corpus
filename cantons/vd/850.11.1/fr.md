@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d5ce20c0-b876-44da-bd0b-354d6e4e2aba/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/28136e0c-270a-4205-ae85-a08193fa5ca9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "portal-html"
 ---
@@ -127,12 +127,9 @@ arrête
 
 <sup>1</sup> L'aide individuelle est subsidiaire aux assurances sociales et aux aides fédérales et cantonales en vigueur.
 
-<sup>2</sup> Elle peut être octroyée, à la personne domiciliée dans le canton de Vaud, dont les moyens financiers sont insuffisants pour financer des prestations d'aide au maintien à domicile. L'opportunité de l'octroi de l'aide et le montant alloué sont examinés au cas par cas.
+<sup>2</sup> Elle peut être octroyée, à la personne domiciliée dans le Canton de Vaud, dont les moyens financiers sont insuffisants pour financer des prestations d'aide au maintien à domicile.
 
-<sup>3</sup> Cette aide peut être fournie aux conditions cumulatives suivantes :
-
-- a. remplir les conditions de limite de revenu et de fortune des PC AVS/AI ;
-- b. fournir une attestation d'un centre médico-social ou d'un organisme reconnu. Cette attestation fixe les prestations avec le volume d'heures nécessaires ainsi que les frais effectifs du projet de maintien à domicile à la charge du bénéficiaire, sur la base d'une évaluation de ses besoins et de ses ressources.
+<sup>3</sup> L'opportunité de l'octroi de l'aide et le montant alloué sont examinés au cas par cas, sur la base d'une attestation d'un centre-médico-social ou d'un organisme reconnu. Cette attestation fixe les prestations avec le volume d'heures nécessaires ainsi que les frais effectifs du projet de maintien à domicile à la charge du bénéficiaire, sur la base d'une évaluation de ses besoins et de ses ressources.
 
 <sup>4</sup> La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
 
