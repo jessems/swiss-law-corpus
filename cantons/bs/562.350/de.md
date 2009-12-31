@@ -1,107 +1,342 @@
 ---
 jurisdiction: "BS"
 number: "562.350"
-title: "Verordnung über die Zuteilung von Standplätzen im Bereich Messen und Märkte"
+title: "Gebührenverordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2007-04-22"
-source: "https://www.lexfind.ch/tolv/19135/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/19138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4437"
 format: "pdf"
 ---
 
-Zuteilung von Standplätzen: V
-
 562.350
 
-Verordnung über die Zuteilung von Standplätzen im Bereich
-Messen und Märkte
-Vom 28. März 2000
-Der Regierungsrat des Kantons Basel-Stadt beschliesst:
-Geltungsbereich
-§ 1. Diese Verordnung regelt im Bereich Messen und Märkte die Zuteilung der Standplätze und legt die Voraussetzungen fest, welche für
-die Gewährleistung der öffentlichen Sicherheit erfüllt sein müssen.
-Bewilligungsbehörde
-§ 2. Zuständig für die Zuteilung der Standplätze auf den wiederkehrenden Messen und Märkten ist die Abteilung Administrative Dienste
-des Sicherheitsdepartementes1).
-Konsultativkommission für Messen und Märkte
-§ 3. Die Vorsteherin oder der Vorsteher des Sicherheitsdepartementes2) bestellt eine Konsultativkommission, in der mehrheitlich Mitglieder privater, messe- und marktneutraler Organisationen des Kantons
-Basel-Stadt Einsitz nehmen.
-2
-Die Bewilligungsbehörde legt der Kommission die vorgesehene Zuteilung der Standplätze zur Begutachtung und zur Abgabe allfälliger
-Empfehlungen vor.
-3
-Die Bewilligungsbehörde und die Kommission bereinigen die Zuteilung der Standplätze. Die definitive Zuteilung erfolgt durch die Bewilligungsbehörde.
+Gebührenverordnung
 
-1)
+Gebührenverordnung betreffend Messen und Märkte in der
+Stadt Basel
+Vom 11. August 2009 (Stand 1. Januar 2010)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März
+1972 1 ,
+beschliesst:
 
-§ 2: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
-14. 9. 2004 (wirksam seit 1. 1. 2005).
-2)
-§ 3 Abs. 1: Siehe Fussnote 1.
+§ 1.
+Die Fachstelle Messen und Märkte der Abteilung Aussenbeziehungen und
+Standortmarketing des Präsidialdepartements des Kantons Basel-Stadt
+erhebt folgende Standplatzgebühren, und zwar pro Standplatz und Veranstaltung:
 
 1
-1. 5. 2007 76
+
+1. Basler Herbstmesse:
+Kindergeschäfte
+Kategorie 1
+Fahrgeschäfte für Kinder,
+weitere Kinderattraktionen
+Fahrgeschäfte
+Kategorie 2
+Allgemeine Fahrgeschäfte,
+deren Gebühren nicht
+anderweitig geregelt sind
+Kategorie 3
+Autoscooter und Geisterbahnen mit fahrenden
+Fahrgastgondeln
+Schiess- und Spielgeschäfte
+Kategorie 4
+Schiess- und Spielgeschäfte
+Kategorie 5
+Schiess- und Spielgeschäfte,
+Rund-Pavillons
+
+1
+
+CHF 50 pro m2
+
+bis 100 m2
+101 m bis 200 m2
+201 m2 bis 500 m2
+ab 501 m2
+2
+
+CHF 100 pro m2
+CHF 45 pro m2
+CHF 35 pro m2
+CHF 15 pro m2
+CHF 45 pro m2
+
+CHF 150 pro m2
+
+CHF 130 pro m2
+
+SG 153.800.
+1
 
 562.350
 
 Handel / Märkte / Schaustellungen
 
-Zuteilung der Standplätze
-§ 4. Die Anzahl der möglichen Bewilligungen richtet sich nach der jeweiligen Anzahl der zur Verfügung stehenden Standplätze.
+Verpflegungs- und Süsswarengeschäfte
+Kategorie 6
+CHF 450 pro m2
+Verpflegungsgeschäfte
+bis 20 m2
 2
-Es besteht kein Anspruch auf Zuteilung eines Standplatzes oder
-eines bestimmten Standplatzes; auch nicht für Personen, denen früher
-eine Standplatzbewilligung erteilt worden ist.
-3
-Das Departement kann eine befristete Dauerbewilligung einführen
-(Stammbeschickung), für die ein Gebührenzuschlag von 20% erhoben
-wird. Das Nähere regelt ein Reglement.3)
-4
-Bei jedem Bewilligungsverfahren sind die Bedeutung der Veranstaltung für den Kanton Basel-Stadt, das Publikumsbedürfnis sowie das öffentliche Interesse an Ruhe, Ordnung und Sicherheit zu berücksichtigen.
-Sicherheit
-§ 5. Inhaberinnen und Inhaber von Fahrgeschäften und fliegenden
-Bauten haben mit dem Gesuch Sicherheitsnachweise von behördlich
-anerkannten Prüfungsstellen vorzulegen.
+ohne Süsswarengeschäfte
+ab 21 m
+CHF 400 pro m2
+Es werden nur Verkaufs- und Produktionsflächen ohne Dachmasse
+verrechnet.
+CHF 30 pro m2
+Separate Steh- oder Sitzflächen
+Separate Lagerflächen
+CHF 20 pro m2
+Kategorie 7
+CHF 300 pro m2
+bis 12 m2
+Süsswarengeschäfte und
+Marronigeschäfte
+ab 13 m2
+CHF 250 pro m2
+Es werden nur Verkaufs- und Produktionsflächen ohne Dachmasse
+verrechnet.
+CHF 30 pro m2
+Separate Steh- oder Sitzflächen
+Separate Lagerflächen
+CHF 20 pro m2
+Handelsgeschäfte
+Kategorie 8
+Handelsgeschäfte,
+staatliche Einheiten;
+Marktbuden
+staatliche Einheiten;
+Marktstände
+Handelsgeschäfte,
+eigene Einheiten
+eigene Einheiten
+«Häfelimärt»
+
+CHF 210 pro m2
+zuzügl. MWSt
+
+bis 12 m2
+ab 13 m2
+
+CHF 160 pro m2
+zuzügl. MWSt
+CHF 150 pro m2
+CHF 100 pro m2
+CHF 15 pro m2
+
+Fahrzeuge
+Kategorie 9
+Wohnmobile, Wohn-,
+CHF 15 pro m2
+Küchen-, Stallwagen, etc.
+In den Messehallen wird ein Zuschlag von 20% auf den obigen Gebühren verechnet.
+2. Basler Weihnachtsmarkt:
+Handelsgeschäfte
+Kategorie 1
+Handelsgeschäfte, staatliche Einheiten;
+Marktbuden
 2
-Die Sicherheitsnachweise entbinden nicht, eine Betriebshaftpflichtversicherung abzuschliessen, deren Deckungshöhe sich nach dem Gefährdungspotential der Anlage zu richten hat.
-3
-Die Bewilligungsinhaberinnen und Bewilligungsinhaber haben während der Veranstaltung zur Gewährleistung der Sicherheit des Publikums alle notwendigen Massnahmen zu treffen sowie ihre Fahrgeschäfte und fliegenden Bauten laufend auf Mängel hin zu kontrollieren
-beziehungsweise kontrollieren zu lassen.
-Auswahlverfahren
-§ 6. Liegen mehr Gesuche vor, als Standplätze zur Verfügung stehen,
-so findet ein Auswahlverfahren statt.
-2
-Als massgebliche Kriterien sind dabei in erster Linie zu beachten:
-a) das Rotationsprinzip (es darf nicht immer den gleichen Gesuchstellerinnen oder Gesuchstellern eine Bewilligung erteilt werden,
-sondern es muss von Zeit zu Zeit ein Wechsel stattfinden),
-b) die Attraktivität des Standes (Angebot, Präsentation) unter Berücksichtigung des Charakters der Messe und des Marktes,
-c) das Gegenrecht im kommunalen, interkantonalen und internationalen Verhältnis; die Bewilligungsbehörde behält sich Erkundigungen hinsichtlich der Gewährung des Gegenrechts vor.
 
-3)
-
-2
-
-§ 4 Abs. 3 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
-
-Zuteilung von Standplätzen: V
+CHF 400 pro m2
+zuzügl. MWSt
 
 562.350
 
-Veranstaltungen von übergeordneter Bedeutung
-§ 7. Die Standplätze für Messen und Märkte können vorübergehend
-für öffentliche Veranstaltungen von übergeordneter Bedeutung in Anspruch genommen werden.
+Gebührenverordnung
+
+Kategorie 2
+Eigene Einheiten
+
+bis 18 m2
+19 m bis 30 m2
+ab 31 m2
 2
-Die Bewilligungsbehörde informiert die Betroffenen zum frühestmöglichen Zeitpunkt.
+
+CHF 350 pro m2
+CHF 100 pro m2
+CHF 50 pro m2
+
+Verpflegungs- und Süsswarengeschäfte
+Kategorie 3
+Verpflegungsgeschäfte
+CHF 500 pro m2
+ohne Süsswarengeschäfte
+Es werden nur Verkaufs- und Produktionsflächen ohne Dachmasse
+verrechnet.
+CHF 50 pro m2
+Separate Steh- oder Sitzflächen
+Separate Lagerflächen
+CHF 20 pro m2
+Kategorie 4
+CHF 450 pro m2
+Süsswarengeschäfte und
+Marronigeschäfte
+Es werden nur Verkaufs- und Produktionsflächen ohne Dachmasse
+verrechnet.
+CHF 30 pro m2
+Separate Steh- oder Sitzflächen
+Separate Lagerflächen
+CHF 20 pro m2
+Fahrgeschäfte
+Für Fahrgeschäfte, die für den Basler Weihnachtsmarkt zugelassen
+werden, gelten die Gebühren der Basler Herbstmesse.
+3. Basler Stadtmarkt:
+Handelsgeschäfte mit Jahresbewilligung
+Kategorie 1
+CHF 50 pro m2
+Teilnahme pro Woche:
+bis 6 m2
+(Mindestbelegung)
+5–6 Tage
+ab 7 m2 zusätzlich
+CHF 4 pro m2
+(Berechnung pro Monat)
+CHF 3.50 pro m2
+Teilnahme pro Woche:
+bis 6 m2
+(Mindestbelegung)
+1–4 Tage
+ab 7 m2 zusätzlich
+CHF 0.50 pro m2
+(Berechnung pro Tag)
+Alle Handelsgeschäfte mit Jahresbewilligung erhalten jeweils eine
+Monatsrechnung. Teilnahmen ausserhalb der angemeldeten Markttage werden separat verrechnet. Die angemeldeten Tage sind einzuhalten, andernfalls ein anderer Tarif zur Anwendung gelangen kann.
+
 3
-Die bereits entrichteten Gebühren werden zurückerstattet.
-Rechtsmittel
-§ 8. Gegen Verfügungen der Bewilligungsbehörde kann gemäss den
-allgemeinen Bestimmungen des Organisationsgesetzes Rekurs erhoben werden.
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.4)
 
-4)
+562.350
 
-Wirksam seit 2. 4. 2000.
+Handel / Märkte / Schaustellungen
 
-3
-1. 5. 2007 76
+Handelsgeschäfte ohne Jahresbewilligung
+Kategorie 2
+CHF 3.50 pro m2
+Tagesgebühr:
+bis 6 m2
+(Mindestbelegung)
+CHF 0.50 pro m2
+ab 7 m2 zusätzlich
+Administrationsgebühr
+CHF 10
+pro Teilnahme
+Die Gebühren für Handelsgeschäfte ohne Jahresbewilligung sind jeweils vor Ort bar zu bezahlen.
+Verpflegungsgeschäfte mit Jahresbewilligung
+Kategorie 3
+CHF 60 pro m2
+Teilnahme pro Woche:
+bis 6 m2
+(Mindestbelegung)
+5–6 Tage
+ab 7 m2 zusätzlich
+CHF 10 pro m2
+(Berechnung pro Monat)
+Alle Verpflegungsgeschäfte mit Jahresbewilligung erhalten jeweils
+eine Monatsrechnung. Geschäfte, die sowohl Handels- wie auch Verpflegungsware anbieten, werden gemäss der entsprechenden Kategorie verrechnet, sofern ein klar getrennter Verkauf mit separater
+Theke stattfindet. Sollte eine räumlich klare Unterscheidung nicht
+möglich sein, kommen die Gebühren für Verpflegungsgeschäfte mit
+Jahresbewilligung zur Anwendung.
+4. Neuwarenmarkt:
+Neuwarengeschäfte mit Jahresbewilligung
+Kategorie 1
+CHF 10 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+CHF 10 pro Tiefenmeter
+Gebührenzuschlag für Tiefen von
+mehr als 3 Metern pro Tag
+Neuwarengeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10% auf den Jahresgesamtbetrag.
+Neuwarengeschäfte ohne Jahresbewilligung
+Kategorie 2
+CHF 10 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+CHF 10 pro Tiefenmeter
+Gebührenzuschlag für Tiefen von
+mehr als 3 Metern pro Tag
+
+4
+
+562.350
+
+Gebührenverordnung
+
+Verpflegungs- und Süsswarengeschäfte mit Jahresbewilligung
+Kategorie 3
+CHF 20 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+Verpflegungs- und Süsswarengeschäfte können als Ergänzung zum
+Neuwarenangebot zugelassen werden. Diese erhalten nur mit einer
+Jahresbewilligung (mit 10% Ermässigung) einen Standplatz.
+5. Flohmärkte:
+Flohmarktgeschäfte mit Jahresbewilligung
+Kategorie 1
+CHF 10 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+Flohmarktgeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10% Ermässigung auf dem Jahresgesamtbetrag.
+Flohmarktgeschäfte ohne Jahresbewilligung
+Kategorie 2
+CHF 10 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+Verpflegungs- und Süsswarengeschäfte mit Jahresbewilligung
+Kategorie 3
+CHF 20 pro Laufmeter
+Standplatzgebühr mit mindestens
+2 Laufmetern
+Verpflegungs- und Süsswarengeschäfte können als Ergänzung zum
+Flohmarktangebot zugelassen werden. Diese erhalten nur mit einer
+Jahresbewilligung (mit 10% Ermässigung) einen Standplatz.
+6. Quartiermärkte:
+Berechnung nach
+Gesamtfläche des
+jeweiligen Quartiermarktes
+
+Mindestbelegung 50 m2
+
+7. Weihnachtsbaummarkt:
+Berechnung nach Platzvergabe
+Administrationsgebühr
+8. Zirkusse:
+Beanspruchung der Rosentalanlage
+
+CHF 1.10 pro m2
+
+CHF 300 pro Platz
+CHF 50 pro Platzvergabe
+
+CHF 650 pro Tag
+
+5
+
+562.350
+
+Handel / Märkte / Schaustellungen
+
+Für spezielle Geschäfte etc., die nicht veranstaltungstypisch sind, aber zur
+Attraktivitätssteigerung der Veranstaltung beitragen, kann die Gebühr reduziert werden.
+
+2
+
+§ 2.
+Zusätzliche Leistungen für Werbung, Administration, Logistik, Energie,
+Reinigung, Instandstellung, Dekoration, Abfallentsorgung, Wasser- und
+Abwasserleitungen usw. hat der Bewilligungsnehmer bzw. die Bewilligungsnehmerin bei sämtlichen Messen und Märkten selbst zu organisieren
+und zu bezahlen.
+
+1
+
+§ 3.
+Für den Erlass einer begründeten Ablehnungsverfügung erhebt die Abteilung Aussenbeziehungen und Standortmarketing eine Gebühr in der Höhe
+von CHF 200.
+
+1
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2010 wirksam.
+Auf den gleichen Zeitpunkt wird die Gebührenverordnung betreffend Messen und Märkte vom 17. Juni 2003 aufgehoben.
+
+6
