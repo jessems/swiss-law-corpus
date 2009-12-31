@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/122518/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -726,8 +726,8 @@ Verpflichtung zugunsten der Sonderrechnung ausgewiesen.
 
 Art. 38
 Verwaltungsrechnung
-In der Verwaltungsrechnung ist die Integration mindestens in der zweistufigen funktionalen Gliederung und
-der zweistufigen Artengliederung vorzunehmen. Die Veränderungen von Schuld- und
+In der Verwaltungsrechnung ist die Integration mindestens in der zweistufigen funktionalen Gliederung
+und der zweistufigen Artengliederung vorzunehmen. Die Veränderungen von Schuld- und
 Forderungsverhältnissen (Erhöhung bzw. Rückzahlung von Darlehen und Beteiligungen) sind zu
 eliminieren.
 Art. 39
@@ -812,8 +812,8 @@ Versammlung des kompetenten Organs der Gemeinde teil, an der über die Genehmigu
 Jahresrechnung beschlossen wird.
 6 Eine Kopie des Bestätigungsberichts mit Einschränkungen oder Rückweisungsantrag ist vom
 
-Rechnungsprüfungsorgan unmittelbar nach der definitiven Schlussbesprechung dem zuständigen
-Regierungsstatthalteramt zuhanden des AGR einzureichen.
+Rechnungsprüfungsorgan unmittelbar nach der definitiven Schlussbesprechung dem AGR sowie dem
+Regierungsstatthalteramt einzureichen. [Fassung vom 6. 10. 2009]
 8. Wirkungsorientierte Steuerungsmodelle und Abweichung von den Bestimmungen über den
 Finanzhaushalt
 Art. 47
@@ -1131,8 +1131,8 @@ Musikschulen
 
 217
 
-Schulliegenschaften (Kindergarten sofern nicht zuteilbar, Primarstufe
-und Sekundarstufe 1)
+Schulliegenschaften (Kindergarten sofern nicht
+zuteilbar, Primarstufe und Sekundarstufe 1)
 
 218
 
@@ -1369,7 +1369,8 @@ AHV-Zweigstelle
 
 501
 
-Gemeindeanteil am Beitrag des Kantons für die AHV
+Gemeindeanteil am Beitrag des Kantons für die
+AHV
 
 51
 
@@ -1453,7 +1454,8 @@ Zuschüsse an minderbemittelte Personen
 
 582
 
-Weitere Wohlfahrts-, Vor- und Sozialhilfeeinrichtungen
+Weitere Wohlfahrts-, Vor- und
+Sozialhilfeeinrichtungen
 
 583
 
@@ -1461,11 +1463,13 @@ Asylwesen
 
 584
 
-Dem Lastenausgleich unterliegende Personalkosten Sozialarbeiter
+Dem Lastenausgleich unterliegende
+Personalkosten Sozialarbeiter
 
 585
 
-Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder
+Inkassohilfe und Bevorschussung von
+Unterhaltsbeiträgen für Kinder
 
 587
 
@@ -1905,7 +1909,8 @@ Personalaufwand
 
 300
 
-Personalaufwand der Behörden und Kommissionen
+Personalaufwand der Behörden und
+Kommissionen
 
 301
 
@@ -1929,7 +1934,8 @@ Unfall- und Krankenversicherungsbeiträge
 
 306
 
-Dienstkleider, Wohnungs- und Verpflegungszulagen
+Dienstkleider, Wohnungs- und
+Verpflegungszulagen
 
 307
 
@@ -1965,7 +1971,8 @@ Verbrauchsmaterialien
 
 314
 
-Dienstleistungen Dritter für den baulichen Unterhalt
+Dienstleistungen Dritter für den baulichen
+Unterhalt
 
 315
 
@@ -1981,7 +1988,8 @@ Spesenentschädigungen
 
 318
 
-Dienstleistungen und Honorare, allg. Verwaltungsaufwand
+Dienstleistungen und Honorare, allg.
+Verwaltungsaufwand
 
 319
 
@@ -2017,7 +2025,8 @@ Finanzvermögen
 
 331
 
-Verwaltungsvermögen - harmonisierte Abschreibungen
+Verwaltungsvermögen - harmonisierte
+Abschreibungen
 
 332
 
@@ -2237,7 +2246,8 @@ Schulgelder
 
 434
 
-Andere Benützungsgebühren und Dienstleistungen
+Andere Benützungsgebühren und
+Dienstleistungen
 
 435
 
@@ -2523,11 +2533,13 @@ Passivierte Einnahmen
 
 592
 
-Übertrag Einnahmenüberschuss in die Laufende Rechnung
+Übertrag Einnahmenüberschuss in die Laufende
+Rechnung
 
 595
 
-Übertrag Abgänge von Liegenschaften des Finanzvermögens
+Übertrag Abgänge von Liegenschaften des
+Finanzvermögens
 
 6
 
@@ -2603,7 +2615,8 @@ Private Haushalte
 
 629
 
-Übrige Rückzahlungen von Darlehen und Beteiligungen
+Übrige Rückzahlungen von Darlehen und
+Beteiligungen
 
 63
 
@@ -2715,7 +2728,8 @@ Aktivierte Ausgaben
 
 695
 
-Übertrag Zugänge von Liegenschaften des Finanzvermögens
+Übertrag Zugänge von Liegenschaften des
+Finanzvermögens
 
 Anhang 4:
 Konten der Bestandesrechnung
@@ -2949,8 +2963,8 @@ Vorschüsse für Spezialfinanzierungen
 
 1280
 
-Vorschüsse für Spezialfinanzierungen gestützt auf übergeordnetes
-Recht
+Vorschüsse für Spezialfinanzierungen gestützt auf
+übergeordnetes Recht
 
 1281
 
@@ -3111,11 +3125,13 @@ Verpflichtungen für Spezialfinanzierungen
 
 2280
 
-Spezialfinanzierungen gestützt auf übergeordnetes Recht
+Spezialfinanzierungen gestützt auf
+übergeordnetes Recht
 
 2281
 
-Spezialfinanzierungen gestützt auf Gemeindereglemente
+Spezialfinanzierungen gestützt auf
+Gemeindereglemente
 
 23
 
@@ -3132,3 +3148,6 @@ Eigenkapital
 Anhang 5
 23.2.2005 DV
 BAG 05–20, in Kraft am 1. 5. 2005
+Änderungen
+6.10.2009 V
+BAG 09–114, in Kraft am 1. 1. 2010
