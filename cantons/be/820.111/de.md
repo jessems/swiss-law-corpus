@@ -3,299 +3,136 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104741/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
 
 820.111
-16. Mai 1990
+14. Oktober 2009
 
 Verordnung
 über die Umweltverträglichkeitsprüfung (KUVPV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf
-–
-
-Artikel 9, 36 und 37 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (USG)
-[SR 814.01],
-
-–
-
-die Verordnung des Bundesrates vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung
-(UVPV) [SR 814.011]
-
-–
-
-das Koordinationsgesetz vom 21. 3. 1994 [BSG 724.1],
-
-–
-
-sowie Artikel 1 und 8 der Verordnung über die Organisation und die Aufgaben der Bau-,
-Verkehrs- und Energiedirektion vom 18. 10. 1995 [BSG 152.221.191],
-
-auf Antrag der Bau-, Verkehrs- und Energiedirektion, [Ingress Fassung vom 18. 12. 1996]
+gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
+(Umweltschutzgesetz, USG) [ [SR 814.01]] sowie die Verordnung des Bundesrates vom 19. Oktober 1988
+über die Umweltverträglichkeitsprüfung (UVPV) [SR 814.011],
+auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
+
 Art. 1
-Geltungsbereich
-Die Verordnung regelt die Durchführung der Umweltverträglichkeitsprüfung (Art. 9 USG [SR 814.01]) im
-Kanton Bern.
+Gegenstand
+Diese Verordnung regelt die Durchführung der Umweltverträglichkeitsprüfung (UVP).
 Art. 2
-Kantonales Umweltrecht
-Bei der Umweltverträglichkeitsprüfung wird festgestellt, ob das Projekt die Vorschriften des Bundes (Art. 3
-UVPV [SR 814.011]) und die entsprechenden kantonalen Vorschriften einhält.
-Art. 3
-Gesuchsteller
-1 Wer eine Anlage, die nach der UVPV geprüft werden muss, errichten oder ändern will, muss bei der
-
-Projektierung einen Bericht über die Auswirkungen der Anlage auf die Umwelt erstellen (Art. 7 UVPV [SR
-814.011]). Er gilt als Gesuchsteller. [Fassung vom 3. 3. 2004]
-2 Erfolgt die Umweltverträglichkeitsprüfung im Rahmen des Erlasses einer Überbauungsordnung, gilt der
-
-Bauherr als Gesuchsteller.
-3 Bei Projekten des Kantons oder der Gemeinden gilt die Behörde, die das Projekt vorbereitet, als
-
-Gesuchstellerin.
-4 Bei Meliorationen gelten bis zur Konstituierung des Trägers die Initianten als Gesuchsteller. Sie
-
-bestellen einen gemeinsamen Vertreter.
-Art. 4
-Zuständige Fachstellen [Fassung vom 3. 3. 2004]
-1 Das Amt für Umweltkoordination und Energie (AUE) [Fassung vom 26. 10. 2005] ist als UVP-Fachstelle
-
-zuständig für die Beratung in allgemeinen Fragen zur UVP und für die Koordination nach Artikel 14 Absatz
-1 und Artikel 21 UVPV [SR 814.011]. Sie unterbreitet der Leitbehörde ihre Gesamtbeurteilung der
-Umweltverträglichkeit (Art. 12 und 13 UVPV). Vorbehalten bleibt Artikel 6 Absatz 4. [Fassung vom 18. 12.
-1996]
-2 Zur Beurteilung der in der UVP zu behandelnden Teilbereiche sind die Fachstellen zuständig, welche
-
-die Vorschriften über den Umweltschutz in diesen Teilbereichen vollziehen (zuständige Fachstellen).
-[Fassung vom 3. 3. 2004]
-
-Art. 5
-
-... [Aufgehoben am 3. 3. 2004]
-Art. 6
-Zuständige Behörde (Leitbehörde) [Fassung vom 18. 12. 1996]
-1 Als zuständige Behörde gemäss Artikel 5 Absatz 1 UVPV [SR 814.011] gilt jene Behörde, die im
-
-massgeblichen Verfahren entscheidet (Art. 7 und Anhang). Ihr obliegt als Leitbehörde gemäss Artikel 4
-Absatz 2 KoG auch die Vorbereitung der Prüfung, soweit nicht besondere Aufgaben ausdrücklich anderen
-Stellen übertragen sind. [Fassung vom 18. 12. 1996]
-2 Insbesondere obliegen ihr
-
+Gesuchstellerinnen oder Gesuchsteller
+Als Gesuchstellerinnen oder Gesuchsteller im Sinn von Artikel 7 ff. UVPV gelten
 a
 
-der Entscheid, ob bei der Errichtung oder Änderung einer Anlage eine UVP durchgeführt werden
-muss;
+bei der UVP im Verfahren der Überbauungsordnung die Bauherrin oder der Bauherr,
 
 b
 
-die Anhörung des AUE [Fassung vom 26. 10. 2005] vor Erlass des Verfahrensprogramms gemäss
-Artikel 6 KoG [BSG 724.1]; [Fassung vom 18. 12. 1996]
+bei Projekten des Kantons oder der Gemeinden diejenige Behörde, die das Projekt vorbereitet,
 
 c
 
-die Bekanntmachung des Berichtes, der Beurteilungen und Anträge des AUE [Fassung vom 26.
-10. 2005] und der Fachstellen sowie der Ergebnisse der Prüfung; [Die Buchstaben c, d, e
-entsprechen den bisherigen Buchstaben b, c, d]
+bei Meliorationen bis zur Konstituierung des Trägers die Initianten, die zu diesem Zweck eine
+gemeinsame Vertretung bezeichnen.
+
+Art. 3
+Zuständige Fachstellen
+1 Das Amt für Umweltkoordination und Energie (AUE) ist die zuständige Umweltschutzfachstelle nach
+
+Artikel 12 Absatz 1 UVPV. Es ist insbesondere zuständig für
+a
+
+die Stellungnahme nach Artikel 8 Absatz 2 UVPV zu Voruntersuchung und Pflichtenheft,
+
+b
+
+die Gesamtbeurteilung der Umweltverträglichkeit nach Artikel 13 Absatz 3 und 4 UVPV,
+
+c
+
+die Koordination der Stellungnahmen der zuständigen Fachstellen zuhanden des Bundesamtes
+für Umwelt (BAFU) und zuhanden der kantonalen Behörde bei Projekten, die von einer
+Bundesbehörde geprüft werden (Art. 12 Abs. 2 UVPV),
 
 d
 
-der Entscheid über die Anträge des Gesuchstellers zur Geheimhaltung; [Die Buchstaben c, d, e
-entsprechen den bisherigen Buchstaben b, c, d]
+den Erlass von Richtlinien nach Artikel 10 Absatz 2 UVPV,
 
 e
 
-die Anordnung weiterer Untersuchungen; [Die Buchstaben c, d, e entsprechen den bisherigen
-Buchstaben b, c, d]
+die Beratung in allgemeinen Fragen betreffend die UVP.
 
-f
+2 Die Leitbehörde hört das AUE an, bevor sie das Verfahrensprogramm erlässt.
+3 Zur Beurteilung der in der UVP zu behandelnden Teilbereiche sind die Fachstellen zuständig, welche
 
-die Koordination mit Verfahren, die nicht unter Artikel 21 UVPV fallen; [Eingefügt am 18. 12. 1996]
-
-g
-
-die Anhörung der Subventionsbehörden (Art. 22 UVPV). [Eingefügt am 18. 12. 1996]
-
-3 Ist der Grosse Rat oder der Regierungsrat Leitbehörde, entscheidet der Regierungsrat nach Absatz 2
-
-Buchstabe a; die Aufgaben nach Absatz 2 Buchstaben b bis g werden von der in der Sache zuständigen
-Direktion wahrgenommen. [Fassung vom 18. 12. 1996]
-4 Die Leitbehörde kann anordnen, dass sie die Koordination der Verfahren nach Artikel 21 UVPV selber
-
-durchführt. In diesem Fall holt sie zur Gesamtbeurteilung einen Amtsbericht des AUE [Fassung vom 26. 10.
-2005] ein. [Eingefügt am 18. 12. 1996]
-Art. 7
+die Vorschriften über den Umweltschutz in diesen Teilbereichen vollziehen.
+Art. 4
 Massgebliches Verfahren
-1 Das massgebliche Verfahren für die Durchführung der Umweltverträglichkeitsprüfung bei der Errichtung
+1 Das massgebliche Verfahren für die Durchführung der UVP bei der Errichtung oder Änderung von UVP-
 
-oder Änderung von UVP-pflichtigen Anlagen wird unter Vorbehalt von Absatz 2 im Anhang bestimmt.
-2 Wird für die Errichtung einer UVP-pflichtigen Anlage eine kantonale oder kommunale
+pflichtigen Anlagen wird im Anhang bestimmt.
+2 Die Vorprüfung und Genehmigung der Überbauungsordnung gilt als massgebliches Verfahren, wenn die
 
-Überbauungsordnung (Art. 88 bzw. 102 BauG [BSG 721.0] erlassen und ermöglicht diese eine
-umfassende Prüfung der Umweltverträglichkeit (Art. 5 UVPV [SR 814.011], gilt der Erlass der
-Überbauungsordnung als massgebliches Verfahren. [Fassung vom 18. 12. 1996]
-3 Wenn beim Erlass der Überbauungsordnung keine umfassende Prüfung der Umweltverträglichkeit
+Überbauungsordnung eine umfassende Prüfung der Umweltverträglichkeit ermöglicht.
+Art. 5
 
-möglich ist, wird die erste Stufe der UVP im Rahmen der Überbauungsordnung, die zweite Stufe im
-Rahmen des massgeblichen Verfahrens gemäss Anhang durchgeführt. [Fassung vom 18. 12. 1996]
-4 Für die Bestimmung des massgeblichen Verfahrens bei Änderungen bestehender Anlagen ist
+Zugänglichkeit von Bericht und Entscheid
+1 Die Publikation nach Artikel 15 Absatz 3 und Artikel 20 Absatz 1 UVPV erfolgt im kantonalen Amtsblatt
 
-unerheblich, ob und in welchem Verfahren die Errichtung der Anlage geprüft worden ist. [Entspricht dem
-bisherigen Absatz 3]
+und im Amtsanzeiger.
+2 Die Publikation nach Artikel 15 UVPV erfolgt so früh wie möglich, spätestens zusammen mit der
+
+Publikation des Projekts im massgeblichen Verfahren.
+Art. 6
+Mitwirkung des BAFU bei kantonalen Verfahren
+1 Ist das BAFU gestützt auf den Anhang zur UVPV anzuhören, legt ihm das AUE die Stellungnahme zu
+
+Voruntersuchung und Pflichtenheft sowie die Gesamtbeurteilung vor und bezieht seine Stellungnahme in
+die Endfassungen ein.
+2 Ist das BAFU gestützt auf Artikel 6 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über den Wald
+
+(Waldgesetz, WaG) [SR 921.0] anzuhören, führt das Amt für Wald (KAWA) die Anhörung durch und leitet
+das Ergebnis an das AUE weiter.
+Art. 7
+Koordination mit Subventionsentscheiden
+1 Die Leitbehörde holt die Stellungnahme der Subventionsbehörde des Bundes nach Artikel 22 Absatz 1
+
+UVPV über die kantonale Subventionsbehörde ein.
+2 Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung.
 
 Art. 8
-Pflichtenheft
-1 Das AUE [Fassung vom 26. 10. 2005] nimmt aufgrund der Ergebnisse der Voruntersuchung zuhanden
-
-des Gesuchstellers zum Pflichtenheft Stellung. Sie zieht dabei die zuständigen Fachstellen bei. [Fassung
-vom 3. 3. 2004]
-2 Sie nimmt innerhalb von zwei Monaten Stellung. Wenn das Bundesamt für Umwelt, Wald und
-
-Landschaft (BUWAL) anzuhören ist (Art. 13a UVPV [SR 814.011]), beträgt die Frist für die Stellungnahme
-vier Monate. [Fassung vom 3. 3. 2004]
-3 ... [Aufgehoben am 3. 3. 2004]
+Behandlungsfristen
+Für die Behandlungsfristen gilt Artikel 2 des Koordinationsgesetzes vom 21. März 1994 (KoG) [BSG
+724.1].
 
 Art. 9
-Bekanntmachung des Umweltverträglichkeits-Berichts
-1 Die Bekanntmachung des Umweltverträglichkeitsberichtes nach Art. 15 UVPV [SR 814.011] erfolgt im
-
-kantonalen Amtsblatt und im Amtsanzeiger durch die Publikation des Hinweises, wo der Bericht
-eingesehen werden kann. Die Bekanntmachung erfolgt so früh als möglich, spätestens zusammen mit der
-Publikation des Projekts im massgeblichen Verfahren.
-2 ... [Aufgehoben am 18. 12. 1996]
-
+Aufhebung eines Erlasses
+Die Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung (KUVPV) wird aufgehoben
+(BSG 820.111).
 Art. 10
-Beurteilung der Umweltverträglichkeit durch die zuständigen Fachstellen [Fassung vom 3. 3. 2004]
-1 Die zuständigen Fachstellen beurteilen den Umweltverträglichkeitsbericht und die Umweltverträglichkeit
-
-im Rahmen ihrer Zuständigkeit und stellen dem AUE [Fassung vom 26. 10. 2005] innert Monatsfrist Antrag.
-[Fassung vom 3. 3. 2004]
-2 Soweit besondere Bewilligungen nach Artikel 21 UVPV [SR 814.011] erforderlich sind, beantragen die
-
-zuständigen [Fassung vom 3. 3. 2004] Fachstellen gleichzeitig, ob und unter welchen Voraussetzungen die
-Leitbehörde die Bewilligung erteilen kann. [Fassung vom 18. 12. 1996]
-3 Bei Strassenbauvorhaben, bei denen das Tiefbauamt für den Kanton Bern die Rolle des Gesuchstellers
-
-inne hat, obliegt die Beurteilung, ob das Projekt den Vorschriften über den Lärm entspricht, dem
-Fachausschuss für Lärmfragen. [Fassung vom 18. 12. 1996]
-4 ... [Aufgehoben am 3. 3. 2004]
-5 Bei Projekten, bei denen das BUWAL nach Artikel 6 Absatz 2 des Bundesgesetzes über den Wald vom
-
-4. Oktober 1991 (Waldgesetz, WaG [SR 921.0]) durch die kantonale Forstbehörde anzuhören ist,
-verlängert sich die Frist nach Absatz 1 um zwei Monate. [Eingefügt am 4. 7. 2001]
-Art. 11 [Fassung vom 18. 12. 1996]
-Gesamtbeurteilung der Umweltverträglichkeit durch das AUE [Fassung vom 26. 10. 2005]
-1 Das AUE [Fassung vom 26. 10. 2005] erarbeitet aufgrund der Stellungnahmen und Anträge der
-
-zuständigen [Fassung vom 3. 3. 2004] Fachstellen die Gesamtbeurteilung der Umweltverträglichkeit und
-stellt der Leitbehörde unter Beilage der eingegangenen Unterlagen innert Monatsfrist Antrag.
-2 Bei Differenzen und Lücken in den Stellungnahmen der Fachstellen, verfügt das AUE [Fassung vom 26.
-
-10. 2005] zusätzlich über eine Frist von einem Monat.
-3 Bei Projekten, bei denen das BUWAL nach Artikel 17 mitzuwirken hat, beträgt
-
-a
-
-die Frist für den Entwurf der Gesamtbeurteilung zuhanden des BUWAL einen Monat ab Eingang
-der Stellungnahmen und Anträge der zuständigen [Fassung vom 3. 3. 2004] Fachstellen und
-
-b
-
-die Frist für den Antrag zuhanden der Leitbehörde einen Monat ab Eingang der Stellungnahme
-des BUWAL.
-
-Art. 12
-... [Aufgehoben am 3. 3. 2004]
-Art. 13 [Fassung vom 18. 12. 1996]
-Recht zur Stellungnahme [Fassung vom 18. 12. 1996]
-Die Leitbehörde gibt der Standortgemeinde, dem Gesuchsteller und den Einsprechern von der
-Beurteilung auf angemessene Weise Kenntnis und lässt sie dazu Stellung nehmen
-Art. 14
-... [Aufgehoben am 3. 3. 2004]
-Art. 15 [Fassung vom 18. 12. 1996]
-Bekanntmachung nach Art. 20 UVPV [Fassung vom 18. 12. 1996]
-Die Bekanntmachung nach Artikel 20 UVPV [SR 814.011] erfolgt im kantonalen Amtsblatt und im
-Amtsanzeiger mit dem Hinweis, wo die Unterlagen eingesehen werden können.
-Art. 16 [Fassung vom 3. 3. 2004]
-
-Kantonale Aufgaben bei Bundes-UVP
-Bei Projekten, die von einer Bundesbehörde geprüft werden (Art. 12 Abs. 2 UVPV [SR 814.011]), hat das
-AUE [Fassung vom 26. 10. 2005] folgende Aufgaben:
-a
-
-Sie koordiniert im UVP-Verfahren die Stellungnahmen der kantonalen Fachstellen zuhanden des
-BUWAL.
-
-b
-
-Sie koordiniert im Rahmen von spezialgesetzlich geregelten Anhörungen des Kantons durch eine
-Bundesbehörde die Stellungnahmen der kantonalen Fachstellen im Umweltbereich zuhanden der
-zuständigen kantonalen Behörde und informiert das BUWAL.
-
-Art. 16a [Eingefügt am 18. 12. 1996]
-Koordination mit Subventionsentscheiden
-1 Falls aus dem Gesuch hervorgeht, dass eine Subvention des Bundes beansprucht wird und das
-
-Vorhaben voraussichtlich nur mit dieser Subvention verwirklicht werden kann, holt die Leitbehörde über die
-kantonale Subventionsbehörde die Stellungnahme der Subventionsbehörde des Bundes ein.
-2 Das AUE [Fassung vom 26. 10. 2005] gibt in diesen Fällen dem BUWAL direkt Kenntnis von der
-
-Beurteilung der Umweltverträglichkeit durch die zuständigen [Fassung vom 3. 3. 2004] Fachstellen.
-Art. 17 [Fassung vom 4. 7. 2001]
-Mitwirkung des BUWAL bei kantonalen Verfahren
-1 Sofern das BUWAL anzuhören ist (Art. 13a UVPV [SR 814.011]), gibt ihm das AUE [Fassung vom 26. 10.
-
-2005] Kenntnis vom Entwurf der Gesamtbeurteilung unter Beilage der Stellungnahmen und Anträge der
-zuständigen [Fassung vom 3. 3. 2004] Fachstellen, holt seine Stellungnahme ein und bezieht diese in ihre
-
-eigene Beurteilung ein
-a
-
-zur Voruntersuchung und zum Pflichtenheft (Art. 8 UVPV),
-
-b
-
-zum Umweltverträglichkeitsbericht (Art. 13 UVPV).
-
-2 Die Anhörung des BUWAL nach Artikel 6 Absatz 2 des Waldgesetzes [SR 921.0] erfolgt durch die
-
-kantonale Forstbehörde, die das Ergebnis der Anhörung an das AUE [Fassung vom 26. 10. 2005] für ihre
-Gesamtbeurteilung weiterleitet.
-3 Bei Fällen, wo das BUWAL sowohl nach Artikel 13a UVPV als auch nach Artikel 6 Absatz 2 des
-
-Waldgesetzes anzuhören ist, erfolgt die Anhörung des Bundesamtes durch das AUE [Fassung vom 26. 10.
-2005] im Sinne einer kombinierten Anhörung.
-Art. 18 [Fassung vom 22. 2. 1995]
-Gebühren
-Die Gebühren richten sich nach der Verordnung über die Gebühren der Kantonsverwaltung [BSG 154.21].
-Art. 19
 Inkrafttreten
-Diese Verordnung tritt am 1. September 1990 in Kraft.
-Bern, 16. Mai 1990
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+Bern, 14. Oktober 2009
 Im Namen des Regierungsrates
-Der Präsident: Augsburger
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Vom Bundesrat genehmigt am 26. Juni 1990
-Anhang I [Fassung vom 18. 12. 1996]
-(Art. 7 Abs. 1)
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt
+am 14. Dezember 2009
+Anhang I
+(Art. 4 Abs. 1)
 UVP-Anlagen und massgebliche Verfahren im Kanton Bern
-Unter Vorbehalt von Artikel 7 Absatz 2 und Absatz 3 wird die Umweltverträglichkeit in den folgenden
-massgeblichen Verfahren (Art. 5 UVPV) geprüft:
-
-Anlagetyp [Betrifft das Vorhaben
-
+Unter Vorbehalt von Artikel 4 Absatz 2 wird die Umweltverträglichkeit in den folgenden massgeblichen
+Verfahren (Art. 5 UVPV) geprüft.
+Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch
+das BAFU angehört werden (Art. 12 Abs. 3 UVPV).
 Nr.
 
-einen mit * gekennzeichneten
-Anlagetyp, so muss im
-massgeblichen Verfahren auch
-das Bundesamt für Umwelt, Wald
-und Landschaft angehört werden
-(Art. 12 UVPV).]
-Massgebliches Verfahren
+Anlagetyp
 
 1
 
@@ -305,49 +142,62 @@ Verkehr
 
 Strassenverkehr
 
-Leitbehörde
+Massgebliches Verfahren
 
-11.1
-[Aufgehoben
-am 4. 7.
-2001]
+Leitbehörde
 
 11.2
 
 * Hauptstrassen, die mit
-Kantonsstrassen
-Bau-, Verkehrs- und
-Bundeshilfe ausgebaut werden Erlass des Strassenplans (Art. Energiedirektion
-(Art. 12 Treibstoffzollgesetz, SR 29 Strassengesetz, BSG
-[Fassung vom 29. 10.
-725.116.2)
-732.11) [Fassung vom 29. 10. 2008]
-2008]
+Kantonsstrassen A
+Bundeshilfe ausgebaut werden
+Erlass des Strassenplans
+(Art. 12 des Bundesgesetzes vom (Art. 29 des
+22. März 1985 über die
+Strassengesetzes vom 4.
+Verwendung der
+Juni 2008 [SG] [BSG
+zweckgebundenen
+732.11])
+Mineralölsteuer, [MinVG] [SR
+725.116.2])
 
+Bau-, Verkehrs- und
+Energiedirektion
+
+Gemeindestrassen Erlass Amt für Gemeinden und
+der kommunalen
+Raumordnung
+Überbauungsordnung (Art.
+43 SG und Art. 88 ff. des
+Baugesetzes vom 9. Juni
+1985 [BauG] [BSG 721.0])
 11.3
 
 Andere Hochleistungs- und
-Hauptverkehrsstrassen (HLS
-und HVS)
+Kantonsstrassen
+Hauptverkehrsstrassen (HLS und Kategorien B und C
+HVS)
+Erlass des Strassenplans
+(SG)
+
+Bau-, Verkehrs- und
+Energiedirektion
 
 Gemeindestrassen
-Justiz-, Gemeinde- und
-Genehmigung der
-Kirchendirektion
-kommunalen
-Überbauungsordnung (Art. 43
-Strassengesetz, BSG 732.11,
-und Art. 88 ff. Baugesetz, BSG
-721.0) [Fassung vom 29. 10.
-2008]
-
+Amt für Gemeinden und
+Erlass der kommunalen
+Raumordnung
+Überbauungsordnung (Art.
+43 SG und Art. 88 ff.
+BauG)
 11.4
 
-Parkhäuser und -plätze für
-mehr als 300 Motorwagen
+Parkhäuser und -plätze für mehr
+als 500 Motorwagen
 
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+(BauG)
 
 Baubewilligungsbehörde
 
@@ -358,66 +208,83 @@ Schiffahrt
 13.2
 
 Industriehafen mit ortsfesten
-Lade- und EntladeEinrichtungen
-
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+Lade- und Entlade-Einrichtungen (BauG)
 
 Baubewilligungsbehörde
 
 13.3
 
 Bootshafen mit mehr als 100
-Bootsplätzen
+Bootsplätzen in Seen oder mehr
+als 50 Bootsplätzen in
+Fliessgewässern
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 2
 
 Energie
 
-21
+21.2
+
+* Anlagen zur thermischen
+Baubewilligungsverfahren
+Energieerzeugung mit einer
+(BauG)
+Feuerungswärmeleistung oder
+einer pyrolytischen Leistung von
+– mehr als 100 MWth bei fossilen
+Energieträgern
+– mehr als 20 MWth bei
+erneuerbaren Energieträgern
+– mehr als 20 MWth bei
+kombinierten Energieträgern
+(fossil und erneuerbar)
+
+Baubewilligungsbehörde
+
+21.2a
+
+Vergärungsanlagen mit einer
+Behandlungskapazität von mehr
+als 5000 t Substrat
+(Frischsubstanz) pro Jahr
+
+Baubewilligungsbehörde
 
 Erzeugung von Energie
 
-21.2
-
-* Thermische Anlagen zur
 Baubewilligungsverfahren
-Baubewilligungsbehörde
-Energieerzeugung mit einer
-(Baugesetz, BSG 721.0)
-Feuerleistung von mehr als 100
-beco [Fassung vom 26.
-2. 2003]
-MWth
-sofern kein
-Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
+(BauG)
 
 21.3
 
-* Speicher- und Laufkraftwerke 1. Stufe
-sowie Pumpspeicherwerke mit Konzessionsverfahren [Bei
-Anlagen an internationalen
+* Speicher- und Laufkraftwerke
+sowie Pumpspeicherwerke mit
+einer installierten Leistung von
 mehr als 3 MW
-Gewässern: Bundesverfahren]
 
-(Bundesgesetz über die
-Nutzbarmachung der
-Wasserkräfte, SR 721.80)
+1. Stufe
+Konzessionsverfahren
 
 Konzessionsbehörde
-(Wassernutzungsgesetz,
-BSG 752.41)
 
-2. Stufe
-Bewilligungsbehörde
-Baubewilligungsverfahren
-(Wassernutzungsgesetz, BSG
-752.41)
+[Artikel 38 des
+Bundesgesetzes vom 22.
+Dezember 1916 über die
+Nutzbarmachung der
+Wasserkräfte
+(Wasserrechtsgesetz, WRG,
+SR 721.80). ]
+
+(Wassernutzungsgesetz
+vom 23. November 1997
+[WNG] [BSG 752.41])
+
 21.4
 
 Anlagen zur Nutzung der
@@ -425,25 +292,26 @@ Erdwärme (einschliesslich der
 Wärme von Grundwasser) mit
 mehr als 5 MWth
 
+2. Stufe
+Baubewilligungsverfahren
+(BauG)
+
+Amt für Wasser und Abfall
+
 Konzessionsverfahren
+Konzessionsverfahren
+(WNG oder
+Bergregalgesetz vom 18.
+Juni 2003 [BRG] [BSG
+931.1])
+
 Konzessionsbehörde
-(Wassernutzungsgesetz, BSG
-752.41, oder Bergregalgesetz, Baubewilligungsbehörde
-BSG 931.1) [Fassung vom 3. 3.
-2004]
 
 sofern kein
 Konzessionsverfahren
 durchgeführt wird:
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-21.5
-
-Gaswerke, Kokereien,
-Kohleverflüssigungsanlagen
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+(BauG)
 
 Baubewilligungsbehörde
 
@@ -451,15 +319,10 @@ Baubewilligungsbehörde
 
 * Erdölraffinerien
 
-sofern kein
-beco [Fassung vom 26.
-2. 2003]
 Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
+(BauG)
+
+Baubewilligungsbehörde
 
 21.7
 
@@ -467,75 +330,98 @@ Anlagen zur Gewinnung von
 Erdöl, Erdgas oder Kohle
 
 Ausbeutungskonzession
-Regierungsrat
-(Bergregalgesetz, BSG 931.1)
-[Fassung vom 3. 3. 2004]
+(BRG)
+
+Regierungsrat, handelnd
+durch die Bau-, Verkehrsund Energiedirektion
 
 sofern kein
 Konzessionsverfahren
-durchgeführt wird:
+nötig ist:
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+(BauG)
 
 Baubewilligungsbehörde
+
+21.8
+
+Anlagen zur Nutzung der
+Windenergie mit einer
+installierten Leistung von mehr
+als 5 MW
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+21.9
+
+Fotovoltaikanlagen mit einer
+Baubewilligungsverfahren
+installierten Leistung von mehr
+(BauG)
+als 5 MW, die nicht an Gebäuden
+angebracht sind
 
 Baubewilligungsbehörde
 
 22
 
-Übertragung und Lagerung
-von Energie
+Übertragung und Lagerung von
+Energie
 
 22.3
 
 Lager für Gas, Brennstoff und
+Baubewilligungsverfahren
 Teibstoff, die bei
-Normalbedingungen mehr als
-50 000 m3 Gas bzw. 5 000 m3
+(BauG)
+Normalbedingungen mehr als 50
+000 m3 Gas bzw. 5 000 m3
 Flüssigkeit enthalten
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-
-22.4
-
-Kohlenlager mit mehr als 50
-000 m3 Lagerkapazität
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
 
 3
 
 Wasserbau
 
+Baubewilligungsbehörde
+
 30.1
 
 Werke zur Regulierung des
-Errichtung:
 Wasserstandes oder des
-Wasserbaubewilligung
-Abflusses von natürlichen Seen (Wasserbaugesetz, BSG
-von mehr als 0,5 km2 mittlerer 751.11)
-Seeoberfläche einschliesslich Betriebsvorschriften:
-Genehmigung des
+Abflusses von natürlichen Seen
+von mehr als 3 km2 mittlerer
+Seeoberfläche einschliesslich
 Betriebsvorschriften
-Regulierreglementes
 
-beco [Fassung vom 26.
-2. 2003]
-sofern kein
-Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
-Baubewilligungsbehörde
+Genehmigung des
+Wasserbauplans der
+Gemeinde oder
+Schwellenkorporation
+(Gesetz vom 14. Februar
+1989 über
+Gewässerunterhalt und
+Wasserbau [WBG] [BSG
+751.11] ) oder
+
+Tiefbauamt
+
+Erlass des kantonalen
+Wasserbauplans (WBG)
 
 Bau-, Verkehrs- und
 Energiedirektion
-Regierungsrat
+
+sofern kein Wasserbauplan erlassen wird:
+Wasserbaubewilligung
+(WBG) oder
+
+Tiefbauamt
+
+Baubewilligungsverfah-ren Baubewilligungsbehörde
+(BauG)
 
 30.2
 
@@ -543,69 +429,60 @@ Wasserbauliche Massnahmen
 wie: Verbauungen,
 Eindämmungen, Korrektionen,
 Geschiebe- und
-Hochwasserrückhalteanlagen
-im Kostenvoranschlag von
-mehr als 15 Millionen Franken
+Hochwasserrückhalteanlagen im
+Kostenvoranschlag von mehr als
+10 Millionen Franken
+
+Betriebsvorschriften:
+Genehmigung des
+Regulierreglements
+
+Regierungsrat, handelnd
+durch die Bau-, Verkehrsund Energiedirektion
 
 Genehmigung des
 Wasserbauplans der
 Gemeinde oder
-Schwellenkorporation bzw.
+Schwellenkorporation
+(WBG) oder
+
+Tiefbauamt
+
 Erlass des kantonalen
-Wasserbauplans
-(Wasserbaugesetz, BSG
-751.11)
+Wasserbauplans (WBG)
 
 Bau-, Verkehrs- und
 Energiedirektion
 
+sofern kein Wasserbauplan erlassen wird:
+Wasserbaubewilligung
+(WBG)
+
 Tiefbauamt
 
-sofern kein Wasserbauplan
-erlassen wird:
-Wasserbaubewilligung
-(Wasserbaugesetz, BSG
-751.11)
-30.3
-
-Schüttungen in Seen von mehr Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-als 10 000 m3
+Baubewilligungsverfahren
+(BauG))
 
 Baubewilligungsbehörde
 
+30.3
+
+Schüttungen in Seen von mehr
+als 10 000 m3
+
 30.4
 
-Ausbeutung von Kies, Sand
-und anderem Material aus
-Gewässern von mehr als 50
-000 m3 pro Jahr (ohne
-einmalige Entnahme aus
+Ausbeutung von Kies, Sand und Wasserbaupolizeiliches
+anderem Material aus Gewässern Konzessions- oder
+von mehr als 50 000 m3 pro Jahr Bewilligungsverfahren
+(WBG)
+(ohne einmalige Entnahme aus
 Gründen der
 Hochwassersicherheit)
-
-Wasserbaupolizeiliches
-Konzessions- oder
-Bewilligungsverfahren
-(Wasserbaugesetz, BSG
-751.11)
-
-Tiefbauamt oder die für
-die Wassernutzung
-zuständige Behörde
 
 4
 
 Entsorgung
-
-40.3
-
-Autoshredder-Anlagen
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-
-Baubewilligungsbehörde
 
 40.4
 
@@ -613,102 +490,133 @@ Inertstoffdeponien mit einem
 Deponievolumen von mehr als
 500 000 m3
 
-sofern kein
-beco [Fassung vom 26.
-2. 2003]
 Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
+(BauG
+
+Baubewilligungsbehörde
 
 40.5
 
 Reaktordeponien
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
 40.6
 
 Reststoffdeponien
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+Tiefbauamt, bei
+Gewässern der I. und II.
+Juragewässerkorrektion:
+Amt für Wasser und Abfall
+
 40.7
 
-Anlagen zum Sortieren,
-Behandeln, Verwerten oder
-Verbrennen von Abfällen mit
-einer Behandlungskapazität von
-mehr als 1000 t pro Jahr
+Abfallanlagen:
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 40.8
 
-Zwischenlager für mehr als 1
-000 t flüssige oder mehr als 5
-000 t feste oder
-schlammförmige Sonderabfälle
+Zwischenlager für mehr als 5000 Baubewilligungsverfahren
+t Sonderabfälle
+(BauG)
+
+Baubewilligungsbehörde
 
 40.9
 
 Abwasserreinigungsanlagen für
 eine Kapazität von mehr als 20
-000 Einwohnerwerten [Fassung
-vom 27. 8. 2008]
+000 Einwohnergleichwerten
 
-5
+Baubewilligungsverfahren
+(BauG)
 
-Militärische Bauten und
-Anlagen
-
-50.5
-
-300m-Schiessanlagen mit mehr Baubewilligungsverfahren
-als 15 Scheiben
-(Baugesetz, BSG 721.0)
+Baubewilligungsbehörde
 
 6
 
 Sport, Tourismus und Freizeit
 
-Baubewilligungsbehörde
-
 60.2
 
-Pistenanlagen für
-motorsportliche
-Veranstaltungen
+Skilifte zur Erschliessung von
+Geländekammern oder für den
+Zusammenschluss von
+Schneesportgebieten
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 60.3
 
-Skipisten mit
-Terrainveränderungen von
-mehr als 2000 m2, die nicht im
-Verfahren über Luftseilbahnen
-oder Skilifte beurteilt worden
-sind
+Terrainveränderungen von mehr
+als 5000 m2 für
+Schneesportanlagen
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 60.4
 
-Beschneiungsanlagen, sofern
-die beschneite Fläche über 5 ha
-beträgt
+Beschneiungsanlagen, sofern die Baubewilligungsverfahren
+beschneibare Fläche über 50 000 (BauG)
+m2 beträgt
+
+Baubewilligungsbehörde
 
 60.5
 
 Sportstadien mit ortsfesten
-Tribünenanlagen für mehr als
-20 000 Zuschauer
+Baubewilligungsverfahren
+Tribünenanlagen für mehr als 20 (BauG)
+000 Zuschauer
+
+Baubewilligungsbehörde
 
 60.6
 
 Vergnügungsparks mit einer
-Fläche von mehr als 75 000 m2
-oder für eine Kapazität von
-mehr als 4000 Besuchern pro
-Tag
+Baubewilligungsverfahren
+Fläche von mehr als 75 000 m2 (BauG)
+oder für eine Kapazität von mehr
+als 4000 Besuchern pro Tag
+
+Baubewilligungsbehörde
 
 60.7
 
 Golfplätze mit 9 und mehr
 Löchern
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+60.8
+
+Pistenanlagen für motorsportliche Baubewilligungsverfahren
+Veranstaltungen
+(BauG)
+
+Baubewilligungsbehörde
 
 7
 
@@ -718,13 +626,28 @@ Industrielle Betriebe
 
 * Aluminiumhütten
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
 70.2
 
 Stahlwerke
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
 70.3
 
 Buntmetallwerke
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 70.4
 
@@ -732,23 +655,67 @@ Anlagen zur Aufbereitung und
 Verhüttung von Schrott und
 Altmetallen
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+a
+
+Anlagen für die Trennung
+oder mechanische
+Behandlung von mehr als
+10 000 t Abfällen pro Jahr
+
+b
+
+Anlagen für die biologische
+Behandlung von mehr als
+5000 t Abfällen pro Jahr
+
+c
+
+Anlagen für die thermische
+oder chemische
+Behandlung von mehr als
+1000 t Abfällen pro Jahr
+
 70.5
 
-Anlagen zur Synthese von
-chemischen Produkten mit
-mehr als 5000 m2
+Baubewilligungsverfahren
+Anlagen mit mehr als 5000 m2
+(BauG)
 Betriebsfläche oder einer
 Produktionskapazität von mehr
-als 1000 t pro Jahr
+als 1000 t pro Jahr zur Synthese
+von chemischen Produkten
+
+Baubewilligungsbehörde
+
+70.5a
+
+Anlagen mit einer
+Baubewilligungsverfahren
+Produktionskapazität von mehr
+(BauG)
+als 100 t pro Jahr zur Synthese
+von Pflanzenschutzmittel-, Biozidund Arzneimittelwirkstoffen
+
+Baubewilligungsbehörde
 
 70.6
 
-Anlagen für die Verarbeitung
-von chemischen Produkten mit
-mehr als 5000 m2
+Anlagen mit mehr als 5000 m2
+Baubewilligungsverfahren
 Betriebsfläche oder einer
+(BauG)
 Produktionskapazität von mehr
-als 10 000 t pro Jahr
+als 10 000 t pro Jahr für die
+Verarbeitung von chemischen
+Produkten nach den Anlagetypen
+Nrn. 70.5 und 70.5a
+
+Baubewilligungsbehörde
 
 70.7
 
@@ -756,41 +723,50 @@ Chemikalienlager mit einer
 Lagerkapazität von mehr als
 1000 t
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
 70.8
 
 Sprengstoff- und
 Munitionsfabriken
 
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+(BauG)
 
 Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-
-Baubewilligungsbehörde
-
-sofern kein
-beco [Fassung vom 26.
-2. 2003]
-Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
 
 70.9
 
 Schlächtereien und
-fleischverarbeitende Betriebe
-mit einer Produktionskapazität
-von mehr als 5000 t im Jahr
+Baubewilligungsverfahren
+fleischverarbeitende Betriebe mit (BauG)
+einer Produktionskapazität von
+mehr als 5000 t im Jahr
+
+Baubewilligungsbehörde
 
 70.10
 
 Zementfabriken
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+70.10a
+
+Belagswerke mit einer
+Produktionskapazität von mehr
+als 20 000 t pro Jahr
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
 
 70.11
 
@@ -798,42 +774,25 @@ Glashütten mit einer
 Produktionskapazität von mehr
 als 30 000 t im Jahr
 
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
 70.12
 
-Zellstoff-(Zellulose) Fabriken
-mit einer Produktionskapazität
-von mehr als 50 000 t im Jahr
+Zellstoff-(Zellulose)- Fabriken mit Baubewilligungsverfahren
+einer Produktionskapazität von
+(BauG)
+mehr als 50 000 t im Jahr
 
-70.13
-
-Betriebe zur Gewinnung und
-Verarbeitung von Asbest und
-asbesthaltigen Materialien
+Baubewilligungsbehörde
 
 70.14
 
 Spanplattenwerke
 
-70.15
-
-Weitere Anlagen, deren
-Rohgasmassenstrom (bei
-Ausfall der Rauchgasreinigung)
-im Vollastbetrieb die
-Emissionsbegrenzungen der
-Luftreinhalteverordnung
-a
-
-für Stoffe nach Anhang 1
-Ziffer 5 um mehr als das
-20fache oder
-
-b
-
-für andere Stoffe nach
-Anhang 1 um mehr als
-das 100fache
-überschreitet.
+Baubewilligungsbehörde
 
 8
 
@@ -841,208 +800,127 @@ Andere Anlagen
 
 80.1
 
-Gesamtmeliorationen, das
-Volkswirtschaftsdirektion
-heisst
-Ein- oder zweistufiges
-Güterzusammenlegungen von Genehmigungsverfahren nach
-mehr als 400 ha oder mit
-dem Gesetz über das
-kulturtechnischen Massnahmen Verfahren bei Boden- und
-wie Bewässerungen und
-Waldverbesserungen (VBWG; Volkswirtschaftsdirektion
-Entwässerungen von Kulturland BSG 913.1)
-von mehr als 20 ha oder mit
-1. Stufe:
-Terrainveränderungen von
-Genehmigung des
-mehr als 5 ha sowie generelle Unternehmens
-landwirtschaftliche
-2. Stufe:
-Gesamterschliessungsprojekte Genehmigung des Bauprojekts
+Gesamtmeliorationen:
+a Gesamtmelioratio nen von
+mehr als 400 ha
+b Gesamtmeliorationen mit
+Bewässerung oder
+Entwässerungen von
+Kulturland von mehr als 20 ha
+oder Terrainveränderungen
+von mehr als 5 ha
+c Landwirtschaftliche
+Gesamterschliessungsprojekte
 von mehr als 400 ha
 
-[Fassung
-vom 4. 7.
-2001]
+Baubewilligungsverfahren
+(BauG)
+
+Verfahren nach dem
+Amt für Landwirtschaft
+Gesetz vom 16. Juni 1997 und Natur
+über das Verfahren bei
+Boden- und
+Waldverbesserungen
+(VBWG) [BSG 913.1]
 
 80.2
-[Fassung
-vom 4. 7.
-2001]
 
-Generelle
-Volkswirtschaftsdirektion
-Waldzusammenlegungsprojekte Ein- oder zweistufiges
-und forstliche
-Genehmigungsverfahren nach
-Erschliessungsprojekte von
-dem Gesetz über das
-mehr als 400 ha (gemäss
-Verfahren bei Boden- und
+Forstliche Erschliessungsprojekte Verfahren nach dem
+von mehr als 400 ha (gemäss
+VBWG
 Perimeter der Vorstudie)
-Waldverbesserungen (VBWG; Volkswirtschaftsdirektion
-BSG 913.1)
-1. Stufe:
-Genehmigung des
-Unternehmens
-2. Stufe:
-Genehmigung des Bauprojekts
+
+Amt für Wald
 
 80.3
 
 Kies- und Sandgruben,
-Steinbrüche und andere nicht
-der Energiegewinnung
-dienende Materialentnahmen
-aus dem Boden mit einem
-abbaubaren Gesamtvolumen
-von mehr als 300 000 m3
-
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+Steinbrüche und andere nicht der (BauG)
+Energiegewinnung dienende
+Materialentnahmen aus dem
+Boden mit einem abbaubaren
+Gesamtvolumen von mehr als
+300 000 m3
 
 Baubewilligungsbehörde
 
 80.4
 
 Anlagen für die Haltung
-landwirtschaftlicher Nutztiere
-mit mehr als
-
 Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+landwirtschaftlicher Nutztiere,
+(BauG)
+wenn die Gesamtkapazität des
+Betriebs 125 Grossvieheinheiten
+(GVE) übersteigt. Ausgenommen
+sind Alpställe. Raufutter
+verzehrende Tiere zählen nur mit
+dem halben GVE-Faktor gemäss
+der Landwirtschaftlichen
+Begriffsverordnung des
+Bundesrates vom 7. Dezember
+1998 (LBV) [SR 910.91]
 
 Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-
-–
-
-125 Plätzen für
-Grossvieh
-(ausgenommen Alpställe)
-oder
-
-–
-
-100 Plätzen für
-Mastkälber oder
-
-–
-
-75 Plätzen für
-Mutterschweine oder
-
-–
-
-500 Plätzen für
-Mastschweine oder
-
-–
-
-6000 Plätzen für
-Legehennen oder
-
-–
-
-6000 Plätzen für
-Mastpoulets oder
-
-–
-
-1500 Plätzen für
-Masttruten
 
 80.5
 
-Einkaufszentren mit mehr als
-5000 m2 Verkaufsfläche
+Einkaufszentren und Fachmärkte Baubewilligungsverfahren
+mit einer Verkaufsfläche von
+(BauG)
+2
+mehr als 7500 m
 
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
+Baubewilligungsbehörde
 
 80.6
 
 Güterumschlagplätze und
-Verteilzentren mit mehr als 20
-000 m2 Lagerfläche
-
-wenn kein
-beco [Fassung vom 26.
-2. 2003]
 Baubewilligungsverfahren
-durchgeführt wird:
-Anlagegenehmigungsverfahren
-(Gesetz über die Arbeit,
-Betriebe und Anlagen, BSG
-832.01)
+Verteilzentren mit einer
+(BauG)
+Lagerfläche von mehr als 20 000
+m2 oder einem Lagervolumen
+von mehr als 120 000 m3
+
+Baubewilligungsbehörde
 
 80.7
 
-Ortsfeste Funkanlagen [Für die Baubewilligungsverfahren
-Baubewilligungsbehörde
-Begriffsbestimmung vergleiche
-(Baugesetz, BSG 721.0)
-beco [Fassung vom 26.
-Artikel 1 der Verordnung vom 25. sofern kein
-2. 2003]
-März 1992 über Konzessionen im Baubewilligungsverfahren
-Fernmeldebereich (SR
-durchgeführt wird:
-784.102.1).](nur
-Anlagegenehmigungsverfahren
-Sendeeinrichtungen) mit 500
-(Gesetz über die Arbeit,
-kW oder mehr Senderleistung Betriebe und Anlagen, BSG
-832.01)
+Ortsfeste Funkanlagen [Artikel 2
 
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
+
+der Verordnung des Bundesrates
+(BauG)
+vom 14. Juni 2002 über
+Fernmeldeanlagen (SR 784.101.2)]
+
+(nur Sendeeinrichtungen) mit 500
+kW oder mehr Senderleistung
 80.8
 
 Betriebe, in denen mit
 Baubewilligungsverfahren
-gentechnisch veränderten oder (Baugesetz; BSG 721.0)
+gentechnisch veränderten oder
+(Baugesetz; BSG 721.0)
 pathogenen Organismen eine
-Tätigkeit der Risikoklasse 3
-oder 4 nach der
-Einschliessungsverordnung
-vom 25. August 1999
-durchgeführt werden soll
+Tätigkeit der Risikoklasse 3 oder
+4 nach der Verordnung des
+Bundesrates vom 25. August
+1999 über den Umgang mit
+Organismen in geschlossenen
+Systemen
+(Einschliessungsverordnung,
+ESV) [SR 814.912] durchgeführt
+werden soll
 
-[Eingefügt
-am 4. 7.
-2001]
-
-Anhang II
-16.5.1990 V
+Anhang
+14.10.2009 V
+BAG 09–117, in Kraft am 1. 1. 2010
 
 Baubewilligungsbehörde
-
-1990/274, in Kraft am 1. 9. 1990
-Änderungen
-24.3.1993 V
-GS 1993/254, in Kraft am 1. 1. 1993
-19.5.1993 V
-über die Arbeit, Betriebe und Anlagen, GS 1993/363 (Art. 7), in Kraft am 1. 7. 1993
-22.2.1995 V
-über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
-18.12.1996 V
-BAG 97–17, in Kraft am 1. 3. 1997
-Übergangsbestimmung
-Jede Behörde führt die bei ihr hängigen Verfahren nach bisherigem Recht zu Ende. Ist gemäss Artikel 7
-und Anhang das Überbauungsverfahren oder das Wasserbauplanverfahren das massgebliche Verfahren,
-so gilt das Verfahren ab Einreichung zur Vorprüfung als hängig.
-4.7.2001 V
-BAG 01–50, in Kraft am 1. 10. 2001
-26.2.2003 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
-2003
-3.3.2004 V
-BAG 04–26, in Kraft am 1. 7. 2004
-26.10.2005 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
-Kraft am 1. 1. 2006
-27.8.2008 V
-Kantonale Gewässerschutzverordnung, BAG 08–95 (II.), in Kraft am 1. 11. 2008
-29.10.2008 V
-Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
