@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 concernant les prestations financières allouées aux cantons pour le maintien de la sûreté intérieure (Ordonnance LMSI sur les prestations financières)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ aux cantons pour le maintien de la sûreté intérieure
 120.6
 
 (Ordonnance LMSI sur les prestations financières)1
-du 1er décembre 1999 (Etat le 1er janvier 2009)
+du 1er décembre 1999 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 28 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant
 au maintien de la sûreté intérieure (LMSI)2,
 arrête:
+
 Art. 1
 
 Objet
@@ -46,14 +47,8 @@ voyance professionnelle et aux primes d’assurance prévues par la loi, ainsi q
 dédommagements pour inconvénient. Les autres charges liées au salaire, les frais
 relatifs à la place de travail, à la formation et à l’équipement ainsi que les autres
 dépenses ne font l’objet d’aucune indemnisation; ils ne sont pas remboursés.
-4 Le Service d’analyse et de prévention (SAP) contrôle les tâches exécutées par les
+4 et 5 …4
 
-cantons et vérifie si elles concordent avec les données et les pièces justificatives que
-les cantons doivent lui présenter au sujet du nombre de postes, des personnes qui les
-occupent et des charges salariales qui en découlent. Il fixe le droit à l’indemnité tous
-les deux ans. Le salaire moyen déterminant est également établi tous les deux ans
-par le Département fédéral de la défense, de la protection de la population et des
-sports (DDPS).4
 RO 2000 61
 1
 Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
@@ -63,8 +58,8 @@ RS 120
 3
 voir art. 6, al. 2, LMSI
 4
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Abrogés par le ch. II 3 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
 
 1
 
@@ -72,10 +67,24 @@ Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 déc. 2008, en vigueur d
 
 Sécurité de la Confédération
 
-5 Si le SAP et le canton ne parviennent pas à se mettre d’accord sur le montant de
+Art. 2a5
+
+Contrôle du Service de renseignement de la Confédération sur les
+tâches exécutées par les cantons
+
+1 Le Service de renseignement de la Confédération (SRC) contrôle les tâches exécu-
+
+tées par les cantons et vérifie si elles concordent avec les données et les pièces
+justificatives que les cantons doivent lui présenter au sujet du nombre de postes, des
+personnes qui les occupent et des charges salariales qui en découlent.
+2 Il fixe le droit à l’indemnité tous les deux ans. Le salaire moyen déterminant est
+
+également établi tous les deux ans par le Département fédéral de la défense, de la
+protection de la population et des sports (DDPS).
+3 Si le SRC et le canton ne parviennent pas à se mettre d’accord sur le montant de
 
 l’indemnité, le DDPS tranche après avoir entendu la direction cantonale responsable
-de la police. 5
+de la police.
 Art. 3
 
 Indemnité pour tâches de protection
@@ -101,6 +110,11 @@ Indemnité en cas d’événements extraordinaires
 sés, des indemnités en cas d’événements extraordinaires, notamment pour des mandats particuliers et importants de surveillance et de protection des personnes.
 2 Le montant de l’indemnité est calculé sur la base notamment des critères suivants:
 
+5
+6
+
+2
+
 a.
 
 les conditions particulières telles que la dimension du corps de police;
@@ -119,6 +133,15 @@ d.
 les taux d’indemnisation prévus par les directives pour l’entraide policière
 intercantonale avec la participation de la Confédération.
 
+Introduit par le ch. II 3 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+O LMSI sur les prestations financières
+
+120.6
+
 3 L’indemnité est fixée forfaitairement ou déterminée sur la base des frais pris en
 
 considération et de leurs taux d’indemnisation. L’indemnisation des cantons qui ont
@@ -127,26 +150,8 @@ envoyé de l’aide incombe au canton qui a fait la demande.
 
 nécessaires à fedpol après l’exécution de son mandat. Si fedpol et le canton ne
 parviennent pas à se mettre d’accord sur le montant de l’indemnité, le Département
-fédéral de justice et police tranche après avoir entendu la direction cantonale responsable de la police. 7
-
-5
-6
-7
-
-2
-
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-
-Ordonnance LMSI sur les prestations financières
-
+fédéral de justice et police tranche après avoir entendu la direction cantonale responsable de la police.7
 Art. 4a8
-
-120.6
 
 Engagements de police intercantonaux en faveur de la Confédération
 
@@ -176,10 +181,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
+7
 8
 
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Introduit par le ch. I de l’O du 25 avril 2001 (RO 2001 1369). Nouvelle teneur selon le
-ch. I de l’O du 8 déc. 2006 (RO 2006 5249).
+ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5249).
 
 3
 
