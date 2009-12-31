@@ -3,19 +3,19 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2007-08-13"
-source: "https://www.lexfind.ch/tolv/1979/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/1982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 1
 
 411.010
 
 Schulverordnung (SchV)
-vom 21. Juni 2004 1
+vom 21. Juni 20041
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 71 Abs. 2 des Schulgesetzes vom 25. April 2004 (SchG),
@@ -23,7 +23,7 @@ beschliesst:
 
 I. Öffentliche Schulen
 
-Art. 1
+Art. 12
 Es bestehen folgende Schulgemeinden, deren Gebiete im Grossratsbeschluss über
 Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I.Rh. vom 29. November 1921 umschrieben sind:
 –
@@ -45,10 +45,6 @@ Gonten
 –
 
 Haslen
-
-–
-
-Kau
 
 –
 
@@ -82,12 +78,12 @@ Abzug der Grundbeiträge gemäss Art. 26 dieser Verordnung entstehen.
 Die massgebenden Kosten setzen sich zusammen aus den Betriebskosten- und
 den Mietanteilen und werden für die Vorschulklassen, die Einführungsklassen, die
 Kleinklassen, die Realschule und die Sekundarschule separat ermittelt.
-
-1 Mit Revisionen vom 8. Februar 2006, 23. Oktober 2006 und 13. August 2007.
+1 Mit Revisionen vom 8. Februar 2006, 23. Oktober 2006, 13. August 2007 und 19. Oktober 2010.
+2 Abgeändert durch GrRB vom 19. Oktober 2010 (Inkrafttreten: 1. Januar 2010).
 
 Kostenbeteiligung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 
 411.010
 
@@ -96,7 +92,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 Die Schulgemeinden werden nur für jene Klassen kostenpflichtig, in welche sie
-Schüler * entsandt haben. Ihre Kostenpflicht entspricht dem Anteil ihrer Schüler an
+Schüler* entsandt haben. Ihre Kostenpflicht entspricht dem Anteil ihrer Schüler an
 der Gesamtheit der Schüler der entsprechenden Klassen oder zur Entlastung von
 finanzschwachen Schulgemeinden einer Jahrespauschale.
 4
@@ -144,12 +140,12 @@ dem Stichtag vollenden, auf Gesuch der Eltern in die erste Primarklasse aufnehme
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 3
 
 411.010
 
-Art. 6 1
+Art. 61
 1
 
 Die Lehrkraft kann als Disziplinarmassnahmen verfügen:
@@ -171,7 +167,7 @@ Ergreift die Lehrkraft eine Disziplinarmassnahme nach Abs. 1 lit. d - f dieses A
 3
 
 Ein Ausschluss nach Abs. 1 lit. d - f dieses Artikels ist durch sinnvolle Beschäftigungsmassnahmen zu begleiten.
-Art. 7 2
+Art. 72
 1
 
 Der Schulrat kann als Disziplinarmassnahmen verfügen:
@@ -188,7 +184,7 @@ Schulrates
 
 Er muss einen Ausschluss gemäss Abs. 1 lit. b und c dieses Artikels mit sinnvollen
 Beschäftigungsmassnahmen begleiten.
-Art. 8 3
+Art. 83
 1
 
 Zusätzliche Hausaufgaben, Arbeit in der Schule ausserhalb der Unterrichtszeit
@@ -200,6 +196,7 @@ Bei längerer Arbeit in der Schule ausserhalb der Unterrichtszeit sowie Ausschlu
 von einer schulischen Veranstaltung oder vom Unterricht werden die Eltern benachrichtigt.
 Eine Disziplinarmassnahme nach Art. 6 Abs. 1 lit. f und Art. 7 dieser Verordnung
 wird den Eltern durch Verfügung eröffnet.
+
 3
 
 1 Ergänzt (Abs. 2 und 3) durch GrRB vom 23. Oktober 2006.
@@ -208,7 +205,7 @@ wird den Eltern durch Verfügung eröffnet.
 
 Form der Eröffnung von Disziplinarmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 
 411.010
 
@@ -279,7 +276,7 @@ Schulrat entsprechende Massnahmen ein.
 Für Schüler, die den ganzen Tag Unterricht haben und die Anspruch auf einen
 Transport hätten, kann die Schulgemeinde anstelle des Mittagstransportes eine Mittagsverpflegung anbieten, wenn dies kostengünstiger ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 5
 
 411.010
@@ -312,7 +309,7 @@ c) über Fr. 250'000.— der Grosse Rat.
 
 Zuständigkeit
 
-Art. 16 1
+Art. 161
 1
 
 Grundlage für die Berechnung der Bausubvention ist die Steuerkraft pro Einwohner
@@ -345,7 +342,7 @@ eine neue Beitragszusicherung einzuholen.
 
 Beitragsgesuch
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 
 411.010
 
@@ -408,7 +405,7 @@ Vorschulklasse, Einführungsklasse und Kleinklassen;
 Realschule;
 Sekundarschule.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 7
 
 411.010
@@ -448,7 +445,7 @@ Ausserordentliche Beiträge
 
 VII. Behörden
 
-Art. 28 1
+Art. 281
 1
 
 Der Schulrat ist verpflichtet, nebst den in Gesetz und Verordnung genannten Meldungen, dem Erziehungsdepartement zuhanden der Landesschulkommission wie
@@ -469,7 +466,7 @@ SchG), hat er deren Zusammensetzung, Pflichten und Zuständigkeiten in einem
 
 Schulrat
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 
 411.010
 
@@ -481,7 +478,7 @@ Schulreglement festzulegen. Dieses bedarf der Genehmigung durch die Landesschulk
 Der Schulrat kann vor Entscheidungen die Schuldienste beiziehen.
 VIII. Schlussbestimmung
 
-Art. 29 1
+Art. 291
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig mit dem
@@ -489,7 +486,7 @@ Schulgesetz vom 25. April 2004 am 1. August 2004 in Kraft.
 
 1 Abgeändert durch StKB vom 8. Februar 2005 und 13. August 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Oktober 2010
 
 411.010
 
