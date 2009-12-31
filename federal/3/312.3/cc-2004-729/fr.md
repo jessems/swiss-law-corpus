@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ prises par les autorités cantonales
 312.3
 
 (Ordonnance sur la communication)
-du 10 novembre 2004 (Etat le 1er janvier 2009)
+du 10 novembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 265, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale (PPF)1,
@@ -89,8 +89,9 @@ Procédure pénale fédérale
 
 sans dessein de faux, importation, acquisition et prise en dépôt de fausse
 monnaie, appareils de falsification et emploi illicite d’appareils): communication à l’Office fédéral de la police;
-9.4 art. 259, 260, 261, 261bis et 285 (provocation publique au crime ou à la violence, émeute, atteinte à la liberté de croyance et des cultes, discrimination
-raciale, violence ou menace contre les autorités et les fonctionnaires): communication à l’Office fédéral de la police et au Service d’analyse et de prévention;
+9. 4 art. 259, 260, 261, 261bis et 285 (provocation publique au crime ou à la violence, émeute, atteinte à la liberté de croyance et des cultes, discrimination
+raciale, violence ou menace contre les autorités et les fonctionnaires): communication à l’Office fédéral de la police et au Service de renseignement de
+la Confédération;
 10. art. 322ter à 322septies (corruption active, corruption passive, octroi d’un avantage, acceptation d’un avantage, corruption active d’agents publics étrangers): communication à l’Office fédéral de la police.
 Art. 2
 
@@ -144,8 +145,8 @@ loi du 28 août 1992 sur la protection des marques (RS 232.11): communication à
 loi du 5 octobre 2001 sur les designs (RS 232.12): communication à
 l’Institut fédéral de la propriété intellectuelle;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 RS 171.10
 RS 170.32
 Actuellement «LF du 16 déc. 2005 sur les étrangers (RS 142.20)».
@@ -342,13 +343,16 @@ al. 1 (RS 935.51);
 (RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
 l’exportation, art. 16, al. 5 [RO 1959 409]15;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 2 (RS 955.0).
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 216 (RS
+955.0).
 
 14
 15
+16
 
 6
 
 Actuellement «l’art 31 al. 3 de la LF du 6 oct. 2006 (RS 831.30)».
 Actuellement «l’art 36 al. 4 de la LF du 16 déc. 2005 sur l’Assurance suisse contre les
 risques à l’exportation (RS 946.11)».
+Actuellement «l’art 29a al. 1 et 2».
