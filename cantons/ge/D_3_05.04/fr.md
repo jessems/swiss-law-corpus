@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/177260/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/177262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,25 +291,25 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(215) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2009 :
+Art. 11C(219) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2010 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-55%
+61%
 
 2. Anières
 
 20% 25. Hermance
 
-68%
+63%
 
 3. Avully
 
 80% 26. Jussy
 
-71%
+72%
 
 4. Avusy
 
@@ -319,33 +319,33 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 5. Bardonnex
 
-77% 28. Lancy
+74% 28. Lancy
 
-63%
+62%
 
 6. Bellevue
 
-68% 29. Meinier
+65% 29. Meinier
 
-65%
+60%
 
 7. Bernex
 
-78% 30. Meyrin
+79% 30. Meyrin
 
-38%
+40%
 
 8. Carouge
 
-29% 31. Onex
+27% 31. Onex
 
 80%
 
 9. Cartigny
 
-58% 32. Perly-Certoux
+53% 32. Perly-Certoux
 
-63%
+62%
 
 10. Céligny
 
@@ -355,61 +355,61 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 26%
+80% 34. Pregny-Chambésy 21%
 
-12. Chêne-Bougeries 27% 35. Presinge
+12. Chêne-Bougeries 26% 35. Presinge
 
 28%
 
 13. Chêne-Bourg
 
-70% 36. Puplinge
+73% 36. Puplinge
 
-74%
+71%
 
 14. Choulex
 
-57% 37. Russin
+58% 37. Russin
 
 80%
 
 15. Collex-Bossy
 
-79% 38. Satigny
+80% 38. Satigny
 
-25%
+26%
 
 16. Collonge-Bellerive 20% 39. Soral
 
-75%
+80%
 
 17. Cologny
 
 20% 40. Thônex
 
-56%
+62%
 
 18. Confignon
 
 80% 41. Troinex
 
-43%
+38%
 
 19. Corsier
 
-28% 42. Vandoeuvres
+26% 42. Vandoeuvres
 
 20%
 
 20. Dardagny
 
-73% 43. Vernier
+72% 43. Vernier
 
 80%
 
 21. Genève
 
-26% 44. Versoix
+27% 44. Versoix
 
 80%
 
@@ -417,12 +417,12 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-54%
+49%
 
-23. Grand-Saconnex 44%
+23. Grand-Saconnex 42%
 
-Art. 12(215) Péréquation centimes additionnels 2009
-Le nombre de centimes additionnels à percevoir en 2009 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(219) Péréquation centimes additionnels 2010
+Le nombre de centimes additionnels à percevoir en 2010 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -437,26 +437,26 @@ b) (203)
 
 Chiffre des affaires (‰)
 
-6,0(203)
+4,9(221)
 
 c) location, sous-location et affermage d’emplacements publicitaires
 
-6,0(176)
+4,9(221)
 
 2. (213)
 3. Agences de voyages
 a) s/commissions
 
-1,6(213)
+3,2(221)
 
 b) s/chiffre d’affaires
 
-0,3(213)
+0,2(221)
 
 4. (213)
 5. Agences de presse
 
-1,8(213)
+1,0(221)
 
 6. (213)
 7. Appareils et fournitures médicales
@@ -465,41 +465,35 @@ b) s/chiffre d’affaires
 
 8. Architectes et géomètres
 
-2,4(213)
+2,3(221)
 
 9. Armuriers, articles de chasse et de pêche
 
-0,7(213)
+0,4(221)
 
 10. Artistes, journalistes, écrivains
 
-1,3(203)
+0,7(221)
 
 11. Assurances
 agents, experts en sinistre :
 a) s/commissions et remboursements de frais
 
-1,4(203)
+1,3(221)
 
 compagnies, succursales et agences en régie :
 b) s/primes brutes d’assurance et autres produits
 
-0,9(213)
+1,5(221)
 
-c) s/primes brutes de réassurance
-
-0,2(207)
-
+c) (221)
 12. Automobiles
-a) exploitation de garages, importateurs et distributeurs, accessoires, équipements électriques et pièces détachées 0,2(213)
+a) exploitation de garages, importateurs et distributeurs, accessoires, équipements électriques et pièces détachées 0,3(221)
 b) parkings
 
 6,0(207)
 
-13. Avions
-
-0,9(183)
-
+13. (221)
 14. Avocats, huissiers, notaires et conseillers juridiques
 
 6,0(213)
@@ -507,7 +501,7 @@ b) parkings
 15. Banques, sociétés financières et gérants de fortunes
 a) s/intérêts actifs
 
-2,0(213)
+1,6(221)
 
 b) s/commissions et autres produits
 
@@ -515,25 +509,22 @@ b) s/commissions et autres produits
 
 16. Bars, dancings et discothèques
 
-1,2(213)
+1,1(221)
 
 17. Bateaux, matériel lacustre et chantiers navals
 
 0,6(203)
 
-18. Bétail
-
-0,9(176)
-
+18. (221)
 19. (142)
 20. Blanchisseries, teintureries et salons-lavoirs
 
-1,1(176)
+0,7(221)
 
 21. (142)
 22. Broderie, mercerie, tissus
 
-0,2(203)
+0,1(221)
 
 23. (213)
 24. (213)
@@ -555,61 +546,63 @@ c) gain sur transfert de personnes physiques
 
 29. Cafés, restaurants
 
-1,1(207)
+0,6(221)
 
 30. (213)
+
 31. Transports locaux
 a) camionnages, déménagements
 
-1,2(213)
+0,6(221)
 
 b) taxis et transports de personnes
 
-1,2(213)
+0,8(221)
 
 c) ambulances
 
-1,8(203)
+0,9(221)
 
-32. Caoutchouc, matière plastique (fabrication et commerce de gros)
+32. Caoutchouc, matière plastique
+(fabrication et commerce de gros)
 
-1,5(203)
+0,8(221)
 
 33. (108)
 34. Carrosseries
 
-1,0(213)
+0,7(221)
 
 35. (108)
 36. (108)
 37. Chauffage et climatisation
 
-0,7(207)
+0,5(221)
 
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
 
-1,1(183)
+1,2(221)
 
 39. Chenils, pensions pour animaux, zoos
 
-0,7(176)
+1,2(221)
 
 40. Laboratoires d’analyses
 
-2,5(207)
+1,6(221)
 
 41. (124)
 42. Cinémas
 
-2,4(213)
+1,9(221)
 
 43. Cliniques
 
-2,7(189)
+1,8(221)
 
 44. Combustibles solides et liquides, esssence (détail)
 
-0,2(213)
+0,1(221)
 
 45. (213)
 46. Comptables et fiduciaires
@@ -618,7 +611,7 @@ c) ambulances
 
 47. Commissaires-priseurs
 
-3,2(213)
+4,8(221)
 
 48. (108)
 49. Coutelleries, articles de ménage
@@ -627,19 +620,20 @@ c) ambulances
 
 50. Couvreurs
 
-0,8(197)
+0,4(221)
 
 51. Cuirs et peaux (fabrication d’articles et vente en gros)
 
-0,7(207)
+0,4(221)
 
 52. Cycles et motos
 
-0,6(207)
+0,3(221)
 
-53. Dactylographie, multicopies, traductions et bureaux d’adresses
+53. Dactylographie, multicopies, traductions
+et bureaux d’adresses
 
-1,0(203)
+1,2(221)
 
 54. (108)
 55. Denrées coloniales, produits exotiques et matières premières (commerce de gros)
@@ -648,27 +642,24 @@ c) ambulances
 
 56. (124)
 57. (114)
-58. Drogueries, herboristeries
-
-0,2(207)
-
+58. (221)
 59. Droits d’auteur
 
-1,4(183)
+1,2(221)
 
 60. (108)
 61. Ecoles privées
 
-1,3(189)
+0,8(221)
 
 62. Editions, livres, journaux (fabrication et vente)
 
-0,6(207)
+0,5(221)
 
 63. Electricité
 a) installation et détail, appareils électroménagers
 
-1,3(203)
+0,7(221)
 
 b) fabrication et gros
 
@@ -682,89 +673,79 @@ c) centrales de production
 a) génie civil, maçonnerie, carrelage, gypserie-peinture
 b) entreprise générale
 
-0,6(203)
-0,1(183)
+0,5(221)
+0,2(221)
 
 65. Entreprises de garde et de police
 
-1,0(203)
+0,5(221)
 
 66. Produits alimentaires
 a) vente au détail
 
-0,7(213)
+0,4(221)
 
 b) vente en gros
 
-0,3(213)
+0,6(221)
 
-67. Essayeurs-jurés, dégrossissage d’or
-
-0,3(183)
-
+67. (221)
 68. Ferblanterie et installations sanitaires
 a) détail et installation
-
-0,9(176)
-
 b) gros
 
+0,5(221)
 1,6(213)
 
 69. Films (producteurs et distributeurs)
 
-1,3(176)
+1,4(221)
 
 70. Fleuristes (fleurs naturelles et artificielles)
 
-0,6(213)
+0,4(221)
 
 71. Fourrures
 
-0,6(207)
+0,5(221)
 
 72. (213)
-73. Graines, fourrages et engrais
-
-0,2(203)
-
+73. (221)
 74. (108)
 75. (108)
 76. Habillement
 a) détail
 
-1,5(207)
+2,1(221)
 
 b) fabrication et gros
 
-0,5(207)
-
-77. Bijouterie, orfèvrerie (fabrication et gros)
-
-1,7(183)
+0,7(221)
 
 78. Horlogerie, bijouterie, orfèvrerie (détail)
 
-1,7(183)
+1,2(221)
 
-79. Horlogerie (fabrication et gros)
+79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
 
-1,7(183)
+1,7(221)
 
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 
-0,6(213)
+0,3(221)
+
+77. (221)
 
 81. Hôtels
 
-1,7(189)
+1,6(221)
 
 82. (213)
 83. (213)
 84. (133)
 85. Imprimerie, arts graphiques et divers
 
-1,0(213)
+0,6(221)
 
 86. Industries métallurgiques
 
@@ -844,15 +825,16 @@ b) conseil, analyse et programmation
 1,0(216)
 
 106. (108)
+
 107. (213)
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
 0,5(216)
 
 109. (213)
-110. Oiselleries
+110. Vente d’animaux et produits y relatifs
 
-0,6(205)
+0,6(221)
 
 111. Opticiens, acousticiens
 
@@ -1093,7 +1075,10 @@ c) les disparités comptables propres à la forme juridique particulière de cha
 rémunération du propriétaire d’entreprise, qui travaille dans celle-ci et qui ne comptabilise pas son salaire.
 Art. 12C(119) Echelonnement des coefficients
 Pour l’échelonnement prévu à l’article 307B, alinéa 7, de la loi, le coefficient d’un groupe professionnel correspond au rapport :
-6‰ ×b
+6‰
+
+×b
+
 a
 dans lequel :
 6‰ est le coefficient maximum prévu à l’article 307A, alinéa 1, de la loi,
@@ -1110,133 +1095,9 @@ f) 3 représentants des milieux économiques.
 Art. 13A(119)
 Les membres de la commission reçoivent pour les séances auxquelles ils ont assisté une indemnité dont le montant est fixé par le Conseil d’Etat.
 
-3e partie(64) Perception(217)
+3e partie(220)
 Chapitre I(217)
-Art. 14(167) Frais, émoluments, prix des documents
-Les frais, les émoluments et le prix des documents perçus par l’administration fiscale cantonale sont fixés comme suit :
-1. Frais
-a) enregistrement de prolongations de délais pour le retour de déclaration :
-1° délais accordés jusqu’au 30 juin
-
-5F
-
-2° délais accordés jusqu’au 31 août
-
-10 F
-
-3° délais accordés au-delà du 31 août
-
-20 F
-
-b) support informatique pour déclaration
-
-30 F
-
-c) rappel recommandé (art. 331 de la loi) :
-1° pour déclaration
-
-30 F
-
-2° pour demande de renseignements
-
-15 F
-
-d) rappel pour non-paiement d’un acompte provisionnel
-(art. 25A)
-
-8F
-
-e) autre rappel recommandé
-
-15 F
-
-2. Emoluments
-a) photocopie :
-1° de la déclaration (année courante ou antérieure) :
-– formule de déclaration principale (A)
-
-10 F
-
-– annexe B
-
-5F
-
-– annexe C
-
-5F
-
-– état des titres (D)
-
-10 F
-
-2° d’un état locatif
-
-15 F
-
-3° de toute autre pièce, la page
-
-2F
-
-b) photocopie certifiée conforme :
-– en sus des tarifs de base
-
-5F
-
-c) attestation :
-
-d)
-
-1° de type fiscal
-
-8F
-
-2° relative à des dossiers d’archives de plus de deux ans
-
-13 F
-
-demandes de renseignements, avis de droit, conseils, études, notamment : l’émolument est fixé selon l’importance des recherches et la complexité du travail fourni
-
-3. Prix des documents
-a) formule (supplémentaire) déclaration avec annexes
-double (supplémentaire) formule déclaration avec annexes
-b) formule (supplémentaire) état des titres
-double (supplémentaire) formule état des titres
-c) formule (supplémentaire) état locatif
-
-2F
-2F
-1F
-1F
-1F
-
-d) formule certificat de salaire :
-1° jusqu’à 4 pièces
-
-gratuit
-
-2° à partir de 5, la pièce
-
-0,10 F
-
-e) barèmes :
-1° impôt cantonal imprimé
-
-4F
-
-2° impôt à la source imprimé
-
-4F
-
-3° impôt à la source sur support informatique
-
-30 F
-
-f) liste des centimes additionnels communaux
-g)
-
-1F
-
-formules éditées par l’administration fédérale des contributions, selon les tarifs fixés par l’administration fédérale
+Art. 14(220)
 
 Chapitre II(217)
 [Art. 15, 16, 17, 18, 19, 20, 21, 22, 23] (217)
@@ -1266,6 +1127,7 @@ Art. 28(211) Date de paiement de l'impôt
 2 La marque acquise pour l'année précédente est valable jusqu'à cette date.
 3 Dans le courant de décembre, les possesseurs de chiens sont informés, par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de
 paiement de l'impôt, du délai dans lequel il doit être effectué, et du lieu où doit s'opérer le retrait des marques numérotées.
+
 Art. 28A(211) Remboursement de l'impôt
 1 Le remboursement d'une marque rendue dans le courant de l'exercice peut être obtenu au lieu où la marque a été retirée.
 2 Le requérant doit produire une pièce de légitimation de la personne au nom de laquelle la marque a été établie.
@@ -1277,7 +1139,6 @@ Art. 29A(211) Identification du chien
 Tout chien doit être porteur, pour être identifié, outre de la puce électronique prévue par la loi, d'une médaille avec le nom, l’adresse et le numéro de téléphone de son propriétaire.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
-
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1341,6 +1202,7 @@ contrôle.(136)
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
+
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
@@ -1390,15 +1252,15 @@ décembre 1949;
 27° règlement d’exécution de la loi instituant une taxe sur les affiches, du 2 février 1924, du 25 mars 1924;
 28° règlement d’application de l’article 3 de la loi du 2 février 1924, relatif à l’exonération de la taxe sur les affiches, du 10 mai 1940.
 
+RSG
+
+Intitulé
+
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-RSG
-
-Intitulé
 
 D 3 05.04
 
@@ -1463,7 +1325,8 @@ a. : 12A/13
 47. n.t. : 11B-11C
 48. n.t. : 5
 49. n. : chap. IIA de la première partie, 5A
-50. n.t. : 12A/1 (n° : 3, 8, 12, 17, 34, 50, 53-54, 62, 73, 77, 91-94, 106, 113-115, 117, 120, 122-125, 129, 131, 137, 141-142, 147, 152-155, 158, 161, 163, 165166, 168-169)
+50. n.t. : 12A/1 (n° : 3, 8, 12, 17, 34, 50, 53-54, 62, 73, 77, 91-94, 106, 113-115, 117, 120, 122-125, 129, 131, 137, 141-142, 147, 152-155, 158, 161, 163, 165-166,
+168-169)
 51. n. : 6A
 
 03.05.1960
@@ -1802,8 +1665,7 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 1
 112. n. : 9E; n.t. : 9D
 113. n.t. : 2/2
 114. n. : 12A/1 (n° : 49, 97);
-n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165,
-168-169);
+n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165, 168169);
 a. : 12A/1 (n° : 57, 88, 116, 121, 137, 142, 152, 154, 167)
 115. n. : (d. : 9B/4-7 >> 9B/5-8) 9B/4
 116. n.t. : 1, 2/1, 2/3-4, 3, 4A-4B; a. : 2/5
@@ -1995,8 +1857,8 @@ n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58,
 166. n.t. : dénomination du département (13/d, 19/1, 27/2, 27/4, 30/2, 40, 41/1, 44-45, 45A-45B)
 167. n.t. : 14
 168. n.t. : 11C, 12
-169. n.t. : 12A/1 (n° : 89-91, 92a, 93-96, 97b, 98-102, 111, 113-115, 117, 119-120, 122, 123a-c, 124-127, 129, 131a, 132, 134-136, 138-140, 151, 153b-c, 163b,
-165, 168)
+169. n.t. : 12A/1 (n° : 89-91, 92a, 93-96, 97b, 98-102, 111, 113-115, 117, 119-120, 122, 123a-c, 124-127, 129, 131a, 132, 134-136, 138-140, 151, 153b-c, 163b, 165,
+168)
 170. n.t. : 5A
 171. a. : chap. I de la première partie (1-4,
 4A-4B)
@@ -2033,29 +1895,31 @@ a. : 34-35, 36A, 45B
 194. a. : chap. III de la troisième partie, 25-25B
 195. a. : 5A-5B
 196. a. : chap. II de la première partie, 5C, chap. III de la première partie, 6-9A, chap. IIIA de la première partie, 9B-9E
-197. n.t. : 12A/1 (n° : 16, 27, 46-47, 50, 65, 68, 72, 85)
+197. n.t. : 12A/1 (n° : 16, 27c, 46, 47, 50, 65, 68b, 72, 85)
 198. n.t. : 11C, 12
 199. n.t. : 11C
 200. n.t. : 11C, 12
 201. n.t. : 12A/1 (n° : 86, 87, 105, 108, 130, 146, 156, 164)
 202. n.t. : 11C, 12
-203. n.t. : 12A/1 (n° : 1, 2, 8, 10, 11, 17, 22, 31, 32, 53, 63, 64, 65, 73, 83)
+203. n.t. : 12A/1 (n° : 1a, 2, 8, 10, 11a, 17, 22, 31c, 32, 53, 63a, 63b, 64, 65, 73, 83);
+a. : 12A/1 (n° : 1b)
 204. n.t. : 11C, 12
-205. n.t. : 12A/1 (n° 90, 92, 97, 103, 109, 110, 128, 132, 136, 148, 159, 160, 162, 163)
+205. n.t. : 12A/1 (n° : 90, 92a, 97, 103, 109, 110, 128, 132, 136, 148, 159, 160, 162, 163)
 206. n.t. : 11C, 12
-207. n.t. : 12A/1 (n° 11, 12, 15, 23-25, 27, 29, 37, 40, 49, 51, 52, 58, 62, 66, 70, 71, 76)
+207. n.t. : 12A/1 (n° : 11c, 12, 15, 23-25, 27a, 29, 37, 40, 49, 51, 52, 58, 62, 66, 70, 71, 76);
+a. : 12A/1 (n° : 27b)
 208. n.t. : rectification selon 7C/1, B 2 05 (30, 32, 40, 41, 44, 45, 45A)
 209. n.t. : 11C, 12
-210. n.t. : 12A/1 (n° 28, 93, 94, 96, 98, 101, 102, 111, 113, 115, 117, 119, 120, 123, 124, 125, 126, 127, 131, 135, 143, 153, 154)
+210. n.t. : 12A/1 (n° : 28, 93, 94, 96, 98, 101, 102, 111, 113, 115, 117, 119, 120, 123, 124, 125, 126, 127, 131a, 135, 143, 153, 154)
 211. n. : 27A, 28A, ( d. : 29A >> 29B) 29A;
 n.t. : 28, 29
 212. n.t. : 11C, 12
 213. n. : 13 (note);
-n.t. : 12A/1 (n° 3, 5, 7, 8, 9, 11, 12, 14, 15, 16, 31, 34, 42, 44, 47, 63, 66, 68, 70, 80, 85, 108, 117), 13/a;
-a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129, 130, 168)
+n.t. : 12A/1 (n° : 3, 5, 7, 8, 9, 11b, 12a, 14, 15, 16, 31a, 31b, 34, 42, 44, 47, 63b, 66, 68b, 70, 80, 85, 108, 117), 13/a;
+a. : 12A/1 (n° : 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129, 130, 168)
 214. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 32/7b, 32/7c, 36/2, 45A)
 215. n.t. : 11C, 12
-216. n.t. : 12A/1 (n° 87, 89, 104, 105, 108, 122, 138, 139, 140, 143, 144, 145, 146, 147, 150/a, 151, 155, 164, 165, 169), 12B/a
+216. n.t. : 12A/1 (n° : 87, 89, 104, 105, 108, 122, 138, 139, 140, 143, 144, 145, 146, 147, 150a, 151, 155, 164, 165, 169), 12B/a
 217. n.t. : 3 e partie (note);
 
 07.04.1993
@@ -2152,14 +2016,6 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 18.12.2002
 19.11.2003
 17.12.2003
-24.11.2004
-22.12.2004
-28.11.2005
-21.12.2005
-28.02.2006
-29.11.2006
-20.12.2006
-05.09.2007
 
 06.12.2001
 29.12.2001
@@ -2171,10 +2027,22 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 01.01.2003
 01.01.2004
 01.01.2004
+
+24.11.2004
+22.12.2004
+28.11.2005
+21.12.2005
+
 01.01.2005
 01.01.2005
 01.01.2006
 01.01.2006
+
+28.02.2006
+29.11.2006
+20.12.2006
+05.09.2007
+
 28.02.2006
 01.01.2007
 01.01.2007
@@ -2200,6 +2068,22 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 
 01.04.2009
 
+11.11.2009
+30.11.2009
+
+01.01.2010
+01.01.2010
+
 a. : chap. I de la 3 e partie, chap. II de la 3 e partie, 15, 16, 17, 18, 19, 20, 21, 22, 23
 218. n.t. : 37 (note), 40, 42/4, 45;
 a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
+219. n.t. : 11C, 12
+220. a. : 3 e partie (note), 14
+
+221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66,
+68a, 69, 70, 71, 76, 78, 79, 80, 81, 85, 110);
+a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
+
+13.01.2010
+
+01.01.2010
