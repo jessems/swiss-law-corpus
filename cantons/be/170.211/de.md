@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/130832/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -364,11 +364,11 @@ Gemeinden der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
 50. Ligerz
 
-108. Tüscherz-Alfermée
+108. ... [Aufgehoben am 11. 11. 2009]
 
 51. Loveresse
 
-109. Twann
+109. Twann-Tüscherz [Fassung vom 11. 11. 2009]
 
 52. Lüscherz
 
@@ -458,7 +458,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 15. Hermiswil
 
-42. Untersteckholz
+42. ... [Aufgehoben am 11. 11. 2009]
 
 16. Herzogenbuchsee
 
@@ -600,7 +600,7 @@ Perimeter
 Die Regionalkonferenz Bern-Mittelland umfasst das Gebiet des Verwaltungskreises Bern-Mittelland
 (Verwaltungsregion Bern-Mittelland) mit den nachfolgend aufgeführten Gemeinden.
 Gemeinden der Regionalkonferenz Bern-Mittelland
-1. Aeschlen
+1. ... [Aufgehoben am 15. 10. 2008]
 
 52. Mattstetten
 
@@ -616,7 +616,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 55. Moosseedorf
 
-5. Ballmoos
+5. ... [Aufgehoben am 11. 11. 2009]
 
 56. Mühleberg
 
@@ -1371,4 +1371,6 @@ BAG 07–119, in Kraft am 1. 1. 2008
 Änderungen
 15.10.2008 V
 über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
-Kraft am 1. 1. 2009
+Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+11.11.2009 V
+BAG 09–142, in Kraft am 1. 1. 2010
