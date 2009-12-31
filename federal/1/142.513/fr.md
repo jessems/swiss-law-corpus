@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information central sur la migration
 (Ordonnance SYMIC)
-du 12 avril 2006 (Etat le 1er janvier 2009)
+du 12 avril 2006 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur le système d’information commun
@@ -403,7 +403,7 @@ Le Tribunal administratif fédéral transmet régulièrement à L’ODM, sous fo
 26
 
 RS 142.20
-Ces ac. sont mentionnés à l’annexe 4, ch. 1.
+Ces accords sont mentionnés à l’annexe 4, ch. 1.
 Nouvelle dénomination selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 5615). Il a été tenu compte de cette modification dans tout le
 présent texte.
@@ -437,7 +437,6 @@ aux données relevant du domaine des étrangers:
 29
 
 30
-31
 
 6
 
@@ -465,7 +464,6 @@ pour l’identification des personnes dans le cadre de l’entraide administrati
 judiciaire ainsi que dans le domaine de l’échange intercantonal et international d’informations policières,
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
-6.31 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEtr32,
 
 Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
@@ -474,20 +472,15 @@ Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations d�
 loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
 RS 361.0
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5615).
 
 Ordonnance SYMIC
 
-7.
-
-c.
-
 142.513
 
-le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de
-lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent33;
+6.31 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEtr32,
+7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le
+financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent33;
+c.
 
 la Division de l’entraide judiciaire internationale de l’Office fédéral de la
 justice, en relation avec la procédure d’entraide judiciaire conformément à la
@@ -531,8 +524,7 @@ détachés36, pour les tâches définies à l’art. 11 de l’ordonnance du 21 
 
 k.38 les autorités cantonales et communales de l’état civil, exclusivement à des
 fins d’identification des personnes en relation avec des événements de l’état
-civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers
-
+civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un par31
 32
 33
 34
@@ -541,6 +533,8 @@ civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un
 37
 38
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5615).
 RS 142.20
 RS 955.0
 RS 351.1
@@ -557,6 +551,7 @@ Droit de cité. Etablissement. Séjour
 
 142.513
 
+tenariat ainsi que pour empêcher le contournement du droit des étrangers
 visé aux art. 97a, al. 1, du code civil39 et 6, al. 2, de la loi du 18 juin 2004
 sur le partenariat40;
 l.
@@ -566,9 +561,8 @@ l’octroi de l’aide sociale en vertu de la LAsi41;
 
 m.42 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
 sur l’harmonisation de registres43 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-n.44 le Service d’analyse et de prévention (SAP), exclusivement pour l’examen
-de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure
-de la Suisse conformément à la LMSI.
+n.44 le Service de renseignement de la Confédération (SRC): exclusivement pour
+examiner des mesures d’éloignement en vue de sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la LMSI.
 Art. 10
 
 Données relevant du domaine de l’asile
@@ -583,6 +577,7 @@ aux données relevant du domaine de l’asile:
 42
 43
 44
+
 45
 46
 
@@ -608,7 +603,6 @@ conformément à la LMSI;
 sens de l’ordonnance RIPOL du 15 octobre 200847,
 3. les services chargés de la correspondance Interpol et la centrale
 d’engagement, exclusivement pour l’identification des personnes dans
-le cadre de tâches relatives à l’échange intercantonal et international
 
 RS 210
 RS 211.231
@@ -616,8 +610,9 @@ RS 142.31
 Introduite par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RS 431.021).
 RS 431.02
-Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur
+selon le ch. II 7 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la
+Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations découlant de la
@@ -637,6 +632,7 @@ c.
 
 142.513
 
+le cadre de tâches relatives à l’échange intercantonal et international
 d’informations policières, notamment dans le cadre de la collaboration
 avec Europol,
 les services compétents de la Police judiciaire fédérale, exclusivement
@@ -645,9 +641,9 @@ judiciaire ainsi que dans le domaine de l’échange intercantonal et internatio
 le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi48,
-le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de
-lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent49;
+le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le
+financement du terrorisme selon l’art. 23 de la loi fédérale du
+10 octobre 1997 sur le blanchiment d’argent49;
 
 la Division de l’entraide judiciaire internationale de l’Office fédéral de la
 justice en relation avec la procédure d’entraide judiciaire conformément à la
@@ -677,7 +673,7 @@ liées au prélèvement de l’impôt à la source;
 
 i.52 les autorités cantonales et communales de l’état civil, exclusivement à des
 fins d’identification des personnes en relation avec des événements de l’état
-civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un par48
+48
 49
 50
 51
@@ -699,12 +695,13 @@ Droit de cité. Etablissement. Séjour
 
 142.513
 
-tenariat ainsi que pour empêcher le contournement du droit des étrangers
+civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers
 visé aux art. 97a, al. 1, du code civil53 et 6, al. 2, de la loi du 18 juin 2004
 sur le partenariat54;
 j.55 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
 sur l’harmonisation de registres56 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-k.57 le SAP, exclusivement pour l’examen de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse conformément à la
+k.57 le SRC: exclusivement pour examiner des mesures d’éloignement en vue de
+sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la
 LMSI.
 Art. 11
 
@@ -756,8 +753,9 @@ RS 211.231
 Introduite par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RS 431.021).
 RS 431.02
-Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur
+selon le ch. II 7 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la
+Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 
 Ordonnance SYMIC
 
@@ -883,8 +881,8 @@ obligation de répondre à ces requêtes et que l’ODM ne communiquera pas de s
 relevant du domaine des étrangers, le genre d’autorisation de séjour des personnes, à
 des autorités étrangères, à des particuliers et à des organisations privées, lorsque le
 requérant rend vraisemblable que l’étranger concerné a refusé le renseignement dans
-le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. L’ODM invite la personne concernée à
-se prononcer au préalable, dans la mesure où cela est possible et raisonnablement
+le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. L’ODM invite la personne concernée à se
+prononcer au préalable, dans la mesure où cela est possible et raisonnablement
 admissible.
 
 Section 6
@@ -968,6 +966,7 @@ quinze ans après la fin du séjour en Suisse;
 e.65 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
 l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
 l’exercice d’une activité lucrative (OASA)66 sont radiées après dix ans;
+
 62
 63
 64
@@ -1025,6 +1024,8 @@ statistiques dont elles ont besoin pour accomplir les tâches prescrites par la 
 LAsi73, la LN74, l’accord sur la libre circulation des personnes avec la CE75 et la
 Convention instituant l’AELE76 ainsi que les accords d’association à Schengen77 et
 les accords d’association à Dublin78.79
+3 Il publie les statistiques les plus importantes.
+
 67
 68
 69
@@ -1062,7 +1063,6 @@ Ordonnance SYMIC
 
 142.513
 
-3 Il publie les statistiques les plus importantes.
 4 Il peut, sur demande et pour répondre à leurs besoins, fournir des statistiques
 
 complémentaires aux autorités, aux particuliers ou à des organisations. Il peut aussi
@@ -1115,6 +1115,7 @@ peuvent lui être facturés.
 4 Pour le reste, les dispositions générales du Tarif des émoluments LEtr du 24 octo-
 
 bre 200781 sont applicables.82
+
 80
 81
 82
@@ -1268,7 +1269,7 @@ Droit de cité. Etablissement. Séjour
 142.513
 
 Annexe 192
-(art. 4 al. 3)
+(art. 4, al. 3)
 
 Niveaux d’accès et autorisations de traitement des données
 Légende
@@ -1333,7 +1334,7 @@ Bureau central national INTERPOL, Centrale d’engagement, Section
 Documents d’identités et recherches de personnes disparues, AFIS
 DNA Services, Section MROS
 Section recherches RIPOL
-SAP
+Service de renseignement de la Confédération (SRC)
 Autorités cantonales fiscales
 Autorités cantonales compétentes en matière de nationalité
 Organes fédéraux et cantonaux de contrôle à la frontière
@@ -1346,8 +1347,8 @@ Collaborateur spécialisé dans le domaine de l’asile
 Office fédéral de la justice, Division de l’entraide judiciaire
 internationale
 
-Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 7 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 
 Ordonnance SYMIC
 
@@ -1477,8 +1478,8 @@ B B B
 2. Numéro personnel
 No personnel SYMIC B A B
 (e-Dossier)*
-No personnel doB A B
-maine des étrangers*
+No personnel domai- B A B
+ne des étrangers*
 No personnel
 B A B
 domaine de l’asile
@@ -1546,13 +1547,167 @@ A
 A
 A
 
-SAP
-
 A A A A A
 
 A A A A A
 
 A A A A A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+DDPS TAF I CdC RSE* DFAE* TAF II OFJ COM NAT CDF AS
 
 A A A A A
 
@@ -1567,162 +1722,6 @@ A
 I
 
 Fedpol
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-TAF I CdC RSE* DFAE* TAF II OFJ COM NAT CDF AS
 
 A
 
@@ -1797,10 +1796,6 @@ A
 
 III IV
 
-A
-
-TAF I CdC
-
 B
 B
 B
@@ -1809,7 +1804,9 @@ B
 
 II
 
-SAP
+A
+
+DDPS TAF I CdC
 
 A
 
@@ -1872,8 +1869,8 @@ B B B
 Classe d’archivage
 B A B
 2. Informations sur le document
-Catégorie
 B B B
+Catégorie
 (LSEE, LAsi, LN)
 Désignation
 B B B
@@ -1929,7 +1926,37 @@ II
 
 III IV
 
-SAP
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A A A A
+A A A A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+DDPS TAF I CdC
 
 A A A A A
 A A A A A
@@ -1937,38 +1964,6 @@ A A A A A
 I
 
 Fedpol
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A A A A
-A A A A A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-TAF I CdC
 
 A
 A
@@ -2247,54 +2242,53 @@ SYMIC
 Ordonnance SYMIC
 
 EC
-III IV
-
-SAP
-
-A A A
-
-A
-
-A
-A A A
-A
-A A A A A
-A A A
-A
-
-A A A A A
-A A A A A
-
-A A A A A
-
-A A A A A
-
 II
 
-Fedpol
+III IV
+
+A A A
+
+A
+
+A
+A A A
+A
+A A A A A
+A A A
+A
+
+A A A A A
+A A A A A
+
+A A A A A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+DDPS TAF I
+
+A A A A A
+
 I
 
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-TAF I
+Fedpol
 
 A
 
@@ -2543,45 +2537,44 @@ SYMIC
 Droit de cité. Etablissement. Séjour
 
 EC
+II
+
 III IV
 
 A
 
-SAP
-
 A A A A A
 A A A A A
 A A A A A
 
 A A A A A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+DDPS TAF I
 
 A A A A A
 
 A A A
 
-II
-
-Fedpol
 I
 
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-TAF I
+Fedpol
 
 A
 A
@@ -2706,8 +2699,8 @@ Pays limitrophe
 B
 Représentation suisse à B
 l’étranger compétente*
-Décision d’entrée
 B
+Décision d’entrée
 valable à partir
 du/jusqu’au*
 Durée du séjour prévu* B
@@ -2725,9 +2718,9 @@ demandée*
 Couverture des frais
 B
 de séjour*
-Hôte/partenaire en
+Hôte/partenaire
 B
-affaires (noms,
+en affaires (noms,
 adresse)*
 
 I
@@ -2844,8 +2837,6 @@ A
 
 A
 
-SAP
-
 A A
 
 A A
@@ -2863,6 +2854,43 @@ A
 A
 
 A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+DDPS TAF I CdC
 
 A A A A A
 
@@ -2876,43 +2904,6 @@ A A A
 I
 
 Fedpol
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-TAF I CdC
 
 B
 
@@ -3007,8 +2998,8 @@ garantie*
 Identité et profession B
 des membres de la
 famille*
-Catégorie d’étranger
 B
+Catégorie d’étranger
 du conjoint*
 Catégorie d’étranger du B
 partenaire enregistré*
@@ -3194,8 +3185,6 @@ A
 
 A
 
-SAP
-
 A
 A
 
@@ -3203,7 +3192,7 @@ A
 
 A
 
-TAF I CdC
+DDPS TAF I CdC
 
 B
 B
@@ -3280,6 +3269,10 @@ IC
 
 142.513
 
+27
+
+A
+
 I II III IV
 
 ODM*
@@ -3287,8 +3280,6 @@ ODM*
 PE*
 
 OCT
-
-27
 
 A
 A
@@ -3346,24 +3337,22 @@ B B A A B
 
 B
 
-A
+III IV
 
 B B A A B
 
-III IV
+II
 
 OCF
 *
 
 B
 
-II
+I
 
 OCT
 
 B B A A B
-
-I
 
 PE
 *
@@ -3436,7 +3425,44 @@ A
 
 IV
 
-SAP
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+DDPS TAF I CdC
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+DDPS TAF I CdC RSE*
 
 A
 A A
@@ -3454,8 +3480,6 @@ A A A
 I
 
 Fedpol
-
-A
 
 A A A A A
 A A A A A
@@ -3465,45 +3489,6 @@ I
 Fedpol
 
 EC
-
-A
-
-A
-
-A
-
-TAF I CdC
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-TAF I CdC RSE*
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-SAP
 
 B
 B
@@ -3662,10 +3647,10 @@ Date de la demande
 B B B
 A
 A
-Article (demandé/
 B B B
 A
 A
+Article (demandé/
 autorisé)
 
 I
@@ -3692,8 +3677,8 @@ I II III IV
 
 ODM*
 
-Motif de la date
 BB A
+Motif de la date
 déterminante
 Date de l’annonce B B A
 Autorisation valable B B A
@@ -3707,11 +3692,11 @@ SYMIC
 
 Droit de cité. Etablissement. Séjour
 
+II
+
 III
 
 IV
-
-SAP
 
 EC
 I
@@ -3721,49 +3706,46 @@ II
 Fedpol
 III IV
 
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+DDPS TAF I CdC
+
+A
+
+A
+A
+
+A
+
+DDPS TAF I CdC RSE*
+
 A A A A A
 
-II
-
-Fedpol
 I
 
-SAP
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-TAF I CdC
-
-A
-
-A
-A
-
-A
-
-TAF I CdC RSE*
+Fedpol
 
 A
 A
@@ -3927,43 +3909,41 @@ II
 
 III IV
 
-SAP
-
 A A A A A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+DDPS TAF I CdC
 
 A A A A A
 
 I
 
 Fedpol
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-TAF I CdC
 
 B
 
@@ -4030,8 +4010,8 @@ II
 
 30
 
-Décision négative
 B A
+Décision négative
 concernant l’activité
 lucrative indépendante
 conformément à
@@ -4064,8 +4044,8 @@ de danseuses par
 Entreprise
 B A
 i. Naturalisation
-Numéro et catégorie
 B A
+Numéro et catégorie
 de dossier
 Type et numéro
 B A
@@ -4091,6 +4071,12 @@ A
 A
 A
 A
+
+A
+
+A
+A
+
 A
 A
 
@@ -4102,14 +4088,7 @@ A
 A
 A
 
-TAF I CdC
-
-A
-
-A
-A
-
-SAP
+DDPS TAF I CdC
 
 B A A
 
@@ -4264,8 +4243,8 @@ IC
 
 31
 
-Date de naissance
 B
+Date de naissance
 du conjoint
 Date de naissance du B
 partenaire enregistré
@@ -4273,8 +4252,8 @@ Lieu de naissance
 B
 Décédé (e) le
 B
-Noms et prénoms
 B
+Noms et prénoms
 des parents
 Nationalité suisse
 B
@@ -4337,15 +4316,13 @@ A B A A
 
 III IV
 
-TAF I CdC
-
 A
 A
 A
 
 II
 
-SAP
+DDPS TAF I CdC
 
 A B A A
 A B A A
@@ -4442,8 +4419,8 @@ III IV
 
 32
 
-Date de l’entrée en
 B A B A
+Date de l’entrée en
 force de la décision
 Dispositions et
 B A B A
@@ -4564,15 +4541,13 @@ A
 III IV
 
 A
-A
-
-TAF I CdC
-
-A
 
 II
 
-SAP
+A
+A
+
+DDPS TAF I CdC
 
 A
 
@@ -4677,8 +4652,8 @@ Moyens de transport
 B
 Motif de la rétention
 B
-Franchissement de
 B
+Franchissement de
 la frontière observé
 par/non observé
 Faits
@@ -4701,8 +4676,8 @@ remise de l’intéressé
 à la police
 l. Remarques structurées:
 Codes d’observations B
-Codes d’observation
 B
+Codes d’observation
 valable du/au
 Collaborateur
 B
@@ -4842,8 +4817,6 @@ A
 
 A
 
-SAP
-
 A
 A
 A
@@ -4868,7 +4841,7 @@ A
 A
 A
 
-TAF I CdC
+DDPS TAF I CdC
 
 A
 
@@ -4910,14 +4883,14 @@ IC
 34
 
 m. Recherche d’adresses
-Requérant (noms et
 B
+Requérant (noms et
 adresse: seulement
 pour le décompte des
 taxes)
 n. Taxes
-Taxes des autorités
 B
+Taxes des autorités
 chargées des questions
 relatives aux
 étrangers*
@@ -5049,8 +5022,6 @@ Fedpol
 
 A
 
-SAP
-
 A
 
 A
@@ -5071,7 +5042,7 @@ A
 A
 A
 
-TAF I CdC
+DDPS TAF I CdC
 
 A
 
@@ -5143,7 +5114,7 @@ A
 A
 A
 
-TAF I
+DDPS TAF I
 
 A
 
@@ -5180,20 +5151,9 @@ A
 A
 A
 
-SAP
-
-A
-
-A
-A
-A
-A
-A
-
 III IV
 
-A A A A A
-A A A A A
+A
 
 A
 A
@@ -5203,8 +5163,18 @@ A
 
 II
 
-Fedpol
+A A A A A
+A A A A A
+
+A
+A
+A
+A
+A
+
 I
+
+Fedpol
 
 A
 
@@ -5275,8 +5245,8 @@ AA A
 Religion
 BA B
 Langue maternelle B A B
-Appartenance
 BA B
+Appartenance
 ethnique
 Nationalité à la
 BA
@@ -5396,8 +5366,8 @@ Délais
 B
 Code d’observation
 B
-Date du dépôt et du
 B
+Date du dépôt et du
 règlement du recours
 CB compétent
 A
@@ -5476,22 +5446,22 @@ A
 A
 A
 
+A B A A
+A B A A
+
 OCF
 *
-
-A B A A
-A B A A
-
-OCT
 
 A
 
 III IV
 
-PE
-*
+OCT
 
 Partenaires de l’ODM
+
+PE
+*
 
 A B B A
 
@@ -5532,8 +5502,6 @@ II
 
 III IV
 
-SAP
-
 A A B A A
 
 A A B A A
@@ -5555,36 +5523,36 @@ A A A A A
 
 A A A A A
 A A A A A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+DDPS TAF I CdC
 
 A A A A A
 
 I
 
 Fedpol
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-TAF I CdC
 
 A
 
@@ -5740,9 +5708,6 @@ II
 
 III IV
 
-PE
-*
-
 OCT
 
 37
@@ -5781,6 +5746,9 @@ OCF
 
 Partenaires de l’ODM
 
+PE
+*
+
 Attribution/répartition:
 Date de l’attribution
 B A B A A
@@ -5804,9 +5772,9 @@ Date d’établissement B A B A B
 Activité lucrative
 B A A A B
 A
-Nom et adresse de
 B A A A B
 A
+Nom et adresse de
 l’employeur
 Collaborateur
 B A B A B
@@ -5858,8 +5826,6 @@ A
 A
 A
 
-SAP
-
 A A A A A
 
 A A A A A
@@ -5869,18 +5835,6 @@ A
 A
 
 A A A A A
-
-A A A A A
-
-A
-A
-A
-A
-A
-
-I
-
-Fedpol
 
 A
 A
@@ -5937,7 +5891,19 @@ A
 A
 A
 
-TAF I CdC
+DDPS TAF I CdC
+
+A A A A A
+
+A
+A
+A
+A
+A
+
+I
+
+Fedpol
 
 NAT
 
@@ -6173,11 +6139,11 @@ Art. 26, al. 1, 1re phrase et al. 2, phrase introductive et let. c
 
 100
 
-RS 361.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
+RS 361.3. Actuellement " O sur le traitement des données signalétiques biométriques".
+Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 101 RS 431.012.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-102 RS 431.112.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+102 [RO 1999 921, 2003 3687. RO 2009 241 art. 28]
 
 41
 
@@ -6245,8 +6211,7 @@ Les accords d’association à Schengen comprennent les accords suivants:
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
 Schengen (AAS)109;
 
 b.
@@ -6280,11 +6245,11 @@ au développement de l’acquis de Schengen113.
 
 Introduite par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1; pas encore publié.
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311; pas encore publié.
 
 43
 
@@ -6332,6 +6297,6 @@ responsable de l’examen d’une demande d’asile présentées dans un Etat
 Membre ou en Suisse117.
 
 RS 0.142.392.68
-RS 0.360.598.1
+RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141; pas encore publié.
