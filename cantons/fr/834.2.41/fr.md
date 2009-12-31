@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23355/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -67,11 +67,11 @@ Liste des établissements médico-sociaux – O
 
 65
 50
-69
+78
 48
 55
-55
-25
+60
+28
 
 Lits courts séjours
 1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
@@ -79,7 +79,7 @@ Lits courts séjours
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 1.11 Villa Beausite, 1700 Fribourg
 
-3
+4
 3
 5
 
@@ -107,7 +107,7 @@ Lits longs séjours
 42
 34
 31
-35
+43
 42
 
 Lits courts séjours
@@ -118,7 +118,7 @@ Lits courts séjours
 
 3
 1
-1
+2
 1
 2
 
@@ -130,7 +130,7 @@ Liste des établissements médico-sociaux – O
 2.7 Pflegeheim Auried, 3175 Flamatt
 
 3
-1
+2
 
 Places en foyer de jour
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
@@ -170,10 +170,10 @@ Lits courts séjours
 47
 44
 38
-30
+31
 31
 6
-20
+22
 
 3
 
@@ -205,8 +205,8 @@ Résidence Beaulieu, 3280 Morat
 
 32
 34
-15
-10
+18
+20
 
 Lits courts séjours
 4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Morat
@@ -252,7 +252,7 @@ Lits longs séjours
 
 76
 48
-28
+32
 35
 
 Lits courts séjours
@@ -260,7 +260,7 @@ Lits courts séjours
 6.4 Les Fauvettes, 1776 Montagny-la-Ville
 
 4
-5
+7
 4
 
 Liste des établissements médico-sociaux – O

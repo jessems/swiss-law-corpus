@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23355/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -66,11 +66,11 @@ Liste der Pflegeheime – V
 1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
 
 50
-69
+78
 48
 55
-55
-25
+60
+28
 
 Betten für Kurzaufenthalte
 1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
@@ -78,7 +78,7 @@ Betten für Kurzaufenthalte
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 1.11 Villa Beausite, 1700 Freiburg
 
-3
+4
 3
 5
 
@@ -106,7 +106,7 @@ Betten für Langzeitaufenthalte
 42
 34
 31
-35
+43
 42
 
 Betten für Kurzaufenthalte
@@ -118,7 +118,7 @@ Betten für Kurzaufenthalte
 
 3
 1
-1
+2
 1
 3
 2
@@ -129,7 +129,7 @@ Liste der Pflegeheime – V
 
 2.7 Pflegeheim Auried, 3175 Flamatt
 
-1
+2
 
 Betreuungsplätze im Tagesheim
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
@@ -169,10 +169,10 @@ Betten für Kurzaufenthalte
 47
 44
 38
-30
+31
 31
 6
-20
+22
 
 3
 
@@ -199,8 +199,8 @@ Liste der Pflegeheime – V
 4.7 Résidence Beaulieu, 3280 Murten
 
 34
-15
-10
+18
+20
 
 Betten für Kurzaufenthalte
 4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
@@ -246,7 +246,7 @@ Betten für Langzeitaufenthalte
 
 76
 48
-28
+32
 35
 
 Betten für Kurzaufenthalte
@@ -254,7 +254,7 @@ Betten für Kurzaufenthalte
 6.4 Les Fauvettes, 1776 Montagny-la-Ville
 
 4
-5
+7
 
 4
 
