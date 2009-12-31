@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/119878/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -1749,10 +1749,9 @@ a Morts suspectes
 médicale (Institut de médecine légale IML ou médecin d'arrondissement) procède à un premier examen du
 cadavre (examen externe) en règle générale sur les lieux mêmes, en présence du ou de la juge
 d'instruction. Des médecins traitants peuvent être appelés à fournir des renseignements.
-2 Si l'examen externe du cadavre ne révèle pas la commission d'un acte punissable, l'autorité d'instruction
+2 Si l’examen externe du cadavre révèle la commission d’un acte punissable, l’autorité d’instruction
 
-transmet le dossier au préfet ou à la préfète. Dans les autres cas, elle ordonne la mise en sûreté du
-cadavre, des vêtements qu'il portait et de ses effets.
+ordonne la mise en sûreté du cadavre, des vêtements qu’il portait et de ses effets. [Teneur du 28. 3. 2006]
 3 Une fois le cadavre transféré à l'IML, il est décidé de la suite de la procédure (examen approfondi du
 
 cadavre, mise en sûreté de matériel biologique, autopsie). L'autopsie est confiée à un expert médical ou à
@@ -3359,7 +3358,7 @@ Art. 316
 Décisions judiciaires ultérieures
 1 En cas de décisions judiciaires ultérieures au sens de l'article 27 de la loi du 6 octobre 1940 sur
 
-l'introduction du Code pénal suisse [RSB 311.1] (LiCPS), il y a lieu soit de procéder par écrit avec prise de
+l'introduction du Code pénal suisse (LiCPS) [RSB 311.1], il y a lieu soit de procéder par écrit avec prise de
 décision par voie de circulation, soit d'ordonner des débats.
 2 Dans tous les cas, la personne concernée aura l'occasion de se prononcer avant que la décision soit
 
@@ -4383,16 +4382,16 @@ Art. 436
 Recours en grâce
 1 Le droit de recourir en grâce est régi par l'article 395 CPS [RS 311.0].
 
-2 Le recours en grâce sera formé par écrit ou oralement devant le préfet ou la préfète ou la direction de
+2 Le recours en grâce sera formé par écrit ou oralement devant le service compétent de la Direction de la
 
-l'établissement pénitentiaire. Le recours formé oralement fera l'objet d'un procès-verbal signé par le
-recourant ou la recourante.
-3 Le recours est transmis au service compétent de la Direction de la police et des affaires militaires. S'il
+police et des affaires militaires [Teneur du 28. 3. 2006] ou la direction de l'établissement pénitentiaire. Le
+recours formé oralement fera l'objet d'un procès-verbal signé par le recourant ou la recourante.
+3 Lorsque le recours est reçu par la direction de l’établissement pénitentiaire, il est transmis au service
 
-l'estime nécessaire, celui-ci demande un rapport écrit au préfet ou à la préfète et au conseil municipal du
-dernier domicile qu'avait le recourant ou la recourante, ainsi qu'au tribunal ayant prononcé la
-condamnation et à la direction de l'établissement pénitentiaire. Il soumet ensuite le recours à l'autorité
-compétente.
+compétent de la Direction de la police et des affaires militaires. S’il l’estime nécessaire, celui-ci demande
+un rapport écrit au préfet ou à la préfète et au conseil municipal du dernier domicile qu’avait le recourant
+ou la recourante, au tribunal ayant prononcé la condamnation et à la direction de l’établissement
+pénitentiaire. Il soumet ensuite le recours à l’autorité compétente. [Teneur du 28. 3. 2006]
 Art. 437
 Effet suspensif
 1 Le recours en grâce n'a pas d'effet suspensif.
@@ -4468,10 +4467,10 @@ d'instruction de la région compétente intervient à la place de l'autorité d'
 2 A partir du 1er janvier 2000, seul le nouveau droit s'applique à toutes les instructions. Les actes de
 
 procédure déjà effectués selon l'ancien droit ne doivent pas être répétés. [Teneur du 26. 1. 1999]
-3 Le présent Code s'applique en revanche au renvoi lui-même et à la procédure ultérieure. [Anciens 2e et
+3 Le présent Code s'applique en revanche au renvoi lui-même et à la procédure ultérieure. [Anciens
 
-3e alinéas]
-4 La Chambre d'accusation statue en cas de contestations. [Anciens 2e et 3 e alinéas]
+alinéas 2 et 3]
+4 La Chambre d'accusation statue en cas de contestations. [Anciens alinéas 2 et 3]
 
 Art. 445
 Décisions judiciaires ultérieures, procédures de révocation
@@ -4538,6 +4537,10 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 5.9.2007 L

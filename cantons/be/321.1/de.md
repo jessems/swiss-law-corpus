@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/119878/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -1758,11 +1758,9 @@ Regel an Ort und Stelle eine erste Leichenuntersuchung (Legalinspektion) durch e
 sachverständige Person (Institut für Rechtsmedizin oder Kreisärztin oder Kreisarzt) im Beisein der
 Untersuchungsbehörde. Behandelnde Ärztinnen oder Ärzte können zur Auskunftserteilung beigezogen
 werden.
-2 Ergibt die Legalinspektion keine Hinweise auf eine strafbare Handlung, überweist die
+2 Ergibt die Legalinspektion Hinweise auf eine strafbare Handlung, ordnet die Untersuchungsbehörde die
 
-Untersuchungsbehörde die Akten der Regierungsstatthalterin oder dem Regierungsstatthalter. In allen
-andern Fällen ordnet die Untersuchungsbehörde die Sicherstellung der Leiche sowie der getragenen
-Kleider und der Effekten an.
+Sicherstellung der Leiche sowie der getragenen Kleider und der Effekten an. [Fassung vom 28. 3. 2006]
 3 Nach Überführung des Leichnams ins Institut für Rechtsmedizin (IRM) wird über das weitere Vorgehen
 
 entschieden (erweiterte Legalinspektion, Sicherstellung von biologischem Material, Obduktion). Mit der
@@ -1802,9 +1800,9 @@ Polizeiorgane über das Vorgehen und dessen Begründung einen besonderen Rapport
 Art. 169
 Weiterbearbeitung von Haftfällen
 Während der Dauer eines Verhaftungs- oder Haftentlassungsverfahrens hat die Behörde, bei welcher der
-
 Fall liegt, diesen materiell weiterzubehandeln. Nötigenfalls sind Aktenkopien zu erstellen.
 11.2 Anhaltung, Festnahme, Polizeihaft
+
 Art. 170
 Anhaltung
 a durch Privatpersonen
@@ -1922,9 +1920,9 @@ Massnahmen erreichen lässt. Als solche kommen namentlich in Frage
 
 Untersuchungsbehörde befugt, die Verhaftung zu verfügen. Das Verfahren vor dem Haftgericht gemäss
 Artikel 184 und 185 entfällt.
-
 Art. 178
 b Sicherheitsleistung
+
 1 Bei Fluchtgefahr kann der angeschuldigten Person eine Sicherheitsleistung dafür abgenommen werden,
 
 dass sie sich jederzeit zu Prozesshandlungen sowie zum Antritt einer Strafe oder Massnahme stellen
@@ -1984,10 +1982,10 @@ unverzüglich abzunehmen. .
 
 Rechtsbeistandes gilt Artikel 174 Absatz 3 entsprechend. Die angeschuldigte Person ist zudem
 anzufragen, ob zusätzliche Stellen wie Arbeitgeberin oder Arbeitgeber sowie, falls es sich um
-
 ausländische Staatsangehörige handelt, das zuständige Konsulat zu orientieren sind. Liegt
 Kollusionsgefahr vor, kann die Benachrichtigung der Familienangehörigen und zusätzlicher Stellen
 während längstens 24 Stunden seit der Festnahme oder Verhaftung unterbleiben.
+
 Art. 183
 Weiteres Vorgehen
 1 Nach der ersten Einvernahme entscheidet die Untersuchungsbehörde spätestens 24 Stunden nach der
@@ -2049,10 +2047,10 @@ Untersuchungsbehörde zulässig.
 2 Besuche finden in Gegenwart der Gefängnisaufsicht oder einer andern von der Untersuchungsbehörde
 
 bezeichneten Person statt, sofern nicht ausdrücklich Ausnahmen gestattet werden. Besuche von
-
 Geistlichen sind in der Regel ohne Überwachung zu bewilligen, wenn der Untersuchungszweck es
 gestattet und ausserdem die angeschuldigte Person oder deren Familienangehörige es verlangen.
 3 Die Untersuchungsbehörde überwacht den schriftlichen Verkehr.
+
 4 Vorbehalten bleibt Artikel 246.
 
 Art. 188
@@ -2111,11 +2109,11 @@ gemäss Artikel 182 durch. Nach Anhören der Parteien trifft es den Entscheid ge
 entscheidet nach Anhören der Parteien gemäss Artikel 190. Die Verfahrensleitung kann dem Haftgericht
 die Haftentlassung oder die Freilassung mit Ersatzmassnahmen beantragen.
 Art. 193
-
 b Nach der Beurteilung
 1 Wird eine verhaftete Person freigesprochen, ist sie vom urteilenden Gericht sofort freizulassen, sofern
 
 nicht in anderer Sache ein Haftbeschluss besteht oder sie sich im Straf- oder Massnahmevollzug befindet.
+
 2 Im Fall der Verurteilung kann das urteilende Gericht eine verhaftete Person in Haft belassen oder eine in
 
 Freiheit befindliche in Haft setzen, sofern im Zeitpunkt der Urteilsfällung ein Verhaftungsgrund,
@@ -2171,9 +2169,9 @@ diese Rechtsfolge sind angeschuldigte oder verurteilte Personen bei Erteilung de
 aufmerksam zu machen.
 II. Vorverfahren
 1. Einleitung des Verfahrens
-
 1.1 Strafanzeige
 Art. 199
+
 Anzeigerecht
 1 Wer von einer von Amtes wegen zu verfolgenden Straftat Kenntnis erhält oder sich durch eine solche
 
@@ -2227,7 +2225,6 @@ Zweck des Ermittlungsverfahrens
 Das polizeiliche Ermittlungsverfahren bezweckt das Aufdecken von strafbaren Handlungen, das
 Feststellen des Sachverhalts, das Auffinden, Sicherstellen und Auswerten von Spuren und Beweismitteln
 sowie die Fahndung nach Tatverdächtigen und gegebenenfalls die Festnahme solcher Personen.
-
 Art. 205
 Zuständigkeiten
 1 Die Durchführung des Ermittlungsverfahrens obliegt im Rahmen ihrer gesetzlichen Befugnisse der
@@ -2288,10 +2285,10 @@ nötig ist.
 2 Leistet eine Person einer Vorladung ohne zwingenden Grund keine Folge, können Angehörige der
 
 Kantonspolizei [Fassung vom 11. 3. 2007] ab Kaderstufe 3 die Vorführung anordnen. [Fassung vom 25. 6.
-
 2003]
 
 Art. 210
+
 Polizeiliche Durchsuchung
 1 Die polizeiliche Durchsuchung von Personen und beweglichen Sachen unter Einschluss von
 
@@ -2353,9 +2350,9 @@ von zwölf Monaten nicht übersteigen.
 3 Der Entscheid ist der Untersuchungsbehörde innert 24 Stunden zur Genehmigung zu unterbreiten. Wird
 
 die Genehmigung nicht erteilt, fällt der Einsatz dahin; allfällig bereits erzielte Ergebnisse dürfen nicht
-
 verwertet werden.
 Art. 215
+
 b Verhalten
 1 Den V-Leuten ist es untersagt, den Tatentschluss hervorzurufen oder die Entscheidungsfreiheit der
 
@@ -2419,6 +2416,7 @@ sind der Untersuchungsbehörde zuzustellen.
 
 dieser verfasst worden sind.
 1.3 Ordnungsbussen
+
 Art. 221
 Grundsatz
 1 In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen sind die
@@ -2473,9 +2471,9 @@ ist die Strafantrag stellende Person von der Pflicht zur Leistung der Sicherheit
 4 Sie kann den die Sicherheitsleistung anordnenden Entscheid in vollem Umfang oder der Höhe nach mit
 
 Rekurs an die Anklagekammer weiterziehen.
-
 Art. 227 [Fassung vom 20. 11. 2002]
 Erledigung ohne Eröffnung
+
 a Nichteintreten auf Anzeigen
 Kommt die Untersuchungsbehörde, allenfalls nach Abklärungen gemäss Artikel 199 Absatz 3, zum
 Schluss, die zur Anzeige gebrachte Handlung sei nicht mit Strafe bedroht, die gesetzlichen
@@ -2522,8 +2520,8 @@ Die Staatsanwaltschaft kann die Untersuchungsbehörde anweisen,
 3. in den Fällen von Artikel 230 Ziffer 3 eine Voruntersuchung einzuleiten.
 Art. 233
 Vorgehen nach Eröffnung der Strafverfolgung
-
 Nach Eröffnung der gerichtlichen Strafverfolgung geht die Untersuchungsbehörde wie folgt vor:
+
 1. In den Fällen, die in die Zuständigkeit des Kreisgerichts oder des Wirtschaftsstrafgerichts
 gehören, und ausnahmsweise auch in einzelrichterlichen Fällen leitet sie eine Voruntersuchung
 ein.
@@ -2578,8 +2576,8 @@ Strafverfolgung Aufträge zur Abklärung einzelner Sachverhalte erteilen.
 2 Die Untersuchungsbehörde kann, insbesondere in Verfahren mit einer grossen Zahl von Einzeldelikten,
 
 die Kantonspolizei [Fassung vom 11. 3. 2007] mit der Befragung von angeschuldigten Personen und andern
-
 Beteiligten beauftragen.
+
 3 Für derartige Befragungen gilt Artikel 208 sinngemäss, und es ist eine zweite Person für die
 
 Protokollführung beizuziehen. Für die Parteien und ihre Rechtsbeistände gelten die Teilnahmerechte
@@ -2637,6 +2635,7 @@ Untersuchungshandlungen beantragen.
 2 Die Rechtsbeistände sind befugt, die Untersuchungsakten einzusehen. Das gleiche Recht steht
 
 grundsätzlich auch den Parteien zu, die nicht durch eine Anwältin oder einen Anwalt verbeiständet sind.
+
 Diesfalls entscheidet die Untersuchungsbehörde, ob die Einsichtnahme unter Aufsicht zu erfolgen hat.
 3 Die Einsichtnahme darf nur verweigert werden, wenn Verdunkelungsgefahr besteht.
 
@@ -4412,14 +4411,16 @@ Gebrauch machen.
 Art. 436
 Gesuch
 1 Die Berechtigung, ein Begnadigungsgesuch zu stellen, bestimmt sich nach Artikel 395 StGB [SR 311.0].
-2 Das Gesuch ist schriftlich oder mündlich beim Regierungsstatthalteramt oder bei der Leitung der
+2 Das Gesuch ist schriftlich oder mündlich bei der zuständigen Stelle der Polizei- und Militärdirektion
 
-Vollzugsanstalt zu stellen. Das mündliche Gesuch wird zu Protokoll genommen und ist zu unterzeichnen.
-3 Das Gesuch ist an die zuständige Stelle der Polizei- und Militärdirektion weiterzuleiten. Diese holt soweit
+[Fassung vom 28. 3. 2006] oder bei der Leitung der Vollzugsanstalt zu stellen. Das mündliche Gesuch wird
+zu Protokoll genommen und ist zu unterzeichnen.
+3 Das Gesuch ist, wenn es bei der Leitung der Vollzugsanstalt eingereicht wurde, an die zuständige Stelle
 
-nötig Stellungnahmen der Regierungsstatthalterin oder des Regierungsstatthalters, des Gemeinderates
-am letzten Wohnsitz der verurteilten Person, des urteilenden Gerichts und der Leitung der Vollzugsanstalt
-ein. Danach unterbreitet sie das Gesuch der zuständigen Begnadigungsinstanz.
+der Polizei- und Militärdirektion weiterzuleiten. Diese holt soweit nötig Stellungnahmen der
+Regierungsstatthalterin oder des Regierungsstatthalters, des Gemeinderates am letzten Wohnsitz der
+verurteilten Person, des urteilenden Gerichts und der Leitung der Vollzugsanstalt ein. Danach unterbreitet
+sie das Gesuch der zuständigen Begnadigungsinstanz. [Fassung vom 28. 3. 2006]
 Art. 437
 Aufschiebende Wirkung
 1 Das Begnadigungsgesuch hat keine aufschiebende Wirkung.
@@ -4453,8 +4454,8 @@ Mit Ausnahme der Umwandlung einer Strafe kann die verurteilte Person die gewähr
 ausschlagen.
 IX. Übergangs- und Schlussbestimmungen
 1. Übergangbestimmungen
-Art. 442
 
+Art. 442
 Rechtsmittelverfahren
 1 Strafprozesse, welche im Zeitpunkt des Inkrafttretens in das Stadium des Rechtsmittelverfahrens
 
@@ -4521,8 +4522,8 @@ In Abweichung von Art. 429 Absatz 1 besorgen die Staatskassen das Inkasso von Fo
 erst- und oberinstanzlichen Gerichte über die dazu notwendige Infrastruktur verfügen.
 2. Schlussbestimmungen
 Art. 447
-Änderung von Erlassen
 
+Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Datenschutzgesetz vom 19. Februar 1986 [BSG 152.04]:
 2. Gesetz vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen Strafgesetzbuches
@@ -4569,8 +4570,11 @@ BAG 06–129, in Kraft am 1. 1. 2007
 BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
-11.3.2007 G
 
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
+11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 5.9.2007 G
 BAG 08–22, in Kraft am 1. 4. 2008
