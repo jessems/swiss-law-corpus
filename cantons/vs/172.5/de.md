@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.5"
 title: "Gesetz über die staatlichen Vorsorgeeinrichtungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98869/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/98871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19356"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ vom 12. Oktober 2006
 ______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Ziffer 1 und 42 Absatz 1 der Kantonsverfassung;
-auf Antrag des Staatsrates;
-verordnet:
+auf Antrag des Staatsrates,
+verordnet:1
 
 1. Kapitel: Allgemeine Bestimmungen
 Art. 1
@@ -52,41 +52,71 @@ Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons
 Wallis –Rechtsnatur, Name, Sitz und Zweck
 1
 Die Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons Wallis
-(RVKL) ist ein unabhängiges Institut des öffentlichen Rechts, das mit der
-Rechtspersönlichkeit ausgestattet ist.
+1
+
+GS/VS 2007, 54
 
 172.5
--22
-
+-2(RVKL) ist ein unabhängiges Institut des öffentlichen Rechts, das mit der
+Rechtspersönlichkeit ausgestattet ist.
+2
 Ihr Sitz ist in Sitten.
+3
 Unter Vorbehalt der Spezialgesetzgebung versichert die RVKL im Bereich
 der beruflichen Vorsorge die Lehrpersonen der Primar- und Orientierungsschulen.
+Art. 3bis2 Fusion
+1
+Mit Wirkung auf den 1. Januar 2010 erfolgt eine Absorptionsfusion zwischen der VPSW und der RVKL.
+2
+Die Aktiven und Passiven der RVKL werden zu diesem Zeitpunkt mittels
+Universalsukzession auf die VPSW übertragen.
 3
-
-Art. 4
+Die Versicherten der RVKL werden zu diesem Zeitpunkt Mitglieder der
+VPSW mit allen ihren Rechten und Pflichten.
+4
+Die RVKL wird aus dem Register der Vorsorgeeinrichtungen gelöscht.
+5
+Die durch die Fusion entstehende Kasse erhält den Namen PKWAL.
+Art. 4 3
 Angeschlossene Institutionen
-Die VPSW und die RVKL (nachfolgend „die Kassen“) können mit anderen
-Organismen, welche öffentliche oder halböffentliche Aufgaben erfüllen (nachfolgend „angeschlossene Institutionen“) Anschlussvereinbarungen abschliessen.
-Art. 5
+Die PKWAL kann mit anderen Organismen, welche öffentliche oder halböffentliche Aufgaben erfüllen (nachfolgend ,,angeschlossene Institutionen“),
+Anschlussvereinbarungen abschliessen.
+Art. 5 4
 Anwendbare gesetzliche Bestimmungen
 1
-Neben dem vorliegenden Gesetz werden die Kassen durch die Bundesbestimmungen im Bereich der beruflichen Vorsorge und durch ihre Reglemente
+Neben dem vorliegenden Gesetz wird die PKWAL durch die Bundesbestimmungen im Bereich der beruflichen Vorsorge und durch ihre Reglemente
 geregelt.
 2
-Sie erbringen mindestens die im Bundesgesetz über die berufliche Alters-,
+Sie erbringt mindestens die im Bundesgesetz über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (BVG) und im
-Bundesgesetz über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen
-und Invalidenvorsorge vom 17. Dezember 1993 (FZG) vorgesehenen Leistungen.
+Bundesgesetz über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember 1993 (FZG) vorgesehenen
+Leistungen.
 
 2. Kapitel: Vermögen, Sicherheitsleistung, Finanzierung
-Art. 6
+Art. 6 5
 Vermögen
 Abgesehen von der Aufkapitalisierung gemäss Artikel 8 wird das Vermögen
-der Kassen durch die Beiträge der Versicherten des Kantons und der angeschlossenen Institutionen, durch die Freizügigkeitsleistungen und die Einkäufe, durch Zuwendungen sowie durch Anlageerträge und andere Einnahmen
+der Kassen durch die Beiträge der Versicherten des Kantons und der ange2
+
+Eingefügt durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+3
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+4
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+5
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+-3schlossenen Institutionen, durch die Freizügigkeitsleistungen und die Einkäufe, durch Zuwendungen sowie durch Anlageerträge und andere Einnahmen
 gebildet.
-Art. 7
+Art. 7 6
 Sicherheitsleistung
-Der Staat Wallis garantiert die reglementarischen Verpflichtungen der Kassen.
+Der Staat Wallis garantiert die reglementarischen Verpflichtungen der alten
+Kassen und der PKWAL.
 Art. 8
 Aufkapitalisierung
 1
@@ -96,43 +126,106 @@ Millionen Franken für die VPSW und einem Betrag von 341 Millionen Franken für 
 2
 Die Zahlung dieser Beträge erfolgt, allenfalls gestaffelt, innert einer Frist von
 höchstens einem Jahr nach Inkrafttreten des vorliegenden Gesetzes.
-Art. 9
-Spezialfonds zur Finanzierung
+Art. 8bis7 Zusätzliche Aufkapitalisierung – Erste Phase
 1
-Zur Gewährleistung der Verpflichtung im Zusammenhang mit der teilweisen
-Übernahme der Unterdeckung der Kassen wird ein Spezialfonds zur Finanzierung im Sinne von Artikel 9 des Gesetzes über die Geschäftsführung und den
-Finanzhaushalt des Kantons und deren Kontrolle gebildet.
+Der Staat führt mit Wirkung auf den 1. Januar 2010 eine erste Phase der zusätzlichen Aufkapitalisierung durch, indem er für einen Betrag von 310 Millionen Franken einen Teil der Unterdeckung der alten Kassen bzw. der
+PKWAL übernimmt.
+2
+Diese Massnahme dient in erster Linie der Harmonisierung der Deckungsgrade der alten Kassen per 31. Dezember 2009 und in zweiter Linie der Erhöhung des Deckungsgrades der PKWAL.
+3
+Der für die Harmonisierung der Deckungsrade notwendige Betrag wird
+durch Beschluss des Staatsrates aufgrund eines Expertenberichtes zur finanziellen Situation der beiden Kassen per 31. Dezember 2009 festgelegt.
+Art. 8ter 8 Zusätzliche Aufkapitalisierung – Zweite Phase
+1
+Der Staat Wallis führt mit Entscheid des Grossen Rates mit Wirkung bis
+spätestens am 1. Januar 2012 die zweite Phase der zusätzlichen Aufkapitalisierung durch, indem er jenen Teil der Unterdeckung übernimmt, um den Deckungsgrad der PKWAL im entscheidenden Zeitpunkt auf 80 Prozent zu erhöhen.
+2
+Für die Berechnung dieses Deckungsgrades werden zusätzlich insbesondere
+die Herabsetzung (von 4.5 % auf 4 %) des technischen Satzes für die Rentner
+und die Übernahme der neuen technischen Grundlagen VZ 2005 berücksichtigt; diese Massnahmen treten am 1. Januar 2010 in Kraft.
+3
+Die Modalitäten der Finanzierung der zweiten Phase der zusätzlichen Aufkapitalisierung werden im Entscheid des Grossen Rates gemäss Absatz 1 festgelegt.
+6
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+7
+Eingefügt durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+8
+Eingefügt durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
 
 172.5
--32
+-49
 
-Der Staat stellt dem Fonds die notwendigen Vorschüsse als Darlehen mit
-einem Zins von 3.5 Prozent zur Verfügung.
+Art. 9
+Finanzierung
+1
+Um die Verpflichtung im Zusammenhang mit der teilweisen Übernahme der
+Unterdeckung der alten Kassen zu gewährleisten, wird ein Spezialfonds zur
+Finanzierung im Sinne von Artikel 9 des Gesetzes über die Geschäftsführung
+und den Finanzhaushalt des Kantons und deren Kontrolle gebildet.
+2
+Dieser Fonds dient ebenfalls der zusätzlichen Aufkapitalisierung im Sinne
+von Artikel 8bis.
 3
+Für die anfängliche teilweise Übernahme der Unterdeckung und die zusätzliche Aufkapitalisierung zur Harmonisierung der Deckungsgrade leistet der
+Staat dem Fonds die notwendigen Vorschüsse als Darlehen mit einem Zins
+von 3.5 Prozent.
+4
 Die Rückzahlung und Verzinsung dieses Darlehens erfolgen durch anfängliche Überweisungen von total 40 Millionen Franken bis zum 31. Dezember
-2006 und gleichbleibenden Annuitäten von 30 Millionen Franken während
-den nachfolgenden Jahren.
+2006 und durch die Überweisung von gleich bleibenden Annuitäten von 30
+Millionen Franken während den nachfolgenden Jahren.
+5
+Zusätzlich können Überschüsse der laufenden Rechnung ganz oder teilweise
+für den Spezialfonds verwendet werden.
+6
+Die Finanzierung des Saldos der ersten Phase der zusätzlichen Aufkapitalisierung erfolgt durch die Einlage der notwendigen Beträge aus dem Konto
+Eigenkapital des Staates in den Fonds.
+Art. 9bis10 Anlage
+Mit Wirkung auf den 1. Januar 2010 wird der Betrag der zusätzlichen Aufkapitalisierung im Sinne von Artikel 8bis durch die PKWAL beim Staat Wallis
+angelegt; die Darlehensverträge enthalten folgende wesentliche Besonderheiten:
+a) Dauer: 40 Jahre mit der Möglichkeit der Erneuerung.
+b) Zins: Zinssatz, der dem technischen Satz für die aktiven Versicherten im
+System des Leistungsprimats und dem technischen Satz für die Rentner im
+System des Beitragsprimats entspricht.
+c) Klausel der vorzeitigen Rückzahlung: Möglichkeit der vollständigen oder
+teilweisen vorzeitigen Rückzahlung innert einer Frist von zwölf Monaten
+auf Antrag einer der Parteien und auf Beschluss des Grossen Rates.
+d) Verpflichtung der PKWAL, alle nicht finanzierten Änderungen von Leistungen zu Gunsten der Versicherten (Aktive und Rentner) dem Staatsrat
+zur Genehmigung zu unterbreiten.
 Art. 10
 Zielsetzung zum Deckungsgrad
 1
-In Anbetracht der Aufkapitalisierung und der anderen im vorliegenden Gesetz vorgesehenen Massnahmen wird als Zielsetzung für die beiden Kassen
-ein Deckungsgrad von 80 Prozent per 31. Dezember 2009 festgelegt.
+In Anbetracht der Aufkapitalisierung und der anderen im vorliegenden Gesetz vorgesehenen Massnahmen wird als Zielsetzung für die PKWAL ein De-
+
+9
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+10
+Eingefügt durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+-5ckungsgrad von 80 Prozent per spätestens am 1. Januar 2012 festgelegt . 11
 2
 Ist dieser Deckungsgrad erreicht, ist er zumindest beizubehalten.
-Art. 11
+Art. 11 12
 
 Finanzielles Gleichgewicht und Einhaltung des festgelegten
 Deckungsgrades
-Zusätzlich zu den Vorschriften des BVG lassen die Kassen grundsätzlich alle
-drei Jahre auf ihre Kosten technische Expertisen durch externe Experten
-erstellen, die Aufschluss geben über die mittelfristig wahrscheinliche Entwicklung der finanziellen Situation und über die Einhaltung des festgelegten
-Deckungsgrades. Aufgrund der Ergebnisse dieser Expertisen studieren und
-beschliessen sie im Rahmen des vorliegenden Gesetzes und unter Vorbehalt
-der Kompetenzen des Staatsrates die notwendigen Massnahmen zur Einhaltung des festgelegten Deckungsgrades.
-Art. 12
-Anlagepolitik
-Die Kassen legen ihr Vermögen unter Berücksichtigung der Vorschriften des
-BVG an. Sie wachen insbesondere darüber, dass:
+Zusätzlich zu den Vorschriften des BVG lässt die PKWAL grundsätzlich alle
+drei Jahre auf ihre Kosten eine technische Expertise durch einen externen
+Experten erstellen, die Aufschluss gibt über die mittelfristig wahrscheinliche
+Entwicklung der finanziellen Situation und über die Einhaltung des festgelegten Deckungsgrades. Aufgrund der Ergebnisse dieser Expertise studiert und
+beschliesst sie im Rahmen des vorliegenden Gesetzes und unter Vorbehalt der
+Kompetenzen des Staatsrates die notwendigen Massnahmen zur Einhaltung
+des festgelegten Deckungsgrades und des finanziellen Gleichgewichts.
+Art. 12 13 Anlagepolitik
+Die PKWAL legt ihr Vermögen unter Berücksichtigung der Vorschriften des
+BVG an. Sie wacht insbesondere darüber, dass:
 a) die Sicherheit der Anlagen garantiert ist;
 b) die Anlagen einen marktgerechten Ertrag erzielen;
 c) die Risikoverteilung ausgewogen ist;
@@ -151,13 +244,26 @@ der Pensionierung oder des Versicherungsereignisses sowie der Anzahl Beitragsjah
 Art. 14
 Leistungen
 1
-Die Kassen gewährleisten folgende Leistungsarten:
+Die PKWAL gewährt folgende Leistungsarten: 14
 a) Rente bei Pensionierung;
+b) AHV-Überbrückungsrente;
+c) Invalidenrente;
+11
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+12
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+13
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+14
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
 
 172.5
--4b) AHV-Überbrückungsrente;
-c) Invalidenrente;
-d) Beitragsbefreiung;
+-6d) Beitragsbefreiung;
 e) Rente an den überlebenden Ehegatten oder eingetragenen Partner;
 f) Kinderrente;
 g) Leistungen an die Erben;
@@ -166,7 +272,7 @@ i) Freizügigkeitsleistungen;
 j) Wohnbauförderung.
 2
 Die Anpassung der laufenden Renten an die Teuerung erfolgt im Rahmen
-der finanziellen Möglichkeiten der Kassen.
+der finanziellen Möglichkeiten der PKWAL. 15
 Art. 15
 Ordentliches Rücktrittsalter
 1
@@ -175,7 +281,7 @@ der Strafuntersuchungsrichter und der Jugendrichter, deren Rücktrittsalter auf
 60 Jahre festgelegt wird.
 2
 Die Modalitäten des flexiblen Rücktritts werden im Grundreglement der
-Kassen geregelt.
+PKWAL geregelt.16
 Art. 16
 Versicherungsjahre
 Die Zahl der vollständigen Versicherungsjahre beträgt 40 bei einem ordentlichen Rücktrittsalter von 62 Jahren und 37.5 bei einem ordentlichen Rücktrittsalter von 60 Jahren.
@@ -198,15 +304,22 @@ a) ordentliches Rücktrittsalter von 62 Jahren: 8.8 Prozent bzw. 8.4 Prozent fü
 die Magistraten der Justiz und der Staatsanwaltschaft;
 b) ordentliches Rücktrittsalter von 60 Jahren: 9.8 Prozent bzw. 9.4 Prozent für
 die Magistraten der Justiz.
-Art. 19
+
+15
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+16
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+-7Art. 19
 Beitragsnachzahlung
 1
 Bei einer Erhöhung des versicherten Gehalts, die im Zusammenhang mit
-einer Beförderung oder einem Lohnklassenwechsel steht, erheben die Kassen
-beim Arbeitgeber und beim Arbeitnehmer eine Beitragsnachzahlung entspre-
-
-172.5
--5chend den entstandenen Kosten.
+einer Beförderung oder einem Lohnklassenwechsel steht, erhebt die PKWAL
+beim Arbeitgeber und beim Arbeitnehmer eine Beitragsnachzahlung entsprechend den ihr entstandenen Kosten.17
 2
 Dieser Beitrag wird zwischen Arbeitgeber und Versicherten im gleichen
 Verhältnis aufgeteilt wie die ordentlichen Beiträge.
@@ -224,7 +337,7 @@ Prozent durch den Arbeitgeber und 50 Prozent durch den Versicherten sichergestel
 4. Kapitel: Organisation, Kontrolle und Aufsicht
 Art. 21
 Organe
-Die jeweiligen Organe jeder Kasse sind:
+Die jeweiligen Organe der PKWAL sind: 18
 a) der Vorstand;
 b) die Delegiertenversammlung;
 c) die Direktion;
@@ -232,7 +345,7 @@ d) das Kontrollorgan.
 Art. 22
 Vorstand a) Zusammensetzung und Wahl
 1
-Der Vorstand wird in paritätischer Weise aus acht Mitgliedern gebildet.
+Der Vorstand wird in paritätischer Weise aus zehn Mitgliedern gebildet.19
 2
 Die Mitglieder müssen über die notwendigen Kenntnisse und Kompetenzen
 verfügen. Zudem gewährleistet die Kasse im Sinne von Artikel 51 Absatz 6
@@ -246,7 +359,19 @@ einsetzen, deren Mitglieder nicht dem Vorstand angehören müssen.
 Art. 23
 b) Aufgaben und Befugnisse
 Der Vorstand übt die Oberleitung sowie die Aufsicht und die Kontrolle der
-Geschäftsführung aus. Er hat im Übrigen folgende unübertragbare Aufgaben:
+17
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+18
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+19
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+-8Geschäftsführung aus. Er hat im Übrigen folgende unübertragbare Aufgaben:
 a) Ernennung der Direktion;
 b) Bezeichnung des anerkannten Experten für berufliche Vorsorge;
 c) Annahme des Jahresberichtes und der Jahresrechnung;
@@ -256,9 +381,7 @@ e) Aufstellung, Beschluss und Vorschlag von Massnahmen zur Einhaltung
 der Zielsetzungen unter Vorbehalt der Zuständigkeiten des Staatsrates;
 f) Abschluss und Aufhebung von Anschlussverträgen unter Vorbehalt der
 Zuständigkeit des Staatsrates.
-
-172.5
--6Art. 24
+Art. 24
 Delegiertenversammlung a) Zusammensetzung und Wahl
 1
 Die Delegiertenversammlung besteht aus den Vertretern der Versicherten
@@ -300,7 +423,9 @@ Art. 27
 Kontrollorgan
 Das kantonale Finanzinspektorat amtet als Kontrollorgan, das beauftragt ist,
 die Geschäftsführung, die Buchhaltung und die Vermögensanlage zu überprüfen.
-Art. 28
+
+172.5
+-9Art. 28
 Experte
 Ein anerkannter Experte für berufliche Vorsorge, der vom Vorstand bezeichnet wird, nimmt die periodische Überprüfung im Sinne der Bestimmungen des
 BVG vor.
@@ -312,10 +437,7 @@ wird, sind die Kassen der Aufsicht des Staatsrates unterstellt, der diese durch
 das mit den Finanzen beauftragte Departement ausübt.
 2
 Der Staatsrat ist insbesondere zuständig für:
-a) die Genehmigung des Grundreglements und des Reglements der Delegier-
-
-172.5
--7tenversammlung sowie ihrer Änderungen;
+a) die Genehmigung des Grundreglements und des Reglements der Delegiertenversammlung sowie ihrer Änderungen;
 b) die Bezeichnung der Vertreter des Staates im Vorstand;
 c) die Weisungen an die vorerwähnten Vertreter im Rahmen des vorliegenden
 Gesetzes und der Bundesgesetzgebung im Bereich der beruflichen Vorsorge;
@@ -349,20 +471,20 @@ die Tätigkeit der Kassen zuständig, bis die Reglemente gemäss dem ordentliche
 Art. 33
 Organe
 Die zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes amtierenden
-Organe der Kassen bleiben bis zu ihrer Erneuerung im Rahmen der neuen
+
+172.5
+- 10 Organe der Kassen bleiben bis zu ihrer Erneuerung im Rahmen der neuen
 Bestimmungen im Amt, höchstens jedoch während eines Jahres.
 Art. 34
 
 Erhöhung des ordentlichen Rücktrittalters und Änderung
 betreffend AHV-Überbrückungsrente
 1
-Die Grundreglemente der Kassen sehen gemäss nachfolgend genannten
-Grundsätzen eine Übergangsregelung betreffend die Erhöhung des ordentlichen Rücktrittsalters und die Änderungen im Zusammenhang mit der AHVÜberbrückungsrente vor.
+Die Grundreglemente der alten Kassen sehen gemäss den nachfolgend genannten Grundsätzen eine Übergangsregelung zur Erhöhung des ordentlichen
+Rücktrittsalters und zur Änderung im Zusammenhang mit der AHVÜberbrückungsrente vor. 20
 2
 Die Übergangsmassnahmen werden den Begünstigten während einer Zeitspanne von fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes gewährt.
-
-172.5
--8Sie betreffen die Erhöhung des ordentlichen Rücktrittsalters und die Änderungen betreffend die AHV-Überbrückungsrente.
+Sie betreffen die Erhöhung des ordentlichen Rücktrittsalters und die Änderungen betreffend die AHV-Überbrückungsrente.
 3
 Was die Erhöhung des ordentlichen Rücktrittsalters angeht, so basiert die
 Übergangsregelung auf einer progressiven Reduktion der Leistungen, in Abhängigkeit vom Zeitpunkt der vorzeitigen Pensionierung.
@@ -380,40 +502,42 @@ Anpassung der Renten an die Teuerung
 Während fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes werden die
 Renten bis zu einem Maximum von zwei Prozent pro Jahr und sechs Prozent
 insgesamt eingefroren (keine Anpassung an die Teuerung).
-Art. 37
-Synergien
-Nach Inkrafttreten des vorliegenden Gesetzes suchen die Kassen unter sich
-nach möglichen Synergien, insbesondere was die Vermögensverwaltung, die
-Datenverarbeitung und die Verwaltung betrifft.
-Art. 38
-Fusionsprozess
-1
-Nach Inkrafttreten des vorliegenden Gesetzes prüfen die Kassen in Zusammenarbeit mit den zuständigen Dienststellen des Staates Wallis ihre Fusion.
-2
-Die Umsetzung des Fusionsprozesses muss unverzüglich erfolgen.
-3
-Die Fusion muss bis spätestens 31. Dezember 2009 abgeschlossen sein, soweit die durch das Bundesrecht aufgestellten Bedingungen dies erlauben.
+Art. 37 21
+Art. 38 22
 Art. 39
 Leistungsprimat – Beitragsprimat
 1
-Nach Inkraftsetzen des vorliegenden Gesetzes prüfen die Kassen in Zusammenarbeit mit den zuständigen Dienststellen des Staates Wallis den Wechsel
-vom Leistungsprimat zum Beitragsprimat.
-2
-Der Übergang vom Leistungs- zum Beitragsprimat muss bis spätestens 1.
-Januar 2012 abgeschlossen sein.
-3
-Die Grundsätze und Modalitäten bezüglich des Übergangs vom Leistungszum Beitragsprimat werden in einer neuen Gesetzgebung festgelegt.
-Art. 40
-Änderung der Beiträge
-Nach dem 1. Januar 2010 können die Kassen die Beitragssätze der Versicherten und des Arbeitgebers durch reglementarische Änderungen, die dem Staatsrat zur Genehmigung zu unterbreiten sind, abändern, wenn die Entwicklung
-der finanziellen Situation dies ermöglicht oder erfordert.
+Nach Inkrafttreten des vorliegenden Gesetzes prüfen die alten Kassen bzw.
+die PKWAL in Zusammenarbeit mit den zuständigen Dienststellen des Staates
+Wallis den Wechsel vom Leistungsprimat zum Beitragsprimat.23
+20
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+21
+Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+22
+Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+23
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
 
 172.5
--9Art. 41
-Andere Massnahmen
-Ab 2010 prüft die aus der Fusion hervorgegangene Kasse in Zusammenarbeit
-mit den zuständigen Dienststellen des Staates Wallis, ob es in Anbetracht der
-Entwicklung der erwähnten Kasse, der Finanzmärkte und der Bundesgesetzgebung zweckmässig oder notwendig ist, ergänzende Massnahmen vorzuschlagen oder zu beschliessen.
+- 11 2
+
+Der Übergang vom Leistungs- zum Beitragsprimat muss bis spätestens
+1. Januar 2012 abgeschlossen sein.
+3
+Die Grundsätze und Modalitäten bezüglich des Übergangs vom Leistungszum Beitragsprimat werden in einer neuen Gesetzgebung festgelegt.
+Art. 40 24 Änderung der Beiträge
+Nach dem 1. Januar 2010 kann die PKWAL die Beitragssätze der Versicherten und des Arbeitgebers durch reglementarische Änderungen, die dem Staatsrat zur Genehmigung zu unterbreiten sind, abändern, wenn die Entwicklung
+der finanziellen Situation dies ermöglicht oder erfordert.
+Art. 41 25 Andere Massnahmen
+Ab 2010 prüft die PKWAL in Zusammenarbeit mit den zuständigen Dienststellen des Staates Wallis, ob es in Anbetracht der Entwicklung der erwähnten
+Kasse, der Finanzmärkte und der Bundesgesetzgebung zweckmässig oder
+notwendig ist, ergänzende Massnahmen vorzuschlagen oder zu beschliessen.
 Art. 42
 Garantie der wohlerworbenen Rechte
 Als wohlerworbene Rechte werden das Vermögen, das bei Inkrafttreten des
@@ -438,8 +562,19 @@ gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der
 Vorsorgekasse für das Personal des Staates Wallis (VPSW) versichert.
 2
 Aufgehoben.
-3
+24
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+25
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+- 12 3
+
 Aufgehoben.
+
 Art. 32
 Rücktritt aus Alters- und Gesundheitsgründen
 1
@@ -454,9 +589,7 @@ Staates Wallis vom 12. November 1982 wird wie folgt geändert:
 Art. 17
 Besoldungsanspruch für Rentenbezüger bei Stellvertretung
 Aufgehoben.
-
-172.5
-- 10 d) Das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962 wird
+d) Das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962 wird
 wie folgt geändert:
 Art. 95
 Lehrpersonal der Primar- und Orientierungsschulen
@@ -485,11 +618,13 @@ fest, nachdem er für die VPSW die Einhaltung der zwingenden Bestimmungen des Bu
 Strukturen der juristischen Personen überprüft hat. Er kann eine rückwirkende
 Inkraftsetzung der Bestimmungen zum Spezialfonds zur Finanzierung sowie –
 jedoch in beschränkter Weise – eine rückwirkende Inkraftsetzung der übrigen
-Bestimmungen vorsehen.1
-So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12. Oktober
+Bestimmungen vorsehen. 26
+26
+
+In Kraft seit 1. Jan. 2007 (GS/VS 2007, 435)
+
+172.5
+- 13 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12. Oktober
 2006.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
-1
-
-Inkrafttreten am 1. Januar 2007
