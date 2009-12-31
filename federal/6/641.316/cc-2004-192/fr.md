@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme (OFPT)"
 short: "OFPT"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20080901-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le fonds de prévention du tabagisme
 641.316
 
 (OFPT)
-du 5 mars 2004 (Etat le 1er septembre 2008)
+du 5 mars 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 28, al. 2, let. c, de la loi fédérale du 21 mars 1969 sur l’imposition
@@ -160,6 +160,12 @@ b.
 une description détaillée du projet avec indication de l’objectif visé, de la
 procédure prévue et des effets attendus;
 
+[RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
+2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159. RO 2009 5577 art. 43].
+Voir actuellement l’O du 14 oct. 2009 (RS 641.311).
+
+Fonds de prévention du tabagisme
+
 c.
 
 le calendrier pour la réalisation du projet;
@@ -168,15 +174,11 @@ d.
 
 un devis détaillé.
 
-RS 641.311
-
-Fonds de prévention du tabagisme
-
 Art. 6
 
-641.316
-
 Procédure
+
+641.316
 
 1 Le service examine les demandes. Il renvoie les demandes incomplètes ou impréci-
 
@@ -218,9 +220,6 @@ Institution, composition et organisation
 1 Le Département fédéral de l’intérieur (DFI) institue la commission d’experts et en
 
 nomme les membres.
-2 La commission d’experts se compose de cinq à sept spécialistes du domaine de la
-
-prévention et de la promotion sanitaires.
 
 3
 4
@@ -238,6 +237,9 @@ RS 172.31
 
 Impôts
 
+2 La commission d’experts se compose de cinq à sept spécialistes du domaine de la
+
+prévention et de la promotion sanitaires.
 3 Elle détermine son mode d’organisation et de fonctionnement dans un règlement
 
 interne.
@@ -280,16 +282,14 @@ Art. 8
 Financement
 
 Le fonds est financé par:
+a.7 la redevance au sens de l’art. 38 de l’ordonnance du 14 octobre 2009 sur
+l’imposition du tabac8;
 
 6
 7
+8
 
 4
-
-a.
-
-la redevance au sens de l’art. 27 de l’ordonnance du 15 décembre 1969 sur
-l’imposition du tabac7;
 
 b.
 
@@ -305,6 +305,8 @@ d.
 le produit des intérêts et autres produits provenant de la gestion des actifs.
 
 RS 172.31
+Nouvelle teneur selon l’art. 44 ch. 2 de l’O du 14 oct. 2009 sur l’imposition du tabac,
+en vigueur depuis le 1er janv. 2010 (RS 641.311).
 RS 641.311
 
 Fonds de prévention du tabagisme
@@ -317,10 +319,10 @@ Gestion des actifs
 
 1 Les actifs du fonds sont gérés séparément par l’Administration fédérale des finan-
 
-ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération8).
+ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération9).
 2 Le taux d’intérêt applicable au fonds est régi par l’art. 46, al. 2, de l’ordonnance du
 
-11 juin 1990 sur les finances de la Confédération9.
+11 juin 1990 sur les finances de la Confédération10.
 3 Le produit des intérêts et autres produits sont crédités chaque année au fonds.
 
 Art. 10
@@ -331,7 +333,7 @@ Utilisation des ressources
 2 Elles doivent être utilisées de manière à satisfaire à un bon rapport coût-efficacité.
 3 A titre indicatif, une valeur approximative de 20 à 30 % des entrées annuelles peuvent être utilisés pour des projets dans le domaine du sport et de l’activité physique.
 
-Art. 1110
+Art. 1111
 
 Frais de gestion et émoluments
 
@@ -346,18 +348,18 @@ Art. 12
 
 Surveillance générale
 
-1 Le DFI exerce son droit de surveillance sur le service.11
+1 Le DFI exerce son droit de surveillance sur le service.12
 2
 
-Le service établit les rapports suivants à l’attention du DFI:12
-
-8
+Le service établit les rapports suivants à l’attention du DFI:13
 
 9
 
 10
+
 11
 12
+13
 
 a.
 
@@ -378,7 +380,7 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 LF du 7 oct. 2005 (RS 611.0).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l'O du 5 avril 2006 (RS 611.01).
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3159).
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
@@ -396,21 +398,21 @@ Impôts
 Contrôle des finances
 
 Le Contrôle fédéral des finances exerce son droit de surveillance conformément à la
-loi fédérale du 28 juin 1967 sur le Contrôle des finances13.
+loi fédérale du 28 juin 1967 sur le Contrôle des finances14.
 
 Section 5
 
 Dispositions finales
 
-Art. 14 et 1514
+Art. 14 et 1515
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2004.
 
-13
 14
+15
 
 6
 

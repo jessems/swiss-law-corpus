@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Verordnung vom 5. März 2004 über den Tabakpräventionsfonds (TPFV)"
 short: "TPFV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20080901-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.316
 
 (TPFV)
-vom 5. März 2004 (Stand am 1. September 2008)
+vom 5. März 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 Absatz 2 Buchstabe c des Bundesgesetzes vom
@@ -148,6 +148,7 @@ beabsichtigten Präventionswirkung ermöglichen.
 a.3 umfassende Angaben über die Gesuchstellerin oder den Gesuchsteller;
 
 2
+
 3
 
 2
@@ -165,7 +166,9 @@ d.
 
 einen detaillierten Kostenvoranschlag.
 
-SR 641.311
+[AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
+1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II. AS 2009 5577
+Art. 43]. Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
 
@@ -271,11 +274,8 @@ Art. 8
 Finanzierung
 
 Der Fonds wird finanziert durch:
-a.
-
-Abgaben nach Artikel 27 der Tabaksteuerverordnung vom 15. Dezember
-19699;
-
+a.9 Abgaben nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober
+200910;
 b.
 
 direkte Zuwendungen Dritter;
@@ -295,17 +295,20 @@ Verwaltung der Aktiven
 
 1 Die Aktiven des Fonds werden von der Eidgenössischen Finanzverwaltung separat
 
-verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198910).
+verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198911).
 
 8
 9
 10
+11
 
 4
 
 SR 172.31
+Fassung gemäss Art. 44 Ziff. 2 der Tabaksteuerverordnung vom 14. Okt. 2009, in Kraft
+seit 1. Jan. 2010 (SR 641.311).
 SR 641.311
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11,
 1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
@@ -317,7 +320,7 @@ Tabakpräventionsfonds
 
 2 Die Verzinsung richtet sich nach Artikel 46 Absatz 2 der Finanzhaushaltverord-
 
-nung vom 11. Juni 199011.
+nung vom 11. Juni 199012.
 3 Die Zinserträge und die übrigen Erträge werden dem Fonds jährlich gutgeschrie-
 
 ben.
@@ -330,7 +333,7 @@ Mittelverwendung
 3 Im Sinne eines Richtwerts ist eine Verwendung von 20 bis 30 Prozent der jähr-
 
 lichen Einnahmen für Projekte im Bereich Sport und Bewegung anzustreben.
-Art. 1112
+Art. 1113
 
 Verwaltungskosten und Entschädigungen
 
@@ -342,8 +345,8 @@ Art. 12
 
 Allgemeine Aufsicht
 
-1 Das EDI beaufsichtigt die Fachstelle.13
-2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:14
+1 Das EDI beaufsichtigt die Fachstelle.14
+2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:15
 
 a.
 
@@ -361,14 +364,14 @@ Art. 13
 
 Finanzaufsicht
 
-Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196715 wahr.
-
-11
+Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196716 wahr.
 
 12
+
 13
 14
 15
+16
 
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
@@ -389,31 +392,16 @@ SR 614.0
 Steuern
 
 5. Abschnitt: Schlussbestimmungen
-Art. 14 und 1516
-Art. 15
-
-Übergangsbestimmungen
-
-1 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Übergangsfonds
-
-gemäss Artikel 32a der Tabaksteuerverordnung vom 15. Dezember 196917 in den
-Tabakpräventionsfonds überführt und aufgelöst. Zuständig für die Überführung ist
-das Bundesamt für Gesundheit.
-2 Die laufenden Interventionsprojekte und die Präventionskampagne des Nationalen
-
-Programms zur Tabakprävention 2001–2005 kann die Fachstelle bis zum
-31. Dezember 2005 ohne Anwendung der Artikel 4–7 aus den Fondsmitteln finanzieren.
+Art. 14 und 1517
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2004 in Kraft.
 
-16
 17
 
 6
 
 Aufgehoben durch Ziff. I der V vom 18. Juni 2008, mit Wirkung seit 1. Sept. 2008
 (AS 2008 3159).
-SR 641.311
