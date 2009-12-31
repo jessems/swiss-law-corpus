@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173904/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/173905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -80,9 +80,8 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 charge du bénéficiaire.
 
 Chapitre III Conducteurs et véhicules
-Art. 9 Compétence
-Le département des institutions (13) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n’attribuent pas à une autre
-autorité.
+Art. 9 (17) Compétence
+Le département des institutions prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison
 individuelle, le détenteur de ce véhicule est tenu d’indiquer à la police l’identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
@@ -94,8 +93,8 @@ Lorsqu’il apparaît vraisemblable qu’un conducteur est sous l’effet de l�
 par :
 a) le procureur général, les procureurs et les substituts; (1)
 b) les juges d’instruction;
-
 c) le conseiller d’Etat chargé du département des institutions; (13)
+
 d) le chef de la police;
 e) les officiers et commissaires de police.
 Art. 11 Enlèvement, saisie et mise en fourrière
@@ -111,10 +110,10 @@ Contrôleurs du stationnement et autres agents en uniforme
 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de
 pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les
 prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9)
-Agents de sécurité municipaux et agents municipaux
+Agents de la police municipale et contrôleurs municipaux du stationnement
 
-3 Les agents de sécurité municipaux et les agents municipaux, dans les limites fixées par la loi, en application de l’article 4 de la loi sur la police, du 26 octobre 1957, sont également
-compétents pour infliger des amendes d’ordre.(7)
+3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur
+les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17)
 Fondation des parkings
 
 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour
@@ -196,6 +195,7 @@ Entrée en vigueur
 17.11.2006
 30.11.2007
 18.09.2008
+20.02.2009
 
 16.05.1988
 25.01.1992
@@ -214,6 +214,7 @@ Entrée en vigueur
 27.01.2007
 01.01.2008
 01.01.2009
+01.01.2010
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -233,3 +234,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 14. n.t. : 20/1
 15. n.t. : 4
 16. n. : chap. VI, 17; n.t. : 6A
+17. n.t. : 9, 12/3
