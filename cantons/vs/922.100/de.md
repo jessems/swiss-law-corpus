@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/94907/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -55,10 +55,10 @@ Tagen und enthält namentlich folgendes Ausbildungsprogramm:
 a) die Jagdgesetzgebung und den Schutz wildlebender Säugetiere und Vögel;
 b) die Jagdethik und Ökologie;
 c) die Kenntnis der wildlebenden Säugetiere und Vögel;
+d) die Jagdtechnik und Jagdpraxis;
 
 922.100
--2d) die Jagdtechnik und Jagdpraxis;
-e) die Jagdhunde;
+-2e) die Jagdhunde;
 f) die Jagdwaffen und Munition;
 g) die Wildkrankheiten.
 Art. 33
@@ -104,14 +104,14 @@ Prüfungssessionen und Einschreibung für die Prüfung
 1
 Die theoretische Prüfung findet im Frühjahr statt. Die Schiessprüfung wird
 zweimal im Jahr organisiert; je einmal im Frühjahr und im Herbst.
-
-922.100
--32
-
+2
 Der Kandidat gilt für die Prüfung des laufenden Jahres als eingeschrieben,
 wenn er sich nicht 15 Tage vorher abmeldet. Der Jagddienst entscheidet über
 Ausnahmen aus wichtigen Gründen.
-3
+
+922.100
+-33
+
 Der Kandidat, der sich nicht zur Prüfung stellt oder der die Prüfung nicht
 bestanden hat, kann sich spätestens 30 Tage vor der neuen Prüfungssession
 erneut anmelden. Innert derselben Frist ist auch die vorgeschriebene Einschreibegebühr zu entrichten.
@@ -156,12 +156,13 @@ Berufswildhüter a) Aus- und Weiterbildung
 Der Berufswildhüter hat sich im Zeitpunkt der Anstellung mindestens über
 die gleichen Kenntnisse wie sie ein Jäger besitzt, auszuweisen. Er wird durch
 den Präfekten vereidigt.
+2
+Im Prinzip ist er verpflichtet, jährlich an den Fortbildungskursen teilzunehmen, welche vom Jagddienst oder anderen Institutionen organisiert werden.
 
 922.100
--42
+-43
 
-Im Prinzip ist er verpflichtet, jährlich an den Fortbildungskursen teilzunehmen, welche vom Jagddienst oder anderen Institutionen organisiert werden.
-Art. 103
+Art. 10
 b) Organisation
 1
 Die vollamtliche Wildhut umfasst drei Kreise, welche vom Verantwortlichen
@@ -196,8 +197,7 @@ Tätigkeit.
 Art. 143
 f) Zusammenarbeit unter den Wildhütern
 Aufgehoben
-Art. 153
-g) Ausrüstung
+Art. 153,6 g) Ausrüstung
 1
 Bei Dienstantritt wird der Berufswildhüter mit dem notwendigen Dienstmaterial ausgerüstet, für das er verantwortlich ist.
 2
@@ -209,8 +209,9 @@ Schuhe usw.) des Berufswildhüters mit einem jährlichen Pauschalbetrag.
 Der Wildhüter, der einen vom Jagddienst als nützlich anerkannten Hund
 besitzt, erhält die gleiche Minimalentschädigung wie ein Polizeiagent für seinen Diensthund. Zusätzlich ist er von der Bezahlung der Hundetaxe befreit.
 5
-Der Wildhüter gibt das Dienstmaterial bei Dienstaustritt oder Entlassung
-gemäss Weisung der Dienststelle wieder ab.
+Im Allgemeinen ist der Wildhüter verpflichtet, das Dienstmaterial bei
+Dienstaustritt oder Entlassung zurückzugeben. Der Staatsrat legt die Bedingungen für eine allfällige Übertragung des Materials mittels einer Richtlinie
+fest.
 
 922.100
 -5Art. 163
@@ -678,21 +679,24 @@ Titel und Änderungen
 AR zum Jagdgesetz vom 12. Dezember 1991
 GS/VS 1991, 366
 1
-Änderung vom 17. November 1999: n.W.: Art.
-4, 5, 25, 27, 57
+Änderung vom 17. Nov. 1999: n.W.: Art. 4, 5,
+25, 27, 57
 GS/VS 1999, 313
 2
 Änderung vom 13. Juni 2002: n.W.: Art. 34, 40 GS/VS 2002, 164
 3
 Änderung vom 14. Juni 2006: a.: Art. 14; n.: Art.
 26bis, 58bis; n.W.: Art. 3, 10-13, 15, 16, 23, 2629, 32, 34-37, 39, 40, 42-44, 46, 54, 58
-Abl. Nr. 26/2006
+GS/VS 2006, 187
 4
 Änderung vom 13. Juni 2007: n.W.: Art. 35
-Abl. Nr. 25/2007
+GS/VS 2007, 398
 5
 Änderung vom 18. Juni 2008: n.W.: Art. 35
-Abl. Nr. 26/2008
+GS/VS 2008, 369
+6
+Änderung vom 23. Dez. 2009: n.W.: Art. 15
+Abl. Nr. 1/2010
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -702,3 +706,4 @@ In Kraft
 1.7.2006
 1.7.2007
 1.7.2008
+1.1.2010
