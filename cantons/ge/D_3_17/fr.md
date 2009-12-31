@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2009-11-24"
-source: "https://www.lexfind.ch/tolv/175737/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/175739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -25,15 +25,9 @@ décrète ce qui suit :
 1re partie Champ d’application et autorités
 Art. 1 Champ d’application
 La présente loi est applicable aux impôts régis par les lois suivantes et forme avec ces dernières la législation désignée ci-après législation fiscale :
-a) lois sur l’imposition des personnes physiques, à savoir :
-1° loi sur l’imposition des personnes physiques (LIPP-I) – Objet de l’impôt – Assujettissement à l’impôt, du 22 septembre 2000,
-2° loi sur l’imposition dans le temps des personnes physiques (LITPP‑II), du 31 août 2000,
-3° loi sur l’imposition des personnes physiques (LIPP-III) – Impôt sur la fortune, du 22 septembre 2000,
-4° loi sur l’imposition des personnes physiques (LIPP-IV) – Impôt sur le revenu (revenu imposable), du 22 septembre 2000,
-5° loi sur l’imposition des personnes physiques (LIPP-V) – Détermination du revenu net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à
-froid, du 22 septembre 2000;
+a) loi sur l'imposition des personnes physiques, du 27 septembre 2009; (15)
 b) loi sur l’imposition des personnes morales, du 23 septembre 1994;
-c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie (Titres I, II et IV) et 2 e partie (Titres I et II).
+c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie (titres I, II et IV) et 2 e partie (titres I et II).
 Art. 2 Hiérarchie des normes
 1 Les dispositions spéciales contenues dans d’autres lois cantonales genevoises sont applicables si elles dérogent à la présente loi.
 2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour autant que la présente loi n’y déroge pas.
@@ -41,7 +35,7 @@ Art. 3 Autorités de surveillance et d’exécution
 1 Le Conseil d’Etat exerce la haute surveillance en matière fiscale.
 2 Il arrête les dispositions d’exécution propres à assurer l’application de la législation fiscale.
 Art. 4 Département et autorités subordonnées
-1 Toutes les opérations qui incombent au département des finances (ci-après : le département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat
+1 Toutes les opérations qui incombent au département des finances (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat
 chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, LHID.
 Art. 5 Collaboration des administrations municipales
@@ -49,7 +43,7 @@ Art. 5 Collaboration des administrations municipales
 2 Les administrations municipales peuvent être appelées à seconder le département dans l’examen des déclarations des contribuables domiciliés sur leur territoire.
 Art. 6 Autorité de réclamation
 L’autorité compétente pour instruire une réclamation est l’autorité dont la décision est contestée.
-Art. 7 (11) Autorités cantonales de recours
+Art. 7 (12) Autorités cantonales de recours
 1 L'autorité de première instance compétente pour connaître d'un recours contre la décision sur réclamation est la commission cantonale de recours en matière administrative.
 2 Le Tribunal administratif est l'autorité de seconde instance compétente pour connaître des recours contre les décisions de la commission cantonale de recours en matière
 administrative.
@@ -67,10 +61,10 @@ Art. 10 Récusation
 1 Toute personne appelée à prendre une décision ou à participer de manière déterminante à l’élaboration d’une décision ou d’un prononcé conformément à la législation fiscale est
 tenue de se récuser :
 a) si elle a un intérêt personnel dans l’affaire;
-b) si elle est parente ou alliée d’une partie en ligne directe, ou jusqu’au troisième degré en ligne collatérale, ou si elle lui est unie par mariage, fiançailles, adoption ou contrat de
-partenariat;
-c) si elle représente une partie ou a agi pour une partie dans la même affaire;
-d) si, pour d’autres raisons, elle pourrait avoir une opinion préconçue dans l’affaire.
+b) si elle est le conjoint ou le partenaire enregistré d’une partie ou mène de fait une vie de couple avec elle; (15)
+c) si elle est parente ou alliée d'une partie en ligne directe ou en ligne collatérale jusqu'au troisième degré; (15)
+d) si elle représente une partie ou a agi pour une partie dans la même affaire; (15)
+e) si, pour d’autres raisons, elle pourrait avoir une opinion préconçue dans l’affaire. (15)
 2 La récusation peut être demandée par toute personne participant à la procédure.
 3 Les litiges en matière de récusation sont tranchés par l’autorité compétente selon la loi sur la procédure administrative, du 12 septembre 1985, et en vertu de la procédure prévue par
 cette loi.
@@ -92,44 +86,45 @@ En faveur des autorités cantonales
 formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi
 d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
 générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil et du code des obligations, du 7 mai 1981; de la loi sur la statistique publique
-
 cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales
 accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la
 loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à
 l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968;
-de laloi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
+
+de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
 d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique,
-du 18 mars 1996; de la loi sur l'aide à domicile, du 16 février 1992; de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale
-concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des
-registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(13)
+du 18 mars 1996; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du
+19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi
+fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
 a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique;
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-f) au personnel du registre foncier et du service de la mensuration officielle (12);
+f) au personnel du registre foncier et du service de la mensuration officielle (13);
 g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
-h) à la commission cantonale de recours en matière administrative pour l'instruction des cas en matière fiscale dont elle est saisie; (11)
+h) à la commission cantonale de recours en matière administrative pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
 i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur
 l’aide sociale individuelle, du 22 mars 2007;(6)
 j) au personnel des caisses d’allocations familiales;
 k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
 l) (8)
 m) au personnel de la caisse cantonale genevoise de compensation;
-n) au personnel du service des prestations complémentaires (12) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
+n) au personnel du service des prestations complémentaires (13) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
 o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 p) à l’office cantonal de l’inspection et des relations du travail (5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
-s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 et son
+s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
 ordonnance d'application, du 6 septembre 2006;(8)
-u) au personnel de l’office cantonal de la population. (13)
+t) au personnel de l'autorité compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (11)
+u) au personnel de l’office cantonal de la population. (14)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
 3 Le département fournit au Ministère public et aux juges d’instruction tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre
 d’une poursuite pénale.
-4 Les demandes de renseignements sont adressées par écrit au département. (13) Elles précisent la nature des renseignements demandés.
+4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés.
 5 Tout document qui s’avère inutile est restitué immédiatement au département.
 En faveur de tiers
 
@@ -158,7 +153,7 @@ b) l’état civil, le lieu de domicile ou de séjour, l’autorisation de séjo
 c) les opérations juridiques;
 d) les prestations des collectivités publiques.
 
-Chapitre IV Situation des époux dans la procédure
+Chapitre IV(15) Situation des époux et des partenaires enregistrés dans la procédure
 Art. 16 Epoux vivant en ménage commun ou séparés de fait ou de droit
 1 Chacun des époux vivant en ménage commun est un contribuable. Ils exercent néanmoins les droits et s’acquittent des obligations qu’ils ont en vertu de la législation fiscale de
 manière conjointe.
@@ -170,6 +165,8 @@ retirer.
 4 Toute communication que le département fait parvenir à des époux vivant en ménage commun est adressée conjointement aux époux. Lorsque les époux ont désigné un
 représentant commun ou une personne à qui doivent être remis les courriers, ces derniers doivent être adressés à ces personnes.
 5 Les courriers sont adressés séparément à chacun des époux vivant séparés de fait ou de droit.
+Art. 16A(15) Partenaires enregistrés
+Dans la présente loi, les partenaires enregistrés ont le même statut que des époux.
 
 Chapitre V Droits et obligations du contribuable
 Art. 17 Consultation du dossier
@@ -338,7 +335,7 @@ Art. 39 Conditions
 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être
 motivée et indiquer, le cas échéant, les moyens de preuve.
 3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise à la commission cantonale de recours en matière
-administrative, si le contribuable y consent.(11)
+administrative, si le contribuable y consent.(12)
 Art. 40 Reconnaissance de la somme due
 1 La réclamation a un effet suspensif quant au montant contesté.
 2 La somme que le contribuable reconnaît devoir doit être versée aux échéances prévues par la loi, indépendamment de toutes réclamations ou de tous recours ultérieurs.
@@ -362,17 +359,17 @@ modifier la taxation au désavantage de celui-ci.
 personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d’instruction par un manquement coupable aux obligations de procédure.
 
 Titre V Procédure de recours
-Chapitre I Commission cantonale de recours en matière administrative(11)
+Chapitre I Commission cantonale de recours en matière administrative(12)
 Section 1 Organisation et compétence
-Art. 44(11) Composition
+Art. 44(12) Composition
 Lorsqu’elle est compétente pour statuer en matière fiscale, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de première instance, qui
 la préside, et de deux juges assesseurs spécialisés dans les affaires fiscales.
-[Art. 45, 46, 47, 48] (11)
+[Art. 45, 46, 47, 48] (12)
 
 Section 2 Procédure
 Art. 49 Conditions du recours
 1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission
-cantonale de recours en matière administrative.(11)
+cantonale de recours en matière administrative.(12)
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant
 de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine
 d’irrecevabilité.
@@ -381,25 +378,25 @@ d’irrecevabilité.
 Art. 50 Procédure
 1 La commission cantonale de recours en matière administrative invite le département à se déterminer et à lui faire parvenir le dossier. Lorsque l'avis présenté par le département en
 réponse au recours du contribuable contient de nouveaux arguments de fait ou de droit, la commission cantonale de recours en matière administrative invite le contribuable à s'exprimer
-également sur ceux-ci.(11)
-2 Dans la procédure de recours, la commission cantonale de recours en matière administrative a les mêmes compétences que le département dans la procédure de taxation. (11)
+également sur ceux-ci.(12)
+2 Dans la procédure de recours, la commission cantonale de recours en matière administrative a les mêmes compétences que le département dans la procédure de taxation. (12)
 3 Le droit du contribuable de consulter le dossier est régi par l’article 17.
 Art. 51 Décision
 1 La commission cantonale de recours en matière administrative prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après
-avoir entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.(11)
+avoir entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.(12)
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure.
 Art. 52 Frais
 1 Les frais de la procédure devant la commission cantonale de recours en matière administrative sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement
-admis, ils sont répartis proportionnellement.(11)
+admis, ils sont répartis proportionnellement.(12)
 2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu'en se conformant aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la
-procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction de la commission cantonale de recours en matière administrative par son attitude dilatoire.(11)
-3 La commission cantonale de recours en matière administrative peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (11)
+procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction de la commission cantonale de recours en matière administrative par son attitude dilatoire.(12)
+3 La commission cantonale de recours en matière administrative peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (12)
 
 Chapitre II Tribunal administratif
-Art. 53(11) Recours au Tribunal administratif
+Art. 53(12) Recours au Tribunal administratif
 En cas de recours du contribuable ou du département au Tribunal administratif, si le contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première
 audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
-Art. 54(11) Pouvoir de décision du Tribunal administratif
+Art. 54(12) Pouvoir de décision du Tribunal administratif
 Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
 également modifier la taxation au désavantage de ce dernier.
 
@@ -642,6 +639,7 @@ Entrée en vigueur
 25.01.2008
 25.04.2008
 26.06.2008
+26.06.2008
 18.09.2008
 
 01.01.2007
@@ -654,13 +652,16 @@ Entrée en vigueur
 08.04.2008
 24.06.2008
 01.01.2009
+01.02.2010
 01.01.2009
 
 11.11.2008
 18.09.2009
+27.09.2009
 
 11.11.2008
 24.11.2009
+01.01.2010
 
 Modifications :
 1. n. : 12/1r; n.t. : 12/1, 12/1c
@@ -673,7 +674,10 @@ Modifications :
 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
 9. n.t. : 12/1 phr. 1
 10. n.t. : 78; a. : 23
-11. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+11. n.: 12/1t; n.t. : 12/1 phr. 1
+12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
 a. : 45, 46, 47, 48, 52/4
-12. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
-13. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
+13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
+15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
+n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
