@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.221"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121760/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
@@ -174,13 +174,13 @@ Alters- und Hinterlassenenversicherung [SR 831.30]geleistet werden.
 Verhältnisse vor, muss kein Vorschuss gewährt werden.
 3 Die Verhältnisse des Elternteils, dem die Obhut über ein Kind zusteht, sind als günstig zu betrachten,
 
-wenn das steuerbare Einkommen gemäss Artikel 46 Absatz 2 des Gesetzes vom 29. Oktober 1944 über
-die direkten Staats- und Gemeindesteuern [Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11]
-den zweifachen Betrag des in Artikel 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung [SR 831.30] genannten oberen Grenzbetrags übersteigt. Für
-jedes weitere Kind ist zum oben errechneten Grundbetrag der einfache obere Grenzbetrag für eine Waise
-gemäss Artikel 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung hinzuzurechnen.
+wenn das steuerbare Einkommen gemäss Steuergesetzgebung den zweifachen Betrag des in Artikel 10
+Absatz 1 Buchstabe a Ziffer 1 des Bundesgesetzes vom 6. Oktober 2000 über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung (ELG) [SR 831.30] genannten oberen Grenzbetrags
+übersteigt. Für jedes weitere Kind ist zum oben errechneten Grundbetrag der einfache obere Grenzbetrag
+für eine Waise gemäss Artikel 10 Absatz 1 Buchstabe a Ziffer 3 ELG hinzuzurechnen. [Fassung vom 16. 9.
+2009]
+
 Art. 15
 Familienzulagen [Fassung vom 17 .9 .2008]
 Familienzulagen [Fassung vom 17 .9 .2008] werden nicht bevorschusst.
@@ -222,3 +222,5 @@ GS 1980/212, in Kraft am 1. 1. 1981
 GS 1993/682, in Kraft am 1. 1. 1994
 17.9.2008 V
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+16.9.2009 EV zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung, BAG 09–108 (Art. 35), in Kraft am 1. 1. 2010
