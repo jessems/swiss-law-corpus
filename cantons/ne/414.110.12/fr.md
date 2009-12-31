@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.12"
 title: "Règlement des centres neuchâtelois de formation pour adultes (CEFNA)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/63730/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12167"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Règlement
 des centres neuchâtelois de formation pour adultes
 (CEFNA)
+
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051);
@@ -64,8 +68,9 @@ neuchâteloises CIFOM;
 b) le Centre professionnel du Littoral neuchâtelois CPLN;
 c) le Centre cantonal de formation professionnelle des métiers du bâtiment
 CPMB;
+o
 
-FO 2008 No 48
+FO 2008 N 48
 1)
 RSN 414.10
 2)
@@ -98,13 +103,13 @@ e) de la qualité.
 Comité de
 direction
 
-Art. 6 Le comité de direction est composé de cinq membres:
+Art. 63) Le comité de direction est composé de cinq membres:
 a) le responsable de la formation continue du CIFOM;
 b) le responsable de la formation continue du CPLN;
 c) un représentant de la direction du CPMB;
 d) un représentant de la direction du CNIP;
-e) un représentant désigné par le service de la formation professionnelle et
-des lycées qui assure la présidence.
+e) un représentant désigné par le service des formations postobligatoires qui
+assure la présidence.
 
 Compétences
 
@@ -128,17 +133,27 @@ Financement
 Principe
 
 Art. 8
-2
 
 1
 
 La formation des adultes est en principe autofinancée.
 
+2
+
 Dans la mesure où la formation répond aux exigences de la loi sur la
 formation professionnelle (article 64), le canton peut participer à son
 financement.
 
+3)
+
 2
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
+2010
+
+er
+
+janvier
 
 414.110.12
 TITRE IV
@@ -148,8 +163,8 @@ formation
 professionnelle et
 des lycées
 
-Art. 9 Le service de la formation professionnelle et des lycées est l'autorité
-compétente pour exercer la surveillance.
+Art. 94) Le service des formations postobligatoires est l'autorité compétente
+pour exercer la surveillance.
 
 TITRE V
 Dispositions finales
@@ -165,5 +180,14 @@ Le présent arrêté entre en vigueur le 1er octobre 2008.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
+
+4)
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
+2010
+
+er
+
+janvier
 
 3
