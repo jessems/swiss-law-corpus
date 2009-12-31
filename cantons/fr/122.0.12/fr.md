@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/18743/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ a) la Constitution et les institutions ;
 b) la politique des langues ;
 c) les relations Eglises-Etat ;
 d) les droits politiques ;
-e) l’égalité hommes-femmes et la famille ;
+e) …
 f) les naturalisations ;
 g) l’état civil ;
 h) les préfectures ;
@@ -173,7 +173,7 @@ Attributions des Directions et de la Chancellerie – O
 n) la protection de la jeunesse et les structures d’accueil de la petite
 enfance ;
 o) l’aide aux victimes d’infractions ;
-p) …
+p) l'égalité hommes-femmes et la famille ;
 q) l’accueil et l’assistance aux requérants et requérantes d’asile et aux
 réfugié-e-s,
 et les autres tâches placées dans sa compétence.
