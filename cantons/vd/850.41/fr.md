@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127479/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "pdf"
 ---
 
-Adopté le 04.05.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2009 (en vigueur)
+Adopté le 04.05.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 sur la protection des mineurs
@@ -681,11 +681,16 @@ Requête d'informations sur la situation financière 1
 Le département, par le SPJ peut requérir des autorités cantonales les informations sur les père et mère, les grands-parents,
 les arrières grands-parents du mineur et du jeune adulte, ainsi que sur le mineur ou jeune adulte lui-même, qui lui sont
 nécessaires pour :
-1. fixer le montant de la contribution d'entretien due conformément aux articles 276, 277, 289, 328 et 329, alinéa
-3 du Code civil A(CC), pour les frais de placement du mineur ou jeune adulte dont l'Etat assume l'entretien, en
-tout ou partie;
-2. fixer le montant du soutien financier accordé conformément à l'article 18;
-3. réclamer le remboursement des prestations touchées indûment conformément à l'article 52.
+1.
+2.
+3.
+
+fixer le montant de la contribution d'entretien due conformément aux articles 276, 277, 289, 328 et 329,
+alinéa 3 du Code civil A (CC), pour les frais de placement du mineur ou jeune adulte dont l'Etat
+assume l'entretien, en tout ou partie ;
+fixer le montant du soutien financier accordé conformément à l'article 18 ;
+réclamer le remboursement des prestations touchées indûment conformément à l'article 52.
+
 Art. 51
 Obligation d'entretien
 1
@@ -802,17 +807,15 @@ cinquième partie du montant des taxes perçues par l'Etat sur les loteries, tom
 
 Protection et aide à la jeunesse
 
-850.41
+Art. 60 6
 
-Art. 60
-Participation des communes
-1
-La répartition des dépenses et revenus entre Etat et communes, engagés en vertu de la présente loi, s'effectue selon les
-principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
+…
 
 TITRE VI
 Art. 61
 1
+
+850.41
 
 a.
 
@@ -901,11 +904,6 @@ est abrogée.
 
 Le Conseil d'Etat Aest habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de
 l'adoption et l'entrée en vigueur des dispositions légales portant sur ces objets.
-
-850.41
-
-L. protection des mineurs
-
 Art. 67
 Entrée en vigueur
 1
@@ -918,7 +916,7 @@ Tableau des modifications ( LProMin )
 850.41
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 
 Loi sur la protection des mineurs (LProMin)
 du 04.05.2004
@@ -1161,7 +1159,7 @@ Préambule
 Comm. A : Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
 Comm. B : Convention du 29.05.1993 sur la protection des enfants et la coopération en matière d'adoption
 internationale (RS 0.211.221.311)
-Comm. C : Code civil suisse 10.12.1907 (RS 210)
+Comm. C : Code civil suisse du 10.12.1907 (RS 210)
 Comm. D : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 Comm. E : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
@@ -1347,7 +1345,7 @@ Art. 50a
 
 lien vers article
 
-Comm. A : Code civil suisse 10.12.1907 (RS 210)
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 52
 
@@ -1390,12 +1388,6 @@ l'année 2006, de l'alimentation du fonds pour la protection de la jeunesse et e
 l'enfance malheureuse et abandonnée (FAO 27.12.2005), ce fonds est alimenté pour l'année
 2006 jusqu'à concurrence de un million de francs prélevés sur le montant des taxes perçues
 par l'Etat sur les loteries, tomboloas et lotos
-
-Art. 60
-
-lien vers article
-
-Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 61
 
