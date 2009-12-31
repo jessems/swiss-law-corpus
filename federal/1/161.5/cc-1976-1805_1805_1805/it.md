@@ -4,8 +4,8 @@ sr: "161.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805"
 title: "Legge federale del 19 dicembre 1975 sui diritti politici degli Svizzeri all'estero"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ sui diritti politici degli Svizzeri all’estero
 
 161.5
 
-del 19 dicembre 1975 (Stato 1° gennaio 2008)
+del 19 dicembre 1975 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 45bis della Costituzione federale1;
-visto il messaggio del Consiglio federale del 3 marzo 19752,
+visto l’articolo 40 della Costituzione federale1;2
+visto il messaggio del Consiglio federale del 3 marzo 19753,
 decreta:
-Art. 13
+Art. 14
 
 Principio
 
@@ -29,7 +29,7 @@ Principio
 o per corrispondenza. D’intesa con i Cantoni e i Comuni interessati, il Consiglio
 federale può autorizzare la sperimentazione del voto elettronico limitandola sotto il
 profilo territoriale, temporale e materiale, conformemente all’articolo 8a della legge
-federale del 17 dicembre 19764 sui diritti politici.5
+federale del 17 dicembre 19765 sui diritti politici.6
 2 Il voto per procura è ammesso in quanto il Cantone in cui si trova il Comune di
 
 voto lo preveda.
@@ -44,27 +44,33 @@ Estensione
 
 1 Ogni Svizzero all’estero che ha compiuto il 18° anno di età può partecipare alle
 
-votazioni ed elezioni federali e firmare domande d’iniziativa e referendum federali.6
-2 L’eleggibilità è determinata secondo l’articolo 75 della Costituzione federale7.
+votazioni ed elezioni federali e firmare domande d’iniziativa e referendum federali.7
+2 L’eleggibilità è determinata secondo l’articolo 143 della Costituzione federale.8
 
 RU 1976 1805
 1
 [RS 1 3; RU 1966 II 521]
 2
-FF 1975 I 1281
+Nuovo testo giusta il n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
+sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010
+(RU 2009 5685 5688; FF 2008 3009).
 3
+FF 1975 I 1281
+4
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
 (RU 1991 2388 2390; FF 1990 III 393).
-4
-RS 161.1
 5
+RS 161.1
+6
 Per. introdotto dal n. II della LF del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3193 3199; FF 2001 5665).
-6
+7
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
 (RU 1991 2388 2390; FF 1990 III 393).
-7
-[RS 1 3]. Oggi «secondo l’art. 143 della Costituzione del 18 aprile 1999» (RS 101).
+8
+Nuovo testo giusta il n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
+sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010
+(RU 2009 5685 5688; FF 2008 3009).
 
 1
 
@@ -79,25 +85,26 @@ Esclusione
 È escluso dal diritto di voto in materia federale:
 a.
 
-chi, secondo il diritto svizzero, è interdetto per infermità o debolezza di mente (art. 369 CC8);
+chi, secondo il diritto svizzero, è interdetto per infermità o debolezza di
+mente (art. 369 CC9);
 
 b.
 
 chi, per gli stessi motivi, è stato interdetto all’estero, in quanto l’interdizione
 avrebbe potuto essere pronunciata anche in virtù del diritto svizzero.
 
-Art. 59
+Art. 510
 
 Comune di voto
 
 1 Lo Svizzero all’estero può scegliere il Comune di voto fra quelli d’origine o di pre-
 
 cedente domicilio.
-2 ...10
+2 …11
 3 Lo Svizzero all’estero non può cambiare Comune di voto sinché è immatricolato
 
 presso la stessa rappresentanza.
-Art. 5a11
+Art. 5a12
 
 Iscrizione
 
@@ -106,7 +113,7 @@ Iscrizione
 Comune di voto per il tramite della rappresentanza svizzera.
 2 Sono radiati dal catalogo elettorale se non rinnovano l’iscrizione ogni quattro anni.
 
-Art. 5b12
+Art. 5b13
 
 Catalogo elettorale degli Svizzeri all’estero
 
@@ -115,12 +122,12 @@ Catalogo elettorale degli Svizzeri all’estero
 tralmente dall’amministrazione cantonale o dall’amministrazione della capitale cantonale.
 2 Possono essere tenuti cataloghi decentrati se:
 
-8
 9
 10
-
 11
+
 12
+13
 
 2
 
@@ -144,7 +151,7 @@ Introdotto dal n. I 2 della LF del 23 mar. 2007 che modifica la legislazione fed
 materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635 4637;
 FF 2006 4815).
 
-Svizzeri all'estero – LF
+Svizzeri all’estero – LF
 
 Art. 6
 
@@ -165,6 +172,28 @@ pazione all’elezione del Consiglio degli Stati, è riservato il diritto canton
 2 Salvo disposizioni contrarie della presente legge o delle prescrizioni esecutive, per
 
 gli Svizzeri all’estero vige la legislazione sui diritti politici degli Svizzeri in patria.
+Art. 7a14
+
+Aiuti finanziari
+
+1 La Confederazione può sostenere le organizzazioni e le istituzioni che promuovono
+
+le relazioni degli Svizzeri all’estero tra loro e con la Svizzera.
+2 Nei limiti dei crediti stanziati, concede segnatamente aiuti finanziari:
+
+a.
+
+all’Organizzazione degli Svizzeri all’estero, per tutelare gli interessi degli
+Svizzeri all’estero nei confronti delle autorità e del Parlamento e per promuovere le relazioni degli Svizzeri all’estero tra loro e con la Svizzera;
+
+b.
+
+alla «Gazzetta svizzera», per l’informazione degli Svizzeri all’estero.
+
+3 La Confederazione può promuovere altre misure atte ad avvicinare gli Svizzeri
+
+all’estero alle istituzioni e alla vita politica svizzere e ad agevolare l’esercizio dei
+diritti politici.
 Art. 8
 
 Esecuzione
@@ -174,29 +203,35 @@ Esecuzione
 altro modo la prova del domicilio all’estero.
 3 Le disposizioni cantonali d’esecuzione richiedono per essere valide l’approvazione
 
-della Confederazione.13
+della Confederazione.15
+
+14
+
+15
+
+Introdotto dal n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il sostegno
+finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009 5685 5688;
+FF 2008 3009).
+Abrogato dal n. I della LF del 9 ott. 1987 (RU 1988 353; FF 1987 II 709, III 73).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
+(RU 1991 2388 2390; FF 1990 III 393).
+
+3
+
+161.5
 Art. 9
+
+Diritti politici
 
 Disposizione finale
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197714
+Data dell’entrata in vigore: 1° gennaio 197716
 
-13
-
-14
-
-Abrogato dal n. I della LF del 9 ott. 1987 (RU 1988 353; FF 1987 II 709, III 73).
-Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
-DCF del 25 ago. 1976 (RU 1976 1808).
-
-3
-
-161.5
+16
 
 4
 
-Diritti politici
+DCF del 25 ago. 1976 (RU 1976 1808).
