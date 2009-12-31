@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.400"
 title: "Verordnung betreffend die Abgabe von Elektrizität"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14853/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/14855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3537"
 format: "pdf"
 ---
@@ -92,10 +92,10 @@ d) Temporäre Anschlüsse und besondere Verhältnisse . . . . . . . . . . . . . 
 
 9
 9
-9
 10
 10
 10
+11
 11
 11
 12
@@ -110,12 +110,12 @@ VI. Hausinstallationen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 12
-12
+13
 13
 13
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
@@ -134,12 +134,12 @@ VII. Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 13
 13
-13
 14
 14
 14
 14
-14
+15
+15
 15
 15
 
@@ -152,8 +152,8 @@ VIII. Zähler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 15
 15
 15
-15
-15
+16
+16
 
 IX. Lieferbedingungen und Benützungsverhältnisse . . . . . . . . . . . . . . . . . . .
 1. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -164,10 +164,10 @@ IX. Lieferbedingungen und Benützungsverhältnisse . . . . . . . . . . . . . . .
 
 16
 16
-16
 17
 17
 17
+18
 
 X. Rechnungsstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Tarife . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -182,7 +182,7 @@ X. Rechnungsstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18
 18
 18
-18
+19
 19
 
 XI. Öffentliche Beleuchtung und Uhren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -201,8 +201,8 @@ XII. Besondere Vereinbarungen und ergänzende Vorschriften . . . . . . . . . . .
 1. Besondere Bedingungen und Vereinbarungen . . . . . . . . . . . . . . . . . . . . . .
 2. Ergänzende Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-20
-20
+21
+21
 21
 
 XIII. Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -229,8 +229,8 @@ I. Gegenstand
 § 1. Diese Verordnung regelt die Versorgung mit Elektrizität durch
 die IWB, die Netznutzung und den Netzanschluss an das IWB-Versorgungsnetz im Sinne des Bundesgesetzes über die Stromversorgung
 (StromVG) im Versorgungsgebiet des Kantons Basel-Stadt.
-§ 2. Für die Rückspeisung überschüssiger dezentral erzeugter Energie ins Versorgungsnetz der IWB sind die Bestimmungen des Energiespargesetzes vom 30. Juni 1983 und der zugehörigen Verordnung vom
-14. März 2008 massgeblich.
+§ 2.2) Für die Rückspeisung überschüssiger dezentral erzeugter Energie ins Versorgungsnetz der IWB sind die Bestimmungen des kantonalen Energiegesetzes vom 9. September 1998 und der eidgenössischen
+Stromversorgungsverordnung vom 14. März 2008 massgeblich.
 
 II. Allgemeine Bestimmungen
 1. Benützerin und Benutzer (Netznutzerin resp. Netznutzer und Netzanschlussnehmerin resp. Netzanschlussnehmer)
@@ -243,10 +243,13 @@ Im Sinne dieser Verordnung werden Netznutzerinnen resp. Netznutzer und Netzansch
 
 1)
 
-SG 772.300.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. 2. 2009 (SG 772.300).
+2)
+§§ 2, 9 und 15 in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des
+neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
@@ -292,7 +295,7 @@ Abgabe von Elektrizität: V
 772.400
 
 7. Allgemeines Zutrittsrecht
-§ 9. Den zuständigen Organen der IWB ist der Zutritt zu den Transformatorenstationen, des Netzanschlusses, den Anschlussüberstromunterbrecher, den Hausinstallationen und den Messeinrichtungen zu
+§ 9.3) Den zuständigen Organen der IWB ist der Zutritt zu den Transformatorenstationen, den Netzanschlüssen, den Anschlussüberstromunterbrechern, den Hausinstallationen und den Messeinrichtungen zu
 angemessener Zeit, in Sonderfällen wie z.B. Störungen, jederzeit zu ermöglichen.
 8. Auskünfte
 § 10. Die von den IWB bezeichneten Stellen erteilen auf Wunsch unentgeltlich Auskunft über die Wirtschaftlichkeit von elektrischen Apparaten, deren Benützung und Unterhalt, über Sicherheitsvorschriften
@@ -315,21 +318,25 @@ nur unter der Voraussetzung, dass
 a) keine überwiegenden öffentlichen Interessen entgegenstehen,
 b) wenn eine Interessentin resp. ein Interessent ausserhalb der Bauzone für die Kosten aufkommt, die voraussichtlich nicht durch Gebühren gedeckt werden können.
 
+3)
+
+§ 9: Siehe Fussnote 2.
+
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
 Energie- und Wasserversorgung
 
 4. Beachtung von Sperrfristen
-§ 15. Neuanschlüsse oder Arbeiten an Netzanschlüssen, die Änderungen des Verteilnetzes in Strassen oder Trottoirs mit neuen Belägen
+§ 15.4) Neuanschlüsse oder Arbeiten an Netzanschlüssen, die Änderungen des Verteilnetzes in Strassen oder Trottoirs mit neuen Belägen
 bedingen, sind von den IWB terminlich so weit hinauszuschieben, bis
-allfällige Sperrfristen im Sinne der Verordnung betreffend die Benützung der Allmend durch die öffentlichen Verwaltungen und Betriebe
-vom 5. November 1974 abgelaufen sind.
+allfällige Sperrfristen im Sinne der Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 5. November 1974 abgelaufen sind.
 5. Kosten
 § 16. Die Kosten für die Erstellung, Erweiterung, Erneuerung oder
-Änderung des Verteilnetzes gehen zu Lasten der IWB-Rechnung.
+Änderung des Verteilnetzes gehen zu Lasten der Jahresrechnung der
+IWB5).
 2
 Erfolgt der Ausbau des Verteilnetzes im Interesse einer einzelnen
 Benützerin resp. eines einzelnen Benützers, so hat dieselbe resp. derselbe für die Kosten aufzukommen, soweit diese nicht durch Gebühren
@@ -339,8 +346,9 @@ nach Aufwand in Rechnung gestellt. Es können Akontozahlungen erhoben werden.
 3
 Instandhaltung und Ersatz von Netzanschlüssen aus Altersgründen
 oder aus technischen Gründen (z. Bsp. Erdungssystemanpassungen)
-gehen in der Regel zu Lasten der jeweiligen Eigentümerschaft. Die Kosten werden nach Abschluss der Arbeiten fällig und nach Aufwand in
-Rechnung gestellt. Es können Akontozahlungen erhoben werden.
+gehen in der Regel zu Lasten der jeweiligen Eigentümerschaft. Die
+Kosten werden nach Abschluss der Arbeiten fällig und nach Aufwand
+in Rechnung gestellt. Es können Akontozahlungen erhoben werden.
 4
 Sind bei Unterhaltsarbeiten betreffend die Räumlichkeiten mit
 IWB-Verteilnetzanlagen (z. Bsp. Kontrolle Brandmelde- oder Notstromanlagen in Transformatorenstationen) die Anwesenheit von
@@ -351,7 +359,14 @@ resp. dem Verursacher in Rechnung gestellt.
 eigene Kosten instand gehalten. Mehrkosten aufgrund besonderer
 Wünsche von der Benützerschaft – insbesondere wegen Unterhaltsarbeiten ausserhalb der normalen Arbeitszeit – werden den Gesuchstellenden verrechnet.
 
+4)
+5)
+
 6
+
+§ 15: Siehe Fussnote 2.
+§§ 16 Abs. 1 und 19 Abs. 5 in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des neues IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010,
+SG 772.301).
 
 Abgabe von Elektrizität: V
 
@@ -383,8 +398,8 @@ die IWB diese zusätzlich genutzten Flächen gemäss den Grundsätzen
 des Enteignungsrechtes entschädigen.
 5
 Benutzungs-, Durchgangs-, Durchfahrts- und Durchleitungsrechte
-werden durch Dienstbarkeiten begründet, die zu Lasten der IWBRechnung im Grundbuch eingetragen werden (Art. 676 und 730ff.
-ZGB).
+werden durch Dienstbarkeiten begründet, die zu Lasten der Jahresrechnung der IWB im Grundbuch eingetragen werden (Art. 676 und
+730ff. ZGB).6)
 6
 Der Abbruch eines Gebäudes mit vorhandenen IWB-Transformatoren-, Übergabestationen oder Verteilkabinen ist den IWB von der
 Eigentümerin resp. vom Eigentümer rechtzeitig, mindestens jedoch
@@ -395,17 +410,23 @@ zu Beginn des Abbruchs ersetzt werden können.
 Unter Vorbehalt der folgenden Bestimmungen werden technische
 Details für den Bau und Betrieb einer Anlage im Einzelfall von den
 IWB bestimmt.
-8
-Tiefbauarbeiten für Zuleitungen und Anschlüsse in privaten Grundstücken erfolgen nach Vorgaben der IWB und gehen zu Lasten der
-Grundeigentümerschaft. Der Kabelschutz wird von den IWB auf
-eigene Kosten geliefert und verlegt.
+
+6)
+
+§ 19 Abs. 5: Siehe Fussnote 5.
+
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
 Energie- und Wasserversorgung
 
+8
+
+Tiefbauarbeiten für Zuleitungen und Anschlüsse in privaten Grundstücken erfolgen nach Vorgaben der IWB und gehen zu Lasten der
+Grundeigentümerschaft. Der Kabelschutz wird von den IWB auf
+eigene Kosten geliefert und verlegt.
 3. Besondere Bestimmungen
 a) Fälle mit kleiner Anschlussleistung
 § 20. Als kleine Anschlussleistung gelten im Normalfall Leistungen
@@ -441,13 +462,6 @@ entsprechende Transformatorenstation (Privatstation) zu erstellen.
 3
 Erfolgt der Energiebezug in Niederspannung, dann gelten die gleichen Bestimmungen wie für Transformatorenstationen bei mittlerer
 Anschlussleistung.
-4
-Die Elektrizität kann der Benützerschaft in Hochspannung
-(> 1000 V) geliefert werden. Zur Bestimmung des Energiekonsums
-wird eine Hochspannungsmessung vor der Übergabestelle installiert.
-Die elektrischen Einrichtungen nach der Hochspannungsmessung bzw.
-dem Übergabefeld sind im Verantwortungsbereich der Benützerschaft,
-richten sich jedoch nach den IWB-Richtlinien.
 
 8
 
@@ -455,8 +469,15 @@ Abgabe von Elektrizität: V
 
 772.400
 
-5
+4
 
+Die Elektrizität kann der Benützerschaft in Hochspannung
+(> 1000 V) geliefert werden. Zur Bestimmung des Energiekonsums
+wird eine Hochspannungsmessung vor der Übergabestelle installiert.
+Die elektrischen Einrichtungen nach der Hochspannungsmessung bzw.
+dem Übergabefeld sind im Verantwortungsbereich der Benützerschaft,
+richten sich jedoch nach den IWB-Richtlinien.
+5
 Lässt eine Benützerin resp. ein Benützer den Hochspannungsanlageteil nach dem Übergabefeld der IWB in eigener Regie erstellen, so hat
 sie resp. er für die IWB-Anlagenteile (Hochspannungseinspeisung,
 Messung und Übergabefeld mit Schutzfunktion) einen separaten,
@@ -484,21 +505,20 @@ V. Netzanschlüsse
 Massnahmen übernehmen die IWB und werden über die Netznutzungsentgelte finanziert bzw. amortisiert. Bei ausserordentlichen Aufwendungen oder bei speziellen Wünschen der Hauseigentümerin resp.
 des Hauseigentümers kann dieser resp. diesem ein angemessener
 Kostenanteil verrechnet werden.
-2. Anschlüsse und Neuanschlüsse
-§ 25. Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur
-einen Netzanschluss. Verbindungsleitungen zwischen verschiedenen,
-zu einer Parzelle gehörenden Gebäuden gehen zu Lasten der Grundbzw. Hauseigentümerin resp. des Grund- bzw. Hauseigentümers. Verbindungsleitungen sind durch eine Installationsfirma, die im Besitze
-einer Installationsbewilligung des Eidgenössischen Starkstrominspektorat ist, zu erstellen.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
 Energie- und Wasserversorgung
 
+2. Anschlüsse und Neuanschlüsse
+§ 25. Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur
+einen Netzanschluss. Verbindungsleitungen zwischen verschiedenen,
+zu einer Parzelle gehörenden Gebäuden gehen zu Lasten der Grundbzw. Hauseigentümerin resp. des Grund- bzw. Hauseigentümers. Verbindungsleitungen sind durch eine Installationsfirma, die im Besitze
+einer Installationsbewilligung des Eidgenössischen Starkstrominspektorat ist, zu erstellen.
 2
-
 Die IWB können mehrere Liegenschaften an einen gemeinsamen
 Netzanschluss anschliessen und sind berechtigt, von einem in einem
 privaten Grundstück liegenden Netzanschluss auch Gebäude auf
@@ -536,12 +556,6 @@ Für Gebäude mit Trafostationen gilt § 19, Abs. 6.
 3
 Alle Messeinrichtungen sind abzumelden und anschliessend den
 IWB zu retournieren.
-5. Beanspruchung von Grund und Boden, Zutrittsrecht
-§ 28. Anschluss begehrende Interessentinnen resp. Interessenten
-haben allenfalls erforderliche Durchleitungsrechte bei Beanspruchung
-von Grundstücken Dritter auf eigene Kosten zu erwerben.
-2
-Die Grund- bzw. Hauseigentümerin resp. der Grund- bzw. Hauseigentümer hat den IWB den für das Kabeltrasse und die Anschlussstelle benötigten Raum kostenlos zur Verfügung zu stellen.
 
 10
 
@@ -549,8 +563,13 @@ Abgabe von Elektrizität: V
 
 772.400
 
+5. Beanspruchung von Grund und Boden, Zutrittsrecht
+§ 28. Anschluss begehrende Interessentinnen resp. Interessenten
+haben allenfalls erforderliche Durchleitungsrechte bei Beanspruchung
+von Grundstücken Dritter auf eigene Kosten zu erwerben.
+2
+Die Grund- bzw. Hauseigentümerin resp. der Grund- bzw. Hauseigentümer hat den IWB den für das Kabeltrasse und die Anschlussstelle benötigten Raum kostenlos zur Verfügung zu stellen.
 3
-
 Die Grund- bzw. Hauseigentümerin resp. der Grund- bzw. Hauseigentümer hat gemeinsame Netzanschlüsse sowie die Arbeiten zur
 Erstellung und zum Unterhalt derselben zu dulden.
 6. Kosten
@@ -583,21 +602,22 @@ vorgeschrieben wäre, ist die gesamte Kabellänge zwischen dem
 sie versorgt werden, und der Übergabestelle massgeblich. Die Abrechnung geschieht nach effektivem Aufwand.
 c) Im Falle von Privatstationen ist die massgebliche Länge die tatsächliche Länge zwischen Übergabefeld der IWB und des Übernahmefeldes der Benützerin resp. des Benützers. Die Abrechnung
 erfolgt nach effektivem Aufwand.
+
+11
+1. 1. 2010 83
+
+772.400
+
+Energie- und Wasserversorgung
+
 5
+
 Die Kosten der Kassierung eines Netzanschlusses gehen zu Lasten
 der Netzanschlussnehmerin resp. des Netzanschlussnehmers. Die Abrechnung geschieht nach effektivem Aufwand.
 6
 Bei einem Netzebenenwechsel wird ein Wiederanschluss wie ein
 Neuanschluss behandelt, ferner sind die IWB berechtigt, von der Netzanschlussnehmerin resp. vom Netzanschlussnehmer eine anteilsmässige Abgeltung von Kapitalkosten weiterer nicht mehr oder nur noch
 teilweise genutzter Anlagen zu verlangen.
-
-11
-1. 1. 2009 81
-
-772.400
-
-Energie- und Wasserversorgung
-
 b) Gemeinsame Netzanschlüsse
 § 30. Bei gemeinsamen Netzanschlüssen werden die Kosten den betreffenden Netzanschlussnehmerinnen resp. Netzaschlussnehmern in
 der Regel im Verhältnis der Leitungslänge und der Anschlussleistung
@@ -628,9 +648,6 @@ VI. Hausinstallationen
 elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV) vom 7. November 2001 bezeichneten Anlagen.
 2
 Für Arbeiten an den Hausinstallationen gilt die NiederspannungsInstallationsverordnung NIV.
-2. Kosten
-§ 34. Die Kosten für Arbeiten an Hausinstallationen ab und mit
-Hausanschlusskasten / Einspeisefeld gehen zu Lasten der Eigentümerin bzw. Benützerin resp. des Eigentümers bzw. Benützers der versorgten Liegenschaft.
 
 12
 
@@ -638,6 +655,9 @@ Abgabe von Elektrizität: V
 
 772.400
 
+2. Kosten
+§ 34. Die Kosten für Arbeiten an Hausinstallationen ab und mit
+Hausanschlusskasten / Einspeisefeld gehen zu Lasten der Eigentümerin bzw. Benützerin resp. des Eigentümers bzw. Benützers der versorgten Liegenschaft.
 3. Kontrolle
 § 35. Alle Hausinstallationen unterstehen nach ihrer Erstellung, Erweiterung oder Änderung im Hinblick auf ihre Übereinstimmung mit
 den Regeln der Technik einer Kontrolle gemäss NiederspannungsInstallationsverordnung NIV.
@@ -651,15 +671,29 @@ Der Zugang zum Anschluss-Überstromunterbrecher ist stets freizuhalten.
 2
 Insbesondere verweigern oder sperren die IWB den Netzanschluss
 elektrischer Heizungs-, Lüftungs-, Klima- und Kühlanlagen, solange
-die in der Energiesparverordnung vorgeschriebenen Bewilligungen
-nicht erteilt sind.
+die in der Verordnung zum Energiegesetz vorgeschriebenen Bewilligungen nicht erteilt sind.7)
 
 VII. Messeinrichtungen
 1. Umschreibung
 § 37. Die Messeinrichtungen bestehen aus Zählern und allfälligen
 Schaltapparaten. Sie dienen der Feststellung der Menge (kWh) und gegebenenfalls der Leistung (kW) der bezogenen Elektrizität.
 2
-Im Bereich des Messwesens sind die Bestimmungen des vom Verband der schweizerischen Elektrizitätsunternehmen (VSE) herausgegebenen Metering Code2) in ihrer jeweils gültigen Fassung im Versorgungsgebiet des Kantons Basel-Stadt anwendbar.
+Im Bereich des Messwesens sind die Bestimmungen des vom Verband der schweizerischen Elektrizitätsunternehmen (VSE) herausgegebenen Metering Code8) in ihrer jeweils gültigen Fassung im Versorgungsgebiet des Kantons Basel-Stadt anwendbar.
+
+7)
+
+§ 36 Abs. 2 in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des neuen
+IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
+8)
+Technische Bestimmungen zur Messung und Messdatenbereitstellung, Branchenempfehlung Strommarkt Schweiz.
+
+13
+1. 1. 2010 83
+
+772.400
+
+Energie- und Wasserversorgung
+
 2. Art der Messeinrichtung
 § 38. Die IWB bestimmen die Art der Messeinrichtung.
 Die IWB stellen in der Regel für eine Tarifart und Spannung nur eine
@@ -667,17 +701,6 @@ Messeinrichtung pro Benützerin resp. Benützer zur Verfügung.
 3
 Die IWB können zu Kontrollzwecken eine zusätzliche Messeinrichtung installieren. Die Benützerin resp. der Benützer hat den dafür notwendigen Platz zur Verfügung zu stellen.
 2
-
-2)
-
-Technische Bestimmungen zur Messung und Messdatenbereitstellung, Branchenempfehlung Strommarkt Schweiz.
-
-13
-1. 1. 2009 81
-
-772.400
-
-Energie- und Wasserversorgung
 
 3. Arbeiten an Messeinrichtungen
 § 39. Arbeiten an den für die Messung der elektrischen Energie notwendigen Mess- und Schaltapparaten werden von den IWB oder ihren
@@ -692,13 +715,11 @@ Platz kostenlos zur Verfügung zu stellen.
 3
 Bei einer Fernablesung gelten für die benötigten Anschlüsse die Vorgaben der IWB.
 5. Kosten
-§ 41. Die Montagekosten der Messeinrichtungen gehen zu Lasten
+§ 41.9) Die Montagekosten der Messeinrichtungen gehen zu Lasten
 der IWB. Sämtliche Aufwendungen im Zusammenhang mit der periodischen Kontrolle der Zähler gehen ebenfalls zu Lasten der IWB.
 2
-Die Kosten für die Instandstellung beschädigter Messeinrichtungen
-gehen unter Vorbehalt von § 29 Abs. 2 des IWB-Gesetzes zu Lasten der
-Grund- bzw. Hauseigentümerschaft.
 3
+
 Die Kosten für Arbeiten an Messeinrichtungen temporärer und provisorischer Anlagen hat die Benützerin resp. der Benützer zu bezahlen.
 4
 Kosten für die Erstellung und den Betrieb einer Lastgangmessung
@@ -708,17 +729,11 @@ dem Benützer in Rechnung gestellt werden.
 Wer unberechtigterweise Plomben an Messeinrichtungen entfernt
 oder Manipulationen vornimmt, haftet für den entstandenen Schaden
 und trägt die Kosten der notwendigen Revisionen und Nacheichungen.
-6. Private Messeinrichtungen
-§ 42. Die privaten Messeinrichtungen fallen nicht ins Eigentum des
-Kantons im Sinne von § 14 Abs. 2 des IWB-Gesetzes wie auch nicht in
-den Verantwortungsbereich der IWB.
-7. Instandhaltung
-§ 43. Die Instandhaltung der Messeinrichtungen, mit Ausnahme der
-privaten, erfolgt ausschliesslich durch die IWB oder deren Beauftragte
-zu Lasten der IWB-Rechnung.
-2
-Die Messeinrichtungen, mit Ausnahme der privaten, werden durch
-die IWB oder deren Beauftragte nach den eidgenössischen Vorschriften und in den gesetzlich vorgeschriebenen Zeiträumen geprüft, revidiert, geeicht und plombiert.
+
+9)
+
+§ 41 Abs. 2 aufgehoben durch Abschn. I Ziff. 2 der V zur Einführung des neuen
+IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
 
 14
 
@@ -726,6 +741,16 @@ Abgabe von Elektrizität: V
 
 772.400
 
+6. Private Messeinrichtungen
+§ 42.10) Die privaten Messeinrichtungen fallen nicht ins Eigentum der
+IWB im Sinne von § 18 Abs. 3 des IWB-Gesetzes.
+7. Instandhaltung
+§ 43. Die Instandhaltung der Messeinrichtungen, mit Ausnahme der
+privaten, erfolgt ausschliesslich durch die IWB oder deren Beauftragte
+zu Lasten der Jahresrechnung der IWB.11)
+2
+Die Messeinrichtungen, mit Ausnahme der privaten, werden durch
+die IWB oder deren Beauftragte nach den eidgenössischen Vorschriften und in den gesetzlich vorgeschriebenen Zeiträumen geprüft, revidiert, geeicht und plombiert.
 8. Zugänglichkeit
 § 44. Der Zugang zu den Messeinrichtungen ist stets freizuhalten.
 9. Schutz der Messeinrichtungen
@@ -737,10 +762,26 @@ VIII. Zähler
 § 46. Netztechnisch bedingte Verschiebungen oder kurzfristige Störungen in den Schaltzeiten der Mess- und Schaltapparate geben keinen
 Forderungsanspruch.
 2. Nachprüfung auf Verlangen der Benützerin resp. des Benützers
-§ 47. Wird die Richtigkeit der Anzeige der Zähler durch die Netznutzerin resp. den Netznutzer bezweifelt, so kann sie resp. er jederzeit eine
-Prüfung der Zähler durch die IWB oder ein anderes, amtlich ermächtigtes Prüfamt verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie und Akkreditierung massgebend. Die Kosten der
-Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei,
-welche durch das Prüfergebnis ins Unrecht versetzt wird.
+§ 47.12) Wird die Richtigkeit der Anzeige der Zähler durch die Netznutzerin resp. den Netznutzer bezweifelt, so kann sie resp. er jederzeit
+eine Prüfung der Zähler durch die IWB oder ein anderes, amtlich ermächtigtes Prüfamt verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei, welche
+durch das Prüfergebnis ins Unrecht versetzt wird.
+
+10)
+
+§§ 42, 43 Abs. 1 und 47 in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG
+772.301).
+11)
+§ 43 Abs. 1: Siehe Fussnote 10.
+12)
+§ 47: Siehe Fussnote 10.
+
+15
+1. 1. 2010 83
+
+772.400
+
+Energie- und Wasserversorgung
+
 3. Ablesung
 § 48. Die IWB bestimmen wie und durch wen die Zähler abgelesen
 werden. Die IWB können die Pflicht der Ablesung des Zählers auf die
@@ -753,16 +794,7 @@ Zählers über die gesetzlich zulässige Toleranz hinaus wird der Bezug
 von Elektrizität soweit möglich aufgrund einer technischen Prüfung ermittelt.
 2
 Kann die Fehlanzeige eines Zählers nach Grösse und Dauer einwandfrei ermittelt werden, so sind die Abrechnungen für diese Zeit, jedoch höchstens für die Dauer von fünf Jahren, zu berichtigen.
-
-15
-1. 1. 2009 81
-
-772.400
-
-Energie- und Wasserversorgung
-
 3
-
 Lässt sich das Mass der Korrektur durch eine technische Prüfung
 nicht bestimmen, wird der Bezug auf der Basis der vor der letzten Feststellung des Fehlers abgelesenen Zähleranzeige und unter angemessener Berücksichtigung der Angaben der Benützerschaft von den IWB
 festgelegt. Lässt sich der Zeitpunkt für das Eintreten der Störung nicht
@@ -787,6 +819,13 @@ dulden.
 Für die technischen Anschlussbedingungen von Energieverbrauchern, Kompensationsanlagen sowie Energieerzeugungsanlagen an
 das Verteilnetz der IWB gelten die ergänzenden Vorschriften gemäss
 § 66.
+
+16
+
+Abgabe von Elektrizität: V
+
+772.400
+
 2. Beginn und Ende des Benützungsverhältnisses, Haftung
 § 51. Das Benützungsverhältnis beginnt mit der Eingabe der Fertigmeldung durch den Installateur oder spätestens mit dem Bezug von
 Elektrizität bzw. mit dem Datum der Montage der Messeinrichtung
@@ -804,13 +843,6 @@ für den Verbrauch der elektrischen Energie bis zur nächsten Ablesung.
 Für den Bezug von Elektrizität in leerstehenden Räumen sowie die
 Entrichtung allfälliger Gebühren leerstehender Mieträume und unbenützter Anlagen ist die Grund- bzw. Hauseigentümerschaft den IWB
 gegenüber haftbar.
-
-16
-
-Abgabe von Elektrizität: V
-
-772.400
-
 3. Einschränkung der Lieferung elektrischer Energie
 § 52. Die IWB können die Lieferung von Elektrizität in folgenden
 Fällen einschränken oder vorübergehend einstellen:
@@ -831,21 +863,27 @@ durch diese Verordnung geregelte Zutritt, insbesondere zu den
 elektrischen Anlagen, den Messeinrichtungen und den Hausinstallationen, verweigert oder verunmöglicht wird;
 d) wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte
 Gebühr nicht bezahlt wird, sofern die Einstellung der Lieferung
-für Dritte, die in keinem Benützungsverhältnis zum Kanton stehen, keine unzumutbare Härte bedeutet.
+für Dritte, die in keinem Benützungsverhältnis zu den IWB stehen,
+keine unzumutbare Härte bedeutet.13)
 2
 Die Einstellung der Lieferung von Elektrizität befreit die Benützerin
 resp. den Benützer nicht von der Erfüllung aller Verbindlichkeiten gegenüber den IWB.
-5. Haftungsausschluss
-§ 54. Die Benützerinnen resp. die Benützer haben unter Vorbehalt
-abweichender Bestimmungen keinen Anspruch auf Entschädigung für
-mittelbaren oder unmittelbaren Schaden, der ihnen aus Spannungsoder Frequenzabweichungen sowie störende Oberschwingungen irgendwelcher Art und Grösse sowie aus Einschränkung oder Verweigerung der Lieferung von Elektrizität erwächst.
+13)
+
+§ 53 Abs. 1 lit. d in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des
+neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
 
 17
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.400
 
 Energie- und Wasserversorgung
+
+5. Haftungsausschluss
+§ 54. Die Benützerinnen resp. die Benützer haben unter Vorbehalt
+abweichender Bestimmungen keinen Anspruch auf Entschädigung für
+mittelbaren oder unmittelbaren Schaden, der ihnen aus Spannungsoder Frequenzabweichungen sowie störende Oberschwingungen irgendwelcher Art und Grösse sowie aus Einschränkung oder Verweigerung der Lieferung von Elektrizität erwächst.
 
 X. Rechnungsstellung
 1. Tarife
@@ -867,11 +905,18 @@ den Tarifverordnungen der IWB festgelegten Preisansätze.
 2
 Offenkundig fehlerhafte Rechnungen können formlos beanstandet
 werden. Die Beanstandung hat vor Ablauf der Zahlungsfrist zu erfolgen.
+
+18
+
+Abgabe von Elektrizität: V
+
+772.400
+
 3
+
 Die IWB entscheiden über Einsprachen und abzuweisende Beanstandungen in Form einer rekursfähigen und mit Rechtsmittelbelehrung versehenen Verfügung.
 4
-Gegen Verfügungen der IWB kann beim zuständigen Departement
-Rekurs erhoben werden.
+Gegen Verfügungen der IWB kann beim Regierungsrat Rekurs erhoben werden.14)
 5. Zahlungsverzug
 § 59. Die Zahlungsfrist von Rechnungen beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
@@ -884,19 +929,12 @@ gratis
 b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . . . je CHF 40
 c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . .
 CHF 50
-2
-
-18
-
-Abgabe von Elektrizität: V
-
-772.400
-
 4
-
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren
 5
 Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von Elektrizität gemäss § 53 lit. d zu enthalten.
+2
+
 6. Rechnungsstellung für Netzanschlussgebühren
 § 60. Die §§ 58 und 59 sind auch in Bezug auf die Netzanschlussgebühren anwendbar.
 
@@ -911,7 +949,21 @@ Strassen, Plätze und Durchgänge auf Allmend. Die Beleuchtung von
 privatem Grund sowie von andern Objekten kann erfolgen, sofern ein
 öffentliches Interesse dafür besteht. Bei überwiegend privatem Interesse wird der Auftraggeberin resp. dem Auftraggeber der Aufwand in
 Rechnung gestellt.
+
+14)
+
+§§ 58 Abs. 4 und 62 Abs. 2 in der Fassung von Abschn. I Ziff. 2 der V zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010,
+SG 772.301).
+
+19
+1. 1. 2010 83
+
+772.400
+
+Energie- und Wasserversorgung
+
 3
+
 Die IWB sind berechtigt, auf Grundstücken sowie an und in Häusern
 die für die öffentliche Beleuchtung erforderlichen Einrichtungen anzubringen und zu benutzen. Die Eigentümerin resp. der Eigentümer, die
 resp. der die Einrichtungen zu dulden hat, erhält hierfür keine Vergütung, es sei denn, sie resp. er weise einen infolge Nutzungsbeschränkung entstandenen Schaden nach. Im Übrigen sind Art. 693 des
@@ -922,14 +974,6 @@ Betrieb und Unterhalt der öffentlichen Beleuchtung werden durch
 die IWB ausgeführt.
 5
 Die IWB erheben auf ihre Gebühren für die Nutzung des Verteilnetzes einen Zuschlag, der die Aufwendungen der öffentlichen Beleuchtung deckt.
-
-19
-1. 1. 2009 81
-
-772.400
-
-Energie- und Wasserversorgung
-
 2. Öffentliche Beleuchtung in den Gemeinden Bettingen und Riehen
 § 62. Die beiden Gemeinden Bettingen und Riehen sind für ihre öffentliche Beleuchtung selbst verantwortlich. Sie können hierfür die
 Dienste der IWB gegen Rechnungsstellung in Anspruch nehmen.
@@ -937,14 +981,16 @@ Dienste der IWB gegen Rechnungsstellung in Anspruch nehmen.
 Die Gemeinden Bettingen und Riehen erhalten entsprechend dem
 Stromverbrauch in ihrem Gebiet den von den IWB gemäss § 61 Abs. 5
 erhobenen Gebührenzuschlag zurück. Die Einzelheiten werden zwischen dem Kanton, vertreten durch das zuständige Departement, und
-den Gemeinden Bettingen oder Riehen bilateral geregelt.
+den Gemeinden Bettingen oder Riehen bilateral geregelt.15)
 3. Staatliche Uhren
 § 63. Die IWB erstellen und betreiben auf ihre Kosten die kantonseigenen Uhren auf der Allmend und an Hausfassaden in der Stadt
 Basel, soweit das öffentliche Bedürfnis gegeben ist.
 2
-Die IWB projektieren, erstellen, betreiben, unterhalten und erneuern die Uhrenanlagen in staatlichen Gebäuden auf dem Gebiet des
-Kantons Basel-Stadt. Die Kosten gehen zu Lasten der Auftraggeberin
-resp. des Auftraggebers. Die Uhren stehen im Eigentum des Kantons.
+Die Gemeinden Bettingen und Riehen erhalten entsprechend dem
+Stromverbrauch in ihrem Gebiet den von den IWB gemäss § 61 Abs. 5
+erhobenen Gebührenzuschlag zurück. Die Einzelheiten werden zwischen den IWB und den Gemeinden Bettingen oder Riehen bilateral
+geregelt.
+
 4. Kirchenuhren
 § 64. Die IWB betreiben und unterhalten die an den Aussenseiten
 der Kirchen angebrachten, mit Schlagwerken versehenen und im
@@ -957,433 +1003,437 @@ Den zuständigen Organen der IWB oder deren Beauftragten ist der
 Zugang zu den Uhrenanlagen während der ordentlichen Arbeitszeit, in
 Sonderfällen wie z.B. Störungen jederzeit, zu ermöglichen.
 
-XII. Besondere Vereinbarungen und ergänzende Vorschriften
-1. Besondere Bedingungen und Vereinbarungen
-§ 65. In Ausnahmefällen, z.B. für Benützerinnen resp. Benützer mit
-speziellen Bezugsbedürfnissen, für die Bereitstellung von Ergänzungsoder Ersatzenergie sowie für vorübergehende Lieferungen, können die
-IWB besondere Anschluss- und Energielieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
+15)
 
 20
+
+§ 62 Abs. 2: Siehe Fussnote 14.
 
 Abgabe von Elektrizität: V
 
 772.400
 
+XII. Besondere Vereinbarungen und ergänzende Vorschriften
+1. Besondere Bedingungen und Vereinbarungen
+§ 65. In Ausnahmefällen, z.B. für Benützerinnen resp. Benützer mit
+speziellen Bezugsbedürfnissen, für die Bereitstellung von Ergänzungsoder Ersatzenergie sowie für vorübergehende Lieferungen, können die
+IWB besondere Anschluss- und Energielieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
 2. Ergänzende Vorschriften
 § 66. In Ergänzung zu dieser Verordnung erlassen die IWB Allgemeine Anschluss- und Netznutzungsbestimmungen (AANB) über die
 Voraussetzungen für Netzanschluss und Netznutzung im Versorgungsgebiet des Kantons Basel-Stadt. Weiter gelten die vom Verband der
 schweizerischen Elektrizitätsunternehmen (VSE) herausgegebenen
-Werkvorschriften3) (TAB) sowie der Metering Code4) in ihrer jeweils
+Werkvorschriften16) (TAB) sowie der Metering Code17) in ihrer jeweils
 gültigen Fassung.
 § 67. Die IWB können für bestimmte Energieanwendungen, wie z.B.
 elektrische Heizeinrichtungen und Schweissanlagen, zusätzliche Vorschriften erlassen.
 
 XIII. Schlussbestimmugen
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2009 wirksam.5) Auf den gleichen Zeitpunkt wird die Verordnung betreffend die
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2009 wirksam.18) Auf den gleichen Zeitpunkt wird die Verordnung betreffend die
 Abgabe von Elektrizität vom 22. August 1989 aufgehoben.
 
-3)
+16)
 
 Technische Anschlussbedingungen der Verteilnetzbetreiberinnen für den Anschluss an öffentliche Versorgungsnetze mit Niederspannung.
 Technische Bestimmungen zur Messung und Messdatenbereitstellung, Branchenempfehlung Strommarkt Schweiz.
-5)
+18)
 Publiziert am 14. 2. 2009.
-4)
+17)
 
 21
-1. 1. 2009 81
+1. 1. 2010 83
+
+772.400
+
+Anhang (§ 29 Abs. 2) Anschlussgebühren und Netzkostenbeiträge.
+
+1. Anschlussgebühren der Netzebene 7 mit und ohne Grabarbeiten
 
 22
+Kabelquerschnitt
 
-3060
+3×25/25 mm2
 
-3270
+Bezügersicherung
+max. übertragbare Leistung
+Grabarbeiten
 
-3480
-
-3690
-
-3900
-
-4110
-
-4320
-
-4530
-
-4740
-
-4950
-
-210
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Je weiterer Meter
-
-225
-
-5510
-
-5285
-
-5060
-
-4835
-
-4610
-
-4385
-
-4160
-
-3935
-
-3710
-
-3485
-
-CHF
-
-ohne
-
-60
-
-2190
-
-2130
-
-2070
-
-2010
-
-1950
-
-1890
-
-1830
-
-1770
-
-1710
-
-1650
-
-CHF
-
-245
-
-7050
-
-6805
-
-6560
-
-6315
-
-6070
-
-5825
-
-5580
-
-5335
-
-5090
-
-4845
-
-CHF
-
-mit
-
-75
-
-2425
-
-2350
-
-2275
-
-2200
-
-2125
-
-2050
-
-1975
-
-1900
-
-1825
-
-1750
-
-CHF
-
-ohne
-
-≤ 104 kVA
-
-160 A
+3×25/25 mm2
 
 3×50/50 mm2
 
-265
-
-9150
-
-8885
-
-8620
-
-8355
-
-8090
-
-7825
-
-7560
-
-7295
-
-7030
-
-6765
-
-CHF
-
-mit
-
-85
-
-2615
-
-2530
-
-2445
-
-2360
-
-2275
-
-2190
-
-2105
-
-2020
-
-1935
-
-1850
-
-CHF
-
-ohne
-
-≤ 174 kVA
-
-250 A
-
 3×95/95mm2
-
-350
-
-11500
-
-11150
-
-10800
-
-10450
-
-10100
-
-9750
-
-9400
-
-9050
-
-8700
-
-8350
-
-CHF
-
-mit
-
-100
-
-3100
-
-3000
-
-2900
-
-2800
-
-2700
-
-2600
-
-2500
-
-2400
-
-2300
-
-2200
-
-CHF
-
-ohne
-
-≤ 207 kVA
-
-315 A
 
 3×150/150 mm2
 
-450
+3×240/240 mm2
 
-13600
+63 A
 
-13150
+100 A
 
-12700
+160 A
 
-12250
+250 A
 
-11800
-
-11350
-
-10900
-
-10450
-
-10000
-
-9550
-
-CHF
-
-mit
-
-145
-
-4100
-
-3955
-
-3810
-
-3665
-
-3520
-
-3375
-
-3230
-
-3085
-
-2940
-
-2795
-
-CHF
-
-ohne
-
-≤ 263 kVA
+315 A
 
 400 A
 
-3×240/240 mm2
+≤ 44 kVA
+
+≤ 70 kVA
+
+≤ 104 kVA
+
+≤ 174 kVA
+
+≤ 207 kVA
+
+≤ 263 kVA
+
+ohne
+
+mit
+
+ohne
+
+mit
+
+ohne
+
+mit
+
+ohne
+
+mit
+
+ohne
+
+mit
+
+ohne
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+CHF
+
+1
+
+3060
+
+1550
+
+3485
+
+1650
+
+4845
+
+1750
+
+6765
+
+1850
+
+8350
+
+2200
+
+9550
+
+2795
+
+2
+
+3270
+
+1610
+
+3710
+
+1710
+
+5090
+
+1825
+
+7030
+
+1935
+
+8700
+
+2300
+
+10000
+
+2940
+
+3
+
+3480
+
+1670
+
+3935
+
+1770
+
+5335
+
+1900
+
+7295
+
+2020
+
+9050
+
+2400
+
+10450
+
+3085
+
+4
+
+3690
+
+1730
+
+4160
+
+1830
+
+5580
+
+1975
+
+7560
+
+2105
+
+9400
+
+2500
+
+10900
+
+3230
+
+5
+
+3900
+
+1790
+
+4385
+
+1890
+
+5825
+
+2050
+
+7825
+
+2190
+
+9750
+
+2600
+
+11350
+
+3375
+
+6
+
+4110
+
+1850
+
+4610
+
+1950
+
+6070
+
+2125
+
+8090
+
+2275
+
+10100
+
+2700
+
+11800
+
+3520
+
+7
+
+4320
+
+1910
+
+4835
+
+2010
+
+6315
+
+2200
+
+8355
+
+2360
+
+10450
+
+2800
+
+12250
+
+3665
+
+8
+
+4530
+
+1970
+
+5060
+
+2070
+
+6560
+
+2275
+
+8620
+
+2445
+
+10800
+
+2900
+
+12700
+
+3810
+
+9
+
+4740
+
+2030
+
+5285
+
+2130
+
+6805
+
+2350
+
+8885
+
+2530
+
+11150
+
+3000
+
+13150
+
+3955
+
+10
+
+4950
+
+2090
+
+5510
+
+2190
+
+7050
+
+2425
+
+9150
+
+2615
+
+11500
+
+3100
+
+13600
+
+4100
+
+Je weiterer Meter
+
+210
+
+60
+
+225
+
+60
+
+245
+
+75
+
+265
+
+85
+
+350
+
+100
+
+450
+
+145
+
+Für parallel verlegte Anschlussleitungen werden die Kosten wie für einzelne berechnet d.h. es kann keine Reduktion geltend gemacht werden.
 
 Es wird von normalen Grabarbeiten bis 1,5m Tiefe und Verwendung von Standardverlegematerial ausgegangen. Bei Spezialfällen sowie bei grösseren Kabelquerschnitten
 müssen gemäss § 32 Abs. 2 die Trassen durch die Eigentümerin resp. den Eigentümer erstellt werden oder die Trassen werden durch die IWB erstellt und an die Bezügerschaft
 verrechnet.
 
-Für parallel verlegte Anschlussleitungen werden die Kosten wie für einzelne berechnet d.h. es kann keine Reduktion geltend gemacht werden.
-
-60
-
-2090
-
-2030
-
-1970
-
-1910
-
-1850
-
-1790
-
-1730
-
-1670
-
-1610
-
-1550
-
-ohne
-CHF
+Energie- und Wasserversorgung
 
 mit
-
-CHF
-
-Grabarbeiten
 
 Kabellänge [m]
-
-mit
-
-100 A
-≤ 70 kVA
-
-63 A
-≤ 44 kVA
-
-Bezügersicherung
-
-max. übertragbare Leistung
-
-3×25/25 mm2
-
-Kabelquerschnitt
-
-3×25/25 mm2
-
-1. Anschlussgebühren der Netzebene 7 mit und ohne Grabarbeiten
-
-Anhang (§ 29 Abs. 2) Anschlussgebühren und Netzkostenbeiträge.
-
-772.400
-Energie- und Wasserversorgung
 
 772.400
 
@@ -1407,4 +1457,4 @@ Anschluss ab Allmend . . . . . . . . . . . . . . . . . . . . . . . . .
 100 CHF/kVA
 
 23
-1. 1. 2009 81
+1. 1. 2010 83
