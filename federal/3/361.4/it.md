@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro nazionale di polizia
 
 361.4
 
-del 15 ottobre 2008 (Stato 1° gennaio 2009)
+del 15 ottobre 2008 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 8 lettera a e 19 della legge federale del
@@ -139,6 +139,8 @@ Diritti d’accesso
 
 richiamo automatizzata, le seguenti unità organizzative della Confederazione:
 
+3
+
 2
 
 a.
@@ -149,9 +151,9 @@ b.
 
 il Ministero pubblico della Confederazione;
 
-c.
+c.3
 
-il Servizio di analisi e prevenzione;
+il Servizio delle attività informative della Confederazione;
 
 d.
 
@@ -161,18 +163,21 @@ e.
 
 l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 
-f.
-
-il servizio incaricato della gestione del RIPOL;
+Nuovo testo giusta il n. II 17 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Registro nazionale di polizia
 
 361.4
 
+f.
+
+il servizio incaricato della gestione del RIPOL;
+
 g.
 
 l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli
-dalla legge federale del 20 marzo 19813 sull’assistenza internazionale in
+dalla legge federale del 20 marzo 19814 sull’assistenza internazionale in
 materia penale;
 
 h.
@@ -191,7 +196,7 @@ polizia giudiziaria e di polizia di sicurezza in ambito militare;
 k.
 
 l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 della legge federale del 21 marzo 19974 sulle
+all’articolo 21 capoverso 1 della legge federale del 21 marzo 19975 sulle
 misure per la salvaguardia della sicurezza interna (LMSI);
 
 l.
@@ -224,37 +229,36 @@ Durata di conservazione
 
 La durata di conservazione dei dati è retta:
 
-3
 4
 5
 6
 7
 8
+9
 
 a.
 
-per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 20085;
+per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 20086;
 
 b.
 
 per i dati del sistema JANUS, dall’articolo 22 dell’ordinanza JANUS del
-15 ottobre 20086;
+15 ottobre 20087;
 
 c.
 
 per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del
-15 ottobre 20087;
+15 ottobre 20088;
 
 d.
 
 per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del
-7 maggio 20088;
+7 maggio 20089;
 
 e.
 
 per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal
 diritto cantonale applicabile.
-
 RS 351.1
 RS 120
 RS 361.2
@@ -272,14 +276,14 @@ Art. 7
 
 Archiviazione
 
-1 In virtù dell’articolo 21 della legge federale del 19 giugno 19929 sulla protezione
+1 In virtù dell’articolo 21 della legge federale del 19 giugno 199210 sulla protezione
 
 dei dati, la consegna all’Archivio federale di dati provenienti dai sistemi
-d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 199810 sull’archiviazione.
+d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 199811 sull’archiviazione.
 2 La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di
 
 cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza
-N-SIS del 7 maggio 200811.
+N-SIS del 7 maggio 200812.
 3
 
 La consegna per l’archiviazione di dati provenienti dai sistemi d’informazione di
@@ -296,22 +300,22 @@ zione dei dati è retto:
 a.
 
 per le registrazioni del sistema JANUS, dall’articolo 25 dell’ordinanza
-JANUS del 15 ottobre 200812;
+JANUS del 15 ottobre 200813;
 
 b.
 
 per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS
-del 15 ottobre 200813;
+del 15 ottobre 200814;
 
 c.
 
 per le registrazioni del sistema RIPOL, dall’articolo 17 dell’ordinanza
-RIPOL 15 ottobre 200814;
+RIPOL 15 ottobre 200815;
 
 d.
 
 per le registrazioni del sistema N-SIS, dagli articoli 49–50 dell’ordinanza
-N-SIS del 7 maggio 200815;
+N-SIS del 7 maggio 200816;
 
 e.
 
@@ -327,13 +331,13 @@ Responsabilità della gestione
 Fedpol è responsabile della gestione del Registro. Adotta in particolare le misure
 necessarie per garantire la protezione e la sicurezza dei dati.
 
-9
 10
 11
 12
 13
 14
 15
+16
 
 4
 
@@ -384,7 +388,7 @@ Sicurezza dei dati
 
 1 Per la salvaguardia della sicurezza dei dati si applicano l’ordinanza del 14 giugno
 
-199316 relativa alla legge federale sulla protezione dei dati, l’ordinanza del 26 settembre 200317 concernente l’informatica e la telecomunicazione nell’Amministrazione federale nonché le istruzioni del CIC del 27 settembre 2004 sulla sicurezza
+199317 relativa alla legge federale sulla protezione dei dati, l’ordinanza del 26 settembre 200318 concernente l’informatica e la telecomunicazione nell’Amministrazione federale nonché le istruzioni del CIC del 27 settembre 2004 sulla sicurezza
 informatica nell’Amministrazione federale.
 2 I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire
 l’accesso ai dati alle persone non autorizzate.
@@ -404,8 +408,8 @@ di trasmissione dei dati fino a un raccordo centrale (distributore principale) s
 nel capoluogo cantonale.
 2 I Cantoni assumono le spese:
 
-16
 17
+18
 
 a.
 
@@ -429,7 +433,7 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 200618 sulla fase pilota del Registro nazionale di
+L’ordinanza del 22 novembre 200619 sulla fase pilota del Registro nazionale di
 polizia è abrogata.
 Art. 16
 
@@ -437,7 +441,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 dicembre 2008.
 
-18
+19
 
 6
 
@@ -447,7 +451,7 @@ La presente ordinanza entra in vigore il 5 dicembre 2008.
 
 Registro nazionale di polizia
 
-Allegato19
+Allegato20
 (art. 5 cpv. 3)
 
 Diritti d’accesso al Registro nazionale di polizia
@@ -632,10 +636,10 @@ Polizia giudiziaria federale
 
 Ministero pubblico della Confederazione
 
-19
+20
 
-Nuovo testo giusta il n. 24 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 17 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 7
 
@@ -1286,7 +1290,7 @@ alle persone
 
 Registro nazionale di polizia
 
-Servizio di analisi e prevenzione
+Servizio delle attività informative della Confederazione
 Identificazione delle
 persone
 
@@ -1302,18 +1306,6 @@ competente
 Fonte
 d’informazione
 
-Stato maggiore
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Lotta contro il terrorismo
 
 X
@@ -1326,7 +1318,7 @@ X
 
 X
 
-Estremismo
+Lotta contro l’estremismo
 
 X
 
@@ -1338,7 +1330,7 @@ X
 
 X
 
-Servizio informazioni
+SI / Controspionaggio
 
 X
 
@@ -1362,7 +1354,7 @@ X
 
 X
 
-Divisione Operazioni
+Centro federale di situazione
 
 X
 
@@ -1374,7 +1366,7 @@ X
 
 X
 
-Commissariato Est
+Ricerca Svizzera
 
 X
 
@@ -1386,7 +1378,7 @@ X
 
 X
 
-Commissariato Centro
+OPSEC
 
 X
 
@@ -1398,7 +1390,7 @@ X
 
 X
 
-Commissariato Ovest
+Sensori trasversali
 
 X
 
@@ -1410,9 +1402,7 @@ X
 
 X
 
-Divisione Trattamento
-d’informazioni e Criminalità
-informatica
+Rilevamento dei dati/smistamento
 
 X
 
@@ -1424,45 +1414,7 @@ X
 
 X
 
-Sezione Analisi preliminari
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sezione Open Source Intelligence
-(OSINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Commissariato Signal Intelligence
-(SIGINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Divisione Analisi
+OSINT
 
 X
 
@@ -1486,7 +1438,19 @@ X
 
 X
 
-Sezione Uffici centrali
+analisi
+
+X
+
+X
+
+X
+
+X
+
+X
+
+ComCenter
 
 X
 
