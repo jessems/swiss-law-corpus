@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "885a"
 title: "Verordnung zum Kantonalen Familienzulagengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/58086/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/58088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10993"
 format: "pdf"
 ---
@@ -35,14 +35,52 @@ Fundstelle
 G 2008 428
 
 Änderungen
+
+Tabelle (33KB)
+
 Rechtstext
-Hinweise
 
 HTML
 
-PDF (105KB)
+PDF (106KB)
 
-Änderung per 1. Januar 2010
+Tabelle der Änderungen der Verordnung zum Kantonalen Familienzulagengesetz (Kantonale
+Familienzulagenverordnung) vom 28. November 2008 (G 2008 428)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+25. 8. 09
+
+—
+
+G 2009 270
+
+§ 13
+
+geändert
+
+1
 
 SRL Nr. 885a
 Verordnung
@@ -216,12 +254,16 @@ bestimmen, gilt für die Familienzulagen an Selbständigerwerbende das eidgenös
 Familienzulagengesetz.
 
 IV. Arbeitgeberbeiträge der Familienausgleichskasse des Kantons Luzern
-§ 13
+§ 136
 
 Beitragssatz
 
 Die Familienausgleichskasse des Kantons Luzern erhebt einen Arbeitgeberbeitrag von
-1,7 Prozent des AHV-pflichtigen Einkommens.
+1,6 Prozent des AHV-pflichtigen Einkommens.
+
+6
+
+Fassung gemäss Änderung vom 25. August 2009, in Kraft seit dem 1. Januar 2010 (G 2009 270).
 
 Nr. 885a
 
@@ -240,9 +282,9 @@ VI. Schlussbestimmungen
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a. Vollzugsverordnung zum Gesetz über die Familienzulagen vom 13. Dezember
-19946,
+19947,
 b. Beschluss über den Arbeitgeberbeitrag an die Familienausgleichskasse des Kantons
-Luzern vom 13. November 20077.
+Luzern vom 13. November 20078.
 
 § 16
 
@@ -255,8 +297,8 @@ Im Namen des Regierungsrates
 Der Präsident: Markus Dürr
 Der Staatsschreiber: Markus Hodel
 
-6
 7
+8
 
 G 1994 496 (SRL Nr. 885a)
 G 2007 326 (SRL Nr. 885b)
