@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsgesetz
 172.010
 
 (RVOG)
-vom 21. März 1997 (Stand am 1. Januar 2009)
+vom 21. März 1997 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,2
@@ -146,8 +146,7 @@ genehmigt worden sind;
 
 c.
 
-Gegenstände betreffen, die in den Zuständigkeitsbereich des Bundesrates
-fallen und für die eine Regelung in Form eines völkerrechtlichen Vertrags
+Gegenstände betreffen, die in den Zuständigkeitsbereich des Bundesrates fallen und für die eine Regelung in Form eines völkerrechtlichen Vertrags
 angezeigt ist;
 
 d.
@@ -824,9 +823,9 @@ zelne Geschäfte zum Entscheid an sich ziehen.
 bleiben die nach der Gesetzgebung über die Bundesrechtspflege
 zwingend zu berücksichtigenden Zuständigkeiten. Ist die Beschwerde an den Bundesrat unzulässig, so kann der Bundesrat der zuständigen Bundesverwaltungsbehörde Weisung erteilen, wie nach Gesetz zu entscheiden ist.
 
-6 Geschäfte des Bundesrates gehen von Rechts wegen auf das in der Sache zuständi-
+6 Geschäfte des Bundesrates gehen von Rechts wegen auf das in der Sache zustän-
 
-ge Departement über, soweit Verfügungen zu treffen sind, die der Beschwerde an
+dige Departement über, soweit Verfügungen zu treffen sind, die der Beschwerde an
 das Bundesverwaltungsgericht unterliegen. Die Beschwerde gegen Verfügungen des
 Bundesrates nach Artikel 33 Buchstaben a und b des Verwaltungsgerichtsgesetzes
 vom 17. Juni 200514 bleibt vorbehalten.15
@@ -1124,7 +1123,7 @@ Bundesrat legt einheitliche Kriterien für die Entschädigung der Kommissionsmit
 
 28
 
-Noch nicht in Kraft.
+In Kraft seit 1. Jan. 2010 (AS 2009 6135).
 
 17
 
@@ -1434,9 +1433,7 @@ Art. 62d
 
 Steuerbefreiung
 
-Die Eidgenossenschaft sowie ihre Anstalten, Betriebe und unselbstständigen Stiftungen sind von jeder Besteuerung durch die Kantone und Gemeinden befreit;
-ausgenommen sind Liegenschaften, die nicht unmittelbar öffentlichen Zwecken
-dienen.
+Die Eidgenossenschaft sowie ihre Anstalten, Betriebe und unselbstständigen Stiftungen sind von jeder Besteuerung durch die Kantone und Gemeinden befreit; ausgenommen sind Liegenschaften, die nicht unmittelbar öffentlichen Zwecken dienen.
 Art. 62e
 
 Haftung
