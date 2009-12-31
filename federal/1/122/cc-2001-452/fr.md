@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et les organisations apparentées1
 
 122
 
-du 7 novembre 2001 (Etat le 1er janvier 2009)
+du 7 novembre 2001 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 184, al. 3, et 185, al. 3, de la Constitution2,
@@ -77,9 +77,10 @@ Art. 48
 
 Communication des décisions
 
-Les autorités compétentes communiquent au Ministère public de la Confédération,
-au Service d’analyse et de prévention et à l’Office fédéral de la police, en expédition
-intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu.
+Les autorités compétentes communiquent sans retard au Ministère public de la
+Confédération, au Service de renseignement de la Confédération et à l’Office fédéral
+de la police, en expédition intégrale sans frais, tous les jugements, mandats de
+répression et ordonnances de non-lieu.
 Art. 5
 
 Entrée en vigueur et durée de validité
@@ -98,8 +99,8 @@ Entrée en vigueur et durée de validité
 
 2
 
-Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 5 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4485).
 Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5425).

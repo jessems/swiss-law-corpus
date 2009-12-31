@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ verwandter Organisationen1
 
 122
 
-vom 7. November 2001 (Stand am 1. Januar 2009)
+vom 7. November 2001 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung2,
@@ -75,7 +75,8 @@ Art. 47
 
 Mitteilung der Entscheide
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem Dienst für Analyse und Prävention und dem Bundesamt für
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der
+Bundesanwaltschaft, dem Nachrichtendienst des Bundes und dem Bundesamt für
 Polizei mit.
 Art. 5
 
@@ -95,8 +96,8 @@ zember 2003.
 
 2
 
-Fassung gemäss Anhang Ziff. 7 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 5 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4485).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5425).

@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e le organizzazioni associate1
 
 122
 
-del 7 novembre 2001 (Stato 1° gennaio 2009)
+del 7 novembre 2001 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale2,
@@ -53,8 +53,8 @@ Nuovo testo giusta il n. II dell’O del 1° mag. 2002 (RU 2002 1646).
 2
 RS 101
 3
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 4
 RS 311.0
 5
@@ -74,9 +74,8 @@ Art. 47
 Comunicazione delle decisioni
 
 Le autorità competenti comunicano senza indugio e gratuitamente al Ministero
-pubblico della Confederazione, al Servizio di analisi e prevenzione e all’Ufficio
-federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale
-e decisioni di non luogo a procedere.
+pubblico della Confederazione, al Servizio delle attività informative della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, i decreti
+penali e le decisioni di abbandono.
 Art. 5
 
 Entrata in vigore e durata di validità
@@ -95,8 +94,8 @@ cembre 2003.
 
 2
 
-Nuovo testo giusta il n. 7 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4485).
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5425).
 Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6271).
