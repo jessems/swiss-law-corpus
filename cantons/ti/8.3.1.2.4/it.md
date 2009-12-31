@@ -1,0 +1,69 @@
+---
+jurisdiction: "TI"
+number: "8.3.1.2.4"
+title: "Tariffario per le indennità alle Società per la protezione degli animali"
+lang: "it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129881/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23103"
+format: "pdf"
+---
+
+8.3.1.2.4: Tariffario per le indennità alle Società per la protezione degli animali - 8 giugno 2010
+
+8.3.1.2.4
+Tariffario
+per le indennità alle Società per la protezione degli animali
+(dell’8 giugno 2010)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+visti gli art. 19 della Legge sui cani del 19 febbraio 2008, in seguito Lcani, 21 del Regolamento sui cani
+dell’11 febbraio 2009, in seguito Rcani, 6 della Legge di applicazione alla legge federale sulla protezione
+degli animali del 10 febbraio 1987 e art. 19 del Regolamento di applicazione alla Legge sulla protezione
+degli animali del 30 giugno 1987;
+d e c r e t a :
+Generalità
+Art. 1
+Il presente decreto stabilisce i criteri per il versamento dei contributi ﬁnanziari alle Società per la
+protezione degli animali (SPA) riconosciute dallo Stato in base alla legislazione sui cani e sulla protezione
+degli animali.
+Tariffe
+Art. 2
+
+Per le attività svolte dalle SPA lo Stato riconosce le seguenti indennità massime:
+
+Prestazione della SPA
+Unità
+Importo fr.
+a) attività generali di interesse pubblico
+importo forfetario
+10 000.-b) messa a disposizione box per l’Ufficio
+1 box per anno
+1 500.-del veterinario cantonale (UVC)
+c) interventi per recupero cani (art. 21
+numero interventi
+150.-Rcani)
+d) tenuta cani senza proprietà (massimo 2 giorni
+25.-mesi secondo art. 722 CC (art. 21 Rcani)
+e) tenuta cani su richiesta dell’UVC (art. 19 giorni
+25.-Lcani)
+f) rimborso spese veterinarie riconosciute interventi veterinari richiesti spese effettive
+dall’UVC
+g) rimborso tassa annuale sui cani
+numero cani senza proprietà
+50.-in attesa di collocamento
+h) altre prestazioni particolari richieste
+secondo preventivo approvato dall’UVC
+dall’UVC
+
+Notifica delle spese computabili
+Art. 3
+Per poter beneﬁciare del contributo ﬁnanziario statale, la Società per la protezione degli animali
+deve notiﬁcare le prestazioni svolte secondo le modalità ed i termini stabiliti dall’Uﬃcio del veterinario
+cantonale.
+Entrata in vigore
+Art. 4
+Il presente decreto è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in
+vigore con effetto retroattivo il 1° gennaio 2010.
+
+Pubblicato nel BU 2010, 213.
