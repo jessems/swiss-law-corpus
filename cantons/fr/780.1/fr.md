@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Verkehrsgesetz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28014/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
@@ -28,8 +28,11 @@ Objet
 les modes de transports utilisés dans le canton.
 2 Elle s’applique au trafic individuel et collectif des personnes.
 Art. 2
+
 Buts
+
 1 La présente loi a pour but d’organiser un système global de transports qui
+
 assure la mobilité des personnes et des choses en tenant compte notamment
 des besoins de l’économie, des possibilités financières des collectivités
 publiques, des exigences de la protection de l’environnement, d’une
@@ -53,8 +56,8 @@ de transports.
 3 Pour atteindre ces buts, l’autorité compétente peut adopter des mesures
 privilégiant les transports publics pour des motifs d’intérêt général, à
 condition que ces mesures soient prises dans le cadre de plans directeurs
-régionaux, intercommunaux ou locaux, au sens de la loi sur l’aménagement
-du territoire et les constructions.
+régionaux, intercommunaux ou locaux, au sens de la loi sur
+l’aménagement du territoire et les constructions.
 Art. 3
 
 Attributions
@@ -126,9 +129,11 @@ organe consultatif, les horaires des entreprises de transports publics
 desservant le canton.
 Art. 7
 e) du Groupe de coordination des transports
-1 Un Groupe de coordination des transports (ci-après : le Groupe de
+Un Groupe de coordination des transports (ci-après : le Groupe de
 coordination) est institué pour présenter des propositions relatives à la
 politique des transports.
+
+1
 
 3
 
@@ -162,10 +167,12 @@ c) indiquer l’ensemble des mesures générales à prendre pour atteindre les
 buts énumérés à l’article 2.
 Art. 10
 b) Elaboration
-1 Le plan cantonal est élaboré avec le concours du Groupe de
+Le plan cantonal est élaboré avec le concours du Groupe de
 coordination ; les communes et les milieux intéressés sont consultés.
 2 Le Service veille à la coordination du plan des transports avec les plans
 des cantons voisins.
+1
+
 Art. 11
 c) Réexamen
 Le plan cantonal est réexaminé périodiquement en fonction des
@@ -193,11 +200,13 @@ l’aménagement du territoire et les constructions.
 4 Le règlement d’exécution fixe le contenu des plans régionaux.
 Art. 13
 b) Coordination
-1 Avec le concours des services concernés, le Service veille à la
+Avec le concours des services concernés, le Service veille à la
 coordination des plans régionaux avec le plan cantonal, conformément au
 plan directeur cantonal de l’aménagement du territoire.
 2 Les organismes intéressés et les entreprises de transports publics sont
 associés aux travaux.
+1
+
 Art. 14
 Etudes spécifiques
 1 Afin de résoudre des problèmes particuliers au niveau régional, le
@@ -206,16 +215,16 @@ Service peut procéder à des études spécifiques.
 3. Au niveau local
 Art. 15
 
-Plan directeur des circulations
+Plan directeur communal
 a) Coordination
-Les plans directeurs des circulations établis par les communes doivent être
+Les plans directeurs communaux établis par les communes doivent être
 coordonnés avec le plan cantonal et, s’ils existent, avec les plans
 régionaux.
 Art. 16
 b) Adaptation
 Si un intérêt régional important l’exige, le Conseil d’Etat peut obliger une
-commune à adapter son plan directeur des circulations aux exigences du
-plan cantonal et des plans régionaux.
+commune à adapter son plan directeur communal aux exigences du plan
+cantonal et des plans régionaux.
 
 5
 
@@ -243,19 +252,26 @@ Initiative
 L’initiative de créer une communauté régionale appartient à toute
 commune intéressée, à une région ou au Service.
 Art. 20
+
 Travaux préliminaires
+
 1 A la demande justifiée de l’initiateur, le Service établit un avant-projet
+
 comprenant notamment un programme de travail et le périmètre proposé.
 2 L’avant-projet est soumis à la consultation des communes appartenant au
+
 périmètre proposé ainsi que des services intéressés de l’Etat.
-3 Les frais relatifs aux travaux préliminaires sont pris en charge pour
+Les frais relatifs aux travaux préliminaires sont pris en charge pour
 moitié par l’initiateur et pour moitié par l’Etat.
+
+3
+
 Art. 21
 
 Assemblée constitutive
 a) Constitution et délibérations
-1 Les communes faisant partie du périmètre proposé sont convoquées par le
-préfet à une assemblée constitutive de la communauté régionale.
+1 Les communes faisant partie du périmètre proposé sont convoquées par
+le préfet à une assemblée constitutive de la communauté régionale.
 2 Si le périmètre concerne deux districts ou plus, le Conseil d’Etat désigne
 le préfet compétent.
 
@@ -268,11 +284,17 @@ Transports – L
 3 Dans l’assemblée constitutive, chaque commune convoquée a droit à une
 
 voix.
-4 Les décisions sont prises à la majorité des voix, les abstentions, les
+Les décisions sont prises à la majorité des voix, les abstentions, les
 bulletins blancs et les bulletins nuls n’étant pas comptés.
+
+4
+
 Art. 22
+
 b) Attributions
+
 1 L’assemblée constitutive a les attributions suivantes :
+
 a) elle arrête le périmètre de la communauté régionale ;
 b) elle désigne un comité de direction provisoire chargé de rédiger le
 projet de statuts de la communauté régionale.
@@ -323,9 +345,9 @@ Art. 28
 
 Projet général
 a) Principe
-Sur la base du plan régional des transports qu’elle a adopté, la communauté
-régionale établit un projet général indiquant les étapes de réalisation ainsi
-que les coûts qui s’y rapportent.
+Sur la base du plan régional des transports qu’elle a adopté, la
+communauté régionale établit un projet général indiquant les étapes de
+réalisation ainsi que les coûts qui s’y rapportent.
 Art. 29
 b) Approbation
 Chacune des étapes de réalisation est approuvée par l’assemblée des
@@ -336,8 +358,11 @@ CHAPITRE QUATRIÈME
 Financement et contributions financières
 1. En général
 Art. 30
+
 Principes
+
 1 Les investissements et l’exploitation en matière de transports sont à la
+
 charge des entreprises de transports de la Confédération ou
 concessionnaires (ci-après : les entreprises de transports), des
 communautés régionales ou des communes.
@@ -374,12 +399,14 @@ e) contributions à fonds perdu.
 
 Art. 33
 Condition d’octroi pour les entreprises de transports
-1 L’Etat n’alloue des contributions financières à des entreprises de
+L’Etat n’alloue des contributions financières à des entreprises de
 transports que si elles sont gérées efficacement et si elles pratiquent des
 tarifs adaptés aux objectifs de la politique des transports.
 2 Il peut faire dépendre ses contributions de la présentation, par les
 entreprises de transports, de comptes conformes aux principes qu’il a
 prescrits ainsi que de justificatifs de leurs prestations de transports.
+1
+
 Art. 34
 Formalités d’octroi
 Le règlement d’exécution fixe les formalités pour l’octroi de la
@@ -459,8 +486,11 @@ concernées. Le taux ne peut pas excéder 30 % des coûts non couverts.
 plus, peut être accordée par l’Etat lorsque de nouvelles prestations sont
 fournies sur une ligne de transports publics existante.
 Art. 41
+
 Communautés régionales
+
 1 L’Etat peut accorder une contribution financière pour l’exploitation d’une
+
 ligne par une entreprise de transports mandatée par une communauté
 régionale, à la condition que le mandat permette la réalisation des objectifs
 du plan régional.
@@ -499,8 +529,11 @@ tarifaires intercantonales.
 2 Cette contribution ne peut pas dépasser 30 % des coûts mis à la charge
 des communes fribourgeoises desservies.
 Art. 43
+
 Transport de personnes handicapées
+
 1 Le Conseil d’Etat peut prévoir l’octroi de contributions financières à des
+
 institutions dont le but est le transport de personnes handicapées pour
 l’acquisition de véhicules spéciaux.
 2 Le règlement d’exécution fixe les conditions et le montant de l’aide.
@@ -508,10 +541,12 @@ CHAPITRE CINQUIÈME
 Voies de droit
 Art. 44
 Décisions sujettes à recours
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 L’article 22 al. 2 est réservé.
+1
+
 CHAPITRE SIXIÈME
 Planification et acquisitions de terrains
 Art. 45
