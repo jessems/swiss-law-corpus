@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Verordnung vom 26. Januar 1972 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV)"
 short: "AZGV"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ des öffentlichen Verkehrs
 822.211
 
 (Verordnung zum Arbeitszeitgesetz, AZGV)1
-vom 26. Januar 1972 (Stand am 1. Dezember 2008)
+vom 26. Januar 1972 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 23 des Bundesgesetzes vom 8. Oktober 19712
-über die Arbeit in Unternehmen des öffentlichen Verkehrs (Gesetz, AZG)3
-sowie auf Artikel 131 des Bundesgesetzes vom 13. Juni 19114
+über die Arbeit in Unternehmen des öffentlichen Verkehrs (…3, AZG)4
+sowie auf Artikel 131 des Bundesgesetzes vom 13. Juni 19115
 über die Kranken- und Unfallversicherung,
 verordnet:
 
@@ -35,9 +35,9 @@ Unternehmen
 
 einer eidgenössischen Konzession Normal- und Schmalspurbahnen, Zahnradbahnen,
 Strassenbahnen oder Standseilbahnen betreiben.
-2 Als konzessionierte Automobilunternehmen mit öffentlichem Linienverkehr gelten
+2 Als konzessionierte Automobilunternehmen gelten Unternehmen, die auf Grund
 
-Unternehmen, die auf Grund einer eidgenössischen Konzession auf einer festgelegten Strecke mit Strassenfahrzeugen fahrplanmässige Fahrten ausführen (Konzession I).
+einer Personenbeförderungskonzession Fahrten mit Strassenfahrzeugen ausführen.6
 3 Als konzessionierte Luftseilbahnunternehmen gelten Unternehmen, die auf Grund
 
 einer eidgenössischen Konzession eine Luftseilbahn betreiben. Als Luftseilbahnen
@@ -51,14 +51,20 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 2
 SR 822.21
 3
+Ausdruck gestrichen durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform
+2), mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
+4
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
-4
+5
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249
 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114,
 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511.
 AS 1995 1328 Anhang Ziff. 1]. Siehe heute Art. 83 des BG vom 20. März 1981 über
 die Unfallversicherung (SR 832.20).
+6
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+n Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 1
 
@@ -69,7 +75,7 @@ Arbeitnehmerschutz
 
 Nebenbetriebe
 
-1 Dem Gesetz sind folgende Nebenbetriebe unterstellt:
+1 Dem AZG7 sind folgende Nebenbetriebe unterstellt:
 
 a.
 
@@ -85,8 +91,7 @@ Ambulante Verpflegungsdienste in Zügen;
 
 d.
 
-Skilifte, die von einem dem Gesetz unterstellten Unternehmen betrieben
-werden.
+Skilifte, die von einem dem AZG unterstellten Unternehmen betrieben werden.
 
 2 Wo in dieser Verordnung von Unternehmen die Rede ist, sind darunter auch die
 
@@ -105,38 +110,49 @@ sonen, die zur Ausbildung im Unternehmen tätig sind.
 
 Dienstverhältnisses die Arbeit weder ganz noch teilweise durch Dritte verrichten
 lassen dürfen.
-4 Ein Arbeitnehmer ist nur in geringem Ausmass nach Artikel 2 Absatz 3 des Geset-
+4 Ein Arbeitnehmer ist nur in geringem Ausmass nach Artikel 2 Absatz 3 AZG
 
-zes beschäftigt, wenn seine tägliche Arbeitszeit im Durchschnitt von 28 Tagen
-höchstens drei Stunden beträgt. Für solche Arbeitnehmer gelten die Vorschriften des
-Gesetzes sinngemäss.
-5 Die Anwendbarkeit des Gesetzes auf Arbeitnehmer, die im Auftrag eines Dritten in
+beschäftigt, wenn seine tägliche Arbeitszeit im Durchschnitt von 28 Tagen höchstens drei Stunden beträgt. Für solche Arbeitnehmer gelten die Vorschriften des AZG
+sinngemäss.
+5 Die Anwendbarkeit des AZG auf Arbeitnehmer, die im Auftrag eines Dritten in
 
 einem Unternehmen arbeiten, ist durch die in Artikel 27 genannten Aufsichtsbehörden zu ordnen.
 Art. 4
 
 Private Hilfskräfte
 
-1 Das Gesetz ist unter Vorbehalt der in den Artikeln 5 ff. dieser Verordnung genann-
+1 Das AZG ist unter Vorbehalt der in den Artikeln 5 ff. dieser Verordnung genannten
 
-ten Ausnahmen anwendbar auf private Hilfskräfte, die von Posthaltern, Postagenturinhabern sowie von Eil- und Telegrammzustellern beschäftigt werden.
+Ausnahmen anwendbar auf private Hilfskräfte, die von Postagenturen beschäftigt
+werden.8
 2 Die in den Artikeln 5 ff. genannten Ausnahmen sind mit den privaten Hilfskräften
 
 zu vereinbaren und von der Aufsichtsbehörde im voraus zu genehmigen.
-3 Die Vorschriften in Artikel 7 Absätze 2 und 3 des Gesetzes sind auf private Hilfs-
+3 Die Vorschriften in Artikel 7 Absätze 2 und 3 AZG sind auf private Hilfskräfte, die
 
-kräfte, die von Eil- und Telegrammzustellern beschäftigt werden, nicht anwendbar.
-4 Das Gesetz ist nicht anwendbar auf Familienangehörige und Ablöser von Posthal-
+von Postagenturen beschäftigt werden, nicht anwendbar.9
+7
 
-tern, Postagenturinhabern sowie von Eil- und Telegrammzustellern. Ebenso ist es
-nicht anwendbar auf Verwandte, die mit Posthaltern, Postagenturinhabern sowie Eilund Telegrammzustellern im gleichen Haushalt leben.
+8
+9
 
 2
+
+Ausdruck gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Anpassung wurde im ganzen Erlass
+berücksichtigt.
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 822.211
 
 Arbeitszeit – V
 
+4 Das AZG ist nicht anwendbar auf Familienangehörige und Ablöser von Postagen-
+
+turinhabern. Ebenso ist es nicht anwendbar auf Verwandte, die mit Postagenturinhabern im gleichen Haushalt leben.10
 Art. 5
 
 Betriebs- und Verwaltungsdienst
@@ -145,7 +161,7 @@ Betriebs- und Verwaltungsdienst
 2 Zum Betriebsdienst gehören die Dienststellen eines Unternehmens, denen insbe-
 
 sondere obliegen:
-a.5 –
+a.11 –
 –
 –
 –
@@ -162,10 +178,11 @@ Abwicklung des Geldverkehrs;
 Nachrichtenübermittlung in allen Formen;
 Reinigungsarbeiten;
 
-b.6 Bau und Unterhalt der Anlagen, Einrichtungen, Fahrzeuge und Komponenten, die von den Dienststellen, welche die Leistungen nach Buchstabe a
+b.12 Bau und Unterhalt der Anlagen, Einrichtungen, Fahrzeuge und Komponenten, die von den Dienststellen, welche die Leistungen nach Buchstabe a
 erbringen, verwendet werden;
-c.7 Erzeugung, Umwandlung, Steuerung und Übertragung von Energie in den
-eigenen Elektrizitätswerken, Unterwerken und Umformerstationen des Unternehmens;
+c.13 Erzeugung, Umwandlung, Steuerung und Übertragung von Energie in den
+eigenen Elektrizitätswerken, Unterwerken und Umformerstationen des
+Unternehmens;
 d.
 
 Dienstleistungen in Nebenbetrieben gemäss Artikel 2.
@@ -181,7 +198,28 @@ Arbeitszeit
 
 1 Als Arbeitszeit gilt die Zeit, während der ein Arbeitnehmer im Sinne von Artikel 4
 
-Absätze 1 und 2 des Gesetzes beim Unternehmen beschäftigt ist.
+Absätze 1 und 2 AZG beim Unternehmen beschäftigt ist.
+
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
+
+3
+
+822.211
+
+Arbeitnehmerschutz
+
 2 Ausserdem werden als Arbeitszeit angerechnet:
 
 a.
@@ -190,78 +228,48 @@ Reisezeiten ohne Arbeitsleistung;
 
 b.
 
-Pausenanteile nach Artikel 7 Absatz 3 des Gesetzes;
+Pausenanteile nach Artikel 7 Absatz 3 AZG;
 
-c.8 der Zeitzuschlag nach Artikel 4bis des Gesetzes von mindestens:
-
-5
-6
-7
-8
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2918).
-
-3
-
-822.211
-
-Arbeitnehmerschutz
-
-–
-–
-
-10 Prozent für den Dienst zwischen 22 und 24 Uhr;
-30 Prozent für den Dienst zwischen 24 und 4 Uhr sowie zwischen 4 und
+c.14 der Zeitzuschlag nach Artikel 4bis AZG von mindestens:
+– 10 Prozent für den Dienst zwischen 22 und 24 Uhr;
+– 30 Prozent für den Dienst zwischen 24 und 4 Uhr sowie zwischen 4 und
 5 Uhr, wenn der Arbeitnehmer den Dienst vor 4 Uhr angetreten hat;
-40 Prozent statt 30 Prozent ab Beginn des Kalenderjahres, in dem der
+– 40 Prozent statt 30 Prozent ab Beginn des Kalenderjahres, in dem der
 Arbeitnehmer das 55. Altersjahr vollendet;
-
-–
-
-d.9 bei Interventionszentren für den Einsatz von Lösch- und Rettungszügen: die
+d.15 bei Interventionszentren für den Einsatz von Lösch- und Rettungszügen: die
 Anwesenheitszeiten ohne Arbeitsleistung, wenn dafür eine schriftliche Vereinbarung zwischen dem Unternehmen und den Arbeitnehmern oder deren
 Vertreter vorliegt. Die Vereinbarung muss eine Angabe zum Umfang der als
-Arbeitszeit anzurechnenden Anwesenheitszeit ohne Arbeitsleistung enthalten.10
+Arbeitszeit anzurechnenden Anwesenheitszeit ohne Arbeitsleistung enthalten.16
 2bis Das Unternehmen vereinbart mit den Arbeitnehmern oder ihren Vertretern, wie
 die Arbeitszeit aus dem Zeitzuschlag nach Absatz 2 Buchstabe c ausgeglichen
-wird.11
+wird.17
 3 Dienstfreie Tage, die dem Arbeitnehmer zu gewähren sind, damit die Bestimmun-
 
 gen über die Arbeitszeit eingehalten werden, sind in dieser Verordnung als Ausgleichstage bezeichnet. Ausgleichstage sind in der Regel zusammen mit Ruhetagen
 zuzuteilen. Der Ausgleichstag umfasst mindestens 24 aufeinanderfolgende Stunden.
 Abweichungen können zwischen der Unternehmung und den Arbeitnehmern oder
-ihren Vertretern vereinbart werden.12
+ihren Vertretern vereinbart werden.18
 4 Sofern es die betrieblichen Verhältnisse erlauben, ist die Fünftagewoche einzuhal-
 
 ten. In den übrigen Fällen sollen Ausgleichstage soweit möglich so zugeteilt werden,
-dass eine gegenüber der Fünftagewoche gleichwertige Lösung erreicht wird.13
-5 Die Höchstarbeitszeit nach Artikel 4 Absatz 3 des Gesetzes kann in Ausnahmefäl-
+dass eine gegenüber der Fünftagewoche gleichwertige Lösung erreicht wird.19
+5 Die Höchstarbeitszeit nach Artikel 4 Absatz 3 AZG kann in Ausnahmefällen und
 
-len und sofern betrieblich notwendig um Reisezeit ohne Arbeitsleistung, jedoch
-höchstens um 40 Minuten überschritten werden.14
-6 Wird infolge Anrechnung von Reisezeiten ohne Arbeitsleistung die Höchstarbeits-
+sofern betrieblich notwendig um Reisezeit ohne Arbeitsleistung, jedoch höchstens
+um 40 Minuten überschritten werden.20
 
-zeit überschritten, so richtet sich der Ausgleich nach Artikel 5 Absatz 2 des Gesetzes.15
-7 Zur Bewältigung des Sommersaisonverkehrs vom 1. Mai bis zum 31. Oktober
-
-können Schifffahrtsunternehmen und Arbeitnehmervertreter schriftliche Vereinbarungen abschliessen, wonach die Höchstarbeitszeit nach Artikel 4 Absatz 3 des
-9
-10
-11
-12
-13
 14
 15
+16
+17
+18
+19
+20
 
 4
 
+Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2918).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
@@ -274,18 +282,28 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
-Eingefügt durch Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
 
 822.211
 
 Arbeitszeit – V
 
-Gesetzes innerhalb einer einzelnen Dienstschicht um höchstens drei Stunden überschritten werden darf. Innerhalb von sieben aufeinander folgenden Arbeitstagen darf
-die Höchstarbeitszeit 72 Stunden jedoch nicht überschreiten.16
+5bis Bei Unternehmen nach Artikel 1 Absatz 1 Buchstaben a–c sowie f AZG kann für
+angeordnete Aus- oder Weiterbildungstage die tägliche Höchstarbeitszeit nach
+Artikel 4 Absatz 3 AZG um höchstens zwei Stunden Reisezeit ohne Arbeitsleistung
+überschritten werden.21
+6 Wird infolge Anrechnung von Reisezeiten ohne Arbeitsleistung die Höchstarbeits-
+
+zeit überschritten, so richtet sich der Ausgleich nach Artikel 5 Absatz 2 AZG.22
+7 Zur Bewältigung des Sommersaisonverkehrs vom 1. Mai bis zum 31. Oktober
+
+können Schifffahrtsunternehmen und Arbeitnehmervertreter schriftliche Vereinbarungen abschliessen, wonach die Höchstarbeitszeit nach Artikel 4 Absatz 3 AZG
+innerhalb einer einzelnen Dienstschicht um höchstens drei Stunden überschritten
+werden darf. Innerhalb von sieben aufeinander folgenden Arbeitstagen darf die
+Höchstarbeitszeit 72 Stunden jedoch nicht überschreiten.23
 8 Bei Interventionszentren für den Einsatz von Lösch- und Rettungszügen kann die
 
-Höchstarbeitszeit nach Artikel 4 Absatz 3 des Gesetzes um die anrechenbare Arbeitszeit nach Absatz 2 Buchstabe d überschritten werden.17
+Höchstarbeitszeit nach Artikel 4 Absatz 3 AZG um die anrechenbare Arbeitszeit
+nach Absatz 2 Buchstabe d überschritten werden.24
 9 Die Dienste werden wie folgt eingeteilt:
 
 a.
@@ -304,89 +322,64 @@ Spätdienst: Dienst, der zwischen 20 Uhr und 24 Uhr endet;
 d.
 
 Nachtdienst: Dienst, der ganz oder teilweise in den Zeitraum fällt, der um
-24 Uhr beginnt und um 4 Uhr endet.18
+24 Uhr beginnt und um 4 Uhr endet.25
 
-Art. 7
+Art. 726
 
 Durchschnittliche tägliche Arbeitszeit
 
-1 Die durchschnittliche tägliche Arbeitszeit gemäss Artikel 4 Absätze 1 und 2 des
+1 Die durchschnittliche tägliche Arbeitszeit nach Artikel 4 Absätze 1 und 2 AZG
 
-Gesetzes wird errechnet, indem die in einem Abschnitt von 28 Tagen oder in einem
-geschlossenen Tourenablauf geleistete Arbeitszeit zusammengezählt und durch die
-Zahl der Arbeitstage geteilt wird. Werden zur Erreichung des vorgeschriebenen
-Durchschnittes Ausgleichstage eingeteilt, so zählen diese nicht als Ruhe-, sondern
-als Arbeitstage.
-2 In Unternehmen mit starkem Saisonverkehr kann die durchschnittliche tägliche
+wird errechnet, indem die in einem Abschnitt von 365 Tagen geleistete Arbeitszeit
+zusammengezählt und durch die Zahl der Arbeitstage geteilt wird. Werden zur
+Erreichung des vorgeschriebenen Durchschnitts Ausgleichstage eingeteilt, so zählen
+diese nicht als Ruhe-, sondern als Arbeitstage.
+2 Die Ausgestaltung der unterjährigen Arbeitszeit muss vom Unternehmen mit den
 
-Arbeitszeit gemäss Artikel 4 Absätze 1 und 2 des Gesetzes während höchstens sechs
-Monaten im Jahr um eine Stunde verlängert werden, doch ist sie im Jahresdurchschnitt einzuhalten.
-3 Die durchschnittliche tägliche Arbeitszeit für Unternehmen mit gesamtarbeitsver-
+Arbeitnehmern oder ihren Vertretern schriftlich vereinbart werden. Im Stundenlohn
+beschäftigte Arbeitnehmer können davon ausgenommen werden.
 
-traglich geregelter Jahresarbeitszeit und für Schifffahrtsunternehmen kann im Jahresdurchschnitt 7 Stunden betragen.19
-4 Die tägliche Arbeitszeit der privaten Hilfskräfte, die von Posthaltern, Postagentu-
+21
+22
+23
+24
+25
+26
 
-rinhabern sowie von Eil- und Telegrammzustellern beschäftigt werden, kann im
-Durchschnitt von 28 Tagen bis auf 8 Stunden verlängert werden, doch darf sie im
-Jahresdurchschnitt 7 Stunden nicht überschreiten.20 Wo besondere Verhältnisse vorliegen, kann die in Absatz 2 vorgesehene Verlängerung der Arbeitszeit um eine
-Stunde zusätzlich beansprucht werden.
-
-16
-17
-18
-19
-20
-
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
+Eingefügt durch Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
+(AS 1987 738).
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 5
 
 822.211
+Art. 8
 
 Arbeitnehmerschutz
 
-5 Die tägliche Arbeitszeit der Motorfahrzeugführer, die in einem konzessionierten
-
-Automobilunternehmen mit öffentlichem Linienverkehr (ohne Nah- und Vorortsverkehrsbetriebe) oder einem Unternehmen nach Artikel 1 Absatz 1 Buchstabe f des
-Gesetzes beschäftigt werden, kann im Durchschnitt von 28 Tagen bis auf 8 Stunden
-verlängert werden, doch darf sie im Jahresdurchschnitt 7 Stunden nicht überschreiten.21
-6 Die tägliche Arbeitszeit der Arbeitnehmer der Zahnradbahnen mit ausgesprochen
-
-touristischem Charakter, der Standseilbahnen, Luftseilbahnen und Skilifte kann im
-Durchschnitt von 28 Tagen bis auf 8 Stunden verlängert werden, doch darf sie im
-Jahresdurchschnitt 7 Stunden nicht überschreiten. Wo besondere Verhältnisse vorliegen, kann die in Absatz 2 vorgesehene Verlängerung der Arbeitszeit um eine
-Stunde zusätzlich beansprucht werden.22
-Art. 8
-
 Präsenzzeit
 
-1 Als Präsenzzeit gilt die Zeit, die am zugewiesenen Arbeitsplatz ohne Arbeitslei-
+1 Als Präsenzzeit gilt die Zeit, die am zugewiesenen Arbeitsplatz ohne Arbeitsleis-
 
-stung zugebracht werden muss.
+tung zugebracht werden muss.
 2 Es werden nur zusammenhängende Präsenzzeiten von wenigstens 30 Minuten und
 
 im Barrierenwärterdienst solche von wenigstens 20 Minuten berücksichtigt.
 3 Fallen Präsenzzeiten und Reisezeiten gemäss Artikel 6 Absatz 2 Buchstabe a in die
 
 gleiche Dienstschicht, kann die durchschnittliche tägliche Arbeitszeit insgesamt um
-höchstens 40 Minuten verlängert werden.23
-4 Die Zuteilung einer nach Artikel 4 Absatz 2 des Gesetzes verlängerten Arbeitszeit
+höchstens 40 Minuten verlängert werden.27
+4 Die Zuteilung einer nach Artikel 4 Absatz 2 AZG verlängerten Arbeitszeit ist in
 
-ist in folgenden Diensten zulässig:
-
-21
-22
-23
-
-6
-
+folgenden Diensten zulässig:
 a.
 
 bei Eisenbahnen
@@ -408,24 +401,14 @@ in allen Diensten
 
 d.
 
-bei Automobilunternehmen
+bei konzessionierten Automobilunternehmen28
 im Fahrdienst
 
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
-
-822.211
-
-Arbeitszeit – V
-
-e.24 bei Nebenbetrieben
+e.29 bei Nebenbetrieben
 im Dienst in Speisewagen
 im Verpflegungsdienst in Zügen
 in allen Diensten bei Skiliften.
-Art. 8a25
+Art. 8a30
 
 Pikettdienst
 
@@ -436,7 +419,29 @@ Störungen oder ähnliche Sonderereignisse sowie für damit verbundene Kontrollg
 2 Pikettdienst darf nur verlangt werden, wenn dies zwischen dem Unternehmen und
 
 den Arbeitnehmern oder ihren Vertretern schriftlich vereinbart worden ist.
-Art. 8b26
+27
+28
+
+29
+30
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
+(AS 1987 738).
+Ausdruck gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Anpassung wurde im ganzen Erlass
+berücksichtigt.
+Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2918).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+
+822.211
+
+Arbeitszeit – V
+
+Art. 8b31
 
 Einteilung zum Pikettdienst
 
@@ -470,25 +475,9 @@ beginnt jeweils am Montag.
 Einteilung der Pikettdienste nur mit deren Einverständnis vorgenommen werden.
 6 Ein Arbeitnehmer darf nicht an einem Ruhetag, während der Ruheschicht nach
 
-Artikel 10 Absatz 4 des Gesetzes oder an einem Tag, an dem er Nachtdienst leistet,
-zum Pikettdienst eingeteilt werden.
-24
-25
-26
-
-Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2918).
-Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 5093 5403).
-Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 5093 5403).
-
-7
-
-822.211
-Art. 8c27
-
-Arbeitnehmerschutz
+Artikel 10 Absatz 4 AZG oder an einem Tag, an dem er Nachtdienst leistet, zum
+Pikettdienst eingeteilt werden.
+Art. 8c32
 
 Arbeitszeit bei Pikettdienst
 
@@ -502,8 +491,23 @@ unaufschiebbaren Piketteinsatz ist eine ununterbrochene Arbeitszeit von mehr als
 fünf Stunden zulässig.
 3 Wird infolge Piketteinsätzen die Höchstarbeitszeit überschritten, so richtet sich der
 
-Ausgleich nach Artikel 5 Absatz 2 des Gesetzes.
-Art. 8d28
+Ausgleich nach Artikel 5 Absatz 2 AZG.
+
+31
+32
+
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+
+7
+
+822.211
+
+Arbeitnehmerschutz
+
+Art. 8d33
 
 Verhältnis zwischen Piketteinsatz und Dienstschicht oder Arbeitstag
 
@@ -512,7 +516,7 @@ Verhältnis zwischen Piketteinsatz und Dienstschicht oder Arbeitstag
 gehörend.
 2 Durch einen Piketteinsatz wird ein Ausgleichstag nicht zu einem Arbeitstag.
 
-Art. 8e29
+Art. 8e34
 
 Ruheschicht bei Pikettdienst
 
@@ -527,7 +531,7 @@ Art. 9
 
 auszugleichen. Das Unternehmen und der Arbeitnehmer vereinbaren den Zeitpunkt
 des Ausgleichs; sie können wenn nötig die Frist erstrecken. Kann der Ausgleich
-nicht innert der vereinbarten Frist erfolgen, so ist Barvergütung zu leisten.30
+nicht innert der vereinbarten Frist erfolgen, so ist Barvergütung zu leisten.35
 2 Die
 
 während eines Zeitabschnittes von 28 Tagen geleistete Überzeitarbeit ist
@@ -536,14 +540,26 @@ zusammenzuzählen und dann gemäss Absatz 1 auszugleichen. Bei geringfügiger
 Unternehmen und den Arbeitnehmern oder deren Vertretern eine andere Form des
 Ausgleichs vereinbart werden.
 
-3 Die Barvergütung wird auf Grund des Stundenlohnes mit einem Zuschlag von we-
+3 Die Barvergütung wird auf Grund des Stundenlohnes mit einem Zuschlag von
 
-nigstens 25 Prozent berechnet.
+wenigstens 25 Prozent berechnet.
+4 Der Stundenlohn ist auf Grund von 300 Arbeitstagen zu 7 Stunden zu berechnen.36
+5 Den privaten Hilfskräften, die von Postagenturinhabern beschäftigt werden, dürfen
 
-27
-28
-29
-30
+im Kalenderjahr höchstens 300 Stunden Überzeitarbeit durch Geldleistungen abgegolten werden.37
+6 Motorfahrzeugführern,
+
+die in einem konzessionierten Automobilunternehmen
+(ohne Nah- und Vorortsverkehrsbetriebe) oder einem Unternehmen nach Artikel 1
+Absatz 1 Buchstabe f AZG beschäftigt werden, dürfen im Kalenderjahr höchstens
+300 Stunden Überzeitarbeit durch Geldleistungen abgegolten werden.38
+
+33
+34
+35
+36
+37
+38
 
 8
 
@@ -551,36 +567,31 @@ Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
-Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 5093 5403).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
+Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
+(AS 1987 738).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 822.211
 
 Arbeitszeit – V
 
-4 Der Stundenlohn ist auf Grund von 300 Arbeitstagen zu 7 Stunden zu berechnen.31
-5 Den privaten Hilfskräften, die von Posthaltern, Postagenturinhabern sowie von Eil-
-
-und Telegrammzustellern beschäftigt werden, dürfen im Kalenderjahr höchstens
-300 Stunden Überzeitarbeit durch Geldleistungen abgegolten werden.
-6 Motorfahrzeugführern, die in einem konzessionierten Automobilunternehmen mit
-
-öffentlichem Linienverkehr (ohne Nah- und Vorortsverkehrsbetriebe) oder einem
-Unternehmen nach Artikel 1 Absatz 1 Buchstabe f des Gesetzes beschäftigt werden,
-dürfen im Kalenderjahr höchstens 300 Stunden Überzeitarbeit durch Geldleistungen
-abgegolten werden.
 Art. 10
 
 Dienstschicht
 
-1 Ausgleichstage, die zur Erreichung der vorgeschriebenen durchschnittlichen Ar-
+1 Ausgleichstage,
 
-beitszeit gewährt werden, sind bei der Berechnung der durchschnittlichen Dienstschicht nicht mitzuzählen.
+die zur Erreichung der vorgeschriebenen durchschnittlichen
+Arbeitszeit gewährt werden, sind bei der Berechnung der durchschnittlichen Dienstschicht nicht mitzuzählen.
+
 2 Die Dienstschicht kann mit Zustimmung der beteiligten Arbeitnehmer oder deren
 
-Vertreter ausnahmsweise bis auf 15 Stunden ausgedehnt werden:32
+Vertreter ausnahmsweise bis auf 15 Stunden ausgedehnt werden:39
 a.
 
 wegen Personalmangels als Folge von Militär- oder Zivilschutzdienst,
@@ -592,22 +603,15 @@ zur Bewältigung ausserordentlicher und vorübergehender Aufgaben;
 
 c.
 
-…33
+…40
 
 2bis Bei Schifffahrtsunternehmen kann die Dienstschicht auf 15 Stunden ausgedehnt
-
 werden, wenn dies für die Bewältigung des Sommersaisonverkehrs vom 1. Mai bis
 zum 31. Oktober nötig ist und wenn dafür eine schriftliche Vereinbarung zwischen
-dem Unternehmen und den Arbeitnehmervertretern vorliegt.34
-3 In den nachstehenden Fällen darf die Dienstschicht im Durchschnitt von 28 Tagen
+dem Unternehmen und den Arbeitnehmervertretern vorliegt.41
+3 In den nachstehenden Fällen kann die Dienstschicht mit Zustimmung der beteilig-
 
-13 Stunden nicht überschreiten und an einzelnen Tagen höchstens 14 Stunden betragen:
-
-31
-32
-33
-34
-
+ten Arbeitnehmer oder ihrer Vertreter ausgedehnt werden, sofern sie im Durchschnitt von 28 Tagen 13 Stunden nicht überschreitet und an einzelnen Tagen höchstens 14 Stunden beträgt:42
 a.
 
 auf einzelnen Linien von Unternehmen, deren ordentliche tägliche Betriebsdauer mehr als 12, aber höchstens 14 Stunden beträgt;
@@ -619,18 +623,35 @@ bei Nah- und Vorortsverkehrsbetrieben für die Bewältigung des Morgenund Abends
 c.
 
 bei Kleinbetrieben für die Aufrechterhaltung unentbehrlicher Morgen und
-Abendverbindungen. Als Kleinbetriebe gelten Unternehmen, die im öffentlichen Linienverkehr nicht mehr als drei Jahresarbeitskräfte für den Fahrdienst
-benötigen;
+Abendverbindungen. Als Kleinbetriebe gelten Unternehmen, die im öffentlichen Linienverkehr nicht mehr als drei Jahresarbeitskräfte für den Fahrdienst benötigen;
 
-d.
+d.43 für Arbeitnehmer in Postagenturen, zur Sicherstellung der Zufuhr der Postsachen am Morgen und der Abfuhr am Abend mit dem gleichen Personal,
+sofern die Fahrplangestaltung dazu zwingt.
+e.
 
-für Arbeitnehmer in Postbüros und Postagenturen sowie von Eil- und Telegrammzustellern, zur Sicherstellung der Zufuhr der Postsachen am Morgen
+…44
 
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
+4 Unternehmen mit Früh-, Mittel-, Spät- und Nachtdienstschichten haben unter den
+
+Arbeitnehmern für einen angemessenen Wechsel der Schichten zu sorgen. Diese
+Bestimmung findet keine Anwendung auf Arbeitnehmer, die nur für Nachtarbeit
+angestellt sind.
+39
+40
+41
+42
+43
+44
+
 Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Aufgehoben durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
 
 9
 
@@ -638,27 +659,16 @@ Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 Arbeitnehmerschutz
 
-und der Abfuhr am Abend mit dem gleichen Personal, sofern die Fahrplangestaltung dazu zwingt;
-e.
-
-mit Zustimmung der beteiligten Arbeitnehmer oder ihrer Vertreter.
-
-4 Unternehmen mit Früh-, Mittel-, Spät- und Nachtdienstschichten haben unter den
-
-Arbeitnehmern für einen angemessenen Wechsel der Schichten zu sorgen. Diese
-Bestimmung findet keine Anwendung auf Arbeitnehmer, die nur für Nachtarbeit
-angestellt sind.
 5 Die anrechenbare Arbeitszeit nach Artikel 6 Absatz 2 Buchstaben b, c und d sind
 
-bei der Berechnung der Dienstschicht nicht anzurechnen.35
+bei der Berechnung der Dienstschicht nicht anzurechnen.45
 Art. 11
 
 Pausen
 
-1 Eine Verkürzung der Pausen gemäss Artikel 7 Absatz 1 des Gesetzes auf weniger
+1 Eine Verkürzung der Pausen gemäss Artikel 7 Absatz 1 AZG auf weniger als eine
 
-als eine Stunde kann zwischen den Unternehmen und den Arbeitnehmern oder deren
-Vertretern vereinbart werden.
+Stunde kann zwischen den Unternehmen und den Arbeitnehmern oder deren Vertretern vereinbart werden.
 2 Der Arbeitnehmer soll seine Mahlzeiten wenn möglich zur ortsüblichen Zeit und
 
 zu Hause einnehmen können. Auf Wunsch der Arbeitnehmer oder ihrer Vertreter
@@ -666,60 +676,77 @@ sind Pausen am Wohnort um die Mittagszeit wenn möglich auf mehr als eine Stunde
 zu verlängern.
 3 Zwischen 23 und 5 Uhr darf mit Ausnahme der Pause gemäss Artikel 7 Absatz 1
 
-des Gesetzes oder zum Zwecke der Übernachtung ohne Zustimmung der Arbeitnehmer oder ihrer Vertreter keine Pause eingeteilt werden.
-4 Ununterbrochene Arbeitszeit von mehr als fünf Stunden ist wenn möglich zu ver-
+AZG oder zum Zwecke der Übernachtung ohne Zustimmung der Arbeitnehmer oder
+ihrer Vertreter keine Pause eingeteilt werden.
+4 Die ununterbrochene Arbeitszeit darf fünf Stunden nicht überschreiten. Vorbehal-
 
-meiden. Vorbehalten bleibt Artikel 7 Absatz 4 des Gesetzes.
+ten bleibt Artikel 7 Absatz 4 AZG. Einmal zwischen zwei dienstfreien Tagen kann
+die maximale ununterbrochene Arbeitszeit um bis zu zehn Minuten überschritten
+werden. In Fällen von höherer Gewalt oder bei Betriebsstörungen darf die ununterbrochene Arbeitszeit fünf Stunden überschreiten.46
+4bis Bei Schifffahrtsunternehmen kann mit Zustimmung der beteiligten Arbeitnehmer
+oder deren Vertreter die ununterbrochene Arbeitszeit von höchstens fünf Stunden
+um bis zu 30 Minuten überschritten werden.47
 5 Schifffahrtsunternehmen dürfen innerhalb einer Dienstschicht an Bord im Einver-
 
 nehmen mit den Arbeitnehmern oder ihren Vertretern zur Einnahme der Hauptmahlzeiten Pausen von wenigstens 30 Minuten und gesamthaft höchstens einer Stunde
 zuteilen.
-6 Aussergewöhnliche Verhältnisse im Sinne von Artikel 7 Absatz 2 des Gesetzes, die
+6 Aussergewöhnliche Verhältnisse im Sinne von Artikel 7 Absatz 2 AZG, die zur
 
-zur Einteilung von vier Pausen Anlass geben können, liegen vor:
+Einteilung von vier Pausen Anlass geben können, liegen vor:
 
-35
+45
+46
+47
 
 10
 
 a.
 
 im Fahrdienst der Zahnradbahnen mit ausgesprochen touristischem Charakter, der Standseilbahnen, Luftseilbahnen, Skilifte, Schifffahrtsunternehmen
-und Automobilunternehmen mit öffentlichem Linienverkehr (ohne Nah- und
-Vorortsverkehrsbetriebe), wenn die Fahrplangestaltung dazu zwingt;
+und konzessionierten Automobilunternehmen (ohne Nah- und Vorortsverkehrsbetriebe), wenn die Fahrplangestaltung dazu zwingt;
 
 b.
 
 bei kleinen Dienststellen der Eisenbahnunternehmen mit geringem Verkehrsaufkommen zur Aufrechterhaltung des Morgen- und Abendverkehrs mit
 dem gleichen Personal, wenn fahrplanbedingte, ausgedehnte Besetzungszeiten dazu zwingen;
 
-c.
-
-im Barrierenwärterdienst, wenn fahrplanbedingte, ausgedehnte Besetzungszeiten dazu zwingen.
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
 
 822.211
 
 Arbeitszeit – V
 
-7 Als Dienstort im Sinne von Artikel 7 Absatz 3 des Gesetzes gilt der Ort, der dem
+c.
 
-Arbeitnehmer vom Unternehmen angewiesen wird. In Gemeinden mit mehreren,
-auseinanderliegenden Dienststellen sowie im Baudienst ist der Dienstort vom Unternehmen im Einvernehmen mit den Arbeitnehmern oder ihren Vertretern näher zu
-umschreiben.
-8 Sofern die Voraussetzungen von Artikel 7 Absatz 4 des Gesetzes erfüllt sind, kann
+im Barrierenwärterdienst, wenn fahrplanbedingte, ausgedehnte Besetzungszeiten dazu zwingen.
 
-für die Einnahme einer Zwischenverpflegung auf Wunsch der Arbeitnehmer oder
-ihrer Vertreter eine Arbeitsunterbrechung von mehr als 20 Minuten eingeräumt werden. Dabei gelten wenigstens 20 Minuten dieser Arbeitsunterbrechung als Arbeitszeit. Diese Bestimmung ist auch anwendbar, wenn aus betrieblichen Gründen Arbeitsunterbrechungen von mehr als 20 Minuten zugeteilt werden müssen, sofern die
+7 Als Dienstort im Sinne von Artikel 7 Absatz 3 AZG gilt der Ort, der dem Arbeit-
+
+nehmer vom Unternehmen zugewiesen wird. Bei mehreren auseinanderliegenden
+Dienststellen muss das Unternehmen eine Dienststelle als Dienstort bezeichnen. Für
+Unternehmen mit gesamtarbeitsvertraglich oder öffentlich-rechtlich geregelten
+Anstellungsverhältnissen kann zwischen dem Unternehmen und den Arbeitnehmervertretern vereinbart werden, dass der Dienstort mehrere Dienststellen umfasst.48
+8 Sofern die Voraussetzungen von Artikel 7 Absatz 4 AZG erfüllt sind, kann für die
+
+Einnahme einer Zwischenverpflegung auf Wunsch der Arbeitnehmer oder ihrer
+Vertreter eine Arbeitsunterbrechung von mehr als 20 Minuten eingeräumt werden.
+Dabei gelten wenigstens 20 Minuten dieser Arbeitsunterbrechung als Arbeitszeit.
+Diese Bestimmung ist auch anwendbar, wenn aus betrieblichen Gründen Arbeitsunterbrechungen von mehr als 20 Minuten zugeteilt werden müssen, sofern die
 Pause nicht wenigstens eine Stunde beträgt.
 Art. 12
 
 Ruheschicht
 
-1 Ausgleichstage, die zur Erreichung der vorgeschriebenen durchschnittlichen Ar-
+1 Ausgleichstage,
 
-beitszeit gewährt werden, sind bei der Berechnung der durchschnittlichen Ruheschicht nicht mitzuzählen.
+die zur Erreichung der vorgeschriebenen durchschnittlichen
+Arbeitszeit gewährt werden, sind bei der Berechnung der durchschnittlichen Ruheschicht nicht mitzuzählen.
+
 2 Die Ruheschicht kann mit Zustimmung der beteiligten Arbeitnehmer oder ihrer
 
 Vertreter in folgenden Fällen bis auf neun Stunden verkürzt werden:
@@ -743,20 +770,20 @@ oder Unfall;
 
 d.
 
-zur Bewältigung ausserordentlicher und vorübergehender Aufgaben.36
+zur Bewältigung ausserordentlicher und vorübergehender Aufgaben.49
 
 2bis Bei Schifffahrtsunternehmen kann die Ruheschicht an einzelnen Tagen auf neun
+
 Stunden herabgesetzt werden, wenn dies für die Bewältigung des Sommersaisonverkehrs vom 1. Mai bis zum 31. Oktober nötig ist und wenn dafür eine schriftliche
 Vereinbarung zwischen dem Unternehmen und den Arbeitnehmervertretern vorliegt.
-Im Durchschnitt von fünf aufeinanderfolgenden Arbeitstagen muss die Ruheschicht
-aber mindestens zwölf Stunden betragen.37
 
-36
-37
+48
+49
 
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
 Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 11
 
@@ -764,10 +791,12 @@ Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 Arbeitnehmerschutz
 
+Im Durchschnitt von fünf aufeinanderfolgenden Arbeitstagen muss die Ruheschicht
+aber mindestens zwölf Stunden betragen.50
 2ter Im Baudienst kann die Ruheschicht ausserhalb der Übergänge nach Absatz 2
 
 Buchstabe a einmal in der Woche mit Zustimmung der beteiligten Arbeitnehmer
-oder ihrer Vertreter bis auf zehn Stunden gekürzt werden.38
+oder ihrer Vertreter bis auf zehn Stunden gekürzt werden.51
 3 Wird die Dienstschicht gemäss Artikel 10 Absatz 3 verlängert, so darf die Ruhe-
 
 schicht im Durchschnitt von 28 Tagen elf Stunden betragen und an einzelnen Tagen
@@ -778,8 +807,8 @@ Rahmen von Absatz 2 auf neun Stunden herabgesetzt werden, doch muss sie im
 Durchschnitt von 5 aufeinanderfolgenden Arbeitstagen mindestens zwölf Stunden
 betragen.
 5 Erfordern zwingende Gründe, wie höhere Gewalt oder Betriebsstörungen, eine
-Unterschreitung der in Artikel 8 Absatz 2 des Gesetzes festgelegten Mindestruheschicht um mehr als zehn Minuten, so ist ein Ausgleich innerhalb der nächsten drei
-Ruheschichten vorzunehmen.
+Unterschreitung der in Artikel 8 Absatz 2 AZG festgelegten Mindestruheschicht um
+mehr als zehn Minuten, so ist ein Ausgleich innerhalb der nächsten drei Ruheschichten vorzunehmen.
 
 Art. 13
 
@@ -789,7 +818,7 @@ Für Bauarbeiten und Bauunterhaltsarbeiten, die aus betrieblichen Gründen nur
 während der Nacht ausgeführt werden können, darf ausnahmsweise höchstens vier
 Wochen nacheinander Nachtarbeit zugeteilt werden, wobei dem Arbeitnehmer
 wöchentlich ein Ruhetag und ein Ausgleichstag zusammenhängend zu gewähren
-sind.39 Die Arbeitnehmer sind mindestens drei Wochen vor der ersten Nachtschicht
+sind.52 Die Arbeitnehmer sind mindestens drei Wochen vor der ersten Nachtschicht
 über Beginn und voraussehbares Ende der länger dauernden Nachtarbeit zu verständigen. Werden zwei oder mehr Wochen Nachtarbeit nacheinander zugeteilt, so darf
 der Arbeitnehmer während der folgenden 14 Tage keine Nachtarbeit leisten.
 Art. 14
@@ -799,21 +828,23 @@ Anspruch auf Ruhetage
 1 Für Arbeitnehmer, die nicht dauernd oder nicht während der ganzen Arbeitszeit
 
 von einem Unternehmen beschäftigt werden, richtet sich die Dauer der in Artikel 10
-Absatz 1 des Gesetzes vorgeschriebenen Ruhetage nach der durchschnittlichen täglichen Arbeitszeit.
-2 Die kantonalen Feiertage, die gemäss Artikel 10 Absatz 1 des Gesetzes als Sonntage gelten, sind von jedem Unternehmen im Einvernehmen mit den Arbeitnehmern
-oder ihren Vertretern generell festzulegen.
+Absatz 1 AZG vorgeschriebenen Ruhetage nach der durchschnittlichen täglichen
+Arbeitszeit.
+2 Die kantonalen Feiertage, die gemäss Artikel 10 Absatz 1 AZG als Sonntage
+
+gelten, sind von jedem Unternehmen im Einvernehmen mit den Arbeitnehmern oder
+ihren Vertretern generell festzulegen.
 3 In die Ferien fallende Sonntage und Feiertage gelten nicht als Ruhesonntage im
 
-Sinne von Artikel 10 Absätze 1 und 2 des Gesetzes.
-4 Erstreckt sich die Nachtarbeit in den Sonn- oder Feiertag hinein, so darf dieser Tag
+Sinne von Artikel 10 Absätze 1 und 2 AZG.
 
-nicht als Ruhesonntag angerechnet werden.
-
-38
-39
+50
+51
+52
 
 12
 
+Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
@@ -823,6 +854,9 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 
 Arbeitszeit – V
 
+4 Erstreckt sich die Nachtarbeit in den Sonn- oder Feiertag hinein, so darf dieser Tag
+
+nicht als Ruhesonntag angerechnet werden.
 5 Zuviel bezogene Ruhetage dürfen nur mit noch nicht bezogenen Ferien verrechnet
 
 werden, wenn der Arbeitnehmer freiwillig oder aus eigenem Verschulden aus dem
@@ -830,17 +864,22 @@ Unternehmen ausscheidet.
 6 Bei Abwesenheit des Arbeitnehmers infolge von Krankheit, Unfall, Militärdienst,
 
 Zivildienst, Zivilschutzdienst, Urlaub auf eigene Kosten und Diensteinstellung wird
-der Anspruch auf Ruhetage wie folgt herabgesetzt:40
-a.41 für je 7 Abwesenheitstage wird ein Ruhetag und für je 72 Abwesenheitstage
-im Kalenderjahr werden zwei weitere Ruhetage angerechnet, oder
+der Anspruch auf Ruhetage wie folgt herabgesetzt:
+a.
+
+für je 7 Abwesenheitstage wird ein Ruhetag und für je 72 Abwesenheitstage
+im Kalenderjahr werden 2 weitere Ruhetage angerechnet; oder
+
 b.
 
 die in die Dienstaussetzung fallenden Sonntage und die gemäss Artikel 10
-Absatz 1 des Gesetzes als Sonntage geltenden Feiertage zählen als bezogene
-Ruhetage.
-Die Herabsetzung des Ruhetagsanspruchs nach Buchstabe a oder b ist zwischen dem Unternehmen und den Arbeitnehmern oder deren Vertretern zu
-vereinbaren.
+Absatz 1 AZG als Sonntage geltenden Feiertage zählen als bezogene Ruhetage.53
 
+7 Die Herabsetzung des Ruhetagsanspruchs nach Absatz 6 Buchstabe a oder b ist
+zwischen dem Unternehmen und den Arbeitnehmern oder deren Vertretern zu vereinbaren.54
+8 Für Unternehmen mit gesamtarbeitsvertraglich oder öffentlich-rechtlich geregelten
+
+Anstellungsverhältnissen können zwischen dem Unternehmen und den Arbeitnehmervertretern andere Lösungen vereinbart werden, sofern diese Absatz 6 gleichwertig sind.55
 Art. 15
 
 Zuteilung der Ruhetage
@@ -851,32 +890,27 @@ teilen.
 2 Abstände von mehr als 14 Tagen zwischen Ruhetagen und von mehr als 21 Tagen
 
 zwischen Ruhesonntagen sind nicht gestattet. Anstatt des Abstandes von 21 Tagen
-zwischen Ruhesonntagen können bei städtischen Verkehrsbetrieben und Eisenbahnen mit touristischem Charakter, darunter auch diejenigen ohne Zahnrad, mit Zustimmung der Arbeitnehmer oder ihrer Vertreter im Zeitraum von 42 Tagen mindestens zwei Ruhesonntage zugeteilt werden.42
+zwischen Ruhesonntagen können bei städtischen Verkehrsbetrieben und Eisenbahnen mit touristischem Charakter, darunter auch diejenigen ohne Zahnrad, mit
+Zustimmung der Arbeitnehmer oder ihrer Vertreter im Zeitraum von 42 Tagen mindestens zwei Ruhesonntage zugeteilt werden.56
 3 Die Ruhetage sind im voraus in der Diensteinteilung zuzuteilen.
 4 Eheleuten,
 
 die im gleichen Unternehmen arbeiten, sind auf ihren Wunsch die
 Ruhesonntage und wenn möglich auch die übrigen Ruhetage gleichzeitig zu gewähren.
 
-5 In den Zeiten saisonbedingten starken Verkehrs dürfen Zahnradbahnen mit ausge-
+53
+54
+55
+56
 
-sprochen touristischem Charakter, Standseilbahnen, Luftseilbahnen, Skilifte und
-Automobilunternehmen mit öffentlichem Linienverkehr (ohne Nah- und Vorortsverkehrsbetriebe) ausnahmsweise die in Absatz 1 festgelegten Mindestzahlen unterschreiten, wobei im Kalendermonat mindestens drei Ruhetage zuzuteilen sind. In
-den Zeiten saisonbedingten starken Verkehrs dürfen diese Unternehmen sowie
-Schifffahrtsunternehmen zudem ausnahmsweise die in Absatz 2 vorgeschriebenen
-Abstände um sieben Tage verlängern.43
-40
-41
-42
-43
-
-Fassung gemäss Anhang 3 Ziff. 6 der Zivildienstverordnung vom 11. Sept. 1996
-(SR 824.01).
-Fassung gemäss Ziff. I der V vom 12. Aug. 1981, in Kraft seit 1. Jan. 1981
-(AS 1981 1122).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6077).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit
 1. Okt. 2004 (AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 13
 
@@ -884,13 +918,20 @@ Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 Arbeitnehmerschutz
 
+5 In den Zeiten saisonbedingten starken Verkehrs dürfen Zahnradbahnen mit ausge-
+
+sprochen touristischem Charakter, Standseilbahnen, Luftseilbahnen, Skilifte und
+konzessionierte Automobilunternehmen (ohne Nah- und Vorortsverkehrsbetriebe)
+ausnahmsweise die in Absatz 1 festgelegten Mindestzahlen unterschreiten, wobei im
+Kalendermonat mindestens drei Ruhetage zuzuteilen sind. In den Zeiten saisonbedingten starken Verkehrs dürfen diese Unternehmen sowie Schifffahrtsunternehmen zudem ausnahmsweise die in Absatz 2 vorgeschriebenen Abstände um sieben
+Tage verlängern.57
 6 Bei Eisenbahnunternehmen ist die Verlängerung des Abstandes zwischen Ruhe-
 
 sonntagen um sieben Tage mit Zustimmung der Arbeitnehmer oder ihrer Vertreter
 auch dann zulässig, wenn die Voraussetzungen von Absatz 5 nicht erfüllt sind.
-7 Zur Bewältigung von starkem Reiseverkehr darf für die in diesem Dienstzweig tä-
+7 Zur Bewältigung von starkem Reiseverkehr darf für die in diesem Dienstzweig
 
-tigen Arbeitnehmer der in Artikel 10 Absatz 2 des Gesetzes genannten Unternehmen
+tätigen Arbeitnehmer der in Artikel 10 Absatz 2 AZG genannten Unternehmen
 sowie für Arbeitnehmer der Nebenbetriebe die Zahl der Ruhesonntage bis auf 16, in
 ganz besonderen Fällen bis auf 12 herabgesetzt werden.
 Art. 16
@@ -918,13 +959,23 @@ die Zahl der Ruhetage ist im Verhältnis zur Dienstzeit herabzusetzen, oder
 
 b.
 
-es besteht Anspruch auf die Anzahl Ruhetage, die der Zahl der in die Dienstzeit fallenden Sonntage und der gemäss Artikel 10 Absatz 1 des Gesetzes als
-Sonntage geltenden Feiertage entspricht.
+es besteht Anspruch auf die Anzahl Ruhetage, die der Zahl der in die Dienstzeit fallenden Sonntage und der gemäss Artikel 10 Absatz 1 AZG als Sonntage geltenden Feiertage entspricht.
 Der Ruhetagsanspruch nach Buchstabe a oder b ist zwischen dem Unternehmen und den Arbeitnehmern oder deren Vertretern zu vereinbaren.
 
 2 Sind bei Dienstaustritt nach Absatz 1 zu viele Ruhetage bezogen, so darf kein
 
 Lohnabzug gemacht werden.
+
+57
+
+14
+
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+
+822.211
+
+Arbeitszeit – V
+
 Art. 18
 
 Fahrzeugführer
@@ -934,32 +985,16 @@ Fahrzeugführer
 als Wagenführer von Strassenbahnen darf 9 Stunden im Tag und 45 Stunden in der
 Woche nicht überschreiten. Werden in einer Woche sieben Arbeitstage eingeteilt, so
 kann der Dienst am Lenkrad bis auf 54 Stunden verlängert werden.
-2 Für Motorfahrzeugführer, die nach Artikel 11 Absatz 2 des Gesetzes beschäftigt
+2 …58
 
-werden, ist die nach der Bundesgesetzgebung über die Arbeits- und Ruhezeit der
-berufsmässigen Motorfahrzeugführer massgebende durchschnittliche tägliche Arbeitszeit von 8 Stunden für jede ganze oder angebrochene Stunde Tätigkeit im
-öffentlichen Linienverkehr um 10 Minuten herabzusetzen, höchstens aber auf die
-Arbeitszeit nach Artikel 4 Absatz 1 des Gesetzes.44 Artikel 4 Absatz 2 des Gesetzes
-44
-
-14
-
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
-(AS 1987 738).
-
-822.211
-
-Arbeitszeit – V
-
-ist nur im öffentlichen Linienverkehr und nur im Rahmen der Höchstarbeitszeit für
-berufsmässige Motorfahrzeugführer anwendbar.
 Art. 19
 
 Dienstpläne und Diensteinteilungen
 
-1 Für alle dem Gesetz unterstellten Dienste hat das Unternehmen einen Dienstplan
+1 Für alle dem AZG unterstellten Dienste hat das Unternehmen einen Dienstplan mit
 
-mit der graphischen Darstellung der täglichen Arbeitszeit nach Beilage A (Dienstplan) zu erstellen. Bei regelmässiger Arbeitszeit kann auf die graphische Darstellung
+der graphischen Darstellung der täglichen Arbeitszeit nach Beilage A (Dienstplan)
+zu erstellen. Bei regelmässiger Arbeitszeit kann auf die graphische Darstellung
 verzichtet werden. Der Dienstplan soll Angaben über die täglichen und die durchschnittlichen Arbeitszeiten, Dienst- und Ruheschichten sowie wenn möglich über die
 Orte, wo auswärtige Ruhezeiten zu verbringen sind, enthalten.
 2 Vor Beginn eines Kalenderjahres oder Fahrplanjahres ist bei jeder Dienststelle eine
@@ -1000,15 +1035,13 @@ Arbeits- und Ruhezeit im Verwaltungsdienst
 1 Für die Ordnung der Arbeits- und Ruhezeit der Arbeitnehmer im Verwaltungs-
 
 dienst sind die Vorschriften der Artikel 9–22 des Arbeitsgesetzes vom 13. März
-196445 sowie die entsprechenden Verordnungsbestimmungen sinngemäss anwendbar. Sind gemäss diesen Vorschriften Bewilligungen erforderlich, so werden sie von
-den in Artikel 27 genannten Aufsichtsbehörden erteilt.
-2 Die Arbeitszeit und die Überzeitarbeit werden nach den Vorschriften der Artikel 4
+196459 sowie die entsprechenden Verordnungsbestimmungen sinngemäss anwend-
 
-und 5 des Gesetzes sowie den entsprechenden Bestimmungen dieser Verordnung
-geregelt.
+58
+59
 
-45
-
+Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
 SR 822.11
 
 15
@@ -1017,6 +1050,12 @@ SR 822.11
 
 Arbeitnehmerschutz
 
+bar. Sind gemäss diesen Vorschriften Bewilligungen erforderlich, so werden sie von
+den in Artikel 27 genannten Aufsichtsbehörden erteilt.
+2 Die Arbeitszeit und die Überzeitarbeit werden nach den Vorschriften der Artikel 4
+
+und 5 AZG sowie den entsprechenden Bestimmungen dieser Verordnung geregelt.
+
 III. Ferien
 Art. 21
 
@@ -1024,8 +1063,9 @@ Ferienanspruch
 
 1 Für Arbeitnehmer, die nicht dauernd oder nicht während der ganzen Arbeitszeit
 
-von einem Unternehmen beschäftigt werden, richten sich die in Artikel 14 des
-Gesetzes und Absatz 2 hiernach vorgeschriebenen Ferien nach der durchschnittlichen täglichen Arbeitszeit.
+von einem Unternehmen beschäftigt werden, richten sich die in Artikel 14 AZG und
+Absatz 2 hiernach vorgeschriebenen Ferien nach der durchschnittlichen täglichen
+Arbeitszeit.
 2 Der Arbeitnehmer hat je Kalenderjahr Anspruch auf bezahlte Ferien von:
 
 a.
@@ -1034,13 +1074,11 @@ a.
 
 b.
 
-5 Wochen vom Beginn des Kalenderjahres, in dem er das 50. Altersjahr
-vollendet;
+5 Wochen vom Beginn des Kalenderjahres, in dem er das 50. Altersjahr vollendet;
 
 c.
 
-6 Wochen vom Beginn des Kalenderjahres, in dem er das 60. Altersjahr
-vollendet.46
+6 Wochen vom Beginn des Kalenderjahres, in dem er das 60. Altersjahr vollendet.60
 
 Art. 22
 
@@ -1059,17 +1097,12 @@ Abschnitten ist in der Regel unzulässig. Auf Wunsch des Arbeitnehmers kann auss
 Verhältnis zur Dienstzeit zu bemessen. Bei Dienstaustritt zu viel bezogene Ferientage dürfen nur mit noch nicht bezogenen Ruhetagen oder mit dem Lohn verrechnet
 werden, wenn der Arbeitnehmer aus eigenem Verschulden aus dem Unternehmen
 ausscheidet.
-4 Eheleuten, die im gleichen Unternehmen arbeiten, sind auf ihren Wunsch die Feri-
+4 Eheleuten,
 
-en wenn möglich gleichzeitig zu gewähren.
-Art. 23
+die im gleichen Unternehmen arbeiten, sind auf ihren Wunsch die
+Ferien wenn möglich gleichzeitig zu gewähren.
 
-Kürzung der Ferien
-
-Die Ferien sind im Verhältnis zur Dauer der Dienstabwesenheit zu kürzen, wenn der
-Arbeitnehmer während eines Kalenderjahres zusammen länger aussetzt als:
-
-46
+60
 
 16
 
@@ -1080,7 +1113,13 @@ Fassung gemäss Ziff. I der V vom 24. Sept. 1984, in Kraft seit 1. Juli 1984
 
 Arbeitszeit – V
 
-a.47 90 Tage infolge von Krankheit, Unfall, Militärdienst, Zivildienst oder Zivilschutzdienst; bei der Berechnung der Kürzung der Ferien fallen die ersten
+Art. 23
+
+Kürzung der Ferien
+
+Die Ferien sind im Verhältnis zur Dauer der Dienstabwesenheit zu kürzen, wenn der
+Arbeitnehmer während eines Kalenderjahres zusammen länger aussetzt als:
+a.61 90 Tage infolge von Krankheit, Unfall, Militärdienst, Zivildienst oder Zivilschutzdienst; bei der Berechnung der Kürzung der Ferien fallen die ersten
 90 Abwesenheitstage ausser Betracht;
 b.
 
@@ -1092,39 +1131,30 @@ Art. 24
 Gesundheitsvorsorge, Verhütung von Unfällen und
 Berufskrankheiten
 
-1 Auf die dem Gesetz unterstellten Unternehmen und ihre Arbeitnehmer sind unter
+1 Auf die dem AZG unterstellten Unternehmen und ihre Arbeitnehmer sind unter
 
 Vorbehalt von Absatz 2 anwendbar:
-a.48 das Unfallversicherungsgesetz vom 20. März 198149, insbesondere die Artikel 81–87, sowie die aufgrund dieses Gesetzes erlassenen Verordnungen
+a.62 das Unfallversicherungsgesetz vom 20. März 198163, insbesondere die Artikel 81–87, sowie die aufgrund dieses Gesetzes erlassenen Verordnungen
 betreffend die Verhütung von Berufsunfällen und Berufskrankheiten;
-b.50 sinngemäss Artikel 6 des Arbeitsgesetzes vom 13. März 196451 sowie die
-Verordnung 3 vom 18. August 199352 zum Arbeitsgesetz;
-c.53 für dauernde Nachtarbeit sinngemäss die Artikel 17c und 17d des Arbeitsgesetzes sowie die Artikel 43–45 der Verordnung 1 vom 10. Mai 200054 zum
+b.64 sinngemäss Artikel 6 des Arbeitsgesetzes vom 13. März 196465 sowie die
+Verordnung 3 vom 18. August 199366 zum Arbeitsgesetz;
+c.67 für dauernde Nachtarbeit sinngemäss die Artikel 17c und 17d des Arbeitsgesetzes sowie die Artikel 43–45 der Verordnung 1 vom 10. Mai 200068 zum
 Arbeitsgesetz.
 2 Vorbehalten bleiben:
 
-a.55 die Gesetzgebung des Bundes über den öffentlichen Verkehr, insbesondere
+a.69 die Gesetzgebung des Bundes über den öffentlichen Verkehr, insbesondere
 die Vorschriften zur Gewährleistung der Sicherheit sowie die Vorschriften
 über die Gesundheitsvorsorge;
-b.
 
-die übrigen auf die Unternehmen des öffentlichen Verkehrs anwendbaren
-Vorschriften des Bundes, wie insbesondere solche betreffend die elektrischen Schwach- und Starkstromanlagen, die friedliche Verwendung der
-Atomenergie und den Strahlenschutz.
-
-3 Die Unternehmen haben den Arbeitnehmern, die Pausen oder Ruheschichten nicht
-
-am Wohnort zubringen können oder die Mahlzeiten bei der Arbeitsstelle einnehmen
-müssen, soweit ein Bedürfnis dafür besteht, heizbare und mit Kocheinrichtungen
-47
-48
-49
-50
-51
-52
-53
-54
-55
+61
+62
+63
+64
+65
+66
+67
+68
+69
 
 Fassung gemäss Anhang 3 Ziff. 6 der Zivildienstverordnung vom 11. Sept. 1996
 (SR 824.01).
@@ -1144,9 +1174,18 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 17
 
 822.211
+b.
 
 Arbeitnehmerschutz
 
+die übrigen auf die Unternehmen des öffentlichen Verkehrs anwendbaren
+Vorschriften des Bundes, wie insbesondere solche betreffend die elektrischen Schwach- und Starkstromanlagen, die friedliche Verwendung der
+Atomenergie und den Strahlenschutz.
+
+3 Die Unternehmen haben den Arbeitnehmern, die Pausen oder Ruheschichten nicht
+
+am Wohnort zubringen können oder die Mahlzeiten bei der Arbeitsstelle einnehmen
+müssen, soweit ein Bedürfnis dafür besteht, heizbare und mit Kocheinrichtungen
 versehene Unterkunftsräume zur Verfügung zu stellen. Unterkunftsräume und Dienstwohnungen haben den Anforderungen der Gesundheitspflege und zeitgemässen
 Anforderungen an Behaglichkeit Rechnung zu tragen.
 4 Die Vorschriften des Bundes über Gesundheitsvorsorge sowie über Verhütung von
@@ -1154,41 +1193,31 @@ Unfällen und Berufskrankheiten sind den Arbeitnehmern von den Unternehmen
 soweit nötig in geeigneter Weise zur Kenntnis zu bringen.
 5 Der Vollzug der Vorschriften nach Absatz 1 Buchstabe a wird von der Schweizeri-
 
-schen Unfallversicherungsanstalt ausgeübt.56
+schen Unfallversicherungsanstalt ausgeübt.70
 6 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion57 ist ermächtigt, unter Mitwirkung der Schweizerischen Unfallversicherungsanstalt, im Einvernehmen mit dem Eidgenössischen Departement des Innern und
+tion71 ist ermächtigt, unter Mitwirkung der Schweizerischen Unfallversicherungsanstalt, im Einvernehmen mit dem Eidgenössischen Departement des Innern und
 dem Eidgenössischen Volkswirtschaftsdepartement und nach Anhören der beteiligten Unternehmen und Arbeitnehmer oder deren Vertreter Ausführungsbestimmungen zu diesem Artikel zu erlassen.
 
-V. Sonderschutz58
+V. Sonderschutz72
 Art. 25
 
 Sonderschutz der Jugendlichen
 
-1 Jugendliche bis zum vollendeten 17. Altersjahr dürfen in der Zeit zwischen 23 und
-
-5 Uhr, ausser für Ausbildungszwecke, nicht beschäftigt werden.
+1 …73
 2 Jugendliche dürfen erst nach dem vollendeten 17. Altersjahr zu selbständigem
 
 Zugsabfertigungsdienst herangezogen werden.
 3 Im Rangierdienst und im Zugsbegleitungsdienst dürfen Jugendliche erst nach dem
 
 vollendeten 18. Altersjahr selbständig eingesetzt werden.
-Art. 2659
+Art. 2674
 
-VI. Durchführung des Gesetzes
-Art. 2760
-
-Aufsicht
-
-1 Aufsicht und Vollzug des Gesetzes obliegen, unter Vorbehalt von Artikel 24 Ab-
-
-satz 5, dem Bundesamt für Verkehr.
-56
-57
-58
-59
-60
+70
+71
+72
+73
+74
 
 18
 
@@ -1197,18 +1226,26 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
+Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
 Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004
 (AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4228).
 
 822.211
 
 Arbeitszeit – V
 
+VI. Durchführung des AZG
+Art. 2775
+
+Aufsicht
+
+1 Aufsicht und Vollzug des AZG obliegen, unter Vorbehalt von Artikel 24 Absatz 5,
+
+dem Bundesamt für Verkehr.
 2 Das Bundesamt für Verkehr ist jederzeit berechtigt, bei den Unternehmen und den
 
-Nebenbetrieben die richtige Einhaltung der Vorschriften des Gesetzes und der Verordnung an Ort und Stelle nachzuprüfen.
+Nebenbetrieben die richtige Einhaltung der Vorschriften des AZG und der Verordnung an Ort und Stelle nachzuprüfen.
 3 Es kann die für den Vollzug der Bundesgesetzgebung über Arbeit in Industrie,
 
 Gewerbe und Handel sowie über die Arbeits- und Ruhezeit der berufsmässigen
@@ -1222,47 +1259,50 @@ Die Unternehmen haben die von den Aufsichtsbehörden bewilligten Ausnahmen von
 den gesetzlichen Vorschriften den Arbeitnehmern zur Kenntnis zu bringen.
 
 VII. Ausnahmebestimmungen
-Art. 2961
+Art. 2976
 Art. 30
 
 Seilbahnen
 
-Für Arbeitnehmer der Standseilbahnen und Luftseilbahnen sind zur Berücksichtigung aussergewöhnlicher Verhältnisse Ausnahmen von den Vorschriften des Gesetzes über die Höchstarbeitszeit im Durchschnitt von sieben aufeinanderfolgenden
+Für Arbeitnehmer der Standseilbahnen und Luftseilbahnen sind zur Berücksichtigung aussergewöhnlicher Verhältnisse Ausnahmen von den Vorschriften des AZG
+über die Höchstarbeitszeit im Durchschnitt von sieben aufeinanderfolgenden
 Arbeitstagen (Art. 4 Abs. 3) sowie von den Bestimmungen dieser Verordnung über
 die Zuteilung von Ruhesonntagen (Art. 15 Abs. 1 und 5) zulässig. Diese Ausnahmen
 bedürfen der Zustimmung der beteiligten Arbeitnehmer oder ihrer Vertreter; sie sind
 von der Aufsichtsbehörde im voraus zu genehmigen.
-Art. 3162
+Art. 3177
 
 Schifffahrtsunternehmen
 
 Zur Berücksichtigung aussergewöhnlicher Verhältnisse sind an höchstens acht
-Arbeitstagen pro Jahr Ausnahmen von den Vorschriften des Gesetzes und dieser
-Verordnung über die Arbeitszeit, die Dienstschicht, die Ruheschicht und die Zuteilung von Ruhesonntagen zulässig. Die Ausnahmen bedürfen der Zustimmung der
-Arbeitnehmervertreter; sie sind von der Aufsichtsbehörde im Voraus zu genehmigen. Die Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
-Art. 32
+Arbeitstagen pro Jahr Ausnahmen von den Vorschriften des AZG und dieser Verordnung über die Arbeitszeit, die Dienstschicht, die Ruheschicht und die Zuteilung
+von Ruhesonntagen zulässig. Die Ausnahmen bedürfen der Zustimmung der Arbeitnehmervertreter; sie sind von der Aufsichtsbehörde im Voraus zu genehmigen. Die
+Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
+75
+76
+77
 
-Schlafwagenbetriebe
-
-1 Schlafwagen- und Liegewagenbegleiter sind von den Vorschriften des Gesetzes
-
-über die Höchstarbeitszeit (Art. 4 Abs. 3) und die Dienstschicht (Art. 6) ausgenommen.
-2 Die Dienstpläne der Wagenbegleiter haben sich nach dem Lauf der Wagenkurse zu
-
-richten und werden vom Unternehmen mit der Zustimmung der Mehrheit der betei61
-62
-
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4228).
 Aufgehoben durch Ziff. I der V vom 6. Nov. 2002 (AS 2002 4228).
 Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 19
 
 822.211
+Art. 32
 
 Arbeitnehmerschutz
 
-ligten Arbeitnehmer erstellt. Die durchschnittliche tägliche Arbeitszeit (Art. 4 Abs. 1
-und 2 des Gesetzes) ist im Jahresdurchschnitt einzuhalten.
+Schlafwagenbetriebe
+
+1 Schlafwagen- und Liegewagenbegleiter sind von den Vorschriften des AZG über
+
+die Höchstarbeitszeit (Art. 4 Abs. 3) und die Dienstschicht (Art. 6) ausgenommen.
+2 Die Dienstpläne der Wagenbegleiter haben sich nach dem Lauf der Wagenkurse zu
+
+richten und werden vom Unternehmen mit der Zustimmung der Mehrheit der beteiligten Arbeitnehmer erstellt. Die durchschnittliche tägliche Arbeitszeit (Art. 4 Abs. 1
+und 2 AZG) ist im Jahresdurchschnitt einzuhalten.
 3 Dienstunterbrechungen auf der Endstation des Wagenkurses von neun Stunden und
 
 mehr gelten als Ruheschicht, während diejenigen unter neun Stunden wie Pausen zu
@@ -1279,13 +1319,13 @@ Speisewagenbetriebe und ambulanter Verpflegungsdienst in Zügen
 
 1 Für das fahrende Personal (Koch-, Servier- und Hilfspersonal) kann die tägliche
 
-Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 des Gesetzes im Jahresdurchschnitt einzuhalten.63
+Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 AZG im Jahresdurchschnitt einzuhalten.78
 2 Für das fahrende Personal kann die Dienstschicht bis auf 17 Stunden ausgedehnt
 
 werden, doch darf sie 12 Stunden im Jahresdurchschnitt nicht überschreiten. Artikel 10 Absatz 1 ist anwendbar.
 
 VIII. Arbeitszeitgesetzkommission
-Art. 3464
+Art. 3479
 
 Arbeitszeitgesetzkommission
 
@@ -1293,22 +1333,17 @@ Arbeitszeitgesetzkommission
 
 Eidgenössische Arbeitszeitgesetzkommission besteht aus dem Präsidenten,
 einem Vertreter der Schweizerischen Post, einem Vertreter der Schweizerischen
-Bundesbahnen und vier Vertretern der übrigen dem Gesetz unterstellten Unternehmen sowie sechs Vertretern der Arbeitnehmer.
+Bundesbahnen und vier Vertretern der übrigen dem AZG unterstellten Unternehmen
+sowie sechs Vertretern der Arbeitnehmer.
 
 2 Der Präsident und die 12 Mitglieder werden vom Bundesrat gewählt. Gleichzeitig
 
 bestimmt der Bundesrat für jedes Mitglied ein Ersatzmitglied. Die Amtsdauer richtet
-sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199665.
-3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
+sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199680.
 
-Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
-Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
-Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.66
-
-63
-64
-65
-66
+78
+79
+80
 
 20
 
@@ -1317,48 +1352,54 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
 SR 172.31
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
 
 822.211
 
 Arbeitszeit – V
 
+3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
+
+Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
+Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
+Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.81
 4 Die Arbeitszeitgesetzkommission erlässt für ihre Geschäftsführung eine Geschäfts-
 
-ordnung.67
+ordnung.82
 
 IX. Schluss- und Übergangsbestimmungen
-Art. 3568
+Art. 3583
 Art. 36
 
 Aufhebung früherer Bestimmungen
 
-1 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Be-
+1 Mit
 
-stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I69 und II70
+dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden
+Bestimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I84 und II85
 vom 12. August 1921 zum Bundesgesetz betreffend die Arbeitszeit beim Betriebe
 der Eisenbahnen und anderer Verkehrsanstalten und die Verordnung vom 5. Juli
-192371 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
-2 Artikel 13 der Verordnung II vom 3. Dezember 191772 über die Unfallversicherung
-wird mit dem Inkrafttreten dieser Verordnung für die dem Gesetz unterstellten
-Unternehmen aufgehoben.
+192386 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
+2 Artikel 13 der Verordnung II vom 3. Dezember 191787 über die Unfallversicherung
+wird mit dem Inkrafttreten dieser Verordnung für die dem AZG unterstellten Unternehmen aufgehoben.
 
 Art. 37
 
 Inkrafttreten
 
 1 Diese Verordnung tritt am 28. Mai 1972 in Kraft.
-2–3 …73
+2–3 …88
 
-67
-68
-69
-70
-71
-72
-73
+81
+82
+83
+84
+85
+86
+87
+88
 
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4175).
 Aufgehoben durch Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
