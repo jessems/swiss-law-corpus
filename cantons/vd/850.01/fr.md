@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b5f7b1f8-5e59-45c1-8599-edde77c8280a/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/724b76ac-662f-4117-a973-0a5190cee90a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "portal-html"
 ---
@@ -48,12 +48,13 @@ décrète
 - loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) ;
 - loi du 5 juillet 2005 sur l'emploi (LEmp) ;
 - loi du 25 mai 1977 sur l'enseignement spécialisé (LES) ;
-- loi du 4 mai 2004 sur la protection des mineurs (LProMin) ;
+- ...
 - loi du 16 décembre 1992 d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LVLAVI) ;
 - loi scolaire du 12 juin 1984 (LS) ;
-- loi du 17 septembre 1985 sur l'enseignement secondaire supérieur (LESS) ;
+- ...
 - loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) ;
-- loi du 29 mai 1985 sur la santé publique (LSP).
+- loi du 29 mai 1985 sur la santé publique (LSP) ;
+- loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF).
 
 ###### Art. 3 Catégorisation des prestations
 
@@ -188,7 +189,7 @@ décrète
 - f. les subventions aux organismes en milieu ouvert offrant des prestations au niveau régional et celles aux organismes n'offrant pas de prestations directes aux bénéficiaires, sous réserve des compétences du Conseil en vertu de l'article 10, lettre d de la présente loi et de celles du Conseil d'Etat ;
 - g. les subventions aux associations régionales et aux autres organes appliquant la LASV[^2] ;
 - h. les frais de formation du personnel appliquant l'action sociale cantonale, en vertu de l'article 18 de la LASV ;
-- i. les charges du Centre d'orientation et de formation professionnelles (ci-après : COFOP) et de l'Ecole cantonale pour enfants sourds (ci-après : ECES) ;
+- i. les charges de l'Ecole cantonale pour enfants sourds (ci-après : ECES) ;
 - j. les frais liés à l'accueil des requérants d'asile qui incombent au canton et les frais de scolarisation des enfants de requérants d'asile, pour autant dans ce dernier cas qu'il s'agisse de frais ordinairement à charge des communes ;
 - k. les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches similaires à celles assumées par les institutions, lieux et associations cités aux lettres d et g du présent article ;
 - l. la participation financière cantonale prévue par la LACI[^8] .
@@ -203,7 +204,7 @@ décrète
 
 - a. l'allocation et l'utilisation de fonds ;
 - b. les amortissements ;
-- c. les loyers et revenus d'immeubles, à l'exception de ceux du COFOP et de l'ECES.
+- c. les loyers et revenus d'immeubles, à l'exception de ceux de l'ECES.
 
 <sup>3</sup> Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 
@@ -213,11 +214,22 @@ décrète
 
 <sup>2</sup> Un règlement fixe les modalités de la facturation aux communes et celles du versement de la contribution financière de celles-ci.
 
-###### Art. 18 Répartition entre communes[^11]
+###### Art. 17a Adaptations de la répartition[^11]
+
+<sup>1</sup> Dès l'entrée en vigueur de la loi du 2 juin 2009 modifiant la présente loi, la répartition prévue à l'article 17 est adaptée comme suit :
+
+- a. la charge financière supplémentaire nette résultant pour l'Etat de la différence entre les comptes de l'année qui précède cette entrée en vigueur et ceux qui résultent de la répartition fondée sur l'application de cette nouvelle loi fera l'objet d'une compensation, selon des modalités qui seront proposées par le Conseil d'Etat dans un projet de modification du décret du 2 octobre 2007 réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale (DRPTC) ou dans un autre projet de loi ou de décret approprié.
+- b. les évolutions respectives des dépenses nettes des différents régimes concernés par cette modification sont pris en compte de la façon suivante :
+  - 1. la différence, dans les comptes des exercices successifs, entre les dépenses nettes cumulées engagées selon la loi du 4 mai 2004 sur la protection des mineurs (LProMin) et pour le Centre d'orientation et de formation professionnelles (COFOP), d'une part, et celles relatives aux bourses d'études, d'autre part, est déterminante, déduction faite du montant pour les frais d'entretien des jeunes adultes faisant partie du programme d'insertion par la formation professionnelle au bénéfice d'une bourse d'études ;
+  - 2. si la différence citée sous chiffre 1 augmente, la moitié de cette augmentation est imputable aux communes, conformément à l'article 17 ; si cette différence diminue, la moitié de cette diminution est déduite du montant porté à la charge des communes en vertu de cette même disposition;
+- c. les conséquences financières découlant des lettres a) et b) font l'objet d'une validation par l'Etat et les communes ;
+- d. le Contrôle cantonal des finances tient compte des dispositions qui précèdent dans son examen annuel de la conformité de la facture sociale.
+
+###### Art. 18 Répartition entre communes[^12]
 
 <sup>1</sup> La contribution annuelle de chaque commune, par habitant, est calculée selon la classification financière, déterminée conformément aux articles 2, 3, 4, 5 et 6 de la loi sur les péréquations intercommunales.
 
-###### Art. 19 …[^12]
+###### Art. 19 …[^13]
 
 # Chapitre V Dispositions finales
 
@@ -225,28 +237,29 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 3 du 24.01.2006 (Modification Al. 1 tt 7; entrée en vigueur au 01.05.2006) / Modif. 4 du 21.02.2006 (Introduction Al. 1 tt 12, 13 et 14; entrée en vigueur au 01.09.2006) / Modif. 5 du 03.10.2006 (Introduction Al. 1 tt 15; entrée en vigueur au 01.01.2007) / Modif. 6 du 02.06.2009 (Abrogation Al. 1 tt 10 et 13; entrée en vigueur au 01.01.2010; Introduction Al. 1 tt 16; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 1 d,f; entrée en vigueur au 01.01.2011; Abrogation Al. 1 i,l; entrée en vigueur au 01.01.2011) / Modif. 8 du 23.11.2010 (Introduction Al. 1 q; entrée en vigueur au 01.10.2011) / Modif. 9 du 24.04.2012 (Introduction Al. 1 r; entrée en vigueur au 01.05.2012)
+[^1]: Historique: Modif. 3 du 24.01.2006 (Modification Al. 1 tt 7; entrée en vigueur au 01.05.2006) / Modif. 4 du 21.02.2006 (Introduction Al. 1 tt 12, 13 et 14; entrée en vigueur au 01.09.2006) / Modif. 5 du 03.10.2006 (Introduction Al. 1 tt 15; entrée en vigueur au 01.01.2007) / Modif. 6 du 02.06.2009 (Abrogation Al. 1 tt 10 et 13; entrée en vigueur au 01.01.2010; Introduction Al. 1 tt 16; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 1 d,f; entrée en vigueur au 01.01.2011; Abrogation Al. 1 i,l; entrée en vigueur au 01.01.2011) / Modif. 8 du 23.11.2010 (Introduction Al. 1 q; entrée en vigueur au 01.10.2011) / Modif. 9 du 24.04.2012 (Introduction Al. 1 r; entrée en vigueur au 01.05.2012)
 [^2]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^3]: Historique: Modif. 11 du 14.03.2017 (Modification Al. 2,4,5,6; entrée en vigueur au 01.07.2017; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.07.2017)
 [^4]: Historique: Modif. 12 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
 [^5]: Historique: Modif. 11 du 14.03.2017 (Introduction Art. 5, Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Modification Al. 1,2; entrée en vigueur au 01.07.2017; Introduction Al. 1bis; entrée en vigueur au 01.07.2017)
 [^6]: Historique: Modif. 13 du 08.12.2020 (Modification Al. 1, b; entrée en vigueur au 01.01.2021; Introduction Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
-[^7]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Introduction Art. 2, Al. 1 tt 16; entrée en vigueur au 01.01.2010; Modification Al. 1 i; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
+[^7]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Modification Al. 1 i; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
 [^8]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^9]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 2, Al. 1 tt 16; entrée en vigueur au 01.01.2010; Modification Al. 2 c; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
+[^9]: Historique: Modif. 6 du 02.06.2009 (Modification Al. 2 c; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
 [^10]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
-[^11]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
-[^12]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
-[^13]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
-[^14]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
-[^15]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille (RSV 836.01)
-[^16]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
-[^17]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
-[^18]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^19]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RSV 831.21)
-[^20]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-[^21]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
-[^22]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^23]: Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
-[^24]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^25]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^11]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
+[^12]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
+[^13]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
+[^14]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^15]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[^16]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille (RSV 836.01)
+[^17]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
+[^18]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+[^19]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^20]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RSV 831.21)
+[^21]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[^22]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
+[^23]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^24]: Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[^25]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[^26]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
