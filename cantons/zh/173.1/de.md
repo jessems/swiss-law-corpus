@@ -1,110 +1,141 @@
 ---
 jurisdiction: "ZH"
 number: "173.1"
-title: "Gesetz über die Bezirksverwaltung"
+title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/127975/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
 
-Gesetz über die Bezirksverwaltung
+Bezirksverwaltungsgesetz (BezVG)
 
 173.1
 
-Gesetz
-über die Bezirksverwaltung
+Bezirksverwaltungsgesetz (BezVG)12
 (vom 10. März 1985)1
 A. Bezirkseinteilung
-§ 1. Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, BezirksMeilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, einteilung
+§ 1. 1 Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, BezirksMeilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, einteilung12
 Dielsdorf und Dietikon eingeteilt.3
-Die Bezirkshauptorte und die politischen Gemeinden, welche den
-Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
-Die staatliche Verwaltung ist in Bezirke gegliedert, soweit sie
+2 Die Bezirkshauptorte und die politischen Gemeinden, welche
+den Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
+3 Die staatliche Verwaltung ist in Bezirke gegliedert, soweit sie
 dezentralisiert ist und die Gesetzgebung nichts anderes bestimmt.
 
 B. Allgemeine Bestimmungen
-§ 2. Bezirksbehörden sind insbesondere die Bezirksräte, die 1. BezirksStatthalterämter, die Bezirksschulpflegen, die Bezirksjugendkommis- verwaltungsbehörden
-sionen und die Bezirkskirchenpflegen.
-§ 3. Die Bezirksbehörden sind beim Entscheid über eine Straf- 2. Unabhängigsache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenom- keit
+§ 2.10 Bezirksbehörden sind insbesondere die Bezirksräte, die BezirksStatthalterämter, die Bezirksschulpflegen und die Bezirksjugendkom- verwaltungsbehörden12
+missionen.
+§ 3. Die Bezirksbehörden sind beim Entscheid über eine Straf- Unabhängigsache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenom- keit12
 men bei der Rückweisung durch eine höhere Instanz.
-§ 4. Die Bezirksbehörden konstituieren sich selbst. Für die Kon- 3. Geschäftsstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– ordnung
+§ 4. 1 Die Bezirksbehörden konstituieren sich selbst. Für die Kon- Geschäftsstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– ordnung12
 68 des Gemeindegesetzes2 sinngemäss.
-Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse
+2 Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse
 einzelnen Angestellten übertragen.8
 §§ 5–6.9
-§ 7. Der Staat stellt den Bezirksbehörden die Amtsräume zur 6. Amtsräume
+§ 7. Der Staat stellt den Bezirksbehörden die Amtsräume zur Amtsräume12
 Verfügung.
-§ 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden 7. Berichterstattung
+§ 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung12
 jährlich Bericht über ihre Tätigkeit.
 
-1.7.99 - 25
+1. 1. 10 - 67
 
 1
 
 173.1
 
-Gesetz über die Bezirksverwaltung
+Bezirksverwaltungsgesetz (BezVG)
 
 C. Einzelne Behörden
-1. Bezirksrat
-a) Bestellung
+Bezirksrat12
+a. Bestellung
 
-§ 9. Der Kantonsrat kann die Zahl der Mitglieder und Ersatzleute eines Bezirksrats erhöhen.
-Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.8
-Der Ratsschreiber leitet unter der Aufsicht des Präsidenten die
+§ 9. 1 Die Stimmberechtigten eines Bezirks wählen12
+a. die Statthalterin oder den Statthalter als Präsidentin bzw. Präsidenten des Bezirksrates,
+b. vier weitere Mitglieder in den Bezirken Zürich und Winterthur
+und zwei weitere Mitglieder in übrigen Bezirken,
+c. zwei Ersatzmitglieder.
+2 Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.8
+3 Der Ratsschreiber leitet unter der Aufsicht des Präsidenten die
 Kanzlei.
 
-b) Aufgaben
+b. Aufgaben12
 
-§ 10. Dem Bezirksrat obliegen vor allem die Aufsicht über die
+§ 10. 1 Dem Bezirksrat obliegen vor allem die Aufsicht über die
 Gemeinden und der Entscheid über Rechtsmittel in Gemeindesachen;
 besondere Bestimmungen sind vorbehalten.
-Der Bezirksrat besorgt die Bezirksaufgaben, für die keine andere
+2 Der Bezirksrat besorgt die Bezirksaufgaben, für die keine andere
 Behörde zuständig ist.
 
-2. Statthalteramt
-a) Bestellung
+Statthalteramt12
+a. Bestellung
 
-§ 11. Der Statthalter leitet das Statthalteramt und übt dessen
-Entscheidungsbefugnisse aus. Er bestimmt mit Genehmigung des
-Regierungsrates einen oder mehrere Stellvertreter. Er teilt ihnen die
-Aufgaben zu.
+§ 11. Die Statthalterin oder der Statthalter12 leitet das Statthalteramt und übt dessen Entscheidungsbefugnisse aus. Sie oder er bestimmt
+mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Sie oder er teilt ihnen die Aufgaben zu.
 
-b) Aufgaben
+b. Aufgaben12
 
-§ 12. Dem Statthalteramt obliegen vor allem die Aufsicht über
+§ 12. 1 Dem Statthalteramt obliegen vor allem die Aufsicht über
 die Ortspolizei und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.
-Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
+2 Das Statthalteramt kann sich der Hilfe der Polizei und der
+Gemeindebehörden bedienen.
+3 Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.11
 
 D. Schlussbestimmungen
-1. Aufhebung
-bisherigen
-Rechts
+Aufhebung bisherigen Rechts12
 
 § 13. Die nachstehenden Gesetze werden aufgehoben:
-a) das Gesetz betreffend die Einteilung des Kantons in Bezirke,
+a. das Gesetz betreffend die Einteilung des Kantons in Bezirke,
 Wahlkreise und politische Gemeinden vom 28. April 1878,
-b) das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
-c) das Gesetz betreffend die Organisation der Bezirksbehörden vom
+b. das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
+c. das Gesetz betreffend die Organisation der Bezirksbehörden vom
 24. März 1901.
-
-2. Änderung
-bisherigen
-Rechts
-
-§ 14. Die nachstehenden Gesetze werden wie folgt geändert: . . .5
-§ 15. Dieses Gesetz untersteht der Volksabstimmung.
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
 
 2
 
-Gesetz über die Bezirksverwaltung
+Bezirksverwaltungsgesetz (BezVG)
 
 173.1
 
+§ 14. Die nachstehenden Gesetze werden wie folgt geändert: . . .5 Änderung
+bisherigen
+Rechts12
+
+§ 15. 1 Dieses Gesetz untersteht der Volksabstimmung.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
+
+1
+
+OS 49, 363.
+LS 131.1.
+3 LS 173.4.
+4 LS 177.1.
+5 Text siehe OS 49, 363.
+6 In Kraft seit 1. Juli 1985 (OS 49, 369).
+7 Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406).
+In Kraft seit 1. Juli 1989 (OS 50, 455).
+8 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
+1999 (OS 55, 62).
+9 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
+1. Juli 1999 (OS 55, 62).
+10 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
+In Kraft seit 1. Januar 2010 (OS 63, 152).
+11 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+12 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+2
+
+1. 1. 10 - 67
+
+3
+
+173.1
+
+Bezirksverwaltungsgesetz (BezVG)
+
 Anhang
+
 Die Bezirke, ihre Hauptorte und die zugehörigen
 politischen Gemeinden7
 Bezirk Zürich: Stadt Zürich.
@@ -135,13 +166,11 @@ Laufen-Uhwiesen, Marthalen, Oberstammheim, Ossingen, Rheinau,
 Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken
 und Waltalingen.
 
-1.7.99 - 25
+4
 
-3
+Bezirksverwaltungsgesetz (BezVG)
 
 173.1
-
-Gesetz über die Bezirksverwaltung
 
 Bezirk Bülach: Hauptort Bülach. Zugehörige Gemeinden: Bachenbülach, Bassersdorf, Bülach, Dietlikon, Eglisau, Embrach, FreiensteinTeufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Oberembrach, Opfikon, Rafz, Rorbas, Wallisellen,
 Wasterkingen, Wil und Winkel.
@@ -153,20 +182,6 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1
+1. 1. 10 - 67
 
-OS 49, 363.
-131.1.
-3 173.4.
-4 177.1.
-5 Text siehe OS 49, 363.
-6 In Kraft seit 1. Juli 1985 (OS 49, 369).
-7 Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406).
-In Kraft seit 1. Juli 1989 (OS 50, 455).
-8 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
-1999 (OS 55, 62).
-9 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
-1. Juli 1999 (OS 55, 62).
-2
-
-4
+5
