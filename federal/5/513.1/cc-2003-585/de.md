@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Verordnung der Bundesversammlung vom 4. Oktober 2002 über die Organisation der Armee (Armeeorganisation, AO)"
 short: "AO"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung
 513.1
 
 (Armeeorganisation, AO)
-vom 4. Oktober 2002 (Stand am 1. Juli 2009)
+vom 4. Oktober 2002 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 93 und 149 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -78,10 +78,9 @@ SR 101
 
 Organisation der Armee
 
-2 Die
+2 Die aktive Armee hat einen Bestand von höchstens 140 000 Militärdienstpflichti-
 
-aktive Armee hat einen Bestand von höchstens 140 000 Militärdienstpflichtigen.
-
+gen.
 3 Die Reserve hat einen Bestand von höchstens 80 000 Personen. Sie ist in Formati-
 
 onen (Stäbe oder Truppeneinheiten) gegliedert.
@@ -228,10 +227,10 @@ c.
 
 den Dienstzweigen:
 1. Generalstabsdienst,
-2. Militärischer Nachrichtendienst,
+2.14 Nachrichtendienst der Armee,
 3. Militärjustiz,
 4. Armeeseelsorge,
-5. …14
+5. …15
 6. Territorialdienst,
 7. Bereitschaftsdienst.
 
@@ -277,8 +276,12 @@ keit unter den Truppengattungen und Dienstzweigen besteht.
 
 14
 
+15
+
 4
 
+Fassung gemäss Ziff. I 6 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
+seit 1. Jan. 2010 (AS 2009 6921).
 Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007, mit Wirkung seit
 1. Jan. 2008 (AS 2007 2971; BBl 2006 6197).
 
@@ -314,20 +317,20 @@ holungskurse.
 2 Sie finden jährlich statt und dauern 19 Tage. Der Bundesrat legt die Ausnahmen
 
 fest.
-Art. 1315
+Art. 1316
 
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen und vollzieht diese Verordnung.
-Art. 13a16
+Art. 13a17
 
 Übergangsbestimmungen zur Änderung vom 22. Juni 2007
 
 Der Bundesrat führt nach Inkrafttreten der Änderung vom 22. Juni 2007 dieser
 Verordnung die Neuordnung der Armee schrittweise ein. Er regelt für eine Übergangsperiode von längstens fünf Jahren insbesondere:
 
-15
 16
+17
 
 a.
 
@@ -352,17 +355,17 @@ Organisation der Armee
 
 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 3. Februar 199517 über die Organisation der Armee wird
+Der Bundesbeschluss vom 3. Februar 199518 über die Organisation der Armee wird
 aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Der Bundesrat bestimmt das Inkrafttreten.
-Datum des Inkrafttretens: 1. Januar 200418
+Datum des Inkrafttretens: 1. Januar 200419
 
-17
 18
+19
 
 6
 
