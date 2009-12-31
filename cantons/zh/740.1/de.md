@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/740.1-062.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/740.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,9 +88,9 @@ Das Verbundgebiet erstreckt sich über das Gebiet des Kantons Zürich. Es kann �
 
 <sup>1</sup> Der Verkehrsrat umfasst neun Mitglieder. Er setzt sich zusammen aus einem Mitglied des Regierungsrates als Präsident und einem weiteren Vertreter des Kantons, je einem Vertreter des Bundes, der Schweizerischen Bundesbahnen, der Stadt Zürich, der Stadt Winterthur und drei Vertretern der übrigen Gemeinden des Kantons. Der Direktor des Verkehrsverbundes nimmt an den Sitzungen mit beratender Stimme teil.
 
-<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Der Regierungsrat wählt auf seine Amtsdauer die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.
+<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.[^2]
 
-<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^2]
+<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^3]
 
 ###### § 15 2. Direktion
 
@@ -226,10 +226,10 @@ Der Regierungsrat legt dem Kantonsrat innert zwei Jahren nach Annahme von Art. 2
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^3]
-- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^3]
-- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^3]
-- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^3]
+- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^4]
+- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^4]
+- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^4]
+- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^4]
 
 ###### § 36 5. Aufhebung bisherigen Rechts
 
@@ -244,9 +244,10 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^4].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5].
 
 [^1]: OS 50, 393.
-[^2]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^3]: Text siehe OS 50, 399.
-[^4]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
+[^2]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^3]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^4]: Text siehe OS 50, 399.
+[^5]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
