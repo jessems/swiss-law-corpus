@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.415"
 title: "Verordnung über die regionale Kulturkonferenz Langenthal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117527/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21378"
 format: "pdf"
 ---
@@ -92,11 +92,11 @@ Einwohnergemeinde Langenthal und die beitragspflichtigen umliegenden Gemeinden.
 
 Subventionsverträgen zu regeln.
 III. Beitragspflichtige umliegende Gemeinden
-Art. 7 [Fassung vom 1. 11. 2006]
+Art. 7 [Fassung vom 11. 11. 2009]
 Gemeinden
 Beitragspflichtige umliegende Gemeinden sind Aarwangen, Bannwil, Bleienbach, Busswil bei Melchnau,
-Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil, Roggwil BE, Rohrbach,
-Rütschelen, Schwarzhäusern, Thunstetten, Untersteckholz, Ursenbach und Wynau.
+Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil, Roggwil (BE), Rohrbach,
+Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach und Wynau.
 Art. 8
 Festlegung der Beiträge
 Die Beiträge der einzelnen Gemeinden sind in geeigneter Weise abzustufen und in den
@@ -112,7 +112,9 @@ Der Staatsschreiber: Nuspliger
 Anhang
 22.12.1999 V
 BAG 00–11, in Kraft am 1. 3. 2000
-Änderung
+Änderungen
 1.11.2006 V
 über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
 Kraft am 1. 1. 2007
+11.11.2009 V
+über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
