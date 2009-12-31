@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 1° gennaio 2009)
+del 25 febbraio 1998 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -143,7 +143,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Materiale bellico – O
+Materiale bellico. O
 
 514.511
 
@@ -280,7 +280,7 @@ all’importazione e all’esportazione.
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta il n. II 2
 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RS 514.541).
 
-Materiale bellico – O
+Materiale bellico. O
 
 Art. 916
 
@@ -299,7 +299,8 @@ fuoco;
 b.
 
 i tiratori e i cacciatori, se rendono verosimile che parteciperanno a gare,
-esercitazioni di tiro, istruzioni o battute di caccia all’estero e in seguito reimporteranno le armi;
+esercitazioni di tiro, istruzioni o battute di caccia all’estero e in seguito
+reimporteranno le armi;
 
 c.
 
@@ -433,7 +434,7 @@ Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2
 RS 514.54
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
-Materiale bellico – O
+Materiale bellico. O
 
 514.511
 
@@ -566,7 +567,7 @@ Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
 [RU 2001 1009]. Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 
-Materiale bellico – O
+Materiale bellico. O
 
 514.511
 
@@ -580,7 +581,7 @@ Procedura
 
 1 La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il
 
-Servizio di analisi e prevenzione (SAP).37
+Servizio delle attività informative della Confederazione (SIC).37
 2 Per le autorizzazioni di affari con l’estero (art. 22 LMB) e la conclusione di con-
 
 tratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del
@@ -596,9 +597,7 @@ b.
 
 l’Ufficio federale dell’energia se sono in gioco interessi in materia nucleare.
 
-2bis In caso di importanti procedure d’autorizzazione, la SECO consulta il Diparti-
-
-mento federale della difesa, della protezione della popolazione e dello sport.38
+2bis In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.38
 3 I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica
 
 estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto
@@ -624,16 +623,18 @@ valide un anno e possono essere prorogate di sei mesi al massimo.
 
 37
 38
+
 39
 40
 
 [RU 1984 1195, 1997 814, 2001 509, 2003 253. RU 2005 1757 art. 17 lett. a]. Vedi ora
 l’O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
 (RS 748.111.1).
-Nuovo testo giusta il n. 19 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta il n. 19
-dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+Nuovo testo giusta il n. II 20 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta il n. II 20
+dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione,
+in vigore dal 1° gen. 2010 (RS 121.1).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -700,12 +701,6 @@ Obbligo di diligenza
 Chi ha l’obbligo di tenere la contabilità deve accertarsi, prima di consegnare il materiale o di trasferire i beni immateriali, «know-how» compreso, dei dati personali e
 dell’indirizzo del cliente o del contraente sulla base di un documento ufficiale
 d’identità, se quest’ultimo gli è sconosciuto.
-Art. 19
-
-Controllo
-
-1 La SECO esegue i controlli.
-2 Il controllo al confine incombe all’Amministrazione federale delle dogane.42
 
 41
 
@@ -714,11 +709,18 @@ Controllo
 Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
-Materiale bellico – O
+Materiale bellico. O
 
-Art. 2043
+Art. 19
 
 514.511
+
+Controllo
+
+1 La SECO esegue i controlli.
+2 Il controllo al confine incombe all’Amministrazione federale delle dogane.42
+
+Art. 2043
 
 Esame da parte dell’Ufficio centrale per la repressione
 delle attività illegali concernenti materiale bellico
@@ -750,6 +752,10 @@ Emolumenti
 
 1 Gli emolumenti per le autorizzazioni ammontano a:
 
+42
+43
+44
+
 a.
 
 500 franchi per un’autorizzazione di principio;
@@ -764,25 +770,12 @@ c.
 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a
 5000 franchi per le autorizzazioni di importazione o di esportazione;
 
-d.45 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
-necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-e.
-42
-43
-44
-45
-46
-
-...46
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 (RU 2008 5495).
 Nuovo testo giusta il n. 19 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 
 11
 
@@ -790,7 +783,16 @@ Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 
 Equipaggiamento
 
-f.47 100 franchi per le autorizzazioni specifiche di transito.
+d.45 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
+necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
+e.
+
+...46
+
+f.47
+
+100 franchi per le autorizzazioni specifiche di transito.
+
 2 Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti
 
 giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della
@@ -820,6 +822,17 @@ c.
 
 6 Non è riscosso alcun emolumento per:
 
+45
+46
+47
+48
+49
+50
+51
+52
+
+12
+
 a.
 
 il rifiuto di una domanda d’autorizzazione, la sospensione e la revoca
@@ -833,27 +846,9 @@ c.
 
 i controlli di cui all’articolo 19;
 
-d.
-
-le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
-le ispezioni in aziende e le manifestazioni informative.53
-
-7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-
-200454 sugli emolumenti.55
-
-47
-48
-49
-50
-51
-52
-53
-54
-55
-
-12
-
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
@@ -864,13 +859,19 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 Introdotta dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogata dal n. I dell’O del 27
 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-RS 172.041.1
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 
-Materiale bellico – O
+Materiale bellico. O
+
+d.
 
 514.511
+
+le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
+le ispezioni in aziende e le manifestazioni informative.53
+
+7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
+
+200454 sugli emolumenti.55
 
 Sezione 8: Disposizioni finali
 Art. 23
@@ -899,10 +900,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1998.
 
+53
+54
+55
 56
 57
 58
 
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+RS 172.041.1
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II,
 1997 17 art. 38 n. 2]
 Abrogati dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
@@ -1016,7 +1023,7 @@ Aggiornato giusta il n. I dell’O del 25 ago. 1999 (RU 1999 2454) e il n. II de
 
 514.511
 
-Materiale bellico – O
+Materiale bellico. O
 
 Voce
 
@@ -1160,7 +1167,7 @@ integration equipment).
 
 514.511
 
-Materiale bellico – O
+Materiale bellico. O
 
 Voce
 
@@ -1279,7 +1286,7 @@ sono prodotti finiti e non loro componenti.
 
 514.511
 
-Materiale bellico – O
+Materiale bellico. O
 
 Voce
 
@@ -1413,7 +1420,7 @@ comando della torretta;
 
 514.511
 
-Materiale bellico – O
+Materiale bellico. O
 
 Voce
 
@@ -1556,7 +1563,7 @@ b. sistemi di acquisizione e di inseguimento del bersaglio;
 
 514.511
 
-Materiale bellico – O
+Materiale bellico. O
 
 Voce
 
@@ -1672,7 +1679,7 @@ Ungheria
 
 Aggiornato dal n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999 (RU 1999 2454).
 
-Materiale bellico – O
+Materiale bellico. O
 
 514.511
 Allegato 361
@@ -1726,11 +1733,11 @@ dell’acquis di Schengen.
 
 Introdotto dal n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008
 (RS 514.541).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1. Non ancora pubblicato.
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311. Non ancora pubblicato.
 
 25
 

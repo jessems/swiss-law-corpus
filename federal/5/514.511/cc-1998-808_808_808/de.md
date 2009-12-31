@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 1. Januar 2009)
+vom 25. Februar 1998 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -256,7 +256,8 @@ Diese Regelung gilt sinngemäss auch für voraus- oder nachgesandtes Gepäck.
 2 Wer
 
 Feuerwaffen, deren Bestandteile oder Zubehör oder deren Munition oder
-Munitionsbestandteile mit Begleitschein von einem Staat, der durch eines der Schengen-Assoziierungsabkommen gebunden ist (Schengen-Staat), in einen anderen
+Munitionsbestandteile mit Begleitschein von einem Staat, der durch eines der
+Schengen-Assoziierungsabkommen gebunden ist (Schengen-Staat), in einen anderen
 Schengen-Staat durch die Schweiz führen will, benötigt keine Durchfuhrbewilligung.
 
 3 Wer
@@ -570,7 +571,7 @@ Verfahren
 
 1 Über Gesuche für die Erteilung einer Grundbewilligung entscheidet das SECO
 
-nach Anhörung des Dienstes für Analyse und Prävention (DAP).38
+nach Anhörung des Nachrichtendienstes des Bundes (NDB).38
 2 Bei der Bewilligung von Auslandsgeschäften (Art. 22 KMG) und des Abschlusses
 
 von Verträgen nach Artikel 20 KMG entscheidet das SECO im Einvernehmen mit
@@ -585,9 +586,7 @@ b.
 
 dem Bundesamt für Energie bei Vorliegen von nuklearrelevanten Belangen.
 
-2bis Das SECO konsultiert das Eidgenössische Departement für Verteidigung, Be-
-
-völkerungsschutz und Sport bei bedeutenden Bewilligungsverfahren.40
+2bis Bei bedeutenden Bewilligungsverfahren konsultiert das SECO den NDB.40
 3 Die beteiligten Stellen bestimmen, welche Gesuche nach Artikel 29 Absatz 2 KMG
 
 von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.41
@@ -600,6 +599,7 @@ von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bund
 38
 39
 40
+
 41
 
 Fassung gemäss Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
@@ -611,11 +611,12 @@ vom 16. März 2001 [AS 2001 1009]. Aufgehoben durch Ziff. I der V vom 21. Nov. 2
 (AS 2001 312).
 [AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
 heute: die V vom 23. März 2005 (SR 748.111.1).
-Fassung gemäss Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 20 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Eingefügt durch Ziff. I der V vom 27. Aug. 2008 (AS 2008 5495). Fassung gemäss
-Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+Anhang 4 Ziff. II 20 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in
+Kraft seit 1. Jan. 2010 (SR 121.1).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 
@@ -1653,8 +1654,8 @@ Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung de
 
 Eingefügt durch Anhang 4 Ziff. II 2 der Waffenverordnung vom 2. Juli 2008, in Kraft seit
 12. Dez. 2008 (SR 514.541).
-SR 0.360.268.1
-SR 0.360.268.10
-SR 0.360.598.1
-SR 0.360.314.1
-SR 0.360.514.1; noch nicht publiziert.
+SR 0.362.31
+SR 0.362.1
+SR 0.362.32
+SR 0.362.33
+SR 0.362.311; noch nicht publiziert.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.511
 
 (OMG)
-du 25 février 1998 (Etat le 1er janvier 2009)
+du 25 février 1998 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le matériel de guerre (LFMG)1,
@@ -587,8 +587,8 @@ l’al. 3.33
 2bis ...35
 3 La compétence en matière de transit aérien (autorisations de survol) est réservée
 
-(art. 3a de l’O du 17 oct. 198436 sur la sauvegarde de la souveraineté sur l’espace
-atmosphérique).
+(art. 3a de l’O du 17 oct. 1984 sur la sauvegarde de la souveraineté sur l’espace
+atmosphérique36).
 Art. 14
 
 Procédure
@@ -596,7 +596,7 @@ Procédure
 
 1 Le SECO se prononce sur les demandes d’octroi d’une autorisation initiale, après
 
-avoir consulté le Service d’analyse et de prévention (SAP).37
+avoir consulté le Service de renseignement de la Confédération (SRC).37
 2 Le SECO se prononce, en accord avec les services compétents du Département
 
 fédéral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant
@@ -611,12 +611,9 @@ b.
 
 l’Office fédéral de l’énergie (OFEN), si le secteur nucléaire est concerné.
 
-2bis Le SECO consulte le Département fédéral de la défense, de la protection de la
+2bis Le SECO consulte le SRC lorsque les procédures d’autorisation sont importan-
 
-population et des sports lorsque les procédures d’autorisation sont importantes. 38
-3 Les services intéressés déterminent les demandes dont la portée sur le plan de la
-
-politique extérieure ou de la politique de sécurité est considérable aux termes de
+tes. 38
 
 33
 34
@@ -636,11 +633,10 @@ Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la
 [RO 1984 1195, 1997 814, 2001 509, 2003 253. RO 2005 1757 art. 17 let. a]. Voir
 actuellement l’O du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien
 (RS 748.111.1).
-Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon
-le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6305).
+Nouvelle teneur selon le ch. II 20 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon le
+ch. II 20 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 
 9
 
@@ -648,6 +644,9 @@ le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv
 
 Equipement
 
+3 Les services intéressés déterminent les demandes dont la portée sur le plan de la
+
+politique extérieure ou de la politique de sécurité est considérable aux termes de
 l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au
 Conseil fédéral.39
 4 Si les services intéressés ne peuvent se mettre d’accord sur le traitement d’une
@@ -709,7 +708,6 @@ les noms et adresses des fournisseurs, des acheteurs et des parties aux contrats
 c.
 
 les dates et les objets des transactions commerciales.
-
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -880,7 +878,7 @@ Etats tiers dans le cadre de procédures d’enquête policière ou judiciaire;
 
 c.
 
-... 52 53
+... 52. 53
 
 6 Aucun émolument n’est perçu pour:
 
@@ -1628,8 +1626,7 @@ g. injecteurs de courant pour faisceaux d’ions d’hydrogène négatifs;
 h. composants d’accélérateur qualifiés pour l’usage spatial (accelerator components);
 i. matériel de focalisation de faisceaux d’ions négatifs (negative ion
 beam funelling equipment);
-j. matériel pour le contrôle et l’orientation d’un faisceau d’ions à
-haute énergie;
+j. matériel pour le contrôle et l’orientation d’un faisceau d’ions à haute énergie;
 k. feuillards qualifiés pour l’usage spatial pour la neutralisation de
 faisceaux d’isotopes d’hydrogène négatifs.
 
@@ -1743,8 +1740,7 @@ Les accords d’association à Schengen comprennent les accords suivants:
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
 Schengen 63;
 
 b.
@@ -1774,11 +1770,11 @@ développement de l’acquis de Schengen67.
 
 Introduite par le ch. II 2 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes, en vigueur
 depuis le 12 déc. 2008 ( RS 514.541).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1; pas encore publié.
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311; pas encore en vigueur.
 
 27
 
