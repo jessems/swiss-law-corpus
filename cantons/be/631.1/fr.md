@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110774/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/110806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -318,10 +318,11 @@ Art. 27
 ... [Abrogé le 28. 11. 2006]
 Art. 28
 Assurance sociale PC
-1 Les coûts déterminants pour la compensation des charges conformément à l'article 6 de la loi du 16
+1 Les coûts déterminants pour la compensation des charges conformément à l’article 15 de la loi du 27
 
-novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité [RSB
-841.31] sont financés à 50 pour cent par le canton et à 50 pour cent par l'ensemble des communes.
+novembre 2008 portant introduction de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI
+(LiLPC) [RSB 841.31] sont financés à 50 pour cent par le canton et à 50 pour cent par l'ensemble des
+communes. [Teneur du 27. 11. 2008]
 2 La part de chaque commune est déterminée en fonction de la population résidante.
 3 Les parts des communes sont calculées conformément à la formule K indiquée en annexe.
 
@@ -330,8 +331,8 @@ Transports publics
 1 Les indemnités d'investissement et d'exploitation octroyées par le canton ainsi que les aides financières
 
 aux mesures tarifaires et aux transports touristiques conformément aux articles 4, 5, 6, 8 et 9 de la loi du
-16 septembre 1993 sur les transports publics [RSB 762.4] sont financées pour un tiers par l'ensemble des
 
+16 septembre 1993 sur les transports publics [RSB 762.4] sont financées pour un tiers par l'ensemble des
 communes.
 2 La part de chaque commune est déterminée pour deux tiers en fonction de l'offre de transports publics
 
@@ -409,7 +410,6 @@ permanence l'impact des instruments de la présente loi.
 2 Les communes mettent à la disposition du service compétent de la Direction des finances les données
 
 et les documents nécessaires à la statistique financière.
-
 Art. 34
 Compensation en cas de fusion de communes
 1 Le Conseil-exécutif accorde aux communes qui, du fait d’une fusion, subissent des pertes financières
@@ -529,8 +529,8 @@ nouvelle quotité d'impôt n'excède pas la base théorique d'imposition conform
 hausse communale d'impôts et soumise au vote des citoyens et citoyennes de la commune.
 2. Réglementation des cas spéciaux
 Art. 45
-Supplément de charges maximal
 
+Supplément de charges maximal
 1 La charge supplémentaire supportée par rapport à la situation de référence en raison des répercussions
 
 de la présente loi représente au maximum
@@ -724,7 +724,8 @@ les bases, les critères et la procédure de refus d'octroyer des prestations co
 Art. 53
 Modification de textes législatifs
 Les textes législatifs suivants sont modifiés:
-1. Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale (LOJ) [RSB 161.1]:
+1. Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale (LOJ) [Abrogée par L du 11.
+6. 2009 sur l'organisation des autorités judiciaires et du ministère public (LOJM); RSB 161.1]:
 2. Loi du 11 février 1975 sur l'encouragement des activités culturelles (LEAC) [RSB 423.11]:
 3. Loi du 15 septembre 1992 sur la protection de la nature [RSB 426.11]:
 4. Loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) [RSB 430.250]:
@@ -732,8 +733,8 @@ Les textes législatifs suivants sont modifiés:
 service [RSB 525.2]:
 6. Loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11]:
 7. Loi du 6 juin 1982 sur les rives des lacs et des rivières [RSB 704.1]:
-8. Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER) Abrogée par L du 4. 6.
-2008 sur les routes (LR); [RSB 732.11]:
+8. Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER) [Abrogée par L du 4. 6.
+2008 sur les routes (LR); RSB 732.11]:
 9. Loi du 16 septembre 1993 sur les transports publics [RSB 762.4]:
 10. Loi du 2 décembre 1984 sur la santé publique [RSB 811.01]:
 11. Loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières
@@ -744,7 +745,8 @@ ROB 05–141]:
 13. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI) [RSB
 841.21]:
 14. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (LPCC) [RSB 841.31]:
+survivants et invalidité (LPCC) [Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale
+sur les prestations complémentaires à l'AVS et à l'AI (LiLPC); RSB 841.31]:
 15. Loi du 12 février 1990 sur l'encouragement du tourisme (LET) [Abrogée par L du 20. 6. 2005 sur le
 développement du tourisme (LDT); RSB 935.211]:
 Art. 54
@@ -759,16 +761,17 @@ Art. 55
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, le 27 novembre 2000
+
 Au nom du Grand Conseil,
 la présidente: Keller-Beutler
 le chancelier: Nuspliger
-
 ACE no 2160 du 4 juillet 2001:
 Entrée en vigueur
 le 1er octobre 2001:
 les articles 40 à 44, 52 et 53 chiffre 6
 le 1er janvier 2002:
 les autres articles
+Annexe
 Annexe
 A Réduction des disparités (art. 10)
 
@@ -836,6 +839,7 @@ francs
 
 IFChBi = Indemnisation forfaitaire des charges de centre de Bienne
 RHCoBi = Somme du rendement fiscal harmonisé des communes de l'agglomération de Bienne
+
 RH
 
 = Rendement fiscal harmonisé de la commune
@@ -965,3 +969,6 @@ ROB 07–85 (II.); L portant introduction de la loi fédérale sur l'assurance-i
 ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2008
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+27.11.2008 Li
+ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
+et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
