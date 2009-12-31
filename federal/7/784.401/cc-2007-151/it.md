@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radiotelevisione
 784.401
 
 (ORTV)
-del 9 marzo 2007 (Stato 1° gennaio 2008)
+del 9 marzo 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 20061 sulla radiotelevisione (LRTV),
@@ -118,7 +118,7 @@ l’effettivo del personale.
 
 2 Per l’emittenza di un programma di una durata di 30 giorni al massimo, l’obbligo
 
-di notificazione è limitato alle indicazioni di cui al capoverso 1 lettere a-e.
+di notificazione è limitato alle indicazioni di cui al capoverso 1 lettere a–e.
 3 L’Ufficio federale può pubblicare le indicazioni notificate.
 4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
@@ -145,7 +145,7 @@ sioni nocive per la gioventù mediante un segnale acustico o un simbolo ottico d
 
 2
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -163,7 +163,8 @@ Quote minime di opere europee e di produzioni indipendenti
 provvedono, nei limiti di quanto per loro praticamente possibile e con mezzi adeguati, affinché:
 a.
 
-almeno il 50 per cento del tempo d’antenna determinante sia riservato a opere svizzere o comunque europee;
+almeno il 50 per cento del tempo d’antenna determinante sia riservato a
+opere svizzere o comunque europee;
 
 b.
 
@@ -187,10 +188,12 @@ Art. 6
 Obbligo di promuovere i film svizzeri
 (art. 7 cpv. 2 LRTV)
 
-1 L’obbligo di promuovere i film svizzeri e i film coprodotti dalla Svizzera e dall’e-
+1 L’obbligo
 
-stero si applica a tutte le emittenti di programmi televisivi nazionali o destinati alle
-regioni linguistiche i cui programmi svizzeri o programmi mantello esteri propongono lungometraggi, documentari o film d’animazione.
+di promuovere i film svizzeri e i film coprodotti dalla Svizzera e
+dall’estero si applica a tutte le emittenti di programmi televisivi nazionali o destinati
+alle regioni linguistiche i cui programmi svizzeri o programmi mantello esteri propongono lungometraggi, documentari o film d’animazione.
+
 2 Le emittenti di cui al capoverso 1 riferiscono nella relazione annuale sugli sforzi
 forniti nell’ambito della promozione cinematografica. L’Ufficio federale decide,
 d’intesa con l’Ufficio federale della cultura, l’importo di un’eventuale tassa di
@@ -252,9 +255,10 @@ Art. 9
 Obblighi di diffusione
 (art. 8 cpv. 1 - 3 LRTV)
 
-1 Possono ordinare la diffusione di comunicati urgenti di polizia, comunicati d’al-
+1 Possono
 
-larme ufficiali e istruzioni sul comportamento da adottare:
+ordinare la diffusione di comunicati urgenti di polizia, comunicati
+d’allarme ufficiali e istruzioni sul comportamento da adottare:
 
 4
 
@@ -267,7 +271,7 @@ b.
 le competenti autorità federali in caso di avvenimenti per i quali l’intervento
 compete alla Confederazione, segnatamente la Cancelleria federale e la Centrale nazionale d’allarme (CENAL).
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -281,10 +285,9 @@ durante il loro tempo di trasmissione i comunicati urgenti di polizia, i comunic
 d’allarme ufficiali e le istruzioni sul comportamento da adottare. Sono tenute a
 diffondere anche le informazioni relative alla cessazione del pericolo, all’allentamento o alla revoca di istruzioni, alla rettifica di falsi allarmi e alla prova delle
 sirene.
-4 Se la situazione lo esige, l’autorità competente secondo il capoverso 1 può estende-
+4 Se la situazione lo esige, l’autorità competente secondo il capoverso 1 può esten-
 
-re gli obblighi di diffusione alle emittenti nelle zone circostanti, nonché ai fornitori
-di servizi di telecomunicazione che operano nella zona interessata e diffondono
+dere gli obblighi di diffusione alle emittenti nelle zone circostanti, nonché ai fornitori di servizi di telecomunicazione che operano nella zona interessata e diffondono
 programmi e obbligarli a procedere ad adeguate sovraimpressioni.
 Art. 10
 
@@ -397,7 +400,7 @@ dell’articolo 19.
 
 6
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 Art. 14
 
@@ -546,14 +549,14 @@ b.
 
 i notiziari, le trasmissioni di attualità politica, i documentari e le trasmissioni
 con contenuto religioso possono essere interrotte una volta dalla pubblicità
-se la durata programmata della trasmissione supera i 30 minuti. Un’interruzione supplementare è autorizzata se la trasmissione dura 50 minuti, una
-seconda interruzione se dura 70 minuti e in seguito ogni 20 minuti;
+se la durata programmata della trasmissione supera i 30 minuti.
+Un’interruzione supplementare è autorizzata se la trasmissione dura 50 minuti, una seconda interruzione se dura 70 minuti e in seguito ogni 20 minuti;
 
 c.
 
 le altre trasmissioni possono essere interrotte al massimo ogni 20 minuti.
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -586,9 +589,9 @@ superare il 20 per cento del tempo d’antenna quotidiano. Le trasmissioni di te
 3 Le trasmissioni di televendita non devono superare complessivamente tre ore al
 
 giorno. Sono autorizzate al massimo otto trasmissioni di televendita al giorno.
-4 Nei programmi di televendita forme di pubblicità diverse dalle offerte di televendi-
+4 Nei programmi di televendita forme di pubblicità diverse dalle offerte di televen-
 
-ta non devono superare il 15 per cento del tempo d’antenna quotidiano.
+dita non devono superare il 15 per cento del tempo d’antenna quotidiano.
 5 Ai
 
 programmi radiofonici senza concessione, nonché a quelli televisivi senza
@@ -651,7 +654,8 @@ eccedere complessivamente l’8 per cento del tempo d’antenna quotidiano;
 b.
 
 tra le 18 e le 23 gli spot pubblicitari e le forme pubblicitarie di lunga durata
-non devono eccedere complessivamente 12 minuti nell’arco di un’ora d’orologio;
+non devono eccedere complessivamente 12 minuti nell’arco di un’ora
+d’orologio;
 
 c.
 
@@ -689,7 +693,7 @@ a.
 
 le trasmissioni sponsorizzate diffuse nel programma e disponibili su domanda devono essere offerte con la citazione dello sponsor;
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -790,7 +794,8 @@ l’identità dei membri del consiglio d’amministrazione e della direzione;
 c.
 
 l’identità e le quote di capitale e dei diritti di voto degli azionisti e degli altri
-soci che detengono almeno il 5 per cento del capitale o dei diritti di voto dell’emittente, nonché le partecipazioni di almeno il 20 per cento da loro detenute in altre aziende mediatiche;
+soci che detengono almeno il 5 per cento del capitale o dei diritti di voto
+dell’emittente, nonché le partecipazioni di almeno il 20 per cento da loro detenute in altre aziende mediatiche;
 
 d.
 
@@ -832,7 +837,7 @@ l.
 i proventi totali, nonché quelli parziali nei settori della pubblicità e della
 sponsorizzazione.
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -867,9 +872,9 @@ espressamente menzionate nei capoversi 2 e 3.
 5 Tutte le emittenti concessionarie devono presentare un conto annuale.
 6 Il conto annuale contiene il bilancio e il conto economico secondo un piano contabile particolare, nonché il rapporto dell’ufficio di revisione. Il Dipartimento può
 emanare disposizioni sulla presentazione dei conti e sulla contabilità separata secondo l’articolo 41 capoverso 2 LRTV.
-7 La relazione annuale e il conto annuale devono essere presentati all’Ufficio federa-
+7 La relazione annuale e il conto annuale devono essere presentati all’Ufficio fede-
 
-le entro la fine di aprile dell’anno successivo.
+rale entro la fine di aprile dell’anno successivo.
 Art. 28
 
 Obbligo di registrazione
@@ -963,7 +968,7 @@ libera a condizione d’indicarne la fonte. L’Ufficio federale può prevedere 
 
 14
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -986,7 +991,8 @@ Riscossione della tassa di concessione
 derivanti da pubblicità e sponsorizzazione che nel programma di un’emittente concessionaria sono incassati dalla stessa o da terzi.
 2 La tassa di concessione ammonta, per anno civile, a 0,5 per cento delle entrate
 
-lorde superiori a 500 000 franchi. Se la tassa è dovuta soltanto per una parte dell’anno, la franchigia è ridotta pro rata.
+lorde superiori a 500 000 franchi. Se la tassa è dovuta soltanto per una parte
+dell’anno, la franchigia è ridotta pro rata.
 3 La tassa è riscossa in funzione delle entrate lorde dell’anno civile precedente.
 4 Nei primi due anni d’esercizio dell’emittente, l’importo della tassa è calcolato in
 
@@ -1073,7 +1079,7 @@ dell’emittente e se del caso le fissa nuovamente.
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3555).
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 Art. 40
 
@@ -1161,7 +1167,8 @@ il contenuto del mandato di prestazioni;
 
 c.
 
-per le concessioni secondo l’articolo 38 LRTV, l’importo della partecipazione annua al canone e la sua quota massima rispetto ai costi d’esercizio dell’emittente;
+per le concessioni secondo l’articolo 38 LRTV, l’importo della partecipazione annua al canone e la sua quota massima rispetto ai costi d’esercizio
+dell’emittente;
 
 d.
 
@@ -1201,7 +1208,7 @@ un avvenimento importante nella zona di copertura per sostenere le attività di 
 
 18
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -1216,8 +1223,9 @@ Qualità di diffusione soddisfacente
 
 diffusione secondo l’articolo 46 della presente ordinanza devono essere diffusi senza
 indugio, in modo inalterato e completo.
-2 Il Dipartimento disciplina le esigenze tecniche per una diffusione di qualità soddisfacente dei programmi con diritto d’accesso e dei servizi abbinati sottoposti all’obbligo di diffusione su reti di diffusione via etere (art. 55 cpv. 1 LRTV) e su linea
-(art. 59 cpv. 3 LRTV). Al riguardo tiene conto delle norme e raccomandazioni
+2 Il Dipartimento disciplina le esigenze tecniche per una diffusione di qualità soddisfacente dei programmi con diritto d’accesso e dei servizi abbinati sottoposti
+all’obbligo di diffusione su reti di diffusione via etere (art. 55 cpv. 1 LRTV) e su
+linea (art. 59 cpv. 3 LRTV). Al riguardo tiene conto delle norme e raccomandazioni
 internazionali. Esso può prevedere gradi di qualità diversi secondo il tipo di programma e di diffusione.
 
 Art. 46
@@ -1279,12 +1287,12 @@ Utilizzazione delle frequenze di radiocomunicazione
 per la diffusione di programmi radiotelevisivi
 (art. 54 cpv. 4 LRTV e art. 24 cpv. 1bis LTC)
 
-1 Il Consiglio federale emana direttive sull’utilizzazione delle frequenze di radioco-
+1 Il Consiglio federale emana direttive sull’utilizzazione delle frequenze di radio-
 
-municazione che, secondo il piano nazionale d’attribuzione delle frequenze (art. 25
-LTC7), sono completamente o parzialmente previste per la diffusione di programmi
-radiotelevisivi, nonché sul rilascio di concessioni di radiocomunicazione per tali
-frequenze.
+comunicazione che, secondo il piano nazionale d’attribuzione delle frequenze
+(art. 25 LTC7), sono completamente o parzialmente previste per la diffusione di
+programmi radiotelevisivi, nonché sul rilascio di concessioni di radiocomunicazione
+per tali frequenze.
 2 La Commissione federale delle comunicazioni e le cerchie interessate sono consul-
 
 tate prima dell’emanazione delle direttive.
@@ -1347,7 +1355,7 @@ separatamente alle emittenti le spese causate dalla diffusione dei programmi. Il
 
 L del 30 apr. 1997 sulle telecomunicazioni (RS 784.10).
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -1363,10 +1371,10 @@ cui spese d’esercizio annue per la diffusione del programma e il trasporto del
 2 Il Dipartimento fissa le spese minime per utente in base alle quali l’emittente ha
 
 diritto a un contributo e le prestazioni computabili come spese.
-3 Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in funzio-
+3 Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in fun-
 
-ne delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffusione
-del programma e il trasporto del segnale costituiscono la base di calcolo. Un contributo non deve tuttavia superare un quarto di queste spese d’esercizio.
+zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffusione del programma e il trasporto del segnale costituiscono la base di calcolo. Un
+contributo non deve tuttavia superare un quarto di queste spese d’esercizio.
 4 Se un’emittente ha diritto a un contributo, l’Ufficio federale lo fissa annualmente
 
 mediante decisione formale. Se l’emittente non fornisce tempestivamente i dati
@@ -1392,15 +1400,16 @@ per la futura diffusione di programmi.
 2 Il Dipartimento designa le modalità di trasmissione degne di promozione secondo
 
 il capoverso 1 e fissa il periodo di promozione.
-3 Il Dipartimento fissa previamente a partire da quando una nuova tecnologia di
 
-diffusione in una zona di copertura è finanziabile e l’emittente interessata perde il
 21
 
 784.401
 
 Telecomunicazioni
 
+3 Il Dipartimento fissa previamente a partire da quando una nuova tecnologia di
+
+diffusione in una zona di copertura è finanziabile e l’emittente interessata perde il
 diritto al contributo. Per determinare i valori limite, il Dipartimento tiene conto in
 particolare della disponibilità di apparecchi di ricezione nella zona di copertura,
 dell’estensione della stessa, del fabbisogno di investimenti per la nuova tecnologia,
@@ -1441,6 +1450,9 @@ Programmi di emittenti estere
 devono essere diffusi su linea i programmi diffusi in una lingua nazionale svizzera
 che contribuiscono in modo particolare all’adempimento del mandato di prestazioni
 costituzionale, segnatamente:
+
+22
+
 a.
 
 riferendo in modo approfondito su fenomeni sociali, politici, economici o
@@ -1464,16 +1476,14 @@ e.
 diffondendo regolarmente contributi svizzeri o occupandosi regolarmente di
 temi svizzeri.
 
+Radiotelevisione. O
+
+784.401
+
 2 I programmi esteri secondo il capoverso 1 e la zona in cui devono essere diffusi su
 
 linea sono elencati nell’allegato.
-22
-
-Radiotelevisione – O
-
 Art. 53
-
-784.401
 
 Numero massimo di programmi con diritto di accesso
 (art. 59 cpv. 3 e 60 cpv. 2 LRTV)
@@ -1522,11 +1532,10 @@ Art. 56
 Interfacce aperte e specificazione tecnica
 (art. 64 LRTV)
 
-1 Se il fornitore di servizi di telecomunicazione utilizza una procedura di preparazio-
+1 Se il fornitore di servizi di telecomunicazione utilizza una procedura di prepara-
 
-ne tecnica diversa da quella dell’emittente, i programmi e i servizi abbinati devono
-essere diffusi in modo che il pubblico possa utilizzarli in una qualità corrispondente
-alle esigenze di cui all’articolo 45.
+zione tecnica diversa da quella dell’emittente, i programmi e i servizi abbinati
+devono essere diffusi in modo che il pubblico possa utilizzarli in una qualità corrispondente alle esigenze di cui all’articolo 45.
 2 Se esistono norme internazionali relative a interfacce aperte o a dispositivi o servi-
 
 zi che servono alla preparazione tecnica dei programmi, il Dipartimento può dichiarare tali norme obbligatorie se è necessario per garantire la pluralità delle opinioni.
@@ -1535,14 +1544,15 @@ zi che servono alla preparazione tecnica dei programmi, il Dipartimento può dic
 relazioni con la clientela. Essi disciplinano contrattualmente l’attuazione tecnica e
 commerciale di tale gestione. Il Dipartimento può emanare disposizioni tecniche e
 amministrative.
-4 Il fornitore di servizi di telecomunicazione non può utilizzare per altri scopi i dati
-
-ricevuti in relazione all’applicazione del capoverso 3 e in particolare non può trasmetterli ad altre unità aziendali, filiali, imprese partner o a terzi.
 23
 
 784.401
 
 Telecomunicazioni
+
+4 Il fornitore di servizi di telecomunicazione non può utilizzare per altri scopi i dati
+
+ricevuti in relazione all’applicazione del capoverso 3 e in particolare non può trasmetterli ad altre unità aziendali, filiali, imprese partner o a terzi.
 
 Titolo quarto: Ricezione dei programmi
 Art. 57
@@ -1630,7 +1640,7 @@ RU 2007 4289
 
 784.401
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 2 Il canone mensile per la ricezione nell’ambito dell’attività professionale, esclusa
 
@@ -1697,7 +1707,8 @@ Esigibilità, ricupero, rimborso e prescrizione
 1 Il canone è esigibile il primo giorno di ogni mese.
 2 Se ha omesso di fatturare il canone, l’ha fatturato indebitamente o ha commesso un
 
-errore di calcolo, l’organo di riscossione procede al ricupero o al rimborso dell’importo corrispondente.
+errore di calcolo, l’organo di riscossione procede al ricupero o al rimborso
+dell’importo corrispondente.
 3 Il termine di prescrizione per il canone decorre a partire dall’esigibilità del canone
 ed è di cinque anni.
 
@@ -1758,9 +1769,10 @@ istituzionali di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m d
 legge del 22 giugno 200711 sullo Stato ospite che hanno concluso con il
 Consiglio federale un accordo di sede;
 e.12 i membri del personale diplomatico, amministrativo e tecnico e di servizio
-delle missioni diplomatiche, delle missioni permanenti o altre rappresentanze presso organizzazioni intergovernative e dei posti consolari diretti da funzionari consolari di carriera, se sono titolari di una carta di legittimazione di
-tipo B, C, D, E, K rossa, K blu, K viola o O del Dipartimento federale degli
-affari esteri, sempre che non si tratti di cittadini svizzeri.
+delle missioni diplomatiche, delle missioni permanenti o altre rappresentanze presso organizzazioni intergovernative e dei posti consolari diretti da
+funzionari consolari di carriera, se sono titolari di una carta di legittimazione
+di tipo B, C, D, E, K rossa, K blu, K viola o O del Dipartimento federale
+degli affari esteri, sempre che non si tratti di cittadini svizzeri.
 Art. 64
 
 Esenzione su domanda dall’obbligo di pagare il canone
@@ -1778,9 +1790,8 @@ prestazioni complementari.
 2 Se la domanda è accolta, l’obbligo di pagare il canone termina l’ultimo giorno del
 
 mese in cui è stata presentata la domanda di esenzione.
-3 Chi presenta una domanda di prestazioni complementari alla competente autorità
 
-può depositare contemporaneamente una domanda di esenzione dal canone all’orga9
+9
 10
 11
 12
@@ -1789,21 +1800,24 @@ può depositare contemporaneamente una domanda di esenzione dal canone all’org
 26
 
 RS 832.112.31
-Nuovo testo giusta il n. 13 dell'all. dell'O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Nuovo testo giusta il n. 13 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
 RS 192.12
-Nuovo testo giusta il n. 13 dell'all. dell'O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Nuovo testo giusta il n. 13 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
 [RU 1996 535, 1972 2314 n. III, 1974 1589 n. II, 1978 391 n. II 2, 1985 2017, 1986 699,
 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 3371 all. n. 9 3453, 2003 3837 all.
 n. 4, 2006 979 art. 2 n. 8. RU 2007 6055 art. 35].Vedi ora la LF del 6 ott. 2006 sulle
-prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, in
-vigore dal 1° gen. 2008 (RS 831.30).
+prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+in vigore dal 1° gen. 2008 (RS 831.30).
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
-no di riscossione del canone. Questi sospende la procedura sino al passaggio in
-giudicato della decisione relativa alla domanda di prestazioni complementari.
+3 Chi presenta una domanda di prestazioni complementari alla competente autorità
+
+può depositare contemporaneamente una domanda di esenzione dal canone
+all’organo di riscossione del canone. Questi sospende la procedura sino al passaggio
+in giudicato della decisione relativa alla domanda di prestazioni complementari.
 4 L’organo di riscossione del canone controlla a intervalli regolari se le condizioni
 
 per l’esenzione dall’obbligo di pagare il canone sono ancora adempiute.
@@ -1860,6 +1874,8 @@ sulla protezione dei dati, per quanto applicabili agli organi federali.
 2 L’organo di riscossione del canone, nell’ambito dei compiti di cui all’articolo 65
 capoverso 2, può:
 
+14
+
 a.
 
 comunicare alle società di gestione riconosciute i dati trattati ai fini della
@@ -1871,10 +1887,6 @@ b.
 trasmettere tali dati all’organo competente ai fini della riscossione di tasse
 d’uso per la ricezione via etere (art. 71 LRTV).
 
-3 L’organo di riscossione del canone deve comunicare gratuitamente a un eventuale
-
-suo subentrante i dati necessari per la riscossione del canone e renderli tempestiva14
-
 RS 235.1
 
 27
@@ -1883,7 +1895,9 @@ RS 235.1
 
 Telecomunicazioni
 
-mente accessibili in forma elettronica. Esso è in particolare tenuto a fornirgli, dietro
+3 L’organo di riscossione del canone deve comunicare gratuitamente a un eventuale
+
+suo subentrante i dati necessari per la riscossione del canone e renderli tempestivamente accessibili in forma elettronica. Esso è in particolare tenuto a fornirgli, dietro
 adeguato compenso, il personale e gli strumenti organizzativi indispensabili per
 proseguire il compito affidatogli e a mettergli a disposizione l’infrastruttura tecnica e
 informatica necessaria a tal fine. Su domanda, il compenso è fissato dall’Ufficio
@@ -1917,7 +1931,8 @@ Portata del diritto alla sintesi di avvenimenti pubblici
 
 1 Il diritto alla sintesi di un avvenimento pubblico in Svizzera comprende un contri-
 
-buto di tre minuti al massimo. La durata della sintesi deve essere adeguata all’avvenimento.
+buto di tre minuti al massimo. La durata della sintesi deve essere adeguata
+all’avvenimento.
 2 Se un avvenimento pubblico composto di diverse parti dura al massimo un giorno,
 
 il diritto alla sintesi non concerne le singole parti, bensì l’evento nel suo insieme. Se
@@ -1935,19 +1950,17 @@ Accesso diretto all’avvenimento pubblico
 per poterne riferire in sede di cronaca devono annunciarsi al più tardi 48 ore prima
 dell’inizio dell’avvenimento. L’organizzatore dell’avvenimento pubblico e l’emittente che dispone dei diritti di prima diffusione o dei diritti d’esclusiva decidono al
 più tardi 24 ore prima dell’inizio dell’avvenimento se le condizioni tecniche e lo
-spazio disponile consentono l’accesso diretto. Se non esistono già accordi contrat-
-
 28
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
-tuali, essi danno la priorità alle emittenti terze in grado di garantire la maggiore
+spazio disponile consentono l’accesso diretto. Se non esistono già accordi contrattuali, essi danno la priorità alle emittenti terze in grado di garantire la maggiore
 copertura possibile in Svizzera.
-2 L’accesso diretto delle emittenti terze non deve pregiudicare lo svolgimento del-
+2 L’accesso diretto delle emittenti terze non deve pregiudicare lo svolgimento
+dell’avvenimento e l’esercizio dei diritti di prima diffusione e dei diritti di esclusiva.
 
-l’avvenimento e l’esercizio dei diritti di prima diffusione e dei diritti di esclusiva.
 Art. 70
 
 Fornitura del segnale per la sintesi
@@ -1989,7 +2002,13 @@ Formazione e perfezionamento dei programmisti
 L’Ufficio federale promuove la formazione e il perfezionamento dei programmisti,
 in primo luogo mediante accordi di prestazioni pluriennali con istituzioni che offrono costantemente un ampio ventaglio di corsi di formazione e perfezionamento nel
 settore del giornalismo d’informazione per la radio e la televisione.
+
+29
+
+784.401
 Art. 73
+
+Telecomunicazioni
 
 Ricerca mediatica
 (art. 77 LRTV)
@@ -1997,12 +2016,6 @@ Ricerca mediatica
 1 Di regola, almeno la metà dei proventi della tassa di concessione è utilizzata per
 
 sostenere progetti di ricerca nel settore radiotelevisivo.
-29
-
-784.401
-
-Telecomunicazioni
-
 2 Sono segnatamente sostenuti i progetti di ricerca scientifici i cui risultati fornisco-
 
 no indicazioni sull’evoluzione della radiotelevisione nell’ambito dei programmi,
@@ -2059,7 +2072,7 @@ b.
 sono considerati fondamentali e devono essere messi a disposizione a prezzi
 volti a coprire le spese secondo l’articolo 79 capoverso 2 LRTV.
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -2099,10 +2112,10 @@ Art. 78
 Principio
 (art. 100 LRTV)
 
-1 Gli emolumenti amministrativi riscossi secondo l’articolo 100 LRTV sono calcola-
+1 Gli emolumenti amministrativi riscossi secondo l’articolo 100 LRTV sono calco-
 
-ti in funzione del tempo impiegato.
-2 La tariffa oraria è di 260 franchi.
+lati in funzione del tempo impiegato.
+2 La tariffa oraria è di 210 franchi.15
 3 Per la determinazione della tassa di concessione è riscosso un emolumento ammi-
 
 nistrativo se con il suo comportamento l’emittente genera un onere straordinario.
@@ -2114,6 +2127,10 @@ al semplice rilevamento.
 
 comporta un onere straordinario. L’Ufficio federale ne informa previamente la
 persona assoggettata.
+15
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5855).
 
 31
 
@@ -2125,10 +2142,12 @@ Telecomunicazioni
 Riduzione dell’emolumento amministrativo
 (art. 100 LRTV)
 
-1 Per il rilascio, la modifica o la soppressione di una concessione relativa all’emit-
+1 Per
 
-tenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di 104
-franchi.
+il rilascio, la modifica o la soppressione di una concessione relativa
+all’emittenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di
+84 franchi.16
+
 2 Possono beneficiare di una riduzione supplementare dell’emolumento amministra-
 
 tivo di cui al capoverso 1 e di una riduzione degli emolumenti relativi allo svolgimento di altre attività:
@@ -2149,14 +2168,14 @@ Applicabilità dell’ordinanza generale sugli emolumenti
 (art. 100 LRTV)
 
 Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre
-200415 sugli emolumenti.
+200417 sugli emolumenti.
 
 Titolo ottavo: Disposizioni finali
 Art. 81
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 199716 sulla radiotelevisione è abrogata.
+L’ordinanza del 6 ottobre 199718 sulla radiotelevisione è abrogata.
 Art. 82
 
 Disposizione transitoria
@@ -2171,19 +2190,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-15
 16
+17
+18
 
 32
 
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5855).
 RS 172.041.1
 [RU 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531,
 2006 959 4395]
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
-Allegato 117
+Allegato 119
 (art. 38 lett. a)
 
 Emittenti radiofoniche con mandato di prestazioni;
@@ -2238,7 +2260,7 @@ mobile. Valgono anche per la ricezione stazionaria e quella portatile.
 
 zioni. Suddivide la qualità di ricezione in cinque livelli: molto buona, buona, sufficiente, insufficiente, molto insufficiente.
 
-17
+19
 
 Introdotto dal n. II cpv. 1dell’O del 4 lug. 2007 (RU 2007 3555).
 
@@ -2304,13 +2326,14 @@ quella del programma radiofonico meglio captabile di un’emittente locale o reg
 
 34
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
-3 Se a diverse emittenti è assegnata la medesima zona di copertura locale o regiona-
+3 Se a diverse emittenti è assegnata la medesima zona di copertura locale o regio-
 
-le, devono essere se possibile evitate differenze significative della qualità di ricezione nel nucleo comune.
+nale, devono essere se possibile evitate differenze significative della qualità di
+ricezione nel nucleo comune.
 4 Nel nucleo della zona di copertura di un’emittente locale o regionale, la qualità di
 
 ricezione deve essere equivalente a quella dei programmi radiofonici della SSR.
@@ -2430,7 +2453,7 @@ Zermatt, Saas-Fee, Leukerbad
 
 36
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -2561,7 +2584,7 @@ Kandersteg, Lauterbrunnen, Wengen, Mürren, Grindelwald e Meiringen
 
 38
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -2589,10 +2612,10 @@ Emittente:
 1
 Concessione:
 con mandato di prestazioni
-Zone di copertura: Cantone di Soletta senza i circondari Thierstein e Dorneck; circondari Wangen a. A. e Büren (senza Comuni a
-sud ovest di Büren a. A.); circondari Aarwangen e
-Fraubrunnen a nord della linea Langenthal – Fraubrunnen; Comuni Aarau, Aarburg, Rothrist, Oftringen e
-Zofingen; autostrada A1 Berna-Wankdorf – Suhr
+Zone di copertura: Cantone di Soletta senza i circondari Thierstein e
+Dorneck; circondari Wangen a. A. e Büren (senza
+Comuni a sud ovest di Büren a. A.); circondari Aarwangen e Fraubrunnen a nord della linea Langenthal –
+Fraubrunnen; Comuni Aarau, Aarburg, Rothrist, Oftringen e Zofingen; autostrada A1 Berna-Wankdorf – Suhr
 Nucleo:
 zona pedemontana meridionale del Giura da Grenchen
 sino a Olten; Comuni Herzogenbuchsee, Langenthal,
@@ -2689,7 +2712,7 @@ Stans – Engelberg
 
 40
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 20.
 
@@ -2839,7 +2862,7 @@ agglomerato Sciaffusa; circondario Diessenhofen; tratta
 Rheinklingen – Eschenz; autostrada A4 Sciaffusa –
 Winterthur-Wülflingen
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 784.401
 
@@ -2864,7 +2887,7 @@ con mandato di prestazioni
 Onere:
 la concessione obbliga l’emittente a diffondere una
 finestra quotidiana di programmi per ciascuna sua zona
-di copertura nei Cantoni Zurigo / Sciaffusa, Turgovia e
+di copertura nei Cantoni Zurigo/Sciaffusa, Turgovia e
 S. Gallo. I programmi devono essere prodotti nelle
 rispettive zone.
 Zone di copertura: Cantone Turgovia; circondari Winterthur, Bülach (senza
@@ -2973,9 +2996,9 @@ A2 Monte Ceneri – Chiasso
 
 784.401
 
-Radiotelevisione – O
+Radiotelevisione. O
 
-Allegato 218
+Allegato 220
 (art. 38 lett. b)
 
 Emittenti televisive regionali con partecipazione al canone;
@@ -2986,7 +3009,8 @@ Principi generali sulla diffusione
 
 1 I programmi delle emittenti televisive con partecipazione al canone sono diffusi su
 
-linea conformemente all’articolo 59 capoverso 1 lettera b LRTV. Nei casi espressamente previsti al numero 2, la diffusione avviene anche conformemente all’articolo 53 lettera b LRTV via etere in standard digitale DVB-T (Digital Video Broadcasting – Terrestrial).
+linea conformemente all’articolo 59 capoverso 1 lettera b LRTV. Nei casi espressamente previsti al numero 2, la diffusione avviene anche conformemente all’articolo 53 lettera b LRTV via etere in standard digitale DVB-T (Digital Video
+Broadcasting – Terrestrial).
 2 Se un programma viene inserito in una rete di linee che oltrepassa i limiti della
 
 zona di copertura, l’emittente è tenuta a fare in modo che la diffusione effettiva sia
@@ -3006,7 +3030,7 @@ nelle seguenti zone di copertura:
 
 2.
 
-18
+20
 
 Regione Ginevra
 Zona di copertura:
@@ -3105,7 +3129,7 @@ Uri; circondari Zofingen, Kulm, Muri (AG) e Affoltern
 
 784.401
 
-Radiotelevisione – O
+Radiotelevisione. O
 
 10.
 
@@ -3154,7 +3178,7 @@ su linee e in digitale via etere
 
 Telecomunicazioni
 
-Allegato 319
+Allegato 321
 (art. 52 cpv. 2)
 
 Elenco dei programmi esteri che devono essere diffusi su linea
@@ -3190,7 +3214,7 @@ Rai Uno
 Nella lingua della rispettiva regione linguistica:
 –
 
-19
+21
 
 48
 
