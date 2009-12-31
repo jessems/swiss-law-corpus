@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122115/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ erstellt, kann der Staat Beiträge gewähren.
 Bahnhöfe und Haltestellen für Fussgänger und für den Zubringer- der Gemeinden
 verkehr sowie für diejenigen Publikumsanlagen, welche über den Normalausbau hinausgehen.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 1
 
@@ -109,8 +109,9 @@ und drei Vertretern der übrigen Gemeinden des Kantons. Der Direktor
 des Verkehrsverbundes nimmt an den Sitzungen mit beratender Stimme
 teil.
 2 Der Bund und die Schweizerischen Bundesbahnen ordnen ihre
-Vertreter ab. Der Regierungsrat wählt auf seine Amtsdauer die Vertreter
-des Kantons und auf Vorschlag der Gemeinden deren Vertreter.
+Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat
+die Vertreter des Kantons und auf Vorschlag der Gemeinden deren
+Vertreter.5
 3 Die Sitzungen des Verkehrsrates sind nicht öffentlich.4
 § 15. 1 Die unmittelbare Leitung des Verkehrsverbundes besorgt 2. Direktion
 eine Direktion, welche administrativ der Direktion der Volkswirtschaft
@@ -119,9 +120,9 @@ angegliedert ist.
 auf Vorschlag des Verkehrsrates.
 § 16. Der Verkehrsrat erlässt ein Reglement über die Organisation 3. Geschäftsdes Verkehrsverbundes. Dieses bedarf der Genehmigung durch den reglement
 Regierungsrat.
-§ 17. 1 Der Verkehrsrat setzt den für das Verbundangebot gelten- Aufgaben
-den Tarif sowie das Fahrausweissortiment nach Anhören der Gemein- 1. Verbundtarif
-den, der regionalen Verkehrskonferenzen und der Transportunternehmungen fest. Der Tarif bedarf der Genehmigung durch den
+§ 17. 1 Der Verkehrsrat setzt den für das Verbundangebot gel- Aufgaben
+tenden Tarif sowie das Fahrausweissortiment nach Anhören der Ge- 1. Verbundtarif
+meinden, der regionalen Verkehrskonferenzen und der Transportunternehmungen fest. Der Tarif bedarf der Genehmigung durch den
 Regierungsrat.
 2 Der Verbundtarif gilt für das gesamte öffentliche Verkehrsangebot innerhalb des Verbundgebietes. Für Fahrten, die über die Verbundgebietsgrenze hinausgehen, gelten die Tarife der benutzten Transportunternehmungen.
 3 Die Zulassung anderer Fahrausweise für Fahrten im Verbundgebiet bedarf einer Vereinbarung mit dem Verkehrsverbund über die
@@ -132,7 +133,7 @@ den Transportunternehmungen.
 planverdichtungen und zusätzliche Linien eingeführt. Die Verordnung a. Grundsatz
 regelt die Einzelheiten. Sie bedarf der Genehmigung durch den Kantonsrat.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 3
 
@@ -151,8 +152,8 @@ Kostenverteilschlüssel fest.
 Gemeindeanträge. Die Verkehrskonferenzen werden, nach Anhören
 der Gemeinden, vom Verkehrsrat nach Verkehrsräumen gebildet. Sie
 besitzen ein selbständiges Antragsrecht.
-3 Im Rahmen der regionalen Verkehrskonferenzen entscheiden die
-betroffenen Gemeinden selbständig über die Ausgestaltung der
+3 Im Rahmen der regionalen Verkehrskonferenzen entscheiden
+die betroffenen Gemeinden selbständig über die Ausgestaltung der
 Grundversorgung. Vorbehalten bleiben Entscheide des Verkehrsrates
 im Interesse einer übergeordneten Koordination.
 4 Die Verordnung regelt die Einzelheiten.
@@ -213,8 +214,7 @@ den in den Transportverträgen festgelegten Beträgen.
 § 26. 1 Der Verkehrsverbund erfüllt seine Aufgaben innerhalb 3. Ausgleich
 des Rahmenkredites, der vom Kantonsrat für eine Fahrplanperiode der Kostenunterdeckung
 von mindestens zwei Jahren festgelegt wird.
-2 Eine Kostenunterdeckung des Verkehrsverbundes wird je zur
-Hälfte vom Staat und von den Gemeinden getragen.
+2 Eine Kostenunterdeckung des Verkehrsverbundes wird je zur Hälfte vom Staat und von den Gemeinden getragen.
 § 27. 1 Die Aufteilung der Gemeindebeiträge erfolgt zu 80% nach 4. Gemeindebeiträge
 dem Verkehrsangebot und zu 20% nach der Steuerkraft.
 im Besonderen
@@ -223,7 +223,7 @@ enthält Grenzen der Belastung der Gemeinden. Er bedarf der Genehmigung durch de
 § 28. Mit dem Rahmenkredit beschliesst der Kantonsrat Grund- 5. Angebotssätze über die Tarifordnung sowie die mittel- und langfristige Entwick- und Tarifpolitik
 lung des Angebots.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 5
 
@@ -314,8 +314,10 @@ Text siehe OS 50, 399.
 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
 4 Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+5 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 2
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 7
