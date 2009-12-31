@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6904c290-5938-4005-abae-ee5c8e8828b1/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e78c4068-e27a-4de1-a7df-5efb06144100/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "portal-html"
 ---
@@ -300,13 +300,17 @@ décrète
 
 <sup>1</sup> Le non-respect par les bénéficiaires de leurs devoirs dans le cadre de leur prise en charge par l'ORP est sanctionné par une réduction des prestations financières au sens de la LASV.
 
+###### Art. 23c Effet suspensif[^33]
+
+<sup>1</sup> Les sanctions administratives au sens de l'article 23b sont directement exécutoires. Les recours n'ont pas d'effet suspensif.
+
 ### Section II Mesures cantonales d'insertion professionnelle
 
-###### Art. 24 Buts[^33]
+###### Art. 24 Buts[^34]
 
 <sup>1</sup> Les mesures cantonales d'insertion professionnelle visent à améliorer l'aptitude au placement des demandeurs d'emploi et à favoriser le retour en emploi par des activités qualifiantes servant la concrétisation d'un projet professionnel réaliste.
 
-<sup>2</sup> Elles sont octroyées selon les mêmes critères que les mesures du marché du travail prévues par la LACI[^34] .
+<sup>2</sup> Elles sont octroyées selon les mêmes critères que les mesures du marché du travail prévues par la LACI[^35] .
 
 ###### Art. 25 Ayants droit
 
@@ -325,7 +329,7 @@ décrète
 
 <sup>3</sup> Le règlement peut prévoir l'octroi de mesures d'insertion professionnelle à des personnes qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
 
-###### Art. 26 Mesures cantonales d'insertion professionnelle[^35]
+###### Art. 26 Mesures cantonales d'insertion professionnelle[^36]
 
 <sup>1</sup> Sont considérées comme mesures cantonales d'insertion professionnelle :
 
@@ -378,7 +382,7 @@ décrète
 
 #### Sous-section IV Soutien à la prise d'activité indépendante
 
-###### Art. 31 Soutien à la prise d'activité indépendante[^36]
+###### Art. 31 Soutien à la prise d'activité indépendante[^37]
 
 <sup>1</sup> Les demandeurs d'emploi, qui souhaitent créer une entreprise, peuvent bénéficier d'un soutien à la prise d'activité indépendante par le biais :
 
@@ -386,15 +390,15 @@ décrète
 - b. ... ;
 - c. d'un suivi par l'ORP.
 
-###### Art. 32 …[^37]
+###### Art. 32 …[^38]
 
 #### Sous-section V ...
 
-###### Art. 33 …[^38]
+###### Art. 33 …[^39]
 
 #### Sous-section VI Emplois d'insertion
 
-###### Art. 34 Emplois d'insertion[^39]
+###### Art. 34 Emplois d'insertion[^40]
 
 <sup>1</sup> Un emploi d'insertion peut être octroyé aux demandeurs d'emploi difficiles à placer afin de favoriser leur insertion professionnelle.
 
@@ -410,7 +414,7 @@ décrète
 
 <sup>3</sup> Le règlement détermine le salaire et la durée de l'emploi d'insertion.
 
-###### Art. 35 Ayants droit[^40]
+###### Art. 35 Ayants droit[^41]
 
 <sup>1</sup> L'emploi d'insertion est accordé au demandeur d'emploi :
 
@@ -423,7 +427,7 @@ décrète
 
 ### Section III Suppression des mesures cantonales d'insertion professionnelle
 
-###### Art. 36 Suppression et restitution[^41]
+###### Art. 36 Suppression et restitution[^42]
 
 <sup>1</sup> La violation des obligations liées à l'octroi des mesures cantonales d'insertion professionnelle peut donner lieu à leur suppression et à la restitution des sommes perçues indûment, avec intérêt et frais. L'article 41 de la LASV demeure réservé.
 
@@ -451,7 +455,7 @@ décrète
 
 ###### Art. 40 Financement des organes d'exécution de la LACI et des mesures cantonales
 
-<sup>1</sup> La participation financière du canton prévue par la LACI[^2] et les dépenses et revenus engagés en vertu du chapitre 3 de la présente loi sont répartis entre le canton et les communes selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale (LOF)[^42] .
+<sup>1</sup> La participation financière du canton prévue par la LACI[^2] et les dépenses et revenus engagés en vertu du chapitre 3 de la présente loi sont répartis entre le canton et les communes selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale (LOF)[^43] .
 
 ###### Art. 41 Contrôles
 
@@ -461,7 +465,7 @@ décrète
 
 ###### Art. 42 Annonce des licenciements et des fermetures d'entreprises
 
-<sup>1</sup> Les employeurs annoncent au Service les licenciements et les fermetures d'entreprise, conformément à la LSE et son ordonnance d'exécution[^43] .
+<sup>1</sup> Les employeurs annoncent au Service les licenciements et les fermetures d'entreprise, conformément à la LSE et son ordonnance d'exécution[^44] .
 
 <sup>2</sup> Le Service informe dans les meilleurs délais la Commission cantonale tripartite pour l'emploi des fermetures ou licenciements au sens du présent article.
 
@@ -507,17 +511,17 @@ décrète
 
 <sup>3</sup> Il peut prescrire toutes les mesures de protection de la santé dont l'expérience a démontré la nécessité, que l'état de la technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de l'entreprise.
 
-###### Art. 47 Jours fériés[^44]
+###### Art. 47 Jours fériés[^45]
 
 <sup>1</sup> Les jours fériés assimilés aux dimanches au sens de la LTr[^4] sont : le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne fédéral et Noël.
 
 <sup>2</sup> Les conventions collectives de travail et les contrats-types de travail peuvent introduire des jours de congé supplémentaires aux jours fériés susmentionnés."
 
-###### Art. 48 …[^45]
+###### Art. 48 …[^46]
 
 ###### Art. 49 Approbation des plans et examen des plans
 
-<sup>1</sup> Toute construction, transformation ou agrandissement d'une entreprise industrielle ou d'une entreprise non industrielle assimilée au sens de la LTr[^4] doit faire l'objet d'une approbation préalable des plans selon la procédure prévue par l'ordonnance 4 relative à la LTr[^46] .
+<sup>1</sup> Toute construction, transformation ou agrandissement d'une entreprise industrielle ou d'une entreprise non industrielle assimilée au sens de la LTr[^4] doit faire l'objet d'une approbation préalable des plans selon la procédure prévue par l'ordonnance 4 relative à la LTr[^47] .
 
 <sup>2</sup> Les autres entreprises occupant au moins un travailleur ont la possibilité de faire examiner leurs plans auprès du Service afin de s'assurer de leur conformité.
 
@@ -531,7 +535,7 @@ décrète
 
 ###### Art. 51 Compétences du Service en matière de LAA
 
-<sup>1</sup> Le Service surveille l'application des prescriptions sur la sécurité au travail dans les entreprises et quant aux équipements de travail (art. 81 et ss LAA du 20 mars 1981[^5] et ses ordonnances d'exécution[^47] ), notamment dans le cadre de l'appel à des médecins du travail et autres spécialistes de la sécurité au travail, à moins qu'un autre organe d'exécution au sens des articles 48 et ss de l'ordonnance sur la prévention des accidents (ci-après : OPA)[^48] ne soit compétent.
+<sup>1</sup> Le Service surveille l'application des prescriptions sur la sécurité au travail dans les entreprises et quant aux équipements de travail (art. 81 et ss LAA du 20 mars 1981[^5] et ses ordonnances d'exécution[^48] ), notamment dans le cadre de l'appel à des médecins du travail et autres spécialistes de la sécurité au travail, à moins qu'un autre organe d'exécution au sens des articles 48 et ss de l'ordonnance sur la prévention des accidents (ci-après : OPA)[^49] ne soit compétent.
 
 <sup>2</sup> Il peut prescrire toutes les mesures de prévention des accidents professionnels dont l'expérience a démontré la nécessité, que l'état de la technique permet d'appliquer et qui sont adaptées aux conditions données.
 
@@ -539,7 +543,7 @@ décrète
 
 ###### Art. 52 Compétences du Service en matière de LSIT
 
-<sup>1</sup> Le Service participe à l'exécution de la LSIT[^6] et de son ordonnance d'exécution[^49] .
+<sup>1</sup> Le Service participe à l'exécution de la LSIT[^6] et de son ordonnance d'exécution[^50] .
 
 <sup>2</sup> A ce titre, il veille à ce que les employeurs utilisent des installations et appareils techniques répondant aux normes de sécurité.
 
@@ -557,7 +561,7 @@ décrète
 
 ###### Art. 54 Coordination et collaboration
 
-<sup>1</sup> Le Service coordonne les mesures d'exécution des lois et ordonnances citées aux sections 2 à 4 du présent chapitre avec les prescriptions de police relevant de la compétence d'autres départements, institutions ou autorités (art. 71 lit. c LTr[^4] et art. 104 OPA[^48] ) et peut solliciter leur intervention dans l'exercice de ses tâches. Est en particulier réservée la loi vaudoise sur l'aménagement du territoire et les constructions (LATC)[^50] et son règlement d'application (RATC)[^51] .
+<sup>1</sup> Le Service coordonne les mesures d'exécution des lois et ordonnances citées aux sections 2 à 4 du présent chapitre avec les prescriptions de police relevant de la compétence d'autres départements, institutions ou autorités (art. 71 lit. c LTr[^4] et art. 104 OPA[^49] ) et peut solliciter leur intervention dans l'exercice de ses tâches. Est en particulier réservée la loi vaudoise sur l'aménagement du territoire et les constructions (LATC)[^51] et son règlement d'application (RATC)[^52] .
 
 <sup>2</sup> Dans le cadre de ses compétences d'exécution, le Service collabore avec la Commission Fédérale de Coordination pour la Sécurité au Travail (CFST), le seco et la Caisse nationale suisse d'assurance en cas d'accidents (suva) et peut solliciter la coopération de toute autre institution reconnue dans le domaine de la protection de la santé, de la sécurité des travailleurs et de la médecine du travail.
 
@@ -583,9 +587,9 @@ décrète
 
 ###### Art. 58 Compétences du Service en matière de travail à domicile
 
-<sup>1</sup> Le Service est l'autorité cantonale d'exécution de la LTrD[^9] et de son ordonnance d'exécution[^52] .
+<sup>1</sup> Le Service est l'autorité cantonale d'exécution de la LTrD[^9] et de son ordonnance d'exécution[^53] .
 
-<sup>2</sup> Il est en outre l'autorité compétente chargée d'exécuter les activités qui lui sont dévolues en vertu de l'arrêté fédéral tendant à encourager le travail à domicile[^10] et de son ordonnance d'exécution[^53] .
+<sup>2</sup> Il est en outre l'autorité compétente chargée d'exécuter les activités qui lui sont dévolues en vertu de l'arrêté fédéral tendant à encourager le travail à domicile[^10] et de son ordonnance d'exécution[^54] .
 
 ### Section IX Durée du travail et du repos des conducteurs professionnels de véhicules automobiles
 
@@ -593,11 +597,11 @@ décrète
 
 <sup>1</sup> Le Service est l'autorité cantonale compétente pour contrôler l'exécution des ordonnances relatives à la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (OTR1[^7] et OTR2[^8] ) dans les entreprises.
 
-<sup>2</sup> La loi vaudoise sur la circulation routière (LVCR)[^54] et son règlement d'application (RLVCR)[^55] sont réservés.
+<sup>2</sup> La loi vaudoise sur la circulation routière (LVCR)[^55] et son règlement d'application (RLVCR)[^56] sont réservés.
 
-### Section X ...[^56]
+### Section X ...[^57]
 
-###### Art. 60 …[^57]
+###### Art. 60 …[^58]
 
 ### Section XI Obligation des parties signataires de conventions collectives de travail
 
@@ -629,9 +633,9 @@ décrète
 
 # Titre IV Main-d'oeuvre étrangère
 
-## Chapitre I Exécution de la LEtr et de l'OLCP[^58]
+## Chapitre I Exécution de la LEtr et de l'OLCP[^59]
 
-###### Art. 64 Compétences du Service en matière de LEtr[^59]
+###### Art. 64 Compétences du Service en matière de LEtr[^60]
 
 <sup>1</sup> Le Service est l'autorité du marché du travail au sens de la LEtr . A ce titre, il est notamment compétent pour :
 
@@ -647,7 +651,7 @@ décrète
 - b. appliquer les mesures transitoires prévues aux citoyens de l'Union européenne qui souhaitent l'autorisation d'exercer une activité lucrative dans le canton;
 - c. recevoir et traiter les annonces de prise d'une activité limitée à trois mois par année civile.
 
-###### Art. 66 Base de données informatique[^60]
+###### Art. 66 Base de données informatique[^61]
 
 <sup>1</sup> Le Service crée et exploite une base de données pour le recensement et le traitement des demandes qui lui sont transmises comme objet de sa compétence par les employeurs, les indépendants et les travailleurs étrangers, visant à l'octroi d'une autorisation d'exercer une activité lucrative salariée ou indépendante.
 
@@ -677,27 +681,27 @@ décrète
 
 <sup>2</sup> Il est compétent pour recevoir les annonces de travail détaché et transmet les documents et renseignements y relatifs aux commissions paritaires instituées ou aux partenaires sociaux parties à une convention collective de travail étendue.
 
-# Titre V Lutte contre le travail au noir[^61]
+# Titre V Lutte contre le travail au noir[^62]
 
-## Chapitre I ...[^62]
+## Chapitre I ...[^63]
 
-###### Art. 72 Organe de contrôle[^63]
+###### Art. 72 Organe de contrôle[^64]
 
 <sup>1</sup> …
 
-<sup>2</sup> Le Service est l'organe de contrôle cantonal compétent au sens de la LTN[^64] .
+<sup>2</sup> Le Service est l'organe de contrôle cantonal compétent au sens de la LTN[^65] .
 
 <sup>3</sup> …
 
-###### Art. 73 …[^65]
+###### Art. 73 …[^66]
 
-###### Art. 74 …[^66]
+###### Art. 74 …[^67]
 
-## Chapitre II ...[^67]
+## Chapitre II ...[^68]
 
-###### Art. 75 Exécution des contrôles[^68]
+###### Art. 75 Exécution des contrôles[^69]
 
-<sup>1</sup> Les contrôles sont exécutés conformément à la LTN[^64] .
+<sup>1</sup> Les contrôles sont exécutés conformément à la LTN[^65] .
 
 <sup>2</sup> …
 
@@ -705,29 +709,29 @@ décrète
 
 <sup>4</sup> Si les spécificités du cas le requièrent, il peut être fait appel aux services d'experts extérieurs.
 
-###### Art. 76 …[^69]
+###### Art. 76 …[^70]
 
-###### Art. 77 …[^70]
+###### Art. 77 …[^71]
 
-## Chapitre III ...[^71]
+## Chapitre III ...[^72]
 
-###### Art. 78 …[^72]
+###### Art. 78 …[^73]
 
-###### Art. 79 Emoluments[^73]
+###### Art. 79 Emoluments[^74]
 
-<sup>1</sup> Les émoluments prévus par la LTN[^64] et son ordonnance d'application[^74] , y compris les honoraires d'experts extérieurs, sont mis à la charge des personnes physiques ou morales contrevenantes par voie de décision.
+<sup>1</sup> Les émoluments prévus par la LTN[^65] et son ordonnance d'application[^75] , y compris les honoraires d'experts extérieurs, sont mis à la charge des personnes physiques ou morales contrevenantes par voie de décision.
 
 <sup>2</sup> …
 
-###### Art. 80 Obligation des autorités administratives et judiciaires[^75]
+###### Art. 80 Obligation des autorités administratives et judiciaires[^76]
 
 <sup>1</sup> …
 
 <sup>2</sup> Les autorités administratives ou judiciaires, qui prononcent les sanctions ou mesures administratives selon les dispositions applicables au domaine concerné, informent le Service de leurs décisions et jugements entrés en force.
 
-# Titre Vbis Collaboration avec des tiers[^76]
+# Titre Vbis Collaboration avec des tiers[^77]
 
-###### Art. 81 Collaboration[^77]
+###### Art. 81 Collaboration[^78]
 
 <sup>1</sup> Le Conseil d'Etat collabore avec les partenaires sociaux ou d'autres organismes souhaitant contribuer à un meilleur équilibre et un meilleur contrôle du marché du travail. Il peut conclure des conventions avec eux.
 
@@ -735,13 +739,13 @@ décrète
 
 <sup>3</sup> …
 
-# Titre VI Décisions, oppositions et recours[^78]
+# Titre VI Décisions, oppositions et recours[^79]
 
-###### Art. 82 Forme des décisions[^79]
+###### Art. 82 Forme des décisions[^80]
 
 <sup>1</sup> Les décisions des autorités chargées de l'application de la présente loi sont communiquées par écrit aux personnes et entreprises concernées. Elles sont motivées et indiquent les voies de droit.
 
-###### Art. 83 Procédure en matière d'assurances sociales[^80]
+###### Art. 83 Procédure en matière d'assurances sociales[^81]
 
 <sup>1</sup> Les décisions rendues par les ORP en application de la LACI[^2] peuvent faire l'objet d'une opposition auprès du Service.
 
@@ -749,25 +753,25 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 84 Recours administratifs[^81]
+###### Art. 84 Recours administratifs[^82]
 
 <sup>1</sup> Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du Service.
 
 <sup>2</sup> Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du Département.
 
-<sup>3</sup> La loi sur la procédure administrative[^82] est applicable.
+<sup>3</sup> La loi sur la procédure administrative[^83] est applicable.
 
-###### Art. 85 Recours externes[^83]
+###### Art. 85 Recours externes[^84]
 
-<sup>1</sup> La loi sur la procédure administrative[^82] est applicable aux décisions rendues en application de la LSE[^1] , de la LTr[^84] , de la LTrD[^9] , de la LTN[^64] , de la LEtr et des dispositions fédérales applicables en matière de mesures d'accompagnement (art. 67), à la procédure de recours auprès du Service en application du titre II, chapitre 3, ainsi qu'aux recours contre lesdites décisions.
+<sup>1</sup> La loi sur la procédure administrative[^83] est applicable aux décisions rendues en application de la LSE[^1] , de la LTr[^85] , de la LTrD[^9] , de la LTN[^65] , de la LEtr et des dispositions fédérales applicables en matière de mesures d'accompagnement (art. 67), à la procédure de recours auprès du Service en application du titre II, chapitre 3, ainsi qu'aux recours contre lesdites décisions.
 
 <sup>2</sup> …
 
 # Titre VII Disposition pénale
 
-###### Art. 86 Disposition pénale[^85]
+###### Art. 86 Disposition pénale[^86]
 
-<sup>1</sup> Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale sur les contraventions (LContr)[^86] .
+<sup>1</sup> Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale sur les contraventions (LContr)[^87] .
 
 <sup>2</sup> Demeurent réservées les sanctions prévues par les législations spécifiques.
 
@@ -816,64 +820,65 @@ décrète
 [^30]: Historique: Modif. 6 du 01.07.2008 (Modification ; entrée en vigueur au 01.11.2008)
 [^31]: Historique: Modif. 6 du 01.07.2008 (Introduction Art. 23a; entrée en vigueur au 01.11.2008)
 [^32]: Historique: Modif. 6 du 01.07.2008 (Introduction Art. 23b; entrée en vigueur au 01.11.2008)
-[^33]: Historique: Modif. 6 du 01.07.2008 (Introduction Al. 2; entrée en vigueur au 01.11.2008)
-[^34]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
-[^35]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Modification Al. 1 f; entrée en vigueur au 01.01.2012; Abrogation Al. 1 e; entrée en vigueur au 01.01.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
-[^36]: Historique: Modif. 1 du 03.10.2006 (Abrogation Al. 1 b; entrée en vigueur au 01.01.2007)
-[^37]: Historique: Modif. 1 du 03.10.2006 (Abrogation Art. 32; entrée en vigueur au 01.01.2007)
-[^38]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 33; entrée en vigueur au 01.11.2008)
-[^39]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Abrogation Al. 1,2 c-f; entrée en vigueur au 01.01.2012; Introduction Al. 2h; entrée en vigueur au 01.01.2012; Modification Al. 2 a,b,g,3; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
-[^40]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Abrogation Art. 35; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
-[^41]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
-[^42]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^43]: Ordonnance du 16.01.1991 sur le service de l’emploi et la location de services (RS 823.111)
-[^44]: Historique: Modif. 2 du 20.02.2007 (Modification Art. 47; entrée en vigueur au 01.09.2007)
-[^45]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 48; entrée en vigueur au 01.11.2008)
-[^46]: Ordonnance 4 du 18.08.1993 relative à la loi sur le travail (RS 822.114)
-[^47]: Ordonnance du 20.12.1982 sur l’assurance-accidents (RS 832.202)
-[^48]: Ordonnance du 19.12.1983 sur la prévention des accidents et des maladies professionnelles (RS 832.30)
-[^49]: Ordonnance du 12.06.1995 sur la sécurité d’installations et d’appareils techniques (RS 819.11)
-[^50]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^51]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^52]: Ordonnance du 20.12.1982 concernant le travail à domicile (RS 822.311)
-[^53]: Ordonnance du 28.06.1949 sur l’encouragement du travail à domicile (RS 822.321)
-[^54]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
-[^55]: Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (BLV 741.01.1)
-[^56]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
-[^57]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 60; entrée en vigueur au 01.11.2008)
-[^58]: Historique: Modif. 6 du 01.07.2008 (Modification ; entrée en vigueur au 01.11.2008)
-[^59]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1 a,c; entrée en vigueur au 01.11.2008)
-[^60]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Abrogation Art. 66; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
-[^61]: Historique: Modif. 6 du 01.07.2008 (Modification ; entrée en vigueur au 01.11.2008)
-[^62]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
-[^63]: Historique: Modif. 6 du 01.07.2008 (Modification Al. t,2; entrée en vigueur au 01.11.2008; Abrogation Al. 1,3; entrée en vigueur au 01.11.2008)
-[^64]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
-[^65]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 73; entrée en vigueur au 01.11.2008)
-[^66]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 74; entrée en vigueur au 01.11.2008)
-[^67]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
-[^68]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008; Abrogation Al. 2-3; entrée en vigueur au 01.11.2008)
-[^69]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 76; entrée en vigueur au 01.11.2008)
-[^70]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 77; entrée en vigueur au 01.11.2008)
-[^71]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
-[^72]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 78; entrée en vigueur au 01.11.2008)
-[^73]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008; Abrogation Al. 2; entrée en vigueur au 01.11.2008)
-[^74]: Ordonnance du 06.09.2006 concernant des mesures en matière de lutte contre le travail au noir (RS 822.411)
-[^75]: Historique: Modif. 6 du 01.07.2008 (Abrogation Al. 1; entrée en vigueur au 01.11.2008; Modification Al. 2; entrée en vigueur au 01.11.2008)
-[^76]: Historique: Modif. 6 du 01.07.2008 (Introduction ; entrée en vigueur au 01.11.2008)
-[^77]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1-2; entrée en vigueur au 01.11.2008; Abrogation Al. 3; entrée en vigueur au 01.11.2008)
-[^78]: Historique: Modif. 9 du 01.11.2011 (Modification ; entrée en vigueur au 01.01.2012)
-[^79]: Historique: Modif. 7 du 28.10.2008 (Abrogation Art. 82; entrée en vigueur au 01.01.2009)
-[^80]: Historique: Modif. 3 du 12.06.2007 (Modification Al. t; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 5 du 06.05.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 7 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
-[^81]: Historique: Modif. 7 du 28.10.2008 (Modification Art. 84; entrée en vigueur au 01.01.2009)
-[^82]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^83]: Historique: Modif. 4 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 01.07.2008 (Modification Art. 85; entrée en vigueur au 01.11.2008) / Modif. 7 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^84]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[^85]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^86]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^87]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[^88]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^89]: Code des obligations du 30 mars 1911, RS 220
-[^90]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^91]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^92]: Voir l'organigramme de l'Etat de Vaud
-[^93]: Règlement du 02.11.1977 d'application de la loi vaudoise du 25.11.1974 sur la circulation routière (BLV 741.01.1)
+[^33]: Historique: Modif. 8 du 09.12.2009 (Introduction Art. 23c; entrée en vigueur au 01.01.2010)
+[^34]: Historique: Modif. 6 du 01.07.2008 (Introduction Al. 2; entrée en vigueur au 01.11.2008)
+[^35]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
+[^36]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Modification Al. 1 f; entrée en vigueur au 01.01.2012; Abrogation Al. 1 e; entrée en vigueur au 01.01.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
+[^37]: Historique: Modif. 1 du 03.10.2006 (Abrogation Al. 1 b; entrée en vigueur au 01.01.2007)
+[^38]: Historique: Modif. 1 du 03.10.2006 (Abrogation Art. 32; entrée en vigueur au 01.01.2007)
+[^39]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 33; entrée en vigueur au 01.11.2008)
+[^40]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Abrogation Al. 1,2 c-f; entrée en vigueur au 01.01.2012; Introduction Al. 2h; entrée en vigueur au 01.01.2012; Modification Al. 2 a,b,g,3; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
+[^41]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Abrogation Art. 35; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
+[^42]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
+[^43]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^44]: Ordonnance du 16.01.1991 sur le service de l’emploi et la location de services (RS 823.111)
+[^45]: Historique: Modif. 2 du 20.02.2007 (Modification Art. 47; entrée en vigueur au 01.09.2007)
+[^46]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 48; entrée en vigueur au 01.11.2008)
+[^47]: Ordonnance 4 du 18.08.1993 relative à la loi sur le travail (RS 822.114)
+[^48]: Ordonnance du 20.12.1982 sur l’assurance-accidents (RS 832.202)
+[^49]: Ordonnance du 19.12.1983 sur la prévention des accidents et des maladies professionnelles (RS 832.30)
+[^50]: Ordonnance du 12.06.1995 sur la sécurité d’installations et d’appareils techniques (RS 819.11)
+[^51]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^52]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^53]: Ordonnance du 20.12.1982 concernant le travail à domicile (RS 822.311)
+[^54]: Ordonnance du 28.06.1949 sur l’encouragement du travail à domicile (RS 822.321)
+[^55]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[^56]: Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (BLV 741.01.1)
+[^57]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
+[^58]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 60; entrée en vigueur au 01.11.2008)
+[^59]: Historique: Modif. 6 du 01.07.2008 (Modification ; entrée en vigueur au 01.11.2008)
+[^60]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1 a,c; entrée en vigueur au 01.11.2008)
+[^61]: Historique: Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Abrogation Art. 66; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012)
+[^62]: Historique: Modif. 6 du 01.07.2008 (Modification ; entrée en vigueur au 01.11.2008)
+[^63]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
+[^64]: Historique: Modif. 6 du 01.07.2008 (Modification Al. t,2; entrée en vigueur au 01.11.2008; Abrogation Al. 1,3; entrée en vigueur au 01.11.2008)
+[^65]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
+[^66]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 73; entrée en vigueur au 01.11.2008)
+[^67]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 74; entrée en vigueur au 01.11.2008)
+[^68]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
+[^69]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008; Abrogation Al. 2-3; entrée en vigueur au 01.11.2008)
+[^70]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 76; entrée en vigueur au 01.11.2008)
+[^71]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 77; entrée en vigueur au 01.11.2008)
+[^72]: Historique: Modif. 6 du 01.07.2008 (Abrogation ; entrée en vigueur au 01.11.2008)
+[^73]: Historique: Modif. 6 du 01.07.2008 (Abrogation Art. 78; entrée en vigueur au 01.11.2008)
+[^74]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008; Abrogation Al. 2; entrée en vigueur au 01.11.2008)
+[^75]: Ordonnance du 06.09.2006 concernant des mesures en matière de lutte contre le travail au noir (RS 822.411)
+[^76]: Historique: Modif. 6 du 01.07.2008 (Abrogation Al. 1; entrée en vigueur au 01.11.2008; Modification Al. 2; entrée en vigueur au 01.11.2008)
+[^77]: Historique: Modif. 6 du 01.07.2008 (Introduction ; entrée en vigueur au 01.11.2008)
+[^78]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1-2; entrée en vigueur au 01.11.2008; Abrogation Al. 3; entrée en vigueur au 01.11.2008)
+[^79]: Historique: Modif. 9 du 01.11.2011 (Modification ; entrée en vigueur au 01.01.2012)
+[^80]: Historique: Modif. 7 du 28.10.2008 (Abrogation Art. 82; entrée en vigueur au 01.01.2009)
+[^81]: Historique: Modif. 3 du 12.06.2007 (Modification Al. t; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 5 du 06.05.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 7 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
+[^82]: Historique: Modif. 7 du 28.10.2008 (Modification Art. 84; entrée en vigueur au 01.01.2009)
+[^83]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^84]: Historique: Modif. 4 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 01.07.2008 (Modification Art. 85; entrée en vigueur au 01.11.2008) / Modif. 7 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^85]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[^86]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^87]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^88]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^89]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^90]: Code des obligations du 30 mars 1911, RS 220
+[^91]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^92]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^93]: Voir l'organigramme de l'Etat de Vaud
+[^94]: Règlement du 02.11.1977 d'application de la loi vaudoise du 25.11.1974 sur la circulation routière (BLV 741.01.1)
