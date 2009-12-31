@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/10528/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/10530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 2)
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 834.420
 
@@ -64,7 +64,6 @@ Pflegeheim
 Mittlere Strasse 15
 4003 Basel
 
-Plätze
 230
 
 Adullam Stiftung Basel
@@ -75,7 +74,9 @@ Mittlere Strasse 15
 
 15
 
-Alterszentrum Alban-Breite Zürcherstrasse 143
+Alterszentrum Alban-Breite
+
+Zürcherstrasse 143
 4052 Basel
 
 83
@@ -98,8 +99,10 @@ Bruderholzweg 21
 58
 
 Bürgerspital Basel
+Pflegewohnheim Falkenstein
+
 Falkensteinerstrasse 30
-Pflegewohnheim Falkenstein 4053 Basel
+4053 Basel
 
 86
 
@@ -112,10 +115,12 @@ Socinstrasse 30
 33
 
 Bürgerspital Basel
-Socinstrasse 55
-Pflegewohnheim Sonnenrain 4051 Basel
+Pflegewohnheim Sonnenrain
 
-51
+Socinstrasse 55
+4051 Basel
+
+50
 
 Bürgerspital Basel
 Alterszentrum Weiherweg
@@ -181,28 +186,30 @@ Sperrstrasse 100
 
 58
 
-4)
-
-2
-
-Anhang in der Fassung des RRB vom 13. 1. 2009 (wirksam seit 1. 1. 2009; publiziert am 17. 1. 2009).
-
-834.420
-
-Pflegeheimliste: RRB
-
-Heim
-
-Adresse
-
 Diakonissenhaus Riehen
 Pflegeheim
 
 Schützengasse 60
 4125 Riehen
 
-Plätze
 40
+
+4)
+
+2
+
+Plätze
+
+Anhang in der Fassung des RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
+
+834.420
+
+Pflegeheimliste: RRB
+5)
+
+Heim
+
+Adresse
 
 APH Dominikushaus
 
@@ -211,8 +218,10 @@ Albert Oeri-Strasse 7
 
 77
 
-Feierabend- und Pflegeheim Chrischonarain 135
+Feierabend- und Pflegeheim
 St. Chrischona
+
+Chrischonarain 135
 4126 Bettingen
 
 32
@@ -246,8 +255,6 @@ Brantgasse 5
 
 71
 
-5)
-
 APH Gustav Benz-Haus
 PWG5) Hammerstrasse
 
@@ -261,9 +268,10 @@ APH Haus zum Wendelin
 Inzlingerstrasse 50
 4125 Riehen
 
-64
+68
 
-Hirzbrunnenhaus Alterspflegeheim
+Hirzbrunnenhaus
+Alterspflegeheim
 
 Hirzbrunnenstrasse 50
 4058 Basel
@@ -282,14 +290,14 @@ APH Humanitas
 Inzlingerstrasse 230
 4125 Riehen
 
-87
+90
 
 APH Johanniter
 
 Mülhauserstrasse 35
 4056 Basel
 
-138
+137
 
 Ländliheim
 
@@ -303,7 +311,7 @@ APH Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-93
+92
 
 APH Marienhaus
 PWG5) Markgräflerstrasse 47/49
@@ -335,12 +343,21 @@ Dorfstrasse 38
 
 71
 
+APH St. Elisabethenheim
+
+Allmendstrasse 40
+4058 Basel
+
+70
+
 5)
+
+Plätze
 
 PWG: Pflegewohngruppe.
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 834.420
 
@@ -350,12 +367,7 @@ Heim
 
 Adresse
 
-APH St. Elisabethenheim
-
-Allmendstrasse 40
-4058 Basel
-
-70
+Plätze
 
 St. Johann Pflegehotel
 
@@ -386,7 +398,7 @@ PWG5) Laufenstrasse
 Laufenstrasse 46
 4053 Basel
 
-28
+27
 
 Sternenhof
 PWG5) Vogesenstrasse
@@ -416,15 +428,19 @@ Alterszentrum Wesley-Haus
 Hammerstrasse 88
 4057 Basel
 
-66
+67
 
-Alterszentrum Wesley-Haus Gellertstrasse 144
-4020 Basel
+Alterszentrum Wesley-Haus
 PWG5) Bethesda
+
+Gellertstrasse 144
+4020 Basel
 
 5
 
-Alterszentrum Wiesendamm Wiesendamm 20
+Alterszentrum Wiesendamm
+
+Wiesendamm 20
 4057 Basel
 
 72
@@ -432,13 +448,10 @@ Alterszentrum Wiesendamm Wiesendamm 20
 Betagtenzentrum zum
 Wasserturm
 
-56
-
 Giornicostrasse 144
 4059 Basel
 
-Plätze
-
-Total 2'840
+60
+Total 2'848
 
 4
