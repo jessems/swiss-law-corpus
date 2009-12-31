@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129979/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -220,9 +220,9 @@ Jede Person kann die Amtsblätter bei der Staatskanzlei einsehen. [Fassung vom 2
 3. Amtsanzeiger
 Art. 17
 Herausgabe
-1 Die Amtsanzeiger sind das amtliche Publikationsorgan der Gemeinden und dienen als besondere
+1 Die Amtsanzeiger sind die amtlichen Publikationsorgane der Gemeinden und dienen als besondere
 
-Publikationsorgane in den Amtsbezirken.
+Publikationsorgane in den Amtsbezirken und Verwaltungskreisen. [Fassung vom 28. 3. 2006]
 2 Die Amtsanzeiger werden von den Gemeinden herausgegeben. Die Gemeinden können sich zu diesem
 
 Zweck als Gemeindeverband, in einem öffentlichrechtlichen oder privatrechtlichen Vertragsverhältnis oder
@@ -418,3 +418,6 @@ GS 1993/425, in Kraft am 1. 1. 1994
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 20.3.2006 G
 BAG 06–105, in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010

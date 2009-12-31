@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129979/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -226,9 +226,10 @@ Toute personne peut consulter les feuilles officielles auprès de la Chancelleri
 Art. 17
 
 Publication
-1 Les feuilles officielles d'avis sont les organes de publication officiels des communes et servent d'organes
+1 Les feuilles officielles d’avis sont les organes de publication officiels des communes et servent
 
-de publication spéciaux dans les districts.
+d’organes de publication spéciaux dans les districts et les arrondissements administratifs. [Teneur du 28. 3.
+2006]
 2 Les feuilles officielles d'avis sont publiées par les communes. Celles-ci peuvent se grouper sous forme
 
 de syndicats de communes, de personnes morales de droit privé ou dans le cadre de rapports
@@ -303,8 +304,8 @@ validité est brève.
 Art. 21 [Teneur du 20. 3. 2006]
 Consultation
 Toute personne peut consulter le Recueil systématique des lois bernoises auprès de la Chancellerie
-d’Etat.
 
+d’Etat.
 5. Répertoires des textes publiés dans les recueils
 Art. 22
 Les actes législatifs publiés dans le Recueil officiel des lois bernoises et ceux contenus dans le Recueil
@@ -355,8 +356,8 @@ dans le Recueil officiel des lois bernoises.
 8. Consultation prévue par le droit fédéral
 Art. 28 [Teneur du 20. 3. 2006]
 Toute personne peut consulter gratuitement le Recueil officiel du droit fédéral, le Recueil systématique du
-droit fédéral ainsi que la Feuille fédérale auprès de la Chancellerie d’Etat.
 
+droit fédéral ainsi que la Feuille fédérale auprès de la Chancellerie d’Etat.
 9. Exécution, dispositions transitoires et finales
 9.1 Exécution
 Art. 29
@@ -411,8 +412,8 @@ la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 Appendice
 18.1.1993 L
-BL 1993/123; en vigueur dès le 1. 1. 1994
 
+BL 1993/123; en vigueur dès le 1. 1. 1994
 Modifications
 23.6.1993 L
 BL 1993/445; en vigueur dès le 1. 1. 1994
@@ -420,3 +421,6 @@ BL 1993/445; en vigueur dès le 1. 1. 1994
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 20.3.2006 L
 ROB 06–105; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
