@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132344/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/132348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 1
 
@@ -191,7 +191,7 @@ g. Frühstück für Begleitperson
 h. Mittagessen für Begleitperson
 i. Abendessen für Begleitperson
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 Fr. 320 pro Kurs
 Fr. 250 pro Kurs
@@ -321,20 +321,20 @@ Patientinnen
 und
 Patienten
 
-4 034
-4 685
-3 918
-2 559
+4 070
+4 725
+3 957
+2 589
 
-4 407
-5 120
-4 281
-2 796
+4 443
+5 160
+4 320
+2 826
 
-4 681
-5 440
-4 548
-2 969
+4 717
+5 480
+4 587
+2 999
 
 Teilpauschale
 mit Fallbezug
@@ -346,7 +346,7 @@ Chirurgie
 Frauenklinik
 Kinderklinik
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 Zürcherische
 Patientinnen
@@ -363,20 +363,20 @@ Patientinnen
 und
 Patienten
 
-396
-460
-467
-531
+397
+461
+469
+533
 
-433
-503
-510
-580
+434
+504
+512
+582
 
-460
-534
-541
-616
+461
+535
+543
+618
 
 5
 
@@ -390,13 +390,13 @@ Implantatspauschalen
 
 Vollzugsverordnung zur Taxordnung KSW
 
-§ 13. Für Aufenthalte auf der Intensivpflegestation wird folgender Zuschlag erhoben (in Fr. pro Tag):
+§ 13.3 Für Aufenthalte auf der Intensivpflegestation wird folgender Zuschlag erhoben (in Fr. pro Tag):
 a. Zürcherische Patientinnen und Patienten
-2 409
+2 472
 b. Schweizerische Patientinnen und Patienten
-2 634
+2 697
 c. Ausländische Patientinnen und Patienten
-2 799
+2 862
 § 14.3
 Nr.
 
@@ -412,62 +412,62 @@ Pauschale
 
 Implantierbare Cardioverter-Defibrillatoren (ICD)
 einschliesslich Elektroden
-53 900
-2a Herzschrittmacher (1 Kammer) einschliesslich Elektrode 10 900
+56 700
+2a Herzschrittmacher (1 Kammer) einschliesslich Elektrode 11 470
 2b Herzschrittmacher (ab 2 Kammern) einschliesslich
 Elektrode
-13 500
+14 210
 3a Herzklappe/Ventrikelseptumdefekt
-5 500
+5 790
 3b System zum transluminalen Verschluss von Herzdefekten/
 Vorhofseptumdefekt (einschliesslich Einführungskatheter)
-10 100
+6 950
 4
 Katarakt (Linse) IOL
-350
+370
 5a Hüftgelenk, einseitig, vollständig
-4 200
+4 420
 5b Hüftgelenk, einseitig, partiell
-2 100
+2 210
 6
 Kniegelenk
-6 000
+6 310
 7a Schultergelenk total
-5 100
+5 790
 7b Schultergelenk partiell
-2 700
+3 370
 8a Gefässprothese, pro Stück
-1 900
+2 000
 8b Unbeschichteter Stent, pro Stück
-1 500
+1 580
 8c
 Beschichteter Stent, pro Stück
-2 500
+2 630
 8d Aortenstent alle nichtthorakalen Typen, pro Stück
-4 900
+5 160
 8e Aortenstent, thorakal, pro Stück/
 Transkatheterklappen, pro Stück
-14 800
+15 570
 8f
 Aortenklappenstent, pro Stück
-25 000
+26 300
+8g Transkatheter Pulmonalisklappe
+45 240
 9
 Gammanagel/Trochanternagel (Femur)
-1 200
+1 260
 10a Wirbelsäulenfixateur für erstes Segment
-5 100
+5 370
 10b Wirbelsäulenfixateur für jedes weitere Segment
-2 500
+2 630
 10c Intervertebralcage, pro Cage
-1 450
+1 520
 10d HWS-Plattenosteosynthese
-600
+630
 11 Wirbelkörperersatz
-3 500
+3 680
 12 Gastric Banding (Magenband bei Übergewicht)
-2 500
-13 Schmerzpumpe
-12 100
+2 630
 
 6
 
@@ -478,34 +478,55 @@ Nr.
 
 Bezeichnung
 
-Pauschale
-
+13
 14
 15
 16
+17
 
+Schmerzpumpe
 Neuroschrittmacher/Elektrode
 Gehörimplantat einschliesslich Zubehör
 Speechprozessor zu Gehörimplantat einschliesslich
 Zubehör
-17 Blase/Pumpe
-18a Künstliche Haut (Sheet 20×25 cm)
-18b Künstliche Haut (10×15 cm)
-18c Künstliche Haut (10×12,5 cm)
-19 Seedketten für Brachytherapie
+Blase/Pumpe
 
-15 000
-28 000
-10 200
-13 000
-5 750
-3 300
-2 300
-9 500
+Pauschale
+
+10 730
+13 680
+
+18a
+18b
+18c
+19
+20
+21
+22
+
+Künstliche Haut (Sheet 20×25 cm)
+Künstliche Haut (10×15 cm)
+Künstliche Haut (10×12,5 cm)
+Seedketten für Brachytherapie
+Nervus Okzipitalis Stimulator
+Mitralklappen Clip
+Stammhirnstimulator für tiefe Hirnstimulation
+
+6 050
+3 470
+2 420
+10 010
+42 080
+38 930
+52 600
 
 System zur robotisch assistierten Operation
 
-3 300
+3 470
+
+12 730
+15 780
+29 460
 
 2
 
@@ -529,8 +550,7 @@ Privatabteilung
 Teilpauschale mit Tagesbezug:
 Halbprivatabteilung
 Privatabteilung
-
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 Zusatztaxe
 
@@ -566,7 +586,6 @@ Patienten
 
 258
 521
-
 7
 
 813.165.1
@@ -618,8 +637,8 @@ Inkrafttreten
 
 OS 63, 465.
 LS 813.165.
-3 Fassung gemäss B vom 11. Dezember 2008 (OS 64, 1). In Kraft seit 1. Januar
-2009.
+3 Fassung gemäss B vom 12. Dezember 2009 (OS 65, 36). In Kraft seit 1. Januar
+2010.
 2
 
 8
