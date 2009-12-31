@@ -1,0 +1,1423 @@
+---
+jurisdiction: "SO"
+number: "712.15"
+title: "Gesetz über Wasser, Boden und Abfall"
+lang: "de"
+version: "2010-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/712.15/versions/3270/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16410"
+format: "lexwork"
+---
+
+712.15
+
+Gesetz über Wasser, Boden und Abfall
+
+(GWBA)
+
+Vom 04.03.2009 (Stand 01.01.2010)
+
+Der Kantonsrat von Solothurn
+
+gestützt auf Artikel 3<sup>bis</sup> Absatz 3 des Bundesgesetzes über die Wasserbaupolizei vom 22. Juni 1877[^1], Artikel 12 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^2], Artikel 75 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^3], Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^4], Artikel 18a Absatz 2, Artikel 18b, Artikel 21 Absatz 2 und Artikel 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^5], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^6], Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^7], Artikel 54 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982[^8], Artikel 335 Absatz 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^9], Artikel 71, Artikel 85, Artikel 93 Absatz 1, Artikel 114, Artikel 115, Artikel 116, Artikel 118, Artikel 125, Artikel 131 und Artikel 132 Absatz 1 Buchstabe i) der Verfassung des Kantons Solothurn vom 8. Juni 1986[^10] sowie § 284 Buchstabe f) des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^11]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. August 2008 (RRB Nr. 2008/1384)
+
+beschliesst:
+
+# 1. Grundsätze und allgemeine Bestimmungen
+
+## 1.1. Grundsätze
+
+###### § 1 Gegenstand
+
+<sup>1</sup> Dieses Gesetz regelt den Wasserbau, die Gewässernutzung, den Gewässerschutz, die Siedlungswasserwirtschaft sowie den Bodenschutz, die Sanierung belasteter Standorte und die Abfallwirtschaft.
+
+###### § 2 Geltungsbereich
+
+<sup>1</sup> Das Gesetz gilt für alle öffentlichen und privaten Gewässer, Böden und belasteten Standorte auf dem Gebiet des Kantons.
+
+<sup>2</sup> Es regelt die Abfallwirtschaft im Kanton.
+
+<sup>3</sup> Bundesrechtliche Vorschriften und spezielleres kantonales Recht bleiben vorbehalten.
+
+###### § 3 Grundsätze für den Umgang mit Wasser, Boden und Abfall
+
+<sup>1</sup> Mit Wasser und Boden ist haushälterisch umzugehen.
+
+<sup>2</sup> Die Planung, die Ausführung und der Betrieb von Bauten und Anlagen des Wasserbaus oder der Wasserwirtschaft streben eine lange Nutzungsdauer an und berücksichtigen die erforderlichen Erneuerungszyklen.
+
+<sup>3</sup> Im Übrigen gelten die bundesrechtlichen Grundsätze und Schutzziele.
+
+###### § 4 Koordinationsprinzip
+
+<sup>1</sup> Sind für ein Projekt verschiedene Bewilligungen erforderlich, ist deren Koordination sicherzustellen.
+
+###### § 5 Förderung regionaler und überregionaler Zusammenarbeit
+
+<sup>1</sup> Der Kanton fördert die regionale, überregionale und interkantonale Zusammenarbeit in den von diesem Gesetz geregelten Bereichen.
+
+## 1.2. Öffentliche Gewässer und ehehafte Rechte an öffentlichen Gewässern
+
+###### § 6 Öffentliche Gewässer
+
+<sup>1</sup> Gewässer sind öffentlich, soweit an ihnen nicht Privateigentum nachgewiesen werden kann.
+
+<sup>2</sup> Öffentliche Gewässer sind namentlich:
+
+- a) die Flüsse (Aare, Emme, Birs), die Bäche und die Seen;
+- b) die Grundwasservorkommen;
+- c) die grösseren Quellen, insbesondere wenn sie für die öffentliche Wasserversorgung oder für die kommerzielle Nutzung von Bedeutung sind.
+
+<sup>3</sup> Vorbehalten bleiben private Rechte an öffentlichen Gewässern sowie die privaten Quellen, einschliesslich der damit gleichgesetzten privaten Grundwasservorkommen. Als solche gelten Grundwasservorkommen, welche auf ein einzelnes oder wenige Grundstücke beschränkt sind (Art. 704 ZGB[^12]).
+
+###### § 7 Hoheit
+
+<sup>1</sup> Die Hoheit über die öffentlichen Gewässer steht dem Kanton zu.
+
+###### § 8 Verzeichnis über die öffentlichen Gewässer
+
+<sup>1</sup> Das Amt führt über die öffentlichen Gewässer einen Kataster.
+
+<sup>2</sup> Die Eintragung in den Kataster hat keine rechtsbegründende Wirkung.
+
+<sup>3</sup> Der Kataster steht zur Einsicht offen.
+
+###### § 9 Ehehafte Rechte
+
+<sup>1</sup> Ehehafte Rechte sind bestehende private Rechte an später öffentlich erklärten Gewässern.
+
+<sup>2</sup> Ehehafte Rechte können aus Gründen des öffentlichen Interesses und gegen volle Entschädigung nach § 13 enteignet werden.
+
+## 1.3. Beschränkung des Grundeigentums
+
+###### § 10 Duldungspflichten
+
+<sup>1</sup> Grundeigentümer und Grundeigentümerinnen sind verpflichtet, den Durchfluss der bestehenden Gewässer zu dulden.
+
+<sup>2</sup> Sie haben die zum Wasserbau und -unterhalt erforderliche vorübergehende Beanspruchung ihrer Grundstücke gegen vollen Ersatz des dadurch verursachten Schadens zu dulden. Grössere Arbeiten sind ihnen im Voraus anzuzeigen.
+
+<sup>3</sup> Sie müssen Grabungen, Beobachtungen und Untersuchungen durch den Kanton oder durch Inhaber oder Inhaberinnen einer Bewilligung oder Konzession, die eine Aufgabe im öffentlichen Interesse wahrnehmen, nach vorheriger Anzeige gegen vollen Ersatz des dadurch verursachten Schadens dulden.
+
+###### § 11 Entschädigung für Eigentumsbeschränkungen
+
+<sup>1</sup> Grundeigentümer und Grundeigentümerinnen werden für Nutzungseinschränkungen nach den Grundsätzen der materiellen Enteignung entschädigt.
+
+###### § 12 Weitergehende Abgeltung für Nutzungseinschränkungen und Schutzmassnahmen
+
+<sup>1</sup> Die Ausrichtung von Leistungen für die Erhaltung und die Pflege von Biotopen richtet sich nach dem Natur- und Heimatschutzrecht.
+
+<sup>2</sup> Landwirtschaftliche Bewirtschafter und Bewirtschafterinnen haben Anspruch auf Abgeltung der mit Nutzungseinschränkungen und Schutzmassnahmen im Bauverbotsbereich nach § 25 und in Uferschutzzonen verbundenen Nachteile, sofern diese nicht anderweitig abgegolten werden und wirtschaftlich nicht tragbar sind.
+
+<sup>3</sup> Die Kostentragung richtet sich nach den §§ 127 Absatz 2 und 128 des Planungs- und Baugesetzes vom 3. Dezember 1978[^13].
+
+###### § 13 Enteignung
+
+<sup>1</sup> Die Enteignung ist im Verfahren der Nutzungsplanung nach dem Planungs- und Baugesetz vom 3. Dezember 1978[^14] vorzunehmen. Die Bestimmungen zur Enteignung im Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^15] und die Verordnung über das Enteignungsverfahren vom 28. Oktober 1954[^16] gelten subsidiär.
+
+<sup>2</sup> Unternehmen im öffentlichen Interesse kann der Regierungsrat das Enteignungsrecht verleihen.
+
+<sup>3</sup> Für Wasserkraftwerke mit einer Leistung unter 300 Kilowatt ist das kantonale Enteignungsrecht[^17] anwendbar.
+
+## 1.4. Grundlagenbeschaffung
+
+###### § 14 Zuständigkeiten
+
+<sup>1</sup> Das Departement führt Erhebungen von kantonalem Interesse durch über:
+
+- a) die hydrologischen Verhältnisse;
+- b) den Zustand der ober- und unterirdischen Gewässer;
+- c) die Siedlungswasserwirtschaft und ihre volkswirtschaftlichen Aspekte;
+- d) andere Belange des Wasserbaus, der Gewässernutzung und des Gewässerschutzes.
+
+<sup>2</sup> Die Einwohnergemeinden führen die weiteren Erhebungen durch, die für ihre Belange erforderlich sind. Sie teilen die Ergebnisse dem Departement mit.
+
+# 2. Wasserbau
+
+## 2.1. Allgemeines
+
+###### § 15 Geltungsbereich
+
+<sup>1</sup> Die Vorschriften dieses Kapitels gelten für alle oberirdischen Gewässer und ihre Ufer mit Einschluss der in den Boden verlegten Abschnitte.
+
+<sup>2</sup> Die zweite Juragewässerkorrektion fällt nicht unter dieses Gesetz.
+
+###### § 16 Zweck
+
+<sup>1</sup> Der Gewässerunterhalt, die planungs- und baurechtlichen Vorgaben und die wasserbaulichen Massnahmen dienen dem Schutz von Menschen, Tieren und erheblichen Sachwerten vor schädlichen Auswirkungen des Gewässers (Hochwasserschutz).
+
+<sup>2</sup> Die Gewässer und ihre Ufer sind in ihrer Natürlichkeit zu erhalten und, wo möglich und zweckmässig, in einen naturnahen Zustand zu überführen.
+
+<sup>3</sup> Der Raumbedarf der Gewässer ist sicherzustellen.
+
+###### § 17 Gewässerplanung
+
+<sup>1</sup> Das Departement erstellt in Zusammenarbeit mit den betroffenen kantonalen Fachstellen als Grundlage für die Richt- und Nutzungsplanung ein Wasserbaukonzept betreffend:
+
+- a) die Gewässerabschnitte und Uferflächen, welche entsprechend einer zu erstellenden Prioritätenliste aufzuwerten sind;
+- b) die Flächen, welche als Überflutungsgebiet oder als Rückhaltebecken dienen sollen;
+- c) die Gewässerabschnitte und Ufergebiete, bei welchen entsprechend einer zu erstellenden Prioritätenliste Massnahmen für den Hochwasserschutz getroffen werden sollen;
+- d) die bei Verbauungen anzustrebende Sicherheit;
+- e) Massnahmen, die für den Geschiebehaushalt von Bedeutung sind.
+
+###### § 18 Anforderungen an die Natürlichkeit der Gewässer und ihrer Ufer
+
+<sup>1</sup> Gewässer und ihre Ufer müssen so gestaltet werden, dass
+
+- a) sie einer vielfältigen Tier- und Pflanzenwelt als Lebensraum dienen können;
+- b) eine artenreiche, standortgerechte Ufervegetation gedeihen kann;
+- c) ein abwechslungsreiches Bach- oder Flussbett mit unterschiedlichen Fliessbedingungen und unterschiedlich ausgeprägten Böschungen entsteht;
+- d) sie die Verbindung von Lebensräumen ermöglichen;
+- e) die Wechselwirkungen zwischen ober- und unterirdischen Gewässern gewährleistet werden.
+
+<sup>2</sup> In überbauten Gebieten sind Ausnahmen möglich.
+
+<sup>3</sup> Auf die Erhaltung und Förderung von Auengebieten sowie der Ufervegetation ist besondere Rücksicht zu nehmen.
+
+###### § 19 Gestaltung von Bauten und Anlagen
+
+<sup>1</sup> Ausserhalb des Siedlungsgebietes sind Bauten und Anlagen in und an Gewässern so auszuführen, dass sie möglichst wenig in Erscheinung treten und sich auf natürliche Weise in die Bach-, Fluss- oder Seelandschaft einfügen.
+
+<sup>2</sup> Als Baustoffe sind soweit möglich natürliche Materialien zu verwenden.
+
+###### § 20 Durchführung der Aufwertung
+
+<sup>1</sup> Gewässer oder einzelne Gewässerabschnitte sind in der Regel durch raumplanerische Massnahmen oder im Zusammenhang mit Unterhaltsmassnahmen und bautechnischen Erneuerungsarbeiten aufzuwerten.
+
+<sup>2</sup> Eine vorzeitige Aufwertung kann vorgenommen werden, wenn
+
+- a) der ökologische Nachteil besonders gross oder das Landschaftsbild erheblich beeinträchtigt ist und
+- b) die finanziellen Aufwendungen in einem tragbaren Verhältnis zu den erzielbaren Verbesserungen stehen.
+
+###### § 21 Raumbedarf der Gewässer
+
+<sup>1</sup> Der Raumbedarf der Gewässer umfasst jenes Gebiet, welches für die Gewährleistung der natürlichen Funktionen des Gewässers und den Hochwasserschutz erforderlich ist.
+
+## 2.2. Planungs- und baurechtliche Vorgaben
+
+### 2.2.1. Uferschutzzonen
+
+###### § 22 Uferschutzzonen im Richtplan
+
+<sup>1</sup> Im kantonalen Richtplan können Bäche, Flüsse, Seen und ihre Ufer als Schutzgebiete ausgeschieden werden.
+
+###### § 23 Uferschutzzonen im Nutzungsplan
+
+<sup>1</sup> Kanton und Einwohnergemeinden scheiden im Rahmen ihrer Planungshoheit Uferschutzzonen aus oder legen Baulinien fest.
+
+###### § 24 Ausdehnung und Nutzung der Uferschutzzonen
+
+<sup>1</sup> Uferschutzzonen können über den Raumbedarf des Gewässers hinaus weitere Flächen erfassen; sie sind naturnah zu nutzen.
+
+<sup>2</sup> In Uferschutzzonen gemäss kantonalem Richtplan (§ 22) gelten die Rechtswirkungen der Juraschutzzone[^18] .
+
+<sup>3</sup> In Uferschutzzonen im Sinne von § 23 besteht ein Bauverbot sowie ein Verbot von Terrainveränderungen und Veränderungen der Ufer; §§ 29 f. sind anwendbar. Weitergehende Zonenvorschriften bleiben vorbehalten.
+
+### 2.2.2. Bauverbot und andere Nutzungsbeschränkungen
+
+###### § 25 Bauverbot
+
+<sup>1</sup> Sofern Baulinien oder Schutzzonen nichts anderes vorsehen, besteht für Bauten und Anlagen innerhalb der Bauzone in und entlang von Gewässern ein Bauverbot in einer Breite von
+
+- a) 5 Metern bei Kanälen;
+- b) 7 Metern bei Bächen;
+- c) 12 Metern bei der Dünnern, Lüssel, Lützel, Oesch und dem Russbach;
+- d) 15 Metern bei Flüssen und Seen.
+
+<sup>2</sup> Ausserhalb der Bauzone beträgt der minimale Bauabstand 10 Meter bei Kanälen, 15 Meter bei Bächen sowie 30 Meter bei Flüssen und Seen. Wo landwirtschaftlich genutzte Flächen an Gewässer anstossen, dürfen unbefestigte Flurwege bis zu einem Drittel des Abstands errichtet werden.
+
+###### § 26 Messweise
+
+<sup>1</sup> Der Abstand bemisst sich ab der Uferlinie bei mittlerem Wasserstand.
+
+<sup>2</sup> Bei der Emme gilt die Vorlandzone als Flussgebiet.
+
+###### § 27 Verbot von Terrainveränderungen und Veränderungen der Ufer
+
+<sup>1</sup> Innerhalb des Bauverbotsbereichs gemäss § 25 sind auch Terrainveränderungen und Veränderungen der Ufer verboten, soweit sie nicht der Aufwertung der Gewässer oder dem Wasserbau dienen.
+
+###### § 28 Bestehende Bauten und Anlagen
+
+<sup>1</sup> Vor Inkrafttreten des Gesetzes rechtmässig erstellte oder bewilligte Bauten und Anlagen im Bauverbotsbereich nach § 25 sind in ihrem Bestand geschützt. Dasselbe gilt für Bauten und Anlagen im Bereich nachträglich ausgeschiedener Uferschutzzonen nach § 23.
+
+<sup>2</sup> Bedurften sie seinerzeit keiner gewässerrechtlichen Ausnahmebewilligung, besteht in den Schranken des Bundesrechts und des allgemeinen Baupolizeirechts Anspruch auf Erneuerung und Ausbau im bestehenden Volumen.
+
+<sup>3</sup> Unter der Voraussetzung und innerhalb der Schranken gemäss Absatz 2 besteht ferner Anspruch auf Wiederaufbau, ausserhalb der Bauzone indessen nur nach Untergang durch höhere Gewalt.
+
+<sup>4</sup> Vorbehalten bleiben Bauverbote zum Schutz vor Naturgefahren (Gefahrenkarte).
+
+###### § 29 Ausnahmen von den Verboten nach §§ 25 und 27
+
+<sup>1</sup> Ausnahmen kann innerhalb der Bauzone die örtliche Baubehörde und im Übrigen das Departement namentlich bewilligen:
+
+- a) für Bauten und Anlagen, deren Zweck einen Standort am Ufer erfordert;
+- b) wenn es im Interesse des Orts- und Landschaftsbildes unerlässlich ist;
+- c) für Neubauten und Anbauten in der Bauzone, wenn sie in ein weitgehend überbautes Gebiet zu liegen kommen und das Grundstück anders nicht zweckmässig überbaubar ist;
+- d) für Umbauten.
+
+<sup>2</sup> Ausnahmebewilligungen gestützt auf die Gesetzgebung über die Schifffahrt bleiben vorbehalten.
+
+###### § 30 Schranken für Ausnahmebewilligungen
+
+<sup>1</sup> Die Ausnahmebewilligung darf den Schutzzweck nicht vereiteln und es dürfen ihr keine überwiegenden öffentlichen Interessen oder strengere Bestimmungen des Natur- und Heimatschutzrechts oder des Fischereirechts entgegenstehen. Ein Minimalabstand von einem Meter ist ausser bei standortgebundenen Bauten und Anlagen immer einzuhalten.
+
+<sup>2</sup> Ausnahmebewilligungen dürfen nur erteilt werden, wenn sich die Baute oder Anlage gut in die Bach-, Fluss- oder Seelandschaft einfügt.
+
+###### § 31 Sonstige Nutzungsbeschränkungen
+
+<sup>1</sup> Ausserhalb der Bauzone ist der Bauverbotsbereich gemäss § 25 naturnah zu nutzen.
+
+<sup>2</sup> Der Regierungsrat kann bestimmte Tätigkeiten und Nutzungen auf dem Verordnungsweg verbieten. Mit landwirtschaftlichen Bewirtschafterinnen und Bewirtschaftern sollen Nutzungsbeschränkungen nach Möglichkeit über Vereinbarungen festgelegt werden.
+
+<sup>3</sup> Weitergehende Nutzungsbeschränkungen in den Zonenvorschriften kantonaler und kommunaler Nutzungspläne bleiben vorbehalten.
+
+###### § 32 Ufervegetation
+
+<sup>1</sup> Ausnahmebewilligungen für die Beseitigung von Ufervegetation (Art. 22 Abs. 2 NHG)[^19] erteilt das Departement.
+
+<sup>2</sup> Ufervegetation auf öffentlichem Grund darf mit den Stämmen bis an die Nachbargrenze und mit den Ästen bis 2 Meter über diese reichen.
+
+###### § 33 Uferwege
+
+<sup>1</sup> Der Kanton und die Einwohnergemeinden sichern durch ihre Richt- und Nutzungsplanung den freien Zugang zu den Ufern und deren Begehbarkeit, soweit dies mit verhältnismässigem Aufwand möglich ist.
+
+### 2.2.3. Zuständigkeit und Verfahren
+
+###### § 34 Geltung des Planungs- und Baurechts
+
+<sup>1</sup> Zuständigkeit und Verfahren für die Umsetzung planungs- und baurechtlicher Vorgaben richten sich nach den Bestimmungen des Planungs- und Baurechts.
+
+## 2.3. Gewässerunterhalt und wasserbauliche Massnahmen
+
+### 2.3.1. Allgemeines
+
+###### § 35 Grundsätze
+
+<sup>1</sup> Der Gewässerunterhalt dient der Erhaltung des Gewässers, der Sohle, seiner Ufer und der Wasserbauwerke im erforderlichen Zustand oder der Wiederherstellung dieses Zustandes.
+
+<sup>2</sup> Reicht der Gewässerunterhalt nicht aus, ist der erforderliche Zustand mittels Massnahmen der Raumplanung oder nötigenfalls des Wasserbaus zu erhalten oder wieder herzustellen.
+
+###### § 36 Planung
+
+<sup>1</sup> Wer Aufgaben des Unterhalts zu erfüllen hat, erstellt dafür ein Konzept.
+
+<sup>2</sup> Wasserbauliche Massnahmen sind in der Regel zu projektieren.
+
+###### § 37 Weisungen
+
+<sup>1</sup> Das Departement erlässt Weisungen für die sachgerechte und insbesondere naturnahe Erfüllung der Aufgaben.
+
+### 2.3.2. Zuständigkeit und Sicherstellung des Vollzuges
+
+###### § 38 Bei öffentlichen Gewässern 1. Grundsatz
+
+<sup>1</sup> Unterhalt und wasserbauliche Massnahmen an öffentlichen Gewässern regelt der Regierungsrat.
+
+<sup>2</sup> Bestimmungen in Bewilligungen und Konzessionen, wonach die Berechtigten das Gewässer innerhalb eines bestimmten Abschnitts unterhalten müssen, bleiben vorbehalten.
+
+###### § 39 2. Delegation
+
+<sup>1</sup> Soweit auf ihrem Gebiet liegend, kann der Regierungsrat den Unterhalt öffentlicher Gewässer generell der Einwohnergemeinde überbinden. Einzelfallweise kann er ihr auch die Ausführung wasserbaulicher Massnahmen auferlegen.
+
+<sup>2</sup> Auf Gesuch hin kann der Regierungsrat auch andere Personen des öffentlichen oder privaten Rechts mit dem Unterhalt oder der Ausführung wasserbaulicher Massnahmen an öffentlichen Gewässern betrauen.
+
+###### § 40 Bei privaten Gewässern
+
+<sup>1</sup> An privaten Gewässern obliegen Unterhalt und Wasserbau den Eigentümerinnen und Eigentümern.
+
+<sup>2</sup> Wasserbauliche Massnahmen, die Einfluss auf das Einzugsgebiet, die Wasserführung oder Wasserstandsverhältnisse öffentlicher Gewässer haben können, bedürfen der Bewilligung des Regierungsrates.
+
+###### § 41 Bei Bauten und Anlagen in und an öffentlichen Gewässern
+
+<sup>1</sup> Die Eigentümer und Eigentümerinnen haben ihre Bauten und Anlagen in und an öffentlichen Gewässern zu unterhalten.
+
+<sup>2</sup> Sie können mit dem Kanton die Abtretung der Baute oder Anlage vereinbaren, sofern sie die künftig anfallenden Unterhaltskosten entschädigen. Treten sie zugleich einen Uferstreifen von angemessener Breite ab, entfällt die Entschädigungspflicht.
+
+<sup>3</sup> Anders lautende Bestimmungen von öffentlich-rechtlichen Verträgen, Bewilligungen und Konzessionen bleiben vorbehalten.
+
+###### § 42 Rückbau sowie Ersatz für unterlassene Unterhalts- und Sicherungsmassnahmen
+
+<sup>1</sup> Wer sein Eigentum aufgibt, ist zum Rückbau von künstlich angelegten Gewässern sowie von Bauten und Anlagen verpflichtet, wenn dieser erforderlich ist.
+
+<sup>2</sup> Kosten, welche anfallen, weil vor der Aufgabe des Eigentums Unterhalts- und Sicherungspflichten missachtet wurden, sind den neu Unterhaltspflichtigen zu erstatten.
+
+###### § 43 Rückgriffe bei Ausfall von Eigentümerinnen oder Eigentümern
+
+<sup>1</sup> Subsidiär treffen die Pflichten gemäss §§ 40 bis 42 in erster Linie diejenigen, die aus dem Gewässer oder der Baute oder Anlage Nutzen ziehen, und in zweiter Linie diejenigen, die sie erstellt haben oder ihnen in ihren Rechten nachfolgen.
+
+###### § 44 Sicherstellung des nicht vom Kanton ausgeführten Unterhalts und Wasserbaus
+
+<sup>1</sup> Die Ausführung wasserbaulicher Massnahmen an öffentlichen Gewässern und die Unterhaltskonzepte bedürfen der Genehmigung des Departements.
+
+### 2.3.3. Finanzierung von Unterhalt und Wasserbau an öffentlichen Gewässern
+
+###### § 45 Kostentragung im Allgemeinen
+
+<sup>1</sup> Führt der Kanton Massnahmen des Unterhalts oder Wasserbaus durch, verlegt der Regierungsrat die Kosten auf den Kanton und die Einwohnergemeinden, die daraus Nutzen ziehen. Der Kanton trägt mindestens einen Viertel der Gesamtkosten.
+
+<sup>2</sup> Wird der Gewässerunterhalt gemäss § 39 Absatz 1 delegiert, leistet der Kanton der pflichtigen Einwohnergemeinde Beiträge in der Form von Pauschalen pro Laufmeter durchgeführter Massnahmen, welche vom Regierungsrat festgelegt werden.
+
+<sup>3</sup> Bei Delegation der Ausführung wasserbaulicher Massnahmen nach § 39 Absatz 1 beteiligt sich der Kanton mindestens zu einem Viertel an den erforderlichen Gesamtkosten. Die restlichen Kosten verteilt der Regierungsrat auf die Einwohnergemeinden, die aus den Massnahmen Nutzen ziehen.
+
+<sup>4</sup> Zwischen Kanton und Einwohnergemeinden nach Absatz 1 oder Absatz 3 zu verlegen sind diejenigen Kosten, die nach Abzug allfälliger Bundesbeiträge und allfälliger Abgeltungen aus dem Natur- und Heimatschutzfonds gemäss § 128 Planungs- und Baugesetz vom 3. Dezember 1978[^20] von den Gesamtkosten verbleiben.
+
+<sup>5</sup> Bei Delegationen nach § 39 Absatz 2 gelten die Absätze 2 bis 4 sinngemäss.
+
+###### § 46 Besondere Fälle
+
+<sup>1</sup> Bei Massnahmen, welche die Anforderungen an die Natürlichkeit und an den Raumbedarf der Gewässer gemäss §§ 18 und 21 erfüllen, erhöht sich der Staatsbeitrag auf mindestens 45 Prozent.
+
+<sup>2</sup> Führen mangelhafter Unterhalt oder Wasserbau zu erheblichem Mehraufwand, tragen in Abweichung von § 45 die Säumigen dessen Kosten.
+
+<sup>3</sup> Bei Bodenverbesserungs-Unternehmen richten sich die Staatsbeiträge nach den Vorschriften über das Bodenverbesserungswesen.
+
+###### § 47 Finanzierung von Aufwertungsmassnahmen
+
+<sup>1</sup> Zur Finanzierung von Aufwertungsmassnahmen an Gewässern können Träger im Sinne von § 91 einen Zuschlag von maximal 10 Prozent auf den Abwassergebühren erheben.
+
+# 3. Gewässernutzung
+
+## 3.1. Nutzung privater Gewässer sowie öffentlicher Gewässer aufgrund von ehehaften Rechten
+
+###### § 48 Anzeige- und Bewilligungspflicht im Allgemeinen
+
+<sup>1</sup> Wer aus privaten oder aufgrund von ehehaften Rechten aus öffentlichen Oberflächengewässern oder Quellen in erheblichem Umfange Wasser entnehmen will,
+
+- a) muss die Wasserentnahme dem Departement rechtzeitig im Voraus anzeigen und
+- b) bedarf einer Bewilligung, wenn öffentliche Interessen beeinträchtigt sein können.
+
+<sup>2</sup> Bewilligungspflichtig sind ferner:
+
+- a) die Wasserkraftnutzung;
+- b) die Nutzung, welche eine physikalische, chemische oder biologische Veränderung des Wassers zur Folge hat;
+- c) die Nutzung von Grundwasservorkommen.
+
+###### § 49 Ableitung privater Gewässer
+
+<sup>1</sup> Wer den Abfluss eines privaten Gewässers verlegen oder verändern will, bedarf einer Bewilligung, wenn davon betroffen sind:
+
+- a) der Bedarf mehrerer Personen;
+- b) die Erhaltung der Fruchtbarkeit des Bodens in einem grösseren Umkreis:
+- c) der Wasserstand oder Wasserlauf eines öffentlichen Gewässers in erheblicher Weise;
+- d) das Gebiet eines anderen Kantons.
+
+###### § 50 Voraussetzungen, Inhalt und Schranken der Bewilligung
+
+<sup>1</sup> Die Bewilligung kann bei überwiegenden öffentlichen Interessen verweigert oder an Bedingungen und Auflagen geknüpft werden.
+
+<sup>2</sup> Die §§ 56 f. gelten sinngemäss.
+
+###### § 51 Zuständigkeit für die Bewilligungserteilung
+
+<sup>1</sup> Bewilligungen nach § 48 erteilt das Departement, solche nach § 49 der Regierungsrat.
+
+## 3.2. Nutzung öffentlicher Gewässer
+
+### 3.2.1. Bewilligungs- und Konzessionspflicht
+
+###### § 52 Gemeingebrauch
+
+<sup>1</sup> Die Nutzung der oberirdischen öffentlichen Gewässer ist im Rahmen des Gemeingebrauches frei.
+
+###### § 53 Gesteigerter Gemeingebrauch
+
+<sup>1</sup> Wer öffentliche Gewässer über den Gemeingebrauch hinausgehend, jedoch nicht einer Sondernutzung gleichkommend nutzt, bedarf einer Bewilligung. Dies gilt insbesondere für die
+
+- a) vorübergehende erhebliche Wasserentnahme aus Oberflächengewässern;
+- b) Förderung von Grundwasser in den Gewässerschutzbereichen Au oder Zu zwecks temporärer Absenkung des Grundwasserspiegels;
+- c) Errichtung und Änderung von Bauten und Anlagen von geringfügiger Bedeutung im Raum von Oberflächengewässern und unter dem höchsten Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u.
+
+<sup>2</sup> Das Departement kann für bestimmte Gebiete und Nutzungen Ausnahmen von der Bewilligungspflicht verfügen.
+
+###### § 54 Sondernutzung
+
+<sup>1</sup> Wer öffentliche Gewässer intensiv und dauerhaft nutzt, bedarf einer Konzession. Dies gilt insbesondere für die
+
+- a) Wasserkraftnutzung;
+- b) dauernde erhebliche Wasserentnahme aus Oberflächengewässern;
+- c) Nutzung öffentlicher Grundwasservorkommen und öffentlicher Quellen;
+- d) Errichtung und Änderung von Bauten und Anlagen von nicht bloss geringfügiger Bedeutung im Raum von Oberflächengewässern oder unter dem höchsten Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u;
+- e) Entnahme von Kies und anderem Material in erheblichem Umfang;
+- f) Nutzung des Gewässers zu Wärme- oder Kühlzwecken.
+
+###### § 55 Einschränkungen
+
+<sup>1</sup> Der Regierungsrat kann bei Vorliegen besonderer Umstände Nutzungen öffentlicher Gewässer vorübergehend entschädigungslos einschränken und das Wasser für andere dringliche Bedürfnisse verwenden lassen.
+
+### 3.2.2. Voraussetzungen für die Erteilung der Bewilligung und der Konzession
+
+###### § 56 Rechtsanspruch
+
+<sup>1</sup> Auf die Erteilung einer Bewilligung oder Konzession besteht kein Rechtsanspruch.
+
+###### § 57 Verweigern der Bewilligung oder Konzession, Auflagen und Bedingungen
+
+<sup>1</sup> Die zuständige Behörde kann die Bewilligung oder Konzession insbesondere dann verweigern oder unter Auflagen und Bedingungen erteilen, wenn:
+
+- a) die vorgesehene Nutzung des Gewässers überwiegenden öffentlichen Interessen, insbesondere einer naturnahen Aufwertung, widerspricht;
+- b) eine Beeinträchtigung bestehender Rechte oder bereits bewilligter Nutzungen, namentlich von Anlagen im öffentlichen Interesse und deren Erweiterung, zu befürchten ist;
+- c) bei mehreren Bewerbungen einer anderen der Vorzug gebührt, weil das Projekt die öffentlichen Interessen besser wahrt.
+
+###### § 58 Beteiligung von Kanton und Einwohnergemeinden an Unternehmen
+
+<sup>1</sup> In der Konzession kann die Konzessionsbehörde eine vom Kantonsrat beschlossene Beteiligung des Kantons und von Einwohnergemeinden am Unternehmen (§ 71) vorbehalten.
+
+<sup>2</sup> Macht der Kanton von diesem Recht nicht Gebrauch, so hat die Behörde dennoch Begehren von Einwohnergemeinden um angemessene Beteiligung zu berücksichtigen.
+
+### 3.2.3. Inhalt und Schranken der Bewilligung und der Konzession
+
+###### § 59 Grundsatz
+
+<sup>1</sup> Die Bewilligungs- oder Konzessionsbehörde bestimmt Inhalt und Schranken der Bewilligung oder Konzession unter Wahrung der öffentlichen Interessen.
+
+###### § 60 Vorbehalt zukünftigen Rechts und wohlerworbener Rechte
+
+<sup>1</sup> Das zukünftige Recht des Bundes und des Kantons bleiben gegenüber jeder Bewilligung vorbehalten, gegenüber der Konzession nur, sofern keine wohlerworbenen Rechte entgegenstehen.
+
+<sup>2</sup> Ältere rechtsbeständige Ansprüche Dritter werden von jüngeren Bewilligungen oder Konzessionen nicht berührt.
+
+###### § 61 Befristung
+
+<sup>1</sup> Die Bewilligung wird befristet oder unbefristet erteilt.
+
+<sup>2</sup> Die Konzession ist auf 10 bis 80 Jahre zu befristen. Sie kann erneuert werden.
+
+###### § 62 Störung durch öffentliche Arbeiten
+
+<sup>1</sup> Wird die Nutzung des Wassers durch öffentliche, den Wasserlauf verändernde Arbeiten bleibend beeinträchtigt, und kann die Einbusse durch Anpassung des Werkes an den veränderten Wasserlauf nicht oder nur mit unverhältnismässig hohen Kosten vermieden werden, so hat der Inhaber oder die Inhaberin der Bewilligung oder Konzession Anspruch auf Entschädigung. Die Behörde, welche die Arbeiten ausführen lässt, setzt die Entschädigung auf Begehren hin fest.
+
+<sup>2</sup> Wird die Nutzung des Wassers durch Bau- und Unterhaltsarbeiten vorübergehend erschwert oder unterbrochen, so hat der Inhaber oder die Inhaberin der Bewilligung oder Konzession keinen Anspruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig verzögert werden.
+
+<sup>3</sup> Wenn die Nutzung des Wassers durch äussere Ereignisse oder durch Verhalten Dritter verunmöglicht oder behindert wird, besteht kein Anspruch auf Schadenersatz durch den Staat.
+
+###### § 63 Übertragung
+
+<sup>1</sup> Bewilligungen und Konzessionen gehen beim Tode Berechtigter auf ihre Erben über. Diese haben den Übergang dem Departement zu melden.
+
+<sup>2</sup> Die Übertragung der Bewilligung oder Konzession an Dritte bedarf der Genehmigung durch die Bewilligungs- oder Konzessionsbehörde. Sie darf nur verweigert werden, wenn überwiegende öffentliche Interessen entgegenstehen oder wenn der Erwerber oder die Erwerberin die Erfüllung der mit der Bewilligung oder Konzession verbundenen Pflichten nicht gewährleisten kann.
+
+###### § 64 Erlöschen
+
+<sup>1</sup> Die Bewilligung oder die Konzession erlöschen durch Ablauf ihrer Dauer, ausdrücklichen Verzicht, Untergang der Anlagen, Verwirkung, Widerruf sowie durch Rückkauf, sofern dieser vorbehalten worden ist.
+
+<sup>2</sup> Die Bewilligung oder die Konzession können von der Bewilligungs- oder Konzessionsbehörde als verwirkt erklärt werden, wenn Berechtigte trotz schriftlicher Mahnung:
+
+- a) die ihnen durch die Bewilligung oder Konzession auferlegten Fristen, namentlich für den Finanzierungsnachweis oder für den Bau und die Eröffnung des Betriebes, versäumen;
+- b) den Betrieb zwei Jahre unterbrechen und ihn binnen einer angesetzten angemessenen Frist nicht wieder aufnehmen;
+- c) wichtige Pflichten wiederholt oder in schwerwiegender Weise verletzen.
+
+<sup>3</sup> Für den Widerruf und die Abänderung der Bewilligung oder der Konzession gilt das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^21].
+
+###### § 65 Folgen des Erlöschens 1. Stilllegung
+
+<sup>1</sup> Wird eine Anlage nach Erlöschen der Bewilligung oder Konzession nicht weiter benutzt, ist deren Inhaber oder Inhaberin verpflichtet, auf eigene Kosten jene Massnahmen zu treffen, die zur Stilllegung oder zum Abbruch des Werkes sowie zur Wiederherstellung des vorherigen Gewässerzustandes nötig werden; abweichende Bestimmungen in der Bewilligung oder Konzession bleiben vorbehalten.
+
+<sup>2</sup> Diese Massnahmen sind im Einvernehmen mit dem Departement auszuführen.
+
+###### § 66 2. Heimfall
+
+<sup>1</sup> Die Nutzungsberechtigten sind verpflichtet, Anlagen und Werke, an denen ein Heimfallsrecht besteht, in betriebsfähigem Zustand zu halten.
+
+<sup>2</sup> Will der Kanton sein Heimfallsrecht geltend machen, kündigt die Konzessionsbehörde dies den Nutzungsberechtigten mindestens fünf Jahre im Voraus an.
+
+###### § 67 Verhältnis unter den Nutzungsberechtigten an einem öffentlichen Gewässer 1. Bei Bewilligungs- oder Konzessionserteilung
+
+<sup>1</sup> Das Verhältnis unter den Nutzungsberechtigten an einem öffentlichen Gewässer oder an einem Gewässerabschnitt wird durch die Bewilligungs- oder Konzessionsbehörde in der Bewilligung oder Konzession geregelt.
+
+<sup>2</sup> Sie kann die Nutzungsberechtigten insbesondere verpflichten, das Wasser gemeinsam zu nutzen oder Dritten die Mitbenützung ihrer Anlagen gegen Entschädigung zu gestatten.
+
+<sup>3</sup> Inhaber und Inhaberinnen von Konzessionen haben Anspruch auf Ersatz des ihnen dadurch entstehenden Schadens. Der Kanton kann auf die Begünstigte oder den Begünstigten Rückgriff nehmen.
+
+###### § 68 2. Nachträgliche Streitigkeiten
+
+<sup>1</sup> Nachträgliche Streitigkeiten unter Berechtigten über Nutzungen entscheidet der Regierungsrat oder das Departement, wenn es die Bewilligung oder Konzession erteilt hat.
+
+### 3.2.4. Zuständigkeit
+
+###### § 69 Zuständigkeit für die Erteilung der Bewilligung und der Konzession
+
+<sup>1</sup> Der Kantonsrat beschliesst über Konzessionen für die Nutzung der Wasserkräfte ab einer maximal installierten Leistung von 10 Megawatt.
+
+<sup>2</sup> Der Regierungsrat entscheidet über
+
+- a) Wasserkraftnutzungen ab einer maximal installierten Leistung von 1 Megawatt;
+- b) dauerhafte Grundwasserentnahmen ab einer maximal installierten Leistung von 10 Litern pro Sekunde;
+- c) dauerhafte Wasserentnahmen aus oberirdischen Gewässern ab einer maximal installierten Leistung von 20 Litern pro Sekunde;
+- d) die Entnahme von Kies und anderem Material ab 10'000 Kubikmetern pro Jahr;
+- e) die Nutzung des Gewässers zu Wärme- oder Kühlzwecken ab einer maximal installierten Leistung von 1 Megawatt.
+
+<sup>3</sup> Im Übrigen ist das Departement zuständig.
+
+###### § 70 Zuständigkeit für den Vollzug von Bundesrecht
+
+<sup>1</sup> Der Regierungsrat oder, wenn das Departement die Konzession erteilt hat, das Departement vollziehen das Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^22], soweit dessen Vollzug den Kantonen überlassen ist.
+
+<sup>2</sup> Das Departement erfüllt die Aufgaben, welche der Bund im Zusammenhang mit der Gewährleistung der Sicherheit von Stauanlagen dem Kanton übertragen hat.
+
+###### § 71 Öffentliche Unternehmen
+
+<sup>1</sup> Der Kantonsrat beschliesst über die Nutzung des Wassers durch den Kanton und über die staatliche Beteiligung an Unternehmen von Privaten und Personen des öffentlichen Rechts.
+
+<sup>2</sup> Die Finanzkompetenz des Volkes bleibt vorbehalten.
+
+### 3.2.5. Nutzungsgebühren
+
+###### § 72 Gebührenpflicht
+
+<sup>1</sup> Der gesteigerte Gemeingebrauch und die Sondernutzung öffentlicher Gewässer sind gebührenpflichtig.
+
+###### § 73 Gebühren für die Wasserkraftnutzung
+
+<sup>1</sup> Für die Nutzbarmachung der öffentlichen Wasserkräfte wird ein Wasserzins in der Höhe des bundesrechtlich zulässigen Maximums erhoben. Wohlerworbene Rechte bleiben vorbehalten.
+
+<sup>2</sup> Die Berechnung und Nachprüfung der Bruttoleistung von Anlagen zur Nutzung der Wasserkräfte wird durch Verordnung geregelt.
+
+###### § 74 Gebühren für andere Nutzungen 1. Grundsätze
+
+<sup>1</sup> Für alle übrigen bewilligungs- oder konzessionspflichtigen Nutzungen der öffentlichen Gewässer sind jährliche Nutzungsgebühren zu bezahlen.
+
+<sup>2</sup> Bei geringfügigen Nutzungen ist für die ganze Dauer der Bewilligung eine einmalige Nutzungsgebühr zu erheben.
+
+<sup>3</sup> Für Wasserentnahmen im öffentlichen Interesse können die Gebühren ermässigt werden.
+
+###### § 75 2. Höhe, Berechnungsart und Gebührenerhebung
+
+<sup>1</sup> Der Kantonsrat bestimmt Höhe und Berechnungsart der Gebühren im Gebührentarif vom 24. Oktober 1979[^23].
+
+<sup>2</sup> Der Regierungsrat regelt die Modalitäten der Gebührenerhebung. Abweichende Bestimmungen in Bewilligungen und Konzessionen bleiben vorbehalten.
+
+## 3.3. Weitere Bestimmungen
+
+###### § 76 Schifffahrt
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^24] und erlässt ergänzendes kantonales Recht zur Schifffahrt in einer Verordnung.
+
+###### § 77 Wasserrechtsverzeichnis
+
+<sup>1</sup> Das Departement führt ein Verzeichnis über die bewilligten und konzessionierten Nutzungen sowie die anerkannten ehehaften Rechte an Gewässern.
+
+<sup>2</sup> Die Eintragung ins Wasserrechtsverzeichnis hat keine rechtsbegründende Wirkung; sie schafft aber die Vermutung, dass das Recht im eingetragenen Umfang besteht.
+
+<sup>3</sup> Zur Ermittlung amtlich noch nicht bekannter Rechte kann das Departement ein Aufgebotsverfahren mit Verwirkungsfolge anordnen.
+
+# 4. Gewässerschutz
+
+## 4.1. Allgemeines
+
+###### § 78 Geltungsbereich
+
+<sup>1</sup> Der Schutz der Gewässer umfasst die Erhaltung und wo nötig die Sanierung der ober- und unterirdischen Gewässer in quantitativer und qualitativer Hinsicht.
+
+<sup>2</sup> Für den Schadendienst gilt die Spezialgesetzgebung[^25].
+
+###### § 79 Zweck
+
+<sup>1</sup> Die Vorschriften zum Schutz der Gewässer bezwecken, zusammen mit den massgeblichen Vorschriften über die Siedlungswasserwirtschaft den Vollzug des Bundesrechtes über den Gewässerschutz sicherzustellen. Sie regeln insbesondere die Aufgaben und Befugnisse der Vollzugsbehörden und der Privaten und bezeichnen die zuständigen Organe.
+
+## 4.2. Organisation
+
+###### § 80 Grundsatz
+
+<sup>1</sup> Das Departement ist die kantonale Fachstelle für Gewässerschutz (Art. 49 Abs. 1 Satz 1 GSchG[^26]).
+
+<sup>2</sup> Es vollzieht die Bestimmungen über den Schutz der Gewässer, soweit dieses Gesetz oder die Verordnung nicht ausdrücklich eine andere Behörde für zuständig erklärt.
+
+###### § 81 Stellungnahme der kantonalen Fachstelle
+
+<sup>1</sup> Entscheiden andere kantonale Organe in Angelegenheiten des Gewässerschutzes, haben sie vorgängig die Stellungnahme des Departements einzuholen.
+
+###### § 82 Besondere kantonale Zuständigkeiten
+
+<sup>1</sup> Das Departement und die Polizeiorgane üben die Gewässerschutzpolizei (Art. 49 GSchG[^27]) aus. Sie arbeiten zusammen und ziehen bei Bedarf das Amt für Wald, Jagd und Fischerei bei.
+
+<sup>2</sup> Die Motorfahrzeugkontrolle überprüft die Einhaltung der Bundesvorschriften über Bau und Ausrüstung von Fahrzeugen zur Beförderung gefährlicher Güter[^28] sowie der eidgenössischen[^29] und kantonalen[^30] Vorschriften über Schiffe.
+
+###### § 83 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden vollziehen die Bestimmungen über den Schutz der Gewässer im Rahmen des Planungs- und Baurechts sowie der ihnen delegierten Aufgaben.
+
+<sup>2</sup> Sie scheiden Grundwasserschutzzonen (Art. 20 GSchG[^31]) von lokaler Bedeutung aus.
+
+<sup>3</sup> Sie bewilligen:
+
+- a) Versickerungen und Einleitungen von nicht verschmutztem Abwasser, soweit sie die Verordnung dazu ermächtigt, und
+- b) Deckschichten verletzende Anlagen (Art. 32 Abs. 2 Bst. b GSchV[^32]) im Gewässerschutzbereich Au, soweit sie in die Bauzone zu liegen kommen.
+
+<sup>4</sup> Sie erstellen und betreiben die öffentlichen Bauten und Anlagen für die Versickerung von nicht verschmutztem Abwasser.
+
+<sup>5</sup> Sie kontrollieren die Einhaltung der Vorschriften in den Grundwasserschutzzonen und -arealen.
+
+###### § 84 Träger der Wasserversorgung
+
+<sup>1</sup> Träger im Sinne von § 91 können bei der Einwohnergemeinde oder beim Departement um die Ausscheidung von Grundwasserschutzzonen ersuchen.
+
+<sup>2</sup> Im Rahmen des Gesuchsverfahrens um Bundesbeiträge nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^33] zur Reduktion von Stoffen im Grundwasser haben sie insbesondere folgende Aufgaben:
+
+- a) sie erarbeiten die Beitragsgesuche und zahlen den Berechtigten die Abgeltungen aus;
+- b) sie beraten die Landwirte und Landwirtinnen bezüglich Reduktion der Abschwemmung und Auswaschung von Stoffen;
+- c) sie vereinbaren mit den Betroffenen die abzugeltenden Massnahmen und kontrollieren deren Einhaltung.
+
+## 4.3. Zusätzliche Bestimmungen zum Schutz der Gewässer
+
+###### § 85 Verwertung und Versickerung von nicht verschmutztem Abwasser
+
+<sup>1</sup> Meteorwasser ist nach Möglichkeit auf dem Grundstück zu versickern oder, soweit sinnvoll, zu sammeln und für Zwecke einzusetzen, die kein Trinkwasser erfordern.
+
+<sup>2</sup> Versickerungen von nicht verschmutztem Abwasser und Einleitungen von solchem in Gewässer bedürfen einer Bewilligung, Versickerungen kleiner Mengen über die Oberfläche ausgenommen. Soweit die Einwohnergemeinden diese Bewilligung erteilen, sind zusätzliche kantonale Bewilligungen bezüglich Unterschreitung des Abstands zum Gewässer gemäss § 29 in Verbindung mit §§ 25 und 27 sowie bezüglich gesteigerten Gemeingebrauchs im Sinne von § 53 nicht erforderlich.
+
+###### § 86 Bewilligungspflicht für Erdsonden
+
+<sup>1</sup> Erdsonden bedürfen einer Bewilligung des Departements.
+
+###### § 87 Hofdüngeranlagen und Nährstoffe in der Landwirtschaft
+
+<sup>1</sup> Hofdüngeranlagen bedürfen einer gewässerschutzrechtlichen Bewilligung.
+
+<sup>2</sup> Der Regierungsrat legt die maximale Nährstoffbelastung pro Hektare gemäss Artikel 14 Absatz 6 Gewässerschutzgesetz vom 14. Januar 1991[^34] fest.
+
+###### § 88 Ergänzung der Bundesbeiträge nach Artikel 62a Gewässerschutzgesetz
+
+<sup>1</sup> Beiträge an wirtschaftlich nicht tragbare Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen leisten in Ergänzung zu den Bundesbeiträgen nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^35]
+
+- a) zur Reduktion von Stoffen im Grundwasser: die Träger (§ 91) der Wasserversorgung;
+- b) zur Reduktion von Stoffen in Oberflächengewässern: der Kanton.
+
+###### § 89 Anlagen mit wassergefährdenden Flüssigkeiten
+
+<sup>1</sup> Der Regierungsrat erlässt Bestimmungen über Anlagen mit wassergefährdenden Flüssigkeiten. Er regelt insbesondere die Abläufe der Bewilligungs- und Meldepflicht, den Stand der Technik, die fachlichen Anforderungen an Personen, welche die Arbeiten ausführen, und deren Pflichten.
+
+# 5. Siedlungswasserwirtschaft
+
+## 5.1. Allgemeines
+
+###### § 90 Zweck
+
+<sup>1</sup> Die Siedlungswasserwirtschaft sorgt für die Bereitstellung und Lieferung von Trink-, Brauch- und Löschwasser (Wasserversorgung) sowie für die umweltgerechte Abwasser- und Klärschlammentsorgung (Abwasserentsorgung).
+
+###### § 91 Träger der Siedlungswasserwirtschaft
+
+<sup>1</sup> Träger der Siedlungswasserwirtschaft (Träger) sind Gemeinden und übrige Organisationen, die gegen Beiträge und Gebühren Wasserversorgungs- und Abwasseranlagen erstellen und betreiben.
+
+###### § 92 Zusammenarbeit
+
+<sup>1</sup> Der Kanton, die Träger sowie Dritte im Sinne von § 99 arbeiten zur Sicherstellung einer zweckmässigen Siedlungswasserwirtschaft zusammen.
+
+###### § 93 Konzept der Siedlungswasserwirtschaft
+
+<sup>1</sup> Das Departement erstellt unter Einbezug der Träger ein Konzept der Siedlungswasserwirtschaft und passt es periodisch an.
+
+<sup>2</sup> Das Konzept
+
+- a) zeigt den Zustand der Solothurner Gewässer und den Stand der Siedlungswasserwirtschaft auf;
+- b) vergleicht diesen Zustand mit den Zielen des Gewässerschutzes und der Wasserwirtschaft;
+- c) legt bei Handlungsbedarf das weitere Vorgehen fest; dabei ist auf die Träger der Siedlungswasserwirtschaft, die Regionen des Kantons und die interkantonale Zusammenarbeit Rücksicht zu nehmen.
+
+###### § 94 Wirtschaftlichkeit
+
+<sup>1</sup> Die Siedlungswasserwirtschaft muss finanziell selbsttragend sein. Wer Leistungen bezieht, trägt die Kosten. § 120 bleibt vorbehalten.
+
+<sup>2</sup> Die Siedlungswasserwirtschaft ist nachhaltig zu gestalten.
+
+## 5.2. Organisation
+
+###### § 95 Zuständigkeit
+
+<sup>1</sup> Die Siedlungswasserwirtschaft ist eine Aufgabe der Einwohnergemeinden; abweichende bestehende Verhältnisse und Absatz 2 bleiben vorbehalten.
+
+<sup>2</sup> Dem Departement obliegen
+
+- a) die Erarbeitung von regionalen Plänen (REP, RWP) unter Einbezug der Träger;
+- b) die gewässerschutzrechtliche Bewilligung von Abwasserreinigungsanlagen, Kleinkläranlagen und Sonderbauwerken wie Regenbecken, Pumpwerke oder Düker;
+- c) die gewässerschutzrechtliche Bewilligung von Grundwasserfassungen;
+- d) Verfügungen und Kontrollen bezüglich der Einleitung von verschmutztem Abwasser in die Kanalisation gemäss den Anhängen 3.2 und 3.3 der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^36];
+- e) die Aufsicht über den Vollzug der massgeblichen Bundesvorschriften.
+
+###### § 96 Delegation an einen anderen Träger
+
+<sup>1</sup> Die Einwohnergemeinde kann die Siedlungswasserwirtschaft oder Teile davon anderen Personen des öffentlichen Rechts oder juristischen Personen des Privatrechts mit Mehrheitsbeteiligung der öffentlichen Hand übertragen. Ihr obliegt in jedem Fall die Aufsicht.
+
+<sup>2</sup> Bestehende Delegationen an Private bleiben vorbehalten.
+
+###### § 97 Bildung von regionalen Trägern
+
+<sup>1</sup> Die Einwohnergemeinden und bestehenden Träger können Aufgaben der Siedlungswasserwirtschaft für grössere Regionen einem gemeinsamen Träger übertragen.
+
+<sup>2</sup> Wo ein solcher Träger besteht, kann der Kanton diesem auf Gesuch hin auch Aufgaben des Gewässerunterhalts und des Wasserbaus delegieren.
+
+###### § 98 Rechtsstellung der Träger
+
+<sup>1</sup> Alle Träger sind hinsichtlich ihrer Rechte und Pflichten den Einwohnergemeinden grundsätzlich gleichgestellt.
+
+<sup>2</sup> Für die Erschliessungsplanung gemäss Planungs- und Baugesetz vom 3. Dezember 1978[^37] bleibt die Einwohnergemeinde jedoch auch bei Übertragung von Aufgaben der Siedlungswasserwirtschaft verantwortlich. Ihr obliegt ferner der Erlass der Reglemente nach § 109 Absatz 2 und § 121, wenn der Träger kein Zweckverband im Sinne des Gemeindegesetzes vom 16. Februar 1992[^38] ist. Im Übrigen gilt das Gemeindegesetz.
+
+###### § 99 Beizug Dritter
+
+<sup>1</sup> Die Träger können Dritte für Dienstleistungen und insbesondere den Betrieb von Anlagen heranziehen.
+
+## 5.3. Zusammenarbeit von Trägern
+
+### 5.3.1. Formen und Pflicht
+
+###### § 100 Verträge und Zusammenschluss
+
+<sup>1</sup> Träger können untereinander zu kostendeckenden Preisen Leistungserbringungsverträge abschliessen.
+
+<sup>2</sup> Schliessen sich Träger zusammen, gründen sie dazu eine Person des öffentlichen Rechts oder eine juristische Person des Privatrechts mit Mehrheitsbeteiligung der öffentlichen Hand.
+
+<sup>3</sup> Beide Formen der Zusammenarbeit sind vom Regierungsrat zu genehmigen.
+
+###### § 101 Inhalt
+
+<sup>1</sup> Benachbarte Träger koordinieren ihre Planung sowie den Bau und Betrieb ihrer Anlagen der Siedlungswasserwirtschaft.
+
+<sup>2</sup> Träger mit dauernden Kapazitätsüberschüssen sind verpflichtet, bei Bedarf benachbarte Wasserversorgungen mit Wasser zu beliefern.
+
+<sup>3</sup> Ist die Siedlungswasserwirtschaft im Sinne von § 90 nicht mehr gewährleistet, haben Träger
+
+- a) gemeinsame Anlagen zu planen, zu erstellen und zu betreiben oder
+- b) sich nach § 100 Absatz 2 zusammenzuschliessen oder
+- c) eine andere geeignete Form der Zusammenarbeit zu ergreifen.
+
+### 5.3.2. Massnahmen des Kantons
+
+###### § 102 Durchsetzung der Zusammenarbeit
+
+<sup>1</sup> Der Regierungsrat kann die Zusammenarbeit der Träger nach § 101 verfügen. Er regelt deren Modalitäten und die Kostenverteilung, soweit darüber keine Einigung erzielt wird.
+
+###### § 103 Beiträge an die Bildung von regionalen Trägern
+
+<sup>1</sup> Der Regierungsrat kann für die Bildung und Förderung von Trägern, die Aufgaben der Siedlungswasserwirtschaft für grössere Regionen wahrnehmen, sowie für die Planung und den Bau von dazu notwendigen Anlagen Beiträge aus den Erträgen gemäss § 165 gewähren.
+
+###### § 104 Interkantonale Zusammenarbeit
+
+<sup>1</sup> Der Regierungsrat sorgt für die Sicherstellung der interkantonalen Zusammenarbeit.
+
+## 5.4. Zusätzliche Bestimmungen für die Wasserversorgung
+
+###### § 105 Regionaler Wasserversorgungsplan (RWP)
+
+<sup>1</sup> Sind zur Gewährleistung einer zweckmässigen Wasserversorgung in einem begrenzten, hydrologisch zusammenhängenden Gebiet besondere Massnahmen mehrerer Träger erforderlich, erstellt das Departement in Zusammenarbeit mit diesen einen Regionalen Wasserversorgungsplan (RWP). Dieser ist für die kommunale Nutzungsplanung verbindlich.
+
+###### § 106 Sicherung der Trinkwasserversorgung
+
+<sup>1</sup> Die Anforderungen an die Trinkwasserversorgung in Notlagen richten sich nach Bundesrecht. Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
+
+## 5.5. Pflichten der Träger
+
+###### § 107 Planung
+
+<sup>1</sup> Die Träger erstellen zuhanden der Einwohnergemeinden für ihr Gebiet eine Planung und überarbeiten diese periodisch. Sie ist auf die übrige Nutzungsplanung und das Erschliessungsprogramm der Einwohnergemeinden sowie auf regionale Planungen abzustimmen. Ferner gilt § 101 Absatz 1.
+
+###### § 108 Leistungen
+
+<sup>1</sup> Die Träger sind verpflichtet, die gesetzlich vorgeschriebenen Anlagen zu erstellen und die Siedlungswasserwirtschaft zu gewährleisten. Ausgenommen sind Unterbrechungen infolge höherer Gewalt und Unterhaltsarbeiten.
+
+<sup>2</sup> Erstellen Grundeigentümer oder Grundeigentümerinnen aufgrund des Planungs- und Baugesetzes vom 3. Dezember 1978[^39] solche Anlagen selbst, üben die Träger zusammen mit der Baubehörde die Aufsicht über deren Planung, Bau und Unterhalt aus.
+
+<sup>3</sup> Die Träger sind zur Erfüllung von grösseren Aufträgen der Wasserversorgung nicht verpflichtet, wenn dies mit erheblichen Aufwendungen verbunden wäre, die von den übrigen Bezügerinnen und Bezügern der Leistungen mitgetragen werden müssten.
+
+###### § 109 Qualitätssicherung
+
+<sup>1</sup> Die Anlagen sind fachgerecht zu planen, zu erstellen und zu betreiben. Die Betriebssicherheit und -bereitschaft der Anlagen müssen langfristig sichergestellt sein.
+
+<sup>2</sup> Die Träger erstellen ein technisches Reglement, das dem Regierungsrat zur Genehmigung zu unterbreiten ist. Dabei gilt § 98 Absatz 2.
+
+<sup>3</sup> Die Versorgung mit Trinkwasser unterliegt den Vorschriften der eidgenössischen Lebensmittelgesetzgebung[^40].
+
+###### § 110 Verantwortungsvoller Umgang mit Ressourcen
+
+<sup>1</sup> Die Träger sorgen für einen verantwortungsvollen Umgang mit den natürlichen Ressourcen.
+
+<sup>2</sup> Im Fall ausserordentlicher Trockenheit verfügen sie die notwendigen Einschränkungen und informieren das Departement. In erster Linie ist der Bedarf an Trinkwasser für die Bevölkerung, Brauchwasser für die Wirtschaft und Bewässerungswasser für die Landwirtschaft zu decken.
+
+###### § 111 Kataster
+
+<sup>1</sup> Die Träger erstellen über die öffentlichen und die privaten Anlagen einen Kataster, der laufend nachzuführen ist.
+
+<sup>2</sup> Sie bewahren die Ausführungspläne der Anlagen auf.
+
+<sup>3</sup> Der nachgeführte Kataster ist dem Departement periodisch mitzuteilen.
+
+###### § 112 Durchsetzung der Aufgabenerfüllung
+
+<sup>1</sup> Der Regierungsrat kann die Träger zur Aufgabenerfüllung anhalten. Erfüllen sie ihre Aufgaben nicht oder ersuchen sie den Regierungsrat darum, sorgt dieser auf deren Kosten für Ersatz.
+
+<sup>2</sup> Die durch den Kanton erstellten Anlagen sind Eigentum der Träger.
+
+## 5.6. Pflichten der Grundeigentümer und Grundeigentümerinnen
+
+### 5.6.1. Anschlusspflicht
+
+###### § 113 Abwasserentsorgung
+
+<sup>1</sup> Für die Anschlusspflicht bezüglich Abwasserentsorgung gilt Bundesrecht.
+
+###### § 114 Wasserversorgung
+
+<sup>1</sup> Innerhalb der Bauzone sind alle Bauten mit Wasserbedarf an die öffentlichen Anlagen der Wasserversorgung anzuschliessen. Abweichende Regelungen der Einwohnergemeinden bleiben vorbehalten.
+
+<sup>2</sup> Ausserhalb der Bauzone gilt die Anschlusspflicht, soweit der Anschluss zweckmässig und zumutbar ist.
+
+<sup>3</sup> Ausnahmen von der Anschlusspflicht können bei Gebäuden gewährt werden, die im Zeitpunkt der Erschliessung bereits aus anderen Anlagen, die den gesetzlichen Anforderungen genügen, mit Wasser versorgt werden.
+
+###### § 115 Private Anschlüsse ausserhalb der Bauzone
+
+<sup>1</sup> Werden ausserhalb der Bauzone Bauten obligatorisch oder freiwillig angeschlossen, kann der Träger (§ 91) die Anschlussstelle sowie die Führung und Dimensionierung privater Anschlussleitungen so festlegen, dass sie weitere Anschlüsse Dritter ermöglichen. Im Übrigen gelten die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^41] über private Erschliessungsanlagen.
+
+<sup>2</sup> Durch die Leitungsführung und -dimensionierung nach Absatz 1 entstehende Mehrkosten sind vom Träger zu bevorschussen.
+
+### 5.6.2. Finanzielle Pflichten
+
+###### § 116 Beitrags- und Gebührenpflicht
+
+<sup>1</sup> Grundeigentümer und Grundeigentümerinnen beziehungsweise Benützer und Benützerinnen haben für die Siedlungswasserwirtschaft Beiträge und Gebühren gemäss den nachfolgenden Bestimmungen zu leisten.
+
+## 5.7. Finanzierung
+
+###### § 117 Beiträge und Gebühren
+
+<sup>1</sup> Die Siedlungswasserwirtschaft wird finanziert durch:
+
+- a) Grundeigentümerbeiträge;
+- b) einmalige Anschlussgebühren;
+- c) wiederkehrende Benützungsgebühren (Grund- sowie Verbrauchsgebühren);
+- d) Beiträge des Bundes, des Kantons und Dritter.
+
+###### § 118 Anwendbare Bestimmungen
+
+<sup>1</sup> Die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^42] sowie der Kantonalen Verordnung über Grundeigentümerbeiträge und -gebühren vom 3. Juli 1978[^43] sind anwendbar.
+
+###### § 119 Grundsätze der Bemessung der Abgaben
+
+<sup>1</sup> Die Träger erheben zur Finanzierung der Siedlungswasserwirtschaft kostendeckende und verursachergerechte Abgaben.
+
+<sup>2</sup> Sie erstellen zur Berechnung der Abgaben eine Vollkostenrechnung. Insbesondere sind die gemäss Wiederbeschaffungswert und Lebensdauer der Anlagen erforderlichen Rückstellungen zu bilden, wobei bei deren Festsetzung allfällige Beiträge des Bundes und des Kantons an den Werterhalt der Anlagen zu berücksichtigen sind.
+
+###### § 120 Abweichungen von den Bemessungsgrundsätzen
+
+<sup>1</sup> Würden kostendeckende und verursachergerechte Abgaben die umweltverträgliche Abwasserentsorgung gefährden, so kann diese soweit erforderlich anders finanziert werden.
+
+<sup>2</sup> Bei der Wasserversorgung sind Abweichungen vom Grundsatz der selbsttragenden Finanzierung oder vom Verursacherprinzip unter den Voraussetzungen von § 161 Absatz 2 des Gemeindegesetzes vom 16. Februar 1992[^44] zulässig.
+
+<sup>3</sup> Abweichungen sind vom Träger offen zu legen und werden vom Regierungsrat nur genehmigt, wenn der Träger aufzeigt, mit welchen Massnahmen er innert vertretbarer Frist zur Einhaltung der Bemessungsgrundsätze zurückkehrt.
+
+###### § 121 Abgabenreglemente
+
+<sup>1</sup> Die Träger erlassen ein Reglement über die Abgaben, in welchem die Berechnungsweise und Ansätze geregelt werden. Das Reglement ist dem Regierungsrat zur Genehmigung zu unterbreiten.
+
+<sup>2</sup> Es gilt § 98 Absatz 2.
+
+# 6. Abwasserfonds
+
+###### § 122 Abwasserabgabe
+
+<sup>1</sup> Der Kanton erhebt eine Abgabe auf dem gereinigten Abwasser und weist die Einnahmen dem Abwasserfonds zu.
+
+###### § 123 Abgabepflicht
+
+<sup>1</sup> Die Abgabe wird erhoben bei den Trägern (§ 91) von öffentlichen Abwasserreinigungsanlagen oder bei den Einwohnergemeinden, wenn diese ihre Abwässer in ausserkantonalen Anlagen reinigen lassen.
+
+<sup>2</sup> Die geleistete Abgabe ist nach dem Verursacherprinzip auf die Pflichtigen gemäss §§ 116 ff. zu überwälzen.
+
+###### § 124 Ausnahmen
+
+<sup>1</sup> Private Abwasserreinigungsanlagen (Direkteinleiter) sind von der Abgabepflicht befreit.
+
+<sup>2</sup> Der Regierungsrat sieht Erleichterungen für Betriebe vor, die infolge Überwälzung der Abgabe gemäss § 123 Absatz 2 unverhältnismässig stark belastet würden.
+
+###### § 125 Bemessung der Abgabe
+
+<sup>1</sup> Die Abgabe bemisst sich nach der Restverschmutzung des gereinigten Abwassers und dessen Menge, abzüglich des Anteils, der von ausserhalb des Kantons eingeleitet wird.
+
+###### § 126 Verwendung der Mittel
+
+<sup>1</sup> Die Mittel des Abwasserfonds werden verwendet für Beiträge an die Planung und den Bau von Abwasseranlagen.
+
+<sup>2</sup> Beiträge können auch in Form von Kapitalbeteiligungen, Bürgschaften, Risikogarantien oder Darlehen geleistet werden.
+
+###### § 127 Zuständigkeiten
+
+<sup>1</sup> Der Kantonsrat regelt in einer Verordnung:
+
+- a) die Grundsätze der Abgabepflicht (§§ 122 ff.);
+- b) die Höhe der Abgabe (§ 125);
+- c) die beitragsberechtigten Projekte und deren Priorisierung (§ 126).
+
+<sup>2</sup> Der Regierungsrat entscheidet über die Gewährung von Erleichterungen nach § 124 Absatz 2, verfügt über die Fondsmittel und leistet im Rahmen der verfügbaren Mittel Beiträge nach § 126.
+
+<sup>3</sup> Die Erhebung der Abgabe obliegt dem Departement.
+
+###### § 128 Geltungsdauer
+
+<sup>1</sup> Die Bestimmungen über die Erhebung von Abgaben für den Abwasserfonds sind bis Ende des Jahres 2009 befristet und fallen dann ersatzlos dahin.
+
+<sup>2</sup> Der Anspruch auf die Ausrichtung von Beiträgen aus dem Abwasserfonds entfällt, wenn die Fondsmittel erschöpft sind. In diesem Zeitpunkt fallen auch die Bestimmungen über die Ausrichtung von Beiträgen ersatzlos dahin.
+
+# 7. Boden, belastete Standorte und Altlastenfonds
+
+## 7.1. Allgemeines
+
+###### § 129 Zweck
+
+<sup>1</sup> Dieses Kapitel regelt die Einführung der Bundesgesetzgebung über den Boden und die belasteten Standorte sowie den Altlastenfonds.
+
+## 7.2. Boden und belastete Standorte
+
+###### § 130 Zuständigkeit
+
+<sup>1</sup> Das Departement vollzieht die Verordnung über Belastungen des Bodens vom 1. Juli 1998[^45] und die Verordnung über die Sanierung von belasteten Standorten vom 26. August 1998[^46].
+
+###### § 131 Verzeichnis der natürlichen Bodeneigenschaften
+
+<sup>1</sup> Das Departement erhebt die natürlichen Eigenschaften land- und forstwirtschaftlich genutzter Böden und hält diese in einem öffentlich zugänglichen Verzeichnis fest.
+
+###### § 132 Verzeichnis über schadstoffbelastete Böden
+
+<sup>1</sup> Das Departement erstellt und führt ein Verzeichnis über schadstoffbelastete Böden im Sinne der Verordnung über Belastungen des Bodens vom 1. Juli 1998[^47]. Es teilt die Ergebnisse den Betroffenen in geeigneter Weise mit.
+
+<sup>2</sup> Nachgewiesene Schadstoffbelastungen des Bodens, welche die Richtwerte nach der Verordnung über Belastungen des Bodens auf einer grossen Fläche überschreiten, werden im Zonenplan ausgewiesen.
+
+###### § 133 Kataster
+
+<sup>1</sup> Belastete Standorte werden gemäss Artikel 32c Absatz 2 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^48] in einen öffentlich zugänglichen Kataster aufgenommen.
+
+<sup>2</sup> Der Regierungsrat regelt das Verfahren, die Anlage sowie die Publikation des Katasters.
+
+###### § 134 Anmerkung von belasteten Standorten oder Altlasten im Grundbuch
+
+<sup>1</sup> Das Departement kann die Anmerkung «belasteter Standort» oder «Altlast» im Grundbuch vornehmen lassen.
+
+###### § 135 Zerstückelungsverbot
+
+<sup>1</sup> Grundstücke, die in den Kataster eingetragen sind oder auf denen im Grundbuch der zugrundeliegende Sachverhalt angemerkt ist, dürfen nicht parzelliert werden (Zerstückelungsverbot). Davon ausgenommen sind belastete Standorte, welche nachweislich nicht überwachungs- oder sanierungsbedürftig sind.
+
+<sup>2</sup> Das Departement bewilligt Ausnahmen vom Zerstückelungsverbot, wenn ein wichtiger Grund gegeben ist, der nicht in der Person der Eigentümerin oder des Eigentümers liegt, oder wenn durch die Zerstückelung die Sanierung oder die Sicherungs- und Behebungsmassnahmen nicht vereitelt werden und die Kosten hierfür sichergestellt sind.
+
+<sup>3</sup> Der Regierungsrat kann vorschreiben, auf welche Weise im Grundbuch der Einbezug eines Grundstückes in den Kataster sichtbar zu machen ist.
+
+###### § 136 Bauen auf belasteten Standorten und schadstoffbelasteten Böden
+
+<sup>1</sup> Wer auf einer Parzelle, welche im Kataster der belasteten Standorte eingetragen ist oder bei welcher Verdacht auf Verunreinigungen des Bodens oder des mineralischen Untergrundes vorliegt, erhebliche Mengen Material ausheben will, muss dieses auf Schadstoffe untersuchen und dem Departement vorgängig das Untersuchungsprogramm zur Stellungnahme vorlegen. Die Baubehörden ordnen diese Untersuchung und die Erarbeitung des Entsorgungskonzepts an, in welchem auch der Nachweis über die Einhaltung von Artikel 3 der Verordnung über die Sanierung von belasteten Standorten vom 26. August 1998[^49] erbracht werden muss.
+
+<sup>2</sup> Das Departement beurteilt das Untersuchungsergebnis und bewilligt das darauf basierende Entsorgungskonzept.
+
+<sup>3</sup> Die Baubehörden erteilen Baubewilligungen gleichzeitig mit der Bewilligung des Entsorgungskonzeptes durch das Departement.
+
+## 7.3. Altlastenfonds
+
+###### § 137 Abfallabgaben
+
+<sup>1</sup> Der Kanton erhebt Abgaben auf den Abfällen, die zur Entsorgung
+
+- a) in eine Kehrichtverbrennungsanlage oder
+- b) in eine Deponie
+
+gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
+
+###### § 138 Abgabepflicht
+
+<sup>1</sup> Die Abgaben werden erhoben bei den Kehrichtverbrennungsanlagen und Deponien oder direkt bei den Einwohnergemeinden, soweit diese ihre Siedlungsabfälle in Anlagen entsorgen, die nicht der Abgabepflicht unterstehen.
+
+<sup>2</sup> Die geleisteten Abgaben sind nach dem Verursacherprinzip zu überwälzen.
+
+###### § 139 Ausnahmen
+
+<sup>1</sup> Die Verbrennung von Klärschlamm sowie die Deponierung von Verbrennungsrückständen aus abgabepflichtigen Kehrichtverbrennungsanlagen sind von der Abgabe befreit.
+
+###### § 140 Bemessung der Abgaben
+
+<sup>1</sup> Die Abgaben bemessen sich nach dem Gewicht des angelieferten Abfalls.
+
+###### § 141 Verwendung der Mittel
+
+<sup>1</sup> Die Mittel des Altlastenfonds werden verwendet für die:
+
+- a) Kosten der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung und Überwachung von belasteten Standorten, soweit der Verursacher oder die Verursacherin nicht ermittelt werden kann oder der Verursacher, die Verursacherin, der Inhaber oder die Inhaberin zahlungsunfähig sind;
+- b) Kosten der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung und Überwachung von belasteten Standorten, wenn ein Standort zu bearbeiten ist, auf dem zu wesentlichen Teilen Siedlungsabfälle abgelagert worden sind;
+- c) Kosten, welche der Kanton gemäss Artikel 32d Absatz 5 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^50] tragen muss.
+
+###### § 142 Zuständigkeiten
+
+<sup>1</sup> Der Kantonsrat regelt in einer Verordnung:
+
+- a) die Grundsätze der Abgabepflicht (§§ 137 ff.);
+- b) die Höhe der Abgaben (§ 140);
+- c) die Verwendung der Mittel (§ 141).
+
+<sup>2</sup> Der Regierungsrat verfügt über die Fondsmittel und leistet im Rahmen der verfügbaren Mittel Zahlungen nach § 141.
+
+<sup>3</sup> Die Erhebung der Abgaben obliegt dem Departement.
+
+###### § 143 Geltungsdauer
+
+<sup>1</sup> Die Bestimmungen über die Erhebung von Abgaben für den Altlastendfonds sind bis Ende des Jahres 2040 befristet und fallen dann ersatzlos dahin.
+
+<sup>2</sup> Die verbleibenden Mittel des Altlastenfonds werden bis zu dessen Erschöpfung gemäss § 141 verwendet.
+
+# 8. Abfallwirtschaft
+
+## 8.1. Allgemeines
+
+###### § 144 Zweck
+
+<sup>1</sup> Dieses Kapitel regelt die Einführung und den Vollzug der Bundesgesetzgebung über die Abfälle[^51], setzt die Grundsätze von Artikel 114 Absatz 3 und 4 der Verfassung des Kantons Solothurn vom 8. Juni 1986[^52] um und regelt die Aufgabenverteilung.
+
+###### § 145 Geltungsbereich
+
+<sup>1</sup> Ausgenommen sind radioaktive Abfälle und die Entsorgung von Tierkörpern, sofern diese der Tierseuchengesetzgebung unterstellt sind.
+
+## 8.2. Organisation
+
+###### § 146 Planung
+
+<sup>1</sup> Das Departement erarbeitet die Abfallplanung.
+
+<sup>2</sup> Der Entwurf der Abfallplanung wird den Interessierten zur Stellungnahme unterbreitet.
+
+<sup>3</sup> Die Abfallplanung wird vom Regierungsrat beschlossen.
+
+###### § 147 Aufgaben der Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden regeln ihre Aufgaben in Reglementen, die dem Regierungsrat zur Genehmigung unterbreitet werden müssen.
+
+<sup>2</sup> Einwohnergemeinden können sich für die gemeinsame Erfüllung dieser Aufgaben zusammenschliessen.
+
+<sup>3</sup> Die Einwohnergemeinden informieren und beraten über die Abfallvermeidung, Entsorgung von Siedlungsabfällen, kompostierbaren Abfällen, Kleinmengen von Sonderabfällen und Bauabfällen. Das Amt unterstützt die Einwohnergemeinden.
+
+###### § 148 Gebühren und Kostenüberwälzung
+
+<sup>1</sup> Für die Entsorgung von Siedlungsabfällen treffen die Einwohnergemeinden eine Regelung, die von den Verursachern und Verursacherinnen Gebühren in Abhängigkeit von der Menge des Abfalls erhebt. Sie können die ihnen verbleibenden Entsorgungskosten durch eine Grundgebühr abdecken. Der Gesamtertrag der Gebühren darf die Kosten der Entsorgung nicht übersteigen.
+
+###### § 149 Weisungs- und Zuweisungsrecht
+
+<sup>1</sup> Das Departement kann die Art der Bewirtschaftung bestimmter Abfälle verbindlich festlegen, wenn dies technisch möglich und wirtschaftlich tragbar ist und dadurch die Umweltbelastung vermindert wird. Es kann nötigenfalls im Einzelfall anordnen, welche Abfälle einer bestimmten Anlage zuzuführen sind, und insbesondere Verkaufsstellen verpflichten, Vorrichtungen für das Sammeln von Abfällen zu schaffen.
+
+<sup>2</sup> Inhaber und Inhaberinnen von Anlagen zur Behandlung, Verwertung oder Beseitigung von Abfällen sind im Rahmen des ihnen erteilten Leistungsauftrages verpflichtet, vorschriftsgemäss angebotene Abfälle von Verursacherinnen und Verursachern im Kanton entgegenzunehmen.
+
+## 8.3. Zuständigkeiten nach Abfallarten
+
+###### § 150 Siedlungsabfälle
+
+<sup>1</sup> Die Entsorgung der Siedlungsabfälle ist Aufgabe der Einwohnergemeinden.
+
+<sup>2</sup> Die Einwohnergemeinden planen, erstellen, betreiben und unterhalten die öffentlichen Anlagen und Dienste, die für die Sammlung und Entsorgung der Abfälle erforderlich sind.
+
+<sup>3</sup> Für Massenveranstaltungen und Anlässe, die der Gastgewerbegesetzgebung unterstellt sind, nehmen die zuständigen Behörden Auflagen über das Vermeiden und die Entsorgung von Abfällen in ihre Bewilligungen auf.
+
+<sup>4</sup> Die Baubehörden können in der Baubewilligung Auflagen über das Erstellen von Einrichtungen zum getrennten Sammeln von Abfällen machen.
+
+###### § 151 Sonderabfälle und andere kontrollpflichtige Abfälle
+
+<sup>1</sup> Das Departement ist zuständige Behörde für den Vollzug der Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005[^53].
+
+<sup>2</sup> Die Einwohnergemeinden führen regelmässig Sammlungen von Sonderabfällen durch oder führen eine Sammelstelle.
+
+###### § 152 Ausgediente Fahrzeuge
+
+<sup>1</sup> Der Regierungsrat bestimmt in einer Verordnung, wie die ausgedienten Fahrzeuge beseitigt werden und beauftragt das Departement mit dem Vollzug.
+
+###### § 153 Bauabfälle
+
+<sup>1</sup> Die Einwohnergemeinden sorgen für den Vollzug der Entsorgung der Bauabfälle.
+
+<sup>2</sup> Für Baustellen und Abbrüche mit mehr als 100 m³ Abfällen ist der Baubehörde vor der Erteilung der Bewilligung durch die Bauherrschaft ein Konzept und nach Abschluss der Arbeiten ein Nachweis für die Entsorgung zu erbringen.
+
+<sup>3</sup> Für die Hinterfüllungen, Koffer- und Dammschüttungen sind in erster Linie zugelassene Materialien aus der Aufbereitung von Baustellenabfällen einzusetzen.
+
+###### § 154 Übrige Abfälle
+
+<sup>1</sup> Das Departement vollzieht die Vorschriften über Abfälle, soweit der Vollzug nicht den Einwohnergemeinden übertragen ist.
+
+## 8.4. Abfallanlagen
+
+###### § 155 Bewilligungspflicht und Leistungsauftrag
+
+<sup>1</sup> Das Errichten und der Betrieb einer Abfallanlage bedürfen einer Bewilligung des Kantons. Gemeindesammelstellen für Siedlungsabfälle sind ausgenommen.
+
+<sup>2</sup> Der Kanton kann mit der Bewilligung einen Leistungsauftrag verbinden und verpflichten, bestimmte Arten von Abfällen eines bestimmten Gebietes entgegenzunehmen und vorschriftsgemäss zu behandeln.
+
+###### § 156 Errichtungs- und Betriebsbewilligungen
+
+<sup>1</sup> Das Departement vollzieht die Vorschriften über Abfallverbrennungsanlagen, Deponien, Zwischenlager, Kompostieranlagen und andere Abfallanlagen und nimmt insbesondere die Beurteilung der Umweltbelastung einer Abfallanlage zuhanden der Bewilligungsbehörden vor.
+
+<sup>2</sup> Die zuständigen Bewilligungsbehörden von Kanton und Einwohnergemeinden sind verpflichtet, vor Erteilen einer Bewilligung die Stellungnahme des Amtes einzuholen.
+
+<sup>3</sup> Betriebsbewilligungen werden vom Departement erteilt.
+
+###### § 157 Durchsetzung der Aufgabenerfüllung
+
+<sup>1</sup> Der Regierungsrat kann öffentliche Anlagen selber erstellen, wenn eine Einwohnergemeinde, die dazu nicht in der Lage ist, ihn darum ersucht oder wenn eine Einwohnergemeinde trotz Fristansetzung in Verzug ist.
+
+<sup>2</sup> In einem solchen Fall hat die Einwohnergemeinde die gleichen Kosten zu tragen, wie wenn sie die Anlagen selber erstellte.
+
+<sup>3</sup> Die durch den Kanton erstellten Anlagen sind Eigentum der Einwohnergemeinde.
+
+<sup>4</sup> Für die Entsorgung besonderer Abfälle kann der Regierungsrat kantonale Anlagen und Dienste erstellen und betreiben, deren Benützung vorschreiben und dafür Gebühren erheben. Im gleichen Sinn kann er sich auch an Anlagen und Diensten Dritter beteiligen.
+
+###### § 158 Deponienachsorge
+
+<sup>1</sup> Der Kanton kann mit Betreiberinnen und Betreibern von Deponien vereinbaren, dass er an ihrer Stelle die ordentliche sowie die Störfallnachsorge übernimmt. Er verlangt dafür eine Entschädigung, welche die zu erwartenden Aufwendungen für die ordentliche Nachsorge deckt und die Bildung der nötigen Reserve zur Behebung des Störfalls ermöglicht (Deponienachsorgefonds).
+
+<sup>2</sup> Die ordentliche Nachsorge umfasst namentlich:
+
+- a) den Unterhalt und Ersatz der baulichen Einrichtungen;
+- b) die Wartung und den Ersatz der Anlagen zur Behandlung der austretenden festen, flüssigen und gasförmigen Stoffe;
+- c) die Überwachung der Stoffflüsse.
+
+<sup>3</sup> Die Übernahme der Störfallnachsorge hat zur Folge, dass der Kanton:
+
+- a) die Haftung für Schäden trägt, die durch die Deponie verursacht werden;
+- b) auf seine Kosten dafür sorgt, dass die nötigen Massnahmen zur Verhinderung und Beseitigung der Folgen eines Schadensereignisses getroffen werden. Die Geltendmachung von Schadensersatzansprüchen richtet sich nach dem Verantwortlichkeitsgesetz vom 26. Juni 1966[^54].
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Festsetzung und Bezahlung der Entschädigung, der Fondsverwaltung sowie die weiteren Leistungen der Parteien in Verträgen mit den Betreiberinnen und Betreibern von Deponien sowie den Grundeigentümerinnen und Grundeigentümern.
+
+# 9. Gemeinsame Bestimmungen
+
+## 9.1. Bestimmungen zum Vollzug im Allgemeinen
+
+###### § 159 Vollzug
+
+<sup>1</sup> Soweit das Gesetz den Erlass von Ausführungsbestimmungen nicht dem Kantonsrat vorbehält, erlässt der Regierungsrat die zu seinem Vollzug notwendigen Verordnungen.
+
+<sup>2</sup> Der Regierungsrat regelt den Vollzug der Chemikaliengesetzgebung[^55], der Dünger-Verordnung[^56] und der Pflanzenschutzmittelverordnung[^57].
+
+<sup>3</sup> Das Departement vollzieht dieses Gesetz, soweit nicht eine andere Behörde als zuständig bezeichnet ist. Es übt die Aufsicht über die öffentlichen Gewässer sowie über den Bau, Betrieb und Unterhalt von Anlagen aus und erlässt Weisungen für die Aufgabenerfüllung.
+
+<sup>4</sup> Die Überwachung der Trinkwasserqualität obliegt der kantonalen Lebensmittelkontrolle.
+
+###### § 160 Zutrittsrecht und Auskunftspflicht
+
+<sup>1</sup> Die mit dem Vollzug und der Aufsicht betrauten Personen sind berechtigt, Gewässer, Gewässerufer oder Anlagen jederzeit zu begehen und zu überprüfen.
+
+<sup>2</sup> Es sind ihnen die erforderlichen Auskünfte zu erteilen und die benötigten Unterlagen zur Verfügung zu stellen.
+
+###### § 161 Übertragung von Aufgaben an Private
+
+<sup>1</sup> Für die Übertragung von Aufgaben dieses Gesetzes an Private gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung[^58].
+
+###### § 162 Vollstreckung 1. Anwendbares Recht
+
+<sup>1</sup> Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^59].
+
+###### § 163 2. Wiederherstellung und Ersatz
+
+<sup>1</sup> Wer gegen dieses Gesetz, seine Ausführungsvorschriften oder gegen gestützt darauf erlassene vollstreckbare Verfügungen verstösst und dabei öffentliche Gewässer in ihrem Zustand oder in ihrer Funktion beeinträchtigt, ist unabhängig von einem Strafverfahren zur Wiederherstellung des rechtmässigen Zustandes verpflichtet.
+
+<sup>2</sup> Auf Verfügungen der zuständigen Behörde betreffend Wiederherstellung des rechtmässigen Zustandes ist das Planungs- und Baugesetz vom 3. Dezember 1978[^60] anwendbar.
+
+<sup>3</sup> Erscheint die Wiederherstellung unter Abwägung der öffentlichen Interessen nicht zweckmässig, so bestimmt die zuständige Behörde die Ersatzmassnahmen im Umfang der mutmasslichen Wiederherstellungskosten.
+
+## 9.2. Finanzielle Bestimmungen
+
+###### § 164 Gebühren
+
+<sup>1</sup> Die Vollzugsinstanzen erheben für Verfügungen, Kontrollen, Dienstleistungen und andere Massnahmen nach diesem Gesetz Gebühren nach dem Verursacherprinzip. Die besonderen Bestimmungen über Gebühren in einzelnen Kapiteln dieses Gesetzes bleiben vorbehalten.
+
+###### § 165 Verwendungszweck der Erträge aus der Gewässernutzung
+
+<sup>1</sup> Die für die Gewässernutzung zu leistenden Gebühren und Wasserzinse wie auch die Erträge aus den Bootssteuern sind zu verwenden für:
+
+- a) Massnahmen des Wasserbaus und des Gewässerunterhalts, den Gewässerschutz, die Bildung und Förderung von regionalen Trägern nach § 103 sowie für den kantonalen Vollzug des Wasserrechts;
+- b) Beiträge nach der kantonalen Energiegesetzgebung[^61].
+
+<sup>2</sup> Für Erfolg versprechende neuartige Verfahren und Anlagen zur Vermeidung, Verminderung, Reinigung und Verwertung von Abwässern können ausnahmsweise ebenfalls Beiträge ausgerichtet werden.
+
+<sup>3</sup> Der Kantonsrat bewilligt auf der Grundlage einer vom Regierungsrat erstellten Mehrjahresplanung die notwendigen Kredite.
+
+<sup>4</sup> Die Verwendung der zweckgebundenen Mittel ist jährlich im Geschäftsbericht auszuweisen.
+
+###### § 166 Sicherheitsleistung und Finanzierungsnachweis
+
+<sup>1</sup> Die zuständige Behörde kann vom Gesuchsteller oder von der Gesuchstellerin eine Sicherheitsleistung und einen Finanzierungsnachweis verlangen.
+
+<sup>2</sup> Die Sicherheitsleistung haftet für die Einhaltung von Auflagen, für die Wiederherstellung des rechtmässigen Zustandes bei Erlöschen der Bewilligung oder Konzession, für alle finanziellen Verpflichtungen dem Kanton gegenüber aus der ihr zugrunde liegenden Verfügung sowie für die Schädigung besserer Rechte Dritter.
+
+<sup>3</sup> Dritte können die Sicherheitsleistung erst in Anspruch nehmen, wenn die Forderungen des Kantons gedeckt sind.
+
+###### § 167 Gesetzliches Pfandrecht
+
+<sup>1</sup> Dem Kanton steht für sämtliche Forderungen aus Bewilligungen und Konzessionen ein Anspruch auf Errichtung eines gesetzlichen Grundpfandes im Sinne von § 284 Buchstabe f des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^62] zu.
+
+<sup>2</sup> Zugunsten des Kantons, der Einwohnergemeinden und der Träger im Sinne von § 91 besteht ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht, für rechtskräftige Forderungen aufgrund des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^63] oder des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991[^64], aus:
+
+- a) der Entsorgung von Abfällen;
+- b) der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung oder Überwachung von belasteten Standorten;
+- c) Sicherungs- und Behebungsmassnahmen.
+
+## 9.3. Rechtsschutz- und Strafbestimmungen
+
+###### § 168 Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach den Gesetzen über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^65] und über die Gerichtsorganisation vom 13. März 1977[^66] oder, soweit anwendbar, nach dem Planungs- und Baurecht[^67] oder dem Gemeindegesetz vom 16. Februar 1992[^68].
+
+<sup>2</sup> Privatrechtliche Einwendungen gegen Gesuche um Erteilung einer Bewilligung oder Konzession werden durch das Zivilgericht beurteilt.
+
+###### § 169 Strafbestimmungen
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz, seine Ausführungsvorschriften oder eine gestützt darauf erlassene Verfügung verstösst oder Abfälle im öffentlichen Raum liegen lässt oder wegwirft, wird mit Busse bis zu 5'000 Franken, im Wiederholungsfall bis zu 20'000 Franken, bestraft.
+
+<sup>2</sup> Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974[^69] sind anwendbar.
+
+###### § 170 Ordnungsbussen
+
+<sup>1</sup> Übertretungen wegen Liegenlassens oder Wegwerfens von Abfällen im öffentlichen Raum (§ 169 Abs. 1) können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden.
+
+<sup>2</sup> Die Höchstgrenze der Ordnungsbussen beträgt 300 Franken.
+
+<sup>3</sup> Der Regierungsrat stellt die Liste der Übertretungen auf, die durch Ordnungsbussen zu ahnden sind, bestimmt den Bussenbetrag, regelt die Bezahlung und bezeichnet die zur Erhebung von Ordnungsbussen ermächtigten Organe.
+
+<sup>4</sup> Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes vom 24. Juni 1970[^70].
+
+# 10. Übergangs- und Schlussbestimmungen
+
+## 10.1. Übergangsbestimmungen
+
+###### § 171 Anwendbarkeit auf bestehende Rechtsverhältnisse
+
+<sup>1</sup> Dieses Gesetz und seine Ausführungsvorschriften finden auf alle bestehenden Rechtsverhältnisse Anwendung, soweit dadurch keine wohlerworbenen Rechte verletzt werden.
+
+###### § 172 Anwendbarkeit auf hängige Verfahren
+
+<sup>1</sup> Bei Inkrafttreten dieses Gesetzes werden erstinstanzlich hängige Verfahren nach dem neuen Recht beurteilt.
+
+<sup>2</sup> Hängige Beschwerden werden ebenfalls nach dem neuem Recht beurteilt, sofern nicht überwiegende private Interessen die Anwendung des alten Rechts gebieten.
+
+###### § 173 Weiteres Übergangsrecht 1. Verletzung von Pflichten des Gewässerunterhalts und Wasserbaus nach dem Gesetz über die Rechte am Wasser
+
+<sup>1</sup> Hat eine Einwohnergemeinde vor Inkrafttreten dieses Gesetzes die Pflichten des Gewässerunterhalts oder des Wasserbaus nach dem Gesetz über die Rechte am Wasser vom 27. September 1959[^71] nicht erfüllt und fällt deshalb erheblicher Mehraufwand an, trägt sie dessen Kosten.
+
+###### § 174 2. Bestehende Gewässernutzungen
+
+<sup>1</sup> Für bestehende Gewässernutzungen, die noch nicht angezeigt, bewilligt oder konzessioniert sind (§§ 48 f. und 53 f.), ist innert zwei Jahren ab Inkrafttreten des Gesetzes bei der zuständigen Behörde eine Bewilligung oder Konzession einzuholen oder eine Anzeige beim Departement vorzunehmen.
+
+<sup>2</sup> Die Gebührenpflicht beginnt mit Inkrafttreten des Gesetzes.
+
+###### § 175 3. Abgabenreglemente der Träger
+
+<sup>1</sup> Träger im Sinne von § 91 haben ihre Abgabenreglemente (§ 121), soweit notwendig, innert zwei Jahren ab Inkrafttreten des Gesetzes an die Bestimmungen über die Finanzierung der Siedlungswasserwirtschaft anzupassen.
+
+###### § 176 4. Verhältnis zwischen der Ausrichtung von Beiträgen aus dem Abwasserfonds und solchen aus den Erträgen der Gewässernutzung
+
+<sup>1</sup> Beiträge nach § 165 sind ausgeschlossen, soweit solche aus dem Abwasserfonds (§ 126) möglich sind.
+
+###### § 177 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- a) das Gesetz über die Rechte am Wasser vom 27. September 1959[^72];
+- b) das Gesetz betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 29. März 1925[^73];
+- c) die kantonsrätliche Verordnung betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 21. Juli 1925[^74];
+- d) die kantonsrätliche Verordnung über die Berechnung des Wasserzinses vom 13. September 1989[^75];
+- e) die Kantonale Verordnung über die Abfälle vom 26. Februar 1992[^76].
+
+###### § 178 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+## 10.2. Schlussbestimmungen
+
+###### § 179 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+
+<sup>2</sup> Die Ausführungsvorschriften über die Abfälle (§§ 144 ff.) unterliegen gemäss Artikel 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^77] der Genehmigung des Bundes.
+
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+
+Die Referendumsfrist ist am 18. Juni 2009 unbenutzt abgelaufen.
+
+Inkrafttreten am 1. Januar 2010.
+
+Publiziert im Amtsblatt vom 18. Dezember 2009.
+
+GS 104, 34
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 04.03.2009 | 01.01.2010 | Erlass | Erstfassung | GS 104, 34 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.03.2009 | 01.01.2010 | Erstfassung | GS 104, 34 |
+
+[^1]: SR 721.10.
+[^2]: SR 721.100.
+[^3]: SR 721.80.
+[^4]: SR 747.201.
+[^5]: SR 451.
+[^6]: SR 814.20.
+[^7]: SR 814.01.
+[^8]: SR 531.
+[^9]: SR 311.0.
+[^10]: BGS 111.1.
+[^11]: BGS 211.1.
+[^12]: SR 210.
+[^13]: BGS 711.1.
+[^14]: BGS 711.1.
+[^15]: BGS 211.1.
+[^16]: BGS 212.435.3.
+[^17]: BGS 211.1 und BGS 212.435.3.
+[^18]: Vgl. §§ 24 ff. Verordnung über den Natur- und Heimatschutz vom 14. November 1980 (BGS 435.141).
+[^19]: SR 451.
+[^20]: BGS 711.1.
+[^21]: BGS 124.11.
+[^22]: SR 721.80.
+[^23]: BGS 615.11.
+[^24]: SR 747.201.
+[^25]: BGS 712.922 und BGS 712.921.
+[^26]: SR 814.20.
+[^27]: SR 814.20.
+[^28]: SR 741.4.
+[^29]: SR 747.20.
+[^30]: BGS 736.12.
+[^31]: SR 814.20.
+[^32]: SR 814.201.
+[^33]: SR 814.20.
+[^34]: SR 814.20.
+[^35]: SR 814.20.
+[^36]: SR 814.201.
+[^37]: BGS 711.1.
+[^38]: BGS 131.1.
+[^39]: BGS 711.1.
+[^40]: SR 817.
+[^41]: BGS 711.1.
+[^42]: BGS 711.1.
+[^43]: BGS 711.41.
+[^44]: BGS 131.1.
+[^45]: SR 814.12.
+[^46]: SR 814.680.
+[^47]: SR 814.12.
+[^48]: SR 814.01.
+[^49]: SR 814.680.
+[^50]: SR 814.01.
+[^51]: Artikel 30 ff. von SR 814.01.
+[^52]: BGS 111.1.
+[^53]: SR 814.610.
+[^54]: BGS 124.21.
+[^55]: SR 813.1, 813.11, 814.81 und 813.12.
+[^56]: SR 916.171.
+[^57]: SR 916.161.
+[^58]: BGS 115.1 und BGS 115.11.
+[^59]: BGS 124.11.
+[^60]: BGS 711.1.
+[^61]: BGS 941.
+[^62]: BGS 211.1.
+[^63]: SR 814.01.
+[^64]: SR 814.20.
+[^65]: BGS 124.11.
+[^66]: BGS 125.12.
+[^67]: BGS 711.1 und 711.61.
+[^68]: BGS 131.1.
+[^69]: SR 313.0.
+[^70]: SR 741.03.
+[^71]: GS 81, 196 (BGS 712.11).
+[^72]: GS 81, 196 (BGS 712.11).
+[^73]: GS 70, 51 (BGS 712.51).
+[^74]: GS 70, 101 (BGS 712.52).
+[^75]: GS 91, 439 (BGS 712.571).
+[^76]: GS 92, 387 (BGS 812.52).
+[^77]: SR 814.01.
