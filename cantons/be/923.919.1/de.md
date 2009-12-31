@@ -1,113 +1,125 @@
 ---
 jurisdiction: "BE"
 number: "923.919.1"
-title: "Grossratsbeschluss betreffend die Übereinkunft zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane"
+title: "Vereinbarung zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/100079/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/256505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19542"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-923.919.1
-11. Dezember 1985
+Vereinbarung zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane
 
-Grossratsbeschluss
-betreffend die Übereinkunft zwischen den Kantonen Bern und
-Freiburg betreffend die Fischerei in den Grenzgewässern der Sense
-und Saane
-Die von der Forstdirektion vorgelegte und vom Regierungsrat unterzeichnete Übereinkunft zwischen den
-Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und der Saane
-wird vom Grossen Rat genehmigt.
-Bern, 11. Dezember 1985
-Im Namen des Grossen Rates
-Der Präsident: Rentsch
-Der Staatsschreiber: Nuspliger
-Übereinkunft
-zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense
-und Saane
-Der Regierungsrat des Kantons Bern und der
-Staatsrat des Kantons Freiburg,
-gestützt auf Artikel 4 des Bundesgesetzes über die Fischerei vom 14. Dezember 1973 [SR 923.0] ,
-auf Vorschlag des Direktors der Forsten des Kantons Bern und des Direktors des Innern und der
-Landwirtschaft des Kantons Freiburg,
+vom 18.06.2009 (Stand 01.01.2010)
+
+Der Kanton Bern, handelnd durch die Volkswirtschaftsdirektion, und der Kanton Freiburg, handelnd durch den Direktor der Institutionen, der Land- und Forstwirtschaft,
+
+gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)[^1], die Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)[^2], die Tierschutzverordnung vom 23. April 2008 (TSchV) [^3], das freiburgische Gesetz vom 15. Mai 1979 über die Fischerei (FischG)[^4], das bernische Fischereigesetz vom 21. Juni 1995 (FiG)[^5] und die bernische Fischereiverordnung vom 20. September 1995 (FiV)[^6],
+
 beschliessen:
-Art. 1
-Diese Übereinkunft gilt für die Sense, vom Zusammenfluss der Muscherensense mit der Kalten Sense bei
-Sangernboden abwärts bis zur Einmündung in die Saane bei Laupen, einschliesslich das Teilstück, wo die
-Sense über das Gebiet der bernischen Gemeinde Albligen fliesst, sowie für die Saane, von der
-Kantonsgrenze bei Niederbösingen bis zur Einmündung der Sense.
-Art. 2
-Nicht unter die Bestimmungen dieser Übereinkunft fällt die Muscherensense. Die Muscherensense, soweit
-sie die Grenze zwischen den Kantonen Bern und Freiburg bildet, wird vom Kanton Bern nach den
-geltenden Vorschriften verpachtet.
-Art. 3
-Die von den Kantonen Bern und Freiburg erteilten Angelfischerpatente berechtigen zum Fischen auf
-beiden Seiten der Sense und der Saane innerhalb der in Artikel 1 festgelegten Grenzen.
-Art. 4
-Es dürfen in der Sense eine Angelrute und in der Saane höchstens zwei Angelruten verwendet werden.
-Diese müssen beaufsichtigt werden. In der Sense ist die Ausübung der Spinnangelei mit Widerhaken
-verboten.
-Art. 5
-Es gelten folgende Fangmindestmasse:
-Forellen 24 cm;
-Äsche 30 cm.
-Art. 6
-Die Fischerei ist gestattet vom 16. März bis 30. September in der Sense und während des ganzen Jahres
-in der Saane.
-Art. 7
 
-Es gelten folgende Schonzeiten:
-Forellen 1. Oktober-15. März;
-Äsche 1. Januar-15. Mai.
-Art. 8
-Pro Tag dürfen höchstens sechs Edelfische (Forellen und Äschen) behändigt werden.
-Art. 9
-Jede Netzfischerei ist verboten.
-Art. 10
-Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich zur Gewinnung von Laich für die
-Fischzucht, können die Fischereibehörden beider Kantone im gegenseitigen Einvernehmen Massnahmen
-treffen, die von den Bestimmungen dieser Übereinkunft abweichen. Unter den gleichen Voraussetzungen
-können sie bestimmte Gewässerabschnitte als Schonstrecken bezeichnen.
-Art. 11
-Beide Kantone beteiligen sich gemeinsam an ökologisch zweckmässigen Besatzmassnahmen. Sie setzen
-jährlich eine Mindestanzahl an Besatzfischen im Gegenwert von je 4000 Bachforellensömmerlingen aus.
-Art. 12
-Sofern in dieser Übereinkunft nichts Besonderes festgelegt ist, gelten für die Inhaber eines bernischen
-Angelfischerpatentes subsidiär die bernischen Fischereivorschriften und für die Inhaber eines
-freiburgischen Angelfischerpatentes die freiburgischen Fischereivorschriften, unbekümmert darum, ob die
-Fischerei auf dem bernischen oder freiburgischen Ufer ausgeübt wird.
-Art. 13
-Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der unter die Bestimmungen
-dieser Übereinkunft fallenden Gewässer aus.
-Art. 14
-Übertretungen der Bestimmungen dieser Übereinkunft und der übrigen fischereigesetzlichen
-Bestimmungen werden durch die zuständigen Gerichtsbehörden beurteilt.
-Art. 15
-Diese Übereinkunft tritt am 1. Januar 1986 in Kraft. Mit ihrem Inkrafttreten wird die Vereinbarung vom 17.
-Oktober und 3. November 1967 zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den
-Grenzgewässern der Sense und der Saane aufgehoben.
-Art. 16
-Diese Übereinkunft kann durch jeden Kanton mittels einer Mitteilung an den anderen Kanton, die
-mindestens sechs Monate zum voraus zu erfolgen hat, gekündigt werden. Eine Kündigung ist erstmals auf
-den 1. Januar 1989 möglich. Nach diesem Zeitpunkt bleibt diese Übereinkunft jeweils stillschweigend ein
-weiteres Jahr in Kraft, sofern sie nicht vom einen oder anderen Kanton mittels anderslautender Mitteilung
-sechs Monate vor Ablauf der Gültigkeit gekündigt wird.
-Vom Regierungsrat des Kantons Bern erlassen:
-Bern, 7. August 1985
-Im Namen des Regierungsrates
-Der Präsident: Martignoni
-Der Staatsschreiber: Nuspliger
-Vom Grossen Rat des Kantons Bern genehmigt:
-Bern, 11. Dezember 1985
-Im Namen des Grossen Rates
-Der Präsident: Rentsch
-Der Staatsschreiber: Nuspliger
-Vom Staatsrat des Kantons Freiburg erlassen:
+# 1 Gegenstand und Geltungsbereich
 
-Freiburg, 10. Dezember 1985
-Im Namen des Staatsrates
-Der Präsident: Masset
-Der Kanzler: Aebischer
-Vom Schweizerischen Bundesrat genehmigt:
-Bern, 23. Januar 1986
+###### Art. 1
+
+<sup>1</sup> Diese Vereinbarung gilt für die Sense, vom Zusammenfluss der Muscherensense mit der Kalten Sense bei Sangernboden abwärts bis zur Einmündung in die Saane bei Laupen, einschliesslich des Teilstücks, wo die Sense über das bernische Gebiet bei Albligen fliesst, sowie für die Saane, von der Kantonsgrenze bei Niederbösingen bis zur Einmündung der Sense.
+
+###### Art. 2
+
+<sup>1</sup> Nicht unter die Bestimmung dieser Vereinbarung fällt die Muscherensense. Die Muscherensense, soweit sie die Grenze zwischen den Kantonen Bern und Freiburg bildet, wird vom Kanton Bern nach den geltenden Vorschriften verpachtet.
+
+# 2 Ausübung der Fischerei
+
+###### Art. 3
+
+<sup>1</sup> Die von den Kantonen Bern und Freiburg erteilten Angelfischerpatente berechtigen zum Fischen auf beiden Seiten der Sense und der Saane innerhalb der in Artikel 1 festgelegten Grenzen.
+
+###### Art. 4
+
+<sup>1</sup> Es darf in der Sense und in der Saane höchstens eine Angelrute verwendet werden. Diese muss beaufsichtigt werden.
+
+###### Art. 5
+
+<sup>1</sup> Es gelten folgende Fangmindestmasse:
+
+- a Forellen: 24 cm,
+- b Äsche: 36 cm.
+
+###### Art. 6
+
+<sup>1</sup> Die Fischerei ist gestattet vom 16. März bis 30. September in der Sense und während des ganzen Jahres in der Saane.
+
+###### Art. 7
+
+<sup>1</sup> Es gelten folgende Schonzeiten:
+
+- a Forellen: 1. Oktober - 15. März,
+- b Äsche: 1. Januar - 15. Mai,
+- c Barbe: keine,
+- d Alet: keine.
+
+###### Art. 8
+
+<sup>1</sup> Für die Tages- und Jahresfangzahlbeschränkungen gelten die Vorschriften desjenigen Kantons, der das Patent ausgestellt hat.
+
+# 3 Bewirtschaftungsmassnahmen und Schongebiete
+
+###### Art. 9
+
+<sup>1</sup> Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich zur Gewinnung von Laich für die Fischzucht, können die Fischereibehörden beider Kantone im gegenseitigen Einvernehmen Massnahmen treffen, die von den Bestimmungen dieser Vereinbarung abweichen.
+
+<sup>2</sup> Unter den gleichen Voraussetzungen können sie bestimmte Gewässerabschnitte als Schonstrecken bezeichnen.
+
+###### Art. 10
+
+<sup>1</sup> Die Fischereiverwaltungen beider Kantone können gemeinsame Bewirtschaftungsmassnahmen festlegen und beteiligen sich gemeinsam an ökologisch zweckmässigen Besatzmassnahmen.
+
+###### Art. 11
+
+<sup>1</sup> Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für die Inhaberinnen und Inhaber eines bernischen Angelfischerpatentes subsidiär die bernischen Fischereivorschriften und für die Inhaberinnen und Inhaber eines freiburgischen Angelfischerpatentes die freiburgischen Fischereivorschriften, unabhängig davon, ob die Fischerei auf dem bernischen oder freiburgischen Ufer ausgeübt wird.
+
+# 4 Fischereiaufsicht
+
+###### Art. 12
+
+<sup>1</sup> Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
+
+###### Art. 13
+
+<sup>1</sup> Übertretungen der Bestimmungen dieser Vereinbarung und der übrigen fischereigesetzlichen Bestimmungen werden durch die zuständigen Gerichtsbehörden beurteilt.
+
+# 5 Schlussbestimmungen
+
+###### Art. 14
+
+<sup>1</sup> Diese Vereinbarung ersetzt die Übereinkunft zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und der Saane vom 7. August / 11. Dezember 1985.
+
+###### Art. 15
+
+<sup>1</sup> Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung gekündigt werden.
+
+###### Art. 16
+
+<sup>1</sup> Diese Vereinbarung tritt am 1. Januar 2010 in Kraft.
+
+Freiburg, 2. Juni 2009 / Bern, 18. Juni 2009 Der Staatsrat, Direktor der Institutionen und der Land- und Forstwirtschaft: P. Corminboeuf Der Volkswirtschaftsdirektor, Regierungsrat: A. Rickenbacher
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.06.2009 | 01.01.2010 | Erlass | Erstfassung | 25-063 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.06.2009 | 01.01.2010 | Erstfassung | 25-063 |
+
+[^1]: SR 923.0
+[^2]: SR 923.01
+[^3]: SR 455.1
+[^4]: SGF 923.1
+[^5]: BSG 923.11
+[^6]: BSG 923.111
