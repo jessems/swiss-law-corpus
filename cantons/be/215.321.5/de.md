@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120981/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -33,9 +33,10 @@ Gegenstand
 Informatikhilfsmitteln und den Datenexport. [Fassung vom 27. 10. 2004]
 Art. 2
 Zweck
-1 GRUDIS dient den Behörden des Kantons und der Gemeinden bei der Erfüllung ihrer gesetzlichen
+1 GRUDIS dient Behörden des Kantons, der Gemeinden und des Bundes [Fassung vom 14. 10. 2009] bei
 
-Aufgaben als Informationssystem im Bereich der grundstückbezogenen Daten [Fassung vom 27. 10. 2004] .
+der Erfüllung ihrer gesetzlichen Aufgaben als Informationssystem im Bereich der grundstückbezogenen
+Daten [Fassung vom 27. 10. 2004] .
 2 Als Behörden gelten
 
 a
@@ -49,7 +50,11 @@ Gemeindegesetz vom 16. März 1998 [BSG 170.11] (GG) unterstellt sind,
 
 c
 
-Private, soweit sie in Erfüllung der ihnen übertragenen öffentlich-rechtlichen Aufgaben tätig sind.
+Private, soweit sie in Erfüllung der ihnen übertragenen öffentlich-rechtlichen Aufgaben tätig sind,
+
+d
+
+Verwaltungs- und Justizbehörden des Bundes. [Eingefügt am 14. 10. 2009]
 
 3 ... [Aufgehoben am 27. 10. 2004]
 
@@ -77,10 +82,10 @@ Dateninhaberinnen
 1 Inhaberin der Daten der amtlichen Bewertung und der Zentralen Personenverwaltung ist die
 
 Finanzdirektion.
+
 2 Inhaberinnen der Daten der amtlichen Vermessung sind die Gemeinden bzw. die Bau-, Verkehrs- und
 
 Energiedirektion.
-
 3 Inhaberin der Daten des Grundbuchs ist die Justiz-, Gemeinde- und Kirchendirektion.
 
 Art. 5
@@ -143,6 +148,21 @@ Artikel 3 Absatz 1 des Bundesgesetzes vom 8. November 1934 über die Banken und 
 betreffend grundpfandgesicherte Darlehen online auf GRUDIS zugreifen. Das Zugriffsrecht erstreckt sich
 sinngemäss auf diejenigen Daten, die sich aus einem Grundbuchauszug im Sinne von Artikel 105 Absätze
 1 und 4 der Verordnung vom 22. Februar 1910 betreffend das Grundbuch (GBV [SR 211.432.1]) ergeben.
+Art. 11b [Eingefügt am 14. 10. 2009]
+Forschung und Entwicklung
+
+1 Universitäten, Fachhochschulen und vergleichbaren Bildungseinrichtungen kann auf begründetes
+
+Gesuch hin zu wissenschaftlichen Forschungszwecken ein Zugriffsrecht auf GRUDIS erteilt werden. Das
+Gesuch muss grundlegende Angaben zum wissenschaftlichen Forschungsprojekt, dessen geografischer
+Ausdehnung sowie dessen zeitliche Dauer enthalten. Im Gesuch ist zu begründen, auf welche Daten
+gemäss Anhang 1 dieser Verordnung ein Zugriff notwendig ist. Artikel 15 des kantonalen
+Datenschutzgesetzes vom 19. Februar 1986 (KDSG [BSG 152.04]) bleibt vorbehalten.
+2 Für die Weiterentwicklung, den Betrieb und den Support von GRUDIS kann auf Gesuch kantonalen
+
+Behörden oder Dritten ein Zugriffsrecht auf GRUDIS erteilt werden.
+3 Die Gesuche sind bei der in Artikel 15 bezeichneten Stelle einzureichen.
+
 Art. 12 [Fassung vom 20. 6. 2007]
 Abrufverfahren
 1 Die zuständigen Behörden dürfen im Abrufverfahren auf GRUDIS zugreifen:
@@ -193,7 +213,7 @@ Polizeigesetzes vom 8. Juni 1997 (PolG) [BSG 551.1],
 l
 
 zur Erfüllung der Aufgaben gemäss dem Bundesgesetz vom 11. April 1889 über
-Schuldbetreibung und Konkurs (SchKG) [SR 281.1]und der Verordnung des Bundesgerichtes
+Schuldbetreibung und Konkurs (SchKG) [SR 281.1] und der Verordnung des Bundesgerichtes
 vom 23. April 1920 über die Zwangsverwertung von Grundstücken (VZG) [SR 281.42],
 
 m für die Beurteilung von Gesuchen im Zusammenhang mit dem Bundesgesetz vom 4. Oktober
@@ -227,9 +247,9 @@ Rechts,
 
 t
 
-für die Festsetzung und Ausrichtung von Leistungen gemäss dem Gesetz vom 16. November
-1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK
-[BSG 841.31]),
+für die Festsetzung und Ausrichtung von Leistungen gemäss dem Einführungsgesetz vom 27.
+November 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (EG ELG) [BSG 841.31], [Fassung vom 16. 9. 2009]
 
 u
 
@@ -238,24 +258,37 @@ im Notariatsregister des Kantons Bern eingetragen sind.
 
 2 Behörden des Kantons und der Gemeinden, deren Tätigkeit nicht in Absatz 1 umschrieben ist, können
 
-das Benutzerprofil 16 (Anhang 1) beantragen.
+das Benutzerprofil 11 [Fassung vom 14. 10. 2009] (Anhang 1) beantragen.
 Art. 13 [Fassung vom 27. 10. 2004]
 Benutzerprofile
+
 1 Die Profile umschreiben die Zugriffsrechte. Sie sind im Anhang 1 (Benutzerprofile) und im Anhang 2
 
 (Zuordnung der Benutzerprofile) aufgeführt.
-2 Die Zuweisung der Benutzerprofile innerhalb der Organisationseinheiten richtet sich nach den
+2 Auf Antrag der berechtigten Organisationseinheit kann vom zugeordneten Profil gemäss Anhang 2 ein
 
-Bedürfnissen für die Aufgabenerfüllung.
-3 Organisationseinheiten der Gemeinden werden im Anhang 2 nicht aufgeführt. Die Benutzerprofile
+eingeschränktes Unterprofil erstellt werden, welches weniger Zugriffsrechte als das zugeordnete Profil
+gemäss Anhang 1 umfasst. [Fassung vom 14. 10. 2009]
+3 Eingeschränkte Unterprofile können auch aus technischen Gründen erstellt werden. [Fassung vom 14.
 
-werden den Trägern der in Artikel 12 Absatz 1 umschriebenen Aufgaben auf Stufe Gemeinde zugewiesen.
-Zugriffsrechte der Aufgabenträger auf Stufe Gemeinde erstrecken sich in der Regel auf die Daten des
-Gemeindegebietes. [Eingefügt am 20. 6. 2007]
-Art. 13a
-... [Aufgehoben am 20. 6. 2007]
+10. 2009]
+4 Dritten gemäss Artikel 11b wird ein individuelles Profil errichtet, welches nur das Zugriffsrecht auf jene
+
+Daten ermöglicht, die für die Erreichung des geltend gemachten Zwecks unmittelbar notwendig sind.
+[Eingefügt am 14. 10. 2009]
+
+Art. 13a [Fassung vom 14. 10. 2009]
+Gemeinden
+1 Die Zugriffsrechte der Aufgabenträger auf Stufe Gemeinde erstrecken sich in der Regel auf die Daten
+
+des Gemeindegebietes. Sofern es für die Erfüllung der Aufgabe notwendig ist, kann der Zugriff
+ausgedehnt werden.
+2 Den Gemeinden des Kantons Bern werden die Grundbuchmeldungen in GRUDIS zur Verfügung
+
+gestellt. Sofern eine Gemeinde nicht Benutzerin von GRUDIS gemäss Anhang 2 ist, wird ihr unentgeltlich
+ein eingeschränktes Zugriffsrecht (Benutzerprofil 18) eingeräumt, welches ihr die Abfrage der
+Grundbuchmeldung ermöglicht. Das Zugriffsrecht ist auf das jeweilige Gemeindegebiet zu beschränken.
 Art. 14 [Fassung vom 20. 6. 2007]
-
 Verwaltung von Zugriffsrechten von Mitarbeiterinnen und Mitarbeitern kantonaler Behörden [Fassung vom
 27. 10. 2004]
 1 Mitarbeiterinnen und Mitarbeiter von Behörden nach Artikel 2 Absatz 2 Buchstabe a beantragen
@@ -266,7 +299,8 @@ Gesuchsteller sowie von der vorgesetzten Stelle zu unterzeichnen. Die KOGI defin
 der drei Ämter zur Überprüfung der Gesuche nach Benutzergruppen.
 2 Das gemäss Absatz 1 zuständige Amt prüft das Gesuch und erteilt das Benutzerprofil. Es kann die
 
-Erteilung des Zugriffsrechtes an Auflagen und Bedingungen knüpfen.
+Erteilung des Zugriffsrechtes an Auflagen und Bedingungen knüpfen und zeitlich befristen [Fassung vom
+14. 10. 2009].
 3 Sie können Löschungsaufträge erteilen. [Fassung vom 27. 10. 2004]
 4 Die technische Freigabe des erteilten Benutzerprofils oder die Löschung in der Benutzerverwaltung
 
@@ -279,11 +313,12 @@ Art. 15 [Fassung vom 27. 10. 2004]
 Verwaltung von Zugriffsrechten übriger Berechtigter
 1 Das Amt für Betriebswirtschaft und Aufsicht erteilt Zugriffsrechte an Mitarbeiterinnen und Mitarbeiter von
 
-Behörden nach Artikel 2 Absatz 2 Buchstaben b und c sowie an Dritte mit Verfügung.
+Behörden nach Artikel 2 Absatz 2 Buchstaben b, c und d [Fassung vom 14. 10. 2009] sowie an Dritte mit
+Verfügung.
 2 Es prüft das Gesuch und kann die Erteilung der Zugriffsrechte an Auflagen und Bedingungen knüpfen.
 
-Insbesondere kann es das Zugriffsrecht nach territorialen Gesichtspunkten beschränken. [Fassung vom 20.
-6. 2007]
+Insbesondere kann es das Zugriffsrecht nach territorialen Gesichtspunkten einschränken und zeitlich
+befristen [Fassung vom 14. 10. 2009] . [Fassung vom 20. 6. 2007]
 3 Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die Umschreibung des
 
 Verwendungszwecks der Daten, der Objekte und Datenfelder sowie die Festsetzung der Gebühr.
@@ -296,6 +331,7 @@ Benutzerinnen und Benutzer sind während mindestens zwei Jahren aufzubewahren. [
 2007]
 
 Art. 15a [Eingefügt am 27. 10. 2004]
+
 Datenexport
 1 Objekte und Datenfelder, die Gegenstand von Datenexporten bilden können, sind im Anhang 1
 
@@ -341,14 +377,15 @@ Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 Vom eidgenössischen Justiz- und Polizeidepartement genehmigt am 14. Februar 2003.
-Anhang 1 [Fassung vom 20. 6. 2007]
+Anhang 1 [Fassung vom 14. 10 .2009]
 zu Artikel 13
 GRUDIS-Profile
 Rechte:
 X = Ansicht möglich
---- = Ansicht gesperrt
+– = Ansicht gesperrt
 B = Ansicht beschränkt oder beschränkbar, soweit durch Aufgabenumschreibung angezeigt
 M = Mutationsrecht (ausschliesslich für Profilverwaltung)
+
 Die mit Asteriskus (*) gekennzeichneten Datensätze können Gegenstand von integralen Datenexporten
 bilden
 Profile
@@ -371,237 +408,154 @@ Profile
 
 9
 
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-1.1.1. Liegenschaft, SD- X
-Recht, Miteigentumsanteil,
-Stockwerkeinheit, Folio
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.1.2. Dominierte
-Grundstücke
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.1. Eigentumsform
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.2. Anteil
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.3. Indexiertes
-Miteigentum
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.4. Dominierende
-Grundstücke
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+10 11 12 13 14 15 16 17 18
 
 Datenzugriffe
 1. Grundbuchdaten
-1.1. Beschreibende Daten
+1.1 Beschreibende Daten
+1.1.1 Liegenschaft, SDRecht,
+Miteigentumsanteil,
+Stockwerkeinheit, Folio
 
-1.2. Eigentum
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.1.2 Dominierte
+Grundstücke
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.2.1 Eigentumsform
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.2.2 Anteil
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.2.3 Indexiertes
+Miteigentum
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.2.4 Dominierende
+Grundstücke
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 1.2.5 Eigentümer
 (natürliche Person)
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -619,24 +573,12 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.5.1. Name, Vorname,
+1.2.5.1 Name, Vorname,
 Ledigname
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -654,41 +596,11 @@ X
 
 X
 
-X
+1.2.5.2 Geburtsdatum
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.5.2. Geburtsdatum
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 B
 
@@ -700,29 +612,17 @@ X
 
 X
 
-B
-
-1.2.5.3. AHV-Nr.
-
 X
 
 X
 
 X
 
-X
+1.2.5.3 AHV-Nr.
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 B
 
@@ -734,29 +634,17 @@ X
 
 X
 
-B
-
-1.2.5.4. ZPV-Nr.
-
 X
 
 X
 
 X
 
-X
+1.2.5.4 ZPV-Nr.
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 ---
 
@@ -768,9 +656,17 @@ X
 
 ---
 
+X
+
 ---
 
-1.2.5.5. Adresse
+X
+
+1.2.5.5 Adresse
+
+X X X
+
+X X X X X X X
 
 X
 
@@ -788,26 +684,12 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.6. Eigentümer
+1.2.6 Eigentümer
 (juristische Person)
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -825,25 +707,11 @@ X
 
 X
 
-X
+1.2.6.1 Name Firma, Sitz
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.6.1. Name Firma, Sitz X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -861,37 +729,9 @@ X
 
 X
 
-X
+1.2.6.2 ZPV-Nr., HReg-Nr. X X X
 
-X
-
-X
-
-X
-
-X
-
-1.2.6.2. ZPV-Nr., HRegNr.
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 ---
 
@@ -903,12 +743,18 @@ X
 
 ---
 
+X
+
 ---
 
-1.2.6.3. Gemeinschaft,
+X
+
+1.2.6.3 Gemeinschaft,
 Gesellschaft
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -926,37 +772,11 @@ X
 
 X
 
-X
+1.2.6.4 Adresse
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-1.2.6.4. Adresse
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -977,25 +797,9 @@ X
 1.2.7. Beleg, Datum,
 Rechtsgrund
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 ---
 
@@ -1007,16 +811,104 @@ X
 
 X
 
----
+X
 
-1.3. Dienstbarkeiten,
+X
+
+X
+
+1.3 Dienstbarkeiten,
 Grundlasten
 
+X X X
+
+X X X X X X X
+
+X
+
 X
 
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+1.4 Grundpfandrechte
+
+X --- --- --- --- --- --- X --- ---
+
+---
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+1.5 Vormerkungen
+
+X X X
+
+--- --- --- --- X --- ---
+
+---
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+---
+
+1.6 Anmerkungen
+
+X X X
+
+X X X X X X X
+
+---
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+---
+
+1.7 Hängige Geschäfte
+
+X X X
+
+X X X X X X X
 
 X
 
@@ -1034,69 +926,11 @@ X
 
 ---
 
-X
+1.8 GRUDIS-Ausdruck
 
-X
+X X X
 
-X
-
-X
-
-X
-
-1.4. Grundpfandrechte
-
-X
-
---- ---
-
---- --- --- --- X
-
---- ---
-
----
-
-X
-
-X
-
-X
-
-X
-
----
-
-1.5. Vormerkungen
-
-X
-
-X
-
----
-
---- --- --- --- X
-
---- ---
-
----
-
-X
-
-X
-
-X
-
-X
-
----
-
-1.6. Anmerkungen
-
-X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -1114,104 +948,10 @@ X
 
 ---
 
-X
+1.9 Detailinformationen zu X X X
+hängigen Geschäften
 
-X
-
-X
-
-X
-
----
-
-1.7. Hängige Geschäfte
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.8. GRUDIS-Ausdruck
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-1.9. Detailinformationen
-zu hängigen Geschäften
-
-X
-
-X
-
-X
-
-X
-
---- X
-
-X
-
-X
-
-X
-
-X
+X --- X X X X X
 
 ---
 
@@ -1223,26 +963,22 @@ X
 
 X
 
+X
+
+X
+
 ---
 
-1.10. GRUDIS-Ausdruck
+1.2 Eigentum
+
+1.10 GRUDIS-Ausdruck
 aus Sicht
 abgeschlossener
 Geschäfte
 
-X
+X X X
 
-X
-
-X
-
-X
-
---- X
-
---- X
-
---- ---
+X --- X --- X --- ---
 
 ---
 
@@ -1253,25 +989,19 @@ X
 ---
 
 X
+
+X
+
+---
 
 ---
 
 1.11 Anzeige von
 historischen Einträgen
 
-X
+X X X
 
-X
-
-X
-
-X
-
---- X
-
---- X
-
---- ---
+X --- X --- X --- ---
 
 ---
 
@@ -1283,84 +1013,56 @@ X
 
 X
 
----
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 ---
 
-3.2. Grundstück-Verteiler/- X
+---
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X X X
+
+X X X X X --- X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+3.2 Grundstück-Verteiler/- X X X
 Nachweis*
 
-X
-
-X
-
-X
-
---- X
-
---- X
-
---- ---
+X --- X --- X --- ---
 
 ---
 
@@ -1372,21 +1074,17 @@ X
 
 X
 
+X
+
 ---
 
-3.3. Objekte*
-
 X
 
-X
+3.3 Objekte*
 
-X
+X X X
 
-X
-
---- X
-
---- ---
+X X X --- X --- ---
 
 ---
 
@@ -1397,6 +1095,298 @@ X
 ---
 
 X
+
+X
+
+---
+
+X
+
+3.4 Amtlicher Wert,
+Ertragswert (pro Objekt)*
+
+X X X
+
+X X X --- X --- ---
+
+---
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+X
+
+3.5 Eigentümer,
+Nutzniesser,
+Steuerpflichtiger,
+Adressat*
+
+X X X
+
+X X X --- X --- ---
+
+---
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+X
+
+3.6 Auftragsstand*
+
+X X X
+
+X X X X X --- ---
+
+---
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+3.7 Rechnungsempfänger X X X
+Liegenschaftssteuer*
+
+X X X --- X --- ---
+
+---
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+3.8 Spezialrechte der
+amtlichen Bewertung
+(Nummern im Bereich
+9000)*
+
+X X X
+
+X X X X X --- X
+
+---
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.1 ZPV-Nr.*
+
+X X X
+
+X X X X X X X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+---
+
+X
+
+4.2 AHV-Nr.*
+
+X X X
+
+X X X X X X X
+
+B
+
+X
+
+X
+
+---
+
+X
+
+B
+
+---
+
+4.2.1.1 Name, Vorname*
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.2.1.2 Adresse*
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.2.1.3 Geburtsdatum,
+Todesdatum*
+
+X X X
+
+X X X X X --- ---
+
+B
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.2.2.1 Firmenname*
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.2.2.2 Adresse*
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
+
+---
+
+4.2.2.3 Gründungsdatum, X X X
+Liquidationsdatum*
+
+X X X --- X --- ---
+
+B
+
+X
+
+X
+
+---
+
+X
+
+X
+
+---
 
 ---
 
@@ -1408,453 +1398,32 @@ Experten der amtlichen
 Bewertung*
 3. Daten der amtlichen
 Bewertung
-3.1. Amtlicher Wert,
+3.1 Amtlicher Wert,
 Ertragswert (pro
 Grundstück)*
-
-X
-
-X
-
-3.4. Amtlicher Wert,
-Ertragswert (pro Objekt)*
-
-X
-
-X
-
----
-
-X
-
-X
-
-X
-
---- X
-
---- ---
-
----
-
-X
-
-X
-
----
-
-X
-
----
-
-3.5. Eigentümer,
-Nutzniesser,
-Steuerpflichtiger,
-Adressat*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- X
-
---- ---
-
----
-
-X
-
-X
-
----
-
-X
-
----
-
-3.6. Auftragsstand*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- ---
-
----
-
-X
-
-X
-
----
-
-X
-
----
-
-3.7. Rechnungsempfänger --- X
-Liegenschaftssteuer*
-
----
-
---- X
-
-X
-
---- X
-
---- ---
-
----
-
-X
-
-X
-
----
-
-X
-
----
-
-3.8. Spezialrechte der
-amtlichen Bewertung
-(Nummern im Bereich
-9000)*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- X
-
----
-
-X
-
-X
-
----
-
-X
-
----
-
-4.1. ZPV-Nr.*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
----
-
-X
-
-X
-
----
-
----
-
----
-
-4.2. AHV-Nr.*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-B
-
-X
-
-X
-
----
-
-X
-
-B
-
-4.2.1.1. Name, Vorname* X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
----
-
-X
-
-X
-
-4.2.1.2 Adresse*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
----
-
-X
-
-X
-
-4.2.1.3. Geburtsdatum,
-Todesdatum*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- ---
-
-B
-
-X
-
-X
-
----
-
-X
-
-B
-
-4.2.2.1. Firmenname*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
----
-
-X
-
-X
-
-4.2.2.2. Adresse*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
----
-
-X
-
-X
-
-4.2.2.3. Gründungsdatum, X
-Liquidationsdatum*
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- X
-
---- ---
-
-B
-
-X
-
-X
-
----
-
-X
-
-B
 
 4. Zentrale
 Personenverwaltung
 (ZPV)
 
-4.2.1. Natürliche Person*
+4.2.1 Natürliche Person*
 
-4.2.2. Juristische Person*
+4.2.2 Juristische Person*
 
 5. Daten der amtlichen
 Vermessung
-5.1. Beschreibung der
+
+5.1 Beschreibung der
 Liegenschaften und der
 selbständigen und
 dauernden Rechte
-5.1.1. GrundstückIdentifikator (BFSGemeindenummer,
+5.1.1 GrundstückIdentifikator (BFSGemeindenummer,
 Grundbuchkreis,
 Grundstücknummer)*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -1872,26 +1441,14 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.2. Grundstückart
+5.1.2 Grundstückart
 (Liegenschaft,
 selbständiges und
 dauerndes Recht)*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -1909,24 +1466,12 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.3. Qualität der
+5.1.3 Qualität der
 amtlichen Vermessung*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -1944,25 +1489,13 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.4. Totalfläche mit
+5.1.4 Totalfläche mit
 zugehöriger
 Qualitätsangabe*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -1980,25 +1513,13 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.5. Plannummern
+5.1.5 Plannummern
 (Übersichtsplan,
 Grundbuchplan)*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -2016,24 +1537,12 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.6. Grobkoordinaten
+5.1.6 Grobkoordinaten
 Grundstück*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -2051,24 +1560,10 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.7. Nomenklatur (Orts-, X
+5.1.7 Nomenklatur (Orts-, X X X
 Strassen-, Flurnamen)*
 
-X
+X X X X X X X
 
 X
 
@@ -2086,23 +1581,13 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.8. Bodenbedeckung
+5.1.8 Bodenbedeckung
 mit zugehöriger
 Qualitätsangabe*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -2120,25 +1605,11 @@ X
 
 X
 
-X
+5.1.9.1 GebäudeIdentifikatoren*
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.9.1. GebäudeIdentifikatoren*
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -2156,23 +1627,11 @@ X
 
 X
 
-X
+5.1.9.2 Gebäudefläche*
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-5.1.9.2. Gebäudefläche*
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -2190,23 +1649,11 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.9.3. Grobkoordinaten X
+5.1.9.3 Grobkoordinaten X X X
 Gebäude mit zugehöriger
 Qualitätsangabe*
 
-X
+X X X X X X X
 
 X
 
@@ -2224,22 +1671,10 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.9.4. Postadressen der X
+5.1.9.4 Postadressen der X X X
 Gebäudeeingänge*
 
-X
+X X X X X X X
 
 X
 
@@ -2257,23 +1692,11 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.9.5. Hinweis bei
-X
+5.1.9.5 Hinweis bei
+X X X
 unterirdischen Gebäuden*
 
-X
+X X X X X X X
 
 X
 
@@ -2291,25 +1714,13 @@ X
 
 X
 
-X
+5.1.9.6 Verknüpfung
+Grundstücke zu
+Gebäude*
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-5.1.9.6. Verknüpfung
-X
-Grundstücke zu Gebäude*
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -2327,21 +1738,9 @@ X
 
 X
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-5.1.9. Gebäude
-
-5.1.10. Anmerkungen aus
-amtlicher Vermessung
-5.1.10.1. Lagefixpunkte*
+X X X X X X X
 
 X
 
@@ -2359,27 +1758,11 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.10.2 geologische und
+5.1.10.2 geologische und X X X
 botanische
 Naturdenkmäler*
 
-X
+X X X X X X X
 
 X
 
@@ -2397,25 +1780,11 @@ X
 
 X
 
-X
+5.1.10.3 Rutschgebiete*
 
-X
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.10.3. Rutschgebiete*
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -2433,22 +1802,12 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.10.4. streitige
+5.1.10.4 streitige
 Grenzen*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -2466,26 +1825,22 @@ X
 
 X
 
-X
+5.1.9 Gebäude
 
-X
+5.1.10 Anmerkungen aus
+amtlicher Vermessung
+5.1.10.1 Lagefixpunkte*
 
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.11.1. Art des Rechts X
+5.1.11 Zusatzdaten bei
+selbständigen und
+dauernden Rechten
+5.1.11.1 Art des Rechts
+X X X
 (Baurecht, Quellenrecht,
 Konzessionsrecht, übrige
 Rechte)*
 
-X
+X X X X X X X
 
 X
 
@@ -2503,23 +1858,13 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.1.11.2. belastete
+5.1.11.2 belastete
 Liegenschaften mit
 Teilflächen*
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -2537,7 +1882,12 @@ X
 
 X
 
-X
+5.1.12 Projektierte
+Gebäude
+
+X X X
+
+X X X X X X X
 
 X
 
@@ -2551,18 +1901,20 @@ X
 
 X
 
-5.2. Hängige
+X
+
+---
+
+5.2 Hängige
 Geometergeschäfte
 (Anzeige der Daten
-gemäss 5.1. im
+gemäss 5.1 im
 voraussichtlich neuen
 Zustand)*
 
-X
+X X X
 
-X
-
-X
+X X X X X X X
 
 X
 
@@ -2580,6 +1932,16 @@ X
 
 ---
 
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -2590,60 +1952,15 @@ X
 
 ---
 
-5.1.11. Zusatzdaten bei
-selbständigen und
-dauernden Rechten
-
-5.3. Administrative
-Informationen zu
-Gemeinden
-
-5.3.1. Adresse, Telefon,
-Telefax, E-Mail des
-zuständigen
-Kreisgrundbuchamtes*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.3.2. Adresse, Telefon,
-X
+5.3.2 Adresse, Telefon,
+X X X
 Telefax, E-Mail des
 zuständigen
 Nachführungsgeometers
-bezw. der zuständigen
+bzw. der zuständigen
 Nachführungsgeometerin*
 
-X
+X X X X X X X
 
 X
 
@@ -2659,413 +1976,18 @@ X
 
 X
 
-X
+---
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4. Geografische Daten
-gemäss Anhang A der
+5.4.1 Daten der amtlichen X X X
+Vermessung gemäss
+Anhang A der
 Technischen Verordnung
 über die amtliche
 Vermessung vom
 10.6.1994 (TVAV; SR
 211.432.21)
-5.4.1. Fixpunkte
-(Kategorie 1 - 3)
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.2. Bodenbedeckung
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.3. Einzelobjekte
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.4. Höhen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.5. Nomenklatur
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.6. Liegenschaften
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.7. Rohrleitungen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.8.
-Nummerierungsbereiche
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.9. Grenzen
-(Gemeinde, Bezirke,
-Kanton, Land)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.10. Planeinteilungen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.11.
-Toleranzstufeneinteilung
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.12. Rutschgebiete
-
-X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -3081,136 +2003,13 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.13. Postleitzahl,
-Ortschaft
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.14. Gebäudeadressen X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+---
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.15. Planrahmen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+5.4.2 Landeskarten
 
-5.5.1. Landeskarten
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -3226,12 +2025,14 @@ X
 
 X
 
-X
+---
 
-5.5.2. Gemeindegrenzen
+5.4.3 Gemeindegrenzen
 zu den Landeskarten
 
-X
+X X X
+
+X X X X X X X
 
 X
 
@@ -3247,243 +2048,14 @@ X
 
 X
 
-X
+---
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.3.1. Situation
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.3.2.
-Grundstückgrenzen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5. Weitere geografische
-Daten
-
-5.5.3. Übersichtsplan
+5.4.4 Übersichtsplan
 1:5000
 
-5.5.3.3. georeferenzierte
-Grundstücknummern
+X X X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.3.4.
-Gemeindegrenzen zum
-Übersichtsplan
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.4. Orthofotos
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-6.1. Grundstückregister
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-6.2. Eigentümerregister
-
-X
-
-X
-
-X
+X X X X X X X
 
 X
 
@@ -3501,6 +2073,58 @@ X
 
 ---
 
+5.4.5 Orthofotos
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+---
+
+6.1 Grundstückregister
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+---
+
+6.2 Eigentümerregister
+
+X X X
+
+X X X X X X X
+
+---
+
 X
 
 X
@@ -3509,52 +2133,64 @@ X
 
 X
 
----
-
-6.3. Gläubigerregister
-
-X
-
---- ---
-
---- --- --- --- --- --- ---
-
----
-
 X
 
 ---
 
 ---
 
+6.3 Gläubigerregister
+
+X --- --- --- --- --- --- --- --- ---
+
+---
+
+X
+
+---
+
 ---
 
 ---
 
-6.4. Register übrige
+---
+
+---
+
+---
+
+5.3 Administrative
+Informationen zu
+Gemeinden
+5.3.1 Adresse, Telefon,
+Telefax, E-Mail des
+zuständigen
+Kreisgrundbuchamtes*
+
+5.4 Geografische Daten
+
+6. Suchkriterien
+
+6.4 Register übrige
 Berechtigte (aus
 Dienstbarkeiten,
 Grundlasten,
 Vormerkungen,
 Anmerkungen)
 
-X
+X X X
 
-X
-
-X
-
-X
-
---- X
-
-X
-
-X
-
---- ---
+X --- X X X --- ---
 
 ---
+
+X
+
+X
+
+---
+
+X
 
 X
 
@@ -3562,63 +2198,35 @@ X
 
 ---
 
+6.5 Gebäude/Strassenregister
+
+X X X
+
+X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 X
 
 ---
 
-6.5. Gebäude/Strassenregister
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-6.6. Grundbuchgeschäfte X
+6.6 Grundbuchgeschäfte
 (Tagebuchgeschäft,
 Geometergeschäft)
 
-X
+X X X
 
----
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- ---
+X X X X X --- ---
 
 ---
 
@@ -3630,51 +2238,17 @@ X
 
 ---
 
----
-
-6.7. Namenregister ZPVPersonen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
---- X
-
---- ---
-
----
-
 X
 
 ---
 
 ---
 
-X
+6.7 Namenregister ZPVPersonen
 
----
+X X X
 
-6.8. Seybuch
-
-X
-
-X
-
-X
-
---- --- X
-
---- X
-
---- X
+X X X --- X --- ---
 
 ---
 
@@ -3682,9 +2256,21 @@ X
 
 X
 
+---
+
 X
 
 X
+
+---
+
+---
+
+6.8 Seybuch
+
+X X X
+
+--- --- X --- X --- X
 
 ---
 
@@ -3700,9 +2286,17 @@ X
 
 X
 
---- ---
+---
+
+X X X
+
+X X X X X --- ---
 
 ---
+
+X
+
+X
 
 X
 
@@ -3725,33 +2319,18 @@ B
 B
 
 B
-
-6. Suchkriterien
 
 7. Suchparameter
-7.1. Historische Daten
-
-X
-
-7.2. Lokale
+7.1 Historische Daten
+7.2 Lokale
 Einschränkungen
 
-X
+B B B
 
 8. Berechtigungsprofile
-8.1. Profil eines Users
+8.1 Profil eines Users
 
-X
-
-X
-
-M
-
-X
-
-X
-
---- --- --- --- ---
+X X M X X --- --- --- --- ---
 
 ---
 
@@ -3765,19 +2344,13 @@ M
 
 ---
 
-8.2. Profildaten
+---
 
-X
+---
 
-X
+8.2 Profildaten
 
-M
-
-X
-
-X
-
---- --- --- --- ---
+X X M X X --- --- --- --- ---
 
 ---
 
@@ -3791,127 +2364,184 @@ M
 
 ---
 
-Anhang 2 [Fassung vom 20. 6. 2007]
+---
+
+---
+
+Anhang 2 [Fassung vom 14. 10 .2009]
 zu Artikel 13
 Zuordnung der Profile
-Die mit Asteriskus(*)gekennzeichneten Behörden können integrale Datenexporte beziehen
+Die mit Asteriskus (*) gekennzeichneten Behörden können integrale Datenexporte beziehen
 Profile
 
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 
-Person, Behörde, Organ
+Organisationseinheiten
 1. Volkswirtschaftsdirektion (VOL)
-1.1. Amt für Landwirtschaft und Natur
+1.1 Amt für Landwirtschaft und Natur
 (LANAT)*
+1.1.1 Abteilung Direktzahlungen
+(ADZ) sowie GELAN Informatik
 
 X
 
-1.2. Amt für Wald (KAWA)
+1.1.2 Abteilung
+Strukturverbesserungen und
+Produktion (ASP) + Inforama
 
 X
 
-1.3. Amt für Berner Wirtschaft (beco)
+1.1.3 Naturschutzinspektorat (NSI)
+1.2 Amt für Wald (KAWA)
 
+X
+X
+
+X
+
+1.3 beco Berner Wirtschaft
+1.3.1 Wirtschaftsförderung Kanton
+Bern (WFB)
+1.3.2 Immissionsschutz
+
+X
 X
 
 2. Justiz-, Gemeinde- und
 Kirchendirektion (JGK)
-2.1. Rechtsamt (RA JGK)
-
-X
-
-X
-
-X
-
-X
-
-2.2. Amt für Gemeinden und
+2.1 Rechtsamt (RA JGK)
+2.2 Amt für Gemeinden und
 Raumordnung (AGR)
 
 X
+X
 
-2.3. Betreibungs- und Konkursämter
+2.3 Betreibungs- und Konkursämter
+(BAKA)
 
 X
 
-2.4. Handelsregisterämter und Inspektorin
-bzw. Inspektor
-2.5. Kreisgrundbuchämter und
+2.4 Handelsregisterämter (HRA) und
+Inspektorin bzw. Inspektor
+
+X
+
+2.5 Grundbuchämter (GBA) und
 Grundbuchinspektorin bzw.
 Grundbuchinspektor
 
 X
-X
 
-2.6. Regierungsstatthalterämter
-
-X
-
-3. Polizei- und Militärdirektion (POM)
-3.1. Kantonspolizei (KAPO)*
+2.6 Regierungsstatthalterämter (RSA)
 
 X
 
-3.2 Amt für Bevölkerungsschutz, Sport
-und Militär (BSM)
+3. Polizei- und Militärdirektion
+(POM)
+3.1 Kantonspolizei (KAPO)
+
+X
+
+3.2 Amt für Bevölkerungsschutz,
+Sport und Militär (BSM)
 
 X
 
 4. Finanzdirektion (FIN)
-4.1. Steuerverwaltung (SV)
+4.1 Steuerverwaltung (SV)
+4.1.1 Abteilung
+Grundstückgewinnsteuer (GG)
+4.1.2 Übrige
+
+X
+X
+
+4.2 Amt für Informatik und
+Organisation (KAIO)
+4.2.1 Abteilung IT-Management FIN
+(IMF), Fachbereich Service Desk
+(SDK)
 
 X
 
-4.2. Amt für Informatik und Organisation
-(KAIO)
+4.2.2 Abteilung IT-Management FIN
+(IMF), Fachbereich
+Berechtigungsmanagement (BRM)
 
-X X
+X
+
+4.2.3 Abteilung Applikations- und
+Datenmanagement (ADM),
+Fachbereich Datenbewirtschaftung
+
+X
+
+4.2.4 Abteilung Applikations- und
+Datenmanagement (ADM),
+Fachbereich Personen- und
+Raumsysteme
 
 X
 
 5. Erziehungsdirektion (ERZ)
-5.1. Amt für Kultur (AK)
+5.1 Amt für Kultur (AK)
+5.1.1 Archäologischer Dienst des
+Kantons Bern
 
 X
 
-6. Bau-, Verkehrs- und Energiedirektion
-(BVE)
-6.1. Rechtsamt (RA BVE)
+5.1.2 Kantonale Denkmalpflege
 
 X
 
-6.2. Amt für Geoinformation (AGI)
+6. Bau-, Verkehrs- und
+Energiedirektion (BVE)
+6.1 Rechtsamt (RA BVE)
 
 X
 
-6.3. Amt für Wasser und Abfall [Fassung
+6.2 Amt für Geoinformation (AGI)
 
 X
 
-vom 29. 10. 2008]
+6.3 Amt für Wasser und Abfall (AWA)
+6.3.1 Unterabteilung Tank- und
+Schadendienst der Abteilung Betriebe
+und Abfall
+6.3.2 Übrige Unterabteilungen und
+Abteilungen
 
-6.4. [Aufgehoben am 29. 10. 2008]
-6.5. Amt für Umweltkoordination und
+X
+
+X
+
+6.4 Amt für Umweltkoordination und
 Energie (AUE)
 
 X
 
-6.6. Tiefbauamt (TBA)*
-6.7. Amt für Grundstücke und Gebäude
-(AGG)
+6.5 Tiefbauamt (TBA)*
 
 X
-X
 
+--
+
+6.6 Amt für Grundstücke und
+Gebäude (AGG)
+6.6.1 Abteilung Facilitymanagement
+6.6.2 Übrige Abteilungen
+
+X
 X
 
 7. Administrator
 
 X
 
-8. Ausgleichskasse des Kantons Bern
-(AKB)
+8. Ausgleichskasse des Kantons
+Bern (AKB)
+
+X
 
 X
 
@@ -3919,48 +2549,119 @@ X
 
 X
 
-[Bundesgesetz vom 8. November 1934 über
-die Banken und Sparkassen (Bankengesetz,
-BankG; SR 952.0)]
+[Bundesgesetz vom 8. November 1934
+über die Banken und Sparkassen
+(Bankengesetz, BankG; SR 952.0)]
 
-10. Gebäudeversicherung des Kantons
-Bern [Artikel 1 des Gesetzes vom 1. Juni
+10. Gemeinde nach Art. 2 GG
+[Gemeindegesetz vom 16. März 1998
+(BSG 170.11)]
 
-X
-
-1971 über die Gebäudeversicherung (BSG
-873.11)]
-
-11. Nachführungsgeometerinnen und
-Nachführungsgeometer
+10.1 Einwohnergemeinden
+10.1.1 Einwohnergemeinden,
+Bauverwaltung
 
 X
 
-12. Im Notariatsregister des Kantons
-Bern eingetragene Notarinnen und
-Notare
+10.1.2 Einwohnergemeinden,
+Steuerverwaltung
 
 X
 
-13. Versorgungs- und
+10.1.3 Gemeinden, nur
+Grundbuchmeldung (Art. 13a Abs. 2)
+
+X
+
+10.2 Burgergemeinden
+
+X
+
+10.3 Gemeindeverbände
+
+X
+
+11. Gebäudeversicherung des
+Kantons Bern [Artikel 1 des Gesetzes
+
+X
+
+vom 1. Juni 1971 über die
+Gebäudeversicherung (BSG 873.11)]
+
+12. Nachführungsgeometerinnen
+und Nachführungsgeometer
+13. Im Notariatsregister des
+Kantons Bern eingetragene
+Notarinnen und Notare
+
+X
+X
+
+14. Versorgungs- und
 Entsorgungswerke*
-14. Verwaltungs-, Zivil- und
-Strafgerichte, Staatsanwaltschaft,
-Strafuntersuchungsbehörden,
-Enteignungsschätzungskommissionen,
-Kantonale
+
+X
+
+15. Gerichtsbehörden
+15.1 Obergericht
+
+X
+
+15.2 Verwaltungsgericht
+
+X
+
+15.3 Staatsanwaltschaft
+
+X
+
+15.4 Steuerrekurskommission
+
+X
+
+15.5
+Enteignungsschätzungskommissionen
+
+X
+
+15.6 Kantonale
 Bodenverbesserungskommission
 
 X
 
+15.7 Gerichtskreise
+
 X
 
-15. Vorsorgeeinrichtungen des
+15.8 Untersuchungsrichterämter
+
+X
+
+16. Vorsorgeeinrichtungen des
 bernischen öffentlichen Rechts
-(Bernische Pensionskasse, Bernische
+(Bernische Pensionskasse,
+Bernische
 Lehrerversicherungskasse)
 
 X
+
+17. Behörden des Bundes
+17.1 Justizbehörden des Bundes
+
+X
+
+17.2 Bundesamt für Strassen
+(ASTRA)
+
+X
+
+17.3 Armasuisse
+
+X
+
+17.4 Bundesamt für Bauten und
+Logistik (BBL)
 
 X
 
@@ -3985,3 +2686,8 @@ dem Inkrafttreten dieser Änderung erteilt worden ist.
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
 Kraft am 1. 1. 2009
+16.9.2009 EV
+zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
+BAG 09–108 (Art. 35), in Kraft am 1. 1. 2010
+14.10.2009 V
+BAG 09–118, in Kraft am 1. 1. 2010
