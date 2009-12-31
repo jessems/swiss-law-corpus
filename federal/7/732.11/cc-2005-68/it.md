@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu)"
 short: "OENu"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.11
 
 (OENu)
-del 10 dicembre 2004 (Stato 1° gennaio 2009)
+del 10 dicembre 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031 sull’energia
@@ -565,8 +565,8 @@ Art. 18
 
 Durata di validità
 
-Le licenze sono rilasciate per un periodo di 12 mesi al massimo e possono essere
-prorogate di 6 mesi al massimo.
+Le licenze sono rilasciate per un periodo di dodici mesi al massimo e possono essere
+prorogate di sei mesi al massimo.
 
 7
 
@@ -587,7 +587,7 @@ Domande d’esportazione di portata fondamentale
 
 politica, decide l’Ufficio federale d’intesa con gli organi competenti del Dipartimento federale degli affari esteri, del Dipartimento federale dell’economia, del
 Dipartimento federale della difesa, della protezione della popolazione e dello sport e
-previa consultazione delle unità del servizio informazioni civile.8
+previa consultazione del Servizio delle attività informative della Confederazione.8
 2 Se non è possibile giungere a un’intesa, su proposta del Dipartimento decide il
 
 Consiglio federale.
@@ -650,8 +650,8 @@ sugli eventi e riscontri attinenti al settore della sicurezza dev’essere alles
 9
 10
 
-Nuovo testo giusta il n. 20 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 21 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
@@ -701,7 +701,8 @@ il rapporto relativo alla sicurezza interna ed esterna, da cui risultano:
 2. lo scopo e gli elementi principali del progetto;
 3. la prevista esposizione a radiazioni nei dintorni dell’impianto;
 4. i dati organizzativi e di personale importanti;
-5. inoltre per depositi in strati geologici profondi, la sicurezza a lungo termine;
+5. inoltre per depositi in strati geologici profondi, la sicurezza a lungo
+termine;
 
 b.
 
@@ -1162,7 +1163,7 @@ Verifica approfondita della sicurezza nelle centrali nucleari
 
 1 Il titolare di una licenza d’esercizio per una centrale nucleare deve procedere ogni
 
-10 anni a una verifica completa della sicurezza (verifica periodica della sicurezza,
+dieci anni a una verifica completa della sicurezza (verifica periodica della sicurezza,
 VPS).
 2 A tale scopo deve illustrare e valutare i seguenti aspetti:
 
@@ -1552,11 +1553,11 @@ sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 
-732.11
-
 O sull’energia nucleare
 
 Art. 44
+
+732.11
 
 Criteri per la messa fuori servizio temporanea e il riequipaggiamento
 di reattori nucleari
@@ -2630,8 +2631,7 @@ alla barriera perimetrale.
 
 –
 
-La barriera perimetrale delimita l’area di sicurezza esterna. Serve a individuare aggressori, a localizzare il luogo dell’attacco e a fare scattare
-l’allarme.
+La barriera perimetrale delimita l’area di sicurezza esterna. Serve a individuare aggressori, a localizzare il luogo dell’attacco e a fare scattare l’allarme.
 
 Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
@@ -3066,8 +3066,8 @@ P1
 Domanda
 per
 
-Licenza di
 G1
+Licenza di
 costruzione
 rispettivamente
 nullaosta relativo al concetto
@@ -3905,14 +3905,14 @@ successivo.
 
 Rapporto di revisione – Tecnica
 
-Rapporto delle centrali nucleari con descrizione e
-Ad ogni revisiovalutazione di tutte le misure importanti per la sicune dell’impianto
-rezza interna, dei risultati e delle conoscenze derivanti
+Ad ogni revisioRapporto delle centrali nucleari con descrizione e
+ne dell’impianto
+valutazione di tutte le misure importanti per la sicurezza interna, dei risultati e delle conoscenze derivanti
 dalle attività svolte durante la revisione dell’impianto.
 Da inoltrare:
 a. prima versione: 4 giorni lavorativi prima della data
 prevista per la ripresa dell’esercizio dell’impianto;
-b. rapporto completo: al più tardi entro tre mesi dalla
+b. rapporto completo: al più tardi entro 3 mesi dalla
 ripresa dell’esercizio dell’impianto.
 
 Rapporto di revisione – Radioprotezione
@@ -3922,7 +3922,7 @@ indicazioni dettagliate sulle misurazioni di radioprotezione effettuate e le con
 ne possono trarre, così come una loro valutazione da
 parte del gestore della centrale con proposte per
 ulteriori misure di riduzione delle dosi.
-Da inoltrare al più tardi entro tre mesi dalla ripresa
+Da inoltrare al più tardi entro 3 mesi dalla ripresa
 dell’esercizio dell’impianto.
 
 Ad ogni revisione dell’impianto

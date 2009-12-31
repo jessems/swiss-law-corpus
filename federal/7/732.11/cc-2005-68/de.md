@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 short: "KEV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergieverordnung
 732.11
 
 (KEV)
-vom 10. Dezember 2004 (Stand am 1. Januar 2009)
+vom 10. Dezember 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 101 Absatz 1 des Kernenergiegesetzes vom
@@ -33,8 +33,8 @@ a.
 
 die Ausgangsmaterialien:
 1. Natururan, d. h. Uran mit der in der Natur auftretenden Isotopenmischung,
-2. abgereichertes Uran, d. h. Uran, das einen geringeren Anteil an Uran
-235 hat als Natururan,
+2. abgereichertes Uran, d. h. Uran, das einen geringeren Anteil an
+Uran 235 hat als Natururan,
 3. Thorium,
 4. Stoffe, welche die genannten Materialien in irgendeiner Form enthalten;
 
@@ -94,8 +94,7 @@ chemisch-physikalischen Zustandes der Materialien und aufgrund der betrieblichen
 
 c.
 
-besondere spaltbare Materialien, die gesamthaft höchstens 150 g Plutonium
-239, Uran 233 oder Uran 235 enthalten.
+besondere spaltbare Materialien, die gesamthaft höchstens 150 g Plutonium 239, Uran 233 oder Uran 235 enthalten.
 
 2 Das Bundesamt für Energie (Bundesamt) stellt fest, ob Ausgangsmaterialien die
 
@@ -229,20 +228,16 @@ Grundsätze für die Auslegung von Kernkraftwerken
 
 1 Für Kernkraftwerke gelten insbesondere folgende Grundsätze:
 
+a.
+
 3
 
 4
-
-a.
 
 Sicherheitsfunktionen müssen auch bei Eintreten eines beliebigen vom auslösenden Ereignis unabhängigen Einzelfehlers wirksam bleiben, und zwar
 auch dann, wenn eine Komponente wegen Instandhaltung nicht verfügbar
 ist; als Einzelfehler gilt das zufällige Versagen einer Komponente, das zum
 Verlust ihrer Fähigkeit führt, die vorgesehene Sicherheitsfunktion zu erfüllen; Folgefehler aus diesem zufälligen Versagen werden als Teil des Einzelfehlers betrachtet.
-
-b.
-
-Sicherheitsfunktionen sind soweit möglich nach den Grundsätzen der Redundanz und der Diversität auszuführen; als Redundanz gilt das Vorhandensein von mehr funktionsbereiten Ausrüstungen als zur Erfüllung der vorge-
 
 SR 814.501
 
@@ -250,7 +245,11 @@ Kernenergieverordnung
 
 732.11
 
-sehenen Sicherheitsfunktion notwendig ist; als Diversität gilt die Anwendung physikalisch oder technisch verschiedenartiger Prinzipien.
+b.
+
+Sicherheitsfunktionen sind soweit möglich nach den Grundsätzen der Redundanz und der Diversität auszuführen; als Redundanz gilt das Vorhandensein von mehr funktionsbereiten Ausrüstungen als zur Erfüllung der vorgesehenen Sicherheitsfunktion notwendig ist; als Diversität gilt die
+Anwendung physikalisch oder technisch verschiedenartiger Prinzipien.
+
 c.
 
 Die zur Erfüllung einer Sicherheitsfunktion eingesetzten redundanten Stränge müssen voneinander soweit möglich funktional unabhängig sein, und
@@ -302,6 +301,18 @@ Grundsätze für die Auslegung von geologischen Tiefenlagern
 1 Der Standort für ein geologisches Tiefenlager muss zur Gewährleistung der Lang-
 
 zeitsicherheit folgende Eigenschaften aufweisen:
+
+4
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+5
+
+732.11
+
+Energie
+
 a.
 
 ausreichende Ausdehnung von geeignetem Wirtgestein;
@@ -315,17 +326,6 @@ c.
 geologische Langzeitsstabilität.
 
 2 Ein geologisches Tiefenlager ist so auszulegen, dass:
-
-4
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-
-5
-
-732.11
-
-Energie
 
 a.
 
@@ -379,6 +379,12 @@ Art. 13
 Zuständigkeit
 
 Das Bundesamt ist zuständig für die Erteilung:
+
+5
+6
+
+6
+
 a.
 
 von Bewilligungen für den Umgang mit Kernmaterialien;
@@ -389,7 +395,16 @@ der Zustimmung zur Vereinbarung über die Rücknahme von radioaktiven
 Abfällen oder abgebrannten Brennelementen nach Artikel 9 Buchstabe d
 KEG.
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+Kernenergieverordnung
+
 Art. 14
+
+732.11
 
 Bewilligung für die Ausfuhr und Vermittlung von Technologie
 
@@ -398,21 +413,7 @@ Bewilligung für die Ausfuhr und Vermittlung von Technologie
 bedarf es einer Bewilligung.
 2 Bewilligungsbehörde ist das Bundesamt.
 
-5
-6
-
-6
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-
-Kernenergieverordnung
-
 Art. 15
-
-732.11
 
 Gesuch und Gesuchsunterlagen
 
@@ -507,9 +508,10 @@ Vorabklärungen
 
 unter welchen Voraussetzungen eine Bewilligung nach diesem Kapitel erteilt werden könnte.
 2 Vorabklärungen geben keinen Rechtsanspruch auf die Bewilligung.
-3 Bereits überprüfte Bewilligungsvoraussetzungen werden für den Bewilligungsent-
+3 Bereits
 
-scheid nur dann anders beurteilt, wenn die tatsächlichen oder rechtlichen Verhältnisse sich seit der Vorabklärung verändert haben oder neue Tatsachen bekannt geworden sind.
+überprüfte Bewilligungsvoraussetzungen werden für den Bewilligungsentscheid nur dann anders beurteilt, wenn die tatsächlichen oder rechtlichen Verhältnisse sich seit der Vorabklärung verändert haben oder neue Tatsachen bekannt
+geworden sind.
 Art. 177
 
 Diplomatische oder konsularische Vertretungen, internationale
@@ -544,8 +546,8 @@ Ausfuhrgesuche von grundsätzlicher Tragweite
 Ausfuhrgesuche von grundsätzlicher, insbesondere politischer Tragweite
 entscheidet das Bundesamt im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten, des Eidgenössischen
 Volkswirtschaftsdepartements, des Eidgenössischen Departements für Verteidigung,
-Bevölkerungsschutz und Sport sowie nach Anhörung der Dienststellen des zivilen
-Nachrichtendienstes.8
+Bevölkerungsschutz und Sport sowie nach Anhörung des Nachrichtendienstes des
+Bundes.8
 
 2 Kommt keine Einigung zustande, entscheidet auf Antrag des Departements der
 
@@ -563,8 +565,8 @@ Alle für die Bewilligung wesentlichen Unterlagen sind nach Erteilung der Bewill
 
 Fassung gemäss Anhang 4 Ziff. 31 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang Ziff. 20 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 21 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 
 Kernenergieverordnung
 
@@ -1493,7 +1495,8 @@ Abschaltung von Kernkraftwerken
 
 1 Der Inhaber einer Betriebsbewilligung für ein Kernkraftwerk hat die Anlage abzu-
 
-schalten, wenn ein Abschaltkriterium der Technischen Spezifikation oder des Kraftwerksreglementes erfüllt ist.
+schalten, wenn ein Abschaltkriterium der Technischen Spezifikation oder des
+Kraftwerksreglementes erfüllt ist.
 2 Er darf den Betrieb mit einer Reaktorleistung von mehr als 5 Prozent erst wieder
 
 aufnehmen, wenn er die erforderlichen Massnahmen getroffen hat.
@@ -1639,15 +1642,17 @@ d.
 
 die nichtnukleare Weiternutzung von Anlageteilen vor Abschluss der Stilllegung;
 
-e.
-
-die Aufhebung von Sicherungsmassnahmen;
 21
 
 732.11
-f.
 
 Energie
+
+e.
+
+die Aufhebung von Sicherungsmassnahmen;
+
+f.
 
 bei der Stilllegung von Kernkraftwerken zudem die Demontage des Reaktordruckbehälters und der ihn umgebenden Gebäudeteile.
 
@@ -2295,11 +2300,8 @@ b.
 
 das Gesuch um Typen- oder Einzelgenehmigung nach Artikel 54 Absatz 4.
 
-2 Das ENSI nimmt Stellung zu eingereichten Gesuchen um Erteilung von Bewilli-
-
-gungen und Genehmigung von Projekten nach den Artikeln 49–63 KEG.40
+2 Das ENSI unterbreitet den Antrag oder das Gesuch gegebenenfalls den Fachstellendes Bundes zur Stellungnahme. Es setzt dafür eine angemessene Frist.40
 3 Voraussetzung für eine Freigabe ist, dass die Voraussetzungen der einer Freigabe
-
 zu Grunde liegenden Bewilligung oder Verfügung nach wie vor eingehalten werden
 und die in der Bewilligung oder Verfügung enthaltenen Auflagen berücksichtigt
 sind.
@@ -2626,8 +2628,8 @@ jedoch mehr als
 10 kg oder mehr
 
 weniger als 2 kg, 500 g oder wenijedoch mehr als ger, jedoch mehr
-500 g
 als 15 g
+500 g
 
 732.11
 
@@ -2740,10 +2742,10 @@ Qualitätsmanagement-Handbuch
 Das Qualitätsmanagement-Handbuch beschreibt ein umfassendes und
 systematisches Qualitätsmanagementsystem für den Betrieb der Kernanlage.
 
-Vorschriften und
-Vorschriften und Weisungen im Sicherungsbereich enthalten die allWeisungen im Siche- gemeinen Anweisungen über die Sicherung der Kernanlagen und die
-rungsbereich
+Vorschriften und Weisungen im Sicherungsbereich enthalten die allVorschriften und
+Weisungen im Siche- gemeinen Anweisungen über die Sicherung der Kernanlagen und die
 Dienstvorschriften für die Betriebswache.
+rungsbereich
 Leitbild zur
 Sicherheitskultur
 
@@ -3103,7 +3105,6 @@ Vorbetriebsversuche
 und der nuklearen
 Inbetriebnahmeversuche
 
-R Reaktortechnik
 R1
 
 R2
@@ -3146,6 +3147,8 @@ Definitive Kernauslegung
 Bewertung der
 Inbetriebnahmeversuche und der
 Ergebnisse
+
+R Reaktortechnik
 
 41
 
@@ -3637,8 +3640,8 @@ Einzureichen bis spätestens zum 1. März des Folgejahres.
 
 Quartalsbericht
 
-Bericht des Zentralen Zwischenlagers, der geologiQuartal
-schen Tiefenlager und des Paul-Scherrer-Instituts
+Quartal
+Bericht des Zentralen Zwischenlagers, der geologischen Tiefenlager und des Paul-Scherrer-Instituts
 insbesondere über die Personendosen, die Anlagenund Arealdosimetrie, die Abgaben radioaktiver Stoffe
 mit Abluft und Abwasser, die Umgebungsüberwachung, die radioaktiven Abfälle, Konditionierungskampagnen, Ereignisse und Befunde, Änderungen und
 Instandhaltungsarbeiten.
@@ -3705,10 +3708,10 @@ Einzureichen bis spätestens 3 Monate nach Wiederinbetriebnahme der Anlage.
 Revisionsbericht
 Physik
 
-Bericht der Kernkraftwerke, mit den Resultaten und
 Pro Revision der
-der Bewertung der beim Wiederanfahren nach der
+Bericht der Kernkraftwerke, mit den Resultaten und
 Anlage
+der Bewertung der beim Wiederanfahren nach der
 Revision durchgeführten reaktorphysikalischen
 Messungen (Physikmessungen) für verschiedene
 Leistungsstufen.
@@ -3928,7 +3931,8 @@ akute Strahlenerkrankung zu erwarten ist.
 Schwerwiegende Kontamination in der Anlage.
 – Störfälle, bei denen ein zusätzliches Versagen
 von Sicherheitseinrichtungen zu Unfällen führen könnte, oder eine Situation, in welcher
-Sicherheitseinrichtungen einen Unfall nicht verhindern könnten, falls bestimmte auslösende
+Sicherheitseinrichtungen einen Unfall nicht
+verhindern könnten, falls bestimmte auslösende
 Ereignisse eintreten würden.
 
 51
@@ -3991,8 +3995,8 @@ Ereignis oder
 Befund
 INES >=3
 
-Meldung
 unverzüglich
+Meldung
 telefonisch
 (Erstinformation)
 
@@ -4024,15 +4028,13 @@ Schriftliche
 Bestätigung
 der Meldung
 
+innerhalb von innerhalb von
 im Rahmen
-innerhalb von
-der ENSI6 Stunden
-Notfalloranisa- nach Erstintion
-formation
-
-innerhalb von
+6 Stunden
 6 Stunden nach
-Erstinformation
+der ENSINotfalloranisa- nach ErstinErstinformation
+tion
+formation
 
 Ereignisbericht
 
