@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2008-11-25"
-source: "https://www.lexfind.ch/tolv/178701/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/178702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -85,18 +85,22 @@ e) elle statue d'office lors de sorties refusées par le médecin responsable du
 f) elle statue sur les demandes d’interdiction ou de levée des mesures de contraintes;
 g) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé et de la loi sur la privation de liberté à des fins d'assistance, du 7
 avril 2006.
-2 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente
-pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.
-3 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat.
+2 En cas de concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l’information du public, l’accès aux
+documents et la protection des données personnelles, du 5 octobre 2001, la commission de surveillance statue sur l’ensemble des griefs et prétentions fondés sur l’une ou l’autre de
+ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission du secret professionnel, instituée par la loi sur la santé, du 7 avril 2006, sont
+réservées. Le Tribunal administratif doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
+3 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente
+pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.(2)
+4 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat. (2)
 
 Titre III Procédure
 Chapitre 1 Règles générales
 Art. 8 Saisine de la commission de surveillance
+
 1 La commission de surveillance peut se saisir d'office ou être saisie par le dépôt d’une plainte émanant du patient concerné. Cette plainte peut également émaner de son représentant
 thérapeutique au sens de la loi sur la santé, du 7 avril 2006, ou de son représentant légal (ci-après : personne habilitée à décider des soins en son nom).
 2 La commission de surveillance peut également être saisie par une dénonciation du département, des professionnels de la santé, des institutions de la santé, d'autres autorités ou de
 particuliers.
-
 Art. 9 Qualité de partie
 Le patient qui saisit la commission de surveillance, la personne habilitée à décider des soins en son nom, le professionnel de la santé ou l'institution de santé mis en cause ont la
 qualité de partie.
@@ -174,12 +178,15 @@ Art. 21 Notification de la décision
 privés en présence, notamment, s'il y a lieu, du secret médical protégeant des tiers.
 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
 Art. 22 Recours
-1 Les décisions prises en vertu de l’article 7, alinéa 1, lettres a et b, peuvent faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours, lequel a accès au dossier
-médical du patient concerné.
+
+1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours au Tribunal administratif, lequel a accès au
+dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles il a ainsi accès.(2)
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
+3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de
+santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, le Tribunal administratif doit inviter le préposé cantonal à
+la protection des données et à la transparence à participer à la procédure de recours. (2)
 
 Chapitre V Délégations
-
 Art. 23 Composition
 1 Dans les cas visés à l’article 7, alinéa 1, lettres c et f, l’instruction du dossier est confiée à une délégation composée de 3 membres de la commission de surveillance, dont un
 psychiatre et un membre d’organisation se vouant statutairement à la défense des droits des patients.
@@ -252,8 +259,12 @@ Entrée en vigueur
 01.09.2006
 
 19.09.2008
+09.10.2008
 
 25.11.2008
+01.01.2010
 
 Modifications :
 1. n.t. : 7/1b, 19
+2. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 22/3;
+n.t. : 22/1
