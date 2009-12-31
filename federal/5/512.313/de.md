@@ -4,8 +4,8 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Verordnung des VBS vom 11. Dezember 2003 über die eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen (Schiessoffiziersverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20040101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Schiesskommissionen
 512.313
 
 (Schiesskommissionsverordnung)
-vom 11. Dezember 2003 (Stand am 13. Januar 2004)
+vom 11. Dezember 2003 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
@@ -82,9 +82,9 @@ Art. 4
 
 Einführung und allgemeine Aufgaben
 
-1 Der ESO wird durch die Gruppe Verteidigung und den eidgenössischen Schiessan-
+1 Der ESO wird durch die Gruppe Verteidigung und den eidgenössischen Schiess-
 
-lagenexperten in seine Tätigkeit eingeführt und ausgebildet.
+anlagenexperten in seine Tätigkeit eingeführt und ausgebildet.
 2 Der ESO erledigt alle ihm zuständigkeitshalber zugehenden Anfragen und Begeh-
 
 ren selbständig. Sind die Gruppe Verteidigung, der eidgenössische Schiessanlagenexperte oder die kantonale Militärbehörde zuständig, stellt der ESO entsprechend
@@ -108,8 +108,7 @@ der Delegiertenversammlung des SSV;
 
 c.
 
-der Delegiertenversammlung der Unfallversicherung Schweizerischer
-Schützenvereine;
+der Delegiertenversammlung der Unfallversicherung Schweizerischer Schützenvereine;
 
 d.
 
@@ -650,7 +649,7 @@ Baden, Bremgarten, Muri, Brugg und Zurzach
 
 Ausbildung
 
-Anhang 2
+Anhang 26
 (Art. 32)
 
 Verzeichnis der Entschädigungen der Schiesskommissionen
@@ -702,7 +701,12 @@ Befinden sich am Ort der Übernachtung eidgenössische Gebäude mit Unterkunftsm
 
 Ohne Beleg erfolgt keine Vergütung.
 
+6
+
 10
+
+Bereinigt gemäss Ziff. II der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5557).
 
 Schiesskommissionsverordnung
 
@@ -716,8 +720,7 @@ Vergütung für Standblattkontrolle
 
 Für jedes geprüfte Standblatt sind 30 Rappen in Rechnung zu stellen. Als
 Standblatt gelten:
-a. Standblatt für Handfeuerwaffen (obligatorisches Programm und
-Feldschiessen);
+a. Standblatt für Handfeuerwaffen (obligatorisches Programm und Feldschiessen);
 b. Standblatt für Faustfeuerwaffen (obligatorische Programme 25/50 m
 und Pistolenfeldschiessen);
 c. Standblatt für Jungschützinnen und Jungschützen.
@@ -777,11 +780,9 @@ Ausbildung
 
 5.3
 
-Die Vergütung für die dienstlich verwendeten privaten Fahrzeuge beträgt
-unabhängig vom Hubraum je nach dienstlich gefahrenen Kilometern:
-a. 60 Rappen für Personenwagen;
-b. 25 Rappen für Motorräder und Roller einschliesslich Kleinmotorräder
-und Motorfahrräder.
+Die Kilometerentschädigung für die dienstliche Verwendung privater Fahrzeuge beträgt:
+a. 70 Rappen für Personenwagen;
+b. 30 Rappen für Motorräder und Roller.
 
 6
 

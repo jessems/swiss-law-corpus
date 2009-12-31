@@ -4,8 +4,8 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Ordonnance du DDPS du 11 décembre 2003 sur les officiers fédéraux de tir et les commissions cantonales de tir (Ordonnance sur les officiers de tir)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20040101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DDPS
 sur l’organisation et les tâches des commissions de tir
 (Ordonnance sur les commissions de tir)
-du 11 décembre 2003 (Etat le 13 janvier 2004)
+du 11 décembre 2003 (Etat le 1er janvier 2010)
 
 Le Département fédéral de la défense, de la protection de la population et des
 sports,
@@ -52,13 +52,14 @@ Commission fédérale de tir et officiers fédéraux de tir
 Commission fédérale de tir
 
 Art. 3
-1 La Commission fédérale de tir est une commission extra-parlementaire conformé-
+1 La Commission fédérale de tir est une commission extraparlementaire conformé-
 
 ment à l’ordonnance du 3 juin 1996 sur les commissions2 et se compose des officiers
 fédéraux de tir (OFT) nommés par le chef du DDPS, qui dirigent chacun un arrondissement fédéral de tir. Le Groupement Défense désigne le président de la Commission fédérale de tir.
 2 Elle est réunie en Conférence fédérale de tir généralement une fois par année avant
 
-les exercices de tir. Les délibérations sont consignées dans un procès-verbal. Ce document doit être envoyé à l’OFT et aux commissions cantonales de tir.
+les exercices de tir. Les délibérations sont consignées dans un procès-verbal. Ce
+document doit être envoyé à l’OFT et aux commissions cantonales de tir.
 RO 2004 55
 1
 RS 512.31
@@ -127,7 +128,8 @@ Rapport d’instruction
 
 1 L’OFT organise un rapport d’instruction chaque année, avant le début des exerci-
 
-ces de tir, avec les présidents des commissions cantonales placées sous sa surveillance. A l’occasion de ce rapport, il fixe notamment pour l’année les accents en matière de contrôle.
+ces de tir, avec les présidents des commissions cantonales placées sous sa surveillance. A l’occasion de ce rapport, il fixe notamment pour l’année les accents en
+matière de contrôle.
 2 Le Groupement Défense peut autoriser les OFT à organiser périodiquement un
 
 rapport d’instruction avec tous les présidents et membres des commissions cantonales de tir placés sous leur surveillance. Dans ce cas, les rapports mentionnés à l’al. 1
@@ -310,7 +312,8 @@ Vérification des rapports de tir
 
 Le président d’une commission cantonale vérifie les rapports de tir qui lui sont
 adressés par les membres de sa commission et demande, au besoin, les feuilles de
-stand pour un contrôle complémentaire. Il contresigne les rapports de tir et les envoie en bloc au Groupement Défense et à l’autorité militaire cantonale concernée.
+stand pour un contrôle complémentaire. Il contresigne les rapports de tir et les
+envoie en bloc au Groupement Défense et à l’autorité militaire cantonale concernée.
 Art. 20
 
 Rapport annuel
@@ -357,9 +360,9 @@ Rapport d’instruction et encadrement des organes de société
 1 Le membre d’une commission tient chaque année avant le début des exercices de
 
 tir un rapport d’instruction avec les sociétés de tir placées sous sa surveillance.
-2 Ce rapport est destiné particulièrement à préparer à leurs tâches les nouveaux or-
+2 Ce rapport est destiné particulièrement à préparer à leurs tâches les nouveaux
 
-ganes de sociétés. Le membre d’une commission conseille toutes les sociétés de tir
+organes de sociétés. Le membre d’une commission conseille toutes les sociétés de tir
 pendant toute l’année également.
 3 A la fin des exercices de tir, le membre d’une commission peut réunir en une
 
@@ -484,9 +487,9 @@ Art. 34
 
 Documentation et matériel
 
-1 La Confédération procure gratuitement aux membres des commissions de tir la do-
+1 La Confédération procure gratuitement aux membres des commissions de tir la
 
-cumentation et le matériel nécessaire à l’instruction.
+documentation et le matériel nécessaire à l’instruction.
 2 Le Groupement Défense indemnise les OFT, contre quittance, pour leurs dépenses
 
 pour le matériel de bureau et les timbres. Les membres des commissions cantonales
@@ -669,10 +672,11 @@ sans Moesa
 
 Baden, Bremgarten, Muri, Brugg et Zurzach
 
+512.313
+
 Commissions de tir
 
-512.313
-Annexe 2
+Annexe 26
 (art. 32)
 
 Liste des indemnités pour les commissions de tir
@@ -683,7 +687,8 @@ Indemnités journalières
 1.1
 
 Pour le contrôle des exercices de tir et des installations de tir, la participation
-aux cours de tir et aux séances et à d’autres activités semblables conformément à la présente ordonnance, les indemnités journalières suivantes sont allouées:
+aux cours de tir et aux séances et à d’autres activités semblables conformément à la présente ordonnance, les indemnités journalières suivantes sont
+alouées:
 a. 140 francs aux OFT;
 b. 120 francs aux présidents des commissions cantonales de tir;
 c. 100 francs aux membres des commissions cantonales de tir.
@@ -725,7 +730,18 @@ Lorsqu’un bâtiment de la Confédération offrant des possibilités d’héber
 
 Aucune indemnité n’est versée sans la présence d’une pièce justificative.
 
+6
+
+Mise à jour selon le ch. II de l'O du DDPS du 30 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5557).
+
+11
+
+512.313
+
 3
+
+Instruction
 
 Indemnité pour le contrôle des feuilles de stand
 
@@ -734,23 +750,15 @@ Indemnité pour le contrôle des feuilles de stand
 L’indemnité est de 30 centimes pour chaque feuille de stand contrôlée, soit:
 a. les feuilles de stand pour armes à feu portatives (programme obligatoire
 et tir en campagne);
+b. les feuilles de stand pour armes à feu de poing (programme obligatoire
+à 25 et à 50 m, et tir en campagne pour pistolet);
+c. les feuilles de stand pour les jeunes tireurs.
 
-11
-
-512.313
-b.
-c.
 3.2
 
-4
-
-Instruction
-
-les feuilles de stand pour armes à feu de poing (programme obligatoire
-à 25 et à 50 m, et tir en campagne pour pistolet);
-les feuilles de stand pour les jeunes tireurs.
-
 Aucune indemnité n’est versée pour les feuilles de stand mal vérifiées.
+
+4
 
 Indemnités forfaitaires
 
@@ -802,9 +810,9 @@ lieu de départ et celui de l’engagement.
 5.3
 
 L’indemnité kilométrique pour l’usage de véhicules privés pour les besoins
-du service, indépendamment de la cylindrée, s’élève à:
-a. 60 centimes pour les voitures;
-b. 25 centimes pour les motos et les scooters, motocycles légers et cyclomoteurs compris.
+du service est de:
+a. 70 centimes pour les voitures;
+b. 30 centimes pour les motocycles et les scooters.
 
 12
 
@@ -841,9 +849,7 @@ même si le cours dure plusieurs jours.
 Commissaires en service militaire
 
 Les commissaires qui sont en service militaire et reçoivent la solde n’ont pas droit
-aux indemnités mentionnées aux ch. 1 et 5 de l’appendice. Ils sont considérés
-comme détachés de leur unité, de leur corps de troupe ou de leur Grande Unité et
-reçoivent les indemnités conformément aux prescriptions de l’armée en la matière.
+aux indemnités mentionnées aux ch. 1 et 5 de l’appendice. Ils sont considérés comme détachés de leur unité, de leur corps de troupe ou de leur Grande Unité et reçoivent les indemnités conformément aux prescriptions de l’armée en la matière.
 
 13
 
