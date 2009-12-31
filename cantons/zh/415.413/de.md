@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.413"
 title: "Verordnung über die Promotion zur Doktorin / zum Doktor der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/415.413-065.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/415.413-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22807"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -358,7 +358,12 @@ Doktorierende, welche mit dem Doktorat gemäss der Promotionsordnung vom 30. Aug
 
 <sup>1</sup> Wer mit dem Doktorat gemäss der Promotionsordnung vom 30. August 1994 begonnen hat, kann ab dem Herbstsemester 2009 in das Doktorat nach neuer Ordnung übertreten, sofern allfällige Auflagen und Bedingungen erfüllt werden.
 
-<sup>2</sup> Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen. Im Namen des Universitätsrates Die Präsidentin: Der Aktuar: Aeppli Brändli
+<sup>2</sup> Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen.
+
+###### § 46[^3] Abschluss nach alter Ordnung
+
+Dem gemäss der Promotionsordnung vom 30. August 1994 erworbenen Titel «Dr. iur.» entspricht die englische Übersetzung «PhD».
 
 [^1]: OS 64, 313.
 [^2]: LS 415.31.
+[^3]: Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit 1. Januar 2010.
