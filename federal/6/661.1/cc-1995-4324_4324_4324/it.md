@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Ordinanza del 30 agosto 1995 sulla tassa d'esenzione dall'obbligo militare (OTEO)"
 short: "OTEO"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla tassa d’esenzione dall’obbligo militare
 661.1
 
 (OTEO)1
-del 30 agosto 1995 (Stato 1° gennaio 2008)
+del 30 agosto 1995 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23 capoverso 2, 24 capoverso 3, 35 capoverso 2 e 47 capoversi 1 e 3
@@ -29,7 +29,7 @@ Art. 1
 
 Esenzione dalla tassa a causa di una notevole menomazione
 
-1 ...4
+1 …4
 2 Per essere esentato dalla tassa secondo l’articolo 4 capoverso 1 lettera abis della
 
 legge colui che riscuote una rendita o un assegno per grandi invalidi dell’assicurazione contro gli infortuni obbligatoria deve avere lo stesso grado minimo d’invalidità o di grande invalidità determinante per il versamento di una rendita o di un
@@ -39,27 +39,7 @@ assegno per grandi invalidi dell’assicurazione federale invalidità.
 verso 1 lettera ater della legge è chiarito secondo le istruzioni amministrative
 dell’assicurazione federale per l’invalidità applicabili al versamento di assegni per
 grandi invalidi da parte delle istanze cantonali AI.
-
-RU 1995 4324
-1
-Nuovo testo giusta il n. 5 dell’app. 3 all’O dell’ 11 set. 1996 sul servizio civile,
-in vigore dal 1° gen. 1997 (RS 824.01).
-2
-RS 661
-3
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-4
-Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004
-(RU 2003 3715).
-
-1
-
-661.1
 Art. 2
-
-Tassa militare
 
 Esenzione dalla tassa per danno cagionato alla salute dal servizio
 militare o civile5
@@ -67,19 +47,43 @@ militare o civile5
 1 Si dà danno cagionato alla salute dal servizio militare o civile (art. 4 cpv. 1 lett. b
 della legge) quando l’assoggettato all’obbligo militare non è più abile al servizio in
 seguito a un’infermità o a un pericolo di ricaduta, causati o aggravati in parte o totalmente dal servizio militare o civile.
+
+RU 1995 4324
+1
+Nuovo testo giusta il n. 5 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile,
+in vigore dal 1° gen. 1997 (RU 1996 2685).
+2
+RS 661
+3
+Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+4
+Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+5
+Nuova denominazione giusta il n. 5 dell’appendice 3 all’O dell’11 set. 1996 sul servizio
+civile, in vigore dal 1° gen. 1997 (RU 1996 2685). Di detta mod. è tenuto conto in tutto il
+presente testo.
+
+1
+
+661.1
+
+Tassa d'esenzione dall'obbligo militare
+
 2 Chiunque è dispensato dal servizio per un danno causato alla salute dal servizio
 
 militare o civile è esentato dalla tassa soltanto per la durata della dispensa.
-Art. 36
-
 Personale militare
+
+Art. 36
 
 Per personale militare ai sensi dell’articolo 4 capoverso 1 lettera c della legge si
 intendono i membri delle formazioni di professionisti di cui agli articoli 47 e 101
 della legge militare del 3 febbraio 19957 (LM).
-Art. 48
-
 Anno trascorso all’estero
+
+Art. 48
 
 Per anno trascorso all’estero secondo l’articolo 4a della legge si intendono dodici
 mesi civili consecutivi durante i quali il cittadino svizzero, indipendentemente dalla
@@ -98,11 +102,17 @@ Art. 59
 Militari non incorporati
 
 I militari che, secondo l’articolo 60 capoverso 1 LM10 e l’articolo 3 dell’ordinanza
-del 26 novembre 200411 sull’organizzazione dell’esercito, non sono incorporati in
+del 26 novembre 200311 sull’organizzazione dell’esercito, non sono incorporati in
 una formazione, sono assoggettati alla tassa per gli anni durante i quali non prestano
 il servizio militare che deve essere prestato dalle persone di medesimo grado, medesima funzione e medesima età obbligate a prestare servizio.
+Art. 5a12
 
-5
+Computo dei servizi di protezione civile
+
+Per le persone tenute a prestare servizio di protezione civile, la tassa calcolata ai
+sensi della legge è ridotta del quattro per cento per ogni giorno di servizio prestato
+nell’anno di assoggettamento, computato secondo l’articolo 24 della legge federale
+del 4 ottobre 200213 sulla protezione della popolazione e sulla protezione civile.
 
 6
 
@@ -113,94 +123,54 @@ il servizio militare che deve essere prestato dalle persone di medesimo grado, m
 
 10
 11
+12
+13
 
 2
 
-Nuova denominazione giusta il n. 5 dell’app. 3 all’O dell’ 11 set. 1996 sul servizio civile,
-in vigore dal 1° gen. 1997 (RS 824.01). Di detta modificazione è tenuto conto
-in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
 RS 510.10
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
 RS 510.10
 RS 513.11
+Introdotto dal n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715).
+Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+RS 520.1
+
+Tassa d’esenzione dall’obbligo militare. O
 
 661.1
 
-O
-
-Art. 5a12
-
-Computo dei servizi di protezione civile
-
-Per le persone tenute a prestare servizio di protezione civile, la tassa calcolata ai
-sensi della legge è ridotta del quattro per cento per ogni giorno di servizio prestato
-nell’anno di assoggettamento, computato secondo l’articolo 24 della legge federale
-del 4 ottobre 200213 sulla protezione della popolazione e sulla protezione civile.
-
 Sezione 2: Reddito sottoposto alla tassa
 Art. 614
-Art. 7
-
-Deduzione sociale
-
-Il Dipartimento federale delle finanze adegua al rincaro la deduzione per assoggettati
-secondo l’articolo 12 capoverso 1 lettera a della legge, applicando i principi validi
-per l’imposta federale diretta.
+Art. 715
 Art. 8
 
 Periodo di calcolo
 
 1 Per gli assoggettati che nell’intero anno di assoggettamento devono pagare l’impo-
 
-sta federale diretta sul reddito complessivo, il periodo di calcolo della tassa15 corrisponde al periodo di calcolo dell’imposta federale.
+sta federale diretta sul reddito complessivo, il periodo di calcolo della tassa16 corrisponde al periodo di calcolo dell’imposta federale.
 2 Per gli altri assoggettati vale come periodo di calcolo della tassa quello dell’im-
 
 posta cantonale riscossa nell’anno di assoggettamento.
 3 Se non possono essere applicati né il capoverso 1 né il capoverso 2, il reddito
 
 conseguito nell’anno di assoggettamento costituisce la base di calcolo della tassa.
-Art. 916
-
-12
-
-13
-14
-15
-
-16
-
-Introdotto dal n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-RS 520.1
-Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004
-(RU 2003 3715).
-Nuova denominazione giusta il n. 5 dell’app. 3 all’O dell’ 11 set. 1996 sul servizio civile,
-in vigore dal 1° gen. 1997 (RS 824.01). Di detta modificazione è tenuto conto in tutto il
-presente testo.
-Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004
-(RU 2003 3715).
-
-3
-
-661.1
-
-Tassa militare
-
-Art. 1017
+Art. 917
+Art. 1018
 
 Redditi straordinari
 
 Gli utili in capitale secondo l’articolo 18 capoverso 2 della legge federale del
-14 dicembre 199018 sull’imposta federale diretta (LIFD), le liquidazioni in capitale
+14 dicembre 199019 sull’imposta federale diretta (LIFD), le liquidazioni in capitale
 in sostituzione di prestazioni periodiche, i proventi da lotterie o manifestazioni
 analoghe, nonché le indennità per cessazione o mancato esercizio di un’attività o per
 mancato esercizio di un diritto sottostanno alla tassa d’esenzione anche qualora essi
@@ -213,7 +183,32 @@ Autorità di vigilanza
 
 La vigilanza della Confederazione in materia di riscossione della tassa è esercitata
 dall’Amministrazione federale delle contribuzioni, sotto la direzione del Dipartimento federale delle finanze.
+14
+15
+16
+
+17
+18
+
+19
+
+Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+Nuova denominazione giusta il n. 5 dell’appendice 3 all’O dell’11 set. 1996 sul servizio
+civile, in vigore dal 1° gen. 1997 (RU 1996 2685). Di detta mod. è tenuto conto in tutto il
+presente testo.
+Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento
+2004.
+RS 642.11
+
+3
+
+661.1
 Art. 12
+
+Tassa d'esenzione dall'obbligo militare
 
 Compiti e attribuzioni dell’autorità di vigilanza
 
@@ -228,33 +223,13 @@ a.
 ordinare, nel caso singolo, misure d’inchiesta e di far uso dei poteri
 d’inchiesta di un’autorità di tassazione;
 
-b.19 proporre ricorso davanti al Tribunale federale, come pure presentare domande di revisione e di rettificazione.
+b.20 proporre ricorso davanti al Tribunale federale, come pure presentare domande di revisione e di rettificazione.
 3 I dati personali e gli impianti utilizzati per elaborarli, come i supporti di dati, i
-
 programmi informatici e la relativa documentazione vanno protetti da qualsiasi
 trattamento, modificazione o distruzione non autorizzata, nonché da qualsiasi trafugamento. L’Amministrazione federale delle contribuzioni può emanare istruzioni
 sulle esigenze in materia di sicurezza dei dati e provvede alla coordinazione secondo
 le raccomandazioni dell’Ufficio federale dell’informatica. Essa consulta dapprima i
 Cantoni. Per i controlli, il capoverso 2 lettera a si applica per analogia.
-
-17
-
-18
-19
-
-4
-
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-RS 642.11
-Nuovo testo giusta il n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-661.1
-
-O
 
 Art. 13
 
@@ -273,15 +248,35 @@ Competenza cantonale per la riscossione della tassa
 riscossione di tasse dovute per anni precedenti è stata omessa a torto, esso deve
 procedere, senza indugio e in competenza propria, alla tassazione e all’esazione di
 queste tasse precedenti.
-2 Secondo l’articolo 25 capoversi 3 e 4 della legge, le tasse degli assoggettati che, a
+2 Le
 
-beneficio di un congedo per l’estero, il 31 dicembre dell’anno d’assoggettamento
-sono domiciliati all’estero o vi sono annunciati militarmente o secondo le prescrizioni del servizio civile20 sono stabilite e incassate dal Cantone nel quale l’assoggettato era domiciliato prima della sua partenza per l’estero. È fatto salvo il capoverso 3.
-3 Il Cantone di Basilea Città riscuote la tassa d’esenzione degli assoggettati che, nel
+tasse degli assoggettati all’obbligo militare a beneficio di un congedo per
+l’estero secondo l’articolo 25 capoverso 4 della legge, che il 31 dicembre dell’anno
+di assoggettamento sono domiciliati all’estero, sono stabilite e riscosse dal Cantone
+nel quale l’assoggettato all’obbligo militare era domiciliato prima del suo congedo
+per l’estero.21
 
-momento indicato dall’articolo 23 capoverso 3 della legge, fanno parte dell’equipaggio di navi d’alto mare o di battelli del Reno di una compagnia armatrice svizzera, mentre il Cantone di San Gallo riscuote la tassa d’esenzione degli assoggettati
-che si trovano nel Principato del Liechtenstein.
-Art. 1521
+3 …22
+
+20
+
+21
+22
+
+4
+
+Nuovo testo giusta il n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+
+Tassa d’esenzione dall’obbligo militare. O
+
+Art. 1523
+
+661.1
 
 Mutua assistenza
 
@@ -297,83 +292,74 @@ concorrervi, è tenuto, nei confronti di altri servizi ufficiali e di persone pr
 mantenere il segreto su quanto apprende nell’esercizio delle sue funzioni e a ricusare
 la consultazione di atti ufficiali.
 2 Certificati e documenti medici possono essere resi accessibili soltanto alle persone
-
 direttamente incaricate dell’esenzione dalla tassa o dell’esame amministrativo
 dell’esenzione dalla tassa. Inoltre, possono essere resi accessibili in una procedura
 giudiziaria soltanto in relazione con l’esenzione dalla tassa.
 
-20
-
-21
-
-Nuova denominazione giusta il n. 5 dell’app. 3 all’O dell’ 11 set. 1996 sul servizio civile,
-in vigore dal 1° gen. 1997 (RS 824.01). Di detta modificazione è tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-
-5
-
-661.1
 Art. 17
-
-Tassa militare
 
 Registro degli assoggettati in Svizzera
 
 1 L’amministrazione cantonale della tassa tiene un registro di tutti gli assoggettati
 
-annunciatisi alle autorità militari e del servizio civile del Cantone. Essa può incaricarne le autorità che le sono subordinate e a cui è direttamente commessa l’esazione della tassa.
+annunciatisi alle autorità militari e del servizio civile del Cantone.24
 2 Il registro comprende i dati necessari per l’accertamento dell’assoggettamento alla
 
 tassa, per la tassazione e la riscossione della tassa nonché per l’esenzione dalla
-tassa.22
-3 Il registro comprende anche le schede degli assoggettati agli obblighi militari i
+tassa.25
+3 Il registro comprende anche le schede degli assoggettati all’obbligo militare i quali,
 
-quali, in virtù degli articoli 4 o 19 della legge, sono temporaneamente o durevolmente esentati dalla tassa. Sono fatte salve le istruzioni speciali dell’Amministrazione federale delle contribuzioni.
-4 Il registro è continuamente tenuto a giorno e rettificato almeno ogni 3 anni in base
-ai controlli matricola militari e del servizio civile.
+in virtù dell’articolo 4 della legge, sono temporaneamente o durevolmente esentati
+dalla tassa o la cui tassa è stata ridotta in virtù dell’articolo 13 capoverso 2 o
+dell’articolo 19 capoverso 1 della legge. Sono fatte salve le istruzioni speciali
+dell’Amministrazione federale delle contribuzioni.26
+4 Il registro è continuamente tenuto a giorno e rettificato almeno ogni tre anni in base
+
+ai controlli militari e del servizio civile.27
 5 Le registrazioni rimosse dal registro sono conservate a parte per almeno 10 anni
-
 dalla fine dell’ultimo anno di tassazione.
-Art. 18
-
-Registro degli assoggettati assenti dal Paese
-
-1 L’amministrazione cantonale della tassa tiene un registro di tutti gli assoggettati
-
-assenti dal Paese annunciati nel loro Cantone per quanto concerne il servizio militare
-o civile. È fatto salvo il capoverso 2.
-2 Il registro degli assoggettati che appartengono all’equipaggio di una nave di alto
-
-mare o di un battello del Reno è tenuto dall’amministrazione della tassa del Cantone
-di Basilea Città e quello degli assoggettati del Principato del Liechtenstein dal Cantone di San Gallo.
-3 I dati del registro di un assoggettato che è rientrato in Svizzera non possono essere
-
-rimossi dal registro degli assoggettati assenti dal Paese, finché l’amministrazione
-della tassa ha ricevuto l’avviso di mutazione relativo al rientro in Svizzera.
-4 L’articolo 17 capoversi 2, 4 e 5 si applica per analogia.23
-
-22
 
 23
 
-6
+24
+25
+
+26
+27
 
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+
+5
 
 661.1
+Art. 1828
 
-O
+Tassa d'esenzione dall'obbligo militare
+
+Registro degli assoggettati all’estero
+
+1 L’amministrazione cantonale della tassa tiene un registro di tutti gli assoggettati
+
+assenti dalla Svizzera annunciati nel suo Cantone secondo le prescrizioni militari o
+del servizio civile.
+2 L’iscrizione deve essere rimossa dal registro non appena l’amministrazione abbia
+
+preso conoscenza del rientro in Svizzera dell’interessato.
+3 L’articolo 17 capoversi 2, 4 e 5 si applica per analogia.
 
 Sezione 4: Tassazione
-Art. 1924
+Art. 1929
 
 Tassazione ed esazione della tassa degli assoggettati in congedo
 all’estero
@@ -410,42 +396,44 @@ Richieste
 
 indicare i fatti che le motivano. I documenti giustificativi devono essere indicati e,
 nella misura del possibile, allegati alla richiesta. Le richieste che non soddisfano a
+
+28
+29
+
+6
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+
+Tassa d’esenzione dall’obbligo militare. O
+
+661.1
+
 queste esigenze devono essere rispedite all’interessato, cui è impartito un breve
 termine per emendarle.
 2 Il termine suppletorio va impartito con la comminatoria che, al suo scadere infruttuoso, verrà deciso sulla scorta degli atti oppure che, qualora manchino le conclusioni, la motivazione o la firma, la richiesta sarà dichiarata irricevibile.
 3 Le autorità devono trattare le richieste, poco importa come siano state designate, in
-
 modo corrispondente all’intenzione riconoscibile di colui che le presenta.
+
 Art. 22
 
 Computo dei termini
 
 1 Il termine decorre l’indomani della notificazione della decisione.
-
-24
-
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-
-7
-
-661.1
-
-Tassa militare
-
 2 Se il termine è fissato in mesi o in anni, esso scade il giorno che, per il suo numero,
 
 corrisponde al giorno a partire dal quale è decorso o, in mancanza di giorno corrispondente nell’ultimo mese, l’ultimo giorno di questo mese.
-3 Se l’ultimo giorno del termine cade di sabato, di domenica o in un giorno dichia-
-
-rato festivo dal diritto cantonale nel luogo del domicilio dell’assoggettato o della
+3 Se l’ultimo giorno del termine cade di sabato, di domenica o in un giorno dichiarato festivo dal diritto cantonale nel luogo del domicilio dell’assoggettato o della
 sede dell’autorità competente, il termine scade il primo giorno feriale seguente.
+
 Art. 23
 
 Osservanza dei termini
 
-1 Gli atti scritti vanno consegnati all’autorità o, per suo uso, alla Posta Svizzera25 o a
+1 Gli atti scritti vanno consegnati all’autorità o, per suo uso, alla Posta Svizzera30 o a
 
 una rappresentanza svizzera all’estero l’ultimo giorno del termine, al più tardi.
 2 Se l’assoggettato si rivolge tempestivamente ad un’autorità incompetente, il ter-
@@ -472,6 +460,18 @@ Restituzione di un termine
 
 La restituzione di un termine non osservato può essere concessa se, senza sua colpa,
 l’assoggettato è stato impedito di osservarlo tempestivamente. L’istanza di restituzione, motivata con la causa del ritardo, deve essere presentata entro 10 giorni da
+30
+
+Nuova espr. giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+
+7
+
+661.1
+
+Tassa d'esenzione dall'obbligo militare
+
 quello della cessazione dell’impedimento; l’istante deve compiere nello stesso termine l’atto omesso.
 Art. 27
 
@@ -484,19 +484,6 @@ l’assoggettato per un’audizione.
 
 essere invitato a fornire alla rappresentanza svizzera le informazioni chieste, ad uso
 dell’autorità di tassazione.
-
-25
-
-8
-
-Nuova espr. giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-
-661.1
-
-O
-
 Art. 28
 
 Sopralluogo, verifica contabile, perizie
@@ -507,12 +494,12 @@ un sopralluogo; essa può, a tal fine, chiedere la collaborazione delle autorit�
 2 L’assoggettato può e, a richiesta dell’autorità, deve essere presente al sopralluogo e
 
 alla verifica contabile e fornire le spiegazioni necessarie.
-3 Chiunque, in seguito a invalidità o a danno cagionato alla salute dal servizio mili-
+3 Chiunque, in seguito a notevole menomazione o a danno cagionato alla salute dal
 
-tare o civile (art. 4 cpv. 1 lett. ater o b della legge) chiede l’esenzione dalla tassa è
-tenuto, a richiesta della autorità di tassazione, a sottoporsi agli esami del medico da
-essa designato e a prosciogliere il suo proprio medico dal segreto professionale e a
-sottoporsi agli esami delle istanze cantonali AI.
+servizio militare o civile (art. 4 cpv. 1 lett. a e b della legge) chiede l’esenzione dalla
+tassa è tenuto, a richiesta dell’autorità di tassazione, a sottoporsi agli esami del
+medico da essa designato, a prosciogliere il proprio medico dal segreto professionale
+e a sottoporsi agli esami delle istanze cantonali AI.31
 Art. 29
 
 Collaborazione dell’assoggettato
@@ -530,13 +517,29 @@ Tassazione d’ufficio
 
 Se i fatti determinanti per la tassazione non possono essere sicuramente accertati, la
 tassa è stabilita d’ufficio.
-Art. 3126
+Art. 3132
 
 Motivazione della decisione di tassazione
 
 Se, per quanto riguarda le basi di calcolo, la tassazione differisce dalla dichiarazione,
 essa deve essere brevemente motivata.
+
+31
+32
+
+8
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+
+Tassa d’esenzione dall’obbligo militare. O
+
 Art. 32
+
+661.1
 
 Notificazione di comunicazioni, ingiunzioni e decisioni
 
@@ -544,28 +547,10 @@ Notificazione di comunicazioni, ingiunzioni e decisioni
 
 scritto. Se è prevista una sanzione giuridica nel caso che non venga ottemperato o
 non venga ottemperato correttamente ad un’ingiunzione, ne deve essere fatta menzione in quest’ultima.
-2 Le decisioni, anche se l’autorità le notifica in forma di lettera, devono essere desi-
-
-gnate come tali, motivate e corredate dell’indicazione del rimedio giuridico.
+2 Le decisioni, anche se l’autorità le notifica in forma di lettera, devono essere designate come tali, motivate e corredate dell’indicazione del rimedio giuridico.
 3 L’indicazione dei rimedi giuridici deve menzionare il rimedio giuridico ordinario
-
 ammissibile, l’autorità competente e il termine per interporlo; è fatta salva la prescrizione complementare dell’articolo 33 capoverso 2.
-
-26
-
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-
-9
-
-661.1
-
-Tassa militare
-
-4 Alla notificazione delle decisioni delle commissioni cantonali di ricorso si appli-
-
-cano inoltre gli articoli 34–38 e 61 capoversi 2 e 3 della legge federale del 20 dicembre 196827 sulla procedura amministrativa nonché, trattandosi del ritiro
+4 Alla notificazione delle decisioni delle commissioni cantonali di ricorso si applicano inoltre gli articoli 34–38 e 61 capoversi 2 e 3 della legge federale del 20 dicembre 196833 sulla procedura amministrativa nonché, trattandosi del ritiro
 dell’effetto sospensivo del ricorso, le disposizioni dell’articolo 55 capoversi 2 e 4
 della medesima legge.
 5 Se una notifica non è conforme a queste disposizioni, non ne deve risultare alcun
@@ -596,19 +581,38 @@ Legittimazione a proporre reclamo ed effetti del reclamo
 
 zione al suo annullamento o alla sua modificazione è legittimato a depositare un
 reclamo presso l’autorità di tassazione.
-2 Sono legittimati a proporre reclamo segnatamente:
+2 Sono legittimati a proporre reclamo:
+
+33
+34
 
 a.
 
-l’assoggettato ed i suoi eredi;
+l’assoggettato;
 
 b.
 
-il rappresentante dell’assoggettato assente all’estero.
+il suo rappresentante;
 
-3 Il reclamo ha effetto sospensivo nei confronti di tutte le persone interessate dalla
+c.
 
-decisione.
+i suoi eredi.34
+RS 172.021
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+
+9
+
+661.1
+
+Tassa d'esenzione dall'obbligo militare
+
+3 L’autorità può chiedere al rappresentante di legittimarsi mediante procura scritta
+
+dell’assoggettato.35
+4 Il reclamo ha effetto sospensivo nei confronti di tutte le persone interessate dalla
+
+decisione.36
 Art. 35
 
 Procedura di reclamo
@@ -621,17 +625,6 @@ nicazione del reclamo e impartire loro un termine per presentare conclusioni e p
 
 indizi che la decisione amministrativa impugnata non sia conforme alla legge oppure
 se una persona interessata ha presentato conclusioni e le mantiene.
-
-27
-
-10
-
-RS 172.021
-
-661.1
-
-O
-
 Art. 36
 
 Reclamo deferito alla commissione cantonale di ricorso
@@ -651,13 +644,30 @@ suoi membri hanno tutti i poteri d’inchiesta di un’autorità di tassazione.
 3 Se il ricorso non sembra manifestamente inammissibile o infondato, a tutte le
 persone interessate dalla decisione su reclamo, all’amministrazione cantonale della
 tassa e all’Amministrazione federale delle contribuzioni è data l’occasione di partecipare alla procedura e di presentare conclusioni; in pari tempo vengono riuniti tutti
-gli atti del caso.
+gli atti del caso. In caso di ricorsi contro decisioni secondo l’articolo 52 capoverso 2,
+l’Amministrazione federale delle contribuzioni non partecipa alla procedura.37
 4 La procedura di ricorso è continuata, nonostante il ritiro del ricorso, se vi sono
-
 indizi che la decisione su reclamo non sia conforme alla legge oppure se una persona
 interessata, l’amministrazione cantonale della tassa o l’Amministrazione federale
 delle contribuzioni ha presentato conclusioni e le mantiene.
+
+35
+36
+37
+
+10
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+
+Tassa d’esenzione dall’obbligo militare. O
+
 Art. 38
+
+661.1
 
 Nuova decisione su reclamo
 
@@ -671,7 +681,7 @@ riesaminare la decisione impugnata.
 
 senza oggetto per effetto della nuova decisione. L’articolo 37 capoverso 3 è applicabile se la nuova decisione si fonda su fatti notevolmente differenti o cagiona una
 situazione giuridica notevolmente differente.
-Art. 3928
+Art. 3938
 Art. 40
 
 Motivi di revisione
@@ -679,9 +689,6 @@ Motivi di revisione
 1 L’autorità di tassazione o la commissione di ricorso procede alla revisione di una
 
 decisione passata in giudicato, d’ufficio o a domanda della persona interessata, se:
-
-28
-
 a.
 
 vengono invocati fatti o presentati mezzi di prova nuovi e rilevanti;
@@ -689,16 +696,6 @@ vengono invocati fatti o presentati mezzi di prova nuovi e rilevanti;
 b.
 
 l’autorità non ha tenuto conto di fatti rilevanti risultanti dagli atti o di determinate domande;
-
-Abrogato dal n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-11
-
-661.1
-
-Tassa militare
 
 c.
 
@@ -709,10 +706,8 @@ di consultare gli atti e quello di essere sentiti.
 
 valere nel corso della procedura ordinaria, se avesse dato prova di tutta la diligenza
 che si poteva ragionevolmente esigere da lui.
-3 La revisione delle sentenze del Tribunale federale è disciplinata esclusivamente
+3 …39
 
-dagli articoli 136 e seguenti della legge federale del 6 dicembre 194329
-sull’organizzazione giudiziaria.
 Art. 41
 
 Istanza di revisione
@@ -727,7 +722,22 @@ Decisione di revisione
 
 L’autorità, se entra nel merito dell’istanza di revisione e la giudica fondata, annulla
 la decisione e ne prende una nuova.
+
+38
+
+39
+
+Abrogato dal n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+
+11
+
+661.1
 Art. 43
+
+Tassa d'esenzione dall'obbligo militare
 
 Rettificazione degli errori di calcolo o di scrittura
 
@@ -737,27 +747,6 @@ cinque anni successivi alla notifica, essere rettificati, a richiesta o d’uffi
 2 Contro la rettificazione o il rifiuto di procedervi si possono proporre gli stessi
 
 rimedi giuridici come contro le decisioni.
-
-29
-
-12
-
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n.
-3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n.
-6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2,
-2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3
-1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
-Tribunale federale (RS 173.110).
-
-661.1
-
-O
 
 Sezione 6: Esazione della tassa
 Art. 44
@@ -772,24 +761,21 @@ Importo minimo
 1 Le tasse inferiori ai 10 franchi non sono riscosse.
 2 I rimborsi sono effettuati indipendentemente dall’entità della somma.
 
-Art. 46
+Art. 4640
 
 Pagamenti parziali
 
-Se un pagamento non consente l’estinzione di tutte le pretese esigibili a titolo di
-tassa, emolumenti, spese e multe, esso è computato in primo luogo sull’arretrato più
-vecchio non prescritto, nella misura in cui non venga effettuato per pagare il debito
-fiscale di un determinato anno di assoggettamento. Negli arretrati di un anno si
-estinguono in primo luogo gli emolumenti, le spese e le multe, in secondo luogo la
-tassa.
-Art. 4730
+Un pagamento che non consente l’estinzione di tutte le pretese esigibili a titolo di
+tassa, emolumenti, spese e multe, e che non viene effettuato per pagare il debito
+fiscale di un determinato anno di assoggettamento, è computato in primo luogo
+sull’arretrato più vecchio non prescritto. Negli arretrati di un anno si estinguono in
+primo luogo gli emolumenti, le spese e le multe, in secondo luogo la tassa e gli
+interessi.
+Art. 4741
 
 Diffida
 
-1 La prima diffida è esente da emolumenti.
-2 Per la seconda diffida il diritto cantonale può prevedere la riscossione di un emo-
-
-lumento massimo di 50 franchi.
+La diffida è esente da emolumenti.
 Art. 48
 
 Esecuzione
@@ -801,55 +787,48 @@ zione può essere promossa senza diffida preliminare.
 
 Svizzera, le amministrazioni cantonali della tassa promuovono l’esecuzione per
 debiti o l’esecuzione su sequestro conformemente agli articoli 50 capoverso 2 o 52 e
-271 e seguenti della legge federale dell’11 aprile 188931 sulla esecuzione e sul
+271 e seguenti della legge federale dell’11 aprile 188942 sulla esecuzione e sul
 fallimento.
-3 Le spese dell’esecuzione sono a carico dell’assoggettato.
+40
+41
+42
 
-Art. 49
+12
 
-Blocco del passaporto e di documenti da parte delle autorità
-in Svizzera
-
-1 Se a un assoggettato che desidera partire per l’estero si deve ricusare il rilascio o il
-
-rinnovo del passaporto, l’amministrazione della tassa impartisce le istruzioni necessarie all’ufficio passaporti competente in Svizzera.
-30
-
-31
-
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 RS 281.1
 
-13
+Tassa d’esenzione dall’obbligo militare. O
 
 661.1
 
-Tassa militare
+3 Le spese dell’esecuzione sono a carico dell’assoggettato.
 
-2 Queste istruzioni possono essere date soltanto se almeno una delle condizioni
-
-seguenti è soddisfatta:
+Art. 4943
+A un assoggettato si può rifiutare il rilascio del passaporto alle seguenti condizioni:
 a.
 
 l’assoggettato deve una tassa passata in giudicato ed esigibile;
 
 b.
 
-l’assoggettato deve, in virtù dell’articolo 25 capoverso 3 della legge, una tassa stabilita;
+l’assoggettato deve, in virtù dell’articolo 25 capoverso 3 della legge, una
+tassa stabilita;
 
 c.
 
-la tassa è stata oggetto di una domanda di garanzia conformemente
-all’articolo 36 capoverso 1 lettera a della legge.
+la tassa è stata oggetto di una domanda di garanzia conformemente all’articolo 36 capoverso 1 lettera a della legge.
 
-3 Il passaporto o gli altri documenti d’identità possono essere recapitati agli assenti
+2 Se viene soddisfatto almeno uno dei presupposti secondo il capoverso 1, l’amministrazione cantonale della tassa presenta domanda di blocco dei documenti alla
+competente autorità giudiziaria cantonale.
+3 Il passaporto o gli altri documenti d’identità possono essere recapitati agli assog-
 
-dalla Svizzera soltanto per il tramite della rappresentanza svizzera competente. Le
-autorità cantonali possono tuttavia, nei limiti delle disposizioni relative, rilasciare il
-documento d’identità al richiedente o al suo rappresentante in Svizzera se, dopo aver
-assunto informazioni presso la competente amministrazione della tassa si sono assicurate che l’interessato non è debitore di alcuna tassa secondo il capoverso 2 lettere a e b e che nessuna garanzia gli è stata chiesta.
+gettati all’obbligo militare assenti dalla Svizzera soltanto per il tramite della rappresentanza svizzera competente. Le autorità cantonali possono tuttavia, nei limiti delle
+disposizioni relative, rilasciare il documento d’identità al richiedente o al suo rappresentante in Svizzera se, dopo aver assunto informazioni presso la competente amministrazione della tassa si sono assicurate che l’interessato non è debitore di alcuna
+tassa secondo il capoverso 1 lettere a e b e che nessuna garanzia gli è stata chiesta.
 Art. 50
 
 Blocco del congedo per l’estero da parte delle autorità in Svizzera
@@ -859,14 +838,11 @@ Blocco del congedo per l’estero da parte delle autorità in Svizzera
 secondo le prescrizioni militari o del servizio civile, l’autorità competente per il
 rilascio del congedo si assicura che non sia dovuta alcuna tassa.
 2 Il rilascio del congedo per l’estero è, di regola, differito quando l’assoggettato è in
-
-ritardo col pagamento di tasse dovute in base all’articolo 49 capoverso 2 lettere a e b
-o che sono state oggetto di una domanda di garanzia secondo l’articolo 36 capoverso
-1 lettera a della legge.
-3 Se l’assoggettato omette intenzionalmente di pagare la tassa o si mostra a più ripre-
-
-se negligente nei suoi obblighi concernenti la tassa, il congedo per l’estero gli è
+ritardo col pagamento di tasse dovute in base all’articolo 49 capoverso 2 lettere a e
+b44 o che sono state oggetto di una domanda di garanzia secondo l’articolo 36 capoverso 1 lettera a della legge.
+3 Se l’assoggettato omette intenzionalmente di pagare la tassa o si mostra a più riprese negligente nei suoi obblighi concernenti la tassa, il congedo per l’estero gli è
 ricusato.
+
 Art. 51
 
 Richiesta di garanzia, sequestro in generale
@@ -874,25 +850,25 @@ Richiesta di garanzia, sequestro in generale
 1 Spetta all’amministrazione cantonale della tassa chiedere le garanzie, a meno che
 
 la competenza non sia delegata a un’altra autorità centrale designata dal Cantone.
-2 Le garanzie devono essere costituite da garanzie reali, da fideiussioni o da assicu-
-
-razioni di fideiussioni. L’autorità che chiede le garanzie decide se quelle offerte o
+2 Le garanzie devono essere costituite da garanzie reali, da fideiussioni o da assicurazioni di fideiussioni. L’autorità che chiede le garanzie decide se quelle offerte o
 fornite sono sufficienti e statuisce sulla liberazione delle stesse.
-3 ...32
-4 Se il sequestro è fatto per una tassa non ancora stabilita con una decisione passata
 
-in giudicato, l’autorità deve chiedere l’esecuzione nei 10 giorni dopo che la tassazione ha acquistato valore di cosa giudicata.
+43
+44
 
-32
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+Vedi oggi: art 49 cpv. 1 lett. a e b.
 
-14
-
-Abrogato dal n. IV 15 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+13
 
 661.1
 
-O
+Tassa d'esenzione dall'obbligo militare
+
+3 …45
+4 Se il sequestro è fatto per una tassa non ancora stabilita con una decisione passata
+in giudicato, l’autorità deve chiedere l’esecuzione nei 10 giorni dopo che la tassazione ha acquistato valore di cosa giudicata.
 
 Art. 52
 
@@ -901,7 +877,9 @@ Dilazione e condono
 1 L’autorità di esazione è competente per concedere la dilazione del pagamento e i
 
 pagamenti rateali.
-2 L’autorità cantonale competente statuisce sulle istanze di condono.
+2 L’autorità cantonale competente statuisce sulle istanze di condono. Un tribunale
+
+cantonale superiore statuisce sui ricorsi come istanza unica.46
 3 Le disposizioni relative ai diritti e doveri in materia di procedura di tassazione si
 
 applicano per analogia.
@@ -910,58 +888,56 @@ applicano per analogia.
 stata concessa.
 Art. 53
 
-Attestazione e versamento della tassa33
+Attestazione e versamento della tassa47
 
 1 L’autorità cantonale incaricata dell’amministrazione della tassa è responsabile per
 
 l’attestazione relativa al pagamento della tassa nonché delle multe, degli emolumenti
-e delle spese dell’assoggettato.34
+e delle spese dell’assoggettato.48
 2 Le tasse incassate da un’autorità per conto dell’autorità di esazione sono trasmesse
-
 a quest’ultima senza indugio.
 
 Sezione 7: Rimborso della tassa per ricupero del servizio
 Art. 54
 1 Le prescrizioni militari o del servizio civile sono determinanti per giudicare se il
 
-servizio militare o civile non effettuato può essere sostituito, se il servizio di sostituzione è da considerarsi assolto e a quale servizio militare o civile non prestato esso
-deve essere computato.
+totale obbligatorio dei giorni di servizio è stato raggiunto.49
 2 L’amministrazione cantonale della tassa deve concedere il rimborso della tassa
 
 anche se non è stato chiesto, non appena prende atto del sorgere del diritto al rimborso. Il rimborso d’ufficio è effettuato in base agli annunci del sistema di gestione
-del personale dell’esercito (PISA) e del sistema d’informazione del servizio civile
-(ZIVI)35.
-3 ...36
+45
+46
+47
 
-33
+48
 
-34
+49
 
-35
-36
+14
 
+Abrogato dal n. IV 15 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
-Nuovo testo del secondo per. giusta il n. 5 dell’app. 3 all’O dell’ 11 set. 1996 sul servizio
-civile, in vigore dal 1° gen. 1997 (RS 824.01).
-Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004
-(RU 2003 3715).
+(RU 2003 3715). Questa mod. s’applica per la prima volta all’anno
+d’assoggettamento 2004.
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 
-15
+Tassa d’esenzione dall’obbligo militare. O
 
 661.1
 
-Tassa militare
+del personale dell’esercito (PISA) e del sistema d’informazione del servizio civile
+(ZIVI)50.
+3 …51
+4 Le tasse pagate in valuta estera sono rimborsate in franchi svizzeri e per l’importo
 
-4 Se tasse pagate in valuta estera devono essere rimborsate agli assoggettati agli
-
-obblighi militari che si sono di nuovo annunciati in Svizzera conformemente alle
-prescrizioni militari o del servizio civile, viene rimborsato l’ammontare in valuta
-svizzera accreditato a suo tempo al Cantone competente.
+accreditato a suo tempo al Cantone competente.52
 
 Sezione 8: Procedimento penale
 Art. 55
@@ -975,43 +951,55 @@ sulle basi di calcolo della tassa vincola le autorità penali.
 
 mento penale sono differite sino a quando non vi sia una decisione passata in giudicato che statuisca sull’obbligo di assoggettamento e sulle basi di calcolo della tassa.
 3 I Cantoni provvedono affinché vengano perseguite e giudicate anche le infrazioni
-
 commesse dagli assoggettati assenti dalla Svizzera ai quali non può essere intimata
 una citazione o non vi ottemperano. Se mancano prescrizioni in materia, si applicano
-per analogia gli articoli 32 e 148 della legge federale del 15 giugno 193437 sulla
+per analogia gli articoli 32 e 148 della legge federale del 15 giugno 193453 sulla
 procedura penale.
-Art. 56
+
+Art. 5654
 
 Esazione delle multe
 
-Gli articoli 32, 34, 37 e 38 della legge e gli articoli 44, 46, 48, 52 e 53 della presente
-ordinanza si applicano per analogia all’esazione delle multe irrogate dalle autorità
-amministrative.
+Gli articoli 32b, 34, 37 e 38 della legge e gli articoli 44, 46, 48, 52 e 53 della presente ordinanza si applicano per analogia all’esazione delle multe irrogate dalle
+autorità amministrative.
 
-Sezione 9: Regolamento dei conti con la Confederazione
-Art. 5738
-1 Entro il 10 gennaio, ogni Cantone invia all’Amministrazione federale delle contri-
+50
+51
+52
+53
 
-buzioni, servendosi del modulo «Distinta generale», un rendiconto per l’anno civile
-trascorso. Il Cantone allega alla distinta generale i giustificativi relativi alle tasse che
-ha rimborsato; dai giustificativi devono risultare le generalità e l’indirizzo dei destinatari, il motivo e l’ammontare del rimborso.
-2 Il Cantone dispone delle tasse di diffida, delle indennità per le spese che ha soppor-
+54
 
-tato e di tutte le entrate provenienti dalle multe.
+Nuovo testo del secondo per. giusta il n. 5 dell’appendice 3 all’O dell’11 set. 1996
+sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 2685).
+Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004
+(RU 2003 3715).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
+[CS 3 286; RU 1971 777 n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
+1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n.
+II 3 2725 n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004
+1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
+4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3. RU 2010 1881]. Vedi ora il codice di
+procedura penale del 5 ott. 2007 (RS 312.0).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 
-37
-38
-
-16
-
-RS 312.0
-Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3715). Questa modifica s’applica per la prima volta all’anno d’assoggettamento
-2004.
+15
 
 661.1
 
-O
+Tassa d'esenzione dall'obbligo militare
+
+Sezione 9: Regolamento dei conti con la Confederazione
+Art. 5755
+1 Entro il 10 gennaio, ogni Cantone invia all’Amministrazione federale delle contri-
+
+buzioni, servendosi del modulo «Distinta generale», un rendiconto per l’anno civile
+trascorso. Il Cantone allega alla distinta generale il rapporto annuale e i giustificativi
+relativi alle tasse che ha rimborsato; dai giustificativi devono risultare le generalità e
+l’indirizzo dei destinatari, il motivo e l’ammontare del rimborso.
+2 Il Cantone dispone degli emolumenti, delle indennità per le spese che ha sopportato e di tutte le entrate provenienti dalle multe.
 
 Sezione 10: Disposizioni finali
 Art. 58
@@ -1019,7 +1007,7 @@ Art. 58
 Diritto previgente: abrogazione
 
 L’ordinanza d’esecuzione della legge federale sulla tassa d’esenzione dal servizio
-militare, del 20 dicembre 197139, è abrogata.
+militare, del 20 dicembre 197156, è abrogata.
 Art. 59
 
 Entrata in vigore
@@ -1027,14 +1015,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1966 ed è applicabile per la
 prima volta all’anno di assoggettamento 1995.
 
-39
+55
+56
 
+16
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5259).
 [RU 1972 6, 1979 1740, 1983 1649, 1992 1337]
-
-17
-
-661.1
-
-18
-
-Tassa militare

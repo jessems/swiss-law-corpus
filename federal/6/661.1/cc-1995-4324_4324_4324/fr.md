@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Ordonnance du 30 août 1995 sur la taxe d'exemption de l'obligation de servir (OTEO)"
 short: "OTEO"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la taxe d’exemption de l’obligation de servir
 661.1
 
 (OTEO)1
-du 30 août 1995 (Etat le 1er janvier 2008)
+du 30 août 1995 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 23, al. 2, 24, al. 3, 35, al. 2, et 47, al. 1 et 3, de la loi fédérale
@@ -31,7 +31,7 @@ Art. 1
 
 Exonération de la taxe en raison d’un handicap majeur
 
-1 ...4
+1 …4
 2 Pour être exonéré de la taxe au sens de l’art. 4, al. 1, let. abis, de la loi, celui qui
 
 perçoit une rente ou une allocation pour impotent de l’assurance-accidents obligatoire doit présenter le même degré d’invalidité ou d’impotence que celui qui donne
@@ -57,17 +57,18 @@ taire ou le service civil n’est exonéré de la taxe que pour la durée de sa 
 RO 1995 4324
 1
 Nouvelle teneur selon le ch. 5 de l’appendice 3 de l’O du 11 sept. 1996 sur le service
-civil, en vigueur depuis le 1er janv. 1997 (RS 824.01).
+civil, en vigueur depuis le 1er janv. 1997 (RO 1996 2685).
 2
 RS 661
 3
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3715).
 4
-Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 2003 3715).
+Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004
+(RO 2003 3715).
 5
 Nouvelle expression selon le ch. 5 de l’appendice 3 de l’O du 11 sept. 1996 sur le service
-civil, en vigueur depuis le 1er janv. 1997 (RS 824.01). Il a été tenu compte de cette
+civil, en vigueur depuis le 1er janv. 1997 (RO 1996 2685). Il a été tenu compte de cette
 modification dans tout le présent texte.
 
 1
@@ -130,38 +131,32 @@ protection de la population et sur la protection civile13.
 2
 
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 RS 510.10
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 RS 510.10
 RS 513.11
 Introduit par le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 RS 520.1
 
-661.1
-
-Ordonnance
+Taxe d’exemption de l’obligation de servir. O
 
 Section 2
+
+661.1
 
 Revenu soumis à la taxe
 
 Art. 614
-Art. 7
-
-Déduction sociale
-
-Le Département fédéral des finances adapte régulièrement la déduction prévue pour
-les assujettis à l’art. 12, al. 1, let. a, de la loi, conformément aux principes valables
-en matière de renchérissement pour l’impôt fédéral direct.
+Art. 715
 Art. 8
 
 Période de calcul
@@ -176,13 +171,13 @@ nal perçu pour l’année d’assujettissement.
 3 Si l’on ne peut appliquer ni l’al. 1 ni l’al. 2, le revenu de l’année d’assujettissement
 
 constitue la base de calcul.
-Art. 915
-Art. 1016
+Art. 916
+Art. 1017
 
 Revenus extraordinaires
 
 Les bénéfices en capital définis à l’art. 18, al. 2, de la loi fédérale du 14 décembre
-1990 sur l’impôt fédéral direct (LIFD)17, les versements de capitaux remplaçant des
+1990 sur l’impôt fédéral direct (LIFD)18, les versements de capitaux remplaçant des
 prestations périodiques, les gains de loterie et d’autres institutions semblables, les
 indemnités obtenues lors de la cessation d’une activité ou de la renonciation à celleci, ou lors de la renonciation à l’exercice d’un droit, sont soumis à la taxe même si,
 en vertu de l’art. 47 LIFD, ils ont été frappés d’un impôt annuel spécial durant
@@ -202,15 +197,19 @@ fédéral des finances.
 14
 15
 16
-
 17
 
+18
+
+Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004
+(RO 2003 3715).
+Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er janv. 2010
+(RO 2009 5259).
 Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 2003 3715).
-Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 2003 3715).
-Cette modification s’applique pour la première fois à l’année d’assujettissement 2004.
+Cette mod. s’applique pour la première fois à l’année d’assujettissement 2004.
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 RS 642.11
 
 3
@@ -233,15 +232,14 @@ a.
 ordonner, dans les cas d’espèce, des mesures d’enquête et faire usage des
 pouvoirs d’enquête d’une autorité de taxation;
 
-b.18 former recours devant le Tribunal fédéral et introduire des demandes en
-révision et en rectification.
-3 Les données personnelles et les équipements utilisés pour les établir telles que les
+b.19 former recours devant le Tribunal fédéral et introduire des demandes en révision et en rectification.
+3 Les données personnelles et les équipements utilisés pour les établir, telles que les
 
-supports de données, les programmes informatiques et la documentation y relative
+supports de données, les programmes informatiques et la documentation y afférente,
 sont à protéger de toute manipulation, modification ou destruction non autorisée
 ainsi que du vol. L’Administration fédérale des contributions peut émettre des instructions sur les exigences en matière de sécurité des données et elle veille à les
-coordonner conformément aux recommandations de l’Office fédéral de l’informatique. Elle consulte au préalable les cantons. Pour les contrôles, le l’al. 2, let. a, est
-applicable par analogie.
+coordonner conformément aux recommandations de l’Office fédéral de l’informatique. Elle consulte au préalable les cantons. Pour les contrôles, l’al. 2, let. a, est
+applicable par analogie.20
 Art. 13
 
 Administrations cantonales de la taxe d’exemption de l’obligation
@@ -260,31 +258,31 @@ Compétence des cantons en matière de perception de la taxe
 constate qu’au cours des années précédentes la perception de la taxe a été omise, il
 doit procéder sans délai et de sa propre compétence au rappel et au recouvrement de
 ces taxes.
-2 Les
 
-taxes des assujettis mis au bénéfice d’un congé pour l’étranger qui, au
-31 décembre de l’année d’assujettissement, sont domiciliés à l’étranger ou y sont
-annoncés militairement ou au service civil, sont fixées et encaissées, conformément
-à l’art. 25, al. 3 et 4, de la loi, par le canton dans lequel l’assujetti était domicilié
-avant de partir à l’étranger. L’al. 3 est réservé.
+19
 
-18
+20
 
 4
 
 Nouvelle teneur selon le ch. II 48 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+Taxe d’exemption de l’obligation de servir. O
 
 661.1
 
-Ordonnance
+2 Les taxes des assujettis mis au bénéfice d’un congé pour l’étranger qui sont domi-
 
-3 Le canton de Bâle-Ville perçoit les taxes des assujettis qui, au moment désigné à
+ciliés à l’étranger au 31 décembre de l’année d’assujettissement sont fixées et
+encaissées, conformément à l’art. 25, al. 4, de la loi, par le canton dans lequel
+l’assujetti était domicilié avant de partir à l’étranger.21
+3 …22
 
-l’art. 23, al. 3, de la loi, font partie de l’équipage des bateaux de haute mer des
-entreprises suisses de navigation ou qui sont mariniers des sociétés suisses de navigation rhénane, le canton de Saint-Gall, celles des assujettis domiciliés dans la Principauté de Liechtenstein.
-Art. 1519
+Art. 1523
 
 Assistance mutuelle
 
@@ -311,27 +309,30 @@ Registre des assujettis en Suisse
 1 L’administration cantonale de la taxe d’exemption de l’obligation de servir tient le
 
 registre de tous les assujettis annoncés aux autorités militaires et du service civil du
-canton. Elle peut confier la tenue de ce registre aux organes qui lui sont subordonnés
-et qui sont chargés directement de recouvrer la taxe.
+canton.24
 2 Le registre contient les données nécessaires à la constatation de l’assujettissement à
 
 la taxe, à la taxation et à la perception de la taxe ainsi qu’à l’établissement de
-l’exonération de la taxe.20
+l’exonération de la taxe.25
 3 Le registre comprend également les fiches des hommes astreints à l’obligation de
-servir qui sont exonérés de la taxe de façon temporaire ou durable en vertu des art. 4
-ou 19 de la loi. Sont réservées les instructions spéciales de l’Administration fédérale
-des contributions.
-4 Le registre est tenu constamment à jour et, tous les trois ans au moins, vérifié et
+servir qui, en vertu de l’art. 4 de la loi, sont exonérés de la taxe de façon temporaire
+ou durable ou qui bénéficient d’une réduction en vertu des art. 13, al. 2, ou 19, al. 1,
 
-comparé aux contrôles matricules militaires et du service civil.
+21
+22
+23
 
-19
+24
+25
 
-20
-
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5259).
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3715). Cette modification s’applique pour la première fois à l’année
 d’assujettissement 2004 (ch. II de ladite modification).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3715). Cette modification s’applique pour la première fois à l’année
 d’assujettissement 2004 (ch. II de ladite modification).
@@ -342,33 +343,32 @@ d’assujettissement 2004 (ch. II de ladite modification).
 
 Taxe d’exemption de l’obligation de servir
 
+de la loi. Sont réservées les instructions spéciales de l’Administration fédérale des
+contributions.26
+4 Le registre est tenu constamment à jour et, tous les trois ans au moins, vérifié et
+
+comparé aux contrôles militaires et du service civil.27
 5 Les fiches qui sont retirées du registre sont conservées à part pendant au moins dix
 
 ans après l’expiration de la dernière année de taxation.
-Art. 18
+Art. 1828
 
 Registre des assujettis absents du pays
 
 1 L’administration cantonale de la taxe d’exemption de l’obligation de servir tient le
 
 registre de tous les assujettis annoncés militairement ou au service civil dans son
-canton et qui sont absents du pays. L’al. 2 est réservé.
-2 Le registre des assujettis qui font partie de l’équipage des bateaux de haute mer des
+canton et qui sont absents du pays.
+2 Une inscription doit être radiée du registre dès que l’administration a eu connais-
 
-entreprises suisses de navigation ou qui sont mariniers des sociétés suisses de navigation rhénane est tenu par le canton de Bâle-Ville, celui des assujettis domiciliés
-dans la Principauté de Liechtenstein par le canton de Saint-Gall.
-3 L’assujetti rentré en Suisse ne peut être radié du registre des assujettis absents du
-
-pays avant que l’administration cantonale de la taxe d’exemption de l’obligation de
-servir n’ait reçu l’avis d’augmentation faisant suite à l’annonce de son arrivée en
-Suisse.
-4 L’art. 17, al. 2, 4 et 5, est applicable par analogie.21
+sance d’un retour en Suisse.
+3 L’art. 17, al. 2, 4 et 5 est applicable par analogie.
 
 Section 4
 
 Taxation
 
-Art. 1922
+Art. 1929
 
 Taxation et perception anticipée de la taxe des assujettis bénéficiant
 d’un congé pour l’étranger
@@ -388,24 +388,28 @@ son de la taxe minimale.
 est effectuée au retour de l’assujetti en Suisse sur la base d’une déclaration spéciale,
 sous réserve de l’art. 38 de la loi. La taxation prend alors en compte les revenus réalisés au cours des années d’assujettissement déterminantes.
 
-21
-
-22
+26
+27
+28
+29
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 
-661.1
-
-Ordonnance
+Taxe d’exemption de l’obligation de servir. O
 
 Art. 20
+
+661.1
 
 Conversion des revenus en monnaie étrangère
 
@@ -506,12 +510,12 @@ fiscales.
 2 L’assujetti peut et, à la demande de l’autorité, doit assister à l’inspection locale et à
 
 l’examen des livres et fournir les explications demandées.
-3 Celui qui, en raison de son invalidité ou d’une atteinte portée à sa santé par le ser-
+3 Quiconque, en raison d’un handicap majeur ou d’une atteinte portée à sa santé par
 
-vice militaire ou le service civil (art. 4, al. 1, let. a à ater ou b, de la loi) prétend être
+le service militaire ou le service civil (art. 4, al. 1, let. a et b, de la loi) prétend être
 exonéré de la taxe est tenu, à la demande de l’autorité de taxation, de se soumettre
 aux examens de l’expert médical désigné par cette autorité, de délier son médecin du
-secret professionnel et de se soumettre aux examens des instances cantonales AI.
+secret professionnel et de se soumettre aux examens des instances cantonales AI.30
 Art. 29
 
 Concours de l’assujetti
@@ -526,19 +530,24 @@ procédure de taxation, il lui est adressé une sommation.
 
 comportement peuvent être mis à sa charge.
 
+30
+
 8
 
-661.1
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
 
-Ordonnance
+Taxe d’exemption de l’obligation de servir. O
 
 Art. 30
+
+661.1
 
 Taxation d’office
 
 Si les faits déterminants pour la taxation ne peuvent être établis sûrement, la taxe
 due est fixée d’office.
-Art. 3123
+Art. 3131
 
 Motivation de la décision de taxation
 
@@ -563,7 +572,7 @@ complémentaire de l’art. 33, al. 2, est réservée.
 4 Sont applicables, en outre, à la notification des décisions des commissions canto-
 
 nales de recours les dispositions des art. 34 à 38 et 61, al. 2 et 3, de la loi fédérale du
-20 décembre 1968 sur la procédure administrative24 ainsi que, s’agissant du retrait
+20 décembre 1968 sur la procédure administrative32 ainsi que, s’agissant du retrait
 de l’effet suspensif du recours, celles de l’art. 55, al. 2 et 4, de cette même loi.
 5 La non-conformité d’une notification à ces dispositions ne doit entraîner aucun
 
@@ -581,13 +590,13 @@ les taxations non encore passées en force.
 le fait que, conformément à l’art. 29, al. 2, de la loi, la décision passée en force reste
 valable tant que ne surviennent pas des faits nouveaux importants.
 
-23
+31
 
-24
+32
 
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
 RS 172.021
 
 9
@@ -608,19 +617,26 @@ Qualité pour agir en cas de réclamation et effets de la réclamation
 
 ce qu’elle soit annulée ou modifiée est autorisé à déposer une réclamation auprès de
 l’autorité de taxation.
-2 Ont notamment qualité pour former une réclamation:
+2 Ont qualité pour former une réclamation:
 
 a.
 
-l’assujetti ou ses héritiers;
+l’assujetti;
 
 b.
 
-le représentant de l’assujetti absent du pays.
+son représentant;
 
-3 La réclamation a un effet suspensif pour toutes les personnes touchées par la déci-
+c.
 
-sion.
+ses héritiers.33
+
+3 L’autorité peut exiger du représentant qu’il justifie de ses pouvoirs de représenta-
+
+tion en produisant une procuration écrite.34
+4 La réclamation a un effet suspensif pour toutes les personnes touchées par la déci-
+
+sion.35
 Art. 35
 
 Procédure de réclamation
@@ -650,18 +666,30 @@ Procédure de recours
 
 charger un ou plusieurs de ses membres. La commission de recours et ses membres
 ont à cet effet tous les pouvoirs de l’autorité de taxation.
+33
+34
+35
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+Taxe d’exemption de l’obligation de servir. O
+
+661.1
+
 3 Si le recours n’est pas manifestement irrecevable ni manifestement mal fondé,
 
 l’occasion sera donnée aux personnes touchées par la décision sur réclamation, à
 l’administration cantonale de la taxe d’exemption de l’obligation de servir et à
-l’Administration fédérale des contributions, de participer à la procédure et de déposer des conclusions; en même temps le dossier complet de la cause sera requis.
-
-10
-
-661.1
-
-Ordonnance
-
+l’Administration fédérale des contributions, de participer à la procédure et de déposer des conclusions; en même temps le dossier complet de la cause sera requis. En
+cas de recours concernant une décision en vertu de l’art. 52, al. 2, l’Administration
+fédérale des contributions ne participe pas à la procédure.36
 4 La procédure de recours sera poursuivie, nonobstant le retrait du recours, s’il y a
 des indices que la décision sur réclamation ne correspond pas à la loi ou si une personne touchée, l’administration cantonale de la taxe d’exemption de l’obligation de
 servir ou l’Administration fédérale des contributions a déposé des conclusions et les
@@ -682,7 +710,7 @@ recours.
 décision ne l’ait pas rendu sans objet. L’art. 37, al. 3, est applicable si la nouvelle
 décision repose sur un état de fait notablement modifié ou s’il crée une situation
 juridique sensiblement différente.
-Art. 3925
+Art. 3937
 Art. 40
 
 Motifs de révision
@@ -690,6 +718,10 @@ Motifs de révision
 1 L’autorité de taxation ou la commission de recours procède à la révision d’une
 
 décision entrée en force, d’office ou à la demande de la personne touchée par celleci:
+
+36
+37
+
 a.
 
 si des faits nouveaux importants sont allégués ou de nouveaux moyens de
@@ -705,13 +737,8 @@ c.
 si l’autorité a violé des principes essentiels de la procédure, en particulier le
 droit de consulter les pièces et celui d’être entendu.
 
-2 La révision est exclue lorsque le requérant invoque des motifs qu’il aurait pu faire
-
-valoir au cours de la procédure ordinaire s’il avait fait preuve de toute la diligence
-pouvant raisonnablement être exigée de lui.
-
-25
-
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
 Abrogé par le ch. II 48 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
@@ -722,9 +749,12 @@ Conseil fédéral à la révision totale de la procédure fédérale, avec effet
 
 Taxe d’exemption de l’obligation de servir
 
-3 La révision des arrêts du Tribunal fédéral est régie exclusivement par les art. 136 et
+2 La révision est exclue lorsque le requérant invoque des motifs qu’il aurait pu faire
 
-suivants de la loi fédérale d’organisation judiciaire du 16 décembre 194326.
+valoir au cours de la procédure ordinaire s’il avait fait preuve de toute la diligence
+pouvant raisonnablement être exigée de lui.
+3 …38
+
 Art. 41
 
 Demande en révision
@@ -761,30 +791,6 @@ Art. 44
 Compétence
 
 La taxe est recouvrée par le canton qui l’a fixée.
-
-26
-
-12
-
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
-Tribunal fédéral (RS 173.110).
-
-661.1
-
-Ordonnance
-
 Art. 45
 
 Montant minimum
@@ -792,23 +798,33 @@ Montant minimum
 1 Les taxes inférieures à 10 francs ne sont pas perçues.
 2 Les remboursements sont effectués indépendamment du montant.
 
-Art. 46
+Art. 4639
 
 Paiements partiels
 
 Si un versement ne permet pas d’éteindre toutes les prétentions exigibles en matière
 de taxes, d’émoluments, de frais et d’amendes, il est imputé d’abord sur l’arriéré le
 plus ancien non atteint par la prescription pour autant que le paiement ne soit pas
+38
+39
+
+12
+
+Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5259).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+Taxe d’exemption de l’obligation de servir. O
+
+661.1
+
 effectué en vue d’acquitter la dette fiscale d’une année d’assujettissement déterminée. De l’arriéré d’une année sont éteints en premier lieu les émoluments, les frais et
-les amendes, et en second lieu la taxe.
-Art. 4727
+les amendes, et en second lieu la taxe et les intérêts.
+Art. 4740
 
 Sommation
 
-1 La première sommation est exempte de frais.
-2 Pour la deuxième sommation, le droit cantonal peut prévoir la perception d’un
-
-émolument qu’il fixe au plus à 50 francs.
+La sommation est exempte de frais.
 Art. 48
 
 Poursuite
@@ -821,24 +837,16 @@ ouverte sans sommation préalable.
 biens en Suisse, l’administration cantonale de la taxe d’exemption de l’obligation de
 servir engage la poursuite pour dettes ou la poursuite après séquestre, conformément
 aux art. 50, al. 2, ou 52 et 271 et suivants, de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite28.
+poursuite pour dettes et la faillite41.
 3 Les frais de poursuite sont à la charge de l’assujetti.
 
-Art. 49
+Art. 4942
 
 Retenue du passeport et des papiers par les autorités en Suisse
 
-1 S’il y a lieu de refuser la délivrance ou la prolongation du passeport à un assujetti
+1 La délivrance d’un passeport à un assujetti peut être refusée dans les conditions
 
-désirant se rendre à l’étranger, l’administration de la taxe d’exemption de l’obligation de servir donne les instructions nécessaires à l’office des passeports compétent en Suisse.
-2 Ces instructions ne peuvent être données que si au moins une des conditions sui-
-
-vantes est remplie:
-
-27
-
-28
-
+suivantes:
 a.
 
 l’assujetti doit une taxe passée en force et exigible;
@@ -847,30 +855,38 @@ b.
 
 l’assujetti doit, en vertu de l’art. 25, al. 3, de la loi, une taxe fixée;
 
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
-RS 281.1
-
-13
-
-661.1
-
-Taxe d’exemption de l’obligation de servir
-
 c.
 
 la taxe a fait l’objet d’une demande de sûretés conformément à l’art. 36,
 al. 1, let. a, de la loi.
 
+2 Si au moins une des conditions en vertu de l’al. 1 est remplie, l’administration
+
+cantonale de la taxe d’exemption de l’obligation de servir adresse une demande de
+retenue des papiers à l’autorité judiciaire cantonale compétente.
 3 Le passeport ou toute autre pièce d’identité ne peut être remis à l’homme absent du
 
-pays que par l’intermédiaire de la représentation suisse compétente. L’autorité cantonale peut toutefois, dans les limites des dispositions y relatives, délivrer la pièce
-d’identité au demandeur ou à son représentant en Suisse si, selon les renseignements
-qu’elle a obtenus de l’administration de la taxe d’exemption de l’obligation de servir
-compétente, l’homme ne doit pas de taxe conformément à l’al. 2, let. a et b, et qu’il
-ne lui a pas été demandé de sûretés.
+pays que par l’intermédiaire de la représentation suisse compétente. L’autorité
+cantonale peut toutefois, dans les limites des dispositions y afférentes, délivrer la
+pièce d’identité au demandeur ou à son représentant en Suisse, si selon les renseignements qu’elle a obtenus de l’administration de la taxe d’exemption de l’obligation de servir compétente, l’homme ne doit pas de taxe conformément à l’al. 1,
+let. a et b, et qu’il ne lui a pas été demandé de sûretés.
+
+40
+41
+42
+
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+RS 281.1
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+13
+
+661.1
 Art. 50
+
+Taxe d’exemption de l’obligation de servir
 
 Refus de congé pour l’étranger opposé par les autorités en Suisse
 
@@ -880,7 +896,7 @@ selon les prescriptions militaires ou du service civil, l’autorité compétent
 l’octroi du congé s’assure qu’aucune taxe due par lui n’est impayée.
 2 L’octroi du congé pour l’étranger est en règle générale différé si l’homme doit une
 
-taxe, conformément à l’art. 49, al. 2, let. a et b, ou que celle-ci a fait l’objet d’une
+taxe, conformément à l’art. 49, al. 2, let. a et b43, ou que celle-ci a fait l’objet d’une
 demande de sûretés, conformément à l’art. 36, al. 1, let. a, de la loi.
 3 Si l’homme a omis intentionnellement de payer la taxe, ou s’il s’est montré négli-
 
@@ -898,7 +914,7 @@ autorité désignée par le canton.
 
 ties ou des assurances de cautionnement. L’autorité qui a demandé des sûretés juge
 si la garantie offerte ou fournie est suffisante et quand les sûretés doivent être libérées.
-3 ...29
+3 …44
 4 Si le séquestre a été opéré pour une taxe non encore fixée par une décision passée
 
 en force, l’autorité doit requérir la poursuite dans les dix jours après que la taxation
@@ -910,33 +926,40 @@ Sursis et remise
 1 L’autorité de recouvrement est compétente pour prolonger le délai de paiement et
 
 pour autoriser l’assujetti à s’acquitter de la taxe par acomptes.
-2 L’autorité cantonale compétente statue sur les demandes en remise.
+2 L’autorité cantonale compétente statue sur les demandes en remise. Un tribunal
 
-29
-
-14
-
-Abrogé par le ch. IV 15 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-661.1
-
-Ordonnance
-
+supérieur cantonal statue sur les recours en instance unique.45
 3 Les dispositions relatives aux droits et aux devoirs dans la procédure de taxation
 
 sont applicables par analogie.
 4 Le sursis doit être révoqué lorsque les conditions auxquelles il a été accordé ne
 
 sont plus remplies.
+
+43
+44
+45
+
+14
+
+Voir actuellement l’art. 49, al. 1, let. a et b.
+Abrogé par le ch. IV 15 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+Taxe d’exemption de l’obligation de servir. O
+
 Art. 53
 
-Attestation et transmission des taxes30
+661.1
+
+Attestation et transmission des taxes46
 
 1 L’administration cantonale de la taxe d’exemption de l’obligation de servir a pour
 
 responsabilité d’attester le paiement de la taxe, des amendes, des émoluments et des
-frais.31
+frais.47
 2 L’autorité qui a encaissé des taxes pour le compte de l’autorité de recouvrement les
 
 lui transmet sans délai.
@@ -944,44 +967,19 @@ lui transmet sans délai.
 Section 7
 Remboursement de la taxe en cas de remplacement du service
 Art. 54
-1 Les prescriptions militaires et du service civil déterminent si le service militaire ou
+1 Les prescriptions militaires et du service civil déterminent si la durée totale des
 
-le service civil non effectué peut être remplacé, si le service de remplacement a été
-accompli et sur quel service militaire ou service civil non effectué il doit donc être
-imputé.
+services obligatoires a été accomplie.48
 2 L’administration cantonale de la taxe d’exemption de l’obligation de servir doit
 
 accorder le remboursement, même s’il n’a pas été demandé, dès que l’existence du
 droit au remboursement est parvenue à sa connaissance. Le remboursement automatique a lieu sur la base des avis du système de gestion du personnel de l’armée
-(PISA) et du système d’information du service civil (ZIVI).32
-3 ...33
+(PISA) et du système d’information du service civil (ZIVI).49
+3 …50
 4 Si des taxes payées en monnaie étrangère doivent être remboursées aux hommes
 
-qui sont de nouveau annoncés en Suisse selon les prescriptions militaires ou du service civil, c’est le montant en monnaie suisse crédité au canton compétent à l’époque
-du paiement qui est remboursé.
-
-30
-31
-
-32
-
-33
-
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715).
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
-Nouvelle teneur de la phrase selon le ch. 5 de l’appendice 3 de l’O du 11 sept. 1996 sur le
-service civil, en vigueur depuis le 1er janv. 1997 (RS 824.01). Cette modification
-s’applique pour la première fois à l’année d’assujettissement de 1997.
-Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 2003 3715).
-
-15
-
-661.1
-
-Taxe d’exemption de l’obligation de servir
+qui sont de retour en Suisse, c’est le montant en monnaie suisse crédité au canton
+compétent à l’époque du paiement qui est remboursé.51
 
 Section 8
 
@@ -994,6 +992,36 @@ Autorités pénales
 1 La décision passée en force qui détermine l’assujettissement et les bases de calcul
 
 de la taxe lie les autorités pénales.
+
+46
+47
+
+48
+49
+
+50
+51
+
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3715).
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3715). Cette mod. s’applique pour la première fois à l’année d’assujettissement
+2004 (ch. II de ladite mod.).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Nouvelle teneur de la phrase selon le ch. 5 de l’appendice 3 de l’O du 11 sept. 1996 sur le
+service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 2685). Cette mod. s’applique
+pour la première fois à l’année d’assujettissement de 1997.
+Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 2003 3715).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+
+15
+
+661.1
+
+Taxe d’exemption de l’obligation de servir
+
 2 Tant que l’assujettissement et les bases de calcul de la taxe ne sont pas déterminés
 
 par une décision passée en force, le prononcé administratif ne peut être rendu et le
@@ -1002,43 +1030,30 @@ renvoi devant l’autorité chargée de la poursuite pénale ne peut avoir lieu.
 
 pays auxquels un mandat de comparution ne peut être notifié ou qui n’y donnent pas
 suite puissent être aussi poursuivis et jugés. A défaut de prescriptions à cet effet, les
-art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale34 sont applicables par analogie.
-Art. 56
+art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale52 sont applicables par analogie.
+Art. 5653
 
 Recouvrement des amendes
 
-Les art. 32, 34, 37 et 38 de la loi, et les art. 44, 46, 48, 52 et 53 de la présente ordonnance, sont applicables par analogie au recouvrement des amendes prononcées par
-les autorités administratives.
+Les art. 32b, 34, 37 et 38 de la loi et les art. 44, 46, 48, 52 et 53 de la présente
+ordonnance sont applicables par analogie au recouvrement des amendes prononcées
+par les autorités administratives.
 
 Section 9
 
 Décompte avec la Confédération
 
-Art. 5735
+Art. 5754
 1 Chaque canton remet à l’Administration fédérale des contributions un relevé des
 
-comptes de l’année civile écoulée, jusqu’au 10 janvier inclus de l’année en cours, à
-l’aide du formulaire «état sommaire». Il joint à ce formulaire les pièces justificatives
-qui se rapportent aux taxes qu’il a remboursées et sur lesquelles figurent le nom et
-l’adresse des destinataires ainsi que le motif et le montant du remboursement.
-2 Le canton dispose des émoluments perçus pour les sommations, des dédommage-
+comptes de l’année civile écoulée, au plus tard le 10 janvier inclus de l’année en
+cours, à l’aide du formulaire «état sommaire». Il joint à ce formulaire le rapport
+annuel et les pièces justificatives qui se rapportent aux taxes qu’il a remboursées et
+sur lesquelles figurent le nom et l’adresse des destinataires ainsi que le motif et le
+montant du remboursement.
+2 Le canton dispose des émoluments, des dédommagements pour les frais qu’il a
 
-ments pour les frais qu’il a supportés ainsi que de toutes les recettes provenant
-d’amendes.
-
-34
-35
-
-16
-
-RS 312.0
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3715). Cette modification s’applique pour la première fois à l’année
-d’assujettissement 2004 (ch. II de ladite modification).
-
-661.1
-
-Ordonnance
+supportés ainsi que de toutes les recettes provenant d’amendes.
 
 Section 10
 
@@ -1048,18 +1063,39 @@ Art. 58
 
 Abrogation du droit en vigueur
 
-Le règlement du 20 décembre 197136 sur la taxe d’exemption du service militaire est
+Le règlement du 20 décembre 1971 sur la taxe d’exemption du service militaire55 est
 abrogé.
+52
+
+53
+54
+55
+
+16
+
+[RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
+1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7,
+2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2
+3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
+annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3,
+2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de
+procédure pénale suisse du 5 oct. 2007 (RS 312.0).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5259).
+[RO 1972 6, 1979 1740, 1983 1649, 1992 1337]
+
+Taxe d’exemption de l’obligation de servir. O
+
 Art. 59
+
+661.1
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996; elle est applicable, pour
 la première fois, à l’année d’assujettissement 1995.
-
-36
-
-[RO 1972 6, 1979 1740, 1983 1649, 1992 1337]
 
 17
 
