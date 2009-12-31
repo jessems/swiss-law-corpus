@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/102034/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -227,8 +227,8 @@ Art. 8h [Eingefügt am 17. 10. 2007]
 Krankenkassenprämien
 Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen
 Krankenpflegeversicherung, welche den Betrag der Prämienverbilligung gemäss Artikel 11 der kantonalen
-Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [Eingefügt am 17. 10. 2007] ) übersteigen,
-nicht als anrechenbarer Aufwand mit einzubeziehen.
+Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [BSG 842.111.1]) übersteigen, nicht als
+anrechenbarer Aufwand mit einzubeziehen.
 Art. 9
 Einkommenspfändung
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
@@ -240,54 +240,12 @@ Schuldentilgung
 
 getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden
 kann.
-Art. 11 [Fassung vom 4. 6. 2008]
+Art. 11 [Fassung vom 14. 10. 2009]
 Personen des Asylbereichs
-1 Die Bemessung der wirtschaftlichen Hilfe für Asylsuchende, Schutzbedürftige ohne
-
-Aufenthaltsbewilligung sowie vorläufig Aufgenommene, die sich seit weniger als sieben Jahren in der
-Schweiz aufhalten, erfolgt nach den Vorschriften, die von der Polizei- und Militärdirektion erlassen werden.
-2 Bei vorläufig Aufgenommenen, die nicht gleichzeitig in die Schweiz eingereist sind, aber gemeinsam als
-
-Unterstützungseinheit wirtschaftliche Hilfe erhalten, berechnet sich die Frist von sieben Jahren gemäss
-Absatz 1 nach der Aufenthaltsdauer derjenigen Person, die sich am längsten in der Schweiz aufhält.
-3 Die Vorschriften nach Absatz 1 gelten auch für die wirtschaftliche Hilfe an vorläufig Aufgenommene, die
-
-nach Ablauf von sieben Jahren Aufenthalt in der Schweiz offensichtlich nicht integriert sind. Als nicht
-integriert gelten Personen, die
-a
-
-sich weigern, an geeigneten Integrationsmassnahmen teilzunehmen,
-
-b
-
-eine zumutbare Arbeit ablehnen,
-
-c
-
-mit den für ihre Betreuung zuständigen Stellen und Behörden nicht zusammenarbeiten,
-
-d
-
-während ihres Aufenthalts in der Schweiz eine schwere Straftat begangen haben, für die sie zu
-einer unbedingten Freiheitsstrafe verurteilt worden sind,
-
-e
-
-während ihres Aufenthalts in der Schweiz erheblich oder wiederholt gegen die öffentliche
-Sicherheit und Ordnung verstossen haben oder diese gefährden.
-
-4 Das zuständige Organ des sozialhilfepflichtigen Gemeinwesens erlässt gegenüber den Betroffenen,
-
-gestützt auf die Angaben der die betreffenden Personen bisher betreuenden Stelle, eine Verfügung über
-den Ausschluss von der Bemessung der wirtschaftlichen Hilfe nach Artikel 8 ff. und überprüft diese bei
-Änderung der Verhältnisse oder auf Gesuch der betroffenen Person hin.
-5 Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die
-
+Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die
 sich länger als seit sieben Jahren in der Schweiz aufhalten, an eine andere öffentliche oder private
 Trägerschaft überträgt, kommen die Artikel 34 ff. über den Einbezug von Besoldungs- und
-Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung. Diese Regelung gilt auch für den
-Vollzug der Sozialhilfe für Personen gemäss Absatz 3.
-
+Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung.
 Art. 11a [Eingefügt am 20. 10. 2004]
 Berechnung der Rückerstattung
 1 Bei der Berechnung der Rückerstattung ist bei Personen mit Kindern, denen wirtschaftliche Hilfe als
@@ -312,6 +270,7 @@ Anstalt, in einem Heim oder in einem Spital begründet keinen neuen Aufenthalt.
 
 Massnahmenvollzugsanstalt keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG.
 Art. 13
+
 Vollzug ZUG
 1. Unterstützung
 Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG [BSG 860.1] gilt als Unterstützung im Sinne des ZUG.
@@ -347,7 +306,6 @@ Art. 17
 2 Die betroffenen Gemeinwesen sind gegenseitig zur Auskunft verpflichtet, soweit dies zur
 
 Geltendmachung und Festsetzung des Kostenersatzes erforderlich ist.
-
 Art. 18
 3. Rücktritt
 1 Der Rücktritt von der burgerlichen Sozialhilfe erfolgt durch Abgabe einer entsprechenden Erklärung an
@@ -371,6 +329,7 @@ Burgergutsbeiträge
 2 Die Bemessungsperiode umfasst jeweils das dritte bis und mit dem sechsten Jahr vor Beginn der
 
 Beitragsperiode.
+
 Art. 21 [Fassung vom 21. 9. 2005]
 2. Höhe der Beiträge
 1 Massgebend für die Festsetzung der Beiträge sind das durchschnittliche steuerbare Einkommen und
@@ -407,7 +366,6 @@ Uneinbringlichkeit (Bezugsverordnung, BEZV [BSG 661.733]).
 jeweils ein Jahr von der Beitragspflicht befreien.
 3. Leistungsangebote der institutionellen Sozialhilfe (Art. 58 bis 77 SHG)
 3.1 Leistungserbringer
-
 Art. 24
 Die Zulassung und Beaufsichtigung der Leistungserbringer gemäss Artikel 65f. SHG [BSG 860.1] richtet
 sich nach den Bestimmungen der Verordnung vom 18. September 1996 über die Betreuung und Pflege
@@ -430,6 +388,7 @@ Ausgabenbefugnisse
 
 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV [BSG
 621.1]) übertragenen Ausgabenbefugnisse.
+
 3 Sie bewilligt die Betriebsbeiträge des Kantons.
 4 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen
 
@@ -474,7 +433,6 @@ Tarife
 2 Die GEF wird zum Erlass von Tarifvorschriften ermächtigt.
 
 Art. 30
-
 Rechnungsführung
 1 Die Leistungserbringer haben nach einheitlichen Vorschriften Rechnung zu führen.
 2 Die GEF wird zum Erlass entsprechender Vorschriften ermächtigt.
@@ -497,6 +455,7 @@ SHG.
 3 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 
 Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46 Absatz 4 SHG,
+
 abzüglich allfälliger Kostenvergütungen Dritter.
 4.2 Aufwand der Gemeinden
 Art. 33
@@ -554,7 +513,6 @@ Lastenausgleich ausgeschlossen.
 Lastenausgleich, welche zur Vergütung von Kosten institutioneller Leistungsangebote gewährt werden
 (Art. 32 Abs. 1 Bst. d SHG).
 Art. 33a [Eingefügt am 20. 10. 2004]
-
 Bestattungskosten
 Bestattungskosten gelten nicht als wirtschaftliche Hilfe und sind nicht lastenausgleichsberechtigt.
 Art. 34
@@ -563,9 +521,10 @@ Besoldungs- und Weiterbildungsaufwendungen
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 177 000 Franken. Für das Fachpersonal in
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 178 300 Franken [Fassung vom 27. 4. 2010] .
 
-berufsbegleitender Ausbildung wird die Pauschale um 22 000 Franken gekürzt. [Fassung vom 4. 3. 2009]
+Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 200 Franken [Fassung
+vom 18. 1. 2010] gekürzt.
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
@@ -578,6 +537,7 @@ sowie die Besoldungsaufwendungen für das dem Fachpersonal zugeordnete Administr
 Fachpersonals lastenausgleichsberechtigt.
 Art. 35
 Praktikantinnen und Praktikanten
+
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
 Art. 36
@@ -622,7 +582,6 @@ Bedarfsbeurteilung notwendigen Angaben zu enthalten.
 3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf. Es
 
 berücksichtigt die Zahl der bearbeiteten Fälle, deren Zusammensetzung und Veränderung sowie
-
 spezifische regionale Verhältnisse.
 4 Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von 80 bis 100 Fällen pro
 
@@ -692,7 +651,6 @@ für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung.
 beteiligten Gemeinden in ihrem Gesuch um Ermächtigung eine einzige Abrechnungsstelle zu bezeichnen.
 Gemeinsame Abrechnungsstelle ist in der Regel die Sitzgemeinde der Trägerschaft des
 Leistungsangebotes. Sofern die beteiligten Gemeinden einen gemeinsamen Sozialdienst führen, kann die
-
 Abrechnung der Trägerschaft des Sozialdienstes übertragen werden, sofern die Aufgaben der beteiligten
 Organe klar geregelt sind.
 Art. 43
@@ -713,6 +671,7 @@ Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgen�
 2 Das SOA kann von den Gemeinden Budgets der Sozialhilfeaufwendungen und Halbjahresabschlüsse
 
 einfordern.
+
 3 Das SOA stellt den Gemeinden die nötigen Erhebungsbogen unentgeltlich zur Verfügung.
 4 Sozialhilfeaufwendungen von Gemeinden, welche ihre statistischen Angaben trotz Mahnung nicht
 
@@ -754,7 +713,6 @@ Ecole d'études sociales et pédagogiques Lausanne gemäss Ziffer 4 der Leistung
 Kanton Bern vom 8./12. November 1999 bzw. gemäss Convention pour l'exploitation de l'Ecole d'études
 sociales et pédagogiques Lausanne mit dem Kanton Bern vom 1. Juli 1972 mit Nachtrag vom 7./27.
 Januar 1997.
-
 Art. 48
 Änderung eines Erlasses
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die Kantonale Sprachheilschule
@@ -769,6 +727,7 @@ Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 Bedürftiger (ZUG-Verordnung, ZUGV),
 3. Verordnung vom 20. September 2000 über die Bemessung der fürsorgerechtlichen
 Unterstützung (Bemessungsverordnung, BemV),
+
 4. Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur
 Lastenverteilung,
 5. Verordnung vom 23. Mai 1958 über die Hilfsstellen für kriegsgeschädigte Auslandschweizer und
@@ -802,7 +761,6 @@ wirtschaftliche Hilfe bezogen haben, und setzen die Leistungen aufgrund der neue
 bis spätestens 30. Juni 2006 neu fest.
 2. Die erste Festsetzung der Burgergutsbeiträge nach neuem Recht erfolgt für die Periode 2007 bis
 2010 auf Grund der Bemessungsperiode 2001 bis 2004.
-
 3. Im Jahr 2006 werden die Burgergutsbeiträge noch nach den gemäss Artikel 22 der bisherigen
 Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 15.1.2007 V
@@ -819,6 +777,7 @@ BAG 08–68, in Kraft am 1. 7. 2008
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die sich seit mehr als sieben Jahren
 in der Schweiz aufhalten, von der Bemessung nach den Richtlinien gemäss Artikel 11 Absatz 1 zur
 ordentlichen Bemessung nach Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
+
 a
 
 bis spätestens 31. Dezember 2008 für vorläufig Aufgenommene, die bis am 31. Dezember 1997
@@ -838,3 +797,9 @@ eingereist sind.
 BAG 09–31, in Kraft am 1. 1. 2009
 1.7.2009 V
 BAG 09–73, in Kraft am 1. 8. 2009
+14.10.2009 EV
+zum Ausländer- und zum Asylgesetz, BAG 09–123 (Art. 16), in Kraft am 1. 1. 2010
+18.1.2010 V
+BAG 10–18, in Kraft am 1. 1. 2010
+27.4.2010 V
+BAG 10–37, in Kraft am 1. 1. 2010
