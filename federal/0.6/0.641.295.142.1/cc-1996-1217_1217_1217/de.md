@@ -4,14 +4,15 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217"
 title: "Vereinbarung vom 28. November 1994 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend die Mehrwertsteuer im Fürstentum Liechtenstein (mit Anlagen und Briefwechsel)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1217_1217_1217-20010101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1217_1217_1217-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.641.295.142.1
+
 Originaltext
 
-0.641.295.142.1
 Vereinbarung
 zwischen der Schweizerischen Eidgenossenschaft
 und dem Fürstentum Liechtenstein zum Vertrag betreffend
@@ -19,7 +20,7 @@ die Mehrwertsteuer im Fürstentum Liechtenstein
 Abgeschlossen am 28. November 1994
 In Kraft getreten am 1. Januar 1995
 
-(Stand am 8. Juli 2003)
+(Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat
 und
@@ -48,16 +49,13 @@ Art. 2
 Anwendungsgebiet
 
 Die vom jeweiligen Vertragsstaat als Inland bezeichneten Gebiete gelten als gemeinsames Anwendungsgebiet der Mehrwertsteuer für beide Vertragsstaaten; alle übrigen Gebiete gelten als Ausland.
-
 AS 1996 1217
+1
 SR 0.641.295.142
 
 1
 
-1
-
 0.641.295.142.1
-
 Art. 3
 
 Steuern
@@ -66,7 +64,8 @@ Verbundene und gegliederte Unternehmen
 
 (1) Die Gruppenbesteuerung erfolgt nicht grenzüberschreitend.
 (2) Zweigniederlassungen und Betriebsstätten, die die Steuerpflichtigen unterhalten,
-werden für die Veranlagung und Erhebung der Mehrwertsteuer ihrem Hauptsitz zugerechnet. In begründeten Einzelfällen können die Steuerverwaltungen der beiden
+werden für die Veranlagung und Erhebung der Mehrwertsteuer ihrem Hauptsitz
+zugerechnet. In begründeten Einzelfällen können die Steuerverwaltungen der beiden
 Vertragsstaaten eine abweichende Regelung vereinbaren.
 Art. 4
 
@@ -80,8 +79,9 @@ Zuständigkeit
 (1) Die Steuer auf den Umsätzen von Steuerpflichtigen mit Sitz im Fürstentum
 Liechtenstein wird durch die Liechtensteinische Steuerverwaltung erhoben, die
 Steuer auf den Umsätzen von Steuerpflichtigen mit Sitz im übrigen Anwendungsgebiet wird durch die Eidgenössische Steuerverwaltung erhoben.
-(2) Die Steuer auf den Einfuhren von Gegenständen wird im gemeinsamen Anwendungsgebiet von der Eidgenössischen Zollverwaltung nach den in der Anlage II zu
-dieser Vereinbarung aufgeführten Vorschriften erhoben. Änderungen und Ergänzungen der Anlage II erfolgen mit Ausnahme der Zollgesetzgebung nach dem Verfahren gemäss Artikel 1 Absatz 2 des Vertrages.
+(2) Die Steuer auf den Einfuhren von Gegenständen wird im gemeinsamen Anwendungsgebiet von der Eidgenössischen Zollverwaltung nach den in der Anlage II
+zu dieser Vereinbarung aufgeführten Vorschriften erhoben. Änderungen und Ergänzungen der Anlage II erfolgen mit Ausnahme der Zollgesetzgebung nach dem
+Verfahren gemäss Artikel 1 Absatz 2 des Vertrages.
 Art. 6
 
 Verwaltungspraxis und Steuerregister
@@ -98,8 +98,8 @@ Eidgenössischen Finanzdepartement zu errichtenden Pool zugeführt.
 (2) Jeder der beiden Vertragsstaaten erhält aus dem Pool den Mehrwertsteuerertrag,
 der im jeweiligen Hoheitsgebiet erzielt wird beziehungsweise dem jeweiligen effektiven Verbrauch an Waren und Dienstleistungen innerhalb des Anwendungsgebietes
 der Mehrwertsteuer zuzurechnen ist. Die Erhebungskosten beider Vertragsstaaten
-werden rechnerisch in Vorabzug gebracht. Die Einzelheiten werden in der Anlage
-III zu dieser Vereinbarung festgelegt.
+werden rechnerisch in Vorabzug gebracht. Die Einzelheiten werden in der Anlage III
+zu dieser Vereinbarung festgelegt.
 
 2
 
@@ -115,7 +115,7 @@ Verteilung der Mehrwertsteuererträge
 dem in der Anlage III zu dieser Vereinbarung festgelegten Verteilungsmodus zwischen den beiden Vertragsstaaten aufgeteilt.
 (2) Im laufenden Rechnungsjahr werden vierteljährlich Abschlagszahlungen in der
 Höhe eines Viertels des effektiven Anteils des jeweiligen Vertragsstaates aus dem
-vorangegangenen Rechnungjahr ausgerichtet.
+vorangegangenen Rechnungsjahr ausgerichtet.
 (3) Sollten sich aus der Rückerstattung von Vorsteuern Liquiditätsengpässe ergeben, können die Vertragsstaaten Bezüge aus dem Pool anfordern. Die Einzelheiten
 werden in der Anlage III zu dieser Vereinbarung festgelegt.
 Art. 9
@@ -144,7 +144,8 @@ Datenschutz
 1) Die beiden Vertragsstaaten geben einander Daten bekannt, soweit dies für die
 Durchführung dieser Vereinbarung notwendig ist.
 (2) Die für die Durchführung dieser Vereinbarung notwendigen, von den beiden
-Vertragsstaaten übermittelten Personendaten sind unter Berücksichtigung der in beiden Vertragsstaaten geltenden Datenschutzbestimmungen zu bearbeiten und zu
+Vertragsstaaten übermittelten Personendaten sind unter Berücksichtigung der in
+beiden Vertragsstaaten geltenden Datenschutzbestimmungen zu bearbeiten und zu
 sichern.
 Dabei
 a)
@@ -159,7 +160,6 @@ gibt der eine Vertragsstaat auf Anfrage des andern Vertragsstaates Auskunft
 3
 
 0.641.295.142.1
-
 c)
 
 Steuern
@@ -190,8 +190,8 @@ Art. 12
 
 Gemischte Kommission
 
-(1) Die beiden Vertragsstaaten setzen eine Gemischte Kommission ein zur Behandlum, von Fragen, die mit der Auslegung und Anwendung des Vertrages sowie
-dieser Vereinbarung zusammenhängen.
+(1) Die beiden Vertragsstaaten setzen eine Gemischte Kommission ein zur Behandlung von Fragen, die mit der Auslegung und Anwendung des Vertrages sowie dieser
+Vereinbarung zusammenhängen.
 (2) Die Gemischte Kommission besteht aus drei schweizerischen und drei liechtensteinischen Mitgliedern, die sich von weiteren Sachverständigen begleiten lassen
 können.
 (3) Die Gemischte Kommission tritt bei Bedarf, mindestens einmal jährlich, zusammen. Jeder Delegationsvorsitzende kann die Kommission durch Ersuchen an den
@@ -203,8 +203,10 @@ Art. 13
 Schiedsgericht
 
 (1) Das Schiedsgericht wird auf Verlangen eines der beiden Vertragsstaaten von
-Fall zu Fall gebildet, indem jeder Vertragsstaat ein Mitglied bestellt und beide Mitglieder sich auf den Angehörigen eines dritten Staates als Obmann einigen, der von
-den Regierungen der beiden Vertragsstaaten zu bestellen ist. Die Mitglieder sind innerhalb von zwei Monaten, der Obmann innerhalb von drei Monaten zu bestellen,
+Fall zu Fall gebildet, indem jeder Vertragsstaat ein Mitglied bestellt und beide
+Mitglieder sich auf den Angehörigen eines dritten Staates als Obmann einigen, der
+von den Regierungen der beiden Vertragsstaaten zu bestellen ist. Die Mitglieder sind
+innerhalb von zwei Monaten, der Obmann innerhalb von drei Monaten zu bestellen,
 nachdem der eine Vertragsstaat dem andern mitgeteilt hat, dass er die Streitfrage
 einem Schiedsgericht unterbreiten will.
 4
@@ -213,16 +215,16 @@ einem Schiedsgericht unterbreiten will.
 
 Mehrwertsteuer-Vereinb. mit Liechtenstein
 
-(2) Werden die in Absatz 1 genannten Fristen nicht eingehalten, so kann in Ermangelung einer andern Vereinbarung jeder der beiden Vertragsstaaten den Präsidenten
-des Europäischen Gerichtshofes für Menschenrechte ersuchen, die erforderlichen
-Ernennungen vorzunehmen. Besitzt der Präsident die schweizerische oder liechtensteinische Staatsangehörigkeit oder ist er aus einem andern Grund verhindert, so soll
-der Vizepräsident die Ernennungen vornehmen. Besitzt auch der Vizepräsident die
-schweizerische oder liechtensteinische Staatsangehörigkeit oder ist auch er verhindert, soll das im Rang nächstfolgende Mitglied des Gerichtshofes, das weder die
-schweizerische noch die liechtensteinische Staatsangehörigkeit besitzt, die Ernennungen vornehmen.
-(3) Das Schiedsgericht entscheidet aufgrund der zwischen den beiden Vertragsstaaten bestehenden Verträge und des allgemeinen Völkerrechts mit Stimmenmehrheit. Seine Entscheidungen sind bindend. Jeder Vertragsstaat trägt die Kosten des
-von ihm bestellten Schiedsrichters; die Kosten des Obmanns sowie die sonstigen
-Kosten werden von den beiden Vertragsstaaten zu gleichen Teilen getragen. Im
-übrigen regelt das Schiedsgericht sein Verfahren selbst.
+(2) Werden die in Absatz 1 genannten Fristen nicht eingehalten, so kann in Ermangelung einer andern Vereinbarung jeder der beiden Vertragsstaaten den Präsidenten des Europäischen Gerichtshofes für Menschenrechte ersuchen, die erforderlichen Ernennungen vorzunehmen. Besitzt der Präsident die schweizerische oder
+liechtensteinische Staatsangehörigkeit oder ist er aus einem andern Grund verhindert, so soll der Vizepräsident die Ernennungen vornehmen. Besitzt auch der
+Vizepräsident die schweizerische oder liechtensteinische Staatsangehörigkeit oder
+ist auch er verhindert, soll das im Rang nächstfolgende Mitglied des Gerichtshofes,
+das weder die schweizerische noch die liechtensteinische Staatsangehörigkeit besitzt, die Ernennungen vornehmen.
+(3) Das Schiedsgericht entscheidet aufgrund der zwischen den beiden Vertragsstaaten bestehenden Verträge und des allgemeinen Völkerrechts mit Stimmenmehrheit.
+Seine Entscheidungen sind bindend. Jeder Vertragsstaat trägt die Kosten des von
+ihm bestellten Schiedsrichters; die Kosten des Obmanns sowie die sonstigen Kosten
+werden von den beiden Vertragsstaaten zu gleichen Teilen getragen. Im übrigen
+regelt das Schiedsgericht sein Verfahren selbst.
 Art. 14
 
 Inkrafttreten und Geltungsdauer
@@ -250,13 +252,15 @@ Mario Frick
 Steuern
 
 Anlage I2
-Die Artikel 1, 3 Absätze 1 und 2, Artikel 5–11, 13–15, 17, 18, 19 Absätze 1, 2 und
-4, Artikel 20, 21 Absatz 1 erster Satz, Absätze 2 und 3, Artikel 22–51, 59, 83, 90,
-93, 94, 95 Absatz 1 Satz 1 und Absatz 2, Artikel 96 des Bundesgesetzes vom 2. September 19993 über die Mehrwertsteuer einschliesslich der gestützt darauf erlassenen
-Ausführungsverordnungen.
+Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel
+15 Absätze 1, 2, 4 und 5, die Artikel 16 und 17, Artikel 18 Absätze 1 und 2 Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24
+und 26–29 sowie Absätze 3–5, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und
+Absatz 6 Buchstaben a–c, die Artikel 25–36, Artikel 37 Absätze 1, 2, 3 erster Satz, 4
+und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel 112 Absätze 1,
+2 erster Satzteil und 3, die Artikel 113–115 sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 20093 über die Mehrwertsteuer einschliesslich der gestützt
+darauf erlassenen Ausführungsverordnungen.
 Anlage II4
-Die Artikel 72–82 und 84 des Bundesgesetzes vom 2. September 19995 über die
-Mehrwertsteuer.
+Die Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 20095 über die Mehrwertsteuer.
 Anlage III
 1. Der Verteilungsmodus und die massgebenden Erhebungskosten werden nach
 Auswertung der in den ersten zwei Quartalen eingegangenen Mehrwertsteuererträge
@@ -270,11 +274,11 @@ im Verlaufe des Monats Oktober 1995 dieser Vereinbarung beigefügt.
 
 6
 
-Fassung gemäss der Änd. genehmigt von der Gemischten Kommission am 21. Jan. 2000
-und in Kraft getreten seit dem 1. Jan. 2001 (AS 2003 1907).
+Fassung gemäss der Änd. genehmigt von der Gemischten Kommission am 8. Juli 2009
+und in Kraft seit dem 1. Jan. 2010 (AS 2009 7107).
 SR 641.20
-Fassung gemäss der Änd. genehmigt von der Gemischten Kommission am 21. Jan. 2000
-und in Kraft getreten seit dem 1. Jan. 2001 (AS 2003 1907).
+Fassung gemäss der Änd. genehmigt von der Gemischten Kommission am 8. Juli 2009
+und in Kraft seit dem 1. Jan. 2010 (AS 2009 7107).
 SR 641.20
 
 0.641.295.142.1
@@ -283,12 +287,14 @@ Mehrwertsteuer-Vereinb. mit Liechtenstein
 
 Briefwechsel vom 28. November 1994
 Der Bundespräsident
-Bern. den 28. November 1994
 der Schweizerischen Eidgenossenschaft
+
+Bern. den 28. November 1994
 Herrn
 Regierungschef
 Dr. Mario Frick
 9490 Vaduz
+
 Herr Regierungschef,
 Mit Bezug auf die Vereinbarung vom 28. November 1994 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend
 die Mehrwertsteuer im Fürstentum Liechtenstein (im folgenden als Vereinbarung
@@ -302,17 +308,16 @@ Otto Stich
 7
 
 0.641.295.142.1
-
-Steuern
-
 Regierung des Fürstentums Liechtenstein
 Der Regierungschef
 
-Vaduz, den 28. November 1994
+Steuern
 
+Vaduz, den 28. November 1994
 Herrn Bundespräsident
 Otto Stich
 3003 Bern
+
 Herr Bundespräsident,
 Mit Bezug auf die Vereinbarung vom 28. November 1994 zwischen dem Fürstentum
 Liechtenstein Lind der Schweizerischen Eidgenossenschaft zum Vertrag betreffend
@@ -320,8 +325,8 @@ die Mehrwertsteuer im Fürstentum Liechtenstein (im folgenden als Vereinbarung
 bezeichnet) teile ich Ihnen folgendes mit:
 Im Rahmen der gegenseitigen Unterstützung gemäss Artikel 9 Absatz 1 der Vereinbarung übermittelt die Liechtensteinische Steuerverwaltung der Eidgenössischen
 Steuerverwaltung, zur Stellungnahme die anonymisierten Entscheidungen der Landessteuerkommission beziehungsweise der Verwaltungsbeschwerdeinstanz (VBI),
-und die Liechtensteinische Steuerverwaltung ergreift nötigenfalls die Beschwerde an
-die Verwaltungsbeschwerdeinstanz (VBI) beziehungsweise die Verwaltungsgerichtsbeschwerde an das Schweizerische Bundesgericht.
+und die Liechtensteinische Steuerverwaltung ergreift nötigenfalls die Beschwerde
+an die Verwaltungsbeschwerdeinstanz (VBI) beziehungsweise die Verwaltungsgerichtsbeschwerde an das Schweizerische Bundesgericht.
 Ich versichere Sie, Herr Bundespräsident, meiner vorzüglichen Hochachtung.
 
 Mario Frick
