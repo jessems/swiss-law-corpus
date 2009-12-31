@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101573/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/101581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -476,9 +476,9 @@ Rücksicht zu nehmen. [Fassung vom 25. 3. 2002]
 3. Reinigung von Feuerungsanlagen
 Art. 41
 Wahl- und Aufsichtsbehörde der Kaminfeger
-1 Wahl- und Aufsichtsbehörde für Kaminfegerin und Kaminfeger ist die Regierungsstatthalterin oder der
+1 Wahl- und Aufsichtsbehörde für Kaminfegerinnen und Kaminfeger ist die Gebäudeversicherung des
 
-Regierungsstatthalter.
+Kantons Bern. [Fassung vom 28. 3. 2006]
 2 Die Aufsichtsbehörde kann Kaminfegerinnen oder Kaminfeger bei wiederholten Amtspflichtverletzungen
 
 verwarnen oder ins Provisorium versetzen. Bei groben Amtspflichtverletzungen kann sie die vorzeitige
@@ -619,6 +619,9 @@ BAG 02–67, in Kraft am 1. 1. 2003
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
