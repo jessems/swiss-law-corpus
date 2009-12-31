@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108667/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -594,20 +594,19 @@ Art. 43 [Fassung vom 17. 9. 1992]
 2. Entscheid des Regierungsrates
 Der Regierungsrat entscheidet über den Umfang der Abtretungspflicht.
 D. Bestimmung der Höhe und der Art der Entschädigung
-Art. 44
+Art. 44 [Fassung vom 28. 3. 2006]
 1. Schätzungskreise
-1 Das Gebiet des Kantons Bern wird in fünf Schätzungskreise eingeteilt, für welche je eine
+1 Das Gebiet des Kantons Bern wird in fünf Kreise eingeteilt, für welche je eine
 
-Schätzungskommission als Enteignungsgericht amtet.
+Enteignungsschätzungskommission als Enteignungsgericht ernannt wird.
 
-2 Es gehören zum [Absatz 2 Fassung vom 20. 11. 2002]
+2 Die Enteignungsschätzungskreise entsprechen den Verwaltungsregionen des Kantons:
 
-1. Kreis die Amtsbezirke Frutigen, Interlaken, Konolfingen, Niedersimmental, Oberhasli,
-Obersimmental, Saanen und Thun;
-2. Kreis die Amtsbezirke Bern, Schwarzenburg und Seftigen;
-3. Kreis die Amtsbezirke Aarwangen, Burgdorf, Fraubrunnen, Signau, Trachselwald und Wangen;
-4. Kreis die Amtsbezirke Aarberg, Biel, Büren, Erlach, Laupen und Nidau;
-5. Kreis die Amtsbezirke Courtelary, Moutier und La Neuveville.
+1. Kreis die Verwaltungsregion Berner Jura;
+2. Kreis die Verwaltungsregion Seeland;
+3. Kreis die Verwaltungsregion Emmental-Oberaargau;
+4. Kreis die Verwaltungsregion Bern-Mittelland;
+5. Kreis die Verwaltungsregion Oberland.
 Art. 45
 2. Schätzungskommissionen
 a Wahl Amtsdauer und Aufsicht
@@ -642,10 +641,11 @@ bezeichnet werden.
 
 Art. 47
 c Sachliche Zuständigkeit
-1 Die Schätzungskommission entscheidet unter Vorbehalt der Appellation [Fassung vom 17. 9. 1992] an
+1 Die Enteignungsschätzungskommission [Fassung vom 28. 3. 2006] entscheidet unter Vorbehalt der
 
-das Verwaltungsgericht alle Streitigkeiten aus formeller und materieller Enteignung, sofern sie nicht
-ausdrücklich einer anderen Instanz zugewiesen oder zivilrechtlicher Art sind.
+Appellation [Fassung vom 17. 9. 1992] an das Verwaltungsgericht alle Streitigkeiten aus formeller und
+materieller Enteignung, sofern sie nicht ausdrücklich einer anderen Instanz zugewiesen oder
+zivilrechtlicher Art sind.
 2 Sie entscheidet insbesondere Streitigkeiten über:
 
 a
@@ -682,12 +682,27 @@ Anpassungsarbeiten;
 
 i
 
-Gegenstände, die der Schätzungskommission durch Vereinbarung übertragen werden, sofern die
-Gesetzgebung diese Möglichkeit vorsieht. [Fassung vom 17. 9. 1992]
+Gegenstände, die der Enteignungsschätzungskommission [Fassung vom 28. 3. 2006] durch
+Vereinbarung übertragen werden, sofern die Gesetzgebung diese Möglichkeit vorsieht. [Fassung
+vom 17. 9. 1992]
+
+3 Die Enteignungsschätzungskommission behandelt ferner [Eingefügt am 28. 3. 2006]
+
+a
+
+Lastenausgleichsklagen gegen Grundeigentümer, die einen Sondervorteil gemäss Artikel 31
+Baugesetz vom 9. Juni 1985 (BauG [BSG 721.0]) nutzen,
+
+b
+
+Baulandumlegungen gemäss Artikel 122 BauG,
+
+c
+
+Ablösungen von Dienstbarkeiten gemäss Artikel 126 BauG.
 
 Art. 48
 d Bestrittene Rechte und Vereinbarung der Zuständigkeit der Schätzungskommission
-
 1 Wird der Bestand des Rechtes, für das eine Entschädigung verlangt wird, bestritten, so wird das
 
 Verfahren eingestellt und dem Enteigner eine Frist zur Klageerhebung beim ordentlichen Richter
@@ -743,6 +758,7 @@ Beschleunigung bis zum Entscheid.
 2 Im Interesse der zuverlässigen Ermittlung des Tatbestandes kann der Präsident der
 
 Schätzungskommission das Verfahren ganz oder teilweise bis zur Vollendung des Werkes einstellen.
+
 Art. 53
 d Entscheid der Schätzungskommission
 Im Entscheid der Schätzungskommission sind die einzelnen Bestandteile der Entschädigung ziffermässig
@@ -789,37 +805,38 @@ Vermessung erteilen, wenn der Enteigner ein Interesse an der vorzeitigen Eintrag
 Entschädigung hinreichend sicherstellt. [Fassung vom 17. 9. 1992]
 Art. 57
 3. Verteilung
-1 Der Grundbuchverwalter kann die für das enteignete Grundstück oder für Grundstückteile bezahlten
+1 Das Grundbuchamt [Fassung vom 28. 3. 2006] kann die für das enteignete Grundstück oder für
 
-Entschädigungen, Minderwertsentschädigungen oder Abschlagszahlungen dem Eigentümer nur mit
-Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und vorgemerkten persönlichen Rechten
-auszahlen.
+Grundstückteile bezahlten Entschädigungen, Minderwertsentschädigungen oder Abschlagszahlungen dem
+Eigentümer nur mit Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und vorgemerkten
+persönlichen Rechten auszahlen.
 2 Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkeiten an die Berechtigten ist die
 
 Zustimmung allfälliger Grundpfand- und Grundlastberechtigter des herrschenden Grundstückes
 erforderlich.
 Art. 58
 4. Verteilungsverfahren
-1 Können sich die Beteiligten unter Mitwirkung des Grundbuchverwalters über die Auszahlung der
+1 Können sich die Beteiligten unter Mitwirkung des Grundbuchamtes [Fassung vom 28. 3. 2006] über die
 
-Entschädigung nicht einigen, so entwirft der Grundbuchverwalter einen Verteilungsplan unter
-Berücksichtigung der Eintragungen im Grundbuch, der Urkunden des Entschädigungsverfahrens und in
-sinngemässer Anwendung der Gesetzgebung über die Zwangsverwertung von Grundstücken.
+Auszahlung der Entschädigung nicht einigen, so entwirft das Grundbuchamt [Fassung vom 28. 3. 2006]
+einen Verteilungsplan unter Berücksichtigung der Eintragungen im Grundbuch, der Urkunden des
+
+Entschädigungsverfahrens und in sinngemässer Anwendung der Gesetzgebung über die
+Zwangsverwertung von Grundstücken.
 2 Der Verteilungsplan wird unter Anzeige an die in Betracht kommenden Berechtigten und unter
 
 Ansetzung einer Frist von 30 Tagen, binnen welcher eine begründete Einsprache erhoben werden kann,
 zur Einsicht aufgelegt.
-3 Der Grundbuchverwalter versucht, die eingegangenen Einsprachen zu bereinigen und veranlasst die
+3 Das Grundbuchamt [Fassung vom 28. 3. 2006] versucht, die eingegangenen Einsprachen zu bereinigen
 
-Auszahlungen, soweit der Verteilungsplan in Rechtskraft erwachsen ist.
-4 Für unerledigt gebliebene Einsprachen setzt der Grundbuchverwalter Frist zur gerichtlichen
+und veranlasst die Auszahlungen, soweit der Verteilungsplan in Rechtskraft erwachsen ist.
+4 Für unerledigt gebliebene Einsprachen setzt das Grundbuchamt [Fassung vom 28. 3. 2006] Frist zur
 
-Geltendmachung des Anspruches an, mit der Wirkung, dass bei Unterbleiben der Klage die Auszahlung
-nach Massgabe des Verteilungsplanes vorgenommen wird.
-
+gerichtlichen Geltendmachung des Anspruches an, mit der Wirkung, dass bei Unterbleiben der Klage die
+Auszahlung nach Massgabe des Verteilungsplanes vorgenommen wird.
 5 Die Beteiligten können Streitigkeiten über die Verteilung der Enteignungsentschädigung der
 
-Schätzungskommission zum Entscheid übertragen.
+Enteignungsschätzungskommission [Fassung vom 28. 3. 2006] zum Entscheid übertragen.
 Vierter Abschnitt: Übergangsbestimmungen und Vollzug des Gesetzes
 Art. 59 [Fassung vom 24. 3. 1994]
 1. Ausführungserlasse
@@ -861,6 +878,7 @@ Anhang
 GS 1965/231, in Kraft am 1. 1. 1966
 Änderungen
 7.9.1978 G
+
 betreffend Anpassung der Gesetzgebung des Kantons Bern in seinen neuen Grenzen, GS 1978/145, in
 Kraft am 1. 1. 1979
 17.9.1992 D
@@ -870,7 +888,6 @@ GS 1992/332, in Kraft am 15. 12. 1992
 14.3.1995 G
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
 1. 1997
-
 7.2.2000 G
 BAG 00–63, in Kraft am 1. 10. 2000
 20.11.2002 G
@@ -879,5 +896,8 @@ BAG 03–48, in Kraft am 1. 8. 2003
 BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
