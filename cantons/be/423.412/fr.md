@@ -1,77 +1,78 @@
 ---
 jurisdiction: "BE"
 number: "423.412"
-title: "Verordnung über die regionale Kulturkonferenz Bern"
+title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/117592/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
 
 423.412
-28 mai 1997
+28 octobre 2009
 
 Ordonnance
-sur la Conférence culturelle régionale de Berne
-(OCCR Berne)
+sur la Sous-conférence de Berne-Mittelland pour l’encouragement des
+activités culturelles (OSCC Berne-Mittelland)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 13c et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11],
-sur proposition de la Direction de l'instruction publique,
+vu l’article 13c, l’article 13g et l’article 17 de la loi du 11 février 1975 sur l’encouragement des activités
+culturelles (LEAC) [RSB 423.11],
+sur proposition de la Direction de l’instruction publique,
 arrête:
-I. Généralités
-Article premier
-Conférence culturelle régionale de Berne
-1 La Conférence culturelle régionale de Berne (CCR Berne) se compose
 
-a
-
-des communes tenues de verser des subventions en vertu de la présente ordonnance, de la
-commune municipale de Berne et de la commune bourgeoise de Berne, en tant que
-responsables du financement,
-
-b
-
-des institutions culturelles désignées dans la présente ordonnance.
-
-2 Le canton participe à la CCR Berne en tant que responsable du financement.
-
+Art. 1
+Sous-conférence de Berne-Mittelland pour l’encouragement des activités culturelles
+Les communes énumérées à l’annexe 1 constituent la Sous-conférence de Berne-Mittelland pour
+l’encouragement des activités culturelles (SCC BM).
 Art. 2
-Commune centrale
-La commune municipale de Berne constitue une commune centrale au sens de l'article 13c, 1er alinéa,
-lettre a de la loi sur l'encouragement des activités culturelles [ RSB 423.11] .
+Commune centrale et communes périphériques
+1 La commune municipale de Berne constitue la commune centrale.
+2 Les autres communes mentionnées à l’annexe 1 constituent des communes périphériques.
+
 Art. 3
-Organisation et adhésion
-1 La CCR Berne décide en toute autonomie de l'organisation lui paraissant appropriée pour accomplir ses
-
-tâches.
-2 Les responsables du financement et les institutions culturelles au sens de l'article premier, 1er alinéa
-
-sont tenus d'adhérer à l'organisation qui a été décidée et de fournir les moyens nécessaires à son
-fonctionnement.
-Art. 4
 Tâches
-1 La CCR Berne assume pour la région de Berne les tâches que lui attribue la loi sur l'encouragement des
+1 La SCC BM assume pour la région de Berne-Mittelland les tâches que lui assigne la LEAC.
+2 Elle peut se charger d’autres tâches dans le cadre de l’encouragement ou du maintien des activités
 
-activités culturelles [RSB 423.11], notamment l'élaboration des contrats de subventionnement prévus à
-l'article 13d de ladite loi.
-2 Elle peut se charger d'autres tâches dans le cadre de l'encouragement ou du maintien des activités
+culturelles dans la région de Berne-Mittelland.
+Art. 4
+Organisation
+1 La SCC BM constitue une commission chargée de la préparation des affaires. Les institutions culturelles
 
-culturelles dans la région de Berne.
-II. Les institutions culturelles et les responsables de leur financement
+et les autres responsables du financement participent en particulier à l’élaboration et au controlling des
+contrats de subventionnement.
+2 Au surplus, la SCC BM se constitue et s’organise elle-même dans le cadre des prescriptions légales et
+
+du règlement d’organisation de la Conférence régionale de Berne-Mittelland.
 Art. 5
-Institutions culturelles importantes
-Dans la région de Berne, les dispositions des articles 13b à 13f LEAC [RSB 423.11] régissent le
-financement de [Teneur du 18. 9. 2002]
+Subventions à des projets de la SCC BM
+1 Sur demande, le canton peut allouer des subventions à des projets de la SCC BM, pour autant que
+
+celle-ci y contribue dans une mesure appropriée et lorsque ceux-ci
 a
 
-la Theatergenossenschaft de Berne, qui exploite le Théâtre de la ville de Berne,
+sont étroitement liés aux tâches assignées à la SCC BM par la LEAC et
 
 b
 
-la fondation de l'orchestre symphonique de Berne, qui exploite l'orchestre symphonique et
-théâtral de Berne,
+sont importants pour l’encouragement des activités culturelles du canton.
+
+2 Le montant des subventions est fonction de l’intérêt cantonal.
+
+Art. 6
+Institutions culturelles importantes
+Dans la SCC BM, des contrats de subventionnement sont conclus avec les institutions culturelles
+suivantes:
+
+a
+
+la Theatergenossenschaft de Berne, qui exploite le Théâtre municipal de Berne,
+
+b
+
+la fondation de l’Orchestre symphonique de Berne, qui exploite l’Orchestre symphonique de
+Berne,
 
 c
 
@@ -79,79 +80,138 @@ la fondation du Musée des Beaux-Arts de Berne, qui exploite le Musée des Beaux
 
 d
 
-la fondation du Musée d'histoire de Berne, qui exploite le Musée d'histoire de Berne (sans
-l'annexe du Château de Oberhofen).
+la fondation du Musée historique de Berne, qui exploite le Musée historique de Berne,
 
 e
 
-la fondation du Centre culturel Paul Klee de Berne, qui exploite le Centre culturel Paul Klee de
-Berne. [Introduite le 18. 9. 2002]
+la fondation du Zentrum Paul Klee de Berne, qui exploite le Zentrum Paul Klee de Berne.
 
-Art. 6
-Responsables du financement
-1 Les responsables du financement de la Theatergenossenschaft de Berne, de la fondation de l'orchestre
-
-symphonique de Berne, de la fondation du Musée des Beaux-Arts de Berne et de la fondation du Centre
-culturel Paul Klee de Berne sont le canton, la commune municipale de Berne et les communes
-périphériques tenues de verser des subventions. [Teneur du 18. 9. 2002]
-2 Les responsables du financement de la fondation du Musée d'histoire de Berne sont le canton, la
-
-commune municipale de Berne, la commune bourgeoise de Berne et les communes périphériques tenues
-de verser des subventions.
-3 La participation des différents responsables au financement des institutions culturelles est fixée dans les
-
-contrats de subventionnement.
-III. Communes périphériques tenues de verser des subventions
 Art. 7
-Communes de l'agglomération
-1 Les communes périphériques tenues de verser des subventions sont celles que l'Office fédéral de la
+Responsables du financement
+1 Les responsables du financement de la Theatergenossenschaft de Berne, de la fondation de l’Orchestre
 
-statistique a désignées comme communes de l'agglomération de Berne, à l'issue du recensement de
-1990.
-2 Les communes de l’agglomération au sens de l’alinéa 1 sont Allmendingen bei Bern, Bäriswil, Belp,
+symphonique de Berne, de la fondation du Musée des Beaux-Arts de Berne et de la fondation du Zentrum
+Paul Klee de Berne sont le canton, la commune municipale de Berne et les communes périphériques.
+2 Les responsables du financement de la fondation du Musée historique de Berne sont le canton, la
 
-Bolligen, Bremgarten bei Bern, Fraubrunnen, Frauenkappelen, Grafenried, Ittigen, Jegenstorf, Kaufdorf,
-Kehrsatz, Kirchlindach, Köniz, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei
-Bern, Neuenegg, Ostermundigen, Rubigen, Schalunen, Stettlen, Toffen, Trimstein, Urtenen, Vechigen,
-Wichtrach, Wohlen bei Bern, Worb et Zollikofen. [Teneur du 24. 10. 2007]
+commune bourgeoise de Berne, la commune municipale de Berne et les communes périphériques.
 Art. 8
-Autres communes
-1 Les autres communes périphériques tenues de verser des subventions sont Ballmoos, Bätterkinden,
-
-Belpberg, Biglen, Bowil, Büren zum Hof, Deisswil bei Münchenbuchsee, Diemerswil, Etzelkofen,
-Gelterfingen, Gerzensee, Grosshöchstetten, Hindelbank, Iffwil, Jaberg, Kiesen, Kirchdorf, Kirchenthurnen,
-Konolfingen, Krauchthal, Laupen, Limpach, Lohnstorf, Mühleberg, Mühledorf, Mühlethurnen, Münchringen,
-Niedermuhlern, Oberbalm, Oberdiessbach, Oppligen, Radelfingen, Rapperswil BE, Riggisberg,
-Rüeggisberg, Rümligen, Schlosswil, Schüpfen, Seedorf, Tägertschi, Wahlern, Wald (BE), Walkringen,
-Wiggiswil, Zäziwil et Zuzwil. [Teneur du 24. 10. 2007]
-2 Dans la région de Berne, les subventions exigées des communes périphériques d'Aarberg,
-
-Grossaffoltern et Lyss sont réduites de moitié.
-Art. 9
-Fixation des subventions
-1 Les subventions des différentes communes sont échelonnées et fixées de manière appropriée dans les
+Participation au financement des institutions culturelles
+1 Chaque commune périphérique est tenue de verser des contributions.
+2 Les contributions des différentes communes sont échelonnées et fixées de manière appropriée dans les
 
 contrats de subventionnement.
-2 Les communes périphériques tenues de verser des subventions ont droit à une réduction adéquate de
+2 Une commune périphérique a droit à une réduction adéquate de ses contributions si
 
-leurs contributions si de leur côté, elles participent de manière substantielle au financement de grandes
-institutions culturelles d'une importance au moins régionale au sens de l'article 11, 2e alinéa de la loi sur
-l'encouragement des activités culturelles [RSB 423.11] et situées sur leur territoire.
-IV. Disposition finale
+a
 
+elle est simultanément une commune périphérique tenue de verser des contributions dans une
+autre conférence culturelle régionale ou dans une conférence régionale ou
+
+b
+
+de grandes institutions culturelles de portée au moins régionale sont situées sur son territoire et
+si elle participe de manière substantielle à leur financement.
+
+Art. 9
+Abrogation d’un acte législatif
+L’ordonnance du 28 mai 1997 sur la Conférence culturelle régionale de Berne (OCCR Berne) est abrogée
+(RSB 423.412).
 Art. 10
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er août 1997.
-Berne, 28 mai 1997
+La présente ordonnance entre en vigueur le 1er janvier 2010.
+Berne, le 28 octobre 2009
 Au nom du Conseil-exécutif,
-le président: Lauri
+le président: Käser
 le chancelier: Nuspliger
+Annexe 1
+à l'article 1
+Font partie de la Sous-conférence de Berne-Mittelland pour l’encouragement des activités culturelles les
+communes suivantes:
+1. Berne (commune centrale)
+2. Aarberg
+3. Allmendingen
+4. Bäriswil
+5. Bätterkinden
+6. Belp
+7. Belpberg
+
+8. Biglen
+9. Bolligen
+10. Bowil
+11. Bremgarten bei Bern
+12. Büren zum Hof
+13. Deisswil bei Münchenbuchsee
+14. Diemerswil
+15. Etzelkofen
+16. Fraubrunnen
+17. Frauenkappelen
+18. Gelterfingen
+19. Gerzensee
+20. Grafenried
+21. Grossaffoltern
+22. Grosshöchstetten
+23. Hindelbank
+24. Iffwil
+25. Ittigen
+26. Jaberg
+27. Jegenstorf
+28. Kaufdorf
+29. Kehrsatz
+30. Kiesen
+31. Kirchdorf
+32. Kirchenthurnen
+33. Kirchlindach
+34. Köniz
+35. Konolfingen
+36. Krauchthal
+37. Laupen
+38. Limpach
+39. Lohnstorf
+40. Lyss
+41. Mattstetten
+42. Meikirch
+43. Moosseedorf
+44. Mühleberg
+45. Mühledorf (BE)
+46. Mühlethurnen
+47. Münchenbuchsee
+48. Münchringen
+49. Münsingen
+
+50. Muri bei Bern
+51. Neuenegg
+52. Niedermuhlern
+53. Oberbalm
+54. Oberdiessbach
+55. Oppligen
+56. Ostermundigen
+57. Radelfingen
+58. Rapperswil (BE)
+59. Riggisberg
+60. Rubigen
+61. Rüeggisberg
+62. Rümligen
+63. Schalunen
+64. Schlosswil
+65. Schüpfen
+66. Seedorf
+67. Stettlen
+68. Tägertschi
+69. Toffen
+70. Trimstein
+71. Urtenen-Schönbühl
+72. Vechigen
+73. Wahlern
+74. Wald (BE)
+75. Walkringen
+76. Wichtrach
+77. Wiggiswil
+78. Wohlen bei Bern
+79. Worb
+80. Zäziwil
+81. Zollikofen
+82. Zuzwil
 Appendice
-28.5.1997 O
-ROB 97–46; en vigueur dès le 1. 8. 1997
-Modifications
-18.9.2002 O
-ROB 02–61; en vigueur dès le 1. 1. 2004
-24.10.2007 O
-ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
-cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
+28.10.2009 O
+ROB 09–136; en vigueur dès le 1. 1. 2010
