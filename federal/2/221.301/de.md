@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG)"
 short: "FusG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Vermögensübertragung
 221.301
 
 (Fusionsgesetz, FusG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2008)
+vom 3. Oktober 2003 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1,
@@ -68,10 +68,10 @@ Begriffe
 
 In diesem Gesetz gelten als:
 a.5 Rechtsträger: Gesellschaften, Stiftungen, im Handelsregister eingetragene
-Einzelunternehmen, Kommanditgesellschaften für kollektive Kapitalanlagen, Investmentgesellschaften mit variablem Kapital und Institute des öffentlichen Rechts;
+Einzelunternehmen, Kommanditgesellschaften für kollektive Kapitalanlagen, Investmentgesellschaften mit variablem Kapital und Institute des
+öffentlichen Rechts;
 
 5
-6
 
 2
 
@@ -113,18 +113,16 @@ Generalversammlung: die Generalversammlung in der Aktiengesellschaft,
 der Kommanditaktiengesellschaft und in der Genossenschaft; die Gesellschafterversammlung in der Gesellschaft mit beschränkter Haftung; die Versammlung der Mitglieder im Verein; die Delegiertenversammlung, soweit
 diese in der Genossenschaft oder im Verein nach den Statuten zuständig ist;
 
-i.
-
-Vorsorgeeinrichtungen: Einrichtungen, die der Aufsicht gemäss Artikel 61 ff. des Bundesgesetzes vom 25. Juni 19826 über die berufliche Alters-,
-
 Fassung gemäss Anhang Ziff. II 1 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
-SR 831.40
 
 221.301
 
 Fusionsgesetz
 
+i.
+
+Vorsorgeeinrichtungen: Einrichtungen, die der Aufsicht gemäss Artikel 61 ff. des Bundesgesetzes vom 25. Juni 19826 über die berufliche Alters-,
 Hinterbliebenen- und Invalidenvorsorge (BVG) unterstellt sind und die als
 juristische Person ausgestaltet sind.
 
@@ -185,6 +183,8 @@ als übertragende Gesellschaften mit Genossenschaften.
 
 3 Genossenschaften können fusionieren:
 
+6
+
 a.
 
 mit Genossenschaften;
@@ -201,19 +201,20 @@ d.
 
 als übernehmende Gesellschaften mit Vereinen, die im Handelsregister eingetragen sind;
 
+SR 831.40
+
+3
+
+221.301
 e.
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 falls keine Anteilscheine bestehen, als übertragende Gesellschaften mit Vereinen, die im Handelsregister eingetragen sind.
 
 4 Vereine können mit Vereinen fusionieren. Im Handelsregister eingetragene Verei-
 
 ne können überdies fusionieren:
-3
-
-221.301
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 a.
 
 als übertragende Gesellschaften mit Kapitalgesellschaften;
@@ -264,11 +265,6 @@ bisherigen Anteils- oder Mitgliedschaftsrechten entsprechen.
 2 Bei der Festlegung des Umtauschverhältnisses für Anteile kann eine Ausgleichs-
 
 zahlung vorgesehen werden, die den zehnten Teil des wirklichen Werts der gewährten Anteile nicht übersteigen darf.
-3 Gesellschafterinnen und Gesellschafter ohne Anteilscheine haben bei der Über-
-
-nahme ihrer Gesellschaft durch eine Kapitalgesellschaft Anspruch auf mindestens
-einen Anteil.
-
 7
 
 4
@@ -281,6 +277,10 @@ seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 Fusionsgesetz
 
+3 Gesellschafterinnen und Gesellschafter ohne Anteilscheine haben bei der Über-
+
+nahme ihrer Gesellschaft durch eine Kapitalgesellschaft Anspruch auf mindestens
+einen Anteil.
 4 Für Anteile ohne Stimmrecht an der übertragenden Gesellschaft muss die übernehmende Gesellschaft gleichwertige Anteile oder Anteile mit Stimmrecht gewähren.
 5 Für Sonderrechte an der übertragenden Gesellschaft, die mit Anteils- oder Mit-
 
@@ -321,13 +321,6 @@ Für die Neugründung einer Gesellschaft im Rahmen einer Kombinationsfusion
 gelten die Bestimmungen des Zivilgesetzbuches9 (ZGB) und des OR10 über die
 Gründung einer Gesellschaft. Keine Anwendung finden die Vorschriften über die
 Anzahl der Gründerinnen und Gründer bei Kapitalgesellschaften sowie die Vorschriften über die Sacheinlagen.
-Art. 11
-
-Zwischenbilanz
-
-1 Liegt der Bilanzstichtag bei Abschluss des Fusionsvertrags mehr als sechs Monate
-
-zurück oder sind seit Abschluss der letzten Bilanz wichtige Änderungen in der
 
 8
 9
@@ -340,9 +333,15 @@ SR 220
 5
 
 221.301
+Art. 11
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+Zwischenbilanz
+
+1 Liegt der Bilanzstichtag bei Abschluss des Fusionsvertrags mehr als sechs Monate
+
+zurück oder sind seit Abschluss der letzten Bilanz wichtige Änderungen in der
 Vermögenslage der an der Fusion beteiligten Gesellschaften eingetreten, so müssen
 diese eine Zwischenbilanz erstellen.
 2 Die Erstellung der Zwischenbilanz erfolgt gemäss den Vorschriften und Grund-
@@ -409,14 +408,14 @@ f.
 
 gegebenenfalls die Höhe der Abfindung nach Artikel 8;
 
+221.301
+
+Fusionsgesetz
+
 g.
 
 den Zeitpunkt, von dem an die Handlungen der übertragenden Gesellschaft
 als für Rechnung der übernehmenden Gesellschaft vorgenommen gelten;
-
-221.301
-
-Fusionsgesetz
 
 h.
 
@@ -491,6 +490,12 @@ die Auswirkungen der Fusion auf die Arbeitnehmerinnen und Arbeitnehmer
 der an der Fusion beteiligten Gesellschaften sowie Hinweise auf den Inhalt
 eines allfälligen Sozialplans;
 
+7
+
+221.301
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 j.
 
 die Auswirkungen der Fusion auf die Gläubigerinnen und Gläubiger der an
@@ -499,11 +504,6 @@ der Fusion beteiligten Gesellschaften;
 k.
 
 gegebenenfalls Hinweise auf erteilte und ausstehende behördliche Bewilligungen.
-7
-
-221.301
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 4 Bei der Kombinationsfusion ist dem Fusionsbericht der Entwurf der Statuten der
 
@@ -530,6 +530,15 @@ experten alle zweckdienlichen Auskünfte und Unterlagen geben.12
 4 Die Revisionsexpertin oder der Revisionsexperte legt in einem schriftlichen Prü-
 
 fungsbericht dar:13
+
+11
+
+12
+
+13
+
+8
+
 a.
 
 ob die vorgesehene Kapitalerhöhung der übernehmenden Gesellschaft zur
@@ -555,22 +564,6 @@ e.
 welche Besonderheiten bei der Bewertung der Anteile im Hinblick auf die
 Festsetzung des Umtauschverhältnisses zu beachten waren.
 
-Art. 16
-
-Einsichtsrecht
-
-1 Jede der an der Fusion beteiligten Gesellschaften muss an ihrem Sitz den Gesell-
-
-schafterinnen und Gesellschaftern während der 30 Tage vor der Beschlussfassung
-
-11
-
-12
-
-13
-
-8
-
 Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
 Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
 seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
@@ -585,6 +578,13 @@ seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 Fusionsgesetz
 
+Art. 16
+
+Einsichtsrecht
+
+1 Jede der an der Fusion beteiligten Gesellschaften muss an ihrem Sitz den Gesell-
+
+schafterinnen und Gesellschaftern während der 30 Tage vor der Beschlussfassung
 Einsicht in folgende Unterlagen aller an der Fusion beteiligten Gesellschaften
 gewähren:
 a.
@@ -646,17 +646,16 @@ bei Aktiengesellschaften und Kommanditaktiengesellschaften mindestens
 zwei Drittel der an der Generalversammlung vertretenen Aktienstimmen und
 die absolute Mehrheit des von ihnen vertretenen Aktiennennwerts;
 
+9
+
+221.301
 b.
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 bei einer Kapitalgesellschaft, die von einer Genossenschaft übernommen
 wird, die Zustimmung aller Aktionärinnen und Aktionäre oder, im Fall der
 Gesellschaft mit beschränkter Haftung, aller Gesellschafterinnen und Gesellschafter;
-
-9
-
-221.301
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 c.14 bei Gesellschaften mit beschränkter Haftung mindestens zwei Drittel der an
 der Generalversammlung vertretenen Stimmen sowie die absolute Mehrheit
@@ -706,12 +705,6 @@ können innerhalb von zwei Monaten nach dem Fusionsbeschluss frei aus dem Verein
 
 2 Der Austritt gilt rückwirkend auf das Datum des Fusionsbeschlusses.
 
-Art. 20
-
-Öffentliche Beurkundung
-
-1 Der Fusionsbeschluss bedarf der öffentlichen Beurkundung.
-2 Bei der Fusion zwischen Vereinen findet diese Bestimmung keine Anwendung.
 14
 
 10
@@ -723,6 +716,13 @@ seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 221.301
 
 Fusionsgesetz
+
+Art. 20
+
+Öffentliche Beurkundung
+
+1 Der Fusionsbeschluss bedarf der öffentlichen Beurkundung.
+2 Bei der Fusion zwischen Vereinen findet diese Bestimmung keine Anwendung.
 
 Art. 21
 
@@ -762,6 +762,10 @@ Voraussetzungen
 können unter erleichterten Voraussetzungen fusionieren,
 
 wenn:
+
+15
+16
+
 a.
 
 die übernehmende Kapitalgesellschaft alle Anteile der übertragenden Kapitalgesellschaft besitzt, die ein Stimmrecht gewähren; oder
@@ -771,30 +775,29 @@ b.
 ein Rechtsträger, eine natürliche Person oder eine gesetzlich oder vertraglich
 verbundene Personengruppe, alle Anteile der an der Fusion beteiligten Kapitalgesellschaften besitzt, die ein Stimmrecht gewähren.
 
-2 Besitzt die übernehmende Kapitalgesellschaft nicht alle, jedoch mindestens 90 Prozent der Anteile der übertragenden Kapitalgesellschaft, die ein Stimmrecht gewähren, so kann die Fusion unter erleichterten Voraussetzungen erfolgen, wenn den
-Inhaberinnen und Inhabern von Minderheitsanteilen:
-
-a.
-
-15
-16
-
-neben Anteilsrechten an der übernehmenden Kapitalgesellschaft eine Abfindung nach Artikel 8 angeboten wird, die dem wirklichen Wert der Anteile
-entspricht; und
-
 SR 220
 SR 251
 
 11
 
 221.301
-b.
-
-Art. 24
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+2 Besitzt die übernehmende Kapitalgesellschaft nicht alle, jedoch mindestens 90 Prozent der Anteile der übertragenden Kapitalgesellschaft, die ein Stimmrecht gewähren, so kann die Fusion unter erleichterten Voraussetzungen erfolgen, wenn den
+Inhaberinnen und Inhabern von Minderheitsanteilen:
+
+a.
+
+neben Anteilsrechten an der übernehmenden Kapitalgesellschaft eine Abfindung nach Artikel 8 angeboten wird, die dem wirklichen Wert der Anteile
+entspricht; und
+
+b.
+
 aus der Fusion weder eine Nachschusspflicht, eine andere persönliche Leistungspflicht noch eine persönliche Haftung erwächst.
+
+Art. 24
+
 Erleichterungen
 
 1 Die an der Fusion beteiligten Kapitalgesellschaften, welche die Voraussetzungen
@@ -831,10 +834,6 @@ Gesellschaften nicht ausreicht.17
 3 Die Pflicht zur Sicherstellung entfällt, wenn die Gesellschaft nachweist, dass die
 
 Erfüllung der Forderung durch die Fusion nicht gefährdet wird.
-4 Anstatt eine Sicherheit zu leisten, kann die Gesellschaft die Forderung erfüllen,
-
-sofern die anderen Gläubigerinnen und Gläubiger nicht geschädigt werden.
-
 17
 
 12
@@ -845,6 +844,9 @@ Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2005 (GmbH
 
 Fusionsgesetz
 
+4 Anstatt eine Sicherheit zu leisten, kann die Gesellschaft die Forderung erfüllen,
+
+sofern die anderen Gläubigerinnen und Gläubiger nicht geschädigt werden.
 Art. 26
 
 Persönliche Haftung der Gesellschafterinnen und Gesellschafter
@@ -888,10 +890,6 @@ Konsultation der Arbeitnehmervertretung
 1 Für die Konsultation der Arbeitnehmervertretung findet für die übertragende wie
 
 auch für die übernehmende Gesellschaft Artikel 333a des OR20 Anwendung.
-2 Die Konsultation muss vor der Beschlussfassung gemäss Artikel 18 erfolgen. Das
-
-oberste Leitungs- oder Verwaltungsorgan muss die Generalversammlung anlässlich
-der Beschlussfassung über das Ergebnis der Konsultation informieren.
 
 18
 19
@@ -907,6 +905,10 @@ SR 220
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+2 Die Konsultation muss vor der Beschlussfassung gemäss Artikel 18 erfolgen. Das
+
+oberste Leitungs- oder Verwaltungsorgan muss die Generalversammlung anlässlich
+der Beschlussfassung über das Ergebnis der Konsultation informieren.
 3 Werden
 
 die Vorschriften der Absätze 1 und 2 nicht eingehalten, so kann die
@@ -1979,8 +1981,8 @@ Art. 76
 findet Artikel 333 des OR36 Anwendung.
 2 Artikel 75 findet Anwendung auf alle Verbindlichkeiten aus Arbeitsvertrag, die bis
 
-zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise
-beendigt werden könnte oder, bei Ablehnung des Übergangs, von der Arbeitnehmerin oder dem Arbeitnehmer beendigt wird.
+zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des Übergangs, von der Arbeitnehmerin
+oder dem Arbeitnehmer beendigt wird.
 
 36
 
@@ -2134,9 +2136,9 @@ Fassung des dritten Satzes gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2005 (GmbH
 
 Fusionsgesetz
 
-2 Jeder Destinatär mit Rechtsanspruch und jedes Mitglied des obersten Stiftungsor-
+2 Jeder Destinatär mit Rechtsanspruch und jedes Mitglied des obersten Stiftungs-
 
-gans, das dem Beschluss nicht zugestimmt hat, kann den Fusionsbeschluss wegen
+organs, das dem Beschluss nicht zugestimmt hat, kann den Fusionsbeschluss wegen
 Fehlens der Voraussetzungen innert dreier Monate nach Beschluss gerichtlich
 anfechten.
 Art. 85
@@ -2429,14 +2431,17 @@ Anwendbares Recht
 Rechts, auf die Umwandlung solcher Institute in Rechtsträger des Privatrechts und
 auf die Vermögensübertragung unter Beteiligung eines Rechtsträgers des öffentlichen Rechts finden die Vorschriften dieses Gesetzes sinngemäss Anwendung. Bei
 der Fusion und der Umwandlung nach Artikel 99 Absatz 1 kann das öffentliche
-Recht für den beteiligten Rechtsträger des öffentlichen Rechts abweichende Vorschriften vorsehen. Die Artikel 99–101 finden jedoch in jedem Fall Anwendung.
+Recht für den beteiligten Rechtsträger des öffentlichen Rechts abweichende Vorschriften vorsehen. Die Artikel 99–101 finden jedoch in jedem Fall Anwendung,
+ausgenommen für konzessionierte Verkehrs- und Infrastrukturunternehmen, soweit
+das öffentliche Recht eine abweichende Regelung vorsieht.44
 2 Institute des öffentlichen Rechts müssen in einem Inventar die Gegenstände des
 
 Aktiv- und des Passivvermögens, die von der Fusion, der Umwandlung oder der
-Vermögensübertragung erfasst werden, eindeutig bezeichnen und bewerten.
-Grundstücke, Wertpapiere und immaterielle Werte sind einzeln aufzuführen. Das
-Inventar muss von einer zugelassenen Revisionsexpertin oder einem zugelassenen
-Revisionsexperten geprüft werden, sofern nicht in anderer Weise sichergestellt ist,
+Vermögensübertragung erfasst werden, eindeutig bezeichnen und bewerten. Grundstücke, Wertpapiere und immaterielle Werte sind einzeln aufzuführen. Das Inventar
+44
+
+Fassung des Satzes gemäss Ziff. II 4 des BG über die Bahnreform 2 vom 20. März 2009,
+in Kraft seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
 
 35
 
@@ -2444,7 +2449,8 @@ Revisionsexperten geprüft werden, sofern nicht in anderer Weise sichergestellt 
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-dass die Erstellung und die Bewertung des Inventars den anerkannten Rechnungslegungsgrundsätzen entsprechen.44
+muss von einer zugelassenen Revisionsexpertin oder einem zugelassenen Revisionsexperten geprüft werden, sofern nicht in anderer Weise sichergestellt ist, dass die
+Erstellung und die Bewertung des Inventars den anerkannten Rechnungslegungsgrundsätzen entsprechen.45
 3 Die
 
 Beschlussfassung des Rechtsträgers des öffentlichen Rechts zur Fusion,
@@ -2480,17 +2486,19 @@ Belege.
 Art. 103
 Die Erhebung von kantonalen und kommunalen Handänderungsabgaben ist bei
 Umstrukturierungen im Sinne von Artikel 8 Absatz 3 und Artikel 24 Absätze 3 und
-3quater des Bundesgesetzes vom 14. Dezember 199045 über die Harmonisierung der
+3quater des Bundesgesetzes vom 14. Dezember 199046 über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden ausgeschlossen. Kostendeckende
 Gebühren bleiben vorbehalten.
 
-44
-
 45
+
+46
 
 36
 
-Fassung des dritten Satzes gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2005 (GmbHRecht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Fassung des Satzes gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2005 (GmbH-Recht
+sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht),
+in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 SR 642.14
 
 Fusionsgesetz
@@ -2607,7 +2615,7 @@ verursachen.
 
 Fusionsgesetz
 
-3 Die Artikel 756, 759 und 760 des OR46 finden Anwendung. Im Fall des Konkurses
+3 Die Artikel 756, 759 und 760 des OR47 finden Anwendung. Im Fall des Konkurses
 
 einer Kapitalgesellschaft oder einer Genossenschaft gelten die Artikel 757, 764
 Absatz 2, 827 und 920 des OR sinngemäss.
@@ -2637,12 +2645,12 @@ Referendum und Inkrafttreten
 3 Artikel 103 tritt fünf Jahre nach den übrigen Bestimmungen dieses Gesetzes in
 
 Kraft.
-Datum des Inkrafttretens:47
+Datum des Inkrafttretens:48
 Art. 103: 1. Juli 2009
 alle übrigen Bestimmungen: 1. Juli 2004
 
-46
 47
+48
 
 SR 220
 BRB vom 21. April 2004 (AS 2004 2655)
@@ -2659,28 +2667,28 @@ Anhang
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 4. Oktober 199148 über das bäuerliche Bodenrecht
+1. Bundesgesetz vom 4. Oktober 199149 über das bäuerliche Bodenrecht
 Art. 62 Bst. g
-...
+…
 
-2. Obligationenrecht49
+2. Obligationenrecht50
 Art. 181 Abs. 2 und 4
-...
+…
 Art. 182
 Aufgehoben
 Art. 704 Abs. 1 Ziff. 8
 Aufgehoben
 Art. 727c Abs. 1
-...
+…
 Art. 738
-....
+….
 Art. 748–750
 Aufgehoben
 Art. 770 Abs. 3
 Aufgehoben
 
-48
 49
+50
 
 40
 
@@ -2694,30 +2702,32 @@ Fusionsgesetz
 Art. 824–826
 Aufgehoben
 Art. 888 Abs. 2
-...
+…
 Art. 893 Abs. 2
-...
+…
 Art. 914
 Aufgehoben
 Art. 936a
-...
+…
 Schluss- und Übergangsbestimmungen zu den Titeln 24–33
 Art. 4
 Aufgehoben
 
-3. Bundesgesetz vom 24. März 200050 über den Gerichtsstand in
+3. Bundesgesetz vom 24. März 200051 über den Gerichtsstand in
 Zivilsachen
 Art. 29a
-...
+…
 
-4. Bundesgesetz vom 18. Dezember 198751 über das Internationale
+4. Bundesgesetz vom 18. Dezember 198752 über das Internationale
 Privatrecht
 Art. 161 Randtitel
-...
-
-50
+…
+Art. 162 Randtitel und Abs. 3
+…
 51
+52
 
+…
 SR 272. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 291. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
@@ -2727,34 +2737,31 @@ SR 291. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Art. 162 Randtitel und Abs. 3
-...
-
-...
 Art. 163
-...
+…
 Art. 163a– Art. 163d
-...
+…
 Art. 164
-...
+…
 Art. 164a–164b
-...
+…
 Art. 165 Randtitel
-...
+…
 
-5. Strafgesetzbuch52
+5. Strafgesetzbuch53
 Art. 326ter
-...
+…
 
-6. Bundesgesetz vom 27. Juni 197353 über die Stempelabgaben
+6. Bundesgesetz vom 27. Juni 197354 über die Stempelabgaben
 Art. 6 Abs. 1 Bst. abis
-...
+…
 Art. 9 Abs. 1 Bst. e
-...
+…
 Art. 14 Abs. 1 Bst. b, i und j
-...
-52
+…
+
 53
+54
 
 42
 
@@ -2765,33 +2772,33 @@ Fusionsgesetz
 
 221.301
 
-7. Bundesgesetz vom 14. Dezember 199054 über die direkte
+7. Bundesgesetz vom 14. Dezember 199055 über die direkte
 Bundessteuer
 Art. 19 Sachüberschrift sowie Abs. 1 und 2
-...
+…
 Art. 61
-...
+…
 Art. 64 Abs. 1bis
-...
+…
 
-8. Bundesgesetz vom 14. Dezember 199055 über die Harmonisierung der
+8. Bundesgesetz vom 14. Dezember 199056 über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden
 Art. 8 Abs. 3 und 3bis
-...
+…
 Art. 12 Abs. 4 Bst. a
-...
+…
 Art. 24 Abs. 3, 3ter, 3quater, 3quinquies und 4bis
-...
+…
 Art. 72e
-...
+…
 
-9. Bundesgesetz vom 13. Oktober 196556 über die Verrechnungssteuer
+9. Bundesgesetz vom 13. Oktober 196557 über die Verrechnungssteuer
 Art. 5 Abs. 1 Bst. a
-...
+…
 
-54
 55
 56
+57
 
 SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 642.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2803,24 +2810,24 @@ SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-10. Bundesgesetz vom 25. Juni 198257 über die berufliche Alters-,
+10. Bundesgesetz vom 25. Juni 198258 über die berufliche Alters-,
 Hinterbliebenen- und Invalidenvorsorge
 Art. 62 Abs. 3
-...
+…
 
-11. Bankengesetz vom 8. November 193458
+11. Bankengesetz vom 8. November 193459
 Art. 14
 Aufgehoben
 
-12. Versicherungsaufsichtsgesetz vom 23. Juni 197859
+12. Versicherungsaufsichtsgesetz vom 23. Juni 197860
 Art. 9a
-...
+…
 Art. 42 Abs. 1 Bst. a Ziff. 1
-...
+…
 
-57
 58
 59
+60
 
 44
 

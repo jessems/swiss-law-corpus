@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Legge federale del 3 ottobre 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus)"
 short: "LFus"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e il trasferimento di patrimonio
 221.301
 
 (Legge sulla fusione; LFus)
-del 3 ottobre 2003 (Stato 1° gennaio 2008)
+del 3 ottobre 2003 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 122 capoverso 1 della Costituzione federale1,
@@ -68,7 +68,8 @@ Definizioni
 Ai sensi della presente legge si intendono per:
 a.5 soggetti giuridici: le società, le fondazioni, le imprese individuali iscritte nel
 registro di commercio, le società in accomandita per investimenti collettivi
-di capitale, le società di investimento a capitale variabile e gli istituti di diritto pubblico;
+di capitale, le società di investimento a capitale variabile e gli istituti di
+diritto pubblico;
 
 5
 6
@@ -94,7 +95,8 @@ comunali iscritti nel registro di commercio e dotati di autonomia organizzativa,
 e.
 
 piccole e medie imprese: le società che non sono debitrici di un prestito
-obbligazionario, che non sono quotate in borsa e che, nel corso dei due ultimi esercizi precedenti la decisione di fusione, di scissione o di trasformazione, non superano due dei valori seguenti:
+obbligazionario, che non sono quotate in borsa e che, nel corso dei due
+ultimi esercizi precedenti la decisione di fusione, di scissione o di trasformazione, non superano due dei valori seguenti:
 1. bilancio complessivo di 20 milioni di franchi,
 2. cifra d’affari di 40 milioni di franchi,
 3. media annua di 200 posti in organico a tempo pieno;
@@ -321,7 +323,8 @@ capitale nella misura necessaria alla salvaguardia dei diritti dei soci della so
 trasferente.
 2 Le disposizioni del Codice delle obbligazioni8 relative ai conferimenti in natura e
 
-l’articolo 651 capoverso 2 del Codice delle obbligazioni non si applicano alla fusione.
+l’articolo 651 capoverso 2 del Codice delle obbligazioni non si applicano alla
+fusione.
 Art. 10
 
 Costituzione di una nuova società in caso di fusione mediante
@@ -585,9 +588,9 @@ cui al capoverso 1 previo consenso di tutti i soci.
 3 I soci possono chiedere alle società partecipanti alla fusione copie dei documenti
 
 enumerati nel capoverso 1. Tali copie vanno messe gratuitamente a loro disposizione.
-4 Ciascuna delle società partecipanti alla fusione deve informare in modo appropria-
+4 Ciascuna delle società partecipanti alla fusione deve informare in modo approp-
 
-to i soci circa il diritto di consultazione.
+riato i soci circa il diritto di consultazione.
 
 12
 
@@ -1176,9 +1179,9 @@ h.
 le ripercussioni della scissione sui creditori delle società partecipanti alla
 scissione.
 
-4 In caso di costituzione di una nuova società nell’ambito di una scissione, il proget-
+4 In caso di costituzione di una nuova società nell’ambito di una scissione, il pro-
 
-to di statuto della nuova società va allegato al rapporto di scissione.
+getto di statuto della nuova società va allegato al rapporto di scissione.
 Art. 40
 
 Verifica del contratto o del progetto di scissione nonché
@@ -1328,9 +1331,9 @@ personale
 1 Il trasferimento dei rapporti di lavoro è retto dall’articolo 333 del Codice delle
 
 obbligazioni25.
-2 I lavoratori delle società partecipanti alla scissione possono esigere, conformemen-
+2 I lavoratori delle società partecipanti alla scissione possono esigere, conforme-
 
-te all’articolo 46, la garanzia dei crediti derivanti dal contratto di lavoro divenuti
+mente all’articolo 46, la garanzia dei crediti derivanti dal contratto di lavoro divenuti
 esigibili entro il termine in cui il rapporto di lavoro può essere sciolto normalmente
 o è sciolto per opposizione del lavoratore al trasferimento.
 3 Si applica per analogia l’articolo 27 capoverso 3.
@@ -1689,9 +1692,9 @@ nonché, se del caso, il bilancio intermedio.
 2 Le piccole e medie imprese possono rinunciare alla procedura di consultazione di
 
 cui al capoverso 1 previo consenso di tutti i soci.
-3 I soci possono chiedere alla società copie dei documenti enumerati nel capover-
+3 I soci possono chiedere alla società copie dei documenti enumerati nel capo-
 
-so 1. Tali copie vanno messe gratuitamente a loro disposizione.
+verso 1. Tali copie vanno messe gratuitamente a loro disposizione.
 4 La società deve informare in modo appropriato i soci circa il diritto di consulta-
 
 zione.
@@ -1794,7 +1797,9 @@ Sezione 1: Disposizioni generali
 Art. 69
 1 Le società iscritte nel registro di commercio, le società in accomandita per investimenti collettivi di capitale, le società di investimento a capitale variabile e le imprese individuali iscritte nel registro di commercio possono trasferire l’intero patrimonio o parte di esso, con attivi e passivi, a un altro soggetto giuridico di diritto
 privato.35 Il capitolo 3 (Scissione di società) si applica se ai soci della società trasferente sono attribuiti quote sociali o diritti societari della società assuntrice.
-2 Sono fatte salve le disposizioni legali e statutarie relative alla protezione del capitale e alla liquidazione.
+2 Sono fatte salve le disposizioni legali e statutarie relative alla protezione del capi-
+
+tale e alla liquidazione.
 
 Sezione 2: Contratto di trasferimento
 Art. 70
@@ -1937,9 +1942,9 @@ b
 i creditori rendono verosimile che la responsabilità solidale non rappresenta
 una protezione sufficiente.
 
-4 Invece di prestare garanzia, i soggetti giuridici partecipanti al trasferimento posso-
+4 Invece di prestare garanzia, i soggetti giuridici partecipanti al trasferimento pos-
 
-no soddisfare il credito, per quanto non ne risulti alcun danno per gli altri creditori.
+sono soddisfare il credito, per quanto non ne risulti alcun danno per gli altri creditori.
 Art. 76
 
 Trasferimento dei rapporti di lavoro e responsabilità solidale
@@ -2387,7 +2392,8 @@ Diritto applicabile
 
 getti giuridici di diritto privato con istituti di diritto pubblico, alla trasformazione di
 tali istituti in soggetti giuridici di diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa un istituto di diritto pubblico. In caso di fusione e di trasformazione secondo l’articolo 99 capoverso 1, il diritto pubblico può prevedere disposizioni derogatorie per gli istituti di diritto pubblico partecipanti. Si applicano tuttavia
-in ogni caso gli articoli 99–101.
+in ogni caso gli articoli 99–101, tranne che alle imprese di trasporto e d’infrastruttura titolari di una concessione, nella misura in cui il diritto pubblico preveda
+una regolamentazione derogatoria.45
 2 Gli istituti di diritto pubblico devono stilare un inventario che designi chiaramente
 
 e valuti le componenti attive e passive del patrimonio interessate dalla fusione, dalla
@@ -2395,21 +2401,16 @@ trasformazione o dal trasferimento di patrimonio. I fondi, i titoli di credito e
 immateriali vanno menzionati singolarmente. L’inventario dev’essere verificato da
 un perito revisore abilitato, se non è garantito altrimenti che l’allestimento e la
 valutazione dell’inventario sono conformi ai principi riconosciuti in materia di
-rendiconto.45
+rendiconto.46
 3 La decisione del soggetto giuridico di diritto pubblico relativa alla fusione, alla
 trasformazione o al trasferimento di patrimonio è disciplinata dalle disposizioni e dai
 principi di diritto pubblico della Confederazione, dei Cantoni e dei Comuni.
 
-Art. 101
-
-Responsabilità della Confederazione, dei Cantoni e dei Comuni
-
-1 Le fusioni, le trasformazioni e i trasferimenti di patrimonio di istituti di diritto
-
-pubblico non devono arrecare danno ai creditori. La Confederazione, i Cantoni e i
-Comuni devono adottare le misure necessarie affinché le pretese di cui agli articoli 26, 68 capoverso 1 e 75 possano essere soddisfatte.
 45
+46
 
+Nuovo testo del per. giusta il n. II 4 della LF del 20 mar. 2009 sulla Riforma delle
+ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
 Nuovo testo del per. giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società
 a garanzia limitata; adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
@@ -2418,9 +2419,16 @@ cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
 35
 
 221.301
+Art. 101
 
 Legge sulla fusione
 
+Responsabilità della Confederazione, dei Cantoni e dei Comuni
+
+1 Le fusioni, le trasformazioni e i trasferimenti di patrimonio di istituti di diritto
+
+pubblico non devono arrecare danno ai creditori. La Confederazione, i Cantoni e i
+Comuni devono adottare le misure necessarie affinché le pretese di cui agli articoli 26, 68 capoverso 1 e 75 possano essere soddisfatte.
 2 Per il danno risultante dall’adozione di misure insufficienti, la Confederazione, i
 
 Cantoni e i Comuni rispondono secondo le norme per loro determinanti.
@@ -2441,7 +2449,7 @@ produrre.
 Sezione 2: Tasse di mutazione
 Art. 103
 È esclusa la riscossione di tasse di mutazione cantonali e comunali in caso di ristrutturazioni ai sensi degli articoli 8 capoverso 3 e 24 capoversi 3 e 3quater della legge
-federale del 14 dicembre 199046 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
+federale del 14 dicembre 199047 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
 
 Sezione 3: Domanda d’iscrizione nel registro fondiario
 Art. 104
@@ -2455,10 +2463,15 @@ le modifiche derivanti da tali operazioni.
 
 del trapasso di proprietà di un fondo non appena l’operazione acquisisce validità
 giuridica se:
-
-46
+47
 
 36
+
+RS 642.14
+
+Disposizioni di complemento e d’applicazione del CO
+
+221.301
 
 a.
 
@@ -2471,12 +2484,6 @@ il fondo gli è stato trasferito mediante separazione;
 c.
 
 il fondo gli è stato trasferito mediante trasferimento di patrimonio.
-
-RS 642.14
-
-Disposizioni di complemento e d’applicazione del CO
-
-221.301
 
 3 Nei casi di cui al capoverso 2 lettere a e b il trapasso di proprietà dei fondi al
 
@@ -2516,6 +2523,13 @@ Principio
 partecipanti che hanno votato contro la fusione, la scissione o la trasformazione
 possono contestare la decisione entro due mesi dalla sua pubblicazione nel Foglio
 ufficiale svizzero di commercio. Se non occorre una pubblicazione, il termine decorre dal giorno della decisione.
+
+37
+
+221.301
+
+Legge sulla fusione
+
 2 I soci possono contestare la decisione anche se è stata adottata dall’organo superio-
 
 re di direzione o di amministrazione.
@@ -2526,12 +2540,6 @@ Conseguenze di un vizio
 1 Se un vizio può essere sanato, il giudice impartisce ai soggetti giuridici interessati
 
 un termine per provvedervi.
-37
-
-221.301
-
-Legge sulla fusione
-
 2 Se un vizio non è sanato entro il termine impartito o non è possibile sanarlo, il
 
 giudice annulla la decisione e ordina i provvedimenti necessari.
@@ -2549,7 +2557,7 @@ fatta salva la responsabilità dei promotori.
 trasformazione o del trasferimento di patrimonio rispondono, sia nei confronti dei
 soggetti giuridici, sia nei confronti dei singoli soci e creditori, del danno loro causato
 mediante la violazione, intenzionale o colposa, degli obblighi loro incombenti.
-3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni47. In caso di
+3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni48. In caso di
 fallimento di una società di capitali o di una società cooperativa, sono applicabili per
 analogia gli articoli 757, 764 capoverso 2, 827 e 920 del Codice delle obbligazioni.
 4 La responsabilità delle persone che agiscono per conto di un istituto di diritto
@@ -2568,7 +2576,7 @@ Disposizione transitoria
 La presente legge si applica alle fusioni, alle scissioni, alle trasformazioni e ai trasferimenti di patrimonio che sono notificati per iscrizione al registro di commercio
 dopo la sua entrata in vigore.
 
-47
+48
 
 38
 
@@ -2587,10 +2595,10 @@ Referendum ed entrata in vigore
 3 L’articolo 103 entra in vigore cinque anni dopo le altre disposizioni della presente
 
 legge.
-Data dell’entrata in vigore: 1° luglio 200448
+Data dell’entrata in vigore: 1° luglio 200449
 L’art. 103 entra in vigore il 1° luglio 2009
 
-48
+49
 
 DCF del 21 apr. 2004 (RU 2004 2653).
 
@@ -2606,28 +2614,28 @@ Allegato
 Modifica del diritto vigente
 I seguenti atti legislativi sono modificati come segue:
 
-1. Legge federale del 4 ottobre 199149 sul diritto fondiario rurale
+1. Legge federale del 4 ottobre 199150 sul diritto fondiario rurale
 Art. 62 lett. g
-...
+…
 
-2. Codice delle obbligazioni50
+2. Codice delle obbligazioni51
 Art. 181 cpv. 2 e 4
-...
+…
 Art. 182
 Abrogato
 Art. 704 cpv. 1 n. 8
 Abrogato
 Art. 727c cpv. 1
-...
+…
 Art. 738
-...
+…
 Art. 748–750
 Abrogati
 Art. 770 cpv. 3
 Abrogato
 
-49
 50
+51
 
 40
 
@@ -2641,29 +2649,29 @@ Disposizioni di complemento e d’applicazione del CO
 Art. 824–826
 Abrogati
 Art. 888 cpv. 2
-...
+…
 Art. 893 cpv. 2
-...
+…
 Art. 914
 Abrogato
 Art. 936a
-...
+…
 Disposizioni finali e transitorie dei titoli XXIV–XXXIII
 Art. 4
 Abrogato
 
-3. Legge federale del 24 marzo 200051 sul foro in materia civile
+3. Legge federale del 24 marzo 200052 sul foro in materia civile
 Art. 29a
-...
+…
 
-4. Legge federale del 18 dicembre 198752 sul diritto internazionale
+4. Legge federale del 18 dicembre 198753 sul diritto internazionale
 privato
 Art. 161, titolo marginale
-...
+…
 Art. 162, titolo marginale e cpv. 3
-...
-51
+…
 52
+53
 
 RS 272. La modifica qui appresso é inserita nella L menzionata.
 RS 291. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -2675,30 +2683,30 @@ RS 291. Le modifiche qui appresso sono inserite nella L menzionata.
 Legge sulla fusione
 
 Art. 163
-...
+…
 Art. 163a–163d
-...
+…
 Art. 164
-...
+…
 Art. 164a–164b
-...
+…
 Art. 165, titolo marginale
-...
+…
 
-5. Codice penale53
+5. Codice penale54
 Art. 326ter
-...
+…
 
-6. Legge federale del 27 giugno 197354 sulle tasse di bollo
+6. Legge federale del 27 giugno 197355 sulle tasse di bollo
 Art. 6 cpv. 1 lett. abis
 Concerne soltanto il testo tedesco.
 Art. 9 cpv. 1 lett. e
-...
+…
 Art. 14 cpv. 1 lett. b, i e j
-...
+…
 
-53
 54
+55
 
 42
 
@@ -2709,32 +2717,32 @@ Disposizioni di complemento e d’applicazione del CO
 
 221.301
 
-7. Legge federale del 14 dicembre 199055 sull’imposta federale diretta
+7. Legge federale del 14 dicembre 199056 sull’imposta federale diretta
 Art. 19, rubrica e cpv. 1 e 2
-...
+…
 Art. 61
-...
+…
 Art. 64 cpv. 1bis
-...
+…
 
-8. Legge federale del 14 dicembre 199056 sull’armonizzazione delle
+8. Legge federale del 14 dicembre 199057 sull’armonizzazione delle
 imposte dirette dei Cantoni e dei Comuni
 Art. 8 cpv. 3 e 3bis
-...
+…
 Art. 12 cpv. 4 lett. a
-...
+…
 Art. 24 cpv. 3, 3ter, 3quater, 3quinquies e 4bis
-...
+…
 Art. 72e
-...
+…
 
-9. Legge federale del 13 ottobre 196557 sull’imposta preventiva
+9. Legge federale del 13 ottobre 196558 sull’imposta preventiva
 Art. 5 cpv. 1 lett. a
-...
+…
 
-55
 56
 57
+58
 
 RS 642.11. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 642.14. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -2746,24 +2754,24 @@ RS 642.21. La modifica qui appresso é inserita nella L menzionata.
 
 Legge sulla fusione
 
-10. Legge federale del 25 giugno 198258 sulla previdenza professionale
+10. Legge federale del 25 giugno 198259 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità
 Art. 62 cpv. 3
-...
+…
 
-11. Legge dell’8 novembre 193459 sulle banche
+11. Legge dell’8 novembre 193460 sulle banche
 Art. 14
 Abrogato
 
-12. Legge del 23 giugno 197860 sulla sorveglianza degli assicuratori
+12. Legge del 23 giugno 197861 sulla sorveglianza degli assicuratori
 Art. 9a
-...
+…
 Art. 42 cpv. 1 lett. a n. 1
-...
+…
 
-58
 59
 60
+61
 
 44
 
