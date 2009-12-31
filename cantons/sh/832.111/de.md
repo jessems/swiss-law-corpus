@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/71171/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/71173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -215,9 +215,7 @@ von der Versicherungspflicht gelten die Rechtsmittel gemäss § 24
 des Dekretes sinngemäss.
 
 III. Prämienverbilligung
-22)
-
-§ 11
+§ 11 22)
 Die AHV-Ausgleichskasse stellt den ordentlich besteuerten Perso- Antragsnen, die am 1. Januar im Kanton Schaffhausen Wohnsitz haben formulare
 und aufgrund der Steuerdaten als mutmasslich beitragsberechtigt
 erkannt werden, ein Antragsformular zu.
@@ -380,7 +378,6 @@ dem Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen Fällen kann au
 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
 (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt. 7)
 § 21bis 16)
-1
 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der
 Europäischen Gemeinschaft wohnen, haben zusammen mit ihren
 anspruchsberechtigten Familienangehörigen einen gemeinschaftlichen Anspruch.
@@ -396,6 +393,8 @@ jeweiligen Mitgliedstaates.
 5
 Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der
 Prämienverbilligung orientiert. 20)
+1
+
 § 22
 1
 Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse beziehen. 29)
@@ -413,9 +412,7 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 832.111
 
-5)
-
-§ 23
+§ 23 5)
 Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit Asylsuchende,
 den nötigen Angaben betreffend die asylsuchenden und vorläufig vorläufig
 Aufgenommene
@@ -454,7 +451,7 @@ Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlu
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2010
 
 9
 
@@ -465,74 +462,93 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2009 29)
+Jahre 2010 30)
 1.
 
-Berechnungsgrundlagen, ordentliches Verfahren
+Berechnungsgrundlagen, ordentliches
+Verfahren
 
 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
-werden wie folgt festgelegt:
-a) Personen der Jahrgänge 1983 und älter
-Fr. 3’120.b) Personen der Jahrgänge 1984-1990
-Fr. 2’640.c) Kinder (Jahrgänge 1991 und jünger)
-Fr. 750.2
+werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
+a) Personen der Jahrgänge 1984 und älter
+Fr. 3’504.-b) Personen der Jahrgänge 1985 - 1991
+Fr. 3’216.-c) Kinder (Jahrgänge 1992 und jünger)
+Fr. 780.-2
+Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden, inkl. Hemmental) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1984 und älter
+Fr. 3’348.-b) Personen der Jahrgänge 1985 - 1991
+Fr. 2’916.-c) Kinder (Jahrgänge 1992 und jünger)
+Fr. 720.-3
 Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes wird
 auf 75 Prozent der Richtprämie festgelegt.
-3
-Zur Bestimmung des anrechenbaren Einkommens im Sinne von §
-12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2009 verfügbar
-sind.
 1
+
+Zur Bestimmung des anrechenbaren Einkommens im Sinne von §
+12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2010 verfügbar
+sind.
+
+4
 
 2.
 
 Richtprämien Sozialhilfe
 
 Die Richtprämien für Personen, die durch die öffentliche Sozialhilfe unterstützt werden (§ 19 des Dekretes, § 19 der Verordnung,
-Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1983 und älter
-Fr. 3'462.b) Personen der Jahrgänge 1984 - 1990
-Fr. 2’844.c) Kinder (Jahrgänge 1991 und jünger)
-Fr. 837.2
+Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall)
+wie folgt festgelegt:
+a) Personen der Jahrgänge 1984 und älter
+Fr. 3'822.-b) Personen der Jahrgänge 1985 - 1991
+Fr. 3’378.-c) Kinder (Jahrgänge 1992 und jünger)
+Fr. 894.-2
 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1983 und älter
-Fr. 3’306.b) Personen der Jahrgänge 1984-1990
-Fr. 2’712.c) Kinder (Jahrgänge 1991 und jünger)
-Fr. 795.1
+1
 
-3.
-
-Versand Antragsformulare
-
-Antragsformulare sind durch die AHV-Ausgleichskasse zumindest
-jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des Dekrets über den Vollzug
-des Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1983 und älter
-Fr. 25’750.10
+10
 
 Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-b) Alleinstehende Jahrgang 1984 bis 1988
-c) Verheiratete (gemeinsam besteuert)
-d) Zuschlag pro Kind Jahrgang 1991 und jünger
-e) Zuschlag pro Kind Jahrgang 1989 / 1990
+a) Personen der Jahrgänge 1984 und älter
+b) Personen der Jahrgänge 1985-1991
+c) Kinder (Jahrgänge 1992 und jünger)
 
-4.
+3.
 
 832.111
 
-Fr. 21’750.Fr. 51’750.Fr. 6'250.Fr. 22’000.-
+Fr. 3’576.-Fr. 3’066.-Fr. 822.--
+
+Versand Antragsformulare
+
+Antragsformulare sind durch die AHV-Ausgleichskasse in der
+Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
+Dekrets über den Vollzug des Krankenversicherungsgesetzes die
+folgenden Grenzwerte unterschreitet:
+a) Alleinstehende Jahrgang 1984 und älter
+Fr. 28’950.-b) Alleinstehende Jahrgang 1985 bis 1989
+Fr. 26’550.-c) Verheiratete (gemeinsam besteuert)
+Fr. 58’150.-d) Zuschlag pro Kind Jahrgang 1992 und jünger
+Fr. 6'500.-e) Zuschlag pro Kind Jahrgang 1990 / 1991
+Fr. 26’800.-2
+Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1984 und älter
+Fr. 27’650.-b) Alleinstehende Jahrgang 1985 bis 1989
+Fr. 24’050.-c) Verheiratete (gemeinsam besteuert)
+Fr. 55’550.-d) Zuschlag pro Kind Jahrgang 1992 und jünger
+Fr. 6'000.-e) Zuschlag pro Kind Jahrgang 1990 / 1991
+Fr. 24’300.-1
+
+4.
 
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2009;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2010;
 b) ordentliche Frist zur Einreichung der Anträge: 30. September
-2009;
-c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15.
-November 2009.
+2010;
+c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
+15. November 2010.
 
 5.
 
@@ -541,10 +557,22 @@ Auszahlung
 Die Prämienverbilligungsbeiträge werden grundsätzlich an die
 Krankenversicherer ausbezahlt. Die Auszahlung an die Versicherten erfolgt nur in Ausnahmefällen, insbesondere wenn der Krankenversicherer der anspruchsberechtigten Person sich nicht am
 Verfahren beteiligt oder in Fällen mit besonderem Klärungsbedarf.
+
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+11
+
+832.111
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
 2
 Bei Personen, die durch die öffentliche Sozialhilfe unterstützt werden, werden die Prämienverbilligungsbeiträge in der Regel an die
 Sozialhilfebehörden ausbezahlt.
-1
 
 Fussnoten:
 1) SHR 832.110.
@@ -562,17 +590,6 @@ den 1. Januar 1997 (Amtsblatt 1997, S. 137).
 12) Amtsblatt 1996, S. 939.
 13) Eingefügt durch RRB vom 21. Dezember 1999, in Kraft getreten am
 1. Januar 2000 (Amtsblatt 1999, S. 1900).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2009
-
-11
-
-832.111
-
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
 16) Eingefügt durch RRB vom 11. Juni 2002, in Kraft getreten am 1. Juni
 2002 (Amtsblatt 2002, S. 893).
 17) Fassung gemäss RRB vom 11. Juni 2002, in Kraft getreten am 1.
@@ -593,6 +610,8 @@ Oktober 2006 (Amtsblatt 2006, S. 1359).
 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 29) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1789).
+30) Fassung gemäss RRB vom 10. November 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1745).
 
 12
 
