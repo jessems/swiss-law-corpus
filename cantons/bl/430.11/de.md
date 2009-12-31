@@ -3,122 +3,115 @@ jurisdiction: "BL"
 number: "430.11"
 title: "Verordnung über die Gebühren zum Strassengesetz"
 lang: "de"
-version: "1997-07-22"
-source: "https://www.lexfind.ch/tolv/8832/de"
+version: "2010-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/430.11/versions/272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2441"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 430.11
 
-Verordnung
-über die Gebühren zum Strassengesetz
+Verordnung<br>über die Gebühren zum Strassengesetz
 
-2
+Vom 16.10.1990 (Stand 01.01.2010)
 
-430.11
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 26 Absatz 5, § 40 Absatz 3, § 41 Absatz 3 des Strassengesetzes vom 24. März 1986[^1], und § 158 Absatz 1 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches, beschliesst: \*
 
-c. Für Unterschreitung des gesetzlichen Abstandes bei Bäumen gemäss § 84 EG ZGB1
+###### § 1 \*
 
-12 Fr.
+<sup>1</sup> Für Bewilligungen des Tiefbauamtes für die Verlegung von Werkleitungen in Kantonsstrassen werden folgende Gebühren erhoben:
 
-2
+- a. Grundgebühr pro Gesuch: 180 Fr.
+- b. und eine Gebühr pro Laufmeter Leitungslänge: 30 Fr.
+- c. Bei grossem Verwaltungsaufwand oder komplizierten Verhältnissen kann eine zusätzliche Bearbeitungsgebühr bis 400 Fr. erhoben werden.
 
-Vom 16. Oktober 1990
+<sup>2</sup> Die Bearbeitungs- oder Grundgebühr gemäss Absatz 1 ist auch zu entrichten, wenn das Gesuch abgewiesen oder zurückgezogen wird.
+
+###### § 2 \*
+
+<sup>1</sup> Für Bewilligungen der Bau- und Umweltschutzdirektion für eine über den Gemeingebrauch hinausgehende Benutzung von Kantonsstrassen werden folgende Gebühren erhoben:
+
+- a. für ein Gerüst oder eine Bauplatzinstallation eine Grundgebühr: 180 Fr.
+- b. und eine Gebühr pro beanspruchte Fläche:
+- 1. 0–20 m²: 10 Fr./Woche
+- 2. 21–100 m²: 15 Fr./Woche
+- 3. über 100 m²: 30 Fr./Woche
+- c. Für eine provisorische Kabelüberquerung eine Grundgebühr: 120 Fr.
+- d. und eine Gebühr pro Woche: 10 Fr.
+
+<sup>2</sup> Bei grossem Vewaltungsaufwand oder komplizierten Verhältnissen kann eine zusätzliche Bearbeitungsgebühr bis 400 Fr. erhoben werden.
+
+<sup>3</sup> Die Bearbeitungs- oder Grundgebühr gemäss Absatz 1 ist auch zu entrichten, wenn das Gesuch abgewiesen oder zurückgezogen wird.
+
+<sup>4</sup> Für weitere Bewilligungen der Bau- und Umweltschutzdirektion für eine über den Gemeingebrauch hinausgehende Benutzung von Kantonsstrassen werden Gebühren erhoben, die sich nach dem Verwaltungsaufwand richten.
+
+<sup>5</sup> Die Sicherheitsdirektion kann bei Veranstaltungen für das Abstellen von Fahrzeugen auf vorübergehend hiefür reservierten Flächen von Kantonsstrassen eine Gebühr verlagen. Diese beträgt entsprechend der Dauer der Beanspruchung 5 bis 15 Fr. pro Fahrzeug.
+
+###### § 2a \*
+
+<sup>1</sup> Bei Unterschreitung des gesetzlichen Abstandes von Bäumen gegenüber Kantonsstrassen gemäss § 134 EG ZGB[^3] wird eine Grundgebühr von 180 Fr. erhoben, sowie eine Gebühr von 15 Fr. pro Baum.
+
+###### § 3 \*
+
+<sup>1</sup> Für Bewilligungen der Bau- und Umweltschutzdirektion für Einmündungen in Kantonsstrassen und Trottoir- oder Stellplattenabsenkungen werden folgende Gebühren erhoben:
+
+- a. für eine Einmündung in die Kantonsstrasse: 300 Fr.
+- b. für eine Trottoir- oder Stellplattenabsenkung: 200 Fr.
+
+<sup>2</sup> Bei grossem Verwaltungsaufwand oder komplizierten Verhältnissen kann eine zusätzliche Bearbeitungsgebühr bis 400 Fr. erhoben werden.
+
+<sup>3</sup> Die Bearbeitungs- oder Grundgebühr ist auch zu entrichten, wenn das Gesuch abgewiesen oder zurückgezogen wird.
+
+###### § 3a \*
+
+<sup>1</sup> Für die Bearbeitung von Gesuchen für Bauten und Anlagen im, über und unter dem Areal von Kantonsstrassen sowie die Erteilung der entsprechenden Bewilligungen werden Gebühren erhoben, die sich nach dem Verwaltungsaufwand richten.
+
+<sup>2</sup> Die Kosten für den Aufwand zur Prüfung eines Bauvorhabens durch externe Fachspezialisten sind vom Gesuchsteller zu übernehmen.
+
+###### § 4
+
+<sup>1</sup> Die Einwohner-, Bürger- und Kirchgemeinden entrichten keine Gebühren.
+
+<sup>2</sup> Fernmeldeunternehmen bezahlen aufgrund des Fernmeldegesetzes vom 30. April 1997[^4] nur die Grundgebühr. \*
+
+###### § 5
+
+<sup>1</sup> Die Verordnung vom 24. März 1987[^5] über die Gebühren zum Strassengesetz wird aufgehoben.
+
+###### § 6
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1991 in Kraft.
 
 GS 30.389
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 26 Absatz
-5, 40 Absatz 3, und 41 Absatz 3 des Strassengesetzes vom 24. März 19861,
-beschliesst:
-§1
-1
-Für Bewilligungen des Tiefbauamtes für die Verlegung von Werkleitungen in
-Kantons- und Nationalstrassen werden folgende Gebühren erhoben:
-a. Grundgebühr pro Gesuch
-und pro Laufmeter Leitungen in Längs- und/oder Querrichtung
-b. eine zusätzliche Bearbeitungsgebühr bei einem grossen Verwaltungsaufwand oder komplizierten Verhältnissen
+# Änderungstabelle - Nach Beschlussdatum
 
-120 Fr.
-25 Fr.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.10.1990 | 01.01.1991 | Erlass | Erstfassung | GS 30.389 |
+| 10.11.2009 | 01.01.2010 | Ingress | geändert | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 1 | totalrevidiert | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 2 | totalrevidiert | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 2a | eingefügt | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 3 | totalrevidiert | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 3a | eingefügt | GS 36.1230 |
+| 10.11.2009 | 01.01.2010 | § 4 Abs. 2 | eingefügt | GS 36.1230 |
 
-bis 240 Fr.
-Die Grundgebühr ist auch zu entrichten, wenn das Gesuch abgewiesen oder
-zurückgezogen wird.
-2
+# Änderungstabelle - Nach Paragraf
 
-§2
-1
-Für Bewilligungen der Bau- und Umweltschutzdirektion für eine über den Gemeingebrauch hinausgehende Benutzung von Kantons- und Nationalstrassen
-werden folgende Gebühren erhoben:
-a. für ein Gerüst oder eine Bauplatzinstallation
-eine Grundgebühr
-120 Fr.
-2
-und je nach beanspruchter Fläche
-0–20 m
-6 Fr./Woche
-21–100 m2 12 Fr./Woche
-über 100 m2 25 Fr./Woche
-b. für eine provisorische Kabelüberquerung eine Grundgebühr
-und
-1
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.10.1990 | 01.01.1991 | Erstfassung | GS 30.389 |
+| Ingress | 10.11.2009 | 01.01.2010 | geändert | GS 36.1230 |
+| § 1 | 10.11.2009 | 01.01.2010 | totalrevidiert | GS 36.1230 |
+| § 2 | 10.11.2009 | 01.01.2010 | totalrevidiert | GS 36.1230 |
+| § 2a | 10.11.2009 | 01.01.2010 | eingefügt | GS 36.1230 |
+| § 3 | 10.11.2009 | 01.01.2010 | totalrevidiert | GS 36.1230 |
+| § 3a | 10.11.2009 | 01.01.2010 | eingefügt | GS 36.1230 |
+| § 4 Abs. 2 | 10.11.2009 | 01.01.2010 | eingefügt | GS 36.1230 |
 
-GS 29.252, SGS 430
-
-59 - 1.9.1997
-
-60 Fr.
-6 Fr./Woche
-
-Bei grossem Vewaltungsaufwand oder komplizierten Verhältnissen kann eine
-zusätzliche Bearbeitungsgebühr bis 300 Fr. erhoben werden.
-3
-Die Bearbeitungs- oder Grundgebühr gemäss Absatz 1 ist auch zu entrichten,
-wenn das Gesuch abgewiesen oder zurückgezogen wird.
-4
-Für weitere Bewilligungen der Bau- und Umweltschutzdirektion für eine über den
-Gemeingebrauch hinausgehende Benutzung von Kantons- und Nationalstrassen
-werden Gebühren erhoben, die sich nach dem Verwaltungsaufwand richten.
-5
-Die Justiz-, Polizei- und Militärdirektion kann bei Veranstaltungen für das Abstellen von Fahrzeugen auf vorübergehend hiefür reservierten Flächen von
-Kantons- und Nationalstrassen eine Gebühr verlagen. Diese beträgt entsprechend der Dauer der Beanspruchung 5 bis 15 Fr.2
-§3
-1
-Für Bewilligungen der Bau- und Umweltschutzdirektion für Bauten und Anlagen
-im, über und unter dem Areal von Kantons- und Nationalstrassen werden folgende Gebühren erhoben:
-a. für eine Einmündung in die Kantonsstrasse: 180 Fr.
-b. für eine Trottoir- oder Stellplattenabsenkung: 120 Fr.
-2
-Bei grossem Verwaltungsaufwand oder komplizierten Verhältnissen kann eine
-zusätzliche Bearbeitungsgebühr bis 300 Fr. erhoben werden.
-3
-Die Bearbeitungs- oder Grundgebühr gemäss Absatz 1 ist auch zu entrichten,
-wenn das Gesuch abgewiesen oder zurückgezogen wird.
-4
-Für die Bearbeitung von Gesuchen für weitere Bauten und Anlagen im, über und
-unter dem Areal von Kantons- und Nationalstrassen sowie die Erteilung der
-entsprechenden Bewilligungen werden Gebühren erhoben, die sich nach dem
-Verwaltungsaufwand richten.
-§4
-Die Einwohner-, Bürger- und Kirchgemeinden entrichten keine Gebühren.
-§5
-Die Verordnung vom 24. März 19873 über die Gebühren zum Strassengesetz wird
-aufgehoben.
-§6
-1
-2
-3
-
-GS 16.104, SGS 211
-Ergänzung vom 22. Juli 1997 (GS 32.899), in Kraft seit 22. Juli 1997.
-GS 29.402
-
-3
-Diese Verordnung tritt am 1. Januar 1991 in Kraft.
-
-59 - 1.9.1997
-
-430.11
+[^1]: GS 29.252, SGS 430
+[^2]: GS 36.153, SGS 211
+[^3]: GS 36.153, SGS 211
+[^4]: SR 784.10
+[^5]: GS 29.402
