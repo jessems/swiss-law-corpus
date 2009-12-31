@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.211.5"
 title: "Règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE)"
 lang: "fr"
-version: "2008-07-02"
-source: "https://www.lexfind.ch/tolv/63708/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12160"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juillet
 
 Règlement
 de l'Ecole supérieure du canton de Neuchâtel (ESNE)
+
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -59,7 +63,9 @@ l'ensemble des formations offertes sur la base de l'ordonnance du DFE
 concernant les conditions minimales de reconnaissance des filières de
 formation et des études post-diplômes des écoles supérieures.
 
-FO 2008 No 33
+o
+
+FO 2008 N 33
 1)
 RS 412.10
 2)
@@ -96,7 +102,7 @@ TITRE III
 Comité directeur
 Composition
 
-Art. 5
+Art. 56)
 
 1
 
@@ -104,7 +110,7 @@ Le comité directeur de l'ESNE est composé des membres suivants:
 
 a) un président;
 b) les responsables de filières ES et/ou les directeurs des écoles concernées;
-c) le chef du service de la formation professionnelle et des lycées;
+c) le chef du service des formations postobligatoires;
 d) les directeurs des établissements de formation professionnelle.
 2
 
@@ -141,12 +147,22 @@ procédures de qualification et à la coordination dans les différents cursus;
 g) étudier et s'assurer de la mise en œuvre de toutes les mesures qui
 permettront d'optimiser l'offre cantonale aux plans structurel, opérationnel et
 financier;
+
+6)
+
+2
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N°39) avec effet rétroactif au 1
+2010
+
+er
+
+janvier
+
+414.211.5
 h) veiller à l'application des décisions prises par les instances cantonales,
 intercantonales et fédérales en matière de formations ES. Au besoin,
 adresser à ces instances ses prises de position ou propositions;
-2
-
-414.211.5
 i) veiller à la représentation et à la défense des filières de l'ESNE aux plans
 intercantonal, national et international.
 
