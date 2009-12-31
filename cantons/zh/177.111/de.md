@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119812/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ A. Stellenplan
 § 3.
 enthält:
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 1
 
@@ -136,7 +136,7 @@ die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wied
 a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 3
 
@@ -144,7 +144,7 @@ Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
 Vollzugsverordnung zum Personalgesetz
 
-b. in Bereichen, in denen die öffentliche Ausschreibung auf Grund der
+b. in Bereichen, in denen die öffentliche Ausschreibung aufgrund der
 erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
 Anstellungsbehörde
 
@@ -154,14 +154,15 @@ b. die Änderung des Beschäftigungsgrades,
 c. die Versetzung,
 d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
 Personalverordnung3,
-e. den Stufenaufstieg, die Beförderung sowie die Rückstufung,
-f. die Entlassung aus dem Arbeitsverhältnis.
+32
+e. die Individuelle Lohnerhöhung und die Rückstufung,
+f.
+die Entlassung aus dem Arbeitsverhältnis.
 2 Der Regierungsrat ist zuständig für die Anstellung und Entlassung,
-die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist
-zuständig für Änderungen des Beschäftigungsgrades, Beförderungen,
-Stufenaufstieg, Rückstufungen und die Gewährung von Zulagen. Für die
-Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der
-Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.
+die Festsetzung des Lohnes und die Versetzung der Angestellten ab
+Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist zuständig für Änderungen des Beschäftigungsgrades, Individuelle
+Lohnerhöhungen, Rückstufungen und die Gewährung von Zulagen.
+Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.32
 3 Für die Anstellung und Entlassung, die Festsetzung des Lohnes
 und die Versetzung von Chefärztinnen und Chefärzten ist die Gesundheitsdirektion zuständig.
 4 Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3
@@ -182,15 +183,16 @@ Eintrittsdatum
 § 14. 1 Zur Berechnung der Dienstjahre wird für alle Angestellten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum
 festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten,
 für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
-2 Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
-Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit
-zu berücksichtigen ist.
+
 4
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+2 Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
+Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit
+zu berücksichtigen ist.
 3 Das fiktive Eintrittsdatum wird durch die Anstellungsbehörde
 festgelegt und angepasst. Für Angestellte mit gleichzeitig mehreren
 Arbeitsverhältnissen ist diejenige Behörde zuständig, bei der die erste
@@ -218,24 +220,28 @@ verkürzt werden.
 2 Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
 3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn
 die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
-§ 16 a.25 1 Für Restrukturierungen und Stellenabbau gemäss § 16 Restrukturierung,
-Abs. 1 lit. b gelten die §§ 16 b–17.
-Stellenabbau,
-2 Bei unverschuldeten Entlassungen in Einzelfällen gelten die
-unverschuldete
-Entlassung
-§§ 16 b und 16 e–17.
-3 Bezieht eine Institution Staatsbeiträge, gelten die Kosten für einen a. Geltungsbereich
-Sozialplan, der in Übereinstimmung mit den vorliegenden Regelungen
-ergeht, als ordentliche Personalkosten.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 5
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
+
+Restrukturierung,
+Stellenabbau,
+unverschuldete
+Entlassung
+a. Geltungsbereich
+
+§ 16 a.25 1 Für Restrukturierungen und Stellenabbau gemäss § 16
+Abs. 1 lit. b gelten die §§ 16 b–17.
+2 Bei unverschuldeten Entlassungen in Einzelfällen gelten die
+§§ 16 b und 16 e–17.
+3 Bezieht eine Institution Staatsbeiträge, gelten die Kosten für einen
+Sozialplan, der in Übereinstimmung mit den vorliegenden Regelungen
+ergeht, als ordentliche Personalkosten.
 
 b. Vermeiden
 von
@@ -274,18 +280,18 @@ e. Begleitangebote
 
 § 16 e.25 1 Der Kanton stellt ein Beratungsangebot zur Verfügung,
 um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
+6
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 2 Für weitergehende Unterstützungsmassnahmen wie Aus- oder
 Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder
 psychologische Beratungen kann der Kanton Beiträge bis zu höchstens
 vier Monatslöhnen leisten.
 3 Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000
 liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
-
-6
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 § 16 f.25 Geraten Mitarbeitende durch eine Entlassung in eine f. Härtefälle
 Notlage, die durch die Leistungen gemäss den übrigen Bestimmungen
@@ -348,10 +354,11 @@ ab 60
 9–15
 10–15
 
-3 Berücksichtigt werden im Rahmen der persönlichen Verhältnisse
+3
+
+Berücksichtigt werden im Rahmen der persönlichen Verhältnisse
 insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
 Stellenverlusts.
-
 § 17.20 1 Die Abfindung wird festgesetzt durch:
 h. Verfahren;
 Kürzung26
@@ -362,13 +369,8 @@ für das übrige Personal.
 2 Die Abfindung wird als Einmalzahlung mit der Beendigung des
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
-3 Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
-vom bisherigen und neuen Beschäftigungsgrad um das während der
-Abfindungsdauer erzielte Erwerbseinkommen gekürzt.
-4 In den übrigen Fällen wird die Abfindung um die Hälfte des
-während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 7
 
@@ -376,6 +378,11 @@ während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
 
 Vollzugsverordnung zum Personalgesetz
 
+3 Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
+vom bisherigen und neuen Beschäftigungsgrad um das während der
+Abfindungsdauer erzielte Erwerbseinkommen gekürzt.
+4 In den übrigen Fällen wird die Abfindung um die Hälfte des
+während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
 5 Unterlässt die oder der Angestellte die Information der verfügenden Stelle, so erkundigt sich diese nach Ablauf der Abfindungsdauer
 nach dem erzielten Einkommen und verfügt die Rückforderung.
 
@@ -384,7 +391,7 @@ im Zusammenhang mit der
 Leistung oder
 dem Verhalten
 
-§ 18.20 1 Wird eine Kündigung auf Grund mangelnder Leistung
+§ 18.20 1 Wird eine Kündigung aufgrund mangelnder Leistung
 oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der
 oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu
 eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges
@@ -399,7 +406,7 @@ b. die betroffene Person nicht gewillt ist, ihre Leistung oder ihr Verhalten wä
 4 Fällt die Mitarbeiterbeurteilung innerhalb eines Jahres seit Ablauf der Bewährungsfrist erneut ungenügend aus, kann nach Klärung
 des Sachverhalts ohne Ansetzen einer neuen Bewährungsfrist gekündigt werden.
 5 Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen
-Stellungnahme ein. Ergeben sich auf Grund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe,
+Stellungnahme ein. Ergeben sich aufgrund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe,
 trifft die zur Kündigung zuständige Instanz von Amtes wegen die
 erforderlichen Abklärungen.
 
@@ -407,17 +414,16 @@ Invalidität
 
 § 19.24 1 Die Direktion, das zuständige oberste kantonale Gericht
 oder die von ihnen ermächtigten Amtsstellen können eine vertrauensärztliche Untersuchung veranlassen.
-2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
-Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad
-der Invalidität ganz oder teilweise aufzulösen. Dabei wird geprüft, ob
-eine Neuanstellung im Rahmen des Sozialstellenplans möglich ist.
-
 8
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
+Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad
+der Invalidität ganz oder teilweise aufzulösen. Dabei wird geprüft, ob
+eine Neuanstellung im Rahmen des Sozialstellenplans möglich ist.
 3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
 Invaliderklärung folgenden Monats. Falls der Invaliderklärung eine
 Dienstaussetzung von mehr als drei Monaten vorausgegangen ist,
@@ -447,9 +453,7 @@ mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsä
 a. Personalakten
 2 Zu den Personalakten gehören insbesondere
 a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-b. Bewerbungsunterlagen,
-
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 9
 
@@ -457,6 +461,7 @@ b. Bewerbungsunterlagen,
 
 Vollzugsverordnung zum Personalgesetz
 
+b. Bewerbungsunterlagen,
 c. Akten, die im Rahmen des Anstellungsverfahrens angelegt werden, wie zusätzlich eingeholte Informationen, grafologische Gutachten, andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen über Einstellungsgespräche, Auszüge aus dem Strafregister
 und Leumundsberichte,
 d. Verfügungen sowie die dazu gehörenden Akten,
@@ -492,7 +497,6 @@ geführte Datensammlungen
 
 § 23. Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung
 von Personendaten gelten auch für elektronisch geführte Datensammlungen.
-
 10
 
 Vollzugsverordnung zum Personalgesetz
@@ -519,15 +523,16 @@ werden muss.
 2 Die vorgesetzte Stelle leitet die Meldungen den zur Führung der
 Personaldossiers und zur Bearbeitung der Personalinformationssysteme zuständigen Stellen weiter.
 § 27. Anträgen zu Personalgeschäften an die zuständige Stelle Bekanntgabe
-sind die zur Beurteilung notwendigen Personalakten, bei Beförderun- von Personengen insbesondere die entsprechende Mitarbeiterbeurteilung beizulegen. daten
+sind die zur Beurteilung notwendigen Personalakten, bei Individuellen von PersonenLohnerhöhungen32 insbesondere die entsprechende Mitarbeiterbeurtei- daten
+lung beizulegen.
 § 28. 1 Haupt- und Nebendossiers sind durch die zur Führung Aufbewahrung
 zuständige Dienststelle periodisch zu überprüfen. Personalakten, die der Daten
 weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive
 gemäss Archivgesetz6 und Archivverordnung7.
-2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
+2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr aufgrund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
 Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 11
 
@@ -558,7 +563,7 @@ d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur
 e. Hinweis auf andere Arbeitsverhältnisse,
 f. für den Bezug von Familienzulagen30: Name, Geburtsdatum und
 gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der
-oder dem die Familienzulage30 ausgerichtet wird.
+oder dem die Familienzulage30 ausgerichtet wird,
 g. Stellenbeschreibung,
 h. Stellenplan,
 i. Ausbildung und berufliche Laufbahn,
@@ -607,7 +612,7 @@ A. Allgemeine Bestimmungen
 1: Administrative Funktionen,
 2: Technische und handwerkliche Funktionen,
 3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 13
 
@@ -650,8 +655,8 @@ Lohnklasse
 
 Anfangslohn
 
-§ 36. 1 Anfangseinreihungen in den Leistungsstufen der Einreihungsklasse oder in einer Leistungsklasse müssen besonders begründet und in einer Leistungsklasse überdies von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt
-werden.
+§ 36. 1 Anfangseinreihungen in einer Leistungsklasse müssen begründet und von der vorgesetzten Direktion oder vom zuständigen
+obersten kantonalen Gericht genehmigt werden.32
 2 Der Regierungsrat und die obersten kantonalen Gerichte können
 nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des
 Anfangslohnes erlassen.
@@ -662,25 +667,23 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-§ 37. 1 Ordentliche Beförderungstermine sind der 1. Januar und Termine für
-Beförderungen,
-der 1. Juli.
-Rückstufungen
-2 Beförderungen als Anerkennung für den Erwerb eines besondern
-und Zulagen
-Fachausweises oder den Abschluss einer beruflichen Weiterbildung,
-an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn eines
-Monats vorgenommen werden.20
+§ 37. 1 Ordentliche Termine für Individuelle Lohnerhöhungen32 Termine für
+Individuelle
+sind der 1. Januar und der 1. Juli.
+Lohnerhöhun2 Individuelle Lohnerhöhungen32 als Anerkennung für den Erwerb
+gen, Rückeines besondern Fachausweises oder den Abschluss einer beruflichen stufungen
+32
+Weiterbildung, an der ein hohes dienstliches Interesse besteht, können und Zulagen
+ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn
+eines Monats vorgenommen werden.20
 3 Rückstufungen im Sinne der Personalverordnung3 sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.20
 4 Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung3 sind nicht
-an die Beförderungstermine gebunden.
-§ 38. 1 Der Regierungsrat beschliesst mit dem Voranschlag den Ergänzende
-prozentualen Anteil der Lohnsumme für Stufenaufstiege und Beför- Bestimmungen
-derungen.
-2 Bei der Beförderung in die erste und zweite Leistungsklasse werden zunächst zum bisherigen Lohn drei Prozent des Minimums der
-Leistungsklasse addiert. Der neue Lohn wird um eine bis drei Stufen
-oberhalb dieses Minimalbetrages festgelegt. In begründeten Fällen
-können die vorgesetzte Direktion oder das zuständige oberste kantonale Gericht mehr als drei Stufen bewilligen.
+an die Termine für Individuelle Lohnerhöhungen32 gebunden.
+§ 38.32 1 Der Regierungsrat beschliesst mit dem Budget den pro- Ergänzende
+zentualen Anteil der Lohnsumme für Individuelle Lohnerhöhungen Bestimmungen
+und Einmalzulagen.
+2 Bei der Individuellen Lohnerhöhung in die erste oder zweite Leistungsklasse wird der neue Lohn um zwei bis fünf Lohnstufen der
+neuen Klasse oberhalb des Betrages des bisherigen Lohnes festgelegt.
 3 Das Verfahren zur Festsetzung des neuen Lohnes gemäss Abs. 2
 gilt auch, wenn eine Stelle neu eingereiht wird.
 § 39. 1 Der Regierungsrat regelt die Lohnabzüge für interne Ver- Interne
@@ -688,7 +691,7 @@ Verpflegung,
 pflegung.
 Dienst- und
 2 Die Abzüge für Dienstwohnungen sowie die Mietzinse für PerMietwohnung
-sonalmietwohnungen werden von den Direktionen auf Grund von
+sonalmietwohnungen werden von den Direktionen aufgrund von
 Richtlinien der Finanzdirektion festgesetzt.
 3 Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei
 der Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod
@@ -699,8 +702,11 @@ a. Zeitpunkt,
 2 Vorschüsse dürfen nur für den laufenden Monat und im Falle einer Vorschüsse
 Notlage der oder des Angestellten ausbezahlt werden. Der Vorschuss
 muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
+§ 41. 1 Bei Eintritt oder Austritt oder bei Änderung des Arbeits- b. Zeitpunkt
+verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
+Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 15
 
@@ -708,12 +714,6 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 
 Vollzugsverordnung zum Personalgesetz
 
-b. Zeitpunkt
-des Ein- und
-Austritts
-
-§ 41. 1 Bei Eintritt oder Austritt oder bei Änderung des Arbeitsverhältnisses im Verlaufe eines Monats wird der Lohn nach den zum
-Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet.
 2 Bei Eintritt zu Beginn einer Woche wird der Lohn vom ersten
 Montag an, bei Austritt auf das Ende einer Woche bis und mit dem
 letzten Sonntag ausgerichtet.
@@ -739,17 +739,20 @@ Einmalzulagen
 und andere
 Anreize
 
-§ 44. 1 Eine Zulage gemäss § 26 Abs. 3 Personalverordnung3 kann
-als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet
-werden. Sie ist bis zu höchstens Fr. 5000 pro Person und Jahr zulässig.
-Sie ist nicht VKS-versichert, jedoch AHV- und steuerpflichtig.
-2 Voraussetzung der Zulage sind besondere, die Erwartungen übersteigende qualitative oder quantitative Leistungen, wie die umfassende und effiziente Erfüllung des Leistungsauftrages oder von Zielvereinbarungen, die Bewältigung anspruchsvoller und erfolgreicher
-Projektarbeiten oder ein besonderes Engagement, das zu Leistungssteigerungen führt oder sich positiv auf das Arbeitsklima auswirkt.
-Eine Mitarbeiterbeurteilung ist nicht erforderlich.
-3 An Stelle einer Zulage gemäss § 26 Abs. 3 oder 4 der Personalverordnung kann bezahlter Urlaub gewährt oder bis zu einem Wert
-von Fr. 500 ein Naturalgeschenk ausgerichtet werden. Urlaub ist zu
-gewähren, sofern die oder der Angestellte dies wünscht und der
-Betrieb es zulässt.20
+§ 44.32 1 Eine Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung3 kann als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet werden. Sie beträgt mindestens Fr. 500 und höchstens
+Fr. 8000 pro Person und Jahr.
+2 Voraussetzungen für die Ausrichtung einer Einmalzulage sind
+qualitative oder quantitative Leistungen, welche die Erwartungen nach
+der entsprechenden Stellenbeschreibung übersteigen, wie eine sehr
+gute Leistung auf einem Gebiet oder Teilgebiet des Aufgabenbereichs,
+eine besonders erfolgreiche Problemlösung oder Auftragserledigung,
+eine besonders erfolgreiche Projektarbeit oder Teamarbeit oder ein
+Engagement, das zu einer Verbesserung der Zusammenarbeit oder des
+Arbeitsklimas führt. Eine Mitarbeiterbeurteilung ist nicht erforderlich.
+3 Anstelle einer Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung3 kann bezahlter Urlaub bis zu zehn Tagen gewährt oder
+ein Naturalgeschenk bis zu einem Wert von Fr. 500 ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies
+wünscht und der Betrieb es zulässt.
+4 Für Einmalzulagen werden 0,2 bis 0,4% der Lohnsumme budgetiert.
 
 Dienstaltersgeschenk
 a. Bemessung
@@ -757,7 +760,6 @@ a. Bemessung
 § 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn
 zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter,
 jedoch ohne Familienzulage30, berechnet.
-
 16
 
 Vollzugsverordnung zum Personalgesetz
@@ -801,7 +803,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 17
 
@@ -840,7 +842,7 @@ Taggelder,
 Sitzungsgelder,
 Spesen
 
-§ 55.15 1 Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Erfahrungsstufe 0 der jeweiligen Einreihungsklasse.
+§ 55.32 1 Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.
 2 Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss
 den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet.
 Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
@@ -861,8 +863,8 @@ Vollzugsverordnung zum Personalgesetz
 Wohnort zum Sitzungsort zu.
 6 Beträgt die voraussichtliche oder tatsächliche Entschädigung der
 Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss
-Lohnklasse 18, Erfahrungsstufe 4, gelten die folgenden Bestimmungen
-des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung3
+Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des
+Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung3
 sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
 
 IV. Teuerungszulage und Familienzulagen30
@@ -897,7 +899,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 19
 
@@ -994,7 +996,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 21
 
@@ -1005,7 +1007,7 @@ Vollzugsverordnung zum Personalgesetz
 Übernachtungskosten
 
 § 70. 1 Für Übernachtungen werden in der Regel die Ansätze für
-Hotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenheiten können ausnahmsweise die Kosten einer höheren Preiskategorie
+Hotels mittlerer Preislage vergütet. Aufgrund örtlicher Gegebenheiten können ausnahmsweise die Kosten einer höheren Preiskategorie
 entschädigt werden.
 2 Vergütet werden die tatsächlichen Hotelkosten einschliesslich
 Frühstück, aber ohne Privatauslagen.
@@ -1099,7 +1101,7 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 23
 
@@ -1194,7 +1196,7 @@ der eigenen Partnerschaft
 
 3 Arbeitstage
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 25
 
@@ -1350,7 +1352,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 27
 
@@ -1447,7 +1449,7 @@ den Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 29
 
@@ -1539,7 +1541,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 31
 
@@ -1628,7 +1630,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 33
 
@@ -1703,7 +1705,7 @@ Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die obligatorisch
 Unfallversicherung10 versichert sind, erbringt der Staat die dort vorge- versicherte
 Personen
 sehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch
-die Unfallversicherung auf Grund des Haupterwerbs versichert ist.
+die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 E. Leistungen im Todesfall
 § 111. 1 Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
@@ -1716,7 +1718,7 @@ Beendigung.30
 vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch
 auf Ausrichtung eines Dienstaltersgeschenkes.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 35
 
@@ -1782,7 +1784,7 @@ A. Arbeitszeit, Überzeit
 § 116. 1 Die Arbeitszeit beträgt in der Regel 42 Stunden pro Grundsätze
 Woche. Sie wird grundsätzlich auf fünf Tage verteilt, wobei der Samstag und Sonntag arbeitsfrei sind.
 2 Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der obersten kantonalen Gerichte für die Rechtspflege.
-3 Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen × 42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit auf Grund des reduzierten
+3 Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen × 42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit aufgrund des reduzierten
 Beschäftigungsgrades ermittelt. Für die Berechnung der Netto-Jahresarbeitszeit werden der individuelle Ferienanspruch, die auf einen
 Wochentag fallenden Ruhetage sowie Arbeitszeitreduktionen vor
 Ruhetagen in Abzug gebracht.
@@ -1807,7 +1809,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 37
 
@@ -1902,7 +1904,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 39
 
@@ -1967,8 +1969,7 @@ Projektzeiterfassung einführen.
 ministration der Arbeitszeitregelung. Ihr obliegen, soweit die Direk- der Ämter
 tion nicht besondere Weisungen erteilt, insbesondere
 a. die Verwaltung der Jahreskontrolle über Dienstaussetzungen wegen Krankheit, Unfalls, bezahlten oder unbezahlten Urlaubs, Ferien und Militärdienst für alle Angestellten ihres Amtes. Diese
-Jahreskontrollen werden auf Grund der Monatsabrechnungen
-nachgeführt und sind im Falle von Differenzen verbindlich.
+Jahreskontrollen werden aufgrund der Monatsabrechnungen nachgeführt und sind im Falle von Differenzen verbindlich.
 b. die Instruktion des neu eintretenden Personals.
 § 131. Die Direktionen oder die von ihnen hiezu ermächtigten Besondere
 Ämter können, soweit besondere Verhältnisse wie Schichtbetrieb, Verhältnisse,
@@ -1994,7 +1995,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiterausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 41
 
@@ -2042,11 +2043,11 @@ einer Administrativuntersuchung beantragen.
 Mitarbeiterbeurteilung
 a. Grundsatz
 
-§ 136. 1 Die Angestellten sind von den Vorgesetzten mindestens
-alle zwei Jahre zu beurteilen, ferner in denjenigen Fällen, in denen
-Gesetz und Verordnungen eine zusätzliche Mitarbeiterbeurteilung
-vorschreiben.
+§ 136. 1 Die Angestellten sind von den Vorgesetzten einmal pro
+Jahr zu beurteilen, ferner in denjenigen Fällen, in denen Gesetz und
+Verordnung eine zusätzliche Mitarbeiterbeurteilung vorschreiben.32
 2 Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals sowie die Beurteilung der Leistungen und des Verhaltens.
+
 42
 
 Vollzugsverordnung zum Personalgesetz
@@ -2081,7 +2082,7 @@ Arbeitszeugnis
 Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 43
 
@@ -2162,7 +2163,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 45
 
@@ -2242,7 +2243,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 47
 
@@ -2332,7 +2333,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 49
 
@@ -2360,8 +2361,8 @@ Aushilfen
 als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei
 Jahre angestellt werden.24
 2 Die Direktionen, die obersten kantonalen Gerichte oder die von
-ihnen ermächtigten Amtsstellen können im Rahmen des Voranschlags
-Aushilfen anstellen.20
+ihnen ermächtigten Amtsstellen können im Rahmen des Budgets
+Aushilfen anstellen.32
 3 Für das Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat und die obersten kantonalen Gerichte keine besondern
 Vorschriften erlassen.
 4 Der Lohn wird gemäss einer Lohnklasse des Einreihungsplans
@@ -2424,7 +2425,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstj
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 51
 
@@ -2510,8 +2511,10 @@ Kraft seit 1. Januar 2009.
 Kraft seit 1. Januar 2009.
 31 Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347).
 In Kraft seit 1. Januar 2009.
+32 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft
+seit 1. Januar 2010.
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 53
 
@@ -2605,7 +2608,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 55
 
@@ -2704,7 +2707,7 @@ Forstwart/in mbA
 Gärtner/in
 Hausmeister/in
 Hauswirtschaftliche/r Equipenchef/in
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 57
 
@@ -2804,7 +2807,7 @@ Polizeisoldat des Polizeikorps
 Programmierer/in
 Rechnungsführer/in
 Revisionsassistent/in
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 59
 
@@ -2904,7 +2907,7 @@ Stationsleiter/in
 Techniker/in
 Therapeut/in mbA
 Unterrichtsassistent/in
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 61
 
@@ -3004,7 +3007,7 @@ Revisor/in
 Sanitätschef/in
 Sektorleiter/in
 Stationsleiter/in
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 63
 
@@ -3101,7 +3104,7 @@ Chef/in des Rechnungswesens
 Controller/in mbA
 Habilitierte/r Oberassistent/in
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 65
 
@@ -3200,7 +3203,7 @@ Leiter/in des Pflegedienstes
 Notar/in
 Staatsanwalt/-anwältin
 Statthalter/in
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 67
 
@@ -3266,707 +3269,588 @@ Präsident/in des Kirchenrates
 Staatsschreiber/in
 Verwaltungsdirektor/in des Universitätsspitals
 
-1. 4. 09 - 64
+1. 4. 10 - 68
 
 69
 
-70
-
-65 643
-64 328
-63 013
-61 695
-60 380
-59 064
-
-57 747
-56 210
-54 676
-53 137
-51 602
-50 067
-48 531
-46 994
-45 462
-
-43 874
-42 282
-
-1. Maximum
-Erfahrungsstufe 8
-Erfahrungsstufe 7
-Erfahrungsstufe 6
-Erfahrungsstufe 5
-Erfahrungsstufe 4
-Erfahrungsstufe 3
-Erfahrungsstufe 2
-Erfahrungsstufe 1
-Erfahrungsstufe 0
-
+Lohnstufe 29
+Lohnstufe 28
+Lohnstufe 27
+Lohnstufe 26
+Lohnstufe 25
+Lohnstufe 24
+Lohnstufe 23
+Lohnstufe 22
+Lohnstufe 21
+Lohnstufe 20
+Lohnstufe 19
+Lohnstufe 18
+Lohnstufe 17
+Lohnstufe 16
+Lohnstufe 15
+Lohnstufe 14
+Lohnstufe 13
+Lohnstufe 12
+Lohnstufe 11
+Lohnstufe 10
+Lohnstufe 9
+Lohnstufe 8
+Lohnstufe 7
+Lohnstufe 6
+Lohnstufe 5
+Lohnstufe 4
+Lohnstufe 3
+Lohnstufe 2
+Lohnstufe 1
 Anlaufstufe 1
 Anlaufstufe 2
 
-1
-
-2. Maximum
-Leistungsstufe 6
-Leistungsstufe 5
-Leistungsstufe 4
-Leistungsstufe 3
-Leistungsstufe 2
-Leistungsstufe 1
-
 Lohnklasse
 
-44 467
-42 855
+65 643
+64 986
+64 328
+63 671
+63 013
+62 354
+61 695
+61 038
+60 380
+59 722
+59 064
+58 406
+57 747
+56 979
+56 210
+55 443
+54 676
+53 907
+53 137
+52 370
+51 602
+50 835
+50 067
+49 299
+48 531
+47 763
+46 994
+46 228
+45 462
+43 874
+42 282
 
-58 508
-56 951
-55 394
-53 839
-52 280
-50 723
-49 168
-47 612
-46 056
+1
 
 66 514
+65 846
 65 177
+64 512
 63 846
+63 179
 62 511
+61 844
 61 177
+60 510
 59 842
+59 175
+58 508
+57 730
+56 951
+56 173
+55 394
+54 617
+53 839
+53 060
+52 280
+51 502
+50 723
+49 946
+49 168
+48 390
+47 612
+46 834
+46 056
+44 467
+42 855
 
 2
 
 Beträge der Lohnklassen
 
-Anhang 2:29
-
+Anhang 2:32
+3
+67 617
+66 938
+66 258
+65 579
+64 900
+64 222
+63 543
+62 866
+62 189
+61 510
+60 831
+60 153
+59 474
+58 682
+57 890
+57 099
+56 308
+55 517
+54 725
+53 932
+53 139
+52 349
+51 558
+50 766
+49 974
+49 184
+48 393
+47 601
+46 809
 45 222
 43 582
 
-59 474
-57 890
-56 308
-54 725
-53 139
-51 558
-49 974
-48 393
-46 809
-
-67 617
-66 258
-64 900
-63 543
-62 189
-60 831
-
-3
-
+4
+68 974
+68 284
+67 593
+66 900
+66 206
+65 515
+64 823
+64 130
+63 436
+62 743
+62 050
+61 359
+60 668
+59 860
+59 052
+58 244
+57 435
+56 627
+55 819
+55 010
+54 201
+53 394
+52 587
+51 780
+50 973
+50 165
+49 356
+48 549
+47 741
 46 124
 44 480
 
-60 668
-59 052
-57 435
-55 819
-54 201
-52 587
-50 973
-49 356
-47 741
-
-68 974
-67 593
-66 206
-64 823
-63 436
-62 050
-
-4
-
+5
+70 620
+69 912
+69 203
+68 493
+67 782
+67 074
+66 366
+65 657
+64 948
+64 238
+63 527
+62 818
+62 109
+61 283
+60 456
+59 628
+58 799
+57 973
+57 146
+56 319
+55 491
+54 663
+53 834
+53 006
+52 177
+51 350
+50 522
+49 695
+48 867
 47 212
 45 558
 
-62 109
-60 456
-58 799
-57 146
-55 491
-53 834
-52 177
-50 522
-48 867
-
-70 620
-69 203
-67 782
-66 366
-64 948
-63 527
-
-5
-
+6
+72 579
+71 851
+71 122
+70 392
+69 661
+68 931
+68 201
+67 473
+66 744
+66 015
+65 285
+64 556
+63 827
+62 975
+62 123
+61 272
+60 421
+59 570
+58 719
+57 868
+57 017
+56 167
+55 317
+54 466
+53 614
+52 761
+51 908
+51 058
+50 208
 48 507
 46 805
 
-63 827
-62 123
-60 421
-58 719
-57 017
-55 317
-53 614
-51 908
-50 208
-
-72 579
-71 122
-69 661
-68 201
-66 744
-65 285
-
-6
-
+7
+74 878
+74 126
+73 373
+72 619
+71 865
+71 113
+70 360
+69 607
+68 854
+68 102
+67 349
+66 596
+65 842
+64 963
+64 083
+63 205
+62 327
+61 447
+60 567
+59 690
+58 813
+57 934
+57 055
+56 177
+55 298
+54 419
+53 540
+52 661
+51 781
 50 026
 48 268
 
-65 842
-64 083
-62 327
-60 567
-58 813
-57 055
-55 298
-53 540
-51 781
-
-74 878
-73 373
-71 865
-70 360
-68 854
-67 349
-
-7
-
+8
+77 544
+76 765
+75 985
+75 205
+74 424
+73 643
+72 862
+72 083
+71 303
+70 521
+69 739
+68 959
+68 179
+67 270
+66 360
+65 449
+64 538
+63 627
+62 716
+61 806
+60 896
+59 985
+59 073
+58 164
+57 254
+56 343
+55 432
+54 523
+53 613
 51 790
 49 966
 
-68 179
-66 360
-64 538
-62 716
-60 896
-59 073
-57 254
-55 432
-53 613
-
-77 544
-75 985
-74 424
-72 862
-71 303
-69 739
-
-8
-
+9
+80 615
+79 802
+78 989
+78 178
+77 367
+76 554
+75 741
+74 929
+74 117
+73 306
+72 494
+71 682
+70 869
+69 921
+68 973
+68 026
+67 079
+66 132
+65 185
+64 238
+63 291
+62 343
+61 395
+60 449
+59 503
+58 556
+57 608
+56 661
+55 714
 53 818
 51 922
 
-70 869
-68 973
-67 079
-65 185
-63 291
-61 395
-59 503
-57 608
-55 714
-
-80 615
-78 989
-77 367
-75 741
-74 117
-72 494
-
-9
-
+10
+84 111
+83 264
+82 416
+81 568
+80 719
+79 872
+79 025
+78 177
+77 329
+76 481
+75 632
+74 784
+73 936
+72 947
+71 958
+70 969
+69 980
+68 990
+68 000
+67 012
+66 023
+65 034
+64 044
+63 054
+62 064
+61 075
+60 085
+59 096
+58 106
 56 130
 54 149
 
-73 936
-71 958
-69 980
-68 000
-66 023
-64 044
-62 064
-60 085
-58 106
-
-84 111
-82 416
-80 719
-79 025
-77 329
-75 632
-
-10
-
+11
+88 071
+87 182
+86 293
+85 405
+84 517
+83 629
+82 741
+81 852
+80 963
+80 075
+79 186
+78 298
+77 409
+76 372
+75 335
+74 298
+73 261
+72 225
+71 189
+70 151
+69 113
+68 078
+67 043
+66 006
+64 968
+63 930
+62 892
+61 856
+60 820
 58 746
 56 671
 
-77 409
-75 335
-73 261
-71 189
-69 113
-67 043
-64 968
-62 892
-60 820
-
-88 071
-86 293
-84 517
-82 741
-80 963
-79 186
-
-11
-
+12
+92 529
+91 594
+90 658
+89 724
+88 790
+87 856
+86 921
+85 987
+85 053
+84 118
+83 182
+82 248
+81 313
+80 223
+79 133
+78 044
+76 954
+75 863
+74 772
+73 682
+72 592
+71 503
+70 413
+69 323
+68 232
+67 142
+66 052
+64 962
+63 871
 61 691
 59 511
 
-81 313
-79 133
-76 954
-74 772
-72 592
-70 413
-68 232
-66 052
-63 871
-
-92 529
-90 658
-88 790
-86 921
-85 053
-83 182
-
-12
-
-64 983
-62 683
-
-85 684
-83 384
-81 083
-78 784
-76 482
-74 183
-71 885
-69 584
-67 284
-
-96 722
-95 539
-93 566
-91 594
-89 622
-87 652
-
 13
-
-68 649
-66 215
-
-90 544
-88 110
-85 678
-83 245
-80 812
-78 380
-75 947
-73 514
-71 082
-
-102 266
-100 182
-98 096
-96 010
-94 712
-92 628
 
 14
 
-72 707
-70 128
-
-95 138
-93 346
-90 767
-88 186
-85 605
-83 028
-80 449
-77 866
-75 289
-
-108 407
-106 194
-103 986
-101 772
-99 560
-97 352
-
 15
 
+96 722 102 266 108 407
+96 131 101 224 107 301
+95 539 100 182 106 194
+94 553 99 139 105 090
+93 566 98 096 103 986
+92 580 97 053 102 879
+91 594 96 010 101 772
+90 608 95 361 100 666
+89 622 94 712 99 560
+88 637 93 670 98 456
+87 652 92 628 97 352
+86 668 91 586 96 245
+85 684 90 544 95 138
+84 534 89 327 94 242
+83 384 88 110 93 346
+82 234 86 894 92 057
+81 083 85 678 90 767
+79 934 84 462 89 477
+78 784 83 245 88 186
+77 633 82 029 86 896
+76 482 80 812 85 605
+75 333 79 596 84 317
+74 183 78 380 83 028
+73 034 77 164 81 739
+71 885 75 947 80 449
+70 735 74 731 79 158
+69 584 73 514 77 866
+68 434 72 298 76 578
+67 284 71 082 75 289
+64 983 68 649 72 707
+62 683 66 215 70 128
+
 177.111
+
+70
+
 Vollzugsverordnung zum Personalgesetz
 
-1. 4. 09 - 64
-
-77 183
-74 442
-
-101 077
-98 335
-95 593
-93 638
-90 895
-88 155
-85 410
-82 669
-79 927
-
-1. Maximum
-Erfahrungsstufe 8
-Erfahrungsstufe 7
-Erfahrungsstufe 6
-Erfahrungsstufe 5
-Erfahrungsstufe 4
-Erfahrungsstufe 3
-Erfahrungsstufe 2
-Erfahrungsstufe 1
-Erfahrungsstufe 0
-
+Lohnstufe 29
+Lohnstufe 28
+Lohnstufe 27
+Lohnstufe 26
+Lohnstufe 25
+Lohnstufe 24
+Lohnstufe 23
+Lohnstufe 22
+Lohnstufe 21
+Lohnstufe 20
+Lohnstufe 19
+Lohnstufe 18
+Lohnstufe 17
+Lohnstufe 16
+Lohnstufe 15
+Lohnstufe 14
+Lohnstufe 13
+Lohnstufe 12
+Lohnstufe 11
+Lohnstufe 10
+Lohnstufe 9
+Lohnstufe 8
+Lohnstufe 7
+Lohnstufe 6
+Lohnstufe 5
+Lohnstufe 4
+Lohnstufe 3
+Lohnstufe 2
+Lohnstufe 1
 Anlaufstufe 1
 Anlaufstufe 2
 
-114 393
-112 042
-110 478
-108 129
-105 778
-103 428
-
-16
-
-2. Maximum
-Leistungsstufe 6
-Leistungsstufe 5
-Leistungsstufe 4
-Leistungsstufe 3
-Leistungsstufe 2
-Leistungsstufe 1
-
 Lohnklasse
-
-82 102
-79 180
-
-107 601
-104 680
-101 759
-98 836
-95 918
-93 785
-90 866
-87 943
-85 024
-
-121 833
-119 329
-116 827
-114 323
-111 819
-110 102
 
 17
 
-Beträge der Lohnklassen
-
-87 484
-84 371
-
-113 955
-111 627
-108 510
-105 395
-102 277
-99 162
-96 048
-93 718
-90 601
-
-129 980
-127 309
-124 636
-121 968
-119 296
-116 624
-
 18
-
-93 361
-90 032
-
-121 747
-118 417
-115 088
-111 760
-109 219
-105 890
-102 560
-99 232
-95 903
-
-138 867
-136 016
-133 161
-130 307
-127 453
-124 601
 
 19
 
-98 965
-95 404
-
-130 226
-126 665
-123 103
-119 540
-115 981
-112 421
-109 648
-106 086
-102 528
-
-148 539
-145 486
-142 432
-139 381
-136 329
-133 278
-
 20
-
-105 900
-102 087
-
-139 421
-135 610
-131 796
-127 985
-124 173
-120 360
-116 548
-112 738
-109 711
-
-159 027
-155 762
-152 492
-149 225
-145 957
-142 690
 
 21
 
-112 614
-109 317
-
-149 373
-145 288
-141 202
-137 119
-133 037
-128 952
-124 865
-120 781
-116 698
-
-170 378
-166 877
-163 375
-159 876
-156 375
-152 875
-
 22
-
-120 711
-116 333
-
-160 113
-155 734
-151 358
-146 979
-142 601
-138 223
-133 845
-129 467
-125 089
-
-182 630
-178 877
-175 123
-171 371
-167 619
-163 865
 
 23
 
-129 430
-124 735
-
-171 679
-166 984
-162 290
-157 595
-152 902
-148 206
-143 513
-138 818
-134 126
-
-195 821
-191 797
-187 773
-183 750
-179 727
-175 702
-
 24
-
-138 799
-133 765
-
-184 108
-179 073
-174 037
-169 004
-163 970
-158 937
-153 903
-148 866
-143 834
-
-209 996
-205 682
-201 367
-197 053
-192 737
-188 422
 
 25
 
-148 847
-143 447
-
-197 435
-192 036
-186 638
-181 240
-175 840
-170 439
-165 041
-159 645
-154 246
-
-225 196
-220 571
-215 945
-211 314
-206 690
-202 061
-
 26
-
-159 601
-153 811
-
-211 700
-205 908
-200 120
-194 333
-188 544
-182 755
-176 968
-171 178
-165 388
-
-241 467
-236 506
-231 545
-226 583
-221 621
-216 660
 
 27
 
-171 090
-164 886
-
-226 938
-220 733
-214 528
-208 320
-202 117
-195 912
-189 706
-183 501
-177 297
-
-253 532
-248 213
-242 894
-237 577
-232 257
-
 28
-
-183 345
-176 695
-
-243 192
-236 543
-229 892
-223 242
-216 593
-209 942
-203 292
-196 644
-189 993
-
-265 990
-260 291
-254 589
-248 890
 
 29
 
+114 393 121 833 129 980 138 867 148 539 159 027 170 378 182 630 195 821 209 996 225 196 241 467
+113 218 120 581 128 645 137 442 147 013 157 395 168 628 180 754 193 809 207 839 222 884 238 987
+112 042 119 329 127 309 136 016 145 486 155 762 166 877 178 877 191 797 205 682 220 571 236 506 253 532
+111 260 118 078 125 973 134 589 143 959 154 127 165 126 177 000 189 785 203 525 218 258 234 026 250 873
+110 478 116 827 124 636 133 161 142 432 152 492 163 375 175 123 187 773 201 367 215 945 231 545 248 213 265 990
+109 304 115 575 123 302 131 734 140 907 150 859 161 626 173 247 185 762 199 210 213 630 229 064 245 554 263 141
+108 129 114 323 121 968 130 307 139 381 149 225 159 876 171 371 183 750 197 053 211 314 226 583 242 894 260 291
+106 954 113 071 120 632 128 880 137 855 147 591 158 126 169 495 181 739 194 895 209 002 224 102 240 236 257 440
+105 778 111 819 119 296 127 453 136 329 145 957 156 375 167 619 179 727 192 737 206 690 221 621 237 577 254 589
+104 603 110 961 117 960 126 027 134 804 144 324 154 625 165 742 177 715 190 580 204 376 219 141 234 917 251 740
+103 428 110 102 116 624 124 601 133 278 142 690 152 875 163 865 175 702 188 422 202 061 216 660 232 257 248 890
+102 253 108 852 115 290 123 174 131 752 141 056 151 124 161 989 173 691 186 265 199 748 214 180 229 598 246 041
+101 077 107 601 113 955 121 747 130 226 139 421 149 373 160 113 171 679 184 108 197 435 211 700 226 938 243 192
+99 706 106 141 112 791 120 082 128 446 137 516 147 331 157 924 169 332 181 591 194 736 208 804 223 836 239 868
+98 335 104 680 111 627 118 417 126 665 135 610 145 288 155 734 166 984 179 073 192 036 205 908 220 733 236 543
+96 964 103 220 110 069 116 753 124 884 133 703 143 245 153 546 164 637 176 555 189 337 203 014 217 631 233 218
+95 593 101 759 108 510 115 088 123 103 131 796 141 202 151 358 162 290 174 037 186 638 200 120 214 528 229 892
+94 616 100 298 106 953 113 424 121 322 129 891 139 161 149 169 159 943 171 521 183 939 197 227 211 424 226 567
+93 638 98 836 105 395 111 760 119 540 127 985 137 119 146 979 157 595 169 004 181 240 194 333 208 320 223 242
+92 267 97 377 103 836 110 490 117 761 126 079 135 078 144 790 155 249 166 487 178 540 191 439 205 219 219 918
+90 895 95 918 102 277 109 219 115 981 124 173 133 037 142 601 152 902 163 970 175 840 188 544 202 117 216 593
+89 525 94 852 100 720 107 555 114 201 122 267 130 995 140 412 150 554 161 454 173 140 185 650 199 015 213 268
+88 155 93 785 99 162 105 890 112 421 120 360 128 952 138 223 148 206 158 937 170 439 182 755 195 912 209 942
+86 783 92 326 97 605 104 225 111 035 118 454 126 909 136 034 145 860 156 420 167 740 179 862 192 809 206 617
+85 410 90 866 96 048 102 560 109 648 116 548 124 865 133 845 143 513 153 903 165 041 176 968 189 706 203 292
+84 040 89 405 94 883 100 896 107 867 114 643 122 823 131 656 141 166 151 385 162 343 174 073 186 604 199 968
+82 669 87 943 93 718 99 232 106 086 112 738 120 781 129 467 138 818 148 866 159 645 171 178 183 501 196 644
+81 298 86 484 92 160 97 568 104 307 111 225 118 740 127 278 136 472 146 350 156 946 168 283 180 399 193 319
+79 927 85 024 90 601 95 903 102 528 109 711 116 698 125 089 134 126 143 834 154 246 165 388 177 297 189 993
+77 183 82 102 87 484 93 361 98 965 105 900 112 614 120 711 129 430 138 799 148 847 159 601 171 090 183 345
+74 442 79 180 84 371 90 032 95 404 102 087 109 317 116 333 124 735 133 765 143 447 153 811 164 886 176 695
+
+16
+
+Beträge der Lohnklassen
+
 Vollzugsverordnung zum Personalgesetz
+
+1. 4. 10 - 68
 
 177.111
 
