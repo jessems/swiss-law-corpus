@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20070701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,27 +15,29 @@ sur la taxe sur le CO2
 641.712
 
 (Ordonnance sur le CO2)
-du 8 juin 2007 (Etat le 1er juillet 2007)
+du 8 juin 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 6, 7, al. 3, 10, 11 et 15 de la loi fédérale du 8 octobre 1999 sur le CO2
-(loi)1,
+vu les art. 6, 7, al. 3, 10, 11 15 et 15bis, al. 1, de la loi fédérale du 8 octobre 1999 sur
+le CO2 (loi)1,2
 arrête:
 
 Section 1
 
 Dispositions générales
 
-Art. 1
+Art. 13
 
 Principe
 
-La Confédération prélève une taxe sur le CO2 sur les combustibles (taxe) conformément aux art. 7 à 11 de la loi.
-Art. 2
+La Confédération prélève une taxe sur le CO2 sur les combustibles fossiles (taxe)
+conformément aux art. 7 à 11 de la loi.
+Art. 24
 
 Définition
 
-Au sens de la présente ordonnance, on entend par combustibles les agents énergétiques fossiles qui sont utilisés:
+Au sens de la présente ordonnance, on entend par combustibles fossiles les agents
+énergétiques fossiles qui sont utilisés:
 a.
 
 pour obtenir de la chaleur;
@@ -52,7 +54,7 @@ Art. 3
 
 Montant de la taxe
 
-1 Le montant de la taxe2 s’élève par tonne de CO2:
+1 Le montant de la taxe5 s’élève par tonne de CO2:
 
 a.
 
@@ -60,25 +62,35 @@ a.
 combustibles fossiles ont dépassé en 2006, selon la statistique tenue par
 l’Office fédéral de l’environnement (OFEV), 94 % du niveau de 1990;
 
-b.
-
-à compter du 1er janvier 2009, à 24 francs si les émissions de CO2 dues aux
-combustibles fossiles ont dépassé en 2007, selon la statistique tenue par
-l’OFEV, 90 % du niveau de 1990;
-
 RO 2007 2915
 1
 RS 641.71
 2
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+3
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+4
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+5
 Approuvée par anticipation par l’Ass. féd. le 20 mars 2007 (AF concernant l’approbation
 du montant de la taxe sur le CO2 appliquée aux combustibles, FF 2007 3183).
 
 1
 
 641.712
-c.
 
 Impôts
+
+b.
+
+à compter du 1er janvier 2009, à 24 francs si les émissions de CO2 dues aux
+combustibles fossiles ont dépassé en 2007, selon la statistique tenue par
+l’OFEV, 90 % du niveau de 1990;
+
+c.
 
 à compter du 1er janvier 2010, à 36 francs si les émissions de CO2 dues aux
 combustibles fossiles ont dépassé en 2008, selon la statistique tenue par
@@ -88,7 +100,8 @@ l’une des années suivantes.
 2 La taxe est prélevée selon le tarif en annexe.
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication adapte l’annexe à l’augmentation échelonnée du montant de la taxe.
+communication (DETEC) adapte l’annexe en fonction de l’augmentation échelonnée
+du montant de la taxe. 6
 
 Section 2
 Exemption des entreprises qui ont pris un engagement formel selon
@@ -124,13 +137,23 @@ atteint au moins 250 000 tonnes de CO2 par an au total peuvent présenter direct
 
 inférieur à 250 000 tonnes de CO2 doivent élaborer leur proposition avec les agences
 mandatées au sens de l’art. 29, al. 3.
+
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+
+Ordonnance sur le CO2
+
 Art. 6
+
+641.712
 
 Exigences concernant la proposition
 
 1 La proposition doit comporter:
-
-2
 
 a.
 
@@ -146,10 +169,6 @@ c.
 
 une documentation sur les mesures déjà réalisées en matière d’efficacité
 énergétique et de substitution, ainsi que sur leurs effets;
-
-Ordonnance sur le CO2
-
-641.712
 
 d.
 
@@ -207,18 +226,17 @@ d’émission seront adaptés une dernière fois en 2010.
 d’objectif d’émission de CO2 si les frais pour ce faire sont disproportionnés. Un
 objectif spécial est fixé pour ces entreprises. Plusieurs petites entreprises peuvent en
 outre fixer en commun un objectif spécial.
+3
+
+641.712
 Art. 9
+
+Impôts
 
 Réduction des émissions en dehors de l’entreprise
 
 Les entreprises peuvent également opérer leur réduction d’émissions par des mesures en dehors de l’entreprise si cela n’est pas techniquement possible ou financièrement supportable dans l’entreprise.
-
-3
-
-641.712
 Art. 10
-
-Impôts
 
 Décision d’exemption
 
@@ -229,16 +247,17 @@ Art. 11
 
 Etablissement d’un rapport et monitoring
 
-1 Les entreprises exemptées doivent fournir à l’OFEV, pour le 1er juin au plus tard,
+1 Les entreprises exemptées doivent fournir à l’OFEV, au plus tard le 1er juin de
 
-les données requises par l’intermédiaire des agences mandatées au sens de l’art. 29,
-al. 3; ces données portent notamment sur les émissions de CO2 et sur l’intensité en
-CO2. Les données doivent être publiées dans un tableau synoptique en regard de
-celles des années précédentes.
+l’année suivante, les données requises par l’intermédiaire des agences mandatées au
+sens de l’art. 29, al. 3; ces données portent notamment sur les émissions de CO2 et
+sur l’intensité en CO2. Les données doivent être publiées dans un tableau synoptique
+en regard de celles des années précédentes. 7
 2 L’OFEV peut demander d’autres renseignements à tout moment.
 3 Les entreprises doivent tenir une comptabilité marchandises.
-4 Elles doivent établir un rapport pour le 1er juin de l’année où elles sont été exemptées de la taxe pour la première fois. Ce rapport présentera:
+4 Elles doivent établir un rapport pour le 1er juin de l’année où elles ont été exemp-
 
+tées de la taxe pour la première fois. Ce rapport doit présenter: 8
 a.
 
 l’évolution des émissions de CO2 et de l’intensité en CO2 par rapport aux
@@ -257,23 +276,42 @@ d.
 les écarts éventuels par rapport aux objectifs fixés, dûment motivés, et les
 mesures de correction prévues.
 
-Art. 12
+Art. 129
 
-Droits d’émission
+Droits d’émission et certificats d’émission
 
 1 L’OFEV attribue aux entreprises exemptées des droits d’émission pour les années
 
-où elles ont été exemptées, à hauteur de l’objectif d’émission de CO2. Les adaptations de l’objectif d’émission modifient le nombre des droits d’émission.
-2 L’OFEV tient un registre national des détenteurs de crédits d’émission. Toute
+où elles ont été exemptées, à hauteur de l’objectif d’émission de CO2. Les adaptations de l’objectif d’émission modifient le nombre des droits d’émission. Si des
+droits d’émission ont été attribués en nombre trop élevé à une entreprise, l’OFEV
+peut lui en retirer.
+2 L’OFEV tient un registre national des détenteurs de droits d’émission et de certi-
 
-transaction doit être inscrite au registre pour être valable.
-3 La première annulation de droits d’émission utilisés aura lieu le 1er juin de l’année
+ficats d’émission. Toute transaction doit être inscrite au registre pour être valable.
 
-suivant la première exemption de la taxe, puis chaque année jusqu’au 1er juin 2013
-en fonction des émissions attestées.
-4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+7
+8
+9
 
-communication arrête les prescriptions relatives à la gestion du registre national.
+4
+
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+
+Ordonnance sur le CO2
+
+641.712
+
+3 Les entreprises exemptées doivent invalider les droits d’émission et les certificats
+
+d’émission à hauteur des émissions effectives au plus tard le 1er juin de l’année
+suivant la première exemption de la taxe, puis chaque année jusqu’au 1er juin 2013.
+4 Le DETEC arrête les prescriptions relatives à la gestion du registre national.
+
 Art. 13
 
 Remboursement de la taxe
@@ -284,13 +322,6 @@ boursée sur demande.
 2 Les entreprises y ayant droit doivent présenter leur demande de remboursement en
 
 la forme prescrite par la Direction générale des douanes.
-
-4
-
-Ordonnance sur le CO2
-
-641.712
-
 3 La demande doit comporter:
 
 a.
@@ -342,7 +373,13 @@ Suspension du remboursement
 Si une entreprise exemptée risque de ne pas atteindre son objectif, la Direction
 générale des douanes peut, en accord avec l’OFEV, suspendre le remboursement
 jusqu’à ce que le risque n’existe plus.
+
+5
+
+641.712
 Art. 17
+
+Impôts
 
 Sûretés
 
@@ -364,13 +401,8 @@ b.
 lorsque l’objectif spécial fixé conformément à l’art. 8, al. 3, est atteint par
 plusieurs entreprises en commun ou par certaines entreprises individuellement.
 
-5
-
-641.712
-
-Impôts
-
-2 Le non-respect de l’objectif d’émission de CO2 ou de l’objectif spécial fixé conformément à l’art. 8, al. 3, peut être compensé:
+2 Le non-respect de l’objectif d’émission de CO2 ou de l’objectif spécial fixé
+conformément à l’art. 8, al. 3, peut être compensé:
 
 a.
 
@@ -378,7 +410,7 @@ par des droits d’émission achetés à d’autres entreprises; ou
 
 b.
 
-par des droits d’émission ou des certificats acquis à l’étranger dans la proportion prévue à l’art. 5, al. 2, de l’ordonnance du 22 juin 2005 sur l’imputation3.
+par des droits d’émission ou des certificats acquis à l’étranger dans la proportion prévue à l’art. 5, al. 2, de l’ordonnance du 22 juin 2005 sur l’imputation10.
 
 3 Si les objectifs communs fixés par plusieurs entreprises ne sont pas atteints, les
 
@@ -398,7 +430,17 @@ Art. 20
 
 Conservation des pièces justificatives
 
-Tous les documents importants pour le remboursement de la taxe doivent être conservés pendant cinq ans et présentés sur demande à la Direction générale des douanes.
+Tous les documents importants pour le remboursement de la taxe doivent être
+conservés pendant cinq ans et présentés sur demande à la Direction générale des
+douanes.
+
+10
+
+6
+
+RS 641.711.1
+
+Ordonnance sur le CO2
 
 Section 3
 
@@ -408,6 +450,8 @@ Art. 21
 
 Achat non taxé de combustibles fossiles non destinés à une
 utilisation énergétique
+
+641.712
 
 1 Les personnes qui fabriquent, extraient ou importent des combustibles fossiles non
 
@@ -421,18 +465,7 @@ engagement formel concernant leur utilisation.
 
 l’exemption de certaines marchandises ou utilisations sans appliquer la procédure
 prévue aux al. 1 et 2.
-
-3
-
-6
-
-RS 641.711.1
-
-Ordonnance sur le CO2
-
 Art. 22
-
-641.712
 
 Remboursement
 
@@ -466,10 +499,17 @@ Art. 25
 revient, sur mandat et sous surveillance de l’OFEV. Le montant est redistribué
 chaque année comme produit annuel correspondant aux recettes au 31 décembre,
 intérêts compris. La redistribution a lieu deux ans après (année de redistribution).
+
+7
+
+641.712
+
+Impôts
+
 2 On entend par assureurs ceux qui pratiquent l’assurance-maladie obligatoire selon
 
-la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)4 et l’assurance
-militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)5.
+la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)11 et l’assurance
+militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)12.
 
 3 Les assureurs redistribuent le produit annuel en le déduisant des primes des assurés
 
@@ -479,10 +519,6 @@ redistribution.
 4 Ils redistribuent le produit annuel de manière égale entre toutes les personnes qui
 
 au 1er janvier de l’année de redistribution:
-
-4
-5
-
 a.
 
 sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2,
@@ -491,15 +527,6 @@ de la LAM; et
 b.
 
 sont domiciliées ou résident habituellement en Suisse.
-
-RS 832.10
-RS 833.1
-
-7
-
-641.712
-
-Impôts
 
 5 Ils informent l’Office fédéral de la santé publique du nombre de personnes rem-
 
@@ -535,6 +562,18 @@ pensation.
 2 Les caisses de compensation versent la part des entreprises sous forme de verse-
 
 ment ou de déduction.
+11
+12
+
+8
+
+RS 832.10
+RS 833.1
+
+Ordonnance sur le CO2
+
+641.712
+
 3 Elles communiquent chaque année aux employeurs ayant droit le facteur de répar-
 
 tition et la part versée.
@@ -555,37 +594,227 @@ d’employeurs tenus de remettre un décompte des caisses de compensation concer
 sées forfaitairement et séparément des frais découlant de la nouvelle organisation de
 la répartition du produit de la taxe.
 
-8
+Section 6a13
+Aides financières globales pour des mesures visant à réduire
+les émissions de CO2 dans les bâtiments
+Art. 28a
+
+Droit aux contributions
+
+1 La Confédération accorde aux cantons des aides financières globales au sens de
+
+l’art. 10, al. 1bis, let. a, de la loi (ci-après aides financières) pour encourager des
+mesures visant à améliorer l’isolation thermique de l’enveloppe des bâtiments
+d’habitation et de services existants.
+2 Les bâtiments chauffés aux énergies non fossiles bénéficient également des contri-
+
+butions. Les bâtiments non chauffés jusqu’ici n’ont pas droit aux contributions.
+3 La Confédération peut également accorder les aides financières à une représenta-
+
+tion de plusieurs cantons, dans la mesure où cette représentation a été valablement
+autorisée par ces cantons.
+
+13
+
+Introduite par le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+
+9
+
+641.712
+Art. 28b
+
+Impôts
+
+Indications fournies par le canton
+
+Lorsqu’un canton veut obtenir une aide financière de la Confédération, il doit fournir
+à l’OFEV des indications concernant:
+a.
+
+l’estimation de la réduction de CO2 vraisemblablement réalisable, pendant la
+durée de la convention-programme, grâce aux mesures;
+
+b.
+
+les modalités de mise en œuvre du programme.
+
+Art. 28c
+
+Convention-programme
+
+1 Sur la base des indications au sens de l’art. 28b, l’OFEV et l’Office fédéral de
+
+l’énergie (OFEN) concluent une convention-programme avec le canton en vue de
+l’octroi de l’aide financière.
+2 La convention-programme porte notamment sur:
+
+a.
+
+l’objectif du programme;
+
+b.
+
+la prestation fournie par le canton;
+
+c.
+
+la contribution globale de la Confédération;
+
+d.
+
+le controlling;
+
+e.
+
+la communication.
+
+3 La durée de la convention-programme est de cinq ans au plus.
+4 L’OFEV, l’OFEN et les cantons fixent les critères d’utilisation des aides financiè-
+
+res de manière uniforme dans toutes les conventions-programmes.
+5 Les cantons fixent les taux de contribution pour les différentes mesures de manière
+
+uniforme.
+Art. 28d
+
+Montant de l’aide financière
+
+1 Le montant de l’aide financière est déterminé par l’objectif convenu.
+2 Il est défini en tant que pourcentage des montants totaux disponibles chaque année.
+
+Art. 28e
+
+Versement
+
+L’aide financière est versée par paiements échelonnés.
+Art. 28f
+
+Frais d’exécution
+
+1 A partir des montants disponibles pour l’encouragement des mesures destinées à
+
+améliorer l’isolation thermique de l’enveloppe des bâtiments (art. 10, al. 1bis, let. a,
+de la loi), le canton perçoit, pour l’exécution de la convention-programme, une
+indemnité de 6,5 % par an au maximum de l’aide financière allouée. Il justifie ses
+frais d’exécution.
+2 A partir des mêmes montants, l’OFEV perçoit, pour la communication relative au
+
+programme, une indemnité d’un million de francs par an au maximum.
+
+10
 
 Ordonnance sur le CO2
+
+Art. 28g
+
+641.712
+
+Compte rendu et contrôle
+
+1 Le canton rend compte chaque année à l’OFEV de l’utilisation de l’aide financière.
+
+Le compte rendu doit comporter des indications concernant:
+a.
+
+les réductions de CO2 obtenues au total et pour chaque mesure;
+
+b.
+
+les montants utilisés au total et pour chaque mesure;
+
+c.
+
+les frais d’exécution;
+
+d.
+
+les investissements induits.
+
+2 L’OFEV contrôle par sondages:
+
+a.
+
+l’exécution des diverses mesures;
+
+b.
+
+l’utilisation de l’aide financière.
+
+3 Sur demande, le canton met à la disposition de l’OFEV la documentation relative
+
+au compte rendu.
+Art. 28h
+
+Restitution des montants non engagés
+
+Au terme de la durée de la convention-programme, le canton restitue à la Confédération les montants qu’il ne s’est pas encore engagé à verser.
+Art. 28i
+
+Exécution imparfaite
+
+1 L’OFEV retient tout ou partie des paiements échelonnés pendant la durée de la
+
+convention-programme si le canton:
+a.
+
+ne s’acquitte pas de son devoir de compte rendu conformément à l’art. 28g,
+al. 1;
+
+b.
+
+entrave considérablement, par sa propre faute, l’exécution de sa prestation.
+
+2 Si, à la fin du programme, il s’avère que la prestation fournie par le canton est
+
+insuffisante, l’OFEV en exige l’exécution correcte. Il fixe un délai raisonnable au
+canton.
+3 Si le canton ne remédie pas aux insuffisances, la restitution est régie par l’art. 28 de
+
+la loi du 5 octobre 1990 sur les subventions14.
+Art. 28j
+
+Collaboration
+
+La Confédération et les cantons travaillent en étroite collaboration à la mise en
+œuvre du programme.
+
+14
+
+RS 616.1
+
+11
+
+641.712
+
+Impôts
 
 Section 7
 
 Exécution
 
-Art. 29
+Art. 2915
 
 Autorités d’exécution
 
-641.712
+1 L’Administration fédérale des douanes exécute la présente ordonnance; sont réser-
 
-1 La Direction générale des douanes exécute la présente ordonnance, à l’exception
-
-des dispositions concernant l’exemption et la répartition du produit de la taxe.
+vés les al. 2 à 4.
 2 L’OFEV exécute les dispositions concernant l’exemption de la taxe conformément
 
 aux art. 4 à 12 et 18, ainsi que les dispositions sur la répartition du produit de la taxe.
-3 L’Office fédéral de l’énergie et les agences privées mandatées par lui en vertu des
+3 L’OFEN et les agences privées mandatées par lui en vertu des art. 16 et 18 de la loi
 
-art. 16 et 18 de la loi du 26 juin 1998 sur l’énergie6 soutiennent l’OFEV dans
-l’application des dispositions sur l’exemption de la taxe, notamment en ce qui concerne l’établissement des valeurs cibles selon les art. 7 et 8 et le monitoring selon
-l’art. 11.
-Art. 30
+du 26 juin 1998 sur l’énergie16 soutiennent l’OFEV dans l’application des dispositions concernant l’exemption de la taxe, notamment pour l’établissement des valeurs
+cibles selon l’art. 8 et le monitoring selon l’art. 11.
+4 L’OFEV et l’OFEN exécutent les dispositions concernant les aides financières
 
-Indemnisation
+globales pour des mesures visant à réduire les émissions de CO2 dans les bâtiments.
+Art. 3017
 
-Les autorités d’exécution reçoivent ensemble 4,4 millions de francs par an sur le
-total des recettes (produit brut) à titre d’indemnisation de leurs frais.
+Indemnisation des frais
+
+Les autorités d’exécution reçoivent ensemble chaque année 1,4 % du total des recettes (produit brut) à titre d’indemnisation de leurs frais.
 Art. 31
 
 Contrôles des autorités d’exécution
@@ -609,15 +838,19 @@ la taxe appliqué sur les factures destinées aux acquéreurs.
 
 à l’art. 4 doit indiquer sur les factures destinées aux acquéreurs le genre et la quantité de combustibles fossiles et le taux de la taxe appliqué.
 
-6
+15
+16
+17
 
+12
+
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
 RS 730.0
+Nouvelle teneur selon le ch. I de l'O du 26 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4783).
 
-9
-
-641.712
-
-Impôts
+Ordonnance sur le CO2
 
 Section 8
 
@@ -627,37 +860,37 @@ Art. 33
 
 Modification du droit en vigueur
 
-L’ordonnance du 22 juin 2005 sur l’imputation du CO27 est modifiée comme suit:
-Art. 5, al. 2, 2e phrase
-...
+641.712
+
+...18
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-7
+18
 
-10
+La modification peut être consultée au RO 2007 2915.
 
-RS 641.711.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
+13
 
 641.712
 
-Ordonnance sur le CO2
+Impôts
 
-Annexe
+Annexe19
 (art. 3, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
-12 francs par tonne de CO2
+36 francs par tonne de CO2
 N° du tarif
-des douanes8
+des douanes20
 
 Désignation de la marchandise
 
-Montant de la taxe
-en francs
+Montant de la
+taxe en francs
 par 1000 kg
 
 2701.
@@ -676,21 +909,23 @@ Houille; briquettes et autres combustibles solides tirés de la
 houille:
 – houille, même sous forme de poudre, mais non agglomérée:
 – – anthracite
-31.70
 – – houille bitumineuse
-31.70
 – – autres houilles
-31.70
-– briquettes et autres combustibles semblables tirés de la
-31.70
-houille
+– briquettes et autres combustibles semblables tirés
+de la houille
 Lignites, même agglomérés, sauf le jais:
-– lignite, même sous forme de poudre, mais non aggloméré 25.10
+– lignite, même sous forme de poudre, mais non aggloméré
 – lignite, aggloméré
-25.10
 Cokes et semi-cokes, de houille, de lignite ou de tourbe,
-34.00
 même agglomérés; charbon de cornue
+
+95.10
+95.10
+95.10
+95.10
+75.20
+75.20
+102.10
 par 1000 l
 à 15 °C
 
@@ -707,57 +942,62 @@ huiles brutes; préparations non dénommées ni comprises
 ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole
 ou de minéraux bitumineux et dont ces huiles constituent
 l’élément de base; déchets d’huile:
-– huiles de pétrole ou de minéraux bitumineux (autres que les
-huiles brutes) et préparations non dénommées ni comprises
-ailleurs, contenant en poids 70 % ou plus d’huiles de
-pétrole ou de minéraux bitumineux et dont ces huiles
-constituent l’élément de base, autres que les déchets
+– huiles de pétrole ou de minéraux bitumineux (autres que
+les huiles brutes) et préparations non dénommées ni
+comprises ailleurs, contenant en poids 70 % ou plus
+d’huiles de pétrole ou de minéraux bitumineux et dont ces
+huiles constituent l’élément de base, autres que les déchets
 – – huiles légères et préparations:
 – – – destinées à d’autres usages:
 – – – – essence et ses fractions
-28.10
 – – – – white spirit
-28.10
 – – – – autres
-28.10
 – – autres:
 – – – destinées à d’autres usages:
 – – – – pétrole
-30.20
 – – – – huiles de chauffage:
-– – – – extra-légère
-31.80
+– – – – – extra-légère
+
+84.20
+84.20
+84.20
+90.70
+95.50
 par 1000 kg
 
 1999
 
-– – – – moyenne et lourde
+19
+20
+
+14
+
+– – – – – moyenne et lourde
 – – – – autres distillats et produits:
 
-38.10
-par 1000 l
-à 15 °C
+114.20
 
-– – – – gazole
-8
-
-31.80
-
+Nouvelle teneur selon le ch. I de l'O du DETEC du 19 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5945).
 RS 632.10 annexe
 
-11
-
-641.712
+Ordonnance sur le CO2
 
 N° du tarif
 des douanes
 
-Impôts
-
 Désignation de la marchandise
+
+641.712
 
 Montant de la taxe
 en francs
+par 1000 l
+à 15 °C
+
+– – – – gazole
+
+95.50
 par 1000 kg
 
 9100
@@ -765,14 +1005,14 @@ par 1000 kg
 
 – – – – autres
 – déchets d’huile:
-– – contenant des diphényles polychlorés (PCB), des
-terphényles polychlorés (PCT) ou des diphényles
+– – contenant des diphényles polychlorés (PCB),
+des terphényles polychlorés (PCT) ou des diphényles
 polybromés (PBB)
 – – autres
 
-38.10
-38.10
-38.10
+114.20
+114.20
+114.20
 par 1000 l
 à 15 °C
 
@@ -796,11 +1036,11 @@ Gaz naturel et autres hydrocarbures gazeux:
 – – autres:
 – – – autres
 
-13.80
-18.20
-21.10
-23.40
-23.40
+41.50
+54.60
+63.10
+70.30
+70.30
 par 1000 kg
 
 2190
@@ -814,24 +1054,30 @@ par 1000 kg
 – – – autre
 – – autres:
 – – – autres
-Cokes de pétrole, bitumes de pétrole et autres résidus de
-pétrole ou d’huiles de minéraux bimumineux:
+Cokes de pétrole, bitumes de pétrole et autres résidus
+de pétrole ou d’huiles de minéraux bitumineux:
 – Cokes de pétrole:
 – – non calcinés
 – – calcinés
 
-30.70
-38.10
+92.10
+114.20
 
-39.50
-39.50
+118.40
+118.40
 par 1000 l
 à 15 °C
 
 …
 
-12
-
 Combustibles issus d’autres produits de base fossiles.
 
-28.10
+84.20
+
+15
+
+641.712
+
+16
+
+Impôts
