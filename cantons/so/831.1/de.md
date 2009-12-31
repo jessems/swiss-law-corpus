@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/80982/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/80983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-KRB Nr. RG 119/2005 vom 31. Januar 2007 (Stand 1. Januar 2009)
+KRB Nr. RG 119/2005 vom 31. Januar 2007 (Stand 1. Januar 2010)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -312,10 +312,7 @@ Leistungen erbringt. Vorbehalten bleibt Artikel 20 ATSG ).
 3
 Es besteht kein Anspruch darauf, dass die erforderliche Leistung in der
 beantragten Art erbracht wird.
-§ 12. Subventionen
-1
-Kanton und Einwohnergemeinden leisten anderen Gemeinwesen oder
-sozialen Institutionen Subventionen um
+
 ________________
 1
 
@@ -326,6 +323,10 @@ SR 830.1.
 5
 
 831.1
+§ 12. Subventionen
+1
+Kanton und Einwohnergemeinden leisten anderen Gemeinwesen oder
+sozialen Institutionen Subventionen um
 a) präventive Massnahmen zu ermöglichen;
 b) wirtschaftlich schwächeren Personen den Zugang zu den angebotenen
 Dienst- oder Sachleistungen zu verhelfen;
@@ -403,6 +404,9 @@ Verhältnisse alle erforderlichen Auskünfte wahrheitsgetreu und vollständig zu
 b) Einsicht in schriftliche Unterlagen zu gewähren;
 c) Behörden und Institutionen zu ermächtigen, soweit erforderlich Auskunft zu erteilen;
 d) Auflagen und Weisungen zu befolgen;
+bis
+d )Eigenleistungen entsprechend ihrer zumutbaren wirtschaftlichen Lei2
+stungsfähigkeit zu erbringen );
 e) zweckgebundene Leistungen zweckmässig zu verwenden;
 f) eingetretene Änderungen umgehend mitzuteilen.
 § 18. Auskunftspflichten
@@ -411,18 +415,23 @@ Gemeinden und soziale Institutionen sind verpflichtet, dem Kanton die
 für Aufsicht und für die Planung notwendigen Auskünfte zu erteilen, namentlich Einsicht in die Betriebs- und Rechnungsführung zu gewähren.
 2
 Die Behörden des Kantons und der Gemeinden sowie Arbeitgebende, Sozialversicherungsträger und andere Stellen, welche Personen unterstützen,
-sind gegenüber den jeweiligen Leistungserbringenden verpflichtet, unentgeltlich diejenigen Auskünfte zu erteilen und Unterlagen einzureichen,
-die notwendig sind, um die Sozialleistungen festzulegen, zu ändern, sicherzustellen, an Dritte auszuzahlen oder zurückzufordern.
 ________________
 1
 
 )
+)
+
+2
 
 SR 830.1.
+bis
+§ 17 Buchstabe d eingefügt am 17. Mai 2009.
 
 7
 
 831.1
+sind gegenüber den jeweiligen Leistungserbringenden verpflichtet, unentgeltlich diejenigen Auskünfte zu erteilen und Unterlagen einzureichen,
+die notwendig sind, um die Sozialleistungen festzulegen, zu ändern, sicherzustellen, an Dritte auszuzahlen oder zurückzufordern.
 § 19. Schweigepflicht
 1
 Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind gegenüber Dritten verpflichtet, über die ihnen in ihrer Stellung zur Kenntnis
@@ -465,12 +474,6 @@ Das Departement bewilligt und beaufsichtigt das Erbringen von sozialen
 Aufgaben und den Betrieb sozialer Institutionen, die
 a) Leistungen nach diesem Gesetz erbringen oder
 b) Beiträge der öffentlichen Hand erhalten.
-2
-Davon ausgenommen sind grundsätzlich Leistungen, welche der Kanton
-oder die Einwohnergemeinden selbst erbringen.
-3
-Die Bewilligung wird in der Regel als Betriebsbewilligung, Anerkennung
-oder Berufsausübungsbewilligung erteilt.
 ________________
 1
 
@@ -488,8 +491,14 @@ SR 235.1.
 BGS 114.1.
 
 831.1
-4
+2
 
+Davon ausgenommen sind grundsätzlich Leistungen, welche der Kanton
+oder die Einwohnergemeinden selbst erbringen.
+3
+Die Bewilligung wird in der Regel als Betriebsbewilligung, Anerkennung
+oder Berufsausübungsbewilligung erteilt.
+4
 Das Departement kann in einzelnen sozialen Leistungsfeldern die Oberämter oder die Sozialorgane der Einwohnergemeinden ermächtigen, Bewilligungen oder Anerkennungen zu erteilen.
 § 22. Voraussetzungen für die Bewilligung
 1
@@ -528,13 +537,14 @@ d) der Rechtsschutz gewährleistet ist.
 Die beauftragende Stelle überprüft, ob die Vorgaben eingehalten werden.
 4
 Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
+
+9
+
+831.1
 § 24. Statistik
 Kanton, Einwohnergemeinden und die nach diesem Gesetz mit Aufgaben
 betrauten Institutionen erheben und liefern nach Vorgabe des Bundes und
 der kantonalen Departemente unentgeltlich alle relevanten statistischen
-9
-
-831.1
 Daten, um eine aussagekräftige Sozialstatistik und einen Sozialbericht, die
 Sozialforschung und wissenschaftliche Arbeiten zu ermöglichen.
 
@@ -575,17 +585,15 @@ a) Familie, Kinder, Jugend und Alter;
 b) Alimentenbevorschussung und Inkassohilfe;
 c) Integration der ausländischen Wohnbevölkerung;
 d) Arbeitslosenhilfe;
-e) Suchthilfe;
-f) ambulante und stationäre Betreuung und Pflege;
-g) Sozialhilfe;
 10
 
 831.1
+e) Suchthilfe;
+f) ambulante und stationäre Betreuung und Pflege;
+g) Sozialhilfe;
 h) Bestattung.
-Sie können konkrete soziale Projekte unterstützen.
-
 2
-
+Sie können konkrete soziale Projekte unterstützen.
 § 27. Sozialregionen
 1
 Die Einwohnergemeinden erbringen die ihnen zugewiesenen Aufgaben
@@ -1366,12 +1374,15 @@ SR 830.1.
 SR 836.21.
 ter
 § 76 eingefügt am 27. August 2008.
-3 Abschnitt mit §§ 77-80 aufgehoben am 27. August 2008.
+Dritter Abschnitt mit §§ 77-80 aufgehoben am 27. August 2008.
 
 25
 
 831.1
 3. Kapitel: Ergänzungsleistungen
+1. Abschnitt: Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+1
+Invalidenversicherung )
 § 81. Ziel und Zweck
 Personen mit zivilrechtlichem Wohnsitz oder gewöhnlichem Aufenthalt im
 Kanton Solothurn haben im Rahmen der Bundesvorschriften Anspruch auf
@@ -1379,10 +1390,10 @@ Ergänzungsleistungen.
 § 82. Bundesvorgaben und kantonale Bemessungsgrundlagen
 1
 Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-1
+2
 Invalidenversicherung (ELG) ).
 2
-2
+3
 Soweit die Kantone nach ELG ) dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
 a) die persönlichen Auslagen der Heimbewohner und Heimbewohnerinnen;
 b) die Begrenzung der Kosten, die wegen eines Aufenthalts in einem
@@ -1397,14 +1408,12 @@ werden zum Verkehrswert in die Berechnung eingesetzt.
 Anmeldungen zum Bezug einer Ergänzungsleistung sind der AHV-Zweigstelle einzureichen.
 § 84. Durchführung
 1
-Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Ab3
+Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Ab4
 satz 1 ATSG ) in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
 2
 Die Ausgleichskasse führt über die Aufwendungen für Ergänzungsleistungen und die ihr erwachsenen Verwaltungskosten je eine besondere
 Rechnung, macht über das Departement die Bundes-, Kantons- und Gemeindebeiträge geltend und rechnet nach Abschluss des Rechnungsjahres
 ab.
-3
-Die Bestimmungen zum Vollzug der AHV und IV (Organisation, Geschäftsführung, Aufsicht, Verantwortlichkeit sowie Revision) sind sinngemäss anzuwenden.
 
 ________________
 1
@@ -1412,20 +1421,171 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 26
 
+Titel erster Abschnitt eingefügt am 17. Mai 2009.
 SR 831.30.
 SR 831.30.
 SR 830.1.
 
 831.1
+3
+
+Die Bestimmungen zum Vollzug der AHV und IV (Organisation, Geschäftsführung, Aufsicht, Verantwortlichkeit sowie Revision) sind sinngemäss anzuwenden.
 § 85. Verwaltungskosten
 Kanton und Einwohnergemeinden vergüten der Ausgleichskasse die Kosten, die ihr durch die übertragene Aufgabe erwachsen entsprechend dem
 Verteilschlüssel der Ergänzungsleistungen.
+2. Abschnitt: Ergänzungsleistungen für einkommensschwache
+1
+Familien )
+bis
+
+§85 . Anspruchsberechtigte
+1
+Personen haben Anspruch auf Ergänzungsleistungen für Familien, wenn
+sie folgende Voraussetzungen kumulativ erfüllen:
+a) sie haben Wohnsitz oder gewöhnlichen Aufenthalt im Kanton Solothurn und erfüllen diese Voraussetzungen ununterbrochen während
+2 Jahren unmittelbar vor dem Zeitpunkt, von welchem an die Ergänzungsleistung für Familien verlangt wird;
+b) sie leben in häuslicher Gemeinschaft mit Kindern unter 6 Jahren;
+c) sie erzielen ein Bruttoeinkommen
+1. bei Familien mit mindestens einem Kind unter 3 Jahren und
+einer erwachsenen Person
+von mehr als
+7‘500 Franken
+zwei erwachsenen Personen
+von mehr als 30'000 Franken
+2. bei Familien ohne Kinder unter 3 Jahren und
+einer erwachsenen Person
+von mehr als 15'000 Franken
+zwei erwachsenen Personen
+von mehr als 30'000 Franken
+quinquies
+übersteigen die anrechend) die anerkannten Ausgaben nach § 85
+sexies
+baren Einnahmen nach § 85 .
+2
+Als Kinder im Sinne von Absatz 1 Buchstabe b gelten:
+a) Kinder, zu denen ein Kindsverhältnis im Sinne des Zivilgesetzbuches
+besteht;
+b) Stiefkinder;
+c) Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung
+aufgenommen worden sind.
+3
+Lebt ein Elternteil mit einem Partner oder einer Partnerin ohne gemeinsame Kinder länger als zwei Jahre in häuslicher Gemeinschaft, so werden
+deren Einkommen zusammengezählt.
+ter
+
+§ 85 . Anspruchskonkurrenz
+1
+Der Anspruch auf eine jährliche Ergänzungsleistung zur AHV und zur IV
+schliesst den Anspruch auf Ergänzungsleistungen für Familien aus.
+
+________________
+1
+
+)
+
+bis
+
+septies
+
+Titel zweiter Abschnitt und §§ 85 -85
+
+eingefügt am 17. Mai 2009.
+
+27
+
+831.1
+2
+
+Hat mehr als eine Person für das gleiche Kind Anspruch auf Ergänzungsleistungen für Familien, so steht der Anspruch in folgender Reihenfolge
+der Person zu, welche:
+a) die Obhut inne hat;
+b) die elterliche Sorge innehat und sofern diese gemeinsam ausgeübt
+wird, der Mutter;
+c) dauernd und unentgeltlich für das Kind aufkommt.
+quater
+
+§ 85
+. Berechnung und Höhe der jährlichen Ergänzungsleistung
+1
+Die jährliche Ergänzungsleistung für Familien entspricht dem Betrag, um
+den die anerkannten Ausgaben die anerkannten Einnahmen übersteigen,
+darf aber im Kalenderjahr das Doppelte des jährlichen Mindestbetrages
+der Altersrente nach Artikel 34 Absatz 5 AHVG nicht überschreiten.
+2
+Zählt die Familie mehr als zwei Kinder, wird der Höchstbetrag im Sinne
+von Absatz 1 um 5'000 Franken für jedes weitere Kind hinaufgesetzt.
+3
+Besteht der Anspruch auf Ergänzungsleistungen für Familien nicht während eines ganzen Jahres, so wird der Höchstbetrag nach Massgabe der
+Anspruchsdauer begrenzt.
+4
+Die anerkannten Ausgaben und anrechenbaren Einnahmen der Familie
+werden zusammengerechnet.
+5
+Zur Familie gehören:
+a) die anspruchsberechtigte Person;
+bis
+b) die Kinder nach § 85 ;
+c) der Ehegatte, wenn die Ehe nicht gerichtlich getrennt ist;
+bis
+d) andere Personen, die zu den Kindern im Sinne von § 85
+1. ein Verwandtschafts- oder Pflegeverhältnis haben und mit ihnen
+in häuslicher Gemeinschaft leben;
+2. kein Verwandtschafts- oder Pflegeverhältnis haben, aber mit ihnen länger als zwei Jahre in häuslicher Gemeinschaft leben.
+quinquies
+
+§ 85
+. Anerkannte Ausgaben
+1
+Die anerkannten Ausgaben richten sich nach Artikel 10 ELG. Zusätzlich
+berücksichtigt werden die nachgewiesenen Kosten für die externe Betreuung von Kindern unter 6 Jahren bis maximal 6'000 Franken je Kind.
+2
+Der Regierungsrat kann den Betrag für den Lebensbedarf und den Betrag
+für die Mietzinsausgaben jeweils um maximal 20 Prozent vermindern.
+sexies
+
+§ 85 . Anrechenbare Einnahmen
+1
+Folgende Beträge werden pro Jahr immer als Nettoerwerbseinkommen
+angerechnet:
+a) bei Familien mit mindestens einem Kind unter 3 Jahren und
+einer erwachsenen Person
+10‘000 Franken
+zwei erwachsenen Personen
+40'000 Franken
+b) bei Familien ohne Kinder unter 3 Jahren und
+einer erwachsenen Person
+20'000 Franken
+zwei erwachsenen Personen
+40'000 Franken
+
+28
+
+831.1
+2
+
+Das tatsächlich erzielte jährliche Nettoerwerbseinkommen, welches über
+den Beträgen nach Absatz 1 liegt, wird bis zu nachstehenden Beträgen zu
+80 Prozent angerechnet:
+a) 10'000 Franken bei Familien mit einer erwachsenen Person;
+b) 20'000 Franken bei Familien mit zwei erwachsenen Personen.
+3
+Vom gesamten Reinvermögen der Familie wird ein Zehntel angerechnet,
+soweit es 40‘000 Franken übersteigt; bewohnt die Familie ein Eigenheim,
+kommen die Bestimmungen der EL zur AHV/IV zur Anwendung.
+4
+Im Übrigen ist Artikel 11 ELG anwendbar.
+septies
+
+§ 85
+. Verfahren
+Das Verfahren richtet sich nach den §§ 83 und 84 dieses Gesetzes.
 
 4. Kapitel:
 Prämienverbilligung in der Krankenversicherung
@@ -1450,10 +1610,21 @@ Massgebend sind die persönlichen und familiären Verhältnisse am
 1. Januar des Anspruchsjahres.
 § 88. Anrechenbare Prämien
 Der Regierungsrat legt generelle Richtprämien für die Berechnung des Anspruches auf Prämienverbilligung fest. Dabei orientiert er sich an kantonalen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung.
+
+________________
+1
+
+)
+
+SR 832.10.
+
+29
+
+831.1
 § 89. Berechnung des Anspruches
 1
 Das massgebende Einkommen basiert auf Steuerwerten der letzten
-2
+1
 rechtskräftigen Steuerveranlagung nach kantonalem Steuergesetz ) und
 besteht aus einem korrigierten satzbestimmenden Einkommen und einem
 Anteil des satzbestimmenden Vermögens.
@@ -1461,21 +1632,6 @@ Anteil des satzbestimmenden Vermögens.
 Der Regierungsrat
 a) legt die Parameter, den Anteil des steuerbaren Vermögens und den
 Prozentsatz des massgebenden Einkommens fest;
-
-________________
-1
-
-)
-)
-
-2
-
-SR 832.10.
-BGS 614.11.
-
-27
-
-831.1
 b) kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen
 ausschliessen.
 3
@@ -1509,8 +1665,14 @@ b) Versicherer, bei denen fällige Prämien für die obligatorische Krankenpfleg
 2
 Die Auszahlung kann nur so weit erfolgen, als Zahlungen, Vorschüsse
 oder ausstehende Prämien nachgewiesen werden.
+________________
+1
 
-28
+)
+
+30
+
+BGS 614.11.
 
 831.1
 2. Abschnitt: Finanzierung
@@ -1568,7 +1730,7 @@ Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
 § 93 Absatz 3 angefügt am 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur
 Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
 
-29
+31
 
 831.1
 § 96. Anspruchsgrenze
@@ -1624,7 +1786,7 @@ ________________
 
 2
 
-30
+32
 
 BGS 614.11.
 SR 831.10.
@@ -1679,7 +1841,7 @@ ________________
 SR 281.1.
 SR 831.40.
 
-31
+33
 
 831.1
 § 103. Einstellung des Inkassoauftrages
@@ -1695,7 +1857,7 @@ Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
 2
 Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
 
-32
+34
 
 831.1
 4. Titel: Unterstützung und Hilfe in Lebens- und
@@ -1737,7 +1899,7 @@ Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massn
 
 SR 210.
 
-33
+35
 
 831.1
 zialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
@@ -1788,7 +1950,7 @@ ________________
 
 )
 
-34
+36
 
 SR 211.222.238.
 
@@ -1837,7 +1999,7 @@ sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
 Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
 mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
 
-35
+37
 
 831.1
 2. Kapitel:
@@ -1881,7 +2043,7 @@ d) Institutionen und Aktivitäten von und für ausländische Staatsangehörige z
 e) jegliche Formen von Diskriminierung und Fremdenfeindlichkeit zu verhindern und zu bekämpfen;
 f) auf die Einbürgerung vorzubereiten.
 
-36
+38
 
 831.1
 § 123. Verpflichtung zu Sprach- und Integrationskursen
@@ -1932,7 +2094,7 @@ ________________
 SR 842.
 SR 220.
 
-37
+39
 
 831.1
 c) Kosten für die Arbeitsvermittlung und Kosten und Entschädigungen
@@ -1984,7 +2146,7 @@ ________________
 
 )
 
-38
+40
 
 SR 312.5.
 
@@ -2029,7 +2191,7 @@ a) Gemeinden, öffentliche und private Institutionen zu beraten;
 b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
 c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 
-39
+41
 
 831.1
 2
@@ -2085,7 +2247,7 @@ ________________
 2
 3
 
-40
+42
 
 SR 210; BGS 211.1.
 SR 151.3.
@@ -2132,7 +2294,7 @@ pflegebedürftigen Personen, deren Pflege und Betreuung nicht von der
 Invalidenversicherung oder vom Kanton gestützt auf § 141 mitfinanziert
 werden.
 
-41
+43
 
 831.1
 9. Kapitel: Bestattung
@@ -2152,7 +2314,7 @@ b) nach dem Hinschied mindestens 48 Stunden verstrichen sind.
 3
 Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
 
-42
+44
 
 831.1
 5. Titel: Sozialhilfe
@@ -2197,7 +2359,7 @@ Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
 Die Geldleistungen decken den Grundbedarf für den Lebensunterhalt
 und ermöglichen der hilfesuchenden Person die Teilnahme am sozialen
 Leben. Vorbehalten bleiben Kürzungen oder Einstellungen der Leistung.
-43
+45
 
 831.1
 3
@@ -2242,7 +2404,7 @@ Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und s
 Der Kanton nimmt vom Bund zugewiesene asyl- und schutzsuchende Personen in regionalen Asylzentren auf und macht sie mit den elementaren
 Grundlagen unserer Sprache, unseres Rechtssystems und unserer Lebensweise vertraut.
 
-44
+46
 
 831.1
 2
@@ -2284,7 +2446,7 @@ ________________
 
 SR 142.31.
 
-45
+47
 
 831.1
 6. Titel: Rechtsschutz
@@ -2353,7 +2515,7 @@ ________________
 2
 3
 
-46
+48
 
 BGS 125.12.
 BGS 124.11.
@@ -2421,7 +2583,7 @@ ________________
 SR 281.1.
 SR 830.1.
 
-47
+49
 
 831.1
 3
@@ -2461,7 +2623,7 @@ ________________
 
 )
 
-48
+50
 
 SR 311.0.
 
@@ -2490,6 +2652,11 @@ lassenenversicherung (AHVG) vom 20. Dezember 1946 ) an die Pflege zu Hause mit I
 EL-Anteil der Einwohnergemeinden abgezogen und dem EL-Anteil
 des Kantons zugeschlagen werden.
 4. Die Auswirkungen der Heimfinanzierung nach § 82 Absatz 2 Buchstabe b zwischen dem Kanton und der Gesamtheit der Einwohnergemeinden kostenneutral berücksichtigt werden.
+5. Die Auswirkungen der Ergänzungsleistungen für Familien nach §§
+bis
+85 ff. für die Gesamtheit der Einwohnergemeinden kostenneutral
+3
+berücksichtigt werden. )
 § 173. Sozialverordnung
 Der Regierungsrat regelt den Vollzug in einer Sozialverordnung. Er erlässt
 insbesondere die Einführungs- und Vollzugsbestimmungen zu den bundesrechtlichen Bestimmungen über die soziale Sicherheit nach § 2 Absatz 1.
@@ -2499,13 +2666,16 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 BGS 131.81.
 SR 831.10.
+§ 172 Buchstabe b Ziffer 5 angefügt am 17. Mai 2009.
 
-49
+51
 
 831.1
 § 174. Änderung bestehender Gesetze
@@ -2550,7 +2720,7 @@ ________________
 
 2
 
-50
+52
 
 BGS 211.1.
 BGS 817.11.
@@ -2624,7 +2794,7 @@ melden und die Unterlagen (Kontrollblätter, Belege) einzureichen, die üb______
 BGS 813.111.
 SR 812.121.
 
-51
+53
 
 831.1
 rigen Medizinalpersonen und Institutionen gemäss Absatz 1 dem Kantonsapotheker oder der Kantonsapothekerin.
@@ -2671,7 +2841,7 @@ ________________
 
 )
 
-52
+54
 
 BGS 125.922.
 
@@ -2758,7 +2928,7 @@ GS 89, 628 (BGS 835.31).
 GS 99, 260 (BGS 834.11).
 GS 85, 197 (BGS 837.11).
 
-53
+55
 
 831.1
 § 177. Inkrafttreten
@@ -2797,8 +2967,10 @@ ________________
 
 2
 
-54
+56
 
 § 178 angefügt am 27. August 2008.
 Inkrafttreten der Änderungen vom:
-- 27. August 2008 am 1. Januar 2009.
+- 27. August 2008 am 1. Januar 2009;
+- 17. Mai 2009 am 1. Januar 2010. Diese Änderungen gelten 5 Jahre ab dem
+Zeitpunkt des Inkrafttretens, bis am 1. Januar 2015.
