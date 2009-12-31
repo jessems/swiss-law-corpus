@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20070701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 1. Juli 2007)
+vom 18. März 2004 (Stand am 1. Januar 2010)
 
 Die Schweizerische Nationalbank,
 gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 3
@@ -89,9 +89,8 @@ Versicherung: jede Einrichtung im Sinne von Artikel 3 des Versicherungsaufsichts
 f.
 
 Einrichtung der beruflichen Vorsorge: jede Vorsorgeeinrichtung, die gemäss
-Artikel 48 des Bundesgesetzes vom 25. Juni 19828 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge bei der Aufsichtsbehörde in
-das Register über die berufliche Vorsorge eingetragen ist;
+Artikel 48 des Bundesgesetzes vom 25. Juni 19828 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bei der Aufsichtsbehörde in das
+Register über die berufliche Vorsorge eingetragen ist;
 
 g.
 
@@ -118,18 +117,9 @@ Post: die Schweizerische Post gemäss Postgesetz vom 30. April 19979.
 2 Die Nationalbank definiert weitere Begriffe im Anhang zu dieser Verordnung und
 
 im Meldeformular.
-3 Ergänzend sind die in den Vorschriften der Eidgenössischen Bankenkommission
+3 Ergänzend sind die in den Vorschriften der Eidgenössischen Finanzmarktaufsicht
 
-über die Rechnungslegung der Banken10 verwendeten Begriffe massgebend.
-
-2. Kapitel: Statistische Erhebungen
-1. Abschnitt: Geltungsbereich
-Art. 3
-
-Gegenstand
-
-Die Schweizerische Nationalbank führt die erforderlichen statistischen Erhebungen
-durch:
+(FINMA) über die Rechnungslegung der Banken10 verwendeten Begriffe massgebend.11
 
 6
 7
@@ -137,6 +127,7 @@ durch:
 8
 9
 10
+11
 
 2
 
@@ -149,13 +140,23 @@ AS 2005 5269 Anhang Ziff. I 3]. Siehe heute: das BG vom vom 17. Dez. 2004
 (SR 961.01).
 SR 831.40
 SR 783.0
-Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und Richtlinien der
-EBK vom 14. Dez. 1994 zu den Rechnungslegungsvorschriften (RRV-EBK).
+Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und FINMA
+Rundschreiben RS 2008/2 vom 20. Nov. 2008 betreffend Rechnungslegung Banken.
+Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6373).
 
 Nationalbankverordnung
 
 951.131
 
+2. Kapitel: Statistische Erhebungen
+1. Abschnitt: Geltungsbereich
+Art. 3
+
+Gegenstand
+
+Die Schweizerische Nationalbank führt die erforderlichen statistischen Erhebungen
+durch:
 a.
 
 zur Erfüllung ihrer geld- und währungspolitischen Aufgaben;
@@ -223,9 +224,15 @@ e.
 
 ob sie bei einer Person, die in mehrere organisatorisch selbstständige Einheiten gegliedert ist, sich auf die Geschäftsstelle (einschliesslich Filialen im
 Inland), die ganze Unternehmung (einschliesslich Filialen im Ausland) oder
+
+3
+
+951.131
+
+Kredit
+
 den ganzen Konzern (einschliesslich Filialen und Tochtergesellschaften im
 Inland und im Ausland) erstreckt;
-
 f.
 
 die zeitlichen Abstände, in denen sie durchgeführt wird (Periodizität);
@@ -237,12 +244,6 @@ die Frist für das Einreichen der Daten (Einreichefrist); und
 h.
 
 deren weitere Modalitäten.
-
-3
-
-951.131
-
-Kredit
 
 2 Ist die Nationalbank zur Erfüllung einer gesetzlichen Aufgabe dringend auf die
 
@@ -256,12 +257,11 @@ Art. 6
 
 Zusatzerhebungen
 
-1 Ist die Nationalbank zur Erfüllung einer gesetzlichen Aufgabe dringend auf zusätz-
+1 Ist die Nationalbank zur Erfüllung einer gesetzlichen Aufgabe dringend auf zu-
 
-liche Daten angewiesen, so führt sie zusätzliche Erhebungen durch oder verlangt sie
-im Rahmen bestehender Erhebungen Daten, die im Anhang zu dieser Verordnung
-nicht vorgesehen sind. Die Zusatzerhebungen müssen sachlich und zeitlich auf das
-notwendige Mass begrenzt sein.
+sätzliche Daten angewiesen, so führt sie zusätzliche Erhebungen durch oder verlangt
+sie im Rahmen bestehender Erhebungen Daten, die im Anhang zu dieser Verordnung nicht vorgesehen sind. Die Zusatzerhebungen müssen sachlich und zeitlich auf
+das notwendige Mass begrenzt sein.
 2 Die Nationalbank orientiert die betroffenen auskunftspflichtigen Personen über:
 
 a.
@@ -307,17 +307,16 @@ Mitwirkung der Befragten
 1 Die auskunftspflichtigen Personen werden von der Nationalbank zur Teilnahme an
 
 der Erhebung eingeladen.
-2 Sie müssen die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der
-
-vorgeschriebenen Form erteilen.
-
 4
 
 Nationalbankverordnung
 
-Art. 9
-
 951.131
+
+2 Sie müssen die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der
+
+vorgeschriebenen Form erteilen.
+Art. 9
 
 Beizug von Dritten
 
@@ -343,7 +342,7 @@ der Nationalbank.
 3 Die
 
 Dritten haben nachzuweisen, dass sie die erforderlichen technischen und
-organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Verordnung vom 14. Juni 199311 zum Bundesgesetz über den Datenschutz getroffen haben.
+organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Verordnung vom 14. Juni 199312 zum Bundesgesetz über den Datenschutz getroffen haben.
 
 Art. 10
 
@@ -363,7 +362,7 @@ die erhobenen Daten vertraulich zu behandeln. Sie sorgen dafür, dass die erhobe
 Daten an einem sicheren Ort aufbewahrt werden.
 2 Die Aufbewahrung der Meldungen der auskunftspflichtigen Personen nach ihrer
 
-Auswertung bestimmt sich nach dem Bundesgesetz vom 26. Juni 199812 über die
+Auswertung bestimmt sich nach dem Bundesgesetz vom 26. Juni 199813 über die
 Archivierung.
 
 3. Kapitel: Mindestreserven
@@ -376,8 +375,8 @@ Geltungsbereich
 
 mit kollektiver Liquiditätshaltung erfüllen die Mindestreservepflicht auf Gruppenebene.
 
-11
 12
+13
 
 SR 235.11
 SR 152.1
@@ -480,8 +479,9 @@ Zinspflicht
 
 legungsperiode nicht, so hat sie der Nationalbank den Fehlbetrag für die Anzahl
 Tage der jeweiligen Unterlegungsperiode zu verzinsen. Der Zinssatz liegt 4 Prozentpunkte über dem Zinssatz für Tagesgeld für Frankenanlagen, der im Durchschnitt
-der jeweiligen Unterlegungsperiode zu bezahlen war. Als Basis gilt der Repo-ONIndex (SNB). Bei Nichterfüllung ist ein Betrag von mindestens 500 Franken
-geschuldet.13
+der jeweiligen Unterlegungsperiode zu bezahlen war. Als Basis gilt der SARON
+(Tagesendfixing). Bei Nichterfüllung ist ein Betrag von mindestens 500 Franken
+geschuldet.14
 2 Die Nationalbank fordert die Bank zur Einzahlung des Zinsbetrags bis zum Ende
 
 des 2. Monats nach Abschluss der Unterlegungsperiode auf. Ist die Bank mit der
@@ -528,10 +528,10 @@ Nationalbank prüft, ob ein System für die Stabilität des schweizerischen
 Finanzsystems im Sinne von Artikel 20 Absatz 2 Nationalbankgesetz bedeutsam ist
 oder nicht. Dazu verlangt sie vom Betreiber die erforderlichen Angaben und Unter-
 
-13
+14
 
-Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2791).
+Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6373).
 
 7
 
@@ -541,10 +541,11 @@ Kredit
 
 lagen, setzt ihm eine Frist zu deren Einreichung und legt das Format der Meldung
 fest.
-2 Bevor sie die Feststellung trifft, ob das System für die Stabilität des schwei-
+2 Bevor sie die Feststellung trifft, ob das System für die Stabilität des schweizeri-
 
-zerischen Finanzsystems bedeutsam ist und der Betreiber die Mindestanforderungen
-erfüllen muss, gibt sie diesem Gelegenheit zur Stellungnahme und hört sie die Eidgenössische Bankenkommission an.
+schen Finanzsystems bedeutsam ist und der Betreiber die Mindestanforderungen
+erfüllen muss, gibt sie diesem Gelegenheit zur Stellungnahme und hört sie die
+FINMA15 an.
 3 Die Nationalbank teilt dem Betreiber diese Feststellung schriftlich mit.
 4 Ist ein Betreiber mit der Feststellung der Nationalbank nicht einverstanden, so
 
@@ -572,6 +573,8 @@ auf andere Teilnehmer übertragen und dadurch bei Finanzintermediären
 schwerwiegende Kredit- oder Liquiditätsprobleme ausgelöst werden können.
 
 2 Für die Feststellung, ob ein System für die Stabilität des schweizerischen Finanzsystems bedeutsam ist, berücksichtigt die Nationalbank insbesondere:
+
+15
 
 8
 
@@ -603,6 +606,10 @@ anderen Zahlungs- oder Effektenabwicklungssystemen bestehen;
 f.
 
 die Möglichkeit der Teilnehmer, für die Abwicklung von Geschäften kurzfristig auf das System eines anderen Betreibers auszuweichen.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Nationalbankverordnung
 
@@ -657,7 +664,7 @@ management und gewährleistet die Einhaltung der gesetzlichen, regulatorischen u
 unternehmensinternen Vorschriften (Compliance).
 6 Er lässt die Zweckmässigkeit und die Einhaltung der Verfahren und der techni-
 
-schen Konzepte, insbesondere im Bereich der Sicherheitspolitik und des Risikomanagements, periodisch durch eine befähigte interne oder externe Stelle prüfen.14
+schen Konzepte, insbesondere im Bereich der Sicherheitspolitik und des Risikomanagements, periodisch durch eine befähigte interne oder externe Stelle prüfen.16
 Art. 23
 
 Information der Öffentlichkeit
@@ -665,10 +672,7 @@ Information der Öffentlichkeit
 1 Der Betreiber veröffentlicht alle wesentlichen ihn betreffenden Angelegenheiten
 
 regelmässig.
-2 Er informiert insbesondere über die Vermögens- und Ertragslage, die Grundzüge
-
-der Organisationsstruktur sowie die Kontrolle von Kredit- und Liquiditätsrisiken.
-14
+16
 
 Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2791).
@@ -676,9 +680,13 @@ Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 
 9
 
 951.131
-Art. 24
 
 Kredit
+
+2 Er informiert insbesondere über die Vermögens- und Ertragslage, die Grundzüge
+
+der Organisationsstruktur sowie die Kontrolle von Kredit- und Liquiditätsrisiken.
+Art. 24
 
 Vertragliche Grundlagen
 
@@ -712,7 +720,7 @@ wesentlich sind, umfassende Vereinbarungen über die gegenseitigen Rechte und
 Pflichten.
 4 Der Betreiber überprüft periodisch die Wirksamkeit und Durchsetzbarkeit der
 vertraglichen Grundlagen nach Massgabe der anwendbaren Rechtsordnungen und
-trifft geeignete Massnahmen, um allfällige rechtliche Risiken zu begrenzen.15
+trifft geeignete Massnahmen, um allfällige rechtliche Risiken zu begrenzen.17
 
 Art. 25
 
@@ -738,11 +746,18 @@ Begrenzung der Kredit- und Liquiditätsrisiken der Teilnehmer
 
 zung der durch die Teilnahme am System bedingten Kredit- und Liquiditätsrisiken.
 Er schafft Anreize, damit die Teilnehmer ihre Kredit- und Liquiditätsrisiken begrenzen.
-2 Dazu kommen namentlich die folgenden Verfahren und Instrumente in Betracht:
-
-15
+17
 
 10
+
+Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2791).
+
+Nationalbankverordnung
+
+951.131
+
+2 Dazu kommen namentlich die folgenden Verfahren und Instrumente in Betracht:
 
 a.
 
@@ -751,13 +766,6 @@ Fazilitäten zur Überbrückung kurzfristiger Liquiditätsengpässe;
 b.
 
 Warteschlangenmechanismen;
-
-Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2791).
-
-Nationalbankverordnung
-
-951.131
 
 c.
 
@@ -824,19 +832,18 @@ die Abwicklung mit Sichtguthaben bei einer Zentralbank aus operationellen,
 technischen oder rechtlichen Gründen nicht oder nur schwer möglich ist;
 und
 
-b.
-
-das verwendete Zahlungsmittel bezüglich der Kredit- und Liquiditätsrisiken
-eine den Sichtguthaben bei einer Zentralbank nahe kommende Sicherheit
-aufweist.
-
 11
 
 951.131
+b.
+
 Art. 29
 
 Kredit
 
+das verwendete Zahlungsmittel bezüglich der Kredit- und Liquiditätsrisiken
+eine den Sichtguthaben bei einer Zentralbank nahe kommende Sicherheit
+aufweist.
 Sicherheit
 
 1 Das
@@ -885,21 +892,19 @@ Art. 32
 
 Nachvollziehbarkeit
 
-1 Der
+1 Der Betreiber stellt sicher, dass die Geschäfte auf allen wesentlichen Bearbeitungs-
 
-Betreiber stellt sicher, dass die Geschäfte auf allen wesentlichen Bearbeitungsstufen, insbesondere bei der Eingabe ins System und bei der Ausgabe aus
-diesem, aufgezeichnet werden.
-
-2 Manuelle Eingriffe in das System, wie Softwareänderungen oder Änderungen der
-
-Systemparameter, müssen aufgezeichnet und überwacht werden.
-
+stufen, insbesondere bei der Eingabe ins System und bei der Ausgabe aus diesem,
+aufgezeichnet werden.
 12
 
 Nationalbankverordnung
 
 951.131
 
+2 Manuelle Eingriffe in das System, wie Softwareänderungen oder Änderungen der
+
+Systemparameter, müssen aufgezeichnet und überwacht werden.
 3 Fehler in der Verarbeitung und Störungen des Systems sind zeitnah und standardi-
 
 siert aufzuzeichnen.
@@ -919,7 +924,7 @@ technischen und operationellen Fähigkeiten abhängig machen.
 oder eine Steigerung der Effizienz erreicht wird und diese Wirkung durch andere
 Massnahmen nicht erreicht werden kann. Wird eine Zugangsbeschränkung aus
 Gründen der Effizienz geltend gemacht, so hört die Nationalbank im Rahmen ihrer
-Beurteilung die Wettbewerbskommission (Weko) an.
+Beurteilung die Wettbewerbskommission an.
 4 Der Betreiber legt Teilnahmevoraussetzungen fest und veröffentlicht diese.
 
 Art. 34
@@ -1022,7 +1027,7 @@ b.
 Ereignisse, welche die Systemverfügbarkeit gemäss Artikel 30 wesentlich
 einschränken.
 
-Art. 3716
+Art. 3718
 
 Anpassung der vertraglichen Grundlagen
 
@@ -1046,10 +1051,10 @@ d.
 Vereinbarungen mit Dritten, deren Leistungen für den Betrieb des Systems
 wesentlich sind.
 
-2 Genügen die Änderungen den Mindestanforderungen nicht, so richtet die Natio-
+2 Genügen die Änderungen den Mindestanforderungen nicht, so richtet die National-
 
-nalbank eine Empfehlung an den Betreiber.
-16
+bank eine Empfehlung an den Betreiber.
+18
 
 14
 
@@ -1067,9 +1072,9 @@ Empfehlungen der Nationalbank
 1 Genügt ein System den Mindestanforderungen dieses Kapitels nicht, so richtet die
 
 Nationalbank eine Empfehlung an den Betreiber.
-2 Die Nationalbank hört die Eidgenössische Bankenkommission an und gibt dem
+2 Die Nationalbank hört die FINMA an und gibt dem Betreiber Gelegenheit zur
 
-Betreiber Gelegenheit zur Stellungnahme, bevor sie die Empfehlung erlässt.
+Stellungnahme, bevor sie die Empfehlung erlässt.
 Art. 39
 
 Verfügungen der Nationalbank
@@ -1077,9 +1082,9 @@ Verfügungen der Nationalbank
 1 Die Nationalbank erlässt eine Verfügung, wenn der Betreiber eine entsprechende
 
 Empfehlung nicht befolgt oder den Erlass einer Verfügung verlangt.
-2 Die Nationalbank hört die Eidgenössische Bankenkommission an und gibt dem
+2 Die Nationalbank hört die FINMA an und gibt dem Betreiber Gelegenheit zur
 
-Betreiber Gelegenheit zur Stellungnahme, bevor sie die Verfügung erlässt.
+Stellungnahme, bevor sie die Verfügung erlässt.
 
 5. Kapitel: Kontrolle
 Art. 40
@@ -1116,18 +1121,19 @@ Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
 Kredit
 
-Anhang17
+Anhang19
 Bezeichnung der Erhebung:
 
 Ausführliche Monatsbilanz
 
 Erhebungsgegenstand:
 
-Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften der Eidgenössischen Bankenkommission über die Rechnungslegung der Banken18; Untergliederung nach Restlaufzeiten, nach
-Währungen (Schweizer Franken, US-Dollar, Euro,
-Yen), nach Sitz oder Wohnsitz der Kunden im Inland
-oder im Ausland) und nach Wirtschaftssektoren;
-Erfassung der bilanzierten nicht-monetären Forderungen und Verpflichtungen aus Leih- und Repogeschäften
+Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften der FINMA über die Rechnungslegung der Banken20; Untergliederung nach
+Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz
+der Kunden im Inland oder im Ausland und nach
+Wirtschaftssektoren; Erfassung der bilanzierten
+nicht-monetären Forderungen und Verpflichtungen
+aus Leih- und Repogeschäften
 
 Art der Erhebung:
 
@@ -1153,18 +1159,17 @@ Einreichefrist nach Stichtag:
 
 Besondere Bestimmungen:
 
-17
-18
+19
+20
 
 16
 
 –
 
-Fassung gemäss Ziff. II der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2791).
-Art. 23–27 der V vom 17. Mai 1972 über die Banken und Sparkassen (SR 952.02) und
-Richtlinien der EBK vom 14. Dez. 1994 zu den Rechnungslegungsvorschriften
-(RRV-EBK).
+Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6373).
+Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und FINMA
+Rundschreiben RS 2008/2 vom 20. Nov. 2008 betreffend Rechnungslegung Banken.
 
 951.131
 
@@ -1183,7 +1188,7 @@ Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, deren Summe der M3-relevanten Bilanzpositionen 300 Millionen Franken übersteigt
+Auskunftspflichtige Institute: Banken, deren Summe der M3-relevanten Bilanzpositionen 1,5 Milliarden Franken übersteigt
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1213,25 +1218,22 @@ Ausführliche Jahresendstatistik
 Erhebungsgegenstand:
 
 Bilanzpositionen und Ausserbilanzgeschäfte auf
-Grundlage der Vorschriften der Eidgenössischen
-Bankenkommission über die Rechnungslegung der
-Banken19 (nach Gewinnverwendung); Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder
-Wohnsitz der Kunden im Inland oder im Ausland
-und nach Wirtschaftssektoren; Erfolgsrechnung und
-ergänzende Angaben; länderweise Gliederung der
-Aktiven und Passiven und der Treuhandgeschäfte;
-Erfassung der bilanzierten nicht-monetären Forderungen und Verpflichtungen aus Leih- und Repogeschäften
+Grundlage der Vorschriften der FINMA über die
+Rechnungslegung der Banken21; Untergliederung
+nach Restlaufzeiten, nach Währungen (Schweizer
+Franken, US-Dollar, Euro, Yen), nach Sitz oder
+Wohnsitz der Kunden im Inland oder im Ausland;
+Erfolgsrechnung und ergänzende Angaben; länderweise Gliederung der Aktiven und Passiven und der
+Treuhandgeschäfte; Erfassung der bilanzierten nichtmonetären Forderungen und Verpflichtungen aus
+Leih- und Repogeschäften
 
 Art der Erhebung:
 
 Vollerhebung
-Teilerhebung für die länderweise Gliederung sowie
-für die Gliederung nach Wirtschaftssektoren
+Teilerhebung für die länderweise Gliederung
 
 Auskunftspflichtige Institute: Alle Banken
 Länderweise Gliederung: Banken, welche die Eurodevisenstatistik einreichen müssen
-Gliederung nach Wirtschaftssektoren: Banken, deren
-Inlandaktiven 900 Millionen Franken übersteigen
 Erhebungsstufe:
 
 Unternehmung; Geschäftsstelle und Konzern für
@@ -1249,13 +1251,12 @@ Besondere Bestimmungen:
 
 –
 
-19
+21
 
 18
 
-Art. 23–27 der V vom 17. Mai 1972 über die Banken und Sparkassen (SR 952.02) und
-Richtlinien der EBK vom 14. Dez. 1994 zu den Rechnungslegungsvorschriften
-(RRV-EBK).
+Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und FINMA
+Rundschreiben RS 2008/2 vom 20. Nov. 2008 betreffend Rechnungslegung Banken.
 
 951.131
 
@@ -1268,17 +1269,19 @@ Kreditvolumenstatistik
 Erhebungsgegenstand:
 
 Kredittätigkeit (Limiten, Benützung, Rückstellungen,
-Abschreibungen); Gliederung der Kredite nach
-Kreditarten (Baukredite, Hypothekarkredite und
-übrige Kredite), nach Wirtschaftsbranchen, nach Sitz
-oder Wohnsitz der Kunden im Inland oder im Ausland und nach Unternehmensgrösse des Kreditnehmers
+Abschreibungen) und gefährdete Forderungen;
+Gliederung der Kredite nach Bilanzpositionen
+(Hypothekarkredite und Forderungen gegenüber
+Kunden [gedeckt und ungedeckt]), nach Restlaufzeiten, nach Wirtschaftsbranchen, nach Sitz oder
+Wohnsitz der Kunden im Inland oder im Ausland
+und nach Unternehmensgrösse des Kreditnehmers
 
 Art der Erhebung:
 
 Teilerhebung
 
 Auskunftspflichtige Institute: Banken, deren Kredite an Nicht-Banken im Inland
-respektive im Ausland 280 Millionen Franken übersteigen
+280 Millionen Franken übersteigen
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1303,29 +1306,31 @@ Kredit
 
 Bezeichnung der Erhebung:
 
-Vorerhebung zur Kreditvolumenstatistik
+Erhebung zur Kreditqualität
 
 Erhebungsgegenstand:
 
-Ausgewählte Positionen der Kreditvolumenstatistik
+Angaben zur Kreditqualität (Ausfallwahrscheinlichkeit und erwarteter Verlust) und zur Kreditquantität
+(Forderungen gegenüber Kunden und Hypothekarforderungen); Gliederung nach Wirtschaftsbranchen
+sowie nach dem Sitz oder Wohnsitz der Kunden im
+Inland oder im Ausland
 
 Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, welche die Erhebung der ausgewählten
-Bilanzpositionen für die Geldmengenstatistik einreichen müssen
+Auskunftspflichtige Institute: Banken, deren Total aus den Bilanzpositionen Forderungen gegenüber Kunden und Hypothekarforderungen im Inland 15 Milliarden Franken übersteigt
 Erhebungsstufe:
 
-Geschäftsstelle
+Konzern
 
 Periodizität:
 
-Monatlich
+Quartalsweise
 
 Einreichefrist nach Stichtag:
 
-10 Tage
+2 Monate
 
 Besondere Bestimmungen:
 
@@ -1351,7 +1356,7 @@ Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, deren Kredite an Nicht-Finanzunternehmungen im Inland 2 Milliarden Franken überschreiten
+Auskunftspflichtige Institute: Banken, deren Kredite an nichtfinanzielle Unternehmen im Inland 2 Milliarden Franken überschreiten
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1389,9 +1394,12 @@ Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, welche die Erhebung der ausgewählten
-Bilanzpositionen für die Geldmengenstatistik einreichen müssen (ohne Privatbankiers, die sich nicht
-öffentlich zur Annahme fremder Gelder empfehlen)
+Auskunftspflichtige Institute: Banken, deren Total aus auf Franken lautenden
+Spareinlagen, Übrigen Verpflichtungen gegenüber
+Kunden und Kassenobligationen im Inland 500
+Millionen Franken übersteigt (ohne Privatbankiers,
+die sich nicht öffentlich zur Annahme fremder
+Gelder empfehlen)
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1422,19 +1430,17 @@ Erhebungsgegenstand:
 
 Bestände an Wertpapieren in offenen Kundendepots;
 Gliederung nach Wertpapierkategorien (insbesondere
-Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte, übrige Wertschriften), nach Herkunft
-der Emittenten (Inland oder Ausland) und nach
-Währungen; Gliederung der Depotinhaber nach
-Wirtschaftssektoren und nach Sitz oder Wohnsitz im
-Inland oder im Ausland; Bestand der ausgeliehenen
-Wertpapiere
+Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte), nach Herkunft der Emittenten
+(Inland oder Ausland) und nach Währungen; Gliederung der Depotinhaber nach Wirtschaftssektoren und
+nach Sitz oder Wohnsitz im Inland oder im Ausland;
+Bestand der ausgeliehenen Wertpapiere
 
 Art der Erhebung:
 
 Teilerhebung; Vollerhebung
 
 Auskunftspflichtige Institute: Banken, deren Depotbestand 4,3 Milliarden Franken
-überschreitet, melden monatlich; alle anderen Banken melden einmal pro Jahr im Rahmen der ausführlichen Jahresendstatistik
+überschreitet, melden monatlich; alle anderen Banken melden einmal jährlich
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1468,9 +1474,8 @@ Umsätze in offenen Kundendepots aus Kauf- und
 Verkaufsgeschäften; Gliederung der Depotinhaber
 nach Sitz oder Wohnsitz im Inland oder im Ausland;
 Gliederung der Umsätze nach Wertpapierkategorien
-(insbesondere Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte, übrige Wertschriften),
-nach Herkunft der Emittenten (Inland oder Ausland)
-und nach Währungen
+(insbesondere Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte), nach Herkunft der
+Emittenten (Inland oder Ausland) und nach Währungen
 
 Art der Erhebung:
 
@@ -1506,22 +1511,21 @@ Kollektivanlagenstatistik
 Erhebungsgegenstand:
 
 Vermögensbestand und Vermögensveränderung der
-kollektiven Kapitalanlagen; Wert der von den kollektiven Kapitalanlagen herausgegebenen und zurückgenommenen Anteilsscheine; Gliederung der Vermögenswerte nach Inland und Ausland, nach
-Währungen und nach Anlagekategorien (Geldmarktinstrumente, Forderungen aus Pensionsgeschäften,
-Obligationen, Aktien und andere Beteiligungspapiere, Anteile an anderen Kollektivanlagen,
-Grundstücke und Immobilien, übrige Wertpapiere);
-Gliederung der Verbindlichkeiten nach Inland und
-Ausland; Gliederung der kollektiven Kapitalanlagen
-nach Rechtsform und gesetzlichen Arten offener
-kollektiver Kapitalanlagen; Erfolgsrechnung
+kollektiven Kapitalanlagen; Wert der von den kollektiven Kapitalanlagen herausgegebenen und
+zurückgenommenen Anteilsscheine; Gliederung der
+Vermögenswerte nach Inland und Ausland, nach
+Währungen und nach Anlagekategorien (Geldmarktinstrumente, Forderungen aus Pensionsgeschäften, Obligationen, Aktien und andere Beteiligungspapiere, Anteile an anderen Kollektivanlagen,
+strukturierte Produkte, Grundstücke und Immobilien,
+übrige Wertpapiere); Gliederung der Verbindlichkeiten nach Inland und Ausland; Gliederung der
+kollektiven Kapitalanlagen nach Rechtsform und
+gesetzlichen Arten offener kollektiver Kapitalanlagen; Erfolgsrechnung
 
 Art der Erhebung:
 
 Vollerhebung
 
 Auskunftspflichtige Institute: Fondsleitungen schweizerischer Fonds, schweizerische Gesellschaften für kollektive Kapitalanlagen
-gemäss Kollektivanlagegesetz vom 23. Juni 200620
-sowie Vertreter ausländischer kollektiver Kapitalanlagen in der Schweiz
+gemäss Kollektivanlagengesetz vom 23. Juni 200622
 Erhebungsstufe:
 
 –
@@ -1538,7 +1542,7 @@ Besondere Bestimmungen:
 
 –
 
-20
+22
 
 SR 951.31
 
@@ -1578,8 +1582,8 @@ Einreichefrist nach Stichtag:
 Besondere Bestimmungen:
 
 Wenn die Voraussetzungen von Artikel 5 Absatz 2
-NBV erfüllt sind, kann die Einreichefrist auf 24
-Stunden verkürzt werden
+NBV erfüllt sind, kann die Einreichefrist auf
+24 Stunden verkürzt werden
 
 26
 
@@ -1595,15 +1599,15 @@ Länderweise Gliederung der Wertpapierbestände
 Erhebungsgegenstand:
 
 Erfassung der Wertpapierbestände ausländischer
-Emittenten in den Bankdepots inländischer Kunden;
+Emittenten in offenen Depots inländischer Kunden;
 Gliederung nach Wertpapierkategorien (Geldmarktpapiere, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte und übrige Wertschriften) und nach Herkunftsland der Emittenten
 
 Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, deren zu erfassende Depotbestände 1,8
-Milliarden Franken überschreiten
+Auskunftspflichtige Institute: Banken, deren zu erfassende Depotbestände
+1,8 Milliarden Franken überschreiten
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1723,8 +1727,8 @@ Teilerhebung
 Auskunftspflichtige Institute: Halbjährliche Statistik: 2 grösste Bankkonzerne
 Alle drei Jahre: Banken, deren Kontraktvolumen der
 offenen derivativen Finanzinstrumente 8 Milliarden
-Franken (für Umsatzstatistik) beziehungsweise 3,5
-Milliarden Schweizer Franken (für Bestandesstatistik) überschreitet
+Franken (für Umsatzstatistik) beziehungsweise
+3,5 Milliarden Schweizer Franken (für Bestandesstatistik) überschreitet
 Erhebungsstufe:
 
 Geschäftsstelle (Umsätze); Konzern (Bestände)
@@ -1777,7 +1781,8 @@ Quartalsweise oder jährlich
 
 Einreichefrist nach Stichtag:
 
-1 Monat
+Vierteljährliche Meldung: 1 Monat;
+Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
@@ -1795,14 +1800,15 @@ Bezeichnung der Erhebung:
 
 Finanzielle Forderungen und Verpflichtungen
 gegenüber dem Ausland und Direktinvestitionen
-(Auslandsvermögenstatistik)
+(Auslandsvermögensstatistik)
 
 Erhebungsgegenstand:
 
-Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische Direktinvestitionen in der Schweiz gemäss den Richtlinien
-des Internationalen Währungsfonds. Gliederung nach
-Ländern, Art der Bestandesgrössen sowie nach
-Wirtschaftssektoren
+Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische
+Direktinvestitionen in der Schweiz gemäss den
+Richtlinien des Internationalen Währungsfonds.
+Gliederung nach Ländern, Art der Bestandesgrössen
+sowie nach Wirtschaftssektoren
 
 Art der Erhebung:
 
@@ -1822,7 +1828,8 @@ Quartalsweise oder jährlich
 
 Einreichefrist nach Stichtag:
 
-1 Monat (Quartalsmeldungen), 3 Monate (Jahresmeldungen)
+Vierteljährliche Meldung: 1 Monat;
+Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
@@ -1848,9 +1855,10 @@ Art der Erhebung:
 Teilerhebung
 
 Auskunftspflichtige Institute: Banken, Effektenhändler und Vermögensverwalter,
-deren Auslandguthaben respektive Auslandverpflichtungen 500 Millionen Franken überschreiten und/
+deren Auslandguthaben respektive Auslandverpflichtungen 1,5 Milliarden Franken überschreiten
+und/
 oder die Wertpapiere von ausländischen Kunden im
-Wert von mehr als 500 Millionen Franken verwalten
+Wert von mehr als 1,5 Milliarden Franken verwalten
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -1888,7 +1896,7 @@ Teilerhebung
 
 Auskunftspflichtige Institute: Betreiber von Zahlungssystemen, die Zahlungen im
 Betrag von über 100 Millionen Franken (brutto) pro
-Geschäftsjahr abwickeln (ohne so genannte InhouseZahlungssysteme)
+Geschäftsjahr abwickeln (ohne sogenannte InhouseZahlungssysteme)
 Erhebungsstufe:
 
 –

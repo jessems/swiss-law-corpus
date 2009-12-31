@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20070701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 1er juillet 2007)
+du 18 mars 2004 (Etat le 1er janvier 2010)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -81,7 +81,7 @@ RS 951.31
 
 951.131
 
-Crédit
+Instituts de crédit
 
 d.6 représentant d’un fonds de placement étranger: toute personne ou société au
 sens de l’art. 123 de la loi du 23 juin 2006 sur les placements collectifs;
@@ -121,9 +121,10 @@ la Poste: La Poste Suisse selon la loi fédérale du 30 avril 1997 sur la poste9
 2 La Banque nationale définit d’autres termes dans l’annexe à la présente ordon-
 
 nance et dans les formules utilisées pour les enquêtes.
-3 Pour le reste, les définitions utilisées par la Commission fédérale des banques dans
+3 Pour le reste, les définitions utilisées par l’Autorité fédérale de surveillance des
 
-ses dispositions relatives à l’établissement des comptes des banques10 sont déterminantes.
+marchés financiers (FINMA) dans ses dispositions relatives à l’établissement des
+comptes des banques10 sont déterminantes.11
 
 6
 7
@@ -131,6 +132,7 @@ ses dispositions relatives à l’établissement des comptes des banques10 sont 
 8
 9
 10
+11
 
 2
 
@@ -142,8 +144,10 @@ ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch
 Voir actuellement la LF du 17 déc. 2004 (RS 961.01).
 RS 831.40
 RS 783.0
-Art. 23 à 27 de l’O du 17 mai 1972 sur les banques (RS 952.02) et directives de la CFB
-du 14 déc. 1994 sur les dispositions régissant l’établissement des comptes (DEC-CFB).
+Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
+(RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
+Nouvelle teneur selon le ch. I de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6373).
 
 Ordonnance de la Banque nationale
 
@@ -233,7 +237,7 @@ l’étranger),
 
 951.131
 
-Crédit
+Instituts de crédit
 
 f.
 
@@ -349,7 +353,7 @@ nationale.
 3 Les tiers doivent démontrer qu’ils ont pris toutes les mesures techniques et organi-
 
 sationnelles nécessaires pour traiter ces données conformément à l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données11.
+14 juin 1993 relative à la loi fédérale sur la protection des données12.
 Art. 10
 
 Mode de communication des données
@@ -370,10 +374,10 @@ nées collectées de manière confidentielle. Elles veillent à ce que les donn�
 2 Les communications fournies par les personnes soumises à l’obligation de rensei-
 
 gner sont conservées, après leur exploitation, conformément à la loi fédérale du
-26 juin 1998 sur l’archivage12.
+26 juin 1998 sur l’archivage13.
 
-11
 12
+13
 
 RS 235.11
 RS 152.1
@@ -382,7 +386,7 @@ RS 152.1
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Chapitre 3
 
@@ -493,9 +497,9 @@ Pénalité sous forme d’intérêts
 samment de réserves minimales doit, sur la part manquante, verser des intérêts à la
 Banque nationale pour le nombre de jours de la période d’application concernée. Le
 taux d’intérêt est supérieur de 4 points à la moyenne, pour la période d’application
-concernée, du taux de l’argent au jour le jour en francs. Le Overnight-Repo-Index
-(BNS) sert de base de calcul. Un montant minimal de 500 francs est dû en cas de
-non-respect de l’exigence.13
+concernée, du taux de l’argent au jour le jour en francs. Le SARON (fixing à la fin
+de la journée de négoce) sert de base de calcul. Un montant minimal de 500 francs
+est dû en cas de non-respect de l’exigence.14
 2 La Banque nationale invite la banque à verser les intérêts au plus tard à la fin du
 
 deuxième mois qui suit l’achèvement de la période d’application. Si la banque
@@ -514,7 +518,7 @@ Obligation d’informer
 
 1 L’obligation d’informer au sens de l’art. 20, al. 1, LBN s’applique:
 
-13
+14
 
 a.
 
@@ -526,14 +530,14 @@ b.
 
 aux exploitants de systèmes de règlement des opérations sur titres.
 
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
+Nouvelle teneur selon le ch. I de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6373).
 
 7
 
 951.131
 
-Crédit
+Instituts de crédit
 
 2 L’obligation d’informer s’applique avant même que le système n’entre en activité;
 
@@ -558,7 +562,7 @@ remise de ces informations et documents et fixe la forme sous laquelle ils doive
 être remis.
 2 Avant d’établir si un système est important pour la stabilité du système financier
 suisse et si l’exploitant doit remplir les exigences minimales, la Banque nationale
-donne à ce dernier la possibilité de prendre position et consulte la Commission fédérale des banques.
+donne à ce dernier la possibilité de prendre position et consulte la FINMA15.
 3 Elle informe par écrit l’exploitant de sa conclusion.
 4 Si un exploitant n’est pas d’accord avec la conclusion de la Banque nationale, il
 
@@ -589,17 +593,22 @@ graves problèmes de crédit ou de liquidité chez des intermédiaires financier
 système financier suisse en tenant compte en particulier:
 a.
 
+15
+
 8
 
 de la nature des opérations qui sont compensées ou réglées par le système; à
 cet effet, elle examine notamment s’il s’agit d’opérations en monnaies étrangères, d’opérations passées sur le marché monétaire ou sur le marché des
-capitaux ou d’opérations facilitant la mise en œuvre de la politique monétaire;
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 Ordonnance de la Banque nationale
 
-b.
-
 951.131
+
+capitaux ou d’opérations facilitant la mise en œuvre de la politique monétaire;
+b.
 
 de la somme et du nombre des opérations qui sont compensées ou réglées
 par le système, tant en moyenne qu’aux jours de pointe;
@@ -671,14 +680,14 @@ sécurité et de la gestion des risques, mais aussi des procédures de décision
 
 951.131
 
-Crédit
+Instituts de crédit
 
 5 L’exploitant veille à ce que les systèmes de contrôle interne et de gestion des risques soient adéquats et s’assure que les dispositions légales, les dispositions des
 autorités de surveillance et de contrôle et les prescriptions internes de l’entreprise
 soient respectées (compliance).
 6 L’exploitant fait vérifier périodiquement, par un organe interne ou externe qualifié,
 
-l’opportunité et le respect des procédures et des conceptions techniques, en particulier dans les domaines de la politique de sécurité et de la gestion des risques.14
+l’opportunité et le respect des procédures et des conceptions techniques, en particulier dans les domaines de la politique de sécurité et de la gestion des risques.16
 Art. 23
 
 Information du public
@@ -724,7 +733,7 @@ leurs obligations réciproques.
 4 L’exploitant vérifie périodiquement que les bases contractuelles portent effet et
 
 sont applicables conformément aux ordres juridiques concernés; il prend les mesures
-appropriées pour limiter d’éventuels risques juridiques.15
+appropriées pour limiter d’éventuels risques juridiques.17
 Art. 25
 
 Contrôle des risques de crédit et de liquidité par l’exploitant
@@ -732,8 +741,8 @@ Contrôle des risques de crédit et de liquidité par l’exploitant
 1 L’exploitant s’assure que le caractère définitif des paiements et livraisons de titres
 
 réglés par le système est garanti en temps réel, mais au plus tard à la fin d’une journée de règlement.
-14
-15
+16
+17
 
 10
 
@@ -820,7 +829,7 @@ des garanties constituées par les participants;
 
 951.131
 
-Crédit
+Instituts de crédit
 
 d.
 
@@ -935,7 +944,7 @@ opérationnel.
 ques ou d’accroître l’efficacité et que ces effets ne peuvent être atteints par d’autres
 mesures. Si l’accès à un système est limité pour des raisons d’efficacité, la Banque
 nationale, lorsqu’elle examine le cas, consulte la Commission de la concurrence
-(Comco).
+(COMCO).
 4 L’exploitant fixe les conditions de participation et les rend publiques.
 
 Art. 34
@@ -950,7 +959,7 @@ temporairement ou durablement du système.
 
 951.131
 
-Crédit
+Instituts de crédit
 
 2 L’exclusion d’un participant doit être annoncée immédiatement à ce dernier, aux
 
@@ -1044,7 +1053,7 @@ b.
 des événements qui ont restreint de manière importante la disponibilité du
 système selon l’art. 30.
 
-Art. 3716
+Art. 3718
 
 Modification des bases contractuelles
 
@@ -1080,9 +1089,9 @@ Recommandations de la Banque nationale
 1 Si un système ne satisfait pas aux exigences minimales du présent chapitre, la
 
 Banque nationale adresse une recommandation à l’exploitant.
-2 Avant d’adresser une recommandation, la Banque nationale consulte la Commis-
+2 Avant d’adresser une recommandation, la Banque nationale consulte la FINMA et
 
-sion fédérale des banques et donne à l’exploitant la possibilité de prendre position.
+donne à l’exploitant la possibilité de prendre position.
 Art. 39
 
 Décisions de la Banque nationale
@@ -1091,11 +1100,10 @@ Décisions de la Banque nationale
 
 qu’une décision soit prise, la Banque nationale rend une décision en vertu de
 l’art. 52 LBN.
-2 Avant de rendre cette décision, la Banque nationale consulte la Commission fédé-
+2 Avant de rendre cette décision, la Banque nationale consulte la FINMA et donne à
+l’exploitant la possibilité de prendre position.
 
-rale des banques et donne à l’exploitant la possibilité de prendre position.
-
-16
+18
 
 Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2791).
@@ -1106,7 +1114,7 @@ Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur d
 
 Chapitre 5
 
-Crédit
+Instituts de crédit
 
 Contrôle
 
@@ -1147,7 +1155,7 @@ La présente ordonnance entre en vigueur le 1er mai 2004.
 Ordonnance de la Banque nationale
 
 951.131
-Annexe17
+Annexe19
 
 Désignation de l’enquête:
 
@@ -1156,14 +1164,11 @@ Bilan mensuel détaillé
 Objet de l’enquête:
 
 postes du bilan et opérations fiduciaires sur la base
-des dispositions de la Commission fédérale des
-banques régissant l’établissement des comptes par
-les banques18; ventilation selon la durée résiduelle,
-selon la monnaie (franc suisse, dollar des Etats-Unis,
-euro, yen), selon le siège ou le domicile des clients
-(Suisse ou étranger) et selon les secteurs économiques; créances et engagements non monétaires
-résultant de prêts et pensions de titres et portés au
-bilan
+des dispositions de la FINMA régissant l’établissement des comptes par les banques20; ventilation
+selon la durée résiduelle, selon la monnaie (franc
+suisse, dollar des Etats-Unis, euro, yen), selon le
+siège ou le domicile des clients (Suisse ou étranger)
+et selon les secteurs économiques; créances et engagements non monétaires résultant de prêts et pensions de titres et portés au bilan
 
 Type d’enquête:
 
@@ -1199,22 +1204,21 @@ statistique monétaire)
 
 Dispositions particulières:
 
-17
-18
+19
+20
 
 –
 
-Nouvelle teneur selon le ch. II de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
+Nouvelle teneur selon le ch. II de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6373).
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
-(RS 952.02) et directives de la CFB du 14 déc. 1994 sur les dispositions régissant
-l’établissement des comptes (DEC-CFB).
+(RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
 
 17
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1233,11 +1237,11 @@ Etablissements tenus
 de renseigner:
 
 banques dont les postes du bilan entrant dans M3
-dépassent 300 millions de francs
+dépassent 1,5 milliard de francs
 
 Niveau de consolidation:
 
-comptoirs en Suisse
+comptoirs
 
 Fréquence:
 
@@ -1265,31 +1269,26 @@ Statistique détaillée de fin d’année
 
 Objet de l’enquête:
 
-postes du bilan (après répartition du bénéfice) et
-opérations hors bilan sur la base des dispositions de
-la Commission fédérale des banques régissant l’établissement des comptes par les banques19; ventilation
+postes du bilan et opérations hors bilan sur la base
+des dispositions de la FINMA régissant l’établissement des comptes par les banques21; ventilation
 selon la durée résiduelle, selon la monnaie (franc
 suisse, dollar des Etats-Unis, euro, yen), selon le
-siège ou le domicile des clients (Suisse ou étranger)
-et selon les secteurs économiques; compte de résultat
-et informations complémentaires; répartition par
-pays des actifs, des passifs et des opérations fiduciaires; créances et engagements non monétaires résultant de prêts et pensions de titres et portés au bilan
+siège ou le domicile des clients (Suisse ou étranger);
+compte de résultat et informations complémentaires;
+répartition par pays des actifs, des passifs et des
+opérations fiduciaires; créances et engagements non
+monétaires résultant de prêts et pensions de titres et
+portés au bilan
 
 Type d’enquête:
 
 enquête exhaustive
-enquête partielle pour la répartition par pays et la
-ventilation par secteurs économiques
+enquête partielle pour la répartition par pays
 
 Etablissements tenus
 de renseigner:
 
 toutes les banques
-répartition par pays: banques devant participer à la
-statistique des euro-monnaies
-ventilation selon les secteurs économiques: banques
-dont les actifs en Suisse dépassent 900 millions de
-francs
 
 Niveau de consolidation:
 
@@ -1299,6 +1298,9 @@ de l’enquête
 Fréquence:
 
 annuelle
+
+répartition par pays: banques devant participer à la
+statistique des euro-monnaies
 
 Délai de remise des données
 à compter de la date
@@ -1310,17 +1312,16 @@ Dispositions particulières:
 
 –
 
-19
+21
 
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
-(RS 952.02) et directives de la CFB du 14 déc. 1994 sur les dispositions régissant
-l’établissement des comptes (DEC-CFB).
+(RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
 
 19
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1329,11 +1330,12 @@ Statistique sur l’encours des crédits
 Objet de l’enquête:
 
 encours des crédits (limites, utilisation, provisions,
-amortissements); ventilation des crédits selon le
-genre (crédits de construction, crédits hypothécaires
-et autres crédits), selon les branches économiques,
-selon le siège ou le domicile des débiteurs (Suisse ou
-étranger) et selon la taille de l’entreprise débitrice
+amortissements) et créances compromises; ventilation des crédits selon les postes du bilan (crédits
+hypothécaires et créances sur la clientèle [couvertes
+et non couvertes]), selon la durée résiduelle, selon les
+branches économiques, selon le siège ou le domicile
+des débiteurs (Suisse ou étranger) et selon la taille de
+l’entreprise débitrice
 
 Type d’enquête:
 
@@ -1343,8 +1345,7 @@ Etablissements tenus
 de renseigner:
 
 banques dont les crédits au secteur non bancaire en
-Suisse ou à l’étranger dépassent 280 millions de
-francs
+Suisse dépassent 280 millions de francs
 
 Niveau de consolidation:
 
@@ -1372,12 +1373,15 @@ Ordonnance de la Banque nationale
 
 Désignation de l’enquête:
 
-Enquête préliminaire sur l’encours des crédits
+Enquête sur la qualité des crédits
 
 Objet de l’enquête:
 
-diverses composantes de la statistique sur l’encours
-des crédits
+informations sur la qualité des crédits (probabilité de
+défaillance et perte attendue) ainsi que sur le volume
+des crédits (créances sur la clientèle et créances
+hypothécaires); ventilation selon la branche économique ainsi que selon le siège ou le domicile des
+débiteurs (Suisse ou étranger)
 
 Type d’enquête:
 
@@ -1386,21 +1390,22 @@ enquête partielle
 Etablissements tenus
 de renseigner:
 
-banques appelées à fournir des données pour l’enquête sur les postes du bilan entrant dans la statistique monétaire
+banques dont la somme des postes du bilan «Créances sur la clientèle» et «Créances hypothécaires» en
+comptes suisses dépasse 15 milliards de francs
 
 Niveau de consolidation:
 
-comptoirs en Suisse
+groupe
 
 Fréquence:
 
-mensuelle
+trimestrielle
 
 Délai de remise des données
 à compter de la date
 de référence de l’enquête:
 
-10 jours
+2 mois
 
 Dispositions particulières:
 
@@ -1410,7 +1415,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1476,10 +1481,11 @@ enquête partielle
 Etablissements tenus
 de renseigner:
 
-banques devant fournir des données pour l’enquête
-sur les postes du bilan entrant dans la statistique
-monétaire (sans les banquiers privés qui ne font pas
-appel au public pour obtenir des fonds en dépôt)
+banques dont le total des dépôts d’épargne, des
+autres engagements envers la clientèle et des obligations de caisse, libellés en francs et en comptes
+suisses, dépasse 500 millions de francs (sans les
+banquiers privés qui ne font pas appel au public pour
+obtenir des fonds en dépôt)
 
 Niveau de consolidation:
 
@@ -1503,22 +1509,22 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
-Stocks de titres en fin de mois
+Stocks de titres
 
 Objet de l’enquête:
 
 stocks de papiers-valeurs dans les dépôts ouverts de
 la clientèle; ventilation des titres selon la catégorie
 (en particulier papiers monétaires, obligations de
-caisse, obligations, actions, parts de placements collectifs de capitaux, produits structurés, autres titres),
-selon la provenance de l’émetteur (Suisse ou étranger) et selon la monnaie; ventilation des titulaires de
-dépôts selon leur secteur économique et selon leur
-siège ou leur domicile (Suisse ou étranger); titres
-prêtés
+caisse, obligations, actions, parts de placements collectifs de capitaux, produits structurés), selon la
+provenance de l’émetteur (Suisse ou étranger) et
+selon la monnaie; ventilation des titulaires de dépôts
+selon leur secteur économique et selon leur siège ou
+leur domicile (Suisse ou étranger); titres prêtés
 
 Type d’enquête:
 
@@ -1529,9 +1535,8 @@ de renseigner:
 
 enquête mensuelle pour les banques dont les stocks
 de titres dans les dépôts de la clientèle dépassent
-4,3 milliards de francs; enquête annuelle, dans le
-cadre de la statistique détaillée de fin d’année, pour
-toutes les autres banques
+4,3 milliards de francs; enquête annuelle, pour toutes
+les autres banques
 
 Niveau de consolidation:
 
@@ -1546,13 +1551,14 @@ Délai de remise des données
 de référence des enquêtes:
 
 enquête mensuelle: 25 jours
-enquête annuelle: 3 mois
 
 Dispositions particulières:
 
-24
-
 –
+
+enquête annuelle: 3 mois
+
+24
 
 Ordonnance de la Banque nationale
 
@@ -1569,8 +1575,8 @@ dépôts ouverts de titres de la clientèle; ventilation
 des titulaires de dépôts selon le siège ou le domicile
 (Suisse ou étranger); ventilation du mouvement selon
 la catégorie de titres (en particulier papiers monétaires, obligations de caisse, obligations, actions, parts
-de placements collectifs de capitaux, produits structurés, autres titres), selon la provenance de l’émetteur
-(Suisse ou étranger) et selon la monnaie
+de placements collectifs de capitaux, produits structurés), selon la provenance de l’émetteur (Suisse ou
+étranger) et selon la monnaie
 
 Type d’enquête:
 
@@ -1604,7 +1610,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1618,10 +1624,13 @@ rachetées par les placements collectifs de capitaux;
 ventilation de la fortune entre placements en Suisse
 et placements à l’étranger, selon la monnaie et selon
 le genre de placement (instruments du marché monétaire, créances résultant de pensions de titres, obligations, actions et autres titres de participation, parts
-d’autres placements collectifs de capitaux, immeubles [terrains et constructions], autres papiersvaleurs); ventilation entre engagements en Suisse et
-engagements envers l’étranger; ventilation des placements collectifs de capitaux selon leur forme
-juridique et selon les types légaux de placements
-collectifs ouverts prévus par la loi; compte de résultat
+d’autres placements collectifs de capitaux, produits
+structurés, immeubles [terrains et constructions],
+autres papiers-valeurs); ventilation entre engagements en Suisse et engagements envers l’étranger;
+ventilation des placements collectifs de capitaux
+selon leur forme juridique et selon les types légaux
+de placements collectifs ouverts prévus par la loi;
+compte de résultat
 
 Type d’enquête:
 
@@ -1632,7 +1641,7 @@ de renseigner:
 
 directions des fonds suisses, sociétés suisses pour
 placements collectifs de capitaux selon la loi du
-23 juin 2006 sur les placements collectifs20 et représentants en Suisse de placements collectifs de capitaux étrangers
+23 juin 2006 sur les placements collectifs22
 
 Niveau de consolidation:
 
@@ -1652,7 +1661,7 @@ Dispositions particulières:
 
 –
 
-20
+22
 
 26
 
@@ -1705,7 +1714,7 @@ sont remplies, le délai peut être ramené à 24 heures
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1716,10 +1725,11 @@ Investment Survey)
 
 Objet de l’enquête:
 
-recensement des papiers-valeurs d’émetteurs étrangers dans les dépôts, auprès des banques, de la clientèle suisse; ventilation selon le genre de papiersvaleurs (papiers monétaires, obligations, actions,
-parts de placements collectifs de capitaux, produits
-structurés et autres titres) et selon le pays d’origine
-des émetteurs
+recensement des papiers-valeurs d’émetteurs étrangers dans les dépôts ouverts de la clientèle suisse;
+ventilation selon le genre de papiers-valeurs (papiers
+monétaires, obligations, actions, parts de placements
+collectifs de capitaux, produits structurés et autres
+titres) et selon le pays d’origine des émetteurs
 
 Type d’enquête:
 
@@ -1802,7 +1812,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1874,9 +1884,11 @@ d’affaires) ou 3,5 milliards de francs (enquête sur
 l’état)
 
 Niveau de consolidation:
-Fréquence:
 
 comptoir (chiffre d’affaires); groupe (état)
+
+Fréquence:
+
 chiffre d’affaires: tous les trois ans
 état: semestriellement et tous les trois ans
 
@@ -1894,7 +1906,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation des enquêtes:
 
@@ -1932,16 +1944,15 @@ trimestrielle ou annuelle
 
 Délai de remise des données
 à compter de la date
-de référence de l’enquête:
-
-1 mois
-
+de référence des enquêtes:
 Dispositions particulières:
 
 32
 
-l’obligation de fournir des données est remplie
-également lorsque la banque participant au mouvement de fonds annonce la transaction
+enquête trimestrielle: 1 mois
+enquête annuelle: 3 mois
+l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement
+de fonds annonce la transaction
 
 Ordonnance de la Banque nationale
 
@@ -1982,19 +1993,17 @@ trimestrielle ou annuelle
 Délai de remise des données
 à compter de la date
 de référence de l’enquête:
-
-1 mois (enquête trimestrielle); 3 mois (enquête
-annuelle)
-
 Dispositions particulières:
 
+enquête trimestrielle: 1 mois
+enquête annuelle: 3 mois
 –
 
 33
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2015,9 +2024,9 @@ de renseigner:
 
 banques, négociants en valeurs mobilières et gestionnaires de fortune dont les avoirs à l’étranger
 ou les engagements envers l’étranger dépassent
-500 millions de francs et/ou dont les papiers-valeurs
+1,5 milliard de francs et/ou dont les papiers-valeurs
 gérés pour le compte de clients à l’étranger dépassent
-500 millions de francs
+1,5 milliard de francs
 
 Niveau de consolidation:
 
@@ -2088,7 +2097,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Définition de l’enquête:
 
@@ -2182,7 +2191,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2276,7 +2285,7 @@ Dispositions particulières:
 
 951.131
 
-Crédit
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2363,4 +2372,4 @@ Dispositions particulières:
 
 42
 
-Crédit
+Instituts de crédit
