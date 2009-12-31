@@ -3,206 +3,175 @@ jurisdiction: "SO"
 number: "732.4"
 title: "Verordnung über das Grundangebot im regionalen Personenverkehr"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/77236/de"
+version: "2010-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/732.4/versions/3484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15493"
-format: "pdf"
+format: "lexwork"
 ---
 
 732.4
-Verordnung über das Grundangebot im
-regionalen Personenverkehr
+
+Verordnung über das Grundangebot im regionalen Personenverkehr
+
 (Grundangebotsverordnung)
-RRB vom 24. September 1996
+
+Vom 24.09.1996 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Solothurn
-1
-gestützt auf Artikel 51 des Eisenbahngesetzes vom 20. Dezember 1957 ),
-die Verordnung des Bundesrates über Abgeltungen, Darlehen und Fi2
-nanzhilfen nach Eisenbahngesetz vom 18. Dezember 1995 ) und § 12 des
-3
-Gesetzes über den öffentlichen Verkehr vom 27. September 1992 )
+
+gestützt auf Artikel 51 des Eisenbahngesetzes vom 20. Dezember 1957[^1], die Verordnung des Bundesrates über Abgeltungen, Darlehen und Finanzhilfen nach Eisenbahngesetz vom 18. Dezember 1995[^2] und § 12 des Gesetzes über den öffentlichen Verkehr vom 27. September 1992[^3]
+
 beschliesst:
-§ 1.
-Zweck und Geltungsbereich
-1
-Die Verordnung enthält Grundsätze für die Leistungsaufträge des Regierungsrates an die Transportunternehmungen, welche den regionalen
-Personenverkehr sicherstellen.
-2
-Sie regelt das Grundangebot
-a) der im Kanton tätigen konzessionierten Transportunternehmungen
-(KTU) des öffentlichen Verkehrs;
-b) von SBB und PTT, soweit der Kanton dafür Leistungen zu erbringen
-hat.
-§ 2.
-Genereller Leistungsauftrag
-Das Grundangebot richtet sich nach den finanziellen Mitteln, welche vom
-Kantonsrat in der Regel alle 4 Jahre durch einen Verpflichtungskredit
-sichergestellt werden. Dieser wird aufgrund eines Mehrjahresprogrammes
-in Form eines generellen Leistungsauftrages festgelegt.
-§ 3.
-Kriterien für das Grundangebot
-1
-Das Grundangebot wird aufgrund der Siedlungsstruktur je nach Gemeindekategorie gemäss kantonalem Richtplan verschieden definiert.
-2
-Es unterscheidet zwischen Mindest-, Basis- und Feinerschliessung.
-§ 4.
-Mindesterschliessung
-1
-Die Mindesterschliessung garantiert jeder Gemeinde die Erschliessung
-ihres Siedlungsgebietes durch den öffentlichen Verkehr mit mindestens 6
-Kurspaaren pro Tag.
-2
-Bei Gemeinden im ländlichen Raum kann die Mindesterschliessung auch
-durch alternative Betriebsformen wie Bedarfsbus, Rufbus oder Sammeltaxi
-sichergestellt werden.
-________________
-1
 
-)
-)
-)
+###### § 1 Zweck und Geltungsbereich
 
-2
-3
+<sup>1</sup> Die Verordnung enthält Grundsätze für die Leistungsaufträge des Regierungsrates an die Transportunternehmungen, welche den regionalen Personenverkehr sicherstellen.
 
-SR 742.101.
-SR 742.101.1
-BGS 732.1.
+<sup>2</sup> Sie regelt das Grundangebot für alle Unternehmen, die im Interesse des Kantons im öffentlichen Verkehr tätig sind.\*
 
-1
+###### § 2\* Genereller Leistungsauftrag
 
-732.4
-§ 5.
-Basiserschliessung
-Die Basiserschliessung bezweckt eine Steigerung der Attraktivität des
-öffentlichen Verkehrs sowie eine Entlastung des motorisierten Individualverkehrs und besteht aus maximal 35 Kurspaaren pro Tag.
-§ 6.
-Feinerschliessung
-Die Feinerschliessung soll die Nachfrage nach öffentlichen Verkehrsmitteln
-befriedigen und deren Wettbewerbsfähigkeit und Attraktivität steigern.
-Sie besteht mindestens aus einem Halbstundentakt (36 Kurspaare pro Tag).
-§ 7.
-Erschliessung im ländlichen Raum
-1
-Den ländlichen Gemeinden (S 1) sowie Stützpunktgemeinden im ländlichen Raum (S 2) und Wohngemeinden im ländlichen Siedlungsgebiet (S 3)
-wird die Mindesterschliessung garantiert.
-2
-Eine Basiserschliessung dieser Gebiete ist insbesondere möglich,
-a) aus siedlungspolitischen Gründen;
-b) wenn die Nachfrage das Angebot übersteigt;
-c) aus betrieblichen Gründen. Dabei darf das Angebot für S 1 und S 2 in
-der Regel 18 Kurspaare nicht übersteigen.
-3
-Abweichungen nach oben sind nur zulässig, wenn die ausgewiesene
-Nachfrage das Angebot deutlich übersteigt.
-§ 8.
-Erschliessung in Entwicklungsgemeinden und Zentrumsgemeinden
-1
-Entwicklungsgemeinden (S 4) und (S 5) werden mit einer Basiserschliessung von mindestens 18 Kurspaaren pro Tag versehen. Feinerschliessung
-ist möglich, wobei § 7 Absatz 2 literae a-c sinngemäss anwendbar ist.
-2
-Für Zentrumsgemeinden (S 6) gilt die Feinerschliessung.
-§ 9.
-Erschliessungsvoraussetzungen
-1
-Siedlungsgebiete gelten als vom öffentlichen Verkehr erschlossen, wenn
-die Luftliniendistanz zur nächsten Haltestelle in der Regel folgende Werte
-nicht übersteigt:
-a) bei Buslinien:
-im ländlichen Raum 500 m
-im übrigen 250 m;
-b) bei Tramlinien 500 m;
-c) bei Bahnlinien 1000 m.
-2
-Besonderheiten der Topographie und der Nutzungsordnung sind zu
-berücksichtigen.
-§ 10. Netzgestaltung
-1
-Die Zentren werden untereinander vorab durch die Bahn erschlossen.
-Diese soll auch grössere Verkehrsströme und Reisestrecken abdecken.
-2
-Der Bus soll in erster Linie Entwicklungsräume ausserhalb und innerhalb
-der Agglomeration als Zubringer an die Bahn erschliessen, es sei denn, die
-Bahn erschliesst diese Räume selber. Er stellt im übrigen die Mindesterschliessung im ländlichen Raum her.
+<sup>1</sup> Das Grundangebot richtet sich nach den finanziellen Mitteln, welche vom Kantonsrat im Rahmen des Globalbudgets in der Regel für jeweils 2 Jahre durch einen Verpflichtungskredit sichergestellt werden.
 
-2
+###### § 3 Kriterien für das Grundangebot
 
-732.4
-3
+<sup>1</sup> Das Grundangebot wird aufgrund der Siedlungsstruktur je nach Gemeindekategorie gemäss kantonalem Richtplan verschieden definiert.
 
-Das Streckennetz ist so zu gestalten, dass der Betrieb möglichst wirtschaftlich ist. Parallel geführte öffentliche Verkehrsmittel mit gleicher
-Funktion sind zu vermeiden.
-§ 11.
+<sup>2</sup> Es unterscheidet zwischen Mindest-, Basis- und Feinerschliessung.
 
-Takt
-a) generell
-1
-Bei allen Linien sind möglichst regelmässige Kursfolgezeiten einzuhalten,
-die aufeinander abgestimmt sind.
-2
-Der Takt kann bei schwacher Nachfrage in den Nebenverkehrszeiten
-vermindert werden. In den Randverkehrszeiten sind alternative Betriebsformen möglich.
-3
-Eine Verdichtung ist möglich,
-a) aus Kapazitätsgründen;
-b) zur Gewährleistung optimaler Anschlüsse an das übergeordnete Verkehrsmittel;
-c) zugunsten eines rationellen Kurseinsatzes;
-d) zur angemessenen Deckung der Nachfrage im Zusammenhang mit
-Freizeit und Naherholung.
-§ 12. b) bei Mindesterschliessung
-Bei der Mindesterschliessung soll das Siedlungsgebiet in der Regel je 2x in
-den Hauptverkehrszeiten bedient werden (6 Kurspaare pro Tag).
-§ 13. Betriebszeit
-1
-Die Betriebszeit umfasst in der Regel 18 Stunden.
-2
-Als Hauptverkehrszeit gilt der Pendlerverkehr morgens, mittags und
-abends von Montag bis Freitag.
-3
-Als Randverkehrszeit gilt die Zeit ab 19.30 Uhr von Montag bis Sonntag.
-4
-Als Nebenverkehrszeit gilt die übrige Betriebszeit.
-§ 14. Kostendeckungs- und Auslastungsgrad
-1
-Leistungsvereinbarungen werden in der Regel nur für Linien abgeschlossen, welche einen Kostendeckungsgrad von mindestens 20% pro Linie
-oder einen Auslastungsgrad von durchschnittlich mindestens 6 Personen
-pro Kurs aufweisen. Bei Linien der Feinerschliessung muss in der Regel ein
-Kostendeckungsgrad von 60% erreicht werden.
-2
-Für die Berechnung des Kostendeckungsgrades und des Auslastungsgrades sind, soweit der Kanton nichts regelt, die Bestimmungen des Bundes
-massgebend.
-§ 15. Qualität des Angebotes
-1
-Gebrochene Transportketten sind zu vermeiden.
-2
-Zur Gewährleistung eines genügenden Sitzplatzangebotes sind für längere Fahrstrecken bedarfsgerechte Transportgefässe zu verwenden.
-3
-In den Randverkehrszeiten ist dem Sicherheitsbedürfnis der Passagiere
-gebührend Rechnung zu tragen.
-4
-Fahrzeuge, Anlagen und Betrieb sind wenn möglich so zu gestalten, dass
-ihre Benützung auch mobilitätsbehinderten Personen offen steht.
+###### § 4 Mindesterschliessung
 
-3
+<sup>1</sup> Die Mindesterschliessung garantiert jeder Gemeinde die Erschliessung ihres Siedlungsgebietes durch den öffentlichen Verkehr mit mindestens 6 Kurspaaren pro Tag.
 
-732.4
-§ 16. Versuchsbetriebe
-1
-Neue Angebote sind als Versuchsbetriebe von längstens 3 Jahren zu führen.
-2
-Für die Versuchsbetriebe gelten grundsätzlich die gleichen Regeln wie für
-die unbefristeten Angebote.
-§ 17. Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 1997 in Kraft. Vorbehalten
-bleibt das Einspruchsrecht des Kantonsrates.
-2
-Sie gilt für alle Leistungsvereinbarungen, welche nach diesem Zeitpunkt
-abgeschlossen werden.
-3
-Ab Fahrplan 1999 erfolgen Entschädigungen für Leistungen der Unternehmungen nur noch gestützt auf Leistungsvereinbarungen nach dieser
-Verordnung.
+<sup>2</sup> Bei Gemeinden im ländlichen Raum kann die Mindesterschliessung auch durch alternative Betriebsformen wie Bedarfsbus, Rufbus oder Sammeltaxi sichergestellt werden.
+
+###### § 5 Basiserschliessung
+
+<sup>1</sup> Die Basiserschliessung bezweckt eine Steigerung der Attraktivität des öffentlichen Verkehrs sowie eine Entlastung des motorisierten Individualverkehrs und besteht aus maximal 35 Kurspaaren pro Tag.
+
+###### § 6 Feinerschliessung
+
+<sup>1</sup> Die Feinerschliessung soll die Nachfrage nach öffentlichen Verkehrsmitteln befriedigen und deren Wettbewerbsfähigkeit und Attraktivität steigern. Sie besteht mindestens aus einem Halbstundentakt (36 Kurspaare pro Tag).
+
+###### § 7 Erschliessung im ländlichen Raum
+
+<sup>1</sup> Den ländlichen Gemeinden (S 1) sowie Stützpunktgemeinden im ländlichen Raum (S 2) und Wohngemeinden im ländlichen Siedlungsgebiet (S 3) wird die Mindesterschliessung garantiert.
+
+<sup>2</sup> Eine Basiserschliessung dieser Gebiete ist insbesondere möglich,
+
+- a) aus siedlungspolitischen Gründen;
+- b) wenn die Nachfrage das Angebot übersteigt;
+- c) aus betrieblichen Gründen. Dabei darf das Angebot für S 1 und S 2 in der Regel 18 Kurspaare nicht übersteigen.
+
+<sup>3</sup> Abweichungen nach oben sind nur zulässig, wenn die ausgewiesene Nachfrage das Angebot deutlich übersteigt.
+
+###### § 8 Erschliessung in Entwicklungsgemeinden und Zentrumsgemeinden
+
+<sup>1</sup> Entwicklungsgemeinden (S 4) und (S 5) werden mit einer Basiserschliessung von mindestens 18 Kurspaaren pro Tag versehen. Feinerschliessung ist möglich, wobei § 7 Absatz 2 literae a-c sinngemäss anwendbar ist.
+
+<sup>2</sup> Für Zentrumsgemeinden (S 6) gilt die Feinerschliessung.
+
+###### § 9 Erschliessungsvoraussetzungen
+
+<sup>1</sup> Siedlungsgebiete gelten als vom öffentlichen Verkehr erschlossen, wenn die Luftliniendistanz zur nächsten Haltestelle in der Regel folgende Werte nicht übersteigt:
+
+- a) bei Buslinien: im ländlichen Raum 500 m, im übrigen 250 m;
+- b) bei Tramlinien 500 m;
+- c) bei Bahnlinien 1000 m.
+
+<sup>2</sup> Besonderheiten der Topographie und der Nutzungsordnung sind zu berücksichtigen.
+
+###### § 10 Netzgestaltung
+
+<sup>1</sup> Die Zentren werden untereinander vorab durch die Bahn erschlossen. Diese soll auch grössere Verkehrsströme und Reisestrecken abdecken.
+
+<sup>2</sup> Der Bus soll in erster Linie Entwicklungsräume ausserhalb und innerhalb der Agglomeration als Zubringer an die Bahn erschliessen, es sei denn, die Bahn erschliesst diese Räume selber. Er stellt im übrigen die Mindesterschliessung im ländlichen Raum her.
+
+<sup>3</sup> Das Streckennetz ist so zu gestalten, dass der Betrieb möglichst wirtschaftlich ist. Parallel geführte öffentliche Verkehrsmittel mit gleicher Funktion sind zu vermeiden.
+
+###### § 11 Takt a) generell
+
+<sup>1</sup> Bei allen Linien sind möglichst regelmässige Kursfolgezeiten einzuhalten, die aufeinander abgestimmt sind.
+
+<sup>2</sup> Der Takt kann bei schwacher Nachfrage in den Nebenverkehrszeiten vermindert werden. In den Randverkehrszeiten sind alternative Betriebsformen möglich.
+
+<sup>3</sup> Eine Verdichtung ist möglich,
+
+- a) aus Kapazitätsgründen;
+- b) zur Gewährleistung optimaler Anschlüsse an das übergeordnete Verkehrsmittel;
+- c) zugunsten eines rationellen Kurseinsatzes;
+- d) zur angemessenen Deckung der Nachfrage im Zusammenhang mit Freizeit und Naherholung.
+
+###### § 12 b) bei Mindesterschliessung
+
+<sup>1</sup> Bei der Mindesterschliessung soll das Siedlungsgebiet in der Regel je 2x in den Hauptverkehrszeiten bedient werden (6 Kurspaare pro Tag).
+
+###### § 13 Betriebszeit
+
+<sup>1</sup> Die Betriebszeiten umfassen in der Regel 20 Stunden.\*
+
+<sup>2</sup> Als Hauptverkehrszeit gilt der Pendlerverkehr morgens, mittags und abends von Montag bis Freitag.
+
+<sup>3</sup> Als Randverkehrszeit gilt die Zeit ab 19.30 Uhr von Montag bis Sonntag.
+
+<sup>4</sup> Als Nebenverkehrszeit gilt die übrige Betriebszeit.
+
+###### § 14 Kostendeckungs- und Auslastungsgrad
+
+<sup>1</sup> Leistungsvereinbarungen werden in der Regel nur für Linien abgeschlossen, welche einen Kostendeckungsgrad von mindestens 20% pro Linie oder einen Auslastungsgrad von durchschnittlich mindestens 6 Personen pro Kurs aufweisen. Bei Linien der Feinerschliessung muss in der Regel ein Kostendeckungsgrad von 60% erreicht werden.
+
+<sup>2</sup> Für die Berechnung des Kostendeckungsgrades und des Auslastungsgrades sind, soweit der Kanton nichts regelt, die Bestimmungen des Bundes massgebend.
+
+###### § 15 Qualität des Angebotes
+
+<sup>1</sup> Gebrochene Transportketten sind möglichst zu vermeiden.\*
+
+<sup>2</sup> Zur Gewährleistung eines genügenden Sitzplatzangebotes sind für längere Fahrstrecken bedarfsgerechte Transportgefässe zu verwenden.
+
+<sup>3</sup> Dem Sicherheitsbedürfnis der Passagiere ist durch die Unternehmen gebührend Rechnung zu tragen.\*
+
+<sup>4</sup> Fahrzeuge, Anlagen und Betrieb sind wenn möglich so zu gestalten, dass ihre Benützung auch mobilitätsbehinderten Personen offen steht.
+
+###### § 16 Versuchsbetriebe
+
+<sup>1</sup> Neue Angebote sind als Versuchsbetriebe von längstens 3 Jahren zu führen.
+
+<sup>2</sup> Für die Versuchsbetriebe gelten grundsätzlich die gleichen Regeln wie für die unbefristeten Angebote.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1997 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+<sup>2</sup> Sie gilt für alle Leistungsvereinbarungen, welche nach diesem Zeitpunkt abgeschlossen werden.
+
+<sup>3</sup> Ab Fahrplan 1999 erfolgen Entschädigungen für Leistungen der Unternehmungen nur noch gestützt auf Leistungsvereinbarungen nach dieser Verordnung.
+
 Die Einspruchsfrist ist am 5. Dezember 1996 unbenutzt abgelaufen.
 
-4
+GS 93, 1133
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 24.09.1996 | 01.01.1997 | Erlass | Erstfassung | GS 93, 1133 |
+| 24.11.2009 | 01.01.2009 | § 1 Abs. 2 | geändert | - |
+| 24.11.2009 | 01.01.2009 | § 2 | totalrevidiert | - |
+| 24.11.2009 | 01.01.2009 | § 13 Abs. 1 | geändert | - |
+| 24.11.2009 | 01.01.2009 | § 15 Abs. 1 | geändert | - |
+| 24.11.2009 | 01.01.2009 | § 15 Abs. 3 | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.1996 | 01.01.1997 | Erstfassung | GS 93, 1133 |
+| § 1 Abs. 2 | 24.11.2009 | 01.01.2009 | geändert | - |
+| § 2 | 24.11.2009 | 01.01.2009 | totalrevidiert | - |
+| § 13 Abs. 1 | 24.11.2009 | 01.01.2009 | geändert | - |
+| § 15 Abs. 1 | 24.11.2009 | 01.01.2009 | geändert | - |
+| § 15 Abs. 3 | 24.11.2009 | 01.01.2009 | geändert | - |
+
+[^1]: SR 742.101.
+[^2]: SR 742.101.1.
+[^3]: BGS 732.1.
