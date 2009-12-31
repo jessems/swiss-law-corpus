@@ -4,14 +4,15 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217"
 title: "Accordo del 28 novembre 1994 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'IVA nel Principato del Liechtenstein (con All. e Lettere)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1217_1217_1217-20010101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1217_1217_1217/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1217_1217_1217-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.641.295.142.1
+
 Traduzione1
 
-0.641.295.142.1
 Accordo
 tra la Confederazione Svizzera e il Principato
 del Liechtenstein relativo al Trattato concernente l’IVA
@@ -19,7 +20,7 @@ nel Principato del Liechtenstein
 Concluso il 28 novembre 1994
 Entrato in vigore il 1° gennaio 1995
 
-(Stato 8 luglio 2003)
+(Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero
 e
@@ -27,8 +28,7 @@ Sua Altezza Serenissima il Principe regnante del Liechtenstein,
 in esecuzione del Trattato del 28 ottobre 19942, stipulato tra la Confederazione
 Svizzera e il Principato del Liechtenstein, concernente l’IVA nel Principato del
 Liechtenstein, detto qui appresso «Trattato»,
-hanno deciso di concludere un Accordo e hanno designato a questo scopo loro
-plenipotenziari:
+hanno deciso di concludere un Accordo e hanno designato a questo scopo loro plenipotenziari:
 (Seguono i nomi dei plenipotenziari)
 i quali, scambiatisi i loro pieni poteri riconosciuti in buona e debita forma, hanno
 convenuto le disposizioni seguenti:
@@ -36,16 +36,16 @@ Art. 1
 
 Diritto applicabile
 
-(1) Il Principato del Liechtenstein assume nel suo diritto interno le prescrizioni
-della legislazione svizzera in materia di prelievo dell’imposta sul valore aggiunto, in
+(1) Il Principato del Liechtenstein assume nel suo diritto interno le prescrizioni della
+legislazione svizzera in materia di prelievo dell’imposta sul valore aggiunto, in
 conformità delle seguenti disposizioni.
 (2) La legislazione concernente l’imposta sul valore aggiunto determinante nel
 Principato del Liechtenstein al momento dell’entrata in vigore del presente Accordo
 è menzionata nell’Allegato I al presente Accordo. Modificazioni e complementi
 dell’Allegato I sono effettuati secondo la procedura prevista all’articolo 1 capoverso
 2 del Trattato.
-(3) In sintonia con l’obiettivo d’applicazione uniforme del diritto relativo
-all’imposta sul valore aggiunto, sono previste nel Liechtenstein sanzioni commisurate almeno alle pene previste dal diritto svizzero per infrazioni paragonabili.
+(3) In sintonia con l’obiettivo d’applicazione uniforme del diritto relativo all’imposta sul valore aggiunto, sono previste nel Liechtenstein sanzioni commisurate
+almeno alle pene previste dal diritto svizzero per infrazioni paragonabili.
 
 RU 1996 1217
 1
@@ -57,7 +57,6 @@ RS 0.641.295.142
 1
 
 0.641.295.142.1
-
 Art. 2
 
 Imposte
@@ -87,8 +86,7 @@ Competenza
 (1) L’imposta sulle operazioni effettuate da contribuenti con sede nel Principato del
 Liechtenstein è prelevata dall’Amministrazione delle contribuzioni di questo Stato;
 l’imposta sulle operazioni effettuate da contribuenti con sede nel rimanente territorio
-d’applicazione è prelevata dall’Amministrazione federale delle contribuzioni
-svizzera.
+d’applicazione è prelevata dall’Amministrazione federale delle contribuzioni svizzera.
 (2) L’imposta sulle importazioni di beni è prelevata nel territorio d’applicazione
 comune dall’Amministrazione federale delle dogane secondo le prescrizioni enumerate nell’Allegato II del presente Accordo. Modificazioni e complementi dell’Allegato II sono apportate, ad eccezione della legislazione doganale, secondo la procedura prevista dall’articolo 1 capoverso 2 del Trattato.
 Art. 6
@@ -106,14 +104,16 @@ Cassa comune per le entrate IVA
 applicando criteri uniformi.
 (2) Ogni Stato contraente riceve dalla cassa comune le entrate IVA realizzate nel
 rispettivo Stato, corrispondenti al consumo effettivo di merci e prestazioni di servizi
-all’interno del territorio d’applicazione dell’IVA. Le spese di riscossione di
+
 2
 
-IVA – Acc. con il Liechtenstein
+IVA. Acc. con il Liechtenstein
 
 0.641.295.142.1
 
-entrambi gli Stati contraenti verranno portate precedentemente in deduzione aritmetica. I dettagli sono contenuti nell’Allegato III al presente Accordo.
+all’interno del territorio d’applicazione dell’IVA. Le spese di riscossione di entrambi
+gli Stati contraenti verranno portate precedentemente in deduzione aritmetica. I
+dettagli sono contenuti nell’Allegato III al presente Accordo.
 Art. 8
 
 Ripartizione delle entrate IVA
@@ -121,9 +121,8 @@ Ripartizione delle entrate IVA
 (1) Le entrate IVA secondo l’articolo 7 capoverso 2 vengono ripartite ogni anno fra
 i due Stati contraenti in conformità del metodo di ripartizione previsto nell’Allegato
 III al presente Accordo.
-(2) Nel corrente anno fiscale verranno effettuati trimestralmente pagamenti
-nell’ordine di un quarto dell’effettiva partecipazione del rispettivo Stato contraente
-riferita all’anno fiscale precedente.
+(2) Nel corrente anno fiscale verranno effettuati trimestralmente pagamenti nell’ordine di un quarto dell’effettiva partecipazione del rispettivo Stato contraente riferita
+all’anno fiscale precedente.
 (3) Se, in relazione al rimborso di imposte precedenti, sorgessero difficoltà di liquidità, gli Stati contraenti possono chiedere l’ottenimento di un importo della cassa
 comune. I dettagli sono contenuti nell’Allegato III al presente Accordo.
 Art. 9
@@ -136,29 +135,28 @@ disposizione le Istruzioni, le decisioni di principio, i moduli, gli opuscoli e 
 reciprocamente le informazioni che possono avere importanza in relazione ad autotassazioni inesatte, incomplete o che possono dar adito a dubbi, nella misura in cui
 concernono gli interessi dell’altro Stato contraente.
 (3) Per il controllo della tassazione e della riscossione dell’IVA nei casi previsti
-dall’articolo 3 capoverso 2 e per il controllo delle deduzioni dell’imposta precedente, a richiesta dell’Amministrazione federale delle contribuzioni svizzera determinate transazioni possono essere verificate da parte dell’Amministrazione delle
-contribuzioni del Liechtenstein sul suo territorio nazionale e viceversa, a richiesta
-dell’Amministrazione delle contribuzioni del Liechtenstein, l’Amministrazione
-federale delle contribuzioni svizzera può verificare determinate transazioni sul
-proprio territorio nazionale.
+dall’articolo 3 capoverso 2 e per il controllo delle deduzioni dell’imposta precedente,
+a richiesta dell’Amministrazione federale delle contribuzioni svizzera determinate
+transazioni possono essere verificate da parte dell’Amministrazione delle contribuzioni del Liechtenstein sul suo territorio nazionale e viceversa, a richiesta
+dell’Amministrazione delle contribuzioni del Liechtenstein, l’Amministrazione federale delle contribuzioni svizzera può verificare determinate transazioni sul proprio
+territorio nazionale.
 (4) Le contestazioni sulla reciproca assistenza fra le Amministrazioni delle contribuzioni dei due Stati contraenti dovranno essere sottoposte alla Commissione mista.
-In caso di mancato consenso, le controversie dovranno essere composte per via
-diplomatica.
+In caso di mancato consenso, le controversie dovranno essere composte per via diplomatica.
 Art. 10
 
 Protezione dei dati
 
 (1) I due Stati contraenti si comunicano reciprocamente i dati necessari all’esecuzione del presente Accordo.
-(2) I dati personali, comunicati reciprocamente dai due Stati contraenti e necessari
-per l’esecuzione del presente Accordo, devono essere elaborati e salvaguardati
-conformemente alle disposizioni in materia di protezione dei dati vigenti nei due
-Stati contraenti.
+
 3
 
 0.641.295.142.1
 
 Imposte
 
+(2) I dati personali, comunicati reciprocamente dai due Stati contraenti e necessari
+per l’esecuzione del presente Accordo, devono essere elaborati e salvaguardati conformemente alle disposizioni in materia di protezione dei dati vigenti nei due Stati
+contraenti.
 A tale scopo:
 a.
 
@@ -190,8 +188,7 @@ Art. 11
 Potere giurisdizionale del Tribunale federale
 
 In quanto alle questioni giuridiche, le decisioni prese in ultima istanza da un tribunale del Liechtenstein in merito a prescrizioni di diritto materiale concernenti l’IVA
-possono essere deferite in via di ricorso amministrativo al Tribunale federale
-svizzero, entro il termine di 30 giorni dalla loro notificazione. La procedura è disciplinata dal diritto svizzero. Sono eccettuate dall’impugnazione le decisioni di diritto
+possono essere deferite in via di ricorso amministrativo al Tribunale federale svizzero, entro il termine di 30 giorni dalla loro notificazione. La procedura è disciplinata dal diritto svizzero. Sono eccettuate dall’impugnazione le decisioni di diritto
 penale in materia fiscale.
 Art. 12
 
@@ -202,18 +199,18 @@ inerenti all’interpretazione o all’applicazione del Trattato e del presente 
 governativo.
 (2) La Commissione mista è composta di tre membri della Svizzera e di tre membri
 del Liechtenstein che possono aggregarsi periti.
-(3) La Commissione mista si riunisce ogniqualvolta sia necessario, ma almeno una
-volta all’anno. Ogni presidente di delegazione può, a domanda del presidente
-dell’altra delegazione, convocare la Commissione in una seduta che, a sua richiesta,
-dovrà aver luogo al più tardi entro un mese dal ricevimento della richiesta.
-(4) La Commissione mista adotta un regolamento interno.
 
 4
 
 0.641.295.142.1
 
-IVA – Acc. con il Liechtenstein
+IVA. Acc. con il Liechtenstein
 
+(3) La Commissione mista si riunisce ogniqualvolta sia necessario, ma almeno una
+volta all’anno. Ogni presidente di delegazione può, a domanda del presidente
+dell’altra delegazione, convocare la Commissione in una seduta che, a sua richiesta,
+dovrà aver luogo al più tardi entro un mese dal ricevimento della richiesta.
+(4) La Commissione mista adotta un regolamento interno.
 Art. 13
 
 Tribunale arbitrale
@@ -229,11 +226,9 @@ Accordo, ciascuno Stato contraente può invitare il presidente della Corte europ
 diritti dell’uomo a procedere alle necessarie designazioni. Se il presidente è cittadino
 svizzero o del Liechtenstein, oppure se è impedito per un’altra ragione, il vicepresidente deve provvedere alla designazione. Se anche il vicepresidente è cittadino svizzero o del Liechtenstein, oppure anch’egli è impedito, il membro immediatamente
 inferiore nella gerarchia della Corte, che non è cittadino svizzero né del Liechtenstein, provvede alla designazione.
-(3) Il Tribunale arbitrale decide alla maggioranza dei voti sulla base dei trattati
-esistenti tra i due Stati contraenti e del diritto internazionale pubblico. Le sue decisioni sono imperative. Ciascuno Stato contraente assume le spese dell’arbitro che ha
-designato. Le spese del presidente e le altre spese sono sopportate in parti uguali
-dagli Stati contraenti. Inoltre, il Tribunale arbitrale disciplina direttamente la sua
-procedura.
+(3) Il Tribunale arbitrale decide alla maggioranza dei voti sulla base dei trattati esistenti tra i due Stati contraenti e del diritto internazionale pubblico. Le sue decisioni
+sono imperative. Ciascuno Stato contraente assume le spese dell’arbitro che ha designato. Le spese del presidente e le altre spese sono sopportate in parti uguali dagli
+Stati contraenti. Inoltre, il Tribunale arbitrale disciplina direttamente la sua procedura.
 Art. 14
 
 Entrata in vigore e durata di validità
@@ -244,9 +239,11 @@ Trattato.
 In fede di che, i plenipotenziari dei due Stati hanno firmato il presente Accordo.
 Fatto a Berna, in doppio esemplare in lingua tedesca, il 28 novembre 1994.
 
-Per la Confederazione Svizzera:
+Per la
+Confederazione Svizzera:
 
-Per il Principato del Liechtenstein:
+Per il
+Principato del Liechtenstein:
 
 Otto Stich
 
@@ -259,17 +256,18 @@ Mario Frick
 Imposte
 
 Allegato I3
-Gli articoli 1, 3 capoversi 1 e 2, gli articoli 5–11, 13–15, 17, 18, 19 capoversi 1, 2 e
-4, gli articoli 20, 21 capoverso 1 prima frase, capoversi 2 e 3, gli articoli 22–51, 59,
-83, 90, 93, 94, 95 capoverso 1 prima frase e capoverso 2, nonché l’articolo 96 della
-legge federale del 2 settembre 19994 concernente l’imposta sul valore aggiunto,
-comprese le relative ordinanze esecutive.
+Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli
+19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–29, nonché capoversi 3–5;
+articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 25–36; articolo 37
+capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108;
+articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115 nonché
+articolo 116 capoverso 2 della legge federale del 12 giugno 20094 concernente
+l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
 Allegato II5
-Gli articoli 72–82 e 84 della legge federale del 2 settembre 19996 concernente
+Gli articoli 50–62 e 64 della legge federale del 12 giugno 20096 concernente
 l’imposta sul valore aggiunto.
-
 Allegato III
-I. Il metodo di ripartizione e le spese di riscossione determinanti saranno aggiunti al
+1. Il metodo di ripartizione e le spese di riscossione determinanti saranno aggiunti al
 presente Accordo nel corso del mese di ottobre 1995, dopo aver analizzato le entrate
 IVA realizzate nei primi due trimestri di riscossione.
 2. La regolamentazione dei versamenti alla cassa comune secondo l’articolo 8
@@ -283,27 +281,27 @@ capoverso 3 del presente Accordo dovrà essere definita al più tardi entro il 3
 
 6
 
-Nuovo testo giusta la modificazione approvata dalla Commissione mista il 21 gen. 2000,
-in vigore dal 1° gen. 2001 (RU 2003 1907).
+Nuovo testo giusta la mod. approvata dalla Commissione mista l'8 lug. 2009,
+in vigore dal 1° gen. 2010 (RU 2009 7107).
 RS 641.20
-Nuovo testo giusta la modificazione approvata dalla Commissione mista il 21 gen. 2000,
-in vigore dal 1° gen. 2001 (RU 2003 1907).
+Nuovo testo giusta la mod. approvata dalla Commissione mista l'8 lug. 2009,
+in vigore dal 1° gen. 2010 (RU 2009 7107).
 RS 641.20
+
+IVA. Acc. con il Liechtenstein
 
 0.641.295.142.1
-
-IVA – Acc. con il Liechtenstein
 
 Scambio di lettere del 28 novembre 1994
 Il Presidente
 della Confederazione Svizzera
 
 Berna, 28 novembre 1994
-
 Onorevole
 Dr. Mario Frick
 Capo del Governo
 9490 Vaduz
+
 Signor Capo del Governo,
 Con riferimento all’Accordo, concluso il 28 novembre 1994 tra la Confederazione
 Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l’imposta
@@ -321,30 +319,25 @@ Otto Stich
 
 0.641.295.142.1
 
-Governo del
-Principato del Liechtenstein
+Governo del Principato del Liechtenstein
+Il Capo del Governo
 
 Imposte
 
 Vaduz, 28 novembre 1994
-
-Il Capo del Governo
 Onorevole
 Presidente della Confederazione
 Otto Stich
 3003 Berna
+
 Onorevole Presidente,
 Con riferimento all’Accordo, concluso il 28 novembre 1994 tra il Principato del
 Liechtenstein e la Confederazione Svizzera relativo al Trattato concernente
 l’imposta sul valore aggiunto nel Principato del Liechtenstein (detto «Accordo»), ho
 l’onore di comunicarle:
-Nel quadro della reciproca assistenza prevista dall’articolo 9 capoverso 1
-dell’Accordo, l’Amministrazione delle contribuzioni del Liechtenstein trasmette
-all’Amministrazione federale delle contribuzioni svizzera per una presa di posizione
-le decisioni, rese anonime, emesse dalla Commissione in materia di contribuzioni
+Nel quadro della reciproca assistenza prevista dall’articolo 9 capoverso 1 dell’Accordo, l’Amministrazione delle contribuzioni del Liechtenstein trasmette all’Amministrazione federale delle contribuzioni svizzera per una presa di posizione le decisioni, rese anonime, emesse dalla Commissione in materia di contribuzioni
 rispettivamente dall’Istanza di ricorso Amministrativo, e l’Amministrazione delle
-contribuzioni del Liechtenstein impugna se del caso il ricorso di diritto amministrativo
-innanzi al Tribunale federale.
+contribuzioni del Liechtenstein impugna se del caso il ricorso di diritto amministrativo innanzi al Tribunale federale.
 Gradisca, Onorevole Presidente, l’espressione della mia alta considerazione.
 
 Mario Frick
