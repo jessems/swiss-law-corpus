@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/132696/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/132699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Bewirtschaftungszuschlag von 10%
 Einstandspreis, zuzüglich
 20%
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 Rechnungsbetrag
 Fr. 60 pro Person
@@ -188,7 +188,7 @@ wird sie oder er in der Regel nicht aufgenommen, ausgenommen in Patientinnen
 oder Patienten
 Notfällen.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 3
 
@@ -314,7 +314,7 @@ sicherung3 nicht in den allgemeinen Pauschalen enthalten sind (z. B.
 Transplantationen, Dialysen usw.), werden gesondert in Rechnung
 gestellt.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 5
 
@@ -547,7 +547,7 @@ c. Patientinnen und Patienten auf der Sterilpflegestation
 Kantone oder weitere Taxgaranten mindestens alle vier Wochen um
 Erneuerung der Kostengutsprache angegangen.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 7
 
@@ -560,7 +560,7 @@ und Materialien
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-§ 14. 1 Für Implantate werden folgende Pauschalen erhoben (in
+§ 14.4 1 Für Implantate werden folgende Pauschalen erhoben (in
 Franken):
 1. Implantierbare Cardioverter-Defibrillator (ICD)
 53 900
@@ -571,7 +571,7 @@ einschliesslich Elektroden
 einschliesslich Elektroden
 4. Herzklappe/Ventrikelseptumdefekt
 5 500
-5. System zum transluminalen Verschluss von Herzdefekten/ 10 100
+5. System zum transluminalen Verschluss von Herzdefekten/ 6 600
 Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 6. Katarakt (Linse) OL
 350
@@ -582,9 +582,9 @@ Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 9. Kniegelenk
 5 700
 10. Schultergelenk total
-5 100
+5 500
 11. Schultergelenk partiell
-2 700
+3 200
 12. Gefässprothese, pro Stück
 1 900
 13. Unbeschichteter Stent, pro Stück
@@ -599,58 +599,64 @@ Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 43 000
 18. Aortenklappenstent
 25 000
-19. Gammanagel/Trochanternagel (Femur)
+19. Mitralklappen Clip
+37 000
+20. Gammanagel/Trochanternagel (Femur)
 1 200
-20. Wirbelsäulenfixateur für erstes Segment
+21. Wirbelsäulenfixateur für erstes Segment
 5 000
-21. Wirbelsäulenfixateur pro jedes weitere Segment
+22. Wirbelsäulenfixateur pro jedes weitere Segment
 2 500
-22. Intervertebralcage, pro Cage
+23. Intervertebralcage, pro Cage
 1 200
-23. HWS-Plattenosteosynthese
+24. HWS-Plattenosteosynthese
 600
-24. Wirbelkörperersatz
+25. Wirbelkörperersatz
 3 000
-25. Gastric Banding (Magenband bei Übergewicht)
+26. Gastric Banding (Magenband bei Übergewicht)
 2 500
-26. Schmerzpumpe
+27. Schmerzpumpe
 12 100
-27. Neuroschrittmacher/Elektrode
+28. Neuroschrittmacher/Elektrode
 15 000
-28. Gehörimplantat einschliesslich Zubehör
+29. Nervus Okzipitalis Stimulator
+40 000
+30. Stammhirnsimulator für tiefe Hirnstimulation
+50 000
+31. Gehörimplantat einschliesslich Zubehör
 28 000
-29. Speechprozessor zu Gehörimplantat
+32. Speechprozessor zu Gehörimplantat
 10 200
 einschliesslich Zubehör
-30. Blase/Pumpe
-13 000
-31. Künstliche Haut (Sheet 20 × 25 cm)
-6 000
-32. Künstliche Haut (10 × 25 cm)
-3 400
 8
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
 
-33. Künstliche Haut (10 × 12,5 cm × 0,5–2 mm)
+33. Blase/Pumpe
+13 000
+34. Künstliche Haut (Sheet 20 × 25 cm)
+6 000
+35. Künstliche Haut (10 × 25 cm)
+3 400
+36. Künstliche Haut (10 × 12,5 cm × 0,5–2 mm)
 2 500
-34 Künstliche Haut (15 × 10,5 cm × 0,5–2 mm)
+37. Künstliche Haut (15 × 10,5 cm × 0,5–2 mm)
 1 200
-35. Seedketten für Brachytherapie
+38. Seedketten für Brachytherapie
 9 500
-36. Netz zur Rekonstruktion von Gewebedefekten
+39. Dual Mesh
 4 300
-37. Guglielmi Coil (Neuroradiologische Coils)
+40. Guglielmi Coil (Neuroradiologische Coils)
 1 300
-38. Keratinozyten (Zuchthaut) 50 cm2
+41. Keratinozyten (Zuchthaut) 50 cm2
 300
-39. Keratinozyten (Zuchthaut) 80 cm2
+42. Keratinozyten (Zuchthaut) 80 cm2
 800
-40. Spenderhaut 100 cm2
+43. Spenderhaut 100 cm2
 200
-41. Brustimplantat
+44. Brustimplantat
 900
 2 Für andere Implantate, die einem der in Abs. 1 genannten in Art
 oder Verwendungszweck entsprechen, kann das Spital eine Pauschale
@@ -689,13 +695,7 @@ Franken):
 7 100
 12. Liposuction eine Region
 4 100
-13. Liposuction pro weitere Region
-700
-14. Mastopexie
-6 000
-15. Oberarmlift (beidseits)
-5 300
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 9
 
@@ -703,6 +703,12 @@ Franken):
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+13. Liposuction pro weitere Region
+700
+14. Mastopexie
+6 000
+15. Oberarmlift (beidseits)
+5 300
 16. Oberschenkellift (beidseitig)
 9 000
 17. Narben-/Weichteilkorrektur klein
@@ -766,19 +772,15 @@ höhere fallbezogene Pauschale zur Anwendung.
 2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
 jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der Ansatz der Abteilung mit der höheren Pauschale angewendet.
 
-Externe
-Verlegung
-
-§ 18. Bei einer Überweisung in ein anderes Spital und bei einer
-Aufnahme von einem anderen Spital stellt das Spital seine Leistungen
-zu vollen stationären Ansätzen in Rechnung.
-
 10
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
 
+§ 18. Bei einer Überweisung in ein anderes Spital und bei einer Externe
+Aufnahme von einem anderen Spital stellt das Spital seine Leistungen Verlegung
+zu vollen stationären Ansätzen in Rechnung.
 § 19. 1 Tritt eine Patientin der Geburtsabteilung innerhalb von Rehospitalifünf Tagen nach Spitalentlassung wieder in denselben Fachbereich des sationen
 auf der GeburtsSpitals ein, wird keine zweite Fallteilpauschale verrechnet.
 abteilung
@@ -796,8 +798,10 @@ Inkrafttreten
 OS 64, 230.
 LS 813.155.
 3 SR 832.10.
+4 Fassung gemäss B vom 9. Dezember 2009 (OS 65, 45). In Kraft seit 1. Januar
+2010.
 2
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 11
