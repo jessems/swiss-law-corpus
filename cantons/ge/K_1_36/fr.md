@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2009-01-13"
-source: "https://www.lexfind.ch/tolv/174973/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/174974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -62,7 +62,8 @@ Chapitre III Education et formation
 Art. 8 Intégration des enfants et adolescents handicapés
 1 L'Etat, par le biais du département compétent, favorise les mesures visant à l'intégration des personnes handicapées dès la naissance, en fonction de leurs besoins et dans tous les
 cas où ces mesures sont bénéfiques pour elles.
-2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940 sont réservées.
+2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940, ainsi que celles de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou
+handicapés, du 14 novembre 2008, sont réservées.(9)
 
 Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
 Section 1 Généralités
@@ -176,8 +177,8 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 a) réponde aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13;
 b) réponde aux conditions de subventionnement fixées par l'article 21;
 c) réponde aux autres conditions fixées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
-d) présente un projet architectural, répondant aux capacités et besoins des personnes accueillies, conforme au règlement du Conseil d'Etat et aux directives départementales. (6)
 
+d) présente un projet architectural, répondant aux capacités et besoins des personnes accueillies, conforme au règlement du Conseil d'Etat et aux directives départementales. (6)
 Art. 23(6) Modalités d'octroi
 1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
 a) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au
@@ -262,8 +263,8 @@ Art. 33(4) Organes
 Les organes des EPI sont :
 a) le conseil d’administration;
 b) la direction;
-c) l’organe de révision.
 
+c) l’organe de révision.
 Art. 34(4) Composition du conseil d’administration
 1 Le conseil d’administration se compose de :
 a) un président, nommé par le Conseil d’Etat, qui ne peut être ni un conseiller d’Etat, ni un fonctionnaire de l’Etat;
@@ -344,8 +345,8 @@ dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’informat
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur
 connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
-peuvent témoigner que dans le cadre de l’autorisation reçue.
 
+peuvent témoigner que dans le cadre de l’autorisation reçue.
 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui
 concerne ce dernier, le Conseil d’Etat.
 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
@@ -428,8 +429,8 @@ c) la limitation de l'autorisation d'exploiter;
 d) le retrait temporaire ou définitif de l'autorisation.
 Art. 52(4) Réclamation et recours
 1 Les décisions prises en application de la présente loi peuvent faire l'objet d'une réclamation adressée par écrit au département dans les 30 jours qui suivent la notification. (6)
-2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
 
+2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
 mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
 [Art. 53, 54] (4)
 
@@ -526,9 +527,11 @@ vigueur
 
 11.11.2008
 14.11.2008
+14.11.2008
 
 11.11.2008
 13.01.2009
+01.01.2010
 
 Modifications :
 1. n.t. : 39/1
@@ -543,3 +546,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b)
 8. n. : 24/5, 59C; n.t. : 24/2
+9. n.t. : 8/2
