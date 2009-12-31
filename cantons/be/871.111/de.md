@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/101637/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/101655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -206,23 +206,18 @@ Arbeit auf die verschiedenen Kreise möglichst gleichmässig verteilt wird.
 
 3. Wahl der Kreisinhaberin bzw. des Kreisinhabers
 
-Art. 17 [Fassung vom 18. 9. 2002]
+Art. 17
 Wahl
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter schreibt die Neubesetzung eines
+1 Die GVB schreibt die Neubesetzung eines Kaminfegerkreises öffentlich aus. [Fassung vom 14. 10. 2009]
+2 Sie wählt im Anschluss an die öffentliche Ausschreibung und nach Rücksprache mit den betroffenen
 
-Kaminfegerkreises im Einvernehmen mit der GVB öffentlich aus.
-2 Sie oder er wählt im Anschluss an die öffentliche Ausschreibung und nach Rücksprache mit den
-
-betroffenen Gemeinden für jeden Kaminfegerkreis in ihrem oder in seinem Amtsbezirk je eine patentierte
-Kaminfegermeisterin zur Kreisinhaberin oder einen patentierten Kaminfegermeister zum Kreisinhaber.
-3 Erstreckt sich ein Kaminfegerkreis über mehrere Amtsbezirke, ist Wahlbehörde die
-
-Regierungsstatthalterin bzw. der Regierungsstatthalter des Amtsbezirks mit der grössten Anzahl
-Feuerstellen des in Frage stehenden Kreises.
+Gemeinden für jeden Kaminfegerkreis je eine patentierte Kaminfegermeisterin zur Kreisinhaberin oder
+einen patentierten Kaminfegermeister zum Kreisinhaber. [Fassung vom 14. 10. 2009]
+3 ... [Aufgehoben am 14. 10. 2009]
 4 Die Wahl erfolgt für eine Amtsdauer von vier Jahren; die Kreisinhaberin bzw. der Kreisinhaber ist nach
 
 Rücksprache mit den betroffenen Gemeinden wiederwählbar, längstens bis zum Ende des Monats, in dem
-sie bzw. er das 65. Altersjahr zurückgelegt hat.
+sie bzw. er das 65. Altersjahr zurückgelegt hat. [Fassung vom 18. 9. 2002]
 Art. 18
 Wohnsitz
 1 Die Ernennung zur Kreisinhaberin bzw. zum Kreisinhaber beinhaltet grundsätzlich die Wohnsitzpflicht im
@@ -230,10 +225,10 @@ Wohnsitz
 Kreisgebiet.
 2 Die Wahlbehörde kann in begründeten Fällen Ausnahmen gestatten.
 
-Art. 19
+Art. 19 [Fassung vom 14. 10. 2009]
 Vorzeitiger Rücktritt
-Will eine Kreisinhaberin bzw. ein Kreisinhaber vorzeitig zurücktreten, hat sie bzw. er dies dem
-zuständigen Regierungsstatthalteramt wenigstens sechs Monate vorher schriftlich mitzuteilen.
+Will eine Kreisinhaberin oder ein Kreisinhaber vorzeitig zurücktreten, hat sie oder er dies der GVB
+wenigstens neun Monate vorher schriftlich mitzuteilen.
 Art. 20
 Mitarbeiterinnen und Mitarbeiter
 1 Die Kreiskaminfegermeisterin bzw. der Kreiskaminfegermeister darf nur Mitarbeiterinnen und Mitarbeiter
@@ -264,25 +259,25 @@ Mängel
 
 Rahmen der Reinigung gerügt hat, sind der Feueraufseherin bzw. dem Feueraufseher der Gemeinde zu
 melden.
-
 2 Die Feueraufseherin bzw. der Feueraufseher hat für die Mängelbehebung nach Artikel 7 und 8 zu
 
 sorgen.
+
 Art. 24 [Fassung vom 18. 9. 2002]
 Vorgehen bei Anständen
 1 Bei berechtigten Beanstandungen der Berufsausübung oder der Rechnungsstellung kann die
 
 Hauseigentümerin oder der Hauseigentümer im Einvernehmen mit der Stammkaminfegermeisterin oder
 dem Stammkaminfegermeister die Inhaberin oder den Inhaber eines anderen Kreises beauftragen.
-2 Im Streitfall entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter über die Zulässigkeit
+2 Im Streitfall entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter nach Rücksprache
 
-des Wechsels.
+mit der GVB über die Zulässigkeit des Wechsels. [Fassung vom 14. 10. 2009]
 3 Die neu beauftragte Kaminfegermeisterin oder der neu beauftragte Kaminfegermeister ist verpflichtet
 
 a
 
-den Auftrag unter gleichzeitiger Meldung an das zuständige Regierungsstatthalteramt zu
-übernehmen,
+den Auftrag unter gleichzeitiger Meldung an das zuständige Regierungsstatthalteramt und an die
+GVB, [Fassung vom 14. 10. 2009] zu übernehmen,
 
 b
 
@@ -309,10 +304,16 @@ b
 
 je Gemeinde eine Kontrolle über festgestellte Mängel.
 
-2 Die GVB erlässt Weisungen zur Qualitätssicherung. [Fassung vom 18. 9. 2002]
-3 Die Regierungsstatthalterin oder der Regierungsstatthalter kontrolliert die Umsetzung der Weisungen
+2 Die GVB erlässt Weisungen zur Qualitätssicherung und kontrolliert deren Umsetzung. [Fassung vom 14.
 
-nach Absatz 2. [Eingefügt am 18. 9. 2002]
+10. 2009]
+3 ... [Aufgehoben am 14. 10. 2009]
+
+5. Leistungsvereinbarung [Eingefügt am 14. 10. 2009]
+Art. 25a [Eingefügt am 14. 10. 2009]
+Abschluss, Inhalt
+Die Volkswirtschaftsdirektion schliesst mit der GVB eine Leistungsvereinbarung über die
+Aufgabenerfüllung gemäss Artikel 41 FFG sowie deren Abgeltung ab.
 IV. Feuerwehren [Titel Fassung vom 18. 9. 2002]
 Art. 26 [Fassung vom 18. 9. 2002]
 Feuerwehrbezirk
@@ -336,7 +337,6 @@ Weisungen
 1 Die GVB erlässt unter angemessener Berücksichtigung der Richtlinien der Regierungskonferenz für die
 
 Koordination des Feuerwehrwesens Weisungen über
-
 a
 
 Feuerwehrkategorien und -stufen,
@@ -430,6 +430,7 @@ sowie das Kader und dessen Stellvertreterinnen und Stellvertreter für die geset
 versichern.
 Art. 33
 Feuerwehrkommandantin oder Feuerwehrkommandant [Fassung vom 18. 9. 2002]
+
 1 Die Gemeinde oder die zuständigen Organe der gemeindeübergreifenden Feuerwehr ernennen für jede
 
 Feuerwehrorganisation eine Kommandantin oder einen Kommandanten und die Stellvertreterin oder den
@@ -437,7 +438,6 @@ Stellvertreter. [Fassung vom 18. 9. 2002]
 2 Vor der Ernennung ist die Zustimmung der Regierungsstatthalterin bzw. des Regierungsstatthalters
 
 einzuholen.
-
 Art. 34 [Fassung vom 18. 9. 2002]
 Kommandorecht
 Der Feuerwehrkommandantin oder dem Feuerwehrkommandanten steht unter Einräumung der
@@ -498,12 +498,12 @@ Aufgabenerfüllung nach den Absätzen 1 bis 3 sowie deren Abgeltung ab. [Entspri
 3]
 
 V. Löschwasserversorgung
+
 Art. 39 [Fassung vom 18. 9. 2002]
 Löschschutz im Versorgungsgebiet der öffentlichen Wasserversorgung
 1 Im Versorgungsgebiet der öffentlichen Wasserversorgung ist der Löschschutz mit Hydranten
 
 sicherzustellen. Die Löschreserven, die Betriebsdrücke, die Leistung und die Dotation der Hydranten
-
 richten sich nach dem Brandrisiko in den einzelnen Siedlungsgebieten.
 2 Mehrkosten gegenüber dem zonen- oder siedlungskonformen Hydrantenlöschschutz, die durch die
 
@@ -563,10 +563,10 @@ Art. 44
 Inkrafttreten
 Diese Verordnung tritt zusammen mit dem FWG in Kraft.
 Bern, 11. Mai 1994
+
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
-
 Anhang 1 [Fassung vom 20. 10. 2004]
 Brandschutzvorschriften des Kantons Bern
 1.
@@ -798,3 +798,5 @@ BAG 04–78, in Kraft am 1. 1. 2005
 
 8.8.2007 V
 BAG 07–81, in Kraft am 1. 11. 2007
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
