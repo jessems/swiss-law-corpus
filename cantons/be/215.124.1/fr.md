@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121422/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Loi
 sur le droit foncier rural et le bail à ferme agricole (LDFB)
 Le Grand Conseil du canton de Berne,
-vu les articles 5, 56, 58, 2e alinéa et 90 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural [RS
-211.412.11] (LDFR) ainsi que les articles 2, 2e alinéa, 3, 5 et 53 de la loi fédérale du 4 octobre 1985 sur le
-bail à ferme agricole [RS 221.213.2] (LBFA),
+vu les articles 5, 56, 58, 2e alinéa et 90 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
+(LDFR)[RS 211.412.11] ainsi que les articles 2, 2e alinéa, 3, 5 et 53 de la loi fédérale du 4 octobre 1985 sur
+le bail à ferme agricole (LBFA)[RS 221.213.2],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Droit foncier
@@ -75,8 +75,9 @@ différée.
 2. Autorités d'exécution
 Art. 6
 Préfecture
-1 Le préfet ou la préfète du district dans lequel se situe la majeure partie de la valeur de l'objet
+1 Le préfet ou la préfète de l’arrondissement administratif [Teneur du 28. 3. 2006] dans lequel se situe la
 
+majeure partie de la valeur de l'objet
 a
 
 accorde des dérogations à l'interdiction de partage matériel et de morcellement prescrite aux
@@ -138,7 +139,6 @@ Droit de préaffermage des descendants
 1 Si une entreprise affermée est située dans sa totalité ou pour une majeure partie de sa valeur dans le
 
 canton de Berne, les descendants du bailleur ou de la bailleuse disposent d'un droit de préaffermage au
-
 sens de l'article 5 LBFA [RS 221.213.2].
 2 La personne titulaire du droit de préaffermage reprend le contrat de fermage aux conditions qui avaient
 
@@ -195,7 +195,8 @@ chose affermée ainsi que
 
 b
 
-le préfet ou la préfète du district où est sise, en tout ou partie, la chose affermée.
+le préfet ou la préfète de l’arrondissement administratif [Teneur du 28. 3. 2006] où est sise, en tout
+ou partie, la chose affermée.
 
 Art. 15
 Direction de l'économie publique
@@ -279,8 +280,8 @@ Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 IV. Dispositions finales
 Art. 21
 Modification d'actes législatifs
-Les actes législatifs suivants sont modifiés:
 
+Les actes législatifs suivants sont modifiés:
 1. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1];
 2. Loi du 13 novembre 1978 sur les améliorations foncières et les bâtiments ruraux (Loi sur les
 améliorations foncières) [Abrogée par L du 16. 6. 1997 sur la procédure des améliorations foncières;
@@ -311,5 +312,9 @@ ROB 97–128 (art. 35); L sur la procédure des améliorations foncières et for
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
