@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "423.31"
-title: "Reglement des Weiterbildungs- und Informatikzentrums"
+title: "Reglement des Interprofessionellen Weiterbildungszentrums --> 426.11"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/21147/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4824"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Règlement
 du 6 juillet 2004
 
-du Centre de perfectionnement et d’informatique (RCPI)
+du Centre de perfectionnement interprofessionnel (RCPI)
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 30 et suivants de la loi fédérale du 13 décembre 2002 sur la
@@ -24,15 +24,21 @@ Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
 Art. 1
+
 Statut et mission
-1 Le Centre de perfectionnement et d’informatique (ci-après : le CPI) est
+
+1 Le Centre de perfectionnement interprofessionnel (ci-après : le CPI) est
+
 un établissement d’enseignement qui a pour mission de promouvoir la
-formation continue à des fins professionnelles dans le canton de Fribourg.
+formation professionnelle supérieure ainsi que la formation continue à des
+fins professionnelles principalement dans le canton de Fribourg.
 2 Subordonné au Service de la formation professionnelle, il organise et
 dispense des cours liés à son domaine d’activité, coopère avec d’autres
 institutions de formation et favorise la collaboration intercantonale.
 Art. 2
+
 Tâches
+
 Le CPI assure notamment l’exécution des tâches suivantes :
 a) il prépare les personnes candidates aux examens professionnels (brevet
 fédéral) et aux examens professionnels supérieurs (diplôme fédéral) ;
@@ -44,24 +50,27 @@ personnes non qualifiées dans une activité professionnelle ;
 d) il collabore étroitement avec les milieux économiques et les
 organisations du monde du travail ainsi qu’avec les collectivités
 publiques et leurs administrations ;
+
 1
 
-Centre de perfectionnement et d'informatique – R
+Centre de perfectionnement interprofessionnel – R
 
 423.31
 
-e) il se charge, dans ses domaines d’activité, de travaux de
-développement et peut fournir des prestations à des tiers. Il intègre à
-l’enseignement les résultats de ces différentes activités.
+e) il se charge, dans ses domaines d’activité, de travaux de développement
+et peut fournir des prestations à des tiers. Il intègre à l’enseignement les
+résultats de ces différentes activités.
 Art. 3
+
 Langues
+
 Les langues d’enseignement sont le français et l’allemand. Afin de
 favoriser le bilinguisme, l’offre de cours et formations tend vers un
 équilibre entre les deux langues.
 Art. 4
 Gestion de la qualité et information
-1 Le CPI applique un système de gestion de la qualité, sous la
-responsabilité de la direction de l’établissement.
+1 Le CPI applique un système de gestion de la qualité, sous la responsabilité
+de la direction de l’établissement.
 2 Il met en œuvre une stratégie efficace d’information et de promotion de
 ses activités.
 Art. 5
@@ -81,67 +90,62 @@ Art. 6
 
 b) Service de la formation professionnelle
 
-1 Le Service de la formation professionnelle (ci-après : le Service) exerce,
+1 Le Service de la formation professionnelle (ci-après : le Service) exerce, à
 
-à l’égard du CPI, les compétences dévolues à l’autorité cantonale par les
-dispositions de la législation fédérale relative à la formation continue à des
-fins professionnelles.
+l’égard du CPI, les compétences dévolues à l’autorité cantonale par les
+dispositions de la législation fédérale relative à la formation professionnelle
+supérieure et à la formation continue à des fins professionnelles.
 2 Il veille à l’accomplissement des tâches qui incombent au CPI et surveille
 la gestion de ce dernier.
 3 Il préavise les budgets et les comptes du CPI.
 4 Il donne son préavis pour l’engagement du personnel du CPI.
-
-2
-
-Centre de perfectionnement et d'informatique – R
-
-423.31
-
 Art. 7
 Organes du CPI
 Les organes du CPI sont :
-a) le conseil consultatif ;
+a) la Commission cantonale de la formation professionnelle ;
+2
+
+Centre de perfectionnement interprofessionnel – R
+
+423.31
+
 b) le conseil de direction ;
 c) la direction.
 Art. 8
+…
 
 Conseil consultatif
-a) Statut et fonctionnement
-1 Un conseil consultatif est institué comme organe de conseil et d’appui au
-service du CPI.
-2 Il se compose de neuf membres au plus, nommés par le Conseil d’Etat et
-issus des milieux économiques et de l’administration cantonale.
-3 Présidé par le conseiller d’Etat-Directeur ou la conseillère d’EtatDirectrice de l’économie et de l’emploi, il se réunit au moins deux fois par
-année. Son secrétariat est assuré par l’administration du CPI.
-4 Le ou la chef-fe du Service et le directeur ou la directrice du CPI
-assistent aux séances avec voix consultative.
+
 Art. 9
-b) Attributions
-1 Le conseil consultatif veille au bon fonctionnement du CPI, dont il
-encourage les relations avec les milieux économiques et avec les
-administrations publiques.
-2 Il conseille la direction de l’institution dans l’élaboration de sa stratégie
+
+Commission cantonale de la formation professionnelle
+
+1 La Commission cantonale de la formation professionnelle veille au bon
+
+fonctionnement du CPI, dont elle encourage les relations avec les milieux
+économiques et avec les administrations publiques.
+2 Elle conseille la direction de l’institution dans l’élaboration de sa stratégie
 et la fixation de ses objectifs.
-3 Il approuve les budgets et les comptes du CPI.
+3 Elle approuve les budgets et les comptes du CPI.
 Art. 10
+
 Conseil de direction
+
 1 Un conseil de direction, présidé par le directeur ou la directrice et auquel
+
 participent les responsables de secteur, définit la gestion stratégique de
 l’institution. Il s’assure de la réalisation des objectifs arrêtés sous cet angle
 ainsi que de la concrétisation des missions du CPI.
 2 Les séances du conseil de direction doivent également garantir, sous
 l’angle opérationnel, le bon fonctionnement du CPI, en privilégiant
 notamment la coordination des tâches et une information efficace.
-
-3
-
-Centre de perfectionnement et d'informatique – R
-
-423.31
-
 Art. 11
+
 Direction
-1 Le CPI est dirigé, sur les plans administratif et pédagogique, par un
+
+1
+
+Le CPI est dirigé, sur les plans administratif et pédagogique, par un
 directeur ou une directrice, qui en est responsable envers le Service et qui
 est soumis-e à la législation sur le personnel de l’Etat.
 2 La direction dispose, selon les besoins, des services de collaborateurs et
@@ -150,54 +154,77 @@ collaboratrices administratifs qui lui sont directement subordonnés.
 4 Elle établit un organigramme de l’institution qu’elle soumet au Service
 pour approbation.
 Art. 12
+
 Personnel
+
 1 Le personnel du CPI est soumis à la législation sur le personnel de l’Etat,
+
 dans la mesure où il n’est pas engagé par contrat de mandat.
 2 Les postes de travail concernés ne figurent toutefois pas dans l’inventaire
-des postes de l’Etat.
+
+des postes de l’Etat, à l’exception du poste de directeur ou directrice.
+
+3
+
+Centre de perfectionnement interprofessionnel – R
+
 Art. 13
+
+423.31
+
 Coûts liés aux traitements
-Les coûts liés aux traitements du personnel sont facturés au CPI par le
-Service du personnel et d’organisation.
+
+Les coûts liés aux traitements du personnel au sens de l’article 12 al. 1 sont
+facturés au CPI par le Service du personnel et d’organisation.
 Art. 14
+
 Apprenants et apprenantes
-1 Sont considérées comme apprenants les personnes qui suivent des cours
-et formations aboutissant à la délivrance d’attestations, de certificats, de
+
+1 Sont considérées comme apprenants les personnes qui suivent des cours et
+
+formations aboutissant à la délivrance d’attestations, de certificats, de
 brevets ou de diplômes.
 2 Les apprenants et apprenantes sont tenus de suivre 80 % des cours ou
 formations pour obtenir les documents précités.
 Art. 15
 Taxes de cours
-1 Le CPI perçoit des taxes de cours, dont le détail est fixé dans les
+Le CPI perçoit des taxes de cours, dont le détail est fixé dans les
 conditions générales de chaque cours ou formation dispensés.
 2 Sauf justes motifs dûment établis, les taxes sont dues en cas de
 désistement avant la fin des cours ou de la formation.
+1
+
 Art. 16
+
 Ressources du CPI
+
 Les ressources financières du CPI sont principalement les suivantes :
 a) les taxes de cours et de formation ;
 b) les subventions fédérales et cantonales ;
-
-4
-
-Centre de perfectionnement et d'informatique – R
-
-423.31
-
 c) les participations financières de tiers ;
 d) la vente des supports de cours ;
 e) les revenus de prestations fournies en faveur de tiers.
 Art. 17
+
 Principes de gestion financière
-1 Le CPI équilibre les comptes de chaque exercice.
-2 Le déficit éventuel d’un exercice est couvert, en principe, par une
-participation financière d’un montant maximal de 80 000 francs de la
-Fondation instituée en vue de promouvoir la formation professionnelle
-dans le canton de Fribourg et, subsidiairement, par l’Etat.
-3 La couverture du déficit par l’Etat ne constitue pas un droit.
-4 Les comptes du CPI sont vérifiés par l’organe de révision de
-l’Association du Centre professionnel cantonal.
+
+1 Les activités du CPI sont, en principe, autofinancées.
+2 En fonction du résultat des comptes annuels, le CPI soumet à la Fondation
+
+instituée en vue de promouvoir la formation professionnelle une demande
+de subventionnement pour financer, notamment, ses investissements.
+3 Exceptionnellement, le déficit éventuel d’un exercice peut être couvert
+par l’Etat.
+4 Les comptes du CPI sont vérifiés par l’organe de révision de l’Association
+du Centre professionnel cantonal.
+
+4
+
+Centre de perfectionnement interprofessionnel – R
+
 Art. 18
+
+423.31
 
 Voies de droit
 
@@ -210,7 +237,9 @@ recours conformément aux règlements édictés par les associations
 professionnelles.
 3 Les autres décisions sont sujettes à recours à la Direction.
 Art. 19
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1er août 2004.
 
 5
