@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC)"
 short: "OIC"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20050101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les infirmités congénitales
 831.232.21
 
 (OIC)
-du 9 décembre 1985 (Etat le 14 décembre 2004)
+du 9 décembre 1985 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 13 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)1,
@@ -156,23 +156,24 @@ dysplasie épiphysaire multiple)
 
 Enchondromatose
 
-123.
-
-Dysostoses congénitales
-
 4
 
-Mise à jour par le ch. I des O du DFI du 30 oct. 1989 (RO 1989 2367), du 28 sept. 1993,
-(RO 1993 2835), du 21 sept. 1994 (RO 1994 2253), du 25 sept. 1995 (RO 1995 5244),
-du 9 sept. 1997 (RO 1997 2226), du 4 sept. 1998 (RO 1998 2731), du 25 juin 1999
-(RO 1999 2402), du 10 juillet 2000 (RO 2000 2754), du 11 sept. 2002 (RO 2002 4232)
-et du 1er déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4977).
+Mise à jour selon le ch. I des O du DFI du 30 oct. 1989 (RO 1989 2367),
+du 28 sept. 1993, (RO 1993 2835), du 21 sept. 1994 (RO 1994 2253), du 25 sept. 1995
+(RO 1995 5244), du 9 sept. 1997 (RO 1997 2226), du 4 sept. 1998 (RO 1998 2731),
+du 25 juin 1999 (RO 1999 2402), du 10 juillet 2000 (RO 2000 2754), du 11 sept. 2002
+(RO 2002 4232), du 1er déc. 2004 (RO 2004 4977) et du 24 nov. 2009, en vigueur depuis
+le 1er janv. 2010 (RO 2009 6553).
 
 3
 
 831.232.21
 
 Assurance-invalidité
+
+123.
+
+Dysostoses congénitales
 
 124.
 
@@ -212,7 +213,7 @@ Platybasie (impression basilaire)
 b. Colonne vertébral
 151.
 
-...
+…
 
 152.
 
@@ -265,11 +266,17 @@ Pseudarthroses congénitales des extrémités
 
 174.
 
-...
+…
 
 176.
 
 Amélies, dysmélies et phocomélies
+
+4
+
+Infirmités congénitales
+
+831.232.21
 
 177.
 
@@ -277,13 +284,7 @@ Autres défauts congénitaux et malformations congénitales des extrémités,
 lorsqu’une opération, un appareillage ou un traitement par appareil plâtré
 sont nécessaires
 
-4
-
-Infirmités congénitales
-
 178.
-
-831.232.21
 
 Torsion tibiale interne et externe, lorsque l’enfant a quatre ans révolus et
 pour autant qu’une opération soit nécessaire
@@ -368,17 +369,17 @@ Fistules congénitales du nez et des lèvres
 
 Proboscis lateralis
 
-205.
-
-Dysplasies dentaires congénitales, lorsqu’au moins 12 dents de la seconde
-dentition après éruption sont très fortement atteintes. En cas d’odontodysplasie (ghost teeth), il suffit qu’au moins deux dents dans un quadrant
-soient atteintes
-
 5
 
 831.232.21
 
 Assurance-invalidité
+
+205.
+
+Dysplasies dentaires congénitales, lorsqu’au moins 12 dents de la seconde
+dentition après éruption sont très fortement atteintes. En cas d’odontodysplasie (ghost teeth), il suffit qu’au moins deux dents dans un quadrant
+soient atteintes
 
 206.
 
@@ -837,13 +838,11 @@ Infirmités congénitales
 XVI. Maladies mentales et retards graves du développement
 401.
 
-Psychoses primaires du jeune enfant et autisme infantile, lorsque leurs
-symptômes ont été manifestes avant l’accomplissement de la cinquième
-année
+…
 
 402.
 
-...
+…
 
 403.
 
@@ -857,6 +856,15 @@ symptômes psychiques et cognitifs chez les sujets d’intelligence normale,
 lorsqu’ils ont été diagnostiqués et traités comme tels avant l’accomplissement de la neuvième année (syndrome psycho-organique, psychosyndrome dû à une lésion diffuse ou localisée du cerveau et syndrome
 psycho-organique congénital infantile); l’oligophrénie congénitale est
 classée exclusivement sous chiffre 403
+
+405.
+
+Troubles du spectre autistique, lorsque leurs symptômes ont été manifestes
+avant l’accomplissement de la cinquième année
+
+406.
+
+Psychoses primaires du jeune enfant, lorsque leurs symptômes ont été manifestes avant l’accomplissement de la cinquième année
 
 XVII. Organes des sens
 a. Œil
@@ -905,7 +913,12 @@ aux deux yeux (après correction du vice de réfraction)
 420.
 
 Rétinopathie des prématurés et pseudogliome congénital (y compris la
-maladie de Coats).
+maladie de Coats)
+11
+
+831.232.21
+
+Assurance-invalidité
 
 421.
 
@@ -914,11 +927,6 @@ Rétinoblastome
 422.
 
 Dégénérescences tapétorétiniennes congénitales
-11
-
-831.232.21
-
-Assurance-invalidité
 
 423.
 
@@ -938,7 +946,7 @@ réfraction)
 
 426.
 
-...
+…
 
 427.
 
@@ -957,7 +965,7 @@ Atrésie congénitale de l’oreille, y compris l’anotie et la microtie
 
 442.
 
-...
+…
 
 443.
 
@@ -987,6 +995,8 @@ Cholestéatome congénital
 XVIII. Métabolisme et glandes endocrines
 451.
 
+12
+
 Troubles congénitaux du métabolisme des hydrates de carbone (glycogénose, galactosémie, intolérance au fructose, hypoglycémie de Mac Quarrie,
 hypoglycémie de Zetterstrœm, hypoglycémie par leucino-dépendance,
 hyperoxalurie primaire, anomalies congénitales du métabolisme du pyruvate,
@@ -994,18 +1004,16 @@ malabsorption du lactose, malabsorption du saccharose et diabète sucré,
 lorsque celui-ci est constaté dans les quatre premières semaines de la vie ou
 qu’il était sans aucun doute manifeste durant cette période
 
+Infirmités congénitales
+
+831.232.21
+
 452.
 
 Troubles congénitaux du métabolisme des acides aminés et des protéines
 (par exemple: phénylcétonurie, cystinose, cystinurie, oxalose, syndrome
 oculo-cérébro-rénal de Lowe, anomalies congénitales du cycle de l’urée et
 autres hyperammoniémies congénitales)
-
-12
-
-Infirmités congénitales
-
-831.232.21
 
 453.
 
@@ -1087,7 +1095,6 @@ année
 468.
 
 Phéochromocytome et phéochromoblastome
-
 13
 
 831.232.21

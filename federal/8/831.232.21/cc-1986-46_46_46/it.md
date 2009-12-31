@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC)"
 short: "OIC"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20050101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle infermità congenite (OIC)
 
 831.232.21
 
-del 9 dicembre 1985 (Stato 14 dicembre 2004)
+del 9 dicembre 1985 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero
 visto l’articolo 13 della legge federale del 19 giugno 1959 sull’assicurazione per
@@ -66,7 +66,7 @@ Nuovo testo del per. giusta il n. I dell’O del 17 nov. 2004 (RU 2004 4811).
 831.232.21
 Art. 4
 
-Assicurazione per l'invalidità
+Assicurazione per l’invalidità
 
 Abrogazione del diritto attuale e entrata in vigore
 
@@ -161,9 +161,10 @@ Esostosi cartilagine, per quanto sia necessaria un’operazione
 
 Aggiornato giusta il n. I delle O del DFI del 30 ott. 1989 (RU 1989 2367),
 del 28 set. 1993 (RU 1993 2835), del 21 set. 1994 (RU 1994 2253) del 25 set. 1995
-(RU 1995 5244), del 9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731)
-del 25 giu. 1999 (RU 1999 2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set. 2002
-(RU 2002 4232) e del 1° dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 4977).
+(RU 1995 5244), del 9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731), del
+25 giu. 1999 (RU 1999 2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set. 2002
+(RU 2002 4232), del 1° dic. 2004 (RU 2004 4977) e del 24 nov. 2009, in vigore dal
+1° gen. 2010 (RU 2009 6553).
 
 3
 
@@ -171,7 +172,7 @@ del 25 giu. 1999 (RU 1999 2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set.
 
 125.
 
-Assicurazione per l'invalidità
+Assicurazione per l’invalidità
 
 Emiipertrofie ed altre asimmetrie corporee congenite, per quanto sia
 necessaria un’operazione
@@ -205,7 +206,7 @@ Platibasia (impressione basale)
 b. Colonna vertebrale
 151.
 
-...
+…
 
 152.
 
@@ -259,7 +260,7 @@ Pseudartrosi congenita delle estremità
 
 174.
 
-...
+…
 
 176.
 
@@ -365,7 +366,7 @@ Proboscis lateralis
 
 831.232.21
 
-Assicurazione per l'invalidità
+Assicurazione per l’invalidità
 
 205.
 
@@ -533,7 +534,7 @@ Atresia e stenosi congenite dello stomaco, dell’intestino, del retto e dell’
 
 831.232.21
 
-Assicurazione per l'invalidità
+Assicurazione per l’invalidità
 
 275.
 
@@ -737,7 +738,7 @@ Fistole retto-uro-genitali congenite
 
 831.232.21
 
-Assicurazione per l'invalidità
+Assicurazione per l’invalidità
 
 355.
 
@@ -830,12 +831,11 @@ Infermità congenite
 XVI. Malattie mentali e gravi ritardi dello sviluppo
 401.
 
-Psicosi primarie infantili e autismo infantile, per quanto i loro sintomi si
-siano manifestati prima del compimento del quinto anno di età
+…
 
 402.
 
-...
+…
 
 403.
 
@@ -850,6 +850,15 @@ siano state diagnosticate e curate come tali prima del compi mento del nono
 anno di età (sindrome psico-organica, sindrome psichica dovuta a una
 lesione diffusa o localizzata del cervello e sindrome psico-organica congenita infantile); l’oligofrenia congenita è classificata esclusivamente al
 N. 403
+
+405.
+
+Disturbi dello spettro dell’autismo, per quanto i loro sintomi si siano manifestati prima del compimento del quinto anno di età
+
+406.
+
+Psicosi primarie infantili, per quanto i loro sintomi si siano manifestati prima
+del compimento del quinto anno di età
 
 XVII. Organi dei sensi
 a. Occhio
@@ -899,6 +908,12 @@ due occhi (dopo correzione del vizio di rifrazione)
 Retinopatia dei prematuri e pseudoglioma congenito (compreso il morbo di
 Coats)
 
+11
+
+831.232.21
+
+Assicurazione per l’invalidità
+
 421.
 
 Retinoblastoma
@@ -906,12 +921,6 @@ Retinoblastoma
 422.
 
 Degenerazioni tapetoretiniche congenite
-
-11
-
-831.232.21
-
-Assicurazione per l'invalidità
 
 423.
 
@@ -930,7 +939,7 @@ occhio o 0,4 o meno ai due occhi (dopo correzione del vizio di rifrazione)
 
 426.
 
-...
+…
 
 427.
 
@@ -949,7 +958,7 @@ Atresia congenita dell’orecchio, compresa l’anotia e la microtia
 
 442.
 
-...
+…
 
 443.
 
@@ -979,6 +988,8 @@ Colesteatoma conmgenita
 XVIII. Metabolismo e ghiandole endocrine
 451.
 
+12
+
 Turbe congenite del metabolismo degli idrati di carbonio (glicogenosi,
 galactosemia, intolleranza al fruttosio, ipoglicemia di Mc Quarrie,
 ipoglicemia di Zetterstroem, ipoglicemia sensibile alla leucina, iperosaluria
@@ -987,18 +998,16 @@ difettoso del lattosio, assorbimento difettoso del saccarosio e diabete mellito
 se questi è constatato nelle prime quattro settimane di vita o se si è
 manifestato senza alcun dubbio durante questo periodo)
 
+Infermità congenite
+
+831.232.21
+
 452.
 
 Turbe congenite del metabolismo degli aminoacidi e delle proteine (p. es.:
 fenilchetonuria, cistinosi, cistinuria, oxalosi, sindrome oculocerebrorenale di
 Lowe, anomalie congenite del ciclo dell’urea e altre iperammoniemie
 congenite)
-
-12
-
-Infermità congenite
-
-831.232.21
 
 453.
 
@@ -1086,6 +1095,11 @@ Angiomatosi cerebrale e retinica (von Hippel-Lindau)
 483.
 
 Angiomatosi encefalo-trigeminea (Sturge-Weber-Krabbe)
+13
+
+831.232.21
+
+Assicurazione per l’invalidità
 
 484.
 
@@ -1095,12 +1109,6 @@ Atassia teleangiectatica (Louis Bar)
 
 Distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan,
 sindrome di EhlersDanlos, cutis laxa congenita, pseudoxanthoma elastico)
-
-13
-
-831.232.21
-
-Assicurazione per l'invalidità
 
 486.
 
