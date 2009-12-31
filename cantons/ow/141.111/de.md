@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66781/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/66784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -46,15 +46,16 @@ Bewertung von Stellen
 
 Wird bei Stellenbewertungen kein Einvernehmen zwischen Personalamt
 und dem zuständigen Departement erzielt, so entscheidet die Personalkommission.
+
 2
 
 Die Stellenbewertungen des Personalamtes und des zuständigen
 Departementes können von betroffenen Angestellten innert 20 Tagen mit
 Beschwerde bei der Personalkommission angefochten werden.
 3
+
 Entscheide der Personalkommission können innert 20 Tagen beim
 Regierungsrat angefochten werden.
-
 Art. 43
 
 Funktionsstufen
@@ -161,7 +162,8 @@ bemisst sich einerseits an der Lohnentwicklungsmatrix, anderseits am
 Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für die
 individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist.
 Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
-eingestellt werden. Der Regierungsrat legt fest, wie stark der Berechnungsfaktor gewichtet wird.7
+eingestellt werden. Der Regierungsrat legt fest, wie stark der
+Berechnungsfaktor gewichtet wird.7
 Art. 10
 
 Berechnung der Löhne für das Folgejahr
@@ -182,10 +184,17 @@ die individuelle Lohnentwicklung bewilligten Mitteln und der Indexzahl der
 Lohnentwicklungsmatrix abhängt, sich auf der Basis des Funktionslohnes
 errechnet;9
 b. entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
-gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem Verhältnis
-zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
-gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne werden
-auf zehn Franken gerundet.10
+gestellten
+Mitteln,
+so
+werden
+die
+Indexzahlen
+der
+Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem
+Verhältnis zwischen finanzieller Vorgabe und der Summe aller
+Lohnvorschläge gemäss Rechenschritt nach Buchstabe a ergibt. Die
+Monatslöhne werden auf zehn Franken gerundet.10
 Art. 11
 
 Lohnanpassungen durch die Vorgesetzten11
@@ -197,6 +206,7 @@ schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen, sind
 dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme
 gebunden.
 2
+
 Die Lohnliste wird von den direkten und indirekten Vorgesetzten
 unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
 
@@ -211,10 +221,10 @@ Prämien werden in Prozenten des Lohnes oder als Einzelbeträge
 ausgerichtet. Die Höhe bestimmt sich nach der Bedeutung der erbrachten
 Leistungen.
 2
+
 Prämien gehören nicht zum massgebenden Lohn für die Berechnung der
 Lohnvorschläge für das folgende Jahr und für die Berechnung des
 13. Monatslohnes.
-
 Art. 13
 1
 
@@ -228,8 +238,9 @@ AB über die Stellenbewertung und Entlöhnung
 
 141.111
 
-den erfolgreichen Abschluss bedeutender Projektaufgaben oder hervorragende Leistungen in besonderen Teilgebieten zur Erreichung wichtiger
-Ziele.
+den erfolgreichen Abschluss bedeutender Projektaufgaben oder
+hervorragende Leistungen in besonderen Teilgebieten zur Erreichung
+wichtiger Ziele.
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
@@ -240,10 +251,13 @@ Art. 14
 Leistungsprämien für besondere Gruppenleistungen
 
 1
-Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
-nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
-aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft
-mit einer Gruppenleistungsprämie gewürdigt werden.
+
+Steht bei einmaligen und ausserordentlichen Leistungen die
+Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren
+Leistungen nach dem erfolgreichen Abschluss bedeutender Projektaufgaben
+oder aufgrund hervorragender Leistungen in besonderen Teilgebieten
+gesamthaft mit einer Gruppenleistungsprämie gewürdigt werden.
+
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
@@ -286,7 +300,6 @@ Inkrafttreten
 
 Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes12
 tritt auf den 1. Juli 1998 in Kraft.
-
 2
 
 Die Personalverordnung, soweit diese nicht bereits auf den 1. April 1998
@@ -302,8 +315,9 @@ Merkmal für Bewertung
 
 Ausprägung und Bewertung
 
-A Ausbildung und Weiterbil- 1: Minimale Schulbildung, kurze Einarbeitung
-dung
+A Ausbildung und Weiterbildung
+
+1: Minimale Schulbildung, kurze Einarbeitung
 2: Anerkannte Anlehre oder längere Einarbeitung
 3: Abgeschlossene Berufslehre, Handelsdiplom (auch Bürolehre und «Zweitberuf»)
 4: Mittelschule (Matura, Lehrerseminar) oder
@@ -311,6 +325,7 @@ Berufsausbildung mit intensiver Weiterbildung
 5: Höhere Berufsbildung (HTL, HWV, eidg.
 Buchhalterdiplom, Sekundarlehrerdiplom)
 6: Hochschule, Universität
+
 B Praktische Erfahrung
 (soweit relevant für die
 Stelle)
@@ -319,16 +334,25 @@ Stelle)
 2: 1 – 2 Jahre Berufspraxis
 3: 3 – 5 Jahre Berufspraxis bzw. eingehende
 Erfahrung auf Spezialgebiet
-4: Eingehende Erfahrung auf einigen Gebieten
+4: Eingehende
+Erfahrung
+auf
+einigen
+Gebieten
 
-1: Nicht speziell, es stellen sich RoutineC Geistige Beweglichkeit
-aufgaben
-(evtl. besondere manuelle
-Geschicklichkeit)
+C Geistige Beweglichkeit
+(evtl. besondere manuelle Geschicklichkeit)
+
+1: Nicht speziell, es stellen sich Routineaufgaben
 2: Mittel, bewährte Methoden stehen zur Verfügung
 3: Hoch, wenig Rückgriff auf bewährte Muster
 möglich
-4: Sehr hoch, innovative Probleme dominieren, hohe Kreativität verlangt
+4: Sehr
+hoch,
+innovative
+Probleme
+dominieren, hohe Kreativität verlangt
+
 D Körperliche Beanspruchung
 
 1: Gering, wechselnde Positionen mit leichter
@@ -349,8 +373,8 @@ Ausbildung
 Aufgabenkomplex
 
 F Bestimmtheit der Aufga- 1: Arbeitsausführung nach klaren Vorgaben,
-eindeutige Handlungsabläufe
-benerledigung / Problemlösung
+benerledigung/Problemeindeutige Handlungsabläufe
+lösung
 2: Arbeitsausführung nach bekannten (Berufs-)Regeln
 3: Arbeitsausführung nach umfangreichen,
 vielfältigen Grundlagen bzw. Regeln
@@ -362,7 +386,10 @@ AB über die Stellenbewertung und Entlöhnung
 141.111
 
 5: Ziele sind bekannt, Zeitpunkt und Art der
-Massnahmen müssen selbständig bestimmt werden
+Massnahmen
+müssen
+selbständig
+bestimmt werden
 6: Es liegen nur allgemeine Ziele vor. Teilziele
 und Massnahmen müssen selbständig abgeleitet werden
 G Schwierigkeitsgrad der
@@ -401,11 +428,11 @@ Ausführungsverantwortung («selber machen»)
 4: Für hohe Leistungsqualität und/oder sehr
 grossen Nutzen (gelegentliche Kontrollen)
 
-J
+J Führungsverantwortung
+(u.U. auch Durchsetzung nach aussen)
 
-Führungsverantwortung 1: Keine Verantwortung
-(u.U. auch Durchsetzung 2: Teilweise vorhanden, als Stellvertreter
-nach aussen)
+1: Keine Verantwortung
+2: Teilweise vorhanden, als Stellvertreter
 3: Vorhanden, Folgen sofort feststellbar,
 wenige Unterstellte
 4: Mittel, gut überblickbar, mehrere Unterstellte
@@ -413,10 +440,9 @@ wenige Unterstellte
 6: Sehr hoch, Überblick anspruchsvoll, Folgen
 nur längerfristig feststellbar
 
-K Eigenständige Fach- bzw. 1: Geringe oder nicht spezielle Verantwortung
-Projektverantwortung
-2: Mittel, im Berufsrahmen Chef vorhanden
-(auch als Korrektiv)
+K Eigenständige Fach1: Geringe oder nicht spezielle Verantwortung
+bzw. Projektverantwor- 2: Mittel, im Berufsrahmen Chef vorhanden
+tung (auch als Korrektiv)
 3: Hoch, repräsentiert Fachgebiet
 4: Sehr hoch, steht für Fachgebiet «gerade»
 
@@ -455,7 +481,7 @@ Jahr
 
 19
 
-3 470.–
+3 510.–
 
 2,5%
 
@@ -465,7 +491,7 @@ Jahr
 
 1,5%
 
-5 552.–
+5 616.–
 
 2
 
@@ -473,7 +499,7 @@ Jahr
 
 19
 
-3 820.–
+3 860.–
 
 2,5%
 
@@ -483,7 +509,7 @@ Jahr
 
 1,5%
 
-6 112.–
+6 176.–
 
 3
 
@@ -491,7 +517,7 @@ Jahr
 
 20
 
-4 200.–
+4 240.–
 
 3,0%
 
@@ -501,7 +527,7 @@ Jahr
 
 1,0%
 
-6 720.–
+6 784.–
 
 4
 
@@ -509,7 +535,7 @@ Jahr
 
 22
 
-4 620.–
+4 670.–
 
 3,0%
 
@@ -519,7 +545,7 @@ Jahr
 
 1,0%
 
-7 392.–
+7 472.–
 
 5
 
@@ -617,7 +643,7 @@ Jahr
 
 28
 
-8 400.–
+8 480.–
 
 4,0%
 
@@ -627,7 +653,7 @@ Jahr
 
 0,0%
 
-13 440.–
+13 568.–
 
 11
 
@@ -635,7 +661,7 @@ Jahr
 
 28
 
-9 000.–
+9 180.–
 
 4,0%
 
@@ -645,7 +671,7 @@ Jahr
 
 0,0%
 
-14 400.–
+14 688.–
 
 12
 
@@ -653,7 +679,7 @@ Jahr
 
 28
 
-9 900.–
+10 090.–
 
 4,0%
 
@@ -663,7 +689,7 @@ Jahr
 
 0,0%
 
-15 840.–
+16 144.–
 
 Anhang C:14
 Beispiel Lohnentwicklungsmatrix
@@ -822,10 +848,11 @@ LB XXV, 94; geändert durch Nachtrag vom 2. November 1999, in Kraft seit 1. Janu
 1. Januar 2007 (ABl 2006, 1319), Nachtrag vom 11. September 2007, in Kraft seit
 1. Januar 2008 (ABl 2007, 1540), die Ausführungsbestimmungen über Anpassungen
 im Lohnsystem des Staatspersonals und der Lehrpersonen vom 9. September 2008, in
-Kraft seit 1. Januar 2009 (ABl 2008, 1503), und die Ausführungsbestimmungen über
-die Anpassung des Verordnungsrechts des Regierungsrats zur Umsetzung der
+Kraft seit 1. Januar 2009 (ABl 2008, 1503), die Ausführungsbestimmungen über die
+Anpassung des Verordnungsrechts des Regierungsrats zur Umsetzung der
 Rechtsweggarantie sowie der Bundesrechtspflege vom 25. November 2008, in Kraft
-seit 1. Januar 2009 (ABl 2008, 1996)
+seit 1. Januar 2009 (ABl 2008, 1996), und Nachtrag vom 15. September 2009, in Kraft
+seit 1. Januar 2010 (ABl 2009, 1588)
 GDB 141.11
 Fassung gemäss Nachtrag vom 18. März 2003
 Satz 2 aufgehoben durch AB über Anpassungen im Lohnsystem des Staatspersonals
@@ -840,8 +867,7 @@ Geändert durch Nachtrag vom 2. November 1999
 Geändert durch die AB zur Umsetzung der Rechtsweggarantie sowie der
 Bundesrechtspflege (Ziff. I. 2.)
 GDB 130.1
-Fassung von Anhang B gemäss AB über Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 9. September 2008
+Fassung von Anhang B gemäss Nachtrag vom 15. September 2009
 
 AB über die Stellenbewertung und Entlöhnung
 
