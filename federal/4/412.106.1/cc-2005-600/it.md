@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP)"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20080701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formazione professionale
 412.106.1
 
 (Ordinanza IUFFP)
-del 14 settembre 2005 (Stato 1° luglio 2008)
+del 14 settembre 2005 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 della legge federale del 13 dicembre 20021
@@ -114,10 +114,10 @@ Ciclo di studio master
 1 L’Istituto universitario offre cicli di studio con master per studenti con titolo uni-
 
 versitario.
-2 Il ciclo di studio con master comprende da 90 a 120 punti di credito conformemen-
+2 Il ciclo di studio con master comprende da 90 a 120 punti di credito conforme-
 
-te alle Direttive di Bologna del 4 dicembre 20033. Il diploma dà diritto al seguente
-titolo protetto: «master of science in formazione professionale».
+mente alle Direttive di Bologna del 4 dicembre 20033. Il diploma dà diritto al
+seguente titolo protetto: «master of science in formazione professionale».
 3 L’Istituto universitario provvede all’accreditamento del ciclo di studio master.
 
 Art. 8
@@ -165,20 +165,29 @@ c.
 
 l’organo di revisione.
 
-2 Il Consiglio federale nomina detti organi. Esso può revocarne la nomina per ragio-
+2 L’autorità di nomina può, per ragioni gravi, revocare in qualsiasi momento un
 
-ni gravi.
-Art. 11
+organo o singoli membri.4
+Art. 115
 
 Consiglio dello IUFFP
 
-1 Il Consiglio dello IUFFP si compone di nove membri. Essi sono nominati per
+1 Il Consiglio dello IUFFP si compone di nove membri competenti.
+2 Il Consiglio federale nomina i membri per un mandato di quattro anni. Il mandato
 
-quattro anni. È possibile il rinnovo della nomina.
-2 All’atto della nomina il Consiglio federale fissa la retribuzione di base nonché le
+può essere rinnovato due volte.
+3 Il Consiglio federale nomina il presidente e il vicepresidente.
+4 Il Consiglio dello IUFFP tutela gli interessi dell’Istituto universitario. I membri si
 
-indennità giornaliere e le spese. Esso nomina il presidente e il vicepresidente.
-3 Il Consiglio dello IUFFP:
+ricusano se essi stessi o una persona a loro vicina hanno un interesse personale a una
+decisione. In caso di conflitti d’interesse permanenti si dimettono dalla loro carica.
+5 All’atto della nomina dei membri il Consiglio federale fissa la retribuzione di base
+
+nonché le indennità giornaliere e le indennità per spese.
+6 Il Consiglio dello IUFFP:
+
+4
+5
 
 a.
 
@@ -192,33 +201,20 @@ dell’economia (Dipartimento) e delle autorità della Confederazione;
 
 c.
 
-allestisce il mandato di prestazioni e il rapporto sull’adempimento di tale
-mandato da presentare al Dipartimento;
+definisce gli obiettivi strategici, allestisce il rapporto annuale sul raggiungimento degli obiettivi strategici e redige il rendiconto annuale;
 
 d.
-
-stabilisce il mansionario, il piano finanziario e il preventivo dell’Istituto universitario;
-
-e.
 
 redige il rendiconto annuale e il rapporto di gestione e li pubblica dopo
 approvazione del Consiglio federale;
 
-f.
+e
 
 emana il regolamento interno;
-
-g.
-
-disciplina in un regolamento l’organizzazione dell’Istituto universitario nonché la composizione e i compiti della direzione dell’Istituto;
-
-h.
-
-emana le disposizioni d’esecuzione sulla contabilità, fatta salva l’approvazione del Consiglio federale;
-
-i.
-
-propone al Consiglio federale la nomina del direttore;
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
 
 3
 
@@ -226,18 +222,30 @@ propone al Consiglio federale la nomina del direttore;
 
 Istruzione speciale
 
-j.
+f.
+
+disciplina in un regolamento l’organizzazione dell’Istituto universitario nonché la composizione e i compiti della direzione dell’Istituto;
+
+g.
+
+emana le disposizioni d’esecuzione sulla contabilità, fatta salva l’approvazione del Consiglio federale;
+
+h.
+
+nomina il direttore, fatta salva l’approvazione del Consiglio federale;
+
+i.
 
 nomina gli altri membri della direzione dell’Istituto universitario su proposta
 del direttore;
 
-k.
+j.
 
 adempie altri compiti conformemente al regolamento interno.
 
-4 Per il resto il Consiglio dello IUFFP adempie i compiti di cui agli articoli 9, 15, 16,
+7 Per il rimanente il Consiglio dello IUFFT adempie i compiti di cui agli articoli 9,
 
-18a, 21, 26, 33 e 34.4
+15, 16, 18a, 21, 26, 33 e 34.
 Art. 12
 
 Direttore
@@ -245,6 +253,9 @@ Direttore
 1 Il direttore è sottoposto al Consiglio dello IUFFP e partecipa alle riunioni di
 
 quest’ultimo con voto consultivo.
+1bis Il direttore tutela gli interessi dell’Istituto universitario. Si ricusa se se egli stesso
+
+o una persona a lui vicina ha un interesse personale a una decisione.6
 2 Il direttore:
 
 a.
@@ -259,15 +270,42 @@ IUFFP.
 3 Rientrano nella sfera di competenza del direttore tutti i compiti che non sono
 affidati a un altro organo.
 
-Art. 13
+Art. 137
 
 Organo di revisione
 
-1 L’organo di revisione verifica la tenuta dei conti e il rendiconto annuale.
-2 Verifica che il sistema interno di controllo sia funzionante.
-3 Presenta al Consiglio dello IUFFP e al Consiglio federale un rapporto sul risultato
+1 Il Consiglio federale nomina l’organo di revisione. Può revocarlo.
+2 L’organo di revisione presenta al Consiglio dello IUFFP e al Consiglio federale un
 
-delle verifiche.
+rapporto sul risultato delle sue verifiche.
+3 Il Consiglio federale può incaricare l’organo di revisione di accertare determinati
+
+fatti.
+4 Per il rimanente si applicano per analogia:
+
+6
+7
+
+4
+
+a.
+
+per quanto riguarda i compiti dell’organo di revisione e la sua indipendenza,
+le disposizioni del diritto in materia di società anonime relative alla revisione
+ordinaria;
+
+b.
+
+per quanto riguarda i requisiti degli organi di revisione, le disposizioni del
+diritto in materia di società anonime previste per le società con azioni quotate in borsa.
+
+Introdotto dal n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5933).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
+
+Ordinanza IUFFP
+
+412.106.1
 
 Capitolo 4: Membri dell’Istituto universitario e relative attività
 Sezione 1: Disposizioni generali
@@ -276,11 +314,6 @@ Art. 14
 Membri dell’Istituto universitario
 
 Sono membri dell’Istituto universitario:
-
-4
-
-4
-
 a.
 
 i membri della direzione dell’Istituto universitario;
@@ -305,14 +338,7 @@ f.
 
 gli studenti.
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
-della cassa di previdenza della Confederazione (RS 172.220.141).
-
-Ordinanza IUFFP
-
 Art. 15
-
-412.106.1
 
 Assemblea universitaria
 
@@ -332,7 +358,7 @@ Rapporti di lavoro e di mandato
 
 a.
 
-dalla legge del 24 marzo 20005 sul personale federale (LPers) e
+dalla legge del 24 marzo 20008 sul personale federale (LPers) e
 
 b.
 
@@ -344,10 +370,23 @@ d’esecuzione della LPers applicabili al personale dell’Amministrazione feder
 
 concernenti il rapporto di lavoro nel quadro della LPers e della presente ordinanza
 con riserva dell’approvazione del Consiglio federale.
-3 Il Consiglio dello IUFFP è l’organo competente ai sensi dell’articolo 2 dell’ordinanza del 3 luglio 20016 sul personale federale (OPers). È pure competente per tutte
+3 Il Consiglio dello IUFFP è l’organo competente ai sensi dell’articolo 2 dell’ordinanza del 3 luglio 20019 sul personale federale (OPers). È pure competente per tutte
 le decisioni concernenti la valutazione di funzioni e la classificazione secondo gli
 articoli da 52 a 54 OPers nonché per il disciplinamento del rimborso delle spese di
 cui all’articolo 72 OPers.
+
+8
+9
+
+RS 172.220.1
+RS 172.220.111.3
+
+5
+
+412.106.1
+
+Istruzione speciale
+
 4 In mancanza di altri accordi, con gli incaricati di corsi sussiste un rapporto di
 
 mandato.
@@ -357,32 +396,13 @@ Mobilità del personale scientifico
 
 L’Istituto universitario promuove la mobilità del personale scientifico mediante
 un’adeguata politica del personale e degli stipendi.
-Art. 187
+Art. 1810
 
 Previdenza professionale
 
 Le persone che hanno un rapporto di lavoro con l’Istituto universitario sono assicurate presso la Cassa pensioni PUBLICA della Confederazione secondo la legislazione in materia. L’Istituto universitario è datore di lavoro ai sensi dell’articolo 32b
-capoverso 2 LPers8.
-
-5
-6
-7
-
-8
-
-RS 172.220.1
-RS 172.220.111.3
-Nuovo testo giusta il n. II 6 dell’O del 21 mag. 2008 concernente modifiche del diritto
-federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
-1° lug. 2008 (RU 2008 2181).
-RS 172.220.1
-
-5
-
-412.106.1
-Art. 18a9
-
-Istruzione speciale
+capoverso 2 LPers11.
+Art. 18a12
 
 Organo paritetico della cassa di previdenza
 
@@ -414,6 +434,23 @@ categorie di opere.
 
 pano in maniera adeguata all’eventuale utile realizzato con lo sfruttamento di tali
 beni.
+10
+
+11
+12
+
+6
+
+Nuovo testo giusta il n. II 6 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
+RS 172.220.1
+Introdotto dal n. 4 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+
+Ordinanza IUFFP
+
+412.106.1
 
 Sezione 2: Corpo docente
 Art. 20
@@ -434,18 +471,6 @@ Attività esterne all’Istituto universitario
 
 sionale esterna a nome proprio, per proprio conto e sulla propria responsabilità,
 segnatamente come periti.
-
-9
-
-6
-
-Introdotto dal n. 4 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RS 172.220.141).
-
-Ordinanza IUFFP
-
-412.106.1
-
 2 Se il direttore lo richiede, per le attività di cui al capoverso 1 i docenti devono
 
 ottenere l’autorizzazione del Consiglio dello IUFFP. L’autorizzazione è concessa se
@@ -474,64 +499,120 @@ Art. 23
 a sostegno dei docenti. Essi contribuiscono allo svolgimento di servizi generali.
 2 Essi hanno un titolo riconosciuto di una scuola universitaria.
 
-Capitolo 5: Tutela degli interessi federali
-Art. 24
-
-Vigilanza
-
-1 L’Istituto universitario è sottoposto alla vigilanza del Consiglio federale.
-2 Restano salve le competenze legali del Controllo federale delle finanze e l’alta
-
-vigilanza del Parlamento.
-Art. 25
-
-Mandato di prestazioni
-
-1 Il
-
-Consiglio federale impartisce un mandato di prestazioni al Consiglio dello
-IUFFP.
-
-2 Il mandato di prestazioni determina gli obiettivi strategici che l’Istituto universi-
-
-tario deve perseguire mediante le sue prestazioni e attraverso la gestione, in considerazione delle condizioni quadro della politica di formazione. Esso stabilisce i metodi
-e i criteri in base ai quali verificare il raggiungimento degli obiettivi.
-3 Esso è conforme al limite di spesa della Confederazione tanto nei tempi quanto nei
-
-contenuti.
 7
 
 412.106.1
 
 Istruzione speciale
 
-4 Il Dipartimento consulta la Commissione federale della formazione professionale
+Capitolo 5: Tutela degli interessi federali
+Art. 2413
 
-per quanto concerne gli obiettivi determinanti per le prestazioni.
-Art. 26
+Vigilanza
+
+1 L’Istituto universitario è sottoposto alla vigilanza del Consiglio federale. Comu-
+
+nica con il Consiglio federale per il tramite del Dipartimento.
+2 Il Consiglio federale esercita la sua funzione di vigilanza e controllo in particolare
+
+tramite:
+a.
+
+la nomina dei membri del Consiglio dello IUFFP e del suo presidente;
+
+b.
+
+l’approvazione della nomina del direttore;
+
+c.
+
+la nomina dell’organo di revisione;
+
+d.
+
+l’approvazione del rapporto di gestione e del rendiconto annuale;
+
+e.
+
+la verifica annuale riguardo al raggiungimento degli obiettivi strategici;
+
+f.
+
+lo sgravio del Consiglio dello IUFFP.
+
+Art. 2514
+
+Obiettivi strategici
+
+1 Il Consiglio federale prescrive al Consiglio dello IUFFP gli obiettivi strategici che
+
+l’Istituto universitario deve perseguire mediante le sue prestazioni e attraverso la
+gestione, in considerazione delle condizioni quadro della politica di formazione.
+Questi obiettivi stabiliscono i metodi e i criteri in base ai quali verificare il raggiungimento degli obiettivi.
+2 Gli obiettivi strategici sono conformi al limite di spesa della Confederazione tanto
+nei tempi quanto nei contenuti.
+
+Art. 2615
 
 Resoconto
 
-1 Il
+1 Entro sei mesi dalla fine dell’anno d’esercizio, il Consiglio dello IUFFP sottopone
 
-Consiglio dello IUFFP informa il Consiglio federale sull’adempimento del
-mandato di prestazioni durante l’esercizio trascorso. La Commissione federale della
-formazione professionale ne prende atto.
+al Consiglio federale i seguenti documenti:
 
-2 Nell’ultimo anno del periodo di prestazione, il Consiglio dello IUFFP redige un
+13
+14
+15
 
-rapporto sul raggiungimento degli obiettivi da presentare al Consiglio federale in
-vista del rinnovo del mandato di prestazioni.
-3 La
+8
 
-Commissione federale della formazione professionale redige un parere
+a.
+
+il suo rapporto intermedio sul raggiungimento degli obiettivi strategici;
+
+b.
+
+il suo rapporto di gestione;
+
+c.
+
+il rapporto di verifica dell’organo di revisione;
+
+d.
+
+il rapporto del Controllo federale delle finanze, nella misura in cui esso
+abbia effettuato una revisione presso l’Istituto universitario durante l’anno
+d’esercizio.
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
+
+Ordinanza IUFFP
+
+412.106.1
+
+2 Il rapporto di gestione è redatto conformemente agli articoli 662–670 CO16, il
+rapporto di revisione conformemente all’articolo 728b CO.
+3 Nell’ultimo
+
+anno del periodo di prestazione, il Consiglio dello IUFFP redige
+inoltre un rapporto esaustivo sul raggiungimento degli obiettivi strategici da presentare al Consiglio federale in vista del rinnovo degli obiettivi strategici.
+
+4 Il
+
+Dipartimento trasmette detti documenti e detti rapporti alla Commissione
+federale della formazione professionale per conoscenza. Questa redige un parere
 all’attenzione del Consiglio federale.
 Art. 27
 
 Dati statistici
 
 L’Istituto universitario fornisce al Dipartimento o ai servizi designati dal medesimo
-tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 199210
+tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 199217
 sulla statistica federale.
 Art. 28
 
@@ -573,24 +654,25 @@ donazioni.
 
 versitario di adempiere il suo mandato di prestazioni. Nel determinarne l’entità si
 tiene conto in modo adeguato delle possibilità di autofinanziamento.
-
-10
-
-8
-
-RS 431.01
-
-Ordinanza IUFFP
-
-412.106.1
-
 3 Il Consiglio federale propone al Parlamento un limite di spesa per la durata del
 
 mandato di prestazioni.
 4 L’Istituto universitario si impegna attivamente per l’ottenimento di entrate e di
 
 mezzi di terzi.
+
+16
+17
+
+RS 220
+RS 431.01
+
+9
+
+412.106.1
 Art. 30
+
+Istruzione speciale
 
 Tesoreria
 
@@ -599,9 +681,10 @@ Tesoreria
 garantirne la solvibilità nel quadro dell’adempimento dei suoi compiti, la
 Confederazione concede all’Istituto universitario prestiti a interessi di mercato.
 
-2 L’Istituto universitario investe le eccedenze a interessi di mercato presso la Con-
+2 L’Istituto universitario investe le eccedenze presso la Confederazione. Il denaro
 
-federazione.
+che non proviene dal contributo finanziario della Confederazione viene retribuito ai
+tassi d’interesse abituali sul mercato.18
 3 I particolari sono disciplinati in un accordo tra l’Istituto universitario e l’Ammi-
 
 nistrazione federale delle finanze.
@@ -615,21 +698,21 @@ situazione patrimoniale, finanziaria e di reddito.
 2 Essa segue i principi generali dell’importanza, della comprensibilità, della conti-
 
 nuità e dell’espressione al lordo e si basa sugli standard per la compilazione dei
-conti menzionati nella legge federale del 6 ottobre 198911 sulle finanze della Confederazione.
-Art. 32
+conti menzionati nella legge federale del 6 ottobre 198919 sulle finanze della Confederazione.
+Art. 3220
 
-Riserve
+Utile e riserve
 
-1 Un eventuale utile conseguito dall’Istituto universitario è impiegato per costituire
+1 Il Consiglio federale decide di anno in anno, nell’ambito dell’approvazione del
 
-riserve.
-2 Le riserve vengono utilizzate per compensare perdite e per finanziare progetti e
+consuntivo, riguardo all’impiego di un eventuale utile.
+2 Il Consiglio federale può assegnare gli utili alle riserve.
+3 Le riserve vengono utilizzate per compensare perdite e per finanziare progetti e
 
 investimenti programmati.
-3 Se, durante il periodo di validità del limite di spesa, le riserve superano un livello
+4 Se, durante il periodo di validità del limite di spesa, le riserve superano un livello
 
-appropriato per l’Istituto universitario oppure se viene meno la necessità di finanziare progetti e investimenti programmati, le riserve vengono tenute in considerazione
-nella determinazione del contributo finanziario della Confederazione.
+appropriato per l’Istituto universitario oppure se viene meno la necessità di finanziare progetti e investimenti programmati, le riserve vengono tenute in considerazione nella determinazione del contributo finanziario della Confederazione.
 Art. 33
 
 Emolumenti
@@ -639,18 +722,25 @@ Emolumenti
 
 offerte di formazione e di perfezionamento:
 
-11
+18
+19
 
+20
+
+10
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
 Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5933).
 
-9
+Ordinanza IUFFP
 
 412.106.1
-
-Istruzione speciale
 
 a.
 
@@ -675,7 +765,7 @@ cicli di formazione di cui agli articoli 6 e 8.
 
 4 In tutti gli altri casi si applicano le disposizioni dell’ordinanza generale dell’8
 
-settembre 200412 sugli emolumenti (OgeEm).
+settembre 200421 sugli emolumenti (OgeEm).
 
 Capitolo 7: Diritto disciplinare
 Art. 34
@@ -717,15 +807,15 @@ difendersi, da solo o con l’ausilio di un rappresentante.
 
 debitamente motivata, con l’indicazione dei rimedi giuridici.
 
-12
-
-10
+21
 
 RS 172.041.1
 
-Ordinanza IUFFP
+11
 
 412.106.1
+
+Istruzione speciale
 
 Capitolo 8: Disposizioni finali
 Sezione 1: Abrogazione e modifica del diritto vigente
@@ -733,7 +823,7 @@ Art. 35
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 settembre 198313 concernente l’Istituto pedagogico svizzero di
+L’ordinanza del 7 settembre 198322 concernente l’Istituto pedagogico svizzero di
 formazione professionale è abrogata.
 Art. 36
 
@@ -790,16 +880,17 @@ Riqualificazione del personale
 assunzione di cui all’articolo 22 della presente ordinanza recupera le qualifiche
 mancanti entro cinque anni dopo il passaggio.
 2 Il Consiglio dello IUFFP stabilisce le modalità di riqualificazione.
-13
+22
+
+12
 
 [RU 1983 1251, 1993 879 all. 3 n. 6, 1998 1822 art. 24 cpv. 1 lett. b, 2001 979]
 
-11
+Ordinanza IUFFP
 
-412.106.1
 Art. 40
 
-Istruzione speciale
+412.106.1
 
 Passaggio dei cicli di formazione
 
@@ -827,39 +918,34 @@ degli organi dell’Istituto universitario ai sensi del capoverso 3.
 universitario sono incaricati e abilitati a compiere i preparativi necessari al fine della
 costituzione dell’Istituto universitario.
 
-12
-
-Ordinanza IUFFP
+13
 
 412.106.1
+
+Istruzione speciale
+
 Allegato
 (art. 36)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 14 giugno 199914 sull’organizzazione del
+1. Ordinanza del 14 giugno 199923 sull’organizzazione del
 Dipartimento federale dell’economia
 Art. 6 cpv. 4
 …
 Art. 15a
 …
 
-2. Ordinanza quadro del 20 dicembre 200015 relativa alla legge
+2. Ordinanza quadro del 20 dicembre 200024 relativa alla legge
 sul personale federale
 Art. 2 cpv. 4
 …
 
+23
+24
+
 14
-15
 
 RS 172.216.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 172.220.11. La modifica qui appresso é inserita nell’O menzionata.
-
-13
-
-412.106.1
-
-14
-
-Istruzione speciale
