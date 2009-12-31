@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109342/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -652,11 +652,10 @@ Bern, 18. Oktober 2000
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 17. 12. 2008]
-Für das Steuerjahr 2009 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
-Tabelle: [Die Tabelle enthält pro memoria noch immer die gültigen Zinssätze der früheren Steuerjahre 1997 bis
-2008]
-
+Anhang I [Fassung vom 2. 12. 2009]
+Für das Steuerjahr 2010 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
+Tabelle [Die Tabelle enthält pro memoria die noch immer gültigen Zinssätze der früheren Steuerjahre 1997 bis
+2009]:
 Steuerjahr
 
 Verzugs- und
@@ -664,39 +663,34 @@ Vergütungszinssatz
 
 Steuerjahr
 
-2009
-
-3,5
-
-2002 []
-
 Verzugs- und
 Vergütungszinssatz
+
+2010
+
+3,25
+
+2003 [Verordnung
+
+3,50
+
+vom 27. November
+2002 über Verzugsund Vergütungszins bei
+den direkten Steuern
+für das Steuerjahr
+2003]
+
+2009 [Änderung des
+
+3,50
+
+Anhangs der
+Bezugsverordnung vom
+17.12.2008]
 
 2008 [Änderung des
 
-4
-
-Anhangs der
-Bezugsverordnung vom
-12.12.2007]
-
-2007 [Änderung des
-
-3,75
-
-19.12.2001 für das
-Steuerjahr 2002]
-
-3,5
-
-Anhangs der
-Bezugsverordnung vom
-29.11.2006]
-
-2006
-
-2002 [RRB vom
+4,00
 
 2001 [RRB vom
 
@@ -705,51 +699,60 @@ Bezugsverordnung vom
 20.12.2000 für das
 Steuerjahr 2001]
 
-3,25
+3,50
+
+Anhangs der
+Bezugsverordnung vom
+29.11.2006]
+
+2006
+
+3,75
+
+19.12.2001 für das
+Steuerjahr 2002]
+
+Anhangs der
+Bezugsverordnung vom
+12.12.2007]
+
+2007 [Änderung des
+
+2002 [RRB vom
 
 2000 [RRB vom
 
-4
+4,00
 
 14.12.1999 für das
 Steuerjahr 2000]
 
-2005 [Änderung
+3,25
+
+1999 [RRB vom
+
+4,00
+
+20.12.1998 für das
+Steuerjahr 1999]
+
+2005
+
+3,25
+
+1998 [RRB vom
+
+4,00
+
+22.10.1997 für das
+Steuerjahr 1998]
+
+2004 [Änderung der
 
 3,25
 
 Bezugsverordnung vom
 29. Oktober 2003]
-
-2004 [Änderung
-
-4
-
-20.12.1998 für das
-Steuerjahr 1999]
-
-3,25
-
-Bezugsverordnung vom
-29.10.2003]
-
-2003 [Verordnung vom
-
-1999 [RRB vom
-
-1998 [RRB vom
-
-4
-
-22.10.1997 für das
-Steuerjahr 1998]
-
-3,5
-
-27.11.2002 über Verzugsund Vergütungszins bei
-den direkten Steuern
-(BSG 661.738.2) für das
-Steuerjahr 2003]
 
 Anhang II
 18.10.2000 V
@@ -771,9 +774,11 @@ BAG 08–30, in Kraft am 1. 1. 2008
 BAG 08–122, in Kraft am 1. 1. 2009
 17.12.2008 V
 BAG 09–4, in Kraft am 1. 1. 2009
+2.12.2009 V
+BAG 10–2, in Kraft am 1. 1. 2010
 
 1997 [RRB vom
 13.11.1996 für das
 Steuerjahr 1997]
 
-4,5
+4,50
