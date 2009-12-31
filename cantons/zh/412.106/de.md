@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/412.106-059.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/412.106-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -78,7 +78,7 @@ Sind Primar- und Oberstufenschulgemeinden getrennt, trägt die Oberstufenschulge
 - a. Personalkosten,
 - b. weitere Betriebskosten, die für die Sonderschulung notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
 
-<sup>2</sup> Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur so weit vergütet, als die Besoldungen gemäss Lehrerpersonalverordnung[^4] und Personalverordnung[^5] für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
+<sup>2</sup> Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung[^4] und Personalverordnung[^5] für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
 
 <sup>3</sup> Die Bildungsdirektion erlässt Richtlinien zur Berechnung der beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
 
@@ -143,12 +143,14 @@ Die kalkulierten beitragsberechtigten Bruttotageskosten berechnen sich aus dem k
 
 Die Bildungsdirektion legt für jedes Angebot den zur Umsetzung des bewilligten Rahmenkonzeptes erforderlichen Personal-, Liegenschaften- und Sachaufwand einschliesslich Fremdkapitalkosten fest. Aus diesem Betrag, abzüglich der anrechenbaren Erträge und Aufwandminderungen, ergibt sich der kalkulierte anrechenbare Nettoaufwand.
 
-###### § 18 c. Sollauslastung
+###### § 18[^6] c. Sollauslastung
 
-Die Sollauslastung beträgt:
+<sup>1</sup> Die Sollauslastung beträgt:
 
-- a. 90% in Sonderschulheimen im Behindertenbereich,
-- b. 85% in allen anderen Schulheimen.
+- a. 95% in Sonderschulheimen im Behindertenbereich,
+- b. 90% in allen anderen Schulheimen.
+
+<sup>2</sup> Das Volksschulamt kann in besonderen Fällen die Sollauslastung um höchstens 5% verringern.
 
 ###### § 19 Abgeltung der durch das Schulheim erbrachten Leistungen
 
@@ -221,5 +223,6 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^1]: OS 62, 550; Begründung siehe ABl 2007, 2280.
 [^2]: LS 412.100.
 [^3]: LS 412.105.
-[^4]: LS 412.311.
+[^4]: LS 412.311; heute: Lehrpersonalverordnung.
 [^5]: LS 177.11.
+[^6]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In Kraft seit 1. Januar 2010.
