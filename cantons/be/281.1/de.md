@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/120124/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21750"
 format: "pdf"
 ---
@@ -21,42 +21,40 @@ in Ausführung der Artikel 1, 2 Absatz 5, 3, 13 Absatz 1, 20a Absatz 3, 23 und 2
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Organisation der Betreibungs- und Konkursämter
-Art. 1
+Art. 1 [Fassung vom 28. 3. 2006]
 Betreibungs- und Konkursregionen
-Der Kanton wird für die Durchführung der Schuldbetreibung und der Konkurse in die folgenden Regionen
-aufgeteilt:
+Die Regionen für die Durchführung der Schuldbetreibung und der Konkurse entsprechen den
+Verwaltungsregionen des Kantons:
 a
 
-Berner Jura-Seeland, umfassend die Amtsbezirke Aarberg, Biel, Büren, Courtelary, Erlach,
-Moutier, La Neuveville und Nidau,
+Berner Jura,
 
 b
 
-Emmental-Oberaargau, umfassend die Amtsbezirke Aarwangen, Burgdorf, Fraubrunnen, Signau,
-Trachselwald und Wangen,
+Seeland,
 
 c
 
-Bern-Mittelland, umfassend die Amtsbezirke Bern, Konolfingen, Laupen, Schwarzenburg und
-Seftigen,
+Oberaargau-Emmental [Richtig: Emmental-Oberaargau],
 
 d
 
-Berner Oberland, umfassend die Amtsbezirke Frutigen, Interlaken, Niedersimmental, Oberhasli,
-Obersimmental, Saanen und Thun.
+Bern-Mittelland,
+
+e
+
+Oberland.
 
 Art. 2
 Sitz
-1 Die Betreibungs- und Konkursämter haben ihren Sitz in Biel, Aarwangen, Bern und Interlaken. [Fassung
+1 Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Sitz der Betreibungs- und Konkursämter.
 
-vom 19. 3. 1996]
-2 Zur Durchführung der Betreibungen und Konkurse unterhalten die Betreibungs- und Konkursämter in
+[Fassung vom 28. 3. 2006]
+2 Zur Durchführung der Betreibungen und Konkurse können die Betreibungs- und Konkursämter
 
-jedem Amtsbezirk ihrer Region eine Dienststelle. Über Ausnahmen beschliesst der Regierungsrat.
-[Fassung vom 20. 11. 2002]
-3 Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Standort der Dienststellen. [Fassung vom 20.
-
-11. 2002]
+Dienststellen unterhalten. Die Justiz-, Gemeinde- und Kirchendirektion bestimmt die Standorte der
+Dienststellen. [Fassung vom 28. 3. 2006]
+3 ... [Aufgehoben am 28. 3. 2006]
 4 Ordnet die kantonale Aufsichtsbehörde oder ein Betreibungs- und Konkursamt nichts anderes an, sind
 
 alle Begehren, Anfragen und Korrespondenzen an die gemäss Artikel 46ff. SchKG [SR 281.1] örtlich
@@ -67,86 +65,68 @@ Organisationsreglement
 
 ordnungsgemässe Durchführung der Betreibungen und Konkurse in der Region zweckmässigen Einsatz
 des Personals und der Mittel in einem Organisationsreglement fest.
-2 Die kantonale Aufsichtsbehörde genehmigt in Zusammenarbeit mit der Justiz-, Gemeinde- und
+2 Die Justiz-, Gemeinde- und Kirchendirektion genehmigt die regionalen Organisationsreglemente. Sie
 
-Kirchendirektion die regionalen Organisationsreglemente. Sie kann dabei ergänzende und abweichende
-Regelungen treffen.
+kann dabei ergänzende und abweichende Regelungen treffen. [Fassung vom 11. 6. 2009]
 Art. 4
 ... [Aufgehoben am 20. 11. 2002]
-
-Art. 5
+Art. 5 [Fassung vom 11. 6. 2009]
 Ernennung, Fähigkeitsausweis
-1 Die Betreibungs- und Konkursbeamtinnen und -beamten werden vom Regierungsrat auf Antrag der
+1 Die Betreibungs- und Konkursbeamtinnen und -beamten werden durch die Justiz-, Gemeinde- und
 
-Justiz-, Gemeinde- und Kirchendirektion ernannt.
-2 Als Betreibungs- und Konkursbeamtin oder -beamter ist ernennbar, wer über den entsprechenden
+Kirchendirektion ernannt. Ernennbar ist, wer über einen Fähigkeitsausweis verfügt.
+2 Der Regierungsrat regelt die Voraussetzungen zum Erlangen des Fähigkeitsausweises, insbesondere
 
-Fähigkeitsausweis verfügt.
-3 Der Regierungsrat regelt in einer Verordnung die Voraussetzungen zum Erlangen des
-
-Fähigkeitsausweises, insbesondere hinsichtlich Ausbildung, Prüfung und den allfälligen Verzicht auf eine
-solche.
-Art. 6
+hinsichtlich Ausbildung, Prüfung und den allfälligen Verzicht darauf, durch Verordnung.
+Art. 6 [Fassung vom 11. 6. 2009]
 Stellvertretung
-1 Die Justiz-, Gemeinde- und Kirchendirektion bestimmt für jede Betreibungs- und Konkursbeamtin und
-
+Die Justiz-, Gemeinde- und Kirchendirektion bestimmt für jede Betreibungs- und Konkursbeamtin und
 jeden Betreibungs- und Konkursbeamten eine Stellvertreterin oder einen Stellvertreter.
-2 Eine Vertretung von mehr als einer Woche ist der Justiz-, Gemeinde- und Kirchendirektion zu melden.
+Art. 7 [Fassung vom 11. 6. 2009]
+Vollzugshilfe
+1 Das Betreibungs- und Konkursamt besorgt durch seine Angestellten den Vollzug von Erkenntnissen auf
 
-Art. 7
-Betreibungsgehilfinnen und -gehilfen
-1 Der Regierungsrat teilt durch Verordnung die Betreibungs- und Konkursregionen in kleinere Kreise
+ein Tun, wenn es in einem richterlichen Erkenntnis dazu bestimmt wird. Es kann die Hilfe der zuständigen
+Behörden in Anspruch nehmen.
+2 Auf Antrag des Betreibungs- und Konkursamtes verfügt das anordnende Gericht insbesondere weitere
 
-(Weibelkreise) ein. Jedem Kreis wird eine Betreibungsgehilfin oder ein Betreibungsgehilfe zugeteilt.
-2 Die nebenamtlichen Betreibungsgehilfinnen und -gehilfen werden von der Justiz-, Gemeinde- und
+Kosten zulasten der Gesuchstellerin oder des Gesuchstellers, wenn bei der Vollstreckung Kosten
+entstehen, die im ersten, die Vollstreckung anordnenden Erkenntnis nicht bereits enthalten sind.
+Art. 8 [Fassung vom 11. 6. 2009]
+Verfahren in Haftungsfällen
+1 Haftungsansprüche gegen den Kanton (Art. 5 SchKG) sind nach den Bestimmungen des
 
-Kirchendirektion ernannt. Der Regierungsrat regelt ihre Besoldungs- und Anstellungsverhältnisse durch
-Verordnung.
-3 Die Betreibungsgehilfin beziehungsweise der Betreibungsgehilfe hat bei der Durchführung der
+Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]) geltend zu machen.
+2 Die Rückgriffsforderungen des Kantons gegenüber seinen Angestellten sowie gegenüber
 
-Schuldbetreibungen und Konkurse mitzuwirken, namentlich Betreibungsurkunden zuzustellen,
-Pfändungen und Arreste zu vollziehen, Retentionsverzeichnisse aufzunehmen und gepfändete oder
-inventarisierte Vermögensstücke zu verwalten sowie nach Weisung der Betreibungs- und Konkursbeamtin
-beziehungsweise des Betreibungs- und Konkursbeamten bei Inventuren und Versteigerungen mitzuhelfen.
-Art. 8
-Verfahren in Haftungsfällen [Fassung vom 19. 3. 1996]
-Haftungsansprüche gegen den Kanton sowie Rückgriffsforderungen des Kantons gegenüber den
-Verantwortlichen (Art. 5 SchKG [SR 281.1]) sind nach den Bestimmungen des Gesetzes vom 5. November
-1992 über das öffentliche Dienstrecht (Personalgesetz) [Aufgehoben durch Personalgesetz vom 16. 9. 2004;
-BSG 153.01] geltend zu machen.
+nebenamtlichen Betreibungsweibelinnen und Betreibungsweibeln richten sich nach dem Personalgesetz.
+3 Die Rückgriffsforderungen des Kantons gegenüber anderen im SchKG vorgesehenen Organen,
+
+insbesondere externen Sachwalterinnen und Sachwaltern, Liquidatorinnen und Liquidatoren und
+ausseramtlichen Konkursverwaltungen, richten sich nach dem Zivilrecht.
 Art. 9
 Sprache
-1 Die Betreibungsverfahren werden in der Sprache des Amtsbezirkes durchgeführt.
+1 Die Betreibungsverfahren werden in der Sprache der Verwaltungsregion [Fassung vom 28. 3. 2006]
+
+durchgeführt.
 2 Die Konkursverfahren werden in der Sprache durchgeführt, in welcher über die Konkurseröffnung
 
 entschieden worden ist.
 II. Aufsicht
-Art. 10
+Art. 10 [Fassung vom 11. 6. 2009]
 Kantonale Aufsichtsbehörde
-1 Das Obergericht bildet die einzige kantonale Aufsichtsbehörde, bestehend aus dem Präsidenten oder
+1 Das Obergericht bildet die einzige kantonale Aufsichtsbehörde. Diese besteht aus der Präsidentin oder
 
-der Präsidentin sowie zwei Mitgliedern (Art. 11 Ziff. 1 des Gesetzes vom 14. März 1995 über die
-Organisation der Gerichtsbehörden in Zivil- und Strafsachen [BSG 161.1]).
-2 Für den Ausstand und die Ablehnung der Mitglieder der kantonalen Aufsichtsbehörde sind die
+dem Präsidenten sowie zwei Mitgliedern und entscheidet über Beschwerden gemäss Artikel 17 SchKG.
+Zudem führt sie die Disziplinarverfahren.
+2 Die Justiz-, Gemeinde- und Kirchendirektion übt die Aufsicht über die administrative, organisatorische
 
-Bestimmungen von Artikel 10ff. des Gesetzes vom 7. Juli 1918 betreffend die Zivilprozessordnung für den
-Kanton Bern [BSG 271.1], ergänzend zu den bundesrechtlichen Bestimmungen (Art. 10 SchKG [SR
-281.1]), anwendbar. [Fassung vom 19. 3. 1996]
-3 Über die Ablehnung der kantonalen Aufsichtsbehörde in der Mehrheit oder Gesamtheit seiner Mitglieder
+und fachliche Führung der Betreibungs- und Konkursämter aus und legt mit ihnen
+Leistungsvereinbarungen fest.
+3 Der Regierungsrat regelt die Organisation der Betreibungs- und Konkursämter, die Aufsicht über diese
 
-entscheidet das Plenum des Obergerichts. Erachtet es die Ablehnung als begründet, bezeichnet es die zur
-
-Bildung der kantonalen Aufsichtsbehörde nötigen Richterinnen und Richter aus der Mitte der Mitglieder
-oder Ersatzmitglieder des Obergerichts.
-4 Die kantonale Aufsichtsbehörde kann die örtlich zuständige Gerichtspräsidentin beziehungsweise den
-
-örtlich zuständigen Gerichtspräsidenten mit Untersuchungshandlungen und Einigungsverhandlungen
-beauftragen.
-5 Die Inspektion der Betreibungs- und Konkursämter kann der Justiz-, Gemeinde- und Kirchendirektion
-
-übertragen werden. Die kantonale Aufsichtsbehörde kann durch die Justiz-, Gemeinde- und
-Kirchendirektion die administrative, organisatorische und fachliche Führung der Vorsteherinnen und
-Vorsteher der Betreibungs- und Konkursämter wahrnehmen lassen. [Fassung vom 20. 11. 2002]
+und deren Steuerung durch Verordnung. Er kann diese Befugnis der Justiz-, Gemeinde- und
+Kirchendirektion übertragen.
 Art. 11
 Beschwerden
 1 Beschwerden und Gesuche nach den Vorschriften des Bundesgesetzes sind der kantonalen
@@ -155,10 +135,12 @@ Aufsichtsbehörde schriftlich einzureichen.
 2 Erweist sich eine Beschwerde nicht als offensichtlich unzulässig oder unbegründet, holt sie die
 
 Stellungnahme des betroffenen Betreibungs- und Konkursamtes respektive der betroffenen Dienststelle
-ein. Der Entscheid erfolgt ohne Parteiverhandlung. [Fassung vom 19. 3. 1996]
-3 Im übrigen richtet sich das Beschwerdeverfahren nach den Artikeln 17 bis 21 SchKG [SR 281.1].
 
-[Eingefügt am 19. 3. 1996]
+ein. Der Entscheid erfolgt ohne Parteiverhandlung. [Fassung vom 19. 3. 1996]
+3 Im Übrigen richtet sich das Beschwerdeverfahren nach den Artikeln 17 bis 21 SchKG und den
+
+Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+[Fassung vom 11. 6. 2009]
 
 III. Gerichtliches Verfahren
 Art. 12
@@ -198,25 +180,9 @@ Entgegennahme von Barschaften und Wertsachen aus Betreibungs- und Konkursverfahr
 2 Das Nähere regelt ein Dekret des Grossen Rates.
 
 Art. 16
-Versteigerungen
-1 Die Versteigerungen werden von der Betreibungs- und Konkursbeamtin oder dem Betreibungs- und
-
-Konkursbeamten durchgeführt. Sie oder er bestimmt eine Betreibungsgehilfin oder einen
-Betreibungsgehilfen für den Ausruf.
-2 Die Betreibungs- und Konkursbeamtin oder der Betreibungs- und Konkursbeamte kann eine Angestellte
-
-oder einen Angestellten mit der Durchführung der Versteigerung betrauen. [Fassung vom 10. 3. 1997]
+... [Aufgehoben am 11. 6. 2009]
 Art. 17
-Steigerungsprotokoll
-1 Über jede Versteigerung ist ein Protokoll zu führen, in dem neben den Förmlichkeiten die Angebote und
-
-das Ergebnis festgehalten werden.
-2 Bei Versteigerungen von Beweglichkeiten ist nur das Angebot einzutragen, das den Zuschlag erhalten
-
-hat.
-3 Das Protokoll ist von den mitwirkenden Beamtinnen und Beamten sowie bei Versteigerungen von
-
-Grundstücken auch von den Personen, die sie ersteigert haben, zu unterzeichnen.
+... [Aufgehoben am 11. 6. 2009]
 Art. 18
 Meldung von Verlustscheinen
 Die Betreibungs- und Konkursämter melden der Anwaltskammer alle Verlustscheine, die gegen im Kanton
@@ -232,8 +198,8 @@ Beendigung eines Konkurses um höchstens sechs Monate verlängern.
 
 Art. 20
 Einsichtnahme
-Kollokationspläne, Inventare, Lastenverzeichnisse und dergleichen werden sowohl auf dem Betreibungsund Konkursamt als auch auf der Dienststelle desjenigen Amtsbezirkes aufgelegt, in dem sich der
-Betreibungs- oder Konkursort befindet.
+Kollokationspläne, Inventare, Lastenverzeichnisse und dergleichen werden sowohl auf dem Betreibungsund Konkursamt als auch auf der Dienststelle derjenigen Verwaltungsregion [Fassung vom 28. 3. 2006]
+aufgelegt, in der sich der Betreibungs- oder Konkursort befindet.
 V. Übergangs- und Schlussbestimmungen
 Art. 21
 Übergangsbestimmungen
@@ -255,7 +221,6 @@ Bern, 16. März 1995
 Im Namen des Grossen Rates
 Der Präsident: Marthaler
 Der Staatsschreiber: Nuspliger
-
 RRB Nr. 2348 vom 6. September 1995:
 Inkraftsetzung auf den 1. Januar 1997
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 25. Juni 1996
@@ -273,3 +238,9 @@ laufen begonnen haben, gilt das bisherige Recht.
 BAG 97–72, in Kraft am 27. 10. 1997
 20.11.2002 EG
 BAG 03–47, in Kraft am 1. 8. 2003
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97), [BAG 10–5], in Kraft am 1. 1. 2010

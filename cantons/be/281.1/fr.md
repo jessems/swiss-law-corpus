@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/120124/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21750"
 format: "pdf"
 ---
@@ -21,41 +21,40 @@ vu les articles premier, 2, 5e alinéa, 3, 13, 1er alinéa, 20a, 3e alinéa, 23 
 sur proposition du Conseil-exécutif
 arrête:
 I. Organisation des offices des poursuites et des faillites
-Article premier
+Art. 1 [Teneur du 28. 3. 2006]
 Régions de poursuite et d'administration des faillites
-Le canton est divisé en régions de poursuite et d'administration des faillites, qui sont les suivantes:
+Les régions de poursuite et d’administration des faillites correspondent aux régions administratives du
+canton:
 a
 
-Jura bernois - Seeland, comprenant les districts d'Aarberg, de Bienne, de Büren, de Cerlier, de
-Courtelary, de Moutier, de La Neuveville et de Nidau;
+Jura bernois,
 
 b
 
-Emmental - Haute-Argovie, comprenant les districts d'Aarwangen, de Berthoud, de Fraubrunnen,
-de Signau, de Trachselwald et de Wangen;
+Seeland,
 
 c
 
-Berne-Mittelland, comprenant les districts de Berne, de Konolfingen, de Laupen, de
-Schwarzenbourg et de Seftigen;
+Emmental et Haute-Argovie,
 
 d
 
-Oberland bernois, comprenant les districts du Bas-Simmental, de Frutigen, de Gessenay, du
-Haut-Simmental, d'Interlaken, de l'Oberhasli et de Thoune.
+Berne-Mittelland,
+
+e
+
+Oberland.
 
 Art. 2
 Siège
-1 Les offices des poursuites et des faillites ont leur siège à Bienne, Aarwangen, Berne et Interlaken.
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe le siège des
 
-[Teneur du 19. 3. 1996]
-2 Les offices des poursuites et des faillites se dotent d'une agence dans chacun des districts de leur
+offices des poursuites et des faillites. [Teneur du 28. 3. 2006]
+2 Les offices des poursuites et des faillites peuvent se doter d’agences en vue de l’exécution des
 
-région en vue de l'exécution des procédures de poursuite et de faillite. Le Conseil-exécutif décide des
-dérogations. [Teneur du 20. 11. 2002]
-3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques décide de
-
-l'emplacement des agences. [Teneur du 20. 11. 2002]
+procédures de poursuite et de faillite. La Direction de la justice, des affaires communales et des affaires
+ecclésiastiques fixe l’emplacement des agences. [Teneur du 28. 3. 2006]
+3 ... [Abrogé le 28. 3. 2006]
 4 Sauf prescription contraire de l'autorité cantonale de surveillance ou d'un office des poursuites et des
 
 faillites, les réquisitions, les questions et la correspondance doivent toujours être adressées à l'agence
@@ -66,83 +65,68 @@ Règlement d'organisation
 
 visant à assurer le bon déroulement des procédures de poursuite et de faillite dans sa région par
 l'utilisation appropriée des ressources humaines et des moyens financiers.
-2 L'autorité cantonale de surveillance approuve les règlements d'organisation régionaux en collaboration
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques approuve les
 
-avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques. Elle peut en
-modifier le contenu ou édicter elle-même des dispositions complémentaires.
+règlements d’organisation régionaux. Elle peut en modifier le contenu ou édicter elle-même des
+dispositions complémentaires. [Teneur du 11. 6. 2009]
 Art. 4
 ... [Abrogé le 20. 11. 2002]
-Art. 5
-
+Art. 5 [Teneur du 11. 6. 2009]
 Nomination, certificat de capacité
-1 Les préposés et préposées aux poursuites et faillites sont nommés par le Conseil-exécutif, sur
 
-proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-2 Toute personne titulaire du certificat de capacité en la matière est susceptible d'être nommée à la
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme les préposés
 
-fonction de préposé ou de préposée aux poursuites et faillites.
-3 Le Conseil-exécutif règle par voie d'ordonnance les conditions de l'obtention du certificat de capacité,
+et préposées aux poursuites et faillites. Toute personne titulaire du certificat de capacité en la matière est
+susceptible d’être nommée à cette fonction.
+2 Le Conseil-exécutif règle par voie d’ordonnance les conditions de l’obtention du certificat de capacité,
 
-notamment en ce qui concerne la formation, l'examen et l'éventuelle dispense de ce dernier.
-Art. 6
+notamment en ce qui concerne la formation, l’examen et l’éventuelle dispense de ce dernier.
+Art. 6 [Teneur du 11. 6. 2009]
 Suppléance
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques désigne un suppléant
-
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques désigne un suppléant
 ou une suppléante à chaque préposé ou préposée aux poursuites et faillites.
-2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est informée de toute
+Art. 7 [Teneur du 11. 6. 2009]
+Assistance à l’exécution [Teneur du 11. 6. 2009]
+1 L’office des poursuites et des faillites veille à l’exécution, par ses employés et employées, des décisions
 
-suppléance de plus d'une semaine.
-Art. 7
-Agents et agentes de poursuites
-1 Le Conseil-exécutif subdivise, par voie d'ordonnance, les régions de poursuite et d'administration des
+prescrivant une obligation de faire lorsqu’une décision judiciaire le prévoit. Il peut requérir l’assistance de
+l’autorité compétente.
+2 A la demande de l’office des poursuites et des faillites, le tribunal qui a statué met en particulier d’autres
 
-faillites en cercles. Chaque cercle est doté d'un agent ou d'une agente de poursuites.
-2 Les agents et agentes de poursuites à fonction accessoire sont nommés par la Direction de la justice,
-
-des affaires communales et des affaires ecclésiastiques. Le Conseil-exécutif règle leurs conditions
-d'engagement et leurs traitements par voie d'ordonnance.
-3 L'agent ou l'agente de poursuites collabore aux procédures de poursuite pour dettes et à l'administration
-
-des faillites, notamment en notifiant des actes de poursuite, en exécutant des saisies et des séquestres,
-en établissant des inventaires d'objets soumis au droit de rétention et en administrant des biens saisis ou
-inventoriés, ainsi qu'en apportant son concours lors d'inventaires et de ventes conformément aux
-instructions du préposé ou de la préposée aux poursuites et faillites.
-Art. 8 [Teneur du 19. 3. 1996]
+coûts à la charge du requérant ou de la requérante, par voie de décision, lorsque l’exécution entraîne des
+coûts non prévus dans la décision initiale.
+Art. 8 [Teneur du 11. 6. 2009]
 Procédure applicable en matière de responsabilité [Teneur du 19. 3. 1996]
-Les actions en dommages-intérêts contre le canton et l'action récursoire de ce dernier contre les
-personnes qui ont commis l'acte dommageable (art. 5 LP [RS 281.1]) sont régies par les dispositions de la
-loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel) [Abrogée par L du
-16. 9. 2004 sur le personnel (LPers); RSB 153.01].
+1 Les actions en dommages-intérêts contre le canton (art. 5 LP) sont régies par les dispositions de la loi
+
+du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01].
+2 L’action récursoire du canton contre ses employés et employées ainsi que contre les agents et agentes
+
+de poursuites à fonction accessoire est régie par la loi sur le personnel.
+3 L’action récursoire du canton contre d’autres organes prévus par la LP, en particulier les commissaires
+
+externes, les liquidateurs et liquidatrices et les administrations spéciales de la faillite, est régie par le droit
+civil.
 Art. 9
 Langue
-1 Les procédures de poursuite ont lieu dans la langue du district.
+1 Les procédures de poursuite ont lieu dans la langue de la région administrative [Teneur du 28. 3. 2006] .
 2 Les procédures de faillite se déroulent dans la langue dans laquelle la faillite a été ouverte.
 
 II. Surveillance
-Art. 10
+Art. 10 [Teneur du 11. 6. 2009]
 Autorité cantonale de surveillance
-1 La Cour suprême forme l'unique autorité cantonale de surveillance, qui se compose d'un président ou
+1 La Cour suprême forme l’unique autorité cantonale de surveillance, qui se compose d’un président ou
 
-d'une présidente et de deux membres (art. 11, ch. 1 de la loi du 14 mars 1995 sur l'organisation des
-juridictions civile et pénale [RSB 161.1]).
-2 En complément aux prescriptions fédérales (art. 10 LP [RS 281.1]), les dispositions des articles 10 ss du
+d’une présidente et de deux membres. Elle connaît des plaintes et des recours au sens de l’article 17 LP,
+et dirige les procédures disciplinaires.
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques surveille la conduite
 
-Code de procédure civile du canton de Berne du 7 juillet 1918 [RSB 271.1] s'appliquent à l'incapacité et à
-la récusation des membres de l'autorité cantonale de surveillance. [Teneur du 19. 3. 1996]
-3 Le plenum de la Cour suprême statue sur la récusation de tous les membres ou de la majorité des
+des offices des poursuites et des faillites dans les domaines administratif, organisationnel et technique, et
+passe avec eux des conventions de prestations.
+3 Le Conseil-exécutif règle l’organisation, la surveillance et le pilotage des offices des poursuites et des
 
-membres de l'autorité cantonale de surveillance. S'il admet la récusation, il compose l'autorité cantonale
-de surveillance en désignant les juges nécessaires parmi les membres de la Cour suprême ou leurs
-suppléants.
-4 L'autorité cantonale de surveillance peut charger le président ou la présidente du tribunal compétent(e)
-
-à raison du lieu d'effectuer certains actes d'instruction et de conduire des pourparlers de conciliation.
-5 L'inspection des offices des poursuites et des faillites peut être confiée à la Direction de la justice, des
-
-affaires communales et des affaires ecclésiastiques. L'autorité cantonale de surveillance peut charger la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques d'assurer la conduite et le
-conseil des chefs et cheffes des offices des poursuites et des faillites dans les domaines administratif,
-organisationnel et technique. [Teneur du 20. 11. 2002]
+faillites par voie d’ordonnance. Il peut déléguer cette compétence à la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques.
 Art. 11 [Teneur du 19. 3. 1996]
 Plaintes
 1 Les plaintes et requêtes formées selon les prescriptions de la loi fédérale doivent être adressées par
@@ -151,10 +135,12 @@ Plaintes
 2 L'autorité cantonale de surveillance adresse les plaintes pour prise de position à l'office des poursuites
 
 et des faillites ou à l'agence concernés, à moins qu'elles ne soient manifestement irrecevables ou sans
-fondement. Le jugement est rendu sans débats.
-3 Pour le surplus, la procédure de recours est régie par les articles 17 à 21 LP [RS 281.1]. [Introduit le 19.
 
-3. 1996]
+fondement. Le jugement est rendu sans débats.
+3 Pour le surplus, les procédures de plainte et de recours sont régies par les articles 17 à 21 LP et par les
+
+dispositions de la loi du 23mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+[Teneur du 11. 6. 2009]
 
 III. Procédure judiciaire
 Art. 12
@@ -197,24 +183,9 @@ pour recevoir les espèces et les valeurs provenant de procédures de poursuite 
 2 Le Grand Conseil règle les détails dans un décret.
 
 Art. 16
-Enchères
-1 Le préposé ou la préposée aux poursuites et faillites procède aux ventes aux enchères. Il ou elle
-
-désigne un agent ou une agente de poursuites chargé(e) de la criée.
-2 Le préposé ou la préposée aux poursuites et faillites peut charger un employé ou une employée de
-
-procéder à la vente aux enchères. [Teneur du 10. 3. 1997]
+... [Abrogé le 11. 6. 2009]
 Art. 17
-Procès-verbal des enchères
-1 Toute vente aux enchères fait l'objet d'un procès-verbal mentionnant les formalités, les offres et le
-
-résultat.
-2 Dans les ventes d'objets mobiliers, le procès-verbal ne mentionne que la dernière enchère survenue
-
-avant l'adjudication.
-3 Le procès-verbal est signé par les officiers ou officières publics qui procèdent à la vente et, dans les
-
-ventes d'immeubles, également par les adjudicataires.
+... [Abrogé le 11. 6. 2009]
 Art. 18
 Communication des actes de défaut de biens
 Les offices des poursuites et des faillites communiquent à la Chambre des avocats tous les actes de
@@ -223,6 +194,7 @@ communiquent tous les actes de défaut de biens établis contre des notaires en 
 Berne à la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
 Art. 19
 Prolongation du délai applicable aux procédures de faillite
+
 1 L'autorité cantonale de surveillance peut, sur demande écrite et motivée, prolonger de six mois au plus
 
 le délai imparti pour clore une procédure de faillite.
@@ -231,7 +203,8 @@ le délai imparti pour clore une procédure de faillite.
 Art. 20
 Dépôt
 Les états de collocation, inventaires, états des charges, etc., sont déposés à l'office des poursuites et des
-faillites de même qu'à l'agence du district dans lequel se trouve le for de la poursuite ou de la faillite.
+faillites de même qu'à l'agence de la région administrative dans laquelle [Teneur du 28. 3. 2006] se trouve
+le for de la poursuite ou de la faillite.
 V. Dispositions transitoires et finales
 Art. 21
 Dispositions transitoires
@@ -255,7 +228,6 @@ Berne, 16 mars 1995
 Au nom du Grand Conseil,
 le président: Marthaler
 le chancelier: Nuspliger
-
 ACE No 2348 du 6 septembre 1995:
 entrée en vigueur le 1er janvier 1997
 Approuvée par le Département fédéral de justice et police le 25 juin 1996
@@ -273,3 +245,12 @@ des délais qui ont commencé à courir avant l'entrée en vigueur de la présen
 ROB 97–72; en vigueur dès le 27. 10. 1997
 20.11.2002 Li
 ROB 03–47; en vigueur dès le 1. 8. 2003
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+
+[ACE no 1248 du 1. 7. 2009]
+
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2010 [ACE no
+1885 du 28 octobre 2009; ROB 10–5]
