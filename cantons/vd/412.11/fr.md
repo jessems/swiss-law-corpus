@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "412.11"
 title: "LOI sur l'enseignement secondaire supérieur"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3557379f-43a4-410e-a110-dbe24c2f2dad/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/412.11?id=fdb792ff-546c-48ea-b4ca-028d55e3de7d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18455"
 format: "portal-html"
 ---
@@ -41,9 +41,9 @@ Décrète
 
 ###### Art. 3 Règlement
 
-<sup>1</sup> Le Conseil d'Etat arrête la réglementation d'application (ci-après : le règlement) de la présente loi et de la loi scolaire[^2] pour ses dispositions applicables à l'enseignement secondaire supérieur.
+<sup>1</sup> Le Conseil d'Etat arrête la réglementation d'application (ci-après : le règlement)[^4] de la présente loi et de la loi scolaire[^2] pour ses dispositions applicables à l'enseignement secondaire supérieur.
 
-###### Art. 4 Gymnases et OPTI[^4]
+###### Art. 4 Gymnases et OPTI[^5]
 
 <sup>1</sup> Les établissements d'enseignement secondaire supérieur regroupent les gymnases et l'Office de perfectionnement scolaire, de transition et d'insertion professionnelle (ci-après : l'OPTI).
 
@@ -53,20 +53,20 @@ Décrète
 
 <sup>4</sup> L'OPTI comprend ses unités régionales et le Centre d'orientation et de formation professionnelles.
 
-###### Art. 5 Autorités[^5]
+###### Art. 5 Autorités[^6]
 
-<sup>1</sup> Sous réserve des compétences du Conseil d'Etat et du département en charge de la formation et de la jeunesse (ci-après : le département), les autorités responsables des établissements du secteur secondaire postobligatoire sont placées sous la direction de la direction générale de l'enseignement postobligatoire (DGEP).
+<sup>1</sup> Sous réserve des compétences du Conseil d'Etat et du département en charge de la formation et de la jeunesse (ci-après : le département)[^7], les autorités responsables des établissements du secteur secondaire postobligatoire sont placées sous la direction de la direction générale de l'enseignement postobligatoire (DGEP).
 
 <sup>2</sup> Dans le cadre de la présente loi, la DGEP comprend les autorités suivantes :
 
 - a. la direction générale des gymnases vaudois (DGVD), les directeurs et les conférences des maîtres de ses établissements;
 - b. l'Office de perfectionnement scolaire, de transition et d'insertion (OPTI).
 
-<sup>3</sup> La DGEP comprend en outre la direction de la formation professionnelle vaudoise (DFPV), régie par la loi du 19 septembre 1990 sur la formation professionnelle[^6] .
+<sup>3</sup> La DGEP comprend en outre la direction de la formation professionnelle vaudoise (DFPV), régie par la loi du 19 septembre 1990 sur la formation professionnelle[^8] .
 
-<sup>4</sup> Leurs compétences respectives sont fixées par la loi scolaire[^2] , la présente loi et le règlement .
+<sup>4</sup> Leurs compétences respectives sont fixées par la loi scolaire[^2] , la présente loi et le règlement[^4] .
 
-###### Art. 6 Charge financière[^7]
+###### Art. 6 Charge financière[^9]
 
 <sup>1</sup> Les établissements d'enseignement secondaire supérieur sont à la charge de l'Etat.
 
@@ -75,9 +75,9 @@ Décrète
 - une formation gymnasiale à des adultes;
 - des prestations complémentaires à celles des structures de l'OPTI.
 
-<sup>3</sup> La répartition entre l'Etat et les communes des dépenses et revenus engagés pour le COFOP s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
+<sup>3</sup> …
 
-###### Art. 7 Terrains[^8]
+###### Art. 7 Terrains[^10]
 
 <sup>1</sup> L'Etat est autorisé à exproprier les terrains et les droits nécessaires à la construction et à l'exploitation rationnelle des bâtiments, locaux et installations des établissements.
 
@@ -85,13 +85,13 @@ Décrète
 
 ## Section I Ecole de maturité
 
-###### Art. 8 Buts[^9]
+###### Art. 8 Buts[^11]
 
 <sup>1</sup> Les écoles de maturité dispensent un enseignement de culture générale qui prolonge et approfondit celui de la scolarité obligatoire.
 
 <sup>2</sup> Les études aboutissant à la maturité gymnasiale visent à élargir et perfectionner les connaissances des élèves, ainsi qu'à développer leur personnalité et leurs aptitudes, en vue des études universitaires ou d'une formation professionnelle de degré tertiaire.
 
-###### Art. 9 Organisation des études[^10]
+###### Art. 9 Organisation des études[^12]
 
 <sup>1</sup> La formation dans les écoles de maturité comprend:
 
@@ -100,30 +100,30 @@ Décrète
 - une option complémentaire;
 - un travail de maturité.
 
-<sup>2</sup> Le règlement fixe la liste des options spécifiques et le département celles des disciplines fondamentales et des options complémentaires.
+<sup>2</sup> Le règlement[^4] fixe la liste des options spécifiques et le département celles des disciplines fondamentales et des options complémentaires.
 
-###### Art. 10 Admissions[^11]
+###### Art. 10 Admissions[^13]
 
 <sup>1</sup> Les élèves porteurs du certificat d'études de la voie secondaire de baccalauréat sont admissibles en première année.
 
-###### Art. 11 …[^12]
+###### Art. 11 …[^14]
 
-###### Art. 12 Titres[^13]
+###### Art. 12 Titres[^15]
 
-<sup>1</sup> Les écoles de maturité délivrent, aux conditions fixées par le règlement ,
+<sup>1</sup> Les écoles de maturité délivrent, aux conditions fixées par le règlement[^4] ,
 
 - le certificat de maturité gymnasiale ;
 - le baccalauréat.
 
 ## Section II Ecoles de culture générale et de commerce
 
-###### Art. 13 But[^14]
+###### Art. 13 But[^16]
 
 <sup>1</sup> Les écoles de culture générale et de commerce dispensent un enseignement de culture générale qui prolonge et approfondit celui de la scolarité obligatoire.
 
 <sup>2</sup> Les études visent à élargir et perfectionner les connaissances des élèves, ainsi qu'à développer leur personnalité et leurs aptitudes, en vue d'une formation dans une haute école spécialisée ou de l'exercice de certaines professions spécifiques dans les domaines commercial et social.
 
-###### Art. 14 Organisation des études - certificats[^15]
+###### Art. 14 Organisation des études - certificats[^17]
 
 <sup>1</sup> La formation menant au certificat de culture générale ou d'études commerciales comprend un tronc commun de disciplines de culture générale.
 
@@ -132,9 +132,9 @@ Décrète
 - un stage pratique extrascolaire ;
 - un travail personnel ou un travail interdisciplinaire centré sur un projet.
 
-<sup>3</sup> Le règlement fixe la liste des options et les modalités des formations.
+<sup>3</sup> Le règlement[^4] fixe la liste des options et les modalités des formations.
 
-###### Art. 14a Organisation des études - maturités spécialisées et professionnelles[^16]
+###### Art. 14a Organisation des études - maturités spécialisées et professionnelles[^18]
 
 <sup>1</sup> La formation permettant aux détenteurs d'un certificat de culture générale ou d'études commerciales d'obtenir une maturité spécialisée ou professionnelle comprend :
 
@@ -143,21 +143,21 @@ Décrète
 
 <sup>2</sup> De plus, et pour la maturité spécialisée seulement, la rédaction d'un travail de maturité spécialisée est exigée.
 
-<sup>3</sup> Le règlement fixe les modalités des formations.
+<sup>3</sup> Le règlement[^4] fixe les modalités des formations.
 
-###### Art. 15 Admissions[^17]
+###### Art. 15 Admissions[^19]
 
 <sup>1</sup> Les élèves porteurs du certificat d'études de la voie secondaire de baccalauréat sont admissibles en première année.
 
-<sup>2</sup> Les élèves porteurs du certificat d'études de la voie secondaire générale sont admissibles en première année pour autant qu'ils remplissent les conditions particulières fixées par le règlement .
+<sup>2</sup> Les élèves porteurs du certificat d'études de la voie secondaire générale sont admissibles en première année pour autant qu'ils remplissent les conditions particulières fixées par le règlement[^4] .
 
-<sup>3</sup> Le règlement prévoit les conditions d'admission aux maturités spécialisées et professionnelles ainsi que les conditions particulières d'admission.
+<sup>3</sup> Le règlement[^4] prévoit les conditions d'admission aux maturités spécialisées et professionnelles ainsi que les conditions particulières d'admission.
 
-###### Art. 16 …[^18]
+###### Art. 16 …[^20]
 
-###### Art. 17 Titres[^19]
+###### Art. 17 Titres[^21]
 
-<sup>1</sup> Les écoles de culture générale et de commerce délivrent aux conditions fixées par le règlement , d'une part :
+<sup>1</sup> Les écoles de culture générale et de commerce délivrent aux conditions fixées par le règlement[^4] , d'une part :
 
 - le certificat de culture générale ;
 - le certificat d'études commerciales ;
@@ -165,7 +165,7 @@ Décrète
 
 <sup>2</sup> Le règlement fixe la liste des domaines des maturités spécialisées.
 
-<sup>3</sup> D'autre part, elles délivrent également, aux conditions fixées par la législation sur la formation professionnelle[^6] :
+<sup>3</sup> D'autre part, elles délivrent également, aux conditions fixées par la législation sur la formation professionnelle[^8] :
 
 - le certificat fédéral de capacité d'employé(e) de commerce ;
 - le certificat fédéral de capacité d'assitant(e) socio-educatif(ve) ;
@@ -174,9 +174,9 @@ Décrète
 
 ## Section III Formations complémentaires
 
-###### Art. 17a …[^20]
+###### Art. 17a …[^22]
 
-###### Art. 17b Types[^21]
+###### Art. 17b Types[^23]
 
 <sup>1</sup> Les formations complémentaires sont :
 
@@ -185,24 +185,24 @@ Décrète
 
 <sup>2</sup> …
 
-###### Art. 17c …[^22]
+###### Art. 17c …[^24]
 
-###### Art. 17d …[^23]
+###### Art. 17d …[^25]
 
-###### Art. 17e Titres[^24]
+###### Art. 17e Titres[^26]
 
-<sup>1</sup> Les formations complémentaires aboutissent, aux conditions fixées par le règlement , aux titres suivants :
+<sup>1</sup> Les formations complémentaires aboutissent, aux conditions fixées par le règlement[^4] , aux titres suivants :
 
 - certificat d'examen complémentaire pour l'admission aux hautes écoles universitaires ;
 - attestations de formations complémentaires.
 
-###### Art. 17f …[^25]
+###### Art. 17f …[^27]
 
-# Chapitre III Office de perfectionnement scolaire, de transition et d'insertion professionnelle[^26]
+# Chapitre III Office de perfectionnement scolaire, de transition et d'insertion professionnelle[^28]
 
-###### Art. 18 Direction et missions[^27]
+###### Art. 18 Direction et missions[^29]
 
-<sup>1</sup> L'OPTI[^28] assure la direction générale de ses structures régionalisées. Il coordonne et supervise, en collaboration avec les autres instances concernées, l'ensemble des mesures et des actions entreprises prioritairement au profit des élèves issus de la scolarité obligatoire, en recherche active d'un projet de formation ou d'insertion professionnelles.
+<sup>1</sup> L'OPTI assure la direction générale de ses structures régionalisées. Il coordonne et supervise, en collaboration avec les autres instances concernées, l'ensemble des mesures et des actions entreprises prioritairement au profit des élèves issus de la scolarité obligatoire, en recherche active d'un projet de formation ou d'insertion professionnelles.
 
 <sup>2</sup> Il a notamment pour mission :
 
@@ -210,7 +210,7 @@ Décrète
 - b. d'accompagner la construction de projets professionnels;
 - c. d'aider les bénéficiaires à s'insérer durablement dans la vie active.
 
-###### Art. 19 Dispositions relatives à la pédagogie[^29]
+###### Art. 19 Dispositions relatives à la pédagogie[^30]
 
 <sup>1</sup> Les caractéristiques pédagogiques des unités régionales de l'OPTI sont les suivantes :
 
@@ -221,11 +221,11 @@ Décrète
 
 <sup>2</sup> Au besoin, l'OPTI organise des classes pour l'accueil de jeunes migrants de plus de 16 ans.
 
-###### Art. 20 Admission et certification[^30]
+###### Art. 20 Admission et certification[^31]
 
-<sup>1</sup> Les conditions d'admission et de certification aux diverses structures de l'OPTI sont fixées par le règlement[^31] . Elles prennent prioritairement en compte la volonté avérée d'insertion professionnelle des candidats.
+<sup>1</sup> Les conditions d'admission et de certification aux diverses structures de l'OPTI sont fixées par le règlement[^32] . Elles prennent prioritairement en compte la volonté avérée d'insertion professionnelle des candidats.
 
-###### Art. 21 Dispositions légales particulières[^32]
+###### Art. 21 Dispositions légales particulières[^33]
 
 <sup>1</sup> La présente loi est applicable à l'OPTI, sous réserve des dispositions particulières suivantes :
 
@@ -235,7 +235,7 @@ Décrète
 
 <sup>2</sup> …
 
-###### Art. 22 …[^33]
+###### Art. 22 …[^34]
 
 # Chapitre IV Conditions générales d'admission
 
@@ -257,21 +257,21 @@ Décrète
 
 ###### Art. 26 Examens d'admission
 
-<sup>1</sup> Des examens d'entrée pour les candidats non admissibles de droit sont organisés aux conditions fixées par le règlement .
+<sup>1</sup> Des examens d'entrée pour les candidats non admissibles de droit sont organisés aux conditions fixées par le règlement[^4] .
 
-###### Art. 27 Age[^34]
+###### Art. 27 Age[^35]
 
 <sup>1</sup> A l'admission dans une filière menant à la maturité gymnasiale, au certificat de culture générale ou au certificat d'études commerciales, un élève ne peut avoir plus de deux ans de retard sur l'âge normal des élèves de sa volée.
 
-<sup>2</sup> Le règlement peut définir des règles particulières pour les formations menant à la maturité spécialisée ou professionnelle, pour les formations complémentaires ainsi que pour celles destinées aux adultes.
+<sup>2</sup> Le règlement[^4] peut définir des règles particulières pour les formations menant à la maturité spécialisée ou professionnelle, pour les formations complémentaires ainsi que pour celles destinées aux adultes.
 
 <sup>3</sup> Le département peut accorder des dérogations sur préavis du directeur.
 
-###### Art. 28 …[^35]
+###### Art. 28 …[^36]
 
 # Chapitre V Déroulement des études gymnasiales
 
-###### Art. 29 Durée des études[^36]
+###### Art. 29 Durée des études[^37]
 
 <sup>1</sup> La durée de la formation menant à la maturité gymnasiale, au certificat de culture générale ou au certificat d'études commerciales est de trois ans.
 
@@ -279,27 +279,27 @@ Décrète
 
 <sup>3</sup> Les formations complémentaires s'étendent sur une année au plus.
 
-<sup>4</sup> Le règlement peut prévoir des conditions particulières.
+<sup>4</sup> Le règlement[^4] peut prévoir des conditions particulières.
 
-###### Art. 29a Promotion et titres[^37]
+###### Art. 29a Promotion et titres[^38]
 
-<sup>1</sup> Les conditions de promotion et d'obtention des titres sont définies dans le règlement .
+<sup>1</sup> Les conditions de promotion et d'obtention des titres sont définies dans le règlement[^4] .
 
 <sup>2</sup> La double compensation des notes ne s'applique qu'en troisième année des écoles de maturité
 
-###### Art. 30 Echec[^38]
+###### Art. 30 Echec[^39]
 
 <sup>1</sup> Un élève en échec peut redoubler son année.
 
-<sup>2</sup> Toutefois, aux conditions fixées par le règlement , il peut être promu ou obtenir son titre s'il satisfait aux exigences d'épreuves complémentaires.
+<sup>2</sup> Toutefois, aux conditions fixées par le règlement[^4] , il peut être promu ou obtenir son titre s'il satisfait aux exigences d'épreuves complémentaires.
 
 <sup>3</sup> Un élève ne peut redoubler plus d'une année durant sa scolarité secondaire supérieure. Un second redoublement est exceptionnellement possible aux conditions fixées par le règlement.
 
-###### Art. 31 Transferts[^39]
+###### Art. 31 Transferts[^40]
 
-<sup>1</sup> Les conditions de passage de l'école de maturité à l'école de culture générale et de commerce et de l'école de culture générale et de commerce à l'école de maturité sont fixées par le règlement .
+<sup>1</sup> Les conditions de passage de l'école de maturité à l'école de culture générale et de commerce et de l'école de culture générale et de commerce à l'école de maturité sont fixées par le règlement[^4] .
 
-###### Art. 32 Sanctions[^40]
+###### Art. 32 Sanctions[^41]
 
 <sup>1</sup> Les sanctions disciplinaires suivantes peuvent être prononcées :
 
@@ -311,7 +311,7 @@ Décrète
 
 <sup>2</sup> L'exclusion temporaire peut être assortie d'un changement d'établissement.
 
-###### Art. 32a Compétences[^41]
+###### Art. 32a Compétences[^42]
 
 <sup>1</sup> L'ordre d'effectuer un devoir supplémentaire ou l'exclusion d'une leçon est prononcé par le maître.
 
@@ -327,9 +327,9 @@ Décrète
 
 ###### Art. 33 Auditeurs
 
-<sup>1</sup> Un élève non admissible dans les établissements secondaires supérieurs peut exceptionnellement en suivre les cours aux conditions fixées par le règlement .
+<sup>1</sup> Un élève non admissible dans les établissements secondaires supérieurs peut exceptionnellement en suivre les cours aux conditions fixées par le règlement[^4] .
 
-###### Art. 33a Limitation d'accès[^42]
+###### Art. 33a Limitation d'accès[^43]
 
 <sup>1</sup> Lorsque le manque de places de stages l'exige, le Conseil d'Etat peut limiter momentanément l'accès aux formations menant aux maturités spécialisées ou professionnelles ainsi qu'aux formations complémentaires.
 
@@ -342,15 +342,15 @@ Décrète
 - 22 périodes pour les maîtres occupant un poste pour lequel une licence est requise;
 - 25 périodes pour les maîtres occupant un poste pour lequel une licence n'est pas requise.
 
-###### Art. 34a Décharges de fin de carrière, formation continue, formation complémentaire et congés sabbatiques[^43]
+###### Art. 34a Décharges de fin de carrière, formation continue, formation complémentaire et congés sabbatiques[^44]
 
-<sup>1</sup> Les articles 76a, 87 et 87a de la loi scolaire du 12 juin 1984[^2] et les dispositions réglementaires y relatives s'appliquent aux membres du corps enseignant des gymnases et de l'OPTI.
+<sup>1</sup> Les articles 76a, 87 et 87a de la loi scolaire du 12 juin 1984[^2] et les dispositions réglementaires[^4] y relatives s'appliquent aux membres du corps enseignant des gymnases et de l'OPTI.
 
-###### Art. 35 Autorité d'engagement[^44]
+###### Art. 35 Autorité d'engagement[^45]
 
-<sup>1</sup> Pour les maîtres, l'autorité d'engagement, au sens de la loi sur le personnel de l'Etat de Vaud (ci-après : Lpers[^45] ), est le chef de service; celui-ci décide sur préavis du directeur de l'établissement d'affectation principale.
+<sup>1</sup> Pour les maîtres, l'autorité d'engagement, au sens de la loi sur le personnel de l'Etat de Vaud (ci-après : Lpers[^46] ), est le chef de service; celui-ci décide sur préavis du directeur de l'établissement d'affectation principale.
 
-###### Art. 35a Modalités d'engagement[^46]
+###### Art. 35a Modalités d'engagement[^47]
 
 <sup>1</sup> Les maîtres sont affectés en règle générale à un établissement d'enseignement secondaire supérieur. Le nom de l'établissement d'affectation principale figure sur le contrat. Le directeur de cet établissement est le supérieur hiérarchique du maître.
 
@@ -362,7 +362,7 @@ Décrète
 
 <sup>5</sup> La décision de détachement, d'une autre affectation ou de transfert dans un autre service revient au chef de service compétent, après que celui-ci a entendu le maître.
 
-<sup>6</sup> En cas d'impossibilité de proposer un détachement, une nouvelle affectation ou un transfert, le chef de département résilie le contrat conformément à l'article 62, alinéa 2 de la Lpers[^47] .
+<sup>6</sup> En cas d'impossibilité de proposer un détachement, une nouvelle affectation ou un transfert, le chef de département résilie le contrat conformément à l'article 62, alinéa 2 de la Lpers[^46] .
 
 <sup>7</sup> Si le maître refuse les propositions (en principe deux) de détachement, de nouvelle affectation ou de transfert qui lui sont faites, le chef de service résilie le contrat conformément à l'article 62, alinéa 2 de la Lpers. L'article 60, alinéa 2 de la Lpers est inapplicable.
 
@@ -370,7 +370,7 @@ Décrète
 
 ###### Art. 36a Organisation d'épreuves complémentaires[^49]
 
-<sup>1</sup> En plus des trois jours de disponibilité prévus à l'article 75b de la loi scolaire[^2] , le directeur peut convoquer les maîtres jusqu'à concurrence de cinq jours sur la fin des vacances scolaires d'été pour l'organisation d'épreuves complémentaires au sens de l'article 30 de la présente loi ; le règlement fixe les modalités.
+<sup>1</sup> En plus des trois jours de disponibilité prévus à l'article 75b de la loi scolaire[^2] , le directeur peut convoquer les maîtres jusqu'à concurrence de cinq jours sur la fin des vacances scolaires d'été pour l'organisation d'épreuves complémentaires au sens de l'article 30 de la présente loi ; le règlement[^4] fixe les modalités.
 
 ###### Art. 37 Subsides et décharges
 
@@ -380,7 +380,7 @@ Décrète
 
 ###### Art. 38 Organisation de l'enseignement[^50]
 
-<sup>1</sup> Les périodes d'enseignement fixées par le règlement sont réparties par le directeur sur dix demi-journées ouvrables, le samedi étant exclu.
+<sup>1</sup> Les périodes d'enseignement fixées par le règlement[^4] sont réparties par le directeur sur dix demi-journées ouvrables, le samedi étant exclu.
 
 <sup>2</sup> Le samedi matin peut toutefois être utilisé pour organiser des formations particulières.
 
@@ -392,7 +392,7 @@ Décrète
 
 <sup>1</sup> Les experts, membres d'un jury d'examen, sont indemnisés.
 
-<sup>2</sup> Le règlement fixe les modalités.
+<sup>2</sup> Le règlement[^4] fixe les modalités.
 
 ###### Art. 40 Vacances et congés[^53]
 
@@ -404,13 +404,13 @@ Décrète
 
 ###### Art. 41 Ecolage
 
-<sup>1</sup> Les élèves sont astreints au paiement d'un écolage annuel dont le montant est fixé par le règlement .
+<sup>1</sup> Les élèves sont astreints au paiement d'un écolage annuel dont le montant est fixé par le règlement[^4] .
 
 ###### Art. 42 Taxe annuelle
 
 <sup>1</sup> Une taxe annuelle d'inscription peut être exigée de chaque élève pour permettre notamment l'organisation de manifestations en marge du programme scolaire et dans l'intérêt des élèves.
 
-<sup>2</sup> Le montant de cette taxe est fixé par le règlement .
+<sup>2</sup> Le montant de cette taxe est fixé par le règlement[^4] .
 
 ###### Art. 43 Taxes d'examen
 
@@ -435,50 +435,50 @@ Décrète
 [^1]: Historique: Modif. 10 du 17.03.2026 (Introduction Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 4, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Art. 6, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 12, Al. 2; entrée en vigueur au 01.01.2027)
 [^2]: Loi scolaire du 12.06.1984 (BLV 400.01)
 [^3]: Historique: Modif. 6 du 24.06.2003 (Introduction Art. 2a; entrée en vigueur au 01.08.2003)
-[^4]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 4; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. t,1; entrée en vigueur au 01.01.2005; Introduction Al. 4; entrée en vigueur au 01.01.2005) / Modif. 8 du 06.11.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Art. 6, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 12, Al. 2; entrée en vigueur au 01.01.2027)
-[^5]: Historique: Modif. 7 du 02.11.2004 (Modification Art. 5; entrée en vigueur au 01.01.2005)
-[^6]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^7]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 6; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. 2; entrée en vigueur au 01.01.2005; Introduction Al. 3; entrée en vigueur au 01.01.2005) / Modif. 9 du 02.06.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2010) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 4, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 12, Al. 2; entrée en vigueur au 01.01.2027)
-[^8]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 7; entrée en vigueur au 01.12.1989)
-[^9]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 8; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008)
-[^10]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 9; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Modification Art. 9; entrée en vigueur au 01.08.1997)
-[^11]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 10; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Abrogation Al. 2; entrée en vigueur au 01.08.1997; Modification Al. 1; entrée en vigueur au 01.08.1997)
-[^12]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 11; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Abrogation Art. 11; entrée en vigueur au 01.08.1997)
-[^13]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 12; entrée en vigueur au 01.08.1993) / Modif. 2 du 25.06.1996 (Modification Art. 12; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 4, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Art. 6, Al. 4; entrée en vigueur au 01.01.2027; Introduction Al. 2; entrée en vigueur au 01.01.2027)
-[^14]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 13; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008)
-[^15]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 14; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008; Introduction Al. 2-3; entrée en vigueur au 01.01.2008)
-[^16]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 14a; entrée en vigueur au 01.01.2008)
-[^17]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 15; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Introduction Al. 3; entrée en vigueur au 01.01.2008)
-[^18]: Historique: Modif. 2 du 25.06.1996 (Abrogation Art. 16; entrée en vigueur au 01.08.1997)
-[^19]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 17; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2-3; entrée en vigueur au 01.01.2008)
-[^20]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17a; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17a; entrée en vigueur au 01.01.2008)
-[^21]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17b; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2; entrée en vigueur au 01.01.2008)
-[^22]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17c; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17c; entrée en vigueur au 01.01.2008)
-[^23]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17d; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17d; entrée en vigueur au 01.01.2008)
-[^24]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17e; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
-[^25]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17f; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17f; entrée en vigueur au 01.01.2008)
-[^26]: Historique: Modif. 2 du 25.06.1996 (Modification ; entrée en vigueur au 01.08.1997)
-[^27]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 18; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 18; entrée en vigueur au 01.01.2005)
-[^28]: Organisme de perfectionnement scolaire, de transition et d'insertion professionnelle
-[^29]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 19; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 19; entrée en vigueur au 01.01.2005)
-[^30]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 20; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 20; entrée en vigueur au 01.01.2005)
-[^31]: Règlement du 07.05.1997 de l'Ecole de perfectionnement (BLV 412.11.2)
-[^32]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 21; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. 1; entrée en vigueur au 01.01.2005; Abrogation Al. 2; entrée en vigueur au 01.01.2005)
-[^33]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 22; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Abrogation Art. 22; entrée en vigueur au 01.01.2005)
-[^34]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
-[^35]: Historique: Modif. 1 du 19.09.1989 (Abrogation Art. 28; entrée en vigueur au 01.12.1989)
-[^36]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2-4; entrée en vigueur au 01.01.2008)
-[^37]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 29a; entrée en vigueur au 01.08.1997) / Modif. 3 du 24.04.2001 (Modification Al. 2; entrée en vigueur au 01.08.2001)
-[^38]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 30; entrée en vigueur au 01.12.1989) / Modif. 2 du 25.06.1996 (Modification Art. 30; entrée en vigueur au 01.08.1997)
-[^39]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 31; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
-[^40]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2; entrée en vigueur au 01.01.2008)
-[^41]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 32a; entrée en vigueur au 01.01.2008)
-[^42]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 33a; entrée en vigueur au 01.01.2008)
-[^43]: Historique: Modif. 4 du 17.12.2002 (Introduction Art. 34a; entrée en vigueur au 01.01.2003) / Modif. 7 du 02.11.2004 (Modification Art. 34a; entrée en vigueur au 01.01.2005)
-[^44]: Historique: Modif. 6 du 24.06.2003 (Modification Art. 35; entrée en vigueur au 01.08.2003)
-[^45]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^46]: Historique: Modif. 6 du 24.06.2003 (Introduction Art. 35a; entrée en vigueur au 01.08.2003) / Modif. 8 du 06.11.2007 (Modification Al. 6; entrée en vigueur au 01.01.2008)
-[^47]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^4]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^5]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 4; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. t,1; entrée en vigueur au 01.01.2005; Introduction Al. 4; entrée en vigueur au 01.01.2005) / Modif. 8 du 06.11.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Art. 6, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 12, Al. 2; entrée en vigueur au 01.01.2027)
+[^6]: Historique: Modif. 7 du 02.11.2004 (Modification Art. 5; entrée en vigueur au 01.01.2005)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^9]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 6; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. 2; entrée en vigueur au 01.01.2005; Introduction Al. 3; entrée en vigueur au 01.01.2005) / Modif. 9 du 02.06.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2010) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 4, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 12, Al. 2; entrée en vigueur au 01.01.2027)
+[^10]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 7; entrée en vigueur au 01.12.1989)
+[^11]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 8; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008)
+[^12]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 9; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Modification Art. 9; entrée en vigueur au 01.08.1997)
+[^13]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 10; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Abrogation Al. 2; entrée en vigueur au 01.08.1997; Modification Al. 1; entrée en vigueur au 01.08.1997)
+[^14]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 11; entrée en vigueur au 01.08.1991) / Modif. 2 du 25.06.1996 (Abrogation Art. 11; entrée en vigueur au 01.08.1997)
+[^15]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 12; entrée en vigueur au 01.08.1993) / Modif. 2 du 25.06.1996 (Modification Art. 12; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 10 du 17.03.2026 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 4, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 4a; entrée en vigueur au 01.01.2027; Introduction Art. 6, Al. 4; entrée en vigueur au 01.01.2027; Introduction Al. 2; entrée en vigueur au 01.01.2027)
+[^16]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 13; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008)
+[^17]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 14; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008; Introduction Al. 2-3; entrée en vigueur au 01.01.2008)
+[^18]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 14a; entrée en vigueur au 01.01.2008)
+[^19]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 15; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Introduction Al. 3; entrée en vigueur au 01.01.2008)
+[^20]: Historique: Modif. 2 du 25.06.1996 (Abrogation Art. 16; entrée en vigueur au 01.08.1997)
+[^21]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 17; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2-3; entrée en vigueur au 01.01.2008)
+[^22]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17a; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17a; entrée en vigueur au 01.01.2008)
+[^23]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17b; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2; entrée en vigueur au 01.01.2008)
+[^24]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17c; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17c; entrée en vigueur au 01.01.2008)
+[^25]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17d; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17d; entrée en vigueur au 01.01.2008)
+[^26]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17e; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^27]: Historique: Modif. 2 du 25.06.1996 (Introduction Art. 17f; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Abrogation Art. 17f; entrée en vigueur au 01.01.2008)
+[^28]: Historique: Modif. 2 du 25.06.1996 (Modification ; entrée en vigueur au 01.08.1997)
+[^29]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 18; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 18; entrée en vigueur au 01.01.2005)
+[^30]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 19; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 19; entrée en vigueur au 01.01.2005)
+[^31]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 20; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Art. 20; entrée en vigueur au 01.01.2005)
+[^32]: Règlement du 07.05.1997 de l'Ecole de perfectionnement (BLV 412.11.2.1)
+[^33]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 21; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Modification Al. 1; entrée en vigueur au 01.01.2005; Abrogation Al. 2; entrée en vigueur au 01.01.2005)
+[^34]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 22; entrée en vigueur au 01.08.1997) / Modif. 7 du 02.11.2004 (Abrogation Art. 22; entrée en vigueur au 01.01.2005)
+[^35]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
+[^36]: Historique: Modif. 1 du 19.09.1989 (Abrogation Art. 28; entrée en vigueur au 01.12.1989)
+[^37]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2-4; entrée en vigueur au 01.01.2008)
+[^38]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 29a; entrée en vigueur au 01.08.1997) / Modif. 3 du 24.04.2001 (Modification Al. 2; entrée en vigueur au 01.08.2001)
+[^39]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 30; entrée en vigueur au 01.12.1989) / Modif. 2 du 25.06.1996 (Modification Art. 30; entrée en vigueur au 01.08.1997)
+[^40]: Historique: Modif. 2 du 25.06.1996 (Modification Art. 31; entrée en vigueur au 01.08.1997) / Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^41]: Historique: Modif. 8 du 06.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 2; entrée en vigueur au 01.01.2008)
+[^42]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 32a; entrée en vigueur au 01.01.2008)
+[^43]: Historique: Modif. 8 du 06.11.2007 (Introduction Art. 33a; entrée en vigueur au 01.01.2008)
+[^44]: Historique: Modif. 4 du 17.12.2002 (Introduction Art. 34a; entrée en vigueur au 01.01.2003) / Modif. 7 du 02.11.2004 (Modification Art. 34a; entrée en vigueur au 01.01.2005)
+[^45]: Historique: Modif. 6 du 24.06.2003 (Modification Art. 35; entrée en vigueur au 01.08.2003)
+[^46]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^47]: Historique: Modif. 6 du 24.06.2003 (Introduction Art. 35a; entrée en vigueur au 01.08.2003) / Modif. 8 du 06.11.2007 (Modification Al. 6; entrée en vigueur au 01.01.2008)
 [^48]: Historique: Modif. 6 du 24.06.2003 (Abrogation Art. 36; entrée en vigueur au 01.08.2003)
 [^49]: Historique: Modif. 6 du 24.06.2003 (Introduction Art. 36a; entrée en vigueur au 01.08.2003)
 [^50]: Historique: Modif. 1 du 19.09.1989 (Modification Art. 38; entrée en vigueur au 01.08.1991)
@@ -488,8 +488,8 @@ Décrète
 [^54]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 [^55]: Voir arrêté du 06.12.1985 fixant les modalités de passage entre l'ancienne et la nouvelle législation sur l'enseignement secondaire supérieur (RS 1985 p.585), épuré par arrêté du 10.12.1997 épurant la législation vaudoise à fin 1997 (RA 1997, p. 704)
 [^56]: Historique: Modif. 1 du 19.09.1989 (Abrogation Art. 46; entrée en vigueur au 01.12.1989)
-[^57]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^58]: Voir l'organigramme de l'Etat de Vaud
-[^59]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^57]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^58]: Organisme de perfectionnement scolaire, de transition et d'insertion professionnelle
+[^59]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
 [^60]: Règlement des gymnases du 07.05.1997 (BLV 412.11.1)
-[^61]: Règlement du 07.05.1997 de l'Ecole de perfectionnement (BLV 412.11.2.1)
+[^61]: Règlement du 07.05.1997 de l'Ecole de perfectionnement (BLV 412.11.2)
