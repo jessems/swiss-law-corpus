@@ -1,1385 +1,1796 @@
 ---
 jurisdiction: "BE"
 number: "161.1"
-title: "Gesetz über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen"
+title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123965/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/123991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
 
 161.1
-14. März 1995
+11. Juni 2009
 
 Gesetz
-über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG)
+über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG)
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Gerichtsbehörden
 1. Allgemeines
 Art. 1
-Gerichtsbehörden
-1 Die Rechtspflege in Zivil- und Strafsachen wird durch folgende Behörden ausgeübt:
+Gegenstand
+1 Dieses Gesetz regelt die Organisation und Führung der Gerichtsbehörden und der Staatsanwaltschaft.
+2 Es schafft die Rahmenbedingungen für eine effiziente Behördenorganisation sowie die zeitgerechte
 
-1. das Obergericht, seine Abteilungen, Unterabteilungen und Kammern unter Einschluss des
-Wirtschaftsstrafgerichts, des Handelsgerichts und der Rekurskommission für fürsorgerische
-Freiheitsentziehungen,
-2. die Kreisgerichte,
-3. die Gerichtspräsidentinnen oder Gerichtspräsidenten,
-4. die Untersuchungsrichterinnen oder Untersuchungsrichter,
-5. die Jugendgerichte,
-6. die Arbeitsgerichte und
-7. die Mietämter.
-2 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grad in der Seitenlinie,
+Durchführung der Gerichtsverfahren und der Strafverfolgung.
+3 Es bestimmt die Organe, welche die Aufsicht über die Gerichtsbehörden und die Staatsanwaltschaft
 
-durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene Personen dürfen
-nicht gleichzeitig Mitglieder oder Ersatzmitglieder des gleichen Kollegialgerichts sein. [Fassung vom 8. 9.
-2005]
-
+ausüben.
 Art. 2
-Zuständigkeit, Gerichtssprache
-1 Die Zuständigkeit und die Aufgaben der einzelnen Gerichtsbehörden werden, soweit sie nicht in den
+Gerichtsbehörden
+1 Die kantonalen Gerichtsbehörden gliedern sich in
 
-folgenden Bestimmungen festgesetzt sind, durch die Zivil- und Strafprozessgesetze geregelt.
-2 Überträgt der Bund den Kantonen auf dem Gebiet der Rechtspflege neue Aufgaben, kann der Grosse
-
-Rat durch Dekret unter den bestehenden Behörden die zuständige Instanz bestimmen und das Verfahren
-ordnen.
-3 In den deutschsprachigen Amtsbezirken ist die deutsche Sprache Gerichtssprache, in den Amtsbezirken
-
-des Berner Jura die französische.
-4 Für den Amtsbezirk Biel regelt eine Verordnung des Regierungsrates die Gerichtssprache.
-
-Art. 3
-Wahl
-1 Das Volk wählt die Mitglieder und Ersatzmitglieder der Kreisgerichte und die Gerichtspräsidentinnen und
-
-Gerichtspräsidenten.
-2 Der Grosse Rat wählt die Mitglieder und Ersatzmitglieder des Obergerichts, die
-
-Untersuchungsrichterinnen und Untersuchungsrichter, die Jugendgerichtspräsidentinnen und -präsidenten,
-die Fachrichterinnen und Fachrichter an den Jugendgerichten, die kaufmännischen Mitglieder des
-Handelsgerichts sowie die Fachrichterinnen und Fachrichter der Rekurskommission für fürsorgerische
-
-Freiheitsentziehungen.
-Art. 4
-Amtsdauer
-1 Die Amtsdauer der Mitglieder und Ersatzmitglieder des Obergerichts beträgt sechs Jahre. Die Mitglieder
-
-und Ersatzmitglieder sind in zwei Gruppen mit einer jeweils um drei Jahre verschobenen Wiederwahl
-eingeteilt.
-2 Die Amtsdauer der Mitglieder der übrigen Gerichtsbehörden beträgt vier Jahre.
-3 Ersatzwahlen, die in der Zwischenzeit nötig werden, erfolgen für den Rest der Amtsdauer.
-
-Art. 5
-Wählbarkeitsvoraussetzungen
-1 Über eine abgeschlossene juristische Ausbildung, die zur Eintragung in ein kantonales Anwaltsregister
-
-oder in das Notariatsregister des Kantons Bern berechtigt, müssen verfügen [Einleitungssatz Fassung vom
-28. 3. 2006]
-
-1. die Mitglieder und Ersatzmitglieder des Obergerichts,
-2. die Gerichtspräsidentinnen und Gerichtspräsidenten,
-3. die Untersuchungsrichterinnen und Untersuchungsrichter.
-2 Zur Wahl als Jugendgerichtspräsidentin oder Jugendgerichtspräsident sowie als Präsidentin oder
-
-Präsident der Arbeitsgerichte unter Einschluss der Stellvertreterin oder des Stellvertreters genügt auch
-eine andere abgeschlossene juristische Ausbildung. Dieses Erfordernis gilt in der Regel ebenfalls für die
-Präsidentin oder den Präsidenten des Mietamtes. [Fassung vom 6. 5. 1997]
-3 Die Mitglieder und Ersatzmitglieder des Obergerichts müssen beide Amtssprachen kennen.
-
-2. Obergericht
-Art. 6 [Fassung vom 6. 6. 2000]
-Bestand
-1 Für den ganzen Kanton ist ein Obergericht eingesetzt. Das Gericht verfügt über mindestens 18 und
-
-höchstens 23 Richterstellen sowie über 13 bis 15 Ersatzrichterinnen oder Ersatzrichter.
-2 Der Grosse Rat kann freie Stellen in Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50
-
-Prozent aufteilen. Mit der Wahl der teilzeitlich tätigen Richterinnen und Richter legt er deren
-Beschäftigungsgrad fest.
-Art. 7
-Präsidium
-1 Der Grosse Rat wählt für die Amtsdauer von drei Jahren die Präsidentin oder den Präsidenten des
-
-Obergerichts; Wiederwahl nach einer vollen Amtsdauer ist nicht zulässig.
-2 Das Obergericht wählt aus seiner Mitte die Vizepräsidentin oder den Vizepräsidenten.
-3 In Verhinderungsfällen wird die Präsidentin oder der Präsident durch die Vizepräsidentin oder den
-
-Vizepräsidenten oder allenfalls durch das amtsälteste, bei gleicher Amtsdauer das älteste Mitglied
-vertreten.
-4 Das Präsidium vertritt das Obergericht nach aussen.
-
-Art. 8
-Allgemeine Aufgaben, Aufsichtspflichten
-1 Das Obergericht trifft die ihm durch Gesetz übertragenen Verfügungen, Wahlen und Ernennungen.
-2 Es beaufsichtigt als Ganzes oder durch seine Abteilungen oder Unterabteilungen die unteren Organe
-
-der Zivil- und Strafrechtspflege. Es verfügt dafür über ein ständiges Inspektorat. [Fassung vom 20. 11. 2002]
-3 Die Beaufsichtigung der Geschäftsführung der Jugendgerichte erfolgt unter Beizug der Justiz-,
-
-Gemeinde- und Kirchendirektion.
-Art. 9
-
-Plenum
-1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter bilden das Plenum des Obergerichts.
-
-[Fassung vom 6. 6. 2000]
-2 Damit dieses gültig verhandeln und beschliessen kann, muss die absolute Mehrheit seiner Mitglieder
-
-mitwirken. Die teilzeitlich tätigen Richterinnen und Richter haben volles Stimmrecht.
-Zirkulationsbeschlüsse sind zulässig. [Fassung vom 6. 6. 2000]
-3 Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid; bei Wahlen
-
-entscheidet das Los.
-Art. 10
-Aufgaben
-Dem Plenum stehen zu
-1. die Wahl beziehungsweise die Ernennung
 a
 
-der Vizepräsidentin oder des Vizepräsidenten des Obergerichts,
+oberste Gerichte,
 
 b
 
-der stellvertretenden Generalprokuratorinnen und der stellvertretenden
-Generalprokuratoren sowie der Prokuratorinnen und Prokuratoren,
+kantonal zuständige Gerichtsbehörden,
 
 c
 
-der Obergerichtsschreiberin oder des Obergerichtsschreibers,
+regionale Gerichtsbehörden.
 
-d
+2 Die obersten Gerichte sind
 
-der Leiterin oder des Leiters der Zentralen Dienste,
-
-e
-
-der Kammerschreiberinnen und Kammerschreiber (auf Antrag der Abteilung),
-
-f
-
-der Obergerichtsweibelin oder des Obergerichtsweibels,
-
-2. Entscheide über die Organisation und Verwaltung des Gerichts, soweit sie von grundsätzlicher
-Bedeutung sind,
-3. der Erlass eines Geschäftsreglementes,
-4. die Anträge an den Grossen Rat zur Wahl der Präsidentin oder des Präsidenten des
-Obergerichts und auf Errichtung von Teilzeitstellen, [Fassung vom 6. 6. 2000]
-5. die Zuweisung seiner Mitglieder an die Abteilungen und innerhalb derselben an die
-Unterabteilungen und Kammern,
-6. die Bezeichnung der Mitglieder der Aufsichtskammer,
-7. die Bestimmung der Präsidentinnen oder Präsidenten der Abteilungen, Unterabteilungen und
-Kammern,
-8. die Bezeichnung der Präsidentin oder des Präsidenten sowie der Vizepräsidentinnen oder der
-Vizepräsidenten der Rekurskommission für fürsorgerische Freiheitsentziehungen,
-9. die Bildung von gerichtsinternen Kommissionen und die Bezeichnung von deren Mitgliedern,
-10. die Bezeichnung der für die Rechtsprechung in Jugendrechtssachen und die Aufsicht über die
-Jugendgerichte zuständigen Strafkammer,
-11. die Abordnung von Mitgliedern in gerichtsexterne Kommissionen und dergleichen,
-12. der Entscheid über Veränderungen des Beschäftigungsgrades von Richterinnen und Richtern
-während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber,
-wenn die Summe der Stellenprozente dadurch nicht erhöht wird, [Fassung vom 16. 9. 2004]
-13. der Entscheid über Begehren betreffend die Abberufung von hauptamtlichen
-Behördenmitgliedern, soweit nicht das Verwaltungsgericht nach dem Personalgesetz vom 16.
-September 2004 (PG [BSG 153.01]) Abberufungsgericht ist. [Eingefügt am 16. 9. 2004]
-Art. 11
-Gliederung
-Das Obergericht gliedert sich wie folgt:
-1. zivilrechtliche Abteilung, bestehend aus der nötigen Zahl von Zivilkammern (dem
-Appellationshof), der Aufsichtsbehörde in Schuldbetreibungs- und Konkurssachen sowie dem
-Handelsgericht und der Rekurskommission für fürsorgerische Freiheitsentziehungen,
-
-2. strafrechtliche Abteilung, bestehend aus der nötigen Zahl von Strafkammern, dem Kassationshof,
-der Anklagekammer und dem Wirtschaftsstrafgericht,
-3. Aufsichtskammer (Art. 18 und 18a). [Fassung vom 10. 4. 2008]
-Art. 12
-Plena der Abteilungen
-1 Die Mitglieder des Obergerichts in den beiden Abteilungen (Art. 11 Abs. 1 Ziff. 1 und 2) bilden das
-
-jeweilige Plenum.
-2 Dem Abteilungsplenum stehen zu
-
-1. Justizverwaltungsangelegenheiten, welche die Abteilung betreffen,
-2. Entscheide über Streitsachen, deren Beurteilung für die Sicherung einer einheitlichen
-Rechtsprechung von Bedeutung ist,
-3. Planung und Durchführung von Veranstaltungen zur Aus- und Weiterbildung der
-Gerichtsbehörden aller Stufen in Zusammenarbeit mit der Justiz-, Gemeinde- und
-Kirchendirektion und der Universität Bern,
-4. die Vorbereitung von Geschäften des Obergerichts.
-3 Für die Verhandlungen im Abteilungsplenum gilt Artikel 9 Absatz 2 sinngemäss.
-
-Art. 13
-Besetzung
-Bei der Beratung und Beurteilung müssen in den Zivilkammern, in der Aufsichtsbehörde in
-Schuldbetreibungs- und Konkurssachen, in der Rekurskommission für fürsorgerische
-Freiheitsentziehungen, in den Strafkammern, in der Anklagekammer sowie im Wirtschaftsstrafgericht
-jeweils drei Richterinnen oder Richter mitwirken, im Handelsgericht je nach Fall drei oder fünf, im
-Kassationshof und in der Aufsichtskammer fünf.
-Art. 14
-Beizug von Ersatzmitgliedern
-1 Die Mitglieder des Obergerichts sind zur Aushilfe in einer andern Unterabteilung oder Kammer
-
-verpflichtet.
-2 Über den Beizug von Ersatzmitgliedern des Obergerichts entscheiden die Präsidentinnen oder
-
-Präsidenten der Unterabteilungen oder Kammern.
-Art. 15
-Protokollführung
-1 Zur rechtsgültigen Besetzung der Plena, Unterabteilungen und Kammern gehört die Anwesenheit einer
-
-Protokollführerin oder eines Protokollführers.
-2 Dem Obergericht steht eine Gerichtsschreiberinnen- oder Gerichtsschreiberstelle zur Verfügung. Die
-
-Anzahl der Kammerschreiberinnen- und Kammerschreiberstellen wird durch ein Dekret des Grossen
-Rates bestimmt. [Fassung vom 6. 6. 2000]
-3 Die Protokollführerinnen und Protokollführer müssen über eine abgeschlossene juristische Ausbildung
-
-verfügen. Diese soll in der Regel zur Eintragung in ein kantonales Anwaltsregister oder in das
-Notariatsregister des Kantons Bern berechtigen. [Fassung vom 28. 3. 2006]
-4 Die Verfahrensleitung kann Kanzleipersonal mit der Protokollführung beauftragen.
-
-Art. 16
-Leitung des Obergerichts
-1 Die Leitung des Obergerichts besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin
-
-oder dem Vizepräsidenten und den Präsidentinnen oder Präsidenten der Abteilungen. Die
-Obergerichtsschreiberin oder der Obergerichtsschreiber und die Leiterin oder der Leiter der Zentralen
-Dienste nehmen mit beratender Stimme an den Sitzungen teil.
-2 Bei Bedarf oder auf deren Wunsch können die Generalprokuratorin oder der Generalprokurator und die
-
-Justizinspektorinnen oder Justizinspektoren mit beratender Stimme an den Sitzungen beigezogen werden.
-
-Art. 17
-Reglement
-In einem Reglement ordnet das Obergericht
-1. die Zahl der Kammern in der Zivil- und der Strafabteilung,
-2. die Zuteilung der Geschäfte an die einzelnen Abteilungen, Unterabteilungen und Kammern,
-3. den allgemeinen Ablauf des Geschäftsgangs,
-4. die Obliegenheiten und Befugnisse des Leitungsorgans, der Obergerichtsschreiberin oder des
-Obergerichtsschreibers, der Leiterin oder des Leiters der Zentralen Dienste und der
-Kammerschreiberinnen oder Kammerschreiber sowie der Obergerichtsweibelin oder des
-Obergerichtsweibels.
-Art. 18
-Beschwerde
-Wegen widerrechtlicher Amtshandlungen oder Unterlassungen einzelner Mitglieder des Obergerichts oder
-anderer Gerichtspersonen kann bei der Aufsichtskammer des Obergerichts Beschwerde geführt werden.
-Die Artikel 327 bis 333 des Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1](StrV) gelten
-sinngemäss.
-Art. 18a [Eingefügt am 10. 4. 2008]
-Beschwerde in Angelegenheiten der Justizverwaltung
-1 Die Aufsichtskammer beurteilt Beschwerden gegen Verfügungen des Verwaltungsgerichts in
-
-Angelegenheiten der Justizverwaltung.
-2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
-
-Verwaltungsrechtspflege (VRPG) [BSG 155.21].
-Art. 19
-Aufsicht, Berichterstattung
-1 Die Geschäftsführung des Obergerichts steht unter der Aufsicht des Grossen Rates.
-2 Das Obergericht erstattet dem Grossen Rat alljährlich einen Bericht über seine Tätigkeit und über die
-
-seiner Aufsicht unterstehende Rechtspflege des Kantons. In diesem Bericht soll es insbesondere auf
-Mängel und wünschbare Verbesserungen aufmerksam machen.
-3. Kreisgerichte
-Art. 20
-Gerichtskreise
-Die Amtsbezirke werden wie folgt in Gerichtskreise eingeteilt:
-I:
-
-Courtelary, Moutier, La Neuveville (Gerichtssitz Moutier)
-
-II:
-
-Biel, Nidau (Gerichtssitz Biel)
-
-III:. Aarberg, Büren, Erlach (Gerichtssitz Aarberg)
-IV: Aarwangen, Wangen (Gerichtssitz Aarwangen)
-V:
-
-Burgdorf, Fraubrunnen (Gerichtssitz Burgdorf)
-
-VI: Signau, Trachselwald (Gerichtssitz Langnau)
-VII: Konolfingen (Gerichtssitz Schlosswil)
-VIII: Bern, Laupen (Gerichtssitz Bern)
-IX: Schwarzenburg, Seftigen (Gerichtssitz Belp)
-X:
-
-Thun (Gerichtssitz Thun)
-
-XI: Interlaken, Oberhasli (Gerichtssitz Interlaken)
-
-XII: Frutigen, Niedersimmental (Gerichtssitz Wimmis)
-XIII: Obersimmental, Saanen (Gerichtssitz Saanen).
-Art. 21
-Bestand
-1 In jedem Gerichtskreis besteht ein Kreisgericht, das sich aus je mindestens vier Mitgliedern und vier
-
-Ersatzmitgliedern zusammensetzt. Die genaue Anzahl bestimmt ein Dekret des Grossen Rates.
-2 Den Vorsitz führt eine Gerichtspräsidentin oder ein Gerichtspräsident. Aus seiner Mitte bestimmt das
-
-Gericht die Vizepräsidentin oder den Vizepräsidenten.
-Art. 22
-Stellvertretung des Gerichtsvorsitzes
-1 Die Stellvertretung der oder des Vorsitzenden erfolgt gemäss Artikel 32 Absatz 1.
-2 Ausnahmsweise kann die Stellvertretung des Gerichtsvorsitzes gemäss Artikel 32 Absatz 2 geregelt
-
-werden, oder es kann die oder der Vorsitzende durch die Vizepräsidentin oder den Vizepräsidenten oder
-ein Mitglied des Kreisgerichts ersetzt werden.
-Art. 23
-Ausserordentliches Ersatzmitglied
-1 Kann ein Mitglied nicht sofort durch ein ordentliches Ersatzmitglied ersetzt werden, ist die
-
-Gerichtspräsidentin oder der Gerichtspräsident berechtigt, für die betreffenden Geschäfte ein
-ausserordentliches Ersatzmitglied aus den Stimmberechtigten des Gerichtskreises zu ernennen.
-2 Es darf nicht mehr als ein ausserordentliches Ersatzmitglied beigezogen werden.
-
-Art. 24
-Spruchbehörde
-Das Kreisgericht tagt in folgender Besetzung: Präsidentin oder Präsident und vier Mitglieder
-beziehungsweise Ersatzmitglieder. Wird ein Urteil gefällt, müssen mindestens drei Mitwirkende an allen für
-das Urteil wesentlichen Verhandlungen teilgenommen haben.
-Art. 25
-Gerichtstage
-1 Das Kreisgericht tagt, so oft es die rasche Erledigung der Geschäfte erfordert.
-2 Es ist berechtigt, ausserhalb seines Gerichtssitzes zu tagen.
-
-Art. 26 [Fassung vom 6. 6. 2000]
-Protokollführung
-a Grundsatz
-1 Zur Führung des juristischen Sekretariates sowie zur Protokollführung werden den Kreisgerichten
-
-Gerichtsschreiberinnen- oder Gerichtsschreiber beigeordnet. Die Gesamtzahl der Stellen bestimmt ein
-Dekret des Grossen Rates.
-2 Die Obliegenheiten der Gerichtsschreiberinnen und Gerichtsschreiber als Organ des Gerichts werden
-
-durch ein Reglement des Obergerichts festgesetzt, soweit sie sich nicht aus den Prozessgesetzen
-ergeben.
-Art. 27
-b Ernennung
-1 Die Gerichtsschreiberinnen und Gerichtsschreiber werden durch die Justiz-, Gemeinde- und
-
-Kirchendirektion ernannt. Der Regierungsrat regelt deren Zuteilung in einer Verordnung.
-2 Die Gerichtsschreiberinnen und Gerichtsschreiber müssen über eine abgeschlossene juristische
-
-Ausbildung verfügen. Diese soll in der Regel zur Eintragung in ein kantonales Anwaltsregister oder in das
-Notariatsregister des Kantons Bern berechtigen. [Fassung vom 28. 3. 2006]
-Art. 28
-
-c Stellvertretung
-1 Ist die Gerichtsschreiberin oder der Gerichtsschreiber verhindert, bezeichnet die Gerichtspräsidentin
-
-oder der Gerichtspräsident zur Stellvertretung eine Person, die die Ernennungsvoraussetzung von Artikel
-27 erfüllt.
-2 Dauert die Verhinderung mehr als acht Tage, bezeichnet die Justiz-, Gemeinde- und Kirchendirektion
-
-eine Stellvertreterin oder einen Stellvertreter aus der Zahl der übrigen Gerichtsschreiberinnen und
-Gerichtsschreiber oder der als solche wählbaren Personen.
-3 Die Verfahrensleitung kann Kanzleipersonal mit der Protokollführung beauftragen.
-
-Art. 29
-Plantondienst
-Den Plantondienst bei den Kreisgerichten sowie bei den Gerichtspräsidentinnen und den
-Gerichtspräsidenten besorgen Angestellte des Gerichts.
-4. Gerichtspräsidentinnen und Gerichtspräsidenten
-Art. 30
-Anzahl, Geschäftszuteilung
-1 Die Anzahl der Gerichtspräsidentinnen- und Gerichtspräsidentenstellen jedes Gerichtskreises wird durch
-
-ein Dekret des Grossen Rates bestimmt. [Fassung vom 6. 6. 2000]
-2 Die Obliegenheiten und Verrichtungen werden durch Reglement des Obergerichts in jedem
-
-Gerichtskreis in Sachgruppen zusammengefasst und den einzelnen Gerichtspräsidentinnen oder
-Gerichtspräsidenten nach Anhörung zugewiesen.
-Art. 30a [Eingefügt am 6. 6. 2000]
-Teilzeitstellen
-1 Freie Stellen für Gerichtspräsidentinnen und Gerichtspräsidenten können in Teilzeitstellen mit einem
-
-Beschäftigungsgrad von mindestens 50 Prozent aufgeteilt werden.
-2 Das Obergericht legt vor den Wahlen die Teilzeitstellen und deren Beschäftigungsgrade in einem
-
-Reglement fest. Die Geschäftsleitung des betroffenen Gerichtskreises und die Justiz-, Gemeinde- und
-Kirchendirektion sind vorgängig anzuhören.
-Art. 30b [Eingefügt am 6. 6. 2000]
-Veränderung des Beschäftigungsgrades
-Veränderungen des Beschäftigungsgrades von Gerichtspräsidentinnen und Gerichtspräsidenten sind
-während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber im Rahmen
-der vom Grossen Rat bewilligten Stellen (Art. 30 Abs. 1) möglich und bedürfen der Zustimmung des
-Präsidiums des Obergerichts. Die Geschäftsleitung des betroffenen Gerichtskreises und die Justiz-,
-Gemeinde- und Kirchendirektion sind vorgängig anzuhören.
-Art. 31
-Geschäftsleitung
-Für jeden Gerichtskreis wird eine Geschäftsleitung bestimmt. Näheres regelt ein Dekret des Grossen
-Rates. [Fassung vom 12. 4. 2000]
-Art. 32
-Stellvertretung
-1 Die Gerichtspräsidentinnen und Gerichtspräsidenten eines Gerichtskreises vertreten sich gegenseitig.
-
-Dauern derartige Vertretungen länger als eine Woche, sind sie dem Präsidium des Obergerichts zu
-melden.
-2 Ist eine Vertretung gemäss Absatz 1 nicht möglich, beauftragt das Präsidium des Obergerichts die
-
-Gerichtspräsidentin oder den Gerichtspräsidenten eines andern Gerichtskreises oder eine in dieses Amt
-wählbare Person ganz oder für bestimmte Amtshandlungen mit der Stellvertretung.
-3 Bei dauernder Überlastung einer Gerichtspräsidentin oder eines Gerichtspräsidenten kann das
-
-Obergericht einen Teil der Amtsgeschäfte einer Präsidentin oder einem Präsidenten eines andern
-Gerichtskreises oder einer in dieses Amt wählbaren Person übertragen.
-
-Art. 33
-Gerichtstage
-1 Die Gerichtspräsidentinnen und die Gerichtspräsidenten sind verpflichtet, so oft Sitzung zu halten, als es
-
-die rasche Erledigung der Geschäfte erfordert. Die Gerichtstermine dürfen auch ausserhalb des
-Gerichtssitzes durchgeführt werden.
-2 Die Gerichtspräsidentinnen und die Gerichtspräsidenten haben in dringenden Fällen die Amtspflichten
-
-auch ausserhalb der ordentlichen Arbeitszeit zu erfüllen.
-Art. 34
-Protokollführung
-Die Protokollführung wird durch Gerichtsschreiberinnen und Gerichtsschreiber oder durch
-Kanzleipersonal besorgt. Näheres ordnet ein Reglement des Obergerichts.
-Art. 35
-Haftgericht
-1 Das Obergericht bestimmt eine Gerichtspräsidentin beziehungsweise einen Gerichtspräsidenten oder
-
-mehrere Gerichtspräsidentinnen oder Gerichtspräsidenten am Sitz des regionalen
-Untersuchungsrichteramtes als Haftgericht und bezeichnet eine Stellvertreterin oder einen Stellvertreter.
-2 Das kantonale Untersuchungsrichteramt ist dem Haftgericht der Untersuchungsregion Bern-Mittelland
-
-zugeordnet.
-3 Sofern weder das Haftgericht noch dessen Stellvertretung erreichbar sind, wird es durch eine andere
-
-Gerichtspräsidentin oder einen andern Gerichtspräsidenten der Untersuchungsregion ersetzt.
-4 Die Tätigkeit als Haftgericht ist bei der Geschäftszuteilung gemäss Artikel 30 Absatz 2 zu
-
-berücksichtigen.
-Art. 36
-Berichterstattung
-Die Gerichtspräsidentinnen oder die Gerichtspräsidenten haben auf Ende jedes Jahres dem Obergericht
-über ihre Amtsführung und diejenige des von ihnen präsidierten Gerichts Bericht zu erstatten.
-5. Untersuchungsrichterinnen und Untersuchungsrichter
-Art. 37
-Regionale Untersuchungsrichterämter
-1 Es bestehen folgende regionale Untersuchungsrichterämter:
-
-I:
-
-Berner Jura–Seeland mit je einer französisch- und einer deutschsprachigen Abteilung:
-Amtsbezirke Aarberg, Biel, Büren, Courtelary, Erlach, Moutier, La Neuveville, Nidau,
-(Gerichtskreise I–III), mit Sitz in Biel und Zweigstelle in Moutier;
-
-II: Emmental–Oberaargau: Amtsbezirke Aarwangen, Burgdorf, Fraubrunnen, Signau, Trachselwald,
-Wangen, (Gerichtskreise IV–VI), mit Sitz in Burgdorf;
-III: Bern–Mittelland: Amtsbezirke Bern, Konolfingen, Laupen, Schwarzenburg, Seftigen
-(Gerichtskreise VII–IX), mit Sitz in Bern;
-IV: Berner Oberland: Amtsbezirke Frutigen, Interlaken, Niedersimmental, Oberhasli, Obersimmental,
-Saanen, Thun (Gerichtskreise X–XIII), mit Sitz in Thun.
-2 Durch Dekret des Grossen Rates können weitere Zweigstellen der regionalen
-
-Untersuchungsrichterämter geschaffen werden.
-Art. 38
-Anzahl, Geschäftszuteilung
-1 Die Anzahl der Untersuchungsrichterinnen- und Untersuchungsrichterstellen in jeder
-
-Untersuchungsregion wird durch ein Dekret des Grossen Rates bestimmt. [Fassung vom 6. 6. 2000]
-2 Die Obliegenheiten und Verrichtungen werden für jede Region durch Reglement des Obergerichts
-
-aufgeteilt und den einzelnen Untersuchungsrichterinnen oder Untersuchungsrichtern nach Anhörung
-
-zugewiesen.
-Art. 39
-Kantonales Untersuchungsrichteramt
-1 Für das ganze Kantonsgebiet besteht mit Sitz in Bern ein Untersuchungsrichteramt für die Wirtschafts-
-
-und Drogenkriminalität und für das organisierte Verbrechen. Es bearbeitet die bedeutenden Fälle aus
-diesem Bereich. Dem Amt ist ein Revisorat beigegeben.
-2 Die Anzahl der Stellen für die Untersuchungsrichterinnen und Untersuchungsrichter sowie für die
-
-Revisorinnen und Revisoren wird durch ein Dekret des Grossen Rates bestimmt. [Fassung vom 6. 6. 2000]
-3 Die Geschäftsleitungen des örtlich zuständigen regionalen und des kantonalen
-
-Untersuchungsrichteramtes verständigen sich direkt darüber, welche Geschäfte vom kantonalen Amt zu
-führen sind. Kommt eine Einigung nicht zustande, entscheidet die Anklagekammer.
-Art. 39a [Eingefügt am 6. 6. 2000]
-Teilzeitstellen
-Der Grosse Rat kann freie Stellen für regionale und kantonale Untersuchungsrichterinnen und
-Untersuchungsrichter in Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50 Prozent
-aufteilen. Mit der Wahl legt er den Beschäftigungsgrad fest. Das Obergericht, die Geschäftsleitung der
-betroffenen Untersuchungsregion und die Justiz-, Gemeinde- und Kirchendirektion sind vorgängig
-anzuhören.
-Art. 39b [Eingefügt am 6. 6. 2000]
-Veränderung des Beschäftigungsgrades
-Veränderungen des Beschäftigungsgrades von regionalen und kantonalen Untersuchungsrichterinnen
-und Untersuchungsrichtern sind während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen
-und Stelleninhaber im Rahmen der vom Grossen Rat bewilligten Stellen (Art. 38 Abs. 1 und Art. 39 Abs. 2)
-möglich und bedürfen der Zustimmung des Präsidiums des Obergerichts. Die Geschäftsleitung der
-betroffenen Untersuchungsregion und die Justiz-, Gemeinde- und Kirchendirektion sind vorgängig
-anzuhören.
-Art. 40
-Geschäftsleitung
-In jedes regionale sowie das kantonale Untersuchungsrichteramt wird eine Geschäftsleitung bestimmt.
-Näheres regelt ein Dekret des Grossen Rates. [Fassung vom 12. 4. 2000]
-Art. 41
-Stellvertretung
-1 Die Untersuchungsrichterinnen und Untersuchungsrichter einer Region vertreten sich gegenseitig
-
-gemäss Anordnung der Geschäftsleitung. Das gleiche gilt für die kantonalen Untersuchungsrichterinnen
-und Untersuchungsrichter.
-2 Ausnahmsweise kann die Anklagekammer in einem regionalen oder im kantonalen
-
-Untersuchungsrichteramt eine Untersuchungsrichterin oder einen Untersuchungsrichter aus einer andern
-Region oder eine in dieses Amt wählbare Person mit der Stellvertretung beauftragen.
-3 Bei dauernder Überlastung der ordentlichen Amtsinhaberinnen und Amtsinhaber kann die
-
-Anklagekammer einzelne Geschäfte oder das Obergericht auf Antrag der Anklagekammer einen Teil der
-Gesamtgeschäfte einer in das Amt als Untersuchungsrichterin oder Untersuchungsrichter wählbaren
-Person übertragen.
-Art. 42
-Protokollführung
-Die Protokollführung wird durch Kanzleipersonal besorgt oder ausnahmsweise durch
-Gerichtsschreiberinnen oder Gerichtsschreiber. Näheres ordnet ein Reglement des Obergerichts.
-Art. 43
-Berichterstattung
-Die Geschäftsleitungen der regionalen Untersuchungsrichterämter sowie des kantonalen
-
-Untersuchungsrichteramtes haben auf Ende jedes Jahres dem Obergericht über die Amtsführung Bericht
-zu erstatten.
-6. Jugendgerichte
-Art. 44
-Jugendgerichtskreise
-Zur Verwaltung der Jugendrechtspflege durch die Jugendgerichte wird der Kanton durch Dekret des
-Grossen Rates in Jugendgerichtskreise eingeteilt.
-Art. 45
-Bestand
-1 Das Jugendgericht besteht aus
-
-1. einer Jugendgerichtspräsidentin oder einem Jugendgerichtspräsidenten,
-2. vier nebenamtlichen Fachrichterinnen oder Fachrichtern,
-3. den Präsidentinnen und Präsidenten sowie je einem Mitglied der im Jugendgerichtskreis
-zuständigen Kreisgerichte.
-2 Durch Dekret des Grossen Rates können Jugendgerichtsschreiberinnen- und
-
-Jugendgerichtsschreiberstellen geschaffen sowie die Anzahl der Jugendgerichtspräsidentinnen- und präsidentenstellen und die Zahl der Fachrichterinnen und Fachrichter erhöht oder vermindert werden.
-[Fassung vom 6. 6. 2000]
-3 Das Kreisgericht wählt aus seiner Mitte das Mitglied des Jugendgerichts.
-
-Art. 45a [Eingefügt am 6. 6. 2000]
-Teilzeitstellen
-Der Grosse Rat kann freie Stellen für Jugendgerichtspräsidentinnen oder -präsidenten in Teilzeitstellen
-mit einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen. Mit der Wahl legt er den
-Beschäftigungsgrad fest. Die zuständige Strafkammer des Obergerichts und die Justiz-, Gemeinde- und
-Kirchendirektion sind vorgängig anzuhören.
-Art. 45b [Eingefügt am 6. 6. 2000]
-Veränderung des Beschäftigungsgrades
-Veränderungen des Beschäftigungsgrades von Jugendgerichtspräsidentinnen und -präsidenten sind
-während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber im Rahmen
-der vom Grossen Rat bewilligten Stellen (Art. 45 Abs. 2) möglich und bedürfen der Zustimmung der
-zuständigen Strafkammer des Obergerichts. Die Justiz-, Gemeinde- und Kirchendirektion ist vorgängig
-anzuhören.
-Art. 46
-Wahl
-1 Der Regierungsrat kann für die Wahl der Jugendgerichtspräsidentinnen und -präsidenten sowie der
-
-Fachrichterinnen und Fachrichter Wahlvorschläge unterbreiten.
-2 Die Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber [Fassung vom 27. 1. 1998] werden auf
-
-Vorschlag der Justiz-, Gemeinde- und Kirchendirektion durch den Regierungsrat gewählt.
-3 Wählbar als Fachrichterin oder Fachrichter sind im Gerichtskreis wohnhafte und stimmberechtigte
-
-Personen, die sich über eine hinreichende Ausbildung oder erfolgreiche Tätigkeit in der
-Jugendrechtspflege oder der Jugenderziehung und -fürsorge ausweisen.
-Art. 47
-Spruchbehörden
-1 Die Jugendgerichte üben die Rechtspflege in den Jugendgerichtskreisen aus durch
-
-1. die Jugendgerichtspräsidentinnen und -präsidenten,
-
-2. das Kollegialgericht als
 a
 
-Dreierkammer, bestehend aus der Jugendgerichtspräsidentin oder dem
-Jugendgerichtspräsidenten und zwei Fachrichterinnen oder Fachrichtern,
+das Obergericht und
 
 b
 
-Fünferkammer, bestehend aus der durch die Präsidentin oder den Präsidenten und ein
-Mitglied des örtlich zuständigen Kreisgerichts (Art. 372 StGB [SR 311.0]) ergänzten
-Dreierkammer.
+das Verwaltungsgericht.
 
-2 Für die Beschlussfassung in den Kammern ist die Anwesenheit sämtlicher Mitglieder notwendig.
-3 Das Jugendrechtspflegegesetz bestimmt, welche Befugnisse der Jugendgerichtsschreiberin oder dem
+3 Die kantonal zuständigen Gerichtsbehörden sind
 
-Jugendgerichtsschreiber [Fassung vom 27. 1. 1998] übertragen werden können.
+a
+
+das kantonale Zwangsmassnahmengericht,
+
+b
+
+das Wirtschaftsstrafgericht,
+
+c
+
+das Jugendgericht,
+
+d
+
+die Steuerrekurskommission,
+
+e
+
+die Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern,
+
+f
+
+die Enteignungsschätzungskommission,
+
+g
+
+die Bodenverbesserungskommission.
+
+4 Regionale Gerichtsbehörden sind
+
+a
+
+die Regionalgerichte,
+
+b
+
+die regionalen Zwangsmassnahmengerichte,
+
+c
+
+die regionalen Schlichtungsbehörden.
+
+5 Die Gerichtsbehörden nehmen die ihnen gemäss Gesetz zugewiesenen Aufgaben in der Rechtspflege
+
+wahr.
+Art. 3
+
+Staatsanwaltschaft
+1 Zur Staatsanwaltschaft gehören
+
+a
+
+die Generalstaatsanwaltschaft,
+
+b
+
+die kantonalen Staatsanwaltschaften,
+
+c
+
+die regionalen Staatsanwaltschaften.
+
+2 Die Staatsanwaltschaft nimmt die ihr gemäss Gesetz zugewiesenen Aufgaben im Bereich der
+
+Strafverfolgung wahr.
+2. Grundsätze der Organisation und Führung
+Art. 4
+Unabhängigkeit
+Die Gerichtsbehörden und die Staatsanwaltschaft sind in der Rechtsprechung und Strafverfolgung
+unabhängig und nur dem Recht verpflichtet.
+Art. 5
+Selbstverwaltung und Zusammenarbeit
+1 Die Gerichtsbehörden und die Staatsanwaltschaft verwalten sich selbst, soweit dieses Gesetz nichts
+
+anderes bestimmt.
+2 Sie können in Bereichen zusammenarbeiten, in denen der wirtschaftliche und sparsame Einsatz der
+
+Mittel dies sinnvoll erscheinen lässt.
+3 Sie können mit den zuständigen Direktionen der kantonalen Verwaltung vereinbaren, dass diese
+
+Verwaltungsaufgaben, namentlich in den Bereichen Personaladministration sowie Finanz- und
+Rechnungswesen, in ihrem Auftrag erfüllen. Davon ausgenommen sind hoheitliche Verwaltungsaufgaben,
+namentlich Verfügungsbefugnisse.
+Art. 6
+Infrastruktur
+1 Für die Bereitstellung, die Bewirtschaftung und den Unterhalt der von den Gerichtsbehörden und der
+
+Staatsanwaltschaft benötigten Grundstücke und Gebäude sowie Informatik- und Kommunikationssysteme
+sind die zuständigen Direktionen der kantonalen Verwaltung verantwortlich.
+2 Die Justizleitung meldet den Bedarf der Gerichtsbehörden und der Staatsanwaltschaft frühzeitig bei der
+
+zuständigen Direktion an. Diese trägt deren Bedürfnisse unter Berücksichtigung der anwendbaren
+kantonalen Vorgaben angemessen Rechnung.
+Art. 7
+Zusammenarbeit mit der Polizei- und Militärdirektion
+1 Die Gerichtsbehörden und die Staatsanwaltschaft können zur Gewährleistung von Sicherheit, Ruhe und
+
+Ordnung während der Verhandlungen Unterstützung durch die Kantonspolizei verlangen.
+2 Zuführungen und Transporte von Personen sind im Auftrag der Gerichtsbehörden oder der
+
+Staatsanwaltschaft durch die zuständige Stelle der Polizei- und Militärdirektion vorzunehmen.
+Art. 8
+Akkreditierung
+Für die Gerichtsberichterstattung können das Obergericht und das Verwaltungsgericht für sich und für die
+unter ihrer Aufsicht stehenden Gerichtsbehörden eine Akkreditierung vorsehen.
+3. Steuerung von Finanzen und Leistungen
+Art. 9
+Grundsatz
+1 Soweit dieses Gesetz nichts anderes bestimmt, gilt die Gesetzgebung über die Steuerung von Finanzen
+
+und Leistungen sinngemäss.
+2 Die Grundsätze der Wirkungsorientierung und der Erlösorientierung sind nicht anwendbar.
+
+Art. 10
+Ziele und Ressourcenbedarf
+Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft legen jährlich ihre jeweiligen
+Leistungsziele fest und leiten daraus den Ressourcenbedarf ab.
+Art. 11
+Voranschlag, Aufgaben- und Finanzplan
+1 Der Voranschlag und der Aufgaben- und Finanzplan gliedern sich in die folgenden Produktgruppen:
+
+a
+
+Zivil- und Strafgerichtsbarkeit,
+
+b
+
+Verwaltungsgerichtsbarkeit,
+
+c
+
+Staatsanwaltschaft.
+
+2 Verantwortlich für die Produktgruppe Zivil- und Strafgerichtsbarkeit ist das Obergericht, für die
+
+Produktgruppe Verwaltungsgerichtsbarkeit das Verwaltungsgericht und für die Produktgruppe
+Staatsanwaltschaft die Generalstaatsanwaltschaft.
+3 Für die drei Produktgruppen wird gesamthaft eine Besondere Rechnung geführt.
+4 Der Voranschlag sowie der Aufgaben- und Finanzplan sind vor der Weiterleitung an den Regierungsrat
+
+der Justizkommission des Grossen Rates zur Kenntnis zu bringen.
+5 Der Regierungsrat übernimmt den durch die Justizleitung erarbeiteten Voranschlag und den Aufgaben-
+
+und Finanzplan unverändert in den Voranschlag und in den Aufgaben- und Finanzplan des Kantons und
+nimmt dazu Stellung.
+Art. 12
+Geschäftsreglemente
+1 Die Gerichtsbehörden und die Staatsanwaltschaft erlassen für den Bereich der Geschäftsführung
+
+Reglemente.
+2 Die Reglemente enthalten insbesondere Vorschriften betreffend
+
+a
+
+die Organisation,
+
+b
+
+die Geschäftszuteilung,
+
+c
+
+den allgemeinen Ablauf des Geschäftsgangs,
+
+d
+
+die Aufgaben, Kompetenzen und Verantwortlichkeiten der verschiedenen Organe,
+
+e
+
+die Regelung der Stellvertretung,
+
+f
+
+die Information der Öffentlichkeit über die Rechtsprechung und Aufgabenerfüllung der
+Gerichtsbehörden und der Staatsanwaltschaft.
+
+4. Aufsicht und Oberaufsicht
+Art. 13
+Aufsicht und Oberaufsicht
+1 Das Obergericht, das Verwaltungsgericht, die Generalstaatsanwaltschaft und die Justizleitung stehen
+
+unter der Oberaufsicht des Grossen Rates.
+2 Die Zwangsmassnahmengerichte, das Wirtschaftsstrafgericht, das Jugendgericht, die Regionalgerichte
+
+und die regionalen Schlichtungsbehörden stehen unter der Aufsicht des Obergerichts.
+3 Die Steuerrekurskommission, die Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen
+
+und Fahrzeugführern, die Enteignungsschätzungskommission und die Bodenverbesserungskommission
+stehen unter der Aufsicht des Verwaltungsgerichts.
+4 Die Staatsanwältinnen und Staatsanwälte sowie die Jugendanwältinnen und Jugendanwälte stehen
+
+unter der Aufsicht der Generalstaatsanwaltschaft.
+Art. 14
+Ressourcenvereinbarung
+
+Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft schliessen mit den unter
+ihrer Aufsicht stehenden Behörden jährlich Ressourcenvereinbarungen ab, in denen insbesondere die
+Produkte und die Saldi der Produkte festgelegt werden.
+Art. 15
+Genehmigung der Reglemente
+Die Geschäftsreglemente der Behörden, die unter der Aufsicht des Obergerichts, des Verwaltungsgerichts
+oder der Generalstaatsanwaltschaft stehen, bedürfen der Genehmigung durch das jeweils zuständige
+Aufsichtsorgan.
+5. Sprache
+Art. 16
+Der Grosse Rat legt die Gerichts- und die Verfahrenssprache der Gerichtsbehörden und der
+Staatsanwaltschaft durch Dekret fest.
+6. Justizleitung
+Art. 17
+Zusammensetzung und Organisation
+1 Die Justizleitung ist das gemeinsame Organ von Obergericht, Verwaltungsgericht und
+
+Generalstaatsanwaltschaft.
+2 Sie setzt sich zusammen aus den Präsidentinnen oder Präsidenten des Obergerichts und des
+
+Verwaltungsgerichts sowie der Generalstaatsanwältin oder dem Generalstaatsanwalt.
+3 Sie regelt ihre Organisation und das Verfahren der Entscheidfällung durch Reglement.
+4 Bei Sitzungen der ständigen Kommissionen des Grossen Rates kann sich die Vertretung der
+
+Justizleitung durch Sachverständige begleiten lassen.
+Art. 18
+Aufgaben und Ausgabenbefugnisse
+1 Die Justizleitung nimmt die folgenden Aufgaben wahr:
+
+a
+
+Sie ist Ansprechpartnerin des Grossen Rates und des Regierungsrates bei allen Fragen, die
+sowohl die Gerichtsbehörden als auch die Staatsanwaltschaft betreffen.
+
+b
+
+Sie erstellt den Voranschlag und den Aufgaben- und Finanzplan der Gerichtsbehörden und der
+Staatsanwaltschaft.
+
+c
+
+Sie nimmt Stellung zu Regelungen des Regierungsrates, welche die Gerichtsbehörden oder die
+Staatsanwaltschaft betreffen.
+
+d
+
+Sie regelt die Ausgabenbefugnisse der Gerichtsbehörden und der Staatsanwaltschaft im
+Rahmen der Vorschriften der Gesetzgebung über die Steuerung von Finanzen und Leistungen.
+
+e
+
+Sie unterbreitet dem Grossen Rat jährlich einen Geschäftsbericht.
+
+f
+
+Sie vertritt im Grossen Rat den Voranschlag, den Aufgaben- und Finanzplan und den
+Geschäftsbericht und bezeichnet zu diesem Zweck eine Vertreterin oder einen Vertreter.
+
+g
+
+Sie nimmt die Verwaltungsaufgaben, welche die Gesetzgebung über die Steuerung von Finanzen
+und Leistungen dem Regierungsrat für den Bereich der kantonalen Verwaltung einräumt, für die
+Bereiche der Gerichtsbarkeit und der Staatsanwaltschaft wahr, soweit dieses Gesetz nichts
+anderes bestimmt.
+
+h
+
+Sie kann mit Zustimmung der Justizkommission des Grossen Rates nachkreditpflichtige
+Abweichungen der im Voranschlag beschlossenen Saldi bewilligen, wenn diese eine Million
+Franken pro Produktgruppe nicht übersteigen.
+
+i
+
+Sie ist im Rahmen der gesetzlichen Vorgaben verantwortlich für die strategischen Leitlinien in
+den Bereichen Personal-, Finanz- und Rechnungswesen sowie Informatikmanagement und führt
+darüber ein Controlling. Sie kann den Gerichtsbehörden und der Staatsanwaltschaft
+entsprechende Weisungen erteilen sowie die notwendigen Reglemente erlassen.
+
+k
+
+Sie leitet die Stabstelle für Ressourcen, regelt deren Organisation und Aufgaben durch
+Reglement und stellt deren Leitung sowie deren übriges Personal an.
+
+2 Die Justizleitung beschliesst über
+
+a
+
+neue einmalige Ausgaben bis eine Million Franken,
+
+b
+
+neue wiederkehrende Ausgaben bis 200 000 Franken,
+
+c
+
+gebundene Ausgaben.
+
+Art. 19
+Stabstelle für Ressourcen
+1 Die Justizleitung verfügt über eine Stabstelle für Ressourcen, welche die Personaladministration, das
+
+Finanz- und Rechnungswesen sowie das Informatikwesen für die Gerichtsbehörden und die
+Staatsanwaltschaft in Zusammenarbeit mit deren Ressourcenverantwortlichen besorgt.
+2 Die Leiterin oder der Leiter der Stabstelle für Ressourcen nimmt mit beratender Stimme an den
+
+Sitzungen der Justizleitung teil.
+3 Sie oder er arbeitet eng mit den Fachverantwortlichen für Ressourcen der Gerichtsbehörden und der
+
+Staatsanwaltschaft zusammen und kann diesen personal- und finanztechnische Weisungen erteilen.
+7. Behördenmitglieder und Personal
+Art. 20
+Begriffe
+1 Hauptamtliche Richterinnen und Richter gehen neben ihrem Amt keiner anderen Haupttätigkeit nach.
+
+Nebenamtliche Richterinnen und Richter üben ihr Amt in der Regel neben einer anderen, nicht
+richterlichen Tätigkeit aus.
+2 Vollzeitlich tätige Richterinnen und Richter arbeiten mit einem Beschäftigungsgrad von 100 Prozent.
+
+Teilzeitlich tätige Richterinnen und Richter arbeiten mit einem Beschäftigungsgrad unter 100 Prozent.
+3 Ordentliche Richterinnen und Richter werden auf eine ordentliche Amtsdauer gewählt.
+
+Ausserordentliche Richterinnen und Richter werden für eine kürzere Dauer gewählt oder im Einzelfall
+eingesetzt.
+4 Gerichtspräsidentinnen und Gerichtspräsidenten sind hauptamtliche erstinstanzliche Richterinnen und
+
+Richter.
+5 Ersatzrichterinnen und Ersatzrichter sowie Ersatzmitglieder werden zur Entlastung auf eine ordentliche
+
+Amtszeit gewählt und eingesetzt.
+6 Fachrichterinnen und Fachrichter verfügen über ein den Prozessgegenstand betreffendes Fachwissen,
+
+müssen jedoch über keine juristische Ausbildung verfügen.
+7 Laienrichterinnen und Laienrichter üben berufsmässig keine juristische Tätigkeit aus.
+
+Art. 21
+Wahl, Wiederwahl und Anzahl der Richterinnen und Richter
+1 Soweit dieses Gesetz nichts anderes bestimmt, wählt der Grosse Rat alle Richterinnen und Richter. Er
+
+kann nach Anhörung des Obergerichts oder des Verwaltungsgerichts freie Stellen in Teilzeitstellen mit
+einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen. Mit der Wahl der teilzeitlich tätigen
+Richterinnen und Richter legt er deren Beschäftigungsgrad fest.
+2 Die Justizkommission des Grossen Rates bereitet die Wahlen und Wiederwahlen vor und regelt das
+
+Nähere durch Reglement.
+3 Sie unterbreitet dem Grossen Rat nach Anhörung des Obergerichts, des Verwaltungsgerichts, der
+
+Generalstaatsanwaltschaft, des bernischen Anwaltsverbands sowie des Verbands bernischer Richterinnen
+und Richter eine Wahlempfehlung für jede zu besetzende Richterstelle und entscheidet, welche Personen
+zur Wiederwahl vorgeschlagen werden.
+4 Der Grosse Rat legt nach Anhörung der Justizkommission und der betroffenen Gerichtsbehörden die
+
+Höchstzahl der Stellen der hauptamtlichen Richterinnen und Richter sowie der Vorsitzenden und der
+Mitglieder der regionalen Schlichtungsbehörden durch Dekret fest.
+5 Ebenfalls durch Dekret regelt er die Wahlvoraussetzungen für Richterinnen und Richter, soweit sie nicht
+
+durch dieses Gesetz bestimmt sind. Für die Wahl der miet- und der arbeitsrechtlichen Fachrichterinnen
+und Fachrichter steht den Mieter- und Vermieterorganisationen beziehungsweise den Arbeitgeber- und
+Arbeitnehmerorganisationen ein Vorschlagsrecht zu.
+Art. 22
+Wahl, Anstellung und Anzahl der Staatsanwältinnen und Staatsanwälte
+1 Der Grosse Rat wählt die Generalstaatsanwältin oder den Generalstaatsanwalt sowie die
+
+stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte.
+2 Die Generalstaatsanwaltschaft stellt die leitenden und die übrigen Staatsanwältinnen und Staatsanwälte
+
+sowie die Jugendanwältinnen und Jugendanwälte an und begründet mit diesen Arbeitsverhältnisse durch
+öffentlich-rechtlichen Arbeitsvertrag.
+3 Der Grosse Rat legt nach Anhörung der Justizkommission und nach Anhörung der
+
+Generalstaatsanwältin oder des Generalstaatsanwaltes die Höchstzahl der Stellen der Staatsanwältinnen
+und Staatsanwälte sowie der Jugendanwältinnen und Jugendanwälte durch Dekret fest.
+Art. 23
+Amtseid, Gelübde
+1 Alle vom Grossen Rat gewählten Mitglieder der Gerichtsbehörden und der Generalstaatsanwaltschaft
+
+legen vor dem Amtsantritt den Eid oder das Gelübde ab.
+2 Für den Eid oder das Gelübde sind die Formeln nach Artikel 3 des Gesetzes vom 8. November 1988
+
+über den Grossen Rat (GRG) [BSG 151.21] anwendbar.
+Art. 24
+Amtsdauer, Ersatzwahlen
+1 Die Amtsdauer der Mitglieder der Gerichtsbehörden und der Generalstaatsanwaltschaft beträgt sechs
+
+Jahre.
+2 Ersatzwahlen werden für den Rest der Amtsdauer vorgenommen.
+
+Art. 25
+Wahl der Präsidien der obersten Gerichte und der kantonal zuständigen Gerichtsbehörden
+1 Der Grosse Rat wählt aus den hauptamtlichen Richterinnen und Richtern des jeweiligen Gerichts die
+
+Präsidentin oder den Präsidenten des Obergerichts sowie die Präsidentin oder den Präsidenten des
+Verwaltungsgerichts.
+2 Jedes Gericht kann eine oder mehrere Personen zur Wahl vorschlagen.
+3 Die Wahl erfolgt für drei Jahre; einmalige Wiederwahl ist zulässig.
+4 Der Grosse Rat wählt aus den hauptamtlichen Richterinnen und Richtern die Präsidien der kantonal
+
+zuständigen Gerichtsbehörden. Bei der Steuerrekurskommission wählt er zusätzlich eine Vizepräsidentin
+oder einen Vizepräsidenten. Die Wahl erfolgt für drei Jahre; Wiederwahl ist zulässig.
+Art. 26
+Ausserordentliche Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte
+1 Bei Überlastung oder aus anderen wichtigen Gründen können das Obergericht und das
+
+Verwaltungsgericht für die unter ihrer jeweiligen Aufsicht stehenden Gerichtsbehörden eine in das jeweilige
+Amt wählbare Person für eine befristete Zeit als ausserordentliche Richterin oder ausserordentlichen
+Richter einsetzen.
+2 Aus denselben Gründen kann die Generalstaatsanwaltschaft für die unter ihrer Aufsicht stehenden
+
+Staatsanwaltschaften eine in das jeweilige Amt ernennbare Person als ausserordentliche Staatsanwältin
+oder ausserordentlichen Staatsanwalt einsetzen.
+Art. 27
+Unvereinbarkeit in der Funktion
+1 Die Mitglieder einer Gerichtsbehörde oder der Staatsanwaltschaft dürfen weder dem Grossen Rat noch
+
+dem Regierungsrat noch der kantonalen Verwaltung angehören.
+2 Mit Ausnahme der arbeitsrechtlichen Fachrichterinnen und Fachrichter dürfen Mitglieder eines
+
+regionalen Gerichts nicht einer regionalen Schlichtungsbehörde angehören.
+Art. 28
+Unvereinbarkeit in der Person
+Ehegatten, eingetragene Partnerinnen oder Partner sowie Verwandte in gerader Linie dürfen nicht
+gleichzeitig als Richterinnen und Richter, Vorsitzende oder Staatsanwältinnen und Staatsanwälte
+demselben Gericht, derselben Schlichtungsbehörde oder der Generalstaatsanwaltschaft angehören.
+Art. 29
+Wählbarkeit
+1 Soweit dieses Gesetz nichts anderes bestimmt, müssen die Mitglieder der Gerichtsbehörden und der
+
+Staatsanwaltschaft über ein Anwaltspatent oder das bernische Notariatspatent verfügen.
+2 Beide Amtssprachen verstehen und sprechen müssen
+
+a
+
+die Mitglieder des Obergerichts,
+
+b
+
+die Mitglieder des Verwaltungsgerichts,
+
+c
+
+die Mitglieder des kantonalen Zwangsmassnahmengerichts,
+
+d
+
+die Mitglieder des Wirtschaftsstrafgerichts,
+
+e
+
+die Präsidentin oder der Präsident des Jugendgerichts,
+
+f
+
+die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der
+Steuerrekurskommission,
+
+g
+
+die Präsidentin oder der Präsident der Rekurskommission für Massnahmen gegenüber
+Fahrzeugführerinnen und Fahrzeugführern,
+
+h
+
+die Präsidentin oder der Präsident der Enteignungsschätzungskommission,
+
+i
+
+die Präsidentin oder der Präsident der Bodenverbesserungskommission,
+
+k
+
+die oder der Vorsitzende der regionalen Schlichtungsbehörde Bern-Mittelland,
+
+l
+
+die Generalstaatsanwältin oder der Generalstaatsanwalt und deren oder dessen Stellvertretung.
+
+Art. 30
+Nebenbeschäftigungen und öffentliche Ämter
+1 Die Mitglieder der Gerichtsbehörden und der Staatsanwaltschaft bedürfen einer Bewilligung für die
+
+Ausübung von Nebenbeschäftigungen und öffentlichen Ämtern. Keiner Bewilligung für die Ausübung von
+Nebenbeschäftigungen bedürfen Mitglieder von Gerichtsbehörden, die ihre Funktion nur im Nebenamt
+ausüben.
+2 Die Bewilligung erteilt
+
+a
+
+die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des
+Verwaltungsgerichts und der Generalstaatsanwaltschaft,
+
+b
+
+das Obergericht und das Verwaltungsgericht je für die Mitglieder der von ihnen beaufsichtigten
+Gerichtsbehörden,
+
+c
+
+die Generalstaatsanwaltschaft für die Mitglieder der kantonalen und der regionalen
+Staatsanwaltschaften.
+
+3 Richterinnen und Richter dürfen keine Tätigkeit ausüben, welche die Erfüllung der Amtspflichten, die
+
+Unabhängigkeit oder das Ansehen der Gerichtsbehörde beeinträchtigt.
+4 Hauptamtliche Richterinnen und Richter dürfen Dritte nicht berufsmässig vor einer Gerichts- oder
+
+Verwaltungsbehörde des Kantons vertreten.
+5 Mit Ausnahme der Mitglieder der Steuerrekurskommission dürfen nebenamtliche Richterinnen und
+
+Richter vor der Gerichtsbehörde, an der sie tätig sind, nicht berufsmässig Dritte vertreten.
+Art. 31
+Taggelder und Reiseentschädigungen
+1 Die nebenamtlichen Richterinnen und Richter sowie die Fachrichterinnen und Fachrichter erhalten für
+
+ihre Mitwirkung eine angemessene Entschädigung.
+2 Der Grosse Rat regelt die Taggelder und Reiseentschädigungen durch Dekret.
+
+Art. 32
+Verantwortlichkeit
+Die strafrechtliche Verfolgung eines Mitglieds des Obergerichts, des Verwaltungsgerichts oder der
+Generalstaatsanwaltschaft wegen Verbrechen oder Vergehen im Amt bedarf der Ermächtigung des
+Grossen Rates.
+Art. 33
+Gerichtsschreiberinnen und Gerichtsschreiber, juristische und nichtjuristische Sekretärinnen und Sekretäre
+1 Die Gerichtsbehörden verfügen über Gerichtsschreiberinnen und Gerichtsschreiber sowie
+
+nichtjuristische Sekretärinnen und Sekretäre. Deren Anzahl wird von der jeweiligen Gerichtsbehörde im
+Rahmen der zur Verfügung stehenden Mittel festgesetzt.
+2 Die Staatsanwaltschaft verfügt über juristische und nichtjuristische Sekretärinnen und Sekretäre. Deren
+
+Anzahl wird von der jeweiligen Staatsanwaltschaft im Rahmen der ihr zur Verfügung stehenden Mittel
+festgesetzt.
+3 Die Gerichtsschreiberinnen und Gerichtsschreiber sowie die juristischen Sekretärinnen und Sekretäre
+
+verfügen in der Regel über ein Anwaltspatent oder das bernische Notariatspatent.
+4 Die Aufgaben und Kompetenzen der Gerichtsschreiberinnen und Gerichtsschreiber sowie der
+
+juristischen Sekretärinnen und Sekretäre werden durch Reglement geregelt. Vorbehalten bleiben
+spezialgesetzlich geregelte Aufgaben, Kompetenzen und Verantwortlichkeiten.
+5 Zur rechtsgültigen Besetzung des Spruchkörpers gehört eine Protokollführerin oder ein Protokollführer.
+
+Art. 34
+Anwendbares Recht
+Die Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter der Gerichtsbehörden und der
+Staatsanwaltschaft richten sich nach der Personalgesetzgebung, sofern dieses Gesetz nichts anderes
+bestimmt.
+8. Oberste Gerichte
+8.1 Obergericht
+Art. 35
+Stellung, Sitz und Gliederung
+1 Das Obergericht ist im Rahmen der gesetzlichen Zuständigkeitsordnung die oberste kantonale
+
+rechtsprechende Behörde in Zivil- und Strafsachen. Es hat seinen Sitz in Bern.
+2 Es gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung.
+3 Das Handelsgericht, die Aufsichtsbehörde in Betreibungs- und Konkurssachen und die
+
+Rekurskommission für fürsorgerische Freiheitsentziehungen gehören der Zivilabteilung an.
+4 Die Anwaltsaufsichtsbehörde sowie die Anwaltsprüfungskommission sind dem Obergericht administrativ
+
+angegliedert.
+Art. 36
+Gerichtsleitung
+Die Gerichtsleitung obliegt der Präsidentin oder dem Präsidenten, dem Plenum, der Geschäftsleitung und
+der Erweiterten Geschäftsleitung.
+Art. 37
+Präsidium
+1 Die Präsidentin oder der Präsident des Obergerichts sorgt für den ordnungsgemässen Geschäftsgang
+
+der Zivil- und Strafgerichtsbarkeit.
+2 Sie oder er steht den Organen der Gerichtsleitung sowie der Leitung Controlling vor. Sie oder er vertritt
+
+das Gericht nach aussen.
+
+3 Sie oder er wird durch eine Vizepräsidentin oder einen Vizepräsidenten vertreten.
+
+Art. 38
+Plenum
+1 Die hauptamtlichen Richterinnen und Richter bilden das Plenum.
+2 Das Plenum nimmt die folgenden Aufgaben wahr:
+
+a
+
+die Festlegung der Grundsätze für die Zivil-, Straf- und Jugendgerichtsbarkeit sowie die
+Genehmigung der Strategie und des Konzepts über die Aufsicht und das Controlling,
+
+b
+
+den Erlass von Reglementen, insbesondere über die Organisation und die Verwaltung des
+Gerichts sowie über die Aufsicht,
+
+c
+
+die Zuweisung der Richterinnen und Richter an die Abteilungen, an das Handelsgericht, die
+Aufsichtsbehörde in Betreibungs- und Konkurssachen und die Rekurskommission für
+fürsorgerische Freiheitsentziehungen,
+
+d
+
+die Wahl der Abteilungspräsidentinnen und Abteilungspräsidenten,
+
+e
+
+die Wahl der Mitglieder der Anwaltsaufsichtsbehörde und der Anwaltsprüfungskommission,
+
+f
+
+die weiteren Wahlen, soweit diese nicht durch Reglement einem anderen Organ des
+Obergerichts zugewiesen sind,
+
+g
+
+die Vorschläge zuhanden des Grossen Rates betreffend die Wahl der Präsidentin oder des
+Präsidenten des Obergerichts sowie die Errichtung von Teilzeitstellen,
+
+h
+
+die Genehmigung der Leistungsziele, des Voranschlags, des Aufgaben- und Finanzplanes sowie
+des Geschäftsberichts zuhanden der Justizleitung,
+
+i
+
+die Anstellung der Generalsekretärin oder des Generalsekretärs und die Bezeichnung der
+Stellvertreterin oder des Stellvertreters,
+
+k
+
+die Anstellung der oder des Fachverantwortlichen für Ressourcen und die Bezeichnung der
+Stellvertreterin oder des Stellvertreters,
+
+l
+
+den Entscheid über Veränderungen des Beschäftigungsgrads von Oberrichterinnen und
+Oberrichtern während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und
+Stelleninhaber, wenn die Summe der Stellenprozente dadurch nicht erhöht wird,
+
+m die Patentierung der Anwältinnen und Anwälte.
+Art. 39
+Geschäftsleitung
+1 Die Geschäftsleitung des Obergerichts setzt sich zusammen aus
+
+a
+
+der Präsidentin oder dem Präsidenten des Obergerichts,
+
+b
+
+den Abteilungspräsidentinnen und Abteilungspräsidenten,
+
+c
+
+der Generalsekretärin oder dem Generalsekretär,
+
+d
+
+der oder dem Fachverantwortlichen für Ressourcen.
+
+2 Sie ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem
+
+anderen Organ zugewiesen sind, insbesondere für
+a
+
+die Festlegung der Leistungsziele und die Verabschiedung des Voranschlags, des Aufgabenund Finanzplans sowie des Geschäftsberichts,
+
+b
+
+die Anstellung der Leiterin oder des Leiters Controlling auf Antrag der Präsidentin oder des
+Präsidenten des Obergerichts,
+
+c
+
+die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber und deren Zuteilung an die
+Abteilungen auf Antrag der Abteilungspräsidentinnen und Abteilungspräsidenten,
+
+d
+
+die Anstellung des administrativen Personals und dessen Zuteilung auf Antrag des betreffenden
+Abteilungspräsidiums, der Generalsekretärin oder des Generalsekretärs und der oder des
+Fachverantwortlichen für Ressourcen,
+
+e
+
+die Wahl der Geschäftsleiterinnen oder Geschäftsleiter der Regionalgerichte und des
+Jugendgerichts,
+
+f
+
+die Verfügbarkeit genügender wissenschaftlicher oder administrativer Dienstleistungen,
+
+g
+
+die Aufsicht,
+
+h
+
+die Stellungnahmen an die Justizkommission des Grossen Rates zur Wahl und Wiederwahl der
+Richterinnen und Richter,
+
+i
+
+den Entscheid über Veränderungen des Beschäftigungsgrads von Richterinnen und Richtern der
+ersten Instanz während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und
+Stelleninhaber, wenn die Summe der Stellenprozente dadurch nicht erhöht wird,
+
+k
+
+die Wahl von ausserordentlichen Richterinnen und Richtern der ersten Instanz,
+
+l
+
+die regionale Zuordnung der erstinstanzlichen Richterinnen und Richter,
+
+m den Abschluss von Ressourcenvereinbarungen mit den beaufsichtigten Gerichtsbehörden,
+n
+
+die Beschlussfassung über die administrative Zusammenarbeit mit anderen Gerichtsbehörden
+und der Staatsanwaltschaft,
+
+o
+
+den Abschluss von Vereinbarungen zur Übertragung von Verwaltungsaufgaben,
+
+p
+
+den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen Abteilungen,
+
+q
+
+die Vorbereitung und Antragstellung in allen Geschäften des Plenums.
+
+Art. 40
+Erweiterte Geschäftsleitung
+1 Die Geschäftsleitung des Obergerichts bildet zusammen mit den Geschäftsleiterinnen und
+
+Geschäftsleitern der Regionalgerichte die Erweiterte Geschäftsleitung.
+2 Die Erweiterte Geschäftsleitung ist das instanzenübergreifende Koordinationsorgan der Zivil- und
+
+Strafgerichtsbarkeit.
+3 Die Geschäftsleiterinnen und Geschäftsleiter der Regionalgerichte nehmen auch die Interessen der
+
+anderen in der Region ansässigen kantonalen und regionalen Gerichtsbehörden wahr.
+4 Das Geschäftsreglement des Obergerichts regelt die Zuständigkeiten der Erweiterten Geschäftsleitung.
+
+Art. 41
+Generalsekretariat
+1 Die Generalsekretärin oder der Generalsekretär unterstützt die Organe der Gerichtsleitung bei der
+
+Wahrnehmung ihrer Aufgaben.
+2 Sie oder er führt das Sekretariat des Präsidiums und des Plenums und leitet das Generalsekretariat.
+3 Sie oder er koordiniert die Information der Öffentlichkeit.
+
+Art. 42
+Fachverantwortung für Ressourcen
+Die oder der Fachverantwortliche für Ressourcen ist zuständig für das Personal-, Finanz- und
+Rechungswesen sowie für die Informatik und die übrigen zentralen Dienste vorbehältlich der
+Zuständigkeiten der Stabstelle für Ressourcen der Justizleitung.
+Art. 43
+Abteilungen
+1 Die Abteilungen sorgen für die Einheitlichkeit der Rechtsprechung.
+2 Sie beantragen dem Plenum die Wahl einer Abteilungspräsidentin oder eines Abteilungspräsidenten für
+
+die Dauer von drei Jahren und wählen je eine Stellvertreterin oder einen Stellvertreter. Wiederwahl ist
+zulässig.
+3 Sie können sich in Kammern gliedern.
+
+Art. 44
+
+Abteilungspräsidentin oder Abteilungspräsident
+1 Die Abteilungspräsidentin oder der Abteilungspräsident führt die Abteilung und ist verantwortlich für die
+
+Fallzuteilung und den Belastungsausgleich.
+2 Sie oder er entscheidet über den Beizug von Ersatzrichterinnen und Ersatzrichtern.
+3 Sie oder er ist gleichzeitig Vizepräsidentin oder Vizepräsident des Obergerichts.
+4 Ihr oder ihm ist eine leitende Gerichtsschreiberin oder ein leitender Gerichtsschreiber sowie eine
+
+Kanzleichefin oder ein Kanzleichef beigeordnet.
+Art. 45
+Spruchkörper
+1 Die Urteilsfindung erfolgt in Dreierbesetzung, soweit das Gesetz nichts anderes bestimmt.
+2 Die Urteile des Handelsgerichts werden durch drei Richterinnen oder Richter gefällt, davon zwei
+
+Fachrichterinnen oder Fachrichter. Auf Antrag aller Parteien im Schriftenwechsel oder auf Anordnung der
+Instruktionsrichterin oder des Instruktionsrichters wirken ein weiteres juristisches Mitglied und eine dritte
+Fachrichterin oder ein dritter Fachrichter mit. Für die Anordnung vorsorglicher Massnahmen vor Eintritt der
+Rechtshängigkeit ist die Präsidentin oder der Präsident zuständig.
+3 Die Urteile der Rekurskommission für fürsorgerische Freiheitsentziehungen werden durch drei
+
+Richterinnen oder Richter gefällt, davon zwei Fachrichterinnen oder Fachrichter.
+4 Begehren um Abberufung von hauptamtlichen Behördenmitgliedern werden durch die Zivilabteilung in
+
+Fünferbesetzung behandelt.
+5 Bei Bedarf sind die Richterinnen und Richter zur gegenseitigen Aushilfe verpflichtet.
+
+Art. 46
+Abstimmung
+1 Das Plenum, die Geschäftsleitung, die Erweiterte Geschäftsleitung und die Abteilungen beschliessen mit
+
+der absoluten Mehrheit der abgegebenen Stimmen, soweit dieses Gesetz nichts anderes bestimmt. Die
+teilzeitlich tätigen Richterinnen und Richter haben volles Stimmrecht. Damit ein Beschluss gültig zustande
+kommt, muss mehr als die Hälfte aller Mitglieder daran teilnehmen.
+2 Bei Stimmengleichheit ist die Stimme der Präsidentin oder des Präsidenten ausschlaggebend; bei
+
+Wahlen entscheidet das Los.
+3 Im Bereich der Rechtsprechung ist Stimmenthaltung nicht zulässig.
+4 Zirkulationsbeschlüsse sind zulässig.
+
+8.2 Verwaltungsgericht
+Art. 47
+Stellung, Sitz und Gliederung
+1 Das Verwaltungsgericht ist im Rahmen der gesetzlichen Zuständigkeitsordnung die oberste kantonale
+
+rechtsprechende Behörde in öffentlich-rechtlichen Angelegenheiten. Es hat seinen Sitz in Bern.
+2 Es gliedert sich in
+
+a
+
+die verwaltungsrechtliche Abteilung,
+
+b
+
+die sozialversicherungsrechtliche Abteilung,
+
+c
+
+die Abteilung für französischsprachige Geschäfte.
+
 Art. 48
-Stellvertretung
-1 Bei Verhinderung oder Ausstand werden die nachgenannten Mitglieder des Jugendgerichts wie folgt
+Wahl und Wählbarkeit
+1 Der Grosse Rat wählt die Richterinnen und Richter an die einzelnen Abteilungen.
+2 Er wählt zudem in das Schiedsgericht in Sozialversicherungsstreitigkeiten je zwei bis fünf Vertreterinnen
 
-vertreten:
-1. die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident durch eine andere
-Jugendgerichtspräsidentin oder einen andern Jugendgerichtspräsidenten, die
-Kreisgerichtspräsidentin oder der Kreisgerichtspräsident durch eine andere
-Kreisgerichtspräsidentin oder einen andern Kreisgerichtspräsidenten, bezeichnet in beiden Fällen
-durch die zuständige Strafkammer,
-2. die Kreisrichterin oder der Kreisrichter durch ein vom Kreisgericht aus seiner Mitte bezeichnetes
-anderes Mitglied.
-2 Das Obergericht kann bei dauernder Überlastung einer Jugendgerichtspräsidentin oder eines
+oder Vertreter der Versicherer und der Leistungserbringer gemäss der Bundesgesetzgebung über die
+Krankenversicherung, die Unfallversicherung, die Invalidenversicherung und die Militärversicherung. Die
+beiden Amtssprachen müssen angemessen vertreten sein. Die Vertreterinnen und Vertreter der
+Versicherer und der Leistungserbringer im Schiedsgericht in Sozialversicherungsstreitigkeiten müssen
 
-Jugendgerichtspräsidenten oder bei länger dauernder Abwesenheit auf Antrag der zuständigen
-Strafkammer eine in dieses Amt wählbare Person als ausserordentliche Jugendgerichtspräsidentin oder
-ausserordentlichen Jugendgerichtspräsidenten einsetzen.
+beide Amtssprachen verstehen und sprechen, jedoch nicht über eine abgeschlossene juristische
+Ausbildung verfügen. Den kantonalen Verbänden der Versicherer und der Leistungserbringer steht ein
+Vorschlagsrecht zu.
+3 Die Richterinnen und Richter sowie die Ersatzrichterinnen und Ersatzrichter der Abteilung für
+
+französischsprachige Geschäfte müssen französischer Muttersprache sein.
+4 Die Justizkommission des Grossen Rates kann auf Antrag des Verwaltungsgerichts als Richterin oder
+
+Richter wählbare Personen für eine befristete Zeit als ausserordentliche Mitglieder ernennen, sofern dies
+aus gerichtsbetrieblichen Gründen nötig ist. Die Befugnis steht der Präsidentin oder dem Präsidenten des
+Verwaltungsgerichts zu, wenn die Vertretung nur für ein einzelnes Geschäft nötig ist.
 Art. 49
-Andere Aufgaben
-Im Interesse des Jugendschutzes können dem Jugendgericht und seinen Mitgliedern im Rahmen des
-Bundeszivilrechts und der kantonalen Gesetzgebung vormundschaftliche und Verwaltungsaufgaben
-übertragen werden.
+Gerichtsleitung
+Die Gerichtsleitung obliegt der Präsidentin oder dem Präsidenten, dem Plenum und der Geschäftsleitung.
 Art. 50
-Aufsicht
-In ihrer rechtspflegenden Tätigkeit unterstehen die Jugendgerichte der Aufsicht der zuständigen
-Strafkammer, in ihrer übrigen Tätigkeit derjenigen der Justiz-, Gemeinde- und Kirchendirektion.
-7. Handelsgericht
+Präsidium
+1 Die Präsidentin oder der Präsident des Verwaltungsgerichts sorgt für den ordnungsgemässen
+
+Geschäftsgang der Verwaltungsgerichtsbarkeit.
+2 Sie oder er steht den Organen der Gerichtsleitung sowie der Leitung Controlling vor. Sie oder er vertritt
+
+das Gericht nach aussen.
+3 Sie oder er wird durch die Vizepräsidentin oder den Vizepräsidenten vertreten.
+
 Art. 51
-Bestand, Präsidium
-1 Für das ganze Kantonsgebiet wird ein Handelsgericht eingesetzt. Es besteht aus juristischen
+Plenum
+1 Die hauptamtlichen Richterinnen und Richter sowie die von der Justizkommission des Grossen Rates
 
-Mitgliedern, die dem Obergericht angehören, und kaufmännischen Mitgliedern.
-2 Das Obergericht bezeichnet aus der Zahl seiner dem Handelsgericht zugeteilten Mitglieder die
+ernannten ausserordentlichen Mitglieder des Verwaltungsgerichts bilden das Plenum.
+2 Das Plenum nimmt die folgenden Aufgaben wahr:
 
-Präsidentin oder den Präsidenten sowie die Vizepräsidentinnen oder die Vizepräsidenten des
-Handelsgerichts.
+a
+
+die Festlegung der Grundsätze für die Verwaltungsgerichtsbarkeit sowie die Genehmigung der
+Strategie des Verwaltungsgerichts und des Konzepts über die Aufsicht und das Controlling,
+
+b
+
+den Erlass von Reglementen, insbesondere betreffend die Organisation und die Verwaltung des
+Gerichts sowie über die Aufsicht,
+
+c
+
+die Wahl der Abteilungspräsidentinnen und Abteilungspräsidenten für drei Jahre, davon eine als
+Vizepräsidentin oder einen als Vizepräsidenten des Verwaltungsgerichts,
+
+d
+
+die Bezeichnung der neutralen Vorsitzenden des Schiedsgerichts in
+Sozialversicherungsstreitigkeiten und der Vertretung des Verwaltungsgerichts in weiteren
+richterlichen Behörden,
+
+e
+
+die Vorschläge an den Grossen Rat betreffend die Wahl der Präsidentin oder des Präsidenten
+des Verwaltungsgerichts sowie die Errichtung von Teilzeitstellen,
+
+f
+
+die Stellungnahmen an die Justizkommission des Grossen Rates zur Wahl und Wiederwahl der
+Richterinnen und Richter,
+
+g
+
+die Genehmigung der Leistungsziele, des Voranschlags, des Aufgaben- und Finanzplans und
+des Geschäftsberichts zuhanden der Justizleitung,
+
+h
+
+die Anstellung der Generalsekretärin oder des Generalsekretärs und die Bezeichnung der
+Stellvertreterin oder des Stellvertreters,
+
+i
+
+den Entscheid über Veränderungen des Beschäftigungsgrads von Richterinnen und Richtern
+während der Amtsdauer mit ihrem Einverständnis, wenn die Summe der Stellenprozente dadurch
+nicht erhöht wird,
+
+k
+
+die Zuteilung der ausserordentlichen Mitglieder des Verwaltungsgerichts an die Abteilungen,
+
+l
+
+den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen Abteilungen.
+
 Art. 52
-Zahl, Wahl der kaufmännischen Mitglieder
-1 Durch Dekret des Grossen Rates wird die Zahl der Handelsrichterinnen oder Handelsrichter bestimmt.
-2 Als kaufmännische Mitglieder sind alle im Kanton wohnhaften Stimmberechtigten wählbar.
-3 Die kantonale Volkswirtschaftskommission kann Wahlvorschläge einreichen.
-4 Das Amt einer Handelsrichterin oder eines Handelsrichters kann ablehnen oder niederlegen, wer das 60.
+Geschäftsleitung
 
-Altersjahr zurückgelegt hat oder andere erhebliche Gründe wie Krankheit oder Invalidität geltend macht.
-Über Gesuche entscheidet das Obergericht.
-5 Nach Ablauf einer Amtsdauer ist niemand verpflichtet, eine Wiederwahl anzunehmen.
+1 Die Geschäftsleitung des Verwaltungsgerichts setzt sich zusammen aus
+
+a
+
+der Präsidentin oder dem Präsidenten des Verwaltungsgerichts,
+
+b
+
+den Abteilungspräsidentinnen und Abteilungspräsidenten,
+
+c
+
+der Generalsekretärin oder dem Generalsekretär.
+
+2 Sie ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem
+
+anderen Organ zugewiesen sind, insbesondere für
+a
+
+die Festlegung der Leistungsziele und die Verabschiedung des Voranschlags, des Aufgabenund Finanzplans sowie des Geschäftsberichts,
+
+b
+
+die Genehmigung der Organisation der Abteilungen auf deren Antrag,
+
+c
+
+die Antragstellung an das Plenum auf Wahl der Abteilungspräsidentinnen und der
+Abteilungspräsidenten auf Antrag der Abteilungen,
+
+d
+
+die Anstellung oder Bezeichnung der Leiterin oder des Leiters Controlling auf Antrag der
+Präsidentin oder des Präsidenten des Verwaltungsgerichts,
+
+e
+
+die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber und deren Zuteilung an die
+Abteilungen auf deren Antrag,
+
+f
+
+die Anstellung des administrativen Personals und dessen Zuteilung an die Abteilungen auf deren
+Antrag sowie an das Generalsekretariat auf Antrag der Generalsekretärin oder des
+Generalsekretärs,
+
+g
+
+die Verfügbarkeit genügender wissenschaftlicher und administrativer Dienstleistungen,
+
+h
+
+die Aufsicht,
+
+i
+
+die Wahl der ausserordentlichen Richterinnen und Richter an die Gerichtsbehörden, die unter der
+Aufsicht des Verwaltungsgerichts stehen,
+
+k
+
+den Abschluss von Ressourcenvereinbarungen mit den beaufsichtigten Gerichtsbehörden,
+
+l
+
+die Beschlussfassung über die administrative Zusammenarbeit mit anderen Gerichtsbehörden
+und Direktionen,
+
+m den Abschluss von Vereinbarungen zur Übertragung von Verwaltungsaufgaben,
+n
+
+die Vorbereitung und Antragstellung in allen Geschäften des Plenums.
 
 Art. 53
-Ausserordentliche Stellvertretung
-1 Kann ein kaufmännisches Gerichtsmitglied nicht sofort durch ein anderes ersetzt werden, ist das
+Generalsekretariat
+1 Die Generalsekretärin oder der Generalsekretär steht der Gerichtsverwaltung vor und unterstützt die
 
-Präsidium berechtigt, für die betreffende Sitzung ein Ersatzmitglied aus den übrigen Stimmberechtigten
-des Kantons beizuziehen.
-2 Mehr als ein Ersatzmitglied darf nicht beigezogen werden.
+Organe der Gerichtsleitung bei der Wahrnehmung ihrer Aufgaben.
+2 Sie oder er führt das Sekretariat des Präsidiums sowie des Plenums und leitet das Generalsekretariat.
+
+Sie oder er ist zuständig für das Personal-, Finanz- und Rechnungswesen sowie die Infrastruktur des
+Verwaltungsgerichts vorbehältlich der Zuständigkeiten der Stabstelle für Ressourcen der Justizleitung.
+3 Sie oder er koordiniert die Information der Öffentlichkeit.
 
 Art. 54
-Zuständigkeit
-1 Das Handelsgericht beurteilt als einzige kantonale Instanz handelsrechtliche Streitigkeiten gemäss
+Abteilungen
+1 Die Abteilungen sind wie folgt zuständig für die Beurteilung der Streitigkeiten, die dem
 
-Artikel 5 der Zivilprozessordnung [BSG 271.1].
-2 Vorbehalten bleibt die Verbindung der Zivilklage mit der Strafklage.
+Verwaltungsgericht übertragen sind:
+a
 
+Die sozialversicherungsrechtliche Abteilung beurteilt alle Streitigkeiten aus dem Bereich des
+Sozialversicherungsrechts und nimmt die Aufgaben des Schiedsgerichts in
+Sozialversicherungsstreitigkeiten wahr; Buchstabe c bleibt vorbehalten.
+
+b
+
+Alle übrigen vom Verwaltungsgericht in deutscher Sprache zu beurteilenden Streitigkeiten fallen
+in die Zuständigkeit der verwaltungsrechtlichen Abteilung.
+
+c
+
+Die Abteilung für französischsprachige Geschäfte entscheidet alle vor Verwaltungsgericht in
+französischer Sprache zu behandelnden Streitigkeiten und nimmt die Aufgaben des
+Schiedsgerichts in Sozialversicherungsstreitigkeiten in französischer Sprache wahr.
+
+2 Das Verwaltungsgericht kann durch Reglement die Beurteilung von Streitigkeiten aus einzelnen
+
+Sachgebieten einer andern Abteilung zur Behandlung zuweisen.
+3 Die Abteilungen sorgen für die Einheitlichkeit der Rechtsprechung unter sich und in den Abteilungen.
+4 Sie wählen je eine Stellvertreterin oder einen Stellvertreter der Abteilungspräsidentin oder des
+
+Abteilungspräsidenten und beschliessen über ihre Organisation durch Reglement.
+5 Die Richterinnen und Richter sind bei Bedarf zur Aushilfe in den anderen Abteilungen verpflichtet. Sie
+
+können auch für einzelne Geschäfte in einer anderen Abteilung eingesetzt werden.
 Art. 55
-Handelsrechtliche Streitsache
-1 Sind beide Parteien im schweizerischen Handelsregister eingetragen oder durch ähnliche Beweismittel
-
-des Auslandes als Handelsleute nachgewiesen, gilt eine Streitsache als handelsrechtlich, wenn sie mit
-dem Gewerbebetrieb einer der Parteien im Zusammenhang steht. Dieser Zusammenhang wird vermutet,
-wenn nicht die beklagte Partei sofort das Gegenteil glaubhaft macht.
-2 Ist nur die beklagte Partei im Handelsregister eingetragen oder durch ausländische Beweismittel als
-
-kaufmännisch tätig nachgewiesen, gilt eine Streitigkeit als handelsrechtlich, wenn sie mit dem
-Gewerbebetrieb der beklagten Partei zusammenhängt. Die Klägerschaft hat in diesem Falle die Wahl
-zwischen den ordentlichen Gerichten und dem Handelsgericht. Klagt sie vor dem Handelsgericht, hat sie
-diesen Zusammenhang im Bestreitungsfalle sofort glaubhaft zu machen.
+Abteilungspräsidentin oder Abteilungspräsident
+Die Abteilungspräsidentin oder der Abteilungspräsident führt die Abteilung und sorgt für die
+ordnungsgemässe Erledigung der Geschäfte.
 Art. 56
-Einlassung
-Hat sich die beklagte Partei trotz mangelnder Zuständigkeit vor einem ordentlichen oder vor dem
-Handelsgericht eingelassen und hat das Gericht seine Kompetenz nicht von Amtes wegen abgelehnt, wird
-das Gericht zur Beurteilung zuständig, sofern die Parteien über den Streitgegenstand verfügen können.
+Spruchkörper
+1 Die Abteilungen urteilen gewöhnlich in Dreierbesetzung.
+2 Sie urteilen in Fünferbesetzung
+
+a
+
+über Streitigkeiten von grundsätzlicher Bedeutung,
+
+b
+
+bei Kompetenzkonflikten,
+
+c
+
+über Begehren um Abberufung von hauptamtlichen Behördenmitgliedern.
+
+3 Sie beurteilen offensichtlich begründete oder offensichtlich unbegründete Fälle in Zweierbesetzung.
+4 Das Schiedsgericht in Sozialversicherungsstreitigkeiten urteilt in Dreierbesetzung. Es besteht aus einem
+
+Mitglied einer Abteilung als neutralem Vorsitzenden und je einer Vertreterin oder einem Vertreter der
+betroffenen Versicherer und Leistungserbringer. Diese werden von der oder dem neutralen Vorsitzenden
+bezeichnet.
+5 Die Spruchkörper urteilen bei Einstimmigkeit auf dem Zirkulationsweg. In Streitigkeiten, die weder von
+
+grundsätzlicher Bedeutung noch von grosser Tragweite sind, können sie auf dem Zirkulationsweg auch
+Mehrheitsbeschlüsse fassen. In den übrigen Fällen führen sie eine Urteilsberatung durch.
+6 Jedes Mitglied des Spruchkörpers kann die Durchführung einer Urteilsberatung verlangen.
+
 Art. 57
-Spruchbehörde
-1 Zur Verhandlung und Beurteilung von Streitigkeiten besteht das Handelsgericht aus einem juristischen
+Einzelrichterliche Zuständigkeit
+1 Die Mitglieder des Verwaltungsgerichts behandeln als Einzelrichterinnen oder Einzelrichter
 
-Mitglied und zwei Handelsrichterinnen oder Handelsrichtern.
-2 Auf Anordnung des Präsidiums oder, wenn eine der Parteien im Schriftenwechsel es verlangt, wirken
+Beschwerden und Klagen, deren Streitwert 20 000 Franken nicht erreicht oder die zurückgezogen oder
+gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann; die Berechnung des
+Streitwerts richtet sich nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember
+2008 (ZPO) [SR 272].
+2 Sie entscheiden über Beschwerden
 
-ein weiteres juristisches Mitglied und eine dritte Handelsrichterin oder ein dritter Handelsrichter mit.
+a
+
+betreffend Erlass oder Stundung geschuldeter Abgaben sowie Einräumung von
+Abgabeerleichterungen und Abgabevergünstigungen sowie Sicherstellungen,
+
+b
+
+gegen Zwischenverfügungen und Zwischenentscheide, einschliesslich solcher betreffend die
+unentgeltliche Prozessführung,
+
+c
+
+gegen Nichteintretensverfügungen oder -entscheide,
+
+d
+
+gegen Abschreibungsverfügungen oder -entscheide,
+
+e
+
+nach Artikel 12 Absatz 2 des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und
+zum Asylgesetz (EG AuG und AsylG) [BSG 122.20].
+
+3 Sie genehmigen, soweit erforderlich, Vergleiche.
+4 Sie behandeln ferner all jene Geschäfte, bei denen die Parteien übereinstimmend Gutheissung
+
+beantragen, sowie die Geschäfte, welche die Gesetzgebung in die einzelrichterliche Zuständigkeit legt.
+5 Wo die Gesetzgebung die einzelrichterliche Zuständigkeit der Präsidentin oder des Präsidenten des
+
+Verwaltungsgerichts vorsieht, geht diese an die Präsidentin oder den Präsidenten der betreffenden
+
+Abteilung über. Eine in der Gesetzgebung vorgesehene einzelrichterliche Zuständigkeit einer
+Abteilungspräsidentin oder eines Abteilungspräsidenten kann einem Mitglied der Abteilung übertragen
+werden.
+6 Die Einzelrichterin oder der Einzelrichter kann eine Besetzung nach Artikel 56 verlangen, wenn die
+
+rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen.
+7 In Streitigkeiten vor dem Schiedsgericht in Sozialversicherungsstreitigkeiten genehmigt die oder der
+
+neutrale Vorsitzende Vergleiche und behandelt Gesuche und Klagen, die zurückgezogen oder
+gegenstandslos geworden sind oder auf die offensichtlich nicht eingetreten werden kann.
 Art. 58
-Protokollführung
-1 Die Protokollführung besorgen die Handelsgerichtsschreiberinnen oder Handelsgerichtsschreiber. Diese
+Abstimmung
+1 Das Plenum, die Geschäftsleitung und die Abteilungen treffen die Entscheide, Beschlüsse und Wahlen
 
-werden vom Obergericht aus der Zahl der Kammerschreiberinnen und Kammerschreiber bezeichnet.
-2 Im Verhinderungsfall beauftragt das Präsidium eine andere Kammerschreiberin oder einen andern
+mit der absoluten Mehrheit der abgegebenen Stimmen, soweit dieses Gesetz nichts anderes bestimmt.
+Die teilzeitlich tätigen Richterinnen und Richter haben volles Stimmrecht. Damit ein Beschluss gültig
+zustande kommt, muss mehr als die Hälfte aller Mitglieder daran teilnehmen.
+2 Bei Stimmengleichheit ist die Stimme der Präsidentin oder des Präsidenten ausschlaggebend; bei
 
-Kammerschreiber oder eine in dieses Amt wählbare Person mit der Protokollführung. Im übrigen ist Artikel
-15 Absatz 4 anwendbar.
+Wahlen entscheidet das Los.
+3 Im Bereich der Rechtsprechung ist Stimmenthaltung nicht zulässig.
+4 Vorbehältlich abweichender Vorschriften sind Zirkulationsbeschlüsse zulässig.
+
+9. Kantonal zuständige Gerichtsbehörden
+9.1 Kantonales Zwangsmassnahmengericht
 Art. 59
-Ausführungsbestimmungen
-Der Grosse Rat regelt durch Dekret das Nähere über die Organisation und das Verfahren.
-8. Arbeitsgerichte
+Zusammensetzung und Sitz
+1 Für das ganze Kantonsgebiet besteht ein Zwangsmassnahmengericht. Es setzt sich zusammen aus
+
+Gerichtspräsidentinnen und Gerichtspräsidenten sowie aus Ersatzmitgliedern.
+2 Es befindet sich am Sitz des Regionalgerichts Bern-Mittelland und benützt dessen Infrastruktur.
+3 Es nimmt gleichzeitig die Aufgaben des regionalen Zwangsmassnahmengerichts Bern-Mittelland wahr.
 
 Art. 60
-Grundsatz, Streitwert
-1 Zur Erledigung von Streitigkeiten zwischen Arbeitgeberinnen oder Arbeitgebern und Arbeitnehmerinnen
+Geschäftsleiterin oder Geschäftsleiter
+1 Das Obergericht wählt die Geschäftsleiterin oder den Geschäftsleiter des kantonalen
 
-oder Arbeitnehmern aus dem Arbeitsverhältnis können Arbeitsgerichte eingesetzt werden.
-2 Die Arbeitsgerichte entscheiden endgültig über arbeitsrechtliche Streitigkeiten bis zu einem in der
+Zwangsmassnahmengerichts. Die Wahl erfolgt für drei Jahre; Wiederwahl ist zulässig.
+2 Die Mitglieder des kantonalen Zwangsmassnahmengerichts stellen dem Obergericht entsprechenden
 
-Zivilprozessordnung festzusetzenden Streitwert.
+Antrag.
 Art. 61
-Zuständigkeit
-Zuständig ist das Arbeitsgericht der Gemeinde oder des Arbeitsgerichtsbezirks (Art. 63 Abs. 2), wo die
-beklagte Partei wohnt oder sich der Betrieb beziehungsweise der Haushalt befindet, für den die
-Arbeitnehmerin oder der Arbeitnehmer Arbeit leistet oder geleistet hat. Unter mehreren zuständigen
-Arbeitsgerichten hat die Klägerschaft die Wahl.
+Spruchkörper
+Das kantonale Zwangsmassnahmengericht entscheidet als Einzelgericht.
 Art. 62
-Einlassung
-1 Durch die Zuständigkeit eines Arbeitsgerichts wird diejenige der ordentlichen Gerichte ausgeschlossen.
-2 Hat sich die beklagte Partei vor einem unzuständigen ordentlichen oder Arbeitsgericht eingelassen und
+Ersatzmitglieder und Aushilfe
+1 Das Obergericht bezeichnet die Ersatzmitglieder; diese sind in der Regel Gerichtspräsidentinnen und
 
-hat dieses seine Zuständigkeit auch nicht von Amtes wegen abgelehnt, wird das Gericht zur Beurteilung
-zuständig, sofern die Parteien über den Streitgegenstand verfügen können.
-3 Die Übertragung der Streitsache an Schiedsgerichte bleibt den Parteien auch gegenüber
+Gerichtspräsidenten der Region Bern-Mittelland.
+2 Die Mitglieder des kantonalen Zwangsmassnahmengerichts sind zur Aushilfe als Gerichtspräsidentinnen
 
-Arbeitsgerichten vorbehalten.
+und Gerichtspräsidenten des Regionalgerichts Bern-Mittelland verpflichtet.
+3 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen sie zu keiner Einigung,
+
+entscheidet die Geschäftsleitung des Obergerichts.
+9.2 Wirtschaftsstrafgericht
 Art. 63
-Bildung
-1 Die Einwohnergemeinde oder die gemischte Gemeinde beschliesst die Bildung eines Arbeitsgerichts.
-2 Gemeinden können sich zur Bildung eines Arbeitsgerichts vereinigen oder sich einem bestehenden
+Zusammensetzung und Sitz
 
-Arbeitsgericht anschliessen, selbst wenn sie in verschiedenen Amtsbezirken liegen.
+1 Für das ganze Kantonsgebiet besteht ein Wirtschaftsstrafgericht. Es setzt sich zusammen aus
+
+Gerichtspräsidentinnen und Gerichtspräsidenten sowie aus Ersatzmitgliedern.
+2 Es befindet sich am Sitz des Regionalgerichts Bern-Mittelland und benützt dessen Infrastruktur.
+
 Art. 64
-Bestand, Wahl
-1 Die Arbeitsgerichte bestehen aus der Präsidentin oder dem Präsidenten, den Beisitzerinnen oder
+Geschäftsleiterin und Geschäftsleiter
+1 Das Obergericht wählt die Geschäftsleiterin oder den Geschäftsleiter des Wirtschaftsstrafgerichts. Die
 
-Beisitzern und der Zentralsekretärin oder dem Zentralsekretär.
-2 Die Beisitzerinnen oder Beisitzer werden auf die Dauer von vier Jahren zu gleichen Teilen und
+Wahl erfolgt für drei Jahre; Wiederwahl ist zulässig.
+2 Die Mitglieder des Wirtschaftsstrafgerichts stellen dem Obergericht entsprechenden Antrag.
 
-gesondert von den Arbeitgeberinnen und Arbeitgebern beziehungsweise von den Arbeitnehmerinnen und
-Arbeitnehmern derselben Gruppe aus ihrer Mitte gewählt.
-3 Die Beisitzerinnen oder Beisitzer der verschiedenen Gruppen wählen gemeinsam auf die gleiche Dauer
-
-die Präsidentin oder den Präsidenten, die Zentralsekretärin oder den Zentralsekretär und deren
-Stellvertreterinnen oder Stellvertreter.
 Art. 65
-Wählbarkeit
-Wahlberechtigt und als Beisitzerin oder Beisitzer wählbar sind alle im Arbeitsgerichtsbezirk wohnhaften
-und in kantonalen Angelegenheiten stimmberechtigten Arbeitgeberinnen und Arbeitgeber
-beziehungsweise Arbeitnehmerinnen und Arbeitnehmer.
+Spruchkörper
+Das Wirtschaftsstrafgericht urteilt als Einzelgericht oder in Dreierbesetzung. Bei Dreierbesetzung führt das
+von der Geschäftsleiterin oder dem Geschäftsleiter für den Einzelfall bezeichnete Mitglied den Vorsitz.
 Art. 66
-Ablehnung der Wahl
-1 Die Annahme der Wahl als Beisitzerin oder Beisitzer kann nur aus den Gründen verweigert werden,
+Ersatzmitglieder und Aushilfe
+1 Das Obergericht bezeichnet aus den Reihen der Gerichtspräsidentinnen und Gerichtspräsidenten die
 
-welche zur Ablehnung einer Gemeindebeamtung berechtigen.
-2 Über Gesuche entscheidet der Gemeinderat oder, wenn mehrere Gemeinden zu einem
+ordentlichen Ersatzmitglieder und bestimmt bei Bedarf und unter Berücksichtigung der Verfahrenssprache
+im Einzelfall ein ausserordentliches Ersatzmitglied.
+2 Die Mitglieder des Wirtschaftsstrafgerichts sind zur Aushilfe als Gerichtspräsidentinnen und
 
-Arbeitsgerichtskreis vereinigt sind, eine Delegation der betreffenden Gemeinderäte. Gegen diesen
-Beschluss kann nach den Bestimmungen der Gemeindegesetzgebung Beschwerde geführt werden.
+Gerichtspräsidenten in erster Linie des Regionalgerichts Bern-Mittelland verpflichtet.
+3 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen sie zu keiner Einigung,
 
+entscheidet die Geschäftsleitung des Obergerichts.
+9.3 Jugendgericht
 Art. 67
-Spruchbehörde
-1 Zur Verhandlung und Beurteilung von Streitigkeiten besteht das Arbeitsgericht aus der Präsidentin oder
+Zusammensetzung und Sitz
+1 Für das ganze Kantonsgebiet besteht ein Jugendgericht. Es setzt sich zusammen aus
 
-dem Präsidenten, zwei Beisitzerinnen oder Beisitzern und der Zentralsekretärin oder dem Zentralsekretär.
-2 Je eine oder einer der Beisitzerinnen oder Beisitzer muss der Abteilung der Arbeitgeberinnen und
+Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten sowie Fachrichterinnen und Fachrichtern.
+2 Mindestens eine Jugendgerichtspräsidentin oder ein Jugendgerichtspräsident muss französischsprachig
 
-Arbeitgeber beziehungsweise derjenigen der Arbeitnehmerinnen und Arbeitnehmer angehören.
-3 Wird ein Urteil gefällt, muss die Mehrzahl der Richterinnen oder Richter an allen für das Urteil
+sein.
+3 Das Jugendgericht befindet sich am Sitz des Regionalgerichts Bern-Mittelland und benützt dessen
 
-wesentlichen Verhandlungen teilgenommen haben.
+Infrastruktur.
+4 Es tagt in der Regel am Sitz der regionalen Dienststelle der Jugendanwaltschaft oder des
+
+Regionalgerichts.
 Art. 68
-Vertretung
-Das Dekret über das Verfahren bestimmt, in welchen Fällen eine Vertretung der Parteien möglich ist.
+Vertretung, Aushilfe
+1 Die Jugendgerichtspräsidentinnen oder Jugendgerichtspräsidenten vertreten sich gegenseitig.
+2 Sie sind zur Aushilfe als Gerichtspräsidentinnen oder Gerichtspräsidenten der Regionalgerichte Bern-
+
+Mittelland und Berner Jura-Seeland verpflichtet.
+3 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen sie zu keiner Einigung,
+
+entscheidet die Geschäftsleitung des Obergerichts.
+9.4 Steuerrekurskommission
 Art. 69
-Kosten
-1 Die Kosten des Arbeitsgerichts einschliesslich der Entschädigungen der unentgeltlich beigeordneten
+Zusammensetzung, Sitz und Gliederung
+1 Für das ganze Kantonsgebiet besteht eine Steuerrekurskommission. Sie hat ihren Sitz in Bern.
+2 Sie setzt sich zusammen aus zwei hauptamtlichen Richterinnen und Richtern als Präsidentin oder
 
-Anwältinnen oder Anwälte werden zu 65 Prozent vom Kanton und zu 35 Prozent von der Gemeinde
-getragen. [Fassung vom 27. 11. 2000]
-2 Von den Parteien bezahlte Bussen, Gebühren und Beweiskosten werden als Beitrag an diese Kosten
+Präsident und als Vizepräsidentin oder Vizepräsident sowie Fachrichterinnen und Fachrichtern.
 
-verwendet.
-3 Vereinigen sich mehrere Gemeinden zur Bildung eines Arbeitsgerichts oder schliesst sich eine
+3 Sie gliedert sich in zwei Kammern bestehend je aus einer Vorsitzenden oder einem Vorsitzenden sowie
 
-Gemeinde dem Arbeitsgericht einer andern Gemeinde an, tragen die beteiligten Gemeinden ihren
-Kostenanteil im Verhältnis, in dem ihre Einwohnerinnen und Einwohner das Arbeitsgericht beanspruchen,
-sofern die Gemeinden nicht eine andere Kostenteilung beschliessen.
+einer gleichen Anzahl von Fachrichterinnen und Fachrichtern.
 Art. 70
-Ausführungsbestimmungen
-1 Der Grosse Rat regelt durch Dekret das Nähere über die Organisation, das Verfahren und die Aufsicht
+Spruchkörper
+1 Vorsitzende oder Vorsitzender der Kammer ist eine hauptamtliche Richterin oder ein hauptamtlicher
 
-hinsichtlich der rechtspflegenden sowie der übrigen Tätigkeit der Arbeitsgerichte.
-2 Die Gemeinden, welche Arbeitsgerichte einführen, haben ein Organisationsreglement zu erlassen.
+Richter. Die Vorsitzenden vertreten sich gegenseitig.
+2 Die Fachrichterinnen und Fachrichter sind keiner Kammer fest zugeteilt. Die Zuteilung erfolgt je nach
 
-9. Mietämter
+Bedarf durch die Vorsitzenden.
+3 Die Steuerrekurskommission urteilt gewöhnlich in einem Spruchkörper bestehend aus einer
+
+hauptamtlichen Richterin oder einem hauptamtlichen Richter sowie zwei Fachrichterinnen oder
+Fachrichtern. Sie urteilt unter Beizug von zwei weiteren Fachrichterinnen oder Fachrichtern über
+Streitigkeiten von grundsätzlicher Bedeutung.
+4 Die hauptamtlichen Richterinnen und Richter entscheiden als Einzelrichterin oder Einzelrichter,
+
+a
+
+wenn ein Rekurs oder eine Beschwerde zurückgezogen oder gegenstandslos wird oder nicht
+darauf eingetreten werden kann,
+
+b
+
+wenn die Steuer aufgrund unbestrittener zahlenmässiger Ausweise festzusetzen ist,
+
+c
+
+wenn der streitige Steuerbetrag 10 000 Franken oder die bestrittene Busse 3000 Franken nicht
+übersteigt,
+
+d
+
+wenn sich ein Rekurs oder eine Beschwerde einzig gegen die Kostenverlegung richtet,
+
+e
+
+wenn ein Rekurs oder eine Beschwerde gegen einen Nichteintretensentscheid zu beurteilen ist.
+
+5 Die Einzelrichterin oder der Einzelrichter kann die Streitsache zur Beurteilung der Kammer überweisen,
+
+wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen.
 Art. 71
-Zuständigkeit, Bildung
-1 Die Mietämter sind die zuständigen Schlichtungsbehörden in Miet- und nichtlandwirtschaftlichen
+Plenum
+1 Das Plenum besteht aus den hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und
 
-Pachtsachen.
-2 Die Einwohnergemeinden und die gemischten Gemeinden haben Mietämter zu schaffen. Es können
+Fachrichtern.
+2 Den Vorsitz führt die Präsidentin oder der Präsident, bei deren oder dessen Abwesenheit die
 
-sich Gemeinden, selbst wenn sie in verschiedenen Amtsbezirken liegen, zur Bildung von Mietämtern
-vereinigen oder sich einem bestehenden Mietamt anschliessen.
-3 Können sich Gemeinden, die nicht über ein eigenes Mietamt verfügen, über einen Zusammenschluss
+Vizepräsidentin oder der Vizepräsident.
+3 Zur Beschlussfähigkeit bedarf es der Anwesenheit von mindestens einer hauptamtlichen Richterin oder
 
-oder einen Anschluss nicht einigen, bezeichnet die Regierungsstatthalterin oder der Regierungsstatthalter
-das zuständige Mietamt.
-4 Aus Gründen der Effizienz und zum Ausgleich der Arbeitslast kann der Regierungsrat auf Vorschlag der
-
-Regierungsstatthalterin oder des Regierungsstatthalters den Zusammenschluss von Mietämtern
-beschliessen und die betreffenden Gemeinden zum Abschluss eines öffentlichrechtlichen Vertrages über
-ein gemeinsames Mietamt verpflichten. Nötigenfalls bestimmt er dabei die Standortgemeinde.
+einem hauptamtlichen Richter sowie sechs Fachrichterinnen und Fachrichtern.
 Art. 72
-Bestand
-1 Das Mietamt besteht aus
+Geschäftsleitung
+1 Die Geschäftsleitung der Steuerrekurskommission setzt sich zusammen aus
 
-1. einer Präsidentin oder einem Präsidenten,
-2. zwei Beisitzerinnen oder Beisitzern,
+a
 
-3. einer Sekretärin oder einem Sekretär.
-2 Für die Präsidentin oder den Präsidenten sowie die Sekretärin oder den Sekretär werden je eine
+der Präsidentin oder dem Präsidenten der Steuerrekurskommission,
 
-Stellvertreterin oder ein Stellvertreter und für die Beisitzerinnen oder Beisitzer Ersatzleute bestimmt.
-3 In grösseren Gemeinden können mehrere Abteilungen des Mietamtes gebildet werden.
+b
+
+der Vizepräsidentin oder dem Vizepräsidenten,
+
+c
+
+der Leiterin oder dem Leiter des juristischen Sekretariats, die oder der vom Plenum angestellt
+wird.
+
+2 Die Mitglieder der Geschäftsleitung haben gleiches Stimmrecht.
+3 Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung. Sie ist insbesondere zuständig für
+
+a
+
+die Verabschiedung des Voranschlags, des Aufgaben- und Finanzplans sowie des
+Geschäftsberichts zuhanden der zuständigen Organe,
+
+b
+
+die Anstellung der Mitglieder des juristischen Sekretariats, der Bücherexpertinnen und
+Bücherexperten sowie des Kanzleipersonals,
+
+c
+
+die Verfügbarkeit genügender wissenschaftlicher und administrativer Dienstleistungen,
+
+d
+
+sämtliche weitere Verwaltungsangelegenheiten, die nicht in die Zuständigkeit des Plenums fallen.
 
 Art. 73
-Wahl
-1 Die Mitglieder des Mietamtes werden durch den Gemeinderat gewählt. Bei einer Vereinigung mehrerer
 
-Gemeinden ist Wahlbehörde eine Delegation der Gemeinderäte, die sich im Verhältnis der Einwohnerzahl
-der einzelnen Gemeinden zusammensetzt.
-2 Die Beisitzerinnen oder Beisitzer und ihre Ersatzleute werden auf Vorschlag der Vermieter- und
-
-Mieterverbände des betreffenden Mietamtskreises oder ersatzweise auf Vorschlag der entsprechenden
-Dachorganisation unter Berücksichtigung der paritätischen Zusammensetzung gewählt (Art. 274a Abs. 2
-OR [SR 220]).
-Art. 74
 Wählbarkeit
-Als Beisitzerin oder Beisitzer wählbar sind alle im Mietamtskreis wohnhaften und in kantonalen
-Angelegenheiten stimmberechtigten Personen.
+Die Fachrichterinnen und Fachrichter müssen Sachverständige in den Bereichen des Steuerrechts, der
+Landwirtschaft oder des Bau- und Schätzwesens sein.
+9.5 Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern
+Art. 74
+Zusammensetzung
+1 Für das ganze Kantonsgebiet besteht eine Rekurskommission, die letztinstanzlich über Beschwerden
+
+betreffend Administrativmassnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern sowie
+betreffend das Ergebnis von Führerprüfungen und Kontrollfahrten entscheidet.
+2 Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder
+
+einem Vizepräsidenten sowie Fachrichterinnen und Fachrichtern.
 Art. 75
-Amtsdauer
-1 Die Amtsdauer beträgt vier Jahre.
-2 Sie endet vorzeitig, wenn die Wählbarkeitsvoraussetzungen dahingefallen sind. Ist die ordentliche
+Spruchkörper
+1 Die Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern urteilt
 
-Besetzung des Mietamtes nicht mehr gewährleistet, sind für den Rest der Amtsdauer Ergänzungswahlen
-vorzunehmen.
+gewöhnlich in Dreierbesetzung. Der Spruchkörper setzt sich zusammen aus einer oder einem
+Vorsitzenden sowie zwei Fachrichterinnen oder Fachrichtern. Den Vorsitz führt die Präsidentin, der
+Präsident, die Vizepräsidentin oder der Vizepräsident.
+2 Sie urteilt unter Beizug von zwei weiteren Fachrichterinnen oder Fachrichtern über Streitigkeiten von
+
+grundsätzlicher Bedeutung.
+9.6 Enteignungsschätzungskommission
 Art. 76
-Ablehnung der Wahl
-1 Amtszwang und Ablehnung der Wahl als Beisitzerin oder Beisitzer richten sich nach den Bestimmungen
+Zusammensetzung
+1 Für das ganze Kantonsgebiet besteht eine Enteignungsschätzungskommission als Enteignungsgericht.
+2 Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder
 
-des Gemeindegesetzes.
-2 Über die Ablehnung entscheidet die Wahlbehörde.
+einem Vizepräsidenten sowie Fachrichterinnen und Fachrichtern.
+3 Das Verwaltungsgericht kann im Bedarfsfall eine ausserordentliche Präsidentin oder einen
 
+ausserordentlichen Präsidenten ernennen.
 Art. 77
-Erscheinen der Parteien, Vertretung
-1 Die Parteien haben vor Mietamt persönlich zu erscheinen.
-2 Das Dekret über das Verfahren bestimmt, in welchen Fällen eine Vertretung der Parteien möglich ist.
+Spruchkörper
+1 Die Enteignungsschätzungskommission urteilt in Dreierbesetzung. Der Spruchkörper setzt sich
 
+zusammen aus einer oder einem Vorsitzenden sowie zwei Fachrichterinnen oder Fachrichtern. Den
+Vorsitz führt die Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident.
+2 Bei der Zusammensetzung des Spruchkörpers ist den regionalen Interessen angemessen Rechnung zu
+
+tragen.
+9.7 Bodenverbesserungskommission
 Art. 78
-Kosten
-1 Die Kosten des Mietamtes einschliesslich der Entschädigungen der unentgeltlich beigeordneten
+Zusammensetzung
+1 Für das ganze Kantonsgebiet besteht eine Bodenverbesserungskommission.
+2 Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder
 
-Anwältinnen oder Anwälte werden zu 45 Prozent vom Kanton und zu 55 Prozent von den Gemeinden
-getragen.
-2 Von den Parteien bezahlte Bussen, Gebühren und Beweiskosten werden als Beitrag an diese Kosten
+einem Vizepräsidenten sowie Fachrichterinnen und Fachrichtern.
+3 Das Verwaltungsgericht kann im Bedarfsfall eine ausserordentliche Präsidentin oder einen
 
-verwendet.
-3 Die Gemeinden haben geeignete Lokale mit der entsprechenden Infrastruktur unentgeltlich zur
-
-Verfügung zu stellen.
-4 Vereinigen sich mehrere Gemeinden zur Bildung eines Mietamtes, werden die anfallenden Kosten nach
-
-dem Verhältnis der Wohnbevölkerung auf die Gemeinden verteilt, sofern diese nicht eine andere
-Kostenteilung beschliessen.
-5 Der Kanton beteiligt sich bis zu einem vom Regierungsrat festzulegenden Betrag an den Kosten für
-
-Kurse, die zur Aus- und Weiterbildung der Mietamtsmitglieder von den Vermieter- und Mieterverbänden
-oder den entsprechenden Dachorganisationen organisiert werden.
-
+ausserordentlichen Präsidenten ernennen.
 Art. 79
-Ausführungsbestimmungen, Aufsicht
-1 Der Grosse Rat regelt durch Dekret das Nähere über die Organisation, das Verfahren und die Aufsicht
+Spruchkörper
+Die Bodenverbesserungskommission urteilt in Dreierbesetzung. Der Spruchkörper setzt sich zusammen
+aus einer oder einem Vorsitzenden sowie zwei Fachrichterinnen oder Fachrichtern. Den Vorsitz führt die
 
-hinsichtlich der rechtspflegenden sowie der übrigen Tätigkeit der Mietämter.
-2 Die Gemeinden, welche Mietämter schaffen, haben ein Organisationsreglement zu erlassen.
-
-II. Staatsanwaltschaft
+Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident.
+10. Regionale Gerichtsbehörden
+10.1 Gerichtsregionen
 Art. 80
-Allgemeine Aufgabe
-1 In der Rechtspflege nimmt die Staatsanwaltschaft die ihr gemäss Gesetz zustehenden Aufgaben wahr.
-2 Insbesondere hat sie einerseits die Schuldigen vor den Strafgerichten zur Verantwortung zu ziehen,
+1 Das Kantonsgebiet gliedert sich in die folgenden Gerichtsregionen:
 
-anderseits dafür zu sorgen, dass die Strafverfolgung nicht mit unnötiger Strenge oder gegen Unschuldige
-durchgeführt wird.
+a
+
+Berner Jura-Seeland,
+
+b
+
+Emmental-Oberaargau,
+
+c
+
+Bern-Mittelland,
+
+d
+
+Oberland.
+
+2 Die Gerichtsregion Berner Jura-Seeland entspricht den Verwaltungsregionen Berner Jura und Seeland,
+
+die übrigen Gerichtsregionen entsprechen den gleich bezeichneten Verwaltungsregionen gemäss Artikel
+39a des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz, OrG) [BSG 152.01].
+10.2 Regionalgerichte
 Art. 81
-Bestand
-1 Die Staatsanwaltschaft verfügt über [Absatz 1 Fassung vom 6. 6. 2000]
+Zusammensetzung, Vorsitz und Spruchkörper
+1 Für jede Gerichtsregion besteht ein Regionalgericht. Das Regionalgericht Berner Jura-Seeland hat eine
 
-1. eine Generalprokuratorinnen- oder Generalprokuratorenstelle,
-2. zwei Stellen für Stellvertreterinnen oder Stellvertreter der Generalprokuratorin oder des
-Generalprokurators,
-3. die nötige Anzahl Prokuratorinnen- oder Prokuratorenstellen für die einzelnen Regionen,
-4. die nötige Anzahl Prokuratorinnen- oder Prokuratorenstellen für das ganze Kantonsgebiet,
-5. je eine Stelle als Jugendstaatsanwältin oder Jugendstaatsanswalt deutscher und französischer
-Muttersprache, wobei der Prokuratorinnen- oder Prokuratorenstelle für die Region Berner JuraSeeland zugleich die jugendstaatsanwaltschaftlichen Aufgaben in französischer Sprache
-zugeteilt sind.
-2 Die Anzahl der Prokuratorinnen- oder Prokuratorenstellen gemäss Absatz 1 Ziffern 3 und 4 wird durch
+Aussenstelle im Berner Jura.
+2 Der Regierungsrat legt den Sitz des jeweiligen Regionalgerichts fest.
+3 Das Regionalgericht setzt sich aus Gerichtspräsidentinnen und Gerichtspräsidenten, aus
 
-ein Dekret des Grossen Rates bestimmt. [Fassung vom 6. 6. 2000]
-3 Die Geschäftsverteilung zwischen den beiden Jugendstaatsanwältinnen oder -anwälten regelt der
+Fachrichterinnen und Fachrichtern sowie aus Laienrichterinnen und Laienrichtern zusammen.
+4 Mit Ausnahme der arbeitsrechtlichen Verfahren nach Artikel 9 des Einführungsgesetzes vom 11. Juni
 
-Regierungsrat durch Verordnung.
-Art. 81a [Eingefügt am 6. 6. 2000]
-Teilzeitstellen
-1 Der Grosse Rat kann die freie Generalprokuratorinnen- oder Generalprokuratorenstelle auf einen
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordung (EG ZSJ)
+[BSG 271.1] urteilt es in Zivilsachen als Einzelgericht. In Strafsachen urteilt es als Einzelgericht oder als
+Kollegialgericht.
+5 Den Vorsitz führt eine Gerichtspräsidentin oder ein Gerichtspräsident.
+6 In Strafsachen urteilt das Kollegialgericht in Dreier- oder Fünferbesetzung mit einer Gerichtspräsidentin
 
-Beschäftigungsgrad von mindestens 80 Prozent reduzieren. Die übrigen Stellenprozente fallen den Stellen
-für Stellvertreterinnen oder Stellvertreter der Generalprokuratorin oder des Generalprokurators zu. Das
-Obergericht und die Justiz-, Gemeinde- und Kirchendirektion sind vorgängig anzuhören.
-2 Das Obergericht kann auf Antrag der Generalprokuratorin oder des Generalprokurators freie Stellen für
-
-Stellvertreterinnen oder Stellvertreter der Generalprokuratorin oder des Generalprokurators und freie
-Stellen für Prokuratorinnen oder Prokuratoren in Teilzeitstellen mit einem Beschäftigungsgrad von
-mindestens 50 Prozent aufteilen. Es legt mit der Wahl den Beschäftigungsgrad fest. Die Justiz-,
-Gemeinde- und Kirchendirektion ist vorgängig anzuhören.
-3 Das Obergericht kann freie Stellen für Jugendstaatsanwältinnen oder Jugendstaatsanwälte in
-
-Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen. Es legt mit der Wahl
-den Beschäftigungsgrad fest. Die Justiz-, Gemeinde- und Kirchendirektion ist vorgängig anzuhören.
-Art. 81b [Eingefügt am 6. 6. 2000]
-Veränderung des Beschäftigungsgrades
-1 Veränderungen des Beschäftigungsgrades der Generalprokuratorin oder des Generalprokurators sind
-
-während der Amtsdauer mit dem Einverständnis der Stelleninhaberin oder des Stelleninhabers möglich
-und bedürfen der Zustimmung des Obergerichts. Die Justiz-, Gemeinde- und Kirchendirektion ist
-vorgängig anzuhören.
-
-2 Veränderungen des Beschäftigungsgrades der übrigen der Staatsanwaltschaft zugehörigen Personen
-
-sind während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber im
-Rahmen der vom Grossen Rat bewilligten Stellen (Art. 81 Abs. 2) möglich und bedürfen der Zustimmung
-der Generalprokuratorin oder des Generalprokurators. Bei den Jugendstaatsanwältinnen oder
-Jugendstaatsanwälten ist die Zustimmung des Obergerichts erforderlich. Die Justiz-, Gemeinde- und
-Kirchendirektion ist vorgängig anzuhören.
+oder einem Gerichtspräsidenten sowie zwei oder vier Laienrichterinnen und Laienrichtern.
 Art. 82
-Wahl
-1 Der Grosse Rat wählt die Generalprokuratorin oder den Generalprokurator. Das Obergericht kann eine
+Geschäftsleitung
+1 Jedes Regionalgericht verfügt über eine Geschäftsleitung.
+2 Die Geschäftsleitung besteht aus
 
-oder mehrere Personen zur Wahl vorschlagen. Der Regierungsrat kann diesen Vorschlag ergänzen.
-2 Die übrigen Prokuratorinnen oder Prokuratoren sowie die Jugendstaatsanwältinnen oder -anwälte wählt
+a
 
-das Obergericht auf Amtsdauer.
-3 Die Amtsdauer beträgt vier Jahre. Ersatzwahlen, die in der Zwischenzeit nötig werden, erfolgen für den
+der oder dem Vorsitzenden,
 
-Rest der Amtsdauer.
+b
+
+der Stellvertreterin oder dem Stellvertreter der oder des Vorsitzenden,
+
+c
+
+der leitenden Gerichtsschreiberin oder dem leitenden Gerichtsschreiber,
+
+d
+
+der oder dem Ressourcenverantwortlichen.
+
+3 Die Geschäftsleitung kann durch weitere Mitglieder ergänzt werden. Das Nähere regeln die
+
+Geschäftsreglemente der Regionalgerichte.
+4 Das Obergericht wählt die Vorsitzende oder den Vorsitzenden der Geschäftsleitung aus den am
+
+betreffenden Regionalgericht tätigen Gerichtspräsidentinnen und Gerichtspräsidenten für die Dauer von
+drei Jahren. Wiederwahl ist zulässig. Die Gerichtspräsidentinnen und Gerichtspräsidenten des jeweiligen
+Regionalgerichts stellen dem Obergericht Antrag.
+5 Die am jeweiligen Regionalgericht tätigen Gerichtspräsidentinnen und Gerichtspräsidenten bezeichnen
+
+die Stellvertreterin oder den Stellvertreter des oder der Vorsitzenden der Geschäftsleitung, die leitende
+Gerichtsschreiberin oder den leitenden Gerichtsschreiber sowie die Ressourcenverantwortliche oder den
+Ressourcenverantwortlichen.
+
+10.3 Regionale Zwangsmassnahmengerichte
 Art. 83
-Wählbarkeitsvoraussetzungen
-1 Die der Staatsanwaltschaft zugehörigen Personen müssen über eine abgeschlossene juristische
+1 Das Obergericht bezeichnet aus dem Kreis der Gerichtspräsidentinnen und Gerichtspräsidenten der
 
-Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister
-des Kantons Bern berechtigt. [Fassung vom 28. 3. 2006]
-2 Sie müssen beide Landessprachen kennen.
+Regionalgerichte Berner Jura-Seeland, Emmental-Oberaargau sowie Oberland regionale
+Zwangsmassnahmenrichterinnen und Zwangsmassnahmenrichter sowie deren Stellvertretung.
+2 Die regionalen Zwangsmassnahmenrichterinnen und Zwangsmassnahmenrichter behandeln die bei den
 
+jeweiligen regionalen Staatsanwaltschaften anfallenden Haftsachen und treffen weitere ihnen gesetzlich
+zugewiesene Entscheide.
+3 Sind weder die Mitglieder des regionalen Zwangsmassnahmengerichts noch deren Stellvertretung
+
+erreichbar, so amtet an ihrer Stelle eine andere Gerichtspräsidentin oder ein anderer Gerichtspräsident
+des betreffenden Regionalgerichts.
+10.4 Regionale Schlichtungsbehörden
 Art. 84
-Generalprokuratur
-1 Im Bereich der Strafverfolgung gegenüber erwachsenen Personen steht der Generalprokuratorin oder
+Zusammensetzung, Vorsitz und Infrastruktur
+1 Für jede Gerichtsregion besteht eine Schlichtungsbehörde.
+2 Die Schlichtungsbehörde setzt sich aus Vorsitzenden sowie aus Fachrichterinnen und Fachrichtern
 
-dem Generalprokurator die Leitung der gesamten Staatsanwaltschaft (Art. 81 Abs. 1 Ziff. 2 bis 4) mit
-Weisungsrecht zu.
-2 Im übrigen haben die Generalprokuratorin oder der Generalprokurator sowie die Stellvertreterinnen oder
+zusammen.
+3 Sie kann die Infrastruktur des jeweiligen Regionalgerichts benützen.
+4 Die Schlichtungsbehörde Berner Jura-Seeland verfügt über eine Aussenstelle im Berner Jura.
 
-Stellvertreter die ihnen gemäss Gesetz über das Strafverfahren zukommenden Aufgaben wahrzunehmen,
-insbesondere vor der Anklagekammer, den Strafkammern und dem Kassationshof.
 Art. 85
-Prokuratur für die Region
-Die Prokuratorinnen oder Prokuratoren für die Region haben die ihnen gemäss Gesetz über das
-Strafverfahren zukommenden Aufgaben innerhalb der jeweiligen Untersuchungsregion und der
-entsprechenden Gerichtskreise (Kreis- und Einzelgerichte) zu erfüllen.
-Art. 86
-Prokuratur für das ganze Kantonsgebiet
-1 Die Prokuratorinnen oder Prokuratoren für das ganze Kantonsgebiet werden eingesetzt
+Streitigkeiten und Aufgaben nach dem Gleichstellungsgesetz
+1 Streitigkeiten nach dem Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann
 
-1. zur Erfüllung der staatsanwaltschaftlichen Aufgaben in Geschäften der Wirtschafts- und
-Drogenkriminalität und des organisierten Verbrechens,
-2. zur Vertretung der Generalprokuratur,
-3. zur Vertretung der Prokuratorinnen oder Prokuratoren für die einzelnen Regionen.
-2 Der Geschäftskreis wird auf Antrag der Generalprokuratur durch die Anklagekammer umschrieben.
+(Gleichstellungsgesetz, GlG) [SR 151.1] behandelt die Schlichtungsbehörde Bern-Mittelland.
+2 Sie erfüllt auch die weiteren Aufgaben gemäss Gleichstellungsgesetz.
+
+Art. 86
+Geschäftsleiterin oder Geschäftsleiter
+1 Das Obergericht wählt die Geschäftsleiterin oder den Geschäftsleiter der regionalen
+
+Schlichtungsbehörde. Die Wahl erfolgt für drei Jahre; Wiederwahl ist zulässig.
+2 Die Mitglieder der regionalen Schlichtungsbehörde stellen dem Obergericht Antrag.
 
 Art. 87
-Stellvertretung a ordentliche
-1 Die Generalprokuratorin oder der Generalprokurator und die Stellvertreterinnen oder Stellvertreter
+Aushilfe
+1 Die Vorsitzenden der Schlichtungsbehörden sind zur Aushilfe als Gerichtspräsidentinnen oder
 
-vertreten sich gegenseitig. Sind alle verhindert, bezeichnet die Generalprokuratorin oder der
-Generalprokurator eine Stellvertretung aus dem Kreis der Prokuratorinnen oder Prokuratoren für die
-Region oder für das ganze Kantonsgebiet.
+Gerichtspräsidenten in erster Linie der jeweiligen Gerichtsregion oder in anderen regionalen
+Schlichtungsbehörden verpflichtet.
+2 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen sie zu keiner Einigung,
 
-2 Die Prokuratorinnen oder Prokuratoren für die Region und für das ganze Kantonsgebiet vertreten sich
-
-gegenseitig. Die Stellvertretung wird im einzelnen Fall durch die Generalprokuratur geordnet.
+entscheidet die Geschäftsleitung des Obergerichts.
 Art. 88
-b ausserordentliche
-Bei dauernder Überlastung oder aus anderen wichtigen Gründen kann das Obergericht auf Antrag der
-Generalprokuratur eine in dieses Amt wählbare Person als ausserordentliche Prokuratorin oder
-ausserordentlichen Prokurator einsetzen.
+Spruchkörper
+1 Die Schlichtungsbehörde führt ihre Verfahren grundsätzlich in Einerbesetzung durch.
+2 Bei arbeitsrechtlichen Streitigkeiten besteht die Schlichtungsbehörde aus einer oder einem Vorsitzenden
+
+sowie aus jeweils einer Vertreterin oder einem Vertreter der Arbeitnehmer- und Arbeitgeberseite.
+3 Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher
+
+Pacht besteht die Schlichtungsbehörde aus einer oder einem Vorsitzenden sowie aus jeweils einer
+Vertreterin oder einem Vertreter der Mieter- und Vermieterseite oder der Pächter- und Verpächterseite.
+4 Bei Streitigkeiten nach dem Gleichstellungsgesetz fällt die Schlichtungsbehörde ihre Entscheide in
+
+Fünferbesetzung. Der Spruchkörper besteht aus einer oder einem Vorsitzenden und einer paritätischen
+Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die
+
+Geschlechter müssen paritätisch vertreten sein.
+11. Staatsanwaltschaft
 Art. 89
-Andere Aufgaben
-1 Die Prokuratorinnen oder Prokuratoren für die Region überwachen die in Artikel 26 Ziffern 1 bis 3 des
+Zusammensetzung
+1 Die Staatsanwaltschaft setzt sich zusammen aus
 
-Gesetzes über das Strafverfahren [BSG 321.1]aufgeführten Strafverfolgungsbehörden sowie den
-Strafvollzug, soweit er in Regional- und Bezirksgefängnissen der Region erfolgt.
-2 Sie inspizieren jährlich einmal die Regional- und Bezirksgefängnisse ihrer Region und nehmen Einblick
+a
 
-in die Vollzugsregister (Art. 426 StrV [BSG 321.1]).
-3 Sie melden der zuständigen Aufsichtsbehörde festgestellte Mängel und veranlassen deren Beseitigung.
+der Generalstaatsanwältin oder dem Generalstaatsanwalt,
+
+b
+
+zwei Stellvertreterinnen oder Stellvertretern der Generalstaatsanwältin oder des
+Generalstaatsanwalts,
+
+c
+
+leitenden Staatsanwältinnen und Staatsanwälten,
+
+d
+
+Staatsanwältinnen und Staatsanwälten,
+
+e
+
+der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, die oder der gleichzeitig eine
+regionale Dienststelle leitet,
+
+f
+
+Jugendanwältinnen und Jugendanwälten.
+
+2 Die beiden Amtssprachen müssen angemessen vertreten sein.
 
 Art. 90
-Zivilprozesse
-Die Prokuratorinnen oder Prokuratoren für die Region oder für das ganze Kantonsgebiet haben den
-Kanton in Zivilprozessen zu vertreten, in welchen dieser aus Grund des öffentlichen Interesses beteiligt ist.
-Sie haben dabei die ihnen allfällig vom Regierungsrat erteilten Weisungen zu befolgen.
+Generalstaatsanwaltschaft
+1 Die Generalstaatsanwaltschaft besteht aus der Generalstaatsanwältin oder dem Generalstaatsanwalt
+
+sowie deren oder dessen Stellvertreterinnen oder Stellvertretern.
+2 Die Generalstaatsanwältin oder der Generalstaatsanwalt leitet die Staatsanwaltschaft. Sie oder er ist für
+
+die fachgerechte und effiziente Strafverfolgung verantwortlich.
+3 Sie oder er kann im Bereich der Staatsanwaltschaft Weisungen erteilen.
+4 Im Übrigen nehmen die Generalstaatsanwältin oder der Generalstaatsanwalt sowie deren
+
+Stellvertreterinnen und Stellvertreter die ihnen gemäss Gesetz zukommenden Aufgaben wahr,
+insbesondere vor den für die Beurteilung von Beschwerden und Berufungen zuständigen Stellen des
+Obergerichts. Sie können diese Befugnisse im Einzelfall an ein anderes Mitglied der Staatsanwaltschaft
+übertragen.
+5 Die Generalstaatsanwaltschaft verfügt über eine Fachverantwortliche oder einen Fachverantwortlichen
+
+für Ressourcen. Sie oder er ist zuständig für das Personal-, Finanz- und Rechnungswesen sowie für die
+Informatik und die übrigen zentralen Dienste vorbehältlich der Zuständigkeiten der Stabstelle für
+Ressourcen der Justizleitung.
 Art. 91
-Oberaufsicht
-1 Die Generalprokuratorin oder der Generalprokurator steht unter der Oberaufsicht des Grossen Rates,
+Kantonale Staatsanwaltschaften
+1 Für das ganze Kantonsgebiet besteht je eine Staatsanwaltschaft
 
-die Stellvertreterinnen oder Stellvertreter stehen unter derjenigen des Obergerichts und die übrigen
-Prokuratorinnen und Prokuratoren unter derjenigen der Anklagekammer.
-2 Bezüglich der Aufgaben im Strafvollzug besteht Oberaufsicht durch den Regierungsrat.
+a
 
+für die Verfolgung von Wirtschaftsdelikten,
+
+b
+
+für besondere Aufgaben, namentlich für die Verfolgung überregionaler oder deliktsübergreifender
+Kriminalität,
+
+c
+
+für Jugendstrafsachen (Jugendanwaltschaft).
+
+2 Die Jugendanwaltschaft verfügt über Dienststellen mit Sozialdiensten in den vier Gerichtsregionen. Die
+
+Dienststelle Berner Jura-Seeland führt eine Aussenstelle im Berner Jura.
 Art. 92
-Berichterstattung
-a Generalprokuratur
-1 Die Generalprokuratorin oder der Generalprokurator hat auf Ende jedes Jahres dem Obergericht einen
+Regionale Staatsanwaltschaften
+1 Es bestehen die folgenden vier regionalen Staatsanwaltschaften:
 
-Bericht über den Zustand der Strafrechtspflege und die zur Kenntnis gelangten Mängel zu erstatten.
-2 Das Obergericht kann die Generalprokuratorin oder den Generalprokurator auch in der Zwischenzeit
+a
 
-anhalten, zu bestimmten Punkten der Strafrechtspflege Stellung zu nehmen.
+Berner Jura-Seeland,
+
+b
+
+Emmental-Oberaargau,
+
+c
+
+Bern-Mittelland,
+
+d
+
+Oberland.
+
+2 Die Staatsanwaltschaft Berner Jura-Seeland ist zuständig für das Gebiet der Verwaltungsregionen
+
+Berner Jura und Seeland, die übrigen regionalen Staatsanwaltschaften sind je zuständig für das Gebiet
+der gleich bezeichneten Verwaltungsregion.
+3 Die regionale Staatsanwaltschaft Berner Jura-Seeland führt eine Aussenstelle im Berner Jura.
+
 Art. 93
-b übrige Staatsanwaltschaft
-Die Prokuratorinnen oder Prokuratoren für die Region und für das ganze Kantonsgebiet haben auf Ende
-jedes Jahres der Generalprokuratur über ihre Amtsführung Bericht zu erstatten.
+Leitende Staatsanwältinnen und Staatsanwälte
+1 Jede kantonale und jede regionale Staatsanwaltschaft steht unter der Leitung einer leitenden
+
+Staatsanwältin oder eines leitenden Staatsanwalts.
+2 Die leitenden Staatsanwältinnen und Staatsanwälte sind für die fachgerechte und effiziente
+
+Strafverfolgung verantwortlich.
+3 Sie sind gegenüber den ihnen zugeordneten Staatsanwältinnen und Staatsanwälten weisungsbefugt.
+4 Sie können die Fälle der ihnen zugeordneten Staatsanwältinnen und Staatsanwälte an sich ziehen,
+
+einem anderen Mitglied ihrer Staatsanwaltschaft zuteilen oder ein Team von Staatsanwältinnen und
+Staatsanwälten bilden.
+5 Diese Bestimmungen gelten sinngemäss auch für die Jugendanwaltschaft.
+6 Die leitenden Staatsanwältinnen und Staatsanwälte der regionalen Staatsanwaltschaften überprüfen
+
+regelmässig die regionalen Untersuchungsgefängnisse.
 Art. 94
-Jugendstaatsanwaltschaft
-a Aufgaben, Aufsicht
-1 Die Befugnisse und Pflichten der Jugendstaatsanwältinnen und -anwälte werden durch das
-
-Jugendrechtspflegegesetz bestimmt.
-2 Die Jugendstaatsanwältinnen und -anwälte unterstehen der Aufsicht der zuständigen Strafkammer.
-
+Leitung der regionalen Dienststellen der Jugendanwaltschaft
+Die leitende Jugendanwältin oder der leitende Jugendanwalt bezeichnet aus dem Kreis der
+Jugendanwältinnen oder Jugendanwälte die Leiterin oder den Leiter der regionalen Dienststellen sowie
+deren Stellvertretung.
+12. Rechtspflege
 Art. 95
-b Stellvertretung
-Im Verhinderungsfall regelt die zuständige Strafkammer die Stellvertretung. Sie ist befugt, eine in dieses
-
-Amt wählbare Person als ausserordentliche Jugendstaatsanwältin oder ausserordentlichen
-Jugendstaatsanwalt einzusetzen.
+Gegen Verfügungen des Verwaltungsgerichts in Angelegenheiten der Justizverwaltung kann beim
+Obergericht und gegen solche Verfügungen des Obergerichts und der Generalstaatsanwaltschaft beim
+Verwaltungsgericht Beschwerde nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG) [BSG 155.21] geführt werden.
+13. Übergangs- und Schlussbestimmungen
 Art. 96
-c Berichterstattung
-Die Jugendstaatsanwältinnen und -anwälte erstatten auf Ende jedes Jahres dem Obergericht und der
-Justiz-, Gemeinde- und Kirchendirektion Bericht über den Stand der Jugendrechtspflege.
-III. Gerichtsberichterstattung
+Arbeitsverhältnisse der bisherigen Behördenmitglieder
+1 Die Amtsdauer aller Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte endet auf den
+
+Zeitpunkt des Inkrafttretens dieses Gesetzes.
+2 Erfährt das Arbeitsverhältnis eines hauptamtlichen Behördenmitglieds mit dem Inkrafttreten dieses
+
+Gesetzes eine Änderung in Bezug auf die Funktion, den Arbeitsbereich oder die organisatorische
+Einordnung, so finden die Vorschriften der Personalgesetzgebung betreffend die Folgen einer
+unverschuldeten Nichtwiederwahl keine Anwendung, wenn die betroffene Person
+a
+
+vom Grossen Rat als Richterin oder Richter gewählt oder von der Generalstaatsanwaltschaft als
+Staatsanwältin oder Staatsanwalt oder Jugendanwältin oder Jugendanwalt angestellt wird und
+
+b
+
+ihre neue Funktion in Bezug auf die Art der Tätigkeit und das Gehalt mit der bisherigen
+vergleichbar ist.
+
+3 Sind die Voraussetzungen von Absatz 2 nicht erfüllt, so gilt bei einer Nichtwiederwahl grundsätzlich die
+
+Personalgesetzgebung. Der Regierungsrat kann in Einzelfällen von dieser Regelung abweichen.
 Art. 97
-Grundsatz
-Berichterstattungen über Gerichtsverhandlungen durch die Medien müssen wahrheitsgemäss und
-sachlich sein und dürfen niemanden unnötig blossstellen.
+Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber
+Die Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber, die zum Zeitpunkt des Inkrafttretens
+
+dieses Gesetzes diese Funktion ausüben, sind als Jugendanwältinnen oder Jugendanwälte wählbar.
 Art. 98
-Zulassung
-Vertrauenswürdige, berufsmässig als Medienschaffende tätige Personen können vom Obergericht auf
-Gesuch hin als Gerichtsberichterstatterinnen oder -berichterstatter allgemein oder in Einzelfällen
-zugelassen werden.
+Voranschlag für das erste Jahr
+Der für das erste Jahr ab Inkrafttreten dieses Gesetzes geltende Voranschlag der Gerichtsbehörden und
+der Staatsanwaltschaft wird von den nach bisherigem Recht zuständigen Behörden vorbereitet und
+verabschiedet. Gleiches gilt für den ersten Aufgaben- und Finanzplan, der dem Grossen Rat zusammen
+mit diesem Voranschlag unterbreitet wird.
 Art. 99
-Medienschaffende
-Über die Rechte und Pflichten der Gerichtsberichterstatterinnen und -berichterstatter erlässt das
-Obergericht ein Reglement.
+Änderung von Erlassen
+1. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR) [BSG 141.1]
+2. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz; OrG) [BSG 152.01]
+3. Datenschutzgesetz vom 19. Februar 1986 (KDSG) [BSG 152.04]
+4. Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter
+(RStG) [BSG 152.321]
+5. Personalgesetz vom 16. September 2004 (PG) [BSG 153.01]
+6. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [ BSG 155.21]
+7. Gemeindegesetz vom 16. März 1998 (GG) [BSG 170.11]
+8. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
+Massnahmen der persönlichen Fürsorge (FFEG) [BSG 213.316]
+9. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG) [BSG 341.1]
+10. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG) [ BSG 620.0]
+11. Gesetz vom 23. November 1999 über die Steuerrekurskommission (StRKG) [BSG 661.611]
+12. Gesetz vom 3. Oktober 1965 über die Enteignung [BSG 711.0]
+13. Kantonales Strassenverkehrsgesetz vom 27. März 2006 (KSVG) [BSG 761.11]
+14. Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG) [BSG 823.1]
+15. Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, die
+Unfall- und die Militärversicherung (EG KUMV) [BSG 842.11]
+16. Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)
+[BSG 913.1]
+
+17. Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und
+AsylG) [BSG 122.20]
 Art. 100
-Entzug der Zulassung
-Gerichtsberichterstatterinnen oder -berichterstattern, die in schwerwiegender Weise gegen die für die
-Berichterstattung aufgestellten Regeln verstossen, kann das Obergericht die Zulassung entziehen.
-IV. Verschiedene Bestimmungen
-Art. 101
-Wohnsitzpflicht
-a Gerichtsbehörden
-1 Es haben Wohnsitz zu nehmen
-
-1. die Mitglieder des Obergerichts im Kanton,
-2. die Gerichtspräsidentinnen und Gerichtspräsidenten in ihrem Gerichtskreis,
-3. die Untersuchungsrichterinnen und Untersuchungsrichter in ihrer Untersuchungsregion,
-4. die für das ganze Kantonsgebiet eingesetzten Untersuchungsrichterinnen und
-Untersuchungsrichter im Kanton,
-5. die Jugendgerichtspräsidentinnen und -präsidenten im Kreis ihres Jugendgerichts.
-2 Das Obergericht kann seinen Mitgliedern und den übrigen Mitgliedern der Gerichtsbehörden die Wahl
-
-eines andern Wohnsitzes gestatten, sofern keine Nachteile für die Rechtspflege zu befürchten sind.
-Art. 102
-b Staatsanwaltschaft
-1 Es haben Wohnsitz zu nehmen
-
-1. die Generalprokuratorin oder der Generalprokurator sowie die Stellvertreterinnen und
-Stellvertreter im Kanton,
-2. die Prokuratorinnen und Prokuratoren für die Region in ihrer Region,
-3. die Prokuratorinnen und Prokuratoren für das ganze Kantonsgebiet im Kanton,
-
-4. die Jugendstaatsanwältinnen und -anwälte in ihrer Sprachregion.
-2 Die Anklagekammer im Fall von Absatz 1 Ziffer 2 beziehungsweise die zuständige Strafkammer im Fall
-
-von Ziffer 4 kann den der Staatsanwaltschaft zugehörigen Personen die Wahl eines andern Wohnsitzes
-gestatten, sofern keine Nachteile für die Rechtspflege zu befürchten sind.
-Art. 103
-Verbot des Berichtens
-Sämtlichen Gerichtsbehörden ist die Besprechung der Streitfragen mit den Parteien ausserhalb des
-Verfahrens untersagt.
-Art. 104
-Nebenbeschäftigungen und öffentliche Ämter
-1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter des Obergerichts dürfen
-
-Nebenbeschäftigungen und öffentliche Ämter nur mit Bewilligung der Justizkommission des Grossen
-Rates ausüben. Für Ersatzrichterinnen und Ersatzrichter des Obergerichts ist die Ausübung öffentlicher
-Ämter bewilligungspflichtig. Das Obergericht stellt Antrag. Untersuchungsrichterinnen und
-Untersuchungsrichter, Gerichtspräsidentinnen und Gerichtspräsidenten, Jugendgerichtspräsidentinnen
-und Jugendgerichtspräsidenten sowie die der Staatsanwaltschaft zugehörigen Personen dürfen
-Nebenbeschäftigungen und öffentliche Ämter nur mit Bewilligung des Obergerichts ausüben. Die
-Bewilligungen sind der Justizkommission des Grossen Rates alljährlich zur Kenntnis zu bringen. [Fassung
-vom 6. 6. 2000]
-2 Untersagt sind Nebenbeschäftigungen und öffentliche Ämter, welche die Amtstätigkeit beeinträchtigen
-
-oder mit der dienstlichen Stellung nicht vereinbar sind oder Unabhängigkeit und Ansehen des Gerichts
-oder des Amtes beeinträchtigen.
-3 Das Amt eines vollzeitlich oder teilzeitlich tätigen Mitglieds des Obergerichts, einer
-
-Untersuchungsrichterin oder eines Untersuchungsrichters, einer Gerichtspräsidentin oder eines
-Gerichtspräsidenten, einer Jugendgerichtspräsidentin oder eines Jugendgerichtspräsidenten und ein Amt
-in der Staatsanwaltschaft sind mit der berufsmässigen Vertretung Dritter vor den Gerichten oder
-Verwaltungsbehörden unvereinbar. Ersatzrichterinnen oder Ersatzrichtern des Obergerichts ist die
-berufsmässige Vertretung Dritter vor dem Obergericht untersagt. [Eingefügt am 6. 6. 2000]
-Art. 105
-Verantwortlichkeit
-Die strafrechtliche Verfolgung eines Mitglieds des Obergerichts wegen Verbrechen oder Vergehen im Amt
-bedarf der Ermächtigung des Grossen Rates.
-Art. 106
-Kostentragung
-1 Der Kanton trägt die Kosten der Gerichtsverwaltung. Die Artikel 69 und 78 bleiben vorbehalten.
-2 Die Gerichtsbehörden können für ihre Verrichtungen Gebühren erheben. Der Grosse Rat regelt das
-
-Nähere durch ein Dekret.
-3 Taggelder und Entschädigungen in der Justizverwaltung werden durch Dekret des Grossen Rates
-
-festgesetzt.
-Art. 107
-Verwaltung von Geldhinterlagen und Wertsachen
-1 Die Gerichte sind zuständig für die Entgegennahme von Geldhinterlagen, Sicherheitsleistungen und
-
-sichergestellten Geldbeträgen.
-2 Der Grosse Rat regelt durch Dekret das Nähere über die Verzinsung und Verwaltung.
-
-Art. 108
-Personal, Lokalitäten, Hilfsmittel
-Der Kanton stellt den Gerichtsbehörden und der Staatsanwaltschaft das erforderliche Personal sowie die
-nötigen Lokalitäten, Einrichtungen und Hilfsmittel zur Verfügung. Der Grosse Rat regelt das Nähere durch
-ein Dekret.
-
-Art. 109
-Entschädigung der nebenberuflichen Gerichtspersonen
-Nebenberuflich tätige Gerichtspersonen haben für ihre richterliche Arbeit Anspruch auf eine
-Entschädigung durch den Kanton. Der Regierungsrat regelt das Nähere durch eine Verordnung.
-V. Übergangs- und Schlussbestimmungen
-Art. 110
-Übergangsbestimmung
-1 Anlässlich der Inkraftsetzung der neuen Bestimmungen über die Wahl der Regierungsstatthalterinnen
-
-und Regierungsstatthalter, der Gerichtspräsidentinnen und Gerichtspräsidenten, der Kreisrichterinnen und
-Kreisrichter sowie der Ersatzmitglieder der Kreisgerichte ordnet der Regierungsrat für den Rest der
-laufenden Amtsperiode Gesamterneuerungswahlen an.
-2 Keine Neuwahlen finden für diejenigen Regierungsstatthalterinnen und Regierungsstatthalter statt, die
-
-bisher nicht zugleich als Gerichtspräsidentinnen oder Gerichtspräsidenten amtierten.
-3 ... [Aufgehoben am 6. 5. 1997]
-
-Art. 111
-Änderung von Gesetzen
-Folgende Gesetze werden geändert:
-1. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
-Zivilgesetzbuches: [BSG 211.1]
-2. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern: [BSG
-271.1]
-
-3. Gesetz vom 5. Mai 1980 über die politischen Rechte: [BSG 141.1]
-4. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege: [BSG 155.21]
-5. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge: [BSG 213.316]
-6. Gesetz vom 3. Oktober 1965 über die Enteignung: [BSG 711]
-Art. 112
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-1. Dekret vom 30. März 1922 betreffend die Vereinfachung der Bezirksverwaltung (BSG 152.311),
-2. Gesetz vom 19. Oktober 1924 über die Vereinfachung der Bezirksverwaltung (BSG 152.312),
-3. Verordnung vom 12. März 1935 über die Bürokosten der Bezirksverwaltung (BSG 152.315),
-4. Dekret vom 20. Februar 1957 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Aarberg (BSG 152.371.11),
-5. Dekret vom 3. Mai 1983 betreffend die Organisation der Gerichtsschreiberei und des
-Betreibungs- und Konkursamtes im Amtsbezirk Aarberg (BSG 152.371.111),
-6. Dekret vom 9. September 1957 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Büren (BSG 152.371.51),
-7. Dekret vom 9. September 1957 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Fraubrunnen (BSG 152.372.11),
-8. Dekret vom 3. Mai 1983 betreffend die Organisation der Gerichtsschreiberei und des
-Betreibungs- und Konkursamtes im Amtsbezirk Fraubrunnen (BSG 152.372.111),
-9. Dekret vom 15. Februar 1966 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Laufen (BSG 152.372.51),
-10. Dekret vom 22. Februar 1956 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Nidau (BSG 152.372.91),
-
-11. Dekret vom 15. Februar 1966 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Niedersimmental (BSG 152.373.01),
-12. Dekret vom 17. Mai 1960 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Seftigen (BSG 152.373.61),
-13. Dekret vom 23. Februar 1949 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Signau (BSG 152.373.71),
-14. Dekret vom 5. März 1951 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Trachselwald (BSG 152.373.91),
-15. Dekret vom 16. November 1949 betreffend die Organisation des Regierungsstatthalter- und
-Richteramtes im Amtsbezirk Wangen (BSG 152.374.01),
-16. Dekret vom 3. Mai 1983 betreffend die Organisation der Gerichtsschreiberei und des
-Betreibungs- und Konkursamtes im Amtsbezirk Wangen (BSG 152.374.011),
-17. Gesetz vom 31. Januar 1909 über die Organisation der Gerichtsbehörden (BSG 161.1),
-18. Reglement vom 30. Januar 1929 über die Obliegenheiten der Gerichtsschreiber (BSG 162.321),
-19. Dekret vom 30. August 1977 über die Organisation des besonderen Untersuchungsrichteramtes
-für den Kanton Bern (BSG 163.21),
-20. Dekret vom 29. August 1983 über den Ausbau der Staatsanwaltschaft (BSG 164.21),
-21. Dekret vom 14. Februar 1990 betreffend die Organisation der Gerichtsbehörden im Amtsbezirk
-Aarberg (BSG 165.111),
-22. Reglement vom 20. Dezember 1990 betreffend die Verrichtungen der Gerichtspräsidenten im
-Amtsbezirk Aarberg (BSG 165.111.1),
-23. Dekret vom 15. September 1966 betreffend die Organisation der Gerichtsbehörden im
-Amtsbezirk Aarwangen (BSG 165.121),
-24. Reglement vom 5. Dezember 1985 betreffend die Verrichtungen der Gerichtspräsidenten im
-Amtsbezirk Aarwangen (BSG 165.121.1),
-25. Dekret vom 2. Februar 1938 betreffend die Organisation der Gerichtsbehörden im Amtsbezirk
-Bern (BSG 165.131),
-26. Reglement vom 24. Mai 1982 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Bern (BSG 165.131.1),
-27. Dekret vom 6. September 1972 betreffend die Organisation der Gerichtsschreiberei und des
-Handels- und Güterrechtsregisteramtes im Amtsbezirk Bern (BSG 165.132),
-28. Dekret vom 14. November 1951 über die Organisation der Gerichtsbehörden im Amtsbezirk Biel
-(BSG 165.141),
-29. Reglement vom 19. Januar 1991 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Biel (BSG 165.141.1),
-30. Dekret vom 10. Februar 1958 über die Organisation der Gerichtsbehörden im Amtsbezirk
-Burgdorf (BSG 165.161),
-31. Reglement vom 29. August 1951 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Burgdorf (BSG 165.161.1),
-32. Dekret vom 11. Februar 1987 über die Organisation der Gerichtsbehörden im Amtsbezirk
-Courtelary (BSG 165.171),
-33. Reglement vom 21. August 1987 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Courtelary (BSG 165.171.1),
-34. Dekret vom 15. Mai 1985 über die Organisation der Gerichtsbehörden im Amtsbezirk
-Fraubrunnen (BSG 165.221),
-35. Reglement vom 9. Dezember 1985 über die Verrichtungen der Gerichtspräsidenten im
-Amtsbezirk Fraubrunnen (BSG 165.221.1),
-36. Dekret vom 15. Mai 1951 über die Organisation der Gerichtsbehörden im Amtsbezirk Interlaken
-(BSG 165.231),
-
-37. Reglement vom 29. August 1951 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Interlaken (BSG 165.231.1),
-38. Dekret vom 10. Februar 1958 über die Organisation der Gerichtsbehörden im Amtsbezirk
-Konolfingen (BSG 165.241),
-39. Reglement vom 20. Januar 1967 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Konolfingen (BSG 165.241.1),
-40. Dekret vom 4. September 1956 über die Organisation der Gerichtsbehörden im Amtsbezirk
-Münster (BSG 165.271),
-41. Règlement du 1erjuin 1961 sur les attributions des présidents du tribunal du district de Moutier
-(BSG 165.271.1),
-42. Dekret vom 9. November 1971 über die Organisation der Gerichtsbehörden im Amtsbezirk Nidau
-(BSG 165.291),
-43. Reglement vom 17. Juni 1986 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Nidau (BSG 165.291.1),
-44. Dekret vom 4. September 1956 betreffend die Organisation der Gerichtsbehörden im Amtsbezirk
-Thun (BSG 165.381),
-45. Reglement vom 19. Januar 1987 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
-Thun (BSG 165.381.1),
-46. Verordnung vom 2. Dezember 1987 betreffend die Einführung der Änderung des
-Schweizerischen Zivilgesetzbuches vom 5. Oktober 1984 (Wirkungen der Ehe im allgemeinen,
-Ehegüterrecht und Erbrecht; BSG 211.112),
-47. Verordnung vom 28. Februar 1973 betreffend die behördliche Zuständigkeit zur Anwendung des
-Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Adoption; BSG
-213.21),
-48. Verordnung vom 30. November 1977 betreffend die Einführung des neuen Kindesrechts des
-Schweizerischen Zivilgesetzbuches (BSG 213.211),
-49. Gesetz vom 24. Oktober 1849 über den Loskauf von Eigentums- und Nutzungsrechten auf
-Bäume (BSG 215.122.14),
-50. Gesetz vom 12. Dezember 1839 über den Loskauf der Weiddienstbarkeiten (BSG 215.211.1),
-51. Verordnung vom 23. Dezember 1816 zur Beförderung des Landbaues in den Leberbergischen
-Amtsbezirken (BSG 215.211.2),
-52. Gesetz vom 27. Juni 1909 über die Bereinigung der Grundbücher im Kanton Bern (BSG
-215.321.1),
-53. Verordnung vom 3. August 1909 betreffend die Anlegung der Grundbuchblätter (BSG
-215.321.11),
-54. Dekret vom 30. März 1920 betreffend die Schaffung der Stelle eines zweiten Adjunkten der
-Amtsschreiberei Bern (BSG 215.322.913),
-55. Dekret vom 11. Februar 1987 über die Schaffung einer Adjunktenstelle für die Grundbuchämter
-Thun und Interlaken (BSG 215.322.914),
-56. Verordnung vom 15. Juni 1937 betreffend die Einführung des Bundesgesetzes vom 18.
-Dezember 1936 über die Revision der Titel XXIV bis XXXIII des OR (BSG 220.2),
-57. Verordnung vom 25. November 1992 betreffend die Einführung der Änderung des
-Schweizerischen Obligationenrechtes vom 4. Oktober 1991 (Änderung des Aktienrechtes Artikel
-620 bis 763) (BSG 220.3),
-58. Verordnung vom 10. Juli 1985 über die Anrufung des Richters gemäss Artikel 28l ZGB
-(Persönlichkeitsschutz, Gegendarstellungsrecht) (BSG 271.12),
-59. Verordnung vom 21. April 1993 über die Anpassung behördlicher Zuständigkeiten in Zivilsachen
-an die EMRK (BSG 271.14),
-60. Beschluss des Regierungsrates vom 28. Januar 1947 betreffend Ermächtigung der
-Gerichtsschreiber zum Inkasso von Gerichtskosten (BSG 278.32),
-
-61. Dekret vom 20. November 1969 betreffend die Organisation der Gerichtsschreiberei und des
-Betreibungs- und Konkursamtes im Amtsbezirk Nidau (BSG 282.222.9),
-62. Dekret vom 8. September 1936 betreffend die Betreibungsgehilfen (BSG 282.31),
-63. Regulativ vom 18. Dezember 1941 betreffend die Kreise für die Wahl der Betreibungsgehilfen
-(Weibel) (BSG 282.311),
-64. Dekret vom 19. September 1967 betreffend die Organisation des Betreibungsamtes und des
-Konkursamtes des Amtsbezirkes Bern (BSG 282.813.1),
-65. Beschluss der Justizdirektion vom 8. August 1974 über die Organisation der Betreibungs- und
-Konkursämter der Amtsbezirke Bern, Biel, Burgdorf und Thun (BSG 282.813.2).
-Art. 113
+1. Verordnung vom 18. März 2009 über die richterliche Überprüfung von Zwangsmassnahmen im
+Ausländerrecht (AuZMV) (BSG 122.23),
+2. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
+(GOG) (BSG 161.1).
+Art. 101
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Bern, 14. März 1995
+Bern, 11. Juni 2009
+
 Im Namen des Grossen Rates
-Der Präsident: Marthaler
+Die Präsidentin: Bornoz Flück
 Der Staatsschreiber: Nuspliger
-RRB Nr. 2348 vom 6. September 1995:
-1. Inkraftsetzung auf den 1. Januar 1997.
-2. Artikel 110 Absatz 1 und 2 auf den 1. Januar 1996
-3. Auf die Gesamterneuerungswahlen gemäss Artikel 110 Absatz 1 finden die Bestimmungen des
-neuen Rechts Anwendung.
-4. Der Regierungsrat wird die Gesamterneuerungswahlen gestützt auf Artikel 110 Absatz 1 in
-einem späteren Zeitpunkt anordnen.
-*
-
-Durch die Redaktionskommission am 4. August 1995 in Anwendung von Artikel 25 des
-Publikationsgesetzes berichtigt
-
+RRB Nr.1885 vom 28. Oktober 2009:
+Folgende Bestimmungen treten am 1. Januar 2010 in Kraft:
+Artikel 12, 15, 17, 19, 21, 22, 25, 29, 39 Abs. 1 und Abs. 2 Bst. e und l, 52 Abs. 1, 60, 62 Abs. 1, 64, 66
+Abs. 1, 82 Abs. 1, 83 Abs.1, 86, 94
+Artikel 99, Ziffer 1 (Änderungen betreffend das Gesetz vom 5. Mai 1980 über die politischen Rechte [GPR;
+BSG 141.1])
+Artikel 99, Ziffer 2, Anhang II, zu Art. 39a (Gesetz vom 20. Juni 1995 über die Organisation des
+Regierungsrates und der Verwaltung [Organisationsgesetz; OrG; BSG 152.01])
+Artikel 99, Ziffer 4 (Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und
+Regierungsstatthalter [RStG; BSG 152.321])
 Anhang
-14.3.1995 G
-BAG 95–64, in Kraft am 1. 1. 1997
-Änderungen
-6.5.1997 G
-BAG 97–133, in Kraft am 1. 1. 1998
-27.1.1998 G
-Jugendrechtspflegegesetz, BAG 98–50 (II.), in Kraft am 1. 10. 1998
-12.4.2000 G
-BAG 00–79, in Kraft am 1. 1. 2001
-6.6.2000 G
-BAG 00–121, in Kraft am 1. 1. 2001
-27.11. 2000 G
-über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
-20.11.2002 G
-BAG 03–43, in Kraft am 1. 8. 2003
-16.9.2004 G
-Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
-8.9.2005 G
-BAG 06–39, in Kraft am 1. 1. 2007
-22.11.2005 G
-
-Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
-28.3.2006 G
-Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
-10.4.2008 G
-über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+11.6.2009 G
+BAG 09–147, in Kraft am 1. 1. 2010
