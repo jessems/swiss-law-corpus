@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95496/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/95497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "pdf"
 ---
@@ -29,13 +29,12 @@ de l'ordre exécutif, judiciaire et du ministère public.
 Sont considérés comme magistrats au sens de l'alinéa 1 les membres du
 Conseil d'Etat, du Tribunal cantonal, le chancelier d'Etat, les procureurs, les
 juges des mineurs, les juges de district et les juges d'instruction pénale.
-Art. 21
+Art. 21,2
 
 Magistrats de l'ordre judiciaire et du ministère public et chancelier
 d'Etat
 1
-Les magistrats de l'ordre judiciaire et du ministère public, ainsi que le chancelier d'Etat, sont affiliés à la caisse de prévoyance du personnel de l'Etat du
-Valais (CPPEV) et soumis aux dispositions régissant celle-ci.
+Les magistrats de l'ordre judiciaire et du ministère public, ainsi que le chancelier d'Etat, sont affiliés à CPVAL et soumis aux dispositions régissant celleci.
 2
 La catégorie d'assurés à laquelle les magistrats appartiennent est fixée par
 voie d'ordonnance. Il pourra être opéré une distinction selon les catégories de
@@ -143,13 +142,21 @@ Publication
 Entrée
 en vigueur
 
-L régissant les institutions étatiques de prévoyance du 12 octobre 2006
-1
-Modification du 9 mai 2001: n.t.: art. 2
-a.: abrogé; n.: nouveau; n.t .: nouvelle teneur
-
 RO/VS 1999, 40
-BO No 43/2006
+RO/VS 2007, 54
+BO No 38/2009
 
 1.1.2000
 1.1.2007
+1.1.2010
+
+L sur la prévoyance professionnelle des ma-
+
+gistrats de l'ordre exécutif, judiciaire, et du
+ministère public du 23 juin 1999
+1
+
+Modification du 12 octobre 2006: n.t.: art. 2
+2
+Modification du 10 septembre 2009: n.t.: art. 2
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
