@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "695.100"
 title: "Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12786/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/12787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3166"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ eine besonders grosse Schadengefahr besteht, ganz oder für einzelne
 Gefahren von der Versicherung ausschliessen.
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 695.100
 
@@ -89,8 +89,8 @@ den veränderten Baukosten an.2)
 
 § 4: Abs. 1 geändert durch GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005; Ratschlag Nr. 05.1326.01); Abs. 2 in der Fassung des vorerwähnten GRB.
 2)
-§ 8: Für das Jahr 2009 beträgt der Baukostenindex 135,7 Punkte (KtBl 2008 II
-1900).
+§ 8: Für das Jahr 2010 beträgt der Baukostenindex 136,2 Punkte (KtBl 2009 II
+2013).
 
 2
 
@@ -132,7 +132,7 @@ Rechtsöffnung
 § 14. Die Festsetzung der Prämien ist einem vollstreckbaren gerichtlichen Urteil im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 gleichgestellt.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 695.100
 
@@ -228,7 +228,7 @@ behelfsmässigen Reparatur, höchstens jedoch den Abbruchwert.
 § 20 Abs. 2 geändert durch GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005; Ratschlag Nr. 05.1326.01).
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 695.100
 
@@ -305,7 +305,7 @@ b) Ursache oder Höhe des Schadens nicht mehr feststellbar sind;
 c) der Schaden erst nach seiner Behebung gemeldet wird.
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 695.100
 
@@ -371,4 +371,4 @@ Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 Mit RRB vom 14. 8. 1973 auf den 1. 1. 1974 in Wirksamkeit erklärt.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
