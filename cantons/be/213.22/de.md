@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/121849/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -59,10 +59,10 @@ Kanton Bern Wohnsitz haben.
 
 günstigen Verhältnissen, kann die zuständige Stelle eine Gebühr von vier Prozent des eingetriebenen
 Betrages erheben. Die Verhältnisse sind als günstig zu betrachten, wenn das steuerbare Einkommen im
-Sinne des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) den zweifachen Betrag des in Artikel 3b
-des Bundesgesetzes vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELG [SR 831.30]) genannten maximalen allgemeinen Lebensbedarf für
-Nichtheimbewohner übersteigt.
+Sinne des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) den zweifachen Betrag des in Artikel 10
+Absatz 1 Buchstabe a des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (ELG) [SR 831.30] genannten maximalen allgemeinen
+Lebensbedarf für Nichtheimbewohner übersteigt. [Fassung vom 27. 11. 2008]
 Art. 2
 Vorbehalt
 Soweit eine finanzielle Unterstützung durch die öffentliche Sozialhilfe besteht oder sich aufdrängt, sind die
@@ -244,3 +244,6 @@ BAG 97–96, in Kraft am 1. 1. 1998
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 19.2.2004 G
 über die Zivilprozessordnung, BAG 04–70 (II.), in Kraft am 1. 1. 2005
+27.11.2008 EG
+zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
+BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
