@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.100"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/71272/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/71274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14107"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Die Gemeinden:
 Amtsblatt 2003, S. 1747.
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2010
 
 1
 
@@ -55,8 +55,10 @@ Schaffhauser Rechtsbuch 1997
 Brandschutzgesetz; BSG
 
 a) ordnen im Rahmen des Baubewilligungsverfahrens Brandschutzmassnahmen an, soweit sie gemäss Baugesetz zur Beurteilung des Baugesuches zuständig sind (Art. 56 Baugesetz);
-b) stellen eine ausreichende Feuerwehr bereit;
-c) sorgen für die Löschwasserversorgung.
+b) stellen eine Feuerwehr bereit, welche in der Lage ist, den Leis11)
+tungsauftrag gemäss den kantonalen Vorgaben zu erfüllen;
+11)
+c) stellen die Löschwasserversorgung in ihrem Gebiet sicher.
 3
 Der Kanton und die Gemeinden unterstützen sich bei der Erfüllung ihrer Aufgaben gegenseitig.
 
@@ -97,7 +99,6 @@ b) die Verwendung und Lagerung brennbarer Stoffe in der Nähe
 von Wärmeerzeugungs- und -verteilanlagen, von Abgasanlagen
 sowie von wärmeerzeugenden und wärmeverbrauchenden
 Licht- und Kraftquellen;
-
 Schaffhauser Rechtsbuch 1997
 
 550.100
@@ -131,8 +132,7 @@ Richtlinien von
 ter Fachinstanzen für verbindlich erklären.
 Fachinstanzen
 2
-Im Amtsblatt werden die Verbindlicherklärung und die Bezugsquelle der Richtlinien publiziert. Verbindlich erklärte Richtlinien
-können bei der Kantonalen Feuerpolizei bezogen werden.
+Im Amtsblatt werden die Verbindlicherklärung und die Bezugsquelle der Richtlinien publiziert. 11)
 Art. 8
 Die Bewilligungsbehörden können verlangen, dass die brand- Nachweis der
 brandschutzschutztechnische Beschaffenheit nachgewiesen wird für:
@@ -141,9 +141,17 @@ a) Baustoffe, Bauteile und technische Einrichtungen durch eine Beschaffenheit
 Prüfung oder ein Gutachten einer Fachstelle;
 b) Handfeuerlöscher, wärmetechnische Anlagen und Abgassysteme durch ein Zeichen, das auf die Prüfung oder die Begutachtung hinweist.
 
+2.
+
+Brandschutzanordnungen
+
+Art. 9 11)
+1
+Die Zuständigkeit zur Festsetzung von Brandschutzanordnungen
+bei der Neuerstellung, dem Umbau und der Zweckänderung von
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2010
 
 3
 
@@ -151,70 +159,79 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzgesetz; BSG
 
-2.
+Gebäuden oder von feuer- oder explosionsgefährlichen Anlagen
+und Einrichtungen und bei der Lagerung von feuer- und explosionsgefährlichen Stoffen richtet sich nach den Art. 56 und 57 des
+Baugesetzes.
+2
+Sind für ein Bauvorhaben sowohl die Gemeinde als auch der Kanton zuständig, setzt jede Behörde die Brandschutzanordnungen in
+ihrem Bereich fest. Deren baurechtliche Entscheide sind zusammen durch die Gemeinde zu eröffnen.
+3
+Brandschutzanordnungen für Hochhäuser und andere Bauten und
+Anlagen, für welche Art. 56 und 57 des Baugesetzes keine Zuständigkeit regeln, erlässt die Kantonale Feuerpolizei.
+4
+Die Bewilligungsbehörde setzt die Brandschutzanordnungen in
+der Baubewilligung fest. Ist die Bewilligungsbehörde das Baudepartement, übernimmt sie die Brandschutzanordnungen der Kantonalen Feuerpolizei.
+12)
 
-Zuständigkeit
-
-Art. 9
+Art. 9a
 1
 Die Zuständigkeit zur Festsetzung von Brandschutzanordnungen
-bei der Neuerstellung, dem Umbau und der Zweckänderung von
-Gebäuden oder von feuer- oder explosionsgefährlichen Anlagen
-und Einrichtungen und bei der Lagerung von feuer- und explosionsgefährlichen Stoffen sowie dem Einbau und dem Ersatz wärmetechnischer Anlagen richtet sich nach den Art. 56 und 57 des Baugesetzes 1) .
+für die Erstellung oder den Ersatz von wärmetechnischen Anlagen
+richtet sich nach den brennstoffabhängigen Leistungsgrenzen gemäss Art. 11 des Gesetzes über die Einführung des Bundesgesetzes über den Umweltschutz (Einführungsgesetz zum USG) vom
+22. Januar 2007.
 2
-Das Baudepartement übernimmt die Brandschutzanordnungen
-der Kantonalen Feuerpolizei in die Baubewilligung.
+Brandschutzanordnungen für wärmetechnische Anlagen, welche
+über der brennstoffabhängigen Leistungsgrenze von Art. 11 EG
+USG liegen, werden durch die Kantonale Feuerpolizei festgesetzt
+und durch das Baudepartement bewilligt. Alle übrigen wärmetechnischen Anlagen werden durch die Gemeinde bewilligt.
 3
-Brandschutzanordnungen, für welche Art. 56 und 57 des Baugesetzes keine Zuständigkeit regeln, erlässt die Kantonale Feuerpolizei.
-4
-Die Gemeinde setzt die Brandschutzanordnungen in der Baubewilligung fest.
-5
-Ist für den Einbau und den Ersatz wärmetechnischer Anlagen keine Baubewilligung erforderlich, erlässt die Gemeinde die Brandschutzanordnungen durch Verfügung. Der Regierungsrat regelt das
+Ist für den Einbau und den Ersatz von wärmetechnischen Anlagen
+keine Baubewilligung erforderlich, erlässt die Gemeinde die Brandschutzanordnungen durch Verfügung. Der Regierungsrat regelt das
 Verfahren.
 
 3.
-
-Kontrolle bei
+Kontrollen bei
 baulichen
-Massnahmen
-
-Periodische
-Brandschutzkontrollen und
-Kontrollperioden
+Massnahmen 11)
 
 4
 
-Brandschutzanordnungen
-
 Brandschutzkontrollen
 
-Art. 10
+Art. 10 11)
 1
-Die Kantonale Feuerpolizei prüft die Einhaltung der Brandschutzvorschriften während des Baus oder Umbaus der Gebäude und Anlagen, die vom Baudepartement bewilligt wurden (Art. 9 Abs. 2).
+Die Kantonale Feuerpolizei prüft die Einhaltung der Brandschutzvorschriften während des Baus oder Umbaus der Gebäude und Anlagen, die vom Baudepartement bewilligt wurden oder für die sie
+die Brandschutzanordnungen festgelegt hat.
 2
 Die Gemeinde prüft die Einhaltung der Brandschutzvorschriften
 während des Baus oder Umbaus der Gebäude und Anlagen, für
-welche sie die Baubewilligung erteilt (Art. 9 Abs. 4).
+
+Schaffhauser Rechtsbuch 1997
+
+550.100
+
+Brandschutzgesetz; BSG
+
+welche sie die Baubewilligung erteilt oder für die sie die Brandschutzanordnungen festgelegt hat.
 3
+Sofern für die Bewilligung für den Bau oder Umbau der Gebäude
+und Anlagen die Gemeinde wie auch der Kanton zuständig sind,
+regelt die Kantonale Feuerpolizei in Absprache mit der betroffenen
+Gemeinde in den Brandschutzanordnungen, ob sie alle notwendigen Prüfungen während dem Bau oder Umbau der Gebäude bis
+zur Schlusskontrolle übernimmt.
+4
 Bewilligungs- oder genehmigungspflichtige Bauten und Anlagen
 dürfen erst bezogen oder in Betrieb genommen werden, wenn die
 zuständige Gemeindebehörde oder die Kantonale Feuerpolizei
 festgestellt hat, dass die mit der Bewilligung oder Genehmigung
-verbundenen Auflagen erfüllt worden sind.
-Art. 11
-Die Kantonale Feuerpolizei prüft periodisch die Gebäude und Anlagen, die vom Baudepartement bewilligt wurden.
+verbundenen Auflagen erfüllt worden sind. Sofern mit den Brandschutzanordnungen festgelegt, kann bei unwesentlichen Neu- oder
+Umbauten die behördliche Feststellung durch eine schriftliche Bestätigung der korrekten Erstellung durch den Inhaber der Baubewilligung oder dessen Vertreter ersetzt werden.
+Art. 11 11)
 1
-
-Schaffhauser Rechtsbuch 1997
-
-550.100
-
-Brandschutzgesetz; BSG
-
+Die Kantonale Feuerpolizei prüft periodisch die Gebäude und Anlagen, die vom Baudepartement bewilligt wurden oder für die sie
+die Brandschutzanordnungen festgelegt hat.
 2
-Die Kontrollperioden werden für die verschiedenen Gebäudekategorien entsprechend der Gefährdung für Personen, Tiere und Sachen sowie den in Art. 6 aufgeführten Kriterien vom zuständigen
-Departement festgelegt.
-
+Die Kontrollperioden werden für die verschiedenen Gebäudekategorien entsprechend der Gefährdung für Personen, Tiere und Sachen sowie den in Art. 6 aufgeführten Grundsätzen vom zuständigen Departement festgelegt. Es kann bestimmte Gebäudekategorien von der Kontrollpflicht befreien.
 Art. 12
 Die Kantonale Feuerpolizei legt für Veranstaltungen und Anlässe Besondere
 mit erhöhten Risiken in Zusammenarbeit mit den Gemeinden die Brandschutzkontrollen
@@ -228,19 +245,30 @@ Die Mitwirkenden sind verpflichtet, Zutritt zu den Grundstücken,
 Gebäuden und Räumen zu gewähren und auf Verlangen Auskunft
 zu erteilen. Auskunftspflichtig sind auch andere mit dem Gebäude
 oder den Einrichtungen vertraute Personen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+5
+
+550.100
+
+Mängel
+
+Brandschutzgesetz; BSG
+
 Art. 14
-Den Eigentümern von nicht vorschriftsgemässen Bauten, Brand- Mängel
-schutzeinrichtungen und wärmetechnischen Anlagen wird unter
+Den Eigentümern von nicht vorschriftsgemässen Bauten, Brandschutzeinrichtungen und wärmetechnischen Anlagen wird unter
 Ansetzung einer Frist schriftlich mitgeteilt, wie die Mängel zu beheben sind.
 
 4.
 
-Blitzschutz
+Blitzschutzpflicht
 
 Art. 15
 1
-BlitzschutzMit einer Blitzschutzanlage sind insbesondere zu versehen
-pflicht
+Mit einer Blitzschutzanlage sind insbesondere zu versehen
 a) Gebäude, in denen sich regelmässig eine grössere Anzahl von
 Personen aufhalten, wie Kirchen, Schulhäuser, Heime, Gebäude mit Versammlungs-, Veranstaltungs- oder Ausstellungsräumen, Hotels, Restaurants, Fabriken, Bahnhöfe und Militärunterkünfte;
 b) landwirtschaftliche Gebäude mit einem Volumen von mehr als
@@ -248,16 +276,6 @@ b) landwirtschaftliche Gebäude mit einem Volumen von mehr als
 c) Türme, Hochkamine, Hochhäuser und Silos;
 d) Gebäude, in denen grössere Mengen feuer- oder explosionsgefährlicher Stoffe hergestellt, gelagert oder verarbeitet werden;
 e) Gebäude an besonders exponierten Standorten.
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-5
-
-550.100
-
-Brandschutzgesetz; BSG
-
 2
 Die Kantonale Feuerpolizei kontrolliert die Erstellung und periodisch den Zustand der Blitzschutzanlagen.
 
@@ -268,6 +286,10 @@ Reinigungspflicht der
 wärmetechnischen Anlagen
 
 Kaminfegerarbeiten
+
+6
+
+Blitzschutz
 
 Reinigung und Kaminfegerwesen
 
@@ -281,12 +303,19 @@ Das zuständige Departement erlässt Weisungen über die Kontrolle und Reinigung
 Art. 17
 Die Kaminfegerarbeiten umfassen die
 a) Kontrolle und, soweit vorgeschrieben, die Reinigung von Anlagen im Sinne von Art. 16 Abs. 1;
+
+Schaffhauser Rechtsbuch 1997
+
+550.100
+
+Brandschutzgesetz; BSG
+
 b) Meldung von im Rahmen der Kaminfegerarbeiten festgestellten
 feuerpolizeilichen Mängeln an die zuständige Behörde;
 c) Nachführung einer Reinigungskontrolle pro Gebäude.
-
 Art. 18
-Bewilligung zur 1 Kaminfeger oder Kaminfegerinnen bedürfen zur selbständigen
+1
+Kaminfeger oder Kaminfegerinnen bedürfen zur selbständigen Bewilligung zur
 Berufsausübung
 Berufsausübung einer Bewilligung der Kantonalen Feuerpolizei.
 2
@@ -296,14 +325,6 @@ einer gleichwertigen Ausbildung erteilt. Die Bewilligung kann mit
 Auflagen verbunden werden.
 3
 Die Kantonale Feuerpolizei informiert periodisch über die im Kanton Schaffhausen zur Berufsausübung zugelassenen Kaminfegerinnen und Kaminfeger.
-
-6
-
-Schaffhauser Rechtsbuch 1997
-
-550.100
-
-Brandschutzgesetz; BSG
 
 C. Schadenbekämpfung und Feuerwehr
 I.
@@ -331,10 +352,24 @@ Art. 20
 1
 Die Feuerwehren arbeiten untereinander und mit anderen Organi- Zusammensationen des Bevölkerungs- und Umweltschutzes zusammen, da- arbeit
 mit Schadenereignisse rasch und wirkungsvoll bewältigt werden.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+7
+
+550.100
+
+Brandschutzgesetz; BSG
+
 2
 Der Kanton fördert die Zusammenarbeit der Feuerwehren untereinander.
+
+Ausführungsbestimmungen
+
 Art. 21
-Der Regierungsrat erlässt die Ausführungsbestimmungen über die Ausführungsbestimmungen
+Der Regierungsrat erlässt die Ausführungsbestimmungen über die
 Feuerwehr, insbesondere
 a) umschreibt er die Strukturen und Leistungsaufträge;
 b) bezeichnet er die Feuerwehrstützpunkte und die Einsatzgebiete;
@@ -342,16 +377,6 @@ c) umschreibt er Anforderungen für Bestände, Ausbildung und
 Ausrüstung;
 d) definiert er Anforderungen an das Alarmierungssystem und die
 Alarmierungseinrichtungen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-7
-
-550.100
-
-Brandschutzgesetz; BSG
 
 2.
 
@@ -378,36 +403,34 @@ Aufgaben
 
 8
 
+Orts- und Verbandsfeuerwehren
+
 Stützpunktfeuerwehren
 
 Art. 24
 Die Stützpunktfeuerwehr umfasst die Aufgaben der Ortsfeuerwehr
 und bildet die Einsatzformation für regionale und überregionale Hilfeleistungen.
 
-4.
-
-Aufgaben
-
-Orts- und Verbandsfeuerwehren
-
-Betriebsfeuerwehren
-
-Art. 25
-1
-Die Kantonale Feuerpolizei kann grössere öffentliche oder private
-Betriebe verpflichten, eine Betriebsfeuerwehr zu bilden, wenn die
-Brandgefahren, die Personenbelegung und die Interventionsmöglichkeiten der Orts-, Verbands- und Stützpunktfeuerwehr dies erfordern.
-2
-Betriebsfeuerwehren sind der Orts- oder der Stützpunktfeuerwehr
-unterstellt.
-3
-Die Kantonale Feuerpolizei erlässt Weisungen über die Anforderungen an Betriebsfeuerwehren.
-
 Schaffhauser Rechtsbuch 1997
 
 550.100
 
 Brandschutzgesetz; BSG
+
+4.
+
+Betriebsfeuerwehren
+
+Art. 25 11)
+1
+Die Kantonale Feuerpolizei kann grössere öffentliche oder private
+Betriebe verpflichten oder ermächtigen, eine Betriebsfeuerwehr zu
+bilden und zu unterhalten, wenn die Brandgefahren, die Personenbelegung und die Interventionsmöglichkeiten der Orts-, Verbandsund Stützpunktfeuerwehr dies erfordern.
+2
+Betriebsfeuerwehren sind der Orts-, Verbands- oder der Stützpunktfeuerwehr unterstellt.
+3
+Die Kantonale Feuerpolizei erlässt Weisungen über die Anforderungen an Betriebsfeuerwehren. Betriebsfeuerwehren, die ihren
+Leistungsauftrag nicht erfüllen, werden nicht mehr als solche anerkannt.
 
 II. Feuerwehrpflicht
 Art. 26
@@ -419,6 +442,10 @@ Sie wird durch aktiven Feuerwehrdienst oder durch die Entrichtung einer jährlic
 3
 Die Gemeinden erlassen die Bestimmungen über die Befreiung
 von der Feuerwehrpflicht und über die Höhe der Ersatzabgabe.
+4
+Die Feuerwehren stellen den Personen, die Feuerwehrdienst leisten, jährlich eine Bescheinigung darüber aus. Diese ist von den
+Dienstleistenden zusammen mit der Steuererklärung einzureichen.
+Die Feuerwehr dokumentiert die Wohnsitzgemeinde der Feuerwehrdienstleistenden jeweils mit einer Kopie der ausgestellten Bescheinigungen. 12)
 
 III. Einsatzkosten und Haftung
 Art. 27
@@ -428,6 +455,17 @@ Hilfeleistungen bei versicherten Ereignissen nach dem Gesetz Grundsätze
 unentgeltlich.
 2
 Andere Hilfeleistungen der Feuerwehr sind nach Aufwand zu verrechnen, nämlich
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+9
+
+550.100
+
+Brandschutzgesetz; BSG
+
 a) bei Verkehrsunfällen dem Verursacher;
 b) bei Wasserschäden im Gebäude, welche nicht durch ein Elementarereignis verursacht wurden, dem Gebäudeeigentümer;
 c) bei Aufräumarbeiten dem Eigentümer;
@@ -439,40 +477,35 @@ Die Kosten für Einsätze der Feuerwehr oder für die Leistungen
 Dritter infolge von wiederholt verursachten Fehlalarmen sind vom
 Eigentümer und für Sicherungs- und Behebungsmassnahmen auf
 Grund gesetzlicher Vorschriften vom Verursacher zu bezahlen.
-Art. 28
-1
-Die Gemeinden und Zweckverbände 10) tragen die Kosten für die Kostenträger
-Feuerwehreinsätze auf ihrem Gebiet; die Betriebe tragen die Kosten für Einsätze ihrer Betriebsfeuerwehren im eigenen Betrieb.
-2
-Für Hilfeleistungen gemäss Art. 27 Abs. 1 ausserhalb des
-Einsatzgebietes im Kanton werden ausschliesslich Sold-, Materialund Wiederbereitstellungskosten zwischen den Gemeinden verrechnet.
-Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-9
-
-550.100
-
-Brandschutzgesetz; BSG
-
-3
-Die Kantonale Feuerpolizei kann in ausserordentlichen Fällen in
-Absprache mit der Einsatzleitung zusätzlich den Einsatz einer anderen Feuerwehr anordnen und die entsprechenden Kosten der
-unterstützenden Feuerwehr übernehmen.
+Kostenträger
 
 Rückgriff
 
 Haftung der
 Gemeinden
 
+10
+
+Art. 28
+1
+Die Gemeinden und Zweckverbände 10) tragen die Kosten für die
+Feuerwehreinsätze auf ihrem Gebiet; die Betriebe tragen die Kosten für Einsätze ihrer Betriebsfeuerwehren im eigenen Betrieb.
+2
+Für Hilfeleistungen gemäss Art. 27 Abs. 1 ausserhalb des
+Einsatzgebietes im Kanton werden ausschliesslich Sold-, Materialund Wiederbereitstellungskosten zwischen den Gemeinden verrechnet.
+3
+Die Kantonale Feuerpolizei kann in ausserordentlichen Fällen in
+Absprache mit der Einsatzleitung zusätzlich den Einsatz einer anderen Feuerwehr anordnen und die entsprechenden Kosten der
+unterstützenden Feuerwehr übernehmen.
 Art. 29
 1
 Auf Personen, die den Einsatz der Feuerwehr widerrechtlich und
 grob schuldhaft veranlasst haben, kann für alle Kosten des Einsatzes Rückgriff genommen werden.
 2
 Die Gemeinde erlässt über den Rückgriff eine Verfügung. Sie
-wendet dabei die Art. 50 f. des Obligationenrechts 2) sinngemäss
+2)
+wendet dabei die Art. 50 f. des Obligationenrechts sinngemäss
 an.
 Art. 30
 Die Gemeinden haften unabhängig von einem Verschulden für
@@ -482,18 +515,22 @@ Die Haftung entfällt, wenn von anderer Seite Ersatz geleistet wird
 oder der Geschädigte das Ereignis vorsätzlich verursacht hat. Hat
 der Geschädigte das Ereignis fahrlässig herbeigeführt, wird die
 Haftung dem Grade des Verschuldens entsprechend reduziert.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+550.100
+
+Brandschutzgesetz; BSG
+
 3
 Die Gemeinden haben eine Versicherung für die Haftung für Feuerwehreinsätze sowie eine Unfallversicherung für die in ihrer Feuerwehr Dienst leistenden Personen abzuschliessen.
-1
 
 D. Organisation und Beiträge
-Organisation
-
-10
-
 Art. 31
 1
-Die kantonalen Aufgaben werden unter der Aufsicht des zuständigen Departements von der Kantonalen Feuerpolizei vollzogen,
+Die kantonalen Aufgaben werden unter der Aufsicht des zustän- Organisation
+digen Departements von der Kantonalen Feuerpolizei vollzogen,
 die der Gebäudeversicherung angegliedert ist.
 2
 Die Gemeinden organisieren sich im Rahmen von Gesetz und
@@ -501,61 +538,35 @@ Verordnung frei.
 3
 Der Kanton und die Gemeinden achten auf die Koordination mit
 anderen im Bevölkerungsschutz tätigen Behörden und Organisationen.
-
-Schaffhauser Rechtsbuch 1997
-
-550.100
-
-Brandschutzgesetz; BSG
-
 Art. 32
 1
 Der Kanton übernimmt die Investitions- und Betriebskosten der Beiträge des
 an die
-kantonalen Alarmzentrale sowie die Kurskosten für die Aus- und Kantons
-SchadenbeWeiterbildung von Angehörigen der Feuerwehr. Der Regierungsrat kämpfung und
-die Feuerwehr
-regelt die Übernahme der übrigen Kurskosten durch den Kanton.
-2
-Sofern die Ausführungsbestimmungen (Art. 21) eingehalten sind,
-beteiligt sich der Kanton an den Investitionen der Feuerwehren für
-Material, Alarmierung und Fahrzeuge mit höchstens
-a) 70 % für Stützpunktfeuerwehren
-b) 60 % für Verbandsfeuerwehren
-c) 50 % für Orts- und Betriebsfeuerwehren.
+kantonalen Feuerwehralarmierungszentrale und für die notwendi- Kantons
+Schadenbegen Netze und Anlagen sowie die Kurskosten für die Aus- und Wei- kämpfung und
+terbildung von Angehörigen der Feuerwehr. Der Regierungsrat re- die Feuerwehr
+gelt die Übernahme der übrigen Kurskosten durch den Kanton. 11)
+2 11)
+Sofern die Ausführungsbestimmungen (Art. 21) eingehalten
+sind, beteiligt sich der Kanton an den Investitionen und Beschaffungen der Feuerwehren für persönliche Ausrüstung, Materialien,
+Gerätschaften, Alarmierungseinrichtungen und Fahrzeuge mit
+höchstens
+a) 70 % für Stützpunktfeuerwehren;
+b) 60 % für Verbandsfeuerwehren;
+c) 30 % für Ortsfeuerwehren;
+d) 50 % für Betriebsfeuerwehren;
+e) 60 % für Ortsfeuerwehren, welche eine Zusammenarbeitsvereinbarung mit einer ausländischen Gemeinde abgeschlossen
+haben, die einer Verbandsordnung nach kantonalem Recht
+entspricht.
 3
-Wenn die Anschaffungen nicht den Ausführungsbestimmungen
-(Art. 21) entsprechen, wird der Beitrag des Kantons um mindestens
-die Hälfte gekürzt.
+Wenn die Anschaffungen oder Investitionen nicht den Ausführungsbestimmungen (Art. 21) entsprechen, wird kein Beitrag des
+Kantons ausgerichtet. 11)
 4
 Für einzelne Anschaffungen von mehr als 250'000 Franken werden die Beiträge des Kantons ausgerichtet, wenn das zuständige
 Departement der Anschaffung vorgängig zugestimmt hat.
-Art. 33
-1
-Der Kanton richtet den Eigentümern Beiträge an Brandschutz- Beiträge des
-Kantons an
-massnahmen in Gebäuden aus.
-Brandschutz2
-Der Regierungsrat legt die beitragsberechtigten Massnahmen und massnahmen in
-Gebäuden
-die Höhe der Beiträge fest.
-
-E. Löschwasserversorgung
-Art. 34
-Die Gemeinden haben dafür zu sorgen, dass die Wasserversor- Zuständigkeit
-gung jederzeit in der Lage ist, genügend Löschwasser mit ausreichendem Druck für die Schadenbekämpfung abzugeben.
-Art. 35
-1
-Der Kanton beteiligt sich mit 25 % an den Investitionen für die Beiträge des
-Löschwasserversorgung der Gemeinden und der von ihnen betrau- Kantons
-ten Körperschaften.
-2
-Kantonsbeiträge setzen voraus, dass sich die Investitionen im
-Rahmen der kantonalen und regionalen Planungen und eines Gesamtkonzepts halten.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2010
 
 11
 
@@ -563,63 +574,127 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzgesetz; BSG
 
-F. Übertragung von Aufgaben
-Art. 36
-1
-Das zuständige Departement kann auf Antrag der Kantonalen
-Feuerpolizei oder einer Gemeinde durch Vereinbarung Aufgaben
-des Kantons einer Gemeinde oder Aufgaben der Gemeinde einer
-anderen Gemeinde oder einer privaten Organisation übertragen,
-wenn diese technisch und organisatorisch dazu in der Lage sind
-und sich die Übertragung betrieblich rechtfertigt.
+5
+Die Stützpunktfeuerwehren erhalten für die Aufwendungen im Zusammenhang mit ihren regionalen und kantonalen Aufgaben eine
+jährliche Pauschalentschädigung. Der Regierungsrat regelt Vor12)
+aussetzung und Höhe des Beitrages.
+
+Art. 32a 12)
+Ersatzvornahme 1 Der Regierungsrat regelt die Ersatzvornahme und die Kostentraund Kostengung für Gemeinden, deren Feuerwehren ihren Leistungsauftrag
+tragung
+auf Grund mangelhafter Ausrüstung, Ausbildung oder personeller
+Mängel nicht erfüllen können.
 2
-Die Verantwortlichkeit des Gemeinwesens bleibt in jedem Fall unverändert.
+Die Kantonale Feuerpolizei kann die ausgewiesenen Kosten für
+Nachinspektionen und für besondere Beratungsleistungen an Gemeinden, Verbände und Betriebe mit ungenügenden Feuerwehren
+in Rechnung stellen.
 
-G. Finanzierung
-1. Kanton
+Beiträge des
+Kantons an
+Brandschutzmassnahmen in
+Gebäuden
 
-Brandschutzabgabe
+Art. 33
+1
+Der Kanton richtet den Eigentümern Beiträge an freiwillige bauliche Brandschutzmassnahmen in Gebäuden in Höhe von maximal
+25 % der Kosten aus. 11)
+2
+Der Regierungsrat legt die beitragsberechtigten Massnahmen und
+die Höhe der Beiträge fest.
 
-Beitrag der
-privaten
-Versicherungsgesellschaften
+E. Löschwasserversorgung
+Zuständigkeit
+
+Beiträge des
+Kantons
 
 12
 
-Art. 37
-Der Kanton finanziert seine Aufwendungen für den Brandschutz
-a) durch eine Brandschutzabgabe der Gebäudeeigentümer;
-b) durch Beiträge der privaten Versicherungsgesellschaften.
-Art. 38
+Art. 34
+Die Gemeinden haben dafür zu sorgen, dass die Wasserversorgung jederzeit in der Lage ist, genügend Löschwasser mit ausreichendem Druck für die Schadenbekämpfung abzugeben.
+Art. 35
 1
-Der Regierungsrat legt die Höhe der Brandschutzabgabe fest und
-stuft sie nach dem Risiko ab.
-2
-Er kann die Veranlagung und den Bezug der Gebäudeversicherung übertragen.
-3
-Für die Brandschutzabgabe besteht am Grundstück ein gesetzliches Pfandrecht im Sinne von Art. 119 des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch 3) .
-Art. 39
-Die privaten Versicherungsgesellschaften haben der Kantonalen
-Feuerpolizei jährliche Beiträge von 5 Rappen pro 1000 Franken
-des im Kanton Schaffhausen gegen Feuer- und Elementarschaden
-versicherten Kapitals zu entrichten. Die Beiträge sind Ende März
-aufgrund des Kapitals des Vorjahres fällig. Die Gesellschaften haben die für die Berechnung ihrer Beiträge massgeblichen Auskünfte zu erteilen.
-
+Der Kanton beteiligt sich an den Investitionen für die Löschwasserversorgung der Gemeinden und der von ihnen betrauten Körperschaften bis zum 31. Dezember 2015 mit 25 %. Voraussetzung
+für die Ausrichtung des Beitrages ist die Einreichung eines vollständigen Gesuches bis zum 31. Dezember 2015. Die eingereichten Projekte sind bis Ende 2020 zu realisieren. 11)
+1 bis 12)
+Das Gesuch hat insbesondere Folgendes zu umfassen:
+a) die Baubeschreibung mit einem technischen Bericht mit den
+notwendigen Berechnungen sowie den zu erwartenden Optimierungen und dem Realisierungsterminplan;
+b) einen Übersichtsplan der gesamten Anlage;
+c) den Kostenvoranschlag;
 Schaffhauser Rechtsbuch 1997
 
 550.100
 
 Brandschutzgesetz; BSG
 
+d) die Projektpläne;
+e) den Kreditbeschluss mit Angabe der Kostenträger.
+2
+Kantonsbeiträge setzen voraus, dass sich die Investitionen im
+Rahmen der kantonalen und regionalen Planungen und eines Gesamtkonzepts halten.
+
+F. Übertragung von Aufgaben
+Art. 36 11)
+Die Übertragung von Aufgaben des Kantons an eine Gemeinde
+oder von einer Gemeinde an den Kanton sowie die Zusammenarbeit der Gemeinden untereinander richten sich nach den Bestimmungen des Gemeindegesetzes.
+
+G. Finanzierung
+Art. 37
+Der Kanton finanziert seine Aufwendungen für den Brandschutz
+a) durch eine Brandschutzabgabe der Gebäudeeigentümer;
+b) durch Beiträge der privaten Versicherungsgesellschaften;
+c) durch Gebühren. 12)
+
+1. Kanton
+
+Art. 37a 12)
+1
+Die kantonale Feuerpolizei erhebt für ihre Beratungstätigkeit im Gebühren
+Bereich des baulichen Brandschutzes Gebühren, sofern die Dienstleistung das im Zusammenhang mit einem Bewilligungsverfahren
+übliche Mass übersteigt. Der Dienstleistungsempfänger ist über
+diesen Sachverhalt zu informieren.
+2
+Die Höhe der Gebühr bemisst sich nach dem Aufwand.
+Art. 38
+1
+Der Regierungsrat legt die Höhe der Brandschutzabgabe fest und Brandschutzabgabe
+stuft sie nach dem Risiko ab.
+2
+Er kann die Veranlagung und den Bezug der Gebäudeversicherung übertragen.
+3
+Für die Brandschutzabgabe besteht am Grundstück ein gesetzliches Pfandrecht im Sinne von Art. 119 des Einführungsgesetzes
+3)
+zum Schweizerischen Zivilgesetzbuch .
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+13
+
+550.100
+
+Beitrag der
+privaten
+Versicherungsgesellschaften
+
+2. Gemeinden
+
+Brandschutzgesetz; BSG
+
+Art. 39
+Die privaten Versicherungsgesellschaften haben der Kantonalen
+Feuerpolizei jährliche Beiträge von 5 Rappen pro 1000 Franken
+des im Kanton Schaffhausen gegen Feuer- und Elementarschaden
+versicherten Kapitals zu entrichten. Die Beiträge sind Ende März
+aufgrund des Kapitals des Vorjahres fällig. Die Gesellschaften haben die für die Berechnung ihrer Beiträge massgeblichen Auskünfte zu erteilen.
 Art. 40
 Die Gemeinden finanzieren ihre Aufwendungen
 a) aus Beiträgen des Kantons;
 b) aus dem Ertrag der Ersatzabgaben;
 c) aus Kostenbeteiligungen Dritter;
 d) aus allgemeinen Mitteln.
-
-2. Gemeinden
 
 H. Verfahren
 Art. 41
@@ -635,7 +710,25 @@ die Angemessenheit des Entscheides überprüft werden.
 
 I.
 
-Schluss- und Übergangsbestimmungen
+Strafverfolgung
+
+14
+
+Straf-, Schluss- und Übergangsbestimmungen 11)
+
+Art. 41a 12)
+1
+Vorsätzliche und fahrlässige Widerhandlungen gegen die Art. 4, 5
+und 6 sowie der gestützt darauf erlassenen Vorschriften und Anordnungen werden mit Busse bestraft.
+2
+Die Untersuchung und Beurteilung der Widerhandlungen gemäss
+Absatz 1 erfolgt durch die zuständige kantonale Untersuchungsbehörde.
+
+Schaffhauser Rechtsbuch 1997
+
+550.100
+
+Brandschutzgesetz; BSG
 
 Art. 42
 1
@@ -654,41 +747,24 @@ a) die Behördenorganisation;
 b) die Feuerwehr und die Feuerwehrpflicht.
 3
 Der Regierungsrat erlässt ein Musterreglement für eine Feuerwehrordnung.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-13
-
-550.100
-
-Übergangsbestimmung
-
-Inkrafttreten;
-Aufhebung
-bisherigen
-Rechts
-
-14
-
-Brandschutzgesetz; BSG
-
 Art. 44
 1
-Die Zuständigkeiten für die Brandschutzkontrollen gemäss Art. 10
+Die Zuständigkeiten für die Brandschutzkontrollen gemäss Art. 10 Übergangsbestimmung
 und 11 gelten ab In-Kraft-Treten dieses Gesetzes.
 2
 Im Zeitpunkt des In-Kraft-Tretens hängige Rechtsmittelverfahren
 gegen Verfügungen der Gebäudeversicherung bzw. der Kantonalen Feuerpolizei werden von der nach bisherigem Recht zuständigen Instanz entschieden.
 Art. 45
 1
+Inkrafttreten;
 Dieses Gesetz untersteht dem Referendum.
+Aufhebung
 2
 Der Regierungsrat bestimmt das In-Kraft-Treten 8) .
-9)
+bisherigen
 3
-Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Es ist im Amtsblatt zu veröffentlichen 9) und in die kantonale Ge- Rechts
+setzessammlung aufzunehmen.
 4
 Mit dem In-Kraft-Treten dieses Gesetzes werden aufgehoben:
 a) Art. 23 und 24 des Gesetzes über Organisation und Schutzmassnahmen bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfegesetz) vom 26. Juni 1995 5) ;
@@ -697,6 +773,17 @@ nach dem Gesetz über Organisation und Schutzmassnahmen
 bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfe) vom 26. Juni 1995;
 c) §§ 12 bis 20 des Dekrets über die Prämien und Feuerschutzbeiträge des kantonalen Gebäudeversicherung vom 14. Januar
 1974 6) .
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+15
+
+550.100
+
+Brandschutzgesetz; BSG
+
 5
 Mit dem In-Kraft-Treten dieses Gesetzes wird folgender Erlass
 geändert:
@@ -705,12 +792,6 @@ Art. 2 Abs. 2
 Insbesondere obliegen der Gemeinde im Rahmen der
 Gesetze
 d) die Bau-, Flur-, Forst-, Handels- und Gewerbe-, Gesundheits-, Lebensmittel- und Sittenpolizei.
-
-Schaffhauser Rechtsbuch 1997
-
-550.100
-
-Brandschutzgesetz; BSG
 
 Fussnoten:
 1)
@@ -735,9 +816,11 @@ In Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1918).
 Amtsblatt 2003, S. 1747.
 Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli
 2007 (Amtsblatt 2007, S. 115, S. 900).
+11) Fassung gemäss G vom 6. April 2009, in Kraft getreten am 1. Januar
+2010 (Amtsblatt 2009, S. 1504, S. 1505).
+12) Eingefügt durch G vom 6. April 2009, in Kraft getreten am 1. Januar
+2010 (Amtsblatt 2009, S. 1504, S. 1505).
+
+16
 
 Schaffhauser Rechtsbuch 1997
-
-1/2008
-
-15
