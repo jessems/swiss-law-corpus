@@ -3,427 +3,909 @@ jurisdiction: "BE"
 number: "832.01"
 title: "Gesetz über die Arbeit, Betriebe und Anlagen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104224/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20018"
 format: "pdf"
 ---
 
+1
+
 832.01
-4 novembre 1992
 
 Loi
 sur le travail, les entreprises et les installations (LTEI)
+du 04.11.1992 (état au 01.01.2010)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 81 de la Constitution du canton de Berne [Abrogée par la Constitution du canton de Berne du 6. 6.
-1993; RSB 101.1], article 41 de la loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
-commerce [RS 822.11] (loi sur le travail), l'article 15 de la loi fédérale du 20 mars 1981 sur le travail à
-domicile [RS 822.31], l'article 85 de la loi fédérale du 20 mars 1981 sur l'assurance-accidents [RS 832.20]
-(LAA), l'article 6 de la loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques
-[RS 819.1] et l'article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement [RS
-814.01],
+vu l'article 81 de la Constitution du canton de Berne 1), article 41 de la loi
+fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
+commerce2) (loi sur le travail), l'article 15 de la loi fédérale du 20 mars 1981 sur
+le travail à domicile3), l'article 85 de la loi fédérale du 20 mars 1981 sur
+l'assurance-accidents4) (LAA), l'article 6 de la loi fédérale du 19 mars 1976 sur
+la sécurité d'installations et d'appareils techniques 5) et l'article 36 de la loi
+fédérale du 7 octobre 1983 sur la protection de l'environnement 6),
 sur proposition du Conseil-exécutif,
 arrête:
-I. But et domaine d'application
-Article premier
-1 La présente loi exécute le droit fédéral et le complète dans les domaines suivants:
 
+1 But et domaine d'application
+Art. 1
+1
+La présente loi exécute le droit fédéral et le complète dans les domaines
+suivants:
 a
-
-travail,
-
 b
-
-travail à domicile,
-
 c
-
-sécurité d'installations et d'appareils techniques,
-
 d
-
-assurance-accidents,
-
 e
 
+travail,
+travail à domicile,
+sécurité d'installations et d'appareils techniques,
+assurance-accidents,
 protection de l'environnement.
-
-2 Elle s'applique
-
+2
+Elle s'applique
 a
-
-à tous les entreprises, installations, équipements et personnes qui sont assujettis aux lois
-fédérales correspondantes,
-
 b
+1)
 
-aux installations dont l'exploitation requiert des mesures servant à protéger la santé et
-l'environnement et à assurer la sécurité.
+à tous les entreprises, installations, équipements et personnes qui sont
+assujettis aux lois fédérales correspondantes,
+aux installations dont l'exploitation requiert des mesures servant à
+protéger la santé et l'environnement et à assurer la sécurité.
 
-II. Compétences en général
+Abrogée par la Constitution du canton de Berne du 6. 6. 1993; RSB 101.1
+RS 822.11
+RS 822.31
+4)
+RS 832.20
+5)
+RS 819.1
+6)
+RS 814.01
+* Tableaux des modifications à la fin du document
+1993 d 48 | f 53
+2)
+3)
+
+832.01
+
+2
+
+2 Compétences en général
 Art. 2
 Conseil-exécutif
+1
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 Art. 3
 Direction de l'économie publique
-1 La Direction de l'économie publique surveille l'exécution.
-2 Elle peut déléguer des tâches et des pouvoirs décisionnels aux communes, d'entente avec ces
+1
+La Direction de l'économie publique surveille l'exécution.
+2
 
-dernières, dans la mesure où celles-ci disposent du personnel et de la technique nécessaires.
+Elle peut déléguer des tâches et des pouvoirs décisionnels aux communes,
+d'entente avec ces dernières, dans la mesure où celles-ci disposent du
+personnel et de la technique nécessaires.
 Art. 4
-Service compétent [Teneur du 29. 10. 1997]
-1 L'exécution de la législation fédérale selon l'article 1er , 1er alinéa, lettres a à d relève, sauf dispositions
+Service compétent *
+1
+L'exécution de la législation fédérale selon l'article 1 er , 1er alinéa, lettres a à d
+relève, sauf dispositions contraires de la législation, du service compétent de la
+Direction de l'économie publique. *
+2
 
-contraires de la législation, du service compétent de la Direction de l'économie publique [Teneur du 29. 10.
-1997].
-2 Les compétences d'exécution de la législation sur la protection de l'environnement sont régies par les
+Les compétences d'exécution de la législation sur la protection de
+l'environnement sont régies par les dispositions de la législation spéciale.
+Art. 5 *
 
-dispositions de la législation spéciale.
+…
 
-Art. 5
-Administration de district
-Le préfet ou la préfète est compétent(e) dans la mesure où des tâches lui sont attribuées ci-après.
 Art. 6
 Communes
-Les communes sont compétentes pour l'exécution, dans la mesure où des tâches leur sont attribuées ciaprès ou par délégation selon l'article 3, 2e alinéa.
+1
+Les communes sont compétentes pour l'exécution, dans la mesure où des
+tâches leur sont attribuées ci-après ou par délégation selon l'article 3, 2 e alinéa.
 Art. 7
 Organes de police
-Les autorités d'exécution peuvent faire appel aux organes de police, dans la mesure où il n'est pas
-possible de faire respecter les ordres d'une autre manière.
-III. Exécution des différentes lois fédérales
+1
+Les autorités d'exécution peuvent faire appel aux organes de police, dans la
+mesure où il n'est pas possible de faire respecter les ordres d'une autre
+manière.
+
+3 Exécution des différentes lois fédérales
 Art. 8
-Service compétent [Teneur du 29. 10. 1997]
+
+Service compétent
 1. Loi sur le travail
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
+1
+Le service compétent de la Direction de l'économie publique *
 a
-
-mène les procédures en approbation des plans et en autorisation d'exploiter;
-
 b
-
-délivre les permis concernant la durée du travail;
-
 c
-
-procède à des contrôles dans les entreprises;
-
 d
 
+mène les procédures en approbation des plans et en autorisation
+d'exploiter;
+délivre les permis concernant la durée du travail;
+procède à des contrôles dans les entreprises;
 tient la liste des entreprises assujetties à la loi fédérale et
+
+3
+
+832.01
 
 e
 
-présente un rapport annuel à l'Office fédéral de l'industrie, des arts et métiers et du travail
-(OFIAMT).
+présente un rapport annuel à l'Office fédéral de l'industrie, des arts et
+métiers et du travail (OFIAMT).
 
 Art. 9
 2. Loi sur le travail à domicile
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
+1
+Le service compétent de la Direction de l'économie publique *
 a
-
-tient un registre des employeurs;
-
 b
-
-procède à des contrôles chez les employeurs et les travailleurs à domicile et
-
 c
 
+tient un registre des employeurs;
+procède à des contrôles chez les employeurs et les travailleurs à domicile
+et
 présente un rapport annuel à l'OFIAMT.
 
 Art. 10
 3. Sécurité d'installations et d'appareils techniques
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
+1
+Le service compétent de la Direction de l'économie publique *
 a
-
-accorde des dérogations pour monte-charge et autres installations de levage;
-
 b
 
-requiert l'interdiction d'installations et d'appareils techniques qui ne satisfont pas aux normes de
-sécurité.
+accorde des dérogations pour monte-charge et autres installations de
+levage;
+requiert l'interdiction d'installations et d'appareils techniques qui ne
+satisfont pas aux normes de sécurité.
 
 Art. 11
 4. Loi sur l'assurance-accidents
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
+1
+Le service compétent de la Direction de l'économie publique *
 a
-
-fixe les charges pour la prévention des accidents professionnels dans le cadre des procédures
-d'approbation et d'autorisation selon les articles 15 à 17;
-
 b
-
-procède à des contrôles dans les entreprises;
-
 c
-
-exige les indemnités de la Commission fédérale de coordination pour la sécurité au travail
-(CFST) et indemnise les communes en fonction de leurs dépenses, s'il y a eu délégation de
-tâches selon l'article 3, 2e alinéa;
-
 d
-
-tient la liste des entreprises assujetties à la loi fédérale;
-
 e
 
+fixe les charges pour la prévention des accidents professionnels dans le
+cadre des procédures d'approbation et d'autorisation selon les articles 15
+à 17;
+procède à des contrôles dans les entreprises;
+exige les indemnités de la Commission fédérale de coordination pour la
+sécurité au travail (CFST) et indemnise les communes en fonction de
+leurs dépenses, s'il y a eu délégation de tâches selon l'article 3, 2 e alinéa;
+tient la liste des entreprises assujetties à la loi fédérale;
 présente un rapport annuel à la CFST.
 
 Art. 12
 5. Protection de l'environnement
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe aux entreprises
+1
+Le service compétent de la Direction de l'économie publique fixe aux
+entreprises industrielles et artisanales, les charges pour la protection de l'air, la
+protection contre le bruit, la protection des eaux ainsi que pour la prévention
+des accidents majeurs dans le cadre des procédures d'approbation et
+d'autorisation selon les articles 15 à 17. *
 
-industrielles et artisanales, les charges pour la protection de l'air, la protection contre le bruit, la protection
-des eaux ainsi que pour la prévention des accidents majeurs dans le cadre des procédures d'approbation
-et d'autorisation selon les articles 15 à 17.
-2 S'agissant de la protection des eaux, le service compétent de la Direction de l'économie publique
+832.01
 
-demande un corapport de celui de la Direction des travaux publics, des transports et de l'énergie [Teneur
-du 29. 10. 1997] et intègre aux autorisations et approbations selon les articles 15 à 17 les charges
-nécessaires du point de vue de la protection des eaux.
-Art. 13
-Administration de district
-Les préfets et les préfètes
-a
+4
 
-surveillent l'application par les communes des lois fédérales et de leurs dispositions d'exécution;
+2
 
-b
+S'agissant de la protection des eaux, le service compétent de la Direction de
+l'économie publique demande un corapport de celui de la Direction des travaux
+publics, des transports et de l'énergie et intègre aux autorisations et
+approbations selon les articles 15 à 17 les charges nécessaires du point de
+vue de la protection des eaux. *
+Art. 13 *
 
-exécutent les ordres du service compétent de la Direction de l'économie publique [Teneur du 29.
-10. 1997];
-
-c
-
-délivrent des autorisations d'employer des jeunes en âge de scolarité;
-
-d
-
-soutiennent le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
-dans ses tâches d'exécution et lui signalent en particulier les insuffisances qu'ils ont constatées.
+…
 
 Art. 14
 Communes
+1
 Les communes
 a
+b*
+c*
+d*
 
-surveillent le respect des lois fédérales et de leurs dispositions d'exécution;
+surveillent le respect des lois fédérales et de leurs dispositions
+d'exécution;
+avisent la Direction de l’économie publique des insuffisances qu’elles ont
+constatées;
+exécutent les ordres du service compétent de la Direction de l’économie
+publique;
+…
 
-b
-
-avisent la préfecture des insuffisances qu'elles ont constatées;
-
-c
-
-exécutent les ordres du service compétent de la Direction de l'économie publique [Teneur du 29.
-10. 1997] ou de la préfecture et
-
-d
-
-... [Abrogée le 12. 6. 2006]
-
-IV. Approbation et autorisation d'exploiter
+4 Approbation et autorisation d'exploiter
 Art. 15
-Approbation des plans et autorisation d'exploiter des entreprises industrielles
-Toute construction, transformation ou exploitation d'une entreprise industrielle ou d'une entreprise
-assimilée au sens de la loi sur le travail est soumise à une approbation préalable des plans, puis à une
-autorisation d'exploiter.
+
+Approbation des plans et autorisation d'exploiter des entreprises
+industrielles
+1
+Toute construction, transformation ou exploitation d'une entreprise industrielle
+ou d'une entreprise assimilée au sens de la loi sur le travail est soumise à une
+approbation préalable des plans, puis à une autorisation d'exploiter.
 Art. 16
 Approbation d'installations
-1 Toute construction, transformation ou exploitation d'une installation selon l'article 1er, 2e alinéa, lettre b
+1
+Toute construction, transformation ou exploitation d'une installation selon
+l'article 1er, 2e alinéa, lettre b est soumise à une approbation préalable.
+2
 
-est soumise à une approbation préalable.
-2 Le Conseil-exécutif désigne dans une ordonnance les installations soumises à approbation.
-3 S'il y a approbation des plans selon l'article 15, les installations soumises à approbation seront
+Le Conseil-exécutif désigne dans une ordonnance les installations soumises
+à approbation.
+3
 
-approuvées au cours de cette procédure.
-
+S'il y a approbation des plans selon l'article 15, les installations soumises à
+approbation seront approuvées au cours de cette procédure.
 Art. 17
 Autorisation d'exploiter des installations
-1 Si l'exploitation des installations soumises à approbation comporte des dangers particuliers pour
+1
+Si l'exploitation des installations soumises à approbation comporte des
+dangers particuliers pour l'homme et l'environnement, il convient, en plus de
+l'approbation, d'obtenir une autorisation d'exploiter.
 
-l'homme et l'environnement, il convient, en plus de l'approbation, d'obtenir une autorisation d'exploiter.
-2 L'autorisation obligatoire d'exploiter est fixée par l'autorité la délivrant
+5
+2
 
 a
-
-dans la décision d'approbation d'installation, ou
-
 b
 
-a posteriori, s'il est constaté que l'exploitation de l'installation comporte des dangers particuliers.
+832.01
+L'autorisation obligatoire d'exploiter est fixée par l'autorité la délivrant
+dans la décision d'approbation d'installation, ou
+a posteriori, s'il est constaté que l'exploitation de l'installation comporte
+des dangers particuliers.
 
 Art. 18
 Autorité délivrant approbations et autorisations
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] délivre les
-approbations et les autorisations.
+1
+Le service compétent de la Direction de l'économie publique délivre les
+approbations et les autorisations. *
 Art. 19
 Validité des approbations et des autorisations
-1 L'approbation comme l'autorisation sont valables pour une durée indéterminée, sous réserve de l'article
+1
+L'approbation comme l'autorisation sont valables pour
+indéterminée, sous réserve de l'article 28.
 
-28.
-2 Elles sont délivrées au nom de l'entreprise et sont transmissibles à un ou une ayant cause.
+une
 
-V. Procédure d'approbation des plans et des installations
+durée
+
+2
+
+Elles sont délivrées au nom de l'entreprise et sont transmissibles à un ou une
+ayant cause.
+
+5 Procédure d'approbation des plans et des installations
 Art. 20
 Dossier d'approbation
-Le Conseil-exécutif désigne dans une ordonnance les pièces nécessaires devant figurer au dossier
-d'approbation.
+1
+Le Conseil-exécutif désigne dans une ordonnance les pièces nécessaires
+devant figurer au dossier d'approbation.
 Art. 21
-Approbation dans le cadre d'une procédure d'octroi du permis de construire
-1 Si la construction ou la transformation d'une entreprise selon l'article 15 ou d'une installation selon
 
-l'article 16 requiert un permis de construire, l'approbation des plans ou de l'installation est considérée
-comme un permis spécial dans la procédure d'octroi du permis de construire.
-2 L'autorité délivrant le permis de construire vérifie que le dossier d'approbation est complet et le transmet
+Approbation dans le cadre d'une procédure d'octroi du permis de
+construire
+1
+Si la construction ou la transformation d'une entreprise selon l'article 15 ou
+d'une installation selon l'article 16 requiert un permis de construire,
+l'approbation des plans ou de l'installation est considérée comme un permis
+spécial dans la procédure d'octroi du permis de construire.
+2
 
-au service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
+L'autorité délivrant le permis de construire vérifie que le dossier d'approbation
+est complet et le transmet au service compétent de la Direction de l'économie
+publique. *
 Art. 22
-Approbation en dehors de la procédure d'octroi du permis de construire
-1 Si la construction ou la transformation d'une entreprise selon l'article 15 ou d'une installation selon
 
-l'article 16 ne requiert pas de permis de construire, l'approbation des plans ou de l'installation constitue
-une procédure d'approbation indépendante.
-2 Le dossier d'approbation est déposé par l'intermédiaire de la commune à la préfecture.
-3 La préfecture vérifie que le dossier d'approbation est complet et le transmet au service compétent de la
+Approbation en dehors de la procédure d'octroi du permis de
+construire
+1
+Si la construction ou la transformation d'une entreprise selon l'article 15 ou
+d'une installation selon l'article 16 ne requiert pas de permis de construire,
+l'approbation des plans ou de l'installation constitue une procédure
+d'approbation indépendante.
 
-Direction de l'économie publique [Teneur du 29. 10. 1997] .
-Art. 23
+832.01
+
+6
+
+2
+
+Le dossier d’approbation est déposé par l’intermédiaire de la commune au
+service compétent de la Direction de l’économie publique. *
+3
+
+…*
+
+Art. 23 *
 Octroi de l'approbation
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] demande les
-
+1
+Le service compétent de la Direction de l'économie publique demande les
 corapports nécessaires.
-2 Si l'installation prévue satisfait aux prescriptions, le service compétent de la Direction de l'économie
+2
 
-publique [Teneur du 29. 10. 1997] approuve les plans de l'entreprise selon l'article 15 ou de l'installation
-selon l'article 16, le cas échéant en imposant que des mesures de protection spéciales soient prises.
-3 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] décide en outre si,
+Si l'installation prévue satisfait aux prescriptions, le service compétent de la
+Direction de l'économie publique approuve les plans de l'entreprise selon
+l'article 15 ou de l'installation selon l'article 16, le cas échéant en imposant que
+des mesures de protection spéciales soient prises.
+3
 
-après la construction de l'installation, il est nécessaire d'obtenir une autorisation d'exploiter selon l'article
-17.
-
-Art. 24
+Le service compétent de la Direction de l'économie publique décide en outre
+si, après la construction de l'installation, il est nécessaire d'obtenir une
+autorisation d'exploiter selon l'article 17.
+Art. 24 *
 Notification
-1 Le préfet ou la préfète notifie l'approbation des plans ou de l'installation au requérant ou à la requérante,
+1
+Le service compétent de la Direction de l’économie publique notifie
+l’approbation des plans ou de l’installation au requérant ou à la requérante, à
+toute autre personne participant à la procédure et à la commune.
+2
 
-à toute autre personne participant à la procédure et à la commune.
-2 Si l'approbation est liée à une demande de permis de construire, elle est notifiée en même temps que la
+Si l’approbation est liée à une demande de permis de construire, elle est
+notifiée en même temps que la décision relative au permis de construire par
+l’autorité d’octroi du permis de construire.
 
-décision de permis de construire.
-VI. Procédure en autorisation d'exploiter
+6 Procédure en autorisation d'exploiter
 Art. 25
 Demande d'une autorisation d'exploiter
-1 L'exploitant ou l'exploitante d'une entreprise selon l'article 15 ou d'une installation selon l'article 17,
+1
+L'exploitant ou l'exploitante d'une entreprise selon l'article 15 ou d'une
+installation selon l'article 17, soumises à autorisation, doit demander
+l'autorisation d'exploiter au service compétent de la Direction de l'économie
+publique avant de commencer l'exploitation. *
+2
 
-soumises à autorisation, doit demander l'autorisation d'exploiter au service compétent de la Direction de
-l'économie publique [Teneur du 29. 10. 1997] avant de commencer l'exploitation.
-2 L'exploitation peut être commencée provisoirement avec l'accord du service compétent de la Direction
+L'exploitation peut être commencée provisoirement avec l'accord du service
+compétent de la Direction de l'économie publique, jusqu'à ce que l'autorisation
+d'exploiter soit délivrée. *
+3
 
-de l'économie publique [Teneur du 29. 10. 1997] , jusqu'à ce que l'autorisation d'exploiter soit délivrée.
-3 Le Conseil-exécutif règle les détails dans une ordonnance.
+Le Conseil-exécutif règle les détails dans une ordonnance.
+
+7
+
+832.01
 
 Art. 26
 Octroi de l'autorisation d'exploiter
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] examine
+1
+Le service compétent de la Direction de l'économie publique examine
+l'installation et demande les corapports nécessaires. *
+2
 
-l'installation et demande les corapports nécessaires.
-2 Il délivre l'autorisation d'exploiter si la construction et l'équipement de l'entreprise correspondent à
-
-l'approbation des plans, ou l'installation réalisée à l'approbation de l'installation.
-Art. 27
+Il délivre l'autorisation d'exploiter si la construction et l'équipement de
+l'entreprise correspondent à l'approbation des plans, ou l'installation réalisée à
+l'approbation de l'installation.
+Art. 27 *
 Notification
-Le préfet ou la préfète notifie l'autorisation d'exploiter au requérant ou à la requérante, à toute autre
+1
+Le service compétent de la Direction de l’économie publique notifie
+l’autorisation d’exploiter au requérant ou à la requérante, à toute autre
 personne participant à la procédure et à la commune.
 Art. 28
 Retrait
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] peut retirer
-l'autorisation d'exploiter si les charges ne sont pas respectées.
-VII. Emoluments
+1
+Le service compétent de la Direction de l'économie publique peut retirer
+l'autorisation d'exploiter si les charges ne sont pas respectées. *
+
+7 Emoluments
 Art. 29
-1 Les services cantonaux prélèvent des émoluments destinés à couvrir les frais des approbations,
+1
+Les services cantonaux prélèvent des émoluments destinés à couvrir les frais
+des approbations, autorisations et autres prestations de services accordées en
+vertu de la présente loi.
+2
 
-autorisations et autres prestations de services accordées en vertu de la présente loi.
-2 Les communes sont habilitées à prélever des émoluments pour les approbations, autorisations et autres
+Les communes sont habilitées à prélever des émoluments pour les
+approbations, autorisations et autres prestations de services accordées en
+vertu de la présente loi, dans la mesure où des tâches leur sont déléguées
+selon l'article 3, 2e alinéa.
 
-prestations de services accordées en vertu de la présente loi, dans la mesure où des tâches leur sont
-déléguées selon l'article 3, 2e alinéa.
-VIII. Encouragement du travail à domicile
+8 Encouragement du travail à domicile
 Art. 30
-1 Le canton peut aider financièrement des organisations qui encouragent le travail à domicile, au moyen
+1
+Le canton peut aider financièrement des organisations qui encouragent le
+travail à domicile, au moyen de subventions ou de cautionnements.
+2
 
-de subventions ou de cautionnements.
-2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe les
+Le service compétent de la Direction de l'économie publique fixe les
+subventions dans les limites de son budget annuel et demande les subventions
+fédérales. *
 
-subventions dans les limites de son budget annuel et demande les subventions fédérales.
-IX. Voies de droit et dispositions pénales
+832.01
+
+8
+
+9 Voies de droit et dispositions pénales
 Art. 31
-
 Recours
-1 Les décisions et décisions sur recours des communes et du service compétent de la Direction de
+1
+Les décisions et décisions sur recours des communes et du service
+compétent de la Direction de l'économie publique peuvent être attaquées par
+voie de recours auprès de la Direction de l'économie publique. *
+2
 
-l'économie publique [Teneur du 29. 10. 1997] peuvent être attaquées par voie de recours [Teneur du 29. 10.
-2008] auprès de la Direction de l'économie publique.
-2 La procédure de recours est régie par les prescriptions de la loi du 23 mai 1989 sur la procédure et la
-
-juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
+La procédure de recours est régie par les prescriptions de la loi du 23 mai
+1989 sur la procédure et la juridiction administratives (LPJA) 1). *
 Art. 32
-Peines
-1 Sera puni d'une amende d'au moins 100 francs quiconque emploie sans autorisation un jeune en âge de
 
-scolarité.
-2 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
-3 Les dispositions pénales de la législation fédérale sont réservées.
+…
 
 Art. 33
 Infraction dans la gestion
-1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
+1
+Si l'infraction a été commise dans la gestion d'une personne morale, d'une
+société en nom collectif ou d'une société en commandite, celle-ci répond
+solidairement de l'amende, des émoluments et des frais.
+2
 
-d'une société en commandite, celle-ci répond solidairement de l'amende, des émoluments et des frais.
-2 Elle peut exercer les droits de partie dans la procédure pénale.
+Elle peut exercer les droits de partie dans la procédure pénale.
 
 Art. 34
 Poursuite pénale
-1 La poursuite pénale incombe aux autorités de poursuite pénale ordinaires.
-2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] peut exercer les
+1
+La poursuite pénale incombe aux autorités de poursuite pénale ordinaires.
+2
 
-droits de partie dans la procédure pénale.
+Le service compétent de la Direction de l'économie publique peut exercer les
+droits de partie dans la procédure pénale. *
 Art. 35
 Communication de jugements
-Tous les jugements pénaux rendus en vertu de la présente loi sont communiqués au service compétent
-de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
-X. Dispositions transitoire et finales
+1
+Tous les jugements pénaux rendus en vertu de la présente loi sont
+communiqués au service compétent de la Direction de l'économie publique. *
+
+10 Dispositions transitoire et finales
 Art. 36
 Disposition transitoire
-Les entreprises qui sont assujetties à la présente loi et qui ont besoin désormais d'une approbation
-d'installation, mais ne possèdent pas d'autorisation d'industrie, doivent demander une approbation
-d'installation dans un délai maximum de cinq ans.
+1
+Les entreprises qui sont assujetties à la présente loi et qui ont besoin
+désormais d'une approbation d'installation, mais ne possèdent pas
+d'autorisation d'industrie, doivent demander une approbation d'installation dans
+un délai maximum de cinq ans.
 Art. 37
 Modification d'un texte législatif
-Le décret du 23 mars 1992 concernant l'organisation de la Direction de l'économie publique [Abrogé par L
-du 20. 6. 1995 sur l'organisation du Conseil-exécutif et de l'administration; RSB 152.01] est modifié comme suit:
+1
+Le décret du 23 mars 1992 concernant l'organisation de la Direction de
+l'économie publique2) est modifié comme suit:
+1)
+2)
+
+RSB 155.21
+Abrogé par L du 20. 6. 1995 sur l'organisation du Conseil-exécutif et de l'administration; RSB
+
+9
+
+832.01
+
 Art. 38
 Abrogation d'un texte législatif
-La Loi du 17 avril 1966 portant introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le
-commerce est abrogée.
+1
+La Loi du 17 avril 1966 portant introduction de la loi fédérale sur le travail
+dans l'industrie, l'artisanat et le commerce est abrogée.
 Art. 39
 Entrée en vigueur
+1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-Berne, 4 novembre 1992
+
+Berne, le 4 novembre 1992
+
+ACE n° 1945 du 19 mai 1993:
+entrée en vigueur le 1er juillet 1993
+
+152.01
 
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
-ACE no 1945 du 19 mai 1993: entrée en vigueur le 1er juillet 1993
-Appendice
-4.11.1992 L
-BL 1993/53; en vigueur dès le 1. 7. 1993
-Modifications
-30.6.1993 O
-BL 1993/494; en vigueur dès le 1. 7. 1993
-29.10.1997 O
-ROB 97–94; en vigueur dès le 1. 1. 1998
-12.6.2006 L
-ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
-29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
-procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+
+832.01
+
+10
+
+Tableau des modifications par date de décision
+Décision
+04.11.1992
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+12.06.2006
+29.10.2008
+29.10.2008
+
+Entrée en
+vigueur
+01.07.1993
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2009
+01.01.2009
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 4
+Art. 4 al. 1
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13
+Art. 14 al. 1, c
+Art. 18 al. 1
+Art. 21 al. 2
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 23
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
+Art. 28 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 34 al. 2
+Art. 35 al. 1
+Art. 5
+Art. 13
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 24
+Art. 27
+Art. 32 al. 1
+Art. 14 al. 1, d
+Art. 31 al. 1
+Art. 31 al. 2
+
+première version
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+
+1993 d 48 | f 53
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+08-134
+08-134
+08-134
+08-134
+08-134
+08-134
+08-134
+08-134
+08-134
+06-131
+08-123
+08-123
+
+11
+
+832.01
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 4
+Art. 4 al. 1
+Art. 5
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13
+Art. 13
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 18 al. 1
+Art. 21 al. 2
+Art. 22 al. 2
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 3
+Art. 23
+Art. 24
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
+Art. 27
+Art. 28 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 32 al. 1
+Art. 34 al. 2
+Art. 35 al. 1
+
+04.11.1992
+29.10.1997
+29.10.1997
+28.03.2006
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+28.03.2006
+29.10.1997
+28.03.2006
+12.06.2006
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+29.10.1997
+28.03.2006
+29.10.1997
+28.03.2006
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.2008
+29.10.2008
+28.03.2006
+29.10.1997
+29.10.1997
+
+Entrée en
+vigueur
+01.07.1993
+01.01.1998
+01.01.1998
+01.01.2010
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.01.2010
+01.01.1998
+01.01.2010
+01.01.2007
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.01.1998
+01.01.2010
+01.01.1998
+01.01.2010
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.1998
+01.01.1998
+
+Modification
+
+Référence ROB
+
+première version
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+
+1993 d 48 | f 53
+97-94
+97-94
+08-134
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+08-134
+08-134
+97-94
+08-134
+06-131
+97-94
+97-94
+97-94
+08-134
+97-94
+08-134
+97-94
+08-134
+97-94
+97-94
+97-94
+08-134
+97-94
+97-94
+97-94
+08-123
+08-123
+08-134
+97-94
+97-94
