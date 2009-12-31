@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/124193/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/124201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -462,7 +462,7 @@ Forme et langue des écrits des parties
 1 Les écrits des parties doivent être adressés en langue française ou allemande à l'autorité compétente.
 
 Les écrits destinés à des autorités au sens de l'article 2, 1er alinéa, lettre b ainsi qu'aux préfectures doivent
-être fournis dans la langue officielle du district concerné.
+être fournis dans la langue officielle de l'arrondissement administratif [Teneur du 28. 3. 2006] concerné.
 2 Ils doivent contenir les conclusions, l'indication des faits, moyens de preuve et motifs et porter une
 
 signature; les moyens de preuve disponibles y seront joints.
@@ -484,11 +484,14 @@ nouveau dans ce délai, il sera tenu pour retiré.
 indiqués dans ce délai.
 Art. 34
 Langue de l'instruction
-1 Les autorités communales et les préfets instruisent dans la langue officielle de leur district.
-2 Les autres autorités instruisent dans la langue du district dont relève l'affaire. Au surplus, le choix de la
+1 Les autorités communales et les préfets instruisent dans la langue officielle de leur arrondissement
 
-langue de l'instruction est déterminé par la langue officielle utilisée dans l'écrit de la personne qui a
-introduit la procédure.
+administratif [Teneur du 28. 3. 2006] .
+
+2 Les autres autorités instruisent dans la langue de l'arrondissement administratif [Teneur du 28. 3. 2006]
+
+dont relève l'affaire. Au surplus, le choix de la langue de l'instruction est déterminé par la langue officielle
+utilisée dans l'écrit de la personne qui a introduit la procédure.
 3 D'entente avec les parties, les autorités de justice indépendantes de l'administration et compétentes
 
 pour tout le canton peuvent instruire dans l'autre langue nationale.
@@ -552,8 +555,8 @@ attaquée ou un accord entre les parties, l'autorité chargée de l'instruction 
 
 contre la décision, la décision sur recours ou le jugement au fond.
 Art. 40
-Annulation d'office
 
+Annulation d'office
 1 Les autorités de justice administrative ont la faculté d'annuler d'office une procédure administrative ou
 
 de justice administrative pendante devant elles, lorsque des règles essentielles de procédure ont été
@@ -761,7 +764,6 @@ L'autorité peut en tout temps réviser la procédure en faveur du destinataire 
 2 Une réglementation légale différente de la révision de la procédure et de la modification de la décision
 
 est réservée.
-
 3 Les demandes de révision doivent être présentées dans les 60 jours à compter de la découverte du
 
 motif de révision.
@@ -1001,9 +1003,9 @@ Art. 67 [Teneur du 10. 4. 2008]
 Forme et délai
 1. En général [Teneur du 10. 4. 2008]
 Le recours doit être déposé par écrit dans les trente jours à compter de la notification ou de la publication
+
 de l’acte attaqué, et respecter les conditions de forme fixées à l’article 32.
 Art. 67a [Introduit le 10. 4. 2008]
-
 2. Elections et votations communales
 1 En matière électorale, le recours doit être formé dans les dix jours à compter de l’assemblée communale
 
@@ -1079,11 +1081,11 @@ communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] a rendu la 
 2 L'autorité chargée de l'instruction soumet sa proposition au Conseil-exécutif et exerce, jusqu'à droit
 
 connu sur le recours, les pouvoirs du Conseil-exécutif en sa qualité d'autorité de recours.
+
 3 Le Conseil-exécutif est compétent pour statuer sur les recours contre les décisions incidentes
 
 attaquables rendues par la Direction chargée de l'instruction du recours ou par la Chancellerie d'Etat
 [Teneur du 10. 11. 1993] .
-
 Art. 71
 Nouvelle décision
 1 Au lieu de produire un préavis, l'autorité dont la décision est contestée peut rendre une nouvelle
@@ -1328,9 +1330,9 @@ communales.
 Art. 82
 Effet suspensif
 Le recours de droit administratif a effet suspensif; l'article 68 est applicable par analogie.
+
 Art. 83
 Instruction
-
 Les prescriptions des articles 69 et 71 s'appliquent par analogie à l'instruction de la procédure de recours.
 Art. 84
 Jugement
@@ -1398,7 +1400,6 @@ e
 
 Art. 88
 Préfets [Teneur du 10. 4. 2008]
-
 Le préfet connaît des actions portant sur [Teneur du 10. 4. 2008]
 a
 
@@ -1468,10 +1469,10 @@ Définition
 
 par des autorités de justice administrative inférieures peuvent être déférés par voie d'appel au Tribunal
 administratif.
+
 2 Ce dernier dispose du même pouvoir de décision que l'instance précédente.
 
 Art. 94
-
 Procédure
 1 L'appel doit être interjeté par écrit devant le Tribunal administratif dans les 30 jours à compter de la
 
@@ -1535,7 +1536,6 @@ l'ancienne décision sur recours ou l'ancien jugement et statue à nouveau.
 
 recours ou le jugement qui ont fait l'objet de la demande de révision.
 2. Interprétation et rectification
-
 Art. 100
 1 Lorsqu'une décision sur recours ou un jugement sont incomplets ou peu clairs ou que leurs éléments
 
@@ -1594,10 +1594,10 @@ leurs débours.
 3 Les autorités administratives au sens de l’article 2, alinéa 1, lettre a [Teneur du 10. 4. 2008] n'ont pas
 
 droit au remboursement de leurs dépens en procédure de recours.
+
 4 Les autorités au sens de l’article 2, alinéa 1, lettres b et c n’ont en règle générale pas droit au
 
 remboursement de leurs dépens en procédure de recours. [Introduit le 10. 4. 2008]
-
 3. Avances de frais, sûretés et libération des frais
 Art. 105 [Teneur du 24. 3. 1994]
 1 En procédure administrative ou de recours interne à l’administration [Teneur du 10. 4. 2008] , il n'y a en
@@ -1655,9 +1655,9 @@ succombent.
 
 longueurs inutiles, les frais de procédure et dépens pourront, suivant les circonstances, être répartis
 proportionnellement entre les parties.
+
 Art. 110
 4. En cas de retrait, de désistement ou de procédure devenue sans objet
-
 1 Quiconque retire une requête, une action ou un moyen de droit, acquiesce ou s'arrange de toute autre
 
 manière pour que la procédure devienne sans objet, est considéré comme partie succombante.
@@ -1718,9 +1718,9 @@ jugements exécutoires au sens de la loi fédérale sur la poursuite pour dettes
 
 ainsi qu'un retrait ou un acquiescement qu'elle a approuvé sont exécutoires comme un jugement passé en
 force.
+
 Art. 115
 Compétence
-
 L'exécution relève de la compétence du préfet dans la mesure où elle n'est pas assumée par l'autorité qui
 a statué ou lorsque la législation n'en dispose pas autrement.
 Art. 116
@@ -1787,9 +1787,9 @@ fédéral.
 4 La Cour de droit administratif dispose de cinq à neuf [Teneur du 10. 4. 2008] postes de juge, la Cour des
 
 assurances sociales de six à dix postes de juge, et la Cour des affaires de langue française de trois postes
+
 de juge au plus [Teneur du 10. 4. 2008] et de deux membres suppléants.
 Art. 120 [Teneur du 14. 3. 1995]
-
 Elections
 1 Le Grand Conseil élit, pour une période de fonction de six ans,
 
@@ -1857,11 +1857,11 @@ procès-verbal; cette tâche incombe au greffier ou à la greffière ou aux gref
 2 Le Tribunal administratif dispose d'un poste de greffier ou de greffière. Le nombre de postes de greffiers
 
 et de greffières de chambre est fixé par un décret du Grand Conseil. [Teneur du 6. 6. 2000]
+
 3 Les personnes tenant les procès-verbaux doivent, en règle générale, avoir suivi une formation juridique
 
 complète qui leur donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au
 registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
-
 2. Autorités de jugement et compétences
 Art. 124 [Teneur du 16. 9. 2004]
 Compétence de la Cour plénière
@@ -1924,6 +1924,7 @@ Juge unique
 
 dont la valeur litigieuse n'atteint pas 20 000 francs [Teneur du 17. 9. 2003] , de ceux qui ont été retirés, sont
 devenus sans objet ou sont manifestement irrecevables; la détermination de la valeur litigieuse est régie
+
 par les dispositions du Code de procédure civile [RSB 271.1].
 2 Ils connaissent des recours [Teneur du 10. 4. 2008]
 
@@ -2019,10 +2020,10 @@ délibérer et statuer valablement. Les décisions peuvent être prises par voie
 4 La Cour plénière statue à la majorité absolue des suffrages valables. Chaque juge à temps partiel
 
 dispose d'une voix. En cas d'égalité des voix, celle du président ou de la présidente est prépondérante.
+
 [Teneur du 6. 6. 2000]
 
 Art. 130
-
 Président du Tribunal administratif
 La présidente ou le président du Tribunal administratif dirige la séance plénière et représente le Tribunal
 envers les tiers.
@@ -2076,9 +2077,9 @@ selon l'ancien droit.
 3 Dans tous les cas, la recevabilité d'un moyen de droit dont est saisie une autorité de justice
 
 indépendante de l'administration s'apprécie d'après le nouveau droit.
+
 3. Transfert partiel de la compétence pour statuer
 Art. 135
-
 1 Si l'affaire est susceptible de recours de droit administratif et si la Direction est l'autorité de décision
 
 selon l'ancien droit, la compétence pour prendre des décisions est transmise à l'organe de l'administration
@@ -2137,7 +2138,6 @@ dispositions de la loi sur les communes contre des décisions d'organes communau
 
 de l'autorité qui a rendu la décision avant que la procédure de recours ne soit engagée; l'opposition peut
 toutefois être formée
-
 a
 
 lorsque la première autorité de recours est une autorité fédérale ou une autorité de justice
@@ -2244,6 +2244,10 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
 10.4.2008 L
@@ -2254,12 +2258,12 @@ de l’entrée en vigueur de la présente modification sont liquidées par l’a
 l’ancien droit. La ou les autres voies de droit ainsi que la recevabilité d’un moyen de droit dont est
 saisie une autorité de justice indépendante de l’administration s’apprécie d’après le nouveau
 droit.
+
 2. Les voies de droit permettant de saisir une autorité de justice indépendante de l’administration
 selon le nouveau droit ne sont pas ouvertes contre les décisions et décisions sur recours rendues
 selon l’ancien droit en dernière instance cantonale par des autorités administratives et des
 autorités de justice internes à l’administration avant le 1er janvier 2009.
 Mise au net de lois et de décrets
-
 1. Le Grand Conseil peut adapter par voie de décret des dispositions légales contraires à la
 présente modification qui n’ont pas encore été formellement modifiées.
 2. Le Conseil-exécutif est habilité à apporter par voie d’ordonnance des modifications à des lois et à

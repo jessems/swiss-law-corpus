@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/124193/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/124201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -465,8 +465,9 @@ Art. 32
 Form und Sprache von Parteieingaben
 1 Parteieingaben sind in deutscher oder französischer Sprache bei der zuständigen Behörde
 
-einzureichen. Eingaben an Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe bsowie an das
-Regierungsstatthalteramt sind in der Amtssprache des jeweiligen Amtsbezirkes einzureichen.
+einzureichen. Eingaben an Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b sowie an das
+Regierungsstatthalteramt sind in der Amtssprache des jeweiligen Verwaltungskreises [Fassung vom 28. 3.
+2006] einzureichen.
 2 Sie müssen einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine
 
 Unterschrift enthalten; greifbare Beweismittel sind beizulegen.
@@ -489,10 +490,13 @@ Art. 34
 Sprache der Instruktion
 1 Gemeindebehörden und Regierungsstatthalterin oder Regierungsstatthalter instruieren in der für ihren
 
-Amtsbezirk geltenden Amtssprache.
-2 Die übrigen Behörden instruieren in der Sprache des von der Sache her betroffenen Amtsbezirks.
+Verwaltungskreis [Fassung vom 28. 3. 2006] geltenden Amtssprache.
+2 Die übrigen Behörden instruieren in der Sprache des von der Sache her betroffenen Verwaltungskreises
 
-Ansonsten richtet sich die Sprache der Instruktion nach der in der Eingabe gewählten Amtssprache.
+[Fassung vom 28. 3. 2006] . Ansonsten richtet sich die Sprache der Instruktion nach der in der Eingabe
+
+gewählten Amtssprache.
+
 3 Im Einverständnis mit den Parteien können die für den ganzen Kanton zuständigen
 
 verwaltungsunabhängigen Justizbehörden in der andern Landessprache instruieren.
@@ -558,10 +562,10 @@ Verfahren als erledigt vom Geschäftsverzeichnis ab.
 
 Art. 40
 Aufhebung von Amtes wegen
+
 1 Die Verwaltungsjustizbehörden sind befugt, ein bei ihnen hängiges Verwaltungs- und
 
 Verwaltungsjustizverfahren von Amtes wegen aufzuheben, wenn wesentliche Verfahrensgrundsätze derart
-
 verletzt sind, dass die richtige Beurteilung unmöglich oder wesentlich erschwert wird.
 2 Sie sind ferner befugt, eine Verfügung oder einen Entscheid einer ihnen untergeordneten Behörde oder
 
@@ -769,7 +773,6 @@ Zugunsten des Verfügungsadressaten kann die Behörde das Verfahren jederzeit wi
 3 Begehren um Wiederaufnahme des Verfahrens müssen innert 60 Tagen seit Entdeckung des
 
 Wiederaufnahmegrundes gestellt werden.
-
 4 Nach Ablauf von zehn Jahren seit Eröffnung der Verfügung ist eine Abänderung der Verfügung nur aus
 
 den in Absatz 1 Buchstabe a genannten Gründen zulässig.
@@ -1009,9 +1012,9 @@ Form und Frist
 1. Im Allgemeinen
 Die Beschwerde ist innert 30 Tagen seit der Eröffnung oder Veröffentlichung des angefochtenen Akts und
 unter Beachtung der Formvorschriften von Artikel 32 zu erheben.
+
 Art. 67a [Eingefügt am 10. 4. 2008]
 2. Kommunale Wahl- und Abstimmungssachen
-
 1 In Wahlsachen ist die Beschwerde innert zehn Tagen nach der Gemeindeversammlung oder dem
 
 Urnengang zu erheben.
@@ -1089,10 +1092,10 @@ c und d entsprechen den bisherigen Buchstaben b und c]
 2 Die instruierende Behörde stellt dem Regierungsrat Antrag und übt bis zum Entscheid die dem
 
 Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus.
+
 3 Zuständig für die Beurteilung von Beschwerden gegen anfechtbare Zwischenverfügungen der
 
 instruierenden Direktion oder der Staatskanzlei ist der Regierungsrat.
-
 Art. 71
 Neue Verfügung
 1 Statt eine Beschwerdevernehmlassung einzureichen, kann die verfügende Behörde zugunsten der
@@ -1271,7 +1274,6 @@ Entscheids hat.
 2 Zur Verwaltungsgerichtsbeschwerde ist ferner jede andere Person, Organisation oder Behörde befugt,
 
 die durch Gesetz oder Dekret dazu ermächtigt ist.
-
 Art. 79a [Eingefügt am 10. 4. 2008]
 2. Kommunale Erlasse
 Zur Verwaltungsgerichtsbeschwerde gegen kommunale Erlasse ist befugt, wer vor der Vorinstanz am
@@ -1340,9 +1342,9 @@ Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68 ist sinn
 Art. 83
 Instruktion
 Die Instruktion des Beschwerdeverfahrens richtet sich sinngemäss nach Artikel 69 und 71.
+
 Art. 84
 Urteil
-
 1 Hebt das Verwaltungsgericht den angefochtenen Entscheid oder die angefochtene Verfügung auf, so
 
 urteilt es in der Sache oder weist die Akten zu neuer Beurteilung an die Vorinstanz zurück.
@@ -1479,10 +1481,10 @@ Verfahren
 
 Formvorschriften von Artikel 32 beim Verwaltungsgericht einzulegen.
 2 ... [Aufgehoben am 10. 4. 2008]
+
 3 Im Übrigen gelten die Artikel 84a, 91 und 92 sinngemäss. [Fassung vom 10. 4. 2008]
 
 VII. Ausserordentliche Rechtsmittel und Rechtsbehelfe
-
 1. Revision
 Art. 95
 Gründe
@@ -1546,7 +1548,6 @@ Berichtigung vor.
 zu stellen; zu seiner Erledigung brauchen die andern Parteien nicht angehört zu werden.
 3 Das Gesuch um Erläuterung oder Berichtigung hemmt den Lauf der Rechtsmittelfrist nicht.
 4 Der erläuterte oder berichtigte Entscheid ersetzt den ursprünglichen.
-
 5 Im übrigen gilt Artikel 98 sinngemäss.
 
 3. Aufsichtsrechtliche Anzeige
@@ -1604,12 +1605,12 @@ angemessenen Kostenvorschuss verlangen.
 
 Klageverfahren hat die beschwerdeführende bzw. klagende oder appellierende Partei einen
 angemessenen Kostenvorschuss zu leisten. In besonderen Fällen kann die instruierende Behörde von
+
 dieser Pflicht entbinden.
 3 Hat die gesuchstellende, klagende, appellierende oder beschwerdeführende Partei keinen Wohnsitz in
 
 der Schweiz oder ist ihre Zahlungsunfähigkeit nachgewiesen, so kann sie auf Gesuch der Gegenpartei zur
 Sicherstellung der Parteikosten verhalten werden.
-
 4 Bezahlt die Partei nicht fristgemäss den verlangten Betrag und lässt sie auch eine kurze Nachfrist
 
 unbenutzt verstreichen, so ist auf ihre Begehren nicht einzutreten.
@@ -1662,12 +1663,12 @@ Billigkeitsgründen dem Gemeinwesen auferlegt werden.
 5. Unentgeltliche Prozessführung
 Art. 111
 Voraussetzungen und Umfang
+
 1 Auf Gesuch hin befreit die Verwaltungs- oder die Verwaltungsjustizbehörde [Fassung vom 10. 4. 2008]
 
 eine Partei von den Kosten- und allfälligen Vorschuss- sowie Sicherstellungspflichten, wenn die Partei ihre
 Prozessbedürftigkeit nach den Vorschriften der Zivilprozessordnung [BSG 271.1]nachweist und das
 Verfahren nicht von vornherein aussichtslos ist.
-
 2 Unter den gleichen Voraussetzungen kann überdies einer Partei eine Anwältin oder ein Anwalt
 
 beigeordnet werden, wenn die tatsächlichen und rechtlichen Verhältnisse es rechtfertigen.
@@ -1728,7 +1729,6 @@ wird (Vollstreckungsverfügung).
 
 der Sache.
 Art. 117
-
 Zwangsvollstreckung
 1. gegenüber Privaten
 1 Verfügungen, Beschwerdeentscheide und Urteile auf Geldzahlung oder Sicherheitsleistung werden nach
@@ -1800,11 +1800,11 @@ kantonalen Verbänden der Versicherer und der Leistungserbringer steht ein Vorsc
 2 Er kann freie Stellen in Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50 Prozent
 
 aufteilen. Mit der Wahl der teilzeitlich tätigen Richterinnen und Richter legt er deren Beschäftigungsgrad
+
 fest. [Fassung vom 6. 6. 2000]
 3 Er wählt für eine Amtsdauer von drei Jahren die Präsidentin oder den Präsidenten des
 
 Verwaltungsgerichts; Wiederwahl nach einer vollen Amtsdauer ist nicht zulässig. [Absatz 3 entspricht dem
-
 bisheigen Absatz 2]
 4 Das Plenum des Verwaltungsgerichts bezeichnet aus den Richterinnen und Richtern die neutralen
 
@@ -1864,6 +1864,7 @@ Das Plenum des Verwaltungsgerichts urteilt über Begehren betreffend Abberufung 
 Behördenmitgliedern, soweit nicht das Obergericht nach dem Personalgesetz vom 16. September 2004
 (PG [BSG 153.01]) Abberufungsgericht ist.
 Art. 125
+
 Zuständigkeit der Abteilungen
 1 Die sozialversicherungsrechtliche Abteilung beurteilt alle Streitigkeiten aus dem Bereich des
 
@@ -1940,11 +1941,11 @@ gegen Nichteintretensverfügungen oder -entscheide.
 3 Sie genehmigen, soweit erforderlich, von den Parteien abgeschlossene Vergleiche. [Absätze 3 bis 7
 
 entsprechen den bisherigen Absätzen 2 bis 6]
+
 4 Sie behandeln ferner all jene Geschäfte, bei denen die Parteien übereinstimmend Gutheissung
 
 beantragen, sowie die Geschäfte, welche die Gesetzgebung in die einzelrichterliche Zuständigkeit legt. [
 Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-
 5 Wo die Gesetzgebung die einzelrichterliche Zuständigkeit der Präsidentin oder des Präsidenten des
 
 Verwaltungsgerichts vorsieht, geht diese an die Präsidentin oder den Präsidenten der betreffenden
@@ -2029,9 +2030,9 @@ Stimme der Präsidentin oder des Präsidenten den Ausschlag. [Fassung vom 6. 6. 
 Art. 130
 Präsident des Verwaltungsgerichts
 Die Präsidentin oder der Präsident des Verwaltungsgerichts steht dem Plenum vor und vertritt das Gericht
+
 nach aussen.
 Art. 131
-
 Verwaltungskommission
 1 Die Präsidentinnen und Präsidenten der Abteilungen, die Vizepräsidentin oder der Vizepräsident des
 
@@ -2085,6 +2086,7 @@ Art. 135
 1 Unterliegt die Streitsache der Verwaltungsgerichtsbeschwerde und ist die Direktion nach altem Recht
 
 verfügende Behörde, so geht die Befugnis, Verfügungen zu erlassen, an die der Direktion unmittelbar
+
 unterstellte Verwaltungseinheit über, es sei denn, die Direktion habe nach der Gesetzgebung als
 Aufsichtsbehörde zu verfügen.
 2 Vorbehalten bleiben die auf der Finanzkompetenzordnung beruhenden Verfügungsbefugnisse,
@@ -2146,11 +2148,11 @@ entscheidet, werden aufgehoben, soweit sie in Widerspruch zu diesem Gesetz stehe
 3 Vorschriften des bisherigen Rechts, wonach gegen Verfügungen der Gemeindeorgane nach den
 
 Bestimmungen des Gemeindegesetzes Beschwerde geführt werden kann, werden aufgehoben.
+
 4 Vorschriften des bisherigen Rechts, wonach bei der verfügenden Behörde Einsprache zu erheben ist,
 
 bevor das Beschwerdeverfahren durchgeführt werden kann, werden aufgehoben; beibehalten wird das
 Einspracheverfahren
-
 a
 
 wenn erste Beschwerdeinstanz eine Bundesbehörde oder eine verwaltungsunabhängige
@@ -2229,9 +2231,9 @@ Der Staatsschreiber: Nuspliger
 Anhang
 23.5.1989 G
 GS 1989/277, in Kraft am 1. 1. 1990
+
 Änderungen
 5.11.1992 G
-
 über das öffentliche Dienstrecht, GS 1993/64 (Art. 57), in Kraft am 1. 7. 1993
 10.11.1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
@@ -2265,6 +2267,9 @@ BAG 06–39, in Kraft am 1. 1. 2007
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 10.4.2008 G
@@ -2278,9 +2283,9 @@ gerichteten Rechtsmittels beurteilen sich nach dem neuen Recht.
 Verwaltungsbehörden und verwaltungsinternen Justizbehörden, die vor dem 1. Januar 2009
 ergangen sind, steht das nach neuem Recht zulässige Rechtsmittel an eine
 verwaltungsunabhängige Justizbehörde nicht offen.
+
 Bereinigung von Gesetzen und Dekreten
 1. Der Grosse Rat kann dieser Änderung widersprechende, aber formell noch nicht geänderte
 Bestimmungen in Gesetzen durch Dekret anpassen.
-
 2. Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, welche die
 Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
