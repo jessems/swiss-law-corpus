@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104801/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -288,12 +288,12 @@ Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003]
 1 Das Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003] ist besorgt für die
 
 Berücksichtigung der Gefahrenpotentiale und Risiken in den Katastrophenplänen des Kantons und der
-Amtsbezirke.
+Verwaltungskreise [Fassung vom 14. 10. 2009] .
 2 Es ist zudem zuständig für den Antrag an den Regierungsrat, einen Störfall als Katastrophenfall im
 
 Sinne von Artikel 9 des Gesetzes vom 11. September 1985 über die Katastrophenhilfe und
 Gesamtverteidigung im Kanton Bern [Aufgehoben, jetzt Kantonales Bevölkerungsschutz- und Zivilschutzgesetz
-vom 24. 6. 2004, BSG 521.1] zu erklären.
+vom 19. 3. 2014, BSG 521.1] zu erklären.
 Art. 7
 Kantonspolizei
 1 Die Kantonspolizei übernimmt die Aufgaben gemäss Artikel 12 StFV [SR 814.012]; insbesondere betreibt
@@ -454,3 +454,5 @@ Kraft am 1. 1. 2006
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
 Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
