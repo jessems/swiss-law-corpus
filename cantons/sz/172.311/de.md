@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81884/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/81886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -21,9 +21,11 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 1. Gegenstand
+###### § 1[^4] 1. Gegenstand und Verweis auf Bundessteuerrecht
 
-Diese Verordnung enthält die Ausführungsbestimmungen für die Besteuerung an der Quelle.
+<sup>1</sup> Diese Verordnung enthält die Ausführungsbestimmungen für die Besteuerung an der Quelle.
+
+<sup>2</sup> Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten die bundessteuerlichen Bestimmungen über das vereinfachte Abrechnungsverfahren nach dem Bundesgesetz gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA)[^5] sinngemäss auch für die kantonalen Steuern.
 
 ###### § 2 2. Sprachliche Gleichstellung
 
@@ -97,7 +99,7 @@ Der Steuerabzug bestimmt sich, vorbehältlich § 94 Abs. 2 StG, nach den §§ 4 
 
 <sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
-###### § 13[^4] 4. Bezugsgrenze
+###### § 13[^6] 4. Bezugsgrenze
 
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte die für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
 
@@ -115,7 +117,7 @@ Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das Verfah
 
 Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonalem Recht, richtet sich das Verfahren auch hinsichtlich der direkten Bundessteuer nach den für die Anfechtung und Überprüfung einer Verfügung über kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
 
-###### § 17[^5] 3. Mitwirkung anderer Behörden
+###### § 17[^7] 3. Mitwirkung anderer Behörden
 
 Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
 
@@ -147,15 +149,15 @@ Die Schuldner der steuerbaren Leistungen sind verpflichtet, sämtliche zur richt
 
 <sup>3</sup> Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis 97 StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im Kanton befreit.
 
-###### § 20a[^6] d) Meldepflicht der Arbeitgeber
+###### § 20a[^8] d) Meldepflicht der Arbeitgeber
 
-Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation (EFTA) der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+Arbeitgeber haben die Beschäftigung von Personen, die nach §§ 87 oder 94 Abs. 1 Bst. a StG quellensteuerpflichtig sind, der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
 
 ###### § 21 5. Steuerbezug – a) Fälligkeit
 
 Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
 
-###### § 22[^7] b) Abrechnungs- und Zahlungsfristen
+###### § 22[^9] b) Abrechnungs- und Zahlungsfristen
 
 <sup>1</sup> Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung eine Abrechnung einzureichen.
 
@@ -163,7 +165,7 @@ Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweis
 
 <sup>2</sup> Die Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
 
-###### § 23[^8] c) Zinsen
+###### § 23[^10] c) Zinsen
 
 <sup>1</sup> Auf Quellensteuern, deren Abrechnungen verspätet eingereicht werden, sowie auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
 
@@ -187,11 +189,13 @@ Erlassgesuche im Sinne von § 194 StG können nur die steuerpflichtigen Personen
 
 Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstreckungsverfahren und Steuersicherung gelten sinngemäss.
 
-###### § 27 8. Bezugsprovision
+###### § 27[^11] 8. Bezugsprovision
 
 <sup>1</sup> Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 4 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
 
 <sup>2</sup> Verletzen die Schuldner der steuerbaren Leistungen ihre Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovisionen herabsetzen. Muss mangels Einreichung einer Abrechnung eine ermessensweise Veranlagung vorgenommen werden, entfällt die Bezugsprovision.
+
+<sup>3</sup> Die AHV-Ausgleichskassen erhalten eine Bezugsprovision von 10 Prozent der für kleine Arbeitsentgelte im Sinne von § 39a StG abgelieferten Quellensteuern.
 
 ###### § 28 9. Abrechnung unter Gemeinwesen
 
@@ -209,19 +213,22 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. D
 
 ###### § 30 2. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^9] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^10]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^12] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^13]
 
 ###### § 31 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213) und vom 19. Dezember 2006 (GS 21-108).
+[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108) und vom 15. Dezember 2009 (GS 22-85b).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
-[^4]: Fassung vom 19. Dezember 2006.
-[^5]: Fassung vom 19. Dezember 2006.
-[^6]: Neu eingefügt am 4. Juni 2002.
-[^7]: Abs. 1 und 1a (neu) in der Fassung vom 19. Dezember 2006.
-[^8]: Abs. 1 in der Fassung vom 19. Dezember 2006.
-[^9]: Abl 2001 348. In-Kraft-Treten der Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297).
-[^10]: GS 18-523.
+[^4]: Fassung vom 15. Dezember 2009 (Abs. 2 neu).
+[^5]: SR 822.41.
+[^6]: Fassung vom 19. Dezember 2006.
+[^7]: Fassung vom 19. Dezember 2006.
+[^8]: Fassung vom 15. Dezember 2009.
+[^9]: Abs. 1 und 1a (neu) in der Fassung vom 19. Dezember 2006.
+[^10]: Abs. 1 in der Fassung vom 19. Dezember 2006.
+[^11]: Abs. 3 neu eingefügt am 15. Dezember 2009.
+[^12]: Abl 2001 348. Inkrafttreten der Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933).
+[^13]: GS 18-523.
