@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Verordnung vom 30. März 1994 über elektrische Schwachstromanlagen (Schwachstromverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 734.1
 
 (Schwachstromverordnung)
-vom 30. März 1994 (Stand am 1. Januar 2008)
+vom 30. März 1994 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Elektrizitätsgesetzes (EleG) vom 24. Juni 19021,2
@@ -123,8 +123,7 @@ Erdung;
 
 4.
 
-Erdschluss: Durch einen Fehler oder über einen Lichtbogen entstandene Verbindung eines aktiven Anlageteils des Betriebsstromkreises mit Erde oder
-einem geerdeten Teil;
+Erdschluss: Durch einen Fehler oder über einen Lichtbogen entstandene Verbindung eines aktiven Anlageteils des Betriebsstromkreises mit Erde oder einem geerdeten Teil;
 
 5.
 
@@ -142,8 +141,7 @@ mehr als 1000 V Wechselspannung oder 1500 V Gleichspannung;
 
 8.
 
-Hochspannungsbereich: Bereich, der aus Werk- und Übergangsbereich
-besteht;
+Hochspannungsbereich: Bereich, der aus Werk- und Übergangsbereich besteht;
 
 SR 734.2
 SR 734.31
@@ -197,8 +195,7 @@ dürfen, soweit dies ohne ausserordentlichen Aufwand möglich ist, in allen Betr
 Einrichtungen nicht in unzumutbarer Weise stören.
 2 Schwachstromanlagen und die daran angeschlossenen elektrischen Einrichtungen
 
-dürfen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, in ihrem
-bestimmungsgemässen Gebrauch in allen Betriebszuständen nicht durch andere elektrische Anlagen und Einrichtungen in unzumutbarer Weise gestört werden.
+dürfen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, in ihrem bestimmungsgemässen Gebrauch in allen Betriebszuständen nicht durch andere elektrische Anlagen und Einrichtungen in unzumutbarer Weise gestört werden.
 
 11
 12
@@ -234,7 +231,7 @@ Beteiligten zu verständigen. Kommt keine Einigung zustande, so entscheidet das
 Departement. Es hört zuvor die zuständigen Kontrollstellen an.
 5 Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verord-
 
-nung vom 9. April 199717 über die elektromagnetische Verträglichkeit.18
+nung vom 18. November 200917 über die elektromagnetische Verträglichkeit.18
 Art. 6
 
 Brandschutz
@@ -279,6 +276,7 @@ und Instandhaltung von Schwachstromanlagen zu beachten.
 
 17
 18
+
 19
 20
 
@@ -286,7 +284,9 @@ und Instandhaltung von Schwachstromanlagen zu beachten.
 
 SR 734.5
 Eingefügt durch Ziff. 1 des Anhanges der V vom 9. April 1997 über die
-elektromagnetische Verträglichkeit (SR 734.5).
+elektromagnetische Verträglichkeit [AS 1997 1008]. Fassung gemäss Anhang 3 Ziff. II 2
+der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit
+1. Jan. 2010 (SR 734.5).
 Zu beziehen bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20,
 3011 Bern
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
@@ -323,10 +323,9 @@ Art. 8a23
 
 Genehmigungspflicht
 
-1 Vor
+1 Vor der Erstellung der Anlage sind die Planunterlagen der Kontrollstelle zur Ge-
 
-der Erstellung der Anlage sind die Planunterlagen der Kontrollstelle zur
-Genehmigung einzureichen für:
+nehmigung einzureichen für:
 
 21
 22
@@ -348,8 +347,7 @@ Schwachstromanlagen im Hochspannungsbereich mit elektrischer Verbindung zur Bezu
 d.
 
 unterirdische Schwachstromleitungen, die sich Erdungsanlagen von starr
-oder halbstarr geerdeten Starkstromanlagen so weit annähern, dass der
-Direktabstand von 20 m bzw. 10 m unterschritten wird;
+oder halbstarr geerdeten Starkstromanlagen so weit annähern, dass der Direktabstand von 20 m bzw. 10 m unterschritten wird;
 
 e.
 

@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordonnance du 30 mars 1994 sur les installations électriques à courant faible (Ordonnance sur le courant faible)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations électriques à courant faible
 734.1
 
 (Ordonnance sur le courant faible)
-du 30 mars 1994 (Etat le 1er janvier 2008)
+du 30 mars 1994 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi du 24 juin 19021 sur les installations électriques (LIE),2
@@ -218,10 +218,9 @@ Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
 3
 
 734.1
+Art. 5
 
 Energie
-
-Art. 5
 
 Prévention des perturbations
 
@@ -242,9 +241,11 @@ prendre à temps des mesures de protection.
 
 le respect des règles techniques reconnues, les intéressés cherchent à s’entendre.
 S’ils n’y parviennent pas, le département tranche. Il consulte au préalable les organes de contrôle compétents.
-5 Les dispositions de l’ordonnance du 9 avril 199717 sur la compatibilité électroma-
+5 Pour
 
-gnétique sont applicables.18
+la compatibilité électromagnétique, les dispositions de l’ordonnance du
+18 novembre 2009 sur la compatibilité électromagnétique17 sont applicables.18
+
 Art. 6
 
 Prévention des incendies
@@ -272,30 +273,31 @@ permettre la lutte efficace contre le feu.
 2 Les normes de l’Association des établissements cantonaux d’assurance incendie19
 
 sont déterminantes.
+
+17
+18
+
+19
+
+4
+
+RS 734.5
+Introduit par le ch. 1 de l’annexe à l’O du 9 avril 1997 sur la compatibilité électromagnétique [RO 1997 1008]. Nouvelle teneur selon le ch. II 2 de l'annexe 3 à l'O du
+18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010
+(RS 734.5).
+Remises sur demande par l’Association des établissements cantonaux d’assurance
+incendie, Bundesgasse 20, 3011 Berne.
+
+734.1
+
+Courant faible
+
 Art. 6a20
 
 Protection contre la corrosion
 
 Les installations à courant faible ne doivent pas exposer d’autres installations ou
 constructions au risque de corrosion.
-
-17
-18
-19
-20
-
-4
-
-RS 734.5
-Introduit par le ch. 1 de l’annexe à l’O du 9 avril 1997 sur la compatibilité électromagnétique (RS 734.5).
-Remises sur demande par l’Association des établissements cantonaux d’assurance
-incendie, Bundesgasse 20, 3011 Berne.
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
-
-734.1
-
-Courant faible
-
 Art. 7
 
 Protection du paysage et de l’environnement
@@ -335,25 +337,17 @@ Approbation
 1 Avant la mise en place de l’installation, les dossiers de projet sont soumis à
 
 l’approbation de l’organe de contrôle pour:
+a.
 
+20
 21
 22
 23
 
-a.
-
 les installations à courant faible dans lesquelles les tensions admissibles
 selon l’art. 10 sont dépassées;
 
-b.
-
-les installations à courant faible à proximité de lignes à courant fort à courant de terre unipolaire >3 kA ou à proximité de lignes de contact à courant
-de traction >1,6 kA par voie électrifiée;
-
-c.
-
-les installations à courant faible dans la zone d’une installation à haute tension avec connexion électrique à la terre de référence;
-
+Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
 Remises sur demande par l’Union des centrales suisses d’électricité (UCS),
 case postale 6140, 8023 Zurich.
 Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54). Voir aussi les disp.
@@ -367,6 +361,15 @@ modification, à la fin du présent texte.
 
 Energie
 
+b.
+
+les installations à courant faible à proximité de lignes à courant fort à courant de terre unipolaire >3 kA ou à proximité de lignes de contact à courant
+de traction >1,6 kA par voie électrifiée;
+
+c.
+
+les installations à courant faible dans la zone d’une installation à haute tension avec connexion électrique à la terre de référence;
+
 d.
 
 les lignes à courant faible souterraines se rapprochant de mise à la terre
@@ -377,11 +380,8 @@ e.
 
 les installations à courant faible posées en atmosphères explosibles;
 
-f.24
-
-les installations à courant faible situées dans des aires de protection au sens
+f.24 les installations à courant faible situées dans des aires de protection au sens
 du droit fédéral ou du droit cantonal.
-
 2 La procédure d’approbation est régie par l’ordonnance du 26 juin 199125 sur la
 
 procédure d’approbation des projets d’installations à courant fort.
@@ -427,12 +427,6 @@ les surtensions atmosphériques et contre les surintensités;
 d.
 
 les lignes souterraines et les parties d’installation qui y sont raccordées lorsqu’elles sont situées dans des régions particulièrement exposées à la foudre
-ou lorsque les conditions géologiques sont défavorables, contre les surtensions atmosphériques et contre les surintensités;
-
-e.
-
-les antennes extérieures, installations photovoltaïques et autres équipements
-semblables, contre les effets de la foudre;
 
 Introduite par l’art. 19 ch. 1 de l’O du 2 fév. 2000 sur la procédure d’approbation des
 plans des installations électriques (RS 734.25).
@@ -444,6 +438,12 @@ du 2 fév. 2000 sur la procédure d’approbation des plans des installations é
 734.1
 
 Courant faible
+
+ou lorsque les conditions géologiques sont défavorables, contre les surtensions atmosphériques et contre les surintensités;
+e.
+
+les antennes extérieures, installations photovoltaïques et autres équipements
+semblables, contre les effets de la foudre;
 
 f.
 
@@ -492,12 +492,6 @@ de 1,3 fois la tension la plus élevée possible.
 d’ensemble insuffisante), il faut s’attendre à ce que la rigidité diélectrique ne puisse
 être constamment maintenue, il y a lieu de monter dans l’installation une séparation
 galvanique ayant une rigidité diélectrique appropriée. La terre de service de l’installation à courant faible doit être reliée à la terre d’installation.
-3 La gaine métallique d’un câble à courant faible peut être reliée à la terre d’installa-
-
-tion si les limites indiquées à l’art. 10 ne sont pas dépassées.
-4 Les lignes à courant faible doivent être mises sous terre à proximité de la haute ten-
-
-sion.
 
 26
 27
@@ -515,6 +509,12 @@ RS 734.27
 
 Energie
 
+3 La gaine métallique d’un câble à courant faible peut être reliée à la terre d’installa-
+
+tion si les limites indiquées à l’art. 10 ne sont pas dépassées.
+4 Les lignes à courant faible doivent être mises sous terre à proximité de la haute ten-
+
+sion.
 5 Les installations à courant faible et leurs dispositifs de protection contre les surten-
 
 sions ne doivent être mis à la terre à proximité de la haute tension que si les limites
@@ -561,7 +561,6 @@ Exigences d’ordre électrique
 
 La mise à la terre doit être établie de manière que les courants dangereux soient
 écoulés de façon sûre et que les tensions de contact, de pas et d’induction dangereuses soient évitées.
-
 29
 
 8
