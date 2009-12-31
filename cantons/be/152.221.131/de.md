@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/127231/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -154,27 +154,22 @@ e
 Amt für Sozialversicherung und Stiftungsaufsicht (ASVS).
 
 2 Das Generalsekretariat und die Ämter gliedern sich nach Bedarf in Stäbe, Abteilungen, Unterabteilungen und Dienststellen.
-3 Für die folgenden Sachgebiete werden dezentralisierte Amtsstellen gebildet:
+3 Für die folgenden Sachgebiete werden dezentralisierte Amtsstellen gebildet: [Fassung vom 14. 10. 2009]
 
 a
+
+die Betreibungs- und Konkursämter,
+
+b
 
 die Grundbuchämter,
 
-b
+c
 
-die Handelsregisterämter.
+das Handelsregisteramt.
 
-4 Der Direktion administrativ angegliedert sind
-
-a
-
-die Regierungsstatthalterämter,
-
-b
-
-die Betreibungs- und Konkursämter.
-
-5 Die kantonale Aufsichtstelle für Datenschutz ist der Direktion administrativ zugeordnet. [Eingefügt am 22. 10. 2008]
+4 Der Direktion administrativ angegliedert sind die Regierungsstatthalterämter. [Fassung vom 14. 10. 2009]
+5 ... [Aufgehoben am 14. 10. 2009]
 
 Art. 4
 Anstalten
@@ -231,7 +226,6 @@ die Familienzulagenkommission. [Fassung vom 17. 9. 2008]
 2 Die Kantonale Jugendkommission hat ein Antragsrecht betreffend alle jugendpolitisch massgebenden Fragen (Art. 4 Bst.
 
 vom 19. Januar 1994 über Jugendhilfe und Koordination durch die Kantonale Jugendkommission [JKG]).
-
 3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder
 
 externe Sachverständige beiziehen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
@@ -324,7 +318,6 @@ stellt die Kanzlei-, die Übersetzungs-, die Registratur- und die Archivdienste 
 Art. 9
 2. Kirchliche Angelegenheiten
 1 Dem Generalsekretariat ist eine Beauftragte oder ein Beauftragter für kirchliche Angelegenheiten zugeordnet.
-
 2 Sie oder er
 
 a
@@ -361,18 +354,13 @@ Art. 11
 
 a
 
-übt durch seine Abteilung Aufsicht die administrative, organisatorische und fachliche Führung und Aufsicht aus über die
-dezentrale Bezirksverwaltung mit Ausnahme der Regierungsstatthalterämter, soweit diese Führung oder Aufsicht nicht in
-die Zuständigkeit des kantonalen Jugendamts, der Finanzdirektion, der Finanzkontrolle oder der Abteilung Informatik fällt.
-Soweit die Aufsicht in die Zuständigkeit des Obergerichts und der kantonalen Aufsichtsbehörde in Schuldbetreibungs- und
-Konkurssachen fällt, unterstehen die Abteilung Aufsicht und die Abteilung Informatik dem Obergericht und befolgen dessen
-Weisungen; [Fassung vom 25. 5. 2005]
+nimmt durch seine Abteilung Aufsicht die Aufgaben wahr, welche die Verordnung vom 9. September 2009 über die
+Organisation und Steuerung der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion (OSDV) [BSG
+152.322.1] nicht ausdrücklich einer anderen Verwaltungseinheit zuweist; [Fassung vom 14. 10. 2009]
 
 b
 
-ist durch seine Abteilung Aufsicht gegenüber den Regierungsstatthalterämtern aufsichts- und weisungsberechtigt, soweit
-die Verordnung vom 26. Juni 2002 über die Geschäftsleitung der Regierungstatthalterinnen und Regierungsstatthalter
-[BSG 152.321.3] keine andere Geschäftszuweisung enthält; [Fassung vom 25. 5. 2005]
+... [Aufgehoben am 14. 10. 2009]
 
 c
 
@@ -380,10 +368,7 @@ betreut das Notariatswesen; [Die Buchstaben c bis e entsprechen den bisherigen B
 
 d
 
-bearbeitet das Grundbuch- und das Handelsregisterwesen und nimmt durch seine Justizinspektorinnen und
-Justizinspektoren die administrative und organisatorische Führung der Grundbuchverwalterinnen und Grundbuchverwalter
-sowie der Handelsregisterführerinnen und Handelsregisterführer wahr; [Die Buchstaben c bis e entsprechen den bisherigen
-Buchstaben b bis d]
+... [Aufgehoben am 14. 10. 2009]
 
 e
 
@@ -392,7 +377,7 @@ Buchstaben b bis d]
 
 f
 
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
+unterstützt das Rechtsamt bei der Gesetzgebung; [Fassung vom 14. 10. 2009]
 
 g
 
@@ -436,11 +421,11 @@ soweit sie nicht einer andern Verwaltungsstelle übertragen sind;
 e
 
 entscheidet über die Zonenkonformität in der Landwirtschaftszone und über Ausnahmebewilligungen nach den Artikeln 24
-bis 24d sowie Artikel 37a RPG [SR 700]; [Fassung vom 25. 5. 2005]
+bis 24d sowie Artikel 37a RPG [SR 700] ; [Fassung vom 25. 5. 2005]
 
 f
 
-erfüllt die Aufgaben der Oberaufsicht des Kantons über die Raumplanung. [Entspricht dem bisherigen Buchstaben e]
+erfüllt die Aufgaben der Oberaufsicht des Kantons über die Raumplanung; [Entspricht dem bisherigen Buchstaben e]
 
 g
 
@@ -538,7 +523,6 @@ Art. 14
 Rechtsamt (RA JGK)
 1. Allgemein
 Das Rechtsamt
-
 a
 
 instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktion;
@@ -597,33 +581,44 @@ ihrer Bestimmung nach aber dem Kanton Bern angehören, soweit der Regierungsrat 
 
 c
 
-vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG;
+ist Umwandlungsbehörde für Stiftungen nach Artikel 84 ZGB, die nicht auf dem Gebiet der beruflichen Alters-,
+Hinterlassenen- und Invalidenvorsorge tätig sind, ihrer Bestimmung nach aber einer Gemeinde angehören, [Fassung vom
+21. 10. 2009]
 
 d
 
-ist Aufsichtsbehörde über die Familienausgleichskassen nach Artikel 19 Absatz 1 des kantonalen Gesetzes vom 11. Juni
-2008 über die Familienzulagen [BSG 832.71] (KFamZG), [Fassung vom 17. 9. 2008]
+vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
+über die Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG;
+[Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
 
 e
 
-bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion vor;
+ist Aufsichtsbehörde über die Familienausgleichskassen nach Artikel 19 Absatz 1 des kantonalen Gesetzes vom 11. Juni
+2008 über die Familienzulagen [BSG 832.71] (KFamZG), [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis
+h]
 
 f
 
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
+bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion vor; [Die Buchstaben d bis i entsprechen den bisherigen
+Buchstaben c bis h]
 
 g
 
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c
+bis h]
 
 h
+
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
+Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
+
+i
 
 vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der
 Ergänzungsleistungen zur AHV und zur IV sowie der landwirtschaftlichen Familienzulagen, soweit die Aufgaben nicht durch
 die Gesetzgebung der Ausgleichskasse des Kantons Bern oder der IV-Stelle des Kantons Bern übertragen worden sind,
 und stellt die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen.
-[Eingefügt am 17. 3. 1999]
+Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
 
 V. Personal
 Art. 17
@@ -713,3 +708,7 @@ BAG 08–122, in Kraft am 1. 1. 2009
 BAG 09–47, in Kraft am 1. 7. 2009
 24.6.2009 V
 Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
+21.10.2009 V
+über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1. 1. 2010

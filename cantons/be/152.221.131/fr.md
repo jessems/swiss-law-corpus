@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/127231/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -158,29 +158,22 @@ e
 Office des assurances sociales et de la surveillance des fondations (OASSF).
 
 2 Le Secrétariat général et les offices se subdivisent au besoin en états-majors, en sections, en sous-sections et en services.
-3 Des unités décentralisées sont constituées pour accomplir les tâches relevant des domaines suivants:
+3 Les unités décentralisées suivantes sont constituées: [Teneur du 14. 10. 2009]
 
 a
+
+offices des poursuites et des faillites,
+
+b
 
 bureaux du registre foncier,
 
-b
+c
 
-offices du registre du commerce.
+Office du registre du commerce.
 
-4 Sont rattachés administrativement à la Direction
-
-a
-
-les préfectures,
-
-b
-
-les offices des poursuites et des faillites.
-
-5 L’autorité cantonale de surveillance de la protection des données est rattachée administrativement à la Direction. [Introduit le 22
-
-2008]
+4 Les préfectures sont rattachées administrativement à la Direction. [Teneur du 14. 10. 2009]
+5 ... [Abrogé le 14. 10. 2009]
 
 Art. 4
 Etablissements
@@ -371,36 +364,30 @@ Art. 11
 
 a
 
-par son service de surveillance, exerce la direction administrative, organisationnelle et technique ainsi que la surveillance
-sur les administrations de district décentralisées, à l’exception des préfectures, pour autant que cette direction ou cette
-surveillance ne relèvent pas de la compétence de l’Office des mineurs, de la Direction des finances, du Contrôle des
-finances ou du service d’informatique. Si la surveillance relève de la compétence de la Cour suprême et de l’autorité
-cantonale de surveillance en matière de poursuite et de faillite, le service de surveillance et le service d’informatique sont
-subordonnés à la Cour suprême et suivent ses instructions; [Teneur du 25. 5. 2005]
+assume, par l’intermédiaire de son Service de surveillance, les tâches qui ne sont pas expressément attribuées à une autre
+unité administrative dans l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration
+décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD) [RSB
+152.322.1]; [Teneur du 14. 10. 2009]
 
 b
 
-par son service de surveillance, est habilité, à l’égard des préfectures, à exercer une surveillance et à donner des
-instructions pour autant que l’ordonnance du 26 juin 2002 sur le comité directeur des préfets et des préfètes [RSB
-152.321.3] ne prévoie pas d’autre attribution des affaires; [Teneur du 25. 5. 2005]
+... [Abrogée le 14. 10. 2009]
 
 c
 
-encadre l'activité des notaires; [Anciennes lettres b à d]
+encadre l'activité des notaires; [Ancienne lettre b]
 
 d
 
-traite les domaines du registre foncier et du registre du commerce et assure, par ses inspecteurs et ses inspectrices de la
-justice, la conduite administrative et organisationnelle des conservateurs et des conservatrices du registre foncier ainsi que
-des préposés et préposées au registre du commerce; [Anciennes lettres b à d]
+... [Abrogée le 14. 10. 2009]
 
 e
 
-traite le domaine des impôts sur les mutations et la constitution de gages; [Anciennes lettres b à d]
+traite le domaine des impôts sur les mutations et la constitution de gages; [Anciennes lettre d]
 
 f
 
-prépare la législation dans son domaine;
+soutient l’Office juridique pour les questions législatives; [Teneur du 14. 10. 2009]
 
 g
 
@@ -421,7 +408,6 @@ l'ordonnance du Conseil fédéral du 1er décembre 1999 sur le casier judiciaire
 avec une motivation à la Cour suprême. Le Service d'informatique effectue de son côté un contrôle des accès aux données de
 l'administration décentralisée de la justice et des tribunaux. [Teneur du 18. 10. 2000]
 Art. 12
-
 Office des affaires communales et de l'organisation du territoire (OACOT)
 L'Office des affaires communales et de l'organisation du territoire
 a
@@ -603,34 +589,41 @@ fonction à un autre service;
 
 c
 
-met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur
-l'assurance-maladie (LAMal) [RS 832.10] et la réduction des primes des caisses-maladie selon l'article 65 LAMal;
+est l'autorité compétente pour modifier le but des fondations au sens de l'article 84 CCS qui ne sont pas actives dans la
+prévoyance professionnelle vieillesse, survivants et invalidité et qui relèvent d'une commune par leur destination; [Teneur
+du 21. 10. 2009]
 
 d
 
-est l’autorité de surveillance des caisses de compensation pour allocations familiales au sens de l’article 19, alinéa 1 de la
-loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) [RSB 832.71], [Teneur du 17. 9. 2008]
+met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur
+l'assurance-maladie (LAMal) [RS 832.10] et la réduction des primes des caisses-maladie selon l'article 65 LAMal;
+[Anciennes lettres c à h]
 
 e
 
-prépare les affaires relevant des assurances sociales à l'intention de la Direction;
+est l’autorité de surveillance des caisses de compensation pour allocations familiales au sens de l’article 19, alinéa 1 de la
+loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) [RSB 832.71]; [Anciennes lettres c à h]
 
 f
 
-prépare la législation dans son domaine;
+prépare les affaires relevant des assurances sociales à l'intention de la Direction; [Anciennes lettres c à h]
 
 g
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs;
+prépare la législation dans son domaine; [Anciennes lettres c à h]
 
 h
+
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
+relatifs; [Anciennes lettres c à h]
+
+i
 
 exécute les tâches du canton dans les domaines de l'assurance-vieillesse et survivants (AVS), de l'assurance-invalidité (AI),
 des prestations complémentaires à l'AVS et à l'AI ainsi que des allocations familiales dans l'agriculture pour autant que la
 législation ne confie pas ces tâches à la Caisse de compensation du canton de Berne ou à l'Office AI du canton de Berne,
 et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui
-lui sont déléguées. [Introduite le 17. 3. 1999]
+lui sont déléguées. [Anciennes lettres c à h]
 
 V. Personnel
 Art. 17
@@ -682,6 +675,7 @@ Annexe:
 organigramme
 
 Appendice
+
 18.10.1995 O
 ROB 95–92; en vigueur dès le 1. 1. 1996
 Modifications
@@ -720,3 +714,8 @@ dès le 1. 1. 2009
 ROB 09–47; en vigueur dès le 1. 7. 2009
 24.6.2009 O
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
+14.10.2009 O
+
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée; en vigueur dès le 1. 1. 2
+21.10.2009 O
+ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI; en vigueur dès le 1. 1. 2010
