@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.415"
 title: "Übergangsordnung zum Gesetz über das Zentrum für Gehör und Sprache"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/412.415-064.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/412.415-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23616"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,10 +101,11 @@ Der Zahlungsverkehr des Zentrums wird über die Bank- und Postkonten der Finanzv
 
 Für die Eröffnungsbilanz 2009 werden die Bilanzposten des Zentrums zum Wert per 31. Dezember 2008 auf das Kontokorrentkonto gemäss § 9 übertragen.
 
-###### § 14 Inkrafttreten und Geltungsdauer
+###### § 14[^4] Inkrafttreten und Geltungsdauer
 
-Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Sie gilt bis 31. Dezember 2009.
+Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Sie gilt bis 30. Juni 2010.
 
 [^1]: OS 64, 11; Begründung siehe ABl 2009, 43.
 [^2]: LS 412.41.
 [^3]: LS 177.111.
+[^4]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 726; ABl 2009, 2394). In Kraft seit 1. Januar 2010.
