@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "9a"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57080/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/57084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10804"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ G 2002 537
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (35KB)
 
 Rechtstext
 
@@ -64,20 +64,25 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 11. 12. 07
+10. 11. 09
 
+—
 —
 
 G 2007 445
+G 2009 369
 
 §§ 2, 8, 9
+§7
 
 geändert
-
-1
+geändert
 
 SRL Nr. 9a
 Verordnung
@@ -170,16 +175,17 @@ Entzug von Ausweisen
 
 Der Entzug eines Ausweises wird durch das Passbüro des Kantons Luzern angeordnet.
 
-§7
+§ 76
 
 Datenbearbeitung
 
-Polizeistellen gemäss Artikel 12 Absatz 2d AwG sind die Kantonspolizei sowie die
-Stadtpolizei Luzern.
+Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei.
 
 5
+6
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 Nr. 9a
 
@@ -194,7 +200,7 @@ Ordentliche Pässe und Identitätskarten
 
 Wird der Antrag auf Ausstellung eines Ausweises bei einer Gemeinde gestellt, fällt der
 nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Teil der
-Gebühr für den Ausweis je zur Hälfte an die Gemeinde und an den Kanton.6
+Gebühr für den Ausweis je zur Hälfte an die Gemeinde und an den Kanton.7
 2
 
 Wird der Antrag auf Ausstellung eines Ausweises bei der ausstellenden Behörde gestellt, fällt der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Teil der Gebühr für den Ausweis an den Kanton.
@@ -209,7 +215,7 @@ Provisorische Pässe
 1
 
 Wird der Antrag auf Ausstellung eines provisorischen Passes bei einer Gemeinde gestellt, erhebt diese eine Gebühr von 30 Franken, welche sie einbehält. Die weiteren Gebühren werden vom Passbüro des Kantons Luzern erhoben. Diese fallen nach Abzug der
-Produktionskosten an den Kanton.7
+Produktionskosten an den Kanton.8
 2
 
 Wird der Antrag auf Ausstellung eines provisorischen Passes bei der ausstellenden Behörde gestellt, fällt der nach Abzug der Produktionskosten verbleibende Teil der Gebühr
@@ -231,12 +237,12 @@ monatlich Rechnung.
 
 Die Rechnungen sind durch die Gemeinden innert 30 Tagen zu begleichen.
 
-6
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-
 7
+
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+8
 
 4
 
@@ -248,7 +254,7 @@ III. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Die Vollzugsverordnung über Schweizerpässe und Identitätskarten vom 21. Dezember
-19818 wird aufgehoben.
+19819 wird aufgehoben.
 
 § 13
 
@@ -261,6 +267,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
 
-8
+9
 
 G 1981 198 (SRL Nr. 9a)
