@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.611"
 title: "DÉCRET sur l'incitation financière aux fusions de communes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/134286/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/134290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24032"
 format: "pdf"
 ---
 
-Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
+Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2010 (en vigueur)
 
 DÉCRET
 sur l'incitation financière aux fusions de communes
@@ -50,6 +50,15 @@ Art. 5 1
 
 …
 
+Art. 5a 2
+1
+
+Un fonds destiné à l'incitation financière aux fusions des communes vaudoises est créé au bilan de l'Etat de Vaud.
+
+2
+
+Le Conseil d'Etat décidera du montant affecté au fonds lors du bouclement des comptes annuels.
+
 Art. 6
 1
 
@@ -67,7 +76,7 @@ Tableau des modifications ( DIFFusCom )
 175.611
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 
 Décret sur l'incitation financière aux fusions de
 communes (DIFFusCom)
@@ -131,10 +140,59 @@ Art.
 
 Alinéa(s)
 
+175.611-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Abrogation
+
+(RA/FAO 25/29.12.2009)
+
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 19.02.2010)
+
+bloc le 09.12.2009
+Actes liés
+Art.
+5a
+
+Alinéa(s)
+
+175.611-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 21.06.2011)
+
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 23.08.2011)
+
+bloc le 07.06.2011
+Actes liés
+Art.
+6
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
