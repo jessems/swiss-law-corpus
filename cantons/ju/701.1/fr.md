@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/49889/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/49894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -896,10 +896,11 @@ les divers utilisateurs.
 
 2. Principes
 
-Art. 42 1 Les communes et le Canton tiennent compte des principes de
-l’aménagement du territoire dans toutes leurs activités; dans
+Art. 42 1 Les communes, les régions et le Canton tiennent compte des
+principes de l’aménagement du territoire dans toutes leurs activités; dans
 I’accomplissement de leurs tâches, ils tiennent compte des données
-naturelles ainsi que des besoins de la population et de l’économie.
+naturelles, des besoins de la population et de l’économie ainsi que des
+principes de développement durable.31)
 2
 
 A cet effet, ils doivent notamment :
@@ -929,9 +930,11 @@ privés que dans la mesure où l’intérêt général le commande.
 3. Information et
 participation
 
-Art. 43 1 Les autorités cantonales et communales fournissent à la
-population une information complète au sujet des plans, des objectifs et
-du déroulement des travaux d’aménagement.
+1
+Art. 43
+Les autorités cantonales, régionales et communales
+fournissent à la population une information complète au sujet des plans,
+des objectifs et du déroulement des travaux d’aménagement.31)
 
 16
 
@@ -949,13 +952,18 @@ connaissance des autorités chargées de la décision et de l’approbation.
 4. Répartition
 des tâches
 
-Art. 44 1 L’aménagement du territoire cantonal s’effectue au niveau local
-et au niveau cantonal.
+Art. 44 1 L’aménagement du territoire cantonal s’effectue au niveau
+local, régional et cantonal.31)
 2
 
 L’aménagement local est du ressort des communes; il consiste à
 organiser le territoire communal par le biais d’un plan d’aménagement
 local et des tâches particulières qui y sont liées (art. 45).
+2bis
+
+L'aménagement régional est du ressort des régions. Il consiste
+notamment à établir un plan directeur régional qui aura force obligatoire
+pour les communes de la région et le Canton.32)
 3
 
 L’aménagement cantonal consiste notamment à établir un plan
@@ -980,6 +988,11 @@ c) le plan de zones pour l’ensemble du territoire communal;
 d) le règlement de zones et de police des constructions;
 e) les plans spéciaux contenant des règles plus détaillées applicables à
 une partie déterminée du territoire communal.
+
+17
+
+701.1
+
 2
 
 Les tâches particulières de l’aménagement local sont en outre les
@@ -987,10 +1000,6 @@ suivantes :
 a) l’équipement des terrains à bâtir;
 b) l’équipement et la mise en valeur du centre des localités et des zones
 de délassement;
-
-17
-
-701.1
 c) le remembrement des terrains à bâtir, l’ajustement des limites et la
 suppression de servitudes;
 d) la mise à disposition de terrains pour la construction;3)
@@ -1036,6 +1045,10 @@ important en droit des constructions ou le traitent de façon lacunaire, le
 règlement-norme sur les constructions s’applique en tant que droit
 complémentaire s’il contient des dispositions appropriées à la situation
 de la commune.
+
+18
+
+701.1
 3
 
 Le règlement-norme fixe en particulier :
@@ -1046,9 +1059,6 @@ b) la hauteur limite des bâtiments;
 c) les distances minimales par rapport aux limites et entre les bâtiments,
 ainsi que les conditions de droit public relatives aux constructions
 rapprochées;
-18
-
-701.1
 d) les principes de protection des sites locaux et du paysage;
 e) l’application à titre subsidiaire, en tant que droit public, de
 prescriptions de droit privé sur les constructions.
@@ -1091,19 +1101,18 @@ g) les places et installations de stationnement pour les véhicules
 (art. 12);
 h) les aménagements extérieurs et les espaces de détente (art. 11 et
 13);
-i) les antennes collectives, les modifications apportées au terrain, les
+i)
+les antennes collectives, les modifications apportées au terrain, les
 installations collectives, etc.
+19
+
+701.1
 3
 
 Lorsque la qualité de résidence principale à l’intérieur de la zone à bâtir
 est menacée par une présence excessive de résidences secondaires, les
 communes peuvent désigner des zones dans lesquelles un taux maximal
 de logements secondaires est prescrit.
-
-19
-
-701.1
-
 4
 
 Dans leur règlement de construction ou dans des règlements spéciaux,
@@ -1150,7 +1159,6 @@ de sport et de loisirs, zone de maisons de vacances.
 4
 
 Les types d’affectation peuvent être exclusifs, prioritaires ou mixtes.
-
 20
 
 701.1
@@ -1671,17 +1679,163 @@ Les articles 71 à 73 règlent par analogie la procédure, le Département
 
 701.1
 
+CHAPITRE IIBIS : Tâches de la région32)
+SECTION 1 : Principes32)
+1. Tâches
+
+Art. 75a32) Les tâches de la région en matière d'aménagement
+consistent notamment à :
+a) élaborer des études de base;
+b) établir un plan directeur régional;
+c) coordonner les plans d'aménagement local;
+d) planifier et réaliser les tâches spéciales confiées à la région;
+e) affecter des territoires pour des buts spécifiques d'intérêt régional ou
+le proposer au Canton.
+
+2. Organisation
+
+Art. 75b32) 1 Les communes d’une même région, ayant une communecentre et des intérêts urbanistiques, économiques et culturels communs,
+peuvent se constituer en groupement de communes au sens de la loi sur
+les communes33) en vue d’étudier et de réaliser des tâches
+d’aménagement régional.
+2
+
+Une commune peut faire partie de plusieurs régions, à condition que
+des motifs suffisants le justifient.
+
+3
+
+Le Gouvernement peut autoriser la création d'organismes
+intercantonaux pour l'aménagement régional. A cet effet, il peut conclure
+des conventions avec les cantons voisins.
+Plan spécial
+régional
+
+Art. 75c32) 1 Afin de sauvegarder des intérêts régionaux, l'organe
+régional compétent peut édicter des plans spéciaux régionaux lorsque le
+plan directeur régional le prévoit.
+2
+
+Un plan spécial régional déploie les mêmes effets juridiques que les
+plans spéciaux communaux.
+3
+
+Les articles 43 et 70 à 74 s'appliquent par analogie à la procédure
+d'établissement.
+
+30
+
+701.1
+
+SECTION 2 : Plan directeur régional32)
+1. Définition
+
+Art. 75d32) 1 Le plan directeur régional détermine les objectifs du
+développement et de l'aménagement durables de la région et la manière
+de coordonner les problèmes d'organisation du territoire dépassant le
+cadre communal.
+2
+
+Il fixe les principes pour les domaines qu'il traite et répartit les tâches
+entre la région et les communes qui en sont membres. Il définit les
+mesures à entreprendre et identifie les projets à réaliser pour le
+développement territorial de la région.
+2. Plan directeur
+régional
+a) En général
+
+Art. 75e32) 1 Le plan directeur régional se base sur :
+a) le plan directeur cantonal;
+b) les études de base régionales;
+c) les options possibles pour le développement régional futur.
+2
+
+Il démontre sa conformité avec le plan directeur cantonal et prend en
+compte, le cas échéant, les plans directeurs des régions et des cantons
+voisins.
+b) Contenu
+minimum et
+autres thèmes
+
+Art. 75f32) 1 Le plan directeur régional traite des cinq domaines du plan
+directeur cantonal, soit :
+a) urbanisation et mise en valeur du milieu bâti;
+b) transports et communications;
+c) nature et paysage;
+d) environnement;
+e) approvisionnement et gestion des déchets.
+2
+
+Le plan directeur régional peut également porter sur d'autres thèmes,
+tels que le développement économique, le tourisme, l'organisation
+interne de la région, etc.
+3
+
+Le plan directeur régional comprend un texte et une carte de synthèse
+qui forment un contenu liant.
+4
+
+Il est accompagné d'un rapport explicatif et du rapport de participation.
+
+31
+
+701.1
+
+3. Information
+et participation,
+examen
+préalable
+
+Art. 75g32) 1 Les projets de plans directeurs régionaux, les propositions
+et les documents qui les accompagnent sont soumis à la consultation du
+public selon la procédure prévue à l'article 43.
+2
+
+Ils sont soumis ensuite à l'examen préalable du Département. L'article
+70 s'applique par analogie.
+4. Adoption,
+approbation
+
+Art. 75h32) L'organe régional compétent adopte le plan directeur régional
+et le communique au Département en vue de son approbation.
+
+5. Effets
+
+Art. 75i32) 1 Dès son approbation par le Département, le plan directeur
+régional lie les autorités cantonales, régionales et communales.
+2
+
+Les communes membres de la région adaptent leurs plans
+d'aménagement local au plan directeur régional.
+6. Modification
+
+Art. 75j32) 1 Le plan directeur régional fait l'objet des adaptations
+nécessaires lorsque de nouvelles circonstances l'exigent.
+2
+
+La procédure prévue aux articles 75g et 75h est applicable.
+
 CHAPITRE Ill : Tâches du Canton
 SECTION 1 : Principe
 1. Tâches
 
 Art. 76 Les tâches de l’aménagement cantonal consistent à :
-a) élaborer la conception directrice de l’aménagement du territoire;
-b) élaborer les études de base et les plans sectoriels;
-c) édicter le plan directeur au sens de la loi fédérale sur l’aménagement
-du territoire;
-d) établir, le cas échéant, les plans spéciaux cantonaux;
-e) encourager et coordonner l’aménagement local.
+a)
+b)
+c)
+d)
+e)31)
+
+élaborer la conception directrice de l’aménagement du territoire;
+élaborer les études de base et les plans sectoriels;
+édicter le plan directeur au sens de la loi fédérale sur
+l’aménagement du territoire;
+établir, le cas échéant, les plans spéciaux cantonaux;
+encourager et coordonner l’aménagement local et régional.
+
+32
+
+701.1
 
 2. Compétences
 
@@ -1700,6 +1854,7 @@ l’organisation du territoire.
 Le Gouvernement institue une commission consultative pour
 I’aménagement du territoire; la commission comprend des représentants
 des différentes parties du Canton, de l’économie et de la science.
+
 3. Plan spécial
 cantonal
 
@@ -1720,11 +1875,6 @@ assurer la sauvegarde des intérêts cantonaux et régionaux.
 
 Si les communes ont édicté leurs propres prescriptions et que celles-ci
 sont suffisantes, l’autorité compétente abroge le plan spécial cantonal.
-
-30
-
-701.1
-
 4
 
 Si le Gouvernement rejette l’opposition d’une commune concernée,
@@ -1740,12 +1890,16 @@ Le Gouvernement adopte la conception directrice de
 I’aménagement du territoire; celle-ci exprime les orientations
 fondamentales à long terme de l’aménagement du territoire cantonal et
 les mesures envisagées.
+
+33
+
+701.1
+
 2
 
 La conception directrice permet au Gouvernement de coordonner les
 politiques sectorielles des départements et de désigner les études de
 base à entreprendre.
-
 3
 
 2. Etudes de
@@ -1779,13 +1933,9 @@ Jura, des conceptions et plans sectoriels de la Confédération ainsi que
 des plans directeurs des cantons voisins.
 3
 
-Les plans sectoriels sont approuvés par le Gouvernement.
-
-31
-
-701.1
-
 3. Contenu
+
+Les plans sectoriels sont approuvés par le Gouvernement.
 
 Art. 81 Le plan directeur au sens de la loi fédérale sur l’aménagement
 du territoire définit au moins :
@@ -1801,6 +1951,9 @@ Art. 82 1 Le Département organise la participation de la population à
 I’établissement des plans (art. 43) ainsi que la procédure de consultation
 auprès des communes; il conduit les pourparlers de conciliation
 concernant le projet de plan directeur.
+34
+
+701.1
 2
 
 En cas de divergence entre une commune ou un service intéressé et le
@@ -1818,9 +1971,10 @@ LAT).
 Art. 83 1 Le plan directeur est réexaminé intégralement tous les dix ans.
 2
 
-A la demande d’un département ou d’une commune, le plan directeur
-peut être adapté lorsque les conditions prévues à l’article 9, alinéa 2, de
-la loi fédérale sur l’aménagement du territoire sont réalisées.
+A la demande d’un département, d'une région ou d’une commune, le
+plan directeur peut être adapté lorsque les conditions prévues à l’article
+9, alinéa 2, de la loi fédérale sur l’aménagement du territoire sont
+réalisées.31)
 3
 
 Le Gouvernement procède aux modifications mineures; il en informe
@@ -1828,15 +1982,9 @@ les autorités concernées.
 TITRE TROISIEME : Equipement, remembrement, expropriation et
 financement
 CHAPITRE PREMIER : Equipement technique de la zone à bâtir
-1. Equipe25)
-ment
+1. Equipement25)
 
 Art. 84 1 …27)
-
-32
-
-701.1
-
 2
 
 L'équipement
@@ -1862,6 +2010,9 @@ a) les routes principales, collectrices ainsi que les liaisons piétonnes;
 b) les places et les rues commerçantes dans le centre des localités;
 c) les rues destinées avant tout à permettre l’accès aux constructions et
 installations publiques;
+35
+
+701.1
 d) le cas échéant, les voies cyclables et les chemins de randonnée
 pédestre.
 2
@@ -1889,20 +2040,15 @@ base d'un programme d'équipement.
 Les syndicats de communes et les entreprises concessionnaires
 chargés d'établir et de gérer les équipements décrits à l'article 84 ont les
 mêmes charges et compétences que les communes.
+
 3
 
 Les installations d'équipement doivent être réalisées conformément à
 un plan spécial.
-
 4
 
 Pour les dessertes privées, la procédure est celle du permis de
 construire.
-
-33
-
-701.1
-
 4bis. Programme
 d'équipement
 
@@ -1919,6 +2065,11 @@ Le conseil communal l'actualise lorsque des motifs objectifs le justifient,
 notamment en cas de modification des circonstances, pour tenir compte
 des besoins de la construction et lors de chaque adaptation du plan
 d'aménagement local.
+
+36
+
+701.1
+
 4ter. Aperçu de
 l'état de
 l'équipement
@@ -1933,7 +2084,6 @@ toute personne.
 
 Le conseil communal établit l'aperçu de l'état de l'équipement et le tient
 régulièrement à jour.
-
 5. Réalisation
 des équipements
 par les
@@ -1964,10 +2114,6 @@ mentionnée au registre foncier.
 
 L’élaboration des plans et la construction des installations sont placées
 sous la surveillance de la commune.
-
-34
-
-701.1
 5
 
 Une fois achevées, les installations d’équipement deviennent de plein
@@ -1981,6 +2127,10 @@ b) Décompte
 Art. 89 1 Le décompte relatif à l’installation d’équipements devra être
 réglé à l’échéance des parts dues par la commune, mais au plus tard
 dans les quinze ans qui suivent la mise en service de l’ouvrage.
+
+37
+
+701.1
 2
 
 Sauf mention contraire dans la convention, les avances consenties par
@@ -2026,9 +2176,6 @@ permis de construire; le montant est versé au fonds communal
 d’équipement dont la dotation doit respecter le principe de la
 couverture des frais effectifs d’équipement, à l’exclusion de l’entretien
 courant.
-35
-
-701.1
 3
 
 b) Part des frais
@@ -2042,6 +2189,10 @@ b) jusqu’aux 80 % des frais effectifs pour les équipements de base à
 caractère collecteur de quartiers;
 c) jusqu’aux 50 % des frais effectifs pour les autres équipements de
 base.
+
+38
+
+701.1
 2
 
 La part des frais incombant aux propriétaires fonciers est, en règle
@@ -2063,7 +2214,6 @@ l’avantage retiré.
 
 Le mode de contribution est fixé par le décret concernant les
 contributions des propriétaires fonciers.
-
 b) Litiges
 
 Art. 93 Les litiges relatifs à l’équipement du terrain à bâtir sont vidés par
@@ -2081,11 +2231,6 @@ Le remembrement parcellaire doit permettre un lotissement rationnel et
 économique ou la rénovation de certains quartiers par la modification des
 parcelles ainsi que par la redistribution de la propriété et des autres
 droits réels qui y sont liés.
-
-36
-
-701.1
-
 2. Introduction
 
 Art. 953) 1 La procédure de remembrement parcellaire est introduite :
@@ -2099,11 +2244,17 @@ bâtir, il peut être procédé par voie :
 a) de remembrement de gré à gré;
 b) de coopérative de remembrement;
 c) de réajustement de limites.
+
+39
+
+701.1
+
 3
 
 Des biens-fonds situés hors de la zone à bâtir peuvent être compris
 dans le remembrement parcellaire lorsque cela est nécessaire à une
 répartition judicieuse.
+
 3. Condition
 préalable
 
@@ -2135,9 +2286,6 @@ principes de la législation en matière d’expropriation; le propriétaire du
 fonds servant est tenu de payer une contribution correspondant à
 l’avantage qu’il retire; en cas de litige, le juge administratif statue.
 
-37
-
-701.1
 3
 
 La libération ou le transfert entre légalement en vigueur dès le
@@ -2150,6 +2298,10 @@ I’expropriation
 Art. 99 La loi sur l’expropriation est applicable en matière d’expropriation
 formelle ou matérielle, pour autant que la présente loi ne contienne pas
 de prescriptions complémentaires ou contraires.
+
+40
+
+701.1
 
 2 Expropriation
 formelle
@@ -2169,9 +2321,7 @@ c) installation publique servant à l’approvisionnement, à l’évacuation,
 aux télécommunications;
 d) voie de communication et place, voie cyclable, chemin piéton et
 chemin de randonnée pédestre le long des cours d’eau;
-7)
-zone industrielle et artisanale.
-e)
+e)7) zone industrielle et artisanale.
 2
 
 La nécessité de maintenir et de construire des logements à loyers
@@ -2202,9 +2352,6 @@ L’indemnité est due par la collectivité qui a décidé les restrictions.
 La collectivité qui a payé l’indemnité a un droit récursoire contre le
 bénéficiaire direct de la restriction ordonnée; celui-ci doit être entendu
 dans la procédure devant le juge compétent en matière d’expropriation.
-38
-
-701.1
 
 b) Installation
 d’équipement
@@ -2214,6 +2361,11 @@ Art. 103
 Le fait qu’un plan spécial prévoie une installation
 d’équipement ne justifie, en règle générale, aucune revendication au titre
 de I’expropriation matérielle.
+
+41
+
+701.1
+
 2
 
 A l’expiration d’un délai de dix ans à compter de la publication du plan,
@@ -2223,6 +2375,7 @@ a) qu’elle acquière la surface affectée à la réalisation du plan ou fasse
 en sorte que l’expropriant I’acquière,
 ou
 b) qu’elle libère cette surface par l’abrogation ou la modification du plan.
+
 c) Restitution
 
 Art. 104 1 Si la restriction à la propriété est supprimée ultérieurement ou
@@ -2247,7 +2400,6 @@ Art. 105 1 L’action en paiement d’une indemnité se prescrit par cinq ans
 
 Les règles du Code des obligations15) concernant l’interruption de la
 prescription sont applicables.
-
 5. Droit de
 préemption
 a) But, notion
@@ -2260,20 +2412,21 @@ l’exige.
 
 Le droit de préemption peut être exercé lorsque I’Etat, ou la commune,
 entend prendre une mesure dans les domaines décrits à l’article 100.
+
 b) Inscription
 
 Art. 107 1 L’autorisation d’inscrire un droit de préemption est donnée par
 le juge administratif sur requête motivée de la commune ou du
 département concerné; le juge statue après avoir entendu le propriétaire
 foncier.
-
-39
-
-701.1
 2
 
 Le propriétaire d’un bien-fonds grevé du droit de préemption dispose,
 dans les 30 jours, d’un droit de recours à la Cour administrative.
+
+42
+
+701.1
 
 3
 
@@ -2296,17 +2449,16 @@ b) soit sa décision d’acquérir aux conditions et prix fixés;
 c) soit son offre d’acquérir aux conditions et prix fixés par lui et, à défaut
 d’acceptation de cette offre, de recourir, si les conditions légales sont
 réunies, à la procédure d’expropriation conformément à l’article 100.
+
 3
 
 A défaut d’option dans le délai indiqué à l’alinéa 2, le titulaire est censé
 avoir renoncé à l’exercice de son droit de préemption.
-
 4
 
 Le propriétaire contre qui un droit de préemption aura été exercé
 dispose d’un droit de réméré; les articles 24 et suivants de la loi sur
 l’expropriation sont réservés.
-
 6. Restrictions
 d’importance
 secondaire
@@ -2324,7 +2476,7 @@ publiques, etc.;
 c) la pose de conduites et canalisations à l’emplacement des futures
 routes avant l’acquisition du terrain.
 
-40
+43
 
 701.1
 
@@ -2334,6 +2486,7 @@ Le propriétaire foncier sera informé en temps utile; on évitera de porter
 inutilement atteinte aux lieux et, dans la mesure du possible, il sera tenu
 compte des demandes justifiées que présenteront les propriétaires
 fonciers quant à l’emplacement et au genre de ces dispositifs.
+
 3
 
 Les dégâts causés aux biens et aux cultures feront l’objet d’un
@@ -2358,7 +2511,7 @@ des dépenses,
 principe
 
 Art. 112 1 Les communes assument les frais de l’aménagement local et
-des tâches qui en découlent (art. 45).
+régional et des tâches qui en découlent (art. 45 et 75a).31)
 2
 
 2. Subventions
@@ -2366,10 +2519,10 @@ cantonales
 
 L’Etat assume les frais de l’aménagement cantonal.
 
-Art. 113 1 Le Canton accorde aux communes :
+Art. 113 1 Le Canton accorde aux communes et aux régions :
 a) des subventions pour les travaux effectués dans le cadre de
-I’aménagement local;
-b) des prêts pour l’équipement technique des terrains à bâtir.
+I’aménagement local et régional;
+b) des prêts pour l’équipement technique des terrains à bâtir.31)
 2
 
 Des subventions peuvent être allouées à des associations et
@@ -2381,7 +2534,7 @@ La fixation des subventions relevant de l’alinéa 1 incombe au
 Département, celle des subventions prévues à l’alinéa 2 au Parlement,
 dans le cadre du budget.
 
-41
+44
 
 701.1
 
@@ -2434,7 +2587,7 @@ f) les mesures d’adaptation des bâtiments et installations aux besoins
 des handicapés;
 g) les constructions et installations particulières;
 
-42
+45
 
 701.1
 h) la détermination, de façon impérative et générale, de notions légales
@@ -2495,7 +2648,7 @@ contradiction avec les prescriptions impératives du droit de rang
 supérieur; le “reste du territoire” défini par les plans de zones
 actuellement en vigueur est assimilé à la zone agricole.
 
-43
+46
 
 701.1
 
@@ -2544,7 +2697,7 @@ dans le plan de zones de la commune sont soumis à la procédure du
 plan spécial (art. 30 et 31) dans les cinq ans à compter de l’entrée en
 vigueur de la présente loi.
 
-44
+47
 
 701.1
 
@@ -2596,7 +2749,7 @@ mesures d’économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, et s
 le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
 2)
 
-45
+48
 
 701.1
 
@@ -2646,9 +2799,17 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 30)
 Abrogé par le ch. V de la modification du 27 mai 2009 du Code de procédure
 administrative, en vigueur depuis le 1er septembre 2009
+31)
+Nouvelle teneur selon le ch. l de la loi du 23 septembre 2009, en vigueur depuis le
+1er janvier 2010
+32)
+Introduit par le ch. l de la loi du 23 septembre 2009, en vigueur depuis le 1er janvier
+2010
+33)
+RSJU 190.11
 13)
 
-46
+49
 
 701.1
 
@@ -2656,114 +2817,133 @@ TABLE DES MATIERES
 Article
 TITRE PREMIER : Droit public en matière de construction
 CHAPITRE PREMIER : Dispositions générales
-1. Obligation................................................................................................................... 1
-2. Conditions générales d'octroi..................................................................................... 2
+1. Obligation ...................................................................................................................1
+2. Conditions générales d'octroi .....................................................................................2
 CHAPITRE II : Prescriptions cantonales en matière de construction
-1. Zones dangereuses ................................................................................................... 3
-2. Equipement technique ............................................................................................... 4
-3. Protection des sites ................................................................................................... 5
+1. Zones dangereuses....................................................................................................3
+2. Equipement technique ................................................................................................4
+3. Protection des sites ....................................................................................................5
 4. Distances
-a) par rapport aux routes publiques ............................................................................... 6
-b) par rapport aux eaux ................................................................................................. 7
-c) autres lois réservées.................................................................................................. 8
-d) limites politiques ........................................................................................................ 9
-5. Ordre des constructions, forme architecturale ......................................................... 10
-6. Aménage- ments extérieurs..................................................................................... 11
-7. Places de stationnement ......................................................................................... 12
-8. Espaces de détente ................................................................................................. 13
-9. Sécurité, hygiène et entretien .................................................................................. 14
-10. Barrières architecturales ........................................................................................ 15
-11. Immissions............................................................................................................. 16
+a) par rapport aux routes publiques................................................................................6
+b) par rapport aux eaux ..................................................................................................7
+c) autres lois réservées ..................................................................................................8
+d) limites politiques .........................................................................................................9
+5. Ordre des constructions, forme architecturale ..........................................................10
+6. Aménage- ments extérieurs......................................................................................11
+7. Places de stationnement ..........................................................................................12
+8. Espaces de détente..................................................................................................13
+9. Sécurité, hygiène et entretien ...................................................................................14
+10. Barrières architecturales.........................................................................................15
+11. Immissions..............................................................................................................16
 CHAPITRE III : Procédure d’octroi du permis de construire
-1. Dépôt de la demande .............................................................................................. 17
-2. Examen de la demande .......................................................................................... 18
-3. Publication; opposition............................................................................................. 19
+1. Dépôt de la demande ...............................................................................................17
+2. Examen de la demande...........................................................................................18
+3. Publication; opposition..............................................................................................19
 4. Droit applicable
-a) Règles ..................................................................................................................... 20
-b) Prescriptions insuffisantes ....................................................................................... 21
-5. Coordination .......................................................................................................... 21a
-6. Décision; opposition................................................................................................. 22
-7. Recours ................................................................................................................... 23
-8. Révocation d’un permis ........................................................................................... 24
+a) Règles ......................................................................................................................20
+b) Prescriptions insuffisantes........................................................................................21
+5. Coordination ...........................................................................................................21a
+6. Décision; opposition .................................................................................................22
+7. Recours ....................................................................................................................23
+8. Révocation d’un permis ............................................................................................24
 9. Dérogations
-a) Principe ................................................................................................................... 25
-b) Compétence ............................................................................................................ 26
-c) Constructions amovibles et petites constructions .................................................... 27
-d) Réserves; mention au registre foncier ..................................................................... 28
+a) Principe ....................................................................................................................25
+b) Compétence .............................................................................................................26
+c) Constructions amovibles et petites constructions .....................................................27
+d) Réserves; mention au registre foncier ......................................................................28
 
-47
+50
 
 701.1
 Article
 10. Exceptions hors de la zone à bâtir
-a) En général ................................................................................................................29
-b) En vertu de l'article 24d, alinéa 1, LAT ...................................................................29a
-c) En vertu de l'article 24d, alinéa 2, LAT ...................................................................29b
+a) En général ............................................................................................................... 29
+b) En vertu de l'article 24d, alinéa 1, LAT .................................................................. 29a
+c) En vertu de l'article 24d, alinéa 2, LAT .................................................................. 29b
 d) Compétence ...........................................................................................................29c
-e) Mention au registre foncier .....................................................................................29d
+e) Mention au registre foncier .................................................................................... 29d
 11. Constructions et installations particulières
-a) Principe ....................................................................................................................30
-b) Définition ..................................................................................................................31
+a) Principe ................................................................................................................... 30
+b) Définition.................................................................................................................. 31
 12. Compensation des charges
-a) Notion .......................................................................................................................32
-b) Procédure.................................................................................................................33
+a) Notion ...................................................................................................................... 32
+b) Procédure ................................................................................................................ 33
 CHAPITRE IV : Police des constructions
-1. Compétence; haute surveillance ..............................................................................34
-2. Tâches......................................................................................................................35
-3. Rétablissement de l’état conforme à la loi ................................................................36
-4. Recours ....................................................................................................................37
-5. Exécution par substitution.........................................................................................38
-6. Ordonnances des autorités cantonales de surveillance ...........................................39
-7. Peines.......................................................................................................................40
+1. Compétence; haute surveillance.............................................................................. 34
+2. Tâches ..................................................................................................................... 35
+3. Rétablissement de l’état conforme à la loi ............................................................... 36
+4. Recours ................................................................................................................... 37
+5. Exécution par substitution........................................................................................ 38
+6. Ordonnances des autorités cantonales de surveillance........................................... 39
+7. Peines...................................................................................................................... 40
 TITRE DEUXIEME : Aménagement du territoire
 CHAPITRE PREMIER : Dispositions générales
-1. But ............................................................................................................................41
-2. Principes...................................................................................................................42
-3. Information et participation .......................................................................................43
-4. Répartition des tâches ..............................................................................................44
+1. But ........................................................................................................................... 41
+2. Principes .................................................................................................................. 42
+3. Information et participation....................................................................................... 43
+4. Répartition des tâches ............................................................................................. 44
 CHAPITRE II : Tâches des communes
 SECTION 1 : Principe
-1. Obligation d’aménager le territoire............................................................................45
-2. Compétences ...........................................................................................................46
-3. Règlement-norme sur les constructions ...................................................................47
+1. Obligation d’aménager le territoire........................................................................... 45
+2. Compétences........................................................................................................... 46
+3. Règlement-norme sur les constructions .................................................................. 47
 SECTION 2 : Définition et contenu de l’aménagement local
-1. Etudes de base et plans directeurs ..........................................................................48
-2. Règlement de construction .......................................................................................49
-3. Plan de zones...........................................................................................................50
-4. Zone à bâtir ..............................................................................................................51
-48
+1. Etudes de base et plans directeurs.......................................................................... 48
+2. Règlement de construction ...................................................................................... 49
+3. Plan de zones .......................................................................................................... 50
+4. Zone à bâtir.............................................................................................................. 51
+51
 
 701.1
 Article
-a) Zone de fermes ....................................................................................................... 52
-b) Zone d’utilité publique.............................................................................................. 53
-c) Zone verte................................................................................................................ 54
-d) Zone de sport et de loisirs ....................................................................................... 55
-e) Zone de maisons de vacances ................................................................................ 56
-5. Zone agricole ........................................................................................................... 57
-5bis. Zone agricole spéciale au sens de l'article16a, alinéa 3, LAT........................... 57a
-6. Zone de hameau.................................................................................................... 57b
-7. Zones à protéger ..................................................................................................... 58
-8. Zones sensibles aux phénomènes naturels............................................................. 59
+a) Zone de fermes ........................................................................................................52
+b) Zone d’utilité publique ..............................................................................................53
+c) Zone verte ................................................................................................................54
+d) Zone de sport et de loisirs ........................................................................................55
+e) Zone de maisons de vacances.................................................................................56
+5. Zone agricole............................................................................................................57
+5bis. Zone agricole spéciale au sens de l'article16a, alinéa 3, LAT............................57a
+6. Zone de hameau ....................................................................................................57b
+7. Zones à protéger ......................................................................................................58
+8. Zones sensibles aux phénomènes naturels..............................................................59
 SECTION 3 : Plan spécial
-1. Définition, portée...................................................................................................... 60
-2 Contenu .................................................................................................................... 61
+1. Définition, portée ......................................................................................................60
+2 Contenu .....................................................................................................................61
 3. Alignements
-a) Types....................................................................................................................... 62
-b) Effets généraux ....................................................................................................... 63
-c) Alignements spéciaux.............................................................................................. 64
-4. Limites de routes ..................................................................................................... 65
-5. Plan spécial obligatoire............................................................................................ 66
-6. Procédure ................................................................................................................ 67
-7. Obligations de la commune ..................................................................................... 68
-8. Inobservation des délais par la commune ............................................................... 69
+a) Types........................................................................................................................62
+b) Effets généraux ........................................................................................................63
+c) Alignements spéciaux...............................................................................................64
+4. Limites de routes ......................................................................................................65
+5. Plan spécial obligatoire.............................................................................................66
+6. Procédure .................................................................................................................67
+7. Obligations de la commune ......................................................................................68
+8. Inobservation des délais par la commune ................................................................69
 SECTION 4 : Procédure d’établissement et d’adoption des plans communaux
-1. Examen préalable.................................................................................................... 70
-2. Dépôt public, opposition .......................................................................................... 71
-3. Adoption .................................................................................................................. 72
-4. Approbation ............................................................................................................. 73
-5. Entrée en vigueur et droit subsidiaire ...................................................................... 74
-6. Zone réservée.......................................................................................................... 75
+1. Examen préalable.....................................................................................................70
+2. Dépôt public, opposition ...........................................................................................71
+3. Adoption ...................................................................................................................72
+4. Approbation ..............................................................................................................73
+5. Entrée en vigueur et droit subsidiaire .......................................................................74
+6. Zone réservée ..........................................................................................................75
+CHAPITRE IIBIS : Tâches de la région
+SECTION 1 : Principes
+1. Tâches ...................................................................................................................75a
+2. Organisation ...........................................................................................................75b
+Plan spécial régional ..................................................................................................75c
+SECTION 2 : Plan directeur régional
+1. Définition ................................................................................................................75d
+
+52
+
+701.1
+Article
+2. Plan directeur régional.................................................................................................
+a) En général ............................................................................................................. 75e
+b) Contenu minimum et autres thèmes....................................................................... 75f
+3. Information et participation, examen préalable ...................................................... 75g
+4. Adoption, approbation............................................................................................ 75h
+5. Effets .......................................................................................................................75i
+6. Modification..............................................................................................................75j
 CHAPITRE Ill : Tâches du Canton
 SECTION 1 : Principe
 1. Tâches ..................................................................................................................... 76
@@ -2772,30 +2952,31 @@ SECTION 2 : Plan directeur cantonal
 1. Conception directrice ............................................................................................... 79
 2. Etudes de base, plans sectoriels ............................................................................. 80
 3. Contenu ................................................................................................................... 81
-49
+4. Procédure, effets ..................................................................................................... 82
+5. Réexamen ............................................................................................................... 83
+TITRE TROISIEME : Equipement, remembrement, expropriation et financement
+CHAPITRE PREMIER : Equipement technique de la zone à bâtir
+1. Equipement .......................................................................................................... 84
+2. Equipement de base, équipement de détail............................................................. 85
+3. Desserte privée........................................................................................................ 86
+4. Réalisation des équipements................................................................................... 87
+4bis. Programme d'équipement ................................................................................. 87a
+4ter. Aperçu de l'état de l'équipement........................................................................ 87b
+5. Réalisation des équipements par les propriétaires
+a) Procédure ................................................................................................................ 88
+b) Décompte ................................................................................................................ 89
+5bis. Mesures du Canton........................................................................................... 89a
+6. Contribution des propriétaires fonciers à I’équipement
+a) Principe ................................................................................................................... 90
+b) Part des frais ........................................................................................................... 91
+7. Contribution des propriétaires fonciers aux ouvrages publics
+a) Principe ................................................................................................................... 92
+b) Litiges ...................................................................................................................... 93
+
+53
 
 701.1
 Article
-4. Procédure, effets ......................................................................................................82
-5. Réexamen ................................................................................................................83
-TITRE TROISIEME : Equipement, remembrement, expropriation et financement
-CHAPITRE PREMIER : Equipement technique de la zone à bâtir
-1. Equipement ..........................................................................................................84
-2. Equipement de base, équipement de détail..............................................................85
-3. Desserte privée ........................................................................................................86
-4. Réalisation des équipements....................................................................................87
-4bis. Programme d'équipement ..................................................................................87a
-4ter. Aperçu de l'état de l'équipement ........................................................................87b
-5. Réalisation des équipements par les propriétaires
-a) Procédure.................................................................................................................88
-b) Décompte .................................................................................................................89
-5bis. Mesures du Canton............................................................................................89a
-6. Contribution des propriétaires fonciers à I’équipement
-a) Principe ....................................................................................................................90
-b) Part des frais ............................................................................................................91
-7. Contribution des propriétaires fonciers aux ouvrages publics
-a) Principe ....................................................................................................................92
-b) Litiges .......................................................................................................................93
 CHAPITRE II : Remembrement parcellaire de terrains à bâtir
 1. Principe.....................................................................................................................94
 2. Introduction...............................................................................................................95
@@ -2813,26 +2994,26 @@ a) Notion ......................................................................
 b) Installation d’équipement........................................................................................103
 c) Restitution...............................................................................................................104
 4. Prescription de l’action en indemnité ......................................................................105
-50
+5. Droit de préemption
+a) But, notion ..............................................................................................................106
+b) Inscription ...............................................................................................................107
+c) Avis, option .............................................................................................................108
+6. Restrictions d’importance secondaire
+a) Principes.................................................................................................................109
+b) Litiges .....................................................................................................................110
+CHAPITRE V : Compensation
+Compensation ............................................................................................................111
+CHAPITRE VI : Financement
+1. Couverture des dépenses, principe ........................................................................112
+2. Subventions cantonales..........................................................................................113
+3. Prestations particulières .........................................................................................114
+TITRE QUATRIEME : Dispositions transitoires et finales
+CHAPITRE PREMIER : Dispositions d’application
+1. Décrets ...................................................................................................................115
+54
 
 701.1
 Article
-5. Droit de préemption
-a) But, notion ............................................................................................................. 106
-b) Inscription .............................................................................................................. 107
-c) Avis, option ............................................................................................................ 108
-6. Restrictions d’importance secondaire
-a) Principes................................................................................................................ 109
-b) Litiges .................................................................................................................... 110
-CHAPITRE V : Compensation
-Compensation............................................................................................................ 111
-CHAPITRE VI : Financement
-1. Couverture des dépenses, principe ....................................................................... 112
-2. Subventions cantonales......................................................................................... 113
-3. Prestations particulières ........................................................................................ 114
-TITRE QUATRIEME : Dispositions transitoires et finales
-CHAPITRE PREMIER : Dispositions d’application
-1. Décrets .................................................................................................................. 115
 2. Ordonnances ......................................................................................................... 116
 CHAPITRE II : Modification et abrogation du droit en vigueur
 1. Modification de la loi portant introduction de la loi fédérale sur le maintien de la
@@ -2848,4 +3029,8 @@ CHAPITRE III : Dispositions transitoires
 CHAPITRE IV : Entrée en vigueur
 Entrée en vigueur ...................................................................................................... 124
 
-51
+55
+
+701.1
+
+56
