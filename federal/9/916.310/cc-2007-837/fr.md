@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordonnance du 14 novembre 2007 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’élevage
 916.310
 
 (OE)
-du 14 novembre 2007 (Etat le 1er janvier 2009)
+du 14 novembre 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 144, al. 2, 146 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -333,8 +333,8 @@ Epreuves de performance
 1 Les épreuves de performance et l’appréciation de la conformation servent à enre-
 
 gistrer et à mettre en relief les performances d’un animal, son état sanitaire et ses
-caractéristiques morphologiques, dans la mesure où ces éléments ont leur importance dans l’évaluation du sujet sur les plans de la sélection, de l’économie
-d’entreprise, de la garde et de l’alimentation.
+caractéristiques morphologiques, dans la mesure où ces éléments ont leur importance dans l’évaluation du sujet sur les plans de la sélection, de l’économie d’entreprise,
+de la garde et de l’alimentation.
 2 Les épreuves de performance prennent en compte les méthodes scientifiques re-
 
 connues au plan international.
@@ -414,9 +414,6 @@ e.
 
 mesures d’assurance de la qualité;
 
-f.
-
-conditions de publication;
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -425,9 +422,14 @@ Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er 
 5
 
 916.310
-g.
 
 Agriculture
+
+f.
+
+conditions de publication;
+
+g.
 
 financement de l’estimation de la valeur d’élevage.
 
@@ -488,6 +490,11 @@ Contributions pour l’élevage bovin
 an.
 2 La contribution s’élève au maximum à:
 
+10
+11
+
+6
+
 a.
 
 10 francs par animal inscrit au herd-book;
@@ -500,9 +507,19 @@ c.
 
 5 francs par échantillon laitier examiné selon la méthode ICAR A4;
 
-d.
+d.11
 
-3,50 francs par échantillon laitier examiné selon la méthode ICAR AT4;
+3.50 francs par échantillon laitier examiné selon la méthode ICAR AT4 ou
+selon la méthode ATM4;
+
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+
+916.310
+
+O sur l’élevage
 
 e.
 
@@ -516,17 +533,6 @@ f.
 
 octroyée pour chaque vache gardée dans une exploitation affiliée au herd-book et par
 période de lactation.
-10
-
-6
-
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5871).
-
-916.310
-
-O sur l’élevage
-
 4 La moitié aux plus de la contribution par échantillon laitier est octroyée pour:
 
 a.
@@ -570,7 +576,7 @@ d.
 
 l’organisation d’élevage reconnue ne réalise pas d’estimation de la valeur
 d’élevage, seule la moitié au maximum de la contribution visée à l’al. 2 peut être
-versée pour chaque poulain identifié et enregistré. 11
+versée pour chaque poulain identifié et enregistré. 12
 
 Art. 8
 
@@ -596,6 +602,24 @@ c.
 épreuves en station, pour le recensement et l’évaluation des données de fertilité et
 d’abattage, pour le typage de marqueurs génétiques, et pour la publication et la
 distribution des résultats zootechniques.
+
+12
+
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+7
+
+916.310
+
+Agriculture
+
+4 Si
+
+l’organisation d’élevage reconnue ne réalise pas d’estimation de la valeur
+d’élevage, seule la moitié au maximum de la contribution visée à l’al. 2 peut être
+versée pour chaque animal inscrit au herd-book. 13
+
 Art. 9
 
 Contributions pour l’élevage ovin (sans brebis laitières)
@@ -605,17 +629,7 @@ Contributions pour l’élevage ovin (sans brebis laitières)
 2 300 000 francs par an.
 2 La contribution s’élève à 25 francs au plus par animal inscrit au herd-book.
 
-11
-
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5871).
-
-7
-
-916.310
 Art. 10
-
-Agriculture
 
 Contributions pour l’élevage caprin et l’élevage de brebis laitières
 
@@ -628,15 +642,29 @@ a.
 
 40 francs par animal inscrit au herd-book;
 
-b.
+b.14
 
-40 francs par contrôle laitier;
+6 francs par échantillon laitier examiné selon la méthode ICAR A4
 
-c.
+c.15 4.50 francs par échantillon laitier examiné selon la méthode ICAR AT4 ou
+selon la méthode ATM4
+d.16 3.20 francs par échantillon laitier examiné selon la méthode ICAR B ou C
+e.17 40 francs par épreuve de performance d’élevage chez les caprins.
+3 La contribution par échantillon laitier prélevé dans le cadre du contrôle laitier est
 
-40 francs par épreuve de performance d’élevage chez les caprins.
+octroyée pour chaque chèvre et chaque brebis laitière en lactation et gardée dans une
+exploitation affiliée au herd-book. 18
+4 La moitié au plus de la contribution par échantillon laitier est octroyée pour:
 
-3 La moitié au plus de la contribution par contrôle laitier est octroyée pour:
+13
+14
+15
+16
+17
+18
+19
+
+8
 
 a.
 
@@ -645,24 +673,33 @@ affiliée au herd-book;
 
 b.
 
-le contrôle laitier interrompu avant le 150e jour de contrôle;
+le contrôle laitier sans examen de la composition du lait. 19
 
-c.
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Introduite par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Introduite par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
 
-le contrôle laitier réalisé par l’éleveur (méthode ICAR B ou C);
+916.310
 
-d.
+O sur l’élevage
 
-le contrôle laitier sans examen de la composition du lait, ou
+5 Aucune contribution n’est octroyée lorsque les deux conditions mentionnées à
 
-e.
+l’al. 4 sont réunies. 20
+6 La moitié au plus de la contribution est octroyée par épreuve de performance
 
-l’épreuve de performance d’élevage incomplète chez les chèvres (poids à la
-naissance et poids à 40 jours).
-
-4 Aucune contribution n’est octroyée lorsque deux au moins des conditions mention-
-
-nées à l’al. 3 sont réunies.
+d’élevage incomplète chez les caprins (poids à la naissance et poids à 40 jours). 21
 Art. 11
 
 Contributions pour l’élevage de camélidés du Nouveau-monde
@@ -671,6 +708,40 @@ Contributions pour l’élevage de camélidés du Nouveau-monde
 
 à 50 000 francs par an.
 2 La contribution s’élève à 18 francs au plus par animal inscrit au herd-book.
+
+Art. 11a22
+
+Elevage d’abeilles mellifères
+
+1 Le montant maximum alloué à l’élevage d’abeilles mellifères s’élève à 250 000
+
+francs par an.
+2 La contribution s’élève au maximum à:
+
+a.
+
+20 francs par animal inscrit au herd-book (reine);
+
+b.
+
+12.50 francs pour l’examen de la pureté de race de la reine;
+
+c.
+
+175 francs par épreuve de performance dans les ruchers de testage selon le
+système de l’échange circulaire à l’aveugle;
+
+d.
+
+25 francs par épreuve de performance dans les ruchers de testage ouverts;
+
+e.
+
+2000 francs par station de fécondation A;
+
+f.
+
+300 francs par station de fécondation B.
 
 Art. 12
 
@@ -687,17 +758,27 @@ Dispositions communes
 une organisation d’élevage reconnue ne sont pas allouées. Font exception les contributions aux organisations d’élevage de races suisses. Lorsque les prestations zootechniques sont fournies par des organisations ou des entreprises sur mandat d’une
 ou de plusieurs organisations d’élevage reconnues, le seuil de 30 000 francs
 s’applique individuellement à chaque organisation d’élevage reconnue.
+20
+21
+22
+
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+
+9
+
+916.310
+
+Agriculture
+
 2 Si les montants maximaux par catégorie animale prévus aux art. 6 à 12 ne suffisent
 
 pas à verser les contributions calculées aux taux maximaux, celles-ci sont réduites
 par l’OFAG. L’OFAG précise les critères de réduction.
-
-8
-
-916.310
-
-O sur l’élevage
-
 3 L’OFAG précise dans une ordonnance les conditions régissant le droit à la contri-
 
 bution.
@@ -705,8 +786,8 @@ bution.
 
 nues communiquent à l’OFAG, avant le 31 octobre de l’année précédant l’exercice
 en question, le nombre estimé d’animaux inscrits au herd-book, d’épreuves de
-performance et de poulains identifiés et enregistrés. 12
-Art. 1413
+performance et de poulains identifiés et enregistrés. 23
+Art. 1424
 
 Demande
 
@@ -728,7 +809,7 @@ race des Franches-Montagnes s’élève à 1 160 000 francs par an.
 
 maximum de 1 160 000 francs par an ne suffit pas, la Fédération suisse d’élevage du
 cheval de la race des Franches-Montagnes réduit proportionnellement la contribution
-par jument suitée. 14
+par jument suitée. 25
 3 Toute jument identifiée, inscrite au herd-book, qui a un poulain enregistré durant
 
 l’exercice en question, donne droit à la contribution si le poulain descend d’un étalon
@@ -736,21 +817,20 @@ figurant au herd-book de la race des Franches-Montagnes. Les animaux gardés à
 l’attache ne donnent pas droit à la contribution.
 4 La date de l’identification du poulain est déterminante pour le droit à la contribu-
 
-tion. 15
+tion. 26
 5 La
 
 Fédération suisse d’élevage du cheval de la race des Franches-Montagnes
-décide du droit aux contributions et verse les contributions sur demande de l’éleveur.
-Elle peut associer au contrôle les cantons ou les organisations désignées par les
-cantons; le contrôle est ensuite effectué conformément à l’ordonnance du
-14 novembre 2007 sur la coordination des inspections16.17
+décide, sur demande, du droit aux contributions et verse les contributions directement à l’éleveur ou au syndicat d’élevage chevalin auquel celui-ci est affilié. Le
+syndicat d’élevage chevalin doit transférer les contributions à l’éleveur dans un délai
+de 30 jours ouvrables. La fédération d’élevage peut associer au contrôle les cantons
 
-12
-13
-14
-15
-16
-17
+23
+24
+25
+26
+
+10
 
 Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
@@ -760,28 +840,25 @@ Nouvelle teneur de la phrase selon le ch. I de l'O du 12 nov. 2008, en vigueur d
 janv. 2009 (RO 2008 5871).
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-RS 910.15
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5871).
-
-9
 
 916.310
 
-Agriculture
+O sur l’élevage
 
+ou les organisations désignées par les cantons; le contrôle est ensuite effectué
+conformément à l’ordonnance du 14 novembre 2007 sur la coordination des inspections27.28
 6 La
 
 Fédération suisse d’élevage du cheval de la race des Franches-Montagnes
 communique à l’OFAG, au plus tard le 31 octobre de l’année précédant l’exercice en
-question, le nombre estimé de juments donnant droit à des contributions. 18
+question, le nombre estimé de juments donnant droit à des contributions. 29
 
 7 L’OFAG fixe, dans une ordonnance, le délai dans lequel les demandes de contribu-
 
-tions doivent être adressées. 19
+tions doivent être adressées. 30
 Art. 16
 
-Contributions à des projets de préservation des races suisses
+Contributions pour la préservation des races suisses31
 
 1 Le
 
@@ -797,33 +874,18 @@ qui a son origine en Suisse; ou
 
 b.
 
-qui est attestée par un herd-book tenu en Suisse depuis au moins 1949. 20
+qui est attestée par un herd-book tenu en Suisse depuis au moins 1949. 32
 
 3 Sur demande, des contributions peuvent être versées pour une durée limitée aux
 
 organisations d’élevage reconnues et aux organisations reconnues qui mettent sur
-pied des projets de préservation des races suisses. 21
-4 Sont notamment soutenues les mesures de préservation suivantes:
+pied des projets de préservation des races suisses. 33
+4 Les
 
-a.
-
-inventaire des races suisses;
-
-b.
-
-monitoring;
-
-c.
-
-gestion du herd-book;
-
-d.
-
-création de banques de semence et d’embryons;
-
-e.
-
-programmes de sauvegarde in situ et ex situ et études scientifiques.
+organisations d’élevage reconnues et les organisations reconnues peuvent
+recevoir des contributions pour le stockage à long terme de matériel d’échantillon
+congelé d’origine animale (matériel cryogéné). L’office conclut l’accord y relatif
+avec les organisations. 34
 
 Section 5
 
@@ -831,28 +893,38 @@ Contributions aux projets de recherche
 
 Art. 17
 Le montant maximum alloué pour les projets de recherche sur les ressources zoogénétiques est de 100 000 francs par an.
+27
+28
+29
+30
+31
+32
+33
+34
 
-18
-19
-20
-21
-
-10
-
+RS 910.15
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6365).
+
+11
 
 916.310
 
-O sur l’élevage
-
 Chapitre 2
+
+Agriculture
 
 Haras fédéral
 
@@ -893,7 +965,7 @@ Franches-Montagnes.
 3 Pour ses services et ses débours, le haras prélève des émoluments conformément à
 
 l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de
-l’agriculture22.
+l’agriculture35.
 
 Chapitre 3
 Mise dans le commerce d’animaux d’élevage, de leur semence,
@@ -907,15 +979,15 @@ Exigence de certificats d’ascendance et d’élevage
 Les animaux d’élevage des espèces bovine, porcine, ovine, caprine et équine, de
 même que leur semence, ovules non fécondés ou embryons, doivent être accompagnés d’un certificat d’ascendance et d’élevage lorsqu’ils sont mis dans le commerce.
 
-22
+35
+
+12
 
 RS 910.11
 
-11
-
 916.310
 
-Agriculture
+O sur l’élevage
 
 Art. 20
 
@@ -992,9 +1064,6 @@ Certificats d’ascendance et de performance pour la semence ou
 les ovules d’animaux reproducteurs
 
 Le certificat d’ascendance et de performance comporte les indications suivantes:
-
-12
-
 a.
 
 indications selon l’art. 20, mises à jour, concernant le donneur de semence
@@ -1006,11 +1075,12 @@ informations sur la désignation de la semence et des ovules, éventuellement
 aussi du récipient, sur le nombre de doses ou de paillettes, la date du prélèvement, les nom et adresse du centre d’insémination ou de transfert
 d’embryons et sur l’acheteur.
 
+13
+
 916.310
-
-O sur l’élevage
-
 Art. 22
+
+Agriculture
 
 Certificat d’ascendance et d’élevage pour les embryons d’animaux
 reproducteurs
@@ -1025,9 +1095,8 @@ la donneuse d’embryon;
 
 b.
 
-informations sur la désignation des produits, la date de l’insémination, la
-date du prélèvement ainsi que les nom et adresse du centre d’insémination
-ou de transfert d’embryons et de l’acheteur.
+informations sur la désignation des produits, la date de l’insémination, la date du prélèvement ainsi que les nom et adresse du centre d’insémination ou
+de transfert d’embryons et de l’acheteur.
 
 2 Lorsque plusieurs embryons se trouvent dans un même récipient, le certificat le
 
@@ -1070,11 +1139,11 @@ du fur et à mesure).
 2 Le contingent tarifaire partiel des animaux de l’espèce bovine est attribué par
 
 adjudication.
-13
+14
 
 916.310
 
-Agriculture
+O sur l’élevage
 
 3 Ont droit aux parts de contingent tarifaire de semence de taureaux les centres
 
@@ -1140,11 +1209,11 @@ de la période contingentaire, 30 % au cours du premier semestre de ladite péri
 du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
 preuves à l’appui.
 
-14
+15
 
 916.310
 
-O sur l’élevage
+Agriculture
 
 Chapitre 4
 
@@ -1159,7 +1228,7 @@ Contributions à l’exportation
 espèces dont l’ascendance est attestée et l’exportation d’animaux de rente de l’espèce
 bovine peuvent donner droit à des contributions jusqu’au 31 décembre 2009. Les
 demandes de contributions doivent être adressées au plus tard d’ici le 10 janvier
-2010. 23
+2010. 36
 2 Le Département fédéral de l’économie (département) fixe périodiquement le mon-
 
 tant maximum des contributions, compte tenu de la situation régnant sur le marché
@@ -1182,9 +1251,9 @@ l’exportation.
 2 Elles vérifient le droit aux contributions et en fixent le montant, généralement à
 
 l’occasion d’un marché public, sur la base des critères définis par l’OFAG.
-3 Les contributions sont versées à l’exportateur après que l’animal a passé la fron-
+3 Les contributions sont versées à l’exportateur après que l’animal a passé la frontiè-
 
-tière, et l’éleveur en est informé.
+re, et l’éleveur en est informé.
 4 L’OFAG peut accorder une avance aux organisations d’élevage.
 5 Pour couvrir leurs dépenses, les organisations d’élevage peuvent prélever une taxe
 
@@ -1193,22 +1262,22 @@ par animal exporté; son montant doit être approuvé par le département.
 
 par sondages à la frontière.
 
-23
+36
+
+16
 
 Phrase introduite par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
-15
-
 916.310
 
-Agriculture
+O sur l’élevage
 
 Chapitre 5
 
 Dispositions finales
 
-Art. 3124
+Art. 3137
 
 Exécution
 
@@ -1225,7 +1294,7 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur l’élevage25 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’élevage38 est abrogée.
 Art. 34
 
 Disposition transitoire concernant les organisations
@@ -1233,16 +1302,7 @@ d’élevage reconnues
 
 La reconnaissance à titre d’organisation d’élevage en vertu de l’ancien droit vaut
 jusqu’au 31 décembre 2009.
-Art. 35
-
-Disposition transitoire concernant l’élevage bovin
-
-1 Des contributions peuvent être octroyées en 2008 pour des échantillons laitiers de
-
-lactations non décomptées en 2007.
-2 Aucune contribution n’est versée pour les échantillons prélevés en 2008 compris
-
-dans des lactations déjà décomptées en 2007.
+Art. 3539
 Art. 36
 
 Entrée en vigueur
@@ -1250,11 +1310,20 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2008, sous réserve de l’al. 2.
 2 L’art. 13, al. 1, entre en vigueur le 1er janvier 2009.
 
-24
-25
-
-16
+37
+38
+39
 
 Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 [RO 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 ch. III 4861]
+Abrogé par le ch. I de l'O du 18 nov. 2009, avec effet au 1er janv. 2010
+(RO 2009 6365).
+
+17
+
+916.310
+
+18
+
+Agriculture
