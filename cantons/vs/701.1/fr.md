@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Gesetz zur Ausführung des Bundesgesetzes über die Raumplanung"
 lang: "fr"
-version: "1999-06-01"
-source: "https://www.lexfind.ch/tolv/98189/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/98191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "pdf"
 ---
@@ -13,9 +13,10 @@ format: "pdf"
 -1-
 
 Loi
-concernant l'application de la loi fédérale
-sur l'aménagement du territoire
+concernant l'application de la loi fédérale sur
+l'aménagement du territoire
 du 23 janvier 1987
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur l'aménagement du territoire (LAT) du 22 juin 1979;
@@ -502,7 +503,7 @@ Art. 343
 Enquête publique
 1
 Les règlements et les plans d'affectation des zones, accompagnés, le cas
-échéant, de la décision d'examen préalable du Conseil d'Etat, sont déposés publiquement pendant 30 jours. La mise à l'enquête est portée à la connais-sance
+échéant, de la décision d'examen préalable du Conseil d'Etat, sont déposés publiquement pendant 30 jours. La mise à l'enquête est portée à la connaissance
 du public par insertion dans le Bulletin officiel et par affichage au pilier communal.
 2
 Ont qualité pour former opposition, les personnes touchées par les mesures
@@ -516,7 +517,7 @@ dans la procédure, sauf si des modifications éventuelles sont apportées ulté
 faite dans la publication.
 4
 En cas de modification partielle des plans d'affectation de zones et du règlement des constructions, ainsi que pour les plans d'affectation spéciaux, les
-délais d'enquête publique et d'opposition sont réduits à dix jours.
+délais d'enquête publique et d'opposition sont réduits à 20 jours.4
 
 701.1
 - 11 Art. 35
@@ -649,38 +650,37 @@ Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
 Intitulé et modifications
 
+Publication
+
 L concernant l’application de la loi fédérale
-sur l’aménagement du territoire du 23 jan vier 1987
+sur l’aménagement du territoire du 23 jan - RO/VS 1988, 1
+vier 1987
 1
 L sur les subventions du 13 novembre 1995: n.:
 art. 10bis
+RO/VS 1996, 54
 2
 L sur les constructions du 8 février 1996: a.:
 art. 41-43
+RO/VS 1996, 82
 3
 modification du 1er décembre 1998: n. art. 3a,
 10a; n.t. art. 1, 2, 4-8, 10-15, 17, 18, 22, 27,
 31-34, 36-38.
+RO/VS 1999, 19
+4
+modification du 12 novembre 2009 : n.t. art. 34
+BO No 1/2010
+al. 4
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
-
-Publication
 
 Entrée
 en
 vigueur
-
-RO/VS 1988, 1
-
 1.1.1989
 
-RO/VS 1996, 54
-
 1.5.1996
-
-RO/VS 1996, 82
-
 1.1.1997
 
-BO No 5/1999
-
 1.6.1999
+1.1.2010
