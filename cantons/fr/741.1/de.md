@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20422/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -63,9 +63,9 @@ eidgenössische und kantonale Gesetzgebung geregelt.
 A. Planung
 Art. 4
 Kantonales Strassennetz
-Das kantonale Strassennetz wird im Rahmen der Grundlagen, der
-Sachpläne, der Planungsziele und des kantonalen Richtplanes im Sinne der
-Artikel 16 bis 19 des Raumplanungs- und Baugesetzes (RPBG) geplant.
+Das kantonale Strassennetz wird im Rahmen der Grundlagen, des
+kantonalen Planungsprogramms und des kantonalen Richtplans im Sinne
+der Artikel 13–16 des Raumplanungs- und Baugesetzes (RPBG) geplant.
 2 Der Staatsrat legt auf der Grundlage dieser Planung periodisch das
 Arbeitsprogramm für den Bau und Ausbau der Kantonsstrassen fest.
 1
@@ -74,11 +74,11 @@ Art. 5
 
 Gemeindestrassennetz
 
-1 Das Gemeindestrassennetz wird im Rahmen des Verkehrsrichtplanes für
+1 Das Gemeindestrassennetz wird im Rahmen des Gemeinderichtplanes für
 
-das gesamte Gemeindegebiet geplant (Art.44 RPBG).
+das gesamte Gemeindegebiet geplant (Art.41 RPBG).
 Für die Planung des regionalen Gemeindestrassennetzes sind die
-Bestimmungen der Artikel 28 ff. RPBG anwendbar.
+Bestimmungen der Artikel 23 ff. RPBG anwendbar.
 3 Die Planung des Strassennetzes nach den Absätzen 1 und 2 muss mit
 jener des kantonalen Strassennetzes übereinstimmen.
 2
@@ -213,7 +213,7 @@ Art. 13a 5. Öffentliche Flurwege, andere Strassen und Wege
 in der Bauzone unterstehen den Bestimmungen der Kapitel IV bis VII
 dieses Gesetzes. Sie werden als Teil der Groberschliessung für das gesamte
 Gemeindegebiet, gegebenenfalls der Feinerschliessung, nach den Artikeln
-87 ff. RPBG behandelt.
+94 ff. RPBG behandelt.
 2 Die öffentlichen Flurwege und die anderen öffentlichen Gemeindewege
 ausserhalb der Bauzone, die Reitwege, die unabhängigen Radwege, die
 öffentlichen Fusswege, die Wanderwege, welche ebenfalls zur
@@ -538,9 +538,9 @@ Genehmigungsverfahren
 Für die Genehmigung, die Änderung und die Aufhebung der
 Baugrenzenpläne und der Pläne des Ausführungsprojekts gelten
 sinngemäss:
-a) Artikel 26 RPBG, wenn es sich um Kantonsstrassen handelt;
-b) die Artikel 79–82 RPBG, wenn es sich um Gemeindestrassen oder um
-städtebauliche Objekte an der Kantonsstrasse handelt.
+a) Artikel 22 RPBG, wenn es sich um Kantonsstrassen handelt;
+b) die Artikel 83 bis 89 RPBG, wenn es sich um Gemeindestrassen oder
+um städtebauliche Objekte an der Kantonsstrasse handelt.
 Art. 38
 …
 
@@ -736,12 +736,12 @@ Art. 54
 Trottoirs und andere Schutzanlagen, Beiträge
 
 Art. 54a Radwege und Radstreifen
-1 Das Projekt für den Bau, die Instandstellung und die Korrektion von
-Kantonsstrassen umfasst auch den Bau von Radwegen und Radstreifen,
-wenn diese einem von der kantonalen Planung anerkannten Bedürfnis
-entsprechen; ausgenommen sind jedoch die Strassenabschnitte, auf denen
-der Bau von Radwegen und -streifen aufgrund der örtlichen Gegebenheiten
-technisch zu schwierig oder übermässig teuer wäre .
+1 Der Bau von Radwegen und -streifen ist im Rahmen des Baus, der
+Instandstellung oder der Korrektion einer Kantonsstrasse obligatorisch;
+ausgenommen sind jedoch die Strassenabschnitte, auf denen der Bau von
+Radwegen und -streifen aufgrund der örtlichen Gegebenheiten technisch
+zu schwierig oder zu teuer wäre. In diesen Fällen ist eine Ersatzlösung in
+Betracht zu ziehen.
 2 Der Bau von Radwegen, die nicht an eine Strasse angrenzen, ist Sache
 der Gemeinden. Der Staat beteiligt sich daran bis zum Betrag, der für einen
 Ausbau entlang einer Kantonsstrasse hätte bezahlt werden müssen.
@@ -817,8 +817,8 @@ Art. 72
 Grundsatz
 1 Der Bau einer Privatstrasse, selbst wenn sie keine Last für die
 Gemeinschaft mit sich bringt, bedarf der Baubewilligung, die vom
-Oberamtmann gemäss dem Raumplanungs- und Baugesetz und dessen
-Ausführungsreglement erteilt wird.
+Oberamtmann gemäss dem RPBG und dessen Ausführungsreglement
+erteilt wird.
 2 Die Privatstrassen müssen entsprechend ihrer Bestimmung und ihrer
 Bedeutung gebaut und ausgebaut werden.
 3 Die Bestimmungen des Gemeindereglementes und des ZGB bleiben
@@ -1511,10 +1511,10 @@ Art. 119
 
 Nichtentsprechende bestehende Häuser / Abweichungen für
 Neubauten
-1 Die Bestimmungen der Artikel 54 und 55 des Raumplanungs- und
-Baugesetzes sind sinngemäss anwendbar auf vorschriftswidrige Gebäude
-und auf Abweichungen für Neubauten in der Bauverbotszone, welche
-durch Baugrenzen oder durch Abstandsvorschriften bestimmt worden ist.
+1 Die Bestimmungen der Artikel 69, 70, 148 und 149 des Raumplanungsund Baugesetzes sind sinngemäss anwendbar auf vorschriftswidrige
+Gebäude und auf Abweichungen für Neubauten in der Bauverbotszone,
+welche durch Baugrenzen oder durch Abstandsvorschriften bestimmt
+worden ist.
 2 Die Bewilligung und die Abweichung werden von der Direktion gewährt,
 wenn es sich um Kantonsstrassen, und vom Gemeinderat, wenn es sich um
 Gemeindestrassen, öffentliche Flurwege oder Privatstrassen im
@@ -1760,3 +1760,9 @@ sein Inkrafttreten fest. 1)
 1) Datum des Inkrafttretens: 15. April 1968 (StRB 2.4.1968).
 
 38
+
+Strassengesetz
+
+741.1
+
+39
