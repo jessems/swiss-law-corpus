@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Ordinanza del 4 aprile 2007 sul trattamento dei dati personali nell'Amministrazione federale delle dogane (Ordinanza sul trattamento dei dati nell'AFD)"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20090301-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nell’Amministrazione federale delle dogane
 631.061
 
 (Ordinanza sul trattamento dei dati nell’AFD)1
-del 4 aprile 2007 (Stato 1° marzo 2009)
+del 4 aprile 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3 e 112 capoverso 5 della legge del 18 marzo 20051
@@ -445,8 +445,7 @@ indirizzo delle imprese interessate;
 verbali di contestazione.
 
 3. Competenza e organizzazione
-L’Ufficio centrale per il controllo dei metalli preziosi gestisce il sistema
-d’informazione.
+L’Ufficio centrale per il controllo dei metalli preziosi gestisce il sistema d’informazione.
 4. Accesso e trattamento
 I collaboratori competenti dell’Ufficio centrale per il controllo dei metalli preziosi e
 della sezione Esercizio degli uffici doganali di controllo hanno accesso ai dati e
@@ -582,7 +581,8 @@ Sezioni inquirenti delle direzioni di circondario e dei centri cantonali di cont
 
 3.
 
-I collaboratori competenti della sezione Operazioni del Comando Cgcf hanno accesso ai dati.
+I collaboratori competenti della sezione Operazioni del Comando Cgcf
+hanno accesso ai dati.
 
 RS 641.81
 RS 641.811
@@ -656,7 +656,8 @@ merito a veicoli e cose nonché dati sulla fattispecie);
 
 b.
 
-notifiche relative a confische al confine (dati personali e indirizzo di persone, immagini del viso, descrizione delle persone, indicazioni in merito a veicoli e cose nonché dati sulla fattispecie);
+notifiche relative a confische al confine (dati personali e indirizzo di persone, immagini del viso, descrizione delle persone, indicazioni in merito a
+veicoli e cose nonché dati sulla fattispecie);
 
 c.
 
@@ -854,7 +855,8 @@ ai singoli casi.
 Il sistema d’informazione può contenere le seguenti indicazioni:
 1.
 
-dati personali e indirizzi di persone fisiche, che sono oggetto di controlli delle persone nell’ambito dell’esecuzione dei disposti federali di natura non
+dati personali e indirizzi di persone fisiche, che sono oggetto di controlli
+delle persone nell’ambito dell’esecuzione dei disposti federali di natura non
 doganale e della lotta alla criminalità;
 
 2.
@@ -1472,22 +1474,21 @@ RS 631.01
 
 Ordinamento generale
 
-Allegato A 22
+Allegato A 2243
 
-Elenco degli importatori di tabacchi manufatti e carta
-da sigarette per la rivendita
-(art. 13–15 della LF del 21 mar. 196943 sull’imposizione del tabacco)
-
+Elenco degli importatori di tabacco greggio e
+tabacchi manufatti
+(art. 13–15 della LF del 21 mar. 196944 sull’imposizione del tabacco)
 1. Scopo
-Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a
-e g LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
+Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
+LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
 tabacco.
 2. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
 
-dati personali e indirizzo degli importatori di tabacchi manufatti e carta da
-sigarette;
+dati personali e indirizzo degli importatori di tabacco greggio e tabacchi
+manufatti;
 
 2.
 
@@ -1506,6 +1507,7 @@ La sezione Imposizione del tabacco e della birra gestisce il sistema d’informa
 4. Accesso e trattamento
 
 43
+44
 
 30
 
@@ -1518,6 +1520,8 @@ della DGD hanno accesso ai dati e possono trattarli.
 
 I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 
+Nuovo testo giusta l’art. 44 n. 1 lett. a dell’O del 14 ott. 2009 sull’imposizione del
+tabacco, in vigore dal 1°gen. 2010 (RS 641.311).
 RS 641.31
 
 631.061
@@ -1529,7 +1533,7 @@ Allegato A 23
 Elenco delle persone che importano materiale greggio in libera
 pratica (tabacco e succedanei del tabacco) o commerciano in tale
 ambito
-(art. 13–15 della LF del 21 mar. 196944 sull’imposizione del tabacco)
+(art. 13–15 della LF del 21 mar. 196945 sull’imposizione del tabacco)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a
@@ -1558,7 +1562,7 @@ La sezione Imposizione del tabacco e della birra della DGD gestisce il sistema
 d’informazione.
 4. Accesso e trattamento
 
-44
+45
 
 1.
 
@@ -1577,20 +1581,19 @@ RS 641.31
 
 Ordinamento generale
 
-Allegato A 24
+Allegato A 2446
 
-Elenco dei produttori di tabacchi manufatti e carta da sigarette
-(art. 13–15 della LF del 21 mar. 196945 sull’imposizione del tabacco)
-
+Elenco dei produttori di tabacchi manufatti
+(art. 13–15 della LF del 21 mar. 196947 sull’imposizione del tabacco)
 1. Scopo
-Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a
-e g LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
+Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
+LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
 tabacco.
 2. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
 
-dati personali e indirizzo del produttore di tabacchi manufatti o carta da sigarette;
+dati personali e indirizzo del produttore di tabacchi manufatti;
 
 2.
 
@@ -1609,7 +1612,8 @@ La sezione Imposizione del tabacco e della birra della DGD gestisce il sistema
 d’informazione.
 4. Accesso e trattamento
 
-45
+46
+47
 
 32
 
@@ -1622,6 +1626,116 @@ della DGD hanno accesso ai dati e possono trattarli.
 
 I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 
+Nuovo testo giusta l’art. 44 n. 1 lett. a dell’O del 14 ott. 2009 sull’imposizione del
+tabacco, in vigore dal 1°gen. 2010 (RS 641.311).
+RS 641.31
+
+631.061
+
+Ordinanza sul trattamento dei dati AFD
+
+Allegato A 24a48
+
+Elenco dei gestori di depositi fiscali autorizzati
+(art. 13–15 della LF del 21 mar. 196949 sull’imposizione del tabacco)
+1. Scopo
+Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
+LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
+tabacco.
+2. Contenuto
+Il sistema d’informazione può contenere i seguenti dati:
+1.
+
+dati personali e indirizzo del gestore di un deposito fiscale autorizzato;
+
+2.
+
+campo d’attività;
+
+3.
+
+numero di revers;
+
+4.
+
+dilazione di pagamento.
+
+3. Competenza e organizzazione
+La sezione Imposizione del tabacco e della birra della DGD gestisce il sistema
+d’informazione.
+4. Accesso e trattamento
+
+48
+49
+
+1.
+
+I collaboratori competenti della sezione Imposizione del tabacco e della birra
+della DGD hanno accesso ai dati e possono trattarli.
+
+2.
+
+I collaboratori dell’AFD hanno accesso ai dati via Intranet.
+
+Introdotto dall’art. 44 n. 1 lett. b dell’O del 14 ott. 2009 sull’imposizione del tabacco,
+in vigore dal 1°gen. 2010 (RS 641.311).
+RS 641.31
+
+33
+
+631.061
+
+Ordinamento generale
+
+Allegato A 24b50
+
+Elenco dei depositanti di tabacchi manufatti in
+depositi franchi doganali
+(art. 16 della LF del 21 mar. 196951 sull’imposizione del tabacco)
+1. Scopo
+Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
+LD, alla registrazione dei titolari di revers e al controllo dell’imposizione del
+tabacco.
+2. Contenuto
+Il sistema d’informazione può contenere i seguenti dati:
+1.
+
+dati personali e indirizzo del depositante di tabacchi manufatti in un deposito
+franco doganale;
+
+2.
+
+capo d’attività;
+
+3.
+
+numero di revers;
+
+4.
+
+dilazione di pagamento.
+
+3. Competenza e organizzazione
+La sezione Imposizione del tabacco e della birra della DGD gestisce il sistema
+d’informazione.
+4. Accesso e trattamento
+
+50
+51
+
+34
+
+1.
+
+I collaboratori competenti della sezione Imposizione del tabacco e della birra
+della DGD hanno accesso ai dati e possono trattarli.
+
+2.
+
+I collaboratori dell’AFD hanno accesso ai dati via Intranet.
+
+Introdotto dall’art. 44 n. 1 lett. b dell’O del 14 ott. 2009 sull’imposizione del tabacco,
+in vigore dal 1°gen. 2010 (RS 641.311).
 RS 641.31
 
 Ordinanza sul trattamento dei dati AFD
@@ -1630,7 +1744,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 25
 
 Elenco dei produttori professionali di birra
-(art. 44–47 del DCF del 27 nov. 193446 esecutivo del DCF del 4 ago. 1934 concernente
+(art. 44–47 del DCF del 27 nov. 193452 esecutivo del DCF del 4 ago. 1934 concernente
 un’imposta federale sulle bevande)
 
 1. Scopo
@@ -1654,13 +1768,13 @@ d’informazione.
 I collaboratori competenti della sezione Imposizione del tabacco e della birra della
 DGD hanno accesso ai dati e possono trattarli.
 
-46
+52
 
 [CS 6 283; RU 1974 1955, 2007 1469 allegato 4 n. 27. RU 2007 2909 art. 23 n. 1].
 Con l’entrata in vigore della LF del 6 ott. 2006 sull’imposizione della birra
 (RS 641.111) il 1° lug. 2007, occorre fare riferimento all’art. 15 di tale LF.
 
-33
+35
 
 631.061
 
@@ -1669,7 +1783,7 @@ Ordinamento generale
 Allegato A 26
 
 Titolari di autorizzazioni per la procedura di riporto
-(art. 82 e 83 della L del 2 set. 199947 sull’IVA, LIVA)
+(art. 82 e 83 della L del 2 set. 199953 sull’IVA, LIVA)
 
 1. Scopo
 Il sistema d’informazione consente, ai sensi dell’articolo 110 capoverso 2 lettere a
@@ -1699,9 +1813,9 @@ inizio e fine della validità dell’autorizzazione.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-47
+53
 
-34
+36
 
 1.
 
@@ -1722,7 +1836,7 @@ Allegato A 27
 Titolari svizzeri di autorizzazioni che allestiscono
 volontariamente il rendiconto per l’Amministrazione federale
 delle contribuzioni (dichiarazione di adesione)
-(art. 82 LIVA48)
+(art. 82 LIVA54)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -1751,7 +1865,7 @@ inizio e fine del rendiconto volontario.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-48
+54
 
 1.
 
@@ -1764,7 +1878,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 
 RS 641.20
 
-35
+37
 
 631.061
 
@@ -1775,7 +1889,7 @@ Allegato A 28
 Fornitori esteri che allestiscono il rendiconto per
 l’Amministrazione federale delle contribuzioni
 (dichiarazione di adesione)
-(art. 82 LIVA49)
+(art. 82 LIVA55)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -1804,9 +1918,9 @@ inizio e fine del rendiconto volontario.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-49
+55
 
-36
+38
 
 1.
 
@@ -1829,7 +1943,7 @@ all’imposta in Svizzera le forniture a partire da depositi franchi
 doganali o depositi doganali aperti (DDA)
 (rendiconto da parte di fornitori a partire da depositi franchi
 doganali o DDA)
-(art. 82 LIVA50)
+(art. 82 LIVA56)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -1859,7 +1973,7 @@ inizio e fine dell’assoggettamento volontario all’imposta.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-50
+56
 
 1.
 
@@ -1872,7 +1986,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 
 RS 641.20
 
-37
+39
 
 631.061
 
@@ -1882,7 +1996,7 @@ Allegato A 30
 
 Titolari di autorizzazioni per l’importazione in esenzione da
 imposta di aeromobili e parti di aeromobili
-(art. 74 cpv. 1 n. 10 e 82 LIVA51)
+(art. 74 cpv. 1 n. 10 e 82 LIVA57)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -1910,9 +2024,9 @@ inizio e fine dell’importazione in esenzione da imposta.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-51
+57
 
-38
+40
 
 1.
 
@@ -1932,7 +2046,7 @@ Allegato A 31
 
 Verifica del valore in occasione dell’imposizione doganale di
 aeromobili (valore degli aeromobili imposti)
-(art. 76 cpv. 1 lett. a e 82 LIVA 52)
+(art. 76 cpv. 1 lett. a e 82 LIVA 58)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -1970,7 +2084,7 @@ valore dell’aeromobile.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-52
+58
 
 1.
 
@@ -1983,7 +2097,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 
 RS 641.20
 
-39
+41
 
 631.061
 
@@ -1993,7 +2107,7 @@ Allegato A 32
 
 Accordi relativi ai valori medi di forniture di software dall’estero
 (valori medi dei software)
-(art. 76 cpv. 1 lett. b e 82 LIVA 53)
+(art. 76 cpv. 1 lett. b e 82 LIVA 59)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -2022,9 +2136,9 @@ inizio e fine dell’accordo.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-53
+59
 
-40
+42
 
 1.
 
@@ -2045,7 +2159,7 @@ Allegato A 33
 Riscossione dell’imposta sulla controprestazione per l’impiego
 di beni importati e imposti sulla base del regime dell’ammissione
 temporanea
-(art. 76 cpv. 1 lett. g e 82 LIVA 54)
+(art. 76 cpv. 1 lett. g e 82 LIVA 60)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -2083,11 +2197,11 @@ La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informa
 I collaboratori competenti della sezione Imposta sul valore aggiunto della DGD
 hanno accesso ai dati e possono trattarli.
 
-54
+60
 
 RS 641.20
 
-41
+43
 
 631.061
 
@@ -2096,7 +2210,7 @@ Ordinamento generale
 Allegato A 34
 
 Imprese estere con cifra d’affari imponibile in Svizzera
-(art. 54 cpv. 5 LIVA55)
+(art. 54 cpv. 5 LIVA61)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera g LD,
@@ -2123,9 +2237,9 @@ ufficio doganale che ha effettuato la notifica e data della notifica.
 La sezione Imposta sul valore aggiunto della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-55
+61
 
-42
+44
 
 1.
 
@@ -2145,7 +2259,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 35
 
 Inchieste preliminari e analisi speciale dell’AFD
-(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 197456 sul diritto
+(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 197462 sul diritto
 penale amministrativo)
 
 1. Scopo
@@ -2187,7 +2301,7 @@ delle regioni guardie di confine possono gestire propri sistemi d’informazione
 4. Accesso e trattamento
 1.
 
-56
+62
 
 I collaboratori competenti della divisione Cause penali della DGD e della
 sezione Operazioni del Comando Cgcf hanno accesso:
@@ -2198,7 +2312,7 @@ guardie di confine.
 
 RS 313.0
 
-43
+45
 
 631.061
 
@@ -2222,7 +2336,7 @@ dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
 
-44
+46
 
 631.061
 
@@ -2231,7 +2345,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 36
 
 Documentazione tariffale TADOC II
-(art. 7 e 20 LD in combinato disposto con la L del 9 ott. 198657 sulla tariffa delle dogane)
+(art. 7 e 20 LD in combinato disposto con la L del 9 ott. 198663 sulla tariffa delle dogane)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -2282,7 +2396,7 @@ risultati dei controlli a posteriori.
 La divisione Tariffa doganale della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-57
+63
 
 1.
 
@@ -2299,7 +2413,7 @@ I collaboratori competenti degli uffici doganali hanno accesso ai dati.
 
 RS 632.10
 
-45
+47
 
 631.061
 
@@ -2308,7 +2422,7 @@ Ordinamento generale
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-46
+48
 
 631.061
 
@@ -2317,10 +2431,10 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 37
 
 Esportatori autorizzati
-(O del 28 mag. 199758 sull’approntamento delle prove d’origine; accordi secondo l’all. 1 all’O
-del 27 giu. 199559 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui esistono
+(O del 28 mag. 199764 sull’approntamento delle prove d’origine; accordi secondo l’all. 1 all’O
+del 27 giu. 199565 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio [escluse l’AELS e la CE]; accordi secondo l’art. 1 dell’O dell’8 mar.
-200260 sul libero scambio)
+200266 sul libero scambio)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -2351,9 +2465,9 @@ d’origine.
 La sezione Origine e tessili della DGD gestisce il sistema d’informazione.
 4. Accesso e trattamento
 
-58
-59
-60
+64
+65
+66
 
 1.
 
@@ -2370,7 +2484,7 @@ RS 632.319
 n. II 8 4659, 2007 1469 allegato 4 n. 22 2273 3417. RU 2008 3519 art. 7]. Vedi ora l’O
 del 18 giu. 2008 sul libero scambio 1 (RS 632.421.0).
 
-47
+49
 
 631.061
 
@@ -2379,8 +2493,8 @@ Ordinamento generale
 Allegato A 38
 
 Banca dati relativa all’imposta sugli oli minerali
-(art. 20 e 31 della LF del 21 giu. 199661 sull’imposizione degli oli minerali; art. 36–45 e 80–83
-dell’O del 20 nov. 199662 sull’imposizione degli oli minerali)
+(art. 20 e 31 della LF del 21 giu. 199667 sull’imposizione degli oli minerali; art. 36–45 e 80–83
+dell’O del 20 nov. 199668 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b, e
@@ -2417,7 +2531,8 @@ DGD hanno accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori competenti del Segretariato di direzione e dell’Ispettorato della DGD hanno accesso ai dati.
+I collaboratori competenti del Segretariato di direzione e dell’Ispettorato
+della DGD hanno accesso ai dati.
 
 3.
 
@@ -2431,10 +2546,10 @@ pubblicati in Internet.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-61
-62
+67
+68
 
-48
+50
 
 RS 641.61
 RS 641.611
@@ -2446,8 +2561,8 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 39
 
 Impegni particolari relativi all’imposta sugli oli minerali
-(art. 14 della LF del 21 giu. 199663 sull’imposizione degli oli minerali; art. 20–25 dell’O del
-20 nov. 199664 sull’imposizione degli oli minerali)
+(art. 14 della LF del 21 giu. 199669 sull’imposizione degli oli minerali; art. 20–25 dell’O del
+20 nov. 199670 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -2491,13 +2606,13 @@ I collaboratori dell’AFD hanno accesso, via Intranet, ai dati dei numeri
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-63
-64
+69
+70
 
 RS 641.61
 RS 641.611
 
-49
+51
 
 631.061
 
@@ -2506,8 +2621,8 @@ Ordinamento generale
 Allegato A 40
 
 Impegni circa l’uso relativi all’imposta sugli oli minerali
-(art. 14 della LF del 21 giu. 199665 sull’imposizione degli oli minerali; art. 20–25 dell’O del
-20 nov. 199666 sull’imposizione degli oli minerali)
+(art. 14 della LF del 21 giu. 199671 sull’imposizione degli oli minerali; art. 20–25 dell’O del
+20 nov. 199672 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -2550,10 +2665,10 @@ I collaboratori dell’AFD hanno accesso, via Intranet, ai dati dei numeri 2.1�
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-65
-66
+71
+72
 
-50
+52
 
 RS 641.61
 RS 641.611
@@ -2565,8 +2680,8 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 41
 
 Controlli aziendali
-(art. 6 della LF del 21 giu. 199667 sull’imposizione degli oli minerali; art. 4–7 dell’O del
-20 nov. 199668 sull’imposizione degli oli minerali)
+(art. 6 della LF del 21 giu. 199673 sull’imposizione degli oli minerali; art. 4–7 dell’O del
+20 nov. 199674 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b, e
@@ -2613,13 +2728,13 @@ I controllori aziendali hanno accesso ai dati e possono trattarli.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-67
-68
+73
+74
 
 RS 641.61
 RS 641.611
 
-51
+53
 
 631.061
 
@@ -2629,8 +2744,8 @@ Allegato A 42
 
 Controllo della colorazione e della marcatura dell’olio da
 riscaldamento extra leggero
-(art. 6 e 15 della LF del 21 giu. 199669 sull’imposizione degli oli minerali; art. 4–7 e 90 dell’O
-del 20 nov. 199670 sull’imposizione degli oli minerali)
+(art. 6 e 15 della LF del 21 giu. 199675 sull’imposizione degli oli minerali; art. 4–7 e 90 dell’O
+del 20 nov. 199676 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b, e
@@ -2672,10 +2787,10 @@ I controllori aziendali hanno accesso ai dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-69
-70
+75
+76
 
-52
+54
 
 RS 641.61
 RS 641.611
@@ -2687,10 +2802,10 @@ Allegato A 43
 
 Controllo del tenore di zolfo nell’olio da riscaldamento extra
 leggero, nella benzina e nell’olio diesel
-(art. 6 e 15 della LF del 21 giu. 199671 sull’imposizione degli oli minerali; art. 4–7 dell’O del
-20 nov. 199672 sull’imposizione degli oli minerali; O del 12 nov. 199773 relativa alla tassa
+(art. 6 e 15 della LF del 21 giu. 199677 sull’imposizione degli oli minerali; art. 4–7 dell’O del
+20 nov. 199678 sull’imposizione degli oli minerali; O del 12 nov. 199779 relativa alla tassa
 d’incentivazione sull’olio da riscaldamento «extra leggero» con un tenore di zolfo superiore
-allo 0,1 per cento; O del 15 ott. 200374 concernente la tassa d’incentivazione sulla benzina e
+allo 0,1 per cento; O del 15 ott. 200380 concernente la tassa d’incentivazione sulla benzina e
 sull’olio diesel con un tenore di zolfo superiore allo 0,001 per cento)
 
 1. Scopo
@@ -2737,17 +2852,17 @@ I controllori aziendali hanno accesso ai dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-71
-72
-73
-74
+77
+78
+79
+80
 
 RS 641.61
 RS 641.611
 RS 814.019
 RS 814.020
 
-53
+55
 
 631.061
 
@@ -2756,8 +2871,8 @@ Ordinamento generale
 Allegato A 44
 
 Controlli del carburante
-(art. 6 della LF del 21 giu. 199675 sull’imposizione degli oli minerali; art. 4–7 dell’O del
-20 nov. 199676 sull’imposizione degli oli minerali)
+(art. 6 della LF del 21 giu. 199681 sull’imposizione degli oli minerali; art. 4–7 dell’O del
+20 nov. 199682 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b, e
@@ -2799,10 +2914,10 @@ I controllori aziendali hanno accesso ai dati e possono trattarli.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-75
-76
+81
+82
 
-54
+56
 
 RS 641.61
 RS 641.611
@@ -2814,8 +2929,8 @@ Ordinanza sul trattamento dei dati AFD
 Allegato A 45
 
 Restituzioni dell’imposta sui carburanti
-(art. 17 cpv. 3 e 18 della LF del 21 giu. 199677 sull’imposizione degli oli minerali; art. 49–66
-dell’O del 20 nov. 199678 sull’imposizione degli oli minerali; O del DFF del 28 nov. 199679
+(art. 17 cpv. 3 e 18 della LF del 21 giu. 199683 sull’imposizione degli oli minerali; art. 49–66
+dell’O del 20 nov. 199684 sull’imposizione degli oli minerali; O del DFF del 28 nov. 199685
 sulle agevolazioni fiscali e l’interesse di mora per l’imposta sugli oli minerali)
 
 1. Scopo
@@ -2863,27 +2978,27 @@ I controllori aziendali hanno accesso ai dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-77
-78
-79
+83
+84
+85
 
 RS 641.61
 RS 641.611
 RS 641.612
 
-55
+57
 
 631.061
 
 Ordinamento generale
 
-Allegato A 45a80
+Allegato A 45a86
 
 Prova del bilancio ecologico globale positivo e delle condizioni di
 produzione socialmente accettabili per carburanti provenienti da
 materie prime rinnovabili
-(art. 12b cpv. 2 lett. b della LF del 21 giu. 199681 sull’imposizione degli oli minerali; art. 19c e
-19d dell’O del 20 nov. 199682 sull’imposizione degli oli minerali)
+(art. 12b cpv. 2 lett. b della LF del 21 giu. 199687 sull’imposizione degli oli minerali; art. 19c e
+19d dell’O del 20 nov. 199688 sull’imposizione degli oli minerali)
 
 1. Scopo
 Il sistema d’informazione serve alla gestione delle prove del bilancio ecologico
@@ -2928,11 +3043,11 @@ secondo controllo.
 3. Competenza e organizzazione
 La sezione Imposta sugli oli minerali della DGD gestisce il sistema d’informazione.
 
-80
-81
-82
+86
+87
+88
 
-56
+58
 
 Introdotto dal n. III 2 dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
 RS 641.61
@@ -2960,7 +3075,7 @@ I collaboratori dell’AFD hanno accesso, via Intranet, ai dati dei numeri 2.1�
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-57
+59
 
 631.061
 
@@ -2970,8 +3085,8 @@ Allegato A 46
 
 Schedario dei richiedenti nell’ambito dei contributi
 all’esportazione e del traffico di perfezionamento
-(art. 12 LD in combinato disposto con la LF del 13 dic. 197483 su l’importazione e
-l’esportazione dei prodotti agricoli trasformati e l’O del 22 dic. 200484 sui contributi
+(art. 12 LD in combinato disposto con la LF del 13 dic. 197489 su l’importazione e
+l’esportazione dei prodotti agricoli trasformati e l’O del 22 dic. 200490 sui contributi
 all’esportazione)
 
 1. Scopo
@@ -2995,10 +3110,10 @@ La sezione Agevolazioni doganali, contributi all’esportazione e traffico di pe
 I collaboratori competenti della sezione Agevolazioni doganali, contributi all’esportazione e traffico di perfezionamento della DGD hanno accesso ai dati e possono
 trattarli.
 
-83
-84
+89
+90
 
-58
+60
 
 RS 631.111.72
 RS 632.111.723
@@ -3010,7 +3125,7 @@ Allegato A 47
 
 Impegni d’impiego per agevolazioni doganali in base allo scopo
 d’impiego
-(art. 14 LD; art. 51 OD85)
+(art. 14 LD; art. 51 OD91)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -3055,11 +3170,106 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-85
+91
 
 RS 631.01
 
-59
+61
+
+631.061
+
+Ordinamento generale
+
+Allegato A 4892
+
+Operatori economici autorizzati
+(«Authorised Economic Operators», AEO)
+(art. 2 cpv. 2 LD in esecuzione dell’art. 11 e dell’allegato II dell’Accordo del 25 giugno 200993
+tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei controlli
+e delle formalità nei trasporti di merci e le misure doganali di sicurezza; art. 112a–112q OD94)
+
+1. Scopo
+Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
+LD, a controllare se a una persona è stata concessa la qualifica di AEO.
+2. Contenuto
+Il sistema d’informazione può contenere i seguenti dati:
+1.
+
+il numero di identificazione dell’AEO (Trader Identification Number, TIN),
+in un formato compatibile con la normativa comunitaria sulla registrazione e
+sull’identificazione degli operatori economici (Economic Operators Registration and Identification Number, EORI);
+
+2.
+
+il nome e l’indirizzo dell’AEO;
+
+3.
+
+il numero del documento con cui è stata concessa la qualifica di AEO;
+
+4.
+
+la situazione attuale relativa alla qualifica (vigente, sospesa, revocata);
+
+5.
+
+i periodi in cui la qualifica ha subito modifiche;
+
+6.
+
+la data della decisione e della sua notifica;
+
+7.
+
+la data in cui la decisione passa in giudicato;
+
+8.
+
+l’autorità che ha emanato la decisione;
+
+9.
+
+i dati relativi ai punti 1–5, 7 e 8 degli operatori economici autorizzati
+all’interno della Comunità europea;
+
+10. i dati forniti all’Amministrazione delle dogane dal richiedente ai fini dell’esame della domanda;
+11. i dati necessari all’Amministrazione delle dogane ai fini dell’analisi dei
+rischi o della gestione della qualifica di AEO.
+3. Competenza e organizzazione
+La DGD e le direzioni di circondario gestiscono il sistema d’informazione.
+
+92
+93
+94
+
+62
+
+Introdotto dal n. III dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6233).
+RS 0.631.242.05, non ancora pubblicato.
+RS 631.01
+
+Ordinanza sul trattamento dei dati AFD
+
+631.061
+
+4. Accesso e trattamento
+1.
+
+I collaboratori competenti della DGD, delle direzioni di circondario e degli
+uffici doganali hanno accesso ai dati e possono trattarli.
+
+2.
+
+In Internet possono essere pubblicati:
+a. il nome e l’indirizzo dell’AEO (n. 2 punto 2);
+b. la data in cui la decisione passa in giudicato (n. 2 punto 7);
+c. l’autorità che ha emanato la decisione (n. 2 punto 8).
+
+5. Scambio di dati con la Comunità europea
+L’AFD e la Commissione europea si scambiano regolarmente i dati di cui al
+numero 2 punti 1–5, 7 e 8.
+
+63
 
 631.061
 
@@ -3069,7 +3279,7 @@ Allegato B 1
 
 Permessi per varcare il confine fuori dei punti di passaggio
 autorizzati
-(art. 22 LD; art. 6 dell’O del 6 mar. 200086 sul traffico pesante)
+(art. 22 LD; art. 6 dell’O del 6 mar. 200095 sul traffico pesante)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e g
@@ -3099,9 +3309,9 @@ Le sezioni Esercizio delle direzioni di circondario e gli uffici doganali posson
 gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-86
+95
 
-60
+64
 
 1.
 
@@ -3128,8 +3338,8 @@ Ordinanza sul trattamento dei dati AFD
 Allegato B 2
 
 Imposizione doganale di veicoli
-(art. 14–24 della LF del 21 giu. 199687 sull’imposizione degli autoveicoli; art. 21–31 LD;
-art. 14–18 OD88)
+(art. 14–24 della LF del 21 giu. 199696 sull’imposizione degli autoveicoli; art. 21–31 LD;
+art. 14–18 OD97)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -3169,8 +3379,8 @@ sistema d’informazione. I dati summenzionati possono essere suddivisi in singo
 sistemi d’informazione.
 4. Accesso e trattamento
 
-87
-88
+96
+97
 
 1.
 
@@ -3184,7 +3394,7 @@ I collaboratori competenti degli uffici doganali del circondario hanno accesso a
 RS 641.51
 RS 631.01
 
-61
+65
 
 631.061
 
@@ -3193,10 +3403,10 @@ Ordinamento generale
 Allegato B 3
 
 Traffico di confine e di transito
-(Conv. del 5 feb. 195889 tra la Svizzera e la Germania sul traffico di confine e di transito;
-Conv. del 30 apr. 194790 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
-31 gen. 193891 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
-limitrofe; Conv. del 2 lug. 195392 tra la Svizzera e l’Italia per il traffico di frontiera ed il
+(Conv. del 5 feb. 195898 tra la Svizzera e la Germania sul traffico di confine e di transito;
+Conv. del 30 apr. 194799 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
+31 gen. 1938100 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
+limitrofe; Conv. del 2 lug. 1953101 tra la Svizzera e l’Italia per il traffico di frontiera ed il
 pascolo)
 
 1. Scopo
@@ -3225,12 +3435,12 @@ Le sezioni Tariffa e regimi doganali delle direzioni di circondario (direzione d
 dogane di Ginevra: sezione Esercizio) possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-89
-90
-91
-92
+98
+99
+100
+101
 
-62
+66
 
 1.
 
@@ -3279,7 +3489,7 @@ gestire il sistema d’informazione.
 I collaboratori competenti della sezione Tariffa e regimi doganali hanno accesso ai
 dati e possono trattarli.
 
-63
+67
 
 631.061
 
@@ -3288,10 +3498,10 @@ Ordinamento generale
 Allegato B 5
 
 Traffico rurale di confine
-(Conv. del 5 feb. 195893 tra la Svizzera e la Germania sul traffico di confine e di transito;
-Conv. del 30 apr. 194794 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
-31 gen. 193895 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
-limitrofe; Conv. del 2 lug. 195396 tra la Svizzera e l’Italia per il traffico di frontiera ed il
+(Conv. del 5 feb. 1958102 tra la Svizzera e la Germania sul traffico di confine e di transito;
+Conv. del 30 apr. 1947103 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
+31 gen. 1938104 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
+limitrofe; Conv. del 2 lug. 1953105 tra la Svizzera e l’Italia per il traffico di frontiera ed il
 pascolo)
 
 1. Scopo
@@ -3317,12 +3527,12 @@ Le sezioni Tariffa e regimi doganali delle direzioni di circondario (direzione d
 dogane di Ginevra: sezione Esercizio) possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-93
-94
-95
-96
+102
+103
+104
+105
 
-64
+68
 
 1.
 
@@ -3344,10 +3554,10 @@ Ordinanza sul trattamento dei dati AFD
 Allegato B 6
 
 Controlli posticipati dell’origine
-(O del 28 mag. 199797 sull’approntamento delle prove d’origine; accordi secondo l’all. 1 all’O
-del 27 giu. 199598 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio [escluse l’AELS e la CE]; accordi secondo l’art. 1 dell’O dell’8 mar.
-200299 sul libero scambio)
+(O del 28 mag. 1997106 sull’approntamento delle prove d’origine; accordi secondo l’all. 1
+all’O del 27 giu. 1995107 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui
+esistono accordi di libero scambio [escluse l’AELS e la CE]; accordi secondo l’art. 1 dell’O
+dell’8 mar. 2002108 sul libero scambio)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e d
@@ -3385,9 +3595,9 @@ annotazione relativa al disbrigo.
 Le sezioni Tariffa e regimi doganali delle direzioni di circondario e gli uffici doganali possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-97
-98
-99
+106
+107
+108
 
 1.
 
@@ -3407,7 +3617,7 @@ RS 632.319
 n. II 8 4659, 2007 1469 allegato 4 n. 22 2273 3417. RU 2008 3519 art. 7]. Vedi ora l’O
 del 18 giu. 2008 sul libero scambio 1 (RS 632.421.0).
 
-65
+69
 
 631.061
 
@@ -3417,7 +3627,7 @@ Allegato B 7
 
 Elenco delle inchieste penali condotte dalle Sezioni inquirenti
 delle direzioni di circondario
-(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 1974100 sul diritto
+(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 1974109 sul diritto
 penale amministrativo)
 
 1. Scopo
@@ -3475,9 +3685,9 @@ dati.
 
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
-100
+109
 
-66
+70
 
 RS 313.0
 
@@ -3488,8 +3698,8 @@ Allegato B 8
 
 Importazione di prodotti delle zone franche dell’Alta Savoia e
 del Paese di Gex
-(Lodo del 1° dic. 1933101 concernente l’importazione in Svizzera dei prodotti delle zone
-franche dell’Alta Savoia e del Paese di Gex; art. 6 del R del 1° dic. 1933102 concernente le
+(Lodo del 1° dic. 1933110 concernente l’importazione in Svizzera dei prodotti delle zone
+franche dell’Alta Savoia e del Paese di Gex; art. 6 del R del 1° dic. 1933111 concernente le
 importazioni in Svizzera dei prodotti delle zone franche)
 
 1. Scopo
@@ -3519,8 +3729,8 @@ La sezione Esercizio della direzione delle dogane di Ginevra può gestire il sis
 d’informazione.
 4. Accesso e trattamento
 
-101
-102
+110
+111
 
 1.
 
@@ -3533,7 +3743,7 @@ I collaboratori competenti degli uffici doganali del circondario hanno accesso a
 RS 0.631.256.934.952
 RS 0.631.256.934.953
 
-67
+71
 
 631.061
 
@@ -3543,7 +3753,7 @@ Allegato C 1
 
 Reporting, analisi dei rischi e statistica a livello di ufficio
 doganale
-(art. 21–31 LD; art. 75–83 OD103)
+(art. 21–31 LD; art. 75–83 OD112)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a–c
@@ -3579,9 +3789,9 @@ eventuali provvedimenti adottati.
 Ogni ufficio doganale può gestire un sistema d’informazione. Esso può anche ripartire i dati raccolti in tre sistemi d’informazione (reporting, analisi dei rischi e statistica).
 4. Accesso e trattamento
 
-103
+112
 
-68
+72
 
 1.
 
@@ -3601,7 +3811,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato C 2
 
 Sistemi informatici degli impianti a raggi X
-(art. 21–-31 LD; art. 75–83 OD104)
+(art. 21–-31 LD; art. 75–83 OD113)
 
 1. Scopo
 I sistemi d’informazione servono, ai sensi dell’articolo 110 capoverso 2 lettere a–c
@@ -3638,7 +3848,7 @@ indicazioni relative all’importazione e all’esportazione di merci a rischio.
 I collaboratori competenti degli uffici doganali gestiscono i sistemi d’informazione.
 4. Accesso e trattamento
 
-104
+113
 
 1.
 
@@ -3651,7 +3861,7 @@ dati e possono trattarli.
 
 RS 631.01
 
-69
+73
 
 631.061
 
@@ -3660,7 +3870,7 @@ Ordinamento generale
 Allegato C 3
 
 Certificati d’ammissione per libretti TIR
-(Conv. doganale del 14 nov. 1975105 concernente il trasporto internazionale di merci con
+(Conv. doganale del 14 nov. 1975114 concernente il trasporto internazionale di merci con
 libretti TIR, Convenzione TIR)
 
 1. Scopo
@@ -3700,9 +3910,9 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione.
 I collaboratori competenti degli uffici doganali hanno accesso ai dati e possono
 trattarli.
 
-105
+114
 
-70
+74
 
 RS 0.631.252.512
 
@@ -3713,7 +3923,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato C 4
 
 Dichiarazioni doganali presso gli aerodromi
-(art. 151 OD106)
+(art. 151 OD115)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e f
@@ -3749,11 +3959,11 @@ superiori e dei relativi comandi delle regioni guardie di confine hanno accesso 
 5. Termine di custodia
 Le liste dei passeggeri vengono distrutte dopo 72 ore (art. 151 cpv. 4 OD).
 
-106
+115
 
 RS 631.01
 
-71
+75
 
 631.061
 
@@ -3762,7 +3972,7 @@ Ordinamento generale
 Allegato C 5
 
 Valutazione dei piani di volo presso gli aerodromi
-(art. 151 OD107)
+(art. 151 OD116)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e f
@@ -3782,9 +3992,9 @@ rilevamenti relativi ai controlli e ai loro risultati.
 L’ufficio doganale competente può gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-107
+116
 
-72
+76
 
 1.
 
@@ -3803,7 +4013,7 @@ Allegato C 6
 
 Controllo degli aeromobili svizzeri ed esteri stazionati presso
 aerodromi svizzeri
-(art. 138–144 OD108)
+(art. 138–144 OD117)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -3814,7 +4024,8 @@ all’accertamento di eventuali irregolarità e infrazioni alla legislazione dog
 
 2.
 
-all’accertamento dell’eventuale messa in pericolo dei tributi dovuti all’importazione;
+all’accertamento dell’eventuale messa in pericolo dei tributi dovuti
+all’importazione;
 
 3.
 
@@ -3835,7 +4046,7 @@ Gli uffici doganali competenti per i singoli aerodromi possono gestire un sistem
 d’informazione.
 4. Accesso e trattamento
 
-108
+117
 
 1.
 
@@ -3848,7 +4059,7 @@ I collaboratori competenti delle Sezioni inquirenti delle direzioni di circondar
 
 RS 631.01
 
-73
+77
 
 631.061
 
@@ -3858,12 +4069,12 @@ Allegato C 7
 
 Autorizzazione per varcare il confine fuori dei posti autorizzati
 oppure fuori degli orari d’apertura degli uffici doganali
-(art. 6 dell’Acc. del 21 mag. 1970109 tra il Consiglio federale svizzero e il Governo della
+(art. 6 dell’Acc. del 21 mag. 1970118 tra il Consiglio federale svizzero e il Governo della
 Repubblica federale di Germania concernente il passaggio delle persone nel piccolo traffico
-di confine; art. 2 dell’Acc. del 13 giu. 1973110 tra la Confederazione Svizzera e la Repubblica
+di confine; art. 2 dell’Acc. del 13 giu. 1973119 tra la Confederazione Svizzera e la Repubblica
 Austriaca concernente il passaggio delle persone nel piccolo traffico di confine; art. 2 dell’Acc.
-del 1° ago. 1946111 tra la Svizzera e la Francia concernente il traffico di confine; art. 1 della
-Conv. tra la Svizzera e l’Italia del 2 lug. 1953112 per il traffico di frontiera ed il pascolo)
+del 1° ago. 1946120 tra la Svizzera e la Francia concernente il traffico di confine; art. 1 della
+Conv. tra la Svizzera e l’Italia del 2 lug. 1953121 per il traffico di frontiera ed il pascolo)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -3900,12 +4111,12 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione. Se opport
 sistema è gestito dalla direzione di circondario gerarchicamente superiore.
 4. Accesso e trattamento
 
-109
-110
-111
-112
+118
+119
+120
+121
 
-74
+78
 
 1.
 
@@ -3928,7 +4139,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato C 8
 
 Elenco delle masserizie di trasloco
-(art. 14 OD113)
+(art. 14 OD122)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -3953,11 +4164,11 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione.
 I collaboratori competenti degli uffici doganali hanno accesso ai dati e possono
 trattarli.
 
-113
+122
 
 RS 631.01
 
-75
+79
 
 631.061
 
@@ -3966,7 +4177,7 @@ Ordinamento generale
 Allegato C 9
 
 Perquisizione personale e perquisizione di veicoli
-(art. 36, 100 e 102 LD; art. 222 e 225 OD114)
+(art. 36, 100 e 102 LD; art. 222 e 225 OD123)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e h
@@ -4009,9 +4220,9 @@ guardie di confine hanno accesso ai dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
 
-114
+123
 
-76
+80
 
 RS 631.01
 
@@ -4021,7 +4232,7 @@ Ordinanza sul trattamento dei dati AFD
 Allegato C 10
 
 Protezione delle specie
-(art. 95 LD in combinato disposto con gli art. 3, 17 e 18 dell’O del 19 ago. 1981115 sulla
+(art. 95 LD in combinato disposto con gli art. 3, 17 e 18 dell’O del 19 ago. 1981124 sulla
 conservazione delle specie)
 
 1. Scopo
@@ -4053,7 +4264,7 @@ eventuale annotazione relativa alla consegna all’Ufficio federale di veterinar
 Gli uffici doganali di Zurigo-Aeroporto, Ginevra-Aeroporto e Basilea-MulhouseAeroporto possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-115
+124
 
 1.
 
@@ -4069,7 +4280,7 @@ allegato 3 n. 11, 1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1,
 n. II 33, 2007 1469 allegato 4 n. 8. AS 2007 2661 Art. 42]. Vedi ora l’O del 18 apr. 2007
 (RS 453).
 
-77
+81
 
 631.061
 
@@ -4078,7 +4289,7 @@ Ordinamento generale
 Allegato C 11
 
 Elenco degli indirizzi TTPCP
-(art. 5 della L del 19 dic. 1997116 sul traffico pesante)
+(art. 5 della L del 19 dic. 1997125 sul traffico pesante)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -4099,9 +4310,9 @@ dati personali e indirizzo professionale della persona di contatto.
 Tutti gli uffici doganali possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-116
+125
 
-78
+82
 
 1.
 
@@ -4121,7 +4332,7 @@ Allegato C 12
 Riscossione dell’imposta sulla controprestazione per l’impiego
 di beni importati per esposizioni e congressi e imposti sulla base
 del regime doganale dell’ammissione temporanea
-(art. 76 cpv. 1 lett. g e 82 LIVA117)
+(art. 76 cpv. 1 lett. g e 82 LIVA126)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -4143,7 +4354,8 @@ importo dell’imposta dovuto;
 
 4.
 
-numero della decisione d’imposizione per i beni imposti sulla base del regime doganale di ammissione temporanea o numero del libretto ATA;
+numero della decisione d’imposizione per i beni imposti sulla base del
+regime doganale di ammissione temporanea o numero del libretto ATA;
 
 5.
 
@@ -4160,14 +4372,14 @@ sistema d’informazione.
 4. Accesso e trattamento
 I collaboratori competenti dei rispettivi uffici doganali hanno accesso ai dati e possono trattarli.
 
-117
+126
 
 RS 641.20
 
-79
+83
 
 631.061
 
-80
+84
 
 Ordinamento generale
