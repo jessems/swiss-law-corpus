@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c3cef5e4-19d2-4267-9c01-f5f4ad8eea28/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8974c0b0-6e91-4f8c-bef3-d8f7c66a7deb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "portal-html"
 ---
@@ -81,13 +81,28 @@ décrète
 
 <sup>1</sup> Les RP établissent chaque année le bilan technique de leurs opérations, ainsi qu'un rapport détaillé sur celles-ci, leur situation financière et la nature de leurs placements.
 
-<sup>2</sup> L'excédent ressortant du bilan technique, après alimentation des réserves nécessaires, est versé à un fonds de compensation.
+<sup>2</sup> Un expert technique est chargé de contrôler le bilan technique annuel. Il établit un rapport qu'il adresse au Conseil d'Etat.
 
 <sup>3</sup> En cas de découvert du bilan technique, l'article 12, lettre g) s'applique. Le montant nécessaire est d'abord prélevé sur le fonds de compensation. En cas d'insuffisance du fonds, l'Etat supporte l'intérêt du découvert à un taux supérieur de ¼ % au taux technique.
 
 <sup>4</sup> En contrepartie du risque assumé selon l'alinéa 3 ci-dessus, les RP versent à l'Etat une contribution annuelle correspondant à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la réserve effective au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après consultation des RP.
 
-###### Art. 12 Organisation et contrôle[^4]
+###### Art. 11a Mesures[^4]
+
+<sup>1</sup> En cas de découvert du bilan technique :
+
+- a. Les RP informent sans délai le Conseil d'Etat de la situation, proposent les mesures à prendre, et les échéances dans lesquelles elles seront prises.
+- b. Le Conseil d'Etat demande aux RP de prendre les mesures nécessaires pour résorber le découvert dans un délai approprié.
+- c. Le Conseil d'Etat instaure un suivi particulier tant que le découvert perdure.
+- d. L'expert technique établit un rapport spécifique sur l'efficacité des mesures proposées.
+
+###### Art. 11b Garantie de l'Etat[^5]
+
+<sup>1</sup> Si l'expert technique constate que les RP ne peuvent faire face durablement à leurs engagements et que les intérêts des assurés paraissent menacés, l'Etat supporte l'intérêt du découvert à un taux supérieur de ¼ % au taux technique.
+
+<sup>2</sup> En contrepartie du risque assumé selon l'alinéa 1er ci-dessus, les RP versent à l'Etat une contribution annuelle correspondant à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la réserve effective au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après consultation des RP.
+
+###### Art. 12 Organisation et contrôle[^6]
 
 <sup>1</sup> Le Conseil d'Etat :
 
@@ -97,9 +112,9 @@ décrète
 - d. approuve les traités de réassurance conclus par les RP ;
 - e. approuve la convention de collaboration mentionnée à l'article 8, alinéa 3 ;
 - f. autorise les RP à se charger de la gérance d'institutions de pensions ou d'assurances au sens de l'article 9 ;
-- g. met les RP en demeure, si leur situation financière se détériore et que les intérêts des assurés paraissent menacés, de prendre les mesures nécessaires.
+- g. désigne, sur préavis du conseil d'administration, l'expert technique chargé de contrôler le bilan technique, d'établir le rapport spécifique prévu à l'article11a, lettre d et de procéder à l'analyse prévue à l'article11b, alinéa1. Cet expert doit être agréé au sens de la LPP[^7] .
 
-###### Art. 13 Conseil d'administration[^5]
+###### Art. 13 Conseil d'administration[^8]
 
 <sup>1</sup> Les RP sont administrées par un conseil d'administration composé d'un président et de six membres nommés par le Conseil d'Etat pour quatre ans et rééligibles.
 
@@ -109,7 +124,7 @@ décrète
 
 ###### Art. 14 Compétences du Conseil d'administration
 
-<sup>1</sup> Le conseil d'administration définit la politique générale des RP et prend les mesures nécessaires à l'accomplissement du but défini par la loi. Ses compétences sont fixées par règlement édicté par le Conseil d'Etat[^6] . Elles sont notamment les suivantes:
+<sup>1</sup> Le conseil d'administration définit la politique générale des RP et prend les mesures nécessaires à l'accomplissement du but défini par la loi. Ses compétences sont fixées par règlement édicté par le Conseil d'Etat[^9] . Elles sont notamment les suivantes:
 
 - a. soumettre au Conseil d'Etat des propositions pour l'engagement du directeur général et, le cas échéant, sa révocation;
 - b. fixer le traitement des membres de la direction et des employés ayant la signature sociale;
@@ -123,11 +138,11 @@ décrète
 
 ###### Art. 15 Incessibilité et insaisissabilité des prestations
 
-<sup>1</sup> Sous réserve des possibilités offertes par la LPP[^2] et ses ordonnances d'application[^7] , les prestations des RP sont incessibles et insaisissables pour le montant provenant des versements effectués par des tiers, ainsi que dans les limites prévues par la loi fédérale sur la poursuite pour dettes et la faillite[^8] .
+<sup>1</sup> Sous réserve des possibilités offertes par la LPP[^2] et ses ordonnances d'application[^10] , les prestations des RP sont incessibles et insaisissables pour le montant provenant des versements effectués par des tiers, ainsi que dans les limites prévues par la loi fédérale sur la poursuite pour dettes et la faillite[^11] .
 
 ###### Art. 16 Restitution des prestations
 
-<sup>1</sup> Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO[^9] .
+<sup>1</sup> Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO[^12] .
 
 <sup>2</sup> Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
 
@@ -143,23 +158,23 @@ décrète
 
 ###### Art. 19 Droit supplétif
 
-<sup>1</sup> La loi fédérale sur le contrat d'assurance (LCA)[^10] et le Code fédéral des obligations (CO)[^9] sont applicables à titre de droit cantonal supplétif pour tout ce qui n'est pas prévu par la présente loi ou son règlement d'exécution[^6] , par les conditions générales, la police d'assurance ou ses avenants.
+<sup>1</sup> La loi fédérale sur le contrat d'assurance (LCA)[^13] et le Code fédéral des obligations (CO)[^12] sont applicables à titre de droit cantonal supplétif pour tout ce qui n'est pas prévu par la présente loi ou son règlement d'exécution[^9] , par les conditions générales, la police d'assurance ou ses avenants.
 
 # Chapitre V Voies de droit
 
-###### Art. 20 Réclamation[^11]
+###### Art. 20 Réclamation[^14]
 
 <sup>1</sup> Tout assuré ou ayant droit peut déposer auprès des RP une réclamation contre une décision portant sur ses droits ou ses obligations.
 
-<sup>2</sup> La loi sur la procédure administrative[^12] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^15] est applicable.
 
-<sup>3</sup> A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^8] .
+<sup>3</sup> A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^11] .
 
-###### Art. 21 Recours[^13]
+###### Art. 21 Recours[^16]
 
 <sup>1</sup> L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal contre les décisions du conseil d'administration portant sur leurs droits ou leurs obligations.
 
-<sup>2</sup> La loi sur la procédure administrative[^12] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^15] est applicable.
 
 # Chapitre VI Dispositions finales
 
@@ -177,17 +192,19 @@ décrète
 
 [^1]: Historique: Modif. 6 du 11.12.2019 (Introduction Al. 2; entrée en vigueur au 01.03.2020)
 [^2]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^3]: Historique: Modif. 1 du 01.11.2005 (Introduction Al. 4; entrée en vigueur au 01.01.2006) / Modif. 3 du 09.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 11a; entrée en vigueur au 01.01.2010; Introduction Art. 11b; entrée en vigueur au 01.01.2010) / Modif. 4 du 14.12.2010 (Abrogation Al. 3,4; entrée en vigueur au 01.01.2011)
-[^4]: Historique: Modif. 3 du 09.12.2009 (Introduction Art. 11a; entrée en vigueur au 01.01.2010; Introduction Art. 11b; entrée en vigueur au 01.01.2010; Modification Al. 1 g; entrée en vigueur au 01.01.2010)
-[^5]: Historique: Modif. 4 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013)
-[^6]: Règlement du 05.01.1990 d'organisation des Retraites Populaires (BLV 831.41.2)
-[^7]: Voir l'ensemble de la section RS 831.4
-[^8]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^9]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^10]: Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
-[^11]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
-[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^13]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
-[^14]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
-[^15]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^16]: Code des obligations du 30 mars 1911, RS 220
+[^3]: Historique: Modif. 1 du 01.11.2005 (Introduction Al. 4; entrée en vigueur au 01.01.2006) / Modif. 3 du 09.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 4 du 14.12.2010 (Abrogation Al. 3,4; entrée en vigueur au 01.01.2011)
+[^4]: Historique: Modif. 3 du 09.12.2009 (Introduction Art. 11a; entrée en vigueur au 01.01.2010)
+[^5]: Historique: Modif. 3 du 09.12.2009 (Introduction Art. 11b; entrée en vigueur au 01.01.2010)
+[^6]: Historique: Modif. 3 du 09.12.2009 (Modification Al. 1 g; entrée en vigueur au 01.01.2010)
+[^7]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
+[^8]: Historique: Modif. 4 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013)
+[^9]: Règlement du 05.01.1990 d'organisation des Retraites Populaires (BLV 831.41.2)
+[^10]: Voir l'ensemble de la section RS 831.4
+[^11]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^12]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^13]: Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
+[^14]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
+[^15]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^16]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
+[^17]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^18]: Code des obligations du 30 mars 1911, RS 220
