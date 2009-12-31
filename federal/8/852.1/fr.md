@@ -5,46 +5,83 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Loi fédérale du 21 mars 1973 sur l'aide sociale et les prêts alloués aux ressortissants suisses à l'étranger (LAPE)"
 short: "LAPE"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20080801-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur l’assistance des Suisses de l’étranger
+sur l'aide sociale et les prêts alloués
+aux ressortissants suisses à l’étranger
 
 852.1
 
-du 21 mars 1973 (Etat le 1er août 2008)
+(LAPE)1
+du 21 mars 1973 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 45bis de la constitution fédérale1;2
-vu le message du Conseil fédéral du 6 septembre 19723,
+vu les art. 40 et 54 de la Constitution2,3
+vu le message du Conseil fédéral du 6 septembre 19724,
 arrête:
 
 Chapitre 1
-
-Champ d’application
-
+Prestations d’aide sociale allouées aux Suisses de l’étranger5
+Section 16 Champ d’application
 Art. 1
 
 En général
 
-La Confédération accorde, conformément à la présente loi, des prestations d’assistance aux Suisses de l’étranger qui se trouvent dans le besoin.
+La Confédération accorde, conformément à la présente loi, des prestations d’aide
+sociale7 aux Suisses de l’étranger qui se trouvent dans le besoin.
 Art. 2
 
 Définition
 
 Les Suisses de l’étranger au sens de la présente loi sont des ressortissants suisses qui
 ont leur domicile à l’étranger ou qui y résident depuis plus de trois mois.
-Art. 3
 
-Assistance en cas de retour en Suisse
+RO 1975 498
+1
+Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+2
+RS 101
+3
+Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+4
+FF 1972 II 540
+5
+Introduit par le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales pour
+l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+6
+Les chapitres 1 à 7 sont remplacés par des sections selon le ch. I 2 de la LF du
+20 mars 2009 sur la création de bases légales pour l'aide financière allouée aux
+ressortissants suisses à l'étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685
+5687; FF 2008 3165).
+7
+Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette
+modification dans tout le présent texte.
+
+1
+
+852.1
+
+Assistance
+
+Aide sociale8 en cas de retour en Suisse
+
+Art. 3
 
 1 Si des Suisses de l’étranger ayant résidé à l’étranger durant trois ans au moins doi-
 
-vent être assistés après leur retour en Suisse, la Confédération assume les frais pendant trois mois au plus à compter de la date de retour. Les prestations d’assistance se
-déterminent en pareil cas selon les dispositions du canton de résidence.
+vent être assistés après leur retour en Suisse, la Confédération assume les frais pendant trois mois au plus à compter de la date de retour. Les prestations d’aide sociale
+se déterminent en pareil cas selon les dispositions du canton de résidence.
 2 Cette disposition n’est pas applicable aux personnes qui, au moment de leur retour
 
 en Suisse, étaient assistées aux frais d’un canton.
@@ -59,32 +96,15 @@ propres à préserver des Suisses de l’étranger de l’indigence.
 
 ger et notamment leur allouer des subventions.
 
-RO 1975 498
-1
-[RS 1 3; RO 1966 1730]. A la disposition mentionnée correspond actuellement l’art. 40
-de la cst. du 18 avril 1999 (RS 101).
-2
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 2000 sur le traitement des
-données personnelles au Département fédéral des affaires étrangères, en vigueur depuis le
-1er sept. 2000 (RS 235.2).
-3
-FF 1972 II 540
+Section 2
 
-1
-
-852.1
-
-Assistance
-
-Chapitre 2
-
-Conditions d’octroi des secours
+Conditions d’octroi des prestations d'aide sociale9
 
 Art. 5
 
 Principe
 
-Des prestations d’assistance ne sont allouées qu’aux Suisses de l’étranger qui ne
+Des prestations d’aide sociale ne sont allouées qu’aux Suisses de l’étranger qui ne
 peuvent subvenir dans une mesure suffisante à leur entretien par leurs propres
 moyens ou par une aide de source privée ou de l’Etat de résidence.
 Art. 6
@@ -97,74 +117,83 @@ Art. 7
 
 Motifs d’exclusion
 
-L’assistance peut être refusée ou supprimée:
+L’aide sociale peut être refusée ou supprimée:
+
+8
+
+9
+
+2
+
 a.
 
-Si le requérant a gravement lésé les intérêts publics suisses;
+si le requérant a gravement lésé les intérêts publics suisses;
 
 b.
 
-S’il obtient ou tente d’obtenir des prestations d’assistance en faisant sciemment des déclarations inexactes ou incomplètes;
+s’il obtient ou tente d’obtenir des prestations d’aide sociale en faisant sciemment des déclarations inexactes ou incomplètes;
 
 c.
 
-S’il refuse de renseigner les organes de l’assistance sur sa situation personnelle ou de les autoriser à prendre des informations;
+s’il refuse de renseigner les organes de l’aide sociale sur sa situation personnelle ou de les autoriser à prendre des informations;
+
+Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette modification dans tout le présent texte.
+
+Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
+
+852.1
 
 d.
 
-S’il ne remplit pas les conditions ou obligations qui lui sont imposées ou s’il
+s’il ne remplit pas les conditions ou obligations qui lui sont imposées ou s’il
 n’annonce pas des modifications essentielles de sa situation;
 
 e.
 
-S’il ne fait manifestement pas les efforts pouvant être exigés de lui pour
-améliorer sa situation;
+s’il ne fait manifestement pas les efforts pouvant être exigés de lui pour améliorer sa situation;
 
 f.
 
-S’il utilise abusivement les secours.
+s’il utilise abusivement les prestations d'aide sociale.
 
-Chapitre 3
+Section 3
 
-Prestations d’assistance
+Prestations d’aide sociale
 
 Art. 8
 
 Nature et étendue des prestations
 
-1 La nature et l’étendue de l’assistance se déterminent selon les conditions particuliè-
+1 La nature et l’étendue de l’aide sociale se déterminent selon les conditions particu-
 
-res du pays de résidence, compte tenu des besoins vitaux d’un Suisse habitant ce
+lières du pays de résidence, compte tenu des besoins vitaux d’un Suisse habitant ce
 pays.
 2 En application de ce principe, une aide supplémentaire peut être accordée aux
 
-Suisses de l’étranger qui reçoivent des prestations d’assistance de leur pays de résidence.
+Suisses de l’étranger qui reçoivent des prestations d’aide sociale de leur pays de résidence.
 Art. 9
 
 Conditions et obligations
 
-Les prestations d’assistance peuvent être liées à des conditions et obligations.
-
-2
-
-Suisses de l'étranger – LF
-
+Les prestations d’aide sociale peuvent être liées à des conditions et obligations.
 Art. 10
-
-852.1
 
 Cession et mise en gage
 
-Les secours promis ne peuvent être ni cédés ni mis en gage. Toute cession ou mise
-en gage est nulle et de nul effet.
+Les prestations d'aide sociale promises ne peuvent être ni cédées ni mises en gage.
+Toute cession ou mise en gage est nulle et de nul effet.
 Art. 11
 
 Retour en Suisse
 
 1 La personne qui a besoin d’aide peut être invitée à rentrer en Suisse si cette mesure
 
-est dans son véritable intérêt ou dans celui de sa famille. En pareil cas, la Confédération se charge des frais de rapatriement au lieu d’accorder à l’intéressé des secours
-à l’étranger.
+est dans son véritable intérêt ou dans celui de sa famille. En pareil cas, la Confédération se charge des frais de rapatriement au lieu d’accorder à l’intéressé des prestations d'aide sociale à l’étranger.
 2 La Confédération peut aussi se charger des frais de rapatriement lorsque l’intéressé
 
 prend de son propre chef la décision de rentrer en Suisse.
@@ -175,21 +204,27 @@ Frais de sépulture
 La Confédération peut assumer les frais résultant d’une sépulture décente des Suisses de l’étranger indigents, décédés à l’étranger, en tant que leur famille ou le pays
 de résidence n’y pourvoient pas.
 
-Chapitre 4
+3
+
+852.1
+
+Assistance
+
+Section 4
 
 Procédure
 
 Art. 13
 
-Demande de secours
+Demande de prestations d'aide sociale
 
 1 Toute personne qui, à l’étranger, entend demander une aide de la Confédération
 
 doit s’adresser à la représentation diplomatique ou consulaire suisse dont elle relève.
 2 La représentation suisse examine et complète la demande et la transmet, avec un
 
-rapport et une proposition, à l’Office fédéral de la justice4 du Département fédéral de
-justice et police (office fédéral).
+rapport et une proposition, à l’Office fédéral de la justice10 du Département fédéral
+de justice et police (office fédéral).
 Art. 14
 
 Décision
@@ -202,22 +237,11 @@ tie pour l’aide qu’il accorde.
 informe l’office fédéral.
 3 L’office fédéral peut en outre autoriser les représentations suisses à allouer de leur
 
-propre chef d’autres prestations d’assistance.
+propre chef d’autres prestations d’aide sociale.
 4 Les décisions négatives doivent être motivées par écrit et indiquer les voies de
 
 droit.
-
-4
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-3
-
-852.1
 Art. 15
-
-Assistance
 
 Collaboration des sociétés d’entraide
 
@@ -236,16 +260,28 @@ Entraide administrative
 
 Les services de la Confédération, des cantons et des communes sont tenus de prêter
 gratuitement leur concours pour élucider les cas.
-Art. 17a5
+
+10
+
+4
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
+
+Art. 17a11
+
+852.1
 
 Traitement des données
 
 Les autorités mentionnées à l’art. 13, al. 2, gèrent des fichiers sur les personnes
 ayant présenté une demande, pour l’examen de ces demandes. Ces fichiers peuvent
 contenir des données sur le revenu et la fortune ainsi que des données sensibles
-portant sur les mesures d’assistance et sur la santé.
+portant sur les prestations d’aide sociale12 et sur la santé.
 
-Chapitre 5
+Section 5
 Obligations d’entretien et aliments; remboursement des prestations
 Art. 18
 
@@ -257,36 +293,19 @@ Art. 19
 
 Remboursement
 
-1 Les prestations d’assistance doivent être remboursées lorsque l’assisté n’a plus
+1 Les prestations d’aide sociale doivent être remboursées lorsque l’assisté n’a plus
 
 besoin d’aide et que son entretien et celui de sa famille sont assurés.
-2 Le remboursement des prestations d’assistance qu’une personne a reçues avant sa
+2 Le remboursement des prestations d’aide sociale qu’une personne a reçues avant sa
 
-majorité ou, par la suite, en vue de sa formation n’est pas réclamé.6
-3 Celui qui a obtenu, pour lui-même ou pour autrui, des prestations d’assistance en
+majorité ou, par la suite, en vue de sa formation n’est pas réclamé.13
+3 Celui qui a obtenu, pour lui-même ou pour autrui, des prestations d’aide sociale en
 
 faisant sciemment des déclarations inexactes ou incomplètes, est tenu de les restituer
 dans tous les cas.
+4 Les héritiers sont tenus de rembourser les prestations d’aide sociale dont a bénéfi-
 
-5
-
-6
-
-4
-
-Introduit par le ch. 2 de l’annexe à la LF du 24 mars 2000 sur le traitement des données
-personnelles au Département fédéral des affaires étrangères, en vigueur depuis le
-1er sept. 2000 (RS 235.2).
-Nouvelle teneur selon le ch. II 7 de la LF du 7 oct. 1994, en vigueur depuis le
-1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
-
-Suisses de l'étranger – LF
-
-852.1
-
-4 Les héritiers sont tenus de rembourser les prestations d’assistance dont a bénéficié
-
-le défunt, dans la mesure où ils tirent profit de la succession.
+cié le défunt, dans la mesure où ils tirent profit de la succession.
 5 L’office
 
 fédéral statue sur le remboursement des prestations. Il peut renoncer
@@ -295,54 +314,107 @@ Art. 20
 
 Délai de remboursement; créances sans intérêt
 
-Le remboursement d’une prestation d’assistance ne peut plus être réclamé dix ans
+Le remboursement d’une prestation d’aide sociale ne peut plus être réclamé dix ans
 après qu’elle a été allouée, à moins que la créance n’ait été établie contractuellement
 ou par décision de l’office fédéral. Les créances découlant de l’obligation de rembourser les prestations ne portent pas intérêt.
 
-Chapitre 6
+11
 
-Répartition des frais
+12
 
-Art. 21
-1 La Confédération assume les frais résultant des prestations d’assistance allouées en
+13
 
-vertu de la présente loi.
-2 Les dépenses que la Suisse doit rembourser à un autre Etat en vertu d’une conven-
-
-tion d’assistance sont à la charge de la collectivité compétente du canton d’origine.
-
-Chapitre 7
-
-Recours
-
-Art. 227
-Les décisions des représentations suisses peuvent faire l’objet d’un recours devant
-l’office fédéral.
-
-Chapitre 8
-
-Dispositions transitoires et finales
-
-Art. 238
-
-7
-8
-
-Nouvelle teneur selon le ch. 120 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Introduit par le ch. 2 de l’annexe à la LF du 24 mars 2000 sur le traitement des données
+personnelles au Département fédéral des affaires étrangères, en vigueur depuis le
+1er sept. 2000 (RS 235.2).
+Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+Nouvelle teneur selon le ch. II 7 de la LF du 7 oct. 1994, en vigueur depuis le
+1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
 
 5
 
 852.1
-Art. 24
 
 Assistance
 
+Section 6
+
+Répartition des frais
+
+Art. 21
+1 La Confédération assume les frais résultant des prestations d’aide sociale allouées
+
+en vertu de la présente loi.
+2 Les dépenses que la Suisse doit rembourser à un autre Etat en vertu d’une conven-
+
+tion d’aide sociale sont à la charge de la collectivité compétente du canton d’origine.
+
+Section 7
+
+Recours
+
+Art. 2214
+Les décisions des représentations suisses peuvent faire l’objet d’un recours devant
+l’office fédéral.
+
+Chapitre 215
+Prêts accordés aux ressortissants suisses en difficulté séjournant
+temporairement à l’étranger
+Art. 22a
+
+Champ d’application
+
+Les personnes qui peuvent bénéficier d’une aide selon le présent chapitre sont les
+ressortissants suisses, les réfugiés reconnus et les apatrides domiciliés en Suisse qui
+séjournent à l’étranger depuis moins de trois mois.
+Art. 22b
+
+Conditions
+
+1 Dans les limites des crédits alloués, la Confédération peut accorder des prêts sans
+
+intérêt (avances) aux personnes en difficulté.
+2 Les avances peuvent être accordées dans les buts suivants:
+
+14
+15
+
+6
+
+a.
+
+payer le voyage de retour en Suisse;
+
+b.
+
+assurer une aide transitoire;
+
+c.
+
+couvrir les frais d’hospitalisation et de médecin.
+
+Nouvelle teneur selon le ch. 120 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Introduit par le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales pour
+l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+
+Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
+
+Chapitre 3
+
+852.1
+
+Dispositions finales16
+
+Art. 2317
+Art. 24
+
 Aide extraordinaire
 
-1 ...9
+1 ...18
 2 Si des groupes importants de Suisses de l’étranger tombent dans le besoin par suite
 
 de circonstances extraordinaires, le Conseil fédéral est autorisé à déroger aux délais
@@ -360,13 +432,27 @@ Entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197410
+Date de l’entrée en vigueur: 1er janvier 197419
 
-9
-10
+16
 
-6
+17
+18
+19
 
+Anciennement chap. 8. Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur
+la création de bases légales pour l'aide financière allouée aux ressortissants suisses à
+l'étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 26 nov. 1973 (RO 1973 1982)
+
+7
+
+852.1
+
+8
+
+Assistance
