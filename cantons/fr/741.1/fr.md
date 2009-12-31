@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20422/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -68,9 +68,9 @@ Réseau routier cantonal
 
 1 Le réseau routier cantonal fait l’objet d’une planification dans le cadre
 
-des études de base, des plans sectoriels, des objectifs d’aménagement et du
-plan directeur cantonal, au sens des articles 16 à 19 de la loi sur
-l’aménagement du territoire et les constructions (ci-après : LATeC).
+des études de base, du programme d’aménagement cantonal et du plan
+directeur cantonal, au sens des articles 13 à 16 de la loi sur l’aménagement
+du territoire et les constructions (ci-après : LATeC).
 2 Sur la base de cette planification, le Conseil d’Etat fixe périodiquement le
 programme des travaux de construction et d’aménagement des routes
 cantonales.
@@ -80,10 +80,10 @@ Réseau routier communal
 
 1 La planification du réseau routier communal s’opère sur l’ensemble du
 
-territoire de la commune, dans le cadre du plan directeur des circulations
-(art. 44 LATeC).
+territoire de la commune, dans le cadre du plan directeur communal (art.
+41 LATeC).
 2 Pour la planification du réseau routier communal au niveau de la région,
-les dispositions des articles 28 et suivants LATeC sont applicables.
+les dispositions des articles 23 et suivants LATeC sont applicables.
 3 La planification du réseau routier selon les alinéas 1 et 2 doit
 s’harmoniser avec celle du réseau routier cantonal.
 Art. 6
@@ -220,7 +220,7 @@ Art. 13a
 domaine public situés dans la zone à bâtir sont soumis aux dispositions des
 chapitres IV à VII de la présente loi. Ils sont traités comme des éléments
 de l’équipement de base pour l’ensemble du territoire communal, cas
-échéant de l’équipement de détail, prévus aux articles 87 et suivants
+échéant de l’équipement de détail, prévus aux articles 94 et suivants
 LATeC.
 2 Les chemins publics de dévestiture et les autres chemins communaux du
 domaine public situés hors de la zone à bâtir, les allées d’équitation, les
@@ -536,8 +536,8 @@ Procédure d’approbation
 L’approbation, la modification et l’abandon des plans des limites de
 construction et des plans du projet définitif sont régis par l’application
 analogique :
-a) de l’article 26 LATeC, s’il s’agit de routes cantonales ;
-b) des articles 79 à 82 LATeC, s’il s’agit de routes communales ou
+a) de l’article 22 LATeC, s’il s’agit de routes cantonales ;
+b) des articles 83 à 89 LATeC, s’il s’agit de routes communales ou
 d’objets édilitaires sur routes cantonales.
 Art. 38
 ...
@@ -736,11 +736,11 @@ Art. 54
 Trottoirs et installations de protection – Subventionnement
 
 Art. 54a Pistes et bandes cyclables
-1 Lors de construction, de réfection et de correction de routes cantonales, le
-projet comprend l’aménagement de pistes ou de bandes cyclables si elles
-répondent à un besoin reconnu par la planification cantonale, exception
+1 Lors de construction, de réfection et de correction de routes cantonales,
+l’aménagement de pistes ou de bandes cyclables est obligatoire, exception
 étant toutefois faite des sections sur lesquelles la nature des lieux rend cet
-aménagement techniquement trop difficile ou excessivement onéreux.
+aménagement techniquement trop difficile ou trop onéreux. Dans ces cas,
+une solution de remplacement est à envisager.
 2 La construction des pistes cyclables non adjacentes à une route incombe
 aux communes, avec participation de l’Etat, jusqu’à un montant équivalant
 à celui de l’aménagement qui aurait été réalisé le long de la route
@@ -816,8 +816,8 @@ Art. 72
 Principe
 1 La construction d’une route privée, même s’il n’en résulte aucune charge
 pour la collectivité, est soumise à l’obligation du permis de construire
-délivré par le préfet conformément à la loi sur les constructions (LATeC)
-et à son règlement d’exécution.
+délivré par le préfet conformément à la LATeC et à son règlement
+d’exécution.
 2 Les routes privées doivent être construites et aménagées d’une manière
 conforme à leur destination et à leur importance.
 3 Les dispositions du règlement communal et du code civil demeurent
@@ -1475,10 +1475,10 @@ Art. 119
 
 Bâtiments existants non conformes / Dérogations pour
 constructions nouvelles
-1 Les dispositions des articles 54 et 55 LATeC sont applicables par
-analogie aux bâtiments existants non conformes et aux dérogations pour
-les constructions nouvelles dans la zone d’interdiction de construire fixée
-par les limites de construction ou les prescriptions sur les distances.
+1 Les dispositions des articles 69, 70, 148 et 149 LATeC sont applicables
+par analogie aux bâtiments existants non conformes et aux dérogations
+pour les constructions nouvelles dans la zone d’interdiction de construire
+fixée par les limites de construction ou les prescriptions sur les distances.
 32
 
 741.1
