@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.050"
 title: "Reglement über die Organisation der Kantonsverwaltung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/94526/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18749"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Organisation der Räte und die Beziehungen zwischen den Gewalten
 (GORBG) vom 28. März 1996;
 eingesehen die Verordnung über die Befugnisse des Präsidiums und der Departemente (Verordnung über die Befugnisse) vom 24. April 1996;
 auf Antrag des Präsidiums,
-beschliesst:
+beschliesst: 1
 Art. 1
 Verteilung und Aufsicht
 1
@@ -51,11 +51,12 @@ Organisationseinheiten
 Die einem Departement unterstellten Organisationseinheiten werden wie
 folgt definiert:
 Dienststelle: einem Departementsvorsteher unterstellte Organisationseinheit
-mit einem umfassenden Arbeitsbereich;
+1
+
+GS/VS 1997, 252
 
 172.050
--2– Amt:
-
+-2mit einem umfassenden Arbeitsbereich;
 einer Dienststelle unterstellte Organisationseinheit mit einem
 spezifischen Arbeitsbereich mit einer bestimmten Funktionsautonomie;
 – Sektion: einer Dienststelle unterstellte Organisationseinheit mit einem
@@ -74,6 +75,8 @@ verwendet werden, ohne aber eine Organisationseinheit zu begründen.
 4
 Die durch die Bundesgesetzgebung festgelegten Bezeichnungen werden
 durch die Organisation der kantonalen Verwaltung nicht berührt.
+– Amt:
+
 Art. 4
 Allgemeine Aufgaben
 1
@@ -124,14 +127,14 @@ Art. 8
 Delegation
 Bestimmt das Gesetz nichts anderes, kann der Departementsvorsteher seine
 Kompetenzen an einen Dienstchef delegieren, der in seinem Namen handelt.
-Art. 91
+Art. 9
 Kommissionen
 1
 Bei der Bezeichnung der Mitglieder von Kommissionen, die das Gesetz vorsieht oder von ausserparlamentarischen Kommissionen, die mit dem Bericht
 über eine bestimmte Sache beauftragt sind, ist der Staatsrat für die bestmögliche Vertretung der verschiedenen Interessen besorgt, insbesondere der Sozialpartner sowie bezüglich der Gleichstellung von Frau und Mann, ohne jedoch
 die Funktionsfähigkeit unnötig zu erschweren.
 2
-Eine Person kann höchstens während zwölf Jahren in der gleichen Kommission tätig sein.
+Eine Person kann grundsätzlich während höchstens zwölf Jahren in der gleichen Kommission tätig sein. Bei Vorliegen besonderer Umstände, wie Gefährdung der Kommissionstätigkeit mangels Ersatzmitglieder mit den erforderlichen Fähigkeiten, kann der Staatsrat von diesem Grundsatz abweichen.2
 3
 Der Staatsrat oder die Departementsvorsteher können für die Prüfung besonderer Fragen Verwaltungskommissionen oder interne Arbeitsgruppen einsetzen.
 Art. 10
@@ -143,15 +146,19 @@ den Gemeinden, den Gerichten, den im Grossen Rat vertretenen Parteien, den
 interessierten Organisationen, insbesondere den Sozialpartnern sowie den
 betroffenen kantonalen Dienststellen einem Vernehmlassungsverfahren unterworfen.
 2
+
+Fassung gemäss Ziff. I des Reglements vom 30. Sept. 2009, in Kraft seit dem 1. Jan.
+2010 (Abl. Nr. 51/2009)
+
+172.050
+-42
+
 Das schriftliche Verfahren enthält eine genügend lange Antwortfrist, die
 jedoch dem Ziel der zu regelnden Materie entsprechen soll. Nötigenfalls kann
 die Vernehmlassung in Form einer Konferenz erfolgen.
 3
 Das Ergebnis der Vernehmlassung wird als Zusammenfassung der geäusserten Meinungen in die Botschaft des Staatsrates integriert.
-
-172.050
--44
-
+4
 In jedem Fall schlägt das Departement dem Staatsrat für die verlangte Vernehmlassung die Modalitäten vor.
 Art. 11
 Gesetzgeberische Erlasse
@@ -169,18 +176,3 @@ Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um am 1. Mai
 So beschlossen im Staatsrat zu Sitten, den 15. Januar 1997.
 Der Präsident des Staatsrates: Serge Sierro
 Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-
-Publikation
-
-R über die Organisation der Kantonsverwaltung
-vom 15. Januar 1997
-GS/VS 1997, 252
-1
-Änderung vom 10. Dezember 2003: n.W.: Art. 9
-Abl. Nr. 52/2003
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut.
-
-In Kraft
-1.5.1997
-1.1.2004
