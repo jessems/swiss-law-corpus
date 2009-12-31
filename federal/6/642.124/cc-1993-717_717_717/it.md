@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’imposta federale diretta
 
 642.124
 
-del 10 dicembre 1992 (Stato 1° gennaio 2009)
+del 10 dicembre 1992 (Stato 1° gennaio 2010)
 
 Il Dipartimento delle finanze,
 visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19901
@@ -141,7 +141,7 @@ Imposta federale diretta. Scadenza e interessi
 
 Appendice4
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2009, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2010, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
 applicano i tassi indicati nella seguente tabella5.
 In vigore per
@@ -154,20 +154,21 @@ Interesse rimunerativo
 sui pagamenti anticipati
 (in %)
 
-2009
-20086
-20077
-20068
-20059
-200410
-200311
-200212
-200113
-200014
-199915
-199816
-199717
+2010
+20096
+20087
+20078
+20069
+200510
+200411
+200312
+200213
+200114
+200015
+199916
+199817
 
+3,5
 4,0
 4,0
 3,5
@@ -180,8 +181,8 @@ sui pagamenti anticipati
 4,0
 4,0
 5,0
-5,0
 
+1,0
 1,5
 1,5
 1,0
@@ -193,7 +194,6 @@ sui pagamenti anticipati
 2,0
 1,5
 1,5
-2,0
 2,0
 
 4
@@ -212,21 +212,21 @@ sui pagamenti anticipati
 17
 
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 18 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5735).
+n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5397).
 La tabella contiene ugualmente, per memoria, i tassi d’interesse fissati precedentemente,
 che vengono ancora frequentemente utilizzati.
-Modifica del 17 sett. 2007 (RU 2007 4701).
-Modifica del 9 nov. 2006 (RU 2006 4661).
-Modifica del 21 ott. 2005 (RU 2005 5027).
-Modifica del 2 nov. 2004 (RU 2004 4621).
-Modifica del 19 nov. 2003 (RU 2003 4287).
-Modifica del 19 nov. 2002 (RU 2002 4055).
-Modifica del 28 nov. 2001 (RU 2001 3088).
-Modifica del 27 nov. 2000 (RU 2000 2862).
-Modifica del 26 nov. 1999 (RU 1999 3136).
-Modifica del 3 nov. 1998 (RU 1998 2724).
-Modifica dell’8 dic. 1997 (RU 1997 3015).
-Modifica del 4 dic. 1996 (RU 1996 3430).
+Modifica del 18 nov. 2008 (RU 2008 5735)
+Modifica del 17 sett. 2007 (RU 2007 4701)
+Modifica del 9 nov. 2006 (RU 2006 4661)
+Modifica del 21 ott. 2005 (RU 2005 5027)
+Modifica del 2 nov. 2004 (RU 2004 4621)
+Modifica del 19 nov. 2003 (RU 2003 4287)
+Modifica del 19 nov. 2002 (RU 2002 4055)
+Modifica del 28 nov. 2001 (RU 2001 3088)
+Modifica del 27 nov. 2000 (RU 2000 2862)
+Modifica del 26 nov. 1999 (RU 1999 3136)
+Modifica del 3 nov. 1998 (RU 1998 2724)
+Modifica dell'8 dic. 1997 (RU 1997 3015)
 
 3
 
