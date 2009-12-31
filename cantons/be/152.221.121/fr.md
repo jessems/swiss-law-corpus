@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127484/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -517,8 +517,8 @@ m la surveillance des communes et des organismes privés au niveau des tâches r
 institutions actives dans son domaine de compétence, [Anciennes lettres e à p]
 n
 
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, pour autant que la
-compétence ne relève pas du Service de la tarification sociale du Secrétariat général, [Anciennes lettres e à p]
+l'exécution, dans son domaine de spécialité, de la législation fédérale sur l'assurance-maladie, [Teneur du 20.
+1. 2010]
 
 o
 
@@ -540,9 +540,9 @@ Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la
 
 législation sur la santé publique, pour autant qu'elles ne relèvent pas d'un autre office.
-2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers en matière de soins somatiques et
+2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers en matière de soins somatiques, préhospitaliers
 
-psychiatriques, il est en particulier compétent pour [Teneur du 21. 1. 2009]
+et psychiatriques, il est en particulier compétent pour [Teneur du 20. 1. 2010]
 a
 
 la conception et la mise en œuvre de la planification des soins, incluant les prestations de formation et de
@@ -711,44 +711,7 @@ la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de 
 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) [RS 211.111.1].
 [Introduite le 3. 8. 2005]
 
-3 L'Office du médecin cantonal est compétent pour l'exécution des dispositions de la législation sur les soins hospitaliers
-
-concernant la fourniture de soins préhospitaliers, en particulier pour [Alinéa 3 selon teneur du 22. 11. 2006]
-a
-
-la conception et la mise en œuvre de la planification des soins,
-
-b
-
-l'élaboration des contrats conclus avec les fournisseurs de prestations,
-
-c
-
-l'examen et le suivi des projets d'investissement,
-
-d
-
-la fixation du montant des rétributions des prestations fournies et des investissements lors des décomptes
-finaux,
-
-e
-
-le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
-
-f
-
-la surveillance des prestataires de soins préhospitaliers,
-
-g
-
-la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
-prestations réciproques,
-
-h
-
-les conseils et l'information aux fournisseurs de prestations, notamment en matière de finances, de
-comptabilité et de personnel.
-
+3 ... [Abrogé le 20. 1. 2010]
 4 La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine. [Ancien
 
 alinéa 3]
@@ -762,6 +725,7 @@ sa compétence d'expert.
 
 protection de l'environnement (loi sur la protection de l'environnement, LPE) [RS 814.01], il coordonne l'exécution des
 dispositions y relatives. [Teneur du 24. 10. 2001]
+
 3 Il est en particulier compétent pour
 
 a
@@ -833,7 +797,6 @@ Institutions psychiatriques cantonales [Teneur du 19. 12. 2007]
 1 Les trois institutions psychiatriques [Teneur du 19. 12. 2007] cantonales désignées à l'article 3, lettres a à c remplissent
 
 le mandat de prestations qui leur a été attribué.
-
 2 Les structures d'organisation, les fonctions de direction et les domaines de compétence des institutions psychiatriques
 
 [Teneur du 19. 12. 2007] cantonales sont fixés par le directeur ou la directrice de la santé publique et de la prévoyance
@@ -851,6 +814,7 @@ Art. 18
 Art. 19
 Foyers scolaires cantonaux et Ecole cantonale de logopédie
 Les foyers scolaires et l'Ecole cantonale de logopédie de Münchenbuchsee
+
 a
 
 remplissent le mandat de prestations qui leur a été attribué;
@@ -909,7 +873,6 @@ Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 Annexe I: [Teneur du 21. 1. 2009]
-
 (article 2)
 
 Appendice
@@ -936,3 +899,5 @@ ROB 07–11; en vigueur dès le 1. 2. 2007
 ROB 08–6; en vigueur dès le 1. 1. 2008
 21.1.2009 O
 ROB 09–18; en vigueur dès le 1. 1. 2009
+20.1.2010 O
+ROB 10–19; en vigueur dès le 1. 1. 2010

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127484/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -527,9 +527,8 @@ m die Aufsicht über die Sozialhilfetätigkeit der Gemeinden und privaten Träge
 Bereich tätigen Institutionen, [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
 n
 
-den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich, soweit nicht die
-Dienststelle Tarife im Sozialwesen des Generalsekretariats zuständig ist, [Die Buchstaben f bis q entsprechen
-den bisherigen Buchstaben e bis p]
+den Vollzug der Bundesgesetzgebung über die Krankenversicherung in seinem Bereich, [Fassung vom 20. 1.
+2010]
 
 o
 
@@ -552,9 +551,11 @@ Spitalamt (SPA)
 1 Das Spitalamt vollzieht die dem Kanton obliegenden Aufgaben im Bereich der Spital- und
 
 Gesundheitsgesetzgebung, soweit nicht andere Ämter zuständig sind.
-2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Bereich somatischer Leistungen und im
+2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung in den Bereichen somatische Leistungen und
 
-Fachbereich Psychiatrie insbesondere zuständig für [Einleitungssatz Fassung vom 21. 1. 2009]
+Rettungsleistungen sowie im Fachbereich Psychiatrie insbesondere zuständig für [Einleitungssatz Fassung vom 20. 1.
+2010]
+
 a
 
 die Erarbeitung und Umsetzung der Versorgungsplanung mit Einschluss der Aus- und
@@ -720,48 +721,13 @@ die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes v
 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz, SterG [SR 211.111.1]).
 [Eingefügt am 3. 8. 2005]
 
-3 Das Kantonsarztamt ist zuständig für den Vollzug der Spitalversorgungsgesetzgebung betreffend die Versorgung
-
-mit Rettungsleistungen, insbesondere für [Absatz 3 Fassung vom 22. 11. 2006]
-a
-
-die Erarbeitung und Umsetzung der Versorgungsplanung,
-
-b
-
-die Vorbereitung der Leistungsverträge mit den Leistungserbringern,
-
-c
-
-die Prüfung und Begleitung von Investitionsprojekten,
-
-d
-
-die Festsetzung der Abgeltungen für die erbrachten Leistungen und für die Investitionen in den jeweiligen
-Endabrechnungen,
-
-e
-
-die Kontrolle der Verwendung der erbrachten Abgeltungen auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
-
-f
-
-die Aufsicht über die Erbringer von Rettungsleistungen,
-
-g
-
-die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
-
-h
-
-die Beratung von Leistungserbringern in Fachfragen sowie Fragen des Finanz-, Rechnungs- und
-Personalwesens.
-
+3 ... [Fassung vom 20. 1. 2010]
 4 Die Kantonsärztin oder der Kantonsarzt muss im Besitze des eidgenössischen Arztdiploms sein. [Entspricht dem
 
 bisherigen Absatz 3]
 
 Art. 16
+
 Kantonales Laboratorium (KL)
 1 Das Kantonale Laboratorium bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine
 
@@ -837,7 +803,6 @@ das Bewilligungswesen in seinem Bereich. [Entspricht dem bisherigen Buchstaben i
 4 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen
 
 Lebensmittelchemikerdiploms sein. [Entspricht dem bisherigen Absatz 3]
-
 Art. 17 [Fassung vom 3. 7. 2002]
 Kantonale Psychiatrieinstitutionen [Fassung vom 19. 12. 2007]
 1 Die drei kantonalen Psychiatrieinstitutionen [Fassung vom 19. 12. 2007] gemäss Artikel 3 Buchstaben a bis c erfüllen
@@ -854,6 +819,7 @@ Gesundheits- und Fürsorgedirektor zu genehmigen sind.
 4 Vorbehalten bleiben abweichende Bestimmungen der Universitätsgesetzgebung, soweit den kantonalen
 
 Psychiatrieinstitutionen [Fassung vom 19. 12. 2007] universitäre Aufgaben übertragen sind.
+
 Art. 18
 ... [Aufgehoben am 26. 10. 2005]
 Art. 19
@@ -913,11 +879,9 @@ Inkrafttreten
 2 Artikel 16 Absatz 2 Buchstabe h tritt am 1. Januar 2002 in Kraft.
 
 Bern, 29. November 2000
-
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-
 Anhang I:
 Organigramm [Fassung vom 21. 1. 2009]
 
@@ -939,10 +903,12 @@ BAG 05–71, in Kraft am 1. 7. 2005
 BAG 05–123, in Kraft am 1. 1. 2006
 30.11.2005 V
 Spitalversorgungsverordnung, BAG 06–10 (Art. 123), in Kraft am 1. 1. 2006
-
 22.11.2006 V
 BAG 07–11, in Kraft am 1. 2. 2007
 19.12.2007 V
 BAG 08–6, in Kraft am 1. 1. 2008
 21.1.2009 V
 BAG 09–18, in Kraft am 1. 1. 2009
+
+20.1.2010 V
+BAG 10–19, in Kraft am 1. 1. 2010
