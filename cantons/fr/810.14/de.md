@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/18966/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
@@ -71,7 +71,6 @@ e) Sie gibt auf Verlangen Gutachten ab.
 Rahmen der Tätigkeiten ihrer Dienststellen berücksichtigt werden.
 Art. 4a
 1 Die KGV ist die Vollzugsbehörde für die Beurteilung der Mittel und
-
 Einsatzpläne nach den Anhängen 2.1 Bst. o, 2.2 Bst. e, 2.3 Bst. h, 3.1 Bst.
 f und 3.2 Bst. d der StFV.
 2 Die anwendbaren Verfahren werden in einer Empfehlung der KGV
@@ -105,18 +104,14 @@ Vorgehen aus.
 
 Art. 6
 Der Vollzug der StFV ist wenn möglich mit dem Baugesuchsverfahren
-(Art. 169 ff. des Raumplanungs- und Baugesetzes, RPBG) oder den
-Genehmigungsverfahren
-der
-Ortsplanungen
-oder
-der
-Detailbebauungspläne zu koordinieren (Art. 79 ff. RPBG).
+(Art. 140 ff. des Raumplanungs- und Baugesetzes vom 2. Dezember 2008,
+RPBG) oder den Genehmigungsverfahren der Ortsplanungen oder der
+Detailbebauungspläne zu koordinieren (Art. 83 ff. RPBG).
 Art. 6a
-Die Gebühren für die Leistungen des Amtes werden gemäss dem Beschluss
-über die Gebühren des Amtes für Umwelt berechnet. Die Kosten für den
-Beizug von Fachleuten nach Artikel 4 Abs. 2 werden dem Inhaber der
-Anlage in Rechnung gestellt.
+Die Gebühren für die Leistungen des Amtes werden gemäss dem
+Beschluss über die Gebühren des Amtes für Umwelt berechnet. Die Kosten
+für den Beizug von Fachleuten nach Artikel 4 Abs. 2 werden dem Inhaber
+der Anlage in Rechnung gestellt.
 Art. 7
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
@@ -124,7 +119,14 @@ anfechtbar.
 Art. 8
 1 Dieser Beschluss tritt am 1. Juli 1992 in Kraft.
 2
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
 3
+
+Störfallverordnung – B
+
+810.14
+
+4
