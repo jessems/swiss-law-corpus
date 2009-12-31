@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/130832/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -364,11 +364,11 @@ Communes de la conférence régionale de Biel/Bienne-Seeland-Jura bernois
 
 50. Ligerz
 
-108. Tüscherz-Alfermée
+108. ... [Abrogé le 11. 11. 2009]
 
 51. Loveresse
 
-109. Twann
+109. Twann-Tüscherz [Teneur du 11. 11. 2009]
 
 52. Lüscherz
 
@@ -459,7 +459,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 15. Hermiswil
 
-42. Untersteckholz
+42. ... [Abrogé le 11. 11. 2009]
 
 16. Herzogenbuchsee
 
@@ -602,7 +602,7 @@ Périmètre
 La conférence régionale de Berne-Mittelland englobe le territoire de l’arrondissement administratif de
 Berne-Mittelland (région administrative de Berne-Mittelland) qui comprend les communes énumérées cidessous.
 Communes de la conférence régionale de Berne-Mittelland
-1. Aeschlen
+1. ... [Abrogé le 15. 10. 2008]
 
 52. Mattstetten
 
@@ -618,7 +618,7 @@ Communes de la conférence régionale de Berne-Mittelland
 
 55. Moosseedorf
 
-5. Ballmoos
+5. ... [Abrogé le 11. 11. 2009]
 
 56. Mühleberg
 
@@ -1373,7 +1373,10 @@ sur un règlement
 Appendice
 24.10.2007 O
 ROB 07–119; en vigueur dès le 1. 1. 2008
-Modification
+Modifications
 15.10.2008 O
 ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
-cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
+2010
+11.11.2009 O
+ROB 09–142; en vigueur dès le 1. 10. 2009
