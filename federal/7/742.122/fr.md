@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’accès au réseau ferroviaire
 742.122
 
 (OARF)
-du 25 novembre 1998 (Etat le 5 décembre 2006)
+du 25 novembre 1998 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 9a, 9b et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
@@ -81,10 +81,6 @@ c.
 
 accès au réseau: l’utilisation de l’infrastructure d’une autre entreprise ferroviaire (art. 9 LCF);
 
-d.
-
-sillon: tracé disponible, défini dans le temps et dans l’espace;
-
 RO 1999 1070
 1
 RS 742.101
@@ -92,9 +88,14 @@ RS 742.101
 1
 
 742.122
-e.
 
 Chemins de fer
+
+d.
+
+sillon: tracé disponible, défini dans le temps et dans l’espace;
+
+e.
 
 prix du sillon: la redevance pour l’utilisation de l’infrastructure.
 
@@ -104,9 +105,9 @@ Art. 3
 
 Autorisation d’accès au réseau
 
-1 L’Office fédéral des transports (office) accorde l’autorisation d’accès au réseau,
+1 L’Office fédéral des transports (OFT) accorde l’autorisation d’accès au réseau,
 
-pour dix ans au maximum, aux entreprises
+pour dix ans au maximum, aux entreprises: 2
 a.
 
 qui ont leur siège en Suisse et sont inscrites au registre suisse du commerce;
@@ -132,7 +133,7 @@ roviaire, l’entreprise requérante doit apporter la preuve qu’elle peut à t
 garantir une exploitation sûre et fiable (art. 9, al. 2, let. a, LCF).
 2 L’entreprise requérante et les personnes chargées de sa gestion ne doivent pas avoir
 
-été condamnées au cours des dix dernières années pour:2
+été condamnées au cours des dix dernières années pour:3
 a.
 
 un crime; ou
@@ -147,16 +148,19 @@ c.
 des infractions graves ou réitérées aux dispositions relatives à la sécurité du
 trafic ferroviaire ou aux prescriptions sur la circulation des trains; ou
 
-d.3 des infractions graves ou réitérées aux dispositions relatives au régime douanier.
+d.4 des infractions graves ou réitérées aux dispositions relatives au régime douanier.
 3 Aucun acte de défaut de biens ne doit exister à l’encontre de l’entreprise requérante
 
 ou des personnes chargées de sa gestion.
 
 2
 3
+4
 
 2
 
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Introduite par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
@@ -178,26 +182,25 @@ sont définies à l’annexe 1. Si la condition n’est pas remplie et qu’un a
 financier est en cours, une autorisation provisoire peut être octroyée pour une période maximale de six mois.
 2 Si les obligations financières dépassent les liquidités et les produits disponibles en
 
-Suisse, l’office fédéral peut exiger une garantie bancaire ou un cautionnement d’une
-entreprise suisse solvable.
-3 L’entreprise requérante doit prouver à l’office fédéral qu’elle est assurée contre les
+Suisse, l’OFT5 peut exiger une garantie bancaire ou un cautionnement d’une entreprise suisse solvable.
+3 L’entreprise requérante doit prouver à l’OFT qu’elle est assurée contre les consé-
 
-conséquences de la responsabilité civile pour au moins 100 millions de francs par
-sinistre ou elle doit présenter des sécurités équivalentes (art. 9, al. 2, let. d, LCF). Le
-contrat d’assurance doit contenir la disposition suivante: s’il arrive à échéance avant
-la date indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à
-couvrir malgré tout les prétentions en dommages et intérêts jusqu’au moment du
-retrait de l’autorisation selon les dispositions du contrat, mais au plus tard pendant
-les quinze jours à compter de la date à partir de laquelle l’office fédéral a été informé
-de la fin du contrat. Est réputé jour du retrait celui où la décision de retrait est entrée
-en force.
+quences de la responsabilité civile pour au moins 100 millions de francs par sinistre
+ou elle doit présenter des sécurités équivalentes (art. 9, al. 2, let. d, LCF). Le contrat
+d’assurance doit contenir la disposition suivante: s’il arrive à échéance avant la date
+indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir
+malgré tout les prétentions en dommages et intérêts jusqu’au moment du retrait de
+l’autorisation selon les dispositions du contrat, mais au plus tard pendant les quinze
+jours à compter de la date à partir de laquelle l’OFT a été informé de la fin du
+contrat. Est réputé jour du retrait celui où la décision de retrait est entrée en force.
 Art. 6
 
 Personnel
 
-1 Les indications fournies par l’entreprise requérante doivent montrer que les em-
+1 Les
 
-ployés possèdent les qualifications nécessaires pour une exploitation sûre, notamment aux termes de l’ordonnance du 23 novembre 1983 sur les chemins de fer4
+indications fournies par l’entreprise requérante doivent montrer que les
+employés possèdent les qualifications nécessaires pour une exploitation sûre, notamment aux termes de l’ordonnance du 23 novembre 1983 sur les chemins de fer6
 (OCF) (art. 9, al. 2, let. b, LCF).
 2 L’entreprise requérante doit prouver qu’elle respecte les prescriptions du droit du
 
@@ -209,48 +212,48 @@ Véhicules
 
 1 L’entreprise requérante doit prouver que les véhicules répondent aux exigences
 
-d’une exploitation sûre (art. 9, al. 2, let. c, LCF). Elle doit notamment garantir:
-
-4
+d’une exploitation sûre (art. 9, al. 2, let. c, LCdF). Elle doit notamment garantir
+qu’elle utilise uniquement des véhicules admis selon l’OCF7 ou selon des dispositions étrangères au moins équivalentes et dont la maintenance garantit la sécurité de
+l’exploitation.8
 5
 
-a.
+6
+7
+8
 
-qu’elle utilise uniquement les véhicules admis selon l’OCF5, selon des dispositions étrangères au moins équivalentes ou selon les dispositions de l’UIC
-et que leur contrôle périodique est garanti;
-
-b.
-
-que l’équipement des véhicules concorde avec celui des lignes, tel qu’il est
-fixé par l’office fédéral;
-
+Nouvelle expression selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme
+des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
+compte de cette modification dans tout le présent texte.
 RS 742.141.1
 RS 742.141.1
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 3
 
 742.122
-c.
 
 Chemins de fer
-
-que les prescriptions d’exploitation du gestionnaire de l’infrastructure sont
-observées.
 
 2 Les inscriptions figurant sur le véhicule doivent indiquer le pays d’immatriculation
 
 et la date du dernier contrôle périodique.
-Art. 8
+Art. 89
 
 Certificat de sécurité
 
-Le respect des dispositions sur le personnel à employer et les véhicules, par rapport
-aux lignes à utiliser et à la garantie de l’assurance responsabilité civile prescrite, de
-même que l’observation générale des dispositions de sécurité de ces lignes (art. 9,
-al. 2, let. f, LCF) doivent être confirmés à l’office fédéral, preuves à l’appui selon
-l’annexe 2, 30 jours avant l’ouverture de l’exploitation, puis au début de chaque
-année de l’horaire. Une fois le contrôle effectué, l’office fédéral délivre le certificat
-de sécurité pour les lignes correspondantes.
+1 Le respect des dispositions sur le personnel à employer et sur les véhicules, par
+
+rapport aux lignes à desservir, la garantie de l’assurance responsabilité civile prescrite et l’observation générale des dispositions de sécurité de ces lignes (art. 9, al. 2,
+let. f, LCdF) doivent être confirmés à l’OFT, preuves à l’appui selon l’annexe 2,
+30 jours avant la mise en exploitation, puis à l’expiration de la durée de validité.
+2 Une fois le contrôle effectué, l’OFT délivre le certificat de sécurité pour les lignes
+
+correspondantes.
+3 La
+
+durée de validité est déterminée par l’OFT en fonction des conditions
+d’exploitation. Elle est de trois ans au maximum.
 
 Chapitre 3
 
@@ -277,6 +280,8 @@ Obligations du gestionnaire de l’infrastructure
 
 natoire à son réseau
 
+9
+
 4
 
 a.
@@ -294,19 +299,21 @@ c.
 s’il n’impose aucune de condition technique qui ne soit pas prévue dans une
 loi ou une ordonnance;
 
-d.
-
-il publie les conditions fondamentales de l’accès au réseau, dans la mesure
-où elles ne sont pas mentionnées dans la présente ordonnance, ainsi que les
-caractéristiques techniques essentielles de la ligne telles que le profil (décli-
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 Accès au réseau ferroviaire
 
+d.
+
 742.122
 
-vité), les rayons des courbes, la longueur des voies d’évitement et des quais,
-la classe de la ligne, l’équipement de sécurité (art. 42 OCF6).
-2 L’office fédéral prescrit la manière dont les documents doivent être publiés.
+il publie les conditions fondamentales de l’accès au réseau, dans la mesure
+où elles ne sont pas mentionnées dans la présente ordonnance, ainsi que les
+caractéristiques techniques essentielles de la ligne telles que le profil (déclivité), les rayons des courbes, la longueur des voies d’évitement et des quais,
+la classe de la ligne, l’équipement de sécurité (art. 42 OCF10).
+
+2 L’OFT prescrit la manière dont les documents doivent être publiés.
 3 Le gestionnaire de l’infrastructure doit offrir à tous les conducteurs des véhicules
 
 moteurs les instructions nécessaires à l’acquisition des connaissances de la ligne.
@@ -316,7 +323,8 @@ Délais pour la réservation des sillons
 
 1 Les sillons sont attribués régulièrement sur la base de la procédure de l’horaire.
 
-L’office fédéral fixe les délais concernant les demandes de réservation et la procédure d’attribution en même temps que les dates relatives à la procédure de l’horaire.
+L’OFT fixe les délais concernant les demandes de réservation et la procédure
+d’attribution en même temps que les dates relatives à la procédure de l’horaire.
 2 Si une entreprise demande un sillon en dehors des délais prévus à l’al. 1, mais au
 
 moins 60 jours avant la première course, elle est informée dans les 30 jours si le
@@ -337,7 +345,7 @@ possible pour la réservation.
 5 L’autorisation d’accès au réseau et le certificat de sécurité ne sont pas nécessaires
 
 lors de l’attribution des sillons.
-Art. 11a7
+Art. 11a11
 
 Transfert de sillons
 
@@ -353,14 +361,10 @@ l’art. 9a LCF. En cas de réservations de même rang, il prend en considérati
 qui apporte la plus grande contribution de couverture.
 2 L’attribution d’un sillon est nulle si elle a eu lieu dans le but de contourner l’ordre
 
-des priorités.8
-3 Si un sillon n’est pas attribué ou ne l’est pas à l’heure souhaitée, les motifs de la
-
-décision doivent être communiqués à l’entreprise requérante.
-
-6
-7
-8
+des priorités.12
+10
+11
+12
 
 RS 742.141.1
 Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
@@ -374,6 +378,9 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1e
 
 Chemins de fer
 
+3 Si un sillon n’est pas attribué ou ne l’est pas à l’heure souhaitée, les motifs de la
+
+décision doivent être communiqués à l’entreprise requérante.
 4 Si, pour des raisons non imputables au gestionnaire de l’infrastructure, l’entreprise
 
 requérante renonce à utiliser un sillon attribué, elle est tenue de fournir des dommages et intérêts.
@@ -381,18 +388,18 @@ requérante renonce à utiliser un sillon attribué, elle est tenue de fournir d
 
 dans une mesure moindre que les conditions d’accès au réseau publiées le définissent, ce sillon peut être attribué à un autre requérant. Cette disposition n’est pas
 valable lorsque l’utilisateur du réseau ne peut pas influer sur la faible exploitation et
-que celle-ci n’a pas de causes économiques.9
-5 Sur proposition du gestionnaire de l’infrastructure, l’office fédéral peut accorder
+que celle-ci n’a pas de causes économiques.13
+5 Sur proposition du gestionnaire de l’infrastructure, l’OFT peut accorder entière-
 
-entièrement ou partiellement la priorité au trafic marchandises au sens de l’art. 9a,
-al. 3, LCF si c’est le seul moyen de l’écouler sur le rail. Quant aux tronçons servant
-à transporter au moins 1000 voyageurs par jour et par secteur, la priorité reste accordée chaque heure à une paire de trains du trafic régional et sur de longues distances.
+ment ou partiellement la priorité au trafic marchandises au sens de l’art. 9a, al. 3,
+LCF si c’est le seul moyen de l’écouler sur le rail. Quant aux tronçons servant à
+transporter au moins 1000 voyageurs par jour et par secteur, la priorité reste accordée chaque heure à une paire de trains du trafic régional et sur de longues distances.
 Si le nombre des passagers d’un secteur dépasse 4000, la priorité s’étendra à deux
 paires de trains.
 6 Les dispositions sur les transports pour la défense globale (art. 8a de la LF du
 
-4 oct. 1985 sur le transport public10) sont réservées.
-Art. 12a11
+4 oct. 1985 sur le transport public14) sont réservées.
+Art. 12a15
 
 Lignes surchargées
 
@@ -411,9 +418,29 @@ exploitée.
 4 Lorsqu’une ligne est surchargée, le gestionnaire de l’infrastructure en recherche les
 
 raisons et expose les mesures à court et à moyen termes pour y remédier. Il y a lieu
-de remettre cette analyse des capacités à l’Office fédéral dans un délai de trois mois
-après que la ligne a été déclarée surchargée.
-Art. 12b12
+de remettre cette analyse des capacités à l’OFT dans un délai de trois mois après que
+la ligne a été déclarée surchargée.
+
+13
+14
+
+15
+
+6
+
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+[RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856.
+RO 2009 5597 ch. III]. Voir actuellement la loi du 20 mars 2009 sur le transport des
+voyageurs (RS 745.1).
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+
+Accès au réseau ferroviaire
+
+Art. 12b16
+
+742.122
 
 Convention-cadre
 
@@ -421,25 +448,6 @@ Convention-cadre
 
 convention-cadre sur l’accès au réseau. Cette convention fixe les caractéristiques des
 sillons attribués.
-9
-10
-11
-12
-
-6
-
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-RS 742.40
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-
-Accès au réseau ferroviaire
-
-742.122
-
 2 La convention-cadre est conclue en général pour deux périodes d’horaire, mais au
 
 maximum pour dix ans.
@@ -475,7 +483,8 @@ gestionnaire de l’infrastructure et l’utilisateur du réseau. Elle sera réd
 langue officielle de la Suisse ou en anglais et établie en deux exemplaires.
 2 Elle indiquera au moins:
 
-13
+16
+17
 
 a.
 
@@ -488,7 +497,7 @@ informations à échanger dans ce cas;
 
 c.
 
-...13
+…17
 
 d.
 
@@ -501,6 +510,15 @@ la définition des sillons et de leur qualité;
 f.
 
 le prix du sillon et les données nécessaires pour le calcul de celui-ci;
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
+
+7
+
+742.122
+
+Chemins de fer
 
 g.
 
@@ -513,14 +531,6 @@ les conditions de retrait pour l’utilisateur du réseau (clause de dénonciati
 i.
 
 la (les) langue(s) officielle(s) à utiliser par le personnel.
-
-Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
-
-7
-
-742.122
-
-Chemins de fer
 
 3 S’il existe déjà une convention et si sa validité doit être enrichie d’un sillon, l’utili-
 
@@ -537,14 +547,15 @@ la convention passe sans autres formalités à un éventuel successeur légal.
 
 b.
 
-les écarts géographiques et temporels par rapport au sillon défini ne sont autorisés qu’en cas de force majeure.
+les écarts géographiques et temporels par rapport au sillon défini ne sont
+autorisés qu’en cas de force majeure.
 
 Art. 17
 
 Utilisation de la propre infrastructure
 
 Lorsqu’une entreprise utilise sa propre infrastructure, elle est tenue de fournir au
-préalable à l’office fédéral les indications prévues par l’art. 15, al. 2, let. d à g.
+préalable à l’OFT les indications prévues par l’art. 15, al. 2, let. d à g.
 
 Chapitre 6
 
@@ -563,21 +574,28 @@ prestations complémentaires.
 les mêmes barèmes.
 4 Les différenciations et les rabais autres que ceux prévus aux art. 19, 20 et 22 ne
 
-sont pas autorisés. Il est possible de conclure des conventions simplifiant les décomptes, mais il faut pouvoir prouver à tout moment que les tiers ne s’en trouvent
+sont pas autorisés. Il est possible de conclure des conventions simplifiant les
+décomptes, mais il faut pouvoir prouver à tout moment que les tiers ne s’en trouvent
 pas désavantagés.
 Art. 19
 
 Prix minimal
 
-Le prix minimal pour toutes catégories de trafic est constitué par les coûts marginaux standards. L’office fédéral les fixe sur la base des indications des gestionnaires
-de l’infrastructure et en vertu des principes suivants:
+Le prix minimal pour toutes catégories de trafic est constitué par les coûts marginaux standards. L’OFT les fixe sur la base des indications des gestionnaires de
+l’infrastructure et en vertu des principes suivants:18
+a.
+18
 
 8
 
-a.
-
 consommation d’énergie mesurée à partir du fil de contact; un prix minimum
 est aussi facturé pour les véhicules moteurs thermiques;
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
+
+Accès au réseau ferroviaire
+
+742.122
 
 b.
 
@@ -588,92 +606,101 @@ c.
 parts du personnel affecté à la circulation par train-km, étant admis que les
 installations de sécurité sont modernes et automatisées;
 
-Accès au réseau ferroviaire
-
 d.
-
-Art. 20
-
-742.122
 
 personnel et frais d’entretien supplémentaires des gares de jonction, mais
 uniquement dans la mesure où, sur demande de l’utilisateur du réseau, un
-train s’y arrête, commence ou termine son trajet.
+train s’y arrête, commence ou termine son trajet;
+
+e.19 frais supplémentaires de logistique pour les trains à grand gabarit sur les
+tronçons dont le profil d’espace libre n’est que partiellement approprié.
+Art. 2020
+
 Contribution de couverture
 
-1 Dans le trafic non concessionnaire, le gestionnaire d’infrastructure fixe la contri-
+1 Dans le transport des voyageurs non concessionnaire, la contribution de couverture
 
-bution de couverture pour chaque tronçon. Au moins un des paramètres suivants est
-déterminant pour la fixation des prix:
-a.
-
-la norme d’aménagement du tronçon;
-
-b.
-
-les atteintes portées par les véhicules à l’environnement (bruit, gaz d’échappement, toilettes ouvertes, etc.);
-
-c.
-
-la fréquentation du sillon aux heures de pointe et aux heures creuses, ainsi
-que la régularité et la fréquentation de la ligne;
-
-d.
-
-le prix offert par l’utilisateur du réseau, lorsque certains sillons font l’objet
-d’une grande demande ou qu’un sillon déterminé a été réservé à plusieurs
-reprises;
-
-e.
-
-les tonnes brutes-kilomètres (tb-km) et la vitesse maximale autorisée;
-
-f.
-
-les tonnes nettes-kilomètres (tn-km), quelle que soit la marchandise transportée, ou les voyageurs-kilomètres (v-km);
-
-g.
-
-l’écart par rapport à la vitesse normale et la caractéristique du roulement;
-
-h.
-
-les frais de planification, la qualité de la planification et la qualité effectivement obtenue sur le sillon;
-
-i.
-
-les dépenses particulières du gestionnaire de l’infrastructure pour certains
-services,
-
-j.
-
-les objectifs de la Confédération dans le cadre de la promotion du trafic
-combiné.
-
+s’élève à 0,0027 franc par kilomètre de l’offre, à l’exception des courses à vide.
 2 L’autorité concédante fixe de la manière suivante la contribution de couverture du
 
-trafic voyageurs soumis à concession:
+transport des voyageurs soumis à concession:
 a.
 
-Pour les services commandés, elle est toujours fixée 18 mois avant le début
-de l’année de l’horaire, après consultation des gestionnaires de l’infrastructure, des utilisateurs du réseau et des commanditaires concernés.
+pour les services commandés, elle est fixée 18 mois avant le début de
+l’année de l’horaire, après consultation des gestionnaires de l’infrastructure,
+des utilisateurs du réseau et des commanditaires concernés;
 
 b.
 
-Pour les autres services, elle est fixée lors de l’octroi de la concession, sur la
+pour les autres services, elle est fixée lors de l’octroi de la concession, sur la
 base de la demande et de la proposition des gestionnaires de l’infrastructure
 concernés; si la concession est octroyée pour plus de cinq ans, un contrôle
 périodique et une nouvelle fixation de la contribution de couverture doivent
 être prévus.
 
-3 Les contributions de couverture doivent être publiées (art. 10).
+3 Les contributions de couverture du transport des voyageurs soumis à concession
+
+doivent être publiées (art. 10).
+4 Aucune contribution de couverture n’est perçue dans le transport des marchandi-
+
+ses.
+Art. 20a21
+
+Bonus-bruit
+
+1 Sur demande, l’utilisateur du réseau a droit, pour des courses effectuées à l’aide de
+
+véhicules dotés de freins à disques, de freins à tambour ou de sabots de frein en
+matériau composite, à un bonus-bruit de:
+
+19
+20
+21
+
+a.
+
+0,5 centime par essieu-kilomètre pour les courses du transport des voyageurs;
+
+b.
+
+1 centime par essieu-kilomètre pour les autres courses.
+
+Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
 
 9
 
 742.122
-Art. 21
 
 Chemins de fer
+
+2 La requête porte sur une année civile et est adressée à l’OFT au cours de l’année
+
+suivante.
+3 Elle contient:
+
+a.
+
+une liste des véhicules pour lesquels le bonus-bruit est demandé;
+
+b.
+
+des indications sur l’équipement de freins desdits véhicules;
+
+c.
+
+la prestation kilométrique en essieux-kilomètres desdits véhicules.
+
+4 La requête accordée par l’OFT est présentée au gestionnaire de l’infrastructure
+
+concerné.
+5 Le bonus-bruit est restitué par le gestionnaire de l’infrastructure.
+
+Art. 21
 
 Prestations comprises dans le prix de base
 
@@ -709,19 +736,27 @@ dans le trafic marchandises, l’utilisation de la voie par un train dont la com
 incitative à la réduction au minimum des perturbations et à l’augmentation du rendement du réseau ferré. Ce système peut prévoir des peines conventionnelles pour la
 perturbation de l’exploitation du réseau, une indemnité pour les entreprises touchées
 par la perturbation et un barème de bonus pour des prestations qui dépassent le
-niveau de rendement prévu. L’Office fédéral règle les détails.14
+niveau de rendement prévu. L’OFT règle les détails.22
 Art. 22
 
 Prestations complémentaires
 
 1 Les gestionnaires de l’infrastructure définissent et publient de manière non discri-
 
-minatoire les prix des prestations supplémentaires suivantes, dans la mesure où celles-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):15
-
-14
-15
+minatoire les prix des prestations supplémentaires suivantes, dans la mesure où celles-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):23
+22
+23
 
 10
+
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+
+Accès au réseau ferroviaire
+
+742.122
 
 a.
 
@@ -753,36 +788,37 @@ g.
 
 triage dans les gares de triage;
 
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-
-Accès au réseau ferroviaire
-
 h.
-
-742.122
 
 mise à disposition d’un tronçon en dehors des heures d’exploitation habituelles;
 
-i.16 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage.
-2 Les prix visés à l’al. 1, let. a, à c et f doivent être fixés en fonction de la demande et
-de la valeur des immobilisations (liée au site). Les autres prix seront fixés par analogie selon les principes des art. 19 et 20.
+i.24 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage.
+2 Les prix visés à l’al. 1, let. a à c et f doivent être fixés en fonction de la rareté, de la
+
+demande et de la valeur des immobilisations (liée au site). Les autres prix seront
+fixés par analogie selon les principes de l’art. 19. Par ailleurs, il est possible de faire
+valoir au prorata les coûts financiers et d’amortissement d’installations qui servent
+principalement aux prestations complémentaires.25
 3 Les utilisateurs du réseau peuvent acheter des prestations telles qu’elles sont défi-
 
 nies à l’al. 1, let. i, auprès d’autres entreprises que les gestionnaires d’infrastructure,
 à des prix librement négociables. Dans ce cas, ces prestations sont considérées
-comme des prestations de service (art. 23).17
+comme des prestations de service (art. 23).26
 Art. 23
 
 Prestations de service
 
 Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires de l’infrastructure. Elles ne
 font pas partie de l’accès au réseau et comprennent notamment:
+
+24
+25
+26
+27
+
 a.
 
-...18
+…27
 
 b.
 
@@ -800,29 +836,10 @@ petit et le grand entretien, le nettoyage des véhicules;
 e.
 
 les prestations d’informatique et de télécommunication non liées à la circulation des trains proprement dite.
-
-Chapitre 7
-
-Surveillance de l’accès au réseau
-
-Art. 24
-
-Droit de contrôle du gestionnaire de l’infrastructure
-
-1 Le gestionnaire de l’infrastructure a le droit de vérifier par des sondages l’appli-
-
-cation des prescriptions par les utilisateurs du réseau. Sauf en cas de soupçon confirmé objectivement, les contrôles ne doivent pas entraver l’exploitation.
-2 Lorsque des passagers, des tiers, des installations ou d’autres trains sont visible-
-
-ment mis en danger, le gestionnaire de l’infrastructure peut interdire à un train de
-poursuivre sa course. Il en informe immédiatement l’office fédéral.
-
-16
-17
-18
-
 Introduite par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
 Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
@@ -830,32 +847,51 @@ Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
 11
 
 742.122
-Art. 25
 
 Chemins de fer
+
+Chapitre 7
+
+Surveillance de l’accès au réseau
+
+Art. 2428
+
+Droit de contrôle du gestionnaire de l’infrastructure
+
+1 Le gestionnaire de l’infrastructure a le droit de vérifier par des contrôles l’applica-
+
+tion des prescriptions par les utilisateurs du réseau. A moins de soupçons objectivement fondés, les contrôles ne doivent pas entraver l’exploitation.
+2 Les gestionnaires de l’infrastructure signalent à l’OFT les irrégularités constatées à
+
+l’occasion de ces contrôles.
+3 Si des passagers, des tiers, des installations ou d’autres trains sont manifestement
+
+mis en danger, le gestionnaire de l’infrastructure peut interdire à un train de poursuivre sa course. Il en informe l’OFT dans un délai de trois jours ouvrables.
+Art. 25
 
 Commission d’arbitrage
 
 1 L’organisation et le mode de fonctionnement de la commission d’arbitrage selon
 
-l’art. 40a LCF sont réglés par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.19
+l’art. 40a LCF sont réglés par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.29
 2 Les membres de la commission ne doivent pas être nécessairement des ressortis-
 
 sants suisses.
-3 La commission est soumise administrativement à l’office fédéral.
+3 La commission est soumise administrativement à l’OFT.
 4 Elle est tenue d’arrêter sa décision dans les deux mois suivant la fin de l’instruction
 
 et de la notifier aux parties.
 5 Lorsque la commission doit apprécier des questions de principe qui touchent la loi
 
-du 6 octobre 1995 sur les cartels20, elle consulte la commission des cartels. Dans sa
+du 6 octobre 1995 sur les cartels30, elle consulte la commission des cartels. Dans sa
 décision, elle mentionne l’avis de la commission.
 Art. 26
 
 Consultation des conventions
 
-1 L’office fédéral et la commission d’arbitrage peuvent demander au gestionnaire de
+1 L’OFT
 
+et la commission d’arbitrage peuvent demander au gestionnaire de
 l’infrastructure de leur soumettre les conventions pour consultation.
 2 Celui qui peut justifier d’un intérêt digne de protection, notamment celui qui utilise
 
@@ -863,33 +899,37 @@ un tronçon ou envisage de l’utiliser, peut demander qu’on lui communique le
 des sillons. La commission d’arbitrage statue sur les litiges concernant le droit de
 consultation.
 
-Chapitre 8
+28
+29
 
-Retrait de l’autorisation d’accès au réseau
-
-Art. 27
-1 L’office
-
-fédéral retire l’autorisation d’accès au réseau si le titulaire de
-l’autorisation ne remplit plus les conditions.
-
-2 Lorsque le titulaire d’une autorisation étrangère ne remplit plus les conditions des
-
-art. 4 à 8, l’office fédéral lui interdit l’accès au réseau. Il communique cette interdiction au service qui a délivré l’autorisation.
-3 Le retrait d’une autorisation étrangère reconnue en Suisse vaut aussi pour la Suisse.
-
-19
-
-20
+30
 
 12
 
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 Nouvelle teneur selon le ch. II 67 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 RS 251
 
+742.122
+
 Accès au réseau ferroviaire
+
+Chapitre 8
+
+Retrait de l’autorisation d’accès au réseau
+
+Art. 27
+1 L’OFT retire l’autorisation d’accès au réseau si le titulaire de l’autorisation ne
+
+remplit plus les conditions.
+2 Lorsque le titulaire d’une autorisation étrangère ne remplit plus les conditions des
+
+art. 4 à 8, l’OFT lui interdit l’accès au réseau. Il communique cette interdiction au
+service qui a délivré l’autorisation.
+3 Le retrait d’une autorisation étrangère reconnue en Suisse vaut aussi pour la Suisse.
 
 Chapitre 9
 
@@ -899,60 +939,75 @@ Art. 28
 
 Modification du droit en vigueur
 
-742.122
-
-1. L’ordonnance du 18 décembre 1995 sur les indemnités21 est modifiée comme
+1. L’ordonnance du 18 décembre 1995 sur les indemnités31 est modifiée comme
 suit:
 Art. 2
-...
+…
 Art. 5, al. 1, let. b et c
-...
+…
 Art. 28
-...
-2. L’annexe 1 de l’ordonnance du 3 février 1993 concernant l’organisation et la procédure des commissions fédérales de recours et d’arbitrage22 est modifiée comme
-suit:
-Département fédéral de l’environnement, des transports, de l’énergie
+…
+2. L’annexe 1 de l’ordonnance du 3 février 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage32 est modifiée
+comme suit:
+Département fédéral de
 et de la communication
+
+l’environnement,
+
+des
+
+transports,
+
+de
+
+l’énergie
+
 Insérer
-...
+…
+
+31
+32
+
+RS 742.101.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+[RO 1993 879 2079, 1996 518 art. 72 ch. 1 1799, 1997 2823, 1998 665, 1999 1070
+art. 28 ch. 2 3497, 2000 2847, 2001 2197 annexe ch. II 4 2747 3294 ch. II 1 3597,
+2002 3635 4160 art. 25, 2003 2122 ch. II 3, 2004 2155 5267, 2005 2695 ch. II 1.
+RO 2006 4705 ch. I 5]
+
+13
+
+742.122
 Art. 29
+
+Chemins de fer
 
 Dispositions transitoires
 
 1 Pour les services de transport commandés en vertu de l’ordonnance du 18 décem-
 
-bre 1995 sur les indemnités23, les prix des sillons valables lors de l’entrée en vigueur
+bre 1995 sur les indemnités33, les prix des sillons valables lors de l’entrée en vigueur
 de la présente ordonnance et les indemnités pour les gares et tronçons communs
 actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire
 2001/2002.
-
-21
-22
-23
-
-RS 742.101.1. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 173.31. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 742.101.1
-
-13
-
-742.122
-
-Chemins de fer
-
 2 Les entreprises de transport concessionnaires dont les véhicules circulaient sur des
 
 voies étrangères avant l’entrée en vigueur de la présente ordonnance verront leurs
 demandes d’autorisation d’accès au réseau être traitées comme des demandes de
-renouvellement de cette autorisation. L’office fédéral accordera un délai de 6 à
-24 mois pour les adaptations nécessaires qui résultent du nouveau droit. Aucun certificat de sécurité n’est nécessaire pendant ce délai.
+renouvellement de cette autorisation. L’OFT accordera un délai de 6 à 24 mois pour
+les adaptations nécessaires qui résultent du nouveau droit. Aucun certificat de sécurité n’est nécessaire pendant ce délai.
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+33
+
 14
+
+RS 742.101.1
 
 Accès au réseau ferroviaire
 
@@ -989,8 +1044,8 @@ charges pesant sur le patrimoine de l’entreprise.
 2. Le requérant ne présente notamment pas la capacité financière requise lorsque
 des arriérés considérables d’impôts ou de cotisations sociales sont dus pour l’activité
 de l’entreprise.
-3. L’office fédéral peut exiger notamment la présentation d’un rapport d’expertise et
-de documents appropriés établis par une banque, un commissaire aux comptes ou un
+3. L’OFT peut exiger notamment la présentation d’un rapport d’expertise et de
+documents appropriés établis par une banque, un commissaire aux comptes ou un
 expert comptable. Ces documents doivent comporter des informations relatives aux
 points visés au ch. 1.
 
@@ -1000,19 +1055,21 @@ points visés au ch. 1.
 
 Chemins de fer
 
-Annexe 2
-(art. 8)
+Annexe 234
+(art. 8, al. 1)
 
-Preuves pour le certificat de sécurité
-Pour que le certificat de sécurité puisse être délivré dans les délais, les documents
-suivants doivent être annexés à la requête:
+Preuves à fournir pour l’obtention du certificat de sécurité
+Afin que le certificat de sécurité puisse être délivré dans les délais, les documents
+suivants doivent être joints à la demande:
+
+34
 
 16
 
 a.
 
 description du système de gestion de la sécurité, par tronçon et en fonction
-des règles du maintien de la qualité;
+des règles de garantie de la qualité;
 
 b.
 
@@ -1020,25 +1077,41 @@ analyse des risques et mesures de sécurité ordonnées sur cette base;
 
 c.
 
-liste du personnel engagé dans des fonctions relevant de la sécurité et indication de sa formation et de ses qualifications;
+liste des catégories de personnel chargé d’activités déterminantes pour la
+sécurité, avec les effectifs et une déclaration formelle selon laquelle le personnel en question dispose des qualifications requises;
 
 d.
 
-liste des véhicules à employer et leur homologation, éventuellement
-l’admission du type de véhicule;
+liste des véhicules à utiliser, avec leur admission ou homologation de série;
 
 e.
 
-comparaison, sous forme de tableau, des exigences posées aux véhicules en
-fonction des tronçons, avec la présentation des caractéristiques effectives des
-véhicules selon leur homologation;
+tableau comparatif des conditions requises par chaque tronçon en termes de
+véhicules et des propriétés effectives des véhicules conformément à
+l’admission;
 
 f.
 
-attestation de l’assurance responsabilité civile ou preuve de sûretés équivalentes;
+attestation d’assurance responsabilité civile ou preuve de sûretés pour un
+montant équivalent;
 
 g.
 
-déclaration formelle (attestation) de l’utilisateur du réseau selon laquelle,
-après un contrôle interne, les dispositions de sécurité seront appliquées en ce
-qui concerne les tronçons à utiliser.
+déclaration formelle (attestation) par laquelle l’utilisateur du réseau
+s’engage, après un contrôle interne, à respecter les dispositions de sécurité
+concernant les lignes à utiliser;
+
+h.
+
+déclaration formelle indiquant que les équipements de véhicules sont
+conformes à l’équipement des lignes tel qu’il a été constaté par l’OFT ou
+que la tolérabilité des écarts a été vérifiée lors de l’analyse des risques visée
+à la let. b;
+
+i.
+
+déclaration formelle stipulant que les prescriptions d’exploitation du gestionnaire de l’infrastructure seront respectées et que les écarts éventuels
+seront déclarés.
+
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
