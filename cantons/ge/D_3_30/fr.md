@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175219/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/175221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -405,14 +405,17 @@ Art. 27A(43) Exonération totale
 a) à son conjoint;
 b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant.
 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une
-imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre
 
-2000.
+imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009. (53)
 Art. 28(50) Exemptions
 1 Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but
 de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
-2 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la
-portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.
+2 Le Conseil d'Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de
+service public ou d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions
+du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits
+d’enregistrement octroyées à des institutions à l’étranger.(53)
+3 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la
+portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.(53)
 Art. 29 Capital de dotation d’une fondation
 1 Le capital de dotation des fondations est soumis aux dispositions du présent titre.
 Personnes morales
@@ -496,11 +499,11 @@ Il n’est perçu qu’un droit fixe de 10 F sur les actes translatifs à titre 
 Art. 39 Exercice du droit de réméré
 Il n’est perçu qu’un droit de 1‰ sur l’acte constatant le retour de l’immeuble au vendeur, lorsqu’il résulte de l’exercice d’un droit de réméré.
 Art. 40 Exercice d’un droit de préemption légal
+
 En cas d’exercice d’un droit de préemption légal, les droits perçus sur le premier acte de vente sont remboursés à la personne qui les a acquittés, après l’enregistrement de l’acte
 constatant le transfert de l’immeuble au bénéficiaire du droit de préemption.
 Art. 41 Rescision de vente
 1 En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi
-
 du débiteur des droits, la restitution de ces derniers.
 2 Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté, lors de la rescision de la vente, la bonne foi du débiteur des nouveaux
 droits et ordonné cette restitution.
@@ -588,11 +591,11 @@ Art. 54 Ventes volontaires aux enchères publiques de biens mobiliers
 1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
 2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au
 conseiller d’Etat chargé du département des finances,(27) 10 jours au moins avant le début de la vente.
+
 3 Ces droits sont perçus sur le produit brut des ventes.
 4 Le conseiller d’Etat chargé du département des finances (27) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus.
 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année. (29)
 6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds communaux et des récoltes sur pied, ainsi que celles que fait un particulier de
-
 son bétail ou de son matériel de ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est propriétaire ou fermier.
 Art. 55 Ventes aux enchères ordonnées par autorité de justice
 Les ventes aux enchères publiques de biens mobiliers ordonnées par autorité de justice dans les cas de tutelle, de curatelle et d’administration d’office sont soumises au droit de 1%.
@@ -625,6 +628,11 @@ Art. 60 Dation en paiement
 La dation en paiement est soumise aux droits d’enregistrement applicables au transfert des biens et des droits qui en font l’objet.
 Art. 61 Cession à la masse
 Il n’est dû qu’un droit fixe de 5 F sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers, en cas de faillite ou de concordat.
+Art. 61A(53) Restructurations
+1 Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des articles 20, alinéa 1, de la loi sur l’imposition des personnes physiques, du
+27 septembre 2009, et 24, alinéas 3 et 3 quater de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
+2 En cas de non-respect du délai de blocage prévu par les lois mentionnées à l'alinéa précédent, les droits d’enregistrement sont perçus après coup. Le droit de procéder à la reprise
+des droits se prescrit par 5 ans à compter de la date du non-respect du délai de blocage.
 
 Titre VI Partages
 Art. 62 Principe
@@ -671,6 +679,7 @@ Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’
 de partage, sur le capital abandonné en contrepartie de la rente, sans préjudice du droit de donation, si cet abandon constitue une donation indirecte.
 Art. 66 Autres partages
 1 Dans les actes de partage autres que ceux visés aux articles 62, 63 et 64, le droit de vente est perçu sur les soultes et retours. Il est perçu en outre le droit de partage sur le surplus
+
 de la valeur des biens, y compris sur les reprises du conjoint survivant, s’il s’agit de liquidation successorale. Ces dispositions s’appliquent notamment aux partages autres que le
 premier partage entre héritiers ainsi qu’à ceux intervenus entre colégataires ou entre codonataires.
 Acte de cession par un héritier
@@ -683,7 +692,6 @@ l’inscription au registre foncier soit faite conformément aux droits successo
 Mutation en propriété commune
 
 2 L’acte de mutation en communauté héréditaire, en communauté prolongée ou en communauté en liquidation n’est taxé qu’au même droit fixe.
-
 Art. 68 Constitution d’une indivision de famille
 1 La constitution d’une indivision de famille est soumise à un droit fixe de 10 F, si les biens de cette indivision proviennent aux indivis d’un héritage; les autres biens apportés à
 l’indivision par les membres de celle-ci sont soumis au droit de vente.
@@ -758,6 +766,7 @@ augmentées.
 3 Dans les 2 cas ci-dessus, le droit est perçu pour le temps restant à courir.
 
 Titre IX(5) Contrats d’entreprise et contrats analogues
+
 Art. 83(5) Taux
 1 Le droit d’enregistrement du contrat d’entreprise ou de tout autre contrat analogue, notamment contrat d’architecte, contrat « clés en mains », est fixé au taux de 1% du prix ou de la
 valeur de toutes les prestations prévues dans le contrat.
@@ -768,7 +777,6 @@ du bien-fonds, ainsi qu’à celle de la construction éventuellement déjà eff
 1%.
 
 Titre X Obligations de payer
-
 Art. 84(14) Taux
 Il est perçu un droit de 0,65% sur le montant des sommes dues en vertu de reconnaissances de dette, de tous actes emportant obligation de payer une somme et de tous
 engagements similaires.
@@ -838,6 +846,7 @@ Art. 100 Tarif
 1 Tout acte de cautionnement, même garanti par une constitution de gage immobilier, est soumis aux droits fixes suivants :
 a) 2 F pour les cautionnements d’un montant total exprimé ne dépassant pas 10 000 F;
 b) 4 F pour les cautionnements d’un montant total exprimé supérieur à 10 000 F, mais ne dépassant pas 20 000 F;
+
 c) 10 F pour les cautionnements d’un montant total exprimé supérieur à 20 000 F, mais ne dépassant pas 50 000 F;
 d) 20 F pour les cautionnements d’un montant total exprimé supérieur à 50 000 F, mais ne dépassant pas 100 000 F;
 e) 50 F pour les cautionnements d’un montant total exprimé supérieur à 100 000 F.
@@ -926,6 +935,7 @@ b) les actes d’attestation d’héritiers;
 c) les envois en possession résultant d’ordonnances de la Justice de paix; toutefois, ceux délivrés en application de l’article 466 du code civil en faveur d’institutions désignées
 par le droit cantonal sont exempts de droit;
 d) les actes de constitution de conseils de famille;
+
 e) les actes d’émancipation.
 Art. 116 Droit fixe de 2 francs
 Sont soumis au droit fixe de 2 F :
@@ -937,7 +947,6 @@ e) le consentement du conjoint à l’adoption;
 f) les souscriptions d’actions de sociétés anonymes, et de parts de sociétés à responsabilité limitée; le droit est perçu pour chaque souscripteur;
 g) les inventaires dressés par les notaires, les juges de paix, les autorités tutélaires et communales; le droit est perçu sur chaque vacation, sous réserve des dispositions
 mentionnées aux articles 120 et 121;
-
 h) les réquisitions de radiation au registre foncier; si celles-ci donnent lieu à un prix ou à une prestation quelconque, le droit de vente prévu à l’article 33 est exigible. Dans les
 autres cas, les droits prévus par la présente loi selon la nature de l’acte ou de l’opération sont exigibles. Les parties sont tenues de donner dans l’acte ou dans une annexe toutes
 précisions nécessaires à la perception des droits;
@@ -1019,6 +1028,7 @@ dans le canton, le jour de la signature du compromis d’arbitrage.
 4 Ces jugements sont soumis :
 a) à un droit fixe de 20 F;
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 F, sur toute condamnation au paiement de sommes ou à des prestations; il n’est perçu aucun centime
+
 additionnel sur ces droits;(32)
 c) aux droits prévus par la présente loi sur tous les actes et opérations mentionnés dans la minute et ses annexes, à moins que lesdits actes et opérations n’aient été
 préalablement enregistrés.
@@ -1030,7 +1040,6 @@ a) les jugements, décisions et ordonnances préparatoires, provisoires ou provi
 b) les jugements, décisions et ordonnances rendus dans les cas où le ministère public intente une action;
 c) les jugements rendus tant par voie de procédure accélérée que par voie de procédure sommaire, en application des articles 19, lettres a à f, 20 à 22 et 24, de la loi du 16 mars
 1912 d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, et ceux prévus à l’article 8 de la loi d’application du code civil et du code
-
 des obligations, du 7 mai 1981;(10)
 d) les jugements rendus en application de l’article 3, lettres d, f et i, et 5, alinéa 2, de la loi d’application du code civil et du code des obligations, du 7 mai 1981; (9)
 e) les jugements relatifs aux faillites et aux concordats;
@@ -1108,6 +1117,7 @@ propriété qu’en nue-propriété ou usufruit.
 Art. 136 Dispositions relatives au conservateur du registre foncier
 1 Le conservateur du registre foncier est tenu de faire enregistrer tous les actes dressés par lui dont l’enregistrement est obligatoire en application de la présente loi.
 2 Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée ou qui ne résulte pas d’un titre enregistré.
+
 Art. 137 Dispositions relatives au service de surveillance des fondations et des institutions de prévoyance
 1 Le service de l’Etat chargé de la surveillance des fondations et des institutions de prévoyance est tenu d’informer l’administration de l’enregistrement et du timbre de toute libéralité
 faite aux institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où il en a eu connaissance.
@@ -1117,7 +1127,6 @@ Art. 138 Dispositions relatives aux parties
 de la présente loi.
 2 Cette obligation incombe solidairement aux donateur et donataire, aux cohéritiers en matière de partage successoral et aux époux dont le régime matrimonial est modifié ou liquidé.
 Art. 139 Dispositions à cause de mort
-
 1 Les dépositaires de dispositions à cause de mort ne sont pas tenus de les faire enregistrer du vivant des testateurs, même si elles revêtent la forme authentique.
 2 Toutefois, les pactes successoraux donnant lieu à un transfert de biens quelconques ou au paiement d’une indemnité avant le décès du disposant doivent être enregistrés dans le
 délai prévu à l’article 154.
@@ -1195,6 +1204,7 @@ Art. 152 Dispositions relatives au préposé à l’enregistrement
 1 Dès le dépôt de la pièce à enregistrer ou de la déclaration relative aux opérations soumises à l’enregistrement, le préposé à l’enregistrement doit procéder :
 a) en vue de la perception des droits, au contrôle de la nature et de la valeur des éléments de l’acte ou de l’opération;
 b) à la transcription résumée de l’acte ou de l’opération sur un registre destiné à cet effet; il mentionne le droit afférent à chacune des dispositions donnant lieu à taxation.
+
 Attestation d’enregistrement et de paiement
 
 2 La mention de l’enregistrement est apposée par le préposé à l’enregistrement sur les pièces et déclarations d’opérations. Elle comprend la date de l’enregistrement, le numéro du
@@ -1288,6 +1298,7 @@ Art. 164 Assistance judiciaire
 Art. 165 Envoi d’un bordereau
 1 L’administration de l’enregistrement et du timbre envoie un bordereau dans les cas où la loi prévoit une telle notification, notamment pour le recouvrement des droits prévus aux
 articles 45, 57, alinéa 5, et 130, ainsi que dans le cas où cette administration le juge nécessaire.
+
 2 Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique les modalités de réclamation et de recours.
 3 Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration d’opération que lorsque la totalité des droits a été acquittée.
 Art. 166 Solidarité
@@ -1296,7 +1307,6 @@ et les parties aux compromis et jugements arbitraux.
 2 En matière de donations, le donateur est subsidiairement responsable du paiement des droits, intérêts et frais.
 Art. 167 Lieu de paiement
 1 Les droits d’enregistrement sont payables à la caisse de l’Etat de Genève.
-
 2 (23)
 Maintien du droit de recours de l’Etat
 
@@ -1374,6 +1384,7 @@ maximum égale au montant de la différence des droits dus par le fait du suppl�
 favorise.
 Art. 176 Dispositions diverses
 1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
+
 2 Le directeur de l’administration de l’enregistrement et du timbre fixe la quotité des amendes prévues aux articles 174 et 175.
 3 Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
 Art. 177 Poursuite pénale
@@ -1382,7 +1393,6 @@ Art. 177 Poursuite pénale
 3 (47)
 4 (47)
 5 La complicité est punissable.(47)
-
 6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération.
 7 (47)
 8 Le département des finances (27) adresse la plainte au procureur général qui décide de la poursuite pénale.
@@ -1465,6 +1475,7 @@ présenter sa réclamation ou son recours en temps utile et qu’il l’a prése
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
 Art. 185 Prescription en matière fiscale
 1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
+
 a) 2 ans :
 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de
 l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
@@ -1476,7 +1487,6 @@ conformément à ces dispositions; en cas de vente de l'immeuble selon l'article
 b) 5 ans :
 1° à compter de la date à laquelle l’acte ou l’opération obligatoirement soumis à l’enregistrement aurait dû être assujetti à cette formalité,
 2° à compter du jour de l’enregistrement de l’acte ou de l’opération en cas d’omission, de fausse déclaration des biens ou de simulation.
-
 2 Toutefois, la prescription de 5 ans ne court que du décès du donateur pour les donations faites aux héritiers légaux et institués.
 3 Sans préjudice des dispositions ci-dessus, les droits d’enregistrement, intérêts, amendes, frais et débours se prescrivent par 5 ans à compter de leur exigibilité.
 4 Les articles 129 et 142 du code des obligations sont applicables par analogie.
@@ -1504,143 +1514,17 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 D 3 30
 
 L sur les droits d’enregistrement
 
-Date d'adoption
-
-Entrée en vigueur
-
-09.10.1969
-
-01.01.1970
-
-29.05.1970
-20.11.1970
-19.02.1971
-01.12.1972
-21.09.1973
-
-21.06.1971
-—
-03.04.1971
-01.01.1973
-03.11.1973
-
-01.10.1975
-10.11.1978
-17.05.1979
-
-15.11.1975
-01.07.1978
-01.07.1979
-
-07.05.1981
-25.06.1981
-18.03.1982
-24.06.1983
-15.09.1983
-01.12.1983
-
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1984
-12.11.1983
-01.01.1984
-
-12.03.1987
-10.04.1987
-10.04.1987
-05.06.1987
-04.11.1988
-02.03.1990
-09.11.1990
-19.09.1991
-—
-12.02.1993
-
-01.01.1986
-13.06.1987
-01.08.1987
-01.08.1987
-01.01.1989
-01.01.1990
-12.01.1991
-01.01.1992
-01.01.1993
-01.01.1995
-
-29.04.1993
-
-01.01.1994
-
-17.09.1993
-25.03.1994
-28.04.1994
-23.06.1994
-16.12.1994
-15.12.1995
-26.01.1996
-08.11.1996
-29.05.1997
-18.12.1997
-11.06.1999
-
-13.11.1993
-01.07.1994
-25.06.1994
-01.01.1995
-01.01.1995
-01.01.1996
-23.03.1996
-11.01.1997
-01.01.1998
-01.01.1998
-01.01.2000
-
-25.06.1999
-03.12.1999
-17.12.1999
-15.12.2000
-04.10.2001
-13.12.2002
-08.02.2004
-08.02.2004
-
-21.08.1999
-01.01.2000
-01.01.2000
-01.01.2001
-01.01.2002
-01.01.2003
-04.03.2004
-01.06.2004
-
-26.06.2004
-17.12.2004
-08.06.2006
-17.11.2006
-
-01.01.2004
-01.01.2005
-01.01.2006
-27.01.2007
-
-20.05.2007
-30.11.2007
-01.06.2008
-
-01.01.2007
-01.01.2008
-01.01.2009
-
-26.06.2008
-18.09.2008
-
-01.01.2009
-01.01.2009
+09.10.1969 01.01.1970
 
 Modifications et commentaires :
 1. n.t. : 180/1; a. : 179/6-7
@@ -1711,3 +1595,119 @@ n.t. : 6/u, 11/1, 28, 42, 51, 74/1, 74/2, 89
 51. n.t. : 167A/1, 181/1, 181/3, 181/4, 182/1 phr. 1, 186/1
 52. n.t. : 177/9, 178/7, 179 (note), 179/1, 179/2, 179/3, 179/5, 180/1, 184/4;
 a. : 170/2, 184/2
+53. n. : (d. : 28/2 >> 28/3) 28/2, 61A;
+n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition
+des personnes physiques, du 27 septembre 2009 » : 27A/2
+
+29.05.1970
+20.11.1970
+19.02.1971
+01.12.1972
+21.09.1973
+
+21.06.1971
+—
+03.04.1971
+01.01.1973
+03.11.1973
+
+01.10.1975 15.11.1975
+10.11.1978 01.07.1978
+17.05.1979 01.07.1979
+
+07.05.1981
+25.06.1981
+18.03.1982
+24.06.1983
+15.09.1983
+01.12.1983
+
+01.01.1982
+01.01.1982
+01.01.1982
+01.01.1984
+12.11.1983
+01.01.1984
+
+12.03.1987
+10.04.1987
+10.04.1987
+05.06.1987
+04.11.1988
+02.03.1990
+09.11.1990
+19.09.1991
+—
+12.02.1993
+
+01.01.1986
+13.06.1987
+01.08.1987
+01.08.1987
+01.01.1989
+01.01.1990
+12.01.1991
+01.01.1992
+01.01.1993
+01.01.1995
+
+29.04.1993 01.01.1994
+
+17.09.1993
+25.03.1994
+28.04.1994
+23.06.1994
+16.12.1994
+15.12.1995
+26.01.1996
+08.11.1996
+29.05.1997
+18.12.1997
+11.06.1999
+
+13.11.1993
+01.07.1994
+25.06.1994
+01.01.1995
+01.01.1995
+01.01.1996
+23.03.1996
+11.01.1997
+01.01.1998
+01.01.1998
+01.01.2000
+
+25.06.1999
+03.12.1999
+17.12.1999
+15.12.2000
+04.10.2001
+13.12.2002
+08.02.2004
+08.02.2004
+
+21.08.1999
+01.01.2000
+01.01.2000
+01.01.2001
+01.01.2002
+01.01.2003
+04.03.2004
+01.06.2004
+
+26.06.2004
+17.12.2004
+08.06.2006
+17.11.2006
+
+01.01.2004
+01.01.2005
+01.01.2006
+27.01.2007
+
+20.05.2007 01.01.2007
+30.11.2007 01.01.2008
+01.06.2008 01.01.2009
+26.06.2008 01.01.2009
+18.09.2008 01.01.2009
+27.09.2009 01.01.2010
