@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/87309/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/87310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-2/2008
+1/2010
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-2/2008
+1/2010
 
 Geschäftsreglement des Regierungsrates
 
@@ -174,7 +174,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-2/2008
+1/2010
 
 3
 
@@ -238,7 +238,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-2/2008
+1/2010
 
 Geschäftsreglement des Regierungsrates
 
@@ -278,7 +278,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-2/2008
+1/2010
 
 5
 
@@ -330,7 +330,7 @@ Claudius Graf-Schelling, Dr. iur.
 
 6
 
-2/2008
+1/2010
 
 172.1
 
@@ -361,14 +361,14 @@ Generalsekretariat;
 Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt
 für Berufsbildung und Berufsberatung; Sportamt;
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
-Das Departement ist auch für die Verwaltung des Lotterie- und des SportToto-Fonds zuständig und verkehrt mit der Pädagogischen Hochschule
-Thurgau.
+Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie für die Verwaltung des Lotterie- und des Sport-Toto-Fonds.
+Es verkehrt mit der Pädagogischen Hochschule Thurgau.
 
-1) Fassung gemäss RRB vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+1) Fassung gemäss RRB vom 24. November 2009, in Kraft gesetzt auf den 1. Ja-
 
-nuar 2008.
+nuar 2010.
 
-2/2008
+1/2010
 
 7
 
@@ -406,4 +406,4 @@ Thurgau AG. Es ist auch zuständig für das Salzregal.
 
 8
 
-2/2008
+1/2010
