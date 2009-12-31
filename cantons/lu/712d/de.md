@@ -3,106 +3,17 @@ jurisdiction: "LU"
 number: "712d"
 title: "Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60755/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11497"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-712d
-
-Titel
-
-Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach
-
-Abkürzung
-Datum
-
-21. Juni 1996
-
-Inkrafttreten
-
-1. Juli 1996
-
-Fundstelle
-
-G 1996 139
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (111KB)
-
-Tabelle der Änderungen der Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach vom 21. Juni 1996 (G 1996 139)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Planungs- und
-Bauverordnung
-Änderung
-Änderung
-
-27. 11. 01
-
-—
-
-G 2001 385
-
-§§ 10, 11
-
-geändert
-
-12. 12. 06
-11. 12. 07
-
-—
-—
-
-G 2006 451
-G 2007 445
-
-§ 12
-§§ 2, 11
-
-geändert
-geändert
-
-2.
-3.
-
-1
-
-SRL Nr. 712d
+Nr. 712d
 Verordnung
 zum Schutz des Mettlenmooses
 in der Gemeinde Eschenbach
-vom 21. Juni 1996*
+vom 21. Juni 1996* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
@@ -131,6 +42,9 @@ Das geschützte Gebiet wird in eine Naturschutzzone und in eine Pufferzone einge
 
 Die Zonen sind in einem Plan 1:2000 vom 21. Juni 1996 eingezeichnet. Der Plan ist
 Bestandteil dieser Verordnung.
+3
+Der Plan liegt in der Gemeinde Eschenbach und in der Dienststelle Landwirtschaft und
+Wald2 zur Einsicht auf. 3
 
 * G 1996 139
 1
@@ -140,11 +54,7 @@ SRL Nr. 709a
 
 Nr. 712d
 
-3
-Der Plan liegt in der Gemeinde Eschenbach und in der Dienststelle Umwelt und Energie zur Einsicht auf.2
-
 §3
-
 Bauten und Anlagen
 Bauten und Anlagen im Sinn dieser Verordnung sind
 a. Hoch- und Tiefbauten aller Art,
@@ -158,11 +68,10 @@ II. Schutzbestimmungen
 §4
 
 Nutzungsbeschränkung in der Naturschutzzone
-
-1
-
 In der Naturschutzzone, die aus den Torfstichweihern, deren Uferpartien, den Schilfund Riedflächen sowie andern naturnahen und standortbedingten Lebensräumen für Tiere und Pflanzen besteht, sind alle Nutzungen und Vorkehrungen, die dem Schutzzweck
 der Verordnung zuwiderlaufen, verboten.
+1
+
 2
 
 Insbesondere ist es untersagt,
@@ -188,7 +97,9 @@ die Naturschutzzone nachteilig auswirken, untersagt.
 1
 
 2
-
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 2, 5, 6, 8 und 11 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+3
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 Nr. 712d
@@ -196,6 +107,7 @@ Nr. 712d
 3
 
 2
+
 Insbesondere ist es untersagt,
 a. Bauten und Anlagen zu errichten oder ihren Zweck vollständig zu ändern,
 b. Dünger aller Art auszubringen,
@@ -203,7 +115,7 @@ c. Ackerbau zu betreiben,
 d. Gartenbau zu betreiben,
 e. Pflanzenbehandlungsmittel auszubringen,
 f. Laub, Garten- und sonstige Abfälle zu deponieren,
-g. Tiere weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und Energie3,
+g. Tiere weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Landwirtschaft und Wald,
 h. Feuer zu entfachen,
 i. Hunde laufen zu lassen.
 3
@@ -214,72 +126,68 @@ Weg betreten werden.
 §6
 
 Pflege und Bewirtschaftung
-
-1
-
 Die Pflege und Mahd der geschützten Gebiete bleibt grundsätzlich den Bewirtschaftern
 überlassen.
+1
+
 2
+
 Die Streue ist einmal pro Jahr im Zeitraum von Mitte September bis Mitte Februar zu
 mähen und wegzuführen. Im Rahmen von Bewirtschaftungsvereinbarungen mit der
-Dienststelle Umwelt und Energie kann von dieser Bestimmung abgewichen werden.
+Dienststelle Landwirtschaft und Wald kann von dieser Bestimmung abgewichen werden.
 3
 
 Die Flächen der Pufferzone sind mindestens einmal pro Jahr zu mähen, und das
 Schnittgut ist wegzuführen. Als frühester Schnittzeitpunkt gilt der 1. Juli. Im Rahmen
-von Bewirtschaftungsvereinbarungen mit der Dienststelle Umwelt und Energie kann
-dieser vorverlegt werden.
+von Bewirtschaftungsvereinbarungen mit der Dienststelle Landwirtschaft und Wald
+kann dieser vorverlegt werden.
+
 4
+
 Wird die Pflege und Bewirtschaftung der Naturschutz- oder der Pufferzone vernachlässigt, sorgt der Kanton dafür. Die Grundeigentümer und Bewirtschafter haben nach § 28
-Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz4 die erforderlichen Pflegemassnahmen zu dulden.
+Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz 4 die erforderlichen Pflegemassnahmen zu dulden.
 
 §7
 
 Pflanzen- und Tierschutz
-
+In der Naturschutz- und in der Pufferzone dürfen unter Vorbehalt der Mahd von Streueflächen und Extensivwiesen sowie sporadischer Pflegemassnahmen Pflanzen weder geschnitten, gepflückt, ausgegraben und ausgerissen noch auf andere Weise zum Absterben gebracht werden.
 1
 
-In der Naturschutz- und in der Pufferzone dürfen unter Vorbehalt der Mahd von Streueflächen und Extensivwiesen sowie sporadischer Pflegemassnahmen Pflanzen weder geschnitten, gepflückt, ausgegraben und ausgerissen noch auf andere Weise zum Absterben gebracht werden.
+2
 
-3
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den
-§§ 5, 6, 8 und 11 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt
-und Energie» ersetzt.
+In diesen Zonen ist es untersagt, Tiere zu töten, zu verletzen, zu fangen und zu stören
+oder ihre Eier, Larven, Puppen, Nester und Brutstätten zu beschädigen, zu zerstören oder
+wegzunehmen. Vorbehalten bleibt § 8.
 4
+
 SRL Nr. 709a
 
 4
 
 Nr. 712d
 
-2
-In diesen Zonen ist es untersagt, Tiere zu töten, zu verletzen, zu fangen und zu stören
-oder ihre Eier, Larven, Puppen, Nester und Brutstätten zu beschädigen, zu zerstören oder
-wegzunehmen. Vorbehalten bleibt § 8.
-
 §8
 
 Jagd und Fischerei
-
-1
-
 In der Naturschutz- und in der Pufferzone ist die Einzeljagd vom 1. September bis Ende Februar erlaubt. Die Entenjagd ist insgesamt an zwei Tagen in den Monaten Oktober
 bis Dezember erlaubt. Diese Vorschriften sind in die Jagdpachtverträge aufzunehmen.
+1
+
 2
+
 Aus seuchenpolizeilichen Gründen kann von den Bestimmungen in Absatz 1 abgewichen werden. Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich. Für die
 Verhütung von Wildschäden gilt Artikel 12 Absätze 1 und 2 des Bundesgesetzes über
 die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 19865.
 3
-Der Zugang zu den fischbaren Weihern wird mittels Vereinbarungen mit der Dienststelle Umwelt und Energie örtlich und zeitlich festgelegt. Fischeinsätze sind zum Schutz
-der Amphibien nicht erlaubt.
+
+Der Zugang zu den fischbaren Weihern wird mittels Vereinbarungen mit der Dienststelle Landwirtschaft und Wald örtlich und zeitlich festgelegt. Fischeinsätze sind zum
+Schutz der Amphibien nicht erlaubt.
 
 §9
-
 Kleingehölze
 In der Naturschutzzone sind Pflegemassnahmen für Kleingehölze nach Massgabe des
 Amtes für Natur- und Landschaftsschutz durchzuführen. Im übrigen gilt die Verordnung
-zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 19896.
-
+zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 6.
 § 10
 
 Ausnahmen
@@ -289,15 +197,24 @@ b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvo
 1
 
 2
+Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 7,
+die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 8
+und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 19899. 10
 
-Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 19997,
-die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 19798
-und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 19899.10
+§ 11
+
+Zuständigkeit
+Zuständig ist
+a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG11 die Dienststelle
+Raumentwicklung, Wirtschaftsförderung und Geoinformation 12 gemäss § 58 der
+Planungs- und Bauverordnung vom 27. November 2001 13, 14
+1
 
 5
 
-SR 922
+SR 922.0
 SRL Nr. 717
+7
 SR 101
 8
 SR 700
@@ -306,46 +223,44 @@ SRL Nr. 735
 10
 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar
 2002 (G 2001 385).
+11
+SR 700
 6
-7
 
 Nr. 712d
 
-§ 11
-
 5
-Zuständigkeit
 
-1
-
-Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG11 die Dienststelle
-Raumentwicklung, Wirtschaftsförderung und Geoinformation12 gemäss § 58 der
-Planungs- und Bauverordnung vom 27. November 200113,14
-b. für Baubewilligungen die Gemeinde,15
-c. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+b. für Baubewilligungen die Gemeinde, 15
+c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 2
 
-Die Dienststelle Umwelt und Energie ist bei sämtlichen Bewilligungsverfahren für
+Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für
 Bauten und Anlagen anzuhören.
 
 III. Widerhandlungen
 § 12
 
 Strafbestimmungen
-
+Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 16 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen
+oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 17
 1
 
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz16 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen
-oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.17
 2
+
 Wer die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 sowie 9 verletzt, wird gemäss
-§ 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz18 mit Busse bis zu
+§ 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz 18 mit Busse bis zu
 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-11
+IV. Schlussbestimmungen
+§ 13
+Inkrafttreten
+Die Verordnung tritt am 1. Juli 1996 in Kraft. Sie ist zu veröffentlichen.
 
-SR 700
+Luzern, 21. Juni 1996
+Im Namen des Regierungsrates
+Der Schultheiss: Fellmann
+12
 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
 13
 SRL Nr. 736
@@ -360,20 +275,8 @@ SRL Nr. 709a
 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 18
 SRL Nr. 709a
-12
 
 6
+Der Staatsschreiber: Baumeler
 
 Nr. 712d
-
-IV. Schlussbestimmungen
-§ 13
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Juli 1996 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 21. Juni 1996
-Im Namen des Regierungsrates
-Der Schultheiss: Fellmann
-Der Staatsschreiber: Baumeler
