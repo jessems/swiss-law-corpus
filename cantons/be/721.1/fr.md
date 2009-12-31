@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108275/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ Ordonnance
 sur les constructions (OC)
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0], 54 du décret du 22 mars
-1994 concernant la procédure d’octroi du permis de construire (DPC) [RSB 725.1], 5 de la loi du 6 octobre
-1940 sur l’introduction du Code pénal suisse (LiCPS) [RSB 311.1], 33 de la loi du 14 mai 1981 sur l’énergie
-(LEn) [RSB 741.1], 30 de la loi du 8 septembre 1999 sur la protection du patrimoine (LPat) [RSB 426.41] et
-36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE) [RS 814.01], [Teneur du
-24. 6. 2009]
-
+1994 concernant la procédure d'octroi du permis de construire (DPC) [RSB 725.1], 5 de la loi du 6 octobre
+1940 sur l'introduction du Code pénal suisse (LiCPS) [Abrogée par L du 9. 4. 2009 sur le droit pénal cantonal
+(LDPén); RSB 311.1], 33 de la loi du 14 mai 1981 sur l'énergie (LEn) [RSB 741.1] , 30 de la loi du 8
+septembre 1999 sur la protection du patrimoine (LPat) [RSB 426.41] et 36 de la loi fédérale du 7 octobre
+1983 sur la protection de l'environnement (LPE) [RS 814.01], [Teneur du 24. 6. 2009]
 arrête:
 I. Dispositions générales
 Art. 1 [Teneur du 29. 10. 2008]
@@ -2242,15 +2241,16 @@ Art. 101
 1. Compétence pour les lacs et les rivières sans souveraineté communale
 1 La compétence d'autoriser les projets de construction sur les lacs et les rivières qui ne sont soumis à la
 
-souveraineté d'aucune commune échoit au préfet. [Teneur du 26. 10. 1994]
+souveraineté d'aucune commune échoit à la préfecture. [Teneur du 14. 10. 2009]
 2 Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la
 
 limite de laquelle les eaux concernées sont attenantes. [Teneur du 26. 10. 1994]
-3 Lorsque l'attribution de la compétence est litigieuse, le préfet tranche entre les communes d'un même
+3 Lorsque l'attribution de la compétence est litigieuse, la préfecture. [Teneur du 14. 10. 2009] tranche entre
 
-district; si plusieurs districts sont concernés, l'Office des affaires communales et de l'organisation du
-territoire [Teneur du 10. 11. 1993] tranche. [Ancien alinéa 2]
-4 ... [Abrogés le 26. 10. 1994]
+les communes d'un même arrondissement administratif [Teneur du 14. 10. 2009] ; si plusieurs
+arrondissements administratifs [Teneur du 14. 10. 2009] sont concernés, l'Office des affaires communales
+et de l'organisation du territoire [Teneur du 10. 11. 1993] tranche. [Ancien alinéa 2]
+4 ... [Abrogé le 26. 10. 1994]
 
 Art. 101a
 2. Approbation d'octroi du permis de construire dans une zone réservée cantonale
@@ -2368,10 +2368,10 @@ dispositions de la présente ordonnance, et le cas échéant, de les faire exéc
 46 ss de la loi sur les constructions [RSB 721.0]).
 Art. 108
 9. Infractions, peines [Ancien titre marginal 8]
+
 1 Les infractions aux dispositions de la présente ordonnance sont punies d'une amende de 10 000 francs
 
 au plus. Dans les cas graves, l'amende peut être portée à 40 000 francs au plus. Dans les cas de peu de
-
 gravité, elle s'élève à 1000 francs au plus.
 2 Le premier alinéa n'est pas applicable aux infractions qui doivent être punies conformément à l'article 51
 
@@ -2555,10 +2555,10 @@ Art. 118
 4.1.1 Examen préalable
 1 Les règlements de construction, les plans de zone et les plans de quartier, accompagnés du rapport sur
 
-l'information et la participation de la population et des explications requises ou des rapports techniques
-doivent être adressés pour examen préalable au préfet à l'intention de l'Office des affaires communales et
-de l'organisation du territoire, le nombre d'exemplaires étant fixé d'entente avec ce dernier, cas par cas.
-[Teneur du 26. 10. 1994]
+l’information et la participation de la population et des explications requises ou des rapports techniques,
+doivent être adressés à l’Office des affaires communales et de l’organisation du territoire, le nombre
+d’exemplaires étant fixé d’entente avec ce dernier, au cas par cas. Une copie de la lettre
+d’accompagnement est transmise à la préfecture. [Teneur du 14. 10. 2009]
 2 Pour les bâtiments et installations de nature particulière (art. 19 et 20 LC [RSB 721.0] ) et pour les plans
 
 de quartier pour les zones à planification obligatoire (art. 72, 3e al. et 92 ss. LC [RSB 721.0]), des
@@ -2603,11 +2603,12 @@ ordonner des mesures particulières ou accorder des facilités pour la pose des 
 des motifs importants l'exigent. L'information des voisins et de la collectivité par des moyens suffisants doit
 cependant être garantie.
 Art. 120
-4.1.3 Obligation de la commune et du préfet [Teneur du 26. 10. 1994]
-1 Après leur adoption par la commune, les plans et prescriptions doivent être remis immédiatement au
+4.1.3 Obligations de la commune et de la préfecture [Teneur du 14. 10. 2009]
+1 Après leur adoption par la commune, les plans et prescriptions doivent être remis immédiatement à
 
-préfet à l'intention de l'Office des affaires communales et de l'organisation du territoire, le nombre
-d'exemplaires étant fixé dans le rapport de l'examen préalable. [Teneur du 26. 10. 1994]
+l’Office des affaires communales et de l’organisation du territoire, le nombre d’exemplaires étant fixé dans
+le rapport de l’examen préalable. Une copie de la lettre d’accompagnement est transmise à la préfecture.
+[Teneur du 14. 10. 2009]
 2 Le président et le secrétaire de l'organe compétent pour prendre la décision attestent l'adoption de cette
 
 dernière en la signant; le secrétaire atteste de plus le déroulement réglementaire de la procédure de dépôt
@@ -2627,13 +2628,9 @@ c
 
 un rapport du conseil communal sur les oppositions non vidées avec un préavis motivé.
 
-4 Avant de les transmettre à l'Office des affaires communales et de l'organisation du territoire [Teneur du
+4 La préfecture informe l’Office des affaires communales et de l’organisation du territoire des recours
 
-10. 11. 1993], le préfet vérifie si les dossiers rentrés sont complets et formellement exacts. Il réclame les
-
-documents manquants et renvoie les documents inexacts à la commune pour correction. Il informe l'Office
-des affaires communales et de l'organisation du territoire des recours formés [Teneur du 29. 10. 2008]
-contre les prescriptions à approuver.
+formés contre les prescriptions et les plans à approuver. [Teneur du 14. 10. 2009]
 Art. 120a [Introduit le 24. 6. 2009]
 4.1.4 Plans de zones sous forme numérique, modèle de données
 1 Lors de toute révision totale de leur réglementation fondamentale en matière de construction, ainsi que
@@ -2736,9 +2733,9 @@ permis de construire et peut être attaquée conjointement avec cette dernière 
 alinéas 1 à 6]
 
 Art. 122b [Introduit le 26. 10. 1994]
-
 6. Plan de quartier ayant valeur de permis de construire
 Pour qu'un plan de quartier ait valeur de permis de construire général ou ordinaire au sens de l'article 88,
+
 alinéa 6 [Teneur du 24. 6. 2009] de la loi sur les constructions [RSB 721.0], il convient de respecter, en plus
 des dispositions des articles 45 et 46 du décret concernant la procédure d'octroi du permis de construire
 [RSB 725.1] , les prescriptions suivantes dans le cadre de la procédure de son édiction: [Teneur du 25. 5.
@@ -2941,24 +2938,27 @@ l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
 ROB 05–59; en vigueur dès le 1. 8. 2005
 26.10.2005 O
 
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 24.10.2007 O
 ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
 9.4.2008 O
 ROB 08–42 (II.); O sur l'hôtellerie et la restauration (OHR); en vigueur dès le 1. 7. 2008
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 1.4.2009 O
 ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en vigueur dès le 1. 7. 2009
 24.6.2009 O
 ROB 09–71; en vigueur dès le 1. 9. 2009
 Disposition transitoire
-Dix ans au plus après l’entrée en vigueur de la présente modification, chaque commune doit remettre son
+Dix ans au plus après l'entrée en vigueur de la présente modification, chaque commune doit remettre son
 plan de zones sous forme numérique pour approbation.
+14.10.2009 O
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
