@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "630.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65782/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/65784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12750"
 format: "pdf"
 ---
@@ -88,6 +88,7 @@ Finanzausgleichsverordnung
 
 630.11
 
+5 Prozent bei einer Steuerkraft von mehr als 120 Prozent,
 10 Prozent bei einer Steuerkraft von mehr als 130 Prozent,
 15 Prozent bei einer Steuerkraft von mehr als 140 Prozent,
 20 Prozent bei einer Steuerkraft von mehr als 150 Prozent.
@@ -108,11 +109,11 @@ b. der verbleibende Restbetrag:
 zum Steuerkraftausgleich voll angerechnet wird,
 ½ nach der überdurchschnittlichen Steuerbelastung.
 2
+
 Massgebend für die Verteilung des Lastenausgleichs ist die Differenz
 zwischen Normaufwand- und Normsteuerertrag je Gemeinde. Der
 festgesetzte Betrag wird im Verhältnis dieser Differenz auf die
 beitragsberechtigten Gemeinden verteilt.7
-
 Art. 68
 
 Rechnungswesen
@@ -149,10 +150,10 @@ Gemeinden offensichtlich wirtschaftlicher erfüllt werden können;
 c. Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb
 ihres Aufgabenbereichs liegen.
 3
+
 Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach den
 Finanzausgleichskriterien des betreffenden Verteiljahres auf die übrigen
 Einwohnergemeinden zu verteilen.
-
 Art. 8
 
 Zuständigkeiten
@@ -205,12 +206,12 @@ LB XXII, 342; geändert durch das Gesetz über die Aufgabenteilung zwischen Kant
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
 (ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das
 Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006, Anhang
-[Abstimmungsvorlage vom 21. Mai 2006, S. 73] und 806), und Nachtrag vom
-10. September 2009, in Kraft rückwirkend seit 1. Januar 2009 (ABl 2009, 1548)
+[Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806), und Nachtrag vom
+10. September 2009, in Kraft rückwirkend seit 1. Januar 2009, Art. 4 seit 1. Januar
+2010 (ABl 2009, 1548)
 GDB 630.1
 Eingefügt durch Art. 131 Bst. a des Bildungsgesetzes vom 16. März 2006
-Fassung gemäss Art. 27 des Gesetzes über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001
+Fassung gemäss Nachtrag vom 10. September 2009
 Einleitungssatz geändert durch Art. 131 Bst. b des Bildungsgesetzes vom 16. März
 2006
 Geändert durch Nachtrag vom 10. September 2009
