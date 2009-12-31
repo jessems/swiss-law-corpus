@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/50a920b2-3b2d-4f13-bbce-0b9964c2dc4e/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/af2769b6-db4d-43af-aecf-7cc1ba436412/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "portal-html"
 ---
@@ -498,9 +498,7 @@ décrète
 
 <sup>3</sup> Le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée est alimenté par la cinquième partie du montant des taxes perçues par l'Etat sur les loteries, tombolas et lotos.
 
-###### Art. 60 Participation des communes[^53]
-
-<sup>1</sup> La répartition des dépenses et revenus entre Etat et communes, engagés en vertu de la présente loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
+###### Art. 60 …[^53]
 
 # Titre VI Recours et sanctions pénales
 
