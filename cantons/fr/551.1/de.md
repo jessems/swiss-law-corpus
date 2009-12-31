@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29348/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -729,6 +729,12 @@ a) für Dienstleistungen, die hauptsächlich im Interesse von
 Privatpersonen erbracht werden;
 b) für bestimmte Auslagen im Zusammenhang mit Verrichtungen der
 Gerichtspolizei.
+c) für die gesamten oder einen Teil der Kosten des Ordnungs- und
+Schutzdienstes anlässlich von sportlichen oder kulturellen
+Veranstaltungen. Diese Kosten sind von denjenigen Personen zu
+tragen, die an Gewalttätigkeiten beteiligt waren sowie von den
+Organisatoren der Veranstaltung, falls diese ihre Pflichten im Bereich
+der Sicherheit in schwerwiegender Weise verletzt haben.
 Art. 43
 
 Hilfeleistung Dritter
@@ -742,24 +748,22 @@ Gemeinwesen und ihrer Amtsträger, das sinngemäss Anwendung findet.
 2 Die Direktion kann dem Dritten, der massgeblich dazu beigetragen hat,
 eine schwere strafbare Handlung zu verhüten oder den Täter einer solchen
 Handlung zu ermitteln, eine Belohnung zusprechen.
-6. KAPITEL
-Schlussbestimmungen
-Art. 44
 
-Aufhebung bisherigen Rechts
-
-1 Es werden aufgehoben:
-
-a) das Gesetz vom 16. März 1852 über die Organisation des
-Landjägerkorps;
-b) das Gesetz vom 12. Mai 1920 zur Gründung eines
-Sicherheitspolizeikorps;
 15
 
 Kantonspolizei – G
 
 551.1
 
+6. KAPITEL
+Schlussbestimmungen
+Art. 44
+Aufhebung bisherigen Rechts
+1 Es werden aufgehoben:
+a) das Gesetz vom 16. März 1852 über die Organisation des
+Landjägerkorps;
+b) das Gesetz vom 12. Mai 1920 zur Gründung eines
+Sicherheitspolizeikorps;
 c) das Gesetz vom 28. September 1988 über die Abschaffung der
 kantonalen Militärgerichtsbarkeit (Aufhebung der diesbezüglichen
 Gesetzgebung und Übergangsregelung).
@@ -788,6 +792,13 @@ b) Einführungsgesetz zum Strafgesetzbuch
 Das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch wird wie
 folgt geändert:
 …
+
+16
+
+Kantonspolizei – G
+
+551.1
+
 Art. 47
 
 c) Gesetz zur Ausführung der Bundesgesetzgebung über den
@@ -799,13 +810,6 @@ Art. 48
 d) Organisationsgesetz der Anstalten von Bellechasse
 Das Organisationsgesetz vom 10. Februar 1933 der Anstalten von
 Bellechasse wird wie folgt geändert:
-
-16
-
-Kantonspolizei – G
-
-551.1
-
 …
 Art. 49
 e) Jagdgesetz
@@ -834,3 +838,9 @@ Inkrafttreten
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 26.3.1991).
 
 17
+
+Kantonspolizei – G
+
+551.1
+
+18
