@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122130/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -228,26 +228,24 @@ Notariatsregister des Kantons Bern eingetragenen Notarinnen und Notare zur Eröf
 Verfügungen und zur Ausstellung von Erbenscheinen gemäss der Notariatsgesetzgebung vorbehalten.
 [Eingefügt am 22. 11. 2005]
 
-Art. 7 [Fassung vom 14. 3. 1995]
+Art. 7 [Fassung vom 28. 3. 2006]
 III. Regierungsstatthalter
 Der Regierungsstatthalter ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
 Obligationenrecht vorgesehenen Fällen:
-ZGB
-Art. 330. Feststellung der zu ersetzenden Auslagen für den Unterhalt eines Findelkindes;
+ZGB Art. 330. Feststellung der zu ersetzenden Auslagen für den Unterhalt eines Findelkindes;
 Art. 371. Mitteilung der Freiheitsstrafen an die Vormundschaftsbehörde zum Zwecke der Bevormundung;
-Art. 397 b. Anordnung der fürsorgerischen Freiheitsentziehung;
-Art. 518. Aufsicht über Willensvollstrecker; [ Fassung vom 3. 9. 1939]
+Art. 397b. Anordnung der fürsorgerischen Freiheitsentziehung;
+Art. 518. Aufsicht über Willensvollstrecker;
 Art. 570, 574, 575 und 576. Entgegennahme von Erbschaftsausschlagungen und Anordnung der
 daherigen Massnahmen;
 Art. 580 und 581. Bewilligung und Anordnung des öffentlichen Inventars;
 Art. 588. Entgegennahme der Erklärung der Erben nach Durchführung des öffentlichen Inventars;
 Art. 593 und 595. Bewilligung und Anordnung der amtlichen Liquidation;
 Art. 602 Abs. 3. Bestellung der Vertretung einer Erbengemeinschaft;
-Art. 609. Behördliche Mitwirkung bei der Erbteilung; [ Fassung vom 3. 9. 1939]
-Art. 882. Überwachung der Auslosung von Anleihensgülten und der Tilgung abbezahlter Titel;
+Art. 609. Behördliche Mitwirkung bei der Erbteilung;
 OR
-Art. 246 Abs. 2. Begehren um Vollziehung von im Interesse des Amtsbezirks oder mehrerer Gemeinden
-desselben liegenden Auflagen gegenüber einem Beschenkten.
+Art. 246 Abs. 2. Begehren um Vollziehung von im Interesse des Verwaltungskreises oder mehrerer
+Gemeinden desselben liegenden Auflagen gegenüber einem Beschenkten.
 Art. 8 [Fassung vom 26. 11. 1998]
 IV. Staatsanwaltschaft [Fassung vom 26. 11. 1998]
 1 Die Staatsanwaltschaft ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
@@ -260,9 +258,9 @@ PartG Art. 9 Abs. 2. Klage auf Ungültigerklärung der eingetragenen Partnerscha
 vorbehalten.
 Art. 9 [Fassung vom 14. 3. 1995]
 V. Regierungsrat
-
 Der Regierungsrat oder die von ihm bezeichnete Direktion ist die zuständige Behörde in folgenden vom
 Zivilgesetzbuch und vom Obligationenrecht vorgesehenen Fällen:
+
 ZGB [Fassung vom 19. 2. 2004]
 Art. 15 und 431. Mündigerklärung;
 Art. 30. Bewilligung der Namensänderung;
@@ -322,8 +320,8 @@ Rechtsgeschäfte bleiben vorbehalten.
 Art. 12
 II. Durch den Zivilstandsbeamten
 ... [Aufgehoben am 8. 2. 1978]
-
 Art. 13 [Fassung vom 14. 3. 1995]
+
 B. Veröffentlichung
 I. Im allgemeinen
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen
@@ -347,10 +345,10 @@ Handelsamtsblatt bleibt vorbehalten.
 2 Ebenso bleibt die Befugnis der zuständigen Behörde zu weitern angemessenen Publikationen
 
 vorbehalten.
-Art. 16a [Eingefügt am 14. 3. 1995]
+Art. 16a [Fassung vom 28. 3. 2006]
 IV. Sprache
-1 Die öffentlichen Register werden in der Sprache des Amtsbezirks geführt.
-2 Für den Amtsbezirk Biel regelt der Regierungsrat das Nähere durch Verordnung.
+1 Die öffentlichen Register werden in der Sprache des Verwaltungskreises geführt.
+2 Für den Verwaltungskreis Biel/Bienne regelt der Regierungsrat das Nähere durch Verordnung.
 
 Zweiter Abschnitt: Personenrecht
 Art. 17 [Fassung vom 26. 11. 1998]
@@ -374,8 +372,8 @@ Die Zivilstandsämter leiten die Mutationen in der zentralen Datenbank gemäss A
 Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) [SR 210] an die für die
 Einwohnerregisterführung zuständigen Gemeinden weiter. Die Meldung kann auf elektronischem Weg
 erfolgen.
-
 Art. 19 [Fassung vom 26. 11. 1998]
+
 4. Vorschriften des Regierungsrates [Fassung vom 28. 11. 2006]
 1 Der Regierungsrat erlässt die zum Vollzug des Bundesrechts und des kantonalen Rechts nötigen
 
@@ -471,6 +469,7 @@ zur Verfügung stehen.
 2 Er kann entweder eigene Beratungsstellen schaffen oder kommunale, kirchliche oder private Träger
 
 durch Verträge und finanzielle Unterstützung dazu veranlassen, diese kantonale Aufgabe wahrzunehmen.
+
 3 Partnerschaftsberatungsstellen gemäss Absatz 2 gelten als institutionelle Leistungsangebote nach dem
 
 Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) [BSG 860.1]. Die
@@ -532,8 +531,8 @@ Appellationshof und eröffnet sein Urteil den Beteiligten und dem Regierungsstat
 
 Art. 24
 E. Kinderfürsorge
-
 I. Im allgemeinen [Fassung vom 22. 11. 1989]
+
 Die Vormundschaftsbehörde ist unter ihrer Verantwortlichkeit (Art. 31 Abs. 2 EG) verpflichtet, jeder
 unmündigen Person, die sich nicht unter der elterlichen Sorge [Fassung vom 19. 2. 2004] befindet, einen
 Vormund zu bestellen.
@@ -598,7 +597,6 @@ Sozialdienste) unterliegen der Beschwerde an die Vormundschaftsbehörde.
 
 der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] unterliegen der Beschwerde an die
 Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] .
-
 3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an den
 
 Appellationshof des Obergerichts weitergezogen werden. Für das Verfahren gelten die Bestimmungen von
@@ -654,9 +652,9 @@ zuständige Behörde [Einleitungssatz Fassung vom 19. 2. 2004]
 1. für die Behandlung von Beschwerden gegen die Verweigerung der Zustimmung zur
 Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB; [Fassung vom 19. 2. 2004]
 2. ... [Aufgehoben am 8. 2. 1978]
-
 3. für die Entgegennahme von Anzeigen betreffend Eintritt eines Bevormundungsfalles (Art. 368,
 369 und 371 ZGB);
+
 4. für die Veröffentlichung der vorläufigen Entziehung der Handlungsfähigkeit (Art. 386 Abs. 2
 ZGB);
 5. für die Entlassung des Beistandes aus der Vermögensverwaltung (Art. 439 Abs. 2 ZGB);
@@ -714,10 +712,10 @@ Art. 34
 4. Bei widersprochenem Antrag
 a Untersuchung
 1 In allen andern Fällen übermacht der Regierungsstatthalter die Akten dem Gerichtspräsidenten.
-
 2 Der Gerichtspräsident verfährt gemäss Artikel 32 Absätze 1 und 2. Ausserdem holt er die nach Artikel
 
 374 ZGB erforderlichen Gutachten ein. [Fassung vom 14. 3. 1995]
+
 3 ... [Aufgehoben am 14. 3. 1995]
 
 Art. 35
@@ -765,18 +763,18 @@ Bevormundung.
 
 Dritte erkennbar ist oder wenn geistig Behinderte mit Sicherheit für alle grösseren verpflichtenden
 Rechtsgeschäfte nicht urteilsfähig sind.
-Art. 39
-7. Vogtsrodel
-Die Vormundschaftsbehörde und die Aufsichtsbehörde führen über sämtliche Vormundschaften und
-Beistandschaften der Gemeinde oder des Bezirkes ein Verzeichnis.
+Art. 39 [Fassung vom 28. 3. 2006]
+7. Vormundschaftsverzeichnis
+Die Vormundschaftsbehörde und die Aufsichtsbehörde führen ein Verzeichnis über sämtliche
+Vormundschaften und Beistandschaften der Gemeinde oder des Verwaltungskreises.
 Art. 40
 8. Beschränkung der Handlungsfähigkeit und Aufhebung der Entmündigung
 Für die Beschränkung der Handlungsfähigkeit (Art. 395 ZGB) sowie für die Aufhebung der Entmündigung
 und die Aufhebung der Beistandschaft des Beirates (Art. 433 und 439 Abs. 3 ZGB) findet das Verfahren
 der Artikel 31 bis 38 EG sinngemässe Anwendung.
 Art. 40a [Fassung vom 19. 2. 2004]
-
 IIa. Beschwerde bei Verweigerung der Zustimmung zur Eheschliessung
+
 Die Frist für Beschwerden bei der Vormundschaftsbehörde gegen die Verweigerung der Zustimmung zur
 Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB beträgt zehn Tage. Auf das weitere Verfahren findet
 Artikel 40b Anwendung.
@@ -832,7 +830,6 @@ IX. Rechnungsablage
 1 Die Rechnung des Vormundes soll die vollständige Angabe der Einnahmen und der Ausgaben während
 
 der Rechnungsperiode enthalten.
-
 2 Wenn eine Einnahme oder eine Ausgabe infolge Weisung der vormundschaftlichen Behörden gemacht
 
 worden ist, so ist das Datum der Weisung dabei anzumerken.
@@ -989,18 +986,19 @@ Verwahrung der Notarin oder des Notars. [Fassung vom 22. 11. 2005]
 Art. 63
 D. Öffentliches Inventar
 I. Zuständige Behörde
-Das Begehren auf Anordnung eines öffentlichen Inventars ist dem Regierungsstatthalter, in dessen Bezirk
-der Erblasser seinen letzten Wohnsitz gehabt hat, einzureichen.
+Das Begehren auf Anordnung eines öffentlichen Inventars ist dem Regierungsstatthalter, in dessen
+Verwaltungskreis [Fassung vom 28. 3. 2006] der Erblasser seinen letzten Wohnsitz gehabt hat,
+einzureichen.
 Art. 64
 II. Verfahren
 1. Im allgemeinen
 1 Der Regierungsstatthalter ernennt auf den unverbindlichen Vorschlag der Erben zur Durchführung des
 
 Inventars einen Massaverwalter, der die Rechte und Pflichten eines Beistandes hat.
+
 2 Er führt die Aufsicht über die Durchführung des Inventars und entscheidet unter Vorbehalt der
 
 Weiterziehung über Beschwerden der Erben.
-
 Art. 65
 2. Inventaraufnahme
 1 Der Massaverwalter hat sich die Erbschaft vom Beamten, der die Siegel angelegt hat, übergeben zu
@@ -1058,9 +1056,9 @@ V. Gebühren des Staates
 ... [Aufgehoben am 21. 5. 2000]
 Art. 71
 VI. Andere Fälle des öffentlichen Inventars
+
 Die Bestimmungen über das öffentliche Inventar (Art. 63 bis 70 EG) finden sinngemässe Anwendung auf
 den Rechnungsruf beim Anfalle einer Erbschaft an das Gemeinwesen (Art. 592 ZGB).
-
 Art. 72 [Fassung vom 21. 5. 2000]
 E. Kosten
 I. Allgemeines
@@ -1113,6 +1111,7 @@ und können als solche mit den Gebäuden mitverpfändet werden.
 Kraft und gilt nach Inkrafttreten des Zivilgesetzbuches als Ausdruck bisheriger Übung.
 Art. 76
 B. Neues Land, herrenlose und öffentliche Sachen, dauernde Bodenverschiebung
+
 I. Neues Land [Fassung vom 21. 6. 1995]
 1 Entsteht durch Anschwemmung, Anschüttung, Bodenverschiebung, Veränderung im Laufe oder Stand
 
@@ -1174,9 +1173,9 @@ Für eingeschossige An- und Nebenbauten, die nicht für den dauernden Aufenthalt
 Tieren bestimmt sind, genügt ein Grenzabstand von 2 m, sofern die mittlere Fassadenhöhe dieser Bauten
 4 m und ihre Grundfläche 60 m2 nicht übersteigen.
 Art. 79b [Eingefügt am 7. 6. 1970]
+
 3. Vorspringende Bauteile
 Vorspringende offene Bauteile, wie Vordächer, Vortreppen, Balkone, dürfen von der Umfassungsmauer
-
 aus gemessen höchstens 1,20 m in den Grenzabstand hineinragen.
 Art. 79c [Eingefügt am 7. 6. 1970]
 4. Abort- und Düngergruben
@@ -1233,6 +1232,7 @@ b Eigentum
 1 Eine Stützmauer, welche auf der Grenze steht, gilt als Bestandteil des Grundstücks, dessen Eigentümer
 
 sie erstellt hat. Kann dies nicht festgestellt werden, so wird Miteigentum beider Nachbarn angenommen.
+
 2 Im übrigen sind die Vorschriften über die Brandmauern sinngemäss anwendbar.
 
 Art. 79k [Eingefügt am 7. 6. 1970]
@@ -1291,9 +1291,9 @@ zurückgenommen werden. Führt ein Weg oder ein Graben längs der Marche, so dar
 in diesen Abstand einbezogen werden.
 Art. 81
 III. Holztransportanlagen
+
 Waldeigentümer, die zur Holzabfuhr keine genügende Verbindung mit einer öffentlichen Strasse haben,
 sind berechtigt, gegen volle Entschädigung die Einräumung des Rechtes auf Erstellung von
-
 Holztransportanlagen, wie Holzlasse, Holzriesen aller Art, Rollbahnen und dergleichen zu verlangen.
 Art. 82
 IV. Wegrechte, Zaunbann, Wässerungsrechte, Einfriedigungen
@@ -1323,10 +1323,9 @@ Genehmigung. [Fassung vom 23. 6. 1993]
 Ortschaftsbilder und Aussichtspunkte auf dem Wege der Zwangsenteignung, insbesondere auch durch
 Errichtung einer öffentlich-rechtlichen Dienstbarkeit zu schützen und zugänglich zu machen. Sie können
 dieses Recht an gemeinnützige Vereine und Stiftungen übertragen.
-4 Die den Gemeinden in Artikel 18 Absatz 1 und Ziffer 4 des Gesetzes vom 15. Juli 1894 betreffend die
+4 Die den Gemeinden in den Artikeln 9 ff. des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0] )
 
-Aufstellung von Alignementsplänen und von baupolizeilichen Vorschriften [Aufgehoben; jetzt Baugesetz vom
-9. 6. 1985; BSG 721.0] eingeräumten Rechte bleiben vorbehalten.
+eingeräumten Rechte bleiben vorbehalten. [Fassung vom 11. 6. 2009]
 Art. 84
 II. Schutzvorrichtungen gegen Naturereignisse
 Dem Staat und den Gemeinden steht das Recht zu, behufs Erstellung von Schutzvorrichtungen gegen
@@ -1344,13 +1343,11 @@ IV. Vermessungszeichen
 Art. 87 bis 100
 V. Bodenverbesserungen
 ... [Aufgehoben am 26. 5. 1963]
-Art. 101
+Art. 101 [Fassung vom 11. 6. 2009]
 E. Fortleitung von Quellen
-In bezug auf die Fortleitung von Quell- und Grundwasser findet Artikel 24 des Gesetzes vom 26. Mai 1907
-betreffend die Nutzbarmachung der Wasserkräfte [Aufgehoben, jetzt Wassernutzungsgesetz vom 23. 11.
+In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23.
 
-1997; BSG 752.41] Anwendung.
-
+November 1997 (WNG [BSG 752.41]) Anwendung.
 Art. 102
 F. Gemeinschaftliche Alpen, Wälder, Weiden u. a. Ausschluss der Teilung
 Bei Alpen, Weiden, Wäldern, Brunnen und Bächen, die Allmendgenossenschaften oder andern derartigen
@@ -1364,10 +1361,10 @@ I. Verfügungen über die Alp
 von zwei Dritteln der an der Versammlung anwesenden Anteilhaber, die, wenn die Alp in Kuhrechte
 eingeteilt ist, gleichzeitig über mindestens zwei Drittel der an der Versammlung vertretenen Kuhrechte
 verfügen, veräussert, verpfändet und mit Baurechten belastet werden.
-2 Auf Gesuch der Gemeinden oder des Grundbuchverwalters bezeichnet die Justiz-, Gemeinde- und
+2 Auf Gesuch der Gemeinden oder des Grundbuchamtes [Fassung vom 28. 3. 2006] bezeichnet die Justiz-,
 
-Kirchendirektion die Grundstücke, auf die sich der Begriff Alpen und Vorsassen im Sinne von Absatz 1
-bezieht.
+Gemeinde- und Kirchendirektion die Grundstücke, auf die sich der Begriff Alpen und Vorsassen im Sinne
+von Absatz 1 bezieht.
 3 Das Verbot der Teilung in Artikel 102 EG bleibt vorbehalten. [Entspricht dem bisherigen Absatz 2]
 4 Die Verpfändung von geseyeten Alpen richtet sich nach den Vorschriften über das Miteigentum.
 
@@ -1457,7 +1454,8 @@ erforderlich.
 Art. 111
 2. Anmeldung von Eigentümer- oder Inhabertiteln
 Die Anmeldung für die Eintragung eines Eigentümer- oder Inhaberpfandtitels hat, wenn sie nicht vom
-Eigentümer dem Grundbuchverwalter persönlich eingereicht wird, durch einen Notar zu geschehen.
+Eigentümer dem Grundbuchamt [Fassung vom 28. 3. 2006] persönlich eingereicht wird, durch einen Notar
+zu geschehen.
 Art. 112
 3. Schuldenabzug
 ... [Aufgehoben am 14. 3. 1995]
@@ -1489,8 +1487,8 @@ und setzt kostendeckende Gebühren fest.
 Art. 114
 J. Fahrnispfandrecht
 I. Viehverpfändung
-Für jeden Amtsbezirk wird durch den Betreibungsbeamten ein Verschreibungsprotokoll für die
-Viehverpfändung geführt.
+Für jede Verwaltungsregion [Fassung vom 28. 3. 2006] wird durch den Betreibungsbeamten ein
+Verschreibungsprotokoll für die Viehverpfändung geführt.
 Art. 115 [Fassung vom 4. 5. 1969]
 II. Pfandleihgewerbe
 Das Pfandleihgewerbe wird durch das Gewerbegesetz geordnet.
@@ -1563,92 +1561,41 @@ Art. 121a [Fassung vom 14. 3. 1995]
 Ia. Elektronische Datenverarbeitung
 Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung
 des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen.
-Art. 122 [Fassung vom 14. 3. 1995]
-II. Kreisgrundbuchämter
-1. Kreiseinteilung
-1 Die Grundbücher der Gemeinden werden in 13 Kreisgrundbuchämtern geführt.
-2 Die Grundbuchkreise umfassen folgende Amtsbezirke: [Absatz 2 Fassung vom 20. 11. 2002]
+Art. 122 [Fassung vom 28. 3. 2006]
+Organisation der Grundbuchämter
+1 In jeder der fünf Verwaltungsregionen des Kantons besteht ein Grundbuchamt.
+2 Die Justiz-, Gemeinde- und Kirchendirektion legt den Sitz der regionalen Grundbuchämter fest. Sie kann
 
-a
+Zweigstellen von Grundbuchämtern schaffen.
+3 Der Regierungsrat regelt die Organisation der Grundbuchämter. Er kann diese Befugnis der Justiz-,
 
-Kreis I: Amtsbezirke Courtelary, Moutier und La Neuveville,
+Gemeinde- und Kirchendirektion übertragen.
+4 Die Justiz-, Gemeinde- und Kirchendirektion ernennt für jedes Grundbuchamt eine geschäftsleitende
 
-b
+Grundbuchverwalterin oder einen geschäftsleitenden Grundbuchverwalter.
+5 Ernennbar als Grundbuchverwalterin oder Grundbuchverwalter ist, wer über ein Anwaltspatent oder das
 
-Kreis II: Amtsbezirke Biel und Nidau,
+bernische Notariatspatent verfügt. [Fassung vom 11. 6. 2009]
+Art. 122a
+... [Aufgehoben am 28. 3. 2006]
+Art. 123
+... [Aufgehoben am 28. 3. 2006]
+Art. 124 [Fassung vom 11. 6. 2009]
 
-c
-
-Kreis III: Amtsbezirke Aarberg, Büren und Erlach,
-
-d
-
-Kreis IV: Amtsbezirke Aarwangen und Wangen,
-
-e
-
-Kreis V: Amtsbezirke Burgdorf und Fraubrunnen,
-
-f
-
-Kreis VI: Amtsbezirke Signau und Trachselwald,
-
-g
-
-Kreis VII: Amtsbezirk Konolfingen,
-
-h
-
-Kreis VIII: Amtsbezirke Bern und Laupen,
-
-i
-
-Kreis IX: Amtsbezirke Schwarzenburg und Seftigen,
-
-k
-
-Kreis X: Amtsbezirk Thun,
-
-l
-
-Kreis XI: Amtsbezirke Interlaken und Oberhasli,
-
-m Kreis XII: Amtsbezirke Frutigen und Niedersimmental,
-n
-
-Kreis XIII: Amtsbezirke Obersimmental und Saanen.
-
-3 Der Regierungsrat legt durch Verordnung den Sitz der Kreisgrundbuchämter fest. Er kann Zweigstellen
-
-von Kreisgrundbuchämtern schaffen. [Fassung vom 20. 11. 2002]
-Art. 122a [Eingefügt am 14. 3. 1995]
-2. Grundbuchverwalter
-1 Für jedes Kreisgrundbuchamt ernennt der Regierungsrat einen oder mehrere Grundbuchverwalter.
-2 Ernennbar als Grundbuchverwalter ist, wer die Voraussetzungen von Artikel 5 Absatz 1 GOG [BSG
-
-161.1] erfüllt.
-
-Art. 123 [Fassung vom 20. 11. 2002]
-3. Organisation [Fassung vom 14. 3. 1995]
-1 Der Grosse Rat regelt durch Dekret die Organisation der Kreisgrundbuchämter und die Gesamtzahl der
-
-Grundbuchverwalterinnen- und Grundbuchverwalterstellen.
-2 Die Justiz-, Gemeinde- und Kirchendirektion weist die Stellen den Grundbuchkreisen zu. Pro
-
-Grundbuchkreis wird mindestens eine Stelle zugewiesen.
-Art. 124 [Fassung vom 10. 4. 2008]
 4. Aufsichtsbehörde und Rechtsschutz
-1 Die Justiz-, Gemeinde- und Kirchendirektion ist die kantonale Aufsichtsbehörde über das
+1 Die Justiz-, Gemeinde- und Kirchendirektion ist die kantonale Aufsichtsbehörde über die
 
-Grundbuchwesen. Sie nimmt die administrative, organisatorische und fachliche Führung und Beratung der
-Geschäftsleiterinnen und Geschäftsleiter wahr.
-2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an den
+Grundbuchämter. Sie übt die Aufsicht über deren administrative, organisatorische und fachliche Führung
+aus und legt mit ihnen Leistungsvereinbarungen fest.
+2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an das
 
-Appellationshof des Obergerichts weitergezogen werden.
-Art. 125 [Fassung vom 14. 3. 1995]
+Obergericht weitergezogen werden.
+3 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung.
+
+Art. 125
 III. Haftung [Fassung vom 14. 3. 1995]
-Die Haftung der Beamten und Angestellten der Kreisgrundbuchämter richtet sich nach den Bestimmungen
-des Personalgesetzes.
+Die Haftung der kantonalen Mitarbeiterinnen und Mitarbeiter der Grundbuchämter [Fassung vom 11. 6.
+2009] richtet sich nach den Bestimmungen des Personalgesetzes. [Fassung vom 28. 3. 2006]
 Art. 126
 IV. Eintragung ins Grundbuch
 1. Öffentliche Grundstücke
@@ -1665,7 +1612,6 @@ Art. 129
 Art. 130
 V. Grundbuchgebühren
 ... [Aufgehoben am 14. 3. 1995]
-
 Art. 131
 VI. Nachführung der Vermessungswerke
 ... [Aufgehoben am 15. 1. 1996]
@@ -1678,16 +1624,15 @@ I. Öffentliche Versteigerung
 bekanntgemacht werden. Aus wichtigen Gründen kann der Regierungsstatthalter diese Frist verkürzen.
 2 An der Versteigerung wirken ein Notar als Protokollführer und der örtlich zuständige Betreibungsweibel
 
-als Ausrufer mit. Ist dieser verhindert, so bezeichnet der Regierungsstatthalter als Ausrufer einen dazu
-geeigneten Amtseinwohner.
-3 In Abweichung von Absatz 2 kann der Regierungsstatthalter auf begründetes Gesuch eine andere
-
-geeignete Person als Ausrufer bewilligen. Sein Entscheid ist endgültig.
+als Ausrufer mit. Ist dieser verhindert, so bezeichnet der Regierungsstatthalter als Ausrufer eine dazu
+geeignete Person [Fassung vom 28. 3. 2006] .
+3 ... [Aufgehoben am 11. 6. 2009]
 4 Bei Versteigerungen von Fahrnis, deren Gesamtwert 5000 Franken nicht übersteigt, genügt die
 
 ortsübliche Bekanntmachung und die Mitwirkung eines Betreibungsweibels oder eines Gemeindebeamten.
 Art. 133
 II. Andere Versteigerungen
+
 Versteigerungen, bei denen die Vorschriften des Artikels 132 EG nicht beobachtet werden, stehen unter
 den Vorschriften des gewöhnlichen Kaufvertrages.
 Art. 134
@@ -1729,26 +1674,21 @@ I. Organisation, Aufsicht und Rechtsschutz [Fassung vom 10. 4. 2008]
 1 Für den ganzen Kanton besteht ein Handelsregisteramt.
 2 Die Handelsregisterführerin oder der Handelsregisterführer muss über eine abgeschlossene juristische
 
-Ausbildung verfügen.
+Ausbildung oder einen Hochschul- oder Fachhochschulabschluss im Bereich Betriebswirtschaft verfügen.
+[Fassung vom 11. 6. 2009]
 3 Der Regierungsrat regelt die Organisation des Handelsregisteramtes. Er kann diese Befugnis der Justiz-
 
 , Gemeinde- und Kirchendirektion übertragen. Diese kann die Geschäftsleitung ernennen.
 4 Die Justiz-, Gemeinde- und Kirchendirektion ist die kantonale Aufsichtsbehörde über das
 
-Handelsregister. Sie nimmt die administrative, organisatorische und fachliche Führung und Beratung der
-Geschäftsleitung des Handelsregisteramtes wahr.
-5 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an den
+Handelsregisteramt. Sie übt die Aufsicht über dessen administrative, organisatorische und fachliche
+Führung aus und legt mit ihm die Leistungsvereinbarung fest. [Fassung vom 11. 6. 2009]
+5 ... [Aufgehoben am 11. 6. 2009]
+6 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. [Eingefügt am 11. 6. 2009]
 
-Appellationshof des Obergerichts weitergezogen werden. [Fassung vom 10. 4. 2008]
 Art. 140
-II. Ordnungsstrafen
-1 Der Registerführer hat Beteiligte, die trotz seiner Mahnung die Eintragungspflicht nicht erfüllen oder der
 
-Aufforderung zur Auflegung der Gewinn- und Verlustrechnung und der Bilanz nicht nachkommen, der
-Justiz-, Gemeinde- und Kirchendirektion anzuzeigen, die die in Artikel 943 OR vorgesehenen
-Ordnungsbussen ausspricht. [Fassung vom 22. 11. 1989]
-2 ... [Aufgehoben am 22. 11. 1989]
-
+... [Aufgehoben am 11. 6. 2009]
 Art. 140a [Eingefügt am 22. 11. 1989]
 III. Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
 Die Eintragungen über die Gemeinderschaftsvertreter (Art. 341 Abs. 3 ZGB) sind einmal im kantonalen
@@ -1763,17 +1703,11 @@ Familiengüter
 
 Bestimmungen des Gesetzes vom 6. Mai 1837 [BSG 212.225.1] vorbehalten.
 Zweiter Abschnitt: Sachenrecht
-Art. 158 [Fassung vom 14. 3. 1995]
-A. Grunddienstbarkeiten
-I. Bäume auf fremdem Boden
-1 Waldansprachen, die nicht bis 1. Januar 1998 abgelöst werden, gehen unter und sind im Grundbuch zu
-
-löschen. Dies ist vorgängig, spätestens bis 31. Dezember 1996, im Amtsanzeiger und im Amtsblatt je
-zweimal zu veröffentlichen.
+Art. 158
+... [Aufgehoben am 11. 6. 2009]
 Art. 159
 II. Weide-, Holznutzungsrechte u. dgl.
 ... [Aufgehoben am 14. 3. 1995]
-
 Art. 160
 B. Grundpfandrechte
 I. Neuausfertigung der Pfandtitel
@@ -1801,10 +1735,12 @@ Art. 162
 
 EG untersagt.
 2 Die alten Pfandtitel sind durch blosse Vormerkung (Art. 961 ZGB) sicherzustellen.
-3 Der Amtsschreiber hat die Beteiligten bei der Vormerkung von Amtes wegen durch besonderes
+3 Die Grundbuchverwalterin oder der Grundbuchverwalter [Fassung vom 28. 3. 2006] hat die Beteiligten bei
 
-Sendschreiben auf diese Vorschriften aufmerksam zu machen.
+der Vormerkung von Amtes wegen durch besonderes Sendschreiben auf diese Vorschriften aufmerksam
+zu machen.
 Art. 163
+
 4. Vorbehaltene Pfandrechte
 Die Beteiligten können auf Grund einer schriftlichen Vereinbarung verlangen, dass auch in den Fällen des
 vorbehaltenen Pfandrechtes an Stelle der alten Pfandtitel Schuldbriefe des neuen Rechts mit Beibehaltung
@@ -1830,7 +1766,6 @@ Hypothekarkasse.
 2. Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im
 alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres
 hypothécaires» des neuen Kantonsteils.
-
 3. Dem gesetzlichen Pfandrecht des Artikels 837 ZGB: im neuen Kantonsteil die im Artikel 2103
 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches vorgesehenen Vorzugsrechte der
 Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und
@@ -1875,13 +1810,13 @@ III. Unzulässige dingliche Rechte
 Dingliche Rechte, die nach dem Zivilgesetzbuch nicht mehr begründet werden können, sind entweder auf
 Verlangen der Beteiligten in zulässige dingliche Rechte (z. B. Miteigentum oder Grunddienstbarkeit)
 umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
-Art. 170 [Fassung vom 14. 3. 1995]
+Art. 170 [Fassung vom 28. 3. 2006]
 IV. Leitung der Bereinigungs- und Einführungsarbeiten [Fassung vom 14. 3. 1995]
 1 Für die Leitung der Arbeiten zur Bereinigung der kantonalen Grundbücher und zur Einführung des
 
-Schweizerischen Grundbuches ernennt der Regierungsrat für das ganze Kantonsgebiet einen besonderen
-Grundbuchverwalter.
-2 Für die Voraussetzungen der Ernennung gilt Artikel 122 a Absatz 2.
+Schweizerischen Grundbuches ernennt die Justiz-, Gemeinde- und Kirchendirektion für das ganze
+Kantonsgebiet eine besondere Grundbuchverwalterin oder einen besonderen Grundbuchverwalter.
+2 Für die Voraussetzungen der Ernennung gilt Artikel 122 Absatz 5.
 
 Art. 171
 V. Verordnung des Regierungsrates
@@ -1915,22 +1850,9 @@ D. Ordnung des gerichtlichen Verfahrens
 1. Im allgemeinen
 ... [Hinfällig durch ZPO vom 7. 7. 1918; BSG 271.1]
 Art. 176
-2. Gerichtsschreibereien und Betreibungsämter
-1 Durch Dekret des Grossen Rates sind über die Besoldungen und die Anstellungsverhältnisse der
-
-Beamten und Angestellten der Gerichtsschreibereien, die Stellvertretung und die Amtsführung im
-allgemeinen, soweit sie nicht durch das Gesetz vom 31. Januar 1909 über die Organisation der
-Gerichtsbehörden [Aufgehoben durch G vom 14. 3. 1995 über die Organisation der Gerichtsbehörden in Zivilund Strafsachen; BSG 161.1] geordnet sind, die notwendigen Vorschriften zu erlassen.
-2 Durch Dekret des Grossen Rates sind über die Besoldungen und Anstellungsverhältnisse der Beamten
-
-und Angestellten der Betreibungsämter die notwendigen Vorschriften zu erlassen.
-3 Auf dem gleichen Weg ist die Organisation der Betreibungs- und Konkursämter in denjenigen
-
-Amtsbezirken, wo aussergewöhnliche Verhältnisse es notwendig machen, diesen Verhältnissen
-entsprechend besonders zu ordnen. Der Grosse Rat stellt ferner die geeigneten Vorschriften auf, um die
-Amtsdauer der Betreibungsbeamten mit derjenigen der andern vom Volke gewählten Bezirksbeamten in
-Übereinstimmung zu bringen.
+... [Aufgehoben am 28. 3. 2006]
 Art. 177
+
 E. Aufhebung des kantonalen Zivilrechtes
 1 Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit dem Inkrafttreten dieses
 
@@ -1944,7 +1866,6 @@ insbesondere das französische Zivilgesetz- und Zivilprozessbuch. [Fassung vom 2
 Erlasse.
 Art. 178
 F. Inkrafttreten des Gesetzes
-
 1 Dieses Gesetz tritt auf 1. Januar 1912 in Kraft.
 2 Die Bestimmungen in Artikel 2, 3, 9 und 14 dieses Gesetzes, die sich auf das Obligationenrecht
 
@@ -1987,6 +1908,7 @@ GS II/457, in Kraft am 1. 1. 1912
 7. 6. 1970 G
 Baugesetz, GS 1970/203 (Art. 118), in Kraft am 1. 1. 1971
 7. 6. 1970 G
+
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/210 (Art. 18), in Kraft am 1. 1. 1971
 7. 6. 1970 G
@@ -1998,7 +1920,6 @@ GS 1972/300, in Kraft am 1. 1. 1973
 6. 2. 1973 G
 GS 1973/54, in Kraft am 1. 8. 1973
 20. 5. 1973 G
-
 Gemeindegesetz, GS 1973/178 (Art. 151, Buchst. d), BSG 170.11, in Kraft am 1. 1. 1974
 16. 2. 1977 G
 GS 1977/42, in Kraft am 1. 7. 1977
@@ -2039,6 +1960,7 @@ Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 20.11.2002 G
 BAG 03–44, in Kraft am 1. 8. 2003
+
 19.2.2004 G
 über die Zivilprozessordnung; BAG 04–70 (II.), in Kraft am 1. 1. 2005
 14.12.2004 G
@@ -2050,9 +1972,14 @@ Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.11.2006 G
 über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
 28.3.2006 B
-
 BAG 07–73, in Kraft am 1. 9. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2010
