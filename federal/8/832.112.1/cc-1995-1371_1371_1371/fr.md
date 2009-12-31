@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR)"
 short: "OCoR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans l’assurance-maladie (OCoR1)
 
 832.112.1
 
-du 12 avril 1995 (Etat le 1er janvier 2008)
+du 12 avril 1995 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 18 et 105 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2
@@ -480,8 +480,8 @@ Procédure et voies de droit
 1 En cas de litige sur l’exécution de la compensation des risques entre un assureur et
 
 l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale
-du 20 décembre 1968 sur la procédure administrative26 (PA).
-2 ...27
+du 20 décembre 1968 sur la procédure administrative26.
+2 …27
 
 Art. 16
 
@@ -504,7 +504,7 @@ Dispositions finales
 1 L’ordonnance IX du 31 août 199229 sur l’assurance-maladie concernant la com-
 
 pensation des risques entre les caisses-maladie (ordonnance IX) est abrogée.
-2 et 3 ...30
+2 et 3 …30
 4 La présente ordonnance entre en vigueur le 1er janvier 1996 et s’applique jusqu’au
 
 31 décembre 2005.
@@ -548,12 +548,25 @@ Disposition finale de la modification du 9 novembre 200534
 La présente modification s’applique à la compensation définitive des risques à partir
 de l’année 2004.
 
+Disposition transitoire de la modification du 26 août 200935
+1 En 2012, la remise des données des assureurs à l’institution commune s’effectue,
+
+pour la compensation définitive des risques 2011, selon le droit actuel. Le calcul de
+la compensation définitive des risques 2011 est régi par le droit actuel.
+2 Dès 2012, les assureurs doivent être en mesure de remettre à l’institution commune
+
+les données pour 2010 et 2011 selon le nouveau régime de compensation des risques
+conformément à la modification de l’ordonnance du 26 août 2009.
+
 33
 34
+35
 
 RO 2004 5079. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2005 5643
+RO 2009 4761. En vigueur depuis le 1er janv. 2012 pour l’al. 1 et depuis le 1er janv. 2010
+pour l’al. 2.
 
 9
 

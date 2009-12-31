@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA)"
 short: "VORA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Krankenversicherung
 832.112.1
 
 (VORA)1
-vom 12. April 1995 (Stand am 1. Januar 2008)
+vom 12. April 1995 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 und 105 des Bundesgesetzes vom 18. März 1994
@@ -303,8 +303,7 @@ eine Akontozahlung;
 
 b.
 
-eine Zahlung aufgrund der provisorischen Berechnung nach Artikel 6
-Absatz 2;
+eine Zahlung aufgrund der provisorischen Berechnung nach Artikel 6 Absatz 2;
 
 c.
 
@@ -464,7 +463,7 @@ Verfahren und Rechtspflege
 
 1 Bei Streitigkeiten zwischen einem Versicherer und der gemeinsamen Einrichtung
 
-über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196826 (VwVG).
+über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196826.
 2 ...27
 24
 25
@@ -539,3 +538,29 @@ Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2004 5079. Aufgehoben durch Ziff. IV 52 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2005 5643
+
+Risikoausgleich in der Krankenversicherung
+
+832.112.1
+
+Übergangsbestimmung zur Änderung vom 26. August 200935
+1 Die Datenlieferung der Versicherer an die gemeinsame Einrichtung im Jahre 2012
+
+erfolgt für den definitiven Risikoausgleich 2011 nach bisherigem Recht. Die
+Berechnung des definitiven Risikoausgleichs 2011 erfolgt nach bisherigem Recht.
+2 Die Versicherer müssen ab dem Jahre 2012 in der Lage sein, der gemeinsamen
+
+Einrichtung die Daten für die Jahre 2010 und 2011 für den neuen Risikoausgleich
+gemäss der Verordnungsänderung vom 26. August 2009 zu liefern.
+
+35
+
+AS 2009 4761. Abs. 1 tritt am 1. Jan. 2012 und Abs. 2 am 1. Jan. 2010 in Kraft.
+
+9
+
+832.112.1
+
+10
+
+Krankenversicherung
