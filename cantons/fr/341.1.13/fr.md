@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.13"
 title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21756/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
@@ -40,9 +40,13 @@ c) les services de piquet et de garde ;
 d) l’indemnité due pour le travail accompli la nuit, le dimanche ou un jour
 chômé.
 Art. 2
+
 Principes
-1 L’horaire de travail est fixé par la direction des Etablissements de
-manière à assurer, compte tenu des besoins, la permanence du service.
+
+1 L’horaire de travail est fixé par la direction des Etablissements de manière
+
+à assurer, compte tenu des besoins, la permanence du service.
+
 1
 
 Etablissements de Bellechasse, durée et horaire de travail – R
@@ -53,6 +57,8 @@ Etablissements de Bellechasse, durée et horaire de travail – R
 
 horaire ordinaire de travail la nuit, le samedi, le dimanche et les jours
 chômés.
+3 Le travail accompli la nuit entre 20 heures et 6 heures est compensé
+conformément à l’article 47a RPers.
 Art. 3
 
 Durée du travail des surveillants rattachés à l’exploitation
@@ -64,14 +70,11 @@ Art. 4
 
 Horaire ordinaire
 a) Surveillants
-1 Les surveillants sont tenus d’accomplir une partie de leur horaire
-ordinaire de travail la nuit, le samedi, le dimanche et les jours chômés.
+1 Les surveillants sont tenus d’accomplir une partie de leur horaire ordinaire
+de travail la nuit, le samedi, le dimanche et les jours chômés.
 2 La durée hebdomadaire de travail est répartie sur des jours entiers et des
 demi-jours.
-3 En sus de l’horaire ordinaire, les surveillants peuvent être appelés à
-passer la nuit dans les Etablissements pour être en mesure d’intervenir en
-cas de besoin (service de permanence). Ce service est compensé à raison
-d’une heure de congé pour quatre heures de service.
+3…
 Art. 5
 
 b) Gardes de nuit et des extérieurs
@@ -83,31 +86,35 @@ travail débute ou se termine le jour, selon un système de rotation.
 2 Les gardes de nuit et des extérieurs sont tenus d’accomplir une partie de
 leur horaire ordinaire de travail le samedi, le dimanche et les jours chômés.
 3 Ils peuvent être tenus d’accomplir, si les besoins du service l’exigent,
-jusqu’à huit nuits consécutives de travail. Ils ont congé consécutivement
-les nuits du samedi et du dimanche en moyenne deux fois par mois.
+jusqu’à huit nuits consécutives de travail. Ils ont congé consécutivement les
+nuits du samedi et du dimanche en moyenne deux fois par mois.
 Art. 6
 
 Indemnité pour le travail accompli la nuit, le dimanche ou un
 jour chômé
 1 L’accomplissement de l’horaire ordinaire ou d’un service de permanence
-la nuit, le dimanche ou un jour chômé donne droit à une indemnité,
-calculée pro rata temporis, de 44 francs par nuit, par dimanche ou par jour
-chômé. Ces indemnités sont cumulées pour le travail de nuit accompli un
-dimanche ou un jour chômé.
+la nuit, le dimanche ou un jour chômé donne droit à une indemnité, calculée
+pro rata temporis, de 44 francs par nuit, par dimanche ou par jour chômé.
+Ces indemnités sont cumulées pour le travail de nuit accompli un dimanche
+ou un jour chômé.
 2 N’ont pas droit à l’indemnité de nuit :
+a) les collaborateurs rattachés à l’exploitation agricole ;
+b) les gardes de nuit et des extérieurs.
 2
 
 Etablissements de Bellechasse, durée et horaire de travail – R
 
 341.1.13
 
-a) les collaborateurs rattachés à l’exploitation agricole ;
-b) les gardes de nuit et des extérieurs.
 3 Le montant de l’indemnité est adapté au renchérissement conformément à
+
 l’article 110 RPers.
 Art. 7
+
 Services de piquet et de garde
+
 1 Les collaborateurs rattachés à la direction des Etablissements peuvent être
+
 tenus d’accomplir un service de piquet durant trois semaines consécutives ;
 un service de garde peut être imposé jusqu’à huit jours ou nuits
 consécutives.
