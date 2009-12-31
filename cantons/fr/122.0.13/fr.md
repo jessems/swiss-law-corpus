@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/29467/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -109,7 +109,7 @@ f) le Service vétérinaire (SVet) ;
 g) le Service des forêts et de la faune (SFF).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) les Préfectures ;
-b) le Bureau de l’égalité hommes-femmes et de la famille (BEF) ;
+b) …
 c) l’Institut agricole de l’Etat de Fribourg (IAG) ;
 d) l’Etablissement d’assurance des animaux de rente (Sanima) ;
 e) …
@@ -155,7 +155,8 @@ l) …
 2 Lui sont rattachées administrativement les unités suivantes :
 a) le Réseau hospitalier fribourgeois (RHF) ;
 b) le Réseau fribourgeois de soins en santé mentale (RFSM) ;
-c) l’Etablissement cantonal des assurances sociales (ECAS).
+c) l’Etablissement cantonal des assurances sociales (ECAS) ;
+d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).
 Art. 6
 Direction des finances (DFIN)
 La Direction des finances comprend les unités administratives
@@ -169,7 +170,7 @@ f) le Service de l’informatique et des télécommunications (SITel) ;
 g) le Service du cadastre et de la géomatique (SCG) ;
 h) les Registres fonciers (par district : RFSa, RFSi, RFGr, RFLac, RFGl,
 RFBr, RFVe).
-2 Lui sont rattachées administrativement les unités suivantes :
+
 1
 
 4
@@ -177,6 +178,8 @@ RFBr, RFVe).
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
+
+2 Lui sont rattachées administrativement les unités suivantes :
 
 a) l’Inspection des finances (IF) ;
 b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).

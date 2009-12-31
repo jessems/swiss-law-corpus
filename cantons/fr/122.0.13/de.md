@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/29467/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -102,8 +102,7 @@ f) das Veterinäramt (VetA);
 g) das Amt für Wald, Wild und Fischerei (WaldA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Oberämter;
-b) das Büro für die Gleichstellung von Frau und Mann und für
-Familienfragen (GFB);
+b) …
 c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
 d) die Nutztierversicherungsanstalt (Sanima);
 e) …
@@ -130,6 +129,7 @@ Der Direktion für Gesundheit und Soziales
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
+c) das Kantonsarztamt (KAA);
 
 1
 
@@ -143,7 +143,6 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
-c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
 f) …
@@ -157,7 +156,9 @@ l) …
 a) das Freiburger Spitalnetz (FSN);
 b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
 (FPN);
-c) die Kantonale Sozialversicherungsanstalt (KSVA).
+c) die Kantonale Sozialversicherungsanstalt (KSVA);
+d) das Büro für die Gleichstellung von Frau und Mann und für
+Familienfragen (GFB).
 Art. 6
 
 Finanzdirektion (FIND)
