@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/92518/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/92523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Krankenversicherung
 1) Vom Bund genehmigt am 10. März 2008.
 2) SR 832.102
 
-2/2009
+2/2010
 
 1
 
@@ -105,25 +105,21 @@ RRV vom 25. November 2008, vom Bund genehmigt am
 
 2
 
-2/2009
+2/2010
 
 831.31
 
 Ergänzungsleistungen zur AHV/IV - RRV
 
-5.
-
-Heim oder Spital bei Pflegebedürftigkeit nach
+5. 1) Heim oder Spital bei Pflegebedürftigkeit nach
 5.1 BESA- oder RAI/RUG-Stufe 1:
 5.2 BESA-Stufe 2 oder RAI/RUG-Stufen 2-3:
 5.3 BESA-Stufe 3 oder RAI/RUG-Stufen 4-5:
-5.4 BESA-Stufe 4 oder RAI/RUG-Stufen 6-9:
-5.5 RAI/RUG-Stufen 10-12:
+5.4 BESA-Stufe 4 oder RAI/RUG-Stufen 6-12:
 
 Fr. 150.–
 Fr. 190.–
 Fr. 245.–
-Fr. 285.–
 Fr. 300.–
 
 § 7
@@ -139,7 +135,7 @@ Für Kuraufenthalte werden höchstens 4 800 Franken pro Jahr vergütet.
 § 8
 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad
 wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich
-nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
+nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 2).
 
 Kuraufenthalte
 
@@ -148,7 +144,7 @@ Verpflegungsbeitrag
 III. Hilfe, Pflege und Betreuung zu Hause und in
 Tagesstrukturen
 § 9
-Kosten von nach Artikel 51 KVV 2) anerkannten Spitexorganisationen für
+Kosten von nach Artikel 51 KVV 3) anerkannten Spitexorganisationen für
 die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher
 zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
 § 10
@@ -164,10 +160,14 @@ Direkt
 angestelltes
 Personal
 
-1) SR 831.101
-2) SR 832.102
+1) Fassung gemäss RRV vom 9. Februar 2010, vom Bund genehmigt am 15. März
 
-2/2009
+2010, rückwirkend in Kraft gesetzt auf den 1. Januar 2010.
+
+2) SR 831.101
+3) SR 832.102
+
+2/2010
 
 3
 
@@ -217,7 +217,7 @@ Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Inva
 
 4
 
-2/2009
+2/2010
 
 Ergänzungsleistungen zur AHV/IV - RRV
 
@@ -272,7 +272,7 @@ Hilflosenentschädigung
 
 1) SR 831.30
 
-2/2009
+2/2010
 
 5
 
@@ -330,7 +330,7 @@ Zahnbehandlungen
 1
 Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militärund Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 
-2/2009
+2/2010
 
 Ergänzungsleistungen zur AHV/IV - RRV
 
@@ -354,7 +354,7 @@ VI. Schlussbestimmung
 § 22
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2/2009
+2/2010
 
 Inkrafttreten
 
