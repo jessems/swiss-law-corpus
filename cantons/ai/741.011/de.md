@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2009"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/4133/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/4134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2009
-vom 3. Februar 2009
+für das Jahr 2010
+vom 15. Dezember 2009
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -58,6 +58,8 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 741.011
 
@@ -118,13 +120,15 @@ nicht möglich
 -50.—
 50.—
 50.—
-30 - 500.—
+30.— bis
+500.—
 
 50.—
 200.—
 200.—
 200.—
-50 - 1000.—
+50.— bis
+1000.—
 
 A. Fahrzeuge
 - Baukran
@@ -173,15 +177,12 @@ II. Strassenverkehrsamt
 1.1
 1.2
 1.3
-1.4
 
 Lernfahrausweise
 Lernfahrausweis für alle Kategorien
 Ersatzlernfahrausweis
 Bewilligung für Prüfung in anderem Kanton
-Umschreibung Kantonswechsel
 
-Fr.
 Fr.
 Fr.
 Fr.
@@ -189,15 +190,22 @@ Fr.
 50.—
 25.—
 20.—
-25.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 3
+
+741.011
+
+1.4
+
+Umschreibung Kantonswechsel
+
+Fr.
+
+25.—
 
 2.
 2.1
-
-741.011
 
 2.2
 2.3
@@ -322,9 +330,7 @@ Kat. C
 Kat. D
 Kat. BE
 Kat CE
-Kat DE
 
-Fr.
 Fr.
 Fr.
 Fr.
@@ -338,7 +344,6 @@ Fr.
 6.4
 6.5
 6.6
-6.7
 
 75.—
 100.—
@@ -346,12 +351,16 @@ Fr.
 200.—
 100.—
 150.—
-150.—
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 741.011
 
 4
 
+6.7
+
+Kat DE
 Unterkategorien
 6.8 Kat. A1
 6.9 Kat. B1
@@ -362,6 +371,7 @@ Spezialkategorien
 6.13 Kat. F
 6.14 Kat. M
 
+Fr. 150.—
 Fr.
 75.—
 Fr.
@@ -456,7 +466,7 @@ nach Zeitaufwand siehe Punkt. 7.18
 7.16 Zuschlag für Eiltermine
 100 %
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 741.011
 
@@ -471,8 +481,8 @@ Stunde Fr. 100.— resp. Fr. 1.66 pro Minute.
 entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
 7.20 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
 Fr. 10. — bis Fr.100. —
-7.21 Ausserordentliche Terminzuteilung respektive -verschiebung
-Fr. 10. —
+7.21 Ausserordentliche Terminzuteilung respektive Terminverschiebung
+Fr. 10. — bis Fr. 50. —
 8.
 8.1
 8.2
@@ -483,24 +493,22 @@ Spruchgebühren
 Anordnung von Administrativmassnahmen
 Schilderentzugsverfügung
 Verfügung polizeilicher Einzug der Kontrollschilder
-Rekursentscheid des Justiz-, Polizeiund Militärdepartementes oder
-der Standeskommission
+Entscheid des Justiz-, Polizei- und Militärdepartementes
 
 9.
 Ausnahmebewilligungen
 Gemäss separatem Tarif
 
-10. Übrige Bewilligungen
-10.1 Jahresabgabe zur Selbstabnahme
-von typgeprüften Fahrzeugen
-
 Fr. 20.— bis Fr. 400.—
 Fr. 50.—
 Fr. 100.—
-
 Fr. 50.— bis Fr.2500.—
 
 Fr. 30.— bis Fr.1000.—
+
+10. Übrige Bewilligungen
+10.1 Jahresabgabe zur Selbstabnahme
+von typgeprüften Fahrzeugen
 
 Personenwagen
 Motorräder
@@ -521,18 +529,5 @@ Fr. 20.— bis Fr. 60.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
-
-741.011
-
-6
-
 III. Inkrafttreten
-Dieser Beschluss tritt rückwirkend auf den 1. Januar 2009 in Kraft.
-
-Appenzell, 3. Februar 2009
-Namens Landammann und Standeskommission
-Der reg. Landammann:
-Der Ratschreiber:
-Carlo Schmid-Sutter
-
-Franz Breitenmoser
+Dieser Beschluss tritt auf den 1. Januar 2010 in Kraft.
