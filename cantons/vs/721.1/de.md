@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94069/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ Gesetz
 über den Wasserbau
 vom 15. März 2007
 ______________________________________________________________
-
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 17 Absatz 2, 31 und 42 der Kantonsverfassung;
 eingesehen das Bundesgesetz über den Wasserbau vom 21. Juni 1991;
 auf Antrag des Staatsrates,
-verordnet:
+verordnet:1
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -54,6 +53,9 @@ Oberflächengewässer
 Die Oberflächengewässer wie Seen, Teiche, Ströme, Flüsse, Wildbäche und
 Wasserläufe in einem natürlichen oder künstlichen Gerinne umfassen das
 Bett, die Uferböschungen, die Dämme sowie die Ablaufgerinne.
+1
+
+GS/VS 2007, 127
 
 721.1
 -22
@@ -565,7 +567,7 @@ Die im vereinfachten Verfahren beschlossenen Massnahmen dürfen die definitiven 
 4
 Die Einzelheiten werden in der Verordnung geregelt.
 5
-Die Frist der öffentlichen Auflage beträgt zehn Tage.
+Die Frist der öffentlichen Auflage beträgt 20 Tage. 2
 6
 Nach Annahme der provisorischen Massnahmen durch den Staatsrat wird
 vom Gesuchsteller das ordentliche Verfahren gemäss Artikel 25 ff. eingeleitet.
@@ -588,12 +590,15 @@ Bundesbeiträge und Umsetzung
 Der Kanton unternimmt die nötigen Schritte zur Erlangung von Bundesbeiträgen für Wasserbauprojekte, die entweder in Form von Verfügungen oder
 im Rahmen von Programmvereinbarungen gewährt werden.
 2
-Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet Gegenstand eines Ausführungsprogramms.
-3
-Die Modalitäten werden in der Verordnung festgelegt.
+Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet Gegens2
+
+Fassung gemäss Ziff. I der Änderung vom 12. Nov. 2009, in Kraft seit dem 1. Jan.
+2010 (Abl. Nr. 1/2010)
 
 721.1
-- 13 -
+- 13 tand eines Ausführungsprogramms.
+3
+Die Modalitäten werden in der Verordnung festgelegt.
 
 8. Abschnitt: Finanzierung
 Art. 44
@@ -632,13 +637,15 @@ a) beteiligt sich der Kanton mit einer Subvention von 30 Prozent bis 50 Prozent 
 Interesses der betroffenen öffentlichen Gemeinwesen. Die Modalitäten für
 die Berechnung der Subventionierung werden in der Verordnung festgelegt;
 b) beteiligen sich die Gemeinden mit einem Beitrag von 30 Prozent am Unterhalt der auf ihrem Gebiet befindlichen kantonalen Gewässer.
-2
-Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
-3
-Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
 
 721.1
-- 14 Art. 47
+- 14 2
+
+Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
+Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
+3
+
+Art. 47
 Studien und Arbeiten von allgemeinem Interesse
 1
 Die Studien allgemeinen Charakters, namentlich der Sachplan, die hydrometeorologischen Messsysteme, die Vorhersage- und Alarmsysteme, die Grundlagen- und angewandte Forschung gehen zulasten des Kantons.
@@ -680,16 +687,15 @@ Die Wasserbaupolizei auf den übrigen Wasserläufen obliegt den Gemeinden.
 4
 Das Departement hat hinsichtlich des Wasserbaus und Unterhalts eine beratende Funktion, dient als Vermittler zwischen den Gemeinden und stellt die
 Koordination bei dringenden Arbeiten sicher.
-Art. 51
+
+721.1
+- 15 Art. 51
 Kontrolle der Gewässer
 1
 Die im Sinne von Artikel 6 zuständige Behörde kontrolliert den Zustand der
 Gewässer, die Wasserbau- und Unterhaltsarbeiten sowie die Einhaltung der
 gesetzlichen Bestimmungen über die Wasserbaupolizei.
-
-721.1
-- 15 2
-
+2
 Im Einvernehmen mit den betroffenen Gemeinden inspiziert das Departement regelmässig die Gewässer.
 3
 Die Ufergemeinden zeigen dem Departement die Gefahrenquellen in Bezug
@@ -730,14 +736,15 @@ für die Wiederherstellung des rechtmässigen Zustandes unter Androhung der
 Ersatzvornahme. Die Einstellung der Arbeiten ist unverzüglich vollstreckbar.
 2
 Die Wiederherstellungsverfügung muss die folgenden Elemente enthalten:
-a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeiführung des rechtmässigen Zustandes zu treffen hat;
+a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeifüh-
+
+721.1
+- 16 rung des rechtmässigen Zustandes zu treffen hat;
 b) die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen
 ist;
 c) die Androhung der Ersatzvornahme für den Fall der nicht rechtzeitigen
 Wiederherstellung;
-
-721.1
-- 16 d) gegebenenfalls den Hinweis auf die Möglichkeit, ein neues Projekt vorzulegen.
+d) gegebenenfalls den Hinweis auf die Möglichkeit, ein neues Projekt vorzulegen.
 3
 Das folgende Verfahren ist anwendbar:
 a) Die Wiederherstellungsverfügung wird ausgesetzt, wenn innerhalb von 30
@@ -775,13 +782,13 @@ vom Staatsrat festgesetzt; die Gemeinden bestimmen die Höhe der Gebühren
 für die anderen Gewässer.
 3
 Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme
-gestört wird oder falls gegen Bestimmungen des Gewässer- oder Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von der zuständigen Behörde widerrufen oder eingeschränkt werden.
-4
-Nach Ablauf der Konzession oder der Bewilligung muss die Wiederherstellung gemäss dem Plan für die Wiederherstellung des früheren Zustandes erfolgen. Der zur Kiesentnahme Berechtigte muss namentlich auf seine Kosten
-die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Kon-
+gestört wird oder falls gegen Bestimmungen des Gewässer- oder Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von der zu-
 
 721.1
-- 17 zession oder einer Bewilligung kann eine Kaution zur Gewährleistung der
+- 17 ständigen Behörde widerrufen oder eingeschränkt werden.
+4
+Nach Ablauf der Konzession oder der Bewilligung muss die Wiederherstellung gemäss dem Plan für die Wiederherstellung des früheren Zustandes erfolgen. Der zur Kiesentnahme Berechtigte muss namentlich auf seine Kosten
+die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Konzession oder einer Bewilligung kann eine Kaution zur Gewährleistung der
 Wiederherstellung mittels Ersatzvornahme verlangt werden.
 5
 Die Einzelheiten werden in der Verordnung geregelt.
@@ -817,16 +824,15 @@ c) wer in irgendeiner anderen Weise gegen das Gesetz oder dessen Ausführungsbes
 In schweren Fällen, namentlich bei der Realisierung eines Ausführungsprojektes trotz verweigerter Genehmigung, bei Verletzung der Vorschriften aus
 Habgier oder im Wiederholungsfall kann die Busse bis auf 200’000 Franken
 erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 59
-des Schweizerischen Strafgesetzbuches einzuziehen.
+
+721.1
+- 18 des Schweizerischen Strafgesetzbuches einzuziehen.
 3
 Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
 demjenigen aus gesprochen, der Bauarbeiten fortsetzt, den Betrieb weiterführt
 oder die Anlage weiterhin benutzt, obwohl ihm eine Einstellungsverfügung
 oder ein Verbot zugestellt wurde.
-
-721.1
-- 18 4
-
+4
 Im Falle der Nichtbefolgung der Wiederherstellungsverfügung werden von
 der zuständigen Behörde nach Ablauf der gewährten und unter Ansetzung
 einer neuen Frist jeweils höhere Bussen ausgesprochen und dies, solange der
@@ -871,15 +877,15 @@ Die Ausführungsprojekte, die vor Inkrafttreten des vorliegenden Gesetzes
 öffentlich aufgelegt wurden, werden nach dem bisherigen Recht genehmigt
 und ausgeführt.
 2
-Das Kriterium der Finanzkraft der Gemeinden für die Berechnung des Subventionierungssatzes und für die finanzielle Beteiligung der Gemeinden wird
+Das Kriterium der Finanzkraft der Gemeinden für die Berechnung des Sub-
+
+721.1
+- 19 ventionierungssatzes und für die finanzielle Beteiligung der Gemeinden wird
 bis zum Inkrafttreten des Gesetzes über den Finanzausgleich beibehalten.
 3
 Das Verfahren betreffend die unter Artikel 16 ff. definierten Gefahrenzonen
 gilt für Lawinen-, Steinschlag-, Rutschungs- und andere natürliche Gefahrenzonen bis zum Inkrafttreten der einschlägigen Spezialgesetzgebung.
-
-721.1
-- 19 4
-
+4
 Die Ausarbeitung und die Genehmigung des Sachplans der Gewässer können
 etappenweise erfolgen. Das vorläufige Fehlen des Sachplans vermag die Genehmigung der Wasserbaupläne respektive der Ausführungsprojekte nicht zu
 verhindern.
@@ -887,11 +893,12 @@ Art. 65 Schlussbestimmung
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt das Datum seines Inkrafttretens.1
+Der Staatsrat bestimmt das Datum seines Inkrafttretens.3
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 15. März
 2007.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
-1
 
-Inkrafttreten am 1. Januar 2008
+3
+
+Inkrafttreten am 1. Jan. 2008 gemäss Beschluss vom 5. Dez. 2007 (GS/VS 2007, 529)

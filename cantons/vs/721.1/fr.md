@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94069/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ Loi
 sur l'aménagement des cours d’eau
 du 15 mars 2007
 ______________________________________________________________
-
 Le Grand Conseil du canton du Valais
 vu les articles 17 alinéa 2, 31 et 42 de la Constitution cantonale;
 vu la loi fédérale sur l'aménagement des cours d'eau du 21 juin 1991;
 sur la proposition du Conseil d'Etat,
-ordonne:
+ordonne:1
 
 Section 1: Dispositions générales
 Art. 1
@@ -56,6 +55,9 @@ Eaux superficielles
 1
 Les eaux superficielles, telles que les lacs, les étangs, les fleuves, les rivières,
 les torrents et les courants d'eau dans un chenal naturel ou artificiel, comprennent le lit, les berges, les rives, les digues ainsi que les contre-canaux.
+1
+
+RO/VS 2007, 126
 
 721.1
 -22
@@ -189,7 +191,7 @@ i) les sections des cours d’eau pour lesquelles la réalisation d’ouvrages h
 Art. 13
 Elaboration du plan sectoriel des cours d’eau; force obligatoire
 1
-Avant l’adoption du p lan sectoriel des cours d’eau, le Conseil d’Etat s’assure
+Avant l’adoption du plan sectoriel des cours d’eau, le Conseil d’Etat s’assure
 que la consultation des communes et des services concernés a eu lieu et vérifie
 que la coordination avec les autres activités ayant des effets sur l’organisation
 du territoire, notamment avec les plans directeurs cantonaux, a été faite.
@@ -568,17 +570,18 @@ Les mesures décidées en procédure simplifiée ne doivent pas porter préjudic
 aux solutions définitives.
 4
 Les détails sont réglés dans l'ordonnance.
-5
-Le délai de l’enquête publique est de dix jours.
 
 721.1
-- 12 6
+- 12 5
 
+Le délai de l’enquête publique est de 20 jours. 2
 Après l’adoption des mesures provisoires par le Conseil d’Etat, le requérant
 engage la procédure ordinaire des articles 25ss.
 7
 La procédure simplifiée peut également être appliquée pour les cas de faible
 importance.
+6
+
 Art. 42
 Mesures urgentes
 1
@@ -619,14 +622,17 @@ d) la subvention cantonale peut être octroyée sous forme forfaitaire.
 2
 Pour les cours d’eau cantonaux, après déduction des participations de la
 Confédération et d’éventuelles contributions de tiers:
-a) les communes participent à l’aménagement des cours d’eau par une contribution de 20 pour cent des coûts restants reconnus, mais au maximum de 5
+a) les communes participent à l’aménagement des cours d’eau par une contri2
+
+Nouvelle teneur selon ch. I de la modification du 12 nov. 2009, en vigueur depuis le
+1 er janv. 2010 (BO No 1/2010)
+
+721.1
+- 13 bution de 20 pour cent des coûts restants reconnus, mais au maximum de 5
 pour cent des coûts totaux reconnus;
 b) le canton peut prendre à sa charge tout ou partie de la participation des
 communes si celle-ci compromet leur situation financière.
-
-721.1
-- 13 3
-
+3
 La répartition des participations communales et des contributions de tiers
 s’effectue notamment sur la base des principes de bénéfice et de causalité. Les
 modalités sont fixées dans l’ordonnance.
@@ -671,16 +677,15 @@ pour l'aménagement, l'entretien, ainsi que les études et travaux d'intérêt g
 La loi concernant la perception des contributions des propriétaires fonciers
 aux frais d’équipement et aux frais d’autres ouvrages publics est applicable
 par analogie.
-Art. 49
+
+721.1
+- 14 Art. 49
 Indemnité pour mesures d’aménagement des cours d’eau
 1
 Une pleine indemnité est accordée lorsque des mesures d’aménagement des
 cours d’eau apportent au droit de propriété des restrictions équivalant à une
 expropriation.
-
-721.1
-- 14 2
-
+2
 Une indemnité est accordée pour des dégâts supplémentaires provoqués par
 des mesures d’aménagement.
 3
@@ -728,12 +733,14 @@ et la menace d’exécution par substitution en cas d’inexécution;
 c) il fait exécuter les travaux aux frais de l'autorité défaillante en cas d'inexécution de la décision dans le délai imparti. Les dispositions relatives à la
 répartition des frais sont applicables par analogie. L'autorité défaillante
 supporte les frais supplémentaires causés par la négligence dans l'obligation d'aménager les cours d’eau et par l'intervention relevant de l'obligation
-de surveillance.
-3
-En cas d’urgence, les mesures ordonnées sont immédiatement exécutoires.
 
 721.1
-- 15 Art. 53
+- 15 3
+
+de surveillance.
+En cas d’urgence, les mesures ordonnées sont immédiatement exécutoires.
+
+Art. 53
 Mesures particulières de la police des eaux
 Il incombe en particulier aux autorités compétentes:
 a) de faire rétablir l'état conforme au droit lorsque des travaux de construction
@@ -778,10 +785,11 @@ Section 10: Dispositions diverses
 Art. 55
 Constructions dans l’emprise des cours d’eau
 Toute demande d’autorisation de construire portant sur une construction ou
-une installation sise dans l’emprise des cours d’eau doit faire l’objet d’un préavis motivé du service chargé des cours d’eau.
+une installation sise dans l’emprise des cours d’eau doit faire l’objet d’un pré-
 
 721.1
-- 16 Art. 56
+- 16 avis motivé du service chargé des cours d’eau.
+Art. 56
 Extraction de graviers dans les cours d’eau
 1
 Pour des motifs de sécurité et d'entretien, le Conseil d'Etat, ou le conseil municipal dans les limites fixées dans la loi sur les communes, peut délivrer une
@@ -828,11 +836,10 @@ Actes punissables et sanctions pénales
 Est puni par l'autorité compétente d'une amende de 1’000 à 100'000 francs:
 a) celui qui en tant que responsable (notamment concessionnaire, bénéficiaire
 d’une autorisation, responsable du projet, maître d'ouvrage, ingénieur, chef
-de chantier, entrepreneur) exécute ou fait exécuter des travaux sans être au
-bénéfice d'une approbation, concession ou autorisation en force, ne res-
 
 721.1
-- 17 pecte pas les conditions et charges liées à l’approbation, à la concession ou
+- 17 de chantier, entrepreneur) exécute ou fait exécuter des travaux sans être au
+bénéfice d'une approbation, concession ou autorisation en force, ne respecte pas les conditions et charges liées à l’approbation, à la concession ou
 à l'autorisation octroyée, requiert une approbation, une concession ou une
 autorisation sur la base d’informations inexactes, ne se soumet pas à des
 ordres de police des eaux qui lui ont été adressés;
@@ -905,11 +912,12 @@ Disposition finale
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur.1
+Le Conseil d'Etat fixe la date de son entrée en vigueur. 3
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 15
 mars 2007.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
-1
 
-Entrée en vigueur le 1er janvier 2008
+3
+
+Entrée en vigueur le 1 er janv. 2008 selon l’arrêté du 5 déc. 2007 (RO/VS 2007, 519)
