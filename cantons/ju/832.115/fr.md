@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/48429/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/48433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -121,8 +121,8 @@ pour les adultes de moins de 25 ans révolus
 pour les enfants de moins de 18 ans révolus
 
 65 %
-65 %
-97 %.13)
+68 %
+100 %.13)
 2
 
 832.115
@@ -628,7 +628,8 @@ teneur selon le ch. l de l'ordonnance du 26 octobre 2004, en vigueur depuis le 1
 2005. Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur
 depuis le 1er janvier 2007. Nouvelle teneur selon le ch. l de l'ordonnance du 30 octobre
 2007, en vigueur depuis le 1er janvier 2008. Nouvelle teneur selon le ch. l de
-l'ordonnance du 22 octobre 2008, en vigueur depuis le 1er janvier 2009
+l'ordonnance du 22 octobre 2008, en vigueur depuis le 1er janvier 2009. Nouvelle teneur
+selon le ch. l de l'ordonnance du 3 novembre 2009, en vigueur depuis le 1er janvier 2010
 14)
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2001, en vigueur depuis le
 1er janvier 2002
@@ -665,3 +666,7 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 30 octobre 2007, en vigueur de
 1er janvier 2008
 
 11
+
+832.115
+
+12
