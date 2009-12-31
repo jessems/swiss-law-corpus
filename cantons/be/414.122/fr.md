@@ -1,344 +1,394 @@
 ---
 jurisdiction: "BE"
 number: "414.122"
-title: "Verordnung über die Prüfung der Kandidatinnen und Kandidaten für den Dienst der evangelisch-reformierten Landeskirche des Kantons Bern"
+title: "Verordnung über das Staatsexamen für den Dienst in der evangelisch-reformierten Landeskirche des Kantons Bern"
 lang: "fr"
-version: "2001-04-01"
-source: "https://www.lexfind.ch/tolv/118098/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21457"
 format: "pdf"
 ---
 
 414.122
-14 mars 2001
+9 septembre 2009
 
 Ordonnance
-sur les examens des candidats et candidates au ministère de l'Eglise
+sur l’examen d’Etat permettant l’admission au ministère de l’Eglise
 nationale réformée évangélique du canton de Berne
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21 et 22 de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11] ,
-en accord avec le conseil synodal de l'Eglise nationale réformée évangélique du canton de Berne et sur
+vu les articles 20 à 23 de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11],
+en accord avec le Conseil synodal de l’Eglise nationale réformée évangélique du canton de Berne et sur
 proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-1. Dispositions générales
-Article premier
-Examen d'Etat
-La présente ordonnance réglemente l'examen final (examen d'Etat), dont la réussite fait partie des
-conditions à remplir pour être admis dans le clergé bernois (art. 24, ch. 2 de la loi sur les Eglises
-nationales bernoises [RSB 410.11] ).
+1. Objet
+Art. 1
+Examen d’Etat
+La présente ordonnance réglemente l’examen final (examen d’Etat) et les examens partiels, dont la
+réussite fait partie des conditions à remplir pour être admis dans le clergé bernois (art. 24, ch. 2 de la loi
+sur les Eglises nationales bernoises [RSB 410.11]) ainsi que l’examen de l’équivalence avec l’examen
+d’Etat des titres professionnels obtenus en dehors du canton.
+2. Commission d’examen
 Art. 2
-Commission d'examen
-1 Le Conseil-exécutif nomme une commission d'examen pour une durée de quatre ans. La commission
+Composition, nomination
+1 Peuvent être nommés membres de la commission d’examen des membres du corps enseignant de la
 
-comprend comme membres un nombre suffisant d'experts et d'expertes par matière d'examen. La
-commission peut, dans certains cas, faire également appel à des experts et expertes extraordinaires.
-2 Peuvent être nommés membres de la commission d'examen des membres du corps enseignant de la
+Faculté de théologie de l’Université de Berne, Département de théologie protestante (Faculté), des
+pasteurs ou pasteures admis dans le clergé bernois et des membres du Conseil synodal de l’Eglise
+nationale réformée évangélique du canton de Berne.
+2 Le président ou la présidente est en règle générale un membre du corps enseignant de la Faculté,
 
-Faculté de théologie évangélique de l'Université de Berne, des pasteurs et pasteures admis au clergé
-bernois et des membres du conseil synodal de l'Eglise nationale réformée évangélique du canton de
-Berne. Le président ou la présidente est en règle générale un membre du corps enseignant de la Faculté
-de théologie évangélique de l'Université de Berne, admis au clergé bernois.
-3 La commission est composée de cinq représentants ou représentantes de l'Eglise nationale réformée
+admis dans le clergé bernois.
+3 La commission est composée de cinq représentants ou représentantes de l’Eglise nationale réformée
 
-évangélique du canton de Berne, de quatre représentants ou représentantes de la Faculté de théologie
-évangélique de l'Université de Berne et de deux représentants ou représentantes de la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques. L'Eglise et la Faculté font part de leurs
-propositions à la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-4 Le secrétariat est tenu par la Direction de la justice, des affaires communales et des affaires
+évangélique du canton de Berne, de quatre représentants ou représentantes de la Faculté et de deux
+représentants ou représentantes de la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques. L’Eglise et la Faculté font part de leurs propositions de nomination à la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques.
+4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme une
+
+commission d’examen pour une durée de quatre ans et désigne son président ou sa présidente. La
+commission comprend comme membres un nombre suffisant d’experts ou d’expertes par matière
+d’examen.
+5 La commission d’examen peut, dans certains cas, faire appel à des experts ou à des expertes
+
+extraordinaires.
+6 Le secrétariat est tenu par la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques.
 Art. 3
-Tâches de la commission d'examen
-La commission d'examen a pour tâches
-a
-b
-
-de préparer l'examen et d'y procéder;
-d'examiner le caractère équivalent de la formation des candidats et candidates à l'admission au
-clergé bernois et de présenter un rapport à l'intention du délégué ou de la déléguée aux affaires
-ecclésiastiques et au conseil synodal de l'Eglise nationale réformée évangélique du canton de
-Berne.
-
+Experts et expertes du droit ecclésiastique
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme pour une durée
+de quatre ans les experts et les expertes appelés à évaluer l’examen portant sur les grandes lignes des
+bases légales du canton et de l’Eglise importantes pour le ministère pastoral dans le canton de Berne.
 Art. 4
-Diplôme de fin d'études obtenu hors du canton
-1 Les candidats et candidates qui ont demandé leur admission au clergé bernois sur la base d'un diplôme
-
-de fin d'études obtenu hors du canton doivent apporter à la commission d'examen la preuve de leur
-formation et des examens réussis.
-2 Pour juger de l'équivalence de la formation et des examens, la commission d'examen nomme un comité
-
-de trois personnes. Ce comité établit les faits et soumet au président ou à la présidente une proposition
-
-concernant l'équivalence.
-3 Le président ou la présidente de la commission d'examen notifie la décision au candidat ou à la
-
-candidate et en fait part à l'Eglise nationale réformée évangélique du canton de Berne ainsi qu'au délégué
-ou à la déléguée aux affaires ecclésiastiques.
-2. Admission à l'examen d'Etat
-Art. 5
-Admission à l'examen d'Etat
-1 Sont admises à l'examen d'Etat, les personnes
+Tâches de la commission d’examen
+La commission d’examen a pour tâches
 
 a
+
+de préparer les épreuves de l’examen d’Etat et de les faire passer;
+
 b
+
+d’examiner le caractère équivalent de la formation effectuée hors du canton des candidats et des
+candidates à l’admission dans le clergé bernois;
+
 c
 
-qui ont obtenu la licence de théologie évangélique de l'Université de Berne ou qui ont terminé
-avec succès des études universitaires de théologie équivalentes,
-qui ont terminé avec succès la formation pratique conformément aux dispositions ci-après,
-qui présentent une attestation de capacité civile au sens de l'article 54, alinéa 1, lettre a de la loi
-du 8 juin 1997 sur la police [RSB 551.1] .
+d’ordonner des prestations supplémentaires et des examens partiels permettant d’obtenir
+l’équivalence avec l’examen d’Etat.
 
-2 Le président ou la présidente de la commission d'examen décide de l'admission à l'examen d'Etat.
-3 Le président ou la présidente notifie sa décision d'admission aux candidats et candidates et en fait part
-
-également à l'Eglise nationale réformée évangélique du canton de Berne ainsi qu'au délégué ou à la
-déléguée aux affaires ecclésiastiques.
 3. Formation pratique
+Art. 5
+Objet
+La formation pratique des pasteurs et des pasteures comprend le stage ainsi que le cours préparatoire
+pratique.
 Art. 6
-Formation pratique
-La formation pratique comprend le stage ainsi que le cours préparatoire pratique.
-Art. 7
-Stage
-Les conditions d'admission au stage, son contenu, son accomplissement et les critères de réussite sont
-réglementés par les dispositions de l'Eglise nationale réformée évangélique du canton de Berne en accord
-avec la Faculté de théologie évangélique et la commission d'examen, sous réserve de l'article 8.
-Art. 8
 Durée du stage
-1 Le stage dure douze mois et doit en principe être effectué dans une paroisse réformée évangélique de
+1 Le stage dure douze mois et doit être effectué dans une paroisse réformée évangélique de l’Union
 
-l'Union synodale évangélique réformée de Berne et du Jura.
-2 Le stage doit être effectué en règle générale à temps complet, conformément aux dispositions de
+synodale évangélique réformée de Berne, du Jura et de Soleure.
+2 Il doit être effectué à temps complet, conformément aux dispositions de l’ordonnance du 7 juin 1995 sur
 
-l'ordonnance du 7 juin 1995 sur les rapports de service des stagiaires de l'Eglise réformée évangélique
-[RSB 414.312] . Dans des cas particuliers, l'organe compétent pour les stages de l'Eglise nationale
-réformée évangélique peut admettre une réglementation dérogatoire.
-3 Les interruptions de stage de plus de quatre semaines au total pour cause de grossesse, de service
+les rapports de service des stagiaires de l’Eglise réformée évangélique [RSB 414.312].
+3 Dans des cas particuliers, l’organe compétent pour les stages de l’Eglise nationale réformée
 
-militaire, de service civil, de vacances, de maladie ou pour d'autres motifs ne sont pas prises en compte
-dans la durée prescrite aux alinéas 1 et 2.
-4. Examen d'Etat
-Art. 9
-Déroulement et structure de l'examen
-1 L'examen d'Etat a lieu une fois par année. Il est composé d'épreuves écrites et orales ainsi que de
+évangélique peut admettre une réglementation dérogatoire avec l’accord du délégué ou de la déléguée
+aux affaires ecclésiastiques.
+4 Les interruptions de stage de plus de cinq semaines au total pour cause de grossesse, de service
 
-l'accomplissement d'actes pastoraux.
-2 La commission d'examen établit le programme de l'examen et le rend public en temps utile.
-3 Les épreuves écrites se déroulent sous surveillance; la commission d'examen désigne sur proposition de
+militaire, de protection civile ou de service civil, de vacances, de maladie ou pour d’autres motifs ne sont
+pas prises en compte dans la durée prescrite aux alinéas 1 et 2.
+Art. 7
+Autres dispositions concernant le stage
+L’Eglise nationale réformée évangélique du canton de Berne réglemente les conditions d’admission au
+stage, son contenu, son accomplissement et les critères de réussite en accord avec la Faculté et avec la
+commission d’examen.
+4. Epreuves de l’examen d’Etat
+Art. 8
+Déroulement et structure
+1 L’examen d’Etat comprend
 
-l'auteur ou de l'auteure de l'épreuve les moyens auxiliaires dont les candidats et les candidates sont
-autorisés à se servir.
+a
+
+les examens, composés d’une épreuve écrite et de deux épreuves orales, ainsi que
+l’accomplissement de deux actes pastoraux;
+
+b
+
+le stage.
+
+2 Les examens ont lieu une fois par année. La commission d’examen en établit le programme et le rend
+
+public en temps utile.
+3 La commission d’examen désigne sur proposition de l’auteur ou de l’auteure de l’épreuve les moyens
+
+auxiliaires admis.
 4 Les épreuves orales sont publiques. Les auditeurs et auditrices qui perturbent le déroulement de
 
-l'épreuve seront expulsés.
+l’épreuve seront expulsés.
+Art. 9
+Admission à l’examen
+1 Sont admises aux épreuves de l’examen d’Etat, les personnes
+
+a
+
+qui ont obtenu le titre de bachelor en théologie, orientation théologie protestante avec semestre
+pratique et le titre de master en théologie, orientation théologie protestante, de l’Université de
+Berne, ou qui ont terminé avec succès des études universitaires de théologie équivalentes;
+
+b
+
+qui suivent ou qui ont déjà suivi le stage;
+
+c
+
+qui présentent une attestation de capacité civile au sens de l’article 54, alinéa 1, lettre a de la loi
+du 8 juin 1997 sur la police (LPol) [RSB 551.1].
+
+2 Le président ou la présidente de la commission d’examen décide de l’admission aux épreuves de
+
+l’examen d’Etat.
+3 Le président ou la présidente notifie sa décision d’admission aux candidats et candidates et en fait part
+
+également à l’Eglise nationale réformée évangélique du canton de Berne ainsi qu’au délégué ou à la
+déléguée aux affaires ecclésiastiques.
 Art. 10
-Appréciation des épreuves
-1 Les épreuves écrites sont notées par deux experts ou expertes. Au moins l'une de ces deux personnes
+Contenu de l’examen
+1. Epreuve écrite
+1 L’examen écrit met avant tout l’accent sur
 
-doit être membre de la commission d'examen.
-2 Un membre de la commission d'examen fait passer les épreuves orales en présence d'au moins un
+a
 
-assistant ou une assistante faisant partie de la commission d'examen. Au moins l'un ou l'une des
-examinateurs ou examinatrices doit faire partie depuis plus de six ans du clergé bernois.
-3 Quiconque se présente pour la seconde fois à l'examen peut requérir la présence d'un membre
+les bases légales du canton et de l’Eglise importantes pour le clergé bernois,
 
-supplémentaire de la commission d'examen aux épreuves orales.
+b
+
+les grandes lignes des relations entre l’Eglise et l’Etat.
+
+2 Les connaissances des aspects du droit fédéral qui sont importants pour le droit des religions ainsi que
+
+de la dimension œcuménique du droit ecclésiastique sont aussi examinées.
+3 L’examen écrit se compose de deux parties:
+
+a
+
+connaissances générales de la matière d’examen,
+
+b
+
+analyse et réflexion à propos d’un cas relevant de la matière d’examen.
+
 Art. 11
-Notation
-1 Les prestations sont notées de 6 à 1, selon le barème suivant:
+2. Epreuves orales
+Les épreuves orales comprennent
+a
 
-6=
+un exposé sur un thème relatif à l’accompagnement spirituel, fondé sur la documentation que le
+candidat ou la candidate a réunie lors d’un accompagnement spirituel pratiqué dans le cadre du
+stage, dans le respect du secret de fonction;
+
+b
+
+la présentation, suivie d’un débat, d’une problématique théologique pratique, dont le thème est
+déterminé au cas par cas, qui a fait l’objet d’un travail approfondi pendant le stage.
+
+Art. 12
+Actes pastoraux
+1. Objet
+Les actes pastoraux à accomplir sont un culte et une leçon de catéchisme.
+Art. 13
+2. Culte
+1 La commission d’examen définit des points de vue qui servent de base pour l’appréciation. Le candidat
+
+ou la candidate analyse ces points de vue et fait parvenir ses réflexions par écrit aux experts ou expertes
+au plus tard trois jours avant le culte d’examen.
+2 A l’issue du culte, une discussion a lieu avec le candidat ou la candidate, en présence des experts ou
+
+des expertes et du pasteur maître de stage ou de la pasteure maîtresse de stage. Le texte de la
+prédication ainsi que les textes liturgiques doivent être remis au plus tard avant la discussion à l’expert
+compétent ou à l’experte compétente.
+Art. 14
+3. Leçon de catéchisme
+1 La leçon de catéchisme a la durée d’une double leçon et peut avoir lieu avec toutes les tranches d’âge
+
+de la nouvelle catéchèse. La leçon d’examen consiste en une partie d’une séquence d’enseignement
+choisie par le candidat ou la candidate en accord avec le pasteur maître de stage ou la pasteure maîtresse
+de stage. Un texte biblique doit être incorporé dans le processus d’enseignement.
+
+2 Le candidat ou la candidate remet aux experts ou expertes, au moins une semaine avant la leçon
+
+d’examen, un plan détaillé de la leçon, avec un commentaire didactique et une esquisse de la séquence
+d’enseignement.
+3 A l’issue de la leçon d’examen, une discussion a lieu avec le candidat ou la candidate, en présence des
+
+experts ou expertes et du pasteur maître de stage ou de la pasteure maîtresse de stage.
+4 La commission d’examen règle les détails relatifs à la préparation écrite, à l’appréciation de la leçon
+
+d’examen ainsi qu’à la discussion finale.
+Art. 15
+Durée
+1 L’examen écrit dure 30 minutes pour la partie générale et 90 minutes pour la partie consacrée à
+
+l’analyse d’un exemple et à une réflexion sur celui-ci.
+2 L’exposé sur un thème relatif à l’accompagnement spirituel dure 30 minutes, la présentation de la
+
+problématique théologique 10 minutes et le débat final 20 minutes.
+3 Les discussions à l’issue du culte et de la leçon de catéchisme durent 30 minutes au minimum et 45
+
+minutes au maximum.
+Art. 16
+Appréciation des épreuves
+1 L’épreuve écrite est notée par deux experts ou expertes. Au moins l’une de ces deux personnes doit
+
+être membre de la commission d’examen.
+2 Un membre de la commission d’examen fait passer les épreuves orales en présence d’un autre membre
+
+au minimum. Au moins l’un ou l’une des examinateurs ou examinatrices doit faire partie depuis plus de six
+ans du clergé bernois.
+3 Quiconque se présente pour la seconde fois à l’examen peut requérir la présence d’un membre
+
+supplémentaire de la commission d’examen aux épreuves orales.
+Art. 17
+Notation
+1 Les épreuves de l’examen d’Etat sont notées de 6 à 1, selon le barème suivant:
+
+6
+
+=
 
 excellent
 
-5,5 =
+5,5
+
+=
 
 très bien
 
-5=
+5
+
+=
 
 bien
 
-4,5 =
+4,5
+
+=
 
 satisfaisant
 
-4=
+4
+
+=
 
 suffisant
 
-3,5 à 1 =
+3,5 à 1
+
+=
 
 insuffisant
 
-2 Les notes sont attribuées par la commission d'examen sur proposition des examinateurs et
+2 Les épreuves de l’examen d’Etat sont réussies si la moyenne de l’ensemble des notes est de 4,0 au
 
-examinatrices au sens de l'article 10.
-Art. 12
-Notification
-Une fois toutes les épreuves terminées, les notes des différentes matières sont récapitulées. Le résultat
-des délibérations de la commission d'examen est consigné dans un procès-verbal et est notifié par écrit
-aux candidats et aux candidates.
-Art. 13
-Possibilité de repasser l'examen
-1 L'examen d'Etat peut être repassé une fois durant la période ordinaire d'examen.
-2 Toute personne qui, sans motifs impérieux, se retire en cours d'examen est considérée comme ayant
+minimum et qu’il n’existe pas plus d’une note insuffisante (note inférieure à 4,0).
+Art. 18
+Attribution des notes
+1 La commission d’examen attribue une note par examen sur proposition des experts ou expertes.
+2 La commission d’examen consigne dans un procès-verbal le résultat des délibérations et le notifie par
 
-échoué. Le président ou la présidente de la commission d'examen statue sur l'existence de motifs
-impérieux.
-Art. 14
+écrit aux candidats et candidates.
+Art. 19
 Utilisation de moyens non autorisés
-1 Quiconque influe ou essaie d'influer sur une note d'examen en trichant, notamment en utilisant des
+1 Quiconque influe ou essaie d’influer sur une note d’examen en trichant, notamment en utilisant des
 
-moyens non autorisés, est considéré comme ayant échoué à l'examen.
+moyens non autorisés, est considéré comme ayant échoué à l’examen d’Etat.
 2 Les personnes chargées de surveiller les examens signalent les irrégularités au président ou à la
 
-présidente de la commission d'examen qui statue.
-5. Matières de l'examen d'Etat
-Art. 15
-Contenu des épreuves
-1 L'épreuve écrite consiste en une dissertation sur une problématique théologique ayant trait à la pratique
+présidente de la commission d’examen. Ce dernier ou cette dernière statue sur l’exclusion du candidat ou
 
-et qui a fait l'objet d'un travail approfondi pendant le stage. Le thème de la problématique est déterminé
-cas par cas.
-
-2 Les épreuves orales ont pour contenu les matières suivantes:
-
-a
-
-b
-
-exposé sur un thème relatif à la cure d'âme, fondé sur la documentation que le candidat ou la
-candidate a réunie lors d'une cure d'âme pratiquée dans le cadre du stage, dans le respect du
-secret de fonction,
-grandes lignes des bases légales importantes pour le ministère pastoral.
-
-Art. 16
-Actes pastoraux
-1. Contenu
-Les actes pastoraux à accomplir sont un culte et une leçon de catéchisme.
-Art. 17
-2. Culte
-1 La commission d'examen définit des points de vue qui servent de base d'appréciation. Le candidat ou la
-
-candidate analyse ces points de vue et fait parvenir ses réflexions par écrit aux experts et expertes au plus
-tard trois jours avant le culte d'examen.
-2 A l'issue du culte, une discussion a lieu avec le candidat ou la candidate, en présence de l'examinateur
-
-ou de l'examinatrice, d'un autre membre de la commission d'examen et du pasteur maître de stage ou de
-la pasteure maîtresse de stage. Le texte de la prédication ainsi que les textes liturgiques doivent être
-remis au plus tard avant la discussion à l'examinateur compétent ou à l'examinatrice compétente.
-Art. 18
-3. Leçon de catéchisme
-1 La leçon de catéchisme a la durée d'une double leçon et peut avoir lieu avec toutes les tranches d'âge
-
-de la nouvelle catéchèse. La leçon d'examen consiste en une partie d'une séquence d'enseignement
-choisie par le candidat ou la candidate en accord avec le pasteur maître de stage ou la pasteure maîtresse
-de stage. Un texte biblique doit être incorporé dans le processus d'enseignement.
-2 Le candidat ou la candidate remet aux examinateurs et examinatrices, au moins une semaine avant la
-
-leçon d'examen, un plan détaillé de la leçon, avec un commentaire didactique et une esquisse de la
-séquence d'enseignement.
-3 A l'issue de la leçon d'examen, une discussion a lieu avec le candidat ou la candidate, en présence des
-
-examinateurs ou des examinatrices et du pasteur maître de stage ou de la pasteure maîtresse de stage.
-4 La commission d'examen règle les détails relatifs à la préparation écrite, à l'appréciation de la leçon
-
-d'examen ainsi qu'à la discussion finale.
-Art. 19
-Durée
-1 L'épreuve écrite dure quatre heures.
-2 L'exposé sur un thème relatif à la cure d'âme dure 30 minutes, l'épreuve orale sur les grandes lignes des
-
-bases légales importantes pour le ministère pastoral 20 minutes.
-3 La discussion à l'issue du culte et de la leçon de catéchisme dure 30 minutes au minimum et 45 minutes
-
-au maximum.
+de la candidate pour le reste des examens.
 Art. 20
-Résultats
-1 Le candidat ou la candidate a réussi l'examen lorsque la moyenne des notes obtenues, culte d'examen
+Possibilité de repasser l’examen et interruption de l’examen
+1 Les épreuves de l’examen d’Etat peuvent être repassées une fois, mais uniquement en bloc, durant la
 
-et leçon de catéchisme d'examen compris, est de 4,0 au minimum et qu'il ou elle n'a pas obtenu plus de
-deux notes insuffisantes (inférieures à 4,0).
-2 Les candidats et candidates qui ont réussi l'examen peuvent demander leur ordination à l'Eglise
+période ordinaire d’examen.
+2 Toute personne qui, sans motifs importants, se retire en cours d’examen est considérée comme ayant
 
-nationale réformée évangélique du canton de Berne et, après leur ordination, être admis au clergé bernois
-par l'entremise de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-6. Emoluments
+échoué.
+3 Les motifs importants justifiant une absence, un report ou une interruption d’un examen sont notamment
+
+la maladie ou l’accident du candidat ou de la candidate, ou le décès d’une personne proche.
+4 Lorsque l’absence est due à une maladie ou à un accident, un certificat médical doit en attester pour le
+
+jour de l’examen; le président ou la présidente de la commission d’examen peut recourir à un médecinconseil.
+5. Examen d’Etat
 Art. 21
+1 Le candidat ou la candidate qui a passé les examens et suivi le stage avec succès a réussi l’examen
 
-1 L'émolument dû pour l'examen d'Etat est de 600 francs.
-2 Quiconque retire son inscription avant le début de l'examen verse un émolument de 100 francs.
-3 Un émolument peut en outre être perçu pour
+d’Etat.
+2 Les candidats et candidates qui ont réussi l’examen d’Etat peuvent demander leur ordination à l’Eglise
 
-a
-b
-
-l'évaluation des filières de formation en vue de l'admission au clergé bernois, de 100 à 300
-francs,
-des copies, des certifications conformes, des attestations et d'autres documents de ce type qui
-ne sont pas compris dans l'émolument d'examen, de 20 à 100 francs.
-
-7. Voies de droit
+nationale réformée évangélique du canton de Berne et, après leur ordination, être admis dans le clergé
+bernois par la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+6. Formations suivies et diplômes de fin d’études obtenus hors du canton
 Art. 22
-Recours
-1 Les décisions du président ou de la présidente de la commission d'examen, ainsi que les décisions de la
+1 Les personnes qui demandent leur admission dans le clergé bernois sur la base d’un diplôme de fin
 
-commission d'examen sont susceptibles de recours auprès de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques.
-2 Pour les recours formés contre le résultat des examens, le grief de l'inopportunité n'est pas recevable.
-3 Pour le surplus, la loi sur la procédure et la juridiction administratives est applicable.
+d’études obtenu hors du canton doivent apporter à la commission d’examen la preuve de leur formation et
+des examens réussis.
+2 Pour juger de l’équivalence de la formation et des examens, la commission d’examen nomme un comité
 
-8. Dispositions transitoires et dispositions finales
+de trois personnes. Ce comité établit les faits et soumet au président ou à la présidente une proposition
+constatant l’équivalence ou précisant les prestations et les examens partiels au sens des articles 10 à 15
+qui sont nécessaires pour l’obtenir. Pour évaluer la formation académique, la commission d’examen se
+fonde sur le jugement de la commission d’examen facultaire de la Faculté de théologie de l’Université de
+Berne.
+3 Le président ou la présidente de la commission d’examen fait part de la décision à l’Eglise nationale
+
+réformée évangélique du canton de Berne ainsi qu’au délégué ou à la déléguée aux affaires
+ecclésiastiques qui, une fois en possession des prises de position de l’Eglise et de la commission
+d’examen, en informe le candidat ou la candidate dans le cadre de la décision sur l’admission dans le
+clergé bernois.
+7. Emoluments
 Art. 23
-Dispositions transitoires
-1 Les étudiants et étudiantes de l'Université de Berne dont l'objectif est le ministère pastoral et qui, au
+1 L’émolument dû pour les épreuves de l’examen d’Etat est de 600 francs.
+2 Quiconque retire son inscription avant le début de l’examen verse un émolument de 100 francs.
+3 Un émolument de 100 à 300 francs est perçu pour l’évaluation de l’équivalence des formations suivies
 
-moment de l'entrée en vigueur du règlement des études et des examens de la Faculté de théologie
-évangélique, ont passé au moins une épreuve partielle de l'examen propédeutique, peuvent terminer leurs
-études, au plus tard jusqu'en 2006, sur la base du règlement du 4 juin 1957 concernant les examens des
-candidats au ministère de l'Eglise évangélique réformée du canton de Berne [RSB 414.122] .
-2 Les étudiants et étudiantes qui, au moment de l'entrée en vigueur du règlement des études et des
+et des titres obtenus en dehors du canton de Berne en vue de l’admission dans le clergé bernois.
+4 Un émolument de 20 à 100 francs est perçu pour des copies, des certifications conformes, des
 
-examens de la Faculté de théologie évangélique, étaient immatriculés à la Faculté de théologie
-évangélique depuis au moins deux semestres, mais qui n'ont pas encore passé d'épreuve partielle de
-l'examen propédeutique, peuvent passer ce dernier, au plus tard jusqu'en 2003, selon les dispositions sur
-le premier examen contenues dans le règlement concernant les examens de 1957. La suite des études
-sera régie par le règlement des études et des examens de la Faculté de théologie évangélique, à
-l'exception des dispositions sur les examens partiels et sur la durée réglementaire des études, lesquels
-continuent d'être régis par le règlement concernant les examens de 1957.
-3 La possibilité de terminer l'examen propédeutique ou l'examen d'Etat sur la base de l'ancien droit ne
-
-concerne que les examens et ne donne pas le droit, en particulier, d'organiser des cours ou des stages
-selon l'ancien droit.
-4 Quiconque a échoué de manière définitive sous le régime de l'ancien droit ne sera pas admis à l'examen
-
-selon la présente ordonnance.
+attestations et d’autres documents de ce type qui ne sont pas compris dans l’émolument d’examen.
+8. Voies de droit
 Art. 24
-Commission d'examen
-1 La commission d'examen au sens du règlement concernant les examens de 1957 est dissoute au 31
+1 Les décisions de la commission d’examen ainsi que les décisions de son président ou de sa présidente
 
-décembre 2002.
-2 Pour les cas où le règlement concernant les examens de 1957 est encore applicable en vertu des
+sont susceptibles de recours auprès de la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques.
 
-dispositions transitoires, la Faculté de théologie évangélique et la commission d'examen au sens du
-nouveau droit reprennent, dès le 1 er janvier 2003, les tâches de l'ancienne commission d'examen; la
-première pour ce qui concerne le premier examen et la partie théorique du second examen et la seconde
-pour ce qui concerne la partie pratique du second examen.
-3 Le tarif des indemnités de l'ancien droit s'applique pour les examens passés conformément au règlement
+2 Un recours formé contre le résultat d’un examen ne peut invoquer qu’une violation du droit.
+3 Pour le surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
-concernant les examens de 1957.
+155.21] est applicable.
+
+9. Disposition transitoire et dispositions finales
 Art. 25
-Abrogation d'un acte législatif
-Le règlement du 4 juin 1957 concernant les examens des candidats au ministère de l'Eglise évangélique
-
-réformée du canton de Berne (RSB 414.122) est abrogé.
+Disposition transitoire
+Les personnes qui ont commencé à effectuer leur stage le 1er août 2009 sont soumises aux dispositions
+de l’ordonnance du 14 mars 2001 sur les examens des candidats et candidates au ministère de l’Eglise
+nationale réformée évangélique du canton de Berne.
 Art. 26
+Abrogation d’un acte législatif
+L’ordonnance du 14 mars 2001 sur les examens des candidats et candidates au ministère de l’Eglise
+nationale réformée évangélique du canton de Berne (RSB 414.122) est abrogée.
+Art. 27
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er avril 2001.
-Berne, le 14 mars 2001
+La présente ordonnance entre en vigueur le 1er janvier 2010.
+Berne, le 9 septembre 2009
 Au nom du Conseil-exécutif,
-la présidente: Andres
+le président: Käser
 le chancelier: Nuspliger
 Appendice
-14. 3. 2001 O ROB 01–28; en vigueur dès le 1. 4. 2001
+9.9.2009 O
+ROB 09–103; en vigueur dès le 1. 1. 2010
