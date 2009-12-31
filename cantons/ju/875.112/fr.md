@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "875.112"
-title: "Ordonnance fixant le nombre d’arrondissements d’inspection des corps de sapeurs-pompiers"
+title: "Ordonnance fixant le nombre d'arrondissements d'inspection des services de défense contre l'incendie et de secours"
 lang: "fr"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/47453/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/47458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8911"
 format: "pdf"
 ---
@@ -12,53 +12,55 @@ format: "pdf"
 875.112
 
 Ordonnance
-fixant le nombre d’arrondissements d’inspection des
-corps de sapeurs-pompiers
-du 27 novembre 1990
+fixant le nombre d'arrondissements d'inspection des services
+de défense contre l'incendie et de secours
+du 19 janvier 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 41 du décret du 6 décembre 1978 relatif à la défense contre le
-feu et à la lutte contre les dommages dus aux éléments1),
+vu les articles 6, alinéa 2, et 20, alinéa 1, de la loi du 18 octobre 2000 sur le
+service de défense contre l'incendie et de secours1),
 arrête :
-1
-Article premier
-Le territoire cantonal est divisé
-arrondissements d'inspection des corps de sapeurs-pompiers.
 
-en
+Nombre
+d'arrondissements
 
-huit
+Article premier Le territoire cantonal est divisé en cinq arrondissements
+d'inspection des services de défense contre l'incendie et de secours
+(dénommés ci-après : "SIS") répartis comme il suit :
+ district de Delémont : 2
+ district de Porrentruy : 2
+ district des Franches-Montagnes : 1
 
-2
+Rattachement
+des SIS
 
-Les districts de Delémont et de Porrentruy comptent chacun trois
-arrondissements,
-le
-district
-des
-Franches-Montagnes
-deux
-arrondissements.
-Art. 2 1 Les inspecteurs sont nommés par le Département auquel est
-attribué le Service des communes.
-2
+Art. 2 L'Etablissement cantonal d'assurance immobilière et de prévention
+décide du rattachement des SIS aux arrondissements d'inspection.
 
-Les arrondissements sont délimités par l'Etablissement d’assurance
-immobilière.
+Clause
+abrogatoire
+
 Art. 3
-L'ordonnance du 22 décembre 1987 fixant le nombre
-d'arrondissements d'inspection des corps de sapeurs-pompiers est
-abrogée.
-Art. 4 La présente ordonnance entre en vigueur le 1er janvier 1991.
-Delémont, le 27 novembre 1990
+L'ordonnance du 27 novembre 1990 fixant le nombre
+d'arrondissements d'inspection des corps de sapeurs-pompiers est abrogée.
+
+Entrée en
+vigueur
+
+Art. 4 La présente ordonnance prend effet au 1er janvier 2010.
+Delémont, le 19 janvier 2010
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
+Le président : Charles Juillard
+Le chancelier : Sigismond Jacquod
+
+1
+
+875.112
 
 1)
 
-RSJU 875.11
+RSJU 875.1
 
-1
+2
