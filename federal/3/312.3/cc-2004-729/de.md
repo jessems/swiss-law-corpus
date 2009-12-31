@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 312.3
 
 (Mitteilungsverordnung)
-vom 10. November 2004 (Stand am 1. Januar 2009)
+vom 10. November 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 265 Absatz 1 des Bundesgesetzes vom 15. Juni 19341
@@ -74,7 +74,7 @@ SR 312.0
 2
 SR 311.0
 3
-Heute: Art. 182.
+Heute: Art. 182
 
 1
 
@@ -85,7 +85,7 @@ Bundesstrafprozess
 Lagern falschen Geldes, Fälschungsgeräte; unrechtmässiger Gebrauch von
 Geräten): Einsendung an das Bundesamt für Polizei;
 9.4 Artikel 259, 260, 261, 261bis und 285 (öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, Störung der Glaubensund Kultusfreiheit, Rassendiskriminierung, Gewalt und Drohung gegen Behörden und Beamte): Einsendung an das Bundesamt für Polizei und an den
-Dienst für Analyse und Prävention;
+Nachrichtendienst des Bundes;
 10. Artikel 322ter–322septies (Bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme, Bestechung fremder Amtsträger): Einsendung an das
 Bundesamt für Polizei.
 Art. 2
@@ -139,8 +139,8 @@ Eidgenössische Institut für Geistiges Eigentum;
 
 Designgesetz vom 5. Oktober 2001 (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
 
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 12 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 SR 171.10
 SR 170.32
 Heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer
@@ -191,8 +191,8 @@ Bundesamt für Gesundheit;
 10
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 Heute: das BG vom 16. Dez. 2005 (SR 455).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -209,11 +209,11 @@ Umwelt;
 25. Bundesgesetz vom 21. Juni 1991 über die Fischerei (SR 923.0): Einsendung
 an das Bundesamt für Umwelt;
 25bis.11 Revisionsaufsichtsgesetz vom 16. Dezember 2005 (SR 221.302): Einsendung an die Eidgenössische Revisionsaufsichtsbehörde;
-26. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie und Akkreditierung;
+26. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie (METAS)12;
 27. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
 Eidgenössische Zollverwaltung;
 28. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
-29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht12;
+29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht13;
 30. Börsengesetz vom 24. März 1995 (SR 954.1): Einsendung an die Eidgenössische Finanzmarktaufsicht.
 Art. 4
 
@@ -228,11 +228,14 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 11
 12
+13
 
 4
 
 Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
 (SR 221.302.3).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -240,7 +243,7 @@ wurde im ganzen Text vorgenommen.
 Mitteilungsverordnung
 
 312.3
-Anhang13
+Anhang14
 
 Übersicht über die Bestimmungen des Bundesrechts,
 welche die Mitteilungspflicht selbst begründen
@@ -296,7 +299,7 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (S
 14. Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung, Artikel 90 Absatz 2 AHVG (SR 831.10);
 15. Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung, Artikel 70
 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.20);
-13
+14
 
 Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
 (SR 221.302.3).
@@ -308,7 +311,7 @@ Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug
 Bundesstrafprozess
 
 16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG [AS 1965 537]14;
+Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG [AS 1965 537]15;
 17. Erwerbsersatzgesetz vom 25. September 1952, Artikel 25 in Verbindung mit
 Artikel 90 Absatz 2 AHVG (SR 834.1);
 18. Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft, Artikel 23 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 836.1);
@@ -316,14 +319,16 @@ Artikel 90 Absatz 2 AHVG (SR 834.1);
 20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
 21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
-22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]15;
-23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 2
+22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]16;
+23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 217
 (SR 955.0).
 
-14
 15
+16
+17
 
 6
 
 Heute: Art. 31 Abs. 3 des BG vom 6. Okt. 2006 (SR 831.30).
 Heute: Art. 36 Abs. 4 des BG vom 16. Dez. 2005 über die Schweizerische Exportrisikoversicherung (SR 946.10).
+Heute: Art. 29a Abs. 1 und 2.
