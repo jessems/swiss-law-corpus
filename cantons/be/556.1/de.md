@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "556.1"
 title: "Dekret betreffend das Begräbniswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111457/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20739"
 format: "pdf"
 ---
@@ -178,18 +178,14 @@ c
 
 auf Begehren der Anverwandten des Verstorbenen.
 
-Art. 20
-1 Die Untersuchungs- und Beerdigungskosten der im vorgehenden Artikel bezeichneten Verstorbenen
-
-werden aus deren Nachlass bestritten; ist kein Vermögen vorhanden, so sind die Beerdigungskosten durch
-die Gemeinde, in welcher der Leichnam aufgefunden wurde, die Untersuchungskosten dagegen in den
-Fällen von Artikel 19 Buchstaben a und b durch den Staat, im Falle von Buchstabe c durch die
-Anverwandten des Verstorbenen zu bezahlen.
-2 Für Nichtkantonsangehörige sind die bezüglichen Staatsverträge sowie das Bundesgesetz vom 22.
-
-Brachmonat 1875 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer
-Angehöriger anderer Kantone massgebend.
+Art. 20 [Fassung vom 28. 3. 2006]
+Die Untersuchungs- und Beerdigungskosten der im vorgehenden Artikel bezeichneten Verstorbenen
+werden unter Vorbehalt von Artikel 389 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV
+[BSG 321.1]) aus deren Nachlass bestritten; ist kein Vermögen vorhanden, so sind die Beerdigungskosten
+durch die Gemeinde, in welcher der Leichnam aufgefunden wurde, die Untersuchungskosten dagegen in
+den Fällen von Artikel 19 Buchstabe c durch die Anverwandten des Verstorbenen zu bezahlen.
 IV. Strafbestimmung
+
 Art. 21 [Fassung vom 14. 12. 2004]
 Übertretungen dieses Dekretes werden, wenn nicht eine mit einer schwereren Strafe bedrohte Tat
 vorliegt, mit Busse bis zu 1000 Franken bestraft.
@@ -229,3 +225,5 @@ November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen
 November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
 Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
 (Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2010
