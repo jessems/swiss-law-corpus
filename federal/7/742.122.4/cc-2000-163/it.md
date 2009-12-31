@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20071101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 1° novembre 2007)
+del 7 giugno 1999 (Stato 1° gennaio 2010)
 
 L’Ufficio federale dei trasporti (Ufficio federale),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
@@ -28,18 +28,13 @@ Prezzo minimo
 
 1 Il prezzo minimo comprende:
 
-a.
-
-la parte relativa al consumo di energia, calcolata nel modo seguente:
-1. 11 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le ore 6
-e le ore 22 (tariffa alta),
-2. 7 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le ore 22
-e le ore 6 (tariffa bassa),
-3. 0,3 ct./tonnellata-chilometro lorda (tkmL) per i treni a trazione termica
+a.2 la parte relativa al consumo di energia, calcolata nel modo seguente:
+1. 11,9 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le
+ore 6 e le ore 22 (tariffa alta); tra le ore 22 e le ore 6 la tariffa è moltiplicata per 0,64 (tariffa bassa),
+2. 0,3 ct./tonnellata-chilometro lorda (tkmL) per i treni a trazione termica
 circolanti su tratte elettrificate, fatta eccezione per le corse di prova, le
 corse con veicoli d’epoca e per i treni di servizio dei gestori dell’infrastruttura;
-
-b.2 la parte relativa alla manutenzione commisurata alle prestazioni del binario,
+b.3 la parte relativa alla manutenzione commisurata alle prestazioni del binario,
 calcolata nel modo seguente:
 1. 0,2 ct./tkmL per le ferrovie dotate di sovrastruttura leggera,
 2. 0,25 ct./tkmL per tutte le altre ferrovie;
@@ -59,6 +54,9 @@ RU 2000 1037
 1
 RS 742.122
 2
+Nuovo testo giusta il n. I dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5815).
+3
 Nuovo testo giusta il n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
 
 1
@@ -67,16 +65,19 @@ Nuovo testo giusta il n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
 
 Ferrovie
 
-e.3 la parte relativa alla manutenzione commisurata alle prestazioni degli
+e.4 la parte relativa alla manutenzione commisurata alle prestazioni degli
 impianti elettrici, che ammonta a 13 ct. per treno/km e che non si applica ai
 treni a trazione termica;
-f.4
+f.5
 
 la parte relativa alla manutenzione commisurata alle prestazioni degli
 impianti legati all’esercizio, alla manutenzione, al sistema d’allarme e di
 salvataggio nella galleria ferroviaria, su un tratto di almeno 30 chilometri. La
-tariffa ammonta a fr. 2.– per treno/km. 5
+tariffa ammonta a fr. 2.– per treno/km;
 
+g.6 il supplemento per i treni intermodali che circolano sull'asse del Sempione
+(treni SIM) e che presentano un profilo superiore. Il supplemento ammonta a
+fr. 300.00 per ogni treno.7
 2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
 
 corrente continua qualora sia attestata la differenza dei costi.
@@ -89,7 +90,7 @@ Per i treni che circolano più volte con la stessa composizione e agli stessi or
 sufficiente procedere a misurazioni di riferimento durante il servizio normale. In
 mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
 di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
-tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.6
+tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.8
 Art. 2
 
 Stazioni nodali
@@ -116,7 +117,29 @@ stazione autonoma o di telecomando.
 di circolazione, essa è considerata una grande stazione nodale.
 3 La classificazione delle grandi stazioni nodali è elencata nell’allegato 1.
 
+4
+5
+6
+7
+8
+
+2
+
+Introdotta n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
+Introdotta n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 2007
+(RU 2007 4801).
+Introdotta dal n. I dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5815).
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002,
+fatta salva la riserva dell’art. 4a (RU 2002 196).
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002,
+fatta salva la riserva dell’art. 4a (RU 2002 196).
+
+Disposizioni esecutive dell’O sull’accesso alla rete ferroviaria
+
 Art. 3
+
+742.122.4
 
 Prestazioni complementari
 (art. 22 cpv. 1 lett. g, h OARF)
@@ -124,26 +147,8 @@ Prestazioni complementari
 1 Le stazioni di smistamento (RB/SM), nelle quali vengono offerte prestazioni di
 
 smistamento come prestazioni complementari, sono elencate nell’allegato 2.
-3
-4
-5
-6
-
-2
-
-Introdotta n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
-Introdotta n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 2007
-(RU 2007 4801).
-Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
-salva la riserva dell’art. 4a (RU 2002 196).
-Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
-salva la riserva dell’art. 4a (RU 2002 196).
-
-Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
-
-742.122.4
-
 2 L’orario di servizio per le prestazioni complementari di smistamento nelle stazioni
+
 di smistamento è dalle 12.00 alle 4.00. Nelle stazioni di smistamento di confine le
 prestazioni complementari di smistamento si effettuano 24 ore su 24.
 3 Si considera come orario di servizio consueto su una data tratta il periodo di tempo
@@ -173,14 +178,13 @@ a richiesta degli interessati, devono essere loro inviate o messe a disposizione
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
 
 gestore dell’infrastruttura.
-Art. 4a7
+Art. 4a9
 
 Disposizioni transitorie della modifica del 9 ottobre 2001
 
 La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
-traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del
-18 dicembre 19958 sulle indennità, dal 1° gennaio 2003.
-Art. 4b9
+traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del 18 dicembre 199510 sulle indennità, dal 1° gennaio 2003.
+Art. 4b11
 
 Disposizione transitoria relativa alla modifica del 3 settembre 2007
 
@@ -192,9 +196,9 @@ Entrata in vigore
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 1° gennaio 1999.
 
-7
-8
 9
+10
+11
 
 Introdotto dal n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2002 196).
@@ -208,30 +212,32 @@ Introdotto n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 200
 
 Ferrovie
 
-Allegato 110
+Allegato 112
 (art. 2 cpv. 3)
 Si considerano grandi stazioni nodali ai sensi dell’articolo 2 capoverso 2:
 Scartamento normale:
 Basel PB
 Basel RB
+Basel Badischer Bahnhof
 Bellinzona
 Bern
 Biel (PB/RB) (N)
 Brugg AG
 Chiasso (PB/RB)
+Effretikon
 Genève
 Lausanne
 Lausanne-Triage
 Lenzburg
 Luzern (N)
 Neuchâtel
-Olten
 
+Olten
 Romanshorn
 Rorschach
 Schaffhausen (PB/RB)
 Solothurn (N)
-Spiez BLS
+Spiez
 Thun
 Wil (N)
 Winterthur
@@ -248,6 +254,7 @@ Aarau (N)
 Arth-Goldau
 Basel Birsfelden Hafen
 Basel Kleinhüningen Hf
+Bassersdorf
 Brig
 Buchs SG (PB/RB)
 Bülach
@@ -256,14 +263,15 @@ Chaux-de-Fonds, La (N)
 Chur (N)
 Delémont
 Dietikon (N)
-Effretikon
 Emmenbrücke
 Frauenfeld (N)
 Fribourg
 Gossau SG (N)
 Hasle-Rüegsau
 Herisau (N)
-Interlaken Ost BOB (N)
+Interlaken Ost (N)
+Killwangen-Spreitenbach
+Koblenz
 Konolfingen
 Kreuzlingen
 Landquart (N)
@@ -271,14 +279,15 @@ Langenthal (N)
 Langnau
 Lugano (N)
 Lyss
-Martigny (N)
-Morges (N)
-Payerne
-Pfäffikon SZ
-10
+Martigny
+12
 
 4
 
+Morges (N)
+Oberwinterthur
+Payerne
+Pfäffikon SZ
 Pratteln
 Rapperswil
 Renens
@@ -289,6 +298,7 @@ St. Gallen
 St. Margrethen
 St-Maurice
 Thalwil
+Turgi
 Vevey (N)
 Visp (N)
 Wädenswil
@@ -304,6 +314,14 @@ Zofingen
 Zug
 Zürich Giesshübel
 Zweisimmen (N)
+
+Nuovo testo giusta il n. II dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5815).
+
+Disposizioni esecutive dell’O sull’accesso alla rete ferroviaria
+
+742.122.4
+
 Scartamento ridotto:
 Chur (S)
 Interlaken Ost (S)
@@ -311,38 +329,36 @@ Landquart (S)
 Luzern (S)
 Samedan (S)
 
-Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall’11 dic. 2005
-(RU 2005 4521).
-
-742.122.4
-
-Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
-
-Allegato 211
-(art. 3 cpv. 1)
-Si considerano stazioni di smistamento:
-Basel RB
-Biel RB
-Buchs (SG)
-Chiasso SM
-Lausanne Triage
-RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
-Olten RB (compreso l’impianto di smistamento di Däniken)
-Rotkreuz
-
-11
-
-Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall’11 dic. 2005
-(RU 2005 4521).
-
 5
 
 742.122.4
 
 Ferrovie
 
-Allegato 312
+Allegato 213
+(art. 3 cpv. 1)
+Si considerano stazioni di smistamento:
+Basel RB
+Biel RB (fino all’11.12.2010)
+Buchs SG
+Chiasso SM
+Däniken
+Lausanne Triage
+RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
+
+13
+
+6
+
+Nuovo testo giusta il n. II dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5815).
+
+Disposizioni esecutive dell’O sull’accesso alla rete ferroviaria
+
+742.122.4
+Allegato 314
 (art. 3 cpv. 3)
+
 Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
 La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
 Heitersberg – RB Limmattal – Winterthur – Frauenfeld – Rorschach – Chur
@@ -353,9 +369,15 @@ Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – C
 (frontiera)
 Giubiasco – Pino (frontiera)
 
-12
-
-6
+14
 
 Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002,
 fatta salva la riserva dell’art. 4a (RU 2002 196).
+
+7
+
+742.122.4
+
+8
+
+Ferrovie
