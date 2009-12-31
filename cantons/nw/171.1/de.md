@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/67422/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/67424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
@@ -1259,7 +1259,7 @@ Gemeinde oder einer Anstalt der Gemeinde angehören.
 
 Art. 105
 
-2. Aufgaben
+2. Aufgaben und Befugnisse 34
 
 1 Die Finanzkommission konstituiert sich selbst und hat folgende Aufgaben:
 
@@ -1273,11 +1273,11 @@ Prüfung der Abrechnung über die Verwendung der von den Stimmberechtigten besch
 
 3.
 
-Stellungnahme zur Festsetzung des Gemeindesteuerfusses;
+Stellungnahme zur Festsetzung des Gemeindesteuerfusses und des Steuerrabattes;
 
 4.
 
-Stellungnahme zum Voranschlag;
+Stellungnahme zum Budget;
 
 5.
 
@@ -1288,9 +1288,10 @@ Stellungnahme zu allen die Gemeindefinanzen berührenden Geschäften der Gemeind
 Erfüllung weiterer ihr durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten übertragenen
 Aufgaben.
 
-2 Die Finanzkommission kann im Rahmen ihrer Aufgaben die Geschäftsführung des administrativen Rates sowie der
-übrigen Organe und Verwaltungsstellen der Gemeinde auf Rechtmässigkeit und Zweckmässigkeit der Organisation
-überprüfen.
+2 Sie kann im Rahmen ihrer Aufgaben die Geschäftsführung des administrativen Rates sowie der übrigen Organe und
+Verwaltungsstellen der Gemeinde auf Rechtmässigkeit und Zweckmässigkeit der Organisation überprüfen.
+3 Sie kann im Rahmen des beschlossenen Kredits für die fachliche Überprüfung der Rechnungen ganz oder teilweise
+aussenstehende Fachleute beiziehen.
 
 Art. 106
 
@@ -1308,10 +1309,11 @@ Voranschlag und den übrigen von ihr geprüften Geschäften Stellung.
 3 Stellt die Finanzkommission Fehler oder Ordnungswidrigkeiten fest, hat sie der betreffenden Behörde oder
 Verwaltungsstelle unter Kenntnisgabe an den administrativen Rat Gelegenheit zu geben, den Mangel zu beheben, bevor
 sie Bericht an die Gemeindeversammlung oder die Aufsichtsbehörde erstattet.
-4 Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht
 
+4 Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht
 ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter Mitteilung an die
 kantonale Aufsichtsbehörde.
+
 Art. 108
 
 Übrige Kommissionen
@@ -1398,8 +1400,8 @@ Allgemeines
 Art. 113
 
 Einführung
-1. Voraussetzungen
 
+1. Voraussetzungen
 Politische Gemeinden können die ausserordentliche Organisation einführen, sofern die Schulgemeinde aufgehoben und
 deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen worden sind.
 Art. 114
@@ -1494,8 +1496,8 @@ die Festsetzung des Gemeindesteuerfusses;
 4.
 
 Beschlüsse betreffend Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des Einwohnerrates
-übersteigen;
 
+übersteigen;
 5.
 
 Beschlüsse betreffend den Beitritt zu Gemeindeverbänden und betreffend einen allfälligen Austritt;
@@ -1689,9 +1691,9 @@ umschriebenen Finanzkompetenzen;
 5.
 
 die Beschlussfassung über Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben sind,
+
 ohne Rücksicht auf Ziffer 4, oder für welche durch die Gesetzgebung oder im Einzelfall durch Beschluss der
 Stimmberechtigten dem Einwohnerrat weitergehende Vollmachten übertragen sind;
-
 6.
 
 das Verfügungsrecht über das Finanzvermögen, unter Ausschluss von Beteiligungen an privaten, öffentlichen oder
@@ -1791,6 +1793,7 @@ Art. 137
 öffentlichen Ordnung oder aus andern wichtigen Gründen als geboten erscheint; über den Antrag auf Durchführung der
 geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
 3 Bild- und Tonaufnahmen dürfen nur gemacht werden, wenn es durch den Einwohnerrat bewilligt wird.
+
 4 Die Beschlüsse des Einwohnerrates sind zu veröffentlichen.
 
 Art. 138
@@ -1875,10 +1878,11 @@ Austritt
 
 1 Der Austritt einer Gemeinde aus einem Gemeindeverband ist zulässig, wenn die Fortführung des Verbandes unter
 den verbleibenden Gemeinden nicht übermässig erschwert wird und die Verbandsaufgaben für die austretende
+
 Gemeinde hinfällig geworden sind oder ebenso zweckmässig ausserhalb des Verbandes erfüllt werden können.
 2 Der Austritt muss vom zuständigen Gemeindeorgan beschlossen werden und bedarf der Genehmigung des
-
 Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
+
 Art. 146
 
 2. Einschränkungen
@@ -2073,8 +2077,8 @@ die Kontrollstelle.
 Art. 159
 
 Delegiertenversammlung
-1. allgemein
 
+1. allgemein
 1 Die Delegiertenversammlung ist das leitende Organ des Gemeindeverbandes.
 2 Die Zusammensetzung wird durch die Statuten festgelegt.
 
@@ -2181,7 +2185,6 @@ Art. 163
 5. Geschäftsordnung
 
 1 Die Delegiertenversammlung wird vom Präsidenten geleitet; ist der Präsident verhindert, wird er durch den
-
 Vizepräsidenten, bei dessen Verhinderung durch das in der Wahl nächstfolgende Mitglied des Vorstandes ersetzt.
 2 Der Sekretär führt das Protokoll, welches der Delegiertenversammlung zur Genehmigung vorzulegen ist.
 3 Die Beschlüsse sind zu veröffentlichen.
@@ -2254,767 +2257,17 @@ D.
 
 Finanzielle Bestimmungen
 
-Art. 168
-
-Mittelbeschaffung
-1. Grundsatz
-
-Die zur Erfüllung des Verbandszweckes erforderlichen Mittel werden aufgebracht durch:
-1.
-
-Leistungen der angeschlossenen Gemeinden gemäss den in den Statuten festgesetzten Grundsätzen;
-
-2.
-
-Gebühren und Beiträge der Begünstigten;
-
-3.
-
-Leistungen des Bundes, des Kantons und Dritter;
-
-4.
-
-den Ertrag des Verbandsvermögens.
-
-Art. 169
-
-2. Leistungen der Gemeinden
-a) Anlagekosten
-
-1 Erfordert der Verbandszweck die Errichtung oder die Erweiterung einer öffentlichen Anstalt, sind die Anteile der
-angeschlossenen Gemeinden an den Anlagekosten durch die zuständigen Organe der Gemeinden zu beschliessen.
-
-2 Verweigert eine Gemeinde die Leistung ihres Kostenanteils, entscheidet der Regierungsrat darüber, ob die
-Gemeinde ihren Anteil zwangsweise zu leisten oder aus dem Gemeindeverband auszutreten hat.
-
-Art. 170
-
-b) Betriebskosten
-
-1 Der Vorstand erhebt nach Massgabe der Statuten Betriebsbeiträge von den Verbandsgemeinden, soweit der
-Gemeindeverband seine Ausgaben nicht aus andern Einnahmen decken kann.
-2 Die Gemeinden sind verpflichtet, die vom Gemeindeverband festgelegten Beiträge zu leisten.
-
-Art. 171
-
-3. Gebühren und Beiträge
-
-1 Der Gemeindeverband kann für die beanspruchten Leistungen Gebühren erheben.
-2 Weitere natürliche und juristische Personen sowie Kapitalgesellschaften, welchen die vom Gemeindeverband
-ausgeübte Tätigkeit wirtschaftliche Vorteile bringt, können zu angemessenen Beitragsleistungen herangezogen werden.
-3 Der Gemeindeverband kann im Rahmen der Statuten über die Gebühren und Beiträge der Begünstigten in einem
-Reglement nähere Bestimmungen aufstellen.
-
-Art. 172
-
-Liquidation
-
-1 Bei der Auflösung des Gemeindeverbandes wird dessen Vermögen liquidiert.
-2 Ein nach erfolgter Tilgung aller Verbindlichkeiten verbleibender Überschuss wird unter die angeschlossenen
-Gemeinden nach Massgabe ihrer statutengemässen Kostenanteile verteilt.
-
-Art. 173
-
-Schuldenhaftung
-
-1 Für die Verbindlichkeiten eines Gemeindeverbandes haftet in erster Linie dieser selbst.
-2 Die angeschlossenen Gemeinden haften subsidiär nach Massgabe ihrer statutengemässen Kostenanteile; den
-Gläubigern des Gemeindeverbandes gegenüber haften die Verbandsgemeinden solidarisch für die zur Zeit der
-Auflösung bestehenden Verbandsschulden.
-3 Für austretende Gemeinden dauert diese Haftung noch während eines ganzen dem Austritt folgenden
-Kalenderjahres.
-
-Art. 174
-
-Weitere Vorschriften
-
-Der Landrat kann auf dem Verordnungswege über die Gemeindeverbände weitere Vorschriften erlassen.
+Art. 168 –174
 IV.
 
 FINANZHAUSHALT DER GEMEINDEN
 
-A.
-
-Geltungsbereich und Grundsätze
-
-Art. 175
-
-Geltungsbereich 20
-
-Dieser Gesetzesabschnitt regelt die Haushaltführung für die Gemeinden, die unselbständigen und selbständigen
-Anstalten der Gemeinden, die Gemeindeverbände sowie andere öffentlichrechtliche Körperschaften der Gemeinden.
-Art. 176
-
-Grundsätze der Haushaltführung 20
-1. allgemein
-
-Die Haushaltführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der
-Sparsamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung, der Vorteilsabgeltung und der Koordination zwischen
-den Gemeinwesen.
-Art. 176a
-
-2. Gesetzmässigkeit 20
-
-1 Die Ausgaben bedürfen einer gesetzlichen Grundlage.
-2 Eine Ausgabe hat insbesondere dann eine gesetzliche Grundlage, wenn sie:
-
-1.
-
-die finanzielle Folge der unmittelbaren Anwendung zwingender Bundesvorschriften ist;
-
-2.
-
-die finanzielle Folge der unmittelbaren Anwendung von kantonalen Erlassen ist;
-
-3.
-
-die finanzielle Folge der unmittelbaren oder voraussehbaren Anwendung von kommunalen Erlassen oder
-Kreditbeschlüssen ist;
-
-4.
-
-die finanzielle Folge der unmittelbaren Anwendung eines Gerichtsentscheides ist;
-
-5.
-
-der Beschaffung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel und deren
-Erneuerung dient, vorbehältlich der Neubauten.
-
-Art. 176b
-
-3. Haushaltgleichgewicht 20
-
-Die laufende Rechnung ist mittelfristig auszugleichen.
-Art. 176c
-
-4. Sparsamkeit 20
-
-Die Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen, und die Ausgaben sind in der
-Reihenfolge ihrer Dringlichkeit vorzunehmen.
-Art. 176d
-
-5. Wirtschaftlichkeit 20
-
-Für jedes Vorhaben ist bei der Ausführung jene Variante zu wählen, die bei der gegebenen Zielsetzung für die
-Aufgabenerfüllung die optimale kostengünstigste Kombination der personellen und sachlichen Mittel bringt.
-Art. 176e
-
-6. Verursacherfinanzierung 20
-
-Die Beansprucher spezieller Leistungen haben in der Regel die zumutbaren Kosten zu tragen.
-Art. 176f
-
-7. Vorteilsabgeltung 20
-
-Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind von den Nutzniessern
-zumutbare Beiträge einzufordern, deren Höhe die Kosten nicht übersteigen dürfen.
-Art. 176g
-
-8. Koordination unter Gemeinwesen 20
-
-1 Die an der Aufgabenerfüllung beteiligten Gemeinwesen treffen zum voraus Vereinbarungen, um eine wirtschaftliche
-Durchführung sicherzustellen.
-2 Die Gemeinden fördern die Koordination unter den Gemeinwesen.
-
-Art. 176h
-
-9. Anstalten der Gemeinden 20
-
-1 Die unselbständigen und selbständigen Anstalten der Gemeinden (Wasserversorgung, Energieversorgung,
-Schlachthöfe, Abwasserbeseitigung, Abfallbeseitigung usw.) sind nach kaufmännischen Grundsätzen mit eigener
-Rechnung oder als spezieller Abschnitt in der Verwaltungsrechnung zu führen; sie sind, soweit ihr Zweck es erlaubt,
-mindestens selbsttragend zu gestalten.
-2 Die Anstalten haben angemessene Beiträge an die Verwaltungskosten zu leisten, wenn die Gemeindeverwaltung
-Verwaltungsaufgaben der Anstalten besorgt.
-
-B.
-
-Grundsätze und Aufbau des Rechnungswesens
-
-Art. 177
-
-Grundsätze der Rechnungsführung 20
-1. allgemein
-
-1 Die Rechnungsführung hat eine klare, vollständige und wahrheitsgetreue Übersicht über den Haushalt, das
-Vermögen und die Schulden zu vermitteln; zu diesem Zweck werden die Finanzplanung, der Voranschlag, die
-Bestandesrechnung, die Verwaltungsrechnung (laufende Rechnung und Investitionsrechnung), die
-Verpflichtungskreditkontrolle und Finanzstatistik geführt.
-2 Für die Rechnungsführung gelten die Grundsätze der Jährlichkeit, der Vorherigkeit, der Klarheit, der Vollständigkeit,
-der Brutto- und Sollverbuchung, der qualitativen, der quantitativen und der zeitlichen Bindung der im Voranschlag
-eingestellten Beträge.
-
-Art. 177a
-
-2. Jährlichkeit 20
-
-Der Voranschlag und die Rechnung werden für ein Kalenderjahr erstellt.
-Art. 177b
-
-3. Vorherigkeit 20
-
-1 Der Voranschlag ist vor Beginn des entsprechenden Rechnungsjahres zu beschliessen.
-2 Vorbehalten bleibt Art. 191 Abs. 4 und 5.
-
-Art. 177c
-
-4. Klarheit 20
-
-1 Die Rechnungsabschnitte und Kontengruppen sind übersichtlich zu gliedern.
-2 Die Konten sind eindeutig und verständlich zu bezeichnen.
-
-Art. 177d
-
-5. Vollständigkeit 20
-
-Alle Finanzvorfälle sind in der Buchhaltung aufzuzeichnen.
-Art. 177e
-
-6. Bruttoprinzip 20
-
-Die Verrechnung von Einnahmen und Ausgaben ist unzulässig.
-Art. 177f
-
-7. Sollprinzip 20
-
-1 Die Ausgaben sind zu verbuchen, wenn sie geschuldet sind, die Einnahmen, wenn sie in Rechnung gestellt werden.
-2 Die Verbuchung der Guthaben und Verpflichtungen ist zusammen mit den zeitlichen Abgrenzungen spätestens am
-Ende des Rechnungsjahres vorzunehmen.
-
-Art. 177g
-
-8. qualitative, quantitative, zeitliche Bindung 20
-
-1 Die beschlossenen Kredite sind nur für den im Konto umschriebenen Zweck zu verwenden.
-2 Eine Kreditüberschreitung bedarf der vorgängigen Bewilligung durch das zuständige Organ.
-3 Nicht verwendete Voranschlagskredite verfallen am Ende des Rechnungsjahres; für bereits bewilligte
-Investitionsausgaben, für die kein spezieller Objektkredit zur Verfügung steht, kann der administrative Rat
-Kreditübertragungen beschliessen.
-
-Art. 178
-
-Bestandesrechnung 20
-
-Die Bestandesrechnung (Bilanz) enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den
-Bilanzfehlbetrag.
-Art. 179
-
-Aktiven 20
-
-1 Die Aktiven setzen sich aus dem Finanzvermögen, dem Verwaltungsvermögen, den Vorschüssen an
-Spezialfinanzierungen sowie dem allfälligen Bilanzfehlbetrag zusammen.
-2 Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen
-Aufgabenerfüllung veräussert werden können.
-3 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen;
-es sind dies insbesondere die Investitionen und die Investitionsbeiträge.
-4 Ein Bilanzfehlbetrag besteht, wenn das Vermögen die Summe des Fremdkapitals und der Verpflichtungen für
-Spezialfinanzierungen unterschreitet.
-
-Art. 180
-
-Passiven 20
-
-1 Die Passiven setzen sich zusammen aus dem Fremdkapital, den Verpflichtungen für Spezialfinanzierungen und dem
-allfälligen Eigenkapital.
-2 Das Fremdkapital umfasst die laufenden Verpflichtungen, die Schulden, die Rückstellungen und die transitorischen
-Passiven.
-3 Das Eigenkapital besteht aus jenem Vermögen, das die Summe der Verpflichtungen übersteigt.
-
-Art. 181
-
-Spezialfinanzierungen 20
-
-1 Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel für die Erfüllung einer öffentlichen Aufgabe.
-2 Die Einlagen in Spezialfinanzierungen dürfen die zweckgebundenen Einnahmen oder die veranschlagten Beträge
-nicht übersteigen.
-3 Vorschüsse an Spezialfinanzierungen sind lediglich bei zweckgebundenen Einnahmen, die den Aufwand
-vorübergehend nicht decken, zulässig.
-4 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
-
-5 Die Mittel der Spezialfinanzierungen müssen rechtzeitig verfügbar sein.
-6 Der administrative Rat löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfällt oder nicht mehr
-sachgemäss verfolgt werden kann.
-
-Art. 182
-
-Eventualverpflichtungen 20
-
-Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten Dritter sind in einem Zusatz zur
-Bestandesrechnung aufzuführen.
-Art. 183
-
-Bewertungsgrundsätze 20
-
-1 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Berücksichtigung der den Umständen
-angemessenen Wertberichtigung bilanziert.
-2 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen wird diesem der Beschaffungs- oder Herstellungswert
-belastet; der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen.
-3 Die Verluste beziehungsweise Veräusserungsgewinne aus dem vorsorglichen Landerwerb für Spezialfinanzierungen
-sind diesen zu belasten beziehungsweise gutzuschreiben.
-4 Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt werden, sind vom administrativen Rat
-zum Restbuchwert vom Verwaltungsvermögen ins Finanzvermögen zu übertragen.
-5 Die Veräusserung von Vermögenswerten an Dritte erfolgt, soweit damit keine öffentlichen Interessen verbunden sind,
-zum Verkehrswert.
-6 Darlehen und Beteiligungen sind in der Regel nach kaufmännischen Grundsätzen zu bewerten.
-
-Art. 184
-
-Verwaltungsrechnung 20
-1. allgemein
-
-1 Die Verwaltungsrechnung enthält die der öffentlichen Aufgabenerfüllung dienenden Ausgaben und Einnahmen.
-2 Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
-3 Einnahmen sind jene Finanzvorfälle, die das Eigenkapital vermehren oder den Bilanzfehlbetrag vermindern sowie die
-Verwertung von Verwaltungsvermögen und die Leistungen Dritter an die Schaffung von Verwaltungsvermögen.
-4 Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
-
-Art. 184a
-
-2. Laufende Rechnung 20
-
-1 Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode; sie verändern das
-Eigenkapital oder den Bilanzfehlbetrag.
-2 Ertragsüberschüsse der Laufenden Rechnung sind auszuweisen und zu verwenden für:
-
-1.
-
-Abschreibungen auf dem Bilanzfehlbetrag;
-
-2.
-
-zusätzliche Abschreibungen auf dem Verwaltungsvermögen;
-
-3.
-
-Rückstellungen für bereits beschlossene Aufgaben.
-
-3 Ist das Verwaltungsvermögen vollständig abgeschrieben und sind keine Rückstellungen zulässig, ist der
-Ertragsüberschuss dem Konto Eigenkapital gutzuschreiben.
-4 Aufwandüberschüsse der Laufenden Rechnung sind einem allfälligen vorhandenen Eigenkapital zu belasten. Ist kein
-Eigenkapital vorhanden, sind Aufwandüberschüsse als Bilanzfehlbetrag zu aktivieren.
-
-Art. 184b
-
-3. Investitionsrechnung 20
-
-1 Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene oder subventionierte Vermögenswerte
-mit mehrjähriger Nutzungsdauer schaffen.
-2 Sie weist die Brutto- und Nettoinvestition, die Selbstfinanzierung sowie den Finanzierungsfehlbetrag oder überschuss aus.
-
-Art. 184c
-
-Abschreibungen 20
-
-1 Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und volkswirtschaftlich angemessenen
-Selbstfinanzierung der Investitionsausgaben auf dem jeweiligen Buchwert zu Beginn des Rechnungsjahres
-abgeschrieben. Der Buchwert entspricht der Nettoinvestition abzüglich der bisher getätigten Abschreibungen; der
-Landrat setzt die Abschreibungssätze fest und kann Ausnahmen vorsehen.
-2 Auf Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen
-Abschreibungen vorzunehmen.
-3 Der Bilanzfehlbetrag ist unter Berücksichtigung der Konjunkturlage mittelfristig abzuschreiben.
-4 Für die Abschreibungen der Anstalten gelten die entsprechenden Sonderbestimmungen.
-
-Art. 184d
-
-Interne Verrechnungen 20
-
-1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen einzelnen Rechnungsabschnitten.
-2 Interne Verrechnungen sind vorzunehmen, wenn sie für die genauere Rechnungsstellung gegenüber Dritten und
-Spezialfinanzierungen, für die Sicherstellung der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von
-Rechnungen erforderlich sind.
-
-Art. 185
-
-Kostenrechnung 20
-
-Zur Ermittlung der Leistungsentgelte oder für die wirtschaftliche Betriebsführung kann eine Kostenrechnung geführt
-werden.
-Art. 186
-
-Rechnungswesen 20
-
-Der Landrat ordnet im Rahmen dieses Gesetzesabschnittes auf dem Verordnungsweg das Rechnungswesen der
-Gemeinden und setzt einen verbindlichen Kontenplan fest.
-C.
-
-Kreditarten
-
-Art. 187
-
-Verpflichtungskredit 20
-
-1 Der Verpflichtungskredit ermächtigt den administrativen Rat oder ein anderes durch die zuständige
-Bewilligungsinstanz bezeichnetes Organ, bis zur festgelegten Summe für einen bestimmten Zweck finanzielle
-Verpflichtungen einzugehen; er ist insbesondere für Ausgaben erforderlich, deren Abwicklung sich über mehrere Jahre
-erstreckt.
-2 Der Verpflichtungskredit ist insbesondere einzuholen für Investitionen, Betriebs- und Investitionsbeiträge sowie
-Eventualverpflichtungen.
-3 Verpflichtungskredite werden als Objekt-, Rahmen- und Zusatzkredite bewilligt.
-4 Die jährlichen Fälligkeiten sind brutto in den Voranschlag einzustellen.
-5 Ein Verpflichtungskredit kann netto beschlossen werden, wenn die Beiträge Dritter in ihrer Höhe rechtskräftig
-zugesichert sind, oder wenn er vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
-6 Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist, das Vorhaben aufgegeben wird oder wenn mit seiner
-Beanspruchung binnen fünf Jahren nicht begonnen wurde; der administrative Rat hebt nicht beanspruchte
-Verpflichtungskredite auf.
-7 Der Verpflichtungskredit ist unverzüglich nach Abschluss des Vorhabens abzurechnen.
-
-Art. 187a
-
-Objektkredit 20
-
-1 Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
-2 Er ist namentlich anzufordern für:
-
-1.
-
-Investitionen und Investitionsbeiträge, deren Abwicklung sich über mehr als ein Rechnungsjahr erstreckt;
-
-2.
-
-Erwerb und Überführung von Grundstücken ins Verwaltungsvermögen;
-
-3.
-
-Bewilligung von Beiträgen, die in späteren Rechnungsjahren fällig werden;
-
-4.
-
-Eingehung von Eventualverpflichtungen (Bürgschaften und Garantien).
-
-Art. 187b
-
-Rahmenkredit 20
-
-1 Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
-2 Der administrative Rat entscheidet über die Aufteilung in einzelne Objektkredite; diese dürfen aber nur beschlossen
-werden, wenn die Projekte ausführungsreif und allfällige Folgekosten ermittelt sind.
-
-Art. 187c
-
-Zusatzkredit 20
-
-1 Zeigt sich vor oder während der Ausführung eines Projektes, dass der bewilligte Verpflichtungskredit nicht ausreicht,
-ist ein Zusatzkredit vor dem Eingehen neuer Verpflichtungen einzuholen.
-2 Enthält der Verpflichtungskredit eine Preisstandklausel, werden die teuerungsbedingten Mehrkosten durch den
-administrativen Rat bewilligt, soweit sie effektiv ausgewiesen sind. Bei einem Preisrückgang vermindert sich der Kredit
-entsprechend.
-3 Ist das Einholen eines Zusatzkredites vor dem Eingehen von Verpflichtungen nur mit bedeutenden nachteiligen
-Folgen möglich, hat der administrative Rat die Aktivbürger anlässlich der nächstfolgenden Gemeindeversammlung über
-die zu erwartenden Mehrausgaben zu informieren.
-
-Art. 187d
-
-Voranschlagskredit 20
-
-1 Mit dem Voranschlagskredit ermächtigen die Aktivbürger den administrativen Rat oder ein anderes durch die
-zuständige Bewilligungsinstanz bezeichnetes Organ, die Verwaltungsrechnung für den bezeichneten Zweck bis zum
-festgelegten Betrag zu belasten.
-2 Für voraussehbare Ausgaben, für die bei der Beschlussfassung über den Voranschlag die rechtskräftige Bewilligung
-der Aktivbürger noch aussteht, sind die Kredite mit einem entsprechenden Sperrvermerk aufzunehmen; sie bleiben
-gesperrt, bis die Rechtsgrundlage in Kraft ist.
-
-Art. 188
-
-Nachtragskredit 20
-
-1 Reicht ein Voranschlagskredit nicht aus, um die vorgesehene Aufgabe zu erfüllen, ist ein Nachtragskredit einzuholen,
-sofern es nicht um eine gesetzlich gebundene Ausgabe geht.
-2 Der Landrat kann auf dem Verordnungsweg weitere Einzelheiten regeln und Ausnahmen umschreiben.
-
-Art. 189
-
-Kreditüberschreitung 20
-
-1 Erträgt die Vornahme einer Ausgabe, für die im Voranschlag kein oder kein ausreichender Kredit bewilligt ist, keinen
-Aufschub ohne nachteilige Folge für die Gemeinde, kann der administrative Rat eine Kreditüberschreitung beschliessen.
-2 Wesentliche Kreditüberschreitungen, die nicht gesetzlich gebundene Ausgaben betreffen, sind in der Jahresrechnung
-zu begründen.
-
-D.
-
-Finanzplan, Voranschlag und Rechnung
-
-Art. 190
-
-Finanzplan 20
-
-1 Der administrative Rat erstellt in bestimmten Zeitabständen einen mittelfristigen Finanzplan.
-2 Der Finanzplan enthält namentlich:
-
-1.
-
-einen Überblick über den Aufwand und Ertrag der Laufenden Rechnung;
-
-2.
-
-eine Übersicht über die Investitionen;
-
-3.
-
-eine Schätzung des Finanzbedarfs und die Angabe der Finanzierungsmöglichkeiten.
-
-3 Der Landrat kann in der Vollziehungsverordnung bestimmen, welche Teile des Finanzplans jährlich zu überarbeiten
-sind, und unter welchen Voraussetzungen auf die Ausarbeitung eines Finanzplans verzichtet werden darf.
-4 Der Finanzplan ist öffentlich; er kann von jedermann auf der Kanzlei eingesehen werden.
-
-Art. 191
-
-Voranschlag 20
-
-1 Beim Aufstellen des Voranschlages der Laufenden Rechnung ist anzustreben, dass der Aufwand durch den Ertrag
-gedeckt ist.
-2 Der Voranschlag ist gemäss den Aufgaben sowie nach dem Kontenrahmen für die Verwaltungsrechnung zu gliedern.
-3 Der Voranschlag ist in einem Bericht zu kommentieren und mit geeigneten statistischen Übersichten zu ergänzen.
-
-4 Der administrative Rat erstellt den Voranschlag und unterbreitet ihn bis spätestens Mitte Dezember dem für die
-Beschlussfassung zuständigen Organ.
-5 Wird der Voranschlag nicht genehmigt, ist im Zeitraum von vier Wochen über den abgeänderten Vorschlag zu
-beschliessen; bei nochmaliger Nichtgenehmigung setzt der Regierungsrat den Voranschlag für das betreffende Jahr
-fest.
-6 Wenn es die Wirtschaftslage erfordert, ist ein Ergänzungsvoranschlag auszuarbeiten; der administrative Rat kann
-dessen Genehmigung mit Vorbehalten beantragen.
-
-Art. 192
-
-Rechnung 20
-1. allgemein
-
-1 Die Verwaltungsrechnung ist gleich aufgebaut und wird nach den gleichen Grundsätzen geführt wie der Voranschlag.
-2 Die Verwaltungsrechnung ist zu ergänzen durch:
-
-1.
-
-die Bestandesrechnung mit dem Vermögens- und Schuldenausweis;
-
-2.
-
-den Finanzierungsausweis über den gesamten Finanzverkehr;
-
-3.
-
-das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite;
-
-4.
-
-die Abrechnungen in geraffter Form über die besonderen Kreditvorlagen gemäss Art. 198 a Abs. 2 mit den
-Begründungen allfälliger Abweichungen;
-
-5.
-
-die Begründungen wesentlicher Abweichungen vom Voranschlag einschliesslich der Nachtragskreditbegehren;
-
-6.
-
-die den Abschreibungen zugrundegelegten Buchwerte;
-
-7.
-
-die Rechnungen der Spezialfonds, der Verwaltungen unter kommunaler Aufsicht sowie der Legate und Stiftungen.
-
-Art. 193
-
-2. Rechnungsablage 20
-
-1 Die Rechnung ist binnen 80 Tagen nach dem Ende des Rechnungsjahres der Finanzkommission vorzulegen; diese
-hat die Prüfung binnen 20 Tagen vorzunehmen (Kontrolle der Rechnung und der Belege in formeller, rechtlicher und
-materieller Hinsicht) und einen schriftlichen Prüfungsbericht abzugeben.
-2 Der administrative Rat unterbreitet die Jahresrechnung spätestens bis Ende Juni dem zuständigen Gemeindeorgan
-zur Genehmigung. Er hat die Rechnung mit einem Bericht zu versehen, der die wichtigsten Rechnungsposten näher
-erläutert und die Meinung des administrativen Rates über die Finanzlage darlegt.
-3 Wird die Rechnung zurückgewiesen, ist über die abgeänderte Rechnung bei nächster Gelegenheit zu beschliessen;
-bei nochmaliger Rückweisung entscheidet der Regierungsrat über die Genehmigung.
-
-E.
-
-Finanzielle Aufgaben der Organe
-
-Art. 194
-
-Administrativer Rat 20
-
-Dem administrativen Rat obliegt in finanzieller Hinsicht namentlich:
-1.
-
-die Antragstellung im Kreditwesen und bei der Rechnungsablage an die ihm übergeordneten Organe sowie der
-Vollzug der Beschlüsse;
-
-2.
-
-die unmittelbare Aufsicht über die Verwaltung und den Finanzhaushalt der Gemeinde einschliesslich deren
-Anstalten;
-
-3.
-
-die Aufnahme von Krediten zur Finanzierung beschlossener Ausgaben;
-
-4.
-
-der Erwerb und die Veräusserung von Liegenschaften im Rahmen der Kompetenzen nach der Gemeindeordnung;
-
-5.
-
-die Anlage der Gemeindegelder.
-
-Art. 195
-
-Finanzkommission 20
-
-Die Aufgaben und Befugnisse der Finanzkommission richten sich nach den Bestimmungen der Art. 105 bis 107 sowie
-Art. 109.
-F.
-
-Weitere Vorschriften
-
-Art. 196
-
-Anwendbares Recht für das Vermögen 20
-
-1 Das Verwaltungsvermögen untersteht hinsichtlich des Eigentums dem Zivilrecht, im übrigen aber dem öffentlichen
-Recht.
-2 Für das Finanzvermögen ist das Zivilrecht massgebend, unter Vorbehalt der Vorschriften über die
-Vermögensverwaltung und die Rechnungsführung der Gemeinden.
-
-Art. 197
-
-Mittelbeschaffung 20
-1. Gemeindesteuern
-a) allgemein
-
-Die Gemeinden können für die Erfüllung ihrer Aufgaben Steuern nach Massgabe der kantonalen Gesetzgebung
-erheben.
-Art. 197a
-
-b) Steuerfuss 20
-
-1 Ein einmal beschlossener Steuerfuss bleibt in Kraft, bis er neu festgesetzt wird; die Festsetzung des Steuerfusses ist
-jährlich auf die Geschäftsordnung der ordentlichen Gemeindeversammlung im Herbst zu setzen.
-2 Wenn der Steuerfuss geändert werden soll, ist die Änderung vor Beginn des Rechnungsjahres zur Abstimmung zu
-bringen.
-
-Art. 197b
-
-2. Gebühren 24
-
-1 Die Gemeinden erheben für alle durch die kantonale Gesetzgebung umschriebenen Amtshandlungen,
-Dienstleistungen, Verfügungen und Entscheide amtliche Kosten nach Massgabe der vom Regierungsrat zu erlassenden
-Tarife, sofern nicht die Unentgeltlichkeit vorgesehen ist.
-2 Die allgemeinen Ausnahmen von Art. 8 Gebührengesetz 25 sind sinngemäss anwendbar.
-3 Die Gemeinden können in ihrem autonomen Wirkungskreis durch Erlass weitere Gebühren erheben.
-
-Art. 197c
-
-3. Beiträge 20
-
-Aufwendungen für Einrichtungen und Vorkehren, die nicht allen Gemeindeangehörigen im gleichen Masse
-zugutekommen, können nach Massgabe der Gesetzgebung ganz oder teilweise durch Beiträge der Begünstigten
-gedeckt werden.
-Art. 197d
-
-4. übrige Gemeindemittel 20
-
-1 Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen aufgrund der Gesetzgebung zustehen oder
-durch wirtschaftliche Tätigkeit zufliessen.
-2 Für ihre im übertragenen Wirkungskreis gemachten Aufwendungen haben die Gemeinden nur dann einen
-Entschädigungsanspruch, wenn dies im Erlass, in welchem die Aufgabe der Gemeinde übertragen wird, ausdrücklich
-vorgesehen ist.
-
-Art. 197e
-
-5. fremde Mittel 20
-
-Die Gemeinden können zur Deckung ihrer Finanzbedürfnisse Darlehen und Anleihen aufnehmen.
-Art. 198
-
-Mittelverwendung 20
-1. Grundsätze
-
-1 Die Mittel der Gemeinde sind in Beachtung ihrer Zweckbestimmung nur für die Erfüllung der Gemeindeaufgaben zu
-verwenden; überdies können die Gemeinden Beiträge zur Erfüllung gemeinnütziger Zwecke beschliessen.
-2 Die Gemeinden dürfen nur dann Bürgschaften und sonstige Garantien eingehen oder Darlehen gewähren, wenn dies
-durch die eidgenössische oder kantonale Gesetzgebung vorgesehen ist oder im direkten örtlichen Interesse der
-Gemeinde liegt.
-
-Art. 198a
-
-2. Beschlussfassung 20
-
-1 Sämtliche Aufwendungen der Gemeinden sind mit dem Voranschlag oder durch besondere Vorlagen zu
-beschliessen; Art. 88 Ziff. 8 bis 11 und Art. 134 Ziff. 4 bis 8 bleiben vorbehalten.
-2 Besondere Vorlagen sind den zuständigen Organen zur Beschlussfassung zu unterbreiten für Ausgaben, die nicht
-mit dem Voranschlag beschlossen werden dürfen, insbesondere für:
-
-1.
-
-grössere Ausgaben mit Investitionscharakter; ausgenommen Ersatzinvestitionen, sofern sie keine erhöhte Nutzung
-in quantitativer und/oder qualitativer Hinsicht ermöglichen;
-
-2.
-
-ausserordentliche einmalige Aufwendungen.
-
-Art. 199
-
-Finanzkompetenz 20
-1. Höhe der Ausgaben
-
-1 Die Gemeindeordnung legt im Rahmen der Gesetzgebung fest, über welche einmalige Ausgaben und jährlich
-wiederkehrende Ausgaben der administrative Rat, und bei der ausserordentlichen Organisation der Einwohnerrat, frei
-bestimmen können, wobei die Höhe der Beträge nach der Art der Aufgabe abgestuft werden kann; die
-Gemeindeordnung kann bestimmen, dass auch anderen Gemeindebehörden oder -kommissionen für ihren
-Aufgabenbereich eine beschränkte Finanzkompetenz zukommt.
-2 Von der Finanzkompetenz darf nicht Gebrauch gemacht werden, wenn die Stimmberechtigten beziehungsweise der
-Einwohnerrat gegenteilig entschieden haben.
-3 Wo der Voranschlag für bestimmte Aufgaben Mittel bereitstellt, ist der administrative Rat beziehungsweise der
-Einwohnerrat an die Finanzkompetenz gemäss Abs. 1 nicht gebunden.
-
-Art. 200
-
-2. Zuständigkeit 20
-
-Soweit der Voranschlag oder der Kreditbeschluss die Zuständigkeit über die Verwendung der Mittel im einzelnen nicht
-festlegt, entscheidet unter Vorbehalt abweichender gesetzlicher Bestimmungen der administrative Rat.
-Art. 201
-
-Finanzaufsicht 20
-
-1 Sofern die Finanzbeschlüsse oder die Vermögensverwaltung einer Gemeinde mit den Grundsätzen einer gesunden
-Finanzverwaltung unvereinbar sind, kann der Regierungsrat die in den Art. 207 bis 211 vorgesehenen Massnahmen
-vorkehren.
-2 Ebenso ist er zum Eingreifen berechtigt, wenn durch einen Gemeindebeschluss erhebliche Vermögenswerte
-gefährdet werden.
-
-Art. 202
-
-Vollzug 20
-
-1 Der Landrat erlässt die zu diesem Gesetzesabschnitt erforderlichen Vollziehungsbestimmungen.
-2 Er erlässt namentlich Vorschriften über:
-
-1.
-
-Aufbau und Gliederung der Voranschläge und Rechnungen;
-
-2.
-
-Buchführung und Abrechnung der Verpflichtungskredite;
-
-3.
-
-Aufbewahrung der Buchhaltung, der Belege und der Wertpapiere;
-
-4.
-
-Abschreibungen;
-
-5.
-
-Gemeindefinanzstatistik;
-
-6.
-
-Verwaltungen der Stiftungen.
-
+Art. 175 –202
 V.
+
+... 34
+
+... 34
 
 DIE AUFSICHT DES KANTONS
 
@@ -3030,8 +2283,8 @@ oder Aufhebung der Selbstverwaltung, ganz oder teilweise einzelnen Direktionen �
 Art. 204
 
 Umfang der Aufsicht 21
-1. Genehmigungsvorbehalt
 
+1. Genehmigungsvorbehalt
 1 Der Genehmigung des Regierungsrates bedürfen zu ihrer Gültigkeit:
 
 1. 26
@@ -3118,6 +2371,7 @@ Art. 208
 Der Regierungsrat kann Behördenmitglieder und Beamte, die Aufforderungen der Aufsichtsbehörde missachten, gemäss
 den Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 mit einer Disziplinarstrafe
 belegen.
+
 Art. 209
 
 3. Amtsenthebung
@@ -3127,7 +2381,6 @@ Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben w
 2 Die Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 sind sinngemäss
 
 anzuwenden.
-
 Art. 210
 
 4. Strafverfahren
@@ -3199,6 +2452,7 @@ Art. 216
 2. Legitimation
 
 1 Verwaltungsbeschwerden kann jedermann einreichen, der ein schutzwürdiges eigenes Interesse geltend macht.
+
 2 Die als Vorinstanz am Verfahren beteiligte Behörde kann gegen Entscheide der oberen Instanz nur dann
 Beschwerde führen, wenn sie ein eigenes Interesse geltend machen kann, oder wenn ihr die Beschwerdebefugnis durch
 besondere Bestimmungen der Gesetzgebung verliehen wird.
@@ -3208,7 +2462,6 @@ Art. 217
 3. Beschwerdefrist
 
 1 Sofern in der Gesetzgebung nichts anderes bestimmt ist, sind Verwaltungsbeschwerden binnen 20 Tagen nach
-
 erfolgter Zustellung der Verfügung, des Entscheides oder des Beschlusses bei der Beschwerdeinstanz einzureichen.
 2 Soll eine Verfügung, ein Entscheid oder ein Beschluss angefochten werden, der nicht zugestellt worden ist, beginnt
 die Beschwerdefrist mit dem Zeitpunkt, in welchem der Beschwerdeführer von der Verfügung, vom Entscheid oder vom
@@ -3296,6 +2549,7 @@ Art. 222
 1 Verfassungsgerichtsbeschwerden gemäss Art. 220 Ziffern 2 und 3 können binnen 20 Tagen eingereicht werden,
 wobei Art. 217 sinngemäss Anwendung findet.
 2 Verfassungsgerichtsbeschwerden gemäss Art. 220 Ziff. 4 können binnen zehn Tagen eingereicht werden, wobei Art.
+
 217 sinngemäss Anwendung findet.
 3 Beschwerden gemäss Art. 220 Ziff. 1 müssen binnen 20 Tagen beim Regierungsrat eingereicht werden; der
 Beschwerdeentscheid des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung an das Verfassungsgericht
@@ -3379,6 +2633,7 @@ Art. 232
 Geschäftsordnung des Einwohnerrates
 
 Bis zum Erlass einer Verordnung gemäss Art. 138 sind die Bestimmungen der Landratsverordnung 13 sinngemäss
+
 anzuwenden.
 Art. 233
 
@@ -3386,7 +2641,6 @@ Art. 233
 1. Bürgerrechtsgesetz
 
 Das Bürgerrechtsgesetz vom 27. April 1969 8 wird wie folgt geändert: ...
-
 Art. 234
 
 2. Organisationsgesetz
@@ -3551,3 +2805,7 @@ Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft
 33
 
 Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft seit 1. September 2009
+
+34
+
+Fassung gemäss Landratsbeschluss vom 21. Oktober 2009, A 2009, 1853, A 2010, 71; in Kraft seit 1. Januar 2010
