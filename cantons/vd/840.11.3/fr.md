@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.3"
 title: "RÈGLEMENT sur l'aide individuelle au logement"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c9de7ba6-5fbc-485e-99bd-85a31a6ab317/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b12e7369-9406-44ec-b85e-9108b3601a8c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19826"
 format: "portal-html"
 ---
@@ -47,7 +47,7 @@ les types de ménages ;
 
 les limites minimale et maximale du revenu déterminant par type de ménage ;
 
-le taux d'effort supportable par catégorie de logements ;
+le taux d'effort supportable par tranches de revenus ;
 
 le loyer maximum par catégorie de logement.
 
@@ -69,7 +69,9 @@ le loyer maximum par catégorie de logement.
 
 ###### Art. 6 Autorité compétente[^4]
 
-<sup>1</sup> La commune du lieu de domicile du demandeur est l'autorité compétente au sens du présent règlement.
+<sup>1</sup> Les décisions en matière d'aide individuelle au logement sont rendues par la municipalité de la commune du lieu de domicile du demandeur.
+
+<sup>2</sup> Les communes peuvent confier cette tâche à un autre organe de leur administration, par règlement.
 
 # Chapitre II Dispositions concernant le locataire
 
@@ -94,15 +96,11 @@ le loyer maximum par catégorie de logement.
 
 ###### Art. 10 Revenu déterminant[^7]
 
-<sup>1</sup> Le revenu déterminant au sens du règlement est égal au revenu total net selon le chiffre 650 de la déclaration d'impôt et correspond à la somme des revenus déterminants de chaque personne qui occupe le logement.
+<sup>1</sup> Le revenu déterminant au sens du règlement est égal au revenu total net selon le chiffre 650 de la déclaration d'impôt et correspond à la somme des revenus déterminants de chaque personne qui occupe le logement. Lorsque le revenu déterminant se situe en dehors des limites arrêtées par le Conseil d'Etat, l'aide n'est pas octroyée. L'article 8 du règlement est réservé.
 
 <sup>2</sup> Le département édicte, en collaboration avec le département en charge des finances, une directive applicable pour les cas particuliers.
 
-###### Art. 11 Limites minimale et maximale du revenu déterminant[^8]
-
-<sup>1</sup> La limite minimale du revenu déterminant au sens de l'article 3, lettre b) correspond à la limite supérieure du revenu d'insertion au sens de la loi sur l'action sociale vaudoise. Les dérogations de l'article 8 sont réservées.
-
-<sup>2</sup> La limite maximale du revenu déterminant au sens de l'article 3, lettre b) correspond au revenu d'insertion multiplié par 155%.
+###### Art. 11 …[^8]
 
 ###### Art. 12 Fortune déterminante[^9]
 
@@ -120,17 +118,21 @@ le loyer maximum par catégorie de logement.
 
 ###### Art. 14 Loyer maximum[^10]
 
-<sup>1</sup> Le loyer maximum au sens de l'article 3, lettre d) est fixé en fonction du nombre de pièces du logement selon les critères des logements à loyers modérés construits avec l'aide à la pierre linéaire.
+<sup>1</sup> Le loyer maximum au sens de l'article 3, lettre d) est fixé en fonction du nombre de pièces du logement selon les critères des logements à loyers modérés construits avec l'aide à la pierre.
 
-<sup>2</sup> Lorsque le loyer déterminant dépasse le loyer maximum, l'aide n'est pas octroyée.
+<sup>2</sup> Lorsque le loyer déterminant est supérieur au loyer maximum , le calcul de l'aide est basé sur le loyer maximum pour le type de logement concerné.
 
-<sup>3</sup> Si le loyer pratiqué sur le marché communal du logement est sensiblement supérieur à celui fixé selon l'article 3, lettre d) pour un ou plusieurs types de logements, la Municipalité peut demander au Conseil d'Etat de relever le loyer maximum pour les catégories de logements concernés.
+<sup>3</sup> L'autorité compétente refuse l'aide lorsque le loyer déterminant est supérieur au loyer maximum en raison d'une surface de logement s'écartant de façon exagérée des surfaces de référence mentionnées dans le tableau ci-dessous, ceci après avoir tenu compte des particularités locales, ou de matériaux, respectivement d'équipements de valeurs manifestement excessives.
+
+| Type | 1 pièce | 2 pièces | 3 pièces | 4 pièces | 5 pièces et plus |
+|---|---|---|---|---|---|
+| Surface nette de référence | 40 m <sup>2</sup> | 55 m <sup>2</sup> | 77 m <sup>2</sup> | 99 m <sup>2</sup> | 121 m <sup>2</sup> |
 
 ###### Art. 15 Taux d'effort supportable[^11]
 
-<sup>1</sup> Le taux d'effort supportable au sens de l'article 3, lettre c) indique la part du revenu qu'un ménage peut consacrer aux dépenses de loyer.
+<sup>1</sup> Le taux d'effort supportable au sens de l'article 3, lettre c) indique , par tranches de revenus, la proportion de ses ressources qu'un ménage peut consacrer à son loyer.
 
-<sup>2</sup> Il varie, en fonction du niveau de revenu du ménage, entre les limites minimale et maximale prévues à l'article 11.
+<sup>2</sup> Ce taux doit être dépassé pour ouvrir le droit à l'aide.
 
 ###### Art. 16 Loyer théorique
 
@@ -145,6 +147,16 @@ le loyer maximum par catégorie de logement.
 <sup>3</sup> Pour les familles monoparentales, le montant de l'aide calculée selon le présent règlement est versé intégralement lorsque le nombre d'occupants est inférieur de un par rapport au nombre de pièces du logement.
 
 <sup>4</sup> Si le nombre d'occupants est inférieur de deux par rapport au nombre de pièces du logement, l'aide individuelle n'est pas octroyée.
+
+###### Art. 17a Sous-location[^13]
+
+<sup>1</sup> La sous-location d'un logement, complète ou partielle, est admise.
+
+<sup>2</sup> En cas de sous-location complète, l'autorité compétente prend en compte le loyer payé par le sous-locataire pour le calcul de l'aide qu'il sollicite.
+
+<sup>3</sup> En cas de sous-location partielle, l'autorité compétente prend en compte le loyer payé par le sous-locataire pour établir le calcul de l'aide qu'il sollicite. Le nombre de pièces à son usage est pris en considération.
+
+<sup>4</sup> En cas de requête déposée par le locataire, l'aide est calculée sur la base du loyer déterminant du logement diminué du loyer de la sous-location. Le nombre de pièces restant à l'usage du locataire est pris en considération.
 
 ###### Art. 18 Détermination du montant de l'aide
 
@@ -162,9 +174,7 @@ le loyer maximum par catégorie de logement.
 
 <sup>2</sup> L'aide individuelle au logement est liée à un contrat de bail et prend fin le jour de la restitution du logement au bailleur.
 
-###### Art. 21 Cas particulier[^13]
-
-<sup>1</sup> Lorsque le loyer déterminant est supérieur au loyer maximum fixé selon l'article 3, lettre d) et que le taux de logements vacants sur le territoire communal est inférieur à 1%, la Municipalité peut demander au Conseil d'Etat une dérogation au loyer maximum, afin de pouvoir octroyer l'aide individuelle au logement, pour la catégorie de logements concernée. Cette aide peut être octroyée au maximum pendant une année.
+###### Art. 21 …[^14]
 
 ###### Art. 22 Modification du loyer déterminant en cours de bail
 
@@ -172,31 +182,31 @@ le loyer maximum par catégorie de logement.
 
 # Chapitre V Procédure
 
-###### Art. 23 Demande de l'aide[^14]
+###### Art. 23 Demande de l'aide[^15]
 
-<sup>1</sup> L'aide individuelle au logement est octroyée sur demande du titulaire de bail ou d'un tiers mandaté par le titulaire de bail.
+<sup>1</sup> L'aide individuelle au logement est octroyée sur demande du titulaire du bail, du sous-locataire ou d'un tiers mandaté respectivement par le titulaire du bail ou le sous-locataire.
 
 <sup>2</sup> La demande est déposée auprès de l'autorité compétente, accompagnée des pièces justificatives selon l'article 9.
 
 <sup>3</sup> L'autorité compétente décide, dans les 30 jours dès le dépôt de la demande et de toutes les pièces justificatives, du principe de l'octroi et du montant de l'aide ou de son refus. La décision de refus est motivée.
 
-###### Art. 24 Paiement[^15]
+###### Art. 24 Paiement[^16]
 
-<sup>1</sup> L'aide individuelle est versée, en principe mensuellement, au titulaire de bail, par l'autorité compétente.
+<sup>1</sup> L'aide individuelle est versée au bénéficiaire, en principe mensuellement, par l'autorité compétente.
 
-###### Art. 25 Modification de la situation du locataire[^16]
+###### Art. 25 Modification de la situation du locataire ou du sous-locataire[^17]
 
-<sup>1</sup> Lorsque la situation du locataire se modifie en cours de bail et pendant la période d'octroi de l'aide, notamment en ce qui concerne le revenu déterminant ou le degré d'occupation du logement, le locataire est tenu d'en informer l'autorité compétente dans les 30 jours qui suivent la modification, afin qu'elle puisse examiner s'il y a lieu d'adapter le montant de l'aide individuelle ou de la supprimer.
+<sup>1</sup> Lorsque la situation du locataire ou du sous-locataire se modifie, notamment en ce qui concerne le revenu déterminant ou le degré d'occupation du logement, il est tenu d'en informer l'autorité compétente dans les 30 jours afin qu'elle puisse examiner s'il y a lieu d'adapter le montant de l'aide individuelle ou de la supprimer.
 
-###### Art. 26 Changement de domicile[^17]
+###### Art. 26 Changement de domicile[^18]
 
-<sup>1</sup> Le locataire au bénéfice d'une aide individuelle au logement doit informer l'autorité compétente de son changement de domicile au plus tard 30 jours avant la restitution du logement.
+<sup>1</sup> Le bénéficiaire d'une aide individuelle au logement doit informer l'autorité compétente de son changement de domicile au plus tard 30 jours avant la restitution du logement.
 
-###### Art. 27 Participation cantonale[^18]
+###### Art. 27 Participation cantonale[^19]
 
-<sup>1</sup> L'autorité communale indique annuellement au département le montant total de l'aide individuelle octroyée.
+<sup>1</sup> L'autorité communale indique annuellement au département le montant total des aides individuelles octroyées.
 
-<sup>2</sup> Le département, par son service en charge du logement , verse annuellement à l'autorité communale, la moitié du montant total de l'aide octroyée.
+<sup>2</sup> Le département, par son service en charge du logement , verse annuellement à l'autorité communale la moitié du montant total des aides octroyées.
 
 ###### Art. 28 Rapport annuel
 
@@ -210,9 +220,11 @@ le loyer maximum par catégorie de logement.
 
 <sup>3</sup> L'autorité compétente rend une décision sur le remboursement de l'aide perçue indûment. L'aide doit être intégralement remboursée dans les 30 jours dès la décision de l'autorité compétente.
 
-###### Art. 30 Recours[^19]
+###### Art. 30 Recours[^20]
 
-<sup>1</sup> Les décisions des autorités communales en application du présent règlement peuvent faire l'objet d'un recours à la Cour de droit administratif et public dans les 20 jours dès la communication de la décision attaquée. La loi sur la juridiction et la procédure administratives[^20] est applicable.
+<sup>1</sup> Dans les communes qui ont fait usage de la faculté prévue par l'article 6, alinéa 2 du présent règlement, les décisions en matière d'aide individuelle au logement peuvent faire l'objet d'un recours auprès de la municipalité, dans un délai de 30 jours dès leur notification. La loi sur la procédure administrative[^21] est applicable.
+
+<sup>2</sup> Les décisions et les décisions sur recours rendues par les municipalités peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public du Tribunal cantonal, dans un délai de 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 
 ###### Art. 31 Disposition transitoire et abrogatoire
 
@@ -224,25 +236,26 @@ le loyer maximum par catégorie de logement.
 
 [^1]: Loi du 09.09.1975 sur le logement (BLV 840.11)
 [^2]: Historique: Modif. 2 du 30.05.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Art. 25, Al. 2; entrée en vigueur au 01.01.2013)
-[^3]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2010; Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^4]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
+[^3]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2010)
+[^4]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 2; entrée en vigueur au 01.01.2010)
 [^5]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^6]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-[^7]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010) / Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Art. 25, Al. 2; entrée en vigueur au 01.01.2013)
-[^8]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Abrogation Art. 11; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
+[^7]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Art. 25, Al. 2; entrée en vigueur au 01.01.2013)
+[^8]: Historique: Modif. 1 du 09.12.2009 (Abrogation Art. 11; entrée en vigueur au 01.01.2010)
 [^9]: Historique: Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2013; Abrogation Art. 12; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Art. 25, Al. 2; entrée en vigueur au 01.01.2013)
-[^10]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Modification Art. 14; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^11]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Modification Art. 15; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
+[^10]: Historique: Modif. 1 du 09.12.2009 (Modification Art. 14; entrée en vigueur au 01.01.2010)
+[^11]: Historique: Modif. 1 du 09.12.2009 (Modification Art. 15; entrée en vigueur au 01.01.2010)
 [^12]: Historique: Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 5; entrée en vigueur au 01.01.2013; Introduction Art. 25, Al. 2; entrée en vigueur au 01.01.2013)
-[^13]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Abrogation Art. 21; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^14]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^15]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^16]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Art. 25; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010) / Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Al. 2; entrée en vigueur au 01.01.2013)
-[^17]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^18]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Art. 27; entrée en vigueur au 01.01.2010; Introduction Art. 30, Al. 2; entrée en vigueur au 01.01.2010)
-[^19]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 17a; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 2; entrée en vigueur au 01.01.2010)
-[^20]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^21]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^22]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^23]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^24]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^13]: Historique: Modif. 1 du 09.12.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010)
+[^14]: Historique: Modif. 1 du 09.12.2009 (Abrogation Art. 21; entrée en vigueur au 01.01.2010)
+[^15]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^16]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^17]: Historique: Modif. 1 du 09.12.2009 (Modification Art. 25; entrée en vigueur au 01.01.2010) / Modif. 2 du 30.05.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2013; Introduction Al. 2; entrée en vigueur au 01.01.2013)
+[^18]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^19]: Historique: Modif. 1 du 09.12.2009 (Modification Art. 27; entrée en vigueur au 01.01.2010)
+[^20]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 2; entrée en vigueur au 01.01.2010)
+[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^22]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^23]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^24]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^25]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
