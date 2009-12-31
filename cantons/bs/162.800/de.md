@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.800"
 title: "Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. -assistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17925/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/17927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4179"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 162.800
 
@@ -88,7 +88,7 @@ Die Hilfsassistentinnen bzw. -assistenten bzw. Assistenten der übrigen Fachrich
 
 2
 
-§§ 7, 9 und 10 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008).
+§ 7 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008).
 
 162.800
 
@@ -107,7 +107,7 @@ iv. lohn
 § 9.4) Die Assistentinnen und Assistenten mit Abschlussexamen wie
 Diplom, Lizentiat oder Doktorat der Philosophisch-Historischen oder
 Philosophisch-Naturwissenschaftlichen Fakultäten oder mit einem anderen als äquivalent anerkannten Examen werden wie folgt entlöhnt
-(Wert 1. Januar 2008):
+(Wert 1. Januar 2010):
 Ansatz
 
 Im 1. halben Dienstjahr
@@ -124,24 +124,24 @@ Bruttolohn/Jahr
 inkl.
 13. Monatslohn
 
-CHF 62'448
+CHF 63'447
 
-CHF 67'652.00
+CHF 68'734.25
 
-CHF 69'075
-CHF 75'594
-CHF 80'865
-CHF 84'339
-CHF 88'575
+CHF 70'179
+CHF 76'803
+CHF 82'158
+CHF 85'689
+CHF 89'991
 
-CHF 74'831.25
-CHF 81'893.50
-CHF 87'603.75
-CHF 91'367.25
-CHF 95'956.25
+CHF 76'027.25
+CHF 83'203.25
+CHF 89'004.50
+CHF 92'829.75
+CHF 97'490.25
 
 § 10.5) Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen in Zahnheilkunde werden an den Öffentlichen Zahnkliniken
-wie folgt entlöhnt (Wert 1. Januar 2008):
+wie folgt entlöhnt (Wert 1. Januar 2010):
 Ansatz
 
 Im 1. Dienstjahr
@@ -149,9 +149,6 @@ Im 2. Dienstjahr
 Im 3. Dienstjahr
 Im 4. Dienstjahr
 im 5. Dienstjahr
-
-4)
-5)
 
 .............
 .............
@@ -164,23 +161,27 @@ Bruttolohn/Jahr
 inkl.
 13. Monatslohn
 
-CHF 65'649
-CHF 75'405
-CHF 84'786
-CHF 92'205
-CHF 95'499
+CHF 66'699
+CHF 76'611
+CHF 86'142
+CHF 93'681
+CHF 97'026
 
-CHF 71'119.75
-CHF 81'688.75
-CHF 91'951.50
-CHF 99'888.75
-CHF 103'457.25
+CHF 72'257.25
+CHF 82'995.25
+CHF 93'320.50
+CHF 101'487.75
+CHF 105'111.50
 
-§ 9: Siehe Fussnote 3.
-§ 10: Siehe Fussnote 3.
+4)
+
+§§ 9, 10 und 13 in der Fassung des RRB vom 15. 12. 2009 (wirksam seit 1. 1.
+2010).
+5)
+§ 10: Siehe Fussnote 4.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 162.800
 
@@ -196,8 +197,8 @@ Der Lohn wird entsprechend der für das übrige Staatspersonal geltenden Regelun
 Lohnfestsetzung
 § 12. Die Lohnfestsetzung der Assistentinnen bzw. Assistenten erfolgt durch die zuständigen dezentralen Personaldienste.
 Entlöhnung der Hilfsassistentinnen bzw. -assistenten
-§ 13.6) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 20.28 (Wert 1. Januar 2009) zuzüglich Ferienentschädigung von 9,24% (CHF 1.87) und Anteil 13. Monatslohn (CHF 1.85).
-Total CHF 24.00. Dazu kommen allfällige Familien- sowie Unterhaltszulagen.
+§ 13.6) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 20.28 (Wert 1. Januar 2010) zuzüglich Ferienentschädigung 8,33% CHF 1.69 und Anteil 13. Monatslohn 8,33% CHF 1.83.
+Total CHF 23.80. Dazu kommen allfällige Familien- sowie Unterhaltszulagen.
 
 v. schlussbestimmungen
 § 14. Übersteigt der bisherige Lohnanspruch den Lohn gemäss den
@@ -210,10 +211,9 @@ Besserstellung erfolgt.
 wirksam.7)
 
 6)
-
-§ 13 in der Fassung des RRB vom 17. 3. 2009 (wirksam seit 1. 1. 2009, publiziert
-am 21. 3. 2009).
 7)
-Publiziert am 10. 1. 2004.
 
 4
+
+§ 13: Siehe Fussnote 4.
+Publiziert am 10. 1. 2004.
