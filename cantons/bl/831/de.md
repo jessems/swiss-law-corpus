@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/14691/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/14702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3503"
 format: "pdf"
 ---
@@ -12,207 +12,159 @@ format: "pdf"
 831
 
 1
-Erlasstitel
 
-Einführungsgesetz zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und die
+Einführungsgesetz zu den Bundesgesetzen über die
+Alters- und Hinterlassenenversicherung und die
 Invalidenversicherung (EG AHVG/IVG - BL)
+Vom 22. September 1994 (Stand 1. Januar 2010)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 63 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft,
+beschliesst:2)
 
-SGS-Nr.
-
-831
-
-GS-Nr.
-
-31.882
-
-Erlass-Datum
-
-22. September 1994
-
-In Kraft seit
-
-1. Januar 1995
-
-Inkrafttreten der
-letzten Änderung
-
-1. August 2008
-
-Einführungsgesetz zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und die
-Invalidenversicherung (EG AHVG/IVG - BL)
-Vom 22. September 1994 1
-
-GS 31.882
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 der Verfassung
-vom 17. Mai 1984 2 des Kantons Basel-Landschaft, beschliesst:
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-I.
-
-Sozialversicherungsanstalt des Kantons Basel-Landschaft
-
-§1
+1 Sozialversicherungsanstalt des Kantons Basel-Landschaft
+§ 1
 Rechtsform
 1
 Unter der Bezeichnung Sozialversicherungsanstalt des Kantons Basel-Landschaft besteht eine selbständige, öffentlich-rechtliche Anstalt mit Sitz in Binningen. Sie geniesst Steuerfreiheit.
 2
-Die Sozialversicherungsanstalt fasst die nachstehenden Versicherungsorgane
-in einer Verwaltungseinheit zusammen und bildet die kantonale Anlaufstelle. Sie
-besteht aus:
-a.3 der Ausgleichskasse Basel-Landschaft und der Familienausgleichskasse des
-Kantons Basel-Landschaft gemäss § 23 des kantonalen Familienzulagengesetzes vom 9. Juni 2005 4 .
-b. der IV-Stelle Basel-Landschaft.
+Die Sozialversicherungsanstalt fasst die nachstehenden Versicherungsorgane in einer Verwaltungseinheit zusammen und bildet die kantonale Anlaufstelle.
+Sie besteht aus:
+a. * der Ausgleichskasse Basel-Landschaft und der Familienausgleichskasse
+des Kantons Basel-Landschaft gemäss § 12 des Einführungsgesetzes
+vom 7. Mai 20093) zum Bundesgesetz über die Familienzulagen;
+b.
+der IV-Stelle Basel-Landschaft.
 3
-
 Die Sozialversicherungsanstalt betreibt einen Verwaltungsdienst.
-
-§2
+§ 2
 Aufgaben
+1
 Die Sozialversicherungsanstalt koordiniert die Arbeiten der selbständigen
 Versicherungsorgane gemäss § 1 Absatz 2 und stellt diesen die dafür notwendigen Dienste gemäss § 1 Absatz 3 zur Verfügung.
 2
 Die Ausgleichskasse Basel-Landschaft und die IV- Stelle Basel-Landschaft
-erfüllen ihre Aufgaben selbständig im Rahmen der Bundesgesetze zur AHV
-beziehungsweise IV. Sie sind partei- und prozessfähig. Sie verkehren bei der
-Erfüllung ihrer Aufgaben direkt mit den Bundesbehörden.
-1
+erfüllen ihre Aufgaben selbständig im Rahmen der Bundesgesetze zur AHV beziehungsweise IV. Sie sind partei- und prozessfähig. Sie verkehren bei der Erfüllung ihrer Aufgaben direkt mit den Bundesbehörden.
+1) GS 29.276, SGS 100
+2) In der Volksabstimmung vom 4. Dezember 1994 angenommen.
+3) GS 36.1200, SGS 838
 
-1
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
+
 2
-3
-4
-
-In der Volksabstimmung vom 4. Dezember 1994 angenommen.
-GS 29.276, SGS 100
-Fassung vom 9. Juni 2005 (GS 35.703), in Kraft seit 1. Januar 2006.
-GS 35.689, SGS 838
-
-81 - 1.9.2008
 
 831
 
-3
-
 Die Ausgleichskasse erfüllt folgende ihr übertragene Aufgaben:
-a. die Durchführung des Bundesgesetzes vom 19. März 1965 über die Ergänzungsleistungen ELG 1 ,
-b. die Durchführung des Bundesgesetzes vom 25. September 1952 über die
-Erwerbsersatzordnung (EOG)2 ,
-c. die Durchführung des Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)3 ,
+a.
+die Durchführung des Bundesgesetzes vom 19. März 1965 über die Ergänzungsleistungen ELG1),
+b.
+die Durchführung des Bundesgesetzes vom 25. September 1952 über die
+Erwerbsersatzordnung (EOG) 2),
+c.
+die Durchführung des Bundesgesetzes vom 20. Juni 1952 über die Fami lienzulagen in der Landwirtschaft (FLG)3),
+*
+d.
+die Geschäftsführung der Familienausgleichskasse des Kantons BaselLandschaft.
 4
-d. die Geschäftsführung der Familienausgleichskasse des Kantons BaselLandschaft.
-
-2
-
-2
-3
-
-4
-
 Der Sozialversicherungsanstalt des Kantons Basel-Landschaft, der Ausgleichskasse und der IV-Stelle können weitere Aufgaben im Bereich der sozialen Sicherheit übertragen werden. Die Genehmigung des Bundes bleibt vorbehalten.
 5
 Die Sozialversicherungsanstalt des Kantons Basel-Landschaft arbeitet im
 Rahmen des Bundesgesetzes mit den kantonalen Dienststellen sowie mit den
-Gemeinden zusammen, die bei ihrer Tätigkeit auf Kenntnisse der Entscheide der
-Sozialversicherungsanstalt angewiesen sind. Der Regierungsrat regelt die Einzelheiten.5
-§3
-Organe
-Die Organe der Sozialversicherungsanstalt des Kantons Basel-Landschaft sind:
-a. die Aufsichtskommission,
-b. die Geschäftsleitung,
-c. die Revisionsstelle,
-d. die Gemeindezweigstellen.
+Gemeinden zusammen, die bei ihrer Tätigkeit auf Kenntnisse der Entscheide
+der Sozialversicherungsanstalt angewiesen sind. Der Regierungsrat regelt die
+Einzelheiten. *
+3
 
+§ 3
+Organe
 1
+Die Organe der Sozialversicherungsanstalt des Kantons Basel-Landschaft
+sind:
+a.
+die Aufsichtskommission;
+b.
+die Geschäftsleitung;
+c.
+die Revisionsstelle;
+d.
+die Gemeindezweigstellen.
+2
+Die Mitglieder der Aufsichtskommission werden mit Ausnahmen der Präsidentin oder des Präsidenten vom Regierungsrat gewählt. Der Vorsteher oder die
+Vorsteherin der zuständigen Direktion gehört der Kommission von Amtes wegen an und führt den Vorsitz. Die Aufsichtskommission wählt die Geschäftslei tung. Das Weitere regelt die Verordnung.
+3
+Die Geschäftsleitung besteht aus den Leiterinnen oder Leitern der Ausgleichskasse und der IV-Stelle sowie dem Leiter oder der Leiterin des Verwaltungsdienstes. Den Vorsitz führt der Leiter oder die Leiterin der Ausgleichskas se oder der IV-Stelle. Das Weitere regelt die Verordnung.
+§ 4
+Arbeitsverhältnis der Mitarbeiter und Mitarbeiterinnen
+1
+Die Geschäftsleitung und das Personal sind Angestellte der Sozialversicherungsanstalt des Kantons Basel-Landschaft.
+1) SR 831.30
+2) SR 834.1
+3) SR 836.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
 
 831
 
-Die Arbeitsverhältnisse sind privatrechtlicher Natur. Die Vorschriften des basellandschaftlichen Beamtenrechts über die Arbeitszeit, die Ferien, die Sozialleistungen und die Leistungen bei Militärdienst, Krankheit, Unfall und Schwangerschaft sind sinngemäss anwendbar. Das weitere regelt die Verordnung.
+3
 
-II.
-
-Aufsicht
-
-§5
-Aufsicht des Bundes
-Die Sozialversicherungsanstalt des Kantons Basel-Landschaft, die Ausgleichskasse und die IV-Stelle erfüllen ihre Aufgaben unter direkter Aufsicht des Bundes,
-soweit sie nicht ihnen übertragene kantonale Aufgaben wahrnehmen.
-§6
-Aufsicht des Kantons
-Der Kanton übt die Aufsicht im Verwaltungsbereich aus, soweit sie nicht dem
-Bund obliegt. Sie wird von der Aufsichtskommission wahrgenommen. Ihr steht die
-Aufsicht über die Geschäftsleitung zu. Es sind ihr unter anderem die Berichte der
-Revisionsstelle sowie Jahresberichte, Jahresrechnungen und Budgets vorzulegen. Sie nimmt Stellung zu organisatorischen Fragen der Sozialversicherungsanstalt. Das weitere regelt die Verordnung.
-
-III.
-
-Finanzierung der Sozialversicherungsanstalt und Aufwendungen
-für die Alters-, Hinterlassenen- und Invalidenversicherung
-
+Die Arbeitsverhältnisse sind privatrechtlicher Natur. Die Vorschriften des
+basellandschaftlichen Beamtenrechts über die Arbeitszeit, die Ferien, die Sozialleistungen und die Leistungen bei Militärdienst, Krankheit, Unfall und
+Schwangerschaft sind sinngemäss anwendbar. Das Weitere regelt die Verordnung.
 2
 
-Die Mitglieder der Aufsichtskommission werden mit Ausnahmen des Präsidenten oder der Präsidentin vom Regierungsrat gewählt. Der Vorsteher oder die
-Vorsteherin der zuständigen Direktion gehört der Kommission von Amtes wegen
-an und führt den Vorsitz. Die Aufsichtskommission wählt die Geschäftsleitung.
-Das weitere regelt die Verordnung.
-3
-Die Geschäftsleitung besteht aus den Leitern oder Leiterinnen der Ausgleichskasse und der IV-Stelle sowie dem Leiter oder der Leiterin des Verwaltungsdienstes. Den Vorsitz führt der Leiter oder die Leiterin der Ausgleichskasse oder
-der IV-Stelle. Das weitere regelt die Verordnung.
-§4
-Arbeitsverhältnis der Mitarbeiter und Mitarbeiterinnen
-Die Geschäftsleitung und das Personal sind Angestellte der Sozialversicherungsanstalt des Kantons Basel-Landschaft.
+2 Aufsicht
+§ 5
+Aufsicht des Bundes
+1
+Die Sozialversicherungsanstalt des Kantons Basel-Landschaft, die Ausgleichskasse und die IV-Stelle erfüllen ihre Aufgaben unter direkter Aufsicht
+des Bundes, soweit sie nicht ihnen übertragene kantonale Aufgaben wahrnehmen.
+§ 6
+Aufsicht des Kantons
+1
+Der Kanton übt die Aufsicht im Verwaltungsbereich aus, soweit sie nicht dem
+Bund obliegt. Sie wird von der Aufsichtskommission wahrgenommen. Ihr steht
+die Aufsicht über die Geschäftsleitung zu. Es sind ihr unter anderem die Berichte der Revisionsstelle sowie Jahresberichte, Jahresrechnungen und Budgets vorzulegen. Sie nimmt Stellung zu organisatorischen Fragen der Sozialversicherungsanstalt. Das Weitere regelt die Verordnung.
 
-§7
+3 Finanzierung der Sozialversicherungsanstalt und Aufwendungen für
+die Alters-, Hinterlassenen- und Invalidenversicherung
+§ 7
 
-Finanzierung der Sozialversicherungsanstalt des Kantons
-Basel-Landschaft
+Finanzierung der Sozialversicherungsanstalt des Kantons Basel-Landschaft
+1
 Die im Rahmen der Verwaltung der Sozialversicherungsanstalt entstehenden
 Kosten werden anteilsmässig auf die verschiedenen Versicherungsorgane aufgeteilt und wie folgt gedeckt:
-a. für die Ausgleichskasse durch Beiträge und Zuschüsse gemäss AHVG1 ,
-b. für die IV-Stelle durch Kostenübernahme durch die Invaliden-Versicherung
-gemäss IVG,
-c. für die ihr übertragenen Aufgaben durch Vergütung der Auftraggeber oder
+a.
+für die Ausgleichskasse durch Beiträge und Zuschüsse gemäss AHVG1),
+b.
+für die IV-Stelle durch Kostenübernahme durch die Invaliden-Versicherung gemäss IVG,
+c.
+für die ihr übertragenen Aufgaben durch Vergütung der Auftraggeber oder
 Auftraggeberinnen.
+§ 8*
 
-1
+…
 
-1
-2
-3
+1) SR 831.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
+
 4
-5
-
-SR 831.30
-SR 834.1
-SR 836.1
-Fassung vom 9. Juni 2005 (GS 35.703), in Kraft seit 1. Januar 2006.
-Fassung vom 21. Juni 2001 (GS 34.153), in Kraft seit 1. Januar 2002.
-
-§ 82
-
-1
-2
-
-SR 831.10
-Aufgehoben am 5. Juni 2003 (GS 34.1133), mit Wirkung ab 1. August 2003.
-
-81 - 1.9.2008
 
 831
 
-4
-
-§9
+§ 9
 Verwaltungskostenbeitrag der Ausgleichskasse
+1
 Der von den Abrechnungspflichtigen zu erhebende Verwaltungskostenbeitrag
 wird in der Verordnung festgesetzt.
 
-IV.
-
-Verschiedene Bestimmungen
-
+4 Verschiedene Bestimmungen
 § 10
 Verantwortlichkeit
 1
@@ -249,15 +201,16 @@ Wenn der Erlassentscheid einer Verbandsausgleichskasse zusteht, leitet der
 Gemeinderat das Erlassgesuch mit seiner Stellungnahme an die kantonale
 Ausgleichskasse weiter.
 3
-Der erlassene Minimalbeitrag wird von der Wohnsitzgemeinde getragen.1
+Der erlassene Minimalbeitrag wird von der Wohnsitzgemeinde getragen. *
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 21. Juni 2001 (GS 34.153), in Kraft seit 1. Januar 2002.
+GS 31.882
+
+5
 
 831
 
-5
 § 13
 
 Revisionsstelle für die Sozialversicherungsanstalt und ihre
@@ -269,80 +222,347 @@ Die Kontrolle der abrechnungspflichtigen Arbeitgeber oder Arbeitgeberinnen
 wird in der Verordnung geregelt.
 § 14
 Zusammenarbeit mit anderen IV-Stellen
-Die IV-Stelle kann im Einvernehmen mit den Bundesbehörden einzelne Aufgaben, namentlich im Bereich der Abklärung und Eingliederung, an eine andere
-IV-Stelle delegieren oder diesbezügliche Vereinbarungen abschliessen.
+1
+Die IV-Stelle kann im Einvernehmen mit den Bundesbehörden einzelne Aufgaben, namentlich im Bereich der Abklärung und Eingliederung, an eine ande re IV-Stelle delegieren oder diesbezügliche Vereinbarungen abschliessen.
 § 15
 
 Schiedsgericht betreffend Entzug der Befugnis zur medizinischen Behandlung oder zur Abgabe von Arzneien in der IV
 1
 Das Schiedsgerichtsverfahren richtet sich sinngemäss nach dem Gesetz vom
-16. Dezember 1993 1 über die Verfassungs- und Verwaltungsprozessordnung.
+16. Dezember 19931) über die Verfassungs- und Verwaltungsprozessordnung.
 2
-Ein Gerichtsschreiber oder eine Gerichtsschreiberin der Abteilung Sozialversicherungsrecht des Kantonsgerichts führt das Protokoll und fertigt die Entscheide
-aus. Er oder sie hat beratende Stimme und kann Anträge stellen.2
-§ 163
+Ein Gerichtsschreiber oder eine Gerichtsschreiberin der Abteilung Sozialversicherungsrecht des Kantonsgerichts führt das Protokoll und fertigt die Entscheide aus. Er oder sie hat beratende Stimme und kann Anträge stellen. *
+§ 16 *
 Rechtsschutz und Strafverfahren
 1
-Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb von
-30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich und
-begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und
-verfahrensleitende Verfügungen.
+Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb
+von 30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich
+und begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 2
 Gegen Einspracheentscheide der Ausgleichskasse Basel-Landschaft und
 Verfügungen der Ausgleichskasse Basel-Landschaft, gegen welche eine Einsprache ausgeschlossen ist, kann innert 30 Tagen beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben
 werden.
 3
-Gegen Verfügungen der IV-Stelle Basel-Landschaft kann innert 30 Tagen beim
-Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet
-Beschwerde erhoben werden.
+Gegen Verfügungen der IV-Stelle Basel-Landschaft kann innert 30 Tagen
+beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben werden.
 4
 Die Verfolgung und Beurteilung von strafbaren Handlungen wie Vergehen,
 Übertretungen und Widerhandlungen in Geschäftsbetrieben ist Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden.
 
-1
-2
-3
+1) GS 31.847, SGS 271
 
-GS 31.847, SGS 271
-Fassung vom 22. Februar 2001 (GS 34.212), in Kraft seit 1. April 2002.
-Fassung vom 24. Januar 2008 (GS 36.683), in Kraft seit 1. August 2008.
+* Änderungstabellen am Schluss des Erlasses
 
-81 - 1.9.2008
+GS 31.882
+
+6
 
 831
 
-6
-V.
-
-Übergangsbestimmungen
-
+5 Übergangsbestimmungen
 § 17
 Arbeitsverhältnis und Besitzstand
-Das Arbeitsverhältnis der bisherigen Mitarbeiter und Mitarbeiterinnen der
-Ausgleichskasse Basel-Landschaft wird mit dem Inkrafttreten dieses Gesetzes in
-ein Arbeitsverhältnis mit der Sozialversicherungsanstalt des Kantons BaselLandschaft nach den Bestimmungen dieses Gesetzes umgewandelt.
+1
+Das Arbeitsverhältnis der bisherigen Mitarbeiter und Mitarbeiterinnen der Ausgleichskasse Basel-Landschaft wird mit dem In-Kraft-Treten dieses Gesetzes
+in ein Arbeitsverhältnis mit der Sozialversicherungsanstalt des Kantons BaselLandschaft nach den Bestimmungen dieses Gesetzes umgewandelt.
 2
-Mit Mitarbeitern und Mitarbeiterinnen der bisherigen Regionalstelle für berufliche
-Eingliederung, die ab Inkrafttreten dieses Gesetzes bei der IV-Stelle BaselLandschaft weiterarbeiten, wird ein Arbeitsverhältnis nach den Bestimmungen
-dieses Gesetzes abgeschlossen.
+Mit Mitarbeiterinnen und Mitarbeitern der bisherigen Regionalstelle für berufliche Eingliederung, die ab In-Kraft-Treten dieses Gesetzes bei der IV-Stelle Basel-Landschaft weiterarbeiten, wird ein Arbeitsverhältnis nach den Bestimmungen dieses Gesetzes abgeschlossen.
 3
 In beiden Fällen bleibt der Besitzstand betragsmässig garantiert.
-1
-
 § 18
 Aufhebung und Änderung bisherigen Rechts
-Es werden aufgehoben:
-a. das Gesetz vom 27. September 1948 1 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung,
-b. das Gesetz vom 29. Juni 1961 2 betreffend die Einführung des Bundesgesetzes über die Invalidenversicherung.
-§ 19
-Inkrafttreten
-Dieses Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt der Genehmigung
-des Bundes 3 .
-
 1
-2
-3
+Es werden aufgehoben:
+a.
+das Gesetz vom 27. September 1948 1) betreffend die Einführung des
+Bundesgesetzes über die Alters- und Hinterlassenenversicherung,
+b.
+das Gesetz vom 29. Juni 19612) betreffend die Einführung des Bundesgesetzes über die Invalidenversicherung.
+§ 19
+In-Kraft-Treten
+1
+Dieses Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt der Genehmigung des Bundes3).
 
-GS 19.722
-GS 21.768, SGS 832
-Am 23. Februar 1995 genehmigt.
+1) GS 19.722
+2) GS 21.768, SGS 832
+3) Am 23. Februar 1995 genehmigt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
+
+831
+
+7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+22.09.1994
+
+01.01.1995
+
+Erlass
+
+Erstfassung
+
+GS 31.882
+
+22.02.2001
+
+01.04.2002
+
+§ 15 Abs. 2
+
+geändert
+
+GS 34.212
+
+21.06.2001
+
+01.01.2002
+
+§ 2 Abs. 5
+
+geändert
+
+GS 34.153
+
+21.06.2001
+
+01.01.2002
+
+§ 12 Abs. 3
+
+geändert
+
+GS 34.153
+
+05.06.2003
+
+01.08.2003
+
+§8
+
+aufgehoben
+
+GS 34.1133
+
+09.06.2005
+
+01.01.2006
+
+§ 2 Abs. 3, lit. d.
+
+geändert
+
+GS 35.703
+
+24.01.2008
+
+01.08.2008
+
+§ 16
+
+totalrevidiert
+
+GS 36.683
+
+07.05.2009
+
+01.01.2010
+
+§ 1 Abs. 2, lit. a.
+
+geändert
+
+GS 36.1212
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
+
+831
+
+8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+22.09.1994
+
+01.01.1995
+
+Erstfassung
+
+GS 31.882
+
+§ 1 Abs. 2, lit. a.
+
+07.05.2009
+
+01.01.2010
+
+geändert
+
+GS 36.1212
+
+§ 2 Abs. 3, lit. d.
+
+09.06.2005
+
+01.01.2006
+
+geändert
+
+GS 35.703
+
+§ 2 Abs. 5
+
+21.06.2001
+
+01.01.2002
+
+geändert
+
+GS 34.153
+
+§8
+
+05.06.2003
+
+01.08.2003
+
+aufgehoben
+
+GS 34.1133
+
+§ 12 Abs. 3
+
+21.06.2001
+
+01.01.2002
+
+geändert
+
+GS 34.153
+
+§ 15 Abs. 2
+
+22.02.2001
+
+01.04.2002
+
+geändert
+
+GS 34.212
+
+§ 16
+
+24.01.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.683
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.882
+
+Erlasstitel
+
+Einführungsgesetz zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL)
+
+SGS-Nr.
+
+831
+
+GS-Nr.
+
+31.882
+
+Erlassdatum 22. September 1994 (Landratsprotokoll nicht elektronisch)
+In Kraft seit
+
+1. Januar 1995
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
+07.05.2009
+
+36.1212
+
+01.10.2010
+
+LRV 2008-227 (G Familienzulagen)
+
+24.01.2008
+
+36.683
+
+01.08.2008
+
+LRV 2007-153
+
+09.06.2005
+
+35.703
+
+01.01.2006
+
+Traktandum 5; LRV 2004-332
+
+05.06.2003
+
+34.1133
+
+01.08.2003
+
+LRV 2002-223
+
+21.06.2001
+
+34.153
+
+01.01.2002
+
+Traktandum 18; LRV 2000-092
+
+22.02.2001
+
+34.212
+
+01.04.2002
+
+Traktandum 3; LRV 2000-090
