@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.00"
 title: "Loi sur l'aide au logement"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63806/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12189"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 sur l'aide au logement
+
+Etat au
+er
+1 janvier 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour la construction et la
@@ -60,6 +64,7 @@ Sont notamment réputés organisations oeuvrant à la construction de
 logements d’utilité publique, les maîtres d’ouvrages s’occupant de la
 construction de logements d’utilité publique et d’autres institutions se
 consacrant à l’encouragement de l’offre de logements à prix abordable.
+
 3
 
 Est réputée d’utilité publique, toute fondation et/ou coopérative d’habitation, à
@@ -74,8 +79,9 @@ Aide fédérale
 
 Art. 6 Les soutiens accordés en vertu de la présente loi n’excluent pas les
 aides accordées sur la base des dispositions fédérales en la matière.
+o
 
-FO 2008 No 16
+FO 2008 N 16
 
 1
 
@@ -110,12 +116,14 @@ toutes autres personnes susceptibles de fournir des informations utiles, de
 renseigner l’autorité sur le nombre de logements vacants, l’état locatif des
 immeubles ou tous autres éléments nécessaires à l’établissement de la
 statistique.
+
 3
 
 Les données collectées à des fins statistiques ne peuvent être utilisées dans
 d’autres buts. Les données destinées à la publication ou à l’archivage doivent
 être rendues anonymes de manière à ce qu’aucune identification ne soit
 possible.
+
 Aide au logement
 
 Art. 10 L'Etat favorise la réalisation de logements à loyer abordable et la
@@ -151,11 +159,12 @@ sont dans la mesure du possible
 a) la construction doit satisfaire au minimum au standard MINERGIE ou
 équivalent ainsi que prévoir d'utiliser au maximum les énergies
 renouvelables pour couvrir les besoins d'énergie;
-b) les ressources comme l'énergie, l'eau ou le terrain doivent être utilisées de
-façon économe et rationnelle;
+
 2
 
 841.00
+b) les ressources comme l'énergie, l'eau ou le terrain doivent être utilisées de
+façon économe et rationnelle;
 c) la construction doit être de bonne qualité et le logement fonctionnel.
 Développement
 durable
@@ -211,6 +220,7 @@ Dans le but de remédier à la pénurie de logements à loyer abordable et
 permettre la réalisation de ces derniers, l'Etat peut recourir à l'expropriation. La
 loi sur l'expropriation pour cause d'utilité publique (LEXUP), du 26 janvier
 19871), est dans ce cas applicable.
+
 Utilisation des
 terrains
 
@@ -227,12 +237,7 @@ L'Etat règle les modalités de transfert.
 Les biens-fonds acquis en vertu de l'article 19, alinéa 3, sont voués sans
 retard à la construction. L'obligation de construire est mentionnée au registre
 foncier.
-Cautionnement
-d'emprunts
 
-Art. 21 L'Etat peut accorder son cautionnement pour les emprunts
-hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir
-l'intérêt à un taux aussi bas que possible.
 1)
 
 RSN 710
@@ -240,6 +245,13 @@ RSN 710
 3
 
 841.00
+Cautionnement
+d'emprunts
+
+Art. 21 L'Etat peut accorder son cautionnement pour les emprunts
+hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir
+l'intérêt à un taux aussi bas que possible.
+
 Prêts
 
 Art. 22 Dans la mesure où le marché des capitaux ne permet pas d'assurer le
@@ -297,26 +309,25 @@ Définition du fonds Art. 28
 Il est créé un fonds d'aide au logement avec un capital de 3 millions
 de francs, destiné à favoriser la construction et la rénovation de logements à
 loyer abordable.
-
 2
 
 Il est géré par le département désigné par le Conseil d'Etat.
 
 Financement
 
+4
+
 Art. 29 Le fonds est alimenté par des annuités budgétaires annuelles.
 
+841.00
 CHAPITRE 5
 Aide individuelle
 Définition
-
-4
 
 Art. 30 L'aide individuelle au logement correspond à une aide financière au
 sens de la loi sur les subventions, consentie par l'Etat, aux locataires dont le
 loyer représente une charge trop importante de leur revenu.
 
-841.00
 Financement
 
 Art. 31 Les subventions sous forme d'aides financières accordées à titre
@@ -380,6 +391,7 @@ représentants des milieux immobiliers. Il en réglemente la composition.
 
 La commission est présidée par le ou la conseiller-ère d'Etat, chef-fe du
 département. Le secrétariat est assumé par l'office cantonal du logement.
+
 Observatoire
 cantonal du
 logement
@@ -392,6 +404,9 @@ afin de permettre d'anticiper les évolutions de ce marché.
 
 Le Conseil d'Etat détermine sa composition.
 
+5
+
+841.00
 CHAPITRE 7
 Procédure
 Présentation des
@@ -404,19 +419,19 @@ département.
 
 Les projets pour lesquels une mesure d'encouragement est sollicitée peuvent
 être présentés en tout temps mais avant le début de la réalisation.
+
 3
 
 Les projets doivent être présentés sous forme de dossiers complets
 comportant en particulier les plans du bâtiment à construire ou à rénover, un
 plan financier détaillé, les mesures d'encouragement sollicitées et, si possible,
 la sanction des plans de construction ou de rénovation.
-5
 
-841.00
 4
 
 Aucun projet ne peut être pris en considération après le début de sa
 réalisation.
+
 5
 
 Les projets sont examinés en fonction de leur qualité architecturale, de la
@@ -443,6 +458,7 @@ parties.
 
 Par ailleurs, il est fait référence à la charte des maîtres d'ouvrage d'utilité
 publique.
+
 Obligation de
 renseigner
 
@@ -460,14 +476,22 @@ Dispositions
 transitoires et
 finales
 
-Art. 42 Le fonds d'aide au logement est alimenté par une annuité de 1 million
-de francs en 2009 et de 2 millions en 2010. Les annuités sont ensuite fixées de
-manière à maintenir en permanence le capital du fonds à 3 millions de francs.
+Art. 422) Le fonds d'aide au logement est alimenté par une annuité de
+1 million de francs en 2009 et de 1,55 million de francs en 2010. Les annuités
+sont ensuite fixées de manière à atteindre et à maintenir en permanence le
+capital du fonds à 3 millions de francs.
 
 Référendum
 
 Art. 43 La présente loi est soumise au référendum facultatif.
 
+2)
+
+6
+
+Teneur selon L du 2 décembre 2009 (FO 2009 N° 49)
+
+841.00
 Promulgation et
 entrée en vigueur
 
@@ -480,4 +504,4 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 2 avril 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
-6
+7
