@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordonnance de l'Assemblée fédérale du 4 octobre 2002 sur l'organisation de l'armée (Organisation de l'armée, OOrgA)"
 short: "OOrgA"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sur l’organisation de l’armée
 513.1
 
 (Organisation de l’armée, OOrgA)
-du 4 octobre 2002 (Etat le 1er juillet 2009)
+du 4 octobre 2002 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 93 et 149 de la loi du 3 février 1995 sur l’armée (LAAM)1,
 vu le message du Conseil fédéral du 24 octobre 20012,
 arrête:
+
 Art. 1
 
 Principe
@@ -61,9 +62,7 @@ Effectif de l’armée
 
 missions.
 2 L’effectif maximum de l’armée active s’élève à 140 000 militaires.
-3 L’effectif maximum de la réserve s’élève à 80 000 militaires. Elle est articulée en
 
-formations (états-majors ou unités de troupe).
 RO 2003 4027
 1
 RS 510.10
@@ -79,8 +78,11 @@ RS 101
 
 513.1
 
-Organisation de l'armée
+Organisation de l’armée
 
+3 L’effectif maximum de la réserve s’élève à 80 000 militaires. Elle est articulée en
+
+formations (états-majors ou unités de troupe).
 4 Ne sont pas compris dans l’effectif de l’armée les militaires incorporés dans les
 
 états-majors du Conseil fédéral et les militaires qui ne sont pas incorporés dans des
@@ -97,7 +99,8 @@ b.
 
 le commandement de l’instruction supérieure des cadres;
 
-c.6 les organisations de l’instruction de l’armée: formations d’application, écoles, stages, cours et centres de compétences;
+c.6 les organisations de l’instruction de l’armée: formations d’application,
+écoles, stages, cours et centres de compétences;
 d.7 l’Etat-major des Forces terrestres;
 e.8 l’Etat-major des Forces aériennes;
 f.
@@ -132,6 +135,25 @@ hbis.11 la sécurité militaire;
 
 2
 
+Nouvelle teneur selon le ch. III de l’O du 24 juin 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 3131).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Introduite par le ch. II 2 de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5257).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Introduite par le ch. III de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5047).
+
+Organisation de l’armée
+
+513.1
+
 i.
 
 les corps de troupe: les bataillons, les groupes, le commandement des grenadiers, les commandements des aérodromes, les escadres;
@@ -139,23 +161,6 @@ les corps de troupe: les bataillons, les groupes, le commandement des grenadiers
 j.
 
 les unités de troupe: les compagnies, les batteries, les escadrilles, les colonnes.
-
-Nouvelle teneur selon le ch. III de l’O du 24 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 3131).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2971; FF 2006 5899).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2971; FF 2006 5899).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2971; FF 2006 5899).
-Introduite par le ch. II 2 de l’O du 10 déc. 2004 (RO 2004 5257).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2971; FF 2006 5899).
-Introduite par le ch. III de l’O du 3 déc. 2004 (RO 2004 5047).
-
-513.1
-
-O de l’Ass. féd.
 
 2 Le Conseil fédéral peut, aux fins de l’instruction, subordonner les corps de troupe
 
@@ -181,6 +186,7 @@ les de recrues. Il n’y a pas d’écoles de recrues pour les services auxiliai
 
 12
 13
+14
 
 a.
 
@@ -197,34 +203,41 @@ les armes:
 10. les troupes de la logistique,
 11. les troupes sanitaires,
 12. les troupes de sécurité militaire,
-13. les troupes de défense ABC;
+13. les troupes de défense ABC14;
 
 b.
 
 les formations professionnelles:
-1. les éléments des formations des Forces aériennes,
-2. les éléments des formations de la sécurité militaire,
-3. le détachement de reconnaissance d’armée,
-4. les éléments des compagnies d’intervention en cas de catastrophe;
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 2971; FF 2006 5899).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Actuellement: les troupes de défense NBC.
 
 3
 
 513.1
+
+Organisation de l’armée
+
+1.
+2.
+3.
+4.
 c.
 
-Organisation de l'armée
+les éléments des formations des Forces aériennes,
+les éléments des formations de la sécurité militaire,
+le détachement de reconnaissance d’armée,
+les éléments des compagnies d’intervention en cas de catastrophe;
 
 les services auxiliaires:
 1. le service d’état-major général,
-2. le renseignement militaire,
+2.15 le renseignement de l’armée,
 3. la justice militaire,
 4. l’aumônerie de l’armée,
-5. ...14
+5.16 …
 6. le service territorial,
 7. le service de disponibilité.
 
@@ -268,23 +281,28 @@ mesure du possible, composés de militaires provenant de la même région.
 2 Il veille à ce que les conscrits aient des possibilités de choix suffisantes lors de leur
 
 affectation aux armes et aux services auxiliaires.
-3 Le Conseil fédéral veille à ce que les fonctions supérieures de commandement
 
+15
+
+16
+
+4
+
+Nouvelle teneur selon le ch I 6 de l'O du 4 déc. 2009 concernant l’adaptation de disp.
+légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
+Abrogé par le ch. I de l’O de l’Ass. féd. du 22 juin 2007, avec effet au 1er janv. 2008
+(RO 2007 2971; FF 2006 5899).
+
+Organisation de l’armée
+
+513.1
+
+3 Le Conseil fédéral veille à ce que les fonctions supérieures de commandement
 soient occupées par un nombre raisonnable d’officiers de milice et par des représentants de toutes les langues officielles. Parmi les commandants des corps et des
 unités de troupes ainsi que les officiers d’état-major général, la majorité des effectifs
 doit se composer en règle générale d’officiers de milice. Les états-majors des différents échelons sont des états-majors de milice sous réserve de certaines fonctions
 requérant un degré de présence particulier ou des connaissances particulières; les
 états-majors à l’échelon de l’armée sont exemptés de cette disposition.
-14
-
-4
-
-Abrogé par le ch. I de l’O de l’Ass. féd. du 22 juin 2007, avec effet au 1er janv. 2008
-(RO 2007 2971; FF 2006 5899).
-
-513.1
-
-O de l’Ass. féd.
 
 Art. 11
 
@@ -305,12 +323,12 @@ Nombres, périodicité et durée des cours de répétition
 2 Les cours de répétition ont lieu chaque année et leur durée est de 19 jours. Le
 
 Conseil fédéral fixe les exceptions.
-Art. 1315
+Art. 1317
 
 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution; il est chargé de l’application.
-Art. 13a16
+Art. 13a18
 
 Dispositions transitoires de la modification du 22 juin 2007
 
@@ -331,30 +349,31 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 3 février 1995 sur l’organisation de l’armée17 est abrogé.
-Art. 15
-
-Entrée en vigueur
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur: 1er janvier 200418
-
-15
-16
+L’arrêté fédéral du 3 février 1995 sur l’organisation de l’armée19 est abrogé.
 17
 18
+19
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 2971; FF 2006 5899).
 Introduit par le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 2971; FF 2006 5899).
 [RO 1995 5341, 1996 208 art. 1 let. c]
-ACF du 22 oct. 2003 (RO 2003 4031)
 
 5
 
 513.1
+Art. 15
+
+Organisation de l’armée
+
+Entrée en vigueur
+
+Le Conseil fédéral fixe la date de l’entrée en vigueur.
+Date de l’entrée en vigueur: 1er janvier 200420
+
+20
 
 6
 
-Organisation de l'armée
+ACF du 22 oct. 2003 (RO 2003 4031)
