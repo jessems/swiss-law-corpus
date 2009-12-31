@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122642/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -90,14 +90,15 @@ Vorbehalt des Zugrechts des Grossen Rates. [Fassung vom 23. 2. 2005]
 
 Vorlage dem Regierungsrat zuhanden des Grossen Rates.
 
-3 Im Beschluss nach Absatz 1 entscheidet das zuständige kantonale Organ über die Genehmigung des
+3 m Beschluss nach Absatz 1 entscheidet das zuständige kantonale Organ über die Genehmigung des
 
-Vertrages nach Artikel 2 und ordnet soweit erforderlich insbesondere [Einleitungssatz Fassung vom 23. 2.
-2005]
+Vertrags nach Artikel 2 und ordnet soweit erforderlich insbesondere [Einleitungssatz Fassung vom 14. 10.
+2009]
 
 a
 
-die Amtsbezirksgrenzen,
+die Grenzen der Verwaltungsregionen, Verwaltungskreise und Amtsbezirke, [Fassung vom 14. 10.
+2009]
 
 b
 
@@ -156,8 +157,8 @@ Gegenstände endgültig beschliessen.
 
 beraten und erheblich oder unerheblich erklären. Erheblich erklärte Anträge unterbreitet der Gemeinderat
 einer späteren Versammlung zum Entscheid.
-Art. 11
 
+Art. 11
 Beschlussfassung
 1. Gemeindeversammlung
 1 Die Gemeindeversammlung ist ohne Rücksicht auf die Zahl der Anwesenden beschlussfähig.
@@ -216,7 +217,6 @@ Gemeindereglement kann eine längere Frist vorschreiben.
 3 Anmeldungen, die den Vorschriften nicht entsprechen, haben den Verlust des Anspruchs für die
 
 betreffende Wahl zur Folge.
-
 Art. 18
 Bekanntmachung und Abklärung des Anspruchs
 1 Der Gemeinderat teilt die angemeldeten Minderheitsansprüche den übrigen Wählergruppen
@@ -273,6 +273,7 @@ einsetzen.
 
 amtlichen Wahlzetteln die letzten Namen, auf ausseramtlichen die letzten gedruckten Namen.
 4 Für die Bereinigung der Parteistimmen gelten die in Absatz 3 aufgeführten Grundsätze.
+
 5 Wahlzettel, welche eine Parteistimme, jedoch keinen Namen einer Kandidatin oder eines Kandidaten
 
 enthalten, sind ungültig.
@@ -329,7 +330,6 @@ Vertreterin oder Vertreter dieser Wählergruppe, auch wenn sie oder er aus ihr a
 
 bis zum Ablauf der Amtsdauer als Vertreterin oder Vertreter dieses Bezirkes, auch wenn sie oder er in
 einen anderen Bezirk ihrer Wohngemeinde umziehen.
-
 IV. Öffentlichkeit und Veröffentlichungen
 Art. 33
 Öffentlichkeit
@@ -389,6 +389,7 @@ einholen.
 3 Besondere Vorschriften bleiben vorbehalten.
 
 Art. 40
+
 2. Verfahren
 1 Genehmigungspflichtige Reglemente sind der Regierungsstatthalterin oder dem Regierungsstatthalter in
 
@@ -457,8 +458,8 @@ Vorschriften.
 Art. 46
 Änderung und Aufhebung von Vorschriften
 Gemeindevorschriften werden im gleichen Verfahren geändert oder aufgehoben wie sie erlassen werden.
-Art. 47
 
+Art. 47
 Zugang zu Erlassen
 Die nachgeführten Erlasse können bei der Gemeinde bezogen werden; sie kann dafür kostendeckende
 Gebühren erheben.
@@ -513,8 +514,8 @@ Hauptverfahren zurückziehen. Diesfalls wird die Bussenverfügung der Gemeinde r
 2 Wird der Einspruch zurückgezogen, sind die entstandenen Mehrkosten der einsprechenden Person
 
 aufzuerlegen.
-Art. 55
 
+Art. 55
 5. Vollzug
 1 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
 2 Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem
@@ -671,8 +672,8 @@ Kleinstkörperschaften
 2 Als Kleinstkörperschaften im Sinne von Absatz 1 gelten Unterabteilungen, Kirchgemeinden,
 
 Burgergemeinden und burgerliche Korporationen, Gemeindeverbände und Schwellenkorporationen, deren
-Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
 
+Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
 Rechnung einen Umsatz von weniger als 100 000 Franken aufweisen. Massgebend ist dabei je der
 Durchschnitt der drei vorangehenden Rechnungsjahre.
 Art. 65
@@ -684,9 +685,9 @@ innert welcher Frist der Bilanzfehlbetrag ausgeglichen wird.
 2 Die Frist für den Ausgleich darf acht Jahre seit der erstmaligen Bilanzierung des Fehlbetrages nicht
 
 übersteigen.
-3 Der Finanzplan ist bis zum Ausgleich des Bilanzfehlbetrages jährlich der Regierungsstatthalterin oder
+3 Der Finanzplan ist bis zum Ausgleich des Bilanzfehlbetrages jährlich dem Amt für Gemeinden und
 
-dem Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung einzureichen.
+Raumordnung mit Kopie an das Regierungsstatthalteramt einzureichen. [Fassung vom 14. 10. 2009]
 4 Als ordentlicher Jahressteuerertrag im Sinne von Artikel 74 Absatz 2 des Gemeindegesetzes gilt die
 
 Gesamtheit der Erträge und Aufwände der letzten genehmigten Jahresrechnung aus [Eingefügt am 23. 2.
@@ -728,9 +729,9 @@ auf realistischen Annahmen und Prognosen beruht.
 3 Der Finanzplan mit Sanierungsmassnahmen ist zusammen mit dem Voranschlag dem
 
 Gemeindeparlament oder den Stimmberechtigten zur Kenntnisnahme zu unterbreiten.
-4 Der Finanzplan mit Sanierungsmassnahmen ist der Regierungsstatthalterin oder dem
+4 Der Finanzplan mit Sanierungsmassnahmen ist dem Amt für Gemeinden und Raumordnung mit Kopie
 
-Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung einzureichen.
+an das Regierungsstatthalteramt einzureichen. [Fassung vom 14. 10. 2009]
 5 Die Justiz-, Gemeinde- und Kirchendirektion regelt die Darstellung der Sanierungsmassnahmen.
 
 [Eingefügt am 23. 2. 2005]
@@ -747,11 +748,12 @@ Beschluss
 
 Gemeindesteuern bzw. der Kirchensteuern sind gemeinsam zu beschliessen.
 2 Der Voranschlag wird vor Beginn des Rechnungsjahres beschlossen.
-3 Ist dies ausnahmsweise nicht möglich, informiert der Gemeinderat die Regierungsstatthalterin oder den
+3 Ist dies ausnahmsweise nicht möglich, informiert der Gemeinderat das Amt für Gemeinden und
 
-Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung über das weitere Vorgehen.
+Raumordnung mit Kopie an das Regierungsstatthalteramt über das weitere Vorgehen. [Fassung vom 14.
+10. 2009]
+
 Art. 69
-
 Zeitliche Bindung
 1 Die im Voranschlag beschlossenen Ausgaben erfolgen im betreffenden Jahr.
 2 Im Finanzhaushaltsjahr nicht verwendete Voranschlagskredite verfallen.
@@ -818,7 +820,6 @@ die Aufteilung aufgrund der Baukostenabrechnung oder nach umbautem Raum erfolgt 
 nachweisbar ist.
 
 Art. 76
-
 Passiven
 Die Passiven werden gebildet aus
 a
@@ -893,8 +894,8 @@ e
 Wiederbeschaffungswerte und Einlagen in die Spezialfinanzierung Abwasser.
 
 2.5 Bewertungsgrundsätze und Abschreibungen
-Art. 81
 
+Art. 81
 Finanzvermögen
 1 Das Finanzvermögen wird zu seinem Beschaffungs- oder Herstellungswert bilanziert.
 2 Es ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
@@ -959,6 +960,7 @@ zum Buchwert zu erfolgen, falls die Gemeinde diese Trägerschaft errichtet oder 
 deshalb aufgewertet wird, muss im Rahmen der Aufwertung eine Rückstellung in Form einer
 Spezialfinanzierung «Übertragung Verwaltungsvermögen» gebildet werden. Diese Spezialfinanzierung ist
 nicht zu verzinsen.
+
 3 Die Einlage in diese Spezialfinanzierung muss bei der Übertragung des Verwaltungsvermögens
 
 erfolgen, um die Aufwertung zu neutralisieren.
@@ -1029,8 +1031,8 @@ kostendeckenden Preisen am Markt angeboten werden.
 Art. 91
 Mehrwertsteuer
 Unterliegen von den Gemeinden vereinnahmte Entgelte der Mehrwertsteuer, ist diese zusätzlich zu den
-erhobenen Gebühren, Beiträgen oder sonstigen Abgaben geschuldet, soweit die Gemeinden keine eigene
 
+erhobenen Gebühren, Beiträgen oder sonstigen Abgaben geschuldet, soweit die Gemeinden keine eigene
 Regelung treffen.
 2.8 Zweckbestimmte Zuwendungen Dritter (verwaltete unselbständige Stiftungen)
 Art. 92
@@ -1194,6 +1196,7 @@ Gebundene Ausgaben
 
 Modalitäten kein Entscheidungsspielraum besteht.
 2 Der Gemeinderat beschliesst gebundene Ausgaben.
+
 3 Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel 34 zu veröffentlichen,
 
 wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
@@ -1432,112 +1435,9 @@ Sonderprüfung
 Gemeinderates bei ausserordentlichen Schwierigkeiten besondere Sachverständige beiziehen.
 2 Die Rechnungsprüfungsorgane bleiben in jedem Fall für die Rechnungsprüfung verantwortlich.
 
-IX. Archivierung
-Art. 128
-Begriff
-Gemeindearchive sind Einrichtungen zur Aufbewahrung der aus der Gemeindeverwaltung
-hervorgegangenen Dokumente, welche für die Verwaltung oder die wissenschaftliche Forschung von
-Bedeutung sind.
-Art. 129
-Pflicht zur Anlage eines Archivs
-1 Jede Gemeinde führt ein Archiv.
-
-2 Es können gemeinsame Archivräume verwendet werden. Das Archivgut ist nach Gemeinden getrennt
-
-aufzubewahren.
-3 Öffentlich-rechtliche und privatrechtliche Organisationen, die für eine Gemeinde dauernd eine öffentliche
-
-Aufgabe erfüllen, führen in diesem Umfang ein Archiv.
-4 Organisationen nach Absatz 3 können ihre Dokumente durch die Gemeinde archivieren lassen, für die
-
-sie tätig sind. Sie bleiben für die Archivierung verantwortlich.
-Art. 130
-Archivgut
-1 Im Gemeindearchiv sind Dokumente aufzubewahren, die seit der Entstehung der in der Gemeinde
-
-gelegenen Ortschaften entstanden und von Bedeutung sind.
-2 Das Archivgut gliedert sich in folgende Abteilungen:
-
-a
-
-Abteilung I (Archivgut aus der Zeit bis 1900; historische Abteilung) [Fassung vom 25. 10. 2000]
-
-b
-
-Abteilung II (Archivgut aus der Zeit nach 1900 bis zur Einführung des aktuellen Registratur- und
-Archivplanes) [Fassung vom 25. 10. 2000]
-
-c
-
-Abteilung III (Archivgut seit der Einführung des aktuellen Registratur- und Archivplanes).
-
-3 Für jede neue Registratur ist eine weitere Abteilung zu eröffnen.
-4 Das Amt für Gemeinden und Raumordnung bezeichnet in einer Weisung im Einzelnen das im
-
-Gemeindearchiv aufzubewahrende Archivgut.
-Art. 131
-Archivierungsform
-1 Dokumente, die mehr als zehn Jahre aufbewahrt werden, sind in archivfähiger Form auf Papier
-
-(Original) zu archivieren.
-2 Die übrigen Dokumente können als Aufzeichnungen auf Bild- oder Datenträgern aufbewahrt werden,
-
-wenn die Aufzeichnungen mit den Originaldokumenten übereinstimmen und jederzeit lesbar gemacht
-werden können.
-Art. 132
-Archivraum
-1 Der Archivraum muss so beschaffen sein, dass das Archivgut vor unerlaubter Entfernung, vermeidbaren
-
-Schäden und unberechtigter Einsichtnahme geschützt ist.
-2 Das Amt für Gemeinden und Raumordnung erlässt in Absprache mit dem Staatsarchiv die erforderlichen
-
-Weisungen über die Beschaffenheit der Archivräume.
-Art. 133
-Anordnung, Kennzeichnung
-Das Archivgut ist gut zugänglich und übersichtlich anzuordnen und zweckmässig zu kennzeichnen.
-Art. 134
-Archivverzeichnis
-Über das Archivgut ist ein Verzeichnis anzulegen und ständig nachzuführen. Der nachgeführte
-Registratur- und Archivplan kann als Verzeichnis dienen.
-Art. 135
-Archivbenützung
-1 Einsicht in das Gemeindearchiv wird gemäss der Informations- und Datenschutzgesetzgebung gewährt.
-2 Über Einsichtsgesuche entscheidet der Gemeindeschreiber oder die Gemeindeschreiberin, sofern nicht
-
-ein Gemeindeerlass eine andere Stelle als zuständig erklärt.
-3 Falls Dokumente auf Bild-, Ton- und Datenträgern aufbewahrt werden, stellt die Gemeinde die
-
-erforderlichen Wiedergabemittel bereit.
-4 Das Kopieren und die Herausgabe von Archivgut können verweigert werden, wenn die Gefahr einer
-
-Beschädigung besteht.
-Art. 136
-Aufbewahrungsfristen
-1 Das Amt für Gemeinden und Raumordnung legt in einer Weisung für die einzelnen Dokumente fest,
-
-a
-
-wie lange sie aufzubewahren und
-
-b
-
-ob und wann sie zu vernichten sind.
-
-2 Besondere Vorschriften über Fristen zur Aufbewahrung bleiben vorbehalten.
-
-Art. 137
-Staatsarchiv
-Das Staatsarchiv überwacht die historische Abteilung des Gemeindearchivs. Es kann im Einvernehmen
-mit dem Amt für Gemeinden und Raumordnung Weisungen erlassen.
-Art. 138
-Berichtigung und Vernichtungsanspruch
-1 Werden Dokumente nur noch zu historischen Zwecken aufbewahrt, erfolgt eine Berichtigung einzig
-
-durch Vermerken des strittigen oder unrichtigen Charakters.
-2 Einem Gesuch um Vernichtung solcher Dokumente kann auch dadurch entsprochen werden, dass sie
-
-zu Lebzeiten des Betroffenen für Stellen der Gemeinde und für Dritte unzugänglich gemacht
-(beispielsweise versiegelt) werden.
+IX. ... [Titel aufgehoben am 4. 11. 2009]
+Art. 128 bis 138
+... [Aufgehoben am 4. 11. 2009]
 X. Kantonale Aufsicht
 Art. 139
 Allgemeine Aufsicht
@@ -1558,8 +1458,8 @@ Art. 141
 Kontrollbesuche
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter besucht bei Bedarf, mindestens aber alle vier
 
-Jahre die Gemeinden seines Amtsbezirkes und prüft ihre Verwaltung auf ihre recht- und ordnungsmässige
-Führung.
+Jahre die Gemeinden ihres bzw. seines Verwaltungskreises [Fassung vom 14. 10. 2009] und prüft ihre
+Verwaltung auf ihre recht- und ordnungsmässige Führung.
 2 Sie oder er kann für Besuche kantonale Fachstellen beiziehen.
 3 Sie oder er erstattet der Justiz-, Gemeinde- und Kirchendirektion schriftlich Bericht über den Besuch.
 
@@ -1572,7 +1472,6 @@ sind.
 2 Das Amt für Gemeinden und Raumordnung kann jederzeit alle erforderlichen Unterlagen verlangen und
 
 die Gemeinden zu Kontrollzwecken besuchen.
-
 Art. 143
 Passation der Jahresrechnung
 1 Die Gemeinden reichen die beschlossene Jahresrechnung vor Ende Juli in gebundener oder gehefteter
@@ -1609,10 +1508,11 @@ Stimmberechtigten auf, sorgt die Gemeinde unverzüglich für die öffentliche Be
 Entscheides.
 XI. Gemeindeverbindungen
 Art. 145
-Verbände von Gemeinden aus mehreren Amtsbezirken
-Gehören einem Verband Gemeinden aus mehreren Amtsbezirken an, bestimmt die zuständige kantonale
-Stelle bei der Genehmigung des Organisationsreglementes das für den Verband zuständige
-Regierungsstatthalteramt.
+Verbände von Gemeinden aus mehreren Verwaltungskreisen [Fassung vom 14. 10. 2009]
+
+Gehören einem Verband Gemeinden aus mehreren Verwaltungskreisen [Fassung vom 14. 10. 2009] an,
+bestimmt die zuständige kantonale Stelle bei der Genehmigung des Organisationsreglementes das für den
+Verband zuständige Regierungsstatthalteramt.
 Art. 146
 Verbindungen von Gemeinden aus mehreren Kantonen
 1 Die Bildung von oder der Beitritt zu öffentlich-rechtlichen Körperschaften und Anstalten, denen neben
@@ -1645,7 +1545,6 @@ Gemeindeverbindung ersichtlich sein.
 Nachbarkantonen die Stellung interkantonaler Gemeindeverbindungen zu regeln.
 XII. Übergangs- und Schlussbestimmungen
 Art. 147
-
 Rechnungsprüfung
 1 Rechnungsprüfungsorgane, die bei Inkrafttreten dieser Verordnung im Amt sind, können ihre Amtsdauer
 
@@ -1676,8 +1575,9 @@ Folgende Erlasse werden geändert:
 1. Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der Schweizer (VNA)
 [BSG 122.161]
 
-2. Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [BSG
-122.21]
+2. Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer
+[Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG
+122.201]
 
 3. Volksschulverordnung (VSV) vom 4. August 1993 [Aufgehoben durch Volksschulverordnung
 vom 28. 5. 2008, BSG 432.211.1]
@@ -1710,7 +1610,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 16.12.1998 V
 BAG 99–7, in Kraft am 1. 1. 1999
-
 Änderungen
 25.10.2000 V
 über die Denkmalpflege, BAG 00–113 (Art. 43), in Kraft am 1. 1. 2001
@@ -1726,3 +1625,7 @@ Anwendung für die Ablage der Jahresrechnung 2006.
 BAG 06–51, in Kraft am 1. 1. 2007
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
+4.11.2009 V
+über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010

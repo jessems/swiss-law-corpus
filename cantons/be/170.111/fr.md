@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122642/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -95,11 +95,12 @@ affaires ecclésiastiques soumet le projet au Conseil-exécutif à l'intention d
 de l'article 2 et règle en particulier, si nécessaire, [Teneur du 23. 2. 2005]
 a
 
-le tracé des limites de district,
+le tracé des limites des régions administratives, des arrondissements administratifs et des
+districts, [Teneur du 14. 10. 2009]
 
 b
 
-la mise à jour des uvres cadastrales et la tenue du registre foncier, et
+la mise à jour des œuvres cadastrales et la tenue du registre foncier, et
 
 c
 
@@ -686,8 +687,8 @@ d'amortissement du découvert du bilan.
 au bilan.
 3 Aussi longtemps que le découvert du bilan n'est pas amorti, le plan financier doit être remis chaque
 
-année au préfet ou à la préfète à l'intention de l'Office des affaires communales et de l'organisation du
-territoire.
+année à l’Office des affaires communales et de l’organisation du territoire avec copie au préfet ou à la
+préfète [Teneur du 14. 10. 2009] .
 4 Le revenu annuel ordinaire des impôts au sens de l'article 74, alinéa 2 LCo [RSB 170.11] est composé
 
 de la totalité des revenus et des charges du dernier compte annuel approuvé provenant [Alinéa 4 introduit
@@ -729,9 +730,9 @@ se fonde sur des postulats et prévisions réalistes.
 3 Le plan financier assorti de mesures d'assainissement doit être porté à la connaissance du parlement
 
 communal ou du corps électoral en même temps que le budget.
-4 Le plan financier assorti de mesures d'assainissement doit être remis au préfet ou à la préfète à
+4 Le plan financier assorti de mesures d'assainissement doit être remis à l’Office des affaires communales
 
-l'intention de l'Office des affaires communales et de l'organisation du territoire.
+et de l’organisation du territoire avec copie au préfet ou à la préfète [Teneur du 14. 10. 2009] .
 5 La Direction de la justice, des affaires communales et des affaires ecclésiastiques édicte des
 
 prescriptions sur la présentation des mesures d'assainissement. [Introduit le 23. 2. 2005]
@@ -748,10 +749,10 @@ Arrêté
 
 2. 2005] ou de l'impôt paroissial sont arrêtés en même temps.
 2 Le budget est arrêté avant le début de l'exercice qu'il concerne.
-3 Si ce n'est exceptionnellement pas possible, le conseil communal informe le préfet ou la préfète, à
+3 Si ce n’est exceptionnellement pas possible, le conseil communal informe l’Office des affaires
 
-l'intention de l'Office des affaires communales et de l'organisation du territoire, de la procédure qu'il entend
-suivre.
+communales et de l’organisation du territoire de la procédure qu’il entend suivre et remet une copie de
+cette information au préfet ou à la préfète. [Teneur du 14. 10. 2009]
 Art. 69
 Spécialité temporelle
 1 Les dépenses décidées dans le cadre du budget sont celles de l'année budgétaire.
@@ -1452,118 +1453,10 @@ s'adjoindre des personnes expérimentées dans les limites des compétences fina
 communal.
 2 L'organe de vérification des comptes reste dans tous les cas responsable de la révision.
 
-IX. Archives
-Art. 128
-Définition
-Les archives communales sont des services destinés à la conservation des documents provenant de
-l'administration communale et qui revêtent un caractère important pour l'administration ou la recherche
-scientifique.
-Art. 129
-Obligation d'organiser un service d'archives communales
-1 Chaque commune organise un service d'archives.
-2 Des locaux d'archives peuvent être utilisés en commun. Les documents y seront conservés séparément
-
-pour chaque commune.
-3 Les organisations de droit public et de droit privé qui accomplissent durablement une tâche publique
-
-pour une commune se dotent à cet égard d'un service d'archives.
-4 Les organisations au sens du 3e alinéa peuvent faire archiver leurs documents par la commune pour
-
-laquelle elles travaillent. Elles restent responsables de l'archivage.
-Art. 130
-Pièces d'archives
-1 Les documents importants qui ont été produits depuis l'origine dans les différentes localités de la
-
-commune doivent être conservés aux archives.
-2 Les archives sont subdivisées comme suit en sections:
-
-a
-
-section I (pièces antérieures à 1900; section historique), [Teneur du 25. 10. 2000]
-
-b
-
-section II (pièces postérieures à 1900 et antérieures à l'introduction du système actuel
-d'enregistrement et d'archivage), [Teneur du 25. 10. 2000]
-
-c
-
-section III (pièces postérieures à l'introduction du système actuel d'enregistrement et
-d'archivage).
-
-3 Une nouvelle section doit être ouverte à chaque changement du système d'enregistrement.
-4 L'Office des affaires communales et de l'organisation du territoire édicte des instructions détaillées sur
-
-les pièces devant être conservées aux archives communales.
-Art. 131
-Forme de l'archivage
-1 Les documents à conserver pendant plus de dix ans doivent être sur papier archivable (originaux).
-2 Les autres documents peuvent être conservés sous forme d'enregistrements sur des supports d'images
-
-ou de données, pourvu que les enregistrements correspondent aux documents originaux et puissent être
-
-rendus lisibles en tout temps.
-Art. 132
-Local des archives
-1 Le local des archives doit être aménagé de façon à ce que les pièces d'archives ne puissent ni être
-
-volées ou empruntées illicitement, ni subir des dommages évitables, ni être consultées par des personnes
-non autorisées.
-2 L'Office des affaires communales et de l'organisation du territoire édicte les instructions nécessaires sur
-
-l'aménagement des locaux d'archivage d'entente avec les Archives de l'Etat.
-Art. 133
-Classement, désignation des matières
-Les pièces d'archives doivent être classées clairement de sorte qu'elles soient facilement accessibles;
-elles seront pourvues d'indications appropriées.
-Art. 134
-Répertoire des archives
-Un répertoire est dressé et tenu à jour pour l'ensemble des pièces d'archives. Le système
-d'enregistrement et d'archivage actualisé peut servir de répertoire.
-Art. 135
-Utilisation des archives
-1 La consultation des archives communales est régie par les législations sur l'information du public et sur
-
-la protection des données.
-2 Le secrétaire communal ou la secrétaire communale statue sur les demandes de consultation, à moins
-
-qu'un acte législatif communal ne prévoie la compétence d'un autre service.
-3 Si des documents sont conservés sur des supports d'images, de sons ou de données, la commune met
-
-à disposition les moyens techniques propres à les reproduire.
-4 La copie et le prêt de pièces d'archives peuvent être refusés si ces dernières risquent d'être
-
-endommagées.
-Art. 136
-Délais de conservation
-1 L'Office des affaires communales et de l'organisation du territoire fixe dans des instructions, pour
-
-chaque catégorie de documents,
-a
-
-les délais de conservation et
-
-b
-
-les conditions auxquelles intervient une destruction et la date de cette dernière.
-
-2 Les dispositions particulières relatives aux délais de conservation sont réservées.
-
-Art. 137
-Archives de l'Etat
-Les Archives de l'Etat surveillent la section historique des archives communales. Elles peuvent édicter des
-instructions d'entente avec l'Office des affaires communales et de l'organisation du territoire.
-Art. 138
-Correction et droit à la destruction d'un document
-1 Les documents qui ne sont conservés que pour des motifs historiques ne peuvent être corrigés que par
-
-l'adjonction d'une remarque constatant leur caractère contesté ou incorrect.
-2 Il est également possible de répondre à une demande de destruction de tels documents en empêchant
-
-leur consultation par des services communaux ou les tiers aussi longtemps que les personnes concernées
-sont en vie (par exemple en scellant les documents).
+IX. ... [Abrogé le 4. 11. 2009]
+Art. 128 à 138
+... [Abrogés le 4. 11. 2009]
 X. Surveillance cantonale
-
 Art. 139
 Surveillance générale
 1 La surveillance des communes incombe au préfet ou à la préfète, à moins que des dispositions
@@ -1582,8 +1475,8 @@ Art. 141
 Visites de contrôle
 1 Le préfet ou la préfète se rend aussi souvent que nécessaire, mais au moins tous les quatre ans, dans
 
-les communes de son district pour se rendre compte si elles sont administrées régulièrement et
-conformément au droit.
+les communes de son arrondissement administratif [Teneur du 14. 10. 2009] pour se rendre compte si elles
+sont administrées régulièrement et conformément au droit.
 2 Il ou elle peut faire appel à des services cantonaux pour les visites.
 3 Il ou elle rapporte par écrit à la Direction de la justice, des affaires communales et des affaires
 
@@ -1628,13 +1521,13 @@ Art. 144
 Information en cas d'annulation d'une élection ou d'un arrêté
 Si le préfet ou la préfète annule une élection ou un arrêté du corps électoral, la commune veille à la
 publication immédiate de la décision préfectorale.
-
 XI. Groupements de communes
 Art. 145
-Syndicats comprenant des communes de plusieurs districts
-Lorsqu'un syndicat comprend des communes appartenant à plusieurs districts, le service cantonal
-compétent désigne la préfecture compétente à l'égard du syndicat lors de l'approbation du règlement
-d'organisation.
+Syndicats comprenant des communes de plusieurs arrondissements administratifs [Teneur du 14. 10. 2009]
+Lorsqu'un syndicat comprend des communes appartenant à plusieurs arrondissements administratifs
+[Teneur du 14. 10. 2009] , le service cantonal compétent désigne la préfecture compétente à l'égard du
+
+syndicat lors de l'approbation du règlement d'organisation.
 Art. 146
 Syndicats comprenant des communes de plusieurs cantons
 1 La création de collectivités ou d'établissements de droit public dont font partie des communes non
@@ -1673,6 +1566,7 @@ Vérification des comptes
 
 ordonnance peuvent achever leur mandat même s'ils ne satisfont pas aux conditions prévues aux articles
 123 et 124.
+
 2 La responsabilité des organes de vérification des comptes au bénéfice d'une dérogation au sens du 1er
 
 alinéa est régie par la loi du 20 mai 1973 sur les communes [RSB 170.11].
@@ -1694,12 +1588,12 @@ A partir de 2002, toutes les communes appliquent le Nouveau modèle de compte (N
 Art. 150
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Ordonnance du 18 juin 1986 sur l'établissement et le séjour des Suisses (OES) [RSB
 122.161]
 
-2. Ordonnance du 19 juillet 1972 concernant le séjour et l'établissement des étrangers [RSB
-122.21]
+2. Ordonnance du 19 juillet 1972 concernant le séjour et l'établissement des étrangers
+[Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
+les étrangers (OiLFAE); RSB 122.201]
 
 3. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée par O du 28. 5. 2008 sur
 l'école obligatoire (OEO); RSB 432.211.1]
@@ -1734,6 +1628,7 @@ Appendice
 ROB 99–7; en vigueur dès le 1. 1. 1999
 Modifications
 25.10.2000 O
+
 ROB 00–113 (art. 43); O sur la protection du patrimoine; en vigueur dès le 1. 1. 2001
 25.6.2003 O
 ROB 03–70; en vigueur dès le 1. 9. 2003
@@ -1748,3 +1643,8 @@ ROB 06–51; en vigueur dès le 1. 1. 2007
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
+4.11.2009 O
+ROB 09–137 (art. 33); O sur l’archivage (OArch); en vigueur dès le 1. 1. 2010
