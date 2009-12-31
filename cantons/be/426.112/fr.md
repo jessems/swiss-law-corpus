@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117350/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
 format: "pdf"
 ---
@@ -22,9 +22,10 @@ arrête:
 1. Généralités
 Art. 1
 But et objet
-1 La présente ordonnance vise à la conservation des terrains secs et des zones humides au sens des
+1 La présente ordonnance vise à la conservation et à la promotion des terrains secs et des zones
 
-articles 22ss de la loi sur la protection de la nature [RSB 426.11].
+humides au sens des articles 22 ss de la loi sur la protection de la nature ainsi que des biotopes locaux
+dans les sites marécageux d’une beauté particulière et d’importance nationale. [Teneur du 16. 9. 2009]
 2 Elle règle l'établissement des inventaires et le versement des contributions d'exploitation.
 
 Art. 2
@@ -61,20 +62,40 @@ Art. 4
 1 Les contributions selon la présente ordonnance indemnisent les prestations écologiques particulières
 
 des exploitants et exploitantes en vue de maintenir la qualité biologique des terrains secs et des zones
-humides.
-2 Ces contributions sont versées en sus des contributions écologiques selon les articles 40ss de
+humides ainsi que des zones tampons nécessaires à leur conservation [Teneur du 16. 9. 2009] .
+2 Sur la surface agricole utile (SAU) conformément à l’article 14 de l’ordonnance fédérale du 7 décembre
 
-l'ordonnance fédérale du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (ordonnance
-sur les paiements directs, OPD) [RS 910.13]. Les exploitants et exploitantes qui sont exclus des paiements
-directs selon l'OPD reçoivent une contribution de base particulière.
-3 Les contributions selon les articles 8 ss comprennent le montant des aides financières versées par la
+1998 sur la terminologie agricole et la reconnaissance des formes d’exploitation (ordonnance sur la
+terminologie agricole, OTerm) [RS 910.91], ces contributions sont versées en sus des contributions
+écologiques au sens des articles 40 ss de l’ordonnance fédérale du 7 décembre 1998 sur les paiements
+directs versés dans l’agriculture (ordonnance sur les paiements directs, OPD) [RS 910.13]. [Teneur du 16.
+9. 2009]
+3 Sur la SAU, sont cependant comprises dans les contributions au sens des articles 8 ss: [Teneur du 16. 9.
 
-Confédération pour soutenir la qualité biologique particulière, selon l’ordonnance fédérale du 4 avril 2001
-sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique
-dans l’agriculture (ordonnance sur la qualité écologique; OQE) [RS 910.14], ainsi que le montant versé
+2009]
 
-pour protéger la faune et la flore indigènes, selon la loi fédérale du 1er juillet 1966 sur la protection de la
-nature et du paysage (LPN) [RS 451]. [Teneur du 12. 3. 2008]
+a
+
+la part de l’aide financière de la Confédération aux contributions pour la qualité biologique
+conformément à l’article 7 de l’ordonnance fédérale du 4 avril 2001 sur la promotion régionale de
+la qualité et de la mise en réseau des surfaces de compensation écologique dans l’agriculture
+(ordonnance sur la qualité écologique; OQE) [RS 910.14],
+
+b
+
+les contributions d’entretien conformément aux conventions-programmes passées avec la
+Confédération dans le domaine de la nature et de l’agriculture.
+
+4 S’agissant des surfaces utilisées à des fins agricoles dans la région d’estivage conformément à
+
+l’ordonnance fédérale du 7 décembre 1998 sur le cadastre de la production agricole et la délimitation de
+zones (ordonnance sur les zones agricoles) [RS 912.1], les contributions d’entretien conformément aux
+conventions-programmes passées avec la Confédération dans le domaine de la nature et de l’agriculture
+sont comprises dans les contributions au sens des articles 8 ss. [Introduit le 16. 9. 2009]
+5 Toutes les contributions au sens de la présente ordonnance sont versées aux exploitants et exploitantes
+
+par l’intermédiaire de la banque électronique de données agricoles de l’Office de l’agriculture et de la
+nature. [Introduit le 16. 9. 2009]
 Art. 5
 3. Contributions uniques
 Des mesures visant à réduire un embroussaillement excessif peuvent être soutenues par le versement de
@@ -84,9 +105,9 @@ cent du terrain sec ou de la zone humide.
 2. Inventaires
 Art. 6
 Inventaire des terrains secs
-1 Dans l'inventaire cantonal des terrains secs, il y a lieu de porter les surfaces caractérisées par les
+1 Dans l’inventaire des terrains secs, il y a lieu de porter les surfaces caractérisées par les associations
 
-associations végétales suivantes:
+végétales suivantes: [Teneur du 16. 9. 2009]
 a
 
 pelouse mi-xérophyte à brome (mesobromion),
@@ -109,19 +130,33 @@ pelouse à nard riche en espèces (nardion),
 
 f
 
-pelouse à agrostis et à fétuque riche en espèces (agrostio-festucetum).
+pelouse sèche semi-rudérale (agropyrion intermedii), [Teneur du 16. 9. 2009]
 
-2 Les surfaces fauchées et les pâturages d'une surface de moins de dix ares, ainsi que les pâturages
+g
 
-d'estivage d'une surface de moins de 100 ares, ne sont pas inventoriés.
-3 Ne sont prises en compte dans l'inventaire que les surfaces situées jusqu'à 1800 mètres d'altitude. Les
+pelouse à fétuque bigarrée (festucion variae), [Introduite le 16. 9. 2009]
 
-prairies sauvages sont aussi prises en compte, même si elles se situent à une altitude plus élevée.
+h
+
+prairie ou pâturage gras et sec, riche en espèces (arrhenatheretalia elatioris), [Introduite le 16. 9.
+2009]
+
+i
+
+ourlet séchard (origanietalia). [Introduite le 16. 9. 2009]
+
+2 Les surfaces fauchées et les pâturages d’une surface de moins de 10 ares ainsi que les pâturages
+
+d’estivage d’une surface de moins de 100 ares ne sont pas inventoriés. S’agissant des biotopes
+d’importance locale, les surfaces fauchées de moins de 5 ares et les pâturages de moins de 20 ares ne
+sont pas inventoriés. [Teneur du 16. 9. 2009]
+3 ... [Abrogé le 16. 9. 2009]
+
 Art. 7
 Inventaire des zones humides
-1 Dans l'inventaire cantonal des zones humides, il y a lieu de porter les surfaces caractérisées par les
+1 Dans l’inventaire des zones humides, il y a lieu de porter les surfaces caractérisées par les associations
 
-associations végétales suivantes:
+végétales suivantes: [Teneur du 16. 9. 2009]
 a
 
 roselière lacustre (phragmition),
@@ -152,113 +187,76 @@ pré marécageux à reine des prés (filipendulion),
 
 h
 
-prairie de molinia bleue (molinion coeruleae).
+prairie de molinia bleue (molinion coeruleae),
 
-2 Les surfaces fauchées de moins de 10 ares et les pâturages d'une surface de moins de 20 ares ne sont
+i
 
-pas inventoriés.
+marais intermédiaires et de transition (scheuchzerietalia). [Introduite le 16. 9. 2009]
+
+2 Les surfaces fauchées de moins de 10 ares et les pâturages d’une surface de moins de 20 ares ne sont
+
+pas inventoriés. S’agissant des biotopes d’importance locale, les surfaces fauchées de moins de 5 ares et
+les pâturages de moins de 20 ares ne sont pas inventoriés. [Teneur du 16. 9. 2009]
 3. Contributions ordinaires
 Art. 8
 Composition
 1 La contribution d'exploitation ordinaire pour terrains secs et zones humides se compose de la
 
 contribution de base et des suppléments.
-2 Les suppléments pour terrains secs sont versés en cas de
+2 Les suppléments sont versés en cas de [Alinéa 2 selon teneur du 16. 9. 2009]
 
 a
 
-diversité structurelle (dans les pâturages, sauf lorsqu'ils sont situés dans la zone d'estivage),
+diversité structurelle dans les pâturages et les pâturages boisés exploités de manière extensive,
 
 b
 
-variété d'espèces particulière (dans les prairies et les pâturages),
+variété d’espèces particulière dans les surfaces de fauche et les pâturages,
 
 c
 
-difficultés de fauchage (dans les prairies),
+difficultés de fauchage dans les surfaces de fauche,
 
 d
 
-transport du foin rendu plus difficile (dans les prairies).
+transport du foin rendu plus difficile depuis les prairies sauvages,
 
-3 Les suppléments pour zones humides sont versés en cas de
+e
 
-a
+supplément pour travail manuel sur les surfaces de fauche,
 
-variété d'espèces particulière (dans les surfaces de fauche et les pâturages),
+f
 
-b
+coupes d’entretien avec transport du produit de la fauche depuis les surfaces de pâturages SAU.
 
-difficultés d'exploitation (dans les surfaces de fauche),
-
-c
-
-coupes d'entretien avec transport du produit de la fauche (dans les pâturages).
+3 ... [Abrogé le 16. 9. 2009]
 
 Art. 9
 Contribution de base
-1 Pour les personnes ayant droit à des paiements directs selon l'OPD, la contribution de base par hectare
+1 La contribution de base par hectare est dans tous les cas de [Teneur du 16. 9. 2009]
 
-est de
-fr.
-a
+CHF
+a [Teneur du 16. 9. 2009]
 
-pour les surfaces fauchées (sans 1000.–
-prés marécageux à populage)
+pour les surfaces fauchées
 
-b
+1 200.–
 
-pour les pâturages (sans
-pâturages marécageux à
-populage)
+b [Teneur du 16. 9. 2009]
 
-400.–
+pour les pâturages
+
+500.–
 
 c
 
-pour les prés marécageux à
-populage
-
-700.–
+... [Abrogée le 16. 9. 2009 ]
 
 d
 
-pour les pâturages marécageux
-à populage
+... [Abrogée le 16. 9. 2009 ]
 
-200.–
-
-2 Pour les personnes n'ayant pas droit à des paiements directs selon l'OPD, la contribution de base par
-
-hectare est de
-fr.
-a
-
-pour les surfaces fauchées (sans 1200.–
-prés marécageux à populage)
-
-b
-
-pour les pâturages (sans
-pâturages marécageux à
-populage)
-
-400.–
-
-c
-
-pour les prés marécageux à
-populage
-
-900.–
-
-d
-
-pour les pâturages marécageux
-à populage
-
-200.–
-
+2 ... [Abrogé le 16. 9. 2009]
 3 Pour les zones humides (surfaces de fauche et pâturages) avec drainages modérés, la contribution de
 
 base est réduite de 150 francs par hectare. Est considéré comme drainage modéré l'entretien des fossés
@@ -274,8 +272,8 @@ Supplément pour diversité structurelle
 
 d'arbrisseaux, d'arbustes, de bois mort, d'amoncellements de pierres ou d'autres éléments structurels
 importants.
-Art. 11
 
+Art. 11
 Supplément pour variété d'espèces particulière
 Pour les terrains secs et les zones humides à variété d'espèces particulière, un supplément de 300 francs
 au maximum par hectare peut être versé pour la conservation et la promotion d'espèces rares ou
@@ -320,10 +318,7 @@ est de 500 francs par hectare de pâturages.
 
 contributions.
 Art. 16
-Déduction pour végétation étrangère
-En cas de présence, sur un terrain sec ou dans une zone humide, de végétation qui ne peut pas être
-assignée aux associations végétales listées dans les articles 6 et 7, la surface donnant droit à des
-contributions est réduite de manière proportionnelle.
+... [Abrogé le 16. 9. 2009]
 Art. 17
 Exécution
 1 L'IPN établit les inventaires cantonaux des terrains secs et des zones humides.
@@ -337,8 +332,8 @@ d'exploitation ne sont pas respectées.
 
 des experts ou à des organismes spécialisés appropriés.
 4. Dispositions transitoires et dispositions finales
-
 Art. 18
+
 Année de subventionnement 2001
 1 Les exploitants et exploitantes qui ont déjà passé un contrat d'exploitation avant l'entrée en vigueur de la
 
@@ -367,3 +362,8 @@ vigueur dès le 1. 10. 2003
 12.3.2008 O
 ROB 08–39 (II.); O sur la préservation des bases naturelles de la vie et des paysages (OPBNP); en
 vigueur dès le 1. 6. 2008
+16.9.2009 O
+ROB 09–105; en vigueur dès le 1. 1. 2009 et le 1. 1. 2010
+1. La présente modification entre en vigueur le 1er janvier 2010, sous réserve du chiffre 2.
+2. L’article 1, alinéa 1, l’article 4, alinéa 1, l’article 6, alinéas 2 et 3, l’article 7 ainsi que l’article 9,
+alinéas 1 et 2 entrent en vigueur rétroactivement au 1er janvier 2009.

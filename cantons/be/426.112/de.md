@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117350/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
 format: "pdf"
 ---
@@ -62,19 +62,39 @@ Art. 4
 
 Bewirtschafterinnen und Bewirtschafter für den Erhalt der biologischen Qualität der Trockenstandorte und
 Feuchtgebiete und der zu deren Erhalt notwendigen Pufferzonen [Fassung vom 16. 9. 2009] abgegolten.
-2 Diese Beiträge werden zusätzlich zu den Ökobeiträgen nach den Artikeln 40 ff. der eidgenössischen
+2 Auf der Landwirtschaftlichen Nutzfläche (LN) gemäss Artikel 14 der eidgenössischen Verordnung vom
 
-Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft
-(Direktzahlungsverordnung, DZV [SR 910.13]) ausgerichtet. Gemäss DZV nicht beitragsberechtigte
-Bewirtschaftende erhalten einen besonderen Grundbeitrag.
-3 In den Beiträgen nach den Artikeln 8 ff. enthalten sind der Betrag der vom Bund ausgerichteten
+7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
+(Landwirtschaftliche Begriffsverordnung, LBV [SR 910.91]) werden diese Beiträge zusätzlich zu den
+Ökobeiträgen nach den Artikeln 40 ff. der eidgenössischen Verordnung vom 7. Dezember 1998 über die
+Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV [SR 910.13]) ausgerichtet.
+[Fassung vom 16. 9. 2009]
+3 Auf der LN sind in den Beiträgen nach den Artikeln 8 ff. jedoch enthalten: [Absatz 3 Fassung vom 16. 9.
 
-Finanzhilfen zur Unterstützung der besonderen biologischen Qualität nach der eidgenössischen
-Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von
-ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung; ÖQV [SR 910.14]) sowie
+2009]
 
-der Betrag für den Schutz der einheimischen Tier- und Pflanzenwelt nach dem Bundesgesetz vom 1. Juli
-1966 über den Natur- und Heimatschutz (NHG [SR 451]). [Fassung vom 12. 3. 2008]
+a
+
+der Finanzhilfeanteil des Bundes an den Beiträgen für biologische Qualität gemäss Artikel 7 der
+eidgenössischen Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und
+der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (ÖkoQualitätsverordnung; ÖQV [SR 910.14]),
+
+b
+
+die Unterhalts- und Pflegebeiträge gemäss den Programmvereinbarungen mit dem Bund im
+Bereich Natur und Landschaft.
+
+4 Bei den landwirtschaftlich genutzten Flächen im Sömmerungsgebiet gemäss der eidgenössischen
+
+Verordnung vom 7. Dezember 1998 über den landwirtschaftlichen Produktionskataster und die
+Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung [SR 912.1]) sind in den Beiträgen nach
+den Artikeln 8 ff. die Unterhalts- und Pflegebeiträge gemäss den Programmvereinbarungen mit dem Bund
+im Bereich Natur und Landschaft enthalten. [Eingefügt am 16. 9. 2009]
+5 Die Auszahlung sämtlicher Beiträge nach dieser Verordnung an die Bewirtschafterinnen und
+
+Bewirtschafter erfolgt über die elektronische Agrardatenbank des Amts für Landwirtschaft und Natur.
+[Eingefügt am 16. 9. 2009]
+
 Art. 5
 3. Einmalige Beiträge
 Massnahmen zur Verminderung einer übermässigen Verbuschung können durch einmalige, höchstens
@@ -84,9 +104,9 @@ Feuchtgebietes bedeckt.
 2. Inventare
 Art. 6
 Inventar der Trockenstandorte
-1 In das kantonale Inventar der Trockenstandorte werden Flächen mit den folgenden
+1 In das Inventar der Trockenstandorte werden Flächen mit den folgenden Pflanzengesellschaften
 
-Pflanzengesellschaften aufgenommen
+aufgenommen: [Einleitungssatz Fassung vom 16. 9. 2009]
 a
 
 Trespen-Halbtrockenrasen (Mesobromion),
@@ -109,9 +129,21 @@ artenreicher Borstgrasrasen (Nardion),
 
 f
 
-artenreicher Straussgras-Rotschwingelrasen (Agrostio-Festucetum).
+halbruderale Trockenrasen (Agropyrion intermedii), [Fassung vom 16. 9. 2009]
 
-:
+g
+
+Buntschwingelhalden (Festucion variae), [Eingefügt am 16. 9. 2009]
+
+h
+
+trockene, artenreiche Fettwiesen und -weiden (Arrhenatheretalia elatioris), [Eingefügt am 16. 9.
+2009]
+
+i
+
+Trockensäume (Origanietalia). [Eingefügt am 16. 9. 2009]
+
 2 Gemähte Flächen und Weideland von unter 10 Aren sowie Sömmerungsweiden mit einer Fläche von
 
 unter 100 Aren werden nicht inventarisiert. Bei Biotopen von lokaler Bedeutung werden gemähte Flächen
@@ -169,38 +201,33 @@ Zusammensetzung
 1 Der ordentliche Bewirtschaftungsbeitrag für Trockenstandorte und Feuchtgebiete besteht aus dem
 
 Grundbeitrag und den Zuschlägen.
-
-2 Zuschläge für Trockenstandorte werden ausgerichtet für
+2 Zuschläge werden ausgerichtet für [Absatz 2 Fassung vom 16. 9. 2009]
 
 a
 
-Strukturvielfalt (bei Weiden mit Ausnahme solcher im Sömmerungsgebiet),
+Strukturvielfalt bei extensiv genutzten Weiden und Wytweiden,
 
 b
 
-besondere Artenvielfalt (bei Wiesen und Weiden),
+besondere Artenvielfalt bei Mähflächen und Weiden,
 
 c
 
-Mahdhindernisse (bei Wiesen),
+Mahdhindernisse bei Mähflächen,
 
 d
 
-erschwerten Heutransport (bei Wiesen).
+erschwerten Heutransport ab Wildheuflächen,
 
-3 Zuschläge für Feuchtgebiete werden ausgerichtet für
+e
 
-a
+Zuschlag für Handarbeit auf Mähflächen,
 
-besondere Artenvielfalt (bei Mähflächen und Weiden),
+f
 
-b
+Pflegeschnitt mit Abtransport des Schnittguts ab LN-Weideflächen.
 
-Bewirtschaftungserschwernisse (bei Mähflächen),
-
-c
-
-Pflegeschnitt mit Abtransport des Schnittgutes (bei Weiden).
+3 ... [Aufgehoben am 16. 9. 2009]
 
 Art. 9
 Grundbeitrag
@@ -219,6 +246,14 @@ für Weideland
 
 500.-
 
+c
+
+... [Aufgehoben am 16. 9. 2009]
+
+d
+
+... [Aufgehoben am 16. 9. 2009]
+
 2 ... [Aufgehoben am 16. 9. 2009]
 3 Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der
 
@@ -236,6 +271,7 @@ Zuschlag für Strukturvielfalt
 Sträuchern, Totholz, Lesesteinhaufen oder weiteren wertvollen Strukturelementen bedeckt sind.
 Art. 11
 Zuschlag für besondere Artenvielfalt
+
 Für Trockenstandorte und Feuchtgebiete mit besonderer Artenvielfalt kann zur Erhaltung und Förderung
 von seltenen oder gefährdeten Arten ein Zuschlag von maximal 300 Franken pro Hektare ausbezahlt
 werden.
@@ -277,10 +313,7 @@ Zuschlag für Pflegeschnitt mit Abtransport des Schnittgutes
 2 Der Zuschlag wird höchstens für 75 Prozent der beitragsberechtigten Weidefläche ausbezahlt.
 
 Art. 16
-Abzug für Fremdvegetation
-Ist in einem Trockenstandort oder einem Feuchtgebiet Vegetation vorhanden, welche nicht den
-Pflanzengesellschaften nach den Artikeln 6 und 7 zugeordnet werden kann, so wird die
-beitragsberechtigte Fläche entsprechend herabgesetzt.
+... [Aufgehoben am 16. 9. 2009]
 Art. 17
 Vollzug
 1 Das NSI erstellt die kantonalen Inventare der Trockenstandorte und Feuchtgebiete.
@@ -312,7 +345,6 @@ Im Namen des Regierungsrats
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
-
 12.9.2001 V
 BAG 01–68, in Kraft am 1. 5. 2001
 Änderungen
@@ -322,4 +354,4 @@ BAG 01–68, in Kraft am 1. 5. 2001
 12.3.2008 V
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft, BAG 08–39 (II.), in Kraft am 1. 6. 2008
 16.9.2009 V
-BAG 09–105, in Kraft am 1. 1. 2009
+BAG 09–105, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
