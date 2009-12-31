@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,40 +17,66 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 1er février 2009)
+(OLAF)1
+du 3 juillet 2002 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
-(LAMAL)1,2
+(LAMAL)2,3
 arrête:
-Art. 1
+Art. 14
 
-Nombre limite de fournisseurs de prestations
+Nombre limite de fournisseurs de prestations au sens
+des art. 36 et 37 LAMal et de médecins exerçant au sein
+des institutions au sens de l’art. 36a LAMal
 
-Le nombre de fournisseurs de prestations qui pratiquent à la charge de l’assurance
-obligatoire des soins est limité dans chaque canton et pour chaque catégorie de fournisseurs de prestations au nombre fixé à l’annexe 1.
-Art. 1a3
+1 Le nombre de fournisseurs de prestations au sens des art. 36 et 37 LAMal et de
 
-Institutions au sens de l’art. 36a LAMal
+médecins actifs au sein des institutions visées à l’art. 36a LAMal exerçant à charge
+de l’assurance obligatoire des soins est limité dans chaque canton au nombre fixé à
+l’annexe 1 pour la catégorie de fournisseurs de prestations considérée.
+2 Sont exclues de la limitation les personnes qui possèdent un titre postgrade fédéral
+au sens de l’art. 55a, al. 1, let. a à d, LAMal.
 
-1 Les
+Art. 1a5
 
-cantons peuvent faire dépendre de la preuve d’un besoin l’admission
-d’institutions au sens de l’art. 36a LAMal, dans lesquelles les médecins d’une catégorie selon l’annexe 1 sont appelés à exercer.
+Médecins exerçant dans le domaine ambulatoire des hôpitaux
+visés à l’art. 39 LAMal
 
-2 Un besoin est avéré lorsque les médecins appelés à exercer dans l’institution rem-
+1 Les cantons peuvent faire dépendre de la preuve d’un besoin l’activité des méde-
 
-pliraient les conditions d’admission comme fournisseurs de prestations en vertu des
-art. 2 ou 3.
-3 Le
+cins dans le domaine ambulatoire des hôpitaux visés à l’art 39 LAMal.
+2 Si l’activité des médecins visés à l’al. 1 dépend de la preuve d’un besoin, l’art. 1
 
-canton fixe le nombre de médecins qui peuvent exercer dans l’institution
-admise et leur catégorie.
+s’applique aussi à ces médecins.
+3 Les cantons augmentent de manière adéquate les limites fixées à l’annexe 1 lors-
 
-4 Lorsque le nombre de médecins exerçant dans une institution admise est inférieur à
+qu’ils font usage de leur compétence selon l’al. 1.
 
-celui établi dans l’admission, l’institution en avise le canton.
+RO 2002 2549
+1
+Abréviation introduite par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5339).
+2
+3
+4
+5
+
+RS 832.10
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 453).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
+Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 453). Nouvelle teneur selon le
+ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5339).
+
+1
+
+832.103
 Art. 2
+
+Assurance-maladie
 
 Aménagement du régime par les cantons
 
@@ -64,24 +90,8 @@ b.
 
 dans une ou plusieurs catégories, aucune admission à pratiquer à la charge
 de l’assurance-maladie obligatoire ne sera délivrée tant que la densité médicale du canton concerné, telle qu’elle résulte de l’annexe 2, sera supérieure à
-
-RO 2002 2549
-1
-RS 832.10
-2
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 453).
-3
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 453).
-
-1
-
-832.103
-
-Assurance-maladie
-
 celle de la région à laquelle ce canton est rattaché selon l’annexe 2, ou supérieure à celle de la Suisse.
+
 2 Ils tiennent compte de la couverture sanitaire existant dans les cantons voisins et
 
 dans la région à laquelle ils sont rattachés selon l’annexe 2, et en Suisse.
@@ -91,7 +101,7 @@ Admissions exceptionnelles
 
 Dans chaque catégorie de fournisseurs de prestations soumise à limitation, les cantons peuvent admettre un nombre de fournisseurs de prestations supérieur à celui
 fixé à l’annexe 1 lorsque la couverture sanitaire est insuffisante dans cette catégorie.
-Art. 3a4
+Art. 3a6
 
 Expiration des admissions
 
@@ -103,20 +113,48 @@ obligatoire des soins.
 3 Si, dans des cas particuliers, le délai ne peut être respecté pour de justes motifs, en
 
 particulier en raison de maladie, de maternité ou de formation postgraduée, les cantons peuvent, sur demande, prolonger ce délai.
-Art. 4
+Art. 47
 
 Obligation de communication
 
-Les cantons communiquent :
+1 Les cantons communiquent:
+
 a.
 
-à l’Office fédéral de la santé publique5 les réglementations édictées conformément à l’art. 2;
+à l’Office fédéral de la santé publique les réglementations édictées en vertu
+de l’art. 2;
 
 b.
 
-à l’organisation des assureurs, santé-suisse, régulièrement toutes les acceptations et tous les refus d’admission selon la présente ordonnance.
+à l’organisation des assureurs santésuisse régulièrement toutes les acceptations et tous les refus d’admission selon la présente ordonnance ainsi que les
+médecins actifs dans le domaine ambulatoire des hôpitaux visés à l’art 39
+LAMal.
 
-Art. 56
+2 Les institutions visées à l’art. 36a LAMal communiquent au canton, dans le délai
+
+d’un mois, toute modification du nombre des médecins exerçant en leur sein, de la
+période d’embauche et des catégories au sens de l’annexe 1 dans lesquelles les
+médecins exercent.
+6
+7
+
+2
+
+Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+832.103
+
+3 Les hôpitaux visés à l’art. 39 LAMal communiquent au canton, dans le délai d’un
+
+mois, toute modification du nombre des médecins exerçant dans le domaine ambulatoire de l’hôpital, de la période d’embauche, des catégories au sens de l’annexe 1
+dans lesquelles ces médecins exercent et du taux d’activité consacré par ces médecins au domaine ambulatoire.
+Art. 58
 
 Dispositions transitoires
 
@@ -131,56 +169,37 @@ al. 3, est réservée.
 
 admission avant l’entrée en vigueur de la modification du 25 mai 2005. Le délai
 commence à courir à l’entrée en vigueur de la modification du 25 mai 2005.
-4
-5
-6
+3 Les admissions à pratiquer existant avant le 1er janvier 2010 sont maintenues. Les
+cantons ne peuvent pas faire dépendre de la preuve d’un besoin l’activité des médecins qui, jusqu’à l’introduction éventuelle d’une réglementation selon l’art. 1a,
+exerçaient dans le domaine ambulatoire d’un hôpital relevant de l’art. 39 LAMal et
+continuent d’y exercer.9
+4 Les institutions visées à l’art. 36a LAMal et les hôpitaux visés à l’art. 39 LAMal
 
-2
-
-Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-832.103
-
-3 Les institutions au sens de l’art. 36a LAMal n’ont pas besoin d’admission pour
-l’activité des médecins exerçant en leur sein au moment de l’entrée en vigueur de la
-modification du 14 janvier 2009. Elles doivent annoncer au canton dans les 60 jours
-après l’entrée en vigueur de la modification du 14 janvier 2009 les noms de ces
-médecins et la catégorie dans laquelle ils exercent. Toute augmentation du nombre
-de médecins exerçant dans l’institution nécessite une admission. L’art. 1a, al. 4 est
-applicable par analogie. 7
-
+communiquent au canton dans les 60 jours qui suivent l’entrée en vigueur de la
+modification du 21 octobre 2009, les informations visées à l’art. 4, al. 2 ou 3, qui
+sont valables au moment de l’entrée en vigueur.10
 Art. 6
 
-Entrée en vigueur et durée de validité8
+Entrée en vigueur et durée de validité11
 
 1 La présente ordonnance entre en vigueur le 4 juillet 2002 et a effet jusqu’à l’entrée
 
 en vigueur d’une réglementation en matière d’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire la remplaçant mais
 au plus jusqu’au 3 juillet 2005.
-2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.9
-3 Elle est prorogée jusqu’au 31 décembre 2009.10
 
-7
 8
 9
 10
+11
 
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 453).
 Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 453). Nouvelle teneur selon le
+ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5339).
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 2008
-(RO 2008 3165).
 
 3
 
@@ -188,7 +207,31 @@ Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 
 
 Assurance-maladie
 
-Annexe 111
+2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.12
+3 Elle est prorogée jusqu’au 31 décembre 2009.13
+4 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2011.14
+
+12
+13
+14
+
+4
+
+Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 2008
+(RO 2008 3165).
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+832.103
+
+Annexe 115
 (art. 1 et 3)
 
 Nombre maximum de fournisseurs de prestations
@@ -199,8 +242,6 @@ en 1000
 Allergologie et
 immunologie
 clinique
-
-Médecine générale
 
 Anesthésiologie
 
@@ -218,11 +259,6 @@ Vaud
 24
 1
 5
-
-629
-212
-127
-290
 
 136
 76
@@ -250,13 +286,6 @@ Soleure
 1
 0
 
-839
-507
-98
-33
-75
-126
-
 75
 41
 22
@@ -277,11 +306,6 @@ Bâle-Ville
 0
 0
 
-446
-222
-133
-91
-
 33
 25
 4
@@ -292,8 +316,6 @@ Zurich
 1271.0
 
 1
-
-740
 
 66
 
@@ -323,15 +345,6 @@ Thurgovie
 3
 0
 0
-
-548
-32
-6
-23
-111
-220
-45
-111
 
 19
 3
@@ -366,14 +379,6 @@ Zoug
 0
 0
 
-344
-175
-14
-22
-63
-14
-56
-
 24
 18
 0
@@ -388,8 +393,6 @@ Tessin
 
 0
 
-123
-
 25
 
 Total Suisse
@@ -398,24 +401,25 @@ Total Suisse
 
 40
 
-3669
-
 378
 
-11
+15
 
-4
+Nouvelle teneur selon le ch. II de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
 
-Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
+5
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Angiologie
 
-Médecine du travail Chirurgie
+Médecine
+du travail
+
+Chirurgie
 
 Dermatologie et
 vénéréologie
@@ -620,11 +624,12 @@ Total Suisse
 
 340
 
-5
+6
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Endocrinologiediabétologie
 
@@ -835,18 +840,15 @@ Tessin
 
 Total Suisse
 
-6
+7
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Chirurgie cardiaque Infectiologie
 et vasculaire
 thoracique
-
-Médecine interne
 
 Soins intensifs
 
@@ -864,11 +866,6 @@ Vaud
 6
 0
 1
-
-602
-301
-73
-228
 
 18
 13
@@ -896,13 +893,6 @@ Soleure
 1
 0
 
-534
-341
-52
-17
-61
-63
-
 2
 2
 0
@@ -925,11 +915,6 @@ Bâle-Ville
 0
 0
 
-301
-103
-82
-116
-
 2
 2
 0
@@ -940,8 +925,6 @@ Zurich
 2
 
 3
-
-367
 
 4
 
@@ -971,15 +954,6 @@ Thurgovie
 1
 0
 0
-
-225
-7
-5
-4
-61
-90
-16
-42
 
 2
 0
@@ -1014,14 +988,6 @@ Zoug
 0
 1
 
-146
-78
-11
-5
-23
-6
-23
-
 0
 0
 0
@@ -1036,8 +1002,6 @@ Tessin
 
 1
 
-138
-
 1
 
 Total Suisse
@@ -1046,21 +1010,16 @@ Total Suisse
 
 19
 
-2313
-
 29
 
-7
+8
 
-832.103
-
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Cardiologie
 
 Chirurgie maxillofaciale
-
-Pédiatrie
 
 Psychiatrie et
 psychothérapie
@@ -1081,11 +1040,6 @@ Vaud
 5
 1
 4
-
-249
-129
-26
-94
 
 100
 48
@@ -1113,13 +1067,6 @@ Soleure
 1
 0
 
-156
-81
-17
-8
-26
-24
-
 60
 36
 6
@@ -1142,11 +1089,6 @@ Bâle-Ville
 1
 4
 
-108
-45
-33
-30
-
 58
 14
 18
@@ -1157,8 +1099,6 @@ Zurich
 73
 
 11
-
-153
 
 72
 
@@ -1189,15 +1129,6 @@ Thurgovie
 1
 0
 
-79
-3
-0
-2
-13
-43
-6
-12
-
 36
 3
 0
@@ -1231,14 +1162,6 @@ Zoug
 0
 0
 
-52
-19
-3
-1
-12
-4
-13
-
 15
 10
 0
@@ -1253,8 +1176,6 @@ Tessin
 
 3
 
-38
-
 2
 
 Total Suisse
@@ -1263,16 +1184,15 @@ Total Suisse
 
 46
 
-835
-
 343
-
-8
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+9
+
+832.103
+
+Assurance-maladie
 
 Chirurgie
 pédiatrique
@@ -1487,11 +1407,12 @@ Total Suisse
 
 117
 
-9
+10
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Néphrologie
 
@@ -1702,12 +1623,11 @@ Total Suisse
 
 16
 
-10
+11
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Ophtalmologie
 
@@ -1921,11 +1841,12 @@ Total Suisse
 
 29
 
-11
+12
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Médecine
 pharmaceutique
@@ -2135,14 +2056,13 @@ Total Suisse
 
 170
 
-12
+13
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
-Médecins praticiens Prévention et santé
+Prévention et santé
 publique
 
 Psychiatrie et
@@ -2154,11 +2074,6 @@ Région lémanique
 Genève
 Valais
 Vaud
-
-392
-191
-48
-153
 
 8
 5
@@ -2181,13 +2096,6 @@ Fribourg
 Jura
 Neuchâtel
 Soleure
-
-204
-108
-29
-7
-32
-28
 
 4
 3
@@ -2215,11 +2123,6 @@ Argovie
 Bâle-Campagne
 Bâle-Ville
 
-104
-45
-27
-32
-
 0
 0
 0
@@ -2237,8 +2140,6 @@ Bâle-Ville
 
 Zurich
 
-226
-
 2
 
 487
@@ -2253,15 +2154,6 @@ Grisons
 Saint-Gall
 Schaffhouse
 Thurgovie
-
-128
-3
-1
-4
-27
-62
-6
-25
 
 0
 0
@@ -2298,14 +2190,6 @@ Schwyz
 Uri
 Zoug
 
-65
-31
-2
-5
-13
-4
-10
-
 0
 0
 0
@@ -2332,15 +2216,13 @@ Zoug
 
 Tessin
 
-82
-
 2
 
 66
 
 10
 
-1201
+Total Suisse
 
 16
 
@@ -2348,13 +2230,12 @@ Tessin
 
 226
 
-Total Suisse
-
-13
+14
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Radio-oncologie/
 radiothérapie
@@ -2568,18 +2449,15 @@ Total Suisse
 
 25
 
-14
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+15
 
 832.103
+
+Assurance-maladie
 
 Urologie
 
 Dentistes
-
-Chiropraticiens
 
 Pharmaciens
 
@@ -2597,11 +2475,6 @@ Vaud
 293
 128
 355
-
-73
-31
-10
-32
 
 543
 172
@@ -2629,13 +2502,6 @@ Soleure
 88
 113
 
-73
-45
-10
-1
-12
-5
-
 357
 184
 67
@@ -2658,11 +2524,6 @@ Bâle-Ville
 131
 147
 
-27
-12
-5
-10
-
 222
 112
 37
@@ -2673,8 +2534,6 @@ Zurich
 29
 
 765
-
-40
 
 226
 
@@ -2704,15 +2563,6 @@ Thurgovie
 194
 38
 81
-
-26
-1
-0
-0
-7
-10
-4
-4
 
 133
 5
@@ -2747,14 +2597,6 @@ Zoug
 11
 53
 
-23
-15
-1
-0
-3
-0
-4
-
 69
 36
 2
@@ -2769,235 +2611,16 @@ Tessin
 
 190
 
-7
-
 174
 
 157
 
 3920
 
-269
-
 1724
 
 Total Suisse
 
-15
-
-832.103
-
-Assurance-maladie
-
-Laboratoires
-
-Physiothérapeutes
-
-Infirmiers et
-infirmières
-
-Sages-femmes
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-61
-22
-7
-32
-
-1128
-452
-162
-514
-
-302
-136
-51
-115
-
-167
-62
-36
-69
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-45
-21
-7
-1
-12
-4
-
-1065
-669
-119
-29
-117
-131
-
-318
-122
-80
-18
-73
-25
-
-341
-238
-38
-7
-26
-32
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-21
-6
-3
-12
-
-810
-295
-286
-229
-
-114
-62
-35
-17
-
-129
-68
-39
-22
-
-Zurich
-
-27
-
-787
-
-142
-
-170
-
-Suisse orientale
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Glaris
-Grisons
-Saint-Gall
-Schaffhouse
-Thurgovie
-
-16
-0
-0
-0
-5
-7
-1
-3
-
-620
-26
-8
-26
-150
-219
-67
-124
-
-148
-7
-0
-2
-32
-44
-12
-51
-
-177
-8
-5
-4
-52
-73
-7
-28
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-5
-2
-0
-0
-1
-0
-2
-
-383
-198
-25
-25
-57
-12
-66
-
-32
-20
-1
-1
-7
-1
-2
-
-94
-43
-3
-7
-16
-9
-16
-
-Tessin
-
-14
-
-277
-
-201
-
-42
-
-Total Suisse
-
-189
-
-5070
-
-1257
-
-1120
-
 16
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
@@ -3005,322 +2628,13 @@ de l'assurance-maladie obligatoire
 
 832.103
 
-Ergothérapeutes
-
-Organisations
-d’ergothérapie
-
-Logopédistes
-
-Organisations de
-soins et d’aide à
-domicile (Spitex)
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-67
-13
-13
-41
-
-33
-9
-3
-21
-
-125
-48
-24
-53
-
-82
-8
-9
-65
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-86
-62
-10
-2
-7
-5
-
-25
-11
-3
-0
-5
-6
-
-126
-55
-17
-15
-35
-4
-
-250
-149
-23
-3
-24
-51
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-65
-37
-13
-15
-
-12
-5
-4
-3
-
-52
-20
-10
-22
-
-159
-102
-32
-25
-
-Zurich
-
-106
-
-38
-
-46
-
-161
-
-Suisse orientale
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Glaris
-Grisons
-Saint-Gall
-Schaffhouse
-Thurgovie
-
-78
-4
-1
-5
-10
-30
-9
-19
-
-22
-1
-0
-1
-8
-8
-0
-4
-
-59
-4
-1
-1
-15
-27
-3
-8
-
-226
-14
-2
-16
-29
-95
-25
-45
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-22
-16
-0
-0
-5
-0
-1
-
-17
-3
-1
-2
-7
-2
-2
-
-42
-19
-1
-1
-7
-2
-12
-
-101
-55
-3
-7
-16
-3
-17
-
-Tessin
-
-36
-
-5
-
-17
-
-22
-
-Total Suisse
-
-460
-
-152
-
-467
-
-1001
-
-17
-
-832.103
-
-Assurance-maladie
-
-Diététiciens
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-102
-35
-14
-53
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-90
-46
-12
-5
-18
-9
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-42
-20
-9
-13
-
-Zurich
-
-58
-
-Suisse orientale
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Glaris
-Grisons
-Saint-Gall
-Schaffhouse
-Thurgovie
-
-41
-2
-0
-1
-7
-19
-6
-6
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-23
-11
-0
-2
-3
-0
-7
-
-Tessin
-
-17
-
-Total Suisse
-
-373
-
-18
-
-832.103
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-Annexe 212
+Annexe 216
 (art. 2)
 
 Densité pour 100 000 habitants
 Allergologie et
 immunologie
 clinique
-
-Médecine
-générale
 
 Anesthésiologie
 
@@ -3335,11 +2649,6 @@ Vaud
 5.6
 0.4
 0.8
-
-46.2
-49.5
-44.8
-44.7
 
 10.0
 17.8
@@ -3365,13 +2674,6 @@ Soleure
 0.6
 0.0
 
-49.7
-52.9
-39.4
-48.6
-44.6
-51.3
-
 4.4
 4.3
 8.9
@@ -3396,11 +2698,6 @@ Bâle-Ville
 0.0
 0.0
 
-44.0
-39.7
-50.6
-47.7
-
 3.3
 4.5
 1.5
@@ -3414,8 +2711,6 @@ Bâle-Ville
 Zurich
 
 0.1
-
-58.2
 
 5.2
 
@@ -3438,15 +2733,6 @@ Thurgovie
 0.7
 0.0
 0.0
-
-51.7
-60.7
-40.9
-60.1
-58.1
-48.0
-60.7
-48.0
 
 1.8
 5.7
@@ -3482,14 +2768,6 @@ Zoug
 0.0
 0.0
 
-49.4
-49.6
-36.5
-66.6
-47.1
-40.3
-54.3
-
 3.4
 5.1
 0.0
@@ -3510,8 +2788,6 @@ Tessin
 
 0.0
 
-38.9
-
 7.9
 
 1.6
@@ -3520,17 +2796,16 @@ Total Suisse
 
 0.5
 
-49.5
-
 5.1
 
 0.6
 
-12
+16
 
-Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
+Nouvelle teneur selon le ch. II de l'O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5339).
 
-19
+17
 
 832.103
 
@@ -3746,7 +3021,7 @@ Total Suisse
 
 1.4
 
-20
+18
 
 832.103
 
@@ -3965,15 +3240,13 @@ Total Suisse
 
 0.3
 
-21
+19
 
 832.103
 
 Assurance-maladie
 
 Infectiologie
-
-Médecine interne
 
 Soins intensifs
 
@@ -3988,11 +3261,6 @@ Vaud
 1.4
 0.0
 0.2
-
-44.3
-70.3
-25.7
-35.2
 
 1.3
 3.0
@@ -4018,13 +3286,6 @@ Soleure
 0.6
 0.0
 
-31.6
-35.6
-20.9
-25.0
-36.3
-25.6
-
 0.1
 0.2
 0.0
@@ -4049,11 +3310,6 @@ Bâle-Ville
 0.0
 0.0
 
-29.7
-18.4
-31.2
-60.8
-
 0.2
 0.4
 0.0
@@ -4067,8 +3323,6 @@ Bâle-Ville
 Zurich
 
 0.2
-
-28.9
 
 0.3
 
@@ -4091,15 +3345,6 @@ Thurgovie
 0.2
 0.0
 0.0
-
-21.2
-13.3
-34.1
-10.4
-31.9
-19.7
-21.6
-18.1
 
 0.2
 0.0
@@ -4135,14 +3380,6 @@ Zoug
 0.0
 1.0
 
-21.0
-22.1
-28.7
-15.1
-17.2
-17.3
-22.3
-
 0.0
 0.0
 0.0
@@ -4163,8 +3400,6 @@ Tessin
 
 0.3
 
-43.6
-
 0.3
 
 4.7
@@ -4173,23 +3408,17 @@ Total Suisse
 
 0.3
 
-31.2
-
 0.4
 
 4.9
 
-22
-
-832.103
+20
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
 Chirurgie
 maxillo-faciale
-
-Pédiatrie
 
 Psychiatrie et
 psychothérapie
@@ -4208,11 +3437,6 @@ Vaud
 1.2
 0.4
 0.6
-
-18.3
-30.1
-9.2
-14.5
 
 7.4
 11.2
@@ -4238,13 +3462,6 @@ Soleure
 0.6
 0.0
 
-9.2
-8.4
-6.8
-11.8
-15.5
-9.8
-
 3.6
 3.8
 2.4
@@ -4269,11 +3486,6 @@ Bâle-Ville
 0.4
 2.1
 
-10.7
-8.1
-12.6
-15.7
-
 5.7
 2.5
 6.8
@@ -4287,8 +3499,6 @@ Bâle-Ville
 Zurich
 
 0.9
-
-12.0
 
 5.7
 
@@ -4311,15 +3521,6 @@ Thurgovie
 1.1
 1.3
 0.0
-
-7.5
-5.7
-0.0
-5.2
-6.8
-9.4
-8.1
-5.2
 
 3.4
 5.7
@@ -4355,14 +3556,6 @@ Zoug
 0.0
 0.0
 
-7.5
-5.4
-7.8
-3.0
-9.0
-11.5
-12.6
-
 2.2
 2.8
 0.0
@@ -4383,8 +3576,6 @@ Tessin
 
 0.9
 
-12.0
-
 0.6
 
 0.3
@@ -4393,13 +3584,13 @@ Total Suisse
 
 0.6
 
-11.3
-
 4.6
 
 0.3
 
-23
+832.103
+
+21
 
 832.103
 
@@ -4617,7 +3808,7 @@ Total Suisse
 
 0.6
 
-24
+22
 
 832.103
 
@@ -4830,7 +4021,7 @@ Total Suisse
 
 8.9
 
-25
+23
 
 832.103
 
@@ -5047,20 +4238,17 @@ Total Suisse
 
 0.1
 
-26
-
-832.103
+24
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
+
+832.103
 
 Médecine physique Chirurgie plastique, Pneumologie
 et réadaptation
 reconstructive et
 esthétique
-
-Médecins
-praticiens
 
 Région lémanique
 Genève
@@ -5081,11 +4269,6 @@ Vaud
 4.4
 4.2
 3.4
-
-28.8
-44.6
-16.9
-23.6
 
 Espace Mittelland
 Berne
@@ -5115,13 +4298,6 @@ Soleure
 2.4
 1.2
 
-12.1
-11.3
-11.7
-10.3
-19.0
-11.4
-
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
@@ -5142,11 +4318,6 @@ Bâle-Ville
 2.7
 2.6
 
-10.3
-8.1
-10.3
-16.8
-
 Zurich
 
 0.8
@@ -5154,8 +4325,6 @@ Zurich
 1.5
 
 2.0
-
-17.8
 
 Suisse orientale
 Appenzell Rh.-Ext.
@@ -5193,15 +4362,6 @@ Thurgovie
 1.3
 0.4
 
-12.1
-5.7
-6.8
-10.4
-14.1
-13.5
-8.1
-10.8
-
 Suisse centrale
 Lucerne
 Nidwald
@@ -5234,14 +4394,6 @@ Zoug
 2.9
 1.9
 
-9.3
-8.8
-5.2
-15.1
-9.7
-11.5
-9.7
-
 Tessin
 
 3.5
@@ -5249,8 +4401,6 @@ Tessin
 1.6
 
 2.8
-
-25.9
 
 Total Suisse
 
@@ -5260,9 +4410,7 @@ Total Suisse
 
 2.3
 
-16.2
-
-27
+25
 
 832.103
 
@@ -5479,7 +4627,7 @@ Total Suisse
 
 0.1
 
-28
+26
 
 832.103
 
@@ -5694,7 +4842,7 @@ Total Suisse
 
 2.1
 
-29
+27
 
 832.103
 
@@ -5702,11 +4850,7 @@ Assurance-maladie
 
 Dentistes
 
-Chiropraticiens
-
 Pharmaciens
-
-Laboratoires
 
 Région lémanique
 Genève
@@ -5718,20 +4862,10 @@ Vaud
 45.1
 54.7
 
-5.4
-7.2
-3.5
-4.9
-
 39.9
 40.2
 39.8
 39.8
-
-4.5
-5.1
-2.5
-4.9
 
 Espace Mittelland
 Berne
@@ -5747,26 +4881,12 @@ Soleure
 52.3
 46.0
 
-4.3
-4.7
-4.0
-1.5
-7.1
-2.0
-
 21.1
 19.2
 27.0
 29.4
 33.9
 11.8
-
-2.7
-2.2
-2.8
-1.5
-7.1
-1.6
 
 Suisse du Nord-Ouest
 Argovie
@@ -5778,30 +4898,16 @@ Bâle-Ville
 49.8
 77.1
 
-2.7
-2.1
-1.9
-5.2
-
 21.9
 20.0
 14.1
 38.3
 
-2.1
-1.1
-1.1
-6.3
-
 Zurich
 
 60.2
 
-3.1
-
 17.8
-
-2.1
 
 Suisse orientale
 Appenzell Rh.-Ext.
@@ -5821,15 +4927,6 @@ Thurgovie
 51.2
 35.0
 
-2.5
-1.9
-0.0
-0.0
-3.7
-2.2
-5.4
-1.7
-
 12.5
 9.5
 6.8
@@ -5838,15 +4935,6 @@ Thurgovie
 10.7
 18.9
 10.4
-
-1.5
-0.0
-0.0
-0.0
-2.6
-1.5
-1.3
-1.3
 
 Suisse centrale
 Lucerne
@@ -5864,14 +4952,6 @@ Zoug
 31.7
 51.4
 
-3.3
-4.3
-2.6
-0.0
-2.2
-0.0
-3.9
-
 9.9
 10.2
 5.2
@@ -5880,463 +4960,16 @@ Zoug
 8.6
 13.6
 
-0.7
-0.6
-0.0
-0.0
-0.7
-0.0
-1.9
-
 Tessin
 
 60.0
 
-2.2
-
 55.0
-
-4.4
 
 Total Suisse
 
 52.9
 
-3.6
-
 23.3
 
-2.6
-
-30
-
-832.103
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-Physiothérapeutes
-
-Infirmiers et
-infirmières
-
-Sages-femmes
-
-Ergothérapeutes
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-82.9
-105.6
-57.1
-79.3
-
-22.2
-31.8
-18.0
-17.7
-
-12.3
-14.5
-12.7
-10.6
-
-4.9
-3.0
-4.6
-6.3
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-63.1
-69.8
-47.9
-42.7
-69.6
-53.3
-
-18.8
-12.7
-32.2
-26.5
-43.4
-10.2
-
-20.2
-24.8
-15.3
-10.3
-15.5
-13.0
-
-5.1
-6.5
-4.0
-2.9
-4.2
-2.0
-
-Suisse du Nord-Ouest 80.0
-Argovie
-52.8
-Bâle-Campagne
-108.8
-Bâle-Ville
-120.1
-
-11.3
-11.1
-13.3
-8.9
-
-12.7
-12.2
-14.8
-11.5
-
-6.4
-6.6
-4.9
-7.9
-
-Zurich
-
-61.9
-
-11.2
-
-13.4
-
-8.3
-
-Suisse orientale
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Glaris
-Grisons
-Saint-Gall
-Schaffhouse
-Thurgovie
-
-58.5
-49.3
-54.5
-67.9
-78.5
-47.8
-90.3
-53.6
-
-14.0
-13.3
-0.0
-5.2
-16.7
-9.6
-16.2
-22.0
-
-16.7
-15.2
-34.1
-10.4
-27.2
-15.9
-9.4
-12.1
-
-7.4
-7.6
-6.8
-13.1
-5.2
-6.6
-12.1
-8.2
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-55.1
-56.1
-65.1
-75.7
-42.6
-34.5
-64.0
-
-4.6
-5.7
-2.6
-3.0
-5.2
-2.9
-1.9
-
-13.5
-12.2
-7.8
-21.2
-12.0
-25.9
-15.5
-
-3.2
-4.5
-0.0
-0.0
-3.7
-0.0
-1.0
-
-Tessin
-
-87.5
-
-63.5
-
-13.3
-
-11.4
-
-Total Suisse
-
-68.5
-
-17.0
-
-15.1
-
-6.2
-
-31
-
-832.103
-
-Assurance-maladie
-
-Organisations
-d’ergothérapie
-
-Logopédistes
-
-Organisations de
-soins et d’aide à
-domicile (Spitex)
-
-Diététiciens
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-2.4
-2.1
-1.1
-3.2
-
-9.2
-11.2
-8.5
-8.2
-
-6.0
-1.9
-3.2
-10.0
-
-7.5
-8.2
-4.9
-8.2
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-1.5
-1.1
-1.2
-0.0
-3.0
-2.4
-
-7.5
-5.7
-6.8
-22.1
-20.8
-1.6
-
-14.8
-15.5
-9.3
-4.4
-14.3
-20.8
-
-5.3
-4.8
-4.8
-7.4
-10.7
-3.7
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-1.2
-0.9
-1.5
-1.6
-
-5.1
-3.6
-3.8
-11.5
-
-15.7
-18.3
-12.2
-13.1
-
-4.1
-3.6
-3.4
-6.8
-
-Zurich
-
-3.0
-
-3.6
-
-12.7
-
-4.6
-
-Suisse orientale
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Glaris
-Grisons
-Saint-Gall
-Schaffhouse
-Thurgovie
-
-2.1
-1.9
-0.0
-2.6
-4.2
-1.7
-0.0
-1.7
-
-5.6
-7.6
-6.8
-2.6
-7.8
-5.9
-4.0
-3.5
-
-21.3
-26.6
-13.6
-41.8
-15.2
-20.7
-33.7
-19.4
-
-3.9
-3.8
-0.0
-2.6
-3.7
-4.1
-8.1
-2.6
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-2.4
-0.9
-2.6
-6.1
-5.2
-5.8
-1.9
-
-6.0
-5.4
-2.6
-3.0
-5.2
-5.8
-11.6
-
-14.5
-15.6
-7.8
-21.2
-12.0
-8.6
-16.5
-
-3.3
-3.1
-0.0
-6.1
-2.2
-0.0
-6.8
-
-Tessin
-
-1.6
-
-5.4
-
-7.0
-
-5.4
-
-Total Suisse
-
-2.1
-
-6.3
-
-13.5
-
-5.0
-
-32
+28

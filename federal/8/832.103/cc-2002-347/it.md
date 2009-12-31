@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,35 +15,64 @@ Ordinanza
 che limita il numero di fornitori di prestazioni ammessi
 ad esercitare la propria attività a carico dell’assicurazione
 obbligatoria contro le malattie
-del 3 luglio 2002 (Stato 1° febbraio 2009)
+(OLNF)1
+del 3 luglio 2002 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
-visto l’articolo 55a capoversi 1 e 4 della legge federale del 18 marzo 19941
-sull’assicurazione malattie (LAMal),2
+visto l’articolo 55a capoversi 1 e 4 della legge federale del 18 marzo 19942
+sull’assicurazione malattie (LAMal),3
 ordina:
-Art. 1
+Art. 14
 
-Numero massimo di fornitori di prestazioni
+Numero massimo di fornitori di prestazioni secondo gli
+articoli 36 e 37 LAMal e di medici che esercitano in istituti secondo
+l’articolo 36a LAMal
 
-Il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico
-dell’assicurazione obbligatoria contro le malattie non può superare, in ogni Cantone
-e per ciascuna categoria, quello stabilito nell’allegato 1.
-Art. 1a3
+1 Il numero di fornitori di prestazioni secondo gli articoli 36 e 37 LAMal ammessi
 
-Istituti secondo l’articolo 36a LAMal
+ad esercitare la propria attività a carico dell’assicurazione obbligatoria contro le
+malattie e dei medici che esercitano in istituti secondo l’articolo 36a LAMal non può
+superare, in ogni Cantone e per ciascuna categoria, quello stabilito nell’allegato 1.
+2 Sono esclusi dalla limitazione le persone in possesso di un titolo di perfeziona-
 
-1 I Cantoni possono far dipendere dall’esistenza di un bisogno l’autorizzazione degli
+mento secondo l’articolo 55a capoverso 1 lettere a–d LAMal.
+Art. 1a5
 
-istituti secondo l’articolo 36a LAMal in cui dovranno esercitare medici di una delle
-categorie dell’allegato 1.
-2 Il bisogno sussiste se i medici che dovranno esercitare nell’istituto soddisfano le
-condizioni che dovrebbero adempiere per essere ammessi ad esercitare come fornitori di prestazioni in virtù degli articoli 2 o 3.
-3 Nell’autorizzazione il Cantone stabilisce il numero di medici ammessi ad esercitare
-nell’istituto e le rispettive categorie.
-4 Se il numero di medici che esercitano in un istituto che ha ottenuto l’autorizzazione
+Medici che esercitano nel settore ambulatoriale ospedaliero secondo
+l’articolo 39 LAMal.
 
-è inferiore a quello stabilito nell’autorizzazione, l’istituto lo comunica al Cantone.
+1 I Cantoni possono far dipendere dall’esistenza di un bisogno l’attività di medici
+
+che esercitano nel settore ambulatoriale ospedaliero secondo l’articolo 39 LAMal.
+2 L’articolo
+
+1 si applica anche ai medici la cui attività viene fatta dipendere
+dall’esistenza di un bisogno conformemente al capoverso 1.
+
+3 I Cantoni che si avvalgono della competenza prevista nel capoverso 1 aumentano
+in modo adeguato i valori massimi di cui all’allegato 1.
+
+RU 2002 2549
+1
+Introdotta dal n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5339).
+2
+RS 832.10
+3
+Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
+(RU 2009 453).
+4
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5339).
+5
+Introdotto dal n. I dell’O del 14 gen. 2009 (RU 2009 453). Nuovo testo giusta il n. I
+dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5339).
+
+1
+
+832.103
 Art. 2
+
+Assicurazione contro le malattie
 
 Strutturazione da parte dei Cantoni
 
@@ -59,24 +88,9 @@ b.
 in una o più categorie di fornitori di prestazioni non vengano più autorizzate
 nuove ammissioni ad esercitare a carico dell’assicurazione obbligatoria
 contro le malattie fintanto che sul proprio territorio la densità della copertura
-
-RU 2002 2549
-1
-RS 832.10
-2
-Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
-(RU 2009 453).
-3
-Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 453).
-
-1
-
-832.103
-
-Assicurazione contro le malattie
-
 sanitaria secondo l’allegato 2 sia maggiore di quella esistente nella regione
 cui il Cantone appartiene secondo l’allegato 2 o nella Svizzera intera.
+
 2 I Cantoni tengono altresì conto della densità della copertura sanitaria nei Cantoni
 
 limitrofi, nella regione cui appartengono secondo l’allegato 2 e nella Svizzera intera.
@@ -87,7 +101,7 @@ Ammissioni eccezionali
 In ciascuna categoria contingentata di fornitori di prestazioni i Cantoni possono
 ammettere un numero di fornitori maggiore di quello stabilito nell’allegato 1 qualora
 nella categoria considerata la densità della copertura sanitaria risulti insufficiente.
-Art. 3a4
+Art. 3a6
 
 Decadenza delle ammissioni
 
@@ -99,22 +113,49 @@ carico dell’assicurazione obbligatoria contro le malattie.
 3 I Cantoni possono prorogare su richiesta questo termine se in singoli casi esso non
 
 può essere osservato per giusti motivi, in particolare per causa di malattia, di maternità o di perfezionamento.
-Art. 4
+Art. 47
 
 Annuncio obbligatorio
 
-I Cantoni annunciano:
+1 I Cantoni annunciano:
+
 a.
 
-all’Ufficio federale della sanità pubblica5, le disposizioni emanate in virtù
-dell’articolo 2;
+all’Ufficio federale della sanità le disposizioni emanate in virtù dell’articolo 2;
 
 b.
 
-all’organizzazione degli assicuratori «santésuisse», regolarmente tutte le
-ammissioni autorizzate o negate in virtù della presente ordinanza.
+all’organizzazione degli assicuratori «santésuisse», regolarmente, tutte le
+ammissioni autorizzate o negate in virtù della presente ordinanza e i medici
+che esercitano nel settore ambulatoriale ospedaliero secondo l’articolo 39
+LAMal.
 
-Art. 56
+2 Gli istituti secondo l’articolo 36a LAMal annunciano al Cantone, entro il termine
+
+di un mese, qualsiasi variazione relativa al numero dei medici che vi esercitano, al
+periodo di impiego e alle categorie secondo l’allegato 1 in cui tali medici esercitano.
+
+6
+7
+
+2
+
+Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5339).
+
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
+
+3 Gli ospedali secondo l’articolo 39 LAMal annunciano al Cantone, entro il termine
+
+di un mese, qualsiasi variazione relativa al numero dei medici che vi esercitano nel
+settore ambulatoriale, al periodo di impiego, alle categorie secondo l’allegato 1 in
+cui tali medici esercitano, nonché al tasso di occupazione impiegato per il settore
+ambulatoriale.
+Art. 58
 
 Disposizioni transitorie
 
@@ -128,52 +169,40 @@ di cui all’articolo 3a capoverso 3.
 
 un’ammissione prima dell’entrata in vigore della modifica del 25 maggio 2005. Il
 termine decorre a contare dall’entrata in vigore della modifica del 25 maggio 2005.
-4
-5
-6
+3 Le autorizzazioni rilasciate prima del 1° gennaio 2010 rimangono in vigore. I
 
-2
+Cantoni non possono far dipendere dall’esistenza di un bisogno l’attività di medici
+che esercitavano nel settore ambulatoriale ospedaliero secondo l’articolo 39 LAMal
+prima di un’eventuale introduzione di una regolamentazione conformemente
+all’articolo 1a e che continuano a esercitare in tale settore.9
+4 Entro 60 giorni dall’entrata in vigore della modifica del 21 ottobre 2009, gli istituti
 
-Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
-(RU 2005 2353).
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
-
-832.103
-
-3 Gli istituti secondo l’articolo 36a LAMal non necessitano di un’autorizzazione per
-
-l’attività dei medici che già vi esercitano all’entrata in vigore della modifica del
-14 gennaio 2009. Entro 60 giorni dall’entrata in vigore della modifica del 14 gennaio 2009 detti istituti comunicano al Cantone i nominativi di tali medici e le categorie in cui questi ultimi esercitano. Ogni aumento del numero di medici che esercitano in detti istituti è subordinato ad autorizzazione. L’articolo 1a capoverso 4 si
-applica per analogia.7
+secondo l’articolo 36a LAMal e gli ospedali secondo l’articolo 39 LAMal comunicano al Cantone i dati di cui all’articolo 4 capoversi 2 e 3 validi al momento
+dell’entrata in vigore.10
 Art. 6
 
-Entrata in vigore e durata di validità8
+Entrata in vigore e durata di validità11
 
 1 La presente ordinanza entra in vigore il 4 luglio 2002 con effetto sino all’entrata in
 
-vigore di una normativa sostitutiva in materia di ammissione di fornitori di
-prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie,
-ma al più tardi sino al 3 luglio 2005.
-2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.9
-3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+vigore di una normativa sostitutiva in materia di ammissione di fornitori di prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie, ma al
+più tardi sino al 3 luglio 2005.
+2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.12
 
-2009.10
-
-7
 8
 9
 10
+11
+12
 
-Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 453).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
+(RU 2005 2353).
+Introdotto dal n. I dell’O del 14 gen. 2009 (RU 2009 453). Nuovo testo giusta il n. I
+dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5339).
+Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5339).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
 Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 2008 3165).
 
 3
 
@@ -181,7 +210,25 @@ Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 200
 
 Assicurazione contro le malattie
 
-Allegato 111
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2009.13
+4 La durata di validità della presente ordinanza è prorogata al 31 dicembre 2011.14
+
+13
+14
+
+4
+
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 2008 3165).
+Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5339).
+
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
+
+Allegato 115
 (art. 1 e 3)
 
 Numero massimo di fornitori di prestazioni
@@ -191,8 +238,6 @@ residente in 1000
 Allergologia e
 immunologia
 clinica
-
-Medicina generale
 
 Anestesiologia
 
@@ -210,11 +255,6 @@ Vaud
 24
 1
 5
-
-629
-212
-127
-290
 
 136
 76
@@ -242,13 +282,6 @@ Soletta
 1
 0
 
-839
-507
-98
-33
-75
-126
-
 75
 41
 22
@@ -272,11 +305,6 @@ Basilea Città
 0
 0
 
-446
-222
-133
-91
-
 33
 25
 4
@@ -287,8 +315,6 @@ Zurigo
 1271.0
 
 1
-
-740
 
 66
 
@@ -318,15 +344,6 @@ Turgovia
 3
 0
 0
-
-548
-32
-6
-23
-111
-220
-45
-111
 
 19
 3
@@ -361,14 +378,6 @@ Zugo
 0
 0
 
-344
-175
-14
-22
-63
-14
-56
-
 24
 18
 0
@@ -383,8 +392,6 @@ Ticino
 
 0
 
-123
-
 25
 
 Totale Svizzera
@@ -393,20 +400,18 @@ Totale Svizzera
 
 40
 
-3669
-
 378
 
-11
+15
 
-4
+Nuovo testo giusta il n. II dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5339).
 
-Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
+5
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Angiologia
 
@@ -619,11 +624,12 @@ Totale Svizzera
 
 340
 
-5
+6
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Endocrinologiadiabetologia
 
@@ -835,17 +841,14 @@ Ticino
 
 Totale Svizzera
 
-6
+7
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Chirurgia del cuore Malattie infettive
 e dei vasi toracici
-
-Medicina interna
 
 Medicina
 intensiva
@@ -864,11 +867,6 @@ Vaud
 6
 0
 1
-
-602
-301
-73
-228
 
 18
 13
@@ -896,13 +894,6 @@ Soletta
 1
 0
 
-534
-341
-52
-17
-61
-63
-
 2
 2
 0
@@ -926,11 +917,6 @@ Basilea Città
 0
 0
 
-301
-103
-82
-116
-
 2
 2
 0
@@ -941,8 +927,6 @@ Zurigo
 2
 
 3
-
-367
 
 4
 
@@ -972,15 +956,6 @@ Turgovia
 1
 0
 0
-
-225
-7
-5
-4
-61
-90
-16
-42
 
 2
 0
@@ -1015,14 +990,6 @@ Zugo
 0
 1
 
-146
-78
-11
-5
-23
-6
-23
-
 0
 0
 0
@@ -1037,8 +1004,6 @@ Ticino
 
 1
 
-138
-
 1
 
 Totale Svizzera
@@ -1047,22 +1012,17 @@ Totale Svizzera
 
 19
 
-2313
-
 29
 
-7
+8
 
-832.103
-
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Cardiologia
 
 Chirurgia
 mascello-facciale
-
-Pediatria
 
 Psichiatria e
 psicoterapia
@@ -1083,11 +1043,6 @@ Vaud
 5
 1
 4
-
-249
-129
-26
-94
 
 100
 48
@@ -1115,13 +1070,6 @@ Soletta
 1
 0
 
-156
-81
-17
-8
-26
-24
-
 60
 36
 6
@@ -1145,11 +1093,6 @@ Basilea Città
 1
 4
 
-108
-45
-33
-30
-
 58
 14
 18
@@ -1160,8 +1103,6 @@ Zurigo
 73
 
 11
-
-153
 
 72
 
@@ -1192,15 +1133,6 @@ Turgovia
 1
 0
 
-79
-3
-0
-2
-13
-43
-6
-12
-
 36
 3
 0
@@ -1234,14 +1166,6 @@ Zugo
 0
 0
 
-52
-19
-3
-1
-12
-4
-13
-
 15
 10
 0
@@ -1256,8 +1180,6 @@ Ticino
 
 3
 
-38
-
 2
 
 Totale Svizzera
@@ -1266,16 +1188,15 @@ Totale Svizzera
 
 46
 
-835
-
 343
-
-8
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+9
+
+832.103
+
+Assicurazione contro le malattie
 
 Chirurgia
 pediatrica
@@ -1490,11 +1411,12 @@ Totale Svizzera
 
 117
 
-9
+10
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Nefrologia
 
@@ -1706,12 +1628,11 @@ Totale Svizzera
 
 16
 
-10
+11
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Oftalmologia
 
@@ -1926,11 +1847,12 @@ Totale Svizzera
 
 29
 
-11
+12
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Medicina
 farmacologica
@@ -2145,14 +2067,11 @@ Totale Svizzera
 
 170
 
-12
+13
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
-
-Medico generico
+Assicurazione contro le malattie
 
 Prevenzione e
 salute pubblica
@@ -2166,11 +2085,6 @@ Regione del Lemano
 Ginevra
 Vallese
 Vaud
-
-392
-191
-48
-153
 
 8
 5
@@ -2193,13 +2107,6 @@ Friburgo
 Giura
 Neuchâtel
 Soletta
-
-204
-108
-29
-7
-32
-28
 
 4
 3
@@ -2228,11 +2135,6 @@ Argovia
 Basilea Campagna
 Basilea Città
 
-104
-45
-27
-32
-
 0
 0
 0
@@ -2250,8 +2152,6 @@ Basilea Città
 
 Zurigo
 
-226
-
 2
 
 487
@@ -2266,15 +2166,6 @@ Grigioni
 San Gallo
 Sciaffusa
 Turgovia
-
-128
-3
-1
-4
-27
-62
-6
-25
 
 0
 0
@@ -2311,14 +2202,6 @@ Svitto
 Uri
 Zugo
 
-65
-31
-2
-5
-13
-4
-10
-
 0
 0
 0
@@ -2345,15 +2228,13 @@ Zugo
 
 Ticino
 
-82
-
 2
 
 66
 
 10
 
-1201
+Totale Svizzera
 
 16
 
@@ -2361,13 +2242,12 @@ Ticino
 
 226
 
-Totale Svizzera
-
-13
+14
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Radio-oncologia/
 radioterapia
@@ -2582,18 +2462,15 @@ Totale Svizzera
 
 25
 
-14
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+15
 
 832.103
+
+Assicurazione contro le malattie
 
 Urologia
 
 Dentisti
-
-Chiropratici
 
 Farmacisti
 
@@ -2611,11 +2488,6 @@ Vaud
 293
 128
 355
-
-73
-31
-10
-32
 
 543
 172
@@ -2643,13 +2515,6 @@ Soletta
 88
 113
 
-73
-45
-10
-1
-12
-5
-
 357
 184
 67
@@ -2673,11 +2538,6 @@ Basilea Città
 131
 147
 
-27
-12
-5
-10
-
 222
 112
 37
@@ -2688,8 +2548,6 @@ Zurigo
 29
 
 765
-
-40
 
 226
 
@@ -2719,15 +2577,6 @@ Turgovia
 194
 38
 81
-
-26
-1
-0
-0
-7
-10
-4
-4
 
 133
 5
@@ -2762,14 +2611,6 @@ Zugo
 11
 53
 
-23
-15
-1
-0
-3
-0
-4
-
 69
 36
 2
@@ -2784,235 +2625,16 @@ Ticino
 
 190
 
-7
-
 174
 
 157
 
 3920
 
-269
-
 1724
 
 Totale Svizzera
 
-15
-
-832.103
-
-Assicurazione contro le malattie
-
-Laboratori
-
-Fisioterapisti
-
-Infermieri
-
-Levatrici
-
-Regione del Lemano
-Ginevra
-Vallese
-Vaud
-
-61
-22
-7
-32
-
-1128
-452
-162
-514
-
-302
-136
-51
-115
-
-167
-62
-36
-69
-
-Mittelland
-Berna
-Friburgo
-Giura
-Neuchâtel
-Soletta
-
-45
-21
-7
-1
-12
-4
-
-1065
-669
-119
-29
-117
-131
-
-318
-122
-80
-18
-73
-25
-
-341
-238
-38
-7
-26
-32
-
-Svizzera
-nord-occidentale
-Argovia
-Basilea Campagna
-Basilea Città
-
-21
-6
-3
-12
-
-810
-295
-286
-229
-
-114
-62
-35
-17
-
-129
-68
-39
-22
-
-Zurigo
-
-27
-
-787
-
-142
-
-170
-
-Svizzera orientale
-Appenzello Esterno
-Appenzello Interno
-Glarona
-Grigioni
-San Gallo
-Sciaffusa
-Turgovia
-
-16
-0
-0
-0
-5
-7
-1
-3
-
-620
-26
-8
-26
-150
-219
-67
-124
-
-148
-7
-0
-2
-32
-44
-12
-51
-
-177
-8
-5
-4
-52
-73
-7
-28
-
-Svizzera centrale
-Lucerna
-Nidvaldo
-Obvaldo
-Svitto
-Uri
-Zugo
-
-5
-2
-0
-0
-1
-0
-2
-
-383
-198
-25
-25
-57
-12
-66
-
-32
-20
-1
-1
-7
-1
-2
-
-94
-43
-3
-7
-16
-9
-16
-
-Ticino
-
-14
-
-277
-
-201
-
-42
-
-Totale Svizzera
-
-189
-
-5070
-
-1257
-
-1120
-
 16
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
@@ -3020,324 +2642,13 @@ a carico dell’assicurazione obbligatoria contro le malattie
 
 832.103
 
-Ergoterapisti
-
-Organizzazioni
-d’ergoterapia
-
-Logopedisti
-
-Organizzazioni
-di cure e d’aiuto
-a domicilio
-(Spitex)
-
-Regione del Lemano
-Ginevra
-Vallese
-Vaud
-
-67
-13
-13
-41
-
-33
-9
-3
-21
-
-125
-48
-24
-53
-
-82
-8
-9
-65
-
-Mittelland
-Berna
-Friburgo
-Giura
-Neuchâtel
-Soletta
-
-86
-62
-10
-2
-7
-5
-
-25
-11
-3
-0
-5
-6
-
-126
-55
-17
-15
-35
-4
-
-250
-149
-23
-3
-24
-51
-
-Svizzera
-nord-occidentale
-Argovia
-Basilea Campagna
-Basilea Città
-
-65
-37
-13
-15
-
-12
-5
-4
-3
-
-52
-20
-10
-22
-
-159
-102
-32
-25
-
-Zurigo
-
-106
-
-38
-
-46
-
-161
-
-Svizzera orientale
-Appenzello Esterno
-Appenzello Interno
-Glarona
-Grigioni
-San Gallo
-Sciaffusa
-Turgovia
-
-78
-4
-1
-5
-10
-30
-9
-19
-
-22
-1
-0
-1
-8
-8
-0
-4
-
-59
-4
-1
-1
-15
-27
-3
-8
-
-226
-14
-2
-16
-29
-95
-25
-45
-
-Svizzera centrale
-Lucerna
-Nidvaldo
-Obvaldo
-Svitto
-Uri
-Zugo
-
-22
-16
-0
-0
-5
-0
-1
-
-17
-3
-1
-2
-7
-2
-2
-
-42
-19
-1
-1
-7
-2
-12
-
-101
-55
-3
-7
-16
-3
-17
-
-Ticino
-
-36
-
-5
-
-17
-
-22
-
-Totale Svizzera
-
-460
-
-152
-
-467
-
-1001
-
-17
-
-832.103
-
-Assicurazione contro le malattie
-
-Dietisti
-
-Regione del Lemano
-Ginevra
-Vallese
-Vaud
-
-102
-35
-14
-53
-
-Mittelland
-Berna
-Friburgo
-Giura
-Neuchâtel
-Soletta
-
-90
-46
-12
-5
-18
-9
-
-Svizzera
-nord-occidentale
-Argovia
-Basilea Campagna
-Basilea Città
-
-42
-20
-9
-13
-
-Zurigo
-
-58
-
-Svizzera orientale
-Appenzello Esterno
-Appenzello Interno
-Glarona
-Grigioni
-San Gallo
-Sciaffusa
-Turgovia
-
-41
-2
-0
-1
-7
-19
-6
-6
-
-Svizzera centrale
-Lucerna
-Nidvaldo
-Obvaldo
-Svitto
-Uri
-Zugo
-
-23
-11
-0
-2
-3
-0
-7
-
-Ticino
-
-17
-
-Totale Svizzera
-
-373
-
-18
-
-832.103
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
-
-Allegato 212
+Allegato 216
 (art. 2)
 
 Densità della copertura sanitaria per ogni 100 000 abitanti
 Allergologia e
-Medicina generale
-immunologia clinica
-
 Anestesiologia
+immunologia clinica
 
 Angiologia
 
@@ -3350,11 +2661,6 @@ Vaud
 5.6
 0.4
 0.8
-
-46.2
-49.5
-44.8
-44.7
 
 10.0
 17.8
@@ -3379,13 +2685,6 @@ Soletta
 0.0
 0.6
 0.0
-
-49.7
-52.9
-39.4
-48.6
-44.6
-51.3
 
 4.4
 4.3
@@ -3412,11 +2711,6 @@ Basilea Città
 0.0
 0.0
 
-44.0
-39.7
-50.6
-47.7
-
 3.3
 4.5
 1.5
@@ -3430,8 +2724,6 @@ Basilea Città
 Zurigo
 
 0.1
-
-58.2
 
 5.2
 
@@ -3454,15 +2746,6 @@ Turgovia
 0.7
 0.0
 0.0
-
-51.7
-60.7
-40.9
-60.1
-58.1
-48.0
-60.7
-48.0
 
 1.8
 5.7
@@ -3498,14 +2781,6 @@ Zugo
 0.0
 0.0
 
-49.4
-49.6
-36.5
-66.6
-47.1
-40.3
-54.3
-
 3.4
 5.1
 0.0
@@ -3526,31 +2801,28 @@ Ticino
 
 0.0
 
-38.9
-
 7.9
 
 1.6
 
-12
-
-Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
-
-19
-
-832.103
-
 Totale Svizzera
 
-Assicurazione contro le malattie
-
 0.5
-
-49.5
 
 5.1
 
 0.6
+
+16
+
+Nuovo testo giusta il n. II dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5339).
+
+17
+
+832.103
+
+Assicurazione contro le malattie
 
 Medicina
 del lavoro
@@ -3763,7 +3035,7 @@ Totale Svizzera
 
 1.4
 
-20
+18
 
 832.103
 
@@ -3982,15 +3254,13 @@ Totale Svizzera
 
 0.3
 
-21
+19
 
 832.103
 
 Assicurazione contro le malattie
 
 Malattie infettive
-
-Medicina interna
 
 Medicina intensiva
 
@@ -4005,11 +3275,6 @@ Vaud
 1.4
 0.0
 0.2
-
-44.3
-70.3
-25.7
-35.2
 
 1.3
 3.0
@@ -4034,13 +3299,6 @@ Soletta
 1.5
 0.6
 0.0
-
-31.6
-35.6
-20.9
-25.0
-36.3
-25.6
 
 0.1
 0.2
@@ -4067,11 +3325,6 @@ Basilea Città
 0.0
 0.0
 
-29.7
-18.4
-31.2
-60.8
-
 0.2
 0.4
 0.0
@@ -4085,8 +3338,6 @@ Basilea Città
 Zurigo
 
 0.2
-
-28.9
 
 0.3
 
@@ -4109,15 +3360,6 @@ Turgovia
 0.2
 0.0
 0.0
-
-21.2
-13.3
-34.1
-10.4
-31.9
-19.7
-21.6
-18.1
 
 0.2
 0.0
@@ -4153,14 +3395,6 @@ Zugo
 0.0
 1.0
 
-21.0
-22.1
-28.7
-15.1
-17.2
-17.3
-22.3
-
 0.0
 0.0
 0.0
@@ -4181,8 +3415,6 @@ Ticino
 
 0.3
 
-43.6
-
 0.3
 
 4.7
@@ -4191,23 +3423,17 @@ Totale Svizzera
 
 0.3
 
-31.2
-
 0.4
 
 4.9
 
-22
-
-832.103
+20
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
-Chirurgia mascello- Pediatria
+Chirurgia mascello- Psichiatria e
 facciale
-
-Psichiatria e
 psicoterapia
 infantile e
 dell’adolescenza
@@ -4224,11 +3450,6 @@ Vaud
 1.2
 0.4
 0.6
-
-18.3
-30.1
-9.2
-14.5
 
 7.4
 11.2
@@ -4253,13 +3474,6 @@ Soletta
 0.0
 0.6
 0.0
-
-9.2
-8.4
-6.8
-11.8
-15.5
-9.8
 
 3.6
 3.8
@@ -4286,11 +3500,6 @@ Basilea Città
 0.4
 2.1
 
-10.7
-8.1
-12.6
-15.7
-
 5.7
 2.5
 6.8
@@ -4304,8 +3513,6 @@ Basilea Città
 Zurigo
 
 0.9
-
-12.0
 
 5.7
 
@@ -4328,15 +3535,6 @@ Turgovia
 1.1
 1.3
 0.0
-
-7.5
-5.7
-0.0
-5.2
-6.8
-9.4
-8.1
-5.2
 
 3.4
 5.7
@@ -4372,14 +3570,6 @@ Zugo
 0.0
 0.0
 
-7.5
-5.4
-7.8
-3.0
-9.0
-11.5
-12.6
-
 2.2
 2.8
 0.0
@@ -4400,8 +3590,6 @@ Ticino
 
 0.9
 
-12.0
-
 0.6
 
 0.3
@@ -4410,13 +3598,13 @@ Totale Svizzera
 
 0.6
 
-11.3
-
 4.6
 
 0.3
 
-23
+832.103
+
+21
 
 832.103
 
@@ -4633,7 +3821,7 @@ Totale Svizzera
 
 0.6
 
-24
+22
 
 832.103
 
@@ -4849,7 +4037,7 @@ Totale Svizzera
 
 8.9
 
-25
+23
 
 832.103
 
@@ -5069,9 +4257,7 @@ Totale Svizzera
 
 0.1
 
-26
-
-832.103
+24
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
@@ -5084,8 +4270,6 @@ ricostruttiva ed
 estetica
 
 Pneumologia
-
-Medico generico
 
 Regione del Lemano
 Ginevra
@@ -5106,11 +4290,6 @@ Vaud
 4.4
 4.2
 3.4
-
-28.8
-44.6
-16.9
-23.6
 
 Mittelland
 Berna
@@ -5140,13 +4319,6 @@ Soletta
 2.4
 1.2
 
-12.1
-11.3
-11.7
-10.3
-19.0
-11.4
-
 Svizzera
 nord-occidentale
 Argovia
@@ -5168,11 +4340,6 @@ Basilea Città
 2.7
 2.6
 
-10.3
-8.1
-10.3
-16.8
-
 Zurigo
 
 0.8
@@ -5180,8 +4347,6 @@ Zurigo
 1.5
 
 2.0
-
-17.8
 
 Svizzera orientale
 Appenzello Esterno
@@ -5219,15 +4384,6 @@ Turgovia
 1.3
 0.4
 
-12.1
-5.7
-6.8
-10.4
-14.1
-13.5
-8.1
-10.8
-
 Svizzera centrale
 Lucerna
 Nidvaldo
@@ -5260,14 +4416,6 @@ Zugo
 2.9
 1.9
 
-9.3
-8.8
-5.2
-15.1
-9.7
-11.5
-9.7
-
 Ticino
 
 3.5
@@ -5275,8 +4423,6 @@ Ticino
 1.6
 
 2.8
-
-25.9
 
 Totale Svizzera
 
@@ -5286,9 +4432,9 @@ Totale Svizzera
 
 2.3
 
-16.2
+832.103
 
-27
+25
 
 832.103
 
@@ -5506,7 +4652,7 @@ Totale Svizzera
 
 0.1
 
-28
+26
 
 832.103
 
@@ -5724,7 +4870,7 @@ Totale Svizzera
 
 2.1
 
-29
+27
 
 832.103
 
@@ -5732,11 +4878,7 @@ Assicurazione contro le malattie
 
 Dentisti
 
-Chiropratici
-
 Farmacisti
-
-Laboratori
 
 Regione del Lemano
 Ginevra
@@ -5748,20 +4890,10 @@ Vaud
 45.1
 54.7
 
-5.4
-7.2
-3.5
-4.9
-
 39.9
 40.2
 39.8
 39.8
-
-4.5
-5.1
-2.5
-4.9
 
 Mittelland
 Berna
@@ -5777,26 +4909,12 @@ Soletta
 52.3
 46.0
 
-4.3
-4.7
-4.0
-1.5
-7.1
-2.0
-
 21.1
 19.2
 27.0
 29.4
 33.9
 11.8
-
-2.7
-2.2
-2.8
-1.5
-7.1
-1.6
 
 Svizzera
 nord-occidentale
@@ -5809,30 +4927,16 @@ Basilea Città
 49.8
 77.1
 
-2.7
-2.1
-1.9
-5.2
-
 21.9
 20.0
 14.1
 38.3
 
-2.1
-1.1
-1.1
-6.3
-
 Zurigo
 
 60.2
 
-3.1
-
 17.8
-
-2.1
 
 Svizzera orientale
 Appenzello Esterno
@@ -5852,15 +4956,6 @@ Turgovia
 51.2
 35.0
 
-2.5
-1.9
-0.0
-0.0
-3.7
-2.2
-5.4
-1.7
-
 12.5
 9.5
 6.8
@@ -5869,15 +4964,6 @@ Turgovia
 10.7
 18.9
 10.4
-
-1.5
-0.0
-0.0
-0.0
-2.6
-1.5
-1.3
-1.3
 
 Svizzera centrale
 Lucerna
@@ -5895,14 +4981,6 @@ Zugo
 31.7
 51.4
 
-3.3
-4.3
-2.6
-0.0
-2.2
-0.0
-3.9
-
 9.9
 10.2
 5.2
@@ -5911,466 +4989,16 @@ Zugo
 8.6
 13.6
 
-0.7
-0.6
-0.0
-0.0
-0.7
-0.0
-1.9
-
 Ticino
 
 60.0
 
-2.2
-
 55.0
-
-4.4
 
 Totale Svizzera
 
 52.9
 
-3.6
-
 23.3
 
-2.6
-
-30
-
-832.103
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
-
-Fisioterapisti
-
-Infermieri
-
-Levatrici
-
-Ergoterapisti
-
-Regione del Lemano
-Ginevra
-Vallese
-Vaud
-
-82.9
-105.6
-57.1
-79.3
-
-22.2
-31.8
-18.0
-17.7
-
-12.3
-14.5
-12.7
-10.6
-
-4.9
-3.0
-4.6
-6.3
-
-Mittelland
-Berna
-Friburgo
-Giura
-Neuchâtel
-Soletta
-
-63.1
-69.8
-47.9
-42.7
-69.6
-53.3
-
-18.8
-12.7
-32.2
-26.5
-43.4
-10.2
-
-20.2
-24.8
-15.3
-10.3
-15.5
-13.0
-
-5.1
-6.5
-4.0
-2.9
-4.2
-2.0
-
-Svizzera
-nord-occidentale
-Argovia
-Basilea Campagna
-Basilea Città
-
-80.0
-52.8
-108.8
-120.1
-
-11.3
-11.1
-13.3
-8.9
-
-12.7
-12.2
-14.8
-11.5
-
-6.4
-6.6
-4.9
-7.9
-
-Zurigo
-
-61.9
-
-11.2
-
-13.4
-
-8.3
-
-Svizzera orientale
-Appenzello Esterno
-Appenzello Interno
-Glarona
-Grigioni
-San Gallo
-Sciaffusa
-Turgovia
-
-58.5
-49.3
-54.5
-67.9
-78.5
-47.8
-90.3
-53.6
-
-14.0
-13.3
-0.0
-5.2
-16.7
-9.6
-16.2
-22.0
-
-16.7
-15.2
-34.1
-10.4
-27.2
-15.9
-9.4
-12.1
-
-7.4
-7.6
-6.8
-13.1
-5.2
-6.6
-12.1
-8.2
-
-Svizzera centrale
-Lucerna
-Nidvaldo
-Obvaldo
-Svitto
-Uri
-Zugo
-
-55.1
-56.1
-65.1
-75.7
-42.6
-34.5
-64.0
-
-4.6
-5.7
-2.6
-3.0
-5.2
-2.9
-1.9
-
-13.5
-12.2
-7.8
-21.2
-12.0
-25.9
-15.5
-
-3.2
-4.5
-0.0
-0.0
-3.7
-0.0
-1.0
-
-Ticino
-
-87.5
-
-63.5
-
-13.3
-
-11.4
-
-Totale Svizzera
-
-68.5
-
-17.0
-
-15.1
-
-6.2
-
-31
-
-832.103
-
-Assicurazione contro le malattie
-
-Organizzazioni
-d’ergoterapia
-
-Logopedisti
-
-Organizzazioni di
-cure e d’aiuto a
-domicilio (Spitex)
-
-Dietisti
-
-Regione del Lemano
-Ginevra
-Vallese
-Vaud
-
-2.4
-2.1
-1.1
-3.2
-
-9.2
-11.2
-8.5
-8.2
-
-6.0
-1.9
-3.2
-10.0
-
-7.5
-8.2
-4.9
-8.2
-
-Mittelland
-Berna
-Friburgo
-Giura
-Neuchâtel
-Soletta
-
-1.5
-1.1
-1.2
-0.0
-3.0
-2.4
-
-7.5
-5.7
-6.8
-22.1
-20.8
-1.6
-
-14.8
-15.5
-9.3
-4.4
-14.3
-20.8
-
-5.3
-4.8
-4.8
-7.4
-10.7
-3.7
-
-Svizzera
-nord-occidentale
-Argovia
-Basilea Campagna
-Basilea Città
-
-1.2
-0.9
-1.5
-1.6
-
-5.1
-3.6
-3.8
-11.5
-
-15.7
-18.3
-12.2
-13.1
-
-4.1
-3.6
-3.4
-6.8
-
-Zurigo
-
-3.0
-
-3.6
-
-12.7
-
-4.6
-
-Svizzera orientale
-Appenzello Esterno
-Appenzello Interno
-Glarona
-Grigioni
-San Gallo
-Sciaffusa
-Turgovia
-
-2.1
-1.9
-0.0
-2.6
-4.2
-1.7
-0.0
-1.7
-
-5.6
-7.6
-6.8
-2.6
-7.8
-5.9
-4.0
-3.5
-
-21.3
-26.6
-13.6
-41.8
-15.2
-20.7
-33.7
-19.4
-
-3.9
-3.8
-0.0
-2.6
-3.7
-4.1
-8.1
-2.6
-
-Svizzera centrale
-Lucerna
-Nidvaldo
-Obvaldo
-Svitto
-Uri
-Zugo
-
-2.4
-0.9
-2.6
-6.1
-5.2
-5.8
-1.9
-
-6.0
-5.4
-2.6
-3.0
-5.2
-5.8
-11.6
-
-14.5
-15.6
-7.8
-21.2
-12.0
-8.6
-16.5
-
-3.3
-3.1
-0.0
-6.1
-2.2
-0.0
-6.8
-
-Ticino
-
-1.6
-
-5.4
-
-7.0
-
-5.4
-
-Totale Svizzera
-
-2.1
-
-6.3
-
-13.5
-
-5.0
-
-32
+28
