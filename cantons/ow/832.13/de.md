@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.13"
 title: "Spitalabkommen mit dem Kanton Luzern betreffend die Kostenregelung für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66160/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/66162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12837"
 format: "pdf"
 ---
@@ -62,6 +62,7 @@ Tarif
 
 Die Kosten werden pro Pflegetag verrechnet. Der Ein- und Austrittstag gilt
 je als ganzer Pflegetag.
+
 2
 
 Es werden folgende Tagespauschalen vereinbart:2
@@ -77,18 +78,18 @@ Rehabilitations-Abteilung
 Orthopädische Klinik
 Urologische Klinik
 
-2009
+2010
 Fr.
-1 950.–
-1 283.–
-1 962.–
-1 754.–
-2 843.–
-1 406.–
-717.–
-1 082.–
-1 276.–
-1 411.–
+1 970.–
+1 296.–
+1 982.–
+1 772.–
+2 871.–
+1 420.–
+724.–
+1 093.–
+1 289.–
+1 425.–
 
 Spitalabkommen mit dem Kt. Luzern betreffend die Kostenregelung
 für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital
@@ -189,9 +190,10 @@ Regierungsrat genehmigt am 14. Dezember 2004, in Kraft seit 1. Januar 2005
 (ABl 2004, 1588), Nachtrag vom 15. November 2005, vom Regierungsrat genehmigt
 am 13. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1563), Nachtrag vom
 20. September 2007, vom Regierungsrat genehmigt am 16. Oktober 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1702), und Nachtrag vom 8. Oktober 2008, vom
-Regierungsrat genehmigt am 4. November 2008, in Kraft seit 1. Januar 2009
-(ABl 2008, 1845)
-Fassung von Abs. 2 gemäss Nachtrag vom 8. Oktober 2008
+1. Januar 2008 (ABl 2007, 1702), Nachtrag vom 8. Oktober 2008, vom Regierungsrat
+genehmigt am 4. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1845), und
+Nachtrag vom 7. Dezember 2009, vom Regierungsrat genehmigt am 21. Dezember
+2009, in Kraft seit 1. Januar 2010 (ABl 2009, 2215)
+Fassung von Abs. 2 gemäss Nachtrag vom 7. Dezember 2009
 Der Regierungsrat hat dem Spitalabkommen am 4. Dezember 2001 zugestimmt
 Fassung gemäss Nachtrag vom 19. Mai/23. September 2003
