@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)"
 short: "LFMG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.51
 
 (LFMG)
-du 13 décembre 1996 (Etat le 1er janvier 2009)
+du 13 décembre 1996 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 41, al. 2 et 3, et 64bis de la constitution1,
@@ -275,8 +275,7 @@ Suisse qui sont elles-mêmes titulaires d’une autorisation initiale;
 
 b.
 
-exécute des commandes de la Confédération portant sur du matériel de
-guerre destiné à l’armée suisse;
+exécute des commandes de la Confédération portant sur du matériel de guerre destiné à l’armée suisse;
 
 c.10 titulaire d’une patente de commerce en vertu de la législation sur les armes,
 fabrique des armes à feu, des éléments essentiels, des composants spécialement conçus ou des accessoires de ces armes, des munitions ou des éléments
@@ -704,8 +703,8 @@ soupçons d’actes illicites, les dispositions plus rigoureuses du droit de pro
 sont réservées.
 2 Pour leurs contrôles, ils peuvent faire appel en cas de besoin aux organes de police
 
-des cantons et des communes, aux organes d’enquête de l’administration fédérale
-des douanes ainsi qu’au Service d’analyse et de prévention.26
+des cantons et des communes, aux organes d’enquête de l’Administration fédérale
+des douanes ainsi qu’au Service de renseignement de la Confédération.26
 24
 25
 26
@@ -715,8 +714,8 @@ des douanes ainsi qu’au Service d’analyse et de prévention.26
 Nouvelle teneur selon l’art. 17 ch. 1 de la loi du 22 mai 2002 sur les embargos, en vigueur
 depuis le 1er janv. 2003 (RS 946.231).
 RS 946.231
-Nouvelle teneur selon le ch. I 6 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
-légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+Nouvelle teneur selon le ch. I 7 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en
+vigueur depuis le 1er janv. 2010 (RO 2009 6921).
 
 Matériel de guerre - LF
 
