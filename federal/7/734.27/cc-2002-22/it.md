@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente gli impianti elettrici a bassa tensione
 734.27
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
-del 7 novembre 2001 (Stato 1° gennaio 2008)
+del 7 novembre 2001 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti elettrici (LIE);
@@ -172,10 +172,10 @@ altri impianti elettrici o da materiali elettrici.
 3 Per
 
 la compatibilità elettromagnetica di materiali incorporati o raccordati agli
-impianti vigono le disposizioni dell’ordinanza del 9 aprile 19976 sulla compatibilità
-elettromagnetica.
+impianti si applicano le disposizioni dell’ordinanza del 18 novembre 20096 sulla
+compatibilità elettromagnetica.7
 
-4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 19997 sulla protezione dalle radiazioni non ionizzanti.
+4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 19998 sulla protezione dalle radiazioni non ionizzanti.
 5 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si manifestano
 
 interferenze intollerabili ed eliminabili solo con grande dispendio, gli interessati
@@ -191,12 +191,12 @@ presentare un rapporto di sicurezza.
 2 A tal fine deve conservare la documentazione tecnica dell’impianto (ad es. schema
 
 d’installazione, piani d’installazione, manuale d’uso ecc.), che gli deve essere consegnata dal realizzatore dell’impianto o dall’elettroprogettista, per tutta la durata del
-suo funzionamento e i documenti per il rapporto di sicurezza conformemente all’articolo 37 per almeno un periodo di controllo secondo l’allegato.
 3
 4
 5
 6
 7
+8
 
 International Elettronical Commission (Commissione elettrotecnica internazionale).
 Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di
@@ -204,6 +204,8 @@ normalizzazione elettrotecnica).
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro svizzero
 d’informazioni sulle norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 RS 734.5
+Nuovo testo giusta il n. II 5 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
+elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
 RS 814.710
 
 3
@@ -212,6 +214,7 @@ RS 814.710
 
 Energia
 
+suo funzionamento e i documenti per il rapporto di sicurezza conformemente all’articolo 37 per almeno un periodo di controllo secondo l’allegato.
 3 È tenuto a fare eliminare senza indugio i difetti.
 4 Chi gestisce e utilizza direttamente un impianto elettrico di proprietà di un terzo è
 
@@ -264,13 +267,13 @@ d.
 
 ha concluso un tirocinio in una professione affine a quella di montatore o
 disegnatore elettricista o ha conseguito la maturità e concluso studi di elettrotecnica in un Politecnico federale, una Scuola universitaria professionale
-o una Scuola dei tecnici oppure ha ottenuto un diploma equivalente in un
-altro istituto d’insegnamento e può inoltre certificare lo svolgimento di
 
 Impianti a bassa tensione
 
 734.27
 
+o una Scuola dei tecnici oppure ha ottenuto un diploma equivalente in un
+altro istituto d’insegnamento e può inoltre certificare lo svolgimento di
 un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un periodo di cinque anni e ha superato un esame
 pratico;
 e.
@@ -290,7 +293,7 @@ periodo di tre anni. L’Ispettorato decide nei casi di dubbio, previa consultaz
 
 2 I particolari dell’esame pratico sono disciplinati dalla Commissione degli esami
 
-professionali e di maestria USIE8/UCS9 con la partecipazione dell’UFFT. Diverse
+professionali e di maestria USIE9/UCS10 con la partecipazione dell’UFFT. Diverse
 materie d’esame possono essere definite in base alla formazione precedente, mentre
 i settori delle norme, delle tecniche di misurazione e dei controlli degli impianti
 devono essere esaminati in ogni caso.
@@ -319,8 +322,8 @@ offrono la garanzia di rispettare le prescrizioni della presente ordinanza.
 
 generale d’installazione è accordata solo se:
 
-8
 9
+10
 
 a.
 
@@ -334,7 +337,6 @@ c.
 
 il responsabile in questione non si occupa complessivamente di più di tre
 imprese.
-
 Unione svizzera degli installatori elettricisti.
 Unione delle centrali svizzere di elettricità.
 
@@ -781,7 +783,7 @@ devono tenere una contabilità separata.
 4 L’accreditamento
 
 dei servizi d’ispezione è retto dall’ordinanza del 17 giugno
-199610 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
+199611 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
 requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
 Art. 27
 
@@ -838,7 +840,7 @@ Modifica, revoca ed estinzione dell’autorizzazione di controllo
 mane, ogni fattispecie che richiede una modifica dell’autorizzazione di controllo.
 2 L’autorizzazione di controllo è revocata se:
 
-10
+11
 
 12
 
@@ -1124,7 +1126,7 @@ Art. 41
 Tasse
 
 Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre
-199211 sull’Ispettorato federale degli impianti a corrente forte.
+199212 sull’Ispettorato federale degli impianti a corrente forte.
 Art. 42
 
 Disposizioni penali
@@ -1149,12 +1151,12 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 198912 concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 198913 concernente gli impianti elettrici a bassa tensione è abrogata.
 Art. 44
 
 Disposizioni transitorie
 
-1 e 2 ...13
+1 e 2 ...14
 3 Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 4 Il titolare, secondo il diritto anteriore, di un’autorizzazione per eseguire controlli di
 
@@ -1165,9 +1167,9 @@ controllo entro due anni dall’entrata in vigore della presente ordinanza.
 6 I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se il controllo di un impianto richiesto dal diritto anteriore non ha ancora avuto luogo al
 momento dell’entrata in vigore della presente ordinanza, deve essere eseguito secondo le prescrizioni procedurali anteriori:
 
-11
 12
 13
+14
 
 RS 734.24
 [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
