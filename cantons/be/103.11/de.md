@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129896/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -122,7 +122,7 @@ geworben wird,
 c
 
 Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen von Bund, Kanton,
-Amtsbezirken und Gemeinden.
+Amtsbezirken, Verwaltungsregionen und -kreisen sowie Gemeinden. [Fassung vom 14. 10. 2009]
 
 2 Politische Veröffentlichungen müssen den Namen der für das Inserat verantwortlichen natürlichen oder
 
@@ -194,3 +194,5 @@ BAG 02–19, in Kraft am 1. 5. 2002
 BAG 06–107, in Kraft am 1. 1. 2007
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
