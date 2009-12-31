@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124422/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/124441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.01.2007 (en vigueur)
+Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 sur l'organisation et le financement de la politique sociale
@@ -43,7 +43,7 @@ a. d'instituer un Conseil de politique sociale;
 b. de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes;
 c. de régler les modalités de financement de ces coûts.
 Art. 2
-Champ d'application 3, 4, 5
+Champ d'application 3, 4, 5, 6
 1
 La présente loi s'applique à la législation suivante :
 –
@@ -61,24 +61,26 @@ La présente loi s'applique à la législation suivante :
 –
 –
 –
+–
 
-loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV) A;
-loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) B;
-loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires (LRAPA) C;
-loi du 30 novembre 1954 sur les allocations familiales (LAlloc) D;
-loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance- maladie (LVLAMal) E;
+loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV) ;
+loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) ;
+loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires (LRAPA) ;
+loi du 30 novembre 1954 sur les allocations familiales (LAlloc) ;
+loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance- maladie (LVLAMal) ;
 loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance- vieillesse, survivants et invalidité
-(LVPC) F;
-loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) G;
-loi du 5 juillet 2005 sur l'emploi (LEmp) H;
-loi du 25 mai 1977 sur l'enseignement spécialisé (LES) I;
-loi du 4 mai 2004 sur la protection des mineurs (LProMin) J;
+(LVPC) ;
+loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) ;
+loi du 5 juillet 2005 sur l'emploi (LEmp) ;
+loi du 25 mai 1977 sur l'enseignement spécialisé (LES) ;
+...
 loi du 16 décembre 1992 d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions
-(LVLAVI) K;
-loi scolaire du 12 juin 1984 (LS) L;
-loi du 17 septembre 1985 sur l'enseignement secondaire supérieur (LESS) M;
-loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) N,
-loi du 29 mai 1985 sur la santé publique (LSP) O.
+(LVLAVI) ;
+loi scolaire du 12 juin 1984 (LS) ;
+...
+loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) ;
+loi du 29 mai 1985 sur la santé publique (LSP) ;
+loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF).
 
 Art. 3
 Catégorisation des prestations
@@ -269,7 +271,7 @@ Font partie de la répartition financière entre l'Etat et les communes les dép
 Les dépenses prises en compte sont les dépenses de l'exercice en cours.
 
 Art. 15
-Types de dépenses 4
+Types de dépenses 4, 6
 1
 Font partie de la répartition financière entre l'Etat et les communes les types de dépenses suivants :
 a.
@@ -278,13 +280,6 @@ c.
 d.
 e.
 f.
-g.
-h.
-i.
-j.
-k.
-l.
-2
 
 les aides et autres prestations financières ou non financières individuelles ;
 les mesures d'insertion professionnelle et les mesures d'insertion sociale pour les personnes en difficulté ;
@@ -294,40 +289,34 @@ les subventions aux organismes en milieu ouvert offrant des prestations au nivea
 les subventions aux organismes en milieu ouvert offrant des prestations au niveau régional et celles aux
 organismes n'offrant pas de prestations directes aux bénéficiaires, sous réserve des compétences du Conseil en
 vertu de l'article 10, lettre d de la présente loi et de celles du Conseil d'Etat ;
-les subventions aux associations régionales et aux autres organes appliquant la LASV A;
-les frais de formation du personnel appliquant l'action sociale cantonale, en vertu de l'article 18 de la LASV ;
-les charges du Centre d'orientation et de formation professionnelles (ci-après : COFOP) et de l'Ecole cantonale
-pour enfants sourds (ci-après : ECES) ;
-les frais liés à l'accueil des requérants d'asile qui incombent au canton et les frais de scolarisation des enfants de
+g. les subventions aux associations régionales et aux autres organes appliquant la LASV A;
+h. les frais de formation du personnel appliquant l'action sociale cantonale, en vertu de l'article 18 de la LASV ;
+i. les charges de l'Ecole cantonale pour enfants sourds (ci-après : ECES) ;
+j. les frais liés à l'accueil des requérants d'asile qui incombent au canton et les frais de scolarisation des enfants de
 requérants d'asile, pour autant dans ce dernier cas qu'il s'agisse de frais ordinairement à charge des communes ;
-les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches similaires à
+k. les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches similaires à
 celles assumées par les institutions, lieux et associations cités aux lettres d et g du présent article ;
-la participation financière cantonale prévue par la LACI B.
-
+l. la participation financière cantonale prévue par la LACI B.
+2
 Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
-
 Art. 16
-Revenus et remboursements
+Revenus et remboursements 6
 1
 Tous les revenus et remboursements liés aux dépenses mentionnées à l'article 15 sont à déduire des dépenses faisant partie
 de la répartition financière entre l'Etat et les communes.
 2
 
 Ne font pas partie des revenus déductibles :
-a.
-b.
-c.
 
-l'allocation et l'utilisation de fonds ;
-les amortissements ;
-les loyers et revenus d'immeubles, à l'exception de ceux du COFOP et de l'ECES.
+a. l'allocation et l'utilisation de fonds ;
+b. les amortissements ;
+c. les loyers et revenus d'immeubles, à l'exception de ceux de l'ECES.
+3
+Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 
 850.01
-3
 
 L. organisation et financement politique sociale
-
-Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 
 Art. 17
 Répartition entre Etat et communes
@@ -337,6 +326,39 @@ Les dépenses de l'Etat engagées en vertu de l'article 15 sont à la charge des
 
 Un règlement fixe les modalités de la facturation aux communes et celles du versement de la contribution financière de
 celles-ci.
+Art. 17a
+Adaptations de la répartition 6
+1
+Dès l'entrée en vigueur de la loi du 2 juin 2009 modifiant la présente loi, la répartition prévue à l'article 17 est adaptée
+comme suit :
+a.
+
+b.
+
+c.
+d.
+
+la charge financière supplémentaire nette résultant pour l'Etat de la différence entre les comptes de l'année qui
+précède cette entrée en vigueur et ceux qui résultent de la répartition fondée sur l'application de cette nouvelle
+loi fera l'objet d'une compensation, selon des modalités qui seront proposées par le Conseil d'Etat dans un
+projet de modification du décret du 2 octobre 2007 réglant les modalités d'application de l'impact financier de
+la RPT sur les communes vaudoises pour la facture sociale (DRPTC) Aou dans un autre projet de loi ou de
+décret approprié.
+les évolutions respectives des dépenses nettes des différents régimes concernés par cette modification sont pris
+en compte de la façon suivante :
+1. la différence, dans les comptes des exercices successifs, entre les dépenses nettes cumulées engagées selon
+la loi du 4 mai 2004 sur la protection des mineurs (LProMin) Bet pour le Centre d'orientation et de
+formation professionnelles (COFOP), d'une part, et celles relatives aux bourses d'études, d'autre part, est
+déterminante, déduction faite du montant pour les frais d'entretien des jeunes adultes faisant partie du
+programme d'insertion par la formation professionnelle au bénéfice d'une bourse d'études ;
+2. si la différence citée sous chiffre 1 augmente, la moitié de cette augmentation est imputable aux
+communes, conformément à l'article 17 ; si cette différence diminue, la moitié de cette diminution est
+déduite du montant porté à la charge des communes en vertu de cette même disposition;
+les conséquences financières découlant des lettres a) et b) font l'objet d'une validation par l'Etat et les
+communes ;
+le Contrôle cantonal des finances tient compte des dispositions qui précèdent dans son examen annuel de la
+conformité de la facture sociale.
+
 Art. 18
 Répartition entre communes
 1
@@ -363,7 +385,7 @@ Tableau des modifications ( LOF )
 850.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2010
 
 Loi sur l'organisation et le financement de la politique sociale (LOF)
 du 24.11.2003
@@ -429,7 +451,7 @@ modif. en
 (RA/FAO 21.06.2005)
 
 Alinéa(s)
-t 1, 2 et 3
+1 tt 1, 2 et 3
 h,i
 g
 
@@ -533,6 +555,7 @@ Etat
 Modification
 
 Alinéa(s)
+1 tt 7
 
 850.01-04
 
@@ -564,20 +587,24 @@ EMPL :
 
 Art.
 2
-15
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Modification
 
-Alinéa(s)
-1 tt12-14
-1j
+historique
 
-historique
-historique
+15
+
+Alinéa(s)
+1 tt 12, 13 et
+14
+1j
 
 850.01-05
 
@@ -608,7 +635,7 @@ Etat
 Introduction
 
 Alinéa(s)
-1 tt15
+1 tt 15
 
 850.01-06
 
@@ -632,12 +659,16 @@ Art.
 17a
 
 Alinéa(s)
-1 tt10,tt13
-1 tt16
+1 tt 10 et 13
+1 tt 16
 1i
 2c
 
+850.01-07
+
 En vigueur le
+
+modif. en
 
 Etat
 Abrogation
@@ -645,6 +676,42 @@ Introduction
 Modification
 Modification
 Introduction
+
+(RA/FAO 22.06.2010)
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 17.08.2010)
+
+bloc le 15.06.2010
+Actes liés
+Art.
+2
+2
+15
+16
+18
+
+Alinéa(s)
+1 d,f
+1 i,l
+1 i,j
+2c
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
 
 historique
 historique
@@ -662,34 +729,57 @@ lien vers acte en vigueur
 
 Loi sur l'organisation et le financement de la politique sociale (LOF)
 du 24.11.2003
-Art. 2 lien vers article
+Art. 2
+
+lien vers article
+
 Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
-417.51)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
 Comm. C : Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires ( RSV 850.36)
-Comm. D : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations
-cantonales en faveur de la famille ( RSV 836.01)
-Comm. E : Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-maladie (
-RSV 832.01)
-Comm. F : Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI ( RSV 831.21)
-Comm. F : Actuellement loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (RSV 831.21)
+Comm. D : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+prestations cantonales en faveur de la famille (RSV 836.01)
+Comm. E : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( RSV 832.01)
+Comm. F : Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+invalidité (RSV 831.21)
 Comm. G : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
 Comm. H : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
-Comm. I : Loi du 25.05.1977 sur l'enseignement spécialisé ( RSV 417.31)
-Comm. J : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
-Comm. K : Actuellement loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux
-victimes d'infractions ( RSV 312.41)
-Comm. L : Loi scolaire du 12.06.1984 ( RSV 400.01)
-Comm. M : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
-Comm. N : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
-142.21)
-Comm. O : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. I : Loi du 24.02.2009 d'application
+victimes d'infractions (RSV 312.41)
 
-Art. 4 lien vers article
+de
+
+la
+
+loi
+
+fédérale
+
+du
+
+23.03.2007
+
+sur
+
+l'aide
+
+aux
+
+Comm. J : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+Comm. K : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. L : Loi du 11.09.1973 sur l'aide aux études et à la formation professionnelle ( RSV 416.11)
+
+Art. 4
+
+lien vers article
+
 Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
-Art. 5 lien vers article
+Art. 5
+
+lien vers article
+
 Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 10 lien vers article
@@ -697,8 +787,13 @@ Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 15 lien vers article
 Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité
-(RS 837.0)
+Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+
+Art. 17a lien vers article
+Comm. A : Décret du 02.10.2007 réglant les modalités d'application de l'impact ﬁnancier de la RPT sur les
+communes vaudoises pour la facture sociale ( RSV 175.516)
+Comm. B : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
 
 Art. 18 lien vers article
 
