@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20081001-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 26 novembre 2003 (Stato 1° ottobre 2008)
+del 26 novembre 2003 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2, 22 capoverso 4, 23 capoverso 1, 48 capoverso 2, 49,
@@ -136,7 +136,7 @@ RS 916.40
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6427).
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 916.341
 
@@ -265,7 +265,7 @@ RS 912.1
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6427).
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 916.341
 
@@ -406,7 +406,7 @@ glieli trasmette.
 
 6
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 916.341
 
@@ -579,7 +579,10 @@ definite nel capoverso 3 lettera b.
 
 4bis I periodi d’importazione di cui ai capoversi 3 e 4 non devono sovrapporsi né
 superare l’anno civile.18
+5 Si è in presenza di casi motivati ai sensi del capoverso 4 quando le cerchie interes-
 
+sate sottopongono all’Ufficio federale proposte decise con una maggioranza di due
+terzi tanto a livello di produzione quanto a livello di lavorazione e commercio.
 17
 18
 
@@ -587,17 +590,12 @@ superare l’anno civile.18
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
-Introdotto adl n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
+Introdotto adl n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 916.341
 
-5 Si è in presenza di casi motivati ai sensi del capoverso 4 quando le cerchie interes-
-
-sate sottopongono all’Ufficio federale proposte decise con una maggioranza di due
-terzi tanto a livello di produzione quanto a livello di lavorazione e commercio.
 6 In caso di difficoltà logistiche dovute a cause di forza maggiore, l’Ufficio federale
 
 può, in via eccezionale, prorogare adeguatamente il periodo d’importazione per le
@@ -644,20 +642,10 @@ a commercializzare la carne da importare esclusivamente in un proprio punto di v
 
 a.
 
-19
-
 vendono a titolo commerciale esclusivamente carne kasher e prodotti a base
 di tale carne e dispongono di magazzini o banchi accessibili al pubblico;
 
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-
-9
-
-916.341
 b.
-
-Agricoltura
 
 fanno in modo che l’indicazione «kasher» o «carne kasher» sia indicata in
 forma scritta in maniera ben visibile, facilmente leggibile e indelebile;
@@ -665,6 +653,17 @@ l’indicazione è redatta almeno in una lingua ufficiale compresa dalla popolaz
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
 corrispondenti ai trimestri.
+19
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+
+9
+
+916.341
+
+Agricoltura
+
 4 Per ogni asta, a ciascun titolare di quote del contingente doganale può essere assegnato al massimo il 40 per cento del quantitativo del contingente doganale parziale
 messo all’asta, se:
 
@@ -712,26 +711,18 @@ fanno in modo che l’indicazione «halal» o «carne halal» sia indicata in fo
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
 corrispondenti ai trimestri.
-
-20
-21
-22
-
-10
-
-Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-
-Bestiame da macello
-
-916.341
-
 4 Per ogni asta, a ciascun titolare di quote del contingente doganale può essere
 
 assegnato al massimo il 40 per cento del quantitativo del contingente doganale
 parziale messo all’asta, se:
+
+20
+21
+22
+23
+
+10
+
 a.
 
 partecipano all’asta più di un avente diritto a quote del contingente doganale;
@@ -740,6 +731,15 @@ e
 b.
 
 il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.23
+
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+
+Ordinanza sul bestiame da macello
+
+916.341
 
 5 Se, per effetto del capoverso 4, il quantitativo di contingente doganale messo
 all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
@@ -775,11 +775,6 @@ l’ultimo terzo del prezzo di aggiudicazione è stato pagato prima dell’impor
 
 a.
 
-23
-24
-25
-26
-
 per le quote del contingente doganale assegnate per la durata del periodo di
 contingentamento e per le quote del contingente doganale dei contingenti
 doganali 101 e 102 secondo l’allegato 2 dell’ordinanza dell’8 marzo 2002
@@ -787,18 +782,7 @@ sul libero scambio: 90 giorni per il primo terzo del prezzo di aggiudicazione,
 120 giorni per il secondo terzo e 150 giorni per l’ultimo terzo, a decorrere
 dalla data di rilascio della decisione;
 
-Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-RS 632.421.0
-Nuovo testo giusta il n. III cov. 1 dell’O del 27 giu. 2007, in vigore dal 1° gen. 2008
-(RU 2007 3417).
-
-11
-
-916.341
 b.
-
-Agricoltura
 
 per le altre quote del contingente doganale: 30 giorni dalla data di rilascio
 della decisione.27
@@ -812,6 +796,29 @@ Garanzia
 1 Chiunque fa pervenire all’Ufficio federale una garanzia bancaria o un’altra garan-
 
 zia ammessa dall’articolo 49 dell’ordinanza del 5 aprile 200629 sulle finanze della
+24
+25
+26
+27
+28
+29
+
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+RS 632.421.0
+Nuovo testo giusta il n. III cov. 1 dell’O del 27 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 3417).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del
+9 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2539).
+RS 611.01
+
+11
+
+916.341
+
+Agricoltura
+
 Confederazione prima dell’importazione all’ADC o all’aliquota di dazio zero, può
 essere esentato dalle disposizioni dell’articolo 19 capoversi 1 e 2.30
 2 La garanzia corrisponde a un sesto delle fatture complessive per le quote di contingente doganale carne messe all’asta nel secondo anno civile precedente il rispettivo
@@ -840,30 +847,7 @@ del Paese.
 quota percentuale della prestazione all’interno del Paese del singolo avente diritto a
 quote del contingente doganale rispetto alla prestazione complessiva all’interno del
 Paese fatta valere in modo legittimo.
-
-27
-28
-29
-30
-31
-
-12
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del
-9 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2539).
-RS 611.01
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6427).
-Nuovo testo giusta il n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008
-(RU 2008 3559).
-
-Bestiame da macello
-
 Art. 22
-
-916.341
 
 Prestazione all’interno del Paese
 
@@ -881,7 +865,22 @@ pubblici sorvegliati.
 4 Un animale può essere fatto valere una sola volta come prestazione all’interno del
 
 Paese.
+
+30
+31
+
+12
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6427).
+Nuovo testo giusta il n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008
+(RU 2008 3559).
+
+Ordinanza sul bestiame da macello
+
 Art. 23
+
+916.341
 
 Domande per l’ottenimento di quote del contingente doganale
 
@@ -907,15 +906,32 @@ animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e
 ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle
 disposizioni dell’articolo 14 della legge del 18 marzo 200533 sulle dogane.34
 
+Sezione 5: 35 Carne bovina di alta qualità
+Art. 25a
+1 La
+
+carne bovina di alta qualità (High Quality Beef) può essere importata
+nell’ambito del contingente doganale parziale n. 5.711 se, durante la procedura
+d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo
+l’articolo 26 della legge del 18 marzo 200536 sulle dogane esibisce un certificato
+all’ufficio doganale.
+2 Il certificato deve:
 32
 33
 34
+35
+
+36
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
 RS 631.0
 Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6427).
+Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
+e l’esportazione di animali e prodotti animali (RS 916.443.10). Nuovo testo giusta il n. I
+dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
+RS 631.0
 
 13
 
@@ -923,17 +939,29 @@ Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Sezione 5:35
-Controllo della carne bovina di prima qualità in caso
-di importazione per via aerea
-Art. 25a
+a.
 
-Carne bovina di prima qualità
+attestare che si tratta di High Quality Beef secondo i criteri definiti nel
+numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 197937 in materia
+d’importazione di carne bovina;
 
-Il servizio veterinario di confine controlla le partite di carne bovina di alta qualità in
-base ai criteri fissati negli Obblighi assunti dalla Svizzera il 12 aprile 197936 in
-materia d’importazione di carne bovina, conformemente alle istruzioni dell’Ufficio
-federale dell’agricoltura.
+b.
+
+corrispondere al formulario di cui all’Allegato I del Regolamento (CE)
+n. 810/2008 della Commissione, dell’11 agosto 200838, recante apertura e
+modalità di gestione dei contingenti tariffari per le carni bovine di alta qualità, fresche refrigerate o congelate e la carne di bufalo congelata (nuova
+versione);
+
+c.
+
+essere redatto in tedesco, francese, italiano o inglese; e
+
+d.
+
+essere firmato dalla competente autorità del Paese fornitore e munito di un
+timbro ufficiale.
+
+3 L’ufficio doganale controlla il certificato.
 
 Capitolo 6: Delega di compiti
 Art. 26
@@ -974,20 +1002,20 @@ organizzativo e finanziario, dalle singole organizzazioni e imprese del settore 
 carne. Essi tengono una contabilità aziendale che prevede una contabilità per centri
 di costo e per unità finali d’imputazione che permetta di attribuire univocamente i
 ricavi e i costi d’esercizio ai singoli accordi di prestazioni.
-4 I fornitori di prestazioni sottostanno alla sorveglianza dell’Ufficio federale.
 
-35
-36
+37
+38
 
 14
 
-Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RS 916.443.10).
 RS 0.632.231.53
+GU L 219 del 14.8.2008, pag. 3
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 916.341
+
+4 I fornitori di prestazioni sottostanno alla sorveglianza dell’Ufficio federale.
 
 Capitolo 7: Disposizioni finali
 Art. 28
@@ -1000,10 +1028,10 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199837 concernente il mercato del bestiame da macello e
+L’ordinanza del 7 dicembre 199839 concernente il mercato del bestiame da macello e
 della carne è abrogata.
-Art. 30 a 3538
-Art. 35a39
+Art. 30 a 3540
+Art. 35a41
 
 Disposizioni transitorie relative alla modifica del 9 giugno 2006
 
@@ -1027,15 +1055,14 @@ Entrata in vigore
 2 L’articolo 7 capoverso 2 entra in vigore il 1° luglio 2004.
 3 Gli articoli 8, 9 e 17 capoverso 3 entrano in vigore il 1° gennaio 2007.
 
-37
-38
 39
+40
+41
 
 [RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
 Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
 
 15
 
@@ -1043,7 +1070,7 @@ Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 
 Agricoltura
 
-Allegato40
+Allegato42
 (art. 1)
 Voce di tariffa
 
@@ -1120,7 +1147,7 @@ animali menzionati nelle voci di tariffa 0102 e 0103
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 
-40
+42
 
 16
 
@@ -1128,7 +1155,7 @@ Aggiornato dal n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 
 
 916.341
 
-Bestiame da macello
+Ordinanza sul bestiame da macello
 
 Voce di tariffa
 
