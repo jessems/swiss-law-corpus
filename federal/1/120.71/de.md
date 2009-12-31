@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sicherheitspolitischen Führung des Bundesrats
 
 120.71
 
-vom 24. Oktober 2007 (Stand am 1. Januar 2009)
+vom 24. Oktober 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 des Bundesgesetzes vom 21. März 19971 über Massnahmen
@@ -109,10 +109,7 @@ a.
 Er beurteilt die sicherheitsrelevante Lage und umschreibt die erforderlichen
 Massnahmen in den Zuständigkeitsbereichen des EDA, EJPD und VBS.
 
-b.
-
-Er koordiniert kurz- und mittelfristige für die Sicherheit der Schweiz relevante spezifische und departementsübergreifende Aufträge an die Nachrichtendienste und an das Politische Sekretariat des EDA.
-
+b.5 Er koordiniert kurz- und mittelfristige für die Sicherheit der Schweiz relevante spezifische und departementsübergreifende Aufträge an den Nachrichtendienst des Bundes und an das Politische Sekretariat des EDA;
 c.
 
 Er nimmt Kenntnis von vorsorglichen Planungen für die Bewältigung von
@@ -133,8 +130,12 @@ Bewältigung schwerwiegender Krisensituationen für den SiA und die Lenkungsgrup
 
 SiA gefällt. Sie erfordern die Zustimmung des zuständigen Departementvorstehers
 oder der zuständigen Departementsvorsteherin.
+5
 
 2
+
+Fassung gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 
 Organisation der sicherheitspolitischen Führung des Bundesrats
 
@@ -192,7 +193,7 @@ Er führt die Sekretariate des SiA und der LGSi.
 
 h.
 
-Er unterstützt die im SiA vertretenen Departemente in der Aufbereitung departementsübergreifender nachrichtendienstbezogener Geschäfte.
+…6
 
 i.
 
@@ -212,6 +213,17 @@ LGSi dient der Vorbereitung departementsübergreifender Geschäfte von
 sicherheitspolitischer Bedeutung und der Beratung des SiA.
 
 2 Die LGSi besteht aus ständigen und nichtständigen Mitgliedern.
+
+6
+
+Aufgehoben gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (SR 121.1).
+
+3
+
+120.71
+
+Sicherheit der Eidgenossenschaft
+
 3 Ständige Mitglieder sind:
 
 a.
@@ -220,20 +232,15 @@ der Bundesratssprecher oder die Bundesratssprecherin;
 
 b.
 
-der Staatssekretär oder die Staatssekretärin des EDA;
-3
-
-120.71
-
-Sicherheit der Eidgenossenschaft
+der Direktor oder die Direktorin des Bundesamtes für Polizei;
 
 c.
 
-der Chef oder die Chefin des Politischen Sekretariats des EDA;
+der Staatssekretär oder die Staatssekretärin des EDA;
 
 d.
 
-der Direktor oder die Direktorin des Bundesamts für Polizei;
+der Chef oder die Chefin des Politischen Sekretariats des EDA;
 
 e.
 
@@ -241,24 +248,28 @@ der Chef oder die Chefin des Bundessicherheitsdienstes;
 
 f.
 
-der Direktor oder die Direktorin des Bundesamts für Migration;
+der Direktor oder die Direktorin des Bundesamtes für Migration;
 
-g.5 die Direktorin oder der Direktor des Dienstes für Analyse und Prävention;
+g.
+
+der Chef oder die Chefin des Stabes SiA;
+
 h.
 
-der Direktor oder die Direktorin der Direktion für Sicherheitspolitik;
+der Botschafter oder die Botschafterin des Bereichs Sicherheitspolitik im
+VBS;
 
 i.
 
-der Direktor oder die Direktorin des Strategischen Nachrichtendienstes;
+der Direktor oder die Direktorin des Nachrichtendienstes des Bundes;
 
 j.
 
-der Chef oder die Chefin der Armee;
+der Chef der Armee;
 
 k.
 
-der Direktor oder die Direktorin des Bundesamts für Bevölkerungsschutz;
+der Direktor oder die Direktorin des Bundesamtes für Bevölkerungsschutz;
 
 l.
 
@@ -267,17 +278,14 @@ der Oberzolldirektor oder die Oberzolldirektorin;
 m. der Staatssekretär oder die Staatssekretärin des Eidgenössischen Volkswirtschaftsdepartements;
 n.
 
-eine Vertretung des Stabs des Bundespräsidenten oder der Bundespräsidentin;
+eine Vertreterin oder ein Vertreter des Stabes des Bundespräsidenten oder
+der Bundespräsidentin;
 
 o.
 
-der Chef oder die Chefin des Stabs SiA;
-
-p.
-
-eine Vertretung der Kantone; sie wird zwischen dem SiA und der Konferenz
-der Kantonsregierungen geregelt und besteht in der normalen Lage aus einer
-Zweierdelegation. Im Ereignisfall wird sie den Bedürfnissen angepasst.
+eine Vertretung der Kantone; sie wird vom SiA und von der Konferenz der
+Kantonsregierungen gemeinsam bestimmt; in normalen Lagen besteht sie
+aus einer Zweierdelegation; im Ereignisfall wird sie den Bedürfnissen angepasst.7
 
 4 Nichtständige Mitglieder sind:
 
@@ -301,27 +309,27 @@ der Direktor oder die Direktorin des Bundesamts für Kommunikation.
 
 digen Linienchefs weitere Linienverantwortliche der Bundesverwaltung sowie
 Experten und Expertinnen als nichtständige Mitglieder bezeichnen.
-6 Die nichtständigen Mitglieder werden durch den Vorsitzenden oder die Vorsitzen-
+6 Die nichtständigen Mitglieder werden durch den Vorsitzenden oder die Vorsit-
 
-de der LGSi bei Bedarf zu den Sitzungen eingeladen; sie können selbst Antrag auf
-Teilnahme stellen.
+zende der LGSi bei Bedarf zu den Sitzungen eingeladen; sie können selbst Antrag
+auf Teilnahme stellen.
+
+7
+
+4
+
+Fassung gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+
+Organisation der sicherheitspolitischen Führung des Bundesrats
+
+120.71
+
 7 Der Vorsitz wechselt in der Regel jährlich zwischen dem Staatssekretär oder der
 
 Staatssekretärin des EDA und dem Direktor oder der Direktorin des Bundesamts für
 Polizei.
-
-5
-
-4
-
-Fassung gemäss Anhang Ziff. 6 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-
-Organisation der sicherheitspolitischen Führung des Bundesrats
-
 Art. 7
-
-120.71
 
 Aufgaben der Lenkungsgruppe Sicherheit
 
@@ -332,8 +340,7 @@ Sie verfolgt laufend die Lage in den sicherheitsrelevanten Bereichen.
 
 b.
 
-Sie analysiert und beurteilt das Gewaltspektrum sowie dessen mögliche
-Entwicklungen im Innern und im strategischen Umfeld der Schweiz.
+Sie analysiert und beurteilt das Gewaltspektrum sowie dessen mögliche Entwicklungen im Innern und im strategischen Umfeld der Schweiz.
 
 c.
 
@@ -362,12 +369,9 @@ Massnahmen zur Bewältigung der Situation.
 2 Wenn zeitlich möglich werden die Massnahmen im SiA vorbesprochen.
 3 Die Massnahmen sind insbesondere:
 
-6
-
 a.
 
-Übernahme der Koordination und Führung im Einsatz der Mittel des Bevölkerungsschutzes, wenn mehrere Kantone, das ganze Land oder das benachbarte Ausland in einer Art betroffen sind, die eine übergeordnete Führung
-erfordert;
+Übernahme der Koordination und Führung im Einsatz der Mittel des Bevölkerungsschutzes, wenn mehrere Kantone, das ganze Land oder das benachbarte Ausland in einer Art betroffen sind, die eine übergeordnete Führung erfordert;
 
 b.
 
@@ -375,23 +379,21 @@ Abstimmung der Einsätze der Armee mit kantonalen Polizeieinsätzen;
 
 c.
 
-Aufgebot und Einsatz von maximal 2000 Angehörigen der Armee bis maximal 3 Wochen für den Assistenzdienst, beispielsweise für die Kontrolle
-und den Schutz des Luftraums, die Unterstützung des Grenzwachtkorps, den
+Aufgebot und Einsatz von maximal 2000 Angehörigen der Armee bis maximal 3 Wochen für den Assistenzdienst, beispielsweise für die Kontrolle und
+den Schutz des Luftraums, die Unterstützung des Grenzwachtkorps, den
 Schutz von Schlüsselräumen und Einrichtungen, das Offenhalten von Transversalen (Strasse, Schiene, Energieträger, Übermittlungsstränge), den Schutz
 eigener Truppen, Personen und besonders schutzwürdiger Sachen, die Unterstützung der Polizei bei Sicherungseinsätzen;
-
-d.
-
-Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 17. Oktober 20076 über die Einsatzorganisation bei erhöhter
-Radioaktivität;
-
-SR 520.17
 
 5
 
 120.71
 
 Sicherheit der Eidgenossenschaft
+
+d.
+
+Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 17. Oktober 20078 über die Einsatzorganisation bei erhöhter
+Radioaktivität;
 
 e.
 
@@ -443,20 +445,24 @@ Sache der zuständigen Verwaltungseinheiten.
 2 Der Stab SiA arbeitet mit den Nachrichtendiensten des Bundes und den übrigen
 
 Nachrichtenlieferanten des Bundes zusammen.
+
+8
+
+6
+
+SR 520.17
+
+Organisation der sicherheitspolitischen Führung des Bundesrats
+
 Art. 11
+
+120.71
 
 Melde- und Auskunftspflicht
 
 Dem Chef oder der Chefin Stab SiA werden alle von ihm oder von ihr verlangten
 Informationen im Bereich der inneren und äusseren Sicherheit mitgeteilt. Vorbehalten bleiben die Bestimmungen über den Quellenschutz von Artikel 99 Absatz 4 des
-
-6
-
-Organisation der sicherheitspolitischen Führung des Bundesrats
-
-120.71
-
-Militärgesetzes vom 3. Februar 19957 und Artikel 17 des Bundesgesetzes vom
+Militärgesetzes vom 3. Februar 19959 und Artikel 17 des Bundesgesetzes vom
 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit.
 Art. 12
 
@@ -469,13 +475,13 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Weisungen vom 5. Juli 20068 über die Organisation der sicherheitspolitischen
+Die Weisungen vom 5. Juli 200610 über die Organisation der sicherheitspolitischen
 Führung des Bundesrats werden aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 7. März 20039 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird wie folgt geändert:
+Die Organisationsverordnung vom 7. März 200311 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird wie folgt geändert:
 Art. 6
 …
 Art. 15
@@ -484,9 +490,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft.
 
-7
-8
 9
+10
+11
 
 SR 510.10
 BBl 2006 6641
