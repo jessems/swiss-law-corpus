@@ -3,342 +3,582 @@ jurisdiction: "BE"
 number: "521.14"
 title: "Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111793/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/256276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20771"
 format: "pdf"
 ---
 
+1
+
 521.14
-17. März 1999
 
 Verordnung
 über die Einsatzkostenversicherung der Gemeinden bei Katastrophen
-und in Notlagen
-(Einsatzkostenverordnung; EKV) [Titel Fassung vom 18. 10. 2006]
+und in Notlagen * (Einsatzkostenverordnung; EKV)
+vom 17.03.1999 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 73 und 78 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes (KBZG [BSG
-521.1]), [Ingress Fassung vom 27. 10. 2004]
-auf Antrag der Polizei-und Militärdirektion,
+gestützt auf Artikel 73 und 78 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes (KBZG)1),
+auf Antrag der Polizei-und Militärdirektion, *
 beschliesst:
-I. Allgemeines
-Art. 1
-Zweck
-1 Die Verordnung regelt die Grundsätze, die Organisation und die Zuständigkeiten für die zu schaffende
 
-Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen [Fassung vom 27. 10. 2004] .
-2 Sie legt das Finanzierungssystem fest.
+1 Allgemeines
+Art. 1 Zweck
+1
+Die Verordnung regelt die Grundsätze, die Organisation und die Zuständigkeiten für die zu schaffende Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen. *
+2
 
-II. Grundsätze
-Art. 2
-Zielsetzungen
+Sie legt das Finanzierungssystem fest.
+
+2 Grundsätze
+Art. 2 Zielsetzungen
+1
 Der nachfolgend geregelten Einsatzkostenversicherung liegen folgende Zielsetzungen zu Grunde:
 a
-
-Prinzip der Solidarität;
-
 b
-
-möglichst geringe finanzielle Belastung der Gemeinden;
-
 c
-
-rasche und unbürokratische Hilfe an die Gemeinden;
-
 d
-
-kostengünstige Administration;
-
 e
 
+1)
+
+Prinzip der Solidarität;
+möglichst geringe finanzielle Belastung der Gemeinden;
+rasche und unbürokratische Hilfe an die Gemeinden;
+kostengünstige Administration;
 Geschäftsführung ausserhalb der kantonalen Verwaltung.
 
-Art. 3
-Versicherte Ereignisse
-1 Die Versicherungsdeckung beschränkt sich auf überraschend eintretende Ereignisse, insbesondere
+Aufgehoben durch Kantonales Bevölkerungsschutz- und Zivischutzgesetz vom 19.3.2014; BSG
+521.1
+* Änderungstabellen am Schluss des Erlasses
+99-29
 
-Natur- und Zivilisationsereignisse, die für die betroffene Gemeinde zu einer Katastrophe oder Notlage
-führen. [Fassung vom 27. 10. 2004]
-2 Ausgenommen von der Deckung sind nicht überraschend eintretende Ereignisse wie lang andauernde
+521.14
 
-Trockenheit, aussergewöhnliche Kälteperioden, Epidemien, Verstrahlungen und Migrationsbewegungen.
-Art. 4
-Versicherte Leistungen
-1 Versichert sind die Einsatzkosten der Gemeinden bei Katastrophen und in Notlagen für [Einleitungssatz
+2
 
-Fassung vom 27. 10. 2004]
+Art. 3 Versicherte Ereignisse
+1
+Die Versicherungsdeckung beschränkt sich auf überraschend eintretende Ereignisse, insbesondere Natur- und Zivilisationsereignisse, die für die betroffene
+Gemeinde zu einer Katastrophe oder Notlage führen. *
+2
 
+Ausgenommen von der Deckung sind nicht überraschend eintretende Ereignisse wie lang andauernde Trockenheit, aussergewöhnliche Kälteperioden,
+Epidemien, Verstrahlungen und Migrationsbewegungen.
+Art. 4 Versicherte Leistungen
+1
+Versichert sind die Einsatzkosten der Gemeinden bei Katastrophen und in
+Notlagen für *
 a
+b
+c
 
 die Schadenbekämpfung;
-
-b
-
 die Sofortmassnahmen zur Verhütung weiterer Schäden;
-
-c
-
 die behelfsmässige Sicherstellung der überlebenswichtigen Infrastrukturen;
+d * die Räumungsarbeiten, soweit sie für die Tätigkeiten gemäss den Buchstaben a bis c unmittelbar erforderlich sind.
+2
+Versichert sind nur die den Gemeinden verbleibenden Nettokosten.
+3
 
-d
+Es besteht ein Rechtsanspruch auf Versicherungsleistungen.
 
-die Räumungsarbeiten, soweit sie für die Tätigkeiten gemäss den Buchstaben a bis c unmittelbar
-erforderlich sind. [Fassung vom 27. 10. 2004]
+4
 
-2 Versichert sind nur die den Gemeinden verbleibenden Nettokosten.
-3 Es besteht ein Rechtsanspruch auf Versicherungsleistungen.
-4 Nicht unter die Versicherungsdeckung fallen die Kosten für die Instandstellung, die Prävention sowie
+Nicht unter die Versicherungsdeckung fallen die Kosten für die Instandstellung, die Prävention sowie allfällige Kulturschäden.
+Art. 5 Finanzierungsgrundsätze
+1
+Die Versicherung wird durch feste Pauschalbeiträge aller bernischen Gemeinden finanziert. Dabei gilt, dass über ein Minimalkapital hinaus nur soweit
+Pauschalbeiträge eingefordert werden, als es die Schadenereignisse bzw. die
+Aufwendungen der Stiftung nötig machen.
+Art. 6 * Verwirkung
+1
+Versicherungsansprüche von Gemeinden, die nicht innert zwei Jahren nach
+dem Schadenereignis geltend gemacht werden, sind verwirkt.
 
-allfällige Kulturschäden.
-Art. 5
-Finanzierungsgrundsätze
-Die Versicherung wird durch feste Pauschalbeiträge aller bernischen Gemeinden finanziert. Dabei gilt,
-dass über ein Minimalkapital hinaus nur soweit Pauschalbeiträge eingefordert werden, als es die
-Schadenereignisse bzw. die Aufwendungen der Stiftung nötig machen.
-Art. 6 [Fassung vom 27. 10. 2004]
-Verwirkung
-Versicherungsansprüche von Gemeinden, die nicht innert zwei Jahren nach dem Schadenereignis
-geltend gemacht werden, sind verwirkt.
-III. Rechtsform
-Art. 7
-Stiftung
-Die Einsatzkostenversicherung der Gemeinden hat die Rechtsform einer selbstständigen Stiftung des
-privaten Rechts.
-Art. 8
-Organe
+3 Rechtsform
+Art. 7 Stiftung
+1
+Die Einsatzkostenversicherung der Gemeinden hat die Rechtsform einer
+selbstständigen Stiftung des privaten Rechts.
+
+3
+
+521.14
+
+Art. 8 Organe
+1
 Organe der Stiftung sind:
 a
-
-der Stiftungsrat, mehrheitlich bestehend aus Gemeindevertretern;
-
 b
-
-der Ausschuss des Stiftungsrates;
-
 c
-
-die Geschäftsstelle;
-
 d
 
+der Stiftungsrat, mehrheitlich bestehend aus Gemeindevertretern;
+der Ausschuss des Stiftungsrates;
+die Geschäftsstelle;
 die unabhängige Kontrollstelle.
 
-IV. Zuständigkeiten
-Art. 9
-Regierungsrat
-Der Regierungsrat gründet die Stiftung durch Genehmigung der Stiftungsurkunde und wählt den
-Stiftungsrat und seinen Präsidenten auf eine Amtsdauer von vier Jahren sowie die Rekurskommission.
-Art. 10
-Stiftungsrat
-1 Der Stiftungsrat besteht aus 7 Mitgliedern, mehrheitlich zusammengesetzt aus Vertreterinnen/Vertretern
+4 Zuständigkeiten
+Art. 9 Regierungsrat
+1
+Der Regierungsrat gründet die Stiftung durch Genehmigung der Stiftungsurkunde und wählt den Stiftungsrat und seinen Präsidenten auf eine Amtsdauer
+von vier Jahren sowie die Rekurskommission.
+Art. 10 Stiftungsrat
+1
+Der Stiftungsrat besteht aus 7 Mitgliedern, mehrheitlich zusammengesetzt
+aus Vertreterinnen/Vertretern der Gemeinden.
+2
 
-der Gemeinden.
-2 Der Stiftungsrat wählt:
+Der Stiftungsrat wählt:
 
 a
-
-den dreiköpfigen Ausschuss;
-
 b
 
+den dreiköpfigen Ausschuss;
 die Kontrollstelle.
+3
+Er erlässt das Stiftungsreglement, überwacht die Geschäftsführung der Geschäftsstelle und kann in seinem Zuständigkeitsbereich Weisungen erlassen.
+Im Übrigen konstituiert er sich selbst. *
+4
 
-3 Er erlässt das Stiftungsreglement und überwacht die Geschäftsführung der Geschäftsstelle. Im übrigen
+Er kann Rückversicherungsverträge abschliessen.
 
-konstituiert er sich selbst.
-4 Er kann Rückversicherungsverträge abschliessen.
+Art. 11 Ausschuss
+1
+Der Ausschuss bereitet auf Grund der Vorschläge der Geschäftsstelle die Geschäfte zuhanden des Stiftungsrates vor.
+2
 
-Art. 11
+Er orientiert laufend den Stiftungsrat.
 
-Ausschuss
-1 Der Ausschuss bereitet auf Grund der Vorschläge der Geschäftsstelle die Geschäfte zuhanden des
+Art. 12 Geschäftsstelle
+1
+Die GVB führt die Geschäfte der Stiftung gegen angemessene Entschädigung.
+2
 
-Stiftungsrates vor.
-2 Er orientiert laufend den Stiftungsrat.
+Sie bereitet die Entschädigungsentscheide vor.
 
-Art. 12
-Geschäftsstelle
-1 Die GVB führt die Geschäfte der Stiftung gegen angemessene Entschädigung.
-2 Sie bereitet die Entschädigungsentscheide vor.
+521.14
 
-Art. 13
-Kontrollstelle
-Für die Revision der Jahresrechnungen ist ein unabhängiges, ausgewiesenes Unternehmen zu
-bezeichnen.
-V. Finanzierung
-Art. 14
-Beitragsleistung
-1 Jede Gemeinde leistet Beiträge an die Einsatzkostenversicherung in Form fester Pauschalen gemäss
+4
 
-Tabelle im Anhang. [Fassung vom 27. 10. 2004]
-2 Die Beitragspauschale beträgt mindestens 375 Franken und höchstens 50 000 Franken. [Fassung vom
+Art. 13 Kontrollstelle
+1
+Für die Revision der Jahresrechnungen ist ein unabhängiges, ausgewiesenes
+Unternehmen zu bezeichnen.
 
-18. 10. 2006]
-3 Unter Vorbehalt von Artikel 5 entrichtet jede Gemeinde ab dem Jahr 2000 ihre Beitragspauschale
+5 Finanzierung
+Art. 14 Beitragsleistung
+1
+Jede Gemeinde leistet Beiträge an die Einsatzkostenversicherung in Form
+fester Pauschalen gemäss Tabelle im Anhang. *
+2
 
-jährlich. Pro Kalenderjahr ist die Leistungspflicht der Gemeinden auf den zweifachen Pauschalbeitrag
-begrenzt. [Fassung vom 27. 10. 2004]
-4 Versicherungsleistungen und Kosten sind dem Gesamtbetrag dieser Pauschalbeiträge zu belasten.
+Die Beitragspauschale beträgt mindestens 375 Franken und höchstens
+50'000 Franken. *
+3
 
-[Fassung vom 27. 10. 2004]
-5 ... [Aufgehoben am 27. 10. 2004]
-6 Nötigenfalls bevorschusst die GVB geschuldete Versicherungsleistungen. Dabei verrechnet sie einen
+Unter Vorbehalt von Artikel 5 entrichtet jede Gemeinde ab dem Jahr 2000 ihre
+Beitragspauschale jährlich. Pro Kalenderjahr ist die Leistungspflicht der
+Gemeinden auf den zweifachen Pauschalbeitrag begrenzt. *
+4
 
-Zins zum jeweiligen Satz für Gemeindedarlehen der BEKB.
-Art. 15 [Fassung vom 18. 10. 2006]
-Leistungsbegrenzung
-1 Die Versicherung leistet höchstens sechs Millionen Franken pro Kalenderjahr.
-2 Die Versicherungsleistungen sind für die einzelnen betroffenen Gemeinden verhältnismässig zu kürzen,
+Versicherungsleistungen und Kosten sind dem Gesamtbetrag dieser
+Pauschalbeiträge zu belasten. *
+5
 
-wenn die Grenze gemäss Absatz 1 überschritten wird.
-3 Der Stiftungsrat kann Akontozahlungen ausrichten.
+…*
 
-Art. 16 [Fassung vom 18. 10. 2006]
-Selbstbehalt
-Pro Ereignis trägt jede betroffene Gemeinde einen Selbstbehalt, der das Siebenfache ihres einfachen
-Pauschalbeitrags, jedoch mindestens 5000 Franken beträgt.
-VI. Rechtspflege
-Art. 17
-Rekurs
-1 Gegen Entscheide des Stiftungsrates kann die betroffene Gemeinde innert 30 Tagen Rekurs einlegen.
-2 Rekursinstanz bildet eine dreiköpfige Rekurskommission, die vom Regierungsrat gewählt wird.
-3 Die Rekursinstanz entscheidet kantonal letztinstanzlich. [Fassung vom 29. 10. 2008]
-4 Für das Verfahren ist das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG
+6
 
-155.21]) sinngemäss anwendbar. [Fassung vom 29. 10. 2008]
+Nötigenfalls bevorschusst die GVB geschuldete Versicherungsleistungen. Dabei verrechnet sie einen Zins zum jeweiligen Satz für Gemeindedarlehen der
+BEKB.
+Art. 15 * Leistungsbegrenzung
+1
+Die Versicherung leistet höchstens sechs Millionen Franken pro Kalenderjahr.
+2
 
-VII. Übergangs- und Schlussbestimmungen
-Art. 18
-Vorbezug
-Ein Bezug der Beitragspauschalen ist bereits ab dem Jahr 1999 möglich, sofern das Schadengeschehen
-dies notwendig macht.
-Art. 19
-Inkrafttreten
-1 Diese Verordnung tritt am 1. April 1999 in Kraft.
-2 Sie ist in Anwendung von Art. 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 [BSG 103.1]
+Die Versicherungsleistungen sind für die einzelnen betroffenen Gemeinden
+verhältnismässig zu kürzen, wenn die Grenze gemäss Absatz 1 überschritten
+wird.
+3
 
-amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
-Bern, 17. März 1999
-Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 18. 10. 2006]
-Finanzierung (Art. 14)
-Jede Gemeinde leistet Beiträge an die Einsatzkostenversicherung in Form fester Pauschalen gemäss
-nachstehender Tabelle:
+Der Stiftungsrat kann Akontozahlungen ausrichten.
 
+Art. 16 * Selbstbehalt
+1
+Pro Ereignis trägt jede betroffene Gemeinde einen Selbstbehalt, der das Siebenfache ihres einfachen Pauschalbeitrags, jedoch mindestens 5000 Franken
+beträgt.
+
+5
+
+521.14
+
+6 Rechtspflege
+Art. 17 Rekurs
+1
+Gegen Entscheide des Stiftungsrates kann die betroffene Gemeinde innert 30
+Tagen Rekurs einlegen.
+2
+
+Rekursinstanz bildet eine dreiköpfige Rekurskommission, die vom Regierungsrat gewählt wird.
+3
+
+Die Rekursinstanz entscheidet kantonal letztinstanzlich. *
+
+4
+
+Für das Verfahren ist das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)2) sinngemäss anwendbar. *
+
+7 Übergangs- und Schlussbestimmungen
+Art. 18 Vorbezug
+1
+Ein Bezug der Beitragspauschalen ist bereits ab dem Jahr 1999 möglich, sofern das Schadengeschehen dies notwendig macht.
+Art. 19 Inkrafttreten
+1
+Diese Verordnung tritt am 1. April 1999 in Kraft.
+2
+
+Sie ist in Anwendung von Art. 7 und 8 des Publikationsgesetzes vom 18. Januar 19933) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+A1 Anhang 1: Finanzierung (Art. 14)
+Art. A1-1 *
+1
+Jede Gemeinde leistet Beiträge an die Einsatzkostenversicherung in Form
+fester Pauschalen gemäss nachstehender Tabelle:
 Einwohner
 
-einfacher
-Pauschalbeitrag
-Fr.
-
-Einwohner
-
-einfacher
-Pauschalbeitrag
-Fr.
+einfacher Pauschalbeitrag CHF
 
 < 100
 
-375.–
+375
 
-3 501–4 000
+101 – 250
 
-10 500.–
+750
 
-101– 250
+251 – 300
 
-750 .–
+900
 
-4 001–5 000
+301 – 400
 
-12 000.–
+1200
 
-251– 300
+2)
+3)
 
-900 .–
+BSG 155.21
+BSG 103.1
 
-5 001–6 000
+521.14
 
-15 000.–
+6
 
-301– 400
+Einwohner
 
-1 200.–
+einfacher Pauschalbeitrag CHF
 
-6 001–7 500
+401 – 500
 
-18 000.–
+1500
 
-401– 500
+501 – 750
 
-1 500.–
+1800
 
-7 501–8 000
+751 – 1000
 
-22 500.–
+2250
 
-501– 750
+1001 – 1500
 
-1 800.–
+3000
 
-8 001–10 000
+1501 – 2000
 
-24 000.–
+4500
 
-751–1 000
+2001 – 2500
 
-2 250.–
+6000
 
-10 001–15 000
+2501 – 3000
 
-30 000.–
+7500
 
-1 001–1 500
+3001 – 3500
 
-3 000.–
+9000
 
-15 001–20 000
+3501 – 4000
 
-33 000.–
+10'500
 
-1 501–2 000
+4001 – 5000
 
-4 500.–
+12'000
 
-20 001–50 000
+5001 – 6000
 
-36 000.–
+15'000
 
-2 001–2 500
+6001 – 7500
 
-6 000.–
+18'000
 
-50 001–100 0 000
+7501 – 8000
 
-37 000.–
+22'500
 
-2 501–3 000
+8001 – 10'000
 
-7 500.–
+24'000
 
->100 000
+10'001 – 15'000
 
-50 000.–
+30'000
 
-3 001–3 500
+15'001 – 20'000
 
-9 000.–
+33'000
 
-Anhang II
-17.3.1999 V
-BAG 99–29, in Kraft am 1. 4. 1999
-Änderungen
-27.10.2004 V
-über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
-18.10.2006 V
-BAG 06–108, in Kraft am 1. 1. 2007
-29.10.2008 V
+20'001 – 50'000
 
-BAG 08–122, in Kraft am 1. 1. 2009
+36'000
+
+50'001 – 100'000
+
+37'000
+
+>100'000
+
+50'000
+
+Bern, 17. März 1999
+
+Im Namen des Regierungsrates
+Der Präsident: Annoni
+Der Staatsschreiber: Nuspliger
+
+7
+
+521.14
+
+Änderungstabelle - nach Beschluss
+Beschluss
+17.03.1999
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+29.10.2008
+29.10.2008
+14.10.2009
+
+Inkrafttreten
+01.04.1999
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2010
+
+Element
+Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1, d
+Art. 6
+Art. 14 Abs. 1
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Erlasstitel
+Art. 14 Abs. 2
+Art. 15
+Art. 16
+Art. A1-1
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 10 Abs. 3
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+99-29
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+06-108
+06-108
+06-108
+06-108
+06-108
+08-122
+08-122
+09-119
+
+521.14
+
+8
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1, d
+Art. 6
+Art. 10 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 15
+Art. 16
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. A1-1
+
+Beschluss
+17.03.1999
+18.10.2006
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+27.10.2004
+14.10.2009
+27.10.2004
+18.10.2006
+27.10.2004
+27.10.2004
+27.10.2004
+18.10.2006
+18.10.2006
+29.10.2008
+29.10.2008
+18.10.2006
+
+Inkrafttreten
+01.04.1999
+01.01.2007
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2010
+01.01.2005
+01.01.2007
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2007
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+99-29
+06-108
+04-91
+04-91
+04-91
+04-91
+04-91
+04-91
+09-119
+04-91
+06-108
+04-91
+04-91
+04-91
+06-108
+06-108
+08-122
+08-122
+06-108
