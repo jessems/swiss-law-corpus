@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22733/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "pdf"
 ---
@@ -30,27 +30,37 @@ Art. 1
 2 LF
 Le droit de disposer de la force des eaux courantes appartient au canton.
 Art. 2
+
 3 LF
+
 Le canton peut utiliser lui-même la force d’un cours d’eau ou en concéder
 l’utilisation à des tiers.
 Art. 3
+
 17 LF
-1 L’utilisation des cours d’eau privés ou l’utilisation des cours d’eau
+
+1
+
+L’utilisation des cours d’eau privés ou l’utilisation des cours d’eau
 publics en vertu d’un droit privé est subordonnée à l’autorisation du
 Conseil d’Etat.
 2 Sont réservés toutefois les droits en exercice au moment de l’entrée en
 vigueur du présent arrêté, pour autant que cet exercice n’est pas contraire
 aux prescriptions fédérales et cantonales sur la police des eaux.
 3 Ces droits ne peuvent être cédés sans l’autorisation du Conseil d’Etat.
+
 1
 
 Utilisation des forces hydrauliques – A
 
+Art. 4
+
 773.11
 
-Art. 4
 15 LF
+
 1 Pour le cas où la Confédération décréterait la régularisation du niveau et
+
 de l’écoulement des lacs ainsi que la création de bassins d’accumulation, le
 Conseil d’Etat peut appeler les communes, corporations et particuliers
 intéressés à participer aux frais de l’ouvrage imposés au canton, en
@@ -63,16 +73,22 @@ De l’utilisation des cours d’eau
 Art. 5
 La construction et la modification d’installations hydrauliques sont
 soumises à la procédure de permis de construire prévue par la loi du 9 mai
-1983 sur l’aménagement du territoire et les constructions (art. 172ss
+1983 sur l’aménagement du territoire et les constructions (art. 140ss
 LATeC).
 Art. 6
+
 30 LF
-Les fonctionnaires fédéraux et cantonaux qui assurent la police des eaux,
-de la pêche et de la navigation ainsi que le service hydrométrique ont, sous
+
+Les fonctionnaires fédéraux et cantonaux qui assurent la police des eaux, de
+la pêche et de la navigation ainsi que le service hydrométrique ont, sous
 leur responsabilité personnelle, libre accès dans les installations
 hydrauliques.
 Art. 7
+
 32 LF
+
+1
+
 L’utilisation des cours d’eau est réglementée en détail par la loi
 d’application du code civil suisse (art. 302 à 310).
 2 Les difficultés non prévues par cette loi et rentrant dans le cadre de
@@ -80,22 +96,24 @@ l’article 32, alinéa 2 de la loi fédérale, spécialement les contestations 
 pourraient s’élever au sujet de la retenue des eaux dans les bassins
 d’accumulation et l’enlèvement des objets charriés, sont tranchées par le
 Conseil d’Etat.
-3 Pour concilier les intérêts des usagers, le Conseil d’Etat peut, sur
-demande des intéressés et s’il le juge nécessaire, restreindre l’exercice de
-droits acquis. Il fixe, dans ce cas, l’indemnité à payer de ce chef par les
-usagers. La décision fixant cette indemnité peut être attaquée dans les vingt
-jours devant le juge civil.
-1
+3 Pour concilier les intérêts des usagers, le Conseil d’Etat peut, sur demande
+des intéressés et s’il le juge nécessaire, restreindre l’exercice de droits
+acquis. Il fixe, dans ce cas, l’indemnité à payer de ce chef par les usagers.
+La décision fixant cette indemnité peut être attaquée dans les vingt jours
+devant le juge civil.
 
 2
 
 Utilisation des forces hydrauliques – A
 
+Art. 8
+
 773.11
 
-Art. 8
 33 LF
+
 1 Le Conseil d’Etat détermine, sous réserve de recours au Tribunal fédéral,
+
 les contributions que les usiniers peuvent être astreints à payer pour le
 profit qu’ils retirent d’installations établies par des tiers.
 2 Il peut, si les circonstances l’exigent, ordonner en tout temps la
@@ -120,8 +138,8 @@ suivantes :
 a) le nom et le domicile du requérant ;
 b) le nom du cours d’eau et la désignation de la commune sur le territoire
 de laquelle sont établies les installations hydrauliques ;
-c) un jaugeage, effectué en basses eaux, de la quantité d’eau débitée par
-le cours d’eau à utiliser ;
+c) un jaugeage, effectué en basses eaux, de la quantité d’eau débitée par le
+cours d’eau à utiliser ;
 d) l’indication de la quantité d’eau que l’on désire utiliser et de la force
 HP qui sera produite sur l’axe des turbines ; si la concession est
 demandée par une commune, la quantité de force destinées au service
@@ -134,17 +152,18 @@ publics, les bâtiments et, enfin, les diverses installations hydrauliques
 projetées ; l’endroit où atteindront, en amont, les hautes eaux, par suite
 de leur refoulement, ainsi que la place précise où s’effectuera la rentrée
 des eaux déviées dans le lit naturel, en aval ;
+
 3
 
 Utilisation des forces hydrauliques – A
 
 773.11
 
-f) un profil en long, à l’échelle de 1 :1000, du cours d’eau, du barrage,
-des canaux d’amenée et de décharge et des diverses chutes, indiquant
-la ligne du courant et ses différents niveaux, rattachés au point le plus
-rapproché du nivellement topographique fédéral ou d’une cote de
-repère de l’atlas Siegfried.
+f) un profil en long, à l’échelle de 1 :1000, du cours d’eau, du barrage, des
+canaux d’amenée et de décharge et des diverses chutes, indiquant la
+ligne du courant et ses différents niveaux, rattachés au point le plus
+rapproché du nivellement topographique fédéral ou d’une cote de repère
+de l’atlas Siegfried.
 Les hauteurs sont relevées à l’échelle de 1 :100 ;
 g) des profils en travers, en nombre suffisant, à l’échelle de 1 :100, du lit
 de la rivière et des divers canaux ;
@@ -176,36 +195,46 @@ seconde publication.
 2 Le préfet transmet la demande, avec le résultat des publications
 intervenues, au Conseil d’Etat, qui accorde ou refuse la concession.
 Art. 13
+
 60 LF
-La prise d’eau ne peut être concédée qu’au propriétaire du fonds riverain
-ou qu’avec son consentement, sauf le cas d’expropriation pour cause
-d’utilité publique.
+
+La prise d’eau ne peut être concédée qu’au propriétaire du fonds riverain ou
+qu’avec son consentement, sauf le cas d’expropriation pour cause d’utilité
+publique.
 
 4
 
 Utilisation des forces hydrauliques – A
 
+Art. 14
+
 773.11
 
-Art. 14
 60 LF
+
 En cas d’octroi de la concession demandée, toutes les pièces et
 renseignements produits à l’appui de la demande de concession demeurent
 entre les mains de la Direction de l’aménagement, de l’environnement et
 des constructions, au dossier de la concession. Les intéressés peuvent en
 tout temps les consulter et en faire prendre des copies à leurs frais.
 Art. 15
+
 48 LF
+
 Les droits et les obligations du concessionnaire sont déterminés par le
 Conseil d’Etat, dans les limites fixées à cet effet par la loi fédérale.
 Art. 16
+
 70–71 LF
-1 Les contestations entre usagers du même cours d’eau relativement à
+
+1
+
+Les contestations entre usagers du même cours d’eau relativement à
 l’étendue de leurs droits sont du ressort des tribunaux.
-2 Sauf disposition contraire de la loi fédérale ou de l’acte de concession,
-les contestations entre le concessionnaire et l’autorité concédante au sujet
-des droits et des obligations découlant de la concession sont portées devant
-le Tribunal cantonal.
+2 Sauf disposition contraire de la loi fédérale ou de l’acte de concession, les
+contestations entre le concessionnaire et l’autorité concédante au sujet des
+droits et des obligations découlant de la concession sont portées devant le
+Tribunal cantonal.
 CHAPITRE IV
 Dispositions finales
 Art. 17
@@ -215,7 +244,6 @@ Art. 17
 1 Une enquête publique, faite par le moyen de la Feuille officielle, établira
 
 les droits d’utilisation existants.
-
 2 Les droits non produits pourront être déclarés nuls ou présumés tels.
 
 Art. 18
@@ -226,13 +254,13 @@ imprimé en livrets et inséré au Bulletin des lois.
 2 La Direction de l’aménagement, de l’environnement et des constructions
 pourvoit à son exécution.
 
+Approbation
+Cet arrêté a été approuvé par le Conseil fédéral le 26.12.1917.
+
 5
 
 Utilisation des forces hydrauliques – A
 
 773.11
-
-Approbation
-Cet arrêté a été approuvé par le Conseil fédéral le 26.12.1917.
 
 6
