@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/22161/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22162/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -105,7 +105,6 @@ de l’article 12 du présent règlement ; la décision est communiquée à
 l’assemblée ;
 d) de l’ordre dans lequel les propositions des citoyens sont soumises au
 vote.
-
 Art. 7
 Déroulement des délibérations (art. 16 LCo)
 1 Les délibérations se déroulent en suivant l’ordre des objets à traiter tel
@@ -113,8 +112,11 @@ qu’il figure dans la convocation.
 2 Les propositions touchant l’ordre des objets à traiter sont à faire
 immédiatement après l’annonce de ceux-là et à traiter immédiatement.
 Art. 8
+
 Propositions et questions sous « Divers » (art. 17 LCo)
+
 1 Les propositions sur d’autres objets relevant de l’assemblée ainsi que les
+
 questions sur un objet de l’administration communale peuvent être faites
 oralement ou par écrit.
 2 Les propositions et questions formulées par écrit au préalable doivent être
@@ -145,10 +147,14 @@ au début de l’assemblée.
 2 L’enregistrement est effacé après l’approbation du procès-verbal par
 l’assemblée suivante.
 Art. 13
+
 b) Consultation
+
 1 Le conseil communal veille à ce que le procès-verbal puisse être consulté
+
 avant l’expiration du délai de recours, compte tenu du délai de rédaction.
 2 Le procès-verbal doit en outre :
+
 a) ou bien être mis à la disposition des citoyens actifs au moins dix jours
 avant l’assemblée suivante, selon les modalités fixées dans la
 convocation ;
@@ -200,7 +206,6 @@ a) ...
 groupes représentés au conseil général.
 2 Les présidents des partis ou groupes présentent au bureau, par écrit, leurs
 propositions de candidats.
-
 Art. 17
 ...
 
@@ -212,8 +217,11 @@ Art. 18
 c) Rapport de minorité
 
 Art. 19
+
 Elections (art. 46 LCo)
+
 1 Les élections se font à la majorité absolue des suffrages, les abstentions,
+
 les bulletins blancs et les bulletins nuls n’étant pas comptés. Au deuxième
 tour, la majorité relative suffit.
 2 En cas d’égalité des voix, le président procède au tirage au sort.
@@ -246,7 +254,6 @@ population sur les affaires d’intérêt général de la commune, par le moyen
 du bulletin communal d’information, de circulaires ou de la presse locale.
 2 Le devoir d’information concerne aussi, sous réserve du secret de
 fonction, les affaires du conseil communal lui-même.
-
 Art. 24a Règlement d’organisation (art. 61 LCo)
 Le règlement d’organisation régit au moins les questions suivantes, en
 accord avec la loi sur la protection des données :
@@ -330,8 +337,11 @@ Le procès-verbal d’une séance du conseil communal doit être mis à
 disposition des conseillers avant la séance suivante ou bien lu au début de
 celle-ci.
 Art. 33
+
 Consultation des étrangers (art. 67 LCo)
+
 1 Lorsqu’un objet dont s’occupe une commission communale concerne les
+
 étrangers, le conseil communal peut adjoindre un étranger à la commission
 ou, si la commission n’est constituée que pour cet objet, désigner un
 étranger comme membre de la commission.
@@ -347,8 +357,11 @@ a) Secrétaire
 Le secrétaire sortant remet à son successeur les documents commis à sa
 garde et l’informe sur le classement des dossiers et la tenue des archives.
 Art. 35
+
 b) Caissier
+
 1 Lorsque le caissier quitte sa fonction, le conseil communal procède ou
+
 fait procéder à une remise de caisse et fait dresser un inventaire des
 documents qui sont remis au nouveau caissier.
 2 Les documents non remis au successeur sont répertoriés et intégrés aux
@@ -392,7 +405,7 @@ commune ni faire d’avances de liquidités.
 
 Art. 40
 b) Retraits de fonds
-1 La commune détermine, dans son règlement d’organisation, les
+La commune détermine, dans son règlement d’organisation, les
 conditions de retrait d’avoirs bancaires et de remboursement de
 placements. Dans tous les cas, l’ordre de retrait ou de remboursement doit
 porter la signature d’un membre du conseil communal et d’un
@@ -400,6 +413,7 @@ collaborateur de l’administration ; pour des montants de minime
 importance, dont le seuil est fixé dans le règlement d’organisation, la
 double signature peut être le fait de deux collaborateurs de
 l’administration. L’établissement d'ordres en blanc est interdit.
+1
 
 9
 
@@ -411,12 +425,15 @@ Communes – R
 
 retrait d’avoirs bancaires ou de remboursement de placements doivent être
 signées par le syndic ou son remplaçant et par le caissier ou le secrétaire.
-
 Art. 41
+
 c) Renseignements
+
 1 Le caissier communique au conseil communal, d’office ou sur requête,
+
 les renseignements utiles à une saine gestion.
 2 Il peut demander à être entendu par le conseil communal.
+
 Art. 42
 d) Directives du conseil communal
 Pour le reste, le conseil communal fixe pour le caissier, au début de chaque
@@ -490,6 +507,7 @@ notamment en compte l’évolution des chiffres des cinq dernières années
 comptables. Ce plan doit répertorier :
 a) les comptes par nature ou les chapitres du compte de fonctionnement.
 Pour ce dernier, le plan financier précise, pour les charges :
+
 1
 
 11
@@ -508,6 +526,7 @@ fonctionnement pour la période considérée, à savoir les intérêts, les
 amortissements et les éventuelles charges d’exploitation ;
 d) les apurements effectués des charges et produits uniques ou qui n’ont
 pas de caractère structurel.
+1bis Les autres planifications pluriannuelles sont prises en compte.
 2 Le plan financier est mis à jour en fonction des dernières informations
 connues, mais au moins une fois par année.
 3 Les services de l’Etat et les associations de communes communiquent
@@ -522,8 +541,11 @@ a) Contenu et équilibre
 
 ...
 Art. 45
+
 b) Procédure en cas de refus
+
 1 En cas de refus du budget, le conseil communal prépare un nouveau
+
 projet qu’il soumet à l’assemblée communale ou au conseil général dans
 un délai de soixante jours à partir du refus.
 2 Le conseil communal avise du refus le Service et le préfet.
@@ -577,10 +599,12 @@ durée de vie présumée de l’investissement qu’il concerne.
 2 L’amortissement annuel minimal est égal à un montant fixe, calculé sur
 l’emprunt initial, toutefois au plus sur la dépense nette à la charge de la
 commune, participations de tiers et subventions éventuelles déduites.
-
 Art. 53
+
 b) Taux minimaux annuels
+
 1 Les taux minimaux d’amortissement annuel des emprunts ainsi que des
+
 limites de cautionnements accordés par la commune à des tiers sont les
 suivants :
 - 1 % bâtiment appartenant au patrimoine financier ;
@@ -619,8 +643,11 @@ institue des mesures de promotion économique régionale. La durée
 d’amortissement de ces prêts est celle qui est fixée par les organes de prêt
 fédéraux et cantonaux.
 Art. 54
+
 Contrôle périodique des valeurs au bilan (art. 94 LCo)
+
 1 Le contrôle périodique porte au moins sur les points suivants :
+
 a) mise à jour régulière de la comptabilité ;
 b) concordance physique et comptable des comptes de liquidités, de
 trésorerie et d’emprunts ;
@@ -689,10 +716,15 @@ a) Qualifications (art. 98a LCo)
 Pour être désignée en qualité d’organe de révision, une personne physique
 ou une entreprise de révision doit être agréée en qualité de réviseur par
 l’Autorité fédérale de surveillance en matière de révision.
-Art. 60b b) Indépendance (art. 98b LCo)
+Art. 60b
+
+b) Indépendance (art. 98b LCo)
+
 1 L’indépendance de l’organe de révision ne doit être restreinte ni dans les
+
 faits, ni en apparence.
 2 L’indépendance de l’organe de révision est, en particulier, incompatible
+
 avec :
 a) l’appartenance au conseil communal, à la commission financière ou
 des rapports de service avec la commune ;
@@ -721,6 +753,7 @@ proches de l’organe de révision, de personnes participant à la révision, de
 membres de l’organe supérieur de direction ou d’administration ou
 d’autres personnes qui exercent des fonctions décisionnelles ne remplissent
 pas les exigences relatives à l’indépendance.
+
 16
 
 140.11
@@ -761,7 +794,6 @@ révision le transmet au conseil communal et à la commission financière.
 conseil communal à y remédier ; il peut formuler des propositions. Ces
 remarques et ces propositions ne figurent pas dans le rapport de révision.
 Elles sont également communiquées à la commission financière.
-
 Art. 61 et 62
 …
 
@@ -872,16 +904,23 @@ e) de régler la relation procédurale avec une éventuelle enquête pénale.
 1
 
 Art. 73e c) Enquête administrative
-1 L’enquête administrative est conduite par la personne désignée par
+L’enquête administrative est conduite par la personne désignée par
 l’ordonnance d’ouverture d’enquête.
 2 L’enquête a pour buts :
 a) de constater les irrégularités affectant la commune ou l’association de
 communes ;
 b) d’en déterminer les causes ;
 c) de proposer les mesures propres à y remédier.
-Art. 73f d) Consultation du dossier
+1
+
+Art. 73f
+
+d) Consultation du dossier
+
 1 Une fois l’enquête terminée, l’enquêteur met le dossier en consultation.
-2 Les personnes concernées par l’enquête peuvent se déterminer sur le
+2
+
+Les personnes concernées par l’enquête peuvent se déterminer sur le
 résultat de l’enquête et demander un complément d’enquête. Elles
 disposent à cet effet d’un délai de vingt jours, non prolongeable.
 
@@ -995,9 +1034,12 @@ d’ordre cadastral ;
 m) l’arrêté du 31 octobre 1977 relatif à la présentation des budgets et des
 comptes des communes.
 Art. 84
+
 Entrée en vigueur
+
 1 Le présent règlement entre en vigueur le 1er mars 1982.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 23
