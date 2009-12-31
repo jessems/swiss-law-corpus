@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFE
 sur les régimes douaniers préférentiels,
 les valeurs de rendement et les recettes standard1
-du 7 décembre 1998 (Etat le 1er décembre 2009)
+du 7 décembre 1998 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
@@ -155,12 +155,6 @@ Base: raffinées
 2220
 3120
 3220
-1104.
-
-3011
-3012
-3021
-3039
 1201.
 0021
 0023
@@ -172,6 +166,11 @@ Base: raffinées
 1023
 1024
 1026
+1027
+2021
+2023
+2024
+2026
 11
 
 Autres fruits à coques, frais ou secs, même sans leurs
@@ -186,19 +185,6 @@ en coques:
 pour l’extraction d’huile
 sans coques:
 pour l’extraction d’huile
-Germes de céréales, entiers, aplatis, en flocons ou
-moulus:
-pour la fabrication de graisses ou huiles pour
-l’alimentation humaine ou pour usages techniques:
-germes de maïs:
-pour entreprises d’extraction
-40
-pour entreprises de pressage
-35
-germes de froment (blé)
-3
-autres
-50
 Graines et fruits oléagineux:
 Fèves de soja, même concassées:
 pour la fabrication d’huile:
@@ -222,6 +208,17 @@ par pressage
 30
 autres:
 par extraction
+par pressage
+décortiquées, ou concassées:
+pour la fabrication d’huile
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible
+par extraction
+43
+par pressage
+39,5
+autres:
+par extraction
 
 Tourteaux
 pression/
@@ -232,11 +229,6 @@ extraction
 62,5
 62,5
 
-55
-60
-92
-45
-
 82
 78
 82
@@ -247,8 +239,14 @@ extraction
 50
 55
 50
+55
+55,5
+52
+55,5
+52
 
-Mise à jour selon le ch. I des O du DFE du 2 mai 2005 (RO 2005 2153).
+Mise à jour selon le ch. I des O du DFE du 2 mai 2005 (RO 2005 2153) et du 18 nov.
+2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6359).
 
 3
 
@@ -267,11 +265,6 @@ marchandise brute
 Huiles/graisses
 Base: raffinées
 
-1027
-2021
-2023
-2024
-2026
 2027
 1203.
 0021
@@ -296,20 +289,16 @@ Base: raffinées
 1053
 1054
 1056
+1057
+
+9021
+9023
+9024
+9026
+9027
 
 4
 
-par pressage
-décortiquées, ou concassées:
-pour la fabrication d’huile
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible
-par extraction
-43
-par pressage
-39,5
-autres:
-par extraction
 par pressage
 Coprah:
 pour la fabrication d’huile:
@@ -357,16 +346,25 @@ par pressage
 37
 Graines de colza:
 par extraction
+par pressage
+autres:
+Graines de navette:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+37
+par pressage
+32
+autres:
+par extraction
+par pressage
+Graines de colza:
 
 Tourteaux
 pression/
 extraction
 
-55
-55,5
-52
-55,5
-52
 55,5
 41
 37
@@ -388,6 +386,13 @@ extraction
 53
 58
 53
+58
+
+63
+58
+63
+58
+63
 
 916.112.231
 
@@ -405,13 +410,6 @@ marchandise brute
 Huiles/graisses
 Base: raffinées
 
-1057
-
-9021
-9023
-9024
-9026
-9027
 9051
 9053
 9054
@@ -434,19 +432,14 @@ Base: raffinées
 1023
 1024
 1026
+1027
+2021
+2023
+2024
+2026
+2027
+3021
 
-par pressage
-autres:
-Graines de navette:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible:
-par extraction
-par pressage
-autres:
-par extraction
-par pressage
-Graines de colza:
 pour la fabrication d’huile:
 pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
@@ -484,23 +477,25 @@ par extraction
 par pressage
 autres:
 par extraction
+par pressage
+Graines de coton:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+par pressage
+autres:
+par extraction
+par pressage
+Graines de ricin:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
 
 Tourteaux
 pression/
 extraction
 
 58
-
-63
-37
-32
-
-58
-63
-58
-63
-58
-
 42
 37
 
@@ -534,6 +529,17 @@ extraction
 53
 58
 53
+58
+58
+
+20
+15
+
+75
+80
+75
+80
+55
 
 5
 
@@ -542,23 +548,6 @@ extraction
 Numéro
 du tarif
 
-Agriculture
-
-Désignation de la marchandise
-
-Charges sur les importations
-Rendement par 100 kg de
-marchandise brute
-Huiles/graisses
-Base: raffinées
-
-1027
-2021
-2023
-2024
-2026
-2027
-3021
 3023
 3024
 3026
@@ -580,22 +569,21 @@ Base: raffinées
 6027
 9113
 9114
+9115
+9116
+9117
+9922
+9923
+9924
+9925
+9926
 
 6
 
-par pressage
-Graines de coton:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible:
-par extraction
-par pressage
-autres:
-par extraction
-par pressage
-Graines de ricin:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
+Agriculture
+
+Désignation de la marchandise
+
 pour la fabrication d’huile comestible:
 par extraction
 par pressage
@@ -634,21 +622,30 @@ pour la fabrication d’huile:
 pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
 par extraction
+par pressage
+autres:
+par extraction
+par pressage
+Graines de karité:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+par pressage
+autres:
+par extraction
+par pressage
+autres:
+
+Charges sur les importations
+Rendement par 100 kg de
+marchandise brute
+Huiles/graisses
+Base: raffinées
 
 Tourteaux
 pression/
 extraction
-
-58
-58
-20
-15
-
-75
-80
-75
-80
-55
 
 45
 40
@@ -687,67 +684,9 @@ extraction
 60
 
 40
-
-55
-
-916.112.231
-
-Régime douanier préférentiel accordé aux aliments pour animaux
-et aux oléagineux
-
-Numéro
-du tarif
-
-9115
-9116
-9117
-9922
-9923
-9924
-9925
-9926
-9993
-9994
-9995
-9996
-9997
-
-Désignation de la marchandise
-
-par pressage
-autres:
-par extraction
-par pressage
-Graines de karité:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible:
-par extraction
-par pressage
-autres:
-par extraction
-par pressage
-autres:
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible:
-par extraction
-par pressage
-autres:
-par extraction
-par pressage
-
-Charges sur les importations
-Rendement par 100 kg de
-marchandise brute
-Huiles/graisses
-Base: raffinées
-
-Tourteaux
-pression/
-extraction
-
 35
 
+55
 60
 55
 60
@@ -760,8 +699,42 @@ extraction
 65
 60
 65
-65
 
+916.112.231
+
+Régime douanier préférentiel accordé aux aliments pour animaux
+et aux oléagineux
+
+Numéro
+du tarif
+
+Désignation de la marchandise
+
+Charges sur les importations
+Rendement par 100 kg de
+marchandise brute
+Huiles/graisses
+Base: raffinées
+
+9993
+9994
+9995
+9996
+9997
+
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+par pressage
+autres:
+par extraction
+par pressage
+
+Tourteaux
+pression/
+extraction
+
+65
 50
 45
 
