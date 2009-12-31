@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51369/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/51371/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ personale e specialistiche.
 
 1) CSC 110.100
 
-1.1.2008
+1.1.2010
 
 1
 
@@ -84,8 +84,6 @@ Pubblicazioni
 
 Traduzioni
 
-2
-
 Lingue ufficiali del Cantone
 
 Art. 5
@@ -102,7 +100,8 @@ Governo, dei Dipartimenti e dei servizi, se sono destinate all'intera
 popolazione cantonale;
 d) direttive e circolari destinate a tutti i comuni, ad altri enti di diritto
 pubblico o a organizzazioni di tutto il Cantone;
-e) avamprogetti di atti normativi che vengono posti in consultazione;
+e) 1)avamprogetti di atti normativi che vengono posti in consultazione,
+con brevi spiegazioni;
 f) risposte a interventi parlamentari in Gran Consiglio;
 g) intestazioni di lettere, buste, nonché le Homepage dei Dipartimenti e
 dei servizi;
@@ -111,7 +110,24 @@ h) moduli destinati al pubblico.
 Il Dipartimento competente può ammettere eccezioni per comunicati e
 moduli destinati a una determinata cerchia di persone o che sono di
 importanza secondaria.
-Art. 6
+Art. 6 2)
+Le pubblicazioni conformemente all'articolo 5 vengono tradotte
+nell'ordine indicato sopra.
+1
+
+1) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+2) Introduzione del capoverso 1, nonché nuova numerazione dei capoversi 2 e 3
+
+giusta DG del 22 dicembre 2009; entrate in vigore il 1° gennaio 2010
+
+2
+
+1.1.2010
+
+Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
+
+492.110
+
 Di regola vengono tradotti in romancio, rispettivamente in italiano:
 a) pubblicazioni nel Foglio ufficiale cantonale destinate in particolare
 alla popolazione di lingua romancia, rispettivamente italiana;
@@ -119,24 +135,16 @@ b) decreti e decisioni del Governo e dell'Amministrazione destinati a
 persone e comuni di lingua romancia, rispettivamente italiana. Si
 rinuncia alla traduzione se i decreti e le decisioni si riferiscono a
 istanze in lingua tedesca;
-1
-
-1.1.2008
-
-Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-
-492.110
-
-c)
-
-direttive e circolari destinate in particolare a comuni, ad altri enti di
+c) direttive e circolari destinate in particolare a comuni, ad altri enti di
 diritto pubblico o a organizzazioni di aree di lingua romancia,
 rispettivamente italiana;
 d) scritti a collaboratori dell'Amministrazione cantonale di lingua
 romancia, rispettivamente italiana, se costoro richiedono espressamente una traduzione.
-2
+3
 Rapporti tecnici, perizie, descrizioni e simili sono esclusi dall'obbligo di
 traduzione.
+2
+
 Art. 7
 1
 Le autorità cantonali rispondono a istanze e domande scritte nella lingua Corrispondenza
@@ -166,27 +174,26 @@ Pro Grigioni Italiano, nonché l'Agentura da Novitads Rumantscha rice- lingue
 vono i sussidi federali e cantonali sulla base di accordi di prestazioni, in a) Accordo di
 prestazioni
 considerazione della loro indipendenza istituzionale.
-2
-Gli accordi di prestazioni valgono per quattro anni e devono in particolare contenere i seguenti punti:
-a) una descrizione dei servizi e dei progetti, dell'effetto auspicato e degli
-strumenti necessari per misurarlo;
-b) un piano finanziario con un elenco delle spese e dei ricavi attesi per i
-servizi da fornire e i progetti da realizzare.
 
 1) RS 741.21
 
-1.1.2008
+1.1.2010
 
 3
 
 492.110
 
 Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
+Gli accordi di prestazioni valgono per quattro anni e devono in particolare contenere i seguenti punti:
+a) una descrizione dei servizi e dei progetti, dell'effetto auspicato e degli
+strumenti necessari per misurarlo;
+b) un piano finanziario con un elenco delle spese e dei ricavi attesi per i
+servizi da fornire e i progetti da realizzare.
+3
 Gli accordi di prestazioni devono essere coordinati dal punto di vista
 contenutistico e temporale con il programma di Governo e con il piano
 finanziario del Cantone. Essi sono soggetti all'approvazione del Governo.
-
-3
+2
 
 Art. 10
 Sulla base degli accordi di prestazioni, le organizzazioni linguistiche
@@ -221,11 +228,6 @@ Cantone
 
 1
 
-2. Progetti e
-particolari misure
-di promozione
-a) Principi
-
 4
 
 Art. 11
@@ -236,22 +238,25 @@ complessiva determinante della Pro Grigioni Italiano.
 L'Agentura da Novitads Rumantscha riceve un sussidio cantonale compreso tra il 30 e il 50 percento della spesa complessiva determinante.
 3
 Il Gran Consiglio decide sull'ammontare dei sussidi nell'ambito del preventivo.
-Art. 12
-1
-Il Gran Consiglio fissa annualmente nell'ambito del preventivo i crediti
-per progetti e particolari misure di promozione.
-2
-Non vi è alcun diritto alla concessione di sussidi per progetti e per
-particolari misure di promozione.
-3
-Per la concessione di sussidi annuali ricorrenti per particolari misure di
-promozione si applicano per analogia le disposizioni degli articoli 10 e 11.
-1.1.2008
+
+1.1.2010
 
 Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
 
 492.110
 
+Art. 12
+1
+Il Gran Consiglio fissa annualmente nell'ambito del preventivo i crediti 2. Progetti e
+particolari misure
+per progetti e particolari misure di promozione.
+di promozione
+2
+Non vi è alcun diritto alla concessione di sussidi per progetti e per a) Principi
+particolari misure di promozione.
+3
+Per la concessione di sussidi annuali ricorrenti per particolari misure di
+promozione si applicano per analogia le disposizioni degli articoli 10 e 11.
 Art. 13
 1
 Le domande di sussidio per progetti e per particolari misure di promo- b) Documentadi
@@ -288,21 +293,25 @@ e della comprensione;
 e) al 15 fino al 25 percento delle spese per la traduzione di opere letterarie in lingua romancia;
 f) al 25 fino al 35 percento delle spese per corsi di lingua romancia o
 italiana volti all'integrazione di persone alloglotte;
-g) al 30 fino al 50 percento delle spese scoperte di un istituto per il
+
+1) CSC 492.100
+
+1.1.2010
+
+5
+
+492.110
+
+Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
+g)
+
+al 30 fino al 50 percento delle spese scoperte di un istituto per il
 plurilinguismo nel Cantone dei Grigioni, se la Confederazione partecipa almeno in pari misura alle spese;
 2
 I sussidi cantonali possono essere garantiti sotto forma di sussidi a fondo
 perso oppure quali garanzie del disavanzo.
 3
 La garanzia dei sussidi avviene nei limiti dei crediti disponibili.
-
-1) CSC 492.100
-
-1.1.2008
-
-5
-
-492.110
 
 d) Presupposti e
 calcolo dei
@@ -314,13 +323,7 @@ Scambio
 1. Programmi
 cantonali
 
-2. Sussidi
-promozionali
-
-Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-
 Art. 15
-1
 Un progetto è degno di essere promosso se esistono i presupposti per i
 sussidi conformemente all'articolo 12 capoverso 2 della legge sulle lingue 1).
 2
@@ -331,6 +334,8 @@ c) l'effetto di promozione della lingua atteso dal progetto;
 d) l'accessibilità a gruppi di popolazione il più possibile numerosi e
 diversi;
 e) la serietà del confronto con la materia.
+1
+
 Art. 16
 1
 Il Cantone versa sussidi forfettari alle spese per la realizzazione di scuole
@@ -348,10 +353,23 @@ linguistiche cantonali per classi e insegnanti di tutti i livelli scolastici.
 2
 Le spese per questi programmi vengono autorizzate dal Gran Consiglio
 nell'ambito del preventivo.
+
+1) CSC 492.100
+2) CSC 421.080
+
+6
+
+1.1.2010
+
+Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
+
+492.110
+
 Art. 18
 1
-Le domande di enti scolastici per l'ottenimento di sussidi cantonali per lo
-scambio di classi e insegnanti devono essere presentate al servizio competente del Dipartimento dell'educazione, cultura e protezione dell'ambiente.
+Le domande di enti scolastici per l'ottenimento di sussidi cantonali per lo 2. Sussidi
+scambio di classi e insegnanti devono essere presentate al servizio compe- promozionali
+tente del Dipartimento dell'educazione, cultura e protezione dell'ambiente.
 2
 I sussidi per un giorno di scambio ammontano a 90 franchi per scolaro,
 al massimo a 450 franchi per settimana.
@@ -361,18 +379,7 @@ settimana di scuola, al massimo a 10 000 franchi per periodo di scambio.
 4
 La garanzia dei sussidi avviene nei limiti dei crediti disponibili.
 
-1) CSC 492.100
-2) CSC 421.080
-
-6
-
-1.1.2008
-
-Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-
 IV.
-
-492.110
 
 Lingue ufficiali e scolastiche dei comuni
 
@@ -408,18 +415,28 @@ Se i dati rilevati dalla Confederazione nell'ambito del censimento fede- 2. Cens
 rale della popolazione o di un rilevamento a campione delle strutture non della popolazione
 sono sufficienti per attribuire un comune a un'area linguistica, il Cantone
 provvede a rilevamenti complementari nei comuni interessati.
-2
+
+1) CSC 492.100
+
+1.1.2010
+
+7
+
+492.110
+
+Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
 È fatta salva l'emanazione di regolamentazioni cantonali nell'ambito
 dell'attuazione definitiva della nuova legge sul censimento federale della
-popolazione 2).
-Art. 23
-La presente ordinanza entra in vigore il 1° gennaio 2008.
+popolazione 1).
+2
 
 Entrata in vigore
 
-1) CSC 492.100
-2) FF 2007 4181
+Art. 23
+La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-1.1.2008
+1) FF 2007 4181
 
-7
+8
+
+1.1.2010
