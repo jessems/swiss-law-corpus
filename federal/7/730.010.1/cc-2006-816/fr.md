@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordonnance du DETEC du 24 novembre 2006 sur l'attestation du type de production et de l'origine de l'électricité (OAOr)"
 short: "OAOr"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20080401-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et de l’origine de l’électricité
 
 730.010.1
 
-du 24 novembre 2006 (Etat le 1er avril 2008)
+du 24 novembre 2006 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -54,7 +54,8 @@ la période de production en mois;
 
 c.
 
-la mention des agents énergétiques utilisés pour produire l’électricité conformément à l’appendice 4, ch. 1.3, OEne;
+la mention des agents énergétiques utilisés pour produire l’électricité
+conformément à l’appendice 4, ch. 1.3, OEne;
 
 d.
 
@@ -117,10 +118,19 @@ Art. 4
 
 Données de production
 
-1 Les indications visées à l’art. 2, al. 3, let. a et b (données de production), doivent
+1 Les indications visées à l’art. 2, al. 3, let. a et b (données de production) doivent
 
-être enregistrées au niveau du point de mesure. Leur communication à l’émetteur
-doit s’effectuer sur demande du producteur:
+être enregistrées au niveau du point de mesure (point d’injection). Le volume
+d’électricité (production nette) à enregistrer correspond à la différence entre l’électricité produite directement à la génératrice (production brute) et la consommation
+propre de l’installation produisant l’énergie (alimentation auxiliaire). L’enregistrement se fait en mesurant directement le volume d’électricité ou en le calculant à
+l’aide de valeurs mesurées. La communication des données de production à l’émetteur doit s’effectuer sur demande du producteur:7
+
+5
+6
+7
+
+2
+
 a.
 
 par un processus automatisé directement depuis le point de mesure;
@@ -133,34 +143,32 @@ c.
 
 par l’auditeur.
 
-2 ...7
+RS 730.0
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Nouvelle teneur selon le ch. II de l'O du DETEC du 2 fév. 2010, en vigueur depuis le
+1er janv. 2010 (RO 2010 809).
+
+Attestation du type de production et de l'origine de l'électricité
+
+730.010.1
+
+2 ...8
 3 Pour les installations qui utilisent différents agents énergétiques pour produire de
 
 l’électricité (installations hybrides), la part des différents agents énergétiques doit
 aussi être communiquée.
 4 Les données de production doivent être communiquées à l’émetteur au plus tard:
 
-5
-6
-7
-
-2
-
-RS 730.0
-Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
-Abrogé par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
-
-Attestation du type de production et de l'origine de l'électricité
-
 a.
-
-730.010.1
 
 à la fin du mois suivant pour les enregistrements mensuels;
 
-b.8 à la fin du trimestre suivant pour les enregistrements trimestriels;
-c.9 à la fin du mois d’avril de l’année suivante pour les enregistrements annuels.
-Art. 4a10
+b.9
+
+à la fin du trimestre suivant pour les enregistrements trimestriels;
+
+c.10 à la fin du mois d’avril de l’année suivante pour les enregistrements annuels.
+Art. 4a11
 
 Comment déterminer la quantité d’électricité produite en cas de
 recours au pompage-turbinage
@@ -189,7 +197,7 @@ Emetteur
 ment de la garantie d’origine.
 2 Il gère une base de données contenant toutes les indications nécessaires à l’en-
 
-registrement et à la gestion des données ainsi qu’à l’enregistrement, à l’établissement, à la surveillance de la transmission et au blocage des garanties d’origine.11
+registrement et à la gestion des données ainsi qu’à l’enregistrement, à l’établissement, à la surveillance de la transmission et au blocage des garanties d’origine.12
 3 Il est tenu d’enregistrer, pour chaque kWh, une garantie d’origine dans une base de
 
 données.
@@ -197,13 +205,6 @@ données.
 
 document électronique avec signature électronique.
 5 Il contrôle la transmission en Suisse des garanties d’origine qu’il a enregistrées.
-6 Il assure qu’aucune autre garantie d’origine n’est établie pour le volume d’électri-
-
-cité qu’il a certifié par une garantie d’origine donnée.
-7 et 8 ...12
-9 Il exerce l’ensemble de ses activités à un coût raisonnable et de manière transpa-
-
-rente. L’office surveille et contrôle ces activités ainsi que les coûts engendrés.
 
 8
 9
@@ -211,11 +212,11 @@ rente. L’office surveille et contrôle ces activités ainsi que les coûts eng
 11
 12
 
+Abrogé par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 Introduite par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 Introduit par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
-Abrogés par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 
 3
 
@@ -223,6 +224,13 @@ Abrogés par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 
 Energie
 
+6 Il assure qu’aucune autre garantie d’origine n’est établie pour le volume d’électri-
+
+cité qu’il a certifié par une garantie d’origine donnée.
+7 et 8 ...13
+9 Il exerce l’ensemble de ses activités à un coût raisonnable et de manière transpa-
+
+rente. L’office surveille et contrôle ces activités ainsi que les coûts engendrés.
 L’émetteur est tenu de mettre à la disposition de l’office tous les documents et toutes
 les informations nécessaires à cette fin.
 Art. 6
@@ -237,4 +245,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 décembre 2006.
 
+13
+
 4
+
+Abrogés par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).

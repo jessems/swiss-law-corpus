@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Verordnung des UVEK vom 24. November 2006 über den Nachweis der Produktionsart und der Herkunft von Elektrizität (Herkunftsnachweis-Verordnung, HKNV)"
 short: "HKNV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20080401-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und der Herkunft von Elektrizität
 
 730.010.1
 
-vom 24. November 2006 (Stand am 1. April 2008)
+vom 24. November 2006 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -37,7 +37,7 @@ Art. 2
 
 Herkunftsnachweis
 
-1 ... 3
+1 …3
 2 Der massgebende Produktionszeitraum für die Erfassung der produzierten und ins
 
 Netz eingespeisten Elektrizität beträgt einen Kalendermonat, ein Quartal oder ein
@@ -113,8 +113,11 @@ Produktionsdaten
 
 1 Die Angaben nach Artikel 2 Absatz 3 Buchstaben a und b (Produktionsdaten)
 
-müssen an der Messstelle erfasst werden. Die Mitteilung an die Ausstellerin muss im
-Auftrag des Produzenten erfolgen:
+müssen an der Messstelle (Einspeisepunkt) erfasst werden. Zu erfassen ist die Elektrizitätsmenge (Nettoproduktion) als Differenz zwischen der Produktion direkt am
+Stromerzeuger (Bruttoproduktion) und dem Eigenverbrauch der Energieanlage
+(Hilfsspeisung). Die Erfassung hat durch direkte Messung oder durch Berechnung
+zu geschehen, wobei Letztere auf gemessenen Werten beruhen muss. Die Mitteilung
+der Produktionsdaten an die Ausstellerin muss im Auftrag des Produzenten erfolgen:7
 a.
 
 über ein automatisiertes Verfahren direkt von der Messstelle aus;
@@ -128,40 +131,39 @@ c.
 
 durch den Auditor.
 
-2 ... 7
+2 …8
 3 Bei Anlagen, die zur Produktion von Elektrizität verschiedene Energieträger ein-
 
 setzen (Hybridanlagen), müssen zusätzlich die Anteile der verschiedenen Energieträger mitgeteilt werden.
+5
+6
+7
+8
+
+2
+
+SR 730.0
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Fassung gemäss Ziff. II der V des UVEK vom 2. Febr. 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 809).
+Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+
+Nachweis der Produktionsart und Herkunft von Elektrizität
+
+730.010.1
+
 4 Die Produktionsdaten müssen der Ausstellerin spätestens mitgeteilt werden:
 
 a.
 
 bei monatlicher Erfassung jeweils bis Ende des Folgemonats;
 
-b.8
+b.9
 
 bei quartalsweiser Erfassung jeweils bis Ende des Folgequartals;
 
-c.9 bei jährlicher Erfassung jeweils bis Ende April des Folgejahres.
-5
-6
-7
-8
-9
-
-2
-
-SR 730.0
-Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
-Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
-Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
-Eingefügt durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
-
-Nachweis der Produktionsart und Herkunft von Elektrizität
-
-Art. 4a10
-
-730.010.1
+c.10 bei jährlicher Erfassung jeweils bis Ende April des Folgejahres.
+Art. 4a11
 
 Bestimmung der produzierten Elektrizitätsmenge beim Einsatz
 von Pumpen
@@ -191,7 +193,7 @@ Ausstellerin
 1 Die Ausstellerin erfasst und bewirtschaftet die für die Erfassung und Ausstellung
 
 des Herkunftsnachweises notwendigen Daten.
-2 Sie führt eine Datenbank mit allen Angaben, die für die Erfassung und Bewirtschaftung der Daten sowie die Erfassung, Ausstellung, Überwachung der Weitergabe und Sperrung der Herkunftsnachweise notwendig sind.11
+2 Sie führt eine Datenbank mit allen Angaben, die für die Erfassung und Bewirtschaftung der Daten sowie die Erfassung, Ausstellung, Überwachung der Weitergabe und Sperrung der Herkunftsnachweise notwendig sind.12
 3 Sie muss für jede kWh einen Herkunftsnachweis in der Datenbank erfassen.
 4 Sie stellt auf Verlangen Herkunftsnachweise als schriftliches oder als elektroni-
 
@@ -202,26 +204,29 @@ Schweiz.
 6 Sie stellt sicher, dass für die mit einem bestimmten Herkunftsnachweis beschei-
 
 nigte Elektrizitätsmenge keine weiteren Herkunftsnachweise ausgestellt werden.
-7 und 8 ... 12
-9 Sie führt alle Tätigkeiten kostengünstig und transparent durch. Das BFE überwacht
 
-und kontrolliert diese Tätigkeiten sowie die anfallenden Kosten. Die Ausstellerin
-muss dem BFE alle dafür notwendigen Unterlagen und Informationen zur Verfügung stellen.
-
+9
 10
 11
 12
 
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Eingefügt durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
 Eingefügt durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
 Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
-Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
 
 3
 
 730.010.1
-Art. 6
 
 Energie
+
+7 und 8 …13
+9 Sie führt alle Tätigkeiten kostengünstig und transparent durch. Das BFE überwacht
+
+und kontrolliert diese Tätigkeiten sowie die anfallenden Kosten. Die Ausstellerin
+muss dem BFE alle dafür notwendigen Unterlagen und Informationen zur Verfügung stellen.
+Art. 6
 
 Übergangsbestimmung
 
@@ -233,4 +238,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 20. Dezember 2006 in Kraft.
 
+13
+
 4
+
+Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
