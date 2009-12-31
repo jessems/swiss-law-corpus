@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Dezember 2009)
+vom 27. Januar 2005 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -163,21 +163,21 @@ MMP
 VMP
 BUT
 
-152.20
-281.60
-607.30
+115.80
+251.65
+566.65
 
-176.45
-328.95
-786.60
+136.90
+300.40
+724.45
 
-152.20
-281.60
-607.30
+115.80
+251.65
+566.65
 
-176.45
-328.95
-786.60
+136.90
+300.40
+724.45
 
 EU
 
@@ -193,8 +193,8 @@ EU
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861), vom
-und vom 7. Dez. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 6737).
+Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861) und vom
+8. Jan. 2010, in Kraft seit 1. Jan. 2010 (AS 2010 365).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 vom 22. Juli 1972 über bestimmte
 landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
@@ -234,11 +234,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-661.70
+648.70
 
 =
 
-438.30
+332.00
 
 Andere Ausfuhren7
 
@@ -268,13 +268,14 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-776.70
+778.10
 
 =
 
-508.00
+392.30
 
-4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder grösser ist, gelten folgende Ansätze:
+4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
+grösser ist, gelten folgende Ansätze:
 Ausfuhren nach EU-Mitgliedstaaten
 
 Ansatz Milchfett EU =
@@ -304,11 +305,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-736.20
+687.50
 
 =
 
-360.70
+291.60
 
 ?
 
@@ -349,11 +350,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-955.30
+880.00
 
 =
 
-322.20
+286.40
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
@@ -415,28 +416,28 @@ nach anderen Ländern
 82.95
 156.73
 43.23
-65.25b
-65.25b
-65.25b
-65.25b
-65.25b
-65.25b
-65.25b
-65.25b
+59.80b
+59.80b
+59.80b
+59.80b
+59.80b
+59.80b
+59.80b
+59.80b
 28.80
 
 215.15
 82.95a
 156.73
 43.23
-62.55
-62.55
-62.55
-62.55
-62.55
-62.55
-62.55
-62.55
+54.20
+54.20
+54.20
+54.20
+54.20
+54.20
+54.20
+54.20
 28.80
 
 ?
@@ -487,58 +488,58 @@ nach EU-Mitgliedstaaten
 9010
 9099
 
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 Für Ausfuhren
 nach anderen Ländern
 
-2.02c
-2.01c
+0.00
+0.00
 14.65c, d
 18.89c
 0.00
-4.51c
+3.74c
 61.61c
-5.56c
-12.65c
-7.15c
+4.65c
+10.56c
+6.82c
 61.61c
 53.55c
-12.65c
+10.56c
 18.89c
 53.55c
 0.00
-2.02c
 0.00
-5.56c
+0.00
+4.65c
 18.89c
 53.55c
 0.00
