@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/171099/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/171100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -259,9 +259,8 @@ d) à 20 760 F(3) pour l’étudiant célibataire qui détient l’autorité par
 faire état d’une décision judiciaire exécutoire au sens de l’article 26.
 Charge d’enfant
 
-2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation
-des effets de la progression à froid), la limite du revenu propre déterminant est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation
-de l’un et de l’autre est régie par le présent article.(11)
+2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (22), la limite du revenu propre déterminant
+est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation de l’un et de l’autre est régie par le présent article.(11)
 Art. 22 Référence au revenu déterminant du groupe familial
 1 Lorsque le revenu déterminant du groupe familial de son répondant dépasse le double de la limite établie, selon l’article 18, pour l’octroi d’une allocation complète, l’allocation d’un
 étudiant visé à l’article 19, alinéa 3, lettre b, ou à l’article 21, alinéa 1, lettre b, est supprimée. Elle peut être remplacée par un prêt du même montant.
@@ -273,16 +272,14 @@ Art. 23(17) Revenu déterminant du couple
 1 Le calcul de l’allocation de l’étudiant est fondé sur le revenu déterminant du couple marié ou lié par un partenariat enregistré.
 2 Par revenu déterminant du couple marié ou lié par un partenariat enregistré, il faut entendre le revenu annuel brut, auquel s’ajoute la fortune nette après déduction d’une franchise de
 30 000 F par année prévisible de formation. Le nombre des années prises en compte correspond au temps minimal requis pour l’accomplissement du programme de la formation
-considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la
-progression à froid), du 22 septembre 2000, donne droit à une franchise supplémentaire de 30 000 F à déduire de la fortune.
+considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22), donne droit à une franchise supplémentaire de 30 000 F à
+déduire de la fortune.
 Art. 24(17) Limite du revenu déterminant
 1 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple d’étudiants mariés ou liés par un partenariat enregistré est fixée à 20 760 F, montant augmenté de
-7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la
-progression à froid), du 22 septembre 2000.
+7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22).
 2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est
+étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22).
 
-étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net –
-Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000.
 Art. 25 Référence au revenu déterminant du groupe familial
 1 Le droit à toute allocation cesse lorsque le revenu déterminant du groupe familial du répondant d’un étudiant marié ou lié par un partenariat enregistré dépasse le triple de la limite
 établie, selon l’article 18, pour l’octroi d’une allocation complète à un étudiant dépendant.(17)
@@ -318,9 +315,8 @@ ne peut exercer cette activité pendant un laps de temps correspondant au moins 
 Art. 29 Allocation majorée ou prêt complémentaire pour charges de famille
 1 Lorsqu’ils ont une ou plusieurs charges de famille, l’allocataire marié ou lié par un partenariat enregistré et l’allocataire indépendant qui remplit les conditions posées à l’article 21,
 alinéa 1, lettre d, peuvent présenter une demande motivée en vue d’une majoration ou en vue d’un prêt complémentaire à leur allocation. Ces prestations supplémentaires peuvent être
-accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques
-(Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000, sont insuffisantes en raison de circonstances
-indépendantes de leur volonté.(17)
+accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques, du 27
+septembre 2009(22), sont insuffisantes en raison de circonstances indépendantes de leur volonté. (17)
 2 La majoration de l’allocation et le prêt complémentaire s’élèvent chacun à 50% du montant de l’allocation entière. Ces deux prestations peuvent être cumulées.
 Art. 30 Prêt convertible en allocation
 Lorsque des examens de passage sont prévus au terme d’une période préparatoire, pour les types d’enseignement fixés dans le règlement, seuls des prêts sont accordés. Ils sont
@@ -367,10 +363,10 @@ un logement séparé.
 2 L’étudiant qui poursuit sa formation dans un établissement en Suisse ou le cas échéant à l’étranger, parce qu’il n’existe pas d’établissement dispensant une formation équivalente à
 Genève, reçoit l’allocation à laquelle il a droit, augmentée de 20% s’il vit chez son répondant, ou de 30% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
 3 L’étudiant qui poursuit en tout ou partie sa formation dans un établissement en Suisse, alors qu’il existe un établissement dispensant une formation équivalente à Genève, reçoit
-
 l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
 4 L’étudiant de moins de 25 ans révolus, orphelin de père et de mère, reçoit l’allocation à laquelle il a droit, augmentée de 30%. L’étudiant qui remplit les conditions de l’article 19, alinéa
 3, lettre b ou c, peut être assimilé à un orphelin de père et de mère.
+
 5 L’étudiant célibataire dépendant a droit à une allocation augmentée de 20% lorsque le revenu déterminant du groupe familial de son répondant n’atteint pas 85% de la limite fixée à
 l’article 18.
 6 Les dispositions ci-dessus ne sont pas cumulatives.
@@ -453,9 +449,9 @@ Titre I Dispositions diverses
 Art. 45 Analyse, évaluation, rapport
 L’application de la présente loi doit faire l’objet d’une évaluation périodique fondée sur une analyse de ses effets sociaux et économiques et de ses incidences financières sous forme
 d’un rapport du Conseil d’Etat au Grand Conseil.
-
 Art. 46 Indexation
 1 A l’exclusion des montants mentionnés aux articles 17, lettre c, 20, alinéa 2, 23, alinéa 2, 34, alinéa 2, et 50, alinéa 1, les montants en francs énoncés dans la présente loi sont
+
 indexés sur l’indice genevois des prix à la consommation calculé au 1er mai, lorsque l’indice a varié de plus de 1,5%. L’indexation prend effet au 1 er septembre. Les montants des
 allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.
 2 En dérogation à l'alinéa 1 et en rattrapage partiel de l'indexation pour la période du 1 er septembre 1993 au 31 août 2002, les montants en franc énoncés dans la présente loi sont
@@ -500,17 +496,15 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 C 1 20
 
 L sur l’encouragement aux études
 
-Date d'adoption
-
-Entrée en vigueur
-
-04.10.1989
-
-01.09.1991
+04.10.1989 01.09.1991
 
 1. n.t. : 54-55
 2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
@@ -524,29 +518,12 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b
 10. a. : titre III de la 4 e partie, 44
 
-07.06.1990
-10.06.1991
-02.09.1992
-17.12.1993
-15.12.1994
-01.03.1996
-
-11.08.1990
-01.09.1991
-01.09.1992
-01.09.1993
-01.09.1995
-01.01.1997
-
-26.04.1996
-—
-19.03.1998
-11.06.1999
-
-01.01.1996
-31.08.1997
-16.05.1998
-01.01.2000
+07.06.1990 11.08.1990
+10.06.1991 01.09.1991
+02.09.1992 01.09.1992
+17.12.1993 01.09.1993
+15.12.1994 01.09.1995
+01.03.1996 01.01.1997
 
 11. n.t. : 21/2, 23/2, 24/1-2, 29/1
 12. n.t. : 36A/3b; a. : 36A/3c
@@ -556,21 +533,13 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
 17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b;
 
-22.09.2000
-21.09.2001
-28.06.2002
-11.06.2004
-17.11.2006
-20.02.2007
-24.01.2008
-
-01.01.2001
-01.01.2002
-01.09.2002
-24.08.2004
-27.01.2007
-20.02.2007
-01.07.2008
+22.09.2000 01.01.2001
+21.09.2001 01.01.2002
+28.06.2002 01.09.2002
+11.06.2004 24.08.2004
+17.11.2006 27.01.2007
+20.02.2007 20.02.2007
+24.01.2008 01.07.2008
 
 n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d;
 a. : 24 (sous-note)
@@ -578,19 +547,22 @@ a. : 24 (sous-note)
 19. n.t. : 12/1
 20. n.t. : chap. IV du titre II de la 3 e partie;
 
-22.05.2008
-13.06.2008
-19.09.2008
-
-01.01.2009
-17.03.2009
-01.01.2009
-
-11.11.2008
-
-11.11.2008
+22.05.2008 01.01.2009
+13.06.2008 17.03.2009
+19.09.2008 01.01.2009
 
 Modifications :
 
+26.04.1996 01.01.1996
+—
+31.08.1997
+19.03.1998 16.05.1998
+11.06.1999 01.01.2000
+
 a. : 36A
 21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
+22. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à
+froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1
+
+11.11.2008 11.11.2008
+27.09.2009 01.01.2010
