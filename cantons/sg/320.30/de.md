@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.30"
 title: "Statut der Spitalverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/82279/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/82281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16694"
 format: "pdf"
 ---
@@ -59,11 +59,10 @@ a) der Verwaltungsrat, das Koordinationsorgan und die Finanzkontrolle für
 die Spitalverbunde gemeinsam;
 b) die Geschäftsleitung je Spitalverbund.
 Unterstützende und beratende Gremien
-Art. 6.
-1
-Der Verwaltungsrat wird unterstützt durch:
-a) den medizinischen Beirat und den pflegerischen Beirat;
-b) die Geschäftsstelle des Verwaltungsrates.
+Art. 6.5
+1 Der Verwaltungsrat wird unterstützt:
+a) bei Bedarf durch den pflegerischen und den medizinischen Beirat;
+b) durch die Geschäftsstelle des Verwaltungsrates.
 Finanzierung
 Art. 7.
 1 Der Verwaltungsrat regelt die Verteilung der Kosten für die Organe und die
@@ -75,7 +74,7 @@ a) Verwaltungsrat
 Zusammensetzung
 Art. 8.
 1 Die Zusammensetzung des Verwaltungsrates ergibt sich aus Art. 5 des
-Gesetzes über die Spitalverbunde5.
+Gesetzes über die Spitalverbunde6.
 Aufgaben
 Art. 9.
 1 Der Verwaltungsrat besorgt die Aufgaben, die nicht durch Gesetz, dieses
@@ -84,14 +83,14 @@ Organ eines Spitalverbundes übertragen sind.
 2
 Insbesondere obliegen ihm:
 a) die Oberleitung der Spitalverbunde und die Erteilung der nötigen
-Weisungen6;
+Weisungen7;
 b) die Verabschiedung und Koordination der strategischen Ausrichtung und
 der Ziele der Spitalverbunde;
 c) der Entscheid über das Leistungsangebot der Betriebsstätten. Allfällige
 Einschränkungen nach Art. 4 Abs. 2 des Gesetzes über die
-Spitalverbunde7 bleiben vorbehalten;
+Spitalverbunde8 bleiben vorbehalten;
 d) die Gestaltung des Rechnungswesens, der internen Finanzkontrolle sowie
-der Finanzplanung8;
+der Finanzplanung9;
 e) die Genehmigung des Voranschlags;
 f) die Genehmigung der Unternehmenspläne, insbesondere der Finanz-,
 Investitions-, Personal- und Massnahmenpläne sowie des
@@ -100,14 +99,14 @@ g) die Regelung der Zuständigkeit für die Vornahme von Investitionen;
 h) die Genehmigung der Jahres- und Zwischenergebnisse;
 i) der Antrag an die Regierung über die Gewinn- und Verlustverteilung und
 die Bestimmung über die Verwendung eines dem Spitalverbund
-verbleibenden Gewinns9;
-j) die Festlegung der Tarife für die Leistungen der Spitalverbunde10 und der
+verbleibenden Gewinns10;
+j) die Festlegung der Tarife für die Leistungen der Spitalverbunde11 und der
 Abschluss von Verträgen mit Kostenträgern;
-k) die Verabschiedung der Geschäftsberichte11;
-l) das Reporting nach den Vorgaben der Regierung 12;
+k) die Verabschiedung der Geschäftsberichte12;
+l) das Reporting nach den Vorgaben der Regierung 13;
 m) die Wahl der Vorsitzenden und der übrigen Mitglieder der
-Geschäftsleitungen13 und die Regelung ihrer Besoldungen und Zulagen;
-n) die Oberaufsicht über die mit der Geschäftsführung betrauten Personen14;
+Geschäftsleitungen14 und die Regelung ihrer Besoldungen und Zulagen;
+n) die Oberaufsicht über die mit der Geschäftsführung betrauten Personen15;
 o) die Wahl von Chefärztinnen und Chefärzten sowie die Regelung ihrer
 Besoldungen;
 p) die Regelung der Kompetenzen betreffend Anstellung der übrigen
@@ -133,7 +132,7 @@ das Geschäft betrifft. Sie oder er kann sich durch weitere Personen aus
 dem Spitalverbund begleiten lassen;
 b) die Generalsekretärin oder der Generalsekretär des
 Gesundheitsdepartementes;
-c) die Leiterin oder der Leiter der Geschäftsstelle 15. Sie oder er führt das
+c) die Leiterin oder der Leiter der Geschäftsstelle 16. Sie oder er führt das
 Protokoll.
 2
 Die oder der Vorsitzende des Verwaltungsrates kann bei Bedarf weitere
@@ -152,7 +151,7 @@ Art. 12.
 1
 Jedes Mitglied kann bei den Sitzungen des Verwaltungsrates Auskunft über
 alle Angelegenheiten und Einsicht in alle Dokumente der Spitalverbunde
-verlangen. Die Vorschriften über das Berufsgeheimnis 16 bleiben vorbehalten.
+verlangen. Die Vorschriften über das Berufsgeheimnis 17 bleiben vorbehalten.
 2
 Wünscht ein Mitglied ausserhalb einer Sitzung Auskunft über einzelne
 Geschäfte oder Einsichtnahme in Geschäftsdokumente, richtet es dieses
@@ -254,7 +253,7 @@ d) Revisionsstelle
 Kantonale Finanzkontrolle
 Art. 23.
 1 Revisionsstelle ist die kantonale Finanzkontrolle. Sie prüft das
-Rechnungswesen und die Jahresrechnung der Spitalverbunde17.
+Rechnungswesen und die Jahresrechnung der Spitalverbunde18.
 Unterlagen und Auskünfte
 Art. 24.
 1
@@ -287,12 +286,12 @@ betraut werden.
 b) Beiräte
 
 Wahl, Organisation und Entschädigung
-Art. 27.
+Art. 27.19
 1
-Der Verwaltungsrat wählt einen pflegerischen und einen medizinischen
-Beirat.
+Der Verwaltungsrat kann einen pflegerischen und einen medizinischen
+Beirat wählen.
 2
-Er regelt ihre Organisation und die Entschädigung ihrer Mitglieder durch
+Er regelt die Organisation und die Entschädigung ihrer Mitglieder durch
 Reglement.
 Aufgaben
 Art. 28.
@@ -314,7 +313,7 @@ Art. 662a ff.) sowie die allgemein anerkannten kaufmännischen und
 branchenüblichen Grundsätze geführt.
 
 IV. Übrige Bestimmungen
-1. Sitzungsordnung18
+1. Sitzungsordnung20
 Einberufung von Sitzungen
 Art. 31.
 1
@@ -351,7 +350,7 @@ Bekanntmachungen
 Art. 35.
 1 Publikationsorgan der Spitalverbunde für öffentliche Bekanntmachungen ist
 das Amtsblatt des Kantons St.Gallen und für öffentliche Beschaffungen
-soweit vorgeschrieben zusätzlich das SIMAP19.
+soweit vorgeschrieben zusätzlich das SIMAP21.
 2
 Auf den Internetseiten jedes Spitalverbundes werden wenigstens
 veröffentlicht:
@@ -362,19 +361,19 @@ Art. 36.
 1
 Auf die Organe, die unterstützenden Gremien und die Angestellten der
 Spitalverbunde ist das st.gallische Recht anwendbar, namentlich:
-a) das Verantwortlichkeitsgesetz20 für die Haftung;
-b) das Disziplinargesetz 21 für die disziplinarische Verantwortlichkeit. Der
+a) das Verantwortlichkeitsgesetz22 für die Haftung;
+b) das Disziplinargesetz 23 für die disziplinarische Verantwortlichkeit. Der
 Verwaltungsrat wählt eine ständige Disziplinarkommission von drei
 Mitgliedern. Die oder der Vorsitzende darf nicht der öffentlichen
 Verwaltung angehören, ein Mitglied darf nicht Mitglied eines Organs
 eines Spitalverbundes sein;
-c) das Gesetz über die Verwaltungsrechtspflege 22, namentlich die Regeln
+c) das Gesetz über die Verwaltungsrechtspflege 24, namentlich die Regeln
 über den Ausstand.
 
 3. Vollzugsbeginn
 Vollzugsbeginn
 Art. 37.
-1 Dieses Statut wird nach Genehmigung der Regierung 23 ab 1. Januar 2006
+1 Dieses Statut wird nach Genehmigung der Regierung 25 ab 1. Januar 2006
 
 angewendet.
 Für den Verwaltungsrat,
@@ -384,7 +383,7 @@ Die Regierung des Kantons St.Gallen
 beschliesst:
 Das Statut der Spitalverbunde des Kantons St.Gallen wird in Anwendung von
 Art. 6 Abs. 1 des Gesetzes über die Spitalverbunde vom 22. September
-200224 genehmigt.
+200226 genehmigt.
 St.Gallen, 23. Mai 2006
 Der Präsident der Regierung:
 Willi Haag
@@ -392,28 +391,30 @@ Der Staatssekretär:
 lic. iur. Martin Gehrer
 
 1 Von der Regierung genehmigt am 23. Mai 2006; in Vollzug ab 1. Januar
-2006.
+2006. Geändert durch Nachtrag vom 18. Februar 2010, nGS 45-46.
 2 sGS 320.2.
 3 sGS 320.2.
 4 Art. 2 des GRB über die Schaffung von Spitalverbunden, sGS 320.20.
-5 sGS 320.2.
-6 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
-7 sGS 320.2.
-8 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
+5 Fassung gemäss Nachtrag.
+6 sGS 320.2.
+7 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
+8 sGS 320.2.
 9 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 10 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 11 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
-12 Art. 15 des G über die Spitalverbunde, sGS 320.2.
-13 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
+12 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
+13 Art. 15 des G über die Spitalverbunde, sGS 320.2.
 14 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
-15 Siehe Art. 26.
-16 Art. 321 des Schweizerischen Strafgesetzbuches, SR 311.0.
-17 Art. 8 des G über die Spitalverbunde, sGS 320.2.
-18 Auf die Revisionsstelle sind diese Bestimmungen nicht anwendbar.
-19 Art. 17 und 36 der V über das öffentliche Beschaffungswesen, sGS
+15 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
+16 Siehe Art. 26.
+17 Art. 321 des Schweizerischen Strafgesetzbuches, SR 311.0.
+18 Art. 8 des G über die Spitalverbunde, sGS 320.2.
+19 Fassung gemäss Nachtrag.
+20 Auf die Revisionsstelle sind diese Bestimmungen nicht anwendbar.
+21 Art. 17 und 36 der V über das öffentliche Beschaffungswesen, sGS
 841.11.
-20 sGS 161.1.
-21 sGS 161.3.
-22 sGS 951.1.
-23 Art. 6 Abs. 1 des G über die Spitalverbunde, sGS 320.2.
-24 sGS 320.2.
+22 sGS 161.1.
+23 sGS 161.3.
+24 sGS 951.1.
+25 Art. 6 Abs. 1 des G über die Spitalverbunde, sGS 320.2.
+26 sGS 320.2.
