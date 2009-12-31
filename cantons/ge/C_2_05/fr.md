@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/176384/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/176385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -753,8 +753,8 @@ Art. 100 Catégories
 L’apprenti visé à l’article 97 a droit à l’allocation pour autant :
 a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant défini à l’article 99;
 b) qu’il poursuive normalement son apprentissage selon la législation fédérale et cantonale en la matière;
-c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l’article
-16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt);
+c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article
+16de la loi sur l'imposition sur les personnes physiques, du 27 septembre 2009;(6)
 d) que lui-même ou son répondant n’ait pas été taxé d’office.
 Art. 101 Montant de l’allocation d’apprentissage
 1 L’apprenti qui remplit les conditions fixées par la loi a droit à une allocation de 4 120 F par an, pour la première année de formation. Cette allocation est augmentée de 820 F par
@@ -778,8 +778,8 @@ articles 97 à 100.
 3 Le montant de l’allocation spéciale est fixé conformément aux articles 101 à 104.
 Art. 106 Prêt
 1 Sur demande motivée de l’intéressé, le service peut accorder un prêt à un apprenti majeur.
-2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
 
+2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
 3 Les modalités de remboursement du prêt sont fixées par le règlement.
 Art. 107 Exonérations et remboursements de taxes
 1 Des exonérations et remboursements de taxes peuvent être accordés :
@@ -838,8 +838,7 @@ Art. 117 Conditions et modalités d’octroi
 1 Les exonérations et remboursements de taxes, les prêts ainsi que les allocations ne sont pas accordés aux personnes :
 a) qui peuvent bénéficier de prestations pour le perfectionnement professionnel en vertu d’autres dispositions légales;
 b) qui suivent un perfectionnement professionnel en Suisse ou à l’étranger alors qu’il existe une formation équivalente à Genève;
-c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à
-l’impôt).
+c) qui sont exemptées des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. (6)
 2 Les exonérations de taxes, les prêts ainsi que les allocations ne sont accordés que si la formation préalable du candidat permet de penser qu’il doit pouvoir tirer profit du
 perfectionnement envisagé.
 3 Seules peuvent bénéficier d’une allocation les personnes qui entreprennent un perfectionnement après l’âge de 25 ans révolus.
@@ -864,7 +863,6 @@ a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou in
 b) lorsque volontairement le bénéficiaire ne remplit pas les obligations que lui impose son perfectionnement professionnel.
 
 Section 5A Stages en entreprises
-
 Art. 119A Nature et durée du stage
 1 En vue de permettre à des personnes de 18 ans révolus au moins de compléter ou parfaire leur formation sur le plan linguistique et professionnel par des stages en entreprise, le
 service accorde des allocations ou des prêts.
@@ -926,6 +924,10 @@ L sur la formation professionnelle
 
 01.05.2009
 
+27.09.2009
+
+01.01.2010
+
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
 2. n. : 60/5
@@ -934,3 +936,4 @@ Modifications :
 5. n. : 71A;
 n.t. : titre VII, chap. II du titre VII, 60/1;
 Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
+6. n.t. : annexe : 100/c, 117/1c
