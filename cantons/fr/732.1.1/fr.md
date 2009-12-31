@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Versicherung der Gebäude gegen Brand und andere Schäden"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22688/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -53,7 +53,6 @@ Assurance immobilière – L
 2 Le propriétaire a, cependant, la faculté de demander que son bâtiment
 
 soit assuré à la valeur à neuf, selon les normes prévues dans la présente loi.
-
 Art. 3
 Monopole de l’Etablissement
 1 Tous les bâtiments soumis à l’obligation prévue à l’article premier,
@@ -291,8 +290,9 @@ b) désigne la Direction à laquelle est rattaché l’Etablissement 1) ;
 c) nomme les membres du conseil d’administration ;
 d) nomme les membres des commissions de taxation de district, dont il
 règle l’organisation et la procédure ;
-e) fixe l’indice moyen du coût de construction, les taux de primes et le
-taux des pénalités de retard ;
+e) fixe l’indice moyen du coût de construction, les taux des primes
+d’assurance et des contributions pour la prévention et la défense contre
+les dommages ainsi que le taux des pénalités de retard ;
 f) fixe, cas échéant, le montant de capital assuré sur lequel une
 compagnie pratiquant l’assurance-incendie dans le canton doit payer la
 contribution prévue à l’article 87 ;
@@ -583,7 +583,6 @@ valeurs assurées et la classe dans laquelle le bâtiment est rangé.
 2 En vue d’une utilisation justifiée et sur préavis du conseil
 d’administration de l’Etablissement, les communes peuvent, par décision
 du Conseil d’Etat, obtenir copie de l’état de tous les bâtiments assurés.
-
 Art. 44
 Annonce des transferts de propriété
 Les conservateurs du registre foncier communiquent à l’Etablissement,
@@ -596,22 +595,30 @@ Assurance immobilière – L
 732.1.1
 
 CHAPITRE IV
-Les primes d’assurance
+Les primes et contributions
 Art. 45
-Prime et surprime à taux variable
-1 Le propriétaire paie une prime annuelle en pour-mille de la valeur
-assurée ; le taux varie en fonction :
+Principes
+1 Le propriétaire paie une prime annuelle ainsi qu’une contribution pour la
+prévention et la défense contre les dommages (ci-après : la contribution) en
+pour-mille de la valeur assurée ; le taux varie en fonction :
 a) de la classe d’assurance du bâtiment ;
 b) des risques spéciaux.
-2 Pour l’assurance à la valeur à neuf, une prime plus élevée peut être
-perçue sur la différence entre la valeur de remplacement et la valeur à neuf.
+1bis La prime et la contribution sont fixées de manière que l’ensemble des
+recettes couvre les indemnités, les charges liées à l’assurance, la
+constitution des fonds de réserve et des fonds d’indemnisation ainsi qu’une
+participation équitable à la prévention et à la lutte contre les dommages
+assurés par l’Etablissement.
+2 Pour l’assurance à la valeur à neuf, une prime et une contribution plus
+élevées peuvent être perçues sur la différence entre la valeur de
+remplacement et la valeur à neuf.
 2bis Le taux de la surprime pour la couverture de certains risques spéciaux
 peut être réduit si le propriétaire ou le locataire pose dans son bâtiment des
 installations automatiques éprouvées d’alarme et d’extinction.
-3 La prime due pour la couverture du risque pendant les travaux de
-construction, de transformation ou d’agrandissement se calcule sur la
-différence entre l’ancienne et la nouvelle taxe ; elle est égale au 60 % de
-celle qui serait due pour une période correspondant à la durée des travaux.
+3 La prime et la contribution dues pour la couverture du risque pendant les
+travaux de construction, de transformation ou d’agrandissement se
+calculent sur la différence entre l’ancienne et la nouvelle taxe ; elles sont
+égales à 60 % de celles qui seraient dues pour une période correspondant à
+la durée des travaux.
 Art. 46
 
 Classes de bâtiments
@@ -619,7 +626,6 @@ Classes de bâtiments
 1 Les bâtiments sont répartis en trois classes d’assurance selon les risques
 
 d’incendie que fait courir la nature des matériaux employés.
-
 2 La classification est fixée par le règlement.
 
 Art. 47
@@ -632,6 +638,13 @@ a) dans lequel ou aux abords duquel s’exerce une activité comportant un
 danger spécial ;
 b) dans lequel ou aux abords duquel sont entreposées des matières
 explosives, facilement inflammables ou d’autres matières dangereuses ;
+
+14
+
+Assurance immobilière – L
+
+732.1.1
+
 c) qui est édifié en dérogation aux prescriptions légales de distances entre
 les bâtiments, conformément à la loi sur la police du feu et la
 protection contre les éléments naturels,
@@ -640,14 +653,7 @@ paie une surprime dont le taux est fixé par voie réglementaire.
 d’un bâtiment qui se trouve dans un des cas énumérés à l’article 6 ou qui
 comprend extérieurement des éléments de construction peu résistants aux
 forces de la nature.
-14
-
-Assurance immobilière – L
-
-732.1.1
-
 3 La surprime peut être réduite lorsque le risque faisant l’objet de celle-ci
-
 se trouve à une distance telle de tout autre bâtiment que le danger de
 propagation du feu est quasi inexistant, à la condition que le bâtiment soit
 facilement et rapidement accessible aux engins du service du feu.
@@ -659,33 +665,26 @@ en dérogation à une autre prescription de sécurité, paie une surprime en
 fonction du risque accru que crée cette situation.
 Art. 49
 Durée de l’assujettissement
-La prime est due dès le 1er janvier de chaque année, ou dès le 1er jour du
-trimestre où la nouvelle taxation est entrée en vigueur, jusqu’au 31
-décembre ou jusqu’à la fin du trimestre lorsque le bâtiment a été radié de
-l’assurance. La créance de prime se prescrit par dix ans.
+La prime et la contribution sont dues dès le 1er janvier de chaque année, ou
+dès le premier jour du trimestre où la nouvelle taxation est entrée en
+vigueur, jusqu’au 31 décembre ou jusqu’à la fin du trimestre lorsque le
+bâtiment a été radié de l’assurance. La créance se prescrit par dix ans.
 Art. 50
 ...
 
 Titre exécutoire
 
 Art. 51
-
 Hypothèque légale
-
-1 Le paiement des primes et des surprimes est garanti par une hypothèque
-
-légale, sans inscription au registre foncier, de même rang que les autres
-contributions et primant tous les gages immobiliers inscrits (LA CCS 324,
-LI 78).
+Le paiement des primes et surprimes ainsi que des contributions est
+garanti par une hypothèque légale, sans inscription au registre foncier, de
+même rang que les autres contributions et primant tous les gages
+immobiliers inscrits (LA CCS 324, LI 78).
 2 Il en est de même des émoluments et des frais de révision de taxes.
-3 En cas de retard dans le paiement des primes, des émoluments ou des
-frais, l’Etablissement informe les créanciers hypothécaires par avis chargé.
-Art. 52
-Transfert de propriété
-En cas de transfert de propriété, le nouveau propriétaire est responsable du
-paiement des primes échues et de la prime pour l’année au cours de
-laquelle le transfert s’effectue, indépendamment de toute convention
-contraire.
+3 En cas de retard dans le paiement des primes, des contributions, des
+émoluments ou des frais, l’Etablissement informe les créanciers
+hypothécaires par avis chargé.
+1
 
 15
 
@@ -693,6 +692,12 @@ Assurance immobilière – L
 
 732.1.1
 
+Art. 52
+Transfert de propriété
+En cas de transfert de propriété, le nouveau propriétaire est responsable du
+paiement des primes et des contributions échues ainsi que de la prime et de
+la contribution pour l’année au cours de laquelle le transfert s’effectue,
+indépendamment de toute convention contraire.
 CHAPITRE V
 Déclaration et constatation du sinistre
 A. Devoirs en cas de sinistre
@@ -728,20 +733,17 @@ l’évaluation définitive du dommage.
 de son droit à l’indemnité ou, en cas de recours, à une nouvelle évaluation.
 1
 
-B. Constatation du sinistre
-Art. 57
-Enquête
-Dès qu’un incendie est porté à sa connaissance, le préfet ouvre une
-enquête destinée à en rechercher les causes et les circonstances. Il avise
-
-1
-
 16
 
 Assurance immobilière – L
 
 732.1.1
 
+B. Constatation du sinistre
+Art. 57
+Enquête
+1 Dès qu’un incendie est porté à sa connaissance, le préfet ouvre une
+enquête destinée à en rechercher les causes et les circonstances. Il avise
 immédiatement l’Etablissement, à qui il transmet une copie du procèsverbal d’enquête.
 2 Si les dégâts sont peu importants et la cause du sinistre bien établie, le
 préfet n’ouvre pas d’enquête ; il transmet simplement à l’Etablissement le
@@ -778,19 +780,18 @@ paraît ne pas devoir dépasser un montant fixé par l’arrêté d’exécution
 aa) par tout taxateur, individuellement, s’il s’agit de dommages causés par
 les forces de la nature, lorsque le sinistre n’est pas important, que le
 nombre des sinistres est élevé et qu’une estimation rapide du dommage
-est indispensable afin de permettre des réparations immédiates pour
-éviter de plus grands dégâts au bâtiment ;
-b) par la commission de taxation de district, pour les dommages d’un
-montant plus élevé.
-3 Le propriétaire du bâtiment sinistré a le droit d’être entendu.
 17
 
 Assurance immobilière – L
 
 732.1.1
 
+est indispensable afin de permettre des réparations immédiates pour
+éviter de plus grands dégâts au bâtiment ;
+b) par la commission de taxation de district, pour les dommages d’un
+montant plus élevé.
+3 Le propriétaire du bâtiment sinistré a le droit d’être entendu.
 4 L’Etablissement peut se faire représenter aux opérations de taxation.
-
 Art. 60
 Facteurs d’évaluation
 1 Le dommage est fixé :
@@ -824,11 +825,6 @@ Supplément pour frais de déblaiement
 de déblaiement et d’évacuation des matériaux à l’emplacement adéquat le
 plus proche.
 2 Le supplément ne peut dépasser 5 % du montant des dégâts.
-Art. 63
-Procès-verbal de taxation
-1 L’organe de taxation dresse un procès-verbal des taxations de dommages
-qu’il effectue ; il le transmet à l’Etablissement après l’avoir signé et
-soumis à la signature du propriétaire.
 
 18
 
@@ -836,9 +832,12 @@ Assurance immobilière – L
 
 732.1.1
 
-2
-
-Les taxations effectuées en l’absence du propriétaire lui sont
+Art. 63
+Procès-verbal de taxation
+1 L’organe de taxation dresse un procès-verbal des taxations de dommages
+qu’il effectue ; il le transmet à l’Etablissement après l’avoir signé et
+soumis à la signature du propriétaire.
+2 Les taxations effectuées en l’absence du propriétaire lui sont
 communiquées par avis recommandé.
 3 La commission notifie sans délai le verbal de taxation à l’Etablissement.
 Art. 64
@@ -879,16 +878,15 @@ Art. 67
 Construction sur un autre emplacement
 Si la construction du bâtiment sur autre emplacement est commandée par
 un intérêt public (sécurité, salubrité, urbanisme, etc.) ou par des motifs
-impérieux de rationalisation, le conseil d’administration peut autoriser
-l’Etablissement à verser l’indemnité comme si le bâtiment était reconstruit
-sur le même emplacement.
-
 19
 
 Assurance immobilière – L
 
 732.1.1
 
+impérieux de rationalisation, le conseil d’administration peut autoriser
+l’Etablissement à verser l’indemnité comme si le bâtiment était reconstruit
+sur le même emplacement.
 Art. 68
 Avis aux tiers
 1 L’Etablissement avise les tiers intéressés de chaque destruction
@@ -926,16 +924,15 @@ négligence ou imprudence grave.
 3 La réduction est proportionnée au degré de gravité de la faute.
 4 En cas de récidive de l’assuré ou des tiers intéressés, l’indemnité peut
 être supprimée.
-Art. 70
-Manœuvres frauduleuses
-Le conseil d’administration peut priver de tout ou partie de l’indemnité :
-
 20
 
 Assurance immobilière – L
 
 732.1.1
 
+Art. 70
+Manœuvres frauduleuses
+Le conseil d’administration peut priver de tout ou partie de l’indemnité :
 a) l’assuré qui recours à des manœuvres frauduleuses pour induire
 l’Etablissement en erreur et obtenir des indemnités plus élevées que
 celles auxquelles il a droit ;
@@ -958,7 +955,6 @@ Relation avec la poursuite pénale
 1 La réduction ou la suppression de l’indemnité s’opère indépendamment
 
 du sort des poursuites pénales.
-
 2 L’auteur, l’instigateur ou le complice d’un délit intentionnel ou d’une
 
 négligence ou imprudence grave qui a causé ou aggravé le sinistre, alors
@@ -1078,9 +1074,10 @@ Assurance immobilière – L
 restes, une fraction de l’indemnité pouvant aller jusqu’à 20 % du
 dommage.
 Art. 82
-Retenue des primes arriérées
-Dans tous les cas de versement d’indemnité, l’Etablissement peut retenir
-les primes impayées des années précédentes et de l’année courante.
+Retenue des primes et contributions arriérées
+Dans tous les versements d’indemnités, l’Etablissement peut retenir les
+primes et les contributions impayées des années précédentes et de l’année
+courante.
 Art. 83
 Prescription
 Toute prétention à indemnité se prescrit par cinq ans dès la date du sinistre.
@@ -1117,7 +1114,6 @@ mobilière contre l’incendie ou l’assurance immobilière complémentaire
 contre l’incendie (art. 8), contribuent aux frais occasionnés à
 l’Etablissement par le service de prévention et de défense contre l’incendie
 et les éléments naturels.
-
 24
 
 Assurance immobilière – L
@@ -1228,7 +1224,6 @@ Gestion
 1 Les fonds de l’Etablissement sont gérés conformément aux dispositions
 de la loi sur les finances de l’Etat.
 2 Ils sont placés selon les critères de sécurité et de rendement.
-
 Art. 91
 Réassurance
 1 L’Etablissement peut se réassurer auprès d’institutions présentant des
