@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 1. Juli 2007)
+vom 12. Dezember 1995 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -24,7 +24,7 @@ gestützt auf Artikel 171 der Verordnung vom 29. November 19952
 mit Zustimmung des Eidgenössischen Finanzdepartementes,
 verordnet:
 
-1. Kapitel: ...
+1. Kapitel: …
 Art. 1–23
 
 2. Kapitel: Besondere Soldverhältnisse
@@ -209,7 +209,7 @@ Organisation und Verwaltung
 Art. 8
 
 Strohberechtigung
-(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee - BVA18)
+(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee, BVA18)
 
 1 Die Truppe hat Anrecht auf folgende Mengen Stroh:
 
@@ -325,7 +325,7 @@ pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt:20 ...
+4. Abschnitt:20 …
 Art. 13
 
 19
@@ -341,7 +341,7 @@ Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 Organisation und Verwaltung
 
-5. Kapitel:21 ...
+5. Kapitel:21 …
 Art. 14
 
 6. Kapitel: Sanitätsdienst
@@ -441,23 +441,23 @@ von 200 Franken ausgerichtet.
 Art. 2324
 
 Kilometerentschädigung
-(Art. 145 VVA)
+(Art. 146 VVA)
 
-Die Entschädigung für die dienstliche Verwendung ziviler Fahrzeuge beträgt unabhängig vom Hubraum je dienstlich gefahrenen Kilometer:
+Die Kilometerentschädigung für die dienstliche Verwendung privater Fahrzeuge
+beträgt:
 
 24
 
 a.
 
-60 Rappen für Personenwagen;
+70 Rappen für Personenwagen;
 
 b.
 
-25 Rappen für Motorräder und Roller (einschliesslich Kleinmotorräder und
-Motorfahrräder).
+30 Rappen für Motorräder und Roller.
 
-Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4203).
+Fassung gemäss Ziff. I der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5557).
 
 7
 
