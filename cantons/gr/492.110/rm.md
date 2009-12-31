@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51369/rm"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/51371/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -16,10 +16,7 @@ Ordinaziun da linguas dal chantun Grischun
 sa basond sin l'art. 45 da la constituziun chantunala 1)
 relaschada da la regenza ils 11 da december 2007
 
-I.
-
 Disposiziuns generalas
-
 Art. 1
 Champ
 Questa ordinaziun regla:
@@ -57,17 +54,17 @@ cumpetenza en la lingua uffiziala respectiva.
 
 1) DG 110.100
 
-1-1-2008
+1-1-2010
 
 1
 
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-2
 Servetschs da translaziuns privats dastgan vegnir engaschads mo, sche
 soluziuns entaifer l'administraziun na pon betg vegnir concludidas a temp
 util.
+2
 
 3. posts
 spezialisads per
@@ -78,7 +75,7 @@ Art. 4
 1
 L'uffizi da cultura è il post spezialisà per dumondas generalas en connex
 cun las linguas naziunalas ed uffizialas dal chantun sco er en connex cun
-la promoziun da las linguas.
+la promoziun da linguas.
 2
 Il post da contact dal chantun per las vischnancas e per ils circuls en il
 sectur da las linguas communalas uffizialas è il post da servetsch
@@ -88,12 +85,8 @@ cumpetent dal departament d'educaziun, cultura e protecziun da l'ambient.
 En dumondas specificas vegnan els sustegnids dal post spezialisà per
 dumondas da linguas.
 
-II.
+I.
 Publicaziuns
-
-Translaziuns
-
-2
 
 Linguas uffizialas dal chantun
 
@@ -112,7 +105,8 @@ uschenavant ch'ellas sa drizzan a tut la populaziun dal chantun;
 d) directivas e circularas che sa drizzan a tut las vischnancas, ad autras
 corporaziuns da dretg public u ad autras organisaziuns en tut il
 chantun;
-e) sbozs preliminars da relaschs che van en consultaziun;
+e) 1)sbozs preliminars da relaschs che van en consultaziun cun curtas
+explicaziuns;
 f) respostas sin intervenziuns parlamentaras en il cussegl grond;
 g) chaus da brevs, cuvertas da brevs e paginas d'access a l'internet dals
 departaments e dals posts da servetsch;
@@ -121,18 +115,23 @@ h) formulars ch'èn destinads a la publicitad.
 Per communicaziuns e per formulars che sa drizzan ad in tschert circul
 da persunas u ch'èn d'ina impurtanza subordinada po il departament
 cumpetent permetter excepziuns.
-Art. 6
-1
-En rumantsch respectivamain en talian vegnan per regla translatadas:
-1-1-2008
+1) versiun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
+
+2
+
+1-1-2010
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
 
 492.110
 
-a)
-
-publicaziuns en il fegl uffizial dal chantun che sa drizzan spezialmain
+Art. 6 1)
+1
+Publicaziuns tenor l'artitgel 5 vegnan translatadas en la successiun Translaziuns
+menziunada qua survart.
+2
+En rumantsch respectivamain en talian vegnan per regla translatadas:
+a) publicaziuns en il fegl uffizial dal chantun che sa drizzan spezialmain
 a la populaziun rumantscha respectivamain taliana;
 b) decisiuns e disposiziuns da la regenza e da l'administraziun che sa
 drizzan a persunas ed a vischnancas rumantschas respectivamain
@@ -144,7 +143,7 @@ territoris rumantschs respectivamain talians;
 d) brevs a collavuraturas ed a collavuraturs rumantschs respectivamain
 talians da l'administraziun chantunala, premess che quellas e che
 quels giavischian explicitamain ina translaziun.
-2
+3
 Rapports tecnics, expertisas, descripziuns e documents sumegliants èn
 exceptads da l'obligaziun da vegnir translatadas.
 Art. 7
@@ -167,28 +166,44 @@ traffic per lung da las vias chantunalas vegnan duvradas mintgamai las
 linguas uffizialas dal lieu.
 3
 Dal rest valan las disposiziuns da l'ordinaziun federala dals 5 da
-settember 1979 davart la signalisaziun da las vias 1).
+settember 1979 davart la signalisaziun da las vias 2).
 
-III. Promoziun da la lingua rumantscha e taliana /
-barat tranter las cuminanzas linguisticas
-Art. 9
-1
-Las organisaziuns linguisticas che han il dretg da survegnir Promoziun da las
-contribuziuns, vul dir la lia rumantscha, la pro Grigioni italiano e l'agen- linguas
-1. instituziuns
-tura da novitads rumantscha, survegnan las contribuziuns federalas e a) cunvegna da
-prestaziun
+1) integraziun da l'al. 1 sco er nova numeraziun dals al. 2 e 3 tenor CR dals 22 da
 
-1) CS 741.21
+december 2009; entrà en vigur il 1. da schaner 2010
+2) CS 741.21
 
-1-1-2008
+1-1-2010
 
 3
 
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-chantunalas sin basa da cunvegnas da prestaziun. En quest connex vegn
+
+II.
+
+Promoziun da
+linguas
+1. instituziuns
+a) cunvegna da
+prestaziun
+
+b) rapport da
+planisaziun,
+rapport da gestiun
+
+4
+
+Promoziun da la lingua rumantscha e taliana /
+barat tranter las cuminanzas linguisticas
+
+Art. 9
+1
+Las organisaziuns linguisticas che han il dretg da survegnir
+contribuziuns, vul dir la Lia rumantscha, la Pro Grigioni italiano e
+l'Agentura da novitads rumantscha, survegnan las contribuziuns federalas
+e chantunalas sin basa da cunvegnas da prestaziun. En quest connex vegn
 resguardada lur independenza instituziunala.
 2
 Las cunvegnas da prestaziun valan per 4 onns e ston cuntegnair en
@@ -204,16 +219,6 @@ Las cunvegnas da prestaziun ston vegnir accordadas cun il program da la
 regenza e cun il plan da finanzas dal chantun, e quai tant areguard il
 cuntegn sco er areguard il temp. Ellas ston vegnir approvadas da la
 regenza.
-
-b) rapport da
-planisaziun,
-rapport da gestiun
-
-c) contribuziuns
-dal chantun
-
-4
-
 Art. 10
 1
 Sin basa da las cunvegnas da prestaziun suttamettan las organisaziuns
@@ -237,28 +242,27 @@ b) in quint annual che sa basa sin il plan dal conto dal preventiv.
 Il rapport da planisaziun cun il preventiv sco er il rapport da gestiun cun
 il rapport annual e cun il quint annual ston vegnir approvads da la
 regenza.
-Art. 11
-1
-Las contribuziuns chantunalas a la lia rumantscha ed a la pro Grigioni
-italiano importan 10 fin 30 pertschient da las expensas totalas decisivas.
-Ensemen cun ils agids finanzials da la confederaziun na dastgan las
-contribuziuns chantunalas betg surpassar 75 pertschient da las expensas
-totalas decisivas tar la lia rumantscha e 95 pertschient da las expensas
-totalas decisivas tar la pro Grigioni italiano.
 
-1-1-2008
+1-1-2010
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
 
 492.110
 
+Art. 11
+1
+Las contribuziuns chantunalas a la Lia rumantscha ed a la Pro Grigioni c) contribuziuns
+italiano importan 10 fin 30 pertschient da las expensas totalas decisivas. dal chantun
+Ensemen cun ils agids finanzials da la confederaziun na dastgan las
+contribuziuns chantunalas betg surpassar 75 pertschient da las expensas
+totalas decisivas tar la Lia rumantscha e 95 pertschient da las expensas
+totalas decisivas tar la Pro Grigioni italiano.
 2
-L'agentura da novitads rumantscha survegn ina contribuziun chantunala
+L'Agentura da novitads rumantscha survegn ina contribuziun chantunala
 da 30 fin 50 pertschient da las expensas totalas decisivas.
 3
 Davart l'autezza da las contribuziuns decida il cussegl grond en il rom
 dal preventiv.
-
 Art. 12
 1
 Il cussegl grond fixescha mintga onn en il rom dal preventiv ils credits 2. projects e
@@ -276,8 +280,8 @@ confurm al senn.
 Art. 13
 1
 Las dumondas per survegnir contribuziuns per projects e per mesiras da b) documents da
-promoziun spezialas en il senn da l'artitgel 12 da la lescha da linguas ston dumonda
-vegnir inoltradas en scrit – ensemen cun ils documents necessaris – a
+promoziun spezialas en il senn da l'artitgel 12 da la lescha da linguas 1) dumonda
+ston vegnir inoltradas en scrit – ensemen cun ils documents necessaris – a
 l'uffizi da cultura, e quai avant che cumenzar cun quests projects u cun
 questas mesiras.
 2
@@ -295,10 +299,23 @@ L'uffizi da cultura examinescha e giuditgescha las dumondas e propona a
 l'autoritad che decida, da garantir ina contribuziun chantunala.
 Art. 14
 1
-c) autezza da las
 Las contribuziuns chantunalas importan:
+
+c) autezza da las
 contribuziuns
-a) 10 fin 35 pertschient dals custs da mesiras generalas e da projects
+
+1) DG 492.100
+
+1-1-2010
+
+5
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+a)
+
+10 fin 35 pertschient dals custs da mesiras generalas e da projects
 generals per mantegnair e per promover la lingua rumantscha e
 taliana;
 b) 15 fin 25 pertschient dals custs da mesiras e da projects per la
@@ -308,13 +325,6 @@ rumantschas e talianas per indemnisar prestaziuns che mantegnan la
 lingua;
 d) 25 fin 35 pertschient dals custs da l'elavuraziun, da la translaziun e da
 la publicaziun da lavurs scientificas davart las linguas chantunalas,
-1-1-2008
-
-5
-
-492.110
-
-Ordinaziun da linguas dal chantun Grischun (OLing)
 davart lur idioms e davart lur dialects, davart la plurilinguitad sco er
 davart la politica da linguas e da chapientscha;
 e) 15 fin 25 pertschient dals custs per translatar ovras litteraras en
@@ -358,6 +368,17 @@ Art. 16
 Als custs per installar scolas bilinguas u classas bilinguas en vischnancas
 tudestgas paja il chantun contribuziuns pauschalas da maximalmain 500
 francs per scolara e per scolar ed als custs per manar talas scolas en
+
+1) DG 492.100
+
+6
+
+1-1-2010
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+
+492.110
+
 vischnancas monolinguas e plurilinguas paja il chantun maximalmain 400
 francs per scolara e per scolar.
 2
@@ -365,19 +386,7 @@ L'autezza da las contribuziuns sa drizza tenor il dumber da scolaras e da
 scolars dal tip da scola correspundent. Las disposiziuns da subvenziun da
 l'ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola
 populara e da las persunas d'instrucziun da la scolina en il chantun
-Grischun 2) vegnan applitgadas confurm al senn.
-
-1) DG 492.100
-2) DG 421.080
-
-6
-
-1-1-2008
-
-Ordinaziun da linguas dal chantun Grischun (OLing)
-
-492.110
-
+Grischun 1) vegnan applitgadas confurm al senn.
 Art. 17
 1
 Ils posts da servetsch cumpetents dal departament d'educaziun, cultura e Barat
@@ -390,7 +399,6 @@ scola e per persunas d'instrucziun.
 Ils meds finanzials per quests programs vegnan concedids dal cussegl
 grond en il rom dal preventiv.
 Art. 18
-1
 Instituziuns ch'èn responsablas per la scola e che dumondan 2. contribuziuns
 contribuziuns chantunalas per il barat da classas da scola e da persunas da promoziun
 d'instrucziun ston drizzar questas dumondas al post da servetsch
@@ -404,8 +412,9 @@ importa 1 000 francs per emna da scola e maximalmain 10 000 francs per
 ina perioda da barat.
 4
 Las contribuziuns vegnan concedidas en il rom dals credits disponibels.
+1
 
-IV. Linguas uffizialas e linguas da scola da las vischnancas
+III. Linguas uffizialas e linguas da scola da las vischnancas
 Art. 19
 1
 Sche disposiziuns dal dretg communal vegnan relaschadas u midadas Approvaziun
@@ -416,38 +425,42 @@ regenza per l'approvaziun.
 En il rom da la procedura d'approvaziun examinescha la regenza, sche
 las premissas dal dretg surordinà èn vegnidas observadas, en spezial, sche
 la votaziun dal pievel è vegnida realisada confurm a l'obligaziun tenor
-l'artitgel 24 alinea 2 da la lescha da linguas 1).
+l'artitgel 24 alinea 2 da la lescha da linguas 2).
 
-V.
+1) DG 421.080
+2) DG 492.100
 
-Disposiziuns finalas
-
-Art. 20
-Las directivas da la regenza concernent la translaziun da texts uffizials en Aboliziun dal
-dretg vertent
-talian ed en rumantsch dals 21 da schaner 1991 vegnan abolidas.
-Art. 21
-Las cunvegnas da prestaziun cun las organisaziuns linguisticas, vul dir Disposiziuns
-cun la lia rumantscha, cun la pro Grigioni italiano e cun l'agentura da transitoricas
-1. cunvegnas da
-novitads rumantscha, vegnan fatgas per l'emprima giada per la perioda da prestaziun
-1) DG 492.000
-
-1-1-2008
+1-1-2010
 
 7
 
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-legislatura dals onns 2009 fin 2012. Fin a quest termin valan las
-regulaziuns vertentas.
+
+IV. Disposiziuns finalas
+Aboliziun dal
+dretg vertent
+
+Disposiziuns
+transitoricas
+1. cunvegnas da
+prestaziun
 
 2. dumbraziun dal
 pievel
 
 Entrada en vigur
 
+Art. 20
+Las directivas da la regenza concernent la translaziun da texts uffizials en
+talian ed en rumantsch dals 21 da schaner 1991 vegnan abolidas.
+Art. 21
+Las cunvegnas da prestaziun cun las organisaziuns linguisticas, vul dir
+cun la Lia rumantscha, cun la Pro Grigioni italiano e cun l'Agentura da
+novitads rumantscha, vegnan fatgas per l'emprima giada per la perioda da
+legislatura dals onns 2009 fin 2012. Fin a quest termin valan las
+regulaziuns vertentas.
 Art. 22
 1
 Sche las datas che vegnan registradas da la confederaziun en il rom da la
@@ -466,4 +479,4 @@ Questa ordinaziun entra en vigur il 1. da schaner 2008.
 
 8
 
-1-1-2008
+1-1-2010
