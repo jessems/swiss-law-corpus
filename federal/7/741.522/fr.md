@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordonnance du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (Ordonnance sur les moniteurs de conduite, OMCo)"
 short: "OMCo"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’admission des moniteurs de conduite et sur l’exercice
 de leur profession
 (Ordonnance sur les moniteurs de conduite, OMCo)
-du 28 septembre 2007 (Etat le 1er janvier 2008)
+du 28 septembre 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, 25, al. 2, let. c, 103, al. 1, et 106, al. 1, de la loi du
@@ -463,7 +463,8 @@ L’autorité chargée de l’octroi et du retrait de l’autorisation d’ensei
 doit être informée:
 a.
 
-par la police, du résultat reconnu du contrôle effectué au moyen de l’éthylomètre;
+par la police, du résultat reconnu du contrôle effectué au moyen de
+l’éthylomètre;
 
 b.
 
@@ -705,9 +706,9 @@ Art. 30
 
 Exécution
 
-1 L’OFROU peut édicter des instructions pour l’exécution de la présente ordon-
+1 L’OFROU peut édicter des instructions pour l’exécution de la présente ordonnan-
 
-nance.
+ce.
 2 Dans des cas particuliers, il peut autoriser des dérogations à certaines dispositions.
 
 Art. 31
@@ -743,12 +744,9 @@ Ordonnance sur les moniteurs de conduite
 l’entrée en vigueur de la présente ordonnance. Quiconque souhaite suivre la formation selon l’ancien droit doit avoir réussi l’examen préalable avant l’entrée en
 vigueur de la présente ordonnance. Les candidats qui ne sont pas soumis à l’examen
 préalable doivent s’annoncer auprès de l’autorité d’admission avant cette date.
-4 Les
+4 Les personnes qui souhaitent se former selon l’ancien droit sont, en ce qui concer-
 
-personnes qui souhaitent se former selon l’ancien droit sont, en ce qui
-concerne la formation et les examens, soumises aux dispositions de l’annexe 2 de la
-présente ordonnance.
-
+ne la formation et les examens, soumises aux dispositions de l’annexe 2 de la présente ordonnance.
 5 Les véhicules des écoles de conduite qui ne répondent pas exigences de l’art. 10
 
 doivent être équipés en conséquence au plus tard une année après l’entrée en vigueur
@@ -984,261 +982,16 @@ l’environnement.
 Ordonnance sur les moniteurs de conduite
 
 741.522
-Annexe 2
-(art. 31, al. 3)
+Annexe 211
 
-Formation selon le droit transitoire
-I. Formation
-1.
+11
 
-Exigences
-
-1.1
-
-Avant d’être admis à recevoir la formation, toute personne souhaitant obtenir
-l’autorisation d’enseigner la conduite (candidat) présentera à l’autorité compétente de son canton de domicile une demande comprenant, outre un curriculum vitae, des précisions sur la catégorie souhaitée et sur la formation
-reçue antérieurement. Cette demande devra être accompagnée des certificats
-professionnels.
-
-1.2
-
-Est admis à la formation, tout candidat qui répond aux conditions suivantes:
-a. avoir 22 ans révolus;
-b. justifier qu’il a réussi ses examens à la fin d’un apprentissage ou de
-toute autre formation équivalente;
-c. posséder un permis de conduire suisse depuis deux ans au moins et
-avoir conduit un véhicule durant cette période sans avoir compromis la
-sécurité routière par une infraction aux règles de la circulation;
-d. avoir un passé garantissant un exercice irréprochable de la profession
-de moniteur de conduite;
-e. présenter un rapport d’expertise attestant l’aptitude en matière de psychologie du trafic;
-f. avoir réussi l’examen préliminaire décrit à l’art. 31, al. 3.
-
-1.3
-
-Les experts de la circulation qui désirent obtenir l’autorisation d’enseigner la
-conduite doivent compléter leur formation et passer un examen dans les
-matières sur lesquelles n’a pas porté l’examen d’expert de la circulation.
-
-2.
-
-Formation
-
-2.1
-
-Tout candidat doit fréquenter une école professionnelle reconnue par
-l’OFROU. La commission d’examen visée au ch. 6.1 peut, après avoir
-consulté le canton de domicile, exempter de cette obligation toute personne
-en mesure de prouver qu’elle a déjà acquis, d’une autre façon, les connaissances requises.
-
-2.2
-
-La formation que reçoit la personne souhaitant obtenir l’autorisation
-d’enseigner pour les catégories B, C et A doit lui permettre, d’une part,
-d’acquérir dans les matières énumérées au ch. II les connaissances nécessaires pour dispenser un enseignement adéquat et, d’autre part, de réunir les
-qualités indispensables pour donner des leçons théoriques et pratiques et de
-porter un jugement sur les résultats obtenus par les élèves.
+Applicable jusqu’au 31 déc. 2009 (voir art. 32 al. 2 ci-devant).
 
 15
 
 741.522
 
-Circulation routière
-
-2.3
-
-Dans les limites du programme d’enseignement et afin de s’exercer conformément aux instructions reçues, la personne qui souhaite obtenir l’autorisation d’enseigner pour les catégories B, C, et A dispense, sous surveillance,
-des leçons de conduite, soit dans une école professionnelle, soit chez un
-moniteur employé comme instructeur dans une école professionnelle. Il est
-interdit de donner d’autres leçons à titre professionnel (art. 3) avant d’avoir
-obtenu l’autorisation d’enseigner la conduite.
-
-3.
-
-Ecoles professionnelles
-
-3.1
-
-Les écoles professionnelles pour moniteurs de conduite doivent être reconnues par l’OFROU. L’acte de reconnaissance est délivré:
-a. si la direction offre toute garantie pour une gestion irréprochable de
-l’école et une surveillance qualifiée de l’enseignement;
-b. si l’école professionnelle dispose d’enseignants qualifiés pour chaque
-groupe de matières;
-c. si l’école dispose d’un local et du matériel appropriés;
-d. si le programme d’enseignement et la matière enseignée garantissent la
-formation prescrite.
-
-3.2
-
-Les écoles professionnelles veillent à ce que la formation permette aux
-moniteurs d’acquérir les connaissances et les aptitudes pédagogiques nécessaires. A la suite d’examens écrits ou d’épreuves d’enseignement, elles donneront à chaque candidat, pour chaque groupe de matières, une note qu’elles
-communiqueront à la commission d’examen en lui remettant les documents.
-Elles annonceront les candidats à la commission d’examen qui est compétente pour le lieu où se trouve l’école professionnelle.
-
-3.3
-
-S’il paraît douteux, en cours de formation, que le candidat possède les qualités requises, l’école professionnelle procède à un examen intermédiaire et y
-invite un représentant de la commission d’examen du canton dans lequel le
-candidat a son domicile. En cas d’échec, elle propose au canton de domicile
-de refuser l’autorisation d’enseigner la conduite.
-
-3.4
-
-L’OFROU peut annuler l’acte de reconnaissance délivré à l’école professionnelle si les conditions d’octroi ne sont plus remplies ou si l’école n’a pas
-donné de cours de formation depuis plus de deux ans.
-
-4.
-
-Examens de moniteurs de conduite
-
-4.1
-
-A la fin de sa formation, la personne qui souhaite obtenir l’autorisation
-d’enseigner la conduite pour les catégories B, C et A doit passer un examen
-théorique qui comprend une épreuve orale et une épreuve écrite portant sur
-les groupes de matières énumérées au ch. II. Elle passera en outre l’examen
-pratique, qui comprend une épreuve d’enseignement de la théorie et de la
-conduite, ainsi qu’un jugement sur son élève.
-
-4.2
-
-Si le titulaire d’une autorisation d’enseigner de la catégorie B désire obtenir
-une autorisation de la catégorie C ou A, il doit passer un examen théorique
-limité aux matières énumérées aux chiffres II.2 et II.3 ainsi qu’un examen
-pratique de moniteur de conduite. Le titulaire d’un permis de moniteur de la
-
 16
-
-Ordonnance sur les moniteurs de conduite
-
-741.522
-
-catégorie III qui désire obtenir une autorisation de la catégorie B, C, ou A,
-doit compléter sa formation et passer des examens théoriques et pratiques
-dans les groupes de matières qui ne lui étaient pas nécessaires pour son activité antérieure.
-4.3
-
-Pour établir le résultat de l’examen, il sera tenu compte des notes données
-par l’école professionnelle.
-
-4.4
-
-La commission d’examen notifiera par écrit au candidat le résultat de
-l’examen, en indiquant les notes finales par groupe de matières, la note globale et, en cas d’échec, les voies de recours. Elle communiquera aussi ce
-résultat d’examen au canton de domicile du candidat.
-
-5.
-
-Répétition des examens
-
-5.1
-
-Le candidat qui a échoué à l’examen de moniteur de conduite peut se représenter à l’examen au terme d’un délai de six mois au moins. S’il échoue, il
-ne peut se présenter au troisième et dernier examen qu’au terme d’un nouveau délai de six mois et après avoir suivi des cours complémentaires.
-
-5.2
-
-Le deuxième examen porte seulement sur les groupes de matières pour
-lesquels les résultats ont été insuffisants lors du premier, tandis que le troisième examen porte sur tous les groupes de matières du deuxième.
-
-6.
-
-Commissions d’examen
-
-6.1
-
-Les cantons instituent des commissions d’examen cantonales ou intercantonales. Celles-ci doivent être composées en majorité de représentants des
-cantons ainsi que d’autres spécialistes, notamment de psychologues, de pédagogues et de moniteurs de conduite.
-
-6.2
-
-Les commissions procèdent aux examens de moniteurs.
-
-6.3
-
-La compétence des commissions d’examen s’étend aux candidats, aux
-moniteurs de conduite et aux écoles professionnelles des cantons représentés
-dans ces commissions. Les candidats qui fréquentent une école professionnelle de l’extérieur doivent toujours passer l’examen devant la commission
-compétente pour cette école professionnelle; dans ce cas, la commission
-d’examen dans laquelle est représenté le canton de domicile du candidat peut
-déléguer un de ses membres à l’examen.
-
-6.4
-
-Les commissions d’examen exercent la surveillance sur les écoles professionnelles.
-
-7.
-
-Procédure
-Les décisions émanant de commissions d’examen et relatives au résultat des
-examens de moniteurs et des examens de contrôle peuvent faire l’objet d’un
-recours devant l’autorité cantonale compétente pour délivrer le permis de
-moniteur.
-
-17
-
-741.522
-
-Circulation routière
-
-II. Groupes de matières pour les examens théoriques des moniteurs
-de conduite (ch. I.2. et I.4.)
-1.
-
-Pour les autorisations d’enseigner la conduite des catégories B, C et A
-1er groupe de matières: Psychologie
-Psychologie du trafic, développement de la personnalité, communication.
-2e groupe de matières: Législation sur la circulation routière
-Règles de la circulation et signalisation; responsabilité civile et assurances;
-permis; mesures de droit administratif; principes fondamentaux du droit
-pénal routier et connaissance des infractions qui y sont prévues; prescriptions concernant le dédouanement des véhicules automobiles et des accessoires importés; prescriptions relatives aux moniteurs de conduite; prescriptions
-sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles; prescriptions concernant la circulation internationale.
-3e groupe de matières: Théorie de la circulation
-Manière d’observer la circulation; environnement (en ce qui concerne la
-circulation); dynamique et tactique de la circulation; comportement en cas
-d’accidents; premiers secours aux blessés; dangers et conséquences de
-l’absorption d’alcool, de stupéfiants et de médicaments.
-4e groupe de matières: Mathématiques et technique automobile
-Opérations mathématiques de base; problèmes de statique, de dynamique et
-de cinématique; connaissances de l’équipement, de la construction et de la
-fonction des freins, des feux, des moteurs à explosion, de l’équipement électrique et de la transmission, dans la mesure où elles sont nécessaires pour
-apprécier la sécurité de fonctionnement et le bon état de marche; connaissances pratiques des véhicules automobiles, pour autant qu’elles servent à
-maintenir le véhicule en bon état de marche.
-5e groupe de matières: Gestion d’entreprise
-Comptabilité et calculation.
-
-2.
-
-Complément pour l’autorisation d’enseigner de la catégorie C
-Législation sur la circulation routière
-Règles et prescriptions concernant le trafic lourd: règles de circulation,
-emploi des véhicules, véhicules et transports spéciaux, interdiction de circuler le dimanche et de nuit, transports de marchandises dangereuses.
-Technique automobile; physique
-Construction et fonctionnement des dispositifs de freinage des voitures automobiles lourdes et de leurs remorques, de la transmission et du mécanisme
-de la benne basculante; genres et fonctionnement des moteurs de voitures
-automobiles lourdes; utilisation des remorques; pneus et jantes; tachygraphe;
-lois physiques appliquées à la conduite.
-
-18
-
-Ordonnance sur les moniteurs de conduite
-
-3.
-
-741.522
-
-Complément pour l’autorisation d’enseigner de la catégorie A
-Technique des motocycles; physique
-Connaissances pratiques des motocycles et connaissances de la construction
-et de l’équipement des différents motocycles, en particulier des pneumatiques, des freins, du groupe de propulsion, de la transmission et l’équipement
-électrique, dans la mesure où elles sont nécessaires pour apprécier la sécurité
-de fonctionnement et le bon état de marche; lois physiques appliquées à la
-conduite de motocycles à deux et trois roues.
-
-19
-
-741.522
-
-20
 
 Circulation routière
