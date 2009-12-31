@@ -1,99 +1,64 @@
 ---
 jurisdiction: "GR"
 number: "545.280"
-title: "Reglement der Arbeitslosenkasse Graubünden"
+title: "Reglement der Arbeitslosenkasse"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44615/rm"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/263169/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8293"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-545.280 Reglament da la cassa da dischoccupaziun dal Grischun
-sa basond sin l'art. 79 da la lescha federala dals 25 da zercladur 1982 davart l'assicuranza obligatorica cunter la
-dischoccupaziun e davart l'indemnisaziun per insolvenza (LADI) 1
-relaschà da la regenza ils 5 da december 1983
-approvà da l'uffizi federal d'industria, mastergn e lavur ils 24 da schaner 1984
-Art.
+Reglament da la cassa da dischoccupaziun
 
-1
+dals 27-11-2007 (versiun dals 01-01-2010)
 
-Administraziun da la cassa
+sa basond sin l'art. 2 da la lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun[^1]
 
-Sa basond sin l'artitgel 1 da la lescha introductiva dals 4 da december 1983 2 tar la lescha federala dals 25 da zercladur
-1982 davart l'assicuranza obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza maina il
-chantun Grischun, represchentà da la regenza, ina cassa da dischoccupaziun cun sedia a Cuira.
-Art.
-1
+relaschà da la regenza ils 27 da november 2007
 
-2
+###### Art. 1 Num
 
-Persunas responsablas
+<sup>1</sup> Sut il num cassa da dischoccupaziun dal Grischun (CDiG) maina il chantun ina cassa publica da dischoccupaziun en il senn da la lescha federala davart l'assicuranza obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza (LADI)[^2].
 
-3 Responsabels per l'administraziun da la cassa èn la manadra resp. il manader da la cassa ed il persunal ch'è
+<sup>2</sup> La CDiG è ina partiziun da l'Uffizi da lavur (ULAV).
 
-necessari per in'administraziun confurma a l'urden. Il dretg da suttascriver han la manadra resp. il manader da la cassa
-sco er ulteriuras funcziunarias resp. ulteriurs funcziunaris che vegnan designads dal departament d'economia publica e
-fatgs socials.
-2 L'elecziun e la relaziun da lavur da las funcziunarias resp. dals funcziunaris da cassa responsabels sa drizza tenor las
+###### Art. 2 Administraziun da la cassa
 
-disposiziuns da l'ordinaziun dal cussegl grond dals 29 da november 1951 davart la relaziun da servetsch dals
-funcziunaris dal chantun Grischun (ordinaziun dal persunal) 4 .
-3 Las persunas ch'èn responsablas per l'administraziun da la cassa represchentan vers anora en moda lianta il purtader,
+<sup>1</sup> Responsabels per l'administraziun da la cassa èn la manadra u il manader da la cassa ed il persunal ch'è necessari per in'administraziun confurm a l'urden. Il dretg da suttascriver han la manadra u il manader da la cassa sco er ulteriuras persunas responsablas che vegnan designadas dal departament.
 
-e quai en tut las fatschentas da la cassa.
-Art.
+<sup>2</sup> Las persunas ch'èn responsablas per l'administraziun da la cassa represchentan il purtader vers anora en moda lianta, e quai en tut las fatschentas da la cassa.
 
-3
+###### Art. 3 Post da pajament
 
-Responsabladad dal purtader
+<sup>1</sup> La CDiG ha in post da pajament a Cuira.
 
-Il purtader surpiglia envers la confederaziun la responsabladad per la cassa en il rom da l'artitgel 82 LADI.
-Art.
+<sup>2</sup> Tut las indemnisaziuns vegnan pajadas directamain da la cassa tenor l'artitgel 104 da l'ordinaziun dal cussegl federal davart l'assicuranza obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza[^3].
 
-4
+###### Art. 4 Bonus
 
-Circul da retschavidras resp. da retschaviders
+<sup>1</sup> La regenza decida davart l'utilisaziun d'in eventual bonus tenor la cunvegna tranter la confederaziun svizra ed il chantun Grischun dals 4 da fanadur / 15 d'avust 2003.
 
-La cassa stat a disposiziun a las persunas assicuradas tenor l'artitgel 77 alinea 1 LADI.
-Art.
+###### Art. 5 Entrada en vigur
 
-5
+<sup>1</sup> Quest reglament remplazza quel dal 1. da schaner 1984[^4] ed entra en vigur[^5] – suenter l'approvaziun tras la confederaziun[^6] – cun la lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun[^7].
 
-Post da pajament
+Tabella da las modificaziuns - tenor conclus
 
-Tut las indemnisaziuns vegnan pajadas directamain da la cassa tenor l'artitgel 104 da l'ordinaziun dal cussegl federal
-dals 31 d'avust 1983 davart l'assicuranza obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza.
-Art.
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 27-11-2007 | 01-01-2010 | relasch | emprima versiun | - |
 
-6
+Tabella da las modificaziuns - tenor element
 
-Entrada en vigur ed aboliziun dal reglament vertent
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 27-11-2007 | 01-01-2010 | emprima versiun | - |
 
-Suenter l'approvaziun da l'uffizi federal d'industria, mastergn e lavur entra quest reglament en vigur il mument da
-l'entrada en vigur 5 da la LADI. Tras quai vegn abolì il reglament da la cassa da dischoccupaziun dal Grischun dals 27
-da zercladur 1977 6 .
-annotaziun finala
-1
-
-CS 837.0
-
-2
-
-DG 545.250
-
-3
-
-versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4298; entrà en vigur il 1. da schaner 2007
-
-4
-
-DG 170.400
-
-5
-
-en vigur dapi il 1. da schaner 1984
-
-6
-
-CUL 1977, 172
+[^1]: DG 545.100
+[^2]: CS 837.0
+[^3]: CS 837.02
+[^4]: CUL 1983, 1226 e CUL 2002, FUC 2002 693
+[^5]: 1. da schaner 2010
+[^6]: approvà dal SECO (secretariat da stadi per l'economia) ils 27 da november 2009
+[^7]: DG 545.100
