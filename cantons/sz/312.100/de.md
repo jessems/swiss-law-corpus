@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.100"
 title: "Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85201/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/85203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17281"
 format: "pdf-layout"
 ---
@@ -93,9 +93,17 @@ Der Regierungsrat kann Vorschriften über die standortgerechte, umweltschonende 
 
 Der Kanton leistet ergänzende Beiträge an Massnahmen zur Förderung der ökologischen Ausgleichsflächen (Art. 76 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
 
+###### § 12a[^8] 8a. Nachhaltige Nutzung natürlicher Ressourcen
+
+<sup>1</sup> Der Kanton unterstützt regionale und branchenspezifische Projekte zur Verbesserung der Nachhaltigkeit in der Nutzung natürlicher Ressourcen (Art. 77a LwG), sofern der Bund eine finanzielle Leistung erbringt.
+
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach der ökologischen und agronomischen Wirkung des Projekts, namentlich der Steigerung der Effizienz im Einsatz von Stoffen und Energie oder der Verminderung von Schadstoffemissionen.
+
+<sup>3</sup> Die Gesamtleistungen von Bund und Kanton decken höchstens die anrechenbaren Kosten für die Realisierung der Projekte und Massnahmen (Art. 77b LwG).
+
 ###### § 13 9. Förderung der Wasserqualität
 
-<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^8]).
+<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^9]).
 
 <sup>2</sup> Die Beiträge werden an Einzelmassnahmen oder Massnahmenkonzepte geleistet, die auf einer zweckmässigen Planung beruhen, einen sachgemässen Gewässerschutz gewährleisten, dem Stand der Technik entsprechen und wirtschaftlich nicht tragbar sind.
 
@@ -107,14 +115,16 @@ Der Kanton leistet ergänzende Beiträge an Marktentlastungsmassnahmen (Art. 13 
 
 # III. Soziale Begleitmassnahmen
 
-###### § 15 Betriebshilfe
+###### § 15[^10] Betriebshilfe
 
 <sup>1</sup> Der Kanton gewährt Betriebshilfe als zinslose Darlehen nach der Bundesgesetzgebung (Art. 78 ff. LwG), um:
 
 - a) bestehende Schulden zur Verminderung der Zinsbelastung umzuschulden;
 - b) ausserordentliche finanzielle Belastungen zu überbrücken.
 
-<sup>2</sup> Er kann seine Beteiligung von Voraussetzungen und Auflagen abhängig machen.
+<sup>2</sup> Betriebshilfe kann auch bei einer Betriebsaufgabe zur Umwandlung bestehender Investitionskredite oder rückerstattungspflichtiger Beiträge in ein zinsloses Darlehen gewährt werden, sofern die Verschuldung nach der Gewährung des Darlehens tragbar ist (Art. 79 Abs. 1<sup>bis</sup> LwG).
+
+<sup>3</sup> Er kann seine Beteiligung von Voraussetzungen und Auflagen abhängig machen.
 
 # IV. Strukturverbesserungen
 
@@ -162,13 +172,15 @@ Die Bezirke richten einen Beitrag aus, der einem Drittel der Leistung des Kanton
 
 # VI. Bäuerliches Bodenrecht
 
-###### § 22 1. Geltungsbereich
+###### § 22[^11] 1. Geltungsbereich
 
-Das Bundesgesetz über das bäuerliche Bodenrecht (BGBB) gelangt nicht zur Anwendung auf Anteils- und Nutzungsrechte an Allmenden, Alpen, Wald und Weiden, die im Eigentum von Allmendgenossenschaften, Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen, es sei denn, diese Rechte gehören zu einem landwirtschaftlichen Gewerbe (Art. 5 Bst. b BGBB).
+<sup>1</sup> Das Bundesgesetz über das bäuerliche Bodenrecht (BGBB) gelangt nicht zur Anwendung auf Anteils- und Nutzungsrechte an Allmenden, Alpen, Wald und Weiden, die im Eigentum von Allmendgenossenschaften, Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen, es sei denn, diese Rechte gehören zu einem landwirtschaftlichen Gewerbe (Art. 5 Bst. b BGBB).
+
+<sup>2</sup> Landwirtschaftliche Betriebe im Berggebiet gemäss Art. 1 Abs. 3 der Verordnung über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen vom 7. Dezember 1998[^12] sind den Bestimmungen über die landwirtschaftlichen Gewerbe unterstellt, sofern für ihre Bewirtschaftung mindestens 0.75 Standardarbeitskräfte (SAK) nötig sind (Art. 5 Bst. a BGBB[^13]).
 
 ###### § 23 2. Kantonale Steuerkommission
 
-Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^9] über das Einspracheverfahren gelten sinngemäss.
+Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^14] über das Einspracheverfahren gelten sinngemäss.
 
 ###### § 24 3. Verwaltungsgericht
 
@@ -220,7 +232,7 @@ Der Einzelrichter entscheidet im beschleunigten Verfahren zivilrechtliche Streit
 
 ###### § 32 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege[^10] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^11]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege[^15] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^16]
 
 <sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechtes bleiben vorbehalten.
 
@@ -238,9 +250,9 @@ Beiträge werden gekürzt oder verweigert, wenn der Leistungsempfänger dieses G
 
 <sup>4</sup> Muss der Kanton dem Bund Beiträge wegen grober Vernachlässigung der Bewirtschaftung oder des Unterhalts sowie unsachgemässer Pflege zurückerstatten (Art. 103 Abs. 2 LwG), tritt er im Zeitpunkt der Rückzahlung in die Ansprüche des Bundes gegen den Leistungsempfänger ein.
 
-###### § 35 4. Strafbestimmung
+###### § 35[^17] 4. Strafbestimmung
 
-Mit Haft oder Busse bis Fr. 40 000.-- wird bestraft, wer:
+Mit Busse bis Fr. 40 000.-- wird bestraft, wer:
 
 - a) Vorschriften über die standortgerechte, umweltschonende und nachhaltige Nutzung der Alpen verletzt;
 - b) in einem Beitragsverfahren unwahre oder täuschende Angaben macht.
@@ -265,16 +277,16 @@ Der Elementarschadenfonds und der Landwirtschaftsfonds werden mit Inkrafttreten 
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^12]
-- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^13]
-- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^14]
-- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^15]
+- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^18]
+- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^19]
+- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^20]
+- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^21]
 
-###### § 40 5. Änderung bisherigen Rechts
+###### § 40[^22] 5. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^16]
+- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^23]
 
 § 2 Abs. 1
 
@@ -282,9 +294,31 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 17 Abs. 3 wird aufgehoben
 
-- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^17]
+- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^24]
 
 §§ 1 – 4 werden aufgehoben
+
+- c) Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV) vom 21. April 2004:[^25]
+
+§ 1 Abs. 2
+
+<sup>2</sup> Als landwirtschaftlich gilt ein Grundstück, wenn es in den Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 fällt. Die Zuordnung in landwirtschaftliche Grundstücke und landwirtschaftliche Gewerbe erfolgt analog Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22 Abs. 2 des Gesetzes über die Landwirtschaft (LG) vom 26. November 2003. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.[^26]
+
+§ 12 Bst. a (Eigentümer, welche die landwirtschaftliche Liegenschaft mit der Absicht der regelmässigen Gewinnerzielung selber bewirtschaften und denen gemäss eidg. Schätzungsanleitung Normalbedarf an Wohnraum zusteht, haben Anspruch auf einen landwirtschaftlichen Eigenmietwert der gesamten Betriebsleiterwohnung, wenn)
+
+- a) zur Bewirtschaftung des Landwirtschaftsbetriebes mindestens die Standardarbeitskraft gemäss Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22 Abs. 2 LG nötig ist, oder
+
+§ 14 Bst. b (Der Eigenmietwert ist in folgenden Fällen auf der Wertbasis der letzten Schätzung an die veränderten Verhältnisse anzupassen:)
+
+- b) sofern die zur Bewirtschaftung des Landwirtschaftsbetriebes benötigte Standardarbeitskraft oder das landwirtschaftliche Erwerbseinkommen sich verändert und damit der Anspruch auf einen landwirtschaftlichen Eigenmietwert der Betriebsleiterwohnung im Sinne von § 12 begründet wird oder wegfällt.
+
+§ 15 Abs. 2
+
+<sup>2</sup> Eine landwirtschaftliche Nutzung der Grundstücke im Sinne von § 42 Abs. 2 StG liegt vor, wenn die Voraussetzungen eines landwirtschaftlichen Gewerbes erfüllt sind (Art. 7 BGBB sowie § 22 Abs. 2 LG).
+
+###### § 40a[^27] 5a. Übergangsbestimmung zur Änderung vom 21. Oktober 2009
+
+Die Übergangsbestimmungen in Art. 94 und 95 BGBB gelten sinngemäss auch für die Änderung vom 21. Oktober 2009 dieses Gesetzes.
 
 ###### § 41 6. Anpassung an Änderungen des Bundesrechts
 
@@ -296,23 +330,33 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^18]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^28]
 
-[^1]: GS 20-452 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115c).
+[^1]: GS 20-452 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115c) und vom 21. Oktober 2009 (GS 22-78).
 [^2]: Angenommen in der Volksabstimmung vom 8. Februar 2004 mit 27 608 Ja gegen 10 805 Nein (Abl 2004 237).
 [^3]: SR 910.1.
 [^4]: SR 211.412.11.
 [^5]: SR 221.213.2.
 [^6]: Abs. 2 in der Fassung vom 28. März 2007.
 [^7]: Abs. 1 in der Fassung vom 28. März 2007 aufgehoben. Bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
-[^8]: SR 814.2.
-[^9]: SRSZ 172.200.
-[^10]: SRSZ 234.110.
-[^11]: SRSZ 173.111.
-[^12]: GS 16-740.
-[^13]: GS 16-829.
-[^14]: GS 18-30.
-[^15]: GS 17-31.
-[^16]: SRSZ 312.310.
-[^17]: SRSZ 312.220.
-[^18]: 1. Januar 2005 (Abl 2004 1834). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
+[^8]: Neu eingefügt am 21. Oktober 2009.
+[^9]: SR 814.2.
+[^10]: Abs. 2 in der Fassung vom 21. Oktober 2009. Bisheriger Abs. 2 wird zu Abs. 3.
+[^11]: Abs. 2 neu eingefügt am 21. Oktober 2009.
+[^12]: SR 912.1.
+[^13]: SR 211.412.11.
+[^14]: SRSZ 172.200.
+[^15]: SRSZ 234.110.
+[^16]: SRSZ 173.111.
+[^17]: Fassung vom 21. Oktober 2009.
+[^18]: GS 16-740.
+[^19]: GS 16-829.
+[^20]: GS 18-30.
+[^21]: GS 17-31.
+[^22]: Bst. c neu eingefügt am 21. Oktober 2009.
+[^23]: SRSZ 312.310.
+[^24]: SRSZ 312.220.
+[^25]: SRSZ 172.220.
+[^26]: SRSZ 172.200.
+[^27]: Neu eingefügt am 21. Oktober 2009.
+[^28]: 1. Januar 2005 (Abl 2004 1834). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398) und vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870) in Kraft getreten.
