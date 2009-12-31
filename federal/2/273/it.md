@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Legge di procedura civile federale
 
 273
 
-del 4 dicembre 1947 (Stato 18 aprile 2006)
+del 4 dicembre 1947 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 106 a 114 della Costituzione federale1;2
@@ -93,9 +93,9 @@ del vero stato di fatto. A questo scopo, egli può interpellare le parti persona
 Art. 4
 Lingua
 
-1 Il giudice e le parti devono servirsi di una delle lingue nazionali della
+1 Il giudice e le parti devono servirsi di una delle lingue ufficiali della
 
-Confederazione.
+Confederazione.7
 2 Ove occorra, il giudice ordina la traduzione.
 
 Art. 5
@@ -107,7 +107,7 @@ delegato
 causa per il dibattimento principale.
 2 Egli stabilisce le garanzie e le anticipazioni per spese giudiziarie e
 
-ripetibili che le parti devono fornire giusta gli articoli 62 e 63 LTF7.8
+ripetibili che le parti devono fornire giusta gli articoli 62 e 63 LTF8.9
 Egli decide sulle spese giudiziarie quando la lite termina prima del
 dibattimento principale mediante transazione giudiziale o desistenza e,
 in quest’ultimo caso, fissa l’ammontare alle ripetibili.
@@ -130,11 +130,15 @@ opportunità, in particolar modo quando si deve risolvere un’altra contestazio
 pure per la morte di una parte.
 
 7
-8
 
+Nuovo testo giusta il n. II 2 dell’all. alla legge del 5 ott. 2007 sulle lingue, in vigore
+dal 1° gen. 2010 (RS 441.1).
 RS 173.110
 Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RS 173.110).
+
+8
+9
 
 2
 
@@ -339,11 +343,12 @@ Art. 18
 Rappresentanza
 delle parti
 
-1 Fatto salvo l’articolo 41 LTF9, le parti possono stare in giudizio perso-
+1 Fatto
 
-nalmente o farsi rappresentare da un patrocinatore ai sensi dell’articolo
-40 LTF.10
-2 Le norme del Codice delle obbligazioni11, circa i limiti e l’estinzione
+salvo l’articolo 41 LTF10, le parti possono stare in giudizio
+personalmente o farsi rappresentare da un patrocinatore ai sensi
+dell’articolo 40 LTF.11
+2 Le norme del Codice delle obbligazioni12, circa i limiti e l’estinzione
 
 della facoltà di rappresentanza, regolano anche gli effetti della procura
 rispetto al tribunale.
@@ -369,9 +374,9 @@ ritardo sia scusabile o se possono essere presi in considerazione d’ufficio nu
 3 Le spese cagionate dal ritardo sono a carico della parte che era in
 
 grado di produrre i nuovi mezzi di prova in tempo utile.
-9
 10
 11
+12
 
 6
 
@@ -384,7 +389,7 @@ Procedura civile federale
 
 273
 
-Art. 2012
+Art. 2013
 Art. 21
 Litispendenza
 
@@ -452,7 +457,7 @@ può farle valere in un’unica petizione, se il Tribunale federale è competent
 
 a.
 
-12
+13
 
 se esiste tra loro una comunione giuridica in relazione con l’oggetto litigioso o se i loro diritti o le loro obbligazioni derivano
 da una stessa causa materiale e giuridica. Il giudice può chia-
@@ -529,7 +534,7 @@ Procedura civile federale
 
 2 Se il convenuto richiede che siano fornite garanzie per le spese ripeti-
 
-bili, giusta l’articolo 62 capoverso 2 LTF13, il termine è sospeso.14 Se la
+bili, giusta l’articolo 62 capoverso 2 LTF14, il termine è sospeso.15 Se la
 richiesta è respinta o se le garanzie sono state fornite, il giudice fissa un
 nuovo termine per la risposta.
 Art. 29
@@ -585,13 +590,13 @@ Art. 31
 Domanda
 riconvenzionale
 
-13
 14
 15
+16
 
 1 Il convenuto può proporre una domanda riconvenzionale per le pretese
 
-giudicate su azione dal Tribunale federale come giurisdizione unica.15
+giudicate su azione dal Tribunale federale come giurisdizione unica.16
 La sua pretesa deve avere una connessione giuridica con la domanda
 principale, oppure le due pretese devono essere compensabili.
 
@@ -755,20 +760,19 @@ deporre
 
 1 Possono rifiutare di deporre:
 
-a.16 la persona interrogata su fatti la cui rivelazione esporrebbe a
+a.17 la persona interrogata su fatti la cui rivelazione esporrebbe a
 procedimento penale, a grave disonore o a un danno pecuniario
 immediato lei stessa o:
 1. il suo coniuge, il suo partner registrato o la persona con cui
 convive di fatto,
 2. i suoi parenti o affini in linea retta e in secondo grado della
 linea collaterale;
-a.bis 17 le persone nei confronti delle quali, secondo l’articolo 27bis del
-Codice penale18, non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
+a.bis 18 le persone nei confronti delle quali, secondo l’articolo 27bis del
+Codice penale19, non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
 b.
 
 le persone menzionate nell’articolo 321 numero 1 del Codice
-penale svizzero, se si tratta di fatti che, secondo quest’articolo,
-concernono il segreto professionale, salvo che l’interessato abbia
+penale, se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia
 dato il suo consenso alla rivelazione del segreto.
 
 2 Il giudice può dispensare il testimonio dalla rivelazione di altri segreti
@@ -776,10 +780,10 @@ dato il suo consenso alla rivelazione del segreto.
 professionali, come pure di un segreto d’affari quando, anche tenuto
 conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
 
-16
 17
-
 18
+
+19
 
 12
 
@@ -788,7 +792,7 @@ in vigore dal 1° gen. 2007 (RS 211.231).
 Introdotta dal n. I 2 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione
 federale alla garanzia del segreto redazionale in vigore dal 1° feb. 2001(RU 2001 118 120;
 FF 1999 6784).
-RS 311.0
+RS 311.0. Ora: l’art. 28a.
 
 Procedura civile federale
 
@@ -819,7 +823,7 @@ condotto con la forza all’udienza.
 
 ficazione sufficiente o, nonostante la comminatoria di sanzioni penali,
 rifiuta senza legittimo motivo di deporre è punito con l’arresto sino a
-dieci giorni o con la multa sino a 300 franchi.
+dieci giorni o con la multa sino a 300 franchi.20
 4 Sul diritto di non deporre e sull’inflizione della pena per disobbedienza
 decide il giudice delegato; in sede di dibattimento principale, il tribunale.
 
@@ -833,17 +837,21 @@ quelle d’altri testimoni, egli può essere messo a confronto con essi.
 2 Al testimonio dev’essere richiamato, quando occorre, il suo diritto di
 
 non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni
-che l’articolo 307 del Codice penale svizzero19 prevede per la falsa
-testimonianza.
+che l’articolo 307 del Codice penale21 prevede per la falsa testimonianza.
 Art. 46
 Diritto
 d’interrogare
 
-19
+20
+
+21
 
 Il testimonio è interrogato dal giudice. Le parti hanno la facoltà di chiedere che il testimonio precisi e completi la sua deposizione; il giudice
 decide sull’ammissibilità delle domande proposte.
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF
+del 13 dic. 2002 (RU 2006 3459).
 RS 311.0
 
 13
@@ -923,7 +931,7 @@ edizione
 
 1 Il documento dev’essere prodotto in originale oppure in copia autenti-
 
-ca, fotografica o elettronica. Il giudice ha la facoltà di chiedere la produzione dell’originale.20
+ca, fotografica o elettronica. Il giudice ha la facoltà di chiedere la produzione dell’originale.22
 2 Con l’autorizzazione del giudice, i punti non destinati a far prova pos-
 
 sono essere resi invisibili al giudice e alle parti con l’apposizione di suggelli o in altro modo.
@@ -966,7 +974,7 @@ chiedere l’aiuto della polizia per ottenere l’accesso agli immobili.
 
 dotta nello stesso modo di un documento.
 
-20
+22
 
 Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RS 173.110).
@@ -1010,7 +1018,7 @@ Nomina
 1 Ai
 
 periti si applicano per analogia i motivi di ricusazione di cui
-all’articolo 34 LTF21.22
+all’articolo 34 LTF23.24
 
 2 Il giudice dà alle parti la possibilità di presentare le loro obiezioni con-
 
@@ -1025,12 +1033,12 @@ sua nomina.
 2 Il perito che adempie con negligenza il proprio ufficio è punibile con
 
 una multa disciplinare conformemente all’articolo 33 capoverso 1
-LTF23.24
+LTF25.26
 
-21
-22
 23
 24
+25
+26
 
 16
 
@@ -1111,7 +1119,7 @@ ripetere le sue dichiarazioni su fatti determinati.
 2 Prima di procedere al nuovo interrogatorio, egli deve esortare la parte
 
 a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice
-penale svizzero25 prevede per la falsa dichiarazione in giudizio.
+penale27 prevede per la falsa dichiarazione in giudizio.
 Art. 65
 Apprezzamento
 
@@ -1152,7 +1160,7 @@ Art. 68
 Arringhe.
 Sentenza
 
-25
+27
 
 18
 
@@ -1178,7 +1186,7 @@ processuali
 
 1 Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli
 
-65, 66 e 68 LTF26.27
+65, 66 e 68 LTF28.29
 2 Il tribunale decide, secondo il suo apprezzamento, se, in caso di più at-
 
 tori o convenuti, essi sopportano le spese o ne possono chiedere la rifusione solidalmente ed in quale misura nei loro rapporti interni, oppure
@@ -1217,8 +1225,8 @@ essere stata pronunciata.
 stenza o l’inesistenza del credito che è opposto in via d’eccezione alla
 domanda, fino all’importo col quale la compensazione deve aver luogo.
 
-26
-27
+28
+29
 
 RS 173.110
 Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
@@ -1277,7 +1285,7 @@ Condanna a una
 prestazione
 pecuniaria
 
-28
+30
 
 20
 
@@ -1285,7 +1293,7 @@ RS 281.1
 
 La sentenza che condanna una parte al pagamento di una somma di
 denaro o alla prestazione d’una garanzia pecuniaria è eseguita secondo
-le norme della legge federale dell’11 aprile 188928 sull’esecuzione e sul
+le norme della legge federale dell’11 aprile 188930 sull’esecuzione e sul
 fallimento.
 
 Procedura civile federale
@@ -1298,11 +1306,13 @@ o ad astenersi
 
 1 La sentenza che condanna dei privati a compiere un atto prevede d’uf-
 
-ficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale svizzero29. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa
-pena per ogni contravvenzione a questo divieto.
+ficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale31. La sentenza che
+ingiunge ad una parte di astenersi da un atto commina la stessa pena per
+ogni contravvenzione a questo divieto.
 2 Il procedimento penale ha luogo a querela dell’avente diritto confor-
 
-memente agli articoli 28 a 31 del Codice penale svizzero. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
+memente agli articoli 28 a 3132 del Codice penale. È impregiudicato il
+diritto di ottenere l’esecuzione della sentenza.
 3 Invece di iniziare o proseguire in via forzata l’esecuzione o nel caso in
 
 cui l’esecuzione non ha esito, l’avente diritto può richiedere il risarcimento del danno per inadempimento.
@@ -1331,12 +1341,14 @@ intervenuto l’accertamento previsto dall’articolo 74 capoverso 2.
 2 Quando la dichiarazione di volontà concerne un diritto che dev’essere
 
 iscritto nel registro fondiario, il giudice conferisce nella sentenza l’autorizzazione di eseguire l’iscrizione, conformemente agli articoli 18 e 19
-del regolamento del 22 febbraio 191030 per il registro fondiario.
+del regolamento del 22 febbraio 191033 per il registro fondiario.
 
-29
-30
+31
+32
+33
 
 RS 311.0
+Ora: gli art. 30-33.
 RS 211.432.1
 
 21
@@ -1363,7 +1375,7 @@ sia introdotta l’azione o in corso di causa, dello stato di fatto esistente.
 
 2 Non possono essere presi provvedimenti d’urgenza per la sicurezza di
 
-crediti sottoposti alla legge federale dell’11 aprile 188931 sull’esecuzione e sul fallimento.
+crediti sottoposti alla legge federale dell’11 aprile 188934 sull’esecuzione e sul fallimento.
 Art. 80
 Competenza
 
@@ -1402,7 +1414,7 @@ causa, può essere assegnato all’istante un termine per proporre l’azione.
 
 menti d’urgenza o le misure provvisorie sono tali da cagionare danno
 alla parte avversaria.
-31
+34
 
 22
 
@@ -1464,7 +1476,7 @@ Titolo dodicesimo: Disposizioni finali e transitorie
 Art. 86
 Revisione
 
-L’articolo 139 della legge federale del 16 dicembre 194332 sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione
+L’articolo 139 della legge federale del 16 dicembre 194335 sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione
 delle sentenze emanate dal Tribunale federale come giurisdizione unica
 in materia civile.
 
@@ -1476,16 +1488,16 @@ Art. 87
 vigore.
 2 Da quella data è abrogata la legge di procedura civile federale del
 
-22 novembre 185033.
+22 novembre 185036.
 3 I processi iniziati sono terminati nelle forme della legge anteriore. Gli
 
 articoli 3, 19 e 26 della nuova legge si applicano però per analogia.
-Data dell’entrata in vigore: 1° luglio 194834
+Data dell’entrata in vigore: 1° luglio 194837
 
-32
+35
 
-33
-34
+36
+37
 
 24
 
@@ -1495,11 +1507,11 @@ n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art
 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a,
 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
-2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all.
+n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11
 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7.
-RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale
-(RS 173.110).
+RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS
+173.110).
 [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
 DCF del 1° mag. 1948 (RU 1948 439).
