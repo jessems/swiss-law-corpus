@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119310/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -121,32 +121,7 @@ f
 ausdrücklich eine andere Zuständigkeit vorsieht.
 
 Art. 6
-Regierungsstatthalterin oder Regierungsstatthalter
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der verurteilten Person oder -
-
-falls diese keinen Wohnsitz hat - an ihrem Aufenthaltsort,
-a
-
-ist zuständig für das Aufgebot oder die Zuführung zum Straf- und Massnahmenvollzug der sich
-auf freiem Fuss befindlichen Personen,
-
-b
-
-entscheidet über Gesuche um Aufschub des Strafantritts,
-
-c
-
-ist zuständig für die Bewilligung, den Widerruf und die Unterbrechung der besonderen
-Vollzugsformen gemäss Artikel 16,
-
-d
-
-verfügt in ihrem oder seinem Zuständigkeitsbereich gemäss Buchstabe c die bedingte
-Entlassung und deren Widerruf.
-
-2 Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen über die Durchführung der
-
-besonderen Vollzugsformen.
+... [Aufgehoben am 28. 3. 2006]
 Art. 7
 Behörden der Strafrechtspflege
 Die Behörden der Strafrechtspflege üben die ihnen nach dem StrV und dem Gesetz vom 14. März 1995
@@ -161,7 +136,6 @@ Art. 9
 Konkordatsanstalten
 Kantonale Konkordatsanstalten sind die Anstalten in Hindelbank, Thorberg und Witzwil sowie das
 Massnahmenvollzugszentrum St. Johannsen. Sie dienen im Rahmen des Bundesrechts dem vorzeitigen
-
 Antritt von Strafen oder Massnahmen, dem Vollzug von Freiheitsstrafen und Massnahmen an
 Erwachsenen und allfälligen anderen Vollzugsaufgaben. Sie werden von einer Direktorin oder einem
 Direktor geführt.
@@ -240,7 +214,6 @@ Art. 14
 Die zuständige Stelle der Polizei- und Militärdirektion führt das Straf- und Massnahmenvollzugsregister.
 5. Vollzugsformen
 Art. 15
-
 Normalvollzug
 1 Freiheitsstrafen und stationäre Massnahmen werden in der Regel in einer offenen oder halboffenen
 
@@ -301,7 +274,6 @@ Rechte Eingewiesener
 2 Ihre verfassungsmässigen und gesetzlichen Rechte dürfen nur so weit beschränkt werden, als es der
 
 Entzug der Freiheit und das Zusammenleben in der Vollzugseinrichtung erfordern.
-
 3 Beschränkungen müssen in einem angemessenen Verhältnis zum verfolgten Zweck stehen.
 4 Die Eingewiesenen stehen in einem besonderen Rechtsverhältnis zum Kanton.
 5 Eingewiesenen wird das Anhörungsrecht in persönlichen und das Vorschlagsrecht in betrieblichen
@@ -312,6 +284,7 @@ Pflichten Eingewiesener
 1 Neueingewiesene müssen sich zur Abklärung allfälliger Beeinträchtigungen ihres Gesundheitszustandes
 
 einer körperlichen Untersuchung durch medizinisches Fachpersonal unterziehen.
+
 2 Eingewiesene haben bei der Gestaltung des Vollzugs wie bei der Erreichung der Vollzugsziele aktiv
 
 mitzuwirken.
@@ -364,7 +337,6 @@ Hafterstehungsfähigkeit
 2 Über die Hafterstehungsfähigkeit entscheidet die zuständige Einweisungs- und Vollzugsbehörde unter
 
 Beizug einer sachverständigen Person.
-
 3 Die Anordnung vorsorglicher Massnahmen, welche die öffentliche Sicherheit erfordert, obliegt der
 
 zuständigen Einweisungs- und Vollzugsbehörde.
@@ -507,7 +479,6 @@ Militärdirektion sichergestellt.
 4 Über die Anordnung und den Widerruf entscheidet die zuständige Einweisungs- und Vollzugsbehörde.
 
 Artikel 27 Absätze 2 und 3 gelten sinngemäss.
-
 Art. 36
 ... [Aufgehoben am 14. 12. 2004]
 Art. 37
@@ -582,6 +553,7 @@ Aufenthalt im Freien.
 
 9.3 Betreuung und Seelsorge
 Art. 43
+
 1 Den Eingewiesenen stehen für die Lösung ihrer persönlichen, wirtschaftlichen und seelsorgerischen
 
 Probleme der Betreuungs- sowie der Seelsorgedienst der Vollzugseinrichtung zur Verfügung. Die Leitung
@@ -639,6 +611,7 @@ Vollzugszweck zuwiderläuft.
 bezeichnet die für die Information der ausländischen Konsulate zuständige Stelle der Polizei- und
 Militärdirektion.
 Art. 49
+
 Briefverkehr, Telefon
 1 Der Briefverkehr mit Gerichten, Behörden, Amtsstellen, Geistlichen, Ärztinnen und Ärzten sowie
 
@@ -700,6 +673,7 @@ delegiert werden.
 9.7 Sicherheit und Ordnung
 Art. 55
 Allgemeine Sicherheitsvorkehren
+
 1 Die Leitung der Vollzugseinrichtung erlässt die für die Wahrung der Sicherheit notwendigen Weisungen.
 2 Zur Gewährleistung der Sicherheit der Vollzugseinrichtung stehen ihr die eigenen Sicherheitskräfte zur
 
@@ -781,6 +755,7 @@ In ausserordentlichen Situationen entscheidet ein Krisenstab über die notwendig
 einzusetzenden Mittel. Seine Zusammensetzung und sein Pflichtenheft sind von der Leitung der
 Vollzugseinrichtung schriftlich festzulegen.
 9.8 Unmittelbarer Zwang
+
 Art. 60
 Grundsatz
 Die Anwendung unmittelbaren Zwangs ist namentlich zulässig gegen renitente und gewalttätige
@@ -853,6 +828,7 @@ betroffenen Personen ist so weit Entscheidfreiheit zu belassen, als es mit ihrer
 
 die sie rechtfertigenden Voraussetzungen gegeben sind.
 Art. 65
+
 4. Aufklärung
 1 Vor einem Entscheid für eine Zwangsmedikation ist die betroffene Person über die angeordnete
 
@@ -899,7 +875,6 @@ für den Vollzug geltenden Regeln abgewichen werden.
 Bewachungsstation am Inselspital oder in einem anderen Spital betreut und medizinisch versorgt werden.
 Der Aufenthalt in solchen Einrichtungen wird auf die Strafe oder Massnahme angerechnet. Vorbehalten
 bleibt die Unterbrechung des Vollzugs.
-
 4 Wird die Strafe oder Massnahme in einer anderen geeigneten Einrichtung vollzogen, so untersteht die
 
 betroffene Person den Reglementen dieser Einrichtung, soweit die zuständige Einweisungs- und
@@ -915,6 +890,7 @@ unerlässlich ist. Vorbehalten bleiben disziplinarische Sanktionen.
 
 oder Pflege dies erfordert oder zulässt. In solchen Fällen sind die Artikel 44 bis 46 sinngemäss
 anzuwenden.
+
 3 Für die Beziehungen zur Aussenwelt gelten die Artikel 48 bis 54 sinngemäss, sofern nicht Gründe der
 
 stationären Behandlung oder Pflege weitergehende Einschränkungen gebieten.
@@ -960,7 +936,6 @@ Verhältnisse der Betreuten Dritten zu erteilen.
 11. Disziplinarwesen
 Art. 75
 Disziplinarvergehen
-
 1 Verstösse gegen dieses Gesetz, dessen Ausführungsvorschriften, die Hausordnung, zusätzliche
 
 Weisungen oder Anordnungen der Leitung der Vollzugseinrichtung können als Disziplinarvergehen
@@ -1054,7 +1029,6 @@ Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugse
 allen anderen Fällen entscheidet die Leitung der Vollzugseinrichtung.
 Art. 79
 Verjährung
-
 1 Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner Begehung. Die Verjährung
 
 ruht, solange die eingewiesene Person anstaltsabwesend ist. Nach Ablauf eines Jahres kann ein
@@ -1070,6 +1044,7 @@ Verfügung verlangen.
 2 Gegen Verfügungen der zuständigen Stelle der Polizei- und Militärdirektion, der Leitung der
 
 Vollzugseinrichtung und der Regierungsstatthalterin oder des Regierungsstatthalters können die
+
 Betroffenen in persönlichen vollzugsrechtlichen Angelegenheiten innert 30 Tagen nach Eröffnung, gegen
 disziplinarische Sanktionen innert drei Tagen, bei der Polizei- und Militärdirektion Beschwerde führen.
 3 Die Beschwerde in persönlichen vollzugsrechtlichen Angelegenheiten hat aufschiebende Wirkung,
@@ -1153,6 +1128,7 @@ k
 die Transporte im Zusammenhang mit vorstehenden Bemühungen.
 
 13.2 Kostenträger
+
 Art. 84
 Ordentliche Vollzugskosten bernischer Gerichtsentscheide
 1 Der Kanton trägt die Kosten des Vollzugs von Freiheitsstrafen und von stationären strafrechtlichen
@@ -1218,6 +1194,7 @@ Ausserordentliche Vollzugskosten während der Dauer der Untersuchungshaft
 Die ausserordentlichen Kosten während der Untersuchungshaft werden dem Lastenausgleich Sozialhilfe
 zugeführt. Sie werden vom Kanton vorfinanziert. Das zur Gewährung der Sozialhilfe zuständige
 Gemeinwesen prüft allfällige Rückerstattungsansprüche gemäss Sozialhilfegesetz und übernimmt das
+
 Inkasso.
 13.5 Konkordat
 Art. 90
@@ -1250,13 +1227,16 @@ Buchstabe d, Artikel 14 sowie Artikel 23.
 Anhang
 25.6.2003 G
 BAG 04–25, in Kraft am 1. 7. 2004
-
 RRB Nr. 2062 vom 22. November 2006:
 Artikel 14 und Artikel 23 treten am 1. Januar 2007 in Kraft
 Änderungen
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 10.4.2008 G
+
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

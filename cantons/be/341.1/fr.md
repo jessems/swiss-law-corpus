@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119310/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -122,31 +122,7 @@ exerce toutes les fonctions de l’autorité de placement et d’exécution à m
 ne prévoie expressément la compétence d’un autre organe.
 
 Art. 6
-Préfet ou préfète
-1 Le préfet ou la préfète du domicile de la personne condamnée ou, à défaut, de son lieu de séjour
-
-a
-
-est compétente pour convoquer une personne en liberté aux fins de l’exécution des peines et
-mesures, ainsi que pour l’amener;
-
-b
-
-traite les demandes d’ajournement du début de la peine;
-
-c
-
-est compétent pour l’autorisation, la révocation et l’interruption des régimes d’exécution
-particuliers au sens de l’article 16, et
-
-d
-
-décide, dans le cadre des compétences décrites à la lettre c, de la libération conditionnelle et de
-sa révocation.
-
-2 Le Conseil-exécutif édicte par voie d’ordonnance les dispositions de détails concernant le déroulement
-
-des régimes d’exécution particuliers.
+... [Abrogé le 28. 3. 2006]
 Art. 7
 Autorités de justice pénale
 Les autorités de justice pénale exercent les compétences qui leur sont attribuées selon le CPP et la loi du
@@ -161,7 +137,6 @@ Etablissements pénitentiaires concordataires
 Les établissements pénitentiaires concordataires du canton sont les suivants: les Etablissements de
 Hindelbank, de Thorberg, de Witzwil et de St-Jean. Dans le cadre du droit fédéral, ils sont destinés à
 l’exécution anticipée des peines et mesures, à l’exécution des peines et mesures prononcées contre des
-
 adultes, ainsi qu’à d’autres tâches d’exécution. Ils sont dirigés par un directeur ou une directrice.
 Art. 10
 Prisons
@@ -240,7 +215,6 @@ Le service compétent de la Direction de la police et des affaires militaires ti
 peines et mesures.
 5. Régimes d'exécution
 Art. 15
-
 Régime normal
 1 Les peines privatives de liberté et les mesures de placement sont en règle générale subies dans des
 
@@ -302,7 +276,6 @@ pour une autre raison.
 7. Statut juridique des personnes détenues, droits des victimes et information des autorités
 Art. 19
 Droits de la personne détenue
-
 1 La personne détenue a droit au respect de sa personnalité et de sa dignité.
 2 Ses droits constitutionnels et légaux ne peuvent être restreints que dans la mesure où la privation de
 
@@ -314,6 +287,7 @@ liberté et la vie commune dans l’établissement d’exécution l’exigent.
 des propositions pour les affaires qui concernent le fonctionnement de l’établissement.
 Art. 20
 Devoirs de la personne détenue
+
 1 La personne entrant en détention doit se soumettre à un examen médical effectué par un professionnel
 
 ou une professionnelle de la santé, destiné à déceler d’éventuels problèmes de santé.
@@ -365,7 +339,6 @@ Décision sur les régimes d’exécution particuliers
 Si un régime d’exécution particulier entre en ligne de compte, l’autorité compétente rend sa décision dans
 les 30 jours après avoir entendu la personne concernée.
 Art. 25
-
 Capacité de purger la peine ou de subir la mesure
 1 En cas d’incapacité de purger la peine ou de subir la mesure, l’exécution est ajournée jusqu’à la
 
@@ -379,6 +352,7 @@ requiert la sécurité publique.
 Art. 26
 Placement
 1 L’autorité compétente rend une décision de placement.
+
 2 La décision de placement comprend les indications suivantes: destinataire, jugement, nom de
 
 l’établissement, dates de l’exécution, prescriptions particulières et indication des voies de droit.
@@ -430,7 +404,6 @@ Transfert
 1 Le service compétent de la Direction de la police et des affaires militaires peut transférer une personne
 
 détenue, pour la suite de l’exécution, dans un autre établissement d’exécution, dans une clinique
-
 psychiatrique ou dans une institution privée reconnue si son état, son comportement ou la sécurité
 l’exigent, si son traitement le requiert ou si sa réinsertion en est facilitée.
 2 Pour des motifs de sécurité, de discipline ou de place, la personne peut être provisoirement transférée
@@ -519,6 +492,7 @@ Art. 36
 Art. 37
 Libération
 La personne détenue est libérée définitivement
+
 a
 
 lorsque la peine a été entièrement purgée;
@@ -583,6 +557,7 @@ libre.
 
 9.3 Assistance et aumônerie
 Art. 43
+
 1 La personne détenue peut s’adresser au service d’assistance et d’aumônerie de l’établissement
 
 d’exécution pour résoudre ses problèmes personnels, financiers et spirituels. La direction de
@@ -641,6 +616,7 @@ Vienne du 24 avril 1963 sur les relations consulaires [RS 0.191.02]. Le Conseil-
 de la Direction de la police et des affaires militaires qui est compétent pour l’information des consulats
 étrangers.
 Art. 49
+
 Courrier, téléphone
 1 La correspondance avec les autorités, les tribunaux, l’administration, les ecclésiastiques, les médecins
 
@@ -701,6 +677,7 @@ d’exécution.
 Art. 55
 Dispositions de sécurité générales
 1 La direction de l’établissement d’exécution édicte les directives nécessaires au maintien de la sécurité.
+
 2 Pour maintenir la sécurité, l’établissement d’exécution dispose de son propre service de sécurité. Dans
 
 les situations extraordinaires, il peut faire appel à des unités de la Police cantonale [Teneur du 11. 3. 2007] .
@@ -781,6 +758,7 @@ d’exécution.
 9.8 Contrainte directe
 Art. 60
 Principe
+
 La contrainte directe est notamment admissible contre des personnes détenues violentes ou
 récalcitrantes, pour les empêcher de s’évader ou pour les appréhender, ainsi que contre d’autres
 personnes qui se trouvent dans l’enceinte de l’établissement d’exécution sans y être autorisées, qui
@@ -838,7 +816,6 @@ potentiel destructeur considérable.
 
 Art. 64
 3. Dispositions générales
-
 1 Le médecin responsable de l’établissement est seul habilité à ordonner, exécuter et lever une mesure
 
 de médication sous contrainte, sur proposition d’un professionnel ou d’une professionnelle de la santé du
@@ -915,6 +892,7 @@ protection d’autrui. Les sanctions disciplinaires sont réservées.
 
 soins dispensés dans l’établissement l’exigent ou le permettent. Dans ce cas, les articles 44 à 46
 s’appliquent par analogie.
+
 3 Les articles 48 à 54 s’appliquent par analogie pour les contacts avec l’extérieur, dans la mesure où le
 
 traitement ou les soins dispensés dans l’établissement ne nécessitent pas des restrictions plus sévères.
@@ -960,7 +938,6 @@ la situation personnelle de la personne assistée.
 11. Discipline
 Art. 75
 Infractions disciplinaires
-
 1 Les manquements à la présente loi, à ses dispositions d’exécution, au règlement de l’établissement, aux
 
 instructions complémentaires ou aux ordres de la direction de l’établissement d’exécution sont des
@@ -1055,7 +1032,6 @@ Le service compétent de la Direction de la police et des affaires militaires pr
 disciplinaires lorsque les infractions étaient dirigées contre le directeur ou la directrice de l’établissement
 d’exécution. La direction de l’établissement d’exécution est compétente dans tous les autres cas.
 Art. 79
-
 Prescription
 1 La poursuite d’une infraction disciplinaire se prescrit par trois mois à compter de la commission de celle-
 
@@ -1067,6 +1043,7 @@ décision.
 12. Protection juridique
 Art. 80
 Décision, effet suspensif
+
 1 Dans des rapports juridiques particuliers, il est possible de rendre une décision orale. Les personnes
 
 concernées ont le droit de demander une décision écrite.
@@ -1207,7 +1184,6 @@ Frais d’exécution des jugements des tribunaux extracantonaux
 Les établissements d’exécution perçoivent auprès des autorités de placement extracantonales
 compétentes les frais d’exécution ordinaires et extraordinaires.
 13.3 Avance et remboursement de prestations d'assurance
-
 Art. 87
 1 Le service compétent de la Direction de la police et des affaires militaires se porte garant à l’égard des
 
@@ -1220,6 +1196,7 @@ frais engagés.
 Art. 88
 Frais d’exécution ordinaires
 Le canton supporte les frais d’exécution ordinaires dans les cas de personnes en détention provisoire
+
 ordonnée par les organes de justice bernois.
 Art. 89 [Teneur du 14. 12. 2004]
 Frais d’exécution extraordinaires
@@ -1254,7 +1231,6 @@ Berne, le 25 juin 2003
 Au nom du Grand Conseil,
 le président: Rychiger
 le chancelier: Nuspliger
-
 ACE no 1263 du 28 avril 2004:
 entrée en vigueur le 1er juillet 2004, hormis les dispositions des articles 5, lettres a et f, 6, alinéa 1, lettre d,
 14 et 23.
@@ -1264,8 +1240,13 @@ Appendice
 25.6.2003 L
 ROB 04–25; en vigueur dès le 1. 7. 2004 et le 1. 1. 2007
 Modifications
+
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 10.4.2008 L
