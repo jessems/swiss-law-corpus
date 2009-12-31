@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108667/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -574,21 +574,24 @@ Art. 43 [Teneur du 17. 9. 1992]
 2. Décision du Conseil-exécutif
 Le Conseil-exécutif statue sur l'étendue de l'obligation de cession.
 D. Nature et montant de l'indemnité
-Art. 44
+Art. 44 [Teneur du 28. 3. 2006]
 1. Arrondissements d'estimation
-1 Le territoire du canton de Berne est réparti en cinq arrondissements d'estimation. Il est institué par
+1 Le territoire du canton de Berne est subdivisé en cinq arrondissements. Il est institué par
 
-arrondissement une commission d'estimation comme tribunal compétent en matière d'expropriation.
-2 La répartition en arrondissements est la suivante: [Alinéa 2 selon teneur du 20. 11. 2002]
+arrondissement une commission d’estimation en matière d’expropriation comme tribunal compétent en
+matière d’expropriation.
+2 Les arrondissements d’estimation en matière d’expropriation correspondent aux régions administratives
 
-1er arrondissement: les districts de Frutigen, Gessenay, Interlaken, Konolfingen, Oberhasli, BasSimmental, Haut-Simmental, et Thoune;
-2e arrondissement: les districts de Berne, Schwarzenburg et Seftigen;
-3e arrondissement: les districts d'Aarwangen, Berthoud, Fraubrunnen, Signau, Trachselwald et Wangen;
-4e arrondissement: les districts d'Aarberg, Bienne, Büren, Cerlier, Laupen et Nidau;
-5e arrondissement: les districts de Courtelary, Moutier et La Neuveville.
+du canton:
+1. arrondissement de la région administrative du Jura bernois;
+2. arrondissement de la région administrative du Seeland;
+3. arrondissement de la région administrative de l’Emmental et de la Haute-Argovie;
+4. arrondissement de la région administrative de Berne-Mittelland;
+5. arrondissement de la région administrative de l’Oberland.
 Art. 45
 2. Commissions d'estimation
 a Election, durée des fonctions et surveillance
+
 1 Le Grand Conseil nomme pour chaque arrondissement d'estimation et pour une durée de fonctions de
 
 quatre années le président, le substitut et les six membres de la commission d'estimation.
@@ -617,10 +620,11 @@ deux adjoints experts que le président désigne parmi les membres nommés.
 
 Art. 47
 c Compétence matérielle
-1 Sous réserve d'appel [Teneur du 17. 9. 1992] au Tribunal administratif, la commission d'estimation statue
+1 Sous réserve d'appel [Teneur du 17. 9. 1992] au Tribunal administratif, la commission d’estimation en
 
-sur tous les litiges d'expropriation formelle et matérielle, à l'exception de ceux qui sont expressément
-dévolus à une autre instance ou qui sont de droit civil.
+matière d’expropriation [Teneur du 28. 3. 2006] statue sur tous les litiges d'expropriation formelle et
+matérielle, à l'exception de ceux qui sont expressément dévolus à une autre instance ou qui sont de droit
+civil.
 2 Elle statue notamment sur les litiges concernant:
 
 a
@@ -660,6 +664,22 @@ i
 les objets que les parties ont convenu de lui soumettre dans la mesure où la législation prévoit
 cette possibilité. [Teneur du 17. 9. 1992]
 
+3 La commission d’estimation en matière d’expropriation traite en outre [Introduit le 28. 3. 2006]
+
+a
+
+des demandes en compensation des charges contre des propriétaires fonciers qui bénéficient
+d’un avantage particulier au sens de l’article 31 de la loi du 9 juin 1985 sur les constructions (LC)
+[RSB 721.0] ;
+
+b
+
+des remaniements au sens de l’article 122 LC;
+
+c
+
+des libérations de servitudes au sens de l’article 126 LC.
+
 Art. 48
 d Droits contestés et accord sur la compétence de la commission d'estimation
 1 Si l'existence du droit pour lequel on réclame une indemnité est contestée, la procédure est suspendue
@@ -671,6 +691,7 @@ d'inobservation du délai l'existence du droit sera reconnue. A la demande d'une
 
 déclaration expresse des parties. Dans ce cas, la décision est aussi susceptible d'appel [Teneur du 17. 9.
 1992] au Tribunal administratif.
+
 Art. 49
 e Compétence territoriale
 1 En règle générale, est compétente la commission d'estimation de l'arrondissement où est situé l'objet de
@@ -682,7 +703,6 @@ Tribunal administratif compétente [Teneur du 17. 9. 1992] peut exceptionnelleme
 commission d'estimation la compétence de statuer sur des expropriations en dehors de son
 arrondissement, pour obtenir une estimation uniforme ou éviter des frais.
 Art. 50
-
 3. Procédure devant la commission d'estimation
 a Introduction
 1 La procédure est introduite sans tentative préalable de conciliation par le dépôt d'une requête écrite au
@@ -734,6 +754,7 @@ l'indemnité.
 3 ... [Abrogé le 10. 4. 2008]
 
 E. Exécution de l'expropriation
+
 Art. 55
 1. Paiement de l'indemnité [Titre marginal selon teneur du 14. 3. 1995]
 1 Les indemnités et les paiements en acomptes pour l'expropriation d'un bien-fonds, d'une partie de bien-
@@ -747,7 +768,6 @@ aux locataires et fermiers seront versées directement aux ayants droit.
 3 Le Grand Conseil règle par voie de décret les détails concernant l'administration des indemnités et des
 
 paiements en acomptes déposés dans les bureaux du registre foncier ainsi que les intérêts qui leur sont
-
 appliqués. [Introduit le 14. 3. 1995]
 Art. 56
 2. Inscription au registre foncier et contrat d'expropriation
@@ -767,37 +787,39 @@ l'expropriant justifie d'un intérêt à l'inscription anticipée et que des sû
 le règlement de l'indemnité. [Teneur du 17. 9. 1992]
 Art. 57
 3. Répartition
-1 Le conservateur du registre foncier ne peut remettre au propriétaire les indemnités, les indemnités de
+1 Le bureau [Teneur du 28. 3. 2006] du registre foncier ne peut remettre au propriétaire les indemnités, les
 
-moins-value ou les acomptes qui lui ont été versés pour le bien-fonds ou les parties de bien-fonds
-expropriés qu'avec le consentement d'éventuels bénéficiaires de droits réels restreints et de droits
+indemnités de moins-value ou les acomptes qui lui ont été versés pour le bien-fonds ou les parties de bienfonds expropriés qu'avec le consentement d'éventuels bénéficiaires de droits réels restreints et de droits
 personnels annotés.
 2 L'indemnité due aux ayants droit pour les servitudes expropriées ne peut être payée qu'avec le
 
 consentement d'éventuels titulaires de droits hypothécaires et de charges foncières du fonds dominant.
 Art. 58
 4. Procédure de répartition
-1 Si, malgré la collaboration du conservateur du registre foncier, les intéressés ne peuvent pas s'entendre
+1 Si, malgré la collaboration du bureau [Teneur du 28. 3. 2006] du registre foncier, les intéressés ne
 
-au sujet du paiement de l'indemnité, ce fonctionnaire prépare un plan de répartition en tenant compte des
-inscriptions au registre foncier, des titres de la procédure d'expropriation, et en appliquant par analogie la
-législation sur la réalisation forcée des immeubles.
+peuvent pas s'entendre au sujet du paiement de l'indemnité, ce fonctionnaire [comprendre: ce bureau]
+prépare un plan de répartition en tenant compte des inscriptions au registre foncier, des titres de la
+procédure d'expropriation, et en appliquant par analogie la législation sur la réalisation forcée des
+immeubles.
 2 Les ayants droit sont invités à prendre connaissance du plan de répartition sous avis d'un délai de 30
 
 jours pour déposer une opposition motivée.
-3 Le conservateur du registre foncier tente de liquider les oppositions reçues et procède aux paiements
+3 Le bureau [Teneur du 28. 3. 2006] du registre foncier tente de liquider les oppositions reçues et procède
 
-dans la mesure où le plan de répartition est entré en vigueur.
-4 Pour les oppositions non liquidées, le conservateur du registre foncier impartit un délai pour faire valoir
+aux paiements dans la mesure où le plan de répartition est entré en vigueur.
+4 Pour les oppositions non liquidées, le bureau [Teneur du 28. 3. 2006] r du registre foncier impartit un délai
 
-la prétention en justice; si l'action n'est pas introduite dans le délai fixé, le paiement s'effectuera selon les
-normes du plan de répartition.
-5 Les intéressés peuvent saisir la commission d'estimation des litiges concernant la répartition de
+pour faire valoir la prétention en justice; si l'action n'est pas introduite dans le délai fixé, le paiement
+s'effectuera selon les normes du plan de répartition.
+5 Les intéressés peuvent saisir la commission d’estimation en matière d’expropriation [Teneur du 28. 3.
 
-l'indemnité d'expropriation.
+2006] des litiges concernant la répartition de l'indemnité d'expropriation.
+
 Chapitre IV: Dispositions transitoires et application de la loi
 Art. 59 [Teneur du 24. 3. 1994]
 1. Dispositions d'exécution
+
 1 Le Grand Conseil fixe les émoluments pour les opérations des commissions d'estimation ainsi que les
 
 indemnités en faveur de leurs présidents, membres et secrétaires dans un décret.
@@ -809,7 +831,6 @@ Les articles 27, 34 et 37 de la loi du 26 janvier 1958 sur la réglementation de
 actuellement L du 9. 6. 1985 sur les constructions; RSB 721.0] reçoivent la teneur suivante:
 
 Art. 61
-
 3. Droit abrogé
 Par son entrée en vigueur, la présente loi abroge toutes dispositions contraires, notamment la loi du 3
 septembre 1868 sur l'expropriation et la restriction des droits de propriété immobilière.
@@ -852,6 +873,11 @@ ROB 03–48; en vigueur dès le 1. 8. 2003
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
+
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
