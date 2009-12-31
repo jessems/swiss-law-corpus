@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170800/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/170801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -30,84 +30,72 @@ Principe
 1 La police organise et gère les dossiers et fichiers en rapport avec l’exécution des tâches lui incombant aux termes de l’article 3 de la loi sur la police, du 26 octobre 1957.
 Données personnelles
 
-2 Les dossiers et fichiers de police peuvent comporter des données personnelles, pour autant que celles-ci soient nécessaires à l’exécution desdites tâches, en particulier en matière de
-répression des infractions ou de prévention des crimes et délits.
-3 Les données personnelles ne peuvent être collectées par la police que par des procédures licites et conformes à la loi.
-4 Des données personnelles révélant les opinions politiques, les convictions religieuses ou d’autres convictions, ainsi que celles relatives à la santé ou à la vie sexuelle ne peuvent être
-collectées ou enregistrées que si elles sont nécessaires à la prévention ou à la répression d’un crime ou d’un délit.
-5 La police rectifie ou détruit les données personnelles lorsqu’elles sont inexactes ou inadéquates.
-Données traitées par ordinateur
-
-6 L’article 2 de la loi sur les informations traitées automatiquement par ordinateur, du 17 décembre 1981, est applicable au raccordement ou à la création par la police de banques de
-données, de systèmes d’informations et de fichiers traités automatiquement par ordinateur.
+2 Les dossiers et fichiers de police peuvent comporter des données personnelles en conformité avec la loi sur l’information du public, l’accès aux documents et la protection des
+données personnelles, du 5 octobre 2001.(14)
+3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions
+l’imposent. (14)
+4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service des dossiers fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements,
+indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
 Art. 1A (2) Secret
-1 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des
+Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des
 autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
-2 Les renseignements communiqués aux autorités ne doivent être utilisés qu’à l’accomplissement de leurs tâches.
-3 Les données doivent être protégées contre tout traitement non autorisé, par des mesures d’organisation et des mesures techniques appropriées.
-Art. 1B (2) Durée de conservation des données
-Les données personnelles ne doivent être conservées que pour le temps nécessaire à l’accomplissement par la police de ses tâches.
+Art. 1B (14)
 Art. 2 Consultation des dossiers
-1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la sûreté, au
-conseiller d’Etat chargé du département des institutions,(9) au secrétaire général et aux secrétaires adjoints de ce département.
+1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire,
+au conseiller d’Etat chargé du département des institutions, au secrétaire général et aux secrétaires adjoints de ce département. (14)
 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d’instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des
-enfants, ainsi qu’au président de la Chambre d’accusation dans le cas prévu à l’article 1, alinéa 4.(4)
+enfants, ainsi que, dans le cas visé à l’article 3C, au président de la Chambre d’accusation.(14)
 3 Le département des institutions, (9) sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi
 que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit un dossier en communication est tenu de signer un récépissé, qui tient lieu
 de fiche de contrôle.
 2 Aucun dossier ne quitte les locaux de la sûreté sans avoir été inventorié.
-Art. 3A (2) Droit d’accès
-Droit aux renseignements, rectification et radiation des données inexactes
-
-1 Toute personne a le droit d’être renseignée sur les données personnelles la concernant qui sont contenues dans les dossiers et fichiers de police et en requérir la rectification ou la
-radiation lorsque celles-ci sont inexactes. Le droit d’être renseigné sur les données personnelles s’étend à l’usage qui en est fait.
-2 La preuve de l’exactitude d’une donnée doit être apportée par la police. Si ni l’exactitude ni l’inexactitude ne peut être prouvée, mention en est faite dans le dossier.
-3 Nul ne peut renoncer d’avance au droit d’accès.
-Procédure pénale
-
-4 Si la personne qui demande des renseignements fait l’objet d’une enquête préliminaire ou d’une procédure pénale ordonnée par le procureur général ou par l’autorité compétente d’un
-autre canton ou de la Confédération, son droit est régi par les règles de procédure pénale qui lui sont applicables.
-Limites et restrictions au droit d’accès
-
-5 Si aucune enquête ou procédure pénale, au sens de l’alinéa 4, n’est pendante, le droit d’obtenir des renseignements peut être limité, suspendu ou refusé si un intérêt public
-prépondérant, en particulier l’exécution de la peine ou la prévention efficace des crimes et délits par la police l’exigent. Il en va de même si la communication des renseignements est
-contraire à des intérêts prépondérants et légitimes de tiers.
-Données personnelles transmises par les autorités d’autres cantons ou de la Confédération
-
-6 Si les données personnelles ont été communiquées à la police par des autorités de poursuite ou des organes de police d’autres cantons ou par la Confédération, la police peut
-transmettre la requête pour décision à ces autorités ou organes.
-Art. 3B (2) Droit d’accès – Procédure
-1 La demande de renseignements, de rectification ou de radiation est formulée par le requérant en personne ou par son avocat, et adressée par écrit au chef de la police. Celui-ci peut
-demander au requérant qu’il justifie de son identité par la production d’une pièce de légitimation officielle.
-2 Le chef de la police communique par écrit sa décision aux personnes qui ont demandé des renseignements, une rectification ou la radiation des données. La décision de refus est
-motivée et indique les voies de droit.
-3 Si une donnée personnelle est rectifiée ou détruite, le chef de la police doit en avertir immédiatement toute autorité ou organe, au sens des articles 2, alinéa 2, 4 et 6, à qui la donnée
-a été communiquée par ses services.
-Art. 3C (2) Recours
+Art. 3A (14) Droits de la personne concernée
+1 A l’égard des données personnelles la concernant qui sont contenues dans les dossiers et fichiers de police, toute personne a le droit d’accès et les autres prétentions prévus par la
+loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
+2 Les droits et prétentions visés à l’alinéa 1 peuvent être limités, suspendus ou refusés si un intérêt prépondérant public ou privé l’exige, en particulier l’exécution d’une peine, la
+prévention efficace des crimes et délits ou la sauvegarde d’intérêts légitimes de tiers.
+3 Lorsque le requérant entend exercer des droits ou prétentions visés à l’alinéa 1 à l’égard de données personnelles communiquées à la police par des autorités de poursuite ou des
+organes de police d’autres cantons ou par la Confédération, le chef de la police peut transmettre sa requête pour décision à ces autorités ou organes.
+Art. 3B (14) Procédure
+1 La requête d’accès ou d’exercice des autres prétentions de la personne concernée doit être formulée par le requérant en personne ou par son avocat, et être adressée par écrit au
+chef de la police.
+2 Le chef de la police peut consulter le préposé cantonal à la protection des données et à la transparence.
+3 Il statue sur la requête par voie de décision, qu’il notifie au requérant ou le cas échéant à son avocat.
+4 S’il fait droit à une requête autre qu’une demande d’accès, le chef de la police communique sa décision, une fois devenue définitive, aux autorités et organes auxquels les données
+considérées avaient le cas échéant été communiquées par ses services en application de l’article 2, alinéa 2, ainsi que des articles 4 et 6, à moins que le requérant n’y ait manifestement
+aucun intérêt légitime.
+Art. 3C (14) Recours
 1 Les décisions prises par le chef de la police en application des articles 3A et 3B peuvent être déférées dans les 30 jours dès leur notification au président de la Chambre d’accusation.
-2 Lorsque la décision attaquée limite, suspend ou refuse la communication de données personnelles en application de l’article 3A, alinéa 5, seul le président de la Chambre
-d’accusation est autorisé à consulter le dossier de police ou le fichier de renseignements de l’intéressé.
-3 Le président de la Chambre d’accusation saisi d’un recours peut ordonner d’office ou sur requête l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être affectés
+2 Le président de la Chambre d’accusation saisi d’un recours peut ordonner d’office ou sur requête l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être affectés
 par la communication des renseignements contenus dans les dossiers et fichiers de la police.
-4 La procédure se déroule à huis clos. Aucun recours n’est ouvert contre la décision du président de la Chambre d’accusation.
+3 Il doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.
+4 Dans la mesure où la décision attaquée est fondée sur l’article 3A, alinéa 2, seuls le président de la Chambre d’accusation et le préposé cantonal à la protection des données et à la
+transparence sont autorisés à consulter le dossier de police ou le fichier de renseignements de l’intéressé. Il leur appartient de prendre les mesures nécessaires au maintien de la
+confidentialité des données auxquelles ils ont ainsi accès.
+5 La procédure se déroule à huis clos. Elle est gratuite, sauf en cas d’emploi abusif de procédure ou de procédé téméraire.
+6 Les décisions du président de la Chambre d’accusation sont sujettes à recours conformément aux articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941,
+et à la loi sur la procédure administrative, du 12 septembre 1985. Il appartient au Tribunal administratif de prendre les mesures nécessaires au maintien de la confidentialité des
+données auxquelles il a ainsi accès.
 
 Chapitre II Communication des renseignements
 Art. 4 Communication des renseignements
 1 Le service des dossiers est autorisé à renseigner par écrit les administrations suivantes :
-a) le secrétariat général du Grand Conseil pour les recours en grâce au Grand Conseil; (13)
-b) le service chargé des naturalisations;
-c) la direction de l’office cantonal de la population; (5)
-d) la direction de l’office cantonal des automobiles et de la navigation (14);
-
-e) l'office pénitentiaire; (10)
-f) le service des affaires militaires cantonal (10) en exécution des prescriptions légales fédérales;
-g) le service de l’Etat chargé des enquêtes pour les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
-h) les communes genevoises pour les naturalisations;
-i) le service de protection des mineurs et des tutelles d’adultes (12) en vue de l’application du code civil.
+a) le secrétariat général du Grand Conseil pour les recours en grâce;
+b) le service des passeports et de la nationalité lors de perte de passeport;
+c) le service chargé des naturalisations;
+d) la direction de l’office cantonal de la population;
+e) la direction de l’office cantonal des automobiles et de la navigation;
+f) l’office pénitentiaire;
+g) le service des affaires militaires cantonal en exécution des prescriptions légales fédérales;
+h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
+institutions publiques;
+i) les communes genevoises pour les naturalisations;
+j) le service de protection des mineurs et le service des tutelles d’adultes en vue de l’application du code civil. (14)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
+
 Art. 5 Demande de renseignements
 1 Seul un fonctionnaire désigné nommément ou son remplaçant peut obtenir des renseignements comme il est dit à l’article 4. Ce fonctionnaire et son remplaçant doivent avoir été
 agréés préalablement par le chef de la police.
@@ -163,7 +151,7 @@ Art. 15 Autorité compétente
 Le certificat de bonne vie et mœurs et l’attestation prévue à l’article 14 sont délivrés par un officier de police.
 Art. 16(7)
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 17(8) Secret de fonction
 Toute personne ayant accès à des dossiers de police ou à des renseignements de police est tenue de prendre les mesures nécessaires pour éviter toute indiscrétion ou divulgation et
 doit veiller notamment à ce qu’aucun tiers n’ait accès à ces dossiers ou n’ait connaissance de ces renseignements.
@@ -206,7 +194,7 @@ Entrée en vigueur
 17.11.2006
 20.02.2007
 26.06.2008
-11.11.2008
+09.10.2008
 
 11.02.1989
 25.01.1992
@@ -219,6 +207,10 @@ Entrée en vigueur
 27.01.2007
 20.02.2007
 02.09.2008
+01.01.2010
+
+11.11.2008
+
 11.11.2008
 
 Modifications :
@@ -237,4 +229,6 @@ n.t. : 1
 11. n.t. : 10/1a phr.1, 11/1, 14/1; a. : 12, 14/3
 12. n.t. : rectification selon 7C/1, B 2 05 (4/1i)
 13. n.t. : 4/1a
-14. n.t. : rectification selon 7C/1, B 2 05 (4/1d)
+14. n.t. : 1/2, 1/3, 1/4, 2/1, 2/2, 3A, 3B, 3C, 4/1;
+a. : 1/5, 1/6, 1A/2, 1A/3, 1B
+15. n.t. : rectification selon 7C/1, B 2 05 (4/1d)
