@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118549/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -92,10 +92,9 @@ Bleienbach
 
 Bleienbach
 
-Langenthal
+Langenthal [Fassung vom 13. 10. 2009]
 
 Langenthal
-Untersteckholz
 
 Lotzwil [Fassung vom 8. 8. 2006]
 
@@ -326,84 +325,16 @@ Zollikofen
 
 4. Amtsbezirk Biel
 Stadt Biel und Einwohnergemeinde Evilard; Gesamtkirchgemeinde Biel, umfassend die Kirchgemeinden:
-a Kirchgemeinde Biel-Stadt
-Diese umfasst die deutschsprachigen Konfessionsangehörigen in jenem Teil der Einwohnergemeinde Biel,
-dessen westliche Grenze von der Einwohnergemeindegrenze gebildet wird (Vingelzberg–See–Zihl–
-Aarbergstrasse–Madretsch-Schüss). Am Ort, an welchem die Einwohnergemeindegrenze die MadretschSchüss verlässt, folgt die Kirchgemeindegrenze der Madretsch-Schüss weiter bis zur Wasserteilung
-(Stelle, an der sich die Schüss in drei Arme aufteilt). Von dort verläuft die Kirchgemeindegrenze in östlicher
-Richtung weiter in der Schüss (Mühleinsel inbegriffen) bis zur Mühlestrasse. Die Kirchgemeindegrenze
-zieht sich dann in nordwestlicher Richtung weiter, wobei sie in der Strassenmitte folgender Strassenzüge
-verläuft: Mühlestrasse–Grünweg–Bözingenstrasse–Redernweg–Hermann-Lienhard-Strasse bis zur
-Einmündung in die Reuchenettestrasse. Von hier aus zieht sich die Grenze in nördlicher Richtung
-zwischen den Liegenschaften Reuchenette-Strasse Nrn. 65 und 67 hinauf bis zur Bahnlinie. Dann verläuft
-
-die Grenze in nordöstlicher Richtung der Bahnlinie entlang (exklusiv des zur Kirchgemeinde Biel-Bözingen
-gehörenden und nördlich der Bahnlinie gelegenen Grundstückes Reuchenettestrasse Nr. 119) bis zum
-Punkt, wo die Bahnlinie die Schüss überquert. Von dort folgt die Kirchgemeindegrenze der Schüss in
-nördlicher Richtung bis zur Grenze der Einwohnergemeinde Biel. Ab dort folgt sie der Amtsbezirksgrenze
-nach Westen und schliesst damit auch die Einwohnergemeinde Evilard mit ein.
-b Kirchgemeinde Biel-Madretsch
-Sie umfasst von der Einwohnergemeinde Biel jenen Teil, dessen nördliche Grenze die Madretsch-Schüss
-bildet, beginnend mit der Liegenschaft Aebistrasse 37 und endend mit der Liegenschaft Schwanengasse
-53 (beide Liegenschaften eingeschlossen). Grenze identisch mit Kirchgemeinde Biel-Stadt. Die östliche
-Grenze (zwischen den Kirchgemeinden Mett und Madretsch) verläuft in südöstlicher Richtung in gerader
-Linie durch das Areal des Rangierbahnhofes von der Madretsch-Schüss über den Bahndamm (SBB-Linie
-Biel–Solothurn) zur Mettstrasse bis und mit den Liegenschaften Nrn. 43 und 34. Von dort verläuft die
-Grenze weiter durch den Marie-Louise-Bloesch-Weg zum Schulhaus Linde (zur Kirchgemeinde Madretsch
-gehörend) dann in östlicher Richtung durch den Chräjenberg bis zum Molassenweg und weiter südlich
-durch Molassenweg bis zur Grenze der Einwohnergemeinde Brügg. Die südliche Grenze der
-Kirchgemeinde verläuft der Einwohnergemeindegrenze Brügg entlang, vom Fröschenloch durch den
-Brüggwald, südlich des städtischen Friedhofes, durch die Aegertenstrasse, die Bernstrasse, den
-Heideweg bis zur Zihl. Die westliche Grenze der Kirchgemeinde verläuft der Einwohnergemeindegrenze
-Nidau entlang, gebildet durch die Zihl, den Erlenweg, die Bernstrasse, die Aegertenstrasse, den
-Ganguilletweg, die Grenzstrasse (zu Nidau gehörend) und die Moserstrasse bis zur Aebistrasse Nr. 37.
-Zur Kirchgemeinde gehören die Liegenschaften mit folgenden geraden und ungeraden Nummern:
-Erlenweg 1 a und 8, Ganguilletweg 2 und 7, Aegertenstrasse 1 und 2, Moserstrasse 1 und 8. Die
-Liegenschaften Moserstrasse 2 und 4 gehören zu Nidau.
-c Kirchgemeinde Biel-Mett
-Diese umfasst von der Einwohnergemeinde Biel jenen Teil, der innerhalb folgender Grenzlinien verläuft:
-Im Norden von den Teilschleusen bei den SBB-Werkstätten dem Schüsslauf entlang aufwärts zum
-nördlichen Stück des Eidochsweges südlich der Liegenschaft Bürenstrasse 66, dann durch den
-Eidochsweg, Kirchenfeldweg, ostwärts, Länggasse nordwärts, Feldweg südlich der Kunsteisbahn, ostwärts
-durch die Mitte des Bözingenmooses (projektierte Grenchenstrasse), südlich durch den Allmendweg zum
-Bahntrasse und östlich entlang der SBB-Linie Biel–Solothurn bis Einwohnergemeindegrenze Pieterlen. Im
-Osten entlang der Einwohnergemeindegrenze Safnern. Im Süden durch den Büttenbergwald längs der
-Einwohnergemeindegrenzen Safnern, Orpund und Brügg, über die Krete des Chräjenbergwaldes zum
-Seilerweg, von diesem durch den Marie-Louise-Bloesch-Weg zur Mettstrasse, über das Gelände des
-Güterbahnhofes in gerader Linie zum Fussgängersteg am Knie der Madretsch-Schüss, 150 m unterhalb
-der Teilschleusen. Im Westen der Madretsch-Schüss entlang aufwärts zu den Teilschleusen.
-d Kirchgemeinde Biel-Bözingen
-Die Kirchgemeinde Biel-Bözingen umfasst einen Teil des Gebietes der Einwohnergemeinde Biel mit
-folgender Begrenzung: Im Osten vom Schnittpunkt der Amtsgrenze Biel/Courtelary, bzw. Gemeindegrenze
-Biel/Vauffelin, mit der Grenze zwischen den Einwohnergemeinden Biel und Pieterlen in südlicher Richtung
-längs dieser Gemeindegrenze bis zum Schnitt mit der nördlichen Grenze der Bahnparzelle der SBB, Linie
-Biel–Solothurn. Im Süden: Von diesem Punkt aus in westlicher Richtung längs der nördlichen Grenze der
-vorgenannten Bahnparzelle bis zur Wegparzelle Grundbuchblatt Nr. 4162 (Längfeldweg) in nördlicher
-Richtung in der Mitte dieser Wegparzelle (Allmendweg auf etwa 70 m) bis zur Wegparzelle Grundbuchblatt
-Nr. 59 (projektierte Grenchenstrasse bis Renferstrasse) in westlicher Richtung in der Mitte dieser
-Wegparzelle bis zur Grenze zwischen den Grundstücken Grundbuchblatt Nrn. 4214 und 4215, sodann
-längs dieser Grenze und ihrer Fortsetzung als der Grenze zwischen den ehemaligen politischen
-Gemeinden Bözingen und Mett (Länggasse–Kirchenfeldweg bis Bürenstrasse und weiter westwärts durch
-den Eidochsweg) bis in die Mitte der Schüss und in der Mitte dieses Flusses flussabwärts bis zur
-Mühlestrasse. Im Westen: Von der Schüss aus in nördlicher Richtung in der Mitte der nachgenannten
-Strassen- und Wegparzellen Grundbuchblatt Nr. 4112 (Mühlestrasse), Grundbuchblatt Nr. 4056
-(Grünweg), Grundbuchblatt Nr. 3648 (Bözingenstrasse), Grundbuchblatt Nr. 4055 (Redernweg),
-Grundbuchblatt Nr. 969 (Hermann-Lienhard-Strasse), Grundbuchblatt Nr. 968 (Reuchenettestrasse) bis zu
-der von dieser Strasse abzweigenden Grenze zwischen den Grundstücken Grundbuchblätter Nrn. 3979
-(Haus Reuchenettestrasse 65) einerseits und 3981 (Haus Reuchenettestrasse 67) und 3980 anderseits;
-längs dieser Grenze und ihrer Verlängerung über die Parzelle der SBB (Linie Biel–La Chaux-de-Fonds) bis
-zum Schnitt mit der nördlichen Grenze dieser Bahnparzelle, sodann dieser in östlicher Richtung folgend
-bis zur Schüss, von da längs der Grenze des Burgerwaldes Biel Grundbuchblätter Nrn. 5560, 5559 und
-6745 bis zum Aufstoss auf die Amtsgrenze Biel/Courtelary bzw. der Grenze zwischen den
-Einwohnergemeinden Biel und Vauffelin. Im Norden: Von diesem Punkt aus in östlicher Richtung längs der
-Amtsgrenze Biel/Courtelary, bzw. Einwohnergemeindegrenzen Biel/Vauffelin bis zum Aufstoss auf die
-Gemeindegrenzen Biel/Pieterlen.
+a Deutschsprachige Kirchgemeinde Biel [Fassung vom 11. 8. 2009]
+Diese umfasst die deutschsprachigen Konfessionsangehörigen der Einwohnergemeinden Biel/Bienne und
+Evilard. [Fassung vom 11. 8. 2009]
+b - d ... [Aufgehoben am 11. 8. 2009]
 e Paroisse française de Bienne [Fassung vom 14. 10. 2008]
 Diese umfasst die französischsprachigen Konfessionsangehörigen der Einwohnergemeinden Biel/Bienne
 und Evilard.
-
 f ... [Aufgehoben am 14. 10. 2008]
 g... [Aufgehoben am 14. 10. 2008]
+
 Kirchgemeinden
 
 Einwohnergemeinden
@@ -509,8 +440,8 @@ Wynigen
 Rumendingen
 Wynigen
 
-7. Amtsbezirk Courtelary [Fassung vom 16. 10
-.2007]
+7. Amtsbezirk Courtelary [Fassung vom 14. 10.
+2008]
 
 Corgémont-Cortébert
 
@@ -526,18 +457,18 @@ La Ferrière
 
 La Ferrière
 
-Orvin
-
-Orvin
-
-Péry-La Heutte
-
-La Heutte
-Péry
-
 Renan
 
-Renan BE
+Renan (BE)
+
+Rondchâtel
+
+La Heutte
+Orvin
+Péry
+Plagne
+Romont (BE)
+Vauffelin
 
 Saint-Imier
 
@@ -555,12 +486,6 @@ Tramelan
 
 Mont-Tramelan
 Tramelan
-
-Vauffelin
-
-Plagne
-Romont BE
-Vauffelin
 
 Villeret
 
@@ -601,9 +526,8 @@ Bätterkinden
 
 Grafenried-Fraubrunnen [Fassung vom 16. 4. 2003] Fraubrunnen
 Grafenried
-Jegenstorf-Urtenen
+Jegenstorf-Urtenen [Fassung vom 24. 2. 2009]
 
-Ballmoos
 Jegenstorf
 Iffwil
 Mattstetten
@@ -724,6 +648,7 @@ Unterseen
 Unterseen
 
 12. Amtsbezirk Konolfingen
+
 Biglen
 
 Arni
@@ -756,9 +681,8 @@ Rubigen
 Tägertschi
 Trimstein
 
-Oberdiessbach [Fassung vom 26. 11. 2003]]
+Oberdiessbach [Fassung vom 5. 8. 2008]
 
-Aeschlen b. Oberdiessbach
 Bleiken bei Oberdiessbach
 Brenzikofen
 Freimettigen
@@ -892,7 +816,7 @@ Nods
 
 Nods
 
-16. Amtsbezirk Nidau
+16. Amtsbezirk Nidau [Fassung vom 11. 8. 2009]
 Bürglen
 
 Aegerten
@@ -909,16 +833,17 @@ Orpund
 Safnern
 Scheuren
 
-Ligerz
-
-Ligerz
-
 Nidau
 
 Bellmund
 Ipsach
 Nidau
 Port
+
+Pilgerweg Bielersee
+
+Ligerz
+Twann-Tüscherz
 
 Sutz
 
@@ -931,13 +856,6 @@ Hagneck
 Hermrigen
 Mörigen
 Täuffelen
-
-Twann, Tüscherz-Alfermée [Fassung vom 16. 4.
-
-Tüscherz-Alfermée
-Twann
-
-2003]
 
 Walperswil-Bühl [Fassung vom 16. 4. 2003]
 
@@ -1143,9 +1061,6 @@ Trubschachen
 Trubschachen
 Die Kirchgemeinde Trubschachen umfasst ferner
 von der Einwohnergemeinde Trub:
-
-24. Amtsbezirk Thun
-
 –
 
 das Gebiet links der Ilfis
@@ -1156,6 +1071,7 @@ rechts der Ilfis das Gebiet HämelbachRisisegg, entsprechend der von den
 Kirchgemeinden Trub und Trubschachen
 im Jahre 1929 festgelegten Grenze.
 
+24. Amtsbezirk Thun
 Amsoldingen
 
 Amsoldingen
@@ -1239,7 +1155,6 @@ Steffisburg, Homberg und Heiligenschwendi.
 e Paroisse française de Thoune [Fassung vom 16. 4. 2003]
 Diese umfasst alle Konfessionsangehörigen französischer Sprache der Amtsbezirke Thun, Burgdorf,
 Frutigen, Interlaken, Oberhasli, Nieder- und Obersimmental, Saanen, Signau und Trachselwald.
-
 Kirchgemeinde
 
 Einwohnergemeinde
@@ -1339,12 +1254,12 @@ Wangenried
 
 Art. 2
 Gesamtkirchgemeinden
-
 Im Sinne von Artikel 12 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]
 bestehen in Bern, Biel und Thun evangelisch-reformierte Gesamtkirchgemeinden, die in Artikel 1 näher
 umschrieben werden.
 Art. 3
 Namen der Kirchgemeinden
+
 1 Jede Kirchgemeinde hat den Namen zu führen, mit dem sie im vorliegenden Erlass bezeichnet ist.
 2 Amtliche Drucksachen mit nicht übereinstimmenden Kirchgemeindenamen sind entsprechend
 
@@ -1397,16 +1312,28 @@ BAG 00–3, in Kraft am 1. 1. 2000
 BAG 03–91, in Kraft am 1. 1. 2004
 26.11.2003 GRB
 BAG 03–116, in Kraft am 1. 1. 2004
-
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
 16.10.2007 GRB
 BAG 07–138, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
+
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
+BAG 08–104, in Kraft am 1. 1. 2010
+5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
 14.10.2008 GRB
+BAG 08–111, in Kraft am 1. 1. 2010
+14.10.2008 GRB
 BAG 08–112, in Kraft am 1. 1. 2009
+24.2.2009 GRB
+BAG 09–27, in Kraft am 1. 1. 2010
+11.8.2009 GRB
+BAG 09–80, in Kraft am 1. 1. 2010
+11.8.2009 GRB
+BAG 09–82, in Kraft am 1. 1. 2010
+13.10.2009 GRB
+BAG 09–107, in Kraft am 1. 1. 2010
