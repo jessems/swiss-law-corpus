@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20070501-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 641.71
 
 (CO2-Gesetz)
-vom 8. Oktober 1999 (Stand am 1. Mai 2007)
+vom 8. Oktober 1999 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 und 89 der Bundesverfassung1,
@@ -201,7 +201,7 @@ mehr als 1 Prozent ihres Bruttoproduktionswertes beträgt.
 
 SR 641.61
 Fassung gemäss Anhang Ziff. 10 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 SR 631.0
 SR 641.61
 
@@ -269,9 +269,46 @@ Verwendung des Abgabeertrags
 
 Abgabeertrag gelten die gesamten Einnahmen aus der CO2-Abgabe einschliesslich Zinsen nach Abzug aller Vollzugskosten.
 
-2 Der Abgabeertrag von Bevölkerung und Wirtschaft wird nach Massgabe der von
+1bis Ein Drittel des Abgabeertrags, höchstens aber 200 Millionen Franken pro Jahr,
+wird für Massnahmen zur Verminderung der CO2-Emissionen bei Gebäuden verwendet. In diesem Rahmen gewährt der Bund den Kantonen globale Finanzhilfen
+an:
 
-ihnen entrichteten Abgaben aufgeteilt.
+a.
+
+die energetische Sanierung bestehender Wohn- und Dienstleistungsgebäude;
+
+b.
+
+die Förderung der erneuerbaren Energien, der Abwärmenutzung und der Gebäudetechnik im Umfang von höchstens einem Drittel des zweckgebundenen Abgabeertrages pro Jahr.7
+
+1ter Die Höhe der Finanzhilfen nach Absatz 1bis richtet sich nach der Wirksamkeit
+
+der Massnahmen.8
+
+7
+
+8
+
+4
+
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+BBl 2009 1205 1225).
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+BBl 2009 1205 1225).
+
+641.71
+
+CO2-Gesetz
+
+1quater Die Ausrichtung der Finanzhilfen an die Kantone ist auf 10 Jahre ab Inkrafttreten der Änderung vom 12. Juni 2009 dieses Gesetzes befristet. 5 Jahre nach dem
+Inkrafttreten erstellt der Bundesrat zuhanden des Parlaments einen Bericht zur
+Wirksamkeit der Finanzhilfen.9
+2 Der übrige Abgabeertrag wird nach Massgabe der von Bevölkerung und Wirtschaft
+
+entrichteten Abgaben aufgeteilt.10
+2bis Der voraussichtliche Abgabeertrag der Jahre 2009 und 2010 wird im Jahr 2010
+
+verteilt.11
 3 Der Anteil der Bevölkerung wird gleichmässig an alle natürlichen Personen ver-
 
 teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kantone,
@@ -279,19 +316,9 @@ teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kanton
 mit der Verteilung beauftragen.
 4 Der Anteil der Wirtschaft wird an die Arbeitgeber und Arbeitgeberinnen entspre-
 
-chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 AHVG7) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 des BG vom 20. Dez. 1946 über die Alters- und Hinterlassenenversicherung12) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
 5 Wer nach Artikel 9 von der CO2-Abgabe befreit ist, erhält keine Rückerstattung
 nach Absatz 4.
-
-7
-
-4
-
-SR 831.10
-
-641.71
-
-CO2-Gesetz
 
 Art. 11
 
@@ -309,7 +336,32 @@ Energieträgern gelten die Verfahrensbestimmungen der Mineralölsteuergesetzgebu
 Vollzugsaufgaben auf geeignete Organisationen übertragen.
 4 Der Rechtsmittelweg richtet sich nach Artikel 34 ff. des Mineralölsteuergesetzes
 
-vom 21. Juni 19968.
+vom 21. Juni 199613.
+
+9
+
+10
+
+11
+
+12
+13
+
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+BBl 2009 1205 1225).
+Fassung gemäss Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+BBl 2009 1205 1225).
+Eingefügt durch Art. 10 des BG vom 25. Sept. 2009 über befristete konjunkturelle
+Stabilisierungsmassnahmen in den Bereichen des Arbeitsmarkts, der Informationsund Kommunikationstechnologien sowie der Kaufkraft, in Kraft vom 1. Jan. 2010
+bis 31. Dez. 2011 (AS 2007 1411; BBl 2004 567).
+SR 831.10
+SR 641.61
+
+5
+
+641.71
+
+Steuern
 
 3. Abschnitt: Straf- und Schlussbestimmungen
 Art. 12
@@ -318,7 +370,8 @@ Abgabenhinterziehung
 
 1 Wer vorsätzlich sich oder einem anderen einen unrechtmässigen Abgabevorteil
 
-verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
+verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige
+Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
 zum Dreifachen des unrechtmässigen Vorteils bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Wer durch fahrlässiges Verhalten für sich oder einen anderen einen unrechtmäs-
@@ -347,17 +400,6 @@ in einem Antrag auf Befreiung, Vergütung oder Rückerstattung von Abgaben oder 
 Tatsachen verschweigt, über solche Tatsachen unwahre Belege vorlegt; oder
 
 d. für die Abgabeerhebung massgebende Daten und Gegenstände nicht oder unrichtig deklariert.
-
-8
-
-SR 641.61
-
-5
-
-641.71
-
-Steuern
-
 2 In schweren Fällen oder bei Rückfall kann eine Busse bis zu 30 000 Franken oder,
 
 sofern dies einen höheren Betrag ergibt, bis zum Einfachen der gefährdeten Abgabe
@@ -366,15 +408,26 @@ Art. 14
 
 Verhältnis zum Verwaltungsstrafrechtsgesetz
 
-1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
+1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197414 über das
 
-19749 verfolgt und beurteilt.
+Verwaltungsstrafrecht verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 3 Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach Absatz 1
 
 und einer durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung
 gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die
 für die schwerste Widerhandlung verwirkte Strafe verhängt und angemessen erhöht.
+
+14
+
+6
+
+SR 313.0
+
+641.71
+
+CO2-Gesetz
+
 Art. 15
 
 Vollzug
@@ -389,6 +442,15 @@ hen.
 3 Soweit die Gesamtverteidigung es erfordert, regelt der Bundesrat durch Verord-
 
 nung die Ausnahmen von Bestimmungen dieses Gesetzes.
+Art. 15bis15
+
+Ausrichtung des zweckgebundenen Abgabeertrages
+
+1 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buch-
+
+stabe a erfolgt durch eine Programmvereinbarung mit den Kantonen, die eine harmonisierte Umsetzung gewährleisten.
+2 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buchstabe b erfolgt gemäss Artikel 15 des Energiegesetzes vom 26. Juni 199816.
+
 Art. 16
 
 Übergangsbestimmung
@@ -401,12 +463,22 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2000 10
+Datum des Inkrafttretens: 1. Mai 200017
 
-9
-10
+15
 
-6
+16
+17
 
-SR 313.0
-BRB vom 5. April 2000 (AS 2000 985).
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+BBl 2009 1205 1225).
+SR 730.0
+BRB vom 5. April 2000
+
+7
+
+641.71
+
+8
+
+Steuern

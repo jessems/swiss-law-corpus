@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO<sub>2</sub> (Loi sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20070501-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.71
 
 (Loi sur le CO2)
-du 8 octobre 1999 (Etat le 1er mai 2007)
+du 8 octobre 1999 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74 et 89 de la Constitution1,
@@ -42,9 +42,7 @@ Objectifs
 
 fossiles doivent être dans l’ensemble réduites de 10 % par rapport à 1990. La
 moyenne des années 2008 à 2012 est déterminante.
-
 2 Les émissions dues à l’utilisation énergétique des combustibles fossiles doivent
-
 être dans l’ensemble réduites de 15 % et les émissions dues à l’utilisation énergétique des carburants fossiles (sans le kérosène utilisé pour les vols internationaux), de
 8 %.
 3 Le Conseil fédéral s’emploie à limiter les émissions dues au kérosène utilisé pour
@@ -56,9 +54,7 @@ mercialisés en Suisse à des fins d’utilisation énergétique.
 5 D’entente avec les milieux concernés, le Conseil fédéral peut fixer des objectifs
 
 particuliers pour des secteurs économiques déterminés.
-6 Le Conseil fédéral soumet en temps voulu à l’Assemblée fédérale des propositions
 
-quant aux objectifs postérieurs à l’an 2010. Il consulte au préalable les milieux intéressés.
 RO 2000 979
 1
 RS 101
@@ -71,10 +67,13 @@ FF 1997 III 395
 
 Impôts
 
+6 Le Conseil fédéral soumet en temps voulu à l’Assemblée fédérale des propositions
+
+quant aux objectifs postérieurs à l’an 2010. Il consulte au préalable les milieux intéressés.
 7 Lors du calcul des émissions au sens de la présente loi, le Conseil fédéral peut tenir
+
 compte de manière appropriée des réductions d’émissions opérées à l’étranger et
 financées par la Confédération ou par des entreprises sises en Suisse. Il fixe les exigences en tenant compte des critères reconnus sur le plan international.
-
 Art. 3
 
 Moyens
@@ -124,9 +123,14 @@ Introduction de la taxe
 
 à elles seules, d’atteindre les objectifs fixés, le Conseil fédéral introduit la taxe sur le
 CO2.
-2 Il tient compte notamment:
 
 2
+
+Réduction des émissions de CO2 – LF
+
+641.71
+
+2 Il tient compte notamment:
 
 a.
 
@@ -140,11 +144,7 @@ c.
 
 des prix des combustibles et des carburants pratiqués dans les Etats voisins;
 
-Réduction des émissions de CO2 - LF
-
 d.
-
-641.71
 
 de la capacité concurrentielle de l’économie en général et des différents secteurs économiques.
 
@@ -188,12 +188,25 @@ Exemption
 
 siles, ou dont la compétitivité au niveau international serait entravée par
 l’introduction de la taxe sur le CO2 est exempté de la taxe s’il s’engage formellement envers la Confédération à limiter ses émissions de CO2.
-2 Peuvent s’engager formellement à limiter leurs émissions:
 
 3
 4
 5
 6
+
+RS 641.61
+Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+RS 631.0
+RS 641.61
+
+3
+
+641.71
+
+Impôts
+
+2 Peuvent s’engager formellement à limiter leurs émissions:
 
 a.
 
@@ -203,22 +216,10 @@ b.
 
 les consommateurs de combustibles et de carburants fossiles qui se regroupent;
 
-RS 641.61
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
-RS 631.0
-RS 641.61
-
-3
-
-641.71
 c.
 
-Impôts
-
 les entreprises dont la consommation d’énergie est importante, lorsque la
-taxe sur le CO2 qui les frappe dépasse 1 pour cent de la valeur brute de leur
-production.
+taxe sur le CO2 qui les frappe dépasse 1 % de la valeur brute de leur production.
 
 3 L’engagement formel implique dans tous les cas au moins:
 
@@ -261,9 +262,9 @@ e.
 
 du taux de croissance prévisible de la production.
 
-5 Si les conditions d’exemption sont réunies, la taxe est remboursée. Le Conseil fé-
+5 Si les conditions d’exemption sont réunies, la taxe est remboursée. Le Conseil
 
-déral n’est pas tenu au remboursement si celui-ci entraîne des frais disproportionnés.
+fédéral n’est pas tenu au remboursement si celui-ci entraîne des frais disproportionnés.
 6 Quiconque ne respecte pas les engagements pris envers la Confédération doit payer
 
 la taxe dont il a été exempté, y compris les intérêts. L’obligation de paiement se
@@ -277,34 +278,51 @@ Utilisation du produit de la taxe
 
 y compris les intérêts, après déduction de tous les frais d’exécution.
 
-2 Le produit de la taxe est réparti entre la population et les milieux économiques en
+1bis Un tiers du produit de la taxe, mais au plus 200 millions de francs par an, est
 
-fonction du montant versé.
-3 La part revenant à la population est répartie de façon égale entre toutes les person-
+affecté au financement des mesures de réduction des émissions de CO2 dans le
+bâtiment. A cet effet, la Confédération accorde aux cantons des aides financières
+globales destinées à:
 
-nes physiques. Le Conseil fédéral règle les modalités et la procédure de répartition.
+4
+
+Réduction des émissions de CO2 – LF
+
+641.71
+
+a.
+
+assainir les bâtiments d’habitation et de services sur le plan énergétique;
+
+b.
+
+encourager les énergies renouvelables, la récupération des rejets de chaleur
+et l’amélioration des installations techniques jusqu’à concurrence d’un tiers
+de la part affectée du produit de la taxe.7
+
+1ter Le montant des aides financières mentionnées à l’al. 1bis est déterminé selon
+l’efficacité des mesures. 8
+1quater Le versement des aides financières aux cantons est limité à dix ans à compter
+de l’entrée en vigueur de la modification du 12 juin 2009 de la présente loi. Cinq ans
+après l’entrée en vigueur, le Conseil fédéral fait rapport au Parlement sur l’efficacité
+des aides financières. 9
+2 Le solde du produit de la taxe est réparti entre la population et les milieux écono-
+
+miques en fonction du montant qu’ils ont versé. 10
+2bis Le produit probable de la taxe perçu en 2009 et en 2010 est réparti en 2010.11
+3 La part revenant à la population est répartie de façon égale entre toutes les personnes physiques. Le Conseil fédéral règle les modalités et la procédure de répartition.
 Il peut charger les cantons, des corporations de droit public ou des particuliers, en
 les indemnisant en conséquence, de procéder à la répartition.
 4 La
 
 part revenant aux milieux économiques est versée aux employeurs, par
 l’intermédiaire des caisses de compensation AVS, proportionnellement au salaire
-déterminant versé aux employés (art. 5 LAVS7). Les caisses de compensation AVS
-sont indemnisées en conséquence.
+déterminant versé aux employés (art. 5 de la LF du 20 déc. 1946 sur l’assurancevieillesse et survivants12). Les caisses de compensation AVS sont indemnisées en
+conséquence.
+5 Quiconque est exempté de la taxe sur le CO2 en vertu de l’art. 9 n’est pas rem-
 
-5 Quiconque est exempté de la taxe sur le CO2 en vertu de l’art. 9 n’est pas remboursé en vertu de l’al. 4.
-
-7
-
-4
-
-RS 831.10
-
-Réduction des émissions de CO2 - LF
-
+boursé en vertu de l’al. 4.
 Art. 11
-
-641.71
 
 Procédure
 
@@ -312,6 +330,42 @@ Procédure
 
 sur le charbon. Les dispositions de la législation douanière s’appliquent à
 l’importation et à l’exportation.
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
+FF 2009 995 1015).
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
+FF 2009 995 1015).
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
+FF 2009 995 1015).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à
+encourager les économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
+(RO 2010 951; FF 2009 995 1015).
+Introduit par l’art. 10 de la LF du 25 sept. 2009 sur des mesures de stabilisation
+conjoncturelle temporaires dans les domaines du marché du travail, des technologies
+de l’information et de la communication et du pouvoir d’achat, en vigueur du
+1er janv. 2010 au 31 déc. 2011 (RO 2009 5043; FF 2009 5167).
+RS 831.10
+
+5
+
+641.71
+
+Impôts
+
 2 Les dispositions de la législation sur l’imposition des huiles minérales s’appliquent
 
 à la perception et au remboursement de la taxe sur les autres agents fossiles.
@@ -320,7 +374,7 @@ l’importation et à l’exportation.
 l’exemption de la taxe.
 4 Les voies de droit sont régies par les art. 34 ss de la loi du 21 juin 1996 sur
 
-l’imposition des huiles minérales8.
+l’imposition des huiles minérales13.
 
 Section 3
 
@@ -345,7 +399,8 @@ Mise en péril de la taxe
 
 1 A moins que l’acte ne soit réprimé par une autre disposition prévoyant une peine
 
-plus élevée, sera puni d’une amende pouvant atteindre 10 000 francs, celui qui, intentionnellement ou par négligence,
+plus élevée, sera puni d’une amende pouvant atteindre 10 000 francs, celui qui,
+intentionnellement ou par négligence,
 a.
 
 ne se sera pas, en violation de la loi, annoncé comme assujetti à la taxe;
@@ -368,22 +423,26 @@ biens déterminants pour la perception de la taxe.
 
 francs ou la valeur de la taxe mise en péril, pour autant qu’il en résulte un montant
 plus élevé, pourra être prononcée.
-8
+
+13
+
+6
 
 RS 641.61
 
-5
+Réduction des émissions de CO2 – LF
 
-641.71
 Art. 14
 
-Impôts
+641.71
 
 Relation avec la loi fédérale sur le droit pénal administratif
 
-1 Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22
+1 Les
 
-mars 1974 sur le droit pénal administratif9.
+infractions sont poursuivies et jugées conformément à la loi fédérale du
+22 mars 1974 sur le droit pénal administratif14.
+
 2 La poursuite et le jugement de ces infractions incombent à l’Administration fédé-
 
 rale des douanes.
@@ -401,26 +460,56 @@ Exécution
 d’exécution. Avant d’édicter celles-ci, il consulte les cantons et les milieux intéressés.
 2 Pour certaines tâches, il peut faire appel aux cantons et à des organisations privées.
 3 Pour autant que la défense générale l’exige, le Conseil fédéral règle par voie
-
 d’ordonnance les dérogations aux dispositions de la présente loi.
+
+Art. 15bis15
+
+Versement de la part affectée du produit de la taxe
+
+1 Les aides financières globales prévues à l’art. 10, al. 1bis, let. a, sont versées sur la
+
+base de conventions-programmes conclues avec les cantons qui garantissent une
+mise en œuvre harmonisée.
+2 Les aides financières globales prévues à l’art. 10, al. 1bis, let. b, sont versées
+
+conformément à l’art. 15 de la loi du 26 juin 1998 sur l’énergie16.
 Art. 16
 
 Disposition transitoire
 
-Sont taxés tous les agents fossiles soumis à la loi sur l’imposition des huiles minérales ou aux droits de douane après l’entrée en vigueur de la taxe sur le CO2.
+Sont taxés tous les agents fossiles soumis à la loi du 21 juin 1996 sur l’imposition
+des huiles minérales17 ou aux droits de douane après l’entrée en vigueur de la taxe
+sur le CO2.
+
+14
+15
+
+16
+17
+
+RS 313.0
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
+FF 2009 995 1015).
+RS 730.0
+RS 641.61
+
+7
+
+641.71
 Art. 17
+
+Impôts
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 200010
+Date de l’entrée en vigueur: 1er mai 200018
 
-9
-10
+18
 
-6
+8
 
-RS 313.0
-ACF du 5 avril 2000 (RO 2000 985)
+ACF du 5 avril 2000
