@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129946/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -15,17 +15,19 @@ format: "pdf"
 Ordonnance
 sur les feuilles officielles d'avis des districts (OFOA)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 19 de la loi du 18 janvier 1993 sur les publications officielles [RSB 103.1] (LPO),
+vu l'article 19 de la loi du 18 janvier 1993 sur les publications officielles (LPO)[RSB 103.1],
 sur proposition de la Direction des affaires communales et de la Chancellerie d'Etat,
 arrête:
 1. Reconnaissance par l'Etat et surveillance
 1.1 Reconnaissance
-Article premier
+Art. 1
 Principe
-1 Il n'est reconnu en règle générale qu'une feuille officielle d'avis par district. Des dérogations sont
+1 Il n'est reconnu en règle générale qu'une feuille officielle d'avis par arrondissement administratif [Teneur
 
-possibles en raison de conditions régionales particulières.
-2 Il peut être édité une feuille officielle d'avis commune pour plusieurs districts.
+du 14. 10. 2009]. Des dérogations sont possibles en raison de conditions régionales particulières.
+2 Il peut être édité une feuille officielle d'avis commune pour plusieurs arrondissements administratifs
+
+[Teneur du 14. 10. 2009] .
 3 Il ne peut être désigné, comme organe de publication officiel, qu'une seule feuille officielle d'avis par
 
 commune municipale ou par commune mixte.
@@ -119,7 +121,8 @@ les annonces en faveur ou contre la signature d'initiatives, de référendums ou
 c
 
 les publications en relation avec les élections et votations de la Confédération, du canton, des
-districts et des communes.
+districts, des régions administratives, des arrondissements administratifs et des communes.
+[Teneur du 14. 10. 2009]
 
 2 Toute publication de caractère politique indiquera le nom de la personne, physique ou morale, qui en est
 
@@ -133,8 +136,8 @@ Responsabilité
 L'éditeur ou l'éditrice veille au respect des dispositions des articles 7 à 9 pour autant que les statuts ou le
 contrat d'édition ne désignent pas un autre organe.
 Art. 11
-Refus de publications illicites
 
+Refus de publications illicites
 1 L'éditeur, l'éditrice ou l'organe responsable refuse les publications ou les annexes illicites.
 2 Sur requête, la décision de refus est rendue par écrit. Elle est motivée et contient une indication des
 
@@ -183,8 +186,8 @@ Art. 15
 Toute personne peut consulter,
 a
 
-auprès des préfectures, la ou les feuilles officielles d'avis du district de l'année en cours et de
-l'année précédente;
+auprès des préfectures, la ou les feuilles officielles d'avis de l’arrondissement administratif
+[Teneur du 14. 10. 2009] de l'année en cours et de l'année précédente;
 
 b
 
@@ -203,8 +206,8 @@ ecclésiastiques.
 
 (LPJA) [RSB 155.21] sont applicables. [Teneur du 29. 10. 2008]
 7. Dispositions transitoires et finales
-Art. 17
 
+Art. 17
 Dispositions transitoires
 1 Les feuilles officielles d'avis conservent la reconnaissance de l'Etat dont elles jouissent au moment de
 
@@ -224,7 +227,7 @@ Berne, 11 août 1993
 Au nom du Conseil-exécutif,
 le président: Fehr
 le chancelier: Nuspliger
-Annexe [Annexe selon teneur du 27. 8. 1997]
+Annexe [Teneur du 27. 8. 1997]
 Liste des publications régulières gratuites (art. 12, al. 3)
 Objet de la publication
 
@@ -307,18 +310,19 @@ membres du Grand Conseil, du
 Conseil-exécutif et du Conseil du
 Jura bernois
 
-2.3 [Teneur du 20. 9. 2006]
+2.3 [Teneur du 14. 10. 2009]
 
-Elections des autorités
+Elections des autorités des
 1*
-d’arrondissements et des
-autorités de district: fixation de la
-date des élections et du jour du
-scrutin aux urnes, publication des
-noms des candidats et des
-candidates et des conditions pour
-l’envoi de documents de
-propagande électorale
+régions administratives, des
+arrondissements administratifs et
+des districts: fixation de la date
+des élections et du jour du scrutin
+aux urnes, publication des noms
+des candidats et des candidates
+et des conditions pour l’envoi de
+documents de propagande
+électorale
 
 2.4
 
@@ -411,21 +415,22 @@ effectifs des animaux de rente
 
 1
 
-3.11
+3.11 [Teneur du 14. 10. 2009]
 
 Mesures prises en cas
 1*
-d'épizooties (par ex. mises sous
+d’épizooties (par ex. mises sous
 séquestre pour maladies des
 abeilles; uniquement dans la
-feuille d'avis du district concerné)
+feuille d’avis de l’arrondissement
+administratif concerné)
+
+1*
 
 3.12
 
 Procédure en cas de dommages 1*
 dus aux intempéries
-
-1*
 
 3.13
 
@@ -530,21 +535,21 @@ techniques,
 empoisonnements de
 poissons, etc.)
 
+1*
+
+1
+
 b
 
 exploitation de la régale de
 la pêche
 
-1*
-
-1
-
-1
-
 c
 
 organes de contrôle de la
 surveillance de la pêche
+
+1
 
 1
 
@@ -653,8 +658,6 @@ a
 vaccinations, maladies
 transmissibles
 
-4
-
 b
 
 conseils en diététique
@@ -671,6 +674,8 @@ d
 services régionaux
 d’urgences médicales et
 dentaires
+
+4
 
 2
 2
@@ -732,13 +737,14 @@ pour pasteurs (2e voie de
 formation, Ecole préparatoire de
 théologie de Berne)
 
-5.3
+5.3 [Teneur du 14. 10. 2009]
 
 Publications des séparations de 1*
 biens légales et judiciaires
 conformément aux articles 188 et
 189 CCS [RS 210] (seulement
-dans le district concerné)
+dans l’arrondissement
+administratif concerné)
 
 5.4
 
@@ -815,7 +821,7 @@ d'enfants
 
 3
 
-5.14
+5.14 [Teneur du 21. 10. 2009]
 
 Communications concernant la
 surveillance des fondations
@@ -825,18 +831,16 @@ surveillance des fondations
 a
 
 communications aux
-institutions de prévoyance
-en faveur du personnel,
-aux employeurs, aux
-travailleurs et travailleuses
-ainsi qu'aux autres
-destinataires concernés
+institutions de prévoyance,
+aux employeurs, ainsi
+qu'aux travailleurs
+concernés
 
 b
 
 publications concernant les
-fondations de type
-classique
+fondations et les
+institutions de prévoyance
 
 c
 
@@ -856,11 +860,6 @@ surveillance des fondations
 Communications et appels
 concernant les assurances
 sociales
-a
-
-de la Caisse de
-compensation du canton
-de Berne (CCB)
 
 1*
 
@@ -875,6 +874,12 @@ de Berne (CCB)
 12
 
 6.
+
+a
+
+de la Caisse de
+compensation du canton
+de Berne (CCB)
 
 b
 
@@ -950,22 +955,27 @@ catastrophe
 Communications concernant des 1*
 essais d'alarme
 
-6.9
+6.9 [Teneur du 14. 10. 2009]
 
 Communications de la Police
 cantonale:
 a
 
-heures d'ouverture des
+heures d’ouverture des
 postes de police
 (uniquement dans la feuille
-officielle d'avis du district
-concerné)
+officielle d’avis de
+l’arrondissement
+administratif concerné)
 
 b
 
 attributions de secteurs à
 la police régionale
+
+1*
+
+5
 
 c
 
@@ -973,12 +983,6 @@ mesures spéciales de
 police dans les domaines
 de la circulation, de la
 sûreté et de la criminalité
-
-2
-
-5
-
-4
 
 d
 
@@ -992,6 +996,8 @@ e
 appel aux parents et aux
 détenteurs de véhicules au
 début de l'année scolaire
+
+4
 
 4
 
@@ -1163,31 +1169,34 @@ professionnelles, des écoles
 supérieures spécialisées et des
 écoles secondaires du 2e degré
 
-8.11
+8.11 [Teneur du 14. 10. 2009]
 
 Communications concernant le
 1*
 début de travaux de recensement
-architectural (uniquement dans le
-district concerné)
+architectural (uniquement dans
+l’arrondissement administratif
+concerné)
 
-8.12
+8.12 [Teneur du 14. 10. 2009]
 
 Communications concernant la
-consultation d'un projet de
+consultation d’un projet de
 recensement architectural
-(uniquement dans le district
+(uniquement dans
+l’arrondissement administratif
 concerné)
 
 1*
 
-8.13
+8.13 [Teneur du 14. 10. 2009]
 
 Communications concernant
-l'approbation d'un recensement
+l’approbation d’un recensement
 architectural ou la décision
 relative à un tel recensement
-(uniquement dans le district
+(uniquement dans
+l’arrondissement administratif
 concerné)
 
 1*
@@ -1200,16 +1209,16 @@ monuments historiques
 
 1
 
-8.15
+8.15 [Teneur du 14. 10. 2009]
 
-Communication concernant les
-1*
+Communications concernant les 1*
 périmètres et les conditions
 fixées pour les zones et les
 objets archéologiques protégés
 ou concernant les monuments
 historiques protégés (uniquement
-dans le district concerné)
+dans l’arrondissement
+administratif concerné)
 
 8.16
 
@@ -1248,8 +1257,7 @@ bernoise
 
 Communications de l’Office de
 1*
-e
-l’enseignement secondaire du 2
+l’enseignement secondaire du 2e
 degré et de la formation
 professionnelle, concernant en
 particulier les manifestations, les
@@ -1328,6 +1336,10 @@ l'environnement
 
 2*
 
+1
+
+2
+
 9.11
 
 Appels de nature générale à la
@@ -1342,14 +1354,12 @@ d'obstacles au vol
 
 1
 
-1
-
-2
-
 9.13
 
 Procédure de consultation
 relative aux horaires
+
+1
 
 9.14
 
@@ -1453,18 +1463,15 @@ Prise et levée de mesures de
 circulation dans le domaine des
 routes cantonales et nationales
 
-Appendice
-11.8.1993 O
-BL 1993/554; en vigueur dès le 1. 1. 1994
-
-1
-
 2
 
 1*
 
 1*
 
+Appendice
+11.8.1993 O
+BL 1993/554; en vigueur dès le 1. 1. 1994
 Modifications
 27.8.1997 O
 ROB 97–69; en vigueur dès le 1. 11. 1997
@@ -1490,3 +1497,9 @@ d’organisation INS, OO INS); en vigueur dès le 1. 5. 2008
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
+21.10.2009 O
+ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI); en
+vigueur dès le 1. 1. 2010
