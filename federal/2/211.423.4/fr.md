@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Loi du 25 juin 1930 sur l'émission de lettres de gage (LLG)"
 short: "LLG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’émission de lettres de gage
 211.423.4
 
 (LLG)1
-du 25 juin 1930 (Etat le 1er janvier 2009)
+du 25 juin 1930 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 2, de la constitution2,
@@ -164,38 +164,30 @@ Chapitre 2
 
 Emission de lettres de gage et octroi de prêts
 
-Art. 7
-I. Lettres de gage 1 Le Conseil fédéral arrête le formulaire des lettres de gage.
-a. Forme et
-2 Les lettres de gage sont nominatives ou au porteur et munies de coucontenu
+Art. 78
+I. Lettres de gage 1 Les lettres de gage peuvent être émises sous la forme de papiersa. Forme
+valeurs, de certificats globaux ou de droits-valeurs. Elles sont nomina-
 
-pons d’intérêt au porteur. La remise du titre est nécessaire, dans tous
-les cas, pour le transfert de la créance constatée par une lettre de gage.
-Si le titre est nominatif, mention y est faite du transfert opéré et du
-nom de l’acquéreur.
-Art. 8
-b. Terme et
-dénonciation
+tives ou au porteur.
+2 Les lettres de gage peuvent également être émises sous la forme de
 
-1 Chaque lettre de gage indiquera l’échéance. La lettre de gage qui fait
+contrats de prêt écrits.
+3 Lorsqu’elle émet des lettres de gage nominatives, la centrale tient un
 
-partie d’un emprunt amortissable par tirage au sort indiquera en outre
-le plan d’amortissement.8
-2 Les centrales peuvent, lors de l’émission, prévoir le remboursement
+registre où sont inscrits le nom et l’adresse des propriétaires et des
+usufruitiers. Ce registre n’est pas public.
+4 L’inscription au registre n’a lieu qu’au vu d’une pièce établissant
 
-anticipé. En pareil cas, le délai de dénonciation est de trois mois au
-moins.9
-3 Le créancier de la lettre de gage ne peut pas en exiger le rembour-
+l’acquisition de la lettre de gage en propriété ou la constitution d’un
+usufruit.
+5 Dans les rapports avec la centrale, est seul légitimé celui qui est au
 
-sement anticipé.
+bénéfice d’une inscription dans le registre.
 
 8
-9
 
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
-1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
-1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RS 957.1).
 
 3
 
@@ -203,13 +195,20 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
 
 Dispositions complémentaires et d’exécution du CC
 
-Art. 9
-c. Conditions
-requises pour
-l’émission
+Art. 89
+b. Contenu
 
-Avant leur émission, les lettres de gage doivent être munies par les organes responsables de la mention que la couverture légale existe.
-Art. 1010
+Le Conseil fédéral peut édicter des dispositions relatives au contenu
+des lettres de gage.
+Art. 910
+
+c. Attestation de
+la couverture
+légale
+
+Les organes responsables attestent avant l’émission des lettres de gage
+que la couverture légale existe.
+Art. 1011
 
 d. Montant de
 l’émission
@@ -248,13 +247,19 @@ envers les
 débiteurs
 d’hypothèques
 
+9
 10
+11
 
 4
 
 Les membres des centrales et les autres établissements de crédit auxquels ces dernières accordent des prêts sont tenus de faire bénéficier
 autant que possible leurs débiteurs hypothécaires des avantages résultant de l’émission de lettres de gage.
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RS 957.1).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RS 957.1).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
 (RO 1968 225 227; FF 1967 I 649).
 
@@ -266,7 +271,7 @@ Chapitre 3
 
 Couverture des lettres de gage et des prêts
 
-Art. 1411
+Art. 1412
 I. Couverture des
 lettres de gage
 auprès des
@@ -328,7 +333,7 @@ a. En général
 par gage immobilier ou par nantissement et sont conservées et gérées
 par les membres.
 
-11
+12
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
 (RO 1968 225 227; FF 1967 I 649).
@@ -418,7 +423,7 @@ non affiliés
 
 1 Les établissements de crédit qui, sans être membres d’une centrale,
 
-désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse12, des créances
+désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse13, des créances
 hypothécaires ou des valeurs de complément susceptibles de former la
 couverture de lettres de gage et représentant au moins 105 pour cent
 des prêts accordés.
@@ -439,11 +444,11 @@ constitués en sociétés anonymes ou en sociétés coopératives pour
 créances résultant de prêts faits par les centrales ne peuvent avoir lieu
 que par voie de faillite. Est réservée la protection des créanciers des
 lettres de gage et des prêts conformément à l’art. 42.
-Art. 2813
+Art. 2814
 
 II. …
 
-Art. 2914
+Art. 2915
 III. Rang des
 créances
 
@@ -454,9 +459,9 @@ Art. 30
 IV. Communauté
 des créanciers
 
-12
 13
 14
+15
 
 Les prescriptions relatives à la communauté des créanciers dans les
 emprunts par obligations s’appliquent aux créanciers de lettres de
@@ -505,7 +510,7 @@ fédéral.
 
 peut exiger une nouvelle estimation des biens-fonds lorsque la valeur
 de l’argent ou les conditions économiques se sont profondément
-modifiées.15
+modifiées.16
 Art. 33
 II. Base de
 l’estimation
@@ -527,7 +532,7 @@ réserve des hypothèques en rang préférable garantissant un capital et
 des intérêts:
 1.
 
-15
+16
 
 8
 
@@ -586,14 +591,14 @@ les comptes de profits et pertes, ainsi que les bilans intermédiaires des
 centrales doivent être établis et publiés, les indications spéciales qu’ils
 doivent contenir et les particularités des opérations sur lesquelles le
 rapport de gestion doit s’expliquer.
-Art. 38a16
+Art. 38a17
 
 III. Contrôle
 des centrales
 d’émission de
 lettres de gage
 
-16
+17
 
 1 Les centrales soumettent leurs comptes annuels à une société d’audit
 
@@ -624,7 +629,7 @@ tent les rapports à la société d’audit. Les doubles contrôles doivent êtr
 
 contenu et la réalisation de l’audit, la forme des rapports et les exigences auxquelles doit répondre la société d’audit. Il peut autoriser la
 FINMA à édicter des dispositions d’ordre technique.
-Art. 38b17
+Art. 38b18
 IV. Contrôle
 des membres
 
@@ -637,13 +642,13 @@ prêts.
 consignent les résultats de leur audit dans un rapport à
 l’intention des centrales et des sociétés d’audit mandatées par ces
 dernières.
-Art. 3918
+Art. 3919
 
 V. Surveillance
 
 Les art. 33 à 35 et 37 de la loi du 22 juin 2007 sur la surveillance des
-marchés financiers19 ne sont pas applicables.
-Art. 4020
+marchés financiers20 ne sont pas applicables.
+Art. 4021
 
 VI. Remise des
 valeurs de
@@ -658,10 +663,10 @@ confiance qui lui est faite.
 chargé d’enquête, aux frais de la centrale ou du membre concernés,
 jusqu’à ce que la situation soit rétablie.
 
-17
 18
 19
 20
+21
 
 10
 
@@ -677,13 +682,13 @@ marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 Emission de lettres de gage – Loi
 
-Art. 4121
+Art. 4122
 VII. Retrait de
-l’autorisation22
+l’autorisation23
 
 Si une centrale s’oppose de façon répétée aux mesures ordonnées par
-l’autorité de surveillance, la FINMA23 peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
-Art. 42 et 4324
+l’autorité de surveillance, la FINMA24 peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
+Art. 42 et 4325
 
 Chapitre 7
 
@@ -696,7 +701,7 @@ civile
 Celui qui contrevient à la présente loi ou à l’ordonnance d’exécution
 est responsable envers les créanciers des lettres de gage ou des prêts du
 dommage causé.
-Art. 4525
+Art. 4526
 
 II. Infractions
 a. Contraventions
@@ -704,16 +709,15 @@ a. Contraventions
 1. Celui qui, sans y être dûment autorisé, émet des obligations désignées sous le nom de lettres de gage,
 celui qui émet des lettres de gage ou reçoit des prêts dont il sait que la
 couverture est insuffisante ou fait défaut,
-est, si le code pénal26 ne prévoit pas une peine plus sévère, puni de
-l’amende jusqu’à concurrence de 50 000 francs.27
+est, si le code pénal27 ne prévoit pas une peine plus sévère, puni de
+l’amende jusqu’à concurrence de 50 000 francs.28
 2. Lorsque l’auteur aura agi par négligence, la peine sera l’amende jusqu’à concurrence de 30 000 francs.
-Art. 4628
+Art. 4629
 
 b. Inobservation
 de prescriptions
 d’ordre
 
-21
 22
 23
 24
@@ -721,6 +725,7 @@ d’ordre
 26
 27
 28
+29
 
 1 Celui qui, intentionnellement ou par négligence,
 
@@ -762,17 +767,17 @@ entrave ou empêche l’exécution réglementaire d’une revision
 comptable ou de tout autre contrôle officiel,
 
 sera puni d’une amende d’ordre de 5000 francs au plus.
-2 En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale con-
+2 En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale
 
-formément à l’art. 285 du code pénal suisse29 est réservée.
-Art. 4730
-Art. 48 et 4931
+conformément à l’art. 285 du code pénal suisse30 est réservée.
+Art. 4731
+Art. 48 et 4932
 
 Chapitre 8
 
 Dispositions transitoires et finales
 
-Art. 5032
+Art. 5033
 I. …
 
 Art. 51
@@ -792,16 +797,16 @@ vigueur
 loi.
 2 Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du
 
-code civil suisse.33…34
-Date de l’entrée en vigueur: 1er février 193135
+code civil suisse.34…35
+Date de l’entrée en vigueur: 1er février 193136
 
-29
 30
 31
 32
 33
 34
 35
+36
 
 12
 
