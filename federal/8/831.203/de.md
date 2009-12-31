@@ -4,8 +4,8 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget»"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 831.203
 
-vom 10. Juni 2005 (Stand am 1. Januar 2009)
+vom 10. Juni 2005 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Buchstaben b der Schlussbestimmungen der Änderung vom
@@ -529,10 +529,14 @@ Inkrafttreten und Geltungsdauer
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
 
 gert.15
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
+
+gert.16
 
 13
 14
 15
+16
 
 8
 
@@ -540,3 +544,5 @@ SR 831.201
 SR 831.232.51
 Eingefügt durch Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Jan. 2009
 (AS 2008 129).
+Eingefügt durch Ziff. I der V vom 17. Juni 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 3171).
