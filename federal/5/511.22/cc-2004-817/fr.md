@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Ordonnance du 10 décembre 2004 sur les contrôles militaires (OCoM)"
 short: "OCoM"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20081205-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles militaires
 511.22
 
 (OCoM)
-du 10 décembre 2004 (Etat le 5 décembre 2008)
+du 10 décembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 5, 27, al. 2, 146, al. 4, 147, al. 4, 148h et 150, al. 1, de la loi fédérale
@@ -393,22 +393,24 @@ Chapitre 5
 
 Congé pour l’étranger
 
-Art. 16
+Art. 1610
 
-Régime d’autorisation
+Statut
 
-Les personnes astreintes aux déclarations qui veulent se rendre à l’étranger pour plus
-de douze mois consécutifs et qui annoncent également leur départ à la commune
-doivent demander un congé pour l’étranger. Le personnel militaire détaché à
-l’étranger est dispensé de cette obligation.
+1 Les personnes astreintes aux déclarations qui souhaitent être enregistrées comme
+
+Suisses de l’étranger en congé à l’étranger de manière valable doivent demander un
+congé pour l’étranger.
+2 Pour le personnel détaché à l’étranger, le détachement a valeur d’autorisation
+
+d’office.
 Art. 17
 
 Demande
 
 1 La demande de congé pour l’étranger doit être adressée par écrit au commandant
 
-d’arrondissement, deux mois avant la date prévue du départ et accompagnée du
-livret de service.
+d’arrondissement, deux mois avant la date prévue du départ. 11
 2 Les citoyens astreints aux déclarations qui décident, après le début de leur séjour,
 
 de rester à l’étranger pour plus de douze mois consécutifs déposent une demande
@@ -426,8 +428,9 @@ ou du dépôt d’une demande rétroactive conformément à l’art. 17, al. 2.
 2 Il n’est accordé aux militaires qui ont déjà reçu un ordre de marche personnel pour
 
 un service à accomplir que lorsqu’ils ont accompli le service en question.
-3 Aucun congé pour l’étranger n’est accordé aux citoyens astreints aux déclarations:
+3 Aucun congé pour l’étranger n’est accordé aux personnes astreintes aux déclara-
 
+tions: 12
 a.
 
 contre lesquels un tribunal militaire a ordonné une enquête pour nonaccomplissement d’un service militaire ou qui n’ont pas encore purgé une
@@ -436,22 +439,37 @@ peine ferme prononcée en vertu du code pénal militaire;
 b.
 
 qui, en leur qualité de frontaliers, ont leur lieu de séjour habituel à l’étranger
-et leur lieu de travail en Suisse; ceux-ci s’annoncent auprès des autorités militaires cantonales compétentes pour le lieu de travail.
+et leur lieu de travail en Suisse; ceux-ci s’annoncent auprès des autorités militaires cantonales compétentes pour le lieu de travail;
 
+c.13 qui souhaitent séjourner à l’étranger pendant moins de douze mois consécutifs;
+10
+11
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+Nouvelle teneur selon le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+Nouvelle teneur selon le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+Introduite par le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+
+Contrôles militaires
+
+511.22
+
+d.14 qui ne souhaitent pas annoncer leur départ à l’étranger à la commune.
 Art. 19
 
 Compétences et procédures
 
 Le commandant d’arrondissement décide de l’octroi du congé pour l’étranger et
 communique sa décision par écrit au requérant.
-
-6
-
-Contrôles militaires
-
 Art. 20
-
-511.22
 
 Effet
 
@@ -469,55 +487,31 @@ Obligation d’annoncer un séjour en Suisse
 La personne qui séjournait légalement plus de douze mois à l’étranger et qui veut
 séjourner pour une durée inférieure à trois mois en Suisse n’est pas tenue d’annoncer
 ce séjour au commandant d’arrondissement.
+Art. 21bis15
 
-Chapitre 6
-Section 1
+Lieu de travail à l’étranger
 
-Traitement des données
-Principes
+1 Les personnes astreintes aux déclarations qui sont enregistrées en Suisse sur le plan
 
-Art. 22
+du droit civil, mais dont le lieu de travail effectif se trouve à l’étranger auprès d’un
+employeur qui n’est pas établi en Suisse et dont le contrat de travail ne stipule pas de
+dispositions qui soient au minimum semblables à celles contenues dans les art. 324a
+et 324b du code des obligations16 en ce qui concerne le versement du salaire lors de
+l’accomplissement des obligations légales, peuvent également demander un congé
+pour l’étranger.
+2 Les art. 17 à 21, à l’exception de l’art. 18, al. 3, let. d, sont applicables par analo-
 
-Données et acquisition des données
+gie.
 
-1 Les données des contrôles militaires sont recensées en appendice.
-2 Les données destinées aux contrôles militaires proviennent des sources suivantes:
+14
+15
+16
 
-a.
-
-autorités et personnes astreintes aux déclarations;
-
-b.
-
-contrôles des habitants des communes.
-
-3 Les
-
-données correspondant aux ch. 85–90 de l’appendice ne sont recueillies
-qu’avec l’assentiment des personnes astreintes au service militaire.
-
-4 Les saisies de données et les annonces prévues par la présente ordonnance sont
-
-gratuites.
-Art. 23
-
-Droit d’être informé
-
-Si des renseignements sont demandés sur l’ensemble des données des contrôles
-militaires concernant une personne, la compétence de les communiquer appartient à
-l’Etat-major de conduite de l’armée.
-Art. 24
-
-Communication de données à des associations militaires,
-à des sociétés de tirs et aux médias
-
-1 Sur requête écrite, les données concernant des militaires qui sont énumérées aux
-
-ch. 2 à 4, 6, 30, 33 et 34 de l’appendice peuvent être transmises à des associations
-militaires et à des sociétés de tirs.
-2 L’Etat-major de conduite de l’armée est responsable de la communication des
-
-données et tient une liste des destinataires.
+Introduite par le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+Introduit par le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+RS 220
 
 7
 
@@ -525,276 +519,14 @@ données et tient une liste des destinataires.
 
 Obligations militaires
 
-3 Les données concernant les officiers et sous-officiers nouvellement promus qui
+Chapitre 6
+...18
 
-sont énumérées aux ch. 2 à 4, 7, 30, 33 et 34 de l’appendice peuvent être communiquées aux médias; peuvent en outre être communiquées les données correspondant
-aux ch. 31 et 35 pour les commandants de corps de troupe et les officiers généraux.
-Le DDPS désigne les organes habilités à les communiquer.
-4 La personne qui ne consent pas à communiquer les données le concernant peut en
+Gestion des effectifs17
 
-tout temps adresser par voie écrite à l’Etat-major de conduite de l’armée une demande de verrouillage de ses données. Les commandants des corps de troupe et les
-officiers généraux peuvent faire bloquer la communication aux médias des données
-les concernant uniquement s’ils peuvent justifier d’un intérêt légitime.
-Art. 25
+Art. 22 à 3319
 
-Durée de conservation des données
-
-1 Les données des contrôles sont conservées jusqu’à la libération des obligations
-
-militaires, du service militaire ou du Service de la Croix-Rouge.
-2 Les données concernant les tirs obligatoires hors du service sont conservées pen-
-
-dant cinq ans à compter de leur inscription.
-3 Les données sur la libération de la nationalité suisse et sur le décès sont conservées
-
-jusqu’à l’année au cours de laquelle les personnes concernées auraient été libérées
-des obligations militaires, du service militaire ou du Service de la Croix-Rouge en
-raison de leur âge.
-4 Les données citées à l’art. 22, al. 3, sont conservées aussi longtemps qu’elles sont
-
-nécessaires ou jusqu’à ce que les personnes astreintes aux déclarations exigent leur
-suppression.
-5 Les données issues des contrôles auxiliaires et des archives sont conservées pen-
-
-dant une durée maximale de cinq ans à compter de leur inscription ou du terme de
-leur validité.
-Art. 26
-
-Durée de la conservation des données concernant les peines et les
-mesures
-
-1 Sous réserve de l’art. 25, al. 1, les données concernant les peines privatives de
-
-liberté, les peines pécuniaires ou le travail d’intérêt général et les mesures entraînant
-une privation de liberté sont conservées:
-
-10
-11
-
-8
-
-a.
-
-pour les peines assorties du sursis et pour les peines assorties du sursis partiel: jusqu’à l’échéance du délai d’épreuve;
-
-b.
-
-si le sursis est révoqué et dans tous les autres cas: jusqu’à l’échéance des délais conformément à l’article 369 du code pénal (CP)10.11
-
-RS 311.0
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6751).
-
-Contrôles militaires
-
-511.22
-
-2 Les données concernant les sanctions disciplinaires prononcées par une autorité
-
-militaire ou par une autorité civile chargée de tâches militaires en vertu du code
-pénal militaire ou de la présente ordonnance sont conservées dans le système PISA
-jusqu’à expiration d’un délai de cinq ans depuis l’entrée en vigueur de la décision.
-
-Section 2
-
-Autorités astreintes aux déclarations
-
-Art. 27
-
-Généralités
-
-Sont astreints aux déclarations les unités administratives de la Confédération, des
-cantons et des communes, les commandants militaires et les commandements ainsi
-que les tiers qui traitent des données relevant du droit militaire, du droit sur la taxe
-d’exemption de l’obligation de servir, du droit de l’assurance militaire, du droit
-pénal militaire et du droit sur le service civil.
-Art. 28
-
-Contrôles des habitants
-
-1 Les contrôles des habitants annoncent immédiatement au commandant d’arron-
-
-dissement compétent, s’agissant de conscrits ou de personnes astreintes aux déclarations selon l’art. 12:
-a.
-
-à la fin de l’année, les citoyens suisses de sexe masculin qui ont atteint l’âge
-de 17 ans au cours de l’année;
-
-b.
-
-le dépôt ou le retrait des papiers;
-
-c.
-
-les changements de domicile;
-
-d.
-
-l’acquisition de la nationalité suisse par des hommes en âge de servir;
-
-e.
-
-les changements de nom;
-
-f.
-
-les changements de nationalité;
-
-g.
-
-les décès;
-
-h.
-
-les sous-officiers, officiers et officiers spécialistes qui sont placés sous tutelle.
-
-2 Le commandant d’arrondissement transmet les données citées à l’al. 1, let. h à
-
-l’Etat-major de conduite de l’armée.
-Art. 29
-
-Représentations suisses
-
-Les représentations suisses à l’étranger annoncent à l’Etat-major de conduite de
-l’armée:
-a.
-
-les conscrits à l’étranger;
-
-b.
-
-le décès à l’étranger de citoyens suisses en âge de servir.
-
-9
-
-511.22
-Art. 30
-
-Obligations militaires
-
-Offices des poursuites et faillites
-
-1 Les offices des poursuites et faillites annoncent immédiatement à l’Etat-major de
-
-conduite de l’armée les sous-officiers, officiers et officiers spécialistes tombés en
-faillite par négligence ou fraude et ceux contre lesquels il existe un acte de défaut de
-biens.
-2 Sur
-
-demande, ils donnent des renseignements à l’Etat-major de conduite de
-l’armée sur les procédures de poursuite et de faillite passées et pendantes qui ont été
-ouvertes contre des personnes astreintes au service militaire.
-Art. 31
-
-Autorités chargés de tâches pénales
-
-1 Sur demande et afin d’examiner la possibilité d’une exclusion du service militaire,
-
-d’une mutation ou d’une convocation à des services d’instruction permettant l’accès
-à un grade supérieur, les autorités chargées de l’enquête et les tribunaux donnent à
-l’Etat-major de conduite de l’armée des renseignements sur les procédures pénales
-pendantes ou achevées qui ont été ouvertes ou menées contre des militaires.
-2 L’Office de l’auditeur en chef annonce à l’Etat-major de conduite de l’armée,
-
-s’agissant des personnes astreintes aux obligations et au service militaires:
-a.
-
-les enquêtes ordinaires et les enquêtes en complément de preuves ordonnées
-par la justice militaire;
-
-b.
-
-les ordonnances de non-lieu;
-
-c.
-
-les jugements exécutoires de tribunaux militaires;
-
-d.
-
-les jugements par contumace annulés;
-
-e.
-
-les peines disciplinaires infligées par la justice militaire.
-
-3 L’Office fédéral de la justice annonce immédiatement à l’Etat-major de conduite
-
-de l’armée, s’agissant des citoyens suisses de sexe masculin âgés de 18 à 50 ans et
-des femmes astreintes au service militaire:
-a.12 les condamnations définitives à des peines privatives de liberté, à des peines
-pécuniaires ou à un travail d’intérêt général pour un crime ou un délit ainsi
-que les mesures entraînant une peine privative de liberté;
-b.13 la révocation d’un sursis ou d’un sursis partiel à l’exécution d’une peine;
-c.
-
-l’annulation d’une mesure entraînant une privation de liberté, son remplacement par une autre mesure similaire et l’exécution d’une peine résiduelle.
-
-4 Les institutions chargées de faire exécuter des peines et des mesures entraînant une
-
-privation de liberté annoncent immédiatement à l’Etat-major de conduite de l’armée
-la mise en détention et la libération d’une personne astreinte aux obligations ou au
-service militaires.
-
-12
-13
-
-10
-
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6751).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6751).
-
-Contrôles militaires
-
-Section 3
-
-Système de gestion du personnel de l’armée (PISA)
-
-Art. 32
-
-Exploitation
-
-511.22
-
-1 Le système de gestion du personnel de l’armée (PISA) est exploité par le DDPS et
-
-mis à la disposition des utilisateurs par l’intermédiaire d’une procédure d’appel.
-2 Le détenteur du fichier du système PISA est l’Etat-major de conduite de l’armée.
-3 L’Etat-major de conduite de l’armée élabore un règlement sur le traitement des
-
-données.
-4 La Confédération prend à sa charge les coûts:
-
-a.
-
-de l’exploitation et de la maintenance du système PISA ainsi que des organes concernés de la Confédération;
-
-b.
-
-de la transmission sécurisée des données entre les cantons et la Confédération.
-
-5 Les cantons assument les autres coûts découlant de l’utilisation et du développe-
-
-ment du système PISA.
-Art. 33
-
-Communication de données aux exploitants de simulateurs
-et de systèmes d’instruction
-
-1 Les données du système PISA qui concernent la personne, la formation militaire et
-
-les services accomplis des personnes astreintes au service et qui sont impérativement
-nécessaires pour la formation peuvent être mises à la disposition d’unités administratives de la formation supérieure des cadres de l’armée ou des commandants des
-formations d’application, par procédure d’appel, pour les simulateurs et les systèmes
-techniques d’instruction qu’ils exploitent.
-2 Les conseillers à la protection des données pour le système PISA ont les mêmes
-
-droits de contrôle pour ces systèmes que pour le système PISA.
-
-Section 4
-Planification et gestion de l’effectif en personnel de l’armée
+... 20
 Art. 34
 
 But
@@ -809,12 +541,6 @@ a.
 
 couvrir de manière optimale l’effectif réglementaire et la réserve de disponibilité de tous les corps de troupe et de toutes les formations;
 
-11
-
-511.22
-
-Obligations militaires
-
 b.
 
 saisir les mutations dans l’effectif en personnel et harmoniser ce dernier
@@ -825,14 +551,23 @@ c.
 
 mettre à profit de manière optimale les connaissances acquises par les militaires dans le civil et à l’armée.
 
-Art. 35
+Art. 3521
 
 Banque de données centrale pour la conduite de l’armée
 
-1 L’Etat-major de conduite de l’armée exploite une banque de données centrale pour
+1 L’Etat-major de conduite de l’armée exploite une banque de données pour des
 
-la conduite de l’armée (BCA) en vue de planifier et d’exploiter l’effectif en personnel de l’armée; il est le détenteur de la BCA.
-2 Dans la BCA sont tenues et traitées les données de base anonymes suivantes:
+données centrales et de références (KERDA) en vue de planifier et d’exploiter
+l’effectif en personnel de l’armée; il est le détenteur de la KERDA.
+2 Dans la KERDA sont tenues et traitées les données de base anonymes suivantes:
+
+17
+18
+19
+20
+21
+
+8
 
 a.
 
@@ -841,10 +576,29 @@ données portant sur les armes et les services auxiliaires;
 b.
 
 données concernant les corps de troupe et les formations, notamment:
-1. les données relatives aux types de formations avec désignation des types, articulations, textes et numéros, fonctions, grades, effectifs réglementaires;
-2. les données relatives aux unités avec code linguistique, indication des
-organes chargés de l’administration et des contrôles ainsi que des cantons compétents pour les tâches particulières;
-3. les données relatives aux unités avec indication du code du service et du
+1. les données relatives aux formations avec articulations, textes et numéros, fonctions, grades, effectifs réglementaires,
+
+Nouvelle teneur selon le ch. 5 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes
+d'information de l'armée, en vigueur depuis le 1er janv. 2010 (RS 510.911).
+Abrogés par le ch. 5 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
+de l'armée, avec effet au 1er janv. 2010 (RS 510.911).
+Abrogés par le ch. 5 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
+de l'armée, avec effet au 1er janv. 2010 (RS 510.911).
+Abrogé par le ch. 5 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information de
+l'armée, avec effet au 1er janv. 2010 (RS 510.911).
+Nouvelle teneur selon le ch. 4 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
+
+Contrôles militaires
+
+2.
+3.
+
+511.22
+
+les données relatives aux unités avec code linguistique, indication des
+organes chargés de l’administration et des contrôles ainsi que des cantons compétents pour les tâches particulières,
+les données relatives aux unités avec indication du code du service et du
 code linguistique ainsi que des structures;
 
 c.
@@ -857,7 +611,7 @@ d.
 autres données concernant les organes chargés de l’administration et du
 commandement, les équipements et le matériel.
 
-3 Les données de base anonymes de la BCA servent de base pour la tenue des
+3 Les données de base anonymes de la KERDA servent de base pour la tenue des
 
 contrôles dans le système PISA.
 Art. 36
@@ -871,10 +625,6 @@ sonnel de l’armée et règle les mesures d’exploitation.
 
 l’armée.
 
-12
-
-Contrôles militaires
-
 Chapitre 7
 
 Dispositions pénales
@@ -883,9 +633,7 @@ Art. 37
 
 Rapport avec le code pénal militaire et le code pénal
 
-511.22
-
-Si une infraction commise à l’encontre de la présente ordonnance ou de ses dispositions d’exécution constitue également un délit pénal au sens du CPM ou du CP14, le
+Si une infraction commise à l’encontre de la présente ordonnance ou de ses dispositions d’exécution constitue également un délit pénal au sens du CPM ou du CP22, le
 fautif est sanctionné exclusivement selon ces deux lois.
 Art. 38
 
@@ -900,6 +648,17 @@ convocation qui lui est adressée par une autorité compétente en application d
 présente ordonnance ou de ses dispositions d’exécution et avec indication de la
 sanction encourue, ou se comporte de manière indue à l’égard de ces autorités, est
 puni d’une amende disciplinaire ou de dix jours d’arrêt au maximum.
+
+22
+
+RS 311.0
+
+9
+
+511.22
+
+Obligations militaires
+
 Art. 39
 
 Compétences
@@ -929,21 +688,8 @@ Art. 40
 Emoluments et frais
 
 Les décisions pénales, les décisions concernant la conversion d’amendes disciplinaires en jours d’arrêt et les décisions sur recours sont exemptes d’émoluments et de
-frais. Les dispositions de la procédure pénale militaire du 23 mars 197915 concernant
+frais. Les dispositions de la procédure pénale militaire du 23 mars 197923 concernant
 les recours disciplinaires sont réservées.
-
-14
-15
-
-RS 311.0
-RS 322.1
-
-13
-
-511.22
-
-Obligations militaires
-
 Art. 41
 
 Exécution des peines d’arrêt
@@ -981,12 +727,25 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur les contrôles militaires16 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les contrôles militaires24 est abrogée.
+
+23
+24
+
+10
+
+RS 322.1
+[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1]
+
+Contrôles militaires
+
 Art. 44
+
+511.22
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 avril 2002 sur le recrutement (OREC)17 est modifiée comme
+L’ordonnance du 10 avril 2002 sur le recrutement (OREC)25 est modifiée comme
 suit:
 Art. 6, al. 2, phrase introductive
 ...
@@ -998,33 +757,24 @@ Art. 16, al. 4
 ...
 Art. 22, al. 2 et 4
 ...
-
-16
-17
-
-14
-
-[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1]
-RS 511.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Contrôles militaires
-
 Art. 45
-
-511.22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-15
+25
+
+RS 511.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+11
 
 511.22
 
 Obligations militaires
 
-Appendice18
+Appendice26
 (art. 22, al. 1)
 
 Données des contrôles militaires
@@ -1032,7 +782,7 @@ Données personnelles
 1.
 
 Numéro d’assuré de l’assurance-vieillesse et survivants (numéro d’assuré
-AVS)19
+AVS)27
 
 2.
 
@@ -1046,7 +796,7 @@ Nom de famille
 
 Prénom
 
-4bis. Sexe20
+4bis. Sexe28
 5.
 
 Profession exercée
@@ -1078,12 +828,12 @@ Données de contrôle
 17. Recherche sur le lieu de séjour à l’étranger
 18. Signalement au RIPOL en cas de lieu de séjour inconnu
 
-18
+26
 
-19
-20
+27
+28
 
-16
+12
 
 Mis à jour par le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007 (RO 2007 6751) et le ch. I 15
 de l'O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes
@@ -1111,7 +861,7 @@ Données du recrutement
 28. Aptitude à la protection civile, avec date et indication de la fonction de base
 dans la protection civile
 29. Admission au service civil selon l’art. 10 de la loi du 6 octobre 1995 sur le
-service civil (LSC)21, avec la date
+service civil (LSC)29, avec la date
 Incorporation, grade, fonction et formation
 30. Affectation à une arme, à un service, à un service auxiliaire ou à l’Etat-major
 général, avec la date
@@ -1129,11 +879,11 @@ des objets
 40. Potentiel de cadre niveaux II–IV et Z
 41. Examen d’aptitude et contrôle de sécurité sur la personne, avec date de
 l’examen
-21
+29
 
 RS 824.0
 
-17
+13
 
 511.22
 
@@ -1170,7 +920,7 @@ la date de la formation, l’école ou le stage de formation prévus, la fonctio
 l’incorporation au grade supérieur
 60. Note générale de qualification des militaires (soldats, sous-officiers et officiers)
 
-18
+14
 
 Contrôles militaires
 
@@ -1206,16 +956,16 @@ Peines, peines accessoires et mesures pénales
 79. Actes de la justice militaire (administration des preuves, instruction judiciaire)
 80. Condamnations définitives à des peines privatives de liberté, à des peines
 pécuniaires ou à un travail d’intérêt général pour un crime ou un délit ainsi
-que les mesures entraînant une peine privative de liberté, avec la loi en-
+que les mesures entraînant une peine privative de liberté, avec la loi enfrein-
 
-19
+15
 
 511.22
 
 Obligations militaires
 
-freinte, la nature de la peine, de la mesure pénale, le type d’exécution et le
-canton chargé de l’exécution22
+te, la nature de la peine, de la mesure pénale, le type d’exécution et le canton
+chargé de l’exécution30
 81. Exclusion de l’armée en vertu du code pénal militaire
 82. Dégradation
 83. Début de l’exécution de la peine et libération de l’exécution de la peine
@@ -1230,9 +980,9 @@ Données recueillies avec l’approbation de la personne
 Contrôle des affaires
 91. Contrôle des affaires, avec date des différents incidents
 
-22
+30
 
-20
+16
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6751).
