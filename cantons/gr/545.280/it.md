@@ -1,98 +1,64 @@
 ---
 jurisdiction: "GR"
 number: "545.280"
-title: "Reglement der Arbeitslosenkasse Graubünden"
+title: "Reglement der Arbeitslosenkasse"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44615/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/263169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8293"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-545.280 Regolamento della Cassa di disoccupazione del Cantone dei Grigioni
-emanato dal Governo il 5 dicembre 1983
-giusta l'art. 79 della legge federale del 25 giugno 1982 su l'assicurazione obbligatoria contro la disoccupazione e
-l'indennità per insolvenza (LADI) 1
-approvato dall'Ufficio federale dell'industria, delle arti e mestieri e del lavoro il 24 gennaio 1984
-Art.
+Regolamento della Cassa di disoccupazione
 
-1
+del 27 novembre 2007 (stato 1 gennaio 2010)
 
-Gestione della cassa
+emanato dal Governo il 27 novembre 2007
 
-Giusta l'articolo 1 della legge d'introduzione del 4 dicembre 1983 2 della legge federale del 25 giugno 1982 su
-l'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza il Cantone dei Grigioni, rappresentato
-dal Governo, gestisce una Cassa di disoccupazione con sede a Coira.
-Art.
-1
+visto l'art. 2 della legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione[^1]
 
-2
+###### Art. 1 Nome
 
-Persone responsabili
+<sup>1</sup> Il Cantone gestisce una cassa di disoccupazione pubblica ai sensi della LADI[^2], con il nome di Cassa di disoccupazione dei Grigioni (CD).
 
-3 Della gestione della Cassa sono responsabili il gerente della Cassa e il personale necessario per una corretta
+<sup>2</sup> La CD è una sezione dell'Ufficio del lavoro (ULAV).
 
-gestione della stessa. Sono autorizzati a firmare il gerente della Cassa e altri funzionari designati dal Dipartimento
-dell'economia pubblica e socialità.
-2 La nomina e il rapporto di servizio dei funzionari responsabili della Cassa si conformano alle disposizioni dell'ordinanza
+###### Art. 2 Gestione della Cassa
 
-del Gran Consiglio del 29 novembre 1951 sul rapporto di servizio dei dipendenti del Cantone dei Grigioni (ordinanza sul
-personale). 4
-3 In tutte le questioni riguardanti la Cassa il titolare è rappresentato in modo vincolante verso l'esterno dai responsabili
+<sup>1</sup> Della gestione della Cassa sono responsabili il gerente della Cassa e il personale necessario per una corretta gestione della stessa. Sono autorizzati a firmare il gerente della Cassa e altri responsabili designati dal Dipartimento.
 
-della gestione della Cassa.
-Art.
+<sup>2</sup> In tutte le questioni riguardanti la Cassa il titolare è rappresentato in modo vincolante verso l'esterno dai responsabili della gestione della Cassa.
 
-3
+###### Art. 3 Ufficio di pagamento
 
-Responsabilità del titolare
+<sup>1</sup> La CD gestisce un ufficio di pagamento a Coira.
 
-Il titolare assume nei confronti della Confederazione la responsabilità della Cassa nell'ambito dell'articolo 82 LADI.
-Art.
+<sup>2</sup> Tutte le indennità vengono versate direttamente dalla Cassa conformemente all'articolo 104 dell'ordinanza del Consiglio federale su l'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza[^3].
 
-4
+###### Art. 4 Bonus
 
-Cerchia dei beneficiari
+<sup>1</sup> Il Governo decide in merito all'utilizzo di un eventuale bonus conformemente alla convenzione tra la Confederazione svizzera e il Cantone dei Grigioni del 4 luglio / 15 agosto 2003.
 
-La Cassa è a disposizione degli assicurati di cui all'articolo 77 capoverso 1 LADI.
-Art.
+###### Art. 5 Entrata in vigore
 
-5
+<sup>1</sup> Il presente regolamento sostituisce quello del 1° gennaio 1984[^4] ed entra in vigore[^5] dopo l'approvazione da parte della Confederazione[^6] insieme alla legge d'applicazione sul collocamento e l'assicurazione contro la disoccupazione[^7].
 
-Ufficio di pagamento
+Tabella modifiche - Secondo decisione
 
-Tutte le indennità vengono versate direttamente dalla Cassa giusta l'articolo 104 dell'ordinanza del Consiglio federale del
-31 agosto 1983 su l'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza.
-Art.
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 27.11.2007 | 01.01.2010 | atto normativo | prima versione | - |
 
-6
+Tabella modifiche - Secondo articolo
 
-Entrata in vigore e abrogazione del precedente regolamento
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 27.11.2007 | 01.01.2010 | prima versione | - |
 
-Il presente regolamento entra in vigore dopo la sua approvazione da parte dell'Ufficio federale dell'industria, delle arti e
-mestieri e del lavoro alla data dell'entrata in vigore 5 della LADI. Con esso viene abrogato il regolamento della Cassa di
-disoccupazione del Cantone dei Grigioni del 27 giugno 1977. 6
-Note finali
-1
-
-RS 837.0
-
-2
-
-CSC 545.250
-
-3
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4298; entrato in vigore il 1° gen. 2007
-
-4
-
-CSC 170.400
-
-5
-
-In vigore dal 1° gen. 1984
-
-6
-
-AGS 1977, 172 (non tradotto)
+[^1]: CSC 545.100
+[^2]: RS 837.0
+[^3]: RS 837.02
+[^4]: AGS 1983, 1226 e AGS 2002, FUC 2002_693
+[^5]: 1° gennaio 2010
+[^6]: Approvato dalla seco (Segreteria di Stato dell'economia) il 27 novembre 2009
+[^7]: CSC 545.100
