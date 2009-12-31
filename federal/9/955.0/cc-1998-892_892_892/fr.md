@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090201-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 concernant la lutte contre le blanchiment d’argent
 et le financement du terrorisme dans le secteur financier
 (Loi sur le blanchiment d’argent, LBA)1
-du 10 octobre 1997 (Etat le 1er février 2009)
+du 10 octobre 1997 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31quater, 34, al. 2, et 64bis de la constitution2,
@@ -123,8 +123,7 @@ c.
 
 font le commerce, pour leur propre compte ou pour celui de tiers, de billets
 de banque ou de monnaies, d’instruments du marché monétaire, de devises,
-de métaux précieux, de matières premières ou de valeurs mobilières
-(papiers-valeurs et droits-valeurs) et de leurs dérivés;
+de métaux précieux, de matières premières ou de valeurs mobilières (papiers-valeurs et droits-valeurs) et de leurs dérivés;
 
 d.
 
@@ -296,8 +295,8 @@ légalité est manifeste;
 b.
 
 des indices laissent supposer que des valeurs patrimoniales proviennent d’un
-crime, qu’une organisation criminelle (art. 260ter, ch. 1, CP20) exerce un pouvoir de disposition sur ces valeurs ou que celles-ci servent au financement du
-terrorisme (art. 260quinquies, al. 1, CP).
+crime, qu’une organisation criminelle (art. 260ter, ch. 1, CP20) exerce un
+pouvoir de disposition sur ces valeurs ou que celles-ci servent au financement du terrorisme (art. 260quinquies, al. 1, CP).
 
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
@@ -536,10 +535,10 @@ Art. 14
 
 Obligation d’obtenir une autorisation et de s’affilier
 
-1 Tout intermédiaire financier visé à l’art. 2, al. 3, qui n’est pas affilié à un orga-
+1 Tout intermédiaire financier visé à l’art. 2, al. 3, qui n’est pas affilié à un organis-
 
-nisme d’autorégulation reconnu doit demander à la FINMA l’autorisation d’exercer
-son activité. 33
+me d’autorégulation reconnu doit demander à la FINMA l’autorisation d’exercer son
+activité. 33
 2 L’autorisation lui est accordée s’il remplit les conditions suivantes:
 
 a.
@@ -868,11 +867,10 @@ garantir que les personnes et les organes de révision chargés du contrôle:
 2. présentent toutes garanties quant à une activité de contrôle irréprochable,
 3. sont indépendantes de la direction et de l’administration des intermédiaires financiers qu’ils doivent contrôler.
 
-2 Les organismes d’autorégulation de l’entreprise «La Poste Suisse» telle qu’elle est
-définie dans la loi fédérale du 30 avril 1997 sur la poste58 et des Chemins de fer
-fédéraux tels qu’ils sont définis dans la loi du 20 mars 1998 sur les Chemins de fer
-fédéraux59 doivent être indépendants de la direction. 60
+2 L’organisme d’autorégulation de La Poste Suisse au sens de la loi du 30 avril 1997
 
+sur l’organisation de La Poste58 et celui des entreprises de transport concessionnaires
+au sens de la loi du 20 mars 2009 sur le transport de voyageurs59 doivent être indépendants de la direction.60
 Art. 25
 
 Règlement
@@ -882,7 +880,6 @@ Règlement
 
 sont affiliés les obligations de diligence définies au chap. 2 et règlent les modalités
 d’application.
-
 56
 57
 
@@ -896,10 +893,11 @@ RS 311.0
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
-RS 783.0
-RS 742.31
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+RS 783.1
+RS 745.1
+Nouvelle teneur selon le ch. II 22 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
 
 955.0
 
@@ -1147,8 +1145,7 @@ qu’une demande suisse de renseignement doit être motivée;
 
 c.
 
-que la communication est dans l’intérêt de la personne concernée et que
-celle-ci y a consenti ou que les circonstances permettent de présumer son
+que la communication est dans l’intérêt de la personne concernée et que celle-ci y a consenti ou que les circonstances permettent de présumer son
 consentement.
 
 3 Le bureau de communication n’est pas autorisé à transmettre aux autorités étrangè-
@@ -1311,11 +1308,15 @@ Dispositions finales
 
 Art. 4191
 
-Exécution
+Mise en œuvre
 
-La FINMA et la Commission fédérale des maisons de jeu édictent, dans les limites
-de leurs attributions, les dispositions nécessaires à l’application de la présente loi,
-dans la mesure où celles-ci ne sont pas déjà mises en œuvre dans le cadre de l’autorégulation.
+1 Le Conseil fédéral édicte les dispositions nécessaires à la mise en œuvre de la
+
+présente loi.
+2 Il peut autoriser la FINMA et la Commission fédérale des maisons de jeu à édicter
+
+des dispositions d’exécution dans les domaines de portée restreinte, notamment de
+nature technique.
 Art. 42
 
 Dispositions transitoires
@@ -1344,17 +1345,18 @@ Modification du droit en vigueur
 Le code pénal92 est modifié comme suit:
 Art. 305bis, titre marginal
 …
-
 90
 91
+
 92
 
 18
 
 Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
+recommandations révisées du Groupe d’action financière, en vigueur depuis le
+1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
 RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
 
 955.0
