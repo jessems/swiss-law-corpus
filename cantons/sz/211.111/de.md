@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/83045/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/83046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf-layout"
 ---
@@ -21,24 +21,16 @@ beschliesst:
 
 # I. Organisation
 
-###### § 1 Zivilstandskreise
+###### § 1[^6] Zivilstandskreise
 
-<sup>1</sup> Das Zivilstandswesen ist Sache der Gemeinden. Sie werden zu diesem Zweck zu fünf Zivilstandskreisen zusammengefasst.
+<sup>1</sup> Das Zivilstandswesen ist Sache der Gemeinden. Sie werden zu diesem Zweck in zwei Zivilstandskreise zusammengefasst.
 
-<sup>2</sup> Die einzelnen Kreise umfassen das Gebiet folgender Gemeinden:
+<sup>2</sup> Die beiden Kreise umfassen das Gebiet folgender Gemeinden:
 
-| Zivilstandskreis Schwyz: | Schwyz, Ingenbohl, Muotathal, Morschach, Illgau, Riemenstalden, Gersau, Dienstleistungszentrum: Schwyz; |
-|---|---|
+- a) Zivilstandskreis Innerschwyz: Alpthal, Arth, Gersau, Illgau, Ingenbohl, Küssnacht, Lauerz, Morschach, Muotathal, Oberiberg, Riemenstalden, Rothenthurm, Sattel, Schwyz, Steinen, Steinerberg, Unteriberg, mit Dienstleistungszentrum (Zivilstandsamt) Schwyz;
+- b) Zivilstandskreis Ausserschwyz Altendorf, Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen, Reichenburg, Schübelbach, Tuggen, Vorderthal, Wangen, Wollerau, mit Dienstleistungszentrum (Zivilstandsamt) Freienbach.
 
-Zivilstandskreis Küssnacht: Arth, Steinen, Sattel, Lauerz, Steinerberg, Küssnacht, Dienstleistungszentrum: Küssnacht;
-
-Zivilstandskreis Einsiedeln: Rothenthurm, Oberiberg, Unteriberg, Alpthal, Einsiedeln, Dienstleistungszentrum: Einsiedeln;
-
-| Zivilstandskreis March: | Lachen, Altendorf, Galgenen, Vorderthal, Innerthal, Schübelbach, Tuggen, Wangen, Reichenburg, Dienstleistungszentrum: Lachen; |
-|---|---|
-| Zivilstandskreis Höfe: | Wollerau, Freienbach, Feusisberg Dienstleistungszentrum: Freienbach. |
-
-<sup>3</sup> Die als Dienstleistungszentren bezeichneten Gemeinden erfüllen für den Zivilstandskreis die Aufgaben des Zivilstandsamtes nach eidgenössischem und kantonalem Recht.
+<sup>3</sup> Die als Dienstleistungszentren bezeichneten Gemeinden erfüllen für den Zivilstandskreis die Aufgaben des ordentlichen Zivilstandsamtes sowie des Sonderzivilstandsamtes nach eidgenössischem und kantonalem Recht.
 
 ###### § 2 Aufsichtsbehörde
 
@@ -46,9 +38,9 @@ Zivilstandskreis Einsiedeln: Rothenthurm, Oberiberg, Unteriberg, Alpthal, Einsie
 
 <sup>2</sup> Das Zivilstandsinspektorat ist im Zivilstandswesen zuständig, soweit ihm das eidgenössische und kantonale Recht Aufgaben zuweist oder für die nicht eine andere Instanz zuständig ist.
 
-###### § 3 Zivilstandsbeamtinnen und Zivilstandsbeamte
+###### § 3[^7] Zivilstandsbeamtinnen und Zivilstandsbeamte
 
-<sup>1</sup> Das Dienstleistungszentrum stellt für das Zivilstandsamt mindestens eine Zivilstandsbeamtin oder einen Zivilstandsbeamten sowie eine Stellvertreterin oder einen Stellvertreter an.
+<sup>1</sup> Das Dienstleistungszentrum stellt für das Zivilstandsamt mindestens eine Zivilstandsbeamtin oder einen Zivilstandsbeamten sowie eine Stellvertreterin oder einen Stellvertreter an und teilt dies dem Zivilstandsinspektorat umgehend mit.
 
 <sup>2</sup> Die Anstellungsvoraussetzungen richten sich insbesondere nach den Bestimmungen des Bundesrechts.
 
@@ -64,11 +56,13 @@ Zivilstandskreis Einsiedeln: Rothenthurm, Oberiberg, Unteriberg, Alpthal, Einsie
 
 <sup>3</sup> Die Verträge bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungsrates. Kommt ein Vertrag nicht zu Stande, so legt der Regierungsrat die Mindestbestimmungen gemäss Abs. 2 abschliessend fest.
 
-###### § 5 Amtsräume
+###### § 5[^8] Amtsräume
 
 <sup>1</sup> Das Dienstleistungszentrum stellt zweckdienliche Räumlichkeiten zur Vornahme der zivilstandsamtlichen Verrichtungen zur Verfügung.
 
-<sup>2</sup> Es sorgt für die sichere Aufbewahrung der Zivilstandsregister und Belege gemäss den bundes- und kantonalrechtlichen Bestimmungen sowie den Weisungen der Aufsichtsbehörde.
+<sup>2</sup> Jede Gemeinde im Zivilstandskreis kann ein Trauungslokal zur Verfügung stellen. Die Kostenfolgen sind im Zusammenarbeitsvertrag zu regeln.
+
+<sup>3</sup> Das Dienstleistungszentrum sorgt für die sichere Aufbewahrung der Zivilstandsregister und Belege gemäss den bundes- und kantonalrechtlichen Bestimmungen sowie den Weisungen der Aufsichtsbehörde.
 
 ###### § 6 Drittkosten
 
@@ -86,7 +80,7 @@ Amtssprache ist deutsch.
 
 Wer ein Kind unbekannter Abstammung findet, hat sofort die Vormundschaftsbehörde des Fundortes zu benachrichtigen.
 
-###### § 9 von Anzeige Todesfällen
+###### § 9 Anzeige von Todesfällen
 
 <sup>1</sup> Todesfälle sind dem Zivilstandsamt anzuzeigen.
 
@@ -94,30 +88,26 @@ Wer ein Kind unbekannter Abstammung findet, hat sofort die Vormundschaftsbehörd
 
 <sup>3</sup> Die zuständige Amtsstelle hat den Todesfall unverzüglich dem Zivilstandsamt ihres Zivilstandskreises schriftlich mitzuteilen. Die ärztliche Todesbescheinigung und die hinterlegten Dokumente sind der Meldung beizulegen.
 
-###### § 10[^6] Zivilstandsereignisse mit Auslandbezug
+###### § 10[^9] Zivilstandsereignisse mit Auslandbezug
 
-<sup>1</sup> Die Zivilstandsämter haben dem Zivilstandsinspektorat die vorgelegten Ausweise in folgenden Fällen zur Prüfung zu unterbreiten:
+Ist eine ausländische Person von einem in der Schweiz zu beurkundenden Zivilstandsereignis betroffen, deren Daten im Infostar nicht abrufbar sind, oder ist auf die Namensführung ausländisches Recht anwendbar, kann das Zivilstandsamt die Akten dem Zivilstandsinspektorat zur Prüfung unterbreiten.
 
-- a) Namensführungen, sofern ausländisches Recht auf den Namen anwendbar ist oder sein könnte;
-- b) Kindesanerkennungen, sofern der das Kind anerkennende Vater oder das Kind nicht Schweizer Bürger ist;
-- c) Ehevorbereitungsverfahren, wenn die Braut oder der Bräutigam das Schweizer Bürgerrecht nicht besitzt;
-- d) Vorverfahren zur Eintragung einer Partnerschaft, wenn eine Partnerin oder ein Partner das Schweizer Bürgerrecht nicht besitzt.
+###### § 11[^10] Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
 
-<sup>2</sup> Das Zivilstandsinspektorat kann einen Zivilstandskreis von der Vorlegungspflicht ganz oder teilweise befreien.
+Im Kanton ergangene Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind dem zuständigen Zivilstandsamt zur weiteren Veranlassung zuzustellen.
 
-###### § 11 Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
+###### § 12[^11] Ausländische Entscheidungen oder Urkunden
 
-Im Kanton erlassene Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind dem Zivilstandsinspektorat zuhanden des zuständigen Zivilstandsamtes zur weiteren Veranlassung zuzustellen.
+Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Zivilstand ist auf Verfügung des Zivilstandsinspektorates zuständig:
 
-###### § 12 Ausländische Entscheidungen oder Urkunden
-
-Für die Eintragung von ausländischen Entscheidungen und Urkunden ist auf Verfügung des Zivilstandsinspektorates das Zivilstandsamt des Kreises des schwyzerischen Heimatortes zuständig.
+- a) das Zivilstandsamt des schwyzerischen Heimatortes, wenn es sich um Personen mit Schweizer Bürgerrecht handelt;
+- b) das Zivilstandsamt gemäss Bundesrecht, wenn es sich um Personen ohne Schweizer Bürgerrecht handelt.
 
 # IV. Verfahrens- und Strafbestimmungen
 
 ###### § 13 Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.[^7]
+<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.[^12]
 
 <sup>2</sup> Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 
@@ -129,31 +119,27 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden ist auf Verf�
 
 ###### § 15 Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^8] richten sich nach den Vorschriften über die Strafprozessordnung.[^9]
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^13] richten sich nach den Vorschriften über die Strafprozessordnung.[^14]
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 16 Rückerfassung Infostar
+###### § 16[^15] Rückerfassung Infostar
 
-<sup>1</sup> Neben der nach Bundesrecht vorgeschriebenen ereignisbezogenen Rückerfassung hat durch die Zivilstandskreise eine systematische Rückerfassung und Überführung von Personendaten in das elektronische Personenstandsregister zu erfolgen.
-
-<sup>2</sup> Die systematische Rückerfassung bezieht sich auf die seit dem 1. Januar 1988 neu angelegten Familienregisterblätter. Eine weiter gehende Rückerfassung ist den Zivilstandskreisen überlassen.
-
-<sup>3</sup> Diese systematische Rückerfassung muss am 31. Dezember 2008 abgeschlossen sein.
+Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Familienregisters im Infostar zu erfassen.
 
 ###### § 17 Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^10] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^16] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^11]
+- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^17]
 
 § 1 Abs. 1
 
 <sup>1</sup> Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 
-- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^12]
+- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^18]
 
 § 21 Abs. 2
 
@@ -163,19 +149,25 @@ Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen 
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^13] am 1. Januar 2004[^14] in Kraft.
+<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^19] am 1. Januar 2004[^20] in Kraft.
 
-[^1]: GS 20-434 mit Änderung vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a).
+[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a) und vom 23. März 2010 (GS 22-106).
 [^2]: SR 210.
 [^3]: SR 210.
 [^4]: SR 211.112.1.
 [^5]: SRSZ 210.100.
-[^6]: Abs. 1 Bst. d neu eingefügt am 19. Dezember 2006.
-[^7]: SRSZ 234.110.
-[^8]: SR 211.112.1.
-[^9]: SRSZ 233.110.
-[^10]: GS 17-725.
-[^11]: SRSZ 113.111.
-[^12]: SRSZ 575.111.
-[^13]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003.
-[^14]: Abl 2003 1838; Änderung vom 19. Dezember 2006 ist am 1. Januar 2007 (Abl 2007 51) in Kraft getreten.
+[^6]: Fassung vom 23. März 2010.
+[^7]: Abs. 1 in der Fassung vom 23. März 2010.
+[^8]: Abs. 2 und 3 (neu) in der Fassung vom 23. März 2010.
+[^9]: Fassung vom 23. März 2010.
+[^10]: Fassung vom 23. März 2010.
+[^11]: Fassung vom 23. März 2010.
+[^12]: SRSZ 234.110.
+[^13]: SR 211.112.1.
+[^14]: SRSZ 233.110.
+[^15]: Fassung vom 23. März 2010.
+[^16]: GS 17-725.
+[^17]: SRSZ 113.111.
+[^18]: SRSZ 575.111.
+[^19]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
+[^20]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51) und vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267) in Kraft getreten.
