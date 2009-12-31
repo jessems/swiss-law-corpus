@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordinanza del 7 giugno 2004 sul sistema di informazione Ordipro del Dipartimento federale degli affari esteri (Ordinanza Ordipro)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Dipartimento federale degli affari esteri
 235.21
 
 (Ordinanza Ordipro)
-del 7 giugno 2004 (Stato 1° gennaio 2009)
+del 7 giugno 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 della legge federale del 24 marzo 20001 sul trattamento di dati
@@ -63,7 +63,8 @@ RS 235.2
 2
 RS 192.12
 3
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
 4
 RS 0.191.01
 5
@@ -173,15 +174,17 @@ w.8 luogo di nascita.
 
 2
 
-Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
 RS 831.10
-Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-
-Sistema d'informazione Ordipro del DFAE
-
-Art. 3a9
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
 
 235.21
+
+O Ordipro
+
+Art. 3a9
 
 Registrazione corrente del numero d’assicurato AVS
 
@@ -245,7 +248,7 @@ l’Ufficio federale di polizia (fedpol);
 
 d.
 
-Ufficio federale della migrazione (UFM)12
+Segreteria di Stato della migrazione (SEM)12;
 
 e.
 
@@ -256,11 +259,13 @@ f.
 la cassa cantonale di compensazione di Ginevra;
 
 Introdotto dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.021).
+vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 831.101
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 3
 
@@ -269,7 +274,7 @@ cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Protezione dei dati
 
 g.13 la cassa di compensazione di Berna;
-h.14 il Servizio di analisi e prevenzione.
+h.14 il Servizio delle attività informative della Confederazione.
 3 Gli uffici cantonali per i controlli ai veicoli e la circolazione stradale sono autoriz-
 
 zati ad accedere ai dati esclusivamente per il controllo dei veicoli e per chiarimenti
@@ -292,7 +297,7 @@ I dati sono comunicati ad intervalli regolari agli enti ed agli istituti privati
 qui di seguito per lo svolgimento dei compiti affidati loro per legge:
 a.
 
-UFM15;
+SEM;
 
 b.
 
@@ -322,33 +327,33 @@ g.
 alle autorità per la tassa d’esenzione dall’obbligo militare della Confederazione e dei Cantoni, esclusivamente per quel che riguarda i cittadini svizzeri
 tra i 20 ed i 30 anni;
 
-h.16 ai servizi competenti per la tenuta dei registri degli abitanti;
-i.17 all’UCC per l’attribuzione e la comunicazione del numero d’assicurato
+h.15 ai servizi competenti per la tenuta dei registri degli abitanti;
+i.16 all’UCC per l’attribuzione e la comunicazione del numero d’assicurato
 AVS.
 
 13
 14
+
 15
 16
-17
 
 4
 
-Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-Introdotta dal n. 11 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
+Introdotta dal n. 11 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
+n. II 11 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della
+Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.021).
+vigore dal 1° gen. 2008 (RU 2007 6719).
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.021).
-
-Sistema d'informazione Ordipro del DFAE
-
-Art. 8
+vigore dal 1° gen. 2008 (RU 2007 6719).
 
 235.21
+
+O Ordipro
+
+Art. 8
 
 Comunicazione dei dati a persone
 
@@ -376,7 +381,7 @@ Diritto di ricevere informazioni
 
 servizi competenti di cui all’articolo 4 informazioni sui dati raccolti che la concernono.
 2 Le informazioni sono rilasciate per scritto e sono gratuite.
-3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199218 sulla protezione
+3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199217 sulla protezione
 dei dati, le informazioni possono essere rifiutate, limitate o differite.
 
 Art. 11
@@ -404,9 +409,9 @@ to dei dati che disciplina le misure di organizzazione e sicurezza e il controll
 trattamento dei dati.
 2 Nei settori di loro competenza prendono adeguate misure organizzative e tecniche
 
-conformemente alle disposizioni relative al diritto sulla protezione dei dati,.
+conformemente alle disposizioni relative al diritto sulla protezione dei dati.
 
-18
+17
 
 RS 235.1
 
@@ -466,11 +471,11 @@ hanno trattato all’Archivio federale.
 
 6
 
-Sistema d'informazione Ordipro del DFAE
-
 235.21
 
-Sezione 5:19 Disposizioni finali
+O Ordipro
+
+Sezione 5:18 Disposizioni finali
 Art. 17a
 
 Disposizioni transitorie concernenti la modifica del 21 novembre
@@ -479,18 +484,18 @@ Disposizioni transitorie concernenti la modifica del 21 novembre
 Il numero d’assicurato AVS delle persone già iscritte in Ordipro al momento della
 prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
 registrato. La procedura è disciplinata dagli articoli 133bis e 134quater dell’ordinanza
-del 31 ottobre 194720 sull’assicurazione per la vecchiaia e per i superstiti.
+del 31 ottobre 194719 sull’assicurazione per la vecchiaia e per i superstiti.
 
-Sezione 6: 21 Entrata in vigore
+Sezione 6: 20 Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° luglio 2004.
 
+18
 19
 20
-21
 
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.021).
+vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 831.101
 Originaria Sez. 5.
 
@@ -534,7 +539,7 @@ europea per le ricerche nucleari per determinare lo statuto giuridico di questa 
 
 8
 
-Sistema d'informazione Ordipro del DFAE
+O Ordipro
 
 235.21
 
@@ -574,16 +579,16 @@ a determinare lo statuto giuridico del Centro in Svizzera (RS 0.192.122.972.11).
 
 Protezione dei dati
 
-Allegato 222
+Allegato 221
 (art. 5 cpv. 4)
 
 Matrice di accesso
 
-22
+21
 
 10
 
 Il testo dell’all. 2 non è pubblicato né nella RU né nella RS. Se ne possono ordinare
 estratti alla Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e
-presso le altre organizzazioni internazionali a Ginevra, casella postale 194,
-1211 Ginevra 20.
+presso le altre organizzazioni internazionali a Ginevra, casella postale 194, 1211 Ginevra
+20.
