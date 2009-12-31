@@ -4,8 +4,8 @@ sr: "748.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/570"
 title: "Ordonnance du 17 août 2005 sur la facilitation d'horaires et sur la coordination des créneaux horaires sur les aéroports"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20051001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans les aéroports
 748.131.2
 
 (Ordonnance sur la coordination des créneaux horaires)
-du 17 août 2005 (Etat le 6 septembre 2005)
+du 17 août 2005 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1 en relation avec les art. 3, al. 3, ainsi que les art. 92 et 109 de la loi
@@ -182,12 +182,18 @@ Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er octobre 2005.
 2 Elle s’appliquera jusqu’à l’entrée en vigueur d’une réglementation légale correspondante dans la législation aérienne, mais au plus tard jusqu’au 31 décembre 2009.
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2011.7
 
 5
 6
+7
 
 RS 170.32
 RS 748.01
+Introduit par le ch. I de l'O du 16 déc. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 7089).
 
 3
 
