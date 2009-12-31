@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105061/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Art. 5
 Regierungsstatthalter
 1 Die Regierungsstatthalter überwachen den Vollzug der Epidemien- und Tuberkulosegesetzgebung in
 
-ihrem Amtsbezirk.
+ihrem Verwaltungskreis [Fassung vom 14. 10. 2009] .
 2 Sie gewährleisten die Durchführung der von der Gesundheits- und Fürsorgedirektion [Fassung vom 10.
 
 3. 1993], dem Kantonsarztamt [Fassung vom 10. 3. 1993] oder von deren Beauftragten verfügten
@@ -201,8 +201,9 @@ Mass von Impfreaktionen übersteigen, sofern der Schaden nicht anderweitig gedec
 
 Art. 19
 Impfzeugnisse
-Die Zuständigkeit zur Beglaubigung von internationalen Impfzeugnissen kann auf die
-Regierungsstatthalter oder die Gemeinden übertragen werden.
+Die Zuständigkeit zur Beglaubigung von internationalen Impfzeugnissen kann auf die Gemeinden
+[Fassung vom 14. 10. 2009] übertragen werden.
+
 5. Anordnungen zur Epidemienbekämpfung
 Art. 20
 Ärztliche Überwachung
@@ -389,8 +390,9 @@ zuständigen Amtsärzten zugewiesenen Rechte und Pflichten (Zustimmung zu Umsarg
 der Bestattungsbehörden, Ermächtigung zu Einbalsamierungen) auf Privatärzte übertragen.
 Art. 38
 Leichenpässe
-Die für Leichentransporte ins Ausland erforderlichen Leichenpässe werden durch die
-Regierungsstatthalter ausgestellt.
+Die für Leichentransporte ins Ausland erforderlichen Leichenpässe werden durch die Gemeinden
+[Fassung vom 14. 10. 2009] ausgestellt.
+
 8. Berichterstattung; Bundesbeiträge
 Art. 39
 1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] erstattet alljährlich Bericht zuhanden
@@ -526,3 +528,5 @@ Die Regierungsratsbeschlüsse Nr.1618 vom 24. Mai 1978 und Nr. 0541 vom 4. Febru
 aufgehoben.
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010

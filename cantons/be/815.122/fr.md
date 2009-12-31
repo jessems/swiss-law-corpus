@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105061/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -59,7 +59,9 @@ que remplaçants du médecin cantonal et en collaboration avec ce dernier.
 possible. Le Conseil-exécutif fixe l'indemnité qui leur sera versée.
 Art. 5
 Préfets
-1 Les préfets surveillent l'application dans leur district de la législation sur les épidémies et la tuberculose.
+1 Les préfets surveillent l'application dans leur arrondissement administratif [Teneur du 14. 10. 2009] de la
+
+législation sur les épidémies et la tuberculose.
 2 Ils veillent à l'exécution des mesures décidées par la Direction de la santé publique et de la prévoyance
 
 sociale [Teneur du 10. 3. 1993] , par l'Office du médecin cantonal [Teneur du 10. 3. 1993] ou par les
@@ -203,8 +205,9 @@ d'une autre manière.
 faute grossière.
 Art. 19
 Certificats de vaccination
-La législation des certificats de vaccination internationaux peut être confiée aux préfets ou aux
-communes.
+La législation des certificats de vaccination internationaux peut être confiée aux communes [Teneur du 14.
+10. 2009].
+
 5. Mesures de lutte contre les épidémies
 Art. 20
 Surveillance médicale
@@ -391,8 +394,8 @@ médecin.
 obligations conférés par l'ordonnance fédérale aux médecins officiels compétents.
 Art. 38
 Laissez-passer pour cadavres
-Les laissez-passer exigés pour les transports de cadavres à destination de l'étranger sont établis par le
-Conseil-exécutif.
+Les laissez-passer exigés pour les transports de cadavres à destination de l'étranger sont établis par les
+communes [Teneur du 14. 10. 2009] .
 8. Rapports; subventions fédérales
 Art. 39
 1 La Direction de la santé publique et de la prévoyance sociale [Teneur du 10. 3. 1993] présente chaque
@@ -527,3 +530,6 @@ ROB 06–116; en vigueur dès le 1. 1. 2007
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
