@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18465/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -232,9 +232,7 @@ Art. 19
 Défrichement
 a) Procédure (art. 18 al. 2 et 6 LFCN)
 1 La durée de l’enquête publique est de trente jours.
-2 Toutefois, la demande de défrichement liée à une demande de permis de
-construire est mise à l’enquête publique simultanément pendant quatorze
-jours.
+2…
 Art. 20
 b) Taxe de compensation (art. 19 LFCN)
 L’autorité compétente soumet, le cas échéant, l’autorisation de
@@ -262,6 +260,7 @@ défrichement au paiement d’une contribution de plus-value. Cette
 condition doit figurer dans l’autorisation.
 2 La Direction arrête le montant de la contribution après avoir pris le
 préavis de la Commission d’acquisition d’immeubles. En cas de
+défrichement lié à l’exploitation d’une gravière, la contribution de plusvalue s’élève à 50 centimes par mètre cube de matériaux exploitables.
 
 6
 
@@ -269,8 +268,8 @@ Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
-défrichement lié à l’exploitation d’une gravière, la contribution de plusvalue s’élève à 50 centimes par mètre cube de matériaux exploitables.
 3 La contribution de plus-value est affectée au fonds de réserve des forêts
+
 domaniales. Elle doit être utilisée exclusivement dans un but de
 conservation de l’ensemble des forêts du canton. La gestion des
 contributions perçues fait l’objet d’une comptabilité distincte.
@@ -1000,6 +999,9 @@ Approbation
 Les articles 24, 32, 37, 38, 39 al. 1 et 3 et 47 à 52 ont été approuvés par le
 Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication le 4.4.2002.
+La modification du 30.9.2008 relative à l’article 33a a été approuvée par le
+Département fédéral de l’environnement, des transports, de l’énergie et de
+la communication le 20.2.2009.
 
 23
 

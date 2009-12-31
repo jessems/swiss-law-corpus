@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18465/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -238,9 +238,7 @@ Art. 19
 Rodung
 a) Verfahren (Art. 18 Abs. 2 und 6 WSG)
 1 Das Gesuch wird dreissig Tage lang öffentlich aufgelegt.
-2 Erfolgt das Rodungsgesuch jedoch im Zusammenhang mit einem
-Baugesuch, so wird es gleichzeitig mit diesem während vierzehn Tagen
-öffentlich aufgelegt.
+2…
 Art. 20
 
 b) Ersatzabgabe (Art. 19 WSG)
@@ -270,6 +268,7 @@ in der Bewilligung aufzuführen.
 Stellungnahme der Kommission für Grundstückerwerb eingeholt hat. Bei
 einer Rodung im Zusammenhang mit der Nutzung einer Kiesgrube beträgt
 die Mehrwertabgabe 50 Rappen pro Kubikmeter nutzbaren Materials.
+
 6
 
 Wald und Schutz vor Naturereignissen – R
@@ -1055,6 +1054,9 @@ Genehmigung
 Die Artikel 24, 32, 37, 38, 39 Abs. 1 und 3 und 47–52 sind vom
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und
 Kommunikation am 4.4.2002 genehmigt worden.
+Die Änderung vom 30.9.2008 betreffend den Artikel 33a ist am 20.2.2009
+vom eidgenössischen Departement für Umwelt, Verkehr, Energie und
+Kommunikation genehmigt worden.
 
 Anhang 1
 (Art. 1 des Reglements)
@@ -1074,16 +1076,17 @@ Einzugsgebiet des Motélon gelegenen Gebiete der Gemeinden
 Bas-Intyamon und Gruyères, ohne die in den Einzugsgebieten der
 Aergera und der Sense gelegenen Gebiete der Gemeinden Cerniat,
 Charmey, Jaun und La Roche
-4. Kreis: Oberer Greyerzbezirk
-Die Gemeinden Bas-Intyamon, Bulle, Grandvillard, Gruyères,
-Haut-Intyamon, Morlon, Le Pâquier, Sâles, La Tour-de-Trême,
-Vaulruz und Vuadens des Geryerzbezirks sowie die
+
 24
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
+4. Kreis: Oberer Greyerzbezirk
+Die Gemeinden Bas-Intyamon, Bulle, Grandvillard, Gruyères,
+Haut-Intyamon, Morlon, Le Pâquier, Sâles, La Tour-de-Trême,
+Vaulruz und Vuadens des Geryerzbezirks sowie die
 Gemeindewälder von Bulle, Vaulruz und Vuadens auf dem
 Gemeindegebiet von Semsales, ohne die im Einzugsgebiet des
 Motélon gelegenen Gebiete der Gemeinden Bas-Intyamon und
