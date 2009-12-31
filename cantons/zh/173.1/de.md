@@ -1,102 +1,110 @@
 ---
 jurisdiction: "ZH"
 number: "173.1"
-title: "Gesetz über die Bezirksverwaltung"
+title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "1999-07-01"
-source: "https://zh.odat.ch/cc/173.1-025.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/173.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Bezirksverwaltung
+Bezirksverwaltungsgesetz (BezVG)[^1]
 
-(vom 10. März 1985)[^1]
+(vom 10. März 1985)[^2]
 
 # A. Bezirkseinteilung
 
 ###### § 1 Bezirkseinteilung
 
-Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, Meilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, Dielsdorf und Dietikon eingeteilt.[^2]
+<sup>1</sup> Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, Meilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, Dielsdorf und Dietikon eingeteilt.[^3]
 
-Die Bezirkshauptorte und die politischen Gemeinden, welche den Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
+<sup>2</sup> Die Bezirkshauptorte und die politischen Gemeinden, welche den Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
 
-Die staatliche Verwaltung ist in Bezirke gegliedert, soweit sie dezentralisiert ist und die Gesetzgebung nichts anderes bestimmt.
+<sup>3</sup> Die staatliche Verwaltung ist in Bezirke gegliedert, soweit sie dezentralisiert ist und die Gesetzgebung nichts anderes bestimmt.
 
 # B. Allgemeine Bestimmungen
 
-###### § 2 1. Bezirksverwaltungsbehörden
+###### § 2[^4] Bezirksverwaltungsbehörden
 
-Bezirksbehörden sind insbesondere die Bezirksräte, die Statthalterämter, die Bezirksschulpflegen, die Bezirksjugendkommissionen und die Bezirkskirchenpflegen.
+Bezirksbehörden sind insbesondere die Bezirksräte, die Statthalterämter, die Bezirksschulpflegen und die Bezirksjugendkommissionen.
 
-###### § 3 2. Unabhängigkeit
+###### § 3 Unabhängigkeit
 
 Die Bezirksbehörden sind beim Entscheid über eine Strafsache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenommen bei der Rückweisung durch eine höhere Instanz.
 
-###### § 4 3. Geschäftsordnung
+###### § 4 Geschäftsordnung
 
-Die Bezirksbehörden konstituieren sich selbst. Für die Konstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– 68 des Gemeindegesetzes[^3] sinngemäss.
+<sup>1</sup> Die Bezirksbehörden konstituieren sich selbst. Für die Konstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– 68 des Gemeindegesetzes[^5] sinngemäss.
 
-Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse einzelnen Angestellten übertragen.[^4]
+<sup>2</sup> Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse einzelnen Angestellten übertragen.[^6]
 
-§§ 5–6.[^5]
+§§ 5–6.[^7]
 
-###### § 7 6. Amtsräume
+###### § 7 Amtsräume
 
 Der Staat stellt den Bezirksbehörden die Amtsräume zur Verfügung.
 
-###### § 8 7. Berichterstattung
+###### § 8 Berichterstattung
 
 Die Bezirksbehörden erstatten den vorgesetzten Behörden jährlich Bericht über ihre Tätigkeit.
 
 # C. Einzelne Behörden
 
-###### § 9 1. Bezirksrat – a) Bestellung
+###### § 9 Bezirksrat – a. Bestellung
 
-Der Kantonsrat kann die Zahl der Mitglieder und Ersatzleute eines Bezirksrats erhöhen.
+<sup>1</sup> Die Stimmberechtigten eines Bezirks wählen[^1]
 
-Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.[^4]
+- a. die Statthalterin oder den Statthalter als Präsidentin bzw. Präsidenten des Bezirksrates,
+- b. vier weitere Mitglieder in den Bezirken Zürich und Winterthur und zwei weitere Mitglieder in übrigen Bezirken,
+- c. zwei Ersatzmitglieder.
 
-Der Ratsschreiber leitet unter der Aufsicht des Präsidenten die Kanzlei.
+<sup>2</sup> Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.[^6]
 
-###### § 10 b) Aufgaben
+<sup>3</sup> Der Ratsschreiber leitet unter der Aufsicht des Präsidenten die Kanzlei.
 
-Dem Bezirksrat obliegen vor allem die Aufsicht über die Gemeinden und der Entscheid über Rechtsmittel in Gemeindesachen; besondere Bestimmungen sind vorbehalten.
+###### § 10 b. Aufgaben
 
-Der Bezirksrat besorgt die Bezirksaufgaben, für die keine andere Behörde zuständig ist.
+<sup>1</sup> Dem Bezirksrat obliegen vor allem die Aufsicht über die Gemeinden und der Entscheid über Rechtsmittel in Gemeindesachen; besondere Bestimmungen sind vorbehalten.
 
-###### § 11 2. Statthalteramt – a) Bestellung
+<sup>2</sup> Der Bezirksrat besorgt die Bezirksaufgaben, für die keine andere Behörde zuständig ist.
 
-Der Statthalter leitet das Statthalteramt und übt dessen Entscheidungsbefugnisse aus. Er bestimmt mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Er teilt ihnen die Aufgaben zu.
+###### § 11 Statthalteramt – a. Bestellung
 
-###### § 12 b) Aufgaben
+Die Statthalterin oder der Statthalter[^1] leitet das Statthalteramt und übt dessen Entscheidungsbefugnisse aus. Sie oder er bestimmt mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Sie oder er teilt ihnen die Aufgaben zu.
 
-Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.
+###### § 12 b. Aufgaben
 
-Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
+<sup>1</sup> Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.
+
+<sup>2</sup> Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
+
+<sup>3</sup> Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.[^8]
 
 # D. Schlussbestimmungen
 
-###### § 13 1. Aufhebung bisherigen Rechts
+###### § 13 Aufhebung bisherigen Rechts
 
 Die nachstehenden Gesetze werden aufgehoben:
 
-- a) das Gesetz betreffend die Einteilung des Kantons in Bezirke, Wahlkreise und politische Gemeinden vom 28. April 1878,
-- b) das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
-- c) das Gesetz betreffend die Organisation der Bezirksbehörden vom 24. März 1901.
+- a. das Gesetz betreffend die Einteilung des Kantons in Bezirke, Wahlkreise und politische Gemeinden vom 28. April 1878,
+- b. das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
+- c. das Gesetz betreffend die Organisation der Bezirksbehörden vom 24. März 1901.
 
-###### § 14 2. Änderung bisherigen Rechts
+###### § 14 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^6]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^9]
 
 ###### § 15
 
-Dieses Gesetz untersteht der Volksabstimmung.
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^7].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10].
 
-# Anhang Die Bezirke, ihre Hauptorte und die zugehörigen politischen Gemeinden[^8]
+# Anhang
+
+# Die Bezirke, ihre Hauptorte und die zugehörigen politischen Gemeinden[^11]
 
 ## Bezirk Zürich:
 
@@ -146,12 +154,15 @@ Hauptort Dielsdorf. Zugehörige Gemeinden: Bachs, Boppelsen, Buchs, Dällikon, D
 
 Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L., Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-[^1]: OS 49, 363.
-[^2]: 173.4.
-[^3]: 131.1.
-[^4]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^5]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^6]: Text siehe OS 49, 363.
-[^7]: In Kraft seit 1. Juli 1985 (OS 49, 369).
-[^8]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
-[^9]: 177.1.
+[^1]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^2]: OS 49, 363.
+[^3]: LS 173.4.
+[^4]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^5]: LS 131.1.
+[^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^7]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^8]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^9]: Text siehe OS 49, 363.
+[^10]: In Kraft seit 1. Juli 1985 (OS 49, 369).
+[^11]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
+[^12]: LS 177.1.
