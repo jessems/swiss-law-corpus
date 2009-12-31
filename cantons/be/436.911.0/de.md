@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.0"
 title: "Statut der deutschsprachigen Pädagogischen Hochschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/113363/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/113378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
 format: "pdf"
 ---
@@ -128,7 +128,7 @@ Kultur,
 
 f
 
-Qualitätsmanagement und Evaluation,
+Qualitätsmanagement, [Fassung vom 11. 11. 2009]
 
 g
 
@@ -377,6 +377,28 @@ Arbeitsweise regelt.
 4 Das Reglement wird durch die Rektorin oder den Rektor genehmigt.
 
 2.5 Weitere Organisationseinheiten
+Art. 11a [Eingefügt am 11. 11. 2009]
+Zentrum für Bildungsevaluation
+Das Zentrum für Bildungsevaluation übernimmt insbesondere folgende Aufgaben:
+a
+
+Es erbringt Dienstleistungen im Bereich Qualitätsmanagement und Evaluation des Schul- und
+Bildungswesens.
+
+b
+
+Es betreibt Forschung und Entwicklung im Bereich Bildungsevaluation.
+
+c
+
+Es wirkt in Aus- und Weiterbildungsangeboten der Pädagogischen Hochschule im Bereich
+Bildungsevaluation mit.
+
+d
+
+Es wirkt im Qualitätsmanagement der Pädagogischen Hochschule im Rahmen des
+Qualitätsentwicklungskonzepts mit.
+
 Art. 12
 Zentrum für Bildungsinformatik
 Das Zentrum für Bildungsinformatik übernimmt insbesondere folgende Aufgaben:
@@ -442,7 +464,7 @@ Kommission für Forschung und Entwicklung,
 
 d
 
-Kommission für Qualitätsmanagement und Akkreditierung.
+Kommission für Qualitätsmanagement. [Fassung vom 11. 11. 2009]
 
 Art. 15
 Wahlverfahren
@@ -560,6 +582,7 @@ c
 Sie ist für das Controlling der Forschungs- und Entwicklungsprojekte zuständig.
 
 Art. 23
+
 3. Beschlussfähigkeit und Beschlussfassung
 1 Die Kommission für Forschung und Entwicklung ist beschlussfähig, wenn mindestens vier Mitglieder
 
@@ -572,15 +595,14 @@ Art. 24
 1 Die Kommission für Forschung und Entwicklung erlässt ein Reglement, welches insbesondere das
 
 Verfahren der Antragstellung sowie die Arbeitsweise der Kommission regelt.
-
 2 Das Reglement wird durch den Schulrat genehmigt.
 
 Art. 25
-Kommission für Qualitätsmanagement und Akkreditierung
-1. Zusammensetzung
-1 Die Kommission für Qualitätsmanagement und Akkreditierung steht unter dem Präsidium eines Mitglieds
+Kommission für Qualitätsmanagement
+1. Zusammensetzung [Fassung vom 11. 11. 2009]
+1 Die Kommission für Qualitätsmanagement steht unter dem Präsidium eines Mitglieds der Schulleitung.
 
-der Schulleitung.
+[Fassung vom 11. 11. 2009]
 2 Im Übrigen setzt sie sich zusammen aus
 
 a
@@ -589,7 +611,8 @@ einem Mitglied der Schulleitung,
 
 b
 
-je einer Mitarbeiterin oder einem Mitarbeiter der sechs Institute,
+je der Mitarbeiterin oder dem Mitarbeiter der sechs Institute, die oder der für das
+Qualitätsmanagement zuständig ist, [Fassung vom 11. 11. 2009]
 
 c
 
@@ -597,46 +620,53 @@ einer Vertreterin oder einem Vertreter der Vereinigung der Studierenden,
 
 d
 
-der oder dem Beauftragten des Rektoratsstabs für Qualitätsmanagement und Evaluation mit
-beratender Stimme.
+der Leiterin oder dem Leiter des Zentrums für Bildungsevaluation, [Fassung vom 11. 11. 2009]
 
-3 Die Amtsdauer der Mitglieder beträgt zwei Jahre. Zweimalige Wiederwahl ist möglich.
+e
 
+der oder dem Beauftragten des Rektoratsstabs für Qualitätsmanagement mit beratender Stimme.
+[Eingefügt am 11. 11. 2009]
+
+3 Die Amtsdauer der Mitglieder gemäss Absatz 2 Buchstaben a und c beträgt zwei Jahre. Zweimalige
+
+Wiederwahl ist möglich. [Fassung vom 11. 11. 2009]
 Art. 26
 2. Aufgaben
-Die Kommission für Qualitätsmanagement und Akkreditierung erfüllt insbesondere folgende Aufgaben:
+Die Kommission für Qualitätsmanagement erfüllt insbesondere folgende Aufgaben: [Fassung vom 11. 11.
+2009]
+
 a
 
-Sie berät die Schulleitung in strategischen und operativen Fragen der Evaluation, der
-Qualitätsentwicklung und der Akkreditierung.
+Sie berät die Schulleitung in Fragen des Qualitätsmanagements der Pädagogischen Hochschule.
+[Fassung vom 11. 11. 2009]
 
 b
 
-Sie stellt Instrumente zur Verfügung zur Überprüfung der Qualität von Lehre, Forschung und
-Entwicklung, Dienstleistungen und Betrieb.
+... [Aufgehoben am 11. 11. 2009]
 
 c
 
-Sie erarbeitet Massnahmen zur Qualitätsentwicklung und initialisiert deren Umsetzung.
+Sie erarbeitet zuhanden der Rektorin oder des Rektors Vorschläge für die Weiterentwicklung des
+Qualitätsentwicklungskonzepts der Pädagogischen Hochschule. [Fassung vom 11. 11. 2009]
 
 d
 
-Sie fördert die Akkreditierung der Pädagogischen Hochschule und ihrer Studiengänge durch
-externe Organisationen.
+... [Aufgehoben am 11. 11. 2009]
 
 Art. 27
 3. Beschlussfähigkeit und Beschlussfassung
-1 Die Kommission für Qualitätsmanagement und Akkreditierung ist beschlussfähig, wenn mindestens fünf
+1 Die Kommission für Qualitätsmanagement ist beschlussfähig, wenn mindestens fünf stimmberechtigte
 
-Mitglieder anwesend sind.
+Mitglieder anwesend sind. [Fassung vom 11. 11. 2009]
 2 Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 3 Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
 
 Art. 28
 4. Geschäftsordnung
-1 Die Kommission für Qualitätsmanagement und Akkreditierung gibt sich eine Geschäftsordnung, welche
+1 Die Kommission für Qualitätsmanagement gibt sich eine Geschäftsordnung, welche insbesondere die
 
-insbesondere die Arbeitsweise regelt.
+Arbeitsweise regelt. [Fassung vom 11. 11. 2009]
+
 2 Die Geschäftsordnung wird durch die Rektorin oder den Rektor genehmigt.
 
 2.6.2 Spezialkommissionen
@@ -702,6 +732,7 @@ c
 Massnahmen zur Vereinbarkeit von Familie und Beruf sowie von Familie und Studium.
 
 Art. 34
+
 Beauftragte oder Beauftragter
 1 Die oder der Beauftragte des Rektoratsstabs für die Gleichstellung von Frauen und Männern unterstützt
 
@@ -717,7 +748,6 @@ allen Gremien der Pädagogischen Hochschule mitwirken, die personelle oder ander
 von Frauen und Männern betreffende Entscheidungen vorbereiten und treffen.
 3.3 Soziale und kulturelle Einrichtungen
 Art. 35
-
 1 Die Pädagogische Hochschule unterhält oder unterstützt für ihre Angehörigen die folgenden sozialen
 
 und kulturellen Einrichtungen:
@@ -777,6 +807,7 @@ disziplinarischen Gründen endgültig vom Weiterstudium in einem Studiengang der
 Lehrerbildung ausgeschlossen worden ist, kann nicht mehr zum Studium des entsprechenden
 Studiengangs an der Pädagogischen Hochschule zugelassen werden.
 Art. 40
+
 Immatrikulation
 1 Die Vorangemeldeten werden durch die Verwaltung der Pädagogischen Hochschule zur Einreichung der
 
@@ -792,7 +823,6 @@ Beurlaubung
 1 Studierende, die aus wichtigen Gründen, namentlich wegen Krankheit, Unfall, Mutterschaft,
 
 studienbezogener Praktika ausserhalb der Studienpläne, Militärdienst oder Zivildienst, während längerer
-
 Zeit am Besuch der Lehrveranstaltungen vollständig verhindert sind, können von der zuständigen
 Institutsleiterin oder dem zuständigen Institutsleiter beurlaubt werden.
 2 Die Beurlaubung gilt jeweils für ein Semester und kann höchstens zwei Mal hintereinander, jedoch
@@ -860,6 +890,7 @@ vorliegt.
 entsprechende Gesuch nicht eingetreten.
 Art. 44
 Korrespondenz
+
 1 Die Korrespondenz zwischen der Pädagogischen Hochschule und den Studierenden erfolgt auf
 
 elektronischem Weg oder per Post. Zu diesem Zweck erhält jede und jeder Studierende anlässlich der
@@ -877,7 +908,6 @@ werden.
 mehrere Studienrichtungen enthalten, werden an die Gesuchstellerin oder den Gesuchsteller
 zurückgesandt und sind innert der angesetzten Frist korrekt ausgefüllt bzw. vervollständigt wieder
 einzureichen, ansonsten auf das mit dem Formular verbundene Begehren nicht eingetreten wird.
-
 5 Das Risiko der Nichtzustellbarkeit von Korrespondenz der Pädagogischen Hochschule tragen die
 
 Gesuchstellerinnen und Gesuchsteller bzw. die Studierenden.
@@ -925,6 +955,7 @@ Art. 48
 1 Veranstaltungen und Prüfungen in Fremdsprachenfächern finden in der Regel in der jeweiligen
 
 Fremdsprache statt. Im Übrigen ist die Unterrichts- und Prüfungssprache Deutsch.
+
 2 Die zuständige Institutsleiterin oder der zuständige Institutsleiter kann im Einzelfall eine andere
 
 Prüfungssprache bewilligen.
@@ -936,7 +967,6 @@ für Dienstleistungen für Dritte Kosten deckende Gebühren.
 Art. 49a [Eingefügt am 24. 10. 2007]
 Gebühren für Weiterbildungsangebote für Dritte
 Die einzelnen Gebühren für Weiterbildungsangebote für Dritte werden im Anhang 2 festgelegt.
-
 Art. 49b [Eingefügt am 24. 10. 2007]
 Gebühren für Dienstleistungen für Dritte
 1 Die einzelnen Gebühren für Angebote im Bereich Dienstleistungen für Dritte werden im Anhang 3
@@ -993,18 +1023,19 @@ Vom Regierungsrat genehmigt:
 Bern, 19. Oktober 2005
 Namen des Regierungsrates
 Der Präsident: Annoni
+
 Der Staatsschreiber: Nuspliger
 Anhang 1
 Organigramm der Pädagogischen Hochschule
 
-Anhang 2
-Gebühren für Weiterbildungsangebote für Dritte gemäss Artikel 49a [Titel Fassung vom 24. 10. 2007]
+Anhang 2 [Fassung vom 11. 11. 2009]
+Gebühren für Weiterbildungsangebote für Dritte gemäss Artikel 49a
 Angebote
 
-Dauer
+Dauer bzw.
+Umfang
 
 Gebühren in Franken
-
 Minimalgebühr
 
 Maximalgebühr
@@ -1035,7 +1066,7 @@ Training
 
 6 Stunden
 
-250.00
+150.00
 
 600.00
 
@@ -1072,13 +1103,29 @@ Intensivweiterbildung
 
 8 500.00
 
+• Zertifikatslehrgang
+
+15 ECTS
+
+7 000.00
+
+10 500.00
+
 • Diplomlehrgang
 
 30 ECTS
 
-14 000.00
+13 000.00
 
-22 500.00
+19 500.00
+
+• Masterlehrgang
+
+60 ECTS
+
+24 000.00
+
+36 000.00
 
 Tagungen
 • Tagung/Kongress
@@ -1149,3 +1196,5 @@ BAG 05–121, in Kraft am 1. 9. 2005
 Änderungen
 24.10.2007 St
 BAG 07–126, in Kraft am 1. 1. 2008
+11.11.2009 St
+BAG 09–140, in Kraft am 1. 1. 2010
