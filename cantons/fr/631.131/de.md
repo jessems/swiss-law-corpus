@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2009"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/27266/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/27267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung
-vom 18. Dezember 2008
+vom 4. Dezember 2009
 
-über den Bezug der Steuerforderungen für das Jahr 2009
+über den Bezug der Steuerforderungen für das Jahr 2010
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
@@ -30,27 +30,27 @@ in Erwägung:
 Die Finanzdirektion legt die Zinssätze der Verzugs-, Vergütungs- und
 Ausgleichszinsen fest für periodische und nicht periodische Steuern, für
 die Quellensteuer sowie für die Bussen. Zudem erlässt sie die
-Bedingungen, unter denen auf die Berechnung eines Zinses aus
-Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe verzichtet
-wird.
+Bedingungen, unter denen auf die Berechnung eines Zinses zur
+Vermeidung unnötiger Umtriebe oder zur Vereinfachung des Verfahrens
+verzichtet wird.
 Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2009 festzusetzen.
+2010 festzusetzen.
 
 verordnet:
 Art. 1
 Verzugszins
-Der Zinssatz des Verzugszinses beträgt 4,0 %.
+Der Zinssatz des Verzugszinses beträgt 3,5 %.
 
 1
 
-Bezug der Steuerforderungen für das Jahr 2009 – V
+Bezug der Steuerforderungen – V
 
 631.131
 
 Art. 2
 Vergütungszins auf den Akontozahlungen
 1 Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
-Akontozahlungen gutgeschrieben wird, beträgt 1,5 %.
+Akontozahlungen gutgeschrieben wird, beträgt 1,0 %.
 2 Für die Akontozahlungen werden die Zinssätze ab den Daten der
 mittleren Verfalltage angewandt.
 3 Fällt der mittlere Verfalltag der Akontozahlungen auf ein Datum nach
@@ -62,10 +62,10 @@ Die Berichtigung erfolgt bei der Schlussabrechnung.
 Art. 3
 Vergütungszins für zu viel bezahlte Beträge
 Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge
-gutgeschrieben wird, beträgt 4,0 %.
+gutgeschrieben wird, beträgt 3,5 %.
 Art. 4
 Ausgleichszins
-Der Zinssatz des Ausgleichszinses beträgt 2,5 %.
+Der Zinssatz des Ausgleichszinses beträgt 2,0 %.
 Art. 5
 
 Zeitliche Begrenzung
@@ -95,7 +95,7 @@ Franken betragen.
 Steuerjahres, die im Voraus bezahlt werden, werden berücksichtigt, wenn
 2
 
-Bezug der Steuerforderungen für das Jahr 2009 – V
+Bezug der Steuerforderungen – V
 
 631.131
 
@@ -114,6 +114,6 @@ steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein
 Bezug noch eine Rückerstattung dieses Betrags.
 Art. 7
 Schlussbestimmung
-Diese Verordnung gilt für das Kalenderjahr 2009.
+Diese Verordnung gilt für das Kalenderjahr 2010.
 
 3
