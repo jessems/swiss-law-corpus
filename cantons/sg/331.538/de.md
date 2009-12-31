@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung in der Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton St.Gallen für das Jahr 2009"
+title: "Regierungsbeschluss über die Prämienverbilligung in der Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton St.Gallen für das Jahr 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/72806/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Regierungsbeschluss
 über die Prämienverbilligung in der KrankenpflegeGrundversicherung für Personen mit zivilrechtlichem Wohnsitz oder
 fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton
-St.Gallen für das Jahr 2009
-vom 2. Dezember 2008 1
-Die Regierung des Kantons St. Gallen
+St.Gallen für das Jahr 2010
+vom 8. Dezember 2009 1
+Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19952
@@ -36,13 +36,13 @@ gemäss steuerrechtlichem Wohnsitz zum Zeitpunkt der Antragstellung
 berücksichtigt. Eine Änderung der Prämienregion wird im Folgejahr
 berücksichtigt.
 3 Die regionalen Referenzprämien betragen für:
-a) eine erwachsene Person: Region I Fr. 2549.-, Region II Fr. 2354.-,
-Region III Fr. 2257.-;
+a) eine erwachsene Person: Region I Fr. 2619.-, Region II Fr. 2405.-,
+Region III Fr. 2302.-;
 b) eine erwachsene Person bis zum vollendeten 25. Altersjahr, wenn deren
 Versicherer eine Ermässigung nach Art. 61 Abs. 3 des Bundesgesetzes
 über die Krankenversicherung vom 18. März 19943 gewährt: Region I
-Fr. 2122.-, Region II Fr. 1946.-, Region III Fr. 1842.-;
-c) ein Kind: Region I Fr. 611.-, Region II Fr. 561.-, Region III Fr. 544.-.
+Fr. 2448.-, Region II Fr. 2226.-, Region III Fr. 2130.-;
+c) ein Kind: Region I Fr. 652.-, Region II Fr. 594.-, Region III Fr. 568.-.
 Belastungsgrenzen
 Art. 2.
 1 Für folgende Personengruppen gelten nachstehende Belastungsgrenzen:
@@ -50,13 +50,16 @@ massgebendes
 Einkommen
 (in Franken)
 
-a) Alleinstehende ohne
+a)
+Alleinstehende ohne
 Kinder
-b) Verheiratete ohne Kinder
-
-c) Alleinstehende mit
+b)
+Verheiratete ohne Kinder
+c)
+Alleinstehende mit
 Kindern
-d) Verheiratete mit Kindern
+d)
+Verheiratete mit Kindern
 
 bis
 7501.- bis
@@ -71,23 +74,21 @@ bis
 15 001.- bis
 ab
 
-7 500.12 500.12 501.10 000.15 000.15 001.10 000.15 000.15 001.15 000.20 000.20 001.-
-
 Belastungsgrenze
 (in Prozent)
 
-6
-8
-9
-6
-8
-9
-6
-8
-10
-6
-8
-10
+7500.- 6
+12 500.- 8
+12501.- 9
+10 000.- 6
+15 000.- 8
+15 001.- 9
+10 000.- 6
+15 000.- 8
+15 001.- 10
+15 000.- 6
+20 000.- 8
+20 001.- 10
 
 2
 
@@ -129,7 +130,7 @@ b) Quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung
 zum Jahresaufenthalt im Kanton nach Art. 12bis der Verordnung zum
 Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 vom 12. Dezember 19957:
-Bruttoeinkommen
+Bruttoeinkomenn
 (in Franken)
 
 1.Alleinstehende ohne Kinder
@@ -153,8 +154,8 @@ Verheiratete mit 5 und mehr Kindern
 2
 
 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember
-19958werden angewendet.
+Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19958
+werden angewendet.
 
 Aufhebung bisherigen Rechts
 Art. 4.
@@ -162,18 +163,18 @@ Art. 4.
 Der Regierungsbeschluss über die Prämienverbilligung in der
 Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem
 Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton
-St.Gallen für das Jahr 2008 vom 11. Dezember 20079 wird aufgehoben.
+St.Gallen für das Jahr 2009 vom 2. Dezember 20089 wird aufgehoben.
 Vollzugsbeginn
 Art. 5.
 1
-Dieser Erlass wird ab 1. Januar 2009 angewendet.
-Die Präsidentin der Regierung:
-Heidi Hanselmann
-Der Leiter der Staatskanzlei a. i.:
-Rolf Vorburger
+Dieser Erlass wird ab 1. Januar 2010 angewendet.
+Der Präsident der Regierung:
+Josef Keller
+Der Staatssekretär:
+Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 15. Dezember 2008, ABl 2008, 3891 ff.; in
-Vollzug ab 1. Januar2009.
+1 Im Amtsblatt veröffentlicht am 21. Dezember 2009, ABl 2009, 3483; in
+Vollzug ab 1. Januar2010.
 2 sGS 331.111.
 3 SR 832.10.
 4 sGS 331.111.
@@ -181,4 +182,4 @@ Vollzug ab 1. Januar2009.
 6 sGS 331.111.
 7 sGS 331.111.
 8 sGS 331.111.
-9 nGS 43-11 (sGS 331.538).
+9 nGS 44-12 (sGS 331.538).
