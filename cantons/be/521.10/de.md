@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Verordnung über den Bevölkerungsschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/111899/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -139,16 +139,21 @@ KFO weitere Fachpersonen beiziehen.
 6 Die Geschäftsstelle des KFO wird personell durch das Amt für Bevölkerungsschutz, Sport und Militär
 
 (BSM) sichergestellt.
-Art. 3
-Bezirksführungsorgane (BFO)
-1 Die Regierungsstatthalterinnen und Regierungsstatthalter stehen dem Bezirksführungsorgan (BFO) vor.
+Art. 3 [Fassung vom 14. 10. 2009]
+Kreisführungsorgane (VKFO)
+1 Die Regierungsstatthalterinnen und Regierungsstatthalter führen als politisch Verantwortliche in
 
-Sie ernennen eine Stabschefin oder einen Stabschef sowie das nötige Fachpersonal.
-2 In der Regel sind folgende Fachbereiche vertreten:
+Katastrophen und Notlagen und tragen die Gesamtverantwortung für deren Bewältigung in ihrem
+Verwaltungskreis. Sie stellen die Verbindung zur Kantonsregierung und die Information der Bevölkerung
+sicher.
+2 Ihnen steht das Kreisführungsorgan (VKFO) unter der Leitung einer Chefin oder eines Chefs sowie einer
+
+Stabschefin oder eines Stabschefs zur Verfügung.
+3 Zwingend vertreten sind die Leiterinnen und Leiter folgender Fachbereiche:
 
 a
 
-Polizei,
+Lage,
 
 b
 
@@ -156,42 +161,54 @@ Information,
 
 c
 
-Zivilschutz und Kulturgüterschutz,
+öffentliche Sicherheit,
 
 d
 
-Spitalversorgung / Rettungswesen,
+Schutz und Rettung,
 
 e
 
-Feuerwehr,
+Gesundheit,
 
 f
 
-Nachrichten,
+Logistik,
 
 g
 
-Übermittlung / Alarmierung,
+Infrastrukturen.
 
-h
+4 Die Regierungsstatthalterinnen und Regierungsstatthalter ernennen die Chefin oder den Chef VKFO
 
-Logistik.
+sowie die Stabschefin oder den Stabschef.
+5 Sie ernennen auf Antrag der Chefin oder des Chefs VKFO die Leiterinnen und Leiter der Fachbereiche.
+6 Die Chefin oder der Chef VKFO setzt die zugewiesenen Schutzdienstpflichtigen zur
 
-3 Die Regierungsstatthalterinnen und Regierungsstatthalter können gemäss den regionalspezifischen
+Führungsunterstützung ein.
+7 Die Leiterinnen und Leiter der Fachbereiche benennen nach Rücksprache mit der Chefin oder dem Chef
 
-Bedürfnissen weitere Mitglieder des BFO ernennen und zugewiesene Schutzdienstpflichtige zur
-Führungsunterstützung einsetzen.
-4 Sie informieren das BSM einmal jährlich über die personelle Besetzung ihres Führungsorgans.
+VKFO Fachexperten und Spezialisten.
+8 Die Chefin oder der Chef VKFO reicht dem BSM bis am 31. Dezember jeden Jahres einen
 
-Art. 4
+Tätigkeitsbericht ein.
+Art. 4 [Fassung vom 14. 10. 2009]
 Gemeindeführungsorgane (GFO)
-1 Der Gemeinderat ernennt eine Stabschefin oder einen Stabschef sowie das nötige Fachpersonal.
-2 In der Regel sind folgende Fachbereiche vertreten:
+1 Der Gemeinderat führt als politisch verantwortliche Instanz in Katastrophen und Notlagen und trägt die
+
+Gesamtverantwortung für deren Bewältigung auf ihrem Gebiet. Er stellt die Information der Bevölkerung
+sicher.
+2 Er nimmt bei der Zusammenlegung der Zivilschutzorganisation und des Führungsorgans Rücksicht auf
+
+den Grenzverlauf der Verwaltungskreise. Grenzüberschreitende Organisationen sind die Ausnahme.
+3 Ihm steht das Gemeindeführungsorgan (GFO) unter der Leitung einer Chefin oder eines Chefs sowie
+
+einer Stabschefin oder eines Stabschefs zur Verfügung.
+4 Zwingend vertreten sind die Leiterinnen und Leiter folgender Fachbereiche:
 
 a
 
-Polizei,
+Lage,
 
 b
 
@@ -199,32 +216,35 @@ Information,
 
 c
 
-Zivilschutz und Kulturgüterschutz,
+öffentliche Sicherheit,
 
 d
 
-Spitalversorgung / Rettungswesen,
+Schutz und Rettung,
 
 e
 
-Feuerwehr,
+Gesundheit,
 
 f
 
-Nachrichten,
+Logistik,
 
 g
 
-Übermittlung / Alarmierung,
+Infrastrukturen.
 
-h
+5 Der Gemeinderat ernennt die Chefin oder den Chef des GFO sowie die Stabschefin oder den Stabschef.
+6 Er ernennt auf Antrag der Chefin oder des Chefs GFO die Leiterinnen und Leiter der Fachbereiche.
+7 Die Chefin oder der Chef des GFO setzt die zugewiesenen Schutzdienstpflichtigen zur
 
-Logistik.
+Führungsunterstützung ein.
+8 Die Leiterinnen und Leiter der Fachbereiche benennen nach Rücksprache mit der Chefin oder dem Chef
 
-3 Der Gemeinderat kann gemäss den regionalspezifischen Bedürfnissen weitere Mitglieder des
+GFO die Fachexperten und Spezialisten.
+9 Der Gemeinderat informiert die Regierungsstatthalterin oder den Regierungsstatthalter einmal jährlich
 
-Gemeindeführungsorgan (GFO) ernennen und zugewiesene Schutzdienstpflichtige zur
-Führungsunterstützung einsetzen.
+über die personelle Besetzung seines Führungsorgans.
 Art. 5
 Doppelfunktion
 In Führungsorganen auf allen Ebenen sind keine Personen einzusetzen, welche Funktionen ausüben, die
@@ -247,20 +267,21 @@ Art. 7
 Katastrophen und Notlagen auf Stufe Kanton
 1 Liegt eine Katastrophe oder Notlage im Sinne von Artikel 2 KBZG auf Stufe Kanton vor, übernimmt der
 
-Regierungsrat die Führung und koordiniert die Mittel und Massnahmen auf Bezirks- und Gemeindeebene.
-Mit der Führungsunterstützung wird das KFO bzw. ein zu diesem Zweck eingesetzter Sonderstab (Art. 15
-Abs. 5 KBZG [BSG 521.1]) beauftragt.
+Regierungsrat die Führung und koordiniert die Mittel und Massnahmen auf Ebene des Verwaltungskreises
+und der Gemeinden [Fassung vom 14. 10. 2009] . Mit der Führungsunterstützung wird das KFO bzw. ein zu
+diesem Zweck eingesetzter Sonderstab (Art. 15 Abs. 5 KBZG [BSG 521.1]) beauftragt.
 2 Der Regierungsrat beschliesst den Zeitpunkt der Führungsübernahme durch den Kanton und informiert
 
 die Regierungsstatthalterinnen und Regierungsstatthalter darüber.
 Art. 8
-Katastrophen und Notlagen auf Stufe Bezirk
-1 Liegt eine Katastrophe oder Notlage im Sinne von Artikel 2 KBZG [BSG 521.1] auf Stufe Bezirk vor,
+Katastrophen oder Notlagen auf Stufe Verwaltungskreis [Fassung vom 14. 10. 2009]
+1 Liegt eine Katastrophe oder Notlage im Sinne von Artikel 2 KBZG [BSG 521.1] auf Stufe
 
-übernimmt die Regierungsstatthalterin oder der Regierungsstatthalter Führungs- und
-Koordinationsaufgaben. Sie oder er koordiniert die Massnahmen der Gemeinden und den Bedarf
-zusätzlicher Mittel. Das BFO unterstützt sie bzw. ihn in dieser Aufgabe. Artikel 15 Absatz 3 KBZG bleibt
-vorbehalten.
+Verwaltungskreis [Fassung vom 14. 10. 2009] vor, übernimmt die Regierungsstatthalterin oder der
+Regierungsstatthalter Führungs- und Koordinationsaufgaben. Sie oder er koordiniert die Massnahmen der
+
+Gemeinden und den Bedarf zusätzlicher Mittel. Das VKFO [Fassung vom 14. 10. 2009] unterstützt sie bzw.
+ihn in dieser Aufgabe. Artikel 15 Absatz 3 KBZG bleibt vorbehalten.
 2 Die Regierungsstatthalterin oder der Regierungsstatthalter informiert die betroffenen Gemeinden sowie
 
 die Chefin oder den Chef KFO und das BSM.
@@ -277,7 +298,6 @@ entsprechend festzulegen.
 2.3 Führung auf Stufe Kanton
 Art. 10
 Überraschend eingetretenes Grossereignis
-
 1 Liegt ein überraschend eingetretenes Grossereignis vor, setzt der Regierungsrat das KFO ein.
 2 Die Kantonspolizei übernimmt die Gesamteinsatzleitung und bestimmt die Einsatzkoordinatorin oder den
 
@@ -332,10 +352,9 @@ Ausbildung der Führungsorgane
 
 für GFO an. Es koordiniert die Ausbildung des Personals des Bevölkerungsschutzes gemäss Artikel 1
 Absatz 4.
+2 Es unterstützt die VKFO [Fassung vom 14. 10. 2009] bei der Vorbereitung kombinierter Übungen und ist
 
-2 Es unterstützt die BFO bei der Vorbereitung kombinierter Übungen und ist Bewilligungsinstanz für die
-
-Ausbildungsanlässe.
+Bewilligungsinstanz für die Ausbildungsanlässe.
 3 Es prüft in Zusammenarbeit mit den Regierungsstatthalterinnen und Regierungsstatthaltern periodisch
 
 die Einsatzbereitschaft der GFO und ihrer Einsatzformationen.
@@ -420,9 +439,9 @@ Kommunikationsnetze
 1 Bei Katastrophen und in Notlagen sind so lange als möglich die ordentlichen Kommunikationsnetze
 
 einzusetzen.
-2 Die kantonalen Führungsorgane (KFO und BFO) verwenden primär die übermittlungstechnischen
+2 Die kantonalen Führungsorgane (KFO und VKFO) [Fassung vom 14. 10. 2009] verwenden primär die
 
-Einrichtungen der Kantonspolizei.
+übermittlungstechnischen Einrichtungen der Kantonspolizei.
 3 Die Finanzdirektion regelt in Absprache mit der Polizei- und Militärdirektion die Abwehr von mutwilligen
 
 Störungen der kantonalen Datenübermittlung und Kommunikation. Im Übrigen gilt Artikel 8 Absatz 2 des
@@ -454,7 +473,7 @@ Verhaltensanweisungen.
 Art. 22
 Kuriersysteme
 Für den Fall, dass die technischen Systeme versagen, bereiten die Direktionen, die Staatskanzlei, das
-KFO und die BFO ein Kuriersystem vor.
+KFO und die VKFO [Fassung vom 14. 10. 2009] ein Kuriersystem vor.
 Art. 23
 Alarmierung der Bevölkerung durch Sirenen
 1 Die Alarmierung der Bevölkerung, insbesondere die lokale Auslösung der Sirenen, ist durch die
@@ -493,14 +512,14 @@ Kantons und gegebenenfalls der Gemeinden.
 
 Einsatzmittel und Führung erreicht worden sind.
 3. Spitalversorgung und Rettungswesen
-
 3.1 Grundsätze, Begriffe, Strukturen
 Art. 27
 Grundsätze
-1 Die gemäss Spitalversorgungsgesetz vom 22. April 2004 (SpVG [BSG 812.11]) zuständigen Institutionen
+1 Die gemäss Spitalversorgungsgesetz vom 22. April 2004 (SpVG) [Aufgehoben durch
 
-schaffen Voraussetzungen, dass Patientinnen und Patienten auch bei Katastrophen und in Notlagen nach
-Möglichkeit
+Spitalversorgungsgesetz vom 13. 6. 2013, BSG 812.11] zuständigen Institutionen schaffen Voraussetzungen,
+
+dass Patientinnen und Patienten auch bei Katastrophen und in Notlagen nach Möglichkeit
 a
 
 nach individualmedizinischen Grundsätzen behandelt, gepflegt und betreut werden können,
@@ -539,6 +558,7 @@ notwendigen Mittel analog zum Normalfall.
 4 Der Chefin oder dem Chef Spitalversorgung und Rettungswesen des KFO steht zur Erfüllung ihrer oder
 
 seiner Aufgaben das Personal der Gesundheits- und Fürsorgedirektion und der Sanitätsnotrufzentrale
+
 (SNZ) zur Verfügung.
 Art. 30
 Sanitätshilfsstellen «Schadenraum»
@@ -697,7 +717,6 @@ Organisation der Kantonalen Zentralstelle für wirtschaftliche Landesversorgung 
 
 Bereiche in einem besonderen Führungsorgan zusammen.
 Art. 45
-
 Aufgaben der KZWL
 Der KZWL obliegen
 a
@@ -746,6 +765,7 @@ Aufgaben der GWL
 1 Die GWL trifft Vorbereitungen zur Sicherstellung der Versorgung in der Gemeinde mit lebenswichtigen
 
 Gütern und Dienstleistungen gemäss den Weisungen der KZWL.
+
 2 Sie vollzieht in ihrem Zuständigkeitsbereich die von der KZWL angeordneten Massnahmen.
 
 6.4 Ausbildung, Vorbereitung, Einsatz
@@ -757,11 +777,11 @@ Art. 51
 Finanzkompetenzen
 Die Chefinnen und die Chefs der kantonalen Führungsorgane verfügen für die Erfüllung unaufschiebbarer
 Führungs- und Koordinationsaufgaben bei Katastrophen und in Notlagen über eine Finanzkompetenz von
-100 000 Franken auf Kantonsebene und von 25 000 Franken auf Bezirksebene.
+100 000 Franken auf Kantonsebene und von 25 000 Franken auf Ebene des Verwaltungskreises [Fassung
+vom 14. 10. 2009].
 Art. 52
 Ausbildungskosten
 Die Partnerorganisationen des Bevölkerungsschutzes sowie die Gemeinden übernehmen die eigenen
-
 Kosten für Schulungen und Einsatzübungen, soweit sie nicht Dritten übertragen werden können.
 Art. 53
 Entschädigungen und Spesen
@@ -801,6 +821,7 @@ sicher.
 Art. 57
 Koordinierter Sanitätsdienst
 Die Gesundheits- und Fürsorgedirektion trägt die Kosten für die Anschaffung und den Unterhalt des
+
 sanitätsdienstlichen Materials in den kantonalen Stützpunkten, die Polizei- und Militärdirektion diejenigen
 für den Unterhalt zur reduzierten Betriebsbereitschaft der sanitätsdienstlichen Schutzanlagen, soweit diese
 nicht vom Bund übernommen werden. Für den Unterhalt kann eine pauschale Vergütung vereinbart
@@ -816,7 +837,6 @@ KBZG.
 9. Schlussbestimmungen
 Art. 60
 Änderung von Erlassen
-
 Folgende Erlasse werden geändert:
 1. Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung
 (Informationsverordnung, IV [BSG 107.111]):
@@ -827,8 +847,8 @@ Militärdirektion (Organisationsverordnung POM, OrV POM [BSG 152.221.141]):
 4. Verordnung vom 17. März 1999 über die Einsatzkostenversicherung der Gemeinden bei
 Katastrophen und in Notlagen (Einsatzkostenversicherung, EKV [BSG 521.14]):
 5. Verordnung vom 30. Juni 1999 über den Sanitätsdienst in ausserordentlichen Lagen
-(Sanitätsverordnung; SanV; [Aufgehoben durch Spitalversorgungsverordnung vom 30. 11. 2005, BSG
-812.112])
+(Sanitätsverordnung; SanV) [Aufgehoben, jetzt Spitalversorgungsverordnung vom 23. 10. 2013; BSG
+812.112]:
 Art. 61
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -847,8 +867,11 @@ Der Staatsschreiber: Nuspliger
 Anhang
 27.10.2004 V
 BAG 04–91, in Kraft am 1. 1. 2005
+
 Änderungen
 2.2.2005 V
 BAG 05–13, in Kraft am 1. 1. 2005
 30.11.2005 V
 Spitalversorgungsverordnung, BAG 06–10 (Art. 123), in Kraft am 1. 1. 2006
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
