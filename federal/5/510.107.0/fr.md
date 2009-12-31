@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Règlement de service de l'armée du 22 juin 1994 (RSA)"
 short: "RSA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de service de l’armée suisse
 510.107.0
 
 (RS 04)1
-du 22 juin 1994 (Etat le 1er janvier 2008)
+du 22 juin 1994 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 150, al. 2, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -1036,9 +1036,9 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 
 Organisation et administration
 
-2 Pour atteindre les buts fixés, il faut accorder aux militaires à instruire la plus
+2 Pour atteindre les buts fixés, il faut accorder aux militaires à instruire la plus gran-
 
-grande responsabilité personnelle possible.
+de responsabilité personnelle possible.
 3 Un entraînement intensif permet d’acquérir un savoir-faire sûr. Le drill est néces-
 
 saire là où il faut acquérir des réflexes, en particulier pour maîtriser les armes et les
@@ -1322,19 +1322,17 @@ Congé
 1 On entend par congé général le temps libre de plus d’une journée ordonné pour la
 
 majeure partie des militaires qui suivent un cours d’instruction.40
+1bis On entend par congé général de plus longue durée un congé général de plus de
+trois jours pendant ou entre des services d’instruction de base. Le chef de l’armée
+fixe la période et la durée des congés généraux de plus longue durée et édicte des
+directives concernant les détails administratifs des congés généraux de plus longue
+durée.41
 2 On entend par congé individuel le temps libre accordé par le commandant compé-
 
 tent sur présentation d’une demande personnelle. Le commandant peut accorder des
 congés individuels lorsque des motifs impératifs sont invoqués ou, dans tous les
 autres cas, lorsque ces congés n’entravent pas la bonne marche du service et que les
-prestations militaires du requérant sont jugées suffisantes.41
-3 Lors d’une mise en congé et au retour d’un congé, le militaire porte la tenue de sor-
-
-tie. Le commandant peut ordonner des exceptions. Les vêtements civils sont admis
-en congé. Le changement de tenue en public est interdit.
-4 Le Département fédéral de la défense, de la protection de la population et des
-
-sports42 (DDPS) peut édicter des règles particulières pour certaines occasions.
+prestations militaires du requérant sont jugées suffisantes.42
 
 39
 40
@@ -1347,23 +1345,30 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
 Nouvelle teneur selon le ch. III 1 de l’O du 9 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5099).
+Introduit par le ch. 1 de l'appendice à l'O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
 Nouvelle teneur selon le ch. III 1 de l’O du 9 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5099).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+1er janv. 2006 (RO 2005 4291 5099).
 
 R de service de l'armée suisse
 
-56
-
 510.107.0
+
+3 Lors d’une mise en congé et au retour d’un congé, le militaire porte la tenue de sor-
+
+tie. Le commandant peut ordonner des exceptions. Les vêtements civils sont admis
+en congé. Le changement de tenue en public est interdit.
+4 Le Département fédéral de la défense, de la protection de la population et des
+
+sports43 (DDPS) peut édicter des règles particulières pour certaines occasions.
+56
 
 Conseils et assistance
 
 1 Les militaires peuvent s’adresser directement à leur commandant, au médecin de
 
 troupe, à l’aumônier ou au Service social de l’armée pour les questions ou affaires
-personnelles.43
+personnelles.44
 2 Au besoin, les militaires reçoivent une assistance spirituelle, médicale, psycholo-
 
 gique et sociale.
@@ -1405,18 +1410,11 @@ Salut et annonce
 1 Les formes de politesse militaires sont l’expression de l’intégration dans la com-
 
 munauté militaire et dans son organisation.
-2 Celui qui s’adresse à un supérieur ou celui à qui un supérieur s’adresse salue et
-
-s’annonce. Si les interlocuteurs se connaissent par leur nom, le salut suffit.
-3 En outre, les militaires se saluent dans les circonstances où ils le feraient dans la
-
-vie civile.
-4 Les formations saluent les supérieurs. On annonce aux supérieurs ou aux organes
-
-de contrôle les formations et les installations.
-
 43
+44
 
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
 
@@ -1426,6 +1424,15 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 
 Organisation et administration
 
+2 Celui qui s’adresse à un supérieur ou celui à qui un supérieur s’adresse salue et
+
+s’annonce. Si les interlocuteurs se connaissent par leur nom, le salut suffit.
+3 En outre, les militaires se saluent dans les circonstances où ils le feraient dans la
+
+vie civile.
+4 Les formations saluent les supérieurs. On annonce aux supérieurs ou aux organes
+
+de contrôle les formations et les installations.
 5 Le militaire isolé est tenu de saluer:
 
 a.
@@ -1472,8 +1479,20 @@ le licenciement.
 la formation.
 4 L’adjudant d’état-major de l’état-major du bataillon ou du groupe est le porte-dra-
 
-peau.44
+peau.45
+
+45
+
+22
+
+Introduit par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004
+(RO 2004 729).
+
+R de service de l'armée suisse
+
 62
+
+510.107.0
 
 Cérémonies et manifestations militaires
 
@@ -1487,16 +1506,6 @@ certaines occasions, il est possible d’organiser d’autres cérémonies milit
 3 Les manifestations militaires telles que les journées des portes ouvertes et les défi-
 
 lés sont organisées de manière simple et appropriée.
-44
-
-22
-
-Introduit par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004
-(RO 2004 729).
-
-R de service de l'armée suisse
-
-510.107.0
 
 Chapitre 6
 Assistance spirituelle, services religieux, obsèques, testament
@@ -1541,7 +1550,12 @@ des commandants de troupe.
 4 Dans les difficultés et la détresse, les soldats s’entraident mutuellement dans un
 esprit de camaraderie.
 
+23
+
+510.107.0
 65
+
+Organisation et administration
 
 Services religieux
 
@@ -1552,13 +1566,6 @@ ou par confession.
 2 Lorsqu’aucun service religieux n’est organisé ces jours-là, la possibilité doit être
 
 accordée d’assister à un office religieux civil, pour autant que les exigences du service le permettent.
-
-23
-
-510.107.0
-
-Organisation et administration
-
 3 Les
 
 aumôniers ont la possibilité d’organiser un service religieux en semaine,
@@ -1593,7 +1600,7 @@ Le testament du soldat
 
 d’autres circonstances extraordinaires, a le droit d’établir un testament d’urgence.
 Les alinéas qui suivent ne restituent que l’essentiel des dispositions du code civil
-suisse45 (art. 503, 506 à 508).46
+suisse46 (art. 503, 506 à 508).47
 2 Le testament du soldat se fait oralement en présence de deux témoins. Les parents
 
 en ligne directe, les frères et sœurs et leurs conjoints, ainsi que le conjoint du testateur ne peuvent pas être témoins. Les témoins, leur parenté en ligne directe, leurs
@@ -1605,12 +1612,8 @@ une autorité judiciaire ou le transmettent à un officier du rang de capitaine 
 4 S’il est possible, par la suite, d’établir un testament normal, le testament du soldat
 
 perd sa validité quatorze jours après le rétablissement des conditions régulières.
-5 Les commandants informent les militaires suffisamment tôt sur les dispositions
-
-relatives au testament du soldat.
-
-45
 46
+47
 
 24
 
@@ -1620,9 +1623,13 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueu
 
 R de service de l'armée suisse
 
-Chapitre 7
-
 510.107.0
+
+5 Les commandants informent les militaires suffisamment tôt sur les dispositions
+
+relatives au testament du soldat.
+
+Chapitre 7
 
 Pouvoirs de police de la troupe et service de garde
 
@@ -1648,7 +1655,7 @@ Principe
 
 La troupe dispose des pouvoirs de police nécessaires pour l’accomplissement de ses
 missions. L’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de
-l’armée47 en règle les détails.48 Les chiffres suivants en donnent uniquement les
+l’armée48 en règle les détails.49 Les chiffres suivants en donnent uniquement les
 points essentiels.
 69
 
@@ -1667,9 +1674,8 @@ Principe de la proportionnalité
 Les mesures policières de contrainte sont utilisées pour la protection de personnes,
 de biens et des droits. Elles sont appliquées uniquement dans la mesure exigée par
 les droits à protéger.
-
-47
 48
+49
 
 RS 510.32
 Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
@@ -1726,18 +1732,18 @@ avoir recours aux armes.
 Usage des armes à feu
 
 Dans le cadre des pouvoirs de police, l’arme à feu peut, si d’autres moyens s’avèrent
-insuffisants, être utilisée en tout dernier recours par le militaire:49
+insuffisants, être utilisée en tout dernier recours par le militaire:50
 
-49
 50
 51
+52
 
 26
 
 a.
 
 en état de légitime défense: pour repousser une attaque dangereuse illégale
-contre son intégrité corporelle ou sa vie ou celle d’une autre personne.50
+contre son intégrité corporelle ou sa vie ou celle d’une autre personne.51
 L’emploi de l’arme à feu n’est admissible que pour autant que l’atteinte ait
 déjà commencé ou qu’elle soit imminente. La défense contre cette attaque
 doit rester adaptée aux circonstances;
@@ -1745,7 +1751,7 @@ doit rester adaptée aux circonstances;
 b.
 
 en état de nécessité: pour sauver sa vie ou son intégrité corporelle ou celle
-d’une autre personne d’un danger imminent qui ne peut être écarté autrement.51 Il n’y a pas état de nécessité lorsque le danger a été provoqué ou
+d’une autre personne d’un danger imminent qui ne peut être écarté autrement.52 Il n’y a pas état de nécessité lorsque le danger a été provoqué ou
 lorsque l’on peut attendre de la personne en danger qu’elle abandonne ses
 droits;
 
@@ -1975,7 +1981,7 @@ après la fin des obligations militaires.
 2 Les informations classifiées ou devant être tenues secrètes ne peuvent être trans-
 
 mises qu’à ceux qui en ont besoin pour remplir une mission reçue et qui ont subi un
-contrôle de sécurité de leur personne.52 Ces militaires ne peuvent utiliser ou transmettre
+contrôle de sécurité de leur personne.53 Ces militaires ne peuvent utiliser ou transmettre
 ces informations que dans la mesure où la mission l’exige.
 3 Celui qui travaille avec des informations ou des objets classifiés ou devant être
 
@@ -1993,7 +1999,7 @@ hors du service correspondant à ce grade ou à cette fonction.
 2 Les
 
 sous-officiers, les appointés-chefs, les appointés et les soldats ayant des
-connaissances techniques particulières peuvent au besoin se voir confier des fonctions d’officier correspondantes (officiers spécialistes).53 Ils accomplissent alors les
+connaissances techniques particulières peuvent au besoin se voir confier des fonctions d’officier correspondantes (officiers spécialistes).54 Ils accomplissent alors les
 services correspondant à ces fonctions, à l’exception des services d’avancement. Ils
 ont, pendant l’exercice de leurs fonctions, les mêmes droits et les mêmes devoirs que
 les officiers exerçant la même fonction.
@@ -2006,8 +2012,7 @@ Obligation d’entretenir l’équipement et le matériel
 rent propriété de la Confédération.
 2 Les militaires doivent entretenir de manière soignée et appropriée leur équipement
 
-personnel – à savoir armes, munitions, effets d’équipement et d’habillement –
-comme le matériel de corps et tout autre matériel de l’armée.
+personnel – à savoir armes, munitions, effets d’équipement et d’habillement – comme le matériel de corps et tout autre matériel de l’armée.
 3 Pendant toute la durée de leurs obligations militaires, les militaires doivent garder
 
 en lieu sûr et protéger contre la perte, les dégâts ou la destruction, leur équipement
@@ -2015,8 +2020,8 @@ personnel et tout autre matériel supplémentaire qui leur est confié.
 4 L’équipement doit être maintenu en bon état. Il est interdit de modifier du matériel
 en violation des prescriptions en vigueur. Le matériel inutilisable, endommagé ou
 manquant, de même que des effets d’uniforme inadaptés, doivent être réparés, remplacés ou échangés avant l’entrée au service.
-52
 53
+54
 
 30
 
@@ -2090,7 +2095,7 @@ Organisation et administration
 
 3 Tout acte intentionnel visant à provoquer l’inaptitude au service ou l’incapacité de
 
-servir est puni selon les dispositions du code pénal militaire du 13 juin 192754.55
+servir est puni selon les dispositions du code pénal militaire du 13 juin 192755.56
 89
 
 Devoirs hors du service
@@ -2107,13 +2112,13 @@ de marche n’est envoyé.
 3 Les militaires sont tenus de respecter l’obligation d’annoncer. Toute modification
 
 de données personnelles, d’adresse ou de profession doit être communiquée, dans les
-quinze jours, au chef de section ou au commandement d’arrondissement.56 Il faut
+quinze jours, au chef de section ou au commandement d’arrondissement.57 Il faut
 aussi annoncer immédiatement la perte du livret de service.
 4 Les
 
 militaires qui désirent séjourner plus de douze mois à l’étranger doivent
 demander un congé pour l’étranger. Cette demande est à adresser au commandement
-d’arrondissement concerné.57
+d’arrondissement concerné.58
 
 5 Les militaires s’informent à temps des date et lieu de leur entrée au service. Les
 
@@ -2122,7 +2127,7 @@ convocation. Celui qui, quatorze jours avant d’entrer au service, n’a pas re
 de marche est tenu de s’annoncer à son commandant. Celui qui n’est pas sûr de ses
 obligations s’informera auprès du chef de section ou de son commandant. Celui qui
 n’est pas sûr d’être obligé d’entrer au service s’informera auprès du chef de section
-ou du commandement d’arrondissement, ou de son commandant.58
+ou du commandement d’arrondissement, ou de son commandant.59
 90
 
 Travaux préalables à l’entrée au service et travaux de licenciement
@@ -2135,11 +2140,11 @@ dant. Ils doivent pouvoir remplir leur mission dès l’entrée en service.
 travaux nécessaires à la préparation ou à l’achèvement du service avant l’entrée au
 service ou après le licenciement. Les militaires doivent aussi aider leur commandant,
 à sa demande et même hors du service, pour des affaires techniques ou administratives en rapport avec leur formation.
-54
 55
 56
 57
 58
+59
 
 32
 
@@ -2155,7 +2160,7 @@ Phrase introduite par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 
 R de service de l'armée suisse
 
-9159
+9160
 
 510.107.0
 
@@ -2215,7 +2220,7 @@ Protection de la personnalité et de la sphère privée
 
 pect de leur personnalité et de leur sphère privée.
 
-59
+60
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
@@ -2282,7 +2287,7 @@ R de service de l'armée suisse
 
 2 En service, les militaires exercent, si c’est possible, leurs droits civiques au moyen
 
-du vote anticipé ou par correspondance.60
+du vote anticipé ou par correspondance.61
 3 Il est interdit aux militaires d’organiser des assemblées politiques, des manifesta-
 
 tions et des campagnes de propagande quelles qu’elles soient ou d’y participer, de
@@ -2317,7 +2322,7 @@ vice d’instruction, droit au congé pour participer aux séances de leurs cons
 3 Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du
 
 service d’appui pendant la durée des sessions, des séances des commissions et des
-groupes des Chambres fédérales.61
+groupes des Chambres fédérales.62
 98
 
 Droit à l’information
@@ -2350,8 +2355,8 @@ leur affectation dans le cadre du service.
 du secret militaire et par les dispositions sur la protection de la personnalité (devoir
 de discrétion, secret professionnel, protection des données).
 
-60
 61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
@@ -2387,7 +2392,7 @@ spirituelle, médicale, psychologique et sociale. Le service social de l’armé
 particulier son soutien dans les domaines personnel et financier.
 2 Les militaires peuvent s’adresser directement à leur commandant, au médecin de
 troupe, à l’aumônier ou au Service social de l’armée pour les questions ou affaires
-personnelles.62
+personnelles.63
 
 101
 
@@ -2405,17 +2410,17 @@ le régime des allocations pour perte de gain.
 militaires ont droit aux prestations de l’assurance militaire.
 5 Pendant le service, l’utilisation des transports publics est à la charge de la Confédé-
 
-ration.63
+ration.64
 6 Conformément aux prescriptions de la poste de campagne, les militaires ont droit à
 
-l’acheminement gratuit de lettres et de paquets.64
+l’acheminement gratuit de lettres et de paquets.65
 7 Dans les cas urgents, les militaires peuvent être atteints par procédure de rappel via
 
 le «Bureau Suisse».
 
-62
 63
 64
+65
 
 36
 
@@ -2454,7 +2459,7 @@ dent, le militaire s’adresse alors au supérieur hiérarchique suivant.
 
 son avis au militaire, si nécessaire après enquête ou plus amples informations, et le
 renseigne sur ses intentions.
-10465
+10466
 
 Plainte de service
 
@@ -2499,10 +2504,10 @@ g.
 
 les décisions relatives à la prolongation du service militaire obligatoire;
 
-h. ... 66
+h. ... 67
 
-65
 66
+67
 
 i.
 
@@ -2528,8 +2533,7 @@ la remise ou le retrait de distinctions militaires;
 
 l.
 
-les missions hors du service ayant un rapport direct avec le service à la
-troupe;
+les missions hors du service ayant un rapport direct avec le service à la troupe;
 
 m. l’exécution hors du service de peines disciplinaires.
 3 Les prescriptions légales se trouvent aux art. 36 et 37 de la loi fédérale du 3 février
@@ -2654,8 +2658,7 @@ lettre de contestation.
 4 Le délai de contestation d’une décision est de dix jours à compter de celui où la
 
 décision a été communiquée. La nouvelle décision doit autant que possible intervenir dans les dix jours, hors du service dans le mois. Pour le surplus, les prescriptions
-relatives au calcul et à l’écoulement du délai (ch. 106, al. 3 à 5), à l’effet de la
-plainte de service (ch. 107) et à la procédure (ch. 108, al. 1 à 3 et 5 à 7) s’appliquent
+relatives au calcul et à l’écoulement du délai (ch. 106, al. 3 à 5), à l’effet de la plainte de service (ch. 107) et à la procédure (ch. 108, al. 1 à 3 et 5 à 7) s’appliquent
 également à la contestation d’une décision sur plainte.
 
 Chapitre 9
@@ -2676,14 +2679,14 @@ donc pas immédiatement remis à la justice. Il en répond devant son commandant
 qui le connaît et qui prend aussi en considération les circonstances particulières liées
 au service militaire.
 Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende
-disciplinaire et les arrêts.67
+disciplinaire et les arrêts.68
 Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors
-qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.68
-...69
+qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.69
+...70
 
-67
 68
 69
+70
 
 40
 
@@ -2698,19 +2701,19 @@ R de service de l'armée suisse
 510.107.0
 
 Chapitre 10 Dispositions finales
-11070
+11071
 
 Abrogation du droit en vigueur
 
-Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)71 est abrogé.
+Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)72 est abrogé.
 111
 
 Entrée en vigueur
 
 Le présent règlement de service entre en vigueur le 1er janvier 1995.
 
-70
 71
+72
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
@@ -2722,9 +2725,9 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 
 Organisation et administration
 
-Annexe 172
+Annexe 173
 
-72
+73
 
 42
 
@@ -2735,7 +2738,7 @@ Abrogée par le ch. IV let. a de l’O du 29 oct. 2003, avec effet au 1er mars 2
 
 R de service de l'armée suisse
 
-Annexe 273
+Annexe 274
 (ch. 2, al. 1, 2e phrase)
 
 Dispositions particulières pour le service de promotion
@@ -2771,7 +2774,7 @@ dant toute la période de service (durée des rapports de service). Font excepti
 vacances et les jours de congé réglementaires en dehors du lieu d’intervention; le
 ch. 8, al. 2, est réservé.
 
-73
+74
 
 Introduite par le ch. III de l’O du 9 sept. 1998 (RO 1998 2288). Mise à jour selon le ch. II
 de l’O du 19 déc. 2003 (RO 2004 729) et le ch. IV let. b de l’O du 29 oct. 2003,
@@ -2832,9 +2835,7 @@ l’organisation internationale ainsi qu’aux directives du service supérieur 
 Formation
 
 1 La formation est adaptée à la mission.
-2 Elle se fonde en règle générale sur l’instruction militaire de base et prend en
-
-compte les connaissances et les capacités professionnelles.
+2 Elle se fonde en règle générale sur l’instruction militaire de base et prend en compte les connaissances et les capacités professionnelles.
 3 La formation a lieu en Suisse ou à l’étranger si nécessaire. Elle se poursuit sur le
 
 lieu d’intervention.
