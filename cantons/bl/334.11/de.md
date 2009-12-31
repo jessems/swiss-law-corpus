@@ -3,45 +3,49 @@ jurisdiction: "BL"
 number: "334.11"
 title: "Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer"
 lang: "de"
-version: "1994-04-12"
-source: "https://www.lexfind.ch/tolv/9849/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2740"
 format: "pdf"
 ---
 
+1
+Erlasstitel
+
+Verordnung
+zum Gesetz über die Erbschafts- und
+die Schenkungssteuer
+
+SGS-Nr.
+
 334.11
 
-1
+GS-Nr.
+
+27.729
+
+Erlass-Datum
+
+16. Juni 1981
+
+In Kraft seit
+
+1. Juli 1981
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2010
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+334.11
 
 Verordnung
 zum Gesetz über die Erbschafts- und
 die Schenkungssteuer1
 Vom 16. Juni 1981
 GS 27.729
-
-334.11
-
-2
-Versicherungssumme, ist der Zustandswert zu schätzen.
-
-§4
-Landwert
-1
-Als Landwert eines überbauten Grundstückes gilt der nach § 6 ermittelte und
-um 30% reduzierte Verkehrswert.
-2
-Lässt sich vom Umschwung weiteres überbaubares Areal abtrennen, ist dieses
-zum vollen Verkehrswert zu bewerten.
-§5
-Altersentwertung
-Die Altersentwertung wird je nach Alter des Gebäudes in Prozenten des Neuwertes errechnet und richtet sich nach der als Anhang aufgeführten Tabelle.
-2
-Bei schlecht oder besonders gut unterhaltenen Gebäuden können die Prozentsätze unter- oder überschritten werden. Die Abweichung ist zu begründen.
-3
-Für Gebäude, die durchgreifend erneuert und den modernen Erfordernissen
-angepasst worden sind, gilt nicht das Erstellungsjahr, sondern das mittlere Alter
-des Gebäudes als Basis für die Berechnung der Altersentwertung.
-1
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 17 des Gesetzes vom 7. Januar 1980 2 über die Erbschafts- und die Schenkungssteuer
 (ESchStG), beschliesst:
@@ -54,26 +58,29 @@ Grundsatz
 Als Verkehrswert eines überbauten Grundstückes gilt die Summe aus Zustandswert des Gebäudes, Baunebenkosten und Landwert.
 §2
 Zustandswert
-1
 Der Zustandswert des Gebäudes wird mit dem vom Regierungsrat festgelegten
 Indexstand auf der Grundlage des Gebäudeversicherungswertes 1939 berechnet.3
 2
 Entspricht die Versicherungssumme dem Neuwert des Gebäudes, so ist das
 Alter des Gebäudes gemäss § 5 als wertvermindernd zu berücksichtigen. Ist die
 Versicherungssumme mit dem Zeitwert identisch, so gilt dieser als Zustandswert.
+
+1
+
 §3
 Baunebenkosten
 1
 Die Nebenkosten sind als wertvermehrend zu berücksichtigen.
 2
 Die Nebenkosten umfassen die Aufwendungen für die Umgebungsarbeiten inkl.
-Einfriedigungen und Zufahrten, für Werkleitungen und Kanalisationen sowie für
+Einfriedigungen und Zufahrten, für W erkleitungen und Kanalisationen sowie für
 Bauzinsen und Gebühren. Sie betragen je nach Ausstattung und Lage des
 Grundstückes zwischen 5 und 10% des Zustandswertes des Gebäudes.
 3
 Schwimmbäder sowie gedeckte, nicht mit dem Gebäude verbundene Sitzplätze
 und ähnliche bauliche Objekte sind nicht in die Nebenkosten einzubeziehen,
 sondern ihr Zustandswert ist separat zu bewerten. Fehlt für diese Bauten eine
+Versicherungssumme, ist der Zustandswert zu schätzen.
 1
 2
 3
@@ -82,7 +89,31 @@ Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
 GS 27.476, SGS 334
 Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
 
-53 - 1.9.1994
+84 - 1.1.2010
+
+2
+
+334.11
+
+§4
+Landwert
+Als Landwert eines überbauten Grundstückes gilt der nach § 6 ermittelte und
+um 30% reduzierte Verkehrswert.
+2
+Lässt sich vom Umschwung weiteres überbaubares Areal abtrennen, ist dieses
+zum vollen Verkehrswert zu bewerten.
+1
+
+§5
+Altersentwertung
+Die Altersentwertung wird je nach Alter des Gebäudes in Prozenten des Neuwertes errechnet und richtet sich nach der als Anhang aufgeführten Tabelle.
+2
+Bei schlecht oder besonders gut unterhaltenen Gebäuden können die Prozentsätze unter- oder überschritten werden. Die Abweichung ist zu begründen.
+3
+Für Gebäude, die durchgreifend erneuert und den modernen Erfordernissen
+angepasst worden sind, gilt nicht das Erstellungsjahr, sondern das mittlere Alter
+des Gebäudes als Basis für die Berechnung der Altersentwertung.
+1
 
 B.
 
@@ -93,12 +124,42 @@ Grundsatz
 Der Verkehrswert von Grund und Boden richtet sich nach den durchschnittlichen
 Preisen, die in der betreffenden Gegend und in gleichartigen Zonen in den dem
 Bemessungszeitpunkt vorangegangenen 2 Jahren bezahlt worden sind.
+
 C.
+
+3
+
+334.11
+
+§9
+Vermietete Mehrfamilien- und Geschäftshäuser
+1
+Als Verkehrswert für Grundstücke mit vermieteten Mehrfamilien- und Geschäftshäusern gilt das Mittel aus dem dreifachen kapitalisierten Bruttomietertrag und
+dem nach § 1 berechneten Verkehrswert.1
+2
+Der Kapitalisierungssatz liegt je nach Alter und Zustand
+a. bei Mehrfamilienhäusern zwischen 1½ und 2½%
+b. bei Geschäftshäusern zwischen 2 und 3½%
+über dem Zinssatz für 1. Hypotheken der Basellandschaftlichen Kantonalbank.
+
+§ 10
+Landwirtschaftliche Grundstücke
+Der Ertragswert für landwirtschaftlich genutzte Grundstücke gemäss § 16 Absatz 1 ESchStG wird nach dem Eidgenössischen Schätzungsreglement2 ermittelt.
+
+§ 11
+Wald
+Der W ald wird nach den Richtlinien gemäss § 10 zum Ertragswert bewertet.
+
+§ 12
+Ausserkantonale Grundstücke
+Für ausserhalb des Kantons gelegene Grundstücke sind die Verkehrs- und Ertragswerte bei den zuständigen Stellen des betreffenden Kantons oder bei den
+Erben zu erheben.
 
 Besondere Fälle
 
 §7
 Handänderung von Grundstücken
+1
 Ist ein Grundstück (Grund und Boden und Gebäude oder Grund und Boden allein) innert 2 Jahren vor dem Bewertungszeitpunkt entgeltlich erworben worden,
 gilt der Kaufpreis zuzüglich seither getätigter wertvermehrender Investitionen als
 Verkehrswert.
@@ -107,42 +168,11 @@ Dasselbe gilt für nach dem Erbfall oder der Schenkung, aber vor Veranlagung
 der Erbschafts- und Schenkungssteuer veräusserte Grundstücke.
 3
 Ausgenommen sind Verkäufe von Grundstücken, bei denen der Kaufpreis erheblich vom Marktwert abweicht. Für sie gelten die allgemeinen Bewertungsgrundsätze der §§ 1–6.
-
-1
-
 §8
 Neu erstellte Gebäude
 Ist ein Gebäude innert 2 Jahren vor dem Bewertungszeitpunkt erstellt worden, gilt
-anstelle der Bewertung gemäss § 2 der Erstellungspreis zuzüglich seither ge-
+anstelle der Bewertung gemäss § 2 der Erstellungspreis zuzüglich seither getätigter wertvermehrender Investitionen als Zustandswert des Gebäudes.
 
-334.11
-
-3
-
-tätigter wertvermehrender Investitionen als Zustandswert des Gebäudes.
-§9
-Vermietete Mehrfamilien- und Geschäftshäuser
-Als Verkehrswert für Grundstücke mit vermieteten Mehrfamilien- und Geschäftshäusern gilt das Mittel aus dem dreifachen kapitalisierten Bruttomietertrag und
-dem nach § 1 berechneten Verkehrswert.1
-2
-Der Kapitalisierungssatz liegt je nach Alter und Zustand
-a. bei Mehrfamilienhäusern zwischen 1½ und 2½%
-b. bei Geschäftshäusern zwischen 2 und 3½%
-
-1
-
-über dem Zinssatz für 1. Hypotheken der Basellandschaftlichen Kantonalbank.
-§ 10
-Landwirtschaftliche Grundstücke
-Der Ertragswert für landwirtschaftlich genutzte Grundstücke gemäss § 16 Absatz
-1 ESchStG wird nach dem Eidgenössischen Schätzungsreglement2 ermittelt.
-§ 11
-Wald
-Der Wald wird nach den Richtlinien gemäss § 10 zum Ertragswert bewertet.
-§ 12
-Ausserkantonale Grundstücke
-Für ausserhalb des Kantons gelegene Grundstücke sind die Verkehrs- und Ertragswerte bei den zuständigen Stellen des betreffenden Kantons oder bei den
-Erben zu erheben.
 D.
 
 Abzüge
@@ -152,19 +182,11 @@ Grundstückgewinn- und Handänderungssteuer
 Der Abzug für die bei einer späteren Veräusserung in Rechnung zu stellende
 Grundstückgewinn- und Handänderungssteuer gemäss § 17 Satz 2 ESchStG
 beträgt bei unüberbauten Grundstücken bis 9% und bei überbauten Grundstücken (Boden und Gebäude) bis 5% der gemäss den §§ 1–12 ermittelten
-Werte.3
+W erte.3
 2
 Bei veräusserten Grundstücken gemäss § 7 Absatz 2 sind die effektiv geschuldeten Grundstückgewinn- und Handänderungssteuern abzuziehen.
 
 1
-
-E.
-
-Schlussbestimmung
-
-§ 14
-
-Inkrafttreten
 
 1
 2
@@ -174,19 +196,34 @@ Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
 SR 211.412.123
 Fassung vom 18. Dezember 1990 (GS 30.469), in Kraft seit 1. Januar 1991.
 
-53 - 1.9.1994
+84 - 1.1.2010
 
 4
+
+334.11
+
+D. bis 1 Bezug
+§ 13bis 2
+Der Bezug der Erbschafts- und Schenkungssteuer erfolgt durch die kantonale
+Steuerverwaltung.
+
+E.
+
+Schlussbestimmung
+
+§ 14
+Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1981 in Kraft.
 
-334.11
-
-334.11
+1
+2
 
 5
 
+334.11
+
 Anhang:
-Altersentwertung von Gebäuden in Prozenten des Neuwertes
+Altersentw ertung von Gebäuden in Prozenten des Neuw ertes
 G ebäude-
 
 A ltersent-
@@ -201,15 +238,15 @@ A ltersent-
 
 alter
 
-w ertung
+wertung
 
 alter
 
-w ertung
+wertung
 
 alter
 
-w ertung
+wertung
 
 Jahre
 
@@ -399,8 +436,7 @@ und mehr
 42,8
 44,0
 
-53 - 1.9.1994
+Ergänzung vom 27. Oktober 2009 (GS 36.1221), in Kraft seit 1. Januar 2010.
+Ergänzung vom 27. Oktober 2009 (GS 36.1221), in Kraft seit 1. Januar 2010.
 
-6
-
-334.11
+84 - 1.1.2010
