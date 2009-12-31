@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128725/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ zu befolgen und die Pflichten meines Amtes getreu zu erfüllen!»
 
 1996]
 
-Art. 3 a [Fassung vom 13. 9. 2004]
+Art. 3a [Fassung vom 13. 9. 2004]
 Unvereinbarkeit
 1 Dem Grossen Rat dürfen nicht gleichzeitig angehören
 
@@ -69,17 +69,18 @@ die Mitglieder der kantonalen richterlichen Behörden,
 
 c
 
-das Personal der kantonalen Zentral- und Bezirksverwaltung,
+das Personal der zentralen und der dezentralen kantonalen Verwaltung, [Fassung vom 28. 3.
+2006]
 
 d
 
-das Personal der regionalen Organisationseinheiten des Kantons,
+... [Aufgehoben am 28. 3. 2006]
 
 e
 
 Mitarbeiterinnen und Mitarbeiter der Finanzkontrolle.
 
-2 Absatz 1 Buchstabe d gilt nicht für die Mitglieder des Bernjurassischen Rats.
+2 ... [Aufgehoben am 28. 3. 2006]
 
 2. Ratsmitglieder
 Art. 4 [Fassung vom 9. 2. 2004]
@@ -667,7 +668,7 @@ Strafgesetzbuches [SR 311.0].
 
 Auskunftsperson befragt werden.
 Art. 27
-Einvernahme von Mitarbeiterinnen und Mitarbeiter aus der Kantonsverwaltung [Fassung vom 9. 2. 2004]
+Einvernahme von Mitarbeiterinnen und Mitarbeitern aus der Kantonsverwaltung [Fassung vom 9. 2. 2004]
 Mitarbeiterinnen und Mitarbeiter aus der Kantonsverwaltung [Fassung vom 9. 2. 2004] sind verpflichtet, der
 Untersuchungskommission über Wahrnehmungen, die sie kraft ihres Amtes oder in Ausübung ihres
 Dienstes gemacht haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu
@@ -870,7 +871,7 @@ Auskunftspersonen befragen;
 
 c
 
-von Amtsstellen, Behördemitgliedern, Mitarbeiterinnen und Mitarbeiter aus der
+von Amtsstellen, Behördemitgliedern, Mitarbeiterinnen und Mitarbeitern aus der
 Kantonsverwaltung [Fassung vom 9. 2. 2004] und Privatpersonen mündliche oder schriftliche
 Auskünfte einholen;
 
@@ -916,12 +917,12 @@ wenn dies zur Wahrung eines Amtsgeheimnisses unerlässlich ist.
 Justizbehörde zu.
 Art. 41
 Verfahren bei Einsichtnahme
-1 Soweit es im Rahmen der Oberaufsicht notwendig ist, können die ständige Kommissionen [Fassung vom
+1 Soweit es im Rahmen der Oberaufsicht notwendig ist, können die ständigen Kommissionen [Fassung
 
-9. 2. 2004] oder von ihnen beauftragte Kommissionsausschüsse nach Vorliegen eines allfälligen Berichtes
+vom 9. 2. 2004] oder von ihnen beauftragte Kommissionsausschüsse nach Vorliegen eines allfälligen
 
-gemäss Artikel 40 Absatz 2 und nach Anhören des Regierungsrates oder der zuständigen obersten
-Justizbehörden in die dem Amtsgeheimnis unterstellten Akten Einsicht nehmen.
+Berichtes gemäss Artikel 40 Absatz 2 und nach Anhören des Regierungsrates oder der zuständigen
+obersten Justizbehörden in die dem Amtsgeheimnis unterstellten Akten Einsicht nehmen.
 2 Die Einsicht in solche Akten können die Behörden nicht mit dem Hinweis auf das Amtsgeheimnis
 
 verweigern.
@@ -1368,7 +1369,7 @@ Publikationsgesetz, GS 1993/114 (Art. 32), in Kraft am 1. 1. 1994
 1.11.1993 G
 BAG 94–35, in Kraft am 1. 6. 1994
 2.11.1993 G
-über die Information der Bevölkerung BAG 94–36 (Art. 37), in Kraft am 1. 1. 1995
+über die Information der Bevölkerung, BAG 94–36 (Art. 37), in Kraft am 1. 1. 1995
 24.3.1994 G
 über den Finanzhaushalt des Staates Bern, BAG 94–89 (II.), in Kraft am 1. 1. 1995
 17.6.1996 G
@@ -1418,5 +1419,8 @@ Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 13.6.2005 G
 BAG 05–137, in Kraft am 1. 6. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
