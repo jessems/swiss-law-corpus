@@ -4,15 +4,15 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordonnance du DETEC du 18 octobre 2005 concernant les listes pour les mouvements de déchets"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20060101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 814.610.1
 Ordonnance du DETEC
 concernant les listes pour les mouvements de déchets
-du 18 octobre 2005 (Etat le 29 novembre 2005)
+du 18 octobre 2005 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -52,7 +52,7 @@ RS 814.012
 
 Protection de l'équilibre écologique
 
-Annexe 1
+Annexe 13
 
 Liste des déchets
 1
@@ -73,12 +73,12 @@ par les lettres sc: les autres déchets soumis à contrôle.
 
 2 Les déchets qui satisfont aux exigences définies pour les matériaux inertes à
 l’annexe 1, ch. 11, de l’ordonnance du 10 décembre 1990 sur le traitement des
-déchets3 ne sont pas des déchets spéciaux.
+déchets4 ne sont pas des déchets spéciaux.
 3 L’Office fédéral de l’environnement (OFEV) publie à l’intention des autorités
 
 concernées une aide à l’exécution permettant d’établir si des déchets sont des
 déchets spéciaux. Il tient compte en particulier de l’art. 2 OMoD et de l’annexe III
-de la Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets spéciaux et de leur élimination4.
+de la Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets spéciaux et de leur élimination5.
 
 1.2
 
@@ -89,6 +89,7 @@ Mode d’encodage
 
 3
 4
+5
 
 2
 
@@ -113,6 +114,8 @@ Si le chapitre 16 ne contient pas de code approprié, on choisira parmi les
 chapitres 01 à 12 et 17 à 20 celui qui correspond le mieux à la provenance
 du déchet, et on y prendra le code se terminant par 99 pour «déchet non spécifié ailleurs».
 
+Mise à jour selon le ch. I de l'O du DETEC du 11 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6279).
 RS 814.600
 RS 0.814.05
 
@@ -482,10 +485,10 @@ panneaux et de meubles, de pâte à papier, de papier et de carton
 sc
 
 03 01 05
+03 01 98
 
 sc
 
-03 01 98
 03 01 99
 03 02
 03 02 01
@@ -516,10 +519,10 @@ la fabrication de panneaux et de meubles
 Déchets d’écorce et de liège
 Déchets de bois contenant des substances dangereuses (déchets de
 bois à problèmes)
-Déchets de bois autres que ceux visés aux rubriques 03 01 04 ou
-03 01 98 (bois usagé)
-Déchets de fabrication à partir de bois non traité ni revêtu (résidus
-de bois)
+Déchets de fabrication à partir de bois non traité ni revêtu
+(résidus de bois)
+Déchets de bois autres que ceux visés aux rubriques
+03 01 04 ou 03 01 05 (bois usagé)
 Autres déchets non spécifiés ailleurs
 Déchets des produits de protection du bois
 Composés organiques non halogénés de protection du bois
@@ -2791,13 +2794,13 @@ vêtements de protection (non spécifiés ailleurs)
 15 01 09
 15 01 10
 
-ds
-
 15 01 11
 
+sc
+
 ds
 
-sc
+ds
 
 15 02
 15 02 02
@@ -2816,9 +2819,10 @@ Emballages composites
 Emballages non triés
 Emballages en verre
 Emballages textiles
-Emballages contenant des résidus de substances dangereuses ou
-de déchets spéciaux et emballages contaminés par des substances
-dangereuses ou des déchets spéciaux
+Emballages contenant des résidus de substances ou de déchets
+spéciaux possédant des propriétés particulièrement dangereuses
+ou qui sont contaminés par de telles substances ou déchets
+spéciaux
 Emballages métalliques contenant une matrice poreuse solide
 dangereuse (par exemple amiante), y compris conteneurs à
 pression vides
@@ -2854,7 +2858,6 @@ sc
 16 01 16
 16 01 17
 16 01 18
-16 01 19
 
 ds
 ds
@@ -2889,16 +2892,16 @@ Antigels autres que ceux visés à la rubrique 16 01 14
 Réservoirs de gaz liquéfié
 Métaux ferreux
 Métaux non ferreux
-Matières plastiques
 
 Listes pour les mouvements de déchets
 
 Code
 
-Classification
-
+16 01 19
 16 01 20
 16 01 21
+
+Classification
 
 ds
 
@@ -2925,9 +2928,11 @@ sc
 16 02 16
 
 ds
-sc
 
 16 02 97
+
+sc
+
 16 02 98
 
 sc
@@ -2979,6 +2984,7 @@ ds
 
 Description des déchets
 
+Matières plastiques
 Verre
 Composants dangereux autres que ceux visés aux rubriques
 16 01 07 à 16 01 11 ou 16 01 13 à 16 01 15
@@ -2995,10 +3001,10 @@ Appareils hors d’usage contenant des composants dangereux,
 autres que ceux visés aux rubriques 16 02 09 à 16 02 12 ou
 20 01 21
 Composants dangereux retirés des appareils hors d’usage
+Composants retirés des appareils hors d’usage, autres que ceux
+visés aux rubriques 16 02 15 ou 16 02 97
 Composants électroniques retirés des appareils hors d’usage,
 autres que ceux visés à la rubrique 16 02 15
-Composants retirés des appareils hors d’usage, autres que ceux
-visés aux rubriques 16 02 15 ou 16 02 16
 Câbles usagés
 Rebuts de fabrication et produits non utilisés
 Déchets d’origine minérale contenant des substances dangereuses
@@ -3062,7 +3068,7 @@ ds
 
 Piles et accumulateurs
 Piles au plomb et accumulateurs au plomb
-Piles Ni-Cd et accumulateurs Ni-Cd
+Piles nickel-cadmium et accumulateurs nickel-cadmium
 Piles contenant du mercure
 Piles alcalines
 Autres piles et accumulateurs
@@ -3120,8 +3126,7 @@ ds
 
 16 11
 16 11 01
-
-5
+16 11 02
 
 26
 
@@ -3137,7 +3142,7 @@ Catalyseurs usés
 Catalyseurs usés contenant de l’or, de l’argent, du rhénium, du
 rhodium, du palladium, de l’iridium ou du platine (autres que
 ceux visés à la rubrique 16 08 07)
-Catalyseurs usés contenant des métaux de transition dangereux5
+Catalyseurs usagés contenant des métaux de transition dangereux
 ou leurs composés
 Catalyseurs usés contenant des métaux ou composés de métaux de
 transition, non spécifiés ailleurs
@@ -3162,36 +3167,24 @@ Déchets de revêtements de fours et de matériaux réfractaires
 Revêtements de fours et matériaux réfractaires à base de carbone,
 provenant de procédés métallurgiques et contenant des substances
 dangereuses
-
-Les métaux de transition au sens de cette désignation sont les suivants: scandium,
-vanadium, manganèse, cobalt, cuivre, yttrium, niobium, hafnium, tungstène, titane,
-chrome, fer, nickel, zinc, zirconium, molybdène et tantale.
+Revêtements de fours et matériaux réfractaires à base de carbone
+et provenant de procédés métallurgiques, autres que ceux visés
+à la rubrique 16 11 01
 
 Listes pour les mouvements de déchets
+
+814.610.1
 
 Code
 
 Classification
 
-16 11 02
+Description des déchets
+
 16 11 03
 
 ds
 
-16 11 04
-16 11 05
-
-ds
-
-16 11 06
-
-814.610.1
-
-Description des déchets
-
-Revêtements de fours et matériaux réfractaires à base de carbone
-et provenant de procédés métallurgiques, autres que ceux visés
-à la rubrique 16 11 01
 Autres revêtements de fours et matériaux réfractaires provenant
 de procédés métallurgiques et contenant des substances
 dangereuses
@@ -3205,6 +3198,13 @@ Revêtements de fours et matériaux réfractaires provenant de
 procédés non métallurgiques, autres que ceux visés à la rubrique
 16 11 05
 
+16 11 04
+16 11 05
+
+ds
+
+16 11 06
+
 Chapitre 17
 Déchets de chantier et matériaux terreux
 17 01
@@ -3213,10 +3213,12 @@ Déchets de chantier minéraux (béton de démolition,
 matériaux non bitumineux de démolition des routes et
 matériaux de démolition non triés)
 Béton de démolition
+Briques
 Matériaux de démolition non triés
 Matériaux non bitumineux de démolition des routes
 
 17 01 01
+17 01 02
 17 01 07
 17 01 98
 17 02
@@ -3250,11 +3252,15 @@ sc
 17 04 04
 17 04 05
 17 04 06
+17 04 07
+17 04 09
+
+ds
 
 ds
 
 Bois, verre et matières plastiques
-Résidus de bois issus de chantiers
+...
 Verre
 Matières plastiques
 Verre et matières plastiques contenant des substances dangereuses
@@ -3280,6 +3286,8 @@ Plomb
 Zinc
 Fer et acier
 Étain
+Métaux non triés
+Déchets métalliques contaminés par des substances dangereuses
 
 27
 
@@ -3291,16 +3299,19 @@ Code
 
 Classification
 
-17 04 07
-17 04 09
+Description des déchets
+
 17 04 10
 
-ds
 ds
 
 17 04 11
 
 sc
+
+Câbles usagés contenant des hydrocarbures, du goudron ou
+d’autres substances dangereuses
+Câbles usagés autres que ceux visés à la rubrique 17 04 10
 
 17 05
 17 05 03
@@ -3311,17 +3322,20 @@ sc
 17 05 08
 17 05 93
 17 05 94
+
+ds
+ds
+ds
+
 17 05 95
 17 05 96
 17 05 97
+
+sc
+sc
+
 17 05 98
 
-ds
-ds
-ds
-
-sc
-sc
 sc
 
 17 06
@@ -3357,31 +3371,25 @@ ds
 17 09 98
 
 sc
-sc
 
 28
 
-Description des déchets
-
-Métaux non triés
-Déchets métalliques contaminés par des substances dangereuses
-Câbles usagés contenant des hydrocarbures, du goudron ou
-d’autres substances dangereuses
-Câbles usagés autres que ceux visés à la rubrique 17 04 10
-Matériaux d’excavation et déblais; déblais de voie; matériaux
-terreux
+Matériaux d’excavation et déblais de découverte et de
+percement; déblais de voie; matériaux terreux
 Matériaux terreux contaminés par des substances dangereuses
 Matériaux terreux non pollués
-Matériaux d’excavation et déblais contaminés par des substances
-dangereuses
+Matériaux d’excavation et déblais de découverte et de percement
+contaminés par des substances dangereuses
 Matériaux d’excavation et déblais non pollués
 Déblais de voie contaminés par des substances dangereuses
 Déblais de voie non pollués
 Matériaux terreux peu pollués
-Matériaux d’excavation et déblais tolérés
+Matériaux d’excavation et déblais de découverte et de
+percement tolérés
 Déblais de voie tolérés
 Matériaux terreux très pollués
-Matériaux d’excavation et déblais pollués
+Matériaux d’excavation et déblais de découverte et de percement
+pollués
 Déblais de voie pollués
 Matériaux d’isolation et déchets de chantier contenant
 de l’amiante
@@ -3406,7 +3414,7 @@ Déchets de chantier contenant des PCB
 Déchets de chantier non triés, et autres déchets de chantier
 contenant des substances dangereuses
 Déchets de chantier non triés, et autres déchets de chantier pollués
-Matériaux fins résultant du tri des déchets de chantier
+...
 Déchets de chantier combustibles non triés (par exemple bois,
 papier, carton et matières plastiques)
 
@@ -3562,9 +3570,6 @@ ds
 19 01 98
 
 ds
-ds
-ds
-ds
 
 Déchets solides de l’épuration des fumées
 Charbon actif usé provenant de l’épuration des fumées
@@ -3582,6 +3587,8 @@ Sables provenant de lits fluidisés et contenant des substances
 dangereuses
 Déchets non spécifiés ailleurs
 
+ds
+ds
 ds
 
 19 01 99
@@ -3667,8 +3674,8 @@ Compost déclassé
 Déchets non spécifiés ailleurs
 Déchets provenant du traitement anaérobie des déchets
 Liqueurs provenant du traitement anaérobie des déchets urbains
-Digestats (résidus, boues) provenant du traitement anaérobie des
-déchets urbains
+Digestat (résidus solides, boues) provenant du traitement
+anaérobie des déchets urbains
 
 Listes pour les mouvements de déchets
 
@@ -3734,11 +3741,9 @@ Solutions et boues provenant de la régénération des échangeurs
 d’ions
 Boues provenant des systèmes à membrane et contenant des
 métaux lourds
-Mélanges de graisse et d’huile provenant de séparateurs
-huile/eaux usées et contenant uniquement des huiles et des
+Mélanges de graisse et d’huile provenant de séparateurs huile/eaux usées et contenant uniquement des huiles et des
 graisses alimentaires
-Mélanges de graisse et d’huile provenant de séparateurs
-huile/eaux usées, autres que ceux visés à la rubrique 19 08 09
+Mélanges de graisse et d’huile provenant de séparateurs huile/eaux usées, autres que ceux visés à la rubrique 19 08 09
 Boues provenant du traitement biologique des eaux usées
 industrielles et contenant des substances dangereuses
 Boues provenant du traitement biologique des eaux usées
@@ -3777,8 +3782,8 @@ Description des déchets
 
 Liqueurs provenant du traitement anaérobie des déchets animaux
 et végétaux
-Digestats (résidus, boues) provenant du traitement anaérobie des
-déchets animaux et végétaux
+Digestat (résidus solides, boues) provenant du traitement
+anaérobie des déchets animaux et végétaux
 Déchets non spécifiés ailleurs
 
 19 06 06
@@ -3793,7 +3798,7 @@ ds
 ds
 
 Déchets produits lors du cisaillage ou du broyage de déchets
-contenant des métaux, ou générés avant ces procédés
+contenant des métaux
 Déchets de fer ou d’acier
 Déchets de métaux non ferreux
 Déchets de broyage non métalliques («RBA»)
@@ -3816,8 +3821,7 @@ Description des déchets
 
 sc
 
-Ferraille mélangée non traitée provenant des ménages et des
-commerces (ferraille de récupération)
+Débris de ferraille et résidus de chargement
 
 19 11
 19 11 01
@@ -3852,9 +3856,6 @@ ds
 sc
 
 19 12 07
-
-sc
-
 19 12 08
 19 12 09
 19 12 10
@@ -3863,10 +3864,13 @@ sc
 ds
 
 19 12 12
+19 12 96
 19 12 97
 19 12 98
 
+sc
 ds
+sc
 
 19 13
 19 13 01
@@ -3911,8 +3915,7 @@ Matières plastiques et caoutchouc
 Verre
 Déchets de bois contenant des substances dangereuses (déchets de
 bois à problèmes)
-Déchets de bois autres que ceux visés à la rubrique
-19 12 06 ou 19 12 98 (bois usagé)
+Déchets de bois non traité ni revêtu (bois à l’état naturel)
 Textiles
 Minéraux (par exemple sable, cailloux)
 Déchets combustibles (combustible issu de déchets)
@@ -3921,8 +3924,10 @@ mécanique des déchets et contenant des substances dangereuses
 Autres déchets (y compris mélanges) provenant du traitement
 mécanique des déchets, non visés à la rubrique
 19 12 11
+Matériaux fins résultant du tri des déchets de chantier
 Résidus d’isolation issus du recyclage des câbles
-Déchets de bois non traité ni revêtu (bois à l’état naturel)
+Déchets de bois autres que ceux visés aux rubriques
+19 12 06 ou 19 12 07 (bois usagé)
 Déchets provenant de l’assainissement des sols, des matériaux
 d’excavation et des eaux souterraines
 Déchets solides provenant de l’assainissement des sols ou des
@@ -4013,6 +4018,10 @@ sc
 20 01 39
 20 01 40
 20 01 41
+20 01 94
+
+ds
+
 20 01 96
 20 01 97
 
@@ -4027,7 +4036,6 @@ sc
 20 02
 20 02 01
 20 02 02
-20 02 03
 
 Fractions collectées séparément (autres que celles visées
 à la rubrique 15 01)
@@ -4041,7 +4049,7 @@ Acides
 Bases
 Produits chimiques de photographie
 Pesticides
-Tubes fluorescents et autres déchets contenant du mercure
+Sources lumineuses contenant du mercure
 Huiles et matières grasses alimentaires, à l’exception de celles qui
 proviennent des postes de collecte publics
 Huiles et matières grasses autres que celles visées à la rubrique
@@ -4059,9 +4067,11 @@ Déchets de bois contenant des substances dangereuses (déchets de
 bois à problèmes)
 Bois à l’état naturel
 Matières plastiques
-Métaux autres que ceux visés à la rubrique 19 10 98)
+Métaux
 Déchets provenant du ramonage des cheminées, autres que ceux
 visés à la rubrique 20 01 96
+Déchets contenant du mercure autres que ceux visés à la rubrique
+20 01 21
 Eaux de lavage des fours et des cheminées
 Petites quantités de déchets spéciaux non triés provenant des
 ménages
@@ -4072,13 +4082,22 @@ Déchets de jardins et de parcs (y compris les déchets
 de cimetières)
 Déchets biodégradables
 Terres et pierres
-Autres déchets non biodégradables
 
 33
 
 814.610.1
 
 Code
+
+Protection de l'équilibre écologique
+
+Classification
+
+Description des déchets
+
+20 02 03
+
+Autres déchets non biodégradables
 
 20 03
 20 03 01
@@ -4090,16 +4109,6 @@ Code
 20 03 98
 20 03 99
 
-34
-
-Protection de l'équilibre écologique
-
-Classification
-
-ds
-
-Description des déchets
-
 Autres déchets urbains
 Déchets urbains non triés
 Déchets de marchés
@@ -4109,6 +4118,10 @@ Boues provenant du curage des dépotoirs de routes
 Déchets encombrants
 Décombres d’incendie et autres décombres non spécifiés ailleurs
 Déchets urbains non spécifiés ailleurs
+
+34
+
+ds
 
 Listes pour les mouvements de déchets
 
@@ -4372,7 +4385,7 @@ Le code R160 est réservé au trafic intérieur.
 
 Protection de l'équilibre écologique
 
-Annexe 3
+Annexe 315
 
 Déchets spéciaux assortis d’un seuil quantitatif
 1
@@ -4394,7 +4407,7 @@ Code
 
 Description des déchets spéciaux
 
-SQ (kg)15
+SQ (kg)16
 
 Chapitre 02
 Déchets provenant de l’agriculture, de l’horticulture, de l’aquaculture,
@@ -4423,6 +4436,7 @@ panneaux et de meubles, de pâte à papier, de papier et de carton
 03 02 05 B
 
 15
+16
 
 38
 
@@ -4442,6 +4456,8 @@ Autres produits de protection du bois, s’ils contiennent des crésols
 Autres produits de protection du bois, s’ils contiennent des
 pentachlorophénols
 
+Mise à jour selon le ch. I de l'O du DETEC du 11 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6279).
 SQ (kg) = seuil quantitatif en kg
 
 2 000
@@ -4584,13 +4600,14 @@ Autres bases
 
 814.610.1
 
-Protection de l'équilibre écologique
-
-Code
-
-Description des déchets spéciaux
-
 06 03
+06 03 11
+06 03 13
+06 04
+06 04 03
+06 04 04
+
+Protection de l'équilibre écologique
 
 Déchets provenant de la fabrication, de la formulation,
 de la distribution et de l’utilisation de sels, de leurs solutions et
@@ -4609,11 +4626,6 @@ Déchets contenant du mercure
 2 000
 2 000
 
-06 03 11
-06 03 13
-06 04
-06 04 03
-06 04 04
 06 05
 06 05 02
 
@@ -4636,8 +4648,6 @@ Déchets des procédés de la chimie minérale non spécifiés
 ailleurs
 Produits phytosanitaires inorganiques, produits de protection du
 bois et autres biocides
-
-SQ (kg)
 
 200
 
@@ -4703,14 +4713,6 @@ Autres résidus de réaction et de distillation
 
 Listes pour les mouvements de déchets
 
-814.610.1
-
-Code
-
-Description des déchets spéciaux
-
-SQ (kg)
-
 07 02 08 B
 
 Autres résidus de réaction et de distillation, s’ils proviennent
@@ -4761,6 +4763,8 @@ halogénés
 07 06 01
 07 06 03
 07 06 04
+07 06 07
+07 06 08 A
 
 Déchets provenant de la fabrication, de la formulation,
 de la distribution et de l’utilisation de produits phytosanitaires
@@ -4798,21 +4802,10 @@ contaminées par des solvants halogénés
 Solvants, liquides de lavage et liqueurs mères organiques halogénés
 (teneur en chlore > 2 %)
 Autres solvants, liquides de lavage et liqueurs mères organiques
+Résidus de réaction et de distillation halogénés
+Autres résidus de réaction et de distillation
 
-20 000
-
-20 000
-2 000
-20 000
-2 000
-2 000
-20 000
-
-20 000
-2 000
-20 000
-2 000
-20 000
+814.610.1
 20 000
 
 20 000
@@ -4825,6 +4818,22 @@ Autres solvants, liquides de lavage et liqueurs mères organiques
 20 000
 2 000
 20 000
+2 000
+20 000
+20 000
+
+20 000
+2 000
+20 000
+2 000
+2 000
+20 000
+
+20 000
+2 000
+20 000
+2 000
+2 000
 
 41
 
@@ -4832,16 +4841,8 @@ Autres solvants, liquides de lavage et liqueurs mères organiques
 
 Protection de l'équilibre écologique
 
-Code
-
-Description des déchets spéciaux
-
-07 06 07
-07 06 08 A
 07 06 08 B
 
-Résidus de réaction et de distillation halogénés
-Autres résidus de réaction et de distillation
 Autres résidus de réaction et de distillation, s’ils proviennent
 de la régénération des solvants et qu’ils sont non aqueux et non
 halogénés
@@ -4869,10 +4870,6 @@ halogénés
 07 07 08 A
 07 07 08 B
 
-SQ (kg)
-
-2 000
-2 000
 20 000
 
 20 000
@@ -4899,6 +4896,8 @@ de colles, de mastics et d’encres d’impression
 08 04
 08 04 09
 08 04 11
+08 04 13
+08 04 15
 
 42
 
@@ -4929,41 +4928,29 @@ Déchets de colles et de mastics contenant des solvants organiques
 ou d’autres substances dangereuses
 Boues de colles et de mastics contenant des solvants organiques ou
 d’autres substances dangereuses
-
-20 000
-20 000
-20 000
-20 000
-20 000
-
-20 000
-20 000
-
-20 000
-20 000
-
-Listes pour les mouvements de déchets
-
-814.610.1
-
-Code
-
-Description des déchets spéciaux
-
-SQ (kg)
-
-08 04 13
-
 Boues aqueuses contenant des colles ou des mastics qui renferment
 des solvants organiques ou d’autres substances dangereuses
 Déchets liquides aqueux contenant des colles ou des mastics qui
 renferment des solvants organiques ou d’autres substances
 dangereuses
 
-08 04 15
+20 000
+20 000
+20 000
+20 000
+20 000
 
 20 000
 20 000
+
+20 000
+20 000
+20 000
+20 000
+
+Listes pour les mouvements de déchets
+
+814.610.1
 
 Chapitre 09
 Déchets de l’industrie photographique
@@ -4983,6 +4970,8 @@ Déchets des procédés thermiques
 10 01
 10 01 09
 10 01 20
+10 01 20 A
+10 01 20 B
 10 01 21
 10 01 22
 
@@ -4990,10 +4979,13 @@ Déchets provenant de centrales électriques et d’autres
 installations de combustion (autres que ceux visés au
 chapitre 19)
 Acide sulfurique
-Boues provenant du traitement in situ des effluents, si elles
-contiennent du cyanure ou du chrome VI
-Boues provenant du traitement in situ des effluents, autres que
-celles visées à la rubrique 10 01 20
+...
+Boues provenant du traitement in situ des effluents et contenant
+des substances dangereuses
+Boues provenant du traitement in situ des effluents et contenant
+des substances dangereuses, si elles contiennent des cyanures ou
+du chrome VI
+...
 Boues aqueuses provenant du nettoyage des chaudières et contenant
 des substances dangereuses
 
@@ -5027,8 +5019,9 @@ et contenant des substances dangereuses
 10 08 17
 
 2 000
-200
 20 000
+200
+
 20 000
 
 2 000
@@ -5045,6 +5038,9 @@ métaux et autres matériaux, et de l’hydrométallurgie des métaux non ferreu
 
 11 01 05
 11 01 06 A
+11 01 06 B
+11 01 07
+11 01 09
 
 Déchets provenant du traitement de surface et du revêtement
 chimiques des métaux et autres matériaux (par exemple
@@ -5052,37 +5048,20 @@ procédés de galvanisation, de zingage, de décapage, de gravure,
 de phosphatation, de dégraissage alcalin et d’anodisation)
 Acides de décapage
 Acides non spécifiés ailleurs
-
-2 000
-2 000
-
-43
-
-814.610.1
-
-Protection de l'équilibre écologique
-
-Code
-
-Description des déchets spéciaux
-
-11 01 06 B
-11 01 07
-11 01 09
-
 Acides non spécifiés ailleurs, s’ils contiennent du chrome VI
 Bases de décapage
 Boues et gâteaux de filtration, s’ils contiennent du chrome VI ou du
 cyanure
-Boues et gâteaux de filtration autres que ceux visés à la rubrique
-11 01 09
-Liquides aqueux de rinçage contenant des substances dangereuses
-Liquides aqueux de rinçage contenant des substances dangereuses,
-s’ils sont cyanurés
-Déchets de dégraissage contenant des substances dangereuses
-Déchets de dégraissage contenant des substances dangereuses, s’ils
-sont cyanurés
 
+2 000
+2 000
+200
+2 000
+200
+
+43
+
+814.610.1
 11 01 10
 11 01 11 A
 11 01 11 B
@@ -5094,6 +5073,16 @@ sont cyanurés
 11 03 01
 11 03 02
 
+Protection de l'équilibre écologique
+
+Boues et gâteaux de filtration autres que ceux visés à la rubrique
+11 01 09
+Liquides aqueux de rinçage contenant des substances dangereuses
+Liquides aqueux de rinçage contenant des substances dangereuses,
+s’ils sont cyanurés
+Déchets de dégraissage contenant des substances dangereuses
+Déchets de dégraissage contenant des substances dangereuses, s’ils
+sont cyanurés
 Déchets et boues provenant des procédés hydrométallurgiques
 des métaux non ferreux
 Boues provenant de l’hydrométallurgie du zinc (y compris jarosite
@@ -5105,11 +5094,6 @@ solides de trempage non cyanurés, de sels de trempe de traitement
 thermique nitreux non cyanurés ou de boues de trempe nitreuses
 non cyanurées
 
-SQ (kg)
-
-200
-2 000
-200
 20 000
 200 000
 200
@@ -5186,12 +5170,6 @@ Liquides aqueux de nettoyage
 Listes pour les mouvements de déchets
 
 814.610.1
-
-Code
-
-SQ (kg)
-
-Description des déchets spéciaux
 
 Chapitre 13
 Huiles et combustibles liquides usagés (sauf les huiles alimentaires et les huiles
@@ -5287,7 +5265,7 @@ eau/hydrocarbures
 Combustibles liquides usagés
 Mazout et gazole
 
-200
+2 000
 2 000
 200 000
 2 000
@@ -5301,7 +5279,7 @@ Mazout et gazole
 200 000
 200 000
 
-200
+2 000
 2 000
 200 000
 200 000
@@ -5323,21 +5301,15 @@ Mazout et gazole
 
 814.610.1
 
-Protection de l'équilibre écologique
-
-Code
-
-Description des déchets spéciaux
-
 13 08
 13 08 01
 13 08 02
 
+Protection de l'équilibre écologique
+
 Huiles usagées non spécifiées ailleurs
 Boues ou émulsions de dessalage
 Autres émulsions
-
-SQ (kg)
 
 200 000
 200 000
@@ -5397,7 +5369,7 @@ telles substances, autres que ceux visés à la rubrique 16 02 09
 16 04 02
 16 04 03
 
-Déchets d’explosifs16
+Déchets d’explosifs17
 Déchets de munitions
 Déchets de feux d’artifice
 Autres déchets d’explosifs
@@ -5415,38 +5387,6 @@ connue
 Piles et accumulateurs
 Électrolytes de piles et accumulateurs collectés séparément
 
-16
-
-46
-
-200
-200
-200 000
-20 000
-
-Le seuil quantitatif de 2000 kg correspond à la somme de tous les déchets compris
-sous la rubrique 16 04.
-
-200
-200
-2 000
-2 000
-2 000
-2 000
-200
-
-2 000
-
-Listes pour les mouvements de déchets
-
-814.610.1
-
-Code
-
-Description des déchets spéciaux
-
-SQ (kg)
-
 16 07
 
 Déchets provenant du nettoyage de cuves et de fûts de stockage
@@ -5454,6 +5394,32 @@ et de transport (autres que ceux visés aux chapitres 05 et 13)
 Déchets contenant des hydrocarbures
 
 16 07 08
+
+17
+
+46
+
+2 000
+200
+200 000
+20 000
+2 000
+2 000
+2 000
+2 000
+2 000
+2 000
+200
+
+2 000
+
+200 000
+
+Le seuil quantitatif de 2000 kg correspond à la somme de tous les déchets compris
+sous la rubrique 16 04.
+
+Listes pour les mouvements de déchets
+
 16 08
 16 08 02
 16 08 05
@@ -5464,11 +5430,11 @@ Déchets contenant des hydrocarbures
 16 11 03
 16 11 05
 
-200 000
+814.610.1
 
 Catalyseurs usés
-Catalyseurs usés contenant des métaux de transition dangereux17 ou
-leurs composés
+Catalyseurs usagés contenant des métaux de transition dangereux
+ou leurs composés
 Catalyseurs usés contenant de l’acide phosphorique
 Liquides usés employés comme catalyseurs
 Catalyseurs usés contaminés par des substances dangereuses
@@ -5512,7 +5478,12 @@ publiques de traitement des eaux usées et de la préparation d’eau destinée
 19 02 06
 19 08
 19 08 11
-17
+19 08 13
+19 08 13 A
+19 08 13 B
+19 08 14
+19 11
+19 11 02
 
 Déchets provenant des traitements physico-chimiques des
 déchets (notamment déchromatation, décyanuration,
@@ -5525,46 +5496,33 @@ Déchets provenant d’installations de traitement des eaux usées,
 non spécifiés ailleurs
 Boues provenant du traitement biologique des eaux usées
 industrielles, si elles contiennent des PCB
+Boues provenant d’autres traitements des eaux usées industrielles,
+si elles contiennent du cyanure, du chrome VI ou des PCB
+Boues provenant d’autres traitements des eaux usées industrielles,
+si elles contiennent des cyanures ou du chrome VI
+Boues provenant d’autres traitements des eaux usées industrielles,
+si elles contiennent des PCB
+Boues provenant d’autres traitements des eaux usées industrielles,
+autres que celles visées à la rubrique 19 08 13
+Déchets provenant de la régénération des huiles usagées
+Goudrons acides
 
 200
 20 000
 
+2 000
 200
+200
+2 000
+20 000
 
-Les métaux de transition au sens de cette désignation sont les suivants: scandium,
-vanadium, manganèse, cobalt, cuivre, yttrium, niobium, hafnium, tungstène, titane,
-chrome, fer, nickel, zinc, zirconium, molybdène et tantale.
+20 000
 
 47
 
 814.610.1
 
 Protection de l'équilibre écologique
-
-Code
-
-Description des déchets spéciaux
-
-19 08 13
-
-Boues provenant d’autres traitements des eaux usées industrielles,
-si elles contiennent du cyanure, du chrome VI ou des PCB
-Boues provenant d’autres traitements des eaux usées industrielles,
-autres que celles visées à la rubrique 19 08 13
-
-19 08 14
-19 11
-19 11 02
-
-Déchets provenant de la régénération des huiles usagées
-Goudrons acides
-
-SQ (kg)
-
-200
-20 000
-
-20 000
 
 Chapitre 20
 Déchets urbains et déchets assimilés provenant des industries et des commerces

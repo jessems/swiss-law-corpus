@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Verordnung des UVEK vom 18. Oktober 2005 über Listen zum Verkehr mit Abfällen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20060101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 814.610.1
 
-vom 18. Oktober 2005 (Stand am 29. November 2005)
+vom 18. Oktober 2005 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -31,8 +31,7 @@ in Anhang 1 das Abfallverzeichnis nach Artikel 2 VeVA;
 
 b.
 
-in Anhang 2 die Liste der Entsorgungsverfahren nach den Artikeln 12
-Absatz 2 und 15 Absatz 3 VeVA;
+in Anhang 2 die Liste der Entsorgungsverfahren nach den Artikeln 12 Absatz 2 und 15 Absatz 3 VeVA;
 
 c.
 
@@ -52,7 +51,7 @@ SR 814.012
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 1
+Anhang 13
 
 Abfallverzeichnis
 1
@@ -73,13 +72,13 @@ andere kontrollpflichtige Abfälle: mit ak.
 
 2 Abfälle, welche die Anforderungen an Inertstoffe nach Anhang 1 Ziffer 11 der
 
-Technischen Verordnung vom 10. Dezember 19903 über Abfälle erfüllen, sind keine
+Technischen Verordnung vom 10. Dezember 19904 über Abfälle erfüllen, sind keine
 Sonderabfälle.
 3 Das Bundesamt für Umwelt (BAFU) erlässt eine Vollzugshilfe zu Handen der
 
 Vollzugsbehörden zur Beurteilung der Frage, ob ein Abfall Sonderabfall ist oder
 nicht. Es berücksichtigt dabei insbesondere Artikel 2 VeVA sowie Anlage III des
-Basler Übereinkommens vom 22. März 19894 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung.
+Basler Übereinkommens vom 22. März 19895 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung.
 
 1.2
 
@@ -92,14 +91,14 @@ gehen:
 
 3
 4
+5
 
 2
 
 1.
 
 Entsprechend der Herkunft des Abfalls ist in den Kapiteln 01–12 und 17–20
-der zutreffende Code zu suchen. Eine Codierung mit der Endziffer 99
-«Abfälle anderswo nicht genannt» ist bei diesem Schritt nicht erlaubt.
+der zutreffende Code zu suchen. Eine Codierung mit der Endziffer 99 «Abfälle anderswo nicht genannt» ist bei diesem Schritt nicht erlaubt.
 
 2.
 
@@ -108,16 +107,16 @@ müssen die Kapitel 13–15 zur Codierung herangezogen werden.
 
 3.
 
-Findet sich in den Kapiteln 13–15 kein zutreffender Code, so muss das
-Kapitel 16 zur Codierung herangezogen werden.
+Findet sich in den Kapiteln 13–15 kein zutreffender Code, so muss das Kapitel 16 zur Codierung herangezogen werden.
 
 4.
 
 Findet sich in Kapitel 16 kein zutreffender Code, so ist aus den Kapiteln 01–
 12 und 17–20 dasjenige Kapitel auszuwählen, das der Herkunft des Abfalls
-am besten entspricht, und daraus der Code mit der Endziffer 99 «Abfälle
-anderswo nicht genannt» zu verwenden.
+am besten entspricht, und daraus der Code mit der Endziffer 99 «Abfälle anderswo nicht genannt» zu verwenden.
 
+Bereinigt gemäss Ziff. I der V des UVEK vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6279).
 SR 814.600
 SR 0.814.05
 
@@ -162,8 +161,7 @@ Abfälle aus organisch-chemischen Prozessen
 
 08
 
-Abfälle aus Herstellung, Zubereitung, Vertrieb und Anwendung von
-Beschichtungen (Farben, Lacken, Email), Klebstoffen, Dichtmassen und
+Abfälle aus Herstellung, Zubereitung, Vertrieb und Anwendung von Beschichtungen (Farben, Lacken, Email), Klebstoffen, Dichtmassen und
 Druckfarben
 
 09
@@ -490,10 +488,10 @@ Zellstoffen, Papier und Karton
 ak
 
 03 01 05
+03 01 98
 
 ak
 
-03 01 98
 03 01 99
 03 02
 03 02 01
@@ -522,10 +520,10 @@ Platten und Möbeln
 Rinden- und Korkabfälle
 Holzabfälle, die gefährliche Stoffe enthalten (problematische
 Holzabfälle)
-Holzabfälle mit Ausnahme derjenigen, die unter
-03 01 04 oder 03 01 98 fallen (Altholz)
 Produktionsabfälle von unbehandeltem und unbeschichtetem Holz
 (Restholz)
+Holzabfälle mit Ausnahme derjenigen, die unter
+03 01 04 oder 03 01 05 fallen (Altholz)
 Abfälle anderswo nicht genannt
 Abfälle aus der Holzkonservierung
 Halogenfreie organische Holzschutzmittel
@@ -1391,8 +1389,7 @@ Farb- und Lackschlämme mit Ausnahme derjenigen, die unter
 Wässrige Schlämme, die Farben oder Lacke mit organischen
 Lösungsmitteln oder anderen gefährlichen Stoffen enthalten
 Wässrige Schlämme, die Farben oder Lacke enthalten mit Ausnahme derjenigen, die unter 08 01 15 fallen
-Abfälle aus der Farb- oder Lackentfernung, die organische
-Lösungsmittel oder andere gefährliche Stoffe enthalten
+Abfälle aus der Farb- oder Lackentfernung, die organische Lösungsmittel oder andere gefährliche Stoffe enthalten
 Abfälle aus der Farb- oder Lackentfernung mit Ausnahme
 derjenigen, die unter 08 01 17 fallen
 Wässrige Suspensionen, die Farben oder Lacke mit organischen
@@ -2070,6 +2067,7 @@ S
 10 10 12
 
 S
+S
 
 10 10 13
 10 10 14
@@ -2077,8 +2075,6 @@ S
 S
 
 10 10 15
-
-S
 
 S
 
@@ -2484,8 +2480,7 @@ Gebrauchte Hon- und Schleifmittel, die gefährliche Stoffe
 enthalten
 Gebrauchte Hon- und Schleifmittel mit Ausnahme derjenigen,
 die unter 12 01 20 fallen
-Brennbare und selbstentzündliche Abfälle und Schrott aus
-Magnesium oder solche, die bei Kontakt mit Wasser gefährliche
+Brennbare und selbstentzündliche Abfälle und Schrott aus Magnesium oder solche, die bei Kontakt mit Wasser gefährliche
 Mengen brennbarer Gase emittieren
 Abfälle anderswo nicht genannt
 
@@ -2562,8 +2557,7 @@ Biologisch leicht abbaubare Hydrauliköle
 Andere Hydrauliköle
 Abfälle von Maschinen-, Getriebe- und Schmierölen
 Chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis
-Nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf
-Mineralölbasis
+Nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis
 Synthetische Maschinen-, Getriebe- und Schmieröle
 Biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle
 Andere Maschinen-, Getriebe- und Schmieröle (einschliesslich
@@ -2755,9 +2749,9 @@ Verbundverpackungen
 Gemischte Verpackungen
 Verpackungen aus Glas
 Verpackungen aus Textilien
-Verpackungen, die Rückstände gefährlicher Stoffe oder von
-Sonderabfällen enthalten oder durch gefährliche Stoffe oder
-Sonderabfälle verunreinigt sind
+Verpackungen, die Rückstände von Stoffen oder von Sonderabfällen mit besonders gefährlichen Eigenschaften enthalten oder
+durch Stoffe oder Sonderabfälle mit besonders gefährlichen
+Eigenschaften verunreinigt sind
 Verpackungen aus Metall, die eine gefährliche feste poröse
 Matrix (z.B. Asbest) enthalten, einschliesslich geleerter Druckbehältnisse
 Aufsaug- und Filtermaterialien, Wischtücher und
@@ -2798,7 +2792,6 @@ S
 
 16 01 16
 16 01 17
-16 01 18
 
 S
 S
@@ -2825,7 +2818,6 @@ Frostschutzmittel mit Ausnahme derjenigen, die unter 16 01 14
 fallen
 Flüssiggasbehälter
 Eisenmetalle
-Nichteisenmetalle
 
 23
 
@@ -2833,6 +2825,7 @@ Nichteisenmetalle
 
 Code
 
+16 01 18
 16 01 19
 16 01 20
 16 01 21
@@ -2841,7 +2834,17 @@ Schutz des ökologischen Gleichgewichts
 
 Klassierung
 
+Abfallbeschreibung
+
 S
+
+Nichteisenmetalle
+Kunststoffe
+Glas
+Gefährliche Bestandteile mit Ausnahme derjenigen, die unter
+16 01 07 bis 16 01 11 oder 16 01 13 bis 16 01 15 fallen
+Bestandteile anderswo nicht genannt
+Abfälle anderswo nicht genannt
 
 16 01 22
 16 01 99
@@ -2866,9 +2869,11 @@ ak
 16 02 16
 
 S
-ak
 
 16 02 97
+
+ak
+
 16 02 98
 
 ak
@@ -2898,14 +2903,6 @@ S
 
 S
 
-Abfallbeschreibung
-
-Kunststoffe
-Glas
-Gefährliche Bestandteile mit Ausnahme derjenigen, die unter
-16 01 07 bis 16 01 11 oder 16 01 13 bis 16 01 15 fallen
-Bestandteile anderswo nicht genannt
-Abfälle anderswo nicht genannt
 Abfälle aus elektrischen und elektronischen Geräten
 Transformatoren und Kondensatoren, die PCB enthalten
 Gebrauchte Geräte, die PCB enthalten oder damit verunreinigt
@@ -2915,10 +2912,10 @@ Gebrauchte Geräte, die freies Asbest enthalten
 Gebrauchte Geräte mit Ausnahme derjenigen, die unter 16 02 09
 bis 16 02 12 oder 20 01 21 fallen
 Aus gebrauchten Geräten entfernte gefährliche Bestandteile
+Aus gebrauchten Geräten entfernte Bestandteile mit Ausnahme
+derjenigen, die unter 16 02 15 oder 16 02 97 fallen
 Aus gebrauchten Geräten entfernte elektronische Bestandteile mit
 Ausnahme derjenigen, die unter 16 02 15 fallen
-Aus gebrauchten Geräten entfernte Bestandteile mit Ausnahme
-derjenigen, die unter 16 02 15 oder 16 02 16 fallen
 Altkabel
 Fehlchargen und ungebrauchte Erzeugnisse
 Anorganische Abfälle, die gefährliche Stoffe enthalten
@@ -2937,7 +2934,8 @@ Andere Explosivabfälle
 S
 
 Gase in Druckbehältern und gebrauchte Chemikalien
-Gefährliche Stoffe enthaltende Gase in Druckbehältern (einschliesslich Halonen)
+Gefährliche Stoffe enthaltende Gase in Druckbehältern
+(einschliesslich Halonen)
 Gase in Druckbehältern mit Ausnahme derjenigen, die unter
 16 05 04 fallen
 Laborchemikalien, die aus gefährlichen Stoffen bestehen oder
@@ -2953,16 +2951,13 @@ Chemikalienreste unbekannter Zusammensetzung
 16 06
 16 06 01
 16 06 02
-16 06 03
 
-S
 S
 S
 
 Batterien und Akkumulatoren
 Bleibatterien und Bleiakkumulatoren
 Nickel-Cadmium-Batterien und Nickel-Cadmium-Akkumulatoren
-Quecksilber enthaltende Batterien
 
 16 05 05
 16 05 06
@@ -2991,10 +2986,12 @@ Klassierung
 
 Abfallbeschreibung
 
+16 06 03
 16 06 04
 16 06 05
 16 06 06
 
+S
 S
 S
 S
@@ -3005,6 +3002,7 @@ S
 S
 S
 
+Quecksilber enthaltende Batterien
 Alkalibatterien
 Andere Batterien und Akkumulatoren
 Getrennt gesammelte Elektrolyte aus Batterien und Akkumulatoren
@@ -3061,9 +3059,11 @@ S
 
 16 11
 16 11 01
-16 11 02
 
-5
+S
+
+16 11 02
+16 11 03
 
 S
 
@@ -3076,8 +3076,8 @@ Abfälle anderswo nicht genannt
 Gebrauchte Katalysatoren
 Gebrauchte Katalysatoren, die Gold, Silber, Rhenium, Rhodium,
 Palladium, Iridium oder Platin enthalten mit Ausnahme derjenigen, die unter 16 08 07 fallen
-Gebrauchte Katalysatoren, die gefährliche Übergangsmetalle5
-oder deren Verbindungen enthalten
+Gebrauchte Katalysatoren, die gefährliche Übergangsmetalle oder
+deren Verbindungen enthalten
 Gebrauchte Katalysatoren, die Übergangsmetalle oder deren
 Verbindungen enthalten, anderswo nicht genannt
 Gebrauchte Katalysatoren aus Crackprozessen mit Ausnahme
@@ -3105,34 +3105,17 @@ aus metallurgischen Prozessen, die gefährliche Stoffe enthalten
 Auskleidungen und feuerfeste Materialien auf Kohlenstoffbasis
 aus metallurgischen Prozessen mit Ausnahme derjenigen,
 die unter 16 11 01 fallen
-
-Übergangsmetalle im Sinne dieses Eintrages sind: Scandium, Vanadium, Mangan,
-Kobalt, Kupfer, Yttrium, Niob, Hafnium, Wolfram, Titan, Chrom, Eisen, Nickel, Zink,
-Zirkonium, Molybdän und Tantal
+Andere Auskleidungen und feuerfeste Materialien aus metallurgischen Prozessen, die gefährliche Stoffe enthalten
 
 25
 
 814.610.1
 
-Schutz des ökologischen Gleichgewichts
-
 Code
 
+Schutz des ökologischen Gleichgewichts
+
 Klassierung
-
-Abfallbeschreibung
-
-16 11 03
-
-S
-
-Andere Auskleidungen und feuerfeste Materialien aus metallurgischen Prozessen, die gefährliche Stoffe enthalten
-Andere Auskleidungen und feuerfeste Materialien aus
-metallurgischen Prozessen mit Ausnahme derjenigen, die unter
-16 11 03 fallen
-Auskleidungen und feuerfeste Materialien aus nichtmetallurgischen Prozessen, die gefährliche Stoffe enthalten
-Auskleidungen und feuerfeste Materialien aus nichtmetallurgischen Prozessen mit Ausnahme derjenigen, die unter
-16 11 05 fallen
 
 16 11 04
 16 11 05
@@ -3141,6 +3124,15 @@ S
 
 16 11 06
 
+Abfallbeschreibung
+
+Andere Auskleidungen und feuerfeste Materialien aus
+metallurgischen Prozessen mit Ausnahme derjenigen, die unter
+16 11 03 fallen
+Auskleidungen und feuerfeste Materialien aus nichtmetallurgischen Prozessen, die gefährliche Stoffe enthalten
+Auskleidungen und feuerfeste Materialien aus nichtmetallurgischen Prozessen mit Ausnahme derjenigen, die unter
+16 11 05 fallen
+
 Kapitel 17
 Bauabfälle und Bodenaushub
 17 01
@@ -3148,10 +3140,12 @@ Bauabfälle und Bodenaushub
 Mineralische Bauabfälle (Betonabbruch, Strassenaufbruch
 und Mischabbruch)
 Betonabbruch
+Ziegel
 Mischabbruch
 Strassenaufbruch
 
 17 01 01
+17 01 02
 17 01 07
 17 01 98
 17 02
@@ -3199,7 +3193,7 @@ ak
 26
 
 Holz, Glas und Kunststoff
-Restholz von Baustellen
+…
 Glas
 Kunststoff
 Glas oder Kunststoffe, die gefährliche Stoffe enthalten oder durch
@@ -3287,7 +3281,6 @@ S
 S
 S
 ak
-ak
 
 814.610.1
 
@@ -3306,7 +3299,7 @@ Schwach belasteter Bodenaushub
 Tolerierbares Aushub-, Abraum- und Ausbruchmaterial
 Tolerierbarer Gleisaushub
 Stark belasteter Bodenaushub
-Verschmutzes Aushub-, Abraum- und Ausbruchmaterial
+Verschmutztes Aushub-, Abraum- und Ausbruchmaterial
 Verschmutzter Gleisaushub
 Dämmmaterial und asbesthaltige Bauabfälle
 Dämmmaterial, das Asbest enthält
@@ -3328,7 +3321,7 @@ Bauabfälle, die PCB enthalten
 Gemischte Bauabfälle sowie sonstige Bauabfälle, die gefährliche
 Stoffe enthalten
 Gemischte Bauabfälle sowie sonstige verschmutzte Bauabfälle
-Feinmaterial aus der Bauabfallsortierung
+…
 Gemischte brennbare Bauabfälle (z.B. Holz, Papier, Karton und
 Kunststoffe)
 
@@ -3423,7 +3416,7 @@ Amalgamabfälle aus der Zahnmedizin
 Abfälle aus Forschung, Diagnose, Krankenbehandlung und
 Vorsorge bei Tieren
 Abfälle mit Verletzungsgefahr (spitze oder scharfe Gegenstände –
-„sharps“) mit Ausnahme derjenigen, die unter 18 02 02 fallen
+«sharps») mit Ausnahme derjenigen, die unter 18 02 02 fallen
 Infektiöse Abfälle
 Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht keine besonderen Anforderungen gestellt
 werden
@@ -3466,7 +3459,6 @@ S
 
 28
 
-S
 S
 S
 S
@@ -3547,15 +3539,12 @@ S
 S
 S
 
-19 05
-19 05 01
-
 Verglaste Abfälle und Abfälle aus der Verglasung
 Verglaste Abfälle
 Filterstaub und andere Abfälle aus der Abgasbehandlung
 Nicht verglaste Festphase
 Wässrige flüssige Abfälle aus dem Tempern
-Abfälle aus der aeoroben Behandlung von festen Abfällen
+Abfälle aus der aeroben Behandlung von festen Abfällen
 Nicht kompostierte Fraktion von Siedlungs- und ähnlichen
 Abfällen
 Nicht kompostierte Fraktion von tierischen und pflanzlichen
@@ -3563,19 +3552,21 @@ Abfällen
 Nicht spezifikationsgerechter Kompost
 Abfälle anderswo nicht genannt
 
+19 05
+19 05 01
 19 05 02
 19 05 03
 19 05 99
 19 06
 19 06 03
 
-Abfälle aus der anaeroben Behandlung von Abfällen
-Flüssigkeiten aus der anaeoroben Behandlung von Siedlungsabfällen
-Gärrückstand/-schlamm aus der anaeoroben Behandlung von
+Abfälle aus der anaeroben Behandlung von festen Abfällen
+Flüssigkeiten aus der anaeroben Behandlung von Siedlungsabfällen
+Gärrückstand/-schlamm aus der anaeroben Behandlung von
 Siedlungsabfällen
-Flüssigkeiten aus der anaeoroben Behandlung von tierischen und
+Flüssigkeiten aus der anaeroben Behandlung von tierischen und
 pflanzlichen Abfällen
-Gärrückstand/-schlamm aus der anaeoroben Behandlung von
+Gärrücksstand/-schlamm aus der anaeroben Behandlung von
 tierischen und pflanzlichen Abfällen
 Abfälle anderswo nicht genannt
 
@@ -3725,11 +3716,16 @@ S
 
 S
 
+19 11 07
+19 11 99
+
+S
+
 30
 
 Abfallbeschreibung
 
-Abfälle vor dem und aus dem Scheren oder Schreddern
+Abfälle aus dem Scheren oder Schreddern
 von metallhaltigen Abfällen
 Eisen- und Stahlabfälle
 Nichteisenmetall-Abfälle
@@ -3737,8 +3733,7 @@ Nichtmetallische Schredderabfälle („RESH“)
 Andere Fraktionen, die gefährliche Stoffe enthalten
 Andere Fraktionen mit Ausnahme derjenigen, die unter 19 10 05
 fallen
-Unbehandelter Mischschrott aus Haushaltungen und Gewerbe
-(Sammelschrott)
+Schrottschutt und Wagenwischgut
 Abfälle aus der Altölaufbereitung
 Gebrauchte Filtertone
 Säureteere
@@ -3748,22 +3743,14 @@ Schlämme aus der betriebseigenen Abwasserbehandlung,
 die gefährliche Stoffe enthalten
 Schlämme aus der betriebseigenen Abwasserbehandlung mit
 Ausnahme derjenigen, die unter 19 11 05 fallen
+Abfälle aus der Abgasreinigung
+Abfälle anderswo nicht genannt
 
 Listen zum Verkehr mit Abfällen
 
 Code
 
 Klassierung
-
-Abfallbeschreibung
-
-19 11 07
-19 11 99
-
-S
-
-Abfälle aus der Abgasreinigung
-Abfälle anderswo nicht genannt
 
 19 12
 19 12 01
@@ -3776,9 +3763,6 @@ Abfälle anderswo nicht genannt
 ak
 
 19 12 07
-
-ak
-
 19 12 08
 19 12 09
 19 12 10
@@ -3787,10 +3771,13 @@ ak
 S
 
 19 12 12
+19 12 96
 19 12 97
 19 12 98
 
+ak
 S
+ak
 
 19 13
 19 13 01
@@ -3815,6 +3802,8 @@ S
 
 814.610.1
 
+Abfallbeschreibung
+
 Abfälle aus der mechanischen Behandlung von Abfällen
 (z.B. Sortieren, Zerkleinern, Verdichten, Pelletieren)
 anderswo nicht genannt
@@ -3825,8 +3814,8 @@ Kunststoff und Gummi
 Glas
 Holzabfälle, die gefährliche Stoffe enthalten (problematische
 Holzabfälle)
-Holzabfälle mit Ausnahme derjenigen, die unter
-19 12 06 oder 19 12 98 fallen (Altholz)
+Holzabfälle, die weder behandelt noch beschichtet sind
+(naturbelassenes Holz)
 Textilien
 Mineralien (z.B. Sand, Steine)
 Brennbare Abfälle (Brennstoff aus Abfällen)
@@ -3835,17 +3824,20 @@ mechanischen Behandlung von Abfällen, die gefährliche Stoffe
 enthalten
 Sonstige Abfälle (einschliesslich Materialmischungen) aus der
 mechanischen Behandlung von Abfällen mit Ausnahme derjenigen, die unter 19 12 11 fallen
+Feinmaterial aus der Bauabfallsortierung
 Isolationsrückstände aus der Verwertung von Kabeln
-Holzabfälle, die weder behandelt noch beschichtet sind (naturbelassenes Holz)
+Holzabfälle mit Ausnahme derjenigen, die unter
+19 12 06 oder 19 12 07 fallen (Altholz)
 Abfälle aus der Sanierung von Böden, Aushub und
 Grundwasser
-Feste Abfälle aus der Sanierung von Böden oder Aushub,
+Feste Abfälle aus der Sanierung von Böden oder von Aushub,
 die gefährliche Stoffe enthalten
-Feste Abfälle aus der Sanierung von Böden oder Aushub mit
+Feste Abfälle aus der Sanierung von Böden oder von Aushub mit
 Ausnahme derjenigen, die unter 19 13 01 fallen
-Schlämme aus der Sanierung von Böden oder Aushub,
+Schlämme aus der Sanierung von Böden oder von Aushub,
 die gefährliche Stoffe enthalten
-Schlämme aus der Sanierung von Böden oder Aushub mit Ausnahme derjenigen, die unter 19 13 03 fallen
+Schlämme aus der Sanierung von Böden oder von Aushub mit
+Ausnahme derjenigen, die unter 19 13 03 fallen
 Schlämme aus der Sanierung von Grundwasser, die gefährliche
 Stoffe enthalten
 Schlämme aus der Sanierung von Grundwasser mit Ausnahme
@@ -3889,7 +3881,7 @@ Säuren
 Laugen
 Fotochemikalien
 Pestizide
-Leuchtstoffröhren und andere quecksilberhaltige Abfälle
+Quecksilberhaltige Leuchtmittel
 Speiseöle und -fette, ohne diejenigen, die aus öffentlichen Sammelstellen stammen
 Öle und Fette mit Ausnahme derjenigen, die unter 20 01 25 fallen
 Farben, Druckfarben, Klebstoffe und Kunstharze, die gefährliche
@@ -3906,9 +3898,11 @@ Holzabfälle, die gefährliche Stoffe enthalten (problematische
 Holzabfälle)
 Naturbelassenes Holz
 Kunststoffe
-Metalle mit Ausnahme derjenigen, die unter 19 10 98 fallen
+Metalle
 Abfälle aus der Reinigung von Schornsteinen mit Ausnahme
 derjenigen, die unter 20 01 96 fallen
+Quecksilberhaltige Abfälle mit Ausnahme derjenigen, die unter
+20 01 21 fallen
 Ofenwaschwässer, Kaminfegwässer
 Kleinmengen vermischter Sonderabfälle aus Haushalten
 Holzabfälle mit Ausnahme derjenigen, die unter
@@ -3924,16 +3918,6 @@ Garten- und Parkabfälle (einschliesslich Friedhofsabfälle)
 Biologisch abbaubare Abfälle
 Boden und Steine
 Andere nicht biologisch abbaubare Abfälle
-
-20 03
-20 03 01
-20 03 02
-20 03 03
-
-Andere Siedlungsabfälle
-Gemischte Siedlungsabfälle
-Marktabfälle
-Strassenwischgut
 
 20 01 01
 20 01 02
@@ -3985,20 +3969,28 @@ ak
 20 01 39
 20 01 40
 20 01 41
+20 01 94
+
+S
+
 20 01 96
 20 01 97
 20 01 98
-
-32
 
 S
 S
 ak
 
+32
+
 Listen zum Verkehr mit Abfällen
 
 Code
 
+20 03
+20 03 01
+20 03 02
+20 03 03
 20 03 04
 20 03 06
 20 03 07
@@ -4013,6 +4005,10 @@ S
 
 Abfallbeschreibung
 
+Andere Siedlungsabfälle
+Gemischte Siedlungsabfälle
+Marktabfälle
+Strassenwischgut
 Fäkalschlamm
 Schlämme aus Strassenschächten (Strassensammlerschlämme)
 Sperrmüll
@@ -4056,9 +4052,8 @@ die Umwelt isoliert werden, usw.)
 
 D8
 
-Biologische Behandlung, die nicht an anderer Stelle in diesem
-Anhang aufgeführt ist und durch die Endverbindungen oder Gemische entstehen, die mit einem der in diesem Teil A aufgeführten
-Verfahren entsorgt werden
+Biologische Behandlung, die nicht an anderer Stelle in diesem Anhang aufgeführt ist und durch die Endverbindungen oder Gemische
+entstehen, die mit einem der in diesem Teil A aufgeführten Verfahren entsorgt werden
 
 D9
 
@@ -4176,8 +4171,7 @@ Rückgewinnung/Regenerierung von Lösungsmitteln
 
 R3
 
-Verwertung/Rückgewinnung organischer Stoffe, die nicht als
-Lösungsmittel verwendet werden
+Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösungsmittel verwendet werden
 
 8
 9
@@ -4277,10 +4271,11 @@ Im Inlandverkehr ist aus statistischen Gründen anstelle des Codes R13 der zutre
 Code R151, R152 oder R153 zu verwenden.
 Der Code R160 ist nur im Inlandverkehr zu verwenden.
 
+814.610.1
+
 Listen zum Verkehr mit Abfällen
 
-814.610.1
-Anhang 3
+Anhang 315
 
 Mengenschwellen für Sonderabfälle
 1
@@ -4290,10 +4285,9 @@ Allgemeines
 1 Die Tabelle legt für die Sonderabfälle die Mengenschwellen nach Anhang 1.1 Zif-
 
 fer 22 der StFV fest.
-2 Die
+2 Die in der Tabelle verwendeten Codes entsprechen den Abfall-Codes nach An-
 
-in der Tabelle verwendeten Codes entsprechen den Abfall-Codes nach
-Anhang 1 der vorliegenden Verordnung.
+hang 1 der vorliegenden Verordnung.
 
 2
 
@@ -4303,7 +4297,7 @@ Code
 
 Beschreibung des Sonderabfalls
 
-MS (kg)15
+MS (kg)16
 
 Kapitel 02
 Abfälle aus Landwirtschaft, Gartenbau, Teichwirtschaft, Forstwirtschaft, Jagd
@@ -4332,6 +4326,7 @@ Zellstoffen, Papier und Karton
 03 02 05 B
 
 15
+16
 
 Abfälle aus der Holzkonservierung
 Halogenfreie organische Holzschutzmittel, falls diese Kresole
@@ -4355,6 +4350,8 @@ Andere Holzschutzmittel, falls diese Pentachlorphenol enthalten
 2 000
 200
 
+Bereinigt gemäss Ziff. I der V des UVEK vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6279).
 MS(kg) = Mengenschwellen in kg
 
 37
@@ -4796,8 +4793,7 @@ Farb- und Lackschlämme, die organische Lösungsmittel oder
 andere gefährliche Stoffe enthalten
 Wässrige Schlämme, die Farben oder Lacke mit organischen
 Lösungsmitteln oder anderen gefährlichen Stoffen enthalten
-Abfälle aus der Farb- oder Lackentfernung, die organische
-Lösungsmittel oder andere gefährliche Stoffe enthalten
+Abfälle aus der Farb- oder Lackentfernung, die organische Lösungsmittel oder andere gefährliche Stoffe enthalten
 Wässrige Suspensionen, die Farben oder Lacke mit organischen
 Lösungsmitteln oder anderen gefährlichen Stoffen enthalten
 Abfälle aus Herstellung, Zubereitung, Vertrieb und
@@ -4868,21 +4864,26 @@ Abfälle aus thermischen Prozessen
 10 01
 10 01 09
 10 01 20
+10 01 20 A
+10 01 20 B
 10 01 21
 10 01 22
 
 Abfälle aus Kraftwerken und anderen Verbrennungsanlagen
 (mit Ausnahme derjenigen, die unter Kapitel 19 fallen)
 Schwefelsäure
-Schlämme aus der betriebseigenen Abwasserbehandlung, falls diese
-Cyanid oder Chrom-VI enthalten
-Schlämme aus der betriebseigenen Abwasserbehandlung mit Ausnahme derjenigen, die unter 10 01 20 fallen
+…
+Schlämme aus der betriebseigenen Abwasserbehandlung, die
+gefährliche Stoffe enthalten
+Schlämme aus der betriebseigenen Abwasserbehandlung, die
+gefährliche Stoffe enthalten, falls cyanid- oder chrom-VI-haltig
+…
 Wässrige Schlämme aus der Kesselreinigung, die gefährliche Stoffe
 enthalten
 
 2 000
-200
 20 000
+200
 20 000
 
 10 03
@@ -4925,8 +4926,6 @@ von Metallen und anderen Werkstoffen; Nichteisen-Hydrometallurgie
 11 01
 
 11 01 05
-11 01 06 A
-11 01 06 B
 
 42
 
@@ -4935,12 +4934,8 @@ Beschichtung von Metallen und anderen Werkstoffen
 (z.B. Galvanik, Verzinkung, Beizen, Ätzen, Phosphatieren,
 alkalisches Entfetten und Anodisierung)
 Saure Beizlösungen
-Säuren anderswo nicht genannt
-Säuren anderswo nicht genannt, falls Chrom VI-haltig
 
 2 000
-2 000
-200
 
 Listen zum Verkehr mit Abfällen
 
@@ -4952,9 +4947,13 @@ Beschreibung des Sonderabfalls
 
 MS (kg)
 
+11 01 06 A
+11 01 06 B
 11 01 07
 11 01 09
 
+Säuren anderswo nicht genannt
+Säuren anderswo nicht genannt, falls Chrom VI-haltig
 Alkalische Beizlösungen
 Schlämme und Filterkuchen, falls diese Chrom-VI oder Cyanid
 enthalten
@@ -4986,6 +4985,8 @@ Cyanidhaltige Abfälle
 Andere Abfälle, falls es sich um Härtesalze, andere feste nicht
 cyanidhaltige Härtereiabfälle, nitrithaltige, cyanidfreie Warmbadsalze oder nitrithaltigen, cyanidfreien Härtereischlamm, handelt
 
+2 000
+200
 2 000
 200
 20 000
@@ -5084,7 +5085,7 @@ Kapitel 13
 13 01 13
 
 Abfälle von Hydraulikölen
-Hydrauliköle, die PCB enthalten
+Hydrauliköle, die PCP enthalten
 Chlorierte Emulsionen
 Nichtchlorierte Emulsionen
 Chlorierte Hydrauliköle auf Mineralölbasis
@@ -5112,7 +5113,7 @@ Mineralölgemische)
 13 03 01
 13 03 06
 
-200
+2 000
 2 000
 200 000
 2 000
@@ -5131,13 +5132,17 @@ Mineralölgemische)
 13 03 10
 
 Abfälle von Isolier- und Wärmeübertragungsölen
-Isolier- und Wärmeübertragungsöle, die PCB enthalten
+Isolier-und Wärmeübertragungsöle, die PCB enthalten
 Chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis
 mit Ausnahme derjenigen, die unter 13 03 01 fallen
 Nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis
 Synthetische Isolier- und Wärmeübertragungsöle
 Biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle
 Andere Isolier- und Wärmeübertragungsöle
+
+200 000
+200 000
+200 000
 
 13 04
 13 04 01
@@ -5196,11 +5201,8 @@ Andere Emulsionen
 
 44
 
-200
 2 000
-200 000
-200 000
-200 000
+2 000
 200 000
 
 Listen zum Verkehr mit Abfällen
@@ -5254,7 +5256,7 @@ Explosive Bauteile (z.B. aus Airbags)
 Bremsflüssigkeiten
 Frostschutzmittel, die gefährliche Stoffe enthalten
 
-200
+2 000
 200
 200 000
 20 000
@@ -5264,19 +5266,27 @@ Frostschutzmittel, die gefährliche Stoffe enthalten
 16 02 10
 
 Abfälle aus elektrischen und elektronischen Geräten
-Transformatoren und Kondensatoren, die PCB enthalten
+Transformatoren und Kondensatoren, die PCP enthalten
 Gebrauchte Geräte, die PCB enthalten oder damit verunreinigt sind,
 mit Ausnahme derjenigen, die unter 16 02 09 fallen
+
+2 000
+2 000
 
 16 04
 16 04 01
 16 04 02
 16 04 03
 
-Explosivabfälle16
+Explosivabfälle17
 Munition
 Feuerwerkskörperabfälle
 Andere Explosivabfälle
+
+2 000
+2 000
+2 000
+2 000
 
 16 05
 16 05 98
@@ -5303,14 +5313,8 @@ und 13 fallen)
 
 16 07 08
 
-16
+17
 
-200
-200
-2 000
-2 000
-2 000
-2 000
 200
 
 Die Mengenschwelle von 2000 kg gilt für die Summe aller Abfälle, die unter
@@ -5330,8 +5334,8 @@ Beschreibung des Sonderabfalls
 16 08 02
 
 Gebrauchte Katalysatoren
-Gebrauchte Katalysatoren, die gefährliche Übergangsmetalle17 oder
-deren Verbindungen enthalten
+Gebrauchte Katalysatoren, die gefährliche Übergangsmetalle
+oder deren Verbindungen enthalten
 Gebrauchte Katalysatoren, die Phosphorsäure enthalten
 Gebrauchte Flüssigkeiten, die als Katalysatoren verwendet wurden
 Gebrauchte Katalysatoren, die durch gefährliche Stoffe verunreinigt
@@ -5385,10 +5389,9 @@ den menschlichen Gebrauch und Wasser für industrielle Zwecke
 19 08
 19 08 11
 19 08 13
+19 08 13 A
+19 08 13 B
 19 08 14
-19 11
-19 11 02
-17
 
 46
 
@@ -5406,22 +5409,20 @@ Abwasser, falls diese PCB enthalten
 Schlämme aus einer anderen Behandlung von industriellem
 Abwasser, falls diese Cyanid, Chrom-VI oder PCB enthalten
 Schlämme aus einer anderen Behandlung von industriellem
+Abwasser, falls diese Cyanid oder Chrom VI enthalten
+Schlämme aus einer anderen Behandlung von industriellem
+Abwasser, falls diese PCP enthalten
+Schlämme aus einer anderen Behandlung von industriellem
 Abwasser mit Ausnahme derjenigen, die unter 19 08 13 fallen
-Abfälle aus der Altölaufbereitung
-Säureteere
 
 200
 20 000
 
+2 000
 200
 200
+2 000
 20 000
-
-20 000
-
-Übergangsmetalle im Sinne dieses Eintrages sind: Scandium, Vanadium, Mangan,
-Kobalt, Kupfer, Yttrium, Niob, Hafnium, Wolfram, Titan, Chrom, Eisen, Nickel, Zink,
-Zirkonium, Molybdän, Tantal
 
 Listen zum Verkehr mit Abfällen
 
@@ -5429,9 +5430,17 @@ Listen zum Verkehr mit Abfällen
 
 Code
 
+Beschreibung des Sonderabfalls
+
 MS (kg)
 
-Beschreibung des Sonderabfalls
+19 11
+19 11 02
+
+Abfälle aus der Altölaufbereitung
+Säureteere
+
+20 000
 
 Kapitel 20
 Siedlungsabfälle und siedlungsabfallähnliche Abfälle aus Industrie und
