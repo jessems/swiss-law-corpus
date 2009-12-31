@@ -3,317 +3,200 @@ jurisdiction: "AG"
 number: "301.171"
 title: "Verordnung über die Kantonale Ethikkommission"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/169/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.171/versions/1305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33"
-format: "pdf"
+format: "lexwork"
 ---
 
 301.171
 
-Verordnung
-über die Kantonale Ethikkommission (VKEK)
-Vom 4. August 2004
+Verordnung<br>über die Kantonale Ethikkommission
+
+(VKEK)
+
+Vom 04.08.2004 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Artikel 57 Abs. 4 und Artikel 83 des Bundesgesetzes über
-Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15.
-Dezember 2000 1), Artikel 29 der Verordnung über klinische Versuche mit
-Heilmitteln (VKlin) vom 17. Oktober 2001 2) und § 3 Abs. 2 des Gesundheitsgesetzes (GesG) vom 10. November 1987 3)
+
+gestützt auf Art. 57 Abs. 4 und Art. 83 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^1], Art. 29 der Verordnung über klinische Versuche mit Heilmitteln (VKlin) vom 17. Oktober 2001[^2] sowie § 2 Abs. 1 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^3], \*
+
 beschliesst:
 
-A. Allgemeines
-§ 1
-1
-Die Kantonale Ethikkommission (KEK) beurteilt Forschungsuntersu- Zweck und
-chungen am Menschen im Hinblick auf ihre Übereinstimmung mit den Geltungsbereich
-anerkannten Regeln der Guten Praxis der klinischen Versuche, der eidgenössischen und international anerkannten Richtlinien und Normen von
-Recht, Wissenschaft und Ethik.
-2
-Es sind ihr alle im Kanton Aargau durchzuführenden Forschungsuntersuchungen am Menschen gemäss VKlin vorzulegen.
-3
-Es können ihr auch weitere Forschungsuntersuchungen am Menschen,
-insbesondere medizinische Forschungsuntersuchungen mit oder ohne
-therapeutischen Nutzen sowie klinisch-psychologische Forschungsuntersuchungen zur Beurteilung vorgelegt werden.
-§ 2
-1
-Die Kommission überprüft die ethischen Aspekte und die wissenschaftli- Überprüfung
-che sowie medizinische Qualität der eingereichten Forschungsuntersu1) SR 812.21
-2) SR 812.214.2
-3) SAR 301.100
+# 1. Allgemeines
 
-1
+###### § 1 Zweck und Geltungsbereich
 
-301.171
+<sup>1</sup> Die Kantonale Ethikkommission (KEK) beurteilt Forschungsuntersuchungen am Menschen im Hinblick auf ihre Übereinstimmung mit den anerkannten Regeln der Guten Praxis der klinischen Versuche, der eidgenössischen und international anerkannten Richtlinien und Normen von Recht, Wissenschaft und Ethik.
 
-V Kantonale Ethikkommission (VKEK)
+<sup>2</sup> Es sind ihr alle im Kanton Aargau durchzuführenden Forschungsuntersuchungen am Menschen gemäss VKlin vorzulegen.
 
-chungen. Bei der Beurteilung richtet sie ihr Augenmerk insbesondere auf
-den Schutz der Versuchspersonen sowie auf das Verhältnis zwischen
-Aufwand und möglichen Risiken für die Versuchspersonen einerseits und
-dem aus dem Projekt zu erwartenden Nutzen andererseits.
-2
-Bei Forschungsuntersuchungen gemäss § 1 Abs. 3 dieser Verordnung
-finden die Bestimmungen der Heilmittelgesetzgebung des Bundes und der
-VKlin analoge Anwendung.
+<sup>3</sup> Es können ihr auch weitere Forschungsuntersuchungen am Menschen, insbesondere medizinische Forschungsuntersuchungen mit oder ohne therapeutischen Nutzen sowie klinisch-psychologische Forschungsuntersuchungen zur Beurteilung vorgelegt werden.
 
-Befürwortende
-Stellungnahme
+###### § 2 Überprüfung
 
-§ 3
-Voraussetzung für die Durchführung einer Forschungsuntersuchung am
-Menschen im Kanton Aargau ist das Vorliegen einer befürwortenden
-Stellungnahme der Kantonalen Ethikkommission.
+<sup>1</sup> Die Kommission überprüft die ethischen Aspekte und die wissenschaftliche sowie medizinische Qualität der eingereichten Forschungsuntersuchungen. Bei der Beurteilung richtet sie ihr Augenmerk insbesondere auf den Schutz der Versuchspersonen sowie auf das Verhältnis zwischen Aufwand und möglichen Risiken für die Versuchspersonen einerseits und dem aus dem Projekt zu erwartenden Nutzen andererseits.
 
-Rückzug der
-befürwortenden
-Stellungnahme,
-Sistierung,
-Neubeurteilung
+<sup>2</sup> Bei Forschungsuntersuchungen gemäss § 1 Abs. 3 dieser Verordnung finden die Bestimmungen der Heilmittelgesetzgebung des Bundes und der VKlin analoge Anwendung.
 
-§ 4
-Die Kantonale Ethikkommission kann ihre befürwortende Stellungnahme
-zurückziehen oder sistieren oder die Forschungsuntersuchung einer neuen
-Beurteilung unterziehen, wenn neue wissenschaftliche Erkenntnisse, das
-Auftreten von schwerwiegenden unerwünschten Ereignissen oder Änderungen des Versuchsplans diese Massnahme rechtfertigen.
+###### § 3 Befürwortende Stellungnahme
 
-Verantwortung
+<sup>1</sup> Voraussetzung für die Durchführung einer Forschungsuntersuchung am Menschen im Kanton Aargau ist das Vorliegen einer befürwortenden Stellungnahme der Kantonalen Ethikkommission.
 
-Überwachung
+###### § 4 Rückzug der befürwortenden Stellungnahme, Sistierung, Neubeurteilung
 
-2
+<sup>1</sup> Die Kantonale Ethikkommission kann ihre befürwortende Stellungnahme zurückziehen oder sistieren oder die Forschungsuntersuchung einer neuen Beurteilung unterziehen, wenn neue wissenschaftliche Erkenntnisse, das Auftreten von schwerwiegenden unerwünschten Ereignissen oder Änderungen des Versuchsplans diese Massnahme rechtfertigen.
 
-§ 5
-Die Verantwortung für die Forschungsuntersuchung bleibt, unabhängig
-von der Beurteilung durch die Kantonale Ethikkommission, ausschliesslich bei der bezeichneten Prüferin beziehungsweise dem Prüfer gemäss
-Art. 5 lit. c VKlin.
-§ 6
-Die Prüferin beziehungsweise der Prüfer informiert die Kantonale Ethikkommission laufend gemäss den in der VKlin vorgesehenen Informationsund Berichterstattungspflichten sowie zusätzlich mindestens einmal pro
-Jahr über den Stand der Forschungsuntersuchung.
-2
-Die Kantonale Ethikkommission kann jederzeit prüfen, ob die Forschungsuntersuchung nach den einschlägigen Bestimmungen vorgenommen wird.
-3
-Sie kann zu diesem Zweck Einsicht in sämtliche Unterlagen nehmen, die
-im Zusammenhang mit der Forschungsuntersuchung stehen.
-1
+###### § 5 Verantwortung
 
-V Kantonale Ethikkommission (VKEK)
+<sup>1</sup> Die Verantwortung für die Forschungsuntersuchung bleibt, unabhängig von der Beurteilung durch die Kantonale Ethikkommission, ausschliesslich bei der bezeichneten Prüferin beziehungsweise dem Prüfer gemäss Art. 5 lit. c VKlin.
 
-301.171
+###### § 6 Überwachung
 
-B. Wahl und Zusammensetzung der Ethikkommission
-§ 7 1)
-1
-Die Kantonale Ethikkommission besteht inklusive Präsidium und Vize- Mitglieder,
-präsidium aus 15 bis 20 Mitgliedern, die vom Departement Gesundheit Präsidium,
-Sekretariat
-und Soziales für eine Dauer von 4 Jahren gewählt werden.
-2
-Das Departement Gesundheit und Soziales bezeichnet das Präsidium und
-das Vizepräsidium, wobei die Präsidentin beziehungsweise der Präsident
-vom Departement Gesundheit und Soziales angestellt wird.
-3
-Das Sekretariat wird durch das Departement Gesundheit und Soziales
-geführt.
-§ 8
-Die Zusammensetzung der Kantonalen Ethikkommission richtet sich nach Zusammensetzung
-Art. 57 Abs. 2 HMG sowie Art. 30 und 31 VKlin.
+<sup>1</sup> Die Prüferin beziehungsweise der Prüfer informiert die Kantonale Ethikkommission laufend gemäss den in der VKlin vorgesehenen Informations- und Berichterstattungspflichten sowie zusätzlich mindestens einmal pro Jahr über den Stand der Forschungsuntersuchung.
 
-C. Arbeitsweise der Ethikkommission
-§ 9
-1
-Zur Behandlung der einzelnen Geschäfte setzt sich die Kantonale Ethik- Besetzung,
-kommission in der Regel aus 7 Mitgliedern zusammen, wobei die Präsi- Beschlussfähigkeit
-dentin beziehungsweise der Präsident oder die Vizepräsidentin beziehungsweise der Vizepräsident zwingend dabei sein muss.
-2
-Die Besetzung richtet sich nach der Art der zu behandelnden Geschäfte
-und wird von der Präsidentin beziehungsweise dem Präsidenten bestimmt.
-3
-Die Kantonale Ethikkommission ist beschlussfähig, wenn mindestens 5
-Mitglieder anwesend sind und die Zusammensetzung im Sinne von
-Art. 30 VKlin ausgewogen ist.
-§ 10
-1
-Zur Behandlung der einzelnen Geschäfte trifft sich die Kantonale Ethik- Behandlung der
-Geschäfte
-kommission in der Regel zu Sitzungen.
-2
-In Ausnahmefällen, insbesondere bei zeitlicher Dringlichkeit oder bei
-Forschungsuntersuchungen mit geringem Risiko, kann die Kantonale
-Ethikkommission Geschäfte auf dem Korrespondenzweg behandeln.
+<sup>2</sup> Die Kantonale Ethikkommission kann jederzeit prüfen, ob die Forschungsuntersuchung nach den einschlägigen Bestimmungen vorgenommen wird.
 
-1) Fassung
+<sup>3</sup> Sie kann zu diesem Zweck Einsicht in sämtliche Unterlagen nehmen, die im Zusammenhang mit der Forschungsuntersuchung stehen.
 
-gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 747).
+# 2. Wahl und Zusammensetzung der Ethikkommission
 
-3
+###### § 7 \* Mitglieder, Präsidium, Sekretariat
 
-301.171
+<sup>1</sup> Die Kantonale Ethikkommission besteht inklusive Präsidium und Vizepräsidium aus 15 bis 20 Mitgliedern, die vom Departement Gesundheit und Soziales für eine Dauer von 4 Jahren gewählt werden.
 
-V Kantonale Ethikkommission (VKEK)
+<sup>2</sup> Das Departement Gesundheit und Soziales bezeichnet das Präsidium und das Vizepräsidium, wobei die Präsidentin beziehungsweise der Präsident vom Departement Gesundheit und Soziales angestellt wird.
 
-Voraussetzung dafür ist, dass kein Mitglied die Durchführung einer Sitzung verlangt und sich Einstimmigkeit ergibt.
+<sup>3</sup> Das Sekretariat wird durch das Departement Gesundheit und Soziales geführt.
 
-Ordentliches
-Verfahren
+###### § 8 Zusammensetzung
 
-Vereinfachtes
-Verfahren
+<sup>1</sup> Die Zusammensetzung der Kantonalen Ethikkommission richtet sich nach Art. 57 Abs. 2 HMG sowie Art. 30 und 31 VKlin.
 
-Beschlussfassung
+# 3. Arbeitsweise der Ethikkommission
 
-§ 11
-Forschungsuntersuchungen, die erstmalig einer Ethikkommission zur
-Beurteilung vorgelegt werden, unterliegen im Sinne von Art. 10 Abs. 1
-und 2 VKlin einem ordentlichen Verfahren.
-§ 12
-Forschungsuntersuchungen, die bereits durch eine andere zuständige
-Ethikkommission in einem ordentlichen Verfahren genehmigt worden
-sind, können im Sinne von Art. 10 Abs. 3 VKlin in einem vereinfachten
-Verfahren beurteilt werden.
-§ 13
-Die Beschlüsse der Kantonalen Ethikkommission werden mit einfachem
-Mehr der anwesenden Mitglieder gefasst, wobei die Präsidentin beziehungsweise der Präsident bei Stimmengleichheit den Stichentscheid fällt.
+###### § 9 Besetzung, Beschlussfähigkeit
 
-Präsidialverfahren
+<sup>1</sup> Zur Behandlung der einzelnen Geschäfte setzt sich die Kantonale Ethikkommission in der Regel aus 7 Mitgliedern zusammen, wobei die Präsidentin beziehungsweise der Präsident oder die Vizepräsidentin beziehungsweise der Vizepräsident zwingend dabei sein muss.
 
-§ 14
-Insbesondere bei der Beurteilung von Ergänzungsanträgen, Nachbegutachtungen oder Ähnliches ist die abschliessende Beurteilung durch die
-Präsidentin beziehungsweise den Präsidenten alleine möglich.
+<sup>2</sup> Die Besetzung richtet sich nach der Art der zu behandelnden Geschäfte und wird von der Präsidentin beziehungsweise dem Präsidenten bestimmt.
 
-Geschäftsreglement
+<sup>3</sup> Die Kantonale Ethikkommission ist beschlussfähig, wenn mindestens 5 Mitglieder anwesend sind und die Zusammensetzung im Sinne von Art. 30 VKlin ausgewogen ist.
 
-§ 15
-Die Kantonale Ethikkommission erlässt ein Geschäftsreglement, worin
-weitere Einzelheiten zu den Verfahren, zur Beschlussfassung, zu den
-einzureichenden Unterlagen, etc. geregelt sind.
+###### § 10 Behandlung der Geschäfte
 
-Ausstand
+<sup>1</sup> Zur Behandlung der einzelnen Geschäfte trifft sich die Kantonale Ethikkommission in der Regel zu Sitzungen.
 
-§ 16 1)
-Kommissionsmitglieder, welche am Beurteilungsverfahren teilnehmen,
-haben Interessenkonflikte offen zu legen und bei Vorliegen der in der
-Gesetzgebung über die Verwaltungsrechtspflege oder in Art. 32 Abs. 2
-VKlin genannten Gründe in den Ausstand zu treten.
+<sup>2</sup> In Ausnahmefällen, insbesondere bei zeitlicher Dringlichkeit oder bei Forschungsuntersuchungen mit geringem Risiko, kann die Kantonale Ethikkommission Geschäfte auf dem Korrespondenzweg behandeln. Voraussetzung dafür ist, dass kein Mitglied die Durchführung einer Sitzung verlangt und sich Einstimmigkeit ergibt.
 
-1) Fassung gemäss Ziff. 11. der Verordnung über die Anpassung der kantonalen
+###### § 11 Ordentliches Verfahren
 
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 457).
+<sup>1</sup> Forschungsuntersuchungen, die erstmalig einer Ethikkommission zur Beurteilung vorgelegt werden, unterliegen im Sinne von Art. 10 Abs. 1 und 2 VKlin einem ordentlichen Verfahren.
 
-4
+###### § 12 Vereinfachtes Verfahren
 
-V Kantonale Ethikkommission (VKEK)
+<sup>1</sup> Forschungsuntersuchungen, die bereits durch eine andere zuständige Ethikkommission in einem ordentlichen Verfahren genehmigt worden sind, können im Sinne von Art. 10 Abs. 3 VKlin in einem vereinfachten Verfahren beurteilt werden.
 
-301.171
+###### § 13 Beschlussfassung
 
-§ 17
-Über die Beratungen und Beschlüsse haben alle Beteiligten gegenüber Schweigepflicht
-Dritten Stillschweigen zu bewahren.
+<sup>1</sup> Die Beschlüsse der Kantonalen Ethikkommission werden mit einfachem Mehr der anwesenden Mitglieder gefasst, wobei die Präsidentin beziehungsweise der Präsident bei Stimmengleichheit den Stichentscheid fällt.
 
-D. Aufsicht
-§ 18 1)
-Die Ethikkommission untersteht der Aufsicht des Departements Gesund- Aufsicht
-heit und Soziales.
-§ 19
-1
-Die Kantonale Ethikkommission informiert das Departement Gesundheit Information,
-und Soziales laufend über alle Forschungsuntersuchungen im Kanton Berichterstattung
-Aargau. Bei gesundheitspolizeilich bewilligungspflichtigen Studien
-gemäss § 43 Abs. 2 Gesundheitsgesetz leitet sie zusammen mit der befürwortenden Stellungnahme der Forschungsuntersuchung direkt das Bewilligungsverfahren ein. 2)
-2
-Bei festgestellten Unregelmässigkeiten bei der Durchführung von Forschungsuntersuchungen sowie in Fällen im Sinne von § 4 dieser Verordnung informiert die Präsidentin beziehungsweise der Präsident unverzüglich die zuständige Behörde.
-3
-Die Kantonale Ethikkommission legt jährlich in Form eines öffentlich
-zugänglichen Jahresberichtes Rechenschaft über ihre Tätigkeit ab.
+###### § 14 Präsidialverfahren
 
-E. Entschädigung
-§ 20
-Gestützt auf § 4 Abs. 3 lit. b des Dekretes über Spesen, Sitzungsgelder Entschädigung
-und übrige Entschädigungen vom 14. März 2000 3) erhalten die Mitglieder
-der Kantonalen Ethikkommission ein Sitzungsgeld von pauschal Fr. 250.–
-für den halben Tag. Das Aktenstudium wird mit Fr. 180.– pro Sitzung
-pauschal entschädigt.
+<sup>1</sup> Insbesondere bei der Beurteilung von Ergänzungsanträgen, Nachbegutachtungen oder Ähnliches ist die abschliessende Beurteilung durch die Präsidentin beziehungsweise den Präsidenten alleine möglich.
 
-1) Fassung
+###### § 15 Geschäftsreglement
 
-gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 747).
-2) Fassung gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 748).
-3) SAR 165.170
+<sup>1</sup> Die Kantonale Ethikkommission erlässt ein Geschäftsreglement, worin weitere Einzelheiten zu den Verfahren, zur Beschlussfassung, zu den einzureichenden Unterlagen, etc. geregelt sind.
 
-5
+###### § 16 \* Ausstand
 
-301.171
+<sup>1</sup> Kommissionsmitglieder, welche am Beurteilungsverfahren teilnehmen, haben Interessenkonflikte offen zu legen und bei Vorliegen der in der Gesetzgebung über die Verwaltungsrechtspflege oder in Art. 32 Abs. 2 VKlin genannten Gründe in den Ausstand zu treten.
 
-Aus- und
-Weiterbildung
+###### § 17 Schweigepflicht
 
-V Kantonale Ethikkommission (VKEK)
+<sup>1</sup> Über die Beratungen und Beschlüsse haben alle Beteiligten gegenüber Dritten Stillschweigen zu bewahren.
 
-§ 21
-Der Kanton unterstützt die Mitglieder der Kantonalen Ethikkommission
-bei ihrer Aus- und Weiterbildung als Mitglieder der Kantonalen Ethikkommission. Er beteiligt sich auf Gesuch der einzelnen Mitglieder hin an
-den Kosten für die Teilnahme an spezifischen Fachtagungen und Informationsveranstaltungen.
+# 4. Aufsicht
 
-F. Schluss- und Übergangsbestimmungen
+###### § 18 \* Aufsicht
 
-Übergangsrecht
+<sup>1</sup> Die Ethikkommission untersteht der Aufsicht des Departements Gesundheit und Soziales.
 
-Änderung
-bisherigen Rechts
+###### § 19 Information, Berichterstattung
 
-§ 22
-1
-Die bisher im Kanton Aargau zuständigen Ethikkommissionen übergeben der Kantonalen Ethikkommission auf den Zeitpunkt des Inkrafttretens
-dieser Verordnung alle Dossiers der noch nicht abgeschlossenen Forschungsuntersuchungen.
-2
-Auf alle Forschungsuntersuchungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung noch nicht oder nicht abschliessend von einer
-bisher im Kanton Aargau zuständigen Ethikkommission beurteilt wurden,
-findet das neue Recht Anwendung.
-§ 23
-Die Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz vom 10. Juni 1991 1) wird wie folgt geändert:
-§ 4 Abs. 3
-Aufgehoben.
-§ 4a (neu)
-Kantonale Ethikkommission; Forschungsuntersuchungen am Menschen
-1
-Die Gebühren für die Beurteilung und Genehmigung von Forschungsuntersuchungen am Menschen durch die Kantonale Ethikkommission betragen:
-a) bei der Erstbegutachtung von
-Forschungsuntersuchungen
-Fr. 1'000.– bis 10'000.–
-b) bei Ergänzungen/Nachbegutachtungen
-von Forschungsuntersuchungen
-Fr. 200.– bis 2'000.–
+<sup>1</sup> Die Kantonale Ethikkommission informiert das Departement Gesundheit und Soziales laufend über alle Forschungsuntersuchungen im Kanton Aargau. \*
 
-1) AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999
+<sup>2</sup> Bei festgestellten Unregelmässigkeiten bei der Durchführung von Forschungsuntersuchungen sowie in Fällen im Sinne von § 4 dieser Verordnung informiert die Präsidentin beziehungsweise der Präsident unverzüglich die zuständige Behörde.
 
-S. 381; 2002 S. 70, 294, 409 (SAR 301.151)
+<sup>3</sup> Die Kantonale Ethikkommission legt jährlich in Form eines öffentlich zugänglichen Jahresberichtes Rechenschaft über ihre Tätigkeit ab.
 
-6
+# 5. Entschädigung
 
-V Kantonale Ethikkommission (VKEK)
+###### § 20 Entschädigung
 
-301.171
+<sup>1</sup> Gestützt auf § 4 Abs. 3 lit. b des Dekretes über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^4] erhalten die Mitglieder der Kantonalen Ethikkommission ein Sitzungsgeld von pauschal Fr. 250.– für den halben Tag. Das Aktenstudium wird mit Fr. 180.– pro Sitzung pauschal entschädigt.
 
-2
-Bei Forschungsuntersuchungen, die in einem vereinfachten Verfahren geprüft werden, können die Gebühren in angemessener
-Weise herabgesetzt werden.
-3
-Bei Forschungsuntersuchungen, die nicht von einem Sponsor
-unterstützt werden, können die Gebühren herabgesetzt oder ganz
-erlassen werden.
-4
-Ausserordentliche Auslagen, wie zusätzliche Expertisen, der Beizug von Fachpersonen etc., können zusätzlich belastet werden.
+###### § 21 Aus- und Weiterbildung
 
-§ 24
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
-Inkrafttreten
-am 1. September 2004 in Kraft.
+<sup>1</sup> Der Kanton unterstützt die Mitglieder der Kantonalen Ethikkommission bei ihrer Aus- und Weiterbildung als Mitglieder der Kantonalen Ethikkommission. Er beteiligt sich auf Gesuch der einzelnen Mitglieder hin an den Kosten für die Teilnahme an spezifischen Fachtagungen und Informationsveranstaltungen.
 
-7
+# 6. Schluss- und Übergangsbestimmungen
+
+###### § 22 Übergangsrecht
+
+<sup>1</sup> Die bisher im Kanton Aargau zuständigen Ethikkommissionen übergeben der Kantonalen Ethikkommission auf den Zeitpunkt des Inkrafttretens dieser Verordnung alle Dossiers der noch nicht abgeschlossenen Forschungsuntersuchungen.
+
+<sup>2</sup> Auf alle Forschungsuntersuchungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung noch nicht oder nicht abschliessend von einer bisher im Kanton Aargau zuständigen Ethikkommission beurteilt wurden, findet das neue Recht Anwendung.
+
+###### § 23 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz vom 10. Juni 1991[^5] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+###### § 24 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2004 in Kraft.
+
+Aarau, 4. August 2004
+
+Regierungsrat Aargau
+
+Landammann
+
+Brogli
+
+Staatsschreiber
+
+Dr. Grünenfelder
+
+2004 S. 79
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 04.08.2004 | 01.09.2004 | Erlass | Erstfassung | 2004 S. 79 |
+| 23.11.2005 | 01.01.2006 | § 7 | totalrevidiert | 2005 S. 747 |
+| 23.11.2005 | 01.01.2006 | § 18 | totalrevidiert | 2005 S. 747 |
+| 21.05.2008 | 01.01.2009 | § 16 | totalrevidiert | 2008 S. 457 |
+| 11.11.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 413 |
+| 11.11.2009 | 01.01.2010 | § 19 Abs. 1 | geändert | 2009 S. 413 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.08.2004 | 01.09.2004 | Erstfassung | 2004 S. 79 |
+| Ingress | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 413 |
+| § 7 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 747 |
+| § 16 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 457 |
+| § 18 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 747 |
+| § 19 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 413 |
+
+[^1]: SR 812.21
+[^2]: SR 812.214.2
+[^3]: SAR 301.100
+[^4]: SAR 165.170
+[^5]: AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381; 2002 S. 70, 294, 409 (SAR 301.151)
