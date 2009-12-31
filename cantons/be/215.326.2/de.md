@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/120888/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -18,22 +18,14 @@ Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeines und gemeinsame Bestimmungen
-Art. 1
+Art. 1 [Fassung vom 17. 11. 2009]
 Grundsatz
-Beim Erwerb eines Grundstückes und für die Errichtung eines Grundpfandrechtes ist dem Kanton gemäss
-den nachfolgenden Bestimmungen eine Steuer zu entrichten.
-Art. 2
+Beim Erwerb eines Grundstücks ist dem Kanton gemäss den nachfolgenden Bestimmungen eine Steuer
+zu entrichten.
+Art. 2 [Fassung vom 17. 11. 2009]
 Steuerpflicht
-Steuerpflichtig sind
-a
-
-für die Handänderungssteuer die Rechtserwerberin oder der Rechtserwerber und im Falle von
-Artikel 5 Absatz 2 Buchstaben c und ddie Abtreterin oder der Abtreter der Rechte;
-
-b
-
-für die Pfandrechtssteuer die Pfandgeberin oder der Pfandgeber.
-
+Steuerpflichtig für die Handänderungssteuer sind die Rechtserwerberin oder der Rechtserwerber und im
+Falle von Artikel 5 Absatz 2 Buchstaben c und d die Abtreterin oder der Abtreter der Rechte.
 Art. 3
 Verjährung
 Die Steuer verjährt zehn Jahre nach Eintritt der Steuerpflicht.
@@ -146,10 +138,10 @@ Gesamteigentum
 2 Ist die Höhe der Anteile nicht bekannt, so wird vermutet, sie seien gleich gross.
 
 Art. 11
-
 Steuersatz
 1 Die Handänderungssteuer beträgt 1,8 Prozent. [Fassung vom 26. 1. 1999]
 2 ... [Aufgehoben am 9. 4. 2009]
+
 3 Steuern unter 100 Franken werden nicht erhoben. [Fassung vom 9. 4. 2009]
 
 Art. 12 [Fassung vom 9. 4. 2009]
@@ -220,14 +212,15 @@ Art. 18
 Veranlagung ohne Grundbuchanmeldung
 1 In Fällen, in denen kein Grundbucheintrag erfolgt, hat die oder der Pflichtige innert 30 Tagen seit dem
 
-Erwerb dem Grundbuchamt des Amtsbezirks, in dem der wertvollere Teil der Grundstücke liegt, den
-Steuertatbestand zu melden und die nötigen Ausweise vorzulegen.
+Erwerb demjenigen Grundbuchamt, in dessen Region der wertvollere Teil der Grundstücke liegt, den
+Steuertatbestand zu melden und die nötigen Ausweise vorzulegen. [Fassung vom 28. 3. 2006]
 2 Die verurkundende Notarin oder der verurkundende Notar und das Handelsregisteramt haben die
 
 Parteien auf die Steuer- und Meldepflicht hinzuweisen.
 3 Das Handelsregisteramt hat dem Grundbuchamt von jeder Änderung, die eine Steuerpflicht begründet,
 
 Kenntnis zu geben. Die kantonale Steuerverwaltung meldet unverzüglich jede von ihr festgestellte neue
+
 Mehrheitsbeteiligung an einer Immobiliengesellschaft; sie hat dem Grundbuchamt die für die Veranlagung
 erforderlichen Auskünfte zu erteilen.
 Art. 18a [Eingefügt am 26. 1. 1999]
@@ -278,9 +271,9 @@ Art. 24
 Der Regierungsrat kann auf Gesuch hin die Steuer ganz oder teilweise erlassen, wenn bedeutende
 Interessen der bernischen Volkswirtschaft, namentlich die Förderung der Wirtschaft, den Erlass
 rechtfertigen. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
-
 Art. 24a [Eingefügt am 9. 4. 2009]
 3. Durch die Volkswirtschaftsdirektion
+
 Bei Erlassverfahren gemäss Artikel 24 stundet die Volkswirtschaftsdirektion auf Gesuch hin die Steuer für
 die Dauer des Verfahrens.
 Art. 25
@@ -332,9 +325,9 @@ Art. 30
 Für Steuertatbestände, die vor dem Zeitpunkt der Inkraftsetzung dieses Gesetzes verwirklicht wurden,
 gelten die bisherigen Vorschriften. Das Verfahren richtet sich in jedem Fall nach den neuen Vorschriften.
 Art. 31
-
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
+
 1. Dekret vom 12. Februar 1985 über die Umlegung von Baugebieten, die Grenzregulierung und die
 Ablösung oder Verlegung von Dienstbarkeiten (Baulandumlegungsdekret) [BSG 728.1]
 2. Dekret vom 11. November 1980 über die Wohnbaulandsicherung [Aufgehoben durch BAG 03–119
@@ -371,9 +364,14 @@ Steuergesetz, BAG 05–27 (II.), in Kraft am 1. 1. 2005
 BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
 9.4.2009 G
 BAG 09–99, in Kraft am 1. 10. 2009
+17.11.2009 B
+BAG 09–145, in Kraft am 1. 1. 2010
