@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.9223"
 title: "REGLEMENT über die Erhebung von Ordnungsbussen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/90584/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/90585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18238"
 format: "pdf"
 ---
@@ -199,7 +199,9 @@ Busse in Fr.
 
 100.-100.--
 
-100.-100.--
+100.--
+
+100.--
 
 100.--
 
@@ -252,9 +254,7 @@ Gewässerschutzgesetzes [GSchG] 14 in Verbindung mit
 Ziff. 1.1 Abs. 1 Bst. e des Anhangs 2.5 und Ziff. 3.3.1 Abs.
 1 Bst. d des Anhangs 2.6 der ChemikalienRisikoreduktions-Verordnung, ChemRRV 15 )
 
-80.--
-
-80.--
+80.-80.--
 
 200.-80.--
 
@@ -496,11 +496,7 @@ e) des Alters beim Hirsch-, Gäms- oder Rehwild
 f) des Erlegungsorts
 g) des Tages und der Zeit
 h) des Gewichts beim Hirsch-, Gäms- oder Rehwild
-Verwendung von anderen als spurlauten Jagdgebrauchsoder Erdhunden für die Niederwildjagd oder als Vorstehund
-Apportierhunden
-für
-die
-Wasserwildjagd
+Verwendung von anderen als spurlauten Jagdgebrauchsoder Erdhunden für die Niederwildjagd oder als Vorstehund Apportierhunden für die Wasserwildjagd
 (Art. 23 Abs. 2 KJSV)
 
 50.--
@@ -521,8 +517,7 @@ a) Schalenwild
 b) übriges Wild
 Verletzung der Wildruhezonen durch (Art. 28 KJSV)
 a) Skifahren oder Snowboarden
-b) Skiwandern, Schneeschuhlaufen, Wandern oder
-Deltasegeln
+b) Skiwandern, Schneeschuhlaufen, Wandern oder Deltasegeln
 
 100.--
 
@@ -541,11 +536,40 @@ Schiessplatz, der vom Amt für Forst und Jagd nicht bewilligt worden ist.
 4.2
 
 4.3
+
+Fischerei
+Einmaliges Ausüben der Patentfischerei ohne gültiges
+Patent durch Erwachsene (Art. 43 Bst. a und b der Verordnung über die Fischerei 22 )
+Einmaliges Ausüben der Patentfischerei ohne gültiges
+Patent durch Jugendliche (Art. 43 Bst. a und b der Verordnung über die Fischerei)
+Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fischerei) 23
+
+200.--
+
+50.-50.--
+
 4.4
+
+Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
+Verbindung mit Art. 6 Abs. 1 und 2 des Fischereireglements sowie Art. 7 Abs. 1 und 7 - 9 des Fischereireglements) 24
+
+50.--
 
 4.5
 
-5
+Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
+Verbindung mit Art. 6 Abs. 6 Bst. f, h, i und j des Fischereireglements sowie Art. 7 Abs. 2 - 6 des Fischereireglements) 25
+
+100.--
+
+Fischen unter Missachtung der Fangzeiten, Schonzeiten,
+Schongebiete oder Tagesfangbeschränkung (Art. 43 Bst.
+d, f, und l der Verordnung über die Fischerei) 26
+
+150.--
+
+4.6
+
 5.1
 
 5.2
@@ -553,97 +577,96 @@ Schiessplatz, der vom Amt für Forst und Jagd nicht bewilligt worden ist.
 6
 6.1
 
-6.2
-6.3
-
-Fischerei
-Einmaliges Ausüben der Patentfischerei ohne gültiges
-Patent durch Erwachsene (Art. 43 Bst. a und b der Verordnung über die Fischerei 22 )
-Einmaliges Ausüben der Patentfischerei ohne gültiges
-Patent durch Jugendliche (Art. 43 Bst. a und b der Verordnung über die Fischerei)
-Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fischerei)
-Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 1 und 2 des Fischereireglements sowie Art. 7 Abs. 1 und 7 - 9 des Fischereireglements) 23
-Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 6 Bst. f, h, i und j des Fischereireglements sowie Art. 7 Abs. 2 - 6 des Fischereireglements) 24
 Gesundheitswesen
 Verstoss gegen das Rauchverbot in allgemein zugänglichen Räumen (Art. 18 Abs. 1 in Verbindung mit Art. 53
-Abs. 1 Bst. e des Gesundheitsgesetzes, GG 25 )
+Abs. 1 Bst. e des Gesundheitsgesetzes, GG 27 )
 Verkauf von Tabakwaren an Personen unter 16 Jahren
 (Art. 17 Abs. 2 Bst. b in Verbindung mit Art. 53 Abs. 1 Bst.
 e GG)
 Gastgewerbe
 Verstoss gegen die Sorge für Ruhe und Ordnung (Art. 9
-Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG 26 )
-Nichtführen der Gästekontrolle (Art. 9 Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
-Verstoss gegen die Pflicht, eine Auswahl an alkoholfreien
-Getränken preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge (Art. 11 Abs.
-2 in Verbindung mit Art. 22 Bst. b GWG)
-
-200.-50.--
-
-150.--
-
-50.--
-
-100.--
+Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG 28 )
 
 50.--
 
 50.--
 
-250.-150.--
-
-100.--
+250.--
 
 ___________
 22
 
 RB 40.3211
-Redaktionelle Änderung (AB vom 27. November 2009)
+Fassung gemäss RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
+(AB vom 6. November 2009).
+24
 Redaktionelle Änderung (AB vom 27. November 2009)
 25
-RB 30.2111
+Redaktionelle Änderung (AB vom 27. November 2009)
 26
+Eingefügt durch RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
+(AB vom 6. November 2009).
+27
+RB 30.2111
+28
 RB 70.2111
 23
-24
 
 9
 
 3.9223
+6.2
+6.3
+
 6.4
 
 6.5
 
 6.6
 
-Alkoholabgabe an
-a) offensichtlich Betrunkene (Art. 12 Abs. 1 Bst. a in Verbindung mit Art. 22 Bst. c GWG)
+6.7
+
+6.8
+
+7
+7.1
+
+7.2
+
+Nichtführen der Gästekontrolle (Art. 9 Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
+Verstoss gegen die Pflicht, eine Auswahl an alkoholfreien
+Getränken preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge (Art. 11 Abs.
+2 in Verbindung mit Art. 22 Bst. b GWG)
+
+30
+
+100.--
+
 b) Alkoholabgabe an Jugendliche unter 16 Jahren (Art.
 12 Abs. 1 Bst. b in Verbindung mit Art. 22 Bst. c GWG)
+
+250.--
+
 c) Alkoholabgabe an Jugendliche unter 18 Jahren, wenn
 es sich um gebrannte Wasser handelt (Art. 12 Abs. 1
 Bst. c in Verbindung mit Art. 22 Bst. c GWG)
 Verstoss gegen das Verbot öffentlicher Tanzanlässe und
 Darbietungen an Feiertagen (Art. 13 in Verbindung mit
 Art. 22 Bst. b GWG)
-
-100.-250.--
+Einlass von Jugendlichen unter 18 Jahren zu Dauerdarbietungen (Art. 14 Abs. 2 in Verbindung mit Art. 22 Bst. b
+GWG)
 
 200.--
 
 150.--
 
-Einlass von Jugendlichen unter 18 Jahren zu Dauerdarbietungen (Art. 14 Abs. 2 in Verbindung mit Art. 22 Bst. b
-GWG)
+100.--
+
 Dulden des Aufenthalts von Jugendlichen unter 16 Jahren
 ohne Eltern bzw. deren Vertretern nach 24.00 Uhr in
 Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14 Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
 
 150.--
-
-6.8
 
 Dulden des Aufenthalts von Jugendlichen unter 12 Jahren
 ohne Eltern bzw. deren Vertretern nach 20.00 Uhr in
@@ -651,53 +674,45 @@ Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14 Abs. 3 in Ver
 
 150.--
 
-7
-7.1
-
 Binnenschifffahrt
 Überschreiten der erlaubten Geschwindigkeit innerhalb
 der inneren Uferzone (Art. 40 Abs. 1 des Bundesgesetzes
-über die Binnenschifffahrt [BSG] 27 in Verbindung mit Art.
-53 Abs. 1 Bst. b der Binnenschifffahrtsverordnung,BSV 28 )
+über die Binnenschifffahrt [BSG] 29 in Verbindung mit Art.
+53 Abs. 1 Bst. b der Binnenschifffahrtsverordnung,BSV 30 )
 Überschreiten der erlaubten Geschwindigkeit innerhalb
 der äusseren Uferzone (Art. 40 Abs. 1 BSG in Verbindung
 mit Art. 53 Abs. 1 Bst. b BSV)
-Verbotene Längsfahrt mit Motorschiff innerhalb der inneren Uferzone (Art. 40 Abs. 1 BSG in Verbindung mit Art.
-53 Abs. 1 Bst. a BSV und Art. 10 der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee 29 )
-Wasserskifahren und Schleppen
-a) ohne die erforderliche geeignete Begleitperson (Art. 40
-Abs. 1 BSG in Verbindung mit Art. 54 Abs. 3 BSV)
-
-6.7
-
-7.2
-
-7.3
-
-7.4
-
-___________
-27
 
 SR 747.201
 SR 747.201.1
-29
-RB 50.2211
-28
 
 10
 
 100.--
 
+Alkoholabgabe an
+a) offensichtlich Betrunkene (Art. 12 Abs. 1 Bst. a in Verbindung mit Art. 22 Bst. c GWG)
+
+___________
+29
+
+150.--
+
 150.--
 
 100.--
-
-100.--
-
-150.--
 
 3.9223
+7.3
+
+7.4
+
+Verbotene Längsfahrt mit Motorschiff innerhalb der inneren Uferzone (Art. 40 Abs. 1 BSG in Verbindung mit Art.
+53 Abs. 1 Bst. a BSV und Art. 10 der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstätter31
+see )
+Wasserskifahren und Schleppen
+a) ohne die erforderliche geeignete Begleitperson (Art. 40
+Abs. 1 BSG in Verbindung mit Art. 54 Abs. 3 BSV)
 b) in der inneren Uferzone (Art. 40 Abs. 1 BSG in Verbindung mit Art. 54 Abs. 2 BSV)
 c) in der äusseren Uferzone (Art. 40 Abs. 1 BSG in Verbindung mit Art. 54 Abs. 2 BSV)
 d) Nichteinhalten des Abstandes gegenüber Schiffen (Art.
@@ -707,6 +722,7 @@ e) Nichteinhalten des Abstandes gegenüber Badenden
 BSV)
 f) zu verbotener Zeit (Art. 40 Abs. 1 BSG in Verbindung
 mit Art. 54 Abs. 1 BSV)
+
 7.5
 
 7.6
@@ -728,14 +744,14 @@ Führen eines Schiffes ohne Führerausweis
 (Art. 45 BSG in Verbindung mit Art. 78 Abs. 1 BSV)
 Nichtmitführen der erforderlichen Ausweise
 (Art. 40 Abs. 1 BSG in Verbindung mit Art. 8 BSV)
-
-7.12
-
-7.13
-
-180.-100.-200.--
+Führen eines Schiffes ohne Haftpflichtversicherung
+(Art. 46 BSG in Verbindung mit Art. 153 BSV)
 
 100.--
+
+150.-250.-180.-100.--
+
+200.-100.--
 
 100.--
 
@@ -743,17 +759,40 @@ Nichtmitführen der erforderlichen Ausweise
 
 100.-200.-20.--
 
-Führen eines Schiffes ohne Haftpflichtversicherung
-(Art. 46 BSG in Verbindung mit Art. 153 BSV)
 a) Schiff mit Maschinenantrieb bis 50 PS oder mit einer
-2
-Segelfläche bis 15 m
-b) Schiff mit Maschinenantrieb über 50 PS oder mit einer
-Segelfläche über 15 m2
+Segelfläche bis 15 m2
 
+150.--
+
+b) Schiff mit Maschinenantrieb über 50 PS oder mit einer
+2
+Segelfläche über 15 m
+
+200.--
+
+___________
+31
+
+RB 50.2211
+
+11
+
+3.9223
 7.11
 
-250.--
+7.12
+
+7.13
+7.14
+
+7.15
+
+7.16
+
+7.17
+7.18
+
+7.19
 
 Überschreiten der im Schiffsausweis eingetragenen Belastung oder Personenzahl (Art. 46 BSG in Verbindung
 mit Art. 7 Abs. 1 BSV)
@@ -762,23 +801,10 @@ Nichtmitführen der vorgeschriebenen Rettungsgeräte
 BSV)
 Nichtmitführen der vorgeschriebenen Mindestausrüstung
 (Art. 48 BSG in Verbindung mit Art. 132 Abs. 1 BSV)
-
-150.-200.--
-
-200.-150.--
-
-100.--
-
-11
-
-3.9223
-7.14
-
 Missachten der Verbotszonen Isleten und Strandbad
 Flüelen in der Zeit vom 1. Juni bis zum 30. September
 (Art. 48 BSG in Verbindung mit Art. 4 und 5 des Reglements über die Beschränkung der Schifffahrt und des
-30
-Surfersports )
+Surfersports 32 )
 a) Befahren einer Verbotszone mit Ruderboot, Surfbrett
 oder Schiff, für das keine Schiffsführerprüfung notwendig ist
 b) Befahren einer Verbotszone mit Schiff, für das eine
@@ -786,37 +812,15 @@ Schiffsführerprüfung notwendig ist
 c) Lagern, Wassern oder Anlandnehmen von Schiffen,
 Surfbrettern oder Drachensegelbrettern innerhalb einer
 Verbotszone
-
-150.-250.--
-
-150.--
-
-7.15
-
 Schwimmen, Tauchen oder Aufenthalt mit Schiffen, Surfbrettern oder Drachensegelbrettern in der Verbotszone
 Harderband (Art. 48 BSG in Verbindung mit Art. 6 des
 Reglements über die Beschränkung der Schifffahrt und
 des Surfersports)
-
-150.--
-
-7.16
-
 Nichtbeschriften von Schiffen, die kürzer sind als 2.50 m,
 Strandbooten und dergleichen, Paddelbooten, Rennruderbooten, Segelbrettern und Drachensegelbrettern (Art.
 40 Abs. 1 BSG in Verbindung mit Art. 16 Abs. 3 BSV)
-
-100.--
-
-7.17
-
 Führen eines Schiffs ohne Kennzeichnung
 (Art. 46 BSG in Verbindung mit Art. 16 Abs. 1 BSV)
-
-100.--
-
-7.18
-
 Fahren mit Drachensegelbrettern ausserhalb behördlich
 bewilligter Zonen (Art. 40 Abs. 1 BSG in Verbindung mit
 Art. 54 Abs. 2bis BSV)
@@ -824,8 +828,30 @@ Einsetzen oder Stationieren eines ausländischen Schiffes
 ohne Bewilligung (Art. 46 BSG in Verbindung mit Art. 105
 Abs. 2 BSV)
 
-7.19
+___________
+32
 
+RB 50.2115
+
+12
+
+200.-150.--
+
+100.--
+
+150.-250.--
+
+150.--
+
+150.--
+
+100.-100.--
+
+100.--
+
+130.--
+
+3.9223
 7.20
 
 Einsetzen oder Stationieren eines Schiffes ohne vorgeschriebenen Standplatz für den Vierwaldstättersee oder
@@ -833,15 +859,6 @@ eines Schiffes mit ausserkantonalem Standort ohne die
 erforderliche Bewilligung/Vignette (Art. 46 BSG in Verbindung mit Art. 8 der interkantonalen Vereinbarung über die
 Schifffahrt auf dem Vierwaldstättersee)
 
-___________
-30
-
-RB 50.2115
-
-12
-
 100.--
 
-130.--
-
-100.--
+13
