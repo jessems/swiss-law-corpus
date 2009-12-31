@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20091001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er octobre 2009)
+du 21 mai 2008 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -841,44 +841,116 @@ c.
 
 estimation des émoluments perçus.
 
-Section 11
-Principes régissant la perception d’émolument par la Confédération
-Art. 43
+Art. 42a5
 
-Champ d’application
+Organisations internationales
 
-Les dispositions de la présente section ne s’appliquent ni à l’échange de géodonnées
-de base entre autorités prévu à l’art. 14 LGéo, ni à leur utilisation par des autorités
-dans le cadre de leurs tâches légales. L’art. 41 est réservé.
-Art. 44
+1 L’échange de données avec des organisations internationales sur la base d’obli-
 
-Emolument
+gations prévues par le droit international public est considéré comme un échange de
+données entre autorités.
+2 Il ne donne lieu à aucune facturation, sauf disposition contraire prévue par le droit
 
-1 L’émolument dû pour l’utilisation de géodonnées de base de la Confédération est
+international public.
 
-fonction du nombre et de la nature des unités d’information.
-2 L’émolument comprend:
+5
 
-a.
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
 
-en cas d’usage privé: au plus les coûts marginaux et une contribution raisonnable aux coûts d’infrastructure;
-
-b.
-
-en cas d’utilisation à des fins commerciales: les coûts marginaux et une
-contribution raisonnable aux coûts d’infrastructure ainsi qu’aux coûts
-d’investissement et de mise à jour.
 11
 
 510.620
-Art. 45
 
 Organisation et administration
 
+Section 11
+Principes régissant la perception d’émolument par la Confédération
+Art. 436
+
+Champ d’application
+
+1 Les dispositions de la présente section s’appliquent à toutes les décisions et presta-
+
+tions de service qui aux termes de la présente ordonnance donnent lieu à la perception d’émoluments.
+2 Elles ne s’appliquent ni à l’échange de géodonnées de base entre autorités prévu à
+
+l’art. 14 LGéo, ni à leur utilisation par des autorités dans le cadre de leurs tâches
+légales. L’art. 41 est réservé.
+Art. 43a7
+
+Applicabilité de l’ordonnance générale sur les émoluments
+
+L’ordonnance générale du 8 septembre 2004 sur les émoluments8 est applicable,
+sauf disposition contraire prévue par la présente ordonnance.
+Art. 449
+
+Composition et calcul des émoluments
+
+1 L’émolument dû pour l’utilisation de géodonnées de base se compose des éléments
+
+suivants:
+a.
+
+l’émolument de base, éventuellement minoré d’un rabais (art. 45 à 45c);
+
+b.
+
+les frais fixes de préparation;
+
+c.
+
+les frais variables de préparation;
+
+d.
+
+les frais de transport.
+
+2 L’émolument de base est calculé:
+
+a.
+
+s’il s’agit d’un usage privé: en multipliant le nombre des unités d’information remises par le prix unitaire fixé dans le tarif des émoluments du
+département;
+
+b.
+
+s’il s’agit d’une utilisation à des fins commerciales: en multipliant le nombre
+des unités d’information utilisées dans le produit final par le prix unitaire
+fixé dans le tarif des émoluments du département, puis en multipliant le
+résultat obtenu par le nombre de produits transmis dans le cadre de l’utilisation à des fins commerciales.
+
+3 Quiconque utilise des géodonnées de base à des fins commerciales est redevable de
+
+l’émolument de base dû pour une telle utilisation, que les géodonnées de base utilisées soient obtenues auprès de l’office fédéral compétent ou d’un tiers.
+6
+7
+8
+9
+
+12
+
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+RS 172.041.1
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+
+Ordonnance sur la géoinformation
+
+510.620
+
+4 Quiconque est titulaire d’une autorisation d’utilisation à des fins commerciales et
+ne présente aucun produit final dans un délai de douze mois ou d’une durée supérieure fixée par contrat, est redevable de l’émolument de base prévu par l’al. 2, let. a.
+
+Art. 4510
+
 Rabais
 
-Sur la base de l’émolument prévu à l’art. 44, la réglementation peut prévoir des
-rabais fondés sur:
+1 Le tarif des émoluments du département peut prévoir des rabais fondés sur:
+
 a.
 
 l’intensité de l’utilisation;
@@ -889,15 +961,235 @@ la durée d’utilisation;
 
 c.
 
-les caractéristiques de l’utilisateur.
+un genre particulier d’utilisation;
 
-Art. 46
+d.
 
-Forfaits
+la quantité d’unités d’information;
 
-1 La réglementation peut prévoir des émoluments forfaitaires dans certains cas.
-2 Elle tient compte à cet effet des principes énoncés aux art. 44 et 45.
+e.
 
+le chiffre d’affaires réalisé.
+
+2 Les rabais sont calculés en multipliant l’émolument de base par un coefficient de
+
+rabais. Ils peuvent être cumulés, sauf s’il s’agit de plusieurs rabais consentis pour
+des genres particuliers d’utilisation différents.
+Art. 45a11
+
+Rabais pour usage privé
+
+1 Un rabais est consenti si la fonctionnalité ou l’utilisabilité des géodonnées de base
+
+est réduite du fait de l’intensité de leur utilisation à des fins privées ou de leur transformation.
+2 Un coefficient de rabais particulier est appliqué aux abonnés.
+
+Art. 45b12
+
+Rabais pour utilisation à des fins commerciales
+
+1 Un rabais est consenti si l’importance, la fonctionnalité ou l’utilisabilité des géo-
+
+données de base est réduite dans le produit final du fait de l’intensité de leur utilisation à des fins commerciales ou de leur transformation.
+2 Les coefficients de rabais indiqués ci-après sont appliqués en fonction de l’utilisa-
+
+tion à des fins commerciales concernée. Ainsi, si l’utilisateur:
+
+10
+11
+12
+
+a.
+
+est une institution ou une organisation d’utilité publique exonérée d’impôt
+qui utilise les données dans le cadre de son activité statutaire: 0,5;
+
+b.
+
+est un établissement de formation public ou reconnu par l’Etat qui utilise les
+données dans le cadre de son mandat de formation: 0,5;
+
+c.
+
+utilise les données pour la revente exclusivement: de 0,5 à 0,7;
+
+d.
+
+utilise les données comme matériel d’enseignement: 0,5;
+
+e.
+
+utilise les données pour les transmettre à des abonnés: 0,3.
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+
+13
+
+510.620
+Art. 45c13
+
+Organisation et administration
+
+Rabais en fonction des quantités et du chiffre d’affaires
+
+1 Des rabais quantitatifs sont accordés en fonction:
+
+a.
+
+du nombre d’unités d’information;
+
+b.
+
+du tirage;
+
+c.
+
+du nombre de transactions.
+
+2 Un rabais rapporté au chiffre d’affaires réalisé par année civile est consenti pour la
+
+revente de produits d’édition.
+3 Les rabais prévus par l’al. 1, let. a et c, ne peuvent être cumulés.
+
+Art. 45d14
+
+Frais fixes de préparation
+
+Les émoluments suivants sont perçus au titre des frais fixes de préparation:
+a.
+
+préparation sous forme analogique ou numérique, non connectée à un réseau
+(hors ligne): 50 francs au plus pour chaque commande enregistrée;
+
+b.
+
+préparation sous forme numérique, connectée à un réseau (en ligne):
+30 francs au plus pour chaque commande enregistrée ou 3000 francs au plus
+par an pour chaque connexion.
+
+Art. 45e15
+
+Frais variables de préparation
+
+1 Les émoluments suivants sont perçus au titre des frais variables de préparation
+
+lorsque la préparation n’est pas connectée à un réseau (hors ligne):
+a.
+
+support analogique ou numérique: prix de revient par unité;
+
+b.
+
+description du support: de 20 francs à 500 francs par unité;
+
+c.
+
+emballage et expédition: de 5 francs à 25 francs par unité d’expédition.
+
+2 Un émolument est perçu au titre des frais variables de préparation lorsque la prépa-
+
+ration est connectée à un réseau (en ligne), dont le montant est fixé selon le tarif des
+émoluments du département.
+3 Un forfait peut être convenu par contrat avec des abonnés ou des utilisateurs à des
+
+fins commerciales pour un nombre fixe ou illimité d’unités d’information ou pour un
+nombre d’utilisations d’un géoservice.
+
+13
+14
+15
+
+14
+
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+
+Ordonnance sur la géoinformation
+
+Art. 45f16
+
+510.620
+
+Frais de transport
+
+1 Le port est facturé selon les tarifs de La Poste Suisse.
+2 Les frais de transport réels sont facturés si, pour des raisons techniques ou pour
+
+répondre au souhait exprimé par l’auteur de la commande, le transport est pris en
+charge par d’autres prestataires de services de transport.
+Art. 4617
+
+Emoluments forfaitaires
+
+1 Des émoluments forfaitaires sont perçus pour:
+
+a.
+
+les cartes analogiques et les atlas;
+
+b.
+
+certains cas particuliers de publication de géodonnées de base;
+
+c.
+
+les logiciels;
+
+d.
+
+les rapports et les études;
+
+e.
+
+le répertoire officiel des localités;
+
+f.
+
+les prestations officielles relevant des fonds documentaires ou des services
+d’information géologiques;
+
+g.
+
+les modifications d’autorisations ou de licences;
+
+h.
+
+la procédure d’autorisation a posteriori (art. 27);
+
+i.
+
+la décision de destruction ou de confiscation (art. 33).
+
+2 Sont perçus en complément de l’émolument forfaitaire:
+
+a.
+
+les frais fixes de préparation prévus par l’art. 45d;
+
+b.
+
+les frais d’emballage et d’expédition prévus par l’art. 45e, al. 1, let. c;
+
+c.
+
+les frais de transport prévus par l’art. 45f.
+
+3 Les autres dispositions des art. 44 à 45f ne s’appliquent pas.
+
+Art. 46a18
+
+Tarifs des émoluments
+
+Le département compétent édicte un tarif des émoluments. Il y définit les prix unitaires de l’émolument de base, les coefficients de rabais, les frais de préparation et les
+émoluments forfaitaires.
 Art. 47
 
 Exemption
@@ -905,6 +1197,23 @@ Exemption
 1 Sont exemptés de tout émolument pour l’utilisation des géodonnées de base de la
 
 Confédération, à l’exception des frais de préparation et de distribution:
+16
+17
+18
+
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
+
+15
+
+510.620
+
+Organisation et administration
+
 a.
 
 les institutions de formation publiques de la Confédération, des cantons et
@@ -942,13 +1251,9 @@ Organe de coordination
 
 1 Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur
 
-l’organisation du gouvernement et de l’administration5 est instauré pour coordonner
+l’organisation du gouvernement et de l’administration19 est instauré pour coordonner
 le domaine de la géoinformation au niveau fédéral.
 2 Il accomplit les tâches suivantes:
-
-5
-
-12
 
 a.
 
@@ -957,10 +1262,6 @@ coordination des activités de l’administration fédérale;
 b.
 
 développement de stratégies fédérales;
-
-RS 172.010
-
-Ordonnance sur la géoinformation
 
 c.
 
@@ -973,8 +1274,6 @@ gestion d’un centre de compétence;
 e.
 
 conseil des services cantonaux.
-
-510.620
 
 3 Il est habilité à donner des directives aux services de l’administration fédérale.
 4 Il se compose d’au moins un représentant de chaque département, de la Chancelle-
@@ -990,7 +1289,18 @@ Identificateur
 
 Un identificateur numérique unique est affecté à toutes les géodonnées de base.
 L’identificateur est défini dans l’annexe 1.
+
+19
+
+16
+
+RS 172.010
+
+Ordonnance sur la géoinformation
+
 Art. 50
+
+510.620
 
 Participation des cantons, audition des organisations
 
@@ -1037,13 +1347,7 @@ Art. 52
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 2.
-
-13
-
-510.620
 Art. 53
-
-Organisation et administration
 
 Dispositions transitoires
 
@@ -1055,10 +1359,24 @@ disponibles lors de l’entrée en vigueur de la présente ordonnance, le délai
 1bis Pour les géodonnées de base reproduisant des restrictions de droit public à la
 
 propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le
-cadastre des restrictions de droit public à la propriété foncière6 s’appliquent.7
+cadastre des restrictions de droit public à la propriété foncière20 s’appliquent.21
 2 Les délais de transition ci-après sont fixés pour le passage des systèmes et cadres
 
 de référence planimétriques de CH1903/MN03 à CH1903+/MN95:
+
+20
+21
+
+RS 510.622.4
+Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
+droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RS 510.622.4).
+
+17
+
+510.620
+
+Organisation et administration
+
 a.
 
 pour la conversion des données de référence, jusqu’au 31 décembre 2016;
@@ -1070,26 +1388,34 @@ pour la conversion des autres géodonnées de base, jusqu’au 31 décembre
 
 3 L’art. 4, al. 1, let. a cesse d’être en vigueur le 1er janvier 2021.
 
+Art. 53a22
+
+Dispositions transitoires pour la modification du 18 novembre 2009
+
+1 Les règles qui s’appliquaient en matière d’émoluments avant l’entrée en vigueur de
+
+la présente modification restent valables pour les procédures d’autorisation en suspens.
+2 Les autres contrats en cours à la date d’entrée en vigueur de la modification, régis-
+
+sant l’utilisation de géodonnées de base et de géoservices de même que les émoluments à acquitter en contrepartie, restent valables jusqu’au terme de la durée convenue, au plus tard toutefois jusqu’au 31 décembre 2014.
 Art. 54
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
-6
-7
+22
 
-14
+18
 
-RS 510.622.4
-Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
-droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RS 510.622.4).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6189).
 
 510.620
 
 Ordonnance sur la géoinformation
 
-Annexe 18
+Annexe 123
 (art. 1, al. 2)
 
 Service
@@ -1225,7 +1551,7 @@ bâtiments et des logements
 Registre des entreprises et
 des établissements
 
-8
+23
 
 Cadastre RDPPF
 
@@ -1245,7 +1571,7 @@ Mise à jour selon le ch. II de l'O du 6 mai 2009 (RO 2009 1835) et le ch. 2 de 
 l'O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière,
 en vigueur depuis le 1er oct. 2009 (RS 510.622.4).
 
-15
+19
 
 510.620
 
@@ -1438,7 +1764,7 @@ RS 451 art. 18b
 régionale et locale
 RS 451.1 art. 18
 
-16
+20
 
 Cadastre RDPPF
 
@@ -1656,7 +1982,7 @@ X
 
 35
 
-17
+21
 
 510.620
 
@@ -1752,7 +2078,7 @@ Cartes géologiques
 
 Cartes géophysiques
 
-18
+22
 
 Identificateur
 
@@ -2052,7 +2378,7 @@ X
 
 57
 
-19
+23
 
 510.620
 
@@ -2209,7 +2535,7 @@ al. 3
 RS 172.217.1
 art. 10, al. 3, let. a
 
-20
+24
 
 Cadastre RDPPF
 
@@ -2449,7 +2775,7 @@ art. 13
 RS 721.100.1
 art. 26
 
-21
+25
 
 510.620
 
@@ -2497,7 +2823,7 @@ Alignements
 des installations
 ferroviaires
 
-22
+26
 
 RS 721.821 art. 5
 RS 725.11 art. 9
@@ -2903,7 +3229,7 @@ X
 
 108
 
-23
+27
 
 510.620
 
@@ -2964,7 +3290,7 @@ par les cantons des
 atteintes portées aux sols
 (FABO)
 
-24
+28
 
 Identificateur
 
@@ -3330,7 +3656,7 @@ X
 137
 138
 
-25
+29
 
 510.620
 
@@ -3441,7 +3767,7 @@ Cantons
 
 A
 
-26
+30
 
 Cantons
 [OFEV]
@@ -3726,7 +4052,7 @@ B
 
 X
 
-27
+31
 
 510.620
 
@@ -3784,7 +4110,7 @@ RS 520.19
 POLYCOM
 art. 4
 
-28
+32
 
 Identificateur
 
@@ -3899,30 +4225,30 @@ Modifications du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
 
 1. Ordonnance du 7 mars 2003 sur l’organisation du Département
-fédéral de la défense, de la protection de la population et des sports9
+fédéral de la défense, de la protection de la population et des sports24
 Art. 13, let. c
 …
 
 2. Ordonnance du 16 janvier 1991 sur la protection de la nature et
-du paysage10
+du paysage25
 Art. 27b
 …
 
 3. Ordonnance du 26 novembre 1986 sur les chemins pour piétons et
-les chemins de randonnée pédestre11
+les chemins de randonnée pédestre26
 Art. 10, al. 3
 …
 
 4. Ordonnance du 2 novembre 1994 sur l’aménagement des
-cours d’eau12
+cours d’eau27
 Art. 20a
 …
 Art. 27, al. 3
 …
-9
-10
-11
-12
+24
+25
+26
+27
 
 RS 172.214.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 451.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -3930,43 +4256,43 @@ RS 704.1. La modification mentionnée ci-dessous est insérée dans ladite ordon
 RS 721.100.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-29
+33
 
 510.620
 
 Organisation et administration
 
 5. Ordonnance du 27 février 1991 sur la protection contre
-les accidents majeurs13
+les accidents majeurs28
 Art. 23, al. 3
 …
 
-6. Ordonnance du 1er juillet 1998 sur les atteintes portées aux sols14
+6. Ordonnance du 1er juillet 1998 sur les atteintes portées aux sols29
 Art. 13, al. 3
 …
 
-7. Ordonnance du 28 octobre 1998 sur la protection des eaux15
+7. Ordonnance du 28 octobre 1998 sur la protection des eaux30
 Art. 49a
 …
 
-8. Ordonnance du 16 décembre 1985 sur la protection de l’air16
+8. Ordonnance du 16 décembre 1985 sur la protection de l’air31
 Art. 39a
 …
 
 9. Ordonnance du 15 décembre 1986 sur la protection
-contre le bruit17
+contre le bruit32
 Art. 45, titre
 …
 Art. 46
 …
 
-13
-14
-15
-16
-17
-
+28
+29
 30
+31
+32
+
+34
 
 RS 814.012. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 814.12. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -3980,22 +4306,22 @@ Ordonnance sur la géoinformation
 
 510.620
 
-10. Ordonnance du 10 décembre 1990 sur le traitement des déchets18
+10. Ordonnance du 10 décembre 1990 sur le traitement des déchets33
 Art. 46, titre
 …
 Art. 46a
 …
 
-11. Ordonnance du 26 août 1998 sur l’assainissement des sites pollués19
+11. Ordonnance du 26 août 1998 sur l’assainissement des sites pollués34
 Art. 25a
 …
 
 12. Ordonnance du 23 décembre 1999 sur la protection contre
-le rayonnement non ionisant20
+le rayonnement non ionisant35
 Art. 19a
 …
 
-13. Ordonnance du 30 novembre 1992 sur les forêts21
+13. Ordonnance du 30 novembre 1992 sur les forêts36
 Art. 15, al. 4
 …
 Art. 16, al. 3
@@ -4003,10 +4329,10 @@ Art. 16, al. 3
 Titre précédant l’art. 32
 …
 
-18
-19
-20
-21
+33
+34
+35
+36
 
 RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -4015,7 +4341,7 @@ RS 814.710. La modification mentionnée ci-dessous est insérée dans ladite ord
 RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-31
+35
 
 510.620
 
@@ -4028,19 +4354,19 @@ Art. 37a
 Art. 66a
 …
 
-14. Ordonnance du 29 février 1988 sur la chasse22
+14. Ordonnance du 29 février 1988 sur la chasse37
 Art. 18, al. 3
 …
 
 15. Ordonnance du 24 novembre 1993 relative à la loi fédérale
-sur la pêche23
+sur la pêche38
 Art. 17a, al. 6
 …
 
-22
-23
+37
+38
 
-32
+36
 
 RS 922.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 923.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
