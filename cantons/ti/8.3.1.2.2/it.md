@@ -3,36 +3,54 @@ jurisdiction: "TI"
 number: "8.3.1.2.2"
 title: "Decreto esecutivo concernente le tasse sui cani"
 lang: "it"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/128780/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128782/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22943"
 format: "pdf"
 ---
 
+8.3.1.2.2: DE concernente le tasse sui cani - 23 febbraio 2010
+
 8.3.1.2.2
 Decreto esecutivo
 concernente le tasse sui cani
-(del 12 maggio 2009)
+(del 23 febbraio 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la Legge sui cani del 19 febbraio 2008 e il Regolamento sui cani dell’11 febbraio 2009,
 d e c r e t a :
 Generalità
 Art. 1
-Il presente decreto stabilisce le tasse emesse nei confronti dei proprietari di cani in
-base alla Legge sui cani del 19 febbraio 2008 e al Regolamento dell’11 febbraio 2009.
+Il presente decreto stabilisce le tasse emesse nei confronti dei proprietari di cani in base alla
+Legge sui cani del 19 febbraio 2008 e al Regolamento dell’11 febbraio 2009.
 Tariffe
 Art. 2
-Per le tasse e le spese per le perizie ordinate dall’Uﬃcio del veterinario cantonale
-valgono le seguenti tariffe:
+Per le tasse e le spese per le perizie ordinate dall’Uﬃcio del veterinario cantonale valgono le
+seguenti tariffe:
 Tasse e spese
 Importo fr.
-tassa annuale (art. 4 cpv. 1, Legge cani)
-50.-tassa di autorizzazione per i cani della lista 250.-di cui all’art. 11 del Regolamento sui cani
-tassa per perizie (art. 17, Legge cani)
+Tassa annuale (art. 4, cpv. 1, Legge cani)
+comprensiva del costo della medaglietta (art. 2, cpv. 2 Legge cani)
+50.-Tassa di autorizzazione per i cani della lista di cui all’art. 11
+del Regolamento sui cani
+250.-Tassa per perizie (art. 17, Legge cani)
 spese effettive
-Entrata in vigore
+Esoneri
 Art. 3
-Il presente decreto è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra in vigore retroattivamente il 1° aprile 2009.
-Pubblicato nel BU 2009, 210.
+Sono esonerati dal pagamento della tassa annuale sui cani:
+a) i detentori di cani deceduti entro il 31 marzo;
+b) i detentori entrati in possesso di un cane dopo il 1° ottobre.
+Rimborsi
+Art. 4
+Possono chiedere il rimborso della tassa già versata, i detentori di cani indicati all’art. 3 lett. a)
+inviando richiesta scritta e documentata all’Uﬃcio del veterinario cantonale entro il 31 dicembre dell’anno in
+questione.
+Norme abrogate
+Art. 5
+Il Decreto esecutivo concernente le tasse sui cani del 12 maggio 2009 è abrogato.
+Entrata in vigore
+Art. 6
+Il presente decreto è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in
+vigore retroattivamente il 1° gennaio 2010.
+
+Pubblicato nel BU 2010, 81.
