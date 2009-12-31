@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2009)
+du 10 novembre 1993 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -37,7 +37,7 @@ Service militaire et service de protection civile
 
 l’art. 1a, al. 1, let. a, de la loi, quiconque accomplit ses obligations de servir conformément à la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire4
 et à l’ordonnance du 19 novembre 2003 concernant les obligations militaires5.6
-2 ...7
+2 …7
 3 Est réputé accomplissant un service de protection civile obligatoire ou volontaire,
 
 au sens de l’art. 1a, al. 1, let. a, de la loi, quiconque accomplit ses obligations de
@@ -132,8 +132,7 @@ les candidats instructeurs;
 
 g.
 
-les employés de la Confédération nommés simultanément en qualité
-d’instructeur.
+les employés de la Confédération nommés simultanément en qualité d’instructeur.
 
 3 Est également réputé être au service de la Confédération selon l’art. 1a, al. 1, let. b,
 ch. 1, de la loi, quiconque participe en tant que cadre aux écoles et cours de l’armée
@@ -420,7 +419,8 @@ Assurance militaire
 6 L’obligation de verser la partie des primes afférente au risque de maladie est sus-
 
 pendue lorsque l’assuré à titre professionnel accomplit un service ou exerce une
-activité de plus de 60 jours consécutifs, pour lesquels il aurait été couvert par l’assurance militaire sans devoir payer de primes.32
+activité de plus de 60 jours consécutifs, pour lesquels il aurait été couvert par
+l’assurance militaire sans devoir payer de primes.32
 Art. 8a33
 
 Assurance de base facultative pour retraités
@@ -446,8 +446,8 @@ Suspension de l’assurance
 
 La suspension de l’assurance selon l’art. 3, al. 2, de la loi est limitée aux accidents
 professionnels assurés à titre obligatoire en vertu de la loi fédérale du 20 mars 1981
-sur l’assurance-accidents34 (LAA). L’assurance militaire couvre les trajets de l’aller
-et du retour effectués lorsque l’assuré se rend à son travail.
+sur l’assurance-accidents34. L’assurance militaire couvre les trajets de l’aller et du
+retour effectués lorsque l’assuré se rend à son travail.
 
 Section 2
 
@@ -492,7 +492,7 @@ médicaux effectués à la demande d’organes des commissions de visites sanita
 4 Aussi longtemps qu’un militaire, une personne servant dans la protection civile ou
 
 une personne accomplissant du service civil a droit à une solde, à un argent de poche
-ou à une allocation, en vertu de la loi du 25 septembre 195237 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, son droit à l’indemnité journalière de l’assurance militaire est supprimé.38 L’allocation dont l’assuré se trouve privé selon la loi
+ou à une allocation, en vertu de la loi du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile37, son droit à l’indemnité journalière de l’assurance militaire est supprimé.38 L’allocation dont l’assuré se trouve privé selon la loi
 fédérale sur le régime des allocations pour perte de gain, en raison d’un licenciement
 anticipé du service, ne lui est pas remboursée.
 Art. 11
@@ -521,7 +521,8 @@ l’assurance-accidents obligatoire servant à l’examen des mesures médicales
 
 Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
 (RS 824.01).
-RS 834.1
+RS 834.1. Actuellement "loi fédérale sur les allocations pour perte de gain en cas de
+service et de maternité".
 Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
 (RS 824.01).
 
@@ -600,8 +601,8 @@ de l’indemnité journalière ou de la rente d’invalidité
 
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
-compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon l’art.
-40, al. 3, de la loi, s’élève à 141 672 francs .45
+compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon
+l’art. 40, al. 3, de la loi, s’élève à 141 672 francs .45
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -682,24 +683,24 @@ l’assurance-invalidité, au régime des APG et à l’assurance-chômage.47
 
 l’assurance militaire verse les cotisations patronales et salariales à la Caisse fédérale
 de compensation et procède au décompte avec cette dernière.48
-3 Les
+3 Les art. 6quater et 34d du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
 
-dispositions des art. 6quater et 8bis du règlement du 31 octobre 1947 sur
-l’assurance-vieillesse et survivants (RAVS)49 concernant les cotisations dues par les
-assurés actifs après l’âge de 65 ans ou par les assurées actives après l’âge de 64 ans
-ainsi que les rémunérations de minime importance provenant d’une activité accessoire ne sont pas applicables.50
-
+survivants (RAVS)49 sur les cotisations dues par les assurés actifs après l’âge de
+64 ans ou après l’âge de 65 ans et sur le salaire de minime importance ne sont pas
+applicables.50
 Art. 20
 
 Cotisations aux assurances sociales pour les personnes
 de condition indépendante et pour les personnes n’exerçant
 aucune activité lucrative
 
-1 L’assurance militaire déduit de l’indemnité journalière qu’elle verse à une per-
+1 L’assurance militaire déduit de l’indemnité journalière qu’elle verse à une person-
 
-sonne de condition indépendante ou à une personne n’exerçant aucune activité lucrative, les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et
-au régime des APG au taux applicable aux salariés. L’assurance militaire les verse à
-la Caisse fédérale de compensation et procède au décompte avec cette dernière.51
+ne de condition indépendante ou à une personne n’exerçant aucune activité lucrative,
+les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et au
+régime des APG au taux applicable aux salariés. L’assurance militaire les verse à la
+Caisse fédérale de compensation et procède au décompte avec cette dernière.51
+
 47
 48
 49
@@ -713,8 +714,8 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 16 nov. 2005, en vigueur
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5645).
 RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
-(RO 2005 2885).
+Nouvelle teneur selon le ch. I de l'O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5189).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5645).
 
@@ -983,7 +984,7 @@ Ordonnance
 5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
 
 l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
-6 ...63
+6 …63
 
 Art. 3264
 
@@ -1145,8 +1146,8 @@ Gestion de l’assurance militaire77
 Art. 35a78
 1 La Caisse nationale suisse d’assurance en cas d’accidents (CNA) gère l’assurance
 
-militaire en temps qu’assurance sociale à part entière selon la convention passée
-entre elle et la Confédération.
+militaire en tant qu’assurance sociale à part entière selon la convention passée entre
+elle et la Confédération.
 2 Dans le cadre de cette convention, la CNA règle l’organisation et le statut du
 
 personnel.
@@ -1191,7 +1192,7 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 196482 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196883 mettant les civils au bénéfice de l’assurance militaire sont abrogés.
+L’ordonnance du 20 mars 1964 sur l’assurance militaire82 et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire83 sont abrogés.
 Art. 3784
 Art. 3885
 Art. 39

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2009)
+vom 10. November 1993 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -30,14 +30,15 @@ Art. 1
 
 Militär- und Zivilschutzdienst
 
-1 Im obligatorischen oder freiwilligen Militärdienst im Sinne von Artikel 1a Ab-
+1 Im
 
-satz 1 Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz
-vom 3. Februar 19954 und nach der Verordnung vom 19. November 20035 über die
-Militärdienstpflicht erfüllt.6
+obligatorischen oder freiwilligen Militärdienst im Sinne von Artikel 1a
+Absatz 1 Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz vom 3. Februar 1995 (MG)4 und nach der Verordnung vom 19. November
+20035 über die Militärdienstpflicht erfüllt.6
 2 …7
 3 Im obligatorischen oder freiwilligen Zivilschutzdienst im Sinne von Artikel 1a
-Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 20028 und nach der Zivilschutzverordnung vom 5. Dezember 20039 die Schutzdienstpflicht erfüllt.10
+Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 20028 und nach der Zivilschutzverordnung vom
+5. Dezember 20039 die Schutzdienstpflicht erfüllt.10
 4 Nicht als Militärdienst oder Zivilschutzdienst gelten namentlich die Erfüllung der
 
 ausserdienstlichen Pflichten zur Instandhaltung der Bekleidung, der persönlichen
@@ -85,7 +86,7 @@ des Zivilschutzes und übriges Lehrpersonal der Armee
 Buchstabe b Ziffer 1 des Gesetzes gelten:
 a.
 
-die Berufsoffiziere und Berufsunteroffiziere nach Artikel 47 des Militärgesetzes vom 3. Februar 199512;
+die Berufsoffiziere und Berufsunteroffiziere nach Artikel 47 MG12;
 
 b.
 
@@ -129,8 +130,8 @@ die Bundesangestellten, die gleichzeitig als Instruktoren gewählt sind.
 
 3 Im Bundesdienst nach Artikel 1a Absatz 1 Buchstabe b Ziffer 1 des Gesetzes steht
 
-auch, wer in Kaderfunktion an Schulen und Kursen der Armee teilnimmt oder andere Tätigkeiten für die Armee verrichtet und dafür in einem öffentlich-rechtlichen
-Dienstverhältnis zum Bund steht (Zeitsoldat).
+auch, wer in Kaderfunktion an Schulen und Kursen der Armee teilnimmt oder
+andere Tätigkeiten für die Armee verrichtet und dafür in einem öffentlich-rechtlichen Dienstverhältnis zum Bund steht (Zeitsoldat).
 Art. 313
 
 Vordienstliche Ausbildung
@@ -162,6 +163,9 @@ d.
 
 Funkaufklärerkursen (Morsekurse);
 
+e.
+
+Militärmusikkursen (Militärtambour, -trompeter und -schlagzeuger);
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 SR 510.10
@@ -171,10 +175,6 @@ Ausbildung, in Kraft seit 1. Jan. 2004 (SR 512.15).
 833.11
 
 Verordnung
-
-e.
-
-Militärmusikkursen (Militärtambour, -trompeter und -schlagzeuger);
 
 f.
 
@@ -199,8 +199,7 @@ Ausserdienstliche Schiessübungen
 1 Als Teilnehmer an ausserdienstlichen Schiessübungen im Sinne von Artikel 1a
 
 Absatz 1 Buchstabe g Ziffer 2 des Gesetzes gilt, wer als Schiesspflichtiger oder
-als Schiessberechtigter nach der Verordnung vom 5. Dezember 200315 über das
-Schiesswesen ausser Dienst zugelassen ist an:
+als Schiessberechtigter nach der Schiessverordnung vom 5. Dezember 200315 zugelassen ist an:
 a.
 
 Bundesübungen und Vorübungen dazu;
@@ -276,7 +275,8 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 Militärversicherung
 
 2 Bei internationalen militärischen oder militärsportlichen Anlässen gelten nur die
-Mitglieder der Schweizerdelegation als Teilnehmer im Sinne von Artikel 1a Absatz 1 Buchstabe g Ziffer 3 des Gesetzes.17
+Mitglieder der Schweizerdelegation als Teilnehmer im Sinne von Artikel 1a
+Absatz 1 Buchstabe g Ziffer 3 des Gesetzes.17
 
 Art. 6
 
@@ -398,10 +398,16 @@ Freiwillige Grundversicherung Pensionierter
 1 Als Pensionierter im Sinne von Artikel 2 Absatz 2 des Gesetzes gilt der beruflich
 
 Versicherte, der ordentlicherweise oder vorzeitig pensioniert wird.
-2 Der Beitritt zur freiwilligen Grundversicherung muss durch eine schriftliche An-
+2 Der
 
-meldung im letzten Dienstjahr, spätestens aber innert zweier Monate nach der Pensionierung erklärt werden. Die Aufnahme erfolgt ohne jeden Vorbehalt auf den Zeitpunkt der Pensionierung.
-3 Die jährliche Prämie der Versicherten beträgt 2,3 % des Höchstbetrages des versicherten Jahresverdienstes nach Artikel 15. Sie wird direkt von der Altersrente der
+Beitritt zur freiwilligen Grundversicherung muss durch eine schriftliche
+Anmeldung im letzten Dienstjahr, spätestens aber innert zweier Monate nach der
+Pensionierung erklärt werden. Die Aufnahme erfolgt ohne jeden Vorbehalt auf den
+Zeitpunkt der Pensionierung.
+
+3 Die jährliche Prämie der Versicherten beträgt 2,3 % des Höchstbetrages des versi-
+
+cherten Jahresverdienstes nach Artikel 15. Sie wird direkt von der Altersrente der
 
 27
 28
@@ -438,9 +444,9 @@ Art. 9
 Ruhen der Versicherung
 
 Der Versicherungsunterbruch nach Artikel 3 Absatz 2 des Gesetzes beschränkt sich
-auf Berufsunfälle, die nach dem Unfallversicherungsgesetz vom 20. März 198134
-obligatorisch versichert sind. Für den Hin- und Rückweg zur Arbeit bleibt der
-Schutz der Militärversicherung bestehen.
+auf Berufsunfälle, die nach dem Bundesgesetz vom 20. März 198134 über die
+Unfallversicherung obligatorisch versichert sind. Für den Hin- und Rückweg zur
+Arbeit bleibt der Schutz der Militärversicherung bestehen.
 
 2. Abschnitt: Versicherungsleistungen
 Art. 10
@@ -452,11 +458,10 @@ des Zivildienstes und der Erwerbsersatzordnung35
 1 Während des Militärdienstes geht der Behandlungsanspruch gegenüber dem Trup-
 
 penarztdienst dem Behandlungsanspruch gegenüber der Militärversicherung vor.
-2 Der
+2 Der Aufwand für Heilbehandlungen durch zivile Medizinalpersonen und Anstal-
 
-Aufwand für Heilbehandlungen durch zivile Medizinalpersonen und Anstalten, welche durch den Truppenarztdienst, den verantwortlichen Arzt des Zivilschutzes oder die zuständige Stelle des Zivildienstes veranlasst oder die in Notfällen
-vom Versicherten direkt in Anspruch genommen werden, wird von der Militärversicherung vergütet.36
-
+ten, welche durch den Truppenarztdienst, den verantwortlichen Arzt des Zivilschutzes oder die zuständige Stelle des Zivildienstes veranlasst oder die in Notfällen vom
+Versicherten direkt in Anspruch genommen werden, wird von der Militärversicherung vergütet.36
 3 Der Aufwand für Abklärungsuntersuchungen sowie für prophylaktische Massnah-
 
 men während des Dienstes oder für medizinische Abklärungen zuhanden von Organen der sanitarischen Untersuchungskommissionen wird von der Militärversicherung vergütet.
@@ -653,8 +658,9 @@ Erwerbsersatzordnung und die Arbeitslosenversicherung.47
 2 Wird das Taggeld ausnahmsweise einem Versicherten direkt ausbezahlt, entrichtet
 
 die Militärversicherung die Arbeitgeber- und Arbeitnehmerbeiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.48
-3 Die Bestimmungen der Artikel 6quater und 8bis der Verordnung vom 31. Oktober
-194749 über die Alters- und Hinterlassenenversicherung (AHVV) betreffend Beiträ-
+3 Die Artikel 6quater und 34d der Verordnung vom 31. Oktober 194749 über die
+
+Alters- und Hinterlassenenversicherung (AHVV) über die Beiträge der erwerbstäti-
 
 47
 48
@@ -672,8 +678,7 @@ SR 831.101
 
 Militärversicherung
 
-ge der erwerbstätigen Versicherten nach dem 65. beziehungsweise 64. Altersjahr
-und betreffend geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.50
+gen Versicherten nach dem 64. beziehungsweise 65. Altersjahr und über den geringfügigen Lohn sind nicht anwendbar.50
 Art. 20
 
 Beiträge an Sozialversicherungen bei Selbständigerwerbenden
@@ -695,9 +700,10 @@ Art. 21
 Abzüge bei Unterkunft und Verpflegung auf Kosten der
 Militärversicherung
 
-1 Der Abzug bei vorübergehender Unterbringung in einer Heilanstalt, in einer Ab-
+1 Der
 
-klärungsstelle oder Eingliederungsstätte beträgt pro Aufenthaltstag (ohne Eintrittsund Austrittstag):
+Abzug bei vorübergehender Unterbringung in einer Heilanstalt, in einer
+Abklärungsstelle oder Eingliederungsstätte beträgt pro Aufenthaltstag (ohne Eintritts- und Austrittstag):
 a.
 
 20 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
@@ -730,8 +736,8 @@ b.
 30 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
 aber 30 Franken bei Verheirateten und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
 
-Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
+Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5189).
 Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5645).
 SR 831.101
@@ -828,9 +834,9 @@ Jahresrentenansatz und Rentenbetreffnis
 
 Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz
 des Integritätsschadens und dem Prozentsatz der Bundeshaftung.
-2 Die Anpassung des Jahresrentenansatzes nach Artikel 49 Absatz 4 des Gesetzes er-
+2 Die Anpassung des Jahresrentenansatzes nach Artikel 49 Absatz 4 des Gesetzes
 
-folgt jeweils auf den gleichen Zeitpunkt wie die Rentenanpassung nach Artikel 43
+erfolgt jeweils auf den gleichen Zeitpunkt wie die Rentenanpassung nach Artikel 43
 des Gesetzes.
 Art. 27
 
@@ -1016,9 +1022,11 @@ c.
 der Versicherungsfall muss für den Gesuchsteller von erheblicher Tragweite
 sein und schwierige rechtliche oder tatsächliche Fragen betreffen.
 
-1bis Wenn die Militärversicherung einen Vorbescheid nach Artikel 32a erlässt, be-
+1bis Wenn
 
-steht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.70
+die Militärversicherung einen Vorbescheid nach Artikel 32a erlässt,
+besteht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.70
+
 2 Die Militärversicherung entscheidet über Gesuche um unentgeltlichen Rechtsbei-
 
 stand durch Zwischenverfügung.
@@ -1093,9 +1101,11 @@ Art. 35a78
 
 Aufgaben
 
-1 Die Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversiche-
+1 Die
 
-rung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund geschlossenen Vereinbarung.
+Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversicherung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund
+geschlossenen Vereinbarung.
+
 2 Im Rahmen der Vereinbarung bestimmt die SUVA die Organisation und die Stel-
 
 lung des Personals.
@@ -1128,9 +1138,8 @@ Verordnung
 
 3 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
 
-nen, für die der Bund nach dem Militärgesetz vom 3. Februar 199579 haftet, klärt die
-Militärversicherung für das Schadenzentrum des Eidgenössischen Departements für
-Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
+nen, für die der Bund nach dem MG79 haftet, klärt die Militärversicherung für das
+Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
 Art. 35b80
 
 6. Abschnitt:81 Schlussbestimmungen
