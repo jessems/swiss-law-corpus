@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les marchés publics
 
 172.056.1
 
-du 16 décembre 1994 (Etat le 1er janvier 2009)
+du 16 décembre 1994 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -94,7 +94,8 @@ Règlements pour l'administration
 
 sont soumis à la loi que pour les marchés qu’ils passent dans le cadre de
 l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes;
-e.5 l’Inspection fédérale de la sécurité nucléaire.
+e.5 l’Inspection fédérale de la sécurité nucléaire;
+f. 6 le Musée national suisse.
 2 Le Conseil fédéral désigne les organisations de droit public ou de droit privé opé-
 
 rant en Suisse dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications qui, ce faisant, tombent également sous le coup de cette loi selon
@@ -137,6 +138,7 @@ e.
 sente loi:
 
 5
+6
 
 2
 
@@ -156,6 +158,8 @@ lorsqu’il porte atteinte aux droits de la propriété intellectuelle.
 
 Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2009
 (RS 732.2).
+Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
+en vigueur depuis le 1er janv. 2010 (RS 432.30; RO 2009 6427).
 
 Marchés publics - LF
 
@@ -207,11 +211,11 @@ Ampleur du marché
 
 1 La présente loi n’est applicable que si la valeur estimée du marché public à adjuger
 
-atteint le seuil ci-après sans la taxe sur la valeur ajoutée:6
-
-6
+atteint le seuil ci-après sans la taxe sur la valeur ajoutée:7
 
 7
+
+8
 
 a.
 
@@ -223,18 +227,18 @@ b.
 
 c.
 
-10,07 millions de francs pour les ouvrages;
+9,575 millions de francs pour les ouvrages;
 
-d.7
+d.8
 
 806 000 francs pour les fournitures et les services qui se rapportent à un
 adjudicateur désigné à l’art. 2, al. 2, et pour les marchés que les services des
 automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes.
 
-Pour l’année 2009, ces valeurs seuils se montent à 248 950 fr. pour les fournitures,
-à 248 950 fr. pour les services, à 9,575 millions pour les ouvrages et à 766 000 fr. pour les
-fournitures, les services et les marchés visés à la let. d (art. 1 de l’O du DFE
-du 27 nov. 2008– RS 172.056.12).
+Pour le premier semestre de l’année 2010, ces valeurs seuils se montent à 248 950 fr. pour
+les fournitures, à 248 950 fr. pour les services, à 9,575 millions pour les ouvrages et à
+766 000 fr. pour les fournitures, les services et les marchés visés à la let. d (art. 1 de l’O
+du DFE du 11 déc. 2009 – RS 172.056.12).
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
 la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
@@ -246,7 +250,7 @@ Règlements pour l'administration
 
 2 Après entente avec le Département fédéral des finances (DFF), le Département
 
-fédéral de l’économie8 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
+fédéral de l’économie9 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
 Art. 7
 
 Valeur du marché
@@ -290,7 +294,7 @@ Principes
 principes ci-après doivent être observés lors de la passation de marchés
 publics:
 
-8
+9
 
 4
 
@@ -463,7 +467,7 @@ Marchés publics - LF
 172.056.1
 
 également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
-contrôle prévus à l’art. 10.9
+contrôle prévus à l’art. 10.10
 Art. 19
 
 Prescriptions de forme
@@ -509,7 +513,7 @@ ments concernant l’appel d’offres.
 3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
 
 selon le critère du prix le plus bas.
-Art. 2210
+Art. 2211
 
 Conclusion du contrat
 
@@ -520,8 +524,8 @@ sens de l’art. 28, al. 2.
 2 Si une procédure de recours est en suspens, l’adjudicateur informe immédiatement
 
 le tribunal de la conclusion du contrat.
-9
 10
+11
 
 Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
@@ -600,6 +604,10 @@ Statistique
 L’adjudicateur établit chaque année une statistique sur les marchés qu’il passe en
 vertu de l’Accord GATT et la transmet au service fédéral compétent.
 
+8
+
+Marchés publics - LF
+
 Section 5
 
 Procédure et voies de droit
@@ -608,20 +616,16 @@ Art. 26
 
 Droit applicable
 
+172.056.1
+
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale, à moins que la présente loi n’en dispose autrement.
-8
-
-Marchés publics - LF
-
-172.056.1
-
 2 Les art. 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative11 ne sont pas applicables à la procédure de décision selon
+procédure administrative12 ne sont pas applicables à la procédure de décision selon
 la section 4.
-Art. 2712
+Art. 2713
 
 Recours
 
@@ -635,7 +639,7 @@ Art. 28
 Effet suspensif
 
 1 Le recours n’a pas effet suspensif.
-2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.13
+2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.14
 
 Art. 29
 
@@ -669,20 +673,7 @@ Délai de recours
 
 Les recours doivent être déposés dans les vingt jours à compter de la notification de
 la décision.
-Art. 31
 
-Motifs de recours
-
-Le grief de l’inopportunité ne peut être invoqué dans la procédure de recours.
-Art. 3214
-
-Décision sur recours
-
-1 Le Tribunal administratif fédéral statue ou renvoie l’affaire à l’adjudicateur avec
-
-des instructions impératives.
-
-11
 12
 13
 14
@@ -692,20 +683,29 @@ Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le T
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 9
 
 172.056.1
+Art. 31
 
 Règlements pour l'administration
 
+Motifs de recours
+
+Le grief de l’inopportunité ne peut être invoqué dans la procédure de recours.
+Art. 3215
+
+Décision sur recours
+
+1 Le Tribunal administratif fédéral statue ou renvoie l’affaire à l’adjudicateur avec
+
+des instructions impératives.
 2 Si le recours s’avère fondé et qu’un contrat a déjà été conclu avec le soumission-
 
 naire, le tribunal se limite à constater dans quelle mesure la décision attaquée viole
 le droit fédéral.
-Art. 3315
+Art. 3316
 
 Révision
 
@@ -721,7 +721,7 @@ répondent du dommage qu’ils ont causé en prenant une décision dont la non-c
 2 La responsabilité selon l’al. 1 se limite aux dépenses nécessaires engagées par le
 
 soumissionnaire en relation avec les procédures d’adjudication et de recours.
-3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité16 est applicable.
+3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité17 est applicable.
 
 Art. 35
 
@@ -732,7 +732,7 @@ Demande de dommages-intérêts et délais
 dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
 2 Un recours peut être déposé auprès du Tribunal administratif fédéral contre la
 
-décision de cet organe.17
+décision de cet organe.18
 3 La demande de dommages-intérêts doit être présentée au plus tard dans les douze
 
 mois qui suivent la constatation de la non-conformité au droit lors de la procédure
@@ -741,9 +741,12 @@ prévue à l’art. 32, al. 2, ou 33.
 15
 16
 17
+18
 
 10
 
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 170.32
@@ -762,7 +765,7 @@ Modification du droit en vigueur
 
 172.056.1
 
-La loi fédérale d’organisation judiciaire du 16 décembre 194318 est modifiée
+La loi fédérale d’organisation judiciaire du 16 décembre 194319 est modifiée
 comme suit:
 Art. 100, let. X
 …
@@ -782,11 +785,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199619
-
-18
+Date de l’entrée en vigueur: 1er janvier 199620
 
 19
+
+20
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,

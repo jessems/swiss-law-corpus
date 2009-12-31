@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 1° gennaio 2009)
+del 16 dicembre 1994 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -79,7 +79,11 @@ d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non ese
 servizi automobilistici della Posta svizzera sottostanno alla presente legge
 solo per commesse da essi appaltate per esercitare in Svizzera la loro attività
 nel settore del trasporto passeggeri;
-e.5 l’Ispettorato federale della sicurezza nucleare.
+e.5 l’Ispettorato federale della sicurezza nucleare;
+f.6
+
+il Museo nazionale svizzero.
+
 2 Il Consiglio federale designa le organizzazioni di diritto pubblico e privato che
 
 esercitano in Svizzera attività nei settori dell’erogazione dell’acqua e dell’energia,
@@ -124,15 +128,26 @@ dell’esercito.
 2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
 
 sizioni della presente legge se:
+a.
 
 4
 5
+6
 
 2
 
-a.
-
 sono minacciati i buoni costumi, l’ordine pubblico e la sicurezza;
+
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.2).
+Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, in vigore dal
+1° gen. 2010 (RS 432.30; RU 2009 6427).
+
+172.056.1
+
+Acquisti pubblici
 
 b.
 
@@ -142,15 +157,6 @@ dei vegetali; o
 c.
 
 sono lesi preesistenti diritti di protezione in materia di proprietà intellettuale.
-
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.2).
-
-172.056.1
-
-Acquisti pubblici
 
 Art. 4
 
@@ -200,9 +206,7 @@ Entità della commessa
 1 La presente legge si applica unicamente se il valore stimato della commessa pub-
 
 blica da appaltare raggiunge il seguente valore soglia, esclusa l’imposta sul valore
-aggiunto:6
-
-6
+aggiunto:7
 
 7
 
@@ -214,32 +218,28 @@ b.
 
 263 000 franchi per prestazioni di servizi;
 
-c.
-
-10,07 milioni di franchi per opere edili;
-
-d.7
-
-806i000 franchi per forniture e servizi su incarico di un committente giusta
-l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
-Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.
-
-Per l’anno 2009 questi valori soglia ammontano rispettivamente a 248 950 franchi per
-forniture, a 248 950 franchi per prestazioni di servizi, a 9,575 milioni di franchi per opere
-edili e a 766 000 franchi per forniture e servizi su incarico di un committente giusta l’art.
-2 cpv. 2 (art. 1 dell’O del DFE del 27 nov. 2008; RS 172.056.12).
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Per il primo semestre del 2010 questi valori soglia ammontano rispettivamente a 248 950
+franchi per forniture; 248 950 franchi per prestazioni di servizi; 9,575 milioni di franchi
+per opere edili e 766 000 franchi per forniture e servizi su incarico di un committente
+giusta la lett. d o per commesse che i servizi automobilistici della Posta Svizzera
+appaltano in esecuzione della loro attività di trasporto passeggeri in Svizzera (art. 1 dell’O
+del DFE dell'11 dic. 2009; RS 172.056.12).
 
 3
 
 172.056.1
+c.
 
 Regolamenti per l'amministrazione
 
+10,07 milioni di franchi per opere edili;
+
+d.8 806i000 franchi per forniture e servizi su incarico di un committente giusta
+l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
+Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.
 2 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
 
-dell’economia (DFE)8 adegua periodicamente i valori soglia ai dati dell’Accordo
+dell’economia (DFE)9 adegua periodicamente i valori soglia ai dati dell’Accordo
 GATT.
 Art. 7
 
@@ -257,8 +257,7 @@ loro, o suddivide una commessa di forniture o di servizi in diverse commesse sin
 
 a.
 
-al valore effettivo delle commesse periodiche aggiudicate nel corso degli
-ultimi dodici mesi; o
+al valore effettivo delle commesse periodiche aggiudicate nel corso degli ultimi dodici mesi; o
 
 b.
 
@@ -277,15 +276,23 @@ Principi procedurali
 1 Nell’aggiudicazione di commesse pubbliche devono essere osservati i seguenti
 
 principi:
+a.
 
 8
+9
 
 4
 
-a.
-
 il committente assicura in tutte le fasi della procedura la parità di trattamento
 tra gli offerenti svizzeri ed esteri;
+
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+172.056.1
+
+Acquisti pubblici
 
 b.
 
@@ -302,12 +309,6 @@ d.
 il committente tutela la natura confidenziale di tutti i dati comunicatigli
 dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo
 l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-172.056.1
-
-Acquisti pubblici
 
 2 Il committente ha il diritto di controllare o far controllare il rispetto delle disposi-
 
@@ -327,7 +328,7 @@ Art. 10
 
 Sistema di verifica
 
-1 Il committente9 può disporre un sistema di verifica dell’idoneità al quale saranno
+1 Il committente10 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
@@ -341,6 +342,9 @@ Esclusione o revoca dell’aggiudicazione
 
 Il committente può revocare l’aggiudicazione o escludere determinati offerenti dalla
 procedura nonché stralciarli dall’elenco di cui all’articolo 10, in particolare qualora:
+
+10
+
 a.
 
 non adempiano più i criteri d’idoneità previsti dall’articolo 9;
@@ -364,8 +368,15 @@ abbiano pattuito comportamenti tali da impedire un’effettiva libera concorrenz
 f.
 
 penda nei loro confronti una procedura di fallimento.
+Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
+RU 1974 1051].
 
+5
+
+172.056.1
 Art. 12
+
+Regolamenti per l'amministrazione
 
 Specificazioni tecniche
 
@@ -375,17 +386,6 @@ del bando, dell’aggiudicazione e del contratto.
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
 
 nazionali che traspongono norme internazionali.
-
-9
-
-Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
-RU 1974 1051].
-
-5
-
-172.056.1
-
-Regolamenti per l'amministrazione
 
 Sezione 4: Procedura di aggiudicazione
 Art. 13
@@ -431,6 +431,13 @@ Termini
 Il Consiglio federale fissa i termini che devono essere osservati secondo l’Accordo
 GATT nella procedura di aggiudicazione e nella pubblicazione della decisione di
 appalto.
+
+6
+
+172.056.1
+
+Acquisti pubblici
+
 Art. 18
 
 Bando
@@ -442,15 +449,8 @@ tiva deve essere messa a pubblico concorso singolarmente.
 
 svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
 trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
-
-6
-
-172.056.1
-
-Acquisti pubblici
-
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
-queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.10
+queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.11
 Art. 19
 
 Requisiti formali
@@ -494,7 +494,18 @@ ordine d’importanza.
 3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
-Art. 2211
+
+11
+
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+
+7
+
+172.056.1
+Art. 2212
+
+Regolamenti per l'amministrazione
 
 Conclusione del contratto
 
@@ -506,20 +517,7 @@ sospensivo giusta l’articolo 28 capoverso 2.
 
 committente comunica senza indugio la conclusione del contratto al Tribunale
 amministrativo federale.
-10
-11
-
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-7
-
-172.056.1
 Art. 23
-
-Regolamenti per l'amministrazione
 
 Notificazione di decisioni
 
@@ -557,8 +555,7 @@ fossero contrarie al diritto federale o lesive di interessi pubblici;
 
 b.
 
-fossero lesi interessi economici legittimi degli offerenti o la concorrenza
-leale tra gli stessi.
+fossero lesi interessi economici legittimi degli offerenti o la concorrenza leale tra gli stessi.
 
 Art. 24
 
@@ -580,6 +577,16 @@ Statistica
 
 Il committente elabora annualmente una statistica sui suoi acquisti conformemente
 all’Accordo GATT e la trasmette al servizio federale competente.
+12
+
+8
+
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.056.1
+
+Acquisti pubblici
 
 Sezione 5: Procedura e rimedi giuridici
 Art. 26
@@ -589,18 +596,11 @@ Diritto applicabile
 1 La procedura è retta dalle disposizioni generali in materia di procedura ammini-
 
 strativa federale, sempre che la presente legge non disponga altrimenti.
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196813
 
-8
-
-172.056.1
-
-Acquisti pubblici
-
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196812
 sulla procedura amministrativa non si applicano alla procedura decisionale prevista
 nella sezione 4.
-
-Art. 2713
+Art. 2714
 
 Ricorso
 
@@ -617,7 +617,7 @@ Effetto sospensivo
 1 Il ricorso non ha effetto sospensivo.
 2 Il Tribunale amministrativo federale può accordare, su richiesta, l’effetto sospen-
 
-sivo.14
+sivo.15
 Art. 29
 
 Decisioni impugnabili
@@ -648,15 +648,10 @@ Art. 30
 Termine di ricorso
 
 I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
-Art. 31
 
-Motivi di ricorso
-
-Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
-
-12
 13
 14
+15
 
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -667,9 +662,14 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 9
 
 172.056.1
-Art. 3215
+Art. 31
 
 Regolamenti per l'amministrazione
+
+Motivi di ricorso
+
+Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
+Art. 3216
 
 Decisione su ricorso
 
@@ -680,7 +680,7 @@ pratica al committente con istruzioni vincolanti.
 
 il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
 impugnata violi il diritto federale.
-Art. 3316
+Art. 3317
 
 Revisione
 
@@ -697,7 +697,7 @@ o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale del 14 marzo 195817 sulla responsabi-
+3 Per il rimanente, si applica la legge federale del 14 marzo 195818 sulla responsabi-
 
 lità.
 Art. 35
@@ -707,22 +707,22 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.18
+2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.19
 
-15
 16
 17
 18
+19
 
 10
 
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 170.32
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.056.1
 
@@ -733,7 +733,7 @@ Art. 36
 
 Modificazione del diritto vigente
 
-La legge federale del 16 dicembre 194319 sull’organizzazione giudiziaria è
+La legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria è
 modificata come segue:
 Art. 100 lett. x
 …
@@ -752,17 +752,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199620
-
-19
+Data dell’entrata in vigore: 1° gennaio 199621
 
 20
+
+21
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+lett. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
 all. n. 3 4093 all. n. 4, 1996 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029

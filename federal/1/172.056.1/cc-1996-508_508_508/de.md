@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 1. Januar 2009)
+vom 16. Dezember 1994 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -84,7 +84,11 @@ Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GATT-Übereinkommen n
 unterstehen dem Gesetz zudem nur für Aufträge, die sie zur Durchführung
 ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports
 vergeben;
-e.5 das Eidgenössische Nuklearsicherheitsinspektorat.
+e.5 das Eidgenössische Nuklearsicherheitsinspektorat;
+f.6
+
+das Schweizerische Nationalmuseum.
+
 2 Der
 
 Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen
@@ -107,6 +111,7 @@ Ausnahmen
 
 4
 5
+6
 
 2
 
@@ -138,8 +143,10 @@ Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
 Eingefügt durch Art. 25 Ziff. 1 des BG vom 22. Juni 2007 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.2).
+Eingefügt durch Art. 27 des Museums- und Sammlungsgesetzes vom 12. Juni 2009, in
+Kraft seit 1. Jan. 2010 (SR 432.30; AS 2009 6427).
 
-Öffentliches Beschaffungswesen - BG
+Öffentliches Beschaffungswesen. BG
 
 172.056.1
 
@@ -207,15 +214,16 @@ Umfang des Auftrags
 
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
-öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:6
+öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:7
 a.
-6
+7
 
 263 000 Franken bei Lieferungen;
 
-Für das Jahr 2009 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Lieferungen und
-Dienstleistungen nach Art. 2 Abs. 2 (Art. 1 der V des EVD vom 27. Nov. 2008 –
-SR 172.056.12).
+Für das erste Semester des Jahres 2010 betragen die Schwellenwerte 248 950 Fr. bei
+Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr.
+bei Lieferungen und Dienstleistungen nach Bst. d (Art. 1 der V des EVD vom
+11. Dez. 2009 – SR 172.056.12).
 
 3
 
@@ -231,7 +239,7 @@ c.
 
 10,07 Millionen Franken bei Bauwerken;
 
-d.7
+d.8
 
 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
 Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
@@ -276,7 +284,7 @@ Verfahrensgrundsätze
 
 a.
 
-7
+8
 
 4
 
@@ -285,7 +293,7 @@ Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlun
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
 
-Öffentliches Beschaffungswesen - BG
+Öffentliches Beschaffungswesen. BG
 
 172.056.1
 
@@ -304,8 +312,8 @@ erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichhei
 
 d.
 
-Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der
-Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
+Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
+Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -428,7 +436,7 @@ Anbieter oder einer Anbieterin.
 
 6
 
-Öffentliches Beschaffungswesen - BG
+Öffentliches Beschaffungswesen. BG
 
 Art. 17
 
@@ -448,7 +456,7 @@ wird, muss einzeln ausgeschrieben werden.
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.8
+Prüfungssystems nach Artikel 10 ausschreiben.9
 
 Art. 19
 
@@ -492,7 +500,7 @@ Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Le
 
 ihrer Bedeutung aufzuführen.
 
-8
+9
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
@@ -506,7 +514,7 @@ Weisungen an die Verwaltung
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
-Art. 229
+Art. 2210
 
 Vertragsschluss
 
@@ -570,14 +578,14 @@ organ.
 
 Zusammenhang mit Bauvorhaben sind die Ausschreibung und der Zuschlag wenigstens in der Amtssprache des Standortes der Baute zu veröffentlichen, bei allen
 übrigen Lieferungen und Dienstleistungen in wenigstens zwei Amtssprachen.
-9
+10
 
 8
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-Öffentliches Beschaffungswesen - BG
+Öffentliches Beschaffungswesen. BG
 
 172.056.1
 
@@ -602,9 +610,9 @@ Anwendbares Recht
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
-24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196810 über das
+24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196811 über das
 Verwaltungsverfahren nicht anwendbar.
-Art. 2711
+Art. 2712
 
 Beschwerde
 
@@ -621,16 +629,16 @@ Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
-erteilen.12
+erteilen.13
 Art. 29
 
 Anfechtbare Verfügungen
 
 Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
 
-10
 11
 12
+13
 
 a.
 
@@ -677,7 +685,7 @@ Art. 31
 Beschwerdegründe
 
 Im Beschwerdeverfahren kann die Unangemessenheit nicht gerügt werden.
-Art. 3213
+Art. 3214
 
 Beschwerdeentscheid
 
@@ -687,7 +695,7 @@ verbindlichen Weisungen an die Auftraggeberin zurück.
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
-Art. 3314
+Art. 3315
 
 Revision
 
@@ -704,7 +712,7 @@ deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 fes
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
 
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195815 anwendbar.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
 
 Art. 35
 
@@ -714,9 +722,9 @@ Schadenersatzbegehren und Frist
 
 traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
 
-13
 14
 15
+16
 
 10
 
@@ -726,14 +734,14 @@ Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 170.32
 
-Öffentliches Beschaffungswesen - BG
+Öffentliches Beschaffungswesen. BG
 
 172.056.1
 
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
-zulässig.16
+zulässig.17
 
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
@@ -744,7 +752,7 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-Das Bundesrechtspflegegesetz vom 16. Dezember 194317 wird wie folgt geändert:
+Das Bundesrechtspflegegesetz vom 16. Dezember 194318 wird wie folgt geändert:
 Art. 100 Bst. x
 …
 Art. 37
@@ -762,12 +770,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199618
+Datum des Inkrafttretens: 1. Januar 199619
 
-16
 17
-
 18
+
+19
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
