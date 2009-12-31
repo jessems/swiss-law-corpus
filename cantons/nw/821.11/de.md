@@ -3,14 +3,15 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/180866/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/180868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
 
-821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Landwirtschaftsverordnung)
-vom 19. Februar 2002 1
+821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Kantonale
+Landwirtschaftsverordnung, kLwV) 27
+vom 19. Februar 2002 27
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a 5, 7, 13, 17, 18 und 30 des
 Einführungsgesetzes vom 24. Oktober 2001 zum Bundesgesetz über die Landwirtschaft (Kantonales
@@ -32,7 +33,7 @@ Hochstammbäume 21
 
 Grundsatz 21
 
-Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.-, sofern
+Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.– sofern
 mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.
 § 2
 
@@ -81,15 +82,17 @@ ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 
 § 5
 2.
+
+… 21
+Schutz von Fliessgewässern und Seen
+
 § 6
 
-... 21
-Schutz von Fliessgewässern und Seen
 Grundsatz
 
 1 Der Kanton fördert zum Schutz von Fliessgewässern und Seen die Bewirtschaftung von ungedüngten Pufferstreifen
-als besonders umwelt- und standortgerechte Bewirtschaftungsmethode mit Beiträgen.
 
+als besonders umwelt- und standortgerechte Bewirtschaftungsmethode mit Beiträgen.
 2 Von der Beitragsberechtigung ausgeschlossen sind Flächen:
 
 1.
@@ -104,9 +107,10 @@ auf Dauerweiden;
 3.
 
 ausserhalb der landwirtschaftlichen Nutzfläche.
-3 Als Fliessgewässer gelten oberirdische Gewässer mit ständiger Wasserführung gemäss Art. 4 des Bundesgesetzes
 
+3 Als Fliessgewässer gelten oberirdische Gewässer mit ständiger Wasserführung gemäss Art. 4 des Bundesgesetzes
 über den Schutz der Gewässer 5 .
+
 § 7
 
 Voraussetzungen
@@ -135,7 +139,7 @@ Voraussetzungen jeweils während eines Jahres zu erfüllen.
 
 Beitragshöhe
 
-Die jährlichen Beiträge betragen Fr. 2.- je Laufmeter Pufferstreifen.
+Die jährlichen Beiträge betragen Fr. 2.– je Laufmeter Pufferstreifen.
 § 9
 
 Kontrolle
@@ -145,56 +149,148 @@ auf einem Parzellenplan festzuhalten.
 2 Die Einhaltung der Bewirtschaftungsauflagen wird zusammen mit der Überprüfung des ökologischen
 Leistungsnachweises kontrolliert. Im Einzelfall können weitergehende Kontrollen durchgeführt werden.
 
-Förderung von Schleppschlauchverteilern 18
+Verminderung von Ammoniakverlusten 27
 
 2a.
 
-Grundsatz 18
+Grundsatz 27
 
 § 9a
 
-Der Kanton fördert mit Beiträgen die gemeinsame Anschaffung von Schleppschlauchverteilern zum verlust- und
-geruchsarmen Hofdüngereinsatz.
-§ 9b
+1 Der Kanton fördert im Rahmen des jährlichen Voranschlags und des Ressourcenprojekts Uri, Schwyz, Obwalden,
 
-Voraussetzungen 18
-
-Ein Beitrag wird ausgerichtet, wenn:
+Nidwalden und Zug (Ressourcenprojekt) 28 bis längstens 2015 die Verminderung der Amoniakverluste mit
+einzelbetrieblichen Beiträgen:
 1.
 
-der Schleppschlauchverteiler mindestens auf drei landwirtschaftlichen Betrieben im Kanton eingesetzt wird;
+beim Ausbringen des Hofdüngers mit Schleppschlauchverteilern; oder
 
 2.
 
-die gesamte landwirtschaftliche Nutzfläche der beteiligten Betriebe nach Abzug der ökologischen Ausgleichsflächen
-mindestens 40 ha beträgt;
+bei zusätzlichen baulichen Massnahmen bei Ställen und deren Einrichtungen.
+2 Die Förderung setzt eine finanzielle Leistung des Bundes voraus.
+
+§ 9b
+
+Voraussetzungen 27
+
+Beiträge werden ausgerichtet, wenn die gesuchstellende Person:
+1.
+
+nach Bundesrecht direktzahlungsberechtigt ist;
+
+2.
+
+sich verpflichtet, das Hofdüngermanagement durch organisatorische Massnahmen bei der Hofdüngerausbringung,
+im Stall und Laufhof entsprechend dem Beratungskonzept zum Ressourcenprojekt zu verbessern; und
 
 3.
 
-der Schleppschlauchverteiler gemeinsam angeschafft wird.
+sich verpflichtet, die Ammoniakverluste aus der Tierhaltung mit einem dafür anerkannten Berechnungsmodell auf
+seinem Betrieb abzuschätzen.
 
 § 9c
 
-Beitrag 18
+Förderung von Schleppschlauchverteilern 27
 
-1 Der Beitrag je Schleppschlauchverteiler beträgt Fr. 6000.-.
-2 Beiträge werden bei erstmaliger Anschaffung ausgerichtet. Ersatzanschaffungen werden nicht unterstützt.
-3 Für die Auszahlung des zugesicherten Beitrages muss dem Landwirtschaftsamt ein Zahlungsnachweis vorgelegt
-werden.
+1. Beiträge
+1 Der Beitrag für die mit Schleppschlauchverteilern begüllte landwirtschaftliche Nutzfläche beträgt Fr. 45.– je Hektare
+landwirtschaftliche Nutzfläche und Güllegabe.
+2 In der Talzone, voralpinen Hügelzone, Bergzone 1 und 2 werden höchstens vier Güllegaben je Jahr und in der
+Bergzone 3 und 4 höchstens zwei Güllegaben je Jahr für die gleiche Fläche unterstützt.
+3 Steillagen von mehr als 35 Prozent Hangneigung sind von der Beitragsberechtigung ausgeschlossen.
 
 § 9d
 
-Auflage und Kontrolle 18
+2. Kürzung und Verweigerung von Beiträgen 27
 
-1 Die Voraussetzungen gemäss § 9b müssen während mindestens fünf Jahren nach der Gewährung des Beitrages
-erfüllt werden.
-2 Die Kontrolle erfolgt zusammen mit der Überprüfung des ökologischen Leistungsnachweises.
+1 Die Beiträge werden gekürzt, wenn die gesuchstellende Person:
+
+1.
+
+vorsätzlich oder fahrlässig falsche oder ungenügende Angaben macht;
+
+2.
+
+Kontrollen erschwert;
+
+3.
+
+die notwendigen Meldungen nicht rechtzeitig erstattet; oder
+
+4.
+
+die Bedingungen und Auflagen dieser Ausführungsbestimmungen nicht einhält.
+2 Die Verweigerung und die Höhe der Kürzung richtet sich nach dem Sanktionsschema 29 zum Ressourcenprojekt
+
+28 .
 
 § 9e
 
-Rückerstattung von Beiträgen 18
+3. Nachweispflicht 27
 
-Werden die Auflagen nicht eingehalten, sind die ausbezahlten Beiträge ganz oder teilweise zurückzuerstatten.
+1 Die gesuchstellende Person hat jährlich bis zum 31. Oktober unaufgefordert den Nachweis zur Erfüllung der
+Anforderungen gemäss § 9b sowie der mit Schleppschlauch begüllten Fläche zu erbringen.
+2 Die Aufzeichnungen sind mindestens 6 Jahre aufzubewahren.
+
+§ 9f
+
+Förderung zusätzlicher Massnahmen 27
+1. Voraussetzungen
+
+1 Beiträge für zusätzliche bauliche Massnahmen im Stallbereich werden ausgerichtet, wenn diese wesentlich dazu
+beitragen, dass die Ammoniakverluste verringert werden.
+2 Die förderungswürdigen zusätzlichen Massnahmen legt das Amt für Landwirtschaft in Abstimmung mit den
+
+Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
+§ 9g
+
+2. Beiträge
+
+1 Beiträge werden im Umfang von höchstens 60 Prozent der anrechenbaren Kosten ausgerichtet.
+1 Beiträge unter Fr. 1‘000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
+ausgerichtet.
+
+§ 9h
+
+3. anrechenbare Kosten
+
+1 Als anrechenbare Kosten gelten nur jene Kosten, die in unmittelbarem Zusammenhang mit den Massnahmen zur
+Verringerung der Ammoniakverluste stehen.
+2 Das Amt für Landwirtschaft legt in Abstimmung mit den Empfehlungen der überkantonalen Begleitgruppe zum
+Ressourcenprojekt 28 die anrechenbaren Kosten fest.
+
+§ 9i
+
+Kontrollen
+
+1 Das Einhalten dieser Ausführungsbestimmungen wird, soweit möglich, zusammen mit den öffentlich-rechtlichen
+
+Kontrollen zum Bezuge der Direktzahlungen gemäss Direktzahlungsverordnung 3 kontrolliert.
+2 Zusätzlich werden stichprobenweise weitere Betriebe überprüft.
+
+§ 9j
+
+Beitragsgesuche
+1. Fristen
+
+1 Das Gesuch für Beiträge gemäss § 9c ist bis spätestens 15. März des ersten Beitragsjahrs beim Amt für
+Landwirtschaft einzureichen.
+2 Das Gesuch für Beiträge gemäss § 9g kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
+
+Landwirtschaft eingereicht werden.
+§ 9k
+
+2. Unterlagen
+
+Das Amt für Landwirtschaft erlässt Weisungen über die Form und den Inhalt der Gesuche sowie über die Anforderungen
+an die Nachweispflicht und regelt Einzelheiten, insbesondere auch die Verpflichtungsdauer, in einer Vereinbarung mit
+der gesuchstellenden Person.
+§ 9l
+
+Auszahlung der Beiträge
+
+Die Beiträge werden nach Erbringen des Nachweises bis spätestens 31. Dezember des Gesuchsjahres ausbezahlt.
 3.
 
 Projekte
@@ -222,6 +318,7 @@ regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleic
 Biologische Qualität
 
 1 Die Mindestanforderungen des Bundes nach Art. 3 und 20 sowie Anhang I ÖQV 6 an die biologische Qualität gelten
+
 als kantonale Anforderungen. Die für Natur- und Landschaftschutz zuständige Direktion kann die Liste der IndikatorPflanzenarten in den technischen Ausführungsbestimmungen zum Anhang I der ÖQV zur Abstimmung auf die
 kantonalen Gegebenheiten anpassen.
 2 Zurechnungsflächen dürfen höchstens 50 m von beitragsberechtigten Hochstammobstgärten entfernt liegen.
@@ -258,13 +355,14 @@ Steillagenbeiträge
 Beitragsberechtigung 21
 
 Beitragsberechtigt sind Flächen, welche die Bedingungen für Steillagenbeiträge des Bundes nach der
-Direktzahlungsverordnung 5 erfüllen und von einem direktzahlungsberechtigten Betrieb bewirtschaftet werden.
+Direktzahlungsverordnung 3 erfüllen und von einem direktzahlungsberechtigten Betrieb bewirtschaftet werden.
 § 17
 
 Beitragshöhe
 
 Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7
-Landwirtschaftsgesetz 2 beträgt Fr. 160.- je Hektare landwirtschaftlicher Nutzfläche und Jahr.
+Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
+
 § 18
 
 Beitragsausschluss
@@ -342,21 +440,19 @@ Qualität 20
 Sicherung der Milchqualität 20
 
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
-
 Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 11-
-
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2–5 und Art. 11–
 25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
-§ 23b
 
 Primärproduktion 23
 
+§ 23b
+
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
-
 und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4-6 der
-Verordnung des EVD über die Hygiene bei der Primärproduktion (VHyPrP) 25 .
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4–6 der
 
+Verordnung des EVD über die Hygiene bei der Primärproduktion (VHyPrP) 25 .
 II.
 
 SOZIALE BEGLEITMASSNAHMEN
@@ -365,41 +461,39 @@ SOZIALE BEGLEITMASSNAHMEN
 
 Betriebshilfe
 
-Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32-34
+Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32–34
 anwendbar.
+§ 25
+
 Betriebsumstellungen, Betriebsaufgaben 21
 1. Grundsatz
 
-§ 25
-
 Der Kanton leistet im Rahmen von Art. 13 des kantonalen Landwirtschaftsgesetzes 2 Beiträge an die Erarbeitung von
 Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
-2. Voraussetzungen 21
-
 § 26
+
+2. Voraussetzungen 21
 
 1 Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre
 Bereitschaft, sich aktiv an der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
 2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die
 Beteiligten schriftlich Rechenschaft abzulegen.
 
-3. Kosten, Beiträge 21
-
 § 27
+
+3. Kosten, Beiträge 21
 
 1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
-3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.- ausbezahlt.
+3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.– ausbezahlt.
 
-§ 28 -31
+§ 28 –31
 III.
-
-... 21
-
-STRUKTURVERBESSERUNGEN
-
 § 32
 
+… 21
+
+STRUKTURVERBESSERUNGEN
 Einzelbetriebliche Massnahmen
 1. Betriebsführung
 
@@ -426,11 +520,12 @@ Tragbarkeit gegeben wäre.
 folgenden Kalenderjahr eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
 2 Die Buchhaltung hat mindestens Auskunft zu geben über den Betriebserfolg (Erfolgsrechnung und Bilanz), die
 Resultate der Betriebszweige, die Strukturkosten, den Privatverbrauch sowie den Geldfluss.
-3 ... 21
+3 … 21
+
 4 Diese Auflagen gelten auch für allfällige Rechtsnachfolgerinnen oder Rechtsnachfolger und sind während maximal 20
 Jahren bei der Gewährung von Beiträgen oder für die Dauer der Rückzahlung bei der Gewährung von
-
 Investitionskrediten einzuhalten.
+
 § 34a
 
 4. Betrieb der Milchwirtschaft 21
@@ -528,12 +623,11 @@ Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie 
 
 1.
 
-Fr. 200'000.- in der Hügelzone und in den Bergzonen I und II;
+Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
 
 2.
 
-Fr. 240'000.- in den Bergzonen III und IV.
-
+Fr. 240'000.– in den Bergzonen III und IV.
 Beitragsbemessung 21
 
 § 38
@@ -571,6 +665,7 @@ die Anforderung gemäss Art. 20 Abs. 2 des Landwirtschaftsgesetzes nicht mehr er
 Rückerstattung 21
 
 1 Die Rückerstattungspflicht gemäss Art. 23 des kantonalen Landwirtschaftsgesetzes 2 endet 20 Jahre nach der
+
 Schlusszahlung.
 2 Massgebend für die Höhe der Rückerstattung ist das Verhältnis der tatsächlichen Nutzungsdauer zur Dauer der
 Rückerstattungspflicht.
@@ -611,15 +706,14 @@ SCHLUSSBESTIMMUNGEN
 
 1 Betriebe, die im Jahr 2007 auf biologischen Landbau umgestellt haben, erhalten die zugesprochenen Beiträge nach
 den bisherigen Bestimmungen bis Ende 2008.
-2 Für Betriebe, welche Beiträge an die Umstellung auf biologischen Landbau erhalten haben, gelten die Paragrafen 1-5
-in der Fassung vom 19. Februar 2002 1 weiterhin.
+2 Für Betriebe, welche Beiträge an die Umstellung auf biologischen Landbau erhalten haben, gelten die Paragrafen 1–
 
+5 in der Fassung vom 19. Februar 2002 1 weiterhin.
 § 44
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-
 1.
 
 Weisungen vom 16. Januar 1995 über die Förderung des Absatzes von Mastremonten und Schlachtvieh sowie von
@@ -744,3 +838,15 @@ SR 916.020.1
 26
 
 Fassung gemäss Regierungsratsbeschluss vom 9. September 2008, A 2008, 1841; in Kraft seit 1. Januar 2008
+
+27
+
+Fassung gemäss Regierungsratsbeschluss vom 30. März 2010, A 2010, 632; in Kraft seit 1. Januar 2010
+
+28
+
+http://www.nw.ch/de/verwaltung/aemter/welcome.php?amt_id=224&page=5&action=download&id=3170
+
+29
+
+http://www.nw.ch/de/verwaltung/aemter/welcome.php?amt_id=224&page=5&action=download&id=3171
