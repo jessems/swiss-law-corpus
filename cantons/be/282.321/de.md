@@ -3,286 +3,184 @@ jurisdiction: "BE"
 number: "282.321"
 title: "Verordnung über die Ernennung und Entschädigung der nebenamtlichen Betreibungsweibelinnen und -weibel"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120063/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/253536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21739"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-282.321
-18. Januar 2006
+Verordnung über die Ernennung und Entschädigung der nebenamtlichen Betreibungsweibelinnen und -weibel (EEV)
 
-Verordnung
-über die Ernennung und Entschädigung der nebenamtlichen
-Betreibungsweibelinnen und -weibel (EEV)
+vom 18.01.2006 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 7 Absatz 2 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EGSchKG [BSG 281.1]), Artikel 2 Absatz 4 und 80 des Personalgesetzes
-vom 16. September 2004 (PG [BSG 153.01])
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
+gestützt auf Artikel 7 Absatz 2 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EGSchKG[^1]), Artikel 2 Absatz 4 und 80 des Personalgesetzes vom 16. September 2004 (PG[^2]) auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-Art. 1
-Gegenstand
-1 Dieser Erlass regelt das Rechtsverhältnis der nebenamtlichen Betreibungsweibelinnen und -weibel.
-2 Die nebenamtlichen Betreibungsweibelinnen und -weibel werden von der Justiz , Gemeinde- und
-
-Kirchendirektion als nebenamtlich Tätige ernannt (Art. 3 Abs. 5 PG [BSG 153.01]).
-3 Die Vorschriften der Personalgesetzgebung sind nicht auf die nebenamtlichen Betreibungsweibelinnen
-
-und -weibel anwendbar, sofern nicht ausdrücklich darauf verwiesen wird.
-Art. 2
-Stellenausschreibung
-1 Wird eine Stelle frei, ist die Vakanz der Justiz , Gemeinde- und Kirchendirektion zu melden. Diese erteilt
-
-die Bewilligung zur Neuausschreibung.
-2 Die Organisationseinheit (regionales Betreibungs- und Konkursamt oder Dienststelle), bei der die
-
-Vakanz entstanden ist, schreibt die Stelle nach Artikel 9 der Personalverordnung vom 18. Mai 2005 (PV
-[BSG 153.011.1]) aus.
-Art. 3
-Neubesetzung
-1 Nach Ablauf der Anmeldefrist sendet die betroffene Organisationseinheit die Unterlagen mit einem oder
-
-mehreren Ernennungsvorschlägen an die Justiz , Gemeinde- und Kirchendirektion.
-2 Findet sich in einem Weibelkreis keine geeignete Person, trifft die Justiz , Gemeinde- und
-
-Kirchendirektion die notwendigen Massnahmen.
-Art. 4
-Provisorische Ernennung
-1 Die nebenamtlichen Betreibungsweibelinnen und -weibel sind während der ersten sechs Monate
-
-provisorisch ernannt. Erfolgt in dieser Zeit keine Kündigung, wird die Ernennung für die nebenamtliche
-Tätigkeit definitiv.
-2 Solange die Ernennung nicht definitiv ist, können beide Seiten unter Einhaltung einer Frist von sieben
-
-Tagen im ersten Monat und danach mit einer Frist von einem Monat jeweils auf Ende eines Monats
-kündigen.
-Art. 5
-Dauer der Tätigkeit
-1 Die nebenamtlichen Betreibungsweibelinnen und -weibel werden auf unbestimmte Zeit ernannt, jedoch
-
-längstens bis zum Ende desjenigen Monats, in dem sie das 70. Altersjahr vollenden.
-2 Die Justiz , Gemeinde- und Kirchendirektion verfügt die vorzeitige Kündigung, wenn
-
-a
-
-Gründe im Sinn von Artikel 25 Absatz 2 PG vorliegen oder
-
-b
-
-der Einsatz einer nebenamtlichen Betreibungsweibelin oder eines nebenamtlichen
-Betreibungsweibels aus organisatorischen Gründen nicht mehr erforderlich ist.
-
-3 Die Kündigung ist der betroffenen Person mindestens drei Monate im Voraus mitzuteilen.
-
-Art. 6
-Stellvertretung
-1 Die Justiz , Gemeinde- und Kirchendirektion kann auf Vorschlag der Betreibungs- und Konkursämter
-
-Stellvertreterinnen und Stellvertreter für die nebenamtlichen Betreibungsweibelinnen und -weibel
-ernennen.
-2 Ist keine Stellvertreterin oder kein Stellvertreter ernannt worden, ist die Stellvertretung fallweise zu
-
-regeln und von der Justiz , Gemeinde- und Kirchendirektion zu bewilligen. Die Stellvertretung durch bereits
-definitiv ernannte nebenamtliche Betreibungsweibelinnen und -weibel ist der Justiz , Gemeinde- und
-Kirchendirektion lediglich zu melden.
-Art. 7
-Entschädigung
-1. Grundsatz
-1 Die Entschädigung der nebenamtlichen Betreibungsweibelinnen und -weibel entspricht unter Vorbehalt
-
-von Absatz 2 den auf ihre Verrichtungen im Betreibungs- und Konkursverfahren entfallenden Gebühren.
-2 Von den Ansätzen der eidgenössischen Gebührenverordnung vom 23. September 1996 zum
-
-Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG [SR 281.35]) können Abzüge
-vorgenommen werden, insbesondere zur Abgeltung von Aufwendungen des Kantons. Die entsprechenden
-Entschädigungen richten sich nach dem Anhang.
-3 Neben diesen Entschädigungen haben die nebenamtlichen Betreibungsweibelinnen und -weibel
-
-grundsätzlich keinen Anspruch auf Entschädigungen für Ferien, Pensionskassenbeiträge, Kinder-,
-Familien- und Betreuungszulagen sowie ähnliche Zulagen. Dasselbe gilt für Prämien wie insbesondere
-Leistungsprämien. Vorbehalten bleiben die Bestimmungen von Artikel 8 bis 11.
-4 Für die berufliche Vorsorge und die Unfallversicherung sind die personalrechtlichen Vorschriften
-
-anwendbar.
-Art. 8
-2. Krankheit
-1 Im Krankheitsfall wird den nebenamtlichen Betreibungsweibelinnen und -weibeln nach einer Karenzfrist
-
-von 20 Kalendertagen 80 Prozent der Entschädigungen ausbezahlt, die sie im Durchschnitt der letzten
-zwei Jahre bei einem jährlich Pensum von 250 Arbeitstagen vor dem Krankheitsfall netto erzielt haben. Bei
-der Berechnung werden Teuerung und sonstige Zulagen nicht aufgerechnet. Die Betreibungsferien
-werden nicht beachtet.
-2 Die Entschädigung für Krankheit nach Absatz 1 beträgt höchstens 20 000 Franken pro Kalenderjahr,
-
-längstens auf die Dauer von zwei Jahren.
-3 Die betroffene Organisationseinheit hat der Justiz , Gemeinde- und Kirchendirektion die Abrechnung auf
+###### Art. 1 Gegenstand
 
-dem Dienstweg zu unterbreiten. Darauf sind die in Absatz 1 ausgestellten Berechnungsgrundlagen und
-andere dienliche Hinweise (bereits berechnete Karenztage usw.) auszuweisen. Der Abrechnung ist ein
-Arztzeugnis beizulegen.
-Art. 9
-3. Tod
-1 Im Todesfall von aktiven nebenamtlichen Betreibungsweibelinnen und -weibeln, die eine Familie oder
+<sup>1</sup> Dieser Erlass regelt das Rechtsverhältnis der nebenamtlichen Betreibungsweibelinnen und -weibel.
 
-andere Nahestehende versorgten, besteht ein Anspruch auf weitere Entschädigung. Dieser dauert ab dem
-Todestag drei Monate.
-2 Die Entschädigung wird gemäss Artikel 8 Absatz 1 und 2 berechnet. Unter Berücksichtigung der
+<sup>2</sup> Die nebenamtlichen Betreibungsweibelinnen und -weibel werden von der Geschäftsleitung der Betreibungs- und Konkursämter als nebenamtlich Tätige ernannt (Art. 3 Abs. 5 PG). \*
 
-Karenzfrist erhalten die Hinterbliebenen somit 2 1/3 Mal 80 Prozent desjenigen Monatseinkommens, das
-die verstorbene Person in den zwei Kalenderjahren vor ihrem Tod durchschnittlich erzielt hat.
-3 Artikel 67 Absatz 2 PG gilt sinngemäss.
+<sup>3</sup> Die Vorschriften der Personalgesetzgebung sind nicht auf die nebenamtlichen Betreibungsweibelinnen und -weibel anwendbar, sofern nicht ausdrücklich darauf verwiesen wird.
 
-Art. 10
-4. Treueprämie
-1 Den nebenamtlichen Betreibungsweibelinnen und -weibeln werden während ihrer gesamten
+###### Art. 2 Stellenausschreibung
 
-Beschäftigungszeit zwei Treueprämien ausbezahlt, nämlich
-a
-b
+<sup>1</sup> Wird eine Stelle frei, ist die Vakanz der Geschäftsleitung der Betreibungs- und Konkursämter zu melden. Diese erteilt die Bewilligung zur Neuausschreibung. \*
 
-nach 25 Dienstjahren:
-nach 40 Dienstjahren:
+<sup>2</sup> Die Organisationseinheit (regionales Betreibungs- und Konkursamt oder Dienststelle), bei der die Vakanz entstanden ist, schreibt die Stelle nach Artikel 9 der Personalverordnung vom 18. Mai 2005 (PV[^3]) aus.
 
-1000 Franken
-1000 Franken
+###### Art. 3 Neubesetzung
 
-2 Bei der Berechnung der Dienstjahre werden früher geleistete Jahre in einer anderen Anstellung beim
+<sup>1</sup> Nach Ablauf der Anmeldefrist sendet die betroffene Organisationseinheit die Unterlagen mit einem oder mehreren Ernennungsvorschlägen an die Geschäftsleitung der Betreibungs- und Konkursämter. \*
 
-Kanton Bern nicht mitgerechnet.
-Art. 11
-5. Weitere Entschädigungen
-Über weitere Entschädigungen als Ausnahmen von Artikel 7 Absatz 3 entscheidet die Justiz , Gemeindeund Kirchendirektion.
-Art. 12
-Aufhebung von Erlassen
-Die Verordnung vom 9. Oktober 1996 über die Anstellung und Entschädigung der nebenamtlichen
-Betreibungsgehilfinnen und -gehilfen sowie die Regierungsratsbeschlüsse Nummer 3603 vom 24. August
-1988 und Nummer 2965 vom 14. August 2002 werden mit dem Inkrafttreten dieser Verordnung
-aufgehoben.
-Art. 13
-Inkrafttreten
-Diese Verordnung tritt am 1. Mai 2006 in Kraft.
-Bern, 18. Januar 2006
-Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Justiz- und Polizeidepartement
-genehmigt am 17. Februar 2006
-Anhang 1
-zu Artikel 7 Absatz 2
-Die den nebenamtlichen Betreibungsweibelinnen und -weibel ab 1. Januar 2006 auszurichtenden
-Entschädigungen werden wie folgt festgelegt:
-1. Gebühren
-CHF
-a
+<sup>2</sup> Findet sich in einem Weibelkreis keine geeignete Person, trifft die Geschäftsleitung der Betreibungs- und Konkursämter die notwendigen Massnahmen. \*
 
-für die Zustellung eines
-Zahlungsbefehls und einer
-Konkursandrohung,
-unbekümmert um die Höhe der
-Forderung
+###### Art. 4 Provisorische Ernennung
 
-7.–
+<sup>1</sup> Die nebenamtlichen Betreibungsweibelinnen und -weibel sind während der ersten sechs Monate provisorisch ernannt. Erfolgt in dieser Zeit keine Kündigung, wird die Ernennung für die nebenamtliche Tätigkeit definitiv.
 
-b
+<sup>2</sup> Solange die Ernennung nicht definitiv ist, können beide Seiten unter Einhaltung einer Frist von sieben Tagen im ersten Monat und danach mit einer Frist von einem Monat jeweils auf Ende eines Monats kündigen.
 
-für eine Pfändungsankündigung
+###### Art. 5 Dauer der Tätigkeit
 
-6.–
+<sup>1</sup> Die nebenamtlichen Betreibungsweibelinnen und -weibel werden auf unbestimmte Zeit ernannt, jedoch längstens bis zum Ende desjenigen Monats, in dem sie das 70. Altersjahr vollenden.
 
-c
+<sup>2</sup> Die Geschäftsleitung der Betreibungs- und Konkursämter verfügt die vorzeitige Kündigung, wenn \*
 
-für einen Pfändungsversuch
+- a Gründe im Sinn von Artikel 25 Absatz 2 PG vorliegen oder
+- b der Einsatz einer nebenamtlichen Betreibungsweibelin oder eines nebenamtlichen Betreibungsweibels aus organisatorischen Gründen nicht mehr erforderlich ist.
 
-6.–
+<sup>3</sup> Die Kündigung ist der betroffenen Person mindestens drei Monate im Voraus mitzuteilen.
 
-d
+###### Art. 6 Stellvertretung
 
-für den Vollzug einer Pfändung
-bei einem Forderungsbetrag
-bis CHF 100.–
+<sup>1</sup> Die Geschäftsleitung der Betreibungs- und Konkursämter kann auf Vorschlag der Betreibungs- und Konkursämter Stellvertreterinnen und Stellvertreter für die nebenamtlichen Betreibungsweibelinnen und -weibel ernennen. \*
 
-9.–
+<sup>2</sup> Ist keine Stellvertreterin oder kein Stellvertreter ernannt worden, ist die Stellvertretung fallweise zu regeln und von der Geschäftsleitung der Betreibungs- und Konkursämter zu bewilligen. Die Stellvertretung durch bereits definitiv ernannte nebenamtliche Betreibungsweibelinnen und -weibel ist der Geschäftsleitung der Betreibungs- und Konkursämter lediglich zu melden. \*
 
-zwischen CHF 100.– und CHF
-500.–
+###### Art. 7 Entschädigung 1. Grundsatz
 
-22.–
+<sup>1</sup> Die Entschädigung der nebenamtlichen Betreibungsweibelinnen und -weibel entspricht unter Vorbehalt von Absatz 2 den auf ihre Verrichtungen im Betreibungs- und Konkursverfahren entfallenden Gebühren.
 
-zwischen CHF 500.– und CHF
-1000.–
+<sup>2</sup> Von den Ansätzen der eidgenössischen Gebührenverordnung vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG[^4]) können Abzüge vorgenommen werden, insbesondere zur Abgeltung von Aufwendungen des Kantons. Die entsprechenden Entschädigungen richten sich nach dem Anhang.
 
-35.–
+<sup>3</sup> Neben diesen Entschädigungen haben die nebenamtlichen Betreibungsweibelinnen und -weibel grundsätzlich keinen Anspruch auf Entschädigungen für Ferien, Pensionskassenbeiträge, Kinder-, Familien- und Betreuungszulagen sowie ähnliche Zulagen. Dasselbe gilt für Prämien wie insbesondere Leistungsprämien. Vorbehalten bleiben die Bestimmungen von Artikel 8 bis 11.
 
-zwischen CHF 1000.– und CHF
-10 000.–
+<sup>4</sup> Für die berufliche Vorsorge und die Unfallversicherung sind die personalrechtlichen Vorschriften anwendbar.
 
-50.–
+###### Art. 8 2. Krankheit
 
-zwischen CHF 10 000.– und CHF 75.–
-100 000.–
+<sup>1</sup> Im Krankheitsfall wird den nebenamtlichen Betreibungsweibelinnen und -weibeln nach einer Karenzfrist von 20 Kalendertagen 80 Prozent der Entschädigungen ausbezahlt, die sie im Durchschnitt der letzten zwei Jahre bei einem jährlich Pensum von 250 Arbeitstagen vor dem Krankheitsfall netto erzielt haben. Bei der Berechnung werden Teuerung und sonstige Zulagen nicht aufgerechnet. Die Betreibungsferien werden nicht beachtet.
 
-e
+<sup>2</sup> Die Entschädigung für Krankheit nach Absatz 1 beträgt höchstens 20 000 Franken pro Kalenderjahr, längstens auf die Dauer von zwei Jahren.
 
-zwischen CHF 100 000.– und
-CHF 1 000 000.–
+<sup>3</sup> Die betroffene Organisationseinheit hat der Geschäftsleitung der Betreibungs- und Konkursämter die Abrechnung auf dem Dienstweg zu unterbreiten. Darauf sind die in Absatz 1 ausgestellten Berechnungsgrundlagen und andere dienliche Hinweise (bereits berechnete Karenztage usw.) auszuweisen. Der Abrechnung ist ein Arztzeugnis beizulegen. \*
 
-150.–
+###### Art. 9 3. Tod
 
-über CHF 1 000 000.–
+<sup>1</sup> Im Todesfall von aktiven nebenamtlichen Betreibungsweibelinnen und -weibeln, die eine Familie oder andere Nahestehende versorgten, besteht ein Anspruch auf weitere Entschädigung. Dieser dauert ab dem Todestag drei Monate.
 
-300.–
+<sup>2</sup> Die Entschädigung wird gemäss Artikel 8 Absatz 1 und 2 berechnet. Unter Berücksichtigung der Karenzfrist erhalten die Hinterbliebenen somit 2 1/3 Mal 80 Prozent desjenigen Monatseinkommens, das die verstorbene Person in den zwei Kalenderjahren vor ihrem Tod durchschnittlich erzielt hat.
 
-für eine fruchtlose Pfändung bei
-einem Forderungsbetrag
-bis CHF 100.–
+<sup>3</sup> Artikel 67 Absatz 2 PG gilt sinngemäss.
 
-9.–
+###### Art. 10 4. Treueprämie
 
-zwischen CHF 100.– und CHF
-500.–
+<sup>1</sup> Den nebenamtlichen Betreibungsweibelinnen und -weibeln werden während ihrer gesamten Beschäftigungszeit zwei Treueprämien ausbezahlt, nämlich
 
-11.–
+- a nach 25 Dienstjahren: 1000 Franken
+- b nach 40 Dienstjahren: 1000 Franken
 
-zwischen CHF 500.– und CHF
-1000.–
+<sup>2</sup> Bei der Berechnung der Dienstjahre werden früher geleistete Jahre in einer anderen Anstellung beim Kanton Bern nicht mitgerechnet.
 
-17.50
+###### Art. 11 5. Weitere Entschädigungen
 
-zwischen CHF 1000.– und CHF
-10 000.–
+<sup>1</sup> Über weitere Entschädigungen als Ausnahmen von Artikel 7 Absatz 3 entscheidet die Geschäftsleitung der Betreibungs- und Konkursämter. \*
 
-25.–
+###### Art. 12 Aufhebung von Erlassen
 
-zwischen CHF 10 000.– und CHF 37.50
-100 000.–
+<sup>1</sup> Die Verordnung vom 9. Oktober 1996 über die Anstellung und Entschädigung der nebenamtlichen Betreibungsgehilfinnen und -gehilfen sowie die Regierungsratsbeschlüsse Nummer 3603 vom 24. August 1988 und Nummer 2965 vom 14. August 2002 werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
 
-f
+###### Art. 13 Inkrafttreten
 
-zwischen CHF 100 000.– und
-CHF 1 000 000.–
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-75.–
+# A1 Anhang 1: zu Artikel 7 Absatz 2
 
-über CHF 1 000 000.–
+###### Art. A1-1
 
-150.–
+<sup>1</sup> Die den nebenamtlichen Betreibungsweibelinnen und -weibel ab 1. Januar 2006 auszurichtenden Entschädigungen werden wie folgt festgelegt:
 
-für die Mitwirkung an
-Steigerungen und
-Inventaraufnahmen, je halbe
-Stunde
+###### Art. A1-2 1. Gebühren
 
-15.–
+1
 
-Auf den obenstehenden Beträgen wird die Teuerungszulage gewährt, die der Regierungsrat Ende Jahr für
-das nachfolgende Jahr zugunsten des Personals der kantonalen Verwaltung festlegt. Kreisschreiben über
-die den nebenamtlichen Betreibungsweibelinnen und -weibeln auszurichtende Teuerungszulage werden
-nicht eigens versandt.
-2. Wegentschädigungen:
-Die Wegentschädigung einschliesslich allfälliger Transportkosten beträgt 1.60 Franken für jeden Kilometer
-des Hin- und Rückwegs. Auf diesem Ansatz wird keine Teuerungszulage gewährt.
-Anhang 2
-18.1.2006 V
-BAG 06–33, in Kraft am 1. 5. 2006
+- a für die Zustellung eines Zahlungsbefehls und einer Konkursandrohung, unbekümmert um die Höhe der Forderung: CHF 7.–
+- b für eine Pfändungsankündigung: CHF 6.–
+- c für einen Pfändungsversuch: CHF 6.–
+- d für den Vollzug einer Pfändung bei einem Forderungsbetrag
+  - 1. bis CHF 100: CHF 9.–
+  - 2. zwischen CHF 100 und CHF 500: CHF 22.–
+  - 3. zwischen CHF 500 und CHF 1000: CHF 35.–
+  - 4. zwischen CHF 1000 und CHF 10 000: CHF 50.–
+  - 5. zwischen CHF 10 000 und CHF 100 000: CHF 75.–
+  - 6. zwischen CHF 100 000 und CHF 1 000 000: CHF 150.–
+  - 7. über CHF 1 000 000: CHF 300
+- e für eine fruchtlose Pfändung bei einem Forderungsbetrag
+  - 1. bis CHF 100: CHF 9.–
+  - 2. zwischen CHF 100 und CHF 500: CHF 11.–
+  - 3. zwischen CHF 500 und CHF 1000: CHF 17.50
+  - 4. zwischen CHF 1000 und CHF 10 000 : CHF 25.–
+  - 5. zwischen CHF 10 000 und CHF 100 000: CHF 37.50
+  - 6. zwischen CHF 100 000 und CHF 1 000 000: CHF 75.–
+  - 7. über CHF 1 000 000: CHF 150.–
+- f für die Mitwirkung an Steigerungen und Inventaraufnahmen, je halbe Stunde: CHF 15.–
+
+<sup>2</sup> Auf den obenstehenden Beträgen wird die Teuerungszulage gewährt, die der Regierungsrat Ende Jahr für das nachfolgende Jahr zugunsten des Personals der kantonalen Verwaltung festlegt. Kreisschreiben über die den nebenamtlichen Betreibungsweibelinnen und -weibeln auszurichtende Teuerungszulage werden nicht eigens versandt.
+
+###### Art. A1-3 2. Wegentschädigungen:
+
+<sup>1</sup> Die Wegentschädigung einschliesslich allfälliger Transportkosten beträgt 1.60 Franken für jeden Kilometer des Hin- und Rückwegs. Auf diesem Ansatz wird keine Teuerungszulage gewährt.
+
+Bern, 18. Januar 2006 Im Namen des Regierungsrates Der Präsident: Annoni Der Staatsschreiber: Nuspliger
+
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 17. Februar 2006
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.01.2006 | 01.05.2006 | Erlass | Erstfassung | 06-33 |
+| 14.10.2009 | 01.01.2010 | Art. 1 Abs. 2 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 2 Abs. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 3 Abs. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 3 Abs. 2 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 5 Abs. 2 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 6 Abs. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 6 Abs. 2 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 8 Abs. 3 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 11 Abs. 1 | geändert | 09-119 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.01.2006 | 01.05.2006 | Erstfassung | 06-33 |
+| Art. 1 Abs. 2 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 2 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 3 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 3 Abs. 2 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 5 Abs. 2 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 6 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 6 Abs. 2 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 8 Abs. 3 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 11 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+
+[^1]: BSG 281.1
+[^2]: BSG 153.01
+[^3]: BSG 153.011.1
+[^4]: SR 281.35
