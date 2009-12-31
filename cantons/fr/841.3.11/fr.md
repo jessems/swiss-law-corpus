@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23673/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -166,17 +166,17 @@ b) Institutions spécialisées pour personnes
 handicapées ou inadaptées
 140.–
 c) Autres établissements
-108.–
+109.–
 2 Dans les limites maximales fixées à l’alinéa 1 ci-dessus, les critères
 suivants sont également applicables :
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
 référence s’élevant à :
-– 97 francs pour les personnes indépendantes et celles qui requièrent
+– 98 francs pour les personnes indépendantes et celles qui requièrent
 un niveau de soins A ;
-– 98 francs pour les personnes requérant un niveau de soins B ;
-– 99 francs pour les personnes requérant un niveau de soins C ;
-– 100 francs pour les personnes requérant un niveau de soins D.
+– 99 francs pour les personnes requérant un niveau de soins B ;
+– 100 francs pour les personnes requérant un niveau de soins C ;
+– 101 francs pour les personnes requérant un niveau de soins D.
 Les frais d’accompagnement sont pris en considération jusqu’à
 concurrence du montant fixé selon les critères définis à l’article 22
 LEMS ;
