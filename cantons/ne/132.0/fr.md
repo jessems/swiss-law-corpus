@@ -1,739 +1,888 @@
 ---
 jurisdiction: "NE"
 number: "132.0"
-title: "Loi sur le contrôle des habitants"
+title: "Loi concernant l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/53989/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/53991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
 
 132.0
 3
-février
-1998
+novembre
+2009
 
 Loi
-sur le contrôle des habitants (LCdH)
-
-Etat au
-er
-1 décembre 2008
+concernant l'harmonisation des registres officiels de
+personnes et le contrôle des habitants (LHRCH)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 45, alinéa 1, de la Constitution fédérale1);
-sur la proposition du Conseil d'Etat, du 17 décembre 1997,
+vu les articles 11, alinéa 3, 15, 33 et 55 de la Constitution de la République et
+Canton de Neuchâtel, du 24 septembre 20001);
+vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
+registres officiels de personnes (Loi sur l'harmonisation des registres, LHR), du
+23 juin 20062), et son ordonnance (OHR), du 21 novembre 20073);
+vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
+décembre 19464), et son règlement (RAVS), du 31 octobre 19475);
+sur la proposition du Conseil d'Etat, du 26 août 2009,
 décrète:
 
 CHAPITRE PREMIER
 Dispositions générales
-But
+Buts et objets
 
-Article premier La présente loi a pour but d'organiser le contrôle permanent
-de la population et de fournir aux administrations publiques les
-renseignements dont elles ont besoin au sujet de toutes les personnes qui
-sont domiciliées ou en séjour dans une commune du canton.
+Article premier La présente loi a pour buts:
+a) de simplifier la collecte de données à des fins statistiques par
+l'harmonisation des registres de personnes et l'échange, prévu par la
+législation, de données personnelles entre registres;
+b) de fixer les règles nécessaires à la tenue du registre des habitants, c’est-àdire le registre de toutes les personnes établies ou en séjour dans une
+commune du canton, conformément à la législation fédérale, et de fournir
+aux administrations publiques les renseignements dont elles ont besoin sur
+ces personnes.
 
 Champ
-d'application
+d’application
 
 Art. 2
 
 1
 
-La loi s'applique aux Suisses et aux étrangers.
+La loi s’applique aux ressortissants suisses et étrangers.
 
 2
 
-Les dispositions spéciales concernant le séjour et l'établissement des
-étrangers demeurent réservées.
+Les dispositions spéciales concernant le séjour et l’établissement des
+ressortissants étrangers demeurent réservées.
 Domicile
 
-Art. 3
-
-1
-
-Une personne ne peut avoir qu'un domicile.
-
+Art. 3 1Une personne a son domicile dans la commune où elle réside de
+façon reconnaissable pour les tiers, avec l’intention d’y vivre durablement et
+d’y avoir le centre de ses intérêts personnels.
 2
 
-Une personne est réputée avoir son domicile dans la commune où est déposé
-son acte d'origine ou le document requis (art. 16).
-3
+Une personne ne peut avoir qu’un domicile, par conséquent qu’une commune
+d’établissement.
 
-A défaut d'un tel dépôt, sont considérées comme domiciliées dans une
-commune, les personnes qui y résident avec l'intention de s'y établir et d'y
-avoir le centre de leurs intérêts personnels.
-Séjour
+o
 
-Art. 4 Sont considérées comme séjournant dans une commune, les
-personnes qui y résident dans un but particulier, sans intention de s’y établir et
-pour une durée limitée, mais au moins trois mois consécutivement ou dans la
-même année.
-
-CHAPITRE 2
-Organisation
-Conseil d'Etat
-
-Art. 5 1Le Conseil d'Etat exerce la haute surveillance en matière de contrôle
-des habitants.
-2
-
-Il arrête les dispositions d'exécution nécessaires à l'application de la présente
-loi.
-
-FO 1998 No 12
+FO 2009 N 45
 1)
-RS 101
+RSN 101
+2)
+RS 431.02
+3)
+RS 431.021
+4)
+RS 831.10
+5)
+RS 831.101
 
 1
 
 132.0
 3
 
-Il désigne le département compétent en matière de contrôle des habitants et
-de tenue des registres cantonal et communaux des habitants.
+Une personne est réputée avoir son domicile et donc être établie dans la
+commune où elle a déposé le document requis (art. 44, al. 2, let. a) et al. 3).
+Séjour
+
+Art. 4 Est en séjour dans une commune, la personne qui y réside dans un but
+particulier, sans intention d’y vivre durablement, mais pour une durée d’au
+moins trois mois consécutifs ou répartis sur une même année, notamment en
+vue d’y fréquenter les écoles ou d’y être placée dans un établissement
+d’éducation, un hospice, un hôpital ou une maison de détention.
+
+Emoluments
+
+Art. 5 Les actes administratifs nécessités par l’exécution de la présente loi
+donnent lieu à la perception d’émoluments, selon le tarif arrêté par le Conseil
+d’Etat.
+
+CHAPITRE 2
+Harmonisation des registres
+Section 1: Organisation
+Conseil d'Etat
+
+Art. 6 1Le Conseil d'Etat exerce la haute surveillance sur l'harmonisation des
+registres.
+2
+
+Il arrête les dispositions d'exécution.
+
+3
+
+Il désigne:
+
+a) le ou les départements compétents en matière d'harmonisation des
+registres (abrégé dans le présent chapitre: le département);
+b) le service chargé de coordonner et d'appliquer les mesures d'harmonisation
+et de procéder aux contrôles de qualité s'y rapportant (abrégé dans le
+présent chapitre: le service).
 4
 
-Il ratifie la nomination du préposé communal au contrôle des habitants (ciaprès: le préposé).
+Il définit:
+
+a) les registres qui sont tenus sous forme électronique;
+b) les prestations qui, dans le cadre de la présente loi, sont offertes aux
+utilisateurs du guichet sécurisé unique.
 Département
-compétent
 
-Art. 6 Le département compétent a notamment les attributions suivantes:
-1. En matière de contrôle des habitants:
-a) il est l'autorité de surveillance;
-b) il exerce toutes les compétences qui ne sont pas dévolues à une autre
-autorité;
-c) il émet des directives et des instructions particulières.
-2. En matière de tenue des registres des habitants:
-a) il crée et tient à jour le registre cantonal qui constitue la base de données
-personnes;
-b) il émet les directives concernant le contenu des registres cantonal et
-communaux, ainsi que la communication et la transmission des données.
+Art. 7 1Le département compétent en matière d'harmonisation des registres
+veille à la bonne exécution de celle-ci.
+2
 
-Service chargé du
+Il peut émettre des directives.
+
+Service
+
+Art. 8 Le service chargé de l'harmonisation des registres a les attributions
+suivantes:
+a) il est le répondant à l'égard de l'Office fédéral de la statistique (OFS);
+b) il coordonne la procédure, veille au respect des délais d'exécution de
+l'harmonisation des registres et procède aux contrôles de qualité, d'entente
+avec l'OFS;
+c) il informe l'OFS préalablement à toute modification substantielle ou
+suppression de registre;
+d) il est responsable de la coordination des différentes entités impliquées dans
+l'harmonisation des registres, en leur fournissant les informations et la
+formation nécessaires;
+
+2
+
+132.0
+e) il veille à l'application de la législation fédérale sur l'harmonisation des
+registres des habitants et d'autres registres officiels de personnes quant à la
+plate-forme d'échange des données et leur livraison sécurisée à la
+Confédération;
+f) il établit le recensement cantonal sur la base des données en sa
+possession;
+g) il exerce toutes les compétences qui ne sont pas dévolues à une autre
+autorité.
+Communes
+
+Art. 9 Les communes:
+a) tiennent, sous forme électronique, le registre des habitants et celui des
+électeurs;
+b) s'assurent que les personnes vivant dans les ménages collectifs sont
+inscrites dans le registre des habitants et, le cas échéant, dans celui des
+électeurs;
+c) sont seules responsables de la protection des données pour leurs
+prestations dans le cadre de la tenue des registres prévus à la lettre a);
+d) tiennent à jour le Registre des bâtiments et des logements (RegBL) et
+établissent la statistique de la construction sous forme électronique;
+e) fournissent et doivent respecter la nomenclature des rues et des adresses
+figurant dans le référentiel cantonal;
+f) doivent utiliser la plate-forme d'échanges sécurisée, installée au niveau du
+réseau cantonal neuchâtelois, pour assurer tous les échanges de données
+prévus par la législation;
+g) désignent une personne compétente pour assurer la coordination avec le
+service en vue de l'harmonisation des registres au niveau communal.
+
+Voie de recours
+
+Art. 10 Les décisions rendues par le service peuvent faire l'objet d'un recours
+au département, celles de ce dernier au Tribunal administratif, conformément à
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+
+Section 2: Numéro AVS
+Conseil d'Etat
+
+Art. 11 Le Conseil d'Etat désigne les services et institutions cantonales qui
+sont autorisés à utiliser systématiquement le numéro d'assuré AVS pour
+accomplir leurs tâches légales.
+
+Compétences du
+service
+
+Art. 12 Conformément aux dispositions en la matière, le service:
+a) annonce collectivement, pour tous les services du canton qui tiennent les
+registres prévus par la LHR, l'utilisation systématique du numéro d'assuré
+AVS, à la Centrale de compensation;
+b) s'assure que ces services demandent la première attribution globale et la
+communication du numéro d'assuré AVS, conformément à la procédure
+prévue à cet effet;
+c) est habilité à utiliser, à titre systématique, le numéro d'assuré AVS pour
+l'accomplissement de ses tâches statistiques;
+6)
+
+RSN 152.130
+
+3
+
+132.0
+d) n'est autorisé à diffuser le numéro d'assuré AVS à d'autres services
+cantonaux que dans la mesure où l'accomplissement de leurs tâches
+l'exige.
+
+Section 3: Numéro de bâtiment et de logement
+Principe
+
+Art. 13 1Dans le cadre de l'harmonisation des registres, un numéro de
+bâtiment (identificateur fédéral de bâtiment, EGID) et un numéro de logement
+(identificateur fédéral de logement, EWID) sont attribués, par l'autorité
+compétente, à chaque personne inscrite dans le registre des habitants.
+2
+
+Ces numéros sont tirés du Registre fédéral des bâtiments et des logements
+(RegBL).
+
+3
+
+Une fois attribués aux bâtiments et aux logements, les numéros ne peuvent
+pas être modifiés.
+
+Accès
+
+Art. 14 Les propriétaires et les locataires doivent donner aux personnes
+chargées de déterminer le numéro de logement tous les renseignements
+nécessaires et, en cas de besoin, permettre l'accès de leurs bâtiments ou de
+leurs logements.
+
+Propriétaires
+bailleurs:
+1. Liste à fournir
+
+Art. 15 1En vue de l'introduction et de la mise à jour de la numérotation des
+logements, les propriétaires-bailleurs ou leurs mandataires chargés de la
+gérance (désignés ci-après: les propriétaires) sont tenus de fournir la liste, par
+bâtiment, des logements et de leurs locataires.
+2
+
+Si, sur la base de ces informations, un logement ne peut être identifié, il
+appartient au locataire de fournir toutes les indications nécessaires sur son
+logement, notamment la taille et la situation de ce dernier.
+2. Baux et
+information
+
+Art. 16 1Lorsque les numéros de logement sont définis et introduits, ils
+doivent figurer sur les nouveaux contrats de baux à loyer.
+2
+
+Les propriétaires informent leurs locataires sur la présence et l'utilité du
+numéro de leur logement, de sorte qu'ils soient en mesure de le communiquer
+au contrôle des habitants lors des annonces obligatoires.
+
+3. Données
+fournies au
 contrôle des
 habitants
 
-Art. 7 Outre les attributions qui lui sont conférées par le département, le
-service chargé du contrôle des habitants procède périodiquement à
-l'inspection des bureaux communaux du contrôle des habitants.
-
-Service chargé de
-la tenue du
-registre cantonal
-des habitants
-
-Art. 8 Outre les attributions qui lui sont conférées par le département, le
-service chargé de la tenue du registre cantonal des habitants assume la
-coordination avec le contrôle des habitants, les autres services de
-l'administration, les autres cantons et la Confédération.
-
-Bureau communal
-du contrôle des
-habitants
-
-Art. 9 1Chaque commune est tenue d'avoir un bureau du contrôle des
-habitants (ci-après: le contrôle des habitants), dont elle engage le personnel et
-supporte les frais de fonctionnement.
+Art. 17 1Les propriétaires sont tenus d'annoncer au service communal du
+contrôle des habitants l'arrivée ou le départ de locataires, en indiquant les
+numéros des bâtiments et des logements concernés, même en cas de
+déménagement au sein du même bâtiment ou groupe de bâtiments, ainsi
+qu'en cas de réunion ou de division de logements.
 2
 
-Elle nomme le préposé, sous réserve de ratification par le Conseil d'Etat.
+L'article 48, alinéa 1 demeure réservé.
 
-Attributions du
-préposé
+Détenteurs de
+sources de
+données
 
-Art. 102)
-
-1
-
-Le préposé a notamment les attributions suivantes:
-
-a) il reçoit les déclarations d'arrivée et de départ, les avis de changement de
-situation des personnes concernées, ainsi que les annonces de tiers;
-b) il tient le registre des habitants dans lequel sont inscrits, pour toutes les
-personnes domiciliées ou en séjour dans la commune, les renseignements
-contenus dans les déclarations d'arrivée et de départ, ainsi que les
-éléments d'ordre technique prescrits par le Conseil d'Etat;
-c) il établit et délivre les permis de domicile, les attestations de séjour et les
-déclarations de domicile;
-d) il statue sur les contestations portant sur le domicile ou le séjour, après
-avoir entendu la personne intéressée;
-e) il conserve les actes d'origine, ainsi que les déclarations de domicile, et les
-restitue en cas de départ (art. 24);
-2)
-
+Art. 18 1Les services de l'Etat qui détiennent des sources de données
+permettant la détermination et l'introduction du numéro de logement, sont
+tenus de les fournir gratuitement au service.
 2
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+Il en est de même de l'Etablissement cantonal d'assurance et de prévention
+(ECAP), ainsi que des fournisseurs d'énergie et d'eau potable.
+
+3
+
+En cas de besoin, le Conseil d'Etat peut étendre cette obligation à d'autres
+détenteurs de sources de données.
+
+4
 
 132.0
-f) il veille à la conservation des archives du contrôle des habitants;
-g) il veille à ce que toutes les personnes concernées remplissent les
-obligations que leur impose la présente loi et procède aux contrôles et
-enquêtes nécessaires; au besoin, il peut requérir le concours de la police
-neuchâteloise;
-h) il pourvoit aux communications prévues par la loi;
-i) il collabore, conformément aux directives émises par le département
-compétent, à l'établissement des statistiques relatives aux habitants et aux
-recensements de la population;
-j) il exerce en outre toutes les tâches qui lui sont dévolues par la législation
-sur le contrôle des habitants.
+Forme de
+transmission des
+données
+
+Art. 19 1Les données doivent être transmises sous une forme permettant un
+traitement informatique.
 2
 
-Le préposé peut exiger des administrations cantonales et communales, ainsi
-que d'autres personnes, physiques ou morales, les renseignements ou les
-informations qu'elles possèdent, au sens des articles 15 et 26, au sujet d'une
-personne déterminée.
+Le service définit le format, le jour de référence et les modalités de la
+transmission de données.
+
+Prestataire
+
+Art. 20 Pour la détermination et l'introduction du numéro de logement, les
+communes peuvent mandater un prestataire pour exécuter les travaux
+nécessaires de relevé et de vérification des données, ainsi que, si elles le
+décident, l'apposition des numéros de logement.
+
+Données fournies
+au prestataire
+
+Art. 21 1Le prestataire peut, sur demande, obtenir gratuitement du contrôle
+des habitants les données personnelles suivantes:
+a) nom;
+b) prénom;
+c) adresse postale et de résidence, y compris le numéro postal et la localité;
+d) date de naissance;
+e) sexe.
+2
+
+Le cas échéant, il peut également obtenir des données sur les arrivées dans
+la commune ou les départs de la commune, ainsi que sur les déménagements
+dans la même commune.
+
+3
+
+Les données fournies au prestataire ne peuvent être utilisées que dans le
+cadre de son mandat.
+
+Echanges de
+données
+
+Art. 22 1Les échanges de données entre le contrôle des habitants et le
+prestataire, nécessaires à l'accomplissement de leurs tâches, sont gratuits.
+2
+
+L'échange est fait sous forme électronique et sous forme cryptée.
+
+Personnes non
+enregistrées
+
+Art. 23 1S'il est constaté, lors de la détermination et de l'introduction du
+numéro de logement, que des personnes ne figurent pas au registre des
+habitants, alors qu'elles devraient l'être, celles-ci sont sommées par la
+personne préposée au contrôle des habitants de réparer cette omission dans
+les quatorze jours.
+2
+
+Elles peuvent être poursuivies pénalement si elles refusent d'obtempérer dans
+le délai précité.
+
+Contrôle
+
+Art. 24 Le service communal du contrôle des habitants doit s'assurer que le
+numéro de logement est bien communiqué en cas de changement de locataire
+ou de propriétaire et qu'il demeure inchangé.
+
+Nouveaux
+bâtiments
+
+Art. 25 1L'autorité compétente en matière de permis de construire veille à
+l'attribution des numéros de bâtiments et de logements nécessaires en cas de
+construction ou de transformation de bâtiments.
+2
+
+Les communes ont la faculté d'introduire une numérotation physique.
+
+Frais
+
+Art. 26 Les frais d'introduction du numéro de logement et, le cas échéant
+l'apposition d'un numéro physique, sont supportés par les communes.
+
+5
+
+132.0
+Section 4: Mise à disposition et utilisation des données
+Mise à disposition:
+a) de l’Etat
+
+Art. 27 1Les données contenues dans les registres communaux sont mises
+systématiquement à disposition de l’administration cantonale, aux fins de
+gestion administrative et dans un but statistique.
+2
+
+Le Conseil d’Etat fixe, par règlement, la procédure de consultation, la
+transmission et l’utilisation réciproques des données entre l’Etat et les
+communes.
+b) des registres
+des habitants
+
+Art. 28 La personne préposée au contrôle des habitants communique
+d’office, sous forme cryptée par voie électronique, les arrivées et les départs
+intercantonaux ou intercommunaux, respectivement aux communes de
+provenance et de destination.
+
+c) de tiers
+
+Art. 29 1La communication à des tiers de données relatives à une personne
+déterminée est régie par la législation cantonale sur la protection des données.
+2
+
+Les renseignements sont fournis d’après les registres, sans garantie, et leur
+inexactitude éventuelle n’entraîne aucune responsabilité de la part de l’Etat ou
+des communes.
+d) à des fins
+Art. 30 1Les communications de données à titre gratuit et à des fins
+statistiques,
+statistiques entre le service cantonal et les services communaux de statistique,
+scientifiques ou
+d’intérêt général d’une part, l'OFS, d’autre part, interviennent conformément aux dispositions de
+
+droit fédéral et cantonal en la matière.
+
+2
+
+Les données contenues dans la base de données des personnes (BDP)
+peuvent être utilisées dans un but statistique par l’autorité cantonale
+compétente.
+
+3
+
+Conformément aux dispositions de la législation fédérale et cantonale en
+matière de protection des données, ces dernières peuvent également être
+transmises à d’autres services de la Confédération, d’autres cantons ou
+communes, ainsi qu’à des organismes publics ou privés pour permettre à ces
+derniers la réalisation de travaux scientifiques ou d’intérêt général, tels que les
+recherches universitaires.
+e) à des fins
+commerciales
+ou publicitaires
+
+Art. 31 Sauf autorisation expresse et exceptionnelle du Conseil d’Etat pour
+des cas justifiés, la communication de données à des fins commerciales ou
+publicitaires est interdite.
+
+Droit réservé
+
+Art. 32 Pour le surplus, la législation sur la protection des données est
+applicable.
 
 CHAPITRE 3
-Déclarations obligatoires
-Déclaration
-d'arrivée
+Contrôle des habitants
+Section 1: Organisation
+Conseil d'Etat
 
-Art. 11 1La personne qui établit son domicile dans une commune ou qui y
-séjourne au-delà de trois mois doit déclarer son arrivée au contrôle des
+Art. 33 1Le Conseil d'Etat exerce la haute surveillance sur le contrôle des
 habitants.
 2
 
-Si elle séjourne dans plusieurs communes, la déclaration doit être faite dans
-chacune d'elles.
-Délai
+Il arrête les dispositions d'exécution.
 
-Art. 12 1La déclaration doit avoir lieu dans les huit jours qui suivent l'arrivée
-ou, en cas de périodes de séjour non consécutives, dès qu'il est prévisible que
-le séjour dépassera trois mois.
+6
+
+132.0
+3
+
+Il désigne:
+
+a) le département compétent en matière de contrôle des habitants (désigné
+dans le présent chapitre: le département);
+b) le service chargé de l'exécution des dispositions en matière de contrôle des
+habitants (désigné dans le présent chapitre: le service).
+4
+
+Il ratifie la nomination au niveau communal de la personne préposée au
+contrôle des habitants et de son suppléant ou de sa suppléante.
+
+Département
+
+Art. 34 1Le département compétent en matière de contrôle des habitants
+veille à la bonne exécution de celui-ci.
 2
 
-A la demande de l'intéressé, la commune peut prolonger ce délai jusqu'à vingt
-jours.
-Exceptions
+Il peut émettre des directives.
 
-Art. 13 Sont dispensées de l'obligation de déclarer leur arrivée:
-a) les personnes qui séjournent dans un établissement hospitalier pour y être
-soignées;
-b) celles qui séjournent dans une maison d'éducation au travail ou un
-pénitencier.
+Service
 
-Lieu et forme de la Art. 143)
-déclaration
+Art. 35 Le service chargé du contrôle des habitants a les attributions
+suivantes:
+a) il exerce la surveillance des personnes préposées au contrôle des habitants
+et veille à assurer leur formation;
+b) il exerce toutes les compétences qui ne sont pas dévolues à une autre
+autorité.
+
+Communes
+
+Art. 36 1Chaque commune dispose d’un service du contrôle des habitants
+(abrégé ci-après: le service communal) à qui incombe la tenue du registre des
+habitants (ci-après: le registre).
+2
+
+Elle nomme la personne préposée au contrôle des habitants qui lui est
+administrativement rattaché, sous réserve de ratification par le Conseil d’Etat.
+
+3
+
+Elle engage le personnel nécessaire, placé sous la responsabilité de la
+personne préposée au contrôle des habitants, et supporte les frais de
+fonctionnement.
+4
+
+Deux ou plusieurs communes peuvent décider, par convention approuvée par
+le Conseil général et sanctionnée par le Conseil d’Etat, que leur service
+communal et leur registre sont gérés par la même personne préposée au
+contrôle des habitants.
+Attributions de la
+personne
+préposée au
+contrôle des
+habitants
+
+Art. 37 1La personne préposée au contrôle des habitants a notamment les
+attributions suivantes:
+a) il reçoit les annonces d’arrivée et de départ, ainsi que les avis de
+changement de situation des personnes concernées;
+b) il tient le registre dans lequel sont inscrites, pour chaque personne établie
+ou en séjour dans la commune, les données relatives aux identificateurs et
+aux caractères exigés par la législation fédérale ou celles prescrites par le
+Conseil d’Etat;
+c) il veille à ce que toutes les personnes concernées remplissent les
+obligations que leur impose la législation et procède aux contrôles et
+enquêtes nécessaires; au besoin, il peut requérir le concours de la police;
+d) il pourvoit aux communications prévues par la législation;
+e) il établit et délivre les attestations de domicile ou de séjour et les
+déclarations de domicile;
+
+7
+
+132.0
+f) il conserve les actes d’origine, ainsi que les déclarations de domicile, et, en
+cas de départ, les restitue ou, le cas échéant, les détruit;
+g) il veille à ce que les documents en matière de registre des habitants soient
+conservés et archivés, conformément à la législation;
+h) il statue, après avoir entendu la personne intéressée, sur les contestations
+découlant de l’application de la présente loi, notamment sur celles portant
+sur le domicile ou le séjour;
+i) il collabore, conformément aux directives du département compétent, à
+l’établissement des statistiques relatives, notamment, aux habitants, aux
+ménages, aux logements et aux bâtiments d’habitation, en particulier dans
+le cadre des recensements de la population;
+j) il exerce en outre toutes les tâches qui lui sont dévolues par la législation
+sur le registre.
+2
+
+La personne préposée au contrôle des habitants peut exiger des
+administrations cantonales et communales, ainsi que de tiers (art. 48), qu’ils lui
+fournissent gratuitement les renseignements ou les informations qu’ils
+possèdent au sujet d’une personne déterminée et qui lui sont nécessaires à la
+tenue du registre (art. 43 et 53).
+Voie de recours
+
+Art. 38 Les décisions de la personne préposée au contrôle des habitants et
+du service cantonal compétent sont susceptibles d’un recours au département
+compétent, celles de ce dernier au Tribunal administratif, conformément à la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979.
+
+Section 2: Déclarations obligatoires
+Déclaration
+d’arrivée:
+a) Principe
+
+Art. 39 1Toute personne physique qui établit son domicile (art. 3) dans une
+commune ou y séjourne (art. 4) au-delà de trois mois doit déclarer son arrivée
+au service communal.
+2
+
+Si elle séjourne dans plusieurs communes, la déclaration doit être faite dans
+chacune d’elles.
+
+b) Délai
+
+Art. 40 La déclaration doit avoir lieu dans les quatorze jours qui suivent le
+changement de domicile ou, en cas de périodes de séjour non consécutives,
+dès qu’il est prévisible que le séjour dépassera trois mois (art. 4).
+
+c) Lieu et forme
+
+Art. 41
 
 1
 
-La déclaration est faite au contrôle des habitants.
+La déclaration est faite au service communal.
 
 2
 
-Les personnes majeures sont tenues de se présenter personnellement pour
-déclarer leur arrivée, à moins d'en avoir été dispensées pour de justes motifs
-par le préposé.
-3
+Sous réserve des prestations offertes aux utilisateurs du guichet sécurisé
+unique et de l’article 42, les personnes majeures sont tenues de se présenter
+personnellement pour déclarer leur arrivée, à moins d’en avoir été dispensées
+pour de justes motifs par la personne préposée au contrôle des habitants.
 
-La déclaration du conjoint, du partenaire enregistré au sens de la loi fédérale
-sur le partenariat et du titulaire de l'autorité parentale vaut pour l'autre conjoint
-ou partenaire enregistré, pour les enfants mineurs et pour toute autre
-personne, aussi longtemps que ces personnes font ménage commun avec lui.
+d) Représentants
 
-3)
+Art. 42 1Aussi longtemps que celles-ci font ménage commun avec lui, la
+déclaration du conjoint ou du partenaire enregistré vaut pour l’autre conjoint ou
+partenaire, celle du titulaire de l’autorité parentale ou du droit de garde pour les
+enfants mineurs, ou pour toutes autres personnes aussi longtemps que cellesci font ménage commun avec lui.
+2
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+La déclaration d’arrivée incombe:
 
-3
+8
 
 132.0
-4
-
-La déclaration d'arrivée incombe:
-
 a) au représentant légal, pour les mineurs vivant hors du ménage de leurs
-parents et les interdits ou, s'ils séjournent dans un établissement, à la
+parents et les interdits ou, s’ils séjournent dans un établissement, à la
 direction de ce dernier;
-b) à la direction, pour le séjour des pensionnaires dans un home pour
-personnes âgées;
-c) à l'administration, pour le séjour des requérants d'asile logés dans un centre
-d'accueil.
-Contenu de la
-déclaration
-d'arrivée
+b) à la direction, pour les personnes en séjour plus de trois mois dans un
+établissement d’éducation, dans un hospice, dans un hôpital ou une maison
+de détention;
+c) à l’autorité compétente, pour le séjour des requérants d’asile.
+e) Contenu
 
-Art. 15 Une déclaration d'arrivée doit être remplie pour chaque personne et
-contenir les renseignements arrêtés par le Conseil d'Etat.
+Art. 43 Une déclaration d’arrivée doit être remplie pour chaque personne,
+majeure ou mineure, et contenir les données relatives aux identificateurs et
+aux caractères exigées par la législation fédérale ou prescrites par le Conseil
+d’Etat.
 
-Dépôt et
-présentation de
-documents
+f) Données, dépôt Art. 44 1Chaque personne tenue de s’annoncer doit communiquer et fournir
+et présentation
+des données véridiques et au besoin documentées; elle doit indiquer le
+de documents
 
-Art. 164) 1En déclarant son arrivée dans une commune, tout suisse est tenu
-de déposer un acte d'origine à jour ou une pièce officielle attestant le dépôt de
-ce document dans une autre commune (déclaration de domicile).
+numéro de son logement.
+
 2
 
-L'étranger doit produire une pièce de légitimation reconnue selon le droit
-fédéral; s'il est déjà titulaire d'une autorisation temporaire, de séjour,
-d'établissement ou autre, il la présentera également.
+En déclarant son arrivée dans une commune, tout Suisse est tenu de
+déposer:
+a) en cas de domicile, un acte d’origine, pour lui-même et pour chaque
+personne qu’il déclare;
+b) en cas de séjour, une pièce officielle attestant le dépôt de ce document
+dans une autre commune (déclaration de domicile).
 3
 
-La présentation du certificat de famille, d'un acte de famille ou de tout autre
-document d’état civil probant peut être requise lorsque le conjoint ou le
-partenaire enregistré au sens de la loi fédérale sur le partenariat fait également
-la déclaration pour l'autre conjoint, l’autre partenaire ou les enfants mineurs.
+Le ressortissant étranger doit produire un document d'état civil à jour et une
+pièce de légitimation reconnue selon le droit fédéral; s’il est déjà titulaire d’une
+autorisation temporaire, de séjour, d’établissement ou autre, il la présentera
+également.
 4
 
-La commune conserve les documents qui y sont déposés.
+Au besoin, la présentation du certificat de famille, d’un acte de famille ou
+d’une attestation d’inscription au registre des partenariats peut être requise,
+notamment lorsque la déclaration est faite par un représentant, conformément
+à l’article 42, alinéa 1.
 
-Enregistrement
+5
 
-Art. 17 Sur la base des indications fournies et après vérification éventuelle
-auprès de la commune mentionnée dans la déclaration d'arrivée comme
-précédent domicile, le préposé enregistre le nouvel arrivant, en mentionnant
-s'il établit son domicile dans la commune ou s'il ne fait qu'y séjourner.
+Le service communal conserve les documents qui y sont déposés et qu'il doit
+conserver.
 
-Permis de domicile Art. 18 1La personne qui établit son domicile dans une commune reçoit un
-et attestation de
-permis de domicile, délivré pour une durée indéterminée.
+g) Enregistrement
+
+Art. 45 Sur la base des données fournies par la personne à enregistrer et, si
+son précédent domicile était en Suisse, après avoir vérifié que celles-ci
+concordent avec les données transmises par voie électronique par la
+commune de provenance, la personne préposée au contrôle des habitants
+enregistre le nouvel arrivant, en mentionnant s’il établit son domicile dans la
+commune ou s’il ne fait qu’y séjourner.
+
+h) Attestation de
+domicile ou de
 séjour
+
+Art. 46 1La personne qui établit son domicile dans une commune reçoit une
+attestation de domicile, valable au jour où elle est délivrée; une seule
+attestation, mentionnant les personnes qui font ménage commun, peut être
+établie pour les familles ou les partenaires enregistrés.
 2
 
 La personne qui déclare un séjour dans une commune reçoit une attestation
-de séjour. Celle-ci lui est délivrée pour la durée d'une année; elle peut être
-renouvelée.
-Déclaration de
-domicile
+de séjour qui est délivrée pour la durée d’une année; elle peut être renouvelée.
 
-Art. 19 1La personne qui, tout en conservant son domicile dans la commune
-où est déposé son acte d'origine, séjourne temporairement ou périodiquement
-dans une autre commune, peut obtenir une déclaration de domicile.
-2
-
-Cette déclaration atteste le dépôt de l'acte d'origine dans la commune qui
-l'établit et reproduit les indications figurant sur l'acte d'origine; sa validité est
-d'une année; elle peut être renouvelée.
-Devoirs du bailleur Art. 20
-
-Les propriétaires ou gérants d’immeubles sont tenus d’informer leurs
-locataires de leur obligation de déclarer leur arrivée et leur départ au contrôle
-des habitants.
-
-4)
-
-4
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+9
 
 132.0
-Devoirs du logeur
+i) Déclaration de
+domicile
 
-Art. 21 1Celui qui loge des tiers, dont le séjour excède trois mois, est tenu de
-les informer de leur obligation de déclarer leur arrivée et leur départ au
-contrôle des habitants.
+Art. 47 1La personne qui, tout en conservant son domicile dans la commune
+où est déposé le document requis (art. 44), séjourne temporairement ou
+périodiquement dans une autre commune, peut obtenir une déclaration de
+domicile.
 2
 
-Il en va de même pour les établissements publics au bénéfice d'une patente
-permettant de loger des hôtes; est réservé le contrôle de ces derniers,
-conformément à la législation en la matière.
-Changement de
-situation
+Cette déclaration atteste que la personne est domiciliée dans la commune
+d’établissement et mentionne la commune de séjour.
 
-Art. 22 1Les personnes domiciliées ou en séjour doivent communiquer, dans
-les huit jours, tout changement d’identité, d’état civil et d’adresse.
+Obligations de
+renseigner
+incombant à un
+tiers
+
+Art. 48 1Sur demande orale, écrite, par fax ou par courriel du service
+communal, les employeurs, pour leurs employés, les bailleurs et gérants
+d’immeubles, pour les locataires qui habitent leurs immeubles, qui y
+emménagent ou qui les quittent, ainsi que des fournisseurs d'énergie et d'eau
+potable pour les prestations qu'ils fournissent ont l’obligation de lui
+communiquer, gratuitement et immédiatement, tous les renseignements
+nécessaires relatifs aux personnes tenues de s’annoncer (art. 41 et 52), si ces
+dernières ne s’acquittent pas de leurs obligations.
+2
+
+La même obligation incombe aux établissements publics au bénéfice d’une
+autorisation permettant de loger des hôtes; le contrôle de ces derniers,
+conformément à la législation en la matière, est réservé.
+
+3
+
+La Poste a la même obligation concernant l’adresse postale.
+
+Changement de
+données
+
+Art. 49 1Les personnes, domiciliées ou en séjour, doivent communiquer au
+service communal, conformément à l’article 41 appliqué par analogie, dans les
+quatorze jours dès l’événement, tout changement de données les concernant
+et contenues dans le registre (art. 43 et 53), tel que changement d’identité,
+d’état civil, d’adresse, de logement dans le même immeuble, etc.
 2
 
 Un nouvel acte d’origine doit être produit en cas de changement d’identité ou
 d’état civil.
 3
 
-Les personnes qui deviennent majeures sont informées par la commune
-qu’elles sont astreintes aux mêmes formalités qu'un nouvel arrivant, même si
-elles demeurent dans le ménage de leurs parents.
+Les personnes qui deviennent majeures sont informées par le service
+communal qu’elles sont astreintes aux mêmes formalités qu’un nouvel arrivant,
+même si elles demeurent dans le ménage de leurs parents.
+
 Déclaration de
 départ
 
-Art. 23 1La personne qui quitte la commune où elle est domiciliée ou dont la
-durée de séjour n'atteint plus trois mois par an, doit annoncer sans délai son
-départ, indiquer sa destination et restituer son permis de domicile ou son
-attestation de séjour au contrôle des habitants.
+Art. 50 1La personne qui quitte la commune où elle est domiciliée ou dont la
+durée de séjour n’atteint plus trois mois par an doit annoncer au service
+communal, conformément à l’article 41 appliqué par analogie, son départ dans
+les quatorze jours qui suivent le changement de domicile et indiquer sa
+destination.
 2
 
-L'article 14 s'applique par analogie à la déclaration de départ.
+Si le nouveau domicile est situé en Suisse, la personne préposée au contrôle
+des habitants informe la commune de destination et lui communique les
+données en sa possession.
 
 Restitution de
 documents
 
-Art. 24 Lorsqu'une personne annonce son départ:
-a) l'acte d'origine est restitué à son titulaire ou envoyé à sa commune d’origine
-en cas de départ à l’étranger;
-b) la déclaration de domicile est restituée à son titulaire ou à l'autorité qui l'a
-émise.
+Art. 51 Lorsqu’une personne annonce son départ au service communal l’acte
+d’origine est restitué à son titulaire ou, à défaut, détruit.
 
-CHAPITRE 4
-Registre communal des habitants
+Exécution par
+substitution
+
+Art. 52 Lorsqu'une décision concernant le domicile est devenue définitive et
+exécutoire, la personne préposée au contrôle des habitants peut, en lieu et
+place de la personne concernée et aux frais de cette dernière, procéder:
+a) à l'inscription s'il est en possession des éléments nécessaires par avis de
+départ de l'ancienne commune de domicile;
+
+10
+
+132.0
+b) à la radiation et, s'il connaît la nouvelle commune de domicile, envoyer à
+cette dernière les documents qu'il détenait.
+
+Section 3: Registre communal des habitants
 Registre des
 habitants
 
-Art. 25 Pour gérer les informations relatives au contrôle de la population, les
-communes sont tenues de constituer un registre des habitants.
+Art. 53 Pour gérer les informations relatives aux habitants, les communes
+tiennent à jour le registre.
 
 Contenu
 
-Art. 26 Le Conseil d'Etat peut prescrire que le registre des habitants
-contienne, en plus des renseignements figurant dans la déclaration d'arrivée et
-dans la déclaration de départ, des éléments d'ordre technique nécessaires à
-sa gestion et à la transmission des informations aux services de
-l'administration cantonale.
+Art. 54 Outre le contenu minimum imposé par le droit fédéral, le Conseil
+d’Etat peut prescrire que le registre contienne, en plus des renseignements
+figurant dans la déclaration d’arrivée et dans la déclaration de départ, des
+éléments d’ordre technique nécessaires à sa gestion et à la transmission de
+données aux services de l’administration cantonale.
 
 Mise à jour
 
-Art. 27 1Toute personne domiciliée ou en séjour dans la commune est tenue,
-sur requête du préposé, de fournir des renseignements permettant de
-compléter ou de corriger les informations la concernant, susceptibles de figurer
-dans le registre des habitants.
+Art. 55 1Toute personne domiciliée ou en séjour dans la commune est tenue,
+sur requête de la personne préposée au contrôle des habitants, de lui fournir
+gratuitement des renseignements permettant de compléter ou de corriger les
+informations la concernant, susceptibles de figurer dans le registre.
 2
 
-La mise à jour du registre des habitants peut également se faire sur la base
-d'informations provenant d'autres registres administratifs ou d'autres enquêtes
-officielles.
+La mise à jour du registre peut également se faire sur la base de données
+provenant d’autres registres administratifs ou d’autres enquêtes officielles.
 
-5
+CHAPITRE 4
+Pénalités
+Principe
 
-132.0
-Droit de regard et
-de correction
-
-Art. 28 1Toute personne domiciliée ou en séjour dans une commune peut
-demander en tout temps de consulter les informations contenues à son sujet
-dans le registre des habitants.
-2
-
-Elle peut exiger la correction des renseignements erronés.
-
-CHAPITRE 5
-Protection des données
-Transmission et
-communication:
-a) à l'Etat
-
-Art. 29 1Les informations contenues dans les registres communaux des
-habitants sont transmises systématiquement à l'administration cantonale, aux
-fins de gestion administrative et dans un but statistique.
-2
-
-Le Conseil d'Etat fixe par règlement la procédure de transmission des
-informations entre les communes et l'Etat.
-b) aux autres
-administrations
-
-Art. 30 Le préposé communique d’office:
-a) les départs à la commune annoncée comme lieu de destination;
-b) aux autorités militaires, aux offices de la protection civile et à l'organe
-fédéral chargé de l'exécution du service civil, les renseignements
-nécessaires à la tenue de leurs contrôles.
-
-c) à des tiers
-
-Art. 315) 1La communication à des tiers de données relatives à une personne
-déterminée est régie par la législation cantonale en matière de protection des
-données.
-2
-
-Les renseignements sont fournis d'après les registres, sans garantie, et leur
-inexactitude éventuelle n'entraîne aucune responsabilité de la part de l'Etat ou
-des communes.
-Utilisation:
-a) à des fins
-administratives
-
-Art. 32 La consultation et l'utilisation, dans un but administratif, des données
-contenues dans les registres des habitants sont réglées conformément à la
-présente loi.
-
-b) à des fins
-statistiques
-
-Art. 33 1Les données individuelles contenues dans le registre cantonal des
-habitants peuvent être utilisées dans un but statistique par l'Office cantonal de
-la statistique.
-2
-
-Ces données peuvent également être transmises aux offices de statistique
-officiels de la Confédération, d'autres cantons ou de communes, après
-signature d'une convention de protection des données.
-3
-
-Le Conseil d'Etat peut également autoriser, après signature d'une convention
-de protection des données, la transmission de renseignements à des
-organismes publics ou privés pour permettre la réalisation de travaux
-scientifiques ou d'intérêt général, tels que les recherches universitaires.
-c) à des fins
-commerciales
-ou publicitaires
-
-Art. 34 Sauf autorisation du Conseil d'Etat pour des cas exceptionnels, la
-communication de données à des fins commerciales ou publicitaires est
-interdite.
-
-5)
-
-6
-
-Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
-
-132.0
-Droit réservé
-
-Art. 356) Pour le surplus, la législation sur la protection des données est
-applicable.
-
-CHAPITRE 6
-Emoluments, recours et pénalités
-Emoluments
-
-Art. 36 Les actes administratifs accomplis par le contrôle des habitants
-donnent lieu à la perception d'émoluments, selon un tarif arrêté par le Conseil
-d'Etat.
-
-Recours
-
-Art. 37 Les décisions des préposés et des services compétents sont
-susceptibles d'un recours au département compétent, celles du département
-au Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
-
-Contraventions
-
-Art. 388) 1Les infractions à la présente loi et à ses dispositions d'exécution
-sont punies de l'amende.
+Art. 56 1Les infractions à la présente loi et à ses dispositions d’exécution sont
+punies d’une amende d’un montant maximal de 10.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
 3
 
-L'application des dispositions pénales particulières de la législation fédérale et
+L’application des dispositions pénales particulières de la législation fédérale et
 cantonale demeure réservée.
-Infraction commise Art. 39
+
+Infraction commise Art. 57
 dans la gestion
 morale,
-d'une entreprise
+d’une entreprise
 
 1
 
-Lorsqu'une infraction est commise dans la gestion d'une personne
-d'une société commerciale ou d'une entreprise individuelle, les
-dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
+Lorsqu’une infraction est commise dans la gestion d’une personne
+d’une société commerciale ou d’une entreprise individuelle, les
+dispositions pénales s’appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
-
 2
 
-La personne morale, la société ou le propriétaire de l'entreprise est
-solidairement responsable de l'amende et des frais, à moins qu'il ne prouve
+La personne morale, la société ou le propriétaire de l’entreprise est
+solidairement responsable de l’amende et des frais, à moins qu’il ne prouve
 avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
 3
 
-Le jugement pénal fixe l'étendue de cette responsabilité.
+Le jugement pénal fixe l’étendue de cette responsabilité.
 
 Communication
 des décisions
 
-Art. 40 1Toute décision prise par une autorité pénale du canton en vertu de la
-présente loi ou de ses dispositions d'exécution doit être communiquée au
-service, ainsi qu'au préposé de la commune concernée.
+Art. 58 1Toute décision prise par une autorité pénale du canton en vertu de la
+présente loi ou de ses dispositions d’exécution doit être communiquée au
+service cantonal compétent, ainsi qu’à la personne préposée au contrôle des
+habitants de la commune concernée.
 2
 
-Si le service ou le préposé de la commune concernée en font la demande, le
-dossier doit leur être soumis.
+Si le service cantonal compétent ou la personne préposée au contrôle des
+habitants de la commune concernée en fait la demande, le dossier doit lui être
+soumis.
 
-CHAPITRE 7
+11
+
+132.0
+CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
 transitoires
 
-Art. 41 Celui qui a accompli les obligations que lui imposait la loi sur la police
-des habitants, du 17 mai 1933, est réputé avoir satisfait aux obligations de la
-présente loi jusqu'à ce que se produise un fait qui, aux termes de cette
-dernière, l'oblige à une nouvelle annonce.
+Art. 59 Celui qui a accompli les obligations que lui imposait la loi sur le
+contrôle des habitants, du 3 février 1998, est réputé avoir satisfait aux
+obligations de la présente loi jusqu’à ce que se produise un fait qui, aux termes
+de cette dernière, l’oblige à une nouvelle annonce.
 
-6)
-7)
-8)
-
-Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
-RSN 152.130
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-7
-
-132.0
-Art. 41a Le remplacement du terme "police des habitants" par "contrôle des
-habitants" est effectué par les communes dans un délai de dix ans.
-Abrogation du droit Art. 42
+Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 19987), est
 antérieur
-
-La loi sur la police des habitants, du 17 mai 19339), est abrogée.
-
+abrogée.
 Promulgation
 
-1
+Art. 61
 
-Art. 43
+1
 
 La présente loi est soumise au référendum facultatif.
 
 2
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
-présente loi.
+Le Conseil d’Etat pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
+
 3
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 23 décembre 1998.
-L'entrée en vigueur est fixée pour le 1er janvier 1999.
+Loi promulguée par le Conseil d'Etat le 9 décembre 2009.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2010.
 
-9)
+7)
 
-8
-
-RLN I 623
-
-132.0
-LOI SUR LE CONTROLE DES HABITANTS (LCDH)
-TABLE DES MATIERES
-Articles
-
-CHAPITRE 1
-
-Dispositions générales
-But .....................................................................
-Champ d'application ..........................................
-Domicile .............................................................
-Séjour ................................................................
-
-CHAPITRE 2
-
-Organisation
-
-'
-
-Conseil d'Etat ....................................................
-Département compétent ....................................
-Service chargé du contrôle des habitants ..........
-Service chargé de la tenue du registre cantonal
-des habitants .....................................................
-Bureau communal du contrôle des habitants ....
-Attributions du préposé .....................................
-
-CHAPITRE 3
-
-11
 12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
 
-25
-26
-27
-28
-
-Protection des données
-Transmission et communication
-a) à l'Etat ...........................................................
-b) aux autres administrations ............................
-c) à des tiers .....................................................
-Utilisation ...........................................................
-a) à des fins administratives .............................
-b) à des fins statistiques ...................................
-c) à des fins commerciales ou publicitaires ......
-Droit réservé ......................................................
-
-CHAPITRE 6
-
-8
-9
-10
-
-Registre communal des habitants
-Registre des habitants .......................................
-Contenu .............................................................
-Mise à jour .........................................................
-Droit de regard et de correction .........................
-
-CHAPITRE 5
-
-5
-6
-7
-
-Déclarations obligatoires
-Déclaration d'arrivée ..........................................
-Délai ..................................................................
-Exceptions .........................................................
-Lieu et forme de la déclaration ..........................
-Contenu de la déclaration d'arrivée ...................
-Dépôt et présentation de documents ................
-Enregistrement ..................................................
-Permis de domicile et attestation de séjour .......
-Déclaration de domicile .....................................
-Devoirs du bailleur .............................................
-Devoirs du logeur ..............................................
-Changement de situation ..................................
-Déclaration de départ ........................................
-Restitution de documents ..................................
-
-CHAPITRE 4
-
-1
-2
-3
-4
-
-29
-30
-31
-32
-33
-34
-35
-
-Emoluments, recours et pénalités
-Emoluments .......................................................
-
-36
-9
-
-132.0
-Recours .............................................................
-Contraventions ..................................................
-Infraction commise dans la gestion d'une
-entreprise ..........................................................
-Communication des décisions ...........................
-
-CHAPITRE 7
-
-39
-40
-
-Dispositions transitoires et finales
-Dispositions transitoires ....................................
-Abrogation du droit antérieur .............................
-Promulgation .....................................................
-
-10
-
-37
-38
-
-41, 41a
-42
-43
+FO 1998 N° 12
