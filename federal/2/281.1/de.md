@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 short: "SchKG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 281.1
 
 (SchKG)1
-vom 11. April 1889 (Stand am 1. Januar 2008)
+vom 11. April 1889 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung2,3
@@ -112,10 +112,9 @@ Gesetz zuweist, widerrechtlich verursachen.
 3 Für den Rückgriff des Kantons auf die Personen, die den Schaden
 
 verursacht haben, ist das kantonale Recht massgebend.
-4 Wo
+4 Wo die Schwere der Verletzung es rechtfertigt, besteht zudem An-
 
-die Schwere der Verletzung es rechtfertigt, besteht zudem
-Anspruch auf Genugtuung.
+spruch auf Genugtuung.
 
 6
 7
@@ -238,8 +237,7 @@ G. Ausstandspflicht
 in eigener Sache;
 
 2.14 in Sachen ihrer Ehegatten, eingetragenen Partnerinnen oder
-Partner oder von Personen, mit denen sie eine faktische
-Lebensgemeinschaft führen;
+Partner oder von Personen, mit denen sie eine faktische Lebensgemeinschaft führen;
 2bis.15 in Sachen von Verwandten und Verschwägerten in gerader
 Linie oder bis zum dritten Grade in der Seitenlinie;
 3.
@@ -377,14 +375,12 @@ Art. 17
 M. Beschwerde
 1. An die Aufsichtsbehörde
 
-1 Mit
+1 Mit Ausnahme der Fälle, in denen dieses Gesetz den Weg der ge-
 
-Ausnahme der Fälle, in denen dieses Gesetz den Weg der
-gerichtlichen Klage vorschreibt, kann gegen jede Verfügung eines
+richtlichen Klage vorschreibt, kann gegen jede Verfügung eines
 Betreibungs- oder eines Konkursamtes bei der Aufsichtsbehörde
 wegen Gesetzesverletzung oder Unangemessenheit Beschwerde
 geführt werden.20
-
 2 Die Beschwerde muss binnen zehn Tagen seit dem Tage, an wel-
 
 chem der Beschwerdeführer von der Verfügung Kenntnis erhalten hat,
@@ -446,7 +442,7 @@ Art. 20a25
 kantonalen
 Aufsichtsbehörden26
 
-1 ...27
+1 …27
 2 Für das Verfahren vor den kantonalen Aufsichtsbehörden gelten die
 
 folgenden Bestimmungen:28
@@ -566,8 +562,8 @@ Art. 25
 Die Kantone erlassen:33
 1.
 
-die Prozessbestimmungen für die Streitsachen, welche im
-beschleunigten Verfahren zu behandeln sind. Dieses Verfahren ist so einzurichten, dass die Parteien auf kurz bemessenen
+die Prozessbestimmungen für die Streitsachen, welche im beschleunigten Verfahren zu behandeln sind. Dieses Verfahren
+ist so einzurichten, dass die Parteien auf kurz bemessenen
 Termin geladen werden und die Prozesse binnen sechs Monaten seit Anhebung der Klage durch Haupturteil der letzten
 kantonalen Instanz erledigt werden können;
 
@@ -582,7 +578,7 @@ d. den Entscheid über das Vorliegen neuen Vermögens
 (Art. 265a Abs. 1–3);
 3.
 
-...35
+…35
 
 Art. 2636
 1 Die Kantone können, soweit nicht Bundesrecht anwendbar ist, an die
@@ -663,10 +659,9 @@ Organisation
 kreise, die Organisation der Betreibungs- und der Konkursämter sowie
 die Behörden an, die sie in Ausführung dieses Gesetzes bezeichnet
 haben.
-2 Der
+2 Der Bundesrat sorgt für angemessene Bekanntmachung dieser An-
 
-Bundesrat sorgt für angemessene Bekanntmachung dieser
-Angaben.
+gaben.
 
 37
 38
@@ -711,7 +706,7 @@ und internationales
 Privatrecht
 
 Die völkerrechtlichen Verträge und die Bestimmungen des Bundesgesetzes vom 18. Dezember 198743 über das Internationale Privatrecht
-sind vorbehalten.
+(IPRG) sind vorbehalten.
 
 II. Verschiedene Vorschriften
 Art. 31
@@ -730,7 +725,7 @@ so endigt die Frist mit dem letzten Tage dieses Monats.
 
 einen staatlich anerkannten Feiertag, so endigt sie am nächstfolgenden
 Werktag.44
-4 ...45
+4 …45
 
 40
 41
@@ -973,7 +968,7 @@ Bundesgesetz
 13.57 Investmentgesellschaft mit variablem Kapital (Art. 36 Kollektivanlagengesetz vom 23. Juni 200658, KAG);
 14.59Kommanditgesellschaft für kollektive Kapitalanlagen (Art. 98
 KAG).60
-2 ...61
+2 …61
 3 Die Eintragung äussert ihre Wirkung erst mit dem auf die Bekannt-
 
 machung im Schweizerischen Handelsamtsblatt folgenden Tage.
@@ -1090,7 +1085,7 @@ der Pfandleihanstalten
 16
 
 Für die Geltendmachung von Forderungen der Pfandleihanstalten gilt
-Artikel 910 des Zivilgesetzbuches70.
+Artikel 910 des Zivilgesetzbuches (ZGB)70.
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -1332,12 +1327,10 @@ Straffolge (Art. 324 Ziff. 5 StGB87) verpflichtet, dem Beamten die
 Dienstadresse und das Geburtsjahr des Schuldners mitzuteilen.88
 1bis Der Betreibungsbeamte macht die Betroffenen auf ihre Pflichten
 und auf die Straffolge bei deren Verletzung aufmerksam.89
-2 Die
+2 Die zuständige Kommandostelle gibt dem Betreibungsamt auf An-
 
-zuständige Kommandostelle gibt dem Betreibungsamt auf
-Anfrage die Entlassung oder Beurlaubung des Schuldners bekannt.
-
-3 ...90
+frage die Entlassung oder Beurlaubung des Schuldners bekannt.
+3 …90
 
 Art. 57b91
 c. Haftung des
@@ -1413,10 +1406,8 @@ einzelne Forderungen mit sofortiger Wirkung aufgehoben werden,
 wenn der Gläubiger glaubhaft macht, dass:97
 1.
 
-dass der Schuldner Vermögenswerte dem Zugriff der Gläubiger entzogen hat oder dass er Anstalten trifft, die auf eine
-Begünstigung einzelner Gläubiger zum Nachteil anderer oder
-auf eine allgemeine Benachteiligung der Gläubiger hinzielen,
-oder
+dass der Schuldner Vermögenswerte dem Zugriff der Gläubiger entzogen hat oder dass er Anstalten trifft, die auf eine Begünstigung einzelner Gläubiger zum Nachteil anderer oder auf
+eine allgemeine Benachteiligung der Gläubiger hinzielen, oder
 
 2.98 der Schuldner, sofern er freiwillig Militär- oder Schutzdienst
 leistet, zur Erhaltung seiner wirtschaftlichen Existenz des
@@ -1559,8 +1550,7 @@ Als solcher gilt:
 1.106 für eine Gemeinde, einen Kanton oder die Eidgenossenschaft
 der Präsident der vollziehenden Behörde oder die von der
 vollziehenden Behörde bezeichnete Dienststelle;
-2.107 für eine Aktiengesellschaft, eine Kommanditaktiengesellschaft, eine Gesellschaft mit beschränkter Haftung, eine
-Genossenschaft oder einen im Handelsregister eingetragenen
+2.107 für eine Aktiengesellschaft, eine Kommanditaktiengesellschaft, eine Gesellschaft mit beschränkter Haftung, eine Genossenschaft oder einen im Handelsregister eingetragenen
 Verein jedes Mitglied der Verwaltung oder des Vorstandes
 sowie jeder Direktor oder Prokurist;
 3.
@@ -1637,10 +1627,9 @@ der Schuldner sich beharrlich der Zustellung entzieht;
 
 3.
 
-der Schuldner im Ausland wohnt und die Zustellung nach
-Absatz 3 nicht innert angemessener Frist möglich ist.110
+der Schuldner im Ausland wohnt und die Zustellung nach Absatz 3 nicht innert angemessener Frist möglich ist.110
 
-5 ...111
+5 …111
 
 V. Anhebung der Betreibung
 Art. 67
@@ -1649,10 +1638,9 @@ A. Betreibungsbegehren
 108
 109
 
-1 Das
+1 Das Betreibungsbegehren ist schriftlich oder mündlich an das Be-
 
-Betreibungsbegehren ist schriftlich oder mündlich an das
-Betreibungsamt zu richten. Dabei sind anzugeben:
+treibungsamt zu richten. Dabei sind anzugeben:
 
 Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -1687,8 +1675,7 @@ der Zins gefordert wird;
 
 4.
 
-die Forderungsurkunde und deren Datum; in Ermangelung
-einer solchen der Grund der Forderung.
+die Forderungsurkunde und deren Datum; in Ermangelung einer solchen der Grund der Forderung.
 
 2 Für
 
@@ -1744,7 +1731,7 @@ Schuldbetreibung und Konkurs
 lung unverzüglich nach, wenn erst im Laufe des Verfahrens geltend
 gemacht wird, dass der Schuldner der Gütergemeinschaft untersteht.
 2 Jeder Ehegatte kann Rechtsvorschlag erheben.
-3 ...117
+3 …117
 
 Art. 68b118
 B. Besondere
@@ -1778,18 +1765,14 @@ unter elterlicher
 Gewalt oder
 Vormundschaft
 
+117
+118
+
 1 Steht der Schuldner unter elterlicher Gewalt oder unter Vormund-
 
 schaft, so werden die Betreibungsurkunden dem gesetzlichen Vertreter
 zugestellt; hat er keinen gesetzlichen Vertreter, so werden sie der
 zuständigen Vormundschaftsbehörde zugestellt.
-2 Stammt
-
-die Forderung jedoch aus einem bewilligten Geschäftsbetrieb oder steht sie im Zusammenhang mit der Verwaltung des
-Arbeitsverdienstes oder des freien Vermögens (Art. 321 Abs. 2, 323
-
-117
-118
 
 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
 Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB, in Kraft
@@ -1805,6 +1788,10 @@ seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 Bundesgesetz
 
+2 Stammt
+
+die Forderung jedoch aus einem bewilligten Geschäftsbetrieb oder steht sie im Zusammenhang mit der Verwaltung des
+Arbeitsverdienstes oder des freien Vermögens (Art. 321 Abs. 2, 323
 Abs. 1, 412, 414 ZGB121), so werden die Betreibungsurkunden dem
 Schuldner und dem gesetzlichen Vertreter zugestellt.
 3 Hat der Schuldner einen Verwaltungsbeirat (Art. 395 Abs. 2 ZGB)
@@ -1819,18 +1806,18 @@ Hat der Schuldner einen Beistand und wurde die Ernennung veröffentlicht oder de
 werden die Betreibungsurkunden zugestellt:
 1.
 
-bei einer Beistandschaft nach Artikel 325 des Zivilgesetzbuches dem Beistand und dem Inhaber der elterlichen Gewalt;
+bei einer Beistandschaft nach Artikel 325 ZGB dem Beistand
+und dem Inhaber der elterlichen Gewalt;
 
 2.
 
-bei einer Beistandschaft nach den Artikeln 392–394 des Zivilgesetzbuches dem Schuldner und dem Beistand.
+bei einer Beistandschaft nach den Artikeln 392–394 ZGB dem
+Schuldner und dem Beistand.
 
 Art. 68e
 3. Haftungsbeschränkung
 
-Haftet der Schuldner nur mit dem freien Vermögen, so kann im
-Widerspruchsverfahren (Art. 106–109) geltend gemacht werden, ein
-gepfändeter Wert gehöre nicht dazu.
+Haftet der Schuldner nur mit dem freien Vermögen, so kann im Widerspruchsverfahren (Art. 106–109) geltend gemacht werden, ein gepfändeter Wert gehöre nicht dazu.
 
 VIII.123 Zahlungsbefehl und Rechtsvorschlag
 Art. 69
@@ -1859,7 +1846,6 @@ Betreibung auf Sicherheitsleistung geht, sicherzustellen;
 
 die Mitteilung, dass der Schuldner, welcher die Forderung
 oder einen Teil derselben oder das Recht, sie auf dem Betreibungswege geltend zu machen, bestreiten will, innerhalb zehn
-Tagen nach Zustellung des Zahlungsbefehls dem Betreibungsamte dies zu erklären (Rechtsvorschlag zu erheben) hat;
 
 SR 210
 SR 210
@@ -1871,6 +1857,7 @@ Ursprünglich Ziff. VI.
 
 Schuldbetreibung und Konkurs
 
+Tagen nach Zustellung des Zahlungsbefehls dem Betreibungsamte dies zu erklären (Rechtsvorschlag zu erheben) hat;
 4.
 
 die Androhung, dass, wenn der Schuldner weder dem Zahlungsbefehl nachkommt, noch Rechtsvorschlag erhebt, die
@@ -1920,15 +1907,13 @@ Art. 73127
 B. Vorlage der
 Beweismittel
 
+124
+
 1 Auf
 
 Verlangen des Schuldners wird der Gläubiger aufgefordert,
 innerhalb der Bestreitungsfrist die Beweismittel für seine Forderung
 beim Betreibungsamt zur Einsicht vorzulegen.
-
-2 Kommt der Gläubiger dieser Aufforderung nicht nach, so wird der
-
-Ablauf der Bestreitungsfrist dadurch nicht gehemmt. In einem nachfolgenden Rechtsstreit berücksichtigt jedoch der Richter beim Ent124
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -1945,7 +1930,9 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
-scheid über die Prozesskosten den Umstand, dass der Schuldner die
+2 Kommt der Gläubiger dieser Aufforderung nicht nach, so wird der
+
+Ablauf der Bestreitungsfrist dadurch nicht gehemmt. In einem nachfolgenden Rechtsstreit berücksichtigt jedoch der Richter beim Entscheid über die Prozesskosten den Umstand, dass der Schuldner die
 Beweismittel nicht hat einsehen können.
 Art. 74
 C. Rechtsvorschlag
@@ -1991,11 +1978,15 @@ kein Rechtsvorschlag, so ist dies auf derselben vorzumerken.
 
 Rechtsvorschlag, und wenn ein solcher nicht erfolgt ist, sofort nach
 Ablauf der Bestreitungsfrist zugestellt.
-Art. 77
-4. Nachträglicher 1 Wechselt während des Betreibungsverfahrens der Gläubiger, so kann
-Rechtsvorschlag
-der Betriebene einen Rechtsvorschlag noch nachträglich bis zur Verbei Gläubigerwechsel
-teilung oder Konkurseröffnung anbringen.131
+
+128
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+129 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+130 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 
 29
 
@@ -2003,6 +1994,11 @@ teilung oder Konkurseröffnung anbringen.131
 
 Schuldbetreibung und Konkurs
 
+Art. 77
+4. Nachträglicher 1 Wechselt während des Betreibungsverfahrens der Gläubiger, so kann
+Rechtsvorschlag
+der Betriebene einen Rechtsvorschlag noch nachträglich bis zur Verbei Gläubigerwechsel
+teilung oder Konkurseröffnung anbringen.131
 2 Der Betriebene muss den Rechtsvorschlag innert zehn Tagen, nach-
 
 dem er vom Gläubigerwechsel Kenntnis erhalten hat, beim Richter des
@@ -2032,18 +2028,6 @@ des Rechtsvorschlages
 oder im
 Verwaltungsverfahren
 
-1 Ein Gläubiger, gegen dessen Betreibung Rechtsvorschlag erhoben
-
-worden ist, hat seinen Anspruch im ordentlichen Prozess oder im
-Verwaltungsverfahren geltend zu machen. Er kann die Fortsetzung der
-Betreibung nur aufgrund eines rechtskräftigen Entscheids erwirken,
-der den Rechtsvorschlag ausdrücklich beseitigt.
-2 Ist der Entscheid in einem andern Kanton ergangen, so setzt das
-
-Betreibungsamt dem Schuldner nach Eingang des Fortsetzungsbegehrens eine Frist von zehn Tagen, innert der er gegen den Entscheid
-Einreden nach Artikel 81 Absatz 2 erheben kann. Erhebt der Schuld128
-129
-130
 131
 132
 133
@@ -2052,12 +2036,13 @@ Einreden nach Artikel 81 Absatz 2 erheben kann. Erhebt der Schuld128
 
 30
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
+1 Ein Gläubiger, gegen dessen Betreibung Rechtsvorschlag erhoben
+
+worden ist, hat seinen Anspruch im ordentlichen Prozess oder im
+Verwaltungsverfahren geltend zu machen. Er kann die Fortsetzung der
+Betreibung nur aufgrund eines rechtskräftigen Entscheids erwirken,
+der den Rechtsvorschlag ausdrücklich beseitigt.
+
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -2073,7 +2058,10 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
-ner solche Einreden, so kann der Gläubiger die Fortsetzung der
+2 Ist der Entscheid in einem andern Kanton ergangen, so setzt das
+
+Betreibungsamt dem Schuldner nach Eingang des Fortsetzungsbegehrens eine Frist von zehn Tagen, innert der er gegen den Entscheid
+Einreden nach Artikel 81 Absatz 2 erheben kann. Erhebt der Schuldner solche Einreden, so kann der Gläubiger die Fortsetzung der
 Betreibung erst verlangen, nachdem er einen Entscheid des Rechtsöffnungsrichters am Betreibungsort erwirkt hat.
 Art. 80136
 2. Durch
@@ -2100,10 +2088,8 @@ innerhalb des Kantonsgebiets Verfügungen und Entscheide
 kantonaler Verwaltungsbehörden über öffentlich-rechtliche
 Verpflichtungen, wie Steuern, soweit das kantonale Recht diese Gleichstellung vorsieht;
 
-4.137 die endgültigen Entscheide der Kontrollorgane, die in
-Anwendung von Artikel 16 Absatz 1 des Bundesgesetzes vom
-17. Juni 2005138 gegen die Schwarzarbeit getroffen werden
-und die Kontrollkosten zum Inhalt haben.
+4.137 die endgültigen Entscheide der Kontrollorgane, die in Anwendung von Artikel 16 Absatz 1 des Bundesgesetzes vom 17. Juni 2005138 gegen die Schwarzarbeit getroffen werden und die
+Kontrollkosten zum Inhalt haben.
 Art. 81139
 b. Einwendungen
 
@@ -2118,7 +2104,6 @@ oder gestundet worden ist, oder die Verjährung anruft.
 streckbares Urteil, so kann der Betriebene überdies die Einwendung
 erheben, er sei nicht richtig vorgeladen worden oder nicht gesetzlich
 vertreten gewesen.
-
 136
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -2168,14 +2153,12 @@ Betreibungsortes auf Aberkennung der Forderung klagen.140
 
 werden die Rechtsöffnung sowie gegebenenfalls die provisorische
 Pfändung definitiv.141
-4 Zwischen
+4 Zwischen der Erhebung und der gerichtlichen Erledigung der Aber-
 
-der Erhebung und der gerichtlichen Erledigung der
-Aberkennungsklage steht die Frist nach Artikel 165 Absatz 2 still. Das
+kennungsklage steht die Frist nach Artikel 165 Absatz 2 still. Das
 Konkursgericht hebt indessen die Wirkungen des Güterverzeichnisses
 auf, wenn die Voraussetzungen zu dessen Anordnung nicht mehr
 gegeben sind.142
-
 Art. 84143
 4. Rechtsöffnungsverfahren
 
@@ -2213,9 +2196,7 @@ der Betreibung
 1. Im summarischen Verfahren
 
 Beweist der Betriebene durch Urkunden, dass die Schuld samt Zinsen
-und Kosten getilgt oder gestundet ist, so kann er jederzeit beim
-Gericht des Betreibungsortes im ersteren Fall die Aufhebung, im
-letzteren Fall die Einstellung der Betreibung verlangen.
+und Kosten getilgt oder gestundet ist, so kann er jederzeit beim Gericht des Betreibungsortes im ersteren Fall die Aufhebung, im letzteren Fall die Einstellung der Betreibung verlangen.
 Art. 85a145
 
 2. Im beschleunigten Verfahren
@@ -2256,15 +2237,23 @@ bezahlt hat, innerhalb eines Jahres nach der Zahlung auf dem ordentlichen Prozes
 
 beim Gerichte des Betreibungsortes oder dort angehoben werden, wo
 der Beklagte seinen ordentlichen Gerichtsstand hat.
-3 In Abweichung von Artikel 63 des Obligationenrechts146 ist dieses
 
-Rückforderungsrecht von keiner andern Voraussetzung als dem Nachweis der Nichtschuld abhängig.147
+144
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+145 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 
 33
 
 281.1
 
 Schuldbetreibung und Konkurs
+
+3 In Abweichung von Artikel 63 des Obligationenrechts (OR)146 ist
+dieses Rückforderungsrecht von keiner andern Voraussetzung als dem
+Nachweis der Nichtschuld abhängig.147
 
 Art. 87
 G. Betreibung
@@ -2295,26 +2284,18 @@ Verlangen gebührenfrei bescheinigt.
 Gläubigers nach dem Kurs am Tage des Fortsetzungsbegehrens erneut
 in die Landeswährung umgerechnet werden.
 
-144
-145
 146
 147
-148
-149
 
-34
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
 SR 220
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+148 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+149 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
+
+34
 
 281.1
 
@@ -2405,8 +2386,7 @@ Hausgeräte, Möbel oder andere bewegliche Sachen, soweit sie
 unentbehrlich sind;
 1a.157 Tiere, die im häuslichen Bereich und nicht zu Vermögensoder Erwerbszwecken gehalten werden;
 2.158 die religiösen Erbauungsbücher und Kultusgegenstände;
-3.159 die Werkzeuge, Gerätschaften, Instrumente und Bücher,
-soweit sie für den Schuldner und seine Familie zur Ausübung
+3.159 die Werkzeuge, Gerätschaften, Instrumente und Bücher, soweit sie für den Schuldner und seine Familie zur Ausübung
 des Berufs notwendig sind;
 4.160 nach der Wahl des Schuldners entweder zwei Milchkühe oder
 Rinder, oder vier Ziegen oder Schafe, sowie Kleintiere nebst
@@ -2414,9 +2394,7 @@ dem zum Unterhalt und zur Streu auf vier Monate erforderlichen Futter und Stroh,
 des Schuldners und seiner Familie oder zur Aufrechterhaltung
 seines Betriebes unentbehrlich sind;
 5.161 die dem Schuldner und seiner Familie für die zwei auf die
-Pfändung folgenden Monate notwendigen Nahrungs- und
-Feuerungsmittel oder die zu ihrer Anschaffung erforderlichen
-Barmittel oder Forderungen;
+Pfändung folgenden Monate notwendigen Nahrungs- und Feuerungsmittel oder die zu ihrer Anschaffung erforderlichen Barmittel oder Forderungen;
 6.162 die Bekleidungs-, Ausrüstungs- und Bewaffnungsgegenstände,
 das Dienstpferd und der Sold eines Angehörigen der Armee,
 das Taschengeld einer zivildienstleistenden Person sowie die
@@ -2450,14 +2428,11 @@ in Kraft seit 1. Okt. 1996 (SR 824.0).
 Bundesgesetz
 
 281.1
-7.163 das Stammrecht der nach den Artikeln 516–520 des Obligationenrechts164 bestellten Leibrenten;
+7.163 das Stammrecht der nach den Artikeln 516–520 OR164 bestellten Leibrenten;
 8.165 Fürsorgeleistungen und die Unterstützungen von Seiten der
 Hilfs-, Kranken- und Fürsorgekassen, Sterbefallvereine und
 ähnlicher Anstalten;
-9.166 Renten, Kapitalabfindung und andere Leistungen, die dem
-Opfer oder seinen Angehörigen für Körperverletzung,
-Gesundheitsstörung oder Tötung eines Menschen ausgerichtet
-werden, soweit solche Leistungen Genugtuung, Ersatz für Heilungskosten oder für die Anschaffung von Hilfsmitteln darstellen;
+9.166 Renten, Kapitalabfindung und andere Leistungen, die dem Opfer oder seinen Angehörigen für Körperverletzung, Gesundheitsstörung oder Tötung eines Menschen ausgerichtet werden, soweit solche Leistungen Genugtuung, Ersatz für Heilungskosten oder für die Anschaffung von Hilfsmitteln darstellen;
 9a.167 die Renten gemäss Artikel 20 des Bundesgesetzes vom
 20. Dezember 1946168 über die Alters- und Hinterlassenenversicherung oder gemäss Artikel 50 des Bundesgesetzes vom
 19. Juni 1959169 über die Invalidenversicherung, die Leistungen gemäss Artikel 12 des Bundesgesetzes vom 19. März
@@ -2470,7 +2445,7 @@ eine Einrichtung der beruflichen Vorsorge vor Eintritt der Fälligkeit;
 
 Überschuss des Verwertungserlöses über die Kosten so gering wäre,
 dass sich eine Wegnahme nicht rechtfertigt, dürfen nicht gepfändet
-werden. Sie sind aber mit der Schätzungssumme in der Pfändungsurkunde vorzumerken.173
+
 163
 164
 165
@@ -2479,10 +2454,9 @@ werden. Sie sind aber mit der Schätzungssumme in der Pfändungsurkunde vorzumer
 168
 169
 170
+
 171
 172
-
-173
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -2495,13 +2469,14 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 SR 831.10
 SR 831.20
-SR 831.30
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
+1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701
+Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8.
+AS 2007 6055 Art. 35]. Heute: gemäss Art. 20 des BG vom 6. Okt. 2006 (SR 831.30).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Eingefügt durch Art. 3 des BG vom 28. Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 37
@@ -2510,6 +2485,7 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+werden. Sie sind aber mit der Schätzungssumme in der Pfändungsurkunde vorzumerken.173
 3 Gegenstände
 
 nach Absatz 1 Ziffern 1–3 von hohem Wert sind
@@ -2517,10 +2493,9 @@ pfändbar; sie dürfen dem Schuldner jedoch nur weggenommen werden, sofern der G
 gleichem Gebrauchswert oder den für ihre Anschaffung erforderlichen
 Betrag zur Verfügung stellt.174
 
-4 Vorbehalten
+4 Vorbehalten bleiben die besonderen Bestimmungen über die Un-
 
-bleiben die besonderen Bestimmungen über die
-Unpfändbarkeit des Bundesgesetzes vom 2. April 1908175 über den
+pfändbarkeit des Bundesgesetzes vom 2. April 1908175 über den
 Versicherungsvertrag (Art. 79 Abs. 2 und 80 VVG), des Urheberrechtsgesetzes vom 9. Oktober 1992176 (Art. 18 URG) und des Strafgesetzbuches177 (Art. 378 Abs. 2 StGB).178
 Art. 93179
 5. Beschränkt
@@ -2546,11 +2521,8 @@ ersten Pfändung an, die auf Begehren eines Gläubigers der betreffenden Gruppe 
 davon, dass sich die für die Bestimmung des pfändbaren Betrages
 massgebenden Verhältnisse geändert haben, so passt es die Pfändung
 den neuen Verhältnissen an.
-Art. 94
-6. Pfändung
-von Früchten
-vor der Ernte
 
+173
 174
 175
 176
@@ -2559,6 +2531,27 @@ vor der Ernte
 179
 
 38
+
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+SR 221.229.1
+SR 231.1
+SR 311.0
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+281.1
+
+Bundesgesetz
+
+Art. 94
+6. Pfändung
+von Früchten
+vor der Ernte
 
 1 Hängende und stehende Früchte können nicht gepfändet werden:
 
@@ -2573,20 +2566,6 @@ auf den Feldern vor dem 1. Juni;
 3.
 
 in den Rebgeländen vor dem 20. August.
-
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 221.229.1
-SR 231.1
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-281.1
-
-Bundesgesetz
 
 2 Eine vor oder an den bezeichneten Tagen vorgenommene Veräusse-
 
@@ -2626,20 +2605,12 @@ gemeinsam verlangen.184
 5 Im übrigen soll der Beamte, soweit tunlich, die Interessen des Gläu-
 
 bigers sowohl als des Schuldners berücksichtigen.
-Art. 95a185
-b. Forderungen
-gegen den Ehegatten, die eingetragene Partnerin
-oder den
-eingetragenen
-Partner
+
 180
 181
 182
 183
 184
-185
-
-Forderungen des Schuldners gegen seinen Ehegatten, seine eingetragene Partnerin oder seinen eingetragenen Partner werden nur gepfändet, soweit sein übriges Vermögen nicht ausreicht.
 
 Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -2650,15 +2621,21 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB
-(AS 1986 122; BBl 1979 II 1191). Fassung gemäss Anhang Ziff. 16 des
-Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 39
 
 281.1
 
 Schuldbetreibung und Konkurs
+
+Art. 95a185
+b. Forderungen
+gegen den Ehegatten, die eingetragene Partnerin
+oder den
+eingetragenen
+Partner
+
+Forderungen des Schuldners gegen seinen Ehegatten, seine eingetragene Partnerin oder seinen eingetragenen Partner werden nur gepfändet, soweit sein übriges Vermögen nicht ausreicht.
 
 Art. 96
 B. Wirkungen
@@ -2699,31 +2676,36 @@ Verpflichtung, dieselben jederzeit zur Verfügung zu halten.
 
 men oder einem Dritten zur Verwahrung zu übergeben, wenn der
 Betreibungsbeamte es für angemessen erachtet oder der Gläubiger
+
+185
+
+186
+187
+188
+189
+
+40
+
+Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB
+(AS 1986 122; BBl 1979 II 1191). Fassung gemäss Anhang Ziff. 16 des
+Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+281.1
+
+Bundesgesetz
+
 glaubhaft macht, dass dies zur Sicherung seiner durch die Pfändung
 begründeten Rechte geboten ist.190
 4 Die Besitznahme durch das Betreibungsamt ist auch dann zulässig,
 
 wenn ein Dritter Pfandrecht an der Sache hat. Gelangt dieselbe nicht
 zur Verwertung, so wird sie dem Pfandgläubiger zurückgegeben.
-
-186
-187
-
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-188 Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
-189 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-190 Fassung gemäss Ziff. I des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
-(AS 40 391 396; BBl 1921 I 507).
-
-40
-
-281.1
-
-Bundesgesetz
-
 Art. 99
 2. Bei
 Forderungen
@@ -2770,6 +2752,20 @@ nenfalls den Mietern oder Pächtern von der erfolgten Pfändung
 Kenntnis zu geben.
 3 Es sorgt für die Verwaltung und Bewirtschaftung des Grundstücks.
 
+190
+
+Fassung gemäss Ziff. I des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
+(AS 40 391 396; BBl 1921 I 507).
+191 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+192 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
+
+41
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 Art. 103
 c. Einheimsen
 der Früchte
@@ -2781,22 +2777,8 @@ und 102).193
 
 Falle des Bedürfnisses sind die Früchte zum Unterhalt des
 Schuldners und seiner Familie in Anspruch zu nehmen.
-
-191
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-192 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
-193 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-41
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Art. 104
+
 5. Bei Gemeinschaftsrechten
 
 Wird ein Niessbrauch oder ein Anteil an einer unverteilten Erbschaft,
@@ -2833,15 +2815,30 @@ Verwertung des gepfändeten Gegenstandes noch nicht verteilt ist.
 Zivilrecht bei Diebstahl, Verlust oder sonstigem Abhandenkommen
 einer beweglichen Sache (Art. 934 und 935 ZGB196) oder bei bösem
 Glauben des Erwerbers (Art. 936 und 974 Abs. 3 ZGB) zustehen, ausserhalb des Betreibungsverfahrens geltend machen. Als öffentliche
-Versteigerung im Sinne von Artikel 934 Absatz 2 des Zivilgesetzbuches gilt dabei auch der Freihandverkauf nach Artikel 130 dieses
-Gesetzes.
+Versteigerung im Sinne von Artikel 934 Absatz 2 ZGB gilt dabei auch
+der Freihandverkauf nach Artikel 130 dieses Gesetzes.
+
+193
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+194 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+195 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+196 SR 210
+
+42
+
+281.1
+
+Bundesgesetz
+
 Art. 107197
 2. Durchsetzung
 a. Bei ausschliesslichem
 Gewahrsam
 des Schuldners
-
-194
 
 1 Schuldner und Gläubiger können den Anspruch des Dritten beim
 
@@ -2851,28 +2848,13 @@ Betreibungsamt bestreiten, wenn sich der Anspruch bezieht auf:
 eine bewegliche Sache im ausschliesslichen Gewahrsam des
 Schuldners;
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-195 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-196 SR 210
-197 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-42
-
-281.1
-
-Bundesgesetz
-
 2.
 
 eine Forderung oder ein anderes Recht, sofern die Berechtigung des Schuldners wahrscheinlicher ist als die des Dritten;
 
 3.
 
-ein Grundstück, sofern er sich nicht aus dem Grundbuch
-ergibt.
+ein Grundstück, sofern er sich nicht aus dem Grundbuch ergibt.
 
 2 Das Betreibungsamt setzt ihnen dazu eine Frist von zehn Tagen.
 3 Auf Verlangen des Schuldners oder des Gläubigers wird der Dritte
@@ -2888,8 +2870,7 @@ betreffenden Betreibung als anerkannt.
 der Anspruch bestritten, so setzt das Betreibungsamt dem
 Dritten eine Frist von 20 Tagen, innert der er gegen den Bestreitenden
 auf Feststellung seines Anspruchs klagen kann. Reicht er keine Klage
-ein, so fällt der Anspruch in der betreffenden Betreibung ausser
-Betracht.
+ein, so fällt der Anspruch in der betreffenden Betreibung ausser Betracht.
 Art. 108198
 
 b. Bei Gewahrsam oder Mitgewahrsam
@@ -2916,13 +2897,12 @@ ein Grundstück, sofern er sich aus dem Grundbuch ergibt.
 3 Wird keine Klage eingereicht, so gilt der Anspruch in der betreffen-
 
 den Betreibung als anerkannt.
-4 Auf Verlangen des Gläubigers oder des Schuldners wird der Dritte
 
-aufgefordert, innerhalb der Klagefrist seine Beweismittel beim Betreibungsamt zur Einsicht vorzulegen. Artikel 73 Absatz 2 gilt sinngemäss.
-
-198
+197
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+198 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 43
@@ -2931,6 +2911,9 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+4 Auf Verlangen des Gläubigers oder des Schuldners wird der Dritte
+
+aufgefordert, innerhalb der Klagefrist seine Beweismittel beim Betreibungsamt zur Einsicht vorzulegen. Artikel 73 Absatz 2 gilt sinngemäss.
 Art. 109199
 c. Gerichtsstand
 
@@ -2944,12 +2927,10 @@ Klagen nach Artikel 107 Absatz 5;
 
 Klagen nach Artikel 108 Absatz 1, sofern der Beklagte Wohnsitz im Ausland hat.
 
-2 Richtet
+2 Richtet sich die Klage nach Artikel 108 Absatz 1 gegen einen Be-
 
-sich die Klage nach Artikel 108 Absatz 1 gegen einen
-Beklagten mit Wohnsitz in der Schweiz, so ist sie an dessen Wohnsitz
+klagten mit Wohnsitz in der Schweiz, so ist sie an dessen Wohnsitz
 einzureichen.
-
 3 Bezieht sich der Anspruch auf ein Grundstück, so ist die Klage in
 
 jedem Fall beim Gericht des Ortes einzureichen, wo das Grundstück
@@ -2984,22 +2965,12 @@ mit gesonderter Pfändung.
 werden, jedoch nur so weit, als deren Erlös nicht den Gläubigern, für
 welche die vorgehende Pfändung stattgefunden hat, auszurichten sein
 wird.
-Art. 111201
-2. Privilegierter
-Anschluss
 
 199
-
-1 An
-
-der Pfändung können ohne vorgängige Betreibung innert
-40 Tagen nach ihrem Vollzug teilnehmen:
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 200 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-201 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 44
@@ -3008,6 +2979,14 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
+Art. 111201
+2. Privilegierter
+Anschluss
+
+1 An
+
+der Pfändung können ohne vorgängige Betreibung innert
+40 Tagen nach ihrem Vollzug teilnehmen:
 1.202 der Ehegatte, die eingetragene Partnerin oder der eingetragene
 Partner des Schuldners;
 2.
@@ -3019,12 +2998,12 @@ Verhältnis;
 3.
 
 die mündigen Kinder und die Grosskinder des Schuldners für
-die Forderungen aus den Artikeln 334 und 334bis des Zivilgesetzbuches203;
+die Forderungen aus den Artikeln 334 und 334bis ZGB203;
 
 4.
 
 der Pfründer des Schuldners für seine Ersatzforderung nach
-Artikel 529 des Obligationenrechts204.
+Artikel 529 OR204.
 
 2 Die Personen nach Absatz 1 Ziffern 1 und 2 können ihr Recht nur
 
@@ -3045,25 +3024,29 @@ Tagen zur Bestreitung.
 
 Recht einer provisorischen Pfändung statt, und der Ansprecher muss
 innert 20 Tagen beim Gericht des Betreibungsortes klagen; nutzt er die
-Frist nicht, so fällt seine Teilnahme dahin. Der Prozess wird im
-beschleunigten Verfahren durchgeführt.
+Frist nicht, so fällt seine Teilnahme dahin. Der Prozess wird im beschleunigten Verfahren durchgeführt.
 Art. 112
 G. Pfändungsurkunde
 1. Aufnahme
+
+201
+202
+203
+204
+205
 
 1 Über jede Pfändung wird eine mit der Unterschrift des vollziehenden
 
 Beamten oder Angestellten zu versehende Urkunde (Pfändungsurkunde) aufgenommen. Dieselbe bezeichnet den Gläubiger und den
 Schuldner, den Betrag der Forderung, Tag und Stunde der Pfändung,
-die gepfändeten Vermögensstücke samt deren Schätzung sowie, gegebenenfalls, die Ansprüche Dritter.
 
-202
-
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (SR 211.231).
-203 SR 210
-204 SR 220
-205 Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+SR 210
+SR 220
+Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (SR 211.231).
 
 45
@@ -3072,6 +3055,7 @@ seit 1. Jan. 2007 (SR 211.231).
 
 Schuldbetreibung und Konkurs
 
+die gepfändeten Vermögensstücke samt deren Schätzung sowie, gegebenenfalls, die Ansprüche Dritter.
 2 Werden Gegenstände gepfändet, auf welche bereits ein Arrest gelegt
 
 ist, so wird die Teilnahme des Arrestgläubigers an der Pfändung
@@ -3109,9 +3093,6 @@ Ziffer 5 und 285 bezeichneten Rechtswirkungen.
 Recht, innert der Jahresfrist nach Artikel 88 Absatz 2 die Pfändung
 neu entdeckter Vermögensgegenstände zu verlangen. Die Bestimmungen über den Pfändungsanschluss (Art. 110 und 111) sind anwendbar.208
 
-II. Verwertung
-...209
-
 206
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -3120,7 +3101,6 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 208 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-209 Tit. aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
 
 46
 
@@ -3128,6 +3108,8 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
+II. Verwertung
+…209
 Art. 116210
 A. Verwertungsbegehren
 1. Frist
@@ -3136,13 +3118,11 @@ A. Verwertungsbegehren
 
 Vermögensstücke sowie der Forderungen und der andern Rechte frühestens einen Monat und spätestens ein Jahr, diejenige der gepfändeten Grundstücke frühestens sechs Monate und spätestens zwei Jahre
 nach der Pfändung verlangen.
-2 Ist
+2 Ist künftiger Lohn gepfändet worden, und hat der Arbeitgeber ge-
 
-künftiger Lohn gepfändet worden, und hat der Arbeitgeber
-gepfändete Beträge bei deren Fälligkeit nicht abgeliefert, so kann die
+pfändete Beträge bei deren Fälligkeit nicht abgeliefert, so kann die
 Verwertung des Anspruches auf diese Beträge innert 15 Monaten nach
 der Pfändung verlangt werden.
-
 3 Ist die Pfändung wegen Teilnahme mehrerer Gläubiger ergänzt wor-
 
 den, so laufen diese Fristen von der letzten erfolgreichen Ergänzungspfändung an.
@@ -3164,26 +3144,22 @@ Pfändung
 Ein Gläubiger, dessen Pfändung eine bloss provisorische ist, kann die
 Verwertung nicht verlangen. Inzwischen laufen für ihn die Fristen des
 Artikels 116 nicht.
-Art. 119211
 
 4. Wirkungen
 
 1 Die gepfändeten Vermögensstücke werden nach den Artikeln 122–
 
+Art. 119211
 143a verwertet.
 2 Die Verwertung wird eingestellt, sobald der Erlös den Gesamtbetrag
 
 der Forderungen erreicht, für welche die Pfändung provisorisch oder
 endgültig ist. Artikel 144 Absatz 5 ist vorbehalten.
-Art. 120
-5. Anzeige an
-den Schuldner
 
-Das Betreibungsamt benachrichtigt den Schuldner binnen drei Tagen
-von dem Verwertungsbegehren.
-
+209
 210
 
+Tit. aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 211 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -3195,7 +3171,14 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+Art. 120
+5. Anzeige an
+den Schuldner
+
+Das Betreibungsamt benachrichtigt den Schuldner binnen drei Tagen
+von dem Verwertungsbegehren.
 Art. 121
+
 6. Erlöschen
 der Betreibung
 
@@ -3203,7 +3186,7 @@ Wenn binnen der gesetzlichen Frist das Verwertungsbegehren nicht
 gestellt oder zurückgezogen und nicht erneuert wird, so erlischt die
 Betreibung.
 
-...212
+…212
 Art. 122
 B. Verwertung
 von beweglichen
@@ -3215,22 +3198,21 @@ allgemeinen
 
 1 Bewegliche Sachen und Forderungen werden vom Betreibungsamt
 
+frühestens zehn Tage und spätestens zwei Monate nach Eingang des
+Begehrens verwertet.213
+2 Die Verwertung hängender oder stehender Früchte darf ohne Zu-
+
+stimmung des Schuldners nicht vor der Reife stattfinden.
+Art. 123214
+
 b. Aufschub
 der Verwertung
 
 1 Macht der Schuldner glaubhaft, dass er die Schuld ratenweise tilgen
 
-frühestens zehn Tage und spätestens zwei Monate nach Eingang des
-Begehrens verwertet.213
-2 Die
-
-Verwertung hängender oder stehender Früchte darf ohne
-Zustimmung des Schuldners nicht vor der Reife stattfinden.
-Art. 123214
 kann, und verpflichtet er sich zu regelmässigen und angemessenen
 Abschlagzahlungen an das Betreibungsamt, so kann der Betreibungsbeamte nach Erhalt der ersten Rate die Verwertung um höchstens
 zwölf Monate hinausschieben.215
-
 2 Bei
 
 Betreibungen für Forderungen der ersten Klasse (Art. 219
@@ -3240,36 +3222,30 @@ Abs. 4) kann die Verwertung um höchstens sechs Monate aufgeschoben werden.216
 
 Abschlagszahlungen fest; er hat dabei die Verhältnisse des Schuldners
 wie des Gläubigers zu berücksichtigen.
-4 Der Aufschub verlängert sich um die Dauer eines allfälligen Rechts-
-
-stillstandes. In diesem Fall werden nach Ablauf des Rechtsstillstandes
-die Raten und ihre Fälligkeit neu festgesetzt.217
 
 212
 213
-214
-215
-216
-217
-
-48
 
 Tit. aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Art. 5 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
+214 Fassung gemäss Art. 5 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
 (AS 1950 I 57 71; BBl 1948 I 1218).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+215 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+216 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
+
+48
 
 281.1
 
 Bundesgesetz
 
+4 Der Aufschub verlängert sich um die Dauer eines allfälligen Rechts-
+
+stillstandes. In diesem Fall werden nach Ablauf des Rechtsstillstandes
+die Raten und ihre Fälligkeit neu festgesetzt.217
 5 Der Betreibungsbeamte ändert seine Verfügung von Amtes wegen
 
 oder auf Begehren des Gläubigers oder des Schuldners, soweit die
@@ -3292,8 +3268,7 @@ a. Vorbereitung
 
 1 Die Verwertung geschieht auf dem Wege der öffentlichen Steige-
 
-rung. Ort, Tag und Stunde derselben werden vorher öffentlich
-bekanntgemacht.
+rung. Ort, Tag und Stunde derselben werden vorher öffentlich bekanntgemacht.
 2 Die Art der Bekanntmachung sowie die Art und Weise, der Ort und
 
 der Tag der Steigerung werden vom Betreibungsbeamten so bestimmt,
@@ -3304,20 +3279,15 @@ Falle nicht geboten.
 der Schweiz einen bekannten Wohnort oder einen Vertreter, so teilt
 ihnen das Betreibungsamt wenigstens drei Tage vor der Versteigerung
 deren Zeit und Ort durch uneingeschriebenen Brief mit.221
-Art. 126222
-b. Zuschlag,
-Deckungsprinzip
 
+217
 218
 219
 220
 221
-222
 
-1 Der
-
-Verwertungsgegenstand wird dem Meistbietenden nach dreimaligem Aufruf zugeschlagen, sofern das Angebot den Betrag allfälliger dem betreibenden Gläubiger im Range vorgehender pfandgesicherter Forderungen übersteigt.
-
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -3326,14 +3296,20 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Art. 6 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
-(AS 1950 I 57 71; BBl 1948 I 1218).
 
 49
 
 281.1
 
 Schuldbetreibung und Konkurs
+
+Art. 126222
+b. Zuschlag,
+Deckungsprinzip
+
+1 Der
+
+Verwertungsgegenstand wird dem Meistbietenden nach dreimaligem Aufruf zugeschlagen, sofern das Angebot den Betrag allfälliger dem betreibenden Gläubiger im Range vorgehender pfandgesicherter Forderungen übersteigt.
 
 2 Erfolgt kein solches Angebot, so fällt die Betreibung in Hinsicht auf
 
@@ -3372,6 +3348,24 @@ findet.225
 4 Der frühere Ersteigerer und seine Bürgen haften für den Ausfall und
 
 allen weitern Schaden. Der Zinsverlust wird hierbei zu fünf vom Hundert berechnet.
+
+222
+
+Fassung gemäss Art. 6 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
+(AS 1950 I 57 71; BBl 1948 I 1218).
+223 Fassung gemäss Art. 6 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
+(AS 1950 I 57 71; BBl 1948 I 1218).
+224 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+225 Fassung gemäss Art. 7 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
+(AS 1950 I 57 71; BBl 1948 I 1218).
+
+50
+
+281.1
+
+Bundesgesetz
+
 Art. 130
 3. Freihandverkauf
 
@@ -3379,13 +3373,7 @@ An die Stelle der Versteigerung kann der freihändige Verkauf treten:226
 1.227 wenn alle Beteiligten ausdrücklich damit einverstanden sind;
 2.
 
-50
-
 wenn Wertpapiere oder andere Gegenstände, die einen Marktoder Börsenpreis haben, zu verwerten228 sind und der angebotene Preis dem Tageskurse gleichkommt;
-
-281.1
-
-Bundesgesetz
 
 3.229 wenn bei Gegenständen aus Edelmetall, für die bei der Versteigerung die Angebote den Metallwert nicht erreichten, dieser Preis angeboten wird;
 4.
@@ -3414,9 +3402,6 @@ Art. 132231
 5. Besondere
 Verwertungsverfahren
 
-223
-224
-225
 226
 227
 228
@@ -3428,14 +3413,8 @@ Verwertungsverfahren
 
 Vermögensbestandteile anderer Art zu verwerten, wie eine
 Nutzniessung oder ein Anteil an einer unverteilten Erbschaft, an einer
-Gemeinderschaft, an Gesellschaftsgut oder an einem andern gemeinschaftlichen Vermögen, so ersucht der Betreibungsbeamte die Aufsichtsbehörde um Bestimmung des Verfahrens.
+Gemeinderschaft, an Gesellschaftsgut oder an einem andern gemein-
 
-Fassung gemäss Art. 6 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
-(AS 1950 I 57 71; BBl 1948 I 1218).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Art. 7 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
-(AS 1950 I 57 71; BBl 1948 I 1218).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -3455,6 +3434,7 @@ Fassung gemäss Art. 8 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
 
 Schuldbetreibung und Konkurs
 
+schaftlichen Vermögen, so ersucht der Betreibungsbeamte die Aufsichtsbehörde um Bestimmung des Verfahrens.
 2 Die gleiche Regel gilt für die Verwertung von Erfindungen, von Sor-
 
 tenschutzrechten, von gewerblichen Mustern und Modellen, von
@@ -3543,7 +3523,7 @@ c. Zahlungsmodus
 1 Die Versteigerung geschieht gegen Barzahlung oder unter Gewäh-
 
 rung eines Zahlungstermins von höchstens sechs Monaten.
-2 ...238
+2 …238
 
 Art. 137239
 d. Zahlungsfrist
@@ -3590,8 +3570,8 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-3.240 die Aufforderung an die Pfandgläubiger und alle übrigen
-Beteiligten, dem Betreibungsamt innert 20 Tagen ihre Ansprüche am Grundstück, insbesondere für Zinsen und Kosten, einzugeben. In dieser Aufforderung ist anzukündigen, dass sie bei
+3.240 die Aufforderung an die Pfandgläubiger und alle übrigen Beteiligten, dem Betreibungsamt innert 20 Tagen ihre Ansprüche
+am Grundstück, insbesondere für Zinsen und Kosten, einzugeben. In dieser Aufforderung ist anzukündigen, dass sie bei
 Nichteinhalten dieser Frist am Ergebnis der Verwertung nur
 teilhaben, soweit ihre Rechte im Grundbuch eingetragen sind.
 3 Eine
@@ -3819,7 +3799,9 @@ durch Klage
 
 bigers bestreiten, so muss er gegen diesen innert 20 Tagen nach Empfang des Auszuges beim Gericht des Betreibungsortes Kollokationsklage erheben.256
 2 Der Prozess wird im beschleunigten Verfahren durchgeführt257.
+3 Heisst das Gericht die Klage gut, so weist es den nach der Vertei-
 
+lungsliste auf den Beklagten entfallenden Anteil am Verwertungserlös
 253
 254
 255
@@ -3843,9 +3825,6 @@ Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-3 Heisst das Gericht die Klage gut, so weist es den nach der Vertei-
-
-lungsliste auf den Beklagten entfallenden Anteil am Verwertungserlös
 dem Kläger zu, soweit dies zur Deckung seines in der Verteilungsliste
 ausgewiesenen Verlustes und der Prozesskosten nötig ist. Ein allfälliger Überschuss verbleibt dem Beklagten.258
 Art. 149
@@ -3873,7 +3852,7 @@ Forderung keine Zinsen zu zahlen. Mitschuldner, Bürgen und sonstige
 Rückgriffsberechtigte, welche an Schuldners Statt Zinsen bezahlen
 müssen, können ihn nicht zum Ersatze derselben anhalten.
 
-5 ...261
+5 …261
 
 Art. 149a262
 b. Verjährung
@@ -3893,8 +3872,8 @@ Amt leitet den Betrag an den Gläubiger weiter oder hinterlegt ihn
 gegebenenfalls bei der Depositenstelle.
 3 Nach der Tilgung wird der Eintrag des Verlustscheines in den Regis-
 
-tern gelöscht. Die Löschung wird dem Schuldner auf Verlangen
-bescheinigt.
+tern gelöscht. Die Löschung wird dem Schuldner auf Verlangen bescheinigt.
+
 258
 259
 260
@@ -3999,15 +3978,14 @@ es sich um ein Grundpfand handelt.
 2.
 
 Die Androhung lautet dahin, dass, wenn der Schuldner weder
-dem Zahlungsbefehle nachkommt, noch Rechtsvorschlag
-erhebt, das Pfand verwertet werde.
+dem Zahlungsbefehle nachkommt, noch Rechtsvorschlag erhebt, das Pfand verwertet werde.
 
 2 Bestehen auf dem Grundstück Miet- oder Pachtverträge und verlangt
 
 der betreibende Pfandgläubiger die Ausdehnung der Pfandhaft auf die
-Miet- oder Pachtzinsforderungen (Art. 806 ZGB1)), so teilt das Betreibungsamt den Mietern oder Pächtern die Anhebung der Betreibung
+Miet- oder Pachtzinsforderungen (Art. 806 ZGB270), so teilt das Betreibungsamt den Mietern oder Pächtern die Anhebung der Betreibung
 mit und weist sie an, die fällig werdenden Miet- oder Pachtzinse an
-das Betreibungsamt zu bezahlen.270
+das Betreibungsamt zu bezahlen.271
 Art. 153
 2. Ausfertigung.
 Stellung des
@@ -4023,13 +4001,11 @@ a.
 dem Dritten, der das Pfand bestellt oder den Pfandgegenstand
 zu Eigentum erworben hat;
 
-b.271 dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner des Schuldners oder des Dritten, falls das
+b.272 dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner des Schuldners oder des Dritten, falls das
 verpfändete Grundstück als Familienwohnung (Art. 169
-ZGB272) oder als gemeinsame Wohnung (Art. 14 des Partnerschaftsgesetzes vom 18. Juni 2004273) dient.
+ZGB273) oder als gemeinsame Wohnung (Art. 14 des Partnerschaftsgesetzes vom 18. Juni 2004274) dient.
 Der Dritte und der Ehegatte können Rechtsvorschlag erheben wie der
-Schuldner.274
-2bis Die in Absatz 2 genannten Personen können Rechtsvorschlag
-erheben wie der Schuldner.275
+Schuldner.275
 
 269
 270
@@ -4043,6 +4019,7 @@ erheben wie der Schuldner.275
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
+SR 210
 Eingefügt durch Art. 58 SchlT ZGB (SR 210). Fassung gemäss Ziff. I des BG vom
 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004,
@@ -4051,23 +4028,21 @@ SR 210
 SR 211.231
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004,
-in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 281.1
 
 Bundesgesetz
 
+2bis Die in Absatz 2 genannten Personen können Rechtsvorschlag
+erheben wie der Schuldner.276
 3 Hat der Dritte das Ablösungsverfahren eingeleitet (Art. 828 und 829
 
 ZGB), so kann das Grundstück nur verwertet werden, wenn der
-betreibende Gläubiger nach Beendigung dieses Verfahrens dem
-Betreibungsamt nachweist, dass ihm für die in Betreibung gesetzte
-Forderung noch ein Pfandrecht am Grundstück zusteht.276
+betreibende Gläubiger nach Beendigung dieses Verfahrens dem Betreibungsamt nachweist, dass ihm für die in Betreibung gesetzte Forderung noch ein Pfandrecht am Grundstück zusteht.277
 4 Im Übrigen finden mit Bezug auf Zahlungsbefehl und Rechtsvor-
 
-schlag die Bestimmungen der Artikel 71–86 Anwendung.277
-Art. 153a278
+schlag die Bestimmungen der Artikel 71–86 Anwendung.278
+Art. 153a279
 C. Rechtsvorschlag. Widerruf
 der Anzeige an
 Mieter und
@@ -4093,14 +4068,11 @@ D. Verwertungsfristen
 einen Monat und spätestens ein Jahr, die Verwertung eines Grundpfandes frühestens sechs Monate und spätestens zwei Jahre nach der
 Zustellung des Zahlungsbefehls verlangen. Ist Rechtsvorschlag erhoben worden, so stehen diese Fristen zwischen der Einleitung und der
 Erledigung eines dadurch veranlassten gerichtlichen Verfahrens
-still.279
+still.280
 2 Wenn binnen der gesetzlichen Frist das Verwertungsbegehren nicht
 
 gestellt oder zurückgezogen und nicht erneuert wird, so erlischt die
 Betreibung.
-Art. 155
-E. Verwertungsverfahren
-1. Einleitung
 
 276
 277
@@ -4108,17 +4080,12 @@ E. Verwertungsverfahren
 279
 280
 
-1 Hat der Gläubiger das Verwertungsbegehren gestellt, so sind die
-
-Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109 auf das Pfand
-sinngemäss anwendbar.280
-
+Eingefügt durch Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004,
+in Kraft seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Art. 58 SchlT ZGB (SR 210). Fassung gemäss Ziff. I des BG vom
 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
 Ursprünglich Abs. 3.
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -4129,19 +4096,26 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+Art. 155
+E. Verwertungsverfahren
+1. Einleitung
+
+1 Hat der Gläubiger das Verwertungsbegehren gestellt, so sind die
+
+Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109 auf das Pfand
+sinngemäss anwendbar.281
 2 Das Betreibungsamt benachrichtigt den Schuldner binnen drei Tagen
 
 von dem Verwertungsbegehren.
-Art. 156281
+Art. 156282
 2. Durchführung
 
 1 Für die Verwertung gelten die Artikel 122–143b. Die Steigerungs-
 
-bedingungen (Art. 135) bestimmen jedoch, dass der Anteil am
-Zuschlagspreis, der dem betreibenden Pfandgläubiger zukommt, in
-Geld zu bezahlen ist, wenn die Beteiligten nichts anderes vereinbaren.
-Sie bestimmen ferner, dass die Belastung des Grundstücks, die
-zugunsten des Betreibenden bestand, im Grundbuch gelöscht wird.
+bedingungen (Art. 135) bestimmen jedoch, dass der Anteil am Zuschlagspreis, der dem betreibenden Pfandgläubiger zukommt, in Geld
+zu bezahlen ist, wenn die Beteiligten nichts anderes vereinbaren. Sie
+bestimmen ferner, dass die Belastung des Grundstücks, die zugunsten
+des Betreibenden bestand, im Grundbuch gelöscht wird.
 2 Vom Grundeigentümer zu Faustpfand begebene Eigentümer- oder
 
 Inhabertitel werden im Falle separater Verwertung auf den Betrag des
@@ -4151,10 +4125,10 @@ Art. 157
 
 1 Aus dem Pfanderlös werden vorweg die Kosten für die Verwaltung,
 
-die Verwertung und die Verteilung bezahlt.282
+die Verwertung und die Verteilung bezahlt.283
 2 Der Reinerlös wird den Pfandgläubigern bis zur Höhe ihrer Forde-
 
-rungen einschliesslich des Zinses bis zum Zeitpunkt der letzten Verwertung und der Betreibungskosten ausgerichtet.283
+rungen einschliesslich des Zinses bis zum Zeitpunkt der letzten Verwertung und der Betreibungskosten ausgerichtet.284
 3 Können nicht sämtliche Pfandgläubiger befriedigt werden, so setzt
 
 der Betreibungsbeamte, unter Berücksichtigung des Artikels 219
@@ -4170,8 +4144,6 @@ Art. 158
 1 Konnte das Pfand wegen ungenügenden Angeboten (Art. 126 und
 
 127) nicht verwertet werden oder deckt der Erlös die Forderung nicht,
-so stellt das Betreibungsamt dem betreibenden Pfandgläubiger einen
-Pfandausfallschein aus.284
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -4188,19 +4160,21 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
+so stellt das Betreibungsamt dem betreibenden Pfandgläubiger einen
+Pfandausfallschein aus.285
 2 Nach Zustellung dieser Urkunde kann der Gläubiger die Betreibung,
 
 je nach der Person des Schuldners, auf dem Wege der Pfändung oder
 des Konkurses führen, sofern es sich nicht um eine Gült oder andere
 Grundlast handelt. Betreibt er binnen Monatsfrist, so ist ein neuer
-Zahlungsbefehl nicht erforderlich.285
+Zahlungsbefehl nicht erforderlich.286
 3 Der Pfandausfallschein gilt als Schuldanerkennung im Sinne von
 
-Artikel 82.286
+Artikel 82.287
 
 Fünfter Titel: Betreibung auf Konkurs
 I. Ordentliche Konkursbetreibung
-Art. 159287
+Art. 159288
 A. Konkursandrohung
 1. Zeitpunkt
 
@@ -4220,9 +4194,9 @@ die Angaben des Betreibungsbegehrens;
 
 das Datum des Zahlungsbefehls;
 
-3.288 die Anzeige, dass der Gläubiger nach Ablauf von 20 Tagen
+3.289 die Anzeige, dass der Gläubiger nach Ablauf von 20 Tagen
 das Konkursbegehren stellen kann;
-4.289 die Mitteilung, dass der Schuldner, welcher die Zulässigkeit
+4.290 die Mitteilung, dass der Schuldner, welcher die Zulässigkeit
 der Konkursbetreibung bestreiten will, innert zehn Tagen bei
 der Aufsichtsbehörde Beschwerde zu führen hat (Art. 17).
 2 Der Schuldner wird zugleich daran erinnert, dass er berechtigt ist,
@@ -4231,15 +4205,21 @@ einen Nachlassvertrag vorzuschlagen.
 
 285
 286
+287
+288
+289
+290
 
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-287 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-288 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-289 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 63
@@ -4251,13 +4231,13 @@ Schuldbetreibung und Konkurs
 Art. 161
 3. Zustellung
 
-1 Für die Zustellung der Konkursandrohung gilt Artikel 72.290
+1 Für die Zustellung der Konkursandrohung gilt Artikel 72.291
 2 Ein
 
 Doppel derselben wird dem Gläubiger zugestellt, sobald die
 Zustellung an den Schuldner erfolgt ist.
 
-3 ...291
+3 …292
 
 Art. 162
 B. Güterverzeichnis
@@ -4269,15 +4249,15 @@ Art. 163
 2. Vollzug
 
 1 Das Betreibungsamt nimmt das Güterverzeichnis auf. Es darf damit
-erst beginnen, wenn die Konkursandrohung zugestellt ist; ausgenommen sind die Fälle nach den Artikeln 83 Absatz 1 und 183.292
+erst beginnen, wenn die Konkursandrohung zugestellt ist; ausgenommen sind die Fälle nach den Artikeln 83 Absatz 1 und 183.293
 2 Die Artikel 90–92 finden entsprechende Anwendung.
 
-Art. 164293
+Art. 164294
 3. Wirkungen
 a. Pflichten
 des Schuldners
 
-1 Der Schuldner ist bei Straffolge (Art. 169 StGB294) verpflichtet,
+1 Der Schuldner ist bei Straffolge (Art. 169 StGB295) verpflichtet,
 dafür zu sorgen, dass die aufgezeichneten Vermögensstücke erhalten
 bleiben oder durch gleichwertige ersetzt werden; er darf jedoch davon
 so viel verbrauchen, als nach dem Ermessen des Betreibungsbeamten
@@ -4295,13 +4275,13 @@ Schuldners wird vom Betreibungsbeamten aufgehoben, wenn sämtliche betreibende G
 
 2 Sie erlischt von Gesetzes wegen vier Monate nach der Erstellung des
 
-Verzeichnisses.295
-290
+Verzeichnisses.296
 291
 292
 293
 294
 295
+296
 
 64
 
@@ -4332,7 +4312,7 @@ Zahlungsbefehls beim Konkursgerichte das Konkursbegehren stellen.
 2 Dieses Recht erlischt 15 Monate nach der Zustellung des Zahlungs-
 
 befehls. Ist Rechtsvorschlag erhoben worden, so steht diese Frist zwischen der Einleitung und der Erledigung eines dadurch veranlassten
-gerichtlichen Verfahrens still.296
+gerichtlichen Verfahrens still.297
 Art. 167
 2. Rückzug
 
@@ -4353,7 +4333,7 @@ für die Konkurskosten
 
 Art. 169
 mit der Einstellung des Konkurses mangels Aktiven (Art. 230) oder
-bis zum Schuldenruf (Art. 232) entstehen.297
+bis zum Schuldenruf (Art. 232) entstehen.298
 2 Das Gericht kann von dem Gläubiger einen entsprechenden Kosten-
 
 vorschuss verlangen.
@@ -4364,7 +4344,7 @@ Anordnungen
 Das Gericht kann sofort nach Anbringung des Konkursbegehrens die
 zur Wahrung der Rechte der Gläubiger notwendigen vorsorglichen
 Anordnungen treffen.
-Art. 171298
+Art. 171299
 
 D. Entscheid des
 Konkursgerichts
@@ -4374,13 +4354,13 @@ Das Gericht entscheidet ohne Aufschub, auch in Abwesenheit der
 Parteien. Es spricht die Konkurseröffnung aus, sofern nicht einer der
 in den Artikeln 172–173a erwähnten Fälle vorliegt.
 
-296
+297
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-297 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
 298 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+299 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 65
@@ -4398,7 +4378,7 @@ Das Gericht weist das Konkursbegehren ab:
 
 wenn die Konkursandrohung von der Aufsichtsbehörde aufgehoben ist;
 
-2.299 wenn dem Schuldner die Wiederherstellung einer Frist
+2.300 wenn dem Schuldner die Wiederherstellung einer Frist
 (Art. 33 Abs. 4) oder ein nachträglicher Rechtsvorschlag
 (Art. 77) bewilligt worden ist;
 3.
@@ -4416,15 +4396,15 @@ Nichtigkeitsgründen
 1 Wird von der Aufsichtsbehörde infolge einer Beschwerde oder vom
 
 Gericht gemäss Artikel 85 oder 85a Absatz 2 die Einstellung der
-Betreibung verfügt, so setzt das Gericht den Entscheid über den Konkurs aus.300
+Betreibung verfügt, so setzt das Gericht den Entscheid über den Konkurs aus.301
 2 Findet das Gericht von sich aus, dass im vorangegangenen Verfahren
 
 eine nichtige Verfügung (Art. 22 Abs. 1) erlassen wurde, so setzt es
-den Entscheid ebenfalls aus und überweist den Fall der Aufsichtsbehörde.301
+den Entscheid ebenfalls aus und überweist den Fall der Aufsichtsbehörde.302
 3 Der Beschluss der Aufsichtsbehörde wird dem Konkursgerichte mit-
 
 geteilt. Hierauf erfolgt das gerichtliche Erkenntnis.
-Art. 173a302
+Art. 173a303
 b. Wegen Einreichung eines
 Gesuches um
 Nachlass- oder
@@ -4444,15 +4424,15 @@ Nachlassvertrages bestehen; es überweist die Akten dem Nachlassrichter.
 
 Konkursrichter den Konkurs.
 
-299
+300
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-300 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
 301 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-302 Eingefügt durch Art. 12 des BG vom 28. Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218).
+302 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+303 Eingefügt durch Art. 12 des BG vom 28. Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
@@ -4462,15 +4442,15 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
-Art. 173b303
+Art. 173b304
 3bis. Verfahren
 bei Banken
 
 Betrifft das Konkursbegehren eine Bank oder einen Effektenhändler,
-so überweist das Konkursgericht die Akten an die Bankenkommission;
-diese verfährt nach den Artikeln 25–37g des Bankengesetzes vom
-8. November 1934304.
-Art. 174305
+so überweist das Konkursgericht die Akten an die Eidgenössische
+Finanzmarktaufsicht305; diese verfährt nach den Artikeln 25–37g des
+Bankengesetzes vom 8. November 1934306.
+Art. 174307
 
 4. Weiterziehung 1 Der Entscheid des Konkursgerichtes kann innert zehn Tagen nach
 
@@ -4506,10 +4486,16 @@ der Konkurseröffnung
 erkannt wird.
 2 Das Gericht stellt diesen Zeitpunkt im Konkurserkenntnis fest.
 
-Art. 176306
+Art. 176308
 F. Mitteilung
 der gerichtlichen
 Entscheide
+
+304
+305
+306
+307
+308
 
 1 Das Gericht teilt dem Betreibungs-, dem Konkurs-, dem Handels-
 
@@ -4526,14 +4512,14 @@ den Widerruf des Konkurses;
 
 den Schluss des Konkurses;
 
-303
-
 Eingefügt durch Ziff. II 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
 (AS 2004 2767 2776; BBl 2002 8060).
-304 SR 952.0
-305 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+SR 952.0
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-306 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 67
@@ -4553,7 +4539,7 @@ vorsorgliche Anordnungen.
 
 2 Der Konkurs ist spätestens zwei Tage nach Eröffnung im Grundbuch
 
-anzumerken.307
+anzumerken.309
 
 II. Wechselbetreibung
 Art. 177
@@ -4579,25 +4565,25 @@ stellt das Betreibungsamt dem Schuldner unverzüglich einen Zahlungsbefehl zu.
 
 die Angaben des Betreibungsbegehrens;
 
-2.308 die Aufforderung, den Gläubiger binnen fünf Tagen für die
+2.310 die Aufforderung, den Gläubiger binnen fünf Tagen für die
 Forderung samt Betreibungskosten zu befriedigen;
-3.309 die Mitteilung, dass der Schuldner Rechtsvorschlag erheben
+3.311 die Mitteilung, dass der Schuldner Rechtsvorschlag erheben
 (Art. 179) oder bei der Aufsichtsbehörde Beschwerde wegen
 Missachtung des Gesetzes führen kann (Art. 17 und 20);
-4.310 den Hinweis, dass der Gläubiger das Konkursbegehren stellen
+4.312 den Hinweis, dass der Gläubiger das Konkursbegehren stellen
 kann, wenn der Schuldner dem Zahlungsbefehl nicht nachkommt, obwohl er keinen Rechtsvorschlag erhoben hat oder
 sein Rechtsvorschlag beseitigt worden ist (Art. 188).
 3 Die Artikel 70 und 72 sind anwendbar.
 
-307
+309
 
 Fassung gemäss Ziff. I des BG vom 19. März 2004 (Anmerkung des Konkurses im
 Grundbuch), in Kraft seit 1. Jan. 2005 (AS 2004 4033 4034; BBl 2003 6501 6509).
-308 Fassung gemäss Art. 15 Ziff. 4 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft
+310 Fassung gemäss Art. 15 Ziff. 4 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft
 seit 1. Juli 1937 (SR 220 am Schluss).
-309 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+311 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-310 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+312 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 68
@@ -4606,7 +4592,7 @@ seit 1. Juli 1937 (SR 220 am Schluss).
 
 Bundesgesetz
 
-Art. 179311
+Art. 179313
 C. Rechtsvorschlag
 1. Frist und
 Form
@@ -4614,9 +4600,8 @@ Form
 1 Der Schuldner kann beim Betreibungsamt innert fünf Tagen nach
 
 Zustellung des Zahlungsbefehls schriftlich Rechtsvorschlag erheben;
-dabei muss er darlegen, dass eine der Voraussetzungen nach Artikel
-182 erfüllt ist. Auf Verlangen bescheinigt ihm das Betreibungsamt die
-Einreichung des Rechtsvorschlags gebührenfrei.
+dabei muss er darlegen, dass eine der Voraussetzungen nach Artikel 182 erfüllt ist. Auf Verlangen bescheinigt ihm das Betreibungsamt
+die Einreichung des Rechtsvorschlags gebührenfrei.
 2 Mit der im Rechtsvorschlag gegebenen Begründung verzichtet der
 
 Schuldner nicht auf weitere Einreden nach Artikel 182.
@@ -4634,7 +4619,7 @@ ein Rechtsvorschlag nicht eingegeben, so wird dies in derselben vorgemerkt.
 
 Rechtsvorschlags oder, falls ein solcher nicht erfolgte, unmittelbar
 nach Ablauf der Eingabefrist zugestellt.
-Art. 181312
+Art. 181314
 3. Vorlage an
 das Gericht
 
@@ -4657,14 +4642,13 @@ wenn Fälschung des Titels glaubhaft gemacht wird;
 
 3.
 
-wenn eine aus dem Wechselrechte hervorgehende Einrede
-begründet erscheint;
+wenn eine aus dem Wechselrechte hervorgehende Einrede begründet erscheint;
 
-311
+313
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-312 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+314 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 69
@@ -4673,11 +4657,10 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-4.313 wenn eine andere nach Artikel 1007 des Obligationenrechts314
-zulässige Einrede geltend gemacht wird, die glaubhaft
-erscheint; in diesem Falle muss jedoch die Forderungssumme
-in Geld oder Wertschriften hinterlegt oder eine gleichwertige
-Sicherheit geleistet werden.
+4.315 wenn eine andere nach Artikel 1007 OR316 zulässige Einrede
+geltend gemacht wird, die glaubhaft erscheint; in diesem Falle
+muss jedoch die Forderungssumme in Geld oder Wertschriften
+hinterlegt oder eine gleichwertige Sicherheit geleistet werden.
 Art. 183
 5. Verweigerung. 1 Verweigert das Gericht die Bewilligung des Rechtsvorschlages, so
 Vorsorgliche
@@ -4688,7 +4671,7 @@ des Güterverzeichnisses gemäss den Artikeln 162–165 anordnen.
 
 2 Das Gericht kann nötigenfalls auch dem Gläubiger eine Sicherheits-
 
-leistung auferlegen.315
+leistung auferlegen.317
 Art. 184
 6. Eröffnung des
 Entscheides.
@@ -4697,13 +4680,13 @@ Hinterlegung
 
 1 Der Entscheid über die Bewilligung des Rechtsvorschlags wird den
 
-Parteien sofort eröffnet.316
+Parteien sofort eröffnet.318
 2 Ist der Rechtsvorschlag nur nach Hinterlegung des streitigen Betra-
 
 ges bewilligt worden, so wird der Gläubiger aufgefordert, binnen zehn
 Tagen die Klage auf Zahlung anzuheben. Kommt der Gläubiger dieser
 Aufforderung nicht nach, so wird die Hinterlage zurückgegeben.
-Art. 185317
+Art. 185319
 7. Weiterziehung
 
 Der Entscheid über die Bewilligung des Rechtsvorschlags kann innert
@@ -4715,11 +4698,11 @@ Art. 186
 des bewilligten
 Rechtsvorschlages
 
-313
-314
 315
 316
 317
+318
+319
 
 70
 
@@ -4762,7 +4745,7 @@ Konkursbegehren stellen.
 des Zahlungsbefehls. Hat der Schuldner einen Rechtsvorschlag eingegeben, so fällt die Zeit zwischen der Eingabe desselben und dem Entscheid über dessen Bewilligung sowie, im Falle der Bewilligung, die
 Zeit zwischen der Anhebung und der gerichtlichen Erledigung der
 Klage nicht in Berechnung.
-Art. 189318
+Art. 189320
 F. Entscheid des
 Konkursgerichts
 
@@ -4779,7 +4762,7 @@ Art. 190
 A. Auf Antrag
 eines Gläubigers
 
-318
+320
 
 1 Ein Gläubiger kann ohne vorgängige Betreibung beim Gerichte die
 
@@ -4814,7 +4797,7 @@ Schuldbetreibung und Konkurs
 
 Schweiz einen Vertreter hat, mit Ansetzung einer kurzen Frist vor
 Gericht geladen und einvernommen.
-Art. 191319
+Art. 191321
 B. Auf Antrag
 des Schuldners
 
@@ -4824,15 +4807,15 @@ er sich beim Gericht zahlungsunfähig erklärt.
 2 Der Richter eröffnet den Konkurs, wenn keine Aussicht auf eine
 
 Schuldenbereinigung nach den Artikeln 333 ff. besteht.
-Art. 192320
+Art. 192322
 C. Gegen
 Kapitalgesellschaften und
 Genossenschaften
 
 Gegen Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften kann der
 Konkurs ohne vorgängige Betreibung in den Fällen eröffnet werden,
-die das Obligationenrecht321 vorsieht (Art. 725a, 764 Abs. 2, 817, 903
-OR).
+die OR323 vorsieht (Art. 725a, 764 Abs. 2, 817324, 903 OR).
+Art. 193325
 
 D. Gegen eine
 ausgeschlagene
@@ -4841,10 +4824,9 @@ Erbschaft
 
 1 Die zuständige Behörde benachrichtigt das Konkursgericht, wenn:
 
-Art. 193322
 1.
 
-alle Erben die Erbschaft ausgeschlagen haben oder die Ausschlagung zu vermuten ist (Art. 566 ff. und 573 ZGB323);
+alle Erben die Erbschaft ausgeschlagen haben oder die Ausschlagung zu vermuten ist (Art. 566 ff. und 573 ZGB326);
 
 2.
 
@@ -4858,26 +4840,28 @@ an.
 3 Auch ein Gläubiger oder ein Erbe kann die konkursamtliche Liqui-
 
 dation verlangen.
-Art. 194324
+Art. 194327
 E. Verfahren
 
-1 Die Artikel 169, 170 und 173a–176 sind auf die ohne vorgängige
-
-Betreibung erfolgten Konkurseröffnungen anwendbar. Bei Konkurseröffnung nach Artikel 192 ist jedoch Artikel 169 nicht anwendbar.
-319
-320
 321
 322
 323
 324
+325
+326
+327
 
 72
+
+1 Die Artikel 169, 170 und 173a–176 sind auf die ohne vorgängige
+Betreibung erfolgten Konkurseröffnungen anwendbar. Bei Konkurseröffnung nach Artikel 192 ist jedoch Artikel 169 nicht anwendbar.
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 SR 220
+Heute: Art. 820.
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 SR 210
@@ -4912,14 +4896,14 @@ dass dieser seine Konkurseingabe zurückzieht; oder
 
 3.
 
-ein Nachlassvertrag zustandegekommen ist.325
+ein Nachlassvertrag zustandegekommen ist.328
 
 2 Der Widerruf des Konkurses kann vom Ablauf der Eingabefrist an
 
 bis zum Schlusse des Verfahrens verfügt werden.
 3 Der Widerruf des Konkurses wird öffentlich bekanntgemacht.
 
-Art. 196326
+Art. 196329
 B. Bei ausgeschlagener
 Erbschaft
 
@@ -4939,15 +4923,15 @@ allgemeinen
 
 Konkurseröffnung gehört, bildet, gleichviel wo es sich befindet, eine
 einzige Masse (Konkursmasse), die zur gemeinsamen Befriedigung
-der Gläubiger dient.327
+der Gläubiger dient.330
 
-325
+328
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-326 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+329 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-327 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+330 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 73
@@ -4956,7 +4940,7 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-2 Vermögen, das dem Schuldner328 vor Schluss des Konkursverfah-
+2 Vermögen, das dem Schuldner331 vor Schluss des Konkursverfah-
 
 rens anfällt, gehört gleichfalls zur Konkursmasse.
 Art. 198
@@ -4977,7 +4961,7 @@ Konkurseröffnung noch nicht stattgefunden hat, und Arrestgegenstände fallen in
 Barbeträge, abgelieferte Beträge bei Forderungs- und
 Einkommenspfändung sowie der Erlös bereits verwerteter Vermögensstücke werden jedoch nach den Artikeln 144–150 verteilt, sofern
 die Fristen für den Pfändungsanschluss (Art. 110 und 111) abgelaufen
-sind; ein Überschuss fällt in die Konkursmasse.329
+sind; ein Überschuss fällt in die Konkursmasse.332
 
 Art. 200
 4. Anfechtungsansprüche
@@ -4998,7 +4982,7 @@ Art. 202
 6. Erlös aus
 fremden Sachen
 
-328
+331
 
 Wenn der Schuldner eine fremde Sache verkauft und zur Zeit der
 Konkurseröffnung den Kaufpreis noch nicht erhalten hat, so kann der
@@ -5008,7 +4992,7 @@ die Herausgabe des inzwischen von der Konkursverwaltung eingezogenen Kaufpreises
 
 Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
-329 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+332 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 74
@@ -5062,12 +5046,12 @@ gegenüber nur insoweit Befreiung, als das Geleistete in die Konkursmasse gelang
 
 des Konkurses, so ist der Leistende von der Schuldpflicht befreit,
 wenn ihm die Eröffnung des Konkurses nicht bekannt war.
-Art. 206330
+Art. 206333
 D. Betreibungen
 gegen den
 Schuldner
 
-330
+333
 
 1 Alle gegen den Schuldner hängigen Betreibungen sind aufgehoben,
 
@@ -5091,7 +5075,7 @@ oder Pfandverwertung fortgesetzt.
 3 Während des Konkursverfahrens kann der Schuldner keine weitere
 
 Konkurseröffnung wegen Zahlungsunfähigkeit beantragen (Art. 191).
-Art. 207331
+Art. 207334
 E. Einstellung
 von Zivilprozessen und
 Verwaltungsverfahren
@@ -5121,26 +5105,25 @@ der Schuldverpflichtungen
 1 Die
 
 Konkurseröffnung bewirkt gegenüber der Konkursmasse die
-Fälligkeit sämtlicher Schuldverpflichtungen des Schuldners mit Ausnahme derjenigen, die durch seine Grundstücke pfandrechtlich
-gedeckt sind. Der Gläubiger kann neben der Hauptforderung die
-Zinsen bis zum Eröffnungstage und die Betreibungskosten geltend
-machen.332
+Fälligkeit sämtlicher Schuldverpflichtungen des Schuldners mit Ausnahme derjenigen, die durch seine Grundstücke pfandrechtlich gedeckt sind. Der Gläubiger kann neben der Hauptforderung die Zinsen
+bis zum Eröffnungstage und die Betreibungskosten geltend machen.335
 
 2 Von noch nicht verfallenen unverzinslichen Forderungen wird der
 
 Zwischenzins (Diskonto) zu fünf vom Hundert in Abzug gebracht.
-Art. 209333
+Art. 209336
 B. Zinsenlauf
 
 1 Mit der Eröffnung des Konkurses hört gegenüber dem Schuldner der
 
 Zinsenlauf auf.
-331
+
+334
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-332 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
-333 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+335 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
+336 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 76
@@ -5153,7 +5136,7 @@ Bundesgesetz
 
 wertung weiter, soweit der Pfanderlös den Betrag der Forderung und
 des bis zur Konkurseröffnung aufgelaufenen Zinses übersteigt.
-Art. 210334
+Art. 210337
 C. Bedingte
 Forderungen
 
@@ -5162,9 +5145,8 @@ Forderungen
 zum vollen Betrag zugelassen; der Gläubiger ist jedoch zum Bezug
 des auf ihn entfallenden Anteils an der Konkursmasse nicht berechtigt,
 solange die Bedingung nicht erfüllt ist.
-2 Für Leibrentenforderungen gilt Artikel 518 Absatz 3 des Obligatio-
+2 Für Leibrentenforderungen gilt Artikel 518 Absatz 3 OR338.
 
-nenrechts335.
 Art. 211
 D. Umwandlung 1 Forderungen,
 von Forderungen
@@ -5176,24 +5158,23 @@ haben, werden in Geldforderungen von entsprechendem Werte umgewandelt.
 
 träge, die zur Zeit der Konkurseröffnung nicht oder nur teilweise
 erfüllt sind, anstelle des Schuldners zu erfüllen. Der Vertragspartner
-kann verlangen, dass ihm die Erfüllung sichergestellt werde.336
-2bis Das Recht der Konkursverwaltung nach Absatz 2 ist jedoch ausgeschlossen bei Fixgeschäften (Art. 108 Ziff. 3 OR1)) sowie bei
-Finanztermin-, Swap- und Optionsgeschäften, wenn der Wert der
-vertraglichen Leistungen im Zeitpunkt der Konkurseröffnung aufgrund von Markt- oder Börsenpreisen bestimmbar ist. Konkursverwaltung und Vertragspartner haben je das Recht, die Differenz zwischen
-dem vereinbarten Wert der vertraglichen Leistungen und deren
-Marktwert im Zeitpunkt der Konkurseröffnung geltend zu machen.337
+kann verlangen, dass ihm die Erfüllung sichergestellt werde.339
+2bis Das Recht der Konkursverwaltung nach Absatz 2 ist jedoch ausgeschlossen bei Fixgeschäften (Art. 108 Ziff. 3 OR1)) sowie bei Finanztermin-, Swap- und Optionsgeschäften, wenn der Wert der vertraglichen Leistungen im Zeitpunkt der Konkurseröffnung aufgrund
+von Markt- oder Börsenpreisen bestimmbar ist. Konkursverwaltung
+und Vertragspartner haben je das Recht, die Differenz zwischen dem
+vereinbarten Wert der vertraglichen Leistungen und deren Marktwert
+im Zeitpunkt der Konkurseröffnung geltend zu machen.340
 3 Vorbehalten bleiben die Bestimmungen anderer Bundesgesetze über
 
-die Auflösung von Vertragsverhältnissen im Konkurs sowie die
-Bestimmungen über den Eigentumsvorbehalt (Art. 715 und 716
-ZGB338).339
+die Auflösung von Vertragsverhältnissen im Konkurs sowie die Bestimmungen über den Eigentumsvorbehalt (Art. 715 und 716
+ZGB341).342
 
-334
-335
-336
 337
 338
 339
+340
+341
+342
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -5230,41 +5211,41 @@ F. Verrechnung
 dem Schuldner ihm gegenüber zusteht, verrechnen.
 2 Die Verrechnung ist jedoch ausgeschlossen:
 
-1.340 wenn ein Schuldner des Konkursiten erst nach der Konkurseröffnung dessen Gläubiger wird, es sei denn, er habe eine
+1.343 wenn ein Schuldner des Konkursiten erst nach der Konkurseröffnung dessen Gläubiger wird, es sei denn, er habe eine
 vorher eingegangene Verpflichtung erfüllt oder eine für die
 Schuld des Schuldners als Pfand haftende Sache eingelöst, an
 der ihm das Eigentum oder ein beschränktes dingliches Recht
-zusteht (Art. 110 Ziff. 1 OR341);
+zusteht (Art. 110 Ziff. 1 OR344);
 2.
 
 wenn ein Gläubiger des Schuldners erst nach der Konkurseröffnung Schuldner desselben oder der Konkursmasse wird.
 
 3.
 
-...342
+…345
 
 3 Die Verrechnung mit Forderungen aus Inhaberpapieren ist zulässig,
 
-wenn und soweit der Gläubiger nachweist, dass er sie in gutem Glauben vor der Konkurseröffnung erworben hat.343
+wenn und soweit der Gläubiger nachweist, dass er sie in gutem Glauben vor der Konkurseröffnung erworben hat.346
 4 Im Konkurs einer Kommanditgesellschaft, einer Aktiengesellschaft,
 
 einer Kommanditaktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft können nicht voll einbezahlte
 Beträge der Kommanditsumme oder des Gesellschaftskapitals sowie
-statutarische Beiträge an die Genossenschaft nicht verrechnet werden.344 345
+statutarische Beiträge an die Genossenschaft nicht verrechnet werden.347 348
 Art. 214
 2. Anfechtbarkeit
 
-340
-341
-342
 343
 344
 345
 346
+347
+348
+349
 
 78
 
-Die Verrechnung ist anfechtbar, wenn ein Schuldner des Konkursiten346 vor der Konkurseröffnung, aber in Kenntnis von der Zahlungsunfähigkeit des Konkursiten, eine Forderung an denselben
+Die Verrechnung ist anfechtbar, wenn ein Schuldner des Konkursiten349 vor der Konkurseröffnung, aber in Kenntnis von der Zahlungsunfähigkeit des Konkursiten, eine Forderung an denselben er-
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -5282,7 +5263,7 @@ Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
-erworben hat, um sich oder einem andern durch die Verrechnung unter
+worben hat, um sich oder einem andern durch die Verrechnung unter
 Beeinträchtigung der Konkursmasse einen Vorteil zuzuwenden.
 Art. 215
 G. Mitverpflichtungen des
@@ -5301,8 +5282,8 @@ geltend gemacht werden, auch wenn sie noch nicht fällig sind.
 2 Die
 
 Konkursmasse tritt für den von ihr bezahlten Betrag in die
-Rechte des Gläubigers gegenüber dem Hauptschuldner und den Mitbürgen ein (Art. 507 OR347). Wenn jedoch auch über den Hauptschuldner oder einen Mitbürgen der Konkurs eröffnet wird, so finden
-die Artikel 216 und 217 Anwendung.348
+Rechte des Gläubigers gegenüber dem Hauptschuldner und den Mitbürgen ein (Art. 507 OR350). Wenn jedoch auch über den Hauptschuldner oder einen Mitbürgen der Konkurs eröffnet wird, so finden
+die Artikel 216 und 217 Anwendung.351
 
 Art. 216
 net ist, so kann der Gläubiger in jedem Konkurse seine Forderung im
@@ -5336,8 +5317,8 @@ auf die Forderung entfallende Anteil an der Konkursmasse
 kommt dem Gläubiger bis zu seiner vollständigen Befriedigung zu.
 Aus dem Überschusse erhält ein rückgriffsberechtigter Mitverpflichteter den Betrag, den er bei selbständiger Geltendmachung des Rückgriffsrechtes erhalten würde. Der Rest verbleibt der Masse.
 
-347
-348
+350
+351
 
 SR 220
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -5359,8 +5340,7 @@ Teilhabern
 1 Wenn über eine Kollektivgesellschaft und einen Teilhaber derselben
 
 gleichzeitig der Konkurs eröffnet ist, so können die Gesellschaftsgläubiger im Konkurse des Teilhabers nur den im Konkurse der Gesellschaft unbezahlt gebliebenen Rest ihrer Forderungen geltend machen.
-Hinsichtlich der Zahlung dieser Restschuld durch die einzelnen
-Gesellschafter gelten die Bestimmungen der Artikel 216 und 217.
+Hinsichtlich der Zahlung dieser Restschuld durch die einzelnen Gesellschafter gelten die Bestimmungen der Artikel 216 und 217.
 2 Wenn über einen Teilhaber, nicht aber gleichzeitig über die Gesell-
 
 schaft der Konkurs eröffnet ist, so können die Gesellschaftsgläubiger
@@ -5368,7 +5348,7 @@ im Konkurse des Teilhabers ihre Forderungen im vollen Betrage geltend machen. De
 Konkursmasse eines Bürgen gewährten Rückgriffsrechte zu.
 3 Die Absätze 1 und 2 gelten sinngemäss für unbeschränkt haftende
 
-Teilhaber einer Kommanditgesellschaft.349
+Teilhaber einer Kommanditgesellschaft.352
 Art. 219
 H. Rangordnung
 der Gläubiger
@@ -5383,22 +5363,22 @@ Forderung verwendet.
 3 Der Rang der Grundpfandgläubiger und der Umfang der pfandrecht-
 
 lichen Sicherung für Zinse und andere Nebenforderungen bestimmt
-sich nach den Vorschriften über das Grundpfand.350
+sich nach den Vorschriften über das Grundpfand.353
 4 Die
 
 nicht pfandgesicherten Forderungen sowie der ungedeckte
 Betrag der pfandgesicherten Forderungen werden in folgender Rangordnung aus dem Erlös der ganzen übrigen Konkursmasse gedeckt:
 Erste Klasse
-a.351 Die Forderungen von Arbeitnehmern aus dem Arbeitsverhältnis, die in den letzten sechs Monaten vor der Konkurseröffnung entstanden oder fällig geworden sind, sowie die Forderungen wegen vorzeitiger Auflösung des Arbeitsverhältnisses
+a.354 Die Forderungen von Arbeitnehmern aus dem Arbeitsverhältnis, die in den letzten sechs Monaten vor der Konkurseröffnung entstanden oder fällig geworden sind, sowie die Forderungen wegen vorzeitiger Auflösung des Arbeitsverhältnisses
 infolge Konkurses des Arbeitgebers und die Rückforderungen
 von Kautionen.
 
-349
+352
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-350 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
-351 Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Arbeitnehmerforderungen), in Kraft
+353 Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (SR 210).
+354 Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Arbeitnehmerforderungen), in Kraft
 seit 1. Jan. 2005 (AS 2004 4031 4032; BBl 2003 6369 6377).
 
 80
@@ -5410,13 +5390,13 @@ Bundesgesetz
 b.
 
 Die Ansprüche der Versicherten nach dem Bundesgesetz vom
-20. März 1981352 über die Unfallversicherung sowie aus der
+20. März 1981355 über die Unfallversicherung sowie aus der
 nicht obligatorischen beruflichen Vorsorge und die Forderungen von Personalvorsorgeeinrichtungen gegenüber den angeschlossenen Arbeitgebern.
 
-c.353 Die familienrechtlichen Unterhalts- und Unterstützungsansprüche sowie die Unterhaltsbeiträge nach dem Partnerschaftsgesetz vom 18. Juni 2004354, die in den letzten sechs
+c.356 Die familienrechtlichen Unterhalts- und Unterstützungsansprüche sowie die Unterhaltsbeiträge nach dem Partnerschaftsgesetz vom 18. Juni 2004357, die in den letzten sechs
 Monaten vor der Konkurseröffnung entstanden und durch
 Geldzahlungen zu erfüllen sind.
-Zweite Klasse355
+Zweite Klasse358
 a.
 
 Die Forderungen von Personen, deren Vermögen kraft elterlicher Gewalt dem Schuldner anvertraut war, für alles, was
@@ -5427,10 +5407,10 @@ ihrem Ende veröffentlicht worden ist.
 b.
 
 Die Beitragsforderungen nach dem Bundesgesetz vom
-20. Dezember 1946356 über die Alters- und Hinterlassenenversicherung, dem Bundesgesetz vom 19. Juni 1959357 über
+20. Dezember 1946359 über die Alters- und Hinterlassenenversicherung, dem Bundesgesetz vom 19. Juni 1959360 über
 die Invalidenversicherung, dem Bundesgesetz vom 20. März
 1981 über die Unfallversicherung, dem Erwerbsersatzgesetz
-vom 25. September 1952358 und dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982359.
+vom 25. September 1952361 und dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982362.
 
 c.
 
@@ -5441,21 +5421,19 @@ d.
 
 Die Beiträge an die Familienausgleichskasse.
 
-Dritte Klasse
-Alle übrigen Forderungen.360
-5 Bei den in der ersten und zweiten Klasse gesetzten Fristen werden
+e.363 Die Steuerforderungen nach dem Mehrwertsteuergesetz vom
+12. Juni 2009364 mit Ausnahme der Forderungen aus Leistungen, die von Gesetzes wegen oder aufgrund behördlicher Anordnung erfolgen.
 
-nicht mitberechnet:
-
-352
-353
-354
 355
 356
 357
 358
 359
 360
+361
+362
+363
+364
 
 SR 832.20
 Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
@@ -5467,8 +5445,9 @@ SR 831.10
 SR 831.20
 SR 834.1
 SR 837.0
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Art. 111 Ziff. 2 des Mehrwertsteuergesetzes vom 12. Juni 2010, in Kraft
+seit 1. Jan. 2009 (SR 641.20).
+SR 641.20
 
 81
 
@@ -5476,6 +5455,11 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+Dritte Klasse
+Alle übrigen Forderungen.365
+5 Bei den in der ersten und zweiten Klasse gesetzten Fristen werden
+
+nicht mitberechnet:
 1.
 
 die Dauer eines vorausgegangenen Nachlassverfahrens;
@@ -5483,7 +5467,7 @@ die Dauer eines vorausgegangenen Nachlassverfahrens;
 2.
 
 die Dauer eines Konkursaufschubes nach den Artikeln 725a,
-764, 817 oder 903 des Obligationenrechts361;
+764, 817 oder 903 OR366;
 
 3.
 
@@ -5492,7 +5476,7 @@ die Dauer eines Prozesses über die Forderung;
 4.
 
 bei der konkursamtlichen Liquidation einer Erbschaft die Zeit
-zwischen dem Todestag und der Anordnung der Liquidation.362
+zwischen dem Todestag und der Anordnung der Liquidation.367
 
 Art. 220
 I. Verhältnis
@@ -5505,7 +5489,7 @@ auf den Erlös, wenn die Gläubiger der vorhergehenden Klasse befriedigt sind.
 
 Siebenter Titel: Konkursverfahren
 I. Feststellung der Konkursmasse und Bestimmung des
-Verfahrens363
+Verfahrens368
 Art. 221
 A. Inventaraufnahme
 
@@ -5513,50 +5497,47 @@ A. Inventaraufnahme
 
 kursamt zur Aufnahme des Inventars über das zur Konkursmasse
 gehörende Vermögen und trifft die zur Sicherung desselben erforderlichen Massnahmen.
-2 ...364
+2 …369
 
-Art. 222365
-B. Auskunftsund Herausgabepflicht
-
-1 Der Schuldner ist bei Straffolge verpflichtet, dem Konkursamt alle
-
-seine Vermögensgegenstände anzugeben und zur Verfügung zu stellen
-(Art. 163 Ziff. 1 und 323 Ziff. 4 StGB366).
-2 Ist der Schuldner gestorben oder flüchtig, so obliegen allen erwach-
-
-senen Personen, die mit ihm in gemeinsamem Haushalt gelebt haben,
-unter Straffolge dieselben Pflichten (Art. 324 Ziff. 1 StGB).
-361
-362
-363
-364
 365
 366
+367
+368
+369
 
 82
 
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 SR 220
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 311.0
 
 281.1
 
 Bundesgesetz
 
+Art. 222370
+B. Auskunftsund Herausgabepflicht
+
+1 Der Schuldner ist bei Straffolge verpflichtet, dem Konkursamt alle
+
+seine Vermögensgegenstände anzugeben und zur Verfügung zu stellen
+(Art. 163 Ziff. 1 und 323 Ziff. 4 StGB371).
+2 Ist der Schuldner gestorben oder flüchtig, so obliegen allen erwach-
+
+senen Personen, die mit ihm in gemeinsamem Haushalt gelebt haben,
+unter Straffolge dieselben Pflichten (Art. 324 Ziff. 1 StGB).
 3 Die nach den Absätzen 1 und 2 Verpflichteten müssen dem Beamten
 
 auf Verlangen die Räumlichkeiten und Behältnisse öffnen. Der Beamte kann nötigenfalls die Polizeigewalt in Anspruch nehmen.
 4 Dritte, die Vermögensgegenstände des Schuldners verwahren oder
 
-bei denen dieser Guthaben hat, sind bei Straffolge im gleichen
-Umfang auskunfts- und herausgabepflichtig wie der Schuldner
-(Art. 324 Ziff. 5 StGB).
+bei denen dieser Guthaben hat, sind bei Straffolge im gleichen Umfang auskunfts- und herausgabepflichtig wie der Schuldner (Art. 324
+Ziff. 5 StGB).
 5 Behörden
 
 sind im gleichen Umfang auskunftspflichtig wie der
@@ -5589,15 +5570,12 @@ D. Kompetenzstücke
 
 Die in Artikel 92 bezeichneten Vermögensteile werden dem Schuldner
 zur freien Verfügung überlassen, aber gleichwohl im Inventar aufgezeichnet.
-Art. 225
 
-E. Rechte
-Dritter
-1. An Fahrnis
+370
 
-Sachen, welche als Eigentum dritter Personen bezeichnet oder von
-dritten Personen als ihr Eigentum beansprucht werden, sind unter
-Vormerkung dieses Umstandes gleichwohl im Inventar aufzuzeichnen.
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+371 SR 311.0
 
 83
 
@@ -5605,7 +5583,16 @@ Vormerkung dieses Umstandes gleichwohl im Inventar aufzuzeichnen.
 
 Schuldbetreibung und Konkurs
 
-Art. 226367
+Art. 225
+E. Rechte
+Dritter
+1. An Fahrnis
+
+Sachen, welche als Eigentum dritter Personen bezeichnet oder von
+dritten Personen als ihr Eigentum beansprucht werden, sind unter
+Vormerkung dieses Umstandes gleichwohl im Inventar aufzuzeichnen.
+Art. 226372
+
 2. An Grundstücken
 
 Die im Grundbuch eingetragenen Rechte Dritter an Grundstücken des
@@ -5633,64 +5620,58 @@ H. Mitwirkung
 und Unterhalt
 des Schuldners
 
-1 Der Schuldner ist bei Straffolge (Art. 323 Ziff. 5 StGB368) verpflich-
+1 Der Schuldner ist bei Straffolge (Art. 323 Ziff. 5 StGB373) verpflich-
 
 tet, während des Konkursverfahrens zur Verfügung der Konkursverwaltung zu stehen; er kann dieser Pflicht nur durch besondere Erlaubnis enthoben werden. Nötigenfalls wird er mit Hilfe der Polizeigewalt
 zur Stelle gebracht. Die Konkursverwaltung macht ihn darauf und auf
-die Straffolge ausdrücklich aufmerksam.369
+die Straffolge ausdrücklich aufmerksam.374
 2 Die Konkursverwaltung kann dem Schuldner, namentlich wenn sie
 
 ihn anhält, zu ihrer Verfügung zu bleiben, einen billigen Unterhaltsbeitrag gewähren.
 3 Die Konkursverwaltung bestimmt, unter welchen Bedingungen und
 
 wie lange der Schuldner und seine Familie in der bisherigen Wohnung
-verbleiben dürfen, sofern diese zur Konkursmasse gehört.370
-Art. 230
-I. Einstellung des 1 Reicht die Konkursmasse voraussichtlich nicht aus, um die Kosten
-Konkursfür ein summarisches Verfahren zu decken, so verfügt das Konkursverfahrens
-mangels Aktiven gericht auf Antrag des Konkursamtes die Einstellung des Konkursver1. Im
-fahrens.371
-allgemeinen
+verbleiben dürfen, sofern diese zur Konkursmasse gehört.375
 
-367
-368
-369
-370
-371
+372
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+373 SR 311.0
+374 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+375 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 
 84
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
 
 281.1
 
 Bundesgesetz
 
+Art. 230
+I. Einstellung des 1 Reicht die Konkursmasse voraussichtlich nicht aus, um die Kosten
+Konkursfür ein summarisches Verfahren zu decken, so verfügt das Konkursverfahrens
+mangels Aktiven gericht auf Antrag des Konkursamtes die Einstellung des Konkursver1. Im
+fahrens.376
+allgemeinen
 2 Das Konkursamt macht die Einstellung öffentlich bekannt. In der
 
 Publikation weist es darauf hin, dass das Verfahren geschlossen wird,
 wenn nicht innert zehn Tagen ein Gläubiger die Durchführung des
 Konkursverfahrens verlangt und die festgelegte Sicherheit für den
-durch die Konkursmasse nicht gedeckten Teil der Kosten leistet.372
+durch die Konkursmasse nicht gedeckten Teil der Kosten leistet.377
 3 Nach
 
 der Einstellung des Konkursverfahrens kann der Schuldner
-während zwei Jahren auch auf Pfändung betrieben werden.373
+während zwei Jahren auch auf Pfändung betrieben werden.378
 
 4 Die vor der Konkurseröffnung eingeleiteten Betreibungen leben nach
 
 der Einstellung des Konkurses wieder auf. Die Zeit zwischen der
 Eröffnung und der Einstellung des Konkurses wird dabei für alle
-Fristen dieses Gesetzes nicht mitberechnet.374
-Art. 230a375
+Fristen dieses Gesetzes nicht mitberechnet.379
+Art. 230a380
 2. Bei ausgeschlagener
 Erbschaft und
 bei juristischen
@@ -5711,22 +5692,23 @@ Verwertung seines Pfandes verlangen. Das Amt setzt dafür eine Frist.
 
 verlangt kein Gläubiger fristgemäss die Verwertung seines Pfandes, so
 werden die Aktiven nach Abzug der Kosten mit den darauf haftenden
-Lasten, jedoch ohne die persönliche Schuldpflicht, auf den Staat
-übertragen, wenn die zuständige kantonale Behörde die Übertragung
-nicht ablehnt.
-4 Lehnt die zuständige kantonale Behörde die Übertragung ab, so ver-
+Lasten, jedoch ohne die persönliche Schuldpflicht, auf den Staat über-
 
-wertet das Konkursamt die Aktiven.
-
-372
+376
+377
+378
+379
+380
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-373 Eingefügt durch Art. 15 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
-(AS 1950 I 57 71; BBl 1948 I 1218).
-374 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-375 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+Eingefügt durch Art. 15 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
+(AS 1950 I 57 71; BBl 1948 I 1218).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 85
@@ -5735,7 +5717,12 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-Art. 231376
+tragen, wenn die zuständige kantonale Behörde die Übertragung nicht
+ablehnt.
+4 Lehnt die zuständige kantonale Behörde die Übertragung ab, so ver-
+
+wertet das Konkursamt die Aktiven.
+Art. 231381
 K. Summarisches Konkursverfahren
 
 1 Das Konkursamt beantragt dem Konkursgericht das summarische
@@ -5759,17 +5746,20 @@ Sicherheit leistet.
 summarische Konkursverfahren wird nach den Vorschriften
 über das ordentliche Verfahren durchgeführt, vorbehältlich folgender
 Ausnahmen:
+
+381
+
+86
+
 1.
 
-Gläubigerversammlungen werden in der Regel nicht einberufen. Erscheint jedoch aufgrund besonderer Umstände eine
-Anhörung der Gläubiger als wünschenswert, so kann das Konkursamt diese zu einer Versammlung einladen oder einen
+Gläubigerversammlungen werden in der Regel nicht einberufen. Erscheint jedoch aufgrund besonderer Umstände eine Anhörung der Gläubiger als wünschenswert, so kann das Konkursamt diese zu einer Versammlung einladen oder einen
 Gläubigerbeschluss auf dem Zirkularweg herbeiführen.
 
 2.
 
 Nach Ablauf der Eingabefrist (Art. 232 Abs. 2 Ziff. 2) führt
-das Konkursamt die Verwertung durch; es berücksichtigt
-dabei Artikel 256 Absätze 2–4 und wahrt die Interessen der
+das Konkursamt die Verwertung durch; es berücksichtigt dabei Artikel 256 Absätze 2–4 und wahrt die Interessen der
 Gläubiger bestmöglich. Grundstücke darf es erst verwerten,
 wenn das Lastenverzeichnis erstellt ist.
 
@@ -5782,29 +5772,22 @@ und legt dieses zusammen mit dem Kollokationsplan auf.
 
 Die Verteilungsliste braucht nicht aufgelegt zu werden.
 
-II. Schuldenruf377
-Art. 232
-A. Öffentliche
-Bekanntmachung
-
-376
-
-1 Das
-
-Konkursamt macht die Eröffnung des Konkurses öffentlich
-bekannt, sobald feststeht, ob dieser im ordentlichen oder im summarischen Verfahren durchgeführt wird.378
-
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-377 Ursprünglich vor Art. 231.
-378 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-86
 
 281.1
 
 Bundesgesetz
+
+II. Schuldenruf382
+Art. 232
+A. Öffentliche
+Bekanntmachung
+
+1 Das
+
+Konkursamt macht die Eröffnung des Konkurses öffentlich
+bekannt, sobald feststeht, ob dieser im ordentlichen oder im summarischen Verfahren durchgeführt wird.383
 
 2 Die Bekanntmachung enthält:
 
@@ -5813,50 +5796,35 @@ Bundesgesetz
 die Bezeichnung des Schuldners und seines Wohnortes sowie
 des Zeitpunktes der Konkurseröffnung;
 
-2.379 die Aufforderung an die Gläubiger des Schuldners und an alle,
+2.384 die Aufforderung an die Gläubiger des Schuldners und an alle,
 die Ansprüche auf die in seinem Besitz befindlichen Vermögensstücke haben, ihre Forderungen oder Ansprüche samt
-Beweismitteln (Schuldscheine. Buchauszüge usw.) innert
-einem Monat nach der Bekanntmachung dem Konkursamt einzugeben;
-3.380 die Aufforderung an die Schuldner des Konkursiten, sich
-innert der gleichen Frist beim Konkursamt zu melden, sowie
-den Hinweis auf die Straffolge bei Unterlassung (Art. 324
-Ziff. 2 StGB381);
-4.382 die Aufforderung an Personen, die Sachen des Schuldners als
-Pfandgläubiger oder aus anderen Gründen besitzen, diese
-Sachen innert der gleichen Frist dem Konkursamt zur Verfügung zu stellen, sowie den Hinweis auf die Straffolge bei
-Unterlassung (Art. 324 Ziff. 3 StGB) und darauf, dass das
-Vorzugsrecht erlischt, wenn die Meldung ungerechtfertigt
-unterbleibt;
-5.383 die Einladung zu einer ersten Gläubigerversammlung, die spätestens 20 Tage nach der öffentlichen Bekanntmachung stattfinden muss und der auch Mitschuldner und Bürgen des
+Beweismitteln (Schuldscheine. Buchauszüge usw.) innert einem Monat nach der Bekanntmachung dem Konkursamt einzugeben;
+3.385 die Aufforderung an die Schuldner des Konkursiten, sich innert der gleichen Frist beim Konkursamt zu melden, sowie den
+Hinweis auf die Straffolge bei Unterlassung (Art. 324 Ziff. 2
+StGB386);
+4.387 die Aufforderung an Personen, die Sachen des Schuldners als
+Pfandgläubiger oder aus anderen Gründen besitzen, diese Sachen innert der gleichen Frist dem Konkursamt zur Verfügung
+zu stellen, sowie den Hinweis auf die Straffolge bei Unterlassung (Art. 324 Ziff. 3 StGB) und darauf, dass das Vorzugsrecht erlischt, wenn die Meldung ungerechtfertigt unterbleibt;
+5.388 die Einladung zu einer ersten Gläubigerversammlung, die spätestens 20 Tage nach der öffentlichen Bekanntmachung stattfinden muss und der auch Mitschuldner und Bürgen des
 Schuldners sowie Gewährspflichtige beiwohnen können;
-6.384 den Hinweis, dass für Beteiligte, die im Ausland wohnen, das
-Konkursamt als Zustellungsort gilt, solange sie nicht einen
-anderen Zustellungsort in der Schweiz bezeichnen.
-Art. 233385
-B. Spezialanzeige an die
-Gläubiger
 
-379
-380
-381
 382
 383
 384
 385
+386
+387
+388
 
-Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt das
-Konkursamt ein Exemplar der Bekanntmachung mit uneingeschriebenem Brief zu.
-
+Ursprünglich vor Art. 231.
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 SR 311.0
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -5867,7 +5835,16 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-Art. 234386
+6.389 den Hinweis, dass für Beteiligte, die im Ausland wohnen, das
+Konkursamt als Zustellungsort gilt, solange sie nicht einen anderen Zustellungsort in der Schweiz bezeichnen.
+Art. 233390
+B. Spezialanzeige an die
+Gläubiger
+
+Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt das
+Konkursamt ein Exemplar der Bekanntmachung mit uneingeschriebenem Brief zu.
+Art. 234391
+
 C. Besondere
 Fälle
 
@@ -5880,8 +5857,7 @@ Gläubiger keine neue Eingabe machen müssen.
 III. Verwaltung
 Art. 235
 A. Erste Gläubigerversammlung
-1. Konstituierung und
-Beschlussfähigkeit
+1. Konstituierung und Beschlussfähigkeit
 
 1 In der ersten Gläubigerversammlung leitet ein Konkursbeamter die
 
@@ -5902,8 +5878,26 @@ Gläubiger ausmachen.
 
 menden Gläubiger. Bei Stimmengleichheit hat der Vorsitzende den
 Stichentscheid. Wird die Berechnung der Stimmen beanstandet, so
-entscheidet das Büro.387
-Art. 236388
+entscheidet das Büro.392
+
+389
+
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+390 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+391 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+392 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+88
+
+281.1
+
+Bundesgesetz
+
+Art. 236393
 2. Beschlussunfähigkeit
 
 Ist die Versammlung nicht beschlussfähig, so stellt das Konkursamt
@@ -5915,42 +5909,24 @@ Art. 237
 a. Einsetzung
 von Konkursverwaltung und
 Gläubigerausschuss
-386
 
 1 Ist die Gläubigerversammlung beschlussfähig, so erstattet ihr das
 
-Konkursamt Bericht über die Aufnahme des Inventars und den
-Bestand der Masse.
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-387 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-388 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-88
-
-281.1
-
-Bundesgesetz
-
+Konkursamt Bericht über die Aufnahme des Inventars und den Bestand der Masse.
 2 Die Versammlung entscheidet, ob sie das Konkursamt oder eine oder
 
 mehrere von ihr zu wählende Personen als Konkursverwaltung einsetzen wolle.
 3 Im einen wie im andern Fall kann die Versammlung aus ihrer Mitte
 
 einen Gläubigerausschuss wählen; dieser hat, sofern die Versammlung
-nichts anderes beschliesst, folgende Aufgaben:389
+nichts anderes beschliesst, folgende Aufgaben:394
 1.
 
 Beaufsichtigung der Geschäftsführung der Konkursverwaltung, Begutachtung der von dieser vorgelegten Fragen, Einspruch gegen jede den Interessen der Gläubiger zuwiderlaufende Massregel;
 
 2.
 
-Ermächtigung zur Fortsetzung des vom Gemeinschuldner
-betriebenen Handels oder Gewerbes mit Festsetzung der
-Bedingungen;
+Ermächtigung zur Fortsetzung des vom Gemeinschuldner betriebenen Handels oder Gewerbes mit Festsetzung der Bedingungen;
 
 3.
 
@@ -5975,7 +5951,23 @@ Fragen
 
 nen Aufschub duldet, Beschlüsse fassen, insbesondere über die Fortsetzung des Gewerbes oder Handels des Gemeinschuldners, über die
 Frage, ob Werkstätten, Magazine oder Wirtschaftsräume des Gemeinschuldners offen bleiben sollen, über die Fortsetzung schwebender
-Prozesse, über die Vornahme von freihändigen Verkäufen390.
+Prozesse, über die Vornahme von freihändigen Verkäufen395.
+
+393
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+394 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+395 Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+89
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 2 Wenn der Gemeinschuldner einen Nachlassvertrag vorschlägt, kann
 
 die Gläubigerversammlung die Verwertung einstellen.
@@ -5985,22 +5977,7 @@ Art. 239
 1 Gegen
 
 Beschlüsse der Gläubigerversammlung kann innert fünf
-Tagen bei der Aufsichtsbehörde Beschwerde geführt werden.391
-
-389
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-390 Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
-391 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-89
-
-281.1
-
-Schuldbetreibung und Konkurs
+Tagen bei der Aufsichtsbehörde Beschwerde geführt werden.396
 
 2 Die Aufsichtsbehörde entscheidet innerhalb kurzer Frist, nach Anhö-
 
@@ -6015,14 +5992,14 @@ Allgemeinen
 Die Konkursverwaltung hat alle zur Erhaltung und Verwertung der
 Masse gehörenden Geschäfte zu besorgen; sie vertritt die Masse vor
 Gericht.
-Art. 241392
+Art. 241397
 
 2. Stellung der
 ausseramtlichen
 Konkursverwaltung
 
 Die Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4 sowie die Artikel 17–19, 34 und 35 gelten auch für die ausseramtliche Konkursverwaltung.
-Art. 242393
+Art. 242398
 
 3. Aussonderung
 und Admassierung
@@ -6043,23 +6020,17 @@ Art. 243
 4. Forderungseinzug.
 Notverkauf
 
+396
+
 1 Unbestrittene fällige Guthaben der Masse werden von der Konkurs-
 
 verwaltung, nötigenfalls auf dem Betreibungswege, eingezogen.
-2 Die Konkursverwaltung verwertet ohne Aufschub Gegenstände, die
-
-schneller Wertverminderung ausgesetzt sind, einen kostspieligen
-Unterhalt erfordern oder unverhältnismässig hohe Aufbewahrungskosten verursachen. Zudem kann sie anordnen, dass Wertpapiere und
-andere Gegenstände, die einen Börsen- oder einen Marktpreis haben,
-sofort verwertet werden.394
-
-392
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-393 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+397 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-394 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+398 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 90
@@ -6068,6 +6039,12 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
+2 Die Konkursverwaltung verwertet ohne Aufschub Gegenstände, die
+
+schneller Wertverminderung ausgesetzt sind, einen kostspieligen
+Unterhalt erfordern oder unverhältnismässig hohe Aufbewahrungskosten verursachen. Zudem kann sie anordnen, dass Wertpapiere und
+andere Gegenstände, die einen Börsen- oder einen Marktpreis haben,
+sofort verwertet werden.399
 3 Die übrigen Bestandteile der Masse werden verwertet, nachdem die
 
 zweite Gläubigerversammlung stattgefunden hat.
@@ -6088,7 +6065,7 @@ B. Entscheid
 
 Die Konkursverwaltung entscheidet über die Anerkennung der Forderungen. Sie ist hierbei an die Erklärung des Gemeinschuldners nicht
 gebunden.
-Art. 246395
+Art. 246400
 
 C. Aufnahme
 von Amtes
@@ -6097,7 +6074,7 @@ wegen
 Die aus dem Grundbuch ersichtlichen Forderungen werden samt dem
 laufenden Zins in die Konkursforderungen aufgenommen, auch wenn
 sie nicht eingegeben worden sind.
-Art. 247396
+Art. 247401
 
 D. Kollokationsplan
 1. Erstellung
@@ -6109,20 +6086,14 @@ verwaltung den Plan für die Rangordnung der Gläubiger (Kollokationsplan, Art. 
 Frist ein Verzeichnis der darauf ruhenden Lasten (Pfandrechte,
 Dienstbarkeiten, Grundlasten und vorgemerkte persönliche Rechte).
 Das Lastenverzeichnis bildet Bestandteil des Kollokationsplanes.
-3 Ist ein Gläubigerausschuss ernannt worden, so unterbreitet ihm die
 
-Konkursverwaltung den Kollokationsplan und das Lastenverzeichnis
-zur Genehmigung; Änderungen kann der Ausschuss innert zehn Tagen
-anbringen.
-4 Die Aufsichtsbehörde kann die Fristen dieses Artikels wenn nötig
-
-verlängern.
-
-395
+399
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-396 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+400 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+401 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 91
@@ -6131,27 +6102,35 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+3 Ist ein Gläubigerausschuss ernannt worden, so unterbreitet ihm die
+
+Konkursverwaltung den Kollokationsplan und das Lastenverzeichnis
+zur Genehmigung; Änderungen kann der Ausschuss innert zehn Tagen
+anbringen.
+4 Die Aufsichtsbehörde kann die Fristen dieses Artikels wenn nötig
+
+verlängern.
 Art. 248
 2. Abgewiesene
 Forderungen
 
 Im Kollokationsplan werden auch die abgewiesenen Forderungen, mit
 Angabe des Abweisungsgrundes, vorgemerkt.
-Art. 249
 
 3. Auflage und
 Spezialanzeigen
 
 1 Der Kollokationsplan wird beim Konkursamte zur Einsicht aufge-
 
+Art. 249
 legt.
-2 Die Konkursverwaltung macht die Auflage397 öffentlich bekannt.
+2 Die Konkursverwaltung macht die Auflage402 öffentlich bekannt.
 3 Jedem Gläubiger, dessen Forderung ganz oder teilweise abgewiesen
 
 worden ist oder welcher nicht den beanspruchten Rang erhalten hat,
 wird die Auflage des Kollokationsplanes und die Abweisung seiner
 Forderung besonders angezeigt.
-Art. 250398
+Art. 250403
 4. Kollokationsklage
 
 1 Ein Gläubiger, der den Kollokationsplan anfechten will, weil seine
@@ -6166,6 +6145,19 @@ Beklagten an der Konkursmasse herabgesetzt wird, zur Befriedigung
 des Klägers bis zur vollen Deckung seiner Forderung einschliesslich
 der Prozesskosten. Ein Überschuss wird nach dem berichtigten Kollokationsplan verteilt.
 3 Der Prozess wird im beschleunigten Verfahren durchgeführt.
+
+402
+
+Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+403 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+92
+
+281.1
+
+Bundesgesetz
 
 Art. 251
 5. Verspätete
@@ -6183,20 +6175,6 @@ angehalten werden.
 3 Auf Abschlagsverteilungen, welche vor seiner Anmeldung stattge-
 
 funden haben, hat derselbe keinen Anspruch.
-
-397
-
-Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
-398 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-92
-
-281.1
-
-Bundesgesetz
-
 4 Hält
 
 die Konkursverwaltung eine verspätete Konkurseingabe für
@@ -6214,14 +6192,13 @@ Gläubigerversammlung
 
 tung die Gläubiger, deren Forderungen nicht bereits rechtskräftig
 abgewiesen sind, zu einer zweiten Versammlung ein. Die Einladung
-muss mindestens 20 Tage vor der Versammlung verschickt werden.399
+muss mindestens 20 Tage vor der Versammlung verschickt werden.404
 2 Soll in dieser Versammlung über einen Nachlassvertrag verhandelt
 
-werden, so wird dies in der Einladung angezeigt.400
+werden, so wird dies in der Einladung angezeigt.405
 3 Ein Mitglied der Konkursverwaltung führt in der Versammlung den
 
-Vorsitz. Der Artikel 235 Absätze 3 und 4 findet entsprechende
-Anwendung.
+Vorsitz. Der Artikel 235 Absätze 3 und 4 findet entsprechende Anwendung.
 Art. 253
 2. Befugnisse
 
@@ -6233,19 +6210,12 @@ Stand der Aktiven und Passiven.
 
 waltung und, gegebenen Falles, des Gläubigerausschusses und ordnet
 unbeschränkt alles Weitere für die Durchführung des Konkurses an.
-Art. 254401
-3. Beschlussunfähigkeit
 
-Ist die Versammlung nicht beschlussfähig, so stellt die Konkursverwaltung dies fest und orientiert die anwesenden Gläubiger über den
-Stand der Masse. Die bisherige Konkursverwaltung und der Gläubigerausschuss bleiben bis zum Schluss des Verfahrens im Amt.
-
-399
+404
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-400 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-401 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+405 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 93
@@ -6254,13 +6224,19 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
-Art. 255402
+Art. 254406
+3. Beschlussunfähigkeit
+
+Ist die Versammlung nicht beschlussfähig, so stellt die Konkursverwaltung dies fest und orientiert die anwesenden Gläubiger über den
+Stand der Masse. Die bisherige Konkursverwaltung und der Gläubigerausschuss bleiben bis zum Schluss des Verfahrens im Amt.
+Art. 255407
+
 B. Weitere
 Gläubigerversammlungen
 
 Weitere Gläubigerversammlungen werden einberufen, wenn ein Viertel der Gläubiger oder der Gläubigerausschuss es verlangt oder wenn
 die Konkursverwaltung es für notwendig hält.
-Art. 255a403
+Art. 255a408
 
 C. Zirkularbeschluss
 
@@ -6274,12 +6250,10 @@ sie ihre Anträge zudem öffentlich bekannt machen.
 Art. 256
 D. Verwertungsmodus
 
-1 Die
+1 Die zur Masse gehörenden Vermögensgegenstände werden auf An-
 
-zur Masse gehörenden Vermögensgegenstände werden auf
-Anordnung der Konkursverwaltung öffentlich versteigert oder, falls
-die Gläubiger es beschliessen, freihändig verkauft.
-
+ordnung der Konkursverwaltung öffentlich versteigert oder, falls die
+Gläubiger es beschliessen, freihändig verkauft.
 2 Verpfändete
 
 Vermögensstücke dürfen nur mit Zustimmung der
@@ -6290,17 +6264,39 @@ verwertet werden.
 
 von bedeutendem Wert und Grundstücke
 dürfen nur freihändig verkauft werden, wenn die Gläubiger vorher
-Gelegenheit erhalten haben, höhere Angebote zu machen.404
+Gelegenheit erhalten haben, höhere Angebote zu machen.409
 
 4 Anfechtungsansprüche nach den Artikeln 286–288 dürfen weder ver-
 
-steigert noch sonstwie veräussert werden.405
+steigert noch sonstwie veräussert werden.410
+
+406
+407
+408
+409
+410
+
+94
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+281.1
+
+Bundesgesetz
+
 Art. 257
 E. Versteigerung
 1. Öffentliche
 Bekanntmachung
-
-402
 
 1 Ort,
 
@@ -6311,25 +6307,10 @@ Tag und Stunde der Steigerung werden öffentlich bekanntgemacht.
 Grundstücke zu verwerten, so erfolgt die Bekanntmachung
 mindestens einen Monat vor dem Steigerungstage und es wird in derselben der Tag angegeben, von welchem an die Steigerungsbedingungen beim Konkursamte zur Einsicht aufgelegt sein werden.
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-403 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-404 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-405 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-94
-
-281.1
-
-Bundesgesetz
-
 3 Den
 
 Grundpfandgläubigern werden Exemplare der Bekanntmachung, mit Angabe der Schätzungssumme, besonders zugestellt.
-Art. 258406
+Art. 258411
 
 2. Zuschlag
 
@@ -6341,8 +6322,8 @@ Meistbietenden zugeschlagen.
 2 Für die Verwertung eines Grundstücks gilt Artikel 142 Absätze 1
 
 und 3. Die Gläubiger können zudem beschliessen, dass für die erste
-Versteigerung ein Mindestangebot festgesetzt wird.407
-Art. 259408
+Versteigerung ein Mindestangebot festgesetzt wird.412
+Art. 259413
 3. Steigerungsbedingungen
 
 Für die Steigerungsbedingungen gelten die Artikel 128, 129, 132a,
@@ -6366,25 +6347,17 @@ die Masse abzuliefern.
 3 Verzichtet die Gesamtheit der Gläubiger auf die Geltendmachung
 
 und verlangt auch kein Gläubiger die Abtretung, so können solche
-Ansprüche nach Artikel 256 verwertet werden.409
+Ansprüche nach Artikel 256 verwertet werden.414
 
-VI. Verteilung
-Art. 261
-A. Verteilungsliste und
-Schlussrechnung
-
-Nach Eingang des Erlöses der ganzen Konkursmasse und nachdem der
-Kollokationsplan in Rechtskraft erwachsen ist, stellt die Konkursverwaltung die Verteilungsliste und die Schlussrechnung auf.
-
-406
+411
 
 Fassung gemäss Art. 16 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
 (AS 1950 I 57 71; BBl 1948 I 1218).
-407 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+412 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-408 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+413 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-409 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+414 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 95
@@ -6393,7 +6366,15 @@ Fassung gemäss Art. 16 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950
 
 Schuldbetreibung und Konkurs
 
-Art. 262410
+VI. Verteilung
+Art. 261
+A. Verteilungsliste und
+Schlussrechnung
+
+Nach Eingang des Erlöses der ganzen Konkursmasse und nachdem der
+Kollokationsplan in Rechtskraft erwachsen ist, stellt die Konkursverwaltung die Verteilungsliste und die Schlussrechnung auf.
+Art. 262415
+
 B. Verfahrenskosten
 
 1 Sämtliche Kosten für Eröffnung und Durchführung des Konkurses
@@ -6443,25 +6424,22 @@ Schuldanerkennung im Sinne des Artikels 82.
 
 149 Absatz 4 und 149a bezeichneten Rechtswirkungen. Jedoch kann
 gestützt auf ihn eine neue Betreibung nur eingeleitet werden, wenn der
-Schuldner zu neuem Vermögen gekommen ist. Als neues Vermögen
-gelten auch Werte, über die der Schuldner wirtschaftlich verfügt.411
-3 ...412
+415
 
-410
+96
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-411 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-412 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
-
-96
 
 281.1
 
 Bundesgesetz
 
-Art. 265a413
+Schuldner zu neuem Vermögen gekommen ist. Als neues Vermögen
+gelten auch Werte, über die der Schuldner wirtschaftlich verfügt.416
+3 …417
+
+Art. 265a418
 2. Feststellung
 des neuen
 Vermögens
@@ -6487,7 +6465,7 @@ vorgenommen hat, die Bildung neuen Vermögens zu vereiteln.
 Eröffnung des Entscheides über den Rechtsvorschlag auf dem ordentlichen Prozessweg beim Richter des Betreibungsortes Klage auf
 Bestreitung oder Feststellung des neuen Vermögens einreichen. Der
 Prozess wird im beschleunigten Verfahren durchgeführt.
-Art. 265b414
+Art. 265b419
 3. Ausschluss
 der Konkurseröffnung auf
 Antrag des
@@ -6505,7 +6483,29 @@ F. Abschlagsverteilungen
 können vorgenommen werden, sobald die
 Frist zur Anfechtung des Kollokationsplanes abgelaufen ist.
 
-2 Artikel 263 gilt sinngemäss.415
+2 Artikel 263 gilt sinngemäss.420
+
+416
+417
+418
+419
+420
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+97
+
+281.1
+
+Schuldbetreibung und Konkurs
 
 Art. 267
 G. Nicht
@@ -6515,21 +6515,6 @@ Forderungen
 Die Forderungen derjenigen Gläubiger, welche am Konkurse nicht
 teilgenommen haben, unterliegen denselben Beschränkungen wie
 diejenigen, für welche ein Verlustschein ausgestellt worden ist.
-
-413
-
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-414 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-415 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-97
-
-281.1
-
-Schuldbetreibung und Konkurs
 
 VII. Schluss des Konkursverfahrens
 Art. 268
@@ -6564,11 +6549,23 @@ Erlöses an die zu Verlust gekommenen Gläubiger nach deren Rangordnung.
 2 Auf gleiche Weise verfährt das Konkursamt mit hinterlegten Beträ-
 
 gen, die frei werden oder nach zehn Jahren nicht bezogen worden
-sind.416
+sind.421
 3 Handelt es sich um einen zweifelhaften Rechtsanspruch, so bringt
 
 das Konkursamt den Fall durch öffentliche Bekanntmachung oder
 briefliche Mitteilung zur Kenntnis der Konkursgläubiger, und es finden die Bestimmungen des Artikels 260 entsprechende Anwendung.
+
+421
+
+98
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+281.1
+
+Bundesgesetz
+
 Art. 270
 C. Frist für die
 Durchführung
@@ -6576,23 +6573,10 @@ des Konkurses
 
 1 Das Konkursverfahren soll innert einem Jahr nach der Eröffnung des
 
-Konkurses durchgeführt sein.417
+Konkurses durchgeführt sein.422
 2 Diese Frist kann nötigenfalls durch die Aufsichtsbehörde verlängert
 
 werden.
-
-416
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-417 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-98
-
-281.1
-
-Bundesgesetz
 
 Achter Titel: Arrest
 Art. 271
@@ -6601,7 +6585,7 @@ A. Arrestgründe
 1 Der Gläubiger kann für eine fällige Forderung, soweit diese nicht
 
 durch ein Pfand gedeckt ist, Vermögensstücke des Schuldners mit
-Arrest belegen lassen:418
+Arrest belegen lassen:423
 1.
 
 wenn der Schuldner keinen festen Wohnsitz hat;
@@ -6618,27 +6602,42 @@ wenn der Schuldner auf der Durchreise begriffen ist oder zu
 den Personen gehört, welche Messen und Märkte besuchen,
 für Forderungen, die ihrer Natur nach sofort zu erfüllen sind;
 
-4.419 wenn der Schuldner nicht in der Schweiz wohnt, kein anderer
+4.424 wenn der Schuldner nicht in der Schweiz wohnt, kein anderer
 Arrestgrund gegeben ist, die Forderung aber einen genügenden
 Bezug zur Schweiz aufweist oder auf einem vollstreckbaren
-gerichtlichen Urteil oder auf einer Schuldanerkennung im
-Sinne von Artikel 82 Absatz 1 beruht;
-5.420 wenn der Gläubiger gegen den Schuldner einen provisorischen
+gerichtlichen Urteil oder auf einer Schuldanerkennung im Sinne von Artikel 82 Absatz 1 beruht;
+5.425 wenn der Gläubiger gegen den Schuldner einen provisorischen
 oder einen definitiven Verlustschein besitzt.
 2 In den unter den Ziffern 1 und 2 genannten Fällen kann der Arrest
 
 auch für eine nicht verfallene Forderung verlangt werden; derselbe
 bewirkt gegenüber dem Schuldner die Fälligkeit der Forderung.
-3 ...421
+3 …426
 
-Art. 272422
-B. Arrestbewilligung
-
-418
-419
-420
-421
 422
+423
+424
+425
+426
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
+
+99
+
+281.1
+
+Schuldbetreibung und Konkurs
+
+Art. 272427
+B. Arrestbewilligung
 
 1 Der Arrest wird vom Richter des Ortes bewilligt, wo die Vermögensgegenstände sich befinden, wenn der Gläubiger glaubhaft macht, dass:
 
@@ -6655,26 +6654,10 @@ ein Arrestgrund vorliegt;
 Vermögensgegenstände vorhanden sind, die dem Schuldner
 gehören.
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-99
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 2 Wohnt der Gläubiger im Ausland und bezeichnet er keinen Zustel-
 
 lungsort in der Schweiz, so ist das Betreibungsamt Zustellungsort.
-Art. 273423
+Art. 273428
 C. Haftung für
 Arrestschaden
 
@@ -6692,7 +6675,7 @@ D. Arrestbefehl
 
 Arrestrichter beauftragt den Betreibungsbeamten oder einen
 anderen Beamten oder Angestellten mit dem Vollzug des Arrestes und
-stellt ihm den Arrestbefehl zu.424
+stellt ihm den Arrestbefehl zu.429
 
 2 Der Arrestbefehl enthält:
 
@@ -6717,13 +6700,30 @@ die Angabe der mit Arrest zu belegenden Gegenstände;
 den Hinweis auf die Schadenersatzpflicht des Gläubigers und,
 gegebenen Falles, auf die ihm auferlegte Sicherheitsleistung.
 
-Art. 275425
+Art. 275430
 E. Arrestvollzug
+
+427
 
 Die Artikel 91–109 über die Pfändung gelten sinngemäss für den
 Arrestvollzug.
-Art. 276
 
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+428 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+429 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+430 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+100
+
+281.1
+
+Bundesgesetz
+
+Art. 276
 F. Arresturkunde
 
 1 Der mit dem Vollzug betraute Beamte oder Angestellte verfasst die
@@ -6734,14 +6734,7 @@ bescheinigt, und übermittelt dieselbe sofort dem Betreibungsamte.
 2 Das Betreibungsamt stellt dem Gläubiger und dem Schuldner sofort
 
 eine Abschrift der Arresturkunde zu und benachrichtigt Dritte, die
-durch den Arrest in ihren Rechten betroffen werden.426
-
-100
-
-281.1
-
-Bundesgesetz
-
+durch den Arrest in ihren Rechten betroffen werden.431
 Art. 277
 G. Sicherheitsleistung des
 Schuldners
@@ -6751,8 +6744,8 @@ Die Arrestgegenstände werden dem Schuldner zur freien Verfügung
 oder der Konkurseröffnung die Arrestgegenstände oder an ihrer Stelle
 andere Vermögensstücke von gleichem Werte vorhanden sein werden.
 Die Sicherheit ist durch Hinterlegung, durch Solidarbürgschaft oder
-durch eine andere gleichwertige Sicherheit zu leisten.427
-Art. 278428
+durch eine andere gleichwertige Sicherheit zu leisten.432
+Art. 278433
 
 H. Einsprache
 gegen den
@@ -6766,51 +6759,32 @@ beim Arrestrichter Einsprache erheben.
 
 Arrestrichter gibt den Beteiligten Gelegenheit zur Stellungnahme und entscheidet ohne Verzug.
 
-3 Der
+3 Der Einspracheentscheid kann innert zehn Tagen an die obere Ge-
 
-Einspracheentscheid kann innert zehn Tagen an die obere
-Gerichtsinstanz weitergezogen werden. Vor dieser können neue Tatsachen geltend gemacht werden.
-
+richtsinstanz weitergezogen werden. Vor dieser können neue Tatsachen geltend gemacht werden.
 4 Einsprache und Weiterziehung hemmen die Wirkung des Arrestes
 
 nicht.
 5 Während des Einspracheverfahrens und bei Weiterziehung des Ein-
 
 spracheentscheides laufen die Fristen nach Artikel 279 nicht.
-Art. 279429
+Art. 279434
 I. Arrestprosequierung
 
 1 Hat der Gläubiger nicht schon vor der Bewilligung des Arrestes
 
 Betreibung eingeleitet oder Klage eingereicht, so muss er dies innert
 zehn Tagen nach Zustellung der Arresturkunde tun.
-2 Erhebt der Schuldner Rechtsvorschlag, so muss der Gläubiger innert
 
-zehn Tagen, nachdem ihm dieser mitgeteilt worden ist, Rechtsöffnung
-verlangen oder Klage auf Anerkennung seiner Forderung einreichen.
-Wird er im Rechtsöffnungsverfahren abgewiesen, so muss er die
-Klage innert zehn Tagen nach Eröffnung des Urteils einreichen.
-423
-424
-425
-426
-427
-428
-429
+431
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+432 Fassung des Satzes gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+433 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung des Satzes gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+434 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
 101
@@ -6819,6 +6793,12 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Schuldbetreibung und Konkurs
 
+2 Erhebt der Schuldner Rechtsvorschlag, so muss der Gläubiger innert
+
+zehn Tagen, nachdem ihm dieser mitgeteilt worden ist, Rechtsöffnung
+verlangen oder Klage auf Anerkennung seiner Forderung einreichen.
+Wird er im Rechtsöffnungsverfahren abgewiesen, so muss er die
+Klage innert zehn Tagen nach Eröffnung des Urteils einreichen.
 3 Hat der Schuldner keinen Rechtsvorschlag erhoben oder ist dieser
 
 beseitigt worden, so muss der Gläubiger innert zehn Tagen, seitdem er
@@ -6830,7 +6810,7 @@ Pfändung oder des Konkurses fortgesetzt.
 der Gläubiger seine Forderung ohne vorgängige Betreibung
 gerichtlich eingeklagt, so muss er die Betreibung innert zehn Tagen
 nach Eröffnung des Urteils einleiten.
-Art. 280430
+Art. 280435
 
 K. Dahinfallen
 
@@ -6860,35 +6840,30 @@ Rechtes wegen provisorisch an der Pfändung teil.
 Erlöse der Arrestgegenstände vorwegnehmen.
 3 Im Übrigen begründet der Arrest kein Vorzugsrecht.
 
-Neunter Titel:
-Besondere Bestimmungen über Miete und Pacht
-Art. 282431
+435
 
-430
+102
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-431 Aufgehoben durch Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht) (SR 220 am Schluss, SchlB zu den Tit. VIII und VIIIbis).
-
-102
 
 281.1
 
 Bundesgesetz
 
+Neunter Titel:
+Besondere Bestimmungen über Miete und Pacht
+Art. 282436
 Art. 283
 Retentionsverzeichnis
 
 1 Vermieter und Verpächter von Geschäftsräumen können, auch wenn
 
 die Betreibung nicht angehoben ist, zur einstweiligen Wahrung ihres
-Retentionsrechtes (Art. 268 ff. und 299c OR432) die Hilfe des Betreibungsamtes in Anspruch nehmen.433
-2 Ist
+Retentionsrechtes (Art. 268 ff. und 299c OR437) die Hilfe des Betreibungsamtes in Anspruch nehmen.438
+2 Ist Gefahr im Verzuge, so kann die Hilfe der Polizei oder der Ge-
 
-Gefahr im Verzuge, so kann die Hilfe der Polizei oder der
-Gemeindebehörde nachgesucht werden.
-
+meindebehörde nachgesucht werden.
 3 Das Betreibungsamt nimmt ein Verzeichnis der dem Retentionsrecht
 
 unterliegenden Gegenstände auf und setzt dem Gläubiger eine Frist
@@ -6901,19 +6876,44 @@ Wurden Gegenstände heimlich oder gewaltsam fortgeschafft, so können dieselben 
 Hilfe der Polizeigewalt in die vermieteten oder verpachteten Räumlichkeiten zurückgebracht werden. Rechte gutgläubiger Dritter bleiben
 vorbehalten. Über streitige Fälle entscheidet der Richter im beschleunigten Prozessverfahren.
 
-Neunter Titelbis:434
+Neunter Titelbis:439
 Besondere Bestimmungen bei Trustverhältnissen
 Art. 284a
 A. Betreibung
 für Schulden
 eines Trustvermögens
 
+436
+437
+438
+
+439
+
+440
+
 1 Haftet
 
 für die Schuld das Vermögen eines Trusts im Sinne von
-Kapitel 9a des Bundesgesetzes vom 18. Dezember 1987435 über das
+Kapitel 9a des Bundesgesetzes vom 18. Dezember 1987440 über das
 Internationale Privatrecht (IPRG), so ist die Betreibung gegen einen
 Trustee als Vertreter des Trusts zu richten.
+
+Aufgehoben durch Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR
+(Miete und Pacht) (SR 220 am Schluss, SchlB zu den Tit. VIII und VIIIbis).
+SR 220
+Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR
+(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
+und VIIIbis).
+Eingefügt durch Art. 3 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung
+des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre
+Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551).
+SR 291
+
+103
+
+281.1
+
+Schuldbetreibung und Konkurs
 
 2 Betreibungsort
 
@@ -6924,25 +6924,6 @@ Schweiz, so ist der Trust an dem Ort zu betreiben, an dem er tatsächlich verwal
 3 Die Betreibung wird auf Konkurs fortgesetzt. Der Konkurs ist auf
 
 das Trustvermögen beschränkt.
-
-432
-433
-
-SR 220
-Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
-und VIIIbis).
-434 Eingefügt durch Art. 3 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung
-des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre
-Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551).
-435 SR 291
-
-103
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Art. 284b
 B. Konkurs
 eines Trustees
@@ -6950,7 +6931,7 @@ eines Trustees
 Im Konkurs eines Trustees wird nach Abzug seiner Ansprüche gegen
 das Trustvermögen dieses aus der Konkursmasse ausgeschieden.
 
-Zehnter Titel: Anfechtung436
+Zehnter Titel: Anfechtung441
 Art. 285
 A. Zweck.
 Aktivlegitimation
@@ -6958,11 +6939,11 @@ Aktivlegitimation
 1 Mit
 
 der Anfechtung sollen Vermögenswerte der Zwangsvollstreckung zugeführt werden, die ihr durch eine Rechtshandlung nach den
-Artikeln 286–288 entzogen worden sind.437
+Artikeln 286–288 entzogen worden sind.442
 
-2 Zur Anfechtung sind berechtigt:438
+2 Zur Anfechtung sind berechtigt:443
 
-1.439 jeder Gläubiger, der einen provisorischen oder definitiven
+1.444 jeder Gläubiger, der einen provisorischen oder definitiven
 Pfändungsverlustschein erhalten hat;
 2.
 
@@ -6977,30 +6958,17 @@ B. Arten
 
 Schenkungen und unentgeltlichen Verfügungen, die der Schuldner
 innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung
-vorgenommen hat.440
+vorgenommen hat.445
 2 Den Schenkungen sind gleichgestellt:
 
-1.
-
-Rechtsgeschäfte, bei denen der Schuldner eine Gegenleistung
-angenommen hat, die zu seiner eigenen Leistung in einem
-Missverhältnisse steht;
-
-2.441 Rechtsgeschäfte, durch die der Schuldner für sich oder für
-einen Dritten eine Leibrente, eine Pfrund, eine Nutzniessung
-oder ein Wohnrecht erworben hat.
-
-436
-437
-438
-439
-440
 441
+442
+443
+444
+445
 
 104
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -7016,14 +6984,22 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 
 Bundesgesetz
 
+1.
+
+Rechtsgeschäfte, bei denen der Schuldner eine Gegenleistung
+angenommen hat, die zu seiner eigenen Leistung in einem
+Missverhältnisse steht;
+
+2.446 Rechtsgeschäfte, durch die der Schuldner für sich oder für einen Dritten eine Leibrente, eine Pfrund, eine Nutzniessung
+oder ein Wohnrecht erworben hat.
 Art. 287
 2. Überschuldungsanfechtung
 
 1 Die folgenden Rechtshandlungen sind anfechtbar, wenn der Schuld-
 
 ner sie innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung vorgenommen hat und im Zeitpunkt der Vornahme bereits
-überschuldet war:442
-1.443 Bestellung von Sicherheiten für bereits bestehende Verbindlichkeiten, zu deren Sicherstellung der Schuldner nicht schon
+überschuldet war:447
+1.448 Bestellung von Sicherheiten für bereits bestehende Verbindlichkeiten, zu deren Sicherstellung der Schuldner nicht schon
 früher verpflichtet war;
 2.
 
@@ -7036,24 +7012,56 @@ Zahlung einer nicht verfallenen Schuld.
 2 Die Anfechtung ist indessen ausgeschlossen, wenn der Begünstigte
 
 beweist, dass er die Überschuldung des Schuldners nicht gekannt hat
-und auch nicht hätte kennen müssen.444
-Art. 288445
+und auch nicht hätte kennen müssen.449
+3 Die
+
+Anfechtung ist insbesondere ausgeschlossen, wenn Effekten,
+Bucheffekten oder andere an einem repräsentativen Markt gehandelte
+Finanzinstrumente als Sicherheit bestellt wurden und der Schuldner
+sich bereits früher:
+
+446
+447
+448
+449
+450
+
+1.
+
+verpflichtet hat, die Sicherheit bei Änderungen im Wert der
+Sicherheit oder im Betrag der gesicherten Verbindlichkeit aufzustocken; oder
+
+2.
+
+das Recht einräumen liess, eine Sicherheit durch eine Sicherheit gleichen Werts zu ersetzen.450
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Anhang Ziff. 4 des Bucheffektengesetzes vom 3. Okt. 2008,
+in Kraft seit 1. Jan. 2010 (SR 957.1).
+
+105
+
+281.1
+
+Schuldbetreibung und Konkurs
+
+Art. 288451
 3. Absichtsanfechtung
 
 Anfechtbar sind endlich alle Rechtshandlungen, welche der Schuldner
 innerhalb der letzten fünf Jahre vor der Pfändung oder Konkurseröffnung in der dem andern Teile erkennbaren Absicht vorgenommen hat,
 seine Gläubiger zu benachteiligen oder einzelne Gläubiger zum Nachteil anderer zu begünstigen.
-Art. 288a446
+Art. 288a452
 
 4. Berechnung
 der Fristen
-
-442
-443
-444
-445
-446
-447
 
 Bei den Fristen der Artikel 286–288 werden nicht mitberechnet:
 1.
@@ -7063,7 +7071,7 @@ die Dauer eines vorausgegangenen Nachlassverfahrens;
 2.
 
 die Dauer eines Konkursaufschubes nach den Artikeln 725a,
-764, 817 oder 903 des Obligationenrechts447;
+764, 817 oder 903 OR453;
 
 3.
 
@@ -7074,25 +7082,7 @@ zwischen dem Todestag und der Anordnung der Liquidation;
 
 die Dauer der vorausgegangenen Betreibung.
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 220
-
-105
-
-281.1
-
-Schuldbetreibung und Konkurs
-
-Art. 289448
+Art. 289454
 C. Anfechtungsklage
 1. Gerichtsstand
 
@@ -7100,7 +7090,7 @@ Die Anfechtungsklage ist beim Richter am Wohnsitz des Beklagten
 einzureichen. Hat der Beklagte keinen Wohnsitz in der Schweiz, so
 kann die Klage beim Richter am Ort der Pfändung oder des Konkurses
 eingereicht werden.
-Art. 290449
+Art. 290455
 
 2. Passivlegitimation
 
@@ -7115,8 +7105,29 @@ D. Wirkung
 
 1 Wer durch eine anfechtbare Rechtshandlung Vermögen des Schuld-
 
-ners erworben hat, ist zur Rückgabe desselben verpflichtet. Die
-Gegenleistung ist zu erstatten, soweit sie sich noch in den Händen des
+ners erworben hat, ist zur Rückgabe desselben verpflichtet. Die Gegenleistung ist zu erstatten, soweit sie sich noch in den Händen des
+451
+452
+453
+454
+455
+
+106
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+SR 220
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+281.1
+
+Bundesgesetz
+
 Schuldners befindet oder dieser durch sie bereichert ist. Darüber hinaus kann ein Anspruch nur als Forderung gegen den Schuldner geltend
 gemacht werden.
 2 Bestand die anfechtbare Rechtshandlung in der Tilgung einer Forde-
@@ -7126,10 +7137,8 @@ in Kraft.
 3 Der gutgläubige Empfänger einer Schenkung ist nur bis zum Betrag
 
 seiner Bereicherung zur Rückerstattung verpflichtet.
-Art. 292450
+Art. 292456
 E. Verwirkung
-
-448
 
 Das Anfechtungsrecht ist verwirkt:
 1.
@@ -7141,20 +7150,7 @@ nach Ablauf von zwei Jahren seit Zustellung des Pfändungsverlustscheins (Art. 2
 nach Ablauf von zwei Jahren seit der Konkurseröffnung
 (Art. 285 Abs. 2 Ziff. 2).
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-449 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-450 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-106
-
-281.1
-
-Bundesgesetz
-
-Elfter Titel:451 Nachlassverfahren
+Elfter Titel:457 Nachlassverfahren
 I. Nachlassstundung
 Art. 293
 A. Bewilligungs- 1 Ein Schuldner, der einen Nachlassvertrag erlangen will, muss dem
@@ -7167,7 +7163,7 @@ Massnahmen
 Betriebsrechnung oder entsprechende Unterlagen beizulegen, aus
 denen seine Vermögens-, Ertrags- oder Einkommenslage ersichtlich
 ist, sowie ein Verzeichnis seiner Geschäftsbücher, wenn er verpflichtet
-ist, solche zu führen (Art. 957 OR452).
+ist, solche zu führen (Art. 957 OR458).
 
 2 Ein Gläubiger, der ein Konkursbegehren stellen kann, ist befugt,
 
@@ -7179,6 +7175,20 @@ zung des Konkurserkenntnisses von Amtes wegen (Art. 173a Abs. 2)
 trifft der Nachlassrichter unverzüglich die zur Erhaltung des schuldnerischen Vermögens notwendigen Anordnungen. In begründeten Fällen
 kann er die Nachlassstundung für einstweilen höchstens zwei Monate
 provisorisch bewilligen, einen provisorischen Sachwalter ernennen
+456
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+457 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+458 SR 220
+
+107
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 und diesen mit der Prüfung der Vermögens-, Ertrags- oder Einkommenslage des Schuldners und der Aussicht auf Sanierung beauftragen.
 4 Auf die provisorisch bewilligte Nachlassstundung finden die Arti-
 
@@ -7198,19 +7208,6 @@ entsprechender Unterlagen sowie das Verzeichnis seiner Bücher verlangen.
 
 ist, entscheidet er möglichst rasch über die Bewilligung der Nachlassstundung; er berücksichtigt dabei namentlich die Vermögens-, Ertragsoder Einkommenslage des Schuldners und die Aussichten auf einen
 Nachlassvertrag.
-
-451
-
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-452 SR 220
-
-107
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 3 Wo
 
 ein oberes kantonales Nachlassgericht besteht, können der
@@ -7246,6 +7243,13 @@ Stundung.
 3 Auf die Geschäftsführung des Sachwalters sind die Artikel 8, 10, 11,
 
 14, 17–19, 34 und 35 sinngemäss anwendbar.
+
+108
+
+281.1
+
+Bundesgesetz
+
 4 Auf Antrag des Sachwalters kann die Stundung auf zwölf, in beson-
 
 ders komplexen Fällen auf höchstens 24 Monate verlängert werden.
@@ -7261,23 +7265,10 @@ Art. 296
 4. Öffentliche
 Bekanntmachung
 
-453
-
-108
-
 Die Bewilligung der Stundung wird öffentlich bekanntgemacht und
 dem Betreibungsamt sowie dem Grundbuchamt unverzüglich mitgeteilt. Die Nachlassstundung ist spätestens zwei Tage nach Bewilligung
-im Grundbuch anzumerken.453
+im Grundbuch anzumerken.459
 
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2004 (Anmerkung des
-Konkurses im Grundbuch), in Kraft seit 1. Jan. 2005 (AS 2004 4033 4034;
-BBl 2003 6501 6509).
-
-281.1
-
-Bundesgesetz
-
-Art. 297
 B. Wirkungen
 der Stundung
 1. Auf die
@@ -7286,6 +7277,7 @@ Gläubiger
 
 1 Während der Stundung kann gegen den Schuldner eine Betreibung
 
+Art. 297
 weder eingeleitet noch fortgesetzt werden. Verjährungs- und Verwirkungsfristen stehen still. Für gepfändete Vermögensstücke gilt Artikel 199 Absatz 2 sinngemäss.
 2 Auch während der Stundung sind folgende Betreibungen zulässig:
 
@@ -7305,8 +7297,21 @@ der Zinsenlauf für alle nicht pfandgesicherten Forderungen auf, sofern
 der Nachlassvertrag nichts anderes bestimmt.
 4 Für die Verrechnung gelten die Artikel 213–214a. An die Stelle der
 
-Konkurseröffnung tritt die Bekanntmachung der Stundung, gegebenenfalls des vorausgegangenen Konkursaufschubes nach den Artikeln
-725a, 764, 817 und 903 des Obligationenrechts454.
+Konkurseröffnung tritt die Bekanntmachung der Stundung, gegebenenfalls des vorausgegangenen Konkursaufschubes nach den Artikeln 725a, 764, 817 und 903 OR460.
+
+459
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2004 (Anmerkung des
+Konkurses im Grundbuch), in Kraft seit 1. Jan. 2005 (AS 2004 4033 4034;
+BBl 2003 6501 6509).
+460 SR 220
+
+109
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 Art. 298
 2. Auf die Verfügungsbefugnis
 des Schuldners
@@ -7315,9 +7320,7 @@ des Schuldners
 
 Schuldner kann seine Geschäftstätigkeit unter Aufsicht des
 Sachwalters fortsetzen. Der Nachlassrichter kann jedoch anordnen,
-dass gewisse Handlungen rechtsgültig nur unter Mitwirkung des
-Sachwalters vorgenommen werden können, oder den Sachwalter
-ermächtigen, die Geschäftsführung anstelle des Schuldners zu übernehmen.
+dass gewisse Handlungen rechtsgültig nur unter Mitwirkung des Sachwalters vorgenommen werden können, oder den Sachwalter ermächtigen, die Geschäftsführung anstelle des Schuldners zu übernehmen.
 
 2 Ohne Ermächtigung des Nachlassrichters können während der Stun-
 
@@ -7335,21 +7338,11 @@ Aufgaben des
 Sachwalters
 1. Inventaraufnahme und
 Pfandschätzung
-454
 
 1 Der Sachwalter nimmt sofort nach seiner Ernennung ein Inventar
 
 über sämtliche Vermögensbestandteile des Schuldners auf und schätzt
 sie.
-
-SR 220
-
-109
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 2 Der Sachwalter legt den Gläubigern die Verfügung über die Pfand-
 
 schätzung zur Einsicht auf; er teilt sie vor der Gläubigerversammlung
@@ -7371,6 +7364,13 @@ Sachwalter ein Exemplar der Bekanntmachung durch uneingeschriebenen Brief zu.
 2 Der Sachwalter holt die Erklärung des Schuldners über die eingege-
 
 benen Forderungen ein.
+
+110
+
+281.1
+
+Bundesgesetz
+
 Art. 301
 3. Einberufung
 der Gläubigerversammlung
@@ -7397,13 +7397,7 @@ auf Verlangen Aufschlüsse zu erteilen.
 3 Der Entwurf des Nachlassvertrags wird den versammelten Gläubi-
 
 gern zur unterschriftlichen Genehmigung vorgelegt.
-4 ...
-
-110
-
-281.1
-
-Bundesgesetz
+4…
 
 Art. 303
 E. Rechte gegen
@@ -7416,21 +7410,31 @@ wahrt sämtliche Rechte gegen Mitschuldner, Bürgen und Gewährspflichtige (Art.
 
 seine Rechte gegen die genannten Personen, sofern er ihnen mindestens zehn Tage vor der Gläubigerversammlung deren Ort und Zeit
 mitgeteilt und ihnen die Abtretung seiner Forderung gegen Zahlung
-angeboten hat (Art. 114, 147, 501 OR455).
+angeboten hat (Art. 114, 147, 501 OR461).
 3 Der Gläubiger kann auch, unbeschadet seiner Rechte, Mitschuldner,
 
 Bürgen und Gewährspflichtige ermächtigen, an seiner Stelle über den
 Beitritt zum Nachlassvertrag zu entscheiden.
 Art. 304
-F. Sachwalterbericht; öffentliche
-Bekanntmachung der
+F. Sachwalterbericht; öffentliche Bekanntmachung der
 Verhandlung vor
 dem Nachlassgericht
+
+461
 
 1 Vor Ablauf der Stundung unterbreitet der Sachwalter dem Nachlass-
 
 richter alle Aktenstücke. Er orientiert in seinem Bericht über bereits
 erfolgte Zustimmungen und empfiehlt die Bestätigung oder Ablehnung des Nachlassvertrages.
+
+SR 220
+
+111
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 2 Der Nachlassrichter trifft beförderlich seinen Entscheid.
 3 Ort und Zeit der Verhandlung werden öffentlich bekanntgemacht.
 
@@ -7453,21 +7457,7 @@ Viertel der Gläubiger, die aber mindestens drei Viertel des Gesamtbetrages der 
 rin oder der eingetragene Partner des Schuldners werden weder für
 ihre Person noch für ihre Forderung mitgerechnet. Pfandgesicherte
 Forderungen zählen nur zu dem Betrag mit, der nach der Schätzung
-des Sachwalters ungedeckt ist.456
-
-455
-456
-
-SR 220
-Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-111
-
-281.1
-
-Schuldbetreibung und Konkurs
-
+des Sachwalters ungedeckt ist.462
 3 Der Nachlassrichter entscheidet, ob und zu welchem Betrage beding-
 
 te Forderungen und solche mit ungewisser Verfallzeit sowie bestrittene Forderungen mitzuzählen sind. Dem gerichtlichen Entscheide
@@ -7476,7 +7466,7 @@ Art. 306
 B. Bestätigungsentscheid
 1. Voraussetzungen
 
-1 ...
+1…
 2 Die Bestätigung des Nachlassvertrages wird an folgende Vorausset-
 
 zungen geknüpft:
@@ -7491,12 +7481,22 @@ berücksichtigen.
 Abs. 1) muss das Verwertungsergebnis oder die vom Dritten
 angebotene Summe höher erscheinen als der Erlös, der im
 Konkurs voraussichtlich erzielt würde.
+
+462
+
+112
+
+Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+
+281.1
+
+Bundesgesetz
+
 2.
 
-Der Vollzug des Nachlassvertrages, die vollständige Befriedigung der angemeldeten privilegierten Gläubiger sowie die
-Erfüllung der während der Stundung mit Zustimmung des
-Sachwalters eingegangenen Verbindlichkeiten müssen hinlänglich sichergestellt sein, soweit nicht einzelne Gläubiger
-ausdrücklich auf die Sicherstellung ihrer Forderung verzichten.
+Der Vollzug des Nachlassvertrages, die vollständige Befriedigung der angemeldeten privilegierten Gläubiger sowie die Erfüllung der während der Stundung mit Zustimmung des Sachwalters eingegangenen Verbindlichkeiten müssen hinlänglich
+sichergestellt sein, soweit nicht einzelne Gläubiger ausdrücklich auf die Sicherstellung ihrer Forderung verzichten.
 
 3 Der Nachlassrichter kann eine ungenügende Regelung auf Antrag
 
@@ -7520,13 +7520,6 @@ wirtschaftlichen Existenz gefährdet würde.
 Bestätigung des Nachlassvertrages (Art. 304) Gelegenheit zur schriftlichen Vernehmlassung zu geben; sie sind zur Gläubigerversammlung
 (Art. 302) und zur Verhandlung vor dem Nachlassrichter persönlich
 vorzuladen.
-
-112
-
-281.1
-
-Bundesgesetz
-
 3 Die Einstellung der Verwertung fällt von Gesetzes wegen dahin,
 
 wenn der Schuldner das Pfand freiwillig veräussert, wenn er in Konkurs gerät oder wenn er stirbt.
@@ -7555,12 +7548,18 @@ Wo ein oberes kantonales Nachlassgericht besteht, kann der Entscheid
 über den Nachlassvertrag innert zehn Tagen nach der Eröffnung an
 dieses weitergezogen werden.
 
+113
+
+281.1
+
+Schuldbetreibung und Konkurs
+
+Art. 308
 4. Öffentliche
 Bekanntmachung
 
 1 Der Entscheid wird, sobald er rechtskräftig ist, öffentlich bekannt-
 
-Art. 308
 gemacht und dem Betreibungsamt sowie dem Grundbuchamt mitgeteilt. Er wird auch dem Handelsregisteramt mitgeteilt, wenn ein im
 Handelsregister eingetragener Schuldner einen Nachlassvertrag mit
 Vermögensabtretung erwirkt hat.
@@ -7586,13 +7585,6 @@ Art. 310
 lich, deren Forderungen entweder vor der Bekanntmachung der Stundung oder seither ohne Zustimmung des Sachwalters entstanden sind.
 Ausgenommen sind die Pfandgläubiger für den durch das Pfand
 gedeckten Forderungsbetrag.
-
-113
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 2 Die während der Stundung mit Zustimmung des Sachwalters ein-
 
 gegangenen Verbindlichkeiten verpflichten in einem Nachlassvertrag
@@ -7609,18 +7601,28 @@ Art. 312
 c. Nichtigkeit
 von Nebenversprechen
 
+463
+
+114
+
+SR 220
+
 Jedes Versprechen, durch welches der Schuldner einem Gläubiger
 mehr zusichert als ihm gemäss Nachlassvertrag zusteht, ist nichtig
-(Art. 20 OR457).
-Art. 313
+(Art. 20 OR463).
 
+281.1
+
+Bundesgesetz
+
+Art. 313
 D. Widerruf
 des Nachlassvertrages
 
 1 Jeder Gläubiger kann beim Nachlassrichter den Widerruf eines auf
 
 unredliche Weise zustandegekommenen Nachlassvertrages verlangen
-(Art. 20, 28, 29 OR458).
+(Art. 20, 28, 29 OR464).
 2 Die Artikel 307–309 finden sinngemässe Anwendung.
 
 III. Ordentlicher Nachlassvertrag
@@ -7639,24 +7641,11 @@ Art. 315
 B. Bestrittene
 Forderungen
 
-457
-458
-
-114
-
-SR 220
-SR 220
-
 1 Der Nachlassrichter setzt bei der Bestätigung des Nachlassvertrages
 
 den Gläubigern mit bestrittenen Forderungen eine Frist von 20 Tagen
 zur Einreichung der Klage am Ort des Nachlassverfahrens, unter
 Androhung des Verlustes der Sicherstellung der Dividende im Unterlassungsfall.
-
-281.1
-
-Bundesgesetz
-
 2 Der
 
 Schuldner hat auf Anordnung des Nachlassrichters die auf
@@ -7673,6 +7662,16 @@ Gläubiger
 so kann er beim Nachlassrichter für seine Forderung die Aufhebung
 des Nachlassvertrages verlangen, ohne seine Rechte daraus zu verlieren.
 2 Artikel 307 findet sinngemäss Anwendung.
+
+464
+
+SR 220
+
+115
+
+281.1
+
+Schuldbetreibung und Konkurs
 
 IV. Nachlassvertrag mit Vermögensabtretung
 Art. 317
@@ -7695,8 +7694,7 @@ B. Inhalt
 1.
 
 den Verzicht der Gläubiger auf den bei der Liquidation oder
-durch den Erlös aus der Abtretung des Vermögens nicht
-gedeckten Forderungsbetrag oder die genaue Ordnung eines
+durch den Erlös aus der Abtretung des Vermögens nicht gedeckten Forderungsbetrag oder die genaue Ordnung eines
 Nachforderungsrechts;
 
 2.
@@ -7718,12 +7716,6 @@ die neben den amtlichen Blättern für die Gläubiger bestimmten Publikationsorg
 2 Wird nicht das gesamte Vermögen des Schuldners in das Verfahren
 
 einbezogen, so ist im Nachlassvertrag eine genaue Ausscheidung vorzunehmen.
-115
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Art. 319
 C. Wirkungen
 der Bestätigung
@@ -7741,6 +7733,12 @@ dieser Firma für nicht vom Nachlassvertrag betroffene Verbindlichkeiten betrieb
 Liquidatoren haben alle zur Erhaltung und Verwertung der
 Masse sowie zur allfälligen Übertragung des abgetretenen Vermögens
 gehörenden Geschäfte vorzunehmen.
+
+116
+
+281.1
+
+Bundesgesetz
 
 4 Die Liquidatoren vertreten die Masse vor Gericht. Artikel 242 gilt
 
@@ -7780,13 +7778,6 @@ der Forderungen, durch freihändigen Verkauf oder öffentliche Versteigerung der
 2 Die Liquidatoren bestimmen im Einverständnis mit dem Gläubiger-
 
 ausschuss die Art und den Zeitpunkt der Verwertung.
-
-116
-
-281.1
-
-Bundesgesetz
-
 Art. 323
 2. Verpfändete
 Grundstücke
@@ -7796,8 +7787,14 @@ deren Forderungen durch den Kaufpreis nicht gedeckt sind. Andernfalls sind die G
 der auf den Grundstücken haftenden Belastungen (Dienstbarkeiten,
 Grundlasten, Grundpfandrechte und vorgemerkte persönliche Rechte)
 ist der Kollokationsplan massgebend (Art. 321).
-Art. 324
 
+117
+
+281.1
+
+Schuldbetreibung und Konkurs
+
+Art. 324
 3. Faustpfänder
 
 1 Die Pfandgläubiger mit Faustpfandrechten sind nicht verpflichtet, ihr
@@ -7812,7 +7809,7 @@ verwerten.
 wird, so können die Liquidatoren dem Pfandgläubiger eine Frist von
 mindestens sechs Monaten setzen, innert der er das Pfand verwerten
 muss. Sie fordern ihn gleichzeitig auf, ihnen das Pfand nach unbenutztem Ablauf der für die Verwertung gesetzten Frist abzuliefern,
-und weisen ihn auf die Straffolge (Art. 324 Ziff. 4 StGB459) sowie
+und weisen ihn auf die Straffolge (Art. 324 Ziff. 4 StGB465) sowie
 darauf hin, dass sein Vorzugsrecht erlischt, wenn er ohne Rechtfertigung das Pfand nicht abliefert.
 Art. 325
 4. Abtretung
@@ -7828,24 +7825,19 @@ Art. 326
 G. Verteilung
 1. Verteilungsliste
 
-459
-
 Vor jeder, auch bloss provisorischen, Abschlagszahlung haben die
 Liquidatoren den Gläubigern einen Auszug aus der Verteilungsliste
-zuzustellen und diese während zehn Tagen aufzulegen. Die Vertei-
-
-SR 311.0
-
-117
-
-281.1
-
-Schuldbetreibung und Konkurs
-
-lungsliste unterliegt während der Auflagefrist der Beschwerde an die
+zuzustellen und diese während zehn Tagen aufzulegen. Die Verteilungsliste unterliegt während der Auflagefrist der Beschwerde an die
 Aufsichtsbehörde.
 Art. 327
+
 2. Pfandausfallforderungen
+
+465
+
+118
+
+SR 311.0
 
 1 Die Pfandgläubiger, deren Pfänder im Zeitpunkt der Auflage der
 
@@ -7853,6 +7845,11 @@ vorläufigen Verteilungsliste schon verwertet sind, nehmen an einer
 Abschlagsverteilung mit dem tatsächlichen Pfandausfall teil. Dessen
 Höhe wird durch die Liquidatoren bestimmt, deren Verfügung nur
 durch Beschwerde gemäss Artikel 326 angefochten werden kann.
+
+281.1
+
+Bundesgesetz
+
 2 Ist
 
 das Pfand bei der Auflegung der vorläufigen Verteilungsliste
@@ -7896,13 +7893,6 @@ Liquidatoren verpflichtet, auf Ende jedes Kalenderjahres einen Status
 über das liquidierte und das noch nicht verwertete Vermögen aufzustellen sowie einen Bericht über ihre Tätigkeit zu erstatten. Status und
 Bericht sind in den ersten zwei Monaten des folgenden Jahres durch
 Vermittlung des Gläubigerausschusses dem Nachlassrichter einzureichen und zur Einsicht der Gläubiger aufzulegen.
-
-118
-
-281.1
-
-Bundesgesetz
-
 Art. 331
 I. Anfechtung
 von Rechtshandlungen
@@ -7914,8 +7904,18 @@ Grundsätzen der Artikel 285–292.
 2 Massgebend für die Berechnung der Fristen ist anstelle der Pfändung
 
 oder Konkurseröffnung die Bewilligung der Nachlassstundung oder
-des Konkursaufschubes (Art. 725a, 764, 817 oder 903 OR460), wenn
+des Konkursaufschubes (Art. 725a, 764, 817 oder 903 OR466), wenn
 ein solcher der Nachlassstundung vorausgegangen ist.
+466
+
+SR 220
+
+119
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 3 Soweit Anfechtungsansprüche der Masse zur ganzen oder teilweisen
 
 Abweisung von Forderungen führen, sind die Liquidatoren zur einredeweisen Geltendmachung befugt und verpflichtet.
@@ -7948,17 +7948,6 @@ beim Nachlassrichter die Durchführung einer einvernehmlichen privaten Schuldenb
 2 Der Schuldner hat in seinem Gesuch seine Schulden sowie seine
 
 Einkommens- und Vermögensverhältnisse darzulegen.
-
-460
-
-SR 220
-
-119
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Art. 334
 2. Stundung.
 Ernennung
@@ -7974,6 +7963,13 @@ Stundung von höchstens drei Monaten und ernennt einen Sachwalter.
 Monate verlängert werden. Sie kann vorzeitig widerrufen werden,
 wenn eine einvernehmliche Schuldenbereinigung offensichtlich nicht
 herbeigeführt werden kann.
+
+120
+
+281.1
+
+Bundesgesetz
+
 3 Während
 
 der Stundung kann der Schuldner nur für periodische
@@ -8007,36 +8003,37 @@ zur Nachlassstundung
 In einem nachfolgenden Nachlassverfahren wird die Dauer der Stundung nach den Artikeln 333 ff. auf die Dauer der Nachlassstundung
 angerechnet.
 
-Zwölfter Titel:461 Notstundung
+Zwölfter Titel:467 Notstundung
 Art. 337
 A. Anwendbarkeit
 
-461
-
-120
-
 Die Bestimmungen dieses Titels können unter ausserordentlichen
 Verhältnissen, insbesondere im Falle einer andauernden wirtschaftlichen Krise, von der Kantonsregierung mit Zustimmung des Bundes
-
-Eingefügt durch Ziff. IV des BG vom 3. April 1924 (AS 40 391; BBl 1921 I 507).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-281.1
-
-Bundesgesetz
-
 für die von diesen Verhältnissen in Mitleidenschaft gezogenen
 Schuldner eines bestimmten Gebietes und auf eine bestimmte Dauer
 anwendbar erklärt werden.
 Art. 338
+
 B. Bewilligung
 1. Voraussetzungen
+
+467
 
 1 Ein Schuldner, der ohne sein Verschulden infolge der in Artikel 337
 
 genannten Verhältnisse ausserstande ist, seine Verbindlichkeiten zu
 erfüllen, kann vom Nachlassrichter eine Notstundung von höchstens
+
+Eingefügt durch Ziff. IV des BG vom 3. April 1924 (AS 40 391; BBl 1921 I 507).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+121
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 sechs Monaten verlangen, sofern die Aussicht besteht, dass er nach
 Ablauf dieser Stundung seine Gläubiger voll wird befriedigen können.
 2 Der Schuldner hat zu diesem Zwecke mit einem Gesuche an den
@@ -8074,13 +8071,6 @@ ihre Einwendungen gegen das Gesuch auch schriftlich anbringen.
 
 der Stundungsbewilligung dem Schuldner die Leistung einer oder
 mehrerer Abschlagszahlungen auferlegen.
-
-121
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Art. 340
 3. Weiterziehung 1 Wo
 
@@ -8095,6 +8085,12 @@ vertreten waren.
 3 Eine vom Nachlassrichter bewilligte Notstundung besitzt Wirksam-
 
 keit bis zum endgültigen Entscheid des oberen kantonalen Nachlassgerichts.
+122
+
+281.1
+
+Bundesgesetz
+
 Art. 341
 4. Sichernde
 Massnahmen
@@ -8133,18 +8129,7 @@ Folge gegeben werden.
 
 verlängern sich um die Dauer der Stundung. Ebenso erstreckt sich die
 Haftung des Grundpfandes für die Zinsen der Grundpfandschuld
-(Art. 818 Abs. 1 Ziff. 3 ZGB462) um die Dauer der Stundung.
-
-462
-
-122
-
-SR 210
-
-281.1
-
-Bundesgesetz
-
+(Art. 818 Abs. 1 Ziff. 3 ZGB468) um die Dauer der Stundung.
 Art. 344
 2. Auf die Verfügungsbefugnis
 des Schuldners
@@ -8161,18 +8146,28 @@ b. Kraft
 Verfügung des
 Nachlassrichters
 
+468
+
 1 Der
 
 Nachlassrichter kann in der Stundungsbewilligung verfügen,
 dass die Veräusserung oder Belastung von Grundstücken, die Bestellung von Pfändern, das Eingehen von Bürgschaften, die Vornahme
 unentgeltlicher Verfügungen sowie die Leistung von Zahlungen auf
 Schulden, die vor der Stundung entstanden sind, rechtsgültig nur mit
+
+SR 210
+
+123
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 Zustimmung des Sachwalters oder, wenn kein solcher bestellt ist, des
 Nachlassrichters stattfinden kann. Diese Zustimmung ist jedoch nicht
 erforderlich für die Zahlung von Schulden der zweiten Klasse nach
 Artikel 219 Absatz 4 sowie für Abschlagszahlungen nach Artikel 339
 Absatz 4.
-
 2 Fügt der Nachlassrichter der Stundungsbewilligung diesen Vorbehalt
 
 bei, so ist er in die öffentliche Bekanntmachung aufzunehmen, und es
@@ -8207,12 +8202,6 @@ machung von dem Verlängerungsbegehren Kenntnis und setzt ihnen
 eine Frist an, binnen welcher sie schriftlich Einwendungen gegen das
 Gesuch erheben können. Wurde ein Sachwalter bezeichnet, so ist er
 zum Bericht einzuladen.
-123
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 4 Nach Ablauf der Frist trifft der Nachlassrichter seinen Entscheid.
 
 Dieser unterliegt der Weiterziehung wie die Notstundung und ist wie
@@ -8230,8 +8219,14 @@ E. Widerruf
 vom Nachlassrichter zu widerrufen:
 1.
 
+124
+
 wenn der Schuldner die ihm auferlegten Abschlagszahlungen
 nicht pünktlich leistet;
+
+281.1
+
+Bundesgesetz
 
 2.
 
@@ -8267,32 +8262,38 @@ halben Jahres weder eine Nachlassstundung noch eine weitere Notstundung verlange
 3 Der Schuldner, der ein Gesuch um Notstundung zurückgezogen hat
 
 oder dessen Gesuch abgewiesen ist, kann vor Ablauf eines halben Jahres keine Notstundung mehr verlangen.
-
-124
-
-281.1
-
-Bundesgesetz
-
 Art. 350
 G. Verhältnis
 zum Konkursaufschub
 
 1 Ist einer Aktiengesellschaft eine Notstundung bewilligt worden, so
 
-darf ihr innerhalb eines Jahres seit deren Beendigung kein Konkursaufschub gemäss Artikel 725463 des Obligationenrechts464 gewährt
-werden.
+darf ihr innerhalb eines Jahres seit deren Beendigung kein Konkursaufschub gemäss Artikel 725469 OR470 gewährt werden.
 2 Hat
 
-der Richter einer Aktiengesellschaft auf Grund von Artikel
-725465 des Obligationenrechts einen Konkursaufschub bewilligt, so
-darf ihr innerhalb eines Jahres seit dessen Beendigung keine Notstundung gewährt werden.
+der Richter einer Aktiengesellschaft auf Grund von Artikel 725471 OR einen Konkursaufschub bewilligt, so darf ihr innerhalb
+eines Jahres seit dessen Beendigung keine Notstundung gewährt
+werden.
+
 3 Diese Bestimmungen gelten auch beim Konkursaufschub der Kom-
 
 manditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung
 und der Genossenschaft (Art. 764, 817 und 903 OR).
+469
+470
+471
 
-Dreizehnter Titel:466 467 Schlussbestimmungen
+Heute: Art. 725a.
+SR 220
+Heute: Art. 725a.
+
+125
+
+281.1
+
+Schuldbetreibung und Konkurs
+
+Dreizehnter Titel:472 473 Schlussbestimmungen
 Art. 351
 A. Inkrafttreten
 
@@ -8307,32 +8308,12 @@ durch die folgenden Artikel etwas anderes bestimmt wird.
 Art. 352
 B. Bekanntmachung
 
-Der Bundesrat wird beauftragt, gemäss den Bestimmungen des Bundesgesetzes vom 17. Juni 1874468 betreffend Volksabstimmung über
+Der Bundesrat wird beauftragt, gemäss den Bestimmungen des Bundesgesetzes vom 17. Juni 1874474 betreffend Volksabstimmung über
 Bundesgesetze und Bundesbeschlüsse, die Bekanntmachung dieses
 Gesetzes zu veranstalten.
 
-463
-464
-465
-466
-
-Heute: Art. 725a.
-SR 220
-Heute: Art. 725a.
-Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
-(AS 40 391 396; BBl 1921 I 507).
-467 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-468 [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
-
-125
-
-281.1
-
-Schuldbetreibung und Konkurs
-
 Schlussbestimmungen der Änderung
-vom 16. Dezember 1994469
+vom 16. Dezember 1994475
 Art. 1
 A. Ausführungsbestimmungen
 
@@ -8348,6 +8329,22 @@ anwendbar, soweit sie mit ihnen vereinbar sind.
 2 Für die Länge von Fristen, die vor dem Inkrafttreten dieses Gesetzes
 
 zu laufen begonnen haben, gilt das bisherige Recht.
+
+472
+
+Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
+(AS 40 391 396; BBl 1921 I 507).
+473 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+474 [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
+475 AS 1995 1227; BBl 1991 III 1
+
+126
+
+281.1
+
+Bundesgesetz
+
 3 Die im bisherigen Recht enthaltenen Privilegien (Art. 146 und 219)
 
 gelten weiter, wenn vor dem Inkrafttreten dieses Gesetzes der Konkurs
@@ -8357,19 +8354,17 @@ eröffnet oder die Pfändung vollzogen worden ist.
 Fällen in einer besonderen Klasse zwischen der zweiten und der dritten Klasse kolloziert:
 a.
 
-wenn die Ehegatten weiter unter Güterverbindung oder externer Gütergemeinschaft nach den Artikeln 211 und 224 des
-Zivilgesetzbuches470 in der Fassung von 1907 leben;
+wenn die Ehegatten weiter unter Güterverbindung oder externer Gütergemeinschaft nach den Artikeln 211 und 224 ZGB476
+in der Fassung von 1907 leben;
 
 b.
 
-wenn die Ehegatten unter Errungenschaftsbeteiligung nach
-Artikel 9c des Schlusstitels zum Zivilgesetzbuch in der Fassung von 1984 leben.
+wenn die Ehegatten unter Errungenschaftsbeteiligung nach Artikel 9c des Schlusstitels zum ZGB in der Fassung von 1984
+leben.
 
 5 Die Verjährung der vor Inkrafttreten dieses Gesetzes durch Verlust-
 
-schein verurkundeten Forderungen beginnt mit dem Inkafttreten dieses
-Gesetzes zu laufen.
-
+schein verurkundeten Forderungen beginnt mit dem Inkrafttreten dieses Gesetzes zu laufen.
 Art. 3
 C. Referendum
 
@@ -8378,51 +8373,49 @@ Art. 4
 
 D. Inkrafttreten
 
-469
-470
-
-126
-
 Der Bundesrat bestimmt das Inkrafttreten.
 
-AS 1995 1227; BBl 1991 III 1
-SR 210
-
-281.1
-
-Bundesgesetz
-
-Schlussbestimmung zur Änderung vom 24. März 2000471
+Schlussbestimmung zur Änderung vom 24. März 2000477
 Die im bisherigen Recht enthaltenen Privilegien (Art. 146 und 219)
 gelten weiter, wenn vor dem Inkrafttreten dieses Gesetzes der Konkurs
 eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt
 worden ist.
 
 Schlussbestimmung der Änderung vom
-19. Dezember 2003472
+19. Dezember 2003478
 Die Privilegien des bisherigen Rechts gelten weiter, wenn vor dem
 Inkrafttreten dieser Änderung der Konkurs eröffnet, die Pfändung
 vollzogen oder die Nachlassstundung bewilligt worden ist.
 
-Schlussbestimmung zur Änderung vom 17. Juni 2005473 474
-Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft,
-soweit sie dem neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
+476
+477
+478
 
-471
-472
-473
-474
-
+SR 210
 AS 2000 2531; BBl 1999 9126 9547
 AS 2004 4031; BBl 2003 6369 6377
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-AS 2006 1205; BBl 2001 4202
 
 127
 
 281.1
 
 Schuldbetreibung und Konkurs
+
+Schlussbestimmung zur Änderung vom 17. Juni 2005479 480
+Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft,
+soweit sie dem neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
+
+479
+480
+
+128
+
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+AS 2006 1205; BBl 2001 4202
+
+Bundesgesetz
+
+281.1
 
 Inhaltsverzeichnis
 Erster Titel: Allgemeine Bestimmungen
@@ -8476,8 +8469,6 @@ M. Beschwerde
 
 N. Nichtige Verfügungen
 
-128
-
 Art. 8
 Art. 8a
 
@@ -8499,9 +8490,11 @@ Art. 20a
 Art. 21
 Art. 22
 
-Bundesgesetz
+129
 
 281.1
+
+Schuldbetreibung und Konkurs
 
 O. Kantonale Ausführungsbestimmungen
 1. Richterliche Behörden
@@ -8555,6 +8548,8 @@ I. Arten der Schuldbetreibung
 A. Gegenstand der Schuldbetreibung und Betreibungsarten
 B. Konkursbetreibung
 
+130
+
 Art. 38
 
 1. Anwendungsbereich
@@ -8579,14 +8574,12 @@ Art. 45
 Art. 42
 Art. 43
 
-129
-
-281.1
-
-Schuldbetreibung und Konkurs
+Bundesgesetz
 
 II. Ort der Betreibung
 A. Ordentlicher Betreibungsort
+
+281.1
 
 Art. 46
 Art. 47
@@ -8626,7 +8619,6 @@ B. An juristische Personen, Gesellschaften und unverteilte
 Erbschaften
 C. Bei auswärtigem Wohnsitz des Schuldners oder bei
 Unmöglichkeit der Zustellung
-130
 
 Art. 48
 Art. 49
@@ -8654,8 +8646,11 @@ Art. 63
 Art. 64
 Art. 65
 Art. 66
+131
 
-Bundesgesetz
+281.1
+
+Schuldbetreibung und Konkurs
 
 V. Anhebung der Betreibung
 A. Betreibungsbegehren
@@ -8664,8 +8659,6 @@ VI. Betreibung eines in Gütergemeinschaft lebenden
 Ehegatten
 A. Zustellung der Betreibungsurkunden. Rechtsvorschlag
 B. Besondere Bestimmungen
-
-281.1
 
 Art. 67
 Art. 68
@@ -8722,6 +8715,8 @@ a. Voraussetzungen
 b. Wirkungen
 4. Rechtsöffnungsverfahren
 
+132
+
 Art. 79
 Art. 80
 Art. 81
@@ -8729,11 +8724,9 @@ Art. 82
 Art. 83
 Art. 84
 
-131
+Bundesgesetz
 
 281.1
-
-Schuldbetreibung und Konkurs
 
 E. Richterliche Aufhebung oder Einstellung der
 Betreibung
@@ -8797,22 +8790,20 @@ Art. 103
 Art. 104
 Art. 105
 
+133
+
+281.1
+
+Schuldbetreibung und Konkurs
+
 E. Ansprüche Dritter (Widerspruchsverfahren)
 1. Vormerkung und Mitteilung
-
-132
-
-Art. 106
-
-Bundesgesetz
-
 2. Durchsetzung
 a. Bei ausschliesslichem Gewahrsam des Schuldners
 b. Bei Gewahrsam oder Mitgewahrsam des Dritten
 c. Gerichtsstand
 
-281.1
-
+Art. 106
 Art. 107
 Art. 108
 Art. 109
@@ -8867,6 +8858,8 @@ e. Zahlungsmodus und Folgen des Zahlungsverzuges
 5. Besondere Verwertungsverfahren
 6. Anfechtung der Verwertung
 
+134
+
 Art. 122
 Art. 123
 Art. 124
@@ -8880,11 +8873,9 @@ Art. 131
 Art. 132
 Art. 132a
 
-133
+Bundesgesetz
 
 281.1
-
-Schuldbetreibung und Konkurs
 
 C. Verwertung der Grundstücke
 1. Frist
@@ -8944,8 +8935,6 @@ Vierter Titel: Betreibung auf Pfandverwertung
 A. Betreibungsbegehren
 B. Zahlungsbefehl
 
-134
-
 Art. 151
 
 1. Inhalt. Anzeige an Mieter und Pächter
@@ -8961,9 +8950,11 @@ D. Verwertungsfristen
 Art. 153a
 Art. 154
 
-Bundesgesetz
+135
 
 281.1
+
+Schuldbetreibung und Konkurs
 
 E. Verwertungsverfahren
 1. Einleitung
@@ -9026,6 +9017,8 @@ bis
 E. Zeitpunkt der Konkurseröffnung
 F. Mitteilung der gerichtlichen Entscheide
 
+136
+
 Art. 171
 Art. 172
 
@@ -9036,11 +9029,7 @@ Art. 174
 Art. 175
 Art. 176
 
-135
-
-281.1
-
-Schuldbetreibung und Konkurs
+Bundesgesetz
 
 II. Wechselbetreibung
 A. Voraussetzungen
@@ -9068,6 +9057,8 @@ E. Verfahren
 IV. Widerruf des Konkurses
 A. Im allgemeinen
 B. Bei ausgeschlagener Erbschaft
+
+281.1
 
 Art. 177
 Art. 178
@@ -9100,15 +9091,17 @@ A. Konkursmasse
 4. Anfechtungsansprüche
 5. Inhaber- und Ordrepapiere
 
-136
-
 Art. 197
 Art. 198
 Art. 199
 Art. 200
 Art. 201
 
-Bundesgesetz
+137
+
+281.1
+
+Schuldbetreibung und Konkurs
 
 6. Erlös aus fremden Sachen
 7. Rücknahmerecht des Verkäufers
@@ -9128,7 +9121,6 @@ F. Verrechnung
 1. Zulässigkeit
 2. Anfechtbarkeit
 
-281.1
 Art. 202
 Art. 203
 Art. 204
@@ -9171,6 +9163,7 @@ D. Kompetenzstücke
 E. Rechte Dritter
 1. An Fahrnis
 2. An Grundstücken
+138
 
 Art. 221
 Art. 222
@@ -9178,11 +9171,8 @@ Art. 223
 Art. 224
 Art. 225
 Art. 226
-137
 
-281.1
-
-Schuldbetreibung und Konkurs
+Bundesgesetz
 
 F. Schätzung
 G. Erklärung des Schuldners zum Inventar
@@ -9197,6 +9187,8 @@ II. Schuldenruf
 A. Öffentliche Bekanntmachung
 B. Spezialanzeige an die Gläubiger
 C. Besondere Fälle
+
+281.1
 
 Art. 227
 Art. 228
@@ -9240,8 +9232,6 @@ D. Kollokationsplan
 2. Abgewiesene Forderungen
 3. Auflage und Spezialanzeigen
 
-138
-
 Art. 240
 Art. 241
 Art. 242
@@ -9254,12 +9244,15 @@ Art. 247
 Art. 248
 Art. 249
 
-Bundesgesetz
+139
+
+281.1
+
+Schuldbetreibung und Konkurs
 
 4. Kollokationsklage
 5. Verspätete Konkurseingaben
 
-281.1
 Art. 250
 Art. 251
 
@@ -9322,14 +9315,12 @@ Art. 270
 Achter Titel: Arrest
 A. Arrestgründe
 B. Arrestbewilligung
+140
 
 Art. 271
 Art. 272
-139
 
-281.1
-
-Schuldbetreibung und Konkurs
+Bundesgesetz
 
 C. Haftung für Arrestschaden
 D. Arrestbefehl
@@ -9340,6 +9331,8 @@ H. Einsprache gegen den Arrestbefehl
 I. Arrestprosequierung
 K. Dahinfallen
 L. Provisorischer Pfändungsanschluss
+
+281.1
 
 Art. 273
 Art. 274
@@ -9392,16 +9385,16 @@ C. Anfechtungsklage
 D. Wirkung
 E. Verwirkung
 
-140
-
 Art. 289
 Art. 290
 Art. 291
 Art. 292
 
-Bundesgesetz
+141
 
 281.1
+
+Schuldbetreibung und Konkurs
 
 Elfter Titel: Nachlassverfahren
 I. Nachlassstundung
@@ -9460,6 +9453,8 @@ a. Verbindlichkeit für die Gläubiger
 b. Dahinfallen der Betreibungen
 c. Nichtigkeit von Nebenversprechen
 
+142
+
 Art. 309
 Art. 310
 Art. 311
@@ -9475,11 +9470,8 @@ B. Bestrittene Forderungen
 
 Art. 314
 Art. 315
-141
 
-281.1
-
-Schuldbetreibung und Konkurs
+Bundesgesetz
 
 C. Aufhebung des Nachlassvertrages gegenüber einem
 Gläubiger
@@ -9494,6 +9486,8 @@ F. Verwertung
 2. Verpfändete Grundstücke
 3. Faustpfänder
 4. Abtretung von Ansprüchen an die Gläubiger
+
+281.1
 
 Art. 316
 Art. 317
@@ -9544,7 +9538,6 @@ B. Bewilligung
 3. Weiterziehung
 4. Sichernde Massnahmen
 5. Mitteilung des Entscheides
-142
 
 Art. 337
 Art. 338
@@ -9552,10 +9545,11 @@ Art. 339
 Art. 340
 Art. 341
 Art. 342
-
-Bundesgesetz
+143
 
 281.1
+
+Schuldbetreibung und Konkurs
 
 C. Wirkungen der Notstundung
 1. Auf Betreibungen und Fristen
@@ -9602,10 +9596,4 @@ Art. 1
 Schlussbestimmung zur Änderung vom
 19. Dezember 2003
 
-143
-
-281.1
-
 144
-
-Schuldbetreibung und Konkurs
