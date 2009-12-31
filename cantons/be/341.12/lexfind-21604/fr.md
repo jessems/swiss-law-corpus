@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119215/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ arrête:
 Art. 1 [Teneur du 16. 4. 2008]
 Base [Teneur du 18. 12. 2002]
 Les peines privatives de liberté peuvent être exécutées sous forme d’arrêts domiciliaires sous surveillance
-électronique dans le cadre de l’autorisation donnée le 14 décembre 2007 par le Conseil fédéral.
+électronique dans le cadre de l’autorisation donnée le 4 décembre 2009 [Teneur du 23. 12. 2009] par le
+Conseil fédéral.
 Art. 2
 Champ d'application
 1 Les arrêts domiciliaires peuvent être adoptés au lieu [Teneur du 16. 4. 2008]
@@ -86,8 +87,9 @@ d'encadrement;
 
 c
 
-l’hébergement durable de la personne condamnée est équipé d’un appareil téléphonique branché
-à un raccordement activé; [Teneur du 16. 4. 2008]
+l’hébergement durable de la personne condamnée permet le transfert par voie électronique des
+données de l’appareil de surveillance au moyen d’un raccordement à un réseau de téléphonie
+fixe ou d’un appareil de téléphonie mobile; [Teneur du 23. 12. 2009]
 
 d
 
@@ -122,126 +124,133 @@ la communauté.
 
 Art. 5 [Teneur du 18. 12. 2002]
 Procédure
-1 Le préfet ou la préfète peut autoriser les personnes condamnées, sur leur demande, à exécuter leur
+1 L’autorité de placement et d’exécution au sens de l’article 11a, alinéa 1 de l’ordonnance du 5 mai 2004
 
-peine privative de liberté sous forme des arrêts domiciliaires, au sens de l'article 2, alinéa 1, lettre a.
-2 L'Office de la privation de liberté et des mesures d'encadrement peut autoriser les personnes
+sur l’exécution des peines et mesures (OEPM) [RSB 341.11] peut autoriser les personnes condamnées,
+sur leur demande, à exécuter leur peine privative de liberté au sens de l’article 2 sous forme des arrêts
+domiciliaires. [Teneur du 23. 12. 2009]
+2 Elle se prononce par voie de décision. [Teneur du 23. 12. 2009]
+3 ... [Abrogé le 23. 12. 2009]
 
-condamnées, sur leur demande, à passer du régime normal aux arrêts domiciliaires, au sens de l'article 2,
-alinéa 1, lettre b.
-3 Le préfet ou la préfète communique sa décision à l'Office de la privation de liberté et des mesures
-
-d'encadrement.
 Art. 5a [Introduit le 18. 12. 2002]
 Délais
 1 La demande visant l'exécution d'une peine privative de liberté sous forme des arrêts domiciliaires sous
 
-surveillance électronique doit être adressée à la préfecture compétente dans les dix jours qui suivent la
-convocation à l'exécution de la peine.
+surveillance électronique doit être adressée à l’autorité de placement et d’exécution [Teneur du 23. 12.
+2009] dans les dix jours qui suivent la convocation à l'exécution de la peine.
 2 La demande visant le passage du régime normal aux arrêts domiciliaires doit être adressée par écrit à
 
-l'Office de la privation de liberté et des mesures d'encadrement au moins trois mois avant ledit passage.
+l’autorité de placement et d’exécution [Teneur du 23. 12. 2009] au moins trois mois avant ledit passage.
 Art. 6
 Programme d'exécution
-1 L'Office de la privation de liberté et des mesures d'encadrement établit le programme d'exécution de la
+1 La Section de la probation et des formes particulières d’exécution de peines (SPFP) de l’Office de la
 
-peine en collaboration avec la personne condamnée.
-2 Le programme d'exécution détermine l'emploi du temps quotidien ou hebdomadaire et règle les périodes
+privation de liberté et des mesures d’encadrement [Teneur du 23. 12. 2009] établit le programme
+d'exécution de la peine en collaboration avec la personne condamnée.
+2 Le programme d’exécution détermine l’emploi du temps quotidien ou hebdomadaire et règle les
 
-d'arrêts domiciliaires, le travail, la formation, le sport, les loisirs et autres activités, et éventuellement la
-participation obligatoire à des thérapies individuelles ou de groupe ainsi qu'à des programmes spéciaux
-d'éducation et d'instruction.
+périodes d’arrêts domiciliaires, le travail, la formation, le sport, les loisirs et autres activités, la participation
+éventuellement obligatoire à des thérapies individuelles ou de groupe et à des programmes spéciaux
+d’éducation ou de formation ainsi que le conseil et l’encadrement psychosociaux. [Teneur du 23. 12. 2009]
 3 La personne condamnée approuve le programme d'exécution par une signature.
 
-Art. 7 [Teneur du 16. 4. 2008]
+Art. 7 [Teneur du 23. 12. 2009]
 Mise en application
-La mise en application des arrêts domiciliaires fait l’objet d’un suivi par l’Office de la privation de liberté et
-des mesures d’encadrement. A cet égard, l’Office est tout particulièrement chargé d’une mission de
+La mise en application des arrêts domiciliaires fait l’objet d’un suivi et d’une surveillance par la SPFP.
 
-conseil et d’encadrement psychosociaux de la personne condamnée, dans son environnement social.
+Cette dernière est en outre tout particulièrement chargée d’une mission de conseil et d’encadrement
+psychosociaux de la personne condamnée, dans son environnement social.
 Art. 8
 Temps libre
 1 Le temps libre accordé à la personne condamnée hors de son domicile dépend de la durée de la peine
 
-déjà exécutée, à savoir:
+exécutée sous la forme des arrêts domiciliaires. [Teneur du 23. 12. 2009]
+2 Lors d’une exécution de peine sous forme des arrêts domiciliaires au sens de l’article 2, alinéa 1, lettre
+
+a, le temps libre accordé est le suivant: [Teneur du 23. 12. 2009]
 a
 
-semaines 1 à 8: 4 heures le samedi et 4 heures le dimanche;
+Semaines 1 à 8: 4 heures le samedi et 4 heures le dimanche;
 
 b
 
-semaines 9 à 16: 6 heures le samedi et 6 heures le dimanche;
+Semaines 9 à 16: 6 heures le samedi et 6 heures le dimanche;
 
 c
 
-semaines 17 à 24: 8 heures le samedi et 8 heures le dimanche;
+Semaines 17 à 24: 8 heures le samedi et 8 heures le dimanche;
 
 d
 
-semaines 25 à 32: du samedi 06h00 au dimanche 24h00;
+Semaines 25 à 32: du samedi 06 h 00 au dimanche 24 h 00;
 
 e
 
-dès la semaine 33: du vendredi 17h00 au lundi 08h00.
+Dès la semaine 33: du vendredi 17 h 00 au lundi 08 h 00.
 
-2 Les fêtes légales sont considérées comme des dimanches.
-3 Si la personne condamnée travaille le samedi ou le dimanche, le temps libre qui lui est accordé hors de
+3 Lors d’une exécution de peine sous forme des arrêts domiciliaires au sens de l’article 2, alinéa 1, lettre
 
-son domicile peut être pris pendant les autres jour de la semaine.
+b, le temps libre accordé est le suivant: [Teneur du 23. 12. 2009]
+a
+
+Semaines 1 à 8: 8 heures le samedi et 8 heures le dimanche;
+
+b
+
+Semaines 9 à 16: du samedi 06 h 00 au dimanche 24 h 00;
+
+c
+
+Dès la semaine 17: du vendredi 17 h 00 au lundi 08 h 00.
+
+4 Les fêtes légales sont considérées comme des dimanches. [Anciens alinéas 2 et 3]
+5 Si la personne condamnée travaille le samedi ou le dimanche, le temps libre qui lui est accordé hors de
+
+son domicile peut être pris pendant les autres jour de la semaine. [Anciens alinéas 2 et 3]
 Art. 9
 Obligations de la personne condamnée
-1 La personne condamnée doit se conformer strictement aux instructions de la préfecture et de l'Office de
+1 La personne condamnée doit se conformer strictement aux directives de l’autorité de placement et
 
-la privation de liberté et des mesures d'encadrement. [Teneur du 18. 12. 2002]
+d’exécution ainsi que de la SPFP. [Teneur du 23. 12. 2009]
 2 Si la personne condamnée constate qu'elle ne pourra pas respecter le programme d'exécution, elle doit
 
-en faire part sans délai au service compétent de l'Office de la privation de liberté et des mesures
-d'encadrement.
-3 Par ailleurs, elle informe immédiatement le service compétent de l'Office de la privation de liberté et des
+en faire part sans délai à la SPFP [Teneur du 23. 12. 2009] .
+3 Par ailleurs, elle informe immédiatement la SPFP [Teneur du 23. 12. 2009] de toute perte d'emploi, de
 
-mesures d'encadrement de toute perte d'emploi, de possibilité de formation ou d'une autre occupation
-intervenant lors de l'exécution de sa peine sous forme d'arrêts domiciliaires.
+possibilité de formation ou d'une autre occupation intervenant lors de l'exécution de sa peine sous forme
+d'arrêts domiciliaires.
 Art. 10 [Teneur du 16. 4. 2008]
 Libération conditionnelle
-L’autorité compétente peut accorder la libération conditionnelle à la personne condamnée si les deux tiers
-de la peine ferme, mais une durée d’au moins trois mois, ont été exécutés. La procédure se conforme aux
-dispositions du Code pénal [RS 311.0].
+L’autorité de placement et d’exécution [Teneur du 23. 12. 2009] peut accorder la libération conditionnelle à
+la personne condamnée si les deux tiers de la peine ferme, mais une durée d’au moins trois mois, ont été
+exécutés. La procédure se conforme aux dispositions du Code pénal [RS 311.0].
 Art. 11
 Avertissement, fin anticipée
 1 Si la personne condamnée commet une légère infraction contre une règle d'exécution, elle reçoit un
 
-avertissement écrit du service compétent de l'Office de la privation de liberté et des mesures
-d'encadrement.
-2 En cas d'infraction grave, le préfet ou la préfète peut imposer des limitations au temps libre, voire mettre
+avertissement écrit de la SPFP [Teneur du 23. 12. 2009] .
+2 En cas de manquement grave aux ordres reçus, l’autorité de placement et d’exécution ordonne, sur
 
-fin aux arrêts domiciliaires; pour les personnes qui se trouvaient antérieurement en régime normal, la
-décision est prise par l'Office de la privation de liberté et des mesures d'encadrement. [Teneur du 18. 12.
-2002]
+proposition de la SPFP, la restriction du temps libre ou met fin aux arrêts domiciliaires. [Teneur du 23. 12.
+2009]
 3 Sont considérés comme des infractions graves les infractions légères répétées, la tromperie ou l'abus de
 
 confiance à l'égard des autorités d'exécution compétentes et la manipulation des équipements techniques
 de contrôle.
-4 Il est également mis fin à cette forme spéciale d'exécution des peines si la personne condamnée y
+4 Il est également mis fin à cette forme spéciale d’exécution lorsque la personne condamnée y renonce,
 
-renonce ou bien dès que l'une des conditions énoncées à l'article 4 de la présente ordonnance n'est plus
-remplie.
+ne paie pas, de manière répétée, les frais d’exécution dans les délais, ou dès que l’une des conditions
+
+énoncées à l’article 4 n’est plus remplie. [Teneur du 23. 12. 2009]
 5 Le solde de peine est exécuté en semi-détention ou en détention ordinaire.
 
 Art. 12
-Communications
-1 L'Office de la privation de liberté et des mesures d'encadrement informe immédiatement la préfecture
-
-des événements susceptibles d'entraîner l'interruption du programme d'arrêts domiciliaires sous
-
-surveillance électronique.
-2 La préfecture avise l'Office de la privation de liberté et des mesures d'encadrement de l'interruption de
-
-cette forme spéciale d'exécution des peines.
+... [Abrogé le 23. 12. 2009]
 Art. 13
 Interruption de l'exécution
-1 Le préfet ou la préfète ainsi que l'Office de la privation de liberté et des mesures d'encadrement ne
+1 L’autorité de placement et d’exécution ne peut [Teneur du 23. 12. 2009] interrompre les arrêts
 
-peuvent interrompre les arrêts domiciliaires que pour un motif grave. [Teneur du 18. 12. 2002]
+domiciliaires que pour un motif grave. [Teneur du 18. 12. 2002]
 2 Sont considérés comme des motifs graves les situations exceptionnelles d'ordre personnel ou familial ou
 
 des événements en relation avec l'emploi, la formation ou l'occupation de la personne condamnée.
@@ -249,21 +258,24 @@ Art. 14 [Teneur du 18. 12. 2002]
 Assurance
 La personne condamnée doit pourvoir elle-même à une assurance adéquate pendant la durée des arrêts
 domiciliaires.
-Art. 15
+Art. 15 [Teneur du 23. 12. 2009]
 Coûts
-1 Les frais de téléphone supplémentaires occasionnés au domicile par la surveillance électronique sont à
+1 Les frais supplémentaires de raccordement téléphonique fixe occasionnés sur place par l’exécution de
 
-la charge de la personne condamnée.
-2 Si, pendant la période d'exécution de sa peine, la personne condamnée est rémunérée dans le cadre de
+la peine privative de liberté sous forme des arrêts domiciliaires sont à la charge de la personne
+condamnée.
+2 Si des appareils relevant de la téléphonie mobile sont utilisés pour la surveillance, la personne
 
-son emploi, de sa formation ou de son occupation, elle verse une somme de Fr. 20.- par jour à titre de
-contribution au programme d'arrêts domiciliaires sous surveillance électronique. L'encaissement est régi
-par l'Office de la privation de liberté et des mesures d'encadrement.
-3 Le préfet ou la préfète ou l'Office de la privation de liberté et des mesures d'encadrement peuvent, à la
+condamnée s’acquitte d’un montant de deux francs par jour d’exécution. La SPFP règle l’encaissement.
+3 Si, pendant la période d’exécution de sa peine, la personne condamnée est rémunérée dans le cadre de
 
-demande de la personne condamnée et après examen de sa situation financière, l'exempter partiellement
-ou totalement d'une participation aux frais. [Teneur du 18. 12. 2002]
-4 Les frais restants sont à la charge de la Direction de la police et des affaires militaires.
+son emploi, de sa formation ou de son occupation, elle verse une somme de 20 francs par jour d’exécution
+à titre de contribution aux frais. La SPFP règle l’encaissement.
+4 L’autorité de placement et d’exécution peut, à la demande de la personne condamnée et après examen
+
+de sa situation financière, lui accorder une remise totale ou partielle de la participation aux frais
+d’exécution au sens de l’alinéa 3. Elle demande l’avis de la SPFP à ce sujet.
+5 Les frais restants sont à la charge de la Direction de la police et des affaires militaires. [Ancien alinéa 4]
 
 Art. 16 [Teneur du 29. 10. 2008]
 Recours
@@ -286,10 +298,10 @@ le président: Annoni
 le chancelier: Nuspliger
 Appendice
 26.5.1999 O
+
 ROB 99–55; en vigueur dès le 1. 9. 1999
 Modifications
 18.12.2002 O
-
 ROB 03–13; en vigueur dès le 1. 9. 2002
 Disposition transitoire
 La présente modification s'applique également aux peines privatives de liberté au sens de l'article 2, alinéa
@@ -318,3 +330,9 @@ possible de purger un maximum de 360 heures sous la forme d’un travail d’int
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+23.12.2009 O
+ROB 10–12; en vigueur dès le 1. 1. 2010
+Disposition transitoire
+La présente modification s’applique également aux peines privatives de liberté au sens de l’article 2, alinéa
+1 qui ont été prononcées avant son entrée en vigueur et qui n’ont pas encore été exécutées ou ne l’ont
+pas été entièrement.
