@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120981/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -34,9 +34,10 @@ Objet
 ainsi que l'exportation de données. [Teneur du 27. 10. 2004]
 Art. 2
 But
-1 GRUDIS sert de système d'information fournissant aux autorités du canton et des communes les
+1 GRUDIS sert de système d'information fournissant aux autorités du canton, des communes et de la
 
-données relatives aux immeubles dont elles ont besoin pour accomplir leurs tâches légales.
+Confédération [Teneur du 14. 10. 2009] les données relatives aux immeubles dont elles ont besoin pour
+accomplir leurs tâches légales.
 2 Sont réputés autorités
 
 a
@@ -46,12 +47,16 @@ les organes du canton, de ses établissements et de ses collectivités,
 b
 
 les organes des communes, de leurs établissements et des collectivités soumises à la loi du 16
-mars 1998 sur les communes (LCo) [RSB 170.11], ainsi que
+mars 1998 sur les communes (LCo) [RSB 170.11],
 
 c
 
 les personnes privées, lorsqu'elles agissent dans l'accomplissement de tâches de droit public à
-elles confiées.
+elles confiées, ainsi que
+
+d
+
+les autorités judiciaires ou administratives de la Confédération. [Introduite le 14. 10. 2009]
 
 3 ... [Abrogé le 27. 10. 2004]
 
@@ -76,10 +81,10 @@ des données du registre foncier.
 
 Art. 4
 Maîtres des données
+
 1 Le maître des données de l'Evaluation officielle et de la Gestion centrale des personnes est la Direction
 
 des finances.
-
 2 Les maîtres des données de la Mensuration officielle sont les communes ou la Direction des travaux
 
 publics, des transports et de l'énergie.
@@ -146,8 +151,22 @@ sens de l'article 3, alinéa 1 de la loi fédérale du 8 novembre 1934 sur les b
 contrats de crédit concernant des prêts garantis par un gage immobilier. Le droit d'accès s'étend par
 analogie aux données qui figurent sur un extrait du registre foncier au sens de l'article 105, alinéas 1 et 4
 de l'ordonnance du 22 février 1910 sur le registre foncier (ORF) [RS 211.432.1].
-Art. 12 [Teneur du 20. 6. 2007]
 
+Art. 11b [Introduit le 14. 10. 2009]
+Recherche et développement
+1 Sur requête motivée, les universités, les hautes écoles spécialisées et les institutions de formation
+
+comparables peuvent se voir accorder un droit d’accès à GRUDIS à des fins de recherche scientifique. La
+requête doit contenir les principales indications relatives au projet de recherche, son étendue
+géographique et son calendrier. Elle doit indiquer en outre, motifs à l’appui, quelles sont les données au
+sens de l’annexe 1 de la présente ordonnance auxquelles un accès est nécessaire. L’article 15 de la loi
+cantonale du 19 février 1986 sur la protection des données (LCPD) [RSB 152.04] est réservé.
+2 Un droit d’accès à GRUDIS peut être accordé sur requête à des autorités cantonales ou à des tiers pour
+
+le développement du système, son exploitation et l’assistance.
+3 Les requêtes doivent être adressées au service désigné à l’article 15.
+
+Art. 12 [Teneur du 20. 6. 2007]
 Procédure d'appel
 1 Les autorités compétentes peuvent accéder aux données de GRUDIS par une procédure d’appel pour
 
@@ -233,9 +252,9 @@ fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, surviv
 
 t
 
-la fixation et le versement de prestations au sens de la loi du 16 novembre 1989 sur les
-prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (LPCC) [RSB
-841.31],
+la fixation et le versement de prestations au sens de la loi du 27 novembre 2008 portant
+introduction de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI (LiLPC) [RSB
+841.31], [Teneur du 16. 9. 2009]
 
 u
 
@@ -244,23 +263,32 @@ notaires du canton de Berne.
 
 2 Les autorités du canton et des communes dont l’activité n’est pas mentionnée à l’alinéa 1 peuvent
 
-demander l’attribution du profil d’utilisateur 16 (annexe 1).
+demander l’attribution du profil d’utilisateur 11 [Teneur du 14. 10. 2009] (annexe 1).
 Art. 13 [Teneur du 27. 10. 2004]
 Profils des utilisateurs
 1 Les profils définissent les différents droits d'accès. Ils figurent aux annexes 1 (profils des utilisateurs) et
 
 2 (attribution des profils) de la présente ordonnance.
-2 A l'intérieur des unités administratives, les profils des utilisateurs sont attribués en fonction des besoins
+2 Un sous-profil restreignant les droits d’accès par rapport au profil défini à l’annexe 1 peut être établi sur
 
-découlant de l'accomplissement des tâches.
-3 Les unités administratives des communes ne sont pas mentionnées à l’annexe 2. Les profils
+proposition d’une unité administrative à partir du profil qui lui a été attribué à l’annexe 2. [Teneur du 14. 10.
+2009]
+3 Des sous-profils restreints peuvent également être établis pour des motifs techniques. [Teneur du 14. 10.
 
-d’utilisateurs sont attribués aux responsables communaux des tâches mentionnées à l’article 12, alinéa 1.
-Les droits d’accès des responsables de tâches à l’échelon communal s’étendent en règle générale aux
-données du territoire communal. [Introduit le 20. 6. 2007]
-Art. 13a
+2009]
+4 Un profil individuel est établi pour les tiers au sens de l’article 11b, qui ne donne accès qu’aux données
 
-... [Abrogé le 20. 6. 2007]
+directement nécessaires à la réalisation du but invoqué. [Introduit le 14. 10. 2009]
+Art. 13a [Teneur du 14. 10. 2009]
+Communes
+1 Les droits d’accès des responsables de tâches à l’échelon communal portent en règle générale sur les
+
+données du territoire communal. Ils peuvent être étendus si l’accomplissement des tâches le requiert.
+2 Les avis de mutation sont mis à la disposition des communes bernoises dans GRUDIS. Les communes
+
+qui ne sont pas des utilisatrices de GRUDIS conformément à l’annexe 2 bénéficient gratuitement d’un droit
+d’accès restreint (profil d’utilisateur 18) leur permettant d’interroger les avis de mutation. Le droit d’accès
+est limité aux données du territoire communal.
 Art. 14
 Administration des droits d'accès des collaborateurs et collaboratrices d'autorités cantonales [Teneur du
 27. 10. 2004]
@@ -272,7 +300,7 @@ par son supérieur ou sa supérieure hiérarchique. La CIIM répartit la compét
 entre les trois offices en fonction des groupes d’utilisateurs. [Teneur du 20. 6. 2007]
 2 L’office compétent au sens de l’alinéa 1 examine la demande et attribue le profil d’utilisateur. Il peut
 
-assortir les droits d’accès de charges et de conditions. [Teneur du 20. 6. 2007]
+assortir les droits d’accès de charges et de conditions, et en limiter la durée [Teneur du 14. 10. 2009] .
 3 Ils sont habilités à donner des mandats de radiation. [Teneur du 27. 10. 2004]
 4 Les opérations techniques de validation des profils d'utilisateurs accordés et de radiation dans
 
@@ -286,10 +314,12 @@ Art. 15 [Teneur du 27. 10. 2004]
 Administration des droits d'accès d'autres personnes [Teneur du 27. 10. 2004]
 1 L'Office de gestion et de surveillance octroie par le biais d'une décision des droits d'accès aux
 
-collaborateurs et collaboratrices d'autorités au sens de l'article 2, alinéa 2, lettres b et c ainsi qu'à des tiers.
+collaborateurs et collaboratrices d'autorités au sens de l’article 2, alinéa 2, lettres b, c et d [Teneur du 14.
+10. 2009] ainsi qu'à des tiers.
 2 Il examine la demande et peut assortir les droits d’accès de charges et de conditions. Il peut en
 
-particulier restreindre ces droits en fonction de critères géographiques. [Teneur du 20. 6. 2007]
+particulier restreindre ces droits en fonction de critères géographiques, et en limiter la durée [Teneur du 14.
+10. 2009].
 3 La décision mentionne au moins la base légale applicable, l'utilisation qui sera faite des données, des
 
 objets et des champs de données ainsi que les émoluments. Pour le surplus, la procédure et la protection
@@ -299,6 +329,7 @@ juridique sont régies par la loi du 23 mai 1989 sur la procédure et la juridic
 
 utilisateurs et utilisatrices ainsi que sur leurs profils. Les données des anciens utilisateurs et utilisatrices
 sont conservées pendant au moins deux ans. [Teneur du 20. 6. 2007]
+
 Art. 15a [Introduit le 27. 10. 2004]
 Exportation de données
 1 Les objets et les champs de données susceptibles d'être exportés sont expressément désignés dans
@@ -320,7 +351,6 @@ Art. 16a [Introduit le 27. 10. 2004]
 1 Les maîtres des données au sens de l'article 4 peuvent s'assurer du respect des règles d'accès et
 
 exiger a posteriori des utilisateurs et utilisatrices la preuve de la nécessité d'un accès aux données.
-
 2 Si un utilisateur ou une utilisatrice n'interroge pas le système d'information pendant six mois, son droit
 
 d'accès est radié.
@@ -344,15 +374,16 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 14 février 2003
-Annexe 1 [Teneur du 20. 6. 2007]
+Annexe 1 [Teneur du 14. 10. 2009]
 à l'article 13
 Profils des utilisateurs de GRUDIS
 Droits:
 X = Droit de consultation
 – = Pas de droit de consultation
-L = Droit de consultation limité ou susceptible de l’être compte tenu de la description des tâches
+L = Droit de consultation limité ou susceptible de l'être compte tenu de la description des tâches
+
 M = Droit de mutation (pour la gestion des profils uniquement)
-Les rubriques suivies d’un astérisque (*) peuvent être intégralement exportées.
+Les rubriques suivies d'un astérisque (*) peuvent être intégralement exportées.
 Profils
 
 1
@@ -387,11 +418,15 @@ Profils
 
 16
 
-1.1.1. Bien-fonds,
+17
+
+18
+
+1.1.1 Bien-fonds,
 X
 droit distinct et
 permanent, part de
-co-propriété, unité
+copropriété, unité
 de propriété par
 étages, feuillet
 
@@ -425,7 +460,11 @@ X
 
 X
 
-1.1.2. Immeubles
+X
+
+X
+
+1.1.2 Immeubles
 dépendants
 
 X
@@ -460,7 +499,11 @@ X
 
 X
 
-1.2.1. Forme de
+X
+
+X
+
+1.2.1 Forme de
 propriété
 
 X
@@ -495,7 +538,11 @@ X
 
 X
 
-1.2.2. Part
+X
+
+X
+
+1.2.2 Part
 
 X
 
@@ -529,15 +576,11 @@ X
 
 X
 
-Accès aux données
-1. Données du
-registre foncier
-1.1. Données
-descriptives
+X
 
-1.2. Propriété
+X
 
-1.2.3. Copropriété
+1.2.3 Copropriété
 indexée
 
 X
@@ -572,8 +615,16 @@ X
 
 X
 
-1.2.4. Immeubles
+X
+
+X
+
+1.2.4 Immeubles
 dominants
+
+X
+
+X
 
 X
 
@@ -643,7 +694,11 @@ X
 
 X
 
-1.2.5.1. Nom,
+X
+
+X
+
+1.2.5.1 Nom,
 prénom, nom de
 célibataire
 
@@ -679,7 +734,11 @@ X
 
 X
 
-1.2.5.2. Date de
+X
+
+X
+
+1.2.5.2 Date de
 naissance
 
 X
@@ -712,9 +771,13 @@ X
 
 X
 
-L
+X
 
-1.2.5.3. Numéro
+X
+
+X
+
+1.2.5.3 Numéro
 AVS
 
 X
@@ -747,9 +810,13 @@ X
 
 X
 
-L
+X
 
-1.2.5.4. Numéro
+X
+
+X
+
+1.2.5.4 Numéro
 GCP
 
 X
@@ -782,9 +849,13 @@ X
 
 –
 
+X
+
 –
 
-1.2.5.5. Adresse
+X
+
+1.2.5.5 Adresse
 
 X
 
@@ -818,8 +889,16 @@ X
 
 X
 
-1.2.6. Propriétaire
+X
+
+X
+
+1.2.6 Propriétaire
 (personne morale)
+
+X
+
+X
 
 X
 
@@ -888,7 +967,11 @@ X
 
 X
 
-1.2.6.2. Numéro
+X
+
+X
+
+1.2.6.2 Numéro
 GCP, numéro du
 RC
 
@@ -922,9 +1005,13 @@ X
 
 –
 
+X
+
 –
 
-1.2.6.3.
+X
+
+1.2.6.3
 Communauté,
 société
 
@@ -960,7 +1047,11 @@ X
 
 X
 
-1.2.6.4. Adresse
+X
+
+X
+
+1.2.6.4 Adresse
 
 X
 
@@ -994,7 +1085,19 @@ X
 
 X
 
-1.2.7. Pièce
+X
+
+X
+
+Accès aux données
+1. Données du
+registre foncier
+1.1 Données
+descriptives
+
+1.2 Propriété
+
+1.2.7 Pièce
 justificative, date,
 titre de droit
 
@@ -1028,9 +1131,13 @@ X
 
 X
 
-–
+X
 
-1.3.
+X
+
+X
+
+1.3
 X
 Servitudes/charges
 foncières
@@ -1065,44 +1172,16 @@ X
 
 X
 
-1.4. Droits de gage X
+X
+
+X
+
+1.4 Droits de gage
 immobilier
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 X
 
 –
-
-–
-
-–
-
-X
-
-X
-
-X
-
-X
-
-–
-
-1.5. Annotations
-
-X
-
-X
 
 –
 
@@ -1130,23 +1209,13 @@ X
 
 X
 
-–
-
-1.6. Mentions
-
 X
 
 X
 
 X
 
-X
-
-X
-
-X
-
-X
+1.5 Annotations
 
 X
 
@@ -1156,6 +1225,24 @@ X
 
 –
 
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+–
+
+X
+
+X
+
 X
 
 X
@@ -1166,7 +1253,45 @@ X
 
 –
 
-1.7. Affaires en
+1.6 Mentions
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+–
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+–
+
+1.7 Affaires en
 suspens
 
 X
@@ -1201,7 +1326,11 @@ X
 
 X
 
-1.8. Impression de
+X
+
+–
+
+1.8 Impression de
 GRUDIS
 
 X
@@ -1236,7 +1365,11 @@ X
 
 X
 
-1.9. Information
+X
+
+–
+
+1.9 Information
 X
 détaillée sur les
 affaires en suspens
@@ -1269,9 +1402,13 @@ X
 
 X
 
+X
+
+X
+
 –
 
-1.10. Impression de X
+1.10 Impression de X
 GRUDIS
 concernant les
 affaires terminées
@@ -1304,10 +1441,14 @@ X
 
 X
 
+X
+
+–
+
 –
 
 1.11 Affichage
-d’inscriptions
+d'inscriptions
 historiques
 
 X
@@ -1340,6 +1481,85 @@ X
 
 X
 
+X
+
+–
+
+–
+
+1.12 Pièces
+justificatives du
+registre foncier
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+1.13 Avis de
+mutation
+
+X
+
+X
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+–
+
 –
 
 X
@@ -1374,7 +1594,15 @@ X
 
 X
 
-3.1. Valeur officielle, X
+X
+
+X
+
+X
+
+–
+
+3.1 Valeur officielle, X
 valeur de
 rendement (par
 immeuble)*
@@ -1407,9 +1635,13 @@ X
 
 X
 
-–
+X
 
-3.2. Provenance et X
+X
+
+X
+
+3.2 Provenance et
 répartition des
 immeubles*
 
@@ -1419,41 +1651,9 @@ X
 
 X
 
-–
-
 X
 
 –
-
-X
-
-–
-
-–
-
-–
-
-X
-
-X
-
-–
-
-X
-
-–
-
-3.3. Objets*
-
-X
-
-X
-
-X
-
-X
-
-X
 
 X
 
@@ -1475,32 +1675,74 @@ X
 
 X
 
+X
+
 –
 
-3.4. Valeur officielle, X
+X
+
+3.3 Objets*
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+–
+
+X
+
+–
+
+–
+
+–
+
+X
+
+X
+
+–
+
+X
+
+X
+
+–
+
+X
+
+2. Adresses
+2.1 Bureau
+d'arrondissement
+du registre foncier
+compétent,
+géomètre
+conservateur,
+expert de
+l'Evaluation
+officielle*
+3. Données de
+l'Evaluation
+officielle
+
+3.4 Valeur officielle, X
 valeur de
 rendement (par
 objet)*
 
 X
 
-–
-
 X
 
 X
-
-X
-
-–
-
-X
-
-–
-
-–
-
-–
 
 X
 
@@ -1512,7 +1754,25 @@ X
 
 –
 
-3.5. Propriétaire,
+–
+
+–
+
+X
+
+X
+
+–
+
+X
+
+X
+
+–
+
+X
+
+3.5 Propriétaire,
 usufruitier,
 contribuable,
 destinataire*
@@ -1547,32 +1807,23 @@ X
 
 X
 
-–
-
-3.6. Etat du
-mandat*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 –
 
-–
+X
 
-–
+3.6 Etat du mandat* X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -1580,31 +1831,31 @@ X
 
 –
 
+–
+
+–
+
+X
+
 X
 
 –
 
-3.7. Destinataire du –
+X
+
+X
+
+–
+
+–
+
+3.7 Destinataire du –
 bordereau de la
 taxe immobilière*
 
 X
 
-–
-
-–
-
 X
-
-X
-
-–
-
-X
-
-–
-
-–
 
 –
 
@@ -1618,8 +1869,26 @@ X
 
 –
 
-3.8. Droits exclusifs X
-de l’Evaluation
+–
+
+–
+
+X
+
+X
+
+–
+
+X
+
+X
+
+–
+
+–
+
+3.8 Droits exclusifs X
+de l'Evaluation
 officielle (numéros
 entre 9000 et
 9999)*
@@ -1652,26 +1921,16 @@ X
 
 X
 
+X
+
 –
 
-2. Adresses
-2.1 Bureau
-d’arrondissement
-du registre foncier
-compétent,
-géomètre
-conservateur,
-expert de
-l’Evaluation
-officielle*
-3. Données de
-l’Evaluation
-officielle
+–
 
-4. Gestion centrale
-des personnes
-(GCP)
-4.1. Numéro GCP*
+4. Gestion
+centrale des
+personnes (GCP)
+4.1 Numéro GCP*
 
 X
 
@@ -1703,9 +1962,13 @@ X
 
 –
 
+X
+
 –
 
-4.2. Numéro AVS*
+X
+
+4.2 Numéro AVS*
 
 X
 
@@ -1737,9 +2000,13 @@ X
 
 X
 
-L
+X
 
-4.2.1.1. Nom,
+–
+
+–
+
+4.2.1.1 Nom,
 prénom*
 
 X
@@ -1773,6 +2040,10 @@ X
 X
 
 X
+
+–
+
+–
 
 4.2.1.2 Adresse*
 
@@ -1808,10 +2079,11 @@ X
 
 X
 
-4.2.1. Personne
-physique*
+–
 
-4.2.1.3. Date de
+–
+
+4.2.1.3 Date de
 X
 naissance, date de
 décès*
@@ -1844,11 +2116,18 @@ X
 
 X
 
-L
+X
 
-4.2.2. Personne
+–
+
+–
+
+4.2.1 Personne
+physique*
+
+4.2.2 Personne
 morale*
-4.2.2.1. Raison
+4.2.2.1 Raison
 sociale*
 
 X
@@ -1883,7 +2162,11 @@ X
 
 X
 
-4.2.2.2. Adresse*
+–
+
+–
+
+4.2.2.2 Adresse*
 
 X
 
@@ -1917,7 +2200,11 @@ X
 
 X
 
-4.2.2.3. Date de
+–
+
+–
+
+4.2.2.3 Date de
 fondation, date de
 liquidation*
 
@@ -1951,16 +2238,29 @@ X
 
 X
 
-L
+X
 
-5.1.1. Identificateur X
-de l’immeuble
+–
+
+–
+
+5. Données de la
+Mensuration
+officielle
+5.1 Etat descriptif
+des biens-fonds
+ainsi que des droits
+distincts et
+permanents
+
+5.1.1 Identificateur X
+de l'immeuble
 (numéro OFS de la
 commune,
 arrondissement du
 registre foncier,
 numéro de
-l’immeuble)*
+l'immeuble)*
 
 X
 
@@ -1992,8 +2292,13 @@ X
 
 X
 
-5.1.2. Type
-d’immeuble (bienfonds, droit distinct
+X
+
+X
+
+5.1.2 Type
+X
+d'immeuble (bienfonds, droit distinct
 et permanent)*
 
 X
@@ -2028,7 +2333,9 @@ X
 
 X
 
-5.1.3. Qualité de la X
+X
+
+5.1.3 Qualité de la
 mensuration
 officielle*
 
@@ -2062,7 +2369,13 @@ X
 
 X
 
-5.1.4. Surface totale X
+X
+
+X
+
+X
+
+5.1.4 Surface totale X
 avec indication de
 la qualité*
 
@@ -2096,9 +2409,13 @@ X
 
 X
 
-5.1.5. Numéros de
+X
+
+X
+
+5.1.5 Numéros de
 plans (plan
-d’ensemble, plan
+d'ensemble, plan
 cadastral)*
 
 X
@@ -2133,9 +2450,13 @@ X
 
 X
 
-5.1.6. Coordonnées X
+X
+
+X
+
+5.1.6 Coordonnées X
 approchées de
-l’immeuble*
+l'immeuble*
 
 X
 
@@ -2167,7 +2488,11 @@ X
 
 X
 
-5.1.7. Nomenclature X
+X
+
+X
+
+5.1.7 Nomenclature X
 (nom de la localité,
 nom de la rue et
 nom local)*
@@ -2202,10 +2527,13 @@ X
 
 X
 
-5.1.8. Couverture
-du sol avec
-indication de la
-qualité*
+X
+
+X
+
+5.1.8 Couverture du X
+sol avec indication
+de la qualité*
 
 X
 
@@ -2237,20 +2565,12 @@ X
 
 X
 
-5. Données de la
-Mensuration
-officielle
-5.1. Etat descriptif
-des biens-fonds
-ainsi que des droits
-distincts et
-permanents
-
-5.1.9. Bâtiment
+X
 
 X
 
-5.1.9.1.
+5.1.9 Bâtiment
+5.1.9.1
 Identificateurs du
 bâtiment*
 
@@ -2286,7 +2606,11 @@ X
 
 X
 
-5.1.9.2. Surface du X
+X
+
+X
+
+5.1.9.2 Surface du
 bâtiment*
 
 X
@@ -2319,7 +2643,13 @@ X
 
 X
 
-5.1.9.3.
+X
+
+X
+
+X
+
+5.1.9.3
 Coordonnées
 approchées du
 bâtiment avec
@@ -2358,7 +2688,11 @@ X
 
 X
 
-5.1.9.4. Adresses
+X
+
+X
+
+5.1.9.4 Adresses
 postales des
 entrées de
 bâtiments*
@@ -2395,7 +2729,11 @@ X
 
 X
 
-5.1.9.5. Mention
+X
+
+X
+
+5.1.9.5 Mention
 selon laquelle le
 bâtiment est
 souterrain*
@@ -2432,7 +2770,11 @@ X
 
 X
 
-5.1.9.6. Liens entre X
+X
+
+X
+
+5.1.9.6 Liens entre X
 les immeubles et
 les bâtiments*
 
@@ -2466,12 +2808,20 @@ X
 
 X
 
-5.1.10. Mentions de
+X
+
+X
+
+5.1.10 Mentions de
 la mensuration
 officielle
 5.1.10.1. Points
 fixes
 planimétriques*
+
+X
+
+X
 
 X
 
@@ -2542,7 +2892,11 @@ X
 
 X
 
-5.1.10.3. Zones de
+X
+
+X
+
+5.1.10.3 Zones de
 glissement de
 terrain*
 
@@ -2578,7 +2932,11 @@ X
 
 X
 
-5.1.10.4. Limites
+X
+
+X
+
+5.1.10.4 Limites
 litigieuses*
 
 X
@@ -2613,7 +2971,11 @@ X
 
 X
 
-5.1.11.1. Nature du X
+X
+
+X
+
+5.1.11.1 Nature du X
 droit (droit de
 superficie, droit de
 source, droit de
@@ -2650,10 +3012,13 @@ X
 
 X
 
-5.1.11.2.
-Immeubles grevés
-avec surfaces
-partielles*
+X
+
+X
+
+5.1.11.2 Immeubles X
+grevés avec
+surfaces partielles*
 
 X
 
@@ -2685,15 +3050,50 @@ X
 
 X
 
-5.1.11. Données
-complémentaires
-dans le cas de
-droits distincts et
-permanents
+X
 
 X
 
-5.2. Opérations du
+5.1.12 Bâtiments
+projetés
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+–
+
+5.2 Opérations du
 ou de la géomètre
 en suspens
 (affichage des
@@ -2723,6 +3123,20 @@ X
 
 X
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 –
 
 X
@@ -2733,41 +3147,55 @@ X
 
 X
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 –
 
-X
+5.1.11. Données
+complémentaires
+dans le cas de
+droits distincts et
+permanents
 
-X
+5.3 Informations
+administratives
+concernant les
+communes
+5.3.1 Adresse,
+numéros de
+téléphone et de
+télécopie, adresse
+électronique du
+bureau
+d'arrondissement
+du registre foncier
+compétent*
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.3.2. Adresse,
+5.3.2 Adresse,
 X
 numéros de
 téléphone et de
@@ -2809,484 +3237,23 @@ X
 
 X
 
-5.4.1. Points fixees X
-(catégories 1 à 3)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.2. Couverture
-du sol
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.3. Objets divers X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.4. Altimétrie
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.5. Nomenclature X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.6. Bien-fonds
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.7. Conduites
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.8. Domaines de X
-numérotation
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.9. Limites
-X
-(communales, de
-district, cantonales,
-nationales)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
-5.3. Informations
-administratives
-concernant les
-communes
-5.3.1. Adresse,
-numéros de
-téléphone et de
-télécopie, adresse
-électronique du
-bureau
-d’arrondissement
-du registre foncier
-compétent*
+–
 
-5.4. Données
+5.4 Données
 géographiques
-selon l’annexe A de
-l’ordonnance
-technique du 10 juin
-1994 sur la
+5.4.1 Données de
+la mensuration
+officielle selon
+l'annexe A de
+l'ordonnance
+technique du 10
+juin 1994 sur la
 mensuration
-officielle (OTEMO,
+officielle (OTEMO;
 RS 211.432.21)
 
-5.4.10. Répartitions X
-des plans
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.11. Répartitions X
-des niveaux de
-tolérance
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.12. Zones de
-glissement de
-terrain
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.13. Numéro
-postal
-d’acheminement,
-localité
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.4.14. Adresses de X
-bâtiments
-
-X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -3309,23 +3276,6 @@ X
 
 X
 
-5.4.15. Bords de
-plan
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -3338,13 +3288,9 @@ X
 
 X
 
-X
-
-X
-
-X
+–
 
-5.5.1. Cartes
+5.4.2 Cartes
 nationales
 
 X
@@ -3379,7 +3325,11 @@ X
 
 X
 
-5.5.2. Limites
+X
+
+–
+
+5.4.3 Limites
 communales à
 superposer aux
 cartes nationales
@@ -3416,91 +3366,13 @@ X
 
 X
 
-5.5.3.1. Situation
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.3.2. Limites de
-bien-fonds
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5.5.3.3. Numéros
-d’immeubles géoréférencés
-
-X
+–
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+5.4.4 Plan
+d'ensemble à
+l'échelle 1:5000
 
 X
 
@@ -3520,11 +3392,7 @@ X
 
 X
 
-5.5.3.4. Limites
 X
-communales à
-superposer au plan
-d’ensemble
 
 X
 
@@ -3540,24 +3408,14 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
+–
 
-X
+5.4.5 Orthophotos
 
 X
 
 X
 
-5.5.4. Orthophotos
-
 X
 
 X
@@ -3588,9 +3446,9 @@ X
 
 X
 
-X
+–
 
-6.1. Registre des
+6.1 Registre des
 immeubles
 
 X
@@ -3625,7 +3483,11 @@ X
 
 X
 
-6.2. Registre des
+X
+
+–
+
+6.2 Registre des
 propriétaires
 
 X
@@ -3658,9 +3520,13 @@ X
 
 X
 
+X
+
 –
 
-6.3. Registre des
+–
+
+6.3 Registre des
 créanciers
 
 X
@@ -3695,7 +3561,11 @@ X
 
 –
 
-6.4. Registre des
+–
+
+–
+
+6.4 Registre des
 X
 autres bénéficiaires
 (en raison de
@@ -3725,25 +3595,19 @@ X
 
 X
 
-–
+X
 
 –
 
 X
 
+X
+
 –
 
-5.5. Autres données
-géographiques
+–
 
-5.5.3. Plan
-d’ensemble à
-l’échelle 1: 5000
-
-6. Critères de
-recherche
-
-6.5. Registre des
+6.5 Registre des
 bâtiments/rues
 
 X
@@ -3778,7 +3642,11 @@ X
 
 X
 
-6.6. Affaires du
+X
+
+–
+
+6.6 Affaires du
 X
 registre foncier
 (affaires du journal,
@@ -3787,37 +3655,7 @@ la géomètre)
 
 X
 
-–
-
 X
-
-X
-
-X
-
-X
-
-X
-
-–
-
-–
-
-–
-
-X
-
-–
-
-–
-
-–
-
-–
-
-6.7. Registre
-X
-nominatif de la GCP
 
 X
 
@@ -3828,6 +3666,10 @@ X
 X
 
 X
+
+–
+
+–
 
 –
 
@@ -3845,11 +3687,50 @@ X
 
 –
 
+6.7 Registre
+nominatif de la
+GCP
+
+X
+
+X
+
+X
+
+X
+
 X
 
 –
 
-6.8. Registre des
+X
+
+–
+
+–
+
+–
+
+X
+
+X
+
+–
+
+X
+
+X
+
+–
+
+–
+
+6. Critères de
+recherche
+
+X
+
+6.8 Registre des
 droits d'alpage
 
 X
@@ -3882,6 +3763,53 @@ X
 
 X
 
+X
+
+X
+
+–
+
+6.9 Registre de
+–
+recherche élargi
+(seulement pour les
+immeubles des
+collectivités pour
+lesquelles l'autorité
+est compétente)
+
+–
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 X
@@ -3898,8 +3826,6 @@ X
 
 X
 
-X
-
 –
 
 –
@@ -3914,7 +3840,17 @@ X
 
 X
 
+X
+
+X
+
 –
+
+L
+
+L
+
+L
 
 L
 
@@ -3929,14 +3865,17 @@ L
 L
 
 7. Paramètres de
-la recherche
-7.1. Données
+recherche
+7.1 Données
 historiques
-7.2. Restrictions en
+
+X
+
+7.2 Restrictions en
 fonction du lieu
 8. Profils
 d'autorisation
-8.1. Profil d'un
+8.1 Profil d'un
 utilisateur
 
 X
@@ -3971,7 +3910,11 @@ M
 
 –
 
-8.2. Données
+–
+
+–
+
+8.2 Données
 relatives au profil
 
 X
@@ -4006,10 +3949,14 @@ M
 
 –
 
-Annexe 2 [Teneur du 20. 6. 2007]
-à l'article 13
+–
+
+–
+
+Annexe 2 [Teneur du 14. 10. 2009]
+ad article 13
 Attribution des profils
-Les autorités dont le nom est suivi d’un astérisque (*) peuvent importer intégralement des données.
+Les autorités dont le nom est suivi d'un astérisque (*) peuvent importer intégralement des données.
 Profils
 
 1
@@ -4038,84 +3985,107 @@ Profils
 
 13
 
-14
-
-Personne, autorité,
-organe
+Unités d'organisation
 1. Direction de
-l’économie publique
+l'économie publique
 (ECO)
-1.1. Office de
-l’agriculture et de la
+1.1 Office de
+l'agriculture et de la
 nature (OAN)*
+1.1.1 Service des
+paiements directs
+(SPD) et GELAN
+Informatique
 
 X
 
-1.2. Office des forêts
+1.1.2 Service des
+améliorations
+structurelles et de la
+production (SASP) +
+Inforama
+
+X
+
+1.1.3 Inspection de la
+protection de la nature
+(IPN)
+1.2 Office des forêts
 (OFOR)
-
-X
-
-1.3. Office de
-l’économie bernoise
+1.3 Office de
+l'économie bernoise
 (beco)
-2. Direction de la
-justice, des affaires
-communales et des
-affaires
-ecclésiastiques (JCE)
-2.1.Office juridique (OJ X
-JCE)
 
 X
 
 X
 
-X
-
-X
+14
 
 15
 
 16
 
-2.2. Office des affaires
+17
+
+18
+
+1.3.1 Promotion
+économique du canton
+de Berne (PEB)
+
+X
+
+1.3.2 Protection contre
+les immissions
+
+X
+
+2. Direction de la
+justice, des affaires
+communales et des
+affaires
+ecclésiastiques (JCE)
+2.1 Office juridique (OJ
+JCE)
+
+X
+
+2.2 Office des affaires
 communales et de
-l’organisation du
+l'organisation du
 territoire (OACOT)
 
 X
 
-2.3. Offices des
+2.3 Offices des
 poursuites et des
 faillites
 
 X
 
-2.4. Offices du registre
+2.4 Office du registre
 du commerce et
 inspecteur ou
 inspectrice
-2.5. Bureaux
-d’arrondissement du
+
+X
+
+2.5 Bureaux du
+X
 registre foncier et
 inspecteur ou
 inspectrice du registre
 foncier
-
-X
-
-X
-
-2.6. Préfectures
+2.6 Préfectures
 
 X
 
 3. Direction de la
 police et des affaires
 militaires (POM)
-3.1. Police cantonale
-(POCA)*
+3.1 Police cantonale
+(POCA)
 
 X
 
@@ -4128,65 +4098,116 @@ X
 
 4. Direction des
 finances (FIN)
-4.1. Intendance des
+4.1 Intendance des
 impôts (ICI)
+4.1.1 Section de
+l'impôt sur les gains
+immobiliers (GI)
+4.1.2 Autres
 
 X
 
-4.2. Office
-d’informatique et
-d’organisation (OIO)
+X
+
+4.2 Office
+d'informatique et
+d'organisation (OIO)
+4.2.1 Section Pilotage
+IT FIN (IMF), sousdomaine Service Desk
+(SDK)
 
 X
 
+4.2.2 Section Pilotage
+IT FIN (IMF), sousdomaine Droits
+d'accès (BRM)
+
 X
+
+4.2.3 Section
+Applications et gestion
+des données (ADM),
+sous-domaine Gestion
+des données (DBW)
+
+X
+
+4.2.4 Section
+Applications et gestion
+des données (ADM),
+sous-domaine
+Systèmes de gestion
+des personnes et du
+territoire (P+R)
+
 X
 
 5. Direction de
-l’instruction publique
+l'instruction publique
 (INS)
-5.1. Office de la culture
+5.1 Office de la culture
+(OC)
+5.1.1 Service
+archéologique
+
+X
+
+5.1.2 Service cantonal
+des monuments
+historiques
 
 X
 
 6. Direction des
 travaux publics, des
 transports et de
-l’énergie (TTE)
-6.1. Office juridique
-(OJ TTE)
+l'énergie (TTE)
+6.1 Office juridique (OJ
+TTE)
 
 X
 
-6.2. Office de
-l’information
+6.2 Office de
+l'information
 géographique (OIG)
 
 X
 
-6.3. Office des eaux et
-des déchets (OED)*
-[Teneur du 29. 10. 2008]
-
-6.4. ... [Abrogé le 29.
-10. 2008]
+6.3 Office des eaux et
+des déchets (OED)
+6.3.1 Section Citernes
+et service des sinistres
+de la division
+Entreprises et gestion
+des déchets
 
 X
 
-6.5. Office de la
+6.3.2 Autres divisions
+et sections
+
+X
+
+6.4 Office de la
 coordination
 environnementale et
-de l’énergie (OCEE)
+de l'énergie (OCEE)
 
 X
 
-6.6. Office des ponts et
+6.5 Office des ponts et
 chaussées (OPC)*
-6.7. Office des
+6.6 Office des
 immeubles et des
 constructions (OIC)
 
 X
+
+6.6.1 Section
+Management de
+l'entretien
+6.6.2 Autres sections
+
 X
 
 X
@@ -4203,17 +4224,56 @@ canton de Berne
 X
 
 9. Banques au sens
-de l’article 3 LB [Loi
+de l'article 3 LB [Loi
 
 X
 
 fédérale du 8 novembre
 1934 sur les banques et
-les caisses d'épargne (loi
-sur les banques, LB, RS
-952.0)]
+les caisses d'épargne
+(loi sur les banques, LB;
+RS 952.0)]
 
-10. Assurance
+10. Communes au
+sens de l'article 2
+LCo [Loi du 16 mars
+1998 sur les communes
+(LCo; RSB 170.11)]
+
+10.1 Communes
+municipales
+10.1.1 Communes
+municipales,
+administrations des
+constructions
+
+X
+
+10.1.2 Communes
+municipales,
+intendances des
+impôts
+
+X
+
+10.1.3 Communes,
+avis de mutation
+seulement (art. 13a, al.
+2)
+
+X
+
+10.2 Communes
+bourgeoises
+
+X
+
+10.3 Syndicats de
+communes
+
+X
+
+11. Assurance
 immobilière du
 canton de Berne
 
@@ -4224,54 +4284,101 @@ juin 1971 sur l'assurance
 immobilière (RSB
 873.11)]
 
-11. Géomètres
+12. Géomètres
 conservateurs et
 géomètres
 conservatrices
-12. Notaires inscrits
+13. Notaires inscrits
 au registre des
-notaires du canton de
-Berne
+notaires du canton
+de Berne
 
 X
 
 X
 
-13. Centrales
-d’approvisionnement
+14. Centrales
+d'approvisionnement
 et centres
-d’élimination des
+d'élimination des
 déchets (énergie,
 eau)*
-14. Tribunal
-administratif,
-tribunaux civils,
-tribunaux pénaux,
-Ministère public,
-autorités pénales
-d’instruction,
-commissions
-d’estimation en
-matière
-d’expropriation,
-Commission
+
+X
+
+15. Autorités
+judiciaires
+15.1 Cour suprême
+
+X
+
+15.2 Tribunal
+administratif
+
+X
+
+15.3 Ministère public
+
+X
+
+15.4 Commission des
+recours en matière
+fiscale
+
+X
+
+15.5 Commissions
+d'estimation en matière
+d'expropriation
+
+X
+
+15.6 Commission
 cantonale des
-améliorations
-foncières
+améliorations foncières
 
 X
 
-X
+15.7 Arrondissements
+judiciaires
 
 X
 
-15. Institutions de
+15.8 Services de juges
+d'instruction
+
+X
+
+16. Institutions de
 prévoyance de droit
 public bernois
 (Caisse de pension
 bernoise, Caisse
-d’assurance du corps
+d'assurance du corps
 enseignant bernois)
+
+X
+
+17. Autorités de la
+Confédération
+17.1 Autorités
+judiciaires de la
+Confédération
+
+X
+
+17.2 Office fédéral des
+routes (OFROU)
+
+X
+
+17.3 Armasuisse
+
+X
+
+17.4 Office fédéral des
+constructions et de la
+logistique (OFCL)
 
 X
 
@@ -4291,10 +4398,16 @@ ROB 07–75; en vigueur dès le 1. 9. 2007 [Approuvée par le Département féd�
 2007; ROB 07–94]
 
 Disposition transitoire
-L’émolument de 2007 dû par les communes pour l’accès à GRUDIS est calculé en application de la
+L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la
 présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
-l’émolument de 2007 est déterminé conformément à l’ancien droit, pour autant que le droit d’accès ait été
-accordé à la commune avant l’entrée en vigueur de la présente modification.
+l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
+accordé à la commune avant l'entrée en vigueur de la présente modification.
 29.10.2008 O
-ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+16.9.2009 Oi
+ROB 09–108 (art. 35); O portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
+et à l'AI (Oi LPC); en vigueur dès le 1. 1. 2010
+14.10.2009 O
+ROB 09–118; en vigueur dès le 1. 1. 2010
+[Approuvée par le Département fédéral de justice et police le 21 décembre 2009; ROB 10–14]
