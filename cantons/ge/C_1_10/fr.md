@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/174438/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/174439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 Titre I Dispositions générales
 Chapitre I Autorités
 Art. 1 Département compétent (59)
-La direction et l’administration de l’instruction publique appartiennent au Conseil d’Etat et, sous la surveillance de ce corps, au département chargé de l’instruction publique (ci-après : le
+La direction et l’administration de l’instruction publique appartiennent au Conseil d’Etat et, sous la surveillance de ce corps, au département chargé de l’instruction publique (ci-après :
 département).(21)
 Art. 2 Dispositions d’exécution(59)
 1 Le Conseil d’Etat édicte tous les règlements nécessaires à l’application de la présente loi et des prescriptions sur la discipline des mineurs.
@@ -81,35 +81,16 @@ l’indépendance de jugement; (93)
 e) de rendre chaque élève progressivement conscient de son appartenance au monde qui l’entoure, en éveillant en lui le respect d’autrui, l’esprit de solidarité et de coopération
 et l’attachement aux objectifs du développement durable;(93)
 f) de tendre à corriger les inégalités de chance de réussite scolaire des élèves dès les premiers degrés de l’école. (93)
-Art. 4A (70) Intégration scolaire des handicapés
-1 Au sens des dispositions de l’article 4, l’enseignement public pourvoit à l’intégration totale ou partielle des enfants ou adolescents handicapés dans une classe ordinaire, spécialisée
-ou dans une autre structure.
-2 L’intégration doit être faite en fonction de la nature du handicap et dans tous les cas où elle est bénéfique pour l’enfant. Elle doit répondre à ses besoins par des mesures diversifiées
-et graduées, les moins restrictives pour lui, et sans porter préjudice à la qualité de l’enseignement en général.
+Art. 4A (70) Intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés (116)
+1 Au sens des dispositions de l’article 4 et de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, l’enseignement
+public pourvoit à leur intégration totale ou partielle.(116)
+2 Chaque enfant et jeune à besoins éducatifs particuliers ou handicapé sera intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus
+grande autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe. (116)
 3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
-Art. 4B (70) Commission consultative de l’intégration
-1 Le Conseil d’Etat nomme une commission consultative de l’intégration scolaire des handicapés.
-2 En font partie :
-a) le chef du département ou son représentant;
-b) le directeur de l’enseignement primaire ou son représentant;
-
-c) le directeur général du cycle d’orientation ou son représentant;
-d) le directeur général de l’enseignement secondaire ou son représentant;
-e) 1 représentant des inspecteurs de l’enseignement primaire;
-f) 1 représentant des directeurs d’école de l’enseignement secondaire;
-g) 4 membres du corps enseignant;
-h) 1 représentant de l’assurance-invalidité fédérale;
-i) 5 représentants des services de l’Etat concernés par l’intégration scolaire et la santé des enfants handicapés;
-j) 4 représentants d’associations de parents d’enfants handicapés;
-k) 3 représentants d’associations de parents d’élèves;
-l) 1 représentant de l’Association genevoise des organisations d’éducation et de rééducation;
-m) 1 représentant de la Société genevoise pour l’intégration professionnelle des adolescents.
-Art. 4C (70) Compétences
-1 La commission est compétente pour fournir des préavis au département en matière de politique générale d’intégration scolaire des handicapés.
-2 Elle étudie et propose au département toute mesure générale qui favorise l’intégration.
-3 Elle coordonne les efforts de tous ceux qui travaillent dans ce sens.
+[Art. 4B, 4C] (116)
 Art. 5 (59) Relations avec la famille
 1 L’école publique complète l’action éducative de la famille en relation étroite avec elle. Elle peut également solliciter des collaborations diverses de la part des milieux culturels,
+
 économiques, politiques et sociaux.
 2 L’autorité scolaire encourage la participation active des maîtres, des élèves et de leurs parents aux responsabilités scolaires.
 Art. 6 (59) Respect des convictions politiques et confessionnelles
@@ -179,7 +160,6 @@ Tous les enfants habitant le canton de Genève doivent recevoir, dans les école
 programme général établi par le département.
 Art. 10 Surveillance (43)
 Le département, avec le concours des autorités et services cantonaux et municipaux, veille à l’observation des dispositions de la présente loi relatives à la scolarité obligatoire. (22)
-
 Art. 11 Durée de l’obligation
 1 La scolarité obligatoire comprend neuf années scolaires complètes. Les enfants âgés de 6 ans révolus y sont astreints dès le début de l’année scolaire; ils achèvent leur scolarité
 obligatoire à la fin de l’année scolaire au cours de laquelle ils ont atteint l’âge de 15 ans révolus. Le règlement détermine les conditions d’octroi des dispenses d’âge pour l’admission à
@@ -259,7 +239,6 @@ département, qui veille à faciliter son organisation. Cet enseignement, de mê
 ordinaire.
 Art. 19(21) Cours agricoles (47)
 Le département du territoire (104) peut organiser des cours agricoles.
-
 Art. 20(47) Education routière
 1 L’éducation routière est obligatoire dans tous les degrés de l’enseignement primaire et secondaire.
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et
@@ -276,6 +255,7 @@ e) 4 représentants du département des institutions; (104)
 f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 h) 3 représentants des associations de parents à raison de :
+
 1° 1 parent d’élève de l’enseignement primaire,
 2° 1 parent d’élève du cycle d’orientation,
 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
@@ -351,6 +331,7 @@ Art. 30(82) Mission
 1 Le groupement pour l’animation parascolaire a une mission éducative complémentaire à celles de la famille, de l’école et des activités périscolaires.
 2 Les activités parascolaires contribuent au développement harmonieux des enfants dans un cadre sécurisant. Elles jouent ainsi un rôle de prévention et d’intégration par un
 encadrement de qualité.
+
 Art. 31(82) Organisation
 1 Les articles 51 à 60 de la loi sur l’administration des communes, du 13 avril 1984, s’appliquent par analogie, l’Etat étant membre du groupement. (89)
 2 Les organes du groupement sont :
@@ -412,7 +393,6 @@ Art. 43(5)
 
 Titre III Enseignement secondaire et enseignement tertiaire ne relevant pas des hautes écoles(112)
 Chapitre I Généralités(53)
-
 Art. 44(93) Objectifs
 1 Le cycle d’orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I.
 Le cycle d’orientation vise à développer l’ouverture d’esprit, la faculté de discernement, l’autonomie, la solidarité, toutes compétences qui contribuent à l’éducation citoyenne. A
@@ -429,6 +409,7 @@ complexe ou impliquant des responsabilités élevées.(112)
 Art. 44A(112) Enseignement secondaire
 1 L'enseignement secondaire est organisé comme suit :
 a) pour la scolarité secondaire I : le cycle d'orientation;
+
 b) pour la scolarité secondaire II :
 1° formation générale :
 – le collège de Genève et le collège pour adultes,
@@ -496,7 +477,6 @@ Art. 52(53) Durée
 Les établissements du cycle d’orientation dispensent un enseignement de culture générale durant 3 années correspondant aux septième, huitième et neuvième degrés de la scolarité
 obligatoire.
 Art. 53(53) Enseignements
-
 Les enseignements dispensés par les établissements du cycle d’orientation permettent aux élèves d’achever leur scolarité obligatoire et les préparent à leurs études ultérieures.
 Art. 54(88) Orientation, assistance pédagogique et aide psychologique
 1 L’orientation continue des élèves est notamment assurée par l’observation directe, les épreuves communes, les notes scolaires, les tests psychologiques, ainsi que par des entretiens
@@ -571,7 +551,6 @@ accès aux formations HES.
 Art. 69(112) Travaux des personnes en formation
 Les dispositions de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, relatives aux travaux des étudiants HES, s’appliquent par analogie aux personnes en formation
 dans les centres de formation professionnelle.
-
 Art. 69A(112)
 Art. 70(112) Commissions de formation professionnelle
 Une commission de formation professionnelle est instituée par pôle conformément à l'article 78 de la loi cantonale sur la formation professionnelle, du 15 juin 2007.
@@ -584,6 +563,7 @@ demandeurs dépasse le nombre de places disponibles à l'internat, l'admission s
 et familiales des parents. L'organe compétent pour décider l'admission à l'internat est désigné par règlement.
 2 Le centre, d'entente avec l'organe compétent désigné par règlement, fixe les prix de nourriture et de logement.
 [Art. 73, 73A, 73B, 73C, 73D, 74, 74A, 74B] (112)
+
 Art. 74C(110)
 
 Chapitre IV(112) Classes d'accueil et classes d'insertion scolaire et professionnelle
@@ -642,7 +622,6 @@ mesure où la loi sur l’information du public et l’accès aux documents, du 
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du
 département.
 Art 120B(109) Protection de la personnalité
-
 1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
@@ -657,6 +636,7 @@ au conseiller ou à la conseillère d’Etat en charge du département agissant 
 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle est acquise en emploi, elle intervient de surcroît une
 année après l’obtention du titre professionnel requis.(109)
 4 Les membres du corps enseignant de l’université sont nommés, suivant les catégories auxquelles ils appartiennent, à terme ou pour une durée indéterminée. (98)
+
 Art. 123 (98) Engagement (109)
 1 Le Conseil d’Etat engage les membres du corps enseignant. Pour les membres du corps enseignant non nommés ou non stabilisés, il peut déléguer cette compétence aux directions
 d’établissement scolaire agissant d’entente avec le service du personnel compétent du département.(109)
@@ -721,7 +701,6 @@ c) la disparition durable d'un motif d'engagement.
 4 Le délai de résiliation est de trois mois pour la fin d'un mois.
 5 Lorsque l'intérêt des élèves l'exige, le conseiller ou la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
-
 Art. 130 (109) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
@@ -740,6 +719,7 @@ Art. 130A(109) Procédure pour sanctions disciplinaires
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l'article 130, alinéa 1, lettre c.
+
 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
@@ -801,7 +781,6 @@ département peut désigner d’office le titulaire.
 Art. 139 (1)
 Une commission nommée par le département lui présente un préavis motivé sur les candidats. Elle comprend :
 a) le directeur de l’enseignement primaire, qui la préside;
-
 b) pour l’enseignement primaire, l’inspecteur de la circonscription; pour les écoles enfantines, l’inspectrice;
 c) un représentant de la commune où a lieu la vacance;
 d) un père de famille habitant la commune et désigné par le département;
@@ -817,6 +796,7 @@ Art. 143 (1)
 1 Le directeur de l’enseignement primaire a la direction générale des écoles enfantines, des écoles primaires ainsi que des classes et institutions spécialisées. (53)
 2 Il est assisté dans sa tâche par un secrétaire administratif, par un directeur des études chargé de la préparation des candidats, par l’inspectrice des écoles enfantines, par les
 inspecteurs et inspectrices des écoles primaires et par les inspecteurs et inspectrices des branches spéciales (gymnastique, dessin, chant, couture).
+
 Art. 144
 1 Dans chaque école, le département désigne un instituteur chargé d’assurer la bonne marche de l’école. (1)
 2 Dans les écoles enfantines ayant plusieurs classes, la maîtresse chargée de ces fonctions porte le titre de maîtresse principale.
@@ -886,7 +866,6 @@ Art. 163
 La direction de chaque école est pourvue du personnel administratif nécessaire.
 
 Titre VI(36) Dispositions finales et transitoires
-
 Chapitre I Clause abrogatoire
 Art. 164
 Toutes les dispositions contraires à la présente loi sont abrogées.
@@ -1218,3 +1197,7 @@ a. : 11/4, 49A, 56/3 ( d. : 56/4 >> 56/3), chap. IV du titre III, chap. V du tit
 13.06.2008 17.03.2009
 115. n.t. : 20B/1, 131, 131A; a. : 20C, 20D
 18.09.2008 01.01.2009
+116. n.t. : 4A (note), 4A/1, 4A/2;
+14.11.2008 01.01.2010
+a. : rectification selon 216A/3a, B 1 01 (4B, 4C)
+04.12.2009 01.01.2010
