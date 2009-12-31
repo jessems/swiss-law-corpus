@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordinanza del DATEC del 18 ottobre 2005 sulle liste per il traffico di rifiuti"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20060101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle liste per il traffico di rifiuti
 
 814.610.1
 
-del 18 ottobre 2005 (Stato 29 novembre 2005)
+del 18 ottobre 2005 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -53,7 +53,7 @@ RS 814.012
 
 Protezione dell'equibrio ecologico
 
-Allegato 1
+Allegato 13
 
 Elenco dei rifiuti
 1
@@ -74,12 +74,12 @@ gli altri rifiuti soggetti a controllo: con rc.
 
 2 I rifiuti che soddisfano le esigenze per i materiali inerti fissate nell’allegato 1 cifra
 
-11 dell’ordinanza tecnica del 10 dicembre 19903 sui rifiuti non sono rifiuti speciali.
+11 dell’ordinanza tecnica del 10 dicembre 19904 sui rifiuti non sono rifiuti speciali.
 3 L’Ufficio federale dell’ambiente (UFAM) emana un aiuto all’esecuzione destinato
 
 alle autorità esecutive per permettere loro di valutare se un rifiuto è speciale o meno.
 In tale ambito prende in considerazione in particolare l’articolo 2 OTRif e l’allegato
-III della Convenzione di Basilea del 22 marzo 19894 sul controllo dei movimenti
+III della Convenzione di Basilea del 22 marzo 19895 sul controllo dei movimenti
 oltre frontiera di rifiuti pericolosi e sulla loro eliminazione.
 
 1.2
@@ -91,6 +91,7 @@ Codifica
 
 3
 4
+5
 
 2
 
@@ -115,6 +116,8 @@ se nel capitolo 16 non si trova un codice corrispondente, si deve scegliere fra
 i capitoli 01–12 e 17–20 il capitolo più consono alla provenienza del rifiuto e
 utilizzare il codice che termina con le cifre 99 («Rifiuti non specificati altrimenti»).
 
+Aggiornato dal n. I dell'O del DATEC dell'11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6279).
 RS 814.600
 RS 0.814.05
 
@@ -468,10 +471,10 @@ carta e cartone
 rc
 
 03 01 05
+03 01 98
 
 rc
 
-03 01 98
 03 01 99
 03 02
 03 02 01
@@ -508,10 +511,10 @@ pannelli e mobili
 Scarti di corteccia e di sughero
 Rifiuti di legno contenenti sostanze pericolose (rifiuti di legno
 problematici)
-Rifiuti di legno eccetto quelli di cui ai codici 03 01 04 o 03 01 98
-(legno usato)
 Rifiuti della produzione di legno non trattato e non rivestito
 (scarti di legno)
+Rifiuti di legno eccetto quelli di cui ai codici
+03 01 04 o 03 01 05 (legno usato)
 Rifiuti non specificati altrimenti
 Rifiuti dei trattamenti per la conservazione del legno
 Prodotti per i trattamenti conservativi del legno contenenti
@@ -809,12 +812,6 @@ rs
 rs
 rs
 
-Sali solidi e loro soluzioni eccetto quelli di cui ai codici 06 03 11
-o 06 03 13
-Ossidi metallici contenenti metalli pesanti
-Ossidi metallici eccetto quelli di cui al codice 06 03 15
-Rifiuti non specificati altrimenti
-
 06 04
 06 04 03
 06 04 04
@@ -824,12 +821,6 @@ Rifiuti non specificati altrimenti
 rs
 rs
 rs
-
-Rifiuti contenenti metalli eccetto quelli di cui al codice 06 03
-Rifiuti contenenti arsenico
-Rifiuti contenenti mercurio
-Rifiuti contenenti altri metalli pesanti
-Rifiuti non specificati altrimenti
 
 06 05
 06 05 02
@@ -876,6 +867,16 @@ rs
 
 rs
 
+Sali solidi e loro soluzioni eccetto quelli di cui ai codici 06 03 11
+o 06 03 13
+Ossidi metallici contenenti metalli pesanti
+Ossidi metallici eccetto quelli di cui al codice 06 03 15
+Rifiuti non specificati altrimenti
+Rifiuti contenenti metalli eccetto quelli di cui al codice 06 03
+Rifiuti contenenti arsenico
+Rifiuti contenenti mercurio
+Rifiuti contenenti altri metalli pesanti
+Rifiuti non specificati altrimenti
 Fanghi prodotti dal trattamento in loco degli effluenti
 Fanghi prodotti dal trattamento in loco degli effluenti, contenenti
 sostanze pericolose
@@ -1796,14 +1797,6 @@ rs
 
 10 05 11
 10 05 99
-10 06
-10 06 01
-10 06 02
-10 06 03
-10 06 04
-10 06 06
-10 06 07
-10 06 09
 
 Rifiuti prodotti dal trattamento delle acque di raffreddamento
 eccetto quelli di cui al codice 10 03 27
@@ -1869,6 +1862,14 @@ Rifiuti solidi prodotti dal trattamento dei fumi
 Altre polveri e particolato
 Fanghi e residui di filtrazione prodotti dal trattamento dei fumi
 
+10 06
+10 06 01
+10 06 02
+10 06 03
+10 06 04
+10 06 06
+10 06 07
+10 06 09
 10 06 10
 
 16
@@ -2692,8 +2693,9 @@ rs
 
 15 02 03
 
-Imballaggi contenenti residui di sostanze pericolose o di rifiuti
-speciali o contaminati da tali sostanze o rifiuti speciali
+Imballaggi contenenti residui di sostanze o di rifiuti speciali con
+caratteristiche particolarmente pericolose o contaminati da tali
+sostanze o rifiuti speciali
 Imballaggi metallici contenenti matrici solide porose pericolose
 (ad es. amianto), compresi i contenitori a pressione vuoti
 Assorbenti, materiali filtranti, stracci e indumenti protettivi
@@ -2765,7 +2767,6 @@ rc
 16 02 16
 
 rs
-rc
 
 Veicoli fuori uso appartenenti a diversi modi di trasporto
 (comprese le macchine mobili non stradali) e rifiuti prodotti
@@ -2804,28 +2805,33 @@ Apparecchiature fuori uso contenenti amianto in fibre libere
 Apparecchiature fuori uso eccetto quelle di cui ai codici 16 02 09
 a 16 02 12 o 20 01 21
 Componenti pericolosi rimossi da apparecchiature fuori uso
-Componenti elettronici rimossi da apparecchiature fuori uso
-eccetto quelli di cui al codice 16 02 15
+Componenti rimossi da apparecchiature fuori uso eccetto quelli
+di cui ai codici 16 02 15 o 16 02 97
 
 23
 
 814.610.1
 
-Codice
-
 Protezione dell'equibrio ecologico
+
+Codice
 
 Classificazione Descrizione dei rifiuti
 
 16 02 97
+
+rc
+
 16 02 98
+
+rc
+
 16 03
 16 03 03
 16 03 04
 16 03 05
 16 03 06
 
-rc
 rs
 rs
 
@@ -2843,8 +2849,8 @@ rs
 
 rs
 
-Componenti rimossi da apparecchiature fuori uso eccetto quelli di
-cui ai codici 16 02 15 o 16 02 16
+Componenti elettronici rimossi da apparecchiature fuori uso
+eccetto quelli di cui al codice 16 02 15
 Cavi usati
 Prodotti fuori specifica e prodotti inutilizzati
 Rifiuti inorganici contenenti sostanze pericolose
@@ -2925,9 +2931,16 @@ rs
 16 07 09
 16 07 99
 
+rs
+rs
+
+16 08
+16 08 01
+16 08 02
+16 08 03
+
 24
 
-rs
 rs
 
 Rifiuti della pulizia di serbatoi per trasporto e stoccaggio e di
@@ -2935,6 +2948,13 @@ fusti (eccetto quelli di cui ai capitoli 05 e 13)
 Rifiuti contenenti olio
 Rifiuti contenenti altre sostanze pericolose
 Rifiuti non specificati altrimenti
+Catalizzatori esauriti
+Catalizzatori esauriti contenenti oro, argento, renio, rodio,
+palladio, iridio o platino eccetto quelli di cui al codice 16 08 07
+Catalizzatori esauriti contenenti metalli di transizione pericolosi
+o composti di metalli di transizione pericolosi
+Catalizzatori esauriti contenenti metalli di transizione o composti
+di metalli di transizione, non specificati altrimenti
 
 814.610.1
 
@@ -2944,13 +2964,6 @@ Codice
 
 Classificazione Descrizione dei rifiuti
 
-16 08
-16 08 01
-16 08 02
-
-rs
-
-16 08 03
 16 08 04
 16 08 05
 16 08 06
@@ -2996,19 +3009,11 @@ rs
 
 16 11 04
 16 11 05
-16 11 06
-
-5
 
 rs
 
-Catalizzatori esauriti
-Catalizzatori esauriti contenenti oro, argento, renio, rodio,
-palladio, iridio o platino eccetto quelli di cui al codice 16 08 07
-Catalizzatori esauriti contenenti metalli di transizione5 pericolosi
-o composti di metalli di transizione pericolosi
-Catalizzatori esauriti contenenti metalli di transizione o composti
-di metalli di transizione, non specificati altrimenti
+16 11 06
+
 Catalizzatori esauriti da cracking catalitico eccetto quelli di cui al
 codice 16 08 07
 Catalizzatori esauriti contenenti acido fosforico
@@ -3041,20 +3046,6 @@ metallurgiche, contenenti sostanze pericolose
 Rivestimenti e materiali refrattari provenienti da lavorazioni non
 metallurgiche eccetto quelli di cui al codice 16 11 05
 
-Ai fini del presente codice sono considerati metalli di transizione: scandio, vanadio,
-manganese, cobalto, rame, ittrio, niobio, afnio, tungsteno, titanio, cromo, ferro, nichel,
-zinco, zirconio, molibdeno e tantalio.
-
-25
-
-814.610.1
-
-Codice
-
-Protezione dell'equibrio ecologico
-
-Classificazione Descrizione dei rifiuti
-
 Capitolo 17
 Rifiuti edili e materiale di sterro
 17 01
@@ -3063,10 +3054,12 @@ Rifiuti edili di origine minerale (calcestruzzo di demolizione,
 materiale non bituminoso di demolizione delle strade e
 materiale di demolizione non separato)
 Calcestruzzo di demolizione
+Mattoni
 Materiale di demolizione non separato
 Materiale non bituminoso di demolizione delle strade
 
 17 01 01
+17 01 02
 17 01 07
 17 01 98
 17 02
@@ -3082,6 +3075,26 @@ rs
 
 rc
 rc
+
+Legno, vetro e plastica
+...
+Vetro
+Plastica
+Vetro o plastica contenenti sostanze pericolose o da esse
+contaminati
+Legno usato proveniente da cantieri, rinnovi e ristrutturazioni
+Rifiuti di legno contenenti sostanze pericolose (rifiuti di legno
+problematici)
+
+25
+
+814.610.1
+
+Codice
+
+Protezione dell'equibrio ecologico
+
+Classificazione Descrizione dei rifiuti
 
 17 03
 17 03 01
@@ -3121,22 +3134,42 @@ rc
 17 05 93
 17 05 94
 17 05 95
+17 05 96
+17 05 97
+17 05 98
+17 06
+17 06 01
+17 06 03
+
+rs
+rs
+rs
+
+rc
+rc
+rc
+rs
+rs
+
+17 06 04
+17 06 05
+17 06 98
+
+rs
+
+17 08
+17 08 01
+17 08 02
+
+rs
+
+17 09
+17 09 01
 
 26
 
 rs
-rs
-rs
 
-Legno, vetro e plastica
-Scarti di legno impiegato sul cantiere
-Vetro
-Plastica
-Vetro o plastica contenenti sostanze pericolose o da esse
-contaminati
-Legno usato proveniente da cantieri, rinnovi e ristrutturazioni
-Rifiuti di legno contenenti sostanze pericolose (rifiuti di legno
-problematici)
 Rifiuti edili di origine minerale (materiale bituminoso
 di demolizione delle strade) e altri rifiuti contenenti catrame
 Materiale bituminoso di demolizione delle strade contenente più
@@ -3169,56 +3202,6 @@ Materiale di scavo dei binari non inquinato
 Materiale di sterro debolmente inquinato
 Materiale di scavo inquinato in modo tollerabile
 Materiale di scavo dei binari inquinato in modo tollerabile
-
-814.610.1
-
-Liste per il traffico di rifiuti
-
-Codice
-
-Classificazione Descrizione dei rifiuti
-
-17 05 96
-17 05 97
-17 05 98
-
-rc
-rc
-rc
-
-17 06
-17 06 01
-17 06 03
-
-rs
-rs
-
-17 06 04
-17 06 05
-17 06 98
-
-rs
-
-17 08
-17 08 01
-17 08 02
-
-rs
-
-17 09
-17 09 01
-17 09 02
-17 09 03
-17 09 04
-17 09 97
-17 09 98
-
-rs
-rs
-rs
-rc
-rc
-
 Materiale di sterro fortemente inquinato
 Materiale di scavo inquinato
 Materiale di scavo dei binari inquinato
@@ -3236,11 +3219,32 @@ Rifiuti edili a base di gesso contaminati da sostanze pericolose
 Rifiuti edili a base di gesso eccetto quelli di cui al codice 17 08 01
 Altri rifiuti edili (compresi i rifiuti edili non selezionati)
 Rifiuti edili contenenti mercurio
+
+814.610.1
+
+Liste per il traffico di rifiuti
+
+Codice
+
+Classificazione Descrizione dei rifiuti
+
+17 09 02
+17 09 03
+
+rs
+rs
+
+17 09 04
+17 09 97
+17 09 98
+
+rc
+
 Rifiuti edili contenenti PCB
 Rifiuti edili non selezionati nonché altri rifiuti edili contenenti
 sostanze pericolose
 Rifiuti edili non selezionati nonché altri rifiuti edili inquinati
-Materiale fine proveniente dalla selezione dei rifiuti edili
+...
 Rifiuti edili non selezionati combustibili (ad es. legno, carta,
 cartone, plastica)
 
@@ -3281,6 +3285,18 @@ rs
 
 rs
 
+18 02 03
+18 02 05
+18 02 06
+18 02 07
+18 02 08
+18 02 98
+
+rs
+rs
+rs
+rs
+
 Rifiuti prodotti dalla ricerca, dall’ostetricia, dalla diagnosi,
 dal trattamento o dalla prevenzione di malattie nell’uomo
 Rifiuti con pericolo di lesione (oggetti aguzzi o taglienti –
@@ -3302,29 +3318,6 @@ trattamento e dalla prevenzione di malattie negli animali
 Rifiuti con pericolo di lesione (oggetti aguzzi o taglienti –
 «sharps») eccetto quelli di cui al codice 18 02 02
 Rifiuti infettivi
-
-27
-
-814.610.1
-
-Codice
-
-Protezione dell'equibrio ecologico
-
-Classificazione Descrizione dei rifiuti
-
-18 02 03
-18 02 05
-18 02 06
-18 02 07
-18 02 08
-18 02 98
-
-rs
-rs
-rs
-rs
-
 Rifiuti che non devono essere raccolti e smaltiti applicando
 precauzioni particolari per evitare infezioni
 Prodotti chimici contenenti o costituiti da sostanze pericolose
@@ -3343,9 +3336,25 @@ dalla sua preparazione per uso industriale
 19 01
 19 01 02
 19 01 05
-19 01 06
 
 rs
+
+Rifiuti da incenerimento o pirolisi di rifiuti
+Materiali ferrosi estratti da ceneri pesanti
+Residui di filtrazione prodotti dal trattamento dei fumi
+
+27
+
+814.610.1
+
+Protezione dell'equibrio ecologico
+
+Codice
+
+Classificazione Descrizione dei rifiuti
+
+19 01 06
+
 rs
 
 19 01 07
@@ -3365,7 +3374,6 @@ rs
 19 01 19
 19 01 98
 
-rs
 rs
 rs
 rs
@@ -3398,11 +3406,15 @@ rs
 
 rs
 
-28
+19 04
+19 04 01
+19 04 02
+19 04 03
+19 04 04
 
-Rifiuti da incenerimento o pirolisi di rifiuti
-Materiali ferrosi estratti da ceneri pesanti
-Residui di filtrazione prodotti dal trattamento dei fumi
+rs
+rs
+
 Rifiuti liquidi acquosi prodotti dal trattamento dei fumi e altri
 rifiuti liquidi acquosi
 Rifiuti solidi prodotti dal trattamento dei fumi
@@ -3435,24 +3447,6 @@ Rifiuti combustibili eccetto quelli di cui ai codici 19 02 08 o
 19 02 09
 Altri rifiuti contenenti sostanze pericolose
 Rifiuti non specificati altrimenti
-
-814.610.1
-
-Liste per il traffico di rifiuti
-
-Codice
-
-19 04
-19 04 01
-19 04 02
-19 04 03
-19 04 04
-
-Classificazione Descrizione dei rifiuti
-
-rs
-rs
-
 Rifiuti vetrificati e rifiuti di vetrificazione
 Rifiuti vetrificati
 Ceneri leggere e altri rifiuti dal trattamento dei fumi
@@ -3487,6 +3481,17 @@ Rifiuti non specificati altrimenti
 
 19 06 06
 19 06 99
+
+28
+
+814.610.1
+
+Liste per il traffico di rifiuti
+
+Codice
+
+Classificazione Descrizione dei rifiuti
+
 19 07
 19 07 02
 19 07 03
@@ -3526,13 +3531,21 @@ rs
 
 19 08 99
 19 09
-19 09 01
+
 19 09 02
 19 09 03
+19 09 04
+19 09 05
+19 09 06
+19 09 99
+19 10
 
-Percolato di discarica
-Percolato di discarica contenente sostanze pericolose
-Percolato di discarica eccetto quello di cui al codice 19 07 02
+19 11
+19 11 01
+19 11 02
+19 11 03
+19 11 04
+
 Rifiuti prodotti dagli impianti di depurazione delle acque di
 scarico, non specificati altrimenti
 Residui di grigliatura e setacciatura
@@ -3561,39 +3574,12 @@ Rifiuti solidi prodotti dai processi di filtrazione primari e
 vagliatura
 Fanghi prodotti dai processi di chiarificazione dell’acqua
 Fanghi prodotti dai processi di decarbonatazione
-
-29
-
-814.610.1
-
-Codice
-
-Protezione dell'equibrio ecologico
-
-Classificazione Descrizione dei rifiuti
-
-19 09 04
-19 09 05
-19 09 06
-19 09 99
-
 Carbone attivo esaurito
 Resine a scambio ionico saturate o esaurite
 Soluzioni e fanghi di rigenerazione delle resine a scambio ionico
 Rifiuti non specificati altrimenti
 
-19 10
-
-Rifiuti prodotti da operazioni di frantumazione di rifiuti
-contenenti metallo («shredder») o destinati ad essere
-frantumati con tali operazioni
-Rifiuti di ferro e acciaio
-Rifiuti di metalli non ferrosi
-Rifiuti non metallici di frantumazione («fluff»)
-Altre frazioni contenenti sostanze pericolose
-Altre frazioni eccetto quelle di cui al codice 19 10 05
-Rottami misti non trattati provenienti dalle economie domestiche
-e dal commercio (rottami di raccolta)
+19 09 01
 
 19 10 01
 19 10 02
@@ -3602,19 +3588,46 @@ e dal commercio (rottami di raccolta)
 19 10 06
 19 10 98
 
+Percolato di discarica
+Percolato di discarica contenente sostanze pericolose
+Percolato di discarica eccetto quello di cui al codice 19 07 02
+
+rs
+rs
 rc
 
-19 11
-19 11 01
-19 11 02
-19 11 03
-19 11 04
+rs
+rs
+rs
+rs
+
+Rifiuti prodotti da operazioni di frantumazione di rifiuti
+contenenti metallo («shredder»)
+Rifiuti di ferro e acciaio
+Rifiuti di metalli non ferrosi
+Rifiuti non metallici di frantumazione («fluff»)
+Altre frazioni contenenti sostanze pericolose
+Altre frazioni eccetto quelle di cui al codice 19 10 05
+Residui di rottame metallico e materiale raccolto sui veicoli
+di trasporto
+Rifiuti prodotti dalla rigenerazione dell’olio esausto
+Filtri di argilla esauriti
+Catrami acidi
+Rifiuti liquidi acquosi
+Rifiuti prodotti dalla purificazione di carburanti tramite basi
+
+29
+
+814.610.1
+
+Protezione dell'equibrio ecologico
+
+Codice
+
+Classificazione Descrizione dei rifiuti
+
 19 11 05
 
-rs
-rs
-rs
-rs
 rs
 
 19 11 06
@@ -3624,9 +3637,6 @@ rs
 19 11 07
 19 11 99
 
-rs
-
-rs
 rs
 
 19 12
@@ -3640,9 +3650,6 @@ rs
 rc
 
 19 12 07
-
-rc
-
 19 12 08
 19 12 09
 19 12 10
@@ -3651,24 +3658,37 @@ rc
 rs
 
 19 12 12
+19 12 96
 19 12 97
 19 12 98
 
+rc
 rs
+rc
 
 19 13
 19 13 01
+
+rs
+
 19 13 02
+19 13 03
+
+rs
+
+19 13 04
+19 13 05
+
+rs
+
+19 13 06
+19 13 07
+19 13 08
 
 30
 
 rs
 
-Rifiuti prodotti dalla rigenerazione dell’olio esausto
-Filtri di argilla esauriti
-Catrami acidi
-Rifiuti liquidi acquosi
-Rifiuti prodotti dalla purificazione di carburanti tramite basi
 Fanghi prodotti dal trattamento in loco degli effluenti, contenenti
 sostanze pericolose
 Fanghi prodotti dal trattamento in loco degli effluenti eccetto
@@ -3685,8 +3705,7 @@ Plastica e gomma
 Vetro
 Rifiuti di legno contenenti sostanze pericolose (rifiuti di legno
 problematici)
-Rifiuti di legno eccetto quelli di cui ai codici 19 12 06 o 19 12 98
-(legno usato)
+Rifiuti di legno né trattati né rivestiti (legno allo stato naturale)
 Prodotti tessili
 Minerali (ad es. sabbia, rocce)
 Rifiuti combustibili (CDR: combustibile derivato da rifiuti)
@@ -3694,39 +3713,16 @@ Altri rifiuti (compresi materiali misti) prodotti dal trattamento
 meccanico dei rifiuti, contenenti sostanze pericolose
 Altri rifiuti (compresi materiali misti) prodotti dal trattamento
 meccanico dei rifiuti eccetto quelli di cui al codice 19 12 11
+Materiale fine proveniente dalla selezione dei rifiuti edili
 Residui di materiale isolante provenienti dal riciclaggio di cavi
-Rifiuti di legno né trattati né rivestiti (legno allo stato naturale)
+Rifiuti di legno eccetto quelli di cui ai codici
+19 12 06 o 19 12 07 (legno usato)
 Rifiuti prodotti dal risanamento di terreni, di materiale di
 scavo e di acque di falda
 Rifiuti solidi prodotti dal risanamento di terreni o materiale di
 scavo, contenenti sostanze pericolose
 Rifiuti solidi prodotti dal risanamento di terreni o materiale di
 scavo eccetto quelli di cui al codice 19 13 01
-
-814.610.1
-
-Liste per il traffico di rifiuti
-
-Codice
-
-Classificazione Descrizione dei rifiuti
-
-19 13 03
-
-rs
-
-19 13 04
-19 13 05
-
-rs
-
-19 13 06
-19 13 07
-
-rs
-
-19 13 08
-
 Fanghi prodotti dal risanamento di terreni o materiale di scavo,
 contenenti sostanze pericolose
 Fanghi prodotti dal risanamento di terreni o materiale di scavo
@@ -3740,6 +3736,14 @@ risanamento di acque di falda, contenenti sostanze pericolose
 Rifiuti liquidi acquosi e concentrati acquosi prodotti dal
 risanamento di acque di falda eccetto quelli di cui al codice
 19 13 07
+
+814.610.1
+
+Liste per il traffico di rifiuti
+
+Codice
+
+Classificazione Descrizione dei rifiuti
 
 Capitolo 20
 Rifiuti urbani e assimilabili prodotti da attività industriali e commerciali
@@ -3790,9 +3794,11 @@ rc
 20 01 39
 20 01 40
 20 01 41
+20 01 94
 20 01 96
 20 01 97
 
+rs
 rs
 rs
 
@@ -3801,6 +3807,7 @@ rs
 rc
 
 20 01 99
+20 02
 
 Frazioni oggetto di raccolta separata (eccetto quelli di cui al
 codice 15 01)
@@ -3814,7 +3821,7 @@ Acidi
 Soluzioni alcaline
 Prodotti fotochimici
 Pesticidi
-Tubi fluorescenti e altri rifiuti contenenti mercurio
+Lampade contenenti mercurio
 Oli e grassi commestibili, esclusi quelli provenienti da centri di
 raccolta pubblici
 Oli e grassi eccetto quelli di cui al codice 20 01 25
@@ -3829,27 +3836,16 @@ Rifiuti di legno contenenti sostanze pericolose (rifiuti di legno
 problematici)
 Legno allo stato naturale
 Plastica
-Metalli eccetto quelli di cui al codice 19 10 98
+Metalli
 Rifiuti prodotti dalla pulizia di camini e ciminiere eccetto quelli di
 cui al codice 20 01 96
+Rifiuti contenenti mercurio eccetto quelli di cui al codice 20 01 21
 Acque di lavaggio di forni e camini
-Piccole quantità di rifiuti misti provenienti dalle economie
-domestiche
+Piccole quantità di rifiuti speciali misti provenienti dalle economie domestiche
 Rifiuti di legno eccetto quelli di cui ai codici 20 01 37 o 20 01 38
 (legno usato)
 Altre frazioni non specificate altrimenti
 
-31
-
-814.610.1
-
-Codice
-
-Protezione dell'equibrio ecologico
-
-Classificazione Descrizione dei rifiuti
-
-20 02
 20 02 01
 20 02 02
 20 02 03
@@ -3864,25 +3860,37 @@ Altri rifiuti non biodegradabili
 20 03 01
 20 03 02
 20 03 03
+
+Altri rifiuti urbani
+Rifiuti urbani non selezionati
+Rifiuti dei mercati
+Residui della pulizia stradale
+
+31
+
+814.610.1
+
+Codice
+
 20 03 04
 20 03 06
 20 03 07
 20 03 98
 20 03 99
 
-Altri rifiuti urbani
-Rifiuti urbani non selezionati
-Rifiuti dei mercati
-Residui della pulizia stradale
+32
+
+Protezione dell'equibrio ecologico
+
+Classificazione Descrizione dei rifiuti
+
+rs
+
 Fanghi delle fosse settiche
 Fanghi dei pozzetti stradali
 Rifiuti ingombranti
 Residui di incendio e altri residui non specificati altrimenti
 Rifiuti urbani non specificati altrimenti
-
-32
-
-rs
 
 Liste per il traffico di rifiuti
 
@@ -3960,29 +3968,32 @@ D137
 Raggruppamento preliminare prima di impiegare uno dei metodi
 elencati in questa Parte A
 
+D148
+
+Ricondizionamento preliminare prima di impiegare uno dei metodi
+
 6
 7
+8
 
 Per motivi statistici, se si tratta di traffico interno, invece del codice D10 si deve utilizzare
 il rispettivo codice D101, D102, D103 o D104.
 Per motivi statistici, se si tratta di traffico interno, invece del codice D13 si deve utilizzare
+il rispettivo codice D151, D152 o D153.
+Per motivi statistici, se si tratta di traffico interno, invece del codice D14 si deve utilizzare
 il rispettivo codice D151, D152 o D153.
 
 33
 
 814.610.1
 
-Protezione dell'equibrio ecologico
-
 Codice
+
+Protezione dell'equibrio ecologico
 
 Metodo di smaltimento
 
-D148
-
-Ricondizionamento preliminare prima di impiegare uno dei metodi
 elencati in questa Parte A
-
 D159
 
 Deposito preliminare prima di impiegare uno dei metodi elencati in
@@ -4052,15 +4063,20 @@ R4
 
 Riciclaggio/recupero di metalli e di composti metallici
 
-8
+R5
+
+Riciclaggio/recupero di altre sostanze inorganiche
+
+R6
+
+Rigenerazione di acidi o di basi
+
 9
 10
 11
 
 34
 
-Per motivi statistici, se si tratta di traffico interno, invece del codice D14 si deve utilizzare
-il rispettivo codice D151, D152 o D153.
 Per motivi statistici, se si tratta di traffico interno, invece del codice D15 si deve utilizzare
 il rispettivo codice D151, D152 o D153.
 Il codice D160 è da utilizzare solo per il traffico interno.
@@ -4069,19 +4085,11 @@ il rispettivo codice R101, R103 o R104.
 
 Liste per il traffico di rifiuti
 
+814.610.1
+
 Codice
 
 Procedura di smaltimento
-
-R5
-
-Riciclaggio/recupero di altre sostanze inorganiche
-
-814.610.1
-
-R6
-
-Rigenerazione di acidi o di basi
 
 R7
 
@@ -4154,7 +4162,7 @@ Il codice R160 è da utilizzare solo per il traffico interno.
 
 Protezione dell'equibrio ecologico
 
-Allegato 3
+Allegato 315
 
 Quantitativi soglia per rifiuti speciali
 1
@@ -4174,7 +4182,7 @@ Codice
 
 Descrizione del rifiuto speciale
 
-QS (kg)15
+QS (kg)16
 
 Capitolo 02
 Rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e
@@ -4202,6 +4210,7 @@ carta e cartone
 03 02 05 B
 
 15
+16
 
 36
 
@@ -4223,6 +4232,8 @@ contengano cresoli
 Altri prodotti per i trattamenti conservativi del legno, a patto che
 contengano pentaclorofenolo
 
+Aggiornato dal n. I dell'O del DATEC dell'11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6279).
 QS(kg) = quantitativi soglia in kg
 
 2 000
@@ -4237,6 +4248,12 @@ QS(kg) = quantitativi soglia in kg
 Liste per il traffico di rifiuti
 
 814.610.1
+
+Codice
+
+QS (kg)16
+
+Descrizione del rifiuto speciale
 
 Capitolo 04
 Rifiuti della lavorazione di pelli e pellicce, nonché dell’industria tessile
@@ -4284,6 +4301,9 @@ apparecchiature
 Catrami acidi
 Rifiuti contenenti zolfo prodotti dalla desolforazione del petrolio
 
+20 000
+200 000
+
 05 06
 05 06 01
 
@@ -4307,8 +4327,6 @@ Rifiuti contenenti zolfo
 
 20 000
 200 000
-200 000
-20 000
 200 000
 
 Capitolo 06
@@ -4353,7 +4371,21 @@ Altre basi
 2 000
 2 000
 
+37
+
+814.610.1
+
+Protezione dell'equibrio ecologico
+
+QS (kg)16
+
+Codice
+
+Descrizione del rifiuto speciale
+
 06 03
+06 03 11
+06 03 13
 
 Rifiuti della produzione, formulazione, fornitura ed uso di sali,
 loro soluzioni e ossidi metallici
@@ -4363,15 +4395,6 @@ Sali solidi e loro soluzioni, contenenti metalli pesanti
 200
 2 000
 
-06 03 11
-06 03 13
-
-37
-
-814.610.1
-
-Protezione dell'equibrio ecologico
-
 06 04
 06 04 03
 06 04 04
@@ -4379,6 +4402,9 @@ Protezione dell'equibrio ecologico
 Rifiuti contenenti metalli eccetto quelli di cui al codice 06 03
 Rifiuti contenenti arsenico
 Rifiuti contenenti mercurio
+
+2 000
+2 000
 
 06 05
 06 05 02
@@ -4401,8 +4427,6 @@ Rifiuti di processi chimici inorganici non specificati altrimenti
 Prodotti fitosanitari, agenti per la conservazione del legno e altri
 biocidi inorganici
 
-2 000
-2 000
 200
 
 2 000
@@ -4424,13 +4448,6 @@ Rifiuti dei processi chimici organici
 07 02 07
 07 02 08 A
 07 02 08 B
-
-07 03
-07 03 01
-07 03 03
-07 03 04
-07 03 07
-07 03 08 A
 
 38
 
@@ -4456,6 +4473,33 @@ Altri fondi di distillazione e residui di reazione
 Altri fondi di distillazione e residui di reazione, a patto che
 provengano dal trattamento di solventi e non siano né acquosi né
 alogenati
+
+20 000
+2 000
+20 000
+2 000
+2 000
+20 000
+
+20 000
+2 000
+20 000
+2 000
+2 000
+20 000
+
+Liste per il traffico di rifiuti
+
+814.610.1
+
+Codice
+
+Descrizione del rifiuto speciale
+
+QS (kg)16
+
+07 03
+
 Rifiuti della produzione, formulazione, fornitura ed uso di
 coloranti e pigmenti organici
 Soluzioni acquose di lavaggio e acque madri, a patto che siano
@@ -4465,51 +4509,18 @@ Solventi organici alogenati, soluzioni di lavaggio e acque madri
 Altri solventi organici, soluzioni di lavaggio e acque madri
 Fondi di distillazione e residui di reazione alogenati
 Altri fondi di distillazione e residui di reazione
+Altri fondi di distillazione e residui di reazione, a patto che
+provengano dal trattamento di solventi e non siano né acquosi né
+alogenati
 
-20 000
-2 000
-20 000
-2 000
-2 000
-20 000
-
-20 000
-2 000
-20 000
-2 000
-2 000
-20 000
-
-20 000
-2 000
-20 000
-2 000
-2 000
-
-Liste per il traffico di rifiuti
-
+07 03 01
+07 03 03
+07 03 04
+07 03 07
+07 03 08 A
 07 03 08 B
 
-Altri fondi di distillazione e residui di reazione, a patto che
-provengano dal trattamento di solventi e non siano né acquosi né
-alogenati
-
 07 04
-
-Rifiuti della produzione, formulazione, fornitura ed uso di
-prodotti fitosanitari (eccetto quelli di cui al codice 02 01 08),
-di agenti per la conservazione del legno (eccetto quelli di cui al
-codice 03 02) e di altri biocidi organici
-Soluzioni acquose di lavaggio e acque madri, a patto che siano
-contaminate con solventi alogenati
-Solventi organici alogenati, soluzioni di lavaggio e acque madri
-(tenore di cloro > 2 %)
-Altri solventi organici, soluzioni di lavaggio e acque madri
-Fondi di distillazione e residui di reazione alogenati
-Altri fondi di distillazione e residui di reazione
-Altri fondi di distillazione e residui di reazione, a patto che
-provengano dal trattamento di solventi e non siano né acquosi né
-alogenati
 
 07 04 01
 07 04 03
@@ -4534,14 +4545,20 @@ alogenati
 07 06 08 A
 07 06 08 B
 
-07 07
-07 07 01
-07 07 03
-07 07 04
-07 07 07
-07 07 08 A
-07 07 08 B
-
+Rifiuti della produzione, formulazione, fornitura ed uso di
+prodotti fitosanitari (eccetto quelli di cui al codice 02 01 08),
+di agenti per la conservazione del legno (eccetto quelli di cui al
+codice 03 02) e di altri biocidi organici
+Soluzioni acquose di lavaggio e acque madri, a patto che siano
+contaminate con solventi alogenati
+Solventi organici alogenati, soluzioni di lavaggio e acque madri
+(tenore di cloro > 2 %)
+Altri solventi organici, soluzioni di lavaggio e acque madri
+Fondi di distillazione e residui di reazione alogenati
+Altri fondi di distillazione e residui di reazione
+Altri fondi di distillazione e residui di reazione, a patto che
+provengano dal trattamento di solventi e non siano né acquosi né
+alogenati
 Rifiuti della produzione, formulazione, fornitura ed uso di
 prodotti farmaceutici
 Soluzioni acquose di lavaggio e acque madri, a patto che siano
@@ -4566,22 +4583,6 @@ Altri fondi di distillazione e residui di reazione
 Altri fondi di distillazione e residui di reazione, a patto che
 provengano dal trattamento di solventi e non siano né acquosi né
 alogenati
-Rifiuti della produzione, formulazione, fornitura ed uso di
-prodotti della chimica fine e di prodotti chimici non specificati
-altrimenti
-Soluzioni acquose di lavaggio e acque madri, a patto che siano
-contaminate con solventi alogenati
-Solventi organici alogenati, soluzioni di lavaggio e acque madri
-(tenore di cloro > 2 %)
-Altri solventi organici, soluzioni di lavaggio e acque madri
-Fondi di distillazione e residui di reazione alogenati
-Altri fondi di distillazione e residui di reazione
-Altri fondi di distillazione e residui di reazione, a patto che
-provengano dal trattamento di solventi e non siano né acquosi né
-alogenati
-
-814.610.1
-20 000
 
 20 000
 2 000
@@ -4617,6 +4618,42 @@ alogenati
 
 Protezione dell'equibrio ecologico
 
+Codice
+
+Descrizione del rifiuto speciale
+
+07 07
+
+Rifiuti della produzione, formulazione, fornitura ed uso di
+prodotti della chimica fine e di prodotti chimici non specificati
+altrimenti
+Soluzioni acquose di lavaggio e acque madri, a patto che siano
+contaminate con solventi alogenati
+Solventi organici alogenati, soluzioni di lavaggio e acque madri
+(tenore di cloro > 2 %)
+Altri solventi organici, soluzioni di lavaggio e acque madri
+Fondi di distillazione e residui di reazione alogenati
+Altri fondi di distillazione e residui di reazione
+Altri fondi di distillazione e residui di reazione, a patto che
+provengano dal trattamento di solventi e non siano né acquosi né
+alogenati
+
+07 07 01
+07 07 03
+07 07 04
+07 07 07
+07 07 08 A
+07 07 08 B
+
+QS (kg)16
+
+20 000
+2 000
+20 000
+2 000
+2 000
+20 000
+
 Capitolo 08
 Rifiuti della produzione, formulazione, fornitura ed uso di rivestimenti
 (pitture, vernici e smalti vetrati), adesivi, sigillanti e inchiostri per stampa
@@ -4634,6 +4671,8 @@ Rifiuti della produzione, formulazione, fornitura ed uso di rivestimenti
 08 04 11
 08 04 13
 08 04 15
+
+40
 
 Rifiuti della produzione, formulazione, fornitura ed uso e della
 rimozione di pitture e vernici
@@ -4676,6 +4715,16 @@ solventi organici o altre sostanze pericolose
 20 000
 20 000
 
+Liste per il traffico di rifiuti
+
+814.610.1
+
+Codice
+
+QS (kg)16
+
+Descrizione del rifiuto speciale
+
 Capitolo 09
 Rifiuti dell’industria fotografica
 09 01
@@ -4694,29 +4743,28 @@ Rifiuti prodotti da processi termici
 10 01
 10 01 09
 10 01 20
-10 01 21
-10 01 22
-
-40
+10 01 20 A
+10 01 20 B
 
 Rifiuti prodotti da centrali termiche e altri impianti termici
 (eccetto quelli di cui al capitolo 19)
 Acido solforico
-Fanghi prodotti dal trattamento in loco degli effluenti, contenenti
-sostanze pericolose, a patto che contengano cianuro o cromo VI
-Fanghi prodotti dal trattamento in loco degli effluenti eccetto quelli
-di cui al codice 10 01 20
-Fanghi acquosi da operazioni di pulizia caldaie, contenenti sostanze
-pericolose
+...
+Fanghi contenenti sostanze pericolose prodotti dal trattamento in
+loco degli effluenti
 
 2 000
+20 000
 200
-20 000
-20 000
 
-Liste per il traffico di rifiuti
+10 01 21
+10 01 22
 
-814.610.1
+Fanghi contenenti sostanze pericolose prodotti dal trattamento in
+loco degli effluenti, se contengono cianuro o cromo VI
+...
+Fanghi acquosi da operazioni di pulizia caldaie, contenenti sostanze
+pericolose
 
 10 03
 10 03 15
@@ -4749,6 +4797,8 @@ contenenti sostanze pericolose
 
 20 000
 
+20 000
+
 2 000
 
 2 000
@@ -4762,7 +4812,44 @@ metalli e altri materiali; idrometallurgia non ferrosa
 11 01 06 A
 11 01 06 B
 11 01 07
+
+Rifiuti prodotti dal trattamento chimico superficiale e dal
+rivestimento di metalli e altri materiali (ad es. processi
+galvanici, zincatura, decapaggio, pulitura elettrolitica,
+fosfatazione, sgrassaggio con alcali, anodizzazione)
+Acidi di decapaggio
+Acidi non specificati altrimenti
+Acidi non specificati altrimenti, a patto che contengano cromo VI
+Basi di decapaggio
+
+2 000
+2 000
+200
+2 000
+
+41
+
+814.610.1
+
+Protezione dell'equibrio ecologico
+
+Codice
+
+Descrizione del rifiuto speciale
+
 11 01 09
+
+Fanghi e residui di filtrazione, a patto che contengano cromo VI o
+cianuro
+Fanghi e residui di filtrazione eccetto quelli di cui al codice
+11 01 09
+Soluzioni acquose di lavaggio contenenti sostanze pericolose
+Soluzioni acquose di lavaggio contenenti sostanze pericolose, a
+patto che contengano cianuro
+Rifiuti di sgrassaggio contenenti sostanze pericolose
+Rifiuti di sgrassaggio contenenti sostanze pericolose, a patto che
+contengano cianuro
+
 11 01 10
 11 01 11 A
 11 01 11 B
@@ -4774,24 +4861,6 @@ metalli e altri materiali; idrometallurgia non ferrosa
 11 03 01
 11 03 02
 
-Rifiuti prodotti dal trattamento chimico superficiale e dal
-rivestimento di metalli e altri materiali (ad es. processi
-galvanici, zincatura, decapaggio, pulitura elettrolitica,
-fosfatazione, sgrassaggio con alcali, anodizzazione)
-Acidi di decapaggio
-Acidi non specificati altrimenti
-Acidi non specificati altrimenti, a patto che contengano cromo VI
-Basi di decapaggio
-Fanghi e residui di filtrazione, a patto che contengano cromo VI o
-cianuro
-Fanghi e residui di filtrazione eccetto quelli di cui al codice
-11 01 09
-Soluzioni acquose di lavaggio contenenti sostanze pericolose
-Soluzioni acquose di lavaggio contenenti sostanze pericolose, a
-patto che contengano cianuro
-Rifiuti di sgrassaggio contenenti sostanze pericolose
-Rifiuti di sgrassaggio contenenti sostanze pericolose, a patto che
-contengano cianuro
 Rifiuti e fanghi prodotti dalla lavorazione idrometallurgica di
 metalli non ferrosi
 Fanghi della lavorazione idrometallurgica dello zinco (compresi
@@ -4803,10 +4872,8 @@ solidi di officine di tempra non contenenti cianuro, sali per bagni
 termici contenenti nitriti ed esenti da cianuro o fanghi di officine di
 tempra contenenti nitriti ed esenti da cianuro
 
-2 000
-2 000
-200
-2 000
+QS (kg)16
+
 200
 20 000
 200 000
@@ -4818,12 +4885,6 @@ tempra contenenti nitriti ed esenti da cianuro
 
 200
 2 000
-
-41
-
-814.610.1
-
-Protezione dell'equibrio ecologico
 
 Capitolo 12
 Rifiuti prodotti dalla lavorazione e dal trattamento fisico e meccanico
@@ -4842,8 +4903,7 @@ superficiale di metalli e plastica
 12 01 15
 12 01 98
 
-12 03
-12 03 01
+42
 
 Rifiuti prodotti dalla lavoratione e dal trattamento fisico e
 meccanico superficiale di metalli e plastica
@@ -4865,9 +4925,6 @@ Fanghi di lavorazione, a patto che contengano selenio
 Rifiuti e rottami di magnesio combustibili e autoinfiammabili o tali
 che al contatto con l’acqua sprigionano quantità pericolose di gas
 combustibili
-Rifiuti prodotti da processi di sgrassatura ad acqua e vapore
-(eccetto quelli di cui al capitolo 11)
-Soluzioni acquose di lavaggio
 
 2 000
 200 000
@@ -4881,6 +4938,24 @@ Soluzioni acquose di lavaggio
 200
 20 000
 2 000
+
+Liste per il traffico di rifiuti
+
+814.610.1
+
+Codice
+
+Descrizione del rifiuto speciale
+
+QS (kg)16
+
+12 03
+
+Rifiuti prodotti da processi di sgrassatura ad acqua e vapore
+(eccetto quelli di cui al capitolo 11)
+Soluzioni acquose di lavaggio
+
+12 03 01
 
 200 000
 
@@ -4898,7 +4973,7 @@ esausti di cui ai capitoli 05, 12 o 19)
 13 01 13
 
 Scarti di oli per circuiti idraulici
-Oli per circuiti idraulici, contenenti PCB
+Oli per circuiti idraulici contenenti PCB
 Emulsioni clorurate
 Emulsioni non clorurate
 Oli minerali per circuiti idraulici, clorurati
@@ -4925,30 +5000,23 @@ di oli minerali)
 13 02 06
 13 02 07
 13 02 08
-
-42
-
-200
-2 000
-200 000
-2 000
-200 000
-200 000
-200 000
-200 000
-2 000
-200 000
-200 000
-200 000
-200 000
-
-Liste per il traffico di rifiuti
-
 13 03
 13 03 01
 13 03 06
 
-814.610.1
+2 000
+2 000
+200 000
+2 000
+200 000
+200 000
+200 000
+200 000
+2 000
+200 000
+200 000
+200 000
+200 000
 
 13 03 07
 13 03 08
@@ -4956,7 +5024,7 @@ Liste per il traffico di rifiuti
 13 03 10
 
 Oli isolanti e termoconduttori di scarto
-Oli isolanti e termoconduttori, contenenti PCB
+Oli isolanti e termoconduttori contenenti PCB
 Oli minerali isolanti e termoconduttori clorurati eccetto quelli di cui
 al codice 13 03 01
 Oli minerali isolanti e termoconduttori non clorurati
@@ -5011,6 +5079,19 @@ Olio combustibile e carburante diesel
 
 200 000
 
+2 000
+2 000
+
+43
+
+814.610.1
+
+Protezione dell'equibrio ecologico
+
+Codice
+
+Descrizione del rifiuto speciale
+
 13 08
 13 08 01
 13 08 02
@@ -5019,11 +5100,10 @@ Rifiuti di oli non specificati altrimenti
 Fanghi ed emulsioni prodotti dai processi di dissalazione
 Altre emulsioni
 
-200 000
-200 000
+QS (kg)16
 
-200
-2 000
+200 000
+200 000
 
 Capitolo 14
 Solventi organici, refrigeranti e propellenti di scarto (eccetto quelli di cui ai
@@ -5065,16 +5145,10 @@ Componenti esplosivi (ad es. da «air bag»)
 Liquidi per freni
 Liquidi antigelo contenenti sostanze pericolose
 
-200
+2 000
 200
 200 000
 20 000
-
-43
-
-814.610.1
-
-Protezione dell'equibrio ecologico
 
 16 02
 16 02 09
@@ -5085,15 +5159,23 @@ Trasformatori e condensatori contenenti PCB
 Apparecchiature fuori uso contenenti PCB o da essi contaminate
 eccetto quelle di cui al codice 16 02 09
 
+2 000
+2 000
+
 16 04
 16 04 01
 16 04 02
 16 04 03
 
-Esplosivi di scarto16
+Esplosivi di scarto17
 Munizioni di scarto
 Fuochi artificiali di scarto
 Altri esplosivi di scarto
+
+2 000
+2 000
+2 000
+2 000
 
 16 05
 16 05 98
@@ -5120,8 +5202,33 @@ Rifiuti contenenti olio
 200 000
 
 16 07 08
+
+17
+
+44
+
+Il quantitativo soglia di 2 000 kg vale per la somma di tutti i rifiuti di cui al codice 16 04.
+
+Liste per il traffico di rifiuti
+
+814.610.1
+
+Codice
+
+Descrizione del rifiuto speciale
+
+QS (kg)16
+
 16 08
 16 08 02
+
+Catalizzatori esauriti
+Catalizzatori esauriti contenenti metalli di transizione pericolosi o
+composti di metalli di transizione pericolosi
+Catalizzatori esauriti contenenti acido fosforico
+Liquidi esauriti usati come catalizzatori
+Catalizzatori esauriti contaminati da sostanze pericolose
+
 16 08 05
 16 08 06
 16 08 07
@@ -5130,12 +5237,6 @@ Rifiuti contenenti olio
 16 11 03
 16 11 05
 
-Catalizzatori esauriti
-Catalizzatori esauriti contenenti metalli di transizione17 pericolosi o
-composti di metalli di transizione pericolosi
-Catalizzatori esauriti contenenti acido fosforico
-Liquidi esauriti usati come catalizzatori
-Catalizzatori esauriti contaminati da sostanze pericolose
 Scarti di rivestimenti e materiali refrattari
 Rivestimenti e materiali refrattari a base di carbone provenienti
 dalle lavorazioni metallurgiche, a patto che contengano cianuro o
@@ -5144,13 +5245,6 @@ Altri rivestimenti e materiali refrattari provenienti dalle lavorazioni
 metallurgiche, a patto che contengano cianuro o nitriti
 Rivestimenti e materiali refrattari provenienti da lavorazioni non
 metallurgiche, a patto che contengano cianuro o nitriti
-
-200
-200
-2 000
-2 000
-2 000
-2 000
 
 200
 200
@@ -5166,25 +5260,11 @@ collegate
 18 01
 18 01 10
 
-16
-17
-
-44
-
 Rifiuti prodotti dalla ricerca, dall’ostetricia, dalla diagnosi,
 dal trattamento o dalla prevenzione di malattie nell’uomo
 Rifiuti di amalgama prodotti dalla medicina dentaria
 
 2 000
-
-Il quantitativo soglia di 2 000 kg vale per la somma di tutti i rifiuti di cui al codice 16 04.
-Ai fini del presente codice sono considerati metalli di transizione: scandio, vanadio,
-manganese, cobalto, rame, ittrio, niobio, afnio, tungsteno, titanio, cromo, ferro, nichel,
-zinco, zirconio, molibdeno, tantalio.
-
-Liste per il traffico di rifiuti
-
-814.610.1
 
 Capitolo 19
 Rifiuti prodotti da impianti di trattamento dei rifiuti, impianti pubblici di
@@ -5196,6 +5276,8 @@ dalla sua preparazione per uso industriale
 19 08
 19 08 11
 19 08 13
+19 08 13 A
+19 08 13 B
 19 08 14
 19 11
 19 11 02
@@ -5209,9 +5291,13 @@ codice 19 02 05
 Rifiuti prodotti dagli impianti di depurazione delle acque di
 scarico, non specificati altrimenti
 Fanghi prodotti dal trattamento biologico delle acque di scarico
-industriali, a patto che contengano PCB
+industriali, se contengono PCB
 Fanghi prodotti da altri trattamenti delle acque di scarico industriali,
 a patto che contengano cianuro, cromo VI o PCB
+Fanghi prodotti da altri trattamenti delle acque di scarico industriali,
+se contengono cianuro o cromo VI
+Fanghi prodotti da altri trattamenti delle acque di scarico industriali,
+se contengono PCB
 Fanghi prodotti da altri trattamenti delle acque di scarico industriali
 eccetto quelli di cui al codice 19 08 13
 Rifiuti prodotti dalla rigenerazione dell’olio esausto
@@ -5220,11 +5306,25 @@ Catrami acidi
 200
 20 000
 
+2 000
 200
 200
+2 000
 20 000
 
 20 000
+
+45
+
+814.610.1
+
+Codice
+
+Protezione dell'equibrio ecologico
+
+Descrizione del rifiuto speciale
+
+QS (kg)16
 
 Capitolo 20
 Rifiuti urbani e assimilabili prodotti da attività industriali e commerciali
@@ -5239,6 +5339,8 @@ nonché dalle istituzioni) inclusi i rifiuti della raccolta separata
 20 01 19
 20 01 26
 20 01 27
+
+46
 
 Frazioni oggetto di raccolta separata (eccetto quelli di cui al
 codice 15 01)
@@ -5261,11 +5363,3 @@ Vernici, inchiostri, adesivi e resine contenenti sostanze pericolose
 200
 200 000
 20 000
-
-45
-
-814.610.1
-
-46
-
-Protezione dell'equibrio ecologico
