@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2009-12-15"
-source: "https://www.lexfind.ch/tolv/174039/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/174040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -152,7 +152,7 @@ Chapitre III Etablissement des faits
 Section 1 Principes
 Art. 18 Procédure écrite
 La procédure administrative est en principe écrite, toutefois si le règlement et la nature de l’affaire le requièrent, l’autorité peut procéder oralement.
-Art. 18A(17) Communication électronique
+Art. 18A(18) Communication électronique
 1 La communication électronique entre les parties, les tiers et les autorités est admise.
 2 Elle respecte les principes suivants :
 a) la sécurité des communications;
@@ -201,14 +201,16 @@ Section 3 Entraide administrative
 Art. 25 Entraide administrative
 1 Les autorités administratives peuvent requérir auprès d’autres administrations les pièces et informations nécessaires à l’établissement des faits. Il en va de même des juridictions
 administratives qui peuvent requérir l’assistance des autorités administratives.
-2 Sous réserve des situations dans lesquelles il y a péril en la demeure, lorsqu’une autorité administrative ou une juridiction administrative entend requérir, conformément à l’alinéa 1,
-des pièces ou des informations auprès d’une autre autorité, elle en avise préalablement les parties.
-3 L’autorité requise est tenue de prêter assistance, sauf :
+2 Sous réserve des situations dans lesquelles il y a péril en la demeure, lorsqu’une juridiction administrative entend requérir, conformément à l’alinéa 1, des pièces ou des informations
+auprès d’une autre autorité, elle en avise préalablement les parties.(16)
+3 La communication de données personnelles dans le cadre de l’entraide administrative est accordée lorsque les conditions fixées par l’article 39 de la loi sur l’information du public,
+l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, sont remplies.(16)
+4 Lorsque l’entraide sollicitée ne porte pas sur des données personnelles, l’autorité requise est tenue de prêter assistance, sauf :
 a) lorsque les pièces et informations demandées doivent rester secrètes en vertu de la loi;
-b) lorsqu’un intérêt public ou privé prépondérant s’en trouve lésé ou risque sérieusement de l’être.
-4 Les règles de l’article 45 protégeant les parties en matière de refus de consultation du dossier sont réservées lorsque le refus d’assistance émane de l’autorité partie à la procédure et
-a trait à des pièces ou informations qui servent de base à la décision en cause.
-5 Tout refus doit être motivé, il ne doit concerner que les informations et pièces qui doivent rester secrètes.
+b) lorsqu’un intérêt public ou privé prépondérant s’en trouve lésé ou risque sérieusement de l’être. (16)
+5 Les règles de l’article 45 protégeant les parties en matière de refus de consultation du dossier sont réservées lorsque le refus d’assistance émane de l’autorité partie à la procédure et
+a trait à des pièces ou informations qui servent de base à la décision en cause.(16)
+6 Tout refus doit être motivé, il ne doit concerner que les informations et pièces qui doivent rester secrètes. (16)
 Art. 26 Comparution et témoignage des membres d’autorités et agents publics
 1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les juridictions administratives lorsqu’ils en sont requis.
 2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 3, elle
@@ -256,9 +258,9 @@ compétente ou, à défaut d’autorité désignée à cette fin par la loi, par
 moins qu’elles ne puissent ou ne doivent s’en abstenir au regard d’un autre secret protégé par la loi.
 2 Les personnes soumises au secret professionnel institué par l’article 321 du code pénal ou dispensées de témoigner en vertu d’autres dispositions du droit fédéral ne sont pas tenues
 de déposer. Elles peuvent déposer si elles sont dûment déliées de leur secret. Elles sont dans l’obligation de témoigner sur les faits constatés par un acte authentique auquel elles ont
+
 été parties ou auquel elles ont participé comme notaire ou témoin instrumentaire si l’exactitude de ces faits est contestée.
 Art. 33(2)
-
 Art. 34 Exhortation
 Après avoir invité le témoin à déclarer :
 a) ses nom, prénoms, date de naissance, profession et demeure;
@@ -317,10 +319,11 @@ b) une mesure d’exécution;
 c) une décision incidente qui n’est pas séparément susceptible de recours;
 d) d’autres décisions lorsqu’il y a péril en la demeure.
 Art. 44 Consultation du dossier
-1 Les parties et leurs mandataires sont seuls admis à consulter au siège de l’autorité les pièces du dossier destinées à servir de fondement à la décision.
+1 Les parties et leurs mandataires sont seuls admis à consulter au siège de l’autorité les pièces du dossier destinées à servir de fondement à la décision. Le droit d’accéder à leurs
+données personnelles que les tiers peuvent déduire de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, est
+réservé.(16)
 2 Dès le dépôt d’un recours, les parties sont admises en tout temps à consulter le dossier soumis à la juridiction saisie.
-3 Le droit de consulter le dossier ne s’étend pas à des documents purement internes à l’administration, tels qu’un avis personnel donné par un fonctionnaire à un autre, les projets de
-décision, les avis de droit, à moins que ces documents ne soient accessibles à chacun en vertu de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001. (8)
+3 (16)
 4 L’autorité délivre copie des pièces contre émolument; elle peut également percevoir un émolument pour la consultation des pièces d’une affaire liquidée.
 Art. 45 Refus
 1 L’autorité peut interdire la consultation du dossier si l’intérêt public ou des intérêts privés prépondérants l’exigent.
@@ -333,11 +336,12 @@ l’affaire et lui a donné en outre l’occasion de s’exprimer et de proposer
 Chapitre V Contenu et notification des décisions
 Art. 46 Contenu et notification des décisions
 1 Les décisions doivent être désignées comme telles, motivées et signées, et indiquer les voies et délais de recours. En cas de communication électronique au sens de l’article 18A,
-une signature manuscrite n’est pas exigée. (17)
+une signature manuscrite n’est pas exigée. (18)
 2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par écrit. Elles peuvent être notifiées par voie électronique aux parties qui ont
-expressément accepté cette forme de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire. (17)
+expressément accepté cette forme de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire. (18)
 3 Si la nature de l’affaire l’exige, la décision est communiquée verbalement et confirmée par écrit si une partie le requiert dans les 5 jours. Le délai de recours ne court qu’à partir de
 cette confirmation.
+
 4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque l’affaire concerne un grand nombre de parties.
 5 Si l’autorité le juge nécessaire, elle peut ordonner la publication totale ou partielle de la décision dans d’autres cas.
 Art. 47 Notification irrégulière
@@ -416,11 +420,11 @@ Art. 60 Qualité pour recourir
 1 Ont qualité pour recourir :
 a) les parties à la procédure qui a abouti à la décision attaquée;
 b) toute personne qui est touchée directement par une décision et a un intérêt personnel digne de protection à ce qu’elle soit annulée ou modifiée;
+
 c) le Conseil d’Etat, s’agissant de décisions émanant des organes des communes, établissements et corporations de droit public, en tant qu’il allègue un conflit de compétence;
 d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
-2 Lorsque la loi prévoit plus d'une instance cantonale de recours, l'autorité administrative a qualité pour recourir devant la juridiction administrative supérieure. (16)
-
+2 Lorsque la loi prévoit plus d’une instance cantonale de recours, l’autorité administrative a qualité pour recourir devant la juridiction administrative supérieure. (17)
 Art. 61 Motifs du recours
 1 Le recours peut être formé :
 a) pour violation du droit y compris l’excès et l’abus du pouvoir d’appréciation;
@@ -500,7 +504,6 @@ raisons avant l’expiration du premier délai.
 Chapitre III Suspension et reprise de la procédure
 Art. 78 Motif de la suspension
 L’instruction du recours est suspendue par :
-
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
 c) la faillite d’une partie;
@@ -544,7 +547,7 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 Chapitre V Dispositions diverses
 Art. 86(15) Avances et sûretés
 1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables. Elle fixe à cet effet un délai
-suffisant.(17)
+suffisant.(18)
 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 Art. 87 Frais et émoluments
 1 La juridiction administrative qui rend la décision statue sur les frais de procédure et émoluments.
@@ -577,11 +580,11 @@ qu'en cas d'inobservation la demande ou le recours est écarté.
 4 Le Tribunal cantonal des assurances sociales remet un double de la demande ou du recours à la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
 Art. 89C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
+
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement. (15)
 Art. 89D(9) Huis clos
-
 Le Tribunal cantonal des assurances sociales peut ordonner le huis clos dans tous les cas où il l'estime opportun.
 Art. 89E (9) Pouvoir de décision
 Le Tribunal cantonal des assurances sociales peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Il doit préalablement
@@ -673,6 +676,10 @@ Entrée en vigueur
 
 01.01.2009
 
+09.10.2008
+
+01.01.2010
+
 26.06.2009
 09.10.2009
 
@@ -699,5 +706,8 @@ n.t. : 9/1, 15/2b
 15. n. : 4A;
 n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c;
 a. : 58
-16. n. : 60/2
-17. n. : 18A; n.t. : 46/1, 46/2, 86/1
+16. n. : (d. : 25/3-5 >> 25/4-6) 25/3;
+n.t. : 25/2, 25/4, 44/1;
+a. : 44/3
+17. n. : 60/2
+18. n. : 18A; n.t. : 46/1, 46/2, 86/1
