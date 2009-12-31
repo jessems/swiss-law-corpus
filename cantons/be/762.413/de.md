@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131098/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/131112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -337,11 +337,11 @@ RVK Bern- Mittelland]
 
 50. Ligerz
 
-108. Tüscherz-Alfermée
+108. ... [Aufgehoben am 11. 11. 2009]
 
 51. Loveresse
 
-109. Twann
+109. Twann-Tüscherz [Fassung vom 11. 11. 2009]
 
 52. Lüscherz
 
@@ -432,7 +432,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 16. Hermiswil
 
-43. Untersteckholz
+43. ... [Aufgehoben am 11. 11. 2009]
 
 17. Herzogenbuchsee
 
@@ -480,7 +480,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 3. Regionale Verkehrskonferenz Emmental (RVK 3) / Regionalkonferenz Emmental
 Gemeinden der RVK 3 / Regionalkonferenz Emmental
-1. Aeschlen (bis spätestens 31.12.2009)
+1. ... [Aufgehoben am 15. 10. 2008]
 
 33. Lützelflüh
 
@@ -610,8 +610,7 @@ RVK Bern- Mittelland]
 32. Linden (bis spätestens 31.12.2009)
 4. Regionale Verkehrskonferenz Bern-Mittelland (RVK 4) / Regionalkonferenz Bern-Mittelland
 Gemeinden der RVK 4 / Regionalkonferenz Bern- Mittelland
-1. Aeschlen (spätestens ab 1.1.2010) [bisher:
-RVK Emmental]
+1. ... [Aufgehoben am 15. 10. 2008]
 
 55. Linden (spätestens ab 1.1.2010) [bisher: RVK
 Emmental]
@@ -630,7 +629,7 @@ RVK Emmental]
 
 58. Meikirch
 
-5. Ballmoos
+5. ... [Aufgehoben am 11. 11. 2009]
 
 59. Mirchel (spätestens ab 1.1.2010) [bisher: RVK
 Emmental]
@@ -1018,4 +1017,6 @@ BAG 07–118, in Kraft am 1. 1. 2008
 Änderungen
 15.10.2008 V
 über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
-Kraft am 1. 1. 2009
+Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+11.11.2009 V
+über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
