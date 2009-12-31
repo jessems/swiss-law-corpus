@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/27203/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/27205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -43,10 +43,11 @@ mit der vom Schweizerischen Bundesrat und der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren gemeinsam genehmigten
 Reglementierung übereinstimmt.
 3 Der Ausweis kann mit dem Vermerk «zweisprachig» versehen sein, wenn
-er den Bedingungen entspricht, die von der Direktion für Erziehung,
-Kultur und Sport festgelegt wurden.
+er den Bedingungen entspricht, die von der Direktion für Erziehung, Kultur
+und Sport festgelegt wurden.
 4 Der Ausweis wird von den folgenden kantonalen Kollegien (die
 Kollegien) ausgestellt:
+– Kollegium Sankt Michael;
 1
 
 Maturitätsprüfungen – R
@@ -56,15 +57,13 @@ Maturitätsprüfungen – R
 –
 –
 –
-–
 
-Kollegium Sankt Michael;
 Kollegium Gambach;
 Kollegium Heilig Kreuz;
 Kollegium des Südens.
-5 Diese Kollegien sind entsprechend den Bedingungen der Artikel 4–12
-und 14–18 des Reglements vom 16. Januar 1995 über die Anerkennung
-von gymnasialen Maturitätsausweisen (MAR) organisiert.
+5 Diese Kollegien sind entsprechend den Bedingungen der Artikel 4–12 und
+14–18 des Reglements vom 16. Januar 1995 über die Anerkennung von
+gymnasialen Maturitätsausweisen (MAR) organisiert.
 2. ORGANISATION
 Art. 2
 
@@ -92,8 +91,12 @@ Prüfungskommission eine Vertretung, die unter den Präsidentinnen oder
 den Präsidenten der Prüfungskommissionen der anderen Kollegien gewählt
 werden kann.
 Art. 3
+
 b) Zusammensetzung
+
 Der Prüfungskommission gehören an:
+a) die Rektorin oder der Rektor, die verantwortlichen Vorsteherinnen und
+Vorsteher der Abschlussklassen und die Sekretärin oder der Sekretär;
 
 2
 
@@ -101,8 +104,6 @@ Maturitätsprüfungen – R
 
 412.1.31
 
-a) die Rektorin oder der Rektor, die verantwortlichen Vorsteherinnen und
-Vorsteher der Abschlussklassen und die Sekretärin oder der Sekretär;
 b) die Examinatorinnen und Examinatoren und die Expertinnen und
 Experten der einzelnen Fächer.
 Art. 4
@@ -118,18 +119,17 @@ auskennt und über einen akademischen Titel verfügt, der mindestens
 demjenigen entspricht, der von der Examinatorin oder vom Examinator
 verlangt wird.
 Art. 5
+
 d) Prüfungsausschuss
+
 Die Präsidentin oder der Präsident der Prüfungskommission, die Rektorin
 oder der Rektor, die verantwortlichen Vorsteherinnen und Vorsteher der
 Abschlussklassen und die Sekretärin oder der Sekretär bilden den
 Prüfungsausschuss.
 Art. 6
-
 e) Austand der Mitglieder der Prüfungskommission
-
-1 Ist ein Mitglied der Prüfungskommission in gerader Linie oder bis und
-
-mit dem 4. Grad in Seitenlinie mit einer Kandidatin oder einem Kandidaten
+1 Ist ein Mitglied der Prüfungskommission in gerader Linie oder bis und mit
+dem 4. Grad in Seitenlinie mit einer Kandidatin oder einem Kandidaten
 verwandt oder verschwägert oder durch ein Vormunds- oder
 Beistandsverhältnis verbunden, so muss dieses Mitglied in den Ausstand
 treten.
@@ -142,39 +142,40 @@ Stellvertreterin oder einen Stellvertreter.
 4 Kandidatinnen und Kandidaten, die den Ausstand beantragen wollen,
 müssen ein diesbezügliches Gesuch stellen, sobald sie Kenntnis von der
 Zusammensetzung der Prüfungskommission haben.
-
-3
-
-Maturitätsprüfungen – R
-
-412.1.31
-
 Art. 7
 f) Schweigepflicht
 Die Mitglieder der Prüfungskommission sind in Bezug auf alles, was die
 Prüfungen betrifft, insbesondere die Prüfungsfragen, die Verhandlungen
 der Prüfungskommission und die Zwischenresultate der Kandidatinnen und
 Kandidaten an die Schweigepflicht gebunden.
+3
+
+Maturitätsprüfungen – R
+
+412.1.31
+
 Art. 8
 
-Kantonale Maturitäts- und Handelsdiplomkommission
+Kantonale Prüfungskommission der Sekundarstufe 2
 a) Zusammensetzung
-Der kantonalen Maturitäts- und Handelsdiplomkommission gehören an:
-a) die Rektorinnen und Rektoren der Kollegien;
-b) die Präsidentinnen und Präsidenten und Sekretärinnen und Sekretäre
-der Prüfungskommissionen der einzelnen Kollegien;
+Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören an:
+a) die Rektorinnen und Rektoren und die Direktorinnen und Direktoren
+aller Schulen der Sekundarstufe 2;
+b) die Präsidentinnen und Präsidenten und die Sekretärinnen und Sekretäre
+der Prüfungskommissionen der einzelnen Schulen;
 c) die Person, die den Kanton Freiburg bei der Schweizerischen
 Maturitätskommission vertritt;
-d) eine Person als Vertretung der Direktion, die die kantonale
-Kommission präsidiert.
+d) eine Person als Vertretung der Direktion, die die kantonale Kommission
+präsidiert.
 Art. 9
+
 b) Befugnisse
-Die kantonale Maturitäts- und Handelsdiplomkommission:
-a) kontrolliert die Anwendung des Reglements in den Kollegien;
+
+Die kantonale Prüfungskommission der Sekundarstufe 2:
+a) kontrolliert die Anwendung des Reglements in den Schulen;
 b) bestimmt, welche Hilfswerke und Arbeitsmittel bei den schriftlichen
 Prüfungen erlaubt sind;
-c) prüft die Gleichwertigkeit der Prüfungsanforderungen in den
-Kollegien;
+c) prüft die Gleichwertigkeit der Prüfungsanforderungen in den Schulen;
 d) schlägt der Direktion die Bedingungen für die Erlangung des Vermerks
 «zweisprachig» vor;
 e) legt die Daten der ordentlichen Prüfungen fest;
@@ -189,19 +190,22 @@ Ordentliche Prüfungen
 a) Veröffentlichung
 Die Daten der ordentlichen Jahresprüfungen am Ende der zweiten Hälfte
 des Schuljahres werden vor dem 31. Januar im Amtsblatt veröffentlicht.
-4
-
-Maturitätsprüfungen – R
-
-412.1.31
-
 Art. 11
 b) Anmeldefrist
 Die Prüfungskandidatin oder der Prüfungskandidat muss sich im
 Prüfungsjahr bis zum 15. Februar bei der Direktion seines Kollegiums mit
 dem kantonalen Formular anmelden.
+
+4
+
+Maturitätsprüfungen – R
+
 Art. 12
+
+412.1.31
+
 c) Anmeldegebühr
+
 Die Kandidatinnen oder die Kandidaten müssen die Anmeldegebühr vor
 Prüfungsbeginn beim Sekretariat ihres Kollegiums einzahlen.
 Art. 13
@@ -211,16 +215,13 @@ Anmeldegebühr
 1 Eine Anmeldung kann spätestens bis vor Beginn der schriftlichen
 Prüfungen mit einer schriftlichen Erklärung an die Präsidentin oder den
 Präsidenten der Prüfungskommission zurückgezogen werden.
-2 Die Anmeldegebühr wird zurückerstattet, wenn der Rückzug mehr als
-acht Tage vor Prüfungsbeginn erfolgte und in den anderen Fällen, wenn
-die Kandidatin oder der Kandidat einen stichhaltigen Grund für den
-Rückzug nach dieser Frist geltend machen kann.
+2 Die Anmeldegebühr wird zurückerstattet, wenn der Rückzug mehr als acht
+Tage vor Prüfungsbeginn erfolgte und in den anderen Fällen, wenn die
+Kandidatin oder der Kandidat einen stichhaltigen Grund für den Rückzug
+nach dieser Frist geltend machen kann.
 Art. 14
-
 Vorgezogene mündliche Prüfungen
-
 1 Ist die Kandidatin oder der Kandidat verhindert, an einzelnen oder allen
-
 ordentlichen mündlichen Prüfungen teilzunehmen, so kann sie oder er bei
 der Präsidentin oder beim Präsidenten der Prüfungskommission schriftlich
 eine Vorverlegung der mündlichen Prüfungen beantragen.
@@ -238,12 +239,19 @@ oder
 Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom
 Kandidaten angeführten Grundes zur Stützung des Gesuchs.
 Art. 15
+
 Ausserordentliche Prüfungen
-1 Wer aus triftigem und ernsthaftem Grund verhindert ist, an den
+
+1
+
+Wer aus triftigem und ernsthaftem Grund verhindert ist, an den
 ordentlichen Prüfungen teilzunehmen, oder aus einem solchen Grund die
 Anmeldung zurückgezogen hat, kann bis zum 31. Juli bei der Präsidentin
 oder bei dem Präsidenten der Prüfungskommission die Durchführung
 ausserordentlicher Prüfungen beantragen.
+2 Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder
+der Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen.
+Im Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
 
 5
 
@@ -251,16 +259,12 @@ Maturitätsprüfungen – R
 
 412.1.31
 
-2 Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder
-
-der Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen.
-Im Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
 3. MATURITÄTSPRÜFUNGEN
 Art. 16
 Prüfungsort
-Die Kandidatinnen und Kandidaten legen ihre Prüfungen in dem
-Kollegium ab, in dem sie zum Zeitpunkt der Prüfungen reguläre
-Schülerinnen und Schüler sind.
+Die Kandidatinnen und Kandidaten legen ihre Prüfungen in dem Kollegium
+ab, in dem sie zum Zeitpunkt der Prüfungen reguläre Schülerinnen und
+Schüler sind.
 Art. 17
 Zulassungsbedingungen
 1 Um zur Maturitätsprüfung zugelassen zu werden, müssen die
@@ -273,45 +277,55 @@ werden, wenn besondere Umstände es rechtfertigen; in diesem Fall
 entscheidet die Kollegiumsdirektion über die Gleichwertigkeit der
 vorgängigen Ausbildung;
 b) den Unterricht des letzten Schuljahres regelmässig besucht haben;
-c) die Maturaarbeit (Art. 10 MAR) beendet haben; sie muss vor Ablauf
-der Anmeldefrist angenommen worden sein.
+c) die Maturaarbeit beendet und vorgestellt haben (Art. 10 MAR).
 2 Der Prüfungsausschuss entscheidet über die Zulassungen.
 Art. 18
 
 Prüfungsprogramm
 a) Prüfungsstoff
-1 Die Prüfungen erstrecken sich im Wesentlichen auf den Stoff der zwei
-letzten Schuljahre gemäss den MAR-Anforderungen. Sie müssen den
-Zielen der Lehrpläne entsprechen.
-2 Die Maturitätsfächer sind:
-a) die neun eidgenössischen Fächer
-– die Erstsprache;
-– eine zweite Landessprache;
-– eine dritte Sprache (eine dritte Landessprache, Englisch oder eine
-alte Sprache);
 
+1…
+2 Die Maturitätsfächer sind:
+
+a) die elf eidgenössischen Grundlagenfächer:
+– die Erstsprache oder Unterrichtssprache (Deutsch oder Französisch,
+je nach sprachlicher Abteilung);
+– eine zweite Landessprache;
+– eine dritte Sprache, die sowohl eine dritte Landessprache, Englisch
+oder Latein sein kann;
+– Mathematik;
+– Biologie;
+– Chemie;
+– Physik;
+– Geschichte;
+– Geografie;
 6
 
 Maturitätsprüfungen – R
 
 412.1.31
 
-–
-–
-
-Mathematik;
-Naturwissenschaften mit obligatorischem Unterricht in Biologie,
-Chemie und Physik;
-– Geistes- und Sozialwissenschaften mit obligatorischem Unterricht
-in Geschichte und Geografie sowie einer Einführung in Wirtschaft
-und Recht;
-– Bildnerisches Gestalten und / oder Musik;
-– das Schwerpunktfach;
-– das Ergänzungsfach;
-b) das kantonale Fach, d.h. Philosophie oder Englisch.
+– Philosophie;
+– Bildnerisches Gestalten oder Musik;
+b) ein Schwerpunktfach, das unter folgenden Fächern ausgewählt werden
+kann: Latein, Griechisch, Englisch, Italienisch, Spanisch, Physik und
+Anwendungen der Mathematik, Biologie und Chemie, Wirtschaft und
+Recht, Bildnerisches Gestalten, Musik;
+c) ein Ergänzungsfach, das unter folgenden Fächern ausgewählt werden
+kann: Physik, Chemie, Biologie, Anwendungen der Mathematik,
+Informatik, Geschichte, Geografie, Philosophie, Religionskunde,
+Wirtschaft und Recht, Pädagogik/Psychologie, Bildnerisches Gestalten,
+Musik, Sport;
+d) die Maturaarbeit.
 Art. 19
+
 b) Prüfungsfächer
-Geprüft werden die sechs folgenden Fächer:
+
+1 Die Prüfungen erstrecken sich im Wesentlichen auf den Stoff der zwei
+
+letzten Schuljahre gemäss den MAR-Anforderungen. Sie müssen den
+Zielen der Lehrpläne entsprechen.
+2 Geprüft werden die sechs folgenden Fächer:
 a) 1. Sprache;
 b) 2. Sprache;
 c) 3. Sprache;
@@ -319,71 +333,83 @@ d) Mathematik;
 e) Schwerpunktfach;
 f) Ergänzungsfach.
 Art. 20
+
 c) Prüfungsfreie Fächer
-1 Bei den prüfungsfreien Fächern, die für den Maturitätsausweis
+
+1
+
+Bei den prüfungsfreien Fächern, die für den Maturitätsausweis
 mitgerechnet werden, zählen die im letzten Unterrichtsjahr erzielten Noten
 als Maturitätsnoten.
-2 Es sind dies:
-a) der Bereich Naturwissenschaften mit obligatorischem Unterricht in
-Biologie, Chemie und Physik; die Noten werden wie folgt gewichtet:
-– Physik:
-Koeffizient 2
-– Chemie:
-Koeffizient 1
-– Biologie:
-Koeffizient 1
-b) der Bereich Geistes- und Sozialwissenschaften mit obligatorischem
-Unterricht in Geschichte und Geografie sowie einer Einführung in
-Recht und Wirtschaft; die Noten werden wie folgt gewichtet:
-– Geschichte:
-Koeffizient 2
-– Geografie:
-Koeffizient 1
+2 Es sind dies: Biologie, Chemie, Physik, Geschichte, Geografie,
+Philosophie, Bildnerisches Gestalten oder Musik.
+Art. 21
+
+Zusatzprüfungen
+
+1
+
+Den Kandidatinnen und Kandidaten, die nur die beiden letzten
+Ausbildungsjahre in einem Gymnasium des Kantons besucht haben, können
+Zusatzprüfungen in den Fächern auferlegt werden, die in den beiden letzten
+Jahren nicht mehr unterrichtet werden.
+
 7
 
 Maturitätsprüfungen – R
 
-– Einführung in Recht und Wirtschaft:
-c) Bildnerisches Gestalten oder Musik;
-d) Philosophie oder Englisch als kantonales Fach.
-
 412.1.31
-Koeffizient 1
 
-Art. 21
-Zusatzprüfungen
-1 Den Kandidatinnen und Kandidaten, die nur die beiden letzten
-Ausbildungsjahre in einem Gymnasium des Kantons besucht haben,
-können Zusatzprüfungen in den Fächern auferlegt werden, die in den
-beiden letzten Jahren nicht mehr unterrichtet werden.
-2 Die in anderen Schulen als den freiburgischen kantonalen Kollegien
+2
+
+Die in anderen Schulen als den freiburgischen kantonalen Kollegien
 erzielten Noten können nur angerechnet werden, wenn es sich dabei um
 Schlussnoten einer gemäss den Bestimmungen des MAR anerkannten
 Schule handelt. Wenn eine Note nicht angerechnet wird, entscheidet die
 Präsidentin oder der Präsident der Prüfungskommission, ob die Kandidatin
 oder der Kandidat einen Unterricht besuchen und eine Prüfung ablegen
 muss.
+3 In den Fächern, in denen die Maturitätsnote vor dem letzten
+Gymnasialjahr erreicht worden ist, können die Schülerinnen und Schüler
+eine Zusatzprüfung ablegen. In diesem Fall zählen für die Maturanote die
+Prüfungsnote und die bereits erlangte Note gleich viel.
 Art. 22
+
 Maturaarbeit
+
 1 Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder
+
 Kandidat, entweder allein oder in einer Gruppe, eine selbständige Arbeit
 von einem bestimmten Umfang ausführen. Diese Arbeit besteht in einem
 Exposé oder einem schriftlichen Kommentar und ist Gegenstand einer
 mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
-2 Der schriftliche und der mündliche Teil der Arbeit werden bewertet.
-Werden sie als genügend beurteilt, so gilt die Arbeit als angenommen.
+2 Die Maturaarbeit wird beurteilt und benotet; bewertet werden der
+schriftliche und mündliche Teil sowie der Erarbeitungsprozess.
 3 Handelt es sich um eine Gemeinschaftsarbeit, so wird bei der Beurteilung
 der persönliche Beitrag der einzelnen Kandidatin und des einzelnen
 Kandidaten berücksichtigt.
+3bis Eine auf betrügerische Art und Weise erstellte Maturaarbeit (namentlich
+Plagiat oder Kollusion) wird sanktioniert. In schweren Fällen kann die
+Arbeit zurückgewiesen werden.
 4 Die Kandidatin oder der Kandidat kann nur zweimal eine Maturaarbeit
 vorlegen. Die Ablehnung der zweiten Maturaarbeit kommt einem
 definitiven Misserfolg bei der Erlangung des Maturitätsausweises gleich.
 Art. 23
+
 Anzahl Expertinnen und Examinatorinnen und Examinatoren
+
 In jedem Prüfungsfach nehmen mindestens eine Examinatorin oder ein
 Examinator und eine Expertin oder ein Experte die Beurteilung der
 schriftlichen und mündlichen Prüfungen der Kandidatinnen oder der
 Kandidaten vor.
+Art. 24
+
+Sonderfälle
+
+1 Form und Dauer der Prüfungen der Schwerpunkt- und Ergänzungsfächer
+
+werden dem Lehrplan dieser Fächer angepasst. Über Sonderfälle
+entscheidet die kantonale Prüfungskommission der Sekundarstufe 2.
 
 8
 
@@ -391,12 +417,8 @@ Maturitätsprüfungen – R
 
 412.1.31
 
-Art. 24
-Sonderfälle
-1 Form und Dauer der Prüfungen der Schwerpunkt- und Ergänzungsfächer
-werden dem Lehrplan dieser Fächer angepasst. Über Sonderfälle
-entscheidet die kantonale Maturitäts- und Handelsdiplomkommission.
 2 Bei diesen Prüfungen kann die Examinatoren- und Expertengruppe aus
+
 mehr als zwei Personen bestehen.
 Art. 25
 
@@ -408,8 +430,8 @@ b) 2. Sprache;
 c) 3. Sprache;
 d) Mathematik;
 e) Schwerpunktfach.
-2 Eine schriftliche Prüfung dauert in der 1. Sprache vier Stunden und in
-den anderen Fächern drei Stunden.
+2 Eine schriftliche Prüfung dauert in der 1. Sprache vier Stunden und in den
+anderen Fächern drei Stunden.
 3 Für die Schwerpunktfächer, die aus zwei Fächern bestehen, wird die
 Prüfungsdauer im Verhältnis zu ihrem Anteil am Unterricht aufgeteilt.
 Art. 26
@@ -421,29 +443,39 @@ Fächer wird berücksichtigt.
 1 Die
 
 Art. 27
+
 c) Wahl der Themen
-1 Die Themen und Fragen der schriftlichen Prüfungen werden von den
+
+1 Die
+
+Themen und Fragen der schriftlichen Prüfungen werden von den
 Examinatorinnen und Examinatoren und Expertinnen und Experten
 ausgewählt.
 2 Sie werden vorgängig der Präsidentin oder dem Präsidenten der
 Prüfungskommission vorgelegt, die bzw. der sich – gegebenenfalls unter
 Beizug der Meinung Aussenstehender – ihrer Qualität versichert.
-3 Die Präsidentinnen und Präsidenten der Prüfungskommissionen
-versichern sich der Gleichwertigkeit der Anforderungen.
+3 Die Präsidentinnen und Präsidenten der Prüfungskommissionen versichern
+sich der Gleichwertigkeit der Anforderungen.
 4 Im gleichen Kollegium müssen die Kandidatinnen und Kandidaten
 gleicher Muttersprache aus Parallelklassen die gleichen Fragen erhalten.
+Art. 28
+
+d) Bewertung der Prüfungen
+
+1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, d.h. der
+
+Examinatorin oder dem Examinator und der Expertin oder dem Experten,
+bewertet; sie legen die Note fest.
+
 9
 
 Maturitätsprüfungen – R
 
 412.1.31
 
-Art. 28
-d) Bewertung der Prüfungen
-1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, d.h. der
-Examinatorin oder dem Examinator und der Expertin oder dem Experten,
-bewertet; sie legen die Note fest.
-2 In der Bewertung der Arbeit werden Rechtschreibung, Stil und
+2
+
+In der Bewertung der Arbeit werden Rechtschreibung, Stil und
 Darstellung berücksichtigt.
 Art. 29
 
@@ -459,23 +491,38 @@ f) Ergänzungsfach.
 2 Die beiden Mathematikniveaus werden differenziert geprüft.
 
 Art. 30
+
 b) Dauer
+
 Jede mündliche Prüfung dauert fünfzehn Minuten. Gleich viel Zeit steht
 den Kandidatinnen und Kandidaten für die Vorbereitung zur Verfügung.
 Art. 31
+
 c) Fragen
-1 Die Fragen werden von derjenigen Examinatorin oder demjenigen
+
+1
+
+Die Fragen werden von derjenigen Examinatorin oder demjenigen
 Examinator vorbereitet, die bzw. der mit der Befragung beauftragt ist, und
 von den Kandidatinnen und Kandidaten ausgelost. Die kantonale
-Maturitäts- und Handelsdiplomkommission kann im Sinne der besonderen
+Prüfungskommission der Sekundarstufe 2 kann im Sinne der besonderen
 Ziele bestimmter Fächer andere Prüfungsformen bewilligen.
 2 Die Examinatorin oder der Examinator kann im Laufe der Prüfung jedoch
 Fragen zum gesamten Prüfungsstoff stellen.
 Art. 32
+
 d) Festsetzung der Note
+
 Die Note der mündlichen Prüfung wird im Einvernehmen zwischen den
 Mitgliedern der Prüfungskommission, die die Prüfung abgenommen haben,
 festgelegt.
+Art. 33
+e) Protokoll
+Jedes Mitglied der Prüfungskommission, das eine Prüfung abgenommen
+hat, bewahrt ein kurzes Protokoll der mündlichen Prüfung ein Jahr lang auf,
+das insbesondere die Zeit des Prüfungsbeginns und des Prüfungsendes, die
+gestellten Fragen und eine allgemeine Beurteilung der Antworten der
+Kandidatin oder des Kandidaten enthalten muss.
 
 10
 
@@ -483,13 +530,6 @@ Maturitätsprüfungen – R
 
 412.1.31
 
-Art. 33
-e) Protokoll
-Jedes Mitglied der Prüfungskommission, das eine Prüfung abgenommen
-hat, bewahrt ein kurzes Protokoll der mündlichen Prüfung ein Jahr lang
-auf, das insbesondere die Zeit des Prüfungsbeginns und des
-Prüfungsendes, die gestellten Fragen und eine allgemeine Beurteilung der
-Antworten der Kandidatin oder des Kandidaten enthalten muss.
 4. AUSSTELLUNG DER AUSWEISE, MISSERFOLG UND
 RECHTSMITTEL
 Art. 34
@@ -497,7 +537,9 @@ Formeller Inhalt des Ausweises
 Der kantonale Maturitätsausweis muss formell den in Artikel 20 MAR
 vorgeschriebenen Anforderungen entsprechen.
 Art. 35
+
 Notenskala
+
 Die Noten werden nach folgender Skala erteilt:
 6 = sehr gut
 5 = gut
@@ -506,8 +548,11 @@ Die Noten werden nach folgender Skala erteilt:
 2 = schlecht
 1 = sehr schlecht
 Art. 36
+
 Berechnung der Noten
+
 1 Die Jahresnote muss den Durchschnitt aller Noten des Beurteilungsjahres
+
 beinhalten; sie wird in Zehnteln ausgedrückt.
 2 Die Noten der mündlichen und schriftlichen Prüfungen werden in ganzen
 oder halben Noten ausgedrückt.
@@ -517,6 +562,16 @@ nächsthöhere ganze Note aufgerundet.
 4 Die Prüfungskommission nimmt die Resultate entgegen, kontrolliert sie
 und nimmt sie zu Protokoll. Sie stellt den Erfolg oder Misserfolg der
 Kandidatinnen und Kandidaten offiziell fest.
+Art. 37
+Erlangung des Ausweises
+1 Die Erlangung des Maturitätsausweises hängt ab von der Note der
+Maturaarbeit, in den Prüfungsfächern von den Resultaten des letzten
+Schuljahres und den Resultaten der Maturitätsprüfung und in den anderen
+Fächern von den in deren letztem Unterrichtsjahr erzielten Resultaten.
+2 Bei der Berechnung der Maturitätsnote in den Prüfungsfächern hat die
+Note des letzten Schuljahres das gleiche Gewicht wie die Prüfungsnote. Die
+Prüfungsnote ist der Durchschnitt der Noten, die bei der schriftlichen und
+mündlichen Prüfung erzielt wurden. In einem Fach, das nur mündlich oder
 
 11
 
@@ -524,33 +579,27 @@ Maturitätsprüfungen – R
 
 412.1.31
 
-Art. 37
-Erlangung des Ausweises
-1 Die Erlangung des Maturitätsausweises hängt ab von der Annahme der
-Maturaarbeit, den Resultaten des letzten Schuljahres und in den
-Prüfungsfächern von den Resultaten der Maturitätsprüfung sowie in den
-anderen Fächern von den in deren letztem Unterrichtsjahr erzielten
-Resultaten.
-2 Bei der Berechnung der Maturitätsnote in den Prüfungsfächern hat die
-Note des letzten Schuljahres das gleiche Gewicht wie die Prüfungsnote.
-Die Prüfungsnote ist der Durchschnitt der Noten, die bei der schriftlichen
-und mündlichen Prüfung erzielt wurden. In einem Fach, das nur mündlich
-oder nur schriftlich geprüft wird, gilt die dabei erzielte Note allein als
+nur schriftlich geprüft wird, gilt die dabei erzielte Note allein als
 Prüfungsnote.
 Art. 38
+
 Erfolgskriterien
+
 Der Maturitätsausweis wird erlangt, wenn:
-a) für die neun eidgenössischen Maturitätsfächer die doppelte Summe
-aller Notenabweichungen von 4 nach unten nicht grösser ist als die
-Summe aller Notenabweichungen von 4 nach oben (Grundsatz der
-doppelten Kompensation);
-b) für alle zehn Maturitätsfächer nicht mehr als drei Noten unter 4 sowie
-keine Note unter 2 erteilt wurden;
+a) für die vierzehn Maturitätsfächer die doppelte Summe aller
+Notenabweichungen von 4 nach unten nicht grösser ist als die Summe
+aller Notenabweichungen von 4 nach oben (Grundsatz der doppelten
+Kompensation);
+b) für alle vierzehn Maturitätsfächer nicht mehr als vier Noten unter 4
+sowie keine Note unter 2 erteilt wurden;
 c) und bei den Fächern 1. Sprache, 2. Sprache, Mathematik und
 Schwerpunktfach ein Durchschnitt von 4 erzielt wurde.
 Art. 39
+
 Misserfolg
+
 1 Wer nicht bestanden hat, kann nur dann ein zweites Mal an die Prüfung
+
 zugelassen werden, wenn der Unterricht des ganzen letzten Schuljahrs
 wiederholt wird.
 2 Die Maturitätsprüfung kann nur einmal wiederholt werden.
@@ -564,13 +613,6 @@ Betrug
 
 Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
 2 Der Ausschluss gilt als Misserfolg.
-
-12
-
-Maturitätsprüfungen – R
-
-412.1.31
-
 Art. 41
 
 Rechtsmittel
@@ -583,11 +625,19 @@ werden.
 2 Abgesehen von besonderen Umständen, die der Einsprecherin oder dem
 Einsprecher mitgeteilt werden müssen, erlässt der Prüfungsausschuss
 innerhalb von zwanzig Tagen, nachdem er die beteiligten Examinatorinnen
-und Examinatoren und Expertinnen und Experten angehört hat, einen
-neuen Entscheid.
+und Examinatoren und Expertinnen und Experten angehört hat, einen neuen
+Entscheid.
 3…
+12
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 42
+
 b) Beschwerde
+
 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert 10
 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
 Direktion entscheidet unter Vorbehalt der Beschwerde an das
@@ -603,23 +653,37 @@ der Resultate.
 Art. 44–47
 ...
 Art. 48
+
 Aufhebung bisherigen Rechts
-Die Wirkungen des Reglements vom 28. Mai 1990 über die
-Maturitätsprüfungen (SGF 412.1.31) erlöschen am 1. September 2002; an
-diesem Datum wird dieses Reglement aufgehoben.
 
-13
+…
+Art. 48a
 
-Maturitätsprüfungen – R
+Übergangsbestimmungen
 
-412.1.31
+1
 
+Für Schülerinnen und Schüler, die im Schuljahr 2009/10 die
+Abschlussklasse besuchen, gilt bisheriges Recht.
+2 Die Wiederholung der Maturitätsprüfung nach bisherigem Recht findet
+letztmals 2011 statt.
 Art. 49
+
 Inkrafttreten und Veröffentlichung
+
 1 Dieses Reglement wird rückwirkend auf den 1. September 2001 in Kraft
+
 gesetzt.
 2 Es
-wird im Amtsblatt veröffentlicht und in die Amtliche
+wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
 
-14
+und
+
+in
+
+die
+
+Amtliche
+
+13
