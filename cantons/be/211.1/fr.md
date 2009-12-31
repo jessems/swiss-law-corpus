@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122130/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -224,34 +224,32 @@ attributions des communes et corporations bourgeoises demeurent réservées.
 
 au registre des notaires du canton de Berne en matière d’ouverture de testaments et de délivrance de
 certificats d’héritiers au sens de la législation sur le notariat sont réservées. [Introduit le 22. 11. 2005]
-Art. 7 [Teneur du 14. 3. 1995]
+Art. 7 [Teneur du 28. 3. 2006]
 III. Préfet
-Le préfet est l'autorité compétente dans les cas ci-après prévus par le Code civil suisse et le Code des
+Le préfet est l’autorité compétente dans les cas ci-après prévus par le Code civil suisse et le Code des
 obligations:
 CCS
-Art. 330. Pour ordonner le remboursement des dépenses faites pour l'entretien d'un enfant trouvé;
-Art. 371. Pour informer l'autorité compétente, en vue de la nomination d'un tuteur, de la mise à exécution
-d'une peine privative de liberté;
-Art. 397 b. Pour ordonner la privation de liberté à des fins d'assistance;
-Art. 518. Pour surveiller les exécuteurs testamentaires; [Teneur du 3. 9. 1939]
-Art. 570, 574 à 576. Pour recevoir les déclarations de répudiation de succession et prendre les mesures
-qui s'y rapportent;
-Art. 580 et 581. Pour accorder le bénéfice d'inventaire et faire dresser l'inventaire;
-Art. 588. Pour recevoir la déclaration des héritiers une fois l'inventaire terminé;
+Art. 330. Pour ordonner le remboursement des dépenses faites pour l’entretien d’un enfant trouvé;
+Art. 371. Pour informer l’autorité tutélaire, en vue de la nomination d’un tuteur, de la mise à exécution
+d’une peine privative de liberté;
+Art. 397b. Pour ordonner la privation de liberté à des fins d’assistance;
+Art. 518. Pour surveiller les exécuteurs testamentaires;
+Art. 570, 574, 575 et 576. Pour recevoir les déclarations de répudiation de succession et prendre les
+mesures qui s’y rapportent;
+Art. 580 et 581. Pour accorder le bénéfice d’inventaire et faire dresser l’inventaire;
+Art. 588. Pour recevoir la déclaration des héritiers une fois l’inventaire terminé;
 Art. 593 et 595. Pour autoriser la liquidation officielle de la succession et prendre les mesures y relatives;
-Art. 602, 3e al. Pour désigner le représentant d'une communauté héréditaire;
-Art. 609. Pour intervenir officiellement au partage de successions; [Teneur du 3. 9. 1939]
-Art. 882. Pour contrôler le tirage au sort des lettres de rente à rembourser et l'annulation des titres
-remboursés.
+Art. 602, al. 3. Pour désigner le représentant d’une communauté héréditaire;
+Art. 609. Pour intervenir officiellement au partage de successions.
 CO
-Art. 246, 2e al. Pour poursuivre contre le donataire l'exécution d'une charge imposée en faveur du district
-ou de plusieurs communes du même district.
+Art. 246, al. 2. Pour poursuivre contre le donataire l’exécution d’une charge imposée en faveur de
+l’arrondissement administratif ou de plusieurs communes de ce dernier.
 Art. 8 [Teneur du 26. 11. 1998]
 IV. Ministère public
-
 1 Le Ministère public est compétent dans les cas ci-après pré-vus par le Code civil suisse et par la loi sur
 
 le partenariat enregistré: [Teneur du 8. 9. 2005]
+
 CCS [Teneur du 8. 9. 2005]
 Art. 106. Pour intenter l'action en annulation du mariage.
 LPart [Introduit le 8. 9. 2005]
@@ -310,10 +308,10 @@ A. Teneur du 8. 2. 1978
 1 Les notaires inscrits au registre des notaires du canton de Berne authentifient les actes et reçoivent les
 
 testaments publics. [Teneur du 22. 11. 2005]
-
 2 La compétence et les devoirs des notaires inscrits au registre des notaires du canton de Berne ainsi que
 
 la forme des actes notariés sont déterminés par les dispositions de la législation spéciale. [Teneur du 22.
+
 11. 2005]
 3 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant à la validité de certains
 
@@ -346,8 +344,10 @@ Code des obligations demeurent réservées.
 paraîtront convenables.
 Art. 16a [Introduit le 14. 3. 1995]
 IV. Langue
-1 Les registres publics sont tenus dans la langue du district.
-2 Le Conseil-exécutif règle les détails concernant le district de Bienne par voie d'ordonnance.
+1 Les registres publics sont tenus dans la langue de l’arrondissement administratif [Teneur du 28. 3. 2006] .
+2 Le Conseil-exécutif règle les détails concernant l’arrondissement administratif de Biel/Bienne [Teneur du
+
+28. 3. 2006] par voie d'ordonnance.
 
 Chapitre II: Des personnes
 Art. 17 [Teneur du 26. 11. 1998]
@@ -363,8 +363,8 @@ militaires.
 recours dans un délai de trente jours devant la Cour d’appel de la Cour suprême. [Introduit le 10. 4. 2008]
 Art. 18 [Teneur du 26. 11. 1998]
 2. Droit du personnel [Teneur du 26. 11. 1998]
-
 1 Les officiers et les officières de l'état civil sont des employés et des employées publics du canton.
+
 2 Le Conseil-exécutif peut édicter par voie d'ordonnance des prescriptions qui dérogent au droit régissant
 
 la fonction publique ou qui le complètent.
@@ -758,7 +758,7 @@ discernement suffisant pour conclure des transactions juridiques relativement im
 Art. 39
 7. Registre des tutelles
 L'autorité tutélaire et l'autorité de surveillance tiennent registre de toutes les tutelles et curatelles de la
-commune ou du district.
+commune ou de l’arrondissement administratif [Teneur du 28. 3. 2006] .
 
 Art. 40
 8. Privation partielle de la capacité civile, mainlevée de l'interdiction
@@ -971,8 +971,9 @@ Berne, le testament reste déposé en son étude. [Teneur du 22. 11. 2005]
 Art. 63
 D. Bénéfice d'inventaire (Inventaire public)
 I. Autorité compétente
-La demande en bénéfice d'inventaire doit être faite par écrit au préfet du district où le défunt avait son
-dernier domicile.
+La demande en bénéfice d'inventaire doit être faite par écrit au préfet de l’arrondissement administratif
+[Teneur du 28. 3. 2006] où le défunt avait son dernier domicile.
+
 Art. 64
 II. Mode de procéder
 1. En général
@@ -1310,10 +1311,10 @@ l'approbation de l'Etat. [Teneur du 23. 6. 1993]
 
 par l'établissement de servitudes publiques, les antiquités, monuments naturels, sites, aspects et points de
 vue. Il leur est loisible de déléguer cette faculté à des associations et fondations d'utilité publique.
-4 Demeurent réservés les droits que confère aux communes l'article 18 de la loi du 15 juillet 1894 sur les
+4 Les droits conférés aux communes par les articles 9 ss de la loi du 9 juin 1985 sur les constructions (LC)
 
-plans d'alignement et la police des constructions [Abrogée; actuellement L du 9. 6. 1985 sur les constructions;
-RSB 721.0].
+[RSB 721.0] sont réservés. [Teneur du 11. 6. 2009]
+
 Art. 84
 II. Ouvrages de protection contre les éléments
 L'Etat et les communes ont le droit d'exiger, contre pleine et entière indemnité, la cession des terrains et
@@ -1329,17 +1330,16 @@ Art. 86
 ... [Abrogé le 15. 1. 1996]
 Art. 87 à 100
 ... [Abrogés le 26. 5. 1963 ]
-Art. 101
+Art. 101 [Teneur du 11. 6. 2009]
 E. Dérivation de sources
-Est applicable au captage et à la dérivation des sources et des eaux souterraines l'article 24 de la loi du
-26 mai 1907 sur l'utilisation des forces hydrauliques [Abrogée; actuellement L du 23. 11. 1997 sur l'utilisation
-des eaux; RSB 752.41].
+La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) [RSB 752.41] est applicable au captage et à la
+dérivation des sources et des eaux souterraines.
 Art. 102
 F. Forêts et pâturages communs, etc., qui ne peuvent être partagés
 On ne peut partager les forêts, alpages, pâturages, fontaines et ruisseaux qui appartiennent à une
-
 corporation d'allmend ou à quelque autre association de ce genre, ou dont l'exploitation ou l'usage
 rationnels deviendrait impossible par le fait même.
+
 Art. 103 [Teneur du 21. 6. 1995]
 G. Alpes de corporations
 I. Actes de disposition
@@ -1348,10 +1348,10 @@ I. Actes de disposition
 mis en gage ou grevés d'un droit de superficie avec l'assentiment des deux tiers des ayants droit présents
 à l'assemblée qui doivent en outre détenir, si l'alpage est divisé en droits d'alpage, au moins les deux tiers
 de ces droits représentés à l'assemblée.
-2 A la demande des communes ou du conservateur du registre foncier, la Direction de la justice, des
+2 A la demande des communes ou du bureau [Teneur du 28. 3. 2006] du registre foncier, la Direction de la
 
-affaires communales et des affaires ecclésiastiques désigne les immeubles auxquels s'applique la
-définition d'alpages ou de mayens au sens du 1er alinéa.
+justice, des affaires communales et des affaires ecclésiastiques désigne les immeubles auxquels
+s'applique la définition d'alpages ou de mayens au sens du 1er alinéa.
 3 Reste réservée la défense énoncée à l'article précédent. [Ancien alinéa 2]
 4 La mise en gage d'alpages divisés en droits d'alpage est régie par les dispositions sur la copropriété.
 
@@ -1396,9 +1396,9 @@ demande et que l'acquéreur y consent. [Teneur du 21. 6. 1995]
 Art. 108
 II. Créances de la Caisse hypothécaire
 La loi sur la Caisse hypothécaire, du 18 juillet 1875 [Abrogée, actuellement L du 7. 2. 1990 sur la DezenniumFinanz AG (LDFAG); abrogée le 5. 11. 2003 (ROB 03–108); RSB 951.11], est, jusqu'à sa révision, modifiée et
-
 complétée comme il suit:
 Art. 109
+
 III. Hypothèques légales
 1 L'hypothèque légale que les associations syndicales d'améliorations foncières peuvent faire inscrire
 
@@ -1432,7 +1432,6 @@ faire inscrire pareille hypothèque dans le registre foncier;
 7. en faveur de la commune, en rang postérieur à tous les autres droits de gage, sur les immeubles
 des propriétaires fonciers ayant bénéficié de l'aide matérielle, pour assurer le remboursement de
 cette dernière en vertu de la loi sur l'aide sociale. [Introduit le 11. 6. 2001]
-
 Art. 110
 IV. Cédules hypothécaires et lettres de rente
 1. Contreseing
@@ -1472,8 +1471,8 @@ procédure et fixe des émoluments couvrant les frais.
 Art. 114
 J. Gages mobiliers
 I. Engagement du bétail
-Le préposé à l'office des poursuites et faillites de chaque district tiendra registre des engagements de
-bétail.
+Le préposé à l'office des poursuites et faillites de chaque région administrative [Teneur du 28. 3. 2006]
+tiendra registre des engagements de bétail.
 Art. 115 [Teneur du 4. 5. 1969]
 II. Profession de prêteur sur gages
 Le métier de prêteur sur gages est régi par la loi sur l'industrie.
@@ -1518,8 +1517,8 @@ acquis force de chose jugée. La décision est susceptible d'appel lorsque le pr
 montant réclamé atteint 8000 francs. [Teneur du 14. 3. 1995]
 Art. 118 [Teneur du 22. 11. 1989]
 K. Protection de la possession par la voie pénale
-
 I. Défense comminatoire
+
 Si le possesseur d'un bien-fonds lui en fait la demande, le juge l'autorisera à porter une défense menaçant
 d'une amende de 1000 francs au plus tout trouble de la possession. L'amende sera prononcée sur plainte
 du possesseur du bien-fonds.
@@ -1547,96 +1546,41 @@ Ia. Traitement électronique des données [Teneur du 14. 3. 1995]
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut, conformément
 aux prescriptions fédérales, ordonner le recours au traitement électronique des données pour la tenue du
 registre foncier.
-Art. 122 [Teneur du 14. 3. 1995]
-II. Bureaux d'arrondissement du registre foncier
-1. Répartition en arrondissements [Teneur du 14. 3. 1995]
-1 Les registres fonciers des communes sont tenus par treize bureaux d'arrondissement.
-2 Les arrondissements du registre foncier comprennent les districts suivants: [Alinéa 2 selon teneur du 20.
+Art. 122 [Teneur du 28. 3. 2006]
+Organisation des bureaux du registre foncier [Teneur du 28. 3. 2006]
+1 Il y a un bureau du registre foncier dans chacune des cinq régions administratives.
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe le siège des
 
-11. 2002]
+bureaux régionaux du registre foncier. Elle peut doter ces derniers d’agences.
+3 Le Conseil-exécutif règle l’organisation des bureaux du registre foncier. Il peut déléguer cette
 
-a
+compétence à la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
-arrondissement I: districts de Courtelary, de Moutier et de La Neuveville,
+conservateur ou une conservatrice responsable de la direction des affaires dans chaque bureau du
+registre foncier.
+5 Toute personne titulaire du brevet de notaire bernois ou d’un brevet d’avocat peut être nommée
 
-b
-
-arrondissement II: districts de Bienne et de Nidau,
-
-c
-
-arrondissement III: districts d'Aarberg, de Büren et de Cerlier,
-
-d
-
-arrondissement IV: districts d'Aarwangen et de Wangen,
-
-e
-
-arrondissement V: districts de Berthoud et de Fraubrunnen,
-
-f
-
-arrondissement VI: districts de Signau et de Trachselwald,
-
-g
-
-arrondissement VII: district de Konolfingen,
-
-h
-
-arrondissement VIII: districts de Berne et de Laupen,
-
-i
-
-arrondissement IX: districts de Schwarzenbourg et de Seftigen,
-
-k
-
-arrondissement X: district de Thoune,
-
-l
-
-arrondissement XI: districts d'Interlaken et de l'Oberhasli,
-
-m arrondissement XII: districts de Frutigen et du Bas-Simmental,
-n
-
-arrondissement XIII: districts de Gessenay et du Haut-Simmental.
-
-3 Le Conseil-exécutif fixe par voie d'ordonnance le siège des bureaux d'arrondissement du registre
-
-foncier. Il peut doter ces derniers d'agences. [Teneur du 20. 11. 2002]
-Art. 122a [Introduit le 14. 3. 1995]
-2. Conservateur du registre foncier
-1 Le Conseil-exécutif nomme dans chaque arrondissement un ou plusieurs conservateurs du registre
-
-foncier.
-2 Toute personne remplissant les conditions d'éligibilité fixées à l'article 5, 1er alinéa LOJ [RSB 161.1] peut
-
-être nommée conservateur du registre foncier.
-Art. 123 [Teneur du 20. 11. 2002]
-3. Organisation [Teneur du 14. 3. 1995]
-1 Le Grand Conseil règle l'organisation des bureaux d'arrondissement du registre foncier et le nombre
-
-total de postes de conservateur ou de conservatrice du registre foncier par voie de décret.
-2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques attribue les postes
-
-aux arrondissements du registre foncier. Chaque arrondissement se voit attribuer au moins un poste
-complet.
+conservateur ou conservatrice du registre foncier. [Teneur 11. 6. 2009]
+Art. 122a
+... [Abrogé le 28. 3. 2006]
+Art. 123
+... [Abrogé le 28. 3. 2006]
 Art. 124 [Teneur du 10. 4. 2008]
 4. Autorité de surveillance et protection juridique [Teneur du 10. 4. 2008]
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l’autorité
 
-cantonale de surveillance du registre foncier. Elle assure la conduite et le conseil des responsables de la
-direction des affaires dans les domaines administratif, organisationnel et technique.
+cantonale de surveillance des bureaux du registre foncier. Elle surveille leur conduite dans les domaines
+administratif, organisationnel et technique, et passe avec eux des conventions de prestations. [Teneur du
+11. 6. 2009]
+
 2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour d’appel de la
-Cour suprême.
+ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême
+[Teneur du 11. 6. 2009] .
 Art. 125 [Teneur du 14. 3. 1995]
 III. Responsabilité [Teneur du 14. 3. 1995]
-La responsabilité des agents des bureaux d'arrondissement du registre foncier est régie par les
+La responsabilité des agents des bureaux du registre foncier [Teneur du 11. 6. 2009] est régie par les
 dispositions de la loi sur le personnel.
 Art. 126
 IV. Inscription au registre foncier
@@ -1656,7 +1600,6 @@ Art. 130
 Art. 131
 ... [Abrogé le 15. 1. 1996]
 Chapitre VI: Des obligations
-
 Art. 132 [Teneur du 16. 2. 1977]
 A. Enchères
 I. Ventes aux enchères publiques
@@ -1665,11 +1608,9 @@ I. Ventes aux enchères publiques
 délai peut être abrégé par le préfet si de justes motifs l'exigent.
 2 La vente aux enchères a lieu par le ministère d'un notaire qui en dresse procès-verbal, et de l'huissier
 
-de la localité agissant comme crieur. Si ce dernier est empêché, il sera remplacé par une personne du
-district qualifiée comme crieur et désignée par le préfet.
-3 En dérogation aux dispositions du 2e alinéa, le préfet peut, sur demande motivée, autoriser une autre
-
-personne qualifiée à procéder à la criée. Le préfet décide souverainement.
+de la localité agissant comme crieur. Si ce dernier est empêché, il sera remplacé par une personne
+[Teneur du 28. 3. 2006] qualifiée comme crieur et désignée par le préfet.
+3 ... [Abrogé le 11. 6. 2009]
 4 Les ventes d'objets mobiliers, dont la valeur totale n'excède pas 5000 francs, peuvent être publiées
 
 suivant l'usage local; il suffit qu'elles aient lieu avec le concours d'un huissier ou d'un fonctionnaire
@@ -1681,6 +1622,7 @@ par les dispositions relatives aux ventes ordinaires.
 Art. 134
 III. Abus
 1 Toutes ventes aux enchères seront clôturées ou suspendues avant l'heure de fermeture des auberges.
+
 2 Il est interdit d'influencer ou de chercher à influencer les enchères en promettant des boissons
 
 spiritueuses aux miseurs ou en leur en servant d'une façon abusive.
@@ -1711,39 +1653,31 @@ Art. 138a
 ... [Abrogé le 14. 3. 1995]
 Art. 139 [Teneur du 28. 3. 2006]
 G. Registre du commerce
-
 I. Organisation, surveillance et protection juridique [Teneur du 10. 4. 2008]
 1 Il y a un office du registre du commerce pour l’ensemble du canton. [Teneur du 21. 9. 2007]
-2 Le préposé ou la préposée au registre du commerce [Teneur du 21. 9. 2007] doit avoir suivi une
+2 Le préposé ou la préposée au registre du commerce doit avoir suivi une formation juridique complète ou
 
-formation juridique complète.
+avoir obtenu un titre universitaire ou un diplôme d’une haute école spécialisée dans le domaine de
+l’économie d’entreprise. [Teneur du 11. 6. 2009]
 3 Le Conseil-exécutif règle l’organisation de l'office du registre du commerce [Teneur du 21. 9. 2007] . Il
 
 peut déléguer cette compétence à la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques. Cette dernière peut nommer le ou la responsable de la direction des affaires.
 4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l’autorité
 
-cantonale de surveillance du registre du commerce. Elle assure la conduite et le conseil du ou de la
-responsable de la direction des affaires de l'office du registre du commerce [Teneur du 21. 9. 2007] dans
-les domaines administratif, organisationnel et technique.
-5 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
+cantonale de surveillance de l’Office du registre du commerce. Elle surveille sa conduite dans les
+domaines administratif, organisationnel et technique, et passe avec lui des conventions de prestations.
+[Teneur du 11. 6. 2009]
+5 ... [Abrogé le 11. 6. 2009]
+6 Le Conseil-exécutif règle la surveillance et le pilotage par voie d’ordonnance. [Introduit le 11. 6. 2009]
 
-ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour d’appel de la
-Cour suprême. [Introduit le 10. 4. 2008]
 Art. 140
-II. Amendes d'ordre
-1 Si, en dépit de sa sommation, des intéressés n'accomplissent pas leurs obligations d'inscription ou ne
-
-déposent pas leur compte de profits et pertes ainsi que leur bilan, le préposé au registre du commerce les
-dénonce à la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du
-10. 11. 1993] qui leur inflige alors une amende d'ordre conformément à l'article 943 CO. [Teneur du 22. 11.
-1989]
-2 ... [Abrogé le 22. 11. 1989]
-
+... [Abrogé le 11. 6. 2009]
 Art. 140a [Introduit le 22. 11. 1989]
 III. Publication de l'inscription d'un représentant d'indivision
 Les inscriptions portant sur les représentants d'indivision (art. 341, 3e al. CCS) seront publiées une fois
 dans la Feuille officielle cantonale.
+
 Art. 141 à 156
 ... [Abrogés le 22. 11. 1989]
 Titre troisième: Dispositions transitoires
@@ -1753,19 +1687,14 @@ Biens de famille
 Les dispositions de la loi du 6 mai 1837 [RSB 212.225.1] demeurent réservées pour les caisses et
 fondations de famille qui existent encore dans l'ancienne partie du canton.
 Chapitre II: Des droits réels
-Art. 158 [Teneur du 14. 3.1995]
-A. Servitudes foncières
-I. Arbres situés dans le fonds d'autrui
-Les droits de superficie sur des forêts qui n'auront pas été rachetés d'ici au 1er janvier 1998 seront caducs
-et devront être radiés du registre foncier. Au préalable, cette prescription sera publiée deux fois dans la
-feuille officielle d'avis et deux fois dans la feuille officielle d'ici au 31 décembre 1996 au plus tard.
+Art. 158
+... [Abrogé le 11. 6. 2009]
 Art. 159
 ... [Abrogé le 14. 3. 1995]
 Art. 160
 B. Gages immobiliers
 I. Renouvellement des titres hypothécaires
 1. Lettre de rente
-
 1 Pour remplacer les lettres de rente du droit bernois qui existeront dans l'ancienne partie du canton lors
 
 de l'entrée en vigueur du Code civil suisse, il sera établi dans l'année qui suivra celle-ci, au choix du
@@ -1791,15 +1720,16 @@ Art. 162
 
 foncier fédéral.
 2 Ces titres ne peuvent être garantis qu'au moyen d'une simple annotation (art. 961 CCS).
-3 Lorsqu'il fera l'annotation, le conservateur du registre rendra d'office et par une missive spéciale les
+3 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier [Teneur du 28. 3. 2006]
 
-intéressés attentifs aux prescriptions qui précèdent.
+rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent.
 Art. 163
 4. Hypothèques réservées
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander, moyennant convention
 écrite, que les anciens titres de gage soient remplacés par des cédules hypothécaires du nouveau droit,
 avec maintien de la case hypothécaire.
 Art. 164
+
 5. Emoluments
 1 Il ne sera pas perçu d'émoluments pour l'inscription et la confection des nouveaux titres prévus dans les
 
@@ -1824,7 +1754,6 @@ les autres titres hypothécaires de la nouvelle partie du canton;
 dans la nouvelle partie du canton, les privilèges prévus par l'article 2103, chiffres 1, 3 et 4 du
 Code civil français, en faveur du vendeur, des cohéritiers et des architectes, entrepreneurs,
 maçons et autres ouvriers.
-
 Art. 166
 III. Droit de profiter de la case libre en cas de paiement par amortissements
 Si, d'après le titre hypothécaire de l'ancien droit, la dette est payable par amortissements annuels, les
@@ -1860,15 +1789,16 @@ Art. 169
 III. Droits réels inadmissibles
 Les droits réels qui ne peuvent plus être constitués à teneur du Code civil suisse, doivent être
 transformés, sur la demande des intéressés, en droits réels admissibles (par exemple en copropriété ou
+
 en servitudes foncières) et inscrits comme tels, ou bien ils doivent être mentionnés d'une manière
 convenable.
-Art. 170 [Teneur du 14. 3.1995]
+Art. 170 [Teneur du 28. 3. 2006]
 IV. Direction des travaux de révision et d'introduction [Teneur du 14. 3.1995]
-1 Le Conseil-exécutif nomme un conservateur du registre foncier spécial chargé de diriger les travaux de
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
-révision des registres fonciers cantonaux et d'introduire le registre foncier fédéral pour l'ensemble du
-canton.
-2 Les conditions de nomination sont régies par l'article 122a, 2e alinéa.
+conservateur ou une conservatrice du registre foncier spéciale chargée de diriger les travaux de révision
+des registres fonciers cantonaux et d’introduire le registre foncier fédéral pour l’ensemble du canton.
+2 Les conditions de nomination sont régies par l’article 122, alinéa 5.
 
 Art. 171
 V. Ordonnance du Conseil-exécutif
@@ -1883,7 +1813,6 @@ plusieurs bien-fonds n'appartenant pas au même propriétaire, ou bien dont le r
 Chapitre III: Dispositions diverses
 Art. 172
 A. Le Code civil suisse applicable comme droit complémentaire
-
 Le Code civil suisse et la loi fédérale du 30 mars 1911 qui le complète (livre cinquième: CO) ont force
 légale comme droit complémentaire pour les matières réservées à la législation cantonale.
 Art. 173
@@ -1896,22 +1825,7 @@ Art. 174
 Art. 175
 ... [Abrogé par le CPCB du 7. 7. 1918; RSB 271.1]
 Art. 176
-II. Greffes des tribunaux et offices des poursuites
-1 Un décret du Grand Conseil édictera les dispositions nécessaires en ce qui concerne les traitements des
-
-fonctionnaires et employés des greffes des tribunaux, le mode de leur nomination et leur condition, leur
-suppléance et leurs fonctions en général, en tant que ne le fait pas déjà la loi du 31 janvier 1909 sur
-l'organisation judiciaire [Abrogée par L du 14. 3. 1995 sur l'organisation des juridictions civile et pénale (LOJ);
-RSB 161.1].
-2 Un décret du Grand Conseil édictera également les dispositions nécessaires en ce qui concerne les
-
-traitements des préposés et employés des offices des poursuites et des faillites ainsi que le mode de leur
-nomination et leur condition.
-3 En outre le Grand Conseil réglera spécialement l'organisation des offices des poursuites et des faillites
-
-pour les districts où les conditions l'exigent, et il décrétera le nécessaire pour que la durée des fonctions
-des préposés aux poursuites et aux faillites coïncide avec celle des autres fonctionnaires de district élus
-par le peuple.
+... [Abrogé le 28. 3. 2006]
 Art. 177
 E. Abrogation du droit civil cantonal
 1 Les dispositions de droit civil de la législation cantonale seront abrogées dès l'entrée en vigueur de la
@@ -1929,6 +1843,7 @@ F. Entrée en vigueur de la loi
 2 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations n'auront force légale que
 
 lorsque la loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième: CO) entrera en
+
 vigueur.
 3 Celles de ses articles 75, 2e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle
 
@@ -1942,7 +1857,6 @@ le président: Morgenthaler
 le chancelier: Kistler
 Approuvée par le Conseil fédéral le 4 août 1911
 Les appendices I (Aperçu des dispositions principales du droit public cantonal se rapportant au droit civil)
-
 et II (Dispositions de droit civil abrogées) n'ont pas été repris; ils se trouvent dans le second tome du BL, p.
 451 ss.
 Appendice
@@ -1982,6 +1896,7 @@ BL 1973/60; en vigueur dès le 1. 8. 1973
 20.5.1973 L
 BL 1973/170; L sur les communes (art. 151, lettre d); RSB 170.11; en vigueur dès le 1. 1. 1974
 16.2.1977 L
+
 BL 1977/42; en vigueur dès le 1. 7. 1977
 8.2.1978 L
 BL 1978/47; en vigueur dès le 1. 1. 1979
@@ -1992,7 +1907,6 @@ en vigueur dès le 1. 1. 1979
 BL 1986/8; L sur le droit foncier agricole (art. 64); en vigueur dès le 1. 7. 1987
 22.11.1989 L
 BL 1990/40; en vigueur dès le 1. 1. 1991 [ACE No 3269 du 12. 9. 1990]
-
 22.11.1989 L
 BL 1990/84; L sur la privation de liberté à des fins d'assistance et sur d'autres mesures de l'assistance
 personnelle (art. 54); en vigueur dès le 1. 1. 1991 [ACE No 3969 du 12. 9. 1990]
@@ -2002,17 +1916,17 @@ BL 1993/445; en vigueur dès le 1. 1. 1994
 BL 1993/714; en vigueur dès le 1. 1. 1994
 24.3.1994 L
 ROB 94–89 (II.); L sur les finances de l'Etat de Berne; en vigueur dès le 1. 1. 1995
-21.6.1995 L
-ROB 95–109 (art. 21); L sur le droit foncier rural et le bail à ferme agricole; en vigueur dès le 1. 1. 1996
 14.3.1995 L
 ROB 95–64 (Art. 111 [Ratifié le 4 janvier 1996 par le Département fédéral de justice et police] ); L sur
 l'organisation des juridictions civile et pénale; en vigueur dès le 1. 1. 1997
+21.6.1995 L
+ROB 95–109 (art. 21); L sur le droit foncier rural et le bail à ferme agricole; en vigueur dès le 1. 1. 1996
 15.1.1996 L
 ROB 96–60 (Art. 54); L sur la mensuration officielle; en vigueur dès le 1. 9. 1996
-29.10.1997 O
-ROB 97–96; en vigueur dès le 1. 1. 1998
 9.9.1997 L
 ROB 98–12 (II.); L sur les œuvres sociales; en vigueur dès le 1. 7. 1998
+29.10.1997 O
+ROB 97–96; en vigueur dès le 1. 1. 1998
 26.11.1998 L
 ROB 99–60; en vigueur dès le 1. 1. 2000
 21.5.2000 L
@@ -2025,15 +1939,20 @@ ROB 03–44; en vigueur dès le 1. 8. 2003
 ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueur dès le 1. 1. 2005
 14.12.2004 L
 ROB 05–46; en vigueur dès le 1. 8. 2005
-22.11.2005 L
-ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
-28.11.2006 L
-ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
+22.11.2005 L
+ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 28.3.2006 C
 ROB 07–73 [ACE no 513 du 21. 3. 2007] ; en vigueur dès le 1. 9. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+
+[ACE no 1248 du 1. 7. 2009]
+
+28.11.2006 L
+ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
 21.9.2007 L
 ROB 07–101; en vigueur dès le 1. 12. 2007
 10.4.2008 L
@@ -2041,3 +1960,7 @@ ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA)
 29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2010 [ACE no
+1885 du 28 octobre 2009; ROB 10–5]
