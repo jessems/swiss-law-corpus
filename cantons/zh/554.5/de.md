@@ -1,210 +1,420 @@
 ---
 jurisdiction: "ZH"
 number: "554.5"
-title: "Gesetz über das Halten von Hunden"
+title: "Hundegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128245/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22871"
 format: "pdf"
 ---
 
-Gesetz über das Halten von Hunden
+Hundegesetz
 
 554.5
 
-Gesetz
-über das Halten von Hunden
-(vom 14. März 1971)1
-I. Kontrolle
-§ 1.6 Das Halten von Hunden untersteht der Kontrolle durch die Allgemeines
-Gemeinden.
-§ 2.8 1 Registrierungsstelle im Sinne der Tierseuchenverordnung4 Registrierung
-für im Kanton Zürich gehaltene Hunde ist die Animal Identity Service
-AG, Bern (ANIS AG).
-2 Die Gemeinden haben kostenlosen Zugang zu den registrierten
-Daten über Hundehaltungen in ihrer Gemeinde.
-3 Die Gemeinden können mit der ANIS AG über den kostenlosen
-Zugang hinausgehende Vereinbarungen treffen und dabei insbesondere den Einzug der Abgabe regeln.
-§ 3.8 1 Hundehalter melden ihre Hunde, die älter als drei Monate Meldepflicht
-sind, innert zehn Tagen bei der Wohnsitzgemeinde an und geben die
-erforderlichen Angaben bekannt.
-2 Innert der gleichen Frist meldet der Hundehalter der Gemeinde
-sowie der ANIS AG:
-a. eine Namens- oder Adressänderung des Halters;
-b. einen Halterwechsel;
-c. den Tod des Hundes.
-3 Die Gemeinden überprüfen, ob die Meldungen und Angaben
-auch an die ANIS AG gemacht wurden.
-§ 4.9
-§ 5.8 1 Der Regierungsrat legt die Gebühren für die Hunde- Vollzug und
-Gebühren
-kontrolle fest.
-2 Er regelt die Pflicht der Hundehalter zur Vorführung ihrer Tiere.
+Hundegesetz
+(vom 14. April 2008)1, 2
+Der Kantonsrat,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 18. April
+20073 und der Kommission für Justiz und öffentliche Sicherheit vom
+8. November 20074,
+beschliesst:
 
-1. 1. 07 - 55
+A. Allgemeine Bestimmungen
+§ 1. Dieses Gesetz bezweckt den sicheren und verantwortungs- Zweck
+bewussten Umgang mit Hunden.
+§ 2. 1 Die Gemeinden sind zuständig für den Vollzug dieses Zuständigkeiten
+Gesetzes.
+a. Der Gemeinden
+2 Sie erfüllen insbesondere folgende Aufgaben:
+a. Sie nehmen die Meldungen der erforderlichen Angaben zur Registrierung von Hunden entgegen und leiten diese an die Registrierungsstelle weiter; sie überprüfen, ob die Mutationsmeldungen
+auch an die Registrierungsstelle gemacht wurden, und stellen die
+notwendigen Nachmeldungen sicher.
+b. Sie überprüfen, ob die Voraussetzungen für das Halten von Hunden erfüllt sind.
+c. Sie erheben die Abgaben.
+d. Sie können Orte signalisieren, die von Hunden nicht oder nur an
+der Leine betreten werden dürfen.
+e. Sie können hundefreundliche Zonen signalisieren.
+f. Sie ordnen bei Verstössen gegen dieses Gesetz die erforderlichen
+Massnahmen an, sofern dafür nicht die Direktion zuständig ist.
+§ 3. 1 Direktion im Sinne dieses Gesetzes ist die für das Veterinär- b. Des Kantons
+wesen zuständige Direktion.
+2 Die Direktion
+a. erteilt die nach diesem Gesetz notwendigen Bewilligungen,
+b. nimmt Meldungen bei Verletzungen und auffälligem Verhalten
+entgegen,
+c. kontrolliert auf Grund von Risikobeurteilungen die Hundehaltung,
+1. 1. 10 - 67
 
 1
 
 554.5
 
-Gesetz über das Halten von Hunden
+Hundegesetz
 
-II. Hundehaltung
-Kranke und
-gefährliche
-Hunde
+d. nimmt die Ersatzvornahme vor, wenn sich die Halterin oder der
+Halter weigert, den Hund gemäss Tierseuchenverordnung5 kennzeichnen zu lassen,
+e. trifft die notwendigen Anordnungen gemäss § 18, wenn keine Haftpflichtversicherung gemäss § 6 abgeschlossen werden kann,
+f. trifft die notwendigen Anordnungen gemäss § 18, wenn sich die
+Halterin oder der Halter weigert, eine praktische Hundeausbildung gemäss § 7 zu absolvieren,
+g. trifft weitere Massnahmen gemäss §§ 17–19.
+c. Information
 
-§ 6. Hunde, die mit ansteckenden, unheilbaren oder ekelerregenden Krankheiten behaftet oder für Mensch und Tier gefährlich sind,
-können auf Anordnung des Bezirkstierarztes abgetan werden, wenn
-eine tierärztliche Behandlung keinen Erfolg verspricht oder wenn der
-Halter die Leistung eines angemessenen Kostenvorschusses für eine
-angeordnete Behandlung verweigert.
+§ 4. Die Gemeinden und die Direktion informieren einander
+über die in ihrem Zuständigkeitsbereich getroffenen Massnahmen.
 
-Angriffe
+Prävention
 
-§ 7. 1 Es ist verboten, Hunde auf Menschen oder Tiere zu hetzen
-oder sie absichtlich zu reizen. Ausgenommen sind Fälle rechtmässiger
-Verteidigung, der pflichtgemässe Einsatz von Hunden im öffentlichen
-Dienst sowie die in anderen Erlassen vorgesehenen Ausnahmen.
-2 Ein Hund, der einen Menschen oder ein Tier anfällt, ist von demjenigen, der über ihn die Aufsicht ausübt, mit allen zu Gebote stehenden Mitteln davon abzuhalten.
+§ 5. 1 Der Kanton kann Kampagnen und Projekte unterstützen,
+die einem sicheren, verantwortungsvollen und tiergerechten Umgang
+mit Hunden in der Öffentlichkeit dienen.
+2 Er stellt den Gemeinden zuhanden ihrer Hundehalterinnen und
+Hundehalter Informationsmaterial über die korrekte Hundehaltung
+zur Verfügung.
+3 Er sorgt dafür, dass Kinder eine Anleitung für den Umgang mit
+Hunden erhalten.
 
-Belästigung
+B. Voraussetzungen für das Halten von Hunden
+Haftpflichtversicherung
 
-§ 8. Die Hundehalter sowie die Inhaber von Hundezwingern und
-Hundeheimen haben ihre Hunde so zu warten und zu beaufsichtigen,
-dass sie weder Personen durch fortwährendes Gebell, Geheul oder auf
-andere Weise belästigen, noch Gehwege, Trottoirs, Parkanlagen, fremde
-Gärten oder landwirtschaftliche Kulturen während der Vegetationszeit
-verunreinigen.
+§ 6. 1 Wer einen Hund hält, muss für diesen über eine Haftpflichtversicherung mit einer Deckungssumme von mindestens 1 Mio. Franken verfügen.
+2 Auf Verlangen ist der entsprechende Nachweis zu erbringen.
 
-Betretverbot
+Praktische
+Hundeausbildung
 
-§ 9. Das Mitführen oder Laufenlassen von Hunden in Friedhöfen
-und Badeanstalten, auf Pausenplätzen von Schulhausanlagen und auf
-Spiel- oder Sportfeldern ist verboten.
-
-Anleinen
-
-§ 10. 1 In öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen und auf verkehrsreichen
-Strassen sind Hunde an der Leine zu führen, soweit nicht nach den
-eidgenössischen und kantonalen Bestimmungen ein Betretverbot besteht.
-2 Läufige, bissige und kranke Hunde sind stets anzuleinen. Bissige
-Hunde müssen überdies einen Maulkorb tragen.
-
-Beaufsichtigung
-
-§ 11. 1 In Wäldern und an Waldrändern sowie zur Nachtzeit im
-Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden.
-2 Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten.
-
-Streunende
-Hunde
-
-§ 12.8 Die Ortspolizei fängt streunende Hunde ein und meldet sie
-der Meldestelle für gefundene Tiere nach Art. 720 a Abs. 2 ZGB3.
+§ 7. 1 Wer einen Hund hält oder erwirbt, der einem grossen oder
+massigen Rassetyp angehört oder dessen Haltung eine Bewilligung
+voraussetzt, muss nachweisen, dass sie oder er eine anerkannte praktische Hundeausbildung absolviert hat.
+2 Der Regierungsrat
+a. bezeichnet die grossen oder massigen Rassetypen (Rassetypenliste I),
+b. regelt die Anerkennung von praktischen Hundeausbildungen,
+c. legt Art und Umfang der zu absolvierenden praktischen Hundeausbildung fest,
 
 2
 
-Gesetz über das Halten von Hunden
+Hundegesetz
 
 554.5
 
-III. Abgabe
-§ 13. 1 Für jeden im Kanton gehaltenen Hund im Alter von über Grundsatz
-sechs Monaten entrichtet der Halter in seiner Wohnsitzgemeinde eine
-von der Gemeinde festzusetzende Abgabe von Fr. 70 bis Fr. 150 je
-Kalenderjahr. Die Höhe der Abgabe wird von der Gemeindevorsteherschaft festgesetzt, sofern die Gemeinde keine andere Zuständigkeitsordnung trifft.6
-2 . . .5
-3 Erreicht ein Hund das Alter von sechs Monaten nach dem
-30. Juni oder wird er nach diesem Zeitpunkt in den Kanton eingeführt,
-so ermässigt sich die Abgabe auf die Hälfte.
-§ 14. 1 Die Veranlagung und der Bezug der Abgabe erfolgen Zuständigkeit
-und Bezug
-durch die Gemeinden.
-2 Die Abgabe ist jeweils für ein Kalenderjahr im voraus bis spätestens Ende März zu entrichten.
-3 . . .9
-§ 15. 1 Von der Abgabe befreit sind Halter von
-Befreiung
-1. Hunden, die noch nicht sechs Monate alt sind;
-2. Diensthunden, die von Polizeiorganen oder von Gefängnisangestellten für ihren Dienst verwendet werden;
-3. Militärhunden und Diensthunden des Grenzwachtkorps;
-4. ausgebildeten Schutz-, Sanitäts- und Lawinenhunden, soweit an ihrer
-Haltung ein öffentliches Interesse besteht;
-5. Blindenhunden;
-6. Hunden, für welche die Abgabe bereits in einer anderen Gemeinde
-des Kantons entrichtet wurde;
-7. Hunden, für welche die Abgabe bereits in einem anderen Kanton
-entrichtet wurde;
-8. Hunden, die sich weniger als drei Monate im Kanton aufhalten.
-2 Der Regierungsrat bezeichnet die näheren Voraussetzungen der
-Befreiung in einer Verordnung2.
-§ 16. 1 Geht ein Hund ein, ist für einen Ersatzhund bis zum Ersatzhunde,
-Ablauf des Abgabejahres keine Abgabe zu bezahlen. Vorbehalten Rückerstattung
-bleibt die Erhebung von Einschreibegebühren.8
-2 Wird kein Ersatzhund angeschafft, hat der Halter Anspruch auf
-Rückerstattung der halben Abgabe, sofern das verabgabte Tier vor
-dem 30. Juni eingegangen ist.
+d. legt fest, ab welchem Zeitpunkt die erforderliche praktische Hundeausbildung nachzuweisen ist,
+e. regelt das weitere Verfahren.
+§ 8. 1 Der Erwerb, die Zucht sowie der Zuzug von Hunden mit Hunderassen
+mit erhöhtem
+erhöhtem Gefährdungspotenzial ist verboten.
+Gefahren2 Der Regierungsrat bezeichnet die Rassetypen mit erhöhtem Gepotenzial
+fährdungspotenzial (Rassetypenliste II).
+3 Für Hunde der Rassetypenliste II, für die wegen auswärtigen
+Wohnsitzes der Halterin oder des Halters keine zürcherische Haltebewilligung erforderlich ist, gilt im öffentlich zugänglichen Raum ein
+Leinen- und Maulkorbzwang.
 
-1. 1. 07 - 55
+C. Hundehaltung
+§ 9. 1 Hunde sind so zu halten, zu führen und zu beaufsichtigen, Allgemeine
+Pflichten
+dass sie
+a. weder Mensch noch Tier gefährden, belästigen oder in der bestimmungsgemässen und sicheren Nutzung des frei zugänglichen Raumes beeinträchtigen,
+b. die Umwelt nicht gefährden.
+2 In Wäldern und an Waldrändern sowie bei Dunkelheit im Freien
+sind Hunde in Sichtweite auf kurzer Distanz zu halten.
+3 Es ist verboten, Hunde
+a. auf Menschen und Tiere zu hetzen,
+b. absichtlich zu reizen,
+c. im frei zugänglichen Raum unbeaufsichtigt laufen zu lassen.
+4 Von den Verboten gemäss Abs. 3 ausgenommen sind die rechtmässige Verteidigung, der pflichtgemässe Einsatz von Hunden im öffentlichen Dienst und die in anderen Erlassen vorgesehenen Fälle.
+5 Wer mit der Aufsicht über einen Hund betraut ist, greift mit allen
+zu Gebote stehenden Mitteln ein, wenn der Hund einen Menschen
+oder ein Tier angreift oder hetzt.
+§ 10. Es ist verboten, Hunde mitzuführen oder freizulassen:
+a. in Friedhöfen,
+b. in Badeanstalten,
+c. auf Pausenplätzen von Schulhausanlagen,
+
+1. 1. 10 - 67
+
+Zutrittsverbot
 
 3
 
 554.5
-Abgabeermässigung
 
-Gesetz über das Halten von Hunden
+Hundegesetz
 
-§ 17. 1 Inhaber eines Betriebes für Hundehandel oder gewerbsmässige Hundezucht entrichten eine Pauschalabgabe. Sie entspricht
-der Hälfte der auf den durchschnittlichen Bestand von abgabepflichtigen Tieren entfallenden vollen Abgaben.
-2 Der Gemeinderat kann die Abgabe bis auf die Hälfte ermässigen,
-wenn ein Hund zum Schutz eines einsam gelegenen Gebäudes oder
-Gehöftes gehalten wird.
-3 Der Gemeinderat kann in Härtefällen, auf begründetes Gesuch
-hin, die Abgabe ganz oder teilweise erlassen.
-§ 18.5
+d. auf Spiel- oder Sportfeldern,
+e. an Orten, die von den zuständigen Behörden entsprechend signalisiert wurden.
+Leinenpflicht
 
-Verteilung
+a.
+b.
+c.
+d.
 
-IV. Straf- und Vollziehungsbestimmungen
+a.
+b.
+c.
+d.
+
+§ 11. 1 Hunde sind anzuleinen:
+in öffentlich zugänglichen Gebäuden,
+an verkehrsreichen Strassen,
+in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen,
+an Orten, die von den zuständigen Behörden entsprechend signalisiert wurden.
+2 Hunde sind im öffentlich zugänglichen Raum anzuleinen, wenn
+sie läufig sind,
+sie bissig sind,
+sie eine ansteckende Krankheit haben,
+die zuständige Behörde es anordnet.
+
+Maulkorbpflicht
+
+§ 12. Hunde müssen einen Maulkorb tragen, wenn
+a. sie bissig sind,
+b. die zuständige Behörde es anordnet.
+
+Beseitigung
+von Hundekot
+
+§ 13. 1 Wer einen Hund ausführt, muss ihn so beaufsichtigen, dass
+Kulturland und Freizeitflächen nicht durch Kot verschmutzt werden.
+2 Kot ist in Siedlungs- und Landwirtschaftsgebieten sowie auf Strassen und Wegen korrekt zu beseitigen.
+
+Lärmbelästigung
+
+§ 14. Hunde sind so zu beaufsichtigen, dass Dritte nicht durch
+andauerndes Gebell oder Geheul belästigt werden.
+
+Streunende
+Hunde
+
+§ 15. Die Polizei fängt streunende Hunde ein und meldet sie der
+Meldestelle für gefundene Tiere nach Art. 720 a Abs. 2 ZGB6.
+
+D. Meldungen, Abklärungen und Massnahmen
+Meldungen bei
+Verletzungen
+und auffälligem
+Verhalten
+
+§ 16. 1 Die gemäss eidgenössischer Tierschutzverordnung7 bestehende Meldepflicht bei erheblichen Verletzungen und Anzeichen eines
+übermässigen Aggressionsverhaltens gilt über die dort genannten
+Personenkreise hinaus für Gemeinden, Strafuntersuchungsbehörden,
+Gerichte, Polizei und für Tierheime, die Verzichts- und Findelhunde
+weitervermitteln.
+2 Die zuständige Stelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
+4
+
+Hundegesetz
+
+554.5
+
+Abklärungen
+§ 17. 1 Bei Meldungen nimmt die Direktion Folgendes vor:
+a. die Überprüfung des Sachverhalts,
+b. die notwendigen Abklärungen über die Hundehalterin oder den
+Hundehalter,
+c. soweit notwendig eine Wesensbeurteilung des Hundes und die
+Überprüfung der Haltung.
+2 Die Hundehalterin oder der Hundehalter ist auskunftspflichtig,
+insbesondere über
+a. die Voraussetzungen für das Halten von Hunden gemäss §§ 6–8,
+b. die Herkunft des Hundes,
+c. die Haltung,
+d. die Erziehung und das Verhalten des Hundes.
+
+§ 18. 1 Die Direktion entscheidet im Hinblick auf die Sicherheit Massnahmen
+von Mensch und Tier über die erforderlichen Massnahmen. Sie kann
+insbesondere folgende Massnahmen anordnen:
+a. Unterbringung des Hundes in einer Institution zur Beobachtung
+und Abklärung seines Wesens,
+b. Verhaltenstherapie mit dem Hund,
+c. Kastration,
+d. Besuch von Kursen zur Hundeerziehung,
+e. Auflagen zur Haltung und zum Ausführen des Hundes,
+f. Leinenpflicht,
+g. Maulkorbpflicht,
+h. Verbot zur Ausbildung oder zum Einsatz als Schutzhund,
+i. Zuchtverbot,
+j. Entzug des Hundes zur Neuplatzierung oder Rückgabe an die
+Zuchtstätte,
+k. Beschränkung der Anzahl gehaltener Hunde,
+l. Hundehalteverbot,
+m. Einschläfern des Hundes.
+2 Die Hundehalterin oder der Hundehalter trägt die Kosten der
+angeordneten Massnahmen.
+§ 19. 1 Die Direktion schreitet unverzüglich ein, wenn feststeht, Sofortdass ein Hund unter den aktuellen Haltungsumständen ein erhebliches massnahmen
+Sicherheitsrisiko für Mensch und Tier darstellt.
+
+1. 1. 10 - 67
+
+5
+
+554.5
+
+Hundegesetz
+
+2 Sie kann einen Hund vorsorglich beschlagnahmen und geeignet
+unterbringen; wenn notwendig lässt sie den Hund einschläfern.
+3 Die Hundehalterin oder der Hundehalter trägt die Kosten für die
+Unterbringung. Die Direktion kann einen Kostenvorschuss verlangen.
+
+E. Registrierung
+Zentrale
+Registrierung
+
+§ 20. 1 Registrierungsstelle im Sinne der Tierseuchenverordnung
+für im Kanton Zürich gehaltene Hunde ist die Animal Identity Service
+AG, Bern (ANIS AG).
+2 Die Direktion hat kostenlosen Zugang zu den registrierten Daten
+über Hundehaltungen im Kanton Zürich. Sie kann diese mit weiteren
+Daten ergänzen, die sie für den Vollzug dieses Gesetzes benötigt.
+3 Die Gemeinden haben kostenlosen Zugang zu den registrierten
+Daten über Hundehaltungen in ihrer Gemeinde. Sie können diese mit
+weiteren Daten ergänzen, die sie für den Vollzug dieses Gesetzes
+benötigen.
+4 Die Gemeinden können mit der ANIS AG vereinbaren, dass
+diese Leistungen erbringt, die über Abs. 3 hinausgehen.
+
+Meldungen an
+die Gemeinde
+
+§ 21. 1 Hundehalterinnen und Hundehalter melden ihre Hunde,
+die älter als drei Monate sind, innert zehn Tagen bei der Wohnsitzgemeinde an und machen die erforderlichen Angaben.
+2 Innert der gleichen Frist meldet die Hundehalterin oder der
+Hundehalter der Gemeinde
+a. eine Namens- oder Adressänderung der Halterin oder des Halters,
+b. die Übernahme des Hundes durch eine andere Halterin oder durch
+einen anderen Halter,
+c. den Tod des Hundes.
+
+Besondere
+Datensammlungen
+
+§ 22. 1 Zur Erfüllung ihrer Aufgaben führt die Direktion Datensammlungen mit den erforderlichen Angaben über
+a. das Bewilligungsverfahren bei bewilligungspflichtigen Hunden,
+b. Meldungen, Abklärungen und Massnahmen gemäss §§ 17–19.
+2 Zur Erfüllung ihrer Aufgaben führen die Gemeinden eine Datensammlung über
+a. die Erfüllung der Haltervoraussetzungen,
+b. die gemäss § 2 Abs. 2 lit. f angeordneten Massnahmen,
+c. allfällige weitere, vom Regierungsrat gestützt auf die Tierseuchengesetzgebung festgelegte Daten.
+6
+
+Hundegesetz
+
+554.5
+
+3 Die mit dem Vollzug dieses Gesetzes betrauten kantonalen und
+kommunalen Stellen, die Strafuntersuchungsbehörden und die Gerichte geben einander die für den Vollzug dieses Gesetzes erforderlichen Daten bekannt.
+
+F. Abgabe
+§ 23. 1 Die Halterin oder der Halter zahlt in der Wohnsitz- Grundsatz
+gemeinde für jeden von ihr oder ihm im Kanton gehaltenen Hund eine
+Abgabe von Fr. 70 bis Fr. 200 je Kalenderjahr. Die Gemeinde legt die
+Höhe der Abgabe fest.
+2 Die Gemeinden leisten dem Kanton für die von ihm zu erfüllenden Aufgaben für jeden nicht von der Abgabe befreiten Hund einen
+Beitrag von höchstens Fr. 50 je Kalenderjahr. Der Regierungsrat legt
+die Beitragshöhe fest.
+3 Erreicht ein Hund das Alter von drei Monaten nach dem 30. Juni
+oder wird er nach diesem Zeitpunkt neu im Kanton gehalten, ermässigen sich die Abgabe und der Beitrag an den Kanton um die Hälfte.
+§ 24. 1 Für jeden nachgewiesenen freiwilligen Besuch einer aner- Ermässigung
+kannten Hundeerziehung kann die Gemeinde eine einmalige Ermässigung der Abgabe gewähren.
+2 Sie kann in Härtefällen, auf begründetes Gesuch hin, die Abgabe
+ganz oder teilweise erlassen.
+§ 25. Von der Abgabe befreit sind Halterinnen und Halter von: Befreiung
+a. Diensthunden, die von Polizeiorganen oder von Gefängnisangestellten für ihren Dienst verwendet werden,
+b. Militärhunden und Diensthunden des Grenzwachtkorps, die für
+seinen Dienst verwendet werden,
+c. ausgebildeten Schweiss-, Sanitäts-, Lawinen- und Katastrophenhunden, soweit an ihrer Haltung ein öffentliches Interesse besteht,
+d. Begleit- und Hilfshunden für motorisch Behinderte sowie von
+Therapiehunden, wenn der Nachweis über eine angemessene Ausbildung und den regelmässigen Einsatz erbracht wird,
+e. Blindenführhunden, die aus einer von der Eidgenössischen Invalidenversicherung anerkannten Blindenführhundeschule stammen,
+f. Hunden, für welche die Abgabe bereits in einer anderen Gemeinde
+des Kantons bezahlt wurde,
+
+1. 1. 10 - 67
+
+7
+
+554.5
+
+Hundegesetz
+
+g. Hunden, für welche die Abgabe bereits in einem anderen Kanton
+bezahlt wurde,
+h. Hunden, die sich weniger als drei Monate im Kanton aufhalten.
+Ersatzhunde,
+Rückerstattung
+
+§ 26. 1 Geht ein Hund ein, ist für einen Ersatzhund bis zum Ablauf des Abgabejahres keine Abgabe zu bezahlen. Vorbehalten bleibt
+die Erhebung von Einschreibegebühren.
+2 Wird kein Ersatzhund angeschafft, hat die Halterin oder der
+Halter Anspruch auf Rückerstattung der halben Abgabe, sofern der
+Hund vor dem 30. Juni eingegangen ist.
+
+G. Straf- und Schlussbestimmungen
 Strafen
 
-§ 19. 1 Übertretungen der Vorschriften dieses Gesetzes und der
-Vollziehungsverordnung2 werden mit Busse bestraft.7
-2 In leichten Fällen kann ein Verweis erteilt werden.
+§ 27. 1 Übertretungen der Vorschriften dieses Gesetzes und der
+Vollziehungsverordnung werden mit Busse bestraft. In leichten Fällen
+kann ein Verweis erteilt werden.
+2 Ausserhalb der Städte Zürich und Winterthur sind die Statthalterämter zuständig für die Ahndung von Übertretungen, die nicht in der
+Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
+vorgesehen sind.
 
-Vollzug
+Aufhebung bisherigen Rechts
 
-§ 20. Der Regierungsrat erlässt eine Vollziehungsverordnung2.
+§ 28. Das Gesetz über das Halten von Hunden vom 14. März 1971
+wird aufgehoben.
 
-Inkrafttreten,
-Aufhebung
-bisherigen
-Rechts
+Übergangsbestimmungen
+a. Praktische
+Hundeausbildung
 
-§ 21. 1 Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses
-über die Erwahrung auf den 1. Januar 1972 in Kraft.
-2 Auf den gleichen Zeitpunkt werden das Gesetz über das Halten
-von Hunden vom 24. September 1922 und die zugehörigen Ausführungserlasse aufgehoben.
+§ 29. § 7 findet Anwendung, wenn der Hund nach Inkrafttreten
+des Gesetzes geboren ist.
+
+b. Haltebewilligung
+
+§ 30. 1 Wer einen Hund der Rassetypenliste II hält, muss innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes bei der
+Direktion ein Gesuch um Erteilung einer Haltebewilligung einreichen.
+Die Haltebewilligung kann mit Auflagen erteilt werden, wenn die
+gesuchstellende Person die persönlichen Voraussetzungen nur teilweise erfüllt.
+2 Die Direktion erteilt die Bewilligung, wenn die gesuchstellende
+Person
+a. mindestens 18 Jahre alt ist und einen festen Wohnsitz hat,
+b. den Nachweis über genügend kynologische Fachkenntnisse erbringt,
+c. belegt, dass sie nicht wegen Gewaltdelikten oder Betäubungsmitteldelikten vorbestraft ist,
+d. den Nachweis der Haftpflichtversicherung erbringt.
+8
+
+Hundegesetz
+
+554.5
+
+3 Die Bewilligung wird nur erteilt, wenn Art und Umstände, wie
+der Hund gehalten werden wird, dies rechtfertigen.
+4 Die Direktion entzieht die Bewilligung, wenn
+a. die Voraussetzungen nicht mehr erfüllt sind oder
+b. der Hund Verhaltensauffälligkeiten zeigt.
+5 Halterinnen und Halter, die gestützt auf bisheriges Recht über
+eine Bewilligung für die Befreiung ihres Hundes vom Leinen- oder
+Maulkorbzwang verfügen, haben Anspruch auf eine Haltebewilligung,
+wenn die Voraussetzungen zum Zeitpunkt des Inkrafttretens dieses
+Gesetzes noch erfüllt sind.
+6 Halterinnen und Halter, die gestützt auf bisheriges Recht über
+keine Bewilligung für die Befreiung ihres Hundes vom Leinen- oder
+Maulkorbzwang verfügen, unterstehen bis zur Erteilung der Haltebewilligung den Bestimmungen des bisherigen Rechts.
+
 1
 
-OS 44, 85 und GS IV, 183.
-LS 554.51.
-3 SR 210.
-4 SR 916.401.
-5 Aufgehoben durch G über Verwaltungsvereinfachungen zwischen Staat und
-Gemeinden vom 16. März 1986 (OS 49, 600). In Kraft seit 1. Januar 1987 (OS 49,
-685).
-6 Fassung gemäss G über Verwaltungsvereinfachungen zwischen Staat und
-Gemeinden vom 16. März 1986 (OS 49, 600). In Kraft seit 1. Januar 1987 (OS 49,
-685).
-7 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
-des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
-(OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-8 Fassung gemäss G vom 23. Oktober 2006 (OS 62, 19; ABl 2006, 307). In Kraft
-seit 1. Januar 2007.
-9 Aufgehoben durch G vom 23. Oktober 2006 (OS 62, 19; ABl 2006, 307). In
-Kraft seit 1. Januar 2007.
+OS 64, 665.
+Inkrafttreten: 1. Januar 2010.
+3 ABl 2007, 732.
+4 ABl 2007, 2177.
+5 LS 916.22.
+6 SR 210.
+7 SR 455.1.
 2
 
-4
+1. 1. 10 - 67
+
+9
