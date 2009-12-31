@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.17"
 title: "VEREINBARUNG zwischen dem Kanton Obwalden einerseits und dem Inselspital Bern anderseits über die Hospitalisation von KVG-Patienten mit Wohnsitz im Kanton Obwalden mit medizinisch begründeter Indikation (gemäss Artikel 41 Absatz 3 des Krankenversicherungsgesetzes KVG)."
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65297/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/65300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12634"
 format: "pdf"
 ---
@@ -182,7 +182,7 @@ Klassifikation und Vergütung
 Umfang Pauschale
 1
 
-Die APDRG Pauschale umfasst die gesamte Behandlung und Pflege eines Patienten die im
+Die APDRG-Pauschale umfasst die gesamte Behandlung und Pflege eines Patienten, die im
 Spital selbst oder von Dritten in seinem Auftrag geleistet wird.
 
 2
@@ -202,55 +202,46 @@ Der für die Rechnungsstellung massgebliche Wert ist die Baserate. Der verrechen
 Kostenanteil eines Patienten (APDRG-Pauschale) ergibt sich aus Baserate x Kostengewicht
 APDRG des Falles.
 
-Baserates und fachbereichsspezifische Fallpauschale (Neurorehabilitation) Insel
+Baserate und fachbereichsspezifische Fallpauschale
 3.1 Baserates
-Baserate Insel (Art. 41 Abs. 3 KVG)
+Baserate Inselspital (Art. 41 Abs. 3 KVG)
 pro Kostengewicht 1.0 der CW-Version 6.0,
 Grouper 1.9, CHOP-Version 11
-CHF 6'823.-3.2 Akute Neurorehabilitation (NREH) Insel
+CHF 6'947.-3.2 Abteilung für kognitive und restorative Neurologie (vormals Neurorehabilitation)
 1
 
 1
 
-Eintritte in die NREH können nur aus vorgelagerten Behandlungen anderer Kliniken der Insel
-erfolgen. Die Behandlungs-Programme der Neurorehabilitation umfassen fixe Therapiezyklen
-(Tage), weshalb nur Kostengutsprachen im Umfang des Gesuchs möglich sind.
-Weiterführende externe Rehabilitationsaufenthalte fallen nicht unter die vorliegende
-Pauschale.
+Eintritte in die Abteilung für kognitive und restorative Neurologie können nur aus vorgelagerten
+Behandlungen anderer Kliniken des Inselspitals erfolgen. Die Behandlungs-Programme
+umfassen fixe Therapiezyklen (Tage), weshalb nur Kostengutsprachen im Umfang des
+Gesuchs möglich sind. Weiterführende externe Rehabilitationsaufenthalte fallen nicht unter die
+vorliegende Pauschale.
 
-Erneuerter Anhang 1 vom 9. Oktober 2008 gemäss Nachtrag vom 4. November 2008 zum RRB vom 4. Januar 2005
+Erneuerter Anhang 1 vom 21. Oktober 2009 gemäss Nachtrag vom 10. November 2009 zum RRB vom 4. Januar 2005
 (GDB 832.172)
 1
 
 2
 
-Rehospitalisationen in die Neurorehabilitation
-Spitalentlassung gelten nicht als neuer Fall.
+Rehospitalisationen in die Abteilung für kognitive und restorative Neurologie innerhalb von
+7 Tagen nach einer Spitalentlassung gelten nicht als neuer Fall.
 
 3
 
-Die Neurorehabilitation wird durch folgende Fallbereichspauschale abgegolten:
-
-innerhalb
-
-von
-
-7
-
-Tagen
-
-nach
-
-einer
-
+Die Abteilung für kognitive und restorative Neurologie wird durch folgende Fallbereichspauschale abgegolten:
 Fachbereichsspezifische Fallpauschale
 (Art. 41 Abs. 3 KVG)
-CHF 47'450.-Die Tarife für 2009 (gültig ab 1.1.2009) wurden auf dem geprüften Rechnungsabschluss
-(Kostenrechnung 2007) berechnet und ausgehandelt und bilden grundsätzlich das Verhandlungsergebnis ab.
+CHF 47'450.--
+
+4
 
 4.
 
-Regeln zur Kostenverrechnung nach APDRG1)
+Die Tarife für 2010 (gültig ab 1. Januar 2010) wurden auf dem geprüften Rechnungsabschluss
+(Kostenrechnung 2008) berechnet und ausgehandelt und bilden grundsätzlich das Verhandlungsergebnis ab.
+
+Regeln zur Kostenverrechnung nach APDRG 1)
 Definitionen:
 CL
 CMI
@@ -284,14 +275,14 @@ obere Grenze in Tagen 2
 
 Definition Aufenthaltsdauer (LOS) nach APDRG in Tagen:
 Austrittstag minus Eintrittstag plus 1 abzüglich ganze (24h) bezogene Absenztage
-Regel 1: “INLIER“
+Regel 1: “ INLIER“
 Formel für Fälle mit Aufenthaltsdauer innerhalb der Grenzen LTP und HTP1
 (LTP ≤ LOS ≥ HTP1):
 CW * Baserate = Fakturierter Betrag
-Regel 2: “LOW OUTLIER”
+Regel 2: “ LOW OUTLIER”
 Formel für Fälle mit Aufenthaltsdauer unterhalb der Grenze LTP (LOS < LTP):
 (CW / ALOS) * LOS * 2 * Baserate = Fakturierter Betrag
-Regeln 3 und 4: “HIGH OUTLIER“
+Regeln 3 und 4: “ HIGH OUTLIER“
 Formel für Fälle mit einer Dauer über der oberen Grenze:
 - Fall high outlier 1
 Dauer länger als HTP1 aber kürzer oder gleich HTP2 (HTP1 < LOS = HTP2)
@@ -304,9 +295,9 @@ Dauer länger als HTP2 (LOS > HTP2)
 
 1)
 
-Gemäss Regeln TAR APDRG 2007 und Fakturierungsregeln Version 2007
+Gemäss Regeln TAR APDRG 2010 und Fakturierungsregeln Version 2010
 
-Anhang 1 2009
+Anhang 1 2010
 
 2
 
@@ -318,9 +309,7 @@ Anhang 1 2009
 
 8.
 
-9.
-
-Umfang der APDRG- und Neurorehabilitations-Pauschalen
+Umfang der APDRG- und der Neurorehabilitations-Pauschalen
 1
 
 In den Pauschalen sind alle Leistungen während des Spitalaufenthaltes abgegolten, welche
@@ -334,9 +323,9 @@ auch Art. 26 KLV).
 3
 
 Für Transplantationen, für die der Schweizerische Verband für Gemeinschaftsaufgaben der
-Krankenversicherer (SVK) mit der Insel besondere Fallpreispauschalen vereinbart hat, dürfen
-nur diese verrechnet werden. Die APDRG Nummern 103, 302, 480, 795, 804, 805, 904, 905
-und 906 sind daher nicht fakturierbar.
+Krankenversicherer (SVK) mit dem Inselspital besondere Fallpreispauschalen vereinbart hat,
+dürfen nur diese verrechnet werden. Die APDRG Nummern 103, 302, 480, 795, 804, 805, 904,
+905 und 906 sind daher nicht fakturierbar.
 
 Rehospitalisationen nach TAR APDRG
 1
@@ -369,17 +358,17 @@ vom auftraggebenden Spital zu tragen.
 
 3
 
-Der zuständige Arzt der Insel entscheidet über den Zeitpunkt der Entlassung der behandelten
-Person und gegebenenfalls über den Zeitpunkt ihrer Rückführung in ein Spital ihres
-Wohnkantons. Er beachtet dabei soweit wie möglich allfällige Bedingungen und Vorbehalte der
-ärztlichen Dienststelle des Wohnkantons der behandelten Person, welche die
+Der zuständige Arzt des Inselspitals entscheidet über den Zeitpunkt der Entlassung der
+behandelten Person und gegebenenfalls über den Zeitpunkt ihrer Rückführung in ein Spital
+ihres Wohnkantons. Er beachtet dabei soweit wie möglich allfällige Bedingungen und
+Vorbehalte der ärztlichen Dienststelle des Wohnkantons der behandelten Person, welche die
 Kostengutsprache erteilt hat.
 
 4
 
 Im Falle der Rückführung in ein Spital des Wohnkantons gehen die Transportkosten auf
 Rechnung des empfangenden Spitals. Ein solcher Transport muss von diesem bestellt und
-organisiert werden, es sei denn, es beauftrage damit ausdrücklich die Insel.
+organisiert werden, es sei denn, es beauftrage damit ausdrücklich das Inselspital.
 
 Codiergrundlagen
 1
@@ -392,12 +381,13 @@ APDRG CW-Version 6.0/Gruoper 1.9/CHOP-Version 11.
 Im gegenseitigen Einvernehmen können aus triftigen Gründen Änderungen der CW-Version
 (inkl. Anpassung von CHOP-Version und Grouper) vorgenommen werden.
 
-Bericht über die Codierrevision und Weiterentwicklung der Codierpraxis
-
-Anhang 1 2009
+Anhang 1 2010
 
 3
 
+9.
+
+Bericht über die Codierrevision und Weiterentwicklung der Codierpraxis
 1
 
 Der jährliche Revisionsbericht im Zusammenhang mit der Verwendung des Patientenklassifikationssystems (APDRG) und die Stellungnahme des Inselspitals werden den
@@ -405,10 +395,10 @@ Kantonen zu ihrer Information zugestellt. Weitergehende Reports sind nicht Gegen
 dieser Vereinbarung.
 
 10. Inkraftsetzung
-Dieser Anhang tritt per 01.01.2009 in Kraft und gilt für die Rechnungsstellung der Austritte ab
-01.01.2009 mit Gültigkeit bis 31.12.2009.
+Dieser Anhang tritt per 01. Januar 2010 in Kraft und gilt für die Rechnungsstellung der Austritte
+ab 01. Januar 2010 mit Gültigkeit bis 31. Dezember 2010.
 
-Anhang 1 2009
+Anhang 1 2010
 
 4
 
