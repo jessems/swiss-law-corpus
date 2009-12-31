@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130239/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -34,7 +34,9 @@ romande et la Suisse alémanique.
 Art. 3
 Territoire cantonal
 1 Le canton de Berne comprend le territoire qui lui est garanti par la Confédération.
-2 Il est divisé en districts et en communes.
+2 Il est divisé en régions administratives, en arrondissements administratifs, en districts et en communes.
+
+[Teneur du 24. 9. 2006]
 3 Des organisations régionales peuvent être créées pour accomplir des tâches particulières.
 
 Art. 4
@@ -44,35 +46,48 @@ Minorités
 
 Art. 5
 Jura bernois
-1 Un statut particulier est reconnu au Jura bernois, composé des districts de Courtelary, Moutier et La
+1 Un statut particulier est reconnu au Jura bernois que constitue la région administrative du Jura bernois.
 
-Neuveville. Ce statut doit lui permettre de préserver son identité, de conserver sa particularité linguistique
-et culturelle et de participer activement à la vie politique cantonale.
+Ce statut doit lui permettre de préserver son identité, de conserver sa particularité linguistique et culturelle
+et de participer activement à la vie politique cantonale. [Teneur du 24. 9. 2006]
 2 Le canton prend des mesures pour renforcer les liens entre le Jura bernois et le reste du canton.
 
 Art. 6
 Langues
 1 Le français et l'allemand sont les langues nationales et officielles du canton de Berne.
-2 Les langues officielles sont
+2 Les langues officielles sont [Teneur du 24. 9. 2006]
 
 a
 
-le français dans le Jura bernois,
+le français dans la région administrative du Jura bernois,
 
 b
 
-le français et l'allemand dans le district de Bienne,
+le français et l’allemand dans la région administrative du Seeland ainsi que dans
+l’arrondissement administratif de Biel/Bienne,
 
 c
 
-l'allemand dans les autres districts.
+l’allemand dans les autres régions administratives ainsi que dans l’arrondissement administratif
+du Seeland.
 
-3 Le canton et les communes peuvent tenir compte de situations particulières résultant du caractère
+3 Les langues officielles des communes des arrondissements administratifs de la région administrative du
 
-bilingue du canton.
-4 Toute personne peut s'adresser dans la langue officielle de son choix aux autorités compétentes pour
+Seeland sont [Teneur du 24. 9. 2006]
+a
 
-l'ensemble du canton.
+le français et l’allemand dans les communes de Biel/Bienne et d’Evilard,
+
+b
+
+l’allemand dans les autres communes.
+
+4 Le canton et les communes peuvent tenir compte de situations particulières résultant du caractère
+
+bilingue du canton. [Anciens alinéas 3 et 4]
+5 Toute personne peut s'adresser dans la langue officielle de son choix aux autorités compétentes pour
+
+l'ensemble du canton. [Anciens alinéas 3 et 4]
 Art. 7
 Droit de cité
 1 La législation règle l'acquisition et la perte du droit de cité cantonal et du droit de cité communal dans les
@@ -113,6 +128,7 @@ Protection contre l'arbitraire, protection de la bonne foi
 
 Art. 12
 Droits de la personnalité
+
 1 Est garantie la liberté personnelle, en particulier le droit à l'intégrité physique et psychique ainsi que la
 
 liberté de mouvement.
@@ -123,7 +139,6 @@ relations qu'elle établit au moyen des télécommunications.
 Art. 13
 Mariage et autres formes de vie en commun
 1 Le droit au mariage et à la vie familiale est protégé.
-
 2 La liberté de choisir une autre forme de vie en commun est garantie.
 
 Art. 14
@@ -180,7 +195,6 @@ Liberté de l'enseignement, liberté de la science
 2 Les personnes qui exercent une activité scientifique, qui font de la recherche ou qui enseignent,
 
 assument leur responsabilité envers l'intégrité de la vie de l'homme, des animaux, des plantes et de leurs
-
 bases vitales.
 Art. 22
 Liberté de l'art
@@ -234,6 +248,7 @@ Protection juridique
 1 Toute personne a un droit intangible à ce que sa cause soit entendue par des juges indépendants,
 
 impartiaux et établis par la loi.
+
 2 Les parties ont dans toute procédure le droit d'être entendues, de consulter le dossier de leur cause et
 
 d'obtenir dans un délai raisonnable une décision motivée avec indication des voies de recours.
@@ -246,7 +261,6 @@ force de chose jugée. En cas de doute, la décision sera favorable à la person
 punissable au moment où elle a été commise.
 Art. 27
 Champ d'application des droits fondamentaux
-
 1 Les droits fondamentaux doivent être réalisés dans l'ensemble de l'ordre juridique.
 2 Quiconque assume une tâche publique doit respecter les droits fondamentaux et contribuer à leur
 
@@ -324,7 +338,6 @@ de l'initiative et de la responsabilité privées.
 3.1 Protection de l'environnement, du paysage et du patrimoine
 Art. 31
 Protection de l'environnement
-
 1 L'environnement naturel sera préservé et assaini pour les générations présentes et à venir. Les activités
 
 étatiques et privées lui nuiront le moins possible.
@@ -387,7 +400,6 @@ usées sans nuire à l'environnement.
 
 éliminent les déchets non recyclables sans nuire à l'environnement.
 3.4 Sécurité et ordre public
-
 Art. 37
 Le canton et les communes veillent à la sécurité et à l'ordre public.
 3.5 Sécurité sociale
@@ -434,6 +446,7 @@ efficaces en matière de prévention de la toxicomanie.
 5 Il exerce la surveillance sur les institutions publiques et privées, les professions sanitaires et le secteur
 
 pharmaceutique.
+
 3.7 Formation et recherche
 Art. 42
 Principes
@@ -444,7 +457,6 @@ créatrices, affectives et sociales ainsi que le sens de la responsabilité à l
 
 Art. 43
 Ecoles
-
 1 Le canton et les communes entretiennent des jardins d'enfants et des écoles. L'enseignement respecte
 
 la neutralité confessionnelle et politique.
@@ -490,6 +502,7 @@ Art. 49
 Loisirs, sport et délassement
 Le canton et les communes soutiennent l'organisation judicieuse des loisirs et les mesures en faveur du
 sport et du délassement.
+
 3.10 Economie
 Art. 50
 Généralités
@@ -500,7 +513,6 @@ point de vue structurel et régional.
 
 ramifié de commerces de détail.
 Art. 51
-
 Agriculture et sylviculture
 1 Le canton prend des mesures en faveur d'une agriculture et d'une sylviculture performantes et
 
@@ -556,6 +568,7 @@ ont le droit de vote en matière cantonale.
 cause d'interdiction ou d'incapacité de discernement.
 4.2 Elections
 Art. 56
+
 Elections
 1 Le peuple élit
 
@@ -578,7 +591,6 @@ les membres bernois du Conseil des Etats.
 2 Les membres bernois du Conseil des Etats sont élus en même temps que ceux du Conseil national et
 
 pour la même période. L'élection a lieu selon le mode majoritaire.
-
 Art. 57
 Renouvellement général anticipé
 1 30 000 citoyens et citoyennes peuvent demander en tout temps le renouvellement général du Grand
@@ -741,7 +753,6 @@ Partis politiques
 
 5. Autorités cantonales
 5.1 Principes
-
 Art. 66
 Séparation des pouvoirs
 1 Les autorités sont organisées selon le principe de la séparation des pouvoirs. Aucune autorité n'a le
@@ -775,7 +786,8 @@ les membres des autorités judiciaires cantonales,
 
 c
 
-le personnel de l'administration centrale et de l'administration de district,
+le personnel de l’administration centrale et de l’administration décentralisée du canton, [Teneur
+du 24. 9. 2006]
 
 d
 
@@ -801,6 +813,7 @@ déléguer les compétences des Directions sans y être habilité par la loi.
 4 Les normes fondamentales et importantes du droit cantonal sont édictées dans la forme de la loi. Il s'agit
 
 en particulier des normes pour lesquelles la Constitution exige expressément la forme de la loi ainsi que
+
 des normes
 a
 
@@ -825,7 +838,6 @@ qui chargent le canton d'une nouvelle tâche durable.
 
 Art. 70
 Information
-
 Les autorités sont tenues de donner au public une information suffisante sur leurs activités.
 Art. 71
 Responsabilité
@@ -852,8 +864,7 @@ mandats sont garantis au cercle électoral du Jura bernois. Une représentation 
 à la minorité de langue française du cercle électoral de Bienne-Seeland. [Teneur du 22. 9. 2002]
 4 Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles
 
-électoraux. Dans les cercles électoraux regroupant plusieurs districts, un siège au moins est attribué à
-chaque district. [Teneur du 22. 9. 2002]
+électoraux. [Teneur du 30. 11. 2008]
 Art. 74
 Compétences législatives
 1 Le Grand Conseil édicte les lois et les décrets. La loi désigne les dispositions qui seront précisées par
@@ -874,6 +885,7 @@ Planification
 Le Grand Conseil traite le programme gouvernemental de législature, le plan intégré «missionfinancement» [Teneur du 24. 2. 2008] et d'autres plans fondamentaux concernant des domaines
 particuliers.
 Art. 76
+
 Compétences financières
 Le Grand Conseil arrête
 a
@@ -897,7 +909,6 @@ e
 les dépenses qui ne sont pas de la compétence du Conseil-exécutif.
 
 Art. 77
-
 Compétences électorales
 1 Le Grand Conseil élit
 
@@ -977,6 +988,7 @@ domaine ressortissant exclusivement au Conseil-exécutif ont valeur de directive
 
 Art. 81
 Commissions et groupes
+
 1 Le Grand Conseil peut constituer des commissions afin de préparer ses délibérations.
 2 Il peut leur déléguer la compétence de prendre certaines décisions qui lui incombent. Il conserve
 
@@ -1038,6 +1050,7 @@ Planification et coordination
 Le Conseil-exécutif fixe les buts de l'activité étatique sous réserve des compétences du Grand Conseil. Il
 planifie et coordonne les activités du canton.
 Art. 87
+
 Direction de l'administration
 1 Le Conseil-exécutif dirige l'administration. Il partage les Directions entre ses membres. Chaque membre
 
@@ -1052,7 +1065,6 @@ compétence à un autre organe.
 4 Il rend compte de l'activité de l'administration au Grand Conseil chaque année ou aussi souvent que
 
 celui-ci le lui demande.
-
 Art. 88
 Compétences législatives
 1 Le Conseil-exécutif dirige en règle générale la procédure législative préliminaire.
@@ -1128,6 +1140,7 @@ h
 remplit les autres tâches qui lui incombent en vertu de la Constitution ou de la législation.
 
 Art. 91
+
 Situations extraordinaires
 Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de parer à des troubles actuels ou
 imminents menaçant la sécurité et l'ordre public ainsi qu'à des situations de crise sociale. Les
@@ -1137,40 +1150,22 @@ Conseil; elles sont caduques au plus tard un an après leur entrée en vigueur.
 Art. 92
 Administration centrale
 1 L'administration centrale du canton est divisée en Directions.
-
 2 La Chancellerie d'Etat sert d'état-major au Grand Conseil et au Conseil-exécutif et assure les rapports
 
 entre ces deux autorités.
 3 Une proportion équitable du personnel doit être de langue française.
 
-Art. 93
+Art. 93 [Teneur du 24. 9. 2006]
 Administration de district
-1 Les districts sont des arrondissements administratifs du canton. Ils sont désignés par la loi.
-2 Dans chaque district, le corps électoral élit un préfet ou une préfète. La loi peut prévoir une organisation
+1 Les régions administratives et les arrondissements administratifs sont les unités administratives
 
-spéciale pour les grands districts.
-3 Les préfets et préfètes accomplissent en particulier les tâches suivantes dans leur district:
+décentralisées ordinaires du canton. Ils sont désignés par la loi.
+2 Le corps électoral élit un préfet ou une préfète dans chaque arrondissement administratif.
+3 La loi fixe les tâches des préfets et des préfètes.
+4 La loi détermine quelles sont les autres autorités régionales ou d’arrondissement élues par le corps
 
-a
-
-ils représentent le Conseil-exécutif;
-
-b
-
-ils veillent à la bonne marche des affaires dans l'administration de district et exercent la
-surveillance sur les communes;
-
-c
-
-ils octroient les autorisations et sont autorités d'approbation, de justice administrative ou
-d'exécution dans les cas prévus par la législation;
-
-d
-
-ils sont autorités de police et accomplissent, dans les situations extraordinaires, des tâches de
-direction des opérations et de coordination.
-
-4 La loi détermine quelles sont les autres autorités de district élues par le corps électoral.
+électoral.
+5 La loi désigne les limites des districts.
 
 Art. 94
 Exécution régionale de tâches cantonales
@@ -1219,10 +1214,10 @@ Art. 96
 Service de médiation
 La loi peut créer un service cantonal de médiation.
 5.5 Tribunaux
+
 Art. 97
 Généralités
 1 L'indépendance des tribunaux est garantie.
-
 2 Les débats devant les tribunaux sont publics. Les jugements des tribunaux sont motivés par écrit. La loi
 
 règle les exceptions.
@@ -1296,13 +1291,13 @@ Art. 101a [Introduit le 3. 3. 2002; la garantie fédérale a été accordée à 
 
 Frein à l’endettement appliqué au compte de fonctionnement [Teneur du 24. 2. 2008]
 1 Le budget ne peut présenter d'excédent de charges.
+
 2 L'excédent de charges du rapport de gestion [Teneur du 24. 2. 2008] est reporté au budget du deuxième
 
 exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.
 3 Lors de l'adoption du budget, le Grand Conseil peut déroger à l'alinéa 1, si trois cinquièmes au moins de
 
 ses membres le décident. Lors de l'approbation du rapport de gestion [Teneur du 24. 2. 2008] , l'alinéa 2
-
 n'est pas applicable au montant de l'excédent de charges fixé dans le budget. Le découvert doit être
 amorti dans les quatre ans.
 4 Lors de l'approbation du rapport de gestion [Teneur du 24. 2. 2008] , le Grand Conseil peut déroger à
@@ -1380,7 +1375,6 @@ compte de la capacité économique des contribuables.
 
 économiquement faibles, à maintenir la volonté du particulier d'exercer une activité lucrative et à
 encourager la prévoyance individuelle.
-
 3 Les impôts des personnes morales sont calculés de manière à préserver leur compétitivité et en prenant
 
 en considération les prestations sociales qu'elles versent et les efforts qu'elles entreprennent pour garantir
@@ -1443,12 +1437,12 @@ fédéral.
 2 Le droit cantonal accorde aux communes la plus grande liberté de décision possible.
 
 Art. 110
+
 Coopération intercommunale
 1 Le canton encourage la coopération intercommunale.
 2 Les communes peuvent participer à des syndicats de communes ou à d'autres organisations afin
 
 d'assumer ensemble certaines tâches. La loi peut les y obliger.
-
 3 La loi détermine le contenu nécessaire des statuts des organisations intercommunales.
 4 Les droits de participation du corps électoral et des autorités des communes qui sont membres d'une
 
@@ -1502,11 +1496,11 @@ Elections
 1 Le corps électoral élit le conseil communal ainsi que le parlement communal si le règlement
 
 d'organisation en institue un.
+
 2 Les minorités seront prises en considération lors de la constitution des autorités.
 
 Art. 116
 Votations
-
 1 Le règlement d'organisation est obligatoirement soumis au vote populaire. La loi détermine les objets qui
 
 sont nécessairement réglés dans le règlement d'organisation.
@@ -1560,11 +1554,11 @@ Eglises nationales reconnues par le canton.
 Art. 122
 Autonomie, droit de proposition
 1 Les Eglises nationales règlent librement leurs affaires intérieures dans les limites du droit cantonal.
+
 2 Elles règlent le droit de vote de leurs membres en matière ecclésiale et paroissiale.
 3 Elles ont un droit de préavis et de proposition dans les affaires cantonales et intercantonales qui les
 
 concernent.
-
 Art. 123
 Organisation, finances
 1 Les Eglises nationales désignent démocratiquement leurs autorités.
@@ -1615,13 +1609,13 @@ révision sera préparée par une assemblée constituante ou par le Grand Consei
 élue sans délai. Les dispositions sur l'élection des membres du Grand Conseil sont applicables, à
 l'exception de celles sur les incompatibilités et la durée de fonction. L'assemblée constituante adopte son
 propre règlement.
+
 3 Au lieu d'un projet alternatif au sens de l'article 63, le projet de constitution peut comporter des variantes
 
 sur lesquelles le corps électoral se prononcera séparément, soit préalablement, soit simultanément.
 4 Si le corps électoral rejette le projet, l'organe chargé de la révision totale élabore un second projet. Si
 
 celui-ci est également rejeté par le corps électoral, l'arrêté ordonnant la révision est caduc.
-
 10. Dispositions transitoires et finales
 Art. 130
 Entrée en vigueur
@@ -1678,12 +1672,12 @@ vote populaire sur des projets adoptés avant cette date.
 
 l'adoption de la présente Constitution sera transformée par le Grand Conseil en projet de révision de cette
 dernière.
+
 Art. 135
 District de Laufon
 1 Les articles 105 à 108 de l'ancienne Constitution s'appliquent à la séparation du district de Laufon du
 
 canton de Berne.
-
 2 Cette disposition entre en vigueur aussitôt que la séparation aura été approuvée par la Confédération
 
 lors d'un vote populaire.
@@ -1708,6 +1702,8 @@ La limitation de la durée de validité de l'article 101b est abrogée. [Teneur 
 ROB 04–9; en vigueur dès le 1. 1. 2006 (art. 72 et 73) et le 1. 6. 2006 (art. 61 et 62)
 25.9.2005 Const
 ROB 05–115; en vigueur dès le 1. 6. 2006
+24.9.2006 Const
+ROB 09–83; en vigueur dès le 1. 1. 2010
 17.6.2007 Const
 ROB 07–102; en vigueur dès le 1. 1. 2008
 Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 12 juin 2008 (FF
@@ -1719,3 +1715,7 @@ pour le budget 2009 et le plan intégré «mission-financement» 2010–2012 ain
 2009.
 Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 1er décembre
 2008 (Conseil des Etats) et le 18 décembre 2008 (Conseil national).(ROB 09–14)
+30.11.2008 Const
+ROB 09–84; en vigueur dès le 1. 1. 2010
+Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 23 novembre
+2009 (Conseil des Etats) et le 10 décembre 2009 (Conseil national). (ROB 10–14)
