@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.11.3"
 title: "ARRÊTÉ concernant les fréquences et le tarif des frais du ramonage obligatoire"
 lang: "fr"
-version: "2006-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/116f8fc7-1ea6-4422-9314-a520299ba3b4/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/94c86b81-2e6b-4b95-8c92-ef5cb3045699/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18863"
 format: "portal-html"
 ---
@@ -37,64 +37,60 @@ arrête
 
 <sup>3</sup> En règle générale, le ramonage obligatoire aura lieu selon les fréquences suivantes :
 
-| 1. | Installations servant au chauffage de locaux, à la préparation d'eau chaude et à la cuisson (sans cuisinières à gaz) |  |  |
-|---|---|---|---|
-| 1.1. | Installations à combustibles solides |  |  |
-| 1.1.1. | à tirage naturel | 2 fois par an |  |
-| 1.1.2. | avec régulation des gaz de combustion | 2 fois par an |  |
-| 1.1.3. | Installation d'appoint, cheminée de salon, fourneaux-cheminée, etc. | 1 fois par an |  |
-| 1.2. | Installations à combustibles liquides avec brûleur |  |  |
-| 1.2.1. | à évaporation d'huile (fourneau à mazout) | 1 fois par an |  |
-| 1.2.2. | à air pulsé d'une puissance inférieure ou égale à 70 KW | 1 fois par an |  |
-| 1.2.3. | à air pulsé d'une puissance supérieure à 70 KW | 2 fois par an |  |
-| 1.3. | Installations à combustibles gazeux avec brûleur |  |  |
-| 1.3.1. | à air pulsé d'une puissance inférieure ou égale à 70 KW | 1 fois tous les 2 ans |  |
-| 1.3.2. | à air pulsé d'une puissance supérieure à 70 KW | 1 fois par an |  |
-| 1.3.3. | atmosphérique | 1 fois tous les 2 ans |  |
-| 1.3.4. | à chambre de combustion étanche | 1 contrôle tous les 2 ans |  |
-| 1.4. | Installations utilisées occasionnellement ou temporairement |  |  |
-| En cas d'utilisation occasionnelle ou temporaire d'une installation et à la demande du propriétaire ou de l'utilisateur de celle-ci, le maître ramoneur peut réduire le nombre de ramonages si les circonstances le justifient. |  |  |  |
-| 1.5. | Installations de chauffage à plusieurs combustibles |  |  |
-| Si une installation fonctionne en alternance avec un combustible solide, liquide ou gazeux, les fréquences de ramonage prévues sous les chiffres 1.1., 1.2. et 1.3. du présent arrêté sont applicables par analogie en tenant compte de la durée d'utilisation de l'installation avec chacun des combustibles susmentionnés. |  |  |  |
-| 2. | Installations de chauffage professionnelles et industrielles |  |  |
-| 2.1. | Les installations de chauffage professionnelles et industrielles doivent être ramonées aussi souvent que l'exigent leurs caractéristiques, leur mode d'emploi et leur utilisation. |  |  |
-|  | Les fréquences fixées pour les installations mentionnées à l'article 2, chiffre 1, du présent arrêté doivent en principe être considérées comme exigences minimums. |  |  |
-|  | Par installations de chauffage professionnelles et industrielles, on entend celles qui ne font pas partie des catégories mentionnées à l'article 2, chiffre 1, du présent arrêté. |  |  |
-| 2.2. | Les installations d'incinération de déchets urbains et déchets spéciaux ne sont pas soumises au présent arrêté. |  |  |
+- 1. Installations servant au chauffage de locaux, à la préparation d'eau chaude et à la cuisson (sans cuisinières à gaz)
+  - 1.1 Installations à combustibles solides
+    - 1.1.1 à tirage naturel : 2 fois par an
+    - 1.1.2 avec régulation des gaz de combustion : 2 fois par an
+    - 1.1.3 Installation d'appoint, cheminée de salon, fourneaux-cheminée, etc.: 1 fois par an
+  - 1.2 Installations à combustibles liquides avec brûleur
+    - 1.2.1 à évaporation d'huile (fourneau à mazout) : 1 fois par an
+    - 1.2.2 à air pulsé d'une puissance inférieure ou égale à 70 KW : 1 fois par an
+    - 1.2.3 à air pulsé d'une puissance supérieure à 70 KW : 2 fois par an
+  - 1.3 Installations à combustibles gazeux avec brûleur
+    - 1.3.1 à air pulsé d'une puissance inférieure ou égale à 70 KW : 1 fois tous les 2 ans
+    - 1.3.2 à air pulsé d'une puissance supérieure à 70 KW : 1 fois par an
+    - 1.3.3 atmosphérique : 1 fois tous les 2 ans
+    - 1.3.4 à chambre de combustion étanche : 1 contrôle tous les 2 ans
+  - 1.4 Installations utilisées occasionnellement ou temporairement
+    - En cas d'utilisation occasionnelle ou temporaire d'une installation et à la demande du propriétaire ou de l'utilisateur de celle-ci, le maître ramoneur peut réduire le nombre de ramonages si les circonstances le justifient.
+  - 1.5 Installations de chauffage à plusieurs combustibles
+    - Si une installation fonctionne en alternance avec un combustible solide, liquide ou gazeux, les fréquences de ramonage prévues sous les chiffres 1.1., 1.2. et 1.3. du présent arrêté sont applicables par analogie en tenant compte de la durée d'utilisation de l'installation avec chacun des combustibles susmentionnés.
+- 2. Installations de chauffage professionnelles et industrielles
+  - 2.1 Les installations de chauffage professionnelles et industrielles doivent être ramonées aussi souvent que l'exigent leurs caractéristiques, leur mode d'emploi et leur utilisation.
+    - Les fréquences fixées pour les installations mentionnées à l'article 2, chiffre 1, du présent arrêté doivent en principe être considérées comme exigences minimums.
+    - Par installations de chauffage professionnelles et industrielles, on entend celles qui ne font pas partie des catégories mentionnées à l'article 2, chiffre 1, du présent arrêté.
+  - 2.2 Les installations d'incinération de déchets urbains et déchets spéciaux ne sont pas soumises au présent arrêté.
 
 ###### Art. 3[^3]
 
 <sup>1</sup> Le maître ramoneur peut facturer au maximum les frais suivants, la taxe sur la valeur ajoutée (TVA) n'étant pas comprise :
 
-| 1. | Frais généraux d'intervention (déplacement, préparation du travail et consignes, outillage, véhicules et machines, établissement des factures, etc.) |  | par intervention | Fr. 10.- |
-|---|---|---|---|---|
-| 2. | Conduit de fumée, cheminée jusqu'à 900 cm² de surface |  |  |  |
-|  | - | jusqu'à 9 m de longueur | la pièce | Fr. 20.50 |
-|  | - | de 9,01 m à 15 m de longueur | la pièce | Fr. 25.50 |
-|  | - | 15,01 m de longueur et plus | la pièce | Fr. 29.50.- |
-|  | Majoration pour section supérieure à 900 cm² |  | la pièce | Fr. 3.- |
-|  | Majoration pour combustible solide |  | la pièce | Fr. 3.- |
-|  | Supplément pour cheminée savoyarde (à grande section et manteau, cheminée construite en bois) |  | selon le temps consacré |  |
-| 3. | Cheminée de salon y compris conduit, avaloir, foyer et récupérateur de chaleur (nettoyage et mesures de protection) |  | selon le temps consacré |  |
-| 4. | Cheminée de centrale de chauffe et de chauffage à distance ou industriel |  |  |  |
-|  | - | à partir de 1'400 kW | le m courant | Fr. 5.- |
-|  | - | mesures de prévention, moyens de précaution | selon le temps consacré |  |
-|  | - | cheminée d'usine | selon le temps consacré |  |
-|  | - | bâtiment de 9 étages et plus, bâtiment dont la hauteur du plancher du dernier étage se trouve à plus de 22 mètres au dessus de la surface du terrain avoisinant ou dont la gouttière est située à une hauteur de plus de 25 mètres au dessus de la surface du terrain avoisinant | selon le temps consacré |  |
-| 5. | Canal de communication, carneau, tuyau intérieur non démontable en tôle ou en fonte, traînasse, bras de cheminée |  |  |  |
-|  | - | à petite section (jusqu'à 900 cm²) | le m courant | Fr. 5.- |
-|  | - | à grande section (plus de 900 cm²) | le m courant | Fr. 6.- |
-| 6. | Nettoyage (mécanique ou par le feu) d'une cheminée goudronnée, tous essais compris (fournitures à la charge de l'usager) |  | selon le temps consacré |  |
-| 7. | Supplément pour nettoyage, entretien, graissage des capes de cheminées |  | selon le temps consacré |  |
-| 8. | Travaux de ramonage "selon le temps consacré" |  | par heure d'ouvrier | Fr. 71.50 |
-|  |  |  | par heure d'apprenti | Fr. 28.- |
-| 9. | Examen préalable de l'état de propreté d'un canal de fumée ; prestation due seulement si aucun travaux de ramonage ne sont effectués chez l'usager |  |  | Fr. 8.50 |
-| 10. | Indemnité pour déplacement particulier (chalet d'alpage, maison isolée ne faisant pas partie d'un groupe de bâtiments, ramonage sur demande) ; les kilomètres sont calculés à partir de l'atelier du maître ramoneur |  | le 1er km | Fr. 4.- |
-|  | les suivants | Fr. 1.50 |  |  |
-| 11. | Supplément pour ramonage sur demande (hors tournée) : |  |  |  |
-|  | - | le samedi de 6 h à 19 h |  | 25% |
-|  | - | du lundi au samedi de 19 h à 6 h |  | 50 % |
-|  | - | le dimanche et les jours fériés officiels |  | 100 % |
+- 1. Frais généraux d'intervention (déplacement, préparation du travail et consignes, outillage, véhicules et machines, établissement des factures, etc.) : par intervention Fr. 14.-
+- 2. Conduit de fumée, cheminée jusqu'à 900 cm² de surface
+  - jusqu'à 9 m de longueur : la pièce Fr. 20.50
+  - de 9,01 m à 15 m de longueur : la pièce Fr. 25.50
+  - 15,01 m de longueur et plus : la pièce Fr. 29.50.-
+    - Majoration pour section supérieure à 900 cm² : la pièce Fr. 3.-
+    - Majoration pour combustible solide : la pièce Fr. 3.-
+    - Supplément pour cheminée savoyarde (à grande section et manteau, cheminée construite en bois) : selon le temps consacré
+- 3. Cheminée de salon y compris conduit, avaloir, foyer et récupérateur de chaleur (nettoyage et mesures de protection) : selon le temps consacré
+- 4. Cheminée de centrale de chauffe et de chauffage à distance ou industriel
+  - à partir de 1'400 kW : le m courant Fr. 5.-
+  - mesures de prévention, moyens de précaution : selon le temps consacré
+  - cheminée d'usine : selon le temps consacré
+  - bâtiment de 9 étages et plus, bâtiment dont la hauteur du plancher du dernier étage se trouve à plus de 22 mètres au dessus de la surface du terrain avoisinant ou dont la gouttière est située à une hauteur de plus de 25 mètres au dessus de la surface du terrain avoisinant : selon le temps consacré
+- 5. Canal de communication, carneau, tuyau intérieur non démontable en tôle ou en fonte, traînasse , bras de cheminée
+  - à petite section (jusqu'à 900 cm²) : le m courant Fr. 5.-
+  - à grande section (plus de 900 cm²) : le m courant Fr. 6.-
+- 6. Nettoyage (mécanique ou par le feu) d'une cheminée goudronnée, tous essais compris (fournitures à la charge de l'usager) : selon le temps consacré
+- 7. Supplément pour nettoyage, entretien, graissage des capes de cheminées : selon le temps consacré
+- 8. Travaux de ramonage "selon le temps consacré" : par heure d'ouvrier Fr. 74.80, par heure d'apprenti Fr. 29.30
+- 9. Examen préalable de l'état de propreté d'un canal de fumée ; prestation due seulement si aucun travaux de ramonage ne sont effectués chez l'usager : Fr. 8.50
+- 10. Indemnité pour déplacement particulier (chalet d'alpage, maison isolée ne faisant pas partie d'un groupe de bâtiments, ramonage sur demande) ; les kilomètres sont calculés à partir de l'atelier du maître ramoneur : le 1er km Fr. 4.-, les suivants Fr. 1.50
+- 11. Supplément pour ramonage sur demande (hors tournée) :
+  - le samedi de 6 h à 19 h : 25%
+  - du lundi au samedi de 19 h à 6 h : 50 %
+  - le dimanche et les jours fériés officiels : 100 %
 
 ###### Art. 4
 
