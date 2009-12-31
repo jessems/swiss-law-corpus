@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les frais d’élimination des sous-produits animaux
 
 916.407
 
-du 10 novembre 2004 (Etat le 5 décembre 2006)
+du 10 novembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 53, al. 1, et 62, al. 3, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -43,11 +43,13 @@ Art. 2
 
 Conditions liées à l’allocation des contributions
 
-1 Les contributions pour les animaux de l’espèce bovine sont allouées quand la ban-
+1 Les contributions pour les animaux de l’espèce bovine sont allouées lorsque la
 
-que de données sur le trafic des animaux a reçu la notification de la naissance ou de
-l’abattage de l’animal conformément à l’art. 14 de l’ordonnance du 27 juin 1995 sur
-les épizooties3.
+banque de données sur le trafic des animaux a reçu la notification de la naissance ou
+de l’abattage de l’animal. 3
+1bis Les contributions pour les animaux de l’espèce porcine sont allouées lorsque la
+banque de données sur le trafic des animaux a reçu la notification de l’abattage d’un
+animal. 4
 2 Pour les animaux de l’espèce bovine, la notification de la naissance doit être enre-
 
 gistrée dans la banque de données sur le trafic des animaux au moment où l’abattage
@@ -57,6 +59,25 @@ est notifié.
 enregistré dans la banque de données sur le trafic des animaux au moment où
 l’abattage est notifié. L’historique de l’animal comprend, pour chaque exploitation
 dans laquelle l’animal a séjourné:
+
+RO 2004 4925
+1
+RS 916.40
+2
+RS 916.441.22
+3
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+4
+Introduit par le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2011 (RO 2009 4255).
+
+1
+
+916.407
+
+Agriculture
+
 a.
 
 le numéro d’identification de l’exploitation;
@@ -68,20 +89,6 @@ l’adresse de l’exploitation;
 c.
 
 la forme de la détention des animaux;
-
-RO 2004 4925
-1
-RS 916.40
-2
-RS 916.441.22
-3
-RS 916.401
-
-1
-
-916.407
-
-Agriculture
 
 d.
 
@@ -95,7 +102,7 @@ les dates d’entrée et de sortie.
 
 produits animaux issus d’animaux des espèces bovine, ovine, caprine et porcine dans
 des entreprises d’élimination et s’ils satisfont aux exigences fixées à l’art. 35, al. 2,
-OESPA4.
+OESPA5.
 Art. 3
 
 Versement des contributions et compensation
@@ -103,7 +110,7 @@ Versement des contributions et compensation
 L’exploitant de la banque de données sur le trafic des animaux établit un décompte
 et verse les contributions. Il peut compenser au moyen de ces contributions les
 émoluments dus par les exploitations en vertu de l’ordonnance du 28 mars 2001
-concernant les émoluments liés au trafic des animaux5.
+concernant les émoluments liés au trafic des animaux6.
 Art. 4
 
 Voies de droit
@@ -113,8 +120,8 @@ Voies de droit
 l’Office fédéral de l’agriculture de rendre une décision.
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.6
-3 ...7
+procédure fédérale.7
+3 …8
 
 Art. 5
 
@@ -132,18 +139,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-4
 5
 6
 
 7
 
+8
+
 2
 
 RS 916.441.22
-RS 916.404.2
-Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+[RO 2001 1349, 2002 4323, 2003 4953, 2005 5573 art. 19. RO 2006 2705 art. 5].
+Voir actuellement l’O du 16 juin 2006 relative aux émoluments liés au trafic des animaux
+(RS 916.404.2).
+Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 portant adaptation
+d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
+depuis le 1er janv. 2007 (RO 2006 4705).
 Abrogé par le ch. II 103 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
