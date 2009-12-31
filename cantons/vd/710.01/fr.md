@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "710.01"
 title: "LOI sur l'expropriation"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/125514/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/125520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22481"
 format: "pdf"
 ---
@@ -1276,6 +1276,10 @@ Département des finances.
 
 S'il s'agit d'une propriété immatérielle dont le titulaire n'est pas domicilié dans le canton, le Département des finances fixe
 le for.
+4
+
+Les fors du présent article son impératifs.
+
 Art. 112
 Paiement de l'indemnité
 1
@@ -1654,7 +1658,7 @@ Art. 142
 Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
-Entrée en vigueur: 01.01.1975
+Entrée en vigueur : 01.01.1975
 
 Tableau des modifications ( LE )
 
@@ -1898,6 +1902,15 @@ historique
 100
 122
 
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 2
 2
 4
@@ -1905,15 +1918,109 @@ historique
 1
 2
 
+710.01-04
+
+modif. en
+
+(RA/FAO 26.01.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+30
+36
+36
+40
+41
+42
+43
+78
+81
+85
+100
+105
+111
+116
+122
+123
+132
+
+Alinéa(s)
+1bis
+1
+4
+1
+2
+3
+1
+1
+2
+4
+1
+2
+1
+1
+
+En vigueur le
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Etat
+Introduction
+Modification
+Abrogation
 Modification
 Modification
 Modification
 Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
 Modification
 Modification
 Modification
 Modification
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 historique
 historique
@@ -2004,4 +2111,4 @@ Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil 
 Comm. B : Actuellement Département des infrastructures
 
 Art. 135 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
