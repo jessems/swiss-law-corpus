@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "fr"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/18966/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
@@ -37,20 +37,22 @@ e) l’Organisation cantonale en cas de catastrophe (ci-après : ORCAF).
 Art. 2
 1 La Direction est l’autorité d’exécution prévue à l’article 8 OPAM.
 2 Elle décide sur préavis du Service et du GROPAM.
+Art. 3
+1 Le Service est l’autorité d’exécution des articles 1 al. 3, et 5, 6, 9, 10, 11
 
+et 25 OPAM.
 1
 
 Protection contre les accidents majeurs – A
 
 810.14
 
-Art. 3
-1 Le Service est l’autorité d’exécution des articles 1 al. 3, et 5, 6, 9, 10, 11
-et 25 OPAM.
 2 Il exécute toutes les tâches qui ne sont pas expressément confiées à un
+
 autre organe.
 Art. 4
 1 Le GROPAM est composé de :
+
 a) deux représentants du Service, l’un étant président du groupe ;
 b) un représentant du Laboratoire cantonal ;
 c) deux représentants de l’Etablissement cantonal d’assurance des
@@ -78,17 +80,18 @@ plans d’intervention prévus notamment dans les annexes 2.1 let. o, 2.2 let.
 e, 2.3 let. h, 3.1 let. f et 3.2 let. d OPAM.
 2 Les procédures à suivre sont décrites dans une recommandation établie
 par l’ECAB.
+3 Les émoluments perçus pour les prestations de l’ECAB dans le cadre de
+l’élaboration des plans d’intervention (conseils, examen de dossiers,
+préavis, expertises, décisions, etc.) font l’objet d’un tarif spécial.
 2
 
 Protection contre les accidents majeurs – A
 
 810.14
 
-3 Les émoluments perçus pour les prestations de l’ECAB dans le cadre de
+4
 
-l’élaboration des plans d’intervention (conseils, examen de dossiers,
-préavis, expertises, décisions, etc.) font l’objet d’un tarif spécial.
-4 Les plans d’intervention sont soumis à un réexamen périodique de
+Les plans d’intervention sont soumis à un réexamen périodique de
 l’ECAB.
 5 Le détenteur informe sans délai le Service et l’ECAB des modifications
 de son mode d’exploitation ou de l’existence de faits nouveaux qui
@@ -96,6 +99,7 @@ peuvent avoir des incidences sur le plan d’intervention. L’ECAB décide
 des adaptations nécessaires au plan d’intervention.
 Art. 5
 1 Les organes de l’ORCAF exercent les tâches prévues aux articles 12, 13
+
 et 14 OPAM, conformément à l’arrêté du 31 octobre 1988 instituant une
 organisation cantonale en cas de catastrophe.
 2 En cas d’accident majeur, le centre d’information et de transmission de la
@@ -103,10 +107,10 @@ Police cantonale déclenche la procédure décrite au chapitre 2 du plan
 ORCAF.
 Art. 6
 Les mesures d’application de l’OPAM sont coordonnées si possible avec la
-procédure de demande de permis de construire (art. 169 ss de la loi du 9
-mai 1983 sur l’aménagement du territoire et les constructions, LATeC) ou
-celle d’approbation des plans d’aménagement local ou de détail (art. 79 ss
-LATeC).
+procédure de demande de permis de construire (art. 140ss de la loi du 2
+décembre 2008 sur l’aménagement du territoire et les constructions,
+LATeC) ou celle d’approbation des plans d’aménagement local ou de
+détail (art. 83ss LATeC).
 Art. 6a
 Les émoluments perçus pour les prestations fournies par le Service sont
 fixés conformément à l’arrêté fixant les émoluments du Service de
@@ -118,15 +122,14 @@ recours, conformément au code de procédure et de juridiction
 administrative.
 Art. 8
 1 Cet arrêté entre en vigueur le 1er juillet 1992.
+2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
+imprimé en livrets.
 
 3
 
 Protection contre les accidents majeurs – A
 
 810.14
-
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
-imprimé en livrets.
 
 4
