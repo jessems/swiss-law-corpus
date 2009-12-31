@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/148/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Vom 29. April 1985
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2, 16 Abs. 3, 38 Abs. 3,
-38e Abs. 4, 58 Abs. 3, 61a Abs. 2 und 91 Abs. 1 des Schulgesetzes vom
-17. März 1981 1), 2)
+38e Abs. 4, 58 Abs. 3, 61a Abs. 2, 67b Abs. 3 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1), 2)
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -41,9 +40,9 @@ eine der Schulformen der 1. Klasse bzw., bei mangelnder Schulreife, das
 Hinausschieben der Schulpflicht.
 
 1) SAR 401.100
-2) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+2) Fassung gemäss Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4.
 
-(AGS 2005 S. 270).
+November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
 3) Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 181).
@@ -95,18 +94,16 @@ Die Schulleitung stellt den Schülerinnen und Schülern den von den
 öffentlichen Verkehrsbetrieben anerkannten Schülerausweis aus.
 
 1) SAR 401.100
-2) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+2) Fassung
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-3) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
-
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+3) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 4) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
-
 (AGS 2005 S. 270).
-5) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
-
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+5) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 2
 
@@ -442,11 +439,11 @@ Er hat seine Arbeiten sorgfältig und gewissenhaft auszuführen und die
 Anweisungen des Lehrers im Unterricht zu befolgen.
 1
 
-1) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+1) Fassung
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 2) Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998
-
 (AGS 1998 S. 181).
 
 8
@@ -515,16 +512,16 @@ beziehungsweise den Leiter des Inspektorats Volksschule präsidiert; die
 Leiterin beziehungsweise der Leiter der Sektion Schulpsychologie gehört
 ihr von Amts wegen an.
 
-1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
 durch Verordnung über die Anstellung und Löhne der
 Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 (AGS 2004 S. 260).
-3) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
-4) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+3) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
+4) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 5) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 270).
 6) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
@@ -551,36 +548,36 @@ II. … 8)
 §§ 37–39 9)
 
 III. … 10)
-1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-2) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+2) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-3) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+3) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 4) Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002
 
 (AGS 2002 S. 188).
-5) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+5) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 6) Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002
 
 (AGS 2002 S. 188).
-7) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+7) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-8) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+8) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-9) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+9) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-10) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+10) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 11
 
@@ -612,18 +609,18 @@ abgegeben werden. Bei Austritt oder Übertritt muss den Eltern
 beziehungsweise Pflegeeltern des Kinds auf Verlangen eine
 schriftliche Leistungsbeurteilung abgegeben werden.
 
-1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-2) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+2) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 3) Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 270).
-4) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+4) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 5) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 270).
@@ -707,6 +704,100 @@ d) die Regelung hinsichtlich des Lernens. 3)
 Im Übrigen gelten die Vorschriften des in Abs. 2 erwähnten Gesetzes. 4)
 § 46 5)
 
+Ebis. Ausserschulische Jugendarbeit 6)
+
+Beitragsberechtigte
+Strukturen
+
+§ 46a 7)
+1
+Als beitragsberechtigte Strukturen der ausserschulischen Jugendarbeit
+gemäss § 67b des Schulgesetzes gelten folgende Bereiche:
+a) Leitbilder und Konzepte,
+b) Infrastruktur von Jugendeinrichtungen,
+c) Angebote und Projekte für Jugendliche,
+d) Netzwerke,
+e) kommunale und regionale Kurse und Veranstaltungen.
+2
+Die subventionsberechtigten Ausgaben und die Förderkriterien sind in
+Anhang 4 geregelt.
+
+1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 270).
+Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2008, SAR 271.200
+3) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+(AGS 2005 S. 270).
+4) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+(AGS 2005 S. 270).
+5) Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+(AGS 2005 S. 270).
+6) Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+7) Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+2) Heute:
+
+14
+
+V Volksschule
+
+421.311
+
+§ 46b 1)
+1
+Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitrags- Beitragsgesuche
+gesuch einreichen.
+2
+Nach der Beitragszusicherung für ein Konzept, ein Leitbild oder die
+Infrastruktur einer Jugendeinrichtung kann für dasselbe ein neues Gesuch
+frühestens nach vier beziehungsweise acht Jahren (Leitbild) eingereicht
+werden.
+3
+Beitragsgesuche sind mittels offiziellem Antragsformular jeweils bis
+Ende Juli des Vorjahrs bei der Fachstelle Jugend des Departements Bildung, Kultur und Sport einzureichen.
+§ 46c 2)
+1
+Beiträge können nur im Rahmen der vom Grossen Rat bewilligten Mittel Zusicherung
+und Bemessung
+gewährt werden. Ein Anspruch auf Beiträge des Kantons besteht nicht.
+der Beiträge
+2
+Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn innert dieser Frist mit dem Vorhaben nicht begonnen wird.
+3
+Die Beiträge betragen für
+a) Leitbilder und Konzepte, die Infrastruktur von Jugendeinrichtungen,
+Angebote und Projekte für Jugendliche sowie Netzwerke bis 40 %
+der ausgewiesenen Kosten der subventionsberechtigten Ausgaben,
+b) kommunale und regionale Kurse und Veranstaltungen bis 20 % der
+ausgewiesenen Kosten der subventionsberechtigten Ausgaben.
+4
+Beiträge können mit Auflagen und Bedingungen versehen werden.
+5
+Bei grösseren Vorhaben können Beiträge über mehrere Jahre verteilt
+zugesichert werden.
+§ 46d 3)
+1
+Die Auszahlung der zugesicherten Beiträge erfolgt in der Regel in einer Auszahlung
+einmaligen Zahlung nach Vorlage der Abrechnung (auf Basis des eingereichten Kostenvoranschlags) und der Quittungsbelege.
+2
+Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
+
+1) Eingefügt
+
+durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+2) Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+3) Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+
+15
+
+421.311
+
+V Volksschule
+
 F. Übergangsbestimmungen
 
 Freiwillige
@@ -717,7 +808,7 @@ einer Klasse
 Die freiwillige Wiederholung einer Klasse ist auf begründetes Gesuch der
 Eltern mit Bewilligung der Schulpflege möglich. Als Gründe gelten
 längere Krankheit und unregelmässiger Bildungsgang.
-§ 48 6)
+§ 48 1)
 
 G. Inkrafttreten
 
@@ -728,65 +819,53 @@ Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt,
 unter Vorbehalt von Absatz 3, mit Beginn des Schuljahres 1985/86 in
 Kraft.
-1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+2
+Die folgenden Erlasse sind aufgehoben:
+a) Reglement für die Primarschulen vom 20. Februar 1964 2);
+b) Reglement für die Sekundarschulen vom 20. Februar 1964 3);
+c) Reglement für die Bezirksschulen vom 20. Februar 1964 4);
+d) Schulordnung für die Volksschulen vom 20. Februar 1964 5);
+e) Absenzenordnung für die Volks- und Fortbildungsschule vom 15.
+März 1965 6);
+f) Verordnung über die Schulferien und die schulfreien Tage vom 17.
+Dezember 1971, soweit sie die Volksschule betrifft 7);
+g) Verordnung über die Schulaufsicht vom 14. August 1978 8);
+h) Verordnung über Schulbeginn und Unterrichtsdauer an der Volksschule vom 24. September 1979 9).
+2bis
+... 1)
 
-(AGS 2005 S. 270).
-2) SAR 271.100
-3) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 270).
-4) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 270).
-5) Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 270).
-6) Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar-
+1) Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar-
 
 und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
+2) AGS Bd. 6 S. 42
+3) AGS Bd. 6 S. 50
+4) AGS Bd. 6 S. 59
+5) AGS Bd. 6 S. 35
+6) Nicht in der AGS publiziert.
+7) AGS Bd. 7 S. 783
+8) AGS Bd. 9 S. 596
+9) AGS Bd. 10 S. 91, 142
 
-14
+16
 
 V Volksschule
 
 421.311
 
-Die folgenden Erlasse sind aufgehoben:
-a) Reglement für die Primarschulen vom 20. Februar 1964 1);
-b) Reglement für die Sekundarschulen vom 20. Februar 1964 2);
-c) Reglement für die Bezirksschulen vom 20. Februar 1964 3);
-d) Schulordnung für die Volksschulen vom 20. Februar 1964 4);
-e) Absenzenordnung für die Volks- und Fortbildungsschule vom 15.
-März 1965 5);
-f) Verordnung über die Schulferien und die schulfreien Tage vom 17.
-Dezember 1971, soweit sie die Volksschule betrifft 6);
-g) Verordnung über die Schulaufsicht vom 14. August 1978 7);
-h) Verordnung über Schulbeginn und Unterrichtsdauer an der Volksschule vom 24. September 1979 8).
-2bis
-... 9)
 3
 Der Regierungsrat setzt die §§ 6 und 8 der vorliegenden Verordnung
 nach Erlass der neuen Lehrpläne gesondert in Kraft. Bis dahin gelten die
 entsprechenden Bestimmungen der Verordnung über Schulbeginn und
-Unterrichtsdauer an der Volksschule vom 24. September 1979 10).
-2
+Unterrichtsdauer an der Volksschule vom 24. September 1979 2).
 
-1) AGS Bd. 6 S. 42
-2) AGS Bd. 6 S. 50
-3) AGS Bd. 6 S. 59
-4) AGS Bd. 6 S. 35
-5) Nicht in der AGS publiziert.
-6) AGS Bd. 7 S. 783
-7) AGS Bd. 9 S. 596
-8) AGS Bd. 10 S. 91, 142
-9) Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar-
+1) Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar-
 
 und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
-10) AGS Bd. 10 S. 91, 142
+2) AGS Bd. 10 S. 91, 142
 
-15
+17
 
 421.311
 
@@ -820,7 +899,7 @@ bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
 
 (AGS 2008 S. 119).
 
-16
+18
 
 V Volksschule
 
@@ -835,4 +914,114 @@ bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
 
 2008 (AGS 2007 S. 517).
 
-17
+19
+
+421.311
+
+V Volksschule
+
+Anhang 4 1)
+
+Ausserschulische Jugendarbeit
+Strukturen
+Leitbilder und
+Konzepte
+
+Subventionsberechtigte
+Ausgaben
+- Entwicklung und
+Erarbeitung
+- Auswertung und Anpassung
+- Publikation und Druck
+
+Infrastruktur
+von Jugendeinrichtungen
+
+- Mobiliar
+- Technische Einrichtungen
+und Geräte
+- Spiele und Freizeitgeräte
+
+Angebote
+und Projekte
+
+- Entwicklung und
+Erarbeitung
+- Durchführung und
+Auswertung
+- Dokumentation
+
+Netzwerke
+
+Aufbau und Entwicklung
+durch Begleitung und
+Unterstützung von
+Fachpersonen
+
+1) Eingefügt
+
+Förderkriterien
+- fachgerechte Begleitung
+- Zusammenarbeit mit
+Gemeindebehörden,
+relevanten Jugendorganisationen / -einrichtungen
+und falls möglich mit
+Jugendlichen
+- politische Bereitschaft, die
+für die Umsetzung nötigen
+Ressourcen zu schaffen
+- Grösse des Einzugsgebiets
+- Zugang zur Einrichtung ist
+für alle Jugendlichen der
+Gemeinde mindestens an
+zwei Tagen pro Woche
+gewährleistet
+- Nachweis von Bedarf,
+Nutzen, Nachhaltigkeit
+und Gemeinnützigkeit
+- Jugendliche an Planung
+und Umsetzung mitbeteiligt
+- Förderung der Partizipation von Jugendlichen
+- Nachweis von Bedarf,
+Nutzen, Wirkungszielen
+und Nachhaltigkeit
+- fachgerechte Begleitung
+- Zusammenarbeit mit
+Institutionen wie Schule,
+Sozialdienst und Polizei
+- Zugang / Verbindung zu
+regionalen und kantonalen
+Institutionen
+- Grösse des Einzugsgebiets
+
+durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom
+4. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+
+20
+
+421.311
+
+V Volksschule
+
+Kommunale
+und regionale
+Kurse und
+Veranstaltungen
+
+- Entwicklung und
+Erarbeitung
+- Durchführung und
+Auswertung
+- Dokumentation
+
+- Beitrag zur Professionalisierung des Angebots
+- Zielgruppe: Personen in
+kommunalen und
+regionalen Schlüsselpositionen
+- fachgerechte Begleitung
+- Ausweisung von Bedarf,
+Nutzen und Wirkungszielen
+- Öffentlichkeitsarbeit
+- Grösse des Einzugsgebiets
+
+21
