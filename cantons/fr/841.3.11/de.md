@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23673/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -177,16 +177,16 @@ b) Sonderheime für Behinderte
 oder Schwererziehbare
 140.–
 c) Andere Heime
-108.–
+109.–
 2 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden
 Kriterien:
 a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind
 Pensionskosten bis zu den folgenden Referenz-Tagestaxen zulässig:
-– 97 Franken für nicht pflegebedürftige Personen und Personen auf
+– 98 Franken für nicht pflegebedürftige Personen und Personen auf
 Pflegebedarfsstufe A;
-– 98 Franken für Personen auf Pflegebedarfsstufe B;
-– 99 Franken für Personen auf Pflegebedarfsstufe C;
-– 100 Franken für Personen auf Pflegebedarfsstufe D.
+– 99 Franken für Personen auf Pflegebedarfsstufe B;
+– 100 Franken für Personen auf Pflegebedarfsstufe C;
+– 101 Franken für Personen auf Pflegebedarfsstufe D.
 Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
 nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
 b) Für Heime, die dem Gesetz vom 20. Mai 1986 für Hilfe an
