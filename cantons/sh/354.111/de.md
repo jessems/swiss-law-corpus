@@ -1,17 +1,16 @@
 ---
 jurisdiction: "SH"
 number: "354.111"
-title: "Verordnung über die Schaffhauser Polizei"
+title: "Polizeiverordnung"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/73590/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/73592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14565"
 format: "pdf"
 ---
 
 354.111
-Verordnung über die Schaffhauser Polizei
-(Kantonale Polizeiverordnung; PoV)
+Polizeiverordnung (PoV) 8)
 vom 22. Oktober 2002
 
 Der Regierungsrat des Kantons Schaffhausen,
@@ -43,10 +42,11 @@ c) Verkehrspolizei
 d) Stabsdienst
 3
 Die Organisationsstruktur der Schaffhauser Polizei bedarf der Genehmigung durch das zuständige Departement.
+
 Amtsblatt 2002, S. 1659.
 Schaffhauser Rechtsbuch
 
-1/2005
+1/2010
 
 1
 
@@ -155,7 +155,7 @@ Rechnung.
 
 Schaffhauser Rechtsbuch
 
-1/2003
+1/2010
 
 3
 
@@ -182,7 +182,6 @@ polizeiliche Spezialvorschriften keine abweichenden Bestimmungen vorsehen.
 Vorbehalten bleibt insbesondere Art. 12 der Strafprozessord2)
 nung.
 § 12
-1
 Die Voraussetzungen für die Aufnahme in den Polizeidienst richten sich nach Art. 15 des Polizeiorganisationsgesetzes.
 2
 Auf das Schweizer Bürgerrecht oder die Absolvierung einer polizeilichen Grundschule wird bei Zivilangestellten verzichtet, wenn
@@ -190,6 +189,8 @@ diese Bedingungen für die Erfüllung der in Frage stehenden Aufgabe nicht erfor
 3
 Bei Offizieren und Offizierinnen kann auf die Absolvierung einer
 polizeilichen Grundschule ebenfalls verzichtet werden.
+1
+
 § 13
 Die Korpsangehörigen werden mit folgenden Worten in Pflicht genommen:
 «Ich gelobe, die Verfassung und die Gesetze zu achten, meine
@@ -213,9 +214,10 @@ Personalrecht
 Rechte und Pflichten der Mitarbeiterinnen
 und Mitarbeiter
 
-§ 14
+§ 14 8)
 1
-Mitarbeiter und Mitarbeiterinnen der Schaffhauser Polizei, die Pikettdienst leisten, haben ihren Wohnsitz so zu wählen, dass sie ihren Dienstort innert kurzer Zeit erreichen können.
+Mitarbeiterinnen und Mitarbeiter der Schaffhauser Polizei haben
+ihren Wohnsitz in der Schweiz so zu wählen, dass sie ihren Ein-
 
 Schaffhauser Rechtsbuch
 
@@ -223,10 +225,14 @@ Schaffhauser Rechtsbuch
 
 Kantonale Polizeiverordnung
 
+satzort bei normalen Strassen- und Verkehrsverhältnissen innert 35
+Minuten erreichen können.
 2
-Das zuständige Departement regelt die Einzelheiten im Dienstreglement. Der Kommandant bzw. die Kommandantin kann Ausnahmen bewilligen, wenn die Anwendung der Wohnsitzvorschriften eine unzumutbare Härte darstellen würde und der Dienstbetrieb es
-zulässt.
-
+Wer einer Polizeistation ausserhalb der Stadt Schaffhausen zugeteilt ist und Pikettdienst leistet, hat den Einsatzort innert 20 Minuten
+zu erreichen.
+3
+Einsatzort ist die Polizeistation, welcher die Mitarbeiterin oder der
+Mitarbeiter zugeteilt ist.
 § 15
 Die Arbeitszeiten sind auf die besonderen Umstände der polizeili- Dienstzeiten
 chen Auftragserfüllung ausgerichtet und richten sich nach den entsprechenden Dienstplänen. Soweit erforderlich, haben die Korpsangehörigen unregelmässig Dienst zu leisten.
@@ -263,11 +269,9 @@ an das Kommando zu richten. Die Bewerber und Bewerberinnen a) Aufnahme
 müssen folgende Anforderungen erfüllen:
 a) Schweizer Bürgerrecht;
 b) abgeschlossene Berufsausbildung oder gleichwertige Ausbildung;
-c) guter Leumund;
-d) Alter in der Regel zwischen 20 und 30 Jahre;
 Schaffhauser Rechtsbuch
 
-1/2003
+1/2010
 
 5
 
@@ -275,6 +279,8 @@ Schaffhauser Rechtsbuch
 
 Kantonale Polizeiverordnung
 
+c) guter Leumund;
+d) Alter in der Regel zwischen 20 und 30 Jahre;
 e) physische und psychische Eignung.
 2
 Der Bewerber bzw. die Bewerberin hat vor der Aufnahme eine
@@ -326,10 +332,6 @@ Polizeiliche Massnahmen
 1
 Die Schaffhauser Polizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und Ordnung aufgrund und nach Massgabe
 der Gesetze.
-2
-Sie beachtet dabei die allgemeinen Grundsätze polizeilichen
-Handelns sowie die verfassungsmässigen Rechte, insbesondere
-das Verhältnismässigkeitsprinzip.
 
 Schaffhauser Rechtsbuch
 
@@ -337,6 +339,10 @@ Schaffhauser Rechtsbuch
 
 Kantonale Polizeiverordnung
 
+2
+Sie beachtet dabei die allgemeinen Grundsätze polizeilichen
+Handelns sowie die verfassungsmässigen Rechte, insbesondere
+das Verhältnismässigkeitsprinzip.
 3
 Sie unterstützt die Behörden bei der Durchsetzung der Rechtsordnung, soweit die Anwendung von Zwang gegen Personen und
 Sachen eine polizeiliche Mitwirkung erfordert.
@@ -372,29 +378,19 @@ Fahndung nach den bundesrechtlichen Bestimmungen und den
 Vorschriften der Strafprozessordnung 2) .
 § 25
 Die Personen- und Sachdurchsuchung richtet sich nach Art. 185 Personen- und
-Sachdurchder Strafprozessordnung 2) .
+2)
+Sachdurchder Strafprozessordnung .
 suchung
-§ 26
-Die Fesselung einer Person ist im Rahmen des Verhältnismässig- Fesselung
-keitsprinzips zulässig, wenn:
 
 Schaffhauser Rechtsbuch
 
-1/2003
+1/2010
 
 7
 
 354.111
 
-Kantonale Polizeiverordnung
-
-a) sie sich einer freiheitsentziehenden Massnahme widersetzt;
-b) sie begründeten Fluchtverdacht erregt;
-c) sie gegen Anwesende Drohungen äussert;
-d) sie sich selber, Dritte oder die Korpsangehörigen gefährdet;
-e) mehrere Personen transportiert werden;
-f) die Gefahr besteht, dass Beweismittel weggeworfen oder zerstört werden;
-g) Sachen von erheblichem Wert beschädigt werden könnten.
+Fesselung
 
 Polizeitransporte: Begriff
 
@@ -409,6 +405,19 @@ von Arrestanten
 oder
 Arrestantinnen
 
+8
+
+Kantonale Polizeiverordnung
+
+§ 26
+Die Fesselung einer Person ist im Rahmen des Verhältnismässigkeitsprinzips zulässig, wenn:
+a) sie sich einer freiheitsentziehenden Massnahme widersetzt;
+b) sie begründeten Fluchtverdacht erregt;
+c) sie gegen Anwesende Drohungen äussert;
+d) sie sich selber, Dritte oder die Korpsangehörigen gefährdet;
+e) mehrere Personen transportiert werden;
+f) die Gefahr besteht, dass Beweismittel weggeworfen oder zerstört werden;
+g) Sachen von erheblichem Wert beschädigt werden könnten.
 § 27
 Als Polizeitransport gelten die begleiteten oder unbegleiteten
 Transporte von Arrestanten oder Arrestantinnen.
@@ -428,27 +437,22 @@ umgehend genau zu durchsuchen. Die im Transportbefehl aufgeführten Gegenstände
 sein. Die richtige Ablieferung des Arrestanten oder der Arrestantin
 und der Effekten ist sofort zu bescheinigen bzw. bei einer Zuführung bescheinigen zu lassen.
 
-§ 31
-Wegweisung
-Korpsangehörige können auf Weisung des Einsatzverantwortlichen
-und Fernhaltung
-vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie:
-
-8
-
 Schaffhauser Rechtsbuch
 
 354.111
 
 Kantonale Polizeiverordnung
 
+§ 31
+Korpsangehörige können auf Weisung des Einsatzverantwortlichen Wegweisung
+vorübergehend Personen von einem Ort wegweisen oder fernhal- und Fernhaltung
+ten, wenn sie:
 a) ernsthaft und unmittelbar gefährdet sind oder Dritte ernsthaft
 und unmittelbar gefährden oder in unzumutbarer Weise belästigen oder behindern;
 b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit, Ruhe und Ordnung, insbesondere durch Polizeikräfte,
 Schadenwehr oder Rettungsdienste, behindern;
 c) die Polizei an der Durchsetzung vollstreckbarer Anordnungen
 hindern.
-
 § 31a 7)
 1
 Die Anordnung und Durchführung einer auf die Teilnehmeridenti- Überwachung
@@ -459,29 +463,27 @@ nen richtet sich nach dem Bundesgesetz betreffend die Überwachung des Post- und
 Zuständig für die Anordnung der Überwachung ist der diensthabende Pikettoffizier beziehungsweise -unteroffizier der Schaffhauser Polizei.
 § 31b 8)
 1
-Die Schaffhauser Polizei ist zuständig für den Vollzug der bundes- Bundesrechtrechtlichen Massnahmen gegen Gewaltpropaganda und Gewalt an liche
-Massnahmen
-Sportveranstaltungen gemäss Art. 13a und Art. 24a bis 24h des gegen
-Bundesgesetzes über die Massnahmen zur Wahrung der inneren Gewaltpropaganda und
-Sicherheit (BWIS).
-Hooliganismus
+Die Schaffhauser Polizei vollzieht die Massnahmen gegen Ge- Massnahmen
+Gewaltwaltpropaganda und Gewalt an Sportveranstaltungen gemäss Art. gegen
+propaganda und
+13a und Art. 24a ff. des Bundesgesetzes über die Massnahmen zur Hooliganismus 8)
+Wahrung der inneren Sicherheit (BWIS) und des Konkordats über
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+(Hooligan-Konkordat).
 2
-Sie ist insbesondere zuständig für:
-1. die Sicherstellung von Gewaltpropagandamaterial (Art. 13a
+Sie ist insbesondere zuständig für
+a) die Sicherstellung von Gewaltpropagandamaterial (Art. 13a
 BWIS);
-2. Meldungen von Personendaten an das elektronische Informationssystem des Bundes sowie entsprechende Abfragen (Art.
+b) Meldungen von Personendaten an das elektronische Informationssystem des Bundes sowie entsprechende Abfragen (Art.
 24a BWIS);
-4. Verfügungen betreffend Rayonverbote und die Festlegung der
-Rayons (Art. 24b BWIS);
-5. die Stellung von Anträgen für Ausreisebeschränkungen (Art.
+c) Verfügungen betreffend Rayonverbote und die Festlegung der
+Rayons (Art. 4 und 5 Hooligan-Konkordat);
+d) die Stellung von Anträgen für Ausreisebeschränkungen (Art.
 24c BWIS);
-6. Verfügungen betreffend Meldeauflagen (Art. 24d BWIS);
-7. die Anordnung von Polizeigewahrsam (Art. 24e BWIS);
-8. Meldungen an den Bund (Art. 24h BWIS).
-
+e) Verfügungen betreffend Meldeauflagen (Art. 6 und 7 HooliganKonkordat);
 Schaffhauser Rechtsbuch
 
-1/2008
+1/2010
 
 9
 
@@ -489,10 +491,11 @@ Schaffhauser Rechtsbuch
 
 Kantonale Polizeiverordnung
 
+f) die Anordnung von Polizeigewahrsam (Art. 8 und 9 HooliganKonkordat);
+g) Meldungen an den Bund (Art. 24h BWIS).
 3
-Die kantonalen Strafgerichte sind verpflichtet, die Strafentscheide
-im Zusammenhang mit Verstössen gegen Massnahmen nach Art.
-24b, 24d und 24e BWIS dem Bundesamt für Polizei zu melden.
+Die kantonalen Strafgerichte melden Strafentscheide im Zusammenhang mit Verstössen gegen Massnahmen nach Art. 13 Abs. 3
+Hooligan-Konkordat dem Bundesamt für Polizei.
 
 VII.
 
@@ -540,13 +543,6 @@ Dienstreglement
 § 36
 Über die wesentlichen korpsinternen Vorschriften erlässt das zuständige Departement ein Dienstreglement.
 
-Übergangsbestimmung
-
-§ 37
-Die Rückzahlungspflicht gemäss Art. 21 Abs. 1 gilt unter Vorbehalt
-bestehender vertraglicher Vereinbarungen nur für Ausbildungen,
-die nach dem Inkrafttreten dieser Verordnung beginnen.
-
 10
 
 Schaffhauser Rechtsbuch
@@ -555,6 +551,9 @@ Schaffhauser Rechtsbuch
 
 Kantonale Polizeiverordnung
 
+§ 37
+Die Rückzahlungspflicht gemäss Art. 21 Abs. 1 gilt unter Vorbehalt Übergangsbestehender vertraglicher Vereinbarungen nur für Ausbildungen, bestimmung
+die nach dem Inkrafttreten dieser Verordnung beginnen.
 § 38
 3)
 Die Personalverordnung vom 24. Februar 1987 wird wie folgt ge- Änderung
@@ -565,6 +564,7 @@ Rechts
 Soweit die Anstellung bzw. Wahl von Arbeitnehmern
 durch die Krankenanstalten, Betriebe oder die Schaffhauser Polizei erfolgt, sind diese zuständig für die Verhängung von Massnahmen gemäss Art. 41 des Personalgesetzes.
 § 39
+1
 Inkrafttreten und
 Diese Verordnung tritt am 1. November 2002 in Kraft.
 Aufhebung
@@ -574,7 +574,6 @@ Rechts
 setzessammlung aufzunehmen.
 3
 Sie ersetzt die Verordnung über die Kantonspolizei vom 13. November 1973.
-1
 
 Fussnoten:
 1)
@@ -592,12 +591,12 @@ Oktober 2004 (Amtsblatt 2004, S. 449).
 6) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 7) Eingefügt durch RRB vom 24. April 2007, in Kraft getreten am 1. Mai
 2007 (Amtsblatt 2007, S. 633).
-8) Eingefügt durch RRB vom 15. Mai 2007, in Kraft getreten am 1. Juni
-2007 (Amtsblatt 2007, S. 711).
+8) Fassung gemäss RRB vom 24. November 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1773).
 
 Schaffhauser Rechtsbuch
 
-1/2008
+1/2010
 
 11
 
