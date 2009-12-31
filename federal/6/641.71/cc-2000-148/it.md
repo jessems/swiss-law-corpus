@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Legge federale dell' 8 ottobre 1999 sulla riduzione delle emissioni di CO<sub>2</sub> (Legge sul CO<sub>2</sub>)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20070501-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.71
 
 (Legge sul CO2)
-dell’8 ottobre 1999 (Stato 1° maggio 2007)
+dell’8 ottobre 1999 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 e 89 della Costituzione federale1;
@@ -54,7 +54,8 @@ fossili messi in commercio in Svizzera allo scopo di utilizzarne l’energia.
 laborazione con gli ambienti interessati.
 6 Il Consiglio federale sottopone per tempo all’Assemblea federale proposte relative
 
-agli obiettivi di riduzione da attuare dopo il 2010. Consulta dapprima le cerchie interessate.
+agli obiettivi di riduzione da attuare dopo il 2010. Consulta dapprima le cerchie
+interessate.
 RU 2000 979
 1
 RS 101
@@ -67,10 +68,9 @@ FF 1997 III 370
 
 Imposte
 
-7 Nel computo delle emissioni di CO2 ai sensi della presente legge, il Consiglio federale può tenere adeguatamente conto delle diminuzioni delle emissioni conseguite
-all’estero e finanziate dalla Svizzera o da imprese con sede in Svizzera. Definisce le
-esigenze e in tale ambito tiene conto dei criteri riconosciuti a livello internazionale.
+7 Nel computo delle emissioni di CO2 ai sensi della presente legge, il Consiglio
 
+federale può tenere adeguatamente conto delle diminuzioni delle emissioni conseguite all’estero e finanziate dalla Svizzera o da imprese con sede in Svizzera. Definisce le esigenze e in tale ambito tiene conto dei criteri riconosciuti a livello internazionale.
 Art. 3
 
 Mezzi
@@ -116,7 +116,8 @@ Introduzione della tassa
 
 1 Se si può prevedere che i provvedimenti di cui all’articolo 3 capoverso 1, da soli,
 
-non permetteranno di raggiungere l’obiettivo di riduzione, il Consiglio federale introduce la tassa CO2.
+non permetteranno di raggiungere l’obiettivo di riduzione, il Consiglio federale
+introduce la tassa CO2.
 2 In tale ambito il Consiglio federale tiene segnatamente conto:
 
 2
@@ -129,7 +130,9 @@ b.
 
 dei provvedimenti presi da altri Stati;
 
-Riduzione delle emissioni di CO2 - LF
+641.71
+
+Legge sul CO2
 
 c.
 
@@ -138,8 +141,6 @@ dei prezzi dei carburanti e dei combustibili negli Stati limitrofi;
 d.
 
 della capacità concorrenziale dell’economia e di singoli settori.
-
-641.71
 
 3 Il Consiglio federale può introdurre la tassa al più presto nel 2004.
 4 Può introdurre la tassa in modo graduale. Stabilisce in anticipo la data d’applica-
@@ -196,8 +197,8 @@ b.
 diversi consumatori di combustibili e carburanti fossili insieme;
 
 RS 641.61
-Nuovo testo giusta il n. 10 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 10 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 RS 631.0
 RS 641.61
 
@@ -256,10 +257,12 @@ il tasso prevedibile di crescita della produzione.
 
 rale può negare la restituzione se ne derivano oneri amministrativi sproporzionati
 rispetto all’importo da restituire.
-6 Chi non rispetta gli impegni assunti nei confronti della Confederazione deve pa-
+6 Chi
 
-gare a posteriori la tassa dalla quale era stato esentato, compresi gli interessi. L’obbligo del pagamento si prescrive cinque anni dopo la determinazione dell’obbligo
-fiscale. Inoltre l’autorità fiscale può esigere in ogni momento la prestazione di garanzie.
+non rispetta gli impegni assunti nei confronti della Confederazione deve
+pagare a posteriori la tassa dalla quale era stato esentato, compresi gli interessi.
+L’obbligo del pagamento si prescrive cinque anni dopo la determinazione dell’obbligo fiscale. Inoltre l’autorità fiscale può esigere in ogni momento la prestazione di
+garanzie.
 Art. 10
 
 Utilizzazione del prodotto della tassa
@@ -267,9 +270,41 @@ Utilizzazione del prodotto della tassa
 1 Per prodotto della tassa si intendono gli introiti complessivi provenienti dalla tassa
 
 CO2 previa detrazione dei costi di esecuzione e compresi gli interessi.
-2 Il prodotto della tassa è distribuito alla popolazione e all’economia in funzione
+1bis Un terzo del prodotto della tassa, ma al massimo 200 milioni di franchi l’anno, è
 
-degli importi che hanno versato.
+utilizzato per provvedimenti di riduzione delle emissioni di CO2 negli edifici. Entro
+tale limite la Confederazione concede ai Cantoni aiuti finanziari globali per:
+
+7
+
+4
+
+a.
+
+il risanamento energetico di edifici esistenti abitativi e di servizi;
+
+b.
+
+la promozione delle energie rinnovabili, del recupero del calore residuo e
+della tecnica degli edifici per un importo massimo pari a un terzo del prodotto della tassa a destinazione vincolata l’anno.7
+
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+
+641.71
+
+Legge sul CO2
+
+1ter L’ammontare degli aiuti finanziari di cui al capoverso 1bis dipende dall’efficacia
+dei provvedimenti.8
+1quater L’erogazione degli aiuti finanziari ai Cantoni è limitata a dieci anni dall’entrata in vigore della modifica del 12 giugno 2009 della presente legge. Cinque anni
+dopo l’entrata in vigore, il Consiglio federale presenta all’attenzione del Parlamento
+un rapporto sull’efficacia degli aiuti finanziari.9
+2 Il rimanente prodotto della tassa è distribuito in funzione degli importi versati dalla
+
+popolazione e dall’economia.10
+2bis Il prodotto della tassa previsto per il 2009 e il 2010 sarà distribuito nel 2010.11
 3 La quota destinata alla popolazione è distribuita in misura uguale a tutte le persone
 
 fisiche. Il Consiglio federale disciplina le modalità e la procedura di distribuzione.
@@ -277,24 +312,13 @@ Può incaricare della distribuzione i Cantoni, enti di diritto pubblico o privat
 adeguato indennizzo.
 4 La quota destinata all’economia è versata ai datori di lavoro in funzione della
 
-massa salariale determinante dei dipendenti (art. 5 LF del 20 dic. 19467 su
+massa salariale determinante dei dipendenti (art. 5 della LF del 20 dic. 194612 su
 l’assicurazione per la vecchiaia e per i superstiti, LAVS) per il tramite delle Casse di
 compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
 5 Chi è esentato dalla tassa sul CO2 in virtù dell’articolo 9 non ha diritto a restitu-
 
 zioni ai sensi del capoverso 4.
-
-7
-
-4
-
-RS 831.10
-
-Riduzione delle emissioni di CO2 - LF
-
 Art. 11
-
-641.71
 
 Procedura
 
@@ -302,11 +326,45 @@ Procedura
 
 della tassa sul carbone. Per l’importazione e l’esportazione si applicano le disposizioni procedurali della legislazione doganale.
 2 La riscossione e la restituzione della tassa sugli altri agenti energetici fossili sono
-disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 19968
+disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 199613
 sull’imposizione degli oli minerali.
-3 Il Consiglio federale può delegare a organizzazioni idonee compiti esecutivi in re-
+3 Il Consiglio federale può delegare a organizzazioni idonee compiti esecutivi in
 
-lazione con la procedura d’esenzione.
+relazione con la procedura d’esenzione.
+
+8
+
+9
+
+10
+
+11
+
+12
+13
+
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di
+misure di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+Introdotto dall’art. 10 della LF del 25 set. 2009 sulle misure temporanee di stabilizzazione
+congiunturale nei settori del mercato del lavoro, delle tecnologie dell’informazione e
+della comunicazione nonché del potere d’acquisto, in vigore dal 1° gen. 2010 fino al
+31 dic. 2011 (RU 2009 5043; FF 2009 4985).
+RS 831.10
+RS 641.61
+
+5
+
+641.71
+
+Imposte
+
 4 I rimedi giuridici sono retti dagli articoli 34 segg. della legge federale del 21 giu-
 
 gno 1996 sull’imposizione degli oli minerali.
@@ -354,28 +412,29 @@ una pena più severa da un’altra disposizione.
 2 In casi gravi o di recidiva può essere pronunciata la multa sino a 30 000 franchi o
 
 sino al valore della tassa messa in pericolo, purché ne risulti un importo più elevato.
-8
-
-RS 641.61
-
-5
-
-641.71
 Art. 14
-
-Imposte
 
 Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22
 
-marzo 19749 sul diritto penale amministrativo.
+marzo 197414 sul diritto penale amministrativo.
 2 L’Amministrazione federale delle dogane è l’autorità competente per il persegui-
 
 mento e il giudizio delle infrazioni.
 3 Se il fatto costituisce contemporaneamente un’infrazione giusta il capoverso 1 e
 
 un’infrazione doganale o un’infrazione per il cui perseguimento è competente l’Amministrazione federale delle dogane in base a un altro atto normativo federale in
+14
+
+6
+
+RS 313.0
+
+641.71
+
+Legge sul CO2
+
 materia di tasse, è pronunciata la pena prevista per l’infrazione più grave, aumentata
 proporzionalmente.
 Art. 15
@@ -387,9 +446,20 @@ Esecuzione
 disposizioni esecutive. Prima dell’emanazione delle disposizioni esecutive, consulta
 i Cantoni e le cerchie interessate.
 2 Per determinati compiti esso può fare capo ai Cantoni e a organizzazioni private.
-3 Nella misura in cui la difesa integrata lo esiga, il Consiglio federale disciplina me-
+3 Nella misura in cui la difesa integrata lo esiga, il Consiglio federale disciplina
 
-diante ordinanza le deroghe alle disposizioni della presente legge.
+mediante ordinanza le deroghe alle disposizioni della presente legge.
+Art. 15bis15
+
+Versamento del prodotto della tassa a destinazione vincolata
+
+1 Il versamento degli aiuti finanziari globali di cui all’articolo 10 capoverso 1bis
+
+lettera a avviene sulla base di un accordo programmatico con i Cantoni, i quali
+garantiscono un’attuazione armonizzata.
+2 Il versamento degli aiuti finanziari globali di cui all’articolo 10 capoverso 1bis
+
+lettera b avviene giusta l’articolo 15 della legge del 26 giugno 199816 sull’energia.
 Art. 16
 
 Disposizione transitoria
@@ -404,12 +474,23 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200010
+Data dell’entrata in vigore: 1° maggio 200017
 
-9
-10
+15
 
-6
+16
+17
 
-RS 313.0
-DCF del 5 apr. 2000 (RU 2000 985).
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+RS 730.0
+DCF del 5 apr. 2000.
+
+7
+
+641.71
+
+8
+
+Imposte
