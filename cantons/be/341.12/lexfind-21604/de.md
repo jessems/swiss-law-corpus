@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119215/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ beschliesst:
 Art. 1 [Fassung vom 30. 11. 2005]
 Grundlage
 Der Vollzug von Freiheitsstrafen in der besonderen Vollzugsform des Electronic Monitoring ist im Rahmen
-der Bewilligung des Schweizerischen Bundesrates vom 14. Dezember 2007 [Fassung vom 16. 4. 2008]
+der Bewilligung des Schweizerischen Bundesrates vom 4. Dezember 2009 [Fassung vom 23. 12. 2009]
 möglich.
 Art. 2
 Anwendungsbereich
@@ -84,8 +84,9 @@ gewähren;
 
 c
 
-die dauerhafte Unterkunft der verurteilten Person über einen freigeschalteten Telefonanschluss
-verfügt; [Fassung vom 16. 4. 2008]
+die dauerhafte Unterkunft der verurteilten Person die elektronische Datenübertragung des
+Überwachungsgeräts mittels Festnetzanschluss oder mittels Mobilfunkempfang zulässt; [Fassung
+vom 23. 12. 2009]
 
 d
 
@@ -117,62 +118,59 @@ i
 
 die verurteilte Person nicht als flucht- oder gemeingefährlich eingestuft wird.
 
-Art. 5 [Fassung vom 18. 12. 2002]
+Art. 5
 Verfahren
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter kann der verurteilten Person, gestützt auf
+1 Die Einweisungs- und Vollzugsbehörde im Sinne von Artikel 11a Absatz 1 der Verordnung vom 5. Mai
 
-deren Antrag, im Rahmen von Artikel 2 Absatz 1 Buchstabe a den Vollzug der Freiheitsstrafe in der
-besonderen Vollzugsform des Electronic Monitoring bewilligen.
-2 Das Amt für Freiheitsentzug und Betreuung kann der verurteilten Person, gestützt auf deren Antrag, im
+2004 über den Straf- und Massnahmenvollzug (SMVV [BSG 341.11]) kann der verurteilten Person,
+gestützt auf deren Antrag, den Vollzug einer Freiheitsstrafe im Sinne von Artikel 2 in der besonderen
+Vollzugsform des Electronic Monitoring bewilligen. [Fassung vom 23. 12. 2009]
+2 Der Entscheid erfolgt mit Verfügung. [Fassung vom 23. 12. 2009]
+3 ... [Aufgehoben am 23. 12. 2009]
 
-Rahmen des Artikels 2 Absatz 1 Buchstabe b den Übertritt aus dem Normalvollzug in die besondere
-Vollzugsform des Electronic Monitoring bewilligen.
-3 Die Regierungsstatthalterin oder der Regierungsstatthalter teilt dem Amt für Freiheitsentzug und
-
-Betreuung ihren/seinen Entscheid mit.
 Art. 5a [Eingefügt am 18. 12. 2002]
 Fristen
 1 Das Gesuch für den Vollzug einer Freiheitsstrafe in der besonderen Vollzugsform des Electronic
 
-Monitoring ist innerhalb von zehn Tagen nach der Aufforderung zum Strafantritt beim zuständigen
-Regierungsstatthalteramt zu stellen.
+Monitoring ist innerhalb von zehn Tagen nach der Aufforderung zum Strafantritt bei der Einweisungs- und
+Vollzugsbehörde [Fassung vom 23. 12. 2009] zu stellen.
 2 Das Gesuch um Übertritt aus dem Normalvollzug in die besondere Vollzugsform des Electronic
 
-Monitoring ist schriftlich, bis spätestens drei Monate vor Übertritt, beim Amt für Freiheitsentzug und
-Betreuung einzureichen.
+Monitoring ist schriftlich, bis spätestens drei Monate vor Übertritt, bei der Einweisungs- und
+Vollzugsbehörde [Fassung vom 23. 12. 2009] einzureichen.
 Art. 6
 Vollzugsprogramm
-1 Das Amt für Freiheitsentzug und Betreuung legt in Zusammenarbeit mit der verurteilten Person das
+1 Die Abteilung Bewährungshilfe und alternativer Strafvollzug (ABaS) des Amts für Freiheitsentzug und
 
+Betreuung [Fassung vom 23. 12. 2009] legt in Zusammenarbeit mit der verurteilten Person das
 Vollzugsprogramm fest.
-2 Das Vollzugsprogramm bestimmt den vorgesehenen Tages- resp. Wochenablauf und regelt die Termine
+2 Ausbildungs- und Freizeit, Sport und andere Aktivitäten, die allfällige obligatorische Teilnahme an
 
-des Hausarrests, die Arbeits-, Ausbildungs- und Freizeit, Sport- und andere Aktivitäten, die allfällige
-obligatorische Teilnahme an Einzel- oder Gruppentherapien sowie an besonderen Erziehungs- oder
-Schulungsprogrammen.
+Einzel- oder Gruppentherapien und an besonderen Erziehungs- oder Schulungsprogrammen sowie die
+psychosoziale Beratung und Betreuung. [Fassung vom 23. 12. 2009]
 3 Die verurteilte Person bestätigt das Vollzugsprogramm mit ihrer Unterschrift.
 
-Art. 7 [Fassung vom 16. 4. 2008]
+Art. 7 [Fassung vom 23. 12. 2009]
 Durchführung des Vollzugs
-Die Durchführung des Vollzugs in der besonderen Vollzugsform des Electronic Monitoring wird durch das
-Amt für Freiheitsentzug und Betreuung begleitet und beaufsichtigt. Das Amt ist insbesondere auch
-verantwortlich für die psychosoziale Beratung und Betreuung der verurteilten Person in ihrem sozialen
+Die Durchführung des Vollzugs in der besonderen Vollzugsform des Electronic Monitoring wird durch die
+ABaS begeleitet und beaufsichtigt. Sie ist insbesondere auch verantwortlich für die psychosoziale
+Beratung und Betreuung der verurteilten Person in ihrem sozialen Umfeld.
 
-Umfeld.
 Art. 8
 Freie Zeit
-1 Die Dauer der ausserhalb der Wohnung zur freien Verfügung stehenden Zeit richtet sich nach der
+1 Die Dauer der ausserhalb der Wohnung zur freien Verfügung stehenden Zeit richtet sich nach der in der
 
-bereits in der besonderen Vollzugsform des Electronic Monitoring vollzogenen Strafdauer und beträgt:
-[Einleitungssatz Fassung vom 18. 12. 2002]
+besonderen Vollzugsform des Electronic Monitoring vollzogenen Strafdauer. [Fassung vom 23. 12. 2009]
+2 Im Vollzug von Electronic Monitoring im Sinne von Artikel 2 Absatz 1 Buchstabe a beträgt die frei zur
 
+Verfügung stehende Zeit: [Fassung vom 23. 12. 2009]
 a
 
 in den Wochen 1 bis 8: 4 Stunden samstags und 4 Stunden sonntags;
 
 b
 
-in den Wochen 9 bis 16: 6 Stunden samstags und 6 Stunden sonntags:
+in den Wochen 9 bis 16: 6 Stunden samstags und 6 Stunden sonntags;
 
 c
 
@@ -186,62 +184,72 @@ e
 
 ab Woche 33: von Freitag 17.00 Uhr bis Montag 08.00 Uhr.
 
-2 Öffentliche Feiertage gelten als Sonntage.
-3 Geht die verurteilte Person an Samstagen oder Sonntagen einer Arbeit nach, kann die ausserhalb der
+3 Im Vollzug von Electronic Monitoring im Sinne von Artikel 2 Absatz 1 Buchstabe b beträgt die frei zur
 
-Wohnung zur freien Verfügung stehende Zeit auf andere Wochentage gelegt werden.
+Verfügung stehende Zeit: [Fassung vom 23. 12. 2009]
+a
+
+in den Wochen 1 bis 8: 8 Stunden samstags und 8 Stunden sonntags;
+
+b
+
+in den Wochen 9 bis 16: von Samstag 06.00 Uhr bis Sonntag 24.00 Uhr;
+
+c
+
+ab Woche 17: von Freitag 17.00 Uhr bis Montag 08.00 Uhr.
+
+4 Öffentliche Feiertage gelten als Sonntage. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und
+
+3]
+5 Geht die verurteilte Person an Samstagen oder Sonntagen einer Arbeit nach, kann die ausserhalb der
+
+Wohnung zur freien Verfügung stehende Zeit auf andere Wochentage gelegt werden. [Die Absätze 4 und 5
+entsprechen den bisherigen Absätzen 2 und 3]
+
 Art. 9
 Pflichten der verurteilten Person
-1 Die verurteilte Person hat die Weisungen des Regierungsstatthalteramts und des Amtes für
+1 Die verurteilte Person hat die Weisungen der Einweisungs- und Vollzugsbehörde und der ABaS strikte
 
-Freiheitsentzug [Fassung vom 18. 12. 2002] und Betreuung strikte einzuhalten.
+einzuhalten. [Fassung vom 23. 12. 2009]
 2 Erkennt die verurteilte Person, dass sie das Vollzugsprogramm nicht wird einhalten können, so hat sie
 
-dies der zuständigen Stelle des Amtes für Freiheitsentzug und Betreuung unverzüglich und vorgängig
-mitzuteilen.
-3 Sie teilt der zuständigen Stelle des Amtes für Freiheitsentzug und Betreuung zudem unverzüglich jeden
+dies der ABaS [Fassung vom 23. 12. 2009] unverzüglich und vorgängig mitzuteilen.
+3 Sie teilt der ABaS [Fassung vom 23. 12. 2009] zudem unverzüglich jeden im Verlaufe des Vollzuges in
 
-im Verlaufe des Vollzuges in der Form des Electronic Monitoring eintretenden Verlust der Arbeit,
-Ausbildungsmöglichkeit oder Beschäftigung mit.
+der Form des Electronic Monitoring eintretenden Verlust der Arbeit, Ausbildungsmöglichkeit oder
+Beschäftigung mit.
 Art. 10 [Fassung vom 16. 4. 2008]
 Bedingte Entlassung
 Sind zwei Drittel, mindestens jedoch drei Monate der unbedingten Strafe vollzogen, kann die
-Bewilligungsbehörde die verurteilte Person bedingt entlassen. Das Verfahren richtet sich nach den
-Vorschriften des StGB.
+Einweisungs- und Vollzugsbehörde [Fassung vom 23. 12. 2009] die verurteilte Person bedingt entlassen.
+Das Verfahren richtet sich nach den Vorschriften des StGB.
 Art. 11
 Verwarnung, Abbruch
-1 Bei einem leichten Verstoss gegen Vollzugsanordnungen wird die verurteilte Person durch die
+1 Bei einem leichten Verstoss gegen Vollzugsanordnungen wird die verurteilte Person durch die ABaS
 
-zuständige Stelle des Amtes für Freiheitsentzug und Betreuung schriftlich verwarnt.
-2 Bei einem schweren Verstoss gegen Vollzugsanordnungen verfügt der Regierungsstatthalter oder die
+[Fassung vom 23. 12. 2009] schriftlich verwarnt.
+2 Bei einem schweren Verstoss gegen Vollzugsanordnungen verfügt die Einweisungs- und
 
-Regierungsstatthalterin die Einschränkung der freien Zeit oder den Abbruch der besonderen Vollzugsform
-des Electronic Monitoring. Bei Personen, die vom Normalvollzug in die besondere Vollzugsform
-übergetreten sind, obliegt dies dem Amt für Freiheitsentzug und Betreuung. [Fassung vom 18. 12. 2002]
+Vollzugsbehörde auf Antrag der ABaS die Einschränkung der freien Zeit oder den Abbruch der
+besonderen Vollzugsform des Electronic Monitoring. [Fassung vom 23. 12. 2009]
 3 Als schwerer Verstoss gelten wiederholte leichte Verstösse, Missbrauch des Vertrauens oder
 
 Täuschung von zuständigen Vollzugsorganen und Manipulation an technischen Kontrolleinrichtungen.
 4 Der Abbruch ist ebenfalls zu verfügen, wenn die verurteilte Person auf die Durchführung der besonderen
 
-Vollzugsform verzichtet, oder sobald eine der Voraussetzungen nach Artikel 4 dieser Verordnung nicht
-mehr erfüllt ist.
+Vollzugsform verzichtet, wenn sie die Vollzugskosten wiederholt nicht fristgerecht bezahlt oder sobald eine
+der Voraussetzungen nach Artikel 4 nicht mehr erfüllt ist. [Fassung vom 23. 12. 2009]
 5 Die Reststrafe wird in Halbgefangenschaft oder im Normalvollzug vollzogen.
 
 Art. 12
-Mitteilungen
-1 Das Amt für Freiheitsentzug und Betreuung meldet dem Regierungsstatthalteramt unverzüglich
-
-Vorkommnisse, die den Abbruch der besonderen Vollzugsform nach sich ziehen können.
-
-2 Das Regierungsstatthalteramt meldet dem Amt für Freiheitsentzug und Betreuung den Abbruch der
-
-besonderen Vollzugsform.
+... [Aufgehoben am 23. 12. 2009]
 Art. 13
 Unterbrechung des Vollzugs
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter bzw. das Amt für Freiheitsentzug und
+1 Die Einweisungs- und Vollzugsbehörde [Fassung vom 23. 12. 2009] darf den Vollzug der besonderen
 
-Betreuung darf den Vollzug der besonderen Vollzugsform des Electronic Monitoring nur aus wichtigen
-Gründen unterbrechen. [Fassung vom 18. 12. 2002]
+Vollzugsform des Electronic Monitoring nur aus wichtigen Gründen unterbrechen. [ Fassung vom 18. 12.
+2002]
 2 Als wichtige Gründe gelten ausserordentliche persönliche, familiäre oder durch die Arbeit, Ausbildung
 
 oder Beschäftigung bedingte Gründe.
@@ -249,21 +257,23 @@ Art. 14
 Versicherung
 Die verurteilte Person hat für die Dauer des Strafvollzugs in der besonderen Vollzugsform des Electronic
 Monitoring [Fassung vom 18. 12. 2002] selbst für genügenden Versicherungsschutz zu sorgen.
-Art. 15
+Art. 15 [Fassung vom 23. 12. 2009]
 Kosten
-1 Die beim Telefonanschluss vor Ort durch den Vollzug von Freiheitsstrafen in der besonderen
+1 Die beim Festnetztelefonanschluss vor Ort durch den Vollzug der Freiheitsstrafe in der besonderen
 
 Vollzugsform des Electronic Monitoring zusätzlich anfallenden Kosten trägt die verurteilte Person.
-[Fassung vom 18. 12. 2002]
-2 Erzielt die verurteilte Person während der Vollzugszeit mit ihrer Arbeit, Ausbildung oder Beschäftigung
+2 Werden zur Überwachung Geräte mit Mobilfunktechnologie eingesetzt, leistet die verurteilte Person
 
-ein Entgelt, so leistet sie einen Kostenbeitrag von Fr. 20.- pro Vollzugstag. Das Amt für Freiheitsentzug
-und Betreuung regelt das Inkasso.
-3 Die Regierungsstatthalterin oder der Regierungsstatthalter bzw. das Amt für Freiheitsentzug und
+einen Betrag von zwei Franken pro Vollzugstag. Die ABaS regelt das Inkasso.
+3 Erzielt die verurteilte Person während der Vollzugszeit mit ihrer Arbeit, Ausbildung oder Beschäftigung
 
-Betreuung verfügt unter Berücksichtigung der finanziellen Verhältnisse auf Antrag der verurteilten Person
-den Erlass einer teilweisen oder ganzen Kostenbeteiligung. [Fassung vom 18. 12. 2002]
-4 Die übrigen Kosten des Vollzugs trägt die Polizei- und Militärdirektion.
+ein Entgelt, so leistet sie einen Kostenbeitrag von 20 Franken pro Vollzugstag. Die ABaS regelt das
+Inkasso.
+4 Die Einweisungs- und Vollzugsbehörde erlässt auf Antrag der verurteilten Person und unter
+
+Berücksichtigung der finanziellen Verhältnisse die teilweise oder ganze Kostenbeteiligung an den
+Vollzugskosten im Sinne von Absatz 3. Sie holt dazu die Stellungnahme der ABaS ein.
+5 Die übrigen Kosten des Vollzugs trägt die Polizei- und Militärdirektion.
 
 Art. 16 [Fassung vom 29. 10. 2008]
 Rechtsschutz
@@ -287,8 +297,8 @@ Anhang
 26.5.1999 V
 BAG 99–55, in Kraft am 1. 9. 1999
 Änderungen
-18.12.2002 V
 
+18.12.2002 V
 BAG 03–13, in Kraft am 1. 9. 2002
 II.
 Übergangsbestimmung
@@ -314,3 +324,8 @@ deren Inkrafttreten ausgesprochen worden und noch nicht oder nicht ganz vollzoge
 Strafverbüssung von maximal 360 Stunden in der Form der gemeinnützigen Arbeit erfolgen.
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+23.12.2009 V
+BAG 10–12, in Kraft am 1. 1. 2010
+Übergangsbestimmung
+Diese Änderung ist auch auf Freiheitsstrafen im Sinne von Artikel 2 Absatz 1 anwendbar, die vor deren
+Inkrafttreten ausgesprochen worden und noch nicht oder nicht ganz vollzogen sind.
