@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Reglement über die Jägerprüfung"
 lang: "de"
-version: "2000-08-18"
-source: "https://www.lexfind.ch/tolv/84542/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/84544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -15,118 +15,127 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 der Kantonalen Jagd- und Wildschutzverordnung (JV) vom 20. Dezember 1989[^2]
+gestützt auf § 46 der Kantonalen Jagd- und Wildschutzverordnung (JV) vom 20. Dezember 1989,[^2]
 
 beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Organisation
+###### § 1[^3] Organisation
 
 <sup>1</sup> Jagdlehrgang und Jägerprüfung werden in einem zweijährigen Turnus durchgeführt.
 
-<sup>2</sup> Der Jagdlehrgang wird durch einen Fachausschuss des Schwyzer Kantonalen Patentjägerverbandes, in dem der Jagdverwalter von Amtes wegen Einsitz hat, organisiert. Der Ausbildungsstoff richtet sich nach den Anforderungen für die Prüfung über die theoretischen Kenntnisse gemäss Anhang I zu diesem Reglement.
+<sup>2</sup> Der Jagdlehrgang wird durch einen Fachausschuss des Schwyzer Kantonalen Patentjägerverbandes, in dem der Jagdverwalter oder die Jagdverwalterin von Amtes wegen Einsitz hat, organisiert. Der Ausbildungsstoff richtet sich nach den Anforderungen gemäss den Anhängen zu diesem Reglement.
 
-<sup>3</sup> Die Durchführung der Jägerprüfung obliegt der Jagdprüfungskommission (§ 5 JV).
+<sup>3</sup> Die Durchführung der Jägerprüfung obliegt der Jägerprüfungskommission (§ 5 JV).
 
-###### § 2[^3] Prüfungsausweis
+###### § 2[^4] Jägerprüfungsausweis
 
-<sup>1</sup> Der Nachweis über die bestandene Prüfung wird durch den Jägerprüfungsausweis erbracht.
+<sup>1</sup> Der Nachweis über die bestandene Jägerprüfung wird durch den Jägerprüfungsausweis erbracht.
 
-<sup>2</sup> Die Jägerprüfungsausweise aller Kantone, des Fürstentums Lichtenstein sowie der Bundesländer Deutschlands und Österreichs sind im Kanton Schwyz anerkannt.
+<sup>2</sup> Die Jägerprüfungsausweise aller Kantone, des Fürstentums Liechtenstein sowie der Bundesländer Deutschlands und Österreichs sind unter Vorbehalt von Abs. 3 im Kanton Schwyz anerkannt.
 
-###### § 3[^4] Anmeldung
+<sup>3</sup> Nicht anerkannt werden:
 
-<sup>1</sup> Die Anmeldung zur Jägerprüfung hat zu Beginn des Jagdlehrganges zu erfolgen.
+- a) nach dem 1. Januar 2010 ausgestellte ausserkantonale und ausländische Jägerprüfungsausweise, wenn deren Inhaberin oder Inhaber zum Zeitpunkt der Ausstellung nicht mindestens drei Jahre in einem anderen Kanton oder im betreffenden Land Wohnsitz hatte,
+- b) Jägerprüfungsausweise, solange im Wohnsitzkanton oder Wohnsitzland ein Patent verweigert wird oder die Jagdberechtigung entzogen ist.
 
-<sup>2</sup> Mit der Anmeldung zum Jagdlehrgang hat jeder Teilnehmer den Nachweis über den Abschluss einer Jägerhaftpflichtversicherung zu erbringen.
+###### § 3[^5] Anmeldung
 
-<sup>3</sup> Die Anmeldefrist sowie die einzureichenden Unterlagen werden im Amtsblatt des Kantons Schwyz veröffentlicht.
+<sup>1</sup> Der Jagdlehrgang ist im Amtsblatt des Kantons Schwyz zu veröffentlichen.
+
+<sup>2</sup> Die Teilnahme am Jagdlehrgang erfordert den Nachweis über eine ausreichende Jägerhaftpflichtversicherung.
 
 # II. Jagdlehrgang
 
-###### § 4 Durchführung
+###### § 4[^6] Führen von Jagdwaffen
 
-<sup>1</sup> Der Jagdlehrgang wird zwischen der Eintrittsprüfung und der Prüfung über die theoretischen Kenntnisse absolviert.
+<sup>1</sup> Während der Dauer des Jagdlehrganges sind die Auszubildenden nicht berechtigt, auf Wild zu schiessen.
 
-<sup>2</sup> Zu Beginn des Jagdlehrganges hat jeder Teilnehmer den Nachweis über den Abschluss einer Jägerhaftpflichtversicherung zu erbringen.
+<sup>2</sup> Das Führen von Jagdwaffen ist den Auszubildenden nur zu Trainings- und Prüfungszwecken auf offiziellen Jagdschiessständen gestattet.
 
-<sup>3</sup> Die Jagdlehrgänger sind im jagdpraktischen Teil nicht berechtigt, Jagdwaffen zu führen und auf Wild zu schiessen.
+###### § 5[^7] Pflichtleistungen
 
-###### § 5[^5] Pflichtfächer
-
-<sup>1</sup> Innerhalb des Jagdlehrganges hat jeder Jagdlehrgänger die folgenden Pflichtleistungen zu erbringen:
+<sup>1</sup> Innerhalb des Jagdlehrganges haben die Auszubildenden die folgenden Pflichtleistungen zu erbringen:
 
 - a) 40 Stunden Hegetätigkeit;
 - b) Teilnahme an den Instruktionskursen;
-- c) zwei Begleitungen auf Wildhuttouren;
+- c) zwei Ausbildungsveranstaltungen mit der Wildhut;
 - d) je vier Tage Jägerbegleitung während der Hoch- und der Niederwildjagd; Nachweis über das Aufbrechen eines Schalenwildes.
 
-<sup>2</sup> Für die Pflichtleistungen gemäss den Buchstaben a bis c erstellt die Jagdverwaltung ein verbindliches Programm. Die Teilnahme ist vom entsprechenden Verantwortlichen zu bestätigen. Die Tätigkeiten gemäss Buchstabe d sind vom begleitenden Jäger im Leistungsheft zu bestätigen.
+<sup>2</sup> Für die Pflichtleistungen gemäss den Buchstaben a bis c erstellt die Jägerprüfungskommission ein verbindliches Programm. Die Teilnahme ist von den Ausbildungskräften im Leistungsheft zu bestätigen.
+
+<sup>3</sup> Die Tätigkeiten gemäss Buchstabe d sind von der begleitenden Jägerin oder vom begleitenden Jäger im Leistungsheft zu bestätigen.
+
+<sup>4</sup> Die Erfüllung der Pflichtleistungen nach Abs. 1 ist Voraussetzung für die Zulassung zur Theorieprüfung.
 
 # III. Jägerprüfung
 
-###### § 6 Umfang
+###### § 6[^8] Umfang
 
 <sup>1</sup> Die Jägerprüfung setzt sich zusammen aus:
 
 - a) der Eintrittsprüfung;
 - b) der Schiessprüfung;
-- c) der Prüfung über die theoretischen Kenntnisse.
+- c) der Theorieprüfung.
 
-<sup>2</sup> Wer eine Teilprüfung nicht besteht, gilt als durchgefallen und wird von den weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JV).
+<sup>2</sup> Wer eine dieser Prüfungen nicht besteht, gilt als durchgefallen und wird vom Jagdlehrgang und weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JV).
 
-###### § 7 Eintrittsprüfung
+###### § 7[^9] Eintrittsprüfung
 
-<sup>1</sup> In der Eintrittsprüfung soll sich der Jagdlehrgänger über die erforderlichen Grundkenntnisse für den Einstieg in den Jagdlehrgang ausweisen.
+<sup>1</sup> In der Eintrittsprüfung haben sich die Auszubildenden über die erforderlichen Grundvoraussetzungen für den Jagdlehrgang auszuweisen.
 
-<sup>2</sup> Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet. Sie kann im gleichen Jagdlehrgang nicht wiederholt werden.
+<sup>2</sup> Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet.
 
-###### § 8 Schiessprüfung
+<sup>3</sup> Das Erfüllen der Eintrittsprüfung ist Voraussetzung für die Teilnahme am Jagdlehrgang.
 
-<sup>1</sup> In der Schiessprüfung hat sich der Jagdlehrgänger über die Waffenhandhabung sowie die Treffsicherheit mit Büchse und Flinte auszuweisen. Sie kann einmal wiederholt werden.
+###### § 8[^10] Schiessprüfung
 
-<sup>2</sup> Das Prüfungsprogramm sowie die Anforderungen sind im Anhang II festgehalten.
+<sup>1</sup> Die Schiessprüfung setzt sich zusammen aus zwei Modulen:
 
-###### § 9 Prüfung über die theoretischen Kenntnisse – a) Inhalt
+- a) Waffenhandhabung und Sicherheit,
+- b) praktische Schiessprüfung mit Büchse und Flinte.
 
-<sup>1</sup> Die Prüfung über die theoretischen Kenntnisse besteht aus folgenden Teilgebieten:
+<sup>2</sup> Die praktische Schiessprüfung mit Büchse und Flinte kann gleichentags einmal wiederholt werden.
+
+<sup>3</sup> Das Prüfungsprogramm sowie die Anforderungen sind in den Anhängen II und III festgehalten.
+
+###### § 9[^11] Theorieprüfung – a) Inhalt
+
+<sup>1</sup> Die Theorieprüfung besteht aus folgenden Fächern:
 
 - a) Jagdrecht;
 - b) Wildkunde und Wildkrankheiten;
-- c) Waffen und Munition (Kenntnis und Umgang);
+- c) Waffen und Munition;
 - d) Ökologie und Hege;
 - d) Jagdausübung; Jagdhunde.
 
-<sup>2</sup> Die einzelnen Teilgebiete sind im Anhang I näher umschrieben.
+<sup>2</sup> Die einzelnen Fächer sind im Anhang I umschrieben.
 
-<sup>3</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Das Mittel der beiden Positionsnoten ergibt zusammen die Fachnote.
+<sup>3</sup> Jedes Fach wird jeweils schriftlich und mündlich geprüft.
 
-###### § 10 b) Bewertung
+###### § 10[^12] b) Bewertung
 
-<sup>1</sup> Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt mit folgenden Noten:
+<sup>1</sup> Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit den Noten 1 bis 6. 1 ist die schlechteste, 6 die beste Note. Halbe Noten sind erlaubt.
 
-| Note 6 = ausgezeichnet | Note 4 = genügend |
-|---|---|
-| Note 5,5 = sehr gut | Note 3 = ungenügend |
-| Note 5 = gut | Note 2 = schwach |
-| Note 4,5 = ziemlich gut | Note 1 = unbrauchbar |
+<sup>2</sup> Die Note eines Faches setzt sich zusammen aus der schriftlichen und der mündlichen Teilnote.
 
-<sup>2</sup> Noten unter 4,0 werden abgerundet.
+<sup>3</sup> Die Gesamtnote der Theorieprüfung entspricht dem Notendurchschnitt aller Fächer.
 
-###### § 11 c) Bestehen der Prüfung
+###### § 11[^13] c) Bestehen der Prüfung
 
-<sup>1</sup> Die Prüfung gilt als bestanden, wenn die Schlussnote den Wert von 4,0 nicht unterschreitet und in keinem Prüfungsfach eine Note von weniger als 4,0 erreicht wird.
+Die Prüfung gilt als bestanden, wenn die Gesamtnote den Wert von 4.0 nicht unterschreitet und
 
-###### § 12 d) Nichtbestehen der Prüfung
+- a) in keinem Fach eine Note von weniger als 4.0 erreicht wurde und
+- b) nicht mehr als zwei aller mündlichen und schriftlichen Teilprüfungen mit einer 3.0 oder weniger bewertet wurden.
 
-Beträgt der Durchschnitt aller Noten weniger als 4,0 oder erhielt der Kandidat zweimal eine 3,0 oder einmal eine 2,0 bzw. 1,0, so ist die Prüfung nicht bestanden.
+###### § 12[^14]
 
-###### § 13 e) Wiederholung von Teilfächern
+###### § 13[^15] e) Wiederholung einzelner Fächer
 
-<sup>1</sup> Erreicht der Kandidat im Durchschnitt eine Note von 4,0, jedoch in einem Teilfach eine Note von 3,0, so hat er in dem als ungenügend taxierten Fach eine Nachprüfung zu bestehen.
+<sup>1</sup> Erreicht die Kandidatin oder der Kandidat die Gesamtnote 4.0, aber in einem Fach eine Note unter 4.0, so kann er in diesem Fach die Prüfung anlässlich einer Nachprüfung einmal wiederholen. Dabei muss sowohl die mündliche als auch die schriftliche Prüfung nochmals abgelegt werden.
 
-<sup>2</sup> Wird in dieser Nachprüfung nochmals eine Note von weniger als 4,0 erreicht, so gilt die ganze Prüfung als nicht bestanden.
+<sup>2</sup> Wird bei dieser Nachprüfung nochmals eine Note von weniger als 4.0 erreicht, so gilt die ganze Prüfung als nicht bestanden.
 
 ###### § 14 f) Mitteilung des Prüfungsresultates
 
@@ -134,37 +143,48 @@ Beträgt der Durchschnitt aller Noten weniger als 4,0 oder erhielt der Kandidat 
 
 <sup>2</sup> Wer die Prüfung besteht, erhält den Jägerprüfungsausweis.
 
+###### § 14a[^16] Ausschluss
+
+<sup>1</sup> Bei unredlichem oder ungebührlichem Verhalten während des Jagdlehrganges oder der Prüfungen kann die Jägerprüfungskommission die fehlbare Person vom Jagdlehrgang oder einer Prüfung ausschliessen. Der Ausschluss erfolgt mittels anfechtbarer Verfügung.
+
+<sup>2</sup> Zu den Ausschlussgründen gehören insbesondere:
+
+- a) grobe Übertretungen gegen die Jagd- oder Tierschutzgesetzgebung;
+- b) das Betrügen oder die Verwendung unerlaubter Hilfsmittel während einer Prüfung.
+
+<sup>3</sup> Die Prüfung gilt bei einem Ausschluss als nicht bestanden.
+
 # IV. Gebühren
 
-###### § 15[^6] Jagdlehrgang- und Prüfungsgebühr
+###### § 15[^17] Jagdlehrgangs- und Prüfungsgebühren
 
-<sup>1</sup> Die Gebühr beträgt für:
+<sup>1</sup> Die Gebühren betragen für:
 
-| a) die Eintrittsprüfung und die Schiessprüfung | Fr. 200.- |
+| a) die Eintritts- und Schiessprüfung zusammen | Fr. 300.-- |
 |---|---|
-| b) den Jagdlehrgang | Fr. 200.- |
-| c) die Prüfung über die theoretischen Kenntnisse | Fr. 200.- |
-| d) die Nachprüfungen, pro Fach | Fr. 100.- |
+| b) den Jagdlehrgang | 250.-- Fr. |
+| c) die Theorieprüfung | 250.-- Fr. |
+| d) die Nachprüfung | 100.-- Fr. |
 
-<sup>2</sup> Die Gebühr für die Eintrittsprüfung und die Schiessprüfung ist gleichzeitig mit der Anmeldung einzuzahlen.
+<sup>2</sup> Die Gebühren müssen jeweils vor Kurs- oder Prüfungsantritt beglichen sein.
 
-<sup>3</sup> Besteht ein Kandidat eine Prüfung nicht oder tritt er vom Jagdlehrgang zurück, so besteht kein Anrecht auf Rückerstattung der einbezahlten Gebühr.
+<sup>3</sup> Besteht eine Kandidatin oder ein Kandidat eine Prüfung nicht oder tritt sie oder er vom Jagdlehrgang zurück, so besteht kein Anrecht auf Rückerstattung der einbezahlten Gebühren.
 
 # V. Rechtsmittel
 
-###### § 16 Beschwerde
+###### § 16[^18] Beschwerde
 
-Gegen die Entscheide und Verfügungen der Prüfungskommission kann gemäss den Bestimmungen über die Verwaltungsrechtspflege Beschwerde beim Regierungsrat eingereicht werden.
+Gegen die Verfügungen der Jägerprüfungskommission kann gemäss den Bestimmungen über die Verwaltungsrechtspflege Beschwerde beim Regierungsrat eingereicht werden.
 
 # VI. Schlussbestimmung
 
 ###### § 17 Inkraftsetzung; Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt auf den 1. Januar 1992 in Kraft.[^7] Auf diesen Zeitpunkt hin wird das Reglement über den Jagdlehrgang und die Eignungsprüfung für Jäger vom 18. Februar 1974[^8] aufgehoben.
+<sup>1</sup> Dieses Reglement tritt auf den 1. Januar 1992 in Kraft.[^19] Auf diesen Zeitpunkt hin wird das Reglement über den Jagdlehrgang und die Eignungsprüfung für Jäger vom 18. Februar 1974[^20] aufgehoben.
 
 <sup>2</sup> Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-# Anhang I: Stoffplan für die Prüfungen über die theoretischen Kenntnisse
+# Anhang I: Anforderungen an die Theorieprüfung[^21]
 
 - a) Jagdrecht
 
@@ -172,11 +192,11 @@ Geprüft wird die ganze Jagdgesetzgebung des Bundes und des Kantons (JSG; JSV; J
 
 Zweck der Jagdgesetzgebung; Jagdsystem; Jagdberechtigung; Rechte und Pflichten des Jägers; jagdbare und geschützte Tiere; verbotene Jagdmethoden und -waffen; Jagdausübung; Schutz des Grundeigentums; Jagdpolizei; Haftpflicht; Jagdzeiten.
 
-- b) Wildkunde und Wildkrankheiten
+- b) Wildkunde und Wildkrankheiten[^22]
 
-Wildkunde Wildarten (Haarnutzwild; Haarraubwild; Federwild), insbesondere sicheres Erkennen dieser Wildarten; Lebensweise und Vorkommen; Geschlechts- und Altersmerkmale; Fortpflanzungs- und Wurfelten; Fährten, Spuren und Losung.
+Wildkunde Wildarten (Schalenwild; Haarraubwild; Federwild), insbesondere sicheres Erkennen dieser Wildarten; Lebensweise und Vorkommen; Geschlechts- und Altersmerkmale; Fortpflanzungs- und Wurfzeiten; Fährten, Spuren und Losung.
 
-Wildkrankheiten Arten von Krankheiten; häufigste Krankheiten und deren Ursache; Wildbrethygiene.
+Wildkrankheiten Arten von Krankheiten; häufigste Krankheiten und deren Ursache.
 
 - c) Waffen und Munition
 
@@ -186,48 +206,78 @@ Munitionskenntnis Kugelpatronen; Geschossarten und Wirkung; Kaliber; Patronenken
 
 Waffenumgang Sicherheitsbestimmungen im Stand und auf der Jagd.
 
-- d) Ökologie und Hege
+- d) Ökologie und Hege[^23]
 
-Erkennen der ökologischen Zusammenhänge zwischen dem Wild und seinem Lebensraum; Hege des Lebensraumes des Wildes; Wildäsungspflanzen; Wildfütterung; Wildschadenverhütung und Hege mit der Waffe.
+Erkennen der ökologischen Zusammenhänge zwischen dem Wild und seinem Lebensraum; Hege des Lebensraumes des Wildes; Wildäsungspflanzen; Wildfütterung und Wildschadenverhütung.
 
-- e) Jagdhunde; Jagdausübung
+- e) Jagdhunde; Jagdausübung[^24]
 
-Jagdhunde Gebräuchliche Jagdhunderassen; Verwendungsarten; Haltung; Abrichtung; Voraussetzung für die Verwendung der Jagdhunde; Schweisshunde; Abrichtung, Einsatz und Prüfung; Hundekrankheiten.
+Jagdhunde Gebräuchliche Hunderassen und ihre Einsatzbereiche; Haltung; Erziehung und Ausbildung; Prüfungen, Krankheiten und erste Hilfe.
 
-Jagdausübung Jagdarten; Jagdausübung; Verhalten vor und nach dem Schuss, Wildfolge; jagdliches Brauchtum; Behandlung der Trophäen.
+Jagdausübung Jagdarten; Jagdausübung; Verhalten vor und nach der Schussabgabe; Wildbrethygiene; jagdliches Brauchtum.
 
-# Anhang II: Jagdprüfungsschiessen; Programm und Anforderungen
+# Anhang II: Anforderungen an die Waffenhandhabung und Sicherheit[^25]
 
-A. Programm mit der Büchse
+- a) Kenntnisse über die eigenen Jagdwaffen (Flinte und Büchse)
+- b) Sichere und fehlerfreie praktische Handhabung der eigenen Jagdwaffen
+- c) Einhaltung der Sicherheitsmassnahmen im Jagdbetrieb
+- d) Notwendige Kenntnisse für die Schussabgabe im Gelände
 
-| Scheibe | stehender Gemsbock; Punkteeinteilung 10, 9, 8, 3, 1 |
+# Anhang III: Anforderungen an die Schiessprüfung[^26]
+
+- a) Programm mit der Büchse
+
+| Scheibe | stehende Gämse; Punkteinteilung 10, 9, 8, 3, 1 |
 |---|---|
-| Distanz | zirka 100 m |
+| Distanz | 100 bis 150 m |
 | Waffe | Kugeljagdgewehr (keine Matchwaffen und Matchstutzerläufe) |
-| Kaliber | Mindestens 7 mm |
+| Kaliber | mindestens 7 mm |
 | Stellung | sitzend; frei oder angestrichen |
-| Hilfsmittel | Zielfernrohr gestattet; nicht gestattet sind Schiessbrillen, Schiessjacken, Handschuhe, Augendeckel und weitere Standschiess-Hilfsmittel. |
-| Schiessprogramm | 2 Probeschüsse 6 gültige Schüsse; Scheibe pro Schuss 15 Sekunden sichtbar; kommandiert. Die Waffe darf erst beim Erscheinen der Scheibe angebackt werden. |
-| Anforderung | 52 Punkte (eine Wiederholung gestattet). |
+| Hilfsmittel | Zielfernrohr gestattet; nicht gestattet sind Schiess-Brillen, Schiessjacken, Handschuhe, Augendeckel und weitere Standschiess-Hilfsmittel |
 
-B. Programm mit der Flinte
+Schiessprogramm 2 Probeschüsse 6 gültige Schüsse; Scheibe pro Schuss 15 Sekunden, kommandiert. Die Waffe darf erst bei Erteilung des Kommandos angebackt werden.
 
-| Scheibe | laufender Hase, Trefferfeld zirka 13 x 20 cm |
+Anforderungen 52 Punkte
+
+- b) Programm mit der Flinte
+
+| Scheibe | dreiteiliger Blechhase |
 |---|---|
-| Distanz | zirka 30 m |
-| Waffe | Schrotflinte (Doppel oder Bock) |
-| Kaliber | 12 oder 16 |
-| Munition | Nr. 3 (3,5 mm) |
-| Stellung | stehend; Jagdanschlag |
-| Schiessprogramm | 2 Probeschüsse 8 gültige Schüsse; kommandiert; die Waffe darf bei beiden Schüssen erst von der Ladebank gehoben werden, wenn der Hase erscheint. |
-| Anforderung[^9] | 6 Treffer (eine Wiederholung gestattet). |
+| Distanz | 30 bis 35 m, Hase abwechselnd von links und rechts |
+| Waffe | Schrotflinte (Einläufig, Doppel oder Bock) |
+| Kaliber | 12, 16 oder 20 |
+| Munition | Nr. 3 (3.5 mm) |
+| Stellung | stehend; die Waffe darf erst nach Auslösen des Hasen in Anschlag genommen werden. |
 
-[^1]: GS 18-156 mit Änderungen vom 23. Dezember 1997 (Abl 1998 7) und vom 8. August 2000 (Abl 2000 1308).
+Schiessprogramm 2 Probeschüsse 8 gültige Schüsse;
+
+Das Auslösen des Hasen erfolgt durch die Schützin oder den Schützen Anforderung 6 Treffer Als Treffer gilt das Kippen von 2 Segmenten.
+
+Ein infolge gesicherter Büchse oder Flinte oder anderer Umstände nicht abgegebener Schuss gilt als Null. Das anwesende Mitglied der Jägerprüfungskommission entscheidet bei Unklarheiten. Es entscheidet ebenfalls über die Zulässigkeit der Waffenhaltung.
+
+[^1]: GS 18-156 mit Änderungen vom 23. Dezember 1997 (GS 19-273), vom 8. August 2000 (GS 19-633) und vom 15. Dezember 2009 (GS 22-86).
 [^2]: SRSZ 761.110.
-[^3]: Abs. 2 in der Fassung vom 8. August 2000.
-[^4]: Abs. 2 in der Fassung vom 23. Dezember 1997.
-[^5]: Fassung vom 23. Dezember 1997.
-[^6]: Abs. 1 und 2 in der Fassung vom 23. Dezember 1997.
-[^7]: In Kraft getreten am 1. Januar 1992; Änderung vom 23. Dezember 1997 am 1. Januar 1998 (Abl 1998 8) und vom 8. August 2000 am 18. August 2000 (Abl 2000 1309).
-[^8]: GS 16-379.
-[^9]: Fassung vom 23. Dezember 1997.
+[^3]: Abs. 2 und 3 in der Fassung vom 15. Dezember 2009.
+[^4]: Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+[^5]: Abs. 1 und 2 in der Fassung vom 15. Dezember 2009; Abs. 3 aufgehoben.
+[^6]: Fassung vom 15. Dezember 2009, Abs. 3 aufgehoben.
+[^7]: Fassung vom 15. Dezember 2009 (Abs. 3 und 4 neu).
+[^8]: Abs. 1 Bst. c und Abs. 2 in der Fassung vom 15. Dezember 2009.
+[^9]: Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+[^10]: Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+[^11]: Fassung vom 15. Dezember 2009.
+[^12]: Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+[^13]: Fassung vom 15. Dezember 2009.
+[^14]: Aufgehoben am 15. Dezember 2009.
+[^15]: Fassung vom 15. Dezember 2009.
+[^16]: Neu eingefügt am 15. Dezember 2009.
+[^17]: Fassung vom 15. Dezember 2009.
+[^18]: Fassung vom 15. Dezember 2009.
+[^19]: In Kraft getreten am 1. Januar 1992; Änderungen vom 23. Dezember 1997 am 1. Januar 1998 (Abl 1998 8), vom 8. August 2000 am 18. August 2000 (Abl 2000 1309) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2949)..
+[^20]: GS 16-379.
+[^21]: Titel in der Fassung vom 15. Dezember 2009.
+[^22]: Fassung vom 15. Dezember 2009.
+[^23]: Fassung vom 15. Dezember 2009.
+[^24]: Fassung vom 15. Dezember 2009.
+[^25]: Fassung vom 15. Dezember 2009.
+[^26]: Neu eingefügt am 15. Dezember 2009.
