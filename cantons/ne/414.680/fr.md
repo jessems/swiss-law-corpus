@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.680"
 title: "Arrêté fixant les émoluments perçus par le Département de l'éducation, de la culture et des sports pour l'établissement de documents et de l'offre de prestations relatifs à la formation professionnelle"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/53482/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/53483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10062"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ Département de l'éducation, de la culture et des sports
 pour l'établissement de documents et de l'offre de
 prestations relatifs à la formation professionnelle
 
-Etat en
-août 2009
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -30,8 +31,8 @@ sur la proposition de la conseillère d'Etat, cheffe du Département de
 l'éducation, de la culture et des sports,
 arrête:
 
-Article premier3) Le service de la formation professionnelle et des lycées
-perçoit les émoluments suivants:
+Article premier3) Le service des formations postobligatoires perçoit les
+émoluments suivants:
 Fr.
 a) inscription à l'examen de fin d'apprentissage (cas prévu par
 l'ordonnance fédérale sur la formation professionnelle4), article 39) . 250.–
@@ -67,7 +68,9 @@ RSN 152.150
 RSN 414.10
 3)
 er
-Teneur selon A du 1 juillet 2009 (FO 2009 N° 26)
+Teneur selon A du 1 juillet 2009 (FO 2009 N° 26) et A du 27 septembre 2010 (FO 2010 N°
+er
+39) avec effet rétroactif au 1 janvier 2010
 4)
 RS 412.101
 5)
