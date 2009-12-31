@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "955"
 title: "Gewerbepolizeigesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57228/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/57229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10829"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Rechtstext
 
 HTML
 
-PDF (149KB)
+PDF (150KB)
 
 Tabelle der Änderungen des Gewerbepolizeigesetzes vom 23. Januar 1995 (G 1995 81)
 Nr. der
@@ -389,8 +389,7 @@ der Reisenden22
 § 20
 
 Preisbekanntgabe23
-Die Kantonspolizei24 vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe
-von Preisen.
+Die Luzerner Polizei24 vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
 § 20a25
 
@@ -400,7 +399,7 @@ Die gewerbsmässige Gewährung und Vermittlung von Konsumkrediten ist bewilligun
 
 2
 
-Zuständig für die Bewilligungen ist die Kantonspolizei.
+Zuständig für die Bewilligungen ist die Luzerner Polizei.
 
 3
 
@@ -419,9 +418,8 @@ Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 
 23
 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 24
-Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004
-(G 2004 331), wurde in den §§ 20, 23, 29, 29a, 31 und 33 die Bezeichnung «Gewerbepolizei» durch
-«Kantonspolizei» ersetzt.
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 25
 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 20
@@ -434,7 +432,7 @@ Nr. 955
 
 Gewerbe der Reisenden
 
-Die Kantonspolizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften
+Die Luzerner Polizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften
 über das Gewerbe der Reisenden.
 
 IX. Abgaben
@@ -509,7 +507,7 @@ Bewilligungspflicht
 
 1
 
-Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Kantonspolizei.31
+Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Luzerner Polizei.31
 2
 Diese Bewilligung ist nicht erforderlich für
 a. Darbietungen und Schaustellungen mit überwiegend kulturellem, sportlichem, wissenschaftlichem oder erzieherischem Charakter,
@@ -519,7 +517,7 @@ Voraussetzungen erforderlich ist, und
 d. Kinos32.
 3
 
-Im Zweifel entscheidet die Kantonspolizei, ob eine Bewilligung erforderlich ist.
+Im Zweifel entscheidet die Luzerner Polizei, ob eine Bewilligung erforderlich ist.
 
 § 24
 
@@ -627,7 +625,7 @@ Die Bewilligung kann auch entzogen werden, wenn die Voraussetzungen für den Ent
 1
 
 Vollzug
-Die Kantonspolizei vollzieht dieses Gesetz.
+Die Luzerner Polizei vollzieht dieses Gesetz.
 
 2
 
@@ -635,16 +633,17 @@ Sie ist jederzeit berechtigt, Kontrollen durchzuführen. Zu diesem Zweck ist ihr
 zu Räumlichkeiten zu verschaffen, Einsicht in Bücher, Unterlagen, Belege und Aufzeichnungen zu gewähren sowie Auskunft zu erteilen.
 3
 
-Sie kann für ihre Kontrolltätigkeit die Stadtpolizei beiziehen.34
+Sie kann für ihre Kontrolltätigkeit die Stadtpolizei34 beiziehen.35
 
-XI. Einziehen von Forderungen für Dritte35
-§ 29a36
+XI. Einziehen von Forderungen für Dritte36
+§ 29a37
 
 Tätigkeitsverbot
 
 1
 
-Die Kantonspolizei kann Einzelpersonen, Personengesellschaften oder juristischen Personen, die gewerbsmässig Forderungen für Dritte einziehen, die Ausübung ihrer Tätigkeit auf dem Gebiet des Kantons Luzern verbieten, wenn deren Vorgehen gegen die
+Die Luzerner Polizei kann Einzelpersonen, Personengesellschaften oder juristischen
+Personen, die gewerbsmässig Forderungen für Dritte einziehen, die Ausübung ihrer Tätigkeit auf dem Gebiet des Kantons Luzern verbieten, wenn deren Vorgehen gegen die
 Schuldnerinnen und Schuldner gegen die guten Sitten verstösst oder den Tatbestand der
 Nötigung, der Erpressung oder einer andern Straftat erfüllt.
 2
@@ -655,28 +654,30 @@ werden. Es beträgt ein bis höchstens fünf Jahre.
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-XII. Rechtsschutz
-§ 30
-
-Rechtsmittel
-Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege37 finden
-Anwendung.
-
 34
+
+Gemäss Vereinbarung vom 10. November 2009 wurden die Stadtpolizei und die Kantonspolizei Luzern per 1. Januar 2010 zur Luzerner Polizei zusammengelegt (RR Protokoll Nr. 1281).
+35
 Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli
 2004 (G 2004 331).
-35
-Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
-22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 36
 Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 37
-SRL Nr. 40
+Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
+22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 
 10
 
 Nr. 955
+
+XII. Rechtsschutz
+§ 30
+
+Rechtsmittel
+
+Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege38 finden
+Anwendung.
 
 XIII. Strafbestimmungen
 § 31
@@ -689,26 +690,48 @@ Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
 a. unvollständige, unwahre oder irreführende Angaben macht, um in den Besitz einer
 Bewilligung zu gelangen,
 b. ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt
-(§§ 9, 10, 15, 16, 20a, 23 Abs. 1),38
+(§§ 9, 10, 15, 16, 20a, 23 Abs. 1),39
 c. Bedingungen und Auflagen in Bewilligungen nicht beachtet,
-d. Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a),39
-e. die zeitliche Beschränkung missachtet (§ 12),40
+d. Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a),40
+e. die zeitliche Beschränkung missachtet (§ 12),41
 f. seiner Aufsichts- und Kontrollpflicht nicht nachkommt oder Geldspielgeräte an unzulässigen Orten aufstellt (§§ 11 Abs. 1 und 13 Abs. 2),
 g. in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
 h. die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
 i. den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die
 Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben
 macht,
-k. einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt41.
+k. einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt42.
 2
+In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40 000 Franken erkannt werden.43
 
-In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40 000 Franken erkannt werden.42
+38
+
+SRL Nr. 40
+Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
+Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
+40
+Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
+Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
+41
+Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
+Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
+42
+Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
+1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz k eingefügt.
+43
+Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
+Kraft seit dem 1. Januar 2007 (G 2006 277).
+39
+
+Nr. 955
+
+11
+
 3
-
 Ist mit der Übertretung ein finanzieller Vorteil verbunden, wirkt dies in der Regel strafschärfend. Wird aus Gewinnsucht gehandelt, muss die Höhe der Busse mindestens dem
 erzielten Vorteil gleichkommen, wobei die Höchstansätze für Bussen nicht gelten.
 4
-In besonders leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen,
+In besonders leichten Fällen kann die Luzerner Polizei eine Verwarnung aussprechen,
 anstatt die Strafverfolgung zu beantragen.
 5
 
@@ -716,33 +739,10 @@ Anstiftung und Gehilfenschaft sind strafbar.
 
 6
 
-Vorbehalten bleiben Strafbestimmungen des Bundes.43
-
-38
-
-Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
-Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
-39
-Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
-Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
-40
-Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
-Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
-41
-Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz k eingefügt.
-42
-Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
-Kraft seit dem 1. Januar 2007 (G 2006 277).
-43
-Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
-Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
-
-Nr. 955
+Vorbehalten bleiben Strafbestimmungen des Bundes.44
 
 § 32
 
-11
 Strafrechtliche Verantwortung
 
 1
@@ -752,6 +752,7 @@ dienstlichen oder geschäftlichen Verrichtungen begangen, sind die Strafbestimmu
 auch auf den Geschäftsherrn anwendbar, wenn er von der strafbaren Handlung Kenntnis
 hatte und es unterliess, sie zu verhindern oder ihre Wirkungen aufzuheben.
 2
+
 Wird die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer
 Kollektiv- oder Kommanditgesellschaft begangen, sind die Strafbestimmungen auf die
 Mitglieder der Organe oder die Gesellschafter anwendbar, die für sie gehandelt haben
@@ -763,7 +764,7 @@ oder der Gesellschaft für die Bussen und Kosten.
 Meldepflicht
 
 Sämtliche Urteile, Strafentscheide und Einstellungsverfügungen aus dem Bereich dieses
-Gesetzes sind der Kantonspolizei in vollständiger Ausfertigung mitzuteilen.
+Gesetzes sind der Luzerner Polizei in vollständiger Ausfertigung mitzuteilen.
 
 XIV. Schlussbestimmungen
 § 34
@@ -772,37 +773,36 @@ XIV. Schlussbestimmungen
 
 Folgende Erlasse werden geändert:
 a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern vom 21. März 191144
+10. Dezember 1907 im Kanton Luzern vom 21. März 191145
 § 111 Absatz 2
 2
 Der Regierungsrat kann weitere Vorschriften im Sinn von Artikel 915 ZGB erlassen.
-b. Gesetz über das Tanzen und die Fasnacht vom 14. April 198645
+b. Gesetz über das Tanzen und die Fasnacht vom 14. April 198646
+44
+Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die
+Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
+45
+SRL Nr. 200
+46
+SRL Nr. 994
+
+12
+
+Nr. 955
+
 §§ 1 Unterabsatz b, 4 und 17–20
 werden aufgehoben.
 
 § 35
 
 Aufhebung von Erlassen
-
 Folgende Erlasse werden aufgehoben:
-a. Gesetz betreffend die Handelspolizei vom 30. Januar 191246,
+a. Gesetz betreffend die Handelspolizei vom 30. Januar 191247,
 b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März
-193947.
-44
-
-SRL Nr. 200
-SRL Nr. 994
-G IX 269 (SRL Nr. 955)
-47
-G XII 213 (SRL Nr. 965)
-45
-46
-
-12
+193948.
 
 § 36
 
-Nr. 955
 Übergangsbestimmungen
 
 1
@@ -810,7 +810,6 @@ Nr. 955
 Befristete Bewilligungen, die vor Inkrafttreten dieses Gesetzes erteilt worden sind, gelten bis zu ihrem Ablauf, unbefristete bis ans Ende des Kalenderjahrs, in dem das Gesetz
 in Kraft tritt.
 2
-
 Die bei Inkrafttreten dieses Gesetzes von der Gewerbepolizei noch nicht entschiedenen
 Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem
 neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht
@@ -819,14 +818,17 @@ zu entscheiden.
 § 37
 
 Inkrafttreten
-
-Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum48.
+Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum49.
 
 Luzern, 23. Januar 1995
 Im Namen des Grossen Rates
 Der Präsident: Rolf Friedrich
 Der Staatsschreiber: Viktor Baumeler
 
+47
 48
+49
 
+G IX 269 (SRL Nr. 955)
+G XII 213 (SRL Nr. 965)
 Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
