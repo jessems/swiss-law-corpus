@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.400"
 title: "Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14915/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/14916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3544"
 format: "pdf"
 ---
@@ -54,23 +54,26 @@ mindestens einen Tag im Voraus meldet.
 SG 164.100.
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 163.400
 
 Staatspersonal: Verpflegung
 
 II. Schlussbestimmungen
-§ 4. Die Anpassung der in dieser Verordnung genannten Ansätze erfolgt nach den Bestimmungen von § 22 des Lohngesetzes. Sämtliche
+§ 4.2) Die Anpassung der in dieser Verordnung genannten Ansätze
+erfolgt nach den Bestimmungen von § 22 des Lohngesetzes. Sämtliche
 Ansätze basieren auf dem Basler Index der Konsumentenpreise vom
-November 2008 mit 103,9 Punkten und verstehen sich inklusive Mehrwertsteuer von 7,6%.
+November 2009 mit 103,9 Punkten und verstehen sich inklusive Mehrwertsteuer von 7,6%.
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2009
-wirksam.2) Auf den gleichen Zeitpunkt wird die Verordnung betreffend
+wirksam.3) Auf den gleichen Zeitpunkt wird die Verordnung betreffend
 Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons
 Basel-Stadt vom 23. Oktober 2007 aufgehoben.
 
 2)
+3)
 
 2
 
+§ 4 geändert durch RRB vom 15. 12. 2009 (wirksam seit 1. 1. 2010).
 Publiziert am 17. 1. 2009.
