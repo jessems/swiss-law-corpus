@@ -1,0 +1,1013 @@
+---
+jurisdiction: "CH"
+sr: "745.16"
+eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
+title: "Ordonnance du 11 novembre 2009 sur l'indemnisation du trafic régional de voyageurs (OITRV)"
+short: "OITRV"
+lang: "fr"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20100101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur l’indemnisation du trafic régional de voyageurs
+
+745.16
+
+(OITRV)
+du 11 novembre 2009 (Etat le 1er janvier 2010)
+
+Le Conseil fédéral suisse,
+vu les art. 30, al. 1, et 63, al. 1, de la loi du 20 mars 2009 sur le transport
+de voyageurs (LTV)1,
+vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)2,
+vu l’art. 26 de la loi du 23 juin 2006 sur les installations à câbles3,
+arrête:
+
+Chapitre 1
+
+Dispositions générales
+
+Art. 1
+
+Objet
+
+La présente ordonnance règle:
+a.
+
+l’indemnisation des coûts non couverts des offres du trafic régional de voyageurs que la Confédération et les cantons commandent ensemble et la procédure de commande;
+
+b.
+
+la commande, par la Confédération, les cantons, les communes ou des tiers,
+d’autres offres, d’améliorations d’offres et de facilités tarifaires;
+
+c.
+
+l’octroi d’aides financières.
+
+Art. 2
+
+Bénéficiaires des indemnités
+
+1 Les entreprises peuvent obtenir des indemnités et des aides financières selon les
+
+art. 28 à 34 LTV si elles transportent des personnes dans le service de ligne, dans le
+service conditionnel ou lors de courses assimilées au service de ligne sur la base
+d’une concession conformément à l’art. 6 LTV ou d’une convention internationale.
+2 Les entreprises qui assument, sur la base d’un contrat, des tâches indispensables
+
+aux activités citées à l’al. 1 peuvent également bénéficier d’aides financières selon
+l’art. 34 LTV.
+
+RO 2009 6061
+1
+RS 745.1
+2
+RS 742.101
+3
+RS 743.01
+
+1
+
+745.16
+
+Transport de voyageurs
+
+Art. 3
+
+Trafic local
+
+Le trafic local qui est exclu des prestations fédérales conformément à l’art. 28, al. 2,
+LTV comprend des lignes servant à la desserte capillaire des localités. Une ligne sert
+à cette desserte lorsque les arrêts se trouvent, en règle générale, à moins de 1,5 km
+du point de liaison le plus proche avec le réseau supérieur des transports publics et
+que la distance entre les arrêts est courte.
+Art. 4
+
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+a.
+
+trafic régional de voyageurs: le transport de voyageurs à l’intérieur d’une
+région, y compris la desserte de base de localités, ainsi que le transport de
+voyageurs entre une région et des régions voisines, même étrangères;
+
+b.
+
+ligne: toutes les courses ininterrompues ayant les mêmes points de départ et
+d’arrivée, y compris les courses de renfort, du matin et du soir sur des sections de ligne; les points de jonction et les points auxquels la fonction de
+desserte se modifie sont également considérés comme points de départ et
+d’arrivée; les lignes qui suivent le même itinéraire mais qui ont des fonctions
+de desserte différentes sont considérées comme des lignes différentes.
+
+Chapitre 2
+Section 1
+
+Indemnisation du trafic régional de voyageurs
+Principes
+
+Art. 5
+1 Les indemnités du trafic régional de voyageurs sont versées pour chaque ligne
+
+séparément.
+2 L’ampleur de l’offre commandée est définie en premier lieu en fonction de la
+
+demande.
+
+Section 2
+
+Conditions d’indemnisation
+
+Art. 6
+1 La Confédération et les cantons indemnisent ensemble une offre du trafic régional
+
+de voyageurs:
+
+4
+
+2
+
+a.
+
+si la ligne a une fonction de desserte conformément à l’art. 5 de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)4;
+
+b.
+
+si la ligne relie des localités ou parties de localités non encore desservies
+(desserte multiple), à moins qu’elle n’assure une liaison supplémentaire
+importante;
+
+RS 745.11
+
+Indemnisation du trafic régional de voyageurs
+
+745.16
+
+c.
+
+si l’offre d’une section de ligne située à l’étranger sert surtout au trafic
+suisse;
+
+d.
+
+si la ligne est exploitée toute l’année;
+
+e.
+
+si la ligne présente une rentabilité minimale;
+
+f.
+
+si les prescriptions des commanditaires concernant la qualité et la sécurité de
+l’offre de transport et le statut des employés sont respectées, et
+
+g.
+
+si le service direct selon l’art. 16 LTV est assuré.
+
+2 Pour assurer la fonction de desserte sur leur territoire, les cantons peuvent fixer le
+
+nombre minimal d’habitants permanents d’une localité à un niveau plus élevé que
+celui prévu à l’art. 5, al. 2, OTV.
+3 L’Office fédéral des transports (OFT) fixe les conditions de la rentabilité minimale
+
+des lignes dans des directives; pour ce faire, il tient compte des besoins liés au
+développement économique des régions défavorisées du pays et des indices visés à
+l’art. 20. Les conditions sont vérifiées périodiquement et adaptées aux circonstances
+actuelles.
+4 Après avoir entendu les cantons, l’OFT décide si les conditions de l’indemnisation
+
+commune d’une ligne sont remplies. Dans des cas exceptionnels motivés, l’OFT
+peut approuver l’indemnisation commune d’une ligne même si les conditions visées
+à l’al. 1 ne sont pas toutes remplies.
+
+Section 3
+
+Offre du trafic régional de voyageurs
+
+Art. 7
+
+Etendue de l’offre commandée
+
+1 La Confédération et les cantons commandent l’offre ensemble en se fondant sur la
+
+demande.
+2 La Confédération et les cantons assurent une desserte minimale de quatre paires de
+
+courses si la demande moyenne sur la section la moins fréquentée d’une ligne atteint
+au moins 32 personnes par jour.
+3 Une offre de 18 paires de courses à la cadence horaire intégrale doit être fournie si
+
+la demande moyenne sur la section la plus fréquentée d’une ligne dépasse 500
+personnes par jour.
+4 L’offre peut être étoffée au-delà de la cadence horaire lorsque:
+
+a.
+
+des raisons de capacité l’exigent et que le taux d’utilisation est suffisant;
+
+b.
+
+les objectifs de l’aménagement du territoire ou de la protection de
+l’environnement l’exigent, notamment lorsqu’il est possible d’acquérir ainsi
+d’importants marchés supplémentaires.
+
+5 Il est possible de déroger à l’ampleur de l’offre prévue par les al. 2 à 4 lorsque les
+conditions générales de l’exploitation et les coûts de la ligne le justifient.
+
+3
+
+745.16
+
+Transport de voyageurs
+
+6 Pour les installations de transport à câbles, les courses sur appel, les services condi-
+
+tionnels, les courses collectives ou les installations à service automatique, la Confédération et les cantons commandent l’offre sur la base des heures d’exploitation,
+compte tenu des conditions de production et des coûts.
+7 La Confédération n’indemnise pas l’offre dépassant l’étendue définie aux al. 2 à 6.
+8 La Confédération et les cantons peuvent convenir d’une indemnité forfaitaire avec
+
+une entreprise de transport dans les cas suivants:
+a.
+
+il s’agit d’aménager une nouvelle ligne;
+
+b.
+
+une convention d’objectifs a été conclue;
+
+c.
+
+les lignes concernées ont été mises au concours, ou
+
+d.
+
+les pouvoirs publics en retirent un avantage pour d’autres raisons.
+
+Art. 8
+
+Détermination de la demande
+
+1 La demande est calculée sur la base de la charge en section durant la période de
+
+transport du lundi au vendredi. L’OFT peut admettre des exceptions dans des cas
+particuliers.
+2 La charge en section est définie par le total des voyageurs transportés sur la section
+
+dans les deux sens du lundi au vendredi au cours d’une année, divisé par la somme
+des jours de transport dans la période correspondante.
+Art. 9
+
+Qualité de l’offre
+
+1 L’OFT crée un système national pour mesurer la qualité de l’offre et des presta-
+
+tions des entreprises du trafic régional de voyageurs. Elle associe les cantons et les
+entreprises de transport à cette mesure.
+2 Les commanditaires peuvent exiger des entreprises de transport qu’elles mesurent,
+
+évaluent et documentent la qualité de l’offre et des prestations du trafic régional de
+voyageurs et, le cas échéant, qu’elles les améliorent dans le cadre de la convention
+d’offre.
+Art. 10
+
+Equilibre tarifaire
+
+1 La Confédération et les cantons veillent à ce que les services de transport de même
+
+valeur soient offerts dans tout le pays à des prix comparables. Les coûts de production plus élevés dans les régions défavorisées du point de vue géographique ou pour
+d’autres raisons ne doivent pas entraîner une hausse sensible des tarifs.
+2 Les entreprises de transport peuvent offrir aux indigènes des tarifs réduits jusqu’à
+
+concurrence des tarifs pratiqués précédemment et en accord avec la Confédération et
+les cantons.
+
+4
+
+Indemnisation du trafic régional de voyageurs
+
+Section 4
+
+Procédure de commande
+
+Art. 11
+
+Déroulement, délais
+
+745.16
+
+1 La procédure de commande est exécutée pour une période d’horaire; celle-ci dure
+
+en général deux ans.
+2 L’OFT informe les cantons et les entreprises de transport des délais pour les diffé-
+
+rentes étapes de la procédure de commande. Il prend dûment en considération le
+temps nécessaire pour les procédures de décision cantonales.
+3 L’OFT et les cantons veillent à coordonner les procédures relatives aux horaires et
+
+aux commandes. Les cantons consultent les intéressés lors de la procédure de commande et tiennent dûment compte de leurs propositions.
+Art. 12
+
+Coordination entre l’OFT et les cantons
+
+1 L’OFT et les cantons exécutent la procédure de commande en commun. Ils coor-
+
+donnent leurs activités.
+2 Pour chaque ligne, les commanditaires s’entendent sur un canton qui dirige la
+
+procédure de commande. Si les cantons ne parviennent pas à se mettre d’accord, la
+décision revient à l’OFT.
+3 Les cantons dirigent la procédure notamment en ce qui concerne la définition de
+
+l’offre de transport, l’examen des offres des entreprises et les négociations avec ces
+dernières ainsi que la définition et la vérification de la qualité des prestations.
+4 L’OFT offre son soutien aux cantons lors de l’examen des offres, notamment en
+
+procédant à des comparaisons des indices. Il veille à l’échange d’informations
+anonymisées entre les cantons dans la mesure où elles sont importantes pour
+l’examen des offres.
+5 Lors de la commande, il veille à la coordination générale des transports publics.
+
+Art. 13
+
+Collaboration régionale
+
+La Confédération, les cantons et les entreprises de transport créent des organisations
+adéquates pour coordonner à temps les offres sur le plan régional, pour veiller à leur
+intégration dans le trafic d’ordre supérieur et pour traiter les autres questions liées à
+la procédure de commande. Ils entretiennent, en dehors de la procédure de commande également, des contacts permanents concernant le développement des offres. Les
+autres intéressés doivent être pris en compte de manière appropriée.
+Art. 14
+
+Objectifs financiers
+
+1 Le Conseil fédéral fixe les moyens financiers destinés au trafic régional de voya-
+
+geurs:
+a.
+
+dans le projet de budget annuel;
+
+b.
+
+dans la planification financière pluriannuelle.
+
+5
+
+745.16
+
+Transport de voyageurs
+
+2 L’OFT octroie les fonds aux cantons en fonction des prestations fédérales antérieu-
+
+res. Il peut aussi tenir compte des besoins effectifs. Dans la mesure où des fonds
+restent disponibles après les allocations aux cantons, l’OFT les engage pour des
+offres qui accroissent la part des transports publics dans le trafic total.
+Art. 15
+
+Rémunération du capital propre
+
+1 La Confédération et les cantons peuvent accorder en commun aux entreprises de
+
+transport une rémunération du capital propre afin d’accroître en particulier la part du
+capital propre au capital global. Ils peuvent lier la rémunération du capital propre à
+des charges déterminées.
+2 Au plus tard douze mois avant le début d’une période d’horaire, l’OFT communi-
+
+que aux entreprises autorisées à rémunérer leur capital propre le taux d’intérêt applicable à leurs offres. Le taux d’intérêt applicable pour établir les offres est le taux
+d’intérêt au comptant pour dix ans des obligations de la Confédération suisse au
+moment de la communication.
+
+Section 5
+
+Offres
+
+Art. 16
+
+Invitation à établir des offres
+
+1 Après avoir consulté l’OFT, les cantons informent les entreprises de transport des
+
+fonds disponibles pour le trafic régional de voyageurs, cela au moins douze mois
+avant le début d’une période d’horaire, et ils les invitent à établir leurs offres. Ils leur
+indiquent simultanément comment l’offre de transport doit se modifier. Lorsque les
+entreprises exercent leur activité au niveau intercantonal, les cantons coordonnent
+leurs prescriptions.
+2 Le cas échéant, l’invitation à établir une offre mentionne l’intention du commanditaire de conclure ou de poursuivre une convention d’objectifs. Les entreprises de
+transport établissent alors leurs offres sur la base des conventions d’objectifs.
+3 Si une offre de transport doit, selon la volonté des commanditaires, être modifiée
+
+de façon que l’entreprise soit obligée de revoir fondamentalement son régime
+d’exploitation, les commanditaires en informent cette dernière au plus tard trois ans
+avant l’introduction de la nouvelle offre de transport.
+4 L’entreprise de transport sollicitée pour une offre qui ne souhaite pas en présenter
+
+informe les commanditaires dans le délai d’un mois.
+5 Les commanditaires peuvent demander aux entreprises de transport de présenter
+
+des offres indicatives avant les offres proprement dites. Les offres indicatives servent à planifier l’offre de transport et ne sont pas contraignantes.
+
+6
+
+Indemnisation du trafic régional de voyageurs
+
+Art. 17
+
+745.16
+
+Présentation des offres
+
+1 Les offres pour la période d’horaire suivante doivent être présentées aux comman-
+
+ditaires au cours de la dernière année de la période d’horaire en cours, lorsque la
+comptabilité analytique de l’année précédente est disponible, mais au plus tard à la
+fin avril.
+2 Les offres sont subdivisées en lignes. Si les prescriptions des commanditaires le
+
+prévoient, il y a lieu de réunir plusieurs lignes en une ligne d’offre.
+3 Les offres doivent comprendre:
+
+a.
+
+une description qualitative et quantitative du projet d’offre de transport;
+
+b.
+
+des comptes prévisionnels contraignants pour chaque année de la période
+d’horaire;
+
+c.
+
+la justification des écarts par rapport aux planifications précédentes et par
+rapport aux derniers comptes annuels;
+
+d.
+
+des comptes prévisionnels à moyen terme;
+
+e.
+
+une planification des investissements;
+
+f.
+
+pour les lignes de chemin de fer: le calcul des prix des sillons par ligne;
+
+g.
+
+une vue d’ensemble des véhicules utilisés;
+
+h.
+
+les indicateurs servant au calcul des indices pour chaque année de la période
+d’horaire;
+
+i.
+
+les horaires de la période d’horaire;
+
+j.
+
+des indications concernant la vente, les points de vente et leurs modalités de
+service et l’offre de transport de bagages;
+
+k.
+
+des indications concernant le système et le niveau tarifaires.
+
+4 Les commanditaires peuvent exiger des documents supplémentaires, notamment
+
+des preuves quant à la qualité des prestations, aux conditions d’engagement du
+personnel et à l’état d’avancement de la mise en œuvre de la loi du 13 décembre
+2002 sur l’égalité pour les handicapés5.
+5 Les documents peuvent être transmis sous forme électronique. Les offres doivent
+dans tous les cas porter une signature valable.
+
+Art. 18
+
+Examen des offres
+
+1 Si
+
+une offre n’est pas satisfaisante, les commanditaires peuvent demander à
+l’entreprise de transport de présenter d'autres variantes d'offres.
+
+2 Lorsque les indices divergent considérablement de ceux d’autres entreprises se
+
+trouvant dans des conditions comparables et que l’entreprise ne justifie pas les
+différences de manière suffisante, les cantons peuvent exiger que l’OFT procède à
+un contrôle.
+
+5
+
+RS 151.3
+
+7
+
+745.16
+
+Transport de voyageurs
+
+3 En
+
+vue du contrôle, l’OFT entend les cantons et les entreprises de transport
+concernés. Lors du contrôle, il tient compte notamment des différences concernant
+les coûts de financement des investissements. Si les indices divergents ne peuvent
+être justifiés, il demande à l’entreprise de transport d'adapter l'offre au niveau des
+indices d’entreprises de transport comparables.
+Art. 19
+
+Investissements
+
+1 Les coûts subséquents des investissements peuvent être intégrés dans les comptes
+
+prévisionnels d’une offre si les commanditaires ont donné leur accord avant que
+l’investissement soit effectué.
+2 Si, lors d’un transfert des moyens d’exploitation selon l’art. 28, al. 2, le capital
+
+emprunté spécialement pour financer ces moyens d’exploitation n’est pas transféré
+avec tous les droits et obligations à la nouvelle entreprise de transport, il incombe à
+celle-ci de rembourser à l’entreprise chargée jusque-là du transport la valeur du bilan
+et aux commanditaires de rembourser les frais de sortie non assurés par rapport au
+bailleur de fonds.
+Art. 20
+
+Système d’indices
+
+L’OFT établit des indices relatifs aux différentes lignes en se fondant sur les offres
+et sur la comptabilité analytique. Les indices et les indicateurs sont mis à disposition
+des cantons et des entreprises de transport sous une forme appropriée.
+
+Section 6
+
+Conventions d’offre
+
+Art. 21
+
+Conclusion de conventions d’offre
+
+1 Lorsque les commanditaires acceptent une offre, ils concluent une convention
+
+d’offre avec l’entreprise de transport. Une convention d’offre est conclue lorsque
+tous les commanditaires ont accepté l’offre. L’entreprise de transport en informe les
+commanditaires dans les quinze jours.
+2 Les entreprises de transport ne peuvent se prévaloir d’aucun droit à une com-
+
+mande.
+3 Dans des cas particuliers, les commanditaires peuvent lier la conclusion d’une
+
+convention d’offre à l’existence d’une convention d’objectifs valable.
+4 La convention d’offre est valable pour une période d’horaire.
+5 Les indemnisations fédérales convenues pour la deuxième année et, le cas échéant,
+
+pour les années suivantes d’une période d’horaire dépendent de l’approbation du
+budget par les Chambres fédérales et par les instances cantonales.
+
+8
+
+Indemnisation du trafic régional de voyageurs
+
+Art. 22
+
+745.16
+
+Réserves
+
+1 Dans des cas motivés, les conventions d’offre peuvent contenir une réserve quant
+
+au calcul a posteriori de l’étendue effective des prestations. L’intégration de réserves est soumise à l’approbation de l’OFT.
+2 Les éventuels remboursements des entreprises de transport sont pris en compte
+
+dans les indemnités de la période suivante.
+Art. 23
+
+Négociations ultérieures
+
+1 Une nouvelle négociation sur la convention est ouverte si de nouveaux éléments
+
+importants apparaissent après la conclusion de la convention, mais avant son entrée
+en vigueur.
+2 Il
+
+n’est possible d’adapter les conventions d’offre entrées en vigueur qu’avec
+l’accord de tous les commanditaires et, en règle générale, que si les entreprises de
+transport doivent faire face à des circonstances indépendantes de leur volonté.
+
+Section 7
+
+Conventions d’objectifs
+
+Art. 24
+
+Principes
+
+La Confédération et les cantons peuvent convenir d’objectifs financiers et qualitatifs à moyen ou à long terme avec les entreprises de transports, dans des conventions
+d’objectifs pluriannuelles. Les entreprises de transport doivent rendre compte régulièrement aux commanditaires de l’atteinte des objectifs.
+
+1
+
+2 La Confédération et les cantons ne peuvent pas conclure avec les entreprises de
+
+transport des conventions qui vont à l’encontre des conventions d’objectifs.
+3
+
+Les conventions d’objectifs sont conclues pour deux périodes d’horaire au moins,
+mais au maximum jusqu’à l’échéance de la concession des lignes mentionnées dans
+la convention d’objectifs. Plusieurs conventions d’objectifs peuvent être conclues
+avec des entreprises de transport dont les concessions arrivent à échéance à des dates
+différentes.
+Art. 25
+
+Contenu de la convention d’objectifs
+
+1 La convention d’objectifs fixe au moins:
+
+a.
+
+les objectifs, notamment en matière d’indemnisation, d’offre, de coûts, de
+revenus et de qualité;
+
+b.
+
+la durée de la convention d’objectifs;
+
+c.
+
+les cas dans lesquels la convention d’objectifs peut être adaptée;
+
+d.
+
+les règles concernant le contrôle de gestion et l’établissement des rapports;
+
+e.
+
+les mesures pour le cas où les objectifs ne sont pas atteints.
+
+9
+
+745.16
+
+Transport de voyageurs
+
+2 Les conventions d’objectifs sont valables pour l’ensemble du réseau de l’entreprise
+
+de transport dans la mesure où elles ne contiennent pas de réglementation dérogatoire.
+Art. 26
+
+Système de bonus-malus
+
+1 La convention d’objectifs peut prévoir un système de bonus-malus.
+2 Les systèmes de bonus-malus ne doivent pas menacer l’existence des entreprises
+
+de transport.
+3 L’entreprise de transport comptabilise les bonus versés en tant que revenu extra-
+
+ordinaire et les malus en tant que charge extraordinaire.
+4 L’entreprise de transport peut décider librement de l’utilisation du bonus.
+
+Section 8
+
+Appels d’offres, transfert de tâches
+
+Art. 27
+
+Appels d’offres
+
+1 Certaines prestations de transport peuvent faire l’objet d’un appel d’offres parmi
+
+les entreprises de transport appropriées:
+a.
+
+lorsqu’il est prévu de réaliser d’importantes modifications qui concernent
+plusieurs lignes;
+
+b.
+
+lorsque les offres d’une entreprise donnée ne sont pas satisfaisantes.
+
+2 Elles peuvent, en général, faire l’objet d’un appel d’offres à certains intervalles si
+
+le canton le prévoit.
+Art. 28
+
+Transfert de tâches à une autre entreprise de transport
+
+1 Les commanditaires ne peuvent transférer une tâche d’une entreprise à une autre
+
+contre la volonté de celle qui en était chargée antérieurement que s’ils en retirent des
+avantages à long terme.
+2 La nouvelle entreprise chargée du transport est tenue de reprendre à la valeur du
+
+bilan les moyens d’exploitation que l’ancienne entreprise a acquis spécialement pour
+l’offre en question, lorsque celle-ci le demande et que l’acquisition a été approuvée à
+l’époque par la Confédération et les cantons ou qu’elle a eu lieu avant le 1er janvier
+1996. L’organisme ayant octroyé des aides financières pour l’acquisition peut aussi
+exiger le transfert des moyens d’exploitation. Les éventuels emprunts doivent être
+amortis ou repris.
+3 Dans la mesure où les conditions de l’exploitation le permettent, la nouvelle entre-
+
+prise chargée du transport doit offrir aux employés de l’ancienne entreprise, aux
+conditions usuelles, les emplois supplémentaires nécessaires à la nouvelle offre.
+4 Si l’ancienne entreprise déclare maintenir l’offre sans percevoir d’indemnité, il ne
+
+peut être conclu de nouvelle convention sur l’offre de la ligne concernée.
+
+10
+
+Indemnisation du trafic régional de voyageurs
+
+Section 9
+
+745.16
+
+Comptabilité
+
+Art. 29
+1 Les entreprises qui fournissent des prestations de transport indemnisées doivent
+
+tenir, outre leurs comptes financiers, une comptabilité analytique sous forme de
+comptes par secteur au moins pour leur compte effectif.
+2 Les coûts et les recettes du trafic de voyageurs indemnisé doivent être justifiés par
+
+ligne de manière vérifiable. Outre le secteur trafic régional de voyageurs, l’entreprise doit présenter, par secteurs propres, les autres offres de transport commandées
+par la Confédération, les cantons ou les communes ainsi que ses autres activités.
+3 L’OFT peut libérer les entreprises de transport suisses qui n’exploitent qu’une
+
+seule ligne et les entreprises de transport étrangères de cette obligation de tenir une
+comptabilité analytique si les coûts non couverts du trafic régional de voyageurs
+sont attestés de manière irréfutable.
+4 La comptabilité analytique peut être utilisée à titre de comptes prévisionnels pour
+
+justifier dans l’offre les coûts non couverts par ligne.
+5 Afin d’indemniser la vente et la distribution en tant qu’offres autonomes, les com-
+
+manditaires peuvent exiger des entreprises de transport qu’elles comptabilisent la
+vente et la distribution séparément dans les comptes prévisionnels et la comptabilité
+analytique.
+6 Pour
+
+les installations de transport à câbles, le trafic régional de voyageurs,
+l’infrastructure et le trafic marchandises forment un secteur commun. L’OFT décide
+des exceptions.
+
+7 Les recettes sont à ventiler par ligne entre les principaux types de titres de trans-
+
+port.
+8 Les prestations de faible envergure fournies pour le compte de tiers à l’aide des
+
+ressources du trafic régional de voyageurs sont considérées comme recettes annexes
+du secteur dudit trafic. Elles doivent couvrir au moins les coûts marginaux.
+9 L’OFT décide au cas par cas de l’attribution des offres, des recettes et des recettes
+
+annexes aux secteurs indemnisés.
+10 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication règle les détails quant à la tenue de la comptabilité analytique et des
+comptes prévisionnels. Il règle notamment la ventilation des coûts et des recettes
+communs entre les différents secteurs et la répartition des recettes entre les principaux types de titres de transport.
+
+11
+
+745.16
+
+Transport de voyageurs
+
+Chapitre 3
+Commande et indemnisation d’autres offres, d’améliorations de l’offre
+et d’allègements tarifaires
+Art. 30
+
+Coordination
+
+Lorsqu’ils commandent des offres sans la participation de la Confédération, les
+commanditaires assurent la coordination avec l’offre commandée en commun par la
+Confédération et les cantons.
+Art. 31
+
+Facilités tarifaires
+
+Des facilités tarifaires peuvent être commandées et indemnisées lorsqu’elles sont
+propres à augmenter la part des transports publics dans le trafic global. Les commanditaires de facilités tarifaires compensent les pertes de recettes des entreprises de
+transport.
+Art. 32
+
+Communautés tarifaires
+
+Dans les communautés tarifaires, la Confédération et les cantons peuvent commander ensemble des offres sur des lignes du trafic régional de voyageurs et les indemniser sans dédommagement séparé pour les pertes de recettes, pour autant que:
+a.
+
+les entreprises de transport conviennent de la répartition des recettes en fonction de la demande et sur la base des voyageurs-kilomètres et du nombre de
+passagers;
+
+b.
+
+les mesures tarifaires simplifient l’utilisation de l’offre globale des transports
+publics;
+
+c.
+
+des investissements spéciaux des communautés tarifaires touchant plusieurs
+secteurs soient financés séparément.
+
+Art. 33
+
+Extensions provisoires de l’offre
+
+Les extensions provisoires de l’offre visant à maîtriser le trafic qui dépasse le trafic
+normal selon l’art. 12 LTV sont en principe commandées et financées par ceux qui
+sont à l’origine de ces extensions.
+
+Chapitre 4
+Section 1
+
+Aides financières
+Garanties de la Confédération
+
+Art. 34
+
+Principe
+
+La Confédération peut accorder une garantie pour le financement des investissements du trafic régional de voyageurs, dans le cadre des crédits alloués.
+
+12
+
+Indemnisation du trafic régional de voyageurs
+
+Art. 35
+
+745.16
+
+Conditions et charges
+
+1 Les garanties de la Confédération sont accordées pour le financement d’investis-
+
+sements qui servent à fournir des prestations indemnisées et dont les coûts subséquents peuvent être imputés aux comptes prévisionnels d’une offre conformément à
+l’art. 19, al. 1. L’OFT décide des exceptions en accord avec l’Administration fédérale des finances.
+2 La Confédération peut lier l’octroi d’une garantie à des mesures d’accompagne-
+
+ment dans le domaine des transports.
+Art. 36
+
+Compétence
+
+1 Les garanties de la Confédération sont octroyées par l’OFT.
+2 Les demandes de garantie doivent être déposées au moins trois mois avant le début
+
+de la durée de validité souhaitée.
+
+Section 2
+
+Conversion des prêts et suspension de remboursements
+
+Art. 37
+
+Principe
+
+1 La Confédération peut convertir des prêts remboursables en prêts conditionnelle-
+
+ment remboursables ou suspendre leur remboursement afin de financer des investissements de remplacement ou de renouvellement dans le trafic régional de voyageurs.
+2 La conversion, par la Confédération, de prêts selon l’art. 34, al. 3, LTV ou la
+
+suspension de leur remboursement présuppose la conversion ou la suspension correspondante par les cantons.
+Art. 38
+
+Conditions et charges
+
+Les conversions de prêts ou les suspensions de leur remboursement sont accordées
+pour les investissements qui servent à fournir des prestations indemnisées et dont les
+coûts subséquents peuvent être imputés aux comptes prévisionnels d’une offre
+conformément à l’art. 19, al. 1. L’OFT décide des exceptions.
+Art. 39
+
+Présentation de la demande
+
+La conversion doit être demandée à l’OFT au moins trois mois à l’avance.
+Art. 40
+
+Convention de conversion ou de suspension
+
+1 L’OFT, les cantons concernés et l’entreprise de transport concluent une convention
+
+de conversion ou de suspension. Ils y définissent les charges qui en découlent.
+2 En
+
+cas de conversion ou de suspension de prêts remboursables supérieurs à
+10 millions de francs, l’OFT demande l’accord de l’Administration fédérale des
+finances.
+
+13
+
+745.16
+
+Transport de voyageurs
+
+Section 3
+
+Contributions et prêts sans intérêts
+
+Art. 41
+
+Octroi de contributions et de prêts
+
+Dans le but de promouvoir de nouvelles solutions et dans d’autres cas spéciaux, la
+Confédération peut octroyer des contributions et des prêts sans intérêts dans le cadre
+des crédits alloués si les fonds d’amortissement ne suffisent pas au financement.
+Art. 42
+
+Investissements des installations de transport à câbles
+
+Dans le cadre des crédits alloués, la Confédération peut octroyer des prêts sans
+intérêts et des contributions selon les art. 49 à 58, LCdF pour des investissements
+dans des installations de transport à câbles si ces investissements ne peuvent être
+financés par les fonds d’amortissement.
+Art. 43
+
+Conditions et charges
+
+1 Les contributions ne sont accordées que pour les investissements qui servent à
+
+fournir des prestations indemnisées et dont les coûts subséquents peuvent être imputés aux comptes prévisionnels d’une offre conformément à l’art. 19, al. 1. L’OFT
+décide des exceptions.
+2 La Confédération peut lier ses prestations à des mesures d’accompagnement dans
+
+le domaine des transports.
+Art. 44
+
+Forme des contributions d’investissement
+
+1 Les contributions sont accordées sous forme de prêts remboursables sans intérêts
+
+pour les investissements et de contributions à fonds perdu pour les coûts de construction qui ne peuvent pas être portés à l’actif.
+2 La Confédération peut aussi participer au capital social d’une entreprise de trans-
+
+port.
+3 L’entreprise de transport tient compte des amortissements dans ses comptes prévi-
+
+sionnels. Les amortissements sont comptabilisés avec les montants des indemnités.
+4 La constitution de droits de gage est réservée.
+
+Art. 45
+
+Convention d’investissement dans les transports
+
+1 L’OFT, les cantons concernés et l’entreprise de transport concluent une convention
+
+d’investissement. Ils y définissent le type et le montant des contributions et les
+charges qui en découlent.
+2 Un intérêt moratoire de 5 % par année est dû lorsque les parts des contributions
+
+d’investissement ne sont pas payées dans les 60 jours après échéance en cas de
+délais de paiement conclus contractuellement.
+
+14
+
+Indemnisation du trafic régional de voyageurs
+
+Art. 46
+
+745.16
+
+Obligation de restitution
+
+En sus du remboursement convenu, l’OFT exige la restitution des prêts dans les cas
+définis à l’art. 29 de la loi du 5 octobre 1990 sur les subventions6.
+
+Chapitre 5
+
+Dispositions finales
+
+Art. 47
+
+Dispositions transitoires
+
+1 La procédure de commande pour les offres présentées avant l’entrée en vigueur de
+
+la présente ordonnance est régie par les dispositions en vigueur à la date à laquelle
+l’offre a été présentée.
+2 La procédure de commande pour l’année d’horaire 2011 est régie par l’ancien
+
+droit.
+3 Les petits téléphériques avec fonction de desserte sont assimilés aux entreprises de
+
+transport visées à l’art. 2, al. 1, jusqu'à l’échéance de l’autorisation cantonale obtenue pour le transport de personnes.
+Art. 48
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2010.
+
+6
+
+RS 616.1
+
+15
+
+745.16
+
+16
+
+Transport de voyageurs
