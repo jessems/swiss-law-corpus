@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordinanza del 30 marzo 1994 concernente gli impianti elettrici a corrente debole (Ordinanza sulla corrente debole)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente gli impianti elettrici a corrente debole
 734.1
 
 (Ordinanza sulla corrente debole)
-del 30 marzo 1994 (Stato 1° gennaio 2008)
+del 30 marzo 1994 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge del 24 giugno 19021 concernente gli impianti elettrici
@@ -216,11 +216,9 @@ Energia
 
 perturbazioni inammissibili che si possono eliminare solo con un onere elevato, gli
 interessati cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento. Esso consulta prima le istanze di controllo interessate.
-5 Per
+5 Per la compatibilità elettromagnetica si applicano le disposizioni dell’ordinanza del
 
-la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del
-9 aprile 199717 sulla compatibilità elettromagnetica.18
-
+18 novembre 200917 sulla compatibilità elettromagnetica.18
 Art. 6
 
 Protezione contro gli incendi
@@ -271,6 +269,7 @@ durante la costruzione e l’esercizio di impianti elettrici21.
 
 17
 18
+
 19
 20
 21
@@ -279,7 +278,8 @@ durante la costruzione e l’esercizio di impianti elettrici21.
 
 RS 734.5
 Introdotto dal n. 1 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
-(RS 734.5).
+[RU 1997 1008]. Nuovo testo giusta il n. II 2 dell'all. 3 all'O del 18 nov. 2009 sulla
+compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
 Ottenibili presso: Associazione delle assicurazioni cantonali contro gli incendi,
 Bundesgasse 20, 3011 Berna.
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
@@ -756,7 +756,7 @@ Introdotta dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 RS 734.24
 [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 I 3 470
 art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 (RS 742.102).
-Originaria sez. 6
+Originaria Sezione 6.
 [RU 1978 375 758, 1985 35, 1993 901 all. n. 12]
 [RU 1980 383]
 
