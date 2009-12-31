@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129135/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -74,16 +74,19 @@ Principes
 1 Le droit de vote s'exerce par la participation à un scrutin selon le mode des urnes, organisé par les
 
 autorités selon les prescriptions de la présente loi.
-2 L'électeur vote soit en se rendant en personne aux urnes au lieu de son domicile politique, soit par
+2 L’électeur vote soit en se rendant en personne aux urnes au lieu de son domicile politique, soit par
 
-correspondance. [Teneur du 5. 11. 1990]
-3 Pour l'exercice du droit de vote lors de votations et d'élections selon le mode proportionnel, seuls les
+correspondance. Il peut également voter par voie électronique dès que les conditions sont réunies (art.
+11a). [Teneur du 31. 3. 2009]
+3 Pour l'exercice du droit de vote lors de votations, de l’élection du Conseil-exécutif et des membres
 
-bulletins de vote et les bulletins électoraux officiels doivent être utilisés. Les bulletins de saisie par
-ordinateur sont assimilés aux bulletins de vote et bulletins électoraux officiels. [Teneur du 5. 11. 1990]
-4 L'emploi de bulletins non officiels peut être autorisé par décret du Grand Conseil lors d'élections selon le
+bernois du Conseil des Etats selon le mode majoritaire et d’élections selon le mode proportionnel [Teneur
+du 17. 11. 2008], seuls les bulletins de vote et les bulletins électoraux officiels doivent être utilisés. Les
+bulletins de saisie par ordinateur sont assimilés aux bulletins de vote et bulletins électoraux officiels.
+[Teneur du 5. 11. 1990]
+4 L'emploi de bulletins non officiels peut être autorisé par décret du Grand Conseil lors d'élections
 
-mode majoritaire.
+d’autorités d’arrondissement selon le mode majoritaire [Teneur du 17. 11. 2008] .
 5 Les bulletins de vote et les bulletins électoraux doivent être remplis à la main. Les bulletins non officiels
 
 lors d'élections selon le mode majoritaire et les bulletins électoraux avec impression lors d'élections selon
@@ -117,17 +120,18 @@ Vote par correspondance
 3 Pour le vote par correspondance, les communes mettent à disposition des électeurs une enveloppe-
 
 réponse prévue spécialement à cet effet.
-4 Le Conseil-exécutif peut désigner les districts ou les communes dans lesquels les documents seront
+4 Le Conseil-exécutif peut désigner les arrondissements administratifs ou les communes dans lesquels
 
-réclamés par écrit à la commune.
+les documents seront réclamés par écrit à la commune. [Teneur du 30. 11. 2008]
+
 5 Le Conseil-exécutif peut restreindre le vote par correspondance lorsque la liberté et le secret de vote
 
 sont sérieusement mis en péril.
-
 Art. 11 [Teneur du 5. 11. 1990]
 2. Ordonné par le Conseil-exécutif
-Le Conseil-exécutif peut ordonner de manière générale le vote par corespondance pour tout le canton ou
-pour certains districts ou encore pour certaines communes en lieu et place du scrutin aux urnes
+Le Conseil-exécutif peut ordonner le vote par correspondance généralisé pour tout le canton, pour
+certains arrondissements administratifs ou encore pour certaines communes en lieu et place du scrutin
+aux urnes [Teneur du 30. 11. 2008]
 a
 
 en cas de force majeure, tels les épidémies, les catastrophes, les troubles de l'ordre public par
@@ -138,6 +142,14 @@ b
 
 lorsqu'il apparaît que la liberté et le secret de vote sont sérieusement mis en péril.
 
+Art. 11a [Introduit le 31. 3. 2009]
+Vote électronique
+1 Le Conseil-exécutif peut rendre possible le vote par voie électronique si les conditions techniques et
+
+organisationnelles sont réunies.
+2 La volonté des électeurs et électrices doit pouvoir être correctement établie et le secret du vote doit être
+
+garanti.
 Art. 12 [Teneur du 5. 11. 1990]
 Vote par procuration
 Le vote par procuration n'est pas autorisé.
@@ -150,7 +162,11 @@ le vote par correspondance;
 
 b
 
-le vote anticipé dans un service communal (art. 9, 3e al.).
+le vote anticipé dans un service communal (art. 9, 3e al.);
+
+c
+
+le vote électronique. [Introduite le 31. 3. 2009]
 
 III. Votations
 1. Dispositions communes
@@ -177,10 +193,11 @@ et au plus tard trois semaines avant le jour du scrutin.
 2 Les jours de grande fête et autres jours fériés officiels qui tombent sur des jours ouvrables ne sont pas
 
 comptés dans le calcul du délai de quatre semaines.
-Art. 16
+Art. 16 [Teneur du 31. 3. 2009]
 Exercice du droit de vote
-L'électeur doit inscrire oui ou non sur le bulletin de vote officiel, pour répondre à la question de savoir s'il
-accepte le texte ou l'initiative qui est soumis au vote.
+L’électeur ou l’électrice doit inscrire oui ou non sur le bulletin de vote officiel, pour répondre à la question
+de savoir s’il ou elle accepte le texte ou l’initiative. Les règles régissant le vote électronique sont
+réservées.
 Art. 17
 Nullité des bulletins de vote
 1 Les bulletins de vote non timbrés par le bureau électoral ne sont pas pris en considération.
@@ -205,7 +222,9 @@ s'ils contiennent des remarques portant atteinte à l'honneur ou sont marqués d
 3 Lorsqu'un bulletin de vote sert à plusieurs objets à la fois, le vote n'est nul que pour l'objet pour lequel il
 
 existe un motif de nullité.
-4 Sont réservés les motifs particuliers de nullité propres au vote par correspondance.
+4 Sont réservés les motifs de nullité propres au vote par correspondance ou au vote électronique. [Teneur
+
+du 31. 3. 2009]
 
 Art. 18
 Détermination et validation des résultats
@@ -240,6 +259,7 @@ Pour la réponse à la troisième question, le champ correspondant devra être c
 3 La majorité est déterminée séparément pour chacune des questions. Les suffrages blancs et les
 
 suffrages nuls ne sont pas pris en considération. [Teneur du 5. 11. 1990]
+
 4 Lorsque tant l'initiative populaire que le contreprojet sont acceptés, le résultat donné par les réponses à
 
 la troisième question emporte la décision. Entre en vigueur le texte qui, à cette question, recueille la
@@ -252,7 +272,6 @@ publiés conformément à l'article 54.
 IV. Elections
 1. Elections selon le mode proportionnel
 1.1 Election du Conseil national
-
 Art. 21
 Candidatures
 1 La Chancellerie d'Etat annonce l'élection au moins trois mois au préalable par publication dans la Feuille
@@ -300,27 +319,37 @@ Législature [Teneur du 18. 1. 1994]
 2 ... [Abrogé le 22. 9. 2002]
 
 Art. 24a
-... [Abrogé le 22. 9. 2002]
-Art. 24b [Teneur du 22. 9. 2002]
-Cercles électoraux [Teneur du 22. 9. 2002]
-Le territoire cantonal est découpé en cercles électoraux comme suit:
-1. cercle électoral de l'Oberland:
-districts de Frutigen, de Gessenay, d'Interlaken, de l'Oberhasli, du Bas-Simmental et du HautSimmental;
-2. cercle électoral de Thoune:
-district de Thoune;
-3. cercle électoral du Mittelland:
-districts de Berne (sans la commune de Berne), de Laupen, de Schwarzenbourg et de Seftigen;
 
-4. cercle électoral de Berne:
-commune de Berne;
-5. cercle électoral de l'Emmental:
-districts de Konolfingen, de Signau et de Trachselwald;
-6. cercle électoral de la Haute-Argovie:
-districts d'Aarwangen, de Berthoud, de Fraubrunnen et de Wangen;
-7. cercle électoral de Bienne-Seeland:
-districts d'Aarberg, de Bienne, de Büren, de Cerlier et de Nidau;
-8. cercle électoral du Jura bernois:
-districts de Courtelary, de Moutier et de La Neuveville.
+... [Abrogé le 22. 9. 2002]
+Art. 24b [Teneur du 30. 11. 2008]
+Cercles électoraux [Teneur du 22. 9. 2002]
+1 Le territoire cantonal est découpé en cercles électoraux comme suit:
+
+1. cercle électoral du Jura bernois:
+région administrative du Jura bernois;
+2. cercle électoral de Bienne-Seeland:
+région administrative du Seeland;
+3. cercle électoral de la Haute-Argovie:
+arrondissement administratif de la Haute-Argovie;
+4. cercle électoral de l’Emmental:
+arrondissement administratif de l’Emmental;
+5. cercle électoral du Mittelland septentrional:
+communes municipales énumérées à l’annexe 1;
+6. cercle électoral de Berne:
+commune municipale de Berne;
+7. cercle électoral du Mittelland méridional:
+communes municipales énumérées à l’annexe 2;
+8. cercle électoral de Thoune:
+arrondissement administratif de Thoune;
+9. cercle électoral de l’Oberland:
+arrondissements administratifs du Haut-Simmental-Gessenay, de Frutigen-Bas-Simmental,
+d’Interlaken-Oberhasli.
+2 Le Grand Conseil modifie l’annexe 1 ou l’annexe 2 lorsqu’il crée une commune ou en supprime une par
+
+voie d’arrêté.
+3 Le Conseil-exécutif adapte l’annexe 1 ou l’annexe 2 lorsqu’il approuve le changement de nom d’une
+
+commune.
 Art. 24c
 Répartition des mandats entre les cercles électoraux
 1. Procédure [Teneur du 22. 9. 2002]
@@ -355,6 +384,7 @@ Art. 24d [Teneur du 5. 11. 1990]
 2. Publication de la distribution des mandats [Teneur du 5. 11. 1990]
 Le Conseil-exécutif fixe dans un arrêté le nombre de mandats revenant en fonction du nombre d'habitants
 à chaque cercle électoral.
+
 Art. 25
 Eligibilité
 1 Peut se présenter à l'élection du Grand Conseil, toute personne satisfaisant aux conditions énoncées
@@ -375,7 +405,6 @@ de candidature et indique le délai utile ainsi que les prescriptions qui s'appl
 
 la mise au point et la publication des candidatures ainsi que sur les apparentements. Dans la mesure du
 possible, ces prescriptions doivent correspondre à celles valant pour l'élection du Conseil national.
-
 Art. 28
 Elections tacites
 1 Lorsque, dans un cercle électoral, il ressort de la mise au point des candidatures qu'il n'y a pas plus de
@@ -416,6 +445,7 @@ Vote
 1 Celui qui utilise un bulletin électoral sans impression peut y inscrire à la main le nom de candidats
 
 éligibles et indiquer la dénomination ou le numéro d'ordre d'une liste de son choix.
+
 2 Celui qui utilise un bulletin électoral avec impression peut biffer le nom imprimé de candidats; il peut y
 
 porter le nom de candidats d'autres listes (panachages); il peut biffer le numéro d'ordre ou la dénomination
@@ -488,6 +518,7 @@ celui des candidats en lice qui a personnellement obtenu le plus de voix.
 sort (art. 39).
 Art. 36
 3. Répartition entre les listes apparentées [Teneur du 22. 9. 2002]
+
 1 Lors de la répartition des sièges, tout groupe de listes apparentées est pris en considération comme s'il
 
 formait une seule liste.
@@ -509,7 +540,6 @@ Sièges en surnombre [Teneur du 22. 9. 2002]
 Lorsqu'une liste obtient plus de sièges qu'elle n'a présenté de candidats, une élection complémentaire est
 organisée en vue de repourvoir les sièges restants (art. 40d [Teneur du 22. 9. 2002] ).
 Art. 39
-
 Tirage au sort [Teneur du 22. 9. 2002]
 Le préfet procède au tirage au sort (art. 29, 1er al., art. 35, 3e al. et 37, 3e al.) en présence des
 mandataires des listes.
@@ -540,49 +570,21 @@ par tirage au sort.
 3 Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque
 
 transfert.
-4 L'article 40a est réservé. L'attribution des sièges garantis au district prime.
+4 ... [Abrogé le 30. 11. 2008]
 
-Art. 40 [Teneur du 22. 9. 2002]
-Garantie minimale
-1. Principe [Teneur du 22. 9. 2002]
-1 Chaque district intégré à un cercle électoral en comprenant plusieurs bénéficie d'une garantie d'un siège
+Art. 40 à 40b
+... [Abrogés le 30. 11. 2008]
 
-lors des élections de renouvellement général.
-2 Les candidats représentent le district dans lequel ils sont domiciliés.
-
-Art. 40a [Teneur du 22. 9. 2002]
-2. Attribution des sièges garantis [Teneur du 22. 9. 2002]
-1 Si un district n'est représenté par aucune des personnes élues conformément à l'article 37, c'est la
-
-personne qui a obtenu le plus grand nombre de suffrages dans le district qui est élue. L'article 40b, 1er
-alinéa est réservé.
-2 Lors de la répartition des sièges, les sièges garantis sont imputés aux listes ou groupes de listes
-
-concernés.
-Art. 40b [Teneur du 22. 9. 2002]
-3. Cas particuliers [Teneur du 22. 9. 2002]
-1 La personne qui a obtenu le plus grand nombre de suffrages dans le district mais qui est portée sur une
-
-liste n'ayant pas obtenu de siège est évincée de l'élection. Dans ce cas, la personne ayant obtenu le
-deuxième meilleur résultat dans le district est élue, pour autant que la liste sur laquelle elle est portée ait
-obtenu un siège. Cette opération est répétée jusqu'à l'attribution du siège garanti.
-2 Lorsqu'un groupe de listes ou une liste aurait droit à plus de sièges garantis qu'il ou elle n'a obtenu de
-
-sièges, les sièges garantis sont d'abord attribués aux personnes qui ont obtenu le plus grand nombre de
-suffrages dans le cercle électoral. Les personnes portées sur les autres listes entrent en ligne de compte
-pour l'attribution des sièges garantis dans les districts restants, le nombre de suffrages exprimés dans le
-cercle électoral étant déterminant.
 Art. 40c [Teneur du 22. 9. 2002]
 Viennent-ensuite [Teneur du 22. 9. 2002]
 1 Lorsqu'une personne élue au Grand Conseil refuse son élection ou qu'un membre du Grand Conseil
 
-quitte celui-ci avant l'expiration de son mandat, le Conseil-exécutif proclame élu le premier des viennentensuite sur la liste concernée. Le 3e alinéa est réservé.
+quitte celui-ci avant l'expiration de son mandat, le Conseil-exécutif proclame élu le premier des viennentensuite sur la liste concernée. [Teneur du 30. 11. 2008]
 2 Si le premier des viennent-ensuite ne peut ni ne veut accepter le mandat, la personne qui suit sur la liste
 
 prend sa place.
-3 Si la vacance entraîne la perte du siège garanti au district, est proclamée élue une des personnes du
+3 ... [Abrogé le 30. 11. 2008]
 
-district portée sur la liste concernée. A défaut, le premier des viennent-ensuite sur la liste est proclamé élu.
 Art. 40d
 Election complémentaire
 1. Listes avec signataires [Teneur du 18. 4. 2005]
@@ -621,13 +623,13 @@ bernois à l’exception des articles 24b à 25, 39a à 40b et 40c, alinéa 3 et
 
 alinéas 1 et 2 ou d’élection complémentaire selon l’article 40d, alinéas 1 et 2, la proclamation des
 personnes élues incombe à la Chancellerie d’Etat en lieu et place du Conseil-exécutif.
-
 3 La validation des résultats de l’élection au sens de l’article 18 incombe à la Chancellerie d’Etat qui la
 
 communique au Conseil-exécutif.
 4 ... [Abrogé le 10. 4. 2008]
 
 2. Election selon le mode majoritaire
+
 2.1 Election du Conseil-exécutif et élection des représentants du canton de Berne au Conseil des
 Etats
 Art. 42
@@ -638,68 +640,26 @@ des représentants du canton de Berne au Conseil des Etats.
 
 conformément aux prescriptions de la Constitution cantonale [RSB 101.1] et aux dispositions
 complémentaire du décret [RSB 141.11]. [Teneur du 18. 1. 1994]
-2.2 Election des autorités d'arrondissement [Teneur du 28. 3. 2006]
+2.2 Election des préfets et des préfètes [Teneur du 11. 6. 2009]
 Art. 43
-Champ d'application
-Les règles qui suivent s'appliquent à l'élection
-a
-
-des préfets;
-
-b
-
-des présidents de Tribunal;
-
-c
-
-des juges d'arrondissement et de leurs suppléants [Teneur du 14. 3. 1995] ;
-
-d
-
-... [Abrogée le 14. 3. 1995]
-
-Art. 43a [Introduit le 14. 3. 1995]
+... [Abrogé le 11. 6. 2009]
+Art. 43a [Teneur du 11. 6. 2009]
 Cercles électoraux
-1 Les préfets sont élus dans les arrondissements administratifs [Teneur du 28. 3. 2006] .
-2 Les présidents de tribunal, les juges et les membres-suppléants des tribunaux d'arrondissement sont
-
-élus dans les arrondissements judiciaires.
-Art. 44 [Teneur du 14. 3. 1995]
-Eligibilité, domicile
-1 Est éligible toute personne remplissant les conditions constitutionnelles et légales.
-2 Après leur élection, les présidents de tribunal doivent établir leur domicile politique dans le cercle
-
-électoral dans lequel ils ont été élus. L'article 101, alinéa 2 de la loi du 14 mars 1995 sur l'organisation des
-juridictions civile et pénale (LOJ) [RSB 161.1] est réservé. [Teneur du 20. 11. 2002]
-3 Les juges et les membres-suppléants des tribunaux d'arrondissement doivent, au moment de leur
-
-élection, avoir leur domicile politique dans le district qui a présenté leur candidature.
+Les préfets et les préfètes sont élus dans les arrondissements administratifs.
+Art. 44 [Teneur du 11. 6. 2009]
+Eligibilité [Teneur du 11. 6. 2009]
+Est éligible toute personne remplissant les conditions constitutionnelles et légales.
 Art. 45
 Date et fixation des élections [Teneur du 14. 3. 1995]
-1 L'élection de renouvellement intégral des autorités énumérées à l'article 43 a lieu au cours du premier
+1 Le Conseil-exécutif fixe la date des élections de renouvellement général et des élections
 
-semestre de l'année qui suit l'élection ordinaire du Conseil-exécutif. [Teneur du 10. 3. 1997]
+complémentaires des préfets et préfètes. [Teneur du 31. 3. 2009]
 2 La période de fonctions est de quatre ans. [Teneur du 8. 5. 1995]
-3 En règle générale, le jour de l'élection est fixé par le Conseil-exécutif ou le préfet compétent au moins
-
-dix semaines à l'avance. [Teneur du 14. 3. 1995]
+3 ... [Abrogé le 31. 3. 2009]
 4 La procédure d'élection sera fixée dans un décret du Grand Conseil.
 
-Art. 45a [Introduit le 14. 3. 1995]
-Garantie minimale
-1 Lors d'élections au sens de l'article 43, lettres b et c, un siège de président du tribunal, un siège de juge
-
-d'arrondissement et un siège de membre-suppléant du tribunal d'arrondissement sont garantis à chaque
-district.
-2 Il n'existe aucune garantie minimale au sens du 1er alinéa dans les arrondissements judiciaires qui
-
-comptent plus de districts qu'il n'y a de sièges de présidents de tribunal.
-3 Un district qui ne présente aucun candidat renonce à la garantie minimale au sens du 1er alinéa
-
-jusqu'aux prochaines élections de renouvellement général.
-4 L'attribution d'un poste à temps partiel de président du tribunal suffit pour que la garantie minimale à un
-
-siège soit considérée comme respectée. [Introduit le 6. 6. 2000]
+Art. 45a
+... [Abrogé le 11. 6. 2009]
 2.3 ... [Abrogé le 26. 11. 1998]
 Art. 46
 ... [Abrogé le 26. 11. 1998]
@@ -715,6 +675,7 @@ Art. 49
 Survenance de motifs d'incompatibilité et d'exclusion
 Le Grand Conseil édicte par voie de décret les prescriptions relatives à la procédure en cas de
 survenance de motifs d'incompatibilité et d'exclusion.
+
 Art. 50
 Elections complémentaires
 1. Démission
@@ -751,7 +712,6 @@ l'élection complémentaire. [Teneur du 5. 11. 1990]
 Conseil-exécutif ne compte plus de représentant du Jura bernois, il faut d'emblée que le siège garanti au
 Jura bernois soit occupé lors des élections complémentaires. [Teneur du 18. 1. 1994]
 V. Référendum et initiative populaire
-
 1. En matière fédérale
 Art. 52
 Pour les référendums et les initiatives en matière fédérale l'attestation de la qualité d'électeur sur les listes
@@ -788,6 +748,7 @@ b
 que le référendum peut être lancé et quels sont les conditions et délais applicables.
 
 Art. 55
+
 Forme et contenu de la demande de référendum
 1. Liste et cartes de signatures
 1 Celui qui veut demander le référendum doit signer une liste ou une carte de signatures qui comporte les
@@ -828,7 +789,6 @@ année de naissance et adresse.
 
 dernier adjoint sa signature au nom de l'électeur incapable d'écrire et il tait les instructions qu'il a reçues
 de lui. [Teneur du 10. 3. 1997]
-
 5 La même demande de référendum ne peut être signée qu'une fois. [Introduit le 10. 3. 1997]
 
 Art. 57
@@ -889,7 +849,6 @@ Lorsque le projet populaire est présenté dans les deux langues nationales, il 
 commencer la récolte de signatures, de soumettre ces textes à la Chancellerie d'Etat qui en vérifie la
 concordance linguistique.
 Art. 59c [Introduit le 18. 1. 1994]
-
 Conséquences juridiques
 1 Le Conseil-exécutif statue sur l'aboutissement ou le non-aboutissement du projet populaire.
 2 Si le projet populaire a abouti, le Conseil-exécutif le soumet sans retard au Grand Conseil qui statue sur
@@ -996,6 +955,7 @@ Art. 63
 
 avant le début de la collecte des signatures.
 2 Le délai pour demander l'attestation de la qualité d'électeur court dès le jour de ce dépôt (art. 64, 2e al.).
+
 3 Le comité d'initiative doit indiquer sur les listes et cartes la date du dépôt attestée par la Chancellerie
 
 d'Etat.
@@ -1027,7 +987,6 @@ de 12 mois. Au cas où il présente un contre-projet, ce délai sera porté à 1
 Art. 65a [Teneur du 18. 1. 1994]
 Publication
 L'arrêté du Conseil-exécutif constatant l'aboutissement ou le non-aboutissement ainsi que celui du Grand
-
 Conseil statuant sur la validité de l'initiative sont publiés.
 Art. 65b
 ... [Abrogé le 18. 1. 1994]
@@ -1053,6 +1012,7 @@ votations et élections et il valide les résultats des votations et élections 
 autorité ne soit compétente en la matière. [Teneur du 10. 4. 2008]
 Art. 68
 Chancellerie d'Etat
+
 1 La Chancellerie d'Etat remet en temps utile aux préfectures les documents nécessaires à l'exercice des
 
 droits politiques ainsi qu'à l'organisation des votations et élections cantonales et fédérales, à charge pour
@@ -1075,9 +1035,10 @@ Chancellerie d'Etat.
 2 Il examine les listes de candidats et les candidatures, dans la mesure où elles doivent lui être remises,
 
 et fait éliminer les vices.
-3 Il surveille la préparation et le déroulement des votations et élections dans son district et il donne aux
+3 Il surveille la préparation et le déroulement des votations et élections dans son arrondissement
 
-organes des communes les renseignements juridiques et les directives utiles.
+administratif [Teneur du 28. 3. 2006] et il donne aux organes des communes les renseignements juridiques
+et les directives utiles.
 4 Il reçoit les démissions et il indique à la Chancellerie d'Etat les élections complémentaires nécessaires.
 
 Art. 70
@@ -1085,7 +1046,6 @@ Conseil communal
 1 Dans chaque commune municipale ou commune mixte, le Conseil communal remplit les tâches
 
 suivantes:
-
 a
 
 il tient à jour le registre des électeurs;
@@ -1130,6 +1090,7 @@ il détermine le résultat du scrutin.
 Art. 72
 2. Membres permanents
 Les membres permanents des bureaux électoraux doivent exercer leur charge ou être disponibles à
+
 toutes les votations et élections ayant lieu dans leur circonscription électorale pendant la durée de leur
 mandat. Au moins un membre permanent du bureau doit assister en permanence aux opérations de
 dépouillement.
@@ -1202,6 +1163,13 @@ précède le scrutin, lorsqu'il est certain que les conditions de participation 
 remplies le jour du scrutin.
 5 Le registre des électeurs peut être consulté par tout électeur.
 
+Art. 76a [Introduit le 31. 3. 2009]
+Registre électoral des Suisses et Suissesses de l’étranger
+1 Pour l’exercice des droits politiques des Suisses et des Suissesses de l’étranger, un registre électoral
+
+est tenu de manière décentralisée; il doit être harmonisé et informatisé dans tout le canton.
+2 Le Conseil-exécutif règle les détails par voie d’ordonnance.
+
 Art. 77
 Matériel de vote [Teneur du 18. 1. 1994]
 1 Avant toute votation ou élection, chaque électeur et électrice recevra les documents suivants: [Teneur
@@ -1223,7 +1191,9 @@ les bulletins de vote;
 
 d
 
-pour les élections selon le mode majoritaire, un bulletin électoral officiel;
+pour les élections selon le mode majoritaire, un bulletin électoral officiel, et en plus, pour l’élection
+du Conseil-exécutif et des membres bernois du Conseil des Etats, une liste portant les noms des
+personnes dont l’élection est proposée; [Teneur du 17. 11. 2008]
 
 e
 
@@ -1244,12 +1214,12 @@ de légitimation soit envoyée aux électeurs et que le bulletin de vote ou le b
 donné à ces derniers dans le local de vote contre remise de la carte de légitimation. Dans ce cas, l'emploi
 des bulletins électoraux non officiels n'est pas autorisé. [Ancien alinéa 3]
 Art. 77a [Teneur du 18. 1. 1994]
-Matériel de vote non officiel [Teneur du 18. 1. 1994]
-1 Les bulletins électoraux non officiels dans les élections au mode majoritaire et les bulletins électoraux
+Autres bulletins électoraux [Teneur du 17. 11. 2008]
+1 Les bulletins électoraux non officiels dans les élections d’autorités d’arrondissement selon le mode
 
-supplémentaires préimprimés dans les élections au mode proportionnel sont envoyés conjointement avec
-
-les documents de propagande électorale (art. 77c).
+majoritaire [Teneur du 17. 11. 2008] et les bulletins électoraux supplémentaires préimprimés dans les
+élections selon le mode proportionnel [Teneur du 17. 11. 2008] sont envoyés conjointement avec les
+documents de propagande électorale (art. 77c).
 2 Lorsqu'il n'est pas envoyé de documents de propagande électorale, le matériel de vote non officiel est
 
 joint au matériel de vote officiel.
@@ -1279,7 +1249,7 @@ d
 
 e
 
-élection des autorités d’arrondissement et de district, [Teneur du 13. 9. 2004]
+élection des autorités d’arrondissement, [Teneur du 28. 3. 2006]
 
 f
 
@@ -1306,8 +1276,8 @@ le délai est fixé par le Conseil-exécutif en même temps qu'il ordonne l'éle
 
 c
 
-élection des autorités d'arrondissement et de district: [Teneur du 10. 3. 1997]
-le délai est fixé par le préfet compétent.
+élection des autorités d’arrondissement:
+le délai est fixé par le préfet ou la préfète compétente. [Teneur du 28. 3. 2006]
 
 2 Tous les participants qui se présentent à l'élection dans le cercle électoral ont le droit de prendre part à
 
@@ -1345,7 +1315,6 @@ citées à l'article 77 b.
 2 Le canton [Teneur du 14. 12. 2004] verse aux communes des subventions pour les frais causés par les
 
 élections énumérées à l'article 77b, 1er alinéa, lettres a à d. [Teneur du 10. 3. 1997]
-
 3 Le Conseil-exécutif fixe les modalités de détail.
 
 Art. 78
@@ -1363,12 +1332,13 @@ l'établissement et la tenue du registre des électeurs.
 
 Art. 79
 Dépouillement anticipé
-1 Le Conseil-exécutif peut habiliter les communes à ouvrir les urnes le jour de l’élection ou de la votation à
+1 Le Conseil-exécutif peut habiliter les communes à ouvrir les urnes en vue du dépouillement, le jour de
 
-8 heures, en vue du dépouillement. [Teneur du 18. 4. 2005]
+l’élection ou de la votation, à 8 heures et la veille, de 8 à 18 heures. [Teneur du 31. 3. 2009]
 2 Dans ce cas, le secret du vote doit être sauvegardé.
 
 Art. 80
+
 Délais
 1. Computation
 1 Lorsqu'un délai se compte par jour et qu'il faut le communiquer aux participants, il commence à courir le
@@ -1411,7 +1381,6 @@ une requête motivée au Conseil-exécutif.
 2 S'il se révèle que la demande de réexamen est justifiée, la Chancellerie d'Etat y procède; ce réexamen
 
 est alors concluant pour la détermination du résultat de l'élection ou de la votation dans la circonscription
-
 électorale concernée, et il est communiqué aux requérants.
 Art. 84
 D'office
@@ -1431,6 +1400,7 @@ juridiction administratives [RSB 155.21]. [Teneur du 5. 11. 1990]
 organes sont responsables des irrégularités constatées.
 2. Recours
 Art. 86
+
 Voies de recours
 1. Recours en matière de droit de vote
 1 Les décisions des autorités communales ou cantonales qui violent le droit de vote peuvent faire l'objet
@@ -1487,7 +1457,6 @@ accepter son mandat ou ne peut plus continuer à l'exercer pour cause d'incompat
 
 recours en matière électorale. [Introduit le 5. 11. 1990]
 Art. 89
-
 Droit d'interjeter recours; délai
 1 Quiconque est particulièrement atteint [Teneur du 10. 4. 2008] par une décision relative à une élection ou
 
@@ -1509,6 +1478,7 @@ Art. 91 [Teneur du 10. 4. 2008]
 Instruction du recours [Teneur du 10. 4. 2008]
 Si le Conseil-exécutif est instance de recours, l’instruction du recours incombe à la Chancellerie d’Etat. Si
 des opérations de la Chancellerie d’Etat sont attaquées ou que cette dernière paraisse prévenue en raison
+
 d’une autre forme de collaboration, l’instruction du recours incombe à la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques.
 Art. 92
@@ -1555,7 +1525,6 @@ sont contestés. Il statue en qualité de dernière instance cantonale. [Teneur 
 2 Le recours en matière de votation et d’élection est irrecevable contre des actes (opérations et décisions)
 
 du Grand Conseil et du Conseil-exécutif. [Teneur du 10. 4. 2008]
-
 3 Le Conseil-exécutif notifie sa décision conformément aux dispositions de la loi fédérale sur la procédure
 
 administrative [RS 172.021] et en communique un exemplaire à la Chancellerie fédérale.
@@ -1609,7 +1578,6 @@ Art. 100
 Abrogation du droit en vigueur
 Les textes qui suivent sont abrogés:
 1. loi du 30 janvier 1921 concernant les votations et élections populaires;
-
 2. loi du 28 février 1932 sur la simplification de certaines élections de fonctionnaires;
 3. décret du 10 mai 1921 concernant le mode de procéder aux votations et élections populaires;
 4. décret du 16 février 1970 concernant l'exercice des droits populaires prévus par la Constitution
@@ -1625,9 +1593,121 @@ Art. 101
 Entrée en vigueur
 Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi [1. 1. 1981].
 Berne, 5 mai 1980
+
 Au nom du Grand Conseil,
 le président: Krähenbühl
 le vice-chancelier: Maeder
+
+Annexe 1 [Introduite le 30. 11. 2008]
+à l’article 24b
+Le cercle électoral du Mittelland septentrional au sens de l’article 24b se compose des communes
+municipales suivantes:
+1. Allmendingen,
+2. ... [Abrogé le 24. 2. 2009]
+3. Bäriswil,
+4. Bolligen,
+5. Bremgarten bei Bern,
+6. Büren zum Hof,
+7. Clavaleyres,
+8. Deisswil bei Münchenbuchsee,
+9. Diemerswil,
+10. Etzelkofen,
+11. Ferenbalm,
+12. Fraubrunnen,
+13. Frauenkappelen,
+14. Golaten,
+15. Grafenried,
+16. Gurbrü,
+17. Iffwil,
+18. Ittigen,
+19. Jegenstorf,
+20. Kirchlindach,
+21. Kriechenwil,
+22. Laupen,
+23. Limpach,
+24. Mattstetten,
+25. Meikirch,
+26. Moosseedorf,
+27. Mühleberg,
+28. Mülchi,
+29. Münchenbuchsee,
+30. Münchenwiler,
+31. Münchringen,
+32. Muri bei Bern,
+33. Neuenegg,
+34. Ostermundigen,
+35. Schalunen,
+
+36. Scheunen,
+37. Stettlen,
+38. Urtenen-Schönbühl,
+39. Vechigen,
+40. Wiggiswil,
+41. Wileroltigen,
+42. Wohlen bei Bern,
+43. Worb,
+44. Zauggenried,
+45. Zollikofen,
+46. Zuzwil (BE).
+Annexe 2 [Introduite le 30. 11. 2008]
+à l’article 24b
+Le cercle électoral du Mittelland méridional au sens de l’article 24b se compose des communes
+municipales suivantes:
+1. ... [Abrogé le 24. 2. 2009]
+2. Albligen,
+3. Arni (BE),
+4. Belp,
+5. Belpberg,
+6. Biglen,
+7. Bleiken bei Oberdiessbach,
+8. Bowil,
+9. Brenzikofen,
+10. Freimettigen,
+11. Gelterfingen,
+12. Gerzensee,
+13. Grosshöchstetten,
+14. Guggisberg,
+15. Häutligen,
+16. Herbligen,
+17. Jaberg,
+18. Kaufdorf,
+19. Kehrsatz,
+20. Kiesen,
+21. Kirchdorf (BE),
+22. Kirchenthurnen,
+23. Köniz,
+24. Konolfingen,
+25. Landiswil,
+26. Linden,
+27. Lohnstorf,
+
+28. Mirchel,
+29. Mühledorf (BE),
+30. Mühlethurnen,
+31. Münsingen,
+32. Niederhünigen,
+33. Niedermuhlern,
+34. Noflen,
+35. Oberbalm,
+36. Oberdiessbach,
+37. Oberhünigen,
+38. Oberthal,
+39. Oppligen,
+40. Riggisberg,
+41. Rubigen,
+42. Rüeggisberg,
+43. Rümligen,
+44. Rüschegg,
+45. ... [Abrogé le 24. 2. 2009]
+46. Schlosswil,
+47. Tägertschi,
+48. Toffen,
+49. Trimstein,
+50. Wahlern,
+51. Wald (BE),
+52. Walkringen,
+53. Wichtrach,
+54. Zäziwil.
 Appendice
 5.5.1980 L
 BL 1980/64; en vigueur dès le 1. 1. 1981
@@ -1644,6 +1724,7 @@ BL 1991/2; en vigueur dès le 1. 7. 1991 [ACE No 1463 du 17. 4. 1991]
 BL 1993/621; en vigueur dès le 1. 1. 1994 [ACE No 4292 du 15. 12. 1993]
 18.1.1994 L
 ROB 94–67; en vigueur dès le 1. 1. 1995
+
 24.3.1994 L
 ROB 94–90; en vigueur dès le 1. 11. 1994 [ACE No 2818 du 7. 9. 1994]
 8.5.1995 L
@@ -1656,7 +1737,6 @@ ROB 97–122; en vigueur dès le 1. 1. 1998
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 26.11.1998 L
-
 ROB 99–60 (II.); L sur l'introduction du Code civil suisse; en vigueur dès le 1. 1. 2000
 6.6.2000 L
 ROB 00–121; L sur l'introduction de postes de juge et de procureur ou de procureure à temps partiel; en
@@ -1673,10 +1753,33 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 18.4.2005 L
 ROB 05–113; en vigueur dès le 1. 1. 2006
 28.3.2006 L
-ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009 [ACE no 2008 du
+3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 19.11.2007 L
 ROB 08–47; en vigueur dès le 1. 5. 2008
 2.4.2008 L
 ROB 08–108 (II.) L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.) L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+17.11.2008 L
+ROB 09–88; en vigueur dès le 1. 1. 2010
+30.11.2008 L
+ROB 09–85; en vigueur dès le 1. 1. 2010
+La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
+24.2.2009 AGC
+ROB 09–27 (ch. 2); AGC concernant la fusion des communes municipales de Ballmoos et de Jegenstorf
+en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
+31.3.2009 L
+ROB 09–111; en vigueur dès le 1. 1. 2010
+Dispositions transitoires
+1. Si la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)
+n'entre en vigueur qu’après le 1er janvier 2012, les élections de renouvellement général des
+autorités d’arrondissement au sens de l’article 43, lettres b et c LDP ont lieu au cours du premier
+semestre de 2011.
+
+2. La période de fonction de ces autorités d’arrondissement débute le 1er janvier 2012 et prend fin à
+la date d’entrée en vigueur de la LOJM.
+La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2010 [ACE no 1885 du 28 octobre 2009]
