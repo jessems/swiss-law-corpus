@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb)"
 short: "LPubb"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20050101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulle raccolte del diritto federale e sul Foglio federale
 (Legge sulle pubblicazioni ufficiali, LPubl)
-del 18 giugno 2004 (Stato 14 dicembre 2004)
+del 18 giugno 2004 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale (Cost.)1;
@@ -340,13 +340,7 @@ gli interessati usino tali testi esclusivamente nella lingua originale.
 
 regione linguistica interessata le decisioni e le comunicazioni dell’Amministrazione
 federale e di organizzazioni o persone di diritto pubblico o privato secondo l’articolo 13 capoverso 2, per quanto tali decisioni e comunicazioni siano rilevanti esclusivamente sotto il profilo locale.
-Art. 15
-
-Pubblicazione in lingua romancia
-
-Gli atti normativi federali di particolare importanza sono pubblicati in romancio
-mediante tirature separate. La Cancelleria federale determina tali atti dopo aver
-sentito la cancelleria dello Stato del Cantone dei Grigioni.
+Art. 155
 Art. 16
 
 Forma stampata ed elettronica
@@ -358,18 +352,23 @@ pata ed elettronica.
 
 dell’ente presso cui possono essere ottenuti la pubblicazione può limitarsi alla forma
 stampata o a quella elettronica.
+3 Per quanto la legislazione non preveda altrimenti, i testi che contengono dati per-
+
+sonali ai sensi dell’articolo 3 lettera a della legge federale del 19 giugno 19926 sulla
+protezione dei dati sono pubblicati in forma anonima nella versione elettronica.
+5
+6
+
+Abrogato dal n. II 1 dell'all. alla legge del 5 ott. 2007 sulle lingue, con effetto dal 1° gen.
+2010 (RS 441.1).
+RS 235.1
 
 5
 
 170.512
+Art. 17
 
 Pubblicazioni ufficiali
-
-3 Per quanto la legislazione non preveda altrimenti, i testi che contengono dati per-
-
-sonali ai sensi dell’articolo 3 lettera a della legge federale del 19 giugno 19925 sulla
-protezione dei dati sono pubblicati in forma anonima nella versione elettronica.
-Art. 17
 
 Portata della pubblicazione
 
@@ -404,40 +403,41 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-La legge del 21 marzo 19866 sulle pubblicazioni ufficiali è abrogata.
+La legge del 21 marzo 19867 sulle pubblicazioni ufficiali è abrogata.
 Art. 21
 
 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-1. Legge federale del 17 dicembre 19767 sui diritti politici
+1. Legge federale del 17 dicembre 19768 sui diritti politici
 Art. 32 cpv. 2
 2 ...
 
 Art. 52 cpv. 3 secondo periodo
 3 ...
-5
-6
+
+2. Legge del 13 dicembre 20029 sulla formazione professionale
+Art. 19 cpv. 4
+4 ...
+
 7
+8
+9
 
 6
 
-RS 235.1
 [RU 1987 600]
 RS 161.1. Le modificazioni qui appresso sono state inserite nella L menzionata.
+RS 412.10. Le modificazioni qui appresso sono state inserite nella L menzionata.
 
 170.512
 
 Legge
 
-2. Legge del 13 dicembre 20028 sulla formazione professionale
-Art. 19 cpv. 4
-4 ...
-
 Art. 28 cpv. 2 quarto periodo
 2…
 
-3. Legge federale del 21 giugno 19919 sulla radiotelevisione
+3. Legge federale del 21 giugno 199110 sulla radiotelevisione
 Art. 6 cpv. 3 lett. b
 ...
 Art. 22
@@ -447,14 +447,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200510
+Data dell’entrata in vigore: 1° gennaio 200511
 
-8
-9
 10
+11
 
-RS 412.10. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 784.40. La modificazione qui appresso é stata inserita nella L menzionata.
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9, 2006 1039 art. 2. RU 2007 737 all. n. I]
 DCF del 18 giu. 2004 (RU 2004 4936)
 
 7
