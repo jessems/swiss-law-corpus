@@ -3,114 +3,24 @@ jurisdiction: "LU"
 number: "740c"
 title: "Verordnung über die Einteilung der Kaminfegerkreise"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59909/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/59913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11343"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-740c
-
-Titel
-
-Verordnung über die Einteilung der Kaminfegerkreise
-
-Abkürzung
-Datum
-
-28. September 1993
-
-Inkrafttreten
-
-1. Oktober 1993
-
-Fundstelle
-
-G 1993 368
-
-Änderungen
-
-Tabelle (18KB)
-
-Rechtstext
-
-HTML
-
-PDF (88KB)
-
-Tabelle der Änderungen der Verordnung über die Einteilung der Kaminfegerkreise vom 28. September 1993 (G 1993 368)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-3.
-4.
-
-Änderung
-Änderung
-Änderung
-Änderung
-
-14. 6. 05
-13. 12. 05
-12. 12. 06
-9. 12. 08
-
-—
-—
-—
-—
-
-G 2005 145
-G 2005 501
-G 2006 404
-G 2008 476
-
-§1
-§1
-§1
-§1
-
-geändert
-geändert
-geändert
-geändert
-
-1
-
-SRL Nr. 740c
+Nr. 740c
 Verordnung
 über die Einteilung der Kaminfegerkreise
-vom 28. September 1993*
+vom 28. September 1993* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 130 Absatz 1 des Gesetzes über den Feuerschutz vom 5. November 19571,
+gestützt auf § 130 Absatz 1 des Gesetzes über den Feuerschutz vom 5. November 1957 1,
 beschliesst:
 
 § 12
 
 Kaminfegerkreiseinteilung
-
 Der Kanton wird in folgende Kaminfegerkreise eingeteilt:
 Kreis 1
 Stadt Luzern
@@ -134,6 +44,7 @@ Moosmattstrasse–Eschenstrasse–Sternmattstrasse
 Kreis 5
 Gemeinde Kriens (ausgenommen Postkreis Obernau und Teilgebiet mit der
 Grenze Obernauerstrasse–Wichlernstrasse)
+Stadt Luzern
 * G 1993 368
 1
 SRL Nr. 740
@@ -162,79 +73,75 @@ Kreis 19
 Kreis 20
 Kreis 21
 Kreis 22
-
+Kreis 23
 3
 
-Stadt Luzern
 Südlicher Teil des linken Ufers mit der Grenze Obergrundstrasse–
 Sälistrasse–im Bergli–Sälihalde–Gigeliwald
-Gemeinde Littau
 Gemeinde Emmen (nur Teil südlich der Seetalstrasse von Zollhaus bis Ende Schwanderhofstrasse)
 Stadt Luzern
 Westlicher Teil des linken Ufers mit der Grenze Kasernenplatz–
 Hirschengraben–Obergrundstrasse–Sälistrasse–im Bergli–Sälihalde–
-Gigeliwald
+Gigeliwald sowie Ortsteil Littau 3
 Gemeinden Greppen, Meggen, Udligenswil, Vitznau, Weggis, Enklave
 Stadt Luzern am Bürgenstock
 Gemeinden Malters, Schwarzenberg, Kriens (nur Postkreis Obernau und
 Teilgebiet mit der Grenze Obernauerstrasse–Wichlernstrasse), Werthenstein (nur Postkreis Schachen)
 Gemeinde Emmen (ausgenommen Teil südlich der Seetalstrasse von Zollhaus bis Ende Schwanderhofstrasse)
-Gemeinden Ballwil, Gisikon, Hochdorf, Hohenrain, Honau und Inwil3
+Gemeinden Ballwil, Gisikon, Hochdorf, Hohenrain, Honau und Inwil 4
 Gemeinden Buchrain, Dierikon, Ebikon, Meierskappel und Root
-Gemeinden Aesch, Altwis, Ermensee, Eschenbach, Hitzkirch, Rain, Römerswil und Schongau4
+Gemeinden Aesch, Altwis, Ermensee, Eschenbach, Hitzkirch, Rain, Römerswil und Schongau 5
 Gemeinden Beromünster, Büron, Eich, Neudorf, Pfeffikon, Rickenbach
-und Schlierbach5
+und Schlierbach 6
 Gemeinden Geuensee, Nottwil, Oberkirch, Schenkon und Sursee
 Gemeinden Hildisrieden, Neuenkirch, Rothenburg und Sempach
 Gemeinden Buttisholz, Ruswil und Wolhusen
 Aufgehoben
-Gemeinden Hergiswil, Menznau, Willisau-Land und Willisau-Stadt
+Gemeinden Hergiswil, Menznau und Willisau7
 Gemeinden Alberswil, Ettiswil, Fischbach, Gettnau, Grossdietwil (ohne
-Enklaven), Luthern, Ohmstal, Ufhusen und Zell6
+Enklaven), Luthern, Ohmstal, Ufhusen und Zell 8
 Gemeinden Egolzwil, Grosswangen, Mauensee, Nebikon, Schötz und
 Wauwil
 Gemeinden Knutwil, Reiden (ohne Gemeindeteil Richenthal), Triengen
-und Wikon7
+und Wikon 9
 Gemeinden Altbüron, Altishofen, Dagmersellen, Ebersecken, Pfaffnau,
-Reiden (Gemeindeteil Richenthal) und Roggliswil sowie die beiden Enklaven der Gemeinde Grossdietwil8
+Reiden (Gemeindeteil Richenthal) und Roggliswil sowie die beiden Enklaven der Gemeinde Grossdietwil 10
+Gemeinden Doppleschwand, Entlebuch, Hasle, Romoos und Werthenstein
 
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
-Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
+5
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
 6
-Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
-7
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
+7
+Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
 8
 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+9
+Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
+10
+Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
 4
-5
 
 Nr. 740c
-
-3
-
-Kreis 23
-
-Gemeinden Doppleschwand, Entlebuch, Hasle, Romoos und Werthenstein
-(ausgenommen Postkreis Schachen)
-Gemeinden Escholzmatt, Flühli, Marbach und Schüpfheim
-Aufgehoben
 
 Kreis 24
 Kreis 25
 
+3
+(ausgenommen Postkreis Schachen)
+Gemeinden Escholzmatt, Flühli, Marbach und Schüpfheim
+Aufgehoben
+
 §2
 
 Aufhebung bisherigen Rechts
-
-Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 19859 wird
+Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 198511 wird
 aufgehoben.
 
 §3
-
 Inkrafttreten
-
 Die Verordnung tritt am 1. Oktober 1993 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 28. September 1993
@@ -242,6 +149,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Huber
 Der Staatsschreiber: Baumeler
 
-9
+11
 
 Der Beschluss wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
