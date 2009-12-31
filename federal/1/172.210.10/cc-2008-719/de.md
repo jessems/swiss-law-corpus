@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Bundeskanzlei
 172.210.10
 
 (OV-BK)
-vom 29. Oktober 2008 (Stand am 1. Januar 2009)
+vom 29. Oktober 2008 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -252,8 +252,8 @@ Person ist auf die Risiken dieser Zugänglichkeit aufmerksam zu machen. Sie kann
 ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit widerrufen.
 Art. 6
 
-Verwaltungspraxis der Bundesbehörden
-und elektronisches Behördenportal
+Veröffentlichung der Verwaltungspraxis der Bundesbehörden und
+von externen Studien, Evaluationen und Berichten5
 
 1 Die Bundeskanzlei veröffentlicht in Zusammenarbeit mit den betroffenen Stellen
 
@@ -262,11 +262,37 @@ Bedeutung und für die Öffentlichkeit von Interesse sind und die namentlich vom
 Bundesrat, von den Departementen oder der Bundeskanzlei oder von einer anderen
 Einheit der Bundesverwaltung ausgehen (Verwaltungspraxis der Bundesbehörden,
 VPB). Sie veröffentlicht die VPB periodisch in elektronischer Form.
-2 Sie kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und
+2 Sie bietet an zentraler Stelle eine Plattform an, auf der bundesverwaltungsextern
 
-die Dienstleistungen von Behörden des Bundes, der Kantone und der Gemeinden
-sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die finanzielle Beteiligung der Kantone werden mit öffentlichrechtlichen Vereinbarungen geregelt.
+erstellte Studien, Evaluationen und Berichte veröffentlicht werden können. Die
+Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das
+belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.6
+Art. 6a7
+
+Elektronisches Behördenportal
+
+Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und
+der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
+finanzielle Beteiligung der Kantone werden mit öffentlich-rechtlichen Vereinbarungen geregelt.
+
+5
+6
+7
+
+4
+
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+
+Organisationsverordnung für die Bundeskanzlei
+
 Art. 7
+
+172.210.10
 
 Weitere Zuständigkeiten im Informations- und
 Kommunikationsbereich
@@ -281,13 +307,7 @@ zuständig.
 4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
 5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
 
-4
-
-Organisationsverordnung für die Bundeskanzlei
-
 Art. 8
-
-172.210.10
 
 Legalisationen
 
@@ -302,9 +322,9 @@ Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse d
 b.
 
 die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens
-vom 5. Oktober 19615 zur Befreiung ausländischer öffentlicher Urkunden
+vom 5. Oktober 19618 zur Befreiung ausländischer öffentlicher Urkunden
 von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April
-19726 betreffend die Genehmigung des genannten Übereinkommens.
+19729 betreffend die Genehmigung des genannten Übereinkommens.
 
 Art. 9
 
@@ -322,6 +342,18 @@ sorgt zusammen mit dem Eidgenössischen Departement für Verteidigung,
 Bevölkerungsschutz und Sport für die Aufrechterhaltung der Betriebsbereitschaft
 der geschützten Anlagen des Bundes.
 
+8
+9
+
+SR 0.172.030.4
+AS 1973 347
+
+5
+
+172.210.10
+
+Bundeskanzlei und eidgenössische Departemente
+
 3. Abschnitt:
 Verwaltungseinheit der dezentralen Bundesverwaltung
 Art. 10
@@ -337,21 +369,8 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 19997 für die Bundeskanzlei wird aufgehoben.
-5
-6
-7
-
-SR 0.172.030.4
-AS 1973 347
-[AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7]
-
-5
-
-172.210.10
+Die Organisationsverordnung vom 5. Mai 199910 für die Bundeskanzlei wird aufgehoben.
 Art. 12
-
-Bundeskanzlei und eidgenössische Departemente
 
 Änderung bisherigen Rechts
 
@@ -362,7 +381,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
+10
+
 6
+
+[AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7]
 
 Organisationsverordnung für die Bundeskanzlei
 
@@ -373,18 +396,18 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Publikationsverordnung vom 17. November 20048
+1. Publikationsverordnung vom 17. November 200411
 Art. 16a
 …
 Art. 29 Abs. 3
 …
 
-2. Verordnung vom 10. September 19699 über die Kosten und
+2. Verordnung vom 10. September 196912 über die Kosten und
 Entschädigungen im Verwaltungsverfahren
 Art. 18
 …
 
-3. Verordnung vom 19. Juni 199510 über das Übersetzungswesen
+3. Verordnung vom 19. Juni 199513 über das Übersetzungswesen
 in der allgemeinen Bundesverwaltung
 Gliederungstitel vor Art. 12a
 
@@ -394,9 +417,9 @@ Art. 12a
 Gliederungstitel vor Art. 13
 …
 
-8
-9
-10
+11
+12
+13
 
 SR 170.512.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 172.041.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.

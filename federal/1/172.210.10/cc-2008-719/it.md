@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione della Cancelleria federale
 172.210.10
 
 (OrgCaF)
-del 29 ottobre 2008 (Stato 1° gennaio 2009)
+del 29 ottobre 2008 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
@@ -253,8 +253,8 @@ attento ai rischi della procedura in linea. L’interessato può revocare in ogn
 momento il proprio consenso alla pubblicazione estesa dei propri dati.
 Art. 6
 
-Giurisprudenza delle autorità amministrative della Confederazione e
-portale delle autorità
+Pubblicazione della giurisprudenza delle autorità amministrative
+della Confederazione nonché di studi, valutazioni e rapporti esterni5
 
 1 In collaborazione con i servizi interessati, la Cancelleria federale pubblica i testi
 concernenti il diritto federale di importanza fondamentale per la giurisprudenza delle
@@ -262,8 +262,14 @@ autorità amministrative e d’interesse generale per il pubblico e che emanano 
 da un’altra unità dell’Amministrazione federale (Giurisprudenza delle autorità
 amministrative della Confederazione, GAAC). Pubblica regolarmente la GAAC in
 forma elettronica.
-2 La Cancelleria federale può rendere accessibile al pubblico per via elettronica
+2 La Cancelleria federale offre una piattaforma centralizzata per la pubblicazione di
 
+studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.6
+Art. 6a7
+
+Portale elettronico delle autorità
+
+La Cancelleria federale può rendere accessibile al pubblico per via elettronica
 l’offerta di informazioni e le prestazioni delle autorità della Confederazione, dei
 Cantoni e dei Comuni, nonché di altre organizzazioni che adempiono compiti statali.
 La collaborazione tra Confederazione e Cantoni e la partecipazione finanziaria dei
@@ -278,6 +284,23 @@ richiesta nell’esercizio dei loro compiti in materia di comunicazione.
 2 La Cancelleria federale cura l’uniformità dell’identità visiva dell’Amministrazione
 
 federale.
+
+5
+6
+7
+
+4
+
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6177).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6177).
+Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+
+Organizzazione della Cancelleria federale
+
+172.210.10
+
 3 Essa gestisce il Centro media di Palazzo federale.
 4 In collaborazione con i Servizi del Parlamento, la Cancelleria federale gestisce il
 
@@ -291,13 +314,6 @@ Art. 8
 Legalizzazioni
 
 Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le operazioni seguenti:
-
-4
-
-Organizzazione della Cancelleria federale
-
-172.210.10
-
 a.
 
 autenticazione della firma apposta in calce a un documento da unità amministrative dell’Amministrazione federale, comprese le ambasciate e i consolati
@@ -308,8 +324,8 @@ diritto pubblico nell’interesse dell’intero Paese;
 b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
-internazionale dell’Aia del 5 ottobre 19615 che sopprime la legalizzazione
-degli atti pubblici esteri e al decreto federale del 27 aprile 19726 che approva
+internazionale dell’Aia del 5 ottobre 19618 che sopprime la legalizzazione
+degli atti pubblici esteri e al decreto federale del 27 aprile 19729 che approva
 detta Convenzione.
 
 Art. 9
@@ -337,38 +353,41 @@ gato amministrativamente alla Cancelleria federale.
 
 dei dati.
 
+8
+9
+
+RS 0.172.030.4
+RU 1973 348
+
+5
+
+172.210.10
+
+Cancelleria federale e Dipartimenti federali
+
 Sezione 4: Disposizioni finali
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 19997 sull’organizzazione della Cancelleria federale è
+L’ordinanza del 5 maggio 199910 sull’organizzazione della Cancelleria federale è
 abrogata.
 Art. 12
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-5
-6
-7
-
-RS 0.172.030.4
-RU 1973 348
-[RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477]
-
-5
-
-172.210.10
 Art. 13
-
-Cancelleria federale e Dipartimenti federali
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1 gennaio 2009.
 
+10
+
 6
+
+[RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477]
 
 Organizzazione della Cancelleria federale
 
@@ -379,18 +398,18 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 17 novembre 20048 sulle pubblicazioni ufficiali
+1. Ordinanza del 17 novembre 200411 sulle pubblicazioni ufficiali
 Art. 16a
 …
 Art. 29 cpv. 3
 …
 
-2. Ordinanza del 10 settembre 19699 sulle tasse e spese nella procedura
+2. Ordinanza del 10 settembre 196912 sulle tasse e spese nella procedura
 amministrativa
 Art. 18
 …
 
-3. Ordinanza del 19 giugno 199510 sulla traduzione
+3. Ordinanza del 19 giugno 199513 sulla traduzione
 nell’amministrazione generale della Confederazione
 Titolo prima dell’art. 12a
 
@@ -398,9 +417,9 @@ Titolo prima dell’art. 12a
 Art. 12a
 …
 
-8
-9
-10
+11
+12
+13
 
 RS 170.512.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 172.041.0. La modifica qui appresso é inserita nell’O menzionata.
