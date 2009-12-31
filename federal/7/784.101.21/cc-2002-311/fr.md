@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090901-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er septembre 2009)
+du 14 juin 2002 (Etat le 1er janvier 2010)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -34,14 +34,48 @@ télécommunication ou catégories concernées figurent à l’annexe 1.
 
 l’annexe 1 de l’ordonnance de l’OFCOM du 9 décembre 1997 sur les services de
 télécommunication et les ressources d’adressage5.
+Art. 1a6
+
+Installations de télécommunication filaires utilisant
+la technologie CPL
+
+Les prescriptions techniques et administratives relatives à la mise en place et à
+l’exploitation d’installations de télécommunication filaires utilisant la technologie
+CPL au sens de l’art. 5a OIT figurent à l’annexe 5.
 Art. 2
 
 Notification des installations de radiocommunication
 
 1 Lorsqu’une personne notifie une installation de radiocommunication en application
 
-de l’art. 9 OIT, la notification vaut pour toutes les installations identiques, indépendamment de l’auteur de la notification.6
-2 La notification ne confère pas de droit exclusif à son auteur.7
+de l’art. 9 OIT, la notification vaut pour toutes les installations identiques, indépendamment de l’auteur de la notification.7
+
+RO 2002 2111
+1
+RS 784.10
+2
+RS 784.101.2
+3
+Nouvelle teneur du 2e membre de phrase selon le ch. I de l’O de l’OFCOM du
+28 avril 2008 (RO 2008 1907).
+4
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+5
+RS 784.101.113
+6
+Introduit par le ch. I de l'O de l'OFCOM du 6 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5839).
+7
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+
+1
+
+784.101.21
+
+Télécommunications
+
+2 La notification ne confère pas de droit exclusif à son auteur.8
 3 Elle comprend notamment les informations suivantes:
 
 a.
@@ -60,31 +94,6 @@ d.
 
 le cas échéant, le numéro d’identification de l’organisme responsable de
 l’évaluation de la conformité (art. 21, al. 2, OIT);
-
-RO 2002 2111
-1
-RS 784.10
-2
-RS 784.101.2
-3
-Nouvelle teneur du 2e membre de phrase selon le ch. I de l’O de l’OFCOM du
-28 avril 2008 (RO 2008 1907).
-4
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-5
-RS 784.101.113
-6
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-7
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-
-1
-
-784.101.21
-
-Télécommunications
 
 e.
 
@@ -120,13 +129,10 @@ l.
 
 le rapport cyclique d’émission (duty cycle);
 
-m. le type d’antenne.8
-4 Si l’Office fédéral de la communication (office) ne dispose pas des prescriptions,
-
-normes techniques ou autres spécifications appliquées, l’auteur de la notification est
-tenu de les lui prêter gratuitement.
+m. le type d’antenne.9
+4 Si l’Office fédéral de la communication (OFCOM10) ne dispose pas des prescriptions, normes techniques ou autres spécifications appliquées, l’auteur de la notification est tenu de les lui prêter gratuitement.
 5 Le délai mentionné à l’art. 9, al. 2, OIT commence à courir dès que l’auteur de la
-notification a fourni à l’office toutes les informations, citées aux al. 3 et 4.
+notification a fourni à l’OFCOM toutes les informations, citées aux al. 3 et 4.
 6 La notification doit être rédigée dans l’une des langues officielles de la Suisse ou
 
 en anglais.
@@ -140,6 +146,25 @@ tions sur l’usage auquel elles sont destinées.
 2 Les informations accompagnant les installations de radiocommunication doivent
 
 en outre indiquer:
+
+8
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+Nouveau terme selon le ch. I de l’O de l'OFCOM du 6 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+Installations de télécommunication - O de l'OFCOM
+
+784.101.21
+
 a.
 
 sur l’emballage au moins:
@@ -151,33 +176,20 @@ b.
 
 le cas échéant, dans le mode d’emploi, sur l’emballage ou sur l’installation,
 que l’exploitation de l’installation est interdite ou soumise à des restrictions,
-à une concession ou à une autorisation.9
+à une concession ou à une autorisation.11
 
 2bis L’al. 2, let. a, ch. 1 ne s’applique pas:
 
 a.
 
-8
-9
-
-2
-
 si l’installation concernée utilise des bandes de fréquences harmonisées au
-niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’office détermine, en tenant compte de
+niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’OFCOM détermine, en tenant compte
+de la pratique internationale, les installations de radiocommunication ne
+devant pas être accompagnées de cette information et en établit la liste;
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
-
-Installations de télécommunication - O de l'OFCOM
-
-784.101.21
-
-la pratique internationale, les installations de radiocommunication ne devant
-pas être accompagnées de cette information et en établit la liste;
 b.
 
-si l’installation ne peut pas être exploitée en Suisse.10
+si l’installation ne peut pas être exploitée en Suisse.12
 
 3 Il doit ressortir des informations accompagnant les installations terminales de télé-
 
@@ -187,8 +199,8 @@ communication à quelles interfaces des réseaux de télécommunication elles pe
 5 Elles doivent être rédigées dans la langue officielle du lieu où l’installation est
 
 offerte et mise sur le marché. Dans les lieux bilingues, elles doivent être rédigées
-dans les deux langues officielles.11
-Art. 3a12
+dans les deux langues officielles.13
+Art. 3a14
 
 Marque de conformité
 
@@ -197,10 +209,7 @@ a.
 
 la marque de conformité suisse définie à l’annexe 4, ch. 1; ou
 
-b.13
-
-une marque de conformité étrangère reproduite à l’annexe 4, ch. 2.
-
+b.15 une marque de conformité étrangère reproduite à l’annexe 4, ch. 2.
 Art. 4
 
 Numéro d’identification
@@ -212,9 +221,30 @@ fabrication plus essais spécifiques (annexe III OIT), à la condition que les s
 d’essais radio essentielles aient été choisies par l’organisme, pour la procédure du
 dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance
 qualité complète (annexe V OIT):
+
+11
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 4229).
+
+3
+
+784.101.21
+
+Télécommunications
+
 a.
 
-pour l’office:
+pour l’OFCOM:
 BAKOM X
 
 b.
@@ -227,27 +257,10 @@ SAS-aaaa X
 la signification suivante:
 a.
 
-10
-11
-12
-13
-
 SAS-aaaa: numéro d’accréditation délivré par le Service d’accréditation
 suisse;
 
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 4229).
-
-3
-
-784.101.21
 b.
-
-Télécommunications
 
 X:
 1. III en cas de procédure de contrôle interne de la fabrication plus essais
@@ -255,7 +268,7 @@ spécifiques,
 2. IV en cas de procédure du dossier de construction technique,
 3. V en cas de procédure d’assurance qualité complète.
 
-Art. 514
+Art. 516
 
 Identificateurs de catégories
 
@@ -282,10 +295,26 @@ remises contre quittance qu’à des autorités militaires, à des organismes de
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
 
 neuves ou usagées, peuvent être remises uniquement:
-a.15 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
+a.17 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
 l’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions
-de radiocommunication16 contre quittance et présentation de ladite concession;
+de radiocommunication18 contre quittance et présentation de ladite concession;
+
+16
+17
+18
+
+4
+
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 4229).
+RS 784.102.1
+
+Installations de télécommunication - O de l'OFCOM
+
 b.
+
+784.101.21
 
 aux commerçants, contre quittance.
 
@@ -297,26 +326,10 @@ poste.
 4 Quiconque remet une installation de télécommunication mentionnée aux al. 1 et 2
 
 doit conserver la quittance pendant deux années.
-
-14
-15
-16
-
-4
-
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 4229).
-RS 784.102.1
-
-Installations de télécommunication - O de l'OFCOM
-
-784.101.21
-
 5 Quiconque remet des installations au sens de l’art. 6, al. 4, OIT doit conserver
-pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.17
 
-Art. 6a18
+pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.19
+Art. 6a20
 
 Mise en place et exploitation d’installations de télécommunication
 usagées
@@ -344,30 +357,28 @@ Art. 8
 Disposition applicable en cas d’application d’exigences essentielles
 additionnelles
 
-Lorsque l’office décide que des exigences essentielles additionnelles au sens de
+Lorsque l’OFCOM décide que des exigences essentielles additionnelles au sens de
 l’art. 7, al. 4, OIT sont applicables, les installations de télécommunication concernées peuvent, sauf disposition contraire, encore être offertes et mises sur le marché
 sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à compter de l’entrée en vigueur de la décision.
-Art. 9
 
-Abrogation du droit en vigueur
-
-L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication19 est abrogée.
-
-17
-18
 19
+20
 
 Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
 teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-[RO 1998 485, 2000 1077 3017, 2001 968 2881]
 
 5
 
 784.101.21
-Art. 9a20
+Art. 9
 
 Télécommunications
+
+Abrogation du droit en vigueur
+
+L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication21 est abrogée.
+Art. 9a22
 
 Disposition transitoire relative à la modification du 28 avril 2008
 
@@ -380,16 +391,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-20
+21
+22
 
 6
 
+[RO 1998 485, 2000 1077 3017, 2001 968 2881]
 Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 121
+Annexe 123
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
@@ -412,7 +425,7 @@ Prescriptions techniques et administratives concernant les équipements de radio
 mis à bord des navires non soumis à la SOLAS en
 vue de participer au système mondial de détresse et
 de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE22 du Conseil relative aux
+directive 96/98/CE24 du Conseil relative aux
 équipements marins.
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
@@ -439,9 +452,9 @@ PTA 04
 Ed. 2
 PTA 05
 
-21
+23
 
-22
+24
 
 Balises avalanche/art. 7, al. 4,
 let. e, OIT
@@ -465,10 +478,10 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
 Télécommunications
 
-Annexe 223
+Annexe 225
 (art. 1, al. 2)
 
-Interfaces prescrites selon l’art. 3, al. 1, OIT24
+Interfaces prescrites selon l’art. 3, al. 1, OIT26
 Nº
 
 Titre du document
@@ -519,7 +532,7 @@ Téléphones sans fil
 Equipements radio pour services d’urgence
 Installations de recherche de personnes (pager)
 Installations de radiocommunication PMR/PAMR
-Systèmes de transports intelligents (ITS)
+Systèmes intelligents de transport (ITS)
 Terminaux pour le système global de détresse et de sûreté maritime
 Communication maritime
 Navigation maritime
@@ -544,12 +557,12 @@ Applications sans fil dans le domaine de la santé
 7
 5
 10
-6
+7
 3
 5
 3
 6
-1
+2
 6
 5
 5
@@ -559,21 +572,21 @@ Applications sans fil dans le domaine de la santé
 5
 6
 6
-5
+6
 5
 8
 6
 5
 
-23
+25
 
-24
+26
 
 8
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 6471). Mise
-à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 4229).
+à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229) et le ch. I de
+l’O de l’OFCOM du 30 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6543).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis «Pratique en
@@ -619,8 +632,8 @@ Equipements radio CB
 Radiolocalisation (civil)
 
 3
-7
 8
+9
 6
 7
 5
@@ -638,7 +651,7 @@ Radiolocalisation (civil)
 
 Télécommunications
 
-Annexe 325
+Annexe 327
 (art. 6a)
 
 Mise en place et exploitation d’installations de
@@ -654,7 +667,7 @@ Sous réserve d’une concession
 appropriée, l’exploitation prendra fin au
 plus tard le 31 décembre 2007.
 
-25
+27
 
 10
 
@@ -663,7 +676,7 @@ Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 426
+Annexe 428
 (art. 3a)
 
 Marque de conformité au sens de l’art. 21, al. 1, let. e, OIT
@@ -684,10 +697,10 @@ Marque de conformité étrangère
 La marque de conformité suivante est définie à l’Annexe VII de la directive
 1999/5/CE du Parlement européen et du Conseil du 9 mars 1999 concernant les
 équipements hertziens et les équipements terminaux de télécommunications et la
-reconnaissance mutuelle de leur conformité27. L’illustration a un caractère informatif.
+reconnaissance mutuelle de leur conformité29. L’illustration a un caractère informatif.
 
-26
-27
+28
+29
 
 Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
@@ -697,6 +710,32 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
 784.101.21
 
+Télécommunications
+
+Annexe 530
+(art. 1a)
+
+Prescriptions techniques et administratives diverses
+No
+
+Titre du document31
+
+PTA 5.1
+(art. 1a)
+
+Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des courants porteurs en ligne
+(CPL) dans le cadre de services de télécommunication et de réseaux privés
+s’étendant sur plusieurs bâtiments non contigus
+
+30
+31
+
 12
 
-Télécommunications
+Introduit par le ch. II de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5839).
+Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
+fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse
+Internet suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis
+«Pratique en matière d’exécution», puis «Appareils et installations», puis «Prescriptions
+techniques et administratives».
