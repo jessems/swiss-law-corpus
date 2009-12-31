@@ -3,19 +3,13 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13330/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/13332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
-
 Erlasstitel
-
-Anmeldungs- und Registerverordnung (ARV)
 
 Anmeldungs- und Registerverordnung (ARV)
 
@@ -38,10 +32,15 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. Januar 2010 (rw)
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 111.11
 
+Anmeldungs- und Registerverordnung (ARV)
 Vom 17. März 2009
 
 GS 36.0976
@@ -82,13 +81,31 @@ e. Pflegekindsverhältnis.
 GS 36.752, SGS 211
 SR 431.02
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 2
-B.
 
 111.11
+
+B.
+
 Meldungen
+
+3
+
+111.11
+
+§ 91
+Datenmeldungen für den erstmaligen Datenbestand
+Die erste Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu den Merkmalen
+gemäss Artikel 6 Buchstaben b, c, d, e (nur amtlicher Name), f, h (nur Geburtsdatum), j, k, l, m, n, q, r und u RHG 2 mit Stichtag vom 31. Dezember 2009
+zusätzlich aller nachfolgenden Aktualisierungen.
+2
+Die zweite Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu allen Merkmalen des Einwohnerregisters. Das Statistische Amt legt zusammen mit der betroffenen Einwohnergemeinde den Zeitpunkt und den Stichtag der zweiten Datenmeldung fest.
+3
+Das Statistischen Amt legt zusammen mit dem betroffenen Grundbuchamt den
+Zeitpunkt und den Stichtag dessen Datenmeldung für den erstmaligen Datenbestand des kantonalen Personenregisters fest.
+1
 
 §5
 
@@ -109,44 +126,13 @@ Sie gibt den Heimatschein der betroffenen Person auf Verlangen heraus.
 
 1
 
+§ 10
 §7
 Adressnachtragsmeldungen (§ 8 ARG)
 1
 Die Gemeindeverwaltung bietet Adressnachtragsmeldungen an folgende kantonalen Verwaltungsstellen an:
 a. Grundbuchamt,
 b. Handelsregisteramt.
-
-3
-
-111.11
-
-§9
-
-Datenmeldungen für den erstmaligen Datenbestand
-(§ 23 Abs. 2 ARG)
-1
-Die Einwohnergemeinden melden für den erstmaligen Datenbestand des
-kantonalen Personenregisters bis spätestens zum 15. April 2010 alle per 31.
-März 2010 aktualisierten Daten des Einwohnerregisters. Bei den Personen mit
-Aufenthalt in Kollektivhaushalten gemäss Artikel 2 Buchstabe a Ziffern 5 und 6
-der Registerharmonisierungsverordnung1 (RHV) melden sie lediglich die Daten
-zu den Merkmalen gemäss Artikel 6 Buchstaben a, c, d, e, f, g, h, j, k, m, p und
-q RHG 2 .
-2
-Die Grundbuchämter melden für den erstmaligen Datenbestand des kantonalen
-Personenregisters bis spätestens zum 15. April 2010 alle per 31. März 2010
-aktualisierten Daten gemäss § 10 Absätze 2 und 3 ARG 3 .
-3
-Die Direktion regelt den Vollzug.
-§ 10
-
-Datenmeldungen bei Personen mit Grundeigentum im Kanton
-(§ 11 Abs. 2 ARG)
-Die Daten gemäss § 10 Absätze 2 und 3 ARG 4 werden durch folgende Stellen an
-das kantonale Personenregister gemeldet:
-a. durch die Grundbuchämter bei Eigentumsübertragungen,
-b. durch die Grundbuchämter, die Steuerverwaltung und die Einwohnergemeinden in den übrigen Fällen.
-
 2
 
 Die Sicherheitsdirektion stellt den Gemeindeverwaltungen Formulare für die
@@ -159,8 +145,8 @@ Kantonales Personenregister
 §8
 Register (§ 9 Abs. 1 ARG)
 1
-Das kantonale Personenregister enthält den erstmaligen Datenbestand per 31.
-März 2010 sowie alle nachfolgend aktualisierten Daten.
+Das kantonale Personenregister enthält den erstmaligen Datenbestand gemäss
+den Meldungen gemäss § 9 sowie alle nachfolgend aktualisierten Daten.1
 2
 Es wird von der Finanz- und Kirchendirektion (kurz: Direktion) betrieben. Diese
 richtet dazu eine Fachstelle beim Statistischen Amt ein.
@@ -171,40 +157,54 @@ b. ordnet den kantonalen Personenidentifikator zu,
 c. protokolliert die Abfragen,
 d. kontrolliert die Einhaltung der Abfrageberechtigungen durch Stichproben.
 
+1
+
+Fassung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
+
+Datenmeldungen bei Personen mit Grundeigentum im Kanton
+(§ 11 Abs. 2 ARG)
+Die Daten gemäss § 10 Absätze 2 und 3 ARG 3 werden durch folgende Stellen an
+das kantonale Personenregister gemeldet:
+a. durch die Grundbuchämter bei Eigentumsübertragungen,
+b. durch die Grundbuchämter, die Steuerverwaltung und die Einwohnergemeinden in den übrigen Fällen.
 § 11
 Datenübermittlung (§ 11 Abs. 3 ARG)
 Die Datenübermittlungen an das kantonale Personenregister sowie des kantonalen Personenregisters erfolgen über Sedex gemäss Artikel 2 Buchstabe b
-RHV 5 .
+RHV 4 .
+§ 11a 5
+Bundesrechtlich verlangte Daten (§ 12 Abs. 2 ARG)
+Diejenigen Einwohnergemeinden, die noch nicht ans kantonale Personenregister
+angeschlossen sind, melden die bundesrechtlich verlangten Daten den Bundesstellen direkt.
 § 12
 
 Abfrageberechtigungen der kantonalen Stellen
 (§ 14 Abs. 3 ARG)
 Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die abfrageberechtigten Untereinheiten der kantonalen Stellen und legt die Merkmale fest, die
 diese abfragen dürfen.
-§ 13
-
-Abfrageberechtigungen der Einwohnergemeinden
-(§ 14 Abs. 3 ARG)
-1
-Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die Aufgabenbereiche der Verwaltungen der Einwohnergemeinden, die zur Abfrage von Daten
 1
 2
 3
 4
 5
 
-SR 431.021
+Fassung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 SR 431.02
 GS 36.752, SGS 111
-GS 36.752, SGS 111
 SR 431.021
+Ergänzung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 4
 
 111.11
 
+§ 13
+
+Abfrageberechtigungen der Einwohnergemeinden
+(§ 14 Abs. 3 ARG)
+1
+Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die Aufgabenbereiche der Verwaltungen der Einwohnergemeinden, die zur Abfrage von Daten
 ausserkommunaler Personen berechtigt sind, und legt die Merkmale fest, die sie
 abfragen dürfen.
 2
@@ -220,7 +220,6 @@ Abfrageverbot
 Daten zu Personen mit Aufenthalt in Kollektivhaushalten gemäss Artikel 2 Buchstabe a Ziffern 5 und 6 RHV 1 dürfen in keinem Falle abgefragt werden.
 § 15
 Datenschutz- und -sicherheitskonzept (§ 16 Abs. 2 ARG)
-1
 Das Datenschutz- und -sicherheitskonzept für den Betrieb des kantonalen
 Personenregisters zeigt die konkreten rechtlichen, technischen und organisatorischen Schutz- und Sicherheitsaspekte und -massnahmen auf.
 2
@@ -235,10 +234,23 @@ d. wie technisch und organisatorisch sichergestellt ist, dass die aufgenommenen 
 e. wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
 unter der Direktion und der Fachstelle sowie unter den Datenlieferanten und
 den Datenbezügern geregelt sind.
+
+1
+
 3
+
+1
+
+Es ist permanent auf dem aktuellen Stand zu halten.
+SR 431.021
+
+5
 
 111.11
 
+§ 16
+Kosten (§ 17 Abs. 2 ARG)
+Die vom Kanton zu tragenden Kosten der Datenübermittlung umfassen:
 a. die Einrichtung und die W artung der Gemeindeschnittstellen zu Sedex,
 b. die Einrichtung und der Betrieb der Übermittlungsleitungen.
 
@@ -263,21 +275,8 @@ Aufenthalt.
 Inkrafttreten, Kenntnisgabe
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 2
-Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
-
+Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen7 .
 1
-
-Es ist permanent auf dem aktuellen Stand zu halten.
-
-§ 16
-Kosten (§ 17 Abs. 2 ARG)
-Die vom Kanton zu tragenden Kosten der Datenübermittlung umfassen:
-
-1
-
-5
-
-SR 431.021
 
 1
 2
@@ -285,6 +284,7 @@ SR 431.021
 4
 5
 6
+7
 
 GS 30.773, SGS 120.11
 GS 36.980
@@ -292,8 +292,9 @@ GS 30.634, SGS 162.11
 GS 36.980
 GS 25.303, SGS 111.11
 GS 26.111, SGS 111.12
+Von der Bundeskanzlei am 17. August 2009 genehmigt.
 
-83 - 1.9.2009
+85 - 1.9.2010
 
 6
 
@@ -373,4 +374,4 @@ a. Kollektivhaushalte:
 
 SR 431.021
 
-83 - 1.9.2009
+85 - 1.9.2010
