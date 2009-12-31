@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129006/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ format: "pdf"
 5. Mai 1980
 
 Dekret
-über die politischen Rechte
+über die politischen Rechte (DPR) [Titel Fassung vom 28. 3. 2006]
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 27 Absatz 2, 30 Absatz 2, 40e, 42 Absatz 2, 45 Absatz 4 und 49 des Gesetzes vom
 5. Mai 1980 über die politischen Rechte [BSG 141.1] (GPR), [Ingress Fassung vom 20. 11. 2001]
 auf Antrag des Regierungsrates,
 beschliesst:
-Art. 1 [Fassung vom 13. 9. 2004]
+Art. 1 [Fassung vom 28. 3. 2006]
 Geltungsbereich
 Das Dekret über die politischen Rechte regelt das Verfahren für die Wahlen des Grossen Rates, des
 Regierungsrates, des Ständerates und des Bernjurassischen Rates sowie das Verfahren für die Wahlen
-der Kreis- und Bezirksbehörden.
+der Regional- und Kreisbehörden.
 I. Grossratswahlen
 Art. 2
 Inhalt der Wahlvorschläge [Fassung vom 20. 11. 2001]
@@ -62,11 +62,11 @@ Wahlvorschlag muss die Kontaktangaben der ermächtigten Personen (Vertretung und
 enthalten. [Eingefügt am 18. 4. 2005]
 Art. 4
 Einreichungsfrist und -ort; Einsichtnahme
-1 Die Wahlvorschläge müssen spätestens am 76. Tage (elftletzten Montag) vor dem Wahltag beim
+1 Die Wahlvorschläge müssen spätestens am 76. Tage (elftletzten Montag) vor dem Wahltag beim für den
 
-Regierungsstatthalteramt des Wahlkreises eingetroffen sein. In Wahlkreisen mit mehreren Amtsbezirken
-sind die Wahlvorschläge beim zuständigen Regierungsstatthalteramt (Zentralstelle) einzureichen.
-[Fassung vom 20. 11. 2001]
+Wahlkreis zuständigen Regierungsstatthalteramt eingetroffen sein. In Wahlkreisen mit mehreren
+Verwaltungskreisen [Fassung vom 17. 11. 2008] sind die Wahlvorschläge beim zuständigen
+Regierungsstatthalteramt (Zentralstelle) einzureichen. [Fassung vom 28. 3. 2006]
 
 2 Die Stimmberechtigten des Wahlkreises können die Wahlvorschläge und die Namen der Unterzeichner
 
@@ -274,8 +274,11 @@ sind, und keinen Namen mehr als einmal.
 2 Der Wahlvorschlag muss Familien- und Vornamen, Geburtsdatum, Beruf, Wohnadresse und Heimatort
 
 der vorgeschlagenen Personen angeben.
-Art. 19b [Eingefügt am 18. 4. 2005]
+3 Dem Wahlvorschlag ist ein aktuelles Passfoto der vorgeschlagenen Person beizulegen. [Eingefügt am
 
+17. 11. 2008]
+
+Art. 19b [Eingefügt am 18. 4. 2005]
 2. Unterzeichner
 1 Jeder Wahlvorschlag muss von mindestens 30 im Kanton Bern wohnhaften Stimmberechtigten
 
@@ -309,56 +312,86 @@ Art. 19e [Eingefügt am 18. 4. 2005]
 5. Bekanntmachung
 Die Staatskanzlei veröffentlicht die Namen der kandidierenden Personen im Amtsblatt und in den
 Amtsanzeigern.
-Art. 20
+Art. 20 [Fassung vom 17. 11. 2008]
 Druck der Wahlzettel [Fassung vom 18. 4. 2005]
-1 Die Staatskanzlei lässt nur amtliche Wahlzettel (ohne Vordruck) herstellen. [Fassung vom 18. 4. 2005]
-2 Die Verwendung ausseramtlicher Wahlzettel mit vorgedruckten Wahlvorschlägen ist zulässig. Es dürfen
+Die Staatskanzlei lässt die amtlichen Wahlzettel (ohne Vordruck) herstellen.
+Art. 20a [Eingefügt am 17. 11. 2009]
+Gestaltung der Namenliste
+1 Die zur Wahl vorgeschlagenen Personen werden auf der dem Stimmmaterial beizulegenden Liste in
 
-keine Kandidatennamen ohne Einverständnis der betroffenen Personen auf die ausseramtlichen
-Wahlzettel aufgenommen werden. Das Papier für die Herstellung solcher Wahlzettel muss bei der
-Staatskanzlei zum Selbstkostenpreis bezogen werden. Die Wahlzettel dürfen auf der Rückseite nicht
-bedruckt werden und sich überhaupt in keiner Weise von den amtlichen unterscheiden; sie müssen jedoch
-auf der bedruckten Seite deutlich als ausseramtliche Wahlzettel bezeichnet sein und die vorzunehmende
-Wahl angeben. [Fassung vom 20. 11. 2001]
-Art. 21
-Wahlakt
-1. Ausfüllen der Wahlzettel
-1 Wer den amtlichen Wahlzettel benützt, kann handschriftlich so viele Namen wählbarer Personen je
-
-einmal eintragen, als Mitglieder der betreffenden Behörde zu wählen sind.
-2 Wer einen ausseramtlichen Wahlzettel benützt, kann vorgedruckte Namen streichen; enthält der
-
-Wahlzettel von Anfang an oder infolge von Streichungen weniger Namen, als Behördemitglieder zu wählen
-sind, so kann er handschriftlich weitere Namen wählbarer Personen je einmal eintragen.
-Art. 22
-2. Ungültige Wahlzettel
-1 Wahlzettel, die nicht vom Stimmausschuss abgestempelt sind, fallen ausser Betracht.
-2 Abgestempelte Wahlzettel sind ungültig, wenn sie
-
+folgender Reihenfolge aufgeführt:
 a
 
-anders als handschriftlich ausgefüllt oder abgeändert sind;
+zuerst die bisherigen Amtsinhaberinnen und Amtsinhaber, unter sich in alphabetischer
+Reihenfolge,
 
 b
 
-ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
+dann die neuen Kandidatinnen und Kandidaten, unter sich in alphabetischer Reihenfolge.
+
+2 Für jede Person enthält die Namensliste ein Passfoto sowie folgende Angaben:
+
+a
+
+Familien- und Vornamen,
+
+b
+
+Geburtsjahr,
 
 c
+
+Wohnort,
+
+d
+
+gegebenenfalls den Vermerk «bisher» und
+
+e
+
+die Partei oder Gruppierung, welche die Person zur Wahl vorgeschlagen hat.
+
+3 Die Namenliste muss überdies den Hinweis enthalten, dass nur darauf aufgeführte Personen wählbar
+
+sind.
+Art. 21 [Fassung vom 17. 11. 2008]
+Wahlakt
+1. Ausfüllen der Wahlzettel
+Es können handschriftlich so viele Namen wählbarer Personen je einmal eingetragen werden, als
+Mitglieder der betreffenden Behörde zu wählen sind.
+Art. 22
+2. Ungültige Wahlzettel
+1 Wahlzettel, die nicht vom Stimmausschuss abgestempelt sind, fallen ausser Betracht.
+2 Abgestempelte Wahlzettel sind ungültig, wenn sie [Absatz 2 Fassung vom 17. 11. 2008]
+
+a
+
+nicht amtlich sind;
+
+b
+
+anders als handschriftlich ausgefüllt sind;
+
+c
+
+mehr Namen enthalten, als Behördemitglieder zu wählen sind;
+
+d
+
+ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
+
+e
 
 den Willen des Wählers nicht deutlich erkennen lassen, insbesondere sämtliche Personen,
 denen der Wähler stimmen will, nur ungenügend bezeichnen.
 
-3 Ausseramtliche Wahlzettel sind ausserdem ungültig, wenn sie nicht den Vorschriften von Artikel 20
-
-Absatz 2 entsprechen.
+3 ... [Aufgehoben am 17. 11. 2008]
 4 Bei brieflicher Stimmabgabe bleiben ausserdem die hiefür geltenden besonderen Ungültigkeitsgründe
 
 vorbehalten.
 Art. 23
 3. Ungültige Kandidatenstimmen
-1 Enthält ein Wahlzettel mehr Namen, als Behördemitglieder zu wählen sind, so werden auf amtlichen
-
-Wahlzetteln die letzten Namen gestrichen, auf ausseramtlichen die letzten gedruckten Namen.
+1 ... [Aufgehoben am 17. 11. 2008]
 2 Steht ein Name mehrfach auf einem Wahlzettel, so werden die Wiederholungen gestrichen.
 3 Gestrichen werden ferner die Namen von Personen, die auf keinem Wahlvorschlag stehen oder die nur
 
@@ -389,6 +422,7 @@ ermittelt und miteinander multipliziert. Aus dem Ergebnis der Multiplikation wir
 
 ersten Wahlgang das absolute Mehr nicht, so hat bei der Sitzverteilung der Sitz freizubleiben.
 Art. 25
+
 Stichwahlen
 1. Grundsätze [Fassung vom 18. 4. 2005]
 1 Haben nicht genügend Kandidaten im ersten Wahlgang das absolute Mehr erreicht, findet ein zweiter
@@ -404,7 +438,6 @@ Art. 25a [Eingefügt am 18. 4. 2005]
 Wählbar sind Personen, welche gültig zum ersten Wahlgang oder zur Stichwahl vorgeschlagen worden
 sind.
 Art. 25b [Eingefügt am 18. 4. 2005]
-
 3. Rückzug
 1 Rückzüge müssen spätestens am Dienstag nach dem ersten Wahlgang bei der Staatskanzlei
 
@@ -446,6 +479,7 @@ Art. 28
 2. Bereinigung [Fassung vom 1. 9. 1998]
 Die Staatskanzlei prüft und bereinigt die eingelangten Anmeldungen. Die Absätze 1 und 2 von Artikel 6
 finden sinngemäss Anwendung.
+
 Art. 29 [Fassung vom 16. 3. 1995]
 Stille Wahl
 1 Der Regierungsrat erklärt die angemeldeten Kandidaten als gewählt, wenn für jede zu besetzende Stelle
@@ -461,7 +495,6 @@ fristgerecht angemeldet oder enthalten die bereinigten Anmeldungen weniger Kandi
 besetzen oder Sitze zu vergeben sind, so wird für die noch zu besetzenden Stellen oder Sitze das
 Verfahren gemäss den Artikeln 27–29 wiederholt. Der Wahltag wird jedoch erst festgesetzt, wenn Aussicht
 auf eine Anmeldung wählbarer Kandidaten besteht.
-
 Art. 30a [Eingefügt am 3. 2. 1987]
 Rückzug von Anmeldungen
 1 Rückzüge von Anmeldungen müssen spätestens am 58. Tage (neuntletzten Freitag) vor dem Wahltag
@@ -479,14 +512,43 @@ wurde. [Fassung vom 16. 3. 1995]
 3 Die Staatskanzlei veröffentlicht die Namen der wählbaren Personen im Amtsblatt und in den
 
 Amtsanzeigern. [Eingefügt am 1. 9. 1998]
-Art. 32 [Fassung vom 1. 9. 1998]
+Art. 32 [Fassung vom 17. 11. 2008]
 2. Vorbereitung und Durchführung
-Für die Vorbereitung und Durchführung des öffentlichen Wahlganges (Druck, Versand und Ausfüllen der
-Wahlzettel, Ermittlung der Wahlergebnisse) gelten sinngemäss die Artikel 20–24.
+1 Für die Vorbereitung und Durchführung des öffentlichen Wahlganges (Druck, Versand und Ausfüllen der
+
+Wahlzettel, Ermittlung der Wahlergebnisse) gelten vorbehältlich der nachfolgenden Bestimmungen
+sinngemäss die Artikel 20 bis 24.
+2 Die Verwendung ausseramtlicher Wahlzettel mit vorgedruckten Wahlvorschlägen ist zulässig. Dabei gilt:
+
+a
+
+Es dürfen keine Kandidatennamen ohne Einverständnis der betroffenen Personen auf die
+ausseramtlichen Wahlzettel aufgenommen werden.
+
+b
+
+Das Papier für die Herstellung solcher Wahlzettel muss bei der Staatskanzlei zum
+Selbstkostenpreis bezogen werden.
+
+c
+
+Die Wahlzettel dürfen auf der Rückseite nicht bedruckt werden und sich überhaupt in keiner
+Weise von den amtlichen unterscheiden; sie müssen jedoch auf der bedruckten Seite deutlich als
+ausseramtliche Wahlzettel bezeichnet sein und die vorzunehmende Wahl angeben.
+
+d
+
+Wahlzettel, die nicht diesen Vorschriften entsprechen, sind ungültig.
+
+3 Wer einen ausseramtlichen Wahlzettel benützt, kann vorgedruckte Namen streichen; enthält der
+
+Wahlzettel von Anfang an oder infolge von Streichungen weniger Namen, als Behördemitglieder zu wählen
+sind, können handschriftlich weitere Namen wählbarer Personen je einmal eingetragen werden.
 Art. 32a [Eingefügt am 1. 9. 1998]
 Stichwahlen
 1. Wählbarkeit
 Wählbar sind Personen, welche gültig zum ersten Wahlgang oder zur Sicherheit angemeldet worden sind.
+
 Art. 32b [Eingefügt am 1. 9. 1998]
 2. Rückzug
 Rückzüge müssen spätestens am Dienstag nach dem Wahltag bei der Staatskanzlei eingetroffen sein.
@@ -506,16 +568,16 @@ Stelle nur eine gültige Anmeldung vorliegt.
 III.a Wahl des Gerichtspräsidenten, der Kreisrichter und der Ersatzmitglieder der Kreisgerichte
 [Titel eingefügt am 16. 3. 1995]
 
-Art. 33 [Fassung vom 16. 3. 1995]
+Art. 33 [Fassung vom 28. 3. 2006]
 Zuständigkeit
 Zuständig für die Organisation der Wahl der Gerichtspräsidenten, der Kreisrichter und der
-Ersatzmitglieder der Kreisgerichte ist der Regierungsstatthalter am Sitz des Kreisgerichtes.
+Ersatzmitglieder der Kreisgerichte ist der Regierungsstatthalter des Verwaltungskreises, in dem sich der
+Sitz des Kreisgerichtes befindet.
 Art. 34 [Fassung vom 16. 3. 1995]
 Anordnung des Wahltages
 1 Die Gesamterneuerungswahlen werden durch den Regierungsrat gemäss Artikel 45 des Gesetzes über
 
 die politischen Rechte angeordnet.
-
 2 Der Regierungsstatthalter ordnet die Ersatzwahlen an.
 3 Der Wahltag wird zusammen mit den massgebenden Vorschriften im Amtsblatt sowie in den
 
@@ -527,7 +589,8 @@ Art. 35 [Fassung vom 16. 3. 1995]
 Anmeldung von Kandidaten [Fassung vom 6. 6. 2000]
 1 Die Anmeldungen aller Kandidierenden müssen spätestens am 62. Tage (neuntletzten Montag) vor dem
 
-Wahltag beim Regierungsstatthalteramt des Gerichtssitzes eingetroffen sein. [Fassung vom 1. 9. 1998]
+Wahltag beim Regierungsstatthalteramt des Verwaltungskreises, in dem sich der Gerichtssitz befindet
+eingetroffen sein. [Fassung vom 28. 3. 2006]
 2 Für die Kandidatur als Gerichtspräsident hat die Anmeldung den Vermerk «Vollzeitstelle» oder
 
 «Teilzeitstelle» zusammen mit dem Beschäftigungsgrad zu enthalten. Die gleichzeitige Kandidatur für eine
@@ -547,6 +610,7 @@ sein. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
 6 Ein Kandidat kann nur von Stimmberechtigten eines einzigen Amtsbezirkes vorgeschlagen werden und
 
 dort nur auf einem einzigen Wahlvorschlag stehen. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen
+
 3 bis 5.]
 
 Art. 36 [Fassung vom 16. 3. 1995]
@@ -583,7 +647,6 @@ Rückzug von Anmeldungen
 1 Rückzüge von Anmeldungen müssen spätestens am 58. Tage (neuntletzten Freitag) vor dem Wahltag
 
 beim Regierungsstatthalteramt eingetroffen sein. [Fassung vom 1. 9. 1998]
-
 2 Der Kandidat muss dem Rückzug schriftlich zustimmen.
 
 Art. 36c [Eingefügt am 16. 3. 1995]
@@ -611,9 +674,10 @@ Amtsanzeigern oder auf ortsübliche Weise. [Fassung vom 1. 9. 1998]
 Gemeinde- und Kirchendirektion, dass ein öffentlicher Wahlgang stattfindet.
 Art. 36e [Fassung vom 6. 6. 2000]
 3. Druck, Versand und Ausfüllen der Wahlzettel
-1 Für den Druck, für den Versand und für das Ausfüllen der Wahlzettel gelten sinngemäss die Artikel 20–
 
-23.
+1 Für den Druck, für den Versand und für das Ausfüllen der Wahlzettel gilt vorbehältlich anderweitiger
+
+Bestimmungen sinngemäss Artikel 32. [Fassung vom 17. 11. 2008]
 2 Bei der Wahl der Gerichtspräsidenten werden für die Vollzeitstellen und die Teilzeitstellen
 
 unterschiedliche amtliche Wahlzettel unter Angabe der Beschäftigungsgrade verwendet. Ausseramtliche
@@ -646,7 +710,6 @@ Absatz 1, Artikel 25c Absatz 1, Artikel 27 Absatz 1, Artikel 30a Absatz 1, Artik
 Absatz 1, Artikel 35 Absatz 1, Artikel 36 Absatz 2 und Artikel 36b Absatz 1 angegebenen Fristen sind nur
 dann gewahrt, wenn die schriftliche Eingabe im Original am letzten Tag der Frist bis 16.00 Uhr bei der
 betreffenden Behörde eintrifft. Im Übrigen finden Artikel 80 und 81 GPR [BSG 141.1] Anwendung.
-
 Art. 37 [Fassung vom 16. 3. 1995]
 Losziehung
 1 Die Losziehung wird bei den Regierungsrats-, Ständerats- und Regierungsstatthalterwahlen (Art. 24
@@ -674,6 +737,7 @@ zurück.
 4 Die Losziehung (Abs. 1 und 2) erfolgt in der Sitzung des Regierungsrates durch dessen Präsidenten.
 
 V. Schlussbestimmungen
+
 Art. 39
 Inkrafttreten
 Das Dekret tritt gleichzeitig mit dem Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1] in
@@ -700,11 +764,12 @@ BAG 98–55, in Kraft am 1. 1. 1999
 6.6.2000 D
 BAG 00–122, in Kraft am 1. 1. 2001
 20.11.2001 D
-
 BAG 04–11, in Kraft am 1. 1. 2006
 13.9.2004 D
 BAG 05–44, in Kraft am 1. 1. 2006
 18.4.2005 D
 BAG 05–75, in Kraft am 1. 1. 2006
 28.3.2006 D
-BAG 08–135, in Kraft am 1. 1. 2009
+BAG 08–135, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+17.11.2008 D
+BAG 09–89, in Kraft am 1. 1. 2010
