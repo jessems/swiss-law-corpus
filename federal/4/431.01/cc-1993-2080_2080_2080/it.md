@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Legge del 9 ottobre 1992 sulla statistica federale (LStat)"
 short: "LStat"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla statistica federale
 431.01
 
 (LStat)
-del 9 ottobre 1992 (Stato 1° agosto 2008)
+del 9 ottobre 1992 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27sexies, 31quinquies capoverso 5 e 85 numero 1
@@ -83,10 +83,9 @@ in vigore dal 1° gen. 1999 (RS 742.31).
 
 Statistica
 
-2 Il Consiglio federale stabilisce quali articoli della legge sono applicabili ai lavori
+2 Il Consiglio federale stabilisce quali disposizioni della legge sono applicabili ai
 
-statistici dei PF, della Posta svizzera, dell’azienda delle telecomunicazioni della
-Confederazione e delle FFS.4
+lavori statistici del settore dei PF, della Posta svizzera e dell’azienda delle telecomunicazioni della Confederazione.4
 3 Il Consiglio federale può dichiarare alcune disposizioni applicabili ad altre corpo-
 
 razioni, istituti o privati, se questi:
@@ -140,20 +139,20 @@ Principi per la rilevazione dei dati
 
 1 Si rinuncia a rilevazioni particolari per la statistica federale (rilevazioni dirette,
 
-indirette o mediante osservazioni e misurazioni) nella misura in cui la Confederazione dispone già dei dati necessari o questi siano stati ottenuti nell’esecuzione del diritto federale da un’organizzazione sottoposta alla presente legge (dati amministrativi
-della Confederazione).
+indirette o mediante osservazioni e misurazioni) nella misura in cui la Confederazione dispone già dei dati necessari o questi siano stati ottenuti nell’esecuzione del
+diritto federale da un’organizzazione sottoposta alla presente legge (dati amministrativi della Confederazione).
 
 4
 5
 
 2
 
-Nuovo testo giusta il n. 10 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
-poste, in vigore dal 1° gen. 1998 (RS 783.1).
+Nuovo testo giusta il n. II 6 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
 Nuovo testo giusta il n. 1 dell’all. alla L del 13 dic. 2002 sui disabili, in vigore dal
 1° gen. 2004 (RS 151.3).
 
-Statistica federale – LF
+Statistica federale. LF
 
 431.01
 
@@ -296,7 +295,7 @@ i costi finanziari e di personale per la Confederazione;
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 RS 235.1
 
-Statistica federale – LF
+Statistica federale. LF
 
 c.
 
@@ -345,7 +344,7 @@ Introdotto dall’art. 10 della LF del 26 giu. 1998 sul censimento federale dell
 in vigore dal 1° mar. 1999 [RU 1999 917].
 RU 1999 1503
 Introdotto dall’art. 25 della LF dell’8 ott. 1999 sull’aiuto alle università, in vigore dal
-1° apr. 2000 fino al 31 dic. 2007( RS 414.20).
+1° apr. 2000 fino al 31 dic. 2007 [RU 1999 917].
 
 5
 
@@ -355,7 +354,8 @@ Statistica
 
 interamente per le loro spese. I servizi che collaborano alle rilevazioni non possono
 utilizzare i dati per propri scopi. I dati del registro di campionamento possono essere
-utilizzati unicamente per le rilevazioni effettuate conformemente alla presente legge.12
+utilizzati unicamente per le rilevazioni effettuate conformemente alla presente
+legge.12
 3quinquies Il Consiglio federale disciplina i dettagli.13
 4 Le unità amministrative della Confederazione e gli altri organismi, nella misura in
 
@@ -411,7 +411,7 @@ Introdotto dal n. 2 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr.
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 RS 235.1
 
-Statistica federale – LF
+Statistica federale. LF
 
 431.01
 
@@ -532,7 +532,7 @@ Nuovo testo giusta il n. 4 dell’all. alla L del 23 giu. 2006 sull’armonizzaz
 in vigore dal 1° nov. 2006 (RS 431.02).
 RS 235.1
 
-Statistica federale – LF
+Statistica federale. LF
 
 431.01
 
@@ -666,7 +666,7 @@ della LF del 13. dic. 2002 (RU 2006 3459).
 RS 313.0
 RS 311.0
 
-Statistica federale – LF
+Statistica federale. LF
 
 431.01
 
@@ -700,8 +700,8 @@ Abrogazione e modificazione di atti legislativi
 statistici officiali nella Svizzera
 Abrogata
 
-2. Ris. fed. del 17 settembre 187525 sui quadri statistici delle nascite, dei
-decessi, dei matrimoni, dei divorzi e delle dichiarazioni di nullità di
+2. Ris. fed. del 17 settembre 187525 sui quadri statistici delle nascite,
+dei decessi, dei matrimoni, dei divorzi e delle dichiarazioni di nullità di
 matrimonio nella Svizzera
 Abrogata
 
@@ -737,7 +737,7 @@ Abrogata
 [RU 1954 555, 1974 1857 all. n. 26]
 [CS 4 288; RU 1974 1857 all. n. 27]
 
-Statistica federale – LF
+Statistica federale. LF
 
 431.01
 
