@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127672/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -490,43 +490,9 @@ gewährleistet in Zusammenarbeit mit den betroffenen Verwaltungsstellen die verw
 Information des Personals der Kantonsverwaltung über Beschlüsse des Regierungsrates und über die
 Tätigkeit der Kantonsverwaltung. [Eingefügt am 3. 11. 2004]
 
-Art. 14
+Art. 14 [Fassung vom 4. 11. 2009]
 Staatsarchiv (StAB)
-Das Staatsarchiv
-a
-
-sammelt, erschliesst und verwahrt das archivalische Kulturgut des Kantons und sorgt für seine Erhaltung;
-
-b
-
-stellt Räume als Aufbewahrungsort aller erhaltungswürdigen Archivalien der Zentralverwaltung bereit;
-
-c
-
-stellt der Öffentlichkeit in einem Lesesaal die Archivbestände zur Einsichtnahme zur Verfügung;
-
-d
-
-erstellt zuhanden der Kantonsverwaltung Dokumentationen, erstattet Gutachten, fördert die private
-Forschung, wirkt bei der Forschung selbst mit und leistet entsprechende Öffentlichkeitsarbeit;
-
-e
-
-sorgt für die Ablieferung von Archivalien durch die dazu Verpflichteten, legt im Einvernehmen mit
-Behörden und Direktionen fest, welche Archivalien erhaltungswürdig sind und steht dabei als
-Beratungsstelle für Fragen der Registratur und Aktenablage zur Verfügung;
-
-f
-
-führt eine Bibliothek mit einer Sammlung der bernischen Amtsdruckschriften, Belegexemplaren aller
-Druckerzeugnisse der Kantonsverwaltung von dokumentarischem Wert sowie Werken zur bernischen
-Geschichte;
-
-g
-
-beaufsichtigt die Archive der Bezirke und die «Alte Abteilung» der Gemeindearchive in Zusammenarbeit
-mit den zuständigen Direktionen.
-
+Die Aufgaben des Staatsarchivs richten sich nach den Bestimmungen der Gesetzgebung über die Archivierung.
 Art. 15
 Fachstelle für die Gleichstellung von Frauen und Männern (FGS)
 1. Auftrag und Aufgaben
@@ -620,7 +586,6 @@ Kommissionen bzw. Arbeitsgruppen erhält, die sich mit Fragen aus ihrem Aufgaben
 2 Wird die Fachstelle von Dritten in ihrer Funktion als Vermittlungsstelle (Art. 15 Abs. 2 Bst. h) angerufen, kann sie
 
 im Einverständnis mit den Beteiligten
-
 a
 
 Auskünfte und Unterlagen einholen;
@@ -641,6 +606,7 @@ Ratssekretariat (RS)
 den Grossen Rat (Grossratsgesetz; GRG [BSG 151.21]). [Fassung vom 3. 11. 2004]
 V. Personal
 Art. 18
+
 1 Die Staatskanzlei verfügt über folgende Kaderstellen: [Absatz 1 Fassung vom 15. 11. 2006]
 
 a
@@ -691,7 +657,9 @@ Folgende Erlasse werden geändert:
 2. Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung (Informationsverordnung; IV)
 [BSG 107.111]
 
-3. Die Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern [BSG 421.21]:
+3. Die Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern [Aufgehoben durch V vom 4.
+11. 2009 über die Archivierung, BSG 108.111]
+
 Art. 20
 Aufhebung eines Erlasses
 Die Verordnung vom 25. April 1990 über die Kantonale Stelle für die Gleichstellung von Frauen und Männern und
@@ -700,7 +668,6 @@ Art. 21
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 Bern, 18. Oktober 1995
-
 Im Namen des Regierungsrate
 Die Regierungspräsidentin: Schaer
 Der Staatsschreiber: Nuspliger
@@ -727,5 +694,6 @@ BAG 07–10, in Kraft am 1. 1. 2007
 16.5.2007 V
 BAG 07–61, in Kraft am 1. 8. 2007
 2.7.2008 V
-
 BAG 08–73, in Kraft am 1. 8. 2008
+4.11.2009 V
+über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010

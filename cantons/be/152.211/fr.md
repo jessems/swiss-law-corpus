@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127672/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -77,11 +77,10 @@ elle est responsable des imprimés cantonaux. [Anciennes lettres e à k]
 
 II. Structure
 Art. 2
-Secrétariat d’état-major et offices [Teneur du 15. 11. 2006]
-1 La Chancellerie d’Etat comprend le Secrétariat d’état-major et les offices suivants figurant en annexe: [Teneur du
+Secrétariat général et offices [Teneur du 12. 5. 2010]
+1 La Chancellerie d'Etat comprend le Secrétariat général [Teneur du 12. 5. 2010] et les offices suivants figurant en
 
-15. 11. 2006]
-
+annexe: [Teneur du 15. 11. 2006]
 a
 
 l'Office des services centraux (OSC CHA), [Teneur du 27. 11. 2002]
@@ -92,7 +91,7 @@ l'Office des services linguistiques et juridiques (OSLJ),
 
 c
 
-l’Office de la communication (comBE), [Teneur du 2. 7. 2008]
+l'Office de la communication (comBE), [Teneur du 2. 7. 2008]
 
 d
 
@@ -110,9 +109,9 @@ le Secrétariat du parlement (SP).
 
 Art. 3
 Subordination
-1 Le Secrétariat d’état-major et les offices sont directement subordonnés au chancelier ou à la chancelière. [Teneur
+1 Le Secrétariat général [Teneur du 12. 5. 2010] et les offices sont directement subordonnés au chancelier ou à la
 
-du 15. 11. 2006]
+chancelière. [Teneur du 15. 11. 2006]
 2 Le Secrétariat du parlement est administrativement rattaché à la Chancellerie d'Etat. Dans l'exercice de ses
 
 fonctions, il ne rend de comptes qu'au Grand Conseil et à ses organes.
@@ -164,15 +163,15 @@ III. Conduite
 Art. 7
 Chancelier ou chancelière
 1. Fonctions de direction
-1 Le chancelier ou la chancelière dirige la Chancellerie d’Etat et prend toutes les décisions du ressort de celle-ci
+1 Le chancelier ou la chancelière dirige la Chancellerie d'Etat et prend toutes les décisions du ressort de celle-ci pour
 
-pour autant que la compétence de décision n’ait pas été déléguée au Secrétariat d’état-major ou à un office par la
-législation ou le règlement de la Chancellerie d’Etat. [Teneur du 15. 11. 2006]
-2 Il ou elle édicte le règlement de la Chancellerie d’Etat et règle les détails de l’organisation de celle-ci, en particulier
+autant que la compétence de décision n'ait pas été déléguée au Secrétariat général [Teneur du 12. 5. 2010] ou à un
+office par la législation ou le règlement de la Chancellerie d'Etat. [Teneur du 15. 11. 2006]
+2 Il ou elle édicte le règlement de la Chancellerie d'Etat et règle les détails de l'organisation de celle-ci, en particulier
 
 a
 
-la structure du Secrétariat d’état-major et des offices, [Teneur du 15. 11. 2006]
+la structure du Secrétariat général [Teneur du 12. 5. 2010] et des offices, [Teneur du 15. 11. 2006]
 
 b
 
@@ -192,20 +191,20 @@ la délégation de compétences,
 
 f
 
-la collaboration entre le Secrétariat d’état-major et les offices, [Teneur du 15. 11. 2006]
+la collaboration entre le Secrétariat général [Teneur du 12. 5. 2010] et les offices, [Teneur du 15. 11. 2006]
 
 g
 
 l'information mutuelle.
 
-3 Le chancelier ou la chancelière pilote en principe le Secrétariat d’état-major et les offices qui lui sont directement
+3 Le chancelier ou la chancelière pilote en principe le Secrétariat général [Teneur du 12. 5. 2010] et les offices qui lui
 
-subordonnés au moyen de conventions de prestations au sens de l’article 22 LOCA [RSB 152.01]. [Teneur du 15. 11.
-2006]
-4 Il ou elle édicte les descriptifs des postes des collaborateurs et collaboratrices qui lui sont directement
+sont directement subordonnés au moyen de conventions de prestations au sens de l'article 22 LOCA [RSB 152.01].
+[Teneur du 15. 11. 2006]
+4 Il ou elle édicte les descriptifs des postes des collaborateurs et collaboratrices qui lui sont directement subordonnés
 
-subordonnés et approuve les règlements du Secrétariat d’état-major et des offices qui dépendent directement de lui
-ou d’elle. [Teneur du 15. 11. 2006]
+et approuve les règlements du Secrétariat général [Teneur du 12. 5. 2010] et des offices qui dépendent directement de
+lui ou d'elle. [Teneur du 15. 11. 2006]
 Art. 8
 2. Tâches
 Le chancelier ou la chancelière
@@ -224,8 +223,8 @@ conseille le Conseil-exécutif pour la planification générale au niveau gouver
 
 d
 
-prépare le programme gouvernemental de législature et fournit au Conseil-exécutif un rapport sur la mise
-en œuvre dudit programme;
+prépare le programme gouvernemental de législature et fournit au Conseil-exécutif un rapport sur la mise en
+œuvre dudit programme;
 
 e
 
@@ -237,8 +236,7 @@ seconde la présidence du Grand Conseil et celle du Conseil-exécutif dans la co
 
 g
 
-accomplit des tâches d'état-major pour le Grand Conseil, conformément à la législation sur le Grand
-Conseil;
+accomplit des tâches d'état-major pour le Grand Conseil, conformément à la législation sur le Grand Conseil;
 
 h
 
@@ -260,33 +258,32 @@ m préside la Commission de rédaction.
 Art. 9
 Vice-chanceliers et vice-chancelières
 1 Les deux vice-chanceliers ou vice-chancelières suppléent le chancelier ou la chancelière.
-2 Ils conseillent et secondent le chancelier ou la chancelière dans l’accomplissement de ses tâches. [Teneur du 15.
+2 Ils conseillent et secondent le chancelier ou la chancelière dans l’accomplissement de ses tâches. [Teneur du 15. 11.
 
-11. 2006]
+2006]
 3 Ils dirigent chacun ou chacune un office de la Chancellerie d'Etat. [Ancien alinéa 2]
 
 Art. 10
 Chefs d'office
-1 Le chef ou la cheffe du Secrétariat d’état-major et les chefs ou cheffes d’office veillent à l’accomplissement des
+1 Le secrétaire général ou la secrétaire générale [Teneur du 12. 5. 2010] et les chefs ou cheffes d'office veillent à
 
-tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités
-administratives de la Chancellerie d’Etat et de l’administration ainsi qu’avec les services externes à celle-ci. [Teneur
-du 15. 11. 2006]
+l'accomplissement des tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les
+autres unités administratives de la Chancellerie d'Etat et de l'administration ainsi qu'avec les services externes à celleci. [Teneur du 15. 11. 2006]
 2 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par écrit et
 
-définissent l'organisation et la marche des affaires de leur unité administrative dans un règlement qui complète dans
-la mesure requise celui de la Chancellerie d'Etat.
+définissent l'organisation et la marche des affaires de leur unité administrative dans un règlement qui complète dans la
+mesure requise celui de la Chancellerie d'Etat.
 3 Les présentes dispositions s'appliquent par analogie aux chefs d'état-major, aux chefs de section et aux chefs des
 
 services décentralisés.
-IV. Tâches du Secrétariat d’état-major et des offices [Teneur du 15. 11. 2006]
+IV. Tâches du Secrétariat général et des offices [Teneur du 12. 5. 2010]
 Art. 10a [Introduit le 15. 11. 2006]
+Secrétariat général (SG CHA) [Teneur du 12. 5. 2010]
 
-Secrétariat d’état-major
-Le Secrétariat d’état-major
+Le Secrétariat général [Teneur du 12. 5. 2010]
 a
 
-conseille et seconde le chancelier ou la chancelière dans l’accomplissement de ses tâches;
+conseille et seconde le chancelier ou la chancelière dans l'accomplissement de ses tâches;
 
 b
 
@@ -294,13 +291,13 @@ seconde le chancelier ou la chancelière dans le domaine de la planification pol
 
 c
 
-coordonne les rapports entre l’administration cantonale, le Conseil-exécutif, le Grand Conseil et les
-organes de celui-ci;
+coordonne les rapports entre l'administration cantonale, le Conseil-exécutif, le Grand Conseil et les organes
+de celui-ci;
 
 d
 
 examine toutes les propositions, toutes les affaires et tous les projets que les offices soumettent au
-chancelier ou à la chancelière, dans la mesure où le règlement n’en dispose pas autrement;
+chancelier ou à la chancelière, dans la mesure où le règlement n'en dispose pas autrement;
 
 e
 
@@ -309,19 +306,18 @@ offices;
 
 f
 
-traite toutes les affaires qui n’entrent pas dans la compétence exclusive des offices ou les attribue à un
+traite toutes les affaires qui n'entrent pas dans la compétence exclusive des offices ou les attribue à un
 office;
 
 g
 
-veille conjointement avec les offices compétents à ce que toutes les questions d’importance fondamentale
-pour la Chancellerie d’Etat soient traitées;
+veille conjointement avec les offices compétents à ce que toutes les questions d'importance fondamentale
+pour la Chancellerie d'Etat soient traitées;
 
 h
 
 veille, en collaboration avec les offices, à ce que les réponses aux interventions parlementaires soient
-préparées dans les délais et contrôle l’exécution des motions et des postulats adoptés par le Grand
-Conseil;
+préparées dans les délais et contrôle l'exécution des motions et des postulats adoptés par le Grand Conseil;
 
 i
 
@@ -329,7 +325,11 @@ traite, en collaboration avec les offices, les procédures de corapport et de co
 
 k
 
-tient la chancellerie et légalise les signatures officielles et notariales.
+tient la chancellerie et légalise les signatures officielles et notariales; [Teneur du 12. 5. 2010]
+
+l
+
+gère la vente de certains imprimés cantonaux. [Introduite le 12. 5. 2010]
 
 Art. 11 [Teneur du 15. 11. 2006]
 Office des services centraux (OSC CHA) [Teneur du 27. 11. 2002]
@@ -348,19 +348,19 @@ assure le contrôle de gestion;
 
 d
 
-tient la comptabilité et gère les finances de la Chancellerie d’Etat de manière centralisée;
+tient la comptabilité et gère les finances de la Chancellerie d'Etat de manière centralisée;
 
 e
 
-gère le personnel de la Chancellerie d’Etat de manière centralisée;
+gère le personnel de la Chancellerie d'Etat de manière centralisée;
 
 f
 
-gère l’informatique de la Chancellerie d’Etat, à l’inclusion de la protection des données dans ce domaine;
+gère l'informatique de la Chancellerie d'Etat, à l'inclusion de la protection des données dans ce domaine;
 
 g
 
-s’occupe de la planification intégrée des tâches et des ressources au sein de la Chancellerie d’Etat;
+s'occupe de la planification intégrée des tâches et des ressources au sein de la Chancellerie d'Etat;
 
 h
 
@@ -368,17 +368,20 @@ seconde les offices;
 
 i
 
-gère l’achat et la vente de tous les imprimés cantonaux, veille à leur production et à leur expédition et
-contrôle la qualité des imprimés émanant de toute l’administration cantonale;
+gère l'achat de tous les imprimés cantonaux dans le respect des principes de l'économie, de la rentabilité et
+de la protection de l'environnement, veille à leur production et à leur expédition et contrôle la qualité; [Teneur
+du 12. 5. 2010]
 
 k
 
-veille à l’uniformité de l’image graphique du canton;
+édicte des directives pour l'administration cantonale sur l'achat des imprimés et du papier; [Teneur du 12. 5.
+2010]
 
 l
 
-administre l’Hôtel du gouvernement et assure le service des huissiers et huissières.
+veille à l'uniformité de l'image graphique du canton; [Ancienne lettre k]
 
+m administre l'Hôtel du gouvernement et assure le service des huissiers et huissières. [Ancienne lettre l]
 Art. 12 [Teneur du 15. 11. 2006]
 Office des services linguistiques et juridiques (OSLJ)
 1 L'Office des services linguistiques et juridiques
@@ -389,10 +392,10 @@ est chargé des questions touchant au bilinguisme du canton;
 
 b
 
-coordonne la collaboration entre l’administration cantonale et les organes institués par la loi du 13
-septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue
-de Bienne (loi sur le statut particulier, LStP) [RSB 102.1] et assure le secrétariat général du Conseil du Jura
-bernois et celui du Conseil des affaires francophones du district bilingue de Bienne;
+coordonne la collaboration entre l’administration cantonale et les organes institués par la loi du 13 septembre
+2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi
+sur le statut particulier, LStP) [RSB 102.1] et assure le secrétariat général du Conseil du Jura bernois et celui
+du Conseil des affaires francophones du district bilingue de Bienne;
 
 c
 
@@ -431,8 +434,7 @@ terminologique de l’administration cantonale;
 
 l
 
-assure le service de la législation et des affaires jurassiennes, à l’inclusion de la publication de la
-législation;
+assure le service de la législation et des affaires jurassiennes, à l’inclusion de la publication de la législation;
 
 m assure le service juridique, y compris le traitement des recours, la surveillance des feuilles officielles et la
 protection des données;
@@ -440,12 +442,12 @@ n
 
 tient le secrétariat de la Commission de rédaction.
 
-2 Le chef ou la cheffe du Service des relations extérieures est administrativement subordonnée à l’Office des
+2 Le chef ou la cheffe du Service des relations extérieures est administrativement subordonnée à l’Office des services
 
-services linguistiques et juridiques.
+linguistiques et juridiques.
 Art. 13
 Office de la communication (comBE) [Teneur du 2. 7. 2008]
-L’Office de la communication [Teneur du 2. 7. 2008]
+L'Office de la communication [Teneur du 2. 7. 2008]
 a
 
 garantit l'information du public sur les décisions et les intentions du Conseil-exécutif ainsi que sur les
@@ -469,8 +471,7 @@ traite les affaires du Conseil-exécutif concernant les médias;
 
 f
 
-conseille le Conseil-exécutif et l'administration cantonale sur les questions touchant aux relations
-publiques;
+conseille le Conseil-exécutif et l'administration cantonale sur les questions touchant aux relations publiques;
 
 g
 
@@ -484,52 +485,33 @@ publiques et peut être mis à contribution pour diffuser des informations;
 
 i
 
-assure en collaboration avec les services administratifs concernés l’information du personnel de
-l’administration cantonale concernant les décisions du Conseil-exécutif et les activités de l’administration
-cantonale. [Introduite le 3. 11. 2004]
+assure en collaboration avec les services administratifs concernés l'information du personnel de
+l'administration cantonale concernant les décisions du Conseil-exécutif et les activités de l'administration
+cantonale; [Introduite le 12. 5. 2010]
 
-Art. 14
+k
+
+gère le site internet du Grand Conseil; [Introduite le 12. 5. 2010]
+
+l
+
+assume la responsabilité des portails internet et intranet du canton ainsi que de leur contenu; [Introduite le
+12. 5. 2010]
+
+m gère le site internet et le site intranet de la Chancellerie d'Etat; [Introduite le 12. 5. 2010]
+n
+
+conseille et soutient les Directions et la Chancellerie d'Etat en ce qui concerne la présentation, l'architecture
+et le contenu des sites web de manière à ce qu'ils soient conformes à l'Image graphique du canton et édicte
+les instructions techniques nécessaires pour l'administration cantonale. [Introduite le 12. 5. 2010]
+
+Art. 14 [Teneur du 4. 11. 2009]
 Archives de l'Etat (AEB)
-Les Archives de l'Etat
-a
-
-collectent, classent et conservent les archives du canton et veillent à leur préservation;
-
-b
-
-disposent des locaux servant à la conservation de tous les documents de valeur permanente de
-l'administration centrale;
-
-c
-
-mettent les fonds archivistiques à la disposition du public, qui peut les consulter dans une salle de lecture;
-
-d
-
-fournissent de la documentation à l'administration cantonale, rédigent des expertises, encouragent les
-particuliers à effectuer des travaux de recherche, se livrent elles-mêmes à des recherches et assurent les
-relations publiques;
-
-e
-
-veillent au versement des archives par ceux et celles qui y sont astreints, déterminent, d'entente avec les
-autorités et les Directions, quels sont les documents de valeur permanente et fournissent des conseils sur
-le classement et le rangement des documents;
-
-f
-
-tiennent une bibliothèque qui abrite une collection des publications officielles du canton de Berne, des
-spécimens de toutes les publications de l'administration cantonale présentant une valeur documentaire
-ainsi que des ouvrages sur l'histoire bernoise;
-
-g
-
-surveillent les archives des districts et la «Section historique» des archives des communes, en
-collaboration avec les Directions compétentes.
-
+Les tâches des Archives de l'Etat sont régies par les dispositions de la législation sur l'archivage.
 Art. 15
 Bureau de l'égalité entre la femme et l'homme (BEFH)
 1. Mission et tâches
+
 1 Le Bureau de l'égalité entre la femme et l'homme défend le principe de l'égalité des chances entre la femme et
 
 l'homme, celui de leur égalité dans tous les domaines de la vie et lutte contre toutes les formes de discrimination,
@@ -568,8 +550,7 @@ il peut rédiger et faire rédiger des expertises sur les questions touchant à 
 
 g
 
-il collabore avec les organisations et institutions qui s'occupent de questions concernant l'égalité des
-sexes;
+il collabore avec les organisations et institutions qui s'occupent de questions concernant l'égalité des sexes;
 
 h
 
@@ -585,9 +566,9 @@ k
 il assure les relations publiques et gère un centre de documentation.
 
 3 Le Bureau de l'égalité est autonome dans son travail.
-4 Il tient le secrétariat de la Commission cantonale de l’égalité et de la Commission cantonale de conciliation contre
+4 Il tient le secrétariat de la Commission cantonale de l’égalité et de la Commission cantonale de conciliation contre la
 
-la discrimination dans les rapports de travail. [Introduit le 3. 11. 2004]
+discrimination dans les rapports de travail. [Introduit le 3. 11. 2004]
 Art. 16
 2. Collaboration
 1 Le Bureau de l'égalité
@@ -616,10 +597,9 @@ e
 peut demander à siéger dans les groupes de travail et commissions administratifs, extra-parlementaires et
 universitaires qui s'occupent de questions relevant de son champ d'activité.
 
-2 S'il est appelé par des tiers à des fins de médiation (art. 15, 2eal., lit. h), le Bureau de l'égalité peut, avec l'accord
+2 S'il est appelé par des tiers à des fins de médiation (art. 15, 2eal., lit. h), le Bureau de l'égalité peut, avec l'accord des
 
-des parties
-
+parties
 a
 
 exiger des renseignements et des documents;
@@ -635,9 +615,10 @@ procéder à des visites des lieux.
 Art. 17
 Secrétariat du parlement (SP)
 1 Le Secrétariat du parlement est dirigé par le ou la secrétaire du parlement.
-2 Le Secrétariat du parlement accomplit les tâches décrites à l’article 45, alinéa 1 de la loi du 8 novembre 1988 sur
+2 Le Secrétariat du parlement accomplit les tâches décrites à l’article 45, alinéa 1 de la loi du 8 novembre 1988 sur le
 
-le Grand Conseil (loi sur le Grand Conseil; LGC) [RSB 151.21]. [Teneur du 3. 11. 2004]
+Grand Conseil (loi sur le Grand Conseil; LGC) [RSB 151.21]. [Teneur du 3. 11. 2004]
+
 V. Personnel
 Art. 18
 1 La Chancellerie d'Etat dispose des postes de cadre suivants:
@@ -648,11 +629,11 @@ deux vice-chanceliers ou vice-chancelières,
 
 b
 
-le chef ou la cheffe du Secrétariat d’état-major, [Teneur du 15. 11. 2006]
+le secrétaire général ou la secrétaire générale [Teneur du 12. 5. 2010]
 
 c
 
-trois chefs ou cheffes d’office, [Teneur du 15. 11. 2006]
+trois chefs ou cheffes d'office, [Teneur du 15. 11. 2006]
 
 d
 
@@ -664,7 +645,7 @@ un chef ou une cheffe du Service des relations extérieures, [Introduite le 15. 
 
 f
 
-un chargé ou une chargée de communication du Conseil-exécutif. [Introduite le 16. 5. 2007]
+... [Abrogée le 12. 5. 2010]
 
 2 L'élection du chancelier ou de la chancelière et la nomination des vice-chanceliers ou vice-chancelières doivent
 
@@ -684,13 +665,13 @@ Art. 19
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. loi du 2 novembre 1993 sur l'information du public (loi sur l'information; LIn) [RSB 107.1],
-2. ordonnance du 26 octobre 1994 sur l'information du public (ordonnance sur l'information; OIn) [RSB
-107.111],
-3. ordonnance du 24 juin 1992 sur les Archives de l'Etat de Berne [RSB 421.21].
+2. ordonnance du 26 octobre 1994 sur l'information du public (ordonnance sur l'information; OIn) [RSB 107.111],
+3. ordonnance du 24 juin 1992 sur les Archives de l'Etat de Berne [Abrogée par O du 4. 11. 2009 sur l'archivage
+(OArch); RSB 108.111].
 Art. 20
 Abrogation d'un acte législatif
-L'ordonnance du 25 avril 1990 sur le Bureau de l'égalité entre la femme et l'homme et la Commission cantonale
-pour les questions féminines est abrogée.
+L'ordonnance du 25 avril 1990 sur le Bureau de l'égalité entre la femme et l'homme et la Commission cantonale pour
+les questions féminines est abrogée.
 Art. 21
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1996.
@@ -699,8 +680,7 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 Annexe: organigramme
-
-Annexe (art. 2): [Teneur du 2. 7. 2008]
+Annexe (art. 2): [Teneur du 12. 5. 2010]
 
 Appendice
 18.10.1995 O
@@ -726,3 +706,8 @@ ROB 07–10; en vigueur dès le 1. 1. 2007
 ROB 07–61; en vigueur dès le 1. 8. 2007
 2.7.2008 O
 ROB 08–73; en vigueur dès le 1. 8. 2008
+4.11.2009 O
+ROB 09–137 (art. 33); O sur l'archivage (OArch); en vigueur dès le 1. 1. 2010
+
+12.5.2010 O
+ROB 10–41; en vigueur dès le 1. 8. 2010
