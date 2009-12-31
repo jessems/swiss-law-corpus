@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126734/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2009 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -27,6 +27,7 @@ décrète
 TITRE I
 
 GÉNÉRALITÉS
+3
 
 Art. 1
 But
@@ -34,19 +35,19 @@ But
 La loi a pour but de garantir l'accès à un encadrement médico-social de qualité à domicile et lors d'hébergement.
 2
 
-Sont réservées les législations sur la planification et le financement des établissements sanitaires d'intérêt public et des
-réseaux de soins (ci-après : LPFES) A, sur la santé publique (ci-après : LSP) B, créant un Organisme médico-social vaudois
-(ci-après : LOMSV), sur les mesures d'aide et d'intégration pour personnes handicapées (ci-après : LAIH).
+Sont réservées les législations sur la planification et le financement des établissements sanitaires d'intérêt public
+(ci-après : LPFES) A, sur la santé publique (ci-après : LSP) B, sur l'Association vaudoise d'aide et de soins à domicile
+(ci-après : LAVASAD) C, sur les mesures d'aide et d'intégration pour personnes handicapées (ci-après : LAIH) D.
 Art. 2
-Objet
+Objet 3
 1
 La loi institue un appui social et une aide financière individuelle en faveur des bénéficiaires dont les ressources sont
 insuffisantes pour couvrir les frais liés à l'action médico-sociale dispensée à domicile et lors d'hébergement en
 établissement médico-social ou en home non médicalisé.
 2
 
-Elle prévoit en outre un subventionnement en faveur d'organismes favorisant le maintien à domicile.
-
+Elle peut octroyer des subventions à l'Association vaudoise d'aide et de soins à domicile (ci-après : AVASAD) ainsi
+qu'aux autres organismes favorisant le maintien à domicile au sens de l'article 10, alinéa 2, lettre b.
 Art. 3
 Champ d'application personnel
 1
@@ -71,12 +72,29 @@ d'hébergement, définis aux titres II et III.
 
 Le règlement Aprécise les modalités.
 
+Art. 4a
+Délégation à l'AVASAD 3
+1
+Dans le cadre de la subvention prévue à l'article 2, alinéa 2, le département délègue à l'AVASAD la compétence de
+réduire le coût de ses prestations d'aide à domicile mises à la charge des bénéficiaires, en fonction de leurs ressources. Le
+département édicte des normes qui comprennent, entre autres, la liste et le barême des prix des prestations et qui portent
+notamment sur l'aide à la famille, les repas à domicile, l'aide au ménage et les veilles et présences.
+2
+
+Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son entourage. Le revenu
+déterminant donnant droit à la réduction est fixé par analogie à celui qui ouvre le droit au subside tel que prévu par la
+législation d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal) A.
 Art. 5
 Conventions tarifaires
 1
 En principe, les aides financières accordées aux bénéficiaires des régimes sociaux, notamment les prestations
 complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi, sont fixées dans le
 cadre de conventions tarifaires conclues entre le département et les fournisseurs de prestations.
+
+850.11
+
+L.personnes recourant à l'action médico-sociale
+
 2
 
 Le Conseil d'Etat fixe les règles sur lesquelles se fondent les conventions, relativement aux montants que peuvent facturer
@@ -96,11 +114,6 @@ particulier aux PC AVS/AI ainsi qu'aux autres ressources du requérant
 
 Les subventions accordées aux organismes favorisant le maintien à domicile au sens de la loi sont subsidiaires aux
 subventions fédérales en vigueur.
-
-850.11
-
-L.personnes recourant à l'action médico-sociale
-
 Art. 7
 Contrôle et surveillance
 1
@@ -177,6 +190,10 @@ assurance sociale fédérale.
 
 Le règlement Cdéfinit le détail de ces prestations.
 
+Politique et action médico-sociale
+
+850.11
+
 Art. 11
 Aide individuelle
 1
@@ -196,11 +213,6 @@ Aide à l'entourage
 Une aide financière individuelle peut être octroyée au membre de l'entourage qui se trouve dans l'obligation de renoncer
 partiellement ou totalement à une activité lucrative en raison de son engagement auprès de la personne âgée, malade ou
 handicapée.
-
-Politique et action médico-sociale
-
-850.11
-
 2
 
 Une aide financière individuelle peut être octroyée sous certaines conditions aux personnes qui ne remplissent pas les
@@ -285,7 +297,10 @@ Elle est accordée sur la base d'un contrat conclu entre le résident et la stru
 
 Le règlement Aprécise les modalités.
 
+850.11
 SECTION IV
+
+L.personnes recourant à l'action médico-sociale
 
 COURT SÉJOUR
 
@@ -308,10 +323,7 @@ Aide individuelle
 Par exception au principe de l'article 2, alinéa 1, l'aide au court séjour est octroyée à toute personne qui réalise les
 conditions de l'article 18, dans les limites des modalités fixées par le règlement A.
 
-850.11
 Chapitre II
-
-L.personnes recourant à l'action médico-sociale
 
 Subventions aux organismes favorisant le maintien à domicile
 
@@ -387,6 +399,11 @@ Art. 25
 Long séjour
 1
 Le long séjour est un hébergement de durée indéterminée en établissement médico-social ou en home non médicalisé.
+
+Politique et action médico-sociale
+
+850.11
+
 Art. 26
 Prestations socio-hôtelières
 1
@@ -407,11 +424,6 @@ Aide individuelle en cas de long séjour
 1
 L'Etat accorde une aide financière aux personnes dont les ressources sont insuffisantes pour couvrir les frais dus à leur
 hébergement. Il verse le montant de l'aide à l'établissement dans lequel séjourne le bénéficiaire.
-
-Politique et action médico-sociale
-
-850.11
-
 2
 
 L'aide individuelle journalière correspond à la différence entre le coût des prestations socio-hôtelières fournies
@@ -475,17 +487,23 @@ TITRE IV
 VOIES DE DROIT
 
 Art. 34
-Réclamation 2
+Réclamation et recours 2, 3
 1
-Les décisions du département peuvent faire l'objet d'une réclamation.
+Les décisions du département peuvent faire l'objet d'une réclamation. Les décisions de l'AVASAD fondées sur
+l'article 4 bis peuvent faire l'objet d'un recours auprès du Service en charge des assurances sociales et de l'hébergement.
 2
 
 La loi sur la procédure administrative Aest applicable.
 
 Art. 35
-Recours 1
+Recours 1, 3
 1
-Les décisions rendues sur opposition peuvent faire l'objet d'un recours au Tribunal cantonal.
+Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal cantonal.
+
+850.11
+
+L.personnes recourant à l'action médico-sociale
+
 2
 
 …
@@ -509,11 +527,6 @@ restitution est de nature à la mettre dans une situation financière difficile.
 La demande de remise doit être motivée et adressée par écrit au département dans les 30 jours dès la notification de la
 décision de restitution. La décision de remise est prise par le chef du département et notifiée à la personne ayant présenté la
 demande.
-
-850.11
-
-L.personnes recourant à l'action médico-sociale
-
 Art. 38
 Prescription
 1
@@ -578,15 +591,15 @@ Tableau des modifications ( LAPRAMS )
 850.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
+EMPL :
+10.01.2006 pm 6952
+
 du 24.01.2006
 
 (RA/FAO 07.02.2006)
-
-EMPL :
-10.01.2006 pm 6952
 
 1er débat :
 10.01.2006 pm 7066
@@ -594,15 +607,18 @@ EMPL :
 2ème débat :
 24.01.2006 pm 7535
 
+ev le 01.05.2006
+
+(RA/FAO 09.05.2006)
+
+Lors de la publication de la loi dans la Feuille des avis oﬃciels du 7 février 2006, les alinéas 2 et 3 de l'article 31 ont été omis. Cet article a fait l'objet
+d'une nouvelle publication dans la FAO du 14 mars 2006.
+
 850.11-01
 
 modif. en
 
 (RA/FAO 20.05.2008)
-
-ev le 01.05.2006
-
-(RA/FAO 09.05.2006)
 
 ev le 01.01.2009
 
@@ -673,9 +689,14 @@ Art.
 Alinéa(s)
 2
 2
-1
 
 En vigueur le
+
+1
+
+850.11-04
+
+modif. en
 
 Etat
 Modification
@@ -684,6 +705,46 @@ Introduction
 Modification
 Modification
 
+(RA/FAO 14/17.06.2011)
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 27.09.2011)
+
+bloc le 17.05.2011
+Actes liés
+Art.
+7
+7
+13
+15
+20
+20a
+
+Alinéa(s)
+1,2
+4
+1
+2
+t
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+
+historique
 historique
 historique
 historique
@@ -740,7 +801,8 @@ Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide 
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 14 lien vers article
-Comm. A : Code civil suisse 10.12.1907 (RS 210)
+Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
+l'hébergement médico-social ( RSV 850.11.1)
 
 Art. 16 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
@@ -783,7 +845,6 @@ Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide 
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 31 lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
@@ -792,4 +853,4 @@ Art. 34 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 40 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
