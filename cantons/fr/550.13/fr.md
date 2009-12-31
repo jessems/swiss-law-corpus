@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.13"
 title: "Verordnung über Massnahmen gegen Gewalt bei Sportveranstaltungen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29922/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6249"
 format: "pdf"
 ---
@@ -65,21 +65,9 @@ canton où l’acte de violence a été ou risque d’être commis).
 3 La Police cantonale est compétente pour communiquer des données
 personnelles aux organisateurs de manifestations sportives en Suisse (art.
 24a al. 8 LMSI et art. 21k OMSI).
-Art. 4
-Interdiction de périmètre (art. 24b LMSI)
-La Police cantonale, par un officier de police, est compétente pour
-ordonner l’interdiction de périmètre.
-Art. 5
-Obligation de se présenter à la police (art. 24d LMSI)
-1 La Police cantonale, par un officier de police, est compétente pour
-ordonner l’obligation de se présenter à la police.
-2 Elle détermine le poste de police concerné et fixe les heures de présence.
-Art. 6
-Garde à vue (art. 24e LMSI)
-1 Le préfet est compétent pour ordonner la garde à vue, sur le préavis d’un
-officier de police.
-2 Les modalités de la garde à vue sont fixées par le code de procédure
-pénale, applicable par analogie.
+Art. 4 à 6 1)
+1) valables jusqu’au 31.12.2009 (cf. art. 9 al. 2).
+
 Art. 7
 Voies de droit
 Les décisions de la Police cantonale et du préfet sont sujettes à recours,
@@ -89,21 +77,12 @@ Dispositions transitoires
 1 La Police cantonale détermine, jusqu’au 30 juin 2007, les lieux où de
 grandes manifestations sportives se déroulent régulièrement ainsi que les
 périmètres qui s’y rapportent (cf. art. 23a al. 2 OMSI).
-
-2
-
-Mesures contre la violence lors de manifestations sportives – O
-
-550.13
-
 2 Elle communique ces informations au Service fédéral d’analyse et de
-
 prévention, accompagnées d’un plan.
-
 Art. 9
 Entrée en vigueur
 1 Cette ordonnance entre en vigueur le 1er janvier 2007.
 2 Les dispositions des articles 4, 5 et 6 s’appliquent jusqu’au 31 décembre
 2009.
 
-3
+2
