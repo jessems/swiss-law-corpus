@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Verordnung vom 8. Juni 2007 über die CO<sub>2</sub>-Abgabe (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20070701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,24 +15,26 @@ Verordnung
 641.712
 
 (CO2-Verordnung)
-vom 8. Juni 2007 (Stand am 1. Juli 2007)
+vom 8. Juni 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 6, 7 Absatz 3, 10, 11 und 15 des CO2-Gesetzes vom
-8. Oktober 19991 (Gesetz),
+gestützt auf die Artikel 6, 7 Absatz 3, 10, 11, 15 und 15bis Absatz 1 des
+CO2-Gesetzes vom 8. Oktober 19991 (Gesetz),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 13
 
 Grundsatz
 
-Der Bund erhebt nach den Artikeln 7–11 des Gesetzes eine CO2-Abgabe auf Brennstoffen (Abgabe).
-Art. 2
+Der Bund erhebt nach den Artikeln 7–11 des Gesetzes eine CO2-Abgabe auf fossilen
+Brennstoffen (Abgabe).
+Art. 24
 
 Begriff
 
-Als Brennstoffe im Sinne dieser Verordnung gelten fossile Energieträger, die verwendet werden:
+Als fossile Brennstoffe im Sinne dieser Verordnung gelten fossile Energieträger, die
+verwendet werden:
 a.
 
 zur Gewinnung von Wärme;
@@ -49,12 +51,11 @@ Art. 3
 
 Abgabesatz
 
-1 Der Abgabesatz2 beträgt pro Tonne CO2:
+1 Der Abgabesatz5 beträgt pro Tonne CO2:
 
 a.
 
-ab 1. Januar 2008: 12 Franken, falls die CO2-Emissionen aus fossilen
-Brennstoffen nach der vom Bundesamt für Umwelt (BAFU) geführten
+ab 1. Januar 2008: 12 Franken, falls die CO2-Emissionen aus fossilen Brennstoffen nach der vom Bundesamt für Umwelt (BAFU) geführten
 CO2-Statistik im Jahre 2006 mehr als 94 Prozent der Emissionen des Jahres
 1990 betrugen;
 
@@ -67,13 +68,18 @@ AS 2007 2915
 1
 SR 641.71
 2
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+3
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+4
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+5
 Von der BVers im Voraus genehmigt am 20. März 2007 (BB über die Genehmigung des
 CO2-Abgabesatzes für Brennstoffe, BBl 2007 3377).
 
 1
 
 641.712
-c.
 
 Steuern
 
@@ -81,11 +87,13 @@ ab 1. Januar 2010: 36 Franken, falls die CO2-Emissionen aus fossilen Brennstoffe
 86,5 Prozent oder in einem der folgenden Jahre mehr als 85,75 Prozent der
 Emissionen des Jahres 1990 betrugen.
 
-2 Die Abgabe wird nach dem Tarif im Anhang erhoben.
-3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+c.
 
-tion passt den Anhang entsprechend der stufenweisen Erhöhung des Abgabesatzes
-an.
+2 Die Abgabe wird nach dem Tarif im Anhang erhoben.
+3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
+
+kation (UVEK) passt den Anhang entsprechend der stufenweisen Erhöhung des
+Abgabesatzes an.6
 
 2. Abschnitt:
 Abgabebefreiung für Unternehmen mit Verpflichtung nach Artikel 9
@@ -125,20 +133,23 @@ Anforderungen an den Vorschlag
 
 1 Der Vorschlag muss enthalten:
 
-2
-
 a.
+
+6
+
+2
 
 eine Dokumentation der CO2-Emissionen und der Referenzgrössen für das
 Wachstum für das Basisjahr 1990 und für das Jahr vor Erarbeitung des Vorschlags;
-
-b.
-
-eine Beschreibung des Standes der im Unternehmen verwendeten Technik;
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
 
 641.712
 
 CO2-Verordnung
+
+b.
+
+eine Beschreibung des Standes der im Unternehmen verwendeten Technik;
 
 c.
 
@@ -181,8 +192,7 @@ den eingesparten Abgaben.
 
 2 Das Begrenzungsziel wird für das Jahr 2010 festgelegt. Massgebend für die Ziel-
 
-erreichung ist der Durchschnitt der Jahre, in denen das Unternehmen von der
-Abgabe befreit ist.
+erreichung ist der Durchschnitt der Jahre, in denen das Unternehmen von der Abgabe befreit ist.
 Art. 8
 
 Zielgrössen
@@ -206,7 +216,6 @@ Emissionsverminderung ausserhalb des Betriebs
 Unternehmen können die Emissionsverminderung auch mit Massnahmen ausserhalb
 des Betriebs erzielen, wenn dies innerhalb des Betriebs technisch nicht möglich oder
 wirtschaftlich nicht tragbar ist.
-
 3
 
 641.712
@@ -225,9 +234,10 @@ Berichterstattung und Monitoring
 
 1 Die von der Abgabe befreiten Unternehmen müssen dem BAFU über die nach
 
-Artikel 29 Absatz 3 beauftragten Agenturen bis zum 1. Juni des Jahres die geforderten Daten einreichen, darunter namentlich die Informationen über die
+Artikel 29 Absatz 3 beauftragten Agenturen bis zum 1. Juni des Folgejahres die
+geforderten Daten einreichen, darunter namentlich die Informationen über die
 CO2-Emissionen und die CO2-Intensität. Die Daten sind in einer Übersichtstabelle
-den Daten der Vorjahre gegenüberzustellen.
+den Daten der Vorjahre gegenüberzustellen.7
 2 Das BAFU kann jederzeit weitere Daten verlangen.
 3 Die Unternehmen müssen eine Warenbuchhaltung führen.
 4 Sie müssen bis zum 1. Juni des Jahres, in dem sie erstmals von der Abgabe befreit
@@ -251,25 +261,39 @@ d.
 allfällige Abweichungen von den gesetzten Zielen mit einer Begründung und
 den vorgesehenen Korrekturmassnahmen.
 
-Art. 12
+Art. 128
 
-Emissionsrechte
+Emissionsrechte und Emissionszertifikate
 
-1 Das
+1 Das BAFU teilt den von der Abgabe befreiten Unternehmen im Umfang des CO2-
 
-BAFU teilt den von der Abgabe befreiten Unternehmen im Umfang des
-CO2-Frachtziels CO2-Emissionsrechte für die Jahre zu, in denen das Unternehmen
-von der Abgabe befreit ist. Frachtzielanpassungen verändern den Bestand der Emissionsrechte.
+Frachtziels CO2-Emissionsrechte für die Jahre zu, in denen das Unternehmen von
+der Abgabe befreit ist. Frachtzielanpassungen verändern den Bestand der Emissionsrechte. Wurden einem Unternehmen zu viele Emissionsrechte zugeteilt, so kann ihm
+das BAFU Emissionsrechte entziehen.
+2 Das BAFU führt ein nationales Register der Inhaber von Emissionsrechten und
 
-2 Das BAFU führt ein nationales Register der Inhaber von Emissionsgutschriften.
+Emissionszertifikaten. Transaktionen sind nur gültig, wenn sie im Register verzeichnet sind.
+3 Die
 
-Transaktionen sind nur gültig, wenn sie im Register verzeichnet sind.
-3 Die Emissionsrechte werden am 1. Juni des Jahres, das auf die erstmalige Befrei-
+von der Abgabe befreiten Unternehmen müssen die Emissionsrechte und
+Emissionszertifikate bis zum 1. Juni des Jahres, das auf die erstmalige Befreiung
+von der Abgabe folgt, und dann jährlich bis zum 1. Juni 2013 nach Massgabe der
+effektiven Emissionen entwerten.
 
-ung von der Abgabe folgt, und dann jährlich bis zum 1. Juni 2013 nach den ausgewiesenen Emissionen entwertet.
-4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+4 Das UVEK erlässt Vorschriften über die Führung des nationalen Registers.
 
-tion erlässt Vorschriften über die Führung des nationalen Registers.
+7
+8
+
+4
+
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+
+641.712
+
+CO2-Verordnung
+
 Art. 13
 
 Rückerstattung der Abgabe
@@ -280,12 +304,6 @@ Gesuch hin zurückerstattet.
 2 Die berechtigten Unternehmen müssen das Rückerstattungsgesuch bei der Ober-
 
 zolldirektion in der von dieser vorgeschriebenen Form einreichen.
-4
-
-641.712
-
-CO2-Verordnung
-
 3 Das Gesuch muss enthalten:
 
 a.
@@ -342,7 +360,13 @@ Art. 17
 Sicherstellung der Rückerstattung
 
 Die Oberzolldirektion kann in Absprache mit dem BAFU jederzeit eine Sicherstellung für die zurückerstatteten Abgaben verlangen.
+
+5
+
+641.712
 Art. 18
+
+Steuern
 
 Erfüllung der Verpflichtung
 
@@ -358,12 +382,6 @@ b.
 das festgelegte besondere Ziel nach Artikel 8 Absatz 3 von mehreren Unternehmen gemeinsam oder von einzelnen Unternehmen eingehalten worden
 ist.
 
-5
-
-641.712
-
-Steuern
-
 2 Die Nicht-Einhaltung des CO2-Frachtziels oder des besonderen Ziels nach Arti-
 
 kel 8 Absatz 3 kann kompensiert werden:
@@ -376,7 +394,7 @@ b.
 
 mit Emissionsrechten oder Zertifikaten, die im Ausland erworben werden, in
 dem in Artikel 5 Absatz 2 der CO2-Anrechnungsverordnung vom 22. Juni
-20053 angegebenen Umfang.
+20059 angegebenen Umfang.
 
 3 Werden die gemeinsam festgelegten Ziele mehrerer Unternehmen nicht eingehal-
 
@@ -410,17 +428,8 @@ genutzt werden
 
 herstellen, gewinnen oder einführen oder mit solchen Brennstoffen Handel treiben,
 können gegen Hinterlegung einer Verpflichtung von der Abgabe befreit werden.
-2 Personen, die eine Verpflichtung nach Absatz 1 hinterlegt haben, dürfen fossile
 
-Brennstoffe ohne Entrichtung der Abgabe nur weiterverkaufen, wenn die Käuferin
-oder der Käufer eine entsprechende Verwendungsverpflichtung hinterlegt hat.
-3 Sofern
-
-die Abgabesicherheit gewährleistet ist, kann die Oberzolldirektion für
-bestimmte Waren und Verwendungen vorsehen, dass die Abgabebefreiung ohne das
-Verfahren nach den Absätzen 1 und 2 gewährt wird.
-
-3
+9
 
 6
 
@@ -430,13 +439,21 @@ SR 641.711.1
 
 CO2-Verordnung
 
+2 Personen, die eine Verpflichtung nach Absatz 1 hinterlegt haben, dürfen fossile
+
+Brennstoffe ohne Entrichtung der Abgabe nur weiterverkaufen, wenn die Käuferin
+oder der Käufer eine entsprechende Verwendungsverpflichtung hinterlegt hat.
+3 Sofern
+
+die Abgabesicherheit gewährleistet ist, kann die Oberzolldirektion für
+bestimmte Waren und Verwendungen vorsehen, dass die Abgabebefreiung ohne das
+Verfahren nach den Absätzen 1 und 2 gewährt wird.
 Art. 22
 
 Rückerstattung
 
 Wer abgabebelastete fossile Brennstoffe nicht energetisch nutzt, kann ein Gesuch
-um Rückerstattung der Abgabe stellen. Das Verfahren richtet sich nach den
-Bestimmungen der Mineralölsteuergesetzgebung. Für den Mindestbetrag und die
+um Rückerstattung der Abgabe stellen. Das Verfahren richtet sich nach den Bestimmungen der Mineralölsteuergesetzgebung. Für den Mindestbetrag und die
 Rückerstattungsgebühr gilt Artikel 15.
 
 4. Abschnitt:
@@ -462,28 +479,12 @@ ertrag an die Bevölkerung. Der Abgabeertrag wird jährlich als Jahresertrag im
 Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr).
 2 Als Versicherer gelten die Versicherer der obligatorischen Krankenversicherung
 
-nach dem Bundesgesetz vom 18. März 19944 über die Krankenversicherung (KVG)
-sowie die Militärversicherung nach dem Bundesgesetz vom 19. Juni 19925 über die
+nach dem Bundesgesetz vom 18. März 199410 über die Krankenversicherung (KVG)
+sowie die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199211 über die
 Militärversicherung (MVG).
-3 Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den im Verteilungs-
 
-jahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie informieren die
-Versicherten darüber anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr.
-4 Sie verteilen den Jahresertrag gleichmässig auf alle Personen, die am 1. Januar des
-
-Verteilungsjahres:
-
-4
-5
-
-a.
-
-der Versicherungspflicht nach dem KVG oder nach Artikel 2 Absatz 1
-oder 2 MVG unterstehen; und
-
-b.
-
-ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
+10
+11
 
 SR 832.10
 SR 833.1
@@ -493,6 +494,22 @@ SR 833.1
 641.712
 
 Steuern
+
+3 Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den im Verteilungs-
+
+jahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie informieren die
+Versicherten darüber anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr.
+4 Sie verteilen den Jahresertrag gleichmässig auf alle Personen, die am 1. Januar des
+
+Verteilungsjahres:
+a.
+
+der Versicherungspflicht nach dem KVG oder nach Artikel 2 Absatz 1
+oder 2 MVG unterstehen; und
+
+b.
+
+ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
 5 Sie melden die Anzahl der Personen, welche die Voraussetzungen nach Absatz 4
 
@@ -535,6 +552,13 @@ Entschädigung der Ausgleichskassen
 1 Das BAFU legt im Einvernehmen mit dem Bundesamt für Sozialversicherungen
 
 die Entschädigung der Ausgleichskassen fest.
+
+8
+
+641.712
+
+CO2-Verordnung
+
 2 Die Entschädigung erfolgt gestützt auf einen Kostenschlüssel, der die Anzahl der
 
 abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksichtigt.
@@ -543,37 +567,226 @@ abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksicht
 Aufwand, den die Einführung der Organisation der Verteilung des Abgabeertrags
 verursacht, mit Pauschalen gesondert entschädigt.
 
-8
+6a. Abschnitt:12
+Globale Finanzhilfen für Massnahmen zur Verminderung der
+CO2-Emissionen bei Gebäuden
+Art. 28a
+
+Beitragsberechtigung
+
+1 Der Bund gewährt den Kantonen globale Finanzhilfen nach Artikel 10 Absatz 1bis
+
+Buchstabe a des Gesetzes (Finanzhilfen) für die Förderung von Massnahmen zur
+verbesserten Wärmedämmung der Gebäudehülle von bestehenden Wohn- und
+Dienstleistungsgebäuden (Gebäude).
+2 Die Förderung erfolgt auch für nicht fossil beheizte Gebäude. Bisher unbeheizte
+
+Gebäude sind von der Förderung ausgeschlossen.
+3 Der Bund kann die Finanzhilfen auch einer Vertretung mehrerer Kantone gewäh-
+
+ren, sofern diese Kantone die Vertretung dazu rechtsgültig ermächtigt haben.
+Art. 28b
+
+Angaben des Kantons
+
+Wenn ein Kanton vom Bund eine Finanzhilfe erhalten will, muss er dem BAFU
+Angaben machen über:
+a.
+
+die geschätzte CO2-Reduktionsleistung, die mit den Massnahmen während
+der Dauer der Programmvereinbarung voraussichtlich erreicht werden kann;
+
+b.
+
+die geplante Umsetzung des Programms.
+
+Art. 28c
+
+Programmvereinbarung
+
+1 Das BAFU und das Bundesamt für Energie (BFE) schliessen mit dem Kanton
+
+gestützt auf die Angaben nach Artikel 28b eine Programmvereinbarung zur Gewährung der Finanzhilfe ab.
+2 Gegenstand der Programmvereinbarung sind insbesondere:
+
+12
+
+a.
+
+das Programmziel;
+
+b.
+
+die Leistung des Kantons;
+
+c.
+
+die globale Beitragsleistung des Bundes;
+
+Eingefügt durch Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+
+9
+
+641.712
+
+Steuern
+
+d.
+
+das Controlling;
+
+e.
+
+die Kommunikation.
+
+3 Die Dauer der Programmvereinbarung beträgt höchstens fünf Jahre.
+4 Das BAFU, das BFE und die Kantone legen die Kriterien für die Verwendung der
+
+Finanzhilfen in allen Programmvereinbarungen einheitlich fest.
+5 Die Kantone setzen die Beitragssätze für die einzelnen Massnahmen einheitlich
+
+fest.
+Art. 28d
+
+Höhe der Finanzhilfe
+
+1 Die Höhe der Finanzhilfe richtet sich nach dem vereinbarten Programmziel.
+2 Sie wird als Prozentsatz der jährlich gesamthaft zur Verfügung stehenden Beträge
+
+festgesetzt.
+Art. 28e
+
+Auszahlung
+
+Die Finanzhilfe wird in Tranchen ausbezahlt.
+Art. 28f
+
+Vollzugskosten
+
+1 Aus den Mitteln, die für die Förderung von Massnahmen zur verbesserten Wärme-
+
+dämmung der Gebäudehülle zur Verfügung stehen (Art. 10 Abs. 1bis Bst. a des
+Gesetzes), wird der Kanton für den Vollzug der Programmvereinbarung jährlich mit
+höchstens 6,5 Prozent der an ihn ausgerichteten Finanzhilfe entschädigt. Er weist
+den Vollzugsaufwand nach.
+2 Aus den gleichen Mitteln wird das BAFU für die Programmkommunikation mit
+
+höchstens einer Million Franken pro Jahr entschädigt.
+Art. 28g
+
+Berichterstattung und Kontrolle
+
+1 Der Kanton erstattet dem BAFU jährlich Bericht über die Verwendung der Finanz-
+
+hilfe. Der Bericht umfasst Angaben über:
+a.
+
+die erzielten CO2-Reduktionen insgesamt und aufgeteilt nach den einzelnen
+Massnahmen;
+
+b.
+
+die verwendeten Beträge insgesamt und aufgeteilt nach den einzelnen Massnahmen;
+
+c.
+
+den Vollzugsaufwand;
+
+d.
+
+die ausgelösten Investitionen.
+
+2 Das BAFU kontrolliert stichprobenweise:
+
+a.
+
+die Ausführung einzelner Massnahmen;
+
+b.
+
+die Verwendung der Finanzhilfe.
+
+3 Der Kanton stellt dem BAFU die notwendigen Unterlagen zum Bericht auf Ver-
+
+langen zur Verfügung.
+10
 
 641.712
 
 CO2-Verordnung
 
+Art. 28h
+
+Rückerstattung von nicht verpflichteten Beträgen
+
+Am Ende der Dauer der Programmvereinbarung erstattet der Kanton dem Bund
+diejenigen Beträge zurück, zu deren Ausrichtung er sich noch nicht verpflichtet hat.
+Art. 28i
+
+Mangelhafte Erfüllung
+
+1 Das BAFU hält die Tranchenzahlungen während der Dauer der Programmver-
+
+einbarung ganz oder teilweise zurück, wenn der Kanton:
+a.
+
+seiner Berichterstattungspflicht nach Artikel 28g Absatz 1 nicht nachkommt;
+
+b.
+
+eine erhebliche Störung seiner Leistung schuldhaft verursacht.
+
+2 Stellt sich bei Ablauf der Programmvereinbarung heraus, dass der Kanton seine
+
+Leistung mangelhaft erbracht hat, so verlangt das BAFU eine Nachbesserung. Es
+setzt dem Kanton eine angemessene Frist.
+3 Werden die Mängel nicht behoben, so richtet sich die Rückforderung nach Arti-
+
+kel 28 des Subventionsgesetzes vom 5. Oktober 199013.
+Art. 28j
+
+Zusammenarbeit
+
+Bund und Kantone arbeiten bei der Umsetzung des Gebäudeprogramms eng zusammen.
+
 7. Abschnitt: Vollzug
-Art. 29
+Art. 2914
 
 Vollzugsbehörden
 
-1 Die
+1 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung; vorbehalten blei-
 
-Oberzolldirektion vollzieht diese Verordnung; ausgenommen sind die
-Bestimmungen über die Abgabebefreiung und über die Verteilung des Abgabeertrags.
-
+ben die Absätze 2–4.
 2 Das BAFU vollzieht die Bestimmungen über die Abgabebefreiung nach den Arti-
 
 keln 4–12 und 18 sowie die Bestimmungen über die Verteilung des Abgabeertrags.
-3 Das Bundesamt für Energie und die von diesem nach den Artikeln 16 und 18 des
+3 Das BFE und die von ihm nach den Artikeln 16 und 18 des Energiegesetzes vom
 
-Energiegesetzes vom 26. Juni 19986 beauftragten privaten Agenturen (Agenturen)
-unterstützen das BAFU beim Vollzug der Bestimmungen über die Abgabebefreiung,
-namentlich bei der Festlegung der Zielgrössen nach den Artikeln 7 und 8 sowie beim
-Monitoring nach Artikel 11.
-Art. 30
+26. Juni 199815 beauftragten privaten Agenturen (Agenturen) unterstützen das
+BAFU beim Vollzug der Bestimmungen über die Abgabebefreiung, namentlich bei
+der Festlegung der Zielgrössen nach Artikel 8 sowie beim Monitoring nach Artikel 11.
+4 Das BAFU und das BFE vollziehen die Bestimmungen über die globalen Finanz-
+
+hilfen für Massnahmen zur Verminderung der CO2-Emissionen bei Gebäuden.
+
+13
+14
+15
+
+SR 616.1
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+SR 730.0
+
+11
+
+641.712
+Art. 3016
+
+Steuern
 
 Aufwandsentschädigung
 
-Die Vollzugsbehörden erhalten zusammen von den Gesamteinnahmen (Bruttoertrag)
-4,4 Millionen Franken jährlich als Entschädigung für ihren Aufwand.
+Die Vollzugsbehörden erhalten zusammen jährlich 1,4 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
 Art. 31
 
 Kontrollen der Vollzugsbehörden
@@ -583,11 +796,10 @@ Kontrollen der Vollzugsbehörden
 Vollzugsbehörden können jederzeit unangemeldet Kontrollen durchführen,
 insbesondere bei Abgabepflichtigen sowie bei Personen, die ein Rückerstattungsgesuch stellen.
 
-2 Den
+2 Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu geben und alle Bü-
 
-Vollzugsbehörden sind auf Verlangen alle Auskünfte zu geben und alle
-Bücher, Geschäftspapiere, elektronischen Daten und Urkunden vorzulegen, die für
-den Vollzug dieser Verordnung von Bedeutung sind.
+cher, Geschäftspapiere, elektronischen Daten und Urkunden vorzulegen, die für den
+Vollzug dieser Verordnung von Bedeutung sind.
 Art. 32
 
 Nachweis der Abgabeentrichtung
@@ -599,52 +811,43 @@ Abgabesatz auf den Rechnungen für Erwerberinnen und Erwerber nachweisen.
 
 Menge der fossilen Brennstoffe und den angewendeten Abgabesatz auf den Rechnungen für Erwerberinnen und Erwerber angeben.
 
-6
-
-SR 730.0
-
-9
-
-641.712
-
-Steuern
-
 8. Abschnitt: Schlussbestimmungen
 Art. 33
 
 Änderung bisherigen Rechts
 
-Die CO2-Anrechnungsverordnung vom 22. Juni 20057 wird wie folgt geändert:
-Art. 5 Abs. 2 zweiter Satz
-…
+…17
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-7
+16
+17
 
-10
+12
 
-SR 641.711.1 . Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Fassung gemäss Ziff. I der V vom 26. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4783).
+Die Änderung kann unter AS 2007 2915 konsultiert werden.
 
 641.712
 
 CO2-Verordnung
 
-Anhang
+Anhang18
 (Art. 3 Abs. 2)
 
-CO2-Abgabetarif Brennstoffe: 12 Franken pro Tonne CO2
-Zolltarifnummer8
+CO2-Abgabetarif Brennstoffe: 36 Franken pro Tonne CO2
+Zolltarifnummer19
 
 Warenbezeichnung
 
 2701.
 
-Steinkohle; Briketts und ähnliche feste Brennstoffe aus
-Steinkohle:
+Steinkohle; Briketts und ähnliche feste Brennstoffe
+aus Steinkohle:
 – Steinkohle, auch in Pulverform, aber nicht agglomeriert:
 – – Anthrazit
 – – bituminöse Steinkohle
@@ -671,13 +874,13 @@ je 1000 kg
 2000
 0000
 
-31.70
-31.70
-31.70
-31.70
-25.10
-25.10
-34.00
+95.10
+95.10
+95.10
+95.10
+75.20
+75.20
+102.10
 je 1000 l
 bei 15 °C
 
@@ -690,32 +893,31 @@ bei 15 °C
 1992
 
 Erdöle oder Öle aus bituminösen Mineralien, andere als rohe
-Öle; anderweit weder genannte noch inbegriffene
-Zubereitungen mit einem Gewichtsanteil an Erdölen oder
-Ölen aus bituminösen Mineralien von 70 % oder mehr, in
-denen diese Öle den wesentlichen Bestandteil bilden;
-Ölabfälle:
+Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus
+bituminösen Mineralien von 70 % oder mehr, in denen diese
+Öle den wesentlichen Bestandteil bilden; Ölabfälle:
 – Erdöle oder Öle aus bituminösen Mineralien (andere als
 rohe Öle) und anderweit weder genannte noch inbegriffene
 Zubereitungen mit einem Gewichtsanteil an Erdölen oder
-Ölen aus bituminösen Mineralien von 70 % oder mehr, in
-denen diese Öle den wesentlichen Bestandteil bilden,
+Ölen aus bituminösen Mineralien von 70 % oder mehr,
+in denen diese Öle den wesentlichen Bestandteil bilden,
 andere als Abfälle:
 – – Leichtöle und Zubereitungen:
-– – – zu anderen Zwecken:
+– – – zu andern Zwecken:
 – – – – Benzin und seine Fraktionen
-28.10
 – – – – White Spirit
-28.10
 – – – – andere
-28.10
 – – andere:
-– – – zu anderen Zwecken:
+– – – zu andern Zwecken:
 – – – – Petroleum
-30.20
 – – – – Heizöle zu Feuerungszwecken:
 – – – – – extraleicht
-31.80
+
+84.20
+84.20
+84.20
+90.70
+95.50
 je 1000 kg
 
 1999
@@ -723,18 +925,21 @@ je 1000 kg
 – – – – – mittel und schwer
 – – – – andere Destillate und Produkte:
 
-38.10
+114.20
 je 1000 l
 bei 15 °C
 
 – – – – Gasöl
-8
+18
+19
 
-31.80
+95.50
 
+Fassung gemäss Ziff. I der V des UVEK vom 19. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5945).
 SR 632.10 Anhang
 
-11
+13
 
 641.712
 
@@ -746,6 +951,10 @@ Warenbezeichnung
 
 Abgabesatz
 Fr.
+je 1000 kg
+
+9100
+9900
 
 – – – – andere
 – Ölabfälle:
@@ -753,15 +962,9 @@ Fr.
 (PCT) oder Polybromdiphenyle (PBB) enthaltend
 – – andere
 
-38.10
-
-je 1000 kg
-
-9100
-9900
-
-38.10
-38.10
+114.20
+114.20
+114.20
 je 1000 l
 bei 15 °C
 
@@ -785,11 +988,11 @@ Erdgas und andere gasförmige Kohlenwasserstoffe:
 – – andere:
 – – – andere
 
-13.80
-18.20
-21.10
-23.40
-23.40
+41.50
+54.60
+63.10
+70.30
+70.30
 je 1000 kg
 
 2190
@@ -809,18 +1012,18 @@ Erdölen oder Ölen aus bituminösen Mineralien:
 – – nicht calciniert
 – – calciniert
 
-30.70
-38.10
+92.10
+114.20
 
-39.50
-39.50
+118.40
+118.40
 je 1000 l
 bei 15 °C
 
 …
 
-12
+14
 
 Brennstoffe aus anderen fossilen Ausgangsstoffen
 
-28.10
+84.20
