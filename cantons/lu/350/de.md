@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2009-02-08"
-source: "https://www.lexfind.ch/tolv/54485/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/54487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ SRL-Nummer
 
 Titel
 
-Gesetz über die Kantonspolizei
+Gesetz über die Luzerner Polizei
 
 Abkürzung
 
@@ -35,15 +35,15 @@ K 1998 262 und G 1998 233
 
 Änderungen
 
-Tabelle (19KB)
+Tabelle (43KB)
 
 Rechtstext
 
 HTML
 
-PDF (140KB)
+PDF (142KB)
 
-Tabelle der Änderungen des Gesetzes über die Kantonspolizei vom 27. Januar 1998 (G 1998 233)
+Tabelle der Änderungen des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 (G 1998 233)
 Nr. der
 Änderung
 
@@ -64,11 +64,15 @@ ordnung, Änderung
 28. 4. 08
 Änderung
 28. 4. 08
+EG zum BG über 14. 9. 09
+die Ausländerinnen
+und Ausländer
 
 3.
 4.
 5.
 6.
+7.
 
 Datum
 
@@ -101,27 +105,29 @@ K 2006 2196
 K 2007 2468
 K 2008 1145
 K 2008 1182
+K 2009 2545
 
 G 2006 316
 G 2007 342
 G 2008 256
 G 2009 19
+G 2009 349
 
 § 4a
 § 23
 Ingress
 §§ 19, 25
+§§ 13, 16
 
 geändert
 geändert
 geändert
 geändert
-
-1
+geändert
 
 SRL Nr. 350
 Gesetz
-über die Kantonspolizei
+über die Luzerner Polizei
 vom 27. Januar 1998*
 
 Der Grosse Rat des Kantons Luzern,
@@ -135,7 +141,7 @@ Aufgaben
 
 1
 
-Die Kantonspolizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und
+Die Luzerner Polizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und
 Ordnung. Sie trägt durch Information und andere geeignete Massnahmen zur Prävention
 bei.
 2
@@ -147,7 +153,8 @@ wahr, die sich aus dem eidgenössischen und dem kantonalen Recht ergeben,
 c. sie erfüllt insbesondere die Aufgaben der Strafverfolgung nach den Vorschriften des
 Gesetzes über die Strafprozessordnung vom 3. Juni 19573,
 
-* K 1998 262 und G 1998 233
+* K 1998 262 und G 1998 233. Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1-5, 8-11, 15-17, 19-21, 23-28, 31 und 32
+die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 1
 GR 1997 876
 2
@@ -165,7 +172,7 @@ polizeiliche Mithilfe in Gesetzen und Verordnungen vorgesehen oder zu deren Voll
 e. sie leistet der Bevölkerung Hilfe in der Not.
 3
 
-Der Regierungsrat kann der Kantonspolizei durch Verordnung weitere Aufgaben zuweisen.
+Der Regierungsrat kann der Luzerner Polizei durch Verordnung weitere Aufgaben zuweisen.
 
 §2
 
@@ -173,7 +180,7 @@ Zusammenarbeit
 
 1
 
-Die Kantonspolizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern
+Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern
 Kantone, des Bundes und des Auslands zusammen.
 2
 
@@ -189,14 +196,13 @@ Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abz
 
 Information
 
-Die Kantonspolizei informiert die Öffentlichkeit unter Vorbehalt der Bestimmungen der
-Strafprozessordnung über ihre Tätigkeit, soweit keine schützenswerten übergeordneten
-Interessen entgegenstehen.
+Die Luzerner Polizei informiert die Öffentlichkeit unter Vorbehalt der Bestimmungen
+der Strafprozessordnung über ihre Tätigkeit, soweit keine schützenswerten übergeordneten Interessen entgegenstehen.
 
 §4
 
 Polizeiliche Daten
-Die Kantonspolizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur
+Die Luzerner Polizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur
 recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen.
 1
 
@@ -211,7 +217,7 @@ Abrufverfahren
 
 1
 
-Die Gemeinden können der Kantonspolizei mit öffentlich-rechtlichem Vertrag das
+Die Gemeinden können der Luzerner Polizei mit öffentlich-rechtlichem Vertrag das
 Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der
 Einwohnerkontrolle elektronisch abzurufen.
 
@@ -259,13 +265,13 @@ II. Polizeiliches Handeln
 §5
 
 Grundsatz
-Die Kantonspolizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und
+Die Luzerner Polizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und
 der Verhältnismässigkeit.
 1
 
 2
 
-Von mehreren geeigneten Massnahmen hat die Kantonspolizei diejenige zu treffen,
+Von mehreren geeigneten Massnahmen hat die Luzerner Polizei diejenige zu treffen,
 welche die einzelnen Personen und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigt.
 
 §6
@@ -306,7 +312,7 @@ c. es den betroffenen Personen zumutbar ist.
 
 Polizeiliche Befugnisse
 
-Die Kantonspolizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Massgabe
+Die Luzerner Polizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Massgabe
 der §§ 5–7.
 
 §9
@@ -315,15 +321,15 @@ Anhaltung und Identitätsfeststellung
 
 1
 
-Die Kantonspolizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur
+Die Luzerner Polizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur
 Durchsetzung der Rechtsordnung Personen zur Feststellung ihrer Personalien anhalten
 und abklären, ob nach ihnen oder nach Fahrzeugen oder andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Rechtsordnung verletzt haben.
 2
 Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben,
 mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
 3
-Die Kantonspolizei kann angehaltene Personen auf den Polizeiposten führen, wenn ihre
-Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist
+Die Luzerner Polizei kann angehaltene Personen auf den Polizeiposten führen, wenn
+ihre Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist
 oder wenn sie diese Personen verdächtigt, unrichtige Angaben zu machen.
 
 § 10
@@ -332,7 +338,7 @@ Befragung, Vorladung und Vorführung
 
 1
 
-Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen.
+Die Luzerner Polizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen.
 
 2
 
@@ -341,8 +347,7 @@ Sie kann Personen für Befragungen vorladen.
 3
 
 Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge und wurde
-sie schriftlich auf die Möglichkeit der Vorführung hingewiesen, kann die Kantonspolizei
-sie vorführen.
+sie schriftlich auf die Möglichkeit der Vorführung hingewiesen, kann die Luzerner Polizei sie vorführen.
 
 Nr. 350
 
@@ -353,7 +358,8 @@ Ausschreibung
 
 1
 
-Die Kantonspolizei schreibt eine Person, deren Aufenthaltsort nicht bekannt ist, zur polizeilichen Fahndung aus, wenn
+Die Luzerner Polizei schreibt eine Person, deren Aufenthaltsort nicht bekannt ist, zur
+polizeilichen Fahndung aus, wenn
 a. die Voraussetzungen für eine Vorführung oder den polizeilichen Gewahrsam gegeben sind,
 b. der dringende Verdacht auf eine begangene strafbare Handlung besteht,
 c. ihr Verhalten den dringenden Verdacht begründet, sie werde ein schweres Vergehen
@@ -388,17 +394,19 @@ vollziehenden Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentzi
 sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde,8
 c. an Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden,
 d. wenn Tatsachen die Annahme rechtfertigen, dass solche Massnahmen zur Aufklärung künftiger Straftaten notwendig sind,
-e. an Personen, die des Landes verwiesen wurden, sich in Auslieferungshaft befinden
-oder gegen die eine Einreisesperre besteht.
+e. an Personen, die weg- oder ausgewiesen wurden, sich in Auslieferungshaft befinden
+oder gegen die ein Einreiseverbot besteht9.
 2
 
 Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme von Finger- und
 Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen,
 fotografische Aufnahmen, Handschriftproben sowie DNA-Analysen.
-
 8
 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2006 277).
+9
+Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in
+Kraft seit dem 1. Januar 2010 (G 2009 349).
 
 6
 
@@ -429,7 +437,7 @@ Frauen, männliche Personen nur von Männern durchsucht werden.
 § 15
 
 Durchsuchung von Sachen
-Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
+Die Luzerner Polizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 a. sie von einer Person mitgeführt werden, die gemäss § 14 durchsucht werden darf,
 b. der Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
 festgehalten wird oder die in Gewahrsam zu nehmen ist, oder
@@ -445,34 +453,33 @@ die Sachherrschaft ausübt. Ist diese Person abwesend, soll eine Vertreterin ode
 § 16
 
 Polizeigewahrsam
-Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
+Die Luzerner Polizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 a. sie sich oder andere ernsthaft und unmittelbar gefährden,
 b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder
 zur Verhinderung der Fortsetzung einer erheblichen Straftat erforderlich ist,
-c. dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung erforderlich
-ist.
+c. dies zur Sicherstellung des Vollzuges einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist10.
 1
 
-2
-
-Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
-Kenntnis zu setzen, sobald sie ansprechbar ist.
+10
+Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in
+Kraft seit dem 1. Januar 2010 (G 2009 349).
 
 Nr. 350
 
 7
 
+2
+Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
+Kenntnis zu setzen, sobald sie ansprechbar ist.
 3
+
 Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam
 gehalten werden, höchstens jedoch 24 Stunden.
 
 § 17
 
 Zuführung Unmündiger und Entmündigter
-Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen
-oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen
-Pflegeplatz entwichen sind, den Erziehungsberechtigten oder der zuständigen Behörde
-zuzuführen.
+Die Luzerner Polizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, den Erziehungsberechtigten oder der zuständigen Behörde zuzuführen.
 
 § 18
 
@@ -491,10 +498,10 @@ c. sich töten oder verletzen werden.
 
 Bei Transporten ist die Fesselung immer erlaubt.
 
-§ 199
+§ 1911
 
 Wegweisung und Fernhaltung
-Die Kantonspolizei kann Personen von einem Ort wegweisen oder für längstens
+Die Luzerner Polizei kann Personen von einem Ort wegweisen oder für längstens
 24 Stunden fernhalten, wenn diese oder eine Ansammlung von Personen, der sie angehören,
 a. im begründeten Verdacht stehen, die öffentliche Sicherheit und Ordnung zu gefährden oder zu stören,
 b. Dritte erheblich belästigen oder unberechtigterweise an der bestimmungsgemässen
@@ -505,29 +512,27 @@ e. ernsthaft und unmittelbar gefährdet sind.
 1
 
 2
-
 Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, verfügt
-die Kantonspolizei schriftlich die Wegweisung oder Fernhaltung für höchstens einen
+die Luzerner Polizei schriftlich die Wegweisung oder Fernhaltung für höchstens einen
 Monat.
 3
 
-In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Kantonspolizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom
-21. Dezember 193710 verfügen.
+In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter
 
-9
+11
 
 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
-SR 311.0
-
-10
 
 8
 
 Nr. 350
 
+Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom
+21. Dezember 193712 verfügen.
 4
+
 Die Anfechtung von Entscheiden im Sinn der Absätze 2 und 3 richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom
-3. Juli 197211. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
+3. Juli 197213. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
 
 § 20
 
@@ -535,8 +540,10 @@ Ausübung unmittelbaren Zwangs
 
 1
 
-Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen Sachen und Personen anwenden und geeignete Hilfsmittel einsetzen.
+Die Luzerner Polizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen
+Sachen und Personen anwenden und geeignete Hilfsmittel einsetzen.
 2
+
 Der Ausübung unmittelbaren Zwangs hat eine deutliche Androhung des Zwangs vorauszugehen. Diese kann ausnahmsweise unterbleiben, wenn die Abwehr der Gefahr
 oder der Zweck der Massnahme dadurch vereitelt würde.
 
@@ -546,24 +553,26 @@ Gebrauch der Schusswaffe
 
 1
 
-Die Kantonspolizei setzt die Schusswaffe ein, wenn mit keiner anderen verfügbaren
+Die Luzerner Polizei setzt die Schusswaffe ein, wenn mit keiner anderen verfügbaren
 Zwangsmassnahme das polizeiliche Ziel erreicht werden kann.
 2
-
 Der Gebrauch der Schusswaffe richtet sich nach den Grundsätzen der §§ 5 und 6 und
 ist gerechtfertigt
 a. bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden Drohung
-gegen Dritte oder Angehörige der Kantonspolizei,
+gegen Dritte oder Angehörige der Luzerner Polizei,
 b. zur Anhaltung von Personen, die ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder dessen dringend verdächtigt werden und die der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen,
 c. wenn Informationen oder Feststellungen zur Gewissheit oder zum dringenden Verdacht Anlass geben, dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen,
 d. zur Befreiung von Geiseln,
 e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 3
+
 Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies
 die Umstände zulassen.
 
-11
+12
+13
 
+SR 311.0
 SRL Nr. 40
 
 Nr. 350
@@ -589,16 +598,16 @@ Gemeinden ohne eigene Gemeindepolizei
 
 1
 
-Die Gemeinden können die Kantonspolizei für gemeindepolizeiliche Belange wie die
+Die Gemeinden können die Luzerner Polizei für gemeindepolizeiliche Belange wie die
 Regelung des örtlichen und des ruhenden Verkehrs, die Verkehrs- und Sicherheitspolizei
 bei Veranstaltungen in der Gemeinde sowie die Ausführung von Aufträgen der Verwaltungsorgane der Gemeinde in Anspruch nehmen.
 2
 
-...12
+...14
 
 3
 
-...13
+...15
 
 IV. Organisation und dienstrechtliche Vorschriften
 § 24
@@ -607,10 +616,10 @@ Organisation
 
 1
 
-Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departementes unterstellt. Sie wird von der Polizeikommandantin oder dem Polizeikommandanten geführt.
+Die Luzerner Polizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departementes unterstellt. Sie wird von der Polizeikommandantin oder dem Polizeikommandanten geführt.
 2
 
-Der Regierungsrat regelt die Organisation der Kantonspolizei in der Verordnung.
+Der Regierungsrat regelt die Organisation der Luzerner Polizei in der Verordnung.
 
 § 25
 
@@ -618,18 +627,18 @@ Aus- und Weiterbildung
 
 1
 
-Die Kantonspolizei ist für die Aus- und Weiterbildung der Angehörigen des Polizeikorps verantwortlich.
+Die Luzerner Polizei ist für die Aus- und Weiterbildung der Angehörigen des Polizeikorps verantwortlich.
 2
 
-Die Grundausbildung erfolgt an der Interkantonalen Polizeischule Hitzkirch.14
+Die Grundausbildung erfolgt an der Interkantonalen Polizeischule Hitzkirch.16
 
-12
-Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 342).
-13
-Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 342).
 14
+Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 342).
+15
+Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 342).
+16
 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 
 10
@@ -639,7 +648,7 @@ Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 
 Nr. 350
 Wohnsitz
 
-Die Kommandantin oder der Kommandant kann Angehörige der Kantonspolizei aus
+Die Kommandantin oder der Kommandant kann Angehörige der Luzerner Polizei aus
 dienstlichen Gründen zur Wohnsitznahme an ihrem Dienstort verpflichten.
 
 § 27
@@ -648,12 +657,13 @@ Rechtsschutz
 
 1
 
-Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei
+Die Kommandantin oder der Kommandant kann Angehörigen der Luzerner Polizei
 einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, ein Strafverfahren eröffnet wird.
 2
 
-Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die
-Zuerkennung des Rechtsschutzes die Zustimmung des zuständigen Departementes erforderlich.
+Bei Straf- und Zivilklagen von Angehörigen der Luzerner Polizei gegen Dritte ist für
+die Zuerkennung des Rechtsschutzes die Zustimmung des zuständigen Departementes
+erforderlich.
 3
 Die Kosten können ganz oder teilweise zurückgefordert werden, wenn Korpsangehörige schuldig gesprochen werden.
 
@@ -661,7 +671,7 @@ V. Übertragung von Aufgaben an Private
 § 28
 1
 
-Der Regierungsrat kann auf Antrag der Kommandantin oder des Kommandanten Private mit der Erfüllung von Aufgaben der Kantonspolizei beauftragen, sofern sie die dafür
+Der Regierungsrat kann auf Antrag der Kommandantin oder des Kommandanten Private mit der Erfüllung von Aufgaben der Luzerner Polizei beauftragen, sofern sie die dafür
 notwendigen Voraussetzungen erfüllen.
 2
 
@@ -706,18 +716,17 @@ Private haben unter Vorbehalt von § 28 keine polizeilichen Befugnisse.
 
 2
 
-Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts gemäss den Bestimmungen der Strafprozessordnung zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
+Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts gemäss den Bestimmungen der Strafprozessordnung zur Zusammenarbeit mit der Luzerner Polizei verpflichtet.
 3
 
 Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den
 Auflagen zur Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei
-fahrlässiger Begehung, mit Busse bestraft.15
+fahrlässiger Begehung, mit Busse bestraft.17
 
 VII. Gebühren
 § 32
 1
-Die Kantonspolizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes
-vom 14. September 199316.
+Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 199318.
 2
 
 Insbesondere kann sie
@@ -725,10 +734,10 @@ a. für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnun
 b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in
 überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in
 Rechnung stellen.
-15
+17
 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2006 277).
-16
+18
 SRL Nr. 680
 
 12
@@ -751,7 +760,7 @@ ihre Tätigkeit einzuholen.
 
 Aufhebung eines Erlasses
 
-Das Gesetz über die Kantonspolizei vom 1. Dezember 196917 wird aufgehoben.
+Das Gesetz über die Kantonspolizei vom 1. Dezember 196919 wird aufgehoben.
 
 § 35
 
@@ -759,18 +768,18 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten.18
+Der Regierungsrat bestimmt das Inkrafttreten.20
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum.19
+Das Gesetz unterliegt dem fakultativen Referendum.21
 
 Luzern, 27. Januar 1998
 Im Namen des Grossen Rates
 Die Präsidentin: Rosie Bitterli Mucha
 Der Staatsschreiber: Viktor Baumeler
 
-17
+19
 
 G XVII 553 (SRL Nr. 350)
 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und
@@ -778,6 +787,6 @@ Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnah
 setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen
 dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des
 Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
-19
+21
 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
-18
+20
