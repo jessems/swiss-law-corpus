@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20090601-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 1. Juni 2009)
+vom 18. März 1994 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -625,10 +625,9 @@ richtung nach Absatz 3 überträgt.
 7 Die gemeinsame Einrichtung führt für jede ihrer Aufgaben eine getrennte Rech-
 
 nung. Sie geniesst Steuerfreiheit nach Artikel 80 ATSG45.46
-8 Auf
+8 Auf Beschwerden an das Bundesverwaltungsgericht gegen Verfügungen der ge-
 
-Beschwerden an das Bundesverwaltungsgericht gegen Verfügungen der
-gemeinsamen Einrichtung nach den Absätzen 2bis, 2ter und 2quinquies ist Artikel 85bis
+meinsamen Einrichtung nach den Absätzen 2bis, 2ter und 2quinquies ist Artikel 85bis
 Absätze 2 und 3 des Bundesgesetzes vom 20. Dezember 194647 über die Alters- und
 Hinterlassenenversicherung sinngemäss anwendbar.48
 
@@ -1164,8 +1163,7 @@ Laboratorien;
 
 g.
 
-Abgabestellen für Mittel und Gegenstände, die der Untersuchung oder
-Behandlung dienen;
+Abgabestellen für Mittel und Gegenstände, die der Untersuchung oder Behandlung dienen;
 
 h.
 
@@ -1706,14 +1704,12 @@ b.
 
 die Forschung und universitäre Lehre.
 
-4 Bei
+4 Bei Spitalaufenthalten richtet sich die Vergütung nach dem Spitaltarif nach Ab-
 
-Spitalaufenthalten richtet sich die Vergütung nach dem Spitaltarif nach
-Absatz 1, solange der Patient oder die Patientin nach medizinischer Indikation der
+satz 1, solange der Patient oder die Patientin nach medizinischer Indikation der
 Behandlung und Pflege oder der medizinischen Rehabilitation im Spital bedarf. Ist
 diese Voraussetzung nicht mehr erfüllt, so kommt für den Spitalaufenthalt der Tarif
 nach Artikel 50 zur Anwendung.
-
 5 Mit den Vergütungen nach den Absätzen 1 und 4 sind alle Ansprüche des Spitals
 
 für die Leistungen nach diesem Gesetz abgegolten.
@@ -1767,8 +1763,7 @@ Tarifverträge mit Pflegeheimen
 
 Beim Aufenthalt in einem Pflegeheim (Art. 39 Abs. 3) vergütet der Versicherer die
 gleichen Leistungen wie bei ambulanter Krankenpflege und bei Krankenpflege zu
-Hause. Er kann mit dem Pflegeheim pauschale Vergütungen vereinbaren. Die
-Absätze 7 und 8 von Artikel 49 sind sinngemäss anwendbar.
+Hause. Er kann mit dem Pflegeheim pauschale Vergütungen vereinbaren. Die Absätze 7 und 8 von Artikel 49 sind sinngemäss anwendbar.
 Art. 51
 
 Globalbudget für Spitäler und Pflegeheime
@@ -1840,8 +1835,7 @@ Beschwerde an das Bundesverwaltungsgericht
 
 1 Gegen Beschlüsse der Kantonsregierungen nach den Artikeln 39, 45, 46 Absatz 4,
 
-47, 48 Absätze 1–3, 51, 54, 55 und 55a kann beim Bundesverwaltungsgericht
-Beschwerde geführt werden.
+47, 48 Absätze 1–3, 51, 54, 55 und 55a kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 2 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsgerichtsgesetz vom
 
 17. Juni 2005112 und dem Bundesgesetz vom 20. Dezember 1968113 über das Verwaltungsverfahren (VwVG). Vorbehalten bleiben folgende Ausnahmen:
@@ -1934,28 +1928,48 @@ Krankenversicherung
 
 1 Der Bundesrat kann die Zulassung von selbstständig und unselbstständig tätigen
 
-Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung nach den Artikeln 36–38 für eine befristete Zeit von einem Bedürfnis
-abhängig machen. Er legt die entsprechenden Kriterien fest.
+Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung nach den Artikeln 36 und 37 sowie die Tätigkeit von Ärztinnen und Ärzten in Einrichtungen nach Artikel 36a und im ambulanten Bereich von Spitälern
+nach Artikel 39 für eine befristete Zeit von einem Bedürfnis abhängig machen. Er
+legt die entsprechenden Kriterien fest. Davon ausgenommen sind Personen mit
+folgendem Weiterbildungstitel:
+a.
+
+Allgemeinmedizin;
+
+b.
+
+Praktischer Arzt oder praktische Ärztin als einziger Weiterbildungstitel;
+
+c.
+
+Innere Medizin als einziger Weiterbildungstitel;
+
+d.
+
+Kinder- und Jugendmedizin.
+
 2 Die Kantone sowie die Verbände der Leistungserbringer und der Versicherer sind
 
 vorher anzuhören.
-3 Die Kantone bestimmen die Leistungserbringer nach Absatz 1.
-4 Eine
+3 Die Kantone bestimmen die Leistungserbringer sowie die Ärztinnen und Ärzte
 
-erteilte Zulassung verfällt, wenn nicht innert bestimmter Frist von ihr
-Gebrauch gemacht wird. Der Bundesrat legt die Bedingungen fest.
-
+nach Absatz 1. Sie können die Zulassung an Bedingungen knüpfen.
 114
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793).
-Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Bedarfsabhängige Zulassung), in Kraft
-vom 14. Juni 2008 bis 31. Dez. 2009 (AS 2008 2917 2918; BBl 2004 4293).
+Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft vom 1. Jan. 2010 bis
+31. Dez. 2011 (AS 2009 5265; BBl 2009 3413 3423).
 
 29
 
 832.10
 
 Krankenversicherung
+
+4 Eine
+
+erteilte Zulassung verfällt, wenn nicht innert bestimmter Frist von ihr
+Gebrauch gemacht wird. Der Bundesrat legt die Bedingungen fest.
 
 6. Abschnitt:
 Kontrolle der Wirtschaftlichkeit und der Qualität der Leistungen
@@ -2014,17 +2028,16 @@ seinen Sitz hat.
 3 Eine kantonale Ärztegesellschaft kann einen Vertrauensarzt oder eine Vertrauens-
 
 ärztin aus wichtigen Gründen ablehnen; in diesem Fall entscheidet das Schiedsgericht nach Artikel 89.
-4 Vertrauensärzte und Vertrauensärztinnen beraten die Versicherer in medizinischen
-
-Fachfragen sowie in Fragen der Vergütung und der Tarifanwendung. Sie überprüfen
-insbesondere die Voraussetzungen der Leistungspflicht des Versicherers.
-
 30
 
 832.10
 
 Bundesgesetz
 
+4 Vertrauensärzte und Vertrauensärztinnen beraten die Versicherer in medizinischen
+
+Fachfragen sowie in Fragen der Vergütung und der Tarifanwendung. Sie überprüfen
+insbesondere die Voraussetzungen der Leistungspflicht des Versicherers.
 5 Sie sind in ihrem Urteil unabhängig. Weder Versicherer noch Leistungserbringer
 
 noch deren Verbände können ihnen Weisungen erteilen.
@@ -2032,10 +2045,10 @@ noch deren Verbände können ihnen Weisungen erteilen.
 
 zur Erfüllung ihrer Aufgaben nach Absatz 4 notwendigen Angaben liefern. Ist es
 nicht möglich, diese Angaben anders zu erlangen, so können Vertrauensärzte und
-Vertrauensärztinnen Versicherte auch persönlich untersuchen; sie müssen den
-behandelnden Arzt oder die behandelnde Ärztin vorher benachrichtigen und nach
-der Untersuchung über das Ergebnis informieren. Können sie sich mit ihrem Versicherer nicht einigen, so entscheidet in Abweichung von Artikel 58 Absatz 1
-ATSG115 das Schiedsgericht nach Artikel 89.116
+Vertrauensärztinnen Versicherte auch persönlich untersuchen; sie müssen den behandelnden Arzt oder die behandelnde Ärztin vorher benachrichtigen und nach der
+Untersuchung über das Ergebnis informieren. Können sie sich mit ihrem Versicherer
+nicht einigen, so entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG115 das
+Schiedsgericht nach Artikel 89.116
 7 Die Vertrauensärzte und Vertrauensärztinnen geben den zuständigen Stellen der
 
 Versicherer nur diejenigen Angaben weiter, die notwendig sind, um über die Leistungspflicht zu entscheiden, die Vergütung festzusetzen oder eine Verfügung zu
@@ -2241,8 +2254,7 @@ Inkasso zu gestalten sind.125
 
 Prämientarife der obligatorischen Krankenpflegeversicherung bedürfen der
 Genehmigung durch den Bundesrat. Vor der Genehmigung können die Kantone zu
-den für ihre Bevölkerung vorgesehenen Prämientarifen Stellung nehmen; das
-Genehmigungsverfahren darf dadurch nicht verzögert werden.126 127
+den für ihre Bevölkerung vorgesehenen Prämientarifen Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden.126 127
 
 Art. 61a128
 
@@ -2309,8 +2321,7 @@ Entschädigungen an Dritte
 1 Übernimmt ein Arbeitgeberverband, ein Arbeitnehmerverband oder eine Fürsorge-
 
 behörde Aufgaben zur Durchführung der Krankenversicherung, so hat ihnen der
-Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in
-Abweichung von Artikel 28 Absatz 1 ATSG130 auch, wenn ein Arbeitgeber solche
+Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in Abweichung von Artikel 28 Absatz 1 ATSG130 auch, wenn ein Arbeitgeber solche
 Aufgaben übernimmt.131
 2 Der Bundesrat legt Höchstgrenzen für die Entschädigungen fest.
 
@@ -2388,14 +2399,18 @@ Grund öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.133
 Nichtbezahlung von Prämien und Kostenbeteiligungen
 Art. 64a
 1 Bezahlt die versicherte Person fällige Prämien oder Kostenbeteiligungen nicht, so
+
 hat der Versicherer sie schriftlich zu mahnen, ihr eine Nachfrist von dreissig Tagen
 einzuräumen und sie auf die Folgen des Zahlungsverzuges (Abs. 2) hinzuweisen.
-2 Bezahlt die versicherte Person trotz Mahnung nicht und wurde im Betreibungsverfahren ein Fortsetzungsbegehren bereits gestellt, so schiebt der Versicherer die
+2 Bezahlt die versicherte Person trotz Mahnung nicht und wurde im Betreibungs-
+
+verfahren ein Fortsetzungsbegehren bereits gestellt, so schiebt der Versicherer die
 Übernahme der Kosten für die Leistungen auf, bis die ausstehenden Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten vollständig bezahlt sind.
 Gleichzeitig benachrichtigt der Versicherer die für die Einhaltung der Versicherungspflicht zuständige kantonale Stelle über den Leistungsaufschub. Vorbehalten
 bleiben kantonale Vorschriften über eine Meldung an andere Stellen.
-3 Sind die ausstehenden Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten vollständig bezahlt, so hat der Versicherer die Kosten für die Leistungen während der Zeit des Aufschubes zu übernehmen.
+3 Sind die ausstehenden Prämien, Kostenbeteiligungen, Verzugszinse und Betrei-
 
+bungskosten vollständig bezahlt, so hat der Versicherer die Kosten für die Leistungen während der Zeit des Aufschubes zu übernehmen.
 132
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
@@ -2418,7 +2433,9 @@ säumige Versicherte die ausstehenden Prämien, Kostenbeteiligungen,
 Verzugszinse und Betreibungskosten nicht vollständig bezahlt haben, können sie in
 Abweichung von Artikel 7 den Versicherer nicht wechseln. Artikel 7 Absätze 3 und
 4 bleibt vorbehalten.
+
 5 Der Bundesrat regelt die Einzelheiten des Prämieninkassos, des Mahnverfahrens
+
 und der Folgen des Zahlungsverzugs.
 
 4. Abschnitt:
@@ -2444,7 +2461,9 @@ mienverbilligung.
 5 Die Versicherer sind verpflichtet, bei der Prämienverbilligung über die Bestim-
 
 mungen von Artikel 82 Absatz 3138 hinaus mitzuwirken, sofern sie dafür vom Kanton angemessen entschädigt werden.
-6 Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpolitischen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.139
+6 Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpoliti-
+
+schen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.139
 135
 
 136
@@ -2492,8 +2511,7 @@ Aufenthaltern und Aufenthalterinnen und von Niedergelassenen;
 
 c.
 
-den Bezügern und Bezügerinnen einer Leistung der schweizerischen
-Arbeitslosenversicherung sowie deren Familienangehörigen.
+den Bezügern und Bezügerinnen einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörigen.
 
 Art. 66141
 
@@ -2655,8 +2673,7 @@ der ursprünglichen Frist weiterführen.
 ihr Recht auf Freizügigkeit aufgeklärt wird. Unterlässt er dies, so bleibt der Versicherungsschutz bei ihm bestehen. Die versicherte Person hat ihr Recht auf Freizügigkeit innert drei Monaten nach Erhalt der Mitteilung geltend zu machen.
 4 Der neue Versicherer muss auf Verlangen der versicherten Person das Taggeld im
 bisherigen Umfang weiterversichern. Er kann dabei die beim bisherigen Versicherer
-bezogenen Taggelder auf die Dauer der Bezugsberechtigung nach Artikel 72
-anrechnen.
+bezogenen Taggelder auf die Dauer der Bezugsberechtigung nach Artikel 72 anrechnen.
 
 Art. 71
 
@@ -2961,8 +2978,7 @@ sowie die Verbilligungen zu berechnen und zu gewähren;
 
 e.
 
-ein Rückgriffsrecht gegenüber einem haftpflichtigen Dritten geltend zu
-machen;
+ein Rückgriffsrecht gegenüber einem haftpflichtigen Dritten geltend zu machen;
 
 f.
 
@@ -2980,8 +2996,7 @@ Datenbekanntgabe
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit
 
 der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses
-Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG175 bekannt
-geben:176
+Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG175 bekannt geben:176
 
 170
 171
@@ -3034,8 +3049,7 @@ e.
 
 Stellen, die mit der Führung von Statistiken zur Durchführung dieses Gesetzes betraut sind, wenn die Daten für die Erfüllung dieser Aufgabe erforderlich sind und die Anonymität der Versicherten gewahrt bleibt;
 
-f.180 den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22a handelt und diese für die Planung der Spitäler und Pflegeheime
-sowie für die Beurteilung der Tarife erforderlich sind;
+f.180 den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22a handelt und diese für die Planung der Spitäler und Pflegeheime sowie für die Beurteilung der Tarife erforderlich sind;
 g.
 
 den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
@@ -3247,8 +3261,7 @@ Versicherungspflicht ganz oder teilweise entzieht;
 b.
 
 durch unwahre oder unvollständige Angaben oder in anderer Weise für sich
-oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen,
-erwirkt;
+oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt;
 
 c.
 
@@ -3389,9 +3402,7 @@ neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
 Nr. 1408/71 und Nr. 574/72221 in ihrer angepassten Fassung;
 b.222 das Übereinkommen vom 4. Januar 1960223 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
-Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
-angepassten Fassung.
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
 214
 
@@ -3513,9 +3524,7 @@ vor Inkrafttreten dieses Gesetzes schriftlich mitzuteilen.
 2 Sind diese Krankenkassen bei Inkrafttreten dieses Gesetzes nicht im Besitze einer
 
 Bewilligung zum Betrieb von Versicherungen im Sinne des VAG227, so haben sie
-sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband
-beschränkte Durchführung einer Krankengeldversicherung. Das Bundesamt entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser
-Krankenkassen nach Absatz 3 zu verwenden ist.228
+sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das Bundesamt entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.228
 3 Wird das Vermögen einer aufgelösten Krankenkasse nicht durch Fusion auf einen
 
 anderen Versicherer im Sinne von Artikel 11 dieses Gesetzes übertragen, so fällt ein
@@ -3587,11 +3596,9 @@ Art. 103
 
 Versicherungsleistungen
 
-1 Versicherungsleistungen
+1 Versicherungsleistungen für Behandlungen, die vor dem Inkrafttreten dieses Ge-
 
-für Behandlungen, die vor dem Inkrafttreten dieses
-Gesetzes vorgenommen worden sind, werden nach bisherigem Recht gewährt.
-
+setzes vorgenommen worden sind, werden nach bisherigem Recht gewährt.
 2 Beim Inkrafttreten laufende Krankengelder aus bestehenden Krankengeldversiche-
 
 rungen bei anerkannten Krankenkassen sind noch für längstens zwei Jahre nach den
@@ -3804,24 +3811,31 @@ Investitionen in die Tarifberechnung einbezogen werden.
 
 rungszeitpunkt nach Absatz 1 den Anforderungen nach Artikel 39 entsprechen.
 Dabei müssen sie auf Betriebsvergleiche zu Qualität und Wirtschaftlichkeit abgestützt sein.
-4 Kantone
+4 Kantone und Versicherer beteiligen sich bis zum Einführungszeitpunkt nach Ab-
 
-und Versicherer beteiligen sich bis zum Einführungszeitpunkt nach
-Absatz 1 entsprechend der vor der Gesetzesänderung geltenden Finanzierungsregelung an den Kosten der stationären Behandlungen. Während der Frist zur Anpassung
-der Spitallisten gemäss Absatz 3 haben die Kantone ihren Kostenanteil in allen
-Spitälern, die auf den aktuell gültigen Spitallisten aufgeführt sind, zu übernehmen.
-
+satz 1 entsprechend der vor der Gesetzesänderung geltenden Finanzierungsregelung
+an den Kosten der stationären Behandlungen. Während der Frist zur Anpassung der
+Spitallisten gemäss Absatz 3 haben die Kantone ihren Kostenanteil in allen Spitälern, die auf den aktuell gültigen Spitallisten aufgeführt sind, zu übernehmen.
 5 Die Kantone setzen ihren Finanzierungsanteil nach Artikel 49a Absatz 2 spätestens
 per 1. Januar 2012 fest. Kantone, deren Durchschnittsprämie für Erwachsene im
 Einführungszeitpunkt nach Absatz 1 die schweizerische Durchschnittsprämie für
 Erwachsene unterschreitet, können ihren Vergütungsanteil zwischen 45 und 55 Prozent festlegen. Bis zum 1. Januar 2017 darf die jährliche Anpassung des Finanzierungsanteils ab erstmaliger Festsetzung höchstens 2 Prozentpunkte betragen.
 6 Die Umsetzung der Regelung nach Artikel 41 Absatz 1bis erfolgt ebenfalls im Einführungszeitpunkt nach Absatz 1.
 
+Übergangsbestimmung zur Änderung vom 12. Juni 2009244
+1 Die vor dem 1. Januar 2010 bestehenden Zulassungen bleiben bestehen.
+2 Die Tätigkeit von Ärztinnen und Ärzten, die bis am 1. Januar 2010 in einer Ein-
+
+richtung nach Artikel 36a oder im ambulanten Bereich eines Spitals nach Artikel 39
+tätig waren und weiterhin in einer solchen Einrichtung oder in einem solchen Bereich tätig bleiben, wird nicht von einem Bedürfnis abhängig gemacht.
+
 243
+244
 
 58
 
 AS 2008 2049; BBl 2004 5551
+AS 2009 5265; BBl 2009 3413 3423
 
 Bundesgesetz
 
@@ -3829,9 +3843,9 @@ Bundesgesetz
 Anhang
 
 Aufhebung und Änderung von Bundesgesetzen
-1. Das Bundesgesetz vom 13. Juni 1911244 über die
+1. Das Bundesgesetz vom 13. Juni 1911245 über die
 Krankenversicherung wird aufgehoben.
-2. Das Versicherungsaufsichtsgesetz vom 23. Juni 1978245
+2. Das Versicherungsaufsichtsgesetz vom 23. Juni 1978246
 wird wie folgt geändert:
 Art. 4 Abs. 1 Bst. f und g
 …
@@ -3840,23 +3854,23 @@ Aufgehoben
 Art. 47 Abs. 2–4
 …
 
-3. Das Versicherungsvertragsgesetz vom 2. April 1908246
+3. Das Versicherungsvertragsgesetz vom 2. April 1908247
 wird wie folgt geändert:
 Art. 100 Abs. 2
 …
 Art. 101 Abs. 1 Ziff. 2
 …
 
-244
+245
 
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
-245 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
+246 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
 AS 2005 5269 Anhang Ziff. I 3]
-246 SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+247 SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 59
 
@@ -3864,12 +3878,12 @@ AS 2005 5269 Anhang Ziff. I 3]
 
 Krankenversicherung
 
-4. Das Unfallversicherungsgesetz vom 20. März 1981247
+4. Das Unfallversicherungsgesetz vom 20. März 1981248
 wird wie folgt geändert:
 Art. 68 Abs. 1 Bst. c
 …
 
-5. Das Bundesgesetz vom 19. März 1965248 über Ergänzungsleistungen
+5. Das Bundesgesetz vom 19. März 1965249 über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung
 wird wie folgt geändert:
 Art. 3 Abs. 4 Bst. d und 4bis
@@ -3877,19 +3891,19 @@ Art. 3 Abs. 4 Bst. d und 4bis
 Übergangsbestimmung
 …
 
-6. Das Bundesgesetz vom 24. Juni 1977249 über die Zuständigkeit für
+6. Das Bundesgesetz vom 24. Juni 1977250 über die Zuständigkeit für
 die Unterstützung Bedürftiger (ZUG) wird wie folgt geändert:
 Art. 3 Abs. 2 Bst. b
 …
 
-247
 248
+249
 
 SR 832.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701
 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8.
 AS 2007 6055 Art. 35]
-249 SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+250 SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 60
