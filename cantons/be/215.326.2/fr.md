@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/120888/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -18,22 +18,13 @@ Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
 I. Dispositions générales et communes
-Article premier
+Art. 1 [Teneur du 17. 11. 2009]
 Principe
-Un impôt est dû au canton pour toute acquisition d'immeuble ou constitution d'un gage immobilier
-conformément aux dispositions qui suivent.
-Art. 2
+Un impôt est dû au canton pour toute acquisition d'immeuble conformément aux dispositions qui suivent.
+Art. 2 [Teneur du 17. 11. 2009]
 Assujettissement
-Un impôt est dû
-a
-
-en cas de mutation, par l'acquéreur ou l'acquéreuse et, dans les cas prévus à l'article 5, 2e
-alinéa, lettres c et d, par le cédant ou la cédante [Teneur du 9. 4. 2009] des droits;
-
-b
-
-en cas de gage immobilier, par le constituant ou la constituante du gage.
-
+Un impôt est dû en cas de mutation, par l'acquéreur ou l'acquéreuse et, dans les cas prévus à l'article 5,
+alinéa 2, lettres c et d, par le cédant ou la cédante des droits.
 Art. 3
 Prescription
 L'impôt se prescrit par dix ans dès l'assujettissement.
@@ -149,15 +140,16 @@ Propriété commune
 Art. 11
 Taux d'imposition
 1 L'impôt sur les mutations s'élève à 1,8 pour cent. [Teneur du 26. 1. 1999]
+
 2 ... [Abrogé le 9. 4. 2009]
 3 Il n’est pas perçu d’impôt inférieur à 100 francs. [Teneur du 9. 4. 2009]
 
 Art. 12 [Teneur du 9. 4. 2009]
-Exemptions
+Exonération [Teneur du 9. 4. 2009]
 Aucun impôt n'est à acquitter
 a
 
-en cas d’acquisition par la Confédération, par le canton ou par une collectivité de droit public
+en cas d'acquisition par la Confédération, par le canton ou par une collectivité de droit public
 dotée de la personnalité juridique conformément à la loi du 16 mars 1998 sur les communes
 (LCo) [RSB 170.11];
 
@@ -167,14 +159,14 @@ lorsque le droit fédéral ou une loi cantonale exclut la perception;
 
 c
 
-lorsqu’une propriété commune est transformée en copropriété ou vice versa, sans que ni les
+lorsqu'une propriété commune est transformée en copropriété ou vice versa, sans que ni les
 personnes ni leurs parts respectives ne changent;
 
 d
 
-en cas d’acquisition par le conjoint, la conjointe, le partenaire enregistré, la partenaire
+en cas d'acquisition par le conjoint, la conjointe, le partenaire enregistré, la partenaire
 enregistrée, les descendants, les enfants du conjoint ou de la conjointe et les enfants placés,
-pour autant que le placement ait duré au moins deux ans, la relation entre l’héritier ou l’héritière
+pour autant que le placement ait duré au moins deux ans, la relation entre l'héritier ou l'héritière
 et le défunt ou la défunte étant déterminante en cas de partage successoral;
 
 e
@@ -184,25 +176,25 @@ en cas de succession, de liquidation du régime matrimonial ou de donation;
 f
 
 en cas de donation mixte à un parent au sens des articles 457 ss CCS ou en cas de cession à
-titre d’avancement d’hoirie, lorsque la prestation du ou de la cessionnaire consiste exclusivement
-en la reprise d’une charge constituée de créances hypothécaires en faveur de tiers, en la
-constitution d’un entretien viager en faveur du cédant ou de la cédante ou en l’engagement de
+titre d'avancement d'hoirie, lorsque la prestation du ou de la cessionnaire consiste exclusivement
+en la reprise d'une charge constituée de créances hypothécaires en faveur de tiers, en la
+constitution d'un entretien viager en faveur du cédant ou de la cédante ou en l'engagement de
 verser des compensations aux cohéritiers et cohéritières;
 
 g
 
-lors d’une mutation au profit d’une personne morale qui poursuit des buts de service public ou de
-pure utilité publique, pour autant que l’immeuble en question serve exclusivement et
+lors d'une mutation au profit d'une personne morale qui poursuit des buts de service public ou de
+pure utilité publique, pour autant que l'immeuble en question serve exclusivement et
 irrévocablement ces buts;
 
 h
 
-lorsque le canton contribue financièrement à l’acquisition d’un immeuble ou à la tâche à laquelle
+lorsque le canton contribue financièrement à l'acquisition d'un immeuble ou à la tâche à laquelle
 celui-ci est destiné;
 
 i
 
-lors de modifications apportées au registre foncier à la suite du remaniement parcellaire d’un
+lors de modifications apportées au registre foncier à la suite du remaniement parcellaire d'un
 terrain à bâtir.
 
 III. ... [Abrogé le 9. 4. 2009]
@@ -219,10 +211,11 @@ jointes à la réquisition d'inscription. Le bureau du registre foncier peut exi
 Les différences par rapport à la déclaration de la personne imposable doivent être motivées.
 Art. 18
 Taxation sans réquisition d'inscription
-1 Dans les cas où aucune inscription au registre foncier n'est nécessaire, la personne assujettie
+1 Dans les cas où aucune inscription au registre foncier n’est nécessaire, la personne assujettie
 
-annoncera dans les 30 jours le cas d'assujettissement au bureau du registre foncier du district dans lequel
-est sise la partie des immeubles ayant le plus de valeur et produira les pièces justificatives nécessaires.
+annoncera dans les 30 jours le cas d’assujettissement au bureau du registre foncier de la région dans
+laquelle est sise la partie des immeubles ayant le plus de valeur et produira les pièces justificatives
+nécessaires. [Teneur du 28. 3. 2006]
 2 Le ou la notaire instrumentant et l'office du registre du commerce informeront les parties de leur
 
 obligation de payer les impôts et d'annoncer le cas d'assujettissement.
@@ -277,10 +270,10 @@ implique une rigueur manifeste pour la personne concernée ou compromet son exis
 
 remise.
 Art. 24 [Teneur du 10. 4. 2008]
-
 2. Accordé par le Conseil-exécutif
 Le Conseil-exécutif peut, sur requête, accorder la remise totale ou partielle de l’impôt lorsque des intérêts
 importants de l’économie bernoise, en particulier de la promotion économique, le justifient. Il statue en
+
 qualité de dernière instance cantonale.
 Art. 24a [Introduit le 9. 4. 2009]
 3. Accordé par la Direction de l’économie publique
@@ -333,9 +326,9 @@ Art. 29
 Exécution
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
 Art. 30
-
 Dispositions transitoires
 Les anciennes dispositions restent applicables aux cas d'assujettissement qui se sont réalisés avant
+
 l'entrée en vigueur de la présente loi. La procédure est régie dans tous les cas par les nouvelles
 dispositions.
 Art. 31
@@ -378,11 +371,17 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
-29.10.2008 O
 
+29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 9.4.2009 L
 ROB 09–99; en vigueur dès le 1. 10. 2009
+17.11.2009 L
+ROB 09–145; en vigueur dès le 1. 1. 2010
