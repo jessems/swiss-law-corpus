@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/61120/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ HTML
 
 PDF (178KB)
 
-Anhang (47KB)
+Anhang (46KB)
 
 Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1998 (G 1998 553)
 Nr. der
@@ -163,8 +163,6 @@ Anhang
 Anhang
 § 19
 § 19a
-
-1
 
 geändert
 geändert
@@ -459,11 +457,11 @@ Publikumsveranstaltungen mit Schall und Laser
 Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 199611.
 2
 
-Es kann für Lärmmessungen und andere Kontrollen die Kantonspolizei beiziehen.
+Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei12 beiziehen.
 
-§ 1912
+§ 1913
 
-Mehrjahrespläne für den Lärmschutz an Strassen13
+Mehrjahrespläne für den Lärmschutz an Strassen14
 
 1
 
@@ -473,7 +471,7 @@ des Regierungsrates.
 Über die Aufnahme von sanierungsbedürftigen Gemeindestrassen oder Abschnitten
 davon in die Mehrjahrespläne entscheidet der Regierungsrat.
 
-§ 19a14
+§ 19a15
 
 Lärmsanierung der Eisenbahnen
 Die Dienststelle Verkehr und Infrastruktur vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
@@ -500,40 +498,43 @@ Es legt dem Regierungsrat die Abfallplanung zum Beschluss vor.
 11
 
 SR 814.49
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+13
 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 411).
+14
 Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Dezember 2009
 (G 2009 380).
-14
+15
 Eingefügt durch Änderung vom 17. November 2009, in Kraft seit dem 1. Dezember 2009
 (G 2009 380).
 12
-13
 
 Nr. 701
 
-§ 2115
+§ 2116
 
 7
 Getränkeverpackungen
 
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz16 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
-200017.
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz17 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
+200018.
 
 § 22
 
 Elektrische und elektronische Geräte
 
 Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer
-und elektronischer Geräte vom 14. Januar 199818.
+und elektronischer Geräte vom 14. Januar 199819.
 
-§ 2319
+§ 2320
 
 Projektbewilligungsverfahren für Deponien und Abfallanlagen
 
 1
 
 Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom
-7. März 198920 zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren
+7. März 198921 zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren
 für Deponien und Abfallanlagen sinngemäss Anwendung.
 2
 
@@ -547,7 +548,7 @@ ist.
 § 24
 
 Deponienachsorge
-Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 198321 der Abschluss, die Nachsorge und die Sanierung der Deponie.
+Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 198322 der Abschluss, die Nachsorge und die Sanierung der Deponie.
 
 2. Sonderabfälle
 § 25
@@ -555,23 +556,23 @@ Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umwel
 
 Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über den Verkehr mit
 Sonderabfällen.
-15
+16
 
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008
 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
-17
-SR 814.621
 18
-SR 814.016
+SR 814.621
 19
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+SR 814.620
 20
-SRL Nr. 735
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 21
+SRL Nr. 735
+22
 SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-16
+17
 
 8
 
@@ -595,7 +596,7 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile davon dürfen im Freien nur auf bewilligten Sammelplätzen gelagert werden.
 2
 Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle
-(TVA) vom 10. Dezember 199022 sinngemäss anzuwenden.
+(TVA) vom 10. Dezember 199023 sinngemäss anzuwenden.
 
 § 27
 
@@ -622,9 +623,9 @@ Metallhaltige Abfallsperrgüter
 Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in
 Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden
 gelagert werden.
-22
+23
 
-SR 814.015
+SR 814.600
 
 Nr. 701
 
@@ -665,7 +666,7 @@ Die Dienststelle Umwelt und Energie verlangt ein Sanierungsprojekt.
 
 2
 
-Sie entscheidet über das Sanierungsprojekt und ordnet die Sanierung an.23
+Sie entscheidet über das Sanierungsprojekt und ordnet die Sanierung an.24
 
 § 32
 1
@@ -690,7 +691,7 @@ betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG gele
 werden können. Diese betragen maximal 20 Prozent der anrechenbaren
 Sanierungskosten.
 
-23
+24
 
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -708,7 +709,7 @@ Bodenbelastungen, Nutzungseinschränkungen und Bodensanierungen
 Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des
 Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 2
-Das Bau-, Umwelt- und Wirtschaftsdepartement24 entscheidet über weiter gehende
+Das Bau-, Umwelt- und Wirtschaftsdepartement25 entscheidet über weiter gehende
 Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 
 § 34
@@ -735,18 +736,18 @@ Zuständigkeit der Kantonsapothekerin oder des Kantonsapothekers
 1
 
 Die Kantonsapothekerin oder der Kantonsapotheker vollziehen die Bestimmungen
-nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 198625. Sie führen den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
+nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 198626. Sie führen den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
 2
 
 Sie oder er erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
 3
 Sie oder er erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
 
-24
+25
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch
 «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
-25
+26
 SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 701
@@ -798,9 +799,9 @@ führt den Kataster für umweltgefährdende Stoffe (Risikokataster).
 2
 
 In der Arbeitsgruppe sind die Gebäudeversicherung, die Kantonsapothekerin oder der
-Kantonsapotheker, die Dienststelle Wirtschaft und Arbeit26 sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
+Kantonsapotheker, die Dienststelle Wirtschaft und Arbeit27 sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
 
-26
+27
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle
@@ -813,7 +814,7 @@ Wirtschaft und Arbeit» ersetzt.
 Nr. 701
 Meldestelle
 
-Die Einsatzzentrale der Kantonspolizei ist die Meldestelle gemäss Bundesrecht.
+Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
 
 § 40
 
@@ -827,13 +828,13 @@ Alarmierung und Information der Bevölkerung
 Die Alarmierung und die Information der Bevölkerung werden in einer Weisung des
 Bau-, Umwelt- und Wirtschaftsdepartementes geregelt.
 
-§ 41a27
+§ 41a28
 
 Gefahrengutbeauftragtenverordnung
 Die Kantonsapothekerin oder der Kantonsapotheker vollzieht im Bereich der Strasse die
 Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf
 Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni
-200128.
+200129.
 
 2. Öl-, Chemie- und Strahlenwehr
 § 42
@@ -854,18 +855,18 @@ Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
 4
 
-Das Justiz- und Sicherheitsdepartement29 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen.30
+Das Justiz- und Sicherheitsdepartement30 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen.31
 
-27
+28
 
 Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
 SR 741.622
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-30
+31
 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
-28
 29
+30
 
 Nr. 701
 
@@ -879,7 +880,7 @@ Kantonsexpertinnen und -experten
 Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Öl-, die Chemieund die Strahlenwehr. Sie sind dem kantonalen Feuerwehrinspektorat unterstellt.
 2
 
-Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss.31
+Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss.32
 3
 
 Der Regierungsrat legt die Entschädigung im Einzelfall fest.
@@ -893,7 +894,7 @@ Aufgaben des Feuerwehrinspektorats
 Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung.
 2
 
-Es kann Fachberaterinnen oder -berater ernennen, deren Aufgaben und Entschädigungen vom Justiz- und Sicherheitsdepartement festgelegt werden.32
+Es kann Fachberaterinnen oder -berater ernennen, deren Aufgaben und Entschädigungen vom Justiz- und Sicherheitsdepartement festgelegt werden.33
 
 § 45
 
@@ -904,8 +905,7 @@ für Bagatellfälle.
 
 2
 
-Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Kantonspolizei
-auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
+Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Luzerner Polizei auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
 
 § 46
 
@@ -928,10 +928,10 @@ Zuständige Behörde; massgebliches Verfahren
 
 Die Prüfung der Umweltverträglichkeit nach Artikel 10a des Umweltschutzgesetzes
 wird von der Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über
-das Projekt entscheidet.33
+das Projekt entscheidet.34
 
-31
 32
+33
 
 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
@@ -953,21 +953,21 @@ Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss d
 2
 
 Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem
-Monat Stellung.34
+Monat Stellung.35
 3
 
 Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des
 Bundes, der betroffenen kantonalen Dienststellen und der betroffenen Gemeinde in der
-Regel innert einem Monat.35
+Regel innert einem Monat.36
 
 X. Bearbeitungszeit
-§ 4936
+§ 4937
 1
 
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30 Arbeitstagen mit Entscheid zu erledigen.
 2
 
-Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung37
+Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung38
 genannten Fristen.
 3
 Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Gesuchs benötigten Arbeitstage und solche während
@@ -975,19 +975,19 @@ Sistierungen nicht mitzurechnen.
 4
 Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
 
-33
+34
 
 Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008
 (G 2008 411).
-34
+35
 Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008
 (G 2008 411).
-35
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 36
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+37
 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar
 2002 (G 2001 385).
-37
+38
 SRL Nr. 736
 
 Nr. 701
@@ -1002,7 +1002,7 @@ XI. Übergangs- und Schlussbestimmungen
 1
 
 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September
-198938 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
+198939 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
 von Ausrüstungen für die Ölwehr weiterverwendet.
 2
 
@@ -1012,21 +1012,21 @@ Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbl
 
 Aufhebung eines Erlasses
 
-Die Umweltschutzverordnung vom 29. September 198939 wird aufgehoben.
+Die Umweltschutzverordnung vom 29. September 198940 wird aufgehoben.
 
 § 52
 
 Inkrafttreten
-Die Verordnung tritt am 1. Januar 1999 in Kraft40. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1999 in Kraft41. Sie ist zu veröffentlichen.
 
 Luzern, 15. Dezember 1998
 Im Namen des Regierungsrates
 Der Schultheiss: Paul Huber
 Der Staatsschreiber: Viktor Baumeler
 
-38
 39
 40
+41
 
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
@@ -1279,18 +1279,13 @@ SRL Nr. 702
 Sport, Tourismus und Freizeit
 
 Nr.
-60.2
-60.3
-60.4
-60.5
-60.6
-
-60.7
-60.8
-
-∗
 
 Anlagetyp*
+
+massgebliches Verfahren
+
+60.2
+
 Skilifte zur Erschliessung neuer Geländekammern oder für den Zusammenschluss von Schneesportgebieten
 Terrainveränderungen von mehr als
 5000 m2 für Schneesportanlagen
@@ -1304,9 +1299,18 @@ Tag
 Golfplätze mit neun und mehr Löchern
 Pistenanlagen für motorsportliche Veranstaltungen
 
-massgebliches Verfahren
 Baubewilligungsverfahren (§ 196
 PBG)
+
+60.3
+60.4
+60.5
+60.6
+
+60.7
+60.8
+
+∗
 
 Nutzungsplanungsverfahren (§§ 61 ff.
 PBG)
@@ -1318,14 +1322,22 @@ Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) v
 (SR 814.011)
 
 7
-Nr.
 
 Industrielle Betriebe
+
+Nr.
+
 Anlagetyp*
+
+massgebliches Verfahren
 
 70.1
 
 ** Aluminiumhütten
+
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
 
 70.2
 70.3
@@ -1360,10 +1372,6 @@ und 70.5a
 70.12
 70.14
 
-massgebliches Verfahren
-Plangenehmigungsverfahren (Art. 7
-Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
-(§ 196 PBG)
 Plangenehmigungsverfahren (Art. 7
 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
 (§ 196 PBG)
@@ -1395,18 +1403,9 @@ Nr.
 
 Anlagetyp*
 
+massgebliches Verfahren
+
 80.1
-
-80.2
-80.3
-
-80.4
-
-80.5
-80.6
-
-80.7
-80.8
 
 Gesamtmeliorationen:
 a. Gesamtmeliorationen von mehr als
@@ -1441,9 +1440,19 @@ veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder
 vom 25. August 199915 durchgeführt
 werden soll
 
-massgebliches Verfahren
 Verfahren der Genehmigung des Vorprojekts (§ 75 Kantonale Landwirtschaftsverordnung vom 3. November
 199813)
+
+80.2
+80.3
+
+80.4
+
+80.5
+80.6
+
+80.7
+80.8
 
 Baubewilligungsverfahren (§ 196
 PBG)
