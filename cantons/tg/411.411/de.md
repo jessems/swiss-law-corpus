@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.411"
 title: "Verordnung des Regierungsrates über die Sonderschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87184/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/87185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17697"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Durchführungsstelle
 1) 850.71
 2) SR 101
 
-1/2008
+1/2010
 
 1
 
@@ -99,7 +99,7 @@ Betreuung und Erziehung.
 Externatplatzierungen sind zu bevorzugen. In begründeten Fällen
 können Internatsplatzierungen erfolgen.
 
-1/2008
+1/2010
 
 Sonderschulung - RRV
 
@@ -145,7 +145,7 @@ Personal
 
 1) 850.71
 
-1/2008
+1/2010
 
 3
 
@@ -204,7 +204,7 @@ angeordnete Sonderschulung noch angezeigt ist und machen bei Bedarf
 Vor einer Platzierung sind die Eltern und die Schulgemeinde zu konsultieren. Für Kinder aus ihrer Schule stellt die Schulgemeinde Antrag.
 1
 
-1/2008
+1/2010
 
 Sonderschulung - RRV
 
@@ -253,7 +253,7 @@ Spezialfälle
 
 1) 411.11
 
-1/2008
+1/2010
 
 5
 
@@ -313,7 +313,7 @@ Die Tarife werden in der Regel alle drei Jahre neu festgelegt.
 Soll ein Tarif gesenkt werden, legt der Kanton zur Gewährleistung des
 Überganges Massnahmen fest und bietet fachliche Begleitung.
 
-1/2008
+1/2010
 
 Sonderschulung - RRV
 
@@ -356,7 +356,7 @@ bewilligten Investitionen, leistet der Kanton eine pauschale Zusatzzahlung. Das 
 
 1
 
-1/2008
+1/2010
 
 Kalendertag
 
@@ -397,10 +397,8 @@ Massnahmen
 1
 Der Umfang der Massnahmen bemisst sich nach den Pflichtleistungen
 gemäss Artikel 197 Ziffer 2 Bundesverfassung 1).
-2
-Für pädagogisch-therapeutische Massnahmen von Sonderschulkindern
-sind die Sonderschulen verantwortlich. Für nicht in Sonderschulen unterrichtete Kinder sind die Schulbehörden nach Massgabe der Verordnung
-über pädagogisch-therapeutische Massnahmen für Kinder im Vorschulund Schulalter 2) verantwortlich.
+2)2 Für sonderpädagogische Massnahmen von Sonderschulkindern sind
+die Sonderschulen, für andere Kinder die Schulgemeinden verantwortlich.
 3
 Für die heilpädagogische Früherziehung ist der Kanton verantwortlich.
 Sie endet mit dem Eintritt in die Primarschule. Hilfestellungen für Kindergartenkinder sind weitest möglich mit der Lehrperson abzusprechen, sie
@@ -410,11 +408,14 @@ Wer im Kanton pädagogisch-therapeutische Massnahmen oder heilpädagogische Frü
 Amtes.
 
 1) SR 101
-2) 411.116
+2) Fassung gemäss RRV über die Rechtsstellung der sonderpädagogischen Fach-
+
+personen an der Volksschule vom 15. Dezember 2009, in Kraft gesetzt auf den
+1. Januar 2010.
 
 8
 
-1/2008
+1/2010
 
 Sonderschulung - RRV
 
@@ -464,7 +465,7 @@ Das Departement kann weitere Regelungen zum Übergang erlassen.
 
 1) Änderung bisherigen Rechtes, ABl. 2007, Seite 2706.
 
-1/2008
+1/2010
 
 9
 
@@ -479,4 +480,4 @@ Diese Verordnung tritt auf den 1. Januar 2008 in Kraft.
 
 10
 
-1/2008
+1/2010
