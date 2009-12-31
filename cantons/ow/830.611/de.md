@@ -3,17 +3,14 @@ jurisdiction: "OW"
 number: "830.611"
 title: "Taxordnung des Kantonsspitals"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65178/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/65180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12611"
 format: "pdf"
 ---
 
 830.611
-Taxordnung des Kantonsspitals
-
-1
-
+Taxordnung des Kantonsspitals1
 vom 6. November 19902
 
 Der Regierungsrat des Kantons Obwalden,
@@ -51,10 +48,10 @@ Bundesgesetz über die Unfallversicherung zugelassene Versicherer8,
 c. Eidgenössische Militärversicherung9;
 d. Eidgenössische Invalidenversicherung10.
 2
-
 Nichtversicherte Patienten, für welche eine Fürsorgebehörde für die Kosten
 aufkommt, werden den Patienten anerkannter Krankenkassen nach
 Absatz 1 Buchstabe a gleichgestellt.
+
 Art. 3
 
 Patienten
@@ -218,11 +215,11 @@ Rechnung gestellt.
 Mit den Krankenversicherern können Fallpreispauschalen vereinbart
 werden.
 4
-
 Die zusätzlichen Leistungen werden nach vereinbarten Tarifen verrechnet;
 für die ärztlichen Leistungen gelten die vertraglichen Zuschlagssätze. Sind
 keine Tarife vorhanden, so kommen die spitalintern festgesetzten Ansätze
 zur Anwendung.
+
 Art. 16
 
 c. Übertritte
@@ -275,7 +272,7 @@ Inkrafttreten
 Diese Taxordnung tritt ab 1. Januar 1991 in Kraft.
 
 Anhang A21
-Taxordnung 2009 des Kantonsspitals
+Taxordnung 2010 des Kantonsspitals
 Die Taxen im Kantonsspital und der Psychiatrie betragen je nach Abteilung
 und Tarifgruppe:
 1
@@ -299,7 +296,7 @@ Krankenkassen
 
 UV/IV/MV
 
-7 002.–
+6 779.–
 
 113
 
@@ -317,7 +314,7 @@ Zusätzliche Verrechnungen gemäss gültigen Verträgen:
 – Medikamente und Verbandstoffe, ausgehändigt bei Patientenaustritt,
 – Primär-Krankentransporte,
 – vom Versicherer verlangte Gutachten und Autopsien,
-– nicht kassenpflichtige Eingriffe / Untersuchungen (verrechenbar an
+– nicht kassenpflichtige Eingriffe / Untersuchungen (Verrechenbar an
 Patient).
 
 12
@@ -326,7 +323,7 @@ Halbprivate Abteilung 2
 (Kantons- und Nichtkantonseinwohner)
 
 Fr.
-* 12 772.–
+* 13 027.–
 
 13
 
@@ -334,7 +331,7 @@ Private Abteilung 2
 (Kantons- und Nichtkantonseinwohner)
 
 Fr.
-* 17 487.–
+* 17 837.–
 
 2
 
@@ -379,7 +376,7 @@ bis 60. Tag = Fr. 470.–, ab 61. Tag =
 UV/IV/MV
 
 Fr.
-227.–
+235.–
 600.–
 400.–
 
@@ -465,12 +462,12 @@ Fr.
 
 1
 
-Concordia: bis 60. Tag = Fr. 550.–, ab 61. Tag =
+Concordia: bis 60. Tag = Fr. 561.–, ab 61. Tag =
 CSS:
 
 1
 
-470.–
+480.–
 
 bis 60. Tag = Fr. 545.–, ab 61. Tag =
 
@@ -479,7 +476,7 @@ bis 60. Tag = Fr. 545.–, ab 61. Tag =
 * Teilpauschale
 Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
 Arzthonorare verrechnet.
-Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 227.– (100 % von Fr. 227.–).
+Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 235.– (100 % von Fr. 235.–).
 1
 
 Teilpauschale
@@ -521,19 +518,19 @@ Selbstzahler mit Wohnsitz Ausland
 
 650.–
 
-224
-225
+234
+235
 
 Fr.
 
 1
 
-Concordia: bis 60. Tag = Fr. 590.–, ab 61. Tag =
+Concordia: bis 60. Tag = Fr. 602.–, ab 61. Tag =
 CSS:
 
 1
 
-510.–
+520.–
 
 bis 60. Tag = Fr. 585.–, ab 61. Tag =
 
@@ -542,7 +539,7 @@ bis 60. Tag = Fr. 585.–, ab 61. Tag =
 * Teilpauschale
 Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
 Arzthonorare verrechnet.
-Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 227.– (100 % von Fr. 227.–).
+Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 235.– (100 % von Fr. 235.–).
 1
 
 1
@@ -592,8 +589,9 @@ Kraft seit 1. Januar 2000 (LB XXV, 360), Nachtrag vom 11. November 2003, in Kraf
 rückwirkend seit 1. Januar 2003 (ABl 2003, 1340), Nachtrag vom 6. Januar 2004, in
 Kraft rückwirkend seit 1. Januar 2004 (ABl 2004, 43), Nachtrag vom 17. Februar 2004,
 in Kraft rückwirkend seit 1. Januar 2004 (ABl 2004, 199), Nachtrag vom 28. Juni 2005,
-in Kraft seit 1. Juli 2005 (ABl 2005, 877), und Nachtrag vom 12. Mai 2009, in Kraft
-rückwirkend seit 1. Januar 2009 (ABl 2009, 817)
+in Kraft seit 1. Juli 2005 (ABl 2005, 877), Nachtrag vom 12. Mai 2009, in Kraft
+rückwirkend seit 1. Januar 2009 (ABl 2009, 817), und Nachtrag vom 20. April 2010, in
+Kraft rückwirkend seit 1. Januar 2010 (ABl 2010, 841)
 GDB 810.1
 Ingress geändert durch Nachtrag vom 11. November 2003
 Geändert durch Nachtrag vom 18. Dezember 1995
@@ -612,4 +610,4 @@ Aufgehoben durch Nachtrag vom 28. Juni 2005
 LB XI, 284, XIV, 7, sowie XIX, 274 und 388
 LB XII, 255, XIV, 10, sowie XIX, 274 und 388
 LB XX, 383
-Fassung gemäss Nachtrag vom 12. Mai 2009
+Fassung gemäss Nachtrag vom 20. April 2010
