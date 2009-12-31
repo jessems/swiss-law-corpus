@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung)"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20080701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Berufsbildung
 412.106.1
 
 (EHB-Verordnung)
-vom 14. September 2005 (Stand am 1. Juli 2008)
+vom 14. September 2005 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Berufsbildungsgesetzes vom
@@ -163,21 +163,34 @@ c.
 
 die Revisionsstelle.
 
-2 Der Bundesrat wählt die Organe. Er kann sie aus wichtigen Gründen abberufen.
+2 Die Wahlbehörde kann aus wichtigen Gründen jederzeit ein Organ oder einzelne
 
-Art. 11
+Mitglieder abberufen.5
+Art. 116
 
 EHB-Rat
 
-1 Der EHB-Rat setzt sich aus neun Mitgliedern zusammen. Sie werden für vier Jahre
+1 Der EHB-Rat setzt sich aus neun fachkundigen Mitgliedern zusammen.
+2 Der Bundesrat wählt die Mitglieder für vier Jahre. Zweimalige Wiederwahl ist
 
-gewählt. Wiederwahl ist möglich.
-2 Der Bundesrat bestimmt mit der Ernennung die Grundbezüge sowie die Taggelder
+möglich.
+3 Der Bundesrat bestimmt die Präsidentin oder den Präsidenten sowie die Vizepräsi-
 
-und Spesen. Er bestimmt die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten.
-3 Der EHB-Rat:
+dentin oder den Vizepräsidenten.
+4 Der EHB-Rat wahrt die Interessen des Hochschulinstituts. Hat ein Mitglied oder
+
+eine ihm nahestehende Person ein persönliches Interesse an einem Entscheid, so tritt
+es in den Ausstand. Bei dauerhaften Interessenkonflikten tritt es von seinem Amt
+zurück.
+5 Der Bundesrat bestimmt mit der Ernennung der Mitglieder deren Grundbezüge
+
+sowie die Taggelder und Spesen.
+6 Der EHB-Rat:
 
 4
+
+5
+6
 
 a.
 
@@ -187,35 +200,13 @@ b.
 
 vertritt das Hochschulinstitut gegenüber dem Eidgenössischen Volkswirtschaftsdepartement (Departement) und den Behörden des Bundes;
 
-c.
-
-bereitet den Leistungsauftrag und den Bericht über die Erfüllung des Leistungsauftrags zuhanden des Departements vor;
-
-d.
-
-beschliesst den Aufgaben- und Finanzplan und das Budget des Hochschulinstituts;
-
-e.
-
-erstellt die Jahresrechnung und den Geschäftsbericht und veröffentlicht diese
-nach Genehmigung durch den Bundesrat;
-
-f.
-
-erlässt die Geschäftsordnung;
-
-g.
-
-regelt die Organisation des Hochschulinstituts und die Zusammensetzung
-sowie die Aufgaben der Hochschulleitung in einem Organisationsreglement;
-
-h.
-
-erlässt Ausführungsbestimmungen über das Rechnungswesen unter Vorbehalt der Genehmigung des Bundesrates;
-
 Ausdruck gemäss Ziff. II 6 der V vom 21. Mai 2008 über Veränderungen des
 Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
 (AS 2008 2181). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
 
 3
 
@@ -223,21 +214,45 @@ Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
 
 Spezialausbildung
 
+c.
+
+bereitet die strategischen Ziele, die jährliche Berichterstattung über die
+Erreichung der strategischen Ziele und die Jahresrechnung vor;
+
+d.
+
+erstellt die Jahresrechnung und den Geschäftsbericht und veröffentlicht diese
+nach Genehmigung durch den Bundesrat;
+
+e.
+
+erlässt die Geschäftsordnung;
+
+f.
+
+regelt die Organisation des Hochschulinstituts und die Zusammensetzung
+sowie die Aufgaben der Hochschulleitung in einem Organisationsreglement;
+
+g.
+
+erlässt Ausführungsbestimmungen über das Rechnungswesen unter Vorbehalt der Genehmigung des Bundesrates;
+
+h.
+
+wählt die Direktorin oder den Direktor, unter Vorbehalt der Genehmigung
+durch den Bundesrat;
+
 i.
-
-beantragt dem Bundesrat die Wahl der Direktorin oder des Direktors;
-
-j.
 
 ernennt die weiteren Mitglieder der Hochschulleitung auf Antrag der Direktorin oder des Direktors;
 
-k.
+j.
 
 erfüllt weitere Aufgaben nach Massgabe der Geschäftsordnung.
 
-4 Im Übrigen erfüllt der EHB-Rat die Aufgaben nach den Artikeln 9, 15, 16, 18a, 21,
+7 Im Übrigen erfüllt der EHB-Rat die Aufgaben nach den Artikeln 9, 15, 16, 18a, 21,
 
-26, 33 und 34.5
+26, 33 und 34.
 Art. 12
 
 Direktorin oder Direktor
@@ -245,6 +260,10 @@ Direktorin oder Direktor
 1 Die Direktorin oder der Direktor ist dem EHB-Rat unterstellt und nimmt an dessen
 
 Sitzungen mit beratender Stimme teil.
+1bis Sie oder er wahrt die Interessen des Hochschulinstituts. Hat sie oder er selber
+
+oder eine ihr oder ihm nahestehende Person ein persönliches Interesse an einem
+Entscheid, so tritt sie oder er in den Ausstand.7
 2 Die Direktorin oder der Direktor:
 
 a.
@@ -258,15 +277,43 @@ stellt das Personal an, soweit nicht der EHB-Rat zuständig ist.
 3 In der Zuständigkeit der Direktorin oder des Direktors liegen sämtliche Aufgaben,
 
 die nicht einem anderen Organ zugewiesen werden.
-Art. 13
+Art. 138
 
 Revisionsstelle
 
-1 Die Revisionsstelle prüft die Rechnungsführung und die Jahresrechnung.
-2 Sie prüft, ob das interne Kontrollsystem funktioniert.
-3 Sie erstattet dem EHB-Rat und dem Bundesrat Bericht über das Ergebnis der
+1 Die Revisionsstelle wird vom Bundesrat gewählt. Dieser kann die Revisionsstelle
 
-Prüfungen.
+abberufen.
+2 Die Revisionsstelle erstattet dem EHB-Rat und dem Bundesrat über das Ergebnis
+
+ihrer Prüfung Bericht.
+
+7
+8
+
+4
+
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+
+EHB-Verordnung
+
+412.106.1
+
+3 Der Bundesrat kann bestimmte Sachverhalte durch die Revisionsstelle abklären
+
+lassen.
+4 Im Übrigen gelten:
+
+a.
+
+für die Aufgaben der Revisionsstelle und für ihre Unabhängigkeit: sinngemäss die Bestimmungen des Aktienrechts über die ordentliche Revision;
+
+b.
+
+für die Anforderungen an die Revisionsstelle: sinngemäss die Bestimmungen des Aktienrechts über Publikumsgesellschaften.
 
 4. Kapitel: Hochschulangehörige und deren Tätigkeit
 1. Abschnitt: Allgemeine Bestimmungen
@@ -275,11 +322,6 @@ Art. 14
 Hochschulangehörige
 
 Angehörige des Hochschulinstituts sind:
-
-5
-
-4
-
 a.
 
 die Mitglieder der Hochschulleitung;
@@ -304,14 +346,7 @@ f.
 
 die Studierenden.
 
-Fassung gemäss Anhang Ziff. 4 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141).
-
-EHB-Verordnung
-
 Art. 15
-
-412.106.1
 
 Hochschulversammlung
 
@@ -331,9 +366,11 @@ Arbeits- und Auftragsverhältnisse
 
 1 Die Arbeitsverhältnisse am Hochschulinstitut richten sich:
 
+9
+
 a.
 
-nach dem Bundespersonalgesetz vom 24. März 20006 (BPG) und
+nach dem Bundespersonalgesetz vom 24. März 20009 (BPG) und
 
 b.
 
@@ -341,13 +378,21 @@ soweit diese Verordnung und die Regelungen des EHB-Rates nach Absatz 2
 nichts anderes bestimmen, nach den für das Personal der Bundesverwaltung
 geltenden Ausführungsbestimmungen zum BPG.
 
+SR 172.220.1
+
+5
+
+412.106.1
+
+Spezialausbildung
+
 2 Soweit erforderlich erlässt der EHB-Rat zum Arbeitsverhältnis im Rahmen des
 
 BPG und dieser Verordnung weitere Ausführungsbestimmungen unter Vorbehalt der
 Genehmigung durch den Bundesrat.
 3 Der EHB-Rat ist zuständige Stelle nach Artikel 2 der Bundespersonalverordnung
 
-vom 3. Juli 20017 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
+vom 3. Juli 200110 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
 Funktionsbewertung und Einreihung nach den Artikeln 52–54 BPV sowie für die
 Regelung der Vergütungen nach Artikel 72 BPV.
 4 Wenn nichts anderes vereinbart ist, besteht mit den Lehrbeauftragten ein Auftrags-
@@ -359,31 +404,14 @@ Mobilität des wissenschaftlichen Personals
 
 Das Hochschulinstitut fördert die Mobilität des wissenschaftlichen Personals durch
 eine geeignete Personal- und Lohnpolitik.
-Art. 188
+Art. 1811
 
 Berufliche Vorsorge
 
 Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, sind bei der
 Pensionskasse des Bundes PUBLICA nach deren Gesetzgebung versichert. Das
-Hochschulinstitut ist Arbeitgeber nach Artikel 32b Absatz 2 BPG9.
-
-6
-7
-8
-9
-
-SR 172.220.1
-SR 172.220.111.3
-Fassung gemäss Ziff. II 6 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts
-infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
-SR 172.220.1
-
-5
-
-412.106.1
-Art. 18a10
-
-Spezialausbildung
+Hochschulinstitut ist Arbeitgeber nach Artikel 32b Absatz 2 BPG12.
+Art. 18a13
 
 Paritätisches Organ des Vorsorgewerks
 
@@ -407,6 +435,25 @@ Rechte an Immaterialgütern
 1 Mit Ausnahme der Urheberrechte gehören dem Hochschulinstitut alle Rechte an
 
 Immaterialgütern, die von Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung ihrer vertraglichen Pflichten geschaffen worden sind.
+
+10
+11
+12
+13
+
+6
+
+SR 172.220.111.3
+Fassung gemäss Ziff. II 6 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+SR 172.220.1
+Eingefügt durch Anhang Ziff. 4 der V vom 2. Mai 2007 über das paritätische Organ des
+Vorsorgewerks Bund (SR 172.220.141).
+
+EHB-Verordnung
+
+412.106.1
+
 2 Bei Computerprogrammen, die von Personen, die zum Hochschulinstitut in einem
 
 Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung
@@ -436,17 +483,6 @@ Tätigkeiten ausserhalb des Hochschulinstituts
 1 Die Dozentinnen und Dozenten können sich ausserhalb ihrer Anstellung in eige-
 
 nem Namen, auf eigene Rechnung und auf eigene Verantwortung beruflich betätigen, namentlich als Sachverständige.
-10
-
-6
-
-Eingefügt durch Anhang Ziff. 4 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund (SR 172.220.141).
-
-EHB-Verordnung
-
-412.106.1
-
 2 Für Tätigkeiten nach Absatz 1 haben die Dozentinnen und Dozenten auf Antrag
 
 der Direktorin oder des Direktors die Bewilligung des EHB-Rats einzuholen. Die
@@ -469,6 +505,12 @@ verfügt.
 
 jährige Lehrtätigkeit im Berufsbildungsbereich nachweist.
 
+7
+
+412.106.1
+
+Spezialausbildung
+
 3. Abschnitt: Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 Art. 23
 1 Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter führen in Unterstützung
@@ -478,54 +520,105 @@ wirken bei allgemeinen Dienstleistungen mit.
 2 Sie müssen über einen anerkannten Abschluss einer Hochschule verfügen.
 
 5. Kapitel: Wahrung der Bundesinteressen
-Art. 24
+Art. 2414
 
 Aufsicht
 
-1 Das Hochschulinstitut untersteht der Aufsicht des Bundesrates.
-2 Die gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle sowie die Ober-
+1 Das Hochschulinstitut untersteht der Aufsicht des Bundesrats. Es verkehrt mit dem
 
-aufsicht des Parlaments bleiben vorbehalten.
-Art. 25
+Bundesrat über das Departement.
+2 Der Bundesrat übt seine Aufsichts- und Kontrollfunktion insbesondere aus durch:
 
-Leistungsauftrag
+a.
 
-1 Der Bundesrat erteilt dem EHB-Rat einen Leistungsauftrag.
-2 Der Leistungsauftrag bestimmt die strategischen Ziele, die das Hochschulinstitut
+die Wahl der Mitglieder des EHB-Rats und von dessen Präsidentin oder Präsidenten;
+
+b.
+
+die Genehmigung der Wahl der Direktorin oder des Direktors;
+
+c.
+
+die Wahl der Revisionsstelle;
+
+d.
+
+die Genehmigung des Geschäftsberichts und der Jahresrechnung;
+
+e.
+
+die jährliche Überprüfung der Erreichung der strategischen Ziele;
+
+f.
+
+die Entlastung des EHB-Rats.
+
+Art. 2515
+
+Strategische Ziele
+
+1 Der Bundesrat setzt dem EHB-Rat strategische Ziele, die das Hochschulinstitut
 
 unter Berücksichtigung der bildungspolitischen Rahmenbedingungen mit seinen
-Leistungen und in betrieblicher Hinsicht zu erreichen hat. Er legt die Methoden und
-Kriterien fest, nach denen die Zielerreichung zu überprüfen ist.
-3 Er ist zeitlich und inhaltlich auf den Zahlungsrahmen des Bundes abgestimmt.
+Leistungen und in betrieblicher Hinsicht zu erreichen hat. Mit den Zielen werden die
+Methoden und Kriterien festgelegt, nach denen die Zielerreichung zu überprüfen ist.
+2 Die strategischen Ziele sind zeitlich und inhaltlich auf den Zahlungsrahmen des
 
-7
-
-412.106.1
-
-Spezialausbildung
-
-4 Das Departement konsultiert die eidgenössische Berufsbildungskommission zu den
-
-Zielen, die die Leistungen festlegen.
-Art. 26
+Bundes abgestimmt.
+Art. 2616
 
 Berichterstattung
 
-1 Der EHB-Rat erstattet dem Bundesrat Bericht über den Stand der Erfüllung des
+1 Der EHB-Rat unterbreitet dem Bundesrat im ersten Halbjahr nach Ablauf des
 
-Leistungsauftrags im abgelaufenen Geschäftsjahr. Die eidgenössische Berufsbildungskommission nimmt davon Kenntnis.
-2 Im letzten Jahr der Leistungsperiode erstellt der EHB-Rat im Hinblick auf die
+Geschäftsjahrs folgende Unterlagen:
+14
+15
+16
 
-Erneuerung des Leistungsauftrags zuhanden des Bundesrates einen Bericht über die
-Erreichung der Ziele.
-3 Die eidgenössische Berufsbildungskommission verfasst zuhanden des Bundesrats
+8
 
-eine Stellungnahme.
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+
+EHB-Verordnung
+
+412.106.1
+
+a.
+
+seinen Zwischenbericht über die Erreichung der strategischen Ziele;
+
+b.
+
+seinen Geschäftsbericht;
+
+c.
+
+den Prüfbericht der Revisionsstelle;
+
+d.
+
+den Bericht der Eidgenössischen Finanzkontrolle, soweit diese im Geschäftsjahr das Hochschulinstitut überprüft hat.
+
+2 Der Inhalt des Geschäftsberichts richtet sich nach den Artikeln 662–670 OR17, der
+
+Revisionsbericht nach Artikel 728b OR.
+3 Im letzten Jahr der Leistungsperiode erstellt der EHB-Rat im Hinblick auf die
+
+Erneuerung der strategischen Ziele zuhanden des Bundesrats zusätzlich einen ausführlichen Bericht über die Erreichung der strategischen Ziele.
+4 Das Departement gibt die Unterlagen und Berichte der eidgenössischen Berufsbil-
+
+dungskommission zur Kenntnis. Diese verfasst zuhanden des Bundesrats eine Stellungnahme.
 Art. 27
 
 Statistische Angaben
 
-Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 199211 erforderlich sind.
+Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 199218 erforderlich sind.
 Art. 28
 
 Immobilien
@@ -564,16 +657,17 @@ Zuwendungen.
 
 das Institut seinen Leistungsauftrag erfüllen kann. Bei der Bemessung werden die
 Möglichkeiten zur Eigenfinanzierung angemessen berücksichtigt.
+17
+18
 
-11
-
-8
-
+SR 220
 SR 431.01
 
-EHB-Verordnung
+9
 
 412.106.1
+
+Spezialausbildung
 
 3 Der Bundesrat beantragt dem Parlament einen Zahlungsrahmen für die Dauer des
 
@@ -588,7 +682,9 @@ Tresorerie
 
 Bund gewährt dem Hochschulinstitut zur Sicherstellung seiner Zahlungsbereitschaft im Rahmen seiner Aufgabenerfüllung Darlehen zu Marktzinsen.
 
-2 Das Hochschulinstitut legt überschüssige Gelder beim Bund zu Marktzinsen an.
+2 Das Hochschulinstitut legt überschüssige Gelder beim Bund an. Gelder, die nicht
+
+aus dem Finanzierungsbeitrag des Bundes stammen, werden zu einem marktüblichen Ansatz verzinst.19
 3 Die Einzelheiten werden in einer Vereinbarung zwischen dem Hochschulinstitut
 
 und der Eidgenössischen Finanzverwaltung geregelt.
@@ -601,20 +697,45 @@ Rechnungslegung
 Ertragslage vollständig dar.
 2 Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, der Verständlichkeit,
 
-der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 198912 genannten Rechnungslegungsstandards.
-Art. 32
+der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 198920 genannten Rechnungslegungsstandards.
+Art. 3221
 
-Reserven
+Gewinn und Reserven
 
-1 Ein Gewinn des Hochschulinstituts ist den Reserven zuzuweisen.
-2 Die Reserven werden zum Ausgleich von Verlusten und zur Finanzierung von
+1 Der Bundesrat entscheidet jährlich im Rahmen der Genehmigung der Jahresrech-
+
+nung über die Verwendung eines allfälligen Gewinns.
+2 Er kann den Gewinn den Reserven zuweisen.
+3 Die Reserven werden zum Ausgleich von Verlusten und zur Finanzierung von
 
 Projekten und geplanten Investitionen verwendet.
-3 Übersteigen die Reserven während der Periode des Zahlungsrahmens eine für das
+4 Übersteigen die Reserven während der Periode des Zahlungsrahmens eine für das
 
 Hochschulinstitut angemessene Höhe oder fällt die Notwendigkeit einer Finanzierung von Projekten und geplanten Investitionen dahin, so werden die Reserven bei
 der Festsetzung des Finanzierungsbeitrages des Bundes berücksichtigt.
+
+19
+20
+
+21
+
+10
+
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
+1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
+2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
+das BG vom 7. Okt. 2005 (SR 611.0).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5933).
+
+EHB-Verordnung
+
 Art. 33
+
+412.106.1
 
 Gebühren
 
@@ -622,9 +743,6 @@ Gebühren
 2 Der EHB-Rat kann von der Gebührenpflicht Aus- und Weiterbildungsangebote
 
 ausnehmen, die:
-
-12
-
 a.
 
 für die Steuerung der Berufsbildung von Bedeutung sind;
@@ -632,18 +750,6 @@ für die Steuerung der Berufsbildung von Bedeutung sind;
 b.
 
 mit Blick auf die Ausübung einer im öffentlichen Interesse liegenden Tätigkeit absolviert werden.
-
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
-1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
-2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
-das BG vom 7. Okt. 2005 (SR 611.0).
-
-9
-
-412.106.1
-
-Spezialausbildung
 
 3 Der EHB-Rat:
 
@@ -659,7 +765,7 @@ durch den Bundesrat; dies betrifft namentlich die Studiengebühren der Bildungsg
 
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200413 (AllgGV).
+8. September 200422 (AllgGV).
 
 7. Kapitel: Disziplinarrecht
 Art. 34
@@ -701,25 +807,25 @@ sich selbst oder mit Hilfe einer Vertreterin oder eines Vertreters zu verteidige
 Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu
 begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
+22
+
+SR 172.041.1
+
+11
+
+412.106.1
+
+Spezialausbildung
+
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 35
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. September 198314 über das Schweizerische Institut für
+Die Verordnung vom 7. September 198323 über das Schweizerische Institut für
 Berufspädagogik wird aufgehoben.
-13
-
-10
-
-SR 172.041.1
-
-EHB-Verordnung
-
 Art. 36
-
-412.106.1
 
 Änderung bisherigen Rechts
 
@@ -766,7 +872,18 @@ die Ernennung der Direktorin oder des Direktors nach Artikel 10 Absatz 2.
 2 Allfällige Fehlbeträge in der Pensionskasse werden vom Hochschulinstitut über-
 
 nommen.
+
+23
+
+12
+
+[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
+
+EHB-Verordnung
+
 Art. 39
+
+412.106.1
 
 Nachqualifikation des Personals
 
@@ -781,17 +898,7 @@ Art. 40
 
 Wer einen Studiengang vor dem Inkrafttreten des 2. Kapitels dieser Verordnung
 begonnen hat, kann ihn bis Ende 2009 nach bisherigem Recht abschliessen.
-
-14
-
-[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
-
-11
-
-412.106.1
 Art. 41
-
-Spezialausbildung
 
 Immobilien
 
@@ -810,39 +917,34 @@ Hochschulinstituts nach Absatz 3 zuständig sind.
 
 Organe des Hochschulinstituts werden beauftragt und ermächtigt, die nötigen Vorbereitungen im Hinblick auf die Errichtung des Hochschulinstituts zu treffen.
 
-12
-
-EHB-Verordnung
+13
 
 412.106.1
+
+Spezialausbildung
+
 Anhang
 (Art. 36)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 14. Juni 199915 für das
+1. Organisationsverordnung vom 14. Juni 199924 für das
 Eidgenössische Volkswirtschaftsdepartement
 Art. 6 Abs. 4
 …
 Art. 15a
 …
 
-2. Rahmenverordnung vom 20. Dezember 200016 zum
+2. Rahmenverordnung vom 20. Dezember 200025 zum
 Bundespersonalgesetz
 Art. 2 Abs. 4
 …
 
-15
-16
-
-SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-13
-
-412.106.1
+24
+25
 
 14
 
-Spezialausbildung
+SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
