@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60891/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11521"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ G 2003 13
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (33KB)
 
 Rechtstext
 
@@ -40,8 +40,8 @@ HTML
 
 PDF (159KB)
 
-Tabelle der Änderungen der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14.
-Februar 2003 (G 2003 13)
+Tabelle der Änderungen der Verordnung zum Schutz des Sempachersees und seiner Ufer
+vom 14. Februar 2003 (G 2003 13)
 Nr. der
 Änderung
 
@@ -82,8 +82,6 @@ G 2007 445
 
 geändert
 geändert
-
-1
 
 SRL Nr. 711c
 Verordnung
@@ -138,14 +136,15 @@ Die Zonen sind in den Schutzplänen Nord und Süd 1:5000 vom 14. Februar 2003 ei
 2
 
 Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon,
-Sempach und Sursee und in der Dienststelle Umwelt und Energie zur Einsicht auf.2
+Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald2 zur Einsicht
+auf.3
 
 §4
 
 Markierung
+
 Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle
-Umwelt und Energie3 markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei
-nicht behindert wird.
+Landwirtschaft und Wald markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
 II. Schutz- und Nutzungsbestimmungen
 1. Nutzungsbeschränkungen für die einzelnen Zonen
@@ -153,6 +152,7 @@ II. Schutz- und Nutzungsbestimmungen
 1
 
 Wasserzone
+
 Die Wasserzone umfasst die gesamte Wasserfläche des Sees.
 
 2
@@ -171,16 +171,13 @@ Ruhezonen für Wasservögel
 
 Die Ruhezone A und die Ruhezone B für Wasservögel sind Teile der Wasserzone. Sie
 sind Schutzzonen für das Brüten und Überwintern der Wasservögel.
-
 2
-
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+3
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den
-§§ 4, 14, 15, 17, 18 und 20 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle
-Umwelt und Energie» ersetzt.
 4
 SRL Nr. 760
-3
 
 Nr. 711c
 
@@ -484,7 +481,7 @@ Zällmoosweges bei gefrorenem Boden oder Schnee.
 3) Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit
 
 gestattet.
-4) Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Umwelt und Energie.
+4) Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
 5) zulässig ausserhalb des unmittelbaren Uferbereichs
 
 Nr. 711c
@@ -497,19 +494,18 @@ Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone
 1
 
 Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen
-der Reservat- und der Naturschutzzone. Die Dienststelle Umwelt und Energie kann mit
-ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+der Reservat- und der Naturschutzzone. Die Dienststelle Landwirtschaft und Wald kann
+mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 2
 
 Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am
 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das
 Schnittgut ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung
-mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten Schnittintervalle
-und -zeitpunkte.
+mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
 3
 
-Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Umwelt und
-Energie zulässig.
+Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Landwirtschaft
+und Wald zulässig.
 4
 Wird die Pflege der Reservat- oder der Naturschutzzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
@@ -544,10 +540,10 @@ vom 19. Dezember 19898.
 2
 
 Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle
-Umwelt und Energie. Im Wald ist die Revierförsterin oder der Revierförster zuständig9.
+Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig9.
 3
-Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baumund Straucharten zu verwenden.
 
+Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baumund Straucharten zu verwenden.
 8
 9
 
@@ -563,9 +559,7 @@ Revitalisierung
 
 1
 
-Die Dienststelle Umwelt und Energie fördert die Wiederherstellung der natürlichen
-Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume
-für Tiere und Pflanzen.
+Die Dienststelle Landwirtschaft und Wald fördert die Wiederherstellung der natürlichen Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
 2
 
 Massnahmen, die über die Nutzungsbeschränkungen der §§ 9, 10 und 14 sowie über
@@ -595,10 +589,10 @@ Zuständigkeit
 
 Zuständig ist
 a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation11 gemäss § 58 der Planungs- und Bauverordnung vom 27. November 200112,
-b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 2
 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 196613 entscheidet die Dienststelle
-Umwelt und Energie.
+Landwirtschaft und Wald.
 
 10
 
