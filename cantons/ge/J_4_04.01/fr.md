@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/178960/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/178961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -72,9 +72,13 @@ Art. 4 Prime d’assurance-maladie obligatoire des soins
 1 Lorsque la prime d’assurance-maladie effective est supérieure à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, elle est prise en charge, à concurrence
 d’un montant ne dépassant pas le 120% de la prime maximale cantonale, jusqu’au terme de résiliation le plus proche.(1)
 2 Au-delà de ce terme, aucune prime supérieure à la prime moyenne cantonale n'est prise en charge. (1)
-3 La part de la prestation financière d’aide sociale qui, après déduction des subsides partiels versés par le service de l'assurance-maladie, est destinée à la couverture de la prime de
-l'assurance obligatoire des soins selon la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994 (ci-après : LAMal), est directement payée par l'Hospice général à l'assureur
-LAMal.
+3 La part de la prestation financière d'aide sociale qui, après déduction du subside partiel versé par le service de l'assurance-maladie, est destinée à la couverture du solde de la prime
+de l'assurance obligatoire des soins selon la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994, est directement payée à l'assureur LAMal par l'intermédiaire du service de
+l'assurance-maladie.(4)
+4 Si le solde de la prime de l'assurance-maladie obligatoire des soins est supérieur à la prestation financière d'aide sociale, le service de l'assurance-maladie verse le montant
+nécessaire pour couvrir le solde à l'assureur LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au service de l'assurance-maladie. L'Hospice général est chargé de
+son encaissement, pour le compte du service de l'assurance-maladie. Lorsque le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas
+octroyé et il est mis fin à l'avance.(4)
 Art. 5 Prestations circonstancielles
 1 En application de l'article 21, alinéa 2, lettre d, de la loi, les prestations circonstancielles destinées à prendre en charge des frais indispensables et dûment établis sont accordées au
 bénéficiaire de prestations d’aide financière, aux conditions et dans les limites suivantes :
@@ -101,13 +105,13 @@ Frais liés à une activité non rémunérée
 5 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des programmes d'intégration ou de qualification, est mis au bénéfice d'une
 indemnité forfaitaire mensuelle, destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon l'échelle suivante :
 a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
+
 b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
 c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
 Frais de garde
 
 6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie, maman de jour) sont pris en charge à concurrence du montant fixé par
 le service d'évaluation des lieux de placement de l'office de la jeunesse, lorsque les parents peuvent démontrer qu’ils sont dans l’impossibilité d’assurer la garde de leur(s) enfant(s) et
-
 si :
 a) les deux parents d'un groupe familial travaillent;
 b) le bénéficiaire célibataire, veuf, divorcé, séparé de corps ou de fait, ou dont le partenariat enregistré a été dissous, travaille ou bénéficie d’allocations de chômage et tient
@@ -207,6 +211,7 @@ Frais de déménagement
 
 15 Une participation aux frais de déménagement est accordée tous les cinq ans, à concurrence de 500 F pour une personne et de 250 F par personne supplémentaire du groupe
 familial, sur présentation de l'éventuel devis et des factures originales.
+
 Frais d'installation
 
 16 Une participation aux frais d'installation, en cas de besoin justifié, peut être accordée une seule et unique fois, à concurrence de 1 000 F pour une personne et de 500 F par personne
@@ -214,7 +219,6 @@ supplémentaire du groupe familial, sur présentation des factures originales.
 Frais de formation continue pour adultes
 
 17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage ou par le service des allocations d’études et d’apprentissage, les frais liés
-
 à une telle formation sont remboursés à concurrence de 1 000 F par année civile si la formation choisie s'inscrit dans un projet d'insertion et si elle est reconnue par la loi cantonale sur
 la formation continue des adultes, du 18 mai 2000. Il n’est pas tenu compte du montant du chèque de formation éventuellement alloué.
 Arriérés de cotisations AVS
@@ -301,11 +305,11 @@ Les prestations d’aide financière exceptionnelle octroyées aux personnes de 
 groupe familial.
 
 Section 2 Prestations
+
 Art. 19 Prestations
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes : (3)
 a) le forfait d’entretien, soit :
-
 – 325 F s'il s'agit de 1 personne,
 – 565 F s'il s'agit de 2 personnes,
 – 755 F s'il s'agit de 3 personnes,
@@ -394,11 +398,11 @@ d) ne pas faire l’objet d’une mesure tutélaire.
 4 En cas de non-collaboration avec l’Hospice général, le mandat peut être résilié avec effet immédiat.
 
 Chapitre V Prestations d’aide d’urgence(1)
+
 Section 1 Prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée
 en matière passée en force(1)
 Art. 24 Principe
 Les prestations d'aide d'urgence sont en principe fournies en nature. Elles consistent en :
-
 a) l'hébergement dans un foyer désigné par l'Hospice général;
 b) la fourniture de nourriture;
 c) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
@@ -478,11 +482,11 @@ Les organes d'application du présent règlement veillent à ce que les personne
 d'aide d'urgence et sur la manière dont cette aide est fournie.
 Art. 33(1) Aide au départ cantonale
 1 L'office, en collaboration avec le bureau d'aide au départ de la Croix-Rouge, apporte aide et conseils au départ aux personnes visées par le présent chapitre.
+
 2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
 L'évaluation mise en place par l'office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population. Elle
-
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
 
 Chapitre VI Réduction des prestations d’aide financière
@@ -552,6 +556,7 @@ n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
 (22 (note), 22/1, 22/3)
 3. n. : (d. : 7 >> 7A) 7, 13/5, 14/6, 19/2g, 19/3, 19/4, 36/2, 39A;
 n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
+4. n. : 4/4; n.t. : 4/3
 
 10.12.2007
 
@@ -564,5 +569,9 @@ n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 17.06.2009
 
 01.07.2009
+
+28.10.2009
+
+01.01.2010
 
 Modifications :
