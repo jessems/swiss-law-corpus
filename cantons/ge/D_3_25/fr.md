@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 25"
 title: "Loi sur les droits de succession"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173766/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/173767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
 format: "pdf"
 ---
@@ -80,9 +80,9 @@ sont réunies.(27)
 2 La réduction est accordée lorsque tant la personne décédée que la personne qui était son conjoint au moment du décès sont nées hors de Suisse, qu’elles n’en ont jamais possédé
 la nationalité et n’y ont jamais exercé d’activité lucrative, qu’elles se sont établies dans le canton avant le 1er juillet 1979 et y ont été domiciliées sans interruption jusqu’au moment de
 ce décès.(16)
-3 Pour la personne qui, au moment de son décès était au bénéfice d’une imposition spéciale selon l’article 14 de la loi sur l’imposition des personnes physiques (Objet de l’impôt –
-Assujettissement à l’impôt), l’activité qu’elle a pu avoir au sein d’une organisation internationale ayant conclu un accord de siège avec la Confédération suisse n’est pas considérée
-comme activité lucrative exercée en Suisse au sens de l’alinéa 2.(25)
+3 Pour la personne qui, au moment de son décès était au bénéfice d’une imposition spéciale selon l’article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre
+2009(33), l’activité qu’elle a pu avoir au sein d’une organisation internationale ayant conclu un accord de siège avec la Confédération suisse n’est pas considérée comme activité
+lucrative exercée en Suisse au sens de l’alinéa 2. (25)
 4 La réduction n’est accordée que sur demande des héritiers intéressés, qui doivent justifier que toutes les conditions requises sont remplies.
 5 Cette réduction n’est pas applicable aux donations entre vifs.
 6 Les successions bénéficiant de la réduction restent soumises aux autres dispositions de la présente loi.
@@ -90,17 +90,21 @@ Art. 6 (30) Exonérations de certaines institutions
 1 Sont exempts de tous droits, pour toute succession, les institutions d’héritiers, legs et autres libéralités à cause de mort à des personnes morales ayant leur siège en Suisse, qui sont
 exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs
 établissements.
-2 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des
-personnes morales ayant leur siège à l'étranger.
+2 Le Conseil d'Etat peut exempter partiellement ou totalement des droits des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou
+d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions du Conseil d'Etat
+ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits de succession
+octroyées à des institutions à l’étranger.(33)
+3 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des
+personnes morales ayant leur siège à l'étranger.(33)
 Art. 6A (27) Exonération de certains bénéficiaires
 1 Sont exemptes de tous droits les transmissions et attributions de biens au sens de l'article 1, alinéa 2, en faveur :
+
 a) du conjoint survivant;
 b) des parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant, même si l'adoption n'est prononcée qu'après le décès de celui-ci;
 l'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté s'il est établi par une attestation de l'autorité tutélaire que le
 placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d'application.
 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après
-
-la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre 2000.
+la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33).
 Art. 7 Exonérations de base
 1 Lorsque les conditions à l'exonération selon l'article 6A, alinéa 1, ne sont pas réunies, sont exempts de tous droits pour les successions ouvertes dans le canton de Genève : (27)
 a) les parts héréditaires, legs, assurances, rentes et autres libéralités d'une valeur n'excédant pas 5 000 F pour tout successible de la première catégorie visée à l'article 17; le
@@ -349,12 +353,12 @@ Frais et honoraires d’expertise
 10 Quand l’expertise a été demandée par l’administration de l’enregistrement et du timbre, les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire,
 sont à la charge des ayants droit, si l’expertise donne un résultat supérieur au prix indiqué dans la déclaration de succession; dans les autres cas, l’Etat prend à sa charge les frais et
 honoraires d’expertise.
+
 11 Quand l’expertise a été demandée par le liquidateur, les frais sont, dans tous les cas, à la charge des ayants droit.
 
 Titre IV Calcul des droits
 Art. 16 Principe
 Les droits de succession sont calculés :
-
 a) sur les parts héréditaires nettes;
 b) sur les legs;
 c) sur les assurances et rentes dévolues aux bénéficiaires et attributaires;
@@ -519,12 +523,12 @@ l'exonération de base.(27)
 4 Pour les successions ouvertes hors du canton de Genève, les dispositions de l’article 7, alinéa 2, demeurent applicables.
 Art. 24 Donations antérieures au décès
 Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois,
+
 pour le calcul des droits sur la part héréditaire ou le legs, il n’est pas tenu compte des donations dont l’enregistrement remonte à plus de dix ans avant le décès.
 Art. 25 Rentes conclues dans les 90 jours avant le décès
 1 Les aliénations à fonds perdus de biens quelconques, dont le prix consiste, en tout ou partie, dans le paiement d’une rente viagère ou temporaire ou de toute autre prestation
 s’éteignant au décès de l’aliénateur, sont assimilées aux donations et soumises aux droits comme telles, si le décès de l’aliénateur se produit moins de 90 jours après la date de l’acte.
 Dans ce cas, les droits d’enregistrement perçus sur l’acte d’aliénation sont imputés sur les droits de succession.
-
 2 Les dispositions de l’alinéa précédent ne sont pas applicables lorsque l’aliénation de biens a été faite à des établissements d’assurances qui pratiquent ce genre d’opérations.
 Art. 26(4) Répudiation et renonciation
 En cas de répudiation d’une succession, de renonciation à celle-ci, à un legs ou à une donation, le droit de mutation par décès exigible sur les biens qui, par l’effet de la répudiation ou
@@ -613,12 +617,12 @@ Exceptions
 a) aux administrations fiscales fédérales,
 b) aux divers départements de l’administration cantonale genevoise,
 tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication.
+
 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
 5 Le directeur de l’administration de l’enregistrement et du timbre communique tout renseignement ou extrait concernant les successions :
 a) sur leur demande, aux ayants droit qui justifient de leurs qualités;
 b) en vertu d’une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (22) du Tribunal de première instance et de la Cour de justice du canton de
 Genève, pour les causes portées devant eux.
-
 Art. 34 Obligations de l’état civil
 1 L’officier de l’état civil est tenu, dès qu’il a connaissance du décès d’une personne habitant le canton de Genève, d’en aviser immédiatement l’administration de l’enregistrement et du
 timbre ainsi que le juge de paix, même si l’acte de décès n’a pas encore été dressé.
@@ -693,6 +697,7 @@ du code des obligations.
 
 Titre VIII Pénalités
 Art. 49(19) Inobservation des délais de déclaration
+
 Celui qui, tenu par la présente loi de déposer une déclaration de succession, n’accomplit pas cette formalité dans les délais prescrits, alors même qu’il résulte de l’état de cette
 succession qu’elle n’est passible d’aucun droit, est passible d’une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
 Art. 50 Fraude
@@ -700,7 +705,6 @@ Art. 50 Fraude
 Cas
 
 2 Se rend notamment coupable de fraude celui qui, en vue de frustrer l’Etat :
-
 a) n’indique pas, n’indique que d’une manière incomplète ou évalue sciemment d’une manière fausse l’état des biens délaissés;
 b) élude les obligations qui lui incombent dans les procédures prévues aux articles 44 à 47;
 c) indique sciemment un régime matrimonial ou des reprises non conformes au droit applicable;
@@ -780,12 +784,12 @@ Maintien du droit de recours de l’Etat
 3 Le fait, par l’administration de l’enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n’emporte pas renonciation par l’Etat au droit de recourir aux
 instances compétentes.
 Art. 61A(19) Intérêts
+
 1 Le montant des droits (y compris les centimes additionnels) porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts
 des personnes physiques et des personnes morales, du 26 juin 2008, dès l’expiration des délais prescrits à l’article 60, alinéa 1. (31)
 2 L’intérêt se calcule sur tous les montants impayés à l’expiration de ces délais, pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
 Art. 62(19) Sommation de payer avec surtaxe
 1 Les débiteurs qui ne se sont pas acquittés de leurs droits (y compris les centimes additionnels), intérêts, amendes, pénalités, frais, débours et émoluments selon décision entrée en
-
 force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû, sans qu’il soit besoin d’un rappel préalable.
 2 Le directeur de l’administration de l’enregistrement et du timbre leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant
 qu’à défaut de paiement l’administration de l’enregistrement et du timbre procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
@@ -869,12 +873,12 @@ Art. 72 Prolongation de délais
 empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les dix jours après la disparition de l’empêchement.
 2 (32)
 3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
+
 4 La commission de recours en matière administrative statue sur la prolongation du délai en matière de recours tardif. (32)
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 Art. 73 Prescription en matière fiscale
 1 Les droits de l’Etat résultant de l’assujettissement aux droits de succession se prescrivent par :
 a) deux ans et trois mois à compter du jour du décès, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de la succession, d’une erreur de calcul
-
 ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit; (14)
 b) deux ans à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 10A, alinéa 2; (13)
 c) cinq ans à compter du jour du dépôt de la déclaration de succession à l’administration de l’enregistrement et du timbre, en cas d’omission ou de fausse déclaration des
@@ -898,105 +902,17 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 D 3 25
 
 L sur les droits de succession
 
-Date d'adoption
-
-Entrée en vigueur
-
-26.11.1960
-
-01.01.1961
-
-24.09.1965
-16.03.1967
-25.10.1968
-15.11.1968
-
-06.11.1965
-01.01.1967
-01.01.1969
-28.12.1968
-
-06.12.1968
-
-01.03.1969
-
-29.05.1970
-
-21.06.1970
-
-20.11.1970
-19.02.1971
-01.12.1972
-01.10.1975
-26.04.1979
-17.05.1979
-
-20.11.1970
-03.04.1971
-01.01.1973
-15.11.1975
-01.07.1979
-01.07.1979
-
-07.05.1981
-15.09.1983
-
-01.01.1982
-12.11.1983
-
-01.12.1983
-10.04.1987
-04.11.1988
-25.11.1988
-09.11.1990
-12.02.1993
-
-01.01.1984
-01.08.1987
-01.01.1989
-21.01.1989
-12.01.1991
-01.01.1995
-
-17.09.1993
-28.04.1994
-26.01.1996
-26.04.1996
-11.06.1999
-
-13.11.1993
-25.06.1994
-23.03.1996
-01.01.1997
-01.01.2000
-
-22.09.2000
-04.10.2001
-
-01.01.2001
-01.01.2002
-
-08.02.2004
-
-01.06.2004
-
-17.11.2006
-
-27.01.2007
-
-20.05.2007
-01.06.2008
-26.06.2008
-18.09.2008
-
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
+26.11.1960 01.01.1961
 
 Modifications et commentaire :
 1. n.t. : 33/1
@@ -1048,3 +964,78 @@ a. : 52/2, 52/3, 52/4, 52/7, 73/4
 31. n.t. : 61A/1, 69/1, 69/3, 69/4, 70/1 phr. 1, 74/a
 32. n.t. : 52/9, 67 (note), 67/1, 68/1, 72/4;
 a. : 42/2, 72/2
+33. n. : (d. : 6/2 >> 6/3) 6/2;
+n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition
+des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
+
+24.09.1965
+16.03.1967
+25.10.1968
+15.11.1968
+
+06.11.1965
+01.01.1967
+01.01.1969
+28.12.1968
+
+06.12.1968 01.03.1969
+
+29.05.1970 21.06.1970
+20.11.1970
+19.02.1971
+01.12.1972
+01.10.1975
+26.04.1979
+17.05.1979
+
+20.11.1970
+03.04.1971
+01.01.1973
+15.11.1975
+01.07.1979
+01.07.1979
+
+07.05.1981 01.01.1982
+15.09.1983 12.11.1983
+01.12.1983
+10.04.1987
+04.11.1988
+25.11.1988
+09.11.1990
+12.02.1993
+
+01.01.1984
+01.08.1987
+01.01.1989
+21.01.1989
+12.01.1991
+01.01.1995
+
+17.09.1993
+28.04.1994
+26.01.1996
+26.04.1996
+11.06.1999
+
+13.11.1993
+25.06.1994
+23.03.1996
+01.01.1997
+01.01.2000
+
+22.09.2000 01.01.2001
+04.10.2001 01.01.2002
+08.02.2004 01.06.2004
+
+17.11.2006 27.01.2007
+20.05.2007
+01.06.2008
+26.06.2008
+18.09.2008
+
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+
+27.09.2009 01.01.2010
