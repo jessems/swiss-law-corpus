@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "831.110"
 title: "Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2007-05-29"
-source: "https://www.lexfind.ch/tolv/102298/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102305/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19840"
 format: "pdf"
 ---
+
+9.2.1.1.1: R generale della legge cantonale di applicazione della legge federale sulla protezione
+dell'ambiente (RLaLPAmb) - 17 maggio 2005
 
 9.2.1.1.1
 Regolamento
@@ -42,6 +45,11 @@ d) è responsabile dei compiti di informazione e consulenza giusta l’art. 8 La
 e) è l’autorità competente ad esercitare il diritto di ricorso spettante al Cantone giusta l’art. 56 LPAmb;
 f) è l’autorità competente ad accollare i costi delle misure di sicurezza ai sensi dell’art. 59 LPAmb;
 g) esercita la sorveglianza ed è competente ad ordinare i provvedimenti di cui all’art. 26 cpv. 3 LaLPAmb.
+Divisione dell’ambiente
+[1]
+Art. 2a
+La Divisione dell’ambiente è competente per il perseguimento e il giudizio delle contravvenzioni
+di cui all’art. 27 cpv. 2 LaLPAmb.
 Servizio della protezione dell’ambiente: SPAAS
 1
 Art. 3
@@ -51,9 +59,8 @@ in generale il Dipartimento nello svolgimento di tutti i compiti e di tutte le c
 attribuiti.
 2
 Essa può emanare le opportune direttive nell’ambito della protezione dell’ambiente.
-3
-La SPAAS è competente per il perseguimento e il giudizio delle contravvenzioni di cui all’art. 27 cpv. 2
-LaLPAmb.
+3 [2]
+…
 Titolo II
 Rapporto cantonale sulla protezione dell’ambiente
 e piani dei provvedimenti
@@ -66,12 +73,12 @@ a) raccoglie i dati sullo stato e sull’evoluzione del carico inquinante e info
 dell’ambiente nel Cantone;
 b) ﬁssa, in modo coordinato ed integrato, gli obiettivi e le priorità a medio e lungo termine della politica di
 protezione dell’ambiente nei vari settori, promuovendo i principi dello sviluppo sostenibile e dell’uso
+
 parsimonioso delle risorse;
 c) informa sui provvedimenti adottati, sui loro risultati e sui provvedimenti previsti.
 2
 Il Rapporto cantonale è coordinato con le altre politiche settoriali del Cantone e con i relativi strumenti
 pianificatori e finanziari.
-
 Piani dei provvedimenti:
 a) contenuto
 1
@@ -140,16 +147,18 @@ dell’esame e sulla base delle tariffe SIA.
 L’allegato 1 può stabilire tasse più precise.
 Titolo V
 Disposizioni transitorie e finali
+
 Regolamenti comunali
 Art. 11
 I Comuni provvedono ad adattare i regolamenti comunali conformemente all’art. 28 LaLPAmb
 entro due anni dall’entrata in vigore del presente regolamento.
-
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra in vigore1)unitamente ai suoi allegati contemporaneamente alla Legge cantonale di applicazione della
-legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
+[3]
+entra in vigore
+unitamente ai suoi allegati contemporaneamente alla Legge cantonale di applicazione
+della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
 
 Allegato 1: Tasse
 1. Nell’ambito del Regolamento di applicazione dell’Ordinanza contro l’inquinamento atmosferico
@@ -203,24 +212,26 @@ delle acque (del 3 dicembre 1991).
 2. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale contro l’inquinamento fonico
 (ROIF)
 Sono prelevate tasse da fr. 300.-- a fr. 5000.--.
+
 3. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale concernente la protezione
 del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori e dei raggi laser
 Sono prelevate tasse da fr. 300.-- a fr. 1000.--.
 4. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale sulla protezione da
-
 radiazioni non ionizzanti (RORNI)
 Sono prelevate tasse da fr. 300.-- a fr. 5000.--.
 5. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale concernente l’esame
 dell’impatto sull’ambiente (ROEIA)
-Sono prelevate tasse da fr. 300.-- a fr. 10’000.--. 2)
+[4]
+Sono prelevate tasse da fr. 300.-- a fr. 10’000.--.
 
 Pubblicato nel BU 2005, 350.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
+Art. introdotto dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
+Cpv. abrogato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
 Entrata in vigore 1.1.2006 - BU 2005, 341.
-
-2)
-
 Cifra introdotta dal R 20.3.2007; in vigore dal 29.5.2007 - BU 2007, 423.
