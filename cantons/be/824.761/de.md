@@ -1,430 +1,304 @@
 ---
 jurisdiction: "BE"
 number: "824.761"
-title: "Lärmschutz-Verordnung"
+title: "Kantonale Lärmschutzverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104287/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20026"
 format: "pdf"
 ---
 
 824.761
-16. Mai 1990
+14. Oktober 2009
 
-Lärmschutz-Verordnung (KLSV)
+Kantonale Lärmschutzverordnung (KLSV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf
-–
-
-das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (USG [SR 814.01]),
-
-–
-
-die Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV [SR 814.41]),
-
-–
-
-Artikel 144 Absatz 1 des Baugesetzes vom 9. Juni 1985 [BSG 721.0],
-
-–
-
-Artikel 86 Absatz 2 des Gesetzes vom 2. Februar 1964 über Bau und Unterhalt der Strassen
-[Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11] ,
-
-–
-
-Artikel 19 des Einführungsgesetzes vom 17. April 1966 zum Bundesgesetz über die Arbeit in
-Industrie, Gewerbe und Handel [Aufgehoben durch G vom 4. 11. 1992 über die Arbeit, Betriebe und
-Anlagen; BSG 832.01],
-
-–
-
-Artikel 82 des Gesetzes vom 4. Mai 1969 über Handel, Gewerbe und Industrie [BSG 930.1],
-
-–
-
-Artikel 18 Absatz 2 des Gesetzes vom 4. Mai 1969 über den öffentlichen Verkehr [Aufgehoben
-durch G vom 16. 9. 1993 über den öffentlichen Verkehr; BSG 762.4],
-
-auf Antrag der Direktion für Verkehr, Energie und Wasser (VEWD),
+gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
+(Umweltschutzgesetz, USG) [SR 814.01], Artikel 45 der Lärmschutz-Verordnung des Bundes vom 15.
+Dezember 1986 (LSV) [SR 814.41], Artikel 12 der Verordnung des Bundes vom 28. Februar 2007 über den
+Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und
+Laserstrahlen (Schall- und Laserverordnung, SLV) [SR 814.49] sowie Artikel 63 des Polizeigesetzes vom
+8. Juni 1997 (PolG) [BSG 551.1],
+auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
-1. Allgemeine Bestimmungen
+1. Allgemeines
 Art. 1
-Geltungsbereich
-Die vorliegende Verordnung regelt die Einführung der Lärmschutz-Vorschriften des Bundesgesetzes über
-den Umweltschutz (USG [SR 814.01]) und der gestützt darauf erlassenen Lärmschutzverordnung (LSV
-[SR 814.41]).
-Art. 2
-Kantonale Fachstellen
-1 Kantonale Fachstellen im Sinne von Artikel 42 USG [SR 814.01] sind
-
+Gegenstand
+Diese Verordnung regelt die Zuständigkeiten beim Vollzug des öffentlich-rechtlichen Lärmschutzes, des
+Schutzes vor Erschütterungen sowie des Schutzes vor Laserstrahlen nach
 a
 
-für Strassenlärm: das Tiefbauamt;
+dem Umweltschutzgesetz und der Lärmschutz-Verordnung des Bundes,
 
 b
 
-für Eisenbahn- und Fluglärm, für Lärm touristischer Anlagen und für Lärm der konzessionierten
-Schiffahrt: das Amt für öffentlichen Verkehr;
+der kantonalen Polizeigesetzgebung,
 
 c
 
-für Industrie- und Gewerbelärm: das Amt für Berner Wirtschaft (beco) [Fassung vom 26. 2. 2003] ;
+der Schall- und Laserverordnung des Bundes.
+
+Art. 2
+Vollzugsbehörden
+1 Die nach der besonderen Gesetzgebung zuständigen Behörden vollziehen die in Artikel 1 genannten
+
+Erlasse in den entsprechenden Verfahren.
+2 Vorbehalten bleiben die besonderen Zuständigkeiten gestützt auf Artikel 6 ff.
+
+2. Fachstellen
+Art. 3
+Kantonale Fachstellen
+1 Die Fachstellen beraten die Bevölkerung sowie die Behörden und erstatten Amtsberichte in den
+
+entsprechenden Verfahren.
+2 Kantonale Fachstellen für Lärm, Baulärm und Erschütterungen sind
+
+a
+
+bei Strassen (Anhang 3 LSV): das Tiefbauamt (TBA),
+
+b
+
+bei Eisenbahnen und zivilen Flugplätzen (Anhänge 4 und 5 LSV): das Amt für öffentlichen
+Verkehr (AöV),
+
+c
+
+bei Industrie- und Gewerbeanlagen (Anhang 6 LSV): das Amt für Berner Wirtschaft (beco),
 
 d
 
-für Schiesslärm und Lärm von Anlagen der Landesverteidigung: das Amt für Gemeinden und
-Raumordnung [Fassung vom 29. 10. 2008] .
+bei Schiessanlagen und Anlagen, die dem Bundesgesetz vom 3. Februar 1995 über die Armee
+und die Militärverwaltung (Militärgesetz, MG) [SR 510.10] unterstehen (Anhänge 7 und 8 LSV):
+das Amt für Gemeinden und Raumordnung (AGR),
 
 e
 
-für Baulärm sowie für Lärm aus dem Betrieb von Motorfahrzeugen, Motorsportanlagen,
-beweglichen Geräten und Maschinen: Polizeikommando, Verkehrsabteilung;
+bei Anlagen des Gastgewerbes sowie Veranstaltungs- und Alltagslärm: die Kantonspolizei
+(KAPO).
 
-f
+3 Kantonale Fachstelle für den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
 
-für Lärm der Kleinschiffahrt: das Strassenverkehrs- und Schiffahrtsamt;
-
-2 Soweit nachstehend oder in anderen Erlassen keine besonderen Vorschriften über die Zuständigkeit
-
-bestehen, obliegt diesen Fachstellen für den ihnen zugeordneten Bereich der Vollzug aller Vorschriften im
-Zusammenhang mit Lärm.
-Art. 3
-Koordination
-Die Koordination und Beratung ressortübergreifender Lärmschutzprobleme obliegt einem Fachausschuss
-für Lärmfragen unter der Leitung des Amts für Umweltkoordination und Energie [Fassung vom 26. 10.
-2005]. Jede Umweltschutzfachstelle im Sinne von Artikel 2 delegiert einen Vertreter.
-
+Schalleinwirkungen und Laserstrahlen ist die Kantonspolizei.
 Art. 4
-Gemeinden
-a Vollzug der LSV
-1 Die Zuständigkeit der Gemeinden zum Vollzug der LSV [SR 814.41] ergibt sich aus den nachstehenden
+Koordination unter den Fachstellen
 
-Vorschriften.
-2 Die Direktionen können weitere Aufgaben an Gemeinden, die über die erforderliche
+1 Die Koordination unter den kantonalen Fachstellen obliegt dem Fachausschuss Lärm unter der Leitung
 
-Verwaltungsorganisation verfügen, übertragen.
+des Amtes für Umweltkoordination und Energie (AUE).
+2 Die kantonalen Fachstellen delegieren je eine Vertreterin oder einen Vertreter in den Fachausschuss
+
+Lärm.
+3 Der Fachausschuss kann kommunale Fachstellen, denen Aufgaben der kantonalen Fachstellen
+
+übertragen worden sind, zu seinen Beratungen beiziehen.
 Art. 5
-b Ortspolizei
-Die Gemeinden sind zur Lärmbekämpfung im Rahmen der Ortspolizei zuständig, soweit die Aufgabe
-nachstehend nicht einer anderen Behörde übertragen ist.
-2. Empfindlichkeitsstufen
+Übertragung an Gemeinden
+1 Die nach Artikel 3 sachlich zuständige Direktion kann Gemeinden mit ausgebauter
+
+Umweltschutzverwaltung mit deren Einverständnis bestimmte Aufgaben der kantonalen Fachstellen
+übertragen.
+2 Die Delegation von Verfügungskompetenzen bedarf einer Grundlage im Gesetz.
+
+3. Besondere Zuständigkeiten
+3.1 Ausnahmebewilligungen für die Erschliessung von Bauzonen und Baubewilligungen in
+lärmbelasteten Gebieten
 Art. 6
-Generelle Zuordnung
-Die generelle Zuordnung der Empfindlichkeitsstufen zu den Nutzungszonen (Art. 44 Abs. 1 LSV [SR
-814.41]) erfolgt im Planerlassverfahren nach der Baugesetzgebung.
+Das Amt für Gemeinden und Raumordnung
+a
 
+gestattet Ausnahmen für die Erschliessung kleiner Teile von Bauzonen im Sinne von Artikel 30
+zweitem Satz LSV,
+
+b
+
+erteilt Zustimmungen im Sinne von Artikel 31 Absatz 2 LSV.
+
+3.2 Strassenverkehrslärm
 Art. 7
-Bestimmung im Einzelfall
-1 Zuständig zur Bestimmung der Empfindlichkeitsstufen im Einzelfall (Art. 44 Abs. 3 LSV [SR 814.41]) ist
+Zuständigkeit in besonderen Fällen
+1 Beim Neubau, der Änderung oder der Sanierung von Strassen ist das Tiefbauamt zuständig für
 
 a
 
-für die Erstellung, wesentliche Änderung oder Sanierung ortsfester Anlagen (Art. 2 Abs. 1 LSV)
-das Amt für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008] ;
-
-b
-
-in allen anderen Fällen die Baubewilligungsbehörde.
-
-2 Die Gemeinde und die betroffenen Nachbarn sind anzuhören.
-
-Art. 8
-Anhörung des BUWAL
-Die Anhörung des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL) bei Zonen in der Umgebung
-bestehender Anlagen des Bundes (Art. 44 Abs. 4 LSV [SR 814.41]) erfolgt durch das Amt für Gemeinden
-und Raumordnung [Fassung vom 29. 10. 2008] .
-3. Bauzonen und Baubewilligungen
-Art. 9
-Anforderungen an Bauzonen
-1 Die Ausscheidung neuer sowie die Überprüfung und Anpassung bestehender Bauzonen (Art. 24 USG
-
-[SR 814.01], Art. 29–30 LSV [SR 814.41]) erfolgt im Planerlassverfahren nach der Baugesetzgebung.
-2 Die Planungs- und Baubewilligungsbehörden sorgen dafür, dass Bauzonen, die den Anforderungen des
-
-Lärmschutzes nicht genügen, nach Massgabe von Artikel 30 LSV [SR 814.41] erschlossen werden.
-Art. 10
-Baubewilligung in lärmbelasteten Gebieten
-1 Zuständig zur Erteilung von Baubewilligungen in lärmbelasteten Gebieten (Art. 22 USG [SR 814.01], Art.
-
-31 Abs. 1 LSV [SR 814.41]) ist die Baubewilligungsbehörde.
-2 Bei Nichteinhaltung der Immissionsgrenzwerte (Art. 31 Abs. 2 LSV) ist zur Erteilung der Baubewilligung
-
-die Zustimmung des Amtes für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008] erforderlich.
-Dabei kann das Amt für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008] im Einzelfall auch
-Anforderungen an die Schalldämmung der Aussenbauteile (Art. 32 Abs. 2 LSV) festlegen.
-Art. 11
-Schallschutz bei neuen Gebäuden
-
-Zuständig zum Vollzug der Vorschriften über den Schallschutz an neuen Gebäuden (Art. 21 USG [SR
-814.01], Art. 32–35 LSV [SR 814.41]) ist die Baubewilligungsbehörde.
-
-4. Strassenverkehrslärm
-Art. 12
-Errichtung, Änderung und Sanierung von Strassen, Schallschutz
-1 Der Vollzug der Vorschriften über die Errichtung, Änderung und Sanierung von Strassen sowie
-
-entsprechender Schallschutzmassnahmen (Art. 7–18 LSV [SR 814.41]) obliegt, soweit in Absatz 2 nichts
-anderes bestimmt ist,
-a
-
-für National- und Staatsstrassen dem Tiefbauamt;
-
-b
-
-für Gemeindestrassen und öffentliche Strassen privater Eigentümer den Gemeinden.
-
-2 Dem Tiefbauamt obliegt bei der Errichtung, Änderung und Sanierung von Strassen aller Kategorien
-
-a
-
-die Gewährung von Erleichterungen (Art. 17 und 25 Abs. 2 USG [SR 814.01], Art. 7 Abs. 2 und
-Art. 14 LSV);
+die Gewährung von Erleichterungen im Sinne von Artikel 17 und 25 Absatz 2 USG sowie Artikel 7
+Absatz 2 und Artikel 14 LSV,
 
 b
 
 die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz an den vom Lärm
-betroffenen Gebäuden (Art. 10 Abs. 2 und Art. 15 Abs. 2 LSV);
+betroffenen Gebäuden im Sinne von Artikel 10 Absatz 2 und Artikel 15 Absatz 2 LSV,
 
 c
 
 die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom Lärm betroffenen
-Gebäuden zu treffen (Art. 10 Abs. 3 und Art. 15 Abs. 3 LSV).
+Gebäuden zu treffen im Sinne von Artikel 10 Absatz 3 und Artikel 15 Absatz 3 LSV.
 
-3 Das Tiefbauamt holt in den in Absatz 2 genannten Fällen den Mitbericht des Fachausschusses für
+2 Bei Kantonsstrassen holt das Tiefbauamt vor seinem Entscheid über Erleichterungen den Fachbericht
 
-Lärmfragen ein, sofern eine National- oder Staatsstrasse betroffen ist.
-Art. 13
-Ermittlung und Beurteilung der Aussenlärmimmissionen
-1 Die Ermittlung des Strassenverkehrslärms (Art. 36 LSV [SR 814.41]), die Erstellung des
+des Fachausschusses Lärm ein.
+3 Bei Bauvorhaben betreffend Kantonsstrassen, die der Umweltverträglichkeitsprüfung unterliegen,
 
-Lärmbelastungskatasters (Art. 37 Abs. 1 und 2 LSV) und die Beurteilung des ermittelten
-Strassenverkehrslärms (Art. 40 LSV) obliegen
+beurteilt der Fachausschuss Lärm, ob das Projekt den Vorschriften über den Lärm entspricht.
+Art. 8
+Ermittlung der Lärmimmissionen
+Die Ermittlung des Strassenverkehrslärms und die Erstellung der Lärmbelastungskataster für Strassen im
+Sinne von Artikel 36 und 37 LSV obliegen
 a
 
-für National- und Staatsstrassen dem Tiefbauamt;
+für Kantonsstrassen dem Tiefbauamt,
 
 b
 
-für Gemeindestrassen und öffentliche Strassen privater Eigentümer den Gemeinden.
+für Gemeindestrassen und Privatstrassen im Gemeingebrauch den Gemeinden.
 
-2 Der Verkehr mit den Bundesbehörden (Art. 37 Abs. 3 LSV [SR 814.41]) obliegt dem Tiefbauamt.
+Art. 9
+Sanierungen und Schallschutzmassnahmen
+1 Die Planung der Sanierung von Strassen und Schallschutzmassnahmen im Sinne von Artikel 17 LSV
+
+obliegt
+
+a
+
+für Kantonsstrassen dem Tiefbauamt,
+
+b
+
+für Gemeindestrassen und Privatstrassen im Gemeingebrauch den Gemeinden.
+
+2 Das Tiefbauamt führt die Aufsicht über die Gemeinden. Es kann eine Gemeinde anweisen, den
+
+Anforderungen des Bundesrechts genügende Sanierungsprojekte zu erstellen.
+Art. 10
+Bundesbeiträge an Sanierungen und Schallschutzmassnahmen
+1 Das Tiefbauamt ist zuständig für den Abschluss der Programmvereinbarung mit dem Bund über
+
+Sanierungen und Schallschutzmassnahmen an übrigen Strassen im Sinne von Artikel 21 Absatz 1
+Buchstabe b LSV.
+2 Die Gemeinden übermitteln dem Tiefbauamt ihre Planung nach Artikel 9 Absatz 1 Buchstabe b. Das
+
+Tiefbauamt legt dafür die Form und die Fristen fest.
+3 Das Tiefbauamt übermittelt dem Bund die Übersicht über den Stand der Sanierungen und
+
+Schallschutzmassnahmen an Strassen im Sinne von Artikel 20 Absatz 2 LSV.
+3.3 Eisenbahn- und Fluglärm
+Art. 11
+Muss der Kanton für die Errichtung, Änderung oder Sanierung von Eisenbahnanlagen und Anlagen der
+zivilen Luftfahrt tätig werden, so obliegt dies dem Amt für öffentlichen Verkehr.
+3.4 Industrie- und Gewerbelärm
+Art. 12
+Behördliches Tätigwerden bei Lärmimmissionen
+Müssen die Behörden aufgrund von Klagen über Industrie- und Gewerbelärm tätig werden, so obliegt dies
+a
+
+der nach der Baugesetzgebung zuständigen Behörde, sofern die Immissionen auf eine
+baubewilligungspflichtige Baute oder Anlage zurückzuführen sind,
+
+b
+
+dem Amt für Berner Wirtschaft, sofern die Immissionen auf eine baubewilligungsfreie Baute oder
+Anlage zurückzuführen sind, die in einem Plangenehmigungs- oder
+Betriebsbewilligungsverfahren nach der Industrie- und Gewerbegesetzgebung bewilligt wurde,
+
+c
+
+in allen übrigen Fällen der Gemeinde.
+
+Art. 13
+Zuständigkeit in besonderen Fällen
+Beim Neubau und bei der Änderung von Anlagen, deren Lärm nach Anhang 6 der LSV beurteilt wird, ist
+das Amt für Berner Wirtschaft zuständig für
+a
+
+die Gewährung von Erleichterungen im Sinne von Artikel 25 Absatz 2 USG sowie Artikel 7 Absatz
+2 LSV,
+
+b
+
+die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz an den vom Lärm
+betroffenen Gebäuden im Sinne von Artikel 10 Absatz 2 LSV,
+
+c
+
+die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom Lärm betroffenen
+Gebäuden zu treffen im Sinne von Artikel 10 Absatz 3 LSV.
 
 Art. 14
-Sanierungsprogramme
-1 Die Erstellung der Sanierungsprogramme (Art. 19 LSV [SR 814.41]) obliegt
-
+Sanierungen und Schallschutzmassnahmen
+Verfügungen über die Sanierung von Anlagen, die nach Anhang 6 der LSV beurteilt werden, trifft
 a
 
-für National- und Staatsstrassen dem Tiefbauamt;
+die nach der Baugesetzgebung zuständige Behörde im Rahmen eines Baubewilligungs- oder
+Baupolizeiverfahrens,
 
 b
 
-für Gemeindestrassen und öffentliche Strassen privater Eigentümer den Gemeinden.
+das Amt für Berner Wirtschaft im Rahmen eines Plangenehmigungs- oder
+Betriebsbewilligungsverfahrens gestützt auf die Industrie- und Gewerbegesetzgebung,
 
-2 Das Tiefbauamt führt die Aufsicht über die Errichtung der Sanierungsprogramme durch die Gemeinden.
+c
 
-Es kann eine Gemeinde anweisen, ein Sanierungsprogramm zu erstellen (Art. 19 LSV).
-3 Die Sanierungspläne der Gemeinden sind vom Tiefbauamt zu genehmigen.
-4 Das Tiefbauamt reicht die Sanierungsprogramme beim Bundesamt für Umwelt, Wald und Landschaft
+die Gemeinde, sofern kein Verfahren nach den Buchstaben a oder b stattfindet.
 
-ein.
+Das Amt für Berner Wirtschaft ist jedoch in jedem Fall zuständig für
+a
+
+die Gewährung von Erleichterungen im Sinne von Artikel 17 USG und Artikel 14 LSV,
+
+b
+
+die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz an den vom Lärm
+betroffenen Gebäuden im Sinne von Artikel 15 Absatz 2 LSV,
+
+c
+
+die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom Lärm betroffenen
+Gebäuden zu treffen im Sinne von Artikel 15 Absatz 3 LSV.
+
+3.5 Schiessanlagen in kantonaler Zuständigkeit
 Art. 15
-Mehrjahrespläne für die Strassensanierung
-1 Die Erstellung der Mehrjahrespläne für die Strassensanierung (Art. 24 Abs. 1 LSV [SR 814.41]) obliegt
-
-a
-
-für National- und Staatsstrassen dem Tiefbauamt;
-
-b
-
-für Gemeindestrassen und öffentliche Strassen privater Eigentümer den Gemeinden.
-
-2 Das Tiefbauamt vollzieht im übrigen die Vorschriften über die Mehrjahrespläne für die
-
-Strassensanierung (Art. 24–28 LSV). Soweit Gemeindestrassen oder öffentliche Strassen privater
-
-Eigentümer betroffen sind, hört es die Gemeinden an.
-5. Eisenbahn- und Fluglärm
+Ermittlung der Lärmimmissionen
+Die Ermittlung der Lärmimmissionen im Sinne von Artikel 36 LSV für Schiessanlagen obliegt dem Amt für
+Gemeinden und Raumordnung.
 Art. 16
-Das Amt für öffentlichen Verkehr sorgt für
-a
-
-den Vollzug der Vorschriften über die Anordnung und über die Verteilung der Kosten von
-Schallschutzmassnahmen bei der Errichtung neuer oder Änderung bestehender
-Eisenbahnanlagen und ziviler Flugplätze (Art. 10 und 11 LSV [SR 814.41]);
-
-b
-
-den Vollzug der Vorschriften über die Anordnung von Schallschutzmassnahmen bei der
-Sanierung von Eisenbahnanlagen und zivilen Flugplätzen (Art. 15 und 20 LSV).
-
-6. Lärm touristischer Anlagen
+Sanierungen und Schallschutzmassnahmen
+Verfügungen über die Sanierung von Schiessanlagen, in diesem Zusammenhang gewährte
+Erleichterungen und dabei angeordnete Schallschutzmassnahmen im Sinne der Artikel 13 bis 18 LSV trifft
+das Amt für Gemeinden und Raumordnung.
+3.6 Militärische Anlagen
 Art. 17
-Das Amt für öffentlichen Verkehr sorgt für den Vollzug der Vorschriften über die Emissionsbegrenzungen
-(Art. 4, 7–12 LSV [SR 814.41]), über die Sanierungen und Schallschutzmassnahmen (Art. 13–18 LSV)
-sowie über die Ermittlung der Lärmimmissionen (Art. 36 und 40 LSV) von touristischen Anlagen (kantonal
-konzessionierte Seilbahnen, Skilifte, Schräglifte), soweit dafür nicht eine andere Behörde zuständig ist.
-7. Industrie- und Gewerbelärm
+Muss der Kanton für die Errichtung, Änderung oder Sanierung von militärischen Anlagen tätig werden, so
+obliegt dies dem Amt für Gemeinden und Raumordnung.
+3.7 Immissionen nach der Schall- und Laserverordnung des Bundes
 Art. 18
-Errichtung neuer und Änderung bestehender Anlagen
-1 Der Vollzug der Vorschriften über die Errichtung neuer und die Änderung bestehender Industrie- und
-
-Gewerbeanlagen (Art. 7–12 LSV [SR 814.41]) erfolgt, soweit in Absatz 2 nichts anderes bestimmt ist,
-a
-
-für industrielle Anlagen im Rahmen des Plangenehmigungsverfahrens;
-
-b
-
-für gewerbliche Anlagen, gestützt auf einen Mitbericht des beco [Fassung vom 26. 2. 2003] , im
-Rahmen des Gewerbebewilligungsverfahrens;
-
-c
-
-für andere Anlagen im Rahmen des Baubewilligungsverfahrens.
-
-2 Das beco [Fassung vom 26. 2. 2003] ist bei der Errichtung neuer und der Änderung bestehender
-
-Industrie- und Gewerbeanlagen zuständig für
-a
-
-die Gewährung von Erleichterungen (Art. 25 Abs. 2 USG [SR 814.01] Art. 7 Abs. 2 LSV);
-
-b
-
-die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz an den vom Lärm
-betroffenen Gebäuden (Art. 10 Abs. 2 LSV);
-
-c
-
-die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom Lärm betroffenen
-Gebäuden zu treffen (Art. 10 Abs. 3 LSV).
-
+Die Kontrolle der Einhaltung der Vorschriften der Schall- und Laserverordnung des Bundes obliegt der
+Kantonspolizei.
+4. Rechtspflege
 Art. 19
-Ermittlung der Aussenlärmimmissionen
-Der Vollzug der Vorschriften über die Ermittlung und Beurteilung von Lärmimmissionen (Art. 36 und 40
-LSV [SR 814.41]) obliegt, soweit in Artikel 2 nichts anderes bestimmt ist,
-a
-
-für Anlagen, deren Erstellung oder Änderung einer Plangenehmigung oder einer
-Gewerbebewilligung bedarf, dem beco [Fassung vom 26. 2. 2003] ;
-
-b
-
-für die übrigen Anlagen der Gemeinde.
-
-Art. 20
-Sanierungen und Schallschutz
-1 Der Vollzug der Vorschriften über die Sanierung und den Schallschutz (Art. 13–18 LSV [SR 814.41])
-
-obliegt, soweit in Absatz 2 nichts anderes bestimmt ist,
-a
-
-für Anlagen, deren Erstellung oder Änderung einer Plangenehmigung oder einer
-Gewerbebewilligung bedarf, dem beco [Fassung vom 26. 2. 2003] ;
-
-b
-
-für die übrigen Anlagen der Gemeinde.
-
-2 Dem beco [Fassung vom 26. 2. 2003] obliegt bei der Sanierung von industriellen und gewerblichen
-
-Anlagen in jedem Fall
-a
-
-die Gewährung von Erleichterungen (Art. 17 USG [SR 814.01], Art. 14 LSV);
-
-b
-
-die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz an den vom Lärm
-betroffenen Gebäuden (Art. 15 Abs. 2 LSV);
-
-c
-
-die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom Lärm betroffenen
-Gebäuden zu treffen (Art. 15 Abs. 3 LSV).
-
-8. Schiessanlagen
-Art. 21
-Das Amt für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008] sorgt im Einvernehmen mit der
-Kantonalen Militärdirektion für den Vollzug der Vorschriften über die Emissionsbegrenzungen (Art. 4, 7–12
-LSV [SR 814.41]), über die Sanierungen (Art. 13–18 und 20 LSV) sowie über die Ermittlung von
-Lärmimmissionen (Art. 36 und 40 LSV) bei Schiessanlagen.
-9. Anlagen der Landesverteidigung
-Art. 22
-Das Amt für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008] sorgt für
-a
-
-den Vollzug der Vorschriften über die Anordnung und über die Verteilung der Kosten von
-Schallschutzmassnahmen bei der Errichtung neuer oder Änderung bestehender Anlagen der
-Landesverteidigung (Art. 10 und 11 LSV [SR 814.41]);
-
-b
-
-den Vollzug der Vorschriften über die Anordnung von Schallschutzmassnahmen bei der
-Sanierung von Anlagen der Landesverteidigung (Art. 15 und 20 LSV);
-
-10. Verfahren
-Art. 23
-Anknüpfung an bestehende Verfahren
-1 Soweit die Lärmvorschriften im Rahmen eines bestehenden Verfahrens durchgesetzt werden, gelten die
-
-Vorschriften dieses Verfahrens.
-2 Wird in dieser Verordnung auf das Baubewilligungsverfahren oder die Baubewilligungsbehörde
-
-verwiesen und ist das Baubewilligungsverfahren durch ein anderes Verfahren ersetzt (Art. 1 Abs. 3 BauG
-[BSG 721.0]), gelten sinngemäss die Vorschriften und Zuständigkeiten des anderen Verfahrens.
-Art. 24
-Sanierungen
-1 Die zuständige Behörde verfügt die Sanierung und setzt dem Sanierungspflichtigen unter Hinweis auf
-
-Absatz 2 eine angemessene Frist.
-2 Wird die Anlage nicht innert der gesetzten Frist saniert, verfügt die zuständige Behörde die
-
-Einschränkung der lärmverursachenden Tätigkeit oder die Stillegung der Anlage.
-Art. 25
-Schallschutzmassnahmen
-1 Die zuständige Behörde verfügt die notwendigen Schallschutzmassnahmen und setzt den Eigentümern
-
-der lärmbelasteten Gebäude unter Hinweis auf Absatz 2 eine angemessene Frist zur Ausführung.
-2 Kommt der Eigentümer des lärmbelasteten Gebäudes den Anordnungen nicht innert Frist nach, lässt die
-
-zuständige Behörde die Schallschutzmassnahmen auf seine Kosten durch Dritte vornehmen.
-Art. 26 [Fassung vom 29. 10. 2008]
-Rechtspflege
 1 Verfügungen kantonaler Behörden können nach den Vorschriften des Gesetzes vom 23. Mai 1989 über
 
-die Verwaltungsrechtspflege (VRPG [BSG 155.21]) angefochten werden.
-2 Gegen Verfügungen der Gemeindebehörden kann bei der zuständigen kantonalen Fachdirektion
+die Verwaltungsrechtspflege (VRPG) [BSG 155.21] angefochten werden.
+2 Verfügungen der Gemeindebehörden, die sich auf die Baugesetzgebung stützen, können nach den
 
-Beschwerde erhoben werden. Die Zuständigkeit ergibt sich aus Artikel 2 Absatz 1; das Verfahren richtet
-sich nach dem VRPG.
-11. Schlussbestimmungen
-Art. 27 [Fassung vom 22. 2. 1995]
-Gebühren
-Die Gebühren richten sich nach der Verordnung über die Gebühren der Kantonsverwaltung [BSG 154.21].
-Art. 28
+Vorschriften der Baugesetzgebung angefochten werden.
+3 Andere Verfügungen der Gemeindebehörden können bei der nach Artikel 3 sachlich zuständigen
+
+Direktion angefochten werden.
+5. Schlussbestimmungen
+Art. 20
+Aufhebung eines Erlasses
+Die Lärmschutz-Verordnung vom 16. Mai 1990 (KLSV) (BSG 824.761) wird aufgehoben.
+Art. 21
 Inkrafttreten
-Diese Verordnung tritt am 1. September 1990 in Kraft.
-Bern, 16. Mai 1990
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+Bern, 14. Oktober 2009
 Im Namen des Regierungsrates
-Der Präsident: Augsburger
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Vom Bundesrat genehmigt am 26. Juni 1990
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt
+
+am 3. Dezember 2009
 Anhang
-16.5.1990 V
-GS 1990/260, in Kraft am 1. 9. 1990
-Änderungen
-22.2.1995 V
-über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
-26.2.2003 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
-2003
-26.10.2005 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
-Kraft am 1. 1. 2006
-29.10.2008 V
-BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–116, in Kraft am 1. 1. 2010
