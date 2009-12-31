@@ -3,137 +3,27 @@ jurisdiction: "LU"
 number: "38b"
 title: "Verordnung zum Datenschutzgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54165/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/54169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10181"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-38b
-
-Titel
-
-Verordnung zum Datenschutzgesetz
-
-Abkürzung
-Datum
-
-26. Februar 1991
-
-Inkrafttreten
-
-1. März 1991
-
-Fundstelle
-
-K 1991 522 und G 1991 106
-
-Änderungen
-
-Tabelle (20KB)
-
-Rechtstext
-
-HTML
-
-PDF (102KB)
-
-Tabelle der Änderungen der Verordnung zum Datenschutzgesetz vom 26. Februar 1991 (G 1991
-106)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-25. 8. 92
-19. 11. 02
-
-K 1992 1896
-—
-
-G 1992 269
-G 2002 521
-
-3.
-4.
-
-Änderung
-18. 10. 05
-—
-Verordnung über 15. 6. 07
-—
-die Errichtung, Organisation und
-Finanzierung der zentralen Statistikstelle
-Änderung
-4. 9. 07
-—
-
-§8
-Ingress
-§ 12a
-§3
-§3
-
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-§4
-Ingress
-§ 8a
-
-aufgehoben
-geändert
-eingefügt
-
-5.
-
-G 2005 328
-G 2007 208
-
-G 2007 291
-
-1
-
-SRL Nr. 38b
+Nr. 38b
 Verordnung
 zum Datenschutzgesetz
-vom 26. Februar 1991*
+vom 26. Februar 1991* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 19901,2
+gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990 1, 2
 beschliesst:
 
 §1
 
 Unbefugtes Bearbeiten
+
 Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des
-Datenschutzgesetzes3, gegen geschriebenes und ungeschriebenes Verfassungsrecht des
+Datenschutzgesetzes 3, gegen geschriebenes und ungeschriebenes Verfassungsrecht des
 Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
 
 §2
@@ -145,8 +35,10 @@ Personengesellschaften des Handelsrechts sind die Kollektivgesellschaft und die 
 § 34
 
 Unterstellte Gemeinwesen
+
 Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die
-Gebäudeversicherung des Kantons Luzern, die Universität Luzern und die Lustat Statistik Luzern als Anstalten dem Datenschutzgesetz unterstellt.
+Gebäudeversicherung des Kantons Luzern, die Universität Luzern, die Lustat Statistik
+Luzern und der Verkehrsverbund Luzern als Anstalten dem Datenschutzgesetz unterstellt.
 
 * K 1991 522 und G 1991 106
 1
@@ -157,7 +49,8 @@ Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem
 3
 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 4
-Fassung gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
+Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem
+1. Januar 2010 (G 2009 309).
 
 2
 
@@ -186,32 +79,35 @@ Die Organe bestimmen die zum Bearbeiten von Daten befugten Personen und deren
 Zugriffsrecht.
 3
 
-Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung6.
+Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung 6.
+4
+Jede Bearbeitung von Daten von verknüpften Datenbanken ist zu protokollieren. Die
+Zugriffsprotokolle sind mindestens ein Jahr aufzubewahren. Sie dürfen nur vom Beauftragten für den Datenschutz oder bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden Stelle eingesehen werden. 7
 
 §7
 
 Bekanntgeben von Personendaten der Polizei
-
-1
-
 Soweit nicht ein Rechtssatz dazu verpflichtet oder ermächtigt, dürfen Personendaten,
 die von der Polizei ausserhalb hängiger Strafverfahren zur Verhütung oder Verfolgung
 strafbarer Handlungen bearbeitet werden, nichtpolizeilichen Organen oder Dritten nur
-auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes7 bekanntgegeben werden. Im Gesuch ist darzulegen, dass die
+auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes 8 bekanntgegeben werden. Im Gesuch ist darzulegen, dass die
 Voraussetzungen des § 9 Absatz 1b bzw. des § 10 Absatz 1b des Datenschutzgesetzes
 erfüllt sind.
+1
+
 2
 
 Für das Bekanntgeben bestimmter Personendaten kann der Vorsteher des Justiz- und
-Sicherheitsdepartementes8 seine Befugnis zur Einwilligung an die Polizeikommandanten delegieren.
-
+Sicherheitsdepartementes 9 seine Befugnis zur Einwilligung an die Polizeikommandanten delegieren.
 5
 
 Aufgehoben durch Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291).
-SRL Nr. 39
+SRL Nr. 26a
+Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 443).
+8
 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
 Kraft seit dem 1. Juli 2003 (G 2003 89).
-8
+9
 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
 Kraft seit dem 1. Juli 2003 (G 2003 89).
 6
@@ -230,13 +126,13 @@ Zur Veröffentlichung von Personendaten dürfen bekanntgegeben werden:
 a. für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma
 und Adresse von Personen und Personengesellschaften sowie deren Eigentum an
 Grundstücken am Wohnort oder Sitz;
-b. für das Verzeichnis der Fahrzeughalter9 und Schiffshalter: Name, Vorname oder
-Firma und Adresse von Inhabern eines Kontrollschildes;10
+b. für das Verzeichnis der Fahrzeughalter 10 und Schiffshalter: Name, Vorname oder
+Firma und Adresse von Inhabern eines Kontrollschildes; 11
 c. für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke:
 Name, Vorname, Titel, Beruf, Geburtsjahr, Adresse, Heimatort sowie Funktion von
 Personen, die im öffentlichen Dienst stehen oder gestanden haben;
 d. für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen: Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und
-Trauungen nach Massgabe der Verordnung über das Zivilstandswesen11.
+Trauungen nach Massgabe der Verordnung über das Zivilstandswesen 12.
 2
 
 Vorbehalten bleiben die Sperre von Personendaten gemäss § 11 Absatz 4 des Datenschutzgesetzes und andere rechtmässig zugelassene Ausnahmen von der Veröffentlichung.
@@ -244,7 +140,7 @@ Vorbehalten bleiben die Sperre von Personendaten gemäss § 11 Absatz 4 des Date
 
 Auf das Bekanntgeben der Personendaten gemäss Absatz 1 besteht kein Rechtsanspruch.
 
-§ 8a12
+§ 8a 13
 
 Grenzüberschreitende Bekanntgabe
 
@@ -257,6 +153,7 @@ nach der Bekanntgabe zu erfolgen.
 
 Die Informationspflicht gilt als erfüllt für alle Bekanntgaben, die unter denselben Garantien erfolgen, soweit die Kategorien der Empfänger, der Zweck der Bearbeitung und
 die Datenkategorien unverändert bleiben.
+
 3
 
 Das bekanntgebende Organ trifft angemessene Massnahmen, um sicherzustellen, dass
@@ -268,15 +165,15 @@ Veröffentlichung der Register
 
 Die Register über die Datensammlungen sind öffentlich. Sie sind periodisch nachzuführen.
 
-9
-Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel
-104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01).
 10
+
+Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel 104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01).
 Fassung gemäss Änderung vom 25. August 1992, in Kraft seit dem 1. September 1992 (G 1992 269).
-11
-SRL Nr. 203
 12
+SRL Nr. 201
+13
 Eingefügt durch Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291).
+11
 
 4
 
@@ -296,7 +193,7 @@ Auskunft über Personendaten der Polizei
 1
 
 Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist
-schriftlich beim Kommando der Kantonspolizei zu stellen.
+schriftlich beim Kommando der Luzerner Polizei 14 zu stellen.
 2
 Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann
 der Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft zu erteilen ist.
@@ -312,7 +209,7 @@ Eine eigene Aufsichtsstelle des Gemeinwesens ist durch Reglement oder Gemeindeor
 
 Die Aufsichtsstelle muss fachlich selbständig und unabhängig sein.
 
-§ 12a13
+§ 12a 15
 
 Kosten
 Die Einsichtnahme in Personendaten, die Auskunft über Personendaten sowie deren
@@ -320,6 +217,7 @@ Berichtigung oder Beseitigung sind in der Regel kostenfrei.
 1
 
 2
+
 Kosten können erhoben werden, wenn die Behandlung eines Gesuchs einen unverhältnismässigen Verwaltungsaufwand erfordert oder wenn die betroffene Person wiederholt
 in dieselben Daten Einsicht nimmt oder darüber Auskunft verlangt.
 
@@ -334,6 +232,10 @@ Im Namen des Regierungsrates
 Der Schultheiss: Fellmann
 Der Staatsschreiber: Baumeler
 
-13
+14
 
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 521).
+
+15
