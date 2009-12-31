@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/662"
 title: "Ordonnance du 29 septembre 2006 sur les fonds propres et la répartition des risques des banques et des négociants en valeurs mobilières (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 29 septembre 2006 (Etat le 1er janvier 2009)
+du 29 septembre 2006 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4 al. 2 et 4, art. 4bis, al. 2 et 56 de la loi du 8 novembre 1934
@@ -429,12 +429,13 @@ des valeurs patrimoniales de la banque.
 3 En cas de liquidation, de faillite ou de procédure d’assainissement, ils prennent
 
 rang après l’ensemble des créances non subordonnées de tous les créanciers ordinaires.
-4 Le montant de l’engagement de versement supplémentaire au profit des banques
-
-ayant la forme juridique de la coopérative au sens de l’art. 28, al. 2, est reconnu
-comme fonds propres, nonobstant les al. 1 à 3.
+4 ...6
 
 6
+
+6
+
+Abrogé par le ch. I de l'O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
 
 Ordonnance sur les fonds propres
 
@@ -497,7 +498,7 @@ le bénéfice de l’exercice en cours, limité au montant net après déduction
 la part prévisible des dividendes, dans la mesure où une revue succincte du
 bouclement intermédiaire a été effectuée conformément aux exigences de la
 FINMA et qu’elle porte sur un compte de résultat complet selon l’art. 25a,
-al. 1, de l’ordonnance du 17 mai 1972 sur les banques6 ou selon un standard
+al. 1, de l’ordonnance du 17 mai 1972 sur les banques7 ou selon un standard
 international d’établissement des comptes reconnu.
 
 Art. 19
@@ -513,7 +514,7 @@ lorsque le régime légal des fonds propres de base innovateurs a évolué sensi
 au détriment de la banque. L’initiative du remboursement appartient à la banque. Le
 remboursement est subordonné à l’assentiment de la FINMA.
 
-6
+7
 
 RS 952.02
 
@@ -584,8 +585,7 @@ Art. 22
 
 Parts aux fonds propres des actionnaires minoritaires
 
-Les parts aux fonds propres des actionnaires minoritaires dans des sociétés du
-groupe, consolidées intégralement au sens de l’art. 6, al. 2 et 3, peuvent être incluses
+Les parts aux fonds propres des actionnaires minoritaires dans des sociétés du groupe, consolidées intégralement au sens de l’art. 6, al. 2 et 3, peuvent être incluses
 dans les fonds propres de base lors du calcul des fonds propres consolidés.
 
 8
@@ -617,7 +617,7 @@ les «goodwills» et les valeurs immatérielles, à l’exception des «software
 
 a.
 
-les déductions prévues par les standards minimaux de Bâle7 dans le cadre
+les déductions prévues par les standards minimaux de Bâle8 dans le cadre
 des titrisations;
 
 b.
@@ -650,7 +650,7 @@ Fonds propres complémentaires supérieurs («upper tier 2»)
 
 a.
 
-7
+8
 
 les instruments hybrides:
 1. s’ils remplissent les exigences de l’art. 16,
@@ -676,7 +676,7 @@ les réserves latentes contenues dans la rubrique correctifs de valeurs et provi
 c.
 
 les réserves latentes de l’actif immobilisé jusqu’à hauteur de la différence
-entre la valeur maximale selon l’art. 665 du code des obligations (CO)8 et la
+entre la valeur maximale selon l’art. 665 du code des obligations (CO)9 et la
 valeur comptable, mais au maximum jusqu’à 45 % de la différence entre la
 valeur de marché et la valeur comptable;
 
@@ -716,13 +716,13 @@ les fonds propres complémentaires supérieurs un éventuel surplus de correctif
 valeurs.
 2 Il y a surplus lorsque les correctifs de valeurs pris en compte selon les standards
 
-minimaux de Bâle9 excèdent les pertes attendues déterminées selon l’IRB.
+minimaux de Bâle10 excèdent les pertes attendues déterminées selon l’IRB.
 3 Le surplus ne peut être pris en compte qu’à concurrence de 0,6 % des positions
 
 pondérées selon l’IRB.
 
-8
 9
+10
 
 10
 
@@ -753,20 +753,14 @@ Aucune prise en compte n’est admise durant la dernière année qui précède l
 
 le créancier dispose d’une possibilité de résiliation, l’amortissement
 calculatoire est déterminé par rapport à l’échéance de dénonciation la plus proche.
-Art. 28
+Art. 2811
 
-Fonds propres complémentaires inférieurs additionnels des banques
-cantonales et des banques ayant la forme juridique de la coopérative
+Fonds propres complémentaires inférieurs additionnels
+des banques cantonales
 
-1 L’art. 27 est applicable par analogie aux banques cantonales si, par une renoncia-
-
-tion du créancier ou de toute autre manière, les prêts de rang subordonné accordés à
-la banque ne sont pas couverts par une garantie de l’Etat.
-2 Les banques ayant la forme juridique de la coopérative prennent en compte au titre
-
-de fonds propres complémentaires inférieurs additionnels 50 % de la somme de
-l’engagement de versement supplémentaire par sociétaire, s’il existe un engagement
-écrit irrévocable du sociétaire conformément à l’art. 840, al. 2, CO10.
+L’art. 27 est applicable par analogie aux banques cantonales si, par une renonciation
+du créancier ou de toute autre manière, les prêts de rang subordonné accordés à la
+banque ne sont pas couverts par une garantie de l’Etat.
 
 Section 3
 
@@ -775,7 +769,7 @@ Fonds propres supplémentaires («tier 3»)
 Art. 29
 Sont considérés comme fonds propres supplémentaires les engagements de la banque qui:
 
-10
+11
 
 a.
 
@@ -797,7 +791,8 @@ amortissements ne seront payés, même à l’échéance, si le paiement devait
 avoir pour conséquence que les fonds propres pris en compte par la banque
 chutent ou demeurent sous les exigences minimales de l’art. 33.
 
-RS 220
+Nouvelle teneur selon le ch. I de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6101).
 
 11
 
@@ -838,13 +833,13 @@ complémentaires
 1 Les éléments ci-après doivent notamment être déduits paritairement des fonds
 propres de base ajustés et des fonds propres complémentaires:
 
-11
+12
 
 12
 
 a.
 
-les déductions prévues par les standards minimaux de Bâle11 lors des opérations de titrisation;
+les déductions prévues par les standards minimaux de Bâle12 lors des opérations de titrisation;
 
 b.
 
@@ -929,14 +924,14 @@ d.
 des fonds propres nécessaires pour couvrir les risques opérationnels (art. 77
 à 82).
 
-3 S’agissant des banques cantonales qui appliquent l’approche standard suisse (AS-
-
-CH) et dont tous les engagements de rang non subordonné sont garantis par le canton, la somme des fonds propres exigibles déterminée en application de l’al. 2 est
-réduite à concurrence de 12,5 % au maximum si ceux-ci ne sont pas contrebalancés
-par des engagements de rang subordonné pris en compte selon l’art. 28, al. 1.
+3 ... 13
 4 La banque qui ne remplit pas les exigences minimales de fonds propres doit infor-
 
 mer sans délai la FINMA et la société d’audit.
+
+13
+
+Abrogé par le ch. I de l'O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
 
 13
 
@@ -1468,7 +1463,7 @@ c.
 sont pris en compte en qualité de fonds propres complémentaires inférieurs
 ou de fonds propres supplémentaires, selon les art. 27 à 29.
 
-Art. 5412
+Art. 5414
 
 Positions en monnaie locale sur des gouvernements centraux
 ou des banques centrales
@@ -1489,7 +1484,7 @@ que s’ils sont soumis à une surveillance comparable à celle des banques.
 
 tranche d’échéances la plus courte des positions compensées.
 
-12
+14
 
 20
 
@@ -1558,11 +1553,11 @@ aux objets d’habitation situés en Suisse est assurée.
 
 nantis et aux prétentions de prestations de prévoyance nanties selon l’art. 30b de la
 loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants
-et invalidité13 et l’art. 4 de l’ordonnance du 13 novembre 1985 sur les déductions
-admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance14:
+et invalidité15 et l’art. 4 de l’ordonnance du 13 novembre 1985 sur les déductions
+admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance16:
 
-13
-14
+15
+16
 
 RS 831.40
 RS 831.461.3
@@ -1756,15 +1751,15 @@ du risque et déterminer les fonds propres nécessaires pour couvrir les risques
 crédit ont le choix entre:
 a.
 
-l’IRB simple (F-IRB15), ou
+l’IRB simple (F-IRB17), ou
 
 b.
 
-l’IRB avancée (A-IRB16).
+l’IRB avancée (A-IRB18).
 
 2 La FINMA précise le calcul. Elle se fonde à cet égard sur les standards minimaux
 
-de Bâle17.
+de Bâle19.
 3 Elle peut fixer pour l’établissement un multiplicateur spécifique pour la détermina-
 
 tion du niveau des fonds propres nécessaires.
@@ -1772,9 +1767,9 @@ tion du niveau des fonds propres nécessaires.
 
 applicables par analogie.
 
-15
-16
 17
+18
+19
 
 24
 
@@ -2015,7 +2010,7 @@ l’approche standard, ou
 
 c.
 
-les approches spécifiques aux établissements (AMA18).
+les approches spécifiques aux établissements (AMA20).
 
 2 L’utilisation d’une approche spécifique à l’établissement requiert l’autorisation de
 
@@ -2065,7 +2060,7 @@ l’externalisation est effectuée au sein même du groupe financier et qu’ell
 
 revenus sur la base des prescriptions internationales reconnues régissant l’établissement des comptes en lieu et place des prescriptions suisses applicables en la matière.
 
-18
+20
 
 28
 
@@ -2202,8 +2197,7 @@ Gros risque
 
 1 Un gros risque apparait lorsque la position globale envers une contrepartie ou un
 
-groupe de contreparties liées atteint ou excède 10 % des fonds propres pris en
-compte.
+groupe de contreparties liées atteint ou excède 10 % des fonds propres pris en compte.
 2 Les banques doivent limiter et surveiller les gros risques.
 
 Art. 84
@@ -2232,9 +2226,9 @@ Art. 87
 
 Limite maximale applicable à la somme des gros risques
 
-1 La somme des gros risques ne peut excéder 800 % des fonds propres pris en
+1 La somme des gros risques ne peut excéder 800 % des fonds propres pris en comp-
 
-compte.
+te.
 2 Les positions suivantes ne sont pas incluses dans le calcul de cette limite maximale
 
 des gros risques:
@@ -2341,8 +2335,7 @@ individuellement à une surveillance appropriée.
 
 2 Les positions internes envers d’autres sociétés du groupe sont soumises sur une
 
-base agrégée à la limite maximale ordinaire de 25 % des fonds propres pris en
-compte.
+base agrégée à la limite maximale ordinaire de 25 % des fonds propres pris en compte.
 
 Section 3
 
@@ -2655,9 +2648,9 @@ Art. 105
 
 Intégration dans la position globale
 
-1 Les positions envers une contrepartie sont prises en compte dans la position glo-
+1 Les positions envers une contrepartie sont prises en compte dans la position globa-
 
-bale comme suit:
+le comme suit:
 a.
 
 à concurrence de la limite octroyée par les organes compétents et utilisable
@@ -3162,7 +3155,7 @@ lors du calcul selon l’ancien droit, les fonds propres nécessaires pour couvr
 les risques de marché selon l’art. 12, al. 5, de l’ordonnance du 17 mai 1972
 sur les banques ainsi que les déductions imputées sur les fonds propres selon
 l’art. 11d de l’ordonnance du 17 mai 1972 sur les banques doivent être ajoutés au 8 % des positions pondérées en fonction du risque selon l’art. 12, al. 2,
-de l’ordonnance du 17 mai 1972 sur les banques19.
+de l’ordonnance du 17 mai 1972 sur les banques21.
 
 2 La FINMA peut admettre d’autres adaptations des fonds propres selon l’al. 1.
 3 Les fonds propres selon l’al. 1, let. a, doivent correspondre au minimum aux pour-
@@ -3201,7 +3194,7 @@ Dispositions transitoires
 1er janvier 2007.
 2 Elles doivent les respecter au plus tard à partir du 1er janvier 2008.
 
-19
+21
 
 RO 1995 253, 1998 16
 
@@ -3214,7 +3207,7 @@ Surveillance des banques, des caisses d’épargne et des fonds de placement
 3 L’A-IRB pour les risques de crédit et les approches spécifiques à l’établissement
 pour les risques opérationnels ne peuvent pas être utilisées pour déterminer les fonds
 propres nécessaires avant le 1er janvier 2008.
-4 Les prescriptions de l’ordonnance sur les banques du 17 mai 197220 demeurent en
+4 Les prescriptions de l’ordonnance sur les banques du 17 mai 197222 demeurent en
 vigueur jusqu’au 31 décembre 2007, soit jusqu’à ce que chaque banque applique la
 présente ordonnance.
 5 Le passage à l’application des nouvelles prescriptions en matière de fonds propres
@@ -3228,6 +3221,23 @@ peuvent pas être augmentées. Les dépassements doivent être résorbés dans u
 de deux ans.
 7 La FINMA peut prolonger ces délais transitoires sur la base d’une requête fondée.
 
+Art. 125a23
+
+Dispositions transitoires de la modification du 11 novembre 2009
+
+1 Les banques ayant la forme juridique de la coopérative prennent en compte au titre
+
+de fonds propres complémentaires inférieurs additionnels 33,4 % de la somme de
+l’engagement de versement supplémentaire par sociétaire en 2010, et 16,7 % en
+2011, s’il existe un engagement écrit irrévocable du sociétaire conformément à
+l’art. 840, al. 2, CO24.
+2 Pour les banques cantonales qui appliquent l’AS-CH et dont tous les engagements
+
+de rang non subordonné sont garantis par le canton, la somme des fonds propres
+exigibles d’après l’art. 33, al. 2, est réduite à concurrence de 8,4 % au maximum en
+2010, et de 4,2 % au maximum en 2011, si les fonds propres exigibles ne sont pas
+contrebalancés par des engagements de rang subordonné pris en compte selon
+l’art. 28.
 Art. 126
 
 Modification du droit en vigueur
@@ -3239,11 +3249,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-20
+22
+23
+24
 
 44
 
 RO 1972 821, 1995 253, 1996 45, 1998 16, 2004 2777
+Introduit par le ch. I de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6101).
+RS 220
 
 Prestations de garantie qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
 
@@ -3323,6 +3338,10 @@ Facteurs de conversion en équivalent-crédit en cas d’application de l’AS-C
 
 Ordonnance sur les fonds propres
 
+Engagements de libérer et de faire des versements supplémentaires
+
+sur les titres de participation non comptabilisés sous les participations
+
 sur les titres de participation lorsqu’il s’agit de participations qui ne doivent pas être consolidés
 
 sur les titres de participation lorsqu’il s’agit de participations à consolider ou de participations
@@ -3337,6 +3356,10 @@ qui assurent le risque de recouvrement
 Autres engagements conditionnels
 
 Autres engagements conditionnels
+
+4.
+
+4.1
 
 4.2
 
@@ -3354,11 +3377,11 @@ Autres engagements conditionnels
 
 46
 
-sur les titres de participation non comptabilisés sous les participations
+Engagements conditionnels et engagements irrévocables
 
-4.1
+Chiffre
 
-1,25
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 1,00
 
@@ -3366,14 +3389,13 @@ sur les titres de participation non comptabilisés sous les participations
 
 2,50
 
+1,25
+
+AS-CH
+
 1,00
 
 0,50
-
-Engagements de libérer et de faire des versements supplémentaires
-
-4.
-
 0,50
 
 1,00
@@ -3386,14 +3408,7 @@ AS-BRI
 
 facteurs de conversion en équivalent-crédit
 
-Engagements conditionnels et engagements irrévocables
-
-Chiffre
-AS-CH
-
 952.03
-
-Crédit
 
 Corporations de droit public
 Corporations de droit public
@@ -3614,31 +3629,20 @@ Classes de positions (AS-CH) avec possibilité d’utiliser les notations
 externes
 
 Chiffre
-
-Crédit
-
-25 %
-
-25 %
-–
-
-–
-
-–
-
-25 %
-
-25 %
-
-25 %
-
 1
 
 25 %
 
 25 %
+
+25 %
 –
 
+–
+
+–
+
+25 %
 –
 
 –
@@ -3650,6 +3654,16 @@ Crédit
 25 %
 
 2
+
+–
+
+25 %
+
+25 %
+
+25 %
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 50 %
 
@@ -3990,23 +4004,22 @@ Classes de positions (AS-BRI) avec possibilité d’utiliser les notations
 externes
 
 Chiffre
-
-Crédit
-
-20 %
-
-20 %
-–
-
-–
-
-20 %
-
-20 %
-
-20 %
-
 1
+
+20 %
+
+20 %
+–
+
+–
+
+20 %
+
+20 %
+
+20 %
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 20 %
 
@@ -4214,14 +4227,6 @@ y relatives
 
 Ordonnance sur les fonds propres
 
-Autres immeubles
-
-Positions subordonnées
-
-Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2
-(AS-CH) ou 3 (AS-BRI) ne dépasse pas 50 %
-Autres positions subordonnées
-
 Positions en souffrance
 
 Positions selon ch. 3.1, ajustées à concurrence des correctifs de valeurs individuels. Les positions garanties
@@ -4236,12 +4241,6 @@ Autres positions
 Liquidités
 Equivalents-crédit résultant des engagements de libérer et de faire des versements supplémentaires
 Autres positions (y.c. les délimitations comptables transitoires)
-
-3.7.
-
-4.
-
-4.1
 
 4.2
 
@@ -4261,11 +4260,25 @@ Autres positions (y.c. les délimitations comptables transitoires)
 
 5.2
 
+Positions subordonnées
+
+Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2
+(AS-CH) ou 3 (AS-BRI) ne dépasse pas 50 %
+Autres positions subordonnées
+
+4.1
+
+Autres immeubles
+
+3.7.
+
+4.
+
 Classes de positions (AS-CH et AS-BRI) sans notations externes
 
 Chiffre
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 250 %
 
@@ -4297,11 +4310,11 @@ AS-CH
 
 53
 
-23
+27
 
-22
+26
 
-21
+25
 
 1.1
 non
@@ -4320,8 +4333,8 @@ non
 
 AS-CH
 
-100 %22
-150 %23
+100 %26
+150 %27
 100 %
 150 %
 
@@ -4350,7 +4363,7 @@ compte des titres détenus indirectement par le
 biais de parts à des placements collectifs de
 capitaux) représentant une participation qualifiée
 au sens de l’art. 3, al. 2, let. cbis, de la loi du
-8 nov. 1934 sur les banques21
+8 nov. 1934 sur les banques25
 
 Classe de positions «titres de participation et parts de placements collectifs de capitaux»
 
@@ -4374,10 +4387,10 @@ bancaire, financier et des assurances
 
 54
 
-25
-26
+29
+30
 
-24
+28
 
 1.6
 
@@ -4428,7 +4441,7 @@ AS-CH
 
 100 %
 150 %
-–26
+–30
 
 100 %
 150 %
@@ -4437,8 +4450,8 @@ AS-CH
 150 %
 150 %
 
-–24
-–25
+–28
+–29
 
 AS-BRI
 
@@ -4458,16 +4471,15 @@ non
 Positions nettes longues en propres titres de participation ou instruments de capital innovateurs détenues directement
 ou indirectement dans le portefeuille de négoce
 
-Titres de participation dans le portefeuille de négoce qui représentent une
-participation qualifiée au sens de l’art. 3,
-al. 2, let. cbis, de la loi fédérale du
+Titres de participation dans le portefeuille de négoce qui représentent une participation qualifiée au sens de l’art. 3, al.
+2, let. cbis, de la loi fédérale du
 8 nov. 1934 sur les banques
-
-Classe de positions «titres de participation et parts de placements collectifs de capitaux»
 
 1.2
 
-Crédit
+Classe de positions «titres de participation et parts de placements collectifs de capitaux»
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 952.03
 
@@ -4491,6 +4503,13 @@ centrales
 5 ou 6
 7
 sans notations
+Instruments de
+taux d’intérêts
+qualifiés
+(art. 4, let. e)
+Autres
+
+Taux
 
 0.00 %
 0.25 % (durée résiduelle < 6 mois)
@@ -4504,14 +4523,6 @@ sans notations
 1.00 % (durée résiduelle > 6 mois et < 24 mois)
 1.60 % (durée résiduelle > 24 mois)
 
-Instruments de
-taux d’intérêts
-qualifiés
-(art. 4, let. e)
-Autres
-
-Taux
-
 5
 6 ou 7
 sans notations
@@ -4524,7 +4535,7 @@ sans notations
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Annexe 7
 (art. 126)
@@ -4532,7 +4543,7 @@ Annexe 7
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 17 mai 1972 sur les banques27
+1. Ordonnance du 17 mai 1972 sur les banques31
 Art. 4 al. 2
 …
 Titre précédant l’art. 11
@@ -4546,13 +4557,13 @@ Abrogé
 Art. 21 à 22
 Abrogés
 
-2. Ordonnance du 2 décembre 1996 sur les bourses28
+2. Ordonnance du 2 décembre 1996 sur les bourses32
 Art. 22, al. 6
 …
 Art. 29
 …
-27
-28
+31
+32
 
 56
 
@@ -4565,11 +4576,11 @@ Ordonnance sur les fonds propres
 
 952.03
 
-3. Ordonnance du 2 décembre 1996 sur les émoluments de la CFB29
+3. Ordonnance du 2 décembre 1996 sur les émoluments de la CFB33
 Art. 12, al. 1, let. i
 …
 
-29
+33
 
 [RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343. RO 2008 5343 art. 38 al. 1
 let. a].
@@ -4580,4 +4591,4 @@ let. a].
 
 58
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
