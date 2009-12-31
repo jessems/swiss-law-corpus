@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.536.2"
-title: "Regierungsbeschluss zum Tarifvertrag zwischen der Parta Private Haus- und Krankenpflege und santésuisse über die Spitex-Pflichtleistungen nach KVG"
+title: "Regierungsbeschluss über den Vertrag zwischen der Parta Private Hauspflege und Betreuung und santésuisse betreffend Spitex-Pflichtleistungen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/73917/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/73919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14627"
 format: "pdf"
 ---
@@ -12,10 +12,9 @@ format: "pdf"
 331.536.2
 
 Regierungsbeschluss
-zum Tarifvertrag zwischen der Parta Private Haus- und
-Krankenpflege und santésuisse über die Spitex-Pflichtleistungen
-nach KVG
-vom 28. September 2004 1
+über den Vertrag zwischen der Parta Private Hauspflege und
+Betreuung und santésuisse betreffend Spitex-Pflichtleistungen
+vom 27. April 2010 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
@@ -23,23 +22,27 @@ Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
-1 Der zwischen der Parta Private Haus- und Krankenpflege, St.Gallen, und
-santésuisse – Die Schweizer Krankenversicherer am 15. Juli 2004
-abgeschlossene Tarifvertrag über die Spitex-Pflichtleistungen nach KVG3
-wird genehmigt.
+1 Der zwischen der Parta Private Hauspflege und Betreuung, St.Gallen, und
+santésuisse – Die Schweizer Krankenversicherer am 25. November 2009
+abgeschlossene Vertrag betreffend Spitex-Pflichtleistungen nach KVG wird
+für Patientinnen und Patienten mit Wohnsitz im Kanton St.Gallen genehmigt.
 Art. 2.
-1 Dieser Beschluss wird ab 1. Januar 2004 angewendet.
+1 Der Regierungsbeschluss zum Tarifvertrag zwischen der Parta Private
+Haus- und Krankenpflege und santésuisse über die Spitex-Pflichtleistungen
+nach KVG vom 28. September 20043 wird aufgehoben.
 Art. 3.
-1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
-die Krankenversicherung vom 18. März 19944 Beschwerde an den Bundesrat
-erhoben werden.
-Der stellvertretende Präsident der Regierung:
-lic. iur. Hans Ulrich Stöckling
+1 Dieser Beschluss wird ab 1. Januar 2010 angewendet.
+Art. 4.
+1 Gegen diesen Beschluss kann nach Art. 53 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19944 Beschwerde beim
+Bundesverwaltungsgericht geführt werden.
+Der Präsident der Regierung:
+Josef Keller
 Der Staatssekretär:
-lic. iur. Martin Gehrer
+Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 11. Oktober 2004, ABl 2004, 2131; in
-Vollzug ab 1. Januar 2004.
+1 Im Amtsblatt veröffentlicht am 10. Mai 2010, ABl 2010, 1424; in Vollzug
+ab 1. Januar 2010.
 2 SR 832.10.
-3 ABl 2004, 2132 ff.
+3 nGS 39–113 (sGS 331.536.2).
 4 SR 832.10.
