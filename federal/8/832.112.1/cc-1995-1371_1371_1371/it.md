@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR)"
 short: "OCoR"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’assicurazione malattie
 832.112.1
 
 (OCoR)1
-del 12 aprile 1995 (Stato 1° gennaio 2008)
+del 12 aprile 1995 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 e 105 della legge federale del 18 marzo 19942 sull’assicurazione
@@ -41,7 +41,7 @@ Gruppi di rischio
 
 l’attuazione della compensazione dei rischi, gli assicurati sono ripartiti in
 gruppi di rischio. Il primo gruppo comprende gli assicurati dai 18 ai 25 anni. Gli
-assicurati dai 26 ai 90 anni sono ripartiti per gruppi di 5 anni cadauno. L’ultimo
+assicurati dai 26 ai 90 anni sono ripartiti per gruppi di cinque anni cadauno. L’ultimo
 gruppo di rischio comprende gli assicurati di 91 anni e più.
 
 2 L’attribuzione ai gruppi di rischio è effettuata in base all’anno di nascita degli assi-
@@ -210,7 +210,7 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5079).
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1841).
 Introdotto dal n. I dell’O del 3 dic. 2004 (RU 2004 5079). Vedi anche la disp. fin. della
-modificazione del 3 dic. 2004 alla fine del presente testo.
+modifica del 3 dic. 2004 alla fine del presente testo.
 Introdotta dal n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
 
 3
@@ -286,7 +286,7 @@ tori solo dopo 30 giorni dalla comunicazione del saldo ai sensi dell’articolo 
 rischi.16
 4 Il nuovo calcolo della compensazione dei rischi è escluso se la segnalazione è
 
-effettuata oltre 2 anni dopo la scadenza del termine giusta il capoverso 3.17
+effettuata oltre due anni dopo la scadenza del termine giusta il capoverso 3.17
 Art. 1118
 
 Controllo dei dati
@@ -461,8 +461,8 @@ Procedura e contenzioso
 1 In caso di contestazione tra un assicuratore e l’istituzione comune riguardo la
 
 gestione della compensazione dei rischi, l’istituzione comune emana una decisione
-ai sensi dell’articolo 5 della legge del 20 dicembre 196826 sulla procedura amministrativa (PA).
-2 ...27
+ai sensi dell’articolo 5 della legge del 20 dicembre 196826 sulla procedura amministrativa.
+2 …27
 
 24
 25
@@ -473,9 +473,9 @@ Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1841).
 Introdotto dal n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
 RS 172.021
-Abrogato dal n. II 96 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 96 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
 
 7
 
@@ -502,14 +502,15 @@ Disposizioni finali
 1 L’ordinanza IX del 31 agosto 199229 sull’assicurazione contro le malattie concer-
 
 nente la compensazione dei rischi tra le casse malati (ordinanza IX) è abrogata.
-2 e 3 ...30
+2 e 3 …30
 4 La presente ordinanza entra in vigore il 1° gennaio 1996 con effetto sino al 31 dicembre 2005.
-5 La durata di validità della presente ordinanza è prorogata di 5 anni alla scadenza
-del termine secondo il capoverso 4.31
+5 La durata di validità della presente ordinanza è prorogata di cinque anni alla sca-
 
-Disposizione finale della modificazione del 15 giugno 199832
-Disposizione finale della modificazione del 3 dicembre 200433
-Disposizione finale della modificazione del 9 novembre 200534
+denza del termine secondo il capoverso 4.31
+
+Disposizione finale della modifica del 15 giugno 199832
+Disposizione finale della modifica del 3 dicembre 200433
+Disposizione finale della modifica del 9 novembre 200534
 La presente modifica è valida per la compensazione definitiva dei rischi a partire dal
 2004.
 
@@ -530,7 +531,8 @@ Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 [RU 1992 1738, 1993 2013]
 Abrogati dal n. IV 52 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
+Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5643).
 RU 1998 1841. Abrogata dal n. IV 52 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
@@ -538,3 +540,31 @@ RU 2004 5079. Abrogata dal n. IV 52 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
 RU 2005 5643
+
+Compensazione dei rischi
+
+832.112.1
+
+Disposizioni transitorie della modifica del 26 agosto 200935
+1 Nel 2012 la fornitura dei dati degli assicuratori all’istituzione comune è effettuata,
+
+per la compensazione definitiva dei rischi 2011, secondo il diritto anteriore. Il calcolo della compensazione definitiva dei rischi 2011 è effettuato secondo il diritto
+anteriore.36
+2 A partire dal 2012, gli assicuratori devono essere in grado di fornire all’istituzione
+
+comune i dati per la nuova compensazione dei rischi relativi agli anni 2010 e 2011
+conformemente alla modifica d’ordinanza del 26 agosto 2009.
+
+35
+36
+
+RU 2009 4761. Il cpv. 1 entra in vigore il 1° gen. 2012, il cpv. 2 il 1° gen. 2010.
+In vigore dal 1° gen. 2012 (RU 2009 4764).
+
+9
+
+832.112.1
+
+10
+
+Assicurazione contro le malattie
