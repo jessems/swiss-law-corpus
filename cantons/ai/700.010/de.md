@@ -3,30 +3,31 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187738/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/4271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 1
 
-703
+700.010
 
 Verordnung
 zum Baugesetz (BauV)
 vom 17. März 19861
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 2 Abs. 2 des Baugesetzes vom 28. April 1985 (BauG),2
+gestützt auf Art. 2 Abs. 2 des Baugesetzes vom 28. April 1985 (BauG),2
 beschliesst:
+
 l. Planungsrecht
 1. Bezirksrichtplan
 Art. 13
 2. Zonenplan
 Art. 2
-Eigentümer eines im Bezirk gelegenen Grundstückes haben das Recht, beim Bezirksrat eine ihr Grundstück betreffende Änderung des Zonenplanes zu beantragen.
+Eigentümer* eines im Bezirk gelegenen Grundstückes haben das Recht, beim Bezirksrat eine ihr Grundstück betreffende Änderung des Zonenplanes zu beantragen.
 Lehnt der Bezirksrat den Antrag ab, so hat er ihn der Standeskommission zur Vorprüfung und der nächsten Bezirksgemeinde zum Entscheid vorzulegen, sofern seit
 der letzten Zonenplanrevision mindestens drei Jahre verflossen sind.
 3. Quartierplan
@@ -44,16 +45,17 @@ gehört, beantragt.
 Die Quartierplanung ist in der Regel mit einer Baulandumlegung zu verbinden.
 
 1 Mit Revisionen vom 29. November 1988, 12. März 1990, 15. Februar 1993, 25. Oktober 1993,
-19. Juni 1995, 15. September 1997, 30. November 1999, 24. Juni 2002, 24. November 2003 und
-25. Oktober 2004.
+19. Juni 1995, 15. September 1997, 30. November 1999, 24. Juni 2002, 24. November 2003,
+25. Oktober 2004 und 15. Juni 2009.
 2 Ingress abgeändert durch GrRB vom 25. Oktober 2004.
 3 Aufgehoben durch GrRB vom 24. November 2003.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Einleitung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 2
 
@@ -62,7 +64,8 @@ Verfahren
 
 1
 
-Für Quartierpläne ohne Baulandumlegung gilt das in Art. 35 BauG bezeichnete Verfahren.
+Für Quartierpläne ohne Baulandumlegung gilt das in Art. 35 BauG bezeichnete
+Verfahren.
 2
 
 Für Quartierpläne mit Baulandumlegung gelten die Art. 14 ff. dieser Verordnung.
@@ -97,9 +100,9 @@ Veranlagung
 
 1
 
-Gleichzeitig mit der öffentlichen Auflage des Quartierplanes ist den kostenpflichtigen
-Grundeigentümern ein Kostenverteiler zuzustellen, aus dem die Gesamtkosten des
-Quartierplanes, die Gesamtsumme aller Grundeigentümerbeiträge und jedes einzelne Treffnis ersichtlich ist.
+Gleichzeitig mit der öffentlichen Auflage des Quartierplanes ist den kostenpflichtigen Grundeigentümern ein Kostenverteiler zuzustellen, aus dem die Gesamtkosten
+des Quartierplanes, die Gesamtsumme aller Grundeigentümerbeiträge und jedes
+einzelne Treffnis ersichtlich ist.
 2
 
 Innerhalb der Auflagefrist kann jeder Grundeigentümer gegen den Kostenverteiler
@@ -114,19 +117,19 @@ Zinspflicht
 
 1
 
-Die Fälligkeit der Kostenanteile tritt 30 Tage nach Genehmigung des Quartierplanes
-durch die Standeskommission auch dann ein, wenn gegen den Kostenverteiler Einsprache oder Rekurs erhoben wurde.
+Die Fälligkeit der Kostenanteile tritt 30 Tage nach Genehmigung des Quartierplanes durch die Standeskommission auch dann ein, wenn gegen den Kostenverteiler
+Einsprache oder Rekurs erhoben wurde.
 2
 
 Ergibt die endgültige Veranlagung, dass ein geringerer als der entrichtete Betrag
-geschuldet ist, so wird der Überschuss von Amtes wegen zurückerstattet; ergibt
-sich dagegen, dass ein höherer als der entrichtete Betrag geschuldet ist, so wird die
+geschuldet ist, so wird der Überschuss von Amtes wegen zurückerstattet; ergibt sich
+dagegen, dass ein höherer als der entrichtete Betrag geschuldet ist, so wird die
 Nachforderung innert 30 Tagen nach Rechtskraft des letzten Entscheides fällig.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 3
 
-703
+700.010
 
 3
 
@@ -149,8 +152,8 @@ C. Erschliessungsbeiträge und Gebühren
 Art. 111
 1
 
-Die Beiträge für die Erschliessung eines Quartierplangebietes dürfen gesamthaft die
-Projektierungs-, Erstellungs-, Rechtsauslösungs- und Landerwerbskosten nicht
+Die Beiträge für die Erschliessung eines Quartierplangebietes dürfen gesamthaft
+die Projektierungs-, Erstellungs-, Rechtsauslösungs- und Landerwerbskosten nicht
 übersteigen und sind im Rahmen eines Perimeterverfahrens geltend zu machen.
 2
 
@@ -161,27 +164,30 @@ berücksichtigen:
 – die Nutzungsmöglichkeiten.
 3
 
-Anschluss- und Benützungsgebühren sind so zu bemessen, dass die Versorgungs- und Entsorgungsanlagen längerfristig selbsttragend sind.
+Anschluss- und Benützungsgebühren sind so zu bemessen, dass die Versorgungsund Entsorgungsanlagen längerfristig selbsttragend sind.
 4
 
-Die Fälligkeit der Erschliessungsbeiträge tritt 30 Tage nach der Erstellung des Werkes auch dann ein, wenn gegen den Kostenverteiler Einsprache oder Rekurs erho-
+Die Fälligkeit der Erschliessungsbeiträge tritt 30 Tage nach der Erstellung des
+Werkes auch dann ein, wenn gegen den Kostenverteiler Einsprache oder Rekurs
 
 1 Abgeändert (Abs. 1) durch GrRB vom 19. Juni 1995. Abgeändert (Abs. 5) durch GrRB vom 24. November 2003.
 
 Bemessungsgrundsätze und
 Stundung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 4
 
-ben wurde. Im übrigen gelten die Abs. 2 und 3 von Art. 8 dieser Verordnung sinngemäss.
+erhoben wurde. Im übrigen gelten die Abs. 2 und 3 von Art. 8 dieser Verordnung
+sinngemäss.
 5
 
-Werden Erschliessungsbeiträge gemäss Art. 39 Abs. 3 BauG gestundet, so sind
-sie in der Regel zum Satz der 1. Hypothek der Appenzeller Kantonalbank zu verzinsen. Weitere Einzelheiten zum Umfang und Verfahren der Stundung werden von der
+Werden Erschliessungsbeiträge gemäss Art. 39 Abs. 3 BauG gestundet, so sind sie
+in der Regel zum Satz der 1. Hypothek der Appenzeller Kantonalbank zu verzinsen.
+Weitere Einzelheiten zum Umfang und Verfahren der Stundung werden von der
 Standeskommission geregelt.
 Art. 121
 Vorrang der
@@ -213,29 +219,30 @@ Er ist zur Einleitung verpflichtet, wenn mindestens die Hälfte der Grundeigent�
 denen wenigstens die Hälfte des von der Baulandumlegung zu ordnenden Gebietes
 gehört, dieselbe beantragt.
 Art. 142
+1
+
 Baulandumlegung mit Quartierplan
 
-1
+Der Beschluss des Bezirksrates auf Einleitung eines Quartierplanverfahrens mit
+Baulandumlegung und gegebenenfalls Neuzuteilung von Parzellen wird den beteiligten Grundeigentümern mit der Einladung zu einer Aussprache schriftlich mitgeteilt. Die Grundeigentümer können ihre Wünsche sofort oder innert zehn Tagen
+schriftlich bekanntgeben.
 
 Verfahren
 
 2
 
-Der Beschluss des Bezirksrates auf Einleitung eines Quartierplanverfahrens mit
-Baulandumlegung und gegebenenfalls Neuzuteilung von Parzellen wird den beteiligten Grundeigentümern mit der Einladung zu einer Aussprache schriftlich mitgeteilt.
-Die Grundeigentümer können ihre Wünsche sofort oder innert zehn Tagen schriftlich
-bekanntgeben.
 Der Vorschlag für die Neuzuteilung der Grundstücke, die Bereinigung der beschränkten dinglichen Rechte, die Entschädigungen und die Verlegung der Kosten
 des Verfahrens wird den Beteiligten mündlich oder schriftlich bekanntgegeben. Diese können ihre Einwendungen bei mündlichen Verhandlungen sogleich, jedenfalls
 aber innert zehn Tagen seit Kenntnisnahme mitteilen.
+
 1 Abgeändert (Abs. 2) durch GrRB vom 19. Juni 1995.
 2 Abgeändert (Abs. 7) durch GrRB vom 24. November 2003. Abgeändert (Abs. 1 und 2) durch GrRB
 vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 5
 
-703
+700.010
 
 3
 
@@ -269,15 +276,15 @@ Art. 151
 In die Landumlegung eines Quartiers werden in der Regel sämtliche im Wesentlichen noch nicht überbauten Grundstücke einbezogen und neu eingeteilt. Die beschränkten dinglichen Rechte und die Grundpfänder sind zu bereinigen.
 2
 
-Das für Strassen, Wege und Plätze, öffentliche Kinderspielplätze sowie andere öffentliche Bauten und Anlagen benötigte Land ist von der Gesamtfläche abzuziehen.
-In der Regel soll der Abzug 20 Prozent nicht übersteigen, soweit der Bezirk nicht
-eigenes Land einwerfen kann.
+Das für Strassen, Wege und Plätze, öffentliche Kinderspielplätze sowie andere
+öffentliche Bauten und Anlagen benötigte Land ist von der Gesamtfläche abzuziehen. In der Regel soll der Abzug 20 Prozent nicht übersteigen, soweit der Bezirk
+nicht eigenes Land einwerfen kann.
 3
 
 Jeder Beteiligte, der ein Grundstück einwirft, das sich nach seiner Grösse und Lage
-zur Überbauung eignet, hat Anspruch auf Zuteilung eines neuen Grundstückes. Dieses soll nach dem in Abs. 2 dieses Artikels erwähnten Abzug im Verhältnis zu den
-anderen Liegenschaften gleichwertig sein. Bisher mit dem Grundstück verbundene
-Vorzüge und Nachteile sind möglichst zu berücksichtigen.
+zur Überbauung eignet, hat Anspruch auf Zuteilung eines neuen Grundstückes.
+Dieses soll nach dem in Abs. 2 dieses Artikels erwähnten Abzug im Verhältnis zu
+den anderen Liegenschaften gleichwertig sein. Bisher mit dem Grundstück verbundene Vorzüge und Nachteile sind möglichst zu berücksichtigen.
 4
 
 Jeder Beteiligte hat das neu zugeteilte Grundstück mit den bereinigten beschränkten dinglichen Rechten zu übernehmen.
@@ -289,9 +296,9 @@ Die grundpfandversicherten Gläubiger haben die den Pfandschuldnern neu zugeteil
 
 Grundsätze
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 6
 
@@ -301,12 +308,13 @@ Inhalt
 
 1
 
-Den Landumlegungen ist ein Plan im Massstab von 1:500 oder 1:1’000 zugrunde zu
-legen, der über den derzeitigen Stand der Eigentumsverhältnisse Kenntnis gibt. Hiefür ist, wo eine Grundbuchvermessung besteht, eine beglaubigte Kopie des Grundbuchplanes zu verwenden.
+Den Landumlegungen ist ein Plan im Massstab von 1:500 oder 1:1’000 zugrunde
+zu legen, der über den derzeitigen Stand der Eigentumsverhältnisse Kenntnis gibt.
+Hiefür ist, wo eine Grundbuchvermessung besteht, eine beglaubigte Kopie des
+Grundbuchplanes zu verwenden.
 2
 
-Ein von der Urkundsperson beglaubigtes Verzeichnis hat über die Grundeigentümer
-und die beschränkten dinglichen Rechte Auskunft zu geben.
+Ein von der Urkundsperson beglaubigtes Verzeichnis hat über die Grundeigentümer und die beschränkten dinglichen Rechte Auskunft zu geben.
 3
 
 Der Entwurf für einen gleichzeitig durchgeführten Quartierplan hat auf den Vorschlag für die Baulandumlegung Rücksicht zu nehmen.
@@ -335,8 +343,7 @@ ist nicht zu entschädigen.
 3
 
 Unerhebliche Vor- und Nachteile, die sich für einen Grundeigentümer durch Neuzuteilung ergeben, werden nicht ausgeglichen. Wesentliche Vor- und Nachteile wie
-z.B. die Aufhebung einer Baubeschränkung oder die Einräumung einer wirtschaftlich
-besonders begehrten Lage sind unter den Beteiligten zu entschädigen.
+z.B. die Aufhebung einer Baubeschränkung oder die Einräumung einer wirtschaftlich besonders begehrten Lage sind unter den Beteiligten zu entschädigen.
 4
 
 Wenn über den Anspruch und die Höhe der Entschädigungen keine Vereinbarung
@@ -348,12 +355,13 @@ Verfahrenskosten
 
 Die Kosten des Verfahrens bestehen aus den Quartierplankosten einerseits und
 aus den Landumlegungskosten anderseits.
+
 1 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 7
 
-703
+700.010
 
 2
 
@@ -388,7 +396,7 @@ Kommt über den Ausgleich oder die Verfahrenskosten keine gütliche Einigung zus
 III. Baurecht
 1. Kantonale Bauvorschriften
 A. Abbruch und Wiederaufbau2
-Art. 20a
+Art. 20a3
 1
 
 Der Abbruch einer Baute, die gestützt auf Art. 4 BauG wieder aufgebaut werden
@@ -400,18 +408,19 @@ Grösse, Standort und äusserer Erscheinung, ausserhalb der Bauzonen auch in ihr
 Nutzungsart, entsprechen. Art. 4 Abs. 2 BauG bleibt vorbehalten.
 
 1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Eingefügt (lit. a und Art. 20a) durch GrRB vom 19. Juni 1995.
+2 Eingefügt (Untertitel A, Verschiebung der nachfolgenden Untertitel) durch GrRB vom 19. Juni 1995.
+3 Eingefügt (Art. 20a) durch GrRB vom 19. Juni 1995.
 
 Abbruch und
 Wiederaufbau
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 8
 
-B. Schutz des Landschafts-, Orts- und Strassenbildes 1
+B. Schutz des Landschafts-, Orts- und Strassenbildes
 Art. 21
 Dacheinschnitte
 und -aufbauten
@@ -419,13 +428,13 @@ und -aufbauten
 Dacheinschnitte und -aufbauten sind nur zulässig, wenn sie sich in Bezug auf die
 architektonische Gestaltung und die Materialwahl gut in das Gesamtbild des Baues
 einordnen.
-Art. 222
+Art. 221
 
 Antennen
 
 Fernsehaussenantennen und Parabolspiegel sind an geschützten Objekten und in
 Ortsbildschutzzonen bewilligungspflichtig.
-Art. 233
+Art. 232
 
 Ablagerungsstellen
 
@@ -454,21 +463,21 @@ Firmenanschriften kennzeichnen den Standort eines Produktions- oder Dienstleistu
 Eigenreklamen werben für Produkte, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in einem örtlichen Zusammenhang stehen.
 3
 
-Fremdreklamen werben für Produkte, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in keinem örtlichen Zusammenhang stehen.
+Fremdreklamen werben für Produkte, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in keinem örtlichen Zusammenhang
+stehen.
 4
 
 Der örtliche Zusammenhang ist gegeben, wenn die Reklame am Gebäude selbst
 oder in dessen unmittelbarer Nähe, z.B. Vorplatz, Betriebsareal, Garten, angebracht
 ist.
 
-1 Neue Litera durch GrRB vom 19. Juni 1995.
-2 Abgeändert durch GrRB vom 15. September 1997.
-3 Abgeändert (Abs. 1 und 3) durch GrRB vom 19. Juni 1995. und 25. Oktober 2004.
+1 Abgeändert durch GrRB vom 15. September 1997.
+2 Abgeändert (Abs. 1 und 3) durch GrRB vom 19. Juni 1995 und 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 9
 
-703
+700.010
 
 Art. 251
 1
@@ -491,12 +500,12 @@ Der Bezirksrat setzt Bewilligungs- und Benützungsgebühren fest und erlässt f�
 
 Die Strassengesetzgebung sowie strengere Bestimmungen der Bezirke für die
 Ortsbildschutzzonen bleiben vorbehalten.
-C. Feuer- und Blitzschutz 2
-Art. 26 und Art. 26a3
-D. Schutz der Umgebung4
+C. Feuer- und Blitzschutz
+Art. 26 und Art. 26a2
+D. Schutz der Umgebung
 Art. 27
 Es ist verboten, Wasser auf öffentliche Strassen und Plätze zu leiten.
-E. Schutz der Gesundheit5
+E. Schutz der Gesundheit
 Art. 28
 1
 
@@ -513,23 +522,21 @@ Unterirdische Bauten bzw. Bauteile sind gegen eindringende Feuchtigkeit ausreich
 
 Die Standeskommission kann weitere Vorschriften über den Schutz der Gesundheit
 erlassen.
+
 1 Abgeändert (Abs. 4) durch GrRB vom 19. Juni 1995 und 25. Oktober 2004.
-2 Neuer Litera und Titel ergänzt durch GrRB vom 19. Juni 1995.
-3 Eingefügt (Art. 26a) durch GrRB vom 19. Juni 1995. Aufgehoben durch Feuerschutzverordnung
-vom 30. November 1999 (Inkrafttreten: 1. Januar 2000).
-4 Neue Litera durch GrRB vom 19. Juni 1995.
-5 Neue Litera durch GrRB vom 19. Juni 1995.
+2 Eingefügt (Art. 26a) durch GrRB vom 19. Juni 1995. Aufgehoben durch Feuerschutzverordnung vom
+30. November 1999 (Inkrafttreten: 1. Januar 2000).
 
 b) Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 10
 
-F. Rücksichtnahme auf Behinderte und Betagte1
-Art. 292
+F. Rücksichtnahme auf Behinderte und Betagte
+Art. 291
 Behindertengerechtes Bauen
 
 1
@@ -544,7 +551,7 @@ von Abstellplätzen für Motorfahrzeuge von Behinderten zu erstellen.
 3
 
 Die Standeskommission kann anerkannte Regeln und Richtlinien für das behindertengerechte Bauen verbindlich erklären.
-Art. 29a3
+Art. 29a2
 Anpassbarer
 Wohnungsbau
 
@@ -552,8 +559,7 @@ Wohnungsbau
 
 Neubauten von Mehrfamilienhäusern mit vier und mehr Wohnungen haben einen
 behindertengerechten Zugang aufzuweisen und sind im Grundriss so zu gestalten,
-dass sie im Bedarfsfall den Bedürfnissen behinderter Bewohnerinnen und Bewohner
-angepasst werden können.
+dass sie im Bedarfsfall den Bedürfnissen behinderter Bewohnerinnen und Bewohner angepasst werden können.
 2
 
 Abstellplätze für Motorfahrzeuge müssen im Bedarfsfall in angemessener Zahl den
@@ -566,25 +572,21 @@ des nachträglichen Einbaus eines Treppenliftes gewährleistet sein.
 4
 
 Die Standeskommission kann anerkannte Regeln und Richtlinien für den anpassbaren Wohnungsbau verbindlich erklären.
-Art. 29b4
+Art. 29b
 Aussenanlagen
 
-Beim Neubau von gemeinsamen Aussenanlagen mehrerer Wohnbauten ist sicher zu
-stellen, dass Verbindungswege sowie der Zugang zu Einrichtungen wie Sandkästen
-und Grillstellen im Bedarfsfall behindertengerecht angepasst werden können, soweit
-dies auf Grund der topographischen Verhältnisse nicht zu einem unverhältnismässigen Aufwand führt.
+Beim Neubau von gemeinsamen Aussenanlagen mehrerer Wohnbauten ist sicher
+zu stellen, dass Verbindungswege sowie der Zugang zu Einrichtungen wie Sandkästen und Grillstellen im Bedarfsfall behindertengerecht angepasst werden können, soweit dies auf Grund der topographischen Verhältnisse nicht zu einem unverhältnismässigen Aufwand führt.
 
-1 Neuer Titel durch GrRB vom 24. November 2003.
-2 Neue Fassung durch GrRB vom 24. November 2003.
-3 Eingefügt durch GrRB vom 24. November 2003.
-4 Eingefügt durch GrRB vom 24. November 2003.
+1 Neue Fassung durch GrRB vom 24. November 2003.
+2 Eingefügt (Art. 29a und b) durch GrRB vom 24. November 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 11
 
-703
+700.010
 
-G. Plätze1
+G. Plätze
 Art. 30
 1
 
@@ -614,8 +616,8 @@ Verhältnisse es erfordern, kann die Aufstellung von Containern angeordnet werde
 Abstellplätze für
 Abfuhrgut
 
-H. Gestaltungsvorschriften2
-Art. 323
+H. Gestaltungsvorschriften
+Art. 321
 1
 
 Veränderungen zur Anpassung des Terrains an Bauten sind im minimal erforderlichen Ausmass zulässig.
@@ -630,25 +632,23 @@ Terrainveränderungen sind an der Grenze von Grundstücken aufeinander abzustimm
 
 Ohne schriftliches Einverständnis der Nachbarn sind Böschungen und Abgrabungen nur zulässig, wenn von der Nachbargrenze ein Abstand von 0,5 m eingehalten
 und eine Neigung von 1:1 nicht überstiegen wird. Mit Quartierplan können abweichende Regelungen getroffen werden.
-1 Neue Litera durch GrRB vom 19. Juni 1995.
-2 Neue Litera durch GrRB vom 19. Juni 1995.
-3 Abgeändert (Abs. 5) und angefügt (Abs. 6) durch GrRB vom 19. Juni 1995. Abgeändert (Abs. 5)
-durch GrRB vom 24. November 2003.
-
-Terrainveränderungen
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-703
-
-12
-
 5
 
 Stützmauern dürfen bis zu einer Höhe von 1,5 m ohne schriftliches Einverständnis
 der Nachbarn erstellt werden, wenn sie von der Nachbargrenze einen Abstand von
-mindestens 0,5 m einhalten. Sind höhere Stützmauern unumgänglich, haben sie ohne andere Vereinbarung mit den Nachbarn bzw. vorbehältlich einer anderen Regelung im Quartierplan von der Grenze einen Abstand im Umfang ihrer Höhe einzuhalten; die Baubewilligungsbehörde kann zudem Material- und Ausführungsart
-vorschreiben.
+mindestens 0,5 m einhalten. Sind höhere Stützmauern unumgänglich, haben sie
+1 Abgeändert (Abs. 5) und angefügt (Abs. 6) durch GrRB vom 19. Juni 1995. Abgeändert (Abs. 5)
+durch GrRB vom 24. November 2003.
+
+Terrainveränderungen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
+
+12
+
+ohne andere Vereinbarung mit den Nachbarn bzw. vorbehältlich einer anderen Regelung im Quartierplan von der Grenze einen Abstand im Umfang ihrer Höhe einzuhalten; die Baubewilligungsbehörde kann zudem Material- und Ausführungsart vorschreiben.
 6
 
 Gegenüber Strassen richten sich die Abstände von Böschungen und Stützmauern
@@ -688,20 +688,21 @@ Grad gewährleistet sein.
 3
 
 Garageausfahrten sind in der Regel so anzulegen, dass die Fahrzeuge vor der Garage abgestellt werden können, ohne Trottoir oder Fahrbahn in Anspruch zu nehmen; sie müssen wenigstens 5 m tief sein.
+I. Höhere Bauten
+Art. 352
+Für Bauten mit mehr als vier Geschossen sind besondere Bau- und Gestaltungsvorschriften in einem Quartierplan notwendig.
 
 1 Ergänzt (Abs. 1) und eingefügt (Abs. 3) durch GrRB vom 19. Juni 1995. Abgeändert (Abs. 1) durch
 GrRB vom 24. November 2003. Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
+2 Abgeändert durch GrRB vom 29. November 1988.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 13
 
-703
+700.010
 
-I. Höhere Bauten1
-Art. 352
-Für Bauten mit mehr als vier Geschossen sind besondere Bau- und Gestaltungsvorschriften in einem Quartierplan notwendig.
-K. Grossbauten und Verkaufsstellen3
-Art. 364
+K. Grossbauten und Verkaufsstellen
+Art. 361
 1
 
 Grossbauten dürfen nur in den Bauzonen unter Ausschluss der Wohn- und Freihaltezonen erstellt werden. Zur Verhinderung von Immissionen kann der Bezirksrat
@@ -709,11 +710,13 @@ besondere Anordnungen verfügen, insbesondere bezüglich Beschränkungen des
 Motorfahrzeugverkehrs.
 2
 
-Sofern die Bezirke im Baureglement nichts anderes festlegen, gelten als Grossbauten unter anderem Verkaufsstellen mit gesamthaft mehr als 250 m2 Nettoverkaufsfläche.
+Sofern die Bezirke im Baureglement nichts anderes festlegen, gelten als Grossbau2
+ten unter anderem Verkaufsstellen mit gesamthaft mehr als 250 m Nettoverkaufsfläche.
 3
 
 Vorbehältlich einer anderen Regelung durch den Bezirk können Verkaufsstellen mit
-einer Nettoverkaufsfläche von mehr als 250 m2 nur aufgrund eines Quartierplanes
+2
+einer Nettoverkaufsfläche von mehr als 250 m nur aufgrund eines Quartierplanes
 bewilligt werden.
 4
 
@@ -729,32 +732,30 @@ AIs Verkaufsstellen gelten ein oder mehrere Unternehmen, deren Nettoverkaufsflä
 Ein Grundstück, auf welchem eine Grossbaute erstellt werden soll, gilt nur dann als
 erschlossen, wenn die Kapazität der benachbarten öffentlichen Strassen für den zu
 erwartenden zu- und abfliessenden Verkehr ausreicht. Die Einmündung einer Erschliessungsstrasse hat den Anforderungen der Verkehrssicherheit zu genügen.
-
-1 Neue Litera durch GrRB vom 19. Juni 1995.
-2 Abgeändert durch GrRB vom 29. November 1988.
-3 Neue Litera durch GrRB vom 19. Juni 1995.
-4 Abgeändert (Abs. 2 und 3) und aufgehoben (Abs. 7) durch GrRB vom 19. Juni 1995.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-703
-
-14
-
 2. Vorschriften der Einzelbauweise
 A. Ausnützungsziffer
 Art. 37
-Begriff
-
 1
 
 Die Ausnützungsziffer ist die Verhältniszahl aus der Summe aller nutzbaren Geschossflächen zur reinen Grundstückfläche.
 2
 
-Bei der Ermittlung der nutzbaren Geschossfläche gilt das Aussenmass (Bruttogeschossfläche). Abstellflächen bis zu 3 m2 in Wohnungen, nicht gewerblich genutzte
-Estrichräume und Kellerabteile sowie offene Balkone und Nischen werden nicht angerechnet; ebenso nichtgewerbliche Garagen, soweit sie in einem angemessenen
-Verhältnis zur Nutzfläche stehen. Wintergärten und schliessbare Balkone sind nicht
-mitzurechnen.
+Bei der Ermittlung der nutzbaren Geschossfläche gilt das Aussenmass (Bruttoge2
+schossfläche). Abstellflächen bis zu 3 m in Wohnungen, nicht gewerblich genutzte
+Estrichräume und Kellerabteile sowie offene Balkone und Nischen werden nicht
+angerechnet; ebenso nichtgewerbliche Garagen, soweit sie in einem angemessenen Verhältnis zur Nutzfläche stehen. Wintergärten und schliessbare Balkone sind
+nicht mitzurechnen.
+
+1 Abgeändert (Abs. 2 und 3) und aufgehoben (Abs. 7) durch GrRB vom 19. Juni 1995.
+
+Begriff
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
+
+14
+
 3
 
 Als reine Grundstücksfläche gilt die von der Baueingabe erfasste, noch nicht ausgenutzte, in einer Bauzone liegende Parzellenfläche innerhalb vermarkter Grenzen,
@@ -764,6 +765,8 @@ abzüglich der für öffentliche Strassen und Trottoirs benötigten sowie der mi
 Bei der Parzellierung dürfen die Vorschriften über die Ausnützungsziffer nicht umgangen werden. Wird durch Abparzellierung die Ausnützungsziffer höher als zulässig, hat der Grundbuchverwalter für die verbleibende Parzelle die entstandene
 Mehrnutzung als bereits ausgenützte Grundstücksfläche dem Bezirksrat anzuzeigen.
 Art. 381
+Allgemeine Vorschriften
+
 1
 
 Sofern die Bezirke in ihren Baureglementen oder in Quartierplänen nichts anderes
@@ -784,29 +787,42 @@ Wohn- und Gewerbezone:
 Die Bezirke sind befugt, für andere Zonen Ausnützungsziffern festzulegen und unter sichernden Bestimmungen auf die Ausnützungsziffer in der Zone W2 zu verzichten. Im Rahmen von Quartierplänen kann das Mass der zulässigen Bebauung und
 Nutzung auch mit anderen Mitteln (z.B. mit Überbauungs- oder Baumassenziffern)
 festgelegt werden.
+Art. 38a2
 
-1 Abgeändert durch GrRB vom 12. März 1990 (Abs. 3). Aufgehoben und ersetzt durch GrRB vom
-15. Februar 1993.
+Energiegerechte
+Bauweise
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-15
-
-703
-
+Wird die Konstruktionsstärke der Aussenwand und des Dachs aufgrund der der
+Wärmedämmung grösser als 35 cm, ist sie für die Berechnung der Nutzungsziffern
+nur mit 35 cm zu berücksichtigen.
 B. Geschosszahl und -höhe
-Art. 391
+Art. 393
+
+Begriff
+
 Als Vollgeschoss zählen:
 a) Dachgeschosse, wenn eine der folgenden Bedingungen erfüllt ist:
 – durchbrochene Dachfläche von mehr als einen Drittel der Trauflänge;
 – Kniestock von mehr als 0,5 m Höhe;
 – Steildach mit einer Neigung von über 45 Grad.
+1 Abgeändert durch GrRB vom 12. März 1990 (Abs. 3). Aufgehoben und ersetzt durch GrRB vom
+15. Februar 1993.
+2 Eingefügt durch GrRB vom 15. Juni 2009 (Inkrafttreten: 1. Januar 2010).
+3 Abgeändert (lit. a und c) durch GrRB vom 19. Juni 1995. Abgeändert (lit. a) durch GrRB vom 24.
+November 2003.
 
-Begriff
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+15
 
-b) Attikageschosse über einem Flachdach, wenn ihre Bruttofläche mehr als die
+700.010
+
+b)
+
+Attikageschosse über einem Flachdach, wenn ihre Bruttofläche mehr als die
 Hälfte der Bruttogeschossfläche des darunterliegenden Geschosses beträgt
 und wenn sie nicht allseitig vom Schnittpunkt der Fassadenflucht mit der Dachfläche unter einem Winkel von 45 Grad zurückliegen, ausgenommen technische
 Aufbauten wie Lifte und Treppenhäuser.
+
 c)
 
 Sockel- und Kellergeschosse, die das gewachsene Terrain, gemessen ab Niveaupunkt, um mehr als 1,5 m überragen. In Hanglagen von mehr als 10% Neigung gilt ein Sockel oder Kellergeschoss als Vollgeschoss, wenn dessen talseitige Fassade das gestaltete Terrain im Mittel um 2 m überragt, wobei eine
@@ -820,7 +836,7 @@ für jeden Gebäudeteil einzeln gemessen.
 Messweise bei
 gestaffelten Bauten
 
-Art. 412
+Art. 411
 1
 
 Es sind folgende Vollgeschosse zulässig:
@@ -830,38 +846,36 @@ b) in der dreigeschossigen Wohnzone sowie in der Wohn- und Gewerbezone:
 drei Vollgeschosse;
 c) in der Kernzone sowie in den Zonen für öffentliche Bauten und Anlagen:
 vier Vollgeschosse.
+
+Einzelne Vorschriften
+
 2
 
 Die Bezirke können die Zahl der zulässigen Vollgeschosse in den Zonenplänen
 verringern und im Rahmen von Quartierplänen um ein zusätzliches Vollgeschoss
 erhöhen.
-
-1 Abgeändert (lit. a und c) durch GrRB vom 19. Juni 1995. Abgeändert (lit. a) durch GrRB vom 24.
-November 2003.
-2 Abgeändert durch GrRB vom 29. November 1988 (Abs. 2). Angefügt (Abs. 3) durch GrRB vom
-24. November 2003.
-
-Einzelne Vorschriften
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-703
-
-16
-
 3
 
 In Kernzonen, dreigeschossigen Wohnzonen, Wohn- und Gewerbezonen und in
-Zonen für öffentliche Bauten und Anlagen können mit einem Quartierplan auch mehr
-als fünf Vollgeschosse zugelassen werden.
+Zonen für öffentliche Bauten und Anlagen können mit einem Quartierplan auch
+mehr als fünf Vollgeschosse zugelassen werden.
 C. Grenz- und Gebäudeabstand
 a. Grenzabstand
 Art. 42
+Der Grenzabstand ist die kürzeste Entfernung zwischen der am weitesten vorspringenden Fassadenfläche und der Grundstücksgrenze.
+
+1 Abgeändert durch GrRB vom 29. November 1988 (Abs. 2). Angefügt (Abs. 3) durch GrRB vom
+24. November 2003.
+
 Begriff
 
-Der Grenzabstand ist die kürzeste Entfernung zwischen der am weitesten vorspringenden Fassadenfläche und der Grundstücksgrenze.
-Art. 43
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
+700.010
+
+16
+
+Art. 43
 Grosser und
 kleiner Grenzabstand
 
@@ -882,10 +896,8 @@ Art. 441
 Besondere
 Messvorschriften
 
-Offene und geschlossene Hauseingänge, Dachvorsprünge sowie Erker, Wintergärten und Balkone werden nur soweit mitgerechnet, als ihre Ausladung 2 m übersteigt.
-Offene und geschlossene Hauseingänge sowie Erker, Wintergärten und Balkone
-werden auch dann mitgerechnet, wenn sie – ohne eine Ausladung von 2 m zu überschreiten – bei einem einzelnen Geschoss mehr als die Hälfte der Fassadenlänge
-einnehmen.
+Offene und geschlossene Hauseingänge, Dachvorsprünge sowie Erker, Wintergärten und Balkone werden nur soweit mitgerechnet, als ihre Ausladung 2 m übersteigt. Offene und geschlossene Hauseingänge sowie Erker, Wintergärten und Balkone werden auch dann mitgerechnet, wenn sie – ohne eine Ausladung von 2 m zu
+überschreiten – bei einem einzelnen Geschoss mehr als die Hälfte der Fassadenlänge einnehmen.
 Art. 452
 
 Ungleiche
@@ -896,41 +908,50 @@ und Grenzbauten
 
 Mit schriftlicher Zustimmung des Nachbarn und mit Genehmigung des Bezirksrates
 können die Grenzabstände ungleich verteilt werden. In Kern-, Wohn-, Wohn- und
-Gewerbe- sowie Freihaltezonen und in Zonen öffentlicher Bauten und Anlagen ist bei
-offener Bauweise jedoch der Gebäudeabstand einzuhalten. Die Baubewilligung darf
-erst erteilt werden, wenn ein Ausweis über die Eintragung einer entsprechenden
-Dienstbarkeit im Grundbuch vorliegt.
+Gewerbe- sowie Freihaltezonen und in Zonen öffentlicher Bauten und Anlagen ist
+bei offener Bauweise jedoch der Gebäudeabstand einzuhalten. Die Baubewilligung
+darf erst erteilt werden, wenn ein Ausweis über die Eintragung einer entsprechenden Dienstbarkeit im Grundbuch vorliegt.
 2
 
 Die Nachbarn können bei offener Bauweise mit Genehmigung des Bezirksrates
 Bauten an oder auf die Grenze stellen. Die Baubewilligung darf erst erteilt werden,
-1 Ergänzt durch GrRB vom 19. Juni 1995.
-2 Abgeändert (Abs. 1) durch GrRB vom 24. November 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-703
-
-17
-
 wenn ein Ausweis über die Eintragung einer entsprechenden Dienstbarkeit im
-Grundbuch vorliegt. Bei bestehenden Bauten an oder auf der Grenze wird aber auch
-ohne Bestehen einer Dienstbarkeit das Recht auf einen Anbau vermutet.
+Grundbuch vorliegt. Bei bestehenden Bauten an oder auf der Grenze wird aber
+auch ohne Bestehen einer Dienstbarkeit das Recht auf einen Anbau vermutet.
 3
 
 Bei zusammengebauten Häusern können mit schriftlicher Zustimmung der betroffenen Nachbarn und mit Genehmigung des Bezirksrates bestehende Bauten erhöht
 werden. Die Baubewilligung darf erst erteilt werden, wenn ein Ausweis über die Eintragung einer entsprechenden Dienstbarkeit im Grundbuch vorliegt.
 Art. 46
+Einzelne Vorschriften
+
 1
 
 Innerhalb der gleichen Zonen gelten folgende Grenzabstände:
+
+1 Ergänzt durch GrRB vom 19. Juni 1995.
+2 Abgeändert (Abs. 1) durch GrRB vom 24. November 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
+
+17
+
+a)
+
+b)
+
+c)
+d)
+
 Kleiner
 Grenzabstand
 
 Grosser
 Grenzabstand
 
-a) in der Kernzone, in der Zone für öffentliche
+in der Kernzone, in der Zone für öffentliche
 Bauten und Anlagen, in der Freihaltezone
 sowie in der Wohn- und Gewerbezone für
 reine Gewerbebauten untereinander:
@@ -939,25 +960,21 @@ reine Gewerbebauten untereinander:
 
 4m
 
-b) in der zwei- und dreigeschossigen Wohnzone sowie in der Wohn- und Gewerbezone,
+in der zwei- und dreigeschossigen Wohnzone sowie in der Wohn- und Gewerbezone,
 soweit lit. a oder c nicht zutreffen:
 
 4m
 
 8m
 
+in der Wohn- und Gewerbezone für reine
+Wohnbauten untereinander:
+
 5m
 
 10 m
 
-c)
-
-in der Wohn- und Gewerbezone für reine
-Wohnbauten untereinander:
-
-d) in der Gewerbe- und Industriezone:
-
-Einzelne Vorschriften
+in der Gewerbe- und Industriezone:
 
 halbe Gebäudehöhe,
 mindestens aber 3 m.
@@ -984,23 +1001,20 @@ eine Grenze dazwischen läge.
 
 Begriff
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Art. 48
+Steht auf einem Nachbargrundstück ein nach den Vorschriften dieser Verordnung
+zu nahe an der Grenze liegender Bau, so kann ein geringerer Gebäudeabstand bewilligt werden, sofern der neue Bau den Grenzabstand einhält und keine unhygienischen oder sonst unerwünschten Verhältnisse entstehen. Andernfalls ist der Bezirksrat befugt, eine Vergrösserung des Grenzabstandes aufzuerlegen.
 
-703
+Ausnahmen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
 
 18
 
-Art. 48
-Ausnahmen
-
-Steht auf einem Nachbargrundstück ein nach den Vorschriften dieser Verordnung zu
-nahe an der Grenze liegender Bau, so kann ein geringerer Gebäudeabstand bewilligt
-werden, sofern der neue Bau den Grenzabstand einhält und keine unhygienischen
-oder sonst unerwünschten Verhältnisse entstehen. Andernfalls ist der Bezirksrat
-befugt, eine Vergrösserung des Grenzabstandes aufzuerlegen.
 c. Besondere Abstandsvorschriften
 Art. 491
-
 An-, Neben-,
 provisorische
 und Kleinstbauten
@@ -1008,7 +1022,8 @@ und Kleinstbauten
 1
 
 Als An- und Nebenbauten gelten Gebäude und Gebäudeteile (Garagen, Schöpfe,
-Gartenhäuschen, gedeckte Sitzplätze und dergleichen) bis höchstens 50 m2 Grundfläche, 10 m Gebäudelänge und einer Firsthöhe von höchstens 4,5 m bei Schrägdächern bzw. höchstens 3 m Gebäudehöhe bei Flachdächern. Nebenbauten dürfen
+2
+Gartenhäuschen, gedeckte Sitzplätze und dergleichen) bis höchstens 50 m Grundfläche, 10 m Gebäudelänge und einer Firsthöhe von höchstens 4,5 m bei Schrägdächern bzw. höchstens 3 m Gebäudehöhe bei Flachdächern. Nebenbauten dürfen
 weder als Wohnung, noch als Betriebsstätte oder Ladengeschäft verwendet werden.
 2
 
@@ -1017,7 +1032,8 @@ von 2 m erstellt werden. Für Nebenbauten gelten gegenüber einem Hauptgebäude
 auf dem gleichen Grundstück keine Gebäudeabstände.
 3
 
-Als Kleinstbauten gelten Bauten, die der Lagerung von Gerätschaften oder der Unterbringung von Tieren dienen und die Masse von 10 m2 Grundfläche, 4 m Gebäudelänge sowie 2.5 m First- bzw. bei Flachdächern Gebäudehöhe nicht überschreiten.
+Als Kleinstbauten gelten Bauten, die der Lagerung von Gerätschaften oder der Un2
+terbringung von Tieren dienen und die Masse von 10 m Grundfläche, 4 m Gebäudelänge sowie 2.5 m First- bzw. bei Flachdächern Gebäudehöhe nicht überschreiten.
 4
 
 Für provisorische Bauten, Kleinstbauten sowie gedeckte Holzlager und dergleichen
@@ -1025,8 +1041,9 @@ erlässt der Bezirksrat die für die Vermeidung von Störungen erforderlichen Vo
 Art. 502
 Tiefbauten
 
-Tiefbauten, die entlang der nachbarlichen Grenze den gewachsenen Erdboden nicht
-oder nicht über 1 m überragen, dürfen ausser gegen Strassen, Bahnlinien und öffentlichen Gewässern bis auf einen Meter an die Grenze gerückt werden.
+Tiefbauten, die entlang der nachbarlichen Grenze den gewachsenen Erdboden
+nicht oder nicht über 1 m überragen, dürfen ausser gegen Strassen, Bahnlinien und
+öffentlichen Gewässern bis auf einen Meter an die Grenze gerückt werden.
 Art. 51
 
 Bienenhäuser
@@ -1035,14 +1052,15 @@ Bienenhäuser haben in der Abflugrichtung der Bienen einen Abstand von mindesten
 d. Geschlossene Bauweise
 Art. 52
 Mit Zonen- oder Quartierplan kann die geschlossene Bauweise vorgesehen werden.
+
 1 Abgeändert (Abs. 1 und 2) durch GrRB vom 19. Juni 1995. Abgeändert (Abs. 3) und angefügt
 (Abs. 4) durch GrRB vom 24. November 2003.
 2 Abgeändert durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 19
 
-703
+700.010
 
 D. Gebäude- und Firsthöhe
 a. Gebäudehöhe
@@ -1082,7 +1100,8 @@ Höhenvorschriften
 
 b. Firsthöhe
 Art. 56
-Als Firsthöhe gilt der senkrechte Abstand zwischen dem höchsten Punkt des Firstes und dem Niveaupunkt.
+Als Firsthöhe gilt der senkrechte Abstand zwischen dem höchsten Punkt des Firstes
+und dem Niveaupunkt.
 
 Begriff
 
@@ -1106,9 +1125,9 @@ Als Gebäudelänge wird die längere Seite des flächenkleinsten, den Baukörper
 
 Begriff
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 20
 
@@ -1133,12 +1152,12 @@ Begriff
 
 Der Mehrlängenzuschlag entspricht der Vergrösserung des Grenzabstandes im
 Verhältnis zur Überschreitung einer festgelegten Gebäudelänge.
-Art. 62
 
 Berechnungsvorschriften
 
 1
 
+Art. 62
 Wird die Gebäudeseite einer Wohnbaute länger als 15 m, so ist der zu ihr gemessene Grenzabstand pro Meter Mehrlänge um 0,3 m, im Maximum um 5 m, zu vergrössern.
 2
 
@@ -1165,17 +1184,18 @@ RPG).
 2 Neue Fassung durch GrRB vom 24. November 2003. Abgeändert durch GrRB vom 25. Oktober
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
+
 21
 
-703
-
 Art. 651
-Ausserhalb der Bauzonen richten sich die Errichtung zonenwidriger Bauten und Anlagen sowie die Änderung bestehender Bauten und Anlagen zu zonenfremden Zwecken nach dem Raumplanungsgesetz.
+Ausserhalb der Bauzonen richten sich die Errichtung zonenwidriger Bauten und
+Anlagen sowie die Änderung bestehender Bauten und Anlagen zu zonenfremden
+Zwecken nach dem Raumplanungsgesetz.
 
-Ausnahmen
-ausserhalb
-Bauzonen
+Ausnahmen ausserhalb Bauzonen
 
 Art. 65a2
 1
@@ -1195,7 +1215,8 @@ a) Standortgebundenheit
 Art. 65b4
 1
 
-Bei Bauernhäusern mit angebautem Ökonomietrakt kann die bestehende Wohnfläche (Bruttogeschossfläche) innerhalb des bestehenden Gebäudevolumens um maximal 150 m2 erweitert werden.
+Bei Bauernhäusern mit angebautem Ökonomietrakt kann die bestehende Wohnfläche (Bruttogeschossfläche) innerhalb des bestehenden Gebäudevolumens um ma2
+ximal 150 m erweitert werden.
 
 b) Bauernhäuser
 mit angebautem
@@ -1205,18 +1226,23 @@ mit angebautem
 
 Geringfügige Veränderungen der Gebäudehülle können bewilligt werden, wenn sie
 für das Erreichen angemessener Raumhöhen und Belichtungsverhältnisse unabdingbar sind.
-Art. 65c 5
+Art. 65c5
 1
 
-Bei frei stehenden Wohnbauten kann die bestehende Wohnfläche (Bruttogeschossfläche) um bis zu 30 Prozent erweitert werden, höchstens aber um 100 m2. Erweiterungen innerhalb des vorhandenen Gebäudevolumens werden nur zur Hälfte angerechnet.
+Bei frei stehenden Wohnbauten kann die bestehende Wohnfläche (Bruttogeschoss2
+fläche) um bis zu 30 Prozent erweitert werden, höchstens aber um 100 m . Erweiterungen innerhalb des vorhandenen Gebäudevolumens werden nur zur Hälfte angerechnet.
 2
 
-Beträgt die bestehende Wohnfläche weniger als 150 m2, kann sie über das Mass
-von 30 Prozent bzw. 100 m2 bis auf 200 m2 erweitert werden.
+2
+
+Beträgt die bestehende Wohnfläche weniger als 150 m , kann sie über das Mass
+2
+2
+von 30 Prozent bzw. 100 m bis auf 200 m erweitert werden.
 
 1 Neue Fassung durch GrRB vom 24. November 2003. Abgeändert durch GrRB vom 25. Oktober
 2004.
-2 Neue Fassung durch GrRB vom 24. November 2003.
+2 Eingefügt durch GrRB vom 19. Juni 1995. Neue Fassung durch GrRB vom 24. November 2003.
 3 Inkrafttreten der Bestimmungen über nichtlandwirtschaftliche Bauten ausserhalb der Bauzonen im
 ehemaligen Bundesgesetz über den Schutz der Gewässer vom 8. Oktober 1971.
 4 Eingefügt durch GrRB vom 24. November 2003.
@@ -1225,9 +1251,9 @@ ehemaligen Bundesgesetz über den Schutz der Gewässer vom 8. Oktober 1971.
 c) Frei stehende
 Wohngebäude
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 22
 
@@ -1259,8 +1285,7 @@ der Raumplanungsordnung. Abs. 2 dieses Artikels bleibt vorbehalten.
 2
 
 In Streusiedlungsgebieten nach Art. 65a dieser Verordnung kann der Abbruch und
-Wiederaufbau von bestehenden Bauten, die Wohnungen enthalten, bewilligt werden,
-wenn folgende Voraussetzungen kumulativ erfüllt sind:
+Wiederaufbau von bestehenden Bauten, die Wohnungen enthalten, bewilligt werden, wenn folgende Voraussetzungen kumulativ erfüllt sind:
 a) Die Herrichtung der Baute für ein zeitgemässes Wohnen ist aus objektiven
 Gründen anders nicht möglich;
 b) es liegt ein Projekt für einen Neubau vor, welcher die Proportionen und die prägenden gestalterischen Elemente der abzubrechenden Baute übernimmt; eine
@@ -1276,21 +1301,26 @@ b) die Erhaltung von Arbeitsplätzen;
 25. Oktober 2004.
 2 Neue Fassung durch GrRB vom 24. November 2003. Abgeändert (Abs. 1) durch GrRB vom
 25. Oktober 2004.
-3 Abgeändert (lit. b) durch GrRB vom 24. November 2003. Abgeändert (Einleitung) durch GrRB vom
+3 Abgeändert (lit. b) durch GrRB vom 24. November 2003. Abgeändert (erster Satz) durch GrRB vom
 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 23
 
-703
+c)
+d)
+e)
 
-c) die Rücksichtnahme auf die Bedürfnisse der Landwirtschaft;
-d) die Schaffung und Erhaltung von Nebenverdienstmöglichkeiten der bäuerlichen
+700.010
+
+die Rücksichtnahme auf die Bedürfnisse der Landwirtschaft;
+die Schaffung und Erhaltung von Nebenverdienstmöglichkeiten der bäuerlichen
 Bevölkerung;
-e) die Sicherung der Versorgung mit notwendigen Gütern und Dienstleistungen in
+die Sicherung der Versorgung mit notwendigen Gütern und Dienstleistungen in
 den im kantonalen Richtplan zu bezeichnenden Weilern ausserhalb der Bauzone ohne wesentliches Wachstum.
 4. Ausnahmen
 Art. 681
+
 Ausserordentliche Verhältnisse im Sinne von Art. 64 Abs. 1 lit. b BauG liegen vor,
 wenn:
 a) die Anwendung der Vorschriften für die Bauherrschaft zu einer offensichtlichen
@@ -1309,30 +1339,33 @@ Plänen sind Bauwerk (Neubau, Abbruch und bestehende Bauteile) und Umgebungsgest
 2
 
 Die Baubewilligungsbehörde kann weitere Unterlagen verlangen soweit sie für die
-Beurteilung der Gesuche gemäss Art. 71 BauG unerlässlich sind. Gesuche für Materialablagerungs- und Materialentnahmestellen haben folgende zusätzlichen Unterlagen zu enthalten: Höhenlinienplan mit den ursprünglichen und den geänderten Höhenlinien, aussagekräftige Geländeschnitte, Etappierungsplan für den Ablagerungsbzw. Abbauvorgang, Rekultivierungsplan und Angaben über Massnahmen zur Minimierung der visuellen und übrigen Immissionen während des Betriebs.
+Beurteilung der Gesuche gemäss Art. 71 BauG unerlässlich sind. Gesuche für Materialablagerungs- und Materialentnahmestellen haben folgende zusätzlichen Unterlagen zu enthalten: Höhenlinienplan mit den ursprünglichen und den geänderten
+Höhenlinien, aussagekräftige Geländeschnitte, Etappierungsplan für den Ablagerungs- bzw. Abbauvorgang, Rekultivierungsplan und Angaben über Massnahmen
+zur Minimierung der visuellen und übrigen Immissionen während des Betriebs.
 3
 
-Zusammen mit dem Baugesuch sind die Unterlagen für alle weiteren, gleichzeitig zu
-entscheidenden Verfahren einzureichen.
+Zusammen mit dem Baugesuch sind die Unterlagen für alle weiteren, gleichzeitig
+zu entscheidenden Verfahren einzureichen.
 4
 
 Die Baubewilligungsbehörde prüft die Unterlagen auf Vollständigkeit. Sie weist unvollständige Gesuche zurück bzw. fordert fehlende Unterlagen an.
+
 1 Abgeändert (lit. a) durch GrRB vom 25. Oktober 2004.
 2 Neue Fassung durch GrRB vom 24. November 2003. Abgeändert (Abs. 5) durch GrRB vom
 25. Oktober 2004.
 
 Baugesuch
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 24
 
 5
 
-Die Baubewilligungsbehörde leitet die vollständigen Unterlagen unverzüglich an das
-Departement weiter; dem Nachführungsgeometer ist eine Bauanzeige zuzustellen.
+Die Baubewilligungsbehörde leitet die vollständigen Unterlagen unverzüglich an
+das Departement weiter; dem Nachführungsgeometer ist eine Bauanzeige zuzustellen.
 Art. 69a1
 Stellungnahmen
 der Fachkommission
@@ -1366,8 +1399,9 @@ Aufschüttungen und Stützmauern sind nur dann zu visieren, wenn sie die Höhe v
 einem Meter überschreiten und die Baubewilligungsbehörde dies verlangt.
 4
 
-Auf Verlangen der Baukommission haben die Visiere das Gebäude mit allen Hauptquerschnitten und dem Dachfirst in voller Höhe, mit markierter Dachneigung und mit
-den 2 m überschreitenden Ausladungen kenntlich zu machen.
+Auf Verlangen der Baukommission haben die Visiere das Gebäude mit allen
+Hauptquerschnitten und dem Dachfirst in voller Höhe, mit markierter Dachneigung
+und mit den 2 m überschreitenden Ausladungen kenntlich zu machen.
 5
 
 Nach Abschluss des Rechtsmittelverfahrens sind die Visiere innert Monatsfrist zu
@@ -1387,15 +1421,15 @@ Baugesuch an das Departement (verfahrensleitende Behörde) weiter.
 3 Eingefügt durch GrRB vom 24. November 2003. Abgeändert (Abs. 1) durch GrRB vom 25. Oktober
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 25
 
-703
+700.010
 
 2
 
-Das Departement leitet die Gesuchsunterlagen an die betroffenen Stellen weiter und
-setzt diesen eine Frist zur Behandlung der Gesuche.
+Das Departement leitet die Gesuchsunterlagen an die betroffenen Stellen weiter
+und setzt diesen eine Frist zur Behandlung der Gesuche.
 3
 
 Liegen die Entscheide der betroffenen Stellen vor, prüft das Departement, ob sie
@@ -1422,7 +1456,9 @@ nach Abs. 1 dieses Artikels angemessen unterschreiten.
 4
 
 Der Fristenlauf beginnt, sobald der Baubewilligungsbehörde die vollständigen Gesuchsunterlagen vorliegen. Sind Bewilligungen kantonaler Behörden einzuholen,
-beginnt der Fristenlauf mit Eintreffen der vollständigen Gesuchsunterlagen beim Departement. Ist eine Umweltverträglichkeitsprüfung durchzuführen, beginnt der Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über die Umweltverträglichkeit vorliegt.
+beginnt der Fristenlauf mit Eintreffen der vollständigen Gesuchsunterlagen beim
+Departement. Ist eine Umweltverträglichkeitsprüfung durchzuführen, beginnt der
+Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über die Umweltverträglichkeit vorliegt.
 5
 
 Die Fristen stehen still während:
@@ -1441,13 +1477,13 @@ Errichtung oder
 Änderung von
 Bauten und Anlagen
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 26
 
-Art. 70c 1
+Art. 70c1
 b) Genehmigungsverfahren
 für Zonen- und
 Quartierpläne
@@ -1502,10 +1538,10 @@ vom 25. Oktober 2004.
 2 Eingefügt durch GrRB vom 24. November 2003.
 3 Abgeändert (Abs. 1 und 3) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 27
 
-703
+700.010
 
 V. Schlussbestimmung1
 Art. 72 - Art. 742
@@ -1518,9 +1554,9 @@ Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 28
 
@@ -1532,81 +1568,93 @@ Zeichnerische Erläuterungen:
 – Grenzabstand bei An- und Nebenbauten
 – Gebäudehöhe, Firsthöhe
 – Gebäudelänge, Mehrlängenzuschlag
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-703
-
-29
-
 Einfriedungen zwischen privaten Grundstücken
-a) ohne Zustimmung des Nachbarn
+a)
+
+ohne Zustimmung des Nachbarn
+
 Feste Einfriedung
+
+b)
 
 Grünhecke (Lebhag)
 
-b) mit Zustimmung des Nachbarn
+mit Zustimmung des Nachbarn
+
 Feste Einfriedung
 
 Grünhecke (Lebhag)
 
 Art. 33
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+29
 
-703
+700.010
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+700.010
 
 30
 
 Geschosszahl und -höhe
 
-Art. 39
+a)
 
-a) Durchbrochene und unterbrochene Dachfläche
+Durchbrochene und unterbrochene Dachfläche
 «durchbrochene»
 
-b) Attikageschoss über einem Flachdach
+b)
+
+Art. 39
+
+Attikageschoss über einem Flachdach
 
 «unterbrochene» Dachfläche
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 31
 
 c)
 
 Sockel- und Kellergeschoss
 
-703
+700.010
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 32
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 33
 
-703
+700.010
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 34
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 35
 
-703
+700.010
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
-703
+700.010
 
 36
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Art. 54, 56
+
+Lage des Niveaupunktes (Art. 54 Abs. 1)
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 37
 
-703
+700.010
