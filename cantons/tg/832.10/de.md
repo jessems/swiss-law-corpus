@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/86792/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/86794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Zuweisung
 2) 832.1
 3) Fassung gemäss RRV vom 19. Dezember 2006.
 
-1/2009
+1/2010
 
 1
 
@@ -102,7 +102,7 @@ praktizierenden Zahnärzte und Zahnärztinnen.
 
 2
 
-1/2009
+1/2010
 
 Krankenversicherung - RRV
 
@@ -130,9 +130,18 @@ Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen
 Aufwendungen bis zum 15. Januar des Folgejahres ein.
 4
 Die Regelung von § 4c gilt für die Jahre 2007 bis 2009.
-§ 5
-Leistungserbringer, die es im Sinne von Artikel 44 Absatz 2 des Bundesgesetzes 2) ablehnen, gesetzliche Leistungen zu erbringen, haben dies dem
-Gesundheitsamt zu melden.
+§ 4d 2)
+1
+Zur Abgeltung der von den Gemeinden übernommenen Prämienrückstände, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten
+wird aus den Mitteln der Prämienverbilligung ein vom Regierungsrat festgelegter Betrag zur Verfügung gestellt.
+2
+Den Gemeinden werden höchstens zwei Drittel ihrer Aufwendungen
+ersetzt. Liegt der rechnerische Zweidrittelanteil über dem Betrag gemäss
+Absatz 1, werden die Gemeinden für ihre Aufwendungen anteilmässig
+entschädigt.
+3
+Zur Geltendmachung der Abgeltungsbeiträge reichen die Gemeinden
+dem Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen Aufwendungen bis zum 15. Januar des Folgejahres ein.
 
 832.10
 
@@ -142,18 +151,31 @@ Notfallbehandlungen
 Beiträge aus
 der Prämienverbilligung
 
-Ausstand
+Beiträge aus der
+Prämienverbilligung 2010
 
 1) Fassung gemäss RRV vom 23. Oktober 2007.
-2) SR 832.10
+2) Fassung gemäss RRV vom 8. Dezember 2009, in Kraft gesetzt auf den 1. Januar
 
-1/2009
+2010.
+
+1/2010
 
 3
 
 832.10
 
 Krankenversicherung - RRV
+
+4
+
+Ausstand
+
+Die Regelung von § 4d gilt für das Jahr 2010.
+
+§ 5
+Leistungserbringer, die es im Sinne von Artikel 44 Absatz 2 des Bundesgesetzes 1) ablehnen, gesetzliche Leistungen zu erbringen, haben dies dem
+Gesundheitsamt zu melden.
 
 III. Prämienverbilligung
 Ansätze
@@ -164,53 +186,47 @@ Schweizer und
 Ausländer sowie
 Jahresaufenthalter
 
-Bemessung für
-Kurzaufenthalter
-und Grenzgänger
-
-§ 6 1)
+§ 6 2)
 Die Prämienverbilligungen betragen:
-1. Fr. 1 450.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu
+1. Fr. 1 610.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu
 100%;
-2. Fr. 1 090.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu
+2. Fr. 1 210.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu
 100%;
-3. Fr. 725.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
+3. Fr. 805.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
 100%;
-4. Fr. 545.– für Kinder;
-5. Fr. 2 675.– für erwachsene Sozialhilfeempfänger.
-§ 6a 2)
+4. Fr. 605.– für Kinder;
+5. Fr. 2 970.– für erwachsene Sozialhilfeempfänger.
+§ 6a 3)
 1
 Solange keine definitive Einschätzung vorliegt, wird die Prämienverbilligung aufgrund der vorjährigen provisorischen Steuerrechnung bemessen.
-3)2 Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person
+4)2 Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person
 spätestens innert 30 Tagen seit Rechtskraft der Schlussrechnung eine
 Neubemessung der Prämienverbilligung verlangen. Differenzbeträge von
 weniger als Fr. 30.– werden weder ausbezahlt noch zurückgefordert.
-§ 6b 4)
-5)1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit
-Wohnsitz in einem Mitgliedstaat der EG oder EFTA und Kurzaufenthalter
-mit Wohnsitz in einem Drittstaat, welche für sich allein eine Prämienverbilligung beanspruchen, ist das in der Schweiz erzielte und nach der
-Kaufkraft bereinigte quellensteuerpflichtige Einkommen.
 
-1) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
+1) SR 832.10
+2) Fassung gemäss RRV vom 8. Dezember 2009, in Kraft gesetzt auf den 1. Januar
 
-2009.
+2010.
 
-2) Fassung gemäss RRV vom 14. Dezember 2004, in Kraft gesetzt auf den 1. Ja-
+3) Fassung gemäss RRV vom 14. Dezember 2004, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2005.
 
-3) Fassung gemäss RRV vom 19. Dezember 2006.
-4) Fassung gemäss RRV vom 17. Dezember 2002.
-5) Fassung gemäss RRV vom 9. Dezember 2003.
+4) Fassung gemäss RRV vom 19. Dezember 2006.
 
 4
 
-1/2009
+1/2010
 
 Krankenversicherung - RRV
 
-832.10
-
+§ 6b 1)
+2)1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit
+Wohnsitz in einem Mitgliedstaat der EG oder EFTA und Kurzaufenthalter
+mit Wohnsitz in einem Drittstaat, welche für sich allein eine Prämienverbilligung beanspruchen, ist das in der Schweiz erzielte und nach der
+Kaufkraft bereinigte quellensteuerpflichtige Einkommen.
+2
 Wird die Prämienverbilligung von EG- oder EFTA-Bürgern und -Bürgerinnen mit Aufenthalt in der Schweiz auch für die in einem EG- oder
 EFTA-Staat wohnhaften nicht erwerbstätigen Familienangehörigen beantragt, ist auf das gesamte im In- und Ausland erzielte und nach der
 Kaufkraft bereinigte Einkommen und Vermögen abzustellen.
@@ -219,10 +235,15 @@ Für das erzielte Einkommen und Vermögen sind die neuesten Daten wie
 Steuerveranlagung, Liegenschaftenbewertung, Bankbelege usw. heranzuziehen.
 4
 Die antragstellende Person trägt für die Feststellung des erzielten Einkommens und Vermögens die volle Mitwirkungs- und Beweispflicht.
-2
 
-§ 6c 1)
-§ 6d 2)
+832.10
+
+Bemessung für
+Kurzaufenthalter
+und Grenzgänger
+
+§ 6c 3)
+§ 6d 4)
 1
 Die Wohnsitz- oder Aufenthaltsgemeinde kann die Prämienverbilligung
 von Anspruchsberechtigten mit ausstehenden Prämien direkt beantragen
@@ -231,11 +252,9 @@ und dem Versicherer zur Deckung der Ausstände überweisen.
 Reicht eine berechtigte Person mit ausstehenden Prämien ihren Antrag
 nicht oder unvollständig ein, kann die Wohnsitz- oder Aufenthaltsgemeinde die Prämienverbilligung beantragen und direkt dem Versicherer zur
 Deckung der Ausstände überweisen.
-§ 7 3)
-4)1 Versicherte Kinder, deren Eltern ein steuerbares Vermögen ausweisen,
+§ 7 5)
+6)1 Versicherte Kinder, deren Eltern ein steuerbares Vermögen ausweisen,
 erhalten keine Prämienverbilligung.
-2
-Der Prämienverbilligungsanspruch für Kinder beträgt 50% der effektiven Prämie, maximal jedoch 50% der vom Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie für Kinder.
 
 Prämienverbilligung bei Zahlungsausständen
 
@@ -243,17 +262,19 @@ Kinder und junge
 Erwachsene in
 Ausbildung
 
-1) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 17. Dezember 2002.
+2) Fassung gemäss RRV vom 9. Dezember 2003.
+3) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
 
 2009.
 
-2) Fassung gemäss RRV vom 20. Dezember 2005.
-3) Fassung gemäss RRV vom 19. Dezember 2006.
-4) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+4) Fassung gemäss RRV vom 20. Dezember 2005.
+5) Fassung gemäss RRV vom 19. Dezember 2006.
+6) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
-1/2009
+1/2010
 
 5
 
@@ -261,74 +282,71 @@ nuar 2008.
 
 Krankenversicherung - RRV
 
+2
+Der Prämienverbilligungsanspruch für Kinder beträgt 50% der effektiven Prämie, maximal jedoch 50% der vom Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie für Kinder.
 1)3 Junge Erwachsene mit einem Steuerbetrag von maximal Fr. 800.– einfache Steuer zu 100%, welche das 18., aber noch nicht das 25. Altersjahr
 vollendet und sich am Ende des Jahres, für das die Prämienverbilligung
 geltend gemacht wird, in einer Ausbildung im Sinne des kantonalen
 Steuerrechts befunden haben, haben Anspruch auf eine Verbilligung von
 50% der effektiven Prämie, maximal von 50% der vom Eidgenössischen
 Departement des Innern errechneten kantonalen Durchschnittsprämie von
-Fr. 2 856.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 6a Absatz 2.
+Fr. 3 264.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 6a Absatz 2.
 
-§ 7a 1)
+§ 7a 2)
 
 Sozialhilfeempfänger
 
 Empfänger
 von Ergänzungsleistungen
 
-Anspruch für
-niedergelassene
-Schweizer und
-Ausländer sowie
-Jahresaufenthalter
-
-§ 8 2)
+§ 8 3)
 Die Versicherungsprämien für Sozialhilfeempfänger werden von der
 Gemeindefürsorge übernommen. Das kantonale Amt für AHV und IV
 erstattet die Prämienverbilligung den Berechtigten oder der Gemeinde.
-§ 9 3)
+§ 9 4)
 1
 Das kantonale Amt für AHV und IV stellt den Gemeinden zu Beginn des
 Jahres eine Liste der Empfänger von Ergänzungsleistungen zur AHV und
-IV zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung nach §§ 4 und 5 des Gesetzes 4) aus.
-5)2 Das Amt erstattet den Empfängern die Prämie monatlich im Ausmass
+IV zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung nach §§ 4 und 5 des Gesetzes 5) aus.
+6)2 Das Amt erstattet den Empfängern die Prämie monatlich im Ausmass
 der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien.
-§ 10
-1
-Die Ansprüche von Personen, die Sozialhilfe oder Ergänzungsleistungen
-zur AHV/IV erhalten, bestehen unabhängig von der Bezugsfrist und der
-Verwirkungsfrist nach § 9 Absatz 2 des Gesetzes 4).
 
-1) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 8. Dezember 2009, in Kraft gesetzt auf den 1. Januar
+
+2010.
+
+2) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
 
 2009.
 
-2) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
+3) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
 
 ber 1997.
 
-3) Fassung gemäss RRV vom 15. Januar 1996.
-4) 832.1
-5) Fassung gemäss RRV vom 7. Januar 1997, in Kraft gesetzt auf den 1. Januar
+4) Fassung gemäss RRV vom 15. Januar 1996.
+5) 832.1
+6) Fassung gemäss RRV vom 7. Januar 1997, in Kraft gesetzt auf den 1. Januar
 
 1997.
 
 6
 
-1/2009
+1/2010
 
 Krankenversicherung - RRV
 
-832.10
-
-1)2 Trotz Ablauf der Bezugsfrist und Verwirkungsfrist nach § 9 Absatz 2
+§ 10
+1
+Die Ansprüche von Personen, die Sozialhilfe oder Ergänzungsleistungen
+zur AHV/IV erhalten, bestehen unabhängig von der Bezugsfrist und der
+Verwirkungsfrist nach § 9 Absatz 2 des Gesetzes 1).
+2)2 Trotz Ablauf der Bezugsfrist und Verwirkungsfrist nach § 9 Absatz 2
 des Gesetzes lebt der Anspruch einer versicherten Person unter den Voraussetzungen gemäss § 6a Absatz 2 wieder auf.
-1)3 Der Anspruch erlischt für die Zeit der Sistierung der Versicherungspflicht gemäss Artikel 3 Absatz 4 des Bundesgesetzes 2). Die Rückforderung richtet sich nach § 12 des Gesetzes 3).
-
+2)3 Der Anspruch erlischt für die Zeit der Sistierung der Versicherungspflicht gemäss Artikel 3 Absatz 4 des Bundesgesetzes 3). Die Rückforderung richtet sich nach § 12 des Gesetzes 1).
 § 10a 4)
 1
 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss dem
-Bundesgesetz über die Krankenversicherung 2) obligatorisch grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder
+Bundesgesetz über die Krankenversicherung 3) obligatorisch grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder
 Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf
 Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
 2
@@ -345,16 +363,24 @@ Grenzgänger haben den Antrag auf die Prämienverbilligung bis 31. Dezember des 
 gemacht wird. Mit Ablauf dieser Frist verfällt der Anspruch auf die
 Prämienverbilligung.
 
+832.10
+
+Anspruch für
+niedergelassene
+Schweizer und
+Ausländer sowie
+Jahresaufenthalter
+
 Anspruch für
 Kurzaufenthalter
 und Grenzgänger
 
-1) Fassung gemäss RRV vom 5. Dezember 2000.
-2) SR 832.10
-3) 832.1
+1) 832.1
+2) Fassung gemäss RRV vom 5. Dezember 2000.
+3) SR 832.10
 4) Fassung gemäss RRV vom 17. Dezember 2002.
 
-1/2009
+1/2010
 
 7
 
@@ -409,7 +435,7 @@ ber 1997.
 
 8
 
-1/2009
+1/2010
 
 Krankenversicherung - RRV
 
@@ -454,7 +480,7 @@ Ergibt die Prüfung, dass kein Notfall vorlag, oder wird die Verlegung
 nicht vorgenommen, gilt für die Kostenfolgen § 15.
 1
 
-1/2009
+1/2010
 
 Zahlungsstopp
 
@@ -504,4 +530,4 @@ ABl. 1999, Seite 2047.
 
 10
 
-1/2009
+1/2010
