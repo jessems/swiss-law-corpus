@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/128173/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -295,10 +295,12 @@ adéquat.
 
 informée à temps des garanties prévues à l’alinéa 2, lettre a.
 Art. 15
-Traitement destiné à la recherche, à la statistique ou à la planification
+Traitement destiné à la recherche, à la jurisprudence, à la statistique ou à la planification [Teneur du 31. 3.
+2009]
 1 Toute autorité responsable peut traiter des données personnelles dans un but qui est sans relation
 
-directe avec les personnes intéressées notamment pour la recherche, la statistique et la planification si
+directe avec les personnes intéressées notamment pour la recherche, la jurisprudence, la statistique et la
+planification [Teneur du 31. 3. 2009] si
 a
 
 dès que le but du traitement le permet, elle transforme les données personnelles en données
@@ -325,7 +327,6 @@ c
 veillera à la sécurité des données.
 
 Art. 16
-
 Traitement sur mandat
 Celui qui traite des données personnelles sur mandat d'une autorité a, vis-à-vis de la loi, la même position
 que son mandant. Il ne communiquera de données personnelles à des tiers que si le mandant y donne son
@@ -420,7 +421,6 @@ b
 renoncer à la publication du registre sur Internet.
 
 Art. 19
-
 Destruction et archivage
 1 Toute donnée qui n'est plus utilisée doit être détruite.
 2 L'autorité responsable fixe pour chaque fichier la date de destruction des données personnelles.
@@ -484,7 +484,6 @@ illicite ou alors l'élimination des effets du traitement illicite.
 
 aux autorités et tierces personnes qu'elle aura désignées.
 Art. 25
-
 Responsabilité
 1 L'Etat et les communes ainsi que les corporations, les établissements et les personnes de droit privé,
 
@@ -503,8 +502,12 @@ Dispositions applicables
 Sauf dispositions contraires de la présente loi, la procédure et la protection juridique sont régies par les
 prescriptions procédurales applicables au domaine en question de la loi du 23 mai 1989 sur la procédure
 et la juridiction administratives (LPJA) [RSB 155.21], de la loi du 16 mars 1998 sur les communes (LCo)
-[RSB 170.11], du Code de procédure civile du 7 juillet 1918 (CPC) [RSB 271.1] ou du Code de procédure
-pénale du 15 mars 1995 (CPP) [RSB 321.1].
+[RSB 170.11], du Code de procédure civile du 7 juillet 1918 (CPC) [Abrogé par L du 11. 6. 2009 portant
+introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale
+applicable aux mineurs (LiCPM); RSB 271.1] ou du Code de procédure pénale du 15 mars 1995 (CPP)
+[Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de
+la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1].
+
 Art. 27
 ... [Abrogé le 31. 3 .2008]
 Art. 28
@@ -531,12 +534,12 @@ maîtrise les deux langues officielles.* [* Texte remanié par la Commission de 
 3 L’autorité cantonale de surveillance est administrativement rattachée à la Direction de la justice, des
 
 affaires communales et des affaires ecclésiastiques.
+
 Art. 33
 b Communes et autres corporations de droit communal
 1 Les communes et autres corporations de droit communal désignent pour leur domaine leur propre
 
 autorité de surveillance.
-
 2 L'autorité de surveillance cantonale exerce la haute surveillance.
 
 Art. 33a [Introduit le 31. 3. 2008]
@@ -689,6 +692,7 @@ VII. Dispositions finales
 Art. 38 [Teneur du 31. 3. 2008]
 Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions nécessaires à l'application de la présente loi. Il peut
+
 a
 
 habiliter les Directions à édicter de telles dispositions si l’objet de la réglementation revêt un
@@ -733,3 +737,5 @@ ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en 
 ROB 08–102; en vigueur dès le 1. 12. 2008
 12.6.2009 L
 ROB 09–61; en vigueur dès le 1. 8. 2009
+31.3.2009 L
+ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
