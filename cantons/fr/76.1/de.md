@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23408/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "pdf"
 ---
@@ -141,9 +141,9 @@ ein Gesetz dies vorsieht.
 
 3
 
-76.1
-
 Enteignung – G
+
+76.1
 
 Art. 9
 2. Übertragene Berechtigung
@@ -181,22 +181,11 @@ beschränkt werden.
 3 Soweit nicht durch Gesetz etwas anderes bestimmt ist, können auch
 Rechte an Grundstücken, die einem öffentlichen Zweck dienen, enteignet
 werden.
-Art. 12
-2. Vorübergehende Enteignung
-Die vorübergehende Enteignung ist
-Besitzergreifung beschränkt.
+Art. 11a 1a. Errichtung und Ablösung einer Dienstbarkeit
+Die Enteignung kann in der Errichtung oder Ablösung von
+Dienstbarkeiten bestehen.
 
 1
-
-auf
-
-fünf
-
-Jahre
-
-ab
-
-der
 
 4
 
@@ -204,12 +193,22 @@ Enteignung – G
 
 76.1
 
-2 Sie endigt von Rechts wegen drei Monate nach Vollendung des Werkes,
+2 Die Eigentümerschaft des dienenden Grundstücks, die aus der Ablösung
 
+einen Vorteil zieht, ist gehalten, der enteignenden Partei einen dem Vorteil
+entsprechenden Betrag zu bezahlen, der jedoch den für die Enteignung
+bezahlten Entschädigungsbetrag nicht überschreiten darf.
+Art. 12
+2. Vorübergehende Enteignung
+Die vorübergehende Enteignung ist auf fünf Jahre ab der
+Besitzergreifung beschränkt.
+2 Sie endigt von Rechts wegen drei Monate nach Vollendung des Werkes,
 ausser wenn sie im Hinblick auf eine künftige Erweiterung desselben
 ausgesprochen wurde.
 3 Anderslautende gesetzliche oder vertragliche Bestimmungen bleiben
 vorbehalten.
+1
+
 Art. 13
 3. Trennung von Bestandteilen und Zugehör
 1
@@ -237,6 +236,13 @@ Art. 15
 Der Enteigner ist verpflichtet, die geeigneten Vorrichtungen zu erstellen,
 um die Öffentlichkeit und die benachbarten Grundstücke gegen Gefahren
 und Nachteile sicherzustellen, die mit der Erstellung und dem Betrieb
+
+5
+
+Enteignung – G
+
+76.1
+
 seines Unternehmens verbunden und nicht nach Nachbarrecht zu dulden
 sind.
 Art. 16
@@ -245,13 +251,6 @@ Rechte an Brunnen, Quellen und anderen Wasserläufen, die für ein
 Grundstück, eine Wasserversorgung oder eine dem allgemeinen Wohl
 dienende wasserbauliche Anlage unentbehrlich sind, können nur enteignet
 werden, wenn der Enteigner genügend Ersatz an Wasser leistet.
-
-5
-
-Enteignung – G
-
-76.1
-
 Art. 17
 
 V. Ausdehnung
@@ -294,24 +293,19 @@ zuständigen
 Grundbuchverwalter zuzustellen.
 1
 
-Art. 20
-
-VI. Verzicht auf die Enteignung
-
-1 Innert 30 Tagen nach der definitiven Festsetzung der Entschädigung oder
-
-nach der Festsetzung einer vorläufigen Zahlung (Art. 64) kann der
-Enteigner, sofern er den Gegenstand der Enteignung noch nicht in Besitz
-genommen hat, auf die Enteignung verzichten.
-
 6
 
 Enteignung – G
 
 76.1
 
+Art. 20
+VI. Verzicht auf die Enteignung
+1 Innert 30 Tagen nach der definitiven Festsetzung der Entschädigung oder
+nach der Festsetzung einer vorläufigen Zahlung (Art. 64) kann der
+Enteigner, sofern er den Gegenstand der Enteignung noch nicht in Besitz
+genommen hat, auf die Enteignung verzichten.
 2 Die Verzichterklärung hat in der in Artikel 19 Abs. 2 vorgesehenen Form
-
 zu erfolgen und muss die Bestimmungen des nachfolgenden Absatzes 3
 anführen.
 3 Der Enteigner haftet für den aus seinem Verzicht entstandenen Schaden;
@@ -341,6 +335,13 @@ vom Enteigner vernünftigerweise verlangt werden kann.
 3 Besteht die Sachleistung in der Zuweisung eines Ersatzgrundstückes, so
 bedarf es dazu ferner der Zustimmung des enteigneten Eigentümers sowie
 der Grundpfandgläubiger, deren Rechte nicht abgelöst werden.
+
+7
+
+Enteignung – G
+
+76.1
+
 Art. 23
 
 II. Bestandteile der Entschädigung
@@ -349,13 +350,6 @@ II. Bestandteile der Entschädigung
 decken, der dem Enteigneten aus der Entziehung oder Beschränkung seiner
 Rechte erwächst. Demnach sind zu vergüten:
 a) der Verkehrswert des enteigneten Rechtes;
-
-7
-
-Enteignung – G
-
-76.1
-
 b) wenn von einem Grundstück oder von mehreren wirtschaftlich
 zusammenhängenden Grundstücken nur ein Teil enteignet wird, auch
 der Betrag, um den der Verkehrswert des verbleibenden Teils sich
@@ -388,7 +382,17 @@ b) Belastungen
 Bei der Schätzung des Verkehrswertes von Grundstücken sind die
 Dienstbarkeiten, mit Ausnahme der Nutzniessung, und die im Grundbuch
 vorgemerkten Miet- und Pachtrechte mit in Anschlag zu bringen.
+
+1
+
+8
+
+Enteignung – G
+
+76.1
+
 2 Sind andere persönliche Rechte im Grundbuch vorgemerkt, so ist der
+
 Betrag der den persönlich Berechtigten zu entrichtenden Entschädigung
 abzuziehen.
 3 Die im Range vorgehenden Grundpfand- und Grundlastberechtigten, die
@@ -403,23 +407,17 @@ den
 Schätzungsverhandlungen verlangen, dass bei der Ermittlung des
 Verkehrswertes die ohne ihre Zustimmung eingetragenen oder
 vorgemerkten Rechte nicht berücksichtigt werden.
-1
-
-8
-
-Enteignung – G
-
-76.1
-
 Art. 26
 3. Teilenteignung
-1 Der Enteigner hat den Schaden zu ersetzen, der aus dem Entzug
+Der Enteigner hat den Schaden zu ersetzen, der aus dem Entzug
 tatsächlicher Vorteile entsteht, die ohne die Enteignung aller Voraussicht
 nach dem verbleibenden Teil erhalten geblieben wären.
 2 Der Enteigner hat das Recht, einen allfälligen besonderen Mehrwert, den
 der verbleibende Teil erhält, mit der Entschädigungsforderung zu
 verrechnen. Davon ausgenommen bleiben jedoch die Fälle, in denen die
 Spezialgesetzgebung eine Abgabenerhebung für diesen Mehrwert vorsieht.
+1
+
 Art. 27
 
 III. Andere Fälle
@@ -447,19 +445,18 @@ den Schaden verlangen, der ihnen aus dem Entzug des
 Nutzniessungsgegenstandes erwächst.
 2
 
-Art. 29
-IV. Ausschluss der Entschädigung
-Soweit Ansprüche durch widerrechtliche oder missbräuchliche
-Handlungen begründet wurden, ist kein Ersatz zu leisten. Dasselbe gilt für
-Handlungen, die im Hinblick auf eine mögliche Enteignung ausgeführt
-wurden und offensichtlich dazu dienten, den Schaden zu vergrössern.
-
 9
 
 Enteignung – G
 
 76.1
 
+Art. 29
+IV. Ausschluss der Entschädigung
+Soweit Ansprüche durch widerrechtliche oder missbräuchliche
+Handlungen begründet wurden, ist kein Ersatz zu leisten. Dasselbe gilt für
+Handlungen, die im Hinblick auf eine mögliche Enteignung ausgeführt
+wurden und offensichtlich dazu dienten, den Schaden zu vergrössern.
 Art. 30
 V. Eigentum und Unterhalt der Anlagen
 1 Wenn nicht anderes vereinbart wurde, untersteht das Eigentum und der
@@ -495,8 +492,6 @@ II. Übertragenes Enteignungsrecht
 
 für den Zweck, im Umfang und für die Dauer ausüben, die im
 Übertragungsakt festgelegt sind.
-2 Das übertragende Gemeinwesen wacht über den rechtmässigen Gebrauch
-des übertragenen Rechtes.
 
 10
 
@@ -504,11 +499,17 @@ Enteignung – G
 
 76.1
 
+2 Das übertragende Gemeinwesen wacht über den rechtmässigen Gebrauch
+
+des übertragenen Rechtes.
 II. KAPITEL
 Vorbereitende Handlungen
 Art. 33
+
 I. Grundsatz
+
 1 Für die zur Planvorbereitung notwendigen Handlungen wie Begehungen,
+
 Aussteckungen, Planaufnahmen, Vermessungen usw. ist der Enteigner
 befugt das fremde Grundstück zu betreten.
 2 Er hat den Eigentümer mindestens fünf Tage vor Beginn der auf seinem
@@ -539,9 +540,6 @@ Enteignung berührt wird,
 a) einen Werkplan, aus dem Art, Umfang und Lage des Werkes, die
 notwendigen Sicherheitszonen sowie die zur Wahrung der öffentlichen
 Interessen vorgesehenen Vorkehrungen ersichtlich sind;
-b) einen Enteignungsplan, in dem die zu enteignenden Grundstücke mit
-Angabe ihrer Eigentümer und des zu enteignenden Flächenmasses
-verzeichnet sind;
 
 11
 
@@ -549,6 +547,9 @@ Enteignung – G
 
 76.1
 
+b) einen Enteignungsplan, in dem die zu enteignenden Grundstücke mit
+Angabe ihrer Eigentümer und des zu enteignenden Flächenmasses
+verzeichnet sind;
 c) eine Grunderwerbstabelle, in der die Rechte an den zu enteignenden
 Grundstücken, die aus dem Grundbuchamt oder dem Kataster
 ersichtlich sind, und das verlangte Ausmass der Enteignung angegeben
@@ -591,18 +592,18 @@ IV. Anzeigen
 1. Öffentliche
 1 Nach Empfang der Pläne und der Tabellen macht die Gemeinde
 öffentlich bekannt, dass diese Dokumente während 30 Tagen auf der
-Gemeindeschreiberei zur Einsicht aufliegen und dass innert dieser Frist die
-Einsprachen (Art. 48) und Forderungen (Art. 49 und 50) schriftlich und
-mit Begründung bei ihr einzureichen sind, ansonsten tritt die Verwirkung
-ein.
+
 12
 
 Enteignung – G
 
 76.1
 
+Gemeindeschreiberei zur Einsicht aufliegen und dass innert dieser Frist die
+Einsprachen (Art. 48) und Forderungen (Art. 49 und 50) schriftlich und
+mit Begründung bei ihr einzureichen sind, ansonsten tritt die Verwirkung
+ein.
 2 In der öffentlichen Bekanntmachung ist auf die Vorschriften der Artikel
-
 40, 45 bis 47 und 52 bis 55 ausdrücklich aufmerksam zu machen.
 3
 Im besonderen Verfahren (Art. 51) enthält die öffentliche
@@ -639,16 +640,15 @@ Art. 40
 Wird durch die Enteignung in Miet- oder Pachtverträge eingegriffen, die
 nicht im Grundbuch vorgemerkt sind, so haben die Vermieter und
 Verpächter davon ihren Mietern und Pächtern sofort nach Empfang der
-Anzeige Mitteilung zu machen. Sie sind persönlich dafür verantwortlich,
-dass die Mieter und Pächter über die Eröffnung des Verfahrens und über
-die Eingabefrist ihrer Forderungen unterrichtet werden (Art. 50).
-
 13
 
 Enteignung – G
 
 76.1
 
+Anzeige Mitteilung zu machen. Sie sind persönlich dafür verantwortlich,
+dass die Mieter und Pächter über die Eröffnung des Verfahrens und über
+die Eingabefrist ihrer Forderungen unterrichtet werden (Art. 50).
 Art. 41
 V. Abgekürztes Verfahren
 1 Sofern die von der Enteignung Betroffenen genau bestimmt werden
@@ -685,9 +685,6 @@ a) Einreichung und Mitteilung
 Präsidenten der Kommission zu richten. Es hat insbesondere die Angabe
 der beeinträchtigten Rechte, eine kurze Beschreibung der Beeinträchtigung
 sowie die Bezeichnung der als Enteigner betrachteten Person zu enthalten.
-2 Sofern das Gesuch nicht offensichtlich unbegründet ist, macht der
-Präsident der Kommission der betroffenen Person davon Mitteilung und
-fordert sie auf, gemäss Artikel 44 vorzugehen.
 
 14
 
@@ -695,11 +692,20 @@ Enteignung – G
 
 76.1
 
+2
+
+Sofern das Gesuch nicht offensichtlich unbegründet ist, macht der
+Präsident der Kommission der betroffenen Person davon Mitteilung und
+fordert sie auf, gemäss Artikel 44 vorzugehen.
 Art. 44
+
 b) Folgen
+
 1 Der Betroffene hat innert drei Monaten seit der Mitteilung des Gesuches
+
 das Enteignungsverfahren einzuleiten.
 2 Innerhalb der gleichen Frist kann er jedoch auch:
+
 a) die Einrede der Verjährung erheben, worüber der Präsident der
 Kommission entscheidet, oder
 b) die behaupteten Rechte bestreiten, mittels einer beim ordentlichen
@@ -741,9 +747,6 @@ Schaden vollen Ersatz zu leisten.
 mit den anderen Bestandteilen der Enteignungsentschädigung fest.
 3 Sind jedoch seit Eröffnung des Verfahrens mehr als zwei Jahre
 vergangen, ohne dass es zu einer Einigung oder zu einer Verhandlung über
-die Festsetzung der anderen Bestandteile der Entschädigung gekommen ist,
-so kann der Enteignete eine vorgängige und unabhängige Festsetzung des
-Schadens verlangen.
 1
 
 15
@@ -752,6 +755,9 @@ Enteignung – G
 
 76.1
 
+die Festsetzung der anderen Bestandteile der Entschädigung gekommen ist,
+so kann der Enteignete eine vorgängige und unabhängige Festsetzung des
+Schadens verlangen.
 IV. KAPITEL
 Eingaben
 Art. 48
@@ -787,12 +793,11 @@ Grundpfandrechte und Grundlasten sind nicht anzumelden,
 Nutzniessungsrechte nur soweit behauptet wird, aus dem Entzug des
 Nutzniessungsgegenstandes entstehe Schaden (Art. 28 Abs. 3).
 Art. 51
-3. Besonderes Verfahren
+3. Besondere Verfahren
 Wurde in Anwendung der Spezialgesetzgebung der Ausführungsplan eines
 Werkes im Anschluss an ein öffentliches Auflage- und
-Einspracheverfahren endgültig genehmigt, so können nur noch
-Forderungen eingegeben werden.
-
+Einspracheverfahren endgültig genehmigt oder die Baubewilligung erteilt,
+so können nur noch Forderungen eingegeben werden.
 16
 
 Enteignung – G
