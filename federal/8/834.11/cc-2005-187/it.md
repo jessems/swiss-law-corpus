@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2009)
+del 24 novembre 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -32,7 +32,9 @@ Art. 1
 Persone che esercitano un’attività lucrativa
 (art. 10 cpv. 1 LIPG)
 
-1 È considerato persona che esercita un’attività chi ha esercitato nei 12 mesi precedenti l’entrata in servizio un’attività lucrativa durante almeno quattro settimane.
+1 È considerato persona che esercita un’attività chi ha esercitato nei dodici mesi
+
+precedenti l’entrata in servizio un’attività lucrativa durante almeno quattro settimane.
 2 Sono equiparati alle persone che esercitano un’attività lucrativa:
 
 a.
@@ -55,13 +57,7 @@ Persone che non esercitano un’attività lucrativa
 
 Le persone che non rispondono ai requisiti di cui all’articolo 1 sono considerate
 persone che non esercitano un’attività lucrativa.
-Art. 3
 
-Formazione di monitori per Gioventù e Sport (G+S)
-(art. 1a cpv. 4 LIPG)
-
-L’Ufficio federale dello sport definisce quali sono i corsi che danno diritto
-all’indennità ai sensi dell’articolo 1a capoverso 4 LIPG.
 RU 2005 1251
 1
 RS 830.1
@@ -73,6 +69,14 @@ RS 834.1
 834.11
 
 Indennità per perdita di guadagno
+
+Art. 3
+
+Formazione di monitori per Gioventù e Sport (G+S)
+(art. 1a cpv. 4 LIPG)
+
+L’Ufficio federale dello sport definisce quali sono i corsi che danno diritto
+all’indennità ai sensi dell’articolo 1a capoverso 4 LIPG.
 
 Sezione 2: Calcolo dell’indennità
 Art. 4
@@ -134,8 +138,17 @@ salariati con reddito regolare
 
 a.
 
+3
+
+2
+
 ha un rapporto di lavoro a tempo indeterminato o della durata di almeno un
 anno e il cui reddito non è soggetto a importanti oscillazioni;
+RS 831.101
+
+834.11
+
+Ordinanza
 
 b.
 
@@ -144,17 +157,6 @@ ha interrotto il lavoro a causa di malattia, infortunio, disoccupazione, servizi
 2 Il reddito giornaliero medio percepito prima dell’entrata in servizio è calcolato
 
 come segue:
-
-3
-
-2
-
-RS 831.101
-
-834.11
-
-Ordinanza
-
 a.
 
 per i salariati retribuiti su base oraria, l’ultimo salario orario percepito prima
@@ -179,8 +181,8 @@ risale a poco prima dell’entrata in servizio, fa stato il salario convenuto da
 più mesi, sono convertite in salario giornaliero medio e aggiunte al reddito determinato in base al capoverso 2.
 Art. 6
 
-Accertamento del reddito medio percepito prima del servizio per
-salariati con reddito irregolare
+Accertamento del reddito medio percepito prima del servizio
+per salariati con reddito irregolare
 (art. 11 LIPG)
 
 1 Per la persona che non percepisce un reddito regolare ai sensi dell’articolo 5, il
@@ -206,15 +208,6 @@ richiesto un nuovo calcolo dell’indennità.
 
 indipendente per un periodo più lungo, l’indennità è calcolata sulla base del reddito
 che avrebbe potuto conseguire.
-3 Nel caso di un lavoratore indipendente che non è tenuto a pagare prima dell’entrata
-
-in servizio i contributi previsti dalla legge federale del 20 dicembre 19464
-sull’assicurazione per la vecchiaia e per i superstiti (LAVS), l’indennità è calcolata
-sulla base del reddito conseguito durante l’anno precedente l’entrata in servizio.
-
-4
-
-RS 831.10
 
 3
 
@@ -222,6 +215,10 @@ RS 831.10
 
 Indennità per perdita di guadagno
 
+3 Nel caso di un lavoratore indipendente che non è tenuto a pagare prima dell’entrata
+
+in servizio i contributi previsti dalla legge federale del 20 dicembre 19464 sull’assicurazione per la vecchiaia e per i superstiti (LAVS), l’indennità è calcolata
+sulla base del reddito conseguito durante l’anno precedente l’entrata in servizio.
 Art. 8
 
 Indennità per lavoratori contemporaneamente salariati e indipendenti
@@ -235,9 +232,7 @@ Indennità per persone che fino all’entrata in servizio hanno percepito
 un’indennità giornaliera
 (art. 11 LIPG)
 
-Per le persone che fino all’entrata in servizio hanno percepito un’indennità giornaliera dell’assicurazione invalidità o dell’assicurazione obbligatoria contro gli infortuni,
-l’indennità corrisponde complessivamente almeno all’ammontare dell’indennità
-giornaliera percepita in precedenza.
+Per le persone che fino all’entrata in servizio hanno percepito un’indennità giornaliera dell’assicurazione invalidità o dell’assicurazione obbligatoria contro gli infortuni, l’indennità corrisponde complessivamente almeno all’ammontare dell’indennità giornaliera percepita in precedenza.
 Art. 10
 
 Indennità durante l’istruzione di base per la protezione civile
@@ -260,7 +255,8 @@ che presta servizio civile non è stata attribuita a un’arma;
 
 b.
 
-la durata della scuola reclute corrispondente all’arma a cui una persona è stata attribuita prima di essere ammessa al servizio civile.
+la durata della scuola reclute corrispondente all’arma a cui una persona è
+stata attribuita prima di essere ammessa al servizio civile.
 
 Sezione 3: Assegni per spese di custodia
 Art. 12
@@ -269,12 +265,19 @@ Spese supplementari per la custodia dei figli
 (art. 7 cpv. 1 LIPG)
 
 Sono rimborsate come spese per la custodia dei figli in particolar modo:
+a.
 
 4
 
-a.
+4
 
 spese per pasti dei figli consumati fuori casa;
+
+RS 831.10
+
+834.11
+
+Ordinanza
 
 b.
 
@@ -292,10 +295,6 @@ e.
 
 spese di viaggio di terzi che si recano al domicilio della persona che presta
 servizio per accudirne i figli.
-
-834.11
-
-Ordinanza
 
 Art. 13
 
@@ -324,11 +323,11 @@ dell’azienda;
 
 b.
 
-presta servizio per almeno 12 giorni consecutivi; e
+presta servizio per almeno dodici giorni consecutivi; e
 
 c.
 
-per sostituire il quale è assunta, per lavorare nell’azienda, una persona retribuita per almeno 10 giorni con un salario che raggiunge, sulla base di una
+per sostituire il quale è assunta, per lavorare nell’azienda, una persona retribuita per almeno dieci giorni con un salario che raggiunge, sulla base di una
 media giornaliera, almeno l’importo dell’assegno per l’azienda.
 
 Sezione 5: Esercizio del diritto
@@ -339,12 +338,17 @@ Domanda
 
 1 Il diritto a un’indennità si esercita mediante un formulario ufficiale, completo della
 documentazione necessaria.
-2 L’Ufficio
-
-federale delle assicurazioni sociali distribuisce il formulario per
-l’esercizio del diritto all’indennità e i formulari particolari presso i seguenti uffici:
+2 L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per l’esercizio del diritto all’indennità e i formulari particolari presso i seguenti uffici:
 
 5
+
+RS 836.1
+
+5
+
+834.11
+
+Indennità per perdita di guadagno
 
 a.
 
@@ -363,22 +367,14 @@ d.
 
 l’Ufficio federale dello sport.
 
-RS 836.1
-
-5
-
-834.11
-
-Indennità per perdita di guadagno
-
 3 Il formulario per l’esercizio del diritto all’indennità è consegnato alla fine del
 
-servizio. Se il servizio dura più di 30 giorni, il formulario è consegnato dopo
-10 giorni e in seguito alla fine di ogni mese civile.
+servizio. Se il servizio dura più di 30 giorni, il formulario è consegnato dopo dieci
+giorni e in seguito alla fine di ogni mese civile.
 4 Se una persona o i suoi congiunti necessitano il versamento dell’indennità in tempi
 
 più ristretti, i formulari per l’esercizio del diritto all’indennità vanno consegnati
-durante tutto il servizio ogni 10 giorni.
+durante tutto il servizio ogni dieci giorni.
 Art. 16
 
 Attestazione dei giorni di servizio
@@ -423,13 +419,6 @@ Esercizio del diritto all’indennità da parte di terzi
 
 congiunti e il datore di lavoro della persona che presta servizio, in virtù
 dell’articolo 17 capoverso 1 LIPG, sono autorizzati ad esercitare il diritto all’indennità presso la cassa di compensazione competente e si procurano direttamente, se
-necessario, l’attestato dei giorni di servizio che danno diritto a un’indennità e la
-dichiarazione di salario. Gli articoli 15–17 si applicano per analogia.
-
-2 Nel caso sussista un diritto ad un assegno a favore di persone che lavorano per
-
-l’azienda di famiglia ai sensi dell’articolo 14, l’articolo 17 capoverso 1 lettera b
-LIPG è applicabile, per analogia, anche per il titolare dell’azienda.
 
 6
 
@@ -437,6 +426,12 @@ LIPG è applicabile, per analogia, anche per il titolare dell’azienda.
 
 Ordinanza
 
+necessario, l’attestato dei giorni di servizio che danno diritto a un’indennità e la
+dichiarazione di salario. Gli articoli 15–17 si applicano per analogia.
+2 Nel caso sussista un diritto ad un assegno a favore di persone che lavorano per
+
+l’azienda di famiglia ai sensi dell’articolo 14, l’articolo 17 capoverso 1 lettera b
+LIPG è applicabile, per analogia, anche per il titolare dell’azienda.
 Art. 19
 
 Cassa di compensazione competente
@@ -490,15 +485,7 @@ Pagamento dell’indennità
 1 Una volta ricevuto il formulario, la cassa di compensazione o il datore di lavoro
 
 paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS6.
-2 L’articolo 19 capoverso 2 LPGA può essere applicato anche nel caso in cui il
 
-servizio abbia luogo del tutto o in parte durante il tempo libero del lavoratore salariato o il datore di lavoro sia domiciliato all’estero.
-3 Le indennità sono versate su un conto corrente bancario o postale. Su richiesta
-
-possono essere pagate in contanti.
-4 Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteg-
-
-gio di Postfinance e le distinte del conto bancario.
 6
 
 RS 831.10
@@ -509,6 +496,15 @@ RS 831.10
 
 Indennità per perdita di guadagno
 
+2 L’articolo 19 capoverso 2 LPGA può essere applicato anche nel caso in cui il
+
+servizio abbia luogo del tutto o in parte durante il tempo libero del lavoratore salariato o il datore di lavoro sia domiciliato all’estero.
+3 Le indennità sono versate su un conto corrente bancario o postale. Su richiesta
+
+possono essere pagate in contanti.
+4 Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteg-
+
+gio di Postfinance e le distinte del conto bancario.
 Art. 22
 
 Indennità per persone all’estero
@@ -557,12 +553,6 @@ settimane.
 2 La proroga inizia il giorno della nascita e finisce il giorno in cui il neonato torna
 
 dalla madre o muore.
-Art. 25
-
-Estinzione del diritto in caso di ripresa dell’attività lucrativa
-(art. 16d LIPG)
-
-Il diritto all’indennità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
 7
 
@@ -573,6 +563,13 @@ RS 831.111
 834.11
 
 Ordinanza
+
+Art. 25
+
+Estinzione del diritto in caso di ripresa dell’attività lucrativa
+(art. 16d LIPG)
+
+Il diritto all’indennità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
 Sezione 2: Durata minima del periodo d’assicurazione
 Art. 26
@@ -601,6 +598,12 @@ prematuro
 (art. 16b cpv. 2 LIPG)
 
 In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo 16b capoverso 1 lettera a LIPG è ridotto:
+
+8
+9
+
+10
+
 a.
 
 a 8 mesi, se il parto ha luogo tra l’ottavo e il nono mese di gravidanza;
@@ -612,21 +615,6 @@ a 7 mesi, se il parto ha luogo tra il settimo e l’ottavo mese di gravidanza;
 c.
 
 a 6 mesi, se il parto ha luogo prima del settimo mese di gravidanza.
-
-Sezione 3: Durata minima del periodo di attività lucrativa
-Art. 28
-
-Computo di periodi di attività lucrativa all’estero
-(art 16b cpv. 1 lett. b LIPG)
-
-Per determinare la durata minima del periodo di attività lucrativa conformemente
-all’articolo 16b capoverso 1 lettera b LIPG si tiene conto anche dei periodi durante i
-quali la madre avente diritto ha esercitato un’attività lucrativa in uno Stato:
-
-8
-9
-
-10
 
 RS 0.142.112.681
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
@@ -646,6 +634,15 @@ Ufficiale della Comunità europea.
 
 Indennità per perdita di guadagno
 
+Sezione 3: Durata minima del periodo di attività lucrativa
+Art. 28
+
+Computo di periodi di attività lucrativa all’estero
+(art 16b cpv. 1 lett. b LIPG)
+
+Per determinare la durata minima del periodo di attività lucrativa conformemente
+all’articolo 16b capoverso 1 lettera b LIPG si tiene conto anche dei periodi durante i
+quali la madre avente diritto ha esercitato un’attività lucrativa in uno Stato:
 a.
 
 che applica l’accordo del 21 giugno 199911 tra la Confederazione svizzera,
@@ -684,20 +681,6 @@ Madre incapace al lavoro
 un periodo di incapacità al lavoro, non adempie le condizioni di cui all’articolo 16b
 capoverso 1 lettera b LIPG, ha diritto all’indennità se, fino al parto, ha beneficiato
 di:
-a.
-
-un’indennità per perdita di guadagno dovuta a malattia o incidente versata da
-un’assicurazione sociale o da un’assicurazione privata; oppure
-
-b.
-
-un’indennità giornaliera dell’assicurazione per l’invalidità.
-
-2 Una madre incapace al lavoro che non soddisfa le condizioni di cui al capoverso 1
-
-ha comunque, pur avendo già perso il diritto a percepire il salario, diritto
-all’indennità nel caso in cui al momento del parto il suo rapporto di lavoro sia ancora
-valido.
 
 11
 12
@@ -724,6 +707,19 @@ RS 837.0
 834.11
 
 Ordinanza
+
+a.
+
+un’indennità per perdita di guadagno dovuta a malattia o incidente versata da
+un’assicurazione sociale o da un’assicurazione privata; oppure
+
+b.
+
+un’indennità giornaliera dell’assicurazione per l’invalidità.
+
+2 Una madre incapace al lavoro che non soddisfa le condizioni di cui al capoverso 1
+
+ha comunque, pur avendo già perso il diritto a percepire il salario, diritto all’indennità nel caso in cui al momento del parto il suo rapporto di lavoro sia ancora valido.
 
 Sezione 4: Calcolo dell’indennità
 Art. 31
@@ -783,6 +779,12 @@ Cassa di compensazione competente e attestati
 
 determinare la cassa di compensazione competente per ricevere i formulari, fissare e
 pagare le indennità.
+11
+
+834.11
+
+Indennità per perdita di guadagno
+
 2 Per la madre che prima del parto ha esercitato fino all’ultimo un’attività lucrativa
 
 dipendente, il datore di lavoro è tenuto ad attestare, mediante il formulario per
@@ -793,12 +795,6 @@ dell’impiego.
 
 prima del periodo di disoccupazione o di incapacità al lavoro ha esercitato
 un’attività lucrativa, l’ultimo datore di lavoro attesta, sul formulario per l’esercizio
-11
-
-834.11
-
-Indennità per perdita di guadagno
-
 del diritto all’indennità, il salario determinante per il calcolo della stessa nonché la
 durata dell’impiego.
 Art. 35
@@ -810,8 +806,7 @@ Fissazione e pagamento delle indennità
 2 L’indennità è versata mensilmente e posticipatamente. Un’indennità inferiore a
 
 200 franchi mensili è versata in una sola volta alla fine del diritto. È fatta salva la
-compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20
-capoverso 2 LAVS15.
+compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS15.
 3 Per il pagamento dell’indennità è applicabile per analogia l’articolo 21 capoversi 3
 
 e 4.
@@ -838,13 +833,6 @@ ma inferiore a fr.
 24 900
 27 200
 29 500
-31 800
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
 
 16 000
 20 300
@@ -853,13 +841,6 @@ ma inferiore a fr.
 27 200
 29 500
 31 800
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
-47 900
 
 15
 16
@@ -877,13 +858,6 @@ del reddito
 0,177
 0,181
 0,188
-0,196
-0,204
-0,212
-0,219
-0,227
-0,238
-0,250
 
 RS 831.10
 Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° gen. 2009
@@ -899,10 +873,24 @@ di almeno fr.
 
 ma inferiore a fr.
 
+31 800
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
 47 900
 50 200
 52 500
 
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
+47 900
 50 200
 52 500
 54 800
@@ -910,6 +898,13 @@ ma inferiore a fr.
 Tasso di contributo in percentuale
 del reddito
 
+0,196
+0,204
+0,212
+0,219
+0,227
+0,238
+0,250
 0,262
 0,273
 0,285
@@ -930,9 +925,8 @@ somma versata come fosse una parte integrante del salario determinante ai sensi
 dell’AVS.
 2 I contributi per l’AVS, per l’assicurazione per l’invalidità, per l’indennità di perdi-
 
-ta di guadagno e per l’assicurazione contro la disoccupazione prelevati
-sull’indennità possono essere rimborsati al datore di lavoro dalla cassa di compensazione o direttamente assieme al rimborso dell’indennità o attraverso un accredito ad
-hoc.
+ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull’indennità possono essere rimborsati al datore di lavoro dalla cassa di compensazione o
+direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
 sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
@@ -946,9 +940,9 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6 L’articolo 8bis OAVS19 concernente le rimunerazioni di poco momento provenienti
+6
 
-da attività accessorie non è applicabile.
+L’articolo 34d OAVS19 concernente il salario di poco conto non è applicabile.20
 
 18
 19
@@ -972,7 +966,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-3 L’articolo 19 OAVS20 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS21 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -988,7 +982,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS21.
+OAVS22.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -1008,14 +1002,17 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS22.
+205–211, 212bis e 213 OAVS23.
 
 20
 21
 22
+23
 
 14
 
+Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5191).
 RS 831.101
 RS 831.101
 RS 831.101
@@ -1044,12 +1041,12 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195923 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195924 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197224 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197225 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
@@ -1057,20 +1054,20 @@ Art. 45
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 giugno 199525 sull’assicurazione malattie
+1. Ordinanza del 27 giugno 199526 sull’assicurazione malattie
 Art. 110
 …
-2. Ordinanza del 20 dicembre 198226 sull’assicurazione contro gli infortuni
+2. Ordinanza del 20 dicembre 198227 sull’assicurazione contro gli infortuni
 Art. 7 cpv. 1 lett. b
 …
 Art. 115 cpv. 1 lett. d
 …
 
-23
-
 24
+
 25
 26
+27
 
 [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
@@ -1089,8 +1086,8 @@ Indennità per perdita di guadagno
 Disposizione transitoria
 
 L’indennità giornaliera di base per persone che prestano servizio civile e che, il
-31 dicembre 2003, hanno prestato almeno 103 giorni di servizio ai sensi dell’articolo 1a capoversi 1–3 LIPG, è calcolata durante i restanti giorni di servizio sulla base
-dell’articolo 10 LIPG.
+31 dicembre 2003, hanno prestato almeno 103 giorni di servizio ai sensi dell’articolo 1a capoversi 1–3 LIPG, è calcolata durante i restanti giorni di servizio sulla
+base dell’articolo 10 LIPG.
 Art. 47
 
 Entrata in vigore

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2009)
+vom 24. November 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -142,9 +142,9 @@ ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst, Mutterschaft,
 oder aus anderen von ihnen nicht verschuldeten Gründen unterbrochen
 haben.
 
-2 Das pro Tag erzielte vordienstliche Durchschnittseinkommen wird wie folgt ermit-
+2 Das pro Tag erzielte vordienstliche Durchschnittseinkommen wird wie folgt er-
 
-telt:
+mittelt:
 3
 
 2
@@ -618,8 +618,7 @@ Art. 28
 Anrechnung ausländischer Beschäftigungszeiten
 (Art 16b Abs. 1 Bst. b EOG)
 
-Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte
-Mutter in einem Staat erwerbstätig war:
+Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter in einem Staat erwerbstätig war:
 
 9
 10
@@ -627,16 +626,14 @@ Mutter in einem Staat erwerbstätig war:
 11
 
 SR 0.142.112.681
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
+der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
 kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
 ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
 Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der
-Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die
-Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt
-für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein
-die im Amtsblatt der EG publizierte Fassung.
+SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
+(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im
+im Amtsblatt der EG publizierte Fassung.
 
 9
 
@@ -705,16 +702,14 @@ diesem Zeitpunkt schon erschöpft war.
 10
 
 SR 0.142.112.681
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
+der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
 kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
 ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
 Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der
-Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die
-Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt
-für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein
-die im Amtsblatt der EG publizierte Fassung.
+SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
+(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im
+Amtsblatt der EG publizierte Fassung.
 SR 837.0
 
 834.11
@@ -809,9 +804,9 @@ anwendbar.
 liche Entschädigung weniger als 200 Franken, so wird sie nach Beendigung des
 Anspruchs ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19
 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG16.
-3 Für die Ausrichtung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinn-
+3 Für die Ausrichtung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinnge-
 
-gemäss.
+mäss.
 
 3. Kapitel: Gemeinsame Bestimmungen
 Art. 3617
@@ -940,15 +935,16 @@ Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkomm
 5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
 
 zogen.
-6 Artikel 8bis AHVV20 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
-
-anwendbar.
+6 Artikel 34d AHVV20 über den geringfügigen Lohn ist nicht anwendbar.21
 
 19
 20
+21
 
 SR 836.1
 SR 831.101
+Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5191).
 
 13
 
@@ -966,7 +962,7 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV21 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
+3 Artikel 19 AHVV22 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
 
 anwendbar.
 Art. 39
@@ -980,7 +976,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV22 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV23 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -989,20 +985,20 @@ Deckung der Verwaltungskosten
 1 Für die Verwaltungskostenbeiträge der Arbeitgeber, Selbstständigerwerbenden und
 
 Nichterwerbstätigen gelten die gleichen Ansätze wie in der Alters- und Hinterlassenenversicherung.
-2 Allfällige Zuschüsse aus dem Ausgleichsfonds des Erwerbsersatzes an die Verwaltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement
-des Innern festgesetzt.
+2 Allfällige Zuschüsse aus dem Ausgleichsfonds des Erwerbsersatzes an die Ver-
 
+waltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
 Art. 42
 
 Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV23 sinngemäss.
+205–211, 212bis und 213 AHVV24 sinngemäss.
 
-21
 22
 23
+24
 
 14
 
@@ -1020,10 +1016,9 @@ Art. 43
 Vollzug
 
 1 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
-2 Es
+2 Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Ein-
 
-kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im
-Einvernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Volkswirtschaftsdepartement,
+vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Volkswirtschaftsdepartement,
 Weisungen an die Rechnungsführer der Armee und des Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und die Vollzugsstellen des
 Zivildienstes erlassen.
 Art. 44
@@ -1033,11 +1028,11 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195924 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195925 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197225 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197226 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
@@ -1045,26 +1040,20 @@ Art. 45
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 27. Juni 199526 über die Krankenversicherung (KVV)
+1. Verordnung vom 27. Juni 199527 über die Krankenversicherung (KVV)
 Art. 110
 …
-2. Verordnung vom 20. Dezember 198227 über die Unfallversicherung (UVV)
+2. Verordnung vom 20. Dezember 198228 über die Unfallversicherung (UVV)
 Art. 7 Abs. 1 Bst. b
 …
 Art. 115 Abs. 1 Bst. d
 …
-Art. 46
-
-Übergangsbestimmung
-
-Die tägliche Grundentschädigung für zivildienstleistende Personen, die am
-31. Dezember 2003 mindestens 103 Tage Dienst im Sinne von Artikel 1a Absätze 1–3 EOG geleistet haben, wird während der restlichen Diensttage nach Artikel 10
-EOG berechnet.
-24
 
 25
+
 26
 27
+28
 
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
@@ -1076,9 +1065,16 @@ SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 15
 
 834.11
-Art. 47
+Art. 46
 
 Erwerbsersatz
+
+Übergangsbestimmung
+
+Die tägliche Grundentschädigung für zivildienstleistende Personen, die am 31. Dezember 2003 mindestens 103 Tage Dienst im Sinne von Artikel 1a Absätze 1–3
+EOG geleistet haben, wird während der restlichen Diensttage nach Artikel 10 EOG
+berechnet.
+Art. 47
 
 Inkrafttreten
 

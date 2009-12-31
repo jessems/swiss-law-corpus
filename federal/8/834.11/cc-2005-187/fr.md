@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2009)
+du 24 novembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -954,9 +954,8 @@ compte individuel de la personne assurée le montant de l’allocation soumis à
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 8bis RAVS19 relatif aux rémunérations de minime importance provenant
+6 L’art. 34d RAVS19 sur le salaire de minime importance n’est pas applicable.20
 
-d’une activité accessoire n’est pas applicable.
 Art. 38
 
 Décompte des cotisations pour les personnes exerçant une activité
@@ -970,7 +969,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS20 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS21 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -985,17 +984,20 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS21 s’applique aux créances en restitution irrécouvrables.
+L’art. 79bis RAVS22 s’applique aux créances en restitution irrécouvrables.
 
 18
 19
 20
 21
+22
 
 14
 
 RS 836.1
 RS 831.101
+Nouvelle teneur selon le ch. I de l'O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5191).
 RS 831.101
 RS 831.101
 
@@ -1020,7 +1022,7 @@ Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS22
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS23
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
@@ -1045,21 +1047,21 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-22
 23
-
 24
+
+25
 
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)23;
+(RAPG)24;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»24.
+Sport»25.
 
 RS 831.101
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
@@ -1077,10 +1079,10 @@ Allocations pour perte de gain
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)25
+1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)26
 Art. 110
 …
-2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)26
+2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)27
 Art. 7, al. 1, let. b
 …
 Art. 115, al. 1, let. d
@@ -1099,8 +1101,8 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-25
 26
+27
 
 16
 
