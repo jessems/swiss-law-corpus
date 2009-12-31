@@ -4,315 +4,160 @@ sr: "742.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/34/43_43_45"
 title: "Règlement du 11 janvier 1918 concernant le registre des gages sur les entreprises de chemins de fer et de navigation"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/34/43_43_45/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-34-43_43_45-20000101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/34/43_43_45/20100101/fr/xml/fedlex-data-admin-ch-eli-cc-34-43_43_45-20100101-fr-xml-6.xml"
+format: "akn"
 ---
 
-Règlement
-concernant l’organisation et la tenue du registre
-des gages sur les entreprises de chemins de fer
-et de navigation
-
 742.211.1
 
-du 11 janvier 1918 (Etat le 8 février 2000)
+Règlement <br>concernant le registre des gages sur les entreprises de chemins de fer et de navigation<sup>[^1]</sup>
+
+du 11 janvier 1918 (État le 1<sup>er</sup> janvier 2010)
 
 Le Conseil fédéral suisse,
-en exécution de l’article 5 de la loi fédérale du 25 septembre 1917 1 concernant la
-constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises (dénommée ci-après «loi»);
-sur le rapport et la proposition de son département des postes et des chemins de fer,
+
+en exécution de l’art. 5 de la loi fédérale du 25 septembre 1917[^2] concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises (dénommée ci‑après «loi»);<br>sur le rapport et la proposition de son département des postes et des chemins de fer,
+
 arrête:
 
-A. Organisation du registre des gages
-Art. 1
-Le registre des gages est tenu en langue allemande pour les administrations de chemins de fer et de navigation qui ont leur siège dans une localité de la Suisse allemande et en français pour toutes les autres. Toutefois, lorsqu’il s’agira de compagnies de chemins de fer ou d’entreprises de navigation desservant des contrées où
-sont parlées deux ou trois langues différentes, le registre des gages sera tenu tant en
-langue allemande qu’en langue française (soit en deux exemplaires).
-Art. 2
-On emploiera à cet effet un registre in-folio relié et paginé d’avance. Aucun feuillet
-ne peut en être détaché ni y être ajouté. Les ratures sont interdites. Les corrections et
-additions doivent être certifiées par le conservateur des gages.
-Art. 3
+# A. Organisation du registre des gages
+
+###### Art. 1
+
+Le registre des gages est tenu en langue allemande pour les administrations de chemins de fer et de navigation qui ont leur siège dans une localité de la Suisse allemande et en français pour toutes les autres. Toutefois, lorsqu’il s’agira de compagnies de chemins de fer ou d’entreprises de navigation desservant des contrées où sont parlées deux ou trois langues différentes, le registre des gages sera tenu tant en langue allemande qu’en langue française (soit en deux exemplaires).
+
+###### Art. 2
+
+On emploiera à cet effet un registre in-folio relié et paginé d’avance. Aucun feuillet ne peut en être détaché ni y être ajouté. Les ratures sont interdites. Les corrections et additions doivent être certifiées par le conservateur des gages.
+
+###### Art. 3
+
 Le registre des gages renferme les rubriques suivantes:
 
-RS 7 270
-1
-RS 742.211
-
-1
-
-742.211.1
-
-Chemins de fer
-
 Débiteur:
-1
 
-2
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|
+| Numéro de gage | Date de l’autorisation du Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^3] | But du gage.<br>Montant et date de la créance.<br>Créancier <br>Intérêts<br>Remboursement Autres clauses <br>Montant et numéros des titres | Désignation du gage | Rang du gage | Extinction du gage par remboursement, liquidation, renonciation, etc. | Divers |
 
-3
+###### Art. 4
 
-Date
+Le registre contient le nom complet de la personne physique ou morale qui, à l’époque de l’inscription, figure comme débiteur ou comme propriétaire du gage. Tout changement qui survient par suite de cession, fusion, etc., dans ces personnes, et par lequel la dette passe en entier ou en partie à d’autres personnes, est inscrit dans la rubrique 7. Le gage grevant un autre que le débiteur primitif doit être reporté sur un nouveau folio, en renvoyant au précédent.
 
-But
+###### Art. 5
 
-4
-du
+Le numérotage doit commencer par 1 pour chaque débiteur. A chaque inscription figurant sous un numéro particulier doit être consacré un folio double spécial, avec continuation à un feuillet subséquent, lorsqu’une rubrique est remplie.
 
-de l'autorisation
+###### Art. 6
 
-Montant et date
+<sup>1</sup> Dans la 3<sup>e</sup> rubrique, on doit indiquer: le but du gage (art. 3 de la loi), le montant total de l’emprunt projeté ou déjà reçu, d’abord en chiffres, puis en toutes lettres, le créancier, en tant que son nom est connu, le taux de l’intérêt et le terme du remboursement des coupons, les conditions particulières de l’emprunt et celles concernant le remboursement; enfin, le montant nominal, ainsi que la date et les numéros de chaque titre.
 
-Numéro
+<sup>2</sup> Si l’émission des obligations est postérieure à l’inscription au registre des gages, les numéros effectivement émis ou payés doivent être supplémentairement mentionnés au registre des gages et accompagnés du montant total nominal. Les numéros des titres payés doivent être indiqués dans la même rubrique. Après chacun de ces amortissements de série, la somme totale du capital encore dû doit être notée.
 
-du Département
+<sup>3</sup> Les titres, non encore émis, pour lesquels un gage a déjà été constitué en vertu de la loi, ainsi que les obligations de tous les emprunts pour lesquels une autorisation de constitution de gages de ce genre sera demandée et accordée à l’avenir, doivent, avant d’être émis, être envoyés au fonctionnaire chargé de la tenue du registre des gages, afin d’être timbrés, signés et inscrits par lui dans ce registre.
 
-de
+<sup>4</sup> Cette inscription remplace, dans tous les cas, celle qui est prescrite à l’al. 2 de cet article pour les titres émis seulement après l’autorisation de constitution de gages.
 
-de gage
+###### Art. 7
 
-fédéral de l'envi-
+<sup>1</sup> Sous la rubrique désignation du gage, on doit inscrire, pour les entreprises de chemins de fer, le point où commence et le point où finit la ligne donnée en gage et la longueur kilométrique. Si la ligne ne forme qu’une partie d’un réseau plus grand, il faut noter qu’à l’objet du gage appartient en outre une partie du matériel servant à l’entretien, à déterminer d’après l’art. 27 de la loi.[^4]
 
-Créancier
+<sup>2</sup> Si la réunion est supprimée et ensuite de cela la part à la totalité du matériel séparée, on doit le noter au registre des gages.
 
-ronnement, des
+<sup>3</sup>
 
-Intérêts
+Le gage constitué sur une entreprise de navigation comprend:
 
-transports,
+- a. Tous les immeubles servant à l’exploitation, y compris les chantiers, les docks, les installations des ports et des débarcadères;
+- b. Toute la flottille et son équipement, l’équipement complet des docks, chantiers, ateliers et installations des ports et débarcadères, ainsi que tout autre matériel servant à l’exploitation et à l’entretien.
 
-Remboursement
+###### Art. 8
 
-de
+Dans la rubrique 5 trouvent place toutes les conventions ou les dispositions conformes au programme concernant le rang du droit de gage, les gages de rang précédent et ceux de même ordre, que ceux-ci existent déjà ou soient réservés pour être contractés. Les gages antérieurs doivent être désignés sommairement par renvoi aux inscriptions respectives. Les priorités précédentes doivent aussi être mentionnées dans cette rubrique. On devra également y noter si par la suite, relativement à tous ou seulement relativement à quelques titres, des changements ont lieu, soit qu’ils avancent en rang ou cèdent le pas à des gages subséquents.
 
-la
+###### Art. 9
 
-5
+Dans la 6<sup>e</sup> rubrique sont renvoyées les observations concernant l’extinction du droit de gage, ensuite de remboursement entier de l’emprunt ou d’une renonciation ou d’une liquidation forcée, et le résultat de la dernière doit être brièvement mentionné; on doit aussi indiquer les obligations qui, pour n’avoir pas été annoncées, n’ont pas pu recevoir leur part de la masse (art. 47 de la loi).
 
-gage.
-créance
+###### Art. 10
 
-6
+<sup>1</sup> Chaque inscription dans chaque rubrique doit être munie de la signature du conservateur des gages et d’un bref renvoi aux pièces à l’appui.
 
-7
+<sup>2</sup> La table des matières devra être dressée d’après les noms des débiteurs.
 
-Extinction du gage par
-remboursement,
-Désignation du gage
+###### Art. 11
 
-Rang du gage
+Les documents à l’appui, notamment un exemplaire des titres de créance, les déclarations données par les entreprises de chemins de fer ou de navigation et les créanciers gagistes sur des projets d’inscription et les feuilles dans lesquelles paraissent des publications avec délais péremptoires doivent être rangés suivant les débiteurs et les numéros de gages, puis consignés au registre des gages.
 
-liquidation, renoncia-
+# B. Tenue du registre des gages
 
-Divers
+###### Art. 12[^5]
 
-tion,
-etc.
-
-l'énergie et de la
-
-Autres
-
-communication2
-
-Montant et nu-
-
-clauses
-
-méros des titres
-
-Art. 4
-Le registre contient le nom complet de la personne physique ou morale qui, à
-l’époque de l’inscription, figure comme débiteur ou comme propriétaire du gage.
-Tout changement qui survient par suite de cession, fusion, etc., dans ces personnes,
-et par lequel la dette passe en entier ou en partie à d’autres personnes, est inscrit dans
-la rubrique 7. Le gage grevant un autre que le débiteur primitif doit être reporté sur
-un nouveau folio, en renvoyant au précédent.
-Art. 5
-Le numérotage doit commencer par 1 pour chaque débiteur. A chaque inscription
-figurant sous un numéro particulier doit être consacré un folio double spécial, avec
-continuation à un feuillet subséquent, lorsqu’une rubrique est remplie.
-Art. 6
-1 Dans la 3e rubrique, on doit indiquer: le but du gage (art. 3 de la loi), le montant
-total de l’emprunt projeté ou déjà reçu, d’abord en chiffres, puis en toutes lettres, le
-créancier, en tant que son nom est connu, le taux de l’intérêt et le terme du remboursement des coupons, les conditions particulières de l’emprunt et celles concernant le
-remboursement; enfin, le montant nominal, ainsi que la date et les numéros de chaque titre.
-2 Si l’émission des obligations est postérieure à l’inscription au registre des gages,
-
-les numéros effectivement émis ou payés doivent être supplémentairement mentionnés au registre des gages et accompagnés du montant total nominal. Les numéros des
-titres payés doivent être indiqués dans la même rubrique. Après chacun de ces amortissements de série, la somme totale du capital encore dû doit être
-notée.
-3 Les titres, non encore émis, pour lesquels un gage a déjà été constitué en vertu de la
-
-loi, ainsi que les obligations de tous les emprunts pour lesquels une autorisation de
-constitution de gages de ce genre sera demandée et accordée à l’avenir, doivent,
-2
-
-2
-
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
-
-Organisation et tenue du registre des gages
-
-742.211.1
-
-avant d’être émis, être envoyés au fonctionnaire chargé de la tenue du registre des
-gages, afin d’être timbrés, signés et inscrits par lui dans ce registre.
-4 Cette inscription remplace, dans tous les cas, celle qui est prescrite au 2e alinéa de
-
-cet article pour les titres émis seulement après l’autorisation de constitution de gages.
-Art. 7
-1 Sous la rubrique désignation du gage, on doit inscrire, pour les entreprises de che-
-
-mins de fer, le point où commence et le point où finit la ligne donnée en gage et la
-longueur kilométrique. Si la ligne ne forme qu’une partie d’un réseau plus grand, il
-faut noter qu’à l’objet du gage appartient en outre une partie du matériel servant à
-l’entreprise entière, à déterminer d’après l’article 27 de la loi.
-2 Si la réunion est supprimée et ensuite de cela la part à la totalité du matériel sépa-
-
-rée, on doit le noter au registre des gages.
-3 Le gage constitué sur une entreprise de navigation comprend:
-
-a.
-
-Tous les immeubles servant à l’exploitation, y compris les chantiers, les
-docks, les installations des ports et des débarcadères;
-
-b.
-
-Toute la flottille et son équipement, l’équipement complet des docks, chantiers, ateliers et installations des ports et débarcadères, ainsi que tout autre
-matériel servant à l’exploitation et à l’entretien.
-
-Art. 8
-Dans la rubrique 5 trouvent place toutes les conventions ou les dispositions conformes au programme concernant le rang du droit de gage, les gages de rang précédent
-et ceux de même ordre, que ceux-ci existent déjà ou soient réservés pour être contractés. Les gages antérieurs doivent être désignés sommairement par renvoi aux inscriptions respectives. Les priorités précédentes doivent aussi être mentionnées dans
-cette rubrique. On devra également y noter si par la suite, relativement à tous ou
-seulement relativement à quelques titres, des changements ont lieu, soit qu’ils avancent en rang ou cèdent le pas à des gages subséquents.
-Art. 9
-Dans la 6e rubrique sont renvoyées les observations concernant l’extinction du droit
-de gage, ensuite de remboursement entier de l’emprunt ou d’une renonciation ou
-d’une liquidation forcée, et le résultat de la dernière doit être brièvement mentionné;
-on doit aussi indiquer les obligations qui, pour n’avoir pas été annoncées, n’ont pas
-pu recevoir leur part de la masse (art. 47 de la loi).
-Art. 10
-1 Chaque inscription dans chaque rubrique doit être munie de la signature du conser-
-
-vateur des gages et d’un bref renvoi aux pièces à l’appui.
-2 La table des matières devra être dressée d’après les noms des débiteurs.
-
-3
-
-742.211.1
-
-Chemins de fer
-
-Art. 11
-Les documents à l’appui, notamment un exemplaire des titres de créance, les déclarations données par les entreprises de chemins de fer ou de navigation et les créanciers gagistes sur des projets d’inscription et les feuilles dans lesquelles paraissent
-des publications avec délais péremptoires doivent être rangés suivant les débiteurs et
-les numéros de gages, puis consignés au registre des gages.
-
-B. Tenue du registre des gages
-Art. 123
 La tenue du registre est confiée à l’Office fédéral des transports.
-Art. 134
-Art. 14
-Le projet des inscriptions dans le registre des gages est, dans la règle, porté à la connaissance du débiteur, et les modifications qu’il proposerait doivent, avant l’inscription définitive dans le registre, être examinées avec soin et, autant que possible,
-prises en considération. De même, il sera aussi fixé, au besoin par voie de publication, aux créanciers, s’il en existe déjà, un délai pour en prendre connaissance et présenter leurs réclamations.
-Art. 15
-Pour l’examen et la fixation du texte des titres de créance, la demande de l’autorisation de constitution de gage devra être accompagnée, outre les pièces justificatives à l’appui exigées par l’article 3 de la loi, d’un formulaire de ces titres.
-Art. 16
-Dans le cas prévu par l’article 8 de la loi, les titres relativement auxquels une opposition est soulevée contre la renonciation au droit de gage ou au rang doivent être
-joints à la réclamation, puis revêtus, par le conservateur des gages, d’une annotation
-signée par lui.
-Art. 17
-Tous les titres rachetés par les entreprises de chemins de fer ou de navigation doivent
-être envoyés au conservateur. Après que celui-ci les a annulés, ils sont retournés à
-l’administration. Les titres remboursés après avoir été admis dans le registre sont,
-aussi longtemps qu’on n’a pas procédé à cette opération, considérés comme étant
-encore valables.
-3
-4
 
-4
+###### Art. 13[^6]
 
-Nouvelle teneur selon le ch. I de l’ACF du 31 mars 1971 (RO 1971 373).
-Abrogé par le ch. I de l’ACF du 31 mars 1971 (RO 1971 373).
+###### Art. 14
 
-Organisation et tenue du registre des gages
+Le projet des inscriptions dans le registre des gages est, dans la règle, porté à la connaissance du débiteur, et les modifications qu’il proposerait doivent, avant l’inscription définitive dans le registre, être examinées avec soin et, autant que possible, prises en considération. De même, il sera aussi fixé, au besoin par voie de publication, aux créanciers, s’il en existe déjà, un délai pour en prendre connaissance et présenter leurs réclamations.
 
-742.211.1
+###### Art. 15
 
-C. Emoluments et organe de publication5
-Art. 186
-Les émoluments sont fixés d'après l’ordonnance du 25 novembre 19987 sur les émoluments de l’OFT.
-Art. 19 et 208
-Art. 21
-La Feuille fédérale est désignée comme moyen de publication obligatoire. Dans des
-cas particuliers, d’autres feuilles peuvent encore être utilisées pour des insertions.
+Pour l’examen et la fixation du texte des titres de créance, la demande de l’autorisation de constitution de gage devra être accompagnée, outre les pièces justificatives à l’appui exigées par l’art. 3 de la loi, d’un formulaire de ces titres.
 
-Cbis.9 Liquidation forcée
-Art. 21a
-L’Office fédéral des transports a la compétence de prendre toutes les mesures liées à
-la liquidation forcée et de procéder à l’audience.
+###### Art. 16
 
-D.10 Entrée en vigueur
-Art. 22
-Le présent règlement entre en vigueur en même temps que la loi fédérale du 25 septembre 191711 concernant la constitution de gages sur les entreprises de chemins de
-fer et de navigation et la liquidation forcée de ces entreprises; il abroge celui du 17
-septembre 187412 concernant l’arrangement et la tenue du registre des hypothèques
-sur les chemins de fer.
+Dans le cas prévu par l’art. 8 de la loi, les titres relativement auxquels une opposition est soulevée contre la renonciation au droit de gage ou au rang doivent être joints à la réclamation, puis revêtus, par le conservateur des gages, d’une annotation signée par lui.
 
-5
-6
-7
-8
-9
+###### Art. 17
 
-10
-11
-12
+Tous les titres rachetés par les entreprises de chemins de fer ou de navigation doivent être envoyés au conservateur. Après que celui-ci les a annulés, ils sont retournés à l’administration. Les titres remboursés après avoir été admis dans le registre sont, aussi longtemps qu’on n’a pas procédé à cette opération, considérés comme étant encore valables.
 
-Nouvelle teneur selon l’art. 52 let. g de l’O du 1er juillet 1987 sur les émoluments de
-l’OFT, en vigueur depuis le 1er oct. 1987 [RO 1987 1052].
-Nouvelle teneur selon le ch. 3 de l'annexe à l’O du 25 nov. 1998 sur les émoluments de
-l’OFT, en vigueur depuis le 1er janv. 1999 (RS 742.102).
-RS 742.102
-Abrogés par l’art. 52 let. g de l’O du 1er juillet 1987 sur les émoluments de l’OFT [RO
-1987 1052].
-Introduite par le ch. 7 de l'annexe à l'O du 6 déc. 1999 sur l'organisation du Département
-fédéral de l'environnement, des transports, de l'énergie et de la communication (RS
-172.217.1).
-Titre introduit par l’art. 52 let. g de l’O du 1 er juillet 1987 sur les émoluments de l’OFT,
-en vigueur depuis le 1er oct. 1987 [RO 1987 1052].
-RS 742.211
-[RO 1 89, 3 114 431, 4 10, 26 780]
+# C. Emoluments et organe de publication[^7]
 
-5
+###### Art. 18[^8]
 
-742.211.1
+Les émoluments sont fixés d’après l’ordonnance du 25 novembre 1998[^9] sur les émoluments de l’OFT.
 
-Chemins de fer
+###### Art. 19 et 20[^10]
 
-Dispositions finales de la modification du 31 mars 1971 13
-II
-En exécution de la loi fédérale du 25 septembre 191714 concernant la constitution de
-gages sur les entreprises de chemin de fer et de navigation et la liquidation forcée de
-ces entreprises, l’office fédéral des transports est déclaré compétent pour:
+###### Art. 21
 
-13
-14
+La *Feuille fédérale* est désignée comme moyen de publication obligatoire. Dans des cas particuliers, d’autres feuilles peuvent encore être utilisées pour des insertions.
 
-6
+# C<sup>bis</sup>.[^11] Liquidation forcée
 
-1.
+###### Art. 21a
 
-Autoriser la constitution de gages (article premier de la loi).
+L’Office fédéral des transports a la compétence de prendre toutes les mesures liées à la liquidation forcée et de procéder à l’audience.
 
-2.
+# D.[^12] Entrée en vigueur
 
-Publier les demandes et décisions relatives à la constitution de gages et à la
-liquidation forcée (art. 2, 8 et 78 de la loi).
+###### Art. 22
 
-RO 1971 373
-RS 742.211
+Le présent règlement entre en vigueur en même temps que la loi fédérale du 25 septembre 1917[^13] concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises; il abroge celui du 17 septembre 1874[^14] concernant l’arrangement et la tenue du registre des hypothèques sur les chemins de fer.
+
+# Dispositions finales de la modification du 31 mars 1971[^15]
+
+En exécution de la loi fédérale du 25 septembre 1917[^16] concernant la constitution de gages sur les entreprises de chemin de fer et de navigation et la liquidation forcée de ces entreprises, l’office fédéral des transports est déclaré compétent pour:
+
+- 1. Autoriser la constitution de gages (article premier de la loi).
+- 2. Publier les demandes et décisions relatives à la constitution de gages et à la liquidation forcée (art. 2, 8 et 78 de la loi).
+
+[^1]: Nouvelle teneur selon le ch. I 6 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+[^2]: RS 742.211
+[^3]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+[^4]: Nouvelle teneur selon le ch. I 6 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+[^5]: Nouvelle teneur selon le ch. I de l’ACF du 31 mars 1971 (RO 1971 373).
+[^6]: Abrogé par le ch. I de l’ACF du 31 mars 1971 (RO 1971 373).
+[^7]: Nouvelle teneur selon l’art. 52 let. g de l’O du 1er juillet 1987 sur les émoluments de l’OFT, en vigueur depuis le 1er oct. 1987 [RO 1987 1052].
+[^8]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 25 nov. 1998 sur les émoluments de l’OFT, en vigueur depuis le 1er janv. 1999 (RS 742.102).
+[^9]: RS 742.102
+[^10]: Abrogés par l’art. 52 let. g de l’O du 1er juillet 1987 sur les émoluments de l’OFT [RO 1987 1052].
+[^11]: Introduite par le ch. 7 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (RS 172.217.1).
+[^12]: Titre introduit par l’art. 52 let. g de l’O du 1er juillet 1987 sur les émoluments de l’OFT, en vigueur depuis le 1er oct. 1987 [RO 1987 1052].
+[^13]: RS 742.211
+[^14]: [RO 1 89, 3 114 431, 4 10, 26 780]
+[^15]: RO 1971 373
+[^16]: RS 742.211
