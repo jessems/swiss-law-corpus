@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC)"
 short: "OPFCC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la compensation des charges
 613.21
 
 (OPFCC)
-du 7 novembre 2007 (Etat le 1er janvier 2009)
+du 7 novembre 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral,
 vu la loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation
@@ -814,8 +814,7 @@ Péréquation financière
 
 pondérée par la population résidante permanente, entre les charges par habitant de ce
 canton et la moyenne correspondante des charges par habitant de l’ensemble des
-cantons. Lorsqu’un canton présente des charges par habitant inférieures à la
-moyenne, ses charges excessives déterminantes sont nulles.
+cantons. Lorsqu’un canton présente des charges par habitant inférieures à la moyenne, ses charges excessives déterminantes sont nulles.
 5 Les indices des charges et les charges excessives déterminantes des cantons figu-
 
 rent à l’annexe 13.
@@ -1315,24 +1314,24 @@ Annexe 122
 (art. 1 à 5)
 
 1. Potentiel de ressources
-Valeurs cantonales pour l’année de référence 2009
+Valeurs cantonales pour l’année de référence 2010
 Canton
 
 Potentiel de
 Population
 ressources résidante moyenne
-en 2009
+en 2010
 dans les années
 (en milliers
 de calcul
 de francs)
 (valeur moyenne
-de 2003 à 2005)
+de 2004 à 2006)
 
 Potentiel
 de ressources
 par habitant
-en 2009
+en 2010
 (en francs)
 
 Indice des
@@ -1352,8 +1351,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -1365,121 +1364,121 @@ Neuchâtel
 Genève
 Jura
 
-46 545 786
-20 512 542
-7 500 379
-583 020
-4 673 055
-604 530
-1 370 367
-729 438
-6 492 133
-5 129 528
-5 197 872
-7 362 340
-7 495 641
-1 973 309
-1 105 478
-331 954
-9 683 800
-4 269 787
-13 851 810
-4 735 639
-8 480 543
-18 445 232
-5 400 659
-4 556 127
-18 097 781
-1 291 799
+49 514 267
+21 344 560
+7 780 336
+582 605
+5 144 160
+679 225
+1 417 843
+746 235
+7 284 251
+5 249 056
+5 527 793
+7 670 137
+7 761 224
+2 057 439
+1 141 828
+344 994
+9 910 173
+4 405 376
+14 089 201
+4 979 390
+8 876 999
+20 542 759
+5 562 212
+4 663 655
+18 770 834
+1 280 231
 
-1 281 503
-961 317
-354 122
-34 719
-135 122
-33 048
-38 740
-38 218
-104 729
-251 972
-246 221
-190 734
-263 868
-74 152
-52 550
-14 779
-459 391
-191 370
-563 149
-232 812
-319 353
-656 154
-286 555
-168 702
-432 290
-67 902
+1 293 367
+964 016
+355 971
+34 664
+136 615
+33 178
+39 070
+38 124
+106 127
+255 727
+246 851
+190 603
+264 840
+74 205
+52 410
+14 934
+461 105
+191 452
+567 760
+234 299
+322 125
+663 789
+289 793
+169 114
+436 247
+67 939
 
-36 321
-21 338
-21 180
-16 793
-34 584
-18 293
-35 373
-19 086
-61 990
-20 358
-21 111
-38 600
-28 407
-26 612
-21 037
-22 461
-21 080
-22 312
-24 597
-20 341
-26 555
-28 111
-18 847
-27 007
-41 865
-19 024
+38 283
+22 141
+21 857
+16 807
+37 655
+20 472
+36 290
+19 574
+68 637
+20 526
+22 393
+40 242
+29 305
+27 726
+21 786
+23 101
+21 492
+23 010
+24 815
+21 252
+27 558
+30 948
+19 194
+27 577
+43 028
+18 844
 
-131.1
-77.0
+132.2
 76.5
-60.6
-124.9
-66.1
-127.7
-68.9
-223.8
-73.5
-76.2
-139.4
-102.6
-96.1
-76.0
-81.1
-76.1
-80.6
-88.8
+75.5
+58.0
+130.0
+70.7
+125.3
+67.6
+237.0
+70.9
+77.3
+139.0
+101.2
+95.7
+75.2
+79.8
+74.2
+79.5
+85.7
 73.4
-95.9
-101.5
-68.1
-97.5
-151.2
-68.7
+95.2
+106.9
+66.3
+95.2
+148.6
+65.1
 
 Tous les cantons
 
-206 420 550
+217 326 786
 
-7 453 473
+7 504 325
 
-27 695
+28 960
 
 100.0
 
@@ -1487,25 +1486,25 @@ Tous les cantons
 
 20
 
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
 613.21
 
 Et compensation des charges. O
 
 2. Recettes fiscales standardisées
-Valeurs cantonales pour l’année de référence 2009
-Taux fiscal standardisé en 2009 = 27,4 %
+Valeurs cantonales pour l’année de référence 2010
+Taux fiscal standardisé en 2010 = 27,0 %
 Canton
 
 Recettes fiscales
-standardisées en 2009
+standardisées en 2010
 (en milliers de francs)
 
 Recettes fiscales
 standardisées par habitant
-en 2009 (en francs)
+en 2010 (en francs)
 
 Zurich
 Berne
@@ -1521,8 +1520,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -1534,65 +1533,65 @@ Neuchâtel
 Genève
 Jura
 
-12 742 090
-5 615 388
-2 053 258
-159 604
-1 279 267
-165 492
-375 143
-199 687
-1 777 247
-1 416 596
-1 422 938
-2 015 469
-2 051 961
-540 201
-302 629
-90 874
-2 651 614
-1 168 871
-3 791 986
-1 296 400
-2 321 582
-5 049 454
-1 478 452
-1 247 258
-4 954 338
-353 635
+13 371 951
+5 764 367
+2 101 178
+157 340
+1 389 245
+183 433
+382 906
+201 530
+1 967 204
+1 417 574
+1 492 850
+2 071 417
+2 096 016
+555 637
+308 365
+93 170
+2 676 367
+1 189 727
+3 804 966
+1 344 747
+2 397 345
+5 547 831
+1 502 145
+1 259 479
+5 069 300
+345 742
 
-9 943
-5 841
-5 798
-4 597
-9 468
-5 008
-9 684
-5 225
-16 970
-5 622
-5 779
-10 567
-7 776
-7 285
-5 759
-6 149
-5 772
-6 108
-6 734
-5 568
-7 270
-7 696
-5 159
-7 393
-11 461
-5 208
+10 339
+5 980
+5 903
+4 539
+10 169
+5 529
+9 801
+5 286
+18 536
+5 543
+6 048
+10 868
+7 914
+7 488
+5 884
+6 239
+5 804
+6 214
+6 702
+5 739
+7 442
+8 358
+5 184
+7 448
+11 620
+5 089
 
 Tous les cantons
 
-56 521 432
+58 691 836
 
-7 583
+7 821
 
 21
 
@@ -1604,13 +1603,12 @@ Annexe 223
 (art. 7)
 
 Revenu déterminant des personnes physiques
-Valeurs cantonales pour l’année de référence 2009
-(années de calcul 2003, 2004 et 2005)
+Valeurs cantonales pour l’année de référence 2010
+(années de calcul 2004, 2005 et 2006)
 Canton
 
-Revenu déterminant des
-personnes physiques en 2009
-(en milliers de francs)
+Revenu déterminant des personnes physiques
+en 2010 (en milliers de francs)
 
 Zurich
 Berne
@@ -1626,8 +1624,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -1639,43 +1637,45 @@ Neuchâtel
 Genève
 Jura
 
-29 172 220
-14 499 578
-5 424 952
-419 386
-3 438 225
-483 797
-1 006 239
-518 614
-3 383 669
-3 773 485
-4 028 046
-3 939 953
-5 889 384
-1 157 966
-838 685
-240 270
-6 989 831
-2 954 361
-10 204 377
-3 479 190
-5 310 626
-13 387 230
-4 135 824
-2 665 434
-10 254 925
-852 829
+29 790 710
+14 468 766
+5 553 640
+417 176
+3 718 316
+508 705
+1 023 551
+510 704
+3 590 382
+3 857 270
+4 072 683
+3 958 694
+5 970 858
+1 161 864
+836 997
+243 862
+6 884 044
+2 956 406
+10 326 439
+3 547 138
+5 400 490
+13 410 160
+4 201 177
+2 672 800
+10 452 076
+856 184
 
 Tous les cantons
 
-138 449 094
+140 391 092
 
+Données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a
+(VD 2004)
 23
 
 22
 
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
 613.21
 
@@ -1760,8 +1760,8 @@ l’Italie
 
 24
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 (RO 2008 5965) et du 18 nov. 2009, en
+vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
 23
 
@@ -1841,22 +1841,22 @@ Et compensation des charges. O
 
 613.21
 
-3. Valeur des paramètres pour l’année de référence 2009
+3. Valeur des paramètres pour l’année de référence 2010
 Paramètre
 
 Valeur
 
 γ
 SSTV
-TCalt
-TCneu
+TCanc.
+TCnouv.
 TD
 TE
 TF
 TG
 
-0.415
-0.279
+0.391
+0.274
 0.03
 0.125
 0.045
@@ -1893,9 +1893,9 @@ standardisé de l’année précédente, SSTV.
 –
 
 Formule (5), frontaliers français à Genève: l’imposition est effectuée en
-Suisse, avec une rétrocession à la France de 3,5 % de la masse salariale
-brute. La part devant être remise à la France est déduite du revenu déterminant imposé entièrement par le canton de Genève, γ ⋅ BQE. Pour calculer
-cette part, on divise l’impôt devant être effectivement remis à la France, soit
+Suisse, avec une rétrocession à la France de 3,5 % de la masse salariale brute. La part devant être remise à la France est déduite du revenu déterminant
+imposé entièrement par le canton de Genève, γ ⋅ BQE. Pour calculer cette
+part, on divise l’impôt devant être effectivement remis à la France, soit
 TE ⋅ BQE, par le taux fiscal standardisé de l’année précédente, SSTV, ce qui
 25
 
@@ -1920,13 +1920,7 @@ Formule (7), frontaliers italiens: rétrocession de 40 % des recettes fiscales �
 l’Italie. Le revenu imposable déterminant, γ ⋅ BQG, est corrigé à hauteur de
 la part revenant à l’Italie, soit TG.
 
-613.21
-
-Et compensation des charges. O
-
-5. Revenus déterminants pour l’imposition à la source: valeurs cantonales pour
-l’année de référence 2009 (en milliers de francs)
-Canton
+27
 
 Zurich
 Berne
@@ -1942,179 +1936,360 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
 Thurgovie
-Tessin
-Vaud
-Valais
-Neuchâtel
-Genève
-Jura
-Tous les cantons
 
-Revenus déterminants pour l’imposition à l
+Canton
+
+1 200 444
+478 385
+184 696
+20 633
+65 434
+23 480
+21 496
+18 882
+100 485
+150 143
+88 267
+213 718
+113 507
+65 926
+23 439
+6 035
+228 538
+0
+324 588
+119 352
+
 Résidents et
 conseils
 d’administration
 
+7 549
+97
+0
+0
+10 389
+0
+0
+0
+191
+0
+1 054
+46 564
+16 048
+804
+397
+0
+14 202
+0
+0
+2 861
+
 Frontaliers
 assujettis
 de façon illimitée
+
+0
+137
+0
+577
+0
+0
+0
+0
+0
+0
+101
+0
+0
+4
+1 976
+178
+71 453
+0
+0
+2 805
 
 Frontaliers
 autrichiens
 assujettis
 de façon limitée
 
-Frontaliers Frontaliers f
-allemands asssujettis d
-assujettis limiteée et i
-par le ca
+52 234
+307
+533
+0
+88
+0
+17
+0
+329
+0
+3 119
+170 267
+65 196
+43 597
+255
+90
+6 829
+0
+90 921
+29 635
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+Frontaliers Frontaliers français
+allemands assujettis de façon
+assujettis limitée et imposés
+par le canton de
+de façon limitée
+Genève
+
+0
+10 132
+0
+0
+0
+0
+0
+0
+0
+0
+11 524
+228 839
+135 942
+0
+0
+0
+0
+0
+0
+0
+
+Frontaliers
+assujettis de façon
+limitée et imposés
+par la France
+
+Revenu déterminant pour l’imposition à la source en 2010
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+Frontaliers
+italiens assujettis
 de façon limitée
 
-1 108 751
-368 131
-177 154
-19 825
-59 828
-23 488
-20 765
-20 252
-79 939
-145 947
-80 573
-203 719
-108 126
-61 276
-21 897
-5 523
-212 915
-225 859
-0
-111 063
-284 000
+5. Revenu déterminant pour l’imposition à la source: valeurs cantonales pour l’année de référence 2010 (en milliers de francs)
+(années de calcul 2004, 2005 et 2006)
 
-7 383
-0
-0
-0
-6 269
-0
-0
-0
-0
-0
-966
-44 348
-14 870
-0
-405
-0
-13 864
-26 778
-0
-2 715
-22 079
+Et compensation des charges. O
 
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-6
-1 102
-125
-40 712
-1 981
-0
-1 650
-0
+1 260 228
+489 058
+185 230
+21 210
+75 911
+23 480
+21 513
+18 882
+101 005
+150 143
+104 064
+659 388
+330 694
+110 331
+26 068
+6 302
+321 022
+300 058
+415 508
+154 653
 
-49 226
-253
-407
-0
-111
-0
-10
-0
-308
-0
-2 472
-159 377
-60 455
-41 883
-202
-88
-6 065
-24
-0
-28 461
-0
-
-505 163
-243 759
-111 268
-550 257
-21 071
-
-0
-311
-1 259
-0
-1 613
-
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-110
-
-4 770 547
-
-142 859
-
-45 576
-
-349 453
-
-1 239
-
-1 239
-
-données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a (JU 2005) ou valeurs estimées selon l’art.
-
-27
+Total
 
 613.21
 
+5 264 294
+
+297 558
+548 460
+257 276
+117 196
+574 322
+22 034
+
+Résidents et
+conseils
+d’administration
+
+127 342
+
+24 043
+0
+631
+1 104
+0
+1 408
+
+Frontaliers
+assujettis
+de façon illimitée
+
+77 231
+
+0
+0
+0
+0
+0
+0
+463 628
+
+0
+0
+0
+0
+0
+211
+1 293 509
+
+0
+0
+0
+0
+1 293 509
+0
+
+Frontaliers Frontaliers français
+allemands assujettis de façon
+assujettis limitée et imposés
+par le canton de
+de façon limitée
+Genève
+
+672 477
+
+0
+158 930
+7 624
+73 943
+0
+45 542
+
+Frontaliers
+assujettis de façon
+limitée et imposés
+par la France
+
+Revenu déterminant pour l’imposition à la source en 2010
+Frontaliers
+autrichiens
+assujettis
+de façon limitée
+
+476 549
+
+466 425
+0
+10 125
+0
+0
+0
+
+Frontaliers
+italiens assujettis
+de façon limitée
+
+28
+
+Données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a (JU 2005 et 2006) ou valeurs estimées selon l’art. 42, al. 1, let. b (GR 2005 et 2006)
+
+Tous les cantons
+
+Tessin
+Vaud
+Valais
+Neuchâtel
+Genève
+Jura
+
+Canton
+
 Péréquation financière
+
+8 675 089
+
+788 025
+707 390
+275 656
+192 243
+1 867 831
+69 195
+
+Total
+
+613.21
+
+Péréquation financière et la compensation des charges
+
+RO 2009
+
+Fortune déterminante des personnes physiques
 
 Annexe 425
 (art. 13 et 14)
 
-Fortune déterminante des personnes physiques
-Valeurs cantonales pour l’année de référence 2009
-(années de calcul 2003, 2004 et 2005) Facteur α = 1,2 %
+Valeurs cantonales pour l’année de référence 2010
+(années de calcul 2004, 2005 et 2006)
+Facteur α = 1,2 %
 Canton
+
+Fortune déterminante des personnes
+physiques en 2010 (en milliers de francs)
 
 Zurich
 Berne
@@ -2130,8 +2305,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2139,83 +2314,63 @@ Thurgovie
 Tessin
 Vaud
 Valais
-
-25
-
-28
-
-Fortune déterminante des
-personnes physiques en 2009
-(en milliers de francs)
-
-3 264 420
-1 512 967
-595 325
-42 748
-417 878
-49 791
-178 608
-67 494
-378 556
-236 245
-219 327
-469 176
-376 072
-105 434
-101 350
-34 463
-784 908
-396 168
-926 829
-372 356
-405 231
-1 176 643
-322 438
-
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
-
-613.21
-
-Et compensation des charges. O
-
-Canton
-
 Neuchâtel
 Genève
 Jura
+
+3 448 018
+1 570 173
+598 233
+45 091
+475 280
+56 030
+203 169
+69 757
+420 144
+253 259
+233 356
+506 318
+399 569
+112 137
+109 682
+36 752
+840 702
+429 080
+955 586
+391 440
+432 240
+1 120 149
+361 825
+186 357
+702 805
+58 267
+
 Tous les cantons
 
-Fortune déterminante des
-personnes physiques en 2009
-(en milliers de francs)
+14 015 420
 
-181 482
-634 051
-56 556
-13 306 516
+Données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a
+(LU 2004 et 2005, VD 2004)
+25
 
-données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a (LU 2003, 2004 et 2005,
-VD 2004) ou valeurs estimées selon l’art. 42, al. 1, let. b (VD 2003)
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
 29
 
-613.21
-
-Péréquation financière
+Péréquation financière et compensation des charges RO 2009
 
 Annexe 526
 (art. 16)
 
 Bénéfices déterminants des personnes morales
 sans statut fiscal spécial
-Valeurs cantonales pour l’année de référence 2009
-(années de calcul 2003, 2004 et 2005)
+Valeurs cantonales pour l’année de référence 2010
+(années de calcul 2004, 2005 et 2006)
 Canton
 
-Bénéfices déterminants des
-personnes morales sans statut
-fiscal spécial en 2009
+Bénéfices déterminants des personnes
+morales sans statut fiscal spécial en 2010
 (en milliers de francs)
 
 Zurich
@@ -2232,8 +2387,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2245,47 +2400,47 @@ Neuchâtel
 Genève
 Jura
 
-12 438 700
-4 100 337
-1 114 651
-96 689
-611 345
-41 772
-140 690
-84 697
-1 394 794
-877 079
-833 824
-2 126 547
-912 127
-399 005
-138 987
-49 415
-1 510 310
-553 340
-1 937 804
-711 318
-1 684 420
-2 672 539
-605 625
-1 417 885
-4 967 904
-304 473
+14 156 042
+4 854 463
+1 271 279
+94 226
+688 580
+85 327
+143 443
+96 212
+1 527 576
+887 199
+1 067 670
+1 916 985
+1 022 507
+434 579
+168 358
+54 899
+1 695 146
+625 196
+2 328 777
+853 908
+1 867 798
+4 466 342
+667 675
+1 478 815
+5 126 284
+281 037
 
 Tous les cantons
 
-41 726 276
+47 860 319
 
 26
 
 30
 
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
 Annexe 627
 (art. 18 à 20)
@@ -2327,7 +2482,7 @@ TDBG
 ⋅ 1 − β ∗ ⋅ (1 − ϖ )
 SSTV
 
-3. Valeur des paramètres pour l’année de référence 2009
+3. Valeur des paramètres pour l’année de référence 2010
 Paramètre
 
 Valeur
@@ -2342,7 +2497,7 @@ SSTV
 0.3
 0.5
 
-4. Facteurs bêta de l’année de référence 2009
+4. Facteurs bêta de l’année de référence 2010
 Facteur de base β*
 
 Facteur de majoration
@@ -2376,15 +2531,13 @@ sociétés mixtes
 27
 28
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 (RO 2008 5965) et du 18 nov. 2009, en
+vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 RS 642.11
 
 31
 
-613.21
-
-Péréquation financière
+Péréquation financière et compensation des charges RO 2009
 
 5. Commentaire du calcul des facteurs de majoration
 Les facteurs bêta sont calculés à partir d’un facteur de base β* et d’un facteur de
@@ -2396,17 +2549,16 @@ aux bénéfices.
 
 32
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
-6. Valeurs cantonales pour l’année de référence 2009
-(années de calcul 2003, 2004 und 2005)
+6. Valeurs cantonales pour l’année de référence 2010
+(années de calcul 2004, 2005 et 2006)
 Canton
 
-Bénéfices déterminants des
-personnes morales jouissant
-d’un statut spécial en 2009
+Bénéfices déterminants des personnes
+morales jouissant d’un statut spécial en 2010
 (en milliers de francs)
 
 Zurich
@@ -2423,8 +2575,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2436,56 +2588,54 @@ Neuchâtel
 Genève
 Jura
 
-863 577
-201 095
-179 525
-416
-149 328
-1 654
-18 057
-33 684
-1 261 591
-89 132
-14 680
-100 901
-58 378
-201 382
-1 034
-1 882
-65 103
-36 334
-99 513
-10 270
-207 474
-413 915
-2 327
-100 229
-493 264
-7 226
+1 011 571
+194 459
+187 546
+830
+202 017
+1 820
+20 655
+41 420
+1 647 852
+100 097
+19 713
+607 105
+71 594
+232 418
+2 343
+3 379
+118 097
+49 621
+61 028
+12 668
+280 679
+590 168
+2 802
+209 277
+645 321
+11 938
 
 Tous les cantons
 
-4 611 970
+6 326 418
 
-données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a (TI 2003, GE 2003,
-2004 et 2005)
+Données en italique: valeurs corrigées selon l’art. 42, al. 1, let. a
+(GE 2004 et 2005)
 
 33
 
-613.21
-
-Péréquation financière
+Péréquation financière et compensation des charges RO 2009
 
 Annexe 729
 (art. 21)
 
-Répartitions fiscales déterminantes de l’impôt fédéral direct
-Valeurs cantonales pour l’année de référence 2009 (en milliers de francs)
+Répartition fiscale déterminante de l’impôt fédéral direct
+Valeurs cantonales pour l’année de référence 2010 (en milliers de francs)
+(années de calcul 2004, 2005 et 2006)
 Canton
 
-Répartitions fiscales
-déterminante de l’impôt
-fédéral direct en 2009
+Répartition fiscale déterminante
+de l’impôt fédéral direct en 2010
 
 Zurich
 Berne
@@ -2501,8 +2651,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2514,47 +2664,47 @@ Neuchâtel
 Genève
 Jura
 
-–358 491
-–178 740
-8 365
-3 956
-–9 930
-4 028
-5 998
-4 697
-–6 723
-7 638
-6 923
-94 495
-–56 247
-6 358
-1 817
-188
-60 093
-55 568
-22 507
-18 617
-138 405
-142 041
-73 021
-14 700
-–42 254
-6 084
+–152 302
+–232 359
+–15 591
+4 071
+–15 944
+3 862
+5 513
+9 260
+–2 709
+1 089
+30 306
+21 648
+–33 998
+6 110
+–1 619
+–199
+51 162
+45 016
+1 863
+19 583
+107 768
+248 551
+53 077
+–75 837
+–23 483
+3 610
 
 Tous les cantons
 
-23 116
+58 447
 
 29
 
 34
 
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
 Annexe 830
 (art. 25)
@@ -2621,22 +2771,20 @@ fort potentiel de ressources.
 
 30
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 1er janv. 2009 (RO 2008 5965) et du
+18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
 35
 
-613.21
+Péréquation financière et compensation des charges RO 2009
 
-Péréquation financière
-
-4. Versement pour l’année 2009
+4. Versement pour l’année 2010
 Canton
 
 Indice de
-ressources 2009
+ressources 2010
 
-Contributions 2009
+Contributions pour 2010
 en francs
 
 Zurich
@@ -2653,8 +2801,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2666,73 +2814,74 @@ Neuchâtel
 Genève
 Jura
 
-131.1
-77.0
+132.2
 76.5
-60.6
-124.9
-66.1
-127.7
-68.9
-223.8
-73.5
-76.2
-139.4
-102.6
-96.1
-76.0
-81.1
-76.1
-80.6
-88.8
+75.5
+58.0
+130.0
+70.7
+125.3
+67.6
+237.0
+70.9
+77.3
+139.0
+101.2
+95.7
+75.2
+79.8
+74.2
+79.5
+85.7
 73.4
-95.9
-101.5
-68.1
-97.5
-151.2
-68.7
+95.2
+106.9
+66.3
+95.2
+148.6
+65.1
 
-591 694 491
+617 686 443
 0
 0
 0
-49 950 718
+60 786 745
 0
-15 931 504
+14 660 559
 0
-192 487 980
-0
-0
-111 568 536
-10 185 398
+215 644 372
 0
 0
-0
-0
+110 251 343
+4 713 632
 0
 0
 0
 0
-14 612 153
 0
 0
-328 596 208
+0
+0
+67 931 226
+0
+0
+314 455 382
 0
 
 Tous les cantons
 
 100.0
 
-1 315 026 989
+1 406 129 703
 
 36
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
-4a. Correction rétroactive d’une erreur dans le versement pour l’année 2008
+4a. Correction rétroactive des erreurs relatives aux encaissements
+pour les années 2008 et 2009
 (+) augmentation du montant versé par le canton
 (–) diminution du montant versé par le canton
 Canton
@@ -2751,8 +2900,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2763,9 +2912,15 @@ Valais
 Neuchâtel
 Genève
 Jura
+Tous les cantons
 1
+2
 
-Montants 20091
+Montants en 2010
+20081
+en francs
+
+20092
 en francs
 
 515 602
@@ -2795,14 +2950,44 @@ en francs
 –666 020
 0
 
-Correspond à un tiers de la correction, celle-ci étant échelonnée
-sur trois ans (2009 à 2011).
+975 018
+0
+0
+0
+–78 051
+0
+–24 894
+0
+–145 536
+0
+0
+–174 334
+–15 915
+0
+0
+0
+0
+0
+0
+0
+0
+–22 833
+0
+0
+–513 455
+0
+
+0
+
+0
+
+Correspond à un tiers de la correction pour l'année 2008, celle-ci étant échelonnée sur trois
+ans (2009 à 2011), deuxième tranche.
+Correspond à la correction complète pour l’année 2009.
 
 37
 
-613.21
-
-Péréquation financière
+Péréquation financière et compensation des charges RO 2009
 
 Annexe 931
 (art. 26)
@@ -2900,12 +3085,12 @@ m
 
 38
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008 1er janv. 2009 (RO 2008 5965) et du
+18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
 3. Commentaire du calcul
 
@@ -2940,22 +3125,20 @@ paramètre p est fixé au moyen d’une procédure d’itération.
 
 39
 
-613.21
+Péréquation financière et compensation des charges RO 2009
 
-Péréquation financière
-
-4. Encaissement pour l’année 2009
+4. Encaissement pour l’année 2010
 Canton
 
 Indice de
-ressources 2009
+ressources 2010
 
-Péréquation des ressources 2009, en francs
+Péréquation des ressources 2010, en francs
 horizontal
 
 vertical
 
-Total
+total
 
 Zurich
 Berne
@@ -2971,8 +3154,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -2984,137 +3167,135 @@ Neuchâtel
 Genève
 Jura
 
-131.1
-77.0
+132.2
 76.5
-60.6
-124.9
-66.1
-127.7
-68.9
-223.8
-73.5
-76.2
-139.4
-102.6
-96.1
-76.0
-81.1
-76.1
-80.6
-88.8
+75.5
+58.0
+130.0
+70.7
+125.3
+67.6
+237.0
+70.9
+77.3
+139.0
+101.2
+95.7
+75.2
+79.8
+74.2
+79.5
+85.7
 73.4
-95.9
-101.5
-68.1
-97.5
-151.2
-68.7
+95.2
+106.9
+66.3
+95.2
+148.6
+65.1
 
 0
-323 996 473
-123 458 552
-27 291 912
+328 790 401
+129 746 028
+29 828 225
 0
-20 505 724
+16 082 797
 0
-20 706 093
+21 693 267
 0
-106 124 040
-87 571 329
+122 617 070
+79 670 356
 0
 0
-1 532 129
-18 937 805
-3 657 444
-164 468 857
-49 344 512
-61 181 281
-98 636 991
-7 138 636
+1 689 361
+19 476 778
+4 001 987
+182 500 468
+52 524 674
+87 736 009
+97 357 735
+8 738 763
 0
-161 581 974
-1 731 592
+175 567 407
+4 587 802
 0
-37 161 647
+43 520 575
 
 0
-458 723 875
-174 796 302
-38 640 703
+458 737 620
+181 025 310
+41 617 179
 0
-29 032 615
+22 439 170
 0
-29 316 305
+30 267 056
 0
-150 253 583
-123 986 100
+171 078 787
+111 158 323
 0
 0
-2 169 234
-26 812 709
-5 178 319
-232 859 915
-69 863 432
-86 622 283
-139 653 195
-10 107 094
+2 357 044
+27 174 549
+5 583 684
+254 629 790
+73 283 903
+122 411 750
+135 836 252
+12 192 568
 0
-228 772 580
-2 451 639
+244 956 588
+6 401 030
 0
-52 614 569
+60 721 132
 
 0
-782 720 348
-298 254 854
-65 932 616
+787 528 021
+310 771 338
+71 445 404
 0
-49 538 339
+38 521 967
 0
-50 022 398
+51 960 323
 0
-256 377 624
-211 557 429
+293 695 857
+190 828 680
 0
 0
-3 701 362
-45 750 514
-8 835 763
-397 328 772
-119 207 944
-147 803 563
-238 290 186
-17 245 729
+4 046 405
+46 651 327
+9 585 671
+437 130 258
+125 808 576
+210 147 759
+233 193 986
+20 931 332
 0
-390 354 554
-4 183 230
+420 523 995
+10 988 832
 0
-89 776 216
+104 241 707
 
 Tous les cantons
 
 100.0
 
-1 315 026 989
+1 406 129 703
 
-1 861 854 451
+1 961 871 735
 
-3 176 881 441
+3 368 001 438
 
 40
 
-613.21
+Péréquation financière et la compensation des charges
 
-Et compensation des charges. O
+RO 2009
 
-4a. Correction rétroactive d’une erreur dans l’encaissement pour l’année 2008
+4a. Correction rétroactive des erreurs relatives aux encaissements
+pour les années 2008 et 2009
 (+) augmentation du montant versé au canton
 (–) diminution du montant versé au canton
 Canton
-
-Montants 20091
-en francs
 
 Zurich
 Berne
@@ -3130,8 +3311,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -3142,6 +3323,16 @@ Valais
 Neuchâtel
 Genève
 Jura
+Tous les cantons
+1
+2
+
+Montants en 2010
+20081
+en francs
+
+20092
+en francs
 
 0
 –8 375 378
@@ -3170,10 +3361,40 @@ Jura
 0
 –692 846
 
-1
+0
+–5 256 008
+34 349
+4 188
+0
+3 891
+0
+4 360
+0
+26 448
+24 096
+0
+0
+1 091
+5 173
+1 210
+45 089
+16 013
+27 970
+–1 383 469
+4 996
+0
+33 033
+1 419
+0
+6 406 151
 
-Correspond à un tiers de la correction, celle-ci étant échelonnée
-sur trois ans (2009 à 2011).
+0
+
+0
+
+Correspond à un tiers de la correction pour l'année 2008, celle-ci étant échelonnée sur trois
+ans (2009 à 2011), deuxième tranche.
+Correspond à la correction complète pour l’année 2009.
 
 41
 
@@ -3220,10 +3441,7 @@ Par ensemble de quartiers adjacents, on entend les hectares habités contigus.
 0.2 %
 0.0 %
 0.1 %
-
-Altitude
-
-Indicateurs
+0.0 %
 
 511
 869
@@ -3238,10 +3456,13 @@ Indicateurs
 552
 275
 507
+516
 
-Déclivité
+Altitude Déclivité
 du terrain
 (altitude)
+
+Indicateurs
 
 3.2 %
 11.3 %
@@ -3256,29 +3477,27 @@ du terrain
 3.8 %
 0.5 %
 2.3 %
-
-Structure
-de
-l’habitat
+4.1 %
 
 0.13
 0.62
-0.42
+0.41
 3.08
-0.65
-1.45
-0.69
-1.80
+0.64
+1.44
+0.68
+1.79
 0.22
-0.65
+0.63
 0.32
 0.02
 0.19
+0.40
 
+Structure
 Densité
-démographique
-(surface par
-habitant)
+de l’habitat démographique (surface
+par habitant)
 
 2.2
 128.6
@@ -3293,6 +3512,7 @@ habitant)
 3.2
 0.0
 0.7
+0.2
 
 Altitude
 
@@ -3309,31 +3529,7 @@ Altitude
 64.9
 32.3
 59.6
-
-Déclivité
-du terrain
-(altitude)
-
-Indices de charge
-
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
-
-Zurich
-Berne
-Lucerne
-Uri
-Schwyz
-Obwald
-Nidwald
-Glaris
-Zoug
-Fribourg
-Soleure
-Bâle-Ville
-Bâle-Campagne
-
-Canton
+60.6
 
 46.1
 163.6
@@ -3348,29 +3544,22 @@ Canton
 54.6
 7.1
 33.9
+59.5
 
-Structure
-de
-l’habitat
-
-24.5
-113.0
+24.3
+113.8
 75.6
-560.3
-118.9
-264.3
-125.4
-327.3
-40.5
-117.7
-57.8
-3.6
-35.2
-
-Densité
-démographique
-(surface par
-habitant)
+565.9
+118.4
+265.4
+126.0
+329.6
+40.2
+116.7
+58.1
+3.7
+35.4
+73.6
 
 0
 2 664 548
@@ -3382,6 +3571,7 @@ habitant)
 0
 0
 1 696 208
+0
 0
 0
 0
@@ -3401,12 +3591,42 @@ Altitude
 0
 0
 0
+0
 
 Déclivité
 du terrain
 (altitude)
 
-Charges excessives déterminatnes
+Charges excessives déterminantes
+
+Déclivité
+Structure
+Densité
+du terrain de l’habitat démographi(altitude)
+que (surface
+par habitant)
+
+Indices de charge
+
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
+
+Zurich
+Berne
+Lucerne
+Uri
+Schwyz
+Obwald
+Nidwald
+Glaris
+Zoug
+Fribourg
+Soleure
+Bâle-Ville
+Bâle-Campagne
+Schaffhouse
+
+Canton
 
 0
 6 869 182
@@ -3421,25 +3641,27 @@ Charges excessives déterminatnes
 0
 0
 0
+0
 
 Structure
 de l’habitat
 
 Compensation des charges dues à des facteurs géo-topographiques: indicateurs et charges excessives
-déterminantes en 2009
+déterminantes en 2010
 
 Et compensation des charges. O
 
 0
-12 465 661
+13 289 152
 0
-16 086 564
-2 623 925
-5 545 947
-1 016 305
-8 656 493
+16 301 375
+2 594 842
+5 623 104
+1 047 462
+8 779 215
 0
-4 571 060
+4 396 125
+0
 0
 0
 0
@@ -3454,33 +3676,12 @@ Annexe 1132
 
 613.21
 
-7.6 %
+44
 
 Tous les cantons
 
-44
-
-0.0 %
-56.8 %
-60.5 %
-4.7 %
-50.1 %
-0.0 %
-0.0 %
-2.9 %
-7.1 %
-33.9 %
-38.1 %
-0.0 %
-14.9 %
-
-Altitude
-
-Indicateurs
-
-Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -3494,11 +3695,23 @@ Jura
 
 Canton
 
-Péréquation financière
+7.6 %
+
+56.8 %
+60.5 %
+4.7 %
+50.1 %
+0.0 %
+0.0 %
+2.9 %
+7.1 %
+33.9 %
+38.1 %
+0.0 %
+14.9 %
 
 851.0
 
-516
 906
 1005
 790
@@ -3512,13 +3725,16 @@ Péréquation financière
 425
 640
 
-Déclivité
+Altitude Déclivité
 du terrain
 (altitude)
 
+Indicateurs
+
+Péréquation financière
+
 6.9 %
 
-4.1 %
 12.7 %
 24.9 %
 8.3 %
@@ -3531,29 +3747,10 @@ du terrain
 6.1 %
 1.8 %
 11.9 %
+0.54
 
-Structure
-de
-l’habitat
-
-0.55
-
-0.40
-0.46
-1.13
-0.44
-3.78
-0.24
-0.42
-0.87
-0.49
-1.77
-0.48
-0.07
-1.21
 100.0
 
-0.2
 750.7
 799.0
 62.3
@@ -3571,7 +3768,6 @@ Altitude
 
 100.0
 
-60.6
 106.5
 118.1
 92.8
@@ -3584,20 +3780,8 @@ Altitude
 121.9
 49.9
 75.2
-
-Déclivité
-du terrain
-(altitude)
-
-Indices de charge
-Densité
-démographique
-(surface par
-habitant)
-
 100.0
 
-59.5
 184.6
 360.5
 120.3
@@ -3611,11 +3795,6 @@ habitant)
 25.8
 172.7
 
-Structure
-de
-l’habitat
-
-0
 19 789 088
 6 177 762
 0
@@ -3628,27 +3807,26 @@ l’habitat
 25 842 912
 0
 985 667
+
 100.0 145 679 986
 
-73.5
-84.1
+84.8
 205.1
-79.8
-687.7
+80.0
+692.4
 44.4
 76.5
 157.4
-88.2
-322.5
-86.5
+87.9
+321.8
+87.0
 11.9
-220.1
+221.7
 
 Altitude
 
 87 529 201
 
-0
 155 773
 286 071
 0
@@ -3666,15 +3844,37 @@ Déclivité
 du terrain
 (altitude)
 
-Charges excessives déterminatnes
+Charges excessives déterminantes
+
+Déclivité
+Structure
 Densité
-démographique
-(surface par
-habitant)
+du terrain de l’habitat démographi(altitude)
+que (surface
+par habitant)
+
+Indices de charge
+
+0.46
+1.12
+0.43
+3.76
+0.24
+0.42
+0.86
+0.48
+1.75
+0.47
+0.06
+1.21
+
+Structure
+Densité
+de l’habitat démographique (surface
+par habitant)
 
 22 486 715
 
-0
 576 380
 946 136
 762 915
@@ -3691,21 +3891,20 @@ habitant)
 Structure
 de l’habitat
 
-255 533 266
+259 030 264
 
 0
+1 626 002
 0
-1 608 030
-0
-110 440 584
-0
-0
-18 646 447
-0
-65 550 280
+111 822 609
 0
 0
-8 321 969
+18 860 492
+0
+66 225 044
+0
+0
+8 464 844
 
 Densité
 démographique
@@ -3722,17 +3921,32 @@ Annexe 1233
 (art. 33)
 
 Compensation des charges dues à des facteurs
-géo-topographiques: paiements effectués au titre de
-la péréquation pour 2009
+géo-topographiques: paiements effectués au titre
+de la péréquation pour 2010
 Canton
 
 Paiements péréquatifs en francs
+Altitude
+
 Déclivité
 du terrain
 (altitude)
 
+0
+2 118 579
+0
+645 549
+1 915 226
+373 513
+0
+
 Structure
-de l’habitat
+Densité
+de l’habitat démographique
+(surface par
+habitant)
+
+Total
 
 Zurich
 Berne
@@ -3748,8 +3962,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -3762,150 +3976,146 @@ Genève
 Jura
 
 0
-2 139 978
-0
-652 069
-1 934 572
-377 286
-0
-0
-0
-1 362 275
+1 348 653
 0
 0
 0
 0
-15 893 213
-4 961 547
+15 734 281
+4 911 931
 0
-42 273 382
-0
-0
+41 850 649
 0
 0
-25 858 821
-20 755 220
 0
-791 619
+0
+25 600 232
+20 547 668
+0
+783 702
 
 0
-1 349 728
+1 336 231
 0
-5 297 774
-2 020 576
-2 746 229
-510 928
-3 164 643
-0
-0
+5 244 796
+2 000 370
+2 718 767
+505 819
+3 132 997
 0
 0
 0
 0
-208 221
-382 389
-0
-61 368 749
 0
 0
-9 471 165
+206 138
+378 566
 0
-28 399 364
-2 080 215
+60 755 062
+0
+0
+9 376 453
+0
+28 115 370
+2 059 413
 0
 0
 
 0
-17 870 421
-6 673 033
-1 234 571
-1 489 110
-1 054 128
-736 670
+17 691 717
+6 606 302
+1 222 225
+1 474 219
+1 043 586
+729 303
 0
 0
-9 548 255
+9 452 772
 0
 0
 0
 0
-1 499 473
-2 461 407
-1 984 750
-8 110 745
+1 484 478
+2 436 792
+1 964 902
+8 029 638
 0
-3 727 780
-0
-0
-573 145
+3 690 502
 0
 0
-1 536 505
+567 414
+0
+0
+1 521 140
 
 0
+2 971 240
 0
-2 853 801 24 213 928
+3 644 725
+580 165
+1 257 235
+234 196
+1 962 891
 0
-6 673 033
-3 682 745 10 867 159
-600 703
-6 044 961
-1 269 650
-5 447 293
-232 666
-1 480 264
-1 981 757
-5 146 400
-0
-0
-1 046 466 11 956 997
+982 903
 0
 0
 0
 0
 0
+363 548
+0
+25 001 733
+0
+0
+4 216 902
+0
+14 806 852
+0
+0
+1 892 603
+
+0
+24 117 766
+6 606 302
+10 757 294
+5 969 980
+5 393 102
+1 469 318
+5 095 888
+0
+11 784 328
 0
 0
 0
-0 17 600 906
-368 131
-8 173 474
 0
-1 984 750
-25 283 492 137 036 369
+17 424 897
+8 090 837
+1 964 902
+135 637 081
 0
+3 690 502
+13 593 355
 0
+69 089 869
+22 607 081
 0
-3 727 780
-4 268 787 13 739 952
-0
-0
-15 006 621 69 837 951
-0 22 835 436
-0
-0
-1 905 173
-4 233 297
+4 197 445
 
 Tous les cantons
 
-116 999 982 116 999 982
+115 829 983 115 829 983
 
-58 499 991
+57 914 991
 
-58 499 991 350 999 947
+57 914 991
+
+347 489 948
 
 33
 
-Densité démographique (surface
-par habitant)
-
-Total
-
-Altitude
-
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
 45
 
@@ -4004,8 +4214,8 @@ s TSI
 
 46
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 (RO 2008 5965) et du
+18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
 Et compensation des charges. O
 
@@ -4060,14 +4270,14 @@ xZS
 
 vecteur propre de la valeur propre λZS
 
-e) Pondérations pour l’année 2009:
+e) Pondérations pour l’année 2010:
 μZSA
 μZSS
 μZSI
 
 0.52
-0.25
-0.45
+0.28
+0.43
 
 47
 
@@ -4076,7 +4286,7 @@ e) Pondérations pour l’année 2009:
 Péréquation financière
 
 2. Indicateurs et charges excessives déterminantes liées à la structure
-de la population en 2009
+de la population en 2010
 Canton
 
 Indicateurs
@@ -4086,11 +4296,11 @@ Structure
 Intégration
 d’âge des étrangers
 
-Index
+Indice
 de charge
 
 Coefficient
-des charges
+de charge
 
 Charges
 excessives
@@ -4110,8 +4320,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -4123,143 +4333,143 @@ Neuchâtel
 Genève
 Jura
 
-5.6 %
-6.6 %
-4.7 %
-2.4 %
-3.0 %
-2.9 %
-1.9 %
-3.6 %
-4.3 %
-4.9 %
-5.0 %
-10.3 %
-4.3 %
-5.7 %
-3.4 %
-2.2 %
+5.5 %
+6.4 %
 4.4 %
+2.5 %
+2.8 %
+2.6 %
+1.8 %
+3.6 %
+3.5 %
+4.5 %
+4.4 %
+9.8 %
+4.0 %
+5.3 %
+3.2 %
+2.1 %
+4.1 %
 2.9 %
-3.4 %
+3.3 %
 3.3 %
 9.0 %
-6.7 %
-2.5 %
 8.0 %
-13.8 %
-5.6 %
+2.6 %
+8.3 %
+11.4 %
+5.2 %
 
-4.4 %
-5.5 %
+4.5 %
+5.6 %
 4.2 %
 5.2 %
-3.7 %
+3.8 %
 4.2 %
-3.7 %
-5.3 %
-3.3 %
+3.9 %
+5.2 %
+3.4 %
 3.7 %
 4.7 %
-6.8 %
-4.5 %
+6.9 %
+4.6 %
 5.9 %
 5.4 %
-4.3 %
 4.4 %
-4.8 %
-3.7 %
 4.4 %
-5.5 %
+4.9 %
+3.8 %
+4.5 %
+5.6 %
 4.6 %
 4.2 %
-5.5 %
-4.3 %
-5.0 %
-
-8.3 %
-4.9 %
-6.2 %
-3.0 %
-5.8 %
-5.4 %
-3.8 %
-6.5 %
-8.0 %
-8.0 %
-5.9 %
-11.0 %
 5.6 %
-6.9 %
+4.3 %
+5.1 %
+
+8.4 %
+4.9 %
+6.0 %
+3.0 %
+5.5 %
+5.0 %
+3.6 %
+6.1 %
+8.3 %
+8.3 %
+5.7 %
+10.7 %
+5.6 %
+6.7 %
 3.4 %
 3.3 %
-6.7 %
+6.4 %
 5.3 %
-6.7 %
+6.4 %
+4.8 %
 5.2 %
-5.6 %
-11.9 %
-7.3 %
-8.2 %
-15.9 %
+12.0 %
+7.6 %
+8.4 %
+16.6 %
 3.8 %
 
-0.315
-0.285
-–0.287
-–0.906
-–0.834
-–0.719
-–1.317
-–0.085
-–0.338
-–0.125
-–0.120
-2.332
-–0.346
-0.554
-–0.568
-–1.147
-–0.190
-–0.558
-–0.592
-–0.622
-0.845
-1.113
-–0.509
-1.088
-2.963
-–0.231
-
-1.632
-1.602
-1.030
-0.411
-0.483
-0.598
-0.000
-1.232
+0.316
+0.382
+–0.345
+–0.799
+–0.886
+–0.856
+–1.320
+–0.121
+–0.490
+–0.168
+–0.191
+2.384
+–0.341
+0.533
+–0.508
+–1.129
+–0.272
+–0.506
+–0.659
+–0.645
 0.979
-1.192
-1.197
-3.649
-0.971
-1.871
-0.749
-0.170
-1.127
-0.759
-0.725
-0.695
-2.162
-2.430
-0.808
-2.405
-4.280
-1.086
+1.375
+–0.469
+1.278
+2.624
+–0.167
 
-404 427
-273 249
+1.636
+1.702
+0.975
+0.521
+0.434
+0.464
+0.000
+1.199
+0.830
+1.152
+1.129
+3.704
+0.979
+1.853
+0.812
+0.191
+1.048
+0.814
+0.661
+0.675
+2.299
+2.695
+0.851
+2.598
+3.944
+1.153
+
+413 241
+367 896
 0
 0
 0
@@ -4269,25 +4479,25 @@ Jura
 0
 0
 0
-430 998
+441 588
 0
-40 919
-0
-0
+39 726
 0
 0
 0
 0
-274 487
-736 942
 0
-183 770
-1 283 659
+0
+321 692
+924 079
+0
+216 988
+1 149 793
 0
 
 Tous les cantons
 
-5.0 %
+4.8 %
 
 4.7 %
 
@@ -4295,9 +4505,9 @@ Tous les cantons
 
 0.000
 
-1.317
+1.320
 
-3 628 449
+3 875 005
 
 48
 
@@ -4388,8 +4598,8 @@ s TFS
 
 35
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 (RO 2008 5965) et du
+18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
 49
 
@@ -4447,7 +4657,7 @@ xZF
 
 vecteur propre de la valeur propre λZF
 
-e) Pondérations pour l’année 2009:
+e) Pondérations pour l’année 2010:
 μZFG
 μZFS
 μZFB
@@ -4500,7 +4710,7 @@ g , k =1
 
 ek
 
-3. Indicateurs et charges excessives déterminantes des villes-centres en 2009
+3. Indicateurs et charges excessives déterminantes des villes-centres en 2010
 Canton
 
 Zurich
@@ -4517,8 +4727,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -4531,165 +4741,163 @@ Valeurs moyennes des indicateurs des communes
 Taille de la
 commune
 
-Taux
+Taux Densité de
 d’emploi
-
-Densité de
 l’habitat
 
 Taux de
 charge
 
 Coefficient
-des charges
+de charge
 
 Charges
 excessives
 déterminantes
 
-109 252
-25 170
-16 961
-4 138
-8 726
-5 847
-4 581
-2 845
-14 700
-7 635
-5 806
-146 188
-9 377
-17 285
-6 397
-3 484
-17 593
-7 889
-5 793
-7 408
-11 442
-27 301
-8 043
+112 327
+25 254
+17 104
+4 137
+8 866
+5 882
+4 588
+2 886
+15 029
+7 746
+5 845
+146 641
+9 452
+17 381
+6 435
+3 525
+17 800
+7 923
+5 851
+7 509
+11 659
+27 489
+8 111
 
-56.8 %
-49.9 %
-46.8 %
-39.6 %
-39.1 %
-41.8 %
-43.8 %
+55.8 %
+49.8 %
+46.2 %
+39.5 %
+38.5 %
+41.5 %
+43.5 %
 43.6 %
-64.9 %
-38.4 %
-44.1 %
-83.1 %
-43.2 %
-47.7 %
-38.0 %
-35.9 %
-48.8 %
-48.6 %
-43.1 %
-40.9 %
-50.1 %
-44.5 %
-40.9 %
+63.7 %
+37.7 %
+43.8 %
+83.2 %
+42.9 %
+47.3 %
+37.9 %
+35.5 %
+48.4 %
+48.4 %
+42.6 %
+40.4 %
+49.6 %
+43.9 %
+40.4 %
 
-33.3
-16.8
-18.9
+6.613
+1.885
+1.565
+0.242
+0.585
+0.192
+0.388
+0.136
+1.531
+0.765
+0.738
+12.730
+1.203
+1.263
+0.344
+0.051
+1.419
+0.568
+0.667
+0.610
+1.261
+2.317
+0.491
+
+6.562
+1.834
+1.514
+0.191
+0.534
+0.141
+0.337
+0.085
+1.480
+0.714
+0.687
+12.679
+1.152
+1.212
+0.293
+0.000
+1.368
+0.517
+0.616
+0.559
+1.210
+2.266
+0.440
+
+6 227 791
+33 593
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2 015 248
+0
+0
+0
+0
+0
+0
+0
+0
+0
+313 765
+0
+
+33.8
+16.9
+19.0
 4.9
-8.0
+8.1
 1.4
 6.3
 2.4
-14.2
-13.4
+14.4
+13.5
 12.6
-124.9
-19.6
+125.5
+19.7
 11.7
 5.4
 2.6
-14.3
+14.4
 5.3
-11.4
-9.3
-16.3
-26.1
-6.1
-
-6.562
-1.899
-1.580
-0.243
-0.589
-0.194
-0.394
-0.130
-1.537
-0.775
-0.742
-12.851
-1.212
-1.276
-0.346
-0.053
-1.424
-0.570
-0.673
-0.612
-1.262
-2.343
-0.498
-
-6.509
-1.846
-1.527
-0.190
-0.536
-0.141
-0.341
-0.077
-1.484
-0.722
-0.689
-12.798
-1.159
-1.223
-0.293
-0.000
-1.371
-0.517
-0.620
-0.559
-1.209
-2.290
-0.445
-
-6 046 255
-43 851
-0
-0
-0
-0
-0
-0
-0
-0
-0
-2 032 623
-0
-0
-0
-0
-0
-0
-0
-0
-0
-324 273
-0
+11.5
+9.4
+16.5
+26.2
+6.2
 
 51
 
@@ -4703,17 +4911,15 @@ Valeurs moyennes des indicateurs des communes
 Taille de la
 commune
 
-Taux
+Taux Densité de
 d’emploi
-
-Densité de
 l’habitat
 
 Taux de
 charge
 
 Coefficient
-des charges
+de charge
 
 Charges
 excessives
@@ -4723,43 +4929,43 @@ Neuchâtel
 Genève
 Jura
 
-16 321
-82 264
-3 496
+16 415
+82 662
+3 528
 
-47.6 %
-56.8 %
-43.9 %
+47.4 %
+60.5 %
+43.7 %
 
-12.7
-111.2
+12.8
+114.9
 3.4
 
-1.279
-8.929
-0.212
+1.271
+9.055
+0.213
 
-1.226
-8.876
-0.159
+1.220
+9.004
+0.162
 
 0
-3 065 454
+3 157 015
 0
 
 Tous les cantons
 
-38 092
+38 823
 
-49.2 %
+49.0 %
 
-26.1
+26.5
 
-1.853
+1.850
 
-1.800
+1.799
 
-11 512 456
+11 747 412
 
 52
 
@@ -4772,7 +4978,7 @@ Annexe 1536
 
 Compensation des charges dues à des facteurs
 socio-démographiques: paiements effectués au titre
-de la péréquation pour l’année 2009
+de la péréquation pour l’année 2010
 Canton
 
 Charges excessives liées à
@@ -4797,8 +5003,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -4810,8 +5016,8 @@ Neuchâtel
 Genève
 Jura
 
-26 081 638
-17 621 908
+24 704 873
+21 993 989
 0
 0
 0
@@ -4821,51 +5027,24 @@ Jura
 0
 0
 0
-27 795 198
+26 399 536
 0
-2 638 876
-0
-0
-0
-0
-0
-0
-17 701 736
-47 525 641
-0
-11 851 376
-82 783 593
-0
-
-61 447 510
-445 654
+2 374 931
 0
 0
 0
 0
 0
 0
+19 231 786
+55 244 375
 0
-0
-0
-20 657 348
-0
-0
-0
-0
-0
-0
-0
-0
-0
-3 295 553
-0
-0
-31 153 917
+12 972 220
+68 738 256
 0
 
-87 529 148
-18 067 562
+61 406 283
+331 231
 0
 0
 0
@@ -4875,34 +5054,61 @@ Jura
 0
 0
 0
-48 452 546
-0
-2 638 876
+19 870 435
 0
 0
 0
 0
 0
 0
-17 701 736
-50 821 194
 0
-11 851 376
-113 937 509
+0
+0
+3 093 733
+0
+0
+31 128 300
+0
+
+86 111 156
+22 325 220
+0
+0
+0
+0
+0
+0
+0
+0
+0
+46 269 971
+0
+2 374 931
+0
+0
+0
+0
+0
+0
+19 231 786
+58 338 108
+0
+12 972 220
+99 866 557
 0
 
 Tous les cantons
 
-233 999 965
+231 659 965
 
-116 999 982
+115 829 983
 
-350 999 947
+347 489 948
 
 36
 
-Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Nouvelle teneur selon le ch. I 1 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6207).
 
 53
 
@@ -4958,7 +5164,8 @@ ENk,T
 Nombre d’étrangers titulaires d’une autorisation d’établissement du canton
 k pour l’année T
 
-γ kX,T
+γX
+k ,T
 
 Pondération du revenu brut des frontaliers en provenance de l’Etat voisin X
 du canton k pour l’année T selon l’annexe 3
@@ -5078,7 +5285,6 @@ ECH + EN
 k ,T
 
 REB k ,T =
-
 γ k ,T =
 
 k ,T
@@ -5386,8 +5592,8 @@ sera négative, et donc qu’un allégement est visé pour les cantons affichant
 
 39
 
-Mise à jour selon le ch. I 2 de l’O du 19 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5965).
+Mise à jour selon le ch. I 2 des O du 19 nov. 2008 (RO 2008 5965) et du
+18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6207).
 
 59
 
@@ -5749,16 +5955,17 @@ Canton
 
 Et compensation des charges. O
 
-7. Contributions pour l’année 2009: actualisation du droit à l’octroi
-sur la base de l’indice des ressources 2009
+7. Contributions pour l’année 2010: actualisation du droit à l’octroi
+sur la base de l’indice des ressources pour 2010
 + = augmentation des charges des cantons;
 Canton
 
 Indice des
-ressources 2009
+ressources
+2010
 
 – = diminution des charges des cantons
-Compensation des cas de rigueur 2009 actualisée
+Compensation actualisée des cas de rigueur pour 2010
 Encaissement
 
 Versement
@@ -5779,11 +5986,11 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rh.E.
-Appenzell Rh.I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
-Aargovie
+Argovie
 Thurgovie
 Tessin
 Vaud
@@ -5792,32 +5999,32 @@ Neuchâtel
 Genève
 Jura
 
-131.1
-77.0
+132.2
 76.5
-60.6
-124.9
-66.1
-127.7
-68.9
-223.8
-73.5
-76.2
-139.4
-102.6
-96.1
-76.0
-81.1
-76.1
-80.6
-88.8
+75.5
+58.0
+130.0
+70.7
+125.3
+67.6
+237.0
+70.9
+77.3
+139.0
+101.2
+95.7
+75.2
+79.8
+74.2
+79.5
+85.7
 73.4
-95.9
-101.5
-68.1
-97.5
-151.2
-68.7
+95.2
+106.9
+66.3
+95.2
+148.6
+65.1
 
 0
 –52 134 660
@@ -5910,8 +6117,8 @@ Tous les cantons
 
 –243 718 428
 
-En 2009, le nombre des cantons ayant droit aux prestations en vertu des bases
-légales (art. 19, al. 6, PFCC) reste inchangé
+En 2010, le nombre de cantons ayant droit aux prestations en vertu des bases légales
+(art. 19, al. 6, PFCC) reste inchangé.
 
 63
 
