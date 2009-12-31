@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/114650/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/114677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -146,10 +146,10 @@ Pilotversuche
 1 Der Regierungsrat bewilligt und begleitet Pilotversuche und ist verantwortlich für ihre Auswertung.
 2 Die Finanzkompetenzen der Erziehungsdirektion bleiben vorbehalten.
 
-Art. 9
-Amtsbezirk Biel
-Bei der Erfüllung nachfolgender Aufgaben ist der französischsprachigen Minderheit im Amtsbezirk Biel in
-angepasster Weise Rechnung zu tragen.
+Art. 9 [Fassung vom 14. 10. 2009]
+Standort Biel
+Soweit die nachfolgenden Aufgaben am Standort Biel erfüllt werden, ist ein angemessenes
+Leistungsangebot in französischer Sprache sicherzustellen.
 2. Grundbildung
 2.1 Allgemeine Bestimmungen
 
@@ -260,9 +260,18 @@ Berufsvorbereitung mit Schwerpunkt in der Allgemeinbildung (BSA).
 
 4. 2009]
 
+a
+
 in der Regel die obligatorische Schulzeit vollendet hat und direkt aus dieser entlassen wird,
+
+b
+
 einen zusätzlichen Bildungsbedarf hat sowie
+
+c
+
 Berufswahlunreife und Lernmotivation aufweist.
+
 3 Die Beurteilung erfolgt aufgrund eines Berichts der abgebenden Schule und falls notwendig aufgrund
 
 eines Aufnahmegesprächs. [Fassung vom 8. 4. 2009]
@@ -1658,11 +1667,19 @@ Möglichkeiten des Marktes richten.
 3 Die Erziehungsdirektion regelt das Nähere zum erweiterten Angebot durch Verordnung.
 
 6. Steuerung des Leistungsangebots
-6.1 Übertragung an private Anbieter
-Art. 113
-1 Der Regierungsrat beschliesst über die Übertragung der Angebote gemäss Artikel 35 Absatz 2 BerG
+6.1 Bedarfserhebung und Planung [Titel Fassung vom 20. 1. 2010]
+Art. 112a [Eingefügt am 20. 1. 2010]
+1 Der Regierungsrat legt aufgrund der Erhebung und Analyse der Erziehungsdirektion nach Artikel 34
 
-[BSG 435.11] an private Anbieter. Er regelt dabei die Art und den Umfang in einem Übertragungsvertrag.
+Absatz 1 BerG alle vier Jahre die strategischen Vorgaben zum kantonal finanzierten Angebot fest.
+2 Die Erziehungsdirektion sorgt im Rahmen dieser Vorgaben für das konkrete Leistungsangebot.
+
+6.1a Übertragung an private Anbieter [Eingefügt am 20. 1. 2010]
+Art. 113
+1 Der Regierungsrat beschliesst gemäss Artikel 35 Absatz 2 BerG und im Rahmen seiner strategischen
+
+Vorgaben über die Übertragung der Angebote an private Anbieter. Er regelt dabei Art und Umfang in
+einem vierjährigen Übertragungsvertrag. [Fassung vom 20. 1. 2010]
 2 Das Mittelschul- und Berufsbildungsamt überträgt die übrigen Leistungsangebote an private Anbieter mit
 
 Leistungsvertrag.
@@ -1687,7 +1704,6 @@ durchgeführt. Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 6.2 Leistungsvereinbarungen und Leistungsverträge
 Art. 114
 Abschluss
-
 1 Das Mittelschul- und Berufsbildungsamt schliesst mit kantonalen Anbietern Leistungsvereinbarungen
 
 und mit privaten Anbietern Leistungsverträge ab.
@@ -1756,6 +1772,10 @@ b
 
 die Regelung der Verantwortlichkeiten.
 
+Art. 116a [Eingefügt am 20. 1. 2010]
+Jährliche Festlegung des Angebots und der Beiträge
+Das Mittelschul- und Berufsbildungsamt legt jährlich das Angebot und die entsprechenden Beiträge des
+Kantons an private Anbieter gemäss Bedarf fest.
 Art. 117
 Auflösung von Übertragungsverträgen und Leistungsverträgen
 1 Der Regierungsrat kann den Übertragungsvertrag bzw. das Mittelschul- und Berufsbildungsamt den
@@ -1788,7 +1808,6 @@ Controlling
 1 Mit einem regelmässigen Controlling überprüft die zuständige Abteilung des Mittelschul- und
 
 Berufsbildungsamts die Zielerreichung, die Wirtschaftlichkeit und Ordnungsmässigkeit der Angebote. Sie
-
 orientiert sich dabei an den kantonalen Qualitätsstandards.
 2 Sie hält das Ergebnis mit den vereinbarten Zielsetzungen und Massnahmen in einem Bericht fest.
 
@@ -1832,6 +1851,10 @@ Terminplan.
 2 Das Mittelschul- und Berufsbildungsamt legt den Kantonsbeitrag über die Summe der Produkte fest. Die
 
 Beiträge können in Pauschalen ausgerichtet werden.
+3 Es überprüft die Jahresrechnung und genehmigt die Endabrechnung im Folgejahr. [Eingefügt am 20. 1.
+
+2010]
+
 Art. 123
 3. Investitionen
 1 Das Mittelschul- und Berufsbildungsamt legt für notwendige Investitionen von Anbietern mit
@@ -1889,6 +1912,7 @@ Qualifikationsverfahren
 1 Die Lehrbetriebe übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material
 
 für die Prüfungen.
+
 2 In begründeten Einzelfällen kann der Kanton diese Kosten ganz oder teilweise übernehmen.
 3 Bei Prüfungen, welche von Dritten durchgeführt werden, wird ein Pauschalbeitrag an die Fixkosten
 
@@ -1907,7 +1931,6 @@ Anerkennungs- und Validierungsverfahren
 führt, ist für Personen ohne EFZ oder Mittelschulabschluss unentgeltlich. Die Materialkosten sind zu
 verrechnen.
 2 Die übrigen Kandidatinnen und Kandidaten übernehmen höchstens 60 Prozent der Kosten.
-
 3 Werden die Validierungsverfahren von Dritten durchgeführt, wird ein Pauschalbeitrag an die Kosten
 
 ausgerichtet. Die Pauschalen werden so bemessen, dass sie die Kosten decken und das Verfahren nicht
@@ -1952,9 +1975,9 @@ konkurrenzieren.
 Erziehungsdirektion durch Verordnung Kennzahlen fest.
 Art. 133
 Weitere Bildungsbestrebungen
-1 Der Kanton kann Pilotprojekte, Lehrstellenförderungsprojekte usw. gemäss Artikel 3 Absätze 2 und 8
+1 Der Kanton kann Pilotprojekte, Lehrstellenförderungsprojekte usw. gemäss Artikel 3 Absatz 2 und Artikel
 
-BerG [BSG 435.11] unterstützen, wenn
+8 BerG unterstützen, wenn [Einleitungssatz Fassung vom 20. 1. 2010]
 a
 
 die Zielsetzungen des Projekts mittel- bis langfristig der Berufsbildung, der Weiterbildung oder
@@ -2063,10 +2086,14 @@ Lehrkräfte
 
 individuellen Pensenbuchhaltung gemäss den Bestimmungen der Lehreranstellungsgesetzgebung
 berücksichtigt, sofern eine solche geführt wird.
+7.5 Ausgabenbefugnis [Eingefügt am 20. 1. 2010]
+Art. 139a [Eingefügt am 20. 1. 2010]
+1 Die Erziehungsdirektion bewilligt die Ausgaben für das Leistungsangebot der subventionierten Anbieter.
+2 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
+
 8. Interkantonaler Schulbesuch
 Art. 140
 Als ausserkantonale Lernende gelten
-
 a
 
 solche, deren Standort des Lehrbetriebs gemäss Artikel 9 BBV [SR 412.101] nicht im Kanton
@@ -2158,7 +2185,6 @@ Anbieter von Bildungsgängen der höheren Berufsbildung ohne eidgenössische ode
 Anerkennung, die vom Kanton nach bisherigem Recht unterstützt worden sind, haben bis spätestens 31.
 Dezember 2010 ein Gesuch um Anerkennung einzureichen.
 Art. 145
-
 Leistungsvereinbarungen
 Die nach bisherigem Recht abgeschlossenen Leistungsvereinbarungen sind bis spätestens 1. Januar
 2007 anzupassen.
@@ -2194,6 +2220,7 @@ Für die Studiengänge der höheren Fachschulen für Pflege und medizinisch-ther
 erst ab dem Studienjahr 2009/2010 Gebühren erhoben.
 Art. 149
 Beitragsverfügungen
+
 Beitragsverfügungen nach bisherigem Recht an Angebote der allgemeinen Weiterbildung, die auch nach
 neuem Recht und in gleichem Umfang beitragsberechtigt sind, gelten längstens bis zum 31. Dezember
 2006.
@@ -2213,7 +2240,6 @@ Erziehungsdirektion (Organisationsverordnung, OrV ERZ): [BSG 152.221.181]
 5. Kantonale Waldverordnung vom 29. Oktober 1997 (KwaV): [BSG 921.111]
 Art. 152
 Aufhebung von Erlassen
-
 1. Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV) (BSG
 434.111),
 2. Verordnung vom 25. Oktober 2000 über die Berufsbildung und die Berufsberatung (BerV) (BSG
@@ -2272,7 +2298,6 @@ anstellungsrechtlichen Ansprüche der die entsprechenden Beschäftigungsgrade in
 Person.
 2.4 Die Schulleitung entscheidet über die Aufteilung der zur Verfügung stehenden
 Beschäftigungsgrade auf die einzelnen Lehrkräfte.
-
 2.5 Zur Abgeltung der Klassenleitung wird der Schulpool um eine Lektion für Klassen der
 Vollzeitausbildung und um eine halbe Lektion für Klassen der dualen Berufsbildung erhöht.
 Massgebend ist dabei die im Rahmen der Berufsschulorganisation bewilligte Anzahl Klassen.
@@ -2297,8 +2322,15 @@ Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 8.4.2009 V
 BAG 09–46, in Kraft am 1. 7. 2009
 Übergangsbestimmungen
+
 1. Artikel 121 Absatz 2 der BerV gilt erstmals für die Jahresrechnung 2009 der subventionierten
 Anbieter.
 2. Bei Lehrkräften an Kaufmännischen Berufsfachschulen gemäss Anhang 1 der LAV, welche mit
 Lizentiat/Master/Staatsexamen/Diplom Universität bei fehlender Vorbildung ohne Vorstufenabzug
 eingereiht worden sind, wird die Einreihung nicht korrigiert.
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
+20.1.2010 V
+BAG 10–20, in Kraft am 1. 1. 2010
+Übergangsbestimmung
+Die laufenden Übertragungsverträge gelten bis zum Ablauf der Vertragsdauer.

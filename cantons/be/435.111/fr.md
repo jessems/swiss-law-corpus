@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/114650/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/114677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -151,11 +151,11 @@ Expériences pilotes
 1 Le Conseil-exécutif autorise et suit des expériences pilotes. Il est responsable de leur évaluation.
 2 Les compétences financières de la Direction de l’instruction publique sont réservées.
 
-Art. 9
-District de Bienne
+Art. 9 [Teneur du 14. 10. 2009]
+Biel/Bienne [Teneur du 14. 10. 2009]
 
-Lors de l’accomplissement des tâches suivantes, il faut tenir compte de façon adéquate de la minorité
-francophone du district de Bienne.
+Lorsque les activités énumérées ci-dessous ont lieu à Biel/Bienne, il convient de proposer une offre
+adéquate en français.
 2. Formation initiale
 2.1 Dispositions générales
 Art. 10
@@ -1559,8 +1559,9 @@ de la formation continue avec voix consultative.
 Art. 103
 2. Tâches
 Le Conseil de la formation continue élabore des bases et des propositions concernant la formation
-continue et conseille l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle.
-Il fait en particulier des propositions pour
+continue et conseille l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
+et le Conseil pour la formation professionnelle. [Teneur du 20. 1. 2010] Il fait en particulier des propositions
+pour
 a
 
 définir l’offre conforme aux besoins et bénéficiant d’un soutien,
@@ -1679,9 +1680,9 @@ Organisation
 L’ensemble des prestations de base en matière d’orientation professionnelle et personnelle est proposé
 au niveau régional.
 Art. 109
+
 ... [Abrogé le 8. 4. 2009]
 Art. 110
-
 ... [Abrogé le 8. 4. 2009]
 Art. 111
 Offre de base
@@ -1734,11 +1735,21 @@ ou des institutions.
 3 La Direction de l’instruction publique règle les détails concernant l’offre élargie par voie d’ordonnance.
 
 6. Pilotage de l’offre de prestations
-6.1 Délégation à des prestataires privés
-Art. 113
-1 Le Conseil-exécutif statue sur la délégation des formations visées à l’article 35, alinéa 2 LFOP à des
+6.1 Recensement des besoins et planification [Teneur du 20. 1. 2010]
+Art. 112a [Introduit le 20. 1. 2010]
+1 Le Conseil-exécutif fixe tous les quatre ans, sur la base du recensement et de l’analyse des besoins en
 
-prestataires privés. Il en fixe la nature et l’ampleur dans un contrat de délégation.
+prestations de la Direction de l’instruction publique au sens de l’article 34 LFOP, des directives
+stratégiques concernant l’offre financée par le canton.
+2 La Direction de l’instruction publique veille à assurer concrètement les prestations dans le cadre de ces
+
+directives.
+6.1a Délégation à des prestataires privés [Introduit le 20. 1. 2010]
+Art. 113
+1 Le Conseil-exécutif statue, conformément à l’article 35, alinéa 2 LFOP et dans le cadre de ses directives
+
+stratégiques, sur la délégation des formations à des prestataires privés. Il en fixe la nature et l’ampleur
+dans un contrat de délégation de quatre ans. [Teneur du 20. 1. 2010]
 2 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle délègue les autres
 
 offres de prestations à des prestataires privés en concluant un contrat de prestations avec eux.
@@ -1835,7 +1846,12 @@ b
 
 les dispositions réglant les responsabilités.
 
+Art. 116a [Introduit le 20. 1. 2010]
+Définition annuelle de l’offre et des subventions
+L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle définit chaque
+année l’offre et les subventions du canton aux prestataires privés en fonction des besoins.
 Art. 117
+
 Résiliation de contrats de délégation et de contrats de prestations
 1 Le Conseil-exécutif peut résilier le contrat de délégation et l’Office de l’enseignement secondaire du 2e
 
@@ -1862,7 +1878,6 @@ législation sur les subventions cantonales.
 
 enseignant.
 Art. 118
-
 Controlling
 1 Dans le cadre d’un controlling régulier, la Section compétente de l’Office de l’enseignement secondaire
 
@@ -1904,6 +1919,7 @@ par les prestations de service et les coûts d’utilisation des locaux), ainsi 
 la reconnaissance des coûts.
 Art. 122
 2. Planification et décompte
+
 1 Les processus de planification et de clôture des comptes sont conduits sur la base de la structure des
 
 produits et selon les consignes de l’Office de l’enseignement secondaire du 2e degré et de la formation
@@ -1912,6 +1928,8 @@ professionnelle. Ils dépendent du calendrier cantonal.
 
 cantonale pour l’ensemble des produits. Les subventions peuvent être versées sous forme de montants
 forfaitaires.
+3 Il contrôle les comptes annuels et approuve le décompte final l’année suivante. [Introduit le 20. 1. 2010]
+
 Art. 123
 3. Investissements
 1 Pour les investissements nécessaires aux prestataires ayant conclu un contrat de prestations, l’Office de
@@ -1923,7 +1941,6 @@ approuvés ne sont pas considérés comme frais au sens de l’article 121.
 
 formation professionnelle est requise pour toute acquisition dans le domaine des technologies de
 l’information et de la communication.
-
 3 Les frais immobiliers sont financés par le biais du compte de fonctionnement; les taux d’amortissement
 
 et les éventuelles provisions sont fixés en fonction des consignes cantonales.
@@ -1963,6 +1980,7 @@ Cours interentreprises
 1 Des contributions forfaitaires sont versées en fonction du nombre de jours de cours prescrits. Les
 
 montants sont alignés sur les tarifs négociés au plan intercantonal. Ils couvrent au plus 50 pour cent des
+
 coûts. [Teneur du 8. 4. 2009]
 2 Des montants forfaitaires divers peuvent être fixés par profession ou domaine professionnel.
 3 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut pour de justes
@@ -2034,11 +2052,14 @@ au-delà du mandat de base.
 3 La Direction de l’instruction fixe par voie d’ordonnance les indices servant à déterminer si la gestion
 
 d’une cantine ou d’un internat peut couvrir ses coûts.
+
 Art. 133
 Autres efforts en faveur de la formation
-1 Le canton peut soutenir notamment des projets pilotes et des projets d’encouragement à la création de
+1 Le canton peut soutenir financièrement des projets-pilotes, des projets d’encouragement à la création de
 
-places d’appren-tissage conformément à l’article 3, alinéas 2 et 8 LFOP si
+places d’apprentissage, etc. conformément à l’article 3, alinéa 2 et à l’article 8 LFOP si [Teneur du 20. 1.
+2010]
+
 a
 
 les objectifs du projet servent à moyen ou long terme la formation professionnelle, la formation
@@ -2161,6 +2182,13 @@ partie de leur mandat.
 
 supplémentaire est pris en compte dans le relevé individuel des heures d’enseignement conformément
 aux dispositions de la législation sur le statut du corps enseignant, pour autant qu’un tel relevé soit tenu.
+7.5 Compétence en matière d’autorisation de dépenses [Introduit le 20. 1. 2010]
+Art. 139a [Introduit le 20. 1. 2010]
+1 La Direction de l’instruction publique autorise les dépenses relatives aux offres de prestations des
+
+prestataires subventionnés.
+2 Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
+
 8. Fréquentation intercantonale d’établissements de formation
 Art. 140
 Sont considérées comme des personnes en formation issues d’autres cantons
@@ -2267,6 +2295,7 @@ Financement
 1 Les offres de formation qui sont financées par la Confédération conformément à l’article 77 OFPr sont
 
 régies par les dispositions sur le financement du droit actuel jusqu’à la fin de 2007. Les nouvelles
+
 dispositions s’appliquent pour le subventionnement des formations continues.
 2 Des contributions à des activités de formation continue générale visées à l’article 60, alinéa 3 LFOP sont
 
@@ -2297,7 +2326,6 @@ Décisions de subventionnement
 Les décisions de subventionnement qui ont été rendues selon l’ancien droit pour des activités de
 formation continue générale qui donnent aussi droit à des subventions du même ordre selon le nouveau
 droit sont valables au plus tard jusqu’au 31 décembre 2006.
-
 Art. 150
 Utilisation de l’infrastructure
 Les frais d’utilisation de l’infrastructure des écoles professionnelles sont facturés au plus tôt à partir de
@@ -2321,6 +2349,7 @@ Les actes législatifs suivants sont abrogés:
 435.111).
 Art. 153
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 Berne, le 9 novembre 2005
 Au nom du Conseil-exécutif,
@@ -2381,6 +2410,7 @@ L’Office de l’enseignement secondaire du 2e degré et de la formation profes
 d’appareils informatiques donnant droit à un soutien financier qui peuvent être mis en service dans l’école
 et octroie un montant maximal à fixer dans le cadre de la convention de prestations conclue entre l’école
 et l’office. Ce montant fait partie de l’enveloppe budgétaire de l’école.
+
 4. Autres dispositions
 4.1 L’utilisation des ressources visées aux chiffres 1 à 3 doit être justifiée dans le cadre du
 reporting/controlling annuel.
@@ -2397,10 +2427,16 @@ ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8.
 8.4.2009 O
 ROB 09–46; en vigueur dès le 1. 7. 2009
 Dispositions transitoires
-
 1. La disposition de l’article 121, alinéa 2 OFOP est pour la première fois applicable aux comptes
 annuels 2009 des prestataires subventionnés.
 2. Si des membres du corps enseignant des écoles professionnelles commerciales visés à l’annexe
 1 OSE ont été classés sans déduction d’échelons préliminaires en étant titulaires d’une
 licence/d’un master/d’un examen d’Etat/d’un diplôme universitaire sans avoir suivi de formation
 préparatoire, la classification n’est pas corrigée.
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
+20.1.2010 O
+ROB 10–20; en vigueur dès le 1. 1. 2010
+Disposition transitoire
+Les contrats de délégation en cours demeurent en vigueur jusqu’à leur échéance.
