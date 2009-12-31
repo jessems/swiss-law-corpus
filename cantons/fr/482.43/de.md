@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/26880/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/26883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "pdf"
 ---
@@ -43,15 +43,14 @@ Geltendmachung der reichhaltigen Architektur der Alpen. Deshalb hat der
 Staatsrat des Kantons Freiburg am 22. Dezember 1987 beschlossen, ein
 Alphütteninventar zu erstellen und eine Kommission zu beauftragen, ihm
 allgemeine Vorschriften für die Erhaltung des Baukulturgutes der Alpen
-
+sowie Regeln für den Umbau und die Änderung der Zweckbestimmung der
+Alphütten und der andern Berghäuser vorzuschlagen.
 1
 
 Erhaltung des Baukulturgutes der Alpen – B
 
 482.43
 
-sowie Regeln für den Umbau und die Änderung der Zweckbestimmung der
-Alphütten und der andern Berghäuser vorzuschlagen.
 Auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten
 und der Direktion des Innern und der Landwirtschaft sowie der
 Baudirektion,
@@ -60,14 +59,17 @@ beschliesst:
 Art. 1
 Baukulturgut der Alpen
 Das Baukulturgut der Alpen umfasst die herkömmlichen Gebäude, die der
-Bewirtschaftung der Alpweiden und Vorsassen in den Voralpen dienen
-und die die ländlichen Bauten der Dauersiedlungszone ergänzen. Dazu
-gehören namentlich die Alphütten, die Stadel, die Käsekammern, die
-Scheunen, die Ställe und die Heuschober (im folgenden: die Alphütten).
+Bewirtschaftung der Alpweiden und Vorsassen in den Voralpen dienen und
+die die ländlichen Bauten der Dauersiedlungszone ergänzen. Dazu gehören
+namentlich die Alphütten, die Stadel, die Käsekammern, die Scheunen, die
+Ställe und die Heuschober (im folgenden: die Alphütten).
 Art. 2
+
 Verzeichnis der Alphütten
+
 1 Die Alphütten werden in ein Verzeichnis aufgenommen.
 2 Das Verzeichnis stellt ein wissenschaftliches Protokoll der Bedeutung der
+
 Alphütte dar. Es verfolgt einen Informationszweck und dient als Grundlage
 für die Anordnung von Schutzmassnahmen.
 3 Die Sondergesetzgebung bleibt vorbehalten.
@@ -87,32 +89,35 @@ Bauwerk, das besonders repräsentativ, selten oder sehr sorgfältig
 ausgeführt ist, dessen ursprüngliche Substanz sowohl im Äussern als auch
 im Innern erhalten ist.
 B = Gute Qualität
-
-2
-
-Erhaltung des Baukulturgutes der Alpen – B
-
-482.43
-
 Bauwerk, das eine Reihe typischer und fehlerfrei ausgeführter Elemente
 vereinigt, dessen äussere und/oder innere Struktur erhalten ist.
 C = Befriedigende Qualität
+
+2
+
+482.43
+
+Erhaltung des Baukulturgutes der Alpen – B
+
 Bauwerk, das einen äusseren Baukörper aufweist, der in seinen
 wesentlichen Elementen erhalten ist.
 D = Ohne besondere Bewertung
 Bauwerk, das keinen bezeichnenden Charakter hat.
 Art. 5
+
 Erhaltungszustand des Gebäudes
+
 Der Erhaltungszustand des Gebäudes wird nach folgender Skala bestimmt:
 1 = Gebäude, das gut unterhalten oder kunstgerecht restauriert ist.
-2 = Gebäude, das teilweise unterhalten oder dessen Restaurierung leicht
-ist.
-3 = Gebäude, das einzustürzen droht oder durch eine Renovation oder
-einen Umbau entwertet ist.
+2 = Gebäude, das teilweise unterhalten oder dessen Restaurierung leicht ist.
+3 = Gebäude, das einzustürzen droht oder durch eine Renovation oder einen
+Umbau entwertet ist.
 4 = Gebäude in verfallenem Zustand.
 Art. 6
+
 Pflichten des Eigentümers
-Jeder Eigentümer einer Alphütte ist gemäss Artikel 195 RPBG verpflichtet,
+
+Jeder Eigentümer einer Alphütte ist gemäss Artikel 169 RPBG verpflichtet,
 für den Unterhalt und den Erhalt seines Gebäudes zu sorgen.
 Art. 7
 
@@ -133,28 +138,26 @@ hängt von der Befolgung der Anweisungen ab, die von der
 Kulturgüterkommission gegeben werden.
 2 Das Beitragsgesuch ist mit einem Projekt und einem Kostenvoranschlag
 der Arbeiten an das Amt für Kulturgüter zu richten.
+3 Der Beitragsansatz richtet sich nach der Klassifizierung des Gebäudes und
+nach der Art der Arbeiten. Er beträgt 9 % oder 13,5 % der Gesamtkosten
+der beitragsberechtigten Arbeiten, und zwar:
 
-3
+Typologischer Wert A
 
-482.43
-
-Erhaltung des Baukulturgutes der Alpen – B
-
-3 Der Beitragsansatz richtet sich nach der Klassifizierung des Gebäudes
-
-und nach der Art der Arbeiten. Er beträgt 9 % oder 13,5 % der
-Gesamtkosten der beitragsberechtigten Arbeiten, und zwar:
 Herkömmliche
 Schindelbedachung
 
 übrige Elemente
 des Gebäudes
 
-Typologischer Wert A
-
 13,5 %
 
 13,5 %
+3
+
+482.43
+
+Erhaltung des Baukulturgutes der Alpen – B
 
 Typologischer Wert B
 
@@ -183,49 +186,58 @@ festgesetzt:
 allfälligen Schritte auf, die unternommen werden müssen, um Beiträge von
 anderen Behörden oder Institutionen zu erhalten.
 Art. 9
+
 Erhaltung
+
 Die Alphütten von hoher Qualität (A) müssen in ihrer Substanz, ihrer
 Struktur und ihrem Volumen, diejenigen von guter Qualität (B) in ihrer
 Struktur und ihrem Volumen und diejenigen von befriedigender Qualität
 (C) in ihrem Volumen erhalten werden. Der Artikel 12 bleibt vorbehalten.
 Art. 10
+
 Restaurierung
+
 1 Die Restaurierung der Alphütten muss kunstgerecht erfolgen.
 2 Die Restaurierung besteht in der Wiederinstandsetzung des Gebäudes mit
+
 herkömmlichen Materialien.
 3 Die Restaurierung ist erforderlich für die Gebäude der Kategorie A; für
+
 die übrigen Gebäude ist sie empfohlen.
 Art. 11
+
 Renovation
-1 Die Renovation von Alphütten kann in der Wiederinstandsetzung des
+
+1
+
+Die Renovation von Alphütten kann in der Wiederinstandsetzung des
 Gebäudes mit nicht herkömmlichen Materialien bestehen, unter der
-Bedingung, dass sie dem Ort und dem Bautyp angepasst sind. Dennoch
-sind für die Bedachungen und die Fassaden namentlich folgende
+Bedingung, dass sie dem Ort und dem Bautyp angepasst sind. Dennoch sind
+für die Bedachungen und die Fassaden namentlich folgende Materialien
+nicht zugelassen: Ziegel, Sichtbackstein, Metall, Welleternit sowie
+synthetische Verkleidungen.
+2 Die Renovation ist für die Gebäude der Kategorien B, C und D gestattet.
+Art. 12
+Umbau
+Der Umbau einer Alphütte ist in Berücksichtigung der Erfordernisse
+gestattet, die der alpwirtschaftliche Betrieb und der minimale Wohnkomfort
+
+1
+
 4
 
 Erhaltung des Baukulturgutes der Alpen – B
 
 482.43
 
-Materialien nicht zugelassen: Ziegel, Sichtbackstein, Metall, Welleternit
-sowie synthetische Verkleidungen.
-2 Die Renovation ist für die Gebäude der Kategorien B, C und D gestattet.
-Art. 12
-Umbau
-1 Der Umbau einer Alphütte ist in Berücksichtigung der Erfordernisse
-gestattet, die der alpwirtschaftliche Betrieb und der minimale
-Wohnkomfort
-(Einrichtung
-des
-Wohnraumes,
-der
-Toiletten,
-Fassadenöffnungen usw.) sowie andere Gründe von allgemeinem Interesse
-erheben.
+(Einrichtung des Wohnraumes, der Toiletten, Fassadenöffnungen usw.)
+sowie andere Gründe von allgemeinem Interesse erheben.
 2 Der Umbau einer Alphütte muss die Typologie des Gebäudes
 berücksichtigen.
 Art. 13
+
 Änderung der Zweckbestimmung
+
 Unter Vorbehalt der Gesetzesbestimmungen kann die Änderung der
 Zweckbestimmung einer Alphütte für Wohnzwecke, mit oder ohne
 Umbauarbeiten, nur für die Einrichtung von Gebäuden zugelassen werden,
@@ -243,23 +255,20 @@ die Änderung der Zweckbestimmung von Alphütten bedarf einer
 Sonderbewilligung der Raumplanungs-, Umwelt- und Baudirektion, die im
 Rahmen des Baubewilligungsverfahrens erteilt wird.
 Art. 16
+
 Polizeimassnahmen
+
 Wenn Gründe der Sicherheit, der Hygiene oder der Ästhetik es erfordern,
-kann der Gemeinderat dem Eigentümer einer Alphütte die im Artikel 196
+kann der Gemeinderat dem Eigentümer einer Alphütte die im Artikel 170
 RPBG vorgesehenen Polizeimassnahmen vorschreiben.
 Art. 17
+
 Inkrafttreten
+
 1 Dieser Beschluss tritt am 1. Juni 1990 in Kraft.
-
-5
-
-Erhaltung des Baukulturgutes der Alpen – B
-
-482.43
-
 2
 
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-6
+5
