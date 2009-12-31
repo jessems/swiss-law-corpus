@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA)"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090501-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant la banque de données sur le trafic des animaux
 (Ordonnance sur la BDTA)
-du 23 novembre 2005 (Etat le 1er mai 2009)
+du 23 novembre 2005 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 15a, al. 4, et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -116,14 +116,6 @@ Données notifiées par les cantons
 
 1 Les données ci-après sont saisies dans la banque de données:
 
-5
-6
-7
-8
-9
-
-2
-
 a.
 
 le numéro d’identification cantonal de l’unité d’élevage conformément à
@@ -139,25 +131,34 @@ c.
 le type d’unité d’élevage conformément à l’art. 6, let. o, de l’ordonnance du
 27 juin 1995 sur les épizooties;
 
-d.
+d.8 l’adresse et les coordonnées géographiques du lieu où l’unité d’élevage est
+située;
 
-l’adresse de l’unité d’élevage et des effectifs, y compris les coordonnées correspondantes;
+5
+6
+7
+8
+9
+10
+
+2
 
 e.
 
 les espèces d’animaux à onglons gardées;
 
-f.8
+f. 9
 
-le numéro de la commune conformément à l’ordonnance du 21 mai 2008
-concernant sur les noms géographiques9;
+le numéro de la commune conformément à l’art. 19, al. 1, let. a, de l’ordonnance du 21 mai 2008 sur les noms géographiques10;
 
 RS 916.401
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 RS 916.401
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er mai 2009
-(RO 2008 5879).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
 RS 510.625
 
 Ordonnance sur la BDTA
@@ -168,164 +169,183 @@ g.
 
 les résultats des inspections réalisées sur les animaux abattus et la viande
 visées à l’art. 60, al. 2, de l’ordonnance du 23 novembre 2005 sur l’abattage
-et le contrôle de la viande10;
+et le contrôle de la viande11;
 
-h.11 le statut BVD des animaux de l’espèce bovine et celui des unités d’élevage
+h.12 le statut BVD des animaux de l’espèce bovine et celui des unités d’élevage
 comprenant des animaux de l’espèce bovine;
-i.12 le statut vaccinal des animaux de l’espèce bovine à l’égard de la fièvre
-catarrhale du mouton.
-2 Les
-
-cantons annoncent à l’Office fédéral de l’agriculture (office) les données
-visées à l’al. 1, let. a à f, ainsi que les mutations correspondantes. L’office les transmet à l’exploitant.
-
+i.13 le statut vaccinal des animaux de l’espèce bovine à l’égard de la fièvre
+catarrhale du mouton;
+j. 14 s’il s’agit de porcs: la forme de détention (sans aire de sortie, avec aire de
+sortie sur sol consolidé, avec aire de sortie sur sol non consolidé, détention
+au pâturage).
+2 Les cantons annoncent les données visées à l’al. 1 ainsi que tout changement de ces
+données à l’Office fédéral de l’agriculture (office), lequel les transmet à l’exploitant
+de la banque de données. 15
 3 Les cantons annoncent à l’exploitant les données visées à l’al. 1, let. g à i. Les
 
 données visées à l’al. 1, let. h, doivent être communiquées dans la semaine qui suit
 l’obtention des résultats des examens de laboratoire et celles visées à l’al. 1, let. i,
-dans la semaine qui suit la vaccination.13
-Art. 4
+dans la semaine qui suit la vaccination.16
+Art. 417
 
-Données notifiées par le détenteur de l’animal
+Données relatives aux animaux de l’espèce bovine
 
-1 Les données ci-après sont saisies dans la banque de données:
+1 Le détenteur d’animaux communique à l’exploitant de la banque de données les
 
-10
+données ci-après relatives aux animaux de l’espèce bovine:
+a.
+
 11
 12
 13
+14
+15
+16
+17
 
-a.
-
-à la naissance d’un animal:
-1. le numéro de l’unité d’élevage,
-2. le numéro d’identification de l’animal, de la mère et du père,
-3. la date de naissance de l’animal,
-4. la race, la couleur de la robe et le sexe de l’animal,
-5. les naissances multiples,
-6. le déroulement de la naissance,
-7. la date de la notification;
-
-b.
-
-lors de l’importation d’un animal:
-1. le pays d’origine et le numéro d’identification de l’animal dans ce pays,
-2. le numéro de l’unité d’élevage,
-3. le numéro d’identification de l’animal,
-4. la date de naissance de l’animal,
-5. la race, la couleur de la robe et le sexe de l’animal,
-6. la date de l’importation,
-7. la date de la notification;
+à la naissance de l’animal:
+1. numéro de l’unité d’élevage,
+2. numéro d’identification de l’animal, de sa mère et de son père,
+3. date de naissance de l’animal,
+4. race et sexe de l’animal et couleur de sa robe,
+5. naissances multiples,
+6. déroulement de la naissance,
+7. date de la notification;
 
 RS 817.190
 Introduite par le ch. II de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4659).
 Introduite par le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
 (RO 2008 2275).
+Introduite par le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
 Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
 1er juin 2008 (RO 2008 2275).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
 
 3
 
 916.404
 
+18
+
+4
+
 Agriculture
+
+b.
+
+lors de l’importation d’un animal:
+1. pays d’origine et numéro d’identification de l’animal dans ce pays,
+2. numéro de l’unité d’élevage,
+3. numéro d’identification de l’animal,
+4. date de naissance de l’animal,
+5. race et sexe de l’animal et couleur de sa robe,
+6. date d’importation,
+7. date de la notification;
 
 c.
 
 lors de l’entrée d’un animal provenant d’une autre unité d’élevage en Suisse:
-1. le numéro de l’unité d’élevage,
-2. le numéro de l’unité d’élevage d’où provient l’animal,
-3. le numéro d’identification de l’animal,
-4. la date d’entrée,
-5. la date de la notification;
+1. numéro de l’unité d’élevage,
+2. numéro de l’unité d’élevage d’où provient l’animal,
+3. numéro d’identification de l’animal,
+4. date d’entrée,
+5. date de la notification;
 
 d.
 
-lors de la sortie d’un animal:
-1. le numéro de l’unité d’élevage,
-2. le numéro d’identification de l’animal,
-3. la date de sortie,
-4. la raison de la sortie,
-5. la date de la notification;
+lors de la sortie d’un animal de l’unité d’élevage:
+1. numéro de l’unité d’élevage,
+2. numéro d’identification de l’animal,
+3. date de sortie,
+4. raison de la sortie,
+5. date de la notification;
 
 e.
 
 lors de l’abattage d’un animal:
-1. le numéro de l’unité d’élevage,
-2. le numéro de l’unité d’élevage d’où provient l’animal,
-3. le numéro d’identification de l’animal,
-4. la date de l’abattage,
-5. la date de la notification,
-6.14 le résultat de la taxation neutre de la qualité visée à l’art. 3, al. 1, de
-l’ordonnance du 26 novembre 2003 sur le bétail de boucherie15.
+1. numéro de l’unité d’élevage,
+2. numéro de l’unité d’élevage d’où provient l’animal,
+3. numéro d’identification de l’animal,
+4. date de l’abattage,
+5. date de la notification,
+6. résultat de la taxation neutre de la qualité visée à l’art. 3, al. 1 de
+l’ordonnance du 26 novembre 2003 sur le bétail de boucherie18;
 
 f.
 
 lors de la mort d’un animal:
-1. le numéro de l’unité d’élevage,
-2. le numéro d’identification de l’animal,
-3. la date de la mort,
-4. la date de la notification;
+1. numéro de l’unité d’élevage,
+2. numéro d’identification de l’animal,
+3. date de la mort de l’animal,
+4. date de la notification;
 
 g.
 
 lors de l’exportation d’un animal:
-1. le numéro de l’unité d’élevage,
-2. le numéro d’identification de l’animal,
-3. le pays de destination,
-4. la date de l’exportation,
-5. la date de la notification;
+1. numéro de l’unité d’élevage,
+2. numéro d’identification de l’animal,
+3. pays de destination,
 
-gbis.16 lors du premier vêlage, de l’importation, de l’entrée et du changement du
-type d’utilisation d’une mère:
-1. le numéro de l’unité d’élevage,
-2. le numéro d’identification de la mère,
-14
-15
-16
-
-4
-
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er mai 2009
-(RO 2008 5879).
 RS 916.341
-Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
 
 Ordonnance sur la BDTA
 
-3.
 4.
 5.
 
 916.404
 
-le type d’utilisation de la mère:
-– vache laitière
-– autre vache,
-la date à partir de laquelle le type d’utilisation s’applique,
-la date de la notification;
+date de l’exportation,
+date de la notification;
 
-gter.17 le type d’utilisation de l’unité d’élevage;
 h.
 
-le numéro de téléphone et la langue de correspondance du détenteur de
-l’animal;
+lors du changement du type d’utilisation d’une vache mère:
+1. numéro de l’unité d’élevage,
+2. numéro d’identification de la vache mère,
+3. type d’utilisation de la vache mère; par type d’utilisation, on distingue:
+– la vache laitière
+– les autres vaches,
+4. date à partir de laquelle le changement du type d’utilisation est effectif,
+5. date de la notification;
 
 i.
 
-la relation postale ou bancaire du détenteur de l’animal.
+type d’utilisation de l’unité d’élevage;
 
-2 Le détenteur de l’animal annonce à l’exploitant les données visées à l’al. 1.
-3 Le changement du type d’utilisation d’une mère ou de l’unité d’élevage visé à
+j.
 
-l’al. 1, let. gbis et gter doit être notifié dans les trois jours ouvrables.18
+numéro de téléphone du détenteur de l’animal et la langue dans laquelle il
+souhaite recevoir la correspondance;
+
+k.
+
+coordonnées postales ou bancaires du détenteur de l’animal.
+
+2 Le changement du type d’utilisation d’une vache mère ou du type d’utilisation
+
+d’une unité d’élevage visés à l’al. 1, let. h et i, doit être notifié dans un délai de trois
+jours ouvrables.
+3 Lors de la sortie d’un animal d’une exploitation d’estivage ou d’une exploitation
+
+de pâturage communautaire, le détenteur de l’animal n’est pas tenu de notifier les
+données visées à la let. d si l’animal est transporté dans une unité d’élevage située
+sur territoire douanier suisse.
 Art. 4a19
 
 Données servant à l’application de la législation agricole
 
 1 Les données ci-après sont saisies dans la banque de données:
+
+19
+20
+21
+22
 
 a.
 
@@ -347,25 +367,6 @@ pâturages communautaires et les dans les exploitations de pâturage selon
 l’art. 24, al. 3 de l’ordonnance du 14 novembre 2007 sur les contributions
 d’estivage22;
 
-d.
-
-l’évolution de l’effectif d’animaux de l’espèce bovine et des buffles d’Asie
-par catégories d’animaux et par unité d’élevage durant la période de référence selon l’art. 29, al. 1, let. a, de l’ordonnance du 7 décembre 1998 sur les
-paiements directs.
-2 Chaque année, l’exploitant doit déterminer les données visées à l’al. 1 ou les calculer sur la base des données visées à l’art. 4 et les sauvegarder dans la banque de
-données.
-
-17
-18
-19
-20
-21
-22
-
-Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3579).
 RS 910.13
@@ -375,9 +376,80 @@ RS 910.133
 5
 
 916.404
-Art. 4b23
 
 Agriculture
+
+d.
+
+l’évolution de l’effectif d’animaux de l’espèce bovine et des buffles d’Asie
+par catégories d’animaux et par unité d’élevage durant la période de référence selon l’art. 29, al. 1, let. a, de l’ordonnance du 7 décembre 1998 sur les
+paiements directs.
+2 Chaque année, l’exploitant doit déterminer les données visées à l’al. 1 ou les calculer sur la base des données visées à l’art. 4 et les sauvegarder dans la banque de
+données.
+Art. 4b23
+
+Données relatives aux animaux des espèces caprine et ovine
+
+Les données ci-après des animaux des espèces caprine et ovine doivent être communiquées par le détenteur d’animaux à l’exploitant de la banque de données: son
+numéro de téléphone, la langue dans laquelle il souhaite recevoir la correspondance,
+ses coordonnées postales ou bancaires.
+Art. 524
+
+Données servant à l’application de la législation agricole
+
+1 Les données ci-après sont saisies dans la banque de données:
+
+23
+
+24
+25
+26
+27
+
+6
+
+a.
+
+effectif déterminant des animaux de l’espèce bovine et des buffles d’Asie
+par unité d’élevage, calculé conformément à l’art. 29 de l’ordonnance du
+7 décembre 1998 sur les paiements directs25 et liste de tous les animaux;
+
+b.
+
+effectifs des animaux de l’espèce bovine et des buffles d’Asie par catégorie
+d’animaux et par unité d’élevage, relevés au jour de référence défini à
+l’art. 5, al. 1, de l’ordonnance du 7 décembre 1998 sur les données agricoles26;
+
+c.
+
+effectifs des animaux de l’espèce bovine et des buffles d’Asie présents sur
+les pâturages d’estivage, les pâturages communautaires et dans les exploitations de pâturage par catégorie d’animaux et par unité d’élevage, établis
+conformément à l’art. 24, al. 3 de l’ordonnance du 14 novembre 2007 sur les
+contributions d’estivage27;
+
+d.
+
+évolution de l’effectif des animaux de l’espèce bovine et des buffles d’Asie,
+par catégories d’animaux et par unité d’élevage durant la période de référence définie à l’art. 29, al. 1, let. a, de l’ordonnance du 7 décembre 1998 sur
+les paiements directs.
+
+Introduit par le ch. I de l’O du 25 juin 2008 (RO 2008 3579). Nouvelle teneur selon le
+ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+RS 910.13
+RS 919.117.71
+RS 910.133
+
+Ordonnance sur la BDTA
+
+916.404
+
+2 Chaque année, l’exploitant doit déterminer ou calculer les données visées à l’al. 1
+
+sur la base des données visées à l’art. 4 et les sauvegarder dans la banque de données.
+Art. 5a28
 
 Rectification des données
 
@@ -391,22 +463,8 @@ données 20 jours après réception des données visées à l’art. 12a, al. 1,
 sa demande par écrit.
 3 Le document d’accompagnement prévu à l’art. 12 de l’ordonnance du 27 juin 1995
 
-sur les épizooties24 doit être joint aux demandes de rectification des données visées à
-l’art. 4. al. 1, let. c à e.25
-Art. 5
-
-Limitation du devoir de notification
-
-1 Les données concernant les animaux des espèces porcine, caprine et ovine visées à
-
-l’art. 4, al. 1, let. a à g ne doivent pas être notifiées.
-2 Lors de la sortie des animaux de l’espèce bovine des exploitations d’estivage ou
-
-des pâturages communautaires, les données visées à l’art. 4, al. 1, let. d, ne doivent
-pas être notifiées, si ces animaux sont transférés dans une unité d’élevage située sur
-le territoire douanier suisse.26
-3 Le changement du type d’utilisation de la mère lors du vêlage, de l’importation et
-de l’entrée ne doit pas être notifié pour les animaux de l’espèce bovine.27
+sur les épizooties29 doit être joint aux demandes de rectification des données visées à
+l’art. 4, al. 1, let. c à e.
 
 Section 3
 
@@ -419,53 +477,48 @@ Autorisation générale
 1 L’historique de chaque animal, son statut BVD et son statut vaccinal à l’égard de la
 
 fièvre catarrhale du mouton, de même que le statut BVD de chaque unité d’élevage
-peuvent être consultés à tout moment par le public.28
+peuvent être consultés à tout moment par le public.30
 2 Trente consultations au maximum par personne et par jour sont gratuites.
 3 Le numéro de l’unité d’élevage ou le numéro d’identification de l’animal servent
 
 de code d’accès pour la consultation des données. L’utilisateur se procure lui-même
 ces codes.
-
-23
-24
-25
-26
-27
-28
-
-6
-
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-RS 916.401
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
-1er juin 2008 (RO 2008 2275).
-
-Ordonnance sur la BDTA
-
-Art. 7
-
-916.404
+Art. 731
 
 Instances publiques
 
-1 L’office est autorisé à traiter les données visées aux art. 3 et 4.
-2 L’Office vétérinaire fédéral, les offices fédéraux de la statistique et de la santé
+1 L’office est autorisé à traiter les données visées aux art. 3 à 4b.
+2 L’Office vétérinaire fédéral et les offices fédéraux de la statistique, de la santé
 
-publique, l’Office fédéral pour l’approvisionnement économique du pays, le Bureau
-fédéral de la consommation et Swissmedic peuvent acquérir auprès de l’exploitant et
-utiliser29 les données visées aux art. 3 et 4 dont ils ont besoin dans l’accomplissement de leurs tâches.
+publique et de l’approvisionnement économique du pays ainsi que le Bureau fédéral
+de la consommation et Swissmedic sont autorisés à collecter auprès de l’exploitant
+de la banque de données les données visées aux art. 3 à 4b nécessaires à l’accomplissement de leurs tâches et à exploiter ces données.
+
+28
+29
+30
+31
+
+Introduit par le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+RS 916.401
+Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2275).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+
+7
+
+916.404
+
+Agriculture
+
 3 Les
 
-organes cantonaux compétents peuvent consulter et acquérir auprès de
-l’exploitant et utiliser les données visées aux art. 3 et 4 dont ils ont besoin dans
-l’application des législations sur les épizooties, la protection des animaux, les denrées alimentaires, les produits thérapeutiques et l’agriculture.
+instances cantonales compétentes sont autorisées à collecter auprès de
+l’exploitant de la banque de données les données visées aux art. 3 à 4b nécessaires à
+l’exécution de la législation sur les épizooties, sur la protection des animaux, sur les
+denrées alimentaires, sur les produits thérapeutiques et sur l’agriculture, et à exploiter ces données.
 Art. 8
 
 Organisations d’élevage, de producteurs, de production sous label
@@ -473,7 +526,7 @@ et services sanitaires
 
 1 Les organisations d’élevage, de producteurs, de production sous label et les ser-
 
-vices sanitaires peuvent acquérir auprès de l’exploitant et utiliser30 les données
+vices sanitaires peuvent acquérir auprès de l’exploitant et utiliser32 les données
 suivantes de leurs membres:
 a.
 
@@ -488,43 +541,48 @@ c.
 l’historique de tous les animaux séjournant dans les unités d’élevage de
 ceux-ci.
 
-2 A condition d’avoir obtenu le consentement écrit de leurs membres, les organi-
+2 Les organisations d’élevage, de producteurs et de production sous label et les
 
-sations d’élevage, de producteurs, de production sous label et les services sanitaires
-peuvent acquérir auprès de l’exploitant et utiliser les données suivantes de leurs
-membres:
-a.
-
-l’adresse de l’unité d’élevage et des effectifs y compris les coordonnées correspondantes visés à l’art. 3, al. 1, let. d;
-
+services sanitaires peuvent collecter auprès de l’exploitant les données ci-après
+relatives à leurs membres et exploiter ces données si leurs membres ont donné leur
+consentement écrit: 33
+a. 34 l’adresse et les coordonnées géographiques du lieu où l’unité d’élevage est
+située, conformément à l’art. 3, al. 1, let. d;
 b.
 
 le numéro de la commune visé à l’art. 3, al. 1, let. f;
 
-c.
+c. 35 les coordonnées postales ou bancaires visées aux art. 4, al. 1, let. k, 4a, let. f
+et 4b.
+3 Les organisations d’élevage, de producteurs et de production sous label et les
 
-la relation postale ou bancaire visée à l’art. 4, al. 1, let. i.
+services sanitaires peuvent collecter auprès de l’exploitant les autres données visées
+aux art. 3 à 4b qui concernent leurs membres et exploiter ces données si leurs membres n’en ont pas interdit l’exploitation par écrit. 36
 
-3 Les organisations d’élevage, de producteurs, de production sous label et les servi-
+32
+33
+34
+35
+36
 
-ces sanitaires peuvent acquérir auprès de l’exploitant et utiliser les autres données de
-leurs membres visées aux art. 3 et 4, à condition que ceux-ci ne l’aient pas interdit
-par écrit.
-
-29
-30
+8
 
 Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3579).
-Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3579).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
 
-7
+Ordonnance sur la BDTA
+
+Art. 937
 
 916.404
-Art. 931
-
-Agriculture
 
 Détenteur de l’animal
 
@@ -550,7 +608,7 @@ d.
 
 la liste de son propre effectif à la date du jour ou à une date antérieure.
 
-Art. 1032
+Art. 1038
 
 Consultation à des fins zootechniques ou de recherches scientifiques
 
@@ -584,24 +642,24 @@ l’office. Le contrat régit notamment la durée, l’ampleur, les conditions e
 2 Il attribue à chaque unité d’élevage un numéro conformément à l’art. 2, let. e.
 3 Il met à jour les données visées à l’art. 3 en accord avec l’office.
 
-31
-32
-
-8
+37
+38
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er mai 2009
 (RO 2008 5879).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 
-Ordonnance sur la BDTA
+9
 
 916.404
 
-4 Il vérifie les données visées à l’art. 4 quant à leur intégralité et à leur plausibilité. Il
+Agriculture
 
-communique au détenteur de l’animal les données incomplètes ou non plausibles, et
-lui offre la possibilité de les compléter ou de les rectifier.
+4 Il vérifie les données visées aux art. 4 à 4b quant à leur intégralité et à leur plausi-
+
+bilité. Il communique au détenteur de l’animal les données incomplètes ou non
+plausibles, et lui offre la possibilité de les compléter ou de les rectifier.39
 5 Une fois par an au moins, il envoie aux détenteurs d’animaux un registre des
 
 animaux contenant les données mises à jour.
@@ -613,19 +671,32 @@ conseils.
 
 données. Les données sont présentées de sorte à exclure toute conclusion individuelle quant aux unités d’élevage, aux organisations d’élevage, de producteurs, de production sous label ou aux services sanitaires. Ces publications sont accessibles au
 public.
-Art. 12a33
+Art. 12a40
 
-Tâches de l’exploitant relatives à l’exécution
+Tâches de l’exploitant relatives à l'exécution
 de la législation agricole
 
 1 Du 15 mai au 7 juin, l’exploitant établit, à l’intention du détenteur d’animaux ayant
 
 droit aux paiements directs, une liste de ses animaux de l’espèce bovine et de ses
-buffles d’Asie, y compris les indications visées à l’art. 4a, al. 1, let. a et b.
-2 Il met les données visées à l’art. 4a à la disposition des services cantonaux compétents, de l’Office fédéral de la statistique et de l’office, conformément aux instructions de l’office.
-3 Il attribue le type d’utilisation aux mères lors du premier vêlage, de l’importation
+buffles d’Asie, y compris les indications visées à l’art. 5, al. 1, let. a et b.
+2 Il met les données visées à l’art. 5 à la disposition des services cantonaux compé-
 
-et de l’entrée selon le type d’utilisation de l’unité d’élevage.
+tents, de l’Office fédéral de la statistique et de l’office, conformément aux instructions de l’office.
+3 Il définit le type d’utilisation des vaches mères:
+
+a.
+
+lors du premier vêlage et lors de l’importation en fonction du type d’utilisation de l’unité d’élevage;
+
+b.
+
+lors de l’entrée de l’animal dans l’exploitation, en fonction du type
+d’utilisation qui était celui de l’animal jusqu’alors.
+
+4 Il adresse tous les ans, aux détenteurs d’animaux de l’espèce bovine, une liste des
+
+vaches mères et de leur type d’utilisation pour rectification des données erronées.
 Art. 13
 
 Autres tâches de l’exploitant
@@ -638,7 +709,22 @@ informe le service cantonal compétent.
 détenteurs d’animaux.
 3 Il prépare les passeports des animaux de l’espèce bovine destinés à l’exportation.
 
+39
+40
+
+10
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Introduit par le ch. I de l’O du 25 juin 2008 (RO 2008 3579). Nouvelle teneur selon le
+ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+
+Ordonnance sur la BDTA
+
 Art. 14
+
+916.404
 
 Archivage des données
 
@@ -649,23 +735,13 @@ il met les données à la disposition des Archives fédérales.
 3 Les données non jugées dignes d’être archivées par les Archives fédérales sont
 
 remises à l’office.
-33
-
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3579).
-
-9
-
-916.404
 Art. 15
-
-Agriculture
 
 Prestations supplémentaires
 
-1 Outre les données visées aux art. 3 et 4, l’exploitant peut traiter d’autres données,
+1 Outre les données visées aux art. 3 à 4b, l’exploitant peut traiter d’autres données,
 
-en particulier:
+en particulier:41
 a.
 
 des données d’intérêt zootechnique;
@@ -696,7 +772,7 @@ la taxation de la qualité de la carcasse.
 l’al. 1. Le contrat est soumis à l’approbation de l’office avant la signature.
 3 L’exploitant veille à ce que les données visées à l’al. 1 soient traitées séparément
 
-de celles mentionnées aux art. 3 et 4.
+de celles mentionnées aux art. 3 à 4b.42
 Art. 16
 
 Contrôle officiel
@@ -704,39 +780,38 @@ Contrôle officiel
 1 L’office peut effectuer des contrôles sans préavis chez l’exploitant.
 2 L’Office vétérinaire fédéral fixe le type d’inspections à effectuer dans les unités
 
-d’élevage par les organes chargés de l’exécution de la législation sur les épizooties.34
+d’élevage par les organes chargés de l’exécution de la législation sur les épizooties.43
 3 La fréquence des inspections est fixée conformément à l’ordonnance du 14 no-
 
-vembre 2007 sur la coordination des inspections35.36
-4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+vembre 2007 sur la coordination des inspections44.45
 
-ment à la norme ISO/IEC 1702037 «Critères généraux pour le fonctionnement de
-différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation38.39
+41
+42
+43
+44
+45
 
-34
-35
-36
-37
-
-38
-39
-
-10
-
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4255).
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 RS 910.15
 Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
-Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
-fax: 052 224 54 74, courriel: verkauf@snv.ch.
-RS 946.512
-Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
-inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 
-Ordonnance sur la BDTA
+11
+
+916.404
+
+Agriculture
+
+4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+
+ment à la norme ISO/IEC 1702046 «Critères généraux pour le fonctionnement de
+différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
+1996 sur l’accréditation et la désignation47.48
 
 Section 5
 
@@ -746,17 +821,15 @@ Art. 17
 
 Exécution
 
-916.404
-
 L’office est chargé de l’exécution.
 Art. 18
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux40 est abrogée.
-Art. 19 et 2041
-Art. 20a42
+animaux49 est abrogée.
+Art. 19 et 2050
+Art. 20a51
 
 Disposition transitoire de la modification du 25 juin 2008
 
@@ -769,7 +842,34 @@ tard.
 
 des ses mères et notifie à l’exploitant, le 28 février 2009 au plus tard, les corrections
 et la date des changements survenus depuis le 1er mai 2008.
-Art. 20b43
+
+46
+
+47
+48
+49
+50
+51
+
+12
+
+Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
+fax: 052 224 54 74, courriel: verkauf@snv.ch.
+RS 946.512
+Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
+inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+[RO 1999 2622, 2001 1349 art. 7, 2002 4321]
+Abrogés par le ch. IV 75 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3579).
+
+Ordonnance sur la BDTA
+
+Art. 20b52
+
+916.404
 
 Disposition transitoire de la modification du 12 novembre 2008
 
@@ -781,23 +881,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-40
-41
-42
-43
+52
 
-[RO 1999 2622, 2001 1349 art. 7, 2002 4321]
-Abrogés par le ch. IV 75 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er mai 2009
 (RO 2008 5879).
 
-11
+13
 
 916.404
 
-12
+14
 
 Agriculture
