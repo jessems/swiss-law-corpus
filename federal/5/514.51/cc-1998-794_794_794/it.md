@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul materiale bellico
 514.51
 
 (LMB)
-del 13 dicembre 1996 (Stato 1° gennaio 2009)
+del 13 dicembre 1996 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 41 capoversi 2 e 3 nonché 64bis della Costituzione federale1;
@@ -54,12 +54,6 @@ d.
 
 l’importazione, l’esportazione e il transito di materiale bellico;
 
-e.
-
-il trasferimento di beni immateriali, «know how» compreso, e il conferimento di diritti sugli stessi beni, in quanto essi concernano materiale bellico
-e siano acquisiti da persone fisiche o giuridiche con domicilio o sede
-all’estero.
-
 RU 1998 794
 1
 [CS 1 3]. A queste disposizioni corrispondono gli art. 107 cpv. 2 e 123 della Cost. del
@@ -78,9 +72,15 @@ FF 1995 II 864
 1
 
 514.51
-Art. 35
+e.
 
 Equipaggiamento
+
+il trasferimento di beni immateriali, «know how» compreso, e il conferimento di diritti sugli stessi beni, in quanto essi concernano materiale bellico
+e siano acquisiti da persone fisiche o giuridiche con domicilio o sede
+all’estero.
+
+Art. 35
 
 Rapporto con altre leggi
 
@@ -127,19 +127,13 @@ volte alla realizzazione di materiale bellico o alla modifica di parti di materi
 2 Per commercio ai sensi della presente legge s’intendono le attività professionali
 
 volte all’offerta, all’acquisto o al trasferimento di materiale bellico.
-3 Per mediazione s’intendono:
-
-a.
-
 5
 
 6
 
 2
 
-le attività intese a creare le condizioni necessarie alla conclusione di contratti
-che vertono sulla fabbricazione, l’offerta, l’acquisto o il trasferimento di
-materiale bellico, il trasferimento di beni immateriali, «know how» comNuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
+Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
@@ -152,8 +146,15 @@ Materiale bellico. LF
 
 514.51
 
-preso, o il conferimento di diritti sugli stessi beni in quanto concernano
+3 Per mediazione s’intendono:
+
+a.
+
+le attività intese a creare le condizioni necessarie alla conclusione di contratti
+che vertono sulla fabbricazione, l’offerta, l’acquisto o il trasferimento di
+materiale bellico, il trasferimento di beni immateriali, «know how» compreso, o il conferimento di diritti sugli stessi beni in quanto concernano
 materiale bellico;
+
 b.
 
 la conclusione di siffatti contratti, qualora le prestazioni siano fornite da terzi.
@@ -213,11 +214,7 @@ tare, esportare, far transitare, depositare mine antiuomo o disporne in altro mo
 trasferimento di un determinato numero di mine antiuomo per lo sviluppo di tecniche di rilevazione delle mine, di sminamento o di distruzione delle mine, e per la
 formazione a tali tecniche. Il numero di queste mine non deve tuttavia superare il
 minimo assolutamente indispensabile ai fini summenzionati.7
-3 Per mine antiuomo si intendono gli ordigni esplosivi posti sopra o sotto il suolo od
 
-altra superficie o nelle vicinanze, e appositamente concepiti o modificati per esplodere in presenza, vicinanza o a contatto di una o più persone, in modo da metterle
-fuori combattimento, ferirle o ucciderle. Le mine concepite per esplodere per effetto
-della presenza, della vicinanza o del contatto di un veicolo e non di una persona e
 7
 
 Nuovo testo giusta in n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004
@@ -229,6 +226,11 @@ Nuovo testo giusta in n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 200
 
 Equipaggiamento
 
+3 Per mine antiuomo si intendono gli ordigni esplosivi posti sopra o sotto il suolo od
+
+altra superficie o nelle vicinanze, e appositamente concepiti o modificati per esplodere in presenza, vicinanza o a contatto di una o più persone, in modo da metterle
+fuori combattimento, ferirle o ucciderle. Le mine concepite per esplodere per effetto
+della presenza, della vicinanza o del contatto di un veicolo e non di una persona e
 munite di dispositivi antimanipolazione non sono considerate mine antiuomo a causa
 della presenza di tale dispositivo.8
 4 Per «dispositivo antimanipolazione» si intende un dispositivo destinato a protegge-
@@ -249,7 +251,10 @@ a.
 
 fabbricare materiale bellico;
 
-b.10 commerciare materiale bellico per conto proprio o per conto di terzi o procurarne a titolo di mediatore professionale a destinatari all’estero, indipendentemente dal luogo in cui si trova il materiale bellico.
+b.10
+
+commerciare materiale bellico per conto proprio o per conto di terzi o procurarne a titolo di mediatore professionale a destinatari all’estero, indipendentemente dal luogo in cui si trova il materiale bellico.
+
 2 Non necessita di un’autorizzazione di principio chi:
 
 a.
@@ -265,19 +270,14 @@ all’esercito svizzero;
 c.11 fabbrica, commercia o procura a titolo di mediatore professionale a destinatari all’estero armi da fuoco secondo la legislazione sulle armi, relative parti,
 accessori, munizioni o elementi di munizioni e, a tale scopo, dispone di una
 patente di commercio di armi conformemente alla legislazione sulle armi;
-d.
 
 8
 9
 10
 
 11
-12
 
 4
-
-fabbrica o commercia in Svizzera esplosivi, pezzi pirotecnici o polvere da
-fuoco, che sono contemplati dalla legislazione sugli esplosivi, e, a tale scopo, dispone di un’autorizzazione secondo la legislazione sugli esplosivi.12
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999
 (RU 1999 1155 1156; FF 1998 489).
@@ -289,16 +289,17 @@ utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 
 FF 2000 2971).
 Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
-FF 2000 2971).
 
 Materiale bellico. LF
 
-Art. 10
+d.
 
 514.51
+
+fabbrica o commercia in Svizzera esplosivi, pezzi pirotecnici o polvere da
+fuoco, che sono contemplati dalla legislazione sugli esplosivi, e, a tale scopo, dispone di un’autorizzazione secondo la legislazione sugli esplosivi.12
+
+Art. 10
 
 Condizioni
 
@@ -339,6 +340,8 @@ Art. 12
 Per le attività sottoposte ad autorizzazione conformemente alla presente legge si
 distingue tra le seguenti autorizzazioni specifiche:
 
+12
+
 13
 
 a.
@@ -360,13 +363,10 @@ autorizzazione d’esportazione;
 e.
 
 autorizzazione di transito;
-
-f.
-
-autorizzazione per la stipulazione di contratti relativi al trasferimento di beni
-immateriali, «know how» compreso, o il conferimento di diritti sugli stessi
-beni;
-
+Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 Abrogata dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
@@ -374,8 +374,13 @@ utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
 5
 
 514.51
+f.
 
 Equipaggiamento
+
+autorizzazione per la stipulazione di contratti relativi al trasferimento di beni
+immateriali, «know how» compreso, o il conferimento di diritti sugli stessi
+beni;
 
 g.14 autorizzazione di commercio.
 
@@ -677,8 +682,7 @@ a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è
 di infrazioni.
 2 Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comu-
 
-nali, dagli organi d’inchiesta dell’Amministrazione delle dogane, come pure dal
-Servizio di analisi e prevenzione.27
+nali, dagli organi inquirenti dell’Amministrazione delle dogane, come pure dal Servizio delle attività informative della Confederazione.27
 3 Gli organi di controllo possono, nel quadro degli obiettivi della presente legge,
 trattare dati personali. Tra i dati personali degni di particolare protezione, possono
 25
@@ -690,9 +694,9 @@ trattare dati personali. Tra i dati personali degni di particolare protezione, p
 Nuovo testo giusta l’art. 17 n. 1 della L del 22 mar. 2002 sugli embarghi, in vigore dal
 1° gen. 2003 (RS 946.231).
 RS 946.231
-Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+Nuovo testo giusta il n. I 7 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali
+in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RU 2009 6921).
 
 Materiale bellico. LF
 

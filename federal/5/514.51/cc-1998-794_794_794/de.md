@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 514.51
 
 (Kriegsmaterialgesetz, KMG)
-vom 13. Dezember 1996 (Stand am 1. Januar 2009)
+vom 13. Dezember 1996 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 41 Absätze 2 und 3 sowie 64bis der Bundesverfassung1
@@ -503,8 +503,7 @@ Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 Ausrüstung
 
 b.23 gemäss Waffengesetzgebung Feuerwaffen, deren Bestandteile, Zubehör,
-Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet
-verbringt;
+Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringt;
 c.
 
 Sprengmittel, pyrotechnische Gegenstände oder Schiesspulver einführt.24
@@ -542,9 +541,8 @@ Gegenstand
 1 Der Bewilligung bedarf der Abschluss eines Vertrags, bei dem von der Schweiz
 
 aus an eine natürliche oder juristische Person mit Wohnsitz oder Sitz im Ausland
-Immaterialgüter einschliesslich Know-how übertragen werden, die für die Entwicklung, die Herstellung oder den Gebrauch von Kriegsmaterial von wesentlicher
-Bedeutung sind. Das gleiche gilt für den Abschluss eines Vertrags, welcher Rechte
-an derartigen Immaterialgütern und Know-how einräumt.
+Immaterialgüter einschliesslich Know-how übertragen werden, die für die Entwicklung, die Herstellung oder den Gebrauch von Kriegsmaterial von wesentlicher Bedeutung sind. Das gleiche gilt für den Abschluss eines Vertrags, welcher Rechte an
+derartigen Immaterialgütern und Know-how einräumt.
 2 Nicht
 
 unter die Bewilligungspflicht fallen insbesondere Immaterialgüter, einschliesslich Know-how:
@@ -656,7 +654,7 @@ weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
 2 Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone
 
 und der Gemeinden, die Untersuchungsorgane der Eidgenössischen Zollverwaltung
-sowie den Dienst für Analyse und Prävention beiziehen.27
+sowie den Nachrichtendienst des Bundes beiziehen.27
 3 Sie
 
 können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten
@@ -685,9 +683,8 @@ Verwaltungsverfahrensgesetzes vom 20. Dezember 196828 massgebend.
 
 10
 
-Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
-Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Ziff. I 7 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
+seit 1. Jan. 2010 (AS 2009 6921).
 SR 172.021
 
 Kriegsmaterialgesetz
@@ -1007,6 +1004,7 @@ Art. 44
 Aufhebung bisherigen Rechts
 
 Das Bundesgesetz vom 30. Juni 197237 über das Kriegsmaterial wird aufgehoben.
+
 Art. 45
 
 Änderung bisherigen Rechts
@@ -1014,7 +1012,6 @@ Art. 45
 Das Sprengstoffgesetz vom 25. März 197738 wird wie folgt geändert:
 Art. 9 Abs. 1
 …
-
 36
 
 37
