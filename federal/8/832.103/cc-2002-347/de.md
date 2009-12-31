@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL)"
 short: "VEZL"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,36 +17,62 @@ der obligatorischen Krankenpflegeversicherung
 
 832.103
 
-vom 3. Juli 2002 (Stand am 1. Februar 2009)
+(VEZL)1
+vom 3. Juli 2002 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 55a Absätze 1 und 4 des Bundesgesetzes vom 18. März 19941
-über die Krankenversicherung (KVG),2
+gestützt auf Artikel 55a Absätze 1 und 4 des Bundesgesetzes vom 18. März 19942
+über die Krankenversicherung (KVG),3
 verordnet:
-Art. 1
+Art. 14
 
-Höchstzahl der Leistungserbringer
+Höchstzahl der Leistungserbringer nach den Artikeln 36
+und 37 KVG und der Ärztinnen und Ärzte in Einrichtungen
+nach Artikel 36a KVG
 
-Die Zahl der Leistungserbringer, die zu Lasten der obligatorischen Krankenpflegeversicherung tätig sind, wird in jedem Kanton für jede Kategorie von Leistungserbringern auf die in Anhang 1 festgelegte Höchstzahl beschränkt.
-Art. 1a3
+1 Die Zahl der Leistungserbringer nach den Artikeln 36 und 37 KVG, die zulasten
 
-Einrichtungen nach Artikel 36a KVG
+der obligatorischen Krankenpflegeversicherung tätig sind, und der Ärztinnen und
+Ärzte in Einrichtungen nach Artikel 36a KVG wird in jedem Kanton nach Kategorien auf die in Anhang 1 festgelegte Höchstzahl beschränkt.
+2 Von der Beschränkung sind Personen mit einem Weiterbildungstitel nach Arti-
 
-1 Die Kantone können die Zulassung von Einrichtungen nach Artikel 36a KVG, in
+kel 55a Absatz 1 Buchstaben a–d KVG ausgenommen.
+Art. 1a5
 
-denen Ärztinnen und Ärzte einer Kategorie nach Anhang 1 tätig sein sollen, von
-einem Bedürfnis abhängig machen.
-2 Ein Bedürfnis liegt vor, wenn die Ärztinnen und Ärzte, die in der Einrichtung tätig
+Ärztinnen und Ärzte im ambulanten Bereich von Spitälern
+nach Artikel 39 KVG
 
-sein sollen, die Voraussetzungen für eine Zulassung als Leistungserbringer aufgrund
-von Artikel 2 oder 3 erfüllen würden.
-3 Der Kanton legt in der Zulassung die Anzahl Ärztinnen und Ärzte, die in der
+1 Die Kantone können die Tätigkeit von Ärztinnen und Ärzten im ambulanten
+Bereich von Spitälern nach Artikel 39 KVG von einem Bedürfnis abhängig machen.
+2 Wird die Tätigkeit von Ärztinnen und Ärzten nach Absatz 1 von einem Bedürfnis
 
-Einrichtung tätig sein können, und deren Kategorie fest.
-4 Zugelassene Einrichtungen müssen dem Kanton melden, wenn bei ihnen weniger
+abhängig gemacht, so gilt Artikel 1 auch für sie.
+3 Die Kantone erhöhen die Höchstzahlen nach Anhang 1 angemessen, wenn sie von
 
-als die in der Zulassung festgelegte Anzahl Ärztinnen und Ärzte tätig sind.
+der Kompetenz nach Absatz 1 Gebrauch machen.
+
+AS 2002 2549
+1
+Abkürzung eingefügt gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+2
+SR 832.10
+3
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 453).
+4
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+5
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009 (AS 2009 453). Fassung gemäss Ziff. I
+der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5339).
+
+1
+
+832.103
 Art. 2
+
+Krankenversicherung
 
 Ausgestaltung der Regelung durch die Kantone
 
@@ -57,25 +83,9 @@ a.
 die in Artikel 1 festgelegte Höchstzahl für eine oder mehrere Kategorien von
 Leistungserbringern nicht gilt;
 
-AS 2002 2549
-1
-SR 832.10
-2
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 453).
-3
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 453).
-
-1
-
-832.103
 b.
 
-Krankenversicherung
-
-in einer oder mehreren Kategorien von Leistungserbringern keine neuen
-Zulassungen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung erteilt werden, solange die Versorgungsdichte nach Anhang 2 im
+in einer oder mehreren Kategorien von Leistungserbringern keine neuen Zulassungen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung erteilt werden, solange die Versorgungsdichte nach Anhang 2 im
 betreffenden Kantonsgebiet höher als in der Grossregion, zu welcher der
 Kanton nach Anhang 2 gehört, oder höher als in der Schweiz ist.
 
@@ -88,7 +98,7 @@ Ausnahmezulassungen
 
 In jeder Kategorie von Leistungserbringern, die einer Beschränkung unterworfen ist,
 können die Kantone zusätzlich zu den in Anhang 1 festgelegten Höchstzahlen Leistungserbringer zulassen, wenn in der Kategorie eine Unterversorgung besteht.
-Art. 3a4
+Art. 3a6
 
 Verfall der Zulassungen
 
@@ -102,22 +112,47 @@ gern.
 3 Kann im Einzelfall die Frist aus wichtigen Gründen, insbesondere wegen Krank-
 
 heit, Mutterschaft oder Weiterbildung, nicht eingehalten werden, können die Kantone die Frist auf Antrag verlängern.
-Art. 4
+Art. 47
 
 Meldepflicht
 
-Die Kantone melden:
+1 Die Kantone melden:
+
+6
+7
+
+2
+
 a.
 
-dem Bundesamt für Gesundheit5 die Regelungen, die sie nach Artikel 2
-erlassen haben;
+dem Bundesamt für Gesundheit die Regelungen, die sie nach Artikel 2 erlassen haben;
 
 b.
 
 der Branchenorganisation der Krankenversicherer santésuisse laufend alle
-Erteilungen und Ablehnungen von Zulassungen nach dieser Verordnung.
+Erteilungen und Ablehnungen von Zulassungen nach dieser Verordnung und
+die im ambulanten Bereich der Spitäler nach Artikel 39 KVG tätigen Ärztinnen und Ärzte.
 
-Art. 56
+Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
+(AS 2005 2353).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
+
+832.103
+
+2 Die Einrichtungen nach Artikel 36a KVG melden dem Kanton innert Monatsfrist
+
+jede Änderung der Zahl der bei ihnen tätigen Ärztinnen und Ärzte, der Anstellungsperiode und der Kategorien nach Anhang 1, in denen die Ärztinnen und Ärzte tätig
+sind.
+3 Die Spitäler nach Artikel 39 KVG melden dem Kanton innert Monatsfrist jede
+
+Änderung der Zahl der in ihrem ambulanten Bereich tätigen Ärztinnen und Ärzte,
+der Anstellungsperiode, der Kategorien nach Anhang 1, in denen die Ärztinnen und
+Ärzte tätig sind, sowie des Pensums, das sie für den ambulanten Bereich aufwenden.
+Art. 58
 
 Übergangsbestimmungen
 
@@ -126,64 +161,46 @@ Art. 56
 die vor dem 4. Juli 2002 ein Gesuch um eine Berufsausübungsbewilligung nach kantonalem Recht gestellt haben, fallen nicht unter die
 Einschränkung dieser Verordnung, wenn sie spätestens bis zum Ablauf der Frist
 nach Artikel 3a ab Inkrafttreten der Änderung vom 25. Mai 2005 zu Lasten der
-
-4
-5
-6
-
-2
-
-Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
-(AS 2005 2353).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
-(AS 2005 2353).
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
-
-832.103
-
 obligatorischen Krankenpflegeversicherung tätig geworden sind. Eine Verlängerung
 nach Artikel 3a Absatz 3 bleibt vorbehalten.
 2 Artikel 3a gilt auch für Leistungserbringer, welche vor dem Inkrafttreten der
 Änderung vom 25. Mai 2005 eine Zulassung erhalten haben. Die Frist beginnt mit
 Inkrafttreten der Änderung vom 25. Mai 2005 zu laufen.
-3 Einrichtungen nach Artikel 36a KVG bedürfen keiner Zulassung für die Tätigkeit
-der im Zeitpunkt des Inkrafttretens der Änderung vom 14. Januar 2009 bei ihnen
-tätigen Ärztinnen und Ärzte. Sie müssen dem Kanton innert 60 Tagen nach Inkrafttreten der Änderung vom 14. Januar 2009 die Namen dieser Ärztinnen und Ärzte
-und die Kategorie, in der diese tätig sind, melden. Jede Erhöhung der Anzahl der in
-der Einrichtung tätigen Ärztinnen und Ärzte bedarf einer Zulassung. Artikel 1a
-Absatz 4 ist sinngemäss anwendbar.7
+3 Vor dem 1. Januar 2010 bestehende Zulassungen bleiben bestehen. Die Tätigkeit
+
+von Ärztinnen und Ärzten, die bis zur allfälligen Einführung einer Regelung nach
+Artikel 1a im ambulanten Bereich eines Spitals nach Artikel 39 KVG tätig waren
+und dort weiterhin tätig bleiben, können die Kantone nicht von einem Bedürfnis
+abhängig machen.9
+4 Die Einrichtungen nach Artikel 36a KVG und die Spitäler nach Artikel 39 KVG
+melden dem Kanton innert 60 Tagen nach Inkrafttreten der Änderung vom 21.
+Oktober 2009 die zum Zeitpunkt des Inkrafttretens gültigen Angaben nach Artikel 4
+Absatz 2 beziehungsweise 3.10
 
 Art. 6
 
-Inkrafttreten und Geltungsdauer8
+Inkrafttreten und Geltungsdauer11
 
 1 Diese Verordnung tritt am 4. Juli 2002 in Kraft und gilt bis zum Inkrafttreten einer
 
 sie ersetzenden Regelung im Bereich der Zulassung von Leistungserbringern zur
 Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung, längstens aber
 bis zum 3. Juli 2005.
-2 Die Geltungsdauer wird bis spätestens 3. Juli 2008 verlängert.9
-3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
+2 Die Geltungsdauer wird bis spätestens 3. Juli 2008 verlängert.12
 
-gert.10
-
-7
 8
 9
 10
+11
 
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 453).
 Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
-Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009 (AS 2009 453). Fassung gemäss
+Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5339).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 4. Juli 2008
-(AS 2008 3165).
 
 3
 
@@ -191,7 +208,32 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 4. Juli 2008
 
 Krankenversicherung
 
-Anhang 111
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
+
+gert.13
+4 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
+
+gert.14
+
+12
+13
+14
+
+4
+
+Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
+(AS 2005 2353).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 4. Juli 2008
+(AS 2008 3165).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+
+832.103
+
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
+
+Anhang 115
 (Art. 1 und 3)
 
 Maximale Anzahl Leistungserbringer
@@ -201,8 +243,6 @@ in 1000
 Allergologie
 und klinische
 Immunologie
-
-Allgemeinmedizin
 
 Anästhesiologie
 
@@ -220,11 +260,6 @@ Waadt
 24
 1
 5
-
-629
-212
-127
-290
 
 136
 76
@@ -252,13 +287,6 @@ Solothurn
 1
 0
 
-839
-507
-98
-33
-75
-126
-
 75
 41
 22
@@ -281,11 +309,6 @@ Basel-Stadt
 0
 0
 
-446
-222
-133
-91
-
 33
 25
 4
@@ -296,8 +319,6 @@ Zürich
 1271.0
 
 1
-
-740
 
 66
 
@@ -327,15 +348,6 @@ Thurgau
 3
 0
 0
-
-548
-32
-6
-23
-111
-220
-45
-111
 
 19
 3
@@ -370,14 +382,6 @@ Zug
 0
 0
 
-344
-175
-14
-22
-63
-14
-56
-
 24
 18
 0
@@ -386,13 +390,31 @@ Zug
 0
 4
 
+15
+
+Fassung gemäss Ziff. II der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+
+5
+
+832.103
+
+Krankenversicherung
+
+Wohnbevölkerung
+in 1000
+
+Allergologie
+und klinische
+Immunologie
+
+Anästhesiologie
+
 Tessin
 
 316.5
 
 0
-
-123
 
 25
 
@@ -402,20 +424,7 @@ CH insgesamt
 
 40
 
-3669
-
 378
-
-11
-
-4
-
-Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
-
-832.103
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Angiologie
 
@@ -625,11 +634,12 @@ CH insgesamt
 
 340
 
-5
+6
 
 832.103
 
-Krankenversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Endokrinologie/
 Diabetologie
@@ -841,17 +851,14 @@ Tessin
 
 CH insgesamt
 
-6
+7
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
+Krankenversicherung
 
 Herz- und thorakale Infektiologie
 Gefässchirurgie
-
-Innere Medizin
 
 Intensivmedizin
 
@@ -869,11 +876,6 @@ Waadt
 6
 0
 1
-
-602
-301
-73
-228
 
 18
 13
@@ -901,13 +903,6 @@ Solothurn
 1
 0
 
-534
-341
-52
-17
-61
-63
-
 2
 2
 0
@@ -930,11 +925,6 @@ Basel-Stadt
 0
 0
 
-301
-103
-82
-116
-
 2
 2
 0
@@ -945,8 +935,6 @@ Zürich
 2
 
 3
-
-367
 
 4
 
@@ -976,15 +964,6 @@ Thurgau
 1
 0
 0
-
-225
-7
-5
-4
-61
-90
-16
-42
 
 2
 0
@@ -1019,14 +998,6 @@ Zug
 0
 1
 
-146
-78
-11
-5
-23
-6
-23
-
 0
 0
 0
@@ -1041,8 +1012,6 @@ Tessin
 
 1
 
-138
-
 1
 
 CH insgesamt
@@ -1051,23 +1020,17 @@ CH insgesamt
 
 19
 
-2313
-
 29
 
-7
+8
 
-832.103
-
-Krankenversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Kardiologie
 
 Kiefer- und
 Gesichtschirurgie
-
-Kinder- und
-Jugendmedizin
 
 Kinder- und
 Jugendpsychiatrie und
@@ -1087,11 +1050,6 @@ Waadt
 5
 1
 4
-
-249
-129
-26
-94
 
 100
 48
@@ -1119,13 +1077,6 @@ Solothurn
 1
 0
 
-156
-81
-17
-8
-26
-24
-
 60
 36
 6
@@ -1148,11 +1099,6 @@ Basel-Stadt
 1
 4
 
-108
-45
-33
-30
-
 58
 14
 18
@@ -1163,8 +1109,6 @@ Zürich
 73
 
 11
-
-153
 
 72
 
@@ -1195,15 +1139,6 @@ Thurgau
 1
 0
 
-79
-3
-0
-2
-13
-43
-6
-12
-
 36
 3
 0
@@ -1237,14 +1172,6 @@ Zug
 0
 0
 
-52
-19
-3
-1
-12
-4
-13
-
 15
 10
 0
@@ -1259,8 +1186,6 @@ Tessin
 
 3
 
-38
-
 2
 
 CH insgesamt
@@ -1269,22 +1194,22 @@ CH insgesamt
 
 46
 
-835
-
 343
-
-8
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
+9
+
+832.103
+
+Krankenversicherung
 
 Kinderchirurgie
 
-Klinische Pharma- Medizinische
-kologie und Toxiko- Genetik
-logie
+Klinische
+Medizinische
+Pharmakologie und Genetik
+Toxikologie
 
 Medizinische
 Onkologie
@@ -1489,11 +1414,12 @@ CH insgesamt
 
 117
 
-9
+10
 
 832.103
 
-Krankenversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Nephrologie
 
@@ -1703,12 +1629,11 @@ CH insgesamt
 
 16
 
-10
+11
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
+Krankenversicherung
 
 Ophthalmologie
 
@@ -1921,11 +1846,12 @@ CH insgesamt
 
 29
 
-11
+12
 
 832.103
 
-Krankenversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Pharmazeutische
 Medizin
@@ -2119,6 +2045,7 @@ Zug
 0
 0
 1
+2
 
 Tessin
 
@@ -2140,15 +2067,11 @@ CH insgesamt
 
 170
 
-12
+13
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
-
-praktischer Arzt/
-Ärztin
+Krankenversicherung
 
 Prävention und
 Gesundheitswesen
@@ -2162,11 +2085,6 @@ Westschweiz
 Genf
 Wallis
 Waadt
-
-392
-191
-48
-153
 
 8
 5
@@ -2189,13 +2107,6 @@ Freiburg
 Jura
 Neuenburg
 Solothurn
-
-204
-108
-29
-7
-32
-28
 
 4
 3
@@ -2223,11 +2134,6 @@ Aargau
 Basel-Landschaft
 Basel-Stadt
 
-104
-45
-27
-32
-
 0
 0
 0
@@ -2245,8 +2151,6 @@ Basel-Stadt
 
 Zürich
 
-226
-
 2
 
 487
@@ -2261,15 +2165,6 @@ Graubünden
 St. Gallen
 Schaffhausen
 Thurgau
-
-128
-3
-1
-4
-27
-62
-6
-25
 
 0
 0
@@ -2306,14 +2201,6 @@ Schwyz
 Uri
 Zug
 
-65
-31
-2
-5
-13
-4
-10
-
 0
 0
 0
@@ -2340,15 +2227,13 @@ Zug
 
 Tessin
 
-82
-
 2
 
 66
 
 10
 
-1201
+CH insgesamt
 
 16
 
@@ -2356,13 +2241,12 @@ Tessin
 
 226
 
-CH insgesamt
-
-13
+14
 
 832.103
 
-Krankenversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Radio-Onkologie/
 Strahlentherapie
@@ -2371,7 +2255,8 @@ Rechtsmedizin
 
 Rheumatologie
 
-Tropenmedizinund Reisemedizin
+Tropen- und
+Reisemedizin
 
 Westschweiz
 Genf
@@ -2573,20 +2458,19 @@ CH insgesamt
 
 25
 
-14
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
+15
 
 832.103
+
+Krankenversicherung
 
 Urologie
 
 Zahnärzte und
 Zahnärztinnen
 
-Chiropraktoren und Apotheker und
-Chiropraktorinnen Apothekerinnen
+Apotheker und
+Apothekerinnen
 
 Westschweiz
 Genf
@@ -2602,11 +2486,6 @@ Waadt
 293
 128
 355
-
-73
-31
-10
-32
 
 543
 172
@@ -2634,13 +2513,6 @@ Solothurn
 88
 113
 
-73
-45
-10
-1
-12
-5
-
 357
 184
 67
@@ -2663,11 +2535,6 @@ Basel-Stadt
 131
 147
 
-27
-12
-5
-10
-
 222
 112
 37
@@ -2678,8 +2545,6 @@ Zürich
 29
 
 765
-
-40
 
 226
 
@@ -2709,15 +2574,6 @@ Thurgau
 194
 38
 81
-
-26
-1
-0
-0
-7
-10
-4
-4
 
 133
 5
@@ -2752,14 +2608,6 @@ Zug
 11
 53
 
-23
-15
-1
-0
-3
-0
-4
-
 69
 36
 2
@@ -2774,236 +2622,16 @@ Tessin
 
 190
 
-7
-
 174
 
 157
 
 3920
 
-269
-
 1724
 
 CH insgesamt
 
-15
-
-832.103
-
-Krankenversicherung
-
-Laboratorien
-
-Physiotherapeuten
-und Physiotherapeutinnen
-
-Pflegefachfrau und
-Pflegefachmann
-
-Hebammen
-
-Westschweiz
-Genf
-Wallis
-Waadt
-
-61
-22
-7
-32
-
-1128
-452
-162
-514
-
-302
-136
-51
-115
-
-167
-62
-36
-69
-
-Mittelland
-Bern
-Freiburg
-Jura
-Neuenburg
-Solothurn
-
-45
-21
-7
-1
-12
-4
-
-1065
-669
-119
-29
-117
-131
-
-318
-122
-80
-18
-73
-25
-
-341
-238
-38
-7
-26
-32
-
-Nordwestschweiz
-Aargau
-Basel-Landschaft
-Basel-Stadt
-
-21
-6
-3
-12
-
-810
-295
-286
-229
-
-114
-62
-35
-17
-
-129
-68
-39
-22
-
-Zürich
-
-27
-
-787
-
-142
-
-170
-
-Ostschweiz
-Appenzell A. Rh.
-Appenzell I. Rh.
-Glarus
-Graubünden
-St. Gallen
-Schaffhausen
-Thurgau
-
-16
-0
-0
-0
-5
-7
-1
-3
-
-620
-26
-8
-26
-150
-219
-67
-124
-
-148
-7
-0
-2
-32
-44
-12
-51
-
-177
-8
-5
-4
-52
-73
-7
-28
-
-Zentralschweiz
-Luzern
-Nidwalden
-Obwalden
-Schwyz
-Uri
-Zug
-
-5
-2
-0
-0
-1
-0
-2
-
-383
-198
-25
-25
-57
-12
-66
-
-32
-20
-1
-1
-7
-1
-2
-
-94
-43
-3
-7
-16
-9
-16
-
-Tessin
-
-14
-
-277
-
-201
-
-42
-
-CH insgesamt
-
-189
-
-5070
-
-1257
-
-1120
-
 16
 
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
@@ -3011,325 +2639,13 @@ zu Lasten der obligatorischen Krankenpflegeversicherung
 
 832.103
 
-Ergotherapeuten
-und Ergotherapeutinnen
-
-Organisationen der
-Ergotherapie
-
-Logopäden und
-Logopädinnen
-
-Organisationen
-der Krankenpflege und Hilfe
-zu Hause
-(Spitex)
-
-Westschweiz
-Genf
-Wallis
-Waadt
-
-67
-13
-13
-41
-
-33
-9
-3
-21
-
-125
-48
-24
-53
-
-82
-8
-9
-65
-
-Mittelland
-Bern
-Freiburg
-Jura
-Neuenburg
-Solothurn
-
-86
-62
-10
-2
-7
-5
-
-25
-11
-3
-0
-5
-6
-
-126
-55
-17
-15
-35
-4
-
-250
-149
-23
-3
-24
-51
-
-Nordwestschweiz
-Aargau
-Basel-Landschaft
-Basel-Stadt
-
-65
-37
-13
-15
-
-12
-5
-4
-3
-
-52
-20
-10
-22
-
-159
-102
-32
-25
-
-Zürich
-
-106
-
-38
-
-46
-
-161
-
-Ostschweiz
-Appenzell A. Rh.
-Appenzell I. Rh.
-Glarus
-Graubünden
-St. Gallen
-Schaffhausen
-Thurgau
-
-78
-4
-1
-5
-10
-30
-9
-19
-
-22
-1
-0
-1
-8
-8
-0
-4
-
-59
-4
-1
-1
-15
-27
-3
-8
-
-226
-14
-2
-16
-29
-95
-25
-45
-
-Zentralschweiz
-Luzern
-Nidwalden
-Obwalden
-Schwyz
-Uri
-Zug
-
-22
-16
-0
-0
-5
-0
-1
-
-17
-3
-1
-2
-7
-2
-2
-
-42
-19
-1
-1
-7
-2
-12
-
-101
-55
-3
-7
-16
-3
-17
-
-Tessin
-
-36
-
-5
-
-17
-
-22
-
-CH insgesamt
-
-460
-
-152
-
-467
-
-1001
-
-17
-
-832.103
-
-Krankenversicherung
-
-Ernährungsberater
-und Ernährungsberatinnen
-
-Westschweiz
-Genf
-Wallis
-Waadt
-
-102
-35
-14
-53
-
-Mittelland
-Bern
-Freiburg
-Jura
-Neuenburg
-Solothurn
-
-90
-46
-12
-5
-18
-9
-
-Nordwestschweiz
-Aargau
-Basel-Landschaft
-Basel-Stadt
-
-42
-20
-9
-13
-
-Zürich
-
-58
-
-Ostschweiz
-Appenzell A. Rh.
-Appenzell I. Rh.
-Glarus
-Graubünden
-St. Gallen
-Schaffhausen
-Thurgau
-
-41
-2
-0
-1
-7
-19
-6
-6
-
-Zentralschweiz
-Luzern
-Nidwalden
-Obwalden
-Schwyz
-Uri
-Zug
-
-23
-11
-0
-2
-3
-0
-7
-
-Tessin
-
-17
-
-CH insgesamt
-
-373
-
-18
-
-832.103
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
-
-Anhang 212
+Anhang 216
 (Art. 2)
 
 Versorgungsdichte pro 100 000 Einwohner und Einwohnerinnen
 Allergologie
 und klinische
 Immunologie
-
-Allgemeinmedizin
 
 Anästhesiologie
 
@@ -3344,11 +2660,6 @@ Waadt
 5.6
 0.4
 0.8
-
-46.2
-49.5
-44.8
-44.7
 
 10.0
 17.8
@@ -3374,13 +2685,6 @@ Solothurn
 0.6
 0.0
 
-49.7
-52.9
-39.4
-48.6
-44.6
-51.3
-
 4.4
 4.3
 8.9
@@ -3405,11 +2709,6 @@ Basel-Stadt
 0.0
 0.0
 
-44.0
-39.7
-50.6
-47.7
-
 3.3
 4.5
 1.5
@@ -3423,8 +2722,6 @@ Basel-Stadt
 Zürich
 
 0.1
-
-58.2
 
 5.2
 
@@ -3447,15 +2744,6 @@ Thurgau
 0.7
 0.0
 0.0
-
-51.7
-60.7
-40.9
-60.1
-58.1
-48.0
-60.7
-48.0
 
 1.8
 5.7
@@ -3491,14 +2779,6 @@ Zug
 0.0
 0.0
 
-49.4
-49.6
-36.5
-66.6
-47.1
-40.3
-54.3
-
 3.4
 5.1
 0.0
@@ -3515,11 +2795,28 @@ Zug
 0.0
 0.0
 
+16
+
+Fassung gemäss Ziff. II der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5339).
+
+17
+
+832.103
+
+Krankenversicherung
+
+Allergologie
+und klinische
+Immunologie
+
+Anästhesiologie
+
+Angiologie
+
 Tessin
 
 0.0
-
-38.9
 
 7.9
 
@@ -3529,21 +2826,9 @@ CH insgesamt
 
 0.5
 
-49.5
-
 5.1
 
 0.6
-
-12
-
-Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
-
-19
-
-832.103
-
-Krankenversicherung
 
 Arbeitsmedizin
 
@@ -3755,7 +3040,7 @@ CH insgesamt
 
 1.4
 
-20
+18
 
 832.103
 
@@ -3973,15 +3258,13 @@ CH insgesamt
 
 0.3
 
-21
+19
 
 832.103
 
 Krankenversicherung
 
 Infektiologie
-
-Innere Medizin
 
 Intensivmedizin
 
@@ -3996,11 +3279,6 @@ Waadt
 1.4
 0.0
 0.2
-
-44.3
-70.3
-25.7
-35.2
 
 1.3
 3.0
@@ -4026,13 +3304,6 @@ Solothurn
 0.6
 0.0
 
-31.6
-35.6
-20.9
-25.0
-36.3
-25.6
-
 0.1
 0.2
 0.0
@@ -4057,11 +3328,6 @@ Basel-Stadt
 0.0
 0.0
 
-29.7
-18.4
-31.2
-60.8
-
 0.2
 0.4
 0.0
@@ -4075,8 +3341,6 @@ Basel-Stadt
 Zürich
 
 0.2
-
-28.9
 
 0.3
 
@@ -4099,15 +3363,6 @@ Thurgau
 0.2
 0.0
 0.0
-
-21.2
-13.3
-34.1
-10.4
-31.9
-19.7
-21.6
-18.1
 
 0.2
 0.0
@@ -4143,14 +3398,6 @@ Zug
 0.0
 1.0
 
-21.0
-22.1
-28.7
-15.1
-17.2
-17.3
-22.3
-
 0.0
 0.0
 0.0
@@ -4171,8 +3418,6 @@ Tessin
 
 0.3
 
-43.6
-
 0.3
 
 4.7
@@ -4181,24 +3426,17 @@ CH insgesamt
 
 0.3
 
-31.2
-
 0.4
 
 4.9
 
-22
-
-832.103
+20
 
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Kiefer- und
 Gesichtschirurgie
-
-Kinder- und
-Jugendmedizin
 
 Kinder- und
 Kinderchirurgie
@@ -4214,11 +3452,6 @@ Waadt
 1.2
 0.4
 0.6
-
-18.3
-30.1
-9.2
-14.5
 
 7.4
 11.2
@@ -4244,13 +3477,6 @@ Solothurn
 0.6
 0.0
 
-9.2
-8.4
-6.8
-11.8
-15.5
-9.8
-
 3.6
 3.8
 2.4
@@ -4275,11 +3501,6 @@ Basel-Stadt
 0.4
 2.1
 
-10.7
-8.1
-12.6
-15.7
-
 5.7
 2.5
 6.8
@@ -4293,8 +3514,6 @@ Basel-Stadt
 Zürich
 
 0.9
-
-12.0
 
 5.7
 
@@ -4317,15 +3536,6 @@ Thurgau
 1.1
 1.3
 0.0
-
-7.5
-5.7
-0.0
-5.2
-6.8
-9.4
-8.1
-5.2
 
 3.4
 5.7
@@ -4361,14 +3571,6 @@ Zug
 0.0
 0.0
 
-7.5
-5.4
-7.8
-3.0
-9.0
-11.5
-12.6
-
 2.2
 2.8
 0.0
@@ -4389,8 +3591,6 @@ Tessin
 
 0.9
 
-12.0
-
 0.6
 
 0.3
@@ -4399,13 +3599,13 @@ CH insgesamt
 
 0.6
 
-11.3
-
 4.6
 
 0.3
 
-23
+832.103
+
+21
 
 832.103
 
@@ -4623,7 +3823,7 @@ CH insgesamt
 
 0.6
 
-24
+22
 
 832.103
 
@@ -4838,7 +4038,7 @@ CH insgesamt
 
 8.9
 
-25
+23
 
 832.103
 
@@ -4898,7 +4098,7 @@ Solothurn
 5.4
 4.4
 5.9
-.8
+4.8
 3.3
 
 0.6
@@ -5055,9 +4255,7 @@ CH insgesamt
 
 0.1
 
-26
-
-832.103
+24
 
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
@@ -5072,9 +4270,6 @@ und Ästhetische
 Chirurgie
 
 Pneumologie
-
-praktischer
-Arzt/Ärztin
 
 Westschweiz
 Genf
@@ -5095,11 +4290,6 @@ Waadt
 4.4
 4.2
 3.4
-
-28.8
-44.6
-16.9
-23.6
 
 Mittelland
 Bern
@@ -5129,13 +4319,6 @@ Solothurn
 2.4
 1.2
 
-12.1
-11.3
-11.7
-10.3
-19.0
-11.4
-
 Nordwestschweiz
 Aargau
 Basel-Landschaft
@@ -5156,11 +4339,6 @@ Basel-Stadt
 2.7
 2.6
 
-10.3
-8.1
-10.3
-16.8
-
 Zürich
 
 0.8
@@ -5168,8 +4346,6 @@ Zürich
 1.5
 
 2.0
-
-17.8
 
 Ostschweiz
 Appenzell A. Rh.
@@ -5207,15 +4383,6 @@ Thurgau
 1.3
 0.4
 
-12.1
-5.7
-6.8
-10.4
-14.1
-13.5
-8.1
-10.8
-
 Zentralschweiz
 Luzern
 Nidwalden
@@ -5248,14 +4415,6 @@ Zug
 2.9
 1.9
 
-9.3
-8.8
-5.2
-15.1
-9.7
-11.5
-9.7
-
 Tessin
 
 3.5
@@ -5263,8 +4422,6 @@ Tessin
 1.6
 
 2.8
-
-25.9
 
 CH insgesamt
 
@@ -5274,9 +4431,9 @@ CH insgesamt
 
 2.3
 
-16.2
+832.103
 
-27
+25
 
 832.103
 
@@ -5493,7 +4650,7 @@ CH insgesamt
 
 0.1
 
-28
+26
 
 832.103
 
@@ -5504,8 +4661,10 @@ Rechtsmedizin
 
 Rheumatologie
 
-Tropenmedizin- und Urologie
+Tropen- und
 Reisemedizin
+
+Urologie
 
 Westschweiz
 Genf
@@ -5707,7 +4866,7 @@ CH insgesamt
 
 2.1
 
-29
+27
 
 832.103
 
@@ -5716,10 +4875,8 @@ Krankenversicherung
 Zahnärzte und
 Zahnärztinnen
 
-Chiropraktoren und Apotheker und
-Chiropraktorinnen Apothekerinnen
-
-Laboratorien
+Apotheker und
+Apothekerinnen
 
 Westschweiz
 Genf
@@ -5731,20 +4888,10 @@ Waadt
 45.1
 54.7
 
-5.4
-7.2
-3.5
-4.9
-
 39.9
 40.2
 39.8
 39.8
-
-4.5
-5.1
-2.5
-4.9
 
 Mittelland
 Bern
@@ -5760,26 +4907,12 @@ Solothurn
 52.3
 46.0
 
-4.3
-4.7
-4.0
-1.5
-7.1
-2.0
-
 21.1
 19.2
 27.0
 29.4
 33.9
 11.8
-
-2.7
-2.2
-2.8
-1.5
-7.1
-1.6
 
 Nordwestschweiz
 Aargau
@@ -5791,30 +4924,16 @@ Basel-Stadt
 49.8
 77.1
 
-2.7
-2.1
-1.9
-5.2
-
 21.9
 20.0
 14.1
 38.3
 
-2.1
-1.1
-1.1
-6.3
-
 Zürich
 
 60.2
 
-3.1
-
 17.8
-
-2.1
 
 Ostschweiz
 Appenzell A. Rh.
@@ -5834,15 +4953,6 @@ Thurgau
 51.2
 35.0
 
-2.5
-1.9
-0.0
-0.0
-3.7
-2.2
-5.4
-1.7
-
 12.5
 9.5
 6.8
@@ -5851,15 +4961,6 @@ Thurgau
 10.7
 18.9
 10.4
-
-1.5
-0.0
-0.0
-0.0
-2.6
-1.5
-1.3
-1.3
 
 Zentralschweiz
 Luzern
@@ -5877,14 +4978,6 @@ Zug
 31.7
 51.4
 
-3.3
-4.3
-2.6
-0.0
-2.2
-0.0
-3.9
-
 9.9
 10.2
 5.2
@@ -5893,470 +4986,16 @@ Zug
 8.6
 13.6
 
-0.7
-0.6
-0.0
-0.0
-0.7
-0.0
-1.9
-
 Tessin
 
 60.0
 
-2.2
-
 55.0
-
-4.4
 
 CH insgesamt
 
 52.9
 
-3.6
-
 23.3
 
-2.6
-
-30
-
-832.103
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenpflegeversicherung
-
-Physiotherapeuten
-und Physiotherapeutinnen
-
-Pflegefachfrau und
-Pflegefachmann
-
-Hebammen
-
-Ergotherapeuten
-und Ergotherapeutinnen
-
-Westschweiz
-Genf
-Wallis
-Waadt
-
-82.9
-105.6
-57.1
-79.3
-
-22.2
-31.8
-18.0
-17.7
-
-12.3
-14.5
-12.7
-10.6
-
-4.9
-3.0
-4.6
-6.3
-
-Mittelland
-Bern
-Freiburg
-Jura
-Neuenburg
-Solothurn
-
-63.1
-69.8
-47.9
-42.7
-69.6
-53.3
-
-18.8
-12.7
-32.2
-26.5
-43.4
-10.2
-
-20.2
-24.8
-15.3
-10.3
-15.5
-13.0
-
-5.1
-6.5
-4.0
-2.9
-4.2
-2.0
-
-Nordwestschweiz
-Aargau
-Basel-Landschaft
-Basel-Stadt
-
-80.0
-52.8
-108.8
-120.1
-
-11.3
-11.1
-13.3
-8.9
-
-12.7
-12.2
-14.8
-11.5
-
-6.4
-6.6
-4.9
-7.9
-
-Zürich
-
-61.9
-
-11.2
-
-13.4
-
-8.3
-
-Ostschweiz
-Appenzell A. Rh.
-Appenzell I. Rh.
-Glarus
-Graubünden
-St. Gallen
-Schaffhausen
-Thurgau
-
-58.5
-49.3
-54.5
-67.9
-78.5
-47.8
-90.3
-53.6
-
-14.0
-13.3
-0.0
-5.2
-16.7
-9.6
-16.2
-22.0
-
-16.7
-15.2
-34.1
-10.4
-27.2
-15.9
-9.4
-12.1
-
-7.4
-7.6
-6.8
-13.1
-5.2
-6.6
-12.1
-8.2
-
-Zentralschweiz
-Luzern
-Nidwalden
-Obwalden
-Schwyz
-Uri
-Zug
-
-55.1
-56.1
-65.1
-75.7
-42.6
-34.5
-64.0
-
-4.6
-5.7
-2.6
-3.0
-5.2
-2.9
-1.9
-
-13.5
-12.2
-7.8
-21.2
-12.0
-25.9
-15.5
-
-3.2
-4.5
-0.0
-0.0
-3.7
-0.0
-1.0
-
-Tessin
-
-87.5
-
-63.5
-
-13.3
-
-11.4
-
-CH insgesamt
-
-68.5
-
-17.0
-
-15.1
-
-6.2
-
-31
-
-832.103
-
-Krankenversicherung
-
-Organisationen der
-Ergotherapie
-
-Logopäden und
-Logopädinnen
-
-Organisationen der
-Krankenpflege und
-Hilfe zu Hause
-(Spitex)
-
-Ernährungsberater und
-Ernährungsberatinnen
-
-Westschweiz
-Genf
-Wallis
-Waadt
-
-2.4
-2.1
-1.1
-3.2
-
-9.2
-11.2
-8.5
-8.2
-
-6.0
-1.9
-3.2
-10.0
-
-7.5
-8.2
-4.9
-8.2
-
-Mittelland
-Bern
-Freiburg
-Jura
-Neuenburg
-Solothurn
-
-1.5
-1.1
-1.2
-0.0
-3.0
-2.4
-
-7.5
-5.7
-6.8
-22.1
-20.8
-1.6
-
-14.8
-15.5
-9.3
-4.4
-14.3
-20.8
-
-5.3
-4.8
-4.8
-7.4
-10.7
-3.7
-
-Nordwestschweiz
-Aargau
-Basel-Landschaft
-Basel-Stadt
-
-1.2
-0.9
-1.5
-1.6
-
-5.1
-3.6
-3.8
-11.5
-
-15.7
-18.3
-12.2
-13.1
-
-4.1
-3.6
-3.4
-6.8
-
-Zürich
-
-3.0
-
-3.6
-
-12.7
-
-4.6
-
-Ostschweiz
-Appenzell A. Rh.
-Appenzell I. Rh.
-Glarus
-Graubünden
-St. Gallen
-Schaffhausen
-Thurgau
-
-2.1
-1.9
-0.0
-2.6
-4.2
-1.7
-0.0
-1.7
-
-5.6
-7.6
-6.8
-2.6
-7.8
-5.9
-4.0
-3.5
-
-21.3
-26.6
-13.6
-41.8
-15.2
-20.7
-33.7
-19.4
-
-3.9
-3.8
-0.0
-2.6
-3.7
-4.1
-8.1
-2.6
-
-Zentralschweiz
-Luzern
-Nidwalden
-Obwalden
-Schwyz
-Uri
-Zug
-
-2.4
-0.9
-2.6
-6.1
-5.2
-5.8
-1.9
-
-6.0
-5.4
-2.6
-3.0
-5.2
-5.8
-11.6
-
-14.5
-15.6
-7.8
-21.2
-12.0
-8.6
-16.5
-
-3.3
-3.1
-0.0
-6.1
-2.2
-0.0
-6.8
-
-Tessin
-
-1.6
-
-5.4
-
-7.0
-
-5.4
-
-CH insgesamt
-
-2.1
-
-6.3
-
-13.5
-
-5.0
-
-32
+28
