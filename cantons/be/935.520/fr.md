@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99554/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -190,18 +190,13 @@ livres en tout temps.
 1.2 Tombolas et lotos
 1.2.1 Dispositions communes
 Art. 15
-Procédure
-1 La demande d’autorisation d’exploiter une tombola ou un loto, rédigée sur le formulaire officiel, est
+Principe [Teneur du 14. 10. 2009]
+1 Les tombolas et les lotos peuvent être exploités sans autorisation. [Teneur du 14. 10. 2009]
+2 Les revenus des tombolas et des lotos ne peuvent être affectés qu’à des buts d’utilité publique ou de
 
-adressée à l’autorité communale compétente [Teneur du 17. 10. 2007] du lieu de l’opération en temps utile,
-mais au minimum deux mois avant la manifestation.
-2 L’autorité communale compétente [Teneur du 17. 10. 2007] transmet la demande, accompagnée de son
-
-corapport, à la préfecture qui décide.
-3 L’autorisation est notifiée par l’autorité qui la délivre. Cette dernière fixe simultanément le montant de
-
-l’émolument qui lui est dû et encaisse la redevance due au canton et à la commune.
-4 L’autorisation peut être assortie de conditions et de charges.
+bienfaisance. [Teneur du 14. 10. 2009]
+3 ... [Abrogé le 14. 10. 2009]
+4 ... [Abrogé le 14. 10. 2009]
 
 Art. 16
 Vente des billets et des cartes
@@ -209,11 +204,11 @@ Les billets de tombola et les cartes de loto ne peuvent être mis en vente que p
 vente avant cette date est interdite.
 Art. 17
 Lots
-
 1 Les lots sont délivrés pendant la manifestation.
 2 Il est interdit de délivrer des lots sous forme d’espèces, de métaux précieux (sauf les vrenelis d’or et les
 
 lingots d’or ou d’argent), de bons à toucher en espèces ou d’animaux vivants.
+
 3 La valeur des lots est calculée en fonction de leur valeur marchande.
 4 La remise de lots en nature sous forme de bons ne peut pas être assortie de conditions ni de charges.
 
@@ -223,84 +218,23 @@ Art. 18
 Manifestations assimilables
 Les jeux assimilés à la roue de la fortune sont considérés comme des tombolas.
 Art. 19
-Demande
-1 La demande d’autorisation d’exploiter une tombola renferme notamment les indications suivantes:
-
-a
-
-les indications requises sur l’organisateur ou l’organisatrice de la tombola (nom, siège, but, etc.);
-
-b
-
-le but auquel seront affectés les bénéfices de la tombola;
-
-c
-
-la valeur totale des billets émis (valeur d’émission), le nombre et le prix des billets, la valeur totale
-des lots et le nombre de billets gagnants;
-
-d
-
-le lieu, la date et la dénomination de la manifestation durant laquelle la tombola doit être
-exploitée;
-
-e
-
-les modalités du tirage;
-
-f
-
-le lieu et la date de la remise des lots;
-
-g
-
-l’identité des personnes responsables de l’exploitation correcte de la tombola.
-
-2 L’autorité saisie de la demande peut exiger la production d’autres pièces.
-3 La Direction de la police et des affaires militaires peut simplifier la procédure pour les tombolas dont la
-
-valeur d’émission n’excède pas 10 000 francs et renoncer de manière générale à exiger certaines
-indications ou pièces.
+... [Abrogé le 14. 10. 2009]
 Art. 20
 Vente
 La vente de billets de tombola ne peut pas être liée à la vente de cartes d’entrée, de produits ou de
 prestations de services.
-Art. 21
-Participation d’employés communaux
-L’autorité qui délivre l’autorisation peut exiger la participation d’un employé ou d’une employée de
-l’administration communale à la remise des lots.
+Art. 21 à 23
+... [Abrogés le 14. 10. 2009]
 1.2.3 Lotos
-Art. 22
-Saturation
-Dans les communes où il y a risque de saturation, l’autorité délivrant les autorisations peut, sur
-proposition de l’autorité communale compétente [Teneur du 17. 10. 2007] , ordonner que les autorisations
-d’exploiter un loto seront accordées à tour de rôle.
-Art. 23
-Demande
-La demande d’autorisation d’exploiter un loto contient notamment les indications suivantes:
-
-a
-
-les indications requises sur l’organisateur ou l’organisatrice du loto (nom, siège, but, organes
-directeurs et composition de ceux-ci),
-
-b
-
-le but auquel seront affectés les bénéfices du loto,
-
-c
-
-le lieu et la date du loto.
-
 Art. 24
 Cartes de loto
 La participation à des lotos se fait au moyen de cartes de loto.
 1.3 Redevances
 Art. 25
-Redevances dues pour les loteries au sens de la législation fédérale et pour les tombolas
-1 Les organisateurs et les organisatrices de loteries au sens de la législation fédérale et de tombolas
+Redevances dues pour les loteries au sens de la législation fédérale [Teneur du 14. 10. 2009]
+1 Les organisateurs et les organisatrices de loteries [Teneur du 14. 10. 2009] au sens de la législation
 
-versent la redevance suivante:
+fédérale versent la redevance suivante:
 Valeur d’émission
 
 Redevance
@@ -388,20 +322,17 @@ L'Interkantonale Landeslotterie verse une redevance annuelle représentant 2,5 p
 d’émission ou du chiffre d’affaires réalisé dans le canton de Berne. Si la part versée sous forme de gains
 dépasse 50 pour cent, la redevance se monte à cinq pour cent du bénéfice brut des jeux.
 Art. 27
-
-Redevances dues pour les lotos
-Les organisateurs et les organisatrices de lotos versent une redevance de base de 50 francs par jour de
-loto et une redevance de 80 centimes par place assise. Les montants sont arrondis à la baisse par
-tranches de cinq francs.
+... [Abrogé le 14. 10. 2009]
 Art. 28
 Perception des redevances
 1 L'Interkantonale Landeslotterie et la Société du Sport-Toto versent la redevance annuellement à la
 
 Direction de la police et des affaires militaires, une fois que les comptes annuels ont été approuvés par les
 organes des deux sociétés.
-2 Les organisateurs et les organisatrices de loteries au sens de la législation fédérale, de tombolas et de
+2 Les organisateurs et les organisatrices de loteries au sens de la législation fédérale [Teneur du 14. 10.
 
-lotos versent la redevance à l’autorité délivrant les autorisations, 30 jours au plus tard après la clôture de
+2009] versent la redevance à l’autorité délivrant les autorisations, 30 jours au plus tard après la clôture de
+
 la vente des billets ou après la manifestation.
 3 Les organisateurs et les organisatrices de loteries extracantonales versent la redevance à la Direction
 
@@ -435,6 +366,7 @@ canton de Berne par la Banque cantonale bernoise.
 
 l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations (OFP) [RSB 621.1]
 s'appliquent par analogie.
+
 3 Les opérations commerciales sont notées de façon appropriée. Un poste compte courant est ouvert
 
 dans le Compte d’Etat pour le Fonds de loterie et pour le Fonds pour les actions culturelles.
@@ -451,7 +383,6 @@ compétences constitutionnelles par le Grand Conseil.
 
 la subvention à prélever sur les recettes de loterie ou la dépense totale dépassent la compétence de la
 Direction, une seule et même affaire est soumise au Conseil-exécutif.
-
 4 Les compétences du Conseil du Jura bernois en vertu des articles 15 et 19 de la loi du 13 septembre
 
 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne
@@ -483,19 +414,20 @@ réservé.
 Art. 35
 Affectation du Fonds de loterie
 1 Les moyens du Fonds de loterie sont affectés en priorité à des projets créant une valeur durable.
-2 Les manifestations ne peuvent être soutenues qu’à titre exceptionnel et seulement si elles revêtent une
+2 Les manifestations ne peuvent être soutenues qu'à titre exceptionnel et seulement si elles revêtent une
 
 importance suprarégionale ou cantonale et si elles sont ouvertes à un large public.
-3 Des subventions d’aide initiale sont possibles si la poursuite du projet est assurée.
+3 Des subventions d'aide initiale sont possibles si la poursuite du projet est assurée.
 4 Le taux de subventionnement est en règle générale limité à 40 pour cent des frais déterminants. Il est
 
-possible de dépasser cette limit pour des projets d’importance cantonale.
+possible de dépasser cette limite pour des projets d'importance cantonale.
 5 La promesse de subvention expire cinq ans après la date à laquelle elle a été émise. Sur demande,
 
-l’administration du Fonds de loterie peut prolonger ce délai.
+l'administration du Fonds de loterie peut prolonger ce délai.
 6 Les subventions peuvent être assorties de conditions et de charges.
 
 Art. 36
+
 Subventions pour des bâtiments et des installations
 1 Les subventions pour des bâtiments et des installations sont en règle générale promises sur
 
@@ -510,7 +442,6 @@ suffisante est retenue jusqu’à la présentation du décompte final.
 Art. 37
 Versement des subventions
 1 Les subventions sont versées dès que les conditions requises sont remplies.
-
 2 Pour les subventions prélevées sur le Fonds de loterie en faveur de la sauvegarde du patrimoine et des
 
 sociétés de musique, les crédits alloués sur demande par l’autorité compétente en matière d'autorisation
@@ -562,6 +493,7 @@ l'accès du public est garanti.
 
 mesure où la nécessité de les financer est attestée.
 3. Dispositions transitoires et dispositions finales
+
 Art. 41
 Demandes pendantes
 Les demandes pendantes à la date d’entrée en vigueur de la présente ordonnance sont traitées selon les
@@ -572,7 +504,6 @@ L’ordonnance du 26 janvier 1994 sur les loteries (OL; RSB 935.520) est abrogé
 Art. 43
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2005.
-
 Berne, le 20 octobre 2004
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
@@ -590,3 +521,6 @@ ROB 06–9; en vigueur dès le 1. 1. 2007
 ROB 06–54; en vigueur dès le 1. 1. 2007
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
