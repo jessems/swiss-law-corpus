@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/21866/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -528,7 +528,7 @@ les établissements d’enseignement ;
 les musées, les théâtres et les cinémas ;
 les installations de sport ;
 les établissements publics au sens de la loi sur les établissements
-publics et la danse, indépendamment de la catégorie de patente ; 1)
+publics et la danse, indépendamment de la catégorie de patente ;
 i) les bâtiments et les véhicules de transport public ;
 j) les magasins de vente et les centres commerciaux.
 2 La direction de l’exploitation peut autoriser à fumer dans des locaux
@@ -539,8 +539,6 @@ désignés comme tels et dotés d’une ventilation efficace (locaux fumeurs).
 fumeurs et à la ventilation. En outre, il peut édicter des dispositions
 dérogatoires pour les établissements destinés à la détention ainsi que pour
 les établissements de séjour permanent ou prolongé.
-1) Entrée en vigueur : 1er janvier 2010.
-
 Art. 36
 
 Hygiène, médecine et sécurité au travail et prévention des
