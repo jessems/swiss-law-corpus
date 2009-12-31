@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/659"
 title: "Ordinanza del 24 settembre 2004 sull'obbligo di prestare servizio militare degli Svizzeri all'estero e delle persone con doppia cittadinanza (OMSEDC)"
 short: "OMSEDC"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20050101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’obbligo di prestare servizio militare degli Svizzeri
 all’estero e delle persone con doppia cittadinanza
 (OMSEDC)
-del 24 settembre 2004 (Stato 19 ottobre 2004)
+del 24 settembre 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 5 e 5 capoverso 3 della legge militare
@@ -26,20 +26,15 @@ Art. 1
 Definizioni
 
 Ai sensi della presente ordinanza, i cittadini svizzeri sono considerati:
-a.
-
-Svizzeri all’estero, se hanno eletto domicilio all’estero prima del compimento
-del 18° anno d’età o se soggiornano all’estero con un congedo per l’estero
-valido conformemente agli articoli 44–57 dell’ordinanza del 7 dicembre
-19982 sui controlli militari (OCoM);
-
+a.2 Svizzeri all’estero, se hanno eletto domicilio all’estero prima del compimento
+del 18° anno d’età o se soggiornano all’estero con un’autorizzazione di congedo per l’estero valida conformemente agli articoli 16–21 dell’ordinanza del
+10 dicembre 20043 sui controlli militari (OCoM);
 b.
-
-persone con doppia cittadinanza, se hanno il loro domicilio in Svizzera e
-possiedono la cittadinanza di almeno un altro Stato.
 
 Art. 2
 
+persone con doppia cittadinanza, se hanno il loro domicilio in Svizzera e
+possiedono la cittadinanza di almeno un altro Stato.
 Obbligo di leva
 
 Le persone con doppia cittadinanza sono soggette all’obbligo di leva se non adempiono le condizioni previste dall’articolo 5 capoverso 1 LM o da un accordo con un
@@ -57,7 +52,24 @@ reclutamento presso lo Stato maggiore di condotta dell’esercito.
 a.
 
 non vi si oppone alcun motivo valido conformemente all’articolo 7 capoverso
-3 dell’ordinanza del 10 aprile 20023 sul reclutamento (OREC);
+3 dell’ordinanza del 10 aprile 20024 sul reclutamento (OREC);
+
+RU 2004 4357
+1
+RS 510.10
+2
+Nuovo testo giusta il n. 3 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+3
+RS 511.22
+4
+RS 511.11
+
+1
+
+511.13
+
+Obbligo militare
 
 b.
 
@@ -67,20 +79,6 @@ prestare servizio militare; e
 c.
 
 non hanno già prestato servizio militare per alcun altro Stato.
-
-RU 2004 4357
-1
-RS 510.10
-2
-RS 511.22
-3
-RS 511.11
-
-1
-
-511.13
-
-Obbligo militare
 
 Art. 4
 
@@ -93,7 +91,7 @@ condotta dell’esercito.
 2 Il totale obbligatorio di giorni di servizio d’istruzione delle persone abili al servizio
 
 militare reclutate conformemente alla presente ordinanza si fonda sull’ordinanza del
-19 novembre 20034 concernente l’obbligo di prestare servizio militare (OOPSM).
+19 novembre 20035 concernente l’obbligo di prestare servizio militare (OOPSM).
 Art. 5
 
 Obbligo di entrare in servizio e impiego nel servizio attivo
@@ -124,44 +122,46 @@ Art. 6
 Diritto previgente: abrogazione
 
 Sono abrogati:
-a.
 
-il decreto del Consiglio federale del 17 novembre 19715 concernente il servizio militare degli Svizzeri dell’estero e delle persone aventi la doppia cittadinanza;
-
-b.
-
-l’ordinanza del 9 giugno 19876 concernente l’entrata in servizio degli Svizzeri
-all’estero in caso di mobilitazione di guerra.
-
-Art. 7
-
-Modifica del diritto vigente
-
-L’ordinanza del 10 aprile 20027 sul reclutamento è modificata come segue:
-Art. 1 cpv. 2
-...
-
-4
 5
 6
 7
 
 2
 
+a.
+
+il decreto del Consiglio federale del 17 novembre 19716 concernente il servizio militare degli Svizzeri dell’estero e delle persone aventi la doppia cittadinanza;
+
+b.
+
+l’ordinanza del 9 giugno 19877 concernente l’entrata in servizio degli Svizzeri
+all’estero in caso di mobilitazione di guerra.
+
 RS 512.21
 [RU 1971 1645]
 [RU 1987 825]
-RS 511.11. La modificazione qui appresso é stata inserita nell’O menzionata.
 
 Svizzeri all'estero e persone con doppia cittadinanza
 
-Art. 8
+Art. 7
 
 511.13
 
+Modifica del diritto vigente
+
+L’ordinanza del 10 aprile 20028 sul reclutamento è modificata come segue:
+Art. 1 cpv. 2
+...
+Art. 8
+
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1o gennaio 2005.
+La presente ordinanza entra in vigore il 1° gennaio 2005.
+
+8
+
+RS 511.11. La modifica qui appresso é inserita nell’O menzionata.
 
 3
 
