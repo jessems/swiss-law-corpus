@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-06-07"
-source: "https://www.lexfind.ch/tolv/18571/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Ein einzelner Ferientag entspricht der vereinbarten durchschnittlichen tägliche
 9. 5. 2009).
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 162.410
 
@@ -133,7 +133,7 @@ der Anspruch auf den Erwerbsersatz beschränkt.
 2008).
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 162.410
 
@@ -149,6 +149,16 @@ Abs. 1 und 2 gewährt. Abs. 3 findet sinngemäss Anwendung.
 Bezahlter Urlaub bei Dienstjubiläum
 § 15a.3) Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren
 mit jedem Dienstaltersgeschenk Anspruch auf einen Tag bezahlten Urlaub.
+Bezahlter Urlaub für ausserschulische Jugendarbeit
+§ 15b.4) Auszubildende erhalten bis zum vollendeten 30. Altersjahr
+bezahlten Urlaub von bis zu fünf Arbeitstagen pro Kalenderjahr für
+unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen der ausserschulischen Jugendarbeit in einer kulturellen, sportlichen oder sozialen Organisation.
+2
+Diese Regelung gilt für Auszubildende, die sich in einer Berufslehre,
+einer Vor- und Anlehre sowie einem Praktikum von mindestens einem
+Jahr Dauer befinden.
+3
+Die Lohnzahlung erfolgt unter Verrechnung allfälliger Lohnersatzzahlungen Dritter.
 Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
 § 16. Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes
 gilt die:
@@ -166,22 +176,24 @@ Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 li
 20 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
 3
 Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 lit. b bis e können im erforderlichen Ausmass jedoch maximal 15 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
-Bezahlter Urlaub für die Mitwirkung in Personalverbänden
-§ 17. Soweit es die Ausübung der Funktion gestattet, kann Verbandsfunktionärinnen und -funktionären für die Mitwirkung in Personalverbänden, namentlich für die Teilnahme an Sitzungen von Personalverbänden und zur Beratung betrieblicher Fragen bezahlter Urlaub bewilligt werden.
 
 3)
 
-4
-
 § 15a eingefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008, publiziert am
 6. 9. 2008).
+4)
+§ 15b eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert
+am 30. 1. 2010).
+
+4
 
 Ferien- und UrlaubsV
 
 162.410
 
+Bezahlter Urlaub für die Mitwirkung in Personalverbänden
+§ 17. Soweit es die Ausübung der Funktion gestattet, kann Verbandsfunktionärinnen und -funktionären für die Mitwirkung in Personalverbänden, namentlich für die Teilnahme an Sitzungen von Personalverbänden und zur Beratung betrieblicher Fragen bezahlter Urlaub bewilligt werden.
 2
-
 Sofern Verbandsfunktionärinnen und -funktionäre von ihrem Personalverband ein entsprechendes Mandat haben, kann ihnen pro Jahr bezahlter Urlaub im folgenden Umfang bewilligt werden:
 – als Delegierte von Personalverbänden in Dachorganisationen oder
 zwischenstaatlichen Arbeitsgemeinschaften:
@@ -194,7 +206,7 @@ die erforderliche Arbeitszeit, maximal 5 Arbeitstage.
 3
 Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht kumuliert werden.
 Bezahlter Urlaub für persönliche Angelegenheiten
-§ 18.4) Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten
+§ 18.5) Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten
 Urlaub in folgendem Umfang:
 1. Heirat oder Eintragung der Partnerschaft der
 Mitarbeiterin bzw. des Mitarbeiters . . . . . . . . . . . 2 Arbeitstage
@@ -211,13 +223,8 @@ wohnen und sofern es an der notwendigen Betreuung fehlt, wird bis
 zur Sicherstellung der Betreuung pro Jahr bezahlter Urlaub im Umfang von maximal vier Einzeltagen, davon maximal zwei Tage pro
 Ereignis gewährt.
 6. Todesfall von nahen Angehörigen . . . . . . . . . . . . bis 5 Arbeitstage
-7. Bestattung von anderen Verwandten oder nahe
-stehenden Personen:
-Bestattung in Basel und Umgebung . . . . . . . . . . . bis ½ Arbeitstag
-bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
-8. Wohnungswechsel . . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
 
-4)
+5)
 
 § 18: Abs. 1 Ziff. 1 und 2 sowie Abs. 2 in der Fassung des RRB vom 11. 7. 2006
 (wirksam seit 10. 12. 2006); Abs. 1 Ziff. 3 in der Fassung des RRB vom 2. 6. 2009
@@ -225,12 +232,17 @@ bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
 2007 (wirksam seit 1. 1. 2008).
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 162.410
 
 Staatspersonal: Dienstverhältnis
 
+7. Bestattung von anderen Verwandten oder nahe
+stehenden Personen:
+Bestattung in Basel und Umgebung . . . . . . . . . . . bis ½ Arbeitstag
+bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
+8. Wohnungswechsel . . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
 9. Im erforderlichen Umfang bei Vorladungen vor eine Behörde oder
 ein Gericht als Zeugin, Zeuge, Auskunftsperson oder Expertin,
 Experte
@@ -240,7 +252,7 @@ Person, mit welcher eine faktische Lebensgemeinschaft geführt wird,
 die Kinder, die Eltern, die Geschwister, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des Ehegatten, der
 eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher eine faktische Lebensgemeinschaft geführt wird.
 Adoptionsurlaub
-§ 18a.5) Bei Aufnahme eines Kindes im Hinblick auf eine spätere
+§ 18a.6) Bei Aufnahme eines Kindes im Hinblick auf eine spätere
 Adoption haben Mitarbeiterinnen und Mitarbeiter des Kantons BaselStadt Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das Adoptivkind bisher nicht im selben Haushalt lebte und nicht
 älter ist als 5 Jahre.
 2
@@ -255,16 +267,12 @@ oder ein Mitarbeiter aus einem Grund, der nicht in den persönlichen
 Verhältnissen der Mitarbeiterin oder des Mitarbeiters liegt, oder
 wegen höherer Gewalt an der Arbeitsleistung verhindert ist.
 iv. unbezahlter urlaub
-§ 20.6) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
+§ 20.7) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
 2
 Beginn und Ende des unbezahlten Urlaubes müssen immer festgelegt werden.
-3
-Vor Gewährung eines unbezahlten Urlaubes, der länger als einen
-Monat dauert, ist die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtlichen und sozialversicherungsrechtlichen Folgen aufzuklären. Diese Aufklärung ist in die schriftliche
-Bewilligung aufzunehmen.
 
-5)
 6)
+7)
 
 6
 
@@ -276,8 +284,12 @@ Ferien- und UrlaubsV
 
 162.410
 
-4
+3
 
+Vor Gewährung eines unbezahlten Urlaubes, der länger als einen
+Monat dauert, ist die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtlichen und sozialversicherungsrechtlichen Folgen aufzuklären. Diese Aufklärung ist in die schriftliche
+Bewilligung aufzunehmen.
+4
 Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers weiterhin von diesem übernommen,
 wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits bezogenen unbezahlten Urlaubstage angerechnet werden. Die Mitarbeiterin
 bzw. der Mitarbeiter hat jeweils den gemäss Pensionskassengesetz zu
@@ -298,4 +310,4 @@ Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons
 2005 wirksam.
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
