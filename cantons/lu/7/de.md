@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "7"
-title: "Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz"
+title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61212/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11573"
 format: "pdf"
 ---
@@ -15,351 +15,441 @@ SRL-Nummer
 
 Titel
 
-Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer
-und zum Asylgesetz
+Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
 
 Abkürzung
 Datum
 
-12. Dezember 2000
+14. September 2009
 
 Inkrafttreten
 
-1. Januar 2001
+1. Januar 2010
 
 Fundstelle
 
-G 2000 425
+K 2009 2545 und G 2009 349
 
 Änderungen
-
-Tabelle (18KB)
-
 Rechtstext
+Hinweise
 
 HTML
 
-PDF (108KB)
+PDF (128KB)
 
-Tabelle der Änderungen der Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung
-der Ausländer und zum Asylgesetz vom 12. Dezember 2000 (G 2000 425)
-Nr. der
-Änderung
+Erlass ändert per 1. Januar 2011
 
-Ändernder Erlass
+SRL Nr. 7
+Einführungsgesetz
+zum Bundesgesetz über die Ausländerinnen und
+Ausländer
+vom 14. September 2009*
 
-Datum
+Der Kantonsrat des Kantons Luzern,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. April 20091,
+beschliesst:
 
-Kantonsblatt
-Jahrgang
-Seite
+I. Allgemeine Bestimmungen
+§1
 
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-3.
-
-Änderung
-Änderung
-Änderung
-
-16. 12. 03
-22. 3. 05
-11. 12. 07
-
-—
-—
-—
-
-G 2003 406
-G 2005 44
-G 2007 445
-
-§ 10
-§ 10
-§§ 3, 10
-
-geändert
-geändert
-geändert
+Zweck
 
 1
 
-SRL Nr. 7
-Verordnung
-zum Bundesgesetz über Aufenthalt und
-Niederlassung der Ausländer und zum Asylgesetz
-vom 12. Dezember 2000*
+Das Gesetz vollzieht das Bundesgesetz über die Ausländerinnen und Ausländer (AuG)
+vom 16. Dezember 20052 und die dazugehörigen Ausführungserlasse des Bundes, soweit der Vollzug den Kantonen obliegt.
+2
 
-Der Regierungsrat des Kantons Luzern,
-gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. März 19951 sowie auf § 13
-Absatz 1 des Gebührengesetzes vom 14. September 19932,
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes und des Volkswirtschaftsdepartementes,
-beschliesst:
+Es bezeichnet die zuständigen Behörden und regelt die Verfahren.
 
-I. Zuständige Behörden
-§1
-
-Regierungsrat
-Der Regierungsrat reserviert einen Teil der vom Bundesrat festgesetzten Höchstzahl der
-Jahresaufenthalter für Betriebe aus den Wirtschaftsgruppen
-a. Gesundheitspflege, Heime und Anstalten,
-b. Bildungswesen einschliesslich Kulturpflege,
-c. Land- und Forstwirtschaft.
-
+II. Zuständigkeiten
 §2
 
 Amt für Migration
 
-1
+Das Amt für Migration erfüllt als kantonale Ausländer- und Arbeitsmarktbehörde alle
+Aufgaben im Zusammenhang mit der Ein- und Ausreise, der Aufenthaltsregelung sowie
 
-Das Amt für Migration ist die kantonale Fremdenpolizeibehörde im Sinn des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer (ANAG) vom 26. März
-19313 und der eidgenössischen Asylgesetzgebung sowie die kantonale Arbeitsmarktbe* G 2000 425
+* K 2009 2545 und G 2009 349
 1
-SRL Nr. 20
+KR 2009 1219
 2
-SRL Nr. 680
-3
 SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 2
 
 Nr. 7
 
-hörde im Sinn der Verordnung über die Begrenzung der Zahl der Ausländer (BVO) vom
-6. Oktober 19864.
+der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+§3
+
+Luzerner Polizei3
+Die Luzerner Polizei ist die zuständige kantonale Ausländerbehörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
+1
+
 2
 
-Es erfüllt alle Aufgaben im Zusammenhang mit der Ein- und Ausreise, der Zulassung
-sowie der Anwesenheit von Ausländerinnen und Ausländern und dem Familiennachzug,
-die keiner anderen Behörde übertragen sind.
+Sie führt im Auftrag des Amtes für Migration oder der richterlichen Behörde Abklärungen sowie die Durchsuchung von Wohnungen und anderen Räumen im Sinn des
+AuG durch und vollzieht die angeordneten Zwangsmassnahmen.
 
-§ 35
-
-Gemeinde
-
-Die Gemeinde
-a. führt eine Kontrolle über die Ausländerinnen und Ausländer, die sich in der Gemeinde aufhalten, soweit keine besonderen Regelungen bestehen,
-b. sorgt dafür, dass sich die Ausländerinnen und Ausländer rechtzeitig anmelden und
-die Ausweisschriften erneuert werden, soweit keine besonderen Regelungen bestehen,
-c. unterstützt das Amt für Migration durch nötige Abklärungen und zeigt ihm Zuwiderhandlungen gegen die Vorschriften des Aufenthalts- und Niederlassungsrechts
-sowie des Asylrechts an.
-
-II. Verfahren
 §4
 
-Anmeldung
-
+Richterliche Behörde
+Kantonale richterliche Behörde bei Zwangsmassnahmen gemäss den Artikeln 73 ff.
+AuG ist ein Einzelrichter oder eine Einzelrichterin des Verwaltungsgerichtes.
 1
 
-Ausländer, die eine Anwesenheitsbewilligung erhalten wollen, haben sich gemäss den
-Vorschriften des ANAG innert der vorgeschriebenen Frist bei der Ortsbehörde anzumelden und ihre Ausweispapiere abzugeben.
 2
-Die Ausweispapiere bleiben während der bewilligten Anwesenheitsdauer bei der Ortsbehörde hinterlegt, es sei denn, sie würden durch ein Hinterlagepapier nach den Bestimmungen der Vollziehungsverordnung zum ANAG vom 1. März 19496 ersetzt.
 
+Diese ist auch für die Anordnung der Durchsuchung von Wohnungen und Räumen
+nach einem erstinstanzlichen Entscheid zuständig (Art. 70 Abs. 2 AuG).
+
+III. Integration
 §5
-1
 
-Einreichung der Gesuche
-Gesuche für eine Anwesenheitsbewilligung sind dem Amt für Migration einzureichen.
+Ansprechstelle für Integrationsfragen
+Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG ist
+die Stelle gemäss § 5 des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts vom 14. September 20094.
+1
 
 2
 
-Gesuche um Zuteilung von Kontingentseinheiten für Saisonniers, ohne dass die Ausländerinnen oder Ausländer namentlich genannt werden (Grundzuteilung), sind dem
-Amt für Migration jeweils bis zum 31. März schriftlich einzureichen. Auf später eingereichte Gesuche tritt das Amt für Migration nur ein, wenn nach dem 31. März nicht vorhersehbare Tatsachen eingetreten sind.
-
-4
-5
-6
-
-SR 823.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-SR 142.201
-
-Nr. 7
+Die Gemeinden bezeichnen eine kommunale Ansprechstelle für Integrationsfragen.
 
 §6
 
+Information
+
+Kanton und Gemeinden sorgen für eine angemessene Information der ausländischen und
+der inländischen Bevölkerung gemäss Artikel 56 AuG und im Rahmen des Gesetzes
+über die Förderung des gesellschaftlichen Zusammenhalts.5
+
 3
-Wirtschaftliche Begutachtung
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+4
+K 2009 2556. Gegen dieses Gesetz wurde das Referendum ergriffen. Es wurde in der Volksabstimmung vom 13. Juni 2010 abgelehnt und trat damit nicht in Kraft. Die kantonale Ansprechstelle wurde in
+der Folge in § 2a der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
+und Ausländer und zum Asylgesetz vom 27. November 2009 (SRL Nr. 8) bestimmt.
+5
+Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
 
-1
-
-Bei der Behandlung von Gesuchen ist dem gesamten volkswirtschaftlichen Interesse
-sowie den wirtschaftlichen Besonderheiten und Bedürfnissen innerhalb der einzelnen
-Erwerbszweige und Regionen Rechnung zu tragen.
-2
-
-Das Justiz- und Sicherheitsdepartement7 führt mit den Arbeitgeberorganisationen und
-den Arbeitnehmerorganisationen mindestens einmal jährlich Gespräche über die Grundzuteilung.
+Nr. 7
 
 §7
 
-Rechtsverweis
-Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebung.
+3
+Integrationsförderung
 
-III. Härtefallkommission
+Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.6
+
 §8
 
-Aufgaben
+Integrationsverpflichtung
 
+Ausländerinnen und Ausländer sind verpflichtet, sich die für die Arbeit und Bildung sowie für Kontakte mit Gesellschaft und Behörden notwendigen Deutschkenntnisse anzueignen und sich mit den gesellschaftlichen Verhältnissen und Lebensbedingungen in der
+Schweiz vertraut zu machen. Die Einzelheiten werden in der Integrationsvereinbarung
+geregelt werden.
+
+IV. Zwangsmassnahmen
+1. Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft
+§9
+
+Verfahren vor dem Amt für Migration
+Besteht ein begründeter Verdacht auf einen Haftgrund nach dem AuG, kann das Amt
+für Migration die Luzerner Polizei beauftragen, die betreffende Person vorläufig festzunehmen und sie ihm zur Befragung zuzuführen.
 1
 
-Die Gutachterkommission für Härtefälle im Asylwesen (Härtefallkommission) prüft
-auf Gesuch der betroffenen Ausländerin, des betroffenen Ausländers oder des Justizund Sicherheitsdepartementes hin, ob die Voraussetzungen für eine vorläufige Aufnahme einer asylsuchenden Person nach Artikel 44 Absätze 3–5 des Asylgesetzes (AsylG)
-vom 26. Juni 19988 erfüllt sind, und stellt dem Amt für Migration oder dem Justiz- und
-Sicherheitsdepartement Antrag.
 2
 
-Die Kommission prüft auf Gesuch der betroffenen Ausländerin, des betroffenen Ausländers oder des Justiz- und Sicherheitsdepartementes hin zudem, ob die Voraussetzungen für die Umwandlung einer vorläufigen Aufnahme in eine humanitäre Aufenthaltsbewilligung nach Artikel 14 Absatz 1 AsylG in Verbindung mit Artikel 13 Unterabsatz f
-BVO erfüllt sind, und stellt dem Amt für Migration oder dem Justiz- und Sicherheitsdepartement Antrag.
+Das Amt für Migration hat die inhaftierte Person, sofern erforderlich unter Beizug einer Übersetzerin oder eines Übersetzers,
+a. über den Haftgrund zu orientieren,
+b. zum Haftgrund anzuhören,
+c. über die ihr zustehenden Rechte aufzuklären, insbesondere über die Bedingungen
+der unentgeltlichen Verbeiständung und über die Befugnis, einen Rechtsbeistand
+beizuziehen,
+d. über die richterliche Haftüberprüfung zu informieren,
+e. zu fragen, welche Person oder Organisation in der Schweiz über die Inhaftierung
+benachrichtigt werden soll,
+f. über die persönlichen und familiären Verhältnisse zu befragen,
+g. über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
 3
 
-Das Justiz- und Sicherheitsdepartement kann der Kommission weitere Fälle zur Begutachtung und Antragstellung unterbreiten, welche als Härtefälle in Frage kommen.
-4
+Das Amt für Migration führt über die Orientierung und Befragung ein Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich,
+durch den Übersetzer oder die Übersetzerin übersetzt.
 
-Die Kommission kann dem Amt für Migration Antrag auf Wahrnehmung des Beschwerderechts nach Artikel 105 Absatz 2 AsylG stellen.
-5
+6
 
-Die Härtefallkommission wird vom Regierungsrat gewählt.
-
-7
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 6 und 8 die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-8
-SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
 
 4
 
 Nr. 7
 
-IV. Gebühren
-§9
+4
+Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder
+Organisation.
+5
 
-Erhebung
-
-1
-
-Die Erhebung der Gebühren richtet sich nach der Gebührenverordnung ANAG vom
-20. Mai 19879 und dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198210.
-2
-
-Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 12
-der Gebührenverordnung ANAG in der Regel nicht übersteigen.
+Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im
+Haftvollzug. Sofern erforderlich zieht es dafür einen Übersetzer oder eine Übersetzerin
+bei.
 
 § 10
 
-Höhe
+Aktenüberweisung
 
-1
+Das Amt für Migration überweist seine Verfügung samt Akten unverzüglich der richterlichen Behörde gemäss § 4.
 
-Das Amt für Migration und die Gemeinde beziehen die Höchstgebühren nach der Gebührenverordnung ANAG.11
-2
-
-Sie beziehen zudem für
-a.
-die Ausstellung einer Bestätigung
-b.
-die Visierung eines Einladungsschreibens
-c.
-die Erteilung von Auskünften
-d.
-die Ausweisung, deren Androhung, Einstellung oder Aufhebung
-e.
-die Verwaltung einer Kaution pro Jahr sowie die Schlussabrechnung bei Rückgabe der Kaution ein halbes Prozent des Kautionsbetrages, höchstens
-f.
-die Edition von Akten an Rechtsvertreter
-g.
-Dienstleistungen ausserhalb der Bürozeiten eine zusätzliche Gebühr
-von höchstens
-h.
-eine Verwarnung
-i.
-schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager oder die Anfragerin ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro
-Stunde
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-30.–
-50.–
-20.–
-350.–12
-30.–
-
-Fr.
-Fr.
-
-40.–
-30.–
-
-Fr.
-Fr.
-
-250.–13
-85.–14
-
-3
-
-Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 200315.16
-
-9
-
-SR 142.241. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 681
-11
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-12
-Fassung gemäss Änderung vom 22. März 2005, in Kraft seit dem 1. Mai 2005 (G 2005 44).
-13
-Fassung gemäss Änderung vom 22. März 2005, in Kraft seit dem 1. Mai 2005 (G 2005 44).
-14
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 406).
-15
-SRL Nr. 687
-16
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-10
-
-Nr. 7
-
-5
-
-4
-Von den Gebühren gemäss Absatz 1 fallen 25 Prozent der Wohnsitz- oder Aufenthaltsgemeinde der Ausländerin oder des Ausländers zu. Ausgenommen davon sind die Gebühren für die Zusicherung der Aufenthaltsbewilligung, für die Einreisebewilligung, für
-das Einverständnis nach Artikel 8 Absatz 2 ANAG und für die Änderung des Zwecks
-einer bewilligten Anwesenheit.
-
-V. Schlussbestimmungen
 § 11
 
-Aufhebung eines Erlasses
+Vorbereitung der mündlichen Verhandlung
+Die richterliche Behörde bestimmt unverzüglich den Termin für die mündliche Verhandlung, erlässt die Vorladung und bietet, soweit erforderlich, einen Übersetzer oder
+eine Übersetzerin auf.
+1
 
-Die Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer
-und zum Asylgesetz vom 29. März 198817 wird aufgehoben.
+2
+Das Amt für Migration und die inhaftierte Person werden zur mündlichen Verhandlung
+vorgeladen.
+3
+
+In der Vorladung wird auf die mögliche Akteneinsicht hingewiesen.
 
 § 12
 
+Mündliche Verhandlung
+Die inhaftierte Person und ein Vertreter oder eine Vertreterin des Amtes für Migration
+haben an der Verhandlung zu erscheinen. Für die Zuführung der inhaftierten Person ist
+die Luzerner Polizei besorgt.
+
+§ 13
+1
+2
+
+Entscheidungsgrundlagen
+Die richterliche Behörde entscheidet aufgrund der Akten und der Vorbringen.
+Sie kann ergänzende Beweismassnahmen anordnen.
+
+§ 14
+
+Entscheidung und Eröffnung
+
+1
+
+Die richterliche Behörde entscheidet innert 96 Stunden seit der Inhaftierung, in der Regel unmittelbar nach der mündlichen Verhandlung.
+2
+
+Der Entscheid lautet auf Bestätigung, Beschränkung oder Aufhebung der Haft.
+
+3
+
+Der Entscheid wird in der Regel mündlich eröffnet und nachträglich schriftlich und begründet zugestellt.
+4
+
+Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam
+gemacht.
+
+Nr. 7
+
+§ 15
+
+5
+Haftverlängerung oder -umwandlung
+
+1
+
+Beabsichtigt das Amt für Migration, die Haft zu verlängern oder in eine andere Haftart
+umzuwandeln, hört es die inhaftierte Person an und erstellt ein Protokoll analog § 9. Der
+Antrag auf Bestätigung der Haftverlängerung oder -umwandlung ist samt Anhörungsprotokoll spätestens 96 Stunden vor Ablauf der bereits bewilligten Haft bei der richterlichen Behörde einzureichen.
+2
+
+Die §§ 11–14 sind sinngemäss anwendbar.
+
+§ 16
+
+Haftvollzug
+Der Vollzug der Vorbereitungs-, der Ausschaffungs- und der Durchsetzungshaft richtet
+sich nach Artikel 81 AuG.
+1
+
+2
+Die Persönlichkeitsrechte der inhaftierten Person dürfen nur so weit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des Betriebes der Haftanstalt
+erfordern.
+3
+Die inhaftierte Person kann mit ihrem Rechtsbeistand unbeschränkt mündlich und
+schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im
+Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit
+Kindern ist besonders Rechnung zu tragen.
+4
+
+Der Regierungsrat kann den Haftvollzug durch Verordnung näher regeln. Das Justizund Sicherheitsdepartement erlässt eine Hausordnung.
+5
+Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können
+nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19727
+beim Justiz- und Sicherheitsdepartement angefochten werden.
+
+§ 17
+
+Haftentlassungsgesuch
+Wenn das Amt für Migration die inhaftierte Person auf ein Haftentlassungsgesuch hin
+nicht entlässt, überweist es das Gesuch mit seiner Stellungnahme unverzüglich der richterlichen Behörde.
+1
+
+2
+Das Amt für Migration kann an der mündlichen Verhandlung vor der richterlichen Behörde teilnehmen und Anträge stellen.
+3
+
+Im Übrigen finden die §§ 11–14 sinngemäss Anwendung.
+
+4
+
+Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuches aufmerksam zu machen.
+
+7
+
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6
+
+Nr. 7
+
+2. Ein- und Ausgrenzung
+§ 18
+
+Verfahren
+Das Amt für Migration kann Ausländerinnen und Ausländern das Verlassen eines zugewiesenen Gebietes oder das Betreten eines bestimmten Gebietes verbieten. Die betroffene Person ist vorgängig anzuhören. Die Bestimmungen von § 9 sind sinngemäss anzuwenden.
+1
+
+2
+
+Eine Beschwerde gegen diese Verfügung ist innert 30 Tagen seit Zustellung beim Amt
+für Migration einzureichen.
+3
+
+Dieses leitet die Beschwerde mit seiner Stellungnahme unverzüglich an die richterliche
+Behörde weiter.
+4
+
+Die richterliche Behörde entscheidet aufgrund der Akten. Eine mündliche Verhandlung
+kann angeordnet werden.
+5
+
+Der Entscheid wird schriftlich zugestellt.
+
+§ 19
+
+Personenregister
+Das Amt für Migration führt ein Register der Ausländerinnen und Ausländer, die ein ihnen zugewiesenes Gebiet nicht verlassen oder ein bestimmtes Gebiet nicht betreten dürfen.
+
+3. Durchsuchung
+§ 20
+
+Durchsuchung von Personen und Sachen
+
+Das Amt für Migration ordnet die Durchsuchung von Personen und Sachen zur Sicherstellung von Reise- und Identitätspapieren an und führt sie in der Regel selbst durch.
+
+§ 21
+
+Durchsuchung von Wohnungen und anderen Räumen
+
+1
+
+Die richterliche Behörde ordnet von sich aus oder auf begründetes Begehren des Amtes
+für Migration die Durchsuchung von Wohnungen und anderen Räumen an, wenn der
+dringende Verdacht besteht, dass sich eine weg- oder auszuweisende Person darin verborgen hält.
+2
+
+Die Luzerner Polizei nimmt die Durchsuchung vor.
+
+3
+
+Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom
+3. Juni 19578 sind sinngemäss anwendbar.
+8
+
+SRL Nr. 305
+
+Nr. 7
+
+7
+
+4. Ergänzende Verfahrens- und Strafbestimmungen
+§ 22
+
+Meldungen
+Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich jede angeordnete Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft, die Haftüberprüfungen, -verlängerungen und -entlassungen sowie die Ein- und Ausgrenzungen.
+
+§ 23
+
+Strafbestimmung
+Widerhandlungen nach den Artikeln 115 ff. AuG werden durch die Strafbehörde beurteilt.
+
+V. Rechtspflege
+§ 24
+Verfahren
+Soweit das Bundesrecht und dieses Gesetz nichts Abweichendes regeln, richtet sich das
+Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
+§ 25
+
+Rechtsmittel
+
+Verfügungen des Amtes für Migration können, mit Ausnahme der Verfügungen betreffend Zwangsmassnahmen gemäss den Artikeln 73 ff. AuG, mit Verwaltungsbeschwerde
+beim Justiz- und Sicherheitsdepartement angefochten werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht zulässig.
+
+§ 26
+
+Aufsicht
+Die Aufsicht auf dem Gebiet des Ausländerrechts ist Sache des Justiz- und Sicherheitsdepartementes.
+
+§ 27
+
+Vollzug
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+1
+
+2
+
+Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
+
+8
+
+Nr. 7
+
+VI. Schlussbestimmungen
+§ 28
+
+Änderung von Erlassen
+
+Die folgenden Erlasse werden gemäss Anhang geändert:
+a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 19489,
+b. Gesetz über die Kantonspolizei vom 27. Januar 199810,
+c. Steuergesetz vom 22. November 199911,
+d. Gastgewerbegesetz vom 15. September 199712,
+e. Registergesetz vom 25. Mai 200913.
+
+§ 29
+
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.14
 
-Luzern, 12. Dezember 2000
-Im Namen des Regierungsrates
-Der Schultheiss: Max Pfister
-Der Staatsschreiber: Viktor Baumeler
+Luzern, 14. September 2009
+Im Namen des Kantonsrates
+Der Präsident: Adrian Borgula
+Der Staatsschreiber: Markus Hodel
 
-17
+9
 
-G 1988 62 (SRL Nr. 7)
+SRL Nr. 5
+SRL Nr. 350
+SRL Nr. 620
+12
+SRL Nr. 980
+13
+SRL Nr. 25
+14
+Die Referendumsfrist lief am 18. November 2009 unbenützt ab (K 2009 3217).
+10
+11
