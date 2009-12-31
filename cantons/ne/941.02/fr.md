@@ -3,139 +3,97 @@ jurisdiction: "NE"
 number: "941.02"
 title: "Loi sur le dimanche et les jours fériés"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53420/fr"
+version: "2010-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.02.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10049"
-format: "pdf"
+format: "portal-html"
 ---
 
-941.02
-30
-septembre
-1991
+30 septembre 1991
 
-Loi
-sur le dimanche et les jours fériés
+Loi<br>sur le dimanche et les jours fériés
 
-Etat au
-er
-1 janvier 2007
+[^1]
+
+*Etat au<br>1<sup>er</sup> janvier 2010*
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
-spéciale,
+
+sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission spéciale,
+
 décrète:
 
-But
+###### Article premier But
 
-Article premier La présente loi a pour but de fixer les jours de repos et
-d'assurer, durant ces jours, la protection de la paix publique et le repos de
-chacun.
+La présente loi a pour but de fixer les jours de repos et d'assurer, durant ces jours, la protection de la paix publique et le repos de chacun.
 
-Dimanche
+###### Art. 2 Dimanche
 
-Art. 2 Le dimanche est jour de repos hebdomadaire.
+Le dimanche est jour de repos hebdomadaire.
 
-Jours fériés
+###### Art. 3[^2] Jours fériés
 
-Art. 3 1Le 1er janvier, le 1er mars, Vendredi saint, l'Ascension et le jour de
-Noël, ainsi que le 2 janvier et le 26 décembre lorsque le 1er janvier
-respectivement le jour de Noël tombent un dimanche, sont jours de repos
-assimilés au dimanche.
-2
+<sup>1</sup> Le 1<sup>er</sup> janvier, le 1<sup>er</sup> mars, le 1<sup>er</sup> mai, Vendredi Saint, l’Ascension et le jour de Noël, ainsi que le 2 janvier et le 26 décembre lorsque le 1<sup>er</sup> janvier, respectivement le jour de Noël tombent un dimanche, sont jours de repos assimilés au dimanche.
 
-Le Conseil d'Etat peut instituer dans certaines régions d'autres jours fériés,
-mais au maximum trois par année.
-Principe
+<sup>2</sup> Le Conseil d'Etat peut instituer dans certaines régions d'autres jours fériés, mais au maximum un par année et par commune.
 
-Art. 4 Sont en principe interdites le dimanche et les jours fériés:
-a) les activités de nature lucrative;
-b) les activités qui, en raison du bruit qu'elles provoquent ou de toute autre
-manière, portent atteinte à la paix publique.
+###### Art. 4 Principe
 
-Exceptions
+Sont en principe interdites le dimanche et les jours fériés:
 
-Art. 5
+- a) les activités de nature lucrative;
+- b) les activités qui, en raison du bruit qu'elles provoquent ou de toute autre manière, portent atteinte à la paix publique.
 
-1
+###### Art. 5 Exceptions
 
-Cette interdiction ne s'applique pas:
+<sup>1</sup> Cette interdiction ne s'applique pas:
 
-a) aux activités des entreprises et des personnes exclues du champ
-d'application de la loi fédérale sur le travail dans l'industrie, l'artisanat et le
-commerce, du 13 mars 19641), ni aux activités des entreprises autorisées à
-occuper des travailleurs le dimanche;
-b) aux activités isolées qui sont nécessaires en vue de parer ou de remédier à
-des dérangements sérieux d'exploitation ou de parer à un état de nécessité
-provoqué par des phénomènes naturels ou des accidents;
-c) aux exercices de tirs, dans les limites fixées par le Conseil communal.
-2
+- a) aux activités des entreprises et des personnes exclues du champ d'application de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964[^3], ni aux activités des entreprises autorisées à occuper des travailleurs le dimanche;
+- b) aux activités isolées qui sont nécessaires en vue de parer ou de remédier à des dérangements sérieux d'exploitation ou de parer à un état de nécessité provoqué par des phénomènes naturels ou des accidents;
+- c) aux exercices de tirs, dans les limites fixées par le Conseil communal.
 
-Le Conseil d'Etat peut accorder d'autres dérogations au principe de
-l'interdiction.
-Réserves
+<sup>2</sup> Le Conseil d'Etat peut accorder d'autres dérogations au principe de l'interdiction.
 
-Art. 6 Sont réservées:
-RLN XVI 580
-1)
-RS 822.11
+###### Art. 6 Réserves
 
-1
+Sont réservées:
 
-941.02
-a) les dispositions de la loi fédérale sur le travail dans l'industrie, l'artisanat et
-le commerce, du 13 mars 1964, et les dispositions de droit cantonal
-édictées pour son application;
-b) les dispositions contraires de la législation cantonale qui régissent
-spécialement l'exercice de certaines activités le dimanche et les jours fériés,
-notamment celles qui concernent la police du commerce.
-Jeûne fédéral
+- a) les dispositions de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et les dispositions de droit cantonal édictées pour son application;
+- b) les dispositions contraires de la législation cantonale qui régissent spécialement l'exercice de certaines activités le dimanche et les jours fériés, notamment celles qui concernent la police du commerce.
 
-Art. 7 Le Conseil d'Etat peut restreindre ou supprimer le jour du Jeûne
-fédéral certaines activités autorisées le dimanche et les jours fériés.
+###### Art. 7 Jeûne fédéral
 
-Infractions
+Le Conseil d'Etat peut restreindre ou supprimer le jour du Jeûne fédéral certaines activités autorisées le dimanche et les jours fériés.
 
-Art. 82) Pour autant qu'aucune autre disposition pénale ne soit applicable, les
-infractions à la présente loi ou à ses dispositions d'exécution sont punies de
-l'amende.
+###### Art. 8[^4] Infractions
 
-Modification du
-droit antérieur
+Pour autant qu'aucune autre disposition pénale ne soit applicable, les infractions à la présente loi ou à ses dispositions d'exécution sont punies de l'amende.
 
-Art. 9 L'article 2 de la loi d'introduction de la loi fédérale sur le travail dans
-l'industrie, l'artisanat et le commerce, du 22 février 19663) est abrogé et
-remplacé par la disposition suivante:
-Art. 24)
+###### Art. 9 Modification du droit antérieur
 
-Abrogation
+L'article 2 de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 22 février 1966[^5] est abrogé et remplacé par la disposition suivante:
 
-Art. 10 La loi sur le repos hebdomadaire, du 24 novembre 19105) est
-abrogée.
+> Art. 2[^6]
 
-Référendum
+###### Art. 10 Abrogation
 
-Art. 11 La présente loi est soumise au référendum facultatif.
+La loi sur le repos hebdomadaire, du 24 novembre 1910[^7] est abrogée.
 
-Promulgation
+###### Art. 11 Référendum
 
-Art. 12 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi, qui entre en vigueur en même temps que la loi
-sur la police du commerce, du 30 septembre 19916).
+La présente loi est soumise au référendum facultatif.
 
-Promulguée par le Conseil d'Etat le 11 novembre 1992, avec effet au 1er
-décembre 1992.
+###### Art. 12 Promulgation
 
-2)
-3)
-4)
-5)
-6)
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi, qui entre en vigueur en même temps que la loi sur la police du commerce, du 30 septembre 1991[^8].
 
-2
+Promulguée par le Conseil d'Etat le 11 novembre 1992, avec effet au 1<sup>er</sup> décembre 1992.
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-RSN 811.10
-Texte inséré dans ladite loi
-RLN I 206
-RSN 941.01
+[^1]: RLN XVI 580
+[^2]: Teneur selon L du 27 janvier 2009 avec effet au 1<sup>er</sup> janvier 2010 (FO 2009 N° 14)
+[^3]: RS 822.11
+[^4]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+[^5]: RSN 811.10
+[^6]: Texte inséré dans ladite loi
+[^7]: RLN I 206
+[^8]: RSN 941.01
