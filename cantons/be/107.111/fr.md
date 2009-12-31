@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129693/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -277,9 +277,10 @@ Compétence
 2 Les autorités compétentes organisent le service d'information selon leurs possibilités et leurs besoins en
 
 vue de maîtriser les catastrophes et les situations d'urgence. [Teneur du 27. 10. 2004]
-3 Les autorités à l'échelon du district et de la commune qui ne sont pas en mesure d'assurer le service de
+3 Les autorités à l'échelon de l’arrondissement administratif et de la commune [Teneur du 14. 10. 2009] qui
 
-l'information par leurs propres moyens font appel à des professionnels qualifiés.
+ne sont pas en mesure d'assurer le service de l'information par leurs propres moyens font appel à des
+professionnels qualifiés.
 4 L'Office de la communication [Teneur du 2. 7. 2008] peut constituer une équipe de professionnels
 
 qualifiés pour fournir un soutien et des conseils aux organes de conduite.
@@ -326,8 +327,9 @@ Instruction
 
 technique de l'Office de la communication [Teneur du 2. 7. 2008] , organise périodiquement des cours à
 l'intention des spécialistes de l'information à tous les niveaux. [Teneur du 19. 1. 2000]
-2 Les membres des organes de conduite de district peuvent être convoqués à ces cours.
+2 Les membres des organes de conduite d'arrondissement [Teneur du 14. 10. 2009] peuvent être
 
+convoqués à ces cours.
 Art. 23f [Introduit le 16. 12. 1998]
 Concepts d'information
 1 Les organes de conduite à tous les échelons établissent des concepts pour la transmission de
@@ -337,8 +339,8 @@ l'information. Ils règlent notamment la répartition des compétences et les pr
 
 modèle.
 3. Accréditation des professionnels des médias
-Art. 24
 
+Art. 24
 Compétence
 L'Office de la communication [Teneur du 2. 7. 2008] est compétent pour accorder et pour retirer
 l'accréditation.
@@ -412,9 +414,9 @@ les organisations de professionnels des médias.
 carte de légitimation.
 Art. 29
 Professionnels des médias non accrédités
+
 Les professionnels des médias qui ne sont pas accrédités reçoivent sur demande les documents qu'ils
 désirent.
-
 4. Assemblées communales
 Art. 30
 1 La personne qui désire faire des prises de vue ou de son ou des retransmissions télévisées ou
@@ -465,9 +467,9 @@ public la conservent après cette date.
 Art. 35
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance du 10 décembre 1980 concernant le registre des électeurs (ORE) [RSB
 141.113]:
-
 2. Ordonnance du 30 novembre 1977 sur les communes [Abrogée par O du 16. 12. 1998 sur les
 communes; RSB 170.111]:
 3. Ordonnance du 3 juillet 1991 sur la gestion financière des communes (OGFCo) [Abrogée
@@ -475,7 +477,8 @@ par O du 16. 12. 1998 sur les communes; RSB 170.111]:
 4. Ordonnance du 2 avril 1946 sur les registres des votants ainsi que les élections et
 votations en matière ecclésiastique [Abrogée, actuellement O du 31. 5. 2006 sur l'élection des
 ecclésiastiques; RSB 410.131]:
-5. Ordonnance du 24 juin 1992 sur les Archives de l'Etat de Berne [RSB 421.21]:
+5. Ordonnance du 24 juin 1992 sur les Archives de l'Etat de Berne [Abrogée par O du 4. 11. 2009
+sur l'archivage (OArch); RSB 108.111]:
 6. Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières [RSB 704.111]:
 Art. 36
 Abrogation d'actes législatifs
@@ -511,4 +514,8 @@ CHA); en vigueur dès le 1. 8. 2008
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
