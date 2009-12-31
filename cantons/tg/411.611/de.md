@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/88116/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/88118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -24,12 +24,12 @@ Anrechenbar sind Unterrichtslektionen, nicht jedoch Lektionen für die
 Abgeltung der Übernahme anderer Aufgaben.
 1)2 Für ein Kind im Kindergarten werden 1,5 Jahreswochenlektionen an
 den Besoldungsaufwand angerechnet.
-2)3 Für ein Kind an der Primarschule werden 1,6 Jahreswochenlektionen
+2)3 Für ein Kind an der Primarschule werden 1,62 Jahreswochenlektionen
 an den Besoldungsaufwand angerechnet.
 3)4 Für die ersten 150 Kinder an der Sekundarstufe I 4) werden 2,38 Jahreswochenlektionen an den Besoldungsaufwand angerechnet, für weitere 150
 Kinder 2,01 Lektionen und für die weiteren Kinder 2,11 Lektionen; der
 Gesamtfaktor in einer Gemeinde beträgt minimal 2,15 Lektionen.
-2)5 Die anrechenbaren Lektionen gemäss Absätze 2 und 3 können gemeinsam für die Besoldung im Kindergarten oder in der Primarschule verwendet werden.
+5)5 Die anrechenbaren Lektionen gemäss Absätze 2 und 3 können gemeinsam für die Besoldung im Kindergarten oder in der Primarschule verwendet werden.
 
 Anrechenbare
 Lektionen
@@ -38,9 +38,9 @@ Lektionen
 
 2005.
 
-2) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
+2) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ja-
 
-2009.
+nuar 2010.
 
 3) Fassung gemäss RRV vom 22. Juni 2004, in Kraft gesetzt auf den 1. Januar
 
@@ -49,8 +49,10 @@ Lektionen
 4) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+5) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
+2009.
 
-1/2009
+1/2010
 
 1
 
@@ -98,14 +100,14 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 2
 
-1/2009
+1/2010
 
 Beitragsverordnung - RRV
 
 § 5 1)
-1
-Die Kosten der gemäss § 2 der Verordnung des Regierungsrates über pädagogisch-therapeutische Massnahmen für Kinder im Vorschul– und
-Schulalter 2) durchgeführten Therapien sowie der Bruttobesoldungsaufwand gemäss § 32 der Verordnung des Regierungsrates über die Volksschule 3) werden zum anrechenbaren Besoldungsaufwand hinzugezählt.
+2)1 Der Bruttobesoldungsaufwand für sonderpädagogische Massnahmen
+gemäss § 32 der Verordnung des Regierungsrates über die Volksschule 3)
+wird zum anrechenbaren Besoldungsaufwand hinzugezählt.
 2
 Die erforderliche Besoldung für Förderkurse nach § 31 der Verordnung
 des Regierungsrates über die Volksschule wird wie folgt zum anrechenbaren Besoldungsaufwand hinzugezählt:
@@ -144,15 +146,16 @@ Abgangsentschädigung
 
 2009.
 
-2) 411.116
-3) 411.111
-4) Fassung
+2) Fassung
 
-gemäss RRV über die Rechtsstellung der Lehrkräfte an den
-Volksschulen und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den
+gemäss RRV über die Rechtsstellung der sonderpädagogischen
+Fachpersonen an der Volksschule vom 15. Dezember 2009, in Kraft gesetzt auf
+den 1. Januar 2010.
+3) 411.111
+4) Fassung gemäss RRV über die Rechtsstellung der Lehrkräfte an den Volksschulen und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den
 1. August 2005.
 
-1/2009
+1/2010
 
 3
 
@@ -167,7 +170,7 @@ Beitragsverordnung - RRV
 
 § 7 1)
 Die Besoldungsnebenkosten werden mit einem pauschalen prozentualen
-Zuschlag von 16 % der Bruttolohnkosten berücksichtigt.
+Zuschlag von 17 % der Bruttolohnkosten berücksichtigt.
 § 8 2)
 Für die Ermittlung der Steuerkraft gilt § 7a der Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden vom 16. Mai
 2000 3).
@@ -188,7 +191,7 @@ Das Departement regelt die Anrechnung, wenn Kinder aufgrund einer
 interkantonalen Vereinbarung oder einer Vereinbarung unter Schulgemeinden die Schule nicht an ihrem Wohnort besuchen und die Anrechnung
 anderer Sonderfälle.
 § 10 4)
-1)1 Die Schülerpauschale beträgt:
+5)1 Die Schülerpauschale beträgt:
 1. Kindergarten
 Fr. 3 100.– pro Kind und Jahr;
 2. Primarschule
@@ -199,9 +202,9 @@ Fr. 6 300.– pro Kind und Jahr.
 In Schulgemeinden mit kantonal anerkannter Leitung der Schule wird
 ein Zuschlag von Fr. 90.– pro Kind und Jahr gewährt.
 
-1) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 3. November 2009, in Kraft gesetzt auf den 1. Januar
 
-2009.
+2010.
 
 2) Fassung
 
@@ -210,10 +213,12 @@ Gemeinden vom 4. März 2003, in Kraft gesetzt auf den 1. Januar 2003.
 3) 131.2
 4) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+5) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
+2009.
 
 4
 
-1/2009
+1/2010
 
 Beitragsverordnung - RRV
 
@@ -274,7 +279,7 @@ Berechnung
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2009
+1/2010
 
 5
 
@@ -302,8 +307,7 @@ Liegenschaften im Finanzvermögen werden nicht berücksichtigt.
 Die Beiträge für das Jahr 2002 basieren auf den im Rechnungsjahr 2001
 vorzunehmenden Abschreibungen und Zinskosten für das per 31. Dezember 2000 massgebende Verwaltungsvermögen.
 § 16 1)
-Es werden Abschreibungskosten von 8 % und Zinskosten von 3,25 % des
-anerkannten Verwaltungsvermögens angerechnet.
+Es werden Abschreibungskosten von 8 % und Zinskosten von 3 % des anerkannten Verwaltungsvermögens angerechnet.
 § 17
 1
 Hat eine Schulgemeinde Schulräumlichkeiten im Sinne von § 18 gemietet statt erstellt, wird ihr im Maximum ein gleich hoher Beitrag gemäss
@@ -325,9 +329,9 @@ Aufwendungen für Bauteile, welche die Bedürfnisse der Schule übersteigen, kö
 wenn diese das kulturelle Leben in der Schulgemeinde oder Region
 wesentlich fördern.
 
-1) Fassung gemäss RRV vom 22. Juni 2004, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 3. November 2009, in Kraft gesetzt auf den 1. Januar
 
-2005.
+2010.
 
 2) 411.61
 3) Fassung gemäss RRV über die Volksschule vom 11. Dezember 2007, in Kraft
@@ -336,7 +340,7 @@ gesetzt auf den 1. Januar 2008.
 
 6
 
-1/2009
+1/2010
 
 Beitragsverordnung - RRV
 
@@ -393,7 +397,7 @@ Fristversäumnis
 
 2) 411.61
 
-1/2009
+1/2010
 
 7
 
@@ -453,7 +457,7 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 8
 
-1/2009
+1/2010
 
 Beitragsverordnung - RRV
 
@@ -462,28 +466,70 @@ Beitragsverordnung - RRV
 V. Übergangs- und Schlussbestimmungen
 § 28 1)
 1
-Die Beitragsberechnung für das Beitragsjahr 2008 erfolgt nach bisherigem Recht.
+Die Beitragsberechnung für das Beitragsjahr 2009 erfolgt nach bisherigem Recht.
 2
-Die Beitragsberechnung für das Beitragsjahr 2009 erfolgt bezüglich der
-anrechenbaren Lektionen gemäss § 1 Absatz 3 nach altem, im übrigen
+Die Beitragsberechnung für das Beitragsjahr 2010 erfolgt bezüglich der
+anrechenbaren Lektionen gemäss § 1 Absatz 3 nach altem, im Übrigen
 nach neuem Recht.
 3
-Die Beitragsberechnung für das Beitragsjahr 2010 erfolgt nach neuem
+Die Beitragsberechnung für das Beitragsjahr 2011 erfolgt nach neuem
 Recht.
+§ 29 1)
+1
+Für ein Kind im Kindergarten wird der Lektionenfaktor im Jahr der
+Einführung der Blockzeiten um 0,08, in den Folgejahren um 0,17
+Wochenlektionen angehoben.
+2
+Für ein Kind an der Primarschule wird der Lektionenfaktor im Jahr der
+Einführung der Blockzeiten um 0,01, in den Folgejahren um 0,02
+Wochenlektionen angehoben. Voraussetzung ist, dass die Blockzeiten für
+alle Schulstandorte und Schulstufen gleichzeitig eingeführt werden.
 
 Berechnung für
 die Beitragsjahre
-2008 bis 2010
+2009 bis 2011
 
-§§ 29 - 31 1)
-§ 31a 2)
-§ 32 3)
+Einführung der
+Blockzeiten
+
+§§ 30 - 31 2)
+§ 31a 3)
+§ 32 4)
 Beim Aufbau der geleiteten Schule setzt die Anerkennung voraus, dass
 die Grundzüge der Qualitätssorge und der Führung sowie die Belange
-nach § 4 Absatz 1 der Verordnung des Regierungsrates über die Volksschule und den Kindergarten 4) geregelt sind.
+nach § 4 Absatz 1 der Verordnung des Regierungsrates über die Volksschule und den Kindergarten 5) geregelt sind.
+
+1
+
+Anerkennung
+geleitete Schule
+und Zuschläge
+
+1) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+2) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
+
+2009.
+
+3) Änderung bisherigen Rechtes, ABl. 2005, Seite 1776 und ABl. 2006, Seite 962.
+4) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 1549. § wieder eingefügt durch
+
+RRV vom 13. Dezember 2005 betreffend die Änderung der RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+5) Jetzt Verordnung des Regierungsrates über die Volksschule; 411.111
+
+1/2010
+
+9
+
+411.611
+
+Beitragsverordnung - RRV
+
 2
 Die Zuschläge nach § 10 Absatz 2 und nach § 2 Absatz 1 Ziffer 4 des
-Gesetzes 5) werden für das jeweilige Rechnungsjahr erst im Folgejahr angerechnet.
+Gesetzes 1) werden für das jeweilige Rechnungsjahr erst im Folgejahr angerechnet.
 3
 Bei Einrichtung der geleiteten Schule und Meldung bis 15. Februar
 werden die Zuschläge nach § 2 Absatz 1 Ziffer 4 des Gesetzes und von
@@ -491,38 +537,16 @@ werden die Zuschläge nach § 2 Absatz 1 Ziffer 4 des Gesetzes und von
 4
 Besteht in einer Gemeinde die Anerkennung nur für einen Teil der Schulen, werden die Zuschläge im Verhältnis der Kinder in geleiteten Schulen
 zur Gesamtschülerzahl in der Gemeinde gewährt.
-1
-
-Anerkennung
-geleitete Schule
-und Zuschläge
-
-1) Fassung gemäss RRV vom 4. August 2008, in Kraft gesetzt auf den 1. Januar
-
-2009.
-
-2) Änderung bisherigen Rechtes, ABl. 2005, Seite 1776 und ABl. 2006, Seite 962.
-3) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 1549. § wieder eingefügt durch
-
-RRV vom 13. Dezember 2005 betreffend die Änderung der RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-4) Jetzt Verordnung des Regierungsrates über die Volksschule; 411.111
-5) 411.61
-
-1/2009
-
-9
-
-411.611
 
 Inkrafttreten
-
-10
-
-Beitragsverordnung - RRV
 
 § 33
 Diese Verordnung sowie das Gesetz über Beitragsleistungen an die Kosten
 der Volksschule und des Kindergartens treten auf den 1. Januar 2002 in
 Kraft.
 
-1/2009
+1) 411.61
+
+10
+
+1/2010
