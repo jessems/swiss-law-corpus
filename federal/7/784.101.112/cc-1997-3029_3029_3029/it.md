@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20070401-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 1° aprile 2007)
+del 17 novembre 1997 (Stato 1° gennaio 2010)
 
 La Commissione federale delle comunicazioni,
 visti gli articoli 11a capoverso 4, 24a capoverso 2 e 28 capoverso 4 della legge
@@ -54,10 +54,10 @@ RU 1997 3029
 1
 RS 784.10
 2
-Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 3
-Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 4
 Raccomandazione dell’UIT-T. Può essere ottenuta presso l’Unione internazionale delle
@@ -132,11 +132,11 @@ del collegamento.7
 
 2
 
-Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 13 dic. 1999 (RU 1999 3588).
-Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 
 O della Commissione concernente la LTC
@@ -236,15 +236,15 @@ scelta del fornitore di collegamenti nazionali e internazionali sono fissate nel
 Sezione 3a:10
 Produzione e presentazione di informazioni contabili e finanziarie
 Art. 13a
-Il genere e la forma delle informazioni contabili e finanziarie che i fornitori di servizi di telecomunicazione che detengono una posizione dominante sul mercato devono
-presentare nell’ambito di una procedura di cui all’articolo 11a LTC sono definiti
-nell’appendice 3.
+Il genere e la forma delle informazioni contabili e finanziarie che i fornitori di servizi di telecomunicazione che detengono una posizione dominante sul mercato
+devono presentare nell’ambito di una procedura di cui all’articolo 11a LTC sono
+definiti nell’appendice 3.
 
 10
 
 4
 
-Introdotta dal n. I dell'O della Commissione federale delle comunicazioni del
+Introdotta dal n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 
 O della Commissione concernente la LTC
@@ -261,7 +261,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 11
 
-Abrogato dal dal n. I dell'O della Commissione federale delle comunicazioni del
+Abrogato dal dal n. I dell’O della Commissione federale delle comunicazioni del
 28 feb. 2007, con effetto dal 1° apr. 2007 (RU 2007 987).
 
 5
@@ -273,8 +273,8 @@ Telecomunicazioni
 Appendici12
 Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
 numeri tra fornitori di servizi di telecomunicazione (6a edizione)
-Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta del
-fornitore di collegamenti nazionali e internazionali (6a edizione)
+Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
+del fornitore di collegamenti nazionali e internazionali (7a edizione)
 Appendice 3: Esigenze concernenti il genere e la forma delle informazioni
 contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante
 (1a edizione)
@@ -285,4 +285,5 @@ contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione
 
 Le appendici non sono pubblicate nella RU. Possono essere ottenute presso l’Ufficio
 federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure
-scaricate dal sito Internet www.ufcom.ch (vedi RU 2003 3244, 2005 5029, 2007 987).
+scaricate dal sito Internet www.ufcom.ch (vedi RU 2003 3244, 2005 5029, 2007 987,
+2009 5829).

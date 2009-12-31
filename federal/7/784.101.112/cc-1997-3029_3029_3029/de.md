@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20070401-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 1. April 2007)
+vom 17. November 1997 (Stand am 1. Januar 2010)
 
 Die Eidgenössische Kommunikationskommission,
 gestützt auf die Artikel 11a Absatz 4, 24a Absatz 2 und 28 Absatz 4
@@ -46,17 +46,17 @@ Art. 2
 
 Geltungsbereich
 
-Die Bestimmungen des vorliegenden Abschnitts gelten für die Portabilität der Rufnummern des Numerierungsplanes E.1644, unter Ausnahme der Funkrufdienste.
+Die Bestimmungen des vorliegenden Abschnitts gelten für die Portabilität der Rufnummern des Nummerierungsplans E.1644, unter Ausnahme der Funkrufdienste.
 
 AS 1997 3029
 1
 SR 784.10
 2
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom 28.
-Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
 3
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom 28.
-Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
 4
 Empfehlung der ITU-T. Diese Empfehlung kann bei der Internationalen Fernmeldeunion,
 Place des Nations, 1211 Genève, bezogen werden.
@@ -133,12 +133,12 @@ Rufnummer zu behalten.7
 
 2
 
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom 28.
-Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
 Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
 13. Dez. 1999 (AS 1999 3588).
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom 28.
-Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
 
 V betreffend das Fernmeldegesetz
 
@@ -288,7 +288,12 @@ Anhang 2
 
 Technische und administrative Vorschriften betreffend die freie Wahl
 der Dienstanbieterin für nationale und internationale Verbindungen
-(Ausgabe 5)
+(Ausgabe 7)
+
+Anhang 3
+
+Anforderungen an die Art und Form der Rechnungslegungs- und
+Finanzinformationen marktbeherrschender Anbieterinnen von Fernmeldediensten (Ausgabe 1)
 
 12
 
@@ -296,4 +301,5 @@ der Dienstanbieterin für nationale und internationale Verbindungen
 
 Der Text der Anhänge und ihrer Änderungen wird in der AS und SR nicht publiziert.
 Er kann bezogen und eingesehen werden beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel (siehe AS 2003 3244, 2005 5029, 2007 987).
+Zukunftstrasse 44, Postfach, 2501 Biel (siehe AS 2003 3244, 2005 5029, 2007 987,
+2009 5829).
