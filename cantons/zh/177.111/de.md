@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/177.111-064.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/177.111-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -112,7 +112,7 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 <sup>4</sup> Die Ausschreibung kann insbesondere unterbleiben
 
 - a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
-- b. in Bereichen, in denen die öffentliche Ausschreibung auf Grund der erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
+- b. in Bereichen, in denen die öffentliche Ausschreibung aufgrund der erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
 
 ###### § 12[^4] Anstellungsbehörde
 
@@ -122,10 +122,10 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 - b. die Änderung des Beschäftigungsgrades,
 - c. die Versetzung,
 - d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27 Personalverordnung[^3],
-- e. den Stufenaufstieg, die Beförderung sowie die Rückstufung,
+- e. [^5] die Individuelle Lohnerhöhung und die Rückstufung,
 - f. die Entlassung aus dem Arbeitsverhältnis.
 
-<sup>2</sup> Der Regierungsrat ist zuständig für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist zuständig für Änderungen des Beschäftigungsgrades, Beförderungen, Stufenaufstieg, Rückstufungen und die Gewährung von Zulagen. Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.
+<sup>2</sup> Der Regierungsrat ist zuständig für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist zuständig für Änderungen des Beschäftigungsgrades, Individuelle Lohnerhöhungen, Rückstufungen und die Gewährung von Zulagen. Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.[^5]
 
 <sup>3</sup> Für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung von Chefärztinnen und Chefärzten ist die Gesundheitsdirektion zuständig.
 
@@ -165,11 +165,11 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 - b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
 - c. [^4] die oder der Angestellte aus gesundheitlichen Gründen während langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht verkürzt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal[^5] über die Entlassung altershalber.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal[^6] über die Entlassung altershalber.
 
 <sup>3</sup> Kein sachlich zureichender Grund liegt insbesondere vor, wenn die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 
-###### § 16a[^6] Restrukturierung, Stellenabbau, unverschuldete Entlassung – a. Geltungsbereich
+###### § 16a[^7] Restrukturierung, Stellenabbau, unverschuldete Entlassung – a. Geltungsbereich
 
 <sup>1</sup> Für Restrukturierungen und Stellenabbau gemäss § 16 Abs. 1 lit. b gelten die §§ 16 b–17.
 
@@ -177,13 +177,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Bezieht eine Institution Staatsbeiträge, gelten die Kosten für einen Sozialplan, der in Übereinstimmung mit den vorliegenden Regelungen ergeht, als ordentliche Personalkosten.
 
-###### § 16b[^6] b. Vermeiden von Entlassungen
+###### § 16b[^7] b. Vermeiden von Entlassungen
 
 <sup>1</sup> Beschliesst der Kanton eine Restrukturierung oder einen Stellenabbau, prüft er alle Massnahmen zur Vermeidung von Kündigungen, insbesondere die Vermittlung von Arbeitsstellen, Versetzungen, Pensenreduktionen oder besondere Arbeitszeitmodelle.
 
 <sup>2</sup> Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer staatlicher Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie externe Bewerberinnen oder Bewerber. Die Direktionen und die Gerichte informieren über freie Stellen.
 
-###### § 16c[^6] c. Information
+###### § 16c[^7] c. Information
 
 <sup>1</sup> Beschliesst der Kanton eine Restrukturierung oder einen Stellenabbau, informiert er die betroffenen Angestellten frühzeitig darüber und über die geplanten Massnahmen zu ihren Gunsten.
 
@@ -191,13 +191,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Ist ein Sozialplan erforderlich, informiert er in der Regel gleichzeitig die Sozialpartner.
 
-###### § 16d[^6] d. Sozialplan
+###### § 16d[^7] d. Sozialplan
 
 <sup>1</sup> Führt eine Restrukturierung oder ein Stellenabbau bei mindestens fünf Angestellten zur Kündigung oder zu einer Weiterbeschäftigung unter schlechteren Bedingungen, erarbeitet die Direktion oder das oberste kantonale Gericht einen Sozialplan. Die Personalverbände werden beigezogen. Das Personalamt leistet Unterstützung.
 
-<sup>2</sup> Beabsichtigt der Kanton eine Massenentlassung im Sinne von Art. 335 d OR[^7], darf er Kündigungen erst aussprechen, nachdem die Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f Abs. 2 OR[^7] zu unterbreiten. Für die Stellungnahme der Sozialpartner gilt in der Regel eine Frist von 20 Tagen.
+<sup>2</sup> Beabsichtigt der Kanton eine Massenentlassung im Sinne von Art. 335 d OR[^8], darf er Kündigungen erst aussprechen, nachdem die Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f Abs. 2 OR[^8] zu unterbreiten. Für die Stellungnahme der Sozialpartner gilt in der Regel eine Frist von 20 Tagen.
 
-###### § 16e[^6] e. Begleitangebote
+###### § 16e[^7] e. Begleitangebote
 
 <sup>1</sup> Der Kanton stellt ein Beratungsangebot zur Verfügung, um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
 
@@ -205,13 +205,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000 liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
 
-###### § 16f[^6] f. Härtefälle
+###### § 16f[^7] f. Härtefälle
 
 Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leistungen gemäss den übrigen Bestimmungen dieser Verordnung nicht genügend aufgefangen wird, kann die Direktion im Einvernehmen mit dem Personalamt besondere Regelungen treffen.
 
-###### § 16g[^6] g. Höhe der Abfindung
+###### § 16g[^7] g. Höhe der Abfindung
 
-<sup>1</sup> Die Abfindung nach § 26 des Personalgesetzes[^8] und § 7 der Personalverordnung[^3] wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
+<sup>1</sup> Die Abfindung nach § 26 des Personalgesetzes[^9] und § 7 der Personalverordnung[^3] wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
 
 <sup>2</sup> Die Abfindung wird innerhalb des folgenden Rahmens anhand der persönlichen Verhältnisse festgesetzt:
 
@@ -243,9 +243,9 @@ Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leist
 
 ###### § 18[^4] Kündigung im Zusammenhang mit der Leistung oder dem Verhalten
 
-<sup>1</sup> Wird eine Kündigung auf Grund mangelnder Leistung oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^8] treten. Die Bewährungsfrist beträgt ab dem zweiten Dienstjahr in der Regel drei bis sechs Monate; sie wird schriftlich angesetzt.
+<sup>1</sup> Wird eine Kündigung aufgrund mangelnder Leistung oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^9] treten. Die Bewährungsfrist beträgt ab dem zweiten Dienstjahr in der Regel drei bis sechs Monate; sie wird schriftlich angesetzt.
 
-<sup>2</sup> Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^8] treten.
+<sup>2</sup> Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^9] treten.
 
 <sup>3</sup> Im Einvernehmen mit der Direktion oder dem zuständigen obersten kantonalen Gericht kann in Ausnahmefällen auf das Ansetzen einer Bewährungsfrist verzichtet werden, insbesondere wenn
 
@@ -254,9 +254,9 @@ Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leist
 
 <sup>4</sup> Fällt die Mitarbeiterbeurteilung innerhalb eines Jahres seit Ablauf der Bewährungsfrist erneut ungenügend aus, kann nach Klärung des Sachverhalts ohne Ansetzen einer neuen Bewährungsfrist gekündigt werden.
 
-<sup>5</sup> Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich auf Grund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft die zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
+<sup>5</sup> Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich aufgrund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft die zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
 
-###### § 19[^9] Invalidität
+###### § 19[^10] Invalidität
 
 <sup>1</sup> Die Direktion, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen können eine vertrauensärztliche Untersuchung veranlassen.
 
@@ -339,13 +339,13 @@ Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Be
 
 ###### § 27 Bekanntgabe von Personendaten
 
-Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteilung notwendigen Personalakten, bei Beförderungen insbesondere die entsprechende Mitarbeiterbeurteilung beizulegen.
+Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteilung notwendigen Personalakten, bei Individuellen Lohnerhöhungen[^5] insbesondere die entsprechende Mitarbeiterbeurteilung beizulegen.
 
 ###### § 28 Aufbewahrung der Daten
 
-<sup>1</sup> Haupt- und Nebendossiers sind durch die zur Führung zuständige Dienststelle periodisch zu überprüfen. Personalakten, die weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive gemäss Archivgesetz[^10] und Archivverordnung[^11].
+<sup>1</sup> Haupt- und Nebendossiers sind durch die zur Führung zuständige Dienststelle periodisch zu überprüfen. Personalakten, die weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive gemäss Archivgesetz[^11] und Archivverordnung[^12].
 
-<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
+<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr aufgrund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
 <sup>3</sup> Die noch notwendigen Unterlagen werden anschliessend während einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis über diese Unterlagen an.
 
@@ -362,7 +362,7 @@ Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteil
 - c. Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
 - d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
 - e. Hinweis auf andere Arbeitsverhältnisse,
-- f. für den Bezug von Familienzulagen[^12]: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Familienzulage[^12] ausgerichtet wird.
+- f. für den Bezug von Familienzulagen[^13]: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Familienzulage[^13] ausgerichtet wird,
 - g. Stellenbeschreibung,
 - h. Stellenplan,
 - i. Ausbildung und berufliche Laufbahn,
@@ -430,25 +430,25 @@ Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse de
 
 ###### § 36 Anfangslohn
 
-<sup>1</sup> Anfangseinreihungen in den Leistungsstufen der Einreihungsklasse oder in einer Leistungsklasse müssen besonders begründet und in einer Leistungsklasse überdies von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt werden.
+<sup>1</sup> Anfangseinreihungen in einer Leistungsklasse müssen begründet und von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt werden.[^5]
 
 <sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte können nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des Anfangslohnes erlassen.
 
-###### § 37 Termine für Beförderungen, Rückstufungen und Zulagen
+###### § 37 Termine für Individuelle Lohnerhöhungen, Rückstufungen und Zulagen
 
-<sup>1</sup> Ordentliche Beförderungstermine sind der 1. Januar und der 1. Juli.
+<sup>1</sup> Ordentliche Termine für Individuelle Lohnerhöhungen[^5] sind der 1. Januar und der 1. Juli.
 
-<sup>2</sup> Beförderungen als Anerkennung für den Erwerb eines besondern Fachausweises oder den Abschluss einer beruflichen Weiterbildung, an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn eines Monats vorgenommen werden.[^4]
+<sup>2</sup> Individuelle Lohnerhöhungen[^5] als Anerkennung für den Erwerb eines besondern Fachausweises oder den Abschluss einer beruflichen Weiterbildung, an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn eines Monats vorgenommen werden.[^4]
 
 <sup>3</sup> Rückstufungen im Sinne der Personalverordnung[^3] sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.[^4]
 
-<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^3] sind nicht an die Beförderungstermine gebunden.
+<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^3] sind nicht an die Termine für Individuelle Lohnerhöhungen[^5] gebunden.
 
-###### § 38 Ergänzende Bestimmungen
+###### § 38[^5] Ergänzende Bestimmungen
 
-<sup>1</sup> Der Regierungsrat beschliesst mit dem Voranschlag den prozentualen Anteil der Lohnsumme für Stufenaufstiege und Beförderungen.
+<sup>1</sup> Der Regierungsrat beschliesst mit dem Budget den prozentualen Anteil der Lohnsumme für Individuelle Lohnerhöhungen und Einmalzulagen.
 
-<sup>2</sup> Bei der Beförderung in die erste und zweite Leistungsklasse werden zunächst zum bisherigen Lohn drei Prozent des Minimums der Leistungsklasse addiert. Der neue Lohn wird um eine bis drei Stufen oberhalb dieses Minimalbetrages festgelegt. In begründeten Fällen können die vorgesetzte Direktion oder das zuständige oberste kantonale Gericht mehr als drei Stufen bewilligen.
+<sup>2</sup> Bei der Individuellen Lohnerhöhung in die erste oder zweite Leistungsklasse wird der neue Lohn um zwei bis fünf Lohnstufen der neuen Klasse oberhalb des Betrages des bisherigen Lohnes festgelegt.
 
 <sup>3</sup> Das Verfahren zur Festsetzung des neuen Lohnes gemäss Abs. 2 gilt auch, wenn eine Stelle neu eingereiht wird.
 
@@ -456,7 +456,7 @@ Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse de
 
 <sup>1</sup> Der Regierungsrat regelt die Lohnabzüge für interne Verpflegung.
 
-<sup>2</sup> Die Abzüge für Dienstwohnungen sowie die Mietzinse für Personalmietwohnungen werden von den Direktionen auf Grund von Richtlinien der Finanzdirektion festgesetzt.
+<sup>2</sup> Die Abzüge für Dienstwohnungen sowie die Mietzinse für Personalmietwohnungen werden von den Direktionen aufgrund von Richtlinien der Finanzdirektion festgesetzt.
 
 <sup>3</sup> Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei der Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod oder andern besondern Umständen.
 
@@ -484,19 +484,21 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 
 ## B. Anerkennung besonderer Leistungen, Dienstaltersgeschenk
 
-###### § 44 Einmalzulagen und andere Anreize
+###### § 44[^5] Einmalzulagen und andere Anreize
 
-<sup>1</sup> Eine Zulage gemäss § 26 Abs. 3 Personalverordnung[^3] kann als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet werden. Sie ist bis zu höchstens Fr. 5000 pro Person und Jahr zulässig. Sie ist nicht VKS-versichert, jedoch AHV- und steuerpflichtig.
+<sup>1</sup> Eine Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^3] kann als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet werden. Sie beträgt mindestens Fr. 500 und höchstens Fr. 8000 pro Person und Jahr.
 
-<sup>2</sup> Voraussetzung der Zulage sind besondere, die Erwartungen übersteigende qualitative oder quantitative Leistungen, wie die umfassende und effiziente Erfüllung des Leistungsauftrages oder von Zielvereinbarungen, die Bewältigung anspruchsvoller und erfolgreicher Projektarbeiten oder ein besonderes Engagement, das zu Leistungssteigerungen führt oder sich positiv auf das Arbeitsklima auswirkt. Eine Mitarbeiterbeurteilung ist nicht erforderlich.
+<sup>2</sup> Voraussetzungen für die Ausrichtung einer Einmalzulage sind qualitative oder quantitative Leistungen, welche die Erwartungen nach der entsprechenden Stellenbeschreibung übersteigen, wie eine sehr gute Leistung auf einem Gebiet oder Teilgebiet des Aufgabenbereichs, eine besonders erfolgreiche Problemlösung oder Auftragserledigung, eine besonders erfolgreiche Projektarbeit oder Teamarbeit oder ein Engagement, das zu einer Verbesserung der Zusammenarbeit oder des Arbeitsklimas führt. Eine Mitarbeiterbeurteilung ist nicht erforderlich.
 
-<sup>3</sup> An Stelle einer Zulage gemäss § 26 Abs. 3 oder 4 der Personalverordnung kann bezahlter Urlaub gewährt oder bis zu einem Wert von Fr. 500 ein Naturalgeschenk ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies wünscht und der Betrieb es zulässt.[^4]
+<sup>3</sup> Anstelle einer Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^3] kann bezahlter Urlaub bis zu zehn Tagen gewährt oder ein Naturalgeschenk bis zu einem Wert von Fr. 500 ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies wünscht und der Betrieb es zulässt.
+
+<sup>4</sup> Für Einmalzulagen werden 0,2 bis 0,4% der Lohnsumme budgetiert.
 
 ###### § 45 Dienstaltersgeschenk – a. Bemessung
 
-<sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Familienzulage[^12], berechnet.
+<sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Familienzulage[^13], berechnet.
 
-<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^13]
+<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^14]
 
 ###### § 46 b. Unterschiedlicher Beschäftigungsgrad, Sonderfälle
 
@@ -517,11 +519,11 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 - c. 45%, wenn mehr als zwei, aber höchstens drei,
 - d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
 
-<sup>2</sup> ...[^14]
+<sup>2</sup> ...[^15]
 
 ###### § 48 d. Bezug als Urlaub
 
-<sup>1</sup> . . .[^14]
+<sup>1</sup> . . .[^15]
 
 <sup>2</sup> Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in anderer geeigneter Form bezogen werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann einen Aufschub bis zu einem weiteren Jahr gewähren.
 
@@ -555,19 +557,19 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 - a. Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung[^3],
 - b. Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags- und Schichtdienst,
-- d. [^12] Familienzulagen.
+- d. [^13] Familienzulagen.
 
 ###### § 53 Sonderfälle
 
 Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direktion des Regierungsrates im Einvernehmen mit dem Personalamt, für das Personal der Rechtspflege durch das zuständige oberste kantonale Gericht oder dessen Verwaltungskommission geregelt.
 
-## D. Kommissionen und Nebenämter[^15]
+## D. Kommissionen und Nebenämter[^16]
 
-###### § 54[^16]
+###### § 54[^17]
 
-###### § 55[^15] Taggelder, Sitzungsgelder, Spesen
+###### § 55[^5] Taggelder, Sitzungsgelder, Spesen
 
-<sup>1</sup> Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung[^3] betragen für eine ganztägige Beanspruchung <sup>1</sup>⁄<sub>260</sub> des Jahreslohnes gemäss Erfahrungsstufe 0 der jeweiligen Einreihungsklasse.
+<sup>1</sup> Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung[^3] betragen für eine ganztägige Beanspruchung <sup>1</sup>⁄<sub>260</sub> des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.
 
 <sup>2</sup> Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet. Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
 
@@ -577,9 +579,9 @@ Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direkt
 
 <sup>5</sup> Den Kommissionen steht der Ersatz der Fahrauslagen vom Wohnort zum Sitzungsort zu.
 
-<sup>6</sup> Beträgt die voraussichtliche oder tatsächliche Entschädigung der Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss Lohnklasse 18, Erfahrungsstufe 4, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung[^3] sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
+<sup>6</sup> Beträgt die voraussichtliche oder tatsächliche Entschädigung der Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung[^3] sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
 
-# IV. Teuerungszulage und Familienzulagen[^12]
+# IV. Teuerungszulage und Familienzulagen[^13]
 
 ## A. Teuerungszulage
 
@@ -593,7 +595,7 @@ Die Teuerungszulage wird ausgerichtet auf
 
 ###### § 57 Periodische Anpassung, besondere Vereinbarung, Zweifelsfälle
 
-<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^15] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
+<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^16] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
 
 - b. den Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
@@ -602,23 +604,23 @@ Die Teuerungszulage wird ausgerichtet auf
 
 <sup>3</sup> In Zweifelsfällen in Bezug auf den Anspruch oder die Berechnung der Teuerungszulage entscheiden beim Personal der Verwaltung die Finanzdirektion und beim Personal der Rechtspflege die obersten kantonalen Gerichte.
 
-## B. Familienzulagen[^12]
+## B. Familienzulagen[^13]
 
-###### § 58[^12] Anspruch bei Krankheit und Unfall
+###### § 58[^13] Anspruch bei Krankheit und Unfall
 
 Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung der Taggelder unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und dem kantonalen Einführungsrecht fällt.
 
-§§ 59–62.[^17]
+§§ 59–62.[^18]
 
 ###### § 63 Zuständigkeit, Zweifelsfälle
 
 <sup>1</sup> Die Zulage wird durch die Zahlstelle festgesetzt, welche den Lohn berechnet.
 
-<sup>2</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden im Einvernehmen mit dem Personalamt entschieden.[^12]
+<sup>2</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden im Einvernehmen mit dem Personalamt entschieden.[^13]
 
-<sup>3</sup> ...[^17]
+<sup>3</sup> ...[^18]
 
-<sup>4</sup> ...[^17]
+<sup>4</sup> ...[^18]
 
 # V. Ersatz der dienstlichen Auslagen, Sachschaden
 
@@ -656,7 +658,7 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>2</sup> Die Kosten für den Gebrauch eines privaten Fahrzeuges werden nur vergütet, wenn durch dessen Benützung eine wesentliche Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung stehen.
 
-<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^18]
+<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^19]
 
 | Autos: | 70 Rp. |
 |---|---|
@@ -681,7 +683,7 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 ###### § 70 Übernachtungskosten
 
-<sup>1</sup> Für Übernachtungen werden in der Regel die Ansätze für Hotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenheiten können ausnahmsweise die Kosten einer höheren Preiskategorie entschädigt werden.
+<sup>1</sup> Für Übernachtungen werden in der Regel die Ansätze für Hotels mittlerer Preislage vergütet. Aufgrund örtlicher Gegebenheiten können ausnahmsweise die Kosten einer höheren Preiskategorie entschädigt werden.
 
 <sup>2</sup> Vergütet werden die tatsächlichen Hotelkosten einschliesslich Frühstück, aber ohne Privatauslagen.
 
@@ -803,7 +805,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ###### § 85 Bezahlter Urlaub – a. Familiäre Ereignisse
 
-<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^19]
+<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^20]
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
@@ -814,8 +816,8 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 | Ereignis | Urlaub |
 |---|---|
 | b. Hochzeit oder Eintragung der 1 Arbeitstag Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter |  |
-| c.<sup>[^20]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^20]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
+| c.<sup>[^21]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
+| d.<sup>[^21]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
 | e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
 | – bei Familien mit eigenen Kleinkindern oder Kindern höchstens im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, 5 Arbeitstage pro Ereignis 2 Arbeitstage |
 | f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
@@ -874,7 +876,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^4]
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^22]
 
 ###### § 92 Unbezahlter Urlaub
 
@@ -882,7 +884,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^22]
 
 ###### § 93 Abordnung
 
@@ -940,7 +942,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^22] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^23] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^4]
 
@@ -955,7 +957,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>5</sup> Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-###### § 100[^9] Meldung, Arztzeugnisse
+###### § 100[^10] Meldung, Arztzeugnisse
 
 <sup>1</sup> Können Angestellte wegen Krankheit oder Unfall ihre Arbeit nicht uneingeschränkt ausüben, melden sie dies ihren Vorgesetzten so rasch als möglich.
 
@@ -965,7 +967,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>4</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können jederzeit eine dienstrechtliche vertrauensärztliche Untersuchung anordnen.
 
-###### § 100a[^23] Fallbegleitung
+###### § 100a[^24] Fallbegleitung
 
 <sup>1</sup> Die Vorgesetzten oder die Personaldienste halten Kontakt mit den kranken oder verunfallten Angestellten.
 
@@ -1009,7 +1011,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>8</sup> Die Ämter und Gerichte sorgen für die korrekte Meldung der Unfälle und die Weiterleitung des Unfallscheins an die Versicherungsträger.
 
-###### § 103[^9] Kürzung der Lohnfortzahlung
+###### § 103[^10] Kürzung der Lohnfortzahlung
 
 <sup>1</sup> Der Lohn kann gekürzt werden, wenn
 
@@ -1055,7 +1057,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^22] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^23] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1065,21 +1067,21 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>1</sup> Übersteigt der Bruttolohn den Höchstbetrag des in der obligatorischen Unfallversicherung versicherten Verdienstes, richtet der Staat die vom UVG-Versicherer festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
 
-<sup>2</sup> Eine Komplementärrente der Versicherungskasse für das Staatspersonal[^5] wird auf die Leistungen gemäss Abs. 1 angerechnet.
+<sup>2</sup> Eine Komplementärrente der Versicherungskasse für das Staatspersonal[^6] wird auf die Leistungen gemäss Abs. 1 angerechnet.
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^22] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung auf Grund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^23] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
 ###### § 111 Bemessung
 
-<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über die Versicherungskasse für das Staatspersonal wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.[^12]
+<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über die Versicherungskasse für das Staatspersonal wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.[^13]
 
 <sup>2</sup> Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
-<sup>3</sup> Weitergehende Leistungen für Hinterbliebene von Angestellten, die nicht der Versicherungskasse für das Staatspersonal[^5] angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
+<sup>3</sup> Weitergehende Leistungen für Hinterbliebene von Angestellten, die nicht der Versicherungskasse für das Staatspersonal[^6] angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
 
 ## F. Militär-, Schutz- und Zivildienst
 
@@ -1117,7 +1119,7 @@ Die Angestellten müssen bevorstehende Militär- und Schutz- und Zivildienstleis
 
 <sup>2</sup> Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der obersten kantonalen Gerichte für die Rechtspflege.
 
-<sup>3</sup> Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen × 42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit auf Grund des reduzierten Beschäftigungsgrades ermittelt. Für die Berechnung der Netto-Jahresarbeitszeit werden der individuelle Ferienanspruch, die auf einen Wochentag fallenden Ruhetage sowie Arbeitszeitreduktionen vor Ruhetagen in Abzug gebracht.
+<sup>3</sup> Die jährliche Arbeitszeit beträgt bei einem vollen Pensum grundsätzlich brutto 2184 Stunden (52 Wochen × 42 Stunden). Bei Teilzeitbeschäftigung wird die jährliche Arbeitszeit aufgrund des reduzierten Beschäftigungsgrades ermittelt. Für die Berechnung der Netto-Jahresarbeitszeit werden der individuelle Ferienanspruch, die auf einen Wochentag fallenden Ruhetage sowie Arbeitszeitreduktionen vor Ruhetagen in Abzug gebracht.
 
 <sup>4</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln die Dauer der Arbeitszeit in besonderen Fällen sowie die Schliessung der Verwaltung und der Rechtspflege über Weihnacht und Neujahr.
 
@@ -1203,7 +1205,7 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, wird die Überzeit ausnahmsweise vergütet.
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^22]
 
 ###### § 127 c. Zeitzuschlag und Vergütung
 
@@ -1233,7 +1235,7 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 Die Ämter bestimmen mindestens eine Stelle für die Administration der Arbeitszeitregelung. Ihr obliegen, soweit die Direktion nicht besondere Weisungen erteilt, insbesondere
 
-- a. die Verwaltung der Jahreskontrolle über Dienstaussetzungen wegen Krankheit, Unfalls, bezahlten oder unbezahlten Urlaubs, Ferien und Militärdienst für alle Angestellten ihres Amtes. Diese Jahreskontrollen werden auf Grund der Monatsabrechnungen nachgeführt und sind im Falle von Differenzen verbindlich.
+- a. die Verwaltung der Jahreskontrolle über Dienstaussetzungen wegen Krankheit, Unfalls, bezahlten oder unbezahlten Urlaubs, Ferien und Militärdienst für alle Angestellten ihres Amtes. Diese Jahreskontrollen werden aufgrund der Monatsabrechnungen nachgeführt und sind im Falle von Differenzen verbindlich.
 - b. die Instruktion des neu eintretenden Personals.
 
 ###### § 131 Besondere Verhältnisse, Abweichungen
@@ -1282,7 +1284,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 136 Mitarbeiterbeurteilung – a. Grundsatz
 
-<sup>1</sup> Die Angestellten sind von den Vorgesetzten mindestens alle zwei Jahre zu beurteilen, ferner in denjenigen Fällen, in denen Gesetz und Verordnungen eine zusätzliche Mitarbeiterbeurteilung vorschreiben.
+<sup>1</sup> Die Angestellten sind von den Vorgesetzten einmal pro Jahr zu beurteilen, ferner in denjenigen Fällen, in denen Gesetz und Verordnung eine zusätzliche Mitarbeiterbeurteilung vorschreiben.[^5]
 
 <sup>2</sup> Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals sowie die Beurteilung der Leistungen und des Verhaltens.
 
@@ -1366,7 +1368,7 @@ Bestehen Zweifel, ob ein geringfügiges Höflichkeitsgeschenk die Unabhängigkei
 
 ###### § 146 Vertrauensärztliche Untersuchung
 
-Zur Einleitung einer vertrauensärztlichen Untersuchung durch die Versicherungskasse für das Staatspersonal[^5] ist die Direktion oder das zuständige oberste kantonale Gericht zuständig. Die Gesundheitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
+Zur Einleitung einer vertrauensärztlichen Untersuchung durch die Versicherungskasse für das Staatspersonal[^6] ist die Direktion oder das zuständige oberste kantonale Gericht zuständig. Die Gesundheitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
 
 ###### § 147[^4] Erfindungen und Urheberrechte an Computerprogrammen
 
@@ -1436,15 +1438,15 @@ Das Personalamt
 
 # X. Besondere Bestimmungen für einzelne Personalgruppen
 
-## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^24]
+## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^25]
 
 ###### § 153 Arbeitszeit, Präsenzzeit
 
 Der Regierungsrat regelt die Höchstarbeitszeit, die maximale Präsenzzeit sowie die Kompensationsansprüche.
 
-###### § 154[^24] Versicherungen
+###### § 154[^25] Versicherungen
 
-Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des Verhältnisses zur Versicherungskasse für das Staatspersonal[^5] vorbehalten.
+Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des Verhältnisses zur Versicherungskasse für das Staatspersonal[^6] vorbehalten.
 
 ## B. Betriebsangestellte
 
@@ -1487,9 +1489,9 @@ Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirekti
 
 ###### § 161 Aushilfen
 
-<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^9]
+<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^10]
 
-<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Voranschlags Aushilfen anstellen.[^4]
+<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Budgets Aushilfen anstellen.[^5]
 
 <sup>3</sup> Für das Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat und die obersten kantonalen Gerichte keine besondern Vorschriften erlassen.
 
@@ -1511,13 +1513,13 @@ Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirekti
 
 <sup>3</sup> Kaufmännische und Bürolehrlinge der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lehrlinge nach Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung von Lehrlingen der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die Gerichte und die Notariate.
 
-<sup>4</sup> Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^7].
+<sup>4</sup> Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^8].
 
 # XI. Übergangs- und Schlussbestimmungen
 
 ###### § 164 Abgabe von Gesetz und Verordnungen
 
-<sup>1</sup> Die Ämter und Gerichte übergeben den Angestellten das Personalgesetz[^8] und die massgebenden Verordnungen oder eine gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und informieren über Änderungen.
+<sup>1</sup> Die Ämter und Gerichte übergeben den Angestellten das Personalgesetz[^9] und die massgebenden Verordnungen oder eine gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und informieren über Änderungen.
 
 <sup>2</sup> Die Angestellten haben Anspruch auf kostenlosen Bezug von neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen diese bei der für sie zuständigen Personaldienststelle.
 
@@ -1544,9 +1546,9 @@ Die Anpassung der bestehenden Personaldossiers an die Bestimmungen gemäss § 22
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^25]
+<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^26]
 
-<sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^8], der Personalverordnung[^3] und dieser Verordnung nicht widersprechen.
+<sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^9], der Personalverordnung[^3] und dieser Verordnung nicht widersprechen.
 
 # Anhang 1: Einreihungsplan
 
@@ -1592,7 +1594,7 @@ Technische/r Angestellte/r
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 6[^26]
+# Klasse 6[^27]
 
 Betriebsangestellte/r
 
@@ -1622,7 +1624,7 @@ Tierpflegergehilfe/-gehilfin
 
 Waldarbeiter/in
 
-# Klasse 7[^26]
+# Klasse 7[^27]
 
 Betriebsangestellte/r
 
@@ -1662,7 +1664,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^26]
+# Klasse 8[^27]
 
 Betriebsangestellte/r
 
@@ -1706,7 +1708,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^26]
+# Klasse 9[^27]
 
 Bibliotheksangestellte/r
 
@@ -1756,7 +1758,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^26]
+# Klasse 10[^27]
 
 Bibliothekar/in
 
@@ -1810,7 +1812,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^26]
+# Klasse 11[^27]
 
 Bibliothekar/in
 
@@ -1858,7 +1860,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^26]
+# Klasse 12[^27]
 
 Aufseher/in
 
@@ -1922,7 +1924,7 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^26]
+# Klasse 13[^27]
 
 Aspirant des Polizeikorps
 
@@ -1990,7 +1992,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^26]
+# Klasse 14[^27]
 
 Aufseher/in mbA
 
@@ -2068,7 +2070,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^26]
+# Klasse 15[^27]
 
 Aufseher/in mbA
 
@@ -2150,7 +2152,7 @@ Wachtmeister der Berufsfeuerwehr
 
 Wachtmeister der Flughafensicherheitspolizei
 
-# Klasse 16[^26]
+# Klasse 16[^27]
 
 Berufsberater/in
 
@@ -2228,7 +2230,7 @@ Werkstattchef/in
 
 Zugführer/in der Berufsfeuerwehr
 
-# Klasse 17[^26]
+# Klasse 17[^27]
 
 Adjunkt/in
 
@@ -2310,7 +2312,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^26]
+# Klasse 18[^27]
 
 Abteilungschef/in
 
@@ -2396,7 +2398,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^26]
+# Klasse 19[^27]
 
 Abteilungschef/in
 
@@ -2468,7 +2470,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^26]
+# Klasse 20[^27]
 
 Abteilungschef/in
 
@@ -2532,7 +2534,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^26]
+# Klasse 21[^27]
 
 Abteilungschef/in
 
@@ -2682,7 +2684,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^27]
+# Klasse 24[^28]
 
 Amtschef/in
 
@@ -2720,7 +2722,7 @@ Staatsanwalt/-anwältin
 
 Statthalter/in
 
-# Klasse 25[^27]
+# Klasse 25[^28]
 
 Amtschef/in
 
@@ -2748,7 +2750,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^27]
+# Klasse 26[^28]
 
 Amtschef/in
 
@@ -2772,7 +2774,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^27]
+# Klasse 27[^28]
 
 Amtschef/in
 
@@ -2806,7 +2808,7 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^27]
+# Klasse 29[^28]
 
 Chef/in des Steueramtes
 
@@ -2822,55 +2824,77 @@ Staatsschreiber/in
 
 Verwaltungsdirektor/in des Universitätsspitals
 
-# Anhang 2:
+# Anhang 2:[^5]
 
-## [^28]
-
-## Beträge der Lohnklassen
+# Beträge der Lohnklassen
 
 | Lohnklasse | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Leistungsstufe 6 | 65 643 | 66 514 | 67 617 | 68 974 | 70 620 | 72 579 | 74 878 | 77 544 | 80 615 | 84 111 | 88 071 | 92 529 | 96 722 | 102 266 | 108 407 |
-| Leistungsstufe 5 | 64 328 | 65 177 | 66 258 | 67 593 | 69 203 | 71 122 | 73 373 | 75 985 | 78 989 | 82 416 | 86 293 | 90 658 | 95 539 | 100 182 | 106 194 |
-| Leistungsstufe 4 | 63 013 | 63 846 | 64 900 | 66 206 | 67 782 | 69 661 | 71 865 | 74 424 | 77 367 | 80 719 | 84 517 | 88 790 | 93 566 | 98 096 | 103 986 |
-| Leistungsstufe 3 | 61 695 | 62 511 | 63 543 | 64 823 | 66 366 | 68 201 | 70 360 | 72 862 | 75 741 | 79 025 | 82 741 | 86 921 | 91 594 | 96 010 | 101 772 |
-| Leistungsstufe 2 | 60 380 | 61 177 | 62 189 | 63 436 | 64 948 | 66 744 | 68 854 | 71 303 | 74 117 | 77 329 | 80 963 | 85 053 | 89 622 | 94 712 | 99 560 |
-| Leistungsstufe 1 | 59 064 | 59 842 | 60 831 | 62 050 | 63 527 | 65 285 | 67 349 | 69 739 | 72 494 | 75 632 | 79 186 | 83 182 | 87 652 | 92 628 | 97 352 |
-| 1. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfahrungsstufe 8 | 57 747 | 58 508 | 59 474 | 60 668 | 62 109 | 63 827 | 65 842 | 68 179 | 70 869 | 73 936 | 77 409 | 81 313 | 85 684 | 90 544 | 95 138 |
-| Erfahrungsstufe 7 | 56 210 | 56 951 | 57 890 | 59 052 | 60 456 | 62 123 | 64 083 | 66 360 | 68 973 | 71 958 | 75 335 | 79 133 | 83 384 | 88 110 | 93 346 |
-| Erfahrungsstufe 6 | 54 676 | 55 394 | 56 308 | 57 435 | 58 799 | 60 421 | 62 327 | 64 538 | 67 079 | 69 980 | 73 261 | 76 954 | 81 083 | 85 678 | 90 767 |
-| Erfahrungsstufe 5 | 53 137 | 53 839 | 54 725 | 55 819 | 57 146 | 58 719 | 60 567 | 62 716 | 65 185 | 68 000 | 71 189 | 74 772 | 78 784 | 83 245 | 88 186 |
-| Erfahrungsstufe 4 | 51 602 | 52 280 | 53 139 | 54 201 | 55 491 | 57 017 | 58 813 | 60 896 | 63 291 | 66 023 | 69 113 | 72 592 | 76 482 | 80 812 | 85 605 |
-| Erfahrungsstufe 3 | 50 067 | 50 723 | 51 558 | 52 587 | 53 834 | 55 317 | 57 055 | 59 073 | 61 395 | 64 044 | 67 043 | 70 413 | 74 183 | 78 380 | 83 028 |
-| Erfahrungsstufe 2 | 48 531 | 49 168 | 49 974 | 50 973 | 52 177 | 53 614 | 55 298 | 57 254 | 59 503 | 62 064 | 64 968 | 68 232 | 71 885 | 75 947 | 80 449 |
-| Erfahrungsstufe 1 | 46 994 | 47 612 | 48 393 | 49 356 | 50 522 | 51 908 | 53 540 | 55 432 | 57 608 | 60 085 | 62 892 | 66 052 | 69 584 | 73 514 | 77 866 |
-| Erfahrungsstufe 0 | 45 462 | 46 056 | 46 809 | 47 741 | 48 867 | 50 208 | 51 781 | 53 613 | 55 714 | 58 106 | 60 820 | 63 871 | 67 284 | 71 082 | 75 289 |
+| Lohnstufe 29 | 65 643 | 66 514 | 67 617 | 68 974 | 70 620 | 72 579 | 74 878 | 77 544 | 80 615 | 84 111 | 88 071 | 92 529 | 96 722 | 102 266 | 108 407 |
+| Lohnstufe 28 | 64 986 | 65 846 | 66 938 | 68 284 | 69 912 | 71 851 | 74 126 | 76 765 | 79 802 | 83 264 | 87 182 | 91 594 | 96 131 | 101 224 | 107 301 |
+| Lohnstufe 27 | 64 328 | 65 177 | 66 258 | 67 593 | 69 203 | 71 122 | 73 373 | 75 985 | 78 989 | 82 416 | 86 293 | 90 658 | 95 539 | 100 182 | 106 194 |
+| Lohnstufe 26 | 63 671 | 64 512 | 65 579 | 66 900 | 68 493 | 70 392 | 72 619 | 75 205 | 78 178 | 81 568 | 85 405 | 89 724 | 94 553 | 99 139 | 105 090 |
+| Lohnstufe 25 | 63 013 | 63 846 | 64 900 | 66 206 | 67 782 | 69 661 | 71 865 | 74 424 | 77 367 | 80 719 | 84 517 | 88 790 | 93 566 | 98 096 | 103 986 |
+| Lohnstufe 24 | 62 354 | 63 179 | 64 222 | 65 515 | 67 074 | 68 931 | 71 113 | 73 643 | 76 554 | 79 872 | 83 629 | 87 856 | 92 580 | 97 053 | 102 879 |
+| Lohnstufe 23 | 61 695 | 62 511 | 63 543 | 64 823 | 66 366 | 68 201 | 70 360 | 72 862 | 75 741 | 79 025 | 82 741 | 86 921 | 91 594 | 96 010 | 101 772 |
+| Lohnstufe 22 | 61 038 | 61 844 | 62 866 | 64 130 | 65 657 | 67 473 | 69 607 | 72 083 | 74 929 | 78 177 | 81 852 | 85 987 | 90 608 | 95 361 | 100 666 |
+| Lohnstufe 21 | 60 380 | 61 177 | 62 189 | 63 436 | 64 948 | 66 744 | 68 854 | 71 303 | 74 117 | 77 329 | 80 963 | 85 053 | 89 622 | 94 712 | 99 560 |
+| Lohnstufe 20 | 59 722 | 60 510 | 61 510 | 62 743 | 64 238 | 66 015 | 68 102 | 70 521 | 73 306 | 76 481 | 80 075 | 84 118 | 88 637 | 93 670 | 98 456 |
+| Lohnstufe 19 | 59 064 | 59 842 | 60 831 | 62 050 | 63 527 | 65 285 | 67 349 | 69 739 | 72 494 | 75 632 | 79 186 | 83 182 | 87 652 | 92 628 | 97 352 |
+| Lohnstufe 18 | 58 406 | 59 175 | 60 153 | 61 359 | 62 818 | 64 556 | 66 596 | 68 959 | 71 682 | 74 784 | 78 298 | 82 248 | 86 668 | 91 586 | 96 245 |
+| Lohnstufe 17 | 57 747 | 58 508 | 59 474 | 60 668 | 62 109 | 63 827 | 65 842 | 68 179 | 70 869 | 73 936 | 77 409 | 81 313 | 85 684 | 90 544 | 95 138 |
+| Lohnstufe 16 | 56 979 | 57 730 | 58 682 | 59 860 | 61 283 | 62 975 | 64 963 | 67 270 | 69 921 | 72 947 | 76 372 | 80 223 | 84 534 | 89 327 | 94 242 |
+| Lohnstufe 15 | 56 210 | 56 951 | 57 890 | 59 052 | 60 456 | 62 123 | 64 083 | 66 360 | 68 973 | 71 958 | 75 335 | 79 133 | 83 384 | 88 110 | 93 346 |
+| Lohnstufe 14 | 55 443 | 56 173 | 57 099 | 58 244 | 59 628 | 61 272 | 63 205 | 65 449 | 68 026 | 70 969 | 74 298 | 78 044 | 82 234 | 86 894 | 92 057 |
+| Lohnstufe 13 | 54 676 | 55 394 | 56 308 | 57 435 | 58 799 | 60 421 | 62 327 | 64 538 | 67 079 | 69 980 | 73 261 | 76 954 | 81 083 | 85 678 | 90 767 |
+| Lohnstufe 12 | 53 907 | 54 617 | 55 517 | 56 627 | 57 973 | 59 570 | 61 447 | 63 627 | 66 132 | 68 990 | 72 225 | 75 863 | 79 934 | 84 462 | 89 477 |
+| Lohnstufe 11 | 53 137 | 53 839 | 54 725 | 55 819 | 57 146 | 58 719 | 60 567 | 62 716 | 65 185 | 68 000 | 71 189 | 74 772 | 78 784 | 83 245 | 88 186 |
+| Lohnstufe 10 | 52 370 | 53 060 | 53 932 | 55 010 | 56 319 | 57 868 | 59 690 | 61 806 | 64 238 | 67 012 | 70 151 | 73 682 | 77 633 | 82 029 | 86 896 |
+| Lohnstufe 9 | 51 602 | 52 280 | 53 139 | 54 201 | 55 491 | 57 017 | 58 813 | 60 896 | 63 291 | 66 023 | 69 113 | 72 592 | 76 482 | 80 812 | 85 605 |
+| Lohnstufe 8 | 50 835 | 51 502 | 52 349 | 53 394 | 54 663 | 56 167 | 57 934 | 59 985 | 62 343 | 65 034 | 68 078 | 71 503 | 75 333 | 79 596 | 84 317 |
+| Lohnstufe 7 | 50 067 | 50 723 | 51 558 | 52 587 | 53 834 | 55 317 | 57 055 | 59 073 | 61 395 | 64 044 | 67 043 | 70 413 | 74 183 | 78 380 | 83 028 |
+| Lohnstufe 6 | 49 299 | 49 946 | 50 766 | 51 780 | 53 006 | 54 466 | 56 177 | 58 164 | 60 449 | 63 054 | 66 006 | 69 323 | 73 034 | 77 164 | 81 739 |
+| Lohnstufe 5 | 48 531 | 49 168 | 49 974 | 50 973 | 52 177 | 53 614 | 55 298 | 57 254 | 59 503 | 62 064 | 64 968 | 68 232 | 71 885 | 75 947 | 80 449 |
+| Lohnstufe 4 | 47 763 | 48 390 | 49 184 | 50 165 | 51 350 | 52 761 | 54 419 | 56 343 | 58 556 | 61 075 | 63 930 | 67 142 | 70 735 | 74 731 | 79 158 |
+| Lohnstufe 3 | 46 994 | 47 612 | 48 393 | 49 356 | 50 522 | 51 908 | 53 540 | 55 432 | 57 608 | 60 085 | 62 892 | 66 052 | 69 584 | 73 514 | 77 866 |
+| Lohnstufe 2 | 46 228 | 46 834 | 47 601 | 48 549 | 49 695 | 51 058 | 52 661 | 54 523 | 56 661 | 59 096 | 61 856 | 64 962 | 68 434 | 72 298 | 76 578 |
+| Lohnstufe 1 | 45 462 | 46 056 | 46 809 | 47 741 | 48 867 | 50 208 | 51 781 | 53 613 | 55 714 | 58 106 | 60 820 | 63 871 | 67 284 | 71 082 | 75 289 |
 | Anlaufstufe 1 | 43 874 | 44 467 | 45 222 | 46 124 | 47 212 | 48 507 | 50 026 | 51 790 | 53 818 | 56 130 | 58 746 | 61 691 | 64 983 | 68 649 | 72 707 |
 | Anlaufstufe 2 | 42 282 | 42 855 | 43 582 | 44 480 | 45 558 | 46 805 | 48 268 | 49 966 | 51 922 | 54 149 | 56 671 | 59 511 | 62 683 | 66 215 | 70 128 |
 
-## Beträge der Lohnklassen
+# Beträge der Lohnklassen
 
 | Lohnklasse | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Leistungsstufe 6 | 114 393 | 121 833 | 129 980 | 138 867 | 148 539 | 159 027 | 170 378 | 182 630 | 195 821 | 209 996 | 225 196 | 241 467 |  |  |
-| Leistungsstufe 5 | 112 042 | 119 329 | 127 309 | 136 016 | 145 486 | 155 762 | 166 877 | 178 877 | 191 797 | 205 682 | 220 571 | 236 506 | 253 532 |  |
-| Leistungsstufe 4 | 110 478 | 116 827 | 124 636 | 133 161 | 142 432 | 152 492 | 163 375 | 175 123 | 187 773 | 201 367 | 215 945 | 231 545 | 248 213 | 265 990 |
-| Leistungsstufe 3 | 108 129 | 114 323 | 121 968 | 130 307 | 139 381 | 149 225 | 159 876 | 171 371 | 183 750 | 197 053 | 211 314 | 226 583 | 242 894 | 260 291 |
-| Leistungsstufe 2 | 105 778 | 111 819 | 119 296 | 127 453 | 136 329 | 145 957 | 156 375 | 167 619 | 179 727 | 192 737 | 206 690 | 221 621 | 237 577 | 254 589 |
-| Leistungsstufe 1 | 103 428 | 110 102 | 116 624 | 124 601 | 133 278 | 142 690 | 152 875 | 163 865 | 175 702 | 188 422 | 202 061 | 216 660 | 232 257 | 248 890 |
-| 1. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfahrungsstufe 8 | 101 077 | 107 601 | 113 955 | 121 747 | 130 226 | 139 421 | 149 373 | 160 113 | 171 679 | 184 108 | 197 435 | 211 700 | 226 938 | 243 192 |
-| Erfahrungsstufe 7 | 98 335 | 104 680 | 111 627 | 118 417 | 126 665 | 135 610 | 145 288 | 155 734 | 166 984 | 179 073 | 192 036 | 205 908 | 220 733 | 236 543 |
-| Erfahrungsstufe 6 | 95 593 | 101 759 | 108 510 | 115 088 | 123 103 | 131 796 | 141 202 | 151 358 | 162 290 | 174 037 | 186 638 | 200 120 | 214 528 | 229 892 |
-| Erfahrungsstufe 5 | 93 638 | 98 836 | 105 395 | 111 760 | 119 540 | 127 985 | 137 119 | 146 979 | 157 595 | 169 004 | 181 240 | 194 333 | 208 320 | 223 242 |
-| Erfahrungsstufe 4 | 90 895 | 95 918 | 102 277 | 109 219 | 115 981 | 124 173 | 133 037 | 142 601 | 152 902 | 163 970 | 175 840 | 188 544 | 202 117 | 216 593 |
-| Erfahrungsstufe 3 | 88 155 | 93 785 | 99 162 | 105 890 | 112 421 | 120 360 | 128 952 | 138 223 | 148 206 | 158 937 | 170 439 | 182 755 | 195 912 | 209 942 |
-| Erfahrungsstufe 2 | 85 410 | 90 866 | 96 048 | 102 560 | 109 648 | 116 548 | 124 865 | 133 845 | 143 513 | 153 903 | 165 041 | 176 968 | 189 706 | 203 292 |
-| Erfahrungsstufe 1 | 82 669 | 87 943 | 93 718 | 99 232 | 106 086 | 112 738 | 120 781 | 129 467 | 138 818 | 148 866 | 159 645 | 171 178 | 183 501 | 196 644 |
-| Erfahrungsstufe 0 | 79 927 | 85 024 | 90 601 | 95 903 | 102 528 | 109 711 | 116 698 | 125 089 | 134 126 | 143 834 | 154 246 | 165 388 | 177 297 | 189 993 |
+| Lohnstufe 29 | 114 393 | 121 833 | 129 980 | 138 867 | 148 539 | 159 027 | 170 378 | 182 630 | 195 821 | 209 996 | 225 196 | 241 467 |  |  |
+| Lohnstufe 28 | 113 218 | 120 581 | 128 645 | 137 442 | 147 013 | 157 395 | 168 628 | 180 754 | 193 809 | 207 839 | 222 884 | 238 987 |  |  |
+| Lohnstufe 27 | 112 042 | 119 329 | 127 309 | 136 016 | 145 486 | 155 762 | 166 877 | 178 877 | 191 797 | 205 682 | 220 571 | 236 506 | 253 532 |  |
+| Lohnstufe 26 | 111 260 | 118 078 | 125 973 | 134 589 | 143 959 | 154 127 | 165 126 | 177 000 | 189 785 | 203 525 | 218 258 | 234 026 | 250 873 |  |
+| Lohnstufe 25 | 110 478 | 116 827 | 124 636 | 133 161 | 142 432 | 152 492 | 163 375 | 175 123 | 187 773 | 201 367 | 215 945 | 231 545 | 248 213 | 265 990 |
+| Lohnstufe 24 | 109 304 | 115 575 | 123 302 | 131 734 | 140 907 | 150 859 | 161 626 | 173 247 | 185 762 | 199 210 | 213 630 | 229 064 | 245 554 | 263 141 |
+| Lohnstufe 23 | 108 129 | 114 323 | 121 968 | 130 307 | 139 381 | 149 225 | 159 876 | 171 371 | 183 750 | 197 053 | 211 314 | 226 583 | 242 894 | 260 291 |
+| Lohnstufe 22 | 106 954 | 113 071 | 120 632 | 128 880 | 137 855 | 147 591 | 158 126 | 169 495 | 181 739 | 194 895 | 209 002 | 224 102 | 240 236 | 257 440 |
+| Lohnstufe 21 | 105 778 | 111 819 | 119 296 | 127 453 | 136 329 | 145 957 | 156 375 | 167 619 | 179 727 | 192 737 | 206 690 | 221 621 | 237 577 | 254 589 |
+| Lohnstufe 20 | 104 603 | 110 961 | 117 960 | 126 027 | 134 804 | 144 324 | 154 625 | 165 742 | 177 715 | 190 580 | 204 376 | 219 141 | 234 917 | 251 740 |
+| Lohnstufe 19 | 103 428 | 110 102 | 116 624 | 124 601 | 133 278 | 142 690 | 152 875 | 163 865 | 175 702 | 188 422 | 202 061 | 216 660 | 232 257 | 248 890 |
+| Lohnstufe 18 | 102 253 | 108 852 | 115 290 | 123 174 | 131 752 | 141 056 | 151 124 | 161 989 | 173 691 | 186 265 | 199 748 | 214 180 | 229 598 | 246 041 |
+| Lohnstufe 17 | 101 077 | 107 601 | 113 955 | 121 747 | 130 226 | 139 421 | 149 373 | 160 113 | 171 679 | 184 108 | 197 435 | 211 700 | 226 938 | 243 192 |
+| Lohnstufe 16 | 99 706 | 106 141 | 112 791 | 120 082 | 128 446 | 137 516 | 147 331 | 157 924 | 169 332 | 181 591 | 194 736 | 208 804 | 223 836 | 239 868 |
+| Lohnstufe 15 | 98 335 | 104 680 | 111 627 | 118 417 | 126 665 | 135 610 | 145 288 | 155 734 | 166 984 | 179 073 | 192 036 | 205 908 | 220 733 | 236 543 |
+| Lohnstufe 14 | 96 964 | 103 220 | 110 069 | 116 753 | 124 884 | 133 703 | 143 245 | 153 546 | 164 637 | 176 555 | 189 337 | 203 014 | 217 631 | 233 218 |
+| Lohnstufe 13 | 95 593 | 101 759 | 108 510 | 115 088 | 123 103 | 131 796 | 141 202 | 151 358 | 162 290 | 174 037 | 186 638 | 200 120 | 214 528 | 229 892 |
+| Lohnstufe 12 | 94 616 | 100 298 | 106 953 | 113 424 | 121 322 | 129 891 | 139 161 | 149 169 | 159 943 | 171 521 | 183 939 | 197 227 | 211 424 | 226 567 |
+| Lohnstufe 11 | 93 638 | 98 836 | 105 395 | 111 760 | 119 540 | 127 985 | 137 119 | 146 979 | 157 595 | 169 004 | 181 240 | 194 333 | 208 320 | 223 242 |
+| Lohnstufe 10 | 92 267 | 97 377 | 103 836 | 110 490 | 117 761 | 126 079 | 135 078 | 144 790 | 155 249 | 166 487 | 178 540 | 191 439 | 205 219 | 219 918 |
+| Lohnstufe 9 | 90 895 | 95 918 | 102 277 | 109 219 | 115 981 | 124 173 | 133 037 | 142 601 | 152 902 | 163 970 | 175 840 | 188 544 | 202 117 | 216 593 |
+| Lohnstufe 8 | 89 525 | 94 852 | 100 720 | 107 555 | 114 201 | 122 267 | 130 995 | 140 412 | 150 554 | 161 454 | 173 140 | 185 650 | 199 015 | 213 268 |
+| Lohnstufe 7 | 88 155 | 93 785 | 99 162 | 105 890 | 112 421 | 120 360 | 128 952 | 138 223 | 148 206 | 158 937 | 170 439 | 182 755 | 195 912 | 209 942 |
+| Lohnstufe 6 | 86 783 | 92 326 | 97 605 | 104 225 | 111 035 | 118 454 | 126 909 | 136 034 | 145 860 | 156 420 | 167 740 | 179 862 | 192 809 | 206 617 |
+| Lohnstufe 5 | 85 410 | 90 866 | 96 048 | 102 560 | 109 648 | 116 548 | 124 865 | 133 845 | 143 513 | 153 903 | 165 041 | 176 968 | 189 706 | 203 292 |
+| Lohnstufe 4 | 84 040 | 89 405 | 94 883 | 100 896 | 107 867 | 114 643 | 122 823 | 131 656 | 141 166 | 151 385 | 162 343 | 174 073 | 186 604 | 199 968 |
+| Lohnstufe 3 | 82 669 | 87 943 | 93 718 | 99 232 | 106 086 | 112 738 | 120 781 | 129 467 | 138 818 | 148 866 | 159 645 | 171 178 | 183 501 | 196 644 |
+| Lohnstufe 2 | 81 298 | 86 484 | 92 160 | 97 568 | 104 307 | 111 225 | 118 740 | 127 278 | 136 472 | 146 350 | 156 946 | 168 283 | 180 399 | 193 319 |
+| Lohnstufe 1 | 79 927 | 85 024 | 90 601 | 95 903 | 102 528 | 109 711 | 116 698 | 125 089 | 134 126 | 143 834 | 154 246 | 165 388 | 177 297 | 189 993 |
 | Anlaufstufe 1 | 77 183 | 82 102 | 87 484 | 93 361 | 98 965 | 105 900 | 112 614 | 120 711 | 129 430 | 138 799 | 148 847 | 159 601 | 171 090 | 183 345 |
 | Anlaufstufe 2 | 74 442 | 79 180 | 84 371 | 90 032 | 95 404 | 102 087 | 109 317 | 116 333 | 124 735 | 133 765 | 143 447 | 153 811 | 164 886 | 176 695 |
 
@@ -2878,30 +2902,31 @@ Verwaltungsdirektor/in des Universitätsspitals
 [^2]: SR 412.10.
 [^3]: LS 177.11.
 [^4]: Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^5]: LS 177.21.
-[^6]: Eingefügt durch RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^7]: SR 220.
-[^8]: LS 177.10.
-[^9]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^10]: LS 432.11.
-[^11]: LS 432.111.
-[^12]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^13]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^14]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^15]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^16]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^17]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^18]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
-[^19]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^20]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
-[^21]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^22]: SR 832.20.
-[^23]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^24]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
-[^25]: Text siehe OS 55, 296.
-[^26]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^27]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^28]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^5]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft seit 1. Januar 2010.
+[^6]: LS 177.21.
+[^7]: Eingefügt durch RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^8]: SR 220.
+[^9]: LS 177.10.
+[^10]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^11]: LS 432.11.
+[^12]: LS 432.111.
+[^13]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^14]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^15]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^16]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^17]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^18]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^19]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
+[^20]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^21]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
+[^22]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^23]: SR 832.20.
+[^24]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^25]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
+[^26]: Text siehe OS 55, 296.
+[^27]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^28]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
 [^29]: Aufgehoben; OS 48, 389.
 [^30]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
 [^31]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^32]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
