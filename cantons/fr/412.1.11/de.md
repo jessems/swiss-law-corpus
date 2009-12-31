@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26993/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/26997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "pdf"
 ---
@@ -42,6 +42,11 @@ den folgenden Schulen fest:
 – Kollegium Gambach;
 – Kollegium Heilig Kreuz;
 – Kollegium des Südens.
+2. Aufnahme und Verteilung der Schülerinnen und Schüler
+Art. 2
+Aufnahme- und Übertrittsbedingungen
+1 Aufgenommen werden können Schülerinnen und Schüler, welche die
+Bedingungen erfüllen, die in den besonderen Bestimmungen über die
 
 1
 
@@ -49,22 +54,12 @@ Gymnasialausbildung – R
 
 412.1.11
 
-2. Aufnahme und Verteilung der Schülerinnen und Schüler
-Art. 2
-Aufnahme- und Übertrittsbedingungen
-1 Aufgenommen werden können Schülerinnen und Schüler, welche die
-Bedingungen erfüllen, die in den besonderen Bestimmungen über die
 Aufnahme und den Übertritt von den Orientierungsschulen in die
 Mittelschulen festgelegt sind.
 2 Schülerinnen und Schüler aus öffentlichen Schulen anderer Kantone
 können aufgenommen werden, wenn sie die Übertrittsbedingungen in
-entsprechende
-Klassen
-ihres
-Kantons
-erfüllen;
-allfälliger
-Nachholunterricht bleibt vorbehalten.
+entsprechende Klassen ihres Kantons erfüllen; allfälliger Nachholunterricht
+bleibt vorbehalten.
 3
 Der Übertritt aus Privatschulen wird vom Bestehen einer
 Aufnahmeprüfung abhängig gemacht; besondere Vereinbarungen bleiben
@@ -73,11 +68,14 @@ vorbehalten.
 können aufgenommen werden, wenn damit nicht eine Klasseneröffnung
 verbunden ist; besondere Vereinbarungen bleiben vorbehalten.
 Art. 3
+
 Gesuche
+
 1 Die Aufnahmegesuche sind an die Rektorenkonferenz zu richten.
 2 Informationen über die Aufnahmegesuche, insbesondere was die
 Anmeldefrist betrifft, werden von der Direktion für Erziehung, Kultur und
 Sport im Januar im Amtsblatt veröffentlicht.
+
 Art. 4
 Entscheid
 Die Rektorenkonferenz entscheidet über die Aufnahme in die kantonalen
@@ -91,25 +89,24 @@ grundsätzlich das Kollegium des Südens, wo, unter Vorbehalt der
 Bestimmungen über den Spracherwerb, der Unterricht auf französisch
 erteilt wird.
 b) Die übrigen Schülerinnen und Schüler werden auf die Kollegien Sankt
-Michael, Heilig Kreuz und Gambach verteilt, in denen der Unterricht
-in beiden Amtssprachen des Kantons erteilt wird.
-
+Michael, Heilig Kreuz und Gambach verteilt, in denen der Unterricht in
+beiden Amtssprachen des Kantons erteilt wird.
+2 Bei der Verteilung der Schülerinnen und Schüler werden berücksichtigt:
+a) die Aufteilung der Schwerpunktfächer unter den Kollegien der Stadt
+Freiburg;
+b) die Aufnahmekapazität jedes Kollegiums;
+c) soweit möglich der Wohnort der Schülerin oder des Schülers und der
+Anschluss an die öffentlichen Verkehrsmittel.
 2
 
 Gymnasialausbildung – R
 
 412.1.11
 
-2 Bei der Verteilung der Schülerinnen und Schüler werden berücksichtigt:
-
-a) die Aufteilung der Schwerpunktfächer unter den Kollegien der Stadt
-Freiburg;
-b) die Aufnahmekapazität jedes Kollegiums;
-c) soweit möglich der Wohnort der Schülerin oder des Schülers und der
-Anschluss an die öffentlichen Verkehrsmittel.
 3 Die globale Verteilung der Schülerinnen und Schüler auf die kantonalen
-Kollegien wird jedes Jahr von der Rektorenkonferenz beschlossen. Sie
-wird der Direktion zur Genehmigung vorgelegt.
+
+Kollegien wird jedes Jahr von der Rektorenkonferenz beschlossen. Sie wird
+der Direktion zur Genehmigung vorgelegt.
 Art. 6
 
 Mitteilung und Entscheid
@@ -125,14 +122,19 @@ Entscheid sofort den Eltern, der mündigen Schülerin oder dem mündigen
 Schüler mit, ohne den Entscheid über die Verteilung der Schülerinnen und
 Schüler auf die Kollegien abzuwarten.
 Art. 7
+
 Aufnahme während des Schuljahrs
-1 Die Rektorin oder der Rektor eines Kollegiums entscheidet über die
+
+1 Die
+
+Rektorin oder der Rektor eines Kollegiums entscheidet über die
 Aufnahme während des Schuljahres.
 2 Für ihren Entscheid berücksichtigten sie die von der Direktion
 gutgeheissene Verteilung der Schülerinnen und Schüler.
 3. Lehrpläne
 Art. 8
 Allgemeines
+1
 Der
 mit
 einer
@@ -141,58 +143,75 @@ Perspektive
 konzipierte
 Gymnasiallehrplan umfasst:
 a) die Grundlagenfächer:
-– 1. Sprache (Erstsprache): Französisch oder Deutsch, je nach
-sprachlicher Abteilung;
-– 2. Sprache (zweite Landessprache): Deutsch oder Französisch, je
-nach sprachlicher Abteilung;
-
-1
-
+– Im
+Studienbereich
+Sprachen:
+Die
+1.
+Sprache
+oder
+Unterrichtssprache (Deutsch oder Französisch, je nach sprachlicher
+Abteilung), die 2. Sprache (die Partnersprache, entweder
+Französisch oder Deutsch, je nach sprachlicher Abteilung), die 3.
+Sprache (Englisch oder Italienisch oder Latein);
+– Im Studienbereich Mathematik und Naturwissenschaften:
+Mathematik, Physik, Chemie und Biologie;
+– Im Studienbereich Humanwissenschaften: Geschichte, Geografie
+und Philosophie;
+– Im Studienbereich Kunst: Bildnerisches Gestalten oder Musik;
+b) das Schwerpunktfach, das unter folgenden Fächern ausgewählt werden
+kann: Latein I (Anfänger), Latein II (Fortgeschrittene), Griechisch,
 3
 
 Gymnasialausbildung – R
 
 412.1.11
 
-–
-–
-–
-–
-
-Englisch oder Italienisch oder Latein (3. Sprache);
-Mathematik;
-Bereich der Naturwissenschaften: Physik, Biologie und Chemie;
-Bereich
-Geistesund
-Sozialwissenschaften:
-Geschichte,
-Geographie, Wirtschaft und Recht;
-– Kunst: Bildnerisches Gestalten oder Musik;
-b) das Schwerpunktfach, also eines der folgenden Fächer: Latein I
-(Anfänger), Latein II (Fortgeschrittene), Griechisch, Italienisch,
-Spanisch, Englisch, Physik und Anwendungen der Mathematik,
-Biologie und Chemie, Wirtschaft und Recht, Bildnerisches Gestalten,
-Musik;
-c) das Ergänzungsfach, also eines der folgenden Fächer: Physik, Chemie,
-Biologie, Anwendungen der Mathematik, Geschichte, Geographie,
-Philosophie und Pädagogik, Religionskunde, Bildnerisches Gestalten,
+Italienisch, Spanisch, Englisch, Physik und Anwendungen der
+Mathematik, Biologie und Chemie, Wirtschaft und Recht, Bildnerisches
+Gestalten, Musik;
+c) das Ergänzungsfach, das unter folgenden Fächern ausgewählt werden
+kann: Physik, Chemie, Biologie, Anwendungen der Mathematik,
+Informatik, Geschichte, Geografie, Philosophie, Wirtschaft und Recht,
+Psychologie und Pädagogik, Religionskunde, Bildnerisches Gestalten,
 Musik, Sport;
-d) die kantonalen Fächer: Philosophie, Religionskunde, Informatik,
-Englisch;
+d) andere
+Fächer:
+Einführung
+in
+Wirtschaft
+und
+Recht,
+Bürokommunikation, Religionskunde;
 e) Sport.
-2 Die Fächergruppen werden integriert nach Bereichen oder, falls dies nicht
-sofort möglich ist, in enger Koordination unterrichtet.
-3 Der Lehrplan umfasst ebenfalls den Unterricht der Freifächer,
-insbesondere den Basisunterricht in Englisch und fakultatives Italienisch.
+1bis
+Die Direktion erstellt die wöchentliche Stundentafel unter
+Berücksichtigung der unterschiedlichen Unterrichtszeitspannen der
+verschiedenen Studienbereiche gemäss Artikel 11 MAR.
+2 Im Studienbereich Mathematik und Naturwissenschaften und in
+demjenigen der Humanwissenschaften werden die Fächer in enger
+Koordination unterrichtet, um den fächerübergreifenden Unterricht zu
+fördern.
+2bis Gemäss den
+Richtlinien der Direktion führen die Schulen
+interdisziplinäre Projekte ein und unterstützen solche.
+3 Der Lehrplan umfasst ebenfalls den Unterricht der Freifächer, namentlich
+den Basisunterricht in Englisch und Italienisch, für diejenigen Schülerinnen
+und Schüler, welche diese Fächer weder als Grundlagenfächer noch als
+Schwerpunktfach gewählt haben.
 Art. 9
+
 Grundsätze für die Auswahl
-1 Eine Sprache, die als Grundlagenfach belegt wird, kann nicht als
+
+1
+
+Eine Sprache, die als Grundlagenfach belegt wird, kann nicht als
 Schwerpunktfach gewählt werden.
 2 Es kann nicht das gleiche Fach als Schwerpunktfach und Ergänzungsfach
 gewählt werden.
-3 Wer Musik oder Bildnerisches Gestalten als Schwerpunktfach wählt,
-kann weder Musik noch Bildnerisches Gestalten, noch Sport als
-Ergänzungsfach wählen.
+3 Wer Musik oder Bildnerisches Gestalten als Schwerpunktfach wählt, kann
+weder Musik noch Bildnerisches Gestalten, noch Sport als Ergänzungsfach
+wählen.
 4 Mathematik wird auf zwei Niveaus unterrichtet, Standard und Plus. Nur
 wer den Unterricht in Mathematik Plus besucht, kann Physik und
 Anwendungen der Mathematik als Schwerpunktfach belegen.
@@ -205,24 +224,28 @@ Gymnasialausbildung – R
 
 412.1.11
 
-6 Die Schülerinnen und Schüler, die Englisch weder als Grundlagenfach
-
-noch als Schwerpunktfach gewählt haben, können dieses Fach als
-kantonales Fach wählen; in diesem Fall müssen sie Philosophie als
-Ergänzungsfach wählen.
+6…
 
 Art. 10
+
 Maturaarbeit
+
 1 Jede Schülerin und jeder Schüler muss allein oder in Gruppenarbeit eine
+
 Maturaarbeit ausführen.
 2 Es handelt sich dabei um eine selbständige Arbeit eines gewissen
 Umfangs, die in einem Exposé oder einem schriftlichen Kommentar und
 einer mündlichen Präsentation besteht.
 3 Die Modalitäten für die Ausführung der Maturaarbeit werden von der
 Direktion festgelegt.
+4 Bei der Maturaarbeit werden die Projektumsetzung, die schriftliche Arbeit
+und die mündliche Präsentation bewertet und benotet.
 Art. 11
+
 Zweisprachigkeit
+
 1 Jedes Kollegium bietet den Schülerinnen und Schülern die Möglichkeit,
+
 an Aktivitäten teilzunehmen, die mit dem Gebrauch der anderen
 Amtssprache des Kantons verbunden sind.
 2 Eine zweisprachige Ausbildung nach den Kriterien für die Erlangung des
@@ -230,7 +253,9 @@ Vermerks «zweisprachig» wird den Schülerinnen und Schülern, die dies
 wünschen, angeboten. Die Bedingungen für diese Ausbildung werden von
 der Direktion festgelegt.
 Art. 12
+
 Künstler- und Sporttalente
+
 Für Künstlertalente und Spitzensportlerinnen und -sportler trifft die
 Rektorin oder der Rektor gemäss den Richtlinien der Direktion
 Massnahmen, die es gestatten, dass die Ausübung einer hochstehenden
@@ -238,50 +263,37 @@ künstlerischen oder sportlichen Tätigkeit mit der Ausbildung besser
 vereinbar ist.
 4. Beförderung im Gymnasialunterricht
 Art. 13
-
 Unterrichtsfächer
-
-1 Folgende Unterrichtsfächer sind für die Beförderung von einer Stufe in
-
-die nächste relevant:
-1. Erstsprache;
-2. zweite Landessprache;
-3. 3. Sprache;
-
+1 Für die Beförderung in die nächsthöhere Stufe sind alle Unterrichtsfächer
+nach Artikel 8 Abs. 1 Bst. a–d massgebend.
+2 Der Sport wird benotet; diese Note steht im Zeugnis, sie wird jedoch
+weder für die Beförderung noch beim Durchschnitt berücksichtigt.
+Art. 14
+Bewertung
+1 Die Leistungen und die Arbeit der Schülerinnen und Schüler werden
+kontinuierlich anhand von Noten bewertet. Die beste Note ist 6, die
 5
 
 Gymnasialausbildung – R
 
 412.1.11
 
-4. Mathematik;
-5. die Fächer der Naturwissenschaften;
-6. die Fächer der Geistes- und Sozialwissenschaften;
-7. Bildnerisches Gestalten und Musik;
-8. Schwerpunktfach;
-9. Ergänzungsfach;
-10. die kantonalen Fächer.
-2 Der Sport wird benotet; diese Note steht im Zeugnis, sie wird jedoch
-weder für die Beförderung noch beim Durchschnitt berücksichtigt.
-Art. 14
-Bewertung
-Leistungen und die Arbeit der Schülerinnen und Schüler werden
-kontinuierlich anhand von Noten bewertet. Die beste Note ist 6, die
-schlechteste 1. Die Note 4 und die Noten darüber sind genügend; die
-Noten unter 4 sind ungenügend.
+schlechteste 1. Die Note 4 und die Noten darüber sind genügend; die Noten
+unter 4 sind ungenügend.
 2 Die Fächer gemäss Artikel 8 dieses Reglements werden mit Noten
 bewertet.
-1 Die
-
 Art. 15
+
 Jahresnote und Zwischenzeugnis
+
 1 In jedem Fach ist die Jahresnote der Durchschnitt aller von der Schülerin
+
 oder vom Schüler während des Jahres erzielten Resultate. Sie wird in
 ganzen und halben Punkten ausgedrückt.
 2 Bei der Berechnung dieser Note kann die Lehrperson aber auch die
-Entwicklung der Ergebnisse der Schülerin oder des Schülers, die
-Fähigkeit, dem Unterricht in der höheren Stufe zu folgen, und die
-Schularbeit während des Jahres berücksichtigen.
+Entwicklung der Ergebnisse der Schülerin oder des Schülers, die Fähigkeit,
+dem Unterricht in der höheren Stufe zu folgen, und die Schularbeit während
+des Jahres berücksichtigen.
 3 Für die jährliche Beförderung wird eine Note für jedes unterrichtete Fach
 erteilt.
 4 Bei den Schwerpunktfächern, die mehrere Fächer umfassen, wird der
@@ -290,15 +302,12 @@ berechnet.
 5 Ein informatives Zwischenzeugnis wird am Ende des ersten Semesters
 erteilt.
 Art. 16
+
 Beförderungsbedingungen
+
 1 Die Beförderung am Ende des 1. und 2. Jahres in die nächsthöhere Stufe
+
 ist erreicht, wenn:
-6
-
-Gymnasialausbildung – R
-
-412.1.11
-
 a) der allgemeine Durchschnitt in allen Fächern mindestens 4,00 beträgt;
 b) der Durchschnitt in der Erstsprache, der zweiten Landessprache und in
 Mathematik mindestens 4,00 beträgt;
@@ -313,6 +322,13 @@ wenn:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben
 (Grundsatz der doppelten Kompensation);
+
+6
+
+Gymnasialausbildung – R
+
+412.1.11
+
 b) der Durchschnitt der Fächer Erstsprache, zweite Landessprache,
 Mathematik und Schwerpunktfach mindestens 4,00 beträgt;
 c) bei den Noten, die für den allgemeinen Durchschnitt mitgerechnet
@@ -330,29 +346,25 @@ Krankheitsgründen oder bei Umständen, auf die die Schülerin oder der
 Schüler keinen Einfluss hat, die Ergebnisse nicht den Bedingungen nach
 Artikel 16 entsprechen.
 Art. 19
+
 Wiederholung einer Klasse
-Während der Gymnasialausbildung kann nur einmal eine Stufe
-wiederholt werden. Bei einem Misserfolg an der Schlussprüfung kann
-jedoch die letzte Stufe wiederholt werden, auch wenn die Schülerin oder
-der Schüler bereits eine Stufe wiederholt hat.
 
-1
+1 Während der Gymnasialausbildung kann nur einmal eine Stufe wiederholt
 
-7
-
-Gymnasialausbildung – R
-
-412.1.11
-
+werden. Bei einem Misserfolg an der Schlussprüfung kann jedoch die letzte
+Stufe wiederholt werden, auch wenn die Schülerin oder der Schüler bereits
+eine Stufe wiederholt hat.
 2 Die Wiederholung einer Stufe wird in den Fällen verweigert, in denen die
-
 unter Artikel 16 dieses Reglements erwähnten Durchschnitte 3,50 nicht
 erreichen.
 3 Die Rektorin oder der Rektor entscheidet über die Fälle höherer Gewalt,
 die insbesondere durch Krankheit oder Unfall verursacht sein können.
 Art. 20
+
 Richtungswechsel
+
 1 Ausser bei ausserordentlichen Umständen können die Schülerinnen und
+
 Schüler, die das wünschen, das Schwerpunktfach, ein Grundlagenfach
 (zweite Landessprache, 3. Sprache, Kunst) oder das Mathematikniveau nur
 am Ende des ersten Ausbildungsjahres im betreffenden Fach wechseln. In
@@ -362,10 +374,17 @@ nächsthöhere Stufe die Richtung wechseln, wenn sie befördert wurden. Sie
 müssen zudem den Beweis erbringen, dass sie fähig sind, dort ihre
 Ausbildung erfolgreich weiterzuführen. Die Rektorin oder der Rektor
 entscheidet in jedem einzelnen Fall.
+
+7
+
+Gymnasialausbildung – R
+
+412.1.11
+
 5. Selbständigkeit und Verantwortung
 Art. 21
-1 Die Kollegien und Gymnasialausbildungen werden so organisiert, dass
-die Selbständigkeit der Schülerinnen und Schüler und ihr Sinn für
+1 Die Kollegien und Gymnasialausbildungen werden so organisiert, dass die
+Selbständigkeit der Schülerinnen und Schüler und ihr Sinn für
 Verantwortung
 und
 Solidarität
@@ -376,20 +395,15 @@ Aufmerksamkeit wird ihrer Fähigkeit zur Gruppenarbeit gewidmet.
 2 In diesem Sinn nehmen alle Schülerinnen und Schüler aktiv am
 Kollegiumsleben teil und engagieren sich, ihre Pflichten mit seriöser und
 regelmässiger Arbeit zu erfüllen.
-3 Alle Schülerinnen und Schüler verpflichten sich, ein Verhalten an den
-Tag zu legen, das der Achtung vor dem Mitmenschen entspricht und ein
+3 Alle Schülerinnen und Schüler verpflichten sich, ein Verhalten an den Tag
+zu legen, das der Achtung vor dem Mitmenschen entspricht und ein
 arbeitsförderndes Klima im Kollegium und in ihrer Klasse begünstigt.
 Art. 22
+
 Internes Reglement
+
 Jedes Kollegium erlässt ein internes Reglement, das der Genehmigung
 durch die Direktion bedarf.
-
-8
-
-Gymnasialausbildung – R
-
-412.1.11
-
 6. Verkauf von Waren und Veröffentlichungen
 Art. 23
 Bewilligung
@@ -404,11 +418,22 @@ verletzend, beleidigend noch verleumdend sein.
 Schulgelände untersagt.
 7. Rechtsmittel
 Art. 24
+
 Zulassungsentscheide
-1 Innert 10 Tagen nach Mitteilung kann bei der Rektorenkonferenz
+
+1
+
+Innert 10 Tagen nach Mitteilung kann bei der Rektorenkonferenz
 Einsprache erhoben werden:
 a) gegen den Entscheid über die Zulassung an ein bestimmtes Kollegium
 (Art. 6 Abs. 1 dieses Reglements);
+
+8
+
+Gymnasialausbildung – R
+
+412.1.11
+
 b) gegen den Entscheid über die Nichtzulassung (Art. 6 Abs. 2 dieses
 Reglements).
 2 Gegen den neuen Entscheid der Rektorenkonferenz kann innert 10 Tagen
@@ -424,30 +449,29 @@ Einsprache erhoben werden.
 2 Gegen den neuen Entscheid der Rektorin oder des Rektors kann innert 10
 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
 8. Schlussbestimmungen
-
 Art. 26
+
 Aufhebung bisherigen Rechts
-Das Reglement vom 10. Juli 1987 für die Schüler der kantonalen Kollegien
-(SGF 412.1.13) gilt für die Schülerinnen und Schüler, die ihre
-9
 
-Gymnasialausbildung – R
-
-412.1.11
-
-Gymnasialausbildung nach den Bestimmungen der Verordnung vom 22.
-Mai 1968 über die Anerkennung von Maturitätsausweisen, revidiert am 1.
-Oktober 1987, (MAV) absolvieren. Es tritt am 1. Januar 2002 ausser Kraft
-und wird aufgehoben.
-Art. 27–31
+…
+Art. 27
+Übergangsbestimmungen
+Für Schülerinnen und Schüler, die im Schuljahr
+Abschlussklasse besuchen, gilt bisheriges Recht.
+Art. 28–31
 ...
+Art. 32
+
+2009/10
+
+die
 
 Übergangsbestimmungen
-
-Art. 32
 Inkrafttreten und Veröffentlichung
+
 1 Dieses Reglement tritt am 15. August 1998 in Kraft.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
-10
+9
