@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179395/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/179396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
@@ -26,20 +26,16 @@ décrète ce qui suit :
 Titre I Champ d'application, hiérarchie des normes et autorité compétente
 Art. 1 Champ d'application
 La présente loi est applicable à la perception des impôts, rappels d'impôt, amendes et frais régis par les lois suivantes :
-a) la loi générale sur les contributions publiques (LCP), du 9 novembre 1887, 1 re partie, titres I, II et IV, 2 e partie, titre II, à l'exception de l'article 293, lettre C, et 4 e partie, titre I;
-b) la loi sur l'imposition des personnes physiques – Objet de l'impôt – Assujettissement à l'impôt (LIPP-I), du 22 septembre 2000;
-c) la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000;
-d) la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000;
-e) la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000;
-f) la loi sur l'imposition des personnes morales (LIPM), du 23 septembre 1994;
-g) la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à froid (LIPPV), du 22 septembre 2000;
-h) la loi de procédure fiscale, du 4 octobre 2001 (ci-après : loi de procédure fiscale).
+a) la loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie, titres I, II et IV, 2 e partie, titre II, à l'exception de l'article 293, lettre C, et 4 e partie, titre I;
+b) la loi sur l’imposition des personnes physiques, du 27 septembre 2009; (1)
+c) la loi sur l'imposition des personnes morales, du 23 septembre 1994; (1)
+d) la loi de procédure fiscale, du 4 octobre 2001 (ci-après : la loi de procédure fiscale). (1)
 Art. 2 Hiérarchie des normes
 1 Les dispositions spéciales contenues dans d'autres lois cantonales sont applicables si elles dérogent à la présente loi.
 2 Les dispositions de la loi de procédure fiscale, contenues dans la 1 re partie et la 2 e partie, titres I et II et IV à VI, sont applicables à la procédure de perception, pour autant que la
 présente loi n'y déroge pas.
 Art. 3 Autorité compétente
-Le département des finances (ci-après : le département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des
+Le département des finances (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des
 intérêts régis par celle-ci.
 
 Titre II Perception des impôts périodiques
@@ -47,9 +43,9 @@ Chapitre I Perception provisoire
 Section 1 Principe
 Art. 4 Impôts périodiques des personnes physiques et des personnes morales
 1 Durant la période fiscale, les impôts cantonaux et communaux annuels sur le revenu et la fortune des personnes physiques, y compris les centimes additionnels, la taxe personnelle
-et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes physiques) ainsi que les impôts cantonaux et communaux annuels sur le bénéfice et le capital
-des personnes morales, y compris les centimes additionnels, et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes morales), sont perçus à titre
-provisoire, sous forme d'acomptes.
+et l’impôt immobilier complémentaire (ci‑après : les impôts périodiques des personnes physiques) ainsi que les impôts cantonaux et communaux annuels sur le bénéfice et le capital des
+personnes morales, y compris les centimes additionnels, et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes morales), sont perçus à titre provisoire,
+sous forme d'acomptes.
 2 Les acomptes sont perçus sur la base d'un calcul provisoire de l'impôt communiqué au contribuable sous la forme d'une facture d'acomptes. Les procédures de réclamation et de
 recours ne sont pas ouvertes contre la facture d'acomptes.
 
@@ -90,11 +86,11 @@ montants payés.
 respectivement et au plus tard jusqu'au terme général d'échéance.
 4 Durant la période mentionnée à l'alinéa 3, il est tenu compte des versements volontaires, à la date du paiement, et des transferts de crédits, à la date du transfert.
 5 Le Conseil d'Etat fixe, par voie réglementaire, les modalités d'application de la présente disposition.
-
 Art. 10 Recalcul des intérêts sur acomptes
 1 Lorsque le montant de l'impôt qui découle d'une décision ou d'un jugement entrés en force est inférieur à celui facturé au titre d'acomptes, l'intérêt est calculé dans les limites des
 acomptes recalculés selon le montant de l'impôt.
 2 Lorsque le contribuable a obtenu la diminution ou la suppression de ses acomptes et que le montant de l'impôt est supérieur au montant total des acomptes ainsi modifiés, l'intérêt est
+
 calculé en tenant compte des acomptes recalculés selon le montant de l'impôt, mais au plus selon celui des acomptes facturés initialement.
 
 Section 4 Décompte intermédiaire
@@ -172,11 +168,11 @@ Art. 21 Bases de la perception
 Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçus sur la base d’une décision de taxation ou d'un prononcé.
 Art. 22 Contenu de la décision
 1 La décision de taxation et le prononcé sont intitulés « bordereau ».
-
 2 Lebordereau contient notamment la désignation des impôts, rappels d’impôt, amendes, intérêts et frais que le contribuable doit acquitter, leur échéance et leur délai de paiement,
 ainsi que les éléments prévus à l'article 36, alinéas 2 et 3, de la loi de procédure fiscale.
 3 Chaque impôt, y compris les intérêts et les frais y relatifs, fait l'objet d'un bordereau séparé. De même en est-il du rappel d'impôt et des intérêts moratoires qui y sont liés et de
 l'amende prononcée suite à une procédure de soustraction, y compris les frais résultant de la procédure pénale.
+
 4 La décision de taxation et le prononcé indiquent les voies de droit et les délais y relatifs.
 
 Chapitre II Echéance, délais de paiement et de remboursement
@@ -253,7 +249,6 @@ Art. 32 Restitution : montants payés par erreur
 2 La demande en restitution doit être adressée au département des finances, dans les cinq ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la
 restitution s'éteint dix ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et l'interruption de la prescription.
-
 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé l’article 29.
 5 Le rejet de la demande de restitution ouvre les mêmes voies de droit qu'une décision de taxation.
 6 Les montants restitués portent intérêt rémunératoire s'ils ne sont pas remboursés dans les 30 jours dès la date du paiement fait par erreur.
@@ -335,12 +330,12 @@ Art. 42 Prescription du droit de percevoir l'impôt
 prononcé ou du jugement.
 2 Pour la suspension et l'interruption de la prescription, l'article 22, alinéas 2 et 3, de la loi de procédure fiscale s'applique par analogie.
 3 La prescription est acquise dans tous les cas dix ans à compter de la fin de l'année au cours de laquelle la décision, le prononcé ou le jugement sont entrés en force.
-
 Art. 43 Réclamation et recours
 A moins que la présente loi ne contienne des dispositions spéciales, toutes les décisions contenues dans celle-ci peuvent faire l'objet d'une réclamation et d'un recours aux mêmes
 conditions qu'une décision de taxation.
 
 Titre VII Dispositions finales et transitoires
+
 Art. 44 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 45 Clause abrogatoire
@@ -357,10 +352,18 @@ D 3 18
 L relative à la perception et aux garanties des impôts des personnes physiques et des personnes
 morales
 
-Modification : néant
-
 Date d'adoption
-26.06.2008
 
 Entrée en vigueur
+
+26.06.2008
+
 01.01.2009
+
+27.09.2009
+
+01.01.2010
+
+Modifications :
+1. n.t. : 1/b;
+a. : 1/c-e, 1/g ( d. : 1/f-h >> 1/c-d)
