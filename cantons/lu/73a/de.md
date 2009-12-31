@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59999/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ G 2002 379
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (36KB)
 
 Rechtstext
 
@@ -43,15 +43,19 @@ HTML
 
 PDF (156KB)
 
-Anhang 1 (665KB)
+Anhang 1 (1389KB)
 Anhang 2 (34KB)
 Anhang 3 (36KB)
 Anhang 4 (13KB)
 Anhang 5 (26KB)
 Anhang 6 (15KB)
 
-Tabelle der Änderungen der Besoldungsverordnung für das Staatspersonal vom 24. September
-2002 (G 2002 379)
+Hinweise
+
+Erlass ändert per 1. Januar 2011
+
+Tabelle der Änderungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002
+(G 2002 379)
 Nr. der
 Änderung
 
@@ -120,8 +124,6 @@ geändert
 geändert
 geändert
 geändert
-
-1
 
 SRL Nr. 73a
 Besoldungsverordnung
@@ -935,12 +937,9 @@ Leitung Teilbereich Polizei
 90
 92
 
-16
+I/(II)
+I
 
-Funktionsraster: allealle
-Funktionskategorien
-Funktionsraster:
-Funktionskategorien
 FG
 III
 III
@@ -975,6 +974,11 @@ II
 II
 II
 II
+
+Führungsfunktionen mit spezialisierter Fachbearbeitung
+Führungsfunktionen mit mehreren Fachbereichen
+
+FG I
 
 Funktion
 Assistenzfunktionen Hauswirtschaft und Restauration
@@ -1011,18 +1015,39 @@ Spezialisierte Fachbearbeitung
 Leitung Fachbereich
 Leitung spezialisierter Fachbereich
 
-Klassen
-1-4
-1-4
-2-4
-2-5
-4-5
-
 1
 
 2
 
 3
+
+Legende
+FG
+Funktionsgruppe
+
+13-16
+15-18
+
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+10-13
+10-13
+10-13
+13-16
+
+6-8
+7-10
+7-10
+7-10
+7-10
+8-10
+8-10
 
 4-7
 4-7
@@ -1033,39 +1058,18 @@ Klassen
 5-8
 5-8
 5-8
-6-8
-7-10
-7-10
-7-10
-7-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-10-13
-10-13
-10-13
-13-16
 
-FG I
-I/(II)
-I
+Klassen
+1-4
+1-4
+2-4
+2-5
+4-5
 
-Führungsfunktionen mit spezialisierter Fachbearbeitung
-Führungsfunktionen mit mehreren Fachbereichen
-
-13-16
-15-18
-Legende
-FG
-Funktionsgruppe
-
+Funktionsraster: allealle
+Funktionskategorien
+Funktionsraster:
+Funktionskategorien
 4
 
 5
@@ -1096,71 +1100,67 @@ Funktionsgruppe
 
 18
 
-Funktionsraster:
-Allgemeine
-und Führungsfunktionen
-Funktionsraster: a. a.
-Allgemeine
-und Führungsfunktionen
-FG
-
-Funktion
-
-Klassen
-
-III
-
-Büroassistenz
-
-2-5
-
-III
+16
 
 Sachbearbeitung
 
-5-8
-
-III
-
 Fachbearbeitung
-
-8-10
-
-II
 
 Spezialisierte Fachbearbeitung
 
-10-13
-
-III
-
 Leitung Sachbereich
-
-7-10
-
-II
 
 Leitung Fachbereich
 
-10-13
+Leitung spezialisierter Fachbereich
+
+III
+
+III
 
 II
 
-Leitung spezialisierter Fachbereich
+III
 
-13-16
+II
 
-I/(II)
-
-Führungsfunktionen mit spezialisierter Fachbearbeitung
-
-13-16
+II
 
 I
 
 Führungsfunktionen mit mehreren Fachbereichen
 
+Führungsfunktionen mit spezialisierter Fachbearbeitung
+
+Büroassistenz
+
+III
+
+I/(II)
+
+Funktion
+
+FG
+
 15-18
+
+13-16
+
+13-16
+
+10-13
+
+7-10
+
+10-13
+
+8-10
+
+5-8
+
+2-5
+
+Klassen
 
 1
 
@@ -1168,6 +1168,12 @@ Führungsfunktionen mit mehreren Fachbereichen
 
 3
 
+Funktionsraster:
+Allgemeine
+und Führungsfunktionen
+Funktionsraster: a. a.
+Allgemeine
+und Führungsfunktionen
 4
 
 5
@@ -1688,7 +1694,8 @@ Dienststelle
 Wie LK 12, jedoch zusätzlich:
 – Mitarbeit in komplexen, departementsübergreifenden Projekten
 – Bearbeitung von komplexen
-departementsübergreifenden Aufgaben
+departementsübergreifenden
+Aufgaben
 – Führen von schwierigen Verhandlungen
 – Erstellen von komplexen Entscheidungsgrundlagen von grosser Tragweite
 
@@ -2340,37 +2347,35 @@ Besonderes:
 
 Besonderes:
 
-FG
-
 Funktion
-
-Klassen
-
-III
 
 Betreuungsassistenz
 
-4-5
-
-III
-
 Mitarbeit Betreuung und Beratung
-
-5-8
-
-III
 
 Sozialpädagogik
 
-8-10
+Sozialarbeit
+
+FG
 
 III
 
-Sozialarbeit
+III
+
+III
+
+III
 
 8-10
 
-36
+8-10
+
+5-8
+
+4-5
+
+Klassen
 
 Funktionsraster:
 Betreuung
@@ -2413,6 +2418,8 @@ und Beratung
 17
 
 18
+
+36
 
 37
 Funktionskette Betreuungsassistenz
@@ -2540,7 +2547,8 @@ wie LK 5
 hohe psychische und erhebliche
 physische Beanspruchung
 teilweise unregelmässige Arbeitszeit
-teilweise leicht erschwerende Umgebungseinflüsse
+teilweise leicht erschwerende
+Umgebungseinflüsse
 
 39
 
@@ -2850,76 +2858,75 @@ teilweise unregelmässige Arbeitszeiten
 teilweise leicht erschwerende
 Umgebungseinflüsse
 
-44
+Funktion
+
+Pflege- und Betreuungsassistenz
+
+Pflege und Betreuung mit Fähigkeitszeugnis
+
+Pflege und Betreuung mit Diplom
+
+Spezialisierte Pflege und Betreuung
+
+Leitung eines Pflege- und Betreuungsbereichs
+
+Praktische Lehrtätigkeit in der Pflege und Betreuung
+
+Medizinische Therapie und Beratung
+
+Spezialisierte medizinische Therapie und Beratung
+
+Medizinische Technik
+
+Gruppenleitung medizinische Therapie, Technik und Beratung
+
+FG
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
 
 Funktionsraster: c. Gesundheit
 Funktionsraster:
 c. Gesundheit
-FG
 
-Funktion
+8-10
 
-Klassen
+5-8
 
-III
+8-10
 
-Pflege- und Betreuungsassistenz
+5-8
 
-2-4
+8-10
 
-III
+8-10
 
-Pflege und Betreuung mit Fähigkeitszeugnis
-
-5-6
-
-III
-
-Pflege und Betreuung mit Diplom
+8-10
 
 6-8
 
-III
+5-6
 
-Spezialisierte Pflege und Betreuung
+2-4
 
-8-10
-
-III
-
-Leitung eines Pflege- und Betreuungsbereichs
-
-8-10
-
-III
-
-Praktische Lehrtätigkeit in der Pflege und Betreuung
-
-8-10
-
-III
-
-Medizinische Therapie und Beratung
-
-5-8
-
-III
-
-Spezialisierte medizinische Therapie und Beratung
-
-8-10
-
-III
-
-Medizinische Technik
-
-5-8
-
-III
-
-Gruppenleitung medizinische Therapie, Technik und Beratung
-
-8-10
+Klassen
 
 1
 
@@ -3030,8 +3037,7 @@ häufig unregelmässige Arbeitszeit
 
 gewisse psychische Beanspruchung
 erhebliche physische Beanspruchung
-teilweise leicht erschwerende
-Umgebungseinflüsse
+teilweise leicht erschwerende Umgebungseinflüsse
 häufig unregelmässige Arbeitszeit
 
 47
@@ -3119,8 +3125,6 @@ teilweise leicht erschwerende
 Umgebungseinflüsse
 unregelmässige und beschränkt
 planbare Arbeitszeit
-
-49
 
 50
 Funktionskette Pflege und Betreuung mit Diplom
@@ -3976,69 +3980,59 @@ Besonderes:
 erhebliche psychische und physische
 Beanspruchung
 
-66
-
-Funktionsraster: d. d.
-Infrastruktur,
-Handwerk
-und Technik
-Funktionsraster:
-Infrastruktur,
-Handwerk
-und Technik
-FG
-
 Funktion
-
-Klassen
-
-III
 
 Assistenzfunktionen Hauswirtschaft und Restauration
 
-1-4
-
-III
-
 Hauswirtschaft und Restauration
-
-4-7
-
-III
 
 Gruppenleitung Hauswirtschaft
 
-4-7
-
-III
-
 Leitung Hauswirtschaft und Küche
-
-7-10
-
-III
 
 Assistenzfunktionen Handwerk und Technik
 
-1-4
-
-III
-
 Handwerk und Technik
-
-4-7
-
-III
 
 Leitung Handwerk und Technik
 
-7-10
+Technische Sachbearbeitung
+
+FG
 
 III
 
-Technische Sachbearbeitung
+III
+
+III
+
+III
+
+III
+
+III
+
+III
+
+III
 
 7-10
+
+7-10
+
+4-7
+
+1-4
+
+7-10
+
+4-7
+
+4-7
+
+1-4
+
+Klassen
 
 1
 
@@ -4048,6 +4042,14 @@ Technische Sachbearbeitung
 
 4
 
+Funktionsraster: d. d.
+Infrastruktur,
+Handwerk
+und Technik
+Funktionsraster:
+Infrastruktur,
+Handwerk
+und Technik
 5
 
 6
@@ -5158,7 +5160,35 @@ Besonderes:
 
 Besonderes:
 
-84
+Funktion
+
+Allgemeiner Polizeidienst
+
+Leitung Dienst- oder Fachgruppe Polizei
+
+Spezialisierter Polizeidienst
+
+Leitung Teilbereich Polizei
+
+FG
+
+III
+
+III
+
+III
+
+II
+
+10-13
+
+8-10
+
+8-10
+
+5-8
+
+Klassen
 
 Funktionsraster: e.e.
 Öffentliche
@@ -5166,36 +5196,6 @@ Sicherheit
 Funktionsraster:
 Öffentliche
 Sicherheit
-FG
-
-Funktion
-
-Klassen
-
-III
-
-Allgemeiner Polizeidienst
-
-5-8
-
-III
-
-Leitung Dienst- oder Fachgruppe Polizei
-
-8-10
-
-III
-
-Spezialisierter Polizeidienst
-
-8-10
-
-II
-
-Leitung Teilbereich Polizei
-
-10-13
-
 1
 
 2
@@ -5273,7 +5273,7 @@ Fertigkeiten:
 abgeschlossene Berufslehre als
 Vorbildung oder gleichwertige
 Ausbildung
-(Aufnahmebedingungen gemäss Richtlinien der Kantonspolizei Luzern)
+(Aufnahmebedingungen gemäss Richtlinien der Luzerner Polizei 1)
 
 –
 –
@@ -5281,6 +5281,14 @@ Ausbildung
 –
 
 Besonderes:
+
+Besonderes:
+–
+–
+–
+–
+
+1
 
 Berufslehre und abgeschlossene
 Polizeiausbildung
@@ -5291,18 +5299,15 @@ Dienststelle
 erhebliche Körpergewandtheit und
 Handfertigkeit
 
-Besonderes:
-–
-–
-–
-–
-
 erhebliche psychische Beanspruchung
 gewisse physische Beanspruchung
 teilweise sehr erschwerende
 Umgebungseinflüsse
 unregelmässige und beschränkt
 planbare Arbeitszeit
+
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
 87
 
@@ -5506,7 +5511,7 @@ Unterstützung von polizeilichen
 Ermittlungstätigkeiten
 – Betreuung und Beratung von
 Behörden und Interessengruppen
-(z.B. im Bereich Sicherheitsmarketing)
+(z. B. im Bereich Sicherheitsmarketing)
 
 Wie LK 8, jedoch zusätzlich:
 – Ausführung anspruchsvoller Nachforschungen und Abklärungen bei
