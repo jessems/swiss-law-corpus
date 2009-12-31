@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.112"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2002-07-04"
-source: "https://www.lexfind.ch/tolv/72646/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14378"
 format: "pdf"
 ---
@@ -12,10 +12,12 @@ format: "pdf"
 832.112
 
 Einführungsverordnung
-zur eidgenössischen Verordnung
-über die Einschränkung der Zulassung von
+zur eidgenössischen Verordnung über die
+Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten
-der obligatorischen Krankenpflegeversicherung
+der obligatorischen
+Krankenpflegeversicherung
+(ZulassungsstoppV) 2)
 vom 22. Oktober 2002
 
 Der Regierungsrat des Kantons Schaffhausen,
@@ -23,49 +25,46 @@ gestützt auf Art. 2 der Verordnung des Bundesrates über die Einschränkunkung 
 3. Juli 2002,
 verordnet:
 § 1
+1
 Die Verordnung über die Einschränkung der Zulassung von Leis- Anwendungstungserbringern zur Tätigkeit zu Lasten der obligatorischen Kran- bereich
 kenpflegeversicherung (Zulassungsstopp) gilt für alle Ärztinnen und
 Ärzte.
-2
-Für die übrigen in der eidgenössischen Verordnung aufgeführten
+2 Für die übrigen in der eidgenössischen Verordnung aufgeführten
 Kategorien von Leistungserbringern gilt der Zulassungsstopp nicht.
 Die Angehörigen dieser Berufsgruppen benötigen zur Tätigkeit zu
 Lasten der obligatorischen Krankenversicherung keine persönliche
 Bewilligung.
-1
 
 § 2
-Während der Geltungsdauer der Verordnung werden grundsätzlich Grundsatz
-keine neuen Ärztinnen und Ärzte als Leistungserbringer zu Lasten
-der obligatorischen Krankenversicherung zugelassen.
+
+2)
+
+Während der Geltungsdauer der Verordnung werden in den von Grundsatz
+den bundesrechtlichen Vorschriften festgelegten Fachbereichen
+grundsätzlich keine neuen Ärztinnen und Ärzte als Leistungserbrin-
 
 Amtsblatt 2002, S. 1671.
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2010
 
 1
 
 832.112
 
+Einführungsverordnung zum Zulassungsstopp für medizinische
+Leistungserbringer
+ger zu Lasten der obligatorischen Krankenversicherung zugelassen.
+§ 3
+
 Ausnahmen
+
+Das Departement des Innern kann einen Arzt oder eine Ärztin ausnahmsweise zur Tätigkeit zulasten der obligatorischen Krankenversicherung zulassen, wenn ein unter Berücksichtigung der lokalen
+oder regionalen Versorgungslage ausgewiesener Bedarf besteht.
 
 Praxisübernahmen und
 Stellvertretung
 
-Öffentliche
-Spitäler,
-HMO-Praxen
-
-2
-
-Einführungsverordnung zum Zulassungsstopp für medizinische
-Leistungserbringer
-§ 3
-Das Departement des Innern kann einen Arzt oder eine Ärztin ausnahmsweise zur Tätigkeit zulasten der obligatorischen Krankenversicherung zulassen, wenn ein unter Berücksichtigung der lokalen
-oder regionalen Versorgungslage ausgewiesener Bedarf besteht.
-§ 4
-1
 Wird eine Praxis, deren bisherige Inhaberin bzw. bisheriger Inhaber zur Tätigkeit zu Lasten der obligatorischen Krankenversicherung zugelassen war, einer Nachfolgerin bzw. einem Nachfolger
 übergeben, so erteilt das Departement des Innern eine Bewilligung
 zur Tätigkeit zulasten der obligatorischen Krankenversicherung,
@@ -82,14 +81,18 @@ erfüllt.
 2
 Die Zulassung eines Stellvertreters bzw. einer Stellvertreterin wird
 beschränkt auf die Dauer des Vertretungsfalls.
-§ 5
-An öffentlichen Spitälern angestellte Ärztinnen und Ärzte sind für
-die Zeit ihrer Anstellung unter Einschluss ihrer bewilligten privatärztlichen Tätigkeit zur Tätigkeit zu Lasten der obligatorischen
-Krankenversicherung zugelassen.
-2
-Gleiches gilt für ärztliche Leiterinnen und Leiter von HMO-Praxen,
-welche die Versicherer im Sinne von Art. 41 Abs. 4 des Bundesgesetzes über die Krankenversicherung im Hinblick auf eine kostengünstige Versorgung ausgewählt haben.
+
+§ 4
 1
+
+§ 4a
+Praxisteilungen
+
+2
+
+3)
+
+Die Aufteilung einer Praxis auf zwei Ärztinnen bzw. Ärzte ist zulässig. Das maximale Pensum der Praxis darf jedoch, inkl. Übergabezeiten, 12 Halbtage pro Woche nicht übersteigen. Die Anwesenheitszeiten müssen schriftlich dokumentiert werden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -97,27 +100,61 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsverordnung zum Zulassungsstopp für medizinische
 Leistungserbringer
+§ 5
+
+2)
+
+1
+Der Zulassungsstopp im Sinne dieser Verordnung gilt grundsätz- Tätigkeit in
+und
+lich auch für Ärztinnen und Ärzte, die mit einer Berufsausübungs- Spitälern
+2)
+Institutionen
+bewilligung im Sinne der Medizinalverordnung in Spitälern und Institutionen tätig sind.
+2 Für die Zulassung zur Leistungsverrechnung zu Lasten der obligatorischen Krankenversicherung gelten die Bestimmungen von
+§ 3, § 4 und § 4a sinngemäss.
+3 Die Zulassung ist an die Tätigkeit im Spital bzw. in den Institutionen gebunden und erlischt bei Beendigung der dortigen Tätigkeit.
 
 § 6
-1
-Der Zulassungsstop gilt auch für Personen, welche in einem an- Kantonswechsel
+1 Der Zulassungsstop gilt auch für Personen, welche in einem an- Kantonswechsel
 deren Kanton zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
-2
-Die gelegentliche Tätigkeit von Ärztinnen und Ärzten mit ausserkantonalem Haupt-Praxisstandort im Kanton Schaffhausen wird
-zugelassen.
+2 … 4)
+
+§ 6a
+
+3)
+
+Die Frist für den Verfall der Zulassung wird gemäss Art. 3a Abs. 2 Verfall der
+Abrechnungsder eidgenössischen Verordnung auf zwölf Monate festgelegt.
+berechtigung
 § 7
-1
 Inkrafttreten
 Diese Verordnung tritt rückwirkend per 4. Juli 2002 in Kraft.
 1)
 2
 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Fussnoten:
 1) Amtsblatt 2002, S. 1671.
+2) Fassung gemäss RRB vom 22. Dezember 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2010, S. 3).
+3) Eingefügt durch RRB vom 22. Dezember 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2010, S. 3).
+4) Aufgehoben durch RRB vom 22. Dezember 2009, in Kraft getreten
+am 1. Januar 2010 (Amtsblatt 2010, S. 3).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2010
 
 3
+
+832.112
+
+4
+
+Einführungsverordnung zum Zulassungsstopp für medizinische
+Leistungserbringer
+
+Schaffhauser Rechtsbuch 1997
