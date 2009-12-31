@@ -1,0 +1,145 @@
+---
+jurisdiction: "AG"
+number: "371.112"
+title: "Verordnung über das Bestattungswesen"
+lang: "de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/461/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1458"
+format: "lexwork"
+---
+
+371.112
+
+Verordnung<br>über das Bestattungswesen
+
+(Bestattungsverordnung)
+
+Vom 11.11.2009 (Stand 01.01.2010)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991[^1], Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998[^2], Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004[^3], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4] und § 47 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^5],
+
+beschliesst:
+
+# 1. Leichenschau
+
+###### § 1 Leichenschau
+
+<sup>1</sup> Bei jeder im Kanton verstorbenen Person und jeder im Kanton aufgefundenen Leiche ist in der Regel innert 24 Stunden eine ärztliche Leichenschau vorzunehmen.
+
+<sup>2</sup> Die Ärztin oder der Arzt ermittelt die Todesursache aufgrund einer persönlichen Untersuchung und erstellt auf amtlichem Formular eine Todesbescheinigung.
+
+<sup>3</sup> Die Todesbescheinigung ist unverzüglich dem für die Beurkundung des Todes zuständigen Zivilstandsamt zu übermitteln.
+
+<sup>4</sup> Die Kosten der Leichenschau sind aus dem Nachlass der verstorbenen Person zu bezahlen. Bei Mittellosigkeit sind diese von der letzten Wohnsitzgemeinde zu übernehmen. Fehlt ein Wohnsitz im Kanton Aargau oder ist dieser unbekannt, hat die Gemeinde am Ort der Durchführung der Leichenschau die Kosten zu übernehmen.
+
+# 2. Friedhöfe und Gräber
+
+###### § 2 Anlage von Friedhöfen
+
+<sup>1</sup> Die Gemeinden sorgen für die Bereitstellung von Friedhöfen.
+
+<sup>2</sup> Friedhöfe dürfen die öffentliche Gesundheit und die Umwelt nicht gefährden. Sie sind in einem Gelände anzulegen, dessen natürliche oder künstlich hergerichtete Bodenbeschaffenheit die Verwesung nicht behindert.
+
+<sup>3</sup> Baubewilligungen für die Neuanlage oder Erweiterung bestehender Friedhöfe dürfen nur nach vorgängiger Zustimmung des Departements Bau, Verkehr und Umwelt erteilt werden. Das Baugesuch muss insbesondere ein hydrogeologisches Gutachten beinhalten.
+
+###### § 3 Gräber
+
+<sup>1</sup> Mehrere Personen dürfen gleichzeitig oder nachträglich im selben Grab mittels Urne bestattet werden.
+
+<sup>2</sup> Die Bestattung mehrerer Personen in einem Erdbestattungsgrab ist insbesondere bei gleichzeitig verstorbenen Kleinkindern oder bei einer mit ihrem Kleinkind verstorbenen Mutter zulässig.
+
+<sup>3</sup> Die Bestattung von Totgeburten ist zulässig.
+
+###### § 4 Grabtiefen
+
+<sup>1</sup> Die Gräber müssen folgende Mindesttiefen aufweisen:
+
+- a) Erdbestattungen
+- b) Urnenbestattungen
+
+# 3. Einsargung und Bestattung
+
+###### § 5 Särge und Urnen
+
+<sup>1</sup> Die Beisetzung der Leiche oder der Asche der verstorbenen Person hat in umweltverträglichem Sarg- oder Urnenmaterial, das die Verwesung beziehungsweise den Abbau möglichst wenig behindert, zu erfolgen.
+
+<sup>2</sup> Für jede Leiche ist ein gesonderter Sarg zu verwenden. Ausnahmen bewilligt der Gemeinderat.
+
+###### § 6 Art und Form der Bestattung
+
+<sup>1</sup> Als Bestattungsarten sind sowohl die Erdbestattung (Beisetzung der eingesargten Leiche in einem Erdgrab) als auch die Feuerbestattung in einem Krematorium (Einäscherung der eingesargten Leiche) zulässig.
+
+<sup>2</sup> Bestattungen dürfen ethische Grundsätze nicht verletzen. Die Sicherstellung der Schicklichkeit obliegt dem Gemeinderat.
+
+###### § 7 Ort der Bestattung
+
+<sup>1</sup> Anspruch auf Bestattung besteht in jener Gemeinde, in welcher die verstorbene Person im Zeitpunkt des Todes ihren Wohnsitz hatte.
+
+<sup>2</sup> Erdbestattungen dürfen nur auf Friedhöfen erfolgen. Davon ausgenommen sind Totgeburten.
+
+<sup>3</sup> Der Feuerbestattung kann die Beisetzung der Urne oder der offenen Asche folgen. Beisetzungen von Urnen beziehungsweise offener Asche ausserhalb von Friedhöfen insbesondere in Wäldern, Gewässern oder auf Privatgrundstücken sind zulässig, wenn diese auf schickliche Weise erfolgen, die betroffenen Eigentümerinnen und Eigentümer zugestimmt haben und die gewünschten Beisetzungen weder die Umwelt noch die öffentliche Gesundheit gefährden. Vorbehalten bleibt namentlich die Gesetzgebung in den Gebieten des Bau-, Wald- und Umweltrechts.
+
+<sup>4</sup> Kommerzielle Beisetzungen gemäss Absatz 3 auf öffentlichem Grund benötigen die Zustimmung der Gemeinde.
+
+###### § 8 Verfügungsrecht
+
+<sup>1</sup> Die Bestattungsart richtet sich nach dem Wunsch der verstorbenen Person, oder, wenn nicht feststellbar, nach dem Wunsch der nächsten, erreichbaren Angehörigen.
+
+<sup>2</sup> Wenn weder von der verstorbenen Person noch von ihren Angehörigen eine entsprechende Verfügung getroffen wurde oder wenn sich die Angehörigen darüber nicht einigen können, erfolgt die Bestattung in der Art, wie sie das Friedhofreglement der betreffenden Gemeinde für diese Fälle vorsieht, oder nach ortsüblichem Gebrauch.
+
+###### § 9 Zeitpunkt
+
+<sup>1</sup> Die Bestattung der Leiche darf frühestens 48 Stunden nach Todeseintritt und nach der Meldung des Todes an das zuständige Zivilstandsamt erfolgen. Davon ausgenommen sind Anordnungen des Gemeinderats gestützt auf ein amtsärztliches Zeugnis.
+
+# 4. Aufhebung von Gräbern
+
+###### § 10 Grabesruhe
+
+<sup>1</sup> Die Grabesruhe beträgt mindestens 20 Jahre. Wird eine Urne einem Grab nachträglich beigelegt, richtet sich die Dauer der Grabesruhe nach der Erstbestattung.
+
+<sup>2</sup> Bei Erdbestattungen kann der Gemeinderat auf übereinstimmendes Begehren der nächsten Angehörigen und nach vorgängiger Zustimmung des Amtsarztes eine vorzeitige Exhumierung bewilligen, wenn dieser keine wesentlichen Interessen entgegenstehen und eine anderweitige Bestattung der Leiche gewährleistet ist.
+
+# 5. Schlussbestimmungen
+
+###### § 11 Rechtspflege
+
+<sup>1</sup> Gegen gestützt auf diese Verordnung oder das kommunale Friedhofreglement ergehende Entscheide des Gemeinderats kann innert 30 Tagen beim Departement Gesundheit und Soziales Beschwerde erhoben werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+
+###### § 12 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
+
+Aarau, 11. November 2009
+
+Regierungsrat Aargau
+
+Landammann
+
+Brogli
+
+Staatsschreiber
+
+Dr. Grünenfelder
+
+2009 S. 454
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 454 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
+
+[^1]: SR 814.20
+[^2]: SR 814.201
+[^3]: SR 211.112.2
+[^4]: SAR 271.200
+[^5]: SAR 301.100
