@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/53683/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/53685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -31,23 +31,112 @@ Fundstelle
 G 2006 116
 
 Änderungen
+
+Tabelle (43KB)
+
 Rechtstext
 
 HTML
 
-Zusätzliche Dokumente
+PDF (240KB)
 
-Tabelle (43KB)
+Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
+vom 6. Juni 2006 (G 2006 116)
+Nr. der
+Änderung
 
-Hinweise
+Ändernder Erlass
 
-PDF (239KB)
+Datum
 
-Erlass ändert per 1. Januar 2010
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+15. 1. 08
+
+—
+
+G 2008 10
+
+2.
+3.
+
+—
+—
+
+G 2008 175
+G 2008 326
+
+geändert
+eingefügt
+eingefügt
+geändert
+
+4.
+
+Änderung
+6. 5. 08
+Änderung des
+1. 7. 08
+Reglements über
+die Berufsmaturität
+im Kanton Luzern
+Änderung
+19. 6. 09
+
+§§ 1, 21, 26, 27, 37, 76
+§ 74a
+§ 22a
+§ 25
+
+—
+
+G 2009 189
+
+5.
+
+Änderung
+
+—
+
+G 2009 423
+
+27. 11. 09
+
+§ 21, Titel vor § 26, §§ 26, aufgehoben
+27, Titel vor § 42, § 42
+§§ 3, 6, 7, 9, 11, 12,
+geändert
+Titel nach § 14,
+§§ 15–17, 20, 22, Titel
+vor § 25, §§ 25, 28, 29, 52,
+57–60, 68, 69, Titel vor § 70,
+§ 83
+Titel nach § 14, §§ 14a–14c, eingefügt
+Titel vor § 22, §§ 24a,
+25a–25c, Titel nach § 73,
+§ 73a
+§ 76
+geändert
 
 SRL Nr. 432
 Verordnung
-zum Gesetz über die Berufsbildung und die Weiterbildung
+zum Gesetz über die Berufsbildung
+und die Weiterbildung
 vom 6. Juni 2006*
 
 Der Regierungsrat des Kantons Luzern,
@@ -133,8 +222,7 @@ Mai, spätestens jedoch vor Beginn des Schuljahres zur Genehmigung einzureichen.
 Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10), wurde in
 den §§ 4–8, 10–14, 21, 25, 28, 30–32, 39–41, 44, 46–50, 53, 57–60, 63, 67–69, 74, 76, 77, 79, 81,
-84 und 85 die Bezeichnung «Amt für Berufsbildung» durch «Dienststelle Berufs- und Weiterbildung»
-ersetzt.
+84 und 85 die Bezeichnung «Amt für Berufsbildung» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
 7
 
 Nr. 432
@@ -1411,7 +1499,7 @@ c. die privaten Anbieterinnen während mindestens vier Jahren erfolgreich als Bi
 Ausländische Studierende
 Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der Angebote
 von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer
-Aufenthaltsbewilligung bedürfen, den fremdenpolizeilichen Anforderungen genügt.
+Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt.65
 1
 
 2
@@ -1419,29 +1507,32 @@ Aufenthaltsbewilligung bedürfen, den fremdenpolizeilichen Anforderungen genügt
 Verfügen die privaten Anbieterinnen für die einzelnen Angebote über ein Qualitätssicherungssystem, das von der Dienststelle Berufs- und Weiterbildung gestützt auf die
 Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in
 anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei
-Jahre auf andere Weise erbracht werden.65
-3
-
-Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet
-die Dienststelle Berufs- und Weiterbildung der zuständigen fremdenpolizeilichen Behörde.
+Jahre auf andere Weise erbracht werden.66
 
 64
 65
+66
 
 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 
 26
 
+Nr. 432
+
+3
+
+Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet
+die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde.67
+
 § 77
 
-Nr. 432
 Aufsicht
-
-1
-
 Das Bildungs- und Kulturdepartement kann die Dienststelle Berufs- und Weiterbildung
 oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privaten Anbieterinnen werden darüber in Kenntnis gesetzt.
+1
+
 2
 
 Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten
@@ -1482,29 +1573,31 @@ privaten Anbieterinnen, welche im Auftrag des Kantons Leistungen in der beruflic
 Grundbildung und der höheren Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese decken höchstens 50 Prozent der Kosten.
 1
 
+67
+
+Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
+
+Nr. 432
+
+27
+
 2
 Gesuche um Investitionsbeiträge sind bei der Dienststelle Berufs- und Weiterbildung
 nach dessen Richtlinien einzureichen.
 
-Nr. 432
-
 § 80
-
-27
 Betriebsbeiträge an private Berufsfachschulen
-
 Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträgen nach
 der mit dem Träger abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausgerichteten Pauschalen decken höchstens 90 Prozent der Kosten. Mindestens 10 Prozent
 der Kosten sind vom privaten Träger zu übernehmen.
-
 § 81
 
 Betriebsbeiträge an überbetriebliche Kurse
-An überbetriebliche Kurse richtet die Dienststelle Berufs- und Weiterbildung Pauschalbeiträge nach Massgabe der in der Bildungsverordnung des Bundes vorgeschriebenen Anzahl Kursstunden und unter Berücksichtigung der interkantonal vereinbarten Ansätze aus. Die Pauschalbeiträge decken höchstens 50 Prozent der Kosten.
+
 1
 
+An überbetriebliche Kurse richtet die Dienststelle Berufs- und Weiterbildung Pauschalbeiträge nach Massgabe der in der Bildungsverordnung des Bundes vorgeschriebenen Anzahl Kursstunden und unter Berücksichtigung der interkantonal vereinbarten Ansätze aus. Die Pauschalbeiträge decken höchstens 50 Prozent der Kosten.
 2
-
 Die Pauschalen orientieren sich am effektiven Aufwand und können je nach Beruf unterschiedlich hoch sein.
 3
 
@@ -1513,29 +1606,23 @@ Pauschalen bewilligen, namentlich wenn wegen Investitionen höhere Betriebskoste
 entstehen.
 
 § 82
-
 Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner
-
 Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die Berufsbildung.
-
 § 83
 
 Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung
-
-1
-
 Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen,
 die von privaten Trägern bereitgestellt werden, sowie Bildungsgänge an höheren Fachschulen mit privater Trägerschaft können mit Betriebsbeiträgen unterstützt werden. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken in der Regel
 höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zugunsten der
-Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen.66
+Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen.68
+1
+
 2
+
 Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet
 a. für Angebote zugunsten benachteiligter Zielgruppen oder Regionen,
 b. an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung),
-c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist.
-Die Beiträge decken höchstens 50 Prozent der Kosten.
-
-66
+68
 
 Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
@@ -1543,7 +1630,10 @@ Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G
 
 Nr. 432
 
+c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist.
+Die Beiträge decken höchstens 50 Prozent der Kosten.
 3
+
 Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des
 Gesetzes höchstens 50 Prozent der Kosten.
 
@@ -1556,9 +1646,9 @@ Kosten ganz oder teilweise erlassen.
 1
 
 2
+
 Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
 3
-
 Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material
 sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
@@ -1585,17 +1675,13 @@ Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes 
 die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden,
 gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 
-2. Gebühren und Schulgelder
-§ 87
-Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern67.
-
-67
-
-SRL Nr. 544
-
 Nr. 432
 
 29
+
+2. Gebühren und Schulgelder
+§ 87
+Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern69.
 
 X. Schlussbestimmungen
 § 88
@@ -1604,11 +1690,11 @@ Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
 a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
-198268,
+198270,
 b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
-2. September 198369,
-c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199870,
-d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199471.
+2. September 198371,
+c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199872,
+d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199473.
 
 § 89
 Inkrafttreten
@@ -1619,95 +1705,14 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-68
+69
 
+SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
 G 1983 175 (SRL Nr. 443)
+72
 G 1998 62 (SRL Nr. 411)
-71
+73
 G 1994 69 (SRL Nr. 450)
-69
 70
-
-Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und die
-Weiterbildung vom 6. Juni 2006 (G 2006 116)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-15. 1. 08
-
-—
-
-G 2008 10
-
-2.
-3.
-
-Änderung
-6. 5. 08
-Änderung des
-1. 7. 08
-Reglements über
-die Berufsmaturität
-im Kanton Luzern
-Änderung
-19. 6. 09
-
-—
-—
-
-G 2008 175
-G 2008 326
-
-§§ 1, 21, 26, 27, 37, 76
-§ 74a
-§ 22a
-§ 25
-
-geändert
-eingefügt
-eingefügt
-geändert
-
-—
-
-G 2009 189
-
-4.
-
-1
-
-§ 21, Titel vor § 26, §§ 26, aufgehoben
-27, Titel vor § 42, § 42
-§§ 3, 6, 7, 9, 11, 12,
-geändert
-Titel nach § 14,
-§§ 15–17, 20, 22, Titel
-vor § 25, §§ 25, 28, 29, 52,
-57–60, 68, 69, Titel vor § 70,
-§ 83
-Titel nach § 14, §§ 14a–14c, eingefügt
-Titel vor § 22, §§ 24a,
-25a–25c, Titel nach § 73,
-§ 73a
+71
