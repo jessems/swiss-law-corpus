@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.4.2.2"
 title: "Regolamento per la ripartizione dei proventi dello Sport-toto"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111074/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111077/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20694"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ c) costruzione di nuovi impianti sportivi e ristrutturazione e miglioramento di 
 d) acquisto di attrezzi e materiale sportivo;
 e) organizzazione di manifestazioni sportive a carattere nazionale e internazionale.
 2
-Le discipline sportive sussidiabili in base al presente Regolamento sono suddivise in tre gruppi.
+Le discipline sportive sussidiabili in base al presente Regolamento sono suddivise in tre gruppi:
 I gruppo
 atletica leggera
 calcio
@@ -97,6 +97,8 @@ inline hockey
 canoa
 
 [2]
+
+triathlon
 
 3Il Consiglio di Stato può, su richiesta delle rispettive federazioni cantonali, inserire nei gruppi sopra citati
 
@@ -163,9 +165,9 @@ l’organizzazione di corsi all’estero deve essere giustificato da ragioni ecc
 Art. 13
 preventivo dei costi e dei ricavi. Il sussidio massimo è fissato in base al preventivo.
 2Il sussidio deﬁnitivo è stabilito sulla scorta del consuntivo e non può superare la somma determinata in
+
 base al preventivo.
 3A giudizio del Dipartimento possono essere versati acconti.
-
 Capitolo IV
 Impianti sportivi
 1Il sussidio per la costruzione di nuovi impianti sportivi o per la ristrutturazione o il miglioramento
@@ -226,7 +228,6 @@ scorta del preventivo.
 
 Capitolo VI
 Manifestazioni
-
 Art. 22
 Possono essere sussidiate le manifestazioni sportive di carattere nazionale o internazionale
 autorizzate dalle rispettive federazioni.
@@ -261,7 +262,7 @@ Pubblicato nel BU 1998, 314.
 Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381; precedente modiﬁca: BU 2002,
 195.
 [2]
-Cpv. modiﬁcato dal R 30.9.2008; in vigore dal 1.1.2008 - BU 2008, 579; precedenti modiﬁche: BU 2001, 127;
-BU 2005, 75; BU 2007, 669.
+Cpv. modiﬁcato dal R 23.6.2010; in vigore dal 1.1.2010 - BU 2010, 243; precedenti modiﬁche: BU 2001, 127;
+BU 2005, 75; BU 2007, 669; BU 2008, 579.
 [3]
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381.
