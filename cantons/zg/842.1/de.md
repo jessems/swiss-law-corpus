@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/109843/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20596"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2011 – 12
 
 842.1
 §3
@@ -99,11 +99,9 @@ Zivilrechtspflege
 Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG
 sind die Zivilgerichte zuständig.
 2
-Die sachliche Zuständigkeit richtet sich nach dem Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 19403).
+…3).
 3
-Für das Verfahren gelten die Bestimmungen über das beschleunigte
-Verfahren im Sinne von § 58 der Zivilprozessordnung für den Kanton Zug
-vom 3. Oktober 19404).
+…3).
 §8
 Schiedsgericht
 Als Schiedsgericht amtet die sozialversicherungsrechtliche Kammer des
@@ -113,14 +111,12 @@ eine Vertreterin der beteiligten Parteien.
 Fassung gemäss § 70 GesG vom 30. Okt. 2008 (GS 30, 1); in Kraft am 1. März 2009.
 SR 830.1
 3)
-BGS 161.1
-4)
-BGS 222.1
+Aufgehoben durch § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2010.
 1)
 2)
 
 3
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2011 – 12
 
 842.1
 IV. Schlussbestimmungen
