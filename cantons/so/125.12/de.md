@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/77414/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/77415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. Januar 2009)
+Vom 13. März 1977 (Stand 1. Januar 2010)
 
 Der Kantonsrat von Solothurn
 1
@@ -717,7 +717,7 @@ b) Streitigkeiten aus öffentlich-rechtlichen Verträgen, ausgenommen
 Streitigkeiten aus öffentlich-rechtlichen Anstellungsverträgen nach
 § 18 des Gesetzes über das Staatspersonal, soweit es sich nicht um ver12
 mögensrechtliche Streitigkeiten handelt; )
-c) Schadenersatz- und Regressansprüche gegen den Staat und seine Funktionäre im Rahmen bundesrechtlicher Haftungsbestimmungen;
+
 ________________
 1
 
@@ -761,10 +761,16 @@ Fassung vom 12. Juni 1994.
 § 48 Buchstabe b Fassung vom 8. November 2000.
 
 125.12
+bis
+
+b )Streitigkeiten zwischen dem Konzessionär oder der Konzessionärin und
+der Konzessionsbehörde über die Rechte und Pflichten aus der Konzes1
+sion; )
+c) Schadenersatz- und Regressansprüche gegen den Staat und seine Funktionäre im Rahmen bundesrechtlicher Haftungsbestimmungen;
 d) die Rückübertragung enteigneter Rechte und damit zusammenhängende Fristverlängerungen.
 2
 Den Gemeinden gleichgestellt sind andere öffentlich-rechtliche Körperschaften und Anstalten, eingeschlossen Gemeindeverbände.
-1
+2
 
 § 49. ) b) Verwaltungsgerichtsbeschwerde
 1
@@ -777,12 +783,12 @@ Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der
 Kantonalen Schätzungskommission; vorbehalten bleibt § 59 Absatz 1 litera c.
 3
 In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes
-2
+3
 über die politischen Rechte ) Beschwerde beim Verwaltungsgericht geführt werden.
 4
-In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegeset3
+In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegeset4
 zes ) Beschwerde beim Verwaltungsgericht geführt werden.
-4
+5
 
 § 50. ) c) Ausschluss
 Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend
@@ -803,33 +809,34 @@ Sie ist überdies nicht zulässig gegen Erlasse und gegen Verfügungen und
 Entscheide über die Genehmigung von Erlassen und – insbesondere zwischen Gemeinden geschlossenen - Verträgen sowie über Bürgerrechtsangelegenheiten.
 1
 
-5
-
-§§ 51.- 52. ... )
-
 ________________
 1
 
 )
 )
+3
 )
 4
 )
 5
 )
 2
-3
 
+bis
+
+§ 48 Absatz 1 Buchstabe b eingefügt am 4. März 2009.
 § 49 Fassung vom 29. Oktober 2008.
 GS 93, 1060 (BGS 113.111).
 GS 92, 325 (BGS 131.1).
 § 50 Fassung vom 29. Oktober 2008.
-§§ 51-52 aufgehoben am 29. Oktober 2008.
 
 11
 
 125.12
-bis 1
+1
+
+§§ 51.- 52. ... )
+bis 2
 
 § 52 . ) f) Präsidialkompetenz
 Der Präsident des Verwaltungsgerichts entscheidet als Einzelrichter über
@@ -838,19 +845,19 @@ Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil und kein
 Nichteintretensentscheid zu fällen sind.
 
 XIII. Versicherungsgericht
-2
+3
 
 § 53. ) 1. Bestand, Wahlart und Stellvertretung
 1
 Das Obergericht teilt die Richter für die Dauer einer Amtsperiode dem
-Versicherungsgericht zu. Dieses konstituiert sich selbst und tagt in Dreier3
+Versicherungsgericht zu. Dieses konstituiert sich selbst und tagt in Dreier4
 besetzung. )
 2
-4
+5
 Der Kantonsrat wählt 2 Ersatzrichter. )
 3
 Weitere Ersatzmitglieder sind die übrigen Mitglieder des Obergerichtes.
-5
+6
 
 § 54. ) 2. Gesamtgerichtskompetenz
 1
@@ -858,13 +865,13 @@ Das Versicherungsgericht beurteilt alle Streitigkeiten in Sozialversicherungssac
 eidgenössischen und kantonalen Gesetzgebung.
 2
 Vorbehalten bleibt die Zuständigkeit der Schiedsgerichte.
-bis 6
+bis 7
 
-7
+8
 
 § 54 . ) 3. Präsidialkompetenz )
 Der Präsident des Versicherungsgerichtes entscheidet als Einzelrichter über
-a) Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000 Fran8
+a) Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000 Fran9
 ken ); vorbehalten bleibt Absatz 3;
 b) Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige
 Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil und
@@ -883,7 +890,6 @@ ________________
 
 )
 )
-3
 )
 4
 )
@@ -895,12 +901,15 @@ ________________
 )
 8
 )
+9
+)
 2
+3
 
 12
 
+§§ 51-52 aufgehoben am 29. Oktober 2008.
 bis
-
 § 52 eingefügt am 12. Juni 1994; GS 93, 112.
 § 53 Fassung vom 28. Juni 1987; GS 90, 892.
 § 53 Absatz 1 Fassung vom 23. Juni 2004.
@@ -960,6 +969,7 @@ zuständige Departement den beschwerdefähigen Entscheid zu erlassen.
 § 57. ) 3. Geschäftsreglement
 Das Kantonale Steuergericht ordnet seine Geschäftsführung in einem
 Reglement.
+
 ________________
 1
 
@@ -995,8 +1005,7 @@ Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
 § 56 Absatz 1 Buchstabe d aufgehoben durch § 260 Absatz 4 StG.
 § 56 Absatz 2 aufgehoben durch § 35 DelG vom 5. April 1981; GS 88, 683.
 § 57 Fassung nach § 56 Buchstabe G Kantonsratsgesetz vom 24. September
-1989;
-GS 91, 464.
+1989; GS 91, 464.
 
 13
 
@@ -1671,8 +1680,8 @@ ter
 § 85 eingefügt am 5. November 2003.
 aufgehoben am 5. November 2003.
 aufgehoben am 5. November 2003.
-Fassung nach Art. 43 KV vom 8. Juni 1986; GS 90, 453.
-Fassung nach Art. 43 KV vom 8. Juni 1986; GS 90, 453.
+Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
 
 125.12
 3
@@ -1974,8 +1983,8 @@ ________________
 5
 
 § 98 Absatz 1 Buchstabe c Fassung vom 5. November 2003.
-§ 98 Absatz 1 Buchstabe d letzter Satz aufgehoben am 2. Dezember 1990; GS
-91, 876.
+§ 98 Absatz 1 Buchstabe d letzter Satz aufgehoben am 2. Dezember 1990;
+GS 91, 876.
 § 98 Absatz 1 Buchstabe e Fassung vom 5. November 2003.
 § 98 Absatz 1 Buchstabe f aufgehoben am 16. Mai 2006.
 § 98 Absatz 3 Fassung vom 5. November 2003.
@@ -2410,4 +2419,5 @@ gilt § 122;
 - 6. Dezember 2006 am 1. Mai 2007;
 - 31. Januar 2007 am 1. Juni 2007;
 - 5. Dezember 2007 am 1. April 2008;
-- 29. Oktober 2008 am 1. Januar 2009.
+- 29. Oktober 2008 am 1. Januar 2009;
+- 4. März 2009 am 1. Januar 2010.
