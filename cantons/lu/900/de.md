@@ -1,137 +1,77 @@
 ---
 jurisdiction: "LU"
 number: "900"
-title: "Gesetz über die Wirtschaftsförderung und die Investitionshilfe für Berggebiete"
+title: "Gesetz über die Wirtschaftsförderung und die Regionalpolitik"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/57554/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/237214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10892"
 format: "pdf"
 ---
 
-SRLNummer
-Titel
-
-900
-Gesetz über die Wirtschaftsförderung und die Investitionshilfe für Berggebiete
-
-Abkürzung
-Datum
-
-19. November 2001
-
-Inkrafttreten
-
-1. Februar 2002
-
-Fundstelle
-
-K 2001 2972 und G 2002 36
-
-Änderungen
-
-Tabelle
-(23KB)
-
-Rechtstext
-
-HTML PDF (110KB)
-
-Hinweise
-
-Änderung per 1. Januar 2010
-
-Tabelle der Änderungen des Gesetzes über die Wirtschaftsförderung und die Investitionshilfe für
-Berggebiete vom 19. November 2001 (G 2002 36)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-19. 1. 04
-
-K 2004 217
-
-G 2004 146
-
-§7
-§§ 6, 11, 15
-
-aufgehoben
-geändert
-
-1
-
-SRL Nr. 900
+Nr. 900
 Gesetz
-über die Wirtschaftsförderung und die Investitionshilfe für Berggebiete
-vom 19. November 2001*
+über die Wirtschaftsförderung
+und die Regionalpolitik *
+vom 19. November 2001 (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 30. Juni 20001,
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Zweck
-
 Dieses Gesetz bezweckt die Förderung der Luzerner Wirtschaft. Es soll insbesondere
 deren Leistungs- und Wettbewerbsfähigkeit erhalten und entwickeln helfen sowie eine
 auf die regionalen Stärken ausgerichtete, nachhaltige Wirtschaftsentwicklung fördern.
-
-§2
-
-Verbesserung der Rahmenbedingungen
-
 1
 
+§ 2
+
+Verbesserung der Rahmenbedingungen
 Der Kanton sorgt in allen Bereichen seiner Zuständigkeit, namentlich in der Aus- und
 Weiterbildung, bei den Abgaben, beim öffentlichen und beim privaten Verkehr und in
 der Raumplanung, für Rahmenbedingungen, welche der Wirtschaft und ihrer Wettbewerbsfähigkeit förderlich sind.
+1
+
 2
-Die Massnahmen der kantonalen Wirtschaftsförderung sind auf entsprechende Vorkehren der privaten Wirtschaft, des Bundes und der Nachbarkantone abzustimmen.
+
+Der Kanton trifft Massnahmen zur Entlastung der kleinen und mittleren Unternehmen
+(KMU) von administrativem Aufwand. *
 3
 
-Kanton, Regionen und Gemeinden arbeiten zusammen.
+Die Massnahmen der kantonalen Wirtschaftsförderung sind auf entsprechende Vorkehren der privaten Wirtschaft, des Bundes und der Nachbarkantone abzustimmen.
+4
 
-* K 2001 2972 und G 2002 36
 1
+
+*
+
+Kanton, Regionen und Gemeinden arbeiten zusammen.
 GR 2001 625
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2001 2972 | G 2002 36
 
 2
 
 Nr. 900
 
-4
+5
+
 Der Kanton setzt sich für die Anerkennung und Einhaltung der Gesamtarbeitsverträge
 ein.
 
-§3
+§ 3
 
 Subsidiarität
-Massnahmen der kantonalen Wirtschaftsförderung werden nur ergriffen, wenn die Leistungen Privater nicht ausreichen und andere Förderungs- und Finanzierungsmöglichkeiten ausgeschöpft sind.
+Massnahmen der kantonalen Wirtschaftsförderung werden nur ergriffen, wenn die
+Leistungen Privater nicht ausreichen und andere Förderungs- und Finanzierungsmöglichkeiten ausgeschöpft sind.
+1
 
-§4
+§ 4
 1
 2
 
@@ -143,222 +83,391 @@ Staatsbeiträge setzen ein begründetes Gesuch voraus.
 
 Die Leistungen des Kantons können im Einzelfall an besondere Bedingungen und Auflagen geknüpft werden. Die Bestimmungen des Staatsbeitragsgesetzes vom 17. September 19962 bleiben vorbehalten.
 
-§5
+§ 5
 
 Zusammenarbeit
-
+Der Kanton arbeitet mit den Gemeinden, den Regionen und den Nachbarkantonen, den
+Institutionen des Technologietransfers und der Forschung, den Trägerschaften von Programmen und Projekten der Neuunternehmer- und Technologieförderung, den Bürgschaftsgenossenschaften, den Wirtschaftsverbänden und weiteren öffentlich-rechtlichen
+und privatrechtlichen Institutionen und Organisationen zusammen. *
 1
 
-Der Kanton arbeitet mit den Gemeinden und den Nachbarkantonen, den regionalen
-Wirtschaftsförderungen, den Institutionen des Technologietransfers und der Forschung,
-den Trägerschaften von Programmen und Projekten der Neuunternehmer- und Technologieförderung, den Bürgschaftsgenossenschaften, den Wirtschaftsverbänden und weiteren öffentlich-rechtlichen und privatrechtlichen Institutionen und Organisationen zusammen.
 2
+
 Der Kanton kann Institutionen und Organisationen sowie Partner aus der Privatwirtschaft unterstützen oder ihnen Aufgaben der Wirtschaftsförderung übertragen.
 
-§ 63
+§ 6*
 
 Zuständige Behörden
-
+Die vom Regierungsrat als zuständig bezeichneten Dienststellen vollziehen die Massnahmen des Bundesgesetzes über Regionalpolitik vom 6. Oktober 20063 sowie dieses
+Gesetzes, soweit diese Massnahmen nicht in die Zuständigkeit anderer Behörden oder
+Organisationen fallen. Sie vermitteln zwischen der Wirtschaft, der Verwaltung und der
+Wissenschaft. *
 1
 
-Die vom Regierungsrat als zuständig bezeichneten Dienststellen vollziehen die Massnahmen dieses Gesetzes, soweit diese nicht in die Zuständigkeit anderer Behörden fallen. Sie vermitteln zwischen der Wirtschaft und der Verwaltung.
 2
 
-Der Regierungsrat bezeichnet eine Dienststelle als zentrale Anlauf- und Informationsstelle des Kantons für die Anliegen der Wirtschaft und der Standortpromotion. Diese
-kann von anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren
-einholen und stellt die Koordination sicher.
+Der Regierungsrat bezeichnet eine Dienststelle als zentrale Anlauf- und Informationsstelle für Anliegen der Wirtschaft, für die der Kanton zuständig ist. Diese kann von
+anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren einholen und
+stellt die Koordination sicher. *
+3
+
+2
 3
 
 Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-2
-
 SRL Nr. 601
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 146).
-
-3
+SR 901.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 900
 
+§ 7*
+
 3
+…
 
-§ 74
-
-II. Allgemeine Massnahmen
-§8
+2 Allgemeine Massnahmen
+§ 8
 
 Dienstleistungen
-
 Der Kanton erbringt folgende Dienstleistungen:
-a. Beratung und Begleitung von Unternehmen bei der Entwicklung, Gründung und
+a.
+Beratung und Begleitung von Unternehmen bei der Entwicklung, Gründung und
 Ansiedlung,
-b. Koordination der Massnahmen von Wirtschaftsförderungsstellen auf allen Ebenen,
-c. Beratung der Behörden des Kantons und der Gemeinden,
-d. Mitwirkung bei wichtigen Projekten des Bundes, der Nachbarkantone, des Kantons,
-der Regionen und der Gemeinden sowie bei wichtigen privaten Projekten, soweit sie
-im öffentlichen Interesse liegen,
-e. Information der Öffentlichkeit über die Wirtschaft und die Wirtschaftsförderung.
-
-§9
-
-Staatsbeiträge
-
+b.
+Koordination der Massnahmen von Wirtschaftsförderungsstellen auf allen Ebenen,
+c.
+Beratung der Behörden des Kantons und der Gemeinden,
+d.
+Mitwirkung bei wichtigen Projekten des Bundes, der Nachbarkantone, des
+Kantons, der Regionen und der Gemeinden sowie bei wichtigen privaten
+Projekten, soweit sie im öffentlichen Interesse liegen,
+e.
+Information der Öffentlichkeit über die Wirtschaft und die Wirtschaftsförderung.
 1
 
+§ 9
+
+Staatsbeiträge
 Finanzhilfen können im Rahmen des Zwecks dieses Gesetzes und der verfügbaren Mittel gewährt werden:
-a. zur Auslösung und Ergänzung von Leistungen des Bundes im Bereich der Wirtschaftsförderung und der Regionalpolitik,
-b. an Organisationen der Wirtschaftsförderung,
-c. an wichtige Projekte von Regionen oder von Teilregionen,
-d. zur Unterstützung von überbetrieblichen Massnahmen, die zur Stärkung der Innovationskraft beitragen,
-e. zur Unterstützung von Gründungszentren, Technoparks und Institutionen mit ähnlicher Zielsetzung,
-f. zur Standortwerbung und zur Ansiedlungsförderung.
+a.
+zur Auslösung und Ergänzung von Leistungen des Bundes im Bereich der
+Wirtschaftsförderung und der Regionalpolitik,
+b.
+an Organisationen der Wirtschaftsförderung,
+c.
+an wichtige Projekte von Regionen oder von Teilregionen,
+d.
+zur Unterstützung von überbetrieblichen Massnahmen, die zur Stärkung der Innovationskraft beitragen,
+e.
+zur Unterstützung von Gründungszentren, Technoparks und Institutionen mit ähnlicher Zielsetzung,
+f.
+zur Standortwerbung und zur Ansiedlungsförderung.
 2
-
 Überträgt der Kanton Aufgaben der Wirtschaftsförderung an Institutionen, Organisationen und Private, können diesen Abgeltungen gewährt werden.
-
-III. Investitionshilfe für Berggebiete
-§ 10
-
-Beteiligung des Kantons
-
-Der Kanton kann sich im Rahmen der verfügbaren Mittel an den vom Bund gemäss dem
-Bundesgesetz über Investitionshilfe für Berggebiete vom 21. März 19975 (Bundesge4
-
-Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 146).
+1
 
 4
 
 Nr. 900
 
-setz) unterstützten Infrastrukturvorhaben beteiligen, wenn diese insbesondere die wirtschaftlichen Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit im Berggebiet
-verbessern sowie die Ausnützung regionaler Potenziale fördern.
+3 Regionalpolitik *
+§ 10 *
 
-§ 11
-
-Zuständigkeiten
-
+Grundsatz
+Der Kanton unterstützt im Rahmen der verfügbaren Mittel die Bestrebungen des Bundes, mit der Regionalpolitik die Wettbewerbsfähigkeit einzelner Regionen zu stärken
+und deren Wertschöpfung zu erhöhen und so zur Schaffung und Erhaltung von
+Arbeitsplätzen in den Regionen, zur Erhaltung einer dezentralen Besiedlung und zum
+Abbau regionaler Disparitäten beizutragen.
 1
 
-Der Regierungsrat ist zuständig für
-a. die Stellung eines Antrags auf geringfügige Änderungen des örtlichen Geltungsbereichs gemäss Artikel 2 Absatz 2 des Bundesgesetzes,
-b. die Änderung der Zusammensetzung der Regionen gemäss Artikel 3 Absatz 2 des
-Bundesgesetzes im Einvernehmen mit den Gemeinden,
-c. die Genehmigung der Entwicklungskonzepte der regionalen Entwicklungsträger,
-d. die Beschlussfassung über die Gewährung von Investitionshilfen,
-e. die Festsetzung von Finanzhilfen an Leistungen und Aufwendungen nach Artikel 18
-Absatz 1 des Bundesgesetzes, soweit diese die Kompetenzen der unteren Instanzen
-übersteigen.
-2
+§ 11 *
 
-Die zuständige Dienststelle ist für den übrigen Vollzug der Investitionshilfe für Berggebiete zuständig. Dazu gehören insbesondere6
-a. die Kenntnisnahme von Mehrjahresprogrammen der regionalen Entwicklungsträger,
-b. die Berichterstattung an den Bund gemäss Artikel 22 Absatz 2 des Bundesgesetzes.
+…
 
-§ 12
+§ 12 *
 
-Art und Höhe der kantonalen Beteiligungen
-
+Massnahmen
+Der Kanton kann sich an regionalpolitischen Vorhaben mit Finanzhilfen oder Darlehen
+im Sinn des Bundesgesetzes über Regionalpolitik beteiligen.
 1
 
-Der Kanton kann sich an den Investitionshilfeprojekten wie folgt beteiligen:
-a. mit Darlehen,
-b. mit Zinskostenbeiträgen,
-c. mit sonstigen Finanzhilfen.
 2
 
-Zinskostenbeiträge können kapitalisiert als einmaliger Staatsbeitrag gewährt werden.
+Die kantonale Beteiligung ist derjenigen des Bundes mindestens gleichwertig.
 
 3
 
-Die kantonale Beteiligung ist im Vergleich zu derjenigen des Bundes mindestens
-gleichwertig. Leistungen aufgrund anderer Erlasse sind zu berücksichtigen und dürfen
-wegen der Investitionshilfe nicht gekürzt werden.
+Der Kanton kann Steuererleichterungen nach § 5 des Steuergesetzes vom 22. November 19994 gewähren.
 
-§ 13
+§ 13 *
 
-Voraussetzungen für die kantonale Beteiligung
-Die Beteiligung des Kantons an der Investitionshilfe des Bundes setzt insbesondere voraus, dass
-a. die bundesrechtlichen Voraussetzungen erfüllt sind,
-b. das Vorhaben oder Programm mit dem Mehrjahresprogramm übereinstimmt,
-c. der Empfänger oder die Empfängerin der Investitionshilfe sich angemessen am Vorhaben oder Programm beteiligt,
+Voraussetzungen
+Die Beteiligung des Kantons an Vorhaben der Regionalpolitik setzt insbesondere voraus, dass
+a.
+die bundesrechtlichen Voraussetzungen erfüllt sind,
+b.
+das Vorhaben mit dem kantonalen Umsetzungsprogramm übereinstimmt,
+c.
+der Empfänger oder die Empfängerin von Finanzhilfen und Darlehen sich mit
+eigenen Mitteln angemessen am Vorhaben beteiligt,
+d.
+der Empfänger oder die Empfängerin geeignete Massnahmen zur Überwachung
+der Realisierung und zur Evaluation der geförderten Vorhaben ergreift.
+2
+Die Finanzhilfen und die Darlehen können im Einzelfall von weiteren Bedingungen
+abhängig gemacht oder mit weiteren Auflagen verknüpft werden.
+1
 
-5
-6
+§ 14 *
 
-SR 901.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 146).
+Umsetzung
+Die zuständige Dienststelle erarbeitet gestützt auf die Vorgaben des Mehrjahresprogramms des Bundes zusammen mit den regionalen Entwicklungsträgern oder anderen
+regionalen Akteuren das mehrjährige kantonale Umsetzungsprogramm und aktualisiert
+es periodisch.
+1
+
+2
+
+Sie stellt zusammen mit den regionalen Entwicklungsträgern oder anderen regionalen
+Akteuren die Koordination der regions- und kantonsübergreifenden sowie der grenzüberschreitenden Vorhaben sicher.
+4
+
+SRL Nr. 620
 
 Nr. 900
 
 5
 
-d. der Empfänger oder die Empfängerin der Investitionshilfe eine genügende Sicherheit, wie namentlich eine Gemeindegarantie, eine Hypothek, eine Bürgschaft und
-gegebenenfalls eine Amortisationsgarantie, leistet.
+3
 
-§ 14
+Das kantonale Umsetzungsprogramm bildet die Grundlage für den Abschluss der
+mehrjährigen Programmvereinbarung mit dem Bund.
 
-Weitere Finanzhilfen
+§ 15 *
 
-Der Kanton kann sich mit 25 Prozent an der Finanzierung der Leistungen und Aufwendungen nach Artikel 18 Absatz 1 des Bundesgesetzes beteiligen, wenn der Bund seinerseits Beiträge von mindestens gleicher Höhe gewährt.
+Controlling
+Die zuständige Dienststelle trifft geeignete Massnahmen zur Überwachung der Realisierung der geförderten Initiativen, Programme, Projekte und Infrastrukturvorhaben.
+1
 
-§ 157
+§ 16 *
 
-Controlling der regionalen Entwicklungsträger
+…
 
-Die regionalen Entwicklungsträger unterhalten über die Wirkung ihrer Tätigkeiten ein
-geeignetes Controlling und erstatten der zuständigen Dienststelle darüber regelmässig
-Bericht.
-
-§ 16
-
-Rechtsverweis
-
-Für die Beteiligung des Kantons an der Investitionshilfe des Bundes und für die Finanzhilfen an Leistungen und Aufwendungen nach Artikel 18 Absatz 1 des Bundesgesetzes
-gelten, soweit dieses Gesetz oder die Verordnung keine abweichenden Bestimmungen
-enthalten, die bundesrechtlichen Vorschriften sinngemäss.
-
-IV. Schlussbestimmungen
+4 Schlussbestimmungen
 § 17
 
 Aufhebung eines Erlasses
-
 Das Einführungsgesetz zum Bundesgesetz über Investitionshilfe für Berggebiete vom
-1. Februar 19778 wird aufgehoben.
+1. Februar 19775 wird aufgehoben.
+1
 
 § 18
 
-Änderung eines Erlasses
-
-Das Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken
-durch Personen im Ausland vom 14. September 19879 wird wie folgt geändert:
-§ 3 Absatz 2
-wird aufgehoben.
-§ 8 Unterabsatz a
-wird aufgehoben.
-
-7
-8
-9
-
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 146).
-G 1977 33 (SRL Nr. 900)
-SRL Nr. 218
-
-6
-
-Nr. 900
+Änderung eines Erlasses6
 
 § 19
 
 Inkrafttreten
+Das Gesetz tritt am 1. Februar 2002 in Kraft. Es unterliegt dem fakultativen Referendum7.
+1
 
-Das Gesetz tritt am 1. Februar 2002 in Kraft. Es unterliegt dem fakultativen Referendum10.
+5
+6
 
-Luzern, 19. November 2001
-Im Namen des Grossen Rates
-Der Präsident: Hans Walthert
-Der Staatsschreiber: Viktor Baumeler
+7
 
-10
-
+G 1977 33 (SRL Nr. 900)
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 Die Referendumsfrist lief am 23. Januar 2002 unbenützt ab (K 2002 175).
+
+6
+
+Nr. 900
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+§ 2 Abs. 2
+§ 5 Abs. 1
+§6
+§ 6 Abs. 1
+§ 6 Abs. 2
+§7
+Titel 3
+§ 10
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+
+Beschlussdatum
+19.11.2001
+09.03.2009
+09.03.2009
+09.03.2009
+19.01.2004
+09.03.2009
+09.03.2009
+19.01.2004
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+
+Inkrafttreten
+01.02.2002
+01.01.2010
+01.01.2010
+01.01.2010
+01.04.2004
+01.01.2010
+01.01.2010
+01.04.2004
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
+K 2001 2972 | G 2002 36
+G 2009 130
+G 2009 130
+G 2009 130
+G 2004 146
+G 2009 130
+G 2009 130
+G 2004 146
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+
+Nr. 900
+
+7
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+19.11.2001
+19.01.2004
+19.01.2004
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+09.03.2009
+
+Inkrafttreten
+01.02.2002
+01.04.2004
+01.04.2004
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Element
+Erlass
+§6
+§7
+Erlasstitel
+§ 2 Abs. 2
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+Titel 3
+§ 10
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+
+Änderung
+Erstfassung
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
+K 2001 2972 | G 2002 36
+G 2004 146
+G 2004 146
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
+G 2009 130
