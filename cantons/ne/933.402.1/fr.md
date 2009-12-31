@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.402.1"
 title: "Arrêté relatif à la création d'un fonds pour l'encouragement de la culture cinématographique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61113/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11559"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif à la création d'un fonds
 pour l'encouragement de la culture cinématographique
 
 Etat au
-24 mai 2006
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret autorisant les communes à percevoir une taxe spéciale du public
@@ -56,7 +57,7 @@ communes Taux de la
 rétrocession des
 communes
 
-Art. 3 Le 20% du produit de la taxe perçue par les communes pour les
+Art. 33) Le 40% du produit de la taxe perçue par les communes pour les
 représentations cinématographiques est versé au fonds cantonal cité à l'article
 premier du présent arrêté.
 
@@ -80,21 +81,25 @@ Art. 6 Le présent arrêté entre en vigueur avec effet au 1er janvier 2004. Il 
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2004 No 11
+o
+
+FO 2004 N 11
 1)
 RSN 636.10
 2)
 RSN 933.40
+3)
+Teneur selon A du 31 août 2009 (FO 2009 N° 35)
 
 1
 
 933.402.1
 Exécution
 
-Art. 73) Le Département de l'éducation, de la culture et des sports est chargé
+Art. 74) Le Département de l'éducation, de la culture et des sports est chargé
 de l'application du présent arrêté.
 
-3)
+4)
 
 2
 
