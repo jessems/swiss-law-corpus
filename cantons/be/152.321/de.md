@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126514/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
@@ -42,23 +42,41 @@ Art. 5
 Ablehnung und Ausstand
 Für die Zuständigkeit bei Ablehnung und Ausstand gelten die Bestimmungen von Artikel 9 Absatz 2 des
 Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
-2. Aufsicht, Ausbildung, Berichterstattung
-Art. 6
+2. Geschäftsleitung, Aufsicht, Ausbildung, Berichterstattung [Titel Fassung vom 11. 6. 2009]
+Art. 6 [Fassung vom 11. 6. 2009]
+Geschäftsleitung
+Die Geschäftsleitung ist das gemeinsame Organ der Regierungsstatthalterinnen und
+Regierungsstatthalter. Sie besteht aus sämtlichen Regierungsstatthalterinnen und Regierungsstatthaltern
+und ist zuständig für die Koordination der Aufgabenerfüllung und die Umsetzung der Einsatzstrategie und
+der Leistungsvereinbarung.
+Art. 6a [Eingefügt am 11. 6. 2009]
+Ausschuss
+1 Die Geschäftsleitung bestellt zur Vorbereitung ihrer Geschäfte und zur selbstständigen Erledigung
+
+einzelner Angelegenheiten einen Ausschuss von mindestens drei und höchstens fünf
+Regierungsstatthalterinnen und Regierungsstatthaltern. Sie bestimmt ein Mitglied des Ausschusses, das
+den Vorsitz im Ausschuss und in der Geschäftsleitung führt.
+
+2 Die Amtsdauer der Mitglieder des Ausschusses und der oder des Vorsitzenden beträgt zwei Jahre.
+
+Wiederwahl ist zulässig.
+3 Der Ausschuss verfügt über ein ständiges Sekretariat.
+4 Der Regierungsrat regelt die Organisation der Geschäftsleitung durch Verordnung und bestimmt, welche
+
+Geschäfte dem Ausschuss zur selbstständigen Erledigung übertragen sind.
+Art. 6b [Eingefügt am 11. 6. 2009]
 Aufsicht
-1 Die Regierungsstatthalterinnen und Regierungsstatthalter unterstehen der Aufsicht des
+1 Der Regierungsrat übt durch die Justiz-, Gemeinde- und Kirchendirektion die Aufsicht über die
 
-Regierungsrates.
-2 Der Regierungsrat übt die Aufsicht über die Regierungsstatthalterinnen und Regierungsstatthalter durch
+administrative, organisatorische und fachliche Führung der Regierungsstatthalterinnen und
+Regierungsstatthalter aus. Er legt eine Einsatzstrategie als Führungsinstrument fest.
+2 Die Justiz-, Gemeinde- und Kirchendirektion schliesst mit der Geschäftsleitung eine
 
-die Justiz-, Gemeinde- und Kirchendirektion aus.
-3 Die Justiz-, Gemeinde- und Kirchendirektion nimmt die administrative, organisatorische und fachliche
-
-Führung wahr. Sie setzt dazu ein Führungsgremium ein.
-4 Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen
+Leistungsvereinbarung ab.
+3 Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen
 
 erteilen.
 Art. 7
-
 Ausbildung
 Die Justiz-, Gemeinde- und Kirchendirektion sorgt für die Aus- und Weiterbildung der
 Regierungsstatthalterinnen und Regierungsstatthalter.
@@ -94,8 +112,11 @@ Bevölkerungsschutzes,
 e
 
 vermittelt im Rahmen ihrer oder seiner Aufgaben und Zuständigkeiten nach Möglichkeit zwischen
-der Bevölkerung und den Behörden des Kantons und der Gemeinden, nimmt Aufgaben im
-Bereich der Bekämpfung der häuslichen Gewalt wahr.
+der Bevölkerung und den Behörden des Kantons und der Gemeinden,
+
+f
+
+nimmt Aufgaben im Bereich der Bekämpfung der häuslichen Gewalt wahr.
 
 2 Die weiteren Aufgaben richten sich nach der besonderen Gesetzgebung.
 
@@ -109,6 +130,7 @@ Verbindungsstelle.
 
 und Unterlagen zeitgerecht zur Verfügung.
 Art. 11
+
 Öffentliche Ordnung und Sicherheit
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter wacht über die Wahrung der öffentlichen
 
@@ -128,7 +150,6 @@ Verwaltungs- und Verwaltungsjustizbehörden mit und leistet auf deren Ersuchen A
 4. Verschiedene Bestimmungen
 Art. 13
 Personal, Räumlichkeiten, Hilfsmittel
-
 Der Kanton stellt den Regierungsstatthalterinnen und Regierungsstatthaltern das erforderliche Personal
 sowie die nötigen Räumlichkeiten, Einrichtungen und Hilfsmittel zur Verfügung.
 Art. 14
@@ -159,33 +180,39 @@ Folgende Erlasse werden geändert:
 (Organisationsgesetz; OrG [BSG 152.01])
 5. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
 6. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG [BSG 161.1])
+(GOG [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1])
+
 7. Gemeindegesetz vom 16. März 1998 (GG [BSG 170.11])
 8. Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
 ZGB [BSG 211.1])
 9. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge (FFEG BSG 213.316)
+Massnahmen der persönlichen Fürsorge (FFEG [Aufgehoben durch G vom 1. 2. 2012 über den
+Kindes- und Erwachsenenschutz , BSG 213.316])
 10. Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht (BPG [BSG 215.124.1])
 11. Einführungsgesetz vom 25. September 1988 zum Bundesgesetz vom 16. Dezember 1983 über
 den Erwerb von Grundstücken durch Personen im Ausland (EG BewG [BSG 215.126.1])
 12. Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG [BSG
 215.326.2])
 13. Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG [BSG 215.341])
-14. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1])
-15. Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs
-(EG SchKG BSG 281.1)
-16. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1])
-17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG [BSG 341.1])
+14. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [Aufgehoben durch EG vom 11. 6.
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG
+271.1])
 
+15. Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs
+(EG SchKG [BSG 281.1])
+16. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [Aufgehoben durch EG vom 11. 6. 2009
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1])
+17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG [BSG 341.1])
 18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]
-19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG BSG
-426.41)
+19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG [BSG
+426.41])
 20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004 (KBZG [BSG 521.1])
 21. Polizeigesetz vom 8. Juni 1997 (PolG [BSG 551.1])
 22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
 23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG 620.0])
 24. Gesetz vom 3. Oktober 1965 über die Enteignung [BSG 711.0]
-25. Baugesetz vom 9. Juni 1985 (BauG BSG 721.0)
+25. Baugesetz vom 9. Juni 1985 (BauG [BSG 721.0])
 26. Gesetz vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz; WBG
 [BSG 751.11])
 27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG [BSG 811.01])
@@ -203,6 +230,7 @@ Das Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierung
 152.321) wird aufgehoben.
 Art. 19
 Inkrafttreten
+
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 28. März 2006
 Im Namen des Grossen Rates
@@ -233,7 +261,6 @@ Artikel 39a ORG
 RRB Nr. 1248 vom 1. Juli 2009 (BAG 09–90):
 Die folgenden am 28. März 2006 vom Grossen Rat beschlossenen Erlasse treten am 1. Januar 2010 wie
 folgt in Kraft:
-
 –
 
 Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG) (BAG 08–134): am
@@ -249,3 +276,7 @@ in Kraft gesetzt wurde.
 Anhang
 28.3.2006 G
 BAG 08–134, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+Änderungen
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2010
