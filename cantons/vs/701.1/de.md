@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Gesetz zur Ausführung des Bundesgesetzes über die Raumplanung"
 lang: "de"
-version: "1999-06-01"
-source: "https://www.lexfind.ch/tolv/98189/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/98191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Gesetz
 zur Ausführung des Bundesgesetzes
 über die Raumplanung
 vom 23. Januar 1987
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über die Raumplanung (RPG) vom 22. Juni
@@ -27,8 +28,11 @@ beschliesst:
 
 1. Kapitel: Allgemeine Vorschriften
 Art. 13
+
 Ziele
+
 1
+
 Dieses Gesetz soll eine zweckmässige, haushälterische Nutzung des Bodens
 und eine geordnete wirtschaftliche Entwicklung im Sinne der Zielsetzungen
 des Bundesgesetzes über die Raumplanung (RPG) sicherstellen.
@@ -130,8 +134,7 @@ Der in Kraft getretene Richtplan liegt bei jeder Gemeinde und beim Departement a
 Art. 9
 d) Änderungen
 1
-Das Verfahren für die Erarbeitung und Genehmigung des Richtplans ist
-ebenfalls anwendbar für dessen Änderung, Revision und Aufhebung.
+Das Verfahren für die Erarbeitung und Genehmigung des Richtplans ist ebenfalls anwendbar für dessen Änderung, Revision und Aufhebung.
 2
 Für geringfügige Änderungen kann der Staatsrat mit der Zustimmung der
 betroffenen Gemeinde das Verfahren auf die öffentliche Auflage beschränken,
@@ -203,7 +206,7 @@ c) Erschliessung (Art. 19 RPG);
 701.1
 -5
 d) Gestalt und Form der Bauten;
-e) Anordnung und Gestaltung der Aussenräume (Bepflanzung, Spielplätze,
+e) Anordnung und Gestaltung der Aussenräume (Bepflanzung, Sp ielplätze,
 Radfahrwege, Fusswege, Bodenbelag, Verkehrs- und Parkierungsflächen);
 f) Landschaft-, Ortsbild- und Objektschutz;
 g) Ersatzleistungen;
@@ -502,8 +505,8 @@ geltend machen, ausser es werden später Änderungen am Nutzungszonenplan
 - 11
 oder Reglement vorgenommen. Dies ist in der Veröffentlichung zu vermerken.
 4
-Im Falle einer teilweisen Änderung des Zonennutzungsplanes und des Baureglementes sowie für die Sondernutzungspläne werden die Fristen für die
-öffentliche Auflage und die Einsprachen auf zehn Tage reduziert.
+Im Falle einer teilweisen Änderung des Zonennutzungsplans und des Baureglements sowie für die Sondernutzungspläne werden die Fristen für die
+öffentliche Auflage und die Einsprachen auf 20 Tage herabgesetzt.4
 Art. 35
 Behandlung der Einsprachen
 1
@@ -564,7 +567,7 @@ Erfüllt eine Gemeinde ihre raumplanerischen Aufgaben nicht, so setzt ihr der
 Staatsrat nach Anhören des Gemeinderates eine Frist und beschliesst alle geeigneten vorsorglichen Massnahmen (Artikel 36 RPG).
 2
 Leistet die Gemeinde der Aufforderung keine Folge, mahnt sie der Staatsrat
-unter angemessener Fristansetzung ein letztes Mal.
+unter angemessener Fristansetzung ein letztes M al.
 3
 Wenn dies nicht zum Erfolg führt, lässt er die nötigen Arbeiten auf Kosten
 der Gemeinde ausführen. Er beauftragt das zuständige Departement das Verfahren durchzuführen.
@@ -620,33 +623,31 @@ So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 1. Dezember 1998.
 Der Präsident des Grossen Rates: François Gay
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
 Titel und Änderungen
+Publikation
 G betreffend die Anwendung des BG über
 die Raumplanung vom 23. Januar 1987
+GS/VS 1988,1
 1
 Subventionsgesetz vom 13. November 1995:
-n.: art. 10bis
+n.: Art. 10bis
+GS/VS 1996, 55
 2
 Baugesetz vom 8. Februar 1996: a.: Art. 41-43
+GS/VS 1996, 84
 3
 Änderung vom 1. Dezember 1998: n.: Art. 3a,
-10a; n.W .: Art. 1, 2, 4-8, 10-15, 17-20, 22, 25,
+10a; n.W.: Art. 1, 2, 4-8, 10-15, 17-20, 22, 25,
 27-34, 36-38
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
-
-Publikation
+GS/VS 1999, 19
+4
+Änderung vom 12. November 2009: n.W.: Art.
+Abl. Nr. 1/2010
+34 Abs. 4
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
-
-GS/VS 1988,1
-
 1.1.1989
-
-GS/VS 1996, 55
-GS/VS 1996, 84
-
 1.5.1996
 1.1.1997
-
-GS/VS 1999, 19
-
 1.6.1999
+1.1.2010
