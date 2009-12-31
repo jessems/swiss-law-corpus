@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/79873/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/79874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "pdf"
 ---
@@ -783,10 +783,9 @@ und verpflichtet.
 Der Staat gewährt Beiträge.
 3 Der Schulrat kann Fortbildungsurlaub bewilligen.
 Nebenbeschäftigung
-Art. 80.
-1
-Eine zeitraubende Nebenbeschäftigung und die Ausübung eines öffentliches
-Amtes ohne Amtszwang99 bedürfen der Bewilligung des Schulrates.
+Art. 80.99
+1 Eine zeitraubende Nebenbeschäftigung und die Ausübung eines öffentliches
+Amtes bedürfen der Bewilligung des Schulrates.
 2 Ergeben sich erhebliche Nachteile für die Schule, so kann der Schulrat die
 
 Bewilligung verweigern oder entziehen.
@@ -1104,67 +1103,62 @@ Aufgaben anderen Organen zu übertragen.
 Art. 113.
 1 Der Schulrat kann für besondere Aufgaben Fachkommissionen einsetzen.
 2 Er umschreibt die Aufgaben in der Regel in einem Pflichtenheft.
-3. nichtübertragbare Aufgaben
-Art. 114.
-1 Nicht übertragbar sind:
-a) Wahl der Lehrpersonen nach Art. 64 dieses Gesetzes 155;
-b) 156
-c) Aufgaben nach Art. 136 Bst. a bis i des Gemeindegesetzes 157.
+3. nichtübertragbare Aufgabe
+Art. 114.155
+1 Die Wahl der Lehrpersonen nach Art. 64 dieses Erlasses ist nicht
+übertragbar.
 
-6. Schulleitungen158
+6. Schulleitungen156
 Grundsätze
-Art. 114bis.159
+Art. 114bis.157
 1 Der Schulrat setzt Schulleitungen ein. Für kleine Schulgemeinden kann die
 zuständige Stelle des Staates Ausnahmen bewilligen.
 2 Die Gemeindeordnung oder das Reglement bestimmt die Zuständigkeit der
 Schulleitungen.
-3 An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen
+3
+An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen
 Befugnissen nimmt eine vom Rat bezeichnete Vertretung der Schulleitungen
 mit beratender Stimme teil.
 
-VIIbis. Integrationskurs für fremdsprachige Jugendliche160
+VIIbis. Integrationskurs für fremdsprachige Jugendliche158
 Besuch
-Art. 114ter. 161
+Art. 114ter. 159
 1 Der Schulrat weist fremdsprachige Jugendliche, die das 17. Altersjahr noch
 nicht vollendet haben und nicht mit zumutbarem Aufwand unterrichtet oder
 ausgebildet werden können, dem Integrationskurs für fremdsprachige
 Jugendliche zu.
-
 2 Er kann mit Zustimmung der zuständigen Stelle des Staates Interessenten
-
 nach Vollendung des 17. Altersjahrs zulassen.
+
 3 Der Integrationskurs für fremdsprachige Jugendliche dauert in der Regel ein
+
 Jahr. Wer nach dem Abschluss noch schulpflichtig ist, tritt in die öffentliche
 Schule am Ort über, wo er sich aufhält.
 
 Organisation und Finanzierung
-Art. 114quater.162
-1
-Der Staat führt den Integrationskurs für fremdsprachige Jugendliche.
+Art. 114quater.160
+1 Der Staat führt den Integrationskurs für fremdsprachige Jugendliche.
 2 Der Erziehungsrat erlässt, die Regierung genehmigt den Lehrplan.
 3 Die Schulgemeinde trägt die Kosten. Sie kann:
 a) von den Eltern Jugendlicher, die das 17. Altersjahr noch nicht vollendet
 haben, einen Beitrag an die Kosten der Verpflegung verlangen;
-b) von Interessentinnen und Interessenten 163, die das 17. Altersjahr vollendet
+b) von Interessentinnen und Interessenten 161, die das 17. Altersjahr vollendet
 haben, ein angemessenes Schulgeld verlangen.
 
-VIII. Privatunterricht164
+VIII. Privatunterricht162
 Aufsicht
 Art. 115.
-1
-Privatschulen, die schulpflichtige Kinder unterrichten, unterstehen wie die
+1 Privatschulen, die schulpflichtige Kinder unterrichten, unterstehen wie die
 öffentlichen Schulen der Aufsicht des Staates.
 Bewilligung
 a) Grundsatz
 Art. 116.
-1
-Errichtung und Führung von Privatschulen bedürfen der Bewilligung des
+1 Errichtung und Führung von Privatschulen bedürfen der Bewilligung des
 Erziehungsrates.
 b) Erteilung
 1. im allgemeinen
 Art. 117.
-1
-Die Bewilligung wird erteilt, wenn: 165
+1 Die Bewilligung wird erteilt, wenn: 163
 a) Schulleitung, fachliche Führung, Organisation und Schulräumlichkeiten
 einen der öffentlichen Schule gleichwertigen, auf Dauer angelegten
 Unterricht gewährleisten;
@@ -1177,57 +1171,56 @@ Art. 118.
 1 Privatschulen für ausländische Kinder, die sich vorübergehend in der
 Schweiz aufhalten, kann die Bewilligung ausnahmsweise auch erteilt werden,
 wenn die Gleichwertigkeit des Unterrichts nicht vollständig gewährleistet ist.
-2
-Der Erziehungsrat kann durch Reglement die Zulassung von Schülerinnen
+2 Der Erziehungsrat kann durch Reglement die Zulassung von Schülerinnen
 und Schülern einer besonderen Kommission übertragen und zeitlich
 beschränken.
 3. Massnahmen und Entzug
 Art. 119.
-1
-Der Erziehungsrat ordnet unter Androhung des Entzugs der Bewilligung
+1 Der Erziehungsrat ordnet unter Androhung des Entzugs der Bewilligung
 Massnahmen an, wenn:
 a) die Voraussetzungen für die Erteilung der Bewilligung nicht mehr
 bestehen;
 b) Auflagen und Weisungen nicht beachtet werden;
 c) der Unterricht aus anderen Gründen gefährdet ist.
 Lehrpersonal
-Art. 120.166
+Art. 120.164
 1 Unterricht an Privatschulen darf erteilen, wer eine Lehrbewilligung für
 Privatschulen besitzt.
 2 Die zuständige Stelle des Staates erteilt die Lehrbewilligung in
 sachgemässer Anwendung von Art. 62 dieses Gesetzes. Sie kann die
-Lehrbewilligung befristen.167
-Art. 121.168
+Lehrbewilligung befristen.165
+Art. 121.166
 1
 
 Meldepflicht
-
 Art. 122.
-1
-Die Inhaberin oder der Inhaber 169 der Privatschule meldet Eintritt und
+1 Die Inhaberin oder der Inhaber 167 der Privatschule meldet Eintritt und
+
 Austritt von Schülerinnen oder Schülern innert vierzehn Tagen dem
 zuständigen Schulrat am Wohnsitz der Eltern.
 2 Besucht die Schülerin oder der Schüler eine ausserkantonale Privatschule,
 so haben die Eltern dem Schulrat eine Bestätigung der Schule einzureichen.
+
 Privater Einzelunterricht
 Art. 123.
-1 Für den privaten Einzelunterricht werden die Vorschriften dieses Gesetzes
+1
+Für den privaten Einzelunterricht werden die Vorschriften dieses Gesetzes
 über die Privatschulen sachgemäss angewendet.
 2 Der Erziehungsrat erteilt die Bewilligung, wenn zudem die Erziehung zur
-Gemeinschaftsfähigkeit sichergestellt ist.170
+Gemeinschaftsfähigkeit sichergestellt ist.168
 Private Sonderschulen
 Art. 124.
 1 Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere
-gesetzliche Vorschriften171 vorbehalten.
+gesetzliche Vorschriften169 vorbehalten.
 
 IX. Verwaltungsverfahren und Rechtspflege
 Grundsatz
 Art. 125.
 1 Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über
-die Verwaltungsrechtspflege172, soweit dieses Gesetz nichts anderes
+die Verwaltungsrechtspflege170, soweit dieses Gesetz nichts anderes
 bestimmt.
 Beanstandungen
-Art. 126.173
+Art. 126.171
 1 Beanstandungen gegen Mitglieder des Schulrates oder gegen schulrätliche
 Kommissionen sind an den Schulrat, Beanstandungen gegen den Schulrat an
 die regionale Schulaufsicht zu richten.
@@ -1238,8 +1231,9 @@ Art. 127.
 Befugnissen sind Verfügungen und Entscheiden des Schulrates gleichgestellt.
 Zuständigkeit
 a) regionale Schulaufsicht
-Art. 128.174
-1 Verfügungen und Entscheide des Schulrates, die gestützt auf dieses Gesetz
+Art. 128.172
+1
+Verfügungen und Entscheide des Schulrates, die gestützt auf dieses Gesetz
 oder auf die Gesetzgebung über die Besoldung der Volksschul-Lehrpersonen
 ergehen, können mit Rekurs bei der regionalen Schulaufsicht angefochten
 werden, soweit dieses Gesetz nicht den Weiterzug an das zuständige
@@ -1257,7 +1251,7 @@ i) Besuch des Integrationskurses für fremdsprachige Jugendliche;
 j) Überspringen einer Klasse.
 b) zuständiges Departement
 1. Rekurse
-Art. 129.175
+Art. 129.173
 1 Mit Rekurs beim zuständigen Departement können angefochten werden
 Verfügungen und Entscheide des Schulrates über:
 a) Unentgeltlichkeit des Unterrichts;
@@ -1266,13 +1260,14 @@ c) Festsetzung und Übernahme des Schulgeldes für den auswärtigen
 Schulbesuch;
 d) Beiträge an den Besuch von Privatunterricht.
 2. Rechtsverweigerungsbeschwerden
-
-Art. 129bis.176
+Art. 129bis.174
 1 Wird gegen Entscheide der regionalen Schulaufsicht nach Art. 128 Abs. 2
+
 dieses Gesetzes Rechtsverweigerungsbeschwerde erhoben, entscheidet das
-zuständige Departement177 endgültig.178
+zuständige Departement175 endgültig.176
+
 c) Erziehungsrat
-Art. 130.179
+Art. 130.177
 1 Mit Rekurs beim Erziehungsrat können angefochten werden:
 a) Verfügungen und Entscheide des Schulrates über:
 1. Vorverlegung und Aufschub des Beginns der Schulpflicht;
@@ -1296,47 +1291,52 @@ sind.
 
 X. Schlussbestimmungen
 Strafbestimmung
-Art. 131.180
+Art. 131.178
 1 Wer vorsätzlich oder fahrlässig ein Kind an der Erfüllung der Schulpflicht
 hindert oder nicht zum Schulbesuch oder zur Befolgung von Anordnungen
 nach Art. 34 dieses Gesetzes anhält, wird auf Anzeige des Schulrates in
 schweren Fällen mit Busse von Fr. 1000.- bis Fr. 5000.- bestraft.
 Vollzugsvorschriften
-Art. 132.181
-1 Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
+Art. 132.179
+1
+Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften.
 Änderung bisherigen Rechts
 a) Kindergartengesetz
 Art. 133.
-182
+180
 
 b) G über die Kräftigung und Vereinigung von Schulverbänden
 Art. 134.
 Das Gesetz über die Kräftigung und Vereinigung von Schulverbänden vom 1.
-April 1970183 wird wie folgt geändert:
+April 1970181 wird wie folgt geändert:
 
 Art. 4 Abs. 3.
-1 Für die Katholische Kantonssekundarschule in St.Gallen gilt
+1
+Für die Katholische Kantonssekundarschule in St.Gallen gilt
 Art. 4 Abs. 3 des Volksschulgesetzes.
 c) G über die Besoldung der Volksschullehrer
 Art. 135.
 Das Gesetz über die Besoldung der Volksschullehrer vom 30. November
-1971184 wird wie folgt geändert:
+1971182 wird wie folgt geändert:
 
-Art. 3 Abs. 1. 185
+Art. 3 Abs. 1. 183
 1
 
-Art. 4 Abs. 4. 186
+Art. 4 Abs. 4. 184
 1
 
 Versicherungspflicht
 a) Pensionsversicherung
 
 Art. 10bis (neu).
+
 1 Der gewählte Lehrer hat sich der kantonalen
+
 Lehrerversicherungskasse anzuschliessen.
-2 Der Regierungsrat erlässt durch Verordnung Vorschriften über
-die kantonale Lehrerversicherungskasse187, insbesondere über
+2
+Der Regierungsrat erlässt durch Verordnung Vorschriften über
+die kantonale Lehrerversicherungskasse185, insbesondere über
 die vermögensrechtlichen Ansprüche bei Rücktritt,
 unverschuldeter Nichtwiederwahl und Entlassung.
 b) Unfallversicherung
@@ -1344,7 +1344,8 @@ b) Unfallversicherung
 Art. 10ter (neu).
 1 Die Schulgemeinde versichert die Lehrer gegen Betriebs- und
 Nichtbetriebsunfälle.
-2 Sie übernimmt die Prämien für die Versicherung gegen
+2
+Sie übernimmt die Prämien für die Versicherung gegen
 Betriebsunfälle.
 3 Sie kann die Prämien für die Versicherung gegen
 Nichtbetriebsunfälle übernehmen.
@@ -1352,18 +1353,17 @@ Besoldung während Krankheit und Unfall
 a) im allgemeinen
 
 Art. 11bis (neu).
-1 Bei Dienstaussetzung wegen Krankheit oder Unfalls wird die
+1
+Bei Dienstaussetzung wegen Krankheit oder Unfalls wird die
 Besoldung bis zur Auflösung des Dienstverhältnisses, längstens
 für ein Jahr ausgerichtet.
-2
-Die Sozialzulagen werden bis zur Wiederaufnahme des
+2 Die Sozialzulagen werden bis zur Wiederaufnahme des
 Dienstes oder bis zur Auflösung des Dienstverhältnisses voll
 ausgerichtet.
 b) Verhältnis zu Lohnersatzansprüchen
 
 Art. 11ter (neu).
-1
-Die Besoldung wird nur gewährt, wenn allfällige
+1 Die Besoldung wird nur gewährt, wenn allfällige
 Lohnersatzansprüche gegenüber Dritten, die aus unerlaubter
 Handlung oder aus Gesetzesvorschrift für den Lohnausfall
 haften, bis zur Höhe der Besoldung der Schulgemeinde
@@ -1377,34 +1377,35 @@ Art. 14bis (neu).
 Schulrat jährlich bis 15 Tage bezahlten Urlaub.
 b) übrige Fälle
 
-Art. 14ter (neu). 188
-1 Muss der Dienst aus anderen Gründen als Krankheit, Unfall,
+Art. 14ter (neu). 186
+1
+Muss der Dienst aus anderen Gründen als Krankheit, Unfall,
 Schwangerschaft und Niederkunft, Militär- und
 Zivilschutzdienst oder Ausübung eines öffentlichen Amtes
 ausgesetzt werden und können dazu nicht die Ferien benützt
 werden, so ist beim Schulrat um Urlaub nachzusuchen.
 2 Der Schulrat beschliesst über Gewährung und Dauer.
 Besoldeter Urlaub wird nur ausnahmsweise gewährt.
-Art. 16 Abs. 1. 189
+Art. 16 Abs. 1. 187
 1 Die Ansätze gemäss Art. 2 und 5 dieses Gesetzes entsprechen
 der Zahl der Pflichtlektionen für Lehrer mit vollem Lehrpensum.
-Art. 16bis Abs. 1 erster Satz. 190
+Art. 16bis Abs. 1 erster Satz. 188
 1
 
-Art. 136.191
+Art. 136.189
 1
 
-Art. 137.192
+Art. 137.190
 1
 
-Art. 138.193
+Art. 138.191
 1
 
 Aufhebung bisherigen Rechts
 Art. 139.
 1 Es werden aufgehoben:
-a) das Erziehungsgesetz vom 7. April 1952 194;
-b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945 195.
+a) das Erziehungsgesetz vom 7. April 1952 192;
+b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945 193.
 Übergangsbestimmungen
 a) Neuorganisation der Schulgemeinden
 Art. 140.
@@ -1420,17 +1421,16 @@ Art. 141.
 zu erlassen oder dem neuen Recht anzupassen.
 c) Amtsdauer der gewählten Lehrpersonen
 Art. 142.
-1
-Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes auf unbestimmte
+1 Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes auf unbestimmte
 Zeit gewählten Lehrpersonen endet am letzten Tag des Schuljahres 1985/86.
 d) Besitzstandwahrung für Lehrpersonen
 Art. 143.
 1 Gewählte Lehrpersonen, die vor Vollzugsbeginn dieses Gesetzes ohne die
 entsprechende Ausbildung Unterricht an Sonderklassen oder an Realklassen
 erteilen, dürfen weiterhin unterrichten.
-2 Sie können vom zuständigen Departement 196 zum Besuch besonderer Kurse
+2 Sie können vom zuständigen Departement 194 zum Besuch besonderer Kurse
 verpflichtet werden.
-3 ...197
+3 ...195
 e) Privatschulen
 Art. 144.
 1 Privatschulen, die der Erziehungsrat vor Vollzugsbeginn dieses Gesetzes
@@ -1440,9 +1440,10 @@ Gesetzes.
 angewendet.
 Vollzugsbeginn
 Art. 145.
-1 Die Regierung 198 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1
+Die Regierung 196 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Schlussbestimmungen des X. Nachtrags vom 31. Juli 2007199
+Schlussbestimmungen des X. Nachtrags vom 31. Juli 2007197
 I.
 2. Im Volksschulgesetz vom 13. Januar 1983 wird unter Anpassung an den
 Text ersetzt:
@@ -1458,9 +1459,9 @@ Geändert durch Abschnitt II Ziff. 2 des VI. NG zum LBG vom 8. November
 1990, nGS 25-71 (sGS 213.51); NG vom 14. Januar 1993, nGS 28-38; Art. 98
 StVG vom 16. Juni 1994, nGS 29-68 (sGS 140.1); II. NG vom 22. Juni 1995,
 nGS 30-71; Abschnitt II Ziff. 5 des III. NG zum VRP vom 9. November
-
 1995, nGS 31-27 (sGS 951.1); III. NG vom 18. Juni 1998, nGS 33-57;
 IV. NG vom 18. Juni 1998, nGS 33-58; Art. 30 GPFR vom 17. Juni 1999,
+
 nGS 34-61 (sGS 216.1); V. NG vom 8. November 2001, nGS 37-3;
 VI. Nachtrag vom 19. Juni 2003; 39-54; VII. Nachtrag vom 8. Januar 2004,
 nGS 39-53; VIII. Nachtrag vom 29. Juni 2004, nGS 40-20; Art. 31 GPHSG
@@ -1471,7 +1472,8 @@ Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Abschnitt
 II des VI. Nachtrags zum EG-BB vom 21. Mai 2006, nGS 42-64 (sGS 231.1);
 Art. 46 EG-BB vom 23. September 2007, nGS 42-115 (sGS 231.1); Art. 56
 FAG vom 23. September 2007, nGS 43-38 (sGS 813.1); X. Nachtrag vom
-31. Juli 2007, nGS 43-85.
+31. Juli 2007, nGS 43-85; Art. 167 GG vom 17. Februar 2009, nGS 44-102
+(sGS 151.2).
 2 ABl 1981, 1073.
 3 Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV,
 sGS 111.1.
@@ -1531,8 +1533,8 @@ ausgewiesen.
 54 Fassung gemäss ll. NG.
 55 Aufgehoben durch X. Nachtrag.
 56 Fassung gemäss V. NG.
-
 57 Fassung gemäss X. Nachtrag.
+
 58 überholt.
 59 Eingefügt durch IX. Nachtrag.
 60 Fassung gemäss V. NG.
@@ -1575,7 +1577,7 @@ Nachtrags.
 96 Fassung gemäss lll. NG.
 97 Fassung gemäss X. Nachtrag.
 98 Eingefügt durch lll. NG.
-99 Art. 131 f. GG, sGS 151.2.
+99 Geändert durch GG.
 100 sGS 161.3.
 101 Aufgehoben durch III. NG.
 102 Aufgehoben durch III. NG.
@@ -1604,8 +1606,8 @@ Nachtrags.
 119 Fassung gemäss V. NG.
 120 Fassung gemäss VII. Nachtrag.
 121 Fassung gemäss II. NG.
-
 122 Fassung gemäss II. NG.
+
 123 Zweiter Satz aufgehoben durch II. NG.
 124 Eingefügt durch II. NG.
 125 Fassung gemäss II. NG.
@@ -1650,54 +1652,52 @@ Nachtrags.
 152 Fassung gemäss VII. Nachtrag.
 153 Fassung gemäss III. NG.
 154 Fassung gemäss III. NG.
-155 Fassung gemäss lll. NG.
-156 Aufgehoben durch lll. NG.
-157 sGS 151.2.
-158 Eingefügt durch VII. Nachtrag.
+155 Geändert durch GG.
+156 Eingefügt durch VII. Nachtrag.
+157 Eingefügt durch V. NG; Fassung gemäss VII. Nachtrag.
+158 Eingefügt durch V. NG.
 159 Eingefügt durch V. NG; Fassung gemäss VII. Nachtrag.
-160 Eingefügt durch V. NG.
-161 Eingefügt durch V. NG; Fassung gemäss VII. Nachtrag.
-162 Eingefügt durch VII. Nachtrag.
-163 Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X.
+160 Eingefügt durch VII. Nachtrag.
+161 Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X.
 Nachtrags.
-164 Art. 3 Bst. a KV, sGS 111.1.
-165 Fassung gemäss II. NG.
-166 Fassung gemäss II. NG.
-167 Fassung von Abs. 2 gemäss Abschnitt ll Ziff. 5 des III. NG zum VRP.
-168 Aufgehoben durch IV. NG.
-169 Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X.
+162 Art. 3 Bst. a KV, sGS 111.1.
+163 Fassung gemäss II. NG.
+164 Fassung gemäss II. NG.
+165 Fassung von Abs. 2 gemäss Abschnitt ll Ziff. 5 des III. NG zum VRP.
+166 Aufgehoben durch IV. NG.
+167 Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X.
 Nachtrags.
-170 Eingefügt durch II. NG.
-171 SoG, sGS 213.95.
-172 sGS 951.1.
-173 Fassung gemäss VII. Nachtrag.
-174 Fassung gemäss Vll. Nachtrag.
-175 Fassung gemäss Abschnitt ll Ziff. 4 des V. Nachtrags zum VRP.
-176 Eingefügt durch Abschnitt ll Ziff. 5 des III. NG zum VRP; Fassung
+168 Eingefügt durch II. NG.
+169 SoG, sGS 213.95.
+170 sGS 951.1.
+171 Fassung gemäss VII. Nachtrag.
+172 Fassung gemäss Vll. Nachtrag.
+173 Fassung gemäss Abschnitt ll Ziff. 4 des V. Nachtrags zum VRP.
+174 Eingefügt durch Abschnitt ll Ziff. 5 des III. NG zum VRP; Fassung
 gemäss VII. Nachtrag.
-177 Bildungsdepartement; Art. 23 .Bst a GeschR, sGS 141.3.
-178 Vgl. Art. 89 Abs. 1 Bst. b und Abs. 2 ersten Satz VRP, sGS 951.1.
+175 Bildungsdepartement; Art. 23 .Bst a GeschR, sGS 141.3.
+176 Vgl. Art. 89 Abs. 1 Bst. b und Abs. 2 ersten Satz VRP, sGS 951.1.
+177 Fassung gemäss Abschnitt ll Ziff. 4 des V. Nachtrags zum VRP.
+178 Fassung gemäss Abschnitt ll Ziff. 3 des III. Nachtrag zum StP.
+179 Fassung gemäss II. NG.
 
-179 Fassung gemäss Abschnitt ll Ziff. 4 des V. Nachtrags zum VRP.
-180 Fassung gemäss Abschnitt ll Ziff. 3 des III. Nachtrag zum StP.
-181 Fassung gemäss II. NG.
-182 Überholt durch Abschnitt II des X. Nachtrags.
-183 sGS 213.31.
-184 sGS 213.51.
-185 Überholt durch III. NG zum LBG, nGS 19-4.
-186 Überholt durch VI. NG zum LBG, nGS 25-71.
-187 VLVK, sGS 213.550.
-188 Nunmehr Art. 14quater LBG, sGS 213.51.
-189 Vgl. nunmehr auch zweiten Satz.
-190 Überholt durch Abschnitt I des VI. NG zum LBG, nGS 25-71 (sGS
+180 Überholt durch Abschnitt II des X. Nachtrags.
+181 sGS 213.31.
+182 sGS 213.51.
+183 Überholt durch III. NG zum LBG, nGS 19-4.
+184 Überholt durch VI. NG zum LBG, nGS 25-71.
+185 VLVK, sGS 213.550.
+186 Nunmehr Art. 14quater LBG, sGS 213.51.
+187 Vgl. nunmehr auch zweiten Satz.
+188 Überholt durch Abschnitt I des VI. NG zum LBG, nGS 25-71 (sGS
 213.51).
-191 Überholt durch Art. 36 FAG, nGS 37-72 (sGS 813.1); Randtitel siehe
+189 Überholt durch Art. 36 FAG, nGS 37-72 (sGS 813.1); Randtitel siehe
 nGS 18-9.
-192 Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18-9.
-193 Überholt durch III. NG zum VRP; Randtitel siehe nGS 26-84.
-194 nGS 8, 1; nGS 9, 859 (sGS 211.1).
-195 bGS 1, 462 (sGS 214.1).
-196 Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-197 Abs. 3 überholt durch VI. NG zum LBG und II. NG.
-198 Fassung gemäss II. NG.
-199 nGS 43-85.
+190 Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18-9.
+191 Überholt durch III. NG zum VRP; Randtitel siehe nGS 26-84.
+192 nGS 8, 1; nGS 9, 859 (sGS 211.1).
+193 bGS 1, 462 (sGS 214.1).
+194 Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+195 Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+196 Fassung gemäss II. NG.
+197 nGS 43-85.
