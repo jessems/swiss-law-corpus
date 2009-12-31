@@ -3,195 +3,84 @@ jurisdiction: "LU"
 number: "716a"
 title: "Verordnung über den Pflanzenschutz im Rigigebiet"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60569/de"
+version: "2010-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/716a/versions/2188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11462"
-format: "pdf"
+format: "lexwork"
 ---
-
-SRL-Nummer
 
 716a
 
-Titel
+Verordnung<br>über den Pflanzenschutz im Rigigebiet
 
-Verordnung über den Pflanzenschutz im Rigigebiet
+vom 06.04.1970 (Stand 01.01.2010)
 
-Abkürzung
-Datum
+Der Regierungsrat des Kantons Luzern,
 
-6. April 1970
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^1], \*
 
-Inkrafttreten
+beschliesst:
 
-15. April 1970
+###### § 1 [^2]
 
-Fundstelle
+<sup>1</sup> An der Rigi auf Gebiet der Gemeinden Greppen, Weggis und Vitznau wird ein Pflanzenschutzgebiet errichtet.
+
+<sup>2</sup> Das Pflanzenschutzgebiet setzt sich aus zwei Teilgebieten zusammen, die in einem Plan vom 23. Oktober 1987 (Blätter 1151 und 1171 der Landeskarte der Schweiz 1:25000) eingezeichnet sind. \*
+
+<sup>3</sup> Der Plan liegt in den Gemeinden Greppen, Weggis und Vitznau und in der Dienststelle Landwirtschaft und Wald[^3] zur Einsicht auf. \*
+
+###### § 2 \*
+
+<sup>1</sup> Im Pflanzenschutzgebiet sind das Pflücken, das Ausgraben und das Ausreissen wildwachsender Pflanzen verboten.
+
+<sup>2</sup> Die bisherige land-, alp- und forstwirtschaftliche Nutzung bleibt gewährleistet.
+
+###### § 3 \*
+
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald kann auf Gesuch hin zu Forschungs-, Lehr- und Heilzwecken in bestimmten Gebieten Ausnahmen im Sinn von § 2 Absatz 1 gestatten.
+
+###### § 4
+
+<sup>1</sup> Die Betreuung des Pflanzenschutzgebietes wird der Vereinigung «Pro Rigi» übertragen. Diese kennzeichnet das Gebiet durch Tafeln. \*
+
+<sup>2</sup> Das Nähere über Aufgaben und Befugnisse der Pflanzenschutzwächter wird durch einen besonderen Regierungsratsbeschluss geordnet.
+
+###### § 5 \*
+
+<sup>1</sup> Widerhandlungen gegen § 2 Absatz 1 werden mit Busse bis 2000 Franken bestraft.
+
+###### § 6
+
+<sup>1</sup> Diese Verordnung tritt am 15. April 1970 in Kraft. Sie ist zu veröffentlichen.
 
 V XVII 844
 
-Änderungen
+# Änderungstabelle - nach Paragraf
 
-Tabelle (21KB)
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 06.04.1970 | 15.04.1970 | Erstfassung | V XVII 844 |
+| Ingress | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 1 Abs. 2 | 23.10.1987 | 01.11.1987 | geändert | G 1987 282 |
+| § 1 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 2 | 23.10.1987 | 01.11.1987 | geändert | G 1987 282 |
+| § 3 | 23.10.1987 | 01.11.1987 | geändert | G 1987 282 |
+| § 4 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 5 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
 
-Rechtstext
+# Änderungstabelle - nach Beschlussdatum
 
-HTML
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 06.04.1970 | 15.04.1970 | Erlass | Erstfassung | V XVII 844 |
+| 23.10.1987 | 01.11.1987 | § 1 Abs. 2 | geändert | G 1987 282 |
+| 23.10.1987 | 01.11.1987 | § 2 | geändert | G 1987 282 |
+| 23.10.1987 | 01.11.1987 | § 3 | geändert | G 1987 282 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 4 Abs. 1 | geändert | G 2004 176 |
+| 12.12.2006 | 01.01.2007 | § 5 | geändert | G 2006 451 |
+| 11.12.2007 | 01.01.2008 | § 1 Abs. 3 | geändert | G 2007 445 |
 
-PDF (85KB)
-
-Tabelle der Änderungen der Verordnung über den Pflanzenschutz im Rigigebiet vom 6. April 1970
-(V XVII 844)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-1.
-
-V zum Schutze
-1. 2. 74
-der Chestenenweid
-in der Gemeinde
-Weggis
-Änderung
-23. 10. 87
-Änderung
-23. 3. 04
-Änderung
-12. 12. 06
-Änderung
-11. 12. 07
-
-2.
-3.
-4.
-5.
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Band/Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-K 1974 205
-
-V XVIII 835
-
-§1
-
-geändert
-
-—
-—
-—
-—
-
-G 1987 282
-G 2004 176
-G 2006 451
-G 2007 445
-
-§§ 1–3
-Ingress, §§ 4, 5
-§5
-§1
-
-geändert
-geändert
-geändert
-geändert
-
-1
-
-SRL Nr. 716a
-Verordnung
-über den Pflanzenschutz im Rigigebiet
-vom 6. April 1970*
-
-Der Regierungsrat des Kantons Luzern,
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz
-vom 18. September 19901,2
-beschliesst:
-
-§ 13
-1
-An der Rigi auf Gebiet der Gemeinden Greppen, Weggis und Vitznau wird ein Pflanzenschutzgebiet errichtet.
-2
-
-Das Pflanzenschutzgebiet setzt sich aus zwei Teilgebieten zusammen, die in einem
-Plan vom 23. Oktober 1987 (Blätter 1151 und 1171 der Landeskarte der Schweiz
-1:25 000) eingezeichnet sind.4
-3
-
-Der Plan liegt in den Gemeinden Greppen, Weggis und Vitznau und in der Dienststelle
-Umwelt und Energie zur Einsicht auf.5
-
-§ 26
-1
-Im Pflanzenschutzgebiet sind das Pflücken, das Ausgraben und das Ausreissen wildwachsender Pflanzen verboten.
-
-* V XVII 844
-1
-SRL Nr. 709a
-2
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 176).
-3
-Das Naturschutzgebiet im Sinne der Verordnung vom 1. Februar 1974 zum Schutze der Chestenenweid
-in der Gemeinde Weggis (SRL Nr. 714c) wurde aus dem Schutz entlassen.
-4
-Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987
-(G 1987 282).
-5
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-6
-Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987
-(G 1987 282).
-
-2
-2
-
-Nr. 716a
-Die bisherige land-, alp- und forstwirtschaftliche Nutzung bleibt gewährleistet.
-
-§ 37
-Die Dienststelle Umwelt und Energie8 kann auf Gesuch hin zu Forschungs-, Lehr- und
-Heilzwecken in bestimmten Gebieten Ausnahmen im Sinne von § 2 Absatz 1 gestatten.
-
-§4
-1
-Die Betreuung des Pflanzenschutzgebietes wird der Vereinigung «Pro Rigi» übertragen. Diese kennzeichnet das Gebiet durch Tafeln.9
-2
-
-Das Nähere über Aufgaben und Befugnisse der Pflanzenschutzwächter wird durch einen besonderen Regierungsratsbeschluss geordnet.
-
-§ 510
-Widerhandlungen gegen § 2 Absatz 1 werden mit Busse bis 2000 Franken bestraft.
-
-§6
-Diese Verordnung tritt am 15. April 1970 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 6. April 1970
-Im Namen des Regierungsrates
-Der Schultheiss: Kurzmeyer
-Der Staatsschreiber: Krieger
-
-7
-Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987
-(G 1987 282).
-8
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-9
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-10
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+[^1]: SRL Nr. 709a
+[^2]: Das Naturschutzgebiet im Sinne der Verordnung vom 1. Februar 1974 zum Schutze der Chestenenweid in der Gemeinde Weggis (SRL Nr. 714c) wurde aus dem Schutz entlassen.
+[^3]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 1 und 3 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
