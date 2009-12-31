@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110774/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/110806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -311,11 +311,11 @@ Art. 27
 ... [Aufgehoben am 28. 11. 2006]
 Art. 28
 Sozialversicherung EL
-1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 6 des Gesetzes vom 16.
+1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 15 des Einführungsgesetzes
 
-November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung [BSG
-841.31] werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden
-finanziert.
+vom 27. November 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (EG ELG) [BSG 841.31] werden zu 50 Prozent vom Kanton und zu 50 Prozent
+durch die Gesamtheit der Gemeinden finanziert. [Fassung vom 27. 11. 2008]
 2 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
 3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel K berechnet.
 
@@ -707,17 +707,18 @@ Art. 53
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG) [BSG 161.1]:
+(GOG) [Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1]:
 2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [BSG 423.11]:
 3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250]:
+
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das ausserdienstliche
 Schiesswesen [BSG 525.2]:
-
 6. Steuergesetz (StG) [BSG 661.11]:
 7. Gesetz vom 6. Juni 1982 über See- und Flussufer [BSG 704.1]:
 8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen [Aufgehoben durch
-Strassengesetz vom 4. 6.2008, BSG 732.11]:
+Strassengesetz vom 4. 6. 2008, BSG 732.11]:
 9. Gesetz vom 16. September 1993 über den öffentlichen Verkehr [BSG 762.4]:
 10. Gesundheitsgesetz vom 2. Dezember 1984 [BSG 811.01]:
 11. Gesetz vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG)
@@ -727,7 +728,10 @@ Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
 IVG) [BSG 841.21]:
 14. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELGK) [BSG 841.31]:
+Invalidenversicherung (ELGK) [Aufgehoben durch EinführungsG vom 27. 11. 2008 zum
+Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG
+841.31]:
+
 15. Gesetz vom 12. Februar 1990 über die Förderung des Tourismus (TFG) [Aufgehoben durch
 Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211]:
 Art. 54
@@ -839,6 +843,7 @@ SZG
 = Schülerzahl der Gemeinde
 
 WBGn = Wohnbevölkerung aller Gemeinden
+
 WBG = Wohnbevölkerung der Gemeinde
 KZGn = Klassenzahl aller Gemeinden
 KZG
@@ -896,10 +901,10 @@ VAG
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 Anhang II
+
 27.11.2000 G
 BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1.
 1. 2002 in Kraft
-
 Änderungen
 25.6.2003 G
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
@@ -921,3 +926,6 @@ verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+27.11.2008 EG
+zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
+BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
