@@ -1,122 +1,140 @@
 ---
 jurisdiction: "FR"
 number: "923.7"
-title: "Vereinbarung zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane"
+title: "Vereinbarung zwischen den Kantonen Bern und Freiburg über die Fischerei in den Grenzgewässern der Sense und Saane"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/28534/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6060"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-923.7
-Convention
-des 7 août et 10 décembre 1985
+Convention entre les cantons de Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la Singine et de la Sarine
 
-entre les cantons de Berne et de Fribourg concernant la
-pêche dans les eaux limitrophes de la Singine et de la
-Sarine
+du 02.06.2009 et du 18.06.2009 (version entrée en vigueur le 01.01.2010)
 
-Le Conseil exécutif du canton de Berne et le Conseil d’Etat du
-canton de Fribourg
-Vu l’article 4 de la loi fédérale du 14 décembre 1973 sur la pêche,
-Sur la proposition du directeur des forêts du canton de Berne et du
-directeur de l’intérieur et de l’agriculture du canton de Fribourg,
+Le canton de Berne,
+
+agissant par l’intermédiaire du Directeur de l’économie publique, et
+
+# Le canton de Fribourg,
+
+agissant par l’intermédiaire du Directeur des institutions, de l’agriculture et des forêts,
+
+Vu la loi fédérale du 21 juin 1991 sur la pêche ;
+
+Vu l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche ;
+
+Vu l’ordonnance fédérale du 23 avril 2008 sur la protection des animaux ;
+
+Vu la loi fribourgeoise du 15 mai 1979 sur la pêche ;
+
+Vu la loi bernoise du 21 juin 1995 sur la pêche ;
+
+Vu l’ordonnance bernoise du 20 septembre 1995 sur la pêche ;
 
 Arrêtent :
-Art. 1
-La présente convention s’applique aux eaux de la Singine à partir du
-confluent de la Muscherensense et de la Singine froide à Sangernboden
-jusqu’à son embouchure dans la Sarine à Laupen, y compris la partie de la
-Singine située sur le territoire de la commune bernoise d’Albligen, ainsi
-qu’aux eaux de la Sarine, de la frontière à Niederbösingen jusqu’au
-confluent de la Singine.
-Art. 2
-La Muscherensense n’est pas comprise dans la présente convention. La
-Muscherensense, en tant qu’elle forme la frontière entre les cantons de
-Berne et de Fribourg, est affermée par le canton de Berne conformément
-aux prescriptions en vigueur.
-Art. 3
-Les permis de pêche à la ligne délivrés par les cantons de Berne et de
-Fribourg donnent le droit de pêcher des deux rives de la Singine et de la
-Sarine, dans les limites fixées à l’article premier.
 
-1
+# CHAPITRE PREMIER Objet et champ d’application
 
-Pêche dans les eaux de la Singine et de la Sarine – Convention
+###### Art. 1
 
-923.7
+La présente convention s’applique aux eaux de la Singine à partir du confluent de la Muscherensense et de la Singine froide à Sangernboden jusqu’à son embouchure dans la Sarine à Laupen, y compris la partie de la Singine située sur le territoire de la commune bernoise d’Albligen, ainsi qu’aux eaux de la Sarine de la frontière à Niederbösingen jusqu’au confluent de la Singine.
 
-Art. 4
-Il ne peut être utilisé au maximum qu’une ligne dans la Singine et deux
-lignes dans la Sarine. Elles doivent être surveillées. Dans la Singine, la
-pêche au lancer avec hameçon muni d’un ardillon est interdite.
-Art. 5
-Les longueurs minimales des poissons pouvant être capturés sont les
-suivantes :
-– truites :
-24 cm
-– ombres de rivière :
-30 cm
-Art. 6
-La pêche est autorisée du 16 mars au 30 septembre dans la Singine et
-durant toute l’année dans la Sarine.
-Art. 7
+###### Art. 2
+
+La Muscherensense n’est pas comprise dans la présente convention. La Muscherensense, en tant qu’elle forme la frontière entre les cantons de Berne et de Fribourg, est affermée par le canton de Berne conformément aux prescriptions en vigueur.
+
+# CHAPITRE II Exercice de la pêche
+
+###### Art. 3
+
+Les permis de pêche à la ligne délivrés par les cantons de Berne et de Fribourg donnent le droit de pêcher des deux rives de la Singine et de la Sarine, dans les limites fixées à l’article 1.
+
+###### Art. 4
+
+Il ne peut être utilisé au maximum qu’une ligne dans la Singine et la Sarine. Elle doit être surveillée.
+
+###### Art. 5
+
+Les longueurs minimales des poissons pouvant être capturés sont les suivantes :
+
+– truite 24 cm
+
+– ombre de rivière 36 cm
+
+###### Art. 6
+
+La pêche est autorisée du 16 mars au 30 septembre dans la Singine et durant toute l’année dans la Sarine.
+
+###### Art. 7
+
 Les périodes de protection sont les suivantes :
-– truites :
-– ombres de rivière :
 
-du 1er octobre au 15 mars
-du 1er janvier au 15 mai.
+– truite du 1er octobre au 15 mars
 
-Art. 8
-Il ne peut être capturé plus de six poissons nobles (truites et ombres de
-rivière) par jour.
-Art. 9
-Toute pêche au filet est interdite.
-Art. 10
-Dans un but scientifique ou d’aménagement piscicole, notamment en vue
-d’obtenir le frai nécessaire à la pisciculture, les services de la pêche des
-deux cantons peuvent prendre d’un commun accord des mesures dérogeant
-aux dispositions de la présente convention. Dans les mêmes conditions, ils
-peuvent constituer certaines parties des cours d’eau en réserves.
-Art. 11
-Les deux cantons se répartissent les mesures de repeuplement appropriées
-du point de vue écologique. Chacun d’eux met à l’eau chaque année un
+– ombre de rivière du 1er janvier au 15 mai
 
-2
+– barbeau aucune période de protection
 
-Pêche dans les eaux de la Singine et de la Sarine – Convention
+– chevaine aucune période de protection
 
-923.7
+###### Art. 8
 
-nombre de poissons de repeuplement correspondant au moins à la valeur
-de 4000 estivaux de truites de rivière.
-Art. 12
-Pour les cas non prévus dans la présente convention, sont applicables
-subsidiairement les dispositions fribourgeoises pour les titulaires du permis
-fribourgeois et les dispositions bernoises pour les titulaires du permis
-bernois, que la pêche soit exercée sur territoire fribourgeois ou sur
-territoire bernois.
-Art. 13
-Les organes de contrôle des deux cantons exercent la surveillance sur
-l’ensemble des cours d’eau faisant l’objet de la présente convention.
-Art. 14
-Les infractions aux dispositions de la présente convention et aux autres
-dispositions régissant la pêche sont jugées par les autorités judiciaires
-compétentes.
-Art. 15
-La présente convention entre en vigueur le 1er janvier 1986. Elle abroge la
-convention du 17 octobre et du 3 novembre 1967 entre les cantons de
-Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la
-Singine et de la Sarine.
-Art. 16
-La présente convention peut être dénoncée par chaque canton moyennant
-un avis donné au moins six mois à l’avance à l’autre canton à partir du 1er
-janvier 1989. Passé ce délai, la présente convention sera tacitement
-renouvelée pour une durée d’un an, année après année, sauf avis contraire
-donné par un canton à l’autre canton au moins six mois à l’avance.
+La limite des captures journalières et annuelles est fixée par les prescriptions du canton ayant délivré la patente.
 
-Adhésion par décret du 6.11.1986, promulgué le 16.2.1987
+# CHAPITRE III Mesures d’exploitation et zones de protection
 
-3
+###### Art. 9
+
+1 Dans un but scientifique ou d’aménagement piscicole, notamment en vue d’obtenir le frai nécessaire à la pisciculture, les services de la pêche des deux cantons peuvent prendre d’un commun accord des mesures dérogeant aux dispositions de la présente convention.
+
+2 Dans les mêmes conditions, ils peuvent constituer certaines parties des cours d’eau en réserves.
+
+###### Art. 10
+
+Les services de la pêche des deux cantons peuvent fixer en commun des mesures d’exploitation et ils se répartissent les mesures de repeuplement appropriées du point de vue écologique.
+
+###### Art. 11
+
+Pour les cas non prévus dans la présente convention, sont applicables subsidiairement les dispositions bernoises pour les titulaires du permis bernois et les dispositions fribourgeoises pour les titulaires du permis fribourgeois, que la pêche soit exercée sur territoire bernois ou sur territoire fribourgeois.
+
+# CHAPITRE IV Surveillance de la pêche
+
+###### Art. 12
+
+Les organes de contrôle des deux cantons exercent la surveillance sur l’ensemble des cours d’eau faisant l’objet de la présente convention.
+
+###### Art. 13
+
+Les infractions aux dispositions de la présente convention et aux autres dispositions régissant la pêche sont jugées par les autorités judiciaires compétentes.
+
+# CHAPITRE V Disposition finales
+
+###### Art. 14
+
+La présente convention abroge la convention du 7 août et du 10 décembre 1985 entre les cantons de Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la Singine et de la Sarine.
+
+###### Art. 15
+
+La présente convention peut être dénoncée par chaque partie contractante moyennant un avis écrit au moins six mois à l’avance pour la fin de l’année civile.
+
+###### Art. 16
+
+La présente convention entre en vigueur le 1er janvier 2010.
+
+Approbation
+
+Les articles 3 à 7, 9 et 10 de la présente convention ont été approuvés par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication le 20.7.2009.
+
+Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 02.06.2009 | Acte | acte de base | 01.01.2010 | 2009_106 |
+
+Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 02.06.2009 | 01.01.2010 | 2009_106 |
