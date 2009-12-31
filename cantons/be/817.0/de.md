@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/104985/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
@@ -31,10 +31,10 @@ Art. 1
 Bundesrates vom 26. November 2003 [Fassung vom 26. 10. 2005] über die Deklaration für
 landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche
 Deklarationsverordnung, LDV [SR 916.51]). [Fassung vom 5. 9. 2001]
-2 Ausgenommen sind die Bereiche Tierhaltung, Schlachtung, Schlachttier- und Fleischuntersuchung
+2 Ausgenommen sind die Bereiche Tierhaltung in Schlachtbetrieben, Schlachtung sowie Schlachttier- und
 
-sowie Zerlegebetriebe, welche Schlachtanlagen angegliedert sind; der Vollzug dieser Bereiche richtet sich
-nach der Fleischkontrollverordnung [BSG 817.191] vom 23. Oktober 1996. [Fassung vom 5. 9. 2001]
+Fleischuntersuchung; in diesen Bereichen richtet sich der Vollzug nach der Fleischkontrollverordnung vom
+23. Oktober 1996 (FlKV [BSG 817.191]). [Fassung vom 21. 10. 2009]
 II. Organisation
 Art. 2 [Fassung vom 5. 9. 2001]
 Kantonales Laboratorium
@@ -82,17 +82,14 @@ Koordination
 
 (Veterinärdienst) und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit.
 
-2 Für Zerlegebetriebe, die einer Schlachtanlage angegliedert sind, ist das Amt für Landwirtschaft und
-
-Natur [Fassung vom 22. 10. 2003] (Veterinärdienst) zuständig.
+2 ... [Aufgehoben am 21. 10. 2009]
 3 Das Kantonale Laboratorium kann weitere kantonale Behörden für besondere Kontrollaufgaben
 
 beiziehen.
 4 Das Kantonale Laboratorium führt die vom Veterinärdienst des Amtes für Landwirtschaft und Natur
 
 [Fassung vom 22. 10. 2003] beantragten chemischen und mikrobiologischen Untersuchungen von Proben
-aus dem Bereich Mast, Schlachtung, Verarbeitung und Produktion in Schlacht- und Zerlegebetrieben
-durch, soweit es dazu in der Lage ist.
+aus dem Bereich Schlachtung [Fassung vom 21. 10. 2009] durch, soweit es dazu in der Lage ist.
 
 Art. 4 bis 8
 ... [Aufgehoben am 21. 3. 2007]
@@ -137,8 +134,8 @@ Schädlingsbekämpfungsmitteln, insbesondere von persistenten chlorierten Kohlen
 3. Verordnung vom 1. Dezember 1982 über den Handel mit Wein.
 Art. 14
 Inkrafttreten
-
 Diese Verordnung tritt zusammen mit dem Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
+
 Gebrauchsgegenstände in Kraft. [1. 7. 1995]
 Bern, 21. September 1994
 Im Namen des Regierungsrates
@@ -162,3 +159,5 @@ BAG 03–97, in Kraft am 1. 1. 2004
 über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 05–124 (II.), in Kraft am 1. 1. 2006
 21.3.2007 EV
 BAG 07–40, in Kraft am 1. 1. 2008
+21.10.2009 V
+Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010

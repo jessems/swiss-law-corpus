@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/104985/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
@@ -23,18 +23,18 @@ décembre 1984 sur la santé publique (LSP [RSB 811.01]), [Préambule selon tene
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 I. Champ d'application
-Article premier
+Art. 1
 1 La présente ordonnance règle l'exécution de la législation sur les denrées alimentaires et de
 
 l'ordonnance fédérale du 26 novembre 2003 [Teneur du 26. 10. 2005] relative à la déclaration de produits
 issus de modes de production interdits en Suisse (ordonnance agricole sur la déclaration, OAgrD [RS
 916.51]). [Teneur du 5. 9. 2001]
-2 Sont exclues de la présente ordonnance la détention des animaux, l'inspection des animaux avant et
+2 Sont exclus de la présente ordonnance la détention des animaux dans les abattoirs, l’abattage, ainsi
 
-après l'abattage, la manipulation de la viande et la fabrication de préparations de viande dans les
-entreprises d'abattage et les établissements de découpage qui leur sont affiliés; dans ces domaines,
-l'exécution est réglée par l'ordonnance du 23 octobre 1996 sur le contrôle des viandes (OCoV [RSB
-817.191]). [Teneur du 5. 9. 2001]
+que l’inspection du bétail de boucherie et des viandes; dans ces domaines, l’exécution est réglée par
+l’ordonnance du 23 octobre 1996 sur le contrôle des viandes (OCoV) [RSB 817.191]. [Teneur du 21. 10.
+2009]
+
 II. Organisation
 Art. 2 [Teneur du 5. 9. 2001]
 Laboratoire cantonal
@@ -82,15 +82,12 @@ Coordination
 
 vétérinaire) et l'Office du médecin cantonal coordonnent leurs activités d'exécution.
 
-2 L'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] (Service vétérinaire) est compétent pour
-
-les établissements de découpage qui sont affiliés aux entreprises d'abattage.
+2 ... [Abrogé le 21. 10. 2009]
 3 Le Laboratoire cantonal peut faire appel à d'autres autorités cantonales pour des contrôles particuliers.
 4 Dans la mesure du possible, le Laboratoire cantonal réalise les analyses chimiques et microbiologiques
 
 demandées par le Service vétérinaire de l'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] sur
-des échantillons relevant de l'engraissement, de l'abattage, de la manipulation des viandes et de la
-fabrication de préparations de viande dans les entreprises d'abattage et les établissements de découpage.
+des échantillons relevant de l'abattage [Teneur du 21. 10. 2009] .
 Art. 4 à 8
 ... [Abrogés le 21. 3. 2007]
 III. Voies de droit [Teneur du 21. 3. 2007]
@@ -134,9 +131,9 @@ antiparasitaires, en particulier d'hydrocarbures chlorés persistants;
 3. l'ordonnance du 1er décembre 1982 sur le commerce des vins.
 Art. 14
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur en même temps que la loi fédérale du 9 octobre 1992 sur les
 denrées alimentaires et les objets usuels.
+
 Berne, 21 septembre 1994
 Au nom du Conseil-exécutif,
 le président: Annoni
@@ -162,3 +159,5 @@ ROB 05–124 (II.); O sur les activités professionnelles dans le secteur sanita
 OSP); en vigueur dès le 1. 1. 2006
 21.3.2007 Oi
 ROB 07–40; en vigueur dès le 1. 1. 2008
+21.10.2009 O
+ROB 09–125 (II.); O sur le contrôle des viandes (OCoV); en vigueur dès le 1. 1. 2010
