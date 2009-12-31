@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111236/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1653,8 +1653,8 @@ c Administration décentralisée de la justice
 1 A compter de l'entrée en vigueur de la présente loi pour la Direction de la justice, des affaires
 
 communales et des affaires ecclésiastiques, les dispositions de la présente loi s'appliquent aux unités
-administratives de l'administration décentralisée de la justice (préfectures, offices du registre du
-commerce, offices des poursuites et faillites, bureaux du registre foncier).
+administratives de l'administration décentralisée de la justice (préfectures, office du registre du commerce
+[Teneur du 28. 3. 2006] , offices des poursuites et faillites, bureaux du registre foncier).
 2 Ils tiennent un compte spécial conformément à l'article 36, sans calcul des coûts, des prestations et des
 
 rentrées financières.
@@ -1806,6 +1806,10 @@ ROB 03–115; en vigueur dès le 1. 1. 2004 et le 1. 1. 2005
 Modifications
 9.2.2004 L
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 1. 2005
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 4.9.2006 L
 ROB 07–36 ; en vigueur dès le 1. 4. 2007
 31.3.2008 L

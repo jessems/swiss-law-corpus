@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111236/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1645,8 +1645,8 @@ c Dezentrale Justizverwaltung
 1 Vom Zeitpunkt des Inkrafttretens dieses Gesetzes für die Justiz-, Gemeinde- und Kirchendirektion an
 
 gelten für die Organisationseinheiten der dezentralen Justizverwaltung (Regierungsstatthalterämter,
-Handelsregisterämter, Betreibungs- und Konkursämter, Grundbuchämter) die Bestimmungen dieses
-Gesetzes.
+Handelsregisteramt [Fassung vom 28. 3. 2006] , Betreibungs- und Konkursämter, Grundbuchämter) die
+Bestimmungen dieses Gesetzes.
 2 Sie führen eine Besondere Rechnung gemäss Artikel 36 ohne Kosten-, Leistungs- und Erlösrechnung.
 3 Der Regierungsrat regelt das Haushalts- und Rechnungswesen der dezentralen Justizverwaltung innert
 
@@ -1792,5 +1792,8 @@ BAG 03–115, in Kraft am 1. 1. 2004 (Art. 36 und Art 91 Abs. 3) bzw. 1. 1. 2005
 über den Grossen Rat, BAG 04–48 (II.), in Kraft am 1. 1. 2005
 4.9.2006 G
 BAG 07–36, in Kraft am 1. 4. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
