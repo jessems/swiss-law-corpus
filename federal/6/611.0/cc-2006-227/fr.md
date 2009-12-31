@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.0
 
 (Loi sur les finances, LFC)
-du 7 octobre 2005 (Etat le 1er janvier 2009)
+du 7 octobre 2005 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 126 et 173, al. 2, de la Constitution (Cst.)1,
@@ -387,13 +387,17 @@ Art. 16
 
 Compte de compensation
 
-1 Après l’adoption du compte d’Etat, le plafond des dépenses totales de l’année pré-
+1 Après l’adoption du compte d’Etat, le plafond des dépenses totales de l’année
 
-cédente, fixé selon les art. 13 ou 15, est rectifié en fonction des recettes ordinaires
-effectives.
+précédente est rectifié en fonction des recettes ordinaires effectives.3
 2 Si les dépenses totales figurant au compte d’Etat sont supérieures ou inférieures au
 
 plafond des dépenses rectifié, la différence sera débitée d’un compte de compensation tenu hors du compte d’Etat ou sera créditée au compte en question.
+
+3
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5941 5943; FF 2008 7693).
 
 5
 
@@ -412,12 +416,87 @@ moyennant un abaissement du plafond à fixer conformément aux art. 13 ou 15.
 
 le découvert dépasse 6 % des dépenses totales effectuées durant l’exercice
 comptable précédent, le dépassement est éliminé durant les trois exercices comptables suivants.
+Art. 17a4
+
+Compte d’amortissement
+
+1 Les recettes et les dépenses extraordinaires figurant au compte d’Etat sont inscrites
+
+à titre de bonification ou de charge dans un compte d’amortissement tenu hors du
+compte d’Etat.
+2 Ne sont pas inscrites dans le compte d’amortissement:
+
+a.
+
+les recettes extraordinaires affectées en vertu d’une loi;
+
+b.
+
+les dépenses extraordinaires qui sont couvertes par des recettes au sens de la
+let. a.
+
+Art. 17b5
+
+Découvert du compte d’amortissement
+
+1 Lorsque le compte d’amortissement se solde en fin d’exercice par un découvert,
+
+celui-ci est compensé au cours des six exercices suivants, moyennant un abaissement du plafond à fixer conformément aux art. 13 ou 15.
+2 Si le découvert du compte d’amortissement augmente de plus de 0,5 % du plafond
+
+des dépenses totales au sens de l’art. 126, al. 2, de la Constitution, le délai fixé à
+l’al. 1 recommence à courir.
+3 Dans des cas particuliers, l’Assemblée fédérale peut prolonger les délais selon les
+
+al. 1 et 2.
+4 L’obligation d’équilibrer le compte d’amortissement est différée tant que subsiste
+
+un découvert du compte de compensation au sens de l’art. 17.
+5 L’Assemblée fédérale fixe chaque année le montant de l’abaissement du plafond
+
+lors de l’adoption du budget.
+Art. 17c6
+
+Economies à titre préventif
+
+1 Pour compenser les découverts prévisibles du compte d’amortissement, l’Assem-
+
+blée fédérale peut abaisser le plafond à fixer conformément aux art. 13 ou 15 lors de
+l’adoption du budget.
+
+4
+5
+6
+
+6
+
+Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5941 5943; FF 2008 7693).
+Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5941 5943; FF 2008 7693).
+Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5941 5943; FF 2008 7693).
+
+Finances de la Confédération - LF
+
+611.0
+
+2 L’abaissement du plafond est possible à condition que le compte de compensation
+
+au sens de l’art. 16 soit au moins équilibré.
+Art. 17d7
+
+Bonification versée au compte d’amortissement
+
+L’abaissement du plafond au sens des art. 17b, al. 1, ou 17c est bonifié au compte
+d’amortissement pour autant que la bonification ne grève pas le compte de compensation.
 Art. 18
 
 Mesures d’économies
 
-1 Le Conseil fédéral procède aux réductions prévues à l’art. 17:
+1 Le Conseil fédéral procède à l’abaissement du plafond prévu aux art. 17, 17b, al. 1,
 
+ou 17c:8
 a.
 
 en arrêtant, dans son domaine de compétence, des économies supplémentaires;
@@ -450,6 +529,10 @@ Planification financière
 1 Le Conseil fédéral établit une planification financière pluriannuelle; celle-ci com-
 
 prend les trois années suivant l’exercice budgétaire. Elle indique:
+
+7
+8
+
 a.
 
 les besoins financiers pour la période concernée;
@@ -462,6 +545,17 @@ c.
 
 les charges et les revenus présumés.
 
+Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5941 5943; FF 2008 7693).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv.
+2010 (RO 2009 5941 5943; FF 2008 7693).
+
+7
+
+611.0
+
+Gestion financière
+
 2 Lorsque le Conseil fédéral demande à l’Assemblée fédérale de nouveaux crédits
 
 pour financer des objets non prévus dans la planification financière, il indique en
@@ -469,16 +563,9 @@ même temps comment il compte financer cette nouvelle charge.
 3 Le Conseil fédéral s’emploie à coordonner la planification financière de la Confé-
 
 dération avec celle des cantons.
-
-6
-
-Finances de la Confédération - LF
-
-611.0
-
 4 Le contenu et la structure de la planification financière sont régis par les art. 143,
 
-al. 2 et 146, al. 5, de la loi du 13 décembre 2002 sur le Parlement3.
+al. 2 et 146, al. 5, de la loi du 13 décembre 2002 sur le Parlement9.
 Art. 20
 
 Plafond des dépenses
@@ -534,24 +621,24 @@ l’octroi de cautions ou d’autres garanties.
 5 Les besoins financiers consécutifs à des engagements doivent être inscrits au bud-
 
 get à titre de charge ou de dépense d’investissement.
+
+9
+
+8
+
+RS 171.10
+
+Finances de la Confédération - LF
+
 Art. 22
+
+611.0
 
 Evaluation
 
 1 Les crédits d’engagement sont évalués sur la base de comptes établis avec soin et
 
 dans les règles.
-
-3
-
-RS 171.10
-
-7
-
-611.0
-
-Gestion financière
-
 2 Le Conseil fédéral répond de l’évaluation des besoins financiers qu’il a faite.
 
 L’unité administrative chargée de préparer la demande de crédit doit indiquer dans
@@ -609,13 +696,13 @@ l’exécution d’un projet ou au cours de celle-ci que le crédit d’engageme
 Conseil fédéral peut demander un crédit additionnel après l’exécution du projet.
 3 Les paiements ne sauraient en aucun cas dépasser le crédit d’engagement initial.
 
-8
-
-Finances de la Confédération - LF
-
-Art. 28
+9
 
 611.0
+
+Gestion financière
+
+Art. 28
 
 Urgence
 
@@ -687,12 +774,13 @@ Principes
 brut, de l’universalité, de l’annualité et de la spécialité.
 2 Pour le reste, les principes énoncés à l’art. 47 sont applicables par analogie.
 
-9
+10
 
-611.0
+Finances de la Confédération - LF
+
 Art. 32
 
-Gestion financière
+611.0
 
 Evaluation des crédits
 
@@ -751,8 +839,6 @@ Dépassements de crédit
 L’Assemblée fédérale approuve après coup, avec le compte d’Etat:
 a.
 
-10
-
 les charges suivantes pour autant qu’elles n’aient pas été budgétisées:
 1. les réévaluations et les amortissements non planifiés,
 2. l’utilisation de réserves par des unités administratives GMEB (art. 42),
@@ -760,11 +846,13 @@ les charges suivantes pour autant qu’elles n’aient pas été budgétisées:
 4. les charges dues à des différences de cours de devises étrangères et à
 une réduction de la circulation monétaire;
 
-Finances de la Confédération - LF
-
-b.
+11
 
 611.0
+
+Gestion financière
+
+b.
 
 les suppléments urgents qui ne peuvent lui être soumis avec le prochain supplément du budget (art. 34, al. 2).
 
@@ -788,7 +876,7 @@ Limitation des crédits supplémentaires
 Les suppléments au budget ne doivent pas, dans la mesure du possible, dépasser le
 montant total des parts de crédits qui ne seront probablement pas utilisées.
 
-Section 64
+Section 610
 
 Blocage et libération de crédits
 
@@ -829,16 +917,14 @@ d’une promesse formelle.
 
 de l’Assemblée fédérale. Le Conseil fédéral établit un rapport sur les autres libérations dans les messages sur les crédits supplémentaires ou dans le compte d’Etat.
 
-4
+10
+
+12
 
 Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2008 321; FF 2007 297).
 
-11
-
-611.0
-
-Gestion financière
+Finances de la Confédération - LF
 
 Chapitre 4
 Section 1
@@ -849,6 +935,8 @@ Dispositions générales
 Art. 38
 
 Principes régissant la tenue des comptes
+
+611.0
 
 Les comptes sont tenus selon les principes de l’universalité, de la véracité, de la
 ponctualité et de la traçabilité.
@@ -899,11 +987,11 @@ Activités commerciales
 Les unités administratives ne peuvent fournir des prestations commerciales à des
 tiers que si une loi les y autorise.
 
-12
-
-Finances de la Confédération - LF
+13
 
 611.0
+
+Gestion financière
 
 Section 2
 Gestion par mandat de prestations et enveloppe budgétaire (GMEB)
@@ -914,7 +1002,7 @@ Compétence
 1 L’Assemblée fédérale approuve, par la voie du budget annuel, les enveloppes bud-
 
 gétaires des unités administratives GMEB au sens de l’art. 44 de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration5.
+1997 sur l’organisation du gouvernement et de l’administration11.
 2 L’Assemblée fédérale peut, dans la perspective d’une gestion des prestations, fixer
 
 des objectifs de coût et de recettes pour certains groupes de produits.
@@ -969,19 +1057,19 @@ Réserves
 
 a.
 
-5
+11
+
+14
 
 des crédits n’ont pas été utilisés ou ne l’ont pas été entièrement en raison de
 retards liés à un projet (réserves affectées);
 RS 172.010
 
-13
-
-611.0
-
-Gestion financière
+Finances de la Confédération - LF
 
 b.
+
+611.0
 
 après avoir atteint les objectifs quant aux prestations:
 1. elles réalisent des revenus supplémentaires nets provenant de prestations supplémentaires non budgétisées (réserves générales),
@@ -1048,13 +1136,13 @@ d’entraîner une sortie de fonds.
 3 Des provisions sont constituées en vue de couvrir des engagements existants dont
 
 la date d’exécution ou le montant des sorties de fonds qu’ils entraîneront sont indéterminés.
-14
-
-Finances de la Confédération - LF
-
-Art. 50
+15
 
 611.0
+
+Gestion financière
+
+Art. 50
 
 Principes d’évaluation
 
@@ -1119,13 +1207,13 @@ tion d’une tâche définie. Un tel financement requiert une base légale.
 
 inscrites à l’actif que si elles doivent être couvertes au moyen de recettes affectées.
 
-15
+16
 
-611.0
-
-Gestion financière
+Finances de la Confédération - LF
 
 Art. 54
+
+611.0
 
 Fonds de tiers et cofinancements
 
@@ -1193,14 +1281,14 @@ l’Assemblée fédérale, les objectifs financiers et budgétaires généraux.
 
 a.
 
-16
-
 ils planifient, dirigent et coordonnent la gestion financière dans leur
 domaine;
 
-Finances de la Confédération - LF
+17
 
 611.0
+
+Gestion financière
 
 b.
 
@@ -1261,25 +1349,25 @@ Administration fédérale des finances
 
 de la comptabilité et des opérations de paiement ainsi que de la gestion des postes du
 bilan dans l’administration fédérale.
-2 L’AFF est habilitée à représenter la Confédération devant les tribunaux en vue de
 
-recouvrer des créances contestées ou de faire rejeter des prétentions pécuniaires non
-17
+18
+
+Finances de la Confédération - LF
 
 611.0
 
-Gestion financière
+2 L’AFF est habilitée à représenter la Confédération devant les tribunaux en vue de
 
+recouvrer des créances contestées ou de faire rejeter des prétentions pécuniaires non
 fondées. Elle peut renoncer au recouvrement si celui-ci paraît voué à l’échec ou si le
 coût est disproportionné par rapport au montant litigieux.
 Art. 60
 
 Trésorerie centrale et emprunt de fonds
 
-1 L’AFF gère la trésorerie centrale des institutions et unités administratives soumises
+1 L’AFF gère la trésorerie centrale des institutions et unités d’administrations assu-
 
-à la présente loi ainsi que des Chemins de fer fédéraux et veille à leur solvabilité
-permanente.
+jetties à la présente loi et veille à leur constante solvabilité.12
 2 L’AFF est autorisée à emprunter des fonds sur le marché monétaire et le marché
 
 des capitaux pour assurer les paiements.
@@ -1313,6 +1401,18 @@ pas autorisée à des fins de placement.
 
 placés aux conditions définies par les dispositions en matière de prévoyance professionnelle.
 
+12
+
+Nouvelle teneur selon le ch. II 8 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+
+19
+
+611.0
+
+Gestion financière
+
 Chapitre 7
 
 Dispositions finales
@@ -1323,8 +1423,6 @@ Exécution
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 Il détermine notamment:
-
-18
 
 a.
 
@@ -1342,53 +1440,36 @@ d.
 
 les sous-catégories des crédits budgétaires et des crédits d’engagement.
 
-Finances de la Confédération - LF
-
 Art. 64
-
-611.0
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 6 octobre 1989 sur les finances de la Confédération6 est abrogée.
+La loi fédérale du 6 octobre 1989 sur les finances de la Confédération13 est abrogée.
 Art. 65
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi du 13 décembre 2002 sur le Parlement7
+1. Loi du 13 décembre 2002 sur le Parlement14
 Art. 25, al. 1, 1re phrase, et 3
-...
+…
 Art. 142, al. 1, let. a, et 4
-...
+…
 Art. 143, al. 2 et 3bis
-...
+…
 2. Loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration8
+de l’administration15
 Art. 44
-...
+…
 Art. 65
 Abrogé
-Art. 66
 
-Dispositions transitoires
+13
 
-1. Disposition transitoire ad art. 13 et 15 (Frein à l’endettement)
-1 Les plafonds des dépenses totales fixés selon les art. 13 et 15 sont augmentés, pour
+14
+15
 
-l’exercice 2003, du déficit structurel effectif figurant dans le compte d’Etat; pour
-l’exercice 2004, de 3 milliards de francs; pour l’exercice 2005, de 2 milliards de
-francs; pour l’exercice 2006, de 1 milliard de francs.
-2 Le déficit structurel des finances fédérales doit être éliminé à fin 2007.
-3 Si le montant des sommes à créditer au compte de compensation en vertu de
-
-l’art. 16, al. 2, pour les années 2004 à 2006 dépasse celui des sommes à débiter pendant cette même période, le solde du compte sera ramené à zéro à fin 2006.
-2. Disposition transitoire ad art. 64 (Abrogation du droit en vigueur)
-La loi du 6 octobre 1989 sur les finances de la Confédération9 reste applicable:
-6
-
-7
-8
+20
 
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
@@ -1397,20 +1478,20 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 RS 171.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 172.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-19
+Finances de la Confédération - LF
+
+Art. 6616
 
 611.0
 
-Gestion financière
+Dispositions transitoires de la modification du 20 mars 2009
 
-a.
+1 A l’entrée en vigueur de la présente modification, le solde du compte de compen-
 
-à l’exécution du dernier budget approuvé avant l’entrée en vigueur de la présente loi, y compris ses suppléments;
+sation au sens de l’art. 16, al. 2, diminue de 1 milliard de francs.
+2 L’art. 17a s’applique à toutes les recettes et dépenses extraordinaires de l’exercice
 
-b.
-
-à l’établissement, la présentation et l’approbation du compte d’Etat correspondant.
-
+en cours à l’entrée en vigueur de la présente modification.
 Art. 67
 
 Référendum et entrée en vigueur
@@ -1418,20 +1499,23 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 200610
-Art. 55: 1er janvier 200911
+Date de l’entrée en vigueur: 1er mai 200617
+Art. 55: 1er janvier 200918
 L’entrée en vigueur de l'art. 41 sera fixée ultérieurement.
 
-9
+16
+17
+18
 
-10
-11
-
-20
-
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv.
+2010 (RO 2009 5941 5943; FF 2008 7693).
 ACF du 5 avril 2006 (RO 2006 1294)
 O du 5 déc. 2008 (RO 2008 6453).
+
+21
+
+611.0
+
+22
+
+Gestion financière
