@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.415"
 title: "Übergangsordnung zum Gesetz über das Zentrum für Gehör und Sprache"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132569/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/132571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23616"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ unterrichtsfreien Zeit erlassen.
 2 Die persönlichen Verhältnisse der oder des Angestellten sind
 angemessen zu berücksichtigen.
 
-1. 4. 09 - 64
+1. 1. 10 - 67
 
 1
 
@@ -109,9 +109,9 @@ Zuwendungen.
 C. Schlussbestimmungen
 § 13. Für die Eröffnungsbilanz 2009 werden die Bilanzposten des EröffnungsZentrums zum Wert per 31. Dezember 2008 auf das Kontokorrent- bilanz
 konto gemäss § 9 übertragen.
-§ 14. Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Inkrafttreten
+§ 14.4 Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Inkrafttreten
 und
-Sie gilt bis 31. Dezember 2009.
+Sie gilt bis 30. Juni 2010.
 
 Geltungsdauer
 
@@ -120,8 +120,10 @@ Geltungsdauer
 OS 64, 11; Begründung siehe ABl 2009, 43.
 LS 177.111.
 3 LS 412.41.
+4 Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 726; ABl 2009, 2394). In
+Kraft seit 1. Januar 2010.
 2
 
-1. 4. 09 - 64
+1. 1. 10 - 67
 
 3
