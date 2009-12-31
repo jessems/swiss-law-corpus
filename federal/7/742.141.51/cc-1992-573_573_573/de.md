@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/573_573_573"
 title: "Verordnung vom 26. Februar 1992 über die Anschlussgleise (AnGV)"
 short: "AnGV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/573_573_573/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-573_573_573-20000301-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/573_573_573/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-573_573_573-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Verordnung
 742.141.51
 
 (AnGV)
-vom 26. Februar 1992 (Stand am 28. März 2000)
+vom 26. Februar 1992 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 22 des Bundesgesetzes vom 5. Oktober 19901 über die Anschlussgleise (Gesetz),
-Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19572,
-...3
-sowie auf die Artikel 18, 19 und 38 des Treibstoffzollgesetzes vom 22. März 19854,
+gestützt auf Artikel 22 des Bundesgesetzes vom 5. Oktober 19901
+über die Anschlussgleise (Gesetz),
+Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19572, und
+die Artikel 18 und 38 des Bundesgesetzes vom 22. März 19853
+über die Verwendung der zweckgebundenen Mineralölsteuer,4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -37,21 +38,20 @@ die Planung, den Bau, den Betrieb und die Instandhaltung der Anschlussgleise und
 
 b.
 
-die Gewährung von Finanzhilfen an den Bau und die Erneuerung von Anschlussgleisen.
+die Gewährung von Finanzhilfen an den Bau und die Erneuerung von
+Anschlussgleisen.
 
 Art. 25
-Art. 3
 
-Abwicklung des Bahnbetriebs und künftiger Ausbau der
-Bahnanlagen
+Sicherheitsbestimmungen
 
-Die Abwicklung des Bahnbetriebs und der künftige Ausbau der Bahnanlagen gelten
-insbesondere dann nicht als beeinträchtigt, wenn der Anschluss den Bau- und Betriebskonzepten der Bahn entspricht.
-Art. 4
+1 Die Sicherheitsbestimmungen der Gesetzgebung über die Eisenbahnen und über
 
-Anschluss auf offener Strecke
+die elektrischen Anlagen von Bahnen gelten auch für die Planung, den Bau, den
+Betrieb und die Instandhaltung von Anschlussgleisen.
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-Auf offener Strecke wird in der Regel kein Anschluss gewährt.
+tion kann aufgrund besonderer Verhältnisse für Anschlussgleise abweichende Vorschriften festlegen.
 
 AS 1992 573
 1
@@ -59,18 +59,37 @@ SR 742.141.5
 2
 SR 742.101
 3
-Aufgehoben durch Ziff. II 23 der V vom 25. Nov. 1998 (AS 1999 704).
-4
 SR 725.116.2
+4
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
 5
-Aufgehoben durch Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
 
 1
 
 742.141.51
+Art. 2a6
 
-Eisenbahnen
+Eisenbahn
+
+Aufsicht
+
+Das Bundesamt für Verkehr (BAV) kann Aufsichtstätigkeiten an Dritte übertragen.
+Art. 37
+
+Abwicklung des Bahnbetriebs und künftiger Ausbau
+der Bahnanlagen
+
+Die Abwicklung des Bahnbetriebs und der künftige Ausbau der Bahnanlagen gelten
+insbesondere dann nicht als beeinträchtigt, wenn der Anschluss den Bau- und
+Betriebskonzepten der Infrastrukturbetreiberin entspricht.
+Art. 4
+
+Anschluss auf offener Strecke
+
+Auf offener Strecke wird in der Regel kein Anschluss gewährt.
 
 2. Abschnitt: Planung und Bau von Anschlussgleisen
 Art. 5
@@ -83,58 +102,64 @@ jekt so detailliert festlegt wie eine Baubewilligung.
 2 Ist für den bestehenden Nutzungsplan eine Erschliessung mit Anschlussgleisen vor-
 
 gesehen und erfordert das Projekt keine Enteignung, genügt eine Baubewilligung.
-3 Das verfahren für den Erlass des Nutzungsplanes oder die Erteilung der Baubewil-
+3 Das Verfahren für den Erlass des Nutzungsplanes oder die Erteilung der Baubewil-
 
 ligung richtet sich nach dem Raumplanungsrecht, soweit das Gesetz und diese Verordnung nicht davon abweichen.
-Art. 6
+Art. 68
 
 Grundsatzentscheid über den Anschluss
 
-1 Die Planungsbehörde oder der Anschlusswillige, der ein Baugesuch für ein An-
+1 Die Planungsbehörde oder die anschlusswillige Person, die ein Baugesuch für ein
 
-schlussgleis einreichen will, fordert die Bahn auf, sich zur Gewährung des Anschlusses zu äussern.
-2 Lehnt die Bahn die Gewährung des Anschlusses ab, so kann die Behörde oder ein
+Anschlussgleis einreichen will, fordert die Infrastrukturbetreiberin auf, sich zur
+Gewährung des Anschlusses zu äussern.
+2 Lehnt die Infrastrukturbetreiberin die Gewährung des Anschlusses ab, so kann die
 
-Anschlusswilliger innert 30 Tagen verlangen, dass das Bundesamt für Verkehr
-(Bundesamt) über die Anschlusspflicht eine Verfügung trifft.
-Art. 76
+Behörde oder die anschlusswillige Person innert 30 Tagen verlangen, dass das BAV
+über die Anschlusspflicht eine Verfügung trifft.
+
+6
+7
+8
+
+2
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+
+Anschlussgleise – V
+
+Art. 79
+
+742.141.51
 
 Öffentliche Planauflage
 
 Die öffentliche Auflage des Nutzungsplans oder des Baugesuchs umfasst neben den
 Unterlagen, die das kantonale Recht vorsieht, die Pläne und Angaben nach Artikel 3
-der Verordnung vom 2. Februar 20007 über das Plangenehmigungsverfahren für
-Eisenbahnanlagen und den vom Bundesamt erlassenen Richtlinien. Vorbehalten
-bleiben Vereinfachungen, durch die keine Parteirechte beeinträchtigt werden.
-Art. 8
+der Verordnung vom 2. Februar 200010 über das Plangenehmigungsverfahren für
+Eisenbahnanlagen und den vom BAV11 erlassenen Richtlinien. Vorbehalten bleiben
+Vereinfachungen, durch die keine Parteirechte beeinträchtigt werden.
+Art. 812
 
-Zustimmung der Aufsichtsbehörde
+Zustimmung des BAV
 
 1 Die
 
-Genehmigung des Nutzungsplanes oder die Erteilung der Baubewilligung
-durch die zuständige Behörde setzt die vorgängige Zustimmung der Aufsichtsbehörde voraus. Zu diesem Zweck übermittelt sie der Aufsichtsbehörde die Unterlagen
-der öffentlichen Planauflage sowie allfällige Einsprachen.
+Genehmigung des Nutzungsplanes und die Erteilung der Baubewilligung
+durch die zuständige Behörde setzen die vorgängige Zustimmung des BAV voraus.
+Zu diesem Zweck übermittelt die zuständige Behörde dem BAV die Unterlagen der
+öffentlichen Planauflage sowie allfällige Einsprachen.
 
-2 Die Aufsichtsbehörde hört die Bahn an.
-3 Der Entscheid der Aufsichtsbehörde über die Zustimmung bildet Gegenstand einer
+2 Das BAV hört die betroffene Infrastrukturbetreiberin an.
+3 Es entscheidet über die Zustimmung in Form einer selbstständigen Verfügung und
 
-selbständigen Verfügung.
-
-6
-7
-
-2
-
-Fassung gemäss Art. 10 Ziff. 3 der V vom 2. Febr. 2000 über das
-Plangenehmigungsverfahren für Eisenbahnanlagen (VPVE) (SR 742.142.1).
-SR 742.142.1
-
-Anschlussgleiseverordnung
-
+teilt den Entscheid der Infrastrukturbetreiberin und der zuständigen Behörde mit.
 Art. 9
-
-742.141.51
 
 Baubeginn
 
@@ -151,132 +176,116 @@ Betriebsbewilligung
 
 1 Das Gesuch um Erteilung der Betriebsbewilligung ist spätestens drei Monate vor
 
-der geplanten Inbetriebnahme bei der Aufsichtsbehörde einzureichen.
+der geplanten Inbetriebnahme beim BAV einzureichen.13
 2 Die Bewilligung kann entzogen werden, wenn ein sicherer Betrieb der Anschluss-
 
 gleisanlage, insbesondere wegen mangelhaftem Unterhalt, nicht mehr gewährleistet
 ist.
-Art. 11
 
-Dienstvorschriften
-
-Der Anschliesser hat sich an die Dienstvorschriften (Betriebs- und Sicherheitsvorschriften) der Bahn zu halten. Diese sind der Aufsichtsbehörde frühzeitig, spätestens
-aber drei Monate vor der beabsichtigten Inkraftsetzung vorzulegen.8
-Art. 12
-
-Anpassung und Beseitigung
-
-1 Wird die Anpassung der Anschlussgleisvorrichtung notwendig, so muss die Bahn
-
-dies dem Anschliesser möglichst frühzeitig bekanntgeben. Die Beseitigung des Anschlusses ist dem Anschliesser in der Regel ein Jahr im voraus schriftlich und
-begründet mitzuteilen.
-2 Artikel 3 gilt sinngemäss.
-
-4. Abschnitt: Finanzhilfen
-Art. 139
-
-Verfügbare Mittel
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation10 erstellt mit dem Eidgenössischen Finanzdepartement ein
-Mehrjahresprogramm, das wirtschaftliche Kriterien, die Dringlichkeit der zu
-erwartenden Gesuche und die Vorgaben des Umweltschutzes berücksichtigt.
-8
 9
 10
+11
+12
+13
 
-Fassung des Satzes gemäss Ziff. I 5 der V vom 18. Dez. 1995 über den Abbau der
-Regelungsdichte im öffentlichen Verkehr (AS 1996 146).
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Fassung gemäss Art. 10 Ziff. 3 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen (VPVE) (SR 742.142.1).
+SR 742.142.1
+Ausdruck gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
 
 3
 
 742.141.51
 
-Art. 14
+Eisenbahn
 
-Eisenbahnen
+Art. 1114
+Art. 12
+
+Anpassung und Beseitigung
+
+1 Wird
+
+die Anpassung der Anschlussgleisvorrichtung notwendig, so muss die
+Infrastrukturbetreiberin dies dem Anschliesser möglichst frühzeitig bekanntgeben.
+Die Beseitigung des Anschlusses ist dem Anschliesser in der Regel ein Jahr im
+Voraus schriftlich und begründet mitzuteilen.15
+
+2 Artikel 3 gilt sinngemäss.
+
+4. Abschnitt: Finanzhilfen
+Art. 1316
+
+Verfügbare Mittel
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation17 erstellt mit dem Eidgenössischen Finanzdepartement ein Mehrjahresprogramm,
+das wirtschaftliche Kriterien, die Dringlichkeit der zu erwartenden Gesuche und die
+Vorgaben des Umweltschutzes berücksichtigt.
+Art. 14
 
 Voraussetzungen für die Gewährung von Finanzhilfen
 
-1 Finanzhilfen können für den Bau und die Erneuerung von Anschlussgleisen ge-
+1 Finanzhilfen
 
-währt werden. Ausgeschlossen sind Finanzhilfen für den Unterhalt bestehender Anschlussgleise.
-2 Finanzhilfen können nur gewährt werden, wenn über den Anschluss mindestens
+können für den Bau und die Erneuerung von Anschlussgleisen
+gewährt werden. Ausgeschlossen sind Finanzhilfen für den Unterhalt bestehender
+Anschlussgleise.
 
-folgende jährliche Transportaufkommen umgeschlagen werden:
-a.
+2 Finanzhilfen
 
-7500 t oder 450 Wagen für Anschlüsse auf Bahnhöfen mit einer gesamten
-Jahresumschlagsmenge von mindestens 20 000 t;
-
-b.
-
-12 000 t oder 720 Wagen für Anschlüsse auf Bahnhöfen, deren gesamte Jahresumschlagsmenge 20 000 t nicht erreicht sowie für ausnahmsweise bewilligte Anschlüsse auf offener Strecke.11
+können nur gewährt werden, wenn über den Anschluss pro Jahr
+mindestens 12 000 Tonnen oder 720 Wagen umgeschlagen werden.18
 
 3 Nach dem Baubeginn werden keine Finanzhilfen mehr zugesichert, es sei denn, das
 
-Bundesamt habe nach Eingang des Gesuchs um Finanzhilfe ausnahmsweise den vorzeitigen Baubeginn bewilligt.
-Art. 15
+BAV habe nach Eingang des Gesuchs um Finanzhilfe ausnahmsweise den vorzeitigen Baubeginn bewilligt.
 
-Höhe der Finanzhilfen
-
-1 Die Finanzhilfen betragen:
-
-a.
-
-bei Stammgleisen mindestens 50 und höchstens 60 Prozent der anrechenbaren Kosten;
-
-b.
-
-bei Verbindungs- und Ladegleisen mindestens 40 und höchstens 50 Prozent
-der anrechenbaren Kosten. In Ausnahmefällen, namentlich wenn der Bau des
-Gleises besonders aufwendige Anpassungen am Bahnnetz bedingt, kann das
-Bundesamt die Finanzhilfe auf höchstens 60 Prozent der anrechenbaren
-Kosten
-erhöhen.12
-
-2 Bei der Festlegung des Beitragssatzes berücksichtigt das Bundesamt:
-
-a.
-
-bei Stammgleisen die mutmassliche Zahl der Anschliesser;
-
-b.
-
-bei Verbindungs- und Ladegleisen die veranschlagte jährliche Transportmenge oder Anzahl Wagenladungen;
-
-c.
-
-die Höhe der anrechenbaren Kosten.
-
-3 Der Bund kürzt seine Finanzhilfen, wenn diese zusammen mit weiteren Leistungen
-
-der öffentlichen Hand und von Bahnunternehmungen 90 Prozent der anrechenbaren
-Kosten übersteigen.
-4 Finanzhilfen unter 50 000 Franken werden nicht ausgerichtet.13
-
-11
-12
-13
+14
+15
+16
+17
+18
 
 4
 
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993
+(AS 1994 10).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
 
-Anschlussgleiseverordnung
+Anschlussgleise – V
 
-Art. 16
+Art. 1519
 
 742.141.51
+
+Höhe der Finanzhilfen
+
+1 Die Finanzhilfen betragen zwischen 40 und 60 Prozent der anrechenbaren Kosten.
+
+Dabei darf der Beitrag des Bundes bei Verbindungsgleisen 30 Franken pro jährlich
+umgeschlagener Tonne und bei Stammgleisen 4400 Franken pro Gleismeter nicht
+übersteigen.
+2 Bei der Festlegung des Beitragssatzes berücksichtigt das BAV die veranschlagte
+
+jährliche Transportmenge oder Anzahl Wagenladungen und die Höhe der anrechenbaren Kosten. Bei Stammgleisen von Gemeinden kann auch die mutmassliche Zahl
+der Anschliesser berücksichtigt werden.
+3 Der Bund kürzt seine Finanzhilfen, wenn diese zusammen mit weiteren Leistungen
+
+der öffentlichen Hand und der Infrastrukturbetreiberin oder des Eisenbahnverkehrsunternehmens 90 Prozent der anrechenbaren Kosten übersteigen.
+4 Finanzhilfen unter 30 000 Franken werden nicht ausgerichtet.
+
+Art. 16
 
 Anrechenbare Kosten
 
@@ -284,42 +293,57 @@ Anrechenbare Kosten
 
 der Anschlussgleise sowie alle Aufwendungen für die feste eisenbahntechnische
 Ausrüstung.
-2 Bei der Erneuerung bestehender Gleise werden die anrechenbaren Kosten nur zur
-
-Hälfte anerkannt. Anrechenbar sind nur Gesamtsanierungen ganzer Gleisabschnitte.14
+2 …20
 3 Nicht anrechenbar sind:
 
 a.
 
 Kosten für Traktionsmittel;
 
-b.
-
-Kosten für Umschlagseinrichtungen und Gleiswagen;
-
+b.21 Kosten für Umschlagseinrichtungen und Gleiswaagen;
 c.
 
-betriebliche Beiträge der Bahnen für Mitbenutzung gemäss vertraglicher Abmachung;
+betriebliche Beiträge der Bahnen für Mitbenutzung gemäss vertraglicher
+Abmachung;
 
 d.
 
-Entschädigungen an Behörden und Kommissionen sowie die Kosten der Beschaffung und Verzinsung von Baukrediten.
+Entschädigungen an Behörden und Kommissionen sowie die Kosten der
+Beschaffung und Verzinsung von Baukrediten.
 
 Art. 17
 
 Prioritätenordnung
 
 Genügen die verfügbaren Mittel voraussichtlich nicht, um alle eingereichten oder zu
-erwartenden Gesuche zu berücksichtigen, so erstellt das Eidgenössische Departement
-für Umwelt, Verkehr, Energie und Kommunikation eine Prioritätenordnung (Art. 13
-des BG vom 5. Okt. 199015 über Finanzhilfen und Abgeltungen).
+erwartenden Gesuche zu berücksichtigen, so erstellt das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation eine Prioritätenordnung
+(Art. 13 des BG vom 5. Okt. 199022 über Finanzhilfen und Abgeltungen).
+
+19
+20
+21
+22
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+SR 616.1
+
+5
+
+742.141.51
 Art. 18
+
+Eisenbahn
 
 Gesuch
 
-1 Das Gesuch um Finanzhilfe muss beim Bundesamt eingereicht werden; es hat fol-
+1 Das Gesuch um Finanzhilfe muss beim BAV eingereicht werden; es hat folgende
 
-gende Unterlagen zu enthalten:
+Unterlagen zu enthalten:
 a.
 
 den Nutzungsplan oder die Baubewilligung;
@@ -332,36 +356,16 @@ c.
 
 Angaben über zugesicherte Beiträge von Bahnunternehmungen und Kantonen sowie weitere Zusatzleistungen der öffentlichen Hand;
 
-d.
-
-für Stammgleise die mutmassliche Zahl der Anschliesser und für Verbindungs- und Ladegleise die veranschlagte jährliche Transportmenge oder
-Anzahl Wagenladungen.
-
-2 Das Bundesamt kann nach Bedarf weitere Unterlagen anfordern.
+d.23 die veranschlagte jährliche Transportmenge oder Anzahl Wagenladungen.
+2 Das BAV kann nach Bedarf weitere Unterlagen anfordern.
 
 Art. 19
 
 Zusicherung
 
-1 Das Bundesamt
+1 Das BAV erlässt eine Zusicherungsverfügung und legt darin insbesondere Folgen-
 
-erlässt eine Zusicherungsverfügung, die insbesondere folgendes
-
-festlegt:
-
-14
-15
-
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
-SR 616.1
-
-5
-
-742.141.51
-
-Eisenbahnen
-
+des fest:24
 a.
 
 den Beitragssatz, die anrechenbaren Kosten und den Höchstbetrag der
@@ -371,29 +375,27 @@ b.
 
 die Frist für den Beginn des Baus;
 
-c.
+c.25
 
-die mutmassliche Zahl der Anschliesser oder die veranschlagte Transportmenge (Art. 16 Abs. 2).
+die veranschlagte Transportmenge (Art. 15 Abs. 2).
 
 2 Die Frist für den Baubeginn wird in der Regel auf drei Jahre seit der Verfügung
 
 festgelegt. Die Beitragszusicherung verfällt, wenn der Gesuchsteller nicht innerhalb
-der Frist mit dem Bau beginnt. Das Bundesamt kann die Frist in begründeten Fällen
-um höchstens zwei Jahre verlängern.
+der Frist mit dem Bau beginnt. Das BAV kann die Frist in begründeten Fällen um
+höchstens zwei Jahre verlängern.
 3 Übersteigt der zuzusichernde Beitrag im Einzelfall 3 Millionen Franken, so handelt
-das Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-4 Das Bundesamt führt eine Übersicht über die zugesicherten Beiträge und Zahlun-
 
-gen.
+das BAV im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+4 Das BAV führt eine Übersicht über die zugesicherten Beiträge und Zahlungen.
+
 Art. 20
 
 Auszahlung
 
-1 Das
+1 Das BAV veranlasst die Auszahlung der Finanzhilfe nach Prüfung der Schluss-
 
-Bundesamt veranlasst die Auszahlung der Finanzhilfe nach Prüfung der
-Schlussabrechnung.
-
+abrechnung.
 2 Auf Gesuch hin können Abschlagszahlungen von höchstens 80 Prozent der Finanz-
 
 hilfe nach Baufortschritt und bezahlten Rechnungen gewährt werden.
@@ -403,117 +405,128 @@ Fälligkeit
 
 1 Die Finanzhilfe wird sechs Monate nach der Einreichung der Schlussabrechnung
 
-beim Bundesamt zur Auszahlung fällig.
-2 Erlässt das Bundesamt über die Auszahlung eine Verfügung, so wird die Finanz-
+beim BAV zur Auszahlung fällig.
+23
+24
+25
 
-hilfe mit dem Eintritt der Rechtskraft dieser Verfügung fällig.
-Art. 22
+6
 
-Einhaltung der Bedingungen
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
 
-1 Das Bundesamt überwacht die Einhaltung der für die Finanzhilfe geltenden Bedin-
+Anschlussgleise – V
 
-gungen.
-2 Die Bahn
+742.141.51
 
-meldet dem Bundesamt jährlich die Transportmenge und die Anzahl
-Wagenladungen der Anschlussgleise, die mit Bundeshilfe finanziert worden sind.
-Ausserdem meldet sie die endgültig nicht mehr benützten Anschlussgleise.
-Art. 23
+2 Erlässt das BAV über die Auszahlung eine Verfügung, so wird die Finanzhilfe mit
+
+dem Eintritt der Rechtskraft dieser Verfügung fällig.
+Art. 2226
+
+Überwachung und Meldungen
+
+1 Das BAV überwacht die Einhaltung der für die Finanzhilfe geltenden Vorausset-
+
+zungen.
+2 Das
+
+Eisenbahnverkehrsunternehmen meldet dem BAV jährlich die auf den
+Anschlussgleisen beförderte Transportmenge und Anzahl Wagenladungen.
+
+3 Es meldet dem BAV die endgültig nicht mehr benützten Anschlussgleise.
+
+Art. 2327
 
 Rückforderung
 
-1 Die Finanzhilfe wird zurückgefordert, wenn innerhalb von fünf Jahren:
+1 Die Finanzhilfe wird vollständig zurückgefordert, wenn innerhalb von fünf Jahren:
 
 a.
 
 ein Anschlussgleis nach Erteilung der Betriebsbewilligung nicht benützt
 wird;
 
-b.16 die Mindesttransportmenge nach Artikel 14 Absatz 2 nicht erreicht wird.
-16
+b.
 
-6
+die Mindesttransportmenge nach Artikel 14 Absatz 2 nicht erreicht wird.
 
-Fassung gemäss Ziff. I 4 der V vom 22. Dez. 1993 über die Sparmassnahmen 1993 (AS
-1994 10).
-
-Anschlussgleiseverordnung
-
-742.141.51
-
-2 Sie wird anteilsmässig zurückgefordert, wenn:
+2 Die Finanzhilfe wird anteilsmässig zurückgefordert, wenn:
 
 a.
 
-innerhalb von fünf Jahren nach der Inbetriebnahme die Zahl der Anschliesser
-oder die Transportmenge, die in der Zusicherungsverfügung festgelegt worden sind, nicht erreicht werden;
+innerhalb von fünf Jahren nach der Inbetriebnahme die in der Zusicherungsverfügung festgelegte Transportmenge nicht erreicht wird; dabei bemisst
+sich der zurückgeforderte Betrag nach der prozentualen Unterschreitung der
+festgelegten Transportmenge;
 
 b.
 
-das Anschlussgleis endgültig nicht mehr benützt wird.
+das Anschlussgleis endgültig nicht mehr benützt wird; dabei sinkt der
+zurückgeforderte Betrag für jedes vollendete Betriebsjahr um 5 Prozent.
 
-3 Bei anteilsmässiger Rückforderung nimmt der rückzahlbare Betrag mit zunehmen-
-
-der Betriebsdauer innerhalb von 20 Jahren linear auf Null ab.
-4 Auf Rückforderungen nach Absatz 1 und Absatz 2 Buchstabe a wird ein Zins von
+3 Auf Rückforderungen nach den Absätzen 1 und 2 Buchstabe a wird ein Zins von
 
 jährlich 5 Prozent seit der Auszahlung erhoben.
-5 Das Bundesamt kann die Fristen der Absätze 1 und 2 auf Gesuch des Anschliessers
+4 Das BAV kann die Fristen der Absätze 1 und 2 auf Gesuch des Anschliessers in
 
-in begründeten Fällen verlängern. Es hört vorher die Bahn an.
+begründeten Fällen verlängern. Es hört vorher die betroffenen Eisenbahnverkehrsunternehmen und die Infrastrukturbetreiberin an.
+5 Im Einvernehmen mit der Eidgenössischen Finanzverwaltung kann in Härtefällen
+
+auf eine Rückforderung ganz oder teilweise verzichtet werden.
+
+26
+27
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6013).
+
+7
+
+742.141.51
+
+Eisenbahn
 
 5. Abschnitt: Enteignung
 Art. 24
 1 Ist eine Enteignung notwendig, so nimmt die zuständige Behörde gleichzeitig mit
 
 der öffentlichen Planauflage (Art. 7) die Zustellung der persönlichen Anzeigen nach
-Artikel 31 des Enteignungsgesetzes17 vor.
-2 Einsprachen gegen die Enteignung und Begehren, die eine Planänderung bezwec-
+Artikel 31 des Enteignungsgesetzes28 vor.
+2 Einsprachen gegen die Enteignung und Begehren, die eine Planänderung bezwe-
 
-ken, sind im kantonalen Verfahren zur Erstellung oder Änderung des Nutzungsplans
-geltend zu machen.
-3 Das
+cken, sind im kantonalen Verfahren zur Erstellung oder Änderung des Nutzungsplans geltend zu machen.
+3 Das Enteignungsverfahren dient lediglich zur Anmeldung und Behandlung der
 
-Enteignungsverfahren dient lediglich zur Anmeldung und Behandlung der
 Forderungen nach den Artikeln 36 und 37 des Enteignungsgesetzes.
+4 Der
 
-4 Der Präsident der Schätzungskommission eröffnet das Enteignungsverfahren, wenn
-der Enteigner unter Vorlage des genehmigten Nutzungsplanes darum ersucht.
+Präsident der Schätzungskommission eröffnet das Enteignungsverfahren,
+wenn der Enteigner unter Vorlage des genehmigten Nutzungsplanes darum ersucht.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 25
 
 Aufhebung und Änderung des bisherigen Rechts
 
-1 Die Verordnung vom 23. April 198618 über Beiträge an private Anschlussgleise
+1 Die Verordnung vom 23. April 198629 über Beiträge an private Anschlussgleise
 
 wird aufgehoben.
-2 Die Verordnung vom 19. Oktober 198819 über die Umweltverträglichkeitsprüfung
+2 Die Verordnung vom 19. Oktober 198830 über die Umweltverträglichkeitsprüfung
 
 wird wie folgt geändert:
 Anhang Nr. 12.3
-...
-
-17
-18
-19
-
-SR 711
-[AS 1986 750]
-SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-7
-
-742.141.51
-
-Eisenbahnen
-
-3 Die Verordnung vom 1. Juli 198720 über die Gebühren im Aufgabenbereich des
+…
+3 Die Verordnung vom 1. Juli 198731 über die Gebühren im Aufgabenbereich des
 
 Bundesamtes für Verkehr wird wie folgt geändert:
 Art. 45
-...
+…
 Art. 26
 
 Übergangsbestimmungen
@@ -522,17 +535,37 @@ Art. 26
 
 ordnung bereits ein Gesuch um Erteilung einer Baubewilligung eingereicht worden
 ist, richtet sich nach dem bisherigen Recht.
-2 Über Gesuche um Finanzhilfen, die vor dem Inkrafttreten dieser Verordnung eingereicht worden sind, wird nach dem bisherigen Recht entschieden.
 
+28
+29
+30
+31
+
+8
+
+SR 711
+[AS 1986 750]
+SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1987 1052, 1993 2599, 1996 146 Ziff. I 3 470 Art. 55 Abs. 3; SR 740.716 Art. 7.
+SR 742.102 Anhang Ziff. 1]
+
+Anschlussgleise – V
+
+742.141.51
+
+2 Über Gesuche um Finanzhilfen, die vor dem Inkrafttreten dieser Verordnung ein-
+
+gereicht worden sind, wird nach dem bisherigen Recht entschieden.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. März 1992 in Kraft.
 
-20
+9
 
-8
+742.141.51
 
-[AS 1987 1052, 1993 2599, 1996 146 Ziff. I 3 470 Art. 55 Abs. 3; SR 740.716 Art. 7. SR
-742.102 Anhang Ziff. 1]
+10
+
+Eisenbahn
