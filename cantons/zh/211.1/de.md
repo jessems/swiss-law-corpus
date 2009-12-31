@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2008-05-26"
-source: "https://zh.odat.ch/cc/211.1-061.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/211.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -185,7 +185,7 @@ Als Gerichtsschreiber amtet ein Kanzleibeamter des Bezirksgerichts.
 <sup>1</sup> Der Einzelrichter entscheidet im beschleunigten Verfahren ohne Rücksicht auf den Streitwert die nachstehenden Betreibungs- und Konkursstreitigkeiten:
 
 - 1.
-- 2. Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG[^20]) und Klagen Dritter, welche auf Grund von Art. 273 OR[^16] die Herausgabe von Retentionsgegenständen verlangen;
+- 2. Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG[^20]) und Klagen Dritter, welche aufgrund von Art. 273 OR[^16] die Herausgabe von Retentionsgegenständen verlangen;
 - 3. Widerspruchsklagen (Art. 107, 108 SchKG[^20]) sowie Klagen über die Lasten auf einer zu versteigernden Liegenschaft (Art. 140 Abs. 2 SchKG[^20]);
 - 4. [^1] Klagen über den Anschluss von Ehegatten, eingetragenen Partnerinnen und Partnern, Kindern, Mündeln, Verbeiständeten und Pfründern an eine Pfändung (Art. 111 SchKG[^20]) sowie Einsprachen des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners und von Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
 - 5. Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplans (Art. 148, 157 SchKG[^20]);
@@ -232,7 +232,7 @@ Der Einzelrichter entscheidet im einfachen und raschen Verfahren
 
 <sup>4</sup> Der Haftrichter des Bezirksgerichts Zürich entscheidet, wo das Bundesrecht[^28] die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht.
 
-<sup>5</sup> Der Haftrichter des Bezirksgerichts Zürich ist zuständig für die Überprüfung des Rayonverbots, der Meldeauflage und des Polizeigewahrsams gemäss Art. 24 b, 24 d und 24 e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^29].[^30]
+<sup>5</sup> Er ist zuständig für die Überprüfung von Massnahmen nach § 2 des Gesetzes vom 18. Mai 2009 über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^29].[^30]
 
 ###### § 25[^24] g. Friedensbürgschaft
 
@@ -275,7 +275,9 @@ Das Bezirksgericht wählt nach seiner Gesamterneuerung für den Rest des Kalende
 Das Bezirksgericht entscheidet, sofern nicht ein anderes Gericht zuständig ist, als Zivilgericht
 
 - 1. alle Streitigkeiten, deren Streitwert Fr. 20 000 übersteigt oder nach der Natur der Sache nicht geschätzt werden kann;
-- 2. über Nichtigkeitsbeschwerden gegen Entscheide der Friedensrichter. § 31 a.57
+- 2. über Nichtigkeitsbeschwerden gegen Entscheide der Friedensrichter.
+
+###### § 31a[^32]
 
 ###### § 32 b. Als Strafgericht
 
@@ -315,7 +317,7 @@ Die Bezirksgerichte können sich Geschäftsordnungen geben, die der Genehmigung 
 
 Dem Obergericht gehören vollamtliche und teilamtliche Mitglieder sowie Ersatzmitglieder an. Der Kantonsrat legt nach Anhörung des Obergerichts die Stellenprozente und die Zahl der Ersatzmitglieder fest.
 
-###### § 38a[^32] Wahl
+###### § 38a[^33] Wahl
 
 Der Kantonsrat wählt die Mitglieder und die Hälfte der Ersatzmitglieder. Mit der Wahl der teilamtlichen Mitglieder setzt er deren Beschäftigungsgrad fest. Die weiteren Ersatzmitglieder werden vom Obergericht bestimmt.
 
@@ -333,7 +335,7 @@ Das Obergericht stellt den Generalsekretär, dessen Stellvertreter, die Gerichts
 
 <sup>2</sup> Die Gesamtbehörde ist beschlussfähig, wenn die absolute Mehrheit der Richter mitwirkt.
 
-<sup>3</sup> Zur Behandlung der einzelnen Rechtssachen werden die Kammern mit drei Richtern besetzt. Das Obergericht kann durch Verordnung die Besetzung mit fünf Richtern vorschreiben. § 30 Abs. 2 wird angewendet.[^33]
+<sup>3</sup> Zur Behandlung der einzelnen Rechtssachen werden die Kammern mit drei Richtern besetzt. Das Obergericht kann durch Verordnung die Besetzung mit fünf Richtern vorschreiben. § 30 Abs. 2 wird angewendet.[^34]
 
 ###### § 42 Zuständigkeit – a. In der Justizverwaltung
 
@@ -345,7 +347,7 @@ Das Obergericht stellt den Generalsekretär, dessen Stellvertreter, die Gerichts
 
 <sup>1</sup> Das Obergericht entscheidet als Zivilgericht über die nach dem Gesetz zulässigen Berufungen, Rekurse und Nichtigkeitsbeschwerden gegen Entscheide der Arbeitsgerichte, der Mietgerichte, der Bezirksgerichte und der Schiedsgerichte sowie gegen Entscheide der Einzelrichter am Bezirksgericht, am Mietgericht und am Arbeitsgericht. Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes[^12], sofern die Streitigkeit ein privatrechtliches Arbeitsverhältnis betrifft.[^13]
 
-<sup>2</sup> Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss Bundesgesetz über das Urheberrecht und verwandte Schutzrechte[^34] sowie gemäss Bundesgesetz über den Schutz von Topographien von Halbleitererzeugnissen[^35]. Über Begehren im Sinne von § 222 Ziffern 2 und 3 ZPO[^36] entscheidet der Präsident oder ein von ihm bezeichnetes Mitglied als Einzelrichter im summarischen Verfahren.
+<sup>2</sup> Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss Bundesgesetz über das Urheberrecht und verwandte Schutzrechte[^35] sowie gemäss Bundesgesetz über den Schutz von Topographien von Halbleitererzeugnissen[^36]. Über Begehren im Sinne von § 222 Ziff. 2 und 3 ZPO[^37] entscheidet der Präsident oder ein von ihm bezeichnetes Mitglied als Einzelrichter im summarischen Verfahren.
 
 <sup>3</sup> Erreicht in Streitigkeiten um vermögensrechtliche Ansprüche der Streitwert Fr. 30 000, können die Parteien, bevor die Klage beim Bezirksgericht oder beim Einzelrichter im beschleunigten Verfahren rechtshängig wird, schriftlich vereinbaren, dass an deren Stelle das Obergericht als erste Instanz zu entscheiden hat.[^14]
 
@@ -353,7 +355,7 @@ Das Obergericht stellt den Generalsekretär, dessen Stellvertreter, die Gerichts
 
 <sup>1</sup> Das Obergericht behandelt die Strafsachen, welche die Strafprozessordnung[^27] ihm zuweist.
 
-<sup>2</sup> Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über die Internationale Rechtshilfe[^37].
+<sup>2</sup> Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über die Internationale Rechtshilfe[^38].
 
 ###### § 44a[^22] d. Als Rechtsmittelinstanz gegen Entscheide von Verwaltungsbehörden
 
@@ -386,7 +388,7 @@ Die Anklagekammer entscheidet in Sachen des Geschworenengerichts über die Zulas
 
 ###### § 49 Verordnung über die Organisation
 
-<sup>1</sup> Das Obergericht erlässt über seine Organisation eine Verordnung[^38], welche der Genehmigung des Kantonsrates bedarf.
+<sup>1</sup> Das Obergericht erlässt über seine Organisation eine Verordnung[^39], welche der Genehmigung des Kantonsrates bedarf.
 
 <sup>2</sup> In dieser Verordnung können Geschäfte der Justizverwaltung ständigen Kommissionen, einzelnen Mitgliedern oder Angestellten[^11] zur Erledigung übertragen werden.
 
@@ -400,7 +402,7 @@ Das Geschworenengericht besteht aus dem Gerichtshof und den Geschworenen.
 
 <sup>1</sup> Der Gerichtshof setzt sich zusammen aus dem Präsidenten und zwei Richtern.
 
-<sup>2</sup> Sie werden für jede Sitzung des Geschworenengerichts durch das Obergericht ernannt, welches zugleich für den Fall der Verhinderung für den Präsidenten einen Stellvertreter und für die Richter Ersatzrichter bezeichnet. § 30 Abs. 2 wird angewendet.[^33]
+<sup>2</sup> Sie werden für jede Sitzung des Geschworenengerichts durch das Obergericht ernannt, welches zugleich für den Fall der Verhinderung für den Präsidenten einen Stellvertreter und für die Richter Ersatzrichter bezeichnet. § 30 Abs. 2 wird angewendet.[^34]
 
 <sup>3</sup> Wählbar sind alle Mitglieder des Obergerichts und der Bezirksgerichte.
 
@@ -418,7 +420,7 @@ Die Geschworenenbank wird mit neun Geschworenen besetzt.
 
 Die Kanzleigeschäfte werden von der Obergerichtskanzlei besorgt. Im Falle der Verhinderung eines Kanzleibeamten des Obergerichts kann als Gerichtsschreiber des Geschworenengerichts ein Gerichtsschreiber oder Substitut eines Bezirksgerichts bezeichnet werden.
 
-###### § 55[^39] Sitzungen
+###### § 55[^40] Sitzungen
 
 Das Obergericht bestimmt Zeit und Ort der Sitzungen.
 
@@ -431,10 +433,10 @@ Das Geschworenengericht beurteilt folgende Verbrechen und Vergehen des Schweizer
 | 2. Mord | Art. 112 |
 | 3. Totschlag | Art. 113 |
 | 4. schwere Körperverletzung | Art. 122 |
-| 5. Raub gemäss | Art. 140 Ziffern 3 und 4 |
-| 6. Erpressung gemäss | Art. 156 Ziffern 2 und 4 |
+| 5. Raub gemäss | Art. 140 Ziff. 3 und 4 |
+| 6. Erpressung gemäss | Art. 156 Ziff. 2 und 4 |
 | 7. Freiheitsberaubung und Entführung gemäss | Art. 184 |
-| 8. Geiselnahme gemäss | Art. 185 Ziffern 2 und 3 |
+| 8. Geiselnahme gemäss | Art. 185 Ziff. 2 und 3 |
 | 9. Brandstiftung gemäss | Art. 221 Abs. 2 |
 | 10. Gefährdung durch Sprengstoffe oder giftige Gase gemäss | Art. 224 Abs. 1 |
 
@@ -444,7 +446,7 @@ Das Geschworenengericht beurteilt folgende Verbrechen und Vergehen des Schweizer
 
 Das Handelsgericht besteht aus mindestens zwei Mitgliedern des Obergerichts und aus den Handelsrichtern. Die Zahl der erstern bestimmt das Obergericht, diejenige der Handelsrichter der Kantonsrat.
 
-###### § 58 Obergerichtliche Mitglieder
+###### § 58 Obergericht-liche Mitglieder
 
 Das Obergericht wählt mit der Bestellung seiner Kammern die von ihm abzuordnenden Mitglieder des Handelsgerichts und aus ihrer Mitte den Präsidenten und den Vizepräsidenten.
 
@@ -464,11 +466,11 @@ Das Obergericht wählt mit der Bestellung seiner Kammern die von ihm abzuordnend
 
 <sup>1</sup> Das Handelsgericht entscheidet ohne Rücksicht auf den Streitwert und die Eintragung der Parteien im Handelsregister
 
-- 1. alle in den Bundesgesetzen betreffend die Erfindungspatente[^40], die gewerblichen Muster und Modelle[^41], den Schutz von Marken und Herkunftsangaben[^42], den Sortenschutz[^43] sowie die Kartelle und ähnliche Organisationen[^44] vorgesehenen oder den Gebrauch einer Geschäftsfirma betreffenden Zivilklagen;
-- 2. alle im Bundesgesetz über die Anlagefonds[^45] vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
-- 3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz[^46].
+- 1. alle in den Bundesgesetzen betreffend die Erfindungspatente[^41], die gewerblichen Muster und Modelle[^42], den Schutz von Marken und Herkunftsangaben[^43], den Sortenschutz[^44] sowie die Kartelle und ähnliche Organisationen[^45] vorgesehenen oder den Gebrauch einer Geschäftsfirma betreffenden Zivilklagen;
+- 2. alle im Bundesgesetz über die Anlagefonds[^46] vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
+- 3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz[^47].
 
-<sup>2</sup> Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung[^36] entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
+<sup>2</sup> Über Begehren im Sinne von § 222 Ziff. 2 und 3 der Zivilprozessordnung[^37] entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
 
 ###### § 62 b. Handelsgeschäfte
 
@@ -500,9 +502,9 @@ Wenn mehrere Personen gemeinsam klagen wollen oder gemeinsam eingeklagt werden s
 
 <sup>1</sup> Das Kassationsgericht besteht aus mindestens sieben Mitgliedern. Der Kantonsrat kann diese Zahl erhöhen. Er bestimmt die Zahl der Ersatzrichter.
 
-<sup>2</sup> Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die Mitglieder und die Ersatzrichter des Kassationsgerichts.[^37]
+<sup>2</sup> Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die Mitglieder und die Ersatzrichter des Kassationsgerichts.[^38]
 
-###### § 67[^33] Besetzung
+###### § 67[^34] Besetzung
 
 An den Entscheiden des Kassationsgerichts wirken fünf Richter mit. § 30 Abs. 2 wird angewendet.
 
@@ -510,7 +512,7 @@ An den Entscheiden des Kassationsgerichts wirken fünf Richter mit. § 30 Abs. 2
 
 Das Kassationsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal an.
 
-###### § 69[^47] Zuständigkeit – a. Justizverwaltung
+###### § 69[^48] Zuständigkeit – a. Justizverwaltung
 
 Das Kassationsgericht besorgt seine Justizverwaltung selbst. Es erlässt die erforderlichen Verordnungen und Weisungen. Soweit es keine Verordnungen oder Weisungen erlassen hat, gelten diejenigen des Obergerichts.
 
@@ -544,7 +546,7 @@ Strafverfolgungsbehörden sind
 - 2. die Staatsanwaltschaften;
 - 3. die Oberstaatsanwaltschaft.
 
-###### § 72a[^48] Polizeiorgane
+###### § 72a[^49] Polizeiorgane
 
 <sup>1</sup> Die Polizei forscht nach Straftaten und möglichen Verdächtigen. Sie sammelt die Hinweise, welche geeignet sind, den Entscheid über die Eröffnung einer Strafuntersuchung zu ermöglichen.
 
@@ -552,9 +554,9 @@ Strafverfolgungsbehörden sind
 
 <sup>3</sup> Nach der Eröffnung der Strafuntersuchung erfüllt die Polizei gerichtspolizeiliche Aufgaben nach den Weisungen der Untersuchungsbehörden.
 
-<sup>4</sup> ...[^49]
+<sup>4</sup> ...[^50]
 
-<sup>5</sup> ...[^49]
+<sup>5</sup> ...[^50]
 
 ###### § 73[^5] Untersuchungsbehörden – a. Für Verbrechen und Vergehen
 
@@ -571,7 +573,7 @@ Die Untersuchung von Verbrechen und Vergehen wird geführt
 
 <sup>3</sup> Ergibt sich in einer Strafuntersuchung, die wegen eines Verbrechens oder Vergehens eingeleitet wurde, dass nur eine Übertretung vorliegt, so kann die Staatsanwaltschaft die Akten an die für die Untersuchung und Beurteilung der Übertretung zuständige Behörde überweisen.
 
-###### § 75[^50]
+###### § 75[^51]
 
 ###### § 76[^5] Zivil- und Verwaltungssachen
 
@@ -581,7 +583,7 @@ Der Staat kann die Staatsanwälte und Oberstaatsanwälte mit seiner Vertretung i
 
 Die Stellen eines Staatsanwalts und eines Oberstaatsanwalts sind unvereinbar mit jeder anderen besoldeten Stelle und mit der berufsmässigen Vertretung Dritter vor Gericht.
 
-###### § 78[^51]
+###### § 78[^52]
 
 ###### § 79[^24] Soziale Betreuung
 
@@ -604,9 +606,9 @@ Die für das Justizwesen zuständige Direktion stellt die soziale Betreuung im S
 
 <sup>1</sup> Die Stimmberechtigten des Bezirks wählen die Staatsanwälte auf Amtsdauer. Sie haben Amtsbefugnis im ganzen Kanton.
 
-<sup>2</sup> Als Staatsanwalt wählbar ist, wer über ein juristisches Studium, das mit einem Lizenziat einer schweizerischen Hochschule oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat, und über mehrjährige erfolgreiche Berufstätigkeit in Rechtspflege oder Advokatur verfügt.[^52]
+<sup>2</sup> Als Staatsanwalt wählbar ist, wer über ein juristisches Studium, das mit einem Lizenziat einer schweizerischen Hochschule oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat, und über mehrjährige erfolgreiche Berufstätigkeit in Rechtspflege oder Advokatur verfügt.[^53]
 
-<sup>3</sup> Der Kantonsrat setzt die Zahl der Staatsanwälte im Kanton fest. Bei der Festlegung der Anzahl der in den Bezirken zu wählenden Staatsanwälte berücksichtigt er insbesondere die Verteilung der erfassten Straftaten auf die Bezirke, den Einwohnerbestand und die Bevölkerungsentwicklung in den Bezirken. Der Regierungsrat bestimmt den Einsatzort der gewählten Staatsanwälte.[^53]
+<sup>3</sup> Der Kantonsrat setzt die Zahl der Staatsanwälte im Kanton fest. Bei der Festlegung der Anzahl der in den Bezirken zu wählenden Staatsanwälte berücksichtigt er insbesondere die Verteilung der erfassten Straftaten auf die Bezirke, den Einwohnerbestand und die Bevölkerungsentwicklung in den Bezirken. Der Regierungsrat bestimmt den Einsatzort der gewählten Staatsanwälte.[^54]
 
 ###### § 82[^5] Ausserordentliche Staatsanwälte
 
@@ -622,7 +624,7 @@ Der Regierungsrat ernennt aus dem Kreis der Staatsanwälte die Leitenden Staatsa
 
 <sup>2</sup> Dem Leitenden Staatsanwalt obliegt die Geschäftsleitung der Staatsanwaltschaft. Er besorgt die Geschäftsverteilung und vertritt die Staatsanwaltschaft nach aussen.
 
-###### § 85[^50]
+###### § 85[^51]
 
 ###### § 86[^5] Aufsicht
 
@@ -652,7 +654,7 @@ Der Regierungsrat ernennt aus dem Kreis der Staatsanwälte die Leitenden Staatsa
 
 <sup>2</sup> Dem Leitenden Oberstaatsanwalt obliegt die Geschäftsleitung. Er vertritt die Oberstaatsanwaltschaft als oberste Strafverfolgungsbehörde nach aussen.
 
-###### § 90[^50]
+###### § 90[^51]
 
 ###### § 91[^5] Aufsicht
 
@@ -699,7 +701,7 @@ Der Regierungsrat ernennt aus dem Kreis der Staatsanwälte die Leitenden Staatsa
 - 3. wenn er in der Sache an einem Entscheid unterer Instanzen mitgewirkt oder als Schiedsrichter teilgenommen hat, sowie wenn er als Bevollmächtigter gehandelt oder zu gerichtlichen Handlungen Auftrag gegeben hat;
 - 4. wenn er von einer Partei oder einem Dritten im Zusammenhang mit dem Verfahren ein Geschenk oder einen andern ihm nicht gebührenden Vorteil annahm oder sich versprechen liess.
 
-<sup>2</sup> Wer an einem Entscheid der Anklagekammer beteiligt war, ist von der Mitwirkung beim Geschworenengericht oder beim Obergericht ausgeschlossen. Wer in einem Untersuchungsverfahren als Haftrichter geamtet hat, ist als Sachrichter ausgeschlossen.[^39]
+<sup>2</sup> Wer an einem Entscheid der Anklagekammer beteiligt war, ist von der Mitwirkung beim Geschworenengericht oder beim Obergericht ausgeschlossen. Wer in einem Untersuchungsverfahren als Haftrichter geamtet hat, ist als Sachrichter ausgeschlossen.[^40]
 
 ###### § 96 Ablehnung
 
@@ -724,7 +726,7 @@ Wer durch Verzögerung des Begehrens zusätzliche Umtriebe verursacht, wird daf�
 
 ###### § 100 Verfahren
 
-<sup>1</sup> Das Begehren ist zu begründen und gleichzeitig durch Urkunden oder schriftliche Auskünfte von Amtsstellen zu belegen. Fehlen solche Beweismittel, wird auf Grund einer gewissenhaften Erklärung des Abgelehnten entschieden. Aus zureichenden Gründen können weitere Beweise erhoben werden.
+<sup>1</sup> Das Begehren ist zu begründen und gleichzeitig durch Urkunden oder schriftliche Auskünfte von Amtsstellen zu belegen. Fehlen solche Beweismittel, wird aufgrund einer gewissenhaften Erklärung des Abgelehnten entschieden. Aus zureichenden Gründen können weitere Beweise erhoben werden.
 
 <sup>2</sup> Verlangt der Justizbeamte selbst den Ausstand, darf er ihm auf die gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht verweigert werden. Der Ausstand kann ihm auch aus andern zureichenden Gründen bewilligt werden.
 
@@ -754,9 +756,9 @@ Braucht ein Einzelrichter wegen des Ausstands einen ausserordentlichen Stellvert
 
 <sup>1</sup> Die Gerichte sind in der Rechtsprechung unabhängig und nur an das Recht gebunden. Sie haben von den Oberbehörden über das, was rechtens sei, keine Weisungen entgegenzunehmen.
 
-<sup>2</sup> ...[^54]
+<sup>2</sup> ...[^55]
 
-###### § 104a[^55] Wirkung bei Rückweisung
+###### § 104a[^56] Wirkung bei Rückweisung
 
 <sup>1</sup> Bei Rückweisungen ist die untere Instanz und, bei erneuter Befassung mit dem Fall, die rückweisende Instanz an die Rechtsauffassung gebunden, welche dem Rückweisungsentscheid zu Grunde liegt.
 
@@ -770,19 +772,19 @@ Braucht ein Einzelrichter wegen des Ausstands einen ausserordentlichen Stellvert
 
 <sup>1</sup> Die Verwaltung der Rechtspflege steht unter der Oberaufsicht des Kantonsrates. Obergericht und Kassationsgericht erstatten ihm jährlich Bericht.
 
-<sup>2</sup> Der Rechenschaftsbericht des Obergerichts erstreckt sich auf die Tätigkeit der angegliederten Gerichte und Kommissionen, auf alle unter seiner mittelbaren und unmittelbaren Aufsicht stehenden Behörden und Ämter sowie auf den Gang der Rechtspflege im allgemeinen.
+<sup>2</sup> Der Rechenschaftsbericht des Obergerichts erstreckt sich auf die Tätigkeit der angegliederten Gerichte und Kommissionen, auf alle unter seiner mittelbaren und unmittelbaren Aufsicht stehenden Behörden und Ämter sowie auf den Gang der Rechtspflege im Allgemeinen.
 
 ###### § 106 Aufsicht – a. Des Obergerichts
 
 <sup>1</sup> Dem Obergericht steht die Aufsicht über seine Kammern und die ihm angegliederten oder unterstellten Gerichte und Kommissionen zu.
 
-<sup>2</sup> Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der Bezirksgerichte unterstellten Ämter. Für die Aufsicht über die Notariate, Grundbuch- und Konkursämter und über die Gemeindeammann- und Betreibungsämter schafft es besondere Inspektorate.[^56]
+<sup>2</sup> Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der Bezirksgerichte unterstellten Ämter. Für die Aufsicht über die Notariate, Grundbuch- und Konkursämter und über die Gemeindeammann- und Betreibungsämter schafft es besondere Inspektorate.[^57]
 
 ###### § 107 b. Der Bezirksgerichte
 
 <sup>1</sup> Die Bezirksgerichte beaufsichtigen in erster Instanz die Friedensrichterämter, Notariate, Grundbuch- und Konkursämter, Gemeindeammann- und Betreibungsämter.
 
-<sup>2</sup> Die Bezirksgerichte erstatten dem Obergericht jährlich Bericht über ihre Tätigkeit und diejenige der Einzelrichter, der Arbeitsgerichte, der Mietgerichte sowie der Friedensrichter-, Gemeindeammann- und Betreibungsämter.[^56]
+<sup>2</sup> Die Bezirksgerichte erstatten dem Obergericht jährlich Bericht über ihre Tätigkeit und diejenige der Einzelrichter, der Arbeitsgerichte, der Mietgerichte sowie der Friedensrichter-, Gemeindeammann- und Betreibungsämter.[^57]
 
 ## C. Beschwerde
 
@@ -798,7 +800,7 @@ Braucht ein Einzelrichter wegen des Ausstands einen ausserordentlichen Stellvert
 
 <sup>2</sup> Die Beschwerde ist schriftlich einzureichen und hat einen Antrag und eine Begründung zu enthalten. Wenn sie sich nicht sofort als unbegründet erweist, wird sie dem betroffenen Gericht oder Angestellten[^11] zur Vernehmlassung und weitern beteiligten Personen zur schriftlichen Beantwortung zugestellt.
 
-<sup>3</sup> Der Sachverhalt wird von Amtes wegen untersucht. Im Übrigen finden die Vorschriften der Zivilprozessordnung[^36], insbesondere über das Beweisverfahren, sinngemäss Anwendung.
+<sup>3</sup> Der Sachverhalt wird von Amtes wegen untersucht. Im Übrigen finden die Vorschriften der Zivilprozessordnung[^37], insbesondere über das Beweisverfahren, sinngemäss Anwendung.
 
 ###### § 110 Weiterzug
 
@@ -942,7 +944,7 @@ Kein Mitglied darf ohne zureichende Gründe einer Gerichtssitzung fernbleiben. D
 
 <sup>3</sup> Auf den Beizug eines Kanzleibeamten zu Verhandlungen kann verzichtet werden, wenn seine Mitwirkung für die Protokollführung nicht erforderlich ist.
 
-###### § 135[^33] Öffentliche Verhandlungen
+###### § 135[^34] Öffentliche Verhandlungen
 
 <sup>1</sup> Die Verhandlungen und die mündliche Eröffnung der Entscheide sind bei allen Gerichten öffentlich, am Obergericht und am Kassationsgericht auch die Urteilsberatungen. Bild- und Tonaufnahmen sind unzulässig.
 
@@ -994,7 +996,7 @@ Die Gerichte können bei Einstimmigkeit Beschlüsse auf dem Zirkularweg fassen.
 
 <sup>1</sup> Für jedes Verfahren wird ein Protokoll geführt und mit den Akten aufbewahrt.
 
-<sup>2</sup> Für die Anhörung von Kindern zur Regelung der elterlichen Sorge und des persönlichen Verkehrs kann auf ein Handprotokoll und eine nachträgliche Ausfertigung verzichtet werden. Stattdessen können die Ergebnisse der Anhörung unmittelbar nach der Anhörung schriftlich festgehalten werden.[^57]
+<sup>2</sup> Für die Anhörung von Kindern zur Regelung der elterlichen Sorge und des persönlichen Verkehrs kann auf ein Handprotokoll und eine nachträgliche Ausfertigung verzichtet werden. Stattdessen können die Ergebnisse der Anhörung unmittelbar nach der Anhörung schriftlich festgehalten werden.[^58]
 
 <sup>3</sup> Im summarischen Verfahren wird ein Handprotokoll geführt. Dieses ist nur auszufertigen, wenn ein Rechtsmittel ergriffen, der Prozess ins ordentliche Verfahren verwiesen oder ein Beweisverfahren durchgeführt wird.
 
@@ -1006,7 +1008,7 @@ Die Gerichte können bei Einstimmigkeit Beschlüsse auf dem Zirkularweg fassen.
 
 <sup>3</sup> Für die Anhörung von Kindern, in Vergleichsverhandlungen und in der Referentenaudienz sowie im summarischen Verfahren kann der Richter das Protokoll selbst führen oder unter seiner Aufsicht durch eine Hilfsperson führen lassen.[^22]
 
-<sup>4</sup> Die schriftliche Zusammenfassung der Ergebnisse der Kinderanhörung gemäss § 141 Abs. 2 erfolgt durch die Person, welche die Anhörung durchgeführt hat.[^57]
+<sup>4</sup> Die schriftliche Zusammenfassung der Ergebnisse der Kinderanhörung gemäss § 141 Abs. 2 erfolgt durch die Person, welche die Anhörung durchgeführt hat.[^58]
 
 ###### § 143 Anlage des Protokolls
 
@@ -1076,7 +1078,7 @@ Die von den Parteien zu Beginn ihres Vortrags in Maschinenschrift eingereichten 
 
 <sup>2</sup> An den Tonaufnahmen darf nichts geändert werden.
 
-<sup>3</sup> Das Obergericht erlässt über die Aufbewahrung der Handprotokolle und der Tonaufnahmen eine Verordnung[^58].
+<sup>3</sup> Das Obergericht erlässt über die Aufbewahrung der Handprotokolle und der Tonaufnahmen eine Verordnung.
 
 ###### § 154 Beweiskraft und Berichtigung
 
@@ -1131,7 +1133,7 @@ Die Endentscheide in Zivilsachen enthalten
 
 Prozessleitende Entscheide in Zivilsachen und in Schuldbetreibungs- und Konkurssachen bedürfen der Begründung nur, wenn sie durch Rekurs anfechtbar sind. § 158 gilt sinngemäss.
 
-###### § 160[^39] Strafentscheide – a. Vollständiger Inhalt
+###### § 160[^40] Strafentscheide – a. Vollständiger Inhalt
 
 Die Endentscheide in Strafsachen enthalten
 
@@ -1149,7 +1151,7 @@ Die Endentscheide in Strafsachen enthalten
 - c. als Dispositiv:
   - 10. bei Urteilen den Entscheid über die Schuldfrage, die auszusprechenden Strafen und die Gewährung oder Verweigerung des bedingten Vollzuges bzw. der bedingten Löschbarkeit des Strafregistereintrags sowie die anzuordnenden Massnahmen;
   - 11. bei anderen Endentscheiden die Anordnung über die Erledigung des Prozesses;
-  - 12. die sich aus Ziffer 9 ergebenden Anordnungen;
+  - 12. die sich aus Ziff. 9 ergebenden Anordnungen;
   - 13. die Personen und Amtsstellen, denen der Entscheid mitgeteilt wird;
   - 14. die Rechtsmittelbelehrung nach
 
@@ -1157,7 +1159,7 @@ Die Endentscheide in Strafsachen enthalten
 
 ###### § 160a[^8] b. Verzicht auf Begründung
 
-<sup>1</sup> Der Einzelrichter und das Bezirksgericht können in Strafsachen ein Urteil erlassen, welches nur die in § 160 Ziffern 1–5, 10 und 12–14 genannten Angaben enthält, soweit der Angeklagte den ihm in der Anklageschrift vorgeworfenen Sachverhalt eingestanden hat und im Sinne der Anklage schuldig gesprochen wird.
+<sup>1</sup> Der Einzelrichter und das Bezirksgericht können in Strafsachen ein Urteil erlassen, welches nur die in § 160 Ziff. 1–5, 10 und 12–14 genannten Angaben enthält, soweit der Angeklagte den ihm in der Anklageschrift vorgeworfenen Sachverhalt eingestanden hat und im Sinne der Anklage schuldig gesprochen wird.
 
 <sup>2</sup> In den übrigen Fällen sowie wenn Anklagebehörde, Geschädigter oder Angeklagter dies innert zehn Tagen seit Eröffnung des Entscheides verlangen oder gegen diesen ein Rechtsmittel eingelegt haben, stellt der Einzelrichter den Beteiligten ein vollständig begründetes Urteil im Sinne von § 160 zu.
 
@@ -1219,7 +1221,7 @@ Eingereichte Augenscheinobjekte und andere Gegenstände werden im Aktenverzeichn
 
 <sup>1</sup> Sind Akten abhanden gekommen, werden sie soweit möglich nach den Handakten des Gerichts und der Parteien wiederhergestellt. Die Parteien sind verpflichtet, zu diesem Zweck alle Unterlagen auszuhändigen, welche die Sache betreffen. Ist die Wiederherstellung auf diesem Weg nicht möglich, werden die betreffenden Handlungen wiederholt.
 
-<sup>2</sup> Die Kosten gehen zu Lasten dessen, der den Verlust verschuldet hat.
+<sup>2</sup> Die Kosten gehen zulasten dessen, der den Verlust verschuldet hat.
 
 ###### § 172 Akteneinsicht Dritter
 
@@ -1306,7 +1308,7 @@ Endentscheide und dem Rekurs unterliegende Zwischenentscheide in Zivilsachen wer
 
 <sup>1</sup> Dem Angeklagten, dem Privatstrafkläger und der Anklagebehörde werden Urteile in Strafsachen unverzüglich nach der mündlichen Eröffnung im Dispositiv schriftlich mitgeteilt. Überdies wird ihnen von allen Urteilen und Erledigungsbeschlüssen eine vollständige Ausfertigung zugestellt.
 
-<sup>2</sup> Der Geschädigte erhält unentgeltlich eine schriftliche Mitteilung des Entscheids hinsichtlich seines Zivilanspruchs im Dispositiv, in vollständiger Ausfertigung nur auf Verlangen.[^33]
+<sup>2</sup> Der Geschädigte erhält unentgeltlich eine schriftliche Mitteilung des Entscheids hinsichtlich seines Zivilanspruchs im Dispositiv, in vollständiger Ausfertigung nur auf Verlangen.[^34]
 
 <sup>3</sup> In Ehrverletzungssachen wird der Anklagebehörde nur nach rechtskräftiger Verurteilung des Angeklagten eine vollständige Ausfertigung zugestellt.
 
@@ -1401,7 +1403,7 @@ Die Parteien haben nach Massgabe der Bestimmungen über die Kostenauflage zu bez
 
 <sup>1</sup> Das Obergericht erlässt für die Gerichte, der Regierungsrat für die Untersuchungs- und Anklagebehörden Verordnungen[^62] über die Gebühren- und Entschädigungsansätze.
 
-<sup>2</sup> In diesen Verordnungen können die Gebühren nach § 201 ganz oder teilweise pauschaliert oder in eine einheitliche Gerichtsgebühr zusammengefasst werden. Die Verordnung des Obergerichts bedarf, soweit sie die Gerichtsgebühren nach § 201 Ziffer 1 betrifft, der Genehmigung des Kantonsrates.
+<sup>2</sup> In diesen Verordnungen können die Gebühren nach § 201 ganz oder teilweise pauschaliert oder in eine einheitliche Gerichtsgebühr zusammengefasst werden. Die Verordnung des Obergerichts bedarf, soweit sie die Gerichtsgebühren nach § 201 Ziff. 1 betrifft, der Genehmigung des Kantonsrates.
 
 ###### § 203 Kostenfreiheit
 
@@ -1415,7 +1417,7 @@ Gebühren und Auslagen dürfen nicht auferlegt werden:
 
 <sup>1</sup> Die Gerichtskasse besorgt das Rechnungswesen für ihr Gericht.[^22]
 
-<sup>2</sup> Das Obergericht kann durch Verordnung das Rechnungswesen ganz oder teilweise für die Bezirksgerichte und das Obergericht zusammenfassen.[^57]
+<sup>2</sup> Das Obergericht kann durch Verordnung das Rechnungswesen ganz oder teilweise für die Bezirksgerichte und das Obergericht zusammenfassen.[^58]
 
 <sup>3</sup> Der Regierungsrat bezeichnet durch Verordnung die zuständigen Stellen für den Bezug der von Untersuchungs- und Anklagebehörden auferlegten Kosten und Ordnungsbussen.
 
@@ -1441,7 +1443,7 @@ Gegen die Kostenansätze der Gerichte kann entsprechend §§ 108 ff. Beschwerde 
 
 Gerichtsgebühren, welche die untere Instanz zu niedrig angesetzt hat, werden von Amtes wegen erhöht, wenn das Verfahren an eine obere Instanz weitergezogen wird.
 
-###### § 208[^48] Lohn der Mitglieder und Entschädigung der Ersatzmitglieder des Kassations- und des Obergerichts
+###### § 208[^49] Lohn der Mitglieder und Entschädigung der Ersatzmitglieder des Kassations- und des Obergerichts
 
 Der Kantonsrat regelt die Entlöhnung der Mitglieder und die Entschädigung der Ersatzmitglieder des Kassationsgerichts und des Obergerichts.
 
@@ -1556,36 +1558,36 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 [^26]: Fassung gemäss Gewaltschutzgesetz vom 19. Juni 2006 (OS 61, 445; ABl 2005, 762). In Kraft seit 1. April 2007.
 [^27]: LS 321.
 [^28]: SR 142.20.
-[^29]: SR 120.
-[^30]: Eingefügt durch G vom 26. Mai 2008 (OS 63, 195; ABl 2008, 681). In Kraft seit 26. Mai 2008.
+[^29]: LS 551.19.
+[^30]: Fassung gemäss G über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 18. Mai 2009 (OS 64, 562; ABl 2008, 1356). In Kraft seit 1. Januar 2010.
 [^31]: Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^32]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^33]: Fassung gemäss EG zum Opferhilfegesetz vom 25. Juni 1995 (OS 53, 225). In Kraft seit 1. Januar 1996 (OS 53, 251).
-[^34]: SR 231.1.
-[^35]: SR 231.2.
-[^36]: LS 271.
-[^37]: SR 351.1.
-[^38]: LS 212.51.
-[^39]: Fassung gemäss G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
-[^40]: SR 232.14.
-[^41]: SR 232.12.
-[^42]: SR 232.11.
-[^43]: SR 232.16.
-[^44]: SR 251.
-[^45]: SR 951.31.
-[^46]: SR 732.44.
-[^47]: Fassung gemäss G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
-[^48]: Eingefügt durch G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 22OS 59, 302).
-[^49]: Aufgehoben durch Polizeiorganisationsgesetz vom 29. November 2004 (OS 60, 463; ABl 2003, 263). In Kraft seit 1. Januar 2006.
-[^50]: Aufgehoben durch G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 22OS 59, 302).
-[^51]: Aufgehoben durch G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
-[^52]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2006 (OS 59, 22OS 60, 252).
-[^53]: Fassung gemäss G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
-[^54]: Aufgehoben durch G vom 21. Mai 2001 (OS 56, 707; ABl 2000, 1302). In Kraft seit 1. November 2001 (OS 56, 728).
-[^55]: Eingefügt durch G vom 21. Mai 2001 (OS 56, 707; ABl 2000, 1302). In Kraft seit 1. November 2001 (OS 56, 728).
-[^56]: Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
-[^57]: Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
-[^58]: LS 211.16.
+[^32]: Aufgehoben durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^33]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^34]: Fassung gemäss EG zum Opferhilfegesetz vom 25. Juni 1995 (OS 53, 225). In Kraft seit 1. Januar 1996 (OS 53, 251).
+[^35]: SR 231.1.
+[^36]: SR 231.2.
+[^37]: LS 271.
+[^38]: SR 351.1.
+[^39]: LS 212.51.
+[^40]: Fassung gemäss G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
+[^41]: SR 232.14.
+[^42]: SR 232.12.
+[^43]: SR 232.11.
+[^44]: SR 232.16.
+[^45]: SR 251.
+[^46]: SR 951.31.
+[^47]: SR 732.44.
+[^48]: Fassung gemäss G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
+[^49]: Eingefügt durch G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 22OS 59, 302).
+[^50]: Aufgehoben durch Polizeiorganisationsgesetz vom 29. November 2004 (OS 60, 463; ABl 2003, 263). In Kraft seit 1. Januar 2006.
+[^51]: Aufgehoben durch G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 22OS 59, 302).
+[^52]: Aufgehoben durch G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
+[^53]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (; ABl 2001, 504). In Kraft seit 1. Januar 2006 (OS 59, 22OS 60, 252).
+[^54]: Fassung gemäss G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
+[^55]: Aufgehoben durch G vom 21. Mai 2001 (OS 56, 707; ABl 2000, 1302). In Kraft seit 1. November 2001 (OS 56, 728).
+[^56]: Eingefügt durch G vom 21. Mai 2001 (OS 56, 707; ABl 2000, 1302). In Kraft seit 1. November 2001 (OS 56, 728).
+[^57]: Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
+[^58]: Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 [^59]: Eingefügt durch G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
 [^60]: Aufgehoben durch G vom 24. September 1995 (OS 53, 267). In Kraft seit 1. Januar 1999 (OS 54, 912).
 [^61]: LS 211.15.
@@ -1595,12 +1597,12 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 [^65]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^66]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^67]: LS 611.
-[^68]: Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit 1. Januar 1985 (OS 49, 140).
-[^69]: Eingefügt durch V über die gerichtliche Beurteilung im Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
-[^70]: Eingefügt durch G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
-[^71]: Eingefügt durch G vom 12. März 1995 (OS 53, 165). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^72]: Eingefügt durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
-[^73]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^74]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^75]: Aufgehoben durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^76]: Aufgehoben durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^68]: SR 120.
+[^69]: Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit 1. Januar 1985 (OS 49, 140).
+[^70]: Eingefügt durch V über die gerichtliche Beurteilung im Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
+[^71]: Eingefügt durch G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
+[^72]: Eingefügt durch G vom 12. März 1995 (OS 53, 165). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^73]: Eingefügt durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
+[^74]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+[^75]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^76]: Aufgehoben durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
