@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordinanza tecnica del 10 dicembre 1990 sui rifiuti (OTR)"
 short: "OTR"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui rifiuti
 814.600
 
 (OTR)
-del 10 dicembre 1990 (Stato 1° gennaio 2009)
+del 10 dicembre 1990 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30b, 30c, 30d, 30h capoverso 1, 39 capoverso 1, 45 e 46
@@ -855,7 +855,10 @@ garantito, l’autorità revoca l’autorizzazione di gestione.
 
 Sezione 2: Sistemazione e gestione
 Art. 3026
-L’ubicazione, la sistemazione e la chiusura definitiva di una discarica sono disciplinate dalle disposizioni dell’allegato 2. Sono fatte salve le prescrizioni sul sotterramento secondo l’ordinanza del 23 giugno 200427 concernente l’eliminazione dei
+
+Ubicazione, sistemazione e chiusura27
+
+L’ubicazione, la sistemazione e la chiusura definitiva di una discarica sono disciplinate dalle disposizioni dell’allegato 2. Sono fatte salve le prescrizioni sul sotterramento secondo l’ordinanza del 23 giugno 200428 concernente l’eliminazione dei
 sottoprodotti di origine animale.
 Art. 31
 
@@ -906,34 +909,28 @@ c.
 
 i rifiuti infettivi;
 
-d.28
-
-i sottoprodotti di origine animale che devono essere eliminati secondo
-l’ordinanza del 23 giugno 200429 concernente l’eliminazione dei sottoprodotti di origine animale;
-
-Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
-dei sottoprodotti di origine animale (RS 916.441.22).
+Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
+Introdotto dal n. II dell'O dell'11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 RS 916.441.22
-Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
-dei sottoprodotti di origine animale (RS 916.441.22).
 
 O tecnica sui rifiuti
 
-e.
-
 814.600
+
+d.29 i sottoprodotti di origine animale che devono essere eliminati secondo
+l’ordinanza del 23 giugno 200430 concernente l’eliminazione dei sottoprodotti di origine animale;
+e.
 
 i rifiuti che devono essere trattati secondo la legislazione sulla radioprotezione;
 
-f.30 i rifiuti urbani, i fanghi di depurazione, i rifiuti edili combustibili e altri rifiuti combustibili.
+f.31 i rifiuti urbani, i fanghi di depurazione, i rifiuti edili combustibili e altri rifiuti combustibili.
 Art. 33
 
 Prova dell’autorizzazione
 
 1 Il detentore di rifiuti deve provare, al momento della consegna, che i suoi rifiuti
 
-sono autorizzati sulla discarica prevista. Per i materiali inerti e le sostanze residue
-nonché per i rifiuti speciali, la prova va convalidata con le analisi secondo l’allegato 1.
+sono autorizzati nella discarica prevista.32
 2 Il detentore che intende consegnare sostanze residue o rifiuti speciali deve annun-
 
 ciarli in anticipo, fornendo nel contempo la prova ai sensi del capoverso 1 e mettendo a disposizione un campione del rifiuto.
@@ -949,6 +946,8 @@ L’esercente della discarica deve:
 
 29
 30
+31
+32
 
 a.
 
@@ -985,18 +984,21 @@ h.
 
 controllare e far eseguire regolarmente i lavori di manutenzione dei dispositivi tecnici prescritti, in particolare di quelli per il drenaggio, per la captazione e lo smaltimento dei biogas e per il controllo della falda freatica;
 
-i.
-
-far analizzare, almeno due volte all’anno, campioni d’acqua sotterranea prelevati nei luoghi prescritti e comunicare i risultati all’autorità;
-
+Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
 RS 916.441.22
 Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
+Nuovo testo giusta il n. II dell'O dell'11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
 
 13
 
 814.600
 
 Protezione dell'equilibrio ecologico
+
+i.
+
+far analizzare, almeno due volte all’anno, campioni d’acqua sotterranea prelevati nei luoghi prescritti e comunicare i risultati all’autorità;
 
 k.
 
@@ -1035,24 +1037,32 @@ modo conforme alle regole.
 captazione e lo smaltimento dei biogas, la prima volta al momento della messa in
 funzione, e farsi rilasciare un’attestazione scritta.
 3 Deve analizzare i gas della discarica almeno due volte all’anno.
-4 Deve depositare le scorie ai sensi dell’allegato 1 numero 3 capoverso 1 lettera b in
+4 …33
+5 Se deposita sostanze residue (all. 1 cifra 3 lett. c), valgono anche i requisiti di cui
 
-modo tale da escludere qualsiasi scambio di sostanze con altri rifiuti.
-5 Se deposita sostanze residue o rifiuti speciali (allegato 1 cifra 3 cpv. 2 e 3), val-
-
-gono anche le esigenze secondo l’articolo 35.
+all’articolo 35.34
 
 Capitolo 4: Deposito intermedio
 Art. 37
 1 L’esercente di un deposito intermedio deve far in modo che non si producano
 
 effetti molesti o dannosi, in particolare provvedere affinché:
+a.
+
+33
+34
 
 14
 
-a.
-
 l’acqua di rifiuto venga raccolta, evacuata e, se necessario, trattata;
+
+Abrogato dal n. II dell'O dell'11 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6259).
+Nuovo testo giusta il n. II dell'O dell'11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+
+O tecnica sui rifiuti
+
+814.600
 
 b.
 
@@ -1062,10 +1072,6 @@ c.
 
 i rifiuti siano sottoposti regolarmente, ma al più tardi dopo dieci anni, ad un
 altro trattamento;
-
-O tecnica sui rifiuti
-
-814.600
 
 d.
 
@@ -1129,19 +1135,19 @@ d.
 controllare regolarmente l’impianto e farvi eseguire regolarmente i lavori di
 manutenzione;
 
+15
+
+814.600
 e.
+
+Protezione dell'equilibrio ecologico
 
 provvedere affinché la polvere della caldaia, la polvere dei filtri e i residui
 provenienti dal lavaggio dei gas combusti, che devono essere mantenuti
 separati e che non possono essere riciclati, siano preparati come materiale
 inerte (allegato 1 cifra 11) o come sostanza residua (allegato 1 cifra 2).
 
-15
-
-814.600
 Art. 39
-
-Protezione dell'equilibrio ecologico
 
 Fornitura di scorie per il riciclaggio
 
@@ -1169,8 +1175,8 @@ per rifiuti urbani
 1 I rifiuti speciali possono essere inceneriti negli impianti d’incenerimento per rifiuti
 
 urbani soltanto se:
-a.31 contengono meno di 50 ppm dei composti organici alogenati menzionati
-nell’allegato 1.1 dell’ordinanza del 18 maggio 200532 sulla riduzione dei
+a.35 contengono meno di 50 ppm dei composti organici alogenati menzionati
+nell’allegato 1.1 dell’ordinanza del 18 maggio 200536 sulla riduzione dei
 rischi inerenti i prodotti chimici (ORRPChim);
 b.
 
@@ -1198,7 +1204,22 @@ quantità di rifiuti bruciata al giorno.
 
 3 L’accettazione dei rifiuti speciali è retta dall’articolo 41 capoverso 3.
 
+35
+
+36
+
+16
+
+Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 814.81
+
+O tecnica sui rifiuti
+
 Art. 41
+
+814.600
 
 Sistemazione e gestione degli impianti d’incenerimento per rifiuti
 speciali
@@ -1208,22 +1229,8 @@ gestire l’impianto in modo che:
 
 a.
 
-31
-
-32
-
-16
-
 le scorie contengano al massimo una frazione non incenerita di due per cento
 del peso, misurata come perdita di combustione a 550 °C oppure come carbonio organico totale (COT);
-Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-RS 814.81
-
-O tecnica sui rifiuti
-
-814.600
 
 b.
 
@@ -1288,7 +1295,12 @@ c.
 le eventuali limitazioni concernenti la quantità, il tenore in sostanze nocive o
 la cerchia dei fornitori sono rispettate.
 
+17
+
+814.600
 Art. 42
+
+Protezione dell'equilibrio ecologico
 
 Sorveglianza
 
@@ -1301,13 +1313,6 @@ congruo termine.
 3 Se l’esercente non pone rimedio a un difetto grave entro il termine, l’autorità vi fa
 
 porre rimedio a spese dell’esercente medesimo. Nei casi urgenti ordina immediatamente le misure necessarie.
-
-17
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 4 Se il trattamento dei rifiuti in modo conforme alle esigenze dell’ambiente non è più
 garantito, l’autorità decide la cessazione dell’incenerimento dei rifiuti.
 
@@ -1351,12 +1356,26 @@ c.
 far determinare almeno una volta all’anno il tenore del composto in metalli
 pesanti e in sostanze nutritive.
 
-2 Se, sulla base dell’allegato 2.6 dell’ORRPChim33, il composto non può essere
-fornito, il titolare ne deve informare l’autorità.34
+2 Se, sulla base dell’allegato 2.6 dell’ORRPChim37, il composto non può essere
+fornito, il titolare ne deve informare l’autorità.38
 3 Se esistono circostanze particolari, l’autorità chiede analisi più frequenti rispetto a
 quanto prescritto dal capoverso 1 lettera c.
 
+37
+38
+
+18
+
+RS 814.81
+Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+
+O tecnica sui rifiuti
+
 Art. 45
+
+814.600
 
 Sorveglianza
 
@@ -1368,25 +1387,11 @@ congruo termine.
 
 due anni, l’autorità decide la chiusura dell’impianto. Nei casi urgenti ordina la chiusura immediata.
 
-33
-34
-
-18
-
-RS 814.81
-Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-
-O tecnica sui rifiuti
-
-814.600
-
 Capitolo 7: Disposizioni finali
 Sezione 1: Esecuzione
-Art. 4635
+Art. 4639
 
-Competenze della Confederazione e dei Cantoni36
+Competenze della Confederazione e dei Cantoni40
 
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
 
@@ -1397,31 +1402,19 @@ Nell’applicare altre leggi federali, accordi internazionali o decisioni intern
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
-Art. 46a37
+Art. 46a41
 
 Geoinformazione
 
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200838 sulla geoinformazione.
+del 21 maggio 200842 sulla geoinformazione.
 
-Sezione 2: Modifiche del diritto vigente
-Art. 47
-1. L’ordinanza del 12 novembre 198639 sul traffico dei rifiuti speciali è modificata
-come segue:
-Modifica di un’espressione
-…
-Art. 1 cpv. 4
-…
-Art. 2 cpv. 1 lett. a e g
-…
-
-35
-36
-37
-38
 39
+40
+41
+42
 
 Nuovo testo giusta il n. II 15 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -1430,8 +1423,6 @@ Introdotta dal n. 10 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazion
 Introdotto dal n. 10 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal
 1° lug. 2008 (RS 510.620).
 RS 510.620
-[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
-1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
 
 19
 
@@ -1439,6 +1430,16 @@ RS 510.620
 
 Protezione dell'equilibrio ecologico
 
+Sezione 2: Modifiche del diritto vigente
+Art. 47
+1. L’ordinanza del 12 novembre 198643 sul traffico dei rifiuti speciali è modificata
+come segue:
+Modifica di un’espressione
+…
+Art. 1 cpv. 4
+…
+Art. 2 cpv. 1 lett. a e g
+…
 Art. 6 cpv. 2 lett. c
 …
 Art. 23
@@ -1459,35 +1460,31 @@ Allegato 3 cifra 21 Categoria 11, Codice 2850
 …
 Allegato 3 cifra 21 Categoria 12, Codice 3020 e 3043
 …
-3043 Abrogato
-Allegato 3 cifra 21 Categoria 13, Codice 3210, 3212 e 3250
-…
-L’allegato 3 diventa allegato 2
-2. L’ordinanza del 9 giugno 198640 sulle sostanze è modificata come segue:
-Allegato 4.10 cifra 32 cpv. 2 e 3
-…
-
-40
+43
 
 20
 
-[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
-1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
-1999 39 1362 2045 all. 2 n. 3, 2000 703 n. II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
-1758 3294 n. II 6, 2003 940 1345 5421 n. II 2, 2004 3209 4037 n I 7. RU 2005 2695
-n. I 1]
+[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
+1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
 
 O tecnica sui rifiuti
 
 814.600
 
-3. L’ordinanza del 19 ottobre 198841 concernente l’esame dell’impatto
+3043 Abrogato
+Allegato 3 cifra 21 Categoria 13, Codice 3210, 3212 e 3250
+…
+L’allegato 3 diventa allegato 2
+2. L’ordinanza del 9 giugno 198644 sulle sostanze è modificata come segue:
+Allegato 4.10 cifra 32 cpv. 2 e 3
+…
+3. L’ordinanza del 19 ottobre 198845 concernente l’esame dell’impatto
 sull’ambiente è modificata come segue:
 Allegato n. 40.4, 40.5 e 40.6
 …
 
 Sezione 3: Disposizioni transitorie
-Art. 48 a 5042
+Art. 48 a 5046
 Art. 51
 
 Nuove discariche
@@ -1495,12 +1492,18 @@ Nuove discariche
 A partire dal momento in cui esiste il piano di gestione dei rifiuti, ma al più tardi
 entro il 1° febbraio 1996, i Cantoni possono autorizzare la sistemazione di una
 nuova discarica soltanto se quest’ultima figura nel piano di gestione dei rifiuti.
-Art. 5243
+Art. 5247
 Art. 53
 
 Autorizzazione di gestire discariche esistenti
 
 1 L’autorità accorda l’autorizzazione di gestire ai sensi dell’articolo 27 se:
+
+44
+
+45
+46
+47
 
 a.
 
@@ -1509,6 +1512,23 @@ la domanda è completa;
 b.
 
 la necessità della discarica è provata;
+
+[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
+1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
+1999 39 1362 2045 all. 2 n. 3, 2000 703 n. II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
+1758 3294 n. II 6, 2003 940 1345 5421 n. II 2, 2004 3209 4037 n I 7. RU 2005 2695
+n. I 1]
+RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
+Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Abrogato dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+21
+
+814.600
+
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -1534,33 +1554,16 @@ l’allegato 2 cifra 23 capoversi 6–9 e cifre 24 e 3.
 2 Se sono soddisfatte soltanto le esigenze di cui al capoverso 1 lettere a–e, l’autorità
 
 può accordare l’autorizzazione di gestione, imponendo tuttavia all’esercente un termine massimo di tre anni per soddisfare le esigenze di cui al capoverso 1 lettera f.
-
-41
-42
-43
-
-RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Abrogato dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-21
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
-Art. 53a44
-Art. 54 a 5745
+Art. 53a48
+Art. 54 a 5749
 
 Sezione 4: Entrata in vigore
 Art. 58
 La presente ordinanza entra in vigore il 1° febbraio 1991.
 
-44
+48
 
-45
+49
 
 22
 
@@ -1570,17 +1573,16 @@ dal 1° gen. 2008 (RU 2007 4477).
 Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-814.600
-
 O tecnica sui rifiuti
 
-Allegato 146
-(art. 32)
+814.600
+Allegato 150
+(art. 22 e 32)
 
-Rifiuti autorizzati nei vari tipi di discarica
+Rifiuti autorizzati nelle discariche
 1
 
-Discarica per materiali inerti
+Discariche per materiali inerti
 
 Nelle discariche per materiali inerti si possono depositare soltanto:
 a.
@@ -1593,61 +1595,72 @@ rifiuti edili ai sensi della cifra 12;
 
 c.
 
-residui vetrificati di cui alla cifra 13.
+residui vetrificati ai sensi della cifra 13.
 
 11
 
 Materiali inerti
 
-I rifiuti sono considerati materiali inerti se, mediante analisi chimica, è provato che:
+1 I seguenti rifiuti sono considerati materiali inerti, a condizione che non vi siano
 
-46
-
+segni di contaminazione da parte di altri rifiuti:
 a.
 
-i rifiuti sono costituiti per più del 95 per cento in peso, con riferimento alla
-sostanza secca, di componenti simili alle rocce come silicati, carbonati o
-alluminati;
+detriti alluvionali;
 
 b.
 
-i valori limite in metalli pesanti della seguente tavola non sono superati:
-Metalli pesanti
+frammenti di pavimentazioni stradali;
+
+c.
+
+ceneri residue di legna allo stato naturale provenienti da segherie; la loro
+quota non può superare il 5 per cento in peso della quantità annua di rifiuti
+depositati nella discarica per materiali inerti;
+
+d.
+
+vetro piano e vetro per imballaggi;
+
+e.
+
+rifiuti della fabbricazione di prodotti di ceramica, mattoni, mattonelle e gres
+(dopo la cottura).
+
+2 Altri rifiuti sono considerati materiali inerti se è provato che:
+
+a.
+
+sono costituiti per più del 95 per cento in peso, con riferimento alla sostanza
+secca, di componenti simili alle rocce come silicati, carbonati o alluminati;
+
+b.
+
+non superano i seguenti valori limite (tenori totali):
+Sostanza
+
+Arsenico
+Antimonio
+Piombo
+Cadmio
+Cromo totale
+Cromo VI
+Rame
+50
 
 mg/kg
 di rifiuto secco
 
-Cadmio
-Mercurio
-Nichel
-Piombo
-Rame
-Zinco
-
+30
+30
+500
 10
-2
 500
+0,1
 500
-500
-1000
 
-c.
-
-per estrazione da un campione di rifiuti frantumato (grandezza massima dei
-grani 5 mm) con una quantità d’acqua distillata pesante dieci volte più del
-campione non si dissolvono più di 5 g di rifiuto per ogni kg di sostanza secca;
-
-d.
-
-i valori limite delle sostanze riportate nelle tavole seguenti non sono superati
-nell’eluito dei rifiuti. Per stabilirlo occorre eseguire 2 test. Come eluente va
-impiegata acqua continuamente satura in anidride carbonica per il test 1,
-acqua distillata per il test 2. Non è necessario verificare che singoli valori
-limite siano osservati quando in base alla composizione e alla provenienza
-
-Aggiornato dal n. II dell’O del 14 feb. 1996 (RU 1996 905), dal n. I dell’O
-dell’ 8 giu. 2007 (RU 2007 2929) e dal n. II 1 dell’all. all’O del 26 set. 2008 sulla tassa
-per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+Nuovo testo giusta il n. III cpv. 1 dell'O dell'11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
 
 23
 
@@ -1655,117 +1668,126 @@ per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681
 
 Protezione dell'equilibrio ecologico
 
-dei rifiuti è provato che detti valori limite non possono essere superati.
-L’Ufficio federale emana direttive sull’esecuzione dei test di eluizione.
-Test 1
 Sostanza
 
-Valore limite
+mg/kg
+di rifiuto secco
 
-Alluminio
-Arsenio
-Bario
-Cadmio
-Cobalto
-Cromo-III
-Mercurio
 Nichel
-Piombo
-Rame
-Stagno
+Mercurio
 Zinco
+Idrocarburi clorurati volatili (VCHC)*
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici C5-C10***
+Idrocarburi alifatici C10-C40
+Idrocarburi aromatici monociclici (BTEX)****
+Benzene
+Idrocarburi aromatici policiclici*****
+Benzo(a)pirene
+TOC
 
-1,0
-mg/l
-0,01 mg/l
-0,5
-mg/l
-0,01 mg/l
-0,05 mg/l
-0,05 mg/l
-0,005 mg/l
-0,2
-mg/l
-0,1
-mg/l
-0,2
-mg/l
-0,2
-mg/l
-1,0
-mg/l
+500
+2
+1000
+1
+1
+10
+500
+10
+1
+25
+3
+20 000
 
-Test 2
-Sostanza
+*
+**
+***
+****
+*****
 
-Valore limite
+∑7 VCHC: diclorometano, triclorometano, tetraclorometano, cis-1,2dicloretilene, 1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per)
+∑6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180
+∑HC da C5 a C10: superficie del cromatogramma FID tra n-pentano e ndecano, moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX
+∑BTEX: benzene, toluene, etilbenzene, o-xilene, m-xilene, p-xilene
+∑16 PAH EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,
+antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene,
+benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene
 
-Ammoniaca/Ammonio
-0,5 mg N/l
-Cianuri
-0,01 mg CN/l
-Cromo-VI
-0,01 mg/l
-Fluoruri
-1,0 mg/l
-Nitriti
-0,1 mg/l
-Solfiti
-0,01 mg/l
-Solfuri
-0,01 mg/l
-Fosfati
-1,0 mg P/l
-Carbonio organico disciolto (DOC) 20,0 mg C/l
-Idrocarburi
-0,5 mg/l
-Composti del cloro organici, lipofli, 0,01 mg Cl/l
-poco volatili
-Solventi clorurati
-0,01 mg Cl/l
-Valore pH
-6–12
+c.
+
+la quota di sali solubili nei rifiuti non trattati non supera lo 0,5 per cento in
+peso;
+
+d.
+
+nell’eluito dei rifiuti non sono superati i valori limite delle sostanze riportate
+nella tabella seguente. A tal fine va eseguito un test di eluizione dei rifiuti in
+acqua distillata per 24 ore.
 
 12
 
+Sostanza
+
+Valore limite
+
+Ammoniaca/ammonio
+Fluoruri
+Nitriti
+Carbonio organico disciolto (DOC)
+Cianuro (libero)
+
+0,5 mg N/l
+2,0 mg/l
+1,0 mg/l
+20,0 mg C/l
+0,02 mg CN-/l
+
 Rifiuti edili
 
-1 I rifiuti edili possono essere depositati in una discarica per materiali inerti se soddisfano le seguenti esigenze:
+1 Nelle discariche per materiali inerti possono essere depositati rifiuti edili se sono
+soddisfatti i seguenti requisiti:
 
 24
+
+a.
+
+i rifiuti non devono essere mescolati a rifiuti speciali;
+
+b.
+
+i rifiuti non devono contenere asfalto di demolizione con un tenore di idrocarburi aromatici policiclici (PAH) superiore a 250 mg al kg;
 
 814.600
 
 O tecnica sui rifiuti
 
-a.
-
-detti rifiuti non devono essere mescolati a rifiuti speciali;
-
-b.
-
-devono essere costituiti per almeno il 95 per cento del peso da materiale sassoso o simile alle rocce come calcestruzzo, tegole, cemento d’amianto,
-vetro, calcinacci o materiale proveniente dal rifacimento di strade;
-
 c.
 
-devono essere previamente liberati da metalli, materie plastiche, carta, legno
-e tessili nella massima misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.
+i rifiuti devono essere previamente liberati da metalli, materie plastiche,
+carta, legno e tessili con metodi conformi allo stato della tecnica;
 
-2 Il materiale di scavo e di sgombero non inquinato può essere depositato nelle
+d.
 
-discariche per materiali inerti soltanto se non può essere utilizzato per ricoltivazioni.
+i rifiuti devono essere costituiti per almeno il 95 per cento del peso da materiale sassoso o simile alle rocce come calcestruzzo, mattoni, cemento
+d’amianto, vetro, calcinacci o materiale proveniente dal rifacimento di
+strade.
+
+2 Il materiale di scavo e di sgombero deve soddisfare i requisiti di cui alla cifra 11
+
+capoverso 2 e può essere depositato solo a condizione che non possa essere riutilizzato. Per il materiale di scavo e di sgombero non contaminato non deve essere
+verificato il rispetto dei requisiti di cui alla cifra 11 capoverso 2.
 
 13
 
 Residui vetrificati
 
-I residui vetrificati possono essere depositati nelle discariche per materiali inerti se
-sono soddisfatte le seguenti esigenze:
+Nelle discariche per materiali inerti possono essere depositati residui vetrificati se
+sono soddisfatti i seguenti requisiti:
 a.
 
 i residui vetrificati devono derivare da un processo dal quale risulta una
-massa fusa omogenea. Ciò è garantito se la massa fusa raggiunge una temperatura di almeno 1200 °C;
+massa fusa omogenea. Di norma ciò è garantito se la massa fusa raggiunge
+una temperatura di almeno 1200 gradi Celsius;
 
 b.
 
@@ -1781,14 +1803,17 @@ macinati;
 d.
 
 la solubilità dei residui vetrificati deve essere bassa al punto tale che, dopo
-tre giorni di lisciviazione a 90 °C, le concentrazioni riscontrate nell’eluito
-siano inferiori rispettivamente a 12 mg/l per il silicio e a 15 mg/l per il calcio. Per effettuare il test di eluizione si utilizza la frazione compresa tra 100
-e 125 μm dei residui vetrificati macinati. 50 mg dei residui macinati vengono esaminati in 100 ml d’acqua;
+tre giorni di lisciviazione a 90 gradi Celsius, le concentrazioni riscontrate
+nell’eluito siano inferiori rispettivamente a 12 mg/l per il silicio e a 15 mg/l
+per il calcio. Per effettuare il test di eluizione si utilizza la frazione compresa
+tra 100 e 125 μm dei residui vetrificati macinati. 50 mg dei residui macinati
+vengono esaminati in 100 ml d’acqua;
 
 e.
 
-i metalli particolari contenuti nei rifiuti devono essere recuperati prima,
-durante o dopo il processo termico con metodi conformi allo stato della tecnica;
+i metalli particolati contenuti nei rifiuti devono essere recuperati prima,
+durante o dopo il processo termico con metodi conformi allo stato della
+tecnica;
 
 f.
 
@@ -1818,10 +1843,10 @@ Zinco
 
 Protezione dell'equilibrio ecologico
 
-Nell’ambito dell’autorizzazione di gestione, l’autorità può, nei singoli casi e
-previo consenso dell’Ufficio federale, ammettere concentrazioni di metalli
-pesanti più elevate, se ciò garantisce un minor inquinamento dell’ambiente
-rispetto ad altri metodi di smaltimento;
+Nell’ambito dell’autorizzazione di esercizio, l’autorità può, nei singoli casi e
+previo consenso dell’UFAM, ammettere concentrazioni di metalli pesanti
+più elevate, se ciò garantisce un minor inquinamento dell’ambiente rispetto
+ad altri metodi di smaltimento;
 g.
 
 2
@@ -1831,47 +1856,60 @@ scambio di sostanze con altri rifiuti.
 
 Discariche per sostanze residue
 
-1 Fatte salve le disposizioni del capoverso 7, in una discarica per sostanze residue
-
-possono essere depositate soltanto sostanze residue. Sono considerati tali i rifiuti che
-soddisfano le esigenze di cui ai capoversi 2–6.
-2 La composizione chimica di almeno il 95 per cento in peso dei rifiuti, riferito al
-
-peso della sostanza secca, deve essere nota, se necessario grazie ad analisi chimiche.
-3 Mediante analisi chimiche occorre provare che:
-
+Nelle discariche per sostanze residue si possono depositare soltanto:
 a.
 
-in 1 kg di rifiuti, riferito alla sostanza secca, la quantità di carbonio organico
-non supera i 50 g e quella di composti del cloro organici, lipofili e ad elevato
-punto di ebollizione i 10 mg;
+sostanze residue ai sensi della cifra 21;
 
 b.
 
-per estrazione da un campione di rifiuti frantumato (grandezza massima dei
-grani 5 mm) con una quantità d’acqua distillata pesante dieci volte più del
-campione non si dissolvono più di 5 g di rifiuto per ogni kg di sostanza secca;
+rifiuti ammessi nelle discariche reattore (cifra 3) se sono depositati in compartimenti separati, in modo da escludere uno scambio di sostanze con altri
+rifiuti, e detti compartimenti soddisfano i requisiti in materia di captazione e
+smaltimento dei biogas delle discariche reattore;
 
 c.
 
-i rifiuti hanno una capacità di neutralizzare gli acidi (basicità) di almeno 1
-Mole per kg di sostanza secca, a meno che non si provi che non possono reagire con gli acidi diluiti;
+rifiuti ammessi nelle discariche per materiali inerti (cifra 1).
 
-d.
+21
 
-i rifiuti, che entrano in contatto con altre sostanze residue, acqua o aria, non
-possono formare né gas né sostanze facilmente idrosolubili.
+Sostanze residue
 
-4 Mediante 2 test occorre provare che i valori limite delle sostanze riportate nelle
+1 I seguenti rifiuti sono considerati sostanze residue, a condizione che soddisfino i
 
-tavole seguenti non sono superati nell’eluito dei rifiuti. Come eluente va impiegata
-acqua continuamente satura in anidride carbonica per il test 1, acqua distillata per il
-test 2. Non è necessario verificare che singoli valori limite siano osservati, quando in
-base alla composizione e alla provenienza dei rifiuti è provato che detti valori limite
-non possono essere superati. L’Ufficio federale emana direttive sull’esecuzione dei
-test di eluizione.
+requisiti di cui ai capoversi 2 e 3:
+a.
+
+ceneri dei filtri legate con leganti idraulici;
+
+b.
+
+ceneri dei filtri lavate con acidi;
+
+c.
+
+residui metallici, inorganici e difficilmente solubili come i fanghi di idrossidi
+prodotti da processi galvanici o i residui di filtrazione prodotti dal trattamento delle acque di scarico degli impianti d’incenerimento dei rifiuti.
+
+2 Deve essere provato che:
 
 26
+
+a.
+
+la quota di sali solubili nei rifiuti non supera il 3 per cento in peso;
+
+b.
+
+a contatto con altri rifiuti, acqua o aria, i rifiuti non possono formare gas né
+sostanze facilmente idrosolubili;
+
+c.
+
+nell’eluito dei rifiuti non sono superati i valori limite delle sostanze riportate
+nella tabella seguente. Per stabilirlo occorre eseguire due test. Come eluente
+va impiegata acqua continuamente satura in anidride carbonica per il test 1,
+acqua distillata per il test 2;
 
 814.600
 
@@ -1883,158 +1921,383 @@ Sostanza
 Valore limite
 
 Alluminio
-Arsenio
+Arsenico
 Bario
-Cadmio
-Cobalto
-Cromo-III
-Mercurio
-Nichel
 Piombo
+Cadmio
+Cromo-III
+Cobalto
 Rame
-Stagno
+Nichel
+Mercurio
 Zinco
+Stagno
 
 10,0 mg/l
 0,1 mg/l
 5,0 mg/l
+1,0 mg/l
 0,1 mg/l
+2,0 mg/l
+0,5 mg/l
 0,5 mg/l
 2,0 mg/l
 0,01 mg/l
-2,0 mg/l
-1,0 mg/l
-0,5 mg/l
-2,0 mg/l
 10,0 mg/l
+2,0 mg/l
 
 Test 2
 Sostanza
 
 Valore limite
 
-Ammoniaca/Ammonio
-5,0 mg N/l
-Cianuri
-0,1 mg CN/l
+Ammoniaca/ammonio
+Cianuro (libero)
 Cromo-VI
-0,1 mg/l
 Fluoruri
-10,0 mg/l
 Nitriti
-1,0 mg/l
 Solfiti
-1,0 mg/l
 Solfuri
-0,1 mg/l
 Fosfati
-10,0 mg P/l
-Carbonio organico disciolto (DOC) 50,0 mg C/l
-Fabbisogno biochimico d’ossigeno 10,0 mg 02/l
-(BSB5)
-Idrocarburi
-5,0 mg/l
-Composti del cloro organici, lipofili, 0,05 mg Cl/l
-poco volatili
-Solventi clorurati
-0,1 mg Cl/l
+Carbonio organico disciolto (DOC)
 Valore pH
+
+5,0 mg N/l
+0,1 mg CN-/l
+0,1 mg/l
+10,0 mg/l
+1,0 mg/l
+1,0 mg/l
+0,1 mg/l
+10,0 mg P/l
+20,0 mg C/l
 6–12
-5 Occorre provare:
 
-a.
+d.
 
-mediante un test di tossicità batteriologica (p. es. test di respirazione, test dei
-fanghi attivati), che gli eluiti secondo il capoverso 4 non hanno effetti tossici, oppure
+gli eluiti ai sensi della lettera c risultano non tossici in un test di tossicità batteriologica (p. es. test di respirazione, test dei fanghi attivati) oppure la composizione e la provenienza del rifiuto escludono qualsiasi effetto tossico.
 
-b.
+3 Per i rifiuti di cui al capoverso 1 lettera c occorre inoltre provare che il loro tenore
 
-che la composizione e la provenienza del rifiuto esclude qualsiasi effetto tossico.
+organico non supera i seguenti valori limite (tenori totali):
+Sostanza
 
+Idrocarburi clorurati volatili (VCHC)*
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici C5–C10***
+Idrocarburi alifatici C10–C40
+Idrocarburi aromatici monociclici (BTEX)****
+Benzene
+
+mg/kg
+di rifiuto secco
+
+1
+1
+10
+500
+10
+1
 27
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
-6 L’autorità può abbassare i valori limite di cui al capoverso 3 lettere a e b, se:
+Sostanza
 
-a.
+mg/kg
+di rifiuto secco
 
-il detentore dei rifiuti ne fornisce più di 500 tonnellate all’anno dello stesso
-tipo;
+Idrocarburi aromatici policiclici (PAH)*****
+Benzo(a)pirene
+TOC
 
-b.
+25
+3
+20 000
 
-per il detentore ciò è possibile dal punto di vista tecnico e dell’esercizio e
-sopportabile sotto il profilo economico.
-
-7 L’autorità può permettere all’esercente di una discarica per sostanze residue di
-depositarvi rifiuti ammessi per una discarica reattore ai sensi della cifra 3
-
-a.
-
-egli li deposita in compartimenti separati, in modo da escludere uno scambio
-di sostanze con altri rifiuti;
-
-b.
-
-detti compartimenti soddisfano le esigenze in materia di drenaggio del percolato, di captazione e smaltimento dei biogas e di chiusura definitiva delle
-discariche reattore.
+*, **, ***, ****, ***** cfr. le spiegazioni alla cifra 11 capoverso 2 lettera b
 
 3
 
 Discariche reattore
 
-1 Fatte salve le disposizioni dei capoversi 2 e 3, in una discarica reattore possono
-essere depositati soltanto i seguenti rifiuti:
-
+Nelle discariche reattore si possono depositare soltanto:
 a.
 
-i rifiuti ammessi nelle discariche per materiali inerti (cifra 1);
+sostanze reattive ai sensi della cifra 31;
 
 b.
 
-le scorie provenienti da impianti d’incenerimento per rifiuti urbani, nonché
-altre scorie con caratteristiche analoghe;
+rifiuti ammessi ai sensi della cifra 32 se sono depositati in compartimenti
+separati, in modo da escludere uno scambio di sostanze con altri rifiuti
+(compartimento per scorie);
 
 c.
 
-i rifiuti edili non combustibili;
+rifiuti ammessi nelle discariche per sostanze residue (cifra 2) se sono depositati in compartimenti separati, in modo da escludere uno scambio di sostanze
+con altri rifiuti (compartimento per sostanze residue);
 
 d.
 
-i rifiuti che per quanto concerne la composizione, la solubilità nell’acqua e la
-reattività sono assimilabili ai rifiuti ai sensi delle lettere a-c e non sono rifiuti
-speciali.
+materiali inerti ai sensi della cifra 11 e rifiuti edili ai sensi della cifra 12 non
+nei compartimenti per scorie.
 
-2 L’autorità può permettere che l’esercente di una discarica reattore depositi sostanze
+31
 
-residue ai sensi della cifra 2, se egli le deposita in settori separati in modo tale da
-escludere qualsiasi interreazione con altri rifiuti.
-3 L’autorità può permettere in via eccezionale che l’esercente di una discarica reatto-
+Sostanze reattive
 
-re depositi in quantità limitata un determinato rifiuto speciale, se:
+1 Sono considerate sostanze reattive:
 
 28
 
 a.
 
-detto rifiuto non può né essere riciclato né essere trattato in altro modo;
+i residui prodotti dal trattamento del materiale raccolto nel dissabbiatore
+durante la pulizia delle fognature e dei fanghi dei pozzetti stradali;
 
 b.
 
-la quantità e la composizione chimica vengono dichiarate in precedenza;
+i rifiuti prodotti in caso di piena o incendio, a condizione che siano sottoposti a una cernita grossolana e non sia possibile un altro smaltimento con un
+onere proporzionato;
 
 c.
 
-è provato che detto rifiuto per quanto concerne la composizione, la solubilità
-nell’acqua e la reattività è assimilabile ai rifiuti ai sensi delle lettere a–c.
+la frazione fine non combustibile risultante dal trattamento meccanico di
+rifiuti edili;
+
+d.
+
+l’asfalto di demolizione con un tenore di idrocarburi aromatici policiclici
+(PAH) superiore a 250 mg al kg;
+
+e.
+
+i rifiuti edili di materiali compositi non combustibili.
+
+814.600
 
 O tecnica sui rifiuti
 
+2 Altri rifiuti sono considerati sostanze reattive se è provato che:
+
+a.
+
+non superano i seguenti valori limite (tenori totali):
+Sostanza
+
+mg/kg
+di rifiuto secco
+
+Arsenico
+Antimonio
+Piombo
+Cadmio
+Cromo totale
+Cromo VI
+Rame
+Nichel
+Mercurio
+Zinco
+Idrocarburi clorurati volatili (VCHC)*
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici C5–C10***
+Idrocarburi alifatici C10–C40
+Idrocarburi aromatici monociclici BTEX****
+Benzene
+Idrocarburi aromatici policiclici (PAH)*****
+Benzo(a)pirene
+TOC
+
+50
+50
+2 000
+10
+1 000
+0,5
+5 000
+1 000
+5
+5 000
+5
+10
+100
+5 000
+100
+1
+250
+10
+50 000
+
+*, **, ***, ****, ***** cfr. le spiegazioni alla cifra 11 capoverso 2 lettera b
+
+l’autorità può, nei singoli casi, ammettere un tenore di TOC più elevato, se il
+carbonio contenuto nei rifiuti è sotto forma di polimeri non solubili. Ciò è
+provato se nell’eluito dei rifiuti non sono superati i valori di concentrazione
+di cui all’allegato 1 dell’ordinanza del 26 agosto 199851 sul risanamento dei
+siti inquinati;
+b.
+
+la quota di sali solubili nei rifiuti non trattati non supera il 5 per cento in
+peso.
+
+c.
+
+nell’eluito dei rifiuti non è superato il valore limite per il cianuro (libero) di
+0,3 mg CN-/l. A tal fine va eseguito un test di eluizione dei rifiuti in acqua
+distillata per 24 ore.
+
+32
+
+Rifiuti ammessi nei compartimenti per scorie
+
+1 Nei compartimenti per scorie possono essere depositati i seguenti rifiuti:
+
+a.
+51
+
+scorie provenienti da impianti d’incenerimento dei rifiuti urbani, a condizione che i metalli non ferrosi particolati contenuti nelle scorie siano stati
+RS 814.680
+
+29
+
 814.600
-Allegato 247
+
+Protezione dell'equilibrio ecologico
+
+preliminarmente recuperati con metodi conformi allo stato della tecnica, ma
+almeno a condizione che la loro quota nelle scorie non superi 1,5 per cento
+in peso. Per determinare il tenore di metalli non ferrosi particolati, le scorie
+sono macinate in granuli di 2 mm;
+b.
+
+vetro da schermo, una volta rimosso completamento il rivestimento;
+
+c.
+
+residui vetrificati ai sensi della cifra 13;
+
+d.
+
+scorie provenienti da impianti d’incenerimento dei rifiuti speciali, a condizione che soddisfino i requisiti di cui all’articolo 41 capoverso 1 lettera a;
+
+e.
+
+ceneri dei filtri lavate con acidi.
+
+2 I rivestimenti di forni, i fanghi di idrossidi di Ca e Al, i fanghi abrasivi, le sabbie e
+
+le scorie scolate in fonderie, le ceneri residue dell’incenerimento di legna e fanghi di
+depurazione nonché il materiale minerale non combustibile raccolto nei parapalle
+possono essere depositati nei compartimenti per scorie se è provato che:
+a.
+
+non superano i seguenti valori limite (tenori totali):
+
+Sostanza
+
+mg/kg
+di rifiuto secco
+
+Arsenico
+Antimonio
+Piombo
+Cadmio
+Cromo totale
+Cromo VI
+Rame
+Nichel
+Mercurio
+Zinco
+Idrocarburi clorurati volatili (VCHC)*
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici C5–C10***
+Idrocarburi alifatici C10–C40
+Idrocarburi aromatici monociclici BTEX****
+Benzene
+Idrocarburi aromatici policiclici (PAH)*****
+Benzo(a)pirene
+TOC
+
+50
+50
+2 000
+10
+1 000
+0,5
+5 000
+1 000
+5
+5 000
+1
+1
+10
+500
+10
+1
+25
+3
+20 000
+
+*, **, ***, ****, ***** cfr. le spiegazioni alla cifra 11 capoverso 2 lettera b
+
+b.
+
+30
+
+nell’eluito dei rifiuti non è superato il valore limite per il cianuro (libero) di
+0,02 mg CN-/l. A tal fine va eseguito un test di eluizione dei rifiuti in acqua
+distillata per 24 ore.
+
+O tecnica sui rifiuti
+
+4
+
+814.600
+
+Prove
+
+1 Per le prove di cui alle cifre 1–3, previa approvazione dell’autorità il detentore di
+
+rifiuti può limitare le analisi chimiche alle sostanze per cui non è esclusa una contaminazione a causa del genere e della provenienza dei rifiuti.
+2 Se è necessaria una prova della composizione ai sensi delle cifre 1–3 e queste
+
+ultime non contemplano valori limite per certe sostanze pericolose per l’ambiente,
+l’autorità li stabilisce per il singolo caso conformemente alle prescrizioni della
+legislazione sulla protezione dell’ambiente e delle acque, con l’approvazione
+dell’UFAM.
+3 L’UFAM emana direttive concernenti:
+
+5
+
+a.
+
+l’esecuzione dei test di eluizione di cui alle cifre 11 capoverso 2 lettera d,
+21 capoverso 2 lettera c, 31 capoverso 2 lettera c e 32 capoverso 2 lettera b;
+
+b.
+
+il metodo per determinare il tenore di metalli non ferrosi particolati nelle
+scorie provenienti da impianti d’incenerimento dei rifiuti urbani; e
+
+c.
+
+la fissazione dei valori limite nei singoli casi ai sensi del capoverso 2.
+
+Disposizione transitoria
+
+Le scorie provenienti da impianti d’incenerimento dei rifiuti urbani che non soddisfano i requisiti per il recupero dei metalli non ferrosi particolati ai sensi della cifra
+32 capoverso 1 lettera a possono essere depositate nei compartimenti per scorie fino
+al 31 dicembre 2012.
+
+31
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
+Allegato 252
 (art. 30)
 
 Esigenze concernenti l’ubicazione, la sistemazione
@@ -2066,9 +2329,8 @@ discariche per materiali inerti nelle quali non viene depositato esclusivamente 
 cui al capoverso 4 se:
 a.
 
-è presente una barriera geologica naturale spessa almeno 2 m e in larga
-parte omogenea (con un coefficiente di permeabilità medio k di al massimo
-1,0 × 10-7 m/s in ogni direzione); o
+è presente una barriera geologica naturale spessa almeno 2 m e in larga parte omogenea (con un coefficiente di permeabilità medio k di al massimo 1,0
+× 10-7 m/s in ogni direzione); o
 
 b.
 
@@ -2080,23 +2342,22 @@ almeno 60 cm.
 5bis Nel caso delle discariche per sostanze residue e delle discariche reattore occorre
 inoltre provare che:
 
-47
+52
+
+32
 
 Aggiornato dal n. I dell’O dell’ 8 giu. 2007 (RU 2007 2929) e dal n. II 1 dell’all. all’O del
-26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009
-(RS 814.681).
+26 set. 2008 sulla tassa per il risanamento dei siti contaminati (RS 814.681) e dal n. III
+cpv. 2 dell'O dell'11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 
-29
+O tecnica sui rifiuti
 
 814.600
 
-Protezione dell'equilibrio ecologico
-
 a.
 
-è presente una barriera geologica naturale spessa almeno 7 m e in larga
-parte omogenea (con un coefficiente di permeabilità medio k di al massimo
-1,0 × 10-7 m/s in ogni direzione); o
+è presente una barriera geologica naturale spessa almeno 7 m e in larga parte omogenea (con un coefficiente di permeabilità medio k di al massimo 1,0
+× 10-7 m/s in ogni direzione); o
 
 b.
 
@@ -2132,11 +2393,9 @@ Impermeabilizzazione
 
 Il fondo e i fianchi delle discariche per sostanze residue e delle discariche reattore
 devono essere resi impermeabili.
-2 Se una discarica per sostanze residue o una discarica reattore viene sistemata a
+2 Se una discarica per sostanze residue, una discarica reattore o un compartimento di
 
-tappe, ciascuna tappa deve essere impermeabilizzata separatamente. Ciò vale anche
-per i compartimenti di sostanze residue sistemati nelle discariche reattore (all. 1
-cifra 3 cpv. 2).
+una di queste discariche è sistemato a tappe, ciascuna tappa deve essere impermeabilizzata separatamente.
 3 L’impermeabilizzazione deve impedire a lungo termine l’infiltrazione del perco-
 
 lato nel sottosuolo; occorre tener conto delle caratteristiche del sottosuolo, della
@@ -2144,22 +2403,22 @@ pendenza del fondo e dei fianchi della discarica nonché delle caratteristiche d
 strato di drenaggio. Di solito è sufficiente una delle seguenti impermeabilizzazioni:
 a.
 
-30
-
 impermeabilizzazione minerale: deve avere uno spessore di almeno 80 cm e
 un coefficiente di permeabilità k inferiore o pari a 1 × 10-9 m/s e deve essere
 formata da almeno tre strati ognuno dei quali è impermeabilizzato e protetto
 individualmente contro l’essiccamento;
 
-O tecnica sui rifiuti
+b.
+
+impermeabilizzazione con un rivestimento di asfalto: deve avere uno spessore di almeno 7 cm e deve essere posato su uno strato atto a fungere da
+33
 
 814.600
 
-b.
+Protezione dell'equilibrio ecologico
 
-impermeabilizzazione con un rivestimento di asfalto: deve avere uno spessore di almeno 7 cm e deve essere posato su uno strato atto a fungere da fondamenta e da legante nonché essere impermeabilizzato in modo che l’indice
-di vuoto, determinato su un campione, non superi il 3 per cento;
-
+fondamenta e da legante nonché essere impermeabilizzato in modo che
+l’indice di vuoto, determinato su un campione, non superi il 3 per cento;
 c.
 
 impermeabilizzazione mediante fogli di plastica: deve avere uno spessore di
@@ -2202,29 +2461,28 @@ c.
 
 sotto l’impermeabilizzazione: un dispositivo di drenaggio ai sensi delle lettere a e b, se dal sottosuolo o dai lati della discarica esiste il rischio di infiltrazioni di acqua.
 
-3 Se la discarica viene sistemata a tappe, ciascuna tappa deve disporre di un disposi-
+3 Se la discarica o il compartimento di una discarica è sistemato a tappe, ciascuna
 
-tivo di drenaggio indipendente che possa essere controllato individualmente. Ciò
-vale anche per i compartimenti di sostanze residue sistemati nelle discariche reattore
-(allegato 1 cifra 3 cpv. 2).
+tappa deve disporre di un dispositivo di drenaggio indipendente che possa essere
+controllato individualmente.
 4 Le condotte di drenaggio devono essere disposte in modo tale che alla fine dell’as-
 
 sestamento del terreno presentino una pendenza di almeno il 2 per cento.
 5 Nelle condotte principali e negli altri elementi importanti del dispositivo di dre-
 
 naggio si devono poter effettuare, in qualsiasi momento, controlli e lavori di manutenzione.
-
-31
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 6 L’acqua raccolta e convogliata grazie al dispositivo di drenaggio deve, se necessa-
 
 rio dopo un trattamento adeguato, essere immessa in un canale di raccolta o in un
 impianto di depurazione delle acque di rifiuto. L’acqua raccolta all’interno del corpo
 della discarica deve essere immessa separatamente dalle altre acque raccolte. I
+
+34
+
+O tecnica sui rifiuti
+
+814.600
+
 dispositivi devono garantire la possibilità di prelevare campioni e di effettuare misure del deflusso in occasione di ogni immissione.
 7 Se l’acqua raccolta è destinata ad essere immessa in un canale di raccolta, occorre
 
@@ -2250,10 +2508,11 @@ munite di dispositivi che permettano di raccogliere, convogliare e riciclare o t
 in altro modo tutti i gas della discarica. Se la discarica viene sistemata a tappe,
 ciascuna tappa deve avere un dispositivo di captazione e smaltimento dei biogas
 regolabile e controllabile individualmente.
-2 Le discariche per sostanze residue e i compartimenti di sostanze residue sistemati
+2 Le discariche per sostanze residue e i compartimenti per sostanze residue sistemati
 
-nelle discariche reattore (allegato 1 cifra 3 cpv. 2) devono essere muniti di dispositivi come condotte collettrici o sifoni applicati alle condotte di drenaggio, i quali
-assicurino, se necessario, che i gas possano essere raccolti.
+nelle discariche reattore (all. 1 cifra 3 lett. c) devono essere muniti di dispositivi
+come condotte collettrici o sifoni applicati alle condotte di drenaggio che assicurino,
+se necessario, che i gas possano essere raccolti.
 
 3
 
@@ -2268,13 +2527,6 @@ impedire il ristagno dell’acqua.
 possa infiltrare nella discarica, la superficie della discarica va resa impermeabile non
 appena il contenuto della discarica si sia assestato. L’impermeabilizzazione della
 superficie va a sua volta coperta con un adeguato strato drenante.
-
-32
-
-O tecnica sui rifiuti
-
-814.600
-
 3 Inoltre, non appena il contenuto della discarica si è assestato, detto strato drenante
 
 va a sua volta ricoperto di uno strato di copertura adatto alla coltura. Quest’ultimo
@@ -2284,27 +2536,23 @@ previsto danneggi l’impermeabilizzazione.
 
 sembri il più naturale possibile e, se non viene sfruttata a scopi agricoli, coperta con
 una vegetazione consona al luogo.
-
-33
+35
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
-Allegato 348
+Allegato 353
 (art. 3 cpv. 7 lett. a)
-
-Valori limite per il materiale di scavo e di sgombero
-non inquinato
 1 Il materiale di scavo e di sgombero è considerato non inquinato se non sono supe-
 
 rati i valori limite seguenti:
-Sostanze
+Sostanza
 
-Valori limite
+Valore limite
 
-Inorganiche
-Arsenio
+Sostanze inorganiche
+Arsenico
 Piombo
 Cadmio
 Cromo totale
@@ -2313,7 +2561,7 @@ Rame
 Nichel
 Mercurio
 Zinco
-Cianuro, facilmente liberabile
+Cianuro totale
 
 15
 mg As/kg
@@ -2331,13 +2579,13 @@ mg Ni/kg
 0,5 mg Hg/kg
 150
 mg Zn/kg
-0,05 mg CN-/kg
+0,05 mg CN/kg
 
-Organiche
+Sostanze organiche
 Idrocarburi clorurati volatili (VCHC)*
 Bifenili policlorurati (PCB)**
 Idrocarburi alifatici da C5 fino a C10***
-Idrocarburi alifatici C11–C40
+Idrocarburi alifatici C10–C40
 Idrocarburi monociclici aromatici (BTEX)****
 Benzene
 Idrocarburi policiclici aromatici (PAH)*****
@@ -2351,7 +2599,7 @@ Metil-terziario-butil-etere (MTBE)
 1
 0,1
 3
-0,1
+0,3
 0,1
 
 mg/kg
@@ -2372,31 +2620,21 @@ mg/kg
 Idrocarburi da ∑C5 a C10: superficie cromatogramma FID tra n-pentano e n-decano,
 moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX
 **** ∑6BTEX: benzene, toluolo, etilbenzene, o-xilolo, m-xilolo, p-xilolo
-***** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene,
+***** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,
+antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene,
+benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene,
 indeno[1,2,3-c,d]pirene
 *
-
-48
-
-34
-
-Introdotto dal n. II 1 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
-contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
-
-O tecnica sui rifiuti
-
-814.600
 
 2 Se il materiale di scavo e di sgombero contiene sostanze per le quali non sono stati
 
 fissati valori limite, l’autorità valuta i rifiuti con il consenso dell’Ufficio federale
 secondo le prescrizioni della legislazione sulla protezione dell’ambiente e delle
 acque.
-
-35
-
-814.600
+53
 
 36
 
-Protezione dell'equilibrio ecologico
+Introdotto dal n. II 1 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
+contaminati, in vigore dal 1° gen. 2009 (RS 814.681). Aggiornato dal n. III cpv. 2 dell'O
+dell'11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).

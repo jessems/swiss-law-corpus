@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)"
 short: "OTD"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le traitement des déchets
 814.600
 
 (OTD)
-du 10 décembre 1990 (Etat le 1er janvier 2009)
+du 10 décembre 1990 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30b, 30c, 30d, 30h, al. 1, 39, al. 1, 45 et 46, al. 2, de la loi
@@ -901,9 +901,12 @@ Section 2
 Aménagement et exploitation
 
 Art. 3029
+
+Site, aménagement et fermeture définitive30
+
 Le site, l’aménagement et la fermeture définitive sont soumis aux dispositions de
 l’annexe 2. Les prescriptions sur l’enfouissement selon l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux30 sont réservées.
+concernant l’élimination des sous-produits animaux31 sont réservées.
 Art. 31
 
 Volume utile minimal
@@ -911,28 +914,29 @@ Volume utile minimal
 1 Les décharges contrôlées nouvellement aménagées doivent posséder un volume
 
 utile d’au moins:
+a.
 
 29
 30
+31
 
 12
 
-a.
-
 décharges contrôlées pour matériaux inertes et décharges contrôlées pour
 résidus stabilisés: 100 000 m3;
-
-b.
-
-décharges contrôlées bioactives: 500 000 m3.
-
 Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
 des sous-produits animaux (RS 916.441.22).
+Introduit par le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
 RS 916.441.22
 
 Traitement des déchets
 
+b.
+
 814.600
+
+décharges contrôlées bioactives: 500 000 m3.
 
 2 Les cantons peuvent autoriser l’aménagement de décharges contrôlées pour maté-
 
@@ -964,13 +968,16 @@ c.
 
 déchets infectieux;
 
-d.31 sous-produits animaux devant être éliminés conformément à l’ordonnance du
-23 juin 2004 concernant l’élimination des sous-produits animaux32;
+d.32
+
+sous-produits animaux devant être éliminés conformément à l’ordonnance du
+23 juin 2004 concernant l’élimination des sous-produits animaux33;
+
 e.
 
 déchets devant être traités conformément à la législation relative à la protection contre les radiations;
 
-f.33 déchets urbains, boues d’épuration, déchets de chantier combustibles et
+f.34 déchets urbains, boues d’épuration, déchets de chantier combustibles et
 autres déchets combustibles.
 Art. 33
 
@@ -978,32 +985,35 @@ Preuve de l’admissibilité
 
 1 Lors de la remise, le détenteur de déchets doit apporter la preuve que ses déchets
 
-sont admissibles dans la décharge contrôlée où il prévoit de les stocker définitivement. Pour les matériaux inertes et les résidus stabilisés ainsi que pour les déchets
-spéciaux, la preuve de l’admissibilité devra être fondée sur les résultats des analyses
-au sens de l’annexe 1.
+sont admissibles dans la décharge contrôlée où il prévoit de les stocker définitivement.35
 2 Si un détenteur a l’intention de remettre des résidus stabilisés ou des déchets spéciaux, il doit l’annoncer à l’avance au détenteur de la décharge contrôlée; ce faisant,
 il lui fournit également la preuve au sens de l’al. 1 et met à sa disposition des échantillons des déchets.
-3 Un détenteur remettant régulièrement des déchets d’un même type peut convenir
 
-avec le détenteur de la décharge contrôlée de la fréquence à laquelle il doit lui fournir
-la notification, la preuve de l’admissibilité, les résultats des analyses et les échantillons de déchets au sens des al. 1 et 2. Les exigences particulières figurant dans
-l’autorisation d’exploiter sont réservées.
-31
 32
 33
+34
+35
 
 Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
 des sous-produits animaux (RS 916.441.22).
 RS 916.441.22
 Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
 (RO 1996 905).
+Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
 
 13
 
 814.600
-Art. 34
 
 Protection de l'équilibre écologique
+
+3 Un détenteur remettant régulièrement des déchets d’un même type peut convenir
+
+avec le détenteur de la décharge contrôlée de la fréquence à laquelle il doit lui fournir
+la notification, la preuve de l’admissibilité, les résultats des analyses et les échantillons de déchets au sens des al. 1 et 2. Les exigences particulières figurant dans
+l’autorisation d’exploiter sont réservées.
+Art. 34
 
 Exploitation
 
@@ -1074,7 +1084,14 @@ type lui sont remis à intervalles rapprochés, il lui suffira de procéder à d
 3 Il doit stocker les déchets d’une manière appropriée et relever pour chaque livrai-
 
 son l’endroit où elle a été stockée.
+
+14
+
+Traitement des déchets
+
 Art. 36
+
+814.600
 
 Dispositions particulières applicables à l’exploitation
 de décharges contrôlées bioactives
@@ -1082,25 +1099,15 @@ de décharges contrôlées bioactives
 1 Le détenteur d’une décharge contrôlée bioactive doit stocker les déchets d’une
 
 manière appropriée.
-
-14
-
-Traitement des déchets
-
-814.600
-
 2 Il doit faire contrôler régulièrement par un spécialiste les installations de dégazage
 
 et se faire confirmer par écrit qu’elles fonctionnent correctement; le premier de ces
 contrôles est effectué lors de la mise en service de la décharge contrôlée.
 3 Il doit faire analyser au moins deux fois par an les gaz de décharge.
-4 Il doit stocker définitivement les mâchefers au sens de l’annexe 1, ch. 3, al. 1, let. b,
+4 ...36
+5 S’il stocke définitivement des résidus stabilisés (annexe 1, ch. 3, let. c), il est éga-
 
-de manière à rendre impossible tout transfert de substances des mâchefers vers
-d’autres déchets et inversement.
-5 S’il stocke définitivement des résidus stabilisés ou des déchets spéciaux (annexe 1,
-
-ch. 3, al. 1 et 2), il est également tenu de respecter les dispositions de l’art. 35.
+lement tenu de respecter les dispositions de l’art. 35. 37
 
 Chapitre 4
 
@@ -1139,6 +1146,20 @@ mesures de sécurité nécessaires sont prises, et qu’ils figurent dans le rè
 
 communiquer au moins une fois par an une copie à l’autorité.
 
+36
+37
+
+Abrogé par le ch. II de l'O du 11 nov. 2009, avec effet au 1er janv. 2010
+(RO 2009 6259).
+Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
+
+15
+
+814.600
+
+Protection de l'équilibre écologique
+
 Chapitre 5
 
 Installations d’incinération des déchets
@@ -1151,13 +1172,6 @@ des déchets urbains
 1 Le détenteur d’une installation d’incinération des déchets urbains doit aménager et
 
 exploiter son installation de façon que:
-
-15
-
-814.600
-
-Protection de l'équilibre écologique
-
 a.
 
 la chaleur produite lors de l’incinération soit récupérée;
@@ -1210,6 +1224,9 @@ de construction
 Le détenteur d’une installation d’incinération des déchets urbains n’est autorisé à
 remettre des mâchefers destinés à être utilisés comme matériau de construction
 (art. 13) que si:
+
+16
+
 a.
 
 ils répondent aux dispositions de l’art. 38, al. 1, let. b et c;
@@ -1218,6 +1235,10 @@ b.
 
 ils ont été humidifiés à la sortie du four et ont fait l’objet d’un stockage
 humide pendant au moins un mois;
+
+Traitement des déchets
+
+814.600
 
 c.
 
@@ -1232,16 +1253,9 @@ des déchets urbains
 
 de déchets spéciaux en installation d’incinération des déchets
 urbains n’est autorisée que si:
-
-16
-
-Traitement des déchets
-
-814.600
-
-a.34 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
+a.38 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
 l’annexe 1.1 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques (ORRChim)35 est inférieure à 50 ppm;
+aux produits chimiques (ORRChim)39 est inférieure à 50 ppm;
 b.
 
 leur teneur en halogènes liés à des composés organiques est inférieure à 1
@@ -1276,9 +1290,9 @@ des déchets spéciaux
 
 et exploiter son installation de façon que:
 
-34
+38
 
-35
+39
 
 a.
 
@@ -1295,17 +1309,6 @@ c.
 le transbordement et le stockage provisoire des déchets ne soient à l’origine
 d’aucune atteinte nuisible ou incommodante;
 
-d.
-
-le chargement de l’installation s’effectue sans libération d’effluents gazeux et
-sans entraîner de retours de flamme;
-
-e.
-
-des systèmes de sécurité permettent en cas de dérangement d’incinérer tous
-les déchets qui se trouvent dans la chambre de combustion et d’épurer les
-effluents gazeux.
-
 Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
 modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
 depuis le 1er août 2005 (RO 2005 2695).
@@ -1316,6 +1319,17 @@ RS 814.81
 814.600
 
 Protection de l'équilibre écologique
+
+d.
+
+le chargement de l’installation s’effectue sans libération d’effluents gazeux et
+sans entraîner de retours de flamme;
+
+e.
+
+des systèmes de sécurité permettent en cas de dérangement d’incinérer tous
+les déchets qui se trouvent dans la chambre de combustion et d’épurer les
+effluents gazeux.
 
 2 Il doit par ailleurs:
 
@@ -1379,6 +1393,10 @@ immédiatement les mesures nécessaires.
 
 nement, elle ordonne l’arrêt de l’incinération.
 
+18
+
+Traitement des déchets
+
 Chapitre 6
 
 Installations de compostage
@@ -1387,15 +1405,10 @@ Art. 43
 
 Site et aménagement
 
-Les installations de compostage où sont valorisées annuellement plus de 100 t de
-déchets compostables sont soumises aux dispositions suivantes:
-
-18
-
-Traitement des déchets
-
 814.600
 
+Les installations de compostage où sont valorisées annuellement plus de 100 t de
+déchets compostables sont soumises aux dispositions suivantes:
 a.
 
 elles ne peuvent être aménagées à l’intérieur des zones de protection des
@@ -1431,8 +1444,8 @@ c.
 faire analyser au moins une fois par an la teneur du compost en métaux
 lourds et en nutriments.
 
-2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim36, le détenteur
-doit en informer l’autorité.37
+2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim40, le détenteur
+doit en informer l’autorité.41
 3 Si des circonstances particulières l’exigent, l’autorité demande que les analyses au
 
 sens de l’al. 1, let. c, soient effectuées plus fréquemment.
@@ -1451,8 +1464,8 @@ pour ce faire un délai approprié.
 deux ans au plus, l’autorité ordonne la fermeture de l’installation. En cas d’urgence,
 elle en ordonne la fermeture immédiatement.
 
-36
-37
+40
+41
 
 RS 814.81
 Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
@@ -1471,9 +1484,9 @@ Section 1
 Dispositions finales
 Exécution
 
-Art. 4638
+Art. 4642
 
-Compétences de la Confédération et des cantons39
+Compétences de la Confédération et des cantons43
 
 1 Les
 
@@ -1484,14 +1497,14 @@ l’exécution à la Confédération.
 
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
 légales sur l’obligation de garder le secret sont réservées.
-Art. 46a40
+Art. 46a44
 
 Géoinformation
 
 L’office prescrit les modèles de géodonnées et les modèles de représentation
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation41.
+l’ordonnance du 21 mai 2008 sur la géoinformation45.
 
 Section 2
 
@@ -1499,7 +1512,7 @@ Modification du droit en vigueur
 
 Art. 47
 1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)42 est modifiée comme il suit:
+(ODS)46 est modifiée comme il suit:
 Modification d’une expression
 Aux art. 1, al. 1, 3 et 30, al. 1, «annexe 3» est remplacé par «annexe 2».
 Art. 1, al. 4
@@ -1507,11 +1520,11 @@ Art. 1, al. 4
 Art. 2, al. 1, let. a et g
 …
 
-38
-39
-40
-41
 42
+43
+44
+45
+46
 
 20
 
@@ -1554,10 +1567,10 @@ Abrogé
 Annexe 3, ch. 22, catégorie 13, codes 3210, 3212 et 3250
 …
 L’annexe 3 devient l’annexe 2
-2. L’ordonnance du 9 juin 1986 sur les substances43 est modifiée comme il suit:
+2. L’ordonnance du 9 juin 1986 sur les substances47 est modifiée comme il suit:
 Annexe 4.3, ch. 3, al. 2, let. c
 …
-43
+47
 
 [RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
 1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
@@ -1574,7 +1587,7 @@ Protection de l'équilibre écologique
 Annexe 4.10, ch. 32, al. 2 et 3
 …
 3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
-l’environnement (OEIE)44 est modifiée comme il suit:
+l’environnement (OEIE)48 est modifiée comme il suit:
 Annexe, nos 40.4, 40.5 et 40.6
 …
 
@@ -1582,7 +1595,7 @@ Section 3
 
 Dispositions transitoires
 
-Art. 48 à 5045
+Art. 48 à 5049
 Art. 51
 
 Nouvelles décharges contrôlées
@@ -1590,7 +1603,7 @@ Nouvelles décharges contrôlées
 Une fois établi le plan de gestion des déchets, mais au plus tard à partir du 1er février
 1996, les cantons ne peuvent plus autoriser l’aménagement de nouvelles décharges
 contrôlées qu’à la condition que celles-ci y figurent déjà.
-Art. 5246
+Art. 5250
 Art. 53
 
 Autorisation d’exploiter délivrée pour une décharge
@@ -1598,9 +1611,9 @@ contrôlée existante
 
 1 L’autorité délivre une autorisation d’exploiter au sens de l’art. 27 si:
 
-44
-45
-46
+48
+49
+50
 
 22
 
@@ -1644,8 +1657,8 @@ Traitement des déchets
 
 l’autorisation d’exploiter, mais en imposant au détenteur un délai de trois ans au plus
 pour remplir les conditions au sens de l’al. 1, let. f.
-Art. 53a47
-Art. 54 à 5748
+Art. 53a51
+Art. 54 à 5752
 
 Section 4
 
@@ -1654,9 +1667,9 @@ Entrée en vigueur
 Art. 58
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-47
+51
 
-48
+52
 
 Introduit par le ch. I de l’O du 14 fév. 1996 (RO 1996 905). Abrogé par le ch. IV 32 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
@@ -1670,8 +1683,8 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Protection de l'équilibre écologique
 
-Annexe 149
-(art. 32)
+Annexe 153
+(art. 22 et 32)
 
 Déchets admissibles en décharge contrôlée
 1
@@ -1696,130 +1709,149 @@ résidus vitrifiés au sens du ch. 13.
 
 Matériaux inertes
 
-Sont considérés comme des matériaux inertes les déchets dont il a été prouvé à l’aide
-d’analyses chimiques que:
+1 Sont considérés comme matériaux inertes, pour autant que rien n’indique qu’ils
 
-49
-
-24
-
+sont pollués par d’autres déchets, les déchets suivants:
 a.
 
-la matière sèche qui les compose est constituée pour au moins 95 % poids de
-composés minéraux tels que silicates, carbonates ou aluminates;
+matériaux charriés retirés des eaux;
 
 b.
 
-la teneur en métaux lourds n’excède pas les valeurs limites suivantes:
-Métaux lourds
+gravillons de route;
+
+c.
+
+cendres du foyer issues de l’incinération de bois à l’état naturel provenant
+des scieries; la part de cendres dans la décharge contrôlée pour matériaux
+inertes ne doit pas dépasser 5 % (en poids) de la quantité annuelle de déchets
+stockés;
+
+d.
+
+verre plat et verre d’emballage;
+
+e.
+
+déchets provenant de la fabrication de produits en céramique, tuiles, carrelage et grès (après cuisson).
+
+2 Les autres déchets sont considérés comme matériaux inertes lorsqu’il a été prouvé
+
+que:
+a.
+
+la matière sèche qui les compose est constituée pour au moins 95 % (en
+poids) de composés minéraux tels que silicates, carbonates ou aluminates;
+
+b.
+
+ils n’excèdent pas les valeurs limites (teneurs totales) suivantes:
+Substance
+
+Arsenic
+Antimoine
+Plomb
+Cadmium
+53
+
+24
 
 mg/kg de déchets
 (matière sèche)
 
-Cadmium
-Cuivre
-Mercure
-Nickel
-Plomb
-Zinc
-
+30
+30
+500
 10
-500
-2
-500
-500
-1000
 
-c.
-
-lorsqu’un échantillon de déchets broyés (granulométrie maximale: 5 mm) est
-soumis à une extraction à l’eau avec dix fois son poids d’eau distillée, la
-quantité de matière dissoute n’excède pas 5 g par kg de matière sèche.
-
-d.
-
-l’analyse du lixiviat des déchets révèle que les valeurs limites applicables
-aux substances figurant dans les tableaux suivants ne sont pas dépassées.
-Cette analyse consiste en deux tests distincts. Pour effectuer le test no 1, on
-
-Mise à jour par le ch. II de l’O du 14 fév. 1996 (RO 1996 905), le ch. I de l’O du
-8 juin 2007 (RO 2007 2929) et le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la
-taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
-(RS 814.681).
+Nouvelle teneur selon le ch. III al. 1 de l'O du 11 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6259).
 
 814.600
 
 Traitement des déchets
 
-utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.50 Il n’est pas nécessaire de vérifier
-que sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au
-vu de la composition et de l’origine des déchets, que leur dépassement est
-impossible. L’office édicte des directives sur la manière d’effectuer les tests.
-Test no 1
 Substance
 
-Valeur limite
+mg/kg de déchets
+(matière sèche)
 
-Aluminium
-Arsenic
-Baryum
-Plomb
-Cadmium
-Chrome-III
-Cobalt
+Chrome total
+Chrome VI
 Cuivre
 Nickel
 Mercure
 Zinc
-Etain
+Hydrocarbures chlorés volatils*
+Biphényles polychlorés (PCB)**
+Hydrocarbures aliphatiques C5 à C10***
+Hydrocarbures aliphatiques C10 à C40
+Hydrocarbures aromatiques monocycliques (BTEX)****
+Benzène
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+COT
 
-1,0 mg/l
-0,01 mg/l
-0,5 mg/l
-0,1 mg/l
-0,01 mg/l
-0,05 mg/l
-0,05 mg/l
-0,2 mg/l
-0,2 mg/l
-0,005 mg/l
-1,0 mg/l
-0,2 mg/l
+500
+0,1
+500
+500
+2
+1 000
+1
+1
+10
+500
+10
+1
+25
+3
+20 000
 
-Test no 2
+*
+**
+***
+****
+*****
+
+∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane,
+tétrachlorométhane, cis-1,2-dichloroéthylène, 1,1,1-trichloroéthane,
+trichloroéthylène (Tri), tétrachloroéthylène (Per)
+∑6 congénères PCB × 4,3: n° 28, 52, 101, 138, 153, 180
+∑HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le
+n-décane, multipliée par le facteur de réponse du n-hexane, moins ∑BTEX
+∑BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
+∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
+phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène,
+chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène,
+dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
+
+c.
+
+la part de sels solubles dans les déchets non traités ne dépasse pas 0,5 % en
+poids;
+
+d.
+
+l’analyse du lixiviat des déchets révèle que les valeurs limites applicables
+aux substances figurant dans le tableau ci-dessous ne sont pas dépassées.
+Cette analyse consiste en un test de lixiviation d’une durée de 24 heures avec
+de l’eau distillée.
 Substance
 
 Valeur limite
 
 Ammoniac/ammonium
-0,5 mg N/l
-Cyanures
-0,01 mg CN/l
-Chrome-VI
-0,01 mg/l
 Fluorures
-1,0 mg/l
 Nitrites
-0,1 mg/l
-Sulfites
-0,1 mg/l
-Sulfures
-0,01 mg/l
-Phosphates
-1,0 mg P/l
-Carbone organique dissous (DOC) 20,0 mg C/l
-Hydrocarbures
-0,5 mg/l
-Composés organochlorés, lipophiles, 0,01 mg Cl/l
-peu volatils
-Solvants chlorés
-0,01 mg Cl/l
-pH
-6–12
+Carbone organique dissous (DOC)
+Cyanure (libre)
 
-50
-
-RO 1991 628
+0,5 mg N/l
+2,0 mg/l
+1,0 mg/l
+20,0 mg C/l
+0,02 mg CN-/l
 
 25
 
@@ -1840,20 +1872,27 @@ les déchets ne sont pas mélangés avec des déchets spéciaux;
 
 b.
 
-les déchets sont constitués pour au moins 95 pour cent poids de pierres ou de
-matières minérales telles que béton, tuiles, fibrociment, verre, gravats ou
-déblais provenant de la réfection de routes;
+les déchets ne contiennent pas de matériaux bitumineux de démolition dont
+la teneur en hydrocarbures aromatiques polycycliques (HAP) dépasse
+250 mg par kg;
 
 c.
 
 les métaux, les matières plastiques, le papier, le bois et les textiles en ont
-préalablement été retirés dans la mesure où le permettent l’état de la technique et les conditions d’exploitation, et pour autant que cela soit économiquement supportable.
+préalablement été retirés conformément à l’état de la technique;
 
-2 Le stockage définitif en décharge contrôlée pour matériaux inertes de matériaux
+d.
 
-d’excavation et de déblais de découverte et de percement non pollués est autorisé
-uniquement dans la mesure où il n’est pas possible de les utiliser pour des remises en
-culture.
+les déchets sont constitués pour au moins 95 % (en poids) de pierres ou de
+matières minérales telles que béton, tuiles, amiante-ciment, verre, briques ou
+déblais provenant de la réfection de routes.
+
+2 Les matériaux d’excavation et les déblais de découverte et de percement doivent
+
+satisfaire aux exigences du ch. 11, al. 2 et ne peuvent être stockés définitivement que
+s’il n’est pas possible de les valoriser. Pour les matériaux d’excavation et les déblais
+de découverte et de percement non pollués, il n’est pas nécessaire de contrôler que
+les exigences définies au ch. 11, al. 2 sont respectées.
 
 13
 
@@ -1867,14 +1906,13 @@ n’est autorisé que si:
 a.
 
 les déchets vitrifiés résultent d’un processus qui produit une masse fondue
-homogène. C’est généralement le cas lorsque la masse fondue atteint une
+homogène; c’est généralement le cas lorsque la masse fondue atteint une
 température minimale de 1200 °C;
 
 b.
 
-la teneur en oxyde de silicium est de 25 % poids au minimum et le rapport
-pondéral entre l’oxyde de silicium et l’oxyde de calcium est de 0,54 au
-minimum;
+la teneur en oxyde de silicium est de 25 % en poids au minimum et le rapport
+pondéral entre l’oxyde de silicium et l’oxyde de calcium est de 0,54 au minimum;
 
 c.
 
@@ -1884,22 +1922,25 @@ d.
 
 la solubilité des résidus vitrifiés est assez faible pour que, s’ils sont lixiviés à
 90 °C pendant trois jours, les concentrations obtenues dans le lixiviat soient
-inférieures à 12 mg/l pour le silicium et à 15 mg/l pour le calcium. Le test de
+inférieures à 12 mg/l pour le silicium et à 15 mg/l pour le calcium; le test de
 lixiviation est effectué sur la fraction de résidus vitrifiés moulus dont la taille
-se situe entre 100 et 125 μm. L’analyse porte sur 50 mg de résidus moulus
+se situe entre 100 et 125 μm; l’analyse porte sur 50 mg de résidus moulus
 dissous dans 100 ml d’eau;
 
 e.
 
-les métaux contenus dans les déchets sous forme de particules sont récupérés, conformément à l’état de la technique, avant, pendant ou après l’application du processus thermique;
+les métaux contenus dans les déchets sous forme particulaire sont récupérés,
+conformément à l’état de la technique, avant, pendant ou après l’application
+du processus thermique;
+
+f.
+
+la teneur en métaux lourds des résidus vitrifiés n’excède pas les valeurs limites suivantes:
 
 814.600
 
 Traitement des déchets
 
-f.
-
-la teneur en métaux lourds des résidus vitrifiés n’excède pas les valeurs limites suivantes:
 Métal lourd
 
 Valeur limite
@@ -1918,9 +1959,10 @@ Zinc
 500 mg/kg
 6000 mg/kg
 
-Dans le cadre de l’autorisation d’exploiter, l’autorité peut, en accord avec
-l’office fédéral, admettre de cas en cas des teneurs en métaux lourds supérieures si la vitrification est plus respectueuse de l’environnement que ne le
-serait un autre mode d’élimination;
+Dans le cadre de l’autorisation d’exploiter, l’autorité peut, au cas par cas et
+en accord avec l’OFEV, admettre des teneurs en métaux lourds supérieures si
+la vitrification est plus respectueuse de l’environnement que ne le serait un
+autre mode d’élimination;
 g.
 
 2
@@ -1929,38 +1971,63 @@ les résidus vitrifiés sont stockés de manière à exclure tout échange de su
 
 Décharges contrôlées pour résidus stabilisés
 
-1 Sous réserve de l’al. 7, seul est autorisé en décharge contrôlée pour résidus stabili-
+Seul est autorisé en décharge contrôlée pour résidus stabilisés le stockage définitif
+de:
+a.
 
-sés le stockage définitif de résidus stabilisés. Sont considérés comme résidus stabilisés les déchets qui sont conformes aux dispositions des al. 2 à 6.
-2 La composition chimique d’au moins 95 % poids de la matière sèche des déchets
+résidus stabilisés au sens du ch. 21;
 
-doit avoir été déterminée, si nécessaire au moyen d’analyses chimiques.
-3 Il doit être prouvé à l’aide d’analyses chimiques que:
+b.
 
-a. les déchets ne contiennent pas plus de 50 g de carbone organique et plus de
-10 mg de composés organochlorés lipophiles à point d’ébullition élevé par kg de
-matière sèche;
-b. lorsqu’un échantillon de déchets broyés (granulométrie maximale: 5 mm) est
-soumis à une extraction à l’eau avec dix fois son poids d’eau distillée, la quantité
-de matière dissoute n’excède pas 50g par kg de matière sèche;
-c. les déchets possèdent un pouvoir de neutralisation (alcalinité) d’au moins 1 mol
-par kg de matière sèche, à moins qu’il ne soit apporté la preuve qu’ils ne peuvent
-réagir au contact d’un acide dilué;
-d. mis en contact avec d’autres résidus stabilisés, de l’eau ou de l’air, les déchets ne
-peuvent produire ni gaz, ni substances très solubles dans l’eau.
-4 Le lixiviat des déchets doit être soumis à une analyse chimique, consistant en deux
-tests distincts, qui doit faire apparaître que les valeurs limites applicables aux substances figurant dans les tableaux suivants ne sont pas dépassées. Pour effectuer le
-test no 1, on utilise comme agent de lixiviation de l’eau saturée en continu de gaz
-carbonique, pour le test no 2, de l’eau distillée. Il n’est pas nécessaire de vérifier que
+déchets admissibles en décharge contrôlée bioactive (ch. 3), s’ils sont stockés
+dans des compartiments séparés, de telle sorte à prévenir tout échange de
+substances avec d’autres déchets et si les compartiments remplissent les
+conditions posées au dégazage des décharges bioactives;
 
+c.
+
+déchets admissibles en décharge contrôlée pour matériaux inertes (ch. 1).
+
+21
+
+Résidus stabilisés
+
+1 Sont considérés comme résidus stabilisés, pour autant qu’ils soient conformes aux
+
+dispositions des al. 2 et 3, les déchets suivants:
+a.
+
+cendres volantes stabilisées aux liants hydrauliques;
+
+b.
+
+cendres volantes traitées par lavage acide;
+
+c.
+
+résidus métallifères, inorganiques et difficilement solubles, tels que boues
+d’hydroxydes provenant de la galvanoplastie ou gâteaux de filtration provenant du traitement des eaux usées issues des usines d’incinération des ordures ménagères.
+
+2 Il doit être prouvé:
+
+a.
+
+que la part de sels solubles dans les déchets ne dépasse pas 3 % en poids;
+
+b.
+
+que, mis en contact avec d’autres déchets, de l’eau ou de l’air, les déchets ne
+peuvent produire ni gaz, ni substances facilement solubles dans l’eau;
 27
 
 814.600
+c.
 
 Protection de l'équilibre écologique
 
-sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au vu de la
-composition et de l’origine des déchets, que leur dépassement est impossible. L’office édicte des directives sur la manière d’effectuer les tests.
+que l’analyse du lixiviat des déchets révèle que les valeurs limites applicables aux substances figurant dans le tableau ci-dessous ne sont pas dépassées.
+Cette analyse consiste en deux tests distincts. Pour effectuer le test n° 1, on
+utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.
 Test no 1
 Substance
 
@@ -1971,7 +2038,7 @@ Arsenic
 Baryum
 Plomb
 Cadmium
-Chrome-III
+Chrome III
 Cobalt
 Cuivre
 Nickel
@@ -1993,130 +2060,124 @@ Etain
 2,0 mg/l
 
 Test no 2
+
+d.
+
 Substance
 
 Valeur limite
 
 Ammoniac/ammonium
-Cyanures
-Chrome-VI
+Cyanure (libre)
+Chrome VI
 Fluorures
 Nitrites
 Sulfites
 Sulfures
 Phosphates
-Carbone organique dissous (DOC)
-Demande biochimique en oxygène
-(DBO5)
-Hydrocarbures
-Composés organochlorés, lipophiles,
-peu volatils
-Solvants chlorés
+Carbone organique dissous (COD)
 pH
 
-5,0
-0,1
-0,1
-10,0
-1,0
-1,0
-0,1
-10,0
-50,0
-10,0
+5,0 mg N/l
+0,1 mg CN-/l
+0,1 mg/l
+10,0 mg/l
+1,0 mg/l
+1,0 mg/l
+0,1 mg/l
+10,0 mg P/l
+20,0 mg C/l
+6–12
+
+que, dans un test de toxicité utilisant des bactéries (p. ex. test de respiration,
+test des boues activées), les lixiviats au sens de la let. c ne sont pas toxiques
+ou que la composition et l’origine des déchets permettent d’exclure un effet
+toxique.
+
+3 Pour les déchets au sens de l’al. 1, let. c, il doit en outre être prouvé que leur teneur
+
+en substances organiques ne dépasse pas les valeurs limites (teneurs totales) suivantes:
 
 28
 
-mg N/l
-mg CN/l
-mg/l
-mg/l
-mg/l
-mg/l
-mg/l
-mg P/l
-mg C/l
-mg O2/l
-
-5,0 mg /l
-0,05 mg C1/l
-0,1 mg C1/l
-6–12
+814.600
 
 Traitement des déchets
 
-814.600
+Substance
 
-5 Il doit être prouvé:
+mg/kg de déchets
+(matière sèche)
 
-a.
+Hydrocarbures chlorés volatils*
+Biphényles polychlorés (PCB)**
+Hydrocarbures aliphatiques C5 à C10***
+Hydrocarbures aliphatiques C10 à C40
+Hydrocarbures aromatiques monocycliques (BTEX)****
+Benzène
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+COT
 
-au moyen d’un test de toxicité bactérienne (p. ex. test de respiration, test des
-boues activées), que les lixiviats au sens de l’al. 4 ne sont pas toxiques, ou
+1
+1
+10
+500
+10
+1
+25
+3
+20 000
 
-b.
-
-au vu de la composition et de l’origine des déchets, que ceux-ci ne peuvent
-être toxiques.
-
-6 L’autorité peut renforcer les valeurs limites au sens de l’al. 3, let. a et b, pour des
-
-déchets de même type remis par un détenteur si:
-a.
-
-le détenteur en remet plus de 500t par an;
-
-b.
-
-l’état de la technique et les conditions d’exploitation le lui permettent et que
-cela soit pour lui économiquement supportable.
-
-7 L’autorité peut autoriser le détenteur d’une décharge contrôlée pour résidus stabili-
-
-sés à stocker définitivement des déchets admissibles en décharge bioactive selon le
-ch. 3, al. 1, si:
-a.
-
-il les stocke dans des compartiments séparés, de manière à rendre impossible
-tout transfert de substances de ces déchets vers d’autres déchets et inversement;
-
-b.
-
-ces compartiments remplissent les conditions posées à l’évacuation des eaux,
-au dégazage et à la fermeture définitive des décharges bioactives.
+*, **, ***, ****, ***** explications selon ch. 11, al. 2, let. b
 
 3
 
 Décharges contrôlées bioactives
 
-1 Sous réserve des al. 2 et 3, seul est autorisé en décharge contrôlée bioactive le stockage définitif des déchets suivants:
-
+Seul est autorisé en décharge contrôlée bioactive le stockage définitif de:
 a.
 
-déchets admissibles en décharge contrôlée pour matériaux inertes51 (ch. 1);
+matériaux bioactifs au sens du ch. 31;
 
 b.
 
-mâchefers provenant d’usines d’incinération des déchets urbains, et mâchefers possédant des propriétés analogues;
+déchets admissibles au sens du ch. 32, s’ils sont stockés dans des compartiments séparés, de telle sorte à prévenir tout échange de substances avec
+d’autres déchets (compartiments pour mâchefers);
 
 c.
 
-déchets de chantier non combustibles;
+déchets admissibles en décharge contrôlée pour résidus stabilisés (ch. 2),
+s’ils sont stockés dans des compartiments séparés, de telle sorte à prévenir
+tout échange de substances avec d’autres déchets (compartiments pour résidus stabilisés);
 
 d.
 
-autres déchets, lorsque leur composition, leur solubilité dans l’eau et leur
-comportement sont comparables à ceux des déchets au sens des let. a à c, et à
-l’exclusion des déchets spéciaux.
+matériaux inertes au sens du ch. 11 et déchets de chantier au sens du ch. 12, à
+l’extérieur des compartiments pour mâchefers.
 
-2 L’autorité peut autoriser le détenteur d’une décharge contrôlée bioactive à stocker
+31
 
-définitivement des résidus stabilisés au sens du ch. 2 s’il les stocke dans des compartiments séparés, de manière à rendre impossible tout transfert de substances des
-résidus stabilisés vers d’autres déchets et inversement.
+Matériaux bioactifs
 
-51
+1 Sont considérés comme matériaux bioactifs:
 
-RO 1991 1370
+a.
+
+résidus issus du traitement des déchets de dessablage provenant du nettoyage
+des canalisations ainsi que du traitement des boues résultant du curage de
+dépotoirs de routes;
+
+b.
+
+déchets résultant d’inondations ou d’incendies, s’ils ont au moins fait l’objet
+d’un tri sommaire et qu’une autre forme d’élimination n’est pas possible à
+des coûts raisonnables;
+
+c.
+
+fractions fines non combustibles issues des résidus provenant du traitement
+mécanique des déchets de chantier;
 
 29
 
@@ -2124,28 +2185,244 @@ RO 1991 1370
 
 Protection de l'équilibre écologique
 
-3 A titre exceptionnel, l’autorité peut autoriser le détenteur d’une décharge contrôlée
+d.
 
-bioactive à stocker définitivement une quantité limitée d’un déchet spécial donné, si:
+matériaux bitumineux de démolition dont la teneur en hydrocarbures aromatiques polycycliques (HAP) dépasse 250 mg par kg;
+
+e.
+
+déchets de chantier non combustibles issus de matériaux composites.
+
+2 Les
+
+autres déchets sont considérés comme matériaux bioactifs lorsqu’il a été
+prouvé:
+a.
+
+qu’ils n’excèdent pas les valeurs limites (teneurs totales) suivantes:
+Substance
+
+mg/kg de déchets
+(matière sèche)
+
+Arsenic
+Antimoine
+Plomb
+Cadmium
+Chrome total
+Chrome VI
+Cuivre
+Nickel
+Mercure
+Zinc
+Hydrocarbures chlorés volatils*
+Biphényles polychlorés (PCB)**
+Hydrocarbures aliphatiques C5 à C10***
+Hydrocarbures aliphatiques C10 à C40
+Hydrocarbures aromatiques monocycliques (BTEX)****
+Benzène
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+COT
+
+50
+50
+2 000
+10
+1 000
+0,5
+5 000
+1 000
+5
+5 000
+5
+10
+100
+5 000
+100
+1
+250
+10
+50 000
+
+*, **, ***, ****, ***** explications selon ch. 11, al. 2, let. b
+
+L’autorité peut admettre, au cas par cas, une teneur plus élevée en carbone
+organique total (COT), si le carbone contenu dans les déchets est présent
+sous forme de polymères insolubles. Ceci est démontré lorsqu’aucune des
+valeurs de concentration définies dans l’annexe 1 de l’ordonnance du 26 août
+1998 sur l’assainissement des sites pollués54 n’est dépassée dans le lixiviat
+des déchets.
+
+54
 
 30
 
-a.
-
-il n’est pas possible de valoriser ou de traiter autrement ce déchet;
-
 b.
 
-sa quantité et sa composition chimique ont été notifiées préalablement;
+que la part de sels solubles dans les déchets non traités ne dépasse pas 5 % en
+poids.
 
 c.
 
-il a été prouvé que sa composition, sa solubilité dans l’eau et son comportement sont comparables à ceux des déchets au sens de l’al. 1, let. a à c.
+l’analyse du lixiviat des déchets révèle que la valeur limite de 0,3 mg de cyanure (libre) par l n’est pas dépassée. Cette analyse consiste en un test de lixiviation d’une durée de 24 heures avec de l’eau distillée.
+
+RS 814.680
+
+814.600
+
+Traitement des déchets
+
+32
+
+Déchets admissibles dans les compartiments
+pour mâchefers
+
+1 Peuvent être stockés définitivement dans les compartiments pour mâchefers les
+
+déchets suivants:
+a.
+
+mâchefers provenant d’installations d’incinération des déchets urbains, pour
+autant que les métaux non ferreux sous forme particulaire en aient été préalablement récupérés conformément à l’état de la technique, mais au moins
+de telle sorte que leur proportion restante ne dépasse pas 1,5 % (en poids) des
+mâchefers; pour déterminer la teneur en métaux non ferreux sous forme particulaire, les mâchefers sont moulus jusqu’à une granulométrie de 2 mm;
+
+b.
+
+verre provenant d’écrans après retrait intégral du revêtement;
+
+c.
+
+résidus vitrifiés au sens du ch. 13;
+
+d.
+
+mâchefers provenant d’installations d’incinération des déchets spéciaux,
+pour autant qu’ils satisfassent aux exigences définies à l’art. 41, al. 1, let. a;
+
+e.
+
+cendres volantes traitées par lavage acide.
+
+2 Les revêtements de fours, les boues d’hydroxydes de calcium et d’aluminium, les
+
+boues de meulage, les sables et les mâchefers de fonderies ayant subi la coulée, les
+cendres du foyer provenant de l’incinération de bois ou de boues d’épuration ainsi
+que les matériaux minéraux non combustibles provenant des buttes pare-balles
+peuvent être stockés définitivement, lorsqu’il a été prouvé que:
+a.
+
+ils n’excèdent pas les valeurs limites (teneurs totales) suivantes:
+Substance
+
+mg/kg de déchets
+(matière sèche)
+
+Arsenic
+Antimoine
+Plomb
+Cadmium
+Chrome total
+Chrome VI
+Cuivre
+Nickel
+Mercure
+Zinc
+Hydrocarbures chlorés volatils*
+Biphényles polychlorés (PCB)**
+Hydrocarbures aliphatiques C5 à C10***
+Hydrocarbures aliphatiques C10 à C40
+Hydrocarbures aromatiques monocycliques (BTEX)****
+Benzène
+
+50
+50
+2 000
+10
+1 000
+0,5
+5 000
+1 000
+5
+5 000
+1
+1
+10
+500
+10
+1
+
+31
+
+814.600
+
+Protection de l'équilibre écologique
+
+Substance
+
+mg/kg de déchets
+(matière sèche)
+
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+COT
+
+25
+3
+20 000
+
+*, **, ***, ****, ***** explications selon ch. 11, al. 2, let. b
+
+b.
+
+4
+
+l’analyse du lixiviat des déchets révèle que la valeur limite de 0,02 mg de
+cyanure (libre) par l n’est pas dépassée. Cette analyse consiste en un test de
+lixiviation d’une durée de 24 heures avec de l’eau distillée.
+
+Preuve
+
+1 Pour fournir les preuves exigées en vertu des ch. 1 à 3, le détenteur des déchets
+
+peut, avec l’accord des autorités, limiter les analyses chimiques aux substances pour
+lesquelles il est vraisemblable de supposer une contamination des déchets en raison
+du type et la provenance de ces derniers.
+2 Si une preuve de la composition des déchets doit être fournie au sens des ch. 1 à 3,
+
+mais que, pour certaines substances dangereuses pour l’environnement, ces dispositions ne prévoient pas de valeurs limites, l’autorité détermine ces dernières, au cas
+par cas et en accord avec l’OFEV, selon les prescriptions de la législation sur la
+protection de l’environnement et des eaux.
+3 L’OFEV édicte des directives sur:
+
+5
+
+a.
+
+la manière d’effectuer les tests de lixiviation selon les ch. 11, al. 2, let d, 21,
+al. 2, let. c, 31, al, 2, let. c et 32, al. 2, let. b;
+
+b.
+
+la méthode pour déterminer la teneur en métaux non ferreux sous forme particulaire dans les mâchefers provenant d’installations d’incinération des déchets urbains; et
+
+c.
+
+la manière de déterminer au cas pas cas les valeurs limites au sens de l’al. 2.
+
+Disposition transitoire
+
+Les mâchefers provenant d’installations d’incinération des déchets urbains, qui ne
+satisfont pas aux exigences posées à la récupération des métaux non ferreux sous
+forme particulaire selon le ch. 32, al. 1, let. a, peuvent être stockés dans les compartiments pour mâchefers jusqu’au 31 décembre 2012.
+
+32
 
 Traitement des déchets
 
 814.600
-Annexe 252
+Annexe 255
 (art. 30)
 
 Dispositions applicables au site, à l’aménagement
@@ -2183,7 +2460,7 @@ ces eaux. L’al. 5 est réservé.
 
 zones attenantes aux eaux souterraines exploitables selon l’al. 4 dans les cas suivants:
 
-52
+55
 
 a.
 
@@ -2193,16 +2470,16 @@ d’une épaisseur d’au moins 2 m (coefficient de perméabilité moyen k de
 
 b.
 
-le sous-sol est amélioré par la mise en place d’au moins trois couches de
-pose minérales homogènes appliquées l’une après l’autre selon les règles de
+le sous-sol est amélioré par la mise en place d’au moins trois couches de pose minérales homogènes appliquées l’une après l’autre selon les règles de
 l’art du génie civil, dont l’épaisseur totale est d’au moins 60 cm (coefficient
 de perméabilité moyen k de 1,0 × 10-8 m/s au plus).
 
-Mise à jour selon le ch. I de l’O du 8 juin 2007 (RO 2007 2929) et le ch. II 1 de l’annexe à
-l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés,
-en vigueur depuis le 1er janv. 2009 (RS 814.681).
+Mise à jour selon le ch. I de l’O du 8 juin 2007 (RO 2007 2929), le ch. II 1 de l’annexe à
+l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés
+(RS 814.681) et le ch. III al. 2 de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
 
-31
+33
 
 814.600
 
@@ -2252,17 +2529,18 @@ Etanchéification
 1 Les décharges contrôlées bioactives ou les décharges contrôlées pour résidus stabi-
 
 lisés seront étanchées au fond et sur les talus.
-2 Lorsqu’une décharge contrôlée bioactive ou une décharge contrôlée pour résidus
+2 Lorsqu’une
 
-stabilisés est aménagée par étapes, chaque étape sera étanchée séparément. Cette
-disposition s’applique également aux compartiments pour résidus stabilisés, stockés
-en décharge contrôlée bioactive (annexe 1, ch. 3, al. 2).
+décharge contrôlée pour résidus stabilisés, une décharge contrôlée
+bioactive, ou des compartiments de décharges de ce type sont aménagés par étapes,
+chaque partie construite lors d’une étape sera étanchée pour elle-même.
+
 3 L’étanchéification doit empêcher à long terme toute infiltration dans le sous-sol des
 eaux de lixiviation; il sera tenu compte de la qualité du sous-sol, de l’inclinaison du
 fond et des talus de la décharge contrôlée ainsi que des caractéristiques de la couche
 de drainage. En règle générale, l’une des étanchéifications suivantes sera suffisante:
 
-32
+34
 
 Traitement des déchets
 
@@ -2324,24 +2602,22 @@ sous l’étanchéification: un système de drainage au sens des let. a et b, si
 l’eau en provenance du sous-sol ou des côtés risque de pénétrer dans la
 décharge contrôlée.
 
-3 Si la décharge contrôlée est aménagée en plusieurs étapes, chaque étape devra dis-
+3 Lorsqu’une décharge ou des compartiments de décharge sont aménagés par étapes,
 
-poser d’un système de drainage indépendant qui pourra être contrôlé séparément.
-Cette disposition s’applique également aux compartiments pour résidus stabilisés
-stockés en décharge contrôlée bioactive (annexe 1, ch. 3, al. 2).
+chaque partie construite lors d’une étape devra disposer d’un système de drainage
+indépendant qui pourra être contrôlé séparément.
 4 Les conduites de drainage devront être disposées de façon qu’après stabilisation des
 
 tassements, elles présentent une inclinaison de 2 pour cent au moins.
+5 Les conduites principales et autres éléments importants du système de drainage
 
-33
+devront à tout moment pouvoir être contrôlés et faire l’objet de travaux d’entretien.
+35
 
 814.600
 
 Protection de l'équilibre écologique
 
-5 Les conduites principales et autres éléments importants du système de drainage
-
-devront à tout moment pouvoir être contrôlés et faire l’objet de travaux d’entretien.
 6 Les eaux de lixiviation qui ont été collectées et évacuées devront être déversées
 
 dans un exutoire ou dans une station d’épuration des eaux usées, après avoir fait si
@@ -2374,8 +2650,8 @@ décharge contrôlée, de manière à garantir le respect des valeurs limites d�
 Si la décharge contrôlée est aménagée en plusieurs étapes, chaque étape devra disposer d’installations de dégazage pouvant être réglées et contrôlées individuellement.
 2 Les décharges contrôlées pour résidus stabilisés et les compartiments pour résidus
 
-stabilisés stockés en décharge contrôlée bioactive (annexe 1, ch. 3, al. 2) disposeront
-d’installations telles que collecteurs ou syphons disposés le long des conduites de
+stabilisés stockés en décharge contrôlée bioactive (annexe 1, ch. 3, let. c) disposeront
+d’installations telles que collecteurs ou siphons disposés le long des conduites de
 drainage, qui devront permettre que les effluents gazeux puissent être captés si
 nécessaire.
 
@@ -2391,7 +2667,8 @@ surface aura une inclinaison suffisante pour permettre un drainage correct.
 
 l’infiltration d’eaux météoriques dans la décharge contrôlée, la surface sera étanchéifiée dès que le contenu de la décharge contrôlée se sera tassé. Cette étanchéification
 superficielle devra par ailleurs être recouverte d’une couche de drainage appropriée.
-34
+
+36
 
 Traitement des déchets
 
@@ -2406,13 +2683,13 @@ que l’utilisation prévue ne puisse, même à long terme, endommager l’étan
 vironnement naturel et, si le site n’est pas destiné à l’agriculture, on y plantera une
 végétation aussi proche que possible de la végétation naturelle.
 
-35
+37
 
 814.600
 
 Protection de l'équilibre écologique
 
-Annexe 353
+Annexe 356
 (art. 3, al. 7, let. a)
 
 Valeurs limites pour les matériaux d’excavation et les
@@ -2435,10 +2712,10 @@ Cuivre
 Nickel
 Mercure
 Zinc
-Cyanure, facilement libérable
+Cyanure total
 
 15
-mg As/kg
+mg AS/kg
 50
 mg Pb/kg
 1
@@ -2453,18 +2730,15 @@ mg Ni/kg
 0,5 mg Hg/kg
 150
 mg Zn/kg
-0,05 mg CN-/kg
+0,05 mg Cn/kg
 
 Substances organiques
 Hydrocarbures chlorés volatils*
 Biphényles polychlorés (PCB)**
 Hydrocarbures aliphatiques C5 à C10***
-Hydrocarbures aliphatiques C11 à C40
+Hydrocarbures aliphatiques C10 à C40
 Hydrocarbures aromatiques monocycliques (BTEX)****
 Benzène
-Hydrocarbures aromatiques polycycliques (HAP)*****
-Benzo[a]pyrène
-Tert-butylméthyléther (MTBE)
 
 0,1
 0,1
@@ -2472,9 +2746,10 @@ Tert-butylméthyléther (MTBE)
 50
 1
 0,1
-3
-0,1
-0,1
+
+56
+
+38
 
 mg/kg
 mg/kg
@@ -2482,9 +2757,27 @@ mg/kg
 mg/kg
 mg/kg
 mg/kg
+
+Introduite par le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés (RS 814.681). Mise à jour selon le ch. III al. 2 de l'O
+du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+
+814.600
+
+Traitement des déchets
+
+Substance
+
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+Tert-butylméthyléther (MTBE)
+
+Valeur limite
+
+3
 mg/kg
-mg/kg
-mg/kg
+0,3 mg/kg
+0,1 mg/kg
 
 *
 
@@ -2501,27 +2794,15 @@ multipliée par le facteur de réponse du n-hexane, moins ∑BTEX
 phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène,
 benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène,
 benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
-53
-
-36
-
-Introduite par le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
-(RS 814.681).
-
-Traitement des déchets
-
-814.600
-
 2 Si les matériaux d’excavation et les déblais de découverte et de percement contien-
 
 nent des substances pour lesquelles aucune valeur limite n’a été fixée, l’autorité
 évalue les déchets en accord avec l’office en appliquant les prescriptions de la législation sur la protection de l’environnement et la protection des eaux.
 
-37
+39
 
 814.600
 
-38
+40
 
 Protection de l'équilibre écologique
