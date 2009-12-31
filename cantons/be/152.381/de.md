@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.381"
 title: "Verordnung über die Sprachenregelung in der Gerichts- und Justizverwaltung des Amtsbezirks Biel"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/126404/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22611"
 format: "pdf"
 ---
@@ -25,22 +25,25 @@ Grundsatz
 Die Amtssprachen im Amtsbezirk Biel sind das Deutsche und das Französische.
 Art. 2
 Gerichte
-1 Gerichtssprachen im Gerichtskreis II Biel-Nidau sind in Verfahren aus dem Amtsbezirk Biel das Deutsche
+1 Gerichtssprachen im Gerichtskreis II Biel-Nidau sind in Verfahren aus dem Amtsbezirk Biel das
 
-und das Französische.
-2 Die Sprache, in welcher ein Gerichtsverfahren aus dem Amtsbezirk Biel durchgeführt wird, bestimmt sich
+Deutsche und das Französische.
+2 Die Sprache, in welcher ein Gerichtsverfahren aus dem Amtsbezirk Biel durchgeführt wird, bestimmt
 
-wie folgt:
+sich wie folgt:
 a
-
-b
-c
 
 in Zivilsachen nach der Sprache der Beklagtschaft bzw. der Gesuchsgegnerschaft; umfasst die
 Beklagtschaft mehrere Personen, wird auf die Sprache der Mehrheit der beteiligten Personen
 abgestellt;
+
+b
+
 in Schuldbetreibungs- und Konkurssachen nach der Sprache der Schuldnerin oder des
 Schuldners;
+
+c
+
 in Strafsachen nach der Sprache der Angeschuldigten, der Hauptangeschuldigten oder der
 Mehrheit der Hauptangeschuldigten.
 
@@ -72,8 +75,8 @@ Hauptangeschuldigten.
 3 Ist eine angeschuldigte Person weder deutscher noch französischer Sprache, hat sie jedoch in einer
 
 davon die Schulen besucht oder hat sie sich die eine oder andere als Zweitsprache angeeignet, gilt diese
-als ihre Sprache.
 
+als ihre Sprache.
 4 Den Parteien und ihrer Vertretung steht in Verfahren aus dem Amtsbezirk Biel in allen Fällen für ihre
 
 Schriftsätze und ihre mündlichen Anbringen die freie Wahl zwischen den beiden Landessprachen zu.
@@ -85,22 +88,22 @@ einzuvernehmen. Ihre Aussagen sind auf Verlangen einer Partei vom Untersuchungsr
 übersetzen.
 Art. 4
 Grundbuchamt
-Im Kreisgrundbuchamt Biel-Nidau werden Eintragungen betreffend den Amtsbezirk Biel nach der in der
-Anmeldung bzw. im Ausweis verwendeten Sprache in deutscher oder französischer Sprache
-vorgenommen und veröffentlicht.
+Im Grundbuchamt Seeland [Fassung vom 14. 10. 2009] werden Eintragungen betreffend den Amtsbezirk
+Biel nach der in der Anmeldung bzw. im Ausweis verwendeten Sprache in deutscher oder französischer
+Sprache vorgenommen und veröffentlicht.
 Art. 5
 Handelsregisteramt
-Im regionalen Handelsregisteramt Berner Jura-Seeland werden Eintragungen betreffend den Amtsbezirk
-Biel nach der in der Anmeldung bzw. im Vertrag verwendeten Sprache in deutscher oder französischer
-Sprache vorgenommen und veröffentlicht.
+Im Handelsregisteramt des Kantons Bern [Fassung vom 14. 10. 2009] werden Eintragungen betreffend den
+Amtsbezirk Biel nach der in der Anmeldung bzw. im Vertrag verwendeten Sprache in deutscher oder
+französischer Sprache vorgenommen und veröffentlicht.
 Art. 6
-Regionales Betreibungs- und Konkursamt
-1 Das regionale Betreibungs- und Konkursamt Berner Jura-Seeland nimmt Begehren und Eingaben aus
+Betreibungs- und Konkursamt [Fassung vom 14. 10. 2009]
+1 Das Betreibungs- und Konkursamt Seeland [Fassung vom 14. 10. 2009] nimmt Begehren und Eingaben
 
-dem Amtsbezirk Biel in beiden Landessprachen entgegen.
-2 Der Schuldnerin oder dem Schuldner werden zweisprachige Zahlungsbefehle zugestellt. Für die
+aus dem Amtsbezirk Biel in beiden Landessprachen entgegen.
+2 Der Schuldnerin oder dem Schuldner wird der Zahlungsbefehl in deren bzw. dessen Sprache zugestellt.
 
-Fortsetzung der Betreibung ist die Sprache der Schuldnerin oder des Schuldners massgebend.
+Diese ist ebenfalls für die Fortsetzung der Betreibung massgebend. [Fassung vom 14. 10. 2009]
 3 Beschwerden werden in der Sprache der Schuldnerin oder des Schuldners entschieden.
 4 Artikel 2 Absatz 3 findet im Betreibungsverfahren analog Anwendung.
 
@@ -121,11 +124,11 @@ Art. 9
 Kantonale Behörden und Verwaltung
 Für den Regierungsrat, seine Direktionen und die kantonalen Gerichte gelten für Geschäfte aus dem
 Amtsbezirk Biel die Vorschriften dieser Verordnung sinngemäss.
-Art. 10
+Art. 10 [Fassung vom 14. 10. 2009]
 Veröffentlichungen in den Amtsblättern
-Die Veröffentlichungen der Bezirksbehörden von Biel, der Kreisbehörden Biel-Nidau und der regionalen
-Behörden Berner Jura-Seeland erfolgen, soweit den Amtsbezirk Biel betreffend, im Amtsblatt des Kantons
-Bern in deutscher im Feuille officielle du Jura bernois in französischer Sprache.
+Die Veröffentlichungen der Kreisbehörden von Biel/Bienne und der regionalen Behörden Berner Jura und
+Seeland erfolgen, soweit den Amtsbezirk Biel/Bienne betreffend, im Amtsblatt des Kantons Bern in
+deutscher Sprache und im Feuille officielle du Jura bernois in französischer Sprache.
 Art. 11
 
 Aufhebung von Erlassen
@@ -139,4 +142,8 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 Anhang
-18. 10. 1995 V BAG 95–91, in Kraft am 1. 1. 1997
+18.10.1995 V
+BAG 95–91, in Kraft am 1. 1. 1997
+Änderungen
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
