@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "111.1"
 title: "Verfassung des Kantons St.Gallen"
 lang: "de"
-version: "2007-03-12"
-source: "https://www.lexfind.ch/tolv/73520/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/73521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14551"
 format: "pdf"
 ---
@@ -899,29 +899,33 @@ d) die Geschäftsprüfungskommission in Gemeinden mit Bürgerversammlung.
 2 Das Gesetz kann weitere Gemeindebehörden einsetzen.
 Zusammenarbeit
 a) Grundsatz
-Art. 96.
+Art. 96.3
 1 Die Gemeinde arbeitet durch Vereinbarung mit anderen Gemeinden
 zusammen, insbesondere durch:
 a) Übertragung oder gemeinsame Erfüllung von Aufgaben;
-b) Schaffung von Gemeindeverbänden.
-2
-Das Gesetz regelt das Verfahren und fördert die Zusammenarbeit.
+b) Schaffung von:
+1. Gemeindeverbänden zur Erfüllung mehrerer Aufgaben;
+2. Zweckverbänden zur Erfüllung einer oder mehrerer sachlich
+zusammenhängender Aufgaben. Körperschaften und Anstalten, die
+Gemeindeaufgaben erfüllen, können dem Zweckverband angehören, wenn
+sie zum Verbandszweck eine besondere Beziehung haben.
+2 Das Gesetz regelt das Verfahren und fördert die Zusammenarbeit.
 3 Es kann vorsehen, dass Mehraufwendungen im Finanzausgleich nicht
 berücksichtigt oder Beiträge herabgesetzt werden, wenn eine gebotene
 Zusammenarbeit unterbleibt.
-b) Gemeindeverband
-Art. 97.
-1 Gemeinden können sich zur Erfüllung gemeinsamer Aufgaben zu einem
-Gemeindeverband zusammenschliessen. Das Gesetz regelt das Verfahren.
-2
-Die Gemeinde entscheidet über Beitritt und Austritt. Eine Gemeinde kann
-nach Massgabe des Gesetzes zur Mitgliedschaft verpflichtet werden, wenn ein
-wirtschaftlicher Mitteleinsatz oder eine wirksame Aufgabenerfüllung es
-verlangen.
-3
-Die Stimmberechtigten der im Gemeindeverband zusammengeschlossenen
+b) Gemeindeverband und Zweckverband
+Art. 97.4
+1 Die Gemeinde entscheidet über die Mitgliedschaft im Gemeindeverband
+oder im Zweckverband. Sie kann nach Massgabe des Gesetzes zur
+Mitgliedschaft verpflichtet werden, wenn ein wirtschaftlicher Mitteleinsatz
+oder eine wirksame Aufgabenerfüllung es verlangen.
+2 Die Stimmberechtigten der im Gemeindeverband zusammengeschlossenen
 Gemeinden bilden die Verbandsbürgerschaft. Diese entscheidet nach
 Massgabe der Verbandsvereinbarung.
+3
+Die Bürgerschaften der in einem Zweckverband beteiligten Gemeinden
+entscheiden nach Massgabe von Verbandsvereinbarung und
+Gemeindeordnung.
 Änderungen im Bestand der Gemeinden
 a) Verfahren
 Art. 98.
@@ -931,23 +935,21 @@ b) die Abtrennung von Gemeindeteilen zur Vereinigung mit einer anderen
 Gemeinde oder zur Bildung einer neuen Gemeinde;
 c) die Aufhebung von Gemeinden, die keine Aufgaben im öffentlichen
 Interesse mehr erfüllen.
-2
-Es regelt den Übergang von Rechten und Pflichten.
+2 Es regelt den Übergang von Rechten und Pflichten.
 b) Förderung der Vereinigung
 Art. 99.
 1 Das Gesetz fördert die Vereinigung von Gemeinden im Interesse eines
 wirtschaftlichen Mitteleinsatzes oder einer wirksamen Aufgabenerfüllung.
 2 Unterbleibt eine gebotene Vereinigung oder werden andere Gemeinden in
 der Aufgabenerfüllung erheblich behindert, kann es vorsehen, dass:
+
 a) Mehraufwendungen im Finanzausgleich nicht berücksichtigt oder
 Beiträge herabgesetzt werden;
 b) Gemeinden vereinigt werden.
+
 Aufsicht
 Art. 100.
-
-1
-
-Die Gemeinde steht unter der Aufsicht des Kantons. Die Aufsicht
+1 Die Gemeinde steht unter der Aufsicht des Kantons. Die Aufsicht
 beschränkt sich im Bereich der Gemeindeautonomie auf die Überprüfung der
 Rechtmässigkeit.
 2 Sie umfasst ausserhalb der Gemeindeautonomie die Überprüfung von
@@ -968,11 +970,13 @@ politischen Gemeinde mehrere Ortsgemeinden bestehen.
 2 Besteht keine Ortsgemeinde, ist die politische Gemeinde allein zuständig.
 Einbürgerungsrat
 Art. 103.
-1 Von den Räten der politischen Gemeinde und der Ortsgemeinde bezeichnete
+1
+Von den Räten der politischen Gemeinde und der Ortsgemeinde bezeichnete
 Ratsmitglieder bilden einen paritätisch zusammengesetzten Einbürgerungsrat.
 Die Präsidentin oder der Präsident des Rates der politischen Gemeinde führt
 den Vorsitz und entscheidet bei Stimmengleichheit.
-2 Besteht keine Ortsgemeinde, erfüllt der Rat der politischen Gemeinde die
+2
+Besteht keine Ortsgemeinde, erfüllt der Rat der politischen Gemeinde die
 Aufgaben des Einbürgerungsrates.
 3 Trifft das Gesetz keine besondere Regelung, gelten sachgemäss die
 Bestimmungen über den Rat der politischen Gemeinde.
@@ -983,33 +987,36 @@ Erteilung des Gemeinde- und Ortsbürgerrechts auf Antrag des
 Einbürgerungsrates. Besteht ein Gemeindeparlament, fasst dieses Beschluss.
 2 Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts,
 nachdem das Gemeindebürgerrecht erteilt worden ist.
-3
-Das Gesetz regelt das Verfahren. Es kann Mindestvoraussetzungen
+3 Das Gesetz regelt das Verfahren. Es kann Mindestvoraussetzungen
 aufstellen.
 Besondere Einbürgerung
 a) Schweizerinnen und Schweizer
 Art. 105.
-1
-Schweizerinnen und Schweizern wird das Gemeinde- und das
+1 Schweizerinnen und Schweizern wird das Gemeinde- und das
 Kantonsbürgerrecht auf Ersuchen erteilt, wenn sie wenigstens fünf Jahre in
 der politischen Gemeinde wohnen.
 b) ausländische und staatenlose Jugendliche
 Art. 106.
-1
-Ausländischen und staatenlosen Jugendlichen wird das Gemeinde- und
+1 Ausländischen und staatenlosen Jugendlichen wird das Gemeinde- und
 Kantonsbürgerrecht selbständig erteilt, wenn sie:
 a) das Gesuch vor Vollendung des 20. Altersjahres stellen;
 b) insgesamt während zehn Jahren in der Schweiz wohnen, davon während
 wenigstens fünf Jahren in der politischen Gemeinde.
-2 Das Gesetz regelt die weiteren Voraussetzungen.
+2
+Das Gesetz regelt die weiteren Voraussetzungen.
 c) Zuständigkeit
 Art. 107.
 1 Der Einbürgerungsrat erteilt das Bürgerrecht der politischen Gemeinde.
-2 Mit der Erteilung des Bürgerrechts der politischen Gemeinde erwirbt die
+2
+Mit der Erteilung des Bürgerrechts der politischen Gemeinde erwirbt die
 eingebürgerte Person auch das Ortsbürgerrecht der zugehörigen
 Ortsgemeinde.
-3 Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts,
+
+3
+
+Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts,
 nachdem das Gemeindebürgerrecht erteilt worden ist.
+
 d) Verfahren
 Art. 108.
 1 Das Gesetz regelt Verfahren und Rechtsschutz.
@@ -1017,14 +1024,14 @@ Art. 108.
 X. Öffentlich-rechtlich anerkannte Religionsgemeinschaften
 Bestand und Anerkennung
 Art. 109.
-1 Als öffentlich-rechtliche Körperschaften sind folgende
+1
+Als öffentlich-rechtliche Körperschaften sind folgende
 Religionsgemeinschaften anerkannt:
 a) der Katholische Konfessionsteil und seine Kirchgemeinden;
 b) die Evangelische Kirche und ihre Kirchgemeinden;
 c) die Christkatholische Kirchgemeinde;
 d) die Jüdische Gemeinde.
-2
-Das Bistum St.Gallen, die Evangelische Kirche, die Christkatholische
+2 Das Bistum St.Gallen, die Evangelische Kirche, die Christkatholische
 Kirche und die Jüdische Gemeinde bestehen nach ihrem Selbstverständnis.
 Autonomie
 Art. 110.
@@ -1033,10 +1040,10 @@ Art. 110.
 den Staat vorsehen.
 Organisation
 Art. 111.
-1
-Die Religionsgemeinschaften regeln die Grundzüge ihrer Organisation in
+1 Die Religionsgemeinschaften regeln die Grundzüge ihrer Organisation in
 einem Erlass, der ihren Stimmberechtigten zur Abstimmung vorzulegen ist.
-2 Die Regierung genehmigt den Erlass, wenn:
+2
+Die Regierung genehmigt den Erlass, wenn:
 a) Stimmrecht und staatskirchenrechtliche Organisation demokratischen
 Grundsätzen entsprechen;
 b) der Finanzhaushalt den Grundsätzen von Transparenz und Öffentlichkeit
@@ -1058,10 +1065,10 @@ Art. 113.
 Beschluss des Kantonsrates oder einer Verfassungsinitiative eingeleitet.
 Vorabstimmung
 Art. 114.
-1
-Die Stimmberechtigten stimmen in einer Vorabstimmung über die
+1 Die Stimmberechtigten stimmen in einer Vorabstimmung über die
 Durchführung der Gesamtrevision ab.
-2 Sie übertragen in der gleichen Vorabstimmung dem Kantonsrat oder einem
+2
+Sie übertragen in der gleichen Vorabstimmung dem Kantonsrat oder einem
 Verfassungsrat die Durchführung.
 Verfassungsrat
 Art. 115.
@@ -1069,9 +1076,11 @@ Art. 115.
 Stimmberechtigten diesen in sachgemässer Anwendung der Vorschriften über
 die Wahl des Kantonsrates.
 2 Der Verfassungsrat besteht aus 180 Mitgliedern.
-3 Die Bestimmungen dieser Verfassung über die Gewaltenteilung für den
+3
+Die Bestimmungen dieser Verfassung über die Gewaltenteilung für den
 Kantonsrat und über die Amtsdauer werden nicht angewendet.
 Abstimmung
+
 Art. 116.
 1 Der vom Kantonsrat oder vom Verfassungsrat angenommene Entwurf der
 neuen Verfassung wird in seiner Gesamtheit oder in Teilen den
@@ -1079,7 +1088,6 @@ Stimmberechtigten vorgelegt.
 2 Teile können gleichzeitig oder zeitlich gestaffelt vorgelegt werden. Sie
 werden gemeinsam rechtsgültig.
 3 Wird ein Teil der neuen Verfassung abgelehnt, ist den Stimmberechtigten
-
 eine zweite Vorlage über den abgelehnten Teil oder über den gesamten
 Entwurf der neuen Verfassung zu unterbreiten. Wird auch diese abgelehnt, ist
 die Gesamtrevision gescheitert.
@@ -1087,7 +1095,8 @@ die Gesamtrevision gescheitert.
 3. Teilrevision
 Einleitung
 Art. 117.
-1 Das Verfahren der Teilrevision der Kantonsverfassung wird eingeleitet mit:
+1
+Das Verfahren der Teilrevision der Kantonsverfassung wird eingeleitet mit:
 a) einem Beschluss des Kantonsrates von sich aus oder auf Grund einer
 Einheitsinitiative;
 b) einer Verfassungsinitiative.
@@ -1096,12 +1105,12 @@ XII. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 118.
 1 Es werden aufgehoben:
-a) die Verfassung des Kantons St.Gallen vom 16. November 18903;
+a) die Verfassung des Kantons St.Gallen vom 16. November 18905;
 b) der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung vom 4. Februar 19124;
+Kantonsverfassung vom 4. Februar 19126;
 c) der Grossratsbeschluss betreffend teilweise Änderung der
 Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom
-20. Januar 19245.
+20. Januar 19247.
 Anpassung bestehender Gesetze
 Art. 119.
 1 Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung nicht
@@ -1139,24 +1148,25 @@ St.Johann, Stein, Nesslau, Krummenau, Ebnat-Kappel, Wattwil,
 Lichtensteig, Oberhelfenschwil, Brunnadern, Hemberg, St.Peterzell,
 Krinau, Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg und
 Ganterschwil;
+
 h) der Wahlkreis Wil mit den politischen Gemeinden Jonschwil, Oberuzwil,
 Uzwil, Flawil, Degersheim, Wil, Bronschhofen, Zuzwil, Oberbüren,
 Niederbüren und Niederhelfenschwil.
+
 c) Initiative und Referendum
 Art. 122.
-1 Für Initiativbegehren, die vor Vollzugsbeginn dieser Verfassung zulässig
+1
+Für Initiativbegehren, die vor Vollzugsbeginn dieser Verfassung zulässig
 erklärt und angemeldet worden sind, wird für Unterschriftenzahlen und Frist
-
 für die Unterschriftensammlung das bisherige Recht angewendet.
 2 Die Behandlung von Einheitsinitiativen richtet sich sachgemäss nach den
 für die Gesetzesinitiative geltenden Bestimmungen des Gesetzes über
-Referendum und Initiative vom 27. November 19676.
+Referendum und Initiative vom 27. November 19678.
 3 Für Gesetze sowie Beschlüsse über zwischenstaatliche Vereinbarungen und
 neue Ausgaben, die dem fakultativen Referendum unterstehen, wird für die
 Frist für die Unterschriftensammlung das bisherige Recht angewendet, wenn
 die Schlussabstimmung im Grossen Rat vor Vollzugsbeginn dieser
 Verfassung erfolgte.
-
 d) Ortsgemeinden
 Art. 123.
 1 Die bei Vollzugsbeginn dieser Verfassung bestehenden Ortsgemeinden sind
@@ -1177,16 +1187,17 @@ Art. 125.
 Verfassung nach deren Bestimmungen.
 Vollzugsbeginn
 Art. 126.
-1 Diese Verfassung wird ab 1. Januar 2003 angewendet.
+1
+Diese Verfassung wird ab 1. Januar 2003 angewendet.
 Die Präsidentin des Grossen Rates:
 Dr. Claudia Friedl
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Die Regierung des Kantons St.Gallen
-erklärt:7
+erklärt:9
 Die Verfassung des Kantons St.Gallen ist in der Volksabstimmung vom
-10. Juni 20018 mit 81 983 Ja- gegen 32 253 Nein-Stimmen angenommen
-worden9 und demnach am 10. Juni 2001 rechtsgültig geworden.
+10. Juni 200110 mit 81 983 Ja- gegen 32 253 Nein-Stimmen angenommen
+worden11 und demnach am 10. Juni 2001 rechtsgültig geworden.
 Der Erlass wird ab 1. Januar 2003 angewendet.
 St.Gallen, 3. Juli 2001
 Die Präsidentin der Regierung:
@@ -1198,21 +1209,18 @@ lic. iur. Martin Gehrer
 Volksabstimmung angenommen und rechtsgültig geworden am 10. Juni 2001;
 gewährleistet durch Bundesbeschlüsse vom 4. und 13. Juni 2002; in Vollzug
 ab 1. Januar 2003. Geändert durch Verfassungsinitiative «Verkleinerung des
+
 Kantonsrates» vom 11. März 2007, Abstimmungsvorlage siehe ABl 2007,
-447 ff.
+447 ff.; Nachtrag vom 17. Mai 2009, nGS 44-95.
 2 Geändert durch Verfassungsinitiative «Verkleinerung des Kantonsrates»;
 in Vollzug im Hinblick auf die und ab der Amtsdauer 2008/2012 ab 12. März
 2007.
-3 nGS 25-61 (sGS 111.1).
-4 nGS 18-2 (sGS 111.11).
-5 nGS 18-3 (sGS 111.12).
-
-6
-7
-8
-9
-
-sGS 125.1.
-Siehe ABl 2001, 1639.
-Abstimmungsvorlage siehe ABl 2001, 1088 ff.
-Abstimmungsergebnisse siehe ABl 2001, 1338 ff.
+3 Fassung gemäss Nachtrag.
+4 Fassung gemäss Nachtrag.
+5 nGS 25-61 (sGS 111.1).
+6 nGS 18-2 (sGS 111.11).
+7 nGS 18-3 (sGS 111.12).
+8 sGS 125.1.
+9 Siehe ABl 2001, 1639.
+10 Abstimmungsvorlage siehe ABl 2001, 1088 ff.
+11 Abstimmungsergebnisse siehe ABl 2001, 1338 ff.
