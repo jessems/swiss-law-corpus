@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordinanza del 15 ottobre 2003 concernente la guerra elettronica (OGEL)"
 short: "OGEL"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la guerra elettronica
 510.292
 
 (OGEL)1
-del 15 ottobre 2003 (Stato 1° gennaio 2009)
+del 15 ottobre 2003 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19952 (LM);
@@ -84,15 +84,11 @@ fine di acquisire informazioni rilevanti in materia di politica di sicurezza.
 mandati di esplorazione radio:
 a.
 
-il Servizio informazioni strategico;
+il Servizio delle attività informative della Confederazione (SIC);
 
-b.6
+b.
 
-il Servizio di analisi e prevenzione (SAP);
-
-c.
-
-il Servizio informazioni militare.7
+il Servizio informazioni dell’esercito.6
 
 Art. 3
 
@@ -110,9 +106,9 @@ quadro scritte.
 3 Per i singoli mandati di esplorazione radio, il mandante conclude con la GE una
 
 convenzione scritta sulle prestazioni.
-4 I contatti in materia di servizi d’informazione tra la GE e i servizi specializzati
+4 I contatti in materia di servizi informazioni tra la GE e i servizi specializzati esteri
 
-esteri avvengono per il tramite del Servizio informazioni strategico.
+avvengono per il tramite del SIC.7
 Art. 4
 
 Compiti
@@ -145,10 +141,11 @@ ai mandati di esplorazione radio esistenti;
 e.
 
 può eseguire studi di fattibilità per nuovi mandati di esplorazione radio.
-Nuovo testo giusta il n. 18 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3217).
+
+Nuovo testo giusta il n. II 19 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 19 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Guerra elettronica
 
@@ -158,20 +155,25 @@ Art. 58
 
 Limitazioni e sottoprodotti
 
-1 I mandati di esplorazione radio si riferiscono esclusivamente a oggetti dell’esplora-
+1I
 
-zione radio all’estero. Le persone che si trovano in Svizzera non possono essere
-oggetto di mandati di esplorazione radio.
+mandati di esplorazione radio si riferiscono esclusivamente a oggetti
+dell’esplorazione radio all’estero. Le persone che si trovano in Svizzera non possono
+essere oggetto di mandati di esplorazione radio.
+
 2 La
 
 GE cancella le informazioni rilevate involontariamente su persone che si
 trovano in Svizzera, risultanti da comunicazioni con tali persone. Può però trasmettere al mandante tali sottoprodotti, sempre che le informazioni siano importanti per
 l’esecuzione del mandato. Essa rende anonime le informazioni prima della trasmissione, se l’esecuzione del mandato non ne è pregiudicata.
 
-3 La trasmissione di sottoprodotti conformemente al capoverso 2 è disciplinata nelle
+5 La trasmissione di sottoprodotti conformemente al capoverso 2 è disciplinata nelle
 
-convenzioni quadro. La GE trasmette i sottoprodotti giusta l’articolo 99 capoverso 2bis LM per il tramite del SAP alle autorità di perseguimento penale della
-Confederazione. Essa disciplina tale trasmissione d’intesa con i destinatari autorizzati.9
+convenzioni quadro. La GE trasmette i sottoprodotti secondo l’articolo 5 capoverso
+2 della legge federale del 3 ottobre 20089 sul servizio informazioni civile e l’articolo
+99 capoverso 2bis LM per il tramite del SIC alle autorità di perseguimento penale
+della Confederazione. Essa disciplina tale trasmissione d’intesa con i destinatari
+autorizzati.10
 Art. 6
 
 Elaborazione dei dati
@@ -186,29 +188,24 @@ tificazione degli oggetti dell’esplorazione radio possono, se necessario, rima
 memorizzati presso la GE.
 3 La GE informa, in forma generale, l’Incaricato federale della protezione dei dati e
 
-della trasparenza10 sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati tecnici, inclusi i dati di collegamento, sono messi a disposizione
+della trasparenza11 sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati tecnici, inclusi i dati di collegamento, sono messi a disposizione
 dell’Archivio federale.
 4 La notifica delle collezioni di dati concernenti i risultati dell’esplorazione radio, il
 
 diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili ai singoli mandanti.
 
-Sezione 3: Guerra elettronica dell’esercito
-Art. 7
-
-Compiti
-
-1 Nell’ambito della guerra elettronica dell’esercito, l’esplorazione radio acquisisce
-
-informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento
-
 8
 9
 10
 
+11
+
 Nuovo testo giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3719).
-Introdotto dal n. 18 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+RS 121
+Introdotto dal n. 18 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
+n. II 19 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della
+Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
@@ -218,6 +215,14 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 
 Organizzazione e amministrazione
 
+Sezione 3: Guerra elettronica dell’esercito
+Art. 7
+
+Compiti
+
+1 Nell’ambito della guerra elettronica dell’esercito, l’esplorazione radio acquisisce
+
+informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento
 di emissioni elettromagnetiche di sistemi di telecomunicazione in Svizzera e
 all’estero e le trasmette ai mandanti.
 2 Essa acquisisce le basi tecniche necessarie ed effettua le misurazioni e le prove
@@ -267,22 +272,18 @@ alle pertinenti condizioni nell’ambito dei servizi di promovimento della pace.
 zioni mediante disturbo elettronico nell’ambito degli impieghi per la salvaguardia
 delle condizioni d’esistenza.
 
-Sezione 4: Utilizzo dell’infrastruttura della GE per scopi tecnici
-Art. 11
-1 Ai fini della pianificazione e nell’ambito della vigilanza sull’utilizzazione delle
-
-frequenze, l’Ufficio federale delle comunicazioni può chiedere al DDPS l’impiego
-di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 199711 sulle telecomunicazioni.
-11
-
 4
-
-RS 784.10
 
 Guerra elettronica
 
 510.292
 
+Sezione 4: Utilizzo dell’infrastruttura della GE per scopi tecnici
+Art. 11
+1 Ai fini della pianificazione e nell’ambito della vigilanza sull’utilizzazione delle
+
+frequenze, l’Ufficio federale delle comunicazioni può chiedere al DDPS l’impiego
+di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 199712 sulle telecomunicazioni.
 2 Nell’ambito delle sue possibilità tecniche e della sua disponibilità di personale, la
 
 GE può accettare mandati per l’assistenza tecnica ad altre autorità della Confederazione e dei Cantoni. La sorveglianza delle frequenze civili è svolta d’intesa con
@@ -325,6 +326,17 @@ Istanza di controllo indipendente
 
 tale, interna all’amministrazione e indipendente. Essa verifica la legalità e la proporzionalità dei mandati di esplorazione radio. A tale scopo tiene conto delle priorità
 stabilite sulla base delle necessità di informazioni delle istanze politiche.
+
+12
+
+RS 784.10
+
+5
+
+510.292
+
+Organizzazione e amministrazione
+
 2 L’ICI verifica:
 
 a.
@@ -345,19 +357,14 @@ a.
 
 trasmettere raccomandazioni scritte al mandante e alla GE;
 
-5
-
-510.292
 b.
-
-Organizzazione e amministrazione
 
 chiedere al dipartimento del mandante la sospensione di mandati di esplorazione radio che non soddisfano o non soddisfano più i principi della legalità
 e della proporzionalità e presentare raccomandazioni sull’elaborazione ulteriore o sulla cancellazione dei risultati già acquisiti.
 
 4 L’ICI presenta annualmente un rapporto al capo del DDPS e al capo del DFGP. Il
 
-capo del DDPS informa il Consiglio federale.12
+capo del DDPS informa il Consiglio federale.13
 5 L’ICI
 
 garantisce la protezione delle informazioni ricevute conformemente alle
@@ -394,30 +401,28 @@ Composizione e nomina dell’ICI
 
 nella protezione dei diritti fondamentali, nell’esplorazione radio o nelle telecomunicazioni, nonché nella politica di sicurezza. Il DDPS non vi è rappresentato con la
 maggioranza dei membri e non ne assume la presidenza.
-2 I membri dell’ICI eseguono il loro compito personalmente e non sono vincolati da
 
-istruzioni. Prima dell’entrata in carica, sono sottoposti a un controllo di sicurezza
-ampliato con audizione, conformemente all’ordinanza del 19 dicembre 200113 sui
-controlli di sicurezza relativi alle persone.
-3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone al
-
-Consiglio federale i nominativi dei dipendenti dell’Amministrazione federale di cui
-
-12
 13
 
 6
 
 Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
 (RU 2007 4309).
-RS 120.4
 
 Guerra elettronica
 
 510.292
 
+2 I membri dell’ICI eseguono il loro compito personalmente e non sono vincolati da
+
+istruzioni. Prima dell’entrata in carica, sono sottoposti a un controllo di sicurezza
+ampliato con audizione, conformemente all’ordinanza del 19 dicembre 200114 sui
+controlli di sicurezza relativi alle persone.
+3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone al
+
+Consiglio federale i nominativi dei dipendenti dell’Amministrazione federale di cui
 propone la nomina nell’ICI. Il Consiglio federale nomina i membri dell’ICI per un
-periodo di quattro anni.14
+periodo di quattro anni.15
 
 Sezione 7: Costi
 Art. 19
@@ -429,7 +434,7 @@ Art. 20
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 200115 sulle misure per la salvaguardia della sicurezza
+L’ordinanza del 27 giugno 200116 sulle misure per la salvaguardia della sicurezza
 interna è modificata come segue:
 Art. 9a
 …
@@ -441,10 +446,13 @@ La presente ordinanza entra in vigore il 1° novembre 2003.
 
 14
 15
+16
 
+RS 120.4
 Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
 (RU 2007 4309).
-RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
+[RU 2001 1829, 2004 4813 all. n. 1, 2005 5601, 2006 919 3711, 2008 4943 n. I 1 5441
+art. 56 5747 all. n. 1 6305 all. n. 2. RU 2009 6937 all. 4 n. I lett. a]
 
 7
 
