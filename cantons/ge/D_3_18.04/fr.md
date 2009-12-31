@@ -1,37 +1,38 @@
 ---
 jurisdiction: "GE"
 number: "D 3 18.04"
-title: "Règlement d'application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes phyisques et des personnes morales"
+title: "Règlement d'application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179356/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/179357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31804"
 format: "pdf"
 ---
 
 Règlement d'application des articles 7 et 28 de la
 loi relative à la perception et aux garanties des
-impôts des personnes phyisques et des
+impôts des personnes physiques et des
 personnes morales
 (RPGIP-7-28)
 
 D 3 18.04
 
 Tableau historique
-du 18 décembre 2008
-(Entrée en vigueur : 1 er janvier 2009)
+du 30 novembre 2009
+(Entrée en vigueur : 1 er janvier 2010)
 
 Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 Art. 1 Taux de l'escompte
-Pour l'année civile 2009, le taux applicable à l'escompte bonifié sur la totalité des acomptes figurant sur la facture d'acomptes est de 1%.
+Pour l'année civile 2010, le taux applicable à l'escompte bonifié sur la totalité des acomptes figurant sur la facture d'acomptes est de 1%.
 Art. 2 Taux de l'intérêt
-Pour l'année civile 2009, le taux applicable aux intérêts compensatoires, rémunératoires, moratoires et lors de rappels d'impôt, de prononcés d'amendes et de décisions sur frais est de
+Pour l'année civile 2010, le taux applicable aux intérêts compensatoires, rémunératoires, moratoires et lors de rappels d'impôt, de prononcés d'amendes et de décisions sur frais est de
 1,5%.
 Art. 3 Clause abrogatoire
-Le règlement d'application de la loi sur le taux d'intérêt légal applicable aux créances et aux dettes fiscales, du 17 décembre 2007, est abrogé.
+Le règlement d’application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 18 décembre 2008,
+est abrogé.
 Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2009.
+Le présent règlement entre en vigueur le 1 er janvier 2010.
 
 RSG
 
@@ -46,8 +47,8 @@ Modification : néant
 
 Date
 d'adoption
-18.12.2008
+30.11.2009
 
 Entrée en
 vigueur
-01.01.2009
+01.01.2010
