@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.711"
 title: "Verordnung über Zulassungsbeschränkungen zum Medizinstudium"
 lang: "de"
-version: "1999-02-01"
-source: "https://www.lexfind.ch/tolv/113914/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/113926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20992"
 format: "pdf"
 ---
@@ -15,47 +15,58 @@ format: "pdf"
 Verordnung
 über Zulassungsbeschränkungen zum Medizinstudium
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 11a-11c des Gesetzes vom 7. Februar 1954 über die Universität [BSG 436.11] ,
+gestützt auf Artikel 11a–11c des Gesetzes vom 7. Februar 1954 über die Universität [BSG 436.11],
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 1. Allgemeines
 Art. 1
 Geltungsbereich
 1 Diese Verordnung gilt für das Studium der Human-, Zahn- und Veterinärmedizin an der Universität Bern.
-2 Sie regelt Zulassungsbeschränkungen durch das Verfahren eines Eignungstests.
+2 Sie regelt die Umsetzung der Zulassungsbeschränkungen. [Fassung vom 4. 11. 2009]
 
 Art. 2
 Aufnahmekapazität
-1 Der Regierungsrat legt nach Anhörung der betroffenen Fakultäten und der Universitätsleitung die
+1 Der Regierungsrat legt nach Anhörung der Fakultät und der Universitätsleitung die maximale
 
-maximale Aufnahmekapazität (Anzahl Studienplätze) für das erste Studienjahr fest.
-2 Er schöpft dabei die Lehrkapazität der Medizinischen und der Veterinär-medizinischen Fakultät
+Aufnahmekapazität für das erste Studienjahr des Bachelorstudiengangs fest. Diese maximale
+Aufnahmekapazität gilt auch für das erste Jahr des entsprechenden Masterstudiengangs. [Fassung vom 4.
+11. 2009]
+2 Der Regierungsrat schöpft dabei die Lehrkapazität der Medizinischen Fakultät und der Vetsuisse-
 
-hinsichtlich Personal, Räumlichkeiten, Finanzmittel und Infrastruktur aus und trägt der Zahl der
-Patientinnen und Patienten sowie den Klinikkapazitäten Rechnung.
+Fakultät hinsichtlich Personal, Räumlichkeiten, Finanzmittel und Infrastruktur aus und trägt den
+Klinikkapazitäten Rechnung. [Fassung vom 4. 11. 2009]
 3 Bei veränderten Verhältnissen wird jeweils die Aufnahmekapazität ab dem nächstfolgenden Studienjahr
 
 entsprechend angepasst.
+4 Aufgrund der Aufnahmekapazität legt die Universitätsleitung die Anzahl der Studienplätze fest.
+
+[Eingefügt am 4. 11. 2009]
+
+2. Zulassung zum Bachelorstudiengang [Titel Fassung vom 4. 11. 2009]
 Art. 3
 Einführung von Zulassungsbeschränkungen
 1 Der Regierungsrat kann unter den Voraussetzungen von Artikel 11a des Gesetzes über die Universität
 
-beschliessen, dass Studienanwärterinnen und -anwärter für die Zulassung zum Medizinstudium an der
-Universität Bern einen Eignungstest absolvieren müssen.
+beschliessen, dass Studienanwärterinnen und -anwärter für die Zulassung zum Bachelorstudiengang
+[Fassung vom 4. 11. 2009] an der Universität Bern einen Eignungstest absolvieren müssen.
 2 Der Eignungstest wird erst durchgeführt, wenn nach erfolgten Umleitungen an andere Universitäten die
 
 Anzahl Voranmeldungen die Aufnahmekapazität um einen vom Regierungsrat festzulegenden Prozentsatz
 überschreitet.
-3 Diese Zulassungsbeschränkungen gelten für ein Jahr. Sollen sie verlängert werden, sind sie vom
+3 ... [Aufgehoben am 4. 11. 2009]
 
-Grossen Rat zu genehmigen.
-2. Eignungstest und Zulassung
-Art. 4
+Art. 4 [Fassung vom 4. 11. 2009]
 Eignungstest
-Wer sich zum Studium der Human-, Zahn- oder Veterinärmedizin vorangemeldet hat, hat sich, unter der
-Voraussetzung der Einführung von Zulassungsbeschränkungen, einem Test zu unterziehen, welcher der
-Abklärung der Eignung für ein solches Studium dient.
+1 Der Eignungstest dient der Abklärung der Eignung für den angestrebten Studiengang.
+2 Wer sich vorangemeldet hat, hat sich unter Voraussetzung der Einführung von
+
+Zulassungsbeschränkungen dem Eignungstest zu unterziehen.
+3 Die Zulassung von ausländischen Studienanwärterinnen und Studienanwärtern zum Eignungstest richtet
+
+sich nach Anhang 3 der Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung),
+UniV) [BSG 436.111.1].
 Art. 5
+
 Organisation, Durchführung
 1 Das Generalsekretariat der Schweizerischen Hochschulkonferenz (SHK) oder ein anderes in Absprache
 
@@ -64,7 +75,6 @@ Eignungstests und dem anschliessenden Zuteilungsverfahren beauftragt.
 2 Organisation und Durchführung des Eignungstests und das anschliessende Zuteilungsverfahren werden
 
 mit den anderen Hochschulkantonen, die auch einen Eignungstest durchführen, koordiniert.
-
 Art. 6
 Zuteilung der Studienplätze und -orte
 1 Das zuständige Organ teilt die Studienplätze gestützt auf die Testergebnisse zu.
@@ -92,9 +102,9 @@ Art. 8
 
 Medizinstudium voranmelden, können auf eine Testwiederholung verzichten. Das im Vorjahr erzielte
 Testergebnis wird angerechnet.
-2 Das im Vorjahr erzielte Testergebnis wird auf eine Skala umgerechnet, die jener des Tests des laufenden
+2 Das im Vorjahr erzielte Testergebnis wird auf eine Skala umgerechnet, die jener des Tests des
 
-Jahres gleichwertig ist. Massgebend ist der auf diese Weise berechnete Wert.
+laufenden Jahres gleichwertig ist. Massgebend ist der auf diese Weise berechnete Wert.
 Art. 9
 Beitrag an die Kosten
 1 Studienanwärterinnen und -anwärter haben sich mit 200 Franken an den Kosten der Durchführung des
@@ -113,43 +123,50 @@ Die Universitätsleitung eröffnet denjenigen Studienanwärterinnen und -anwärt
 Wahl die Universität Bern angegeben haben und denjenigen, die an der Universität Bern einen
 Studienplatz zugeteilt erhalten, mittels Verfügung den Entscheid über die Zulassung.
 Art. 11
-Bestätigung der Studien aufnahme
-1 Wer zugelassen ist, muss innert 20 Tagen seit Erhalt der Verfügung bestätigen, dass sie oder er das
+Bestätigung der Studienaufnahme
+1 Wer zugelassen ist, muss innert zehn Tagen [Fassung vom 4. 11. 2009] seit Erhalt der Verfügung
 
-Medizinstudium auf den angegebenen Zeitpunkt hin aufnehmen wird.
+bestätigen, dass sie oder er das Medizinstudium auf den angegebenen Zeitpunkt hin aufnehmen wird.
+
 2 Bleibt die Bestätigung aus, gilt die Zulassungsverfügung als aufgehoben, und der Studienplatz ist frei
 
 verfügbar. Freigewordene Studienplätze werden nach dem Verfahren gemäss Artikel 6
 Studienanwärterinnen und -anwärtern der gleichen Testkohorte zugeteilt, die noch keinen Studienplatz
 erhalten haben.
-Art. 12 [Fassung vom 25. 11. 1998]
-Studienwechsel [Fassung vom 25. 11. 1998]
-Für Studierende, die in einen medizinischen Studiengang mit Zulassungsbeschränkungen aufgenommen
-
-werden möchten, gilt Folgendes:
+Art. 12 [Fassung vom 4. 11. 2009]
+Studienwechsel
+Für Studierende, die in einen medizinischen Bachelorstudiengang mit Zulassungsbeschränkungen
+aufgenommen werden möchten, gilt Folgendes:
 a
+
+Studierende, die innerhalb der Universität Bern den medizinischen Studiengang wechseln
+möchten und nach dem in dieser Verordnung beschriebenen Verfahren zum
+Bachelorstudiengang zugelassen wurden, können ab dem zweiten Studienjahr zum angestrebten
+Studiengang zugelassen werden, sofern sie die Zulassungsvoraussetzungen für den
+angestrebten Studiengang erfüllen und Studienplätze vorhanden sind. Sie haben bei der
+Vergabe der Studienplätze gegenüber Medizinstudierenden von anderen Universitäten Vorrang.
 
 b
 
+Medizinstudierende von anderen Universitäten, die nach dem in dieser Verordnung
+beschriebenen Verfahren zum Bachelorstudiengang zugelassen wurden, können ab dem zweiten
+Studienjahr zugelassen werden, sofern sie die übrigen Zulassungsvoraussetzungen erfüllen und
+Studienplätze vorhanden sind. Sie können gleichzeitig den medizinischen Studiengang
+wechseln, sofern sie die Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllen
+und Studienplätze vorhanden sind.
+
 c
+
+Medizinstudierende von anderen Universitäten sowie Studierende, die innerhalb der Universität
+Bern den medizinischen Studiengang wechseln möchten und nicht nach dem in dieser
+Verordnung beschriebenen Verfahren zugelassen wurden, können erst ab dem dritten
+Studienjahr zugelassen werden, sofern sie die übrigen Zulassungsvoraussetzungen erfüllen und
+Studienplätze vorhanden sind. Medizinstudierende der Universität Bern haben bei der Vergabe
+der Studienplätze gegenüber Medizinstudierenden von anderen Universitäten Vorrang.
 
 d
 
-Medizinstudierende von anderen Universitäten, die nach dem in dieser Verordnung
-beschriebenen Verfahren zum Studium zugelassen wurden, können ab dem zweiten Studienjahr
-an die Universität Bern zugelassen werden, sofern sie die übrigen Zulassungsvoraussetzungen
-erfüllen und freie Studienplätze vorhanden sind.
-Medizinstudierende von anderen Universitäten, die nicht nach dem in dieser Verordnung
-beschriebenen Verfahren zum Studium zugelassen wurden, können erst ab dem dritten
-Studienjahr an die Universität Bern zugelassen werden, sofern sie die übrigen
-Zulassungsvoraussetzungen erfüllen und freie Studienplätze vorhanden sind.
-Medizinstudierende, die innerhalb der Universität Bern den medizinischen Studiengang wechseln
-möchten und nicht nach dem in dieser Verordnung beschriebenen Verfahren zugelassen wurden,
-können erst ab dem dritten Studienjahr zugelassen werden, sofern sie die übrigen
-Zulassungsvoraussetzungen erfüllen und freie Studienplätze vorhanden sind.
-Studierende eines nichtmedizinischen Studienganges werden nur zugelassen, wenn sie das in
-dieser Verordnung beschriebene Verfahren durchlaufen haben und die übrigen
-Zulassungsvoraussetzungen erfüllen.
+... [Aufgehoben am 4. 11. 2009]
 
 Art. 13
 Unregelmässigkeiten während des Tests
@@ -171,6 +188,35 @@ Testergebnis von null Punkten.
 anwendbar, die als Studienort erster Wahl die Universität Bern angegeben haben. Studienanwärterinnen
 und -anwärter, die mit der getroffenen Massnahme nicht einverstanden sind, können von der
 Universitätsleitung eine beschwerdefähige Verfügung verlangen.
+2a. Zulassung zum Masterstudiengang [Eingefügt am 4. 11. 2009]
+Art. 13a [Eingefügt am 4. 11. 2009]
+Zu einem Masterstudiengang mit Zulassungsbeschränkungen wird zugelassen, wer über einen
+Bachelorabschluss oder einen äquivalenten Abschluss in der entsprechenden Studienrichtung verfügt,
+wobei die Studienplätze nach folgender absteigender Priorität vergeben werden:
+a
+
+an Personen, die im Vorjahr in Bern das Bachelorstudium (B Med oder B Dent Med) erfolgreich
+abgeschlossen haben,
+
+b
+
+an Personen, die im Vorjahr in Bern im Masterstudiengang studiert haben, jedoch wegen
+mangelnder Leistungen nicht 60 Kreditpunkte erwerben konnten (Repetentinnen und
+Repetenten),
+
+c
+
+an Personen, die das Bachelorstudium in Bern (B Med oder B Dent Med) in einem anderen als
+dem Vorjahr erfolgreich abgeschlossen haben,
+
+d
+
+an Personen, die aufgrund von Vereinbarungen mit anderen Hochschulen übernommen werden,
+
+e
+
+an die übrigen Personen.
+
 3. Rechtspflege und Schlussbestimmung
 Art. 14
 Rechtspflege
@@ -188,6 +234,10 @@ Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 Anhang
-19. 6. 1996 V BAG 96-54, in Kraft am 1. 10. 1996
+19.6.1996 V
+BAG 96–54, in Kraft am 1. 10. 1996
 Änderungen
-25. 11. 1998 V BAG 99-2, in Kraft am 1. 2. 1999
+25.11.1998 V
+BAG 99–2, in Kraft am 1. 2. 1999
+4.11.2009 V
+BAG 09–138, in Kraft am 1. 1. 2010
