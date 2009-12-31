@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129946/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -22,10 +22,12 @@ beschliesst:
 1.1 Anerkennung
 Art. 1
 Grundsatz
-1 In einem Amtsbezirk wird in der Regel nur ein Amtsanzeiger anerkannt. Ausnahmen sind mit Rücksicht
+1 In einem Verwaltungskreis [Fassung vom 14. 10. 2009] wird in der Regel nur ein Amtsanzeiger anerkannt.
 
-auf besondere regionale Verhältnisse möglich.
-2 Die Herausgabe eines gemeinsamen Amtsanzeigers für mehrere Amtsbezirke ist zulässig.
+Ausnahmen sind mit Rücksicht auf besondere regionale Verhältnisse möglich.
+2 Die Herausgabe eines gemeinsamen Amtsanzeigers für mehrere Verwaltungskreise [Fassung vom 14.
+
+10. 2009] ist zulässig.
 3 Für eine bestimmte Einwohnergemeinde oder gemischte Gemeinde darf nur ein Amtsanzeiger als
 
 amtliches Publikationsorgan bezeichnet werden.
@@ -65,8 +67,8 @@ Verlagsverträge, ordnet das Amt für Gemeinden und Raumordnung die notwendigen 
 2 Es kann eine formlose Ermahnung vornehmen, wenn dies zur Wiederherstellung des rechtmässigen
 
 Zustandes genügt.
-Art. 5
 
+Art. 5
 Entzug der Anerkennung
 1 Das Amt für Gemeinden und Raumordnung kann einem Amtsanzeiger die staatliche Anerkennung
 
@@ -104,7 +106,7 @@ und politischen Neutralität zu beachten. Vorbehalten bleibt Artikel 8.
 Sittlichkeit verstossen.
 Art. 8
 Politische Veröffentlichungen
-1 Gestattet sind folgende politischen Inserate, die nicht zugleich kommerzielle oder ähnliche Werbung
+1 Gestattet sind folgende politische Inserate, die nicht zugleich kommerzielle oder ähnliche Werbung
 
 enthalten dürfen:
 a
@@ -119,7 +121,7 @@ geworben wird,
 c
 
 Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen von Bund, Kanton,
-Amtsbezirken und Gemeinden.
+Amtsbezirken, Verwaltungsregionen und -kreisen sowie Gemeinden. [Fassung vom 14. 10. 2009]
 
 2 Politische Veröffentlichungen müssen den Namen der für das Inserat verantwortlichen natürlichen oder
 
@@ -134,8 +136,8 @@ Für die Einhaltung der Vorschriften gemäss Artikel 7 bis 9 ist die Verlegerin 
 verantwortlich, sofern die Satzungen oder der Verlagsvertrag nicht ein anderes Organ bezeichnen.
 Art. 11
 Abweisung unzulässiger Veröffentlichungen
-1 Die Verlegerin, der Verleger oder das zuständige Organ weist unzulässige Inserate oder Beilagen ab.
 
+1 Die Verlegerin, der Verleger oder das zuständige Organ weist unzulässige Inserate oder Beilagen ab.
 2 Die Abweisung erfolgt auf Verlangen schriftlich. Sie ist zu begründen und mit einer
 
 Rechtsmittelbelehrung zu versehen.
@@ -186,8 +188,8 @@ Art. 15
 Jede Person kann einsehen
 a
 
-bei den Regierungsstatthalterämtern die Ausgaben der Amtsanzeiger des Amtsbezirks für das
-laufende und das vorangegangene Jahr,
+bei den Regierungsstatthalterämtern die Ausgaben der Amtsanzeiger des Verwaltungskreises
+[Fassung vom 14. 10. 2009] für das laufende und das vorangegangene Jahr,
 
 b
 
@@ -204,8 +206,8 @@ Gemeinde- und Kirchendirektion Beschwerde [Fassung vom 29. 10. 2008] geführt we
 
 (VRPG [BSG 155.21]). [Fassung vom 29. 10. 2008]
 7. Übergangs- und Schlussbestimmungen
-Art. 17
 
+Art. 17
 Übergangsbestimmungen
 1 Die zum Zeitpunkt des Inkrafttretens staatlich anerkannten Amtsanzeiger behalten ihre Anerkennung.
 2 Sie haben ihre Satzungen oder Verlagsverträge innert fünf Jahren seit dem Inkrafttreten den
@@ -221,13 +223,10 @@ Bern, 11. August 1993
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
-Anhang I [Anhang Fassung vom 23. 10. 2002]
+Anhang I [ Fassung vom 23. 10. 2002]
 Liste der regelmässigen kostenlosen Veröffentlichungen (Art. 12 Abs. 3)
-Gegenstand der Veröffentlichung
-
 Anzahl Veröffentlichungen pro
-Jahr (mit * pro Vorfall und Jahr)
-
+Gegenstand der Veröffentlichung Jahr (mit * pro Vorfall und Jahr)
 1.
 
 Gesamte kantonale Verwaltung
@@ -261,9 +260,12 @@ Verwaltungsrechtspflege
 
 1.5 [Fassung vom 20. 9. 2006]
 
-Ausschreibungen von Bau-, Liefer- 1*
-und Dienstleistungsaufträgen
+Ausschreibungen von Bau-,
+Liefer- und
+Dienstleistungsaufträgen
 (öffentliche Beschaffungen)
+
+1*
 
 1.6
 
@@ -290,8 +292,9 @@ Abstimmungen
 
 2.2 [Fassung vom 20. 9. 2006]
 
-Wahlvorschläge und Bedingungen 1*
-für den Versand des
+Wahlvorschläge und
+1*
+Bedingungen für den Versand des
 Werbematerials bei Wahlen des
 Grossen Rates, des
 Regierungsrates und des
@@ -301,15 +304,17 @@ Bernjurassischen Rates
 
 1*
 
-2.3 [Fassung vom 20. 9. 2006]
+2.3 [Fassung vom 14. 10. 2009]
 
-Kreis- und
+Wahlen der Behörden in den
 1*
-Bezirksbehördenwahlen:
-Anordnung der Wahlen und
-Ansetzung des öffentlichen
-Wahlgangs, Veröffentlichungen
-der Kandidatinnen- und
+Verwaltungsregionen,
+Verwaltungskreisen und
+Amtsbezirken: Anordnung der
+Wahlen und Ansetzung des
+öffentlichen Wahlgangs,
+Veröffentlichungen der
+Kandidatinnen- und
 Kandidatennamen und der
 Bedingungen für den Versand des
 Werbematerials
@@ -317,9 +322,11 @@ Werbematerials
 2.4
 
 Hinweis auf das
-1*
 Gesetzesreferendum in
-eidgenössischen Angelegenheiten
+eidgenössischen
+Angelegenheiten
+
+1*
 
 2.5
 
@@ -328,26 +335,26 @@ Referendum in kantonalen
 Angelegenheiten (Art. 54 Abs. 1
 Bst. b GPR [BSG 141.1])
 
+1*
+
 2.6
 
-Daten der Sessionen des Grossen 1*
-Rates
+Daten der Sessionen des
+Grossen Rates
+
+1*
 
 3.
 
 Volkswirtschaftsdirektion
-
-1*
-
 [Fassung vom 20. 9. 2006]
 
 3.1
 
 Schul- und Kursangebot
+1*
 INFORAMA – Bildungs-,
 Beratungs- und Tagungszentrum
-
-1*
 
 3.2
 
@@ -406,16 +413,11 @@ Nutztierbestände
 
 1
 
-3.11
-
-Anordnung von Massnahmen bei
+3.11 [Fassung vom 14. 10. 2009] Anordnung von Massnahmen bei 1*
 Seuchenausbruch (z.B.
 Bienensperren; nur im
 Amtsanzeiger des betroffenen
-Amtsbezirks)
-
-1*
-
+Verwaltungskreises)
 3.12
 
 Vorgehen bei Unwetterschäden
@@ -446,14 +448,16 @@ gemäss Artikel 10 des
 Bundesgesetzes über den Wald
 (WaG; SR 921.0)
 
+1*
+
 3.16
 
 Aufruf an die Waldbesitzer bzw.
 1*
-Waldbesitzerinnen und Holzkäufer
-bzw. Holzkäuferinnen betreffend
-umweltgefährdende Stoffe
-gemäss Artikel 18 WaG
+Waldbesitzerinnen und
+Holzkäufer bzw. Holzkäuferinnen
+betreffend umweltgefährdende
+Stoffe gemäss Artikel 18 WaG
 
 3.17
 
@@ -497,13 +501,13 @@ Artikel 32 KWaV
 
 3.23
 
-Kurse der forstlichen Aus-, Fort1*
+Kurse der forstlichen Aus-, Fort- 1*
 und Weiterbildung gemäss Artikel
 61 KWaV
 
 3.24
 
-Bekanntgabe der Ausgabestellen
+Bekanntgabe der Ausgabestellen 2
 von Fischereipatenten
 
 3.25
@@ -527,6 +531,18 @@ c
 Kontrollorgane der
 Fischereiaufsicht
 
+1*
+
+1*
+
+1*
+
+1
+
+1
+
+1
+
 3.26
 
 Beschlüsse betreffend
@@ -538,30 +554,11 @@ Naturdenkmälern
 
 Bekanntmachungen des
 Naturschutzinspektorates:
-
-1*
-
-1*
-
-1*
-
-1*
-
-2
-
-1
-
-1
-
-1
-
-1*
-
 a
 
 Aufruf zum Schutz der
-Vegetation oder geschützter
-Pflanzen
+Vegetation oder
+geschützter Pflanzen
 
 b
 
@@ -593,8 +590,9 @@ Eichpflicht von Messmitteln
 b
 
 Bekanntmachung
-betreffend die Eingliederung
-und Weiterbildung von
+betreffend die
+Eingliederung und
+Weiterbildung von
 Arbeitslosen
 
 c
@@ -602,6 +600,8 @@ c
 Aufrufe und Weisungen im
 Rahmen des Vollzugs der
 Luftreinhaltevorschriften
+
+1*
 
 1*
 
@@ -655,16 +655,15 @@ b
 
 Ernährungsberatung
 
+4
+
+2
+
 c
 
 Informationen über die
 Organentnahme bei
 Verstorbenen
-
-4
-
-2
-2
 
 d
 
@@ -672,6 +671,8 @@ Bekanntmachungen der
 regionalen ärztlichen und
 zahnärztlichen
 Notfalldienste
+
+2
 
 wöchentlich
 
@@ -729,13 +730,13 @@ Theologische Schule)
 
 2*
 
-5.3
+5.3 [Fassung vom 14. 10. 2009]
 
 Veröffentlichungen gesetzlicher
 und gerichtlicher Gütertrennung
 gemäss Art. 188 und 189 ZGB
 [SR 210] (nur im betreffenden
-Amtsbezirk)
+Verwaltungskreis)
 
 1*
 
@@ -765,17 +766,18 @@ ins Grundbuch
 
 5.7
 
-Ausserordentliche Anordnungen 1*
+Ausserordentliche Anordnungen
 (Feuerungsverbote,
 Waldbrandgefahr,
-gemeindepolizeiliche Verbote etc.)
+gemeindepolizeiliche Verbote
+etc.)
+
+1*
 
 5.8
 
-Publikationen der Mietämter (vgl.
+Publikationen der Mietämter (vgl. 1*
 Art. 5 Dekret über die Mietämter)
-
-1*
 
 5.9
 
@@ -813,24 +815,36 @@ betreffend das Pflegekinderwesen
 
 5.14
 
-Bekanntmachungen betreffend die
-Stiftungsaufsicht:
-a Mitteilungen an
-Personalvorsorgeeinrichtungen,
+Bekanntmachungen betreffend
+die Aufsicht über Stiftungen und
+Vorsorgeeinrichtungen: [Fassung
+vom 21. 10. 2009]
+
+a
+
+Mitteilungen an
+Vorsorgeeinrichtungen,
 Arbeitgeberinnen und
-Arbeitgeber sowie betroffene
-Arbeitnehmerinnen,
-Arbeitnehmer und Destinatäre
+Arbeitgeber sowie
+betroffene
+Arbeitnehmerinnen und
+Arbeitnehmer [Fassung vom
 
-5.15
+1* bis 2*
 
-6.
+21. 10. 2009]
 
 b
 
 Veröffentlichungen
-betreffend klassische
-Stiftungen
+betreffend Stiftungen und
+Vorsorgeeinrichtungen
+
+1*
+
+[Fassung vom 21. 10. 2009]
+
+5.15
 
 c
 
@@ -864,23 +878,20 @@ durch das Amt für
 Sozialversicherung und
 Stiftungsaufsicht (ASVS)
 
-1* bis 2*
-
-1*
-
 2
 
 2*
 
 12
 
+6.
+
 Polizei- und Militärdirektion
 [Fassung vom 20. 9. 2006]
 
 6.1
 
-Bekanntmachung des Amtes für
-höchstens 6
+Bekanntmachung des Amtes für höchstens 6
 Migration und Personenstand des
 Kantons Bern betreffend
 bewilligungspflichtige Tätigkeiten
@@ -893,8 +904,6 @@ Strassenverkehrs- und
 Schifffahrtsamtes betreffend
 bewilligungspflichtige Tätigkeiten
 
-höchstens 6
-
 6.3
 
 Erlass und Aufhebung von
@@ -905,9 +914,11 @@ von Gewässern
 6.4
 
 Aufruf zur Mitarbeit bei der
+Betreuung von straffälligen
+Frauen und Männern (Art. 110
+SMVV)
+
 höchstens 6
-Betreuung von straffälligen Frauen
-und Männern (Art. 110 SMVV)
 
 6.5
 
@@ -945,7 +956,16 @@ a
 Öffnungszeiten der
 Polizeiwachen bzw. -posten
 (nur im Amtsanzeiger des
-betroffenen Amtsbezirks)
+betroffenen
+Verwaltungskreises)
+
+höchstens 6
+
+2
+
+[Fassung vom 14. 10. 2009]
+
+6.10
 
 b
 
@@ -973,8 +993,6 @@ Verkehrsteilnehmerinnen
 und -teilnehmer zum
 Schuljahresbeginn
 
-2
-
 5
 
 4
@@ -982,8 +1000,6 @@ Schuljahresbeginn
 4
 
 1
-
-6.10
 
 Anordnung der Zentralstelle für
 1*
@@ -1007,16 +1023,15 @@ organisiert werden
 
 7.
 
-Finanzdirektion [Fassung vom 20.
+Finanzdirektion [Fassung vom
 
 1
 
-9. 2006]
+20. 9. 2006]
 
 7.1
 
-Bekanntmachung betreffend die
-1
+Bekanntmachung betreffend die 1
 amtliche Bewertung von Neu- und
 Umbauten
 
@@ -1024,8 +1039,6 @@ Umbauten
 
 Bekanntmachung betreffend die
 Verrechnungssteuer
-
-1
 
 7.3
 
@@ -1059,6 +1072,8 @@ Erziehungsdirektion [Fassung
 
 1
 
+1
+
 3
 
 1
@@ -1077,11 +1092,10 @@ Voraussetzungen für Stipendien
 8.2
 
 Bekanntmachungen von
+1*
 öffentlichen Veranstaltungen und
 Verlautbarungen der Universität
 Bern
-
-1*
 
 8.3
 
@@ -1097,15 +1111,11 @@ Wettbewerben und anderen
 Ausschreibungen der staatlichen
 kulturellen Kommissionen
 
-1*
-
 8.5
 
-Mitteilungen des Amtes für Kultur
+Mitteilungen des Amtes für Kultur 1
 über das Einreichen von
 Beitragsgesuchen
-
-1
 
 8.6
 
@@ -1113,14 +1123,16 @@ Veröffentlichung der
 Entschädigungsansätze für die
 Lehrerschaft
 
-höchstens 2
-
 8.7
 
 Kurse, die das Interregionale
 3
 Fortbildungszentrum Tramelan für
 Arbeitslose organisiert
+
+1*
+
+höchstens 2
 
 8.8
 
@@ -1147,67 +1159,56 @@ Fachschulen und Mittelschulen
 
 1*
 
-8.11
-
-Bekanntmachungen betreffend
+8.11 [Fassung vom 14. 10. 2009] Bekanntmachungen betreffend
 1*
 Arbeitsbeginn an Bauinventar (nur
-im betreffenden Amtsbezirk)
-
-8.12
-
-Bekanntmachungen betreffend
+im betreffenden Verwaltungskreis)
+8.12 [Fassung vom 14. 10. 2009] Bekanntmachungen betreffend
 Einsichtnahme in
 Bauinventarentwurf (nur im
-betreffenden Amtsbezirk)
+betreffenden Verwaltungskreis)
 
 1*
 
-8.13
-
-Bekanntmachungen betreffend
+8.13 [Fassung vom 14. 10. 2009] Bekanntmachungen betreffend
 Genehmigung oder Beschluss
 eines Bauinventars (nur im
-betreffenden Amtsbezirk)
+betreffenden Verwaltungskreis)
 
 1*
 
 8.14
 
+1
+
 Bekanntmachung betreffend
 Tätigkeit der kantonalen
 Denkmalpflege
 
-1
-
-8.15
-
-Bekanntmachung von Perimetern 1*
+8.15 [Fassung vom 14. 10. 2009] Bekanntmachung von Perimetern 1*
 und Auflagen bezüglich
-archäologischer Schutzzonen oder
-Objekten bzw. von geschützten
-Baudenkmälern (nur im
-betreffenden Amtsbezirk)
-
+archäologischer Schutzzonen
+oder Objekten bzw. von
+geschützten Baudenkmälern (nur
+im betreffenden Verwaltungskreis)
 8.16
 
 Bekanntmachungen von
+1*
 öffentlichen Veranstaltungen und
 Verlautbarungen der Berner
 Fachhochschule
 
 8.17
 
-Bekanntmachungen des Amtes für 1*
-Kindergarten, Volksschule und
+Bekanntmachungen des Amtes
+1*
+für Kindergarten, Volksschule und
 Beratung, insbesondere von
 Veranstaltungen, Kursen und
 neuen Publikationen der
-Erziehungsberatung [Fassung vom
-
-1*
-
-5. 3. 2008]
+Erziehungsberatung [Fassung
+vom 5. 3. 2008]
 
 8.18
 
@@ -1289,25 +1290,26 @@ Sträuchern
 
 9.7
 
-Bekanntmachungen betreffend die 2
-Instandstellung von Leitungen
+Bekanntmachungen betreffend
+2
+die Instandstellung von Leitungen
 
 9.8
 
-Verkehrsbeschränkungen zu Land 2*
-und zu Wasser
+Verkehrsbeschränkungen zu
+Land und zu Wasser
 
 9.9
 
-Aufforderung zur Anmeldung von
+Aufforderung zur Anmeldung von 2*
 Entschädigungsansprüchen bei
 Enteignungen
 
 9.10
 
 Veröffentlichungen betreffend die 2*
-Einsichtnahme im Zusammenhang
-mit
+Einsichtnahme im
+Zusammenhang mit
 Umweltverträglichkeitsprüfungen
 
 9.11
@@ -1378,6 +1380,8 @@ elektrischen Leitungen
 
 1
 
+2*
+
 9.21
 
 Bekanntmachung von
@@ -1397,12 +1401,9 @@ Stoffe und Bodenschutz
 9.23
 
 Einladungen zu
+1*
 Informationsveranstaltungen (nur
 für die betreffenden Gebiete)
-
-2*
-
-1*
 
 9.24
 
@@ -1427,8 +1428,8 @@ wassergefährdender Flüssigkeiten
 
 9.27
 
-Hinweise auf Berufsprüfungen des 2
-Tankrevisionsgewerbes
+Hinweise auf Berufsprüfungen
+des Tankrevisionsgewerbes
 
 9.28
 
@@ -1436,8 +1437,11 @@ Erlass und Aufhebung von
 1*
 Verkehrsmassnahmen im Bereich
 von Kantons- und
-Nationalstrassen [Fassung vom 20.
-9. 2006]
+Nationalstrassen [Fassung vom
+
+2
+
+20. 9. 2006]
 
 Anhang II
 11.8.1993 V
@@ -1461,3 +1465,9 @@ BAG 06–103, in Kraft am 1. 11. 2006
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 08–32 (II.), in Kraft am 1. 5. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
+
+21.10.2009 V
+über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
+1. 2010
