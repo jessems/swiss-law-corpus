@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/25952/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/25960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -18,26 +18,32 @@ massgeblichen Verfahren (UVPVV)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den
-Umweltschutz, namentlich die Artikel 9 und 36;
+Umweltschutz (USG), namentlich die Artikel 10a Abs. 3, 10c und 36;
 gestützt auf die Verordnung des Bundes vom 19. Oktober 1988 über die
 Umweltverträglichkeitsprüfung (UVPV);
-auf Antrag der Baudirektion,
+auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Zweck
+
 Diese Verordnung soll:
 a) die UVPV durch kantonale Vollzugsbestimmungen vervollständigen;
-b) die zuständigen Behörden und massgeblichen Verfahren gemäss
-Artikel 5 UVPV bezeichnen;
+b) die zuständigen Behörden und massgeblichen Verfahren gemäss Artikel
+5 UVPV bezeichnen;
 c) die Rolle der Ausführungsorgane gemäss UVPV präzisieren;
 d) die materielle und formelle Koordination der Bewilligungen, denen ein
 Projekt unterliegen kann, erleichtern und fördern.
 Art. 2
+
 Umweltverträglichkeitsprüfung
-1 Die Umweltverträglichkeitsprüfung (UVP) muss die Überprüfung der
+
+1
+
+Die Umweltverträglichkeitsprüfung (UVP) muss die Überprüfung der
 Übereinstimmung
 eines
 Projekts
@@ -47,6 +53,7 @@ bundesrechtlichen
 Umweltschutzvorschriften nach Artikel 3 Abs. 1 UVPV sowie mit den
 kantonalen und kommunalen Bestimmungen im Bereich des
 Umweltschutzes ermöglichen.
+
 1
 
 Umweltverträglichkeitsprüfungen – V
@@ -61,15 +68,14 @@ namentlich
 2. KAPITEL
 Verfahren und Zuständigkeiten
 Art. 3
+
 Zuständige Behörde
-1 Die UVP wird im Rahmen des massgeblichen kantonalen Verfahrens
-nach den Artikeln 5, 6 und 7 dieser Verordnung von der zuständigen
-Behörde durchgeführt.
-2 Ist jedoch ein baubewilligungspflichtiges Projekt ausserhalb der Bauzone
-vorgesehen (Sonderbewilligung gemäss Art. 24 des Bundesgesetzes über
-die Raumplanung und Art. 59 des Raumplanungs- und Baugesetzes,
-RPBG), so wird die UVP durch die Raumplanungs-, Umwelt- und
-Baudirektion durchgeführt.
+
+1 Die UVP wird im Rahmen des massgeblichen kantonalen Verfahrens nach
+
+den Artikeln 5, 6 und 7 dieser Verordnung von der zuständigen Behörde
+durchgeführt.
+2…
 3 Die zuständige Behörde entscheidet im Streitfall, ob die neue oder
 geänderte Anlage einer Umweltverträglichkeitsprüfung unterstellt ist.
 Art. 4
@@ -77,23 +83,25 @@ Umweltschutzfachstelle
 Das Amt für Umwelt (AfU) ist die Umweltschutzfachstelle gemäss UVPV.
 Art. 5
 
-Massgebliche Verfahren gemäss RPBG
-
+Massgebliche Verfahren gemäss Raumplanungs- und Baugesetz
+(RPBG)
 1 Für Projekte, deren Realisierung vom RPBG (Anhang 1) abhängt, ist die
-
 UVP auf der höchstmöglichen Planungsstufe durchzuführen. Der
 Detailgrad muss dabei genügend sein, um die Übereinstimmung mit der
 Umweltschutzgesetzgebung schlüssig aufzeigen zu können.
 2 Für diese Projekte ist das massgebliche Verfahren:
-a) die Genehmigung des Zonennutzungsplans (Art. 81 Abs. 3 RPBG),
+a) die Genehmigung des Zonennutzungsplans (Art. 86 Abs. 3 RPBG),
 wenn das Projekt eine Zonennutzungsänderung erfordert oder wenn die
 Gemeinde der Bauzone Land zuordnet, auf dem gleichzeitig eine UVPpflichtige Anlage gemäss Anhang der UVPV geplant ist;
-b) die Genehmigung des Detailbebauungsplans (Art. 81 Abs. 3 RPBG),
-für die Fälle gemäss Artikel 67 ff. des RPBG;
-c) die Erteilung der Standortbewilligung für die in Artikel 185 RPBG
+b) die Genehmigung des Detailbebauungsplans (Art. 86 Abs. 3 RPBG), für
+die Fälle gemäss Artikel 62 ff. des RPBG;
+c) die Erteilung der Standortbewilligung für die in Artikel 152 RPBG
 vorgesehenen Fälle;
-d) die Erteilung der Bau- oder der Ausbeutungsbewilligung für alle
-übrigen Fälle (Art. 169 ff RPBG).
+d) die Erteilung der Baubewilligung für alle übrigen Fälle (Art. 135 ff
+RPBG).
+3 Für die Fälle nach Absatz 2 Bst. a und b sowie für Projekte ausserhalb der
+Bauzonen nach Absatz 2 Bst. d (Art. 16a und 24 des Bundesgesetzes über
+die Raumplanung und Art. 136 RPBG) ist die Raumplanungs-, Umweltund Baudirektion (RUBD) zuständig.
 
 2
 
@@ -101,21 +109,17 @@ Umweltverträglichkeitsprüfungen – V
 
 810.15
 
-3
-
-Die Raumplanungs-, Umwelt- und Baudirektion ist die zuständige
-Behörde für die in Absatz 2 Bst. a und b erwähnten Fälle.
 4 Der Oberamtmann ist die zuständige Behörde für die in Absatz 2 Bst. c
+
 und d erwähnten Fälle.
 5 Das Bau- und Raumplanungsamt ist die Koordinationsbehörde.
 Art. 6
 
 Massgebliches Verfahren gemäss Strassengesetz
 
-1
+1 Für Projekte, deren Realisierung vom Strassengesetz (Anhang 2) abhängt,
 
-Für Projekte, deren Realisierung vom Strassengesetz (Anhang 2)
-abhängt, ist die Plangenehmigung das massgebliche Verfahren (Art. 37
+ist die Plangenehmigung das massgebliche Verfahren (Art. 37
 Strassengesetz).
 2 Die Raumplanungs-, Umwelt- und Baudirektion ist die zuständige
 Behörde.
@@ -124,9 +128,7 @@ Art. 7
 
 Massgebliches Verfahren gemäss Gesetz über die
 Bodenverbesserungen
-
 1
-
 Für Projekte, deren Realisierung vom Gesetz über die
 Bodenverbesserungen abhängt (Anhang 3), ist die Genehmigung des
 Vorprojektes das massgebliche Verfahren (Art. 18a und 18b des Gesetzes
@@ -147,13 +149,6 @@ a) vorgängig den Gesuchsteller, die Umweltschutzfachstelle und die
 übrigen vom Projekt betroffenen Dienststellen zusammenbringen, um
 alle für die Ausarbeitung des Projekts notwendigen Informationen zu
 sammeln;
-
-3
-
-Umweltverträglichkeitsprüfungen – V
-
-810.15
-
 b) den
 Informationsfluss
 während
@@ -161,10 +156,15 @@ der
 Erarbeitung
 des
 Umweltverträglichkeitsberichts sicherstellen;
-c) die zuständige Behörde über das Fortschreiten des Projekts
-informieren;
+c) die zuständige Behörde über das Fortschreiten des Projekts informieren;
 d) dafür sorgen, dass der Umweltverträglichkeitsbericht während der
 öffentlichen Auflage des Projekts eingesehen werden kann;
+3
+
+Umweltverträglichkeitsprüfungen – V
+
+810.15
+
 e) dem AfU die Gutachten der gemäss Artikel 3 UVPV betroffenen
 Dienststellen zustellen;
 f) die materielle und formelle Koordination mit den anderen für die
@@ -182,29 +182,22 @@ Subventionsbehörde des Bundes einholen (Art. 22 UVPV).
 Abwicklung der UVP
 Art. 9
 Voruntersuchung und Pflichtenheft
-1 Das AfU beurteilt die Voruntersuchung und das Pflichtenheft aufgrund
-der
-Gutachten
-der
-vom
-Vollzug
-bundesrechtlicher
+1 Das AfU beurteilt die Voruntersuchung und das Pflichtenheft (Art. 8 Abs.
+2 UVPV) aufgrund der Gutachten der vom Vollzug bundesrechtlicher
 Umweltschutzbestimmungen betroffenen Dienststellen (Art. 3 UVPV)
-sowie, falls erforderlich, aufgrund des Gutachtens des Bundesamtes für
-Umwelt, Wald und Landschaft (BUWAL). Dazu steht dem AfU ab Erhalt
-dieser Gutachten ein Monat zur Verfügung.
-2 Nach der Voruntersuchung prüft das AfU, ob die Realisierung des
+sowie, falls erforderlich, aufgrund des Gutachtens des Bundesamts für
+Umwelt (BAFU). Das AfU gibt seine Beurteilung innert einem Monat nach
+Erhalt dieser Gutachten ab.
+2
+Nach der Voruntersuchung prüft das AfU, ob die Realisierung des
 Projekts die Umwelt erheblich belasten kann (Art. 8 Abs. 2 UVPV).
 Art. 10
 
 Zugänglichkeit und Beurteilung des
 Umweltverträglichkeitsberichtes
-1 Der Umweltverträglichkeitsbericht wird gleichzeitig mit der öffentlichen
-Auflage des Projekts mittels Anzeige im Amtsblatt öffentlich zugänglich
-gemacht. Die Vernehmlassung dauert gleich lange wie die öffentliche
-Auflage, welche durch das massgebliche Verfahren bestimmt wird, wobei
-Artikel 12a des Bundesgesetzes über den Natur- und Heimatschutz
-vorbehalten bleibt.
+1 Der Umweltverträglichkeitsbericht wird während 30 Tagen gleichzeitig
+mit der öffentlichen Auflage des Projekts durch Anzeige im Amtsblatt
+öffentlich zugänglich gemacht.
 2
 Das
 AfU
@@ -214,12 +207,6 @@ die
 Beurteilung
 des
 Umweltverträglichkeitsberichtes folgende Unterlagen:
-4
-
-Umweltverträglichkeitsprüfungen – V
-
-810.15
-
 a) die
 Gutachten
 der
@@ -228,31 +215,44 @@ Vollzug
 bundesrechtlicher
 Umweltschutzbestimmungen betroffenen Dienststellen und Organe
 (Art. 3 UVPV);
-b) falls erforderlich das Gutachten des BUWAL;
+b) falls erforderlich das Gutachten des BAFU;
 c) falls erforderlich die Stellungnahmen der Behörden, die für die
 Erteilung der Bewilligungen nach Artikel 21 UVPV zuständig sind.
 3 Dem AfU steht für die Beurteilung des Umweltverträglichkeitsberichtes
 ab Erhalt aller Gutachten nach Absatz 2 dieses Artikels ein Monat zur
 Verfügung.
+
+4
+
+810.15
+
+Umweltverträglichkeitsprüfungen – V
+
 4 Um die Zirkulation der Unterlagen zu erleichtern, wird der Gesuchsteller
+
 eingeladen,
 eine
 genügende
 Anzahl
-Exemplare
-des
 Umweltverträglichkeitsberichtes zu liefern.
 Art. 11
+
+Exemplare
+
+des
+
 Prüfung der Umweltverträglichkeit
+
 1 Die zuständige Behörde führt die Umweltverträglichkeitsprüfung gemäss
+
 UVPV durch und sorgt für eine gute Koordination mit den übrigen
 notwendigen Bewilligungen. Dabei hört sie gegebenenfalls die betroffene
 Subventionsbehörde des Bundes an.
 2 Die zuständige Behörde gibt im Amtsblatt bekannt, wo der
 Umweltverträglichkeitsbericht, dessen Beurteilung durch das AfU, die
-Ergebnisse einer allfälligen Anhörung des BUWAL sowie der definitive
-Entscheid – soweit er die Ergebnisse der Prüfung betrifft – gemäss den
-Vorgaben nach Artikel 20 UVPV eingesehen werden können.
+Ergebnisse einer allfälligen Anhörung des BAFU sowie der definitive
+Entscheid – soweit er die Ergebnisse der Prüfung betrifft – eingesehen
+werden können (Art. 20 UVPV).
 4. KAPITEL
 Vorsorge und Kontrolle
 Art. 12
@@ -268,18 +268,10 @@ Kurzbericht zur Umweltverträglichkeit
 1 Für Objekte, die der UVP-Pflicht nicht unterstehen, aber die Umwelt
 voraussichtlich erheblich belasten können, kann das AfU die Erstellung
 eines Kurzberichtes zur Umweltverträglichkeit verlangen.
-5
-
-Umweltverträglichkeitsprüfungen – V
-
-810.15
-
 2 Der Kurzbericht zur Umweltverträglichkeit muss alle Angaben enthalten,
-
 die die Behörde braucht, um die Auswirkungen eines Projekts auf die
 Umwelt beurteilen zu können. Die Artikel 13, 15, 18 und 20 UVPV sind
 auf Kurzberichte zur Umweltverträglichkeit nicht anwendbar.
-
 Art. 14
 
 Ökologische Baubegleitung
@@ -290,10 +282,17 @@ Die zuständige Behörde kann vom Gesuchsteller eine ökologische
 Baubegleitung verlangen.
 2 Die zuständige Behörde stellt sicher, dass die Massnahmen realisiert
 werden und dass die Anlage den im Entscheid festgelegten Zielsetzungen
+
+5
+
+Umweltverträglichkeitsprüfungen – V
+
+810.15
+
 entspricht, indem sie eine ökologische Abnahme der Bauarbeiten
 durchführt.
-3 Die ökologische Bauabnahme wird vom Bauherrn in Zusammenarbeit
-mit der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den
+3 Die ökologische Bauabnahme wird vom Bauherrn in Zusammenarbeit mit
+der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den
 betroffenen Dienststellen durchgeführt.
 5. KAPITEL
 Schlussbestimmungen
@@ -307,18 +306,13 @@ Diese Verordnung wird rückwirkend auf den 1. Juli 2002 in Kraft gesetzt.
 
 ANHANG 1
 UVP-pflichtige Anlagen, für die das massgebliche Verfahren vom
-Raumplanungs- und Baugesetz vom 9. Mai 1983 (Art. 5) abhängt 1)
+Raumplanungs- und Baugesetz vom 2. Dezember 2008 (Art. 5)
+abhängt 1)
 1) Die Ziffern beziehen sich auf den Anhang der Bundesverordnung.
 
 Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im
-massgeblichen Verfahren auch das Bundesamt für Umwelt, Wald und
-Landschaft angehört werden (Art. 13a UVPV).
-
-6
-
-810.15
-
-Umweltverträglichkeitsprüfungen – V
+massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden
+(Art. 13 Abs. 3 UVPV).
 
 1
 
@@ -331,7 +325,7 @@ Anlagetyp
 
 11.4
 
-Parkhäuser und -plätze für mehr als 300 Motorwagen
+Parkhäuser und -plätze für mehr als 500 Motorwagen
 
 13 Schifffahrt
 Nr.
@@ -341,12 +335,18 @@ Anlagetyp
 13.2
 
 Industriehafen mit ortsfesten Lade- und Entlade-Einrichtungen
+6
+
+Umweltverträglichkeitsprüfungen – V
 
 13.3
 
-Bootshafen mit mehr als 100 Bootsplätzen
-
 2
+
+810.15
+
+Bootshafen mit mehr als 100 Bootsplätzen in Seen oder mehr als
+50 Bootsplätzen in Fliessgewässern
 
 Energie
 
@@ -357,22 +357,22 @@ Anlagetyp
 
 21.2
 
-* Thermische Anlagen zur Energieerzeugung
-Feuerleistung von mehr als 100 MWth
+* Anlagen zur thermischen Energieerzeugung mit einer
+Feuerungswärmeleistung oder einer pyrolytischen Leistung von:
+– mehr als 100 MWth bei fossilen Energieträgern
+– mehr als 20 MWth bei erneuerbaren Energieträgern
+– mehr als 20 MWth bei kombinierten Energieträgern (fossil
+und erneuerbar)
+
+21.2a
+
+Vergärungsanlagen mit einer Behandlungskapazität von mehr als
+5000 t Substrat (Frischsubstanz) pro Jahr
 
 21.3
 
 * Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit
-mehr als 3 MW 1), 2. Stufe
-
-mit
-
-einer
-
-1) Für Anlagen, die durch Eisenbahnen benutzt werden, ist das durch
-
-die Gesetzgebung über die Eisenbahnen vorgesehene Verfahren
-anwendbar.
+einer installierten Leistung von mehr als 3 MW, 2. Stufe
 
 21.4
 
@@ -381,7 +381,7 @@ von Grundwasser) mit mehr als 5 MWth
 
 21.5
 
-Gaswerke, Kokereien, Kohleverflüssigungsanlagen
+…
 
 21.6
 
@@ -390,6 +390,16 @@ Gaswerke, Kokereien, Kohleverflüssigungsanlagen
 21.7
 
 Anlagen zur Gewinnung von Erdöl, Erdgas oder Kohle
+
+21.8
+
+Anlagen zur Nutzung der Windenergie mit einer installierten
+Leistung von mehr als 5 MW
+
+21.9
+
+Nicht an Gebäuden angebrachte Fotovoltaikanlagen mit einer
+installierten Leistung von mehr als 5 MW
 
 22 Übertragung und Lagerung von Energie
 Nr.
@@ -410,7 +420,7 @@ Flüssigkeit enthalten
 
 22.4
 
-Kohlenlager mit mehr als 50 000 m3 Lagerkapazität
+…
 
 Wasserbau 1)
 
@@ -420,7 +430,6 @@ Wasserbau 1)
 
 gemäss Art. 47 Bst. a und Art. 48 Abs. 1 des Gesetzes vom 26. November 1975
 über den Wasserbau verboten.
-
 Nr.
 
 Anlagetyp
@@ -428,8 +437,8 @@ Anlagetyp
 30.1
 
 Werke zur Regulierung des Wasserstandes oder des Abflusses
-von natürlichen Seen von mehr als 0,5 km2 mittlerer
-Seeoberfläche einschliesslich Betriebsvorschriften
+von natürlichen Seen von mehr als 3 km2 mittlerer Seeoberfläche
+einschliesslich der Betriebsvorschriften
 
 30.2
 
@@ -441,7 +450,7 @@ Eindämmungen,
 Korrektionen,
 Geschiebeund
 Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr
-als 15 Millionen Franken
+als 10 Millionen Franken
 
 4
 
@@ -453,7 +462,7 @@ Anlagetyp
 
 40.3
 
-Autoshredder-Anlagen
+…
 
 40.4 1)
 
@@ -482,20 +491,23 @@ Abfälle, SR 814.600.
 
 8
 
-Umweltverträglichkeitsprüfungen – V
-
 810.15
+
+Umweltverträglichkeitsprüfungen – V
 
 40.7
 
-Anlagen zum Sortieren, Behandeln, Verwerten oder Verbrennen
-von Abfällen mit einer Behandlungskapazität von mehr als 1000
-t pro Jahr
+Abfallanlagen:
+a) Anlagen für die Trennung oder mechanische Behandlung von
+mehr als 10 000 t Abfall pro Jahr
+b) Anlagen für die biologische Behandlung von mehr als 5000 t
+Abfall pro Jahr
+c) Anlagen für die thermische oder chemische Behandlung von
+mehr als 1000 t Abfall pro Jahr
 
 40.8
 
-Zwischenlager für mehr als 1000 t flüssige oder mehr als 5000 t
-feste oder schlammförmige Sonderabfälle
+Zwischenlager für mehr als 5000 t Sonderabfall
 
 40.9
 
@@ -512,7 +524,7 @@ Anlagetyp
 
 50.5
 
-300-m-Schiessanlagen mit mehr als 15 Scheiben
+…
 
 6
 
@@ -524,18 +536,18 @@ Anlagetyp
 
 60.2
 
-Pistenanlagen für motorsportliche Veranstaltungen
+Skilifte zur Erschliessung neuer Geländekammern oder für den
+Zusammenschluss von Schneesportgebieten
 
 60.3
 
-Skipisten mit Terrainveränderungen von mehr als 2000 m2, die
-nicht im Verfahren über Luftseilbahnen oder Skilifte beurteilt
-worden sind
+Terrainveränderungen
+Schneesportanlagen
 
 60.4
 
-Beschneiungsanlagen, sofern die beschneite Fläche über 5 ha
-beträgt
+Beschneiungsanlagen, sofern die beschneibare Fläche über
+50 000 m2 beträgt
 
 60.5
 
@@ -544,12 +556,34 @@ Zuschauer
 
 60.6
 
-Vergnügungsparks mit einer Fläche von mehr als 75 000 m2
-oder für eine Kapazität von mehr als 4000 Besucher pro Tag
+Vergnügungsparks mit einer Fläche von mehr als 75 000 m2 oder
+für eine Kapazität von mehr als 4000 Besucher pro Tag
 
 60.7
 
 Golfplätze mit neun und mehr Löchern
+
+60.8
+
+Pistenanlagen für motorsportliche Veranstaltungen
+
+von
+
+mehr
+
+als
+
+5000
+
+m2
+
+für
+
+9
+
+Umweltverträglichkeitsprüfungen – V
+
+810.15
 
 7
 
@@ -562,12 +596,6 @@ Anlagetyp
 70.1
 
 * Aluminiumhütten
-
-9
-
-Umweltverträglichkeitsprüfungen – V
-
-810.15
 
 70.2
 
@@ -584,15 +612,27 @@ Altmetallen
 
 70.5
 
-Anlagen zur Synthese von chemischen Produkten mit mehr als
-5000 m2 Betriebsfläche oder einer Produktionskapazität von
-mehr als 1000 t pro Jahr
+Anlagen zur Synthese von chemischen Produkten mit einer
+Betriebsfläche von mehr als 5000 m2 oder einer
+Produktionskapazität von mehr als 1000 t pro Jahr
+
+70.5a
+
+Anlagen zur Synthese von Wirkstoffen für Pflanzenschutz- und
+Biozidmittel
+sowie
+für
+Arzneimittel
+mit
+einer
+Produktionskapazität von mehr als 100 t pro Jahr
 
 70.6
 
-Anlagen für die Verarbeitung von chemischen Produkten mit
-mehr als 5000 m2 Betriebsfläche oder einer Produktionskapazität
-von mehr als 10 000 t pro Jahr
+Anlagen für die Verarbeitung von chemischen Produkten nach
+den Anlagetypen Nrn. 70.5 und 70.5a mit einer Betriebsfläche
+von mehr als 5000 m2 oder einer Produktionskapazität von mehr
+als 10 000 t pro Jahr
 
 70.7
 
@@ -611,6 +651,11 @@ Produktionskapazität von mehr als 5000 t im Jahr
 
 Zementfabriken
 
+70.10a
+
+Belagswerke mit einer Produktionskapazität von mehr als
+20 000 t pro Jahr
+
 70.11
 
 Glashütten mit einer Produktionskapazität von mehr als 30 000 t
@@ -621,10 +666,13 @@ im Jahr
 Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität
 von mehr als 50 000 t im Jahr
 
+10
+
+Umweltverträglichkeitsprüfungen – V
+
 70.13
 
-Betriebe zur Gewinnung und Verarbeitung von Asbest und
-asbesthaltigen Materialien
+…
 
 70.14
 
@@ -632,24 +680,11 @@ Spanplattenwerke
 
 70.15
 
-Weitere Anlagen, deren Rohgasmassenstrom (bei Ausfall der
-Rauchgasreinigung)
-im
-Volllastbetrieb
-die
-Emissionsbegrenzungen der Luftreinhalte-Verordnung:
-a) für Stoffe nach Anhang 1 Ziffer 5 um mehr als das 20fache
-oder
-b) für andere Stoffe nach Anhang 1 um mehr als das 100fache
-überschreitet
-
-10
-
-Umweltverträglichkeitsprüfungen – V
-
-810.15
+…
 
 8
+
+810.15
 
 Andere Anlagen
 
@@ -665,24 +700,28 @@ mit einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
 
 80.4
 
-Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr
-als
-– 125 Plätzen für Grossvieh (ausgenommen Alpställe) oder
-– 100 Plätzen für Mastkälber oder
-– 75 Plätzen für Mutterschweine oder
-– 500 Plätzen für Mastschweine oder
-– 6000 Plätzen für Legehennen oder
-– 6000 Plätzen für Mastpoulets oder
-– 1500 Masttruten
+Anlagen für die Haltung landwirtschaftlicher Nutztiere mit einer
+Betriebsgesamtkapazität von über 125 Grossvieheinheiten
+(GVE).
+Ausgenommen
+sind
+Alpställe.
+Gemäss
+der
+Landwirtschaftlichen Begriffsverordnung (LBV vom 7.
+Dezember 1998, SR 910.91) werden die Raufutter verzehrenden
+Tiere mit dem GVE-Faktor 0,5 multipliziert
 
 80.5
 
-Einkaufszentren mit mehr als 5000 m2 Verkaufsfläche
+Einkaufszentren und Fachmärkte mit einer Verkaufsfläche von
+mehr als 7500 m2
 
 80.6
 
-Güterumschlagsplätze und Verteilzentren mit mehr als 20 000
-m2 Lagerfläche
+Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche
+von mehr als 20 000 m2 oder einem Lagervolumen von mehr als
+120 000 m3
 
 80.7
 
@@ -694,10 +733,10 @@ Oktober 1997 über die Fernmeldeanlagen, SR 784.101.2.
 
 80.8
 
-Betriebe, in denen mit gentechnisch veränderten oder
-pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach
-der Einschliessungsverordnung vom 25. August 1999 (SR
-814.912) durchgeführt werden soll
+Betriebe, in denen mit gentechnisch veränderten oder pathogenen
+Organismen eine Tätigkeit der Klasse 3 oder 4 nach der
+Einschliessungsverordnung vom 25. August 1999 (SR 814.912)
+durchgeführt werden soll
 
 11
 
@@ -711,8 +750,8 @@ Strassengesetz vom 15. Dezember 1967 (Art. 6) abhängt 1)
 1) Die Ziffern beziehen sich auf den Anhang der Bundesverordnung.
 
 Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im
-massgeblichen Verfahren auch das Bundesamt für Umwelt, Wald und
-Landschaft angehört werden (Art. 13a UVPV).
+massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden
+(Art. 13 Abs. 3 UVPV).
 
 1
 
@@ -745,27 +784,26 @@ Nr.
 
 Anlagetyp
 
+80.1
+
+Gesamtmeliorationen:
+a) Gesamtmeliorationen von mehr als 400 ha
+b) Gesamtmeliorationen
+mit
+Bewässerungen
+oder
+Entwässerungen von Kulturland von mehr als 20 ha oder
+Terrainveränderungen von mehr als 5 ha
+c) Landwirtschaftliche Gesamterschliessungsprojekte von mehr
+als 400 ha
 12
 
 Umweltverträglichkeitsprüfungen – V
 
-810.15
-
-80.1
-
-Gesamtmeliorationen, das heisst Güterzusammenlegungen von
-mehr als 400 ha oder mit kulturtechnischen Massnahmen, wie
-Bewässerungen und Entwässerungen von Kulturland von mehr
-als 20 ha oder mit Terrainveränderungen von mehr als 5 ha,
-sowie
-generelle
-landwirtschaftliche
-Gesamterschliessungsprojekte von mehr als 400 ha
-
 80.2
 
-Generelle Waldzusammenlegungsprojekte und forstliche
-Erschliessungsprojekte von mehr als 400 ha (gemäss Perimeter
-der Vorstudie)
+810.15
+
+Forstliche Erschliessungsprojekte von mehr als 400 ha
 
 13
