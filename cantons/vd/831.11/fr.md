@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a44ac020-3cee-45c9-a9b5-7b9ed6378f5e/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e2e6c891-9c10-406b-a69e-8ba7b2544373/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -73,9 +73,25 @@ décrète
 
 <sup>1</sup> Le directeur et les employés de la Caisse de compensation sont affiliés à la Caisse de pensions de l'Etat de Vaud.
 
-###### Art. 9 Agences[^8]
+###### Art. 9 Agences d'assurances sociales[^8]
 
-<sup>1</sup> Les agences communales ou régionales AVS collaborent avec la Caisse à l'application des dispositions fédérales et cantonales en matière d'assurance et de prestations sociales.
+<sup>1</sup> Les agences d'assurances sociales (ci-après : les agences) collaborent avec la Caisse à l'application des dispositions fédérales et cantonales en matière d'assurance et de prestations sociales
+
+###### Art. 9a Subvention[^9]
+
+<sup>1</sup> Le département en charge de l'action médico-sociale peut accorder, par le Service des assurances sociales et de l'hébergement (ci-après : SASH), une subvention à titre d'aide financière, sous forme de prestation pécuniaire, à un organisme représentatif des agents d'assurances sociales, afin de contribuer à la formation des préposés des agences.
+
+<sup>2</sup> La demande de subvention est adressée par écrit au SASH, accompagnée de tous les documents utiles ou requis.
+
+<sup>3</sup> La subvention est octroyée pour cinq ans au maximum par convention spécifique ou décision du chef du SASH, qui en arrête le montant sur la base du budget détaillé du bénéficiaire. Elle peut faire l'objet d'un renouvellement, moyennant réexamen du dossier.
+
+<sup>4</sup> La convention spécifique fixe notamment les buts de l'octroi de la subvention, les activités pour lesquelles elle est déployée ainsi que les charges et conditions auxquelles elle est subordonnée.
+
+<sup>5</sup> Le SASH est l'autorité compétente pour le suivi et le contrôle de la subvention. Il s'assure qu'elle est utilisée de façon conforme à son affectation et que le bénéficiaire respecte les modalités de la convention spécifique ou de la décision. A cet effet, il examine les comptes annuels ainsi que le rapport d'activité.
+
+<sup>6</sup> L'organisme subventionné est soumis à l'obligation de renseignement conformément à l'article 19 de la loi sur les subventions[^10] .
+
+<sup>7</sup> Le SASH supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions de l'article 29 de la loi sur les subventions.
 
 ###### Art. 10 Commissions d'enquête
 
@@ -85,17 +101,17 @@ décrète
 
 ###### Art. 11 Responsabilité civile
 
-<sup>1</sup> La Caisse répond du dommage causé à des tiers dans l'exécution de ses tâches; la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^9] est applicable par analogie.
+<sup>1</sup> La Caisse répond du dommage causé à des tiers dans l'exécution de ses tâches; la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^11] est applicable par analogie.
 
 <sup>2</sup> L'article 70 LAVS[^1] est réservé.
 
-###### Art. 12 Dispositions pénales[^10]
+###### Art. 12 Dispositions pénales[^12]
 
 <sup>1</sup> Les infractions aux dispositions de droit fédéral ou cantonal en matière d'assurances et de prestations sociales sont réprimées, selon leur nature ou leur gravité, par l'autorité préfectorale ou judiciaire dans les limites de ses compétences.
 
 <sup>2</sup> La loi sur la répression des contraventions ou le Code de procédure pénale sont applicables.
 
-###### Art. 13 Amendes d'ordre[^11]
+###### Art. 13 Amendes d'ordre[^13]
 
 <sup>1</sup> En cas d'infractions aux prescriptions d'ordre et de contrôle, les amendes sont prononcées par la Caisse, conformément à l'article 91 LAVS[^1] .
 
@@ -120,9 +136,10 @@ décrète
 [^5]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 1 c-d; entrée en vigueur au 01.05.2005) / Modif. 8 du 11.12.2012 (Introduction Art. 3, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Al. 1 f; entrée en vigueur au 01.01.2013)
 [^6]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
 [^7]: Historique: Modif. 2 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985)
-[^8]: Historique: Modif. 7 du 09.12.2009 (Modification Art. 9; entrée en vigueur au 01.01.2010; Introduction Art. 9a; entrée en vigueur au 01.01.2010)
-[^9]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^10]: Historique: Modif. 6 du 19.05.2009 (Abrogation Art. 12; entrée en vigueur au 01.01.2011)
-[^11]: Historique: Modif. 5 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^12]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^13]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Historique: Modif. 7 du 09.12.2009 (Modification Art. 9; entrée en vigueur au 01.01.2010)
+[^9]: Historique: Modif. 7 du 09.12.2009 (Introduction Art. 9a; entrée en vigueur au 01.01.2010)
+[^10]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^11]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^12]: Historique: Modif. 6 du 19.05.2009 (Abrogation Art. 12; entrée en vigueur au 01.01.2011)
+[^13]: Historique: Modif. 5 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^14]: Voir l'organigramme de l'Etat de Vaud
