@@ -5,54 +5,64 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/503"
 title: "Verordnung vom 1. November 2000 über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr (STUV)"
 short: "STUV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/503/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-503-20040701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/503/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-503-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-744.103
 Verordnung
-über die Zulassung als Strassentransportunternehmung
-im Personen- und Güterverkehr
+über die Zulassung als
+Strassentransportunternehmen im Personen- und
+Güterverkehr1
+
+744.103
+
 (STUV)
-vom 1. November 2000 (Stand am 12. August 2003)
+vom 1. November 2000 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 11, 12 und 21 des Personenbeförderungsgesetzes vom
-18. Juni 19931 (PBG)
-und in Ausführung des Artikels 5 des Abkommens vom 21. Juni 19992 zwischen der
-Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den
-Güter- und Personenverkehr auf Schiene und Strasse (Landverkehrsabkommen)3,
+gestützt auf die Artikel 6 Absatz 2, 7 Absatz 2 und 13 des Bundesgesetzes vom
+20. März 20092 über die Zulassung als Strassentransportunternehmen (STUG)
+sowie in Ausführung von Artikel 5 des Abkommens vom 21. Juni 19993 zwischen
+der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über
+den Güter- und Personenverkehr auf Schiene und Strasse (Landverkehrsabkommen),4
 verordnet:
 
-1. Abschnitt: Gegenstand4
+1. Abschnitt: Gegenstand5
 Art. 1
 1 Diese Verordnung regelt die Erteilung der Zulassungsbewilligung als Strassen-
 
-transportunternehmung, die Erteilung des Fachausweises zum Nachweis der fachlichen Eignung als Leiterin oder Leiter einer Strassentransportunternehmung sowie
-das Erfordernis und die Erteilung der Fahrerbescheinigung.5
-2 Zulassungsbewilligungen nach Absatz 1 werden erteilt an Unternehmungen mit
+transportunternehmen6, die Erteilung des Fachausweises zum Nachweis der fachlichen Eignung als Leiterin oder Leiter eines Strassentransportunternehmens sowie
+das Erfordernis und die Erteilung der Fahrerbescheinigung.7
+2 Zulassungsbewilligungen nach Absatz 1 werden erteilt an Unternehmen8 mit Sitz
 
-Sitz in der Schweiz, die:
+in der Schweiz, die:
 
 AS 2000 2890
 1
-SR 744.10
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 2
-BBl 1999 6971
+SR 744.10
 3
-In Anhang I Abschnitt 1 des Abkommens wird auf die Richtlinie 96/26/EG des Rates
-vom 29. April 1996 über den Zugang zum Beruf des Güter- und Personenkraftverkehrsunternehmers im innerstaatlichen und grenzüberschreitenden Verkehr sowie über die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für die Beförderung von Gütern und die Beförderung von Personen im
-Strassenverkehr und über die Massnahmen zur Förderung der tatsächlichen Inanspruchnahme der Niederlassungsfreiheit der betreffenden Verkehrsunternehmer (ABl. Nr. L 124
-vom 23. 5.1996, S. 1), zuletzt geändert durch die Richtlinie 98/76/EG des Rates vom
-1. Oktober 1998 (ABl. Nr. L 277 vom 14.10.1998, S. 17) hingewiesen.
+SR 0.740.72
 4
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
-(AS 2003 2484).
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 5
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
 (AS 2003 2484).
+6
+Ausdruck gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Anpassung wurde im ganzen Erlass
+berücksichtigt.
+7
+Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
+(AS 2003 2484).
+8
+Ausdruck gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Anpassung wurde im ganzen Erlass
+berücksichtigt.
 
 1
 
@@ -71,29 +81,33 @@ oder
 
 c.
 
-als öffentlich-rechtliche Korporation einen Transportbetrieb aufweisen.6
+als öffentlich-rechtliche Korporation einen Transportbetrieb aufweisen.9
 
 3 Zur Durchführung von Beförderungen nach Anhang 4 des Landverkehrsabkom-
 
 mens ist keine Zulassungsbewilligung erforderlich.
 
 2. Abschnitt: Zulassungsbewilligung
-Art. 2
+Art. 210
 
 Nachweis der Zuverlässigkeit
-(Art. 10 PBG)
 
-Zum Nachweis der Zuverlässigkeit ist ein Auszug aus dem Strafregister der antragstellenden Person oder einer Person nach Artikel 9 Absatz 2 des PBG vorzulegen.
-Der Auszug darf nicht älter als drei Monate sein.
-Art. 3
+Zum Nachweis der Zuverlässigkeit ist ein Auszug aus dem Strafregister der antragstellenden Person oder einer Person nach Artikel 4 Absatz 2 STUG vorzulegen. Der
+Auszug darf nicht älter als drei Monate sein.
+Art. 311
 
 Nachweis der finanziellen Leistungsfähigkeit
-(Art. 11 PBG)
 
-1 Der Nachweis der finanziellen Leistungsfähigkeit erfolgt anhand der letzten Jahr-
+1 Finanziell leistungsfähig ist ein Unternehmen, dessen Eigenkapital und Reserven
 
-esrechnung, bestehend aus Erfolgsrechnung, Bilanz und den weiteren vom Obligationenrecht7 vorgeschriebenen Angaben.
-2 Unternehmen, welche weniger als 15 Monate bestehen, haben zudem vorzulegen:
+sich auf mindestens 14 400 Franken für das erste Fahrzeug und 8000 Franken für
+jedes weitere Fahrzeug belaufen. Erreichen das Eigenkapital und die Reserven diese
+Beträge nicht, so kann die Leistungsfähigkeit mit einer Bürgschaft oder Bankgarantie gewährleistet werden.
+2 Zum Nachweis der Leistungsfähigkeit ist die letzte Jahresrechnung einzureichen,
+
+bestehend aus Erfolgsrechnung, Bilanz und den weiteren vom Obligationenrecht12
+vorgeschriebenen Angaben.
+3 Unternehmen, die weniger als 15 Monate bestehen, müssen zudem vorlegen:
 
 a.
 
@@ -105,49 +119,55 @@ einen Geschäftsplan;
 
 c.
 
-Bestätigungen betreffend der dem Unternehmen gewährten Betriebskredite;
+Bestätigungen betreffend die dem Unternehmen gewährten Betriebskredite;
 
 d.
 
 ein Verzeichnis der Belastungen des Betriebsvermögens, insbesondere mit
 Pfandrechten, Grundpfandrechten und Eigentumsvorbehalten.
 
-3 Mit der Jahresrechnung oder gegebenenfalls der Eröffnungsbilanz ist ein Reviso-
+4 Mit der Jahresrechnung oder gegebenenfalls der Eröffnungsbilanz ist ein Revisoren-
 
-renbericht vorzulegen, wenn das Obligationenrecht die Revision der Jahresrechnung
+bericht vorzulegen, wenn das Obligationenrecht die Revision der Jahresrechnung
 vorsieht.
-4 Das Eigenkapital muss sich auf mindestens 14 400 CHF für das erste Fahrzeug und
 
-8000 CHF für jedes weitere Fahrzeug belaufen.
-Art. 4
-
-Nachweis der fachlichen Eignung
-(Art. 12 PBG)
-
-1 Zum Nachweis der fachlichen Eignung hat die antragstellende Person oder eine
-
-Person nach Artikel 9 Absatz 2 des PBG eines der folgenden Dokumente vorzulegen:
-6
-7
+9
+10
+11
+12
 
 2
 
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
 (AS 2003 2484).
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 SR 220
 
 Zulassung als Strassentransportunternehmung im Personen- und Güterverkehr
 
 744.103
 
+5 Die Bürgschaft oder Bankgarantie muss die zum Nachweis der finanziellen Leis-
+
+tungsfähigkeit erforderlichen Beträge für die Dauer der Gültigkeit der Zulassungsbewilligung sicherstellen.
+Art. 4
+
+Nachweis der fachlichen Eignung13
+
+1 Zum Nachweis der fachlichen Eignung hat die antragstellende Person oder eine
+
+Person nach Artikel 4 Absatz 2 der STUG eines der folgenden Dokumente vorzulegen:14
 a.
 
 einen Fachausweis nach dem 3. Abschnitt dieser Verordnung;
 
 b.
 
-einen von einem anderen Staat aufgrund der entsprechenden Richtlinien8 der
-Europäischen Gemeinschaft ausgestellten Fachausweis;
+einen von einem anderen Staat aufgrund der entsprechenden Richtlinien15
+der Europäischen Gemeinschaft ausgestellten Fachausweis;
 
 c.
 
@@ -157,7 +177,7 @@ d.
 
 ein eidgenössisches Diplom «Diplomierter Betriebsleiter im Strassentransport»;
 
-e.9 einen eidgenössischen Fachausweis «Carführer-Reiseleiter/CarführerinReiseleiterin».
+e.16 einen eidgenössischen Fachausweis «Carführer-Reiseleiter/CarführerinReiseleiterin».
 2 Ist der vorgelegte Fachausweis nur für Güterverkehr oder nur für Personenverkehr
 
 ausgestellt, so wird die Zulassung des Unternehmens auf diese Sparte beschränkt.
@@ -170,6 +190,12 @@ Durchführung der Prüfung
 1 Die Prüfungen zum Nachweis der fachlichen Eignung können von den folgenden
 
 Organisationen gemeinsam durchgeführt werden:
+
+13
+14
+15
+16
+
 a.
 
 Schweizerischer Nutzfahrzeugverband ASTAG;
@@ -182,9 +208,23 @@ c.
 
 Les Routiers Suisses.
 
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Insbesondere die in Art. 5 Abs. 2 erwähnten Richtlinien.
+Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
+(AS 2003 2484).
+
+3
+
+744.103
+
+Automobilunternehmungen
+
 2 Diese Träger erlassen ein Prüfungsreglement, dessen Prüfungsstoff der Richtlinie
 
-96/26/EG10 entspricht.
+96/26/EG17 entspricht.
 3 Das Prüfungsreglement legt auch die vereinfachte Prüfung und die Voraussetzun-
 
 gen für die Zulassung zu dieser Prüfung nach den in Absatz 2 genannten Richtlinien
@@ -203,27 +243,11 @@ Ausstellung des Fachausweises
 Adresse der Personen, welche die Prüfung bestanden haben.
 2 Das BAV erstellt aufgrund dieser Bestätigungen die Fachausweise.
 3 Es entzieht Fachausweise, die auf rechtswidrige Weise erworben wurden.
-
-8
-9
-10
-
-Insbesondere die in der Fussnote 3 erwähnten Richtlinien.
-Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
-(AS 2003 2484).
-Vgl. Fussnote 3.
-
-3
-
-744.103
-
-Automobilunternehmungen
-
 4 Über die Inhaber und Inhaberinnen von Fachausweisen führt das BAV ein öffent-
 
 liches Register.
 
-3a. Abschnitt:11 Fahrerbescheinigung
+3a. Abschnitt:18 Fahrerbescheinigung
 Art. 6a
 
 Erfordernis der Fahrerbescheinigung
@@ -239,17 +263,37 @@ Strasse durchführt, gemäss den einschlägigen Vorschriften, insbesondere fremd
 
 tion (UVEK) kann Angehörige von Staaten, die Gegenrecht halten, vom Erfordernis
 der Fahrerbescheinigung ausnehmen.
+
+17
+
+18
+
+4
+
+In Anhang I Abschnitt 1 des Abkommens wird auf die Richtlinie 96/26/EG des Rates
+vom 29. April 1996 über den Zugang zum Beruf des Güter- und Personenkraftverkehrsunternehmers im innerstaatlichen und grenzüberschreitenden Verkehr sowie über die
+gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für die Beförderung von Gütern und die Beförderung von Personen im
+Strassenverkehr und über die Massnahmen zur Förderung der tatsächlichen Inanspruchnahme der Niederlassungsfreiheit der betreffenden Verkehrsunternehmer (ABl. Nr. L 124
+vom 23. 5.1996, S. 1), zuletzt geändert durch die Richtlinie 98/76/EG des Rates vom
+1. Oktober 1998 (ABl. Nr. L 277 vom 14.10.1998, S. 17) hingewiesen.
+Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
+(AS 2003 2484).
+
+Zulassung als Strassentransportunternehmung im Personen- und Güterverkehr
+
 Art. 6b
+
+744.103
 
 Erteilung und Gültigkeit
 
 1 Das
 
-BAV erteilt einer schweizerischen Strassentransportunternehmung Fahrerbescheinigungen für Fahrer oder Fahrerinnen, wenn die Unternehmung:
+BAV erteilt einer schweizerischen Strassentransportunternehmen Fahrerbescheinigungen für Fahrer oder Fahrerinnen, wenn das Unternehmen:
 a.
 
-Inhaberin einer Zulassungsbewilligung als Strassentransportunternehmung
-ist oder über eine andere Bewilligung für den grenzüberschreitenden Güterverkehr verfügt; und
+Inhaberin einer Zulassungsbewilligung als Strassentransportunternehmen ist
+oder über eine andere Bewilligung für den grenzüberschreitenden Güterverkehr verfügt; und
 
 b.
 
@@ -265,12 +309,7 @@ Entzug und Verweigerung
 
 1 Das BAV entzieht die Fahrerbescheinigung, wenn die Strassentransportunterneh-
 
-mung:
-
-11
-
-4
-
+men:
 a.
 
 die Voraussetzungen nach Artikel 6b nicht mehr erfüllt; oder
@@ -280,29 +319,36 @@ b.
 zu Tatsachen, die für die Erteilung der Fahrerbescheinigung erheblich
 waren, unrichtige Angaben gemacht hat.
 
-Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
-(AS 2003 2484).
-
-Zulassung als Strassentransportunternehmung im Personen- und Güterverkehr
-
-744.103
-
 2 Bei schweren und bei wiederholten leichten Verstössen gegen die einschlägigen
 
 Bestimmungen kann die Ausstellung von Fahrerbescheinigungen verweigert werden
 oder es können Auflagen für die Ausstellung von Fahrerbescheinigungen gemacht
 werden.
 
-3b. Abschnitt:12 Mitführungspflichten
+3b. Abschnitt:19 Mitführungspflichten
 Art. 6d
 1 Mitzuführen sind jeweils eine vom BAV oder der zuständigen Behörde beglaubig-
 
 te Kopie der Zulassungsbewilligung und die Fahrerbescheinigung. Auf Verlangen
 sind diese den Kontrollorganen vorzuweisen.
-2 Absatz 1 gilt nicht, wenn das Fahrzeug im Linienverkehr nach Artikel 9 der Ver-
+2 Absatz 1 gilt nicht, wenn ein Fahrzeug im konzessionierten Linienverkehr nach
+Artikel 6 Buchstabe a der Verordnung vom 4. November 200920 über die Personenbeförderung eingesetzt wird.21
 
-ordnung vom 25. November 199813 über die Personenbeförderungskonzession
-eingesetzt wird.
+19
+20
+21
+
+Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
+(AS 2003 2484).
+SR 745.11
+Fassung gemäss Ziff. I 7 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+
+5
+
+744.103
+
+Automobilunternehmungen
 
 4. Abschnitt: Schlussbestimmungen
 Art. 7
@@ -313,26 +359,15 @@ Verstösst ein ausländisches Unternehmen gegen schweizerische Vorschriften übe
 den Personen- und Güterverkehr, so unterrichtet das BAV die zuständige Behörde
 im Ausland, wenn der Verstoss zu einem Entzug der Zulassungsbewilligung führen
 kann.
-Art. 814
+Art. 822
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-12
-13
-14
-
-Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Juli 2004
-(AS 2003 2484).
-SR 744.11
-Aufgehoben durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2484).
-
-5
-
-744.103
+22
 
 6
 
-Automobilunternehmungen
+Aufgehoben durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2484).
