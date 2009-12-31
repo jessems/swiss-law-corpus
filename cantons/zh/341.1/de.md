@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341.1"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/124720/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/124722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22385"
 format: "pdf"
 ---
@@ -26,22 +26,23 @@ zielle Hilfe, sofern nicht die Beratungsstellen zuständig sind.
 Krankenkassen und Versicherungsgesellschaften.
 
 B. Die Anerkennung von Beratungsstellen
-§ 3. 1 Die Justizdirektion stellt Antrag auf Anerkennung von Voraussetzungen
-Beratungsstellen, wenn sie
-a. einem Bedürfnis entsprechen;
+§ 3. 1 Die Justizdirektion stellt Antrag auf Anerkennung von Bera- Voraussetzungen
+tungsstellen, wenn sie
+a. einem Bedürfnis entsprechen,
 b. auf Grund ihrer Organisation, ihrer Öffnungszeiten und ihrer geografischen Lage Gewähr bieten, dass die Opfer rasch und einfach
-geeignete Hilfe erhalten;
+geeignete Hilfe erhalten,
 c. über eine angemessene Zahl von Mitarbeiterinnen und Mitarbeitern
 mit fachlicher Ausbildung im sozialen oder therapeutischen Bereich
 oder mit mehrjähriger gleichwertiger Berufserfahrung verfügen;
 d. durch eine regelmässige Supervision die sachgerechte Beratung
-sicherstellen;
+sicherstellen,
 e. Beziehungen zu weiteren Fachpersonen beider Geschlechter aufweisen, um den Opfern geeignete Hilfe zu vermitteln.
-2 Die Anerkennung kann mit Auflagen oder Bedingungen verknüpft werden.
+2 Die Anerkennung kann mit Auflagen oder Bedingungen verknüpft
+werden.
 § 4. 1 Die Anerkennung wird auf längstens vier Jahre befristet.
 2 Sie kann um jeweils vier Jahre verlängert werden.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 Dauer
 
@@ -99,7 +100,7 @@ Kantonale Opferhilfeverordnung
 
 341.1
 
-§ 10 a.4 Die kantonale Opferhilfestelle kann für die Beitragsjahre Leistungs2008 und 2009 von den nachfolgenden Bestimmungen dieser Verord- bezogene
+§ 10 a.4 Die kantonale Opferhilfestelle kann für die Beitragsjahre Leistungs2010 und 2011 von den nachfolgenden Bestimmungen dieser Verord- bezogene
 nung abweichen und pauschalierte, leistungsbezogene Kostenanteile Kostenanteile
 ausrichten.
 § 11. 1 Das Gesuch um Kostenanteile ist bis zum 30. April des Verfahren
@@ -123,13 +124,12 @@ Erfolgsrechnung.
 § 13. 1 An unnötige, unzweckmässige oder unangemessene Auf- Bemessung
 wendungen werden keine Beiträge ausgerichtet.
 2 Bei der Festsetzung der Kostenanteile ist darauf Rücksicht zu
-nehmen, dass die Beratungsstelle in angemessenem Umfang aus
-Zuwendungen Dritter Reserven bilden kann.
+nehmen, dass die Beratungsstelle in angemessenem Umfang aus Zuwendungen Dritter Reserven bilden kann.
 3 Die Ausgaben für die finanzielle Hilfe an Opfer sind der Beratungsstelle vollumfänglich zurückzuerstatten.
 § 14.
 tung.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 1
 
@@ -141,8 +141,7 @@ Die Beratungsstelle führt eine ordnungsgemässe Buchhal- Kontrolle
 
 Kantonale Opferhilfeverordnung
 
-2 Die Beratungsstelle erstattet der kantonalen Opferhilfestelle
-jährlich Bericht über ihre Tätigkeit und die Verwendung der Kostenanteile. Diese ist befugt, zur Überprüfung der Voraussetzungen und
+2 Die Beratungsstelle erstattet der kantonalen Opferhilfestelle jährlich Bericht über ihre Tätigkeit und die Verwendung der Kostenanteile. Diese ist befugt, zur Überprüfung der Voraussetzungen und
 zur Berechnung der Beiträge die beitragsberechtigten Einrichtungen
 jederzeit zu kontrollieren.
 3 Zu diesem Zweck gewährt die Beratungsstelle der Justizdirektion
@@ -163,8 +162,7 @@ Verweigerung
 der Kostenanteile
 
 § 16. Kommt die Beratungsstelle ihren Aufgaben und Pflichten
-nicht nach, kann die Justizdirektion die Kostenanteile kürzen oder
-verweigern. § 7 bleibt vorbehalten.
+nicht nach, kann die Justizdirektion die Kostenanteile kürzen oder verweigern. § 7 bleibt vorbehalten.
 
 E. Aufsicht über die Beratungsstellen
 Aufsichtsbehörde
@@ -185,8 +183,8 @@ Inkrafttreten
 OS 53, 353.
 LS 341.
 3 SR 312.5.
-4 Fassung gemäss RRB vom 12. Dezember 2007 (OS 62, 600; ABl 2007, 2374).
-In Kraft seit 1. Januar 2008.
+4 Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 723; ABl 2009, 2400). In
+Kraft seit 1. Januar 2010.
 2
 
 4
