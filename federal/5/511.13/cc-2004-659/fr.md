@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/659"
 title: "Ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l'étranger ainsi que des doubles nationaux (OOMSED)"
 short: "OOMSED"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20050101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les obligations militaires des Suisses et
 des Suissesses de l’étranger ainsi que des doubles nationaux
 (OOMSED)
-du 24 septembre 2004 (Etat le 19 octobre 2004)
+du 24 septembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 5, et 5, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -26,19 +26,15 @@ Art. 1
 Champ d’application
 
 Sont concernés par la présente ordonnance:
-a.
-
-les Suisses et les Suissesses de l’étranger qui ont justifié leur domicile à
+a.2 les Suisses et les Suissesses de l’étranger qui ont justifié leur domicile à
 l’étranger avant d’avoir atteint l’âge de 18 ans ou qui sont en congé à
-l’étranger de manière valable conformément aux art. 44 à 57 de l’ordonnance du 7 décembre 1998 sur les contrôles militaires (OCoM)2;
-
+l’étranger de manière valable conformément aux art. 16 à 21 de l’ordonnance du 10 décembre 2004 sur les contrôles militaires (OCoM)3;
 b.
-
-les doubles nationaux, hommes ou femmes, qui possèdent le droit de cité
-d’un autre Etat et qui sont domiciliés en Suisse.
 
 Art. 2
 
+les doubles nationaux, hommes ou femmes, qui possèdent le droit de cité
+d’un autre Etat et qui sont domiciliés en Suisse.
 Conscription
 
 Les hommes doubles nationaux sont astreints au service s’ils ne remplissent pas les
@@ -57,14 +53,17 @@ pour participer au recrutement en s’annonçant à l’Etat-major de conduite d
 a.
 
 qu’aucune raison valable ne s’y oppose, conformément à l’art. 7, al. 3, de
-l’ordonnance du 10 avril 2002 sur le recrutement (OREC)3;
+l’ordonnance du 10 avril 2002 sur le recrutement (OREC)4;
 
 RO 2004 4357
 1
 RS 510.10
 2
-RS 511.22
+Nouvelle teneur selon le ch. 3 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4291 5887).
 3
+RS 511.22
+4
 RS 511.11
 
 1
@@ -79,8 +78,7 @@ qu’ils ou elles disposent de connaissances suffisantes d’une des langues off
 
 c.
 
-qu’ils ou elles n’aient pas encore accompli de service militaire pour le
-compte d’un autre Etat.
+qu’ils ou elles n’aient pas encore accompli de service militaire pour le compte d’un autre Etat.
 
 Art. 4
 
@@ -92,7 +90,7 @@ d’accomplir les journées de recrutement si leur annonce a été confirmée pa
 2 Le service obligatoire des personnes astreintes au service militaire et recrutées en
 
 vertu de la présente ordonnance est régi par l’ordonnance du 19 novembre 2003
-concernant les obligations militaires (OOMi)4.
+concernant les obligations militaires (OOMi)5.
 Art. 5
 
 Obligation d’entrer en service et affectation en cas de service actif
@@ -125,20 +123,20 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-4
 5
 6
+7
 
 2
 
 a.
 
-l’arrêté du Conseil fédéral du 17 novembre 1971 concernant le service militaire des Suisses de l’étranger et des doubles nationaux5;
+l’arrêté du Conseil fédéral du 17 novembre 1971 concernant le service militaire des Suisses de l’étranger et des doubles nationaux6;
 
 b.
 
 l’ordonnance du 9 juin 1987 concernant l’entrée en service des Suisses de
-l’étranger lors d’une mobilisation de guerre6.
+l’étranger lors d’une mobilisation de guerre7.
 
 RS 512.21
 [RO 1971 1645]
@@ -152,7 +150,7 @@ Art. 7
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 avril 2002 sur le recrutement7 est modifiée comme suit:
+L’ordonnance du 10 avril 2002 sur le recrutement8 est modifiée comme suit:
 Art. 1, al. 2
 ...
 Art. 8
@@ -161,7 +159,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-7
+8
 
 RS 511.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
