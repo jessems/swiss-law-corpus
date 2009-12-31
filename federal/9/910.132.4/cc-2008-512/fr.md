@@ -4,8 +4,8 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Ordonnance du DEFR du 25 juin 2008 sur les programmes éthologiques (Ordonnance sur les éthoprogrammes)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20081001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les programmes éthologiques
 910.132.4
 
 (Ordonnance sur les éthoprogrammes)
-du 25 juin 2008 (Etat le 1er octobre 2008)
+du 25 juin 2008 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 59, al. 4, 60, al. 2 et 3, et 61, al. 3 à 6, de l’ordonnance du
@@ -60,14 +60,6 @@ catégories concernant les équidés:
 2. étalons, de plus de 30 mois,
 3. jeunes équidés, jusqu’à 30 mois;
 
-c.
-
-chèvres, de plus d’un an;
-
-d.
-
-moutons, de plus d’un an, et agneaux de pâturage;
-
 RO 2008 3785
 1
 RS 910.13
@@ -78,6 +70,13 @@ RS 910.13
 
 Agriculture
 
+c.2 catégories concernant les caprins:
+1. animaux femelles, de plus d’un an,
+2. animaux mâles, de plus d’un an;
+d.3 catégories concernant les ovins:
+1. animaux femelles, de plus d’un an,
+2. animaux mâles, de plus d’un an,
+3. agneaux de pâturage;
 e.
 
 catégories concernant les porcins:
@@ -114,13 +113,27 @@ n’est pas impérativement obligatoire concernant les animaux visés à l’art
 c, lorsqu’ils sont gardés en permanence sur un pâturage. Lorsque les conditions
 météorologiques sont extrêmes, ils doivent avoir accès à un logement. Si le chemin à
 parcourir jusqu’au logement conforme SST n’est pas raisonnablement envisageable,
-les animaux peuvent être gardés pour quelques jours dans un logement non
-conforme SST.
+les animaux peuvent être gardés pour quelques jours dans un logement non conforme SST.
 3 Les bâtiments dans lesquels les animaux sont gardés la plupart du temps (étables,
 
 écuries, porcheries et poulaillers) doivent être éclairés à la lumière du jour d’une
 intensité de 15 lux au moins. Dans les aires de repos ou de refuge, nids compris, un
 éclairage plus faible est admis.
+
+2
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
+
+Ordonnance sur les éthoprogrammes
+
+910.132.4
+
 4 Ne peuvent être utilisés comme litière que les matériaux qui se prêtent à cette fin,
 
 qui ne nuisent pas à la santé des animaux ni ne portent atteinte à l’environnement.
@@ -135,14 +148,7 @@ l’annexe 2 doivent être remplies.
 6 En outre, si des couches souples sont utilisées pour les bovins, les exigences visées
 
 à l’annexe 3 doivent être remplies.
-
-2
-
-Ordonnance sur les éthoprogrammes
-
 Art. 4
-
-910.132.4
 
 Programme SRPA
 
@@ -175,24 +181,19 @@ Art. 5
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
+
+4
+5
+
 1.
 
 ordonnance du DFE du 7 décembre 1998 sur les systèmes de stabulation
-particulièrement respectueux des animaux2;
+particulièrement respectueux des animaux4;
 
 2.
 
 ordonnance du DFE du 7 décembre 1998 sur les sorties régulières en plein
-air d’animaux de rente3.
-
-Art. 6
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2008.
-
-2
-3
+air d’animaux de rente5.
 
 [RO 1999 266, 2001 237, 2004 5445, 2005 5523]
 [RO 1999 273, 2001 242, 2004 5457]
@@ -200,15 +201,25 @@ La présente ordonnance entre en vigueur le 1er octobre 2008.
 3
 
 910.132.4
+Art. 6
 
 Agriculture
 
-Annexe 1
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 2008.
+
+4
+
+Ordonnance sur les éthoprogrammes
+
+910.132.4
+Annexe 16
 (art. 3, al. 5)
 
 Exigences SST spécifiques aux différentes catégories
-d’animaux et exigences auxquelles doivent satisfaire la
-documentation et les contrôles
+d’animaux et exigences auxquelles doivent satisfaire
+la documentation et les contrôles
 1
 
 Bovins et buffles d’Asie (art. 2, let. a)
@@ -218,7 +229,7 @@ Bovins et buffles d’Asie (art. 2, let. a)
 Les animaux doivent:
 a. être gardés en groupes;
 b. avoir accès en permanence à une aire de repos visée au ch. 1.2 et à une
-aire non équipée de litière.
+aire non recouverte de litière.
 
 1.2
 
@@ -240,35 +251,41 @@ ou sans perforations.
 
 1.4
 
-Une dérogation aux dispositions visées au ch. 1.1. est admise dans les situations suivantes:
-a. durant l’affouragement ;
-b. durant le pâturage ;
-c. durant la traite ;
+Une dérogation aux dispositions visées au ch. 1.1 est admise dans les situations suivantes:
+a. durant l’affouragement;
+b. durant le pâturage;
+c. durant la traite;
 d. en cas d’intervention pratiquée sur l’animal, p. ex. l’insémination;
 e. dans le cas des animaux en gestation avancée, déplacés dix jours au
-plus avant la mise bas dans un box à aire unique équipé de litière; ils
-peuvent y rester avec leur(s) petit(s) jusqu’à dix jours, au plus, après la
-mise bas; les animaux ne peuvent pas être entravés.
-f. dans le cas des animaux malades ou blessés; au besoin, ils doivent être
-isolés; les box à aire unique sont admis s’ils sont équipés de litière en
-quantité suffisante; les animaux ne peuvent être entravés que si la
-maladie ou la blessure l’exigent impérativement.
-g. durant deux jours au plus avant un transport, pour autant que le numéro
-BDTA des animaux concernés et la date en question aient été notés
-dans un journal avant le début de la dérogation aux dispositions visées
-au ch. 1.1;
+plus avant la date probable de mise bas dans un box à aire unique équipé de litière; ils peuvent y rester avec leur(s) petit(s) jusqu’à dix jours,
+au plus, après la mise bas; les animaux ne peuvent pas être entravés;
+f. dans le cas des animaux malades ou blessés; seules sont possibles les
+exceptions qui ont un lien direct avec la maladie ou la blessure de
+l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
+admis s’ils sont équipés de litière en quantité suffisante;
 
-4
+6
 
-Ordonnance sur les éthoprogrammes
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
 
-h.
+5
 
 910.132.4
 
+Agriculture
+
+g.
+
+durant deux jours au plus avant un transport, pour autant que le numéro
+BDTA des animaux concernés et la date du transport aient été notés
+dans un journal avant le début de la dérogation aux dispositions visées
+au ch. 1.1;
 dans le cas des génisses en gestation avancée, qui sont gardées dans une
 stabulation entravée après le vêlage, elles peuvent y être déplacées au
-plus tôt dix jours avant la date du vêlage.
+plus tôt dix jours avant la date probable du vêlage.
+
+h.
 
 2
 
@@ -285,8 +302,33 @@ aire non recouverte de litière.
 
 Aire de repos: couche de sciure ou couche équivalente pour l’animal, sans
 perforations.
-La surface de repos correspond au minimum au nombre d’animaux multiplié
-par 2,5 et par la hauteur au garrot moyenne au carré.
+La surface de repos correspond au minimum aux chiffres suivants:
+Hauteur au garrot de l’animal
+
+Surface minimale de l’aire
+de repos, m2/animal
+
+< 120 120–134 134–148 148–162 162–175
+cm
+cm
+cm
+cm
+cm
+
+> 175
+cm
+
+4,0
+
+8,0
+
+4,5
+
+5,5
+
+6,0
+
+7,5
 
 2.3
 
@@ -310,42 +352,61 @@ c. les animaux doivent disposer, dans la partie arrière de la stalle
 d’alimentation, d’un couloir de circulation d’une largeur au moins égale
 à 1,5 fois la hauteur au garrot moyenne.
 
+6
+
+910.132.4
+
+Ordonnance sur les éthoprogrammes
+
 2.6
 
-La hauteur du plafond correspond au moins à 1,5 fois la hauteur au garrot de
-l’animal le plus grand du groupe.
+La hauteur du plafond correspond aux chiffres suivants:
+Hauteur au garrot de l’animal le plus grand du groupe
 
+Hauteur minimale du plafond, m
 2.7
 
-Une dérogation aux dispositions visées au ch. 2.1. est admise dans les situations suivantes:
+< 120 120–134 134–148 148–162 162–175
+cm
+cm
+cm
+cm
+cm
+
+> 175
+cm
+
+1,8
+
+2,5
+
+1,9
+
+2,1
+
+2,3
+
+2,5
+
+Une dérogation aux dispositions visées au ch. 2.1 est admise dans les situations suivantes:
 a. durant l’affouragement;
 b. durant la sortie en groupes;
 c. durant l’utilisation;
 d. en cas d’intervention pratiquée sur l’animal, p. ex. les soins des sabots;
 e. dans le cas des animaux en gestation avancée, déplacés dix jours au
-plus avant la mise bas dans un box à aire unique recouverte de litière;
-ils peuvent y rester avec leur(s) petit(s) jusqu’à dix jours, au plus, après
-la mise bas; les animaux ne peuvent pas être entravés;
-
-5
-
-910.132.4
-
-Agriculture
-
-f.
-
-dans le cas des animaux malades ou blessés; au besoin, ils doivent être
-isolés; les box à aire unique sont admis s’ils sont équipés de litière en
-quantité suffisante; les animaux ne peuvent être entravés que si la
-maladie ou la blessure l’exige impérativement;
-durant une phase d’intégration de six mois au plus suivant l’arrivée
+plus avant la date probable de mise bas dans un box à aire unique
+recouverte de litière; ils peuvent y rester avec leur(s) petit(s) jusqu’à
+dix jours, au plus, après la mise bas; les animaux ne peuvent pas être
+entravés;
+f. dans le cas des animaux malades ou blessés; seules sont possibles les
+exceptions qui ont un lien direct avec la maladie ou la blessure de
+l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
+admis s’ils sont équipés de litière en quantité suffisante;
+g. durant une phase d’intégration de six mois au plus suivant l’arrivée
 dans l’exploitation; dans ce cas, un animal peut être gardé séparément
 dans un box à aire unique équipé de litière, pour autant que ce box soit
 éloigné de 3 m au plus du groupe dans lequel l’animal sera intégré et
 que le contact visuel soit possible. Aucun animal ne doit être entravé.
-
-g.
 
 3
 
@@ -356,19 +417,23 @@ Chèvres (art. 2, let. c)
 Les chèvres doivent:
 a. être gardées en groupes;
 b. avoir accès en permanence à une aire de repos visée au ch. 3.2 et à une
-aire couverte, non recouverte de litière, visée au ch. 3.3.
+aire couverte, sans litière, visée au ch. 3.3.
 
 3.2
 
 Aire de repos:
 par animal un matelas de paille d’au moins 1,2 m2 ou une couche équivalente pour l’animal, non perforée;
-la moitié de la surface minimale peut, au plus, être remplacée par une surface correspondante équipée de niches de repos surélevées et non perforées,
-sans litière.
+la moitié de la surface minimale peut, au plus, être remplacée par une surface correspondante équipée de niches de repos surélevées; celles-ci ne doivent pas être recouvertes de litière.
 
 3.3
 
 Aire couverte, sans litière:
 par animal au moins 0,8 m2; la partie couverte d’une aire d’exercice accessible en permanence peut être prise en compte.
+7
+
+910.132.4
+
+Agriculture
 
 3.4
 
@@ -382,19 +447,13 @@ b. durant le pâturage;
 c. durant la traite;
 d. en cas d’intervention pratiquée sur l’animal, p. ex. les soins des sabots;
 e. dans le cas des animaux en gestation avancée, ils peuvent être placés
-dix jours au plus avant la mise bas dans un box à aire unique équipée
-de litière; ils peuvent y rester avec leur(s) petit(s) jusqu’à dix jours, au
-plus, après la mise bas; les animaux ne peuvent pas être entravés.
-f. dans le cas des animaux animaux malades ou blessés; au besoin, ils
-doivent être isolés; les box à aire unique sont admis s’ils sont équipés
-de litière en quantité suffisante; les animaux ne doivent être entravés
-que si la maladie ou la blessure l’exige impérativement.
-
-6
-
-Ordonnance sur les éthoprogrammes
-
-910.132.4
+dix jours au plus avant la date probable de mise bas dans un box à aire
+unique équipée de litière; ils peuvent y rester avec leur(s) petit(s) jusqu’à dix jours, au plus, après la mise bas; les animaux ne peuvent pas
+être entravés;
+f. dans le cas des animaux malades ou blessés; seules sont possibles les
+exceptions qui ont un lien direct avec la maladie ou la blessure de
+l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
+admis s’ils sont équipés de litière en quantité suffisante.
 
 4
 
@@ -405,67 +464,70 @@ Porcins (art. 2, let. e)
 Les animaux doivent:
 a. être gardés en groupes;
 b. avoir accès en permanence à une aire de repos visée aux ch. 4.2 ou 4.3
-et à une aire sans litière.
+et à une aire non recouverte de litière.
 
 4.2
 
 L’aire de repos:
 a. ne peut présenter des perforations;
-b. doit être recouverte de paille longue ou de roseau de Chine en quantité
-suffisante; en outre, la sciure est admise comme litière, lorsque la
-température dans la porcherie dépasse 15 °C et que les animaux pèsent
-entre 25 et 60 kg ou dépasse 9 °C et que les animaux pèsent plus de
-60 kg;
-c. doit être clairement séparée de l’aire d’alimentation et des abreuvoirs,
-en cas d’affouragement continu.
+b. dans les box de mise bas doit être recouverte de paille longue ou de roseau de Chine en quantité suffisante;
+c. dans les autres compartiments, doit être recouverte de paille longue ou
+de roseau de Chine en quantité suffisante; en outre, la sciure en quantité
+suffisante est admise comme litière, lorsque la température dans la porcherie dépasse les chiffres suivants:
+20 °C chez les porcelets sevrés,
+15 °C chez les porcs à l’engrais et les porcs de renouvellement pesant
+jusqu’à 60 kg,
+9 °C chez les animaux pesant plus de 60 kg (y compris les verrats
+reproducteurs et les truies d’élevage non allaitantes);
+d. peut aussi être utilisée comme aire d’alimentation, à condition que les
+animaux n’aient pas accès à la nourriture pendant une période ininterrompue de huit heures au moins durant la nuit.
 
 4.3
 
 Dans les systèmes à compost, les animaux doivent disposer d’une aire de
-repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux4, située en dehors de l’aire à compost. Cette exigence ne
+repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux7, située en dehors de l’aire à compost. Cette exigence ne
+
+7
+
+8
+
+RS 455.1
+
+Ordonnance sur les éthoprogrammes
+
+910.132.4
+
 vaut pas pour les box dans lesquels sont gardés les porcelets sevrés, lorsque
 la surface du box à l’intérieur de la porcherie est de 0,6 m2 au moins par
 animal.
-
 4.4
 
-Aire d’alimentation et abreuvoirs: sol équipé d’un revêtement en dur, avec
-ou sans perforations.
+Abreuvoirs et aire d’alimentation séparée de l’aire de repos: sol équipé d’un
+revêtement en dur, avec ou sans perforations.
 
 4.5
 
-Une dérogation aux dispositions visées au ch. 4.1. est admise dans les situations suivantes:
+Une dérogation aux dispositions visées au ch. 4.1 est admise dans les situations suivantes:
 a. durant l’affouragement dans une stalle d’alimentation;
 b. le jour, durant le séjour au pâturage;
 c. en cas d’intervention pratiquée sur l’animal, p. ex. l’insémination;
-d. en cas de comportement agressif envers les porcelets ou en cas de
-problèmes aux pattes; dans ces cas, la truie concernée peut être confinée
-à partir du moment où elle présente un comportement nidificateur jusqu’à la fin du jour suivant la mise bas, au plus tard;
-e. durant la période d’allaitement; les truies allaitantes ne doivent pas être
-détenues en groupes; elles doivent cependant avoir en permanence
-accès à une aire de repos visée aux ch. 4.2 ou 4.3 et à une aire non
-recouverte de litière;
+d. en cas de comportement agressif envers les porcelets ou en cas de problèmes aux pattes; dans ces cas, la truie concernée peut être confinée à
+partir du moment où elle présente un comportement nidificateur jusqu’à
+la fin du jour suivant la mise bas, au plus tard;
+e. durant cinq jours au maximum avant la date probable de mise bas et
+durant la période d’allaitement; durant ces deux périodes, les truies ne
+doivent pas être détenues en groupes; elles doivent cependant avoir en
+permanence accès à une aire de repos visée aux ch. 4.2 ou 4.3 et à une
+aire non recouverte de litière;
 f. pendant la période de saillie; les truies d’élevage peuvent être gardées
 individuellement pendant dix jours au maximum dans des box combinés d’alimentation et de repos ou dans des stalles pour autant que
 ceux-ci soient conformes aux exigences visées au ch. 4.2, let. a et b.
 Pour chaque groupe d’animaux, il y a lieu d’inscrire dans un journal le
-
-4
-
-RS 455.1
-
-7
-
-910.132.4
-
-Agriculture
-
-g.
-
 premier et le dernier jour de la garde individuelle ainsi que le nombre
-d’animaux ainsi gardés.
-dans le cas des animaux malades ou blessés; ils doivent être gardés si
-nécessaire dans un compartiment séparé; les box à aire unique sont
+d’animaux ainsi gardés;
+g. dans le cas des animaux malades ou blessés; seules sont possibles les
+exceptions qui ont un lien direct avec la maladie ou la blessure de
+l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
 admis s’ils sont équipés de litière en quantité suffisante.
 
 5
@@ -478,7 +540,8 @@ Les lapines doivent être gardées en groupes.
 
 5.2
 
-Chaque lapine doit disposer d’un nid séparé.
+Chaque portée doit disposer d’un nid séparé couvert de litière et d’une
+superficie d’au moins 0,10 m2.
 
 5.3
 
@@ -489,59 +552,72 @@ Les jeunes animaux doivent être gardés en groupes.
 Chaque compartiment hébergeant les jeunes animaux doit présenter une
 surface minimale de 2 m2.
 
+9
+
+910.132.4
 5.5
 
-Chaque animal doit disposer des surfaces suivantes:
-Surfaces
-minimales par
-lapine
+Agriculture
 
-Surface totale
-minimale, par
-animal dont
-– surface surélevée,
-par animal
-– surface
-recouverte de
-litière,
-par animal
+Chaque animal doit disposer des surfaces suivantes:
+Surfaces minimales par
+lapine, en dehors du nid
 
 Surfaces minimales par jeune animal
 
-dès le sevrage et
-jusqu’à l’âge de
+avec portée
+
+sans portée
+et en relation
+avec ch. 5.9
+
+dès le sevrage du 36e au
+et jusqu’à
+84e jours
+l’âge de
 35 jours
 
-dès l’âge de 36
-à 84 jours
+à partir du
+85e jour
 
-à partir de l’âge
-de 85 jours
+0,601
 
-1,60 m2
-(nid compris)
+0,101
 
-0,10 m2
+0,151
 
-0,15 m2
+0,251
 
-0,25 m2
+0,25
 
-0,40–0,60 m2
+0,03
 
-0,02–0,04 m2
+0,05
 
-0,04–0,06m2
+0,08
 
-0,06–0,08 m2
+0,20
 
-0,50 m2
+0,02
 
-0,03 m2
+0,04
 
-0,05 m2
+0,06
 
-0,08 m2
+Surface totale
+1,501
+minimale, par
+animal (m2), dont
+0,50
+– surface recouverte de litière,
+par animal (m2)
+– surface minima- 0,40
+le surélevée,
+par animal (m2)
+1
+
+Sur 35 % de la surface au moins, l’espace libre en hauteur doit mesurer au
+minimum 60 cm.
 
 5.6
 
@@ -557,17 +633,17 @@ satisfaire leur besoin normal de gratter.
 
 5.8
 
-Les animaux malades ou blessés doivent être gardés si nécessaire dans un
-compartiment séparé; les box à aire unique sont admis s’ils sont équipés de
-litière en quantité suffisante.
+Les animaux malades ou blessés doivent, si nécessaire, être gardés dans un
+compartiment séparé. Ces animaux doivent disposer de la surface minimale
+par lapine sans portée (selon tableau 5.5).
 
-8
+5.9
 
-Ordonnance sur les éthoprogrammes
+Durant la période allant de deux jours au maximum avant la date probable de
+la mise bas et jusqu’à dix jours au maximum après, les lapines ne doivent
+pas être gardées en groupe.
 
 6
-
-910.132.4
 
 Volaille de rente (art. 2, let. g)
 
@@ -576,14 +652,24 @@ pondeuses, les jeunes poules et coqs ainsi que les poussins (poulets de chair
 exceptés)
 6.1
 
+10
+
 Dans les poulaillers, des perchoirs, aménagés sur plusieurs étages et satisfaisant aux exigences de la législation sur la protection des animaux, doivent
 être mis à la disposition des animaux. La longueur minimale des perchoirs
 est de:
-a. 14 cm par animal adulte,
-b. 11 cm par jeune poule ou par jeune coq (à partir de l’âge de 10 semaines),
-c. 8 cm par poussin (jusqu’à l’âge de 10 semaines).
 
+Ordonnance sur les éthoprogrammes
+
+a.
+b.
+c.
 6.2
+
+910.132.4
+
+14 cm par animal adulte;
+11 cm par jeune poule ou par jeune coq (à partir de l’âge de dix semaines);
+8 cm par poussin (jusqu’à l’âge de dix semaines).
 
 Dans les parties du poulailler où l’intensité de la lumière du jour est fortement diminuée en raison des équipements intérieurs ou de l’éloignement du
 front des fenêtres, l’intensité lumineuse de 15 lux doit être obtenue par un
@@ -598,7 +684,7 @@ litière en quantité suffisante.
 6.4
 
 A l’intérieur du poulailler, les animaux doivent pouvoir disposer, dès l’âge
-de 10 jours, d’aires surélevées dont l’emploi pour le type de poulets de chair
+de dix jours, d’aires surélevées dont l’emploi pour le type de poulets de chair
 en question a été autorisé par l’Office vétérinaire fédéral. Les indications
 concernant le nombre minimal d’aires surélevées, et de leur surface ou de
 leur longueur minimales figurant dans l’autorisation doivent être respectées.
@@ -616,19 +702,13 @@ litière en quantité suffisante.
 
 6.7
 
-Dans le poulailler, les animaux doivent disposer d’aires surélevées aménagées à différents étages et adaptées à leur comportement et à leurs aptitudes
-physiques.
+Dans le poulailler, les animaux doivent disposer, dès l’âge de dix jours,
+d’aires surélevées aménagées à différents étages et adaptées à leur comportement et à leurs aptitudes physiques.
 
 6.8
 
-A l’intérieur du poulailler, les dindes doivent pouvoir disposer de cachettes
-en nombre suffisant (p. ex. aménagées à partir de balles de paille).
-
-9
-
-910.132.4
-
-Agriculture
+A l’intérieur du poulailler, les dindes doivent pouvoir disposer, dès l’âge de
+dix jours, de cachettes en nombre suffisant (p. ex. aménagées à partir de balles de paille).
 
 Dispositions concernant la documentation et les contrôles relatifs à toutes
 les catégories de volaille de rente
@@ -642,6 +722,12 @@ dimensions des perchoirs et le nombre maximal d’animaux admis;
 b. dans le cas des poulaillers destinés aux poulets de chair et aux dindes:
 les indications pertinentes concernant les aires surélevées et la surface
 de sol à l’intérieur du poulailler.
+
+11
+
+910.132.4
+
+Agriculture
 
 6.10
 
@@ -661,13 +747,13 @@ maximal d’animaux admis selon le croquis;
 b. les poulets de chair et les dindes: que les animaux disposent du nombre
 de perchoirs inscrit sur le croquis.
 
-10
+12
 
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 2
-(art. 3, al. 5 et 4, al. 2)
+Annexe 28
+(art. 3, al. 5, et 4, al. 2)
 
 Exigences auxquelles doivent satisfaire l’aire à climat extérieur
 destinée à la volaille de rente participant aux programmes SST et
@@ -706,30 +792,28 @@ d’élevage, poules
 par 1000 animaux
 pondeuses
 
-– Au total, 1,5 m courant au moins
+– Au total, 1,5 m au moins
 par 1000 animaux,
 – 0,7 m au moins par ouverture.
 
 Jeunes poules et – Au moins 32 m2
-jeunes coqs,
 par 1000 animaux
+jeunes coqs,
 poussins (dès
 l’âge de 43 jours)
 
-– Au total, 1,5 m courant au moins
+– Au total, 1,5 m au moins
 par 1000 animaux,
 – 0,7 m au moins par ouverture.
 
 Poulets de chair
 
-– Au moins 20 % de
-la surface du sol
-à l’intérieur du
-poulailler
+8
 
-– Au total, 2 m courants au moins par
-100 m2 de la surface du sol à l’intérieur
-du poulailler,
+– Au moins 20 % de – Au total, 2 m au moins par 100 m2 de
+la surface du sol
+la surface du sol à l’intérieur du pouà l’intérieur du pou- lailler,
+lailler
 – 0,7 m au moins par ouverture,
 – SST uniquement: les ouvertures du
 poulailler donnant sur l’ACE doivent
@@ -738,23 +822,21 @@ distance la plus longue à parcourir par
 les animaux jusqu’à la prochaine
 ouverture ne dépasse pas 20 m.
 
-Dindes
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
 
-– Au moins 20 % de
-la surface du sol
-à l’intérieur du
-poulailler
-
-– Au total, 2 m courants au moins par
-100 m2 de la surface du sol à l’intérieur
-du poulailler
-– 0,7 m au moins par ouverture.
-
-11
+13
 
 910.132.4
+Dindes
 
 Agriculture
+
+– Au moins 20 % de – Au total, 2 m au moins par 100 m2 de
+la surface du sol
+la surface du sol à l’intérieur du pouà l’intérieur du pou- lailler
+lailler
+– 0,7 m au moins par ouverture.
 
 1.3
 
@@ -776,18 +858,18 @@ La volaille doit pouvoir accéder à une ACE chaque jour, pendant la journée.
 
 3
 
-Dérogations aux dispositions visées au ch. 2
+Dérogations admises aux dispositions visées au ch. 2
 
 3.1
 
-Par temps très venteux, en cas de couverture neigeuse dans les environs ou
-de températures trop basses en regard de l’âge des animaux, l’accès à l’ACE
-peut être restreint.
+Par temps très venteux dans l’ACE, en cas de couverture neigeuse dans les
+environs ou de températures trop basses dans l’ACE en regard de l’âge des
+animaux, l’accès à celui-ci peut être restreint.
 
 3.2
 
-Les poulaillers abritant des poules et des coqs d’élevage, ainsi que des
-poules pondeuses peuvent rester fermés jusqu’à 10 h pour éviter la dispersion de la ponte.
+L’accès à l’ACE est facultatif pour les poulets de chair durant les 21 premiers jours de leur vie et pour les autres catégories de volaille, durant les
+42 premiers jours de leur vie.
 
 3.3
 
@@ -796,8 +878,8 @@ des poules et des coqs d’élevage et des poules pondeuses peut être restreint
 
 3.4
 
-L’accès à l’ACE est facultatif pour les poulets de chair durant les 21 premiers jours de leur vie et pour les autres catégories de volaille, durant les
-42 premiers jours de leur vie.
+Les poulaillers abritant des poules et des coqs d’élevage, ainsi que des
+poules pondeuses peuvent rester fermés jusqu’à 10 heures pour éviter la dispersion de la ponte.
 
 4
 
@@ -810,15 +892,24 @@ jours au plus tard.
 
 4.2
 
-Si l’accès à l’ACE a été restreint, il y a lieu d’en noter la raison dans le
-journal des sorties (p. ex. vent fort, neige, température extérieure à midi).
+Si, en application des ch. 3.1 à 3.3, l’accès à l’ACE a été restreint, il y a lieu
+d’en noter la raison dans le journal des sorties (p. ex. température dans
+l’ACE à midi, «vent fort», «neige», «âge», «début de la ponte»).
 
 4.3
 
 Lors du contrôle, l’agriculteur doit pouvoir présenter un croquis à jour de
 l’ACE. Sur le croquis doivent figurer les dimensions (y compris celles des
-ouvertures) et les surfaces pertinentes ainsi que le nombre maximal
-d’animaux admis.
+ouvertures) et les surfaces pertinentes. En outre, pour les poulets de chair et
+les dindes, la surface intérieure du poulailler disponible pour les animaux
+ainsi que pour les autres catégories de volaille de rente, le nombre maximum
+d’animaux admis, doivent être indiqués.
+
+14
+
+Ordonnance sur les éthoprogrammes
+
+910.132.4
 
 4.4
 
@@ -830,14 +921,16 @@ croquis, ainsi que la date du contrôle.
 4.5
 
 Lors des contrôles suivants, la personne qui effectue le contrôle doit vérifier
-que le croquis est encore à jour et que le nombre d’animaux, suite à la dernière acquisition, ne dépasse pas le nombre maximal d’animaux admis selon
-le croquis.
+que le croquis est encore à jour. De plus, chez les catégories de volaille de
+rente visées à l’art. 2, let. g, ch. 1 à 3, il faut vérifier que le nombre
+d’animaux, suite à la dernière acquisition, ne dépasse pas le nombre maximal d’animaux admis selon le croquis.
 
-12
-
-Ordonnance sur les éthoprogrammes
+15
 
 910.132.4
+
+Agriculture
+
 Annexe 3
 (art. 3, al. 6)
 
@@ -852,7 +945,7 @@ Equivalence par rapport aux matelas de paille
 Pour les animaux femelles, est considérée comme équivalant à un matelas de
 paille, la marque de couche pour laquelle un institut de recherche accrédité
 pour le domaine d’application correspondant selon la norme DIN EN
-ISO/IEC 170255 prouve, au moyen d’un rapport d’essai:
+ISO/IEC 170259 prouve, au moyen d’un rapport d’essai:
 a. qu’il a examiné 100 vaches au moins, gardées dans trois exploitations
 au moins, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
@@ -884,16 +977,16 @@ question, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
 les résultats d’essai.
 
-5
+9
+
+16
 
 Source: Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour ou
 www.snv.ch
 
-13
+Ordonnance sur les éthoprogrammes
 
 910.132.4
-
-Agriculture
 
 1.4
 
@@ -953,12 +1046,13 @@ Preuve de l’équivalence au moment du contrôle
 Pour que le contrôleur SST puisse vérifier quel produit est utilisé, l’agriculteur doit pouvoir lui présenter un document établi par l’entreprise fournisseuse indiquant le nom et le numéro d’autorisation OVF de ce produit
 ainsi que la date de l’installation.
 
-14
-
-Ordonnance sur les éthoprogrammes
+17
 
 910.132.4
-Annexe 4
+
+Agriculture
+
+Annexe 410
 (art. 4, al. 2 et 4)
 
 Exigences SRPA spécifiques aux différentes catégories animales
@@ -970,51 +1064,73 @@ Bovins, buffles d’Asie, équidés, chèvres et moutons (art. 2, let. a à d)
 
 1.1
 
-Sorties et allégements en matière de documentation
-a. Sorties: option standard
-– Du 1er mai au 31 octobre: au minimum 26 sorties réglementaires
-au pâturage par mois, à des jours différents;
-Allégement en matière de tenue du journal des sorties: pour les
-animaux qui ont accès en permanence au pâturage pendant un laps
-de temps déterminé, le journal des sorties ne doit mentionner que
-le premier et le dernier jour de ce laps de temps.
+Sorties option standard
+a. Nombre de jours de sorties et documentation:
+– du 1er mai au 31 octobre: au minimum 26 sorties réglementaires au
+pâturage par mois, à des jours différents;
+Pour les animaux qui ont accès en permanence au pâturage pendant un laps de temps déterminé, le journal des sorties ne doit
+mentionner que le premier et le dernier jour de ce laps de temps.
 – du 1er novembre au 30 avril: au minimum 13 sorties réglementaires par mois, à des jours différents.
-Allégement en matière de tenue du journal des sorties: pour les
-animaux qui peuvent sortir en permanence pendant un laps de
-temps déterminé, le journal des sorties ne doit mentionner que le
-premier et le dernier jour de ce laps de temps.
-b. Sorties: variante pour les bovins qui sont engraissés, pour les bovins
-mâles et les bovins femelles jusqu’à l’âge de 120 jours:
-accès permanent à l’aire d’exercice durant toute l’année.
+Pour les animaux qui peuvent sortir en permanence pendant un
+laps de temps déterminé, le journal des sorties ne doit mentionner
+que le premier et le dernier jour de ce laps de temps.
+b. Une dérogation aux dispositions visées à la let. a est admise dans les
+situations suivantes:
+– pendant dix jours avant la date probable de mise bas et pendant
+dix jours suivants la mise bas;
+– en cas d’intervention pratiquée sur l’animal;
+– pour les bovins et les buffles d’Asie durant deux jours au plus
+avant un transport, pour autant que le numéro BDTA des animaux
+concernés et la date du transport aient été notées dans un journal
+avant le début de la dérogation aux dispositions relatives aux sorties visées à la let. a;
+– entre le 1er mai et le 31 octobre:
+– en cas de mauvais temps et lorsqu’en mai, l’herbe du pâturage
+n’a pas encore atteint le stade nécessaire pour être broutée, les
+sorties au pâturage peuvent être remplacées par des sorties
+dans l’aire d’exercice,
+– le canton peut, dans les deux cas suivants, fixer le nombre
+maximal de sorties au pâturage pouvant, à titre supplémentaire, être remplacées par des sorties dans l’aire d’exercice:
+– l’exploitation ne dispose pas, à distance raisonnable,
+de suffisamment de terres pouvant être convenablement
+pâturées
 
-1.2
+10
 
-Dérogations au ch. 1.1
-a. Durant 10 jours avant et suivant la mise bas, les sorties sont facultatives.
-b. En ce qui concerne l’option standard, les dérogations suivantes sont
-admises entre le 1er mai et le 31 octobre:
-– En cas de mauvais temps et lorsqu’en mai, l’herbe du pâturage n’a
-pas encore atteint le stade nécessaire pour être broutée, les sorties
-au pâturage peuvent être remplacées par des sorties dans l’aire
-d’exercice.
-– Le canton peut, dans les deux cas suivants, fixer le nombre maximal de sorties au pâturage pouvant, à titre supplémentaire, être
-remplacées par des sorties dans l’aire d’exercice:
-– l’exploitation ne dispose pas, à distance raisonnable, de suffisamment de terres pouvant être convenablement pâturées;
-– les 26 sorties réglementaires ne sont pas possibles en raison
-d’un trajet trop risqué jusqu’à certaines parcelles (route très
-fréquentée, p. ex.).
+18
 
-15
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
+
+Ordonnance sur les éthoprogrammes
 
 910.132.4
 
-Agriculture
+–
 
 –
 
-En relation avec la réduction de l’affouragement en vue du tarissement des vaches, les sorties au pâturage peuvent être remplacées
-par des sorties dans l’aire d’exercice, pendant les dix premiers
-jours de la période de tarissement.
+les 26 sorties réglementaires ne sont pas possibles en
+raison d’un trajet trop risqué jusqu’à certaines parcelles
+(route très fréquentée, p. ex.);
+en relation avec la réduction de l’affouragement en vue du
+tarissement des vaches, les sorties au pâturage peuvent être
+remplacées par des sorties dans l’aire d’exercice, pendant les
+dix premiers jours de la période de tarissement.
+
+1.2
+
+Sorties option alternative pour les bovins qui sont engraissés, pour les bovins
+d’élevage mâles et pour les bovins femelles jusqu’à l’âge de 120 jours:
+a. accès permanent à l’aire d’exercice durant toute l’année;
+b. une dérogation aux dispositions visées à la let. a est admise dans les
+situations suivantes:
+– pendant dix jours suivant la mise bas,
+– durant l’affouragement,
+– en cas d’intervention pratiquée sur l’animal,
+– durant deux jours au plus avant un transport, pour autant que le
+numéro BDTA des animaux concernés et la date du transport aient
+été notées dans un journal avant le début de la dérogation aux dispositions relatives aux sorties visées à la let. a,
+– au besoin, durant le nettoyage de l’aire d’exercice.
 
 1.3
 
@@ -1032,19 +1148,32 @@ Porcins (art. 2, let. e)
 
 2.1
 
-Sorties
-Les animaux doivent bénéficier chaque jour d’une sortie de plusieurs heures.
+Sorties pour les truies d’élevage allaitantes
+Pendant la période d’allaitement, les truies d’élevage allaitantes doivent
+bénéficier pendant au moins 20 jours d’une sortie journalière d’une heure au
+moins.
 
 2.2
 
-Dérogations au ch. 2.1
-a. pour les truies d’élevage, les sorties sont facultatives durant les dix
-jours suivants la mise bas.
-b. il n’est pas nécessaire d’assurer des sorties aux truies d’élevage qui sont
-gardées individuellement pendant au maximum dix jours durant la
-période de saillie; pour chaque groupe d’animaux, il y a lieu d’inscrire
-dans un journal le premier et le dernier jour de la garde individuelle
-ainsi que le nombre d’animaux ainsi gardés.
+Sorties pour les autres catégories de porcins
+Les animaux doivent bénéficier chaque jour d’une sortie de plusieurs heures.
+Une dérogation est admise dans les situations suivantes:
+– durant les cinq jours précédant la date probable de mise bas, alors que
+les truies sont gardées dans un box de mise bas;
+
+19
+
+910.132.4
+
+Agriculture
+
+–
+
+pendant dix jours au maximum durant la période de saillie, quand les
+truies d’élevage sont gardées dans des box individuels; pour chaque
+groupe d’animaux, il y a lieu d’inscrire dans un journal le premier et le
+dernier jour de la garde individuelle sans sortie ainsi que le nombre
+d’animaux ainsi gardés.
 
 2.3
 
@@ -1052,29 +1181,21 @@ Aire de repos dans la porcherie
 L’aire de repos ne doit pas présenter de perforations.
 
 3
-
-Lapins (art. 2, let. f)
-
 3.1
 
+Lapins (art. 2, let. f)
 Sorties
+Les lapines et les jeunes animaux doivent bénéficier chaque jour d’une sortie
+de plusieurs heures.
 
 3.2
 
 Allégement concernant la documentation
-
-Les animaux doivent bénéficier chaque jour d’une sortie de plusieurs heures.
 Pour les animaux qui peuvent sortir en permanence pendant un laps de
 temps déterminé, le journal des sorties ne doit mentionner que le premier et
 le dernier jour de ce laps de temps.
 
-16
-
-Ordonnance sur les éthoprogrammes
-
 4
-
-910.132.4
 
 Volaille de rente (art. 2, let. g)
 
@@ -1089,26 +1210,34 @@ chaque jour au pâturage à partir de 13 heures au plus tard et jusqu’à
 
 4.2
 
-Dérogations au ch. 4.1
-a. en cas de mauvais temps, p.ex. temps très venteux, fortes pluies ou
-températures trop basses en regard de l’âge des animaux, l’accès au
-pâturage peut être restreint.
-b. si le pâturage est gorgé d’eau et pendant la période de repos de la
-végétation, les sorties au pâturage peuvent être remplacées par des
-sorties dans une aire d’exercice (ou parcours) non couverte. L’aire
-d’exercice doit être suffisamment grande et être recouverte d’une litière
-appropriée en quantité suffisante.
+20
+
+Dérogations admises aux dispositions visées au ch. 4.1:
+a. pendant ou après de fortes précipitations, temps très venteux, en cas de
+couverture neigeuse dans les environs ou températures trop basses en
+regard de l’âge des animaux, l’accès au pâturage peut être restreint;
+b. si le pâturage est gorgé d’eau et pendant la période de repos de la végétation, les sorties au pâturage peuvent être remplacées par des sorties
+dans une aire d’exercice (ou parcours) non couverte. L’aire d’exercice
+doit être suffisamment grande et être recouverte d’une litière appropriée
+en quantité suffisante;
 c. l’accès au pâturage est facultatif durant les 42 premiers jours de vie des
-animaux.
+animaux;
 d. entre l’installation au poulailler et la fin de la 23e semaine, l’accès au
 pâturage des poules, des coqs d’élevage et des poules pondeuses peut
-être restreint.
+être restreint;
 e. en relation avec la réduction de l’alimentation en vue de la mue, l’accès
-des animaux au pâturage peut être empêché durant 21 jours, au plus.
-f. si, en application des let. a à e, l’accès au pâturage a été restreint, il y a
-lieu d’en noter la raison dans le journal des sorties (p. ex. vent fort,
-pluies avec indication de la quantité, neige, température extérieure à
-midi).
+des animaux au pâturage peut être empêché durant 21 jours, au plus;
+
+Ordonnance sur les éthoprogrammes
+
+f.
+
+910.132.4
+
+si, en application des let. a à e, l’accès au pâturage a été restreint, il y a
+lieu d’en noter la raison dans le journal des sorties (p. ex. précipitations
+avec indication de la quantité, température extérieure à midi, «vent
+fort», «neige», «parcours», «âge», «début de la ponte», «mue»).
 
 Poulets de chair
 4.3
@@ -1120,25 +1249,16 @@ chaque jour au pâturage à partir de 13 heures au plus tard et jusqu’à
 
 4.4
 
-Dérogations aux dispositions visées au ch. 4.3
-a. en cas de mauvais temps, p. ex. temps très venteux, fortes pluies ou
-températures trop basses en regard de l’âge des animaux, l’accès au
-pâturage peut être restreint.
+Dérogations admises aux dispositions visées au ch. 4.3:
+a. pendant ou après de fortes précipitations, temps très venteux, en cas de
+couverture neigeuse dans les environs ou températures trop basses en
+regard de l’âge des animaux, l’accès au pâturage peut être restreint;
 b. l’accès au pâturage est facultatif durant les 21 premiers jours de vie des
-animaux.
-
-17
-
-910.132.4
-
-Agriculture
-
-c.
-
-Si, en application des let. a ou b, l’accès au pâturage a été restreint, il y
-a lieu d’en noter la raison dans le journal des sorties (p. ex. vent fort,
-pluies avec indication de la quantité, neige, température extérieure à
-midi).
+animaux;
+c. si, en application des let. a ou b, l’accès au pâturage a été restreint, il y a
+lieu d’en noter la raison dans le journal des sorties (p. ex. précipitations
+avec indication de la quantité, température extérieure à midi, «vent
+fort», «neige», «âge»).
 
 4.5
 
@@ -1162,27 +1282,34 @@ chaque jour au pâturage à partir de 13 heures au plus tard et jusqu’à
 
 4.8
 
-Dérogations au ch. 4.7
-a. en cas de mauvais temps, p.ex. temps très venteux, fortes pluies ou
-températures trop basses en regard de l’âge des animaux, il est possible
-de restreindre l’accès au pâturage.
+Dérogations admises aux dispositions visées au ch. 4.7:
+a. pendant ou après de fortes précipitations, temps très venteux, en cas de
+couverture neigeuse dans les environs ou températures trop basses en
+regard de l’âge des animaux, l’accès au pâturage peut être restreint;
 b. l’accès au pâturage est facultatif durant les 42 premiers jours de vie des
-animaux.
+animaux;
 c. si, en application des let. a ou b, l’accès au pâturage a été restreint, il y a
-lieu d’en noter la raison dans le journal des sorties (p. ex. vent fort, pluies avec indication de la quantité, neige, température extérieure à midi).
+lieu d’en noter la raison dans le journal des sorties (p. ex. précipitations
+avec indication de la quantité, température extérieure à midi, «vent
+fort», «neige», «âge»).
 
+21
+
+910.132.4
 4.9
+
+Agriculture
 
 La surface du sol dans le poulailler
 La surface totale du sol dans le poulailler doit être recouverte de litière en
 quantité suffisante.
 
-18
+22
 
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 5
+Annexe 511
 (art. 4, al. 5)
 
 Exigences SRPA auxquelles doivent satisfaire l’aire d’exercice
@@ -1214,7 +1341,7 @@ d’alimentation et les abreuvoirs doivent être équipés d’un revêtement en
 1.5
 
 Le canton peut, pour une durée limitée, autoriser de légers écarts par rapport
-aux dimensions prescrites dans la présente annexe, si l’observation de cellesci:
+aux dimensions prescrites dans la présente annexe, si l’observation de celles-ci:
 a. implique des investissements disproportionnés, ou
 b. se révèle impossible par manque de place.
 
@@ -1246,18 +1373,24 @@ d’exercice, mais aussi le bâtiment abritant les animaux.
 Lors du premier contrôle effectué après le 1er janvier 2005, les indications
 figurant sur le croquis selon les ch. 2.1 à 2.3 doivent être vérifiées. La personne qui effectue le contrôle confirme le respect des prescriptions en apposant sa signature sur le croquis, ainsi que la date du contrôle.
 
-2.5
+11
 
-Lors des contrôles suivants, la personne qui les effectue devra vérifier que le
-croquis est encore à jour et que le nombre d’animaux actuel ne dépasse pas
-le nombre maximal d’animaux admis indiqué sur le croquis; en ce qui concerne les aires d’exercice destinées aux moutons, aux chèvres et aux lapins,
-il n’est pas nécessaire de vérifier le nombre d’animaux.
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
 
-19
+23
 
 910.132.4
 
 Agriculture
+
+2.5
+
+Lors des contrôles suivants, la personne qui les effectue devra vérifier que le
+croquis est encore à jour et que le nombre d’animaux actuel ne dépasse pas
+le nombre maximal d’animaux admis indiqué sur le croquis; en ce qui
+concerne les aires d’exercice destinées aux moutons, aux chèvres et aux
+lapins, il n’est pas nécessaire de vérifier le nombre d’animaux.
 
 3
 
@@ -1274,91 +1407,78 @@ moins … m2/animal
 Dont au moins … m2/
 animal non couverts
 
-de plus de 500 kg
-de 400 à 500 kg
-de 300 à 400 kg
-de 120 jours, pesant jusqu’à 300 kg
-jusqu’à 120 jours
+Vaches et génisses en état de gestation
+avancée2 et taureaux d’élevage
+Jeunes animaux de plus de 400 kg
+Jeunes animaux de 300 kg à 400 kg
+Jeunes animaux de plus de
+120 jours, pesant jusqu’à 300 kg
+Jeunes animaux jusqu’à 120 jours
 
 10
+
+2,5
+
 6,5
 5,5
 4,5
-3,5
 
-2,5
 1,8
 1,5
 1,3
+
+3,5
+
 1
 
 1
+2
 
 3.2
 
 La surface totale comprend l’aire de repos, l’aire d’alimentation et l’aire
 d’exercice (y compris l’aire d’exercice accessible en permanence aux animaux).
+Les deux derniers mois précédant la date probable de mise bas
 
 Aire d’exercice non accessible en permanence pour des animaux détenus
 dans une stabulation libre
 a. surfaces minimales
 Animaux
 
-de plus de 500 kg
-de 400 à 500 kg
-de 300 à 400 kg
-de 120 jours, pesant jusqu’à 300 kg
-jusqu’à 120 jours
-b.
-3.3
+Vaches et génisses en état de gestation
+avancée1 et taureaux d’élevage
+Jeunes animaux de plus de 400 kg
+Jeunes animaux de 300 à 400 kg
+Jeunes animaux de 120 jours, pesant
+jusqu’à 300 kg
+Jeunes animaux jusqu’à 120 jours
 
+24
+
+Surface minimale de l’aire d’exercice, m2/animal
 avec cornes
 
 sans cornes
 
 8,4
-7
-5,6
-4,2
-4
+6,5
+5,5
 
 5,6
 4,9
-4,2
+4,5
+
+4,5
+3,5
+
 4
-4
+3,5
 
-surface non couverte
-50 %, au moins, de la surface minimale doit être non couverte.
+1
 
-Aire d’exercice faisant partie d’un système de stabulation entravée
-a. surfaces minimales
-Animaux
+Les deux derniers mois précédant la date probable de mise bas
 
-de plus de 500 kg
-de 400 à 500 kg
-de 300 à 400 kg
-de 120 jours, pesant jusqu’à 300 kg
 b.
-
-20
-
-Surface minimale de l’aire d’exercice, m2/animal
-
-Surface minimale du aire d’exercice, m2/animal
-avec cornes
-
-sans cornes
-
-12
-10
-8
-6
-
-8
-7
-6
-5
 
 surface non couverte
 50 %, au moins, de la surface minimale doit être non couverte.
@@ -1367,23 +1487,91 @@ surface non couverte
 
 Ordonnance sur les éthoprogrammes
 
-4
+3.3
 
-Aire d’exercice pour les équidés (art. 2, let. b)
+Aire d’exercice pour des animaux détenus dans une stabulation entravée
 a. surfaces minimales
-Accessibilité
+Animaux
 
 Surface minimale de l’aire d’exercice, m2/animal
 
-– Aire d’exercice accessible en
-permanence
-– Aire d’exercice non accessible
-en permanence
+Vaches et génisses en état de gestation
+avancée1 et taureaux d’élevage
+Jeune s animaux de plus de 400 kg
+Jeunes animaux de 300 à 400 kg
+Jeunes animaux de 120 jours, pesant
+jusqu’à 300 kg
 
-2 fois (la double hauteur au garrot)
-au carré
-3 fois (la double hauteur au garrot)
-au carré
+4
+
+avec cornes
+
+sans cornes
+
+12
+
+8
+
+10
+8
+6
+
+7
+6
+5
+
+1
+
+Les deux derniers mois précédant la date probable de mise bas
+
+b.
+
+surface non couverte
+50 %, au moins, de la surface minimale doit être non couverte.
+
+Aire d’exercice pour les équidés (art. 2, let. b)
+a. surfaces minimales
+Surface de l’aire d’exercice
+
+Hauteur au garrot de l’animal
+< 120 120–134 134–148 148–162 162–175
+cm
+cm
+cm
+cm
+cm
+
+– accessible en permanence,
+au moins … m2/animal
+– non accessible en permanence,
+au moins … m2/animal
+
+> 175
+cm
+
+12
+
+14
+
+16
+
+20
+
+24
+
+24
+
+18
+
+21
+
+24
+
+30
+
+36
+
+36
 
 Si plusieurs animaux se trouvent en même temps dans l’aire d’exercice, la
 surface minimale correspond à la somme des surfaces minimales individuelles. Si un groupe comprend au moins cinq animaux, la surface peut être
@@ -1401,9 +1589,14 @@ Aire d’exercice pour les moutons, les chèvres et les lapins
 Surface non couverte
 Dans les aires d’exercice destinées aux chèvres, 25 %, au moins, doivent être
 non couverts.
+25
+
+910.132.4
+
+Agriculture
+
 Dans les aires d’exercice destinées aux moutons ou aux lapins, 50 %, au
 moins, doivent être non couverts.
-
 6
 
 Aire d’exercice pour les porcins (art. 2, let. e)
@@ -1413,8 +1606,8 @@ Animaux
 Surface minimale de l’aire
 d’exercice, m2/animal
 
-Verrats, de plus de 6 mois
-Truies d’élevage, non allaitantes, de plus de 6 mois
+Verrats, de plus de six mois
+Truies d’élevage, non allaitantes, de plus de six mois
 Truies d’élevage, allaitantes
 Porcelets sevrés
 Animaux de renouvellement et porcs à l’engrais
@@ -1426,15 +1619,11 @@ de moins de 60 kg
 1,3
 5,0
 0,3
-0,65
-0,45
 
-21
-
-910.132.4
 b.
 
-Agriculture
+0,65
+0,45
 
 surface non couverte
 50 %, au moins, de la surface minimale doivent être non couverts.
@@ -1460,7 +1649,7 @@ couvrir une partie substantielle de leur besoin quotidien de fourrage grossier.
 
 7.4
 
-La surface du pâturage destiné aux équidés doit être de 8 a par animal, au
+La surface du pâturage destiné aux équidés doit être de 8 ares par animal, au
 moins. Si plus de cinq équidés sont au pâturage ensemble, la surface peut
 être réduite de 20 % au plus.
 
@@ -1472,6 +1661,8 @@ d’un revêtement en dur.
 
 7.6
 
-Dans les pâturages destinés à la volaille de rente, les animaux doivent disposer de refuges tels que des arbres, des arbustes ou des abris.
+Dans les pâturages destinés à la volaille de rente, les animaux doivent disposer de refuges tels que des arbres, des arbustes ou des abris. Concernant
+l’accès au pâturage, les mêmes dispositions sont applicables que celles pour
+les ouvertures de l’ACE donnant sur l’extérieur (annexe 2, ch. 1.2 et 1.3).
 
-22
+26
