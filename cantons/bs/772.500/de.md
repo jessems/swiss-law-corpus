@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.500"
 title: "Verordnung betreffend die Abgabe von Gas"
 lang: "de"
-version: "1994-10-27"
-source: "https://www.lexfind.ch/tolv/19690/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/19691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4554"
 format: "pdf"
 ---
@@ -50,11 +50,11 @@ III. Versorgungsnetz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 4
 4
-4
 5
 5
 5
 5
+6
 
 IV. Druckregelanlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Umschreibung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -69,7 +69,7 @@ IV. Druckregelanlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 6
 6
 6
-6
+7
 7
 
 V. Anschlussleitungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -115,28 +115,26 @@ VI. Hausinstallationen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10
 
 1
-1. 5. 1998
+1. 1. 2010
 
-49
+83
 
 772.500
 
 Energie- und Wasserversorgung
 
-VII. Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Umschreibung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Art der Messeinrichtung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Arbeiten an Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Standort und Raumbeanspruchung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Kosten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Private Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-7. Unterhalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8. Zugänglichkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9. Schutz der Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VII. Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Umschreibung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Art der Messeinrichtung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Arbeiten an Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Standort und Raumbeanspruchung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Kosten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Private Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7. Unterhalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8. Zugänglichkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9. Schutz der Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
-10
-10
+11
 11
 11
 11
@@ -144,94 +142,96 @@ VII. Messeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 11
 11
 12
+12
+12
 
-VIII. Zähler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Messgenauigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Nachprüfung auf Verlangen des Benützers . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Ablesung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Zutritt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Fehlmessungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VIII. Zähler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Messgenauigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Nachprüfung auf Verlangen des Benützers . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Ablesung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Zutritt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Fehlmessungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 12
 12
 12
-12
-12
-13
-
-IX. Gasapparate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Umschreibung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Apparatezulassung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Arbeiten an den Apparaten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Unterhalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-13
-13
 13
 13
 13
 
-X. Lieferbedingungen und Benützungsverhältnisse . . . . . . . . . . . . . . . . . . . . . . .
-1. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Beginn und Ende des Benützungsverhältnisses, Haftung . . . . . . . . . . . . . . .
-3. Verwendung des Gases . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Einschränkung der Gaslieferung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Verweigerung der Gaslieferung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Haftungsausschluss . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Gasapparate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Umschreibung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Apparatezulassung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Arbeiten an den Apparaten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Unterhalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+13
+13
+13
+13
+14
+
+X. Lieferbedingungen und Benützungsverhältnisse . . . . . . . . . . . . . . . . . . . .
+1. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Beginn und Ende des Benützungsverhältnisses, Haftung . . . . . . . . . . . . .
+3. Verwendung des Gases . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Einschränkung der Gaslieferung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Verweigerung der Gaslieferung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Haftungsausschluss . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 14
 14
 14
 14
-14
+15
 15
 15
 
-XI. Rechnungsstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Tarife . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Ausstellen der Rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Rechnungsstellung an Dritte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Einsprache und Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Zahlungsverzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Rechnungsstellung für Anschlussgebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+XI. Rechnungsstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Tarife . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Ausstellen der Rechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Rechnungsstellung an Dritte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Einsprache und Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Zahlungsverzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Rechnungsstellung für Anschlussgebühren . . . . . . . . . . . . . . . . . . . . . . . .
 
-15
-15
 15
 15
 15
 16
 16
+16
+16
 
-XII. Installationsbewilligungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Erteilung einer Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Erlöschen der Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Entzug der Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Spezialbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+XII. Installationsbewilligungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Erteilung einer Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Erlöschen der Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3. Entzug der Installationsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Spezialbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 16
 16
-16
-17
-17
-
-XIII. Besondere Vereinbarungen und ergänzende Vorschriften . . . . . . . . . . . .
-1. Besondere Bedingungen und Vereinbarungen . . . . . . . . . . . . . . . . . . . . . . . . .
-2. Ergänzende Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
 17
 17
 17
 
-XIV. Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+XIII. Besondere Vereinbarungen und ergänzende Vorschriften . . . . . . . . . . .
+1. Besondere Bedingungen und Vereinbarungen . . . . . . . . . . . . . . . . . . . . . .
+2. Ergänzende Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 17
+17
+18
 
-Anhang: Anschlussgebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+XIV. Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 18
+
+Anhang: Anschlussgebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+19
 
 2
 
@@ -272,20 +272,20 @@ Versorgungsnetz abgetrennt oder plombiert werden.
 
 1)
 
-SG 772.300.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. 2. 2009 (SG 772.300).
 
 3
-1. 5. 1998
+1. 1. 2010
 
-49
+83
 
 772.500
 
 Energie- und Wasserversorgung
 
 5. Inanspruchnahme von Privatareal
-§ 6. Muss für Anlagen der Gasversorgung (Leitungen, Druckregelanlagen und dergleichen) Privatareal in Anspruch genommen werden,
-so können die dazu erforderlichen Rechte durch Enteignung erworben
+§ 6. Muss für Anlagen der Gasversorgung (Leitungen, Druckregelanlagen und dergleichen) Privatareal in Anspruch genommen werden, so
+können die dazu erforderlichen Rechte durch Enteignung erworben
 werden, falls ein freihändiger Erwerb nicht möglich ist. Soweit die Anlagen dem belasteten Grundstück dienen, sind sie entschädigungslos zu
 dulden.
 2
@@ -298,7 +298,8 @@ Sonderfällen wie z. B. Störungen jederzeit, zu ermöglichen.
 7. Auskünfte
 § 8. Die von den IWB bezeichneten Stellen erteilen auf Wunsch unentgeltlich Auskunft über die Einrichtung von Anlagen, über Anwendungsmöglichkeiten des Energieträgers Gas, über die Wirtschaftlichkeit von Gasapparaten, deren Benützung und Unterhalt, über Sicherheitsvorschriften sowie über Tariffragen.
 8. Reklamationen
-§ 9. Reklamationen sind schriftlich an die Direktion der IWB zu richten.
+§ 9.2) Reklamationen sind schriftlich an die Geschäftsleitung der
+IWB zu richten.
 
 iii. versorgungsnetz
 1. Umschreibung
@@ -311,20 +312,24 @@ sind.
 Die Versorgungsleitungen werden in der Regel auf Allmend verlegt.
 4
 Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen Versorgungsnetz und Anschlussleitung durch die IWB bestimmt.
-2. Arbeiten am Versorgungsnetz
-§ 11. Arbeiten am Versorgungsnetz werden ausschliesslich durch die
-IWB oder ihren Beauftragten ausgeführt.
+
+2)
 
 4
+
+§§ 9, 13, 14 Abs. 1, 22, 27 Abs. 1, 32 und 37 Abs. 2 in der Fassung von Abschn. I
+Ziff. 3 der V zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
 
 Abgabe von Gas: V
 
 772.500
 
+2. Arbeiten am Versorgungsnetz
+§ 11. Arbeiten am Versorgungsnetz werden ausschliesslich durch die
+IWB oder ihren Beauftragten ausgeführt.
 3. Änderung des Versorgungsnetzes
-§ 12. Die IWB erweitern oder ändern ihre Anlagen, wenn keine
-überwiegenden öffentlichen Interessen entgegenstehen und genügend
-Gas vorhanden ist.
+§ 12. Die IWB erweitern oder ändern ihre Anlagen, wenn keine überwiegenden öffentlichen Interessen entgegenstehen und genügend Gas
+vorhanden ist.
 2
 Zudem müssen folgende Voraussetzungen erfüllt sein:
 a) Für Erweiterungen oder Änderungen innerhalb des bestehenden
@@ -335,12 +340,12 @@ Versorgungsnetzes:
 b) Für Erweiterungen ausserhalb des bestehenden Versorgungsnetzes, aber innerhalb des im Zonenplan ausgeschiedenen Baugebietes, wenn unternehmerische Überlegungen der IWB oder besondere Gründe des Umweltschutzes (z. B. Grundwasserschutz) dafür
 sprechen.
 4. Beachtung von Sperrfristen
-§ 13. Neuanschlüsse oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in Strassen und Trottoirs mit neuen
-Belägen bedingen, sind von den IWB terminlich so weit hinauszuschieben, bis allfällige Sperrfristen im Sinne der Verordnung betreffend die
-Benützung der Allmend durch die öffentlichen Verwaltungen und Betriebe vom 5. November 1974 abgelaufen sind.
+§ 13.3) Neuanschlüsse oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in Strassen und Trottoirs mit neuen
+Belägen bedingen, sind von den IWB terminlich so weit hinauszuschieben, bis allfällige Sperrfristen im Sinne der Verordnung über die Inanspruchnahme der Allmend vom 5. November 1974 abgelaufen sind.
 5. Kosten
 § 14. Die Kosten für die Erstellung, Erweiterung, Erneuerung oder
-Änderung des Versorgungsnetzes gehen zu Lasten der IWB-Rechnung.
+Änderung des Versorgungsnetzes gehen zu Lasten der Jahresrechnung
+der IWB.4)
 2
 Erfolgt der Ausbau des Versorgungsnetzes im Interesse eines einzelnen Benützers, so hat derselbe für die Kosten aufzukommen, soweit
 diese nicht durch Gebühren gedeckt sind, ohne dass diese Anlageteile
@@ -348,17 +353,24 @@ in sein Eigentum übergehen.
 3
 Die Kosten werden nach Abschluss der Arbeiten nach Aufwand in
 Rechnung gestellt.
-6. Unterhalt
-§ 15. Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher Regelungen, durch die IWB auf eigene Kosten unterhalten.
+
+3)
+4)
+
+§ 13: Siehe Fussnote 2.
+§ 14 Abs. 1: Siehe Fussnote 2.
 
 5
-1. 5. 1998
+1. 1. 2010
 
-49
+83
 
 772.500
 
 Energie- und Wasserversorgung
+
+6. Unterhalt
+§ 15. Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher Regelungen, durch die IWB auf eigene Kosten unterhalten.
 
 iv. druckregelanlagen
 1. Umschreibung
@@ -395,9 +407,6 @@ Rechnung gestellt.
 4
 Die Kosten für Erweiterungen oder Änderungen gehen zu Lasten
 der IWB, sofern sie nicht vom Benützer veranlasst werden.
-5. Unterhalt
-§ 20. Der Unterhalt der Druckregelanlagen erfolgt ausschliesslich
-durch die IWB auf ihre Kosten.
 
 6
 
@@ -405,14 +414,17 @@ Abgabe von Gas: V
 
 772.500
 
+5. Unterhalt
+§ 20. Der Unterhalt der Druckregelanlagen erfolgt ausschliesslich
+durch die IWB auf ihre Kosten.
 6. Zugänglichkeit
 § 21. Der Zugang zu den Druckregelanlagen darf nicht verstellt werden.
 
 v. anschlussleitungen
 1. Umschreibung
-§ 22. Als Anschlussleitung wird das für die Speisung einzelner Liegenschaften bestimmte Leitungsstück von der Versorgungsleitung bis
-und mit der Übergabestelle im Sinne von § 18 Abs. 1 des IWB-Gesetzes
-bezeichnet. Diese besteht aus dem Hauptabsperrorgan, das unmittelbar nach der Hauseinführung montiert wird.
+§ 22.5) Als Anschlussleitung wird das für die Speisung einzelner Liegenschaften bestimmte Leitungsstück von der Versorgungsleitung bis
+und mit der Übergabestelle bezeichnet. Diese besteht aus dem Hauptabsperrorgan, das unmittelbar nach der Hauseinführung montiert
+wird.
 2. Arbeiten an Anschlussleitungen
 § 23. Arbeiten an den Anschlussleitungen dürfen nur von den IWB
 oder ihren Beauftragten vorgenommen werden. Dies gilt auch für die
@@ -428,28 +440,32 @@ wird. Wird entgegen der schriftlichen Zusicherung nicht fristgerecht
 Gas bezogen, so hat der Grund- bzw. Hauseigentümer die Kosten für
 allfällige Vorleistungen und für die Abtrennung von der Versorgungsleitung nach Aufwand zu tragen.
 3. Neuanschlüsse
-§ 24. Die IWB sind berechtigt, voraussichtlich unwirtschaftliche
-Neuanschlüsse abzulehnen, sofern der Interessent nicht bereit ist, die
-sich daraus ergebenden Kosten selbst zu übernehmen.
+§ 24. Die IWB sind berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse abzulehnen, sofern der Interessent nicht bereit ist, die sich
+daraus ergebenden Kosten selbst zu übernehmen.
 2
 Die IWB bestimmen im Einvernehmen mit dem Grund- bzw. Hauseigentümer oder dessen Bevollmächtigten den Rohrdurchmesser der
 Anschlussleitung, die Leitungsführung sowie den Ort der Hauseinführung.
-3
-Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur eine
-Anschlussleitung.
-4
-Die IWB können mehrere Liegenschaften an eine gemeinsame Anschlussleitung anschliessen und sind berechtigt, von einer in einem privaten Grundstück liegenden Anschlussleitung auch Gebäude auf
-Fremdparzellen anzuschliessen.
+
+5)
+
+§ 22: Siehe Fussnote 2.
 
 7
-1. 5. 1998
+1. 1. 2010
 
-49
+83
 
 772.500
 
 Energie- und Wasserversorgung
 
+3
+
+Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur eine
+Anschlussleitung.
+4
+Die IWB können mehrere Liegenschaften an eine gemeinsame Anschlussleitung anschliessen und sind berechtigt, von einer in einem privaten Grundstück liegenden Anschlussleitung auch Gebäude auf
+Fremdparzellen anzuschliessen.
 4. Abbruch von Gebäuden
 § 25. Der Abbruch eines Gebäudes ist den IWB vom bisherigen Eigentümer so zeitig schriftlich zu melden, dass eigene und gegebenenfalls benachbarte Anschlussleitungen vor dem Abbruch umgelegt oder
 vom Netz abgetrennt werden können.
@@ -467,8 +483,8 @@ dulden.
 a) Anschlussgebühr
 § 27. Der Grund- bzw. Hauseigentümer hat die Kosten für die innerhalb der Parzelle liegenden Teile der Anschlussleitung und des Hauptabsperrorgans anlässlich der Erstellung zu tragen, ohne dass diese Teile
 in sein Eigentum übergehen. Die Anschlussgebühren werden aufgrund
-der Leitungslänge ab Parzellengrenze und des Rohrdurchmessers pauschal festgesetzt. Mit der Anschlussgebühr sind sämtliche Kosten im
-Sinne von § 18 Abs. 1 des IWB-Gesetzes abgegolten.
+der Leitungslänge ab Parzellengrenze und des Rohrdurchmessers pauschal festgesetzt. Mit der Anschlussgebühr sind sämtliche Kosten für
+Erstellung, Erweiterung, Unterhalt, Abbruch und Erneuerung abgegolten.6)
 2
 Für die Berechnung des Kostenanteils gelten die Ansätze des Anhanges.
 b) Gemeinsame Anschlussleitungen
@@ -477,19 +493,23 @@ betreffenden Grund- bzw. Hauseigentümern in der Regel im Verhältnis der Leitun
 2
 Rückerstattungen der von den IWB erhobenen Kostenanteile werden bei einem späteren Anschluss von weiteren Liegenschaften an eine
 gemeinsame Anschlussleitung ausgeschlossen.
-3
-Für Gesamtüberbauungen mit zeitlich festgelegtem Bau der Anschlüsse können die Anschlussgebühren pauschal erhoben werden,
-indem die gesamten Anschlusskosten gleichmässig auf die betreffenden Grund- bzw. Hauseigentümer aufgeteilt werden.
-c) Fälligkeit und Rechnungsstellung
-§ 29. Die Kosten werden mit Abschluss der Arbeiten fällig; die IWB
-stellen dem Grund- bzw. Hauseigentümer Rechnung.
+6)
 
 8
+
+§ 27 Abs. 1: Siehe Fussnote 2.
 
 Abgabe von Gas: V
 
 772.500
 
+3
+
+Für Gesamtüberbauungen mit zeitlich festgelegtem Bau der Anschlüsse können die Anschlussgebühren pauschal erhoben werden,
+indem die gesamten Anschlusskosten gleichmässig auf die betreffenden Grund- bzw. Hauseigentümer aufgeteilt werden.
+c) Fälligkeit und Rechnungsstellung
+§ 29. Die Kosten werden mit Abschluss der Arbeiten fällig; die IWB
+stellen dem Grund- bzw. Hauseigentümer Rechnung.
 d) Verstärkungen und Verlegungen
 § 30. Die Kosten für die Verstärkung oder die Verlegung von Anschlussleitungen hat der Verursacher sowohl im öffentlichen als auch
 im privaten Grund zu tragen.
@@ -504,7 +524,8 @@ e) Besondere Verhältnisse
 § 31. Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung hat der Grund- bzw. Hauseigentümer die von den IWB
 als notwendig erachteten baulichen Massnahmen zu seinen Lasten auszuführen.
 7. Reparaturen
-§ 32. Reparaturen gehen unter Vorbehalt des Schuldprinzips zu Lasten der IWB-Rechnung.
+§ 32.7) Reparaturen gehen unter Vorbehalt des Schuldprinzips zu
+Lasten der Jahresrechnung der IWB.
 
 vi. hausinstallationen
 1. Umschreibung
@@ -513,31 +534,31 @@ Anlageteile nach dem Hauptabsperrorgan, jedoch ohne die Messeinrichtungen, die D
 2. Arbeiten an Hausinstallationen
 § 34. Arbeiten an Hausinstallationen zwischen dem Hauptabsperrorgan und der Messeinrichtung dürfen nur durch die IWB oder deren
 Beauftragte vorgenommen werden.
+
+7)
+
+§ 32: Siehe Fussnote 2.
+
+9
+1. 1. 2010
+
+83
+
+772.500
+
+Energie- und Wasserversorgung
+
 2
+
 Arbeiten an Hausinstallationen nach der Messeinrichtung dürfen
-nur durch Unternehmen, die eine Installationsbewilligung der IWB besitzen, vorgenommen werden.2)
+nur durch Unternehmen, die eine Installationsbewilligung der IWB besitzen, vorgenommen werden.8)
 3
 Ohne vorgängige schriftliche Bewilligung der IWB dürfen keine
 Hausinstallationen erstellt, erweitert oder geändert werden.
 4
 Die Hausinstallationen sind nach den von den eidgenössischen und
 kantonalen Behörden, vom Schweizerischen Verein des Gas- und Wasserfaches (SVGW) aufgestellten Richtlinien und gemäss den technischen Vorschriften der IWB auszuführen, zu betreiben und zu unterhalten.
-
-2)
-
-§ 34 Abs. 2 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-
-9
-1. 5. 1998
-
-49
-
-772.500
-
-Energie- und Wasserversorgung
-
 5
-
 Bedarf die Ausführung einer Installation der Genehmigung seitens
 einer dritten Behörde, so ist die Einholung der Bewilligung vor Ausführung Sache des Grund- bzw. Hauseigentümers oder des von ihm mit der
 Ausführung Beauftragten.
@@ -548,7 +569,7 @@ Die Hauseigentümer haben ihre Hausinstallationen dauernd in technisch einwandfr
 des Eigentümers der versorgten Liegenschaft bzw. des Benützers.
 2
 Für neue Hausinstallationen vor dem Zähler gelten die Ansätze des
-Anhanges.3)
+Anhanges.9)
 4. Kontrolle
 § 36. Alle Hausinstallationen unterstehen nach ihrer Erstellung, Erweiterung oder Änderung im Hinblick auf ihre Übereinstimmung mit
 den einschlägigen Vorschriften der Kontrolle durch die IWB.
@@ -561,7 +582,21 @@ Der Zugang zum Hauptabsperrorgan ist stets freizuhalten.
 § 37. Die IWB verweigern die Inbetriebnahme der Hausinstallationen oder einzelner Anlageteile, wenn sie den anwendbaren Vorschriften nicht entsprechen.
 2
 Insbesondere verweigern oder sperren die IWB den Netzanschluss
-gasbetriebener Heizungs-, Lüftungs-, Klima- und Kühlanlagen, solange die in der Energiesparverordnung vorgeschriebenen Bewilligungen nicht erteilt sind.
+gasbetriebener Heizungs-, Lüftungs-, Klima- und Kühlanlagen, solange die in der Verordnung zum Energiegesetz vorgeschriebenen Bewilligungen nicht erteilt sind.10)
+
+8)
+
+§ 34 Abs. 2 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+§ 35 Abs. 2 beigefügt durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+10)
+§ 37 Abs. 2: Siehe Fussnote 2.
+9)
+
+10
+
+Abgabe von Gas: V
+
+772.500
 
 vii. messeinrichtungen
 1. Umschreibung
@@ -570,17 +605,6 @@ in Volumeneinheiten.
 2. Art der Messeinrichtung
 § 39. Die IWB bestimmen die Art der Messeinrichtung und allfälliger
 Zusatzeinrichtungen.
-
-3)
-
-§ 35 Abs. 2 beigefügt durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-
-10
-
-Abgabe von Gas: V
-
-772.500
-
 3. Arbeiten an Messeinrichtungen
 § 40. Arbeiten an den für die Messung des Gases notwendigen Messeinrichtungen werden von den IWB oder deren Beauftragten vorgenommen.
 4. Standort und Raumbeanspruchung
@@ -590,21 +614,41 @@ Den für den Einbau der Messeinrichtungen erforderlichen Platz hat
 der Grund- bzw. Hauseigentümer den IWB kostenlos zur Verfügung zu
 stellen.
 5. Kosten
-§ 42. Die Montagekosten der Messeinrichtungen gehen zu Lasten
+§ 42.11) Die Montagekosten der Messeinrichtungen gehen zu Lasten
 der IWB. Sämtliche Aufwendungen im Zusammenhang mit der periodischen Kontrolle der Zähler gehen ebenfalls zu Lasten der IWB.
 2
-Die Kosten für die Instandstellung beschädigter Messeinrichtungen
-gehen unter Vorbehalt von § 29 Abs. 2 des IWB-Gesetzes zu Lasten des
-Grund- bzw. Hauseigentümers.
 3
+
 Die Kosten für Messeinrichtungen temporärer und provisorischer
 Anlagen hat der Benützer zu bezahlen.
 6. Private Messeinrichtungen
+
 § 43. Messeinrichtungen für die Weiterverrechnung des Gases an
 Dritte oder für eigene Bedürfnisse müssen vom Grund- bzw. Hauseigentümer auf eigene Kosten angeschafft und unterhalten werden.
 Ebenfalls gehen zu seinen Lasten die durch die Einhaltung der öffentlich-rechtlichen technischen Vorschriften, insbesondere durch die amtliche Eichung, entstehenden Kosten.
 2
-Die privaten Messeinrichtungen fallen nicht ins Eigentum des Kantons im Sinne von § 14 Abs. 2 des IWB-Gesetzes.
+Die privaten Messeinrichtungen fallen nicht ins Eigentum der IWB
+im Sinne von § 18 Abs. 3 IWB-Gesetz.12)
+
+11)
+
+12)
+
+§ 42 Abs. 2 aufgehoben durch Abschn. I Ziff. 3 der V zur Einführung des neuen
+IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG 772.301).
+§§ 43 Abs. 2 und 49 in der Fassung von Abschn. I Ziff. 3 der V zur Einführung
+des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG
+772.301).
+
+11
+1. 1. 2010
+
+83
+
+772.500
+
+Energie- und Wasserversorgung
+
 7. Unterhalt
 § 44. Der Unterhalt der Messeinrichtungen, mit Ausnahme der privaten, erfolgt ausschliesslich durch die IWB oder deren Beauftragte zu
 Lasten der IWB-Rechnung.
@@ -613,16 +657,6 @@ Die Messeinrichtungen, mit Ausnahme der privaten, werden durch
 die IWB oder deren Beauftragte nach den eidgenössischen Vorschriften und in den gesetzlich vorgeschriebenen Zeiträumen geprüft, revidiert, geeicht und plombiert.
 8. Zugänglichkeit
 § 45. Der Zugang zu den Messeinrichtungen ist stets freizuhalten.
-
-11
-1. 5. 1998
-
-49
-
-772.500
-
-Energie- und Wasserversorgung
-
 9. Schutz der Messeinrichtungen
 § 46. Der Grund- bzw. Hauseigentümer der mit Gas versorgten Liegenschaft hat dafür zu sorgen, dass die Messeinrichtungen nicht beschädigt werden.
 2
@@ -639,11 +673,21 @@ viii. zähler
 § 48. Die Anzeige der Zähler gilt als richtig, wenn der Messfehler die
 gesetzlichen Toleranzen nicht überschreitet.
 3. Nachprüfung auf Verlangen des Benützers
-§ 49. Wird die Richtigkeit der Anzeige der Zähler durch den Benützer bezweifelt, so kann er jederzeit eine Prüfung der Zähler durch die
+§ 49.13) Wird die Richtigkeit der Anzeige der Zähler durch den Benützer bezweifelt, so kann er jederzeit eine Prüfung der Zähler durch die
 IWB oder ein anderes, amtlich ermächtigtes Prüfamt verlangen. In
-Streitfällen ist der Befund des Eidgenössischen Amtes für Messwesen
-massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der
-Zähler trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wird.
+Streitfällen ist der Befund des Bundesamtes für Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Zähler
+trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wird.
+
+13)
+
+12
+
+§ 49: Siehe Fussnote 12.
+
+Abgabe von Gas: V
+
+772.500
+
 4. Ablesung
 § 50. Die IWB bestimmen wie, durch wen und zu welchem Zeitpunkt
 die Zähler abgelesen werden.
@@ -651,13 +695,6 @@ die Zähler abgelesen werden.
 § 51. Der Benützer hat dem mit der Ablesung betrauten Mitarbeiter
 der IWB während der ordentlichen Arbeitszeit den Zutritt zu den
 Messeinrichtungen zu ermöglichen.
-
-12
-
-Abgabe von Gas: V
-
-772.500
-
 6. Fehlmessungen
 § 52. Bei festgestelltem Stillstand oder bei Fehlanzeige eines Zählers
 über die gesetzlich zulässige Toleranz hinaus wird der Gasbezug soweit
@@ -689,21 +726,22 @@ sowie die Leitsätze des SVGW, einzuhalten.
 2
 Die Kosten für die Arbeiten an den Apparaten gehen zu Lasten des
 jeweiligen Eigentümers.
+
+13
+1. 1. 2010
+
+83
+
+772.500
+
+Energie- und Wasserversorgung
+
 4. Unterhalt
 § 56. Für den Unterhalt der Apparate, die im Privateigentum stehen,
 sind sowohl der Hauseigentümer als auch der Benützer verantwortlich.
 2
 Allfällige selbst festgestellte Mängel hat der Hauseigentümer bzw.
 Benützer zur Vermeidung von Schäden unverzüglich nach den bestehenden Vorschriften auf eigene Kosten beheben zu lassen.
-
-13
-1. 5. 1998
-
-49
-
-772.500
-
-Energie- und Wasserversorgung
 
 x. lieferbedingungen und benützungsverhältnisse
 1. Allgemeines
@@ -742,6 +780,13 @@ Will ein Benützer kein Gas mehr beziehen, so hat er dies mindestens
 § 59. Das bezogene Gas darf nur zu den im Tarif oder im Gasliefervertrag festgelegten Zwecken verwendet werden.
 2
 Jede Weitergabe von Gas an Dritte ist den IWB zu melden.
+
+14
+
+Abgabe von Gas: V
+
+772.500
+
 4. Einschränkung der Gaslieferung
 § 60. Die IWB können die Gaslieferung in folgenden Fällen einschränken oder vorübergehend einstellen:
 a) Ausführung von Unterhalts- und Erweiterungsarbeiten;
@@ -749,12 +794,6 @@ b) Betriebsstörungen;
 c) Mangel an Energie;
 d) höhere Gewalt;
 e) andere aussergewöhnliche Ereignisse.
-14
-
-Abgabe von Gas: V
-
-772.500
-
 5. Verweigerung der Gaslieferung
 § 61. Die IWB können die Lieferung von Gas in folgenden Fällen
 verweigern:
@@ -766,12 +805,13 @@ durch diese Verordnung geregelte Zutritt, insbesondere zu den
 Messeinrichtungen und Hausinstallationen, verweigert oder verunmöglicht wird;
 d) wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte
 Gebühr nicht bezahlt wird, sofern die Einstellung der Lieferung
-für Dritte, die in keinem Benützungsverhältnis zum Kanton stehen, keine unzumutbare Härte bedeutet.
+für Dritte, die in keinem Benützungsverhältnis zu den IWB stehen,
+keine unzumutbare Härte bedeutet.14)
 2
 Die Einstellung der Gaslieferung befreit den Benützer nicht von der
 Erfüllung aller Verbindlichkeiten gegenüber den IWB.
 6. Haftungsausschluss
-§ 62.4) Die Benützer haben unter Vorbehalt abweichender Bestimmungen keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen aus Einschränkung oder Verweigerung
+§ 62.15) Die Benützer haben unter Vorbehalt abweichender Bestimmungen keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen aus Einschränkung oder Verweigerung
 der Gaslieferung erwächst.
 xi. rechnungsstellung
 1. Tarife
@@ -779,10 +819,30 @@ xi. rechnungsstellung
 in der jeweils gültigen Verordnung festgelegten Ansätzen.
 2. Ausstellen der Rechnung
 § 64. Die Rechnungsstellung an die Benützer erfolgt in regelmässigen, von den IWB festzulegenden Zeitabständen. Ablesungen ausserhalb derselben erfolgen in der Regel nur bei Benützerwechsel.
+
+14)
+
+§§ 61 Abs. 1 Bst. d und 66 Abs. 4 in der Fassung von Abschn. I Ziff. 3 der V zur
+Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010,
+SG 772.301).
+15)
+§ 62 in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+
+15
+1. 1. 2010
+
+83
+
+772.500
+
+Energie- und Wasserversorgung
+
 2
+
 Die von privaten Zählern ermittelten Daten werden in keinem Fall
 von den IWB abgelesen und in Rechnung gestellt.
 3. Rechnungsstellung an Dritte
+
 § 65. Benützer, die von den IWB bezogenes Gas an Dritte abgeben,
 dürfen nicht mehr dafür verlangen, als sie selber bezahlen mussten.
 4. Einsprache und Rekurs
@@ -791,29 +851,13 @@ ihrer Eröffnung mit schriftlicher Begründung Einsprache erheben.
 2
 Offenkundig fehlerhafte Rechnungen können formlos beanstandet
 werden. Die Beanstandung hat vor Ablauf der Zahlungsfrist zu erfolgen.
-4)
-
-§ 62 in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-
-15
-1. 5. 1998
-
-49
-
-772.500
-
-Energie- und Wasserversorgung
-
 3
-
 Die IWB entscheiden über Einsprachen und abzuweisende Beanstandungen in Form einer rekursfähigen und mit Rechtsmittelbelehrung versehenen Verfügung.
 4
-Gegen Verfügungen der IWB kann beim zuständigen Departement
-Rekurs erhoben werden.
+Gegen Verfügungen der IWB kann beim Regierungsrat Rekurs erhoben werden.16)
 5. Zahlungsverzug
 § 67. Die IWB sind berechtigt, für Mahnungen und die durch einen
-Zahlungsverzug verursachten Kosten und Umtriebe eine Gebühr zu
-erheben.
+Zahlungsverzug verursachten Kosten und Umtriebe eine Gebühr zu erheben.
 2
 Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von Gas gemäss § 61 lit. d zu enthalten.
 6. Rechnungsstellung für Anschlussgebühren
@@ -826,8 +870,22 @@ xii. installationsbewilligungen
 Unternehmen erteilt, die in der Lage sind, Hausinstallationsarbeiten
 fachgerecht auszuführen. Voraussetzung für die Erteilung der Bewilligung ist, dass der Inhaber der Firma oder deren technischer Leiter über
 die erforderlichen Fachkenntnisse verfügt und den Betrieb persönlich
-leitet.5)
+leitet.17)
+
+16)
+17)
+
+16
+
+§ 66 Abs. 4: Siehe Fussnote 14.
+§ 69 Abs. 1 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+
+Abgabe von Gas: V
+
+772.500
+
 2
+
 Als Ausweis für die entsprechenden Fachkenntnisse gilt das eidgenössische Diplom als
 – Sanitärtechniker,
 – Sanitärinstallateur,
@@ -835,41 +893,43 @@ Als Ausweis für die entsprechenden Fachkenntnisse gilt das eidgenössische Dipl
 oder eine gleichwertige Ausbildung nach den Richtlinien des Bundesamtes für Industrie, Gewerbe und Arbeit (BIGA) und des SVGW.
 2. Erlöschen der Installationsbewilligung
 § 70. Eine Installationsbewilligung wird von den IWB für erloschen
-erklärt:6)
+erklärt:18)
 a) wenn die Firma erlischt;
 b) wenn eine der Voraussetzungen, die für die Erteilung massgebend
 waren, dahingefallen ist, insbesondere wenn die Person, die sich
 über den Besitz der erforderlichen Fachkenntnisse ausgewiesen
 hatte, aus der Firma ausscheidet.
-5)
-6)
-
-§ 69 Abs. 1 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-§ 70, Einleitungssatz, geändert durch RRB vom 18. 10. 1994 (wirksam seit
-27. 10. 1994).
-
-16
-
-Abgabe von Gas: V
-
-772.500
-
 3. Entzug der Installationsbewilligung
 § 71. Der Entzug der Installationsbewilligung kann von den IWB jederzeit aus wichtigen Gründen verfügt werden, insbesondere wenn die
 Firma oder ihr Personal gegen allgemeine Vorschriften oder gegen spezielle Weisungen der IWB handelt; ferner wenn die Firma wiederholt
-und trotz vorangegangener Warnung Arbeiten nichtberechtigten Dritten übergibt oder von unberechtigten Drittpersonen ausgeführte Arbeiten unter ihrem Namen meldet.7)
+und trotz vorangegangener Warnung Arbeiten nichtberechtigten Dritten übergibt oder von unberechtigten Drittpersonen ausgeführte Arbeiten unter ihrem Namen meldet.19)
 4. Spezialbewilligung
 § 72. In bezug auf spezielle Hausinstallationen oder spezielle Gasapparate können die IWB an Unternehmen innerhalb und ausserhalb
 ihres Gasversorgungsgebietes auf bestimmte oder unbestimmte Zeit
 Spezialbewilligungen erteilen, die nur zur Ausführung der darin bezeichneten Arbeiten berechtigen.
 2
-Die für Installationsbewilligungen geltenden Vorschriften sind sinngemäss anzuwenden. Die IWB bestimmen nach ihrem Ermessen die
-erforderlichen Fachkenntnisse und deren Nachweis. Sie können auch
+Die für Installationsbewilligungen geltenden Vorschriften sind sinngemäss anzuwenden. Die IWB bestimmen nach ihrem Ermessen die erforderlichen Fachkenntnisse und deren Nachweis. Sie können auch
 eine Prüfung anordnen.
 
 xiii. besondere vereinbarungen und ergänzende vorschriften
 1. Besondere Bedingungen und Vereinbarungen
 § 73. In Ausnahmefällen, z. B. für Benützer mit speziellen Bezugsbedürfnissen, können die IWB besondere Anschluss- und Gaslieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
+18)
+
+§ 70, Einleitungssatz, geändert durch RRB vom 18. 10. 1994 (wirksam seit
+27. 10. 1994).
+19)
+§ 71 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+
+17
+1. 1. 2010
+
+83
+
+772.500
+
+Energie- und Wasserversorgung
+
 2. Ergänzende Vorschriften
 § 74. Die IWB können für bestimmte Gasanwendungen zusätzliche
 Vorschriften erlassen.
@@ -883,20 +943,13 @@ Aufstellung von Gasverbrauchsapparaten im Innern von Liegenschaften vom 27. Sept
 Diese Verordnung ist zu publizieren; sie wird am 1. Oktober 1989
 wirksam.
 
-7)
-
-§ 71 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-
-17
-1. 5. 1998
-
-49
+18
 
 772.500
 
-Energie- und Wasserversorgung
+Abgabe von Gas: V
 
-Anhang (§§ 27ff. und § 35)8)
+Anhang (§§ 27ff. und § 35)20)
 1. Anschlussgebühren (§§ 27ff.)
 (pauschale Kostenanteile für Anschlussleitungen)
 1.1. Fälle ohne Bauarbeiten
@@ -966,15 +1019,18 @@ Fr.
 Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
 Für grössere Rohrdurchmesser als DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der verbindlichen Projektunterlagen kalkuliert.
 
-8)
+20)
 
 Anhang in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 
-18
+19
+1. 1. 2010
+
+83
 
 772.500
 
-Abgabe von Gas: V
+Energie- und Wasserversorgung
 
 1.2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder
 Asphaltoberfläche
@@ -1047,13 +1103,10 @@ Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt 
 2. Kosten für neue Hausinstallationen vor dem Zähler (§ 35)
 Für Hausinstallationen bis zu einem Rohrdurchmesser von DN 50 (2″)
 werden inklusive einfacher Mauerdurchbrüche berechnet:
-Für den ersten Meter Leitungslänge . . . . . . . . . . . . . . . . . . . . . . . Fr. 200.–
-Für jeden weiteren Meter Leitungslänge . . . . . . . . . . . . . . . . . . . Fr. 100.–
+Für den ersten Meter Leitungslänge . . . . . . . . . . . . . . . . . . . . Fr. 200.–
+Für jeden weiteren Meter Leitungslänge . . . . . . . . . . . . . . . . Fr. 100.–
 Die Leitungslängen werden jeweils auf einen Meter aufgerundet.
 Hausinstallationen mit grösseren Rohrdurchmessern als DN 50 (2″)
 werden als Kostenpauschale aufgrund der verbindlichen Projektunterlagen berechnet.
 
-19
-1. 5. 1998
-
-49
+20
