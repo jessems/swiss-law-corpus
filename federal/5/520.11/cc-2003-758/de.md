@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 1. Juli 2008)
+vom 5. Dezember 2003 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -740,8 +740,7 @@ Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
 
 6
 
-Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4705).
 
 11
@@ -761,7 +760,63 @@ Kostenverteilung
 Absatz 2 des Gesetzes.
 2 Die Kantone regeln die Kostenverteilung zwischen ihnen und den Gemeinden.
 
-6. Kapitel: Schlussbestimmungen
+6. Kapitel:7 Datenschutz
+1. Abschnitt: Zentrales Zivilschutz-Informationssystem
+Art. 40a
+
+Verantwortliches Organ
+
+Das Bundesamt betreibt das zentrale Zivilschutz-Informationssystem (ZEZIS).
+Art. 40b
+
+Daten
+
+Die im ZEZIS enthaltenen Daten sind im Anhang aufgeführt.
+Art. 40c
+
+Datenbeschaffung
+
+Das Bundesamt beschafft die Daten für das ZEZIS beim Kommando Rekrutierung
+sowie bei den Schutzdienstpflichtigen.
+Art. 40d
+
+Datenbekanntgabe
+
+Das Bundesamt übermittelt die Daten des ZEZIS den für den Zivilschutz zuständigen Stellen der Kantone. Die Daten können auch durch Abrufverfahren zugänglich
+gemacht werden.
+Art. 40e
+
+Datenaufbewahrung
+
+Die Personendaten des ZEZIS werden nach der Entlassung aus der Schutzdienstpflicht während zehn Jahren aufbewahrt.
+
+2. Abschnitt: Ausbildungen des Bundes
+Art. 40f
+
+Beurteilung
+
+Die an Ausbildungen des Bundes teilnehmenden Personen können am Ende der
+Ausbildung mittels eines Formulars auf ihre Eignung als Kader oder Spezialisten
+beurteilt werden.
+7
+
+12
+
+Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.911).
+
+Zivilschutzverordnung
+
+Art. 40g
+
+520.11
+
+Datenbekanntgabe
+
+Das Bundesamt kann den für die Ausbildung zuständigen Stellen der Kantone die
+Beurteilungen nach Artikel 40f zur Verfügung stellen.
+
+7. Kapitel:8 Schlussbestimmungen
 Art. 41
 
 Vollzug, Erlass von Vorschriften, Kontrollen
@@ -783,40 +838,49 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-7
 8
 9
 10
 11
 12
-
-12
+13
+14
+15
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 19947;
+die Zivilschutzverordnung vom 19. Oktober 19949;
 
 b.
 
-die Verordnung vom 29. November 19968 über die Personalreserve im
+die Verordnung vom 29. November 199610 über die Personalreserve im
 Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 19949 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 199411 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 197810;
+die Schutzbautenverordnung vom 27. November 197812;
 
 e.
 
-die Verordnung vom 19. Oktober 199411 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
+die Verordnung vom 19. Oktober 199413 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
 
 f.
 
-die Verordnung vom 19. Oktober 199412 über die Funktionsstufen und Soldansätze im Zivilschutz;
+die Verordnung vom 19. Oktober 199414 über die Funktionsstufen und Soldansätze im Zivilschutz;
 
+g.
+
+die Verordnung vom 19. Oktober 199415 über das Kontrollwesen im Zivilschutz;
+
+h.
+
+die Verordnung vom 19. Oktober 199416 über die Befreiung von der Schutzdienstleistung;
+
+Ursprünglich Kap. 6.
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1,
 2002 723 Anhang 2 Ziff. 6]
 [AS 1997 199, 1999 1380]
@@ -824,22 +888,17 @@ die Verordnung vom 19. Oktober 199412 über die Funktionsstufen und Soldansätze
 [AS 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [AS 1994 2676]
 [AS 1994 2683, 1998 2624, 1999 1235]
+[AS 1994 2688, 1998 2678]
 
-Zivilschutzverordnung
+13
 
 520.11
 
-g.
+Bevölkerungs- und Zivilschutz
 
-die Verordnung vom 19. Oktober 199413 über das Kontrollwesen im Zivilschutz;
-
-h.
-
-die Verordnung vom 19. Oktober 199414 über die Befreiung von der Schutzdienstleistung;
+die Verordnung vom 19. Oktober 199417 über die Materialliste des Zivilschutzes.
 
 i.
-
-die Verordnung vom 19. Oktober 199415 über die Materialliste des Zivilschutzes.
 
 Art. 43
 
@@ -847,18 +906,93 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-13
-14
-15
+16
+17
 
-[AS 1994 2688, 1998 2678]
+14
+
 [AS 1994 2741, 1995 787, 1998 220]
 [AS 1994 2763, 1998 2832, 2001 1899]
 
-13
+Zivilschutzverordnung
 
 520.11
+Anhang18
+(Art. 40b)
 
-14
+Das ZEZIS enthält folgende Daten
+Personalien
+1.
+
+AHV-Versichertennummer
+
+2.
+
+Sozialversicherungsnummer
+
+3.
+
+Geburtsdatum
+
+4.
+
+Name
+
+5.
+
+Vorname
+
+6.
+
+Geschlecht
+
+7.
+
+Beruf
+
+8.
+
+Wohnadresse
+
+9.
+
+Wohnort
+
+10. Heimatort
+11. Kanton
+12. Muttersprache
+13. Linkshänder/in
+Rekrutierungsdaten
+14. Rekrutierungsdatum
+15. Tauglichkeit
+Einteilung, Grad, Funktion, Ausbildung und Dienstleistungen
+16. Zivilschutzorganisation / Kanton
+17. Truppengattung
+18. Funktion
+19. Kaderempfehlung
+20. Schule
+21. Einrückungsdatum Kurs
+22. Entlassungsdatum Kurs
+23. Einrückungsort
+24. Punktzahl Sport
+25. Sportauszeichnung
+18
+
+Eingefügt durch Anhang 36 7 der V vom 16. Dez. 2009 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (RS 510.911).
+
+15
+
+520.11
+Medizinische Daten
+26. Hebereduktion
+27. Marschreduktion
+28. Tragereduktion
+29. Brillenträger
+30. Kontaktlinsenträger
+31. Farbsehen
+32. Nachtsehen
+33. Stereosehen
+
+16
 
 Bevölkerungs- und Zivilschutz
