@@ -3,447 +3,211 @@ jurisdiction: "GR"
 number: "370.120"
 title: "Verordnung über die Kosten in Verwaltungsverfahren"
 lang: "rm"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/51102/rm"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/263090/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9676"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-370.120 Ordinaziun davart ils custs en proceduras administrativas (OCPRA)
-sa basond sin l'art. 45 da la constituziun chantunala 1 e sin l'art. 75 al. 3 da la lescha davart la giurisdicziun
-administrativa 2
-relaschada da la regenza ils 12 da schaner 2006
-I.
-Art.
+Ordinaziun davart ils custs en proceduras administrativas (OCPRA)
 
-Champ d'applicaziun
-1
+dals 12-12-2006 (versiun dals 01-01-2010)
 
-Object
+sa basond sin l'art. 45 da la constituziun chantunala[^1] e sin l'art. 75 al. 3 da la lescha davart la giurisdicziun administrativa[^2]
 
-Questa ordinaziun regla ils custs, la giurisdicziun gratuita e l'indemnisaziun da partida en proceduras davant autoritads
-administrativas chantunalas sco er davant autoritads chantunalas e davant organs chantunals, sche la lescha davart la
-giurisdicziun administrativa vegn applitgada per lur proceduras.
-Art.
+relaschada da la regenza ils 12 da december 2006
 
-2
+# 1. Champ d'applicaziun
 
-Applicaziun subsidiara
+###### Art. 1 Object
 
-1 Las prescripziuns da questa ordinaziun davart ils custs da procedura vegnan applitgadas mo, sche leschas spezialas
+<sup>1</sup> Questa ordinaziun regla ils custs, la giurisdicziun gratuita e l'indemnisaziun da partida en proceduras davant autoritads administrativas chantunalas sco er davant autoritads chantunalas e davant organs chantunals, sche la lescha davart la giurisdicziun administrativa[^3] vegn applitgada per lur proceduras.
 
-na prevesan betg regulaziuns divergentas areguard ils custs.
-2 L'indemnisaziun per acts uffizials e per prestaziuns da servetsch ordaifer ina procedura administrativa sa drizza tenor
+###### Art. 2 Applicaziun subsidiara
 
-las regulaziuns da las leschas spezialas e tenor il dretg da finanzas.
-II.
-Art.
+<sup>1</sup> Las prescripziuns da questa ordinaziun davart ils custs da procedura vegnan applitgadas mo, sche leschas spezialas na prevesan betg regulaziuns divergentas areguard ils custs.
 
-Custs da procedura
-3
+<sup>2</sup> L'indemnisaziun per acts uffizials e per prestaziuns da servetsch ordaifer ina procedura administrativa sa drizza tenor las regulaziuns da las leschas spezialas e tenor il dretg da finanzas.
 
-Taxa dal stadi
-1. dimensiun
+# 2. Custs da procedura
 
-La taxa dal stadi vegn per regla incassada en moda pauschala per ils custs da procedura inclusiv l'instrucziun, la
-procedura da cumprova e la redacziun da la decisiun.
-Art.
+###### Art. 3 Taxa dal stadi 1. dimensiun
 
-4
+<sup>1</sup> La taxa dal stadi vegn per regla incassada en moda pauschala per ils custs da procedura inclusiv l'instrucziun, la procedura da cumprova e la redacziun da la decisiun.
 
-2. calculaziun
+###### Art. 4 2. calculaziun
 
-1 La calculaziun da la taxa dal stadi sa drizza tenor ils criteris da la lescha davart la giurisdicziun administrativa 3 e tenor
+<sup>1</sup> La calculaziun da la taxa dal stadi sa drizza tenor ils criteris da la lescha davart la giurisdicziun administrativa[^4] e tenor ils princips da las taxas.
 
-ils princips da las taxas.
-2 En proceduras d'emprima instanza importa la taxa dal stadi:
+<sup>2</sup> En proceduras d'emprima instanza importa la taxa dal stadi:
 
-a)
-b)
-c)
+- a) per proceduras davant uffizis e davant unitads d'organisaziun che han la medema posiziun: fr. 50.– fin 2500.–
+- b) per proceduras davant departaments e davant unitads d'organisaziun che han la medema posiziun: fr. 100.– fin 5000.–
+- c) per proceduras davant la regenza e davant autoritads che vegnan survegliadas dal cussegl grond: fr. 100.– fin 7500.–
 
-per proceduras davant uffizis e davant unitads
-d'organisaziun che han la medema posiziun
+<sup>3</sup> Tar recurs administrativs e tar recurs da surveglianza importa la taxa dal stadi:
 
-fr. 50.– fin 2 500.–
+- a) per proceduras davant departaments: fr. 200.– fin 7500.–
+- b) per proceduras davant la regenza: fr. 300.– fin 10 000.–
 
-per proceduras davant departaments e davant unitads
-d'organisaziun che han la medema posiziun
+<sup>4</sup> Tar recurs da planisaziun tenor la lescha davart la planisaziun dal territori per il chantun Grischun[^5] importa la taxa dal stadi 300 fin 10 000 francs.
 
-fr. 100.– fin 5 000.–
+###### Art. 5 3. cas spezials
 
-per proceduras davant la regenza e davant autoritads
-che vegnan survegliadas dal cussegl grond
+<sup>1</sup> Sch'ina procedura na vegn betg liquidada tras ina decisiun en chaussa, mabain tras ina disposiziun da stritgada u tras ina decisiun da betg entrar en chaussa, po la taxa dal stadi vegnir fixada sut l'import minimal u vegnir relaschada dal tuttafatg.
 
-fr. 100.– fin 7 500.–
+<sup>2</sup> Tar proceduras che chaschunan custs spezialmain gronds u ch'èn spezialmain difficultusas po il rom da las taxas vegnir extendì maximalmain al dubel.
 
-3 Tar recurs administrativs e tar recurs da surveglianza importa la taxa dal stadi:
+###### Art. 6 Taxas per emissiuns e per communicaziuns
 
-a)
+<sup>1</sup> Las taxas per emissiuns e per communicaziuns vegnan incassadas per citaziuns sco er per decisiuns intermediaras e finalas. Ellas includan spezialmain ils custs per il material da chanzlia, per il porto, per la telecommunicaziun e per publicaziuns uffizialas.
 
-per proceduras davant departaments
+<sup>2</sup> Las taxas per emissiuns importan:
 
-fr. 200.– fin 7 500.–
+- a) 16 francs per mintga pagina originala cumenzada tar decisiuns intermediaras e finalas;
+- b) 1 franc per mintga pagina copiada, sch'i vegnan consegnads ulteriurs exemplars necessaris; per mintga retschavidra u per mintga retschavider vegn dentant quintà mo in exemplar.
 
-b)
+<sup>3</sup> Las taxas per communitgar citaziuns sco er decisiuns intermediaras e finalas importan 10 francs.
 
-per proceduras davant la regenza
+<sup>4</sup> Sch'igl èn avant maun circumstanzas spezialas, pon las taxas vegnir reducidas adequatamain.
 
-fr. 300.– fin 10 000.–
+###### Art. 7 Expensas en daner blut 1. dimensiun
 
-4 Tar recurs da planisaziun tenor la lescha davart la planisaziun dal territori per il chantun Grischun importa la taxa dal
+<sup>1</sup> Las expensas en daner blut cumpiglian ils custs da terzas persunas ch'èn resultads tras la procedura, cunzunt las indemnisaziuns ad auters uffizis, a perditgas, a translaturas ed a translaturs sco er ad expertas ed ad experts.
 
-stadi 300 fin 10 000 francs.
-Art.
+<sup>2</sup> Indemnisaziuns da spesas a commembras ed a commembers d'autoritads sco er a collavuraturas ed a collavuraturs n'èn betg expensas en daner blut.
 
-5
+###### Art. 8 2. calculaziun
 
-3. cas spezials
+<sup>1</sup> Expensas en daner blut vegnan messas a quint tenor ils custs effectivs.
 
-1 Sch'ina procedura na vegn betg liquidada tras ina decisiun en chaussa, mabain tras ina disposiziun da stritgada u tras
+<sup>2</sup> Ina indemnisaziun da perditgas vegn pajada mo sin dumonda. La calculaziun sa drizza tenor las tariffas che valan per la procedura civila. Collavuraturas e collavuraturs d'autoritads administrativas na survegnan naginas indemnisaziuns da perditgas.
 
-ina decisiun da betg entrar en chaussa, po la taxa dal stadi vegnir fixada sut l'import minimal u vegnir relaschada dal
-tuttafatg.
-2 Tar proceduras che chaschunan custs spezialmain gronds u ch'èn spezialmain difficultusas po il rom da las taxas
+<sup>3</sup> Sche las expensas en daner blut èn extraordinariamain grondas u sch'igl èn avant maun autras circumstanzas spezialas, pon ils custs vegnir reducids adequatamain.
 
-vegnir extendì maximalmain al dubel.
-Art.
+###### Art. 9 Excepziuns da l'obligaziun da surpigliar ils custs
 
-6
+<sup>1</sup> Proceduras d'emprima instanza èn gratuitas areguard:
 
-Taxas per emissiuns e per communicaziuns
+- a) la concessiun u la refusa da prestaziuns da contribuziuns finanzialas u da renunzias ad entradas;
+- b) la fixaziun da taglias e da taxas da cumpensaziun;
+- c) l'approvaziun da relaschs;
+- d) l'approvaziun da plans directivs regiunals, da l'urden fundamental communal sco er da la prolungaziun da zonas da planisaziun;
+- e) chaussas che concernan il dretg da persunal;
+- f) l'interpretaziun e la rectificaziun;
+- g) \* controllas en l'execuziun da chastis e da mesiras che ston vegnir fatgas d'uffizi.
 
-1 Las taxas per emissiuns e per communicaziuns vegnan incassadas per citaziuns sco er per decisiuns intermediaras e
+<sup>2</sup> Sch'ina procedura vegn introducida aposta u en moda targlinanta, pon vegnir incassads custs da procedura.
 
-finalas. Ellas includan spezialmain ils custs per il material da chanzlia, per il porto, per la telecommunicaziun e per
-publicaziuns uffizialas.
+<sup>3</sup> Ad autoritads chantunalas na vegnan adossads nagins custs da procedura.
 
-2 Las taxas per emissiuns importan:
+<sup>4</sup> Sch'igl èn avant maun circumstanzas spezialas, po vegnir desistì dal tuttafatg u per part d'incassar custs da procedura.
 
-a)
+###### Art. 10 Obligaziun reducida da surpigliar ils custs
 
-16 francs per mintga pagina originala cumenzada tar decisiuns intermediaras e finalas;
+<sup>1</sup> Sch'ina partida perda mo per part, vegnan ils custs da procedura reducids adequatamain u relaschads dal tuttafatg.
 
-b)
+###### Art. 11 Cumpetenzas e proceduras
 
-1 franc per mintga pagina copiada, sch'i vegnan consegnads ulteriurs exemplars necessaris; per mintga
-retschavidra u per mintga retschavider vegn dentant quintà mo in exemplar.
+<sup>1</sup> Per mintga procedura sto vegnir manà in quint, en il qual ston vegnir inscrittas tut las spesas e tut las expensas ch'èn decisivas per calcular las taxas per emissiuns e per communicaziuns sco er per calcular las expensas en daner blut.
 
-3 Las taxas per communitgar citaziuns sco er decisiuns intermediaras e finalas importan 10 francs.
-4 Sch'igl èn avant maun circumstanzas spezialas, pon las taxas vegnir reducidas adequatamain.
+<sup>2</sup> Ils custs da procedura vegnan per regla fixads en la decisiun tar la chaussa principala.
 
-Art.
+<sup>3</sup> Las cumpetenzas e las proceduras per l'incasso sa drizzan tenor il dretg da finanzas.
 
-7
+# 3. Taxas da chanzlia
 
-Expensas en daner blut
-1. dimensiun
+###### Art. 12 Calculaziun
 
-1 Las expensas en daner blut cumpiglian ils custs da terzas persunas ch'èn resultads tras la procedura, cunzunt las
+<sup>1</sup> Per acts uffizials e per activitads da l'administraziun che na pretendan betg examinaziuns u controllas spezialas po vegnir incassada ina taxa da chanzlia da maximalmain 150 francs.
 
-indemnisaziuns ad auters uffizis, a perditgas, a translaturas ed a translaturs sco er ad expertas ed ad experts.
-2 Indemnisaziuns da spesas a commembras ed a commembers d'autoritads sco er a collavuraturas ed a collavuraturs
+<sup>2</sup> Prender invista da las actas tar l'autoritad è per regla gratuit en ina procedura pendenta.
 
-n'èn betg expensas en daner blut.
-Art.
+<sup>3</sup> Per far fotocopias vegn mess a quint 1 franc per mintga copia. Sche las actas da procedura existan mo en furma electronica, na custi nagut da laschar stampar ils documents.
 
-8
+<sup>4</sup> Sch'igl èn avant maun circumstanzas spezialas, pon las taxas da chanzlia vegnir reducidas u pon vegnir relaschadas dal tuttafatg.
 
-2. calculaziun
+# 4. Giurisdicziun gratuita
 
-1 Expensas en daner blut vegnan messas a quint tenor ils custs effectivs.
-2 Ina indemnisaziun da perditgas vegn pajada mo sin dumonda. La calculaziun sa drizza tenor las tariffas che valan per
+###### Art. 13 Calculaziun
 
-la procedura civila. Collavuraturas e collavuraturs d'autoritads administrativas na survegnan naginas indemnisaziuns da
-perditgas.
-3 Sche las expensas en daner blut èn extraordinariamain grondas u sch'igl èn avant maun autras circumstanzas
+<sup>1</sup> L'indemnisaziun per la represchentanza legala vegn fixada da l'autoritad ch'è cumpetenta en la chaussa principala, e quai suenter che la procedura è terminada.
 
-spezialas, pon ils custs vegnir reducids adequatamain.
-Art.
+<sup>2</sup> L'indemnisaziun vegn calculada tenor il temp ch'è necessari per tractar il recurs en moda adequata. Il gener da las stentas sco er la difficultad dal cas en reguard effectiv e giuridic ston vegnir resguardads adequatamain. Supplements na vegnan betg concedids.
 
-9
+<sup>3</sup> Las expensas en daner blut ston vegnir indemnisadas cumplainamain. Per custs nunnecessaris n'exista nagin dretg d'indemnisaziun.
 
-Excepziuns da l'obligaziun da surpigliar ils custs
+<sup>4</sup> Sch'i na vegn betg inoltrà in quint d'onurari che permetta da controllar las expensas en moda cumplessiva, vegn l'indemnisaziun fixada tenor appreziar. Per regla importa l'indemnisaziun maximalmain:
 
-1 Proceduras d'emprima instanza èn gratuitas areguard:
+- a) per proceduras simplas: fr. 2000.–
+- b) per proceduras d'ina difficultad mesauna: fr. 4000.–
+- c) per proceduras pli cumplexas: fr. 6000.–
 
-a)
+###### Art. 14 Restituziun
 
-la concessiun u la refusa da prestaziuns da contribuziuns finanzialas u da renunzias ad entradas;
+<sup>1</sup> La cumpetenza per l'obligaziun da restituziun tenor l'artitgel 77 da la lescha davart la giurisdicziun administrativa[^6] sa drizza tenor la legislaziun davart l'organisaziun da la regenza e da l'administraziun.
 
-b)
+# 5. Indemnisaziun da partida
 
-la fixaziun da taglias e da taxas da cumpensaziun;
+###### Art. 15 Dimensiun
 
-c)
+<sup>1</sup> En proceduras d'emprima instanza na vegnan per regla concedidas naginas indemnisaziuns da partida.
 
-l'approvaziun da relaschs;
+<sup>2</sup> Sch'ina partida gudogna mo per part, vegn reducida adequatamain l'indemnisaziun da partida.
 
-d)
+<sup>3</sup> I na vegn betg concedida ina indemnisaziun da partida u i vegn concedida ina indemnisaziun da partida ch'è reducida adequatamain, sche:
 
-l'approvaziun da plans directivs regiunals, da l'urden fundamental communal sco er da la prolungaziun da zonas da
-planisaziun;
+- a) la partida è conresponsabla per l'incorrectezza da la disposiziun contestada, perquai ch'ella ha violà sias obligaziuns legalas da cooperar; u
+- b) i n'è betg stà giustifitgà objectivamain da consultar ina represchentanza professiunala.
 
-e)
+###### Art. 16 Calculaziun
 
-chaussas che concernan il dretg da persunal;
+<sup>1</sup> L'indemnisaziun da partida vegn fixada en moda globala da l'autoritad ch'è cumpetenta en la chaussa principala. Ella cumpiglia las expensas necessarias da la partida autorisada, las qualas èn vegnidas chaschunadas tras la procedura, sco er ils custs da la partida autorisada per la represchentanza professiunala.
 
-f)
+<sup>2</sup> L'indemnisaziun per la represchentanza professiunala sa drizza tenor la legislaziun davart las advocatas e davart ils advocats. \*
 
-l'interpretaziun e la rectificaziun.
+<sup>3</sup> Sch'i na vegn betg inoltrà in quint d'onurari che permetta da controllar las expensas en moda cumplessiva, vegn l'indemnisaziun fixada tenor appreziar.
 
-2 Sch'ina procedura vegn introducida aposta u en moda targlinanta, pon vegnir incassads custs da procedura.
-3 Ad autoritads chantunalas na vegnan adossads nagins custs da procedura.
-4 Sch'igl èn avant maun circumstanzas spezialas, po vegnir desistì dal tuttafatg u per part d'incassar custs da procedura.
+# 6. Disposiziuns finalas
 
-Art.
+###### Art. 17 Aboliziun da relaschs
 
-10
+<sup>1</sup> Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
 
-Obligaziun reducida da surpigliar ils custs
+- a) ordinaziun davart las taxas per la dretgira administrativa dals 25 d'avust 1980[^7];
+- b) ordinaziun davart ils custs da la procedura en fatgs administrativs e constituziunals dals 18 d'october 1982[^8].
 
-Sch'ina partida perda mo per part, vegnan ils custs da procedura reducids adequatamain u relaschads dal tuttafatg.
-Art.
+<sup>2</sup> Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa ordinaziun, vegnan applitgadas las disposiziuns correspundentas da questa ordinaziun.
 
-11
+###### Art. 18 Midada dal dretg vertent[^9]
 
-Cumpetenzas e proceduras
+###### Art. 19 Entrada en vigur
 
-1 Per mintga procedura sto vegnir manà in quint, en il qual ston vegnir inscrittas tut las spesas e tut las expensas ch'èn
+<sup>1</sup> Questa ordinaziun entra en vigur ensemen cun la lescha davart la giurisdicziun administrativa dals 31 d'avust 2006[^10].
 
-decisivas per calcular las taxas per emissiuns e per communicaziuns sco er per calcular las expensas en daner blut.
-2 Ils custs da procedura vegnan per regla fixads en la decisiun tar la chaussa principala.
-3 Las cumpetenzas e las proceduras per l'incasso sa drizzan tenor il dretg da finanzas.
+Tabella da las modificaziuns - tenor conclus
 
-III.
-Art.
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 12-12-2006 | 01-01-2007 | relasch | emprima versiun | - |
+| 17-03-2009 | 01-04-2009 | Art. 16 al. 2 | midada | - |
+| 22-12-2009 | 01-01-2010 | Art. 9 al. 1, g) | integraziun | - |
 
-Taxas da chanzlia
-12
+Tabella da las modificaziuns - tenor element
 
-Calculaziun
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 12-12-2006 | 01-01-2007 | emprima versiun | - |
+| Art. 9 al. 1, g) | 22-12-2009 | 01-01-2010 | integraziun | - |
+| Art. 16 al. 2 | 17-03-2009 | 01-04-2009 | midada | - |
 
-1 Per acts uffizials e per activitads da l'administraziun che na pretendan betg examinaziuns u controllas spezialas po
-
-vegnir incassada ina taxa da chanzlia da maximalmain 150 francs.
-2 Prender invista da las actas tar l'autoritad è per regla gratuit en ina procedura pendenta.
-3 Per far fotocopias vegn mess a quint 1 franc per mintga copia. Sche las actas da procedura existan mo en furma
-
-electronica, na custi nagut da laschar stampar ils documents.
-4 Sch'igl èn avant maun circumstanzas spezialas, pon las taxas da chanzlia vegnir reducidas u pon vegnir relaschadas
-
-dal tuttafatg.
-IV.
-Art.
-
-Giurisdicziun gratuita
-13
-
-Calculaziun
-
-1 L'indemnisaziun per la represchentanza legala vegn fixada da l'autoritad ch'è cumpetenta en la chaussa principala, e
-
-quai suenter che la procedura è terminada.
-2 L'indemnisaziun vegn calculada tenor il temp ch'è necessari per tractar il recurs en moda adequata. Il gener da las
-
-stentas sco er la difficultad dal cas en reguard effectiv e giuridic ston vegnir resguardads adequatamain. Supplements na
-vegnan betg concedids.
-3 Las expensas en daner blut ston vegnir indemnisadas cumplainamain. Per custs nunnecessaris n'exista nagin dretg
-
-d'indemnisaziun.
-4 Sch'i na vegn betg inoltrà in quint d'onurari che permetta da controllar las expensas en moda cumplessiva, vegn
-
-l'indemnisaziun fixada tenor appreziar. Per regla importa l'indemnisaziun maximalmain:
-a)
-
-per proceduras simplas
-
-fr. 2 000.–
-
-b)
-
-per proceduras d'ina difficultad mesauna
-
-fr. 4 000.–
-
-c)
-
-per proceduras pli cumplexas
-
-fr. 6 000.–
-
-Art.
-
-14
-
-Restituziun
-
-La cumpetenza per l'obligaziun da restituziun tenor l'artitgel 77 da la lescha davart la giurisdicziun administrativa 4 sa
-drizza tenor la legislaziun davart l'organisaziun da la regenza e da l'administraziun.
-V.
-Art.
-
-Indemnisaziun da partida
-15
-
-Dimensiun
-
-1 En proceduras d'emprima instanza na vegnan per regla concedidas naginas indemnisaziuns da partida.
-2 Sch'ina partida gudogna mo per part, vegn reducida adequatamain l'indemnisaziun da partida.
-3 I na vegn betg concedida ina indemnisaziun da partida u i vegn concedida ina indemnisaziun da partida ch'è reducida
-
-adequatamain, sche:
-a)
-
-la partida è conresponsabla per l'incorrectezza da la disposiziun contestada, perquai ch'ella ha violà sias
-obligaziuns legalas da cooperar; u
-
-b)
-
-i n'è betg stà giustifitgà objectivamain da consultar ina represchentanza professiunala.
-
-Art.
-
-16
-
-Calculaziun
-
-1 L'indemnisaziun da partida vegn fixada en moda globala da l'autoritad ch'è cumpetenta en la chaussa principala. Ella
-
-cumpiglia las expensas necessarias da la partida autorisada, las qualas èn vegnidas chaschunadas tras la procedura,
-sco er ils custs da la partida autorisada per la represchentanza professiunala.
-2
-
-5 L'indemnisaziun per la represchentanza professiunala sa drizza tenor la legislaziun davart las advocatas e davart ils
-
-advocats.
-3 Sch'i na vegn betg inoltrà in quint d'onurari che permetta da controllar las expensas en moda cumplessiva, vegn
-
-l'indemnisaziun fixada tenor appreziar.
-VI.
-Art.
-
-Disposiziuns finalas
-17
-
-Aboliziun da relaschs
-
-1 Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
-
-a)
-
-ordinaziun davart las taxas per la dretgira administrativa dals 25 d'avust 1980 6 ;
-
-b)
-
-ordinaziun davart ils custs da la procedura en fatgs administrativs e constituziunals dals 18 d'october 1982 7 .
-
-2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa ordinaziun, vegnan applitgadas las
-
-disposiziuns correspundentas da questa ordinaziun.
-Art.
-
-18
-
-Midada dal dretg vertent
-
-Ils relaschs qua sutvart vegnan midads sco suonda:
-1.
-
-Ordinaziun davart il notariat dals 26 d'avrigl 2005 (DG 210.350)
-
-Art. 21a
-
-Taxas per acts uffizials e per disposiziuns
-
-1 Sche questa ordinaziun na cuntegna naginas regulaziuns da taxas, sa drizzan ils custs da procedura per acts uffizials e
-
-per disposiziuns da la cumissiun da notariat tenor las disposiziuns generalas che valan per las autoritads administrativas
-chantunalas.
-2 L'import maximal da las taxas sa drizza tenor la lescha davart il notariat.
-
-2.
-
-Ordinaziun davart las advocatas ed ils advocats dals 20 da zercladur 2006 (DG 310.200)
-
-Art. 9 al. 3
-3 Per auters acts uffizials e per autras disposiziuns da la cumissiun da surveglianza sa drizzan ils custs da procedura
-
-tenor las disposiziuns generalas che valan per las autoritads administrativas chantunalas. L'import maximal da las taxas
-sa drizza tenor la lescha davart las advocatas ed ils advocats.
-3.
-
-Tariffa da custs en la procedura civila dals 9 da december 1985 (DG 320.075)
-
-Art. 8 al. 1
-1 Las taxas per scrittiras importan per mintga pagina cumenzada:
-
-a)
-
-b)
-
-4.
-
-per l'exemplar original da decisiuns, per il protocol da
-las tractativas, per disposiziuns sco er per la
-correspundenza processuala e per citaziuns
-
-fr. 16.–
-
-per mintga fotocopia che vegn fatga en il rom da la
-procedura
-
-fr. 1.–
-
-Ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 (DG 500.100)
-
-Art. 17 al. 1
-1 Per las permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 12, per disposiziuns, per controllas sco
-
-er per autras lavurs, sco retratgas da la permissiun ed admoniziuns, sa drizzan ils custs da procedura tenor la legislaziun
-davart la giurisdicziun administrativa.
-5.
-
-Ordinaziun tar la lescha davart las finanzas dals 14 da december 2004 (DG 710.110)
-
-Art. 39
-Per incumbensas che dovran pauca lavur na vegnan incassadas naginas taxas.
-Art.
-
-19
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur ensemen cun la lescha davart la giurisdicziun administrativa dals 31 d'avust 2006 8 .
-annotaziun finala
-1
-
-DG 110.100
-
-2
-
-DG 370.100
-
-3
-
-DG 370.100
-
-4
-
-DG 370.100
-
-5
-
-versiun tenor l'art. 8 cifra 3 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
-
-6
-
-CUL 1980, 693 e CUL 1997, 4023; DG 173.310
-
-7
-
-CUL 1982, 1029, CUL 1989, 2186 e CUL 1997, 4022; DG 370.600
-
-8
-
-1. da schaner 2007
+[^1]: DG 110.100
+[^2]: DG 370.100
+[^3]: DG 370.100
+[^4]: DG 370.100
+[^5]: DG 801.100
+[^6]: DG 370.100
+[^7]: CUL 1980, 693 e CUL 1997, 4023; DG 173.310
+[^8]: CUL 1982, 1029, CUL 1989, 2186 e CUL 1997, 4022; DG 370.600
+[^9]: Las midadas dal dretg vertent na vegnan betg inditgadas.
+[^10]: 1. da schaner 2007
