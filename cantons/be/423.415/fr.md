@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.415"
 title: "Verordnung über die regionale Kulturkonferenz Langenthal"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117527/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21378"
 format: "pdf"
 ---
@@ -91,11 +91,11 @@ la commune municipale de Langenthal et les communes périphériques tenues de ve
 
 contrats de subventionnement.
 III. Communes périphériques tenues de verser des subventions
-Art. 7 [Teneur du 1. 11. 2006]
+Art. 7 [Teneur du 11. 11. 2009]
 Communes
 Les communes périphériques tenues de verser des subventions sont Aarwangen, Bannwil, Bleienbach,
 Busswil bei Melchnau, Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil,
-Roggwil BE, Rohrbach, Rütschelen, Schwarzhäusern, Thunstetten, Untersteckholz, Ursenbach et Wynau.
+Roggwil (BE), Rohrbach, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach et Wynau.
 Art. 8
 Fixation des subventions
 Les subventions des différentes communes sont échelonnées et fixées de manière appropriée dans les
@@ -111,7 +111,9 @@ le chancelier: Nuspliger
 Appendice
 22.12.1999 O
 ROB 00–11; en vigueur dès le 1. 3. 2000
-Modification
+Modifications
 1.11.2006 O
 ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
+11.11.2009 O
+ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
