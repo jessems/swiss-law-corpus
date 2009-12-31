@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122739/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Nachwahl anzuordnen.20
 leitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen auf der Wahlakten
 Grund des Berichts und Antrages des Regierungsrates.
 2 Mitglieder, deren Wahl angefochten ist, treten bei der Behandlung des Rekurses in den Ausstand.
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 1
 
@@ -93,8 +93,8 @@ Zustellungen
 Verhandlungsgegenstände mindestens vier Tage vor der Sitzung zugestellt. Im Amtsblatt erscheinen die Geschäfte, deren Behandlung in
 Aussicht steht.
 2 Kann diese Frist für ein Geschäft nicht eingehalten werden, ist
-dessen Behandlung auf eine spätere Sitzung zu verschieben, wenn 30
-Mitglieder einen entsprechenden Antrag unterstützen.
+dessen Behandlung auf eine spätere Sitzung zu verschieben, wenn
+30 Mitglieder einen entsprechenden Antrag unterstützen.
 3 Berichte und Anträge des Regierungsrates, dessen ablehnende
 Stellungnahmen zu Motionen und Postulaten sowie Antworten auf
 Interpellationen und Anfragen werden den Mitgliedern zugestellt.
@@ -138,7 +138,7 @@ Geschäftsleitung oder einer Kommission strafrechtlich nicht verfolgt
 werden. Der Kantonsrat kann indessen die Immunität im Verfahren
 gemäss § 37 aufheben.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 3
 
@@ -159,10 +159,11 @@ Verhandlungsgegenstände
 § 12.20 Verhandlungsgegenstände des Kantonsrates sind:
 a. Wahlen, die ihm gemäss Verfassung und Gesetz zustehen,
 b.39 Berichte und Anträge des Regierungsrates, des Kassationsgerichts,
-des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung anerkannten kantonalen kirchlichen Körperschaften, der
-von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson, der Finanzkontrolle sowie der Organe der antragsberechtigten selbstständigen Anstalten,
+des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung2 anerkannten kantonalen kirchlichen Körperschaften, der
+von der Verfassung2 anerkannten jüdischen Gemeinden, der
+Ombudsperson sowie der Organe der antragsberechtigten selbstständigen Anstalten,
 c.25 Erwahrung des Ergebnisses der Kantonsratswahl,
-d. Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
+d.40 Volksinitiativen, Referenden mit Gegenvorschlag von Stimmberechtigten, Einzelinitiativen und Behördeninitiativen,
 e. Parlamentarische Vorstösse (Motionen und Postulate, Parlamentarische Initiativen und Interpellationen),
 f.
 Petitionen,
@@ -180,14 +181,15 @@ Wahlverfahren
 § 13.25 1 Folgende Wahlen werden im geheimen Verfahren durchgeführt:
 a. das Präsidium und die Vizepräsidien des Kantonsrates,
 b. die Mitglieder des Obergerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts und des Landwirtschaftsgerichts,
-c. die Präsidentin oder der Präsident, die Vizepräsidentinnen oder
-die Vizepräsidenten und die Mitglieder des Kassationsgerichts,
+
 4
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
+c. die Präsidentin oder der Präsident, die Vizepräsidentinnen oder
+die Vizepräsidenten und die Mitglieder des Kassationsgerichts,
 d. die Mitglieder des Bankpräsidiums der Kantonalbank,
 e. die Präsidentinnen, die Präsidenten und Mitglieder der Baurekurskommissionen.
 2 Sofern mehr Vorschläge gemacht werden, als Sitze zu vergeben
@@ -219,16 +221,17 @@ des Kantonsrates ab.
 § 16.20 1 Der Regierungsrat unterbreitet dem Kantonsrat innert Berichtdrei Jahren die mit der überwiesenen Motion verlangte Vorlage zu- erstattung
 und Antrag
 sammen mit seinem Bericht und Antrag.
-2 Eine Erstreckung dieser Frist um höchstens ein Jahr ist auf Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen. Das Gesuch ist drei Monate vor Ablauf der
-Frist einzureichen.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 5
 
 171.1
 
 Kantonsratsgesetz (KRG)
+
+2 Eine Erstreckung dieser Frist um höchstens ein Jahr ist auf Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen. Das Gesuch ist drei Monate vor Ablauf der
+Frist einzureichen.
 
 Erledigung
 
@@ -279,14 +282,16 @@ und Antrag
 § 21 a.36 1 Der Regierungsrat unterbreitet dem Kantonsrat im
 nächsten Budget die mit der überwiesenen Leistungsmotion verlangte
 Vorlage mit seinem Antrag.
-2 Gelangt der Regierungsrat zur Ansicht, eine verlangte Zielvorgabe lasse sich nicht innert der vorgesehenen Frist erreichen, so legt
-er dar, mit welchen Massnahmen und innert welcher Frist die Zielvorgabe erreicht werden kann.
-3 Der Kantonsrat kann im Fall von Abs. 2 das Geschäft einer ständigen Kommission zur weiteren Behandlung zuweisen.
+
 6
 
 Kantonsratsgesetz (KRG)
 
 171.1
+
+2 Gelangt der Regierungsrat zur Ansicht, eine verlangte Zielvorgabe lasse sich nicht innert der vorgesehenen Frist erreichen, so legt
+er dar, mit welchen Massnahmen und innert welcher Frist die Zielvorgabe erreicht werden kann.
+3 Der Kantonsrat kann im Fall von Abs. 2 das Geschäft einer ständigen Kommission zur weiteren Behandlung zuweisen.
 
 3. Postulat
 § 22.20 1 Die Mitglieder des Kantonsrates sind berechtigt, an den Gegenstand
@@ -312,18 +317,19 @@ ab, so ist der Regierungsrat auch nach Ablauf der Frist zur Berichterstattung ve
 eine Behandlungsfrist von höchstens sechs Monaten zu.24
 3 Liegt der Bericht vor, kann der Kantonsrat das Postulat abschreiben oder vom Regierungsrat einen innert angemessener Frist zu erstellenden Ergänzungsbericht verlangen. Der Kantonsrat kann eine vom
 Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.20
-4 Der Regierungsrat kann in seinem Geschäftsbericht dem Kantonsrat den begründeten Antrag auf Abschreibung eines überwiesenen Postulates stellen.24
-5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
-Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.20
-
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 7
 
 171.1
-Dringlicherklärung
 
 Kantonsratsgesetz (KRG)
+
+4 Der Regierungsrat kann in seinem Geschäftsbericht dem Kantonsrat den begründeten Antrag auf Abschreibung eines überwiesenen Postulates stellen.24
+5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
+Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.20
+
+Dringlicherklärung
 
 § 24 a. 1 Ein eingereichtes Postulat kann in der folgenden Sitzungswoche mit Unterstützung von 60 anwesenden Ratsmitgliedern
 dringlich erklärt werden. Der Regierungsrat nimmt dazu innert vier
@@ -360,31 +366,26 @@ dabei, im Einverständnis mit dem Regierungsrat, in ihrer Arbeit durch
 Angestellte der Verwaltung unterstützt werden. Sie kann Änderungen
 beantragen, einen Gegenvorschlag entwerfen oder dem Rat die Ablehnung der Parlamentarischen Initiative beantragen.
 
-Stellungnahme
-des Regierungsrates
-
-§ 28. 1 Die Kommission überweist dem Regierungsrat das Ergebnis ihrer Beratungen mit einem erläuternden Bericht zur Stellungnahme innert sechs Monaten.
-2 Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf
-Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen.
-
 8
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
+§ 28. 1 Die Kommission überweist dem Regierungsrat das Ergeb- Stellungnahme
+nis ihrer Beratungen mit einem erläuternden Bericht zur Stellung- des Regierungsrates
+nahme innert sechs Monaten.
+2 Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf
+Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen.
 3 Hat der Regierungsrat seine Auffassung geäussert oder auf eine
 Stellungnahme verzichtet, beschliesst die Kommission endgültig über
 ihre Anträge an den Kantonsrat.
-
-§ 29. 1 Der Kantonsrat berät die Anträge der Kommission und Behandlung
-unterbreitet den bereinigten Entwurf mit einem Beleuchtenden Be- im Kantonsrat
-richt der Volksabstimmung, sofern diese nach Verfassung oder Gesetz
-vorgesehen ist oder vom Rat beschlossen wird. Der Kantonsrat kann
-die Abfassung des Beleuchtenden Berichts dem Regierungsrat übertragen.20
+§ 29.40 1 Der Kantonsrat berät die Anträge der Kommission und Behandlung
+im Kantonsrat
+beschliesst über sie.
 2 Bei Nichteintreten oder Ablehnung in der Schlussabstimmung ist
 das Verfahren beendet.
-3 Die Vorlage ist innert sechs Monaten nach der Schlussabstimmung des Kantonsrates zur Volksabstimmung zu bringen.
+3 Stimmt er der Vorlage zu, untersteht sie nach Massgabe der Kantonsverfassung dem Referendum.
 § 29 a.33 Die Mitglieder des Kantonsrates und der Regierungsrat Kantonssind berechtigt, ein Begehren auf Ergreifen des fakultativen Referen- referendum
 a. Berechtigung
 dums gegen einen Bundeserlass (Art. 141 BV11) zu stellen.
@@ -409,8 +410,7 @@ zu Bericht und Antrag.
 innert 50 Tagen nach dem Beschluss über die vorläufige Unterstützung
 durch den Kantonsrat oder nach Einreichung des Begehrens des
 Regierungsrates.
-
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 9
 
@@ -502,7 +502,7 @@ d. im Einvernehmen mit dem für die Dienstaufsicht zuständigen
 Organ in der Verwaltung Besichtigungen vornehmen,
 e.20 Sachverständige zu Befragungen beiziehen oder bei ihnen Gutachten in Auftrag geben sowie Augenscheine vornehmen,
 f.20 Vertretungen interessierter Kreise anhören,
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 11
 
@@ -514,9 +514,8 @@ g.
 
 den Regierungsrat beauftragen, ein Vernehmlassungsverfahren
 durchzuführen.
-2 Bei Geschäften der Gerichtsbehörden kommen diesen die
-Rechte und Pflichten des Regierungsrates zu.19
-
+2 Bei Geschäften der Gerichtsbehörden kommen diesen die Rechte
+und Pflichten des Regierungsrates zu.19
 b. Aufsichtskommissionen
 
 § 34 e.20 1 Die Finanzkommission, die Geschäftsprüfungskommission und die Justizkommission können im Rahmen ihres Bereiches der
@@ -559,8 +558,7 @@ Durchführung anderer rechtlich geordneter Verfahren, namentlich
 von Disziplinarverfahren, nicht, soweit die Arbeit der Untersuchungskommission dadurch nicht erschwert oder verunmöglicht wird.
 
 § 34 g.15 1 Die Untersuchungskommission bestimmt die für ihre b. Verfahren
-Ermittlungen erforderlichen verfahrensmässigen und personellen
-Vorkehren.
+Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehren.
 2 Für die Ermittlung des Sachverhaltes und die Beweiserhebung
 gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes7, soweit das vorliegende Gesetz nichts anderes bestimmt.
 Art. 292 des Strafgesetzbuches12 ist anwendbar.
@@ -589,7 +587,7 @@ des § 34 i dieses Gesetzes nach den Bestimmungen der Zivilprozessordnung8.
 forderlich, dass die Mitglieder des Regierungsrates und die Personen
 aus der Verwaltung vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis auf das
 Amtsgeheimnis verweigert werden.
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 13
 
@@ -671,7 +669,7 @@ Kassationsgericht, dem Obergericht, dem Sozialversicherungsgericht,
 dem Verwaltungsgericht oder der Ombudsperson zur Last gelegten
 Verletzung von Verfassung, Gesetzen oder Amtspflichten eine Ermahnung beantragen will.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 15
 
@@ -761,7 +759,7 @@ Kommission erstattet der Geschäftsleitung über das Ergebnis ihrer
 Untersuchung Bericht.
 5 Sie kann zur Behandlung aller dem Rat vorliegenden Geschäfte
 Antrag stellen.
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 17
 
@@ -844,7 +842,7 @@ des Staatssteuerfusses, den Tätigkeitsbericht der Finanzkontrolle sowie
 weitere ihr zugewiesene Geschäfte.39
 2 Jede Kommission, die ein Geschäft mit erheblichen finanziellen
 Auswirkungen oder ein Globalbudget berät, informiert die Finanzkommission über das Ergebnis ihrer Beratungen.
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 19
 
@@ -938,7 +936,7 @@ ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
 und einem Zuschlag für jedes Fraktionsmitglied.
 2 Der Rat setzt die Entschädigung fest6.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 21
 
@@ -1043,7 +1041,7 @@ seit 1. April 2008.
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 12
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 23
 
@@ -1058,7 +1056,9 @@ Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 317).
 38 Aufgehoben durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
-39 Fassung gemäss Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl
-2007, 2325). In Kraft seit 1. Januar 2009.
+39 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
+In Kraft seit 1. Januar 2010 (OS 63, 152).
+40 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
 24
