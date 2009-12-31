@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.04"
 title: "Règlement fixant le tarif des prestations fournies par les Hôpitaux universitaires de Genève aux assurés selon la loi fédérale sur l'assurance-maladie en cas d'hospitalisation en division commune (régime sans convention)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170615/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/170616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30962"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ vu l’article 37 de l’ordonnance sur l’assurance-maladie, du 27 juin 1995;
 vu les annexes 1 et 2 de l’ordonnance sur les prestations de l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995;
 vu l’article 15 de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 vu l’article 3 du règlement concernant l’admission des malades dans les établissements publics médicaux, du 7 novembre 1984;
-vu la recommandation du surveillant des prix du 29 avril 2009, (2)
+vu la recommandation du surveillant des prix du 7 mai 2010, (3)
 arrête :
 
 Chapitre I Dispositions générales
@@ -98,16 +98,16 @@ Art. 12 Admission en division commune des assurés non domiciliés dans le canto
 médicaux, du 19 septembre 1980, et à l’article 3 du règlement concernant l’admission des malades dans les établissements publics médicaux, du 7 novembre 1984.
 2 Le canton de résidence de l’assuré prend en charge la différence entre le tarif appliqué aux Confédérés et le tarif que les Hôpitaux universitaires de Genève appliquent aux résidents
 du canton de Genève.
-Art. 13(2) Forfaits par APDRG
+Art. 13(3) Forfaits par APDRG
 Valeur du point
 
 Résidents Confédérés
 
 Soins somatiques aigus
 
-4 887 F
+4 954 F
 
-11 643 F
+12 414 F
 
 Art. 14 Forfait d’examens
 Forfait d’examens
@@ -121,7 +121,7 @@ Forfait d’examens applicable une fois par séjour
 630 F
 
 Lorsqu’une réadmission à date déterminée est fixée dans les 15 jours qui suivent une sortie des Hôpitaux universitaires de Genève, le forfait d’examens n’est pas facturé à nouveau.
-Art. 15(2) Forfaits journaliers
+Art. 15(3) Forfaits journaliers
 Forfaits
 
 Résidents
@@ -136,15 +136,13 @@ Soins subaigus (réadaptation)
 
 Soins subaigus (réadaptation)
 
-776 F
-
 Soins continus
 
 297 F
 
 Soins continus
 
-664 F
+655 F
 
 Soins palliatifs
 
@@ -152,15 +150,17 @@ Soins palliatifs
 
 Soins palliatifs
 
-1 114 F
+1 204 F
 
 Psychiatrie
+
+808 F
 
 398 F
 
 Psychiatrie
 
-938 F
+903 F
 
 CTB/HDJ
 Du 1 er au 30 e jour
@@ -177,36 +177,37 @@ Du 31 e au 180 e jour
 
 239 F
 
+Poliger
+
+521 F
+
 CTB/HDJ
+Dès le 181 e jour
 
 223 F
 
-Dès le 181 e jour
 Poliger
 
 284 F
 
-Poliger
-
-521 F
-
 HDJ
-
-251 F
-
-HDJ
-
-521 F
-
 Du 1 er au 30 e jour
+
 HDJ
-Du 31 e au 180 e jour
-HDJ
-Dès le 181 e jour
+251 F
 
 dès le 1 er jour
 
+521 F
+
+HDJ
+Du 31 e au 180 e jour
+
 241 F
+
+HDJ
+Dès le 181 e jour
+
 227 F
 
 Art. 16 Forfaits en cas de greffes et prestations spéciales
@@ -273,6 +274,8 @@ vigueur
 Modifications :
 1. n.t. : 6°cons., 5, 13, 15
 2. n.t. : 6°cons., 10, 13, 15; a. : 7°cons.
+3. n.t. : 6°cons., 13, 15
 
 08.12.2008 01.01.2008
 22.07.2009 01.01.2009
+23.06.2010 01.01.2010
