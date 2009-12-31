@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131917/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/131921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "pdf"
 ---
@@ -25,7 +25,8 @@ Sonderschulung und die Beiträge des Kantons an die Sonderschulung.
 § 2. 1 Die Wohngemeinde der Eltern trägt die Kosten der Sonder- Kosten der
 Sonderschulung
 schulung.
-2 Bei Eltern mit gemeinsamer elterlicher Sorge und getrenntem a. Im Allgemeinen
+2 Bei Eltern mit gemeinsamer elterlicher Sorge und getrenntem a. Im
+Allgemeinen
 Wohnsitz trägt die Wohngemeinde desjenigen Elternteils die Kosten,
 bei dem die Schülerin oder der Schüler wohnt oder wohnen würde.
 3 Die Wohngemeinde kann von den Eltern einen angemessenen
@@ -51,7 +52,7 @@ Einweisung nicht eindeutig feststellbar sind.
 den Schulheimen Pauschalen fest.
 3 Die zuständigen Gemeindeorgane arbeiten zusammen. Sie bestimmen, wer den Vertrag mit dem Schulheim abschliesst.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 1
 
@@ -92,8 +93,8 @@ a. Personalkosten,
 b. weitere Betriebskosten, die für die Sonderschulung notwendig sind
 und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
 2 Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur
-so weit vergütet, als die Besoldungen gemäss Lehrerpersonalverordnung5 und Personalverordnung2 für die entsprechenden Lehr- und
-Fachpersonen nicht überschritten werden.
+so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung5
+und Personalverordnung2 für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
 3 Die Bildungsdirektion erlässt Richtlinien zur Berechnung der
 beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
 
@@ -139,7 +140,7 @@ tageskosten
 2 Die kalkulierten beitragsberechtigten Nettotageskosten berechnen sich aufgrund der kalkulierten beitragsberechtigten Bruttotageskosten gemäss § 16 abzüglich der Beiträge des Bundes und der Leistungen Dritter. Die Anrechenbarkeit von Spenden richtet sich nach
 den IVSE-Richtlinien.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 3
 
@@ -170,7 +171,8 @@ beitragsberechtigte Bruttotageskosten
 a. Grundsatz
 
 § 16. Die kalkulierten beitragsberechtigten Bruttotageskosten
-berechnen sich aus dem kalkulierten anrechenbaren Nettoaufwand geteilt durch die Sollauslastung.
+berechnen sich aus dem kalkulierten anrechenbaren Nettoaufwand
+geteilt durch die Sollauslastung.
 
 b. Kalkulierter
 anrechenbarer
@@ -183,9 +185,11 @@ Aufwandminderungen, ergibt sich der kalkulierte anrechenbare Nettoaufwand.
 
 c. Sollauslastung
 
-§ 18. Die Sollauslastung beträgt:
-a. 90% in Sonderschulheimen im Behindertenbereich,
-b. 85% in allen anderen Schulheimen.
+§ 18.6 1 Die Sollauslastung beträgt:
+a. 95% in Sonderschulheimen im Behindertenbereich,
+b. 90% in allen anderen Schulheimen.
+2 Das Volksschulamt kann in besonderen Fällen die Sollauslastung
+um höchstens 5% verringern.
 
 Abgeltung der
 durch das Schulheim erbrachten
@@ -230,7 +234,7 @@ gesetz4 sinngemäss.
 2 Investitionsbeiträge an private Trägerschaften können auch an
 bewegliche Einrichtungen ausgerichtet werden.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 5
 
@@ -249,7 +253,9 @@ OS 62, 550; Begründung siehe ABl 2007, 2280.
 LS 177.11.
 3 LS 412.100.
 4 LS 412.105.
-5 LS 412.311.
+5 LS 412.311; heute: Lehrpersonalverordnung.
+6 Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In
+Kraft seit 1. Januar 2010.
 2
 
 6
@@ -274,7 +280,7 @@ bis 103
 118–119
 120 und mehr
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 Staatsanteil % (Beitragssätze)
 § 9 lit. a
