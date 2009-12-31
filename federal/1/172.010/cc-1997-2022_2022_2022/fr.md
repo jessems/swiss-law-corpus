@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et de l’administration
 172.010
 
 (LOGA)
-du 21 mars 1997 (Etat le 1er janvier 2009)
+du 21 mars 1997 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1,2
@@ -72,7 +72,7 @@ FF 1996 V 1
 172.010
 Art. 3
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Principes régissant l’activité du gouvernement et de l’administration
 
@@ -134,7 +134,7 @@ ordonnances dans la mesure où la constitution ou la législation l’y autorise
 
 2
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 Art. 7a4
 
@@ -216,7 +216,7 @@ du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 2 Il développe l’efficacité de l’administration fédérale et ses capacités d’innovation.
 3 Il exerce une surveillance constante et systématique de l’administration fédérale.
@@ -279,7 +279,7 @@ Principe de la collégialité
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000
 (RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 Art. 13
 
@@ -346,7 +346,7 @@ experts de l’administration fédérale ou de l’extérieur à donner leur avi
 172.010
 Art. 19
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Décisions
 
@@ -403,7 +403,7 @@ Pour le surplus, le Conseil fédéral règle l’exercice de ses fonctions par v
 
 RS 172.021
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 Chapitre 2
 
@@ -477,7 +477,7 @@ les cantons lorsqu’il s’agit de questions générales d’intérêt commun.
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Chapitre 3
 
@@ -556,7 +556,7 @@ mentales.
 le secrétaire général de l’Assemblée fédérale sur les affaires qui touchent directement la procédure ou l’organisation de l’Assemblée fédérale ou des Services du
 8
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -619,7 +619,7 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Chapitre 2
 Section 1
@@ -693,7 +693,7 @@ son ressort.
 
 10
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -761,7 +761,7 @@ depuis le 1er mai 2006 (RS 611.0).
 172.010
 Art. 46
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Attribution du titre de «secrétaire d’Etat»
 
@@ -827,7 +827,7 @@ Introduit par le ch. I 3 de la LF du 19 déc. 2003 sur le programme d’allégem
 budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647;
 FF 2003 5091).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -904,7 +904,7 @@ FF 2007 5789).
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 3 Les directeurs de groupement et d’office règlent la délégation de signature dans
 
@@ -971,7 +971,7 @@ FF 2007 6273).
 Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
 1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 Art. 54
 
@@ -1012,7 +1012,7 @@ Art. 57
 1 Le Conseil fédéral et les départements peuvent consulter des organisations et des
 
 personnes extérieures à l’administration fédérale.
-2 ... 26
+2 …26
 
 20
 21
@@ -1042,7 +1042,7 @@ Abrogé par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions e
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Section 227
 
@@ -1116,7 +1116,7 @@ tâches à accomplir.
 Introduite par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944;
 FF 2007 6273).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -1181,7 +1181,7 @@ protection des données personnelles qui y sont enregistrées.
 30
 31
 
-Pas encore en vigueur.
+En vigueur depuis le 1er janv. 2010 (RO 2009 6135).
 Anciennement chap. 3. Introduit par le ch. I de la LF du 24 mars 2000 sur la création et
 l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
 depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
@@ -1192,7 +1192,7 @@ RS 235.1
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Titre 5
 Chapitre 1
@@ -1265,7 +1265,7 @@ FF 1999 7145).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur le 1er janv. 2007 (RS 211.231).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 Art. 61a34
 
@@ -1323,7 +1323,7 @@ Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Chapitre 3
 Information sur les conventions passées par des cantons entre eux ou
@@ -1357,9 +1357,8 @@ ont été portées à sa connaissance.
 2 Le département compétent examine si une convention n’est pas contraire au droit
 
 et aux intérêts de la Confédération. Il communique les conclusions de son examen
-aux cantons contractants dans les deux mois qui suivent la publication de
-l’information visée à l’al. 1. Les cantons qui ne sont pas partie à la convention
-signalent leurs éventuelles objections aux cantons contractants dans le même délai.
+aux cantons contractants dans les deux mois qui suivent la publication de l’information visée à l’al. 1. Les cantons qui ne sont pas partie à la convention signalent
+leurs éventuelles objections aux cantons contractants dans le même délai.
 3 En cas d’objection, le département ou les cantons tiers s’efforcent de trouver un
 
 accord à l’amiable avec les cantons contractants.
@@ -1382,7 +1381,7 @@ Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2000 289; FF 1999 7145).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
 (RO 2006 1265 1268; FF 2004 6663).
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -1446,7 +1445,7 @@ coordination et la simplification des procédures de décision, en vigueur depui
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Chapitre 541
 Exonération fiscale et protection des biens de la Confédération
@@ -1497,7 +1496,7 @@ Anciennement chap. 3.
 510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe
 ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -1526,7 +1525,7 @@ ACF du 3 sept. 1997 (RO 1997 2035)
 
 172.010
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Annexe
 
@@ -1564,7 +1563,7 @@ art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 
 ch. II 3 2143. RO 2006 1275 art. 64]
 RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-Organisation du gouvernement et de l'administration
+Organisation du gouvernement et de l’administration
 
 172.010
 
@@ -1588,4 +1587,4 @@ Art. 22quater
 
 26
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale

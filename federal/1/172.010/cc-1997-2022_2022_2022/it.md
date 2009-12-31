@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° gennaio 2009)
+del 21 marzo 1997 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;2
@@ -71,7 +71,7 @@ FF 1996 V 1
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 2 Si adoperano in favore del bene comune, salvaguardano i diritti dei cittadini non-
 
@@ -121,7 +121,7 @@ purché ne sia autorizzato dalla Costituzione o dalla legge.
 
 2
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 Art. 7a4
 
@@ -195,7 +195,7 @@ disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 quali l’Assemblea federale limita espressamente la competenza organizzativa del
 Consiglio federale.7
@@ -254,7 +254,7 @@ disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
 (RU 2000 2095 2096; FF 1997 III 1291 1999 2180).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -321,7 +321,7 @@ rale con voto consultivo. Ha diritto di proposta per gli affari della Cancelleri
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 3 I vicecancellieri assistono alle deliberazioni salvo diversa disposizione del Con-
 
@@ -388,7 +388,7 @@ delle sue funzioni.
 
 RS 172.021
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -459,7 +459,7 @@ Il presidente della Confederazione cura i rapporti della Confederazione con i Ca
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Capitolo 3: Il cancelliere della Confederazione
 Art. 30
@@ -530,7 +530,7 @@ f.
 
 assiste il Consiglio federale nei suoi rapporti con l’Assemblea federale.
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 Art. 33
 
@@ -598,7 +598,7 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 200
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Capitolo 2: I dipartimenti
 Sezione 1: Capi di dipartimento
@@ -662,7 +662,7 @@ affari che competono al capo di dipartimento.
 
 10
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -730,7 +730,7 @@ Confederazione, in vigore dal 1° mag. 2006 (RS 611.0).
 172.010
 Art. 46
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Conferimento del titolo di «segretario di Stato»
 
@@ -794,7 +794,7 @@ avocare a sé la decisione su singole questioni.
 Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
 dal 1° gen. 2005 (RU 2004 1633 1646; FF 2003 4857).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -871,7 +871,7 @@ FF 2007 5575).
 172.010
 Art. 50
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Rapporti con l’esterno
 
@@ -931,7 +931,7 @@ FF 2007 6027).
 Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 273 277; FF 1999 4178 4961).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 Art. 54
 
@@ -1001,7 +1001,7 @@ extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 60
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Sezione 2:27 Commissioni extraparlamentari
 Art. 57a
@@ -1068,7 +1068,7 @@ equilibrato i due sessi, le lingue, le regioni, i gruppi d’età e i gruppi d�
 Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -1135,7 +1135,7 @@ gestione di questi sistemi d’informazione e di documentazione nonché sulla pr
 30
 31
 
-Entra in vigore ulteriormente.
+In vigore dal 1° gen. 2010 (RU 2009 6135).
 Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° sett. 2000
 (RU 2000 1891 1913; FF 1999 7979).
@@ -1146,7 +1146,7 @@ RS 235.1
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Titolo quinto: Disposizioni diverse e finali
 Capitolo 1: Statuto giuridico
@@ -1210,7 +1210,7 @@ di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784)
 Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RS 211.231).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 Art. 61a34
 
@@ -1265,7 +1265,7 @@ dal 1° giu. 2006 (RU 2006 1265 1268; FF 2004 6299).
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Capitolo 3:
 Informazione sui trattati intercantonali e sui trattati dei Cantoni
@@ -1324,7 +1324,7 @@ Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuo
 giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265 1268;
 FF 2004 6299).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -1387,7 +1387,7 @@ semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° ge
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Capitolo 5:41
 Esenzione fiscale e protezione della proprietà della Confederazione
@@ -1442,7 +1442,7 @@ Originario Cap. 3.
 Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
 organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -1467,7 +1467,7 @@ DCF del 3 set. 1997 (RU 1997 2035).
 
 172.010
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Allegato
 
@@ -1504,7 +1504,7 @@ art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
 RS 611.010. La modifica qui appresso è inserita nella LF menzionata.
 
-Organizzazione del Governo e dell'Amministrazione
+Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
@@ -1528,4 +1528,4 @@ Art. 22quater
 
 26
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
