@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Verordnung vom 15. Oktober 2008 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2009)
+vom 15. Oktober 2008 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 des Bundesgesetzes vom 13. Juni 20081 über die
@@ -251,8 +251,7 @@ Abklärung allfälliger Verweigerungsgründe;
 
 j.5
 
-der Dienst für Analyse und Prävention (DAP) zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach dem Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren
-Sicherheit;
+der Nachrichtendienst des Bundes (NDB) zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach dem Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit;
 
 k.
 
@@ -282,7 +281,7 @@ Datenzugriff
 1 Der Umfang der Zugriffs- und Bearbeitungsrechte wird im Anhang geregelt.
 2 Fedpol erlässt ein Bearbeitungsreglement über die Form der Datenbearbeitung und
 über die Zugriffsberechtigungen der Benutzer. Warnungen nach Artikel 12 Absatz 1
-können nur von fedpol, den Polizeibehörden und der Grenzwacht, dem DAP sowie
+können nur von fedpol, den Polizeibehörden und der Grenzwacht, dem NDB sowie
 den Zollorganen mit Zugriff auf Personendaten abgefragt werden.6
 
 4. Abschnitt: Bekanntgabe der Daten
@@ -316,10 +315,10 @@ c.
 
 schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben;
 SR 143.1
-Fassung gemäss Anhang Ziff. 10 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Anhang Ziff. 10 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 
 RIPOL-Verordnung
 
@@ -413,7 +412,7 @@ j.
 
 Akten;
 
-SR 0.360.268.2
+SR 0.362.2
 
 5
 
@@ -1057,12 +1056,11 @@ m. Erledigungsdatum und -grund.
 
 RIPOL-Verordnung
 
-6 Die
-
 361.0
 
-Hauptentität täter- und opferbezogene Fahrzeugangaben enthält folgende
+6 Die
 
+Hauptentität täter- und opferbezogene Fahrzeugangaben enthält folgende
 Daten:
 a.
 
@@ -1491,7 +1489,6 @@ Polizeikoordination und Dienstleistungen
 
 technischen Vorschriften für Computeranlagen des Bundes entsprechen. Das EJPD
 legt die Einzelheiten fest.
-
 Art. 24
 
 Aufhebung bisherigen Rechts
@@ -1538,7 +1535,7 @@ Straf- und Massnahmenvollzugsbehörden
 Schweizerische Vertretungen im Ausland
 Interpolstellen und Generalsekretariat
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 KAPO
 FREPO
@@ -1550,7 +1547,7 @@ StraMa
 VA
 IP
 
-Fassung gemäss Anhang Ziff. 10 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 
 1. Personen-Datenbank
 B = RIPOL Abgleich ob
@@ -1559,30 +1556,30 @@ verzeichnet oder nicht
 BAP
 
 Abkürzungen:
-BAP
 fedpol
-BA
+BAP
 Bundesanwaltschaft
-BJ
+BA
 Bundesamt für Justiz
-BFM
+BJ
 Bundesamt für Migration
-BD
+BFM
 Beschwerdedienst des EJPD
-EZV
+BD
 Eidgenössische Zollverwaltung
-PL,SA
+EZV
 Projektleiter und Systemadministratoren
-ZISt
+PL, SA
 Zentrale Inkassostelle der Finanzverwaltung
-SECO
+ZISt
 Staatssekretariat für Wirtschaft
-ESBK
+SECO
 Eidgenössische Spielbankenkommission
-MJ
+ESBK
 Militärjustizbehörden
-DAP
-Dienst für Analyse und Prävention
+MJ
+NDB
+Nachrichtendienst des Bundes
 
 A = Ansicht
 B = Abgleich ob verzeichnet oder nicht
@@ -1879,7 +1876,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M M A
 
@@ -2063,6 +2060,8 @@ A
 
 A
 
+A
+
 M
 
 M
@@ -2128,8 +2127,6 @@ A
 
 A
 
-A
-
 –
 
 A
@@ -2342,7 +2339,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M M A
 
@@ -2797,7 +2794,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M M A
 
@@ -3287,7 +3284,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M M A
 
@@ -3708,7 +3705,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M M A
 
@@ -4133,7 +4130,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M
 
@@ -4323,8 +4320,6 @@ Fahndungshinweise:
 
 A
 
-M
-
 A
 
 M
@@ -4332,12 +4327,6 @@ M
 M
 
 M
-
-Erfasser, Eingabedatum
-und -zeit:
-
-Original- und Aktiver
-Datenbesitzer:
 
 Mutierender, Mutationsdatum
 und -zeit:
@@ -4354,6 +4343,136 @@ Rapportersteller und -datum:
 
 A
 
+M
+
+Original- und Aktiver
+Datenbesitzer:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Erfasser, Eingabedatum
+und -zeit:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BA BJ
+
 a. Hauptentität Fall
 Fall-Nummer:
 
@@ -4367,128 +4486,6 @@ Status:
 BAP
 
 Polizeikoordination und Dienstleistungen
-
-A
-
-A
-
-A
-
-A
-
-BA BJ
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
 
 M
 
@@ -4610,7 +4607,11 @@ KIGA STAPO GEPO StraMA VA IP
 
 361.0
 
-M
+A
+A
+A
+A
+A
 
 M
 
@@ -4619,24 +4620,16 @@ M
 M
 
 M
-
-M
-
-M
-
-M
-
-Auftragsbehörde:
-
-Handlungsort und -datum,
-Strasse, Örtlichkeit:
-
-Warnung:
 
 Gesetzesartikel, Verjährung,
 Tatvorgehen, Tathilfsmittel:
 
-Deliktsgut und -betrag, Sachschaden, Bemerkung:
+Deliktsgut und -betrag, Sachscha- M
+den, Bemerkung:
+
+M
+
+Warnung:
 
 Erledigungsdatum und -grund:
 
@@ -4646,123 +4639,15 @@ Bemerkung:
 Verbindung und Verbindungsgrund (Verbindungen zu anderen
 Fällen):
 
-25
-
 A
 
 Erfasser, Eingabedatum und -zeit: A
 
-A
+25
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
-
-A
-
-BA BJ
 
 A
 
@@ -4771,6 +4656,113 @@ Zeugen, gesetzlicher Vertreter,
 Inhaber, Finder
 Geschädigte-Nummer
 (fortlaufende Systemnummer):
+
+A
+
+M
+
+Handlungsort und -datum,
+Strasse, Örtlichkeit:
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+
+Auftragsbehörde:
+
+BA BJ
 
 M
 
@@ -4898,26 +4890,26 @@ KIGA STAPO GEPO StraMA VA IP
 361.0
 
 A
-
 A
 
 A
-A
-
-M
-
-M
-
-M
-
-M
-
-M
 
 A
+A
 
-Geburtsdatum, Nationalität,
-Heimatort:
+Namen, Vornamen, Firmennamen: M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
 
 Geschlecht:
 
@@ -4932,15 +4924,14 @@ Personen- und SignalementNummer (fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit: A
 
-Original- und Aktiver Datenbesitzer:
+A
+
+Geburtsdatum, Nationalität,
+Heimatort:
 
 26
 
-A
-
-Namen, Vornamen, Firmennamen: M
-
-A
+Original- und Aktiver Datenbesitzer:
 
 A
 
@@ -5061,7 +5052,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 A
 
@@ -5199,9 +5190,7 @@ KIGA STAPO GEPO StraMA VA IP
 
 361.0
 
-M
-
-M
+A
 
 M
 
@@ -5222,10 +5211,6 @@ M
 M
 
 A
-
-Verarbeitung:
-
-Signalementsart:
 
 Grösse, Statur, Alter, Geschlecht,
 Typ, Hautfarbe:
@@ -5255,146 +5240,152 @@ Systemnummer):
 
 A
 
+M
+
+Signalementsart:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+
+Verarbeitung:
+
+BA BJ
+
+A
+
 BAP
 
 Mutierender, Mutationsdatum
 und -zeit:
 
 RIPOL-Verordnung
-
-BA BJ
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
 
 A
 
@@ -5716,7 +5707,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 A
 
@@ -6069,7 +6060,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 Ermittlungsort und -datum:
 
@@ -6225,10 +6216,12 @@ KIGA STAPO GEPO StraMA VA IP
 
 A
 A
+A
 
 Erfasser, Eingabedatum und -zeit: A
 
-A
+Original- und Aktiver Datenbesit- A
+zer:
 
 A
 
@@ -6245,8 +6238,6 @@ M
 M
 
 M
-
-Original- und Aktiver Datenbesitzer:
 
 Mutierender, Mutationsdatum
 und -zeit:
@@ -6292,8 +6283,6 @@ A
 
 A
 
-A
-
 M
 
 Erledigungsdatum und -grund:
@@ -6404,7 +6393,7 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ DAP
+BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 M
 

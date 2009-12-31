@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Ordonnance du 15 octobre 2008 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le système de recherches informatisées de police
 361.0
 
 (Ordonnance RIPOL)
-du 15 octobre 2008 (Etat le 1er janvier 2009)
+du 15 octobre 2008 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de
@@ -153,6 +153,8 @@ introduire directement des signalements dans le système:
 
 2
 
+2
+
 a.
 
 fedpol, à des fins de lutte contre le crime organisé, dans le cadre des mesures
@@ -167,8 +169,6 @@ poursuite d’infractions relevant de la juridiction fédérale conformément à
 l’art. 15, al. 1, let. a, LSIP;
 
 RS 0.211.230.02
-
-2
 
 Ordonnance RIPOL
 
@@ -269,9 +269,10 @@ d’identité4, afin de déterminer d’éventuels motifs de refus;
 
 j.5
 
-le Service d’analyse et de prévention (SAP), pour la recherche du lieu de
-séjour de personnes et la recherche de véhicules, en vertu de la loi fédérale
-du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure;
+le Service de renseignement de la Confédération (SRC), pour la recherche
+du lieu de séjour de personnes et la recherche de véhicules, en vertu de la loi
+fédérale du 21 mars 1997 instituant des mesures visant au maintien de la
+sûreté intérieure;
 
 k.
 
@@ -302,7 +303,7 @@ Accès aux données
 
 droits d’accès des utilisateurs. Les mises en garde (alarmes) au sens de l’art. 12,
 al. 1, ne peuvent être consultées que par fedpol, les autorités de police, les organes
-de surveillance des frontières, le SAP et les services douaniers.6
+de surveillance des frontières, le SRC et les services douaniers.6
 
 Section 4
 
@@ -322,6 +323,8 @@ RIPOL».
 5
 6
 
+4
+
 a.
 
 les autorités de police;
@@ -332,12 +335,10 @@ les organes de surveillance des frontières et services douaniers bénéficiant
 d’un accès aux données;
 
 RS 143.1
-Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-
-4
+Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 
 Ordonnance RIPOL
 
@@ -430,7 +431,7 @@ h.
 
 genre de nom;
 
-RS 0.360.268.2
+RS 0.362.2
 
 5
 
@@ -546,6 +547,9 @@ indices liés à l’ordre de publication.
 3 La diffusion active des recherches concernant les personnes connues nominalement
 
 contient les données suivantes:
+
+6
+
 a.
 
 no de référence;
@@ -561,7 +565,6 @@ priorité;
 d.
 
 ordre de recherche;
-6
 
 Ordonnance RIPOL
 
@@ -780,6 +783,8 @@ et la recherche d’objets
 
 1 L’entité principale «Evénements» contient les données suivantes:
 
+8
+
 a.
 
 no de l’événement;
@@ -823,7 +828,6 @@ lieu et date du délit, rue, endroit;
 k.
 
 alarme;
-8
 
 Ordonnance RIPOL
 
@@ -1135,8 +1139,6 @@ a.
 
 T
 
-pour terroriste;
-
 b.
 
 W pour individu armé;
@@ -1145,13 +1147,12 @@ c.
 
 G
 
+pour terroriste;
 pour individu violent;
 
 d.
 
-M
-
-pour substance dangereuse;
+M pour substance dangereuse;
 
 e.
 
@@ -1263,10 +1264,10 @@ requiert la diffusion nationale.
 2 Les signalements se rapportant aux buts énoncés à l’art. 15, al. 1, let. d à f et i,
 
 LSIP, sont diffusés dans l’ensemble de la Suisse (recherches nationales).
-3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requé-
+3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requéran-
 
-rante. Les signalements nationaux de personnes connues nominalement ne sont
-diffusés qu’après avoir été contrôlés par fedpol.
+te. Les signalements nationaux de personnes connues nominalement ne sont diffusés
+qu’après avoir été contrôlés par fedpol.
 4 Les signalements nationaux se rapportant à des infractions non élucidées et à la
 
 recherche d’objets, ainsi que les signalements régionaux sont diffusés dans le
@@ -1424,10 +1425,9 @@ concernée;
 
 c.
 
-les données relatives aux mesures d’éloignement et aux mesures de
-contrainte prises à l’égard d’étrangers, visées à l’art. 15, al. 1, let. d, LSIP,
-sont conservées jusqu’à l’expiration de la mesure, mais au plus tard jusqu’au
-80e anniversaire de l’étranger concerné;
+les données relatives aux mesures d’éloignement et aux mesures de contrainte prises à l’égard d’étrangers, visées à l’art. 15, al. 1, let. d, LSIP, sont
+conservées jusqu’à l’expiration de la mesure, mais au plus tard jusqu’au 80e
+anniversaire de l’étranger concerné;
 
 d.
 
@@ -1443,11 +1443,12 @@ au plus.
 che d’objets:
 a.
 
+14
+
 les signalements peuvent être consultés au plus tard jusqu’à ce que:
 1. l’auteur de l’infraction ait pu être identifié,
 2. l’objet concerné ait été trouvé sans qu’aucun auteur d’infraction ne soit
 recherché,
-14
 
 Ordonnance RIPOL
 
@@ -1548,21 +1549,16 @@ La présente ordonnance entre en vigueur le 5 décembre 2008.
 
 11
 
+16
+
 [RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
 2004 4813 annexe ch. 8, 2006 937]
-
-16
 
 17
 
 12
 
 B
-
-Annexe12
-(art. 6, al. 1)
-
-361.0
 
 B
 
@@ -1578,7 +1574,13 @@ autorités chargées de l’exécution des peines et mesures
 représentations suisses à l’étranger
 Service d’Interpol et Secrétariat général
 
-Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+Annexe12
+(art. 6, al. 1)
+
+361.0
+
+Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
+(RS 121.1).
 
 1. Banque de données concernant
 des personnes
@@ -1595,7 +1597,7 @@ PM
 RE
 IP
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Abréviations:
 OFP
@@ -1620,8 +1622,8 @@ CFMJ
 Commission fédérale des maisons de jeu
 JM
 autorités de la justice militaire
-SAP
-Service d’analyse et de prévention
+SRC
+Service de renseignement de la Confédération
 
 A = visualisation
 B = contrôle si enregistré ou pas
@@ -1900,7 +1902,7 @@ A A
 
 A A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -2084,8 +2086,8 @@ M
 
 Ordre de recherche, motif de la recherche et de la publication:
 
-Date de contrôle, d’expiration
 M
+Date de contrôle, d’expiration
 d’impression, d’échéance et de décision
 et de saisie de la recherche:
 
@@ -2335,7 +2337,7 @@ A A
 
 A A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Indices d’identification:
 
@@ -2757,7 +2759,7 @@ A A
 
 A A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -3164,7 +3166,7 @@ A A
 
 A A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Motif de la recherche:
 
@@ -3518,7 +3520,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -3909,7 +3911,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Statut:
 
@@ -4089,8 +4091,6 @@ Indices de recherche:
 
 A
 
-M
-
 A
 
 M
@@ -4100,11 +4100,6 @@ M
 M
 
 M
-
-Date, heure et auteur de la saisie:
-
-Détenteur original et détenteur actif
-des données:
 
 Date, heure et responsable de
 la mutation:
@@ -4123,6 +4118,45 @@ documents cantonaux et no:
 
 A
 
+M
+
+Détenteur original et détenteur actif
+des données:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 a. Entité principale événement
 No de l’événement:
 
@@ -4134,38 +4168,6 @@ M
 
 Statut:
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 M
 
 M
@@ -4262,7 +4264,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -4386,15 +4388,6 @@ M
 
 M
 
-M
-
-M
-
-Alarme:
-
-Article de loi, prescription, mode
-opératoire, moyen auxiliaire utilisé:
-
 Butin et montant du délit, dégâts,
 remarque:
 
@@ -4423,9 +4416,12 @@ Date, heure et auteur de la saisie:
 
 A
 
+A
+
 M
 
-Lieu et date du délit, rue, endroit:
+Article de loi, prescription, mode
+opératoire, moyen auxiliaire utilisé:
 
 b. Entité principale lésés témoins,
 représentants légaux, détenteurs,
@@ -4433,6 +4429,60 @@ auteurs de la découverte
 No du lésé (attribué automatiquement
 par le système):
 
+A
+
+M
+
+Alarme:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Lieu et date du délit, rue, endroit:
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
 M
 
 A
@@ -4467,22 +4517,6 @@ A
 
 A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
 A
 
 A
@@ -4523,39 +4557,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Autorité requérante:
 
@@ -4851,7 +4853,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -4964,6 +4966,10 @@ POCA POLET OCR OCIAMT POMU POCO PM RE IP
 361.0
 
 A
+
+A
+
+A
 A
 
 M
@@ -4974,17 +4980,9 @@ M
 
 M
 
-M
-
-M
-
 A
 
 A
-
-Langue, mots prononcés:
-
-Autres détails:
 
 Caractéristique corporelle particulière,
 partie du corps, position et description:
@@ -4999,7 +4997,7 @@ par le système):
 
 A
 
-Couleur yeux, lunettes:
+Autres détails:
 
 Date, heure et auteur de la saisie:
 
@@ -5015,7 +5013,7 @@ A
 
 M
 
-Couleur, ton et longueur des cheveux:
+Langue, mots prononcés:
 
 A
 
@@ -5036,6 +5034,212 @@ A
 A
 
 M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+
+A A A
+
+A A A
+
+A A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+Couleur yeux, lunettes:
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+Couleur, ton et longueur des cheveux:
+
+A
+
+A
+
+M
+
+A
 
 Photo, visage, barbe:
 
@@ -5043,228 +5247,24 @@ A
 
 M
 
-A
-
-A
-
-A
-
-A
-
 M
 
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
 
 Taille, corpulence, âge, sexe, type,
 couleur de peau:
 
-Ordonnance RIPOL
-
 A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
 
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
-M
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-M
+Ordonnance RIPOL
+
+A
 
 M
 
@@ -5287,10 +5287,6 @@ M
 A
 
 A
-
-Code des objets, date d’échéance:
-
-Indication d’objet, nombre:
 
 Provenance (nation, canton):
 
@@ -5319,6 +5315,40 @@ Date, heure et auteur de la saisie:
 
 28
 
+A
+
+M
+
+Indication d’objet, nombre:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Code des objets, date d’échéance:
+
+A
+
 M
 
 Traitement:
@@ -5327,34 +5357,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 M
 
 M
@@ -5463,7 +5465,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
@@ -5582,6 +5584,10 @@ A A A
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
+
+A
+
+A
 
 A
 
@@ -5621,8 +5627,8 @@ Date et motif de la révocation:
 
 f. Entité principale données du véhicule
 relatives à l’auteur/ à la victime
-No du véhicule (attribué automatiqueA
-ment par le système):
+A
+No du véhicule (attribué automatiquement par le système):
 
 29
 
@@ -5631,10 +5637,6 @@ A
 M
 
 Traitement:
-
-A
-
-A
 
 A
 
@@ -5757,7 +5759,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Détenteur original et détenteur actif
 des données:
@@ -6009,7 +6011,7 @@ A
 
 A
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SAP
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 Coordination et prestation de service de la police
 
