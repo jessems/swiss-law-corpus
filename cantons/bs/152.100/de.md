@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2009-05-17"
-source: "https://www.lexfind.ch/tolv/10763/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/10768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ Namentliche Abstimmung § 30 . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 
 1
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -303,7 +303,7 @@ Schlussbestimmung § 89 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 27
 
 3
-1. 7. 2009 82
+1. 1. 2011 86
 
 Geschäftsordnung des Grossen Rates
 
@@ -353,7 +353,7 @@ Das Protokoll ist der Öffentlichkeit zugänglich.
 SG 111.100.
 
 5
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -442,7 +442,7 @@ Bericht des Ratsbüros Nr. 07.5236.01).
 des Ratsbüros Nr. 07.5236.01).
 
 7
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -535,7 +535,7 @@ des Personals fest.
 Leitung und Personal des Parlamentsdienstes unterstehen dem kantonalen Personalrecht, sofern der Grosse Rat im Reglement nichts anderes vorsieht. Das Ratsbüro ist zuständig für personalrechtliche Massnahmen.
 
 9
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -619,7 +619,7 @@ Stimmengleichheit den Stichentscheid. In diesem Falle hat sie oder er
 das Recht, den Stichentscheid zu begründen.
 
 11
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -703,7 +703,7 @@ erstatten.
 seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
 
 13
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -778,7 +778,7 @@ oder eine ständige Kommission dem Regierungsrat oder dem Grossen
 Rat Anregungen zur Änderung der Verfassung, zu Gesetzes- oder Beschlussentwürfen oder zu Massnahmen der Verwaltung vorlegen.
 
 15
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -881,7 +881,7 @@ Nach Einreichung des Vorstosses bereinigt der Grosse Rat den Antrag. Danach darf
 des Ratsbüros Nr. 08.5265.01).
 
 17
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -975,7 +975,7 @@ Die Kommission kann beschliessen, bestimmte Fragen den Fraktionen zur Vernehmlas
 2
 
 19
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -1063,7 +1063,7 @@ aufgrund ihres eigenen Beschlusses Erhebungen durch und berichtet
 dem Grossen Rat über ihre Feststellungen.
 
 21
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -1158,7 +1158,7 @@ Der Grosse Rat kann auch die Geschäftsprüfungskommission oder
 die Finanzkommission als parlamentarische Untersuchungskommission einsetzen.
 
 23
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -1186,11 +1186,16 @@ Sachverständige beizuziehen, Augenscheine durchzuführen und von
 Privatpersonen schriftliche und mündliche Auskünfte einzuholen.
 2
 Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die
-förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
+förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung11) und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
 3
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
+11)
+
 24
+
+§ 80 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10.
+2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
 
 Geschäftsordnung des Grossen Rates
 
@@ -1231,7 +1236,7 @@ vorzunehmen. Für das Präsidium sind nur die vorher gewählten Kommissionsmitgl
 Ersatzwahlen werden von der gleichen Instanz vorgenommen, welche die Kommission gewählt hat.
 
 25
-1. 7. 2009 82
+1. 1. 2011 86
 
 152.100
 
@@ -1245,7 +1250,7 @@ a) Kommission für Denkmalsubventionen;
 b) Erziehungsrat;
 c) Bankrat der Basler Kantonalbank;
 d) ÖKK-Verwaltungsrat;
-e) IWB-Verwaltungsrat.
+e) IWB-Verwaltungsrat.12)
 2
 Die Amtsdauer der Verwaltungskommissionen entspricht derjenigen der vom Regierungsrat gewählten Kommissionen.
 
@@ -1257,7 +1262,7 @@ Der Grosse Rat kann mit zwei Dritteln der Stimmen befristete Abweichungen von de
 ii. änderung und aufhebung anderer erlasse
 § 87.
 a) Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober
-1941 wird wie folgt geändert:11)
+1941 wird wie folgt geändert:13)
 b) Das Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen Rates vom 29. Juni 1983 wird aufgehoben.
 c) Das Gesetz über die Geschäftsordnung des Grossen Rates (GO)
 vom 24. März 1988 wird aufgehoben.
@@ -1265,14 +1270,15 @@ vom 24. März 1988 wird aufgehoben.
 iii. übergangs- und schlussbestimmung
 Übergangsrecht
 § 88. Übergangsrechtlich gelten bis zum Ende der laufenden Amtsperiode die folgenden Bestimmungen:
-§ 23 Abs. 1: Für Beschlüsse und Wahlen des Grossen Rates ist die Anwesenheit von mindestens fünfzig Mitgliedern erforderlich, bei der Beschlussfassung über Begnadigungsgesuche diejenige von mindestens
-achtzig Mitgliedern.
 
-11)
+12)
+
+§ 85: Abs. 1 lit. e in der Fassung von § 42 lit. b des IWB-Gesetzes vom 11. 2. 2009
+(wirksam seit 1. 1. 2010, SG 772.300, Ratschlag Nr. 08.1344.01, Kommissionsbericht Nr. 08.1344.02).
+13)
+§ 87: Diese Änderung wird hier nicht abgedruckt.
 
 26
-
-§ 87: Diese Änderung wird hier nicht abgedruckt.
 
 Geschäftsordnung des Grossen Rates
 
@@ -1280,6 +1286,8 @@ GO
 
 152.100
 
+§ 23 Abs. 1: Für Beschlüsse und Wahlen des Grossen Rates ist die Anwesenheit von mindestens fünfzig Mitgliedern erforderlich, bei der Beschlussfassung über Begnadigungsgesuche diejenige von mindestens
+achtzig Mitgliedern.
 § 70: Der Grosse Rat bildet weitere ständige Kommissionen mit fünfzehn Mitgliedern, denen Geschäfte aus einem bestimmten Sachbereich
 regelmässig zur Prüfung und Antragstellung zugewiesen werden.
 § 78 Abs. 2: Die Einsetzung einer parlamentarischen Untersuchungskommission gilt als zustande gekommen, wenn die Mehrheit, die sich
@@ -1294,4 +1302,4 @@ und wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirk
 und Begnadigung wird am 1. Februar 2009 wirksam.
 
 27
-1. 7. 2009 82
+1. 1. 2011 86
