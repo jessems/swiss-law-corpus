@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordinanza del 14 marzo 1994 concernente la costruzione e l'esercizio dei battelli e degli impianti per il trasporto professionale di viaggiatori (Ordinanza sulla costruzione dei battelli, OCB)"
 short: "OCB"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070401-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di navigazione
 747.201.7
 
 (Ordinanza sulla costruzione dei battelli, OCB)
-del 14 marzo 1994 (Stato 1° aprile 2007)
+del 14 marzo 1994 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 56 della legge federale del 3 ottobre 19751 sulla navigazione interna;
@@ -35,8 +35,7 @@ Oggetto
 zioni delle imprese pubbliche di navigazione.
 2 Per la costruzione, l’attrezzatura e l’esercizio di battelli adibiti al trasporto di
 
-passeggeri di imprese di navigazione che non dispongono di concessione federale si
-applicano gli articoli 5–12, 17–19, 21–40, 44, 46–49 e 57.3
+passeggeri di imprese di navigazione che non sono titolari di una concessione federale si applicano gli articoli 5–12, 17–19, 21–40, 43, 44 capoversi 1–3, 45 capoversi 1 e 2, 46–49 e 57. 3
 3 Sono salve le convenzioni internazionali e le prescrizioni che si fondano su di esse.
 
 Art. 2
@@ -56,26 +55,28 @@ Vigilanza
 1 Autorità di vigilanza per le imprese pubbliche di navigazione è l’Ufficio federale
 
 dei trasporti (Ufficio federale).
-2 Autorità di vigilanza per le imprese di navigazione che non sono titolari di una
-
-concessione federale sono le autorità cantonali competenti.
 RU 1994 1011
 1
 RS 747.201
 2
 RS 742.101
 3
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+Nuovo testo giusta il n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle
+ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 4
 Nuovo testo giusta l’art. 52 n. 3 dell’O del 25 nov. 1998 sulla concessione per il trasporto
-di viaggiatori, in vigore dal 1° gen. 1999 (RS 744.11).
+di viaggiatori, in vigore dal 1° gen. 1999 [RU 1999 721].
 
 1
 
 747.201.7
-Art. 4
 
 Navigazione interna
+
+2 Autorità di vigilanza per le imprese di navigazione che non sono titolari di una
+
+concessione federale sono le autorità cantonali competenti.
+Art. 4
 
 Emolumenti
 
@@ -85,9 +86,10 @@ Art. 5
 
 Norme di diligenza
 
-1 La pianificazione, il calcolo e la costruzione dei battelli e delle installazioni devono
+1 La pianificazione, il calcolo, la costruzione e la manutenzione dei battelli e delle
 
-essere eseguiti secondo le norme tecniche riconosciute e sotto la direzione di specialisti.
+installazioni devono essere eseguiti secondo le norme tecniche riconosciute e sotto la
+direzione di specialisti. 6
 2 Sono considerate norme tecniche riconosciute segnatamente le prescrizioni con-
 
 cernenti la costruzione di battelli promulgate da società di classificazione riconosciute nonché le norme internazionali che interessano la costruzione di battelli. In
@@ -113,55 +115,54 @@ Prescrizioni completive
 
 Per quanto la presente ordinanza e le sue disposizioni d’esecuzione non contemplino
 prescrizioni contrarie, sono applicabili:
+a.
 
 5
 
 6
-
 7
 
 2
 
-a.
-
 per la costruzione, l’esercizio e la manutenzione delle parti elettriche dei battelli e delle installazioni, la legislazione federale sull’elettricità, in particolare
-l’ordinanza del 6 settembre 19896 concernente gli impianti elettrici a bassa
-tensione (O sugli impianti a bassa tensione OIBT);
-
-b.
-
-per le caldaie a vapore, per analogia l’ordinanza del 9 aprile 19257 concernente l’impianto e l’esercizio dei generatori di vapore e dei recipienti di
-vapore;
+l’ordinanza del 6 settembre 19897 concernente gli impianti elettrici a bassa
+tensione;
 
 [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I 3 470
 art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 sugli emolumenti
 dell’UFT (RS 742.102).
+Nuovo testo giusta il n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle
+ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
 1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
 concernente gli impianti elettrici a bassa tensione (RS 734.27).
-RS 832.312.11
 
 Costruzione dei battelli
 
 747.201.7
 
+b.
+
+per le caldaie a vapore, per analogia l’ordinanza del 9 aprile 19258 concernente l’impianto e l’esercizio dei generatori di vapore e dei recipienti di
+vapore;
+
 c.
 
 per le installazioni ad aria compressa, per analogia l’ordinanza del 19 marzo
-19388 concernente l’impianto e l’esercizio dei recipienti a pressione;
+19389 concernente l’impianto e l’esercizio dei recipienti a pressione;
 
 d.
 
-per gli impianti di propulsione, l’ordinanza del 13 dicembre 19939 concernente i gas di scarico dei motori di battelli sulle acque svizzere;
+per gli impianti di propulsione, l’ordinanza del 13 dicembre 199310 concernente i gas di scarico dei motori di battelli sulle acque svizzere;
 
 e.
 
-per le installazioni, l’ordinanza del 21 agosto 196210 sulle norme edilizie;
+per le installazioni, l’ordinanza del 21 agosto 196211 sulle norme edilizie;
 
 f.
 
 per l’equipaggiamento dei battelli con fanali e apparecchi sonori, l’ordinanza
-dell’8 novembre 197811 sulla navigazione nelle acque svizzere.
+dell’8 novembre 197812 sulla navigazione nelle acque svizzere.
 
 Art. 8
 
@@ -191,21 +192,19 @@ Sorveglianza
 
 L’autorità competente sorveglia la costruzione, l’esercizio e la manutenzione dei
 battelli e delle installazioni.
-Art. 11
-
-Collaborazione
-
-Le imprese di navigazione sono tenute a fornire in ogni momento ai rappresentanti
-dell’autorità competente informazioni, a garantir loro il trasporto gratuito e il libero
-accesso ai battelli e alle installazioni nonché a coadiuvarli gratuitamente nelle loro
-ispezioni.
 
 8
+
 9
 10
 11
+12
 
-RS 832.312.12
+[CS 8 383; RU 1974 1381 n. II, 1999 704 n. II 30, 2006 2437 art. 8 n. 1. RU 2007 2943
+art. 17 cpv. 1 lett. a]. Vedi ora l’O del 15 giu. 2007 sull’utilizzo di attrezzature a pressione
+(RS 832.312.12).
+[CS 8 402; RU 2006 2437 art. 8 n. 2. RU 2007 2943 art. 17 cpv. 1 lett. b]. Vedi ora l’O
+del 15 giu. 2007 sull’utilizzo di attrezzature a pressione (RS 832.312.12).
 RS 747.201.3
 [RU 1962 942, 1997 2779 n. II 40. RU 2001 267 art. 32 lett. i]
 RS 747.201.1
@@ -213,9 +212,17 @@ RS 747.201.1
 3
 
 747.201.7
-Art. 12
+Art. 11
 
 Navigazione interna
+
+Collaborazione
+
+Le imprese di navigazione sono tenute a fornire in ogni momento ai rappresentanti
+dell’autorità competente informazioni, a garantir loro il trasporto gratuito e il libero
+accesso ai battelli e alle installazioni nonché a coadiuvarli gratuitamente nelle loro
+ispezioni.
+Art. 12
 
 Responsabilità delle imprese di navigazione
 
@@ -240,28 +247,25 @@ Obbligo di notifica delle imprese pubbliche di navigazione
 1 Le imprese pubbliche di navigazione presentano regolarmente all’Ufficio federale
 
 un rapporto sullo stato dei loro battelli e delle loro installazioni. Il Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni12 (Dipartimento) emana prescrizioni sul genere, sull’ampiezza e sullo scadenzario delle notificazioni da trasmettere.
-2 Per il rimanente si applica l’ordinanza del 28 giugno 200013 concernente le inchie-
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni13 (Dipartimento) emana prescrizioni sul genere, sull’ampiezza e sullo scadenzario delle notificazioni da trasmettere.
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200014 concernente le inchie-
 
-ste sugli infortuni.14
+ste sugli infortuni.15
 
 Capitolo 2: Approvazione dei piani
-Art. 1615
+Art. 1616
 
 Installazioni per la navigazione
 
 Le disposizioni della legge federale del 20 dicembre 1957 sulle ferrovie e
-dell’ordinanza del 2 febbraio 200016 sulla procedura d’approvazione dei piani di
+dell’ordinanza del 2 febbraio 200017 sulla procedura d’approvazione dei piani di
 impianti ferroviari sono applicabili per analogia alla procedura d’approvazione dei
-piani relativi alle costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e
-installazioni di terzi (impianti accessori).
-
-12
 13
 14
 15
-
 16
+
+17
 
 4
 
@@ -276,9 +280,11 @@ RS 742.142.1
 
 Costruzione dei battelli
 
-Art. 17
-
 747.201.7
+
+piani relativi alle costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e
+installazioni di terzi (impianti accessori).
+Art. 17
 
 Battelli
 
@@ -295,7 +301,7 @@ più volte nello stesso modo e per la medesima funzione l’autorità competente
 semplificare la procedura d’approvazione dei piani.
 
 Capitolo 3: Autorizzazione d’esercizio
-Art. 1817
+Art. 1818
 
 Principio
 
@@ -314,19 +320,12 @@ prova ad altre condizioni.
 3 L’ispezione
 
 d’ammissione, necessaria in virtù dell’articolo 96 dell’ordinanza
-dell’8 novembre 197818 sulla navigazione interna ai fini del rilascio della licenza di
+dell’8 novembre 197819 sulla navigazione interna ai fini del rilascio della licenza di
 navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza e delle disposizioni d’esecuzione.
-Art. 20
-
-Installazioni per la navigazione
-
-Effettuato il collaudo delle installazioni, l’Ufficio federale rilascia l’autorizzazione
-d’esercizio per le installazioni. Essa può essere vincolata a condizioni. Il collaudo
-può comprendere una prova pratica.
-
-17
 
 18
+
+19
 
 Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani
@@ -336,9 +335,16 @@ RS 747.201.1
 5
 
 747.201.7
-Art. 21
+Art. 20
 
 Navigazione interna
+
+Installazioni per la navigazione
+
+Effettuato il collaudo delle installazioni, l’Ufficio federale rilascia l’autorizzazione
+d’esercizio per le installazioni. Essa può essere vincolata a condizioni. Il collaudo
+può comprendere una prova pratica.
+Art. 21
 
 Trasformazioni
 
@@ -383,6 +389,9 @@ Stabilità
 1 La sufficiente stabilità del battello intatto (stabilità battello intatto) deve essere
 
 dimostrata notificando:
+
+6
+
 a.
 
 il momento di sbandamento dovuto allo spostamento laterale di persone;
@@ -391,21 +400,18 @@ b.
 
 il momento di sbandamento dovuto alla forza laterale del vento;
 
+Costruzione dei battelli
+
 c.
+
+747.201.7
 
 il momento di sbandamento dovuto alla forza centrifuga in seguito all’evoluzione del battello.
 
 2 La sufficiente stabilità del battello in caso di falla (stabilità in caso di falla) deve
 
 essere dimostrata per tutti gli stadi d’invasione compreso lo stadio finale.
-
-6
-
-Costruzione dei battelli
-
 Art. 25
-
-747.201.7
 
 Francobordo e distanza di sicurezza
 
@@ -449,7 +455,13 @@ posteriore.
 3 Occorre inoltre montare paratie stagne supplementari il cui numero e la cui posi-
 
 zione nel battello risultano dai requisiti della galleggiabilità in caso di falla.
+
+7
+
+747.201.7
 Art. 28
+
+Navigazione interna
 
 Posto del timoniere
 
@@ -460,12 +472,6 @@ installazioni necessarie per approdare e per salpare.
 2 Al posto del timoniere, all’altezza della testa del conducente, il livello di rumore
 dei battelli, in condizioni d’esercizio normali, non deve oltrepassare i 70 dB (A).
 3 L’illuminazione del battello non deve disturbare il conducente.
-
-7
-
-747.201.7
-
-Navigazione interna
 
 Sezione 2: Requisiti delle macchine
 Art. 29
@@ -507,6 +513,13 @@ Impianti per l’esaurimento della sentina
 1 I battelli devono essere equipaggiati con impianti di esaurimento della sentina che
 
 consentano di vuotare i compartimenti delimitati da paratie.
+
+8
+
+Costruzione dei battelli
+
+747.201.7
+
 2 Le
 
 pompe di sentina devono essere auto-aspiranti. Devono essere mantenute
@@ -523,12 +536,6 @@ Altri impianti
 
 Il Dipartimento emana disposizioni concernenti la costruzione, l’impiego e la sicurezza di altri impianti necessari all’esercizio del battello, come caldaie a vapore,
 impianti ad aria compressa, impianti elettrici e impianti analoghi.
-
-8
-
-Costruzione dei battelli
-
-747.201.7
 
 Sezione 3: Disposizioni speciali in materia di costruzione
 Art. 33
@@ -572,6 +579,11 @@ quantità pericolose di gas tossici o di fumo.
 2 È proibito l’impiego e l’immagazzinamento di combustibili liquidi con un punto
 
 d’infiammazione inferiore a 55°C a fini di riscaldamento, illuminazione o cucina.
+9
+
+747.201.7
+
+Navigazione interna
 
 Sezione 4: Attrezzatura
 Art. 37
@@ -584,13 +596,7 @@ cui sono adibiti.
 2 L’attrezzatura prescritta deve essere mantenuta pronta all’uso e sempre custodita a
 
 bordo in un luogo idoneo.
-
-9
-
-747.201.7
 Art. 38
-
-Navigazione interna
 
 Dispositivo dell’ancora
 
@@ -626,10 +632,22 @@ necessità possano essere raggiunti facilmente e in modo sicuro e che la loro di
 ausiliari vanno sottoposti regolarmente a lavori di manutenzione.
 3 L’effettivo minimo di mezzi di salvataggio individuali sui battelli ammonta al
 
-100 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione.19
+100 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione.20
 4 Il Dipartimento emana prescrizioni sul tipo di mezzi di salvataggio autorizzati e
 
-sulla composizione dell’effettivo totale.20
+sulla composizione dell’effettivo totale.21
+
+20
+21
+
+10
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+
+Costruzione dei battelli
+
+747.201.7
 
 Capitolo 5:
 Costruzione ed attrezzatura delle installazioni per la navigazione
@@ -639,20 +657,7 @@ Principio
 
 Le installazioni devono essere costruite in modo che quando sono usate correttamente e osservando la dovuta diligenza non mettano in pericolo la vita e la salute
 delle persone.
-
-19
-20
-
-10
-
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
-
-Costruzione dei battelli
-
 Art. 42
-
-747.201.7
 
 Impianti d’approdo
 
@@ -688,7 +693,28 @@ modo da garantire la sicurezza delle persone a bordo.
 
 re adeguatamente ridotto.
 3 Il Dipartimento stabilisce l’effettivo minimo dell’equipaggio sui battelli.
+4 All’equipaggio dei battelli delle imprese di navigazione titolari di una concessione
 
+federale si applicano per analogia gli articoli 14 e 15, i capitoli 4, 5 e 7 nonché
+l’articolo 41 capoverso 1 lettera a dell’ordinanza del 4 novembre 200922 sulle attività
+rilevanti per la sicurezza nel settore ferroviario. 23
+
+22
+23
+
+RS 742.141.2
+Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
+in vigore dal 1° gen. 2010 (RU 2009 5959).
+
+11
+
+747.201.7
+
+Navigazione interna
+
+5 Le persone designate dalle imprese di navigazione per i controlli della capacità di
+
+prestare servizio devono occupare una posizione direttiva nel settore della navigazione e disporre delle qualifiche corrispondenti.24
 Art. 45
 
 Conducente
@@ -699,6 +725,9 @@ quiete e all’ordine.
 2 L’autorità competente rilascia in base ad un esame teorico e pratico la licenza di
 
 condurre. Questa può essere vincolata a condizioni.
+3 Le imprese di navigazione titolari di una concessione federale notificano senza
+
+indugio all’Ufficio federale le modifiche degli effettivi dei conducenti di battello.25
 Art. 46
 
 Servizio di salvataggio e di sicurezza
@@ -711,12 +740,7 @@ sul servizio di salvataggio e di sicurezza, ad eseguire regolarmente esercitazio
 tenere un registro in merito.
 3 Il Dipartimento disciplina il servizio di salvataggio e di sicurezza.
 
-11
-
-747.201.7
 Art. 47
-
-Navigazione interna
 
 Impianti di segnalazione, di telecomunicazione e di navigazione
 
@@ -735,6 +759,20 @@ derla.
 2 Le imprese pubbliche di navigazione emanano norme per gli incroci dei loro bat-
 
 telli di linea in condizioni di scarsa visibilità. Qualora vi siano divergenze d’opinione, l’Ufficio federale decide definitivamente.
+
+24
+25
+
+12
+
+Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
+in vigore dal 1° gen. 2010 (RU 2009 5959).
+Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
+in vigore dal 1° gen. 2010 (RU 2009 5959).
+
+Costruzione dei battelli
+
+747.201.7
 
 Capitolo 7: Manutenzione
 Art. 49
@@ -768,28 +806,44 @@ proibire l’esercizio di tali battelli e ritirare la licenza di navigazione.
 impianti d’approdo che non offrono più sufficiente sicurezza. L’Ufficio federale può
 ordinare la chiusura di detti impianti.
 
-12
-
-Costruzione dei battelli
-
-747.201.7
-
-Capitolo 8: Norme completive e disposizioni penali21
+Capitolo 8: Norme completive e disposizioni penali26
 Art. 52
 
 Contratto di trasporto
 
 Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre
-198522 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
-198623.
-Art. 5324
+198527 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
+198628.
+
+26
+
+27
+
+28
+
+Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[RU 1986 1974, 1994 2290 n. V, 1995 3517 n. I 10 4093 all. n. 13, 1998 2856.
+RU 2009 5597 n. III]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
+(RS 745.1).
+[RU 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RU 2009 6025 art. 6].
+Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
+
+13
+
+747.201.7
+
+Navigazione interna
+
+Art. 5329
 Art. 54
 
 Disposizioni penali
 
 Le infrazioni alle prescrizioni della presente ordinanza e delle relative disposizioni
-d’esecuzione e decisioni sono punite giusta l’articolo 48 della legge federale del 3
-ottobre 1975 sulla navigazione interna.
+d’esecuzione e decisioni sono punite giusta l’articolo 48 della legge federale del
+3 ottobre 1975 sulla navigazione interna.
 
 Capitolo 9: Disposizioni finali
 Art. 55
@@ -801,44 +855,18 @@ Art. 56
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 9 agosto 197225 concernente la navigazione sottoposta
+1. L’ordinanza del 9 agosto 197230 concernente la navigazione sottoposta
 a concessione o a permesso è modificata come segue:
 Art. 1 cpv. 1
-...
+…
 Art. 29 a 47 e 56 cpv. 2
 Abrogati
-
-21
-
-22
-23
-24
-
-25
-
-Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-RS 742.40
-RS 742.401
-Abrogato dal n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-[RU 1972 1895, 1974 1976, 1987 1052 art. 52 lett. d, 1988 1223 art. 42 cpv. 2, 1994 1011
-art. 56 cpv. 1, 1996 146 n. I 8. RU 1999 721 art. 52 cpv. 1 lett. b]
-
-13
-
-747.201.7
-
-Navigazione interna
-
-2. L’ordinanza dell’8 novembre 197826 sulla navigazione sulle acque svizzere
-è modificata come segue:
+2. L’ordinanza dell’8 novembre 197831 sulla navigazione sulle acque svizzere è
+modificata come segue:
 Art. 42 a Rotta
-...
+…
 allegato 7, modello 3
-...
+…
 Art. 57
 
 Disposizioni transitorie
@@ -846,6 +874,25 @@ Disposizioni transitorie
 1 Le licenze di navigazione e i permessi di condurre rilasciati prima dell’entrata in
 
 vigore della presente ordinanza restano valevoli.
+
+29
+
+30
+31
+
+14
+
+Abrogato dal n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+[RU 1972 1895, 1974 1976, 1987 1052 art. 52 lett. d, 1988 1223 art. 42 cpv. 2, 1994 1011
+art. 56 cpv. 1, 1996 146 n. I 8. RU 1999 721 art. 52 cpv. 1 lett. b]
+RS 747.201.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Costruzione dei battelli
+
+747.201.7
+
 2 Le prescrizioni concernenti la costruzione e l’attrezzatura non sono in principio
 
 applicabili ai battelli che sono già in servizio all’entrata in vigore della presente
@@ -871,8 +918,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1994.
 
-26
+15
 
-14
+747.201.7
 
-RS 747.201.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+16
+
+Navigazione interna
