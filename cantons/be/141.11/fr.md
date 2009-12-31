@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129006/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ format: "pdf"
 5 mai 1980
 
 Décret
-sur les droits politiques (DDP)
+sur les droits politiques (DDP) [Teneur du 28. 3. 2006]
 Le Grand Conseil du canton de Berne,
 vu les articles 27, 2e alinéa, 30, 2e alinéa, 40e, 42, 2e alinéa, 45, 4e alinéa, et 49 de la loi du 5 mai 1980
 sur les droits politiques (LDP) [RSB 141.1], [Teneur du 20. 11. 2001]
 sur proposition du Conseil-exécutif,
 décrète:
-Art. 1 [Teneur du 13. 9. 2004]
+Art. 1 [Teneur du 28. 3. 2006]
 Champ d'application
 Le décret sur les droits politiques définit la procédure applicable aux élections des membres du Grand
-Conseil, du Conseil-exécutif, du Conseil des Etats, du Conseil du Jura bernois, ainsi qu’aux élections des
-autorités d’arrondissement et des autorités de district.
+Conseil, du Conseil-exécutif, du Conseil des Etats, du Conseil du Jura bernois ainsi qu’aux élections des
+autorités régionales et des autorités d’arrondissement.
 I. Election du Grand Conseil
 Art. 2
 Contenu des listes de candidats
@@ -60,11 +60,11 @@ de candidats doit comporter les coordonnées des personnes habilitées (mandatai
 
 Art. 4
 Délai et lieu de dépôt; droit de consulter les listes [Teneur du 20. 11. 2001]
-1 Les listes de candidats doivent être parvenues à la préfecture du cercle électoral au plus tard le 76e jour
+1 Les listes de candidats doivent être parvenues à la préfecture compétente pour le cercle électoral au
 
-(onzième lundi) précédant le scrutin. Dans les cercles électoraux regroupant plusieurs districts, les listes
-de candidats doivent être déposées à la préfecture désignée comme responsable (service central).
-[Teneur du 20. 11. 2001]
+plus tard le 76e jour (le onzième lundi) précédant le scrutin. Dans les cercles électoraux regroupant
+plusieurs arrondissements administratifs [Teneur du 17. 11. 2008] , les listes de candidats doivent être
+déposées à la préfecture désignée comme responsable (service central). [Teneur du 28. 3. 2006]
 2 Les électeurs du cercle électoral peuvent prendre connaissance des listes et des noms des signataires
 
 à ladite préfecture.
@@ -271,6 +271,10 @@ dans le cercle électoral; aucun nom ne peut y figurer plus d’une fois.
 
 de naissance, sa profession, son adresse et son lieu d’origine.
 
+3 Une photo-passeport récente de chaque candidat doit être jointe à la liste de candidats. [Introduit le 17.
+
+11. 2008]
+
 Art. 19b [Introduit le 18. 4. 2005]
 2. Signataires
 1 Chaque liste de candidats doit porter la signature manuscrite d’au moins 30 électeurs domiciliés dans le
@@ -304,56 +308,87 @@ Art. 19e [Introduit le 18. 4. 2005]
 5. Publication
 La Chancellerie d’Etat publie les noms des candidates et candidats dans la Feuille officielle du Jura
 bernois et dans les feuilles officielles d’avis.
-Art. 20
+Art. 20 [Teneur du 17. 11. 2008]
 Impression des bulletins électoraux [Teneur du 18. 4. 2005]
-1 La Chancellerie d’Etat fait imprimer seulement les bulletins électoraux officiels (sans impression).
+La Chancellerie d’Etat fait imprimer les bulletins électoraux officiels (sans impression).
+Art. 20a [Introduit le 17. 11. 2008]
+Présentation de la liste des candidatures
+1 Les personnes dont la candidature est proposée sont inscrites dans l’ordre suivant sur la liste, qui est
 
-[Teneur du 18. 4. 2005]
-2 L'emploi de bulletins non officiels comportant des noms imprimés de candidats est autorisé. Il est interdit
-
-de porter des noms sur les bulletins non officiels sans avoir demandé l'accord des personnes concernées.
-Le papier nécessaire à l'impression de ces bulletins doit être retiré au prix coûtant auprès de la
-Chancellerie d'Etat. Les bulletins ne doivent porter aucune inscription au verso et ne doivent en aucune
-manière se distinguer des bulletins officiels; ils doivent néanmoins être nettement désignés comme
-bulletins non officiels sur la partie imprimée et indiquer l'élection dont il s'agit. [Teneur du 20. 11. 2001]
-Art. 21
-Vote
-1. Manière de remplir le bulletin électoral
-1 Celui qui utilise un bulletin officiel peut y inscrire à la main autant de noms de personnes éligibles qu'il y
-
-a de membres de l'autorité à élire, chaque nom ne pouvant être inscrit qu'une fois.
-2 Celui qui utilise un bulletin non officiel peut y biffer des noms préimprimés; si le bulletin contient, dès
-
-l'origine ou à la suite de radiations, moins de noms qu'il y a de membres de l'autorité à élire, l'électeur peut
-inscrire, à la main, les noms de personnes éligibles en ne mentionnant chaque nom qu'une seule fois.
-Art. 22
-2. Bulletins nuls
-1 Les bulletins qui ne sont pas timbrés par le bureau électoral ne sont pas pris en considération.
-
-2 Les bulletins timbrés sont nuls
-
+jointe au matériel électoral:
 a
 
-s'ils n'ont pas été remplis ou modifiés à la main;
+d’abord les titulaires sortants, par ordre alphabétique,
 
 b
 
-s'ils contiennent des remarques portant atteinte à l'honneur ou sont marqués de signes;
+puis les candidats et candidates nouveaux, par ordre alphabétique.
+
+2 La liste présente la photo-passeport de chaque personne ainsi que les informations suivantes la
+
+concernant:
+a
+
+nom et prénoms,
+
+b
+
+année de naissance,
 
 c
 
-s'ils n'expriment pas clairement la volonté de l'électeur, en particulier si toutes les personnes sur
-lesquelles l'électeur porte un suffrage ne sont désignées qu'incomplètement.
+lieu de domicile,
 
-3 En outre, les bulletins non officiels sont nuls s'ils ne satisfont pas aux conditions de l'article 20, 2e alinéa.
+d
+
+le cas échéant, la mention «sortant» ou «sortante» et
+
+e
+
+le parti ou le groupement ayant proposé la candidature de la personne en question.
+
+3 La liste doit en outre porter l’indication selon laquelle seules sont éligibles les personnes figurant sur la
+
+liste.
+Art. 21 [Teneur du 17. 11. 2008]
+Vote
+1. Manière de remplir le bulletin électoral
+Il est autorisé d’inscrire à la main autant de noms de personnes éligibles qu’il y a de membres de l’autorité
+à élire, chaque nom ne pouvant être inscrit qu’une fois.
+Art. 22
+2. Bulletins nuls
+1 Les bulletins qui ne sont pas timbrés par le bureau électoral ne sont pas pris en considération.
+2 Les bulletins timbrés sont nuls [Alinéa 2 selon teneur du 17. 11. 2008]
+
+a
+
+s’ils ne sont pas officiels;
+
+b
+
+s’ils n’ont pas été remplis à la main;
+
+c
+
+s’ils contiennent un nombre de noms supérieur à celui des membres de l'autorité à élire;
+
+d
+
+s'ils contiennent des remarques portant atteinte à l'honneur ou sont marqués de signes;
+[Anciennes lettres b et c]
+
+e
+
+s'ils n'expriment pas clairement la volonté de l'électeur, en particulier si toutes les personnes sur
+lesquelles l'électeur porte un suffrage ne sont désignées qu'incomplètement. [Anciennes lettres b
+et c]
+
+3 ... [Abrogé le 17. 11. 2008]
 4 Pour le vote par correspondance, les motifs de nullité propres à ce mode sont réservés.
 
 Art. 23
 3. Suffrages nominatifs nuls
-1 Lorsqu'un bulletin électoral contient un nombre de noms supérieur à celui des membres de l'autorité à
-
-élire, les derniers noms sont biffés sur les bulletins officiels; sur les bulletins non officiels les derniers noms
-imprimés sont biffés.
+1 ... [Abrogé le 17. 11. 2008]
 2 Si un nom est porté plusieurs fois sur le même bulletin, les répétitions sont biffées.
 3 Sont également biffés les noms des personnes qui ne figurent sur aucune liste de candidats ou dont la
 
@@ -400,7 +435,6 @@ au sort (art. 37).
 Art. 25a [Introduit le 18. 4. 2005]
 2. Eligibilité
 Sont éligibles les personnes dont la candidature a été valablement proposée pour le premier tour ou pour
-
 le scrutin de ballottage.
 Art. 25b [Introduit le 18. 4. 2005]
 3. Retrait
@@ -442,6 +476,7 @@ des candidats sortants.
 candidature doit toutefois porter la signature d'au moins dix électeurs ou électrices domiciliés dans
 l'arrondissement administratif [Teneur du 28. 3. 2006] .
 Art. 28
+
 2. Mise au point [Teneur du 1. 9. 1998]
 La Chancellerie d'Etat examine et met au point les candidatures déposées. Les 1er et 2e alinéas de
 l'article 6 s'appliquent par analogie.
@@ -456,7 +491,6 @@ déclarées élues; les postes restants sont pourvus en application de l'article
 Art. 30
 Manque de candidatures
 Si, dans un arrondissement administratif [Teneur du 28. 3. 2006] , il n'y a pas de candidat qui remplisse les
-
 conditions de forme ou de délai pour se présenter à une élection, ou si, après la mise au point des
 candidatures, il y a moins de candidats que de sièges ou de charges à repourvoir, la procédure des
 articles 27 à 29 est renouvelée pour les sièges ou charges demeurés vacants. Cependant la date du
@@ -480,10 +514,40 @@ Scrutin
 3 La Chancellerie d'Etat publie les noms des personnes éligibles dans la Feuille officielle et dans les
 
 feuilles officielles d'avis. [Introduit le 1. 9. 1998]
-Art. 32 [Teneur du 1. 9. 1998]
+Art. 32 [Teneur du 17. 11. 2008]
 2. Préparation et déroulement [Teneur du 1. 9. 1998]
-Les articles 20 à 24 s'appliquent par analogie à la préparation et au déroulement du scrutin (impression et
-expédition des bulletins, manière de les remplir, détermination des résultats).
+1 Les articles 20 à 24 s’appliquent par analogie à la préparation et au déroulement du scrutin (impression
+
+et expédition des bulletins, manière de les remplir, détermination des résultats), sous réserve des
+dispositions ci-après.
+2 L’emploi de bulletins non officiels comportant des noms imprimés de candidats est autorisé. Les règles
+
+suivantes sont applicables:
+a
+
+Il est interdit de porter des noms sur les bulletins non officiels sans avoir demandé l’accord des
+personnes concernées.
+
+b
+
+Le papier nécessaire à l’impression de ces bulletins doit être retiré au prix coûtant auprès de la
+Chancellerie d’Etat.
+
+c
+
+Les bulletins ne doivent porter aucune inscription au verso et ne doivent en aucune manière se
+distinguer des bulletins officiels; ils doivent néanmoins être nettement désignés comme bulletins
+non officiels sur la partie imprimée et indiquer l’élection dont il s’agit.
+
+d
+
+Les bulletins électoraux qui ne répondent pas à ces règles sont nuls.
+
+3 Celui qui utilise un bulletin non officiel peut y biffer des noms préimprimés; si le bulletin contient, dès
+
+l’origine ou à la suite de radiations, moins de noms qu’il y a de membres de l’autorité à élire, les noms de
+personnes éligibles peuvent être inscrits à la main, chaque nom ne pouvant être inscrit qu’une fois.
+
 Art. 32a [Introduit le 1. 9. 1998]
 Scrutin de ballottage
 1. Eligibilité
@@ -511,10 +575,9 @@ Lorsqu'une seule candidature valable a été déposée pour chacun des mandats �
 IIIa. Election des présidents de tribunal des juges et des membres-suppléants des tribunaux
 d'arrondissement [Titre indroduit le 16. 3. 1995]
 Art. 33 [Teneur du 16. 3. 1995]
-
 Compétence
-Le préfet du district dans lequel le tribunal d'arrondissement a son siège est compétent pour organiser
-l'élection des présidents de tribunal, des juges et des membres-suppléants du tribunal d'arrondissement.
+Le préfet de l’arrondissement administratif [Teneur du 28. 3. 2006] dans lequel le tribunal d'arrondissement
+a son siège est compétent pour organiser l'élection des présidents de tribunal, des juges et des membressuppléants du tribunal d'arrondissement.
 Art. 34 [Teneur du 16. 3. 1995]
 Fixation de la date des élections
 1 Les élections de renouvellement général sont fixées par le Conseil-exécutif conformément à l'article 45
@@ -531,14 +594,15 @@ les postes à temps partiel, et le taux d'occupation prévu pour chaque poste do
 
 Art. 35 [Teneur du 16. 3. 1995]
 Dépôt des candidatures
-1 Toutes les candidatures doivent avoir été déposées à la préfecture du siège du tribunal au plus tard le
+1 Toutes les candidatures doivent avoir été déposées à la préfecture de l’arrondissement administratif
 
-soixante-deuxième jour (le neuvième lundi) précédant le scrutin. [Teneur du 1. 9. 1998]
+dans lequel le tribunal d’arrondissement a son siège [Teneur du 28. 3. 2006] au plus tard le soixantedeuxième jour (le neuvième lundi) précédant le scrutin. [Teneur du 1. 9. 1998]
 2 La candidature de président du tribunal doit porter la mention «à plein temps» ou «à temps partiel» et, le
 
 cas échéant, le taux d'occupation. Il n'est pas possible de se porter candidat en même temps pour un
 poste à plein temps et pour un poste à temps partiel, ni pour plusieurs postes à temps partiel ayant des
 taux d'occupation différents. [Teneur du 6. 6. 2000]
+
 3 Les candidats doivent confirmer par écrit qu'ils acceptent de se présenter à l'élection, exception faite des
 
 candidats sortants qui se représentent avec un taux d'occupation inchangé. [Teneur du 6. 6. 2000]
@@ -605,6 +669,7 @@ conditions prévues par la législation sur l'organisation judiciaire. [Anciens 
 de l'article 35 ne peut plus s'en prévaloir au moment du scrutin. [Anciens alinéas 2 et 3]
 Art. 36d [Introduit le 16. 3. 1995]
 2. Publication
+
 1 La préfecture publie les noms des personnes éligibles dans la Feuille officielle ainsi que dans les feuilles
 
 officielles d'avis ou d'une manière conforme à l'usage local. [Teneur du 1. 9. 1998]
@@ -614,9 +679,9 @@ affaires ecclésiastiques de ce qu'un scrutin public aura lieu au moins 54 jours
 celui-ci.
 Art. 36e [Introduit le 16. 3. 1995]
 3. Impression et expédition des bulletins, manière de remplir ces derniers
-1 Les articles 20 à 23 s'appliquent par analogie à l'impression et à l'expédition des bulletins ainsi qu'à la
+1 L’article 32 s’applique par analogie, sous réserve de dispositions divergentes, [Teneur du 17. 11. 2008] à
 
-manière de les remplir. [Teneur du 6. 6. 2000]
+l'impression et à l'expédition des bulletins ainsi qu'à la manière de les remplir. [Teneur du 6. 6. 2000]
 2 Pour l'élection des présidents du tribunal, des bulletins officiels distincts indiquant le taux d'occupation
 
 prévu seront utilisés pour les postes à plein temps et pour les postes à temps partiel. Les bulletins non
@@ -667,6 +732,7 @@ Survenance de motifs d'incompatibilité et d'exclusion
 personne est élue alors qu'elle exerce déjà une charge incompatible avec la nouvelle, le Conseil-exécutif
 lui fixe un délai pour qu'elle déclare quelle élection elle accepte ou quelle charge elle entend exercer.
 Faute d'une telle déclaration, il est procédé à un tirage au sort.
+
 2 Lorsque plusieurs personnes sont simultanément élues membres d'une autorité de l'Etat où elles ne
 
 peuvent siéger conjointement, le Conseil-exécutif leur fixe un délai pour démissionner; si plus d'une de ces
@@ -696,7 +762,6 @@ BL 1987/65; en vigueur dès le 1. 7. 1987
 22.6.1993 D
 BL 1993/431; en vigueur dès le 1. 1. 1994
 16.3.1995 D
-
 ROB 95–68 (art. 29); D sur l'organisation des autorités judiciaires et du Ministère public; en vigueur dès le
 1. 1. 1997 [ACE no2348 du 6. 9. 1995]
 1.9.1998 D
@@ -712,3 +777,6 @@ ROB 05–44; en vigueur dès le 1. 1. 2006
 ROB 05–75; en vigueur dès le 1. 1. 2006
 28.3.2006 D
 ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2009
+[ACE no 2008 du 3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
+17.11.2008 D
+ROB 09–89; en vigueur dès le 1. 1. 2010
