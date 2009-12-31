@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordinanza del 5 dicembre 2003 sull'equipaggiamento personale dei militari (OEPM)"
 short: "OEPM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.10
 
 (OEPM)
-del 5 dicembre 2003 (Stato 5 dicembre 2006)
+del 5 dicembre 2003 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3, 113, 114 capoverso 3 nonché 150 capoverso 1
@@ -168,48 +168,51 @@ in caso di domicilio all’estero in prossimità del confine svizzero.
 
 2 Le spese di viaggio e di trasporto sono a carico dei militari.
 
-Art. 78
+Art. 6a8
+
+Deposito dell’arma personale
+
+1 L’arma
+
+personale può essere depositata gratuitamente, senza indicare motivi,
+presso un centro logistico o un punto di ristabilimento della BLEs.
+
+2 Il
+
+militare è responsabile del ritiro tempestivo dell’arma depositata in vista
+dell’adempimento degli obblighi fuori del servizio in relazione con l’arma personale
+o prima dell’entrata in servizio per un servizio militare.
+
+3 Le spese di viaggio e di trasporto sono a carico del militare.
+
+Art. 79
 
 Ritiro cautelativo dell’arma personale
 
-1 Se vi sono segni o indizi concreti che un militare possa mettere in pericolo se
+1 Se vi sono segni o indizi che un militare possa mettere in pericolo se stesso o terzi
 
-stesso o terzi con l’arma oppure se vi sono altri segni o indizi di un incombente
-abuso dell’arma personale, quest’ultima può essere ritirata in via cautelativa dal
-comando di circondario competente oppure essere depositata dal militare o da terzi
-presso la BLEs.
-2 Lo Stato maggiore di condotta dell’esercito decide entro dodici mesi se l’arma è
+con l’arma oppure se vi sono altri segni o indizi di un incombente abuso dell’arma
+personale, il comandante di circondario ordina il ritiro cautelativo dell’arma personale. Egli può incaricare il corpo di polizia cantonale di ritirare, alla sua attenzione,
+l’arma personale.
+2 Le autorità della Confederazione, dei Cantoni e dei Comuni nonché i medici e gli
 
-definitivamente ritirata o riconsegnata al militare.
-Art. 8
+psicologi curanti o incaricati di una perizia che vengono a conoscenza di segni o
+indizi giusta il capoverso 1 ne informano senza indugio lo Stato maggiore di condotta dell’esercito o il Servizio medico militare. I militari possono comunicare le
+pertinenti informazioni al loro comandante. In casi giustificati, quest’ultimo avvia
+immediatamente i provvedimenti necessari.
+3 Se viene a conoscenza di segni o indizi giusta il capoverso 1, lo Stato maggiore di
 
-Ritiro dell’equipaggiamento in caso di trascuratezza o abuso
-
-1 I militari che trascurano il loro equipaggiamento o parti di esso oppure ne abusano
-
-sono segnalati dalla BLEs al comando di circondario competente per il luogo di
-domicilio del colpevole.9
-2 Dopo aver esaminato i fatti, il comando di circondario ordina, se del caso, il ritiro
-
-dell’equipaggiamento e il suo deposito.10
-3 Se
-
-vi è stato un abuso dell’arma personale, lo Stato maggiore di condotta
-dell’esercito decide in merito al ritiro definitivo.
-
+condotta dell’esercito, indicando per scritto i motivi, può incaricare il comandante di
+circondario del ritiro cautelativo dell’arma personale.
 7
 8
 9
-10
 
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4791).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
+Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6503).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
 
 3
 
@@ -217,6 +220,28 @@ Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2
 
 Equipaggiamento
 
+4 Indicando i motivi, anche terzi che hanno accesso all’arma personale possono, in
+
+caso di segni o indizi giusta il capoverso 1, consegnarla a un centro logistico o a un
+punto di ristabilimento della BLEs oppure alla polizia in vista del deposito cautelativo.
+5 Lo Stato maggiore di condotta dell’esercito decide se l’arma viene ritirata definiti-
+
+vamente oppure riconsegnata al militare.
+Art. 8
+
+Ritiro dell’equipaggiamento in caso di trascuratezza o abuso
+
+1 I militari che trascurano il loro equipaggiamento o parti di esso oppure ne abusano
+
+sono segnalati dalla BLEs al comandante di circondario competente per il luogo di
+domicilio del colpevole.10
+2 Dopo aver esaminato i fatti, il comando di circondario ordina, se del caso, il ritiro
+
+dell’equipaggiamento e il suo deposito.11
+3 Se
+
+vi è stato un abuso dell’arma personale, lo Stato maggiore di condotta
+dell’esercito decide in merito al ritiro definitivo.
 Art. 9
 
 Controllo dell’equipaggiamento
@@ -242,7 +267,22 @@ merito alla cessione in proprietà degli oggetti d’equipaggiamento.
 3 Il DDPS stabilisce quali altri oggetti possono essere esclusi dalla cessione in pro-
 
 prietà.
-Art. 1111
+
+10
+11
+
+4
+
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4791).
+
+Equipaggiamento personale dei militari – O
+
+Art. 1112
+
+514.10
 
 Cessione del fucile d’assalto
 
@@ -252,27 +292,18 @@ a.
 
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 
-b.
-
-negli ultimi tre anni hanno effettuato almeno due esercizi federali a 300 m e
-li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni militari;
-
+b.13 negli ultimi tre anni hanno effettuato due volte il programma obbligatorio a
+300 m e due volte il tiro in campagna a 300 m e li hanno fatti iscrivere nel
+libretto di tiro o nel libretto delle prestazioni militari;
 c.
 
 non vi sono motivi medici d’inabilità al servizio che si oppongono alla cessione del fucile d’assalto. Il DDPS designa i pertinenti motivi d’inabilità al
 servizio;
 
-d.12 confermano per scritto che non sussistono motivi d’impedimento ai sensi
-dell’articolo 8 capoverso 2 della legge sulle armi del 20 giugno 199713.
+d.14 presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199715 sulle armi.
 2 Chi adempie le condizioni di cui al capoverso 1, contro pagamento di un contributo
 riceve in proprietà il fucile d’assalto con il quale è stato equipaggiato nella scuola
 reclute. Il contributo ammonta a:
-
-11
-12
-13
-
-4
 
 a.
 
@@ -282,19 +313,10 @@ b.
 
 100 franchi per il fucile d’assalto 90.
 
-Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-RS 514.54
-
-Equipaggiamento personale dei militari – O
-
-514.10
-
 3 Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da
 
-fuoco semiautomatica per il tiro colpo per colpo.14
-4 Le indicazioni fornite dai militari possono essere verificate.15
+fuoco semiautomatica per il tiro colpo per colpo.16
+4 ...17
 
 Art. 12
 
@@ -306,16 +328,47 @@ a.
 
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 
-b.16
+b.18
 
 non vi sono motivi medici d’inabilità al servizio che si oppongono alla cessione della pistola. Il DDPS designa i pertinenti motivi d’inabilità al servizio;
 
-c.17 confermano per scritto che non sussistono motivi d’impedimento ai sensi
-dell’articolo 8 capoverso 2 della legge sulle armi del 20 giugno 199718.
-2 La pistola è ceduta ai militari contro pagamento di un contributo di 30 franchi.19
-3 Le indicazioni fornite dai militari possono essere verificate.20
+c.19 presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199720 sulle armi.
 
-Art. 1321
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2010
+(RU 2006 4791).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
+RS 514.54
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4791).
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
+dell'O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
+Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
+RS 514.54
+
+5
+
+514.10
+
+Equipaggiamento
+
+2 La pistola è ceduta ai militari contro pagamento di un contributo di 30 franchi.21
+3 ...22
+
+Art. 1323
 Art. 14
 
 Registrazione
@@ -327,9 +380,9 @@ a.
 
 cognome e nome dell’avente diritto;
 
-b.
+b.24
 
-numero AVS;
+numero d’assicurato AVS;
 
 c.
 
@@ -346,34 +399,7 @@ anno della cessione.
 2 I dati sono conservati per almeno dieci anni.
 3 L’arma è contrassegnata come proprietà privata mediante una «P».
 
-14
-15
-16
-17
-18
-19
-20
-21
-
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-RS 514.54
-Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1413).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4791).
-
-5
-
-514.10
 Art. 15
-
-Equipaggiamento
 
 Diritto applicabile
 
@@ -387,6 +413,14 @@ Art. 16
 Esecuzione
 
 Il DDPS emana prescrizioni completive ed esecutive concernenti segnatamente:
+
+21
+22
+23
+24
+
+6
+
 a.
 
 l’entità e le caratteristiche nonché la consegna e il ritiro dell’equipaggiamento personale;
@@ -404,7 +438,18 @@ d.
 l’uso di oggetti d’equipaggiamento in altre organizzazioni e nell’ambito
 dell’istruzione fuori del servizio;
 
+Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1413).
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
+dell'O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
+Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4791).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
+
+Equipaggiamento personale dei militari – O
+
 e.
+
+514.10
 
 la vendita di oggetti d’equipaggiamento ai militari.
 
@@ -412,15 +457,21 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 ottobre 199522 sull’equipaggiamento personale (OEper) è abrogata.
+L’ordinanza del 25 ottobre 199525 sull’equipaggiamento personale (OEper) è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-22
-
-6
+25
 
 [RU 1995 5194, 1997 2626, 2002 8]
+
+7
+
+514.10
+
+8
+
+Equipaggiamento

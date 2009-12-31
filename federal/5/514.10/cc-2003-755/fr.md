@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM)"
 short: "OEPM"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’équipement personnel des militaires
 514.10
 
 (OEPM)
-du 5 décembre 2003 (Etat le 5 décembre 2006)
+du 5 décembre 2003 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 110, al. 3, 113, 114, al. 3, et 150, al. 1, de la loi fédérale
@@ -78,7 +78,7 @@ Maintenance, dépôt et reprise
 
 Art. 2
 
-Équipement pour l’entrée en service
+Equipement pour l’entrée en service
 
 1 Les militaires sont tenus d’entrer en service avec un équipement complet, propre et
 
@@ -170,47 +170,49 @@ s’il réside à l’étranger à proximité de la frontière.
 
 2 Les frais de voyage et de transport sont à la charge du militaire.
 
-Art. 78
+Art. 6a8
+
+Dépôt de l’arme personnelle
+
+1 Le militaire peut déposer gratuitement et sans avoir à motiver sa décision son arme
+
+personnelle dans un centre logistique ou dans un centre de rétablissement de la BLA.
+2 Il est de sa responsabilité de récupérer à temps l’arme déposée pour accomplir les
+
+devoirs hors du service liés à l’arme personnelle ou avant d’entrer en service.
+3 Les frais de voyage et de transport sont à sa charge.
+
+Art. 79
 
 Reprise préventive de l’arme personnelle
 
-1 Si un militaire donne des raisons de croire qu’il pourrait représenter, avec son
+1 Si des éléments donnent à penser qu’un militaire pourrait constituer un danger pour
 
-arme, un danger pour lui-même ou pour des tiers, ou qu’il pourrait en faire un usage
-abusif, le commandement d’arrondissement compétent peut la lui reprendre à titre
-préventif; le militaire lui-même ou encore une tierce personne peut aussi déposer
-l’arme auprès de la BLA.
-2 Il incombe à l’État-major de conduite de l’armée de décider, dans les douze mois,
+lui-même ou pour autrui, ou s’il y a d’autres indications d’un usage abusif de son
+arme personnelle, le commandant d’arrondissement ordonne la reprise à titre préventif de l’arme. Il peut charger le corps de police cantonal de s’en saisir pour la lui
+remettre.
+2 Les autorités fédérales, cantonales et communales ainsi que les médecins et psy-
 
-si l’arme doit être définitivement conservée ou si elle peut être restituée au militaire.
-Art. 8
+chologues traitants ou experts doivent, s’ils ont connaissance d’éléments tels que
+ceux visés à l’al. 1, en informer immédiatement l’Etat-major de conduite de l’armée
+ou le Service médico-militaire. Les militaires qui en ont connaissance peuvent
+s’adresser à leur commandant. Celui-ci prend immédiatement les mesures qui
+s’imposent.
+3 L’Etat-major de conduite de l’armée peut, s’il a connaissance d’éléments tels que
 
-Reprise de l’équipement en cas de négligence ou d’usage abusif
-
-1 La BLA signale les militaires qui négligent tout ou partie de leur équipement, ou
-
-qui en font un usage abusif, au commandement d’arrondissement compétent pour le
-domicile de la personne fautive.9
-2 Le commandement d’arrondissement examine les faits et ordonne, le cas échéant,
-
-la reprise de l’équipement et son dépôt.10
-3 Si c’est l’arme personnelle qui a fait l’objet d’un usage abusif, la décision quant à
-
-une reprise définitive incombe à l’État-major de conduite de l’armée.
+ceux visés à l’al. 1, ordonner au commandant d’arrondissement de procéder à la
+reprise préventive de l’arme personnelle; il doit motiver sa décision par écrit.
 
 7
 8
 9
-10
 
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
+Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
 
 3
 
@@ -218,6 +220,28 @@ Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er
 
 Equipement
 
+4 Un tiers ayant connaissance d’éléments tels que ceux visés à l’al. 1 et ayant accès à
+
+l’arme personnelle du militaire peut, à titre préventif, déposer celle-ci dans un centre
+logistique ou dans un magasin de rétablissement de la BLA ou la remettre à la
+police, en indiquant les raisons.
+5 L’Etat-major de conduite de l’armée décide s’il y a lieu de conserver l’arme défini-
+
+tivement ou de la restituer au militaire.
+Art. 8
+
+Reprise de l’équipement en cas de négligence ou d’usage abusif
+
+1 La BLA signale les militaires qui négligent tout ou partie de leur équipement, ou
+
+qui en font un usage abusif, au commandant d’arrondissement compétent pour le
+domicile de la personne fautive. 10
+2 Le commandement d’arrondissement examine les faits et ordonne, le cas échéant,
+
+la reprise de l’équipement et son dépôt.11
+3 Si c’est l’arme personnelle qui a fait l’objet d’un usage abusif, la décision quant à
+
+une reprise définitive incombe à l’État-major de conduite de l’armée.
 Art. 9
 
 Contrôle de l’équipement
@@ -248,7 +272,22 @@ militaires qui font l’objet d’une procédure d’exclusion au moment de leur
 3 Le DDPS fixe quels autres objets peuvent être exceptés de la cession en toute pro-
 
 priété.
-Art. 1111
+
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+
+Equipement personnel des militaires - O
+
+Art. 1112
+
+514.10
 
 Cession du fusil d’assaut
 
@@ -258,31 +297,21 @@ a.
 
 s’il a droit à tout ou partie de son équipement conformément à l’art. 10;
 
-b.
-
-s’il a accompli au moins deux programmes fédéraux à 300 m au cours des
-trois dernières années et s’il les a fait inscrire dans le livret de tir ou dans le
-livret de performances militaires;
-
+b.13 s’il a accompli deux programmes de tir obligatoire à 300 m et deux tirs en
+campagne à 300 m au cours des trois dernières années et s’il les a fait inscrire dans le livret de tir ou dans le livret de performances militaires;
 c.
 
 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
 sont les motifs médicaux d’inaptitude au service;
 
-d.12 s’il atteste par écrit qu’il n’y a aucun motif d’empêchement selon l’art. 8,
-al. 2, de la loi du 20 juin 1997 sur les armes13.
+d.14 s’il présente un permis d’acquisition valable pour le fusil d’assaut selon
+l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes15, les accessoires
+d’armes et les munitions.
 2 Le militaire qui remplit les conditions mentionnées à l’al. 1 reçoit en toute pro-
 
 priété, contre le versement d’une indemnité, le fusil d’assaut avec lequel il a été
 équipé pendant l’école de recrues. Le montant de l’indemnité est de:
-
-11
-12
-13
-
-4
-
 a.
 
 60 francs pour le fusil d’assaut 57;
@@ -291,19 +320,10 @@ b.
 
 100 francs pour le fusil d’assaut 90.
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-RS 514.54
-
-Equipement personnel des militaires - O
-
-514.10
-
 3 Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-
 
-automatique au tir coup par coup.14
-4 Les indications du militaire peuvent faire l’objet d’un contrôle.15
+automatique au tir coup par coup.16
+4 ...17
 
 Art. 12
 
@@ -317,19 +337,47 @@ a.
 si le bénéficiaire a droit à tout ou partie de son équipement conformément à
 l’art. 10;
 
-b.16 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
+b.18 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété du pistolet. Il incombe au DDPS de désigner quels sont les
 motifs médicaux d’inaptitude au service;
-c.17 s’il atteste pas écrit qu’il n’y a aucun motif d’empêchement selon l’art. 8,
-al. 2, de la loi du 20 juin 1997 sur les armes18.
+
+12
+13
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2010
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
+RS 514.54
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l'O du
+27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+
+5
+
+514.10
+
+Equipement
+
+c. 19 s’il présente un permis d’acquisition d’armes valable pour le pistolet selon
+l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes20, les accessoires
+d’armes et les munitions.
 2 Le
 
 pistolet est remis au militaire contre le versement d’une indemnité de
-30 francs.19
+30 francs.21
 
-3 Les indications du militaire peuvent faire l’objet d’un contrôle.20
+3 ...22
 
-Art. 1321
+Art. 1323
 Art. 14
 
 Consignation
@@ -337,24 +385,11 @@ Consignation
 1 Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la BLA consi-
 
 gne par écrit:
-
-14
-15
-16
-17
-18
-19
-20
-21
-
 a.
 
 le nom et le prénom du bénéficiaire;
 
-b.
-
-son numéro AVS;
-
+b.24 son numéro d'assuré AVS;
 c.
 
 son adresse;
@@ -366,26 +401,6 @@ le numéro de l’arme;
 e.
 
 l’année de la cession.
-
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-RS 514.54
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4791).
-Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4791).
-
-5
-
-514.10
-
-Equipement
 
 2 Les données sont conservées pendant au moins dix ans.
 3 L’arme est estampillée d’un «P» signifiant «Propriété privée».
@@ -408,6 +423,30 @@ Exécution
 
 Le DDPS est chargé d’édicter les prescriptions complémentaires et les prescriptions
 d’exécution concernant notamment:
+19
+20
+21
+22
+23
+24
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
+RS 514.54
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l'O du
+27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
+Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6503).
+
+Equipement personnel des militaires - O
+
+514.10
+
 a.
 
 la composition et la nature de l’équipement personnel ainsi que les principes
@@ -434,7 +473,7 @@ Art. 17
 
 Abrogation du droit antérieur
 
-L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)22 est
+L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)25 est
 abrogée.
 Art. 18
 
@@ -442,8 +481,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-22
-
-6
+25
 
 [RO 1995 5194, 1997 2626, 2002 8]
+
+7
+
+514.10
+
+8
+
+Equipement
