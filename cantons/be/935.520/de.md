@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99554/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -188,19 +188,14 @@ Den Aufsichtsbehörden sind auf Verlangen während und nach der Durchführung de
 Kontrolle notwendigen Unterlagen vorzulegen. Sie sind befugt, jederzeit Einsicht in die Bücher zu nehmen.
 1.2 Tombolas und Lottos
 1.2.1 Gemeinsame Bestimmungen
-Art. 15
-Verfahren
-1 Das Gesuch um Bewilligung einer Tombola oder eines Lottos ist rechtzeitig, mindestens aber zwei
+Art. 15 [Fassung vom 14. 10. 2009]
+Grundsatz
+1 Tombolas und Lottos können ohne Bewilligung durchgeführt werden.
+2 Die Erträge aus Tombolas und Lottos dürfen nur für gemeinnützige und wohltätige Zwecke eingesetzt
 
-Monate vor dem Anlass auf dem amtlichen Formular bei der zuständigen Gemeindebehörde [Fassung vom
-17. 10. 2007] des Veranstaltungsorts einzureichen.
-2 Die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] überweist das Gesuch mit ihrem
-
-Mitbericht dem Regierungsstatthalteramt zum Entscheid.
-3 Die Bewilligung wird durch die Bewilligungsbehörde eröffnet. Diese setzt gleichzeitig die Gebühr für ihre
-
-Verrichtungen fest und bezieht die Abgabe des Kantons und der Gemeinde.
-4 Die Bewilligung kann mit Auflagen und Bedingungen versehen werden.
+werden.
+3 ... [Aufgehoben am 14. 10. 2009]
+4 ... [Aufgehoben am 14. 10. 2009]
 
 Art. 16
 Verkauf der Lose und Karten
@@ -212,6 +207,7 @@ Gewinne
 
 Gutscheine sowie lebende Tiere dürfen nicht als Gewinne abgegeben werden.
 3 Der Wert der Gewinne bemisst sich nach ihrem Marktpreis.
+
 4 Die Abgabe von Warengewinnen in Form von Gutscheinen darf nicht von Bedingungen und Auflagen
 
 abhängig gemacht werden. Eine angemessene Beschränkung ihrer Gültigkeitsdauer ist hingegen möglich.
@@ -220,84 +216,23 @@ Art. 18
 Gleichgestellte Veranstaltungen
 Als Tombola gelten insbesondere auch Zwirbeln, Redlet, Glücksrad.
 Art. 19
-Gesuch
-1 Das Gesuch um Bewilligung einer Tombola hat insbesondere zu enthalten
-
-a
-
-die erforderlichen Angaben zur Veranstalterin bzw. zum Veranstalter der Tombola (Name, Sitz,
-Zweck usw.),
-
-b
-
-die Angabe des Zwecks, für den der Ertrag der Tombola verwendet werden soll,
-
-c
-
-die Plansumme, die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl
-Treffer,
-
-d
-
-den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem die Tombola durchgeführt
-werden soll,
-
-e
-
-die Art der Durchführung der Ziehung,
-
-f
-
-den Ort und den Zeitpunkt der Ausgabe der Gewinne,
-
-g
-
-die Bezeichnung der Personen, welche die Verantwortung für die richtige Durchführung der
-Tombola übernehmen.
-
-2 Dem Gesuch sind auf Verlangen der Bewilligungsbehörde weitere Unterlagen beizulegen.
-3 Für Tombolas mit einer Plansumme bis zu 10 000 Franken kann die Polizei- und Militärdirektion eine
-
-vereinfachte Lösung schaffen und generell auf einzelne Angaben oder Unterlagen verzichten.
+... [Aufgehoben am 14. 10. 2009]
 Art. 20
 Verkauf
 Der Verkauf von Tombolalosen darf nicht verknüpft werden mit dem Verkauf von Eintrittskarten und dem
 Verkauf von Produkten oder Dienstleistungen.
-Art. 21
-Mitwirkung von Gemeindeangestellten
-Die Bewilligungsbehörde kann die Mitwirkung einer oder eines Angestellten der Gemeindeverwaltung bei
-der Ausgabe der Gewinne vorschreiben.
+Art. 21 bis 23
+... [Aufgehoben am 14. 10. 2009]
 1.2.3 Lottos
-Art. 22
-Übersättigung an Lottoveranstaltungen
-Für Gemeinden, in denen eine Übersättigung an Lottoveranstaltungen zu befürchten ist, kann die
-Bewilligungsbehörde auf Antrag der zuständigen Gemeindebehörde [Fassung vom 17. 10. 2007] einen
-Turnus für die Erteilung von Lottobewilligungen festsetzen.
-Art. 23
-Gesuch
-Das Gesuch um Bewilligung einer Lottoveranstaltung hat insbesondere zu enthalten
-a
-
-die erforderlichen Angaben zur Veranstalterin bzw. zum Veranstalter der Lottoveranstaltung
-(Name, Sitz, Zweck, leitende Organe und deren Zusammensetzung),
-
-b
-
-die Angabe des Zwecks, für den der Ertrag der Lottoveranstaltung verwendet werden soll,
-
-c
-
-den Ort und den Zeitpunkt der Lottoveranstaltung.
-
 Art. 24
 Lottokarten
 Die Teilnahme an Lottoveranstaltungen erfolgt über Lottokarten.
 1.3 Abgaben
 Art. 25
-Abgaben für Lotterien nach eidgenössischem Recht und Tombolas
-1 Die Veranstalterinnen und Veranstalter von Lotterien nach eidgenössischem Recht und von Tombolas
+Abgaben für Lotterien nach eidgenössischem Recht [Fassung vom 14. 10. 2009]
+1 Die Veranstalterinnen und Veranstalter von Lotterien [Fassung vom 14. 10. 2009] nach eidgenössischem
 
-haben folgende Abgabe zu leisten:
+Recht haben folgende Abgabe zu leisten:
 Plansumme
 
 Abgabe
@@ -385,19 +320,16 @@ Die Interkantonale Landeslotterie hat eine jährliche Abgabe von 2,5 Prozent der
 Kanton Bern getätigten Umsätze zu leisten. Ist die Gewinnquote höher als 50 Prozent, beträgt die Abgabe
 fünf Prozent des Bruttospielertrags.
 Art. 27
-Abgaben für Lottos
-Die Veranstalterinnen und Veranstalter von Lottos haben pro Spieltag eine Grundabgabe von 50 Franken
-
-und pro Lotto-Sitzplatz eine Abgabe von 80 Rappen, abgerundet in Stufen von jeweils 5 Franken, zu
-leisten.
+... [Aufgehoben am 14. 10. 2009]
 Art. 28
 Bezug der Abgaben
 1 Die Interkantonale Landeslotterie und die Sport-Toto-Gesellschaft überweisen die Abgabe jährlich der
 
 Polizei- und Militärdirektion, sobald die Gesellschaftsorgane die Jahresrechnung genehmigt haben.
-2 Die Veranstalterinnen und Veranstalter von Lotterien nach eidgenössischem Recht, von Tombolas und
+2 Die Veranstalterinnen und Veranstalter von Lotterien nach eidgenössischem Recht [Fassung vom 14. 10.
 
-von Lottos haben die Abgabe spätestens 30 Tage nach dem Ende des Losverkaufs oder des
+2009] haben die Abgabe spätestens 30 Tage nach dem Ende des Losverkaufs oder des
+
 Unterhaltungsanlasses der Bewilligungsbehörde zu überweisen.
 3 Die Veranstalterinnen und Veranstalter von ausserkantonalen Lotterien haben die Abgabe spätestens
 
@@ -405,7 +337,7 @@ Unterhaltungsanlasses der Bewilligungsbehörde zu überweisen.
 4 Bei verspäteten Zahlungen ist ein Verzugszins zu dem für die direkten Kantons- und Gemeindesteuern
 
 geltenden Satz zu leisten.
-5 Ergibt die Kontrolle der Abrechnung, dass die in der Bewilligung veranlagte oder die durch die Inhaberin
+5 Er gibt die Kontrolle der Abrechnung, dass die in der Bewilligung veranlagte oder die durch die Inhaberin
 
 oder den Inhaber der Bewilligung berechnete Abgabe zu niedrig oder zu hoch ist, erlässt die
 Bewilligungsbehörde eine besondere Abgabeverfügung.
@@ -432,6 +364,7 @@ negativen Saldo aus, so sind Passivzinsen gemäss dem für den Kanton Bern gült
 
 Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV) [BSG 621.1]
 gelten sinngemäss.
+
 3 Die Geschäftsvorfälle sind auf geeignete Weise aufzuzeichnen. In der Staatsrechnung wird ein
 
 Kontokorrent-Konto für den Lotteriefonds und den Fonds für kulturelle Aktionen geführt.
@@ -493,6 +426,7 @@ Verwaltung des Lotteriefonds kann die Frist auf Gesuch hin verlängern.
 6 Beiträge können mit Auflagen und Bedingungen versehen werden.
 
 Art. 36
+
 Beiträge für Bauten und Anlagen
 1 Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als
 
@@ -512,7 +446,6 @@ Auszahlung der Beiträge
 erfolgt die Auszahlung der durch die finanzkompetente Behörde auf Gesuch hin beschlossenen Kredite
 durch den Berner Heimatschutz bzw. durch den Bernischen Kantonal-Musikverband. Die Verwaltung des
 Lotteriefonds überweist diesen Organisationen den entsprechenden Gesamtbetrag.
-
 3 Die Polizei- und Militärdirektion kann auch in anderen Bereichen mit Organisationen im Sinne von
 
 Absatz 2 zusammenarbeiten.
@@ -558,6 +491,7 @@ Der Zugang der Öffentlichkeit zu den Anlagen muss gewährleistet sein.
 finanzielle Notwendigkeit ausgewiesen ist.
 3. Schluss- und Übergangsbestimmungen
 Art. 41
+
 Hängige Gesuche
 Gesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden nach den
 Bestimmungen dieser Verordnung behandelt.
@@ -571,7 +505,6 @@ Bern, 20. Oktober 2004
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-
 Anhang
 20.10.2004 V
 BAG 04–83, in Kraft am 1. 1. 2005
@@ -584,3 +517,5 @@ BAG 06–9, in Kraft am 1. 1. 2007
 BAG 06–54, in Kraft am 1. 1. 2007
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
