@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à Londres le 2 juin 1934"
 lang: "fr"
-version: "2007-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20070804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20070804-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,40 +21,43 @@ Conclu à Londres le 2 juin 1934
 Approuvé par l’Assemblée fédérale le 19 juin 19392
 Instrument d’adhésion déposé par la Suisse le 24 octobre 1939
 Entré en vigueur pour la Suisse le 24 novembre 1939
+Suspendu à partir du 1er janvier 20103
 
-(Etat le 4 août 2007)
+(Etat le 1er janvier 2010)
 
 Les Soussignés, dûment autorisés à cet effet, ont, d’un commun accord, arrêté le
-texte suivant, qui remplacera l’Arrangement de La Haye du 6 novembre 19253,
+texte suivant, qui remplacera l’Arrangement de La Haye du 6 novembre 19254,
 savoir:
 Art. 1
 Les ressortissants de chacun des pays contractants, ainsi que les personnes ayant
 satisfait sur le territoire de l’Union restreinte aux conditions établies par l’art. 3 de la
-Convention générale4, pourront s’assurer dans tous les autres pays contractants la
+Convention générale5, pourront s’assurer dans tous les autres pays contractants la
 protection de leurs dessins ou modèles industriels, au moyen d’un dépôt international effectué au Bureau international pour la protection de la propriété industrielle, à
-Berne5.
+Berne6.
 Art. 2
 (1) Le dépôt international comprendra les dessins ou modèles, soit sous la forme du
 produit industriel auquel ils sont destinés, soit sous celle d’un dessin, d’une photographie ou de toute autre représentation graphique suffisante dudit dessin ou modèle.
 (2) Les objets seront accompagnés d’une demande de dépôt international, en double
 exemplaire, contenant en langue française les indications que précisera le Règlement
-d’exécution6.
+d’exécution7.
 
 RS 11 988; FF 1937 III 57
 1
 Le présent arrangement ne reste applicable pour la Suisse que dans les rapports avec les
-Etats contractants qui ne sont pas parties à l’arrangement revisé à La Haye le
-28 nov. 1960 (RS 0.232.121.2 art. 31 al. 1). Voir la liste des Etats parties publiée ci-après.
+Etats contractants qui ne sont pas parties à l’arrangement revisé à La Haye le 28 nov.
+1960 (RS 0.232.121.2 art. 31 al. 1). Voir la liste des Etats parties publiée ci-après.
 2
-Art. 1 er al. 1 ch. 4 de l’AF du 19 juin 1939 (RO 55 1275)
+Art. 1 al. 1 ch. 4 de l’AF du 19 juin 1939 (RO 55 1275)
 3
-[RS 11 983]
+RO 2010 403
 4
-RS 0.232.01/.04
+[RS 11 983]
 5
+RS 0.232.01/.04
+6
 Actuellement «Bureau international de la propriété intellectuelle (art. 6 al. 1 let. a de
 l’acte complémentaire de Stockholm du 14 juillet 1967 – RS 0.232.121.12).
-6
+7
 RS 0.232.121.14
 
 1
@@ -79,7 +82,7 @@ règles spéciales établies par le présent Arrangement.
 (3) La publicité mentionnée dans l’article précédent sera considérée dans tous les
 pays contractants comme pleinement suffisante et aucune autre ne pourra être exigée
 du déposant, sous réserve des formalités à remplir pour l’exercice du droit conformément à la loi intérieure.
-(4) Le droit de priorité établi par l’art. 4 de la Convention générale7 sera garanti à
+(4) Le droit de priorité établi par l’art. 4 de la Convention générale8 sera garanti à
 tout dessin ou modèle qui a fait l’objet d’un dépôt international, sans l’obligation
 d’aucune des formalités prévues par ce même article.
 Art. 5
@@ -96,7 +99,7 @@ assurer l’identification.
 (3) Les dimensions maxima des plis ou paquets susceptibles d’être déposés seront
 déterminées par le Règlement d’exécution.
 
-7
+8
 
 2
 
@@ -156,7 +159,7 @@ demande pour un dessin ou modèle ouvert. L’objet ainsi communiqué devra êtr
 restitué dans le plus bref délai possible et réincorporé, le cas échéant, dans le pli
 cacheté ou dans l’enveloppe. Ces opérations pourront être soumises à une taxe qui
 sera fixée par le Règlement d’exécution.
-Art. 158
+Art. 159
 Les taxes du dépôt international, et de sa prolongation, à payer avant qu’il puisse
 être procédé à l’inscription du dépôt, ou de la prolongation, sont ainsi fixées:
 1.
@@ -193,7 +196,7 @@ plusieurs pays contractants seulement; mais, dans ces cas, s’il s’agit d’u
 effectué sous pli cacheté, le Bureau international devra procéder, avant l’inscription
 de la transmission sur ses registres, à l’ouverture du dépôt.
 
-8
+9
 
 4
 
@@ -220,22 +223,22 @@ ouverts, sont accessibles au public. Toute personne peut en prendre connaissance
 présence d’un des fonctionnaires, ou obtenir de ce Bureau des renseignements écrits
 sur le contenu du Registre, et cela moyennant payement des taxes à fixer par le
 Règlement.
-Art. 209
+Art. 2010
 Les détails d’application du présent Arrangement seront déterminés par un Règlement d’exécution dont les prescriptions pourront être, à toute époque, modifiées
 d’un commun accord par les Administrations des pays contractants.
 Art. 21
 Les dispositions du présent Arrangement ne comportent qu’un minimum de protection, elles n’empêchent pas de revendiquer l’application des prescriptions plus larges
 qui seraient édictées par la législation intérieure d’un pays contractant; elles laissent
 également subsister l’application des dispositions de la Convention de Berne revisée
-en 192810 relatives à la protection des œuvres artistiques et des œuvres d’art appliqué à l’industrie.
+en 192811 relatives à la protection des œuvres artistiques et des œuvres d’art appliqué à l’industrie.
 Art. 22
 (1) Les pays membres de l’Union qui n’ont pas pris part au présent Arrangement
 seront admis à y adhérer sur leur demande et dans la forme prescrite par les art. 16 et
-16bis de la Convention générale11.
+16bis de la Convention générale12.
 
-9
 10
 11
+12
 
 Pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967,
 voir toutefois l’art. 6 al. 1 let. c dudit acte (RS 0.232.121.12).
@@ -257,23 +260,23 @@ qui, au moment de l’adhésion, bénéficient du dépôt international.
 que l’application de cet Acte sera limitée aux dessins et modèles qui seront déposés
 à partir du jour où cette adhésion deviendra effective.
 (4) En cas de dénonciation du présent Arrangement, l’art. 17bis de la Convention
-générale12 fait règle. Les dessins et modèles internationaux déposés jusqu’à la date à
+générale13 fait règle. Les dessins et modèles internationaux déposés jusqu’à la date à
 laquelle la dénonciation devient effective continueront, pendant la durée de la protection internationale, à bénéficier, dans le pays qui a dénoncé ainsi que dans les
 autres pays de l’Union restreinte, de la même protection que s’ils y avaient, été
 directement déposés.
 Art. 23
 (1) Le présent Arrangement sera ratifié et les ratifications en seront déposées à Londres au plus tard le 1er juillet 1938.
 (2) Il entrera en vigueur, entre les pays qui l’auront ratifié, un mois après cette date
-et aura la même force et durée que la Convention générale13.
+et aura la même force et durée que la Convention générale14.
 (3) Cet Acte remplacera, dans les rapports entre les pays qui l’auront ratifié,
-l’Arrangement de La Haye de 192514. Toutefois, celui-ci restera en vigueur dans les
+l’Arrangement de La Haye de 192515. Toutefois, celui-ci restera en vigueur dans les
 rapports avec les pays qui n’auront pas ratifié le présent Acte.
 Fait à Londres, en un seul exemplaire, le 2 juin 1934.
 (Suivent les signatures)
 
-12
 13
 14
+15
 
 6
 
@@ -287,7 +290,7 @@ RS 11 983
 Dépôt international des dessins ou modèles industriels –
 Arrangement de La Haye revisé à Londres
 
-Champ d’application de l’arrangement le 4 août 2007
+Champ d’application de l’arrangement le 4 août 200716
 Entrée en vigueur
 
 Etats parties
@@ -381,6 +384,11 @@ Tunisie
 1939
 1975
 1942
+
+16
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 7
 

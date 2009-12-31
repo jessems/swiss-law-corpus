@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Haager Abkommen betreffend die internationale Hinterlegung der gewerblichen Muster oder Modelle, revidiert in London am 2. Juni 1934"
 lang: "de"
-version: "2007-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20070804/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20070804-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,26 +21,26 @@ Abgeschlossen in London am 2. Juni 1934
 Von der Bundesversammlung genehmigt am 19. Juni 19393
 Schweizerische Beitrittsurkunde hinterlegt am 24. Oktober 1939
 In Kraft getreten für die Schweiz am 24. November 1939
+Suspendiert seit 1. Januar 20104
 
-(Stand am 4. August 2007)
+(Stand am 1. Januar 2010)
 
 Die zu diesem Zweck mit gehöriger Vollmacht versehenen Unterzeichneten haben in
-gemeinschaftlichem Einverständnis die folgende Vertragsfassung beschlossen, welche an die Stelle des Haager Abkommens vom 6. November 19254 tritt, nämlich:
+gemeinschaftlichem Einverständnis die folgende Vertragsfassung beschlossen, welche an die Stelle des Haager Abkommens vom 6. November 19255 tritt, nämlich:
 Art. 1
 Die Angehörigen eines jeden der vertragschliessenden Länder sowie die Personen,
 welche auf dem Gebiet des engern Verbandes die durch Artikel 3 der allgemeinen
-Übereinkunft5 aufgestellten Bedingungen erfüllt haben, können sich in allen andern
+Übereinkunft6 aufgestellten Bedingungen erfüllt haben, können sich in allen andern
 vertragschliessenden Ländern den Schutz ihrer gewerblichen Muster oder Modelle
 durch eine internationale Hinterlegung sichern, welche beim internationalen Büro
-zum Schutz des gewerblichen Eigentums in Bern6 bewirkt wird.
+zum Schutz des gewerblichen Eigentums in Bern7 bewirkt wird.
 Art. 2
 (1) Die internationale Hinterlegung umfasst die gewerblichen Muster oder Modelle
 entweder in der Form des gewerblichen Erzeugnisses, für welches sie bestimmt sind,
 oder in Form einer Zeichnung, einer Photographie oder jeder andern genügenden
 graphischen Darstellung des Musters oder Modelles.
 (2) Dem Gegenstand ist ein in zwei Exemplaren auszufertigendes Gesuch um internationale Hinterlegung beizugeben, welches in französischer Sprache die durch die
-Vollziehungsverordnung7 näher zu bestimmenden Angaben enthält.
-
+Vollziehungsverordnung8 näher zu bestimmenden Angaben enthält.
 BS 11 1045; BBl 1937 III 57
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -52,13 +52,15 @@ nicht beigetreten sind. Siehe die Liste der Vertragsstaaten hiernach.
 3
 Art. 1 Abs. 1 Ziff. 4 des BB vom 19. Juni 1939 (AS 55 1235)
 4
-[BS 11 1039]
+AS 2010 403
 5
-SR 0.232.01/.04
+[BS 11 1039]
 6
+SR 0.232.01/.04
+7
 Heute: Internationales Büro für geistiges Eigentum (Art. 6 Abs. 1 Bst. a der Stockholmer
 Ergänzungsvereinbarung vom 14. Juli 1967 – SR 0.232.121.12).
-7
+8
 SR 0.232.121.14
 
 1
@@ -80,7 +82,7 @@ wenn die Muster oder Modelle dortselbst im Zeitpunkt der internationalen Hinterl
 (3) Die im vorhergehenden Artikel erwähnte Veröffentlichung gilt in allen vertragschliessenden Ländern in jeder Hinsicht als genügend, und vom Hinterleger darf
 keine weitere verlangt werden, unter Vorbehalt der nach dem innern Gesetz für die
 Ausübung des Rechts zu erfüllenden Förmlichkeiten.
-(4) Das durch Artikel 4 der allgemeinen Übereinkunft8 festgesetzte Prioritätsrecht
+(4) Das durch Artikel 4 der allgemeinen Übereinkunft9 festgesetzte Prioritätsrecht
 wird jedem international hinterlegten Muster oder Modell gewährleistet, ohne dass
 irgendeine der in jenem Artikel vorgesehenen Förmlichkeiten erfüllt werden muss.
 Art. 5
@@ -96,13 +98,13 @@ oder deren mehrere umfassen; deren Zahl muss im Gesuch genau angegeben werden.
 durchlochten Doppelumschläge mit Kontrollnummer (System Soleau) oder jedes
 andere die Identifizierung sichernde System.
 
-8
+9
 
 2
 
 SR 0.232.01/.04
 
-Internationale Hinterlegung der gewerblichen Muster und Modelle –
+Internationale Hinterlegung der gewerblichen Muster und Modelle.
 Haager Abkommen, revidiert in London
 
 0.232.121.1
@@ -152,7 +154,7 @@ Verlangen mit Bezug auf ein offenes Muster oder Modell. Der so herausgegebene
 Gegenstand soll innert möglichst kurzer Frist zurückerstattet und gegebenenfalls
 dem versiegelten Paket oder dem Umschlag wieder einverleibt werden. Für diese
 Amtshandlungen kann eine Gebühr erhoben werden, welche durch die Vollziehungsverordnung bestimmt wird.
-Art. 159
+Art. 1510
 Die Gebühren für die internationale Hinterlegung und ihre Verlängerung, welche vor
 der Eintragung der Hinterlegung oder der Verlängerung zu entrichten sind, werden
 wie folgt festgesetzt:
@@ -173,8 +175,8 @@ erste Periode von 5 Jahren: Fr. 10.–;
 
 4.
 
-für eine mehrere Muster oder Modelle enthaltende Hinterlegung beim
-Ablauf der ersten Periode und für die Dauer der zweiten Periode von 10 Jahren: Fr. 50.–.
+für eine mehrere Muster oder Modelle enthaltende Hinterlegung beim Ablauf der ersten Periode und für die Dauer der zweiten Periode von 10 Jahren:
+Fr. 50.–.
 
 Art. 16
 Der jährliche Reinertrag der Gebühren wird vom internationalen Büro nach Abzug
@@ -182,14 +184,14 @@ der gemeinsamen, durch den Vollzug dieses Abkommens verursachten Kosten in der
 durch Artikel 8 der Verordnung vorgesehenen Weise unter die vertragschliessenden
 Länder verteilt.
 
-9
+10
 
 4
 
 Aufgehoben für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarung vom
 14. Juli 1967 (SR 0.232.121.12 Art. 6 Abs. 1 Bst. b).
 
-Internationale Hinterlegung der gewerblichen Muster und Modelle –
+Internationale Hinterlegung der gewerblichen Muster und Modelle.
 Haager Abkommen, revidiert in London
 
 0.232.121.1
@@ -219,12 +221,12 @@ Hinterlegungen enthält. Jedermann kann von diesen in Gegenwart eines Beamten
 Kenntnis nehmen oder vom Büro schriftliche Auskunft über den Inhalt des Registers
 erhalten, und zwar gegen Entrichtung der durch die Verordnung festzusetzenden
 Gebühren.
-Art. 2010
+Art. 2011
 Die Einzelheiten der Anwendung des gegenwärtigen Abkommens werden durch
 eine Vollziehungsverordnung bestimmt, deren Vorschriften jederzeit im gemeinschaftlichen Einverständnis der Verwaltungen der vertragschliessenden Länder
 abgeändert werden können.
 
-10
+11
 
 Für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarung vom 14. Juli 1967
 siehe jedoch Art. 6 Abs. 1 Bst. c jener Vereinbarung (SR 0.232.121.12).
@@ -238,34 +240,30 @@ Gewerblicher Rechtsschutz
 Art. 21
 Die Bestimmungen des gegenwärtigen Abkommens verschaffen nur ein Mindestmass von Schutz; sie hindern nicht, die Anwendung weitergehender Vorschriften der
 innern Gesetzgebung eines vertragschliessenden Landes zu beanspruchen; ebenso
-lassen sie die Anwendung der Bestimmungen der im Jahre 192811 revidierten Berner
+lassen sie die Anwendung der Bestimmungen der im Jahre 192812 revidierten Berner
 Übereinkunft über den Schutz der Kunstwerke und der Werke der angewandten
 Kunst fortbestehen.
 Art. 22
-(1) Die dem Verband angehörenden Länder, welche an dem gegenwärtigen
-Abkommen nicht teilgenommen haben, werden auf ihren Antrag und in der durch
-die Art. 16 und 16bis der allgemeinen Übereinkunft12 vorgeschriebenen Form zum
-Beitritt zugelassen.
+(1) Die dem Verband angehörenden Länder, welche an dem gegenwärtigen Abkommen nicht teilgenommen haben, werden auf ihren Antrag und in der durch die
+Art. 16 und 16bis der allgemeinen Übereinkunft13 vorgeschriebenen Form zum Beitritt zugelassen.
 (2) Die Anzeige des Beitrittes verschafft den gewerblichen Mustern oder Modellen,
 welche im Zeitpunkt des Beitrittes im Genuss der internationalen Hinterlegung stehen, im Gebiet des beitretenden Landes ohne weiteres die Vorteile der vorstehenden
 Bestimmungen.
 (3) Indessen kann jedes Land bei seinem Beitritt zum gegenwärtigen Abkommen
-erklären, dass die Anwendung dieses Vertrages sich beschränken soll auf die
-gewerblichen Muster oder Modelle, welche von dem Tag an hinterlegt werden, an
-welchem dieser Beitritt wirksam wird.
-(4) Im Fall der Kündigung des gegenwärtigen Abkommens ist Art. 17bis der allgemeinen Übereinkunft13 anwendbar. Die bis zu dem Zeitpunkt, an welchem die Kündigung wirksam wird, international hinterlegten Muster und Modelle bleiben während der Dauer des internationalen Schutzes sowohl in dem Land, welches gekündigt
+erklären, dass die Anwendung dieses Vertrages sich beschränken soll auf die gewerblichen Muster oder Modelle, welche von dem Tag an hinterlegt werden, an welchem dieser Beitritt wirksam wird.
+(4) Im Fall der Kündigung des gegenwärtigen Abkommens ist Art. 17bis der allgemeinen Übereinkunft14 anwendbar. Die bis zu dem Zeitpunkt, an welchem die Kündigung wirksam wird, international hinterlegten Muster und Modelle bleiben während der Dauer des internationalen Schutzes sowohl in dem Land, welches gekündigt
 hat, als auch in den andern Ländern des engern Verbandes im Genuss des nämlichen
 Schutzes, wie wenn sie dortselbst direkt hinterlegt worden wären.
 Art. 23
 (1) Das gegenwärtige Abkommen soll ratifiziert und die Ratifikationsurkunden sollen in London spätestens am 1. Juli 1938 hinterlegt werden.
 (2) Es tritt unter den Ländern, welche es ratifiziert haben, einen Monat nach diesem
 Zeitpunkt in Kraft und besitzt die gleiche Geltung und Dauer wie die allgemeine
-Übereinkunft14.
+Übereinkunft15.
 
-11
 12
 13
 14
+15
 
 6
 
@@ -277,18 +275,19 @@ SR 0.232.01/.04. Für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarun
 14. Juli 1967 siehe jedoch Art. 6 Abs. 1 Bst. e jener Vereinbarung (SR 0.232.121.12).
 SR 0.232.01/.04
 
-Internationale Hinterlegung der gewerblichen Muster und Modelle –
+Internationale Hinterlegung der gewerblichen Muster und Modelle.
 Haager Abkommen, revidiert in London
 
 0.232.121.1
 
 (3) Dieser Vertrag ersetzt im Verhältnis unter den Ländern, welche ihn ratifiziert
-haben, das Haager Abkommen von 192515 . Das letztere bleibt jedoch in Kraft in
-den Beziehungen zu den Ländern, welche den gegenwärtigen Vertrag nicht ratifiziert haben.
+haben, das Haager Abkommen von 192516. Das letztere bleibt jedoch in Kraft in den
+Beziehungen zu den Ländern, welche den gegenwärtigen Vertrag nicht ratifiziert
+haben.
 Geschehen in London, in einem einzigen Exemplar, am 2. Juni 1934.
 (Es folgen die Unterschriften)
 
-15
+16
 
 [BS 11 1039]
 
@@ -298,7 +297,7 @@ Geschehen in London, in einem einzigen Exemplar, am 2. Juni 1934.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Abkommens am 4. Aug. 200716
+Geltungsbereich am 4. August 200717
 Vertragsstaaten
 
 Ratifikation
@@ -390,7 +389,7 @@ Tunesien
 1975
 1942
 
-16
+17
 
 8
 
