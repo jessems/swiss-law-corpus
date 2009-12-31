@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.102"
 title: "Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/62088/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/62091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11733"
 format: "pdf"
 ---
@@ -20,11 +20,12 @@ capacité pour chef-fe d'établissement1)
 
 Etat au
 er
-1 mars 2008
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19813);
+3)
+vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 ;
 vu la loi sur les établissements publics (LEP), du 1er février 19934);
 vu le préavis de la commission cantonale de coordination de la formation
 professionnelle;
@@ -37,7 +38,12 @@ arrête:
 I. Dispositions générales
 Bases légales
 
-Article premier5) 1La formation conduisant à l'obtention du certificat
+5)
+
+1
+
+Article premier
+La formation conduisant à l'obtention du certificat
 neuchâtelois de capacité pour chef-fe d'établissement (ci-après: la formation)
 relève de l’article 34 de la loi sur les établissements publics.
 2
@@ -66,7 +72,8 @@ procédures de qualification. Elle se prononce sur les dispositions financières
 1)
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
-FO 1995 No 83
+o
+FO 1995 N 83
 2)
 RS 412.10
 3)
@@ -85,6 +92,7 @@ du 7 mars 2007 (FO 2007 N° 19)
 1
 
 933.102
+
 II. Organisation de la formation
 But
 
@@ -131,7 +139,12 @@ procédures de qualification.
 Déroulement de
 l'enseignement
 
-Art. 610) 1La formation se déroule sous la forme de cours-blocs que les
+10)
+
+1
+
+Art. 6
+La formation se déroule sous la forme de cours-blocs que les
 candidats fréquentent à plein temps selon un découpage hebdomadaire.
 2
 
@@ -139,8 +152,8 @@ Un cycle de formation complète est constitué de la totalité des modules de
 cours et des procédures de qualification nécessaires pour obtenir le certificat.
 3
 
-En principe, un cycle complet de formation s'étend sur une période n'excédant
-pas une année.
+En principe, un cycle complet de formation s'étend sur une période
+n'excédant pas une année.
 4
 
 Les organes directeurs de l'ESECO se réservent la possibilité de différer
@@ -150,14 +163,13 @@ d'admission
 
 Art. 711) 1Pour être admis à suivre la formation, les candidats doivent
 maîtriser la langue française.
-
 8)
 
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 7 mars 2007 (FO 2007 N° 19)
 10)
-Teneur selon A du 6 juin 2001 (FO 2001 N° 42), A du 24 mai 2006 (FO 2006 N° 39) et A du 7
-mars 2007 (FO 2007 N° 19)
+Teneur selon A du 6 juin 2001 (FO 2001 N° 42), A du 24 mai 2006 (FO 2006 N° 39) et A du
+7 mars 2007 (FO 2007 N° 19)
 11)
 Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 7 mars 2007 (FO 2007 N° 19)
 9)
@@ -199,9 +211,12 @@ procédure de qualification.
 
 Les procédures de qualification comportent des épreuves écrites et/ou des
 épreuves orales.
+15)
+
 Jury
 
-Art. 1015) Pour chaque module de cours, la commission de surveillance, sur
+Art. 10
+Pour chaque module de cours, la commission de surveillance, sur
 proposition des organes directeurs de l'ESECO, désigne un jury. Celui-ci
 comprend le chargé de cours et deux experts externes.
 
@@ -242,8 +257,8 @@ très faible;
 
 12)
 
-Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 24 mai 2006 (FO 2006 N° 39) et A du
-7 mars 2007 (FO 2007 N° 19)
+Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 24 mai 2006 (FO 2006 N° 39) et A
+du 7 mars 2007 (FO 2007 N° 19)
 13)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 14)
@@ -299,8 +314,8 @@ allonger au-delà de douze mois la durée maximale de formation fixée à l'arti
 6 du présent règlement.
 Certificat
 
-Art. 1621) 1Le certificat est établi par le service de la formation professionnelle
-et des lycées sur une formule officielle et signé par le-la chef-fe du
+Art. 1621) 1Le certificat est établi par le service des formations
+postobligatoires sur une formule officielle et signé par le-la chef-fe du
 Département de l'éducation, de la culture et des sports.
 2
 
@@ -334,8 +349,9 @@ sont redevables d'une finance.
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 21)
-Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 7 mars 2007 (FO 2007 N° 19)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 7 mars 2007 (FO 2007 N° 19) et A
+er
+du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
 22)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 20)
@@ -347,7 +363,12 @@ Finance de
 procédure de
 qualification
 
-Art. 1823) 1Les finances de procédures de qualification sont incluses dans les
+23)
+
+1
+
+Art. 18
+Les finances de procédures de qualification sont incluses dans les
 finances de cours.
 2
 
@@ -377,12 +398,16 @@ Le découvert du compte annuel d'exploitation est pris en charge par l'Etat en
 application des dispositions de l'article 31, alinéa 1, lettre a, LEP.
 
 VI. Dispositions finales
+25)
+
 Voies de recours
 
-Art. 2125) Les décisions prises en application du présent règlement peuvent
+Art. 21
+Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au Département de l'éducation, de la culture et des
 sports, puis auprès du Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197926).
+26)
+procédure et la juridiction administratives (LPJA), du 27 juin 1979 .
 
 Abrogation
 
@@ -411,7 +436,6 @@ Recueil de la législation neuchâteloise.
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
-25)
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
 du 18 février 2008 (FO 2008 N° 14)
 26)
@@ -421,5 +445,6 @@ FO 1993 N° 50
 28)
 Introduit par A du 7 mars 2007 (FO 2007 N° 19)
 24)
+25)
 
 5
