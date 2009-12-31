@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11588/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/11589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -114,7 +114,7 @@ Finanzierung durch Bund und Kanton . . . . . . . . . . . . . . . . . . . . . . .
 9
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -201,7 +201,7 @@ SR 832.10.
 2)
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -273,7 +273,7 @@ ausserkantonalen Spitälern gewähren, soweit die hierfür notwendigen
 Mittel in Anwendung des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltsgesetz) vom 16. April 1997 bewilligt wurden.
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -342,7 +342,7 @@ medizinischen Leistungen ist das Amt für Sozialbeiträge jederzeit
 berechtigt, entsprechende Expertisen einzuholen.
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -410,7 +410,7 @@ Das kaufkraftbereinigte anrechenbare Einkommen gemäss Abs. 1
 und 2 wird gemäss den von der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Durchführung der Verordnung (EWG) Nr. 574/72 bekannt gegebenen Währungsumrechnungskursen in Schweizer Franken umgerechnet.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -458,13 +458,17 @@ Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die
 Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils
 massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und unter
 Anwendung von § 21 dieser Verordnung, aus den unten stehenden Tabellen T 2 und T 3. Die maximale Höhe der Beiträge an die Krankenversicherungsprämien entspricht höchstens der im konkreten Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung.
+5)
+5)
+
 T1
-Leistungsgrenzen massgebliches Einkommen gemäss
-§ 6 Abs. 2 lit. d SoHaG in CHF (pro Jahr)
 
 T2
 
 T3
+
+Leistungsgrenzen massgebliches Einkommen gemäss
+§ 6 Abs. 2 lit. d SoHaG in CHF (pro Jahr)
 
 Gruppe
 
@@ -484,21 +488,21 @@ sene
 
 01
 
-93
+100
 
-231
+249
 
-271
+289
 
 75'000
 
 02
 
-88
+94
 
-217
+234
 
-253
+270
 
 73'000
 
@@ -506,11 +510,11 @@ sene
 
 03
 
-83
+89
 
-203
+219
 
-235
+250
 
 26'875 43'000 53'000 61'000 67'000 71'000
 
@@ -520,11 +524,11 @@ sene
 
 04
 
-78
+83
 
-189
+204
 
-217
+231
 
 28'125 45'000 55'000 63'000 69'000 73'000
 
@@ -534,11 +538,11 @@ sene
 
 05
 
-73
+78
 
-175
+189
 
-199
+212
 
 29'375 47'000 57'000 65'000 71'000 75'000
 
@@ -548,11 +552,11 @@ sene
 
 06
 
-68
+73
 
-161
+175
 
-181
+193
 
 30'625 49'000 59'000 67'000 73'000 77'000
 
@@ -562,49 +566,51 @@ sene
 
 07
 
-63
+67
 
-154 a
+175
 
-163
+174
 
-58
+31'875 51'000 61'000 69'000 75'000 79'000
 
-154
+83'000
 
-a
+87'000
 
-145
+08
 
-154
+62
 
-a
+175 a
 
-127
+155
 
-154
+57
 
-a
-
-109
-
-154
+175
 
 a
 
-91
+136
 
-154
-
-a
-
-73
-
-154
+175
 
 a
 
-55
+117
+
+175
+
+a
+
+98
+
+175
+
+a
+
+78
 
 1 PH
 
@@ -634,45 +640,39 @@ a
 
 25'625 41'000 51'000 59'000 65'000 69'000
 
-31'875 51'000 61'000 69'000 75'000 79'000
 33'125 53'000 63'000 71'000 77'000 81'000
 34'375 55'000 65'000 73'000 79'000 83'000
 35'625 57'000 67'000 75'000 81'000 85'000
-36'875 59'000 69'000 77'000 83'000 87'000
 
-83'000
 85'000
 87'000
 89'000
-91'000
 
-87'000
 89'000
 91'000
 93'000
-95'000
 
-08
 09
-
-53
-
 10
 
-48
+52
 
 11
 
-46
-
-a
-
-46
+51
 
 a
 a
+
+36'875 59'000 69'000 77'000 83'000 87'000
+
+91'000
+
+95'000
 
 12
+
+51
 
 38'125 61'000 71'000 79'000 85'000 89'000
 
@@ -682,7 +682,11 @@ a
 
 13
 
-46
+51 a
+
+175 a
+
+59
 
 39'375 63'000 73'000 81'000 87'000 91'000
 
@@ -692,11 +696,11 @@ a
 
 14
 
-46 a
+51 a
 
-154 a
+175 a
 
-37
+40
 
 40'625 65'000 75'000 83'000 89'000 93'000
 
@@ -706,9 +710,9 @@ a
 
 15
 
-46 a
+51 a
 
-154 a
+175 a
 
 20
 
@@ -720,9 +724,9 @@ a
 
 16
 
-46 a
+51 a
 
-154 a
+175 a
 
 20
 
@@ -734,9 +738,9 @@ a
 
 17
 
-46 a
+51 a
 
-154 a
+175 a
 
 20
 
@@ -748,17 +752,21 @@ a
 
 18
 
-46 a
+51 a
 
-154 a
+175 a
 
 20
 
 PH = Personenhaushalt
 a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
 
+5)
+
+§ 22: Tabelle T3 in der Fassung des RRB vom 1. 9. 2009 (wirksam seit 1. 1. 2010).
+
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -825,7 +833,7 @@ VII. Vollzug
 Vollzug beauftragt.
 
 13
-1. 1. 2009 81
+1. 1. 2010 83
 
 834.410
 
@@ -835,14 +843,14 @@ VIII. Übergangs- und Schlussbestimmungen
 Aufhebung bisherigen Rechts
 § 29. Die Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 wird aufgehoben.
 Änderung bisherigen Rechts
-§ 30. Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 20015) wird wie folgt
-geändert:6)
+§ 30. Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 20016) wird wie folgt
+geändert:7)
 Wirksamkeit
 § 31. Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar
 2009 wirksam.
 
-5)
 6)
+7)
 
 SG 328.210.
 Die Änderungen werden hier nicht abgedruckt.
