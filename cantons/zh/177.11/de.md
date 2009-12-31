@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128571/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -39,19 +39,18 @@ die Beisitzerinnen und Beisitzer der Mietgerichte sowie die Mitglieder und Ersat
 e. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommissionen.
 2 Die Bestimmungen des Personalgesetzes2 über die Beendigung
 des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
+3 Das Personalgesetz2 und seine Ausführungserlasse gelten ferner
+für die Mitglieder der Kommissionen des Regierungsrates und seiner
+Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse
+des Regierungsrates.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 1
 
 177.11
 
 Personalverordnung
-
-3 Das Personalgesetz2 und seine Ausführungserlasse gelten ferner
-für die Mitglieder der Kommissionen des Regierungsrates und seiner
-Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse
-des Regierungsrates.
 
 II. Arbeitsverhältnis
 Hoheitliche
@@ -88,21 +87,26 @@ Anstellung bedarf in diesen Fällen der Genehmigung durch die vorgesetzte Direkt
 nach übereinstimmenden Grundsätzen Rahmenbedingungen für die
 vertragliche Anstellung festlegen.
 
+Höheres Kader,
+Kündigungsfrist
+
+§ 6. Als Angehörige des höheren Kaders mit einer Kündigungsfrist von sechs Monaten ab dem dritten Dienstjahr gelten Angestellte,
+deren Stelle in Lohnklasse 21 oder höher eingereiht ist.
+
+Abfindung
+
+§ 7. 1 Die Abfindung wird mit schriftlicher Verfügung festgesetzt
+und beträgt je nach den im Einzelfall massgebenden gesetzlichen
+Kriterien:
+a. bis zum 40. Altersjahr: einen bis sechs Monatslöhne,
+b. vom 41. bis zum 50. Altersjahr: zwei bis 12 Monatslöhne,
+c. ab dem 51. Altersjahr: drei bis 15 Monatslöhne.
 2
 
 Personalverordnung
 
 177.11
 
-§ 6. Als Angehörige des höheren Kaders mit einer Kündigungs- Höheres Kader,
-frist von sechs Monaten ab dem dritten Dienstjahr gelten Angestellte, Kündigungsfrist
-deren Stelle in Lohnklasse 21 oder höher eingereiht ist.
-§ 7. 1 Die Abfindung wird mit schriftlicher Verfügung festgesetzt Abfindung
-und beträgt je nach den im Einzelfall massgebenden gesetzlichen
-Kriterien:
-a. bis zum 40. Altersjahr: einen bis sechs Monatslöhne,
-b. vom 41. bis zum 50. Altersjahr: zwei bis 12 Monatslöhne,
-c. ab dem 51. Altersjahr: drei bis 15 Monatslöhne.
 2 Für das Personal der Verwaltung wird die Abfindung vom Regierungsrat festgelegt. Er kann diese Befugnis für Angestellte bis Lohnklasse 23 seinen Direktionen übertragen.
 3 Für das Personal der Rechtspflege wird die Abfindung vom zuständigen obersten kantonalen Gericht oder bis Lohnklasse 23 von der
 durch dieses ermächtigten Instanz festgesetzt.
@@ -124,8 +128,15 @@ denen die Inhaberin oder der Inhaber der Stelle ausgesetzt ist.
 § 9. Der Regierungsrat und die obersten kantonalen Gerichte Umschreibung
 umschreiben, soweit erforderlich, die Richtpositionen und die Voraus- der Richtsetzungen für die Zuordnung einer Stelle. Die Umschreibungen wer- positionen
 den nach Funktionsbereichen gegliedert.
+§ 10. 1 Jede Stelle wird gemäss dem Einreihungsplan und den Einreihung
+Richtpositionsumschreibungen entsprechend ihren Anforderungen in der Stellen
+der Regel in nur eine Lohnklasse eingereiht. Diese gilt als Einreihungsklasse.
+2 Der Regierungsrat und die obersten kantonalen Gerichte reihen
+die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
+der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
+Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 3
 
@@ -133,16 +144,6 @@ den nach Funktionsbereichen gegliedert.
 
 Personalverordnung
 
-Einreihung
-der Stellen
-
-§ 10. 1 Jede Stelle wird gemäss dem Einreihungsplan und den
-Richtpositionsumschreibungen entsprechend ihren Anforderungen in
-der Regel in nur eine Lohnklasse eingereiht. Diese gilt als Einreihungsklasse.
-2 Der Regierungsrat und die obersten kantonalen Gerichte reihen
-die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
-der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
-Zuständigkeit zur Einreihung bis Lohnklasse 23.
 3 In Fällen, in denen sich eine Stelle aufgrund der Richtpositionsumschreibungen und weiterer Unterlagen nicht zuordnen lässt, wird
 diese von der Direktion zusammen mit dem Personalamt oder vom
 zuständigen obersten kantonalen Gericht, auf dessen Wunsch mit
@@ -171,14 +172,29 @@ davon monatlich.
 welchen Zulagen der 13. Monatslohn entrichtet wird.
 
 Lohnklassen
-und Stufen
+und Lohnstufen
 
-§ 13. 1 Für jede Lohnklasse bestehen ein Minimum, ein erstes und
-ein zweites Maximum. Das erste Maximum beträgt rund 128% des
-Minimums, das zweite rund 146%.
-2 In jeder Lohnklasse bestehen acht Erfahrungsstufen bis zum ersten Maximum und sechs Leistungsstufen bis zum zweiten Maximum.
-In der Lohnklasse 28 bestehen fünf, in der Lohnklasse 29 vier Leistungsstufen.
+§ 13.13 1 Für jede Lohnklasse besteht ein Minimum und ein Maximum. Das Maximum beträgt rund 146% des Minimums.
+2 Jede Lohnklasse besteht aus 29 Lohnstufen. In der Lohnklasse 28
+bestehen 27, in der Lohnklasse 29 bestehen 25 Lohnstufen.
 3 Dem Minimum der Lohnklassen sind zwei Anlaufstufen vorangestellt, die rund 7 bzw. 3,5% unterhalb des Minimums der betreffenden Lohnklasse liegen.
+4 Das Minimum sowie das Maximum jeder Klasse sind im Anhang
+dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat
+die Beträge der einzelnen Lohnstufen in der Vollzugsverordnung3.
+
+Leistungsklassen
+
+§ 14. 1 Für Stellen bis zur Einreihungsklasse 27 gelten jeweils die
+beiden nächsthöheren Lohnklassen des Einreihungsplans als erste und
+zweite Leistungsklasse.
+2 Für die Einreihungsklasse 28 besteht eine Leistungsklasse, für die
+Einreihungsklasse 29 keine.
+
+Anfangslohn,
+Anlaufstufen
+
+§ 15. 1 Der Anfangslohn wird in der Regel in den Lohnstufen 1–
+17 der Einreihungsklasse festgesetzt.13
 
 4
 
@@ -186,17 +202,6 @@ Personalverordnung
 
 177.11
 
-4 Das Minimum sowie das erste und zweite Maximum jeder Klasse
-sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt
-der Regierungsrat die Beträge der einzelnen Stufen in der Vollzugsverordnung3.
-
-§ 14. 1 Für Stellen bis zur Einreihungsklasse 27 gelten jeweils die Leistungsbeiden nächsthöheren Lohnklassen des Einreihungsplans als erste und klassen
-zweite Leistungsklasse.
-2 Für die Einreihungsklasse 28 besteht eine Leistungsklasse, für die
-Einreihungsklasse 29 keine.
-§ 15. 1 Der Anfangslohn wird in der Regel in den Erfahrungs- Anfangslohn,
-Anlaufstufen
-stufen der Einreihungsklasse festgesetzt.
 2 Bei der Festsetzung werden namentlich Erfahrungen in früherer
 Stellung, ausgewiesene Fähigkeiten und besondere Eignung für die
 neue Stelle berücksichtigt. Erfahrungen in Haus-, Erziehungs- und
@@ -208,23 +213,29 @@ an die Ausbildung oder Erfahrung noch nicht erfüllt,
 b. eine besonders intensive Einarbeitung benötigt,
 c. die Funktion anfänglich nur mit beschränkter Verantwortung übernimmt.
 4 Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier
-Jahre in die Erfahrungsstufen zu führen. Der Aufstieg innerhalb der
-Anlaufstufen sowie aus denselben in die Erfahrungsstufen ist auf Beginn eines Monats zulässig.
-§ 16. 1 Für Angestellte in den Erfahrungsstufen, die mindestens Stufenaufstieg
-mit «Gut» qualifiziert werden, wird der Lohn jeweils auf Beginn des zum ersten
-der
-Kalenderjahres um die nächste Erfahrungsstufe erhöht. Vorbehalten Maximum
-Einreihungsbleiben Einschränkungen gemäss § 21 Abs. 1 und 3.
-klasse
-2 Bei einer Qualifikation «Genügend» oder schlechter wird der
-Aufstieg unterbrochen.
-§ 17. 1 Angestellte in den Erfahrungsstufen, die mit «Sehr gut» Beförderung
-oder «Vorzüglich» qualifiziert werden, können um bis zu drei Er- a. Einreihungsfahrungsstufen pro Kalenderjahr bis zum ersten Maximum befördert klasse
-werden.
-2 Ist der Aufstieg nach § 16 gestützt auf § 21 ausgesetzt, ist mit der
-Qualifikation «Gut» die Beförderung um eine Stufe zulässig.
+Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.13
 
-1. 7. 09 - 65
+§ 16.13 1 Die durchschnittliche Lohnentwicklung orientiert sich Lohngrundsätzlich an jener von Arbeitgebern mit Bedeutung für den Wirt- entwicklung
+schaftsraum Zürich. Die Situation des kantonalen Finanzhaushalts
+wird dabei angemessen berücksichtigt.
+2 Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung,
+eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung
+entwickeln.
+§ 17.13 1 Angestellten mit der Qualifikation «Gut» kann eine Indi- Individuelle
+viduelle Lohnerhöhung bis zwei Lohnstufen pro Kalenderjahr bis zum Lohnerhöhungen
+Maximum der Einreihungsklasse gewährt werden.
+a. Einreihungs2 Angestellten, die mit mindestens «Sehr gut» qualifiziert werden,
+klasse
+kann eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen
+pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt
+werden.
+§ 18.13 1 Angestellten in Lohnstufe 25 oder höher der Einreihungs- b. Leistungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine klassen
+Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
+2 Angestellten in Lohnstufe 25 oder höher der ersten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann eine Individuelle
+Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
+3 Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
+
+1. 4. 10 - 68
 
 5
 
@@ -232,50 +243,48 @@ Qualifikation «Gut» die Beförderung um eine Stufe zulässig.
 
 Personalverordnung
 
-3 Angestellte, die in Erfahrungsstufe sechs oder höher eingestuft
-sind und mit «Sehr gut» oder «Vorzüglich» qualifiziert werden, können
-aus den Erfahrungs- in die Leistungsstufen befördert werden.
-4 Angestellte in den Leistungsstufen, die mit «Sehr gut» oder «Vorzüglich» qualifiziert werden, können um bis zu zwei Leistungsstufen
-pro Kalenderjahr bis zum zweiten Maximum befördert werden.
-
-b. Leistungsklassen
-
-§ 18. 1 Angestellte, die in Erfahrungsstufe sechs der Einreihungsklasse oder höher eingestuft sind und mit «Vorzüglich» qualifiziert
-werden, können in eine Leistungsklasse befördert werden.
-2 Bei der Beförderung wird der Lohn in der Regel um mindestens
-eine Leistungsstufe der neuen Klasse erhöht.
-3 Angestellte in den Leistungsklassen, die mit «Vorzüglich» qualifiziert werden, können in sinngemässer Anwendung von § 17 bis zum
-zweiten Maximum der Leistungsklasse befördert werden.
+4 Angestellten in der ersten Leistungsklasse, die mit mindestens
+«Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen
+gewährt werden.
 
 Rückstufung
 
-§ 19. 1 Angestellte in der Einreihungsklasse können in eine tiefere
-Stufe derselben zurückversetzt werden, wenn sie in den Erfahrungsstufen mit «Ungenügend» oder in den Leistungsstufen höchstens noch
-mit «Genügend» qualifiziert werden.
-2 Angestellte in den Leistungsklassen können um eine bis zwei
-Stufen oder in die nächsttiefere Leistungsklasse oder, bei Einreihung
-in der ersten Leistungsklasse, in die Einreihungsklasse zurückversetzt
-werden, wenn sie höchstens noch mit «Gut» qualifiziert werden.
-3 Eine Rückstufung gemäss Abs. 1 und 2 setzt zwei entsprechende
-Mitarbeiterbeurteilungen voraus. Bei der ersten Mitarbeiterbeurteilung ist eine Bewährungsfrist von drei bis sechs Monaten anzusetzen
-und die Rückstufung anzudrohen. Führt die zweite Mitarbeiterbeurteilung zu einem Rückstufungsantrag, ist die oder der Angestellte zur
-Stellungnahme einzuladen. Die Stellungnahme wird der entscheidenden Instanz mit den Akten vorgelegt.
-4 Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten
-Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 3 anzusetzen.
+§ 19.13 1 Angestellte in der Einreihungsklasse können um bis zwei
+Lohnstufen zurückversetzt werden, wenn sie mit «Ungenügend» qualifiziert werden.
+2 Angestellte in der ersten Leistungsklasse können um eine bis vier
+Lohnstufen oder in die Einreihungsklasse zurückversetzt werden, wenn
+sie höchstens noch mit «Genügend» qualifiziert werden.
+3 Angestellte in der zweiten Leistungsklasse können um eine bis
+vier Lohnstufen oder in die erste Leistungsklasse zurückversetzt werden, wenn sie höchstens noch mit «Gut» qualifiziert werden.
+4 Eine Rückstufung gemäss Abs. 1–3 setzt zwei entsprechende Mitarbeiterbeurteilungen voraus. Bei der ersten Mitarbeiterbeurteilung
+ist eine Bewährungsfrist von drei bis sechs Monaten anzusetzen und
+die Rückstufung anzudrohen. Führt die zweite Mitarbeiterbeurteilung
+zu einem Rückstufungsantrag, ist die oder der Angestellte zur Stellungnahme einzuladen. Die Stellungnahme wird der entscheidenden
+Instanz mit den Akten vorgelegt.
+5 Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten
+Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 4 anzusetzen.
+
+Förderung der
+Gleichstellung
+
+§ 19 a.12 1 Bei Individuellen Lohnerhöhungen ist darauf zu achten, dass bei gleicher Leistung das Verhältnis zwischen Frauen und
+Männern sowie zwischen Angestellten in den unteren, mittleren und
+oberen Lohnklassen ausgewogen ist.
+2 Das Personalamt berichtet dem Regierungsrat jährlich, inwieweit
+diese Vorgaben eingehalten werden. Bei Bedarf trifft dieser Massnahmen.
 
 Mitarbeiterbeurteilung
 
-§ 20. 1 Stufenaufstieg, Beförderungen und Rückstufungen setzen
-eine Mitarbeiterbeurteilung mit den gemäss §§ 16 bis 19 verlangten
-Qualifikationen voraus.
+§ 20. 1 Individuelle Lohnerhöhungen und Rückstufungen setzen
+eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.13
 2 Die Vollzugsverordnung3 regelt das Nähere.
 
 Ergänzende
 Bestimmungen
 und Sonderregelungen
 
-§ 21. 1 Stufenaufstieg und Beförderungen sind nur im Rahmen
-der bewilligten Kredite und Quoten zulässig.
+§ 21.13 1 Individuelle Lohnerhöhungen sind nur im Rahmen der
+bewilligten Kredite und Quoten zulässig.
 
 6
 
@@ -284,10 +293,8 @@ Personalverordnung
 177.11
 
 2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
-übereinstimmend weitere Einzelheiten über die Beförderungen, namentlich Bestandesquoten in den Leistungsklassen, Wartefristen sowie besondere Verhältnisse.
-3 Der Regierungsrat kann, wenn der gesetzlich vorgeschriebene
-mittelfristige Ausgleich der Laufenden Rechnung dies gebietet, ausnahmsweise und befristet für alle Angestellten Stufenaufstieg und
-Beförderungen aufschieben oder ganz aussetzen.
+übereinstimmend weitere Einzelheiten über die Individuellen Lohnerhöhungen, namentlich Bestandesquoten in den Leistungsklassen,
+Wartefristen sowie besondere Verhältnisse.
 
 § 22. Der Gegenwert von Naturalleistungen in Form von Ver- Naturalpflegung und Wohnung für die Angestellten selbst und für Familien- leistungen
 angehörige wird vom Lohn abgezogen. Der Regierungsrat setzt den
@@ -313,18 +320,20 @@ zulage für sich aus der Stellenbeschreibung ergebende Aufgaben vor- Anreize
 sehen, wenn diese durch die bestehende Einreihung nicht hinreichend
 abgedeckt sind, eine Höhereinreihung aber nicht gerechtfertigt ist.
 Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen und zu bemessen.
-3 Besondere Leistungen können durch einmalige Zulagen oder
-andere Anreize, wie zusätzliche Frei-Tage oder Naturalien, belohnt
-werden. Der Regierungsrat regelt die Einzelheiten.
-1. 7. 09 - 65
+3 Besondere Leistungen können durch Einmalzulagen oder andere
+Anreize, wie durch zusätzliche Frei-Tage oder Naturalien, belohnt
+werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt
+die Einzelheiten.13
+4 Einmalzulagen sind nur im Rahmen der bewilligten Kredite und
+Quoten zulässig.13
+
+1. 4. 10 - 68
 
 7
 
 177.11
 
 Personalverordnung
-
-4 Der Regierungsrat regelt die Ausrichtung von einmaligen Zulagen an das Personal, die über Rücklagen finanziert werden.
 
 Gewinnung
 oder Erhaltung
@@ -359,20 +368,18 @@ C. Verwaltungs- und Gerichtsbehörden im Nebenamt
 Grundsatz,
 Beschäftigungsgrad, Geschäftslast
 
-§ 29. 1 Die in diesem Abschnitt aufgeführten Mitglieder von
-nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss erster bis dritter Leistungsstufe der jeweiligen Lohnklasse.
+§ 29. 1 Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen
+Lohnklasse.13
+2 Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
+
 8
 
 Personalverordnung
 
 177.11
 
-2
-
-Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
-Der Regierungsrat und das Obergericht legen den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei Bedarf auch
+3 Der Regierungsrat und das Obergericht legen den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei Bedarf auch
 während derselben, auf der Grundlage der Geschäftslast der betreffenden Behörde fest.
-3
 
 § 30. Die Mitglieder der Bezirksräte und die nicht vollamtlichen BezirksMitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet. behörden
 § 31. Die Mitglieder der Baurekurskommissionen werden ge- Baurekursmäss Lohnklasse 23, die Präsidentinnen und Präsidenten gemäss kommissionen
@@ -400,7 +407,7 @@ kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 9
 
@@ -468,28 +475,35 @@ als Vertreterin oder Vertreter des Regierungsrates oder von Direktionen fallen i
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördemitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-D. Teuerungszulagen, Familienzulagen10
+D. Teuerungszulagen, Reallohnerhöhung13
 1. Teuerungszulagen
-§ 42. 1 Der Regierungsrat setzt jeweils gemäss dem Zürcher Grundsatz
-Index vom November die Teuerungszulage auf den 1. Januar des fol- und Vollzug
-genden Jahres fest. Er berücksichtigt dabei angemessen die Situation
-des kantonalen Finanzhaushalts sowie das wirtschaftliche Umfeld.
-2 Die Teuerungszulage wird in den Grundlohn eingebaut.
-3 Der Regierungsrat regelt die Einzelheiten.
+§ 42.13 1 Der Regierungsrat setzt jeweils gemäss dem Stand des Grundsatz
+Landesindexes der Konsumentenpreise vom September die Teuerungs- und Vollzug
+zulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt
+dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
+2 Über die Teuerungszulage hinaus kann der Regierungsrat eine
+Reallohnerhöhung gewähren, wenn dies aufgrund der Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich
+oder aufgrund reduzierter Teuerungszulagen der Vorjahre als angemessen erscheint.
+3 Die Teuerungszulage und die Reallohnerhöhung werden in den
+Grundlohn eingebaut.
+4 Der Regierungsrat regelt die Einzelheiten.
 
-2. Familienzulagen10
-§ 43.10 Der Anspruch auf Familienzulagen richtet sich nach dem Massgebendes
-Bundesgesetz über die Familienzulagen vom 24. März 20065 und dem Recht
-hierzu erlassenen kantonalen Einführungsrecht4.
-§ 44.11
-
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 11
 
 177.11
 
 Personalverordnung
+
+2. Familienzulagen10
+Massgebendes
+Recht
+
+§ 43.10 Der Anspruch auf Familienzulagen richtet sich nach dem
+Bundesgesetz über die Familienzulagen vom 24. März 20065 und dem
+hierzu erlassenen kantonalen Einführungsrecht4.
+§ 44.11
 
 E. Mitsprache
 Mitsprache
@@ -520,27 +534,23 @@ von Fragen gebildet werden, die lediglich die einzelnen Unterabteilungen betreff
 werden die Aufgaben der Personalausschüsse vom entsprechenden
 Berufsverband wahrgenommen.
 
-b. Aufgaben und
-Befugnisse
-
-§ 47. 1 Die Personalausschüsse wahren die Interessen des von
-ihnen vertretenen Personals in betrieblichen und organisatorischen
-Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie
-Anstellung, Einreihung, Beförderung, Versetzung oder Entlassung.
-Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und
-dem Personal.
-2 Die Personalausschüsse haben insbesondere folgende Befugnisse:
-a. Stellungnahme zu Fragen der Organisation, des Arbeitsablaufs
-und der Arbeitszeitregelung, soweit das Amt zu deren Gestaltung
-zuständig ist,
-b. Stellungnahmen zu Rationalisierungsmassnahmen sowie zu technischen und betrieblichen Neuerungen,
-
 12
 
 Personalverordnung
 
 177.11
 
+§ 47. 1 Die Personalausschüsse wahren die Interessen des von b. Aufgaben und
+ihnen vertretenen Personals in betrieblichen und organisatorischen Befugnisse
+Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie
+Anstellung, Einreihung, Individuelle Lohnerhöhung, Versetzung oder
+Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des
+Amtes und dem Personal.13
+2 Die Personalausschüsse haben insbesondere folgende Befugnisse:
+a. Stellungnahme zu Fragen der Organisation, des Arbeitsablaufs
+und der Arbeitszeitregelung, soweit das Amt zu deren Gestaltung
+zuständig ist,
+b. Stellungnahmen zu Rationalisierungsmassnahmen sowie zu technischen und betrieblichen Neuerungen,
 c. Stellungnahmen zur betrieblichen Aus- und Weiterbildung,
 d. Stellungnahmen zur Verpflegung sowie zu Sozial- und Freizeiteinrichtungen,
 e. Stellungnahmen zu Fragen, die ihnen von der Amtsleitung unterbreitet werden,
@@ -563,18 +573,8 @@ Probezeit. Wählbar sind alle Wahlberechtigten mit einem Beschäftigungsgrad von
 3 Die Durchführung der Wahl obliegt einem Wahlausschuss mit
 drei bis fünf Mitgliedern, von denen eines von der Amtsleitung, die
 weitern vom Personalausschuss bestimmt werden.
-4 Die Wahl erfolgt schriftlich und geheim. Die Personalausschüsse
-konstituieren sich selbst.
-§ 49. 1 Der Personalausschuss wird von der oder dem Vorsitzen- d. Sitzungen
-den nach Bedarf zu einer Sitzung einberufen. Eine Sitzung muss ferner
-stattfinden, wenn ein Drittel der Mitglieder oder die Amtsleitung es
-verlangt.
-2 Der Personalausschuss ist beschlussfähig, wenn die Mehrheit
-seiner Mitglieder anwesend ist. Wahlen und Abstimmungen erfolgen
-offen, wobei das einfache Mehr entscheidet. Bei Stimmengleichheit
-steht der oder dem Vorsitzenden der Stichentscheid zu.
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 13
 
@@ -582,6 +582,18 @@ steht der oder dem Vorsitzenden der Stichentscheid zu.
 
 Personalverordnung
 
+4 Die Wahl erfolgt schriftlich und geheim. Die Personalausschüsse
+konstituieren sich selbst.
+
+d. Sitzungen
+
+§ 49. 1 Der Personalausschuss wird von der oder dem Vorsitzenden nach Bedarf zu einer Sitzung einberufen. Eine Sitzung muss ferner
+stattfinden, wenn ein Drittel der Mitglieder oder die Amtsleitung es
+verlangt.
+2 Der Personalausschuss ist beschlussfähig, wenn die Mehrheit
+seiner Mitglieder anwesend ist. Wahlen und Abstimmungen erfolgen
+offen, wobei das einfache Mehr entscheidet. Bei Stimmengleichheit
+steht der oder dem Vorsitzenden der Stichentscheid zu.
 3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
 wird der Amtsleitung zugestellt.
 4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
@@ -614,22 +626,20 @@ Arbeitszeit.
 2 Die Mitglieder von Personalverbänden und Personalausschüssen
 dürfen wegen der ordnungsgemässen Ausübung des Rechts auf Mitsprache und Mitwirkung weder direkt noch indirekt benachteiligt werden.
 
-IV. Schlussbestimmungen
-Inkrafttreten,
-Aufhebung
-früheren Rechts
-
-§ 53. 1 Diese Verordnung tritt nach Genehmigung durch den
-Kantonsrat6 am 1. Juli 1999 in Kraft.
-2 Auf den gleichen Zeitpunkt wird die Verordnung über das
-Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege
-vom 15. Mai 1991 aufgehoben.
-
 14
 
 Personalverordnung
 
 177.11
+
+IV. Schlussbestimmungen
+§ 53. 1 Diese Verordnung tritt nach Genehmigung durch den Inkrafttreten,
+Aufhebung
+Kantonsrat6 am 1. Juli 1999 in Kraft.
+früheren Rechts
+2 Auf den gleichen Zeitpunkt wird die Verordnung über das
+Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege
+vom 15. Mai 1991 aufgehoben.
 
 Übergangsbestimmung zur Änderung vom 5. Mai 2004 (OS 59, 351)
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum
@@ -653,9 +663,13 @@ In Kraft seit 1. Januar 2009.
 Kraft seit 1. Januar 2009.
 11 Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339).
 In Kraft seit 1. Januar 2009.
+12 Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
+seit 1. Januar 2010.
+13 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
+seit 1. Januar 2010.
 2
 
-1. 7. 09 - 65
+1. 4. 10 - 68
 
 15
 
@@ -663,15 +677,13 @@ In Kraft seit 1. Januar 2009.
 
 Personalverordnung
 
-Anhang9
-Beträge des Minimums sowie des 1. und 2. Maximums der Lohnklassen
+Anhang13
+Mindest- und Höchstbeträge der Lohnklassen
 Lohnklasse
 
-Minimum (ES 0)
+Minimum (LS 1)
 
-1. Maximum (ES 8)
-
-2. Maximum (LS 6)
+Maximum (LS 29)
 
 1
 2
@@ -733,36 +745,6 @@ Minimum (ES 0)
 177 297
 189 993
 
-57 747
-58 508
-59 474
-60 668
-62 109
-63 827
-65 842
-68 179
-70 869
-73 936
-77 409
-81 313
-85 684
-90 544
-95 138
-101 077
-107 601
-113 955
-121 747
-130 226
-139 421
-149 373
-160 113
-171 679
-184 108
-197 435
-211 700
-226 938
-243 192
-
 65 643
 66 514
 67 617
@@ -793,7 +775,7 @@ Minimum (ES 0)
 253 532*
 265 990**
 
-* In Lohnklasse 28 entspricht das 2. Maximum der LS 5.
-** In Lohnklasse 29 entspricht das 2. Maximum der LS 4.
+* In Lohnklasse 28 entspricht das Maximum der LS 27.
+** In Lohnklasse 29 entspricht das Maximum der LS 25.
 
 16
