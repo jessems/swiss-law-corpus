@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/57247/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/57248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10831"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ G 2001 481
 
 Änderungen
 
-Tabelle (19KB)
+Tabelle (37KB)
 
 Rechtstext
 
@@ -40,9 +40,10 @@ HTML
 
 PDF (99KB)
 
-Anhang (16KB)
+Anhang (51KB)
 
-Tabelle der Änderungen der Verordnung zum Bundesgesetz über das Messwesen vom 11. Dezember 2001 (G 2001 481)
+Tabelle der Änderungen der Verordnung zum Bundesgesetz über das Messwesen
+vom 11. Dezember 2001 (G 2001 481)
 Nr. der
 Änderung
 
@@ -78,15 +79,25 @@ Art der
 G 2003 1
 G 2008 472
 
+3.
+
+Änderung
+
+15. 12. 09
+
+—
+
+G 2009 460
+
 § 1, Anhang
 §4
 Ingress, §§ 6, 7, Anhang
+Anhang
 
 geändert
 aufgehoben
 geändert
-
-1
+geändert
 
 SRL Nr. 950
 Verordnung
@@ -118,7 +129,7 @@ Eichmeisterinnen und Eichmeister
 1
 
 Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er
-ist der Kantonspolizei angegliedert.
+ist der Luzerner Polizei6 angegliedert.
 * G 2001 481
 1
 SR 941.20
@@ -147,7 +158,7 @@ Die Eichmeisterinnen und -meister vertreten sich gegenseitig.
 
 Aufsicht
 
-Die Kantonspolizei6 übt die Aufsicht und die Kontrolle über das Messwesen aus.
+Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
 
 II. Öffentliche Wiegegeräte
 § 47
@@ -180,9 +191,8 @@ Die Eichmeisterinnen und -meister erheben zuhanden der Staatskasse zusätzlich z
 Eichgebühren folgende Auslagenentschädigungen:
 
 6
-Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004
-(G 2004 331), wurde die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 2 und 3 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 7
 Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
 8
@@ -289,7 +299,8 @@ Eichung von anderen Durchlaufzählern
 – für die Gefässbenützung 500 l, je Zähler
 – für die Gefässbenützung 1500 l, je Zähler
 – für den Prüfmitteltransport je Zähler
-– Für den Prüfmitteltransport bei Sammeleichungen, je Zähler
+– Für den Prüfmitteltransport bei Sammeleichungen,
+je Zähler
 Eichung von Abgasprüfgeräten
 – Mitführen der Messmittel
 – Prüfgase
@@ -495,24 +506,30 @@ Amt Sursee:
 ohne die Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen
 Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-Eichkreis LU+3:
+Eichkreis LU+3:2
 Amt Entlebuch:
 Amt Luzern:
 Amt Hochdorf:
 
 alle Gemeinden
-Gemeinden Horw, Kriens, Littau, Malters und Schwarzenberg
+Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie
+Ortsteil Littau der Gemeinde Luzern
 Gemeinde Emmen
 
-Eichkreis LU+4:
+Eichkreis LU+4:3
 Amt Hochdorf:
 Amt Luzern:
 
-1
-
 ohne die Gemeinde Emmen
-ohne die Gemeinden Horw, Kriens, Littau, Malters und Schwarzenberg
+ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg
+und ohne den Ortsteil Littau der Gemeinde Luzern
 Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im
 ganzen Kanton
 
+1
+
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+3
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+2
