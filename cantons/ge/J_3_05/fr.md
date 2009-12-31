@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178385/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/178386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -226,9 +226,8 @@ peuvent demander des subsides. Ils doivent démontrer au service de l'assurance-
 Art. 26(7)
 Art. 27 Exceptions
 N’ont pas droit aux subsides :
-a) les assurés et leur conjoint ou leur partenaire enregistré , ainsi que ceux qui sont à leur charge, lorsqu’ils sont totalement ou partiellement exemptés d’impôt, en vertu des
-exemptions fiscales en matière internationale visée à l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du
-22 septembre 2000;(16)
+a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des
+exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;(20)
 b) les assurés qui font l'objet d'une taxation d'office; (17)
 c) les assurés volontaires; (17)
 d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la
@@ -255,7 +254,6 @@ Art. 33(14) Subsides indûment touchés
 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (19), ce service peut en demander la restitution au nom et pour le compte du service de
 l'assurance-maladie.
 Art. 34(7) Incitation
-
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
 Chapitre VII Voies de droit
@@ -339,8 +337,8 @@ Art. 45 Procédure
 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé
 à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
-
 membres du tribunal et l’établissement des faits.
+
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 Art. 46 Frais
@@ -447,9 +445,11 @@ Entrée en vigueur
 
 10.10.2008
 11.11.2008
+27.09.2009
 
 01.01.2009
 11.11.2008
+01.01.2010
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -480,3 +480,4 @@ n.t. : 21/1, 23/2, 23/5
 n.t. : 20/3, 23/6, 23/7, 37/c
 18. n. : 21/4; n.t. : 22/4
 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
+20. n.t. : 27/a
