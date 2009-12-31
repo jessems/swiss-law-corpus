@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.5"
 title: "Arrêté relatif aux apprenant-e-s ayant des besoins particuliers liés à un handicap durant la scolarité post-obligatoire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63460/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12096"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Arrêté
 relatif aux apprenant-e-s ayant des besoins particuliers
 liés à un handicap durant la scolarité post-obligatoire
+
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -56,8 +60,9 @@ d’application
 Art. 3 Le présent arrêté s'applique aux apprenant-e-s ayant des besoins
 particuliers liés à un handicap et fréquentant un lycée ou un établissement de
 formation professionnelle du canton.
+o
 
-FO 2007 No 97
+FO 2007 N 97
 1)
 RS 412.10
 2)
@@ -89,10 +94,10 @@ TITRE II
 Organisation
 Procédure
 
-Art. 5 1Il appartient à l'apprenant-e qui a des besoins particuliers liés à un
+Art. 58) 1Il appartient à l'apprenant-e qui a des besoins particuliers liés à un
 handicap, ou à ses représentants légaux, d'adresser à la direction du lycée ou
 de l'école un dossier exhaustif. Une copie de ce dossier est transmise au
-service de la formation professionnelle et des lycées.
+service des formations postobligatoires.
 2
 
 Ce dossier comprend les rapports des spécialistes qui suivent l'apprenant-e,
@@ -140,6 +145,19 @@ un cas particulier.
 Elle donne son aval et veille à ce que les mesures proposées permettent à
 l'apprenant-e d'acquérir les compétences et connaissances nécessaires à la
 formation envisagée.
+
+8)
+
+2
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
+2010
+
+er
+
+janvier
+
+410.131.5
 Compétence des
 enseignants
 1. Dépistage
@@ -150,9 +168,6 @@ apprenant-e, l'enseignant-e doit:
 – en parler à la personne en formation ou à ses représentants légaux;
 – proposer de contacter le-la conseiller-ère aux apprenant-e-s.
 
-2
-
-410.131.5
 2. Suivi
 
 Art. 10 Lorsqu'un-e apprenant-e est reconnu-e comme ayant un handicap, la
