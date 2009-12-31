@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordinanza del 17 ottobre 2007 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul controllo dei composti chimici, OCCC)"
 short: "OCCC"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ utilizzabili a scopi civili e militari
 946.202.21
 
 (Ordinanza sul controllo dei composti chimici, OCCC)
-del 17 ottobre 2007 (Stato 1° gennaio 2009)
+del 17 ottobre 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 11 e 22 della legge del 13 dicembre 19961 sul controllo dei beni a
@@ -676,13 +676,13 @@ Art. 24
 Autorità competente per il rilascio delle autorizzazioni
 
 1 L’autorità concedente è la SECO.
-2 Per domande di importanza fondamentale, in particolare politica, decide la SECO
-d’intesa con le autorità competenti del Dipartimento federale degli affari esteri e del
+2 Sulle domande di importanza fondamentale, in particolare politica, decide la SECO
+d’intesa con le autorità competenti del Dipartimento federale degli affari esteri e
 
 5
 6
 
-RS 632.10, All.
+RS 632.10 allegato
 RS 0.515.08
 
 9
@@ -692,7 +692,7 @@ RS 0.515.08
 Commercio con l'estero
 
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
-(DDPS) e previa consultazione delle unità del servizio informazioni civile.7
+(DDPS) e previa consultazione del Servizio delle attività informative della Confederazione.7
 3 Se non è possibile raggiungere un’intesa, decide il Consiglio federale su proposta
 
 del DFE.
@@ -742,7 +742,6 @@ Rifiuto dell’autorizzazione
 2 L’autorizzazione a produrre, lavorare, consumare o stoccare i composti chimici
 
 figuranti nella tabella 1 è rifiutata specialmente se:
-a.
 
 7
 8
@@ -751,9 +750,8 @@ a.
 
 10
 
-l’attività prevista non si prefigge scopi di ricerca, scopi medici o farmaceutici;
-Nuovo testo giusta il n. 22 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 23 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 RS 311.0
 RS 0.515.08
 RS 0.515.08
@@ -761,6 +759,10 @@ RS 0.515.08
 Ordinanza sul controllo dei composti chimici
 
 946.202.21
+
+a.
+
+l’attività prevista non si prefigge scopi di ricerca, scopi medici o farmaceutici;
 
 b.
 
@@ -826,7 +828,6 @@ La SECO può rilasciare un permesso generale d’esportazione (PGO) per
 l’esportazione dei composti chimici menzionati nelle tabelle 2 e 3, se questi sono
 destinati a utilizzatori finali con sede o domicilio in uno Stato contraente della
 CAC11.
-
 11
 
 RS 0.515.08

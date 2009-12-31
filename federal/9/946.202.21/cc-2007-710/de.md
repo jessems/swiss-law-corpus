@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Verordnung vom 17. Oktober 2007 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Kontrolle von Chemikalien mit
 ziviler und militärischer Verwendungsmöglichkeit
 (Chemikalienkontrollverordnung, ChKV)
-vom 17. Oktober 2007 (Stand am 1. Januar 2009)
+vom 17. Oktober 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 des Güterkontrollgesetzes
@@ -307,18 +307,17 @@ Angaben über das Werk, seinen genauen Standort mit Adresse und die Bezeichnung 
 
 b.
 
-Angaben über alle Betriebe innerhalb des Werkes, in denen mehr als 30 t
-einer Chemikalie der Liste 3 produziert wurden, mit Bezeichnung der genauen Standorte und der Firmen, die sie betreiben, sowie ihre hauptsächlichen Tätigkeiten;
+Angaben über alle Betriebe innerhalb des Werkes, in denen mehr als 30 t einer Chemikalie der Liste 3 produziert wurden, mit Bezeichnung der genauen
+Standorte und der Firmen, die sie betreiben, sowie ihre hauptsächlichen Tätigkeiten;
 
 c.
 
 die genaue Bezeichnung der Chemikalien, mit Angaben der ungefähren Produktionsmengen und der Verwendungszwecke.
 
-4 Wird
+4 Wird nach Abgabe der Meldung nach Absatz 2 Buchstabe b eine zusätzliche Tä-
 
-nach Abgabe der Meldung nach Absatz 2 Buchstabe b eine zusätzliche
-Tätigkeit geplant, so ist diese spätestens zehn Tage vor der Aufnahme der Tätigkeit
-zu melden.
+tigkeit geplant, so ist diese spätestens zehn Tage vor der Aufnahme der Tätigkeit zu
+melden.
 Art. 10
 
 Chemikalien der Liste 3 in Mischungen und als Zwischen- oder
@@ -485,9 +484,9 @@ gegenüber Nichtvertragsstaaten
 1 Die Ein- und Ausfuhr von Chemikalien der Liste 2 von und nach Nichtvertrags-
 
 staaten ist verboten.
-2 Dieses Verbot gilt auch für Mischungen mit Chemikalien der Liste 2 mit Ausnah-
+2 Dieses Verbot gilt auch für Mischungen mit Chemikalien der Liste 2 mit Aus-
 
-me von Produkten, die:
+nahme von Produkten, die:
 a.
 
 weniger als 1 Gewichtsprozent einer Chemikalie der Liste 2A enthalten;
@@ -637,7 +636,7 @@ Bewilligungsstelle
 
 das SECO im Einvernehmen mit den zuständigen Stellen des Eidgenössischen
 Departements für auswärtige Angelegenheiten und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) sowie nach Anhörung
-der Dienststellen des zivilen Nachrichtendienstes.7
+des Nachrichtendienstes des Bundes.7
 3 Kommt keine Einigung zustande, so entscheidet auf Antrag des EVD der Bundes-
 
 rat.
@@ -658,8 +657,8 @@ des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuchs8 verpflichtet
 8
 
 SR 0.515.08
-Fassung gemäss Anhang Ziff. 22 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. II 23 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 SR 311.0
 
 9
@@ -964,8 +963,8 @@ Aussenhandel
 
 c.
 
-dem Inspektionsteam und der Begleitequipe Fernmeldeeinrichtungen, Arbeitsräume mit elektrischen Anschlüssen und die erforderlichen Transportmittel innerhalb der Inspektionsstätte zur Verfügung zu stellen, soweit dies
-für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
+dem Inspektionsteam und der Begleitequipe Fernmeldeeinrichtungen, Arbeitsräume mit elektrischen Anschlüssen und die erforderlichen Transportmittel innerhalb der Inspektionsstätte zur Verfügung zu stellen, soweit
+dies für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
 
 d.
 
