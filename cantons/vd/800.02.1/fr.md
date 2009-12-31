@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.02.1"
 title: "RÈGLEMENT d'application de la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2009-09-15"
-source: "https://www.lexfind.ch/tolv/135519/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/135521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24221"
 format: "pdf"
 ---
 
-Adopté le 01.07.2009, entrée en vigueur le 15.09.2009 - Etat au 15.09.2009 (en vigueur)
+Adopté le 01.07.2009, entrée en vigueur le 15.09.2009 - Etat au 01.01.2010 (en vigueur)
 
 RÈGLEMENT
 800.02.1
@@ -19,23 +19,40 @@ du 1 juillet 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 65a de la Constitution du Canton de Vaud du 14 avril 2003 A
-vu la loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif B
-vu la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics C
+vu l'article 65a de la Constitution du Canton de Vaud du 14 avril 2003
+
+A
+
+vu la loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif
+vu la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics
+
+B
+
+C
+
 vu le préavis du Département de la santé et de l'action sociale
 arrête
 
 Art. 1
+1
+
 But
-1
+
 Le présent règlement a pour objet l'application de la loi sur l'interdiction de fumer dans les lieux publics.
+
 Art. 2
+1
+
 Espaces fermés (art. 2 LIFLP)
-1
+
 Sont notamment considérés comme espaces fermés les tentes, chapiteaux, cantines, yourtes, etc.
+
 Art. 3
+
 Lieux de détention et de séjour permanent ou prolongé (art. 4 LIFLP)
+
 1
+
 L'exploitant ou le responsable peut autoriser de fumer dans un lieu privatif à condition que ce dernier soit occupé
 uniquement par un ou des fumeurs.
 2
@@ -52,55 +69,53 @@ Art. 4
 
 Fumoirs (art. 5 LIFLP)
 a) Conception et caractéristiques
+
 1
+
 Le fumoir est un local séparé par des parois fixes et hermétiques. L'air chargé de fumée ne pénètre pas dans les pièces
 avoisinantes.
 2
+3
 
 Le dispositif de fermeture automatique du fumoir peut être mécanique, électrique ou électronique.
-
-3
-
 Les clients sont autorisés à prendre leur consommation dans le fumoir.
 
-b) Petits établissements
 Art. 5
-1
-Les établissements dont la masse salariale annuelle soumise à l'AVS est inférieure à CHF 100'000.– peuvent demander au
-département en charge de l'application de la loi sur les auberges et les débits de boissons (LADB) Ala création d'un fumoir
-dans une pièce existante, dans la mesure où celle-ci ne représente pas plus de la moitié de la surface dévolue au service.
-2
-
-Sur la base d'une demande écrite et justifiée, notamment au regard de la faible fréquentation du fumoir, ces établissements
-peuvent demander au département en charge de l'application de la LADB une dérogation à l'article 7, alinéa 1 du présent
-règlement dans la mesure où le fumoir qu'ils prévoient dispose d'une ventilation suffisante.
-3
-
-Pour le surplus, le fumoir doit répondre aux exigences de la loi et du présent règlement.
-
-c) Interventions exceptionnelles de nettoyage
 Art. 6
+
 1
+
+…
+c) Interventions exceptionnelles de nettoyage
+
+1
+
 Les interventions de nettoyage, effectuées durant l'utilisation du fumoir ou avant que l'air en ait été renouvelé, ont un
 caractère exceptionnel, notamment en cas d'importantes salissures.
 2
+3
 
 Les interventions de nettoyage doivent être de courte durée.
 
-3
-
 L'exploitant ou le responsable ne peut obliger un membre du personnel à effectuer des interventions de nettoyage, en
 particulier si celui-ci invoque un état de santé, tel que grossesse ou asthme.
-d) Ventilation
-Art. 7
-1
-Le fumoir doit être équipé d'une ventilation mécanique permettant un renouvellement d'air conforme à la
-norme SIA 382/1, avec diffusion d'air par flux laminaire.
 
 800.02.1
+Art. 7
 
 R. d'applic. LIFLP
 
+d) Ventilation
+
+1
+
+1
+
+Lorsqu'il dispose d'une fenêtre ou d'une ouverture sur l'extérieur permettant une aération régulière, le fumoir doit être
+équipé d'une ventilation mécanique répondant au minimum aux normes fixées par l'annexe III du règlement d'application de
+la loi sur l'aménagement du territoire et les constructions pour les locaux de fumeurs. A défaut, le fumoir doit être équipé
+d'une ventilation mécanique permettant un renouvellement d'air conforme à la norme SIA 382/1, avec diffusion d'air par
+flux laminaire.
 2
 
 Aucun transfert d'air chargé de fumée et d'odeur du local fumeur vers d'autres parties du système de ventilation ne doit
@@ -108,50 +123,70 @@ Aucun transfert d'air chargé de fumée et d'odeur du local fumeur vers d'autres
 fonction des horaires d'utilisation de ce dernier et l'adaptation correspondante des débits des ventilateurs qui utilisent les
 mêmes conduits.
 3
-
-Le fumoir doit être maintenu en dépression continue significative par rapport aux pièces communicantes.
-
 4
-
-L'air vicié doit être évacué vers l'extérieur sans gêne pour le voisinage.
-
 5
 
+Le fumoir doit être maintenu en dépression continue significative par rapport aux pièces communicantes.
+L'air vicié doit être évacué vers l'extérieur sans gêne pour le voisinage.
 L'exploitant de l'établissement est tenu de faire procéder au contrôle et au nettoyage régulier du système de ventilation.
 
-e) Autorisation
 Art. 8
+
+e) Autorisation
+
 1
-L'exploitant d'un établissement soumis à la LADB Aadresse sa demande d'autorisation pour installer un fumoir au
-département en charge de l'application de la LADB B au moyen du formulaire prévu à cet effet.
+
+A
+
+L'exploitant d'un établissement soumis à la LADB adresse sa demande d'autorisation pour installer un fumoir au
+B
+département en charge de l'application de la LADB au moyen du formulaire prévu à cet effet.
 2
 
 Les autorisations indiquent le nombre de personnes maximum que peut accueillir le fumoir en fonction du volume, de la
 ventilation de ce dernier et des normes incendies.
 3
 
-Les exigences des législations sur l'aménagement du territoire et des constructions C, sur la protection de l'environnement
+C
+
+Les exigences des législations sur l'aménagement du territoire et des constructions , sur la protection de l'environnement
 E
-D et sur l'énergie demeurent réservées.
-f) Attestation de conformité
+Det sur l'énergie demeurent réservées.
 Art. 9
+
+f) Attestation de conformité
+
 1
+
 L'installateur ou la personne assurant la maintenance du dispositif de ventilation mécanique atteste que celui-ci permet de
 respecter les exigences mentionnées à l'article 7 du présent règlement.
 2
 
-L'exploitant ou le responsable de l'établissement soumis à la LADB Aest tenu de présenter l'attestation de conformité de la
+A
+
+L'exploitant ou le responsable de l'établissement soumis à la LADB est tenu de présenter l'attestation de conformité de la
 ventilation du fumoir à l'occasion de tout contrôle.
 Art. 10
+
 Signalisation
+
 1
-La signalisation à mettre en place en application de la loi Aet du présent règlement, en particulier la signalisation de
+
+A
+
+La signalisation à mettre en place en application de la loi et du présent règlement, en particulier la signalisation de
 l'interdiction de fumer ainsi que des fumoirs, doit être d'un format minimal A5 (210 x 148 mm).
 Art. 11
+
 Période transitoire (art. 10 LIFLP)
+
 1
-Le département compétent pour appliquer la LADB Apeut autoriser les exploitants des établissements qui ont déposé une
-demande dans les quatre mois suivant l'entrée en vigueur de la loi Bà avoir un fumoir à titre provisoire qui ne satisfait pas
+
+A
+
+Le département compétent pour appliquer la LADB peut autoriser les exploitants des établissements qui ont déposé une
+B
+demande dans les quatre mois suivant l'entrée en vigueur de la loi à avoir un fumoir à titre provisoire qui ne satisfait pas
 aux exigences de ventilation fixées par l'article 7 du présent règlement. Ce fumoir doit satisfaire aux autres conditions
 prévues par la loi et par le règlement. Toutefois, pendant cette période transitoire, et sur demande de l'exploitant, le
 département en charge de l'application de la LADB peut octroyer une dérogation aux dispositions concernant la surface
@@ -165,21 +200,27 @@ délai, l'exploitant rend vraisemblable qu'il n'a pu satisfaire à ces condition
 l'autorité peut prolonger l'autorisation provisoire. Une telle prolongation ne peut toutefois excéder 6 mois à dater de la fin
 du délai transitoire.
 Art. 12
+
 Entrée en vigueur
+
 1
+
 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur à la
 même date que la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics.
 Entrée en vigueur : 15.09.2009
 
-800.02.1
-
 Tableau des modifications ( RLIFLP )
 
+800.02.1
+
 en vigueur
-Etat au 15.09.2009
+Etat au 01.01.2010
 
 Règlement d'application de la loi du 23 juin 2009 sur l'interdiction de
 fumer dans les lieux publics (RLIFLP)
+
+800.02.1-01
+
 du 01.07.2009
 
 (RA/FAO 07.07.2009)
@@ -187,6 +228,31 @@ du 01.07.2009
 ev le 15.09.2009
 
 (RA/FAO 25.08.2009)
+
+modif. en
+
+(RA/FAO 25/29.12.2009)
+
+ev le 01.01.2010
+
+(RA/FAO 25/29.12.2009)
+
+bloc le 16.12.2009
+Art.
+5
+7
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
+
+historique
+historique
 
 800.02.1
 
@@ -204,18 +270,12 @@ Comm. A : Constitution du 14.04.2003 du Canton de Vaud ( RSV 101.01)
 Comm. B : L'entrée en vigueur de cette loi est fixée au 01.05.2010
 Comm. C : Loi du 23.06.2009 sur l'interdiction de fumer dans les lieux publics ( RSV 800.02)
 
-Art. 5
-
-lien vers article
-
-Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
-
 Art. 8
 
 lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
-Comm. B : Règlement du 15.01.2003 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+Comm. B : Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 boissons ( RSV 935.31.1)
 Comm. C : Loi du 04.12.1985 l'aménagement du territoire et les constructions ( RSV 700.11); règlement du
 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les
