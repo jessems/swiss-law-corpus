@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22733/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "pdf"
 ---
@@ -33,14 +33,21 @@ Art. 1
 Das Recht der Verfügung über die Wasserkraft der öffentlichen Gewässer
 steht dem Kanton zu.
 Art. 2
+
 3 BG
+
 Der Kanton kann die Wasserkraft eines öffentlichen Gewässers selbst
 nutzbar machen oder das Recht zur Benützung andern überlassen.
 Art. 3
+
 17 BG
+
 1 Die Nutzbarmachung der Privatgewässer oder der öffentlichen Gewässer
+
 kraft Privatrechtes der Uferanstösser ist der Erlaubnis des Staatsrates
 untergeordnet.
+2 Die zur Zeit des Inkrafttretens des vorliegenden Beschlusses ausgeübten
+Rechte sind indessen vorbehalten, insofern deren Ausübung mit den
 
 1
 
@@ -48,9 +55,6 @@ Nutzbarmachung der Wasserkräfte – V
 
 773.11
 
-2 Die zur Zeit des Inkrafttretens des vorliegenden Beschlusses ausgeübten
-
-Rechte sind indessen vorbehalten, insofern deren Ausübung mit den
 wasserbaulichen Vorschriften des Bundes und des Kantons nicht im
 Widerspruch steht.
 3 Diese Rechte können ohne Erlaubnis des Staatsrates nicht abgetreten
@@ -59,10 +63,10 @@ Art. 4
 
 15 BG
 
-1 Sollte der Bund die Regulierung des Wasserstandes und des Abflusses
+1 Sollte der Bund die Regulierung des Wasserstandes und des Abflusses der
 
-der Saane sowie die Schaffung künstlicher Sammelbecken anordnen, kann
-der Staatsrat die beteiligten Gemeinden, Körperschaften und Privaten im
+Saane sowie die Schaffung künstlicher Sammelbecken anordnen, kann der
+Staatsrat die beteiligten Gemeinden, Körperschaften und Privaten im
 Verhältnis zu den Vorteilen, welche ihnen aus der Ausführung dieser
 Werke erwachsen, zu den Kosten heranziehen. Er ernennt zu diesem
 Zwecke eine Kommission, die unter Vorbehalt der Genehmigung des
@@ -72,84 +76,76 @@ II. KAPITEL
 Von der Benützung der Gewässer
 Art. 5
 Der Bau und die Änderung von Wasserwerken werden dem im
-Raumplanungs- und Baugesetz vom 9. Mai 1983 (Art. 172 ff. RPBG)
+Raumplanungs- und Baugesetz vom 9. Mai 1983 (Art. 140 ff. RPBG)
 festgelegten Baubewilligungsverfahren unterstellt.
 Art. 6
+
 30 BG
+
 Die eidgenössischen und kantonalen Beamten, welche mit der Polizei des
 Wasserbaus, der Fischerei und Schifffahrt sowie mit den hydrometrischen
-Arbeiten
-beauftragt
-sind,
-haben
-unter
-ihrer
-persönlichen
-Verantwortlichkeit freien Zutritt zu den Wasserwerken.
+Arbeiten beauftragt sind, haben unter ihrer persönlichen Verantwortlichkeit
+freien Zutritt zu den Wasserwerken.
 Art. 7
+
 32 BG
+
+1
+
 Die Nutzbarmachung der Wasserläufe wird einlässlich durch das
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (Art. 302 bis
-310) geregelt.
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (Art. 302 bis 310)
+geregelt.
 2 Schwierigkeiten, die in diesem Gesetz nicht vorgesehen sind und in den
 Rahmen des Artikels 32 Abs. 2 des Bundesgesetzes einschlagen,
 namentlich Uneinigkeiten, die sich ergeben können aus der Stauung des
-1
-
+Wasserlaufes in den Sammelbecken und der Wegnahme treibender
+Gegenstände, werden vom Staatsrat entschieden.
+3 Zur Wahrung der Interessen der Nutzungsberechtigten kann der Staatsrat
+auf Gesuch der Beteiligten und, wenn er es für gut findet, die Ausübung der
 2
 
 Nutzbarmachung der Wasserkräfte – V
 
 773.11
 
-Wasserlaufes in den Sammelbecken und der Wegnahme treibender
-Gegenstände, werden vom Staatsrat entschieden.
-3 Zur Wahrung der Interessen der Nutzungsberechtigten kann der Staatsrat
-auf Gesuch der Beteiligten und, wenn er es für gut findet, die Ausübung
-der erworbenen Rechte einschränken. In diesem Falle setzt er die hiefür
-den Nutzungsberechtigten zu entrichtende Entschädigung fest. Der
-Beschluss, welcher diese Vergütung festsetzt, kann innert zwanzig Tagen
-beim Zivilrichter angefochten werden.
+erworbenen Rechte einschränken. In diesem Falle setzt er die hiefür den
+Nutzungsberechtigten zu entrichtende Entschädigung fest. Der Beschluss,
+welcher diese Vergütung festsetzt, kann innert zwanzig Tagen beim
+Zivilrichter angefochten werden.
 Art. 8
-
 33 BG
-
-1 Der Staatsrat setzt unter Vorbehalt des Rekurses an das Bundesgericht
-
-die Beiträge fest, zu deren Entrichtung die Wasserwerkbesitzer verpflichtet
+1 Der Staatsrat setzt unter Vorbehalt des Rekurses an das Bundesgericht die
+Beiträge fest, zu deren Entrichtung die Wasserwerkbesitzer verpflichtet
 werden können für den Nutzen, den sie aus Vorrichtungen ziehen, die von
 andern erstellt worden sind.
 2 Wo die Umstände es rechtfertigen, kann er jederzeit die Bildung einer
 Genossenschaft sämtlicher Beteiligten anordnen.
 Art. 9
 35 - 37 BG
-Die durch die Bestimmungen der Artikel 35, 36 und 37 des
-Bundesgesetzes der kantonalen Behörde übertragenen Befugnisse werden
-vom Staatsrat ausgeübt.
+Die durch die Bestimmungen der Artikel 35, 36 und 37 des Bundesgesetzes
+der kantonalen Behörde übertragenen Befugnisse werden vom Staatsrat
+ausgeübt.
 III. KAPITEL
 Von der Verleihung von Wasserrechten
 Art. 10
+
 38 BG
+
 Die Verleihung von Wasserrechten auf dem Gebiete des Kantons erfolgt
 durch den Staatsrat.
 Art. 11
+
 60 BG
-Das Konzessionsgesuch wird dem Oberamtmann eingereicht mit
-folgenden Angaben:
-a) Name und Wohnort des Gesuchstellers;
-b) Name des Gewässers und Bezeichnung der Gemeinde, auf deren
-Gebiet das Wasserwerk erstellt werden soll;
-c) eine bei niedrigem Wasserstand vorgenommene Messung der von dem
-zu benützenden Wasserlauf gelieferten Wassermenge;
 
 1
 
-3
-
-Nutzbarmachung der Wasserkräfte – V
-
-773.11
-
+Das Konzessionsgesuch wird dem Oberamtmann eingereicht mit
+folgenden Angaben:
+a) Name und Wohnort des Gesuchstellers;
+b) Name des Gewässers und Bezeichnung der Gemeinde, auf deren Gebiet
+das Wasserwerk erstellt werden soll;
+c) eine bei niedrigem Wasserstand vorgenommene Messung der von dem
+zu benützenden Wasserlauf gelieferten Wassermenge;
 d) die Angabe der Wassermenge, die man zu benützen gedenkt und der
 Pferdekräfte, die auf der Turbinenachse erzeugt werden. Wird die
 Konzession von einer Gemeinde verlangt, ist das Kraftquantum
@@ -157,24 +153,24 @@ anzugeben, das für den öffentlichen Dienst verwendet wird, und
 dasjenige, das der Privatindustrie vorbehalten bleibt;
 e) einen allgemeinen Situationsplan, der in Form eines Katasterplanes im
 Massstab von 1:1000 erstellt ist und die Grenzen des anstossenden
+3
+
+Nutzbarmachung der Wasserkräfte – V
+
+773.11
+
 Eigentums bis zu einer Entfernung von 50 Meter des zu erstellenden
 Wasserwerkes anführt, ferner die Namen der Eigentümer und die
 Artikel des Katasters, die Strassen, Wege und öffentlichen Pfade, die
 Gebäude und endlich die verschiedenen geplanten Wasserwerke, das
-Gelände, das flussaufwärts infolge der Stauung das Hochwasser
-erreicht sowie die genaue Stelle, wo flussabwärts der Rückfluss des
-abgeleiteten Wassers in das natürliche Bett stattfinden wird;
+Gelände, das flussaufwärts infolge der Stauung das Hochwasser erreicht
+sowie die genaue Stelle, wo flussabwärts der Rückfluss des abgeleiteten
+Wassers in das natürliche Bett stattfinden wird;
 f) ein Längsprofil im Massstab von 1:1000 des Wasserlaufes, des
-Stauwehres, der Zufuhr- und Abfuhrkanäle und der verschiedenen
-Fälle unter Angabe der Richtung der Strömung und ihres
-verschiedenen Standes, verbunden mit dem nächsten Punkt der
-topografischen
-Nivellierung
-oder
-einer
-Merkziffer
-des
-Siegfriedatlasses.
+Stauwehres, der Zufuhr- und Abfuhrkanäle und der verschiedenen Fälle
+unter Angabe der Richtung der Strömung und ihres verschiedenen
+Standes, verbunden mit dem nächsten Punkt der topografischen
+Nivellierung oder einer Merkziffer des Siegfriedatlasses.
 Die Höhen werden im Massstab von 1:100 aufgenommen;
 g) Querprofile in genügender Menge im Massstab von 1:100 des
 Flussbettes und der verschiedenen Kanäle;
@@ -194,24 +190,32 @@ einem patentierten Geometer erstellt werden.
 3 Die Raumplanungs-, Umwelt- und Baudirektion kann je nach Umständen
 die Aufnahme aller oder eines Teiles dieser Pläne zu einem kleineren
 Massstab erlauben.
+Art. 12
+
+60 BG
+
+1 Das Konzessionsgesuch wird durch zweimaliges Einrücken ins Amtsblatt
+
+dem Publikum zur Kenntnis gebracht unter Aufforderung an diejenigen, die
+sich zu Einsprachen berechtigt glauben, ihre Gründe schriftlich und innert
+der peremptorischen Frist von 30 Tagen von der zweiten Veröffentlichung
+an dem Oberamt einzureichen.
+
 4
 
 Nutzbarmachung der Wasserkräfte – V
 
 773.11
 
-Art. 12
-60 BG
-1 Das Konzessionsgesuch wird durch zweimaliges Einrücken ins Amtsblatt
-dem Publikum zur Kenntnis gebracht unter Aufforderung an diejenigen,
-die sich zu Einsprachen berechtigt glauben, ihre Gründe schriftlich und
-innert der peremptorischen Frist von 30 Tagen von der zweiten
-Veröffentlichung an dem Oberamt einzureichen.
-2 Der Oberamtmann übermittelt das Gesuch mit dem Ergebnis der
+2
+
+Der Oberamtmann übermittelt das Gesuch mit dem Ergebnis der
 stattgehabten Veröffentlichungen dem Staatsrat, welcher die Konzession
 bewilligt oder verweigert.
 Art. 13
+
 60 BG
+
 Die Wasserfassung kann nur dem Eigentümer des Uferbodens oder nur mit
 seinem Einverständnis erlaubt werden, ausgenommen die Fälle von
 Enteignung zu gemeinnützigen Zwecken.
@@ -235,12 +239,6 @@ Pflichten, die aus der Konzession hervorgehen, vor das Kantonsgericht
 gebracht.
 1
 
-5
-
-Nutzbarmachung der Wasserkräfte – V
-
-773.11
-
 IV. KAPITEL
 Schlussbestimmungen
 Art. 17
@@ -248,13 +246,19 @@ Art. 17
 bestehenden Benützungsrechte fest.
 2 Nicht vorgebrachte Rechte können als null und nichtig erklärt oder als
 solche betrachtet werden.
+
+5
+
+Nutzbarmachung der Wasserkräfte – V
+
+773.11
+
 Art. 18
 1 Vorliegender Beschluss tritt gleichzeitig mit dem Bundesgesetz, also am
 
 1. Januar 1918 in Kraft. Er wird im Amtsblatt veröffentlicht, in Heften
 gedruckt und der Gesetzessammlung einverleibt.
-2 Die Raumplanungs-, Umwelt- und Baudirektion sorgt für dessen
-Vollzug.
+2 Die Raumplanungs-, Umwelt- und Baudirektion sorgt für dessen Vollzug.
 ———————
 
 Genehmigung
