@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82064/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/82065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf-layout"
 ---
@@ -58,7 +58,7 @@ Der kantonalen Steuerverwaltung obliegen insbesondere:
 - 7. der Entscheid über Steuererlassgesuche, soweit sie in der Kompetenz des Kantons liegen;
 - 8. die Bezeichnung des kantonalen Vertreters in der Eidgenössischen Erlasskommission (Art. 102 Abs. 4 DBG);
 - 9. die Vertretung des Staates im Beschwerdeverfahren sowie die Erhebung von Beschwerden (Art. 140 ff. und 146 DBG);
-- 10. die Anzeige an die Strafuntersuchungsbehörden in Fällen von Steuerbetrug und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG) und die Vertretung des Staates vor Strafuntersuchungsbehörden und Gerichten;
+- 10. die Anzeige an die Strafuntersuchungsbehörden und die Vertretung des Staates in den mit Steuerforderungen zusammenhängenden Strafverfahren;
 - 11. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG);
 - 12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG);
 - 13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten Steuerzahlungen aus dem vereinfachten Abrechnungsverfahren gemäss Bundesgesetz gegen die Schwarzarbeit[^7], das Inkasso der geschuldeten, aber von den Arbeitgebern nicht abgelieferten Steuern und die Abrechnung über die an der Quelle erhobene direkte Bundessteuer (Art. 37a DBG).
@@ -127,12 +127,12 @@ Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufw
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^17] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170) und vom 23. Dezember 2008 (GS 22-55).
+[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170), vom 23. Dezember 2008 (GS 22-55) und vom 15. Dezember 2009 (GS 22-85c).
 [^2]: Ingress in der Fassung vom 16. Januar 2001.
 [^3]: SR 642.11.
 [^4]: SRSZ 172.200.
 [^5]: Ziffer 3 in der Fassung vom 16. Januar 2001.
-[^6]: Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
+[^6]: Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008, Ziffer 10 in der Fassung vom 15. Dezember 2009 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
 [^7]: SR 822.41.
 [^8]: Fassung vom 18. Dezember 2007.
 [^9]: Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
@@ -143,4 +143,4 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^17] Sie wird im Amtsblatt ve
 [^14]: GS 17-630.
 [^15]: Neu eingefügt am 16. Januar 2001.
 [^16]: SRSZ 172.219.
-[^17]: In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) und vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
+[^17]: In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) in Kraft getreten.
