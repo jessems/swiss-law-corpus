@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Verordnung vom 15. Oktober 2003 über die elektronische Kriegführung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.292
 
 (VEKF)
-vom 15. Oktober 2003 (Stand am 1. Januar 2009)
+vom 15. Oktober 2003 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 Absatz 3 des Militärgesetzes vom 3. Februar 19951 (MG)
@@ -77,12 +77,11 @@ Organisation und Verwaltung
 Funkaufklärungsaufträge zu erteilen:
 a.
 
-der Strategische Nachrichtendienst;
+der Nachrichtendienst des Bundes (NDB);
 
-b.3 der Dienst für Analyse und Prävention (DAP);
-c.
+b.
 
-der Militärische Nachrichtendienst.4
+der Nachrichtendienst der Armee.3
 
 Art. 3
 
@@ -98,7 +97,7 @@ und effektiven Einsatzes der ständigen Funkaufklärung.
 eine schriftliche Leistungsvereinbarung ab.
 4 Nachrichtendienstliche Kontakte der EKF zu ausländischen Fachstellen erfolgen
 
-über den Strategischen Nachrichtendienst.
+über den NDB.4
 Art. 4
 
 Aufgaben
@@ -141,10 +140,10 @@ objekte im Ausland. Personen in der Schweiz dürfen nicht Gegenstand von Funkauf
 
 2
 
-Fassung gemäss Anhang Ziff. 18 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3217).
+Fassung gemäss Anhang 4 Ziff. II 19 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 19 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Fassung gemäss Ziff. I der V vom 11. Aug. 2006, in Kraft seit 1. Okt. 2006
 (AS 2006 3719).
 
@@ -161,9 +160,9 @@ Informationen, wenn die Erfüllung des Auftrags dadurch nicht beeinträchtigt wi
 
 3 Die Weiterleitung von Nebenprodukten nach Absatz 2 wird in den Rahmenverein-
 
-barungen geregelt. Nebenprodukte nach Artikel 99 Absatz 2bis MG leitet die EKF
-über den DAP an die Strafverfolgungsbehörden des Bundes weiter. Sie vereinbart
-die Weiterleitung mit den berechtigten Empfängern.6
+barungen geregelt. Nebenprodukte nach Artikel 5 Absatz 2 des Bundesgesetzes vom
+3. Oktober 20086 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes und nach Artikel 99 Absatz 2bis MG leitet die EKF über den NDB an die Strafverfolgungsbehörden des Bundes weiter. Sie vereinbart die Weiterleitung mit den
+berechtigten Empfängern.7
 Art. 6
 
 Datenbearbeitung
@@ -180,7 +179,7 @@ bleiben.
 
 3 Die EKF informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
-tragten7 in allgemeiner Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten,
+tragten8 in allgemeiner Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten,
 werden dem Schweizerischen Bundesarchiv angeboten.
 4 Die
 
@@ -202,24 +201,28 @@ Ausland erfasst und an die Auftraggeber weitergeleitet.
 
 die Funkaufklärung werden die notwendigen technischen Grundlagen beschafft und die notwendigen Messungen und Versuche durchgeführt.
 
-3 Der Chef der Armee bestimmt die Zuständigkeiten bei der Ausbildung für die
-
-elektronische Kriegführung.
-
 6
 7
 
-Eingefügt durch Anhang Ziff. 18 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+8
+
+SR 121
+Eingefügt durch Anhang Ziff. 18 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung
+gemäss Anhang 4 Ziff. II 19 der V vom 4. Dez. 2009 über den Nachrichtendienst des
+Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 3
 
 510.292
-Art. 8
 
 Organisation und Verwaltung
+
+3 Der Chef der Armee bestimmt die Zuständigkeiten bei der Ausbildung für die
+
+elektronische Kriegführung.
+Art. 8
 
 Funkaufklärung bei Einsätzen zur Friedensförderung
 
@@ -258,7 +261,7 @@ Nutzung der Einrichtungen der EKF zu technischen Zwecken
 Art. 11
 1 Das Bundesamt für Kommunikation kann beim VBS zu Planungszwecken und im
 
-Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19978 den Einsatz von
+Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19979 den Einsatz von
 Funkaufklärungsmitteln beantragen.
 2 Die EKF kann im Rahmen ihrer technischen und personellen Möglichkeiten Auf-
 
@@ -266,7 +269,7 @@ träge zur technischen Unterstützung anderer Behörden des Bundes und der Kanto
 entgegennehmen. Soweit zivile Frequenzen betroffen sind, erfolgt die Frequenzüberwachung in Absprache mit dem Bundesamt für Kommunikation. Die Einsätze
 und die Verwendung der Funkaufklärungsresultate richten sich nach den Rechtsgrundlagen der Auftraggeber.
 
-8
+9
 
 4
 
@@ -350,7 +353,7 @@ Organisation und Verwaltung
 
 4 Sie erstattet dem Chef VBS und dem Chef EJPD jährlich Bericht. Der Chef VBS
 
-informiert den Bundesrat.9
+informiert den Bundesrat.10
 5 Sie stellt den Schutz aller erhaltenen Informationen gemäss den für die Auftrag-
 
 geber und die EKF geltenden Regeln sicher.
@@ -388,15 +391,15 @@ gen Fachkompetenzen im Grundrechtsschutz, in der Funkaufklärung oder der Teleko
 2 Die Mitglieder der UKI nehmen ihre Aufgabe weisungsungebunden und persönlich
 
 wahr. Sie müssen vor Amtsantritt eine erweiterte Sicherheitsprüfung mit Befragung
-nach der Verordnung vom 19. Dezember 200110 über die Personensicherheitsprüfung ablegen.
+nach der Verordnung vom 19. Dezember 200111 über die Personensicherheitsprüfung ablegen.
 3 Der Chef VBS beantragt dem Bundesrat nach Anhörung der zuständigen Departe-
 
 mente Angehörige der Bundesverwaltung zur Wahl in die UKI. Der Bundesrat wählt
-die Mitglieder für vier Jahre.11
+die Mitglieder für vier Jahre.12
 
-9
 10
 11
+12
 
 6
 
@@ -420,7 +423,7 @@ Art. 20
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 200112 über Massnahmen zur Wahrung der inneren
+Die Verordnung vom 27. Juni 200113 über Massnahmen zur Wahrung der inneren
 Sicherheit wird wie folgt geändert:
 Art. 9a
 …
@@ -430,9 +433,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2003 in Kraft.
 
-12
+13
 
-SR 120.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 2001 1829, 2004 4813 Anhang Ziff. 1, 2005 5601, 2006 919 3711, 2008 4943
+Ziff. I 1 5441 Art. 56 5747 Anhang Ziff. 1 6305 Anhang Ziff. 2, 2009 5093.
+AS 2009 6937 Anhang 4 Ziff. I Bst. a]. Siehe heute: die V über den Nachrichtendienst
+des Bundes vom 4. Dez. 2009 (SR 121.1).
 
 7
 
