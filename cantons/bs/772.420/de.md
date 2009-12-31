@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Verordnung betreffend Netznutzungsentgelte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19987/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/19989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -49,28 +49,29 @@ Blindenergieverbrauchs berücksichtigt werden.
 Für Bezugsstellen ohne oder mit sehr geringem Energieverbrauch
 wird für die Bemessung des Netznutzungsentgelts ein Minimalentgelt
 in Rechnung gestellt.
-6
-Die Tarife für elektrische Energie sind in der Verordnung betreffend
-Tarife der elektrischen Energie geregelt.
 
 1)
 
-SG 772.300.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. 2. 2009 (SG 772.300).
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.420
 
 Energie- und Wasserversorgung
 
-7
+6
 
+Die Tarife für elektrische Energie sind in der Verordnung betreffend
+Tarife der elektrischen Energie geregelt.
+7
 Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300 A muss mindestens 145 kW betragen. Wird dies nicht erreicht, so wird der Tarif in diesem Fall entsprechend angepasst.
 Normal- und Spartarife
 § 3. Der Normaltarif wird von Montag bis Freitag von 06.00 Uhr bis
 20.00 Uhr angewendet, der Spartarif während der restlichen Zeit.
 Messeinrichtungen
+
 § 4. Die IWB installieren pro Netzanschluss eine Messeinrichtung für
 die Erfassung der Verbrauchsdaten der allgemeinen Gebäudeinfrastruktur.
 2
@@ -97,9 +98,9 @@ Die Finanzierung der bundesrechtlich vorgeschriebenen kostendeckenden Einspeisev
 
 2
 
-Netznutzungsentgelte: V
-
 772.420
+
+Netznutzungsentgelte: V
 
 Gebühren und Kosten für Systemdienstleistungen, öffentliche Beleuchtung, Uhren und Leistungen
 § 8. Die Kosten für Leistungen an den Kanton Basel-Stadt in den Bereichen öffentliche Beleuchtung und öffentliche Uhren sowie die Finanzierung der ungedeckten Kosten der Solarstrombörse gemäss § 7
@@ -126,22 +127,40 @@ Anwendung
 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz
 sowie einer Bezugstelle mit einer Bezügersicherung kleiner 100A.
 Einfachtarif
-§ 10.
-Einfachtarif bis und mit 7500 kWh . . . . . . . . . . . . . . . 10.10 Rp./kWh
-Einfachtarif ab 7500 kWh . . . . . . . . . . . . . . . . . . . . . . 9.10 Rp./kWh
-Doppeltarif
-§ 11.
-Normaltarif bis und mit 4500 kWh . . . . . . . . . . . . . . . 11.10 Rp./kWh
-Normaltarif ab 4500 kWh . . . . . . . . . . . . . . . . . . . . . . 10.00 Rp./kWh
-Spartarif bis und mit 4500 kWh . . . . . . . . . . . . . . . . . . 3.80 Rp./kWh
-Spartarif ab 4500 kWh . . . . . . . . . . . . . . . . . . . . . . . . . 3.40 Rp./kWh
+§ 10.2)
+Einfachtarif bis und mit 7500 kWh . . . . . . . . . . . . .
+Einfachtarif ab 7500 kWh . . . . . . . . . . . . . . . . . . . .
+
+2)
+
+10.80 Rp./kWh
+9.70 Rp./kWh
+
+§§ 10, 11, 14, 15, 18, 19, 22, 27, 28, 31 und 32 in der Fassung des RRB vom 22. 12.
+2009 (wirksam seit 1. 1. 2010). Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Änderung getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2010, der mit den bisherigen
+Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2010,
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt
+wird.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 772.420
 
 Energie- und Wasserversorgung
+
+Doppeltarif
+§ 11.3)
+Normaltarif bis und mit 4500 kWh . . . . . . . . . . . . .
+Normaltarif ab 4500 kWh . . . . . . . . . . . . . . . . . . . .
+Spartarif bis und mit 4500 kWh . . . . . . . . . . . . . . . .
+Spartarif ab 4500 kWh . . . . . . . . . . . . . . . . . . . . . . .
+
+11.80 Rp./kWh
+10.70 Rp./kWh
+4.20 Rp./kWh
+3.80 Rp./kWh
 
 Minimalentgelt
 § 12. Für jede Bezugsstelle wird mindestens CHF 8.00 pro Monat in
@@ -154,27 +173,30 @@ Anwendung
 Versorgungsnetz sowie einer Bezugsstelle mit einer Bezügersicherung
 grösser oder gleich 100 A bis kleiner 300A zur Anwendung.
 Doppeltarif
-§ 14.
-Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6.40 Rp./kWh
-Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.00 Rp./kWh
-Leistungstarif
-§ 15.
-Viertelstündige monatliche Höchstleistung . . . . . . .
+§ 14.4)
+Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-7.20 CHF/kW
+6.90 Rp./kWh
+3.40 Rp./kWh
+
+Leistungstarif
+§ 15.5)
+Viertelstündige monatliche Höchstleistung . . . . .
+
+7.40 CHF/kW
 
 Minimalentgelt
 § 16. Für jede Bezugsstelle wird mindestens CHF 50.00 pro Monat in
 Rechnung gestellt.
-2. Absicherungen grösser oder gleich 300 A
-Anwendung
-§ 17. Die Bestimmungen kommen zur Anwendung, wenn die gesamte Energie in Niederspannung kleiner 1000 Volt AC mit einer Bezügersicherung grösser oder gleich 300 A erfolgt.
-2
-Wird die Messung auf der Mittelspannungsebene (Netzebene 5) vorgenommen, werden der Netznutzerin resp. dem Netznutzer die Transformationsverluste gutgeschrieben.
-Doppeltarif
-§ 18.
-Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.90 Rp./kWh
-Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.90 Rp./kWh
+
+3)
+
+§ 11: Siehe Fussnote 2.
+§ 14: Siehe Fussnote 2.
+5)
+§ 15: Siehe Fussnote 2.
+4)
 
 4
 
@@ -182,11 +204,24 @@ Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 Netznutzungsentgelte: V
 
-Leistungstarif
-§ 19.
-Viertelstündige monatliche Höchstleistung . . . . . . .
+2. Absicherungen grösser oder gleich 300 A
+Anwendung
+§ 17. Die Bestimmungen kommen zur Anwendung, wenn die gesamte Energie in Niederspannung kleiner 1000 Volt AC mit einer Bezügersicherung grösser oder gleich 300 A erfolgt.
+2
+Wird die Messung auf der Mittelspannungsebene (Netzebene 5) vorgenommen, werden der Netznutzerin resp. dem Netznutzer die Transformationsverluste gutgeschrieben.
+Doppeltarif
+§ 18.6)
+Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-4.50 CHF/kW
+4.40 Rp./kWh
+2.30 Rp./kWh
+
+Leistungstarif
+§ 19.7)
+Viertelstündige monatliche Höchstleistung . . . . .
+
+4.80 CHF/kW
 
 Minimalentgelt
 § 20. Für jede Bezugsstelle wird mindestens CHF 50.00 pro Monat in
@@ -202,11 +237,29 @@ Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit
 einer Bezugstelle mit einer Bezügersicherung bis und mit 100A kommt
 der Einfachtarif zur Anwendung.
 Einfachtarif
-§ 22.
-Einfachtarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10.10 Rp./kWh
+§ 22.8)
+Einfachtarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10.80 Rp./kWh
+
 Minimalentgelt
 § 23. Für jede Bezugsstelle wird mindestens CHF 8.00 pro Monat in
 Rechnung gestellt.
+6)
+
+§ 18: Siehe Fussnote 2.
+§ 19: Siehe Fussnote 2.
+8)
+§ 22: Siehe Fussnote 2.
+7)
+
+5
+1. 1. 2010 83
+
+772.420
+
+Energie- und Wasserversorgung
+
 Besondere Bestimmungen
 § 24. Die Kosten der Montage und Demontage der Messeinrichtungen werden von den IWB zusätzlich in Rechnung gestellt.
 2
@@ -221,56 +274,80 @@ Pauschalen pro Bezugstelle vereinbaren.
 2
 Änderungen der vereinbarten Bezugssituation sind den IWB schriftlich zu melden.
 
-5
-1. 1. 2009 81
-
-772.420
-
-Energie- und Wasserversorgung
-
 III. Netznutzungsentgelt Netzebene 5 (Mittelspannungsebene)
 Anwendung
 § 26. Die Bestimmungen der Netzebene 5 kommen zur Anwendung,
 wenn die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 Volt AC) beziehen und eine eigene Transformatorenstation nutzen.
 Doppeltarif
-§ 27.
-Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.50 Rp./kWh
-Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.80 Rp./kWh
+§ 27.9)
+Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+3.80 Rp./kWh
+2.10 Rp./kWh
+
 Leistungstarif
-§ 28. Viertelstündige monatliche Höchstleistung . 4.10 CHF/kW
+§ 28. 10)
+Viertelstündige monatliche Höchstleistung . . . . .
+
+4.30 CHF/kW
+
 Minimalentgelt
 § 29. Für jede Bezugsstelle wird mindestens CHF 200.00 pro Monat
 in Rechnung gestellt.
+
+9)
+10)
+
+6
+
+§ 27: Siehe Fussnote 2.
+§ 28: Siehe Fussnote 2.
+
+772.420
+
+Netznutzungsentgelte: V
 
 IV. Netznutzungsentgelt Netzebene 3 (Hochspannungsebene)
 Anwendung
 § 30. Die Bestimmungen der Netzebene 3 kommen zur Anwendung,
 wenn die Netznutzerinnen und Netznutzer die Energie direkt ab Hochspannung (50'000/150'000 Volt AC) beziehen und ein eigenes Unterwerk mit Transformierung nutzen.
 Doppeltarif
-§ 31.
-Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2.10 Rp./kWh
-Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.30 Rp./kWh
-Leistungstarif
-§ 32.
-Viertelstündige monatliche Höchstleistung . . . . . . .
+§ 31.11)
+Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2.90 CHF/kW
+2.20 Rp./kWh
+1.40 Rp./kWh
+
+Leistungstarif
+§ 32.12)
+Viertelstündige monatliche Höchstleistung . . . . .
+
+2.80 CHF/kW
 
 Minimalentgelt
 § 33. Für jede Bezugsstelle wird mindestens CHF 1000 pro Monat in
 Rechnung gestellt.
-
-6
-
-Netznutzungsentgelte: V
-
-772.420
 
 V. Netznutzungsentgelt Netzebene «öffentlicher Verkehr»
 (Gleichspannungsebene)
 Verträge
 § 34. Die IWB schliessen mit Netznutzerinnen und Netznutzern auf
 der Netzebene «öffentlicher Verkehr» Netznutzungsverträge ab.
+
+11)
+12)
+
+§ 31: Siehe Fussnote 2.
+§ 32: Siehe Fussnote 2.
+
+7
+1. 1. 2010 83
+
+772.420
+
+Energie- und Wasserversorgung
 
 VI. Übergangs- und Schlussbestimmungen
 Abgrenzung der Abrechnungs-Perioden
@@ -279,12 +356,11 @@ gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
 Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2009, der mit
 den bisherigen Tarifen in Rechnung gestellt wird, und in einen Anteil
 nach dem 1. Januar 2009, welcher mit den in dieser Verordnung festgelegten Tarifen in Rechnung gestellt wird.
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2009 wirksam2). Auf den gleichen Zeitpunkt wird die Verordnung betreffend
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2009 wirksam13). Auf den gleichen Zeitpunkt wird die Verordnung betreffend
 Netznutzungsentgelte vom 26. August 2008 aufgehoben.
 
-2)
+13)
+
+8
 
 Publiziert am 21. 3. 2009.
-
-7
-1. 1. 2009 81
