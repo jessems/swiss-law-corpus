@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Verordnung vom 28. September 2007 über die Zulassung von Fahrlehrern und Fahrlehrerinnen und ihre Berufsausübung (Fahrlehrerverordnung, FV)"
 short: "FV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Fahrlehrerinnen und ihre Berufsausübung
 741.522
 
 (Fahrlehrerverordnung, FV)
-vom 28. September 2007 (Stand am 1. Januar 2008)
+vom 28. September 2007 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3, 25 Absatz 2 Buchstabe c, 103 Absatz 1 und
@@ -168,7 +168,8 @@ dieser die Kompetenzen nach Anhang 1 Ziffer 1 abdeckt;
 b.
 
 den unbefristeten Führerausweis der Kategorie B besitzen und während den
-vorangegangenen zwei Jahren Motorfahrzeuge geführt haben, ohne eine verkehrsgefährdende Verletzung von Verkehrsvorschriften begangen zu haben;
+vorangegangenen zwei Jahren Motorfahrzeuge geführt haben, ohne eine
+verkehrsgefährdende Verletzung von Verkehrsvorschriften begangen zu haben;
 
 c.
 
@@ -213,7 +214,7 @@ Erteilung der Fahrlehrerbewilligung
 
 gen Kanton erteilt, in dem sie vorwiegend tätig sind.
 3 Die Fahrlehrerbewilligung ist unbefristet und gilt für die ganze Schweiz.
-4 Die Fahrlehrerbewilligung wird im Führerausweis eingetragen.
+
 4
 
 SR 741.51
@@ -221,9 +222,12 @@ SR 741.51
 3
 
 741.522
-Art. 7
 
 Strassenverkehr
+
+4 Die Fahrlehrerbewilligung wird im Führerausweis eingetragen.
+
+Art. 7
 
 Eidgenössischer Fachausweis «Fahrlehrer/Fahrlehrerin» und
 Zusatzqualifikationen
@@ -272,8 +276,6 @@ oder die Fahrlehrerin leicht erreichbare abstufbare Feststellbremse ist ausreich
 4 Fahrschulfahrzeuge müssen mit zusätzlichen Rückspiegeln ausgerüstet sein, die
 
 dem Fahrlehrer oder der Fahrlehrerin möglichst denselben Blickwinkel bieten wie
-dem Fahrschüler oder der Fahrschülerin. Davon ausgenommen sind Rampen- und
-Frontspiegel.
 5
 6
 
@@ -286,6 +288,8 @@ Fahrlehrerverordnung
 
 741.522
 
+dem Fahrschüler oder der Fahrschülerin. Davon ausgenommen sind Rampen- und
+Frontspiegel.
 5 Bei
 
 Fahrschulfahrzeugen müssen die Geschwindigkeitsanzeige und die für die
@@ -376,7 +380,7 @@ dafür sorgen, dass die Fahrlehrer und Fahrlehrerinnen die Bestimmungen
 
 b.
 
-eine aktuelle Gesamtarbeitskontrolle führen;
+eine aktuelle Gesamtarbeitszeitkontrolle führen;
 
 c.
 
@@ -909,240 +913,16 @@ Strassenverkehr bewegen.
 Fahrlehrerverordnung
 
 741.522
-Anhang 2
-(Art. 31 Abs. 3)
+Anhang 211
 
-Ausbildung nach Übergangsrecht
-I. Ausbildung
-1.
+11
 
-Anforderungen
-
-1.1
-
-Wer sich um die Fahrlehrerbewilligung bewirbt, hat bei der zuständigen
-Behörde des Wohnsitzkantons vor der Zulassung zur Ausbildung ein Gesuch
-mit Lebenslauf und Angaben über die gewünschte Bewilligungskategorie
-und die bisherige Ausbildung einzureichen. Dem Gesuch sind Berufszeugnisse beizulegen.
-
-1.2
-
-Zur Ausbildung zugelassen wird, wer:
-a. das 22. Altersjahr vollendet hat;
-b. sich über die bestandene Abschlussprüfung einer Berufslehre oder einer
-andern gleichwertigen Ausbildung ausweist;
-c. seit mindestens zwei Jahren im Besitz des schweizerischen Führerausweises ist und während dieser Zeit ein Motorfahrzeug geführt hat, ohne
-eine verkehrsgefährdende Verletzung von Verkehrsvorschriften begangen zu haben;
-d. nach bisherigem Verhalten für eine einwandfreie Berufsausübung Gewähr bietet;
-e. ein die verkehrspsychologische Eignung bestätigendes Gutachten beibringt;
-f. die Vorprüfung nach Artikel 31 Absatz 3 bestanden hat.
-
-1.3
-
-Verkehrsexperten und Verkehrsexpertinnen, die sich um die Fahrlehrerbewilligung bewerben, haben in der Ausbildung und Prüfung die Fächer
-nachzuholen, auf die sich die Verkehrsexperten-Prüfung nicht bezogen hat.
-
-2.
-
-Ausbildung
-
-2.1
-
-Die Bewerber und Bewerberinnen haben eine vom ASTRA anerkannte
-Berufsschule zu besuchen. Sie können durch die Prüfungskommission nach
-Ziffer 6.1 nach Anhören des Wohnsitzkantons vom Schulbesuch befreit
-werden, wenn sie nachweisen, dass sie die erforderlichen Kenntnisse auf andere Weise erworben haben.
-
-2.2
-
-Die Ausbildung muss den Personen, die sich um die Fahrlehrerbewilligung
-der Kategorien B, C und A bewerben, die für einen zweckmässigen Unterricht erforderlichen Kenntnisse in den Prüfungsfächern nach Ziffer II vermitteln und sie befähigen, theoretischen und praktischen Fahrunterricht zu erteilen und die Leistungen der Schüler und Schülerinnen zu beurteilen.
+Gültig bis zum 31. Dez. 2009 (siehe Art. 32 Abs. 2 hiervor).
 
 15
 
 741.522
-2.3
-
-Strassenverkehr
-
-Die Personen, die sich um die Fahrlehrerbewilligung der Kategorien B, C
-und A bewerben, erteilen im Rahmen des Lehrplanes übungshalber nach Anleitung und unter Aufsicht Fahrunterricht in der Berufsschule oder bei einem
-bzw. einer für die Berufsschule als Instruktor oder Instruktorin tätigen Fahrlehrer oder Fahrlehrerin. Sonstigen berufsmässigen Fahrunterricht (Art. 3)
-dürfen sie bis zur Erlangung der Fahrlehrerbewilligung nicht erteilen.
-
-3.
-
-Berufsschulen
-
-3.1
-
-Berufsschulen für Fahrlehrer und Fahrlehrerinnen bedürfen der Anerkennung durch das ASTRA. Die Anerkennung wird erteilt, wenn:
-a. die Leitung für die einwandfreie Führung der Berufsschule und die
-sachkundige Überwachung des Unterrichts Gewähr bietet;
-b. der Berufsschule für die einzelnen Fachgruppen geeignete Lehrkräfte
-zur Verfügung stehen;
-c. das geeignete Unterrichtslokal und -material vorhanden ist;
-d. der Lehrplan und der gebotene Lehrstoff die vorgeschriebene Ausbildung gewährleisten.
-
-3.2
-
-Die Berufsschulen haben dafür zu sorgen, dass die Ausbildung die für Fahrlehrer und Fahrlehrerinnen erforderlichen Kenntnisse und pädagogischen
-Fähigkeiten vermittelt. Sie haben für jeden Kandidaten und jede Kandidatin
-in jeder Fachgruppe aufgrund von schriftlichen Arbeiten oder Lehrproben
-eine Erfahrungsnote zu erteilen und sie mit den Unterlagen der Prüfungskommission zu übermitteln. Sie haben die Kandidaten und Kandidatinnen
-der am Ort der Berufsschule zuständigen Prüfungskommission zur Prüfung
-anzumelden.
-
-3.3
-
-Ergeben sich während der Ausbildung Zweifel an den erforderlichen Fähigkeiten des Kandidaten oder der Kandidatin, so führt die Berufsschule eine
-Zwischenprüfung durch und lädt dazu einen Vertreter oder eine Vertreterin
-der Prüfungskommission aus dem Kanton ein, in dem der Kandidat oder die
-Kandidatin seinen bzw. ihren Wohnsitz hat. Besteht der Kandidat oder die
-Kandidatin diese Prüfung nicht, so beantragt die Berufsschule dem Wohnsitzkanton die Verweigerung der Fahrlehrerbewilligung.
-
-3.4
-
-Das ASTRA kann die Anerkennung der Berufsschule entziehen, wenn die
-Voraussetzungen zur Erteilung nicht mehr gegeben sind oder wenn die
-Schule während mehr als zwei Jahren keine Ausbildungskurse durchgeführt
-hat.
-
-4.
-
-Fahrlehrerprüfungen
-
-4.1
-
-Nach Abschluss der Ausbildung haben die Personen, die sich um die Fahrlehrerbewilligung der Kategorien B, C und A bewerben, mündlich und
-schriftlich eine theoretische Prüfung in den in Ziffer II aufgeführten Fachgruppen zu bestehen. Ferner haben sie in der praktischen Prüfung probeweise theoretischen und praktischen Fahrunterricht zu erteilen und anschliessend den Fahrschüler oder die Fahrschülerin zu beurteilen.
 
 16
-
-Fahrlehrerverordnung
-
-741.522
-
-4.2
-
-Wer sich nach der Erlangung der Fahrlehrerbewilligung der Kategorie B um
-die Bewilligung der Kategorie C oder A bewirbt, hat eine theoretische Prüfung in den Fächern nach Ziffer II.2 oder II.3 sowie eine praktische Fahrlehrerprüfung abzulegen. Zur Erlangung der Fahrlehrerbewilligung der Kategorie B, C oder A hat der Inhaber oder die Inhaberin der Kategorie III die
-Ausbildung in denjenigen Fachgruppen, die er oder sie für die bisherige Tätigkeit nicht benötigt hat, zu ergänzen und in diesen Fachgruppen eine Prüfung zu bestehen.
-
-4.3
-
-Bei der Beurteilung der Fahrlehrerprüfung sind die Erfahrungsnoten der
-Berufsschulen zu berücksichtigen.
-
-4.4
-
-Die Prüfungskommission hat dem Kandidaten oder der Kandidatin das
-Ergebnis der Prüfung unter Angabe der Schlussnoten pro Fachgruppe, der
-Gesamtnote und, im Falle des Nichtbestehens, der Rechtsmittelbelehrung
-schriftlich zu eröffnen. Sie teilt das Ergebnis der Prüfung auch dem Wohnsitzkanton des Kandidaten oder der Kandidatin mit.
-
-5.
-
-Wiederholung der Prüfungen
-
-5.1
-
-Wer die Fahrlehrerprüfung nicht bestanden hat, wird frühestens nach Ablauf
-eines halben Jahres nochmals zur Prüfung zugelassen. Besteht der Kandidat
-oder die Kandidatin auch die zweite Prüfung nicht, so wird er oder sie frühestens nach Ablauf eines weiteren halben Jahres und nach Absolvierung
-von Ergänzungskursen zu einer dritten und letzten Prüfung zugelassen.
-
-5.2
-
-Die zweite Fahrlehrerprüfung bezieht sich nur auf die Fachgruppen, in denen
-das Ergebnis ungenügend war, die dritte dagegen auf alle Fächer der zweiten
-Prüfung.
-
-6.
-
-Prüfungskommissionen
-
-6.1
-
-Die Kantone setzen kantonale oder interkantonale Prüfungskommissionen
-ein. Diese müssen mehrheitlich aus Vertretern und Vertreterinnen der Kantone sowie weiteren Fachleuten, namentlich Psychologen und Psychologinnen, Pädagogen und Pädagoginnen sowie Fahrlehrern und Fahrlehrerinnen,
-zusammengesetzt sein.
-
-6.2
-
-Die Prüfungskommissionen führen die Fahrlehrerprüfungen durch.
-
-6.3
-
-Die Prüfungskommissionen sind zuständig für Kandidaten und Kandidatinnen sowie die Fahrlehrer und Fahrlehrerinnen aus Kantonen und für Berufsschulen in Kantonen, die in der Prüfungskommission vertreten sind. Kandidaten und Kandidatinnen, die eine auswärtige Berufsschule besuchen, legen
-die Fahrlehrerprüfung stets vor der am Ort der Berufsschule tätigen Prüfungskommission ab; die Prüfungskommission, in der der Wohnsitzkanton
-des Kandidaten oder der Kandidatin vertreten ist, kann in diesem Fall ein
-Mitglied an die Prüfung abordnen.
-
-6.4
-
-Die Prüfungskommissionen überwachen die Berufsschulen.
-
-17
-
-741.522
-7.
-
-Strassenverkehr
-
-Verfahren
-Gegen Entscheide der Prüfungskommission über das Ergebnis der Fahrlehrer- und Kontrollprüfungen ist die Beschwerde an die kantonale Behörde
-zulässig, die für die Erteilung der Fahrlehrerbewilligung zuständig ist.
-
-II. Fachgruppen der theoretischen Fahrlehrer-Prüfungen
-(Ziff. I.2. und I.4.)
-1.
-
-Für die Fahrlehrerbewilligungen der Kategorien B, C und A
-1. Fachgruppe: Psychologie
-Verkehrspsychologie, Entwicklung der Persönlichkeit, Kommunikation.
-2. Fachgruppe: Strassenverkehrsrecht
-Verkehrsregeln und Signalisation; Haftpflicht und Versicherungen; Ausweise; verwaltungsrechtliche Massnahmen; Grundzüge und Tatbestände des
-Verkehrsstrafrechts; Vorschriften über die Verzollung eingeführter Motorfahrzeuge und Bestandteile; Vorschriften über Fahrlehrer und Fahrlehrerinnen; Vorschriften über Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen; Vorschriften über internationalen Verkehr.
-3. Fachgruppe: Verkehrskunde
-Verkehrssehen; Verkehrsumwelt; Verkehrsdynamik; Verkehrstaktik; Verhalten bei Unfällen; lebensrettende Sofortmassnahmen; Gefahren und Folgen der Einnahme von Alkohol, Betäubungs- und Arzneimittel.
-4. Fachgruppe: Mathematik und Motorfahrzeugtechnik
-Mathematische Grundoperationen; Statik, Dynamik, Bewegungslehre;
-Kenntnisse über die Ausrüstung, den Aufbau und die Funktion der Bremsen,
-der Lichter, der Verbrennungsmotoren, der elektrischen Ausrüstung und der
-Kraftübertragung, soweit sie für die Beurteilung der Betriebssicherheit und
-der Fahrbereitschaft erforderlich sind; praktische Motorfahrzeugkunde, soweit sie der Betriebs- und Fahrbereitschaft dient.
-5. Fachgruppe: Geschäftskunde
-Buchhaltung und Kalkulation.
-
-2.
-
-Zusätzlich für die Fahrlehrerbewilligung der Kategorie C
-Fachgruppe Strassenverkehrsrecht
-Regeln und Vorschriften für den Schwerverkehr: Vorschriften für den Fahrverkehr, Verwendung der Fahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte, Sonntags- und Nachtfahrverbot, Transport gefährlicher Güter.
-
-18
-
-Fahrlehrerverordnung
-
-741.522
-
-Fachgruppe Motorfahrzeugtechnik und Physik
-Aufbau und Funktion der Bremsanlagen bei schweren Motorwagen und
-ihren Anhängern, der Kraftübertragung und der Kippmechanik; Arten und
-Arbeitsweise der Motoren in schweren Motorwagen; Anhängerbetrieb; Bereifung und Felgen; Fahrtschreiber; Fahrphysik.
-3.
-
-Zusätzlich für die Fahrlehrerbewilligung der Kategorie A
-Fachgruppe Motorradtechnik und Physik
-Praktische Motorradkunde und Kenntnisse über Bau und Ausrüstung der
-verschiedenen Motorräder, insbesondere über Bereifung, Bremsen, Antriebseinheit und Kraftübertragung, elektrische Anlage, soweit sie für die Beurteilung der Betriebssicherheit und der Fahrbereitschaft nötig sind; Fahrphysik
-der zwei- und dreirädrigen Motorräder.
-
-19
-
-741.522
-
-20
 
 Strassenverkehr
