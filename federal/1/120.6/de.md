@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Wahrung der inneren Sicherheit
 120.6
 
 (BWIS-Abgeltungsverordnung)1
-vom 1. Dezember 1999 (Stand am 1. Januar 2009)
+vom 1. Dezember 1999 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 und 30 des Bundesgesetzes vom 21. März 19972 über
@@ -42,14 +42,8 @@ Personen, bei welchen die Erfüllung der Aufgaben nach dem dritten Abschnitt des
 BWIS einen wichtigen Anteil ihrer regelmässigen Arbeit bildet.
 3 Zu den Lohnkosten zählen auch Arbeitgeberbeiträge an die berufliche Vorsorge
 
-und an gesetzlich vorgesehene Versicherungsprämien sowie Inkonvenienzentschädigungen. Weitere Lohnnebenkosten, Arbeitsplatz-, Ausbildungs-, Ausrüstungskosten
-oder andere Kosten sind damit abgegolten und werden nicht zusätzlich vergütet.
-4 Der Dienst für Analyse und Prävention (DAP) kontrolliert die Aufgabenerfüllung
-
-der Kantone und prüft, ob diese mit den ihr durch die Kantone einzureichenden
-Angaben und Belegen über die Anzahl Stellen, die dafür vorgesehenen Personen und
-die entsprechenden Lohnkosten im Einklang steht. Es setzt zudem die Anspruchsberechtigung für jeweils zwei Jahre fest. Der hierfür massgebliche Durchschnittslohn wird vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz
-und Sport (VBS) ebenfalls für jeweils zwei Jahre festgesetzt.4
+und an gesetzlich vorgesehene Versicherungsprämien sowie Inkonvenienzentschädigungen. Weitere Lohnnebenkosten, Arbeitsplatz-, Ausbildungs-, Ausrüstungskosten oder andere Kosten sind damit abgegolten und werden nicht zusätzlich vergütet.
+4 und 5 …4
 
 AS 2000 61
 1
@@ -60,8 +54,7 @@ SR 120
 3
 Siehe Art. 6 Abs. 2 BWIS
 4
-Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Aufgehoben gemäss Anhang 4 Ziff. II 3 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (SR 121.1).
 
 1
 
@@ -69,9 +62,22 @@ Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 20
 
 Sicherheit der Eidgenossenschaft
 
-5 Können sich der DAP und der Kanton über die Höhe der Abgeltung nicht einigen,
+Art. 2a5
 
-so entscheidet das VBS nach Anhören der kantonalen Polizeidirektion.5
+Kontrolle der Aufgabenerfüllung der Kantone
+durch den Nachrichtendienst des Bundes
+
+1 Der Nachrichtendienst des Bundes (NDB) kontrolliert die Aufgabenerfüllung der
+
+Kantone. Er prüft, ob die Aufgabenerfüllung mit den Angaben und Belegen über die
+Anzahl Stellen, die dafür vorgesehenen Personen und die entsprechenden Lohnkosten, die die Kantone ihm einreichen, im Einklang steht.
+2 Er setzt die Anspruchsberechtigung für jeweils zwei Jahre fest. Der hierfür mass-
+
+gebliche Durchschnittslohn wird vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) ebenfalls für jeweils zwei Jahre
+festgesetzt.
+3 Können sich der NDB und der Kanton über die Höhe der Abgeltung nicht einigen,
+
+so entscheidet das VBS nach Anhören der kantonalen Polizeidirektion.
 Art. 3
 
 Abgeltung für Schutzaufgaben
@@ -98,6 +104,11 @@ im Rahmen der bewilligten Kredite Abgeltungen, insbesondere für spezielle und
 umfangreiche Überwachungs-, Bewachungs- und Personenschutzaufträge.
 2 Für die Bemessung der Abgeltung gelten namentlich folgende Kriterien:
 
+5
+6
+
+2
+
 a.
 
 besondere Verhältnisse wie Grösse des Polizeikorps;
@@ -116,6 +127,15 @@ d.
 Vergütungsansätze nach den Richtlinien für die interkantonale polizeiliche
 Hilfeleistung unter Teilnahme des Bundes.
 
+Eingefügt durch Anhang 4 Ziff. II 3 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+BWIS-Abgeltungsverordnung
+
+120.6
+
 3 Die Abgeltung wird pauschal bestimmt oder es wird festgelegt, welche massgeben-
 
 den Kosten zu welchem Satz abgegolten werden. Die Entschädigung von mithelfenden Kantonen ist Sache des ersuchenden Kantons.
@@ -123,25 +143,7 @@ den Kosten zu welchem Satz abgegolten werden. Die Entschädigung von mithelfende
 
 lung des Auftrages die notwendigen Angaben. Können sich fedpol und der Kanton
 über die Höhe der Abgeltung nicht einigen, so entscheidet das Eidgenössische Justiz- und Polizeidepartement nach Anhören der kantonalen Polizeidirektion.7
-
-5
-6
-7
-
-2
-
-Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-
-BWIS-Abgeltungsverordnung
-
 Art. 4a8
-
-120.6
 
 Interkantonale Polizeieinsätze zu Gunsten des Bundes
 
@@ -171,8 +173,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
+7
 8
 
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Eingefügt durch Ziff. I der V vom 25. April 2001 (AS 2001 1369). Fassung gemäss Ziff. I
 der V vom 8. Dez. 2006 (AS 2006 5249).
 

@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ per la salvaguardia della sicurezza interna
 120.6
 
 (Ordinanza LMSI sulle prestazioni finanziarie)1
-del 1° dicembre 1999 (Stato 1° gennaio 2009)
+del 1° dicembre 1999 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 e 30 della legge federale del 21 marzo 19972
@@ -45,15 +45,16 @@ LMSI rappresenta una parte importante della loro regolare attività.
 denza professionale, i premi assicurativi previsti dalla legge e le indennità per
 inconvenienti. In tal modo, e non con un rimborso successivo, risultano coperti
 anche ulteriori costi salariali accessori, costi relativi al posto di lavoro, alla formazione o all’infrastruttura o altri costi.
-4 Il Servizio di analisi e prevenzione (SAP) controlla che i compiti dei Cantoni siano
+4 e 5 ...4
 
-adempiuti e verifica che essi corrispondano ai dati e ai documenti giustificativi che i
-Cantoni devono sottoporgli in merito al numero dei posti, delle persone occupate e
-dei costi salariali che ne risultano. Esso stabilisce inoltre ogni due anni il diritto
-all’indennità. Il salario medio determinante a questo scopo è stabilito, parimenti ogni
-due anni, dal Dipartimento federale della difesa, della protezione della popolazione e
-dello sport (DDPS).4
+Art. 2a5
 
+Controllo dell’adempimento dei compiti dei Cantoni da parte
+del Servizio delle attività informative della Confederazione
+
+1 Il Servizio delle attività informative della Confederazione (SIC) controlla l’adem-
+
+pimento dei compiti da parte dei Cantoni. Verifica che l’adempimento dei compiti
 RU 2000 61
 1
 Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1369).
@@ -62,8 +63,11 @@ RS 120
 3
 Cfr. art. 6 cpv. 2 LMSI
 4
-Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Abrogati dal n. II 3 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative
+della Confederazione, con effetto dal 1° gen. 2010 (RS 121.1).
+5
+Introdotto dal n. II 3 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative
+della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 1
 
@@ -71,9 +75,14 @@ Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1
 
 Sicurezza della Confederazione
 
-5 Qualora il SAP e il Cantone non trovassero un accordo sull’importo dell’indennità,
+corrisponda ai dati e ai documenti giustificativi che i Cantoni gli sottopongono in
+merito al numero dei posti, delle persone occupate e dei costi salariali che ne risultano.
+2 Stabilisce ogni due anni il diritto all’indennità. Il salario medio determinante al
+riguardo è parimenti stabilito ogni due anni dal Dipartimento federale della difesa,
+della protezione della popolazione e dello sport (DDPS).
+3 Qualora il SIC e il Cantone non trovassero un accordo sull’importo dell’indennità,
 
-il DDPS decide dopo aver sentito la direzione cantonale della polizia.5
+il DDPS decide dopo aver sentito la direzione cantonale della polizia.
 Art. 3
 
 Indennità per i compiti di protezione
@@ -122,27 +131,22 @@ prese in considerazione. Il compenso dei Cantoni che hanno prestato aiuti è a c
 del Cantone richiedente.
 4 Se l’indennità concerne determinati costi, il Cantone invia a fedpol le indicazioni
 
-necessarie dopo l’adempimento del mandato. Qualora fedpol e il Cantone non trovassero un accordo sull’importo dell’indennità, il Dipartimento federale di giustizia
-e polizia decide dopo aver sentito la direzione cantonale della polizia.7
+necessarie dopo l’adempimento del mandato. Qualora fedpol e il Cantone non tro-
 
-5
 6
-7
 
 2
 
 Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
-Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
 
 Ordinanza LMSI sulle prestazioni finanziarie
 
-Art. 4a8
-
 120.6
+
+vassero un accordo sull’importo dell’indennità, il Dipartimento federale di giustizia
+e polizia decide dopo aver sentito la direzione cantonale della polizia.7
+Art. 4a8
 
 Interventi intercantonali della polizia a favore della Confederazione
 
@@ -173,8 +177,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
+7
 8
 
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
 Introdotto dal n. I dell’O del 25 apr. 2001 (RU 2001 1369). Nuovo testo giusta il n. I
 dell’O del 8 dic. 2006 (RU 2006 5249).
 
