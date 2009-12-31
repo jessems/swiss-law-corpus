@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94656/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -526,11 +526,9 @@ Les oppositions doivent être motivées et adressées au conseil municipal par
 de dépôt des plans. Mention en est faite dans cet avis.
 
 725.1
-- 11 Art. 442
-c) Enquête sommaire
+- 11 Art. 442,8 c) Enquête sommaire
 En cas d'urgence, les délais prévus dans la présente loi peuvent être réduits à
-dix jours, à condition que les propriétaires concernés en aient été informés
-préalablement.
+20 jours, à condition que les propriétaires concernés en aient été informés préalablement.
 Art. 452
 d) Effets du dépôt des plans ou de l'avis personnel
 1
@@ -1285,11 +1283,11 @@ Art. 134 Droit applicable
 Les dispositions de la présente loi s'appliquent par analogie à la construction
 de moyens de transports construits par l'Etat ou les communes et à leur entretien, dans la mesure où la nature de l'ouvrage le permet et où elles ne sont pas
 contraires à la législation spéciale en la matière.
-Art. 1352 Moyens de transports publics existants
+Art. 1352 Moyens de transports p ublics existants
 Les moyens de transports publics existants subventionnés par l'Etat en lieu et
 place d'une route qui eût été construite en application de la loi du 18 mai 1927
 concernant la construction des routes et chemins reliant les villages de la montagne à la plaine ou de la loi du 1er février 1933 sur les routes, demeurent propriété de la commune et continuent à être exploités par celle-ci sous la surveillance du département compétent dans la mesure où ils n'ont pas été repris par
-l'Etat. Toutefois, si l'exp loitation est déficitaire, elle est reprise par le département compétent. Dans ce cas, l'article 128 est applicable.
+l'Etat. Toutefois, si l'exploitation est déficitaire, elle est reprise par le département compétent. Dans ce cas, l'article 128 est applicable.
 Art. 1362,4 Sort juridique en cas de construction d'une voie publique
 1
 Si un moyen de transport public a été construit en lieu et place d'une voie
@@ -2490,7 +2488,11 @@ RO/VS 2007, 168
 7
 Modification du 8 mai 2008: a.: art. 53, 226,
 227, 227bis; n.t.: art. 52, 69, 133
-BO No 23/2008
+RO/VS 2008, 42
+8
+Modification du 12 novembre 2009: n.t.: art.
+BO No 1/2010
+44
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -2506,3 +2508,4 @@ Vigueur
 
 1.1.2008
 1.1.2009
+1.1.2010
