@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/48044/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/48049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -1664,19 +1664,13 @@ conformément à l'article 943 du Code des obligations.
 3. Surveillance,
 recours
 
-Art. 11322) 1 Le registre du commerce est placé sous la surveillance du
-Département de la Justice qui exerce cette tâche, soit directement, soit par
-l'intermédiaire du Service de l'inspection et de l'exécution des peines.
+Art. 11322)49) 1 Le registre du commerce est placé sous la surveillance
+administrative du Département de la Justice, qui exerce cette tâche soit
+directement, soit par l'intermédiaire du Service juridique.
 2
 
-Les décisions du préposé sont sujettes à recours au Département de la
-Justice. Le délai de recours est de 14 jours. La procédure d'opposition est
-exclue.
-3
-
-Les décisions du Département de la Justice sont sujettes à recours à la
-Chambre administrative du Tribunal cantonal. Le délai de recours est de 14
-jours.
+Les décisions du préposé sont sujettes à recours à la Cour civile du Tribunal
+cantonal.
 
 26
 
@@ -1955,8 +1949,9 @@ vigueur depuis le 1er janvier 2002
 37)
 Nouvelle teneur selon le ch. I de l'ordonnance du 14 décembre 1999, en vigueur du
 1er janvier 2000 au 31 décembre 2000 et selon le ch. I de la loi du 6 décembre 2000
-portant introduction à la modification. Nouvelle teneur selon le ch. l de la loi du 22
-septembre 2004, en vigueur depuis le 1er janvier 2005
+portant introduction à la modification du Code civil suisse (nouveau droit du divorce).
+Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1er
+janvier 2005
 38)
 Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1er janvier 2005
 39)
@@ -1985,6 +1980,9 @@ RSJU 321.1
 RSJU 175.1
 48)
 RS 311.0
+49)
+Nouvelle teneur selon le ch. I de la loi du 28 octobre 2009, en vigueur depuis le 1er janvier
+2010
 
 31
 
