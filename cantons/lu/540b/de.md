@@ -3,87 +3,17 @@ jurisdiction: "LU"
 number: "540b"
 title: "Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/52642/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/52646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9891"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-540b
-
-Titel
-
-Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der
-Universität Luzern
-
-Abkürzung
-Datum
-
-23. Januar 2008
-
-Inkrafttreten
-
-1. September 2008
-
-Fundstelle
-
-G 2008 73
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (165KB)
-
-Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft
-der Universität Luzern vom 23. Januar 2008 (G 2008 73)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-25. 6. 08
-
-—
-
-G 2008 304
-
-§ 47
-
-geändert
-
-1
-
-SRL Nr. 540b
+Nr. 540b
 Studien- und Prüfungsordnung
 der Fakultät III für Rechtswissenschaft
 der Universität Luzern
-vom 23. Januar 2008*
+vom 23. Januar 2008* (Stand 1. Januar 2010)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 20001,
@@ -94,9 +24,6 @@ I. Allgemeines
 §1
 
 Studienangebot und Regelstudiendauer
-
-1
-
 Das Studienangebot der Fakultät III für Rechtswissenschaft der Universität Luzern
 (nachfolgend Fakultät) umfasst:
 a. das Bachelorstudium mit einer Regelstudiendauer von sechs Semestern;
@@ -105,8 +32,9 @@ Bachelorstudiums;
 c. ergänzende Einzelfachstudien;
 d. Mobilitätsstudien;
 e. Nebenfachstudien.
-2
+1
 
+2
 Die Fakultät fördert die Mobilität durch den Abschluss von Vereinbarungen mit anderen Rechtsfakultäten des In- und Auslandes.
 3
 
@@ -123,12 +51,12 @@ Nr. 540b
 §2
 
 Studienziele, Musterstudienplan, Lehrorganisation und Lehrformen
-
-1
-
 Die Fakultätsversammlung formuliert für das Bachelor- und für das Masterstudium
 Studienziele, welche als Grundlage und Leitlinie für die Ausrichtung und Gestaltung der
 Lehre und der Prüfungen dienen.
+
+1
+
 2
 
 Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung erstellt
@@ -159,9 +87,7 @@ Der Musterstudienplan für das Vollzeitstudium beruht auf Studienleistungen von
 grundsätzlich 30 Credits für die einzelnen Semester. Die Credits werden nach erfolgreich absolvierter Studienleistung gutgeschrieben.
 
 §4
-
 Studienberatung
-
 Die Fakultät bietet eine Studienberatung an.
 
 II. Prüfungen und verliehene Grade
@@ -199,21 +125,17 @@ d. Doktorin bzw. Doktor der Rechtswissenschaft ehrenhalber.
 
 2. Erstjahresprüfungen
 §6
-
 Ziel
-
 Mit den bestandenen Erstjahresprüfungen weist die Kandidatin bzw. der Kandidat nach,
 dass sie bzw. er sich für das Bachelorstudium eignet und dass sie bzw. er über ausreichende Kenntnisse in den geprüften Fächern verfügt.
-
 §7
 
 Allgemeines
-
-1
-
 Die Erstjahresprüfungen bestehen aus je einer benoteten und mit Credits bewerteten
 Klausur in drei Prüfungsfächern sowie aus dem zusätzlichen Erwerb von Credits in zwei
 Fächern.
+1
+
 2
 Benotete Prüfungen werden abgelegt in:
 a. ZGB I und II (Einleitung und Personenrecht sowie Familienrecht; 14 Credits);
@@ -228,10 +150,10 @@ b. Einführung in die Rechtswissenschaft: 4 Credits;
 §8
 
 Modalitäten
+Die Erstjahresprüfungen setzen sich aus den einzelnen Klausuren sowie aus dem Erwerb von Credits zusammen.
 
 1
 
-Die Erstjahresprüfungen setzen sich aus den einzelnen Klausuren sowie aus dem Erwerb von Credits zusammen.
 2
 
 Die Klausuren finden im Anschluss an die Lehrveranstaltungen eines Prüfungsfaches
@@ -255,6 +177,7 @@ genügenden Notendurchschnitt erzielt sowie die erforderlichen zusätzlichen Cre
 
 Wer die Erstjahresprüfungen nicht besteht, kann die Klausuren bzw. die Creditprüfungen einmal wiederholen.
 3
+
 Ist die erfolglose Erstjahresprüfung nach zwei Semestern abgelegt bzw. abgeschlossen
 worden, so müssen nur jene Klausuren wiederholt werden, in welchen die Kandidatin
 bzw. der Kandidat nicht mindestens die Note 5 erzielt hat.
@@ -265,16 +188,13 @@ Wer die Erstjahresprüfungen endgültig nicht besteht, erhält auf Wunsch eine B
 § 10
 
 Ziel
-
 Mit dem bestandenen Bachelorstudium weist die Kandidatin bzw. der Kandidat nach,
 dass sie bzw. er sich entsprechend den Studienzielen (§ 2 Abs. 1) die grundlegenden methodischen und fachlichen Kenntnisse angeeignet hat, welche für eine fachkundige und
 verantwortungsbewusste juristische Tätigkeit erforderlich sind und welche die Voraussetzungen für das Masterstudium bzw. für die juristische Weiterbildung schaffen.
 
 § 11
-1
 
 Allgemeines
-
 Das Aufbaustudium umfasst je eine benotete und mit Credits bewertete Prüfung in den
 folgenden Fächern:
 – Grundlagen des Rechts I und II (12 Credits);
@@ -287,6 +207,7 @@ folgenden Fächern:
 – Strafrecht III und IV (10 Credits);
 – Gesellschaftsrecht (6 Credits);
 – Verbundprüfung in ausgewählten Prüfungsfächern (vorbereitende Übungen insgesamt 8 Credits).
+1
 
 Nr. 540b
 
@@ -304,6 +225,7 @@ b. eine benotete und mit 6 Credits bewertete Seminararbeit.
 Wer nach Abschluss des 5. Semesters bereits die obligatorische Anzahl von drei Optionsfächern nach Abs. 2 mit genügenden Noten abgelegt hat, kann bei der fakultativen
 Wahl weiterer Fächer aus dieser Sechsergruppe im 6. Semester bei der Prüfungsanmeldung wählen, ob eine Note oder ein «pass» bzw. «fail» zugewiesen werden soll. Studierende, die innert der Regelstudiendauer zusätzliche Leistungen gemäss dieser Möglichkeit erwerben, weisen sich über eine besonders hohe Studieneffizienz aus, was im
 Bachelordiplom entsprechend vermerkt wird.
+
 4
 
 Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
@@ -311,10 +233,9 @@ Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
 § 12
 
 Modalitäten
-
+Das Bachelorstudium setzt sich aus den benoteten und mit Credits bewerteten Prüfungen über die Lehrveranstaltungen zu den einzelnen Prüfungsfächern zusammen.
 1
 
-Das Bachelorstudium setzt sich aus den benoteten und mit Credits bewerteten Prüfungen über die Lehrveranstaltungen zu den einzelnen Prüfungsfächern zusammen.
 2
 
 Die Prüfungen finden im Anschluss an die Lehrveranstaltungen (Haupttermin) oder im
@@ -342,9 +263,7 @@ Fremdsprachige («Tedesco Giuridico I und II») sechs Credits erworben hat;
 
 Nr. 540b
 
-f.
-
-durch Aktivitäten in der Arbeitswelt vier Credits erworben hat; die Fakultät erstellt
+f. durch Aktivitäten in der Arbeitswelt vier Credits erworben hat; die Fakultät erstellt
 eine Liste der zugelassenen Aktivitäten.
 
 § 14
@@ -354,8 +273,9 @@ Das Bachelorstudium besteht, wer nicht mehr als zwei ungenügende Noten und eine
 genügenden Notendurchschnitt erzielt sowie die erforderlichen Credits erworben hat.
 Auf die Fächer des Privatrechts darf nicht mehr als eine ungenügende Note entfallen.
 Für die Verbundprüfung werden drei Teilnoten im Privatrecht, öffentlichen Recht und
-Strafrecht festgesetzt und gemittelt. Die beiden schlechtesten Teilnoten zusammen müssen mindestens 6,0 Punkte erreichen, die drei Teilnoten zusammen mindestens 10,0
-Punkte.
+Strafrecht festgesetzt und gemittelt. Ergibt dieser Mittelwert die Note 3 oder tiefer, muss
+die Verbundprüfung wiederholt werden. Dasselbe gilt, wenn die beiden schlechtesten
+Teilnoten zusammengerechnet einen Wert von weniger als 6 Notenpunkten ergeben. 2
 1
 
 2
@@ -372,11 +292,8 @@ Wer das Bachelorstudium endgültig nicht besteht, erhält auf Wunsch ein Zertifi
 über die bestandenen Einzelprüfungen.
 
 § 15
-
 Gesamtnote und Gesamtprädikat
-
 Aus den Noten der Leistungen des Aufbaustudiums sowie aus den Noten der Erstjahresprüfungen wird eine Gesamtnote (Notendurchschnitt) sowie ein Gesamtprädikat errechnet.
-
 § 16
 
 Diplomierung
@@ -390,22 +307,24 @@ Diplom. Die Namen der Diplomierten werden veröffentlicht.
 
 4. Masterstudium
 § 17
-
 Ziel
-
 Mit dem bestandenen Masterstudium weist die Kandidatin bzw. der Kandidat nach, dass
-sie bzw. er sich entsprechend den Studienzielen (§ 2 Abs. 1) fortgeschrittene methodische und fachliche Kenntnisse angeeignet hat, welche für eine fachkundige und verantwortungsbewusste juristische Tätigkeit auf anspruchsvollerem Niveau erforderlich sind
-und welche die Voraussetzungen für die juristische Weiterbildung schaffen.
+sie bzw. er sich entsprechend den Studienzielen (§ 2 Abs. 1) fortgeschrittene methodische und fachliche Kenntnisse angeeignet hat, welche für eine fachkundige und verant-
+
+2
+
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
 
 Nr. 540b
 
+7
+
+wortungsbewusste juristische Tätigkeit auf anspruchsvollerem Niveau erforderlich sind
+und welche die Voraussetzungen für die juristische Weiterbildung schaffen.
+
 § 18
 
-7
 Allgemeines
-
-1
-
 Das Masterstudium umfasst Studienleistungen im Umfang von 90 Credits. Diese setzen
 sich wie folgt zusammen:
 a. benotete und mit Credits bewertete Prüfungen in juristischen Masterfächern (62 bis
@@ -415,14 +334,19 @@ c. Aktivitäten in der Arbeitswelt (4 Credits);
 d. Lehrveranstaltungen von Gastdozentinnen bzw. Gastdozenten (2 bis 4 Credits). Die
 Anrechnung der erfolgreichen Studienleistung erfolgt mit «pass»;
 e. Optional nichtjuristische Wahlfächer (bis 10 Credits). Die Anrechnung der erfolgreichen Studienleistung erfolgt mit «pass».
+1
+
 2
 Die Fakultät führt eine Liste der angebotenen Masterfächer. Als juristisches Masterfach
 kann auch ein Wahlfach nach § 11 Abs. 2 gewählt werden, sofern dieses nicht im Bachelorstudium gewählt worden ist.
 3
-Als Masterfach gilt auch
-a. ein Kolloquium oder ein Seminar zu einem juristischen oder nichtjuristischen Thema oder Fachbereich; im Fall des Seminars tritt an die Stelle der Prüfung die schriftliche oder gleichwertige Arbeit;
-b. die Teilnahme an nationalen und internationalen Wettbewerben; an die Stelle der
-benoteten Prüfung tritt diesfalls die benotete Leistung.
+
+Als Masterfach gelten auch folgende Lehrveranstaltungen:
+a. Ein Kolloquium oder eine seminarähnliche Veranstaltung zu einem juristischen oder
+nichtjuristischen Thema.
+b. Die Teilnahme an nationalen und internationalen Wettbewerben; diesfalls kann die
+im Rahmen des Wettbewerbs zu erbringende Leistung gegebenenfalls mit einer
+Masterarbeit nach § 18 Abs. 1b kombiniert werden. Näheres regelt die Wegleitung. 3
 4
 
 Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
@@ -430,25 +354,30 @@ Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
 § 19
 
 Bildung von Schwerpunkten
-
-1
-
 Die Fakultät kann im Interesse der Differenzierung der Masterabschlüsse die Bildung
 von Schwerpunkten vorsehen; der gewählte Schwerpunkt wird im Masterdiplom ausgewiesen.
+1
+
 2
 Die Fakultät kann den Studierenden durch Informationen die eigenverantwortliche Bildung von Schwerpunkten ermöglichen; der gebildete Schwerpunkt wird im Masterdiplom nicht genannt, aber auf Wunsch in einem Beiblatt zum Masterdiplom ausgewiesen.
 
 § 20
-
-Gemeinsame Masterabschlüsse
-
 1
 
+Gemeinsame Masterabschlüsse
 Die Fakultät kann mit anderen Fakultäten gemeinsame Masterabschlüsse vereinbaren.
 
 2
 
 Diese können 90 bis 180 Credits umfassen.
+
+3
+
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+
+8
+
+Nr. 540b
 
 § 21
 
@@ -457,11 +386,8 @@ Das Masterstudium setzt sich aus den benoteten und mit Credits bewerteten Prüfu
 sowie aus der benoteten und mit Credits bewerteten Masterarbeit zusammen; vorbehalten bleibt § 18 Abs. 1e.
 1
 
-8
-
-Nr. 540b
-
 2
+
 Die Prüfungen finden im Anschluss an die Lehrveranstaltungen (Haupttermin) oder im
 Anschluss an das folgende Semester (Nebentermin) statt.
 3
@@ -470,7 +396,14 @@ Die Prüfungen werden schriftlich oder mündlich abgenommen; die Dozentin bzw. d
 Dozent gibt die Prüfungsart am Anfang der Lehrveranstaltung bekannt.
 4
 
-Das Masterstudium soll im Vollzeitstudium nach drei Semestern seit Ende des Bachelorstudiums abgeschlossen werden.
+Für die Leistungsbewertung können neben oder anstelle einer mündlichen oder schriftlichen Prüfung auch schriftliche Arbeiten, die Beteiligung am Unterricht, Präsentationen
+und dergleichen einbezogen werden. 4
+5
+
+Einzelheiten zur Leistungsbewertung werden vor oder spätestens zu Beginn der Lehrveranstaltung bekannt gemacht. 5
+6
+
+Das Masterstudium soll im Vollzeitstudium nach drei Semestern seit Ende des Bachelorstudiums abgeschlossen werden. 6
 
 § 22
 
@@ -497,59 +430,64 @@ hat.
 
 Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden.
 
-3
+4
 
-Wer das Masterstudium endgültig nicht besteht, erhält auf Wunsch ein Zertifikat über
-die bestandenen Einzelprüfungen.
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+Eingefügt durch Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+Eingefügt durch Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
 
-§ 24
-
-Gesamtnote und Gesamtprädikat
-Aus den Noten der einzelnen Prüfungen werden eine Gesamtnote (Notendurchschnitt)
-und ein Gesamtprädikat errechnet.
-
-§ 25
-
-Diplomierung
-
-1
-
-Nach bestandener Prüfung erfolgt die Diplomierung zum Master der Rechtswissenschaft.
-2
-
-Die Fakultät erteilt ein mit der Unterschrift der Dekanin bzw. des Dekans versehenes
-Diplom. Die Namen der Diplomierten werden veröffentlicht.
+5
+6
 
 Nr. 540b
 
 9
 
+3
+Wer das Masterstudium endgültig nicht besteht, erhält auf Wunsch ein Zertifikat über
+die bestandenen Einzelprüfungen.
+
+§ 24
+Gesamtnote und Gesamtprädikat
+Aus den Noten der einzelnen Prüfungen werden eine Gesamtnote (Notendurchschnitt)
+und ein Gesamtprädikat errechnet.
+§ 25
+
+Diplomierung
+Nach bestandener Prüfung erfolgt die Diplomierung zum Master der Rechtswissenschaft.
+1
+
+2
+
+Die Fakultät erteilt ein mit der Unterschrift der Dekanin bzw. des Dekans versehenes
+Diplom. Die Namen der Diplomierten werden veröffentlicht.
+
 5. Doktorat
 § 26
-
 Ziel
 Mit dem abgeschlossenen Doktorat weist die Kandidatin bzw. der Kandidat die Fähigkeit zu selbständiger wissenschaftlicher Arbeit nach.
-
 § 27
 
 Zulassungsbedingungen
-
-1
-
 Die Zulassung zum Doktorat setzt voraus:
 a. ein mindestens mit dem Gesamtprädikat «cum laude» bestandenes Masterstudium
 oder eine andere gleichwertige Prüfung;
 b. die Vorlage einer Dissertation;
 c. die Immatrikulation in der Regel während der Dauer der Dissertation.
+1
+
 2
+
 Auf Antrag eines habilitierten Mitgliedes kann die Prüfungskommission ausnahmsweise eine Kandidatin bzw. einen Kandidaten zum Doktorat zulassen, die bzw. der lediglich
 das Gesamtprädikat «bene» im Masterstudium erreicht hat.
 
 § 28
-
 Gutachten
-
 Die Prüfungsdelegierte bzw. der Prüfungsdelegierte beauftragt zwei Mitglieder der Fakultät mit Referat und Korreferat. Mit dem Korreferat kann auch eine promovierte Lehrbeauftragte bzw. ein promovierter Lehrbeauftragter oder ein Mitglied einer anderen Fakultät betraut werden.
+
+10
+
+Nr. 540b
 
 § 29
 
@@ -559,6 +497,7 @@ Kandidat vertiefte Kenntnisse auf dem Gebiet der Dissertation nachzuweisen.
 1
 
 2
+
 Die Prüfungsdelegierte bzw. der Prüfungsdelegierte bestimmt hierfür ein Kollegium,
 dem die mit Referat und Korreferat betrauten Dozierenden angehören. Den Vorsitz führt
 ein habilitiertes Mitglied der Fakultät.
@@ -567,10 +506,11 @@ ein habilitiertes Mitglied der Fakultät.
 Können sich die Mitglieder des Kollegiums über die Bewertung der Arbeit und der im
 Kolloquium erbrachten Leistung nicht einigen, so wird der Notendurchschnitt berechnet.
 
-§ 30
+§ 307
 
 Gesamtprädikate
-Bei Bestehen des Doktorexamens verleiht die Prüfungskommission aufgrund von Dissertation und Kolloquium ein Gesamtprädikat.
+Bei Bestehen des Doktorexamens verleiht die Prüfungskommission aufgrund von Dissertation und Kolloquium ein Gesamtprädikat. Dabei ist auf die Bezeichnungen der Prädikate gemäss § 51 abzustellen. Eine (allenfalls gemäss § 29 Abs. 3 StuPO gemittelte)
+Note wird nicht bekannt gegeben.
 
 § 31
 
@@ -579,11 +519,8 @@ Die Fakultät legt die Anzahl der ihr einzureichenden Pflichtexemplare der Disse
 fest.
 1
 
-10
-
-Nr. 540b
-
 2
+
 Werden die Pflichtexemplare nach spätestens einem Jahr nach der Promotion nicht
 eingereicht, so kann die Dekanin bzw. der Dekan den Doktortitel nach Anhören der
 säumigen Person und nach Überschreiten einer Nachfrist entziehen.
@@ -591,12 +528,11 @@ säumigen Person und nach Überschreiten einer Nachfrist entziehen.
 § 32
 
 Promotion
+Nach bestandenem Doktorexamen erfolgt die Promotion zur Doktorin bzw. zum Doktor der Rechtswissenschaft.
 
 1
 
-Nach bestandenem Doktorexamen erfolgt die Promotion zur Doktorin bzw. zum Doktor der Rechtswissenschaft.
 2
-
 Über die Promotion erteilt die Fakultät ein mit der Unterschrift der Dekanin bzw. des
 Dekans versehenes Diplom. Die Promotion wird veröffentlicht.
 
@@ -605,6 +541,13 @@ Dekans versehenes Diplom. Die Promotion wird veröffentlicht.
 Die Fakultät kann um die Rechtswissenschaft oder das Rechtswesen verdienten Personen durch Beschluss, der mindestens zwei Drittel der anwesenden stimmberechtigten
 Mitglieder der Fakultätsversammlung erreicht, den Doktorgrad der Rechtswissenschaft
 ehrenhalber verleihen.
+7
+
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+
+Nr. 540b
+
+11
 
 7. Ergänzende Einzelfachprüfungen
 § 34
@@ -619,10 +562,6 @@ Auf Wunsch wird darüber eine besondere Leistungsbestätigung ausgestellt.
 § 35
 Die Fakultät führt Mobilitätsprüfungen für Studierende durch, welche ihr Hauptstudium
 an einer anderen Rechtsfakultät des In- oder Auslandes absolvieren.
-
-Nr. 540b
-
-11
 
 9. Nebenfachprüfungen
 § 36
@@ -649,11 +588,14 @@ Soweit die §§ 36 und 37 keine besonderen Vorschriften enthalten, gelten die Be
 § 37
 
 Bestehen des Nebenfachs Rechtswissenschaft
-
-1
-
 Umfasst das Nebenfach Rechtswissenschaft 30 bis 60 Credits, so besteht das Nebenfach Rechtswissenschaft, wer bei benoteten Prüfungen nicht mehr als eine ungenügende
 Note erzielt.
+1
+
+12
+
+Nr. 540b
+
 2
 
 Umfasst das Nebenfach Rechtswissenschaft mehr als 60 Credits, so besteht das Nebenfach Rechtswissenschaft, wer bei benoteten Prüfungen nicht mehr als zwei ungenügende
@@ -672,11 +614,8 @@ aus allen Prüfenden.
 
 Die Fakultät bestimmt eine hauptamtliche Professorin bzw. einen hauptamtlichen Professor als Prüfungsdelegierte bzw. als Prüfungsdelegierten und umschreibt die Aufgaben.
 
-12
-
-Nr. 540b
-
 3
+
 Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der
 aus der Dekanin bzw. dem Dekan, der Prüfungsdelegierten bzw. der Prüfungsdelegierten
 sowie den Vorsitzenden der Fachbereiche besteht.
@@ -684,10 +623,8 @@ sowie den Vorsitzenden der Fachbereiche besteht.
 § 39
 
 Prüfungsberechtigte
-
-1
-
 Prüfungen werden durch Inhaberinnen bzw. Inhaber von Professuren oder durch promovierte Dozentinnen bzw. Dozenten abgenommen.
+1
 
 2
 
@@ -700,11 +637,15 @@ Andere Dozentinnen und Dozenten können durch die Fakultät zur Abnahme von Prü
 Mündliche Prüfungen sind öffentlich und finden im Beisein einer fachkundigen Person
 statt, die aus einer von der Fakultät erstellten Liste bestimmt wird.
 2
+
 Mündliche Einzelprüfungen dauern 20 Minuten, mündliche Zweierprüfungen 30 Minuten.
 3
-
 Prüfende und beisitzende Person bewerten die Prüfungsleistungen im gegenseitigen
 Einvernehmen. Kommt keine Einigung zustande, entscheidet die prüfende Person.
+
+Nr. 540b
+
+13
 
 4
 Die beisitzende Person zeichnet den Gang und den wesentlichen Inhalt des Prüfungsgesprächs auf. Die Prüfungskommission kann beschliessen, dass mündliche Prüfungen
@@ -719,31 +660,25 @@ Seminararbeiten und Masterarbeiten werden nach Möglichkeit mit den Forschungsak
 
 Werden schriftliche Arbeiten für Forschungsarbeiten ausgewertet, so wird dies kenntlich gemacht.
 
-Nr. 540b
-
-13
-
 4. Anmeldung und Zulassung
 § 42
-
 Anmeldung zur Prüfung, Rückzug
 Die Studierenden müssen sich für die Prüfungen anmelden. Die Prüfungsanmeldung ist
 verbindlich; vorbehalten bleibt der Rückzug unter Berufung auf Gründe, die in einer
 Wegleitung umschrieben werden.
-
 § 43
-
 Verzicht auf Prüfungsantritt und Prüfungsabbruch
 Tritt die Kandidatin bzw. der Kandidat die Prüfung nicht an oder legt sie bzw. er ohne
 triftigen Grund nicht alle Prüfungsteile ab, so gilt die Prüfung als nicht bestanden. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder
 schwere Erkrankung oder Todesfall in der Familie.
-
 § 44
-
 Endgültige Abweisung an einer anderen Rechtsfakultät
-
 Zu den Prüfungen nach dieser Ordnung wird nicht zugelassen, wer an einer anderen
 Rechtsfakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
+
+14
+
+Nr. 540b
 
 5. Durchführung der Prüfungen
 § 45
@@ -751,15 +686,16 @@ Rechtsfakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig
 Prüfungssprache
 Wird vor der Prüfung nichts anderes bekannt gemacht, so ist die Prüfungssprache
 Deutsch.
+
 1
 
 2
+
 Dissertationen können in Deutsch, Französisch, Italienisch oder Englisch verfasst werden. Die Prüfungskommission kann im Einzelfall eine andere Sprache zulassen.
 
 § 46
 
 Verlängerung der Prüfungsdauer
-
 Die Prüfungsdelegierte bzw. der Prüfungsdelegierte kann bei Vorliegen triftiger Gründe,
 insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer mündlicher
 und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
@@ -767,47 +703,64 @@ und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern
 § 47
 
 Unkorrektheiten bei schriftlichen Prüfungen
-Es ist unzulässig, anlässlich einer schriftlichen Prüfung:
-a. andere als die zugelassenen Hilfsmittel zu verwenden;
+Es ist unzulässig, während einer Prüfung: 8
+a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden; 9
 b. mit anderen Personen Informationen auszutauschen;
 c. die Ruhe im Raum absichtlich zu stören;
+d. weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit
+erklärt worden ist; die Prüfungszeit richtet sich dabei nach den Vorgaben der Wegleitung zur Studien- und Prüfungsordnung. 10
 1
 
-14
+2
+
+Im Falle von Unkorrektheiten bei Prüfungen kann die Dekanin oder der Dekan auf
+Nichtbestehen bzw. auf Note 1 erkennen. 11
+
+§ 4812
+
+Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen
+Es ist unzulässig, bei schriftlichen Arbeiten und Dissertationen
+a. die fachliche Mitarbeit von Drittpersonen in Anspruch zu nehmen;
+b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate).
+1
+
+2
+
+Im Falle von Unkorrektheiten bei schriftlichen Arbeiten kann die Dekanin oder der
+Dekan auf Nichtbestehen bzw. auf Note 1 erkennen.
+3
+
+Im Falle von Unkorrektheiten bei Dissertationen kann die Prüfungskommission auf
+Nichtbestehen erkennen oder bei Geringfügigkeit eine Verbesserung zulassen.
+
+8
+
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+Fassung gemäss Änderung vom 25. Juni 2008, in Kraft seit dem 1. September 2008 (G 2008 304).
+11
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+12
+Fassung gemäss Änderung vom 9. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 457).
+9
+
+10
 
 Nr. 540b
 
-d. weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit
-erklärt worden ist; die Prüfungszeit richtet sich dabei nach den Vorgaben der Wegleitung zur Studien- und Prüfungsordnung.2
-2
-Im Falle von Unkorrektheiten bei Prüfungen kann auf Nichtbestehen bzw. auf Note 1
-erkannt werden.
+15
 
-§ 48
-
-Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen
-
-1
-
-Es ist unzulässig, bei schriftlichen Arbeiten
-a. die fachliche Mitarbeit von Drittpersonen in Anspruch zu nehmen;
-b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate).
-2
-
-Im Fall von Unkorrektheiten bei schriftlichen Arbeiten kann auf Nichtbestehen bzw.
-auf Note 1 erkannt werden.
-3
-Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern.
+4
+Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern 13.
 
 6. Benotung von Prüfungen und Erwerb von Credits
 § 49
 
 Prüfungsnoten, Gewichtung
-
-1
-
 Die Prüfungsleistungen werden auf einer Notenskala von 1–6 Punkten mit einer vollen
 oder halben Note bewertet.
+1
+
 2
 
 Den einzelnen Noten entsprechen die folgenden Wertungen:
@@ -829,22 +782,12 @@ Prüfungsnoten werden bei Fächern bis 9 Credits einfach, bei Fächern ab 10 Cre
 zweifach gewichtet. Die Note der Verbundprüfung wird dreifach gewichtet.
 
 § 50
-
 Erwerb von Credits
 Credits werden erworben durch das Bestehen von Prüfungen, pass/fail-Tests, genügende
 schriftliche Arbeiten und andere Studienleistungen.
-
-2
-
-Fassung gemäss Änderung vom 25. Juni 2008, in Kraft seit dem 1. September 2008 (G 2008 304).
-
-Nr. 540b
-
 § 51
 
-15
 Gesamtprädikat
-
 Als Gesamtprädikat wird für die Bachelor-, die Master- und die Doktordiplome verliehen bei einem Notendurchschnitt von:
 a.
 b.
@@ -867,12 +810,20 @@ magna cum laude;
 summa cum laude.
 
 Anerkennung auswärtiger Prüfungen
-
-1
-
 Die Prüfungsdelegierte bzw. der Prüfungsdelegierte kann zur Förderung der Mobilität
 auswärtige Prüfungen bei Gleichwertigkeit anerkennen. Die Fakultät schliesst zu diesem
 Zweck interuniversitäre und interfakultäre Vereinbarungen ab bzw. beteiligt sich an solchen Vereinbarungen.
+
+1
+
+13
+
+SRL Nr. 539c
+
+16
+
+Nr. 540b
+
 2
 
 Die Chancengleichheit unter den Studierenden ist zu wahren.
@@ -893,14 +844,10 @@ IV. Schlussbestimmungen
 § 55
 
 Wegleitung
-
 Die Fakultätsversammlung formuliert eine Wegleitung.
-
-16
 
 § 56
 
-Nr. 540b
 Übergangsbestimmungen
 
 1
@@ -910,6 +857,7 @@ müssen im Masterstudium mindestens 6 Credits und dürfen höchstens 24 Credits 
 nichtjuristischen Fächern erwerben. Die Hälfte der Credits kann ohne benotete Prüfung
 erworben werden.
 2
+
 Bei Studierenden, die ihr Studium vor dem 1. September 2007 aufgenommen haben,
 bleiben die zwei schlechtesten Noten für die Berechnung des Gesamtprädikats des Bachelordurchschnitts unberücksichtigt, sofern sie die Bachelorprüfung nach sechs Semestern abschliessen.
 3
@@ -918,22 +866,26 @@ Bei Studierenden, die ihr Studium vor dem 1. Oktober 2005 begonnen haben, wird d
 Note nach § 14 Abs. 1 nicht gemittelt. Weiter entfällt die Gewichtung der Noten nach §
 49 Abs. 3.
 4
-Die § 7, 9, 11 und 13 gelten für Studierende, die ihr Bachelorstudium ab dem 1. September 2008 beginnen.
-5
 
+Die § 7, 9, 11 und 13 gelten für Studierende, die ihr Bachelorstudium ab dem 1. September 2008 beginnen.
+
+Nr. 540b
+
+17
+
+5
 Die § 18, 21 und 22 gelten für Studierende, die im Frühjahrssemester 2008 oder später
-den Bachelor erworben haben. Studierende, welche den Bachelor früher erworben haben, unterstehen der Regelung von § 18, 19 und 20 der aStuPO vom 27. Juni 20013.
+den Bachelor erworben haben. Studierende, welche den Bachelor früher erworben haben, unterstehen der Regelung von § 18, 19 und 20 der aStuPO vom 27. Juni 2001 14.
 
 § 57
 
 Aufhebung bisherigen Rechts
-Die Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern vom 27. Juni 20014 wird aufgehoben.
+Die Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern vom 27. Juni 200115 wird aufgehoben.
+
 1
 
 § 58
-
 Inkrafttreten
-
 Die Studien- und Prüfungsordnung tritt am 1. September 2008 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 23. Januar 2008
@@ -941,8 +893,8 @@ Im Namen des Universitätsrates
 Der Präsident: Dr. Anton Schwingruber
 Der Rektor: Prof. Dr. Rudolf Stichweh
 
-3
-4
+14
+15
 
 G 2001 253 (SRL Nr. 540b)
 G 2001 253 (SRL Nr. 540b)
