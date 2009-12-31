@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al servizio e dell’idoneità a prestare servizio
 511.12
 
 (OAMIS)
-del 24 novembre 2004 (Stato 12 luglio 2005)
+del 24 novembre 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 3, 148h e 150 capoverso 1 della legge militare
@@ -209,7 +209,13 @@ delle sue obiezioni negli atti.
 
 comunicata al richiedente.
 
-Sezione 4: Protezione della personalità e trattamento dei dati
+3
+
+511.12
+
+Obbligo militare
+
+Sezione 4: Protezione della personalità3
 Art. 10
 
 Tutela della sfera privata
@@ -217,12 +223,6 @@ Tutela della sfera privata
 1 Nell’ambito dell’apprezzamento medico dell’idoneità al servizio e dell’idoneità a
 
 prestare servizio va tutelata la sfera privata delle persone che devono essere esaminate.
-3
-
-511.12
-
-Obbligo militare
-
 2 La presenza di terzi è ammessa soltanto con il consenso della persona che deve
 
 essere esaminata.
@@ -233,70 +233,7 @@ Segreto di servizio, segreto di funzione e segreto professionale
 Tutte le constatazioni fatte in occasione dell’apprezzamento medico dell’idoneità al
 servizio e dell’idoneità a prestare servizio sottostanno al segreto di servizio, al segreto
 di funzione e al segreto professionale.
-Art. 12
-
-Sistema d’informazione medica dell’esercito
-
-1 La BLEs gestisce il Sistema d’informazione medica dell’esercito (MEDISA) sotto la
-
-direzione e la responsabilità del medico in capo dell’esercito.
-2 Il MEDISA contiene dati medici di militari e di militi della protezione civile (alle-
-
-gato 2).
-3 Il MEDISA contiene:
-
-a.
-
-i dati del questionario medico della giornata informativa;
-
-b.
-
-i dati e le basi delle interviste e delle visite mediche, nonché i risultati dei test
-psicologici e psichiatrici eseguiti in occasione del reclutamento;
-
-c.
-
-certificati e perizie medici;
-
-d.
-
-certificati e pareri di specialisti non medici;
-
-e.
-
-documenti ufficiali;
-
-f.
-
-la corrispondenza scambiata con le persone che devono essere esaminate
-nonché con gli organi ufficiali e i medici interessati.
-
-4 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
-
-stabilisce in dettaglio i dati da rilevare e ne disciplina il trattamento. I dati rilevati
-dall’IMA non sono immessi nel MEDISA.
-5 I documenti su supporto cartaceo sono distrutti dopo l’immissione dei dati nel
-
-MEDISA.
-6 Hanno accesso diretto ai dati personali degni di particolare protezione contenuti nel
-
-MEDISA esclusivamente gli organi competenti della Sanità militare della BLEs e
-dell’assicurazione militare, nonché i medici dei centri di reclutamento assunti in
-pianta stabile.
-Art. 13
-
-Durata della conservazione
-
-I dati sanitari sono conservati dalla BLEs per dieci anni a partire dal proscioglimento
-della pertinente classe d’età dall’obbligo di prestare servizio. Successivamente i dati
-contenuti nel MEDISA sono offerti all’Archivio federale. I documenti che non
-possono essere consegnati all’Archivio federale sono distrutti.
-
-4
-
-Apprezzamento medico dell’idoneità al servizio e dell’idoneità
-
-511.12
+Art. 12 e 134
 
 Sezione 5: Rimedi giuridici
 Art. 14
@@ -305,7 +242,7 @@ Principio, legittimazione al ricorso e legittimazione alla revisione
 
 1 Sempre che l’articolo 39 della legge militare e le disposizioni della presente ordi-
 
-nanza non dispongono altrimenti, alla procedura di ricorso sono applicabili le disposizioni della legge federale del 20 dicembre 19683 sulla procedura amministrativa.
+nanza non dispongono altrimenti, alla procedura di ricorso sono applicabili le disposizioni della legge federale del 20 dicembre 19685 sulla procedura amministrativa.
 2 Hanno di massima il diritto di interporre un rimedio giuridico tutte le persone e tutti
 
 gli organi interessati ai sensi dell’articolo 6.
@@ -323,6 +260,23 @@ Esecuzione
 1 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 
 è incaricato dell’esecuzione delle presente ordinanza.
+
+3
+4
+5
+
+4
+
+Nuovo testo giusta il n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RS 510.911).
+Abrogati dal n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.911).
+RS 172.021
+
+Apprezzamento medico dell’idoneità al servizio e dell’idoneità
+
+511.12
+
 2 Nel quadro delle sue competenze, il medico in capo dell’esercito è autorizzato a
 
 emanare istruzioni.
@@ -330,10 +284,10 @@ Art. 17
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 9 settembre 19984 concernente l’apprezzamento medico dell’ido-
+1 L’ordinanza del 9 settembre 19986 concernente l’apprezzamento medico dell’ido-
 
 neità al servizio e dell’idoneità a prestare servizio è abrogata.
-2 L’ordinanza del 10 aprile 20025 sul reclutamento è modificata secondo la versione
+2 L’ordinanza del 10 aprile 20027 sul reclutamento è modificata secondo la versione
 dell’allegato 3.
 
 Art. 18
@@ -342,11 +296,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-3
-4
-5
+6
+7
 
-RS 172.021
 [RU 1998 2656, 2002 723 all. 2 n.3]
 RS 511.11
 
@@ -505,7 +457,7 @@ di nuovo chiamata davanti alla CVS.
 la persona esaminata non presta più servizio militare e lascia l’esercito.
 
 I numeri 2, 3 e 4 possono essere combinati tra di loro.
-D. Specialisti6
+D. Specialisti8
 Tutte le decisioni di cui alla lettera C. Decisione supplementare:
 8.
 
@@ -514,210 +466,24 @@ L’idoneità alla marcia, l’idoneità a portare pesi e/o l’idoneità a soll
 lievemente o notevolmente limitata. La persona esaminata può essere istruita
 e impiegata soltanto in funzioni differenziate.
 
-6
+8
 
 8
 
 Designazione conformemente all’art. 4 dell’O del 19 nov. 2003 concernente l’obbligo di
 prestare servizio militare (RS 512.21).
 
-511.12
-
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
-Allegato 27
-(art. 12 cpv. 2)
-
-Trattamento dei dati tramite il MEDISA
-A. Provenienza dei dati
-
-7
-
-1.
-
-Dalle persone soggette all’obbligo di leva:
-– questionario medico raccolto alla giornata informativa (formulario 3.4),
-– questionari psicologici e psichiatrici distribuiti alla giornata di reclutamento nonché ulteriori interviste e visite eseguite nella medesima occasione,
-– scritti personali,
-– documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
-
-2.
-
-Dalle persone soggette all’obbligo di prestare servizio militare e dalle persone
-soggette all’obbligo di prestare servizio di protezione civile:
-– scritti personali,
-– documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
-
-3.
-
-Dai medici militari delle CVS:
-– moduli sanitari.
-
-4.
-
-Dai medici di truppa:
-– moduli sanitari.
-
-5.
-
-Dai medici impiegati, dai medici delle piazze d’armi e dai medici specialisti
-delle piazze d’armi:
-– documenti medici,
-– moduli sanitari.
-
-6.
-
-Dai medici civili che hanno in cura persone soggette all’obbligo di leva o
-persone soggette all’obbligo di prestare servizio militare;
-– documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
-
-7.
-
-Dall’assicurazione militare:
-– scritti ufficiali,
-– documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
-
-8.
-
-Dall’Ufficio federale della protezione della popolazione (UFPP):
-– scritti ufficiali,
-
-Aggiornato dal n. 5 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2885).
+511.12
+Allegato 29
 
 9
 
-511.12
+Abrogato dal n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.911).
 
-Obbligo militare
-
-–
-
-documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
-
-B. Contenuto dei dati
-Il MEDISA contiene sempre:
-a.
-
-i dati del questionario medico della giornata informativa (dichiarazioni personali dell’interessato):
-– malattie familiari,
-– situazione scolastica e professionale,
-– anamnesi della dipendenza,
-– malattie e infortuni,
-– valutazione personale della propria capacità a prestare servizio militare
-– nominativo dell’attuale medico di famiglia;
-
-b.
-
-i dati delle interviste e delle visite mediche raccolti in occasione del reclutamento:
-– dati anamnestici (a complemento dei problemi medici menzionati nel
-questionario medico [formulario 3.4]),
-– misure del corpo (peso, altezza),
-– capacità uditive e visive,
-– stato medico (visita: dell’apparato scheletrico, dei tessuti molli, degli
-organi cardiaci e polmonari, dell’addome, dell’organo genitale [soltanto
-per gli uomini]),
-– ECG,
-– esame del funzionamento polmonare,
-– dati psicologici e psichiatrici:
-– risultati dei test (risultati in cifre, nessun questionario),
-– rapporto medico degli specialisti,
-– capacità fisiche (risultati sportivi).
-
-Il MEDISA contiene, se disponibili:
-
-10
-
-a.
-
-esami su base volontaria in occasione del reclutamento:
-– esami di laboratorio (parametri del sangue: ematologia, chimica, infeziologia),
-– radiografia del torace,
-– radiografia di altre strutture (su indicazione),
-– vaccinazioni;
-
-b.
-
-esami supplementari in occasione del reclutamento (orientati ai problemi: per
-es. stato medico dettagliato di un organo, ECG sotto sforzo);
-
-c.
-
-certificati e perizie di medici militari e civili:
-
-Apprezzamento medico dell’idoneità al servizio e dell’idoneità
-
-–
-–
-
-511.12
-
-certificati di medici civili, consegnati dalle persone soggette all’obbligo
-di leva/dai militari oppure richiesti da medici militari o dal Servizio
-medico militare della BLEs,
-documenti medici di medici militari di scuole o corsi;
-
-d.
-
-certificati o pareri di specialisti non medici:
-– fisioterapeuti, psicologi, servizi sociali, ecc.,
-– familiari, datori di lavoro, patrocinatore, ecc.;
-
-e.
-
-documenti ufficiali (selezione):
-– giudice istruttore, uditore (domande relative all’idoneità al momento
-della fattispecie),
-– rapporti di polizia, comando di circondario (domande relative alla
-restituzione dell’arma);
-
-f.
-
-corrispondenza con la persona soggetta all’obbligo di leva, con la persona
-soggetta all’obbligo di prestare servizio militare o con la persona soggetta
-all’obbligo di prestare servizio di protezione civile:
-– in merito all’idoneità al servizio o all’idoneità a prestare servizio,
-– in caso di domanda di carattere medico della persona soggetta all’obbligo di leva/del militare al Servizio medico militare della BLEs;
-
-g.
-
-corrispondenza con organi ufficiali (selezione):
-– domande di carattere medico dell’assicurazione militare,
-– tassa d’esenzione dall’obbligo militare,
-– protezione civile.
-
-C. Utenti dei dati
-a.
-
-Persone che trattano i dati:
-– medici e personale medico (assistenti medico-tecnici) dei centri di
-reclutamento,
-– medici e personale medico (infermieri) dei Centri medici della regione,
-– collaboratori del Servizio medico militare della BLEs;
-
-b.
-
-ulteriori persone con accesso diretto ai dati:
-– collaboratori dell’assicurazione militare;
-
-c.
-
-persone con accesso indiretto ai dati (cfr. art. 13):
-– la persona interessata o il suo rappresentante d’ufficio,
-– senza il consenso della persona interessata:
-– il medico militare curante della scuola o del corso,
-– il medico civile curante,
-– i giudici istruttori, gli uditori;
-– previo consenso della persona interessata:
-– le assicurazioni,
-– l’organo della tassa d’esenzione dall’obbligo militare,
-– i terzi (datori di lavoro, genitori ecc.).
-11
+9
 
 511.12
 
@@ -727,7 +493,7 @@ Allegato 3
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’ordinanza del 10 aprile 20028 sul reclutamento è modificata come segue:
+L’ordinanza del 10 aprile 200210 sul reclutamento è modificata come segue:
 Art. 12
 ...
 Art. 12a
@@ -739,8 +505,8 @@ Art. 27, rubrica
 Art. 27a
 ...
 
-8
+10
 
-12
+10
 
-RS 511.11. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
