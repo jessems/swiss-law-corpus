@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/128383/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -269,7 +269,9 @@ II. Verwaltung
 1. Allgemeines
 Art. 20
 Organisation
-1 Die kantonale Verwaltung besteht aus der Zentralverwaltung und der Bezirksverwaltung.
+1 Die kantonale Verwaltung besteht aus der Zentralverwaltung und der dezentralen kantonalen
+
+Verwaltung. [Fassung vom 28. 3. 2006]
 2 Zur kantonalen Verwaltung gehören ferner regionale Verwaltungseinheiten nach Massgabe des
 
 Gesetzes.
@@ -281,6 +283,7 @@ ausserhalb der Verwaltung übertragen werden.
 Verwaltungsorganisation. Er passt sie veränderten Voraussetzungen an.
 Art. 21
 Aufgabenzuteilung
+
 1 Der Regierungsrat bestimmt im Rahmen dieses Gesetzes durch Verordnung die Aufgaben der
 
 Direktionen und der Staatskanzlei sowie der Ämter und der ihnen gleichgestellten Organisationseinheiten.
@@ -363,7 +366,6 @@ Gliederung
 2 Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte
 
 Organisationseinheiten. Der Regierungsrat bezeichnet die Ämter und ihnen gleichgestellte
-
 Organisationseinheiten durch Verordnung.
 3 Jede Direktion verfügt über ein Generalsekretariat.
 4 Der Regierungsrat kann die nähere Organisation der Ämter und der ihnen gleichgestellten
@@ -462,27 +464,24 @@ einsetzen. In jeder Kommission sind beide Geschlechter wenn möglich zu mindeste
 vertreten.
 3 Die spezifischen Bedürfnisse der französischsprachigen Minderheit werden ebenfalls berücksichtigt.
 
-3. Bezirksverwaltung
+3. Amtsbezirke [Titel Fassung vom 28. 3. 2006]
 Art. 38
-Amtsbezirke
-1 Die Amtsbezirke sind die ordentlichen dezentralen Verwaltungseinheiten des Kantons.
+1 ... [Aufgehoben am 28. 3. 2006]
 2 Das Kantonsgebiet wird in folgende 26 Amtsbezirke eingeteilt: Aarberg, Aarwangen, Bern, Biel, Büren,
 
 Burgdorf, Courtelary, Erlach, Fraubrunnen, Frutigen, Interlaken, Konolfingen, Laupen, Moutier, La
 Neuveville, Nidau, Niedersimmental, Oberhasli, Obersimmental, Saanen, Schwarzenburg, Seftigen,
 Signau, Thun, Trachselwald, Wangen.
-3 Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk wird in einem Anhang zu diesem Gesetz
+3 Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk wird in Anhang 1 umschrieben. [Fassung vom
 
-umschrieben.
+28. 3. 2006]
 4 Der Grosse Rat passt den Anhang an, wenn durch seinen Beschluss eine Gemeinde neu gebildet oder
 
 aufgehoben wird.
-
 5 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
 
 Art. 39
-Aufgaben der Bezirksverwaltung
-Die Aufgaben der Bezirksverwaltung bezeichnet die besondere Gesetzgebung.
+... [Aufgehoben am 28. 3. 2006]
 4. Dezentrale kantonale Verwaltung [ [Titel eingefügt am 28. 3. 2006]]
 Art. 39a [Eingefügt am 28. 3. 2006]
 Verwaltungsregionen und Verwaltungskreise
@@ -522,9 +521,15 @@ Verwaltungsregion Oberland: Verwaltungskreise Thun, Obersimmental-Saanen, Frutig
 aufgehoben wird.
 6 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
 
+Art. 39b [Eingefügt am 28. 3. 2006]
+Aufgaben der Verwaltungsregionen und -kreise
+Die Aufgaben der Behörden der Verwaltungsregionen und Verwaltungskreise werden durch die
+besondere Gesetzgebung bestimmt.
 Art. 40
-Amtssprache im Amtsbezirk Biel
-1 Im zweisprachigen Amtsbezirk Biel richtet sich die Sprache nach der am Verfahren beteiligten Person.
+Amtssprache in der Verwaltungsregion Seeland [Fassung vom 28. 3. 2006]
+1 n der zweisprachigen Verwaltungsregion Seeland und im zweisprachigen Verwaltungskreis Biel/Bienne
+
+richtet sich die Sprache nach der am Verfahren beteiligten Person.
 2 Sind mehrere Personen an einem Verfahren beteiligt, so richtet sich die Sprache nach der Mehrheit der
 
 Parteien.
@@ -552,10 +557,10 @@ Art. 40a [Eingefügt am 1. 12. 1999]
 Die Finanzkontrolle ist ein selbstständiges Amt gemäss der besonderen Gesetzgebung über die
 Finanzkontrolle.
 III. Verschiedene Bestimmungen
+
 1. Vernehmlassungsverfahren und Rechtsetzung
 Art. 41
 Vernehmlassungsverfahren
-
 1 Der Regierungsrat beschliesst über die Einleitung eines Vernehmlassungsverfahrens. Die Durchführung
 
 ist Sache der zuständigen Direktion oder der Staatskanzlei.
@@ -644,11 +649,11 @@ einzeln aufzuführen.
 4 Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend über den Erlass von
 
 Versuchsverordnungen.
+
 5 Der Grosse Rat kann auf Antrag des Regierungsrates eine Versuchsverordnung einmal um höchstens
 
 drei Jahre verlängern.
 2. Unvereinbarkeiten, Verwandtschaft und Schwägerschaft
-
 Art. 45
 Unvereinbarkeiten
 Eine Person darf nicht gleichzeitig zwei Funktionen bekleiden, welche
@@ -719,7 +724,6 @@ Organisationseinheiten oder Abläufe durch anerkannte Institutionen zertifiziere
 
 Art. 48b [Eingefügt am 26. 3. 2002]
 Befragungen
-
 Die Direktionen und Ämter können zur Qualitätssicherung und zur Leistungsbeurteilung Befragungen der
 Bevölkerung, der Empfängerinnen und Empfänger staatlicher Leistungen sowie des Personals
 durchführen oder durch Dritte durchführen lassen.
@@ -760,7 +764,7 @@ Kantonsvertretern,
 
 f
 
-die Einzelheiten der Sprachregelung im Amtsbezirk Biel,
+die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne, [Fassung vom 28. 3. 2006]
 
 g
 
@@ -793,7 +797,6 @@ Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz)
 
 3. Gesetz vom 10. November 1987 über den Finanzhaushalt [Aufgehoben durch G vom 26. 3. 2002
 über die Steuerung von Finanzen und Leistungen, BSG 620.0] (Finanzhaushaltgesetz, FHG)
-
 4. Datenschutzgesetz vom 19. Februar 1986 [BSG 152.04]
 Art. 53
 Aufhebung von Erlassen
@@ -827,7 +830,7 @@ Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
-Anhang 1
+Anhang I
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 
@@ -868,7 +871,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 20. Einwohnergemeinde Rütschelen,
 21. Einwohnergemeinde Schwarzhäusern,
 22. Einwohnergemeinde Thunstetten,
-23. Einwohnergemeinde Untersteckholz,
+23. ... [Aufgehoben am 13. 10. 2009]
 24. Einwohnergemeinde Ursenbach,
 25. Einwohnergemeinde Wynau.
 
@@ -950,7 +953,6 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 16. Einwohnergemeinde Tramelan,
 17. Einwohnergemeinde Vauffelin,
 18. Einwohnergemeinde Villeret.
-
 8. Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
 1. Einwohnergemeinde Brüttelen,
 2. Einwohnergemeinde Erlach,
@@ -966,7 +968,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 12. Gemischte Gemeinde Vinelz.
 
 9. Deutschsprachiger Amtsbezirk Fraubrunnen mit Hauptort Fraubrunnen:
-1. Einwohnergemeinde Ballmoos,
+1. ... [Aufgehoben am 24. 2. 2009]
 2. Einwohnergemeinde Bangerten,
 3. Einwohnergemeinde Bätterkinden,
 4. Einwohnergemeinde Büren zum Hof,
@@ -1032,7 +1034,7 @@ Gemeinden.
 12. Deutschsprachiger Amtsbezirk Konolfingen mit Hauptort Schlosswil:
 1.
 
-Einwohnergemeinde Aeschlen,
+... [Aufgehoben am 5. 8. 2008]
 
 2.
 
@@ -1159,8 +1161,8 @@ Einwohnergemeinde Grosshöchstetten,
 19. Einwohnergemeinde Studen,
 20. Einwohnergemeinde Sutz-Lattrigen,
 21. Einwohnergemeinde Täuffelen,
-22. Einwohnergemeinde Tüscherz-Alfermée,
-23. Einwohnergemeinde Twann,
+22. ... [Aufgehoben am 11. 8. 2009]
+23. Einwohnergemeinde Twann-Tüscherz, [Fassung vom 11. 8. 2009]
 24. Einwohnergemeinde Walperswil,
 25. Einwohnergemeinde Worben.
 Dazu kommt das Gebiet des Bielersees zwischen der Kantonsgrenze Bern–Neuenburg
@@ -1176,6 +1178,7 @@ und der Amtsgrenze Biel-Nidau.
 7. Einwohnergemeinde Reutigen,
 8. Einwohnergemeinde Spiez,
 9. Einwohnergemeinde Wimmis.
+
 18. Deutschsprachiger Amtsbezirk Oberhasli mit Hauptort Meiringen:
 1. Einwohnergemeinde Gadmen,
 2. Einwohnergemeinde Guttannen,
@@ -1334,7 +1337,7 @@ Gemeinden.
 24. ... [Aufgehoben am 29. 4. 2008]
 25. Einwohnergemeinde Wiedlisbach,
 26. Gemischte Gemeinde Wolfisberg.
-Anhang 2 [Eingefügt am 28. 3. 2006]
+Anhang II [Eingefügt am 28. 3. 2006]
 zu Artikel 39a
 Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
 Gemeinden:
@@ -1392,7 +1395,7 @@ Verwaltungskreis Berner Jura
 49. Einwohnergemeinde Villeret.
 2. Zweisprachige Verwaltungsregion Seeland
 
-a) Verwaltungskreis Biel/Bienne
+a) Verwaltungskreis Biel/Bienne [Fassung vom 11. 6. 2009]
 1. Einwohnergemeinde Aegerten,
 2. Einwohnergemeinde Bellmund,
 3. Einwohnergemeinde Biel/Bienne,
@@ -1411,10 +1414,11 @@ a) Verwaltungskreis Biel/Bienne
 16. Einwohnergemeinde Scheuren,
 17. Einwohnergemeinde Schwadernau,
 18. Einwohnergemeinde Sutz-Lattrigen,
-19. Einwohnergemeinde Tüscherz-Alfermée,
-20. Einwohnergemeinde Twann.
+19. ... [Aufgehoben am 11. 8. 2009]
+20. Einwohnergemeinde Twann-Tüscherz. [Fassung vom 11. 8. 2009]
+Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern-Neuenburg.
 
-b) Verwaltungskreis Seeland
+b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 1. Einwohnergemeinde Aarberg,
 2. Einwohnergemeinde Arch,
 3. Einwohnergemeinde Bangerten,
@@ -1462,8 +1466,6 @@ b) Verwaltungskreis Seeland
 44. Einwohnergemeinde Walperswil,
 45. Einwohnergemeinde Wengi,
 46. Einwohnergemeinde Worben.
-Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern–
-Neuenburg.
 
 3. Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
 a) Verwaltungskreis Oberaargau
@@ -1512,7 +1514,7 @@ a) Verwaltungskreis Oberaargau
 42. Einwohnergemeinde Thörigen,
 43. Einwohnergemeinde Thunstetten,
 
-44. Einwohnergemeinde Untersteckholz,
+44. ... [Aufgehoben am 13. 10. 2009]
 45. Einwohnergemeinde Ursenbach,
 46. Einwohnergemeinde Walliswil bei Niederbipp,
 47. Einwohnergemeinde Walliswil bei Wangen,
@@ -1553,8 +1555,8 @@ b) Verwaltungskreis Emmental
 26. Einwohnergemeinde Röthenbach im Emmental,
 27. Einwohnergemeinde Rüderswil,
 28. Einwohnergemeinde Rüdtligen-Alchenflüh,
-
 29. Einwohnergemeinde Rüegsau,
+
 30. Einwohnergemeinde Rumendingen,
 31. Einwohnergemeinde Rüti bei Lyssach,
 32. Einwohnergemeinde Schangnau,
@@ -1568,12 +1570,11 @@ b) Verwaltungskreis Emmental
 40. Einwohnergemeinde Wynigen,
 41. Einwohnergemeinde Wiler bei Utzenstorf,
 42. Einwohnergemeinde Zielebach.
-
 4. Deutschsprachige Verwaltungsregion Bern-Mittelland
 Verwaltungskreis Bern-Mittelland
 1.
 
-Einwohnergemeinde Aeschlen,
+... [Aufgehoben am 5. 8. 2008]
 
 2.
 
@@ -1589,7 +1590,7 @@ Einwohnergemeinde Arni,
 
 5.
 
-Einwohnergemeinde Ballmoos,
+... [Aufgehoben am 24. 2. 2009]
 
 6.
 
@@ -1622,9 +1623,9 @@ Einwohnergemeinde Bern,
 22. Einwohnergemeinde Ferenbalm,
 23. Einwohnergemeinde Frauenkappelen,
 24. Einwohnergemeinde Freimettigen,
-
 25. Einwohnergemeinde Gelterfingen,
 26. Einwohnergemeinde Gerzensee,
+
 27. Einwohnergemeinde Golaten,
 28. Einwohnergemeinde Grafenried,
 29. Einwohnergemeinde Grosshöchstetten,
@@ -1665,9 +1666,9 @@ Einwohnergemeinde Bern,
 64. Einwohnergemeinde Muri bei Bern,
 65. Einwohnergemeinde Neuenegg,
 66. Einwohnergemeinde Niederhünigen,
-
 67. Einwohnergemeinde Niedermuhlern,
 68. Einwohnergemeinde Noflen,
+
 69. Einwohnergemeinde Oberbalm,
 70. Einwohnergemeinde Oberdiessbach,
 71. Einwohnergemeinde Oberhünigen,
@@ -1800,9 +1801,10 @@ d) Verwaltungskreis Interlaken-Oberhasli
 Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen der
 anliegenden Gemeinden.
 
-Anhang 3
+Anhang III
 20.6.1995 G
 BAG 95–116, in Kraft am 1. 1. 1996
+
 Änderungen
 19.2.1997 V
 BAG 97–27, in Kraft am 1. 7. 1996
@@ -1844,23 +1846,34 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2009
+2009 bzw. 1. 1. 2010
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
-
 8.8.2006 GRB
 BAG 06–99, in Kraft am 1. 1. 2007
 28.11.2006 G
 BAG 07–88, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009
+
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
+BAG 08–104, in Kraft am 1. 1. 2010
+5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
+24.2.2009 GRB
+BAG 09–27, in Kraft am 1. 1. 2010
 5.5.2009 GRB
 BAG 09–43, in Kraft am 1. 7. 2009
 7.4.2009 G
 BAG 09–98, in Kraft am 1. 11. 2009
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2010
+11.8.2009 GRB
+BAG 09–79, in Kraft am 1. 1. 2010
+13.10.2009 GRB
+BAG 09–107, in Kraft am 1. 1. 2010
