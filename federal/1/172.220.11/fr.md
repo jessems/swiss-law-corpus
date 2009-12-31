@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er janvier 2009)
+du 20 décembre 2000 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la
@@ -34,9 +34,8 @@ vigueur de la LPers.3
 
 Art. 2
 
-Employeurs
-
-(art. 3 et 32e, al. 3, LPers)4
+Le Conseil des EPF et le Conseil de l’IFFP en tant qu’employeurs
+(art. 3, al. 2 et 32e, al. 3, LPers)4
 
 1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Conseil des EPF a lui
 
@@ -64,8 +63,8 @@ fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services d
 1er janv. 2002 (art. 1, al. 1 de l’O du 3 juillet 2001 – RO 2001 2197).
 pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001 – RS 172.220.116).
 4
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
-caisse de prévoyance de la Confédération (RS 172.220.141).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 4289).
 
 1
 
@@ -83,9 +82,83 @@ les sexes et les langues officielles doivent être représentés équitablement.
 6 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
 
 mission de la caisse de PUBLICA.7
-7 L’Institut fédéral des hautes études en formation professionnelle vient s’ajouter à la
+7 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Conseil de l’Institut
 
-liste des employeurs au sens de l’art. 3, al. 1, LPers.8
+fédéral des hautes études en formation professionnelle (Conseil de l’IFFP) a lui aussi
+qualité d’employeur.8
+Art. 2a9
+
+PUBLICA en tant qu’employeur
+(art. 3, al. 2 et 32e, al. 3, LPers)
+
+1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, la Caisse fédérale de
+
+pensions PUBLICA a elle aussi qualité d’employeur.
+2 La Commission de la caisse de PUBLICA édicte les dispositions d’exécution de
+
+PUBLICA en matière de droit du personnel. Celles-ci sont soumises à l’approbation
+du Conseil fédéral. La Commission de la caisse peut confier à la direction de
+PUBLICA le soin de fixer les détails relatifs à ses dispositions d’exécution.
+3 La Commission de la caisse règle la composition, la procédure de nomination et
+
+l’organisation de l’organe paritaire de la caisse de prévoyance PUBLICA. Les
+employeurs affiliés à des caisses de prévoyance communes doivent se concerter sur
+leurs réglementations.
+4 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
+
+tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
+les sexes et les langues officielles doivent être représentés équitablement.
+5 Les
+
+indemnités versées aux membres de l’organe paritaire sont fixées par la
+Commission de la caisse.
+
+5
+
+6
+7
+8
+
+9
+
+2
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP (RS 412.106.1).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
+caisse de prévoyance de la Confédération (RS 172.220.141).
+Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141). Nouvelle teneur selon le ch. I de l’O
+du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4289).
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4289).
+
+Loi sur le personnel de la Confédération – Ordonnance-cadre
+
+Art. 2b10
+
+172.220.11
+
+Employeurs
+(art. 3, al. 2, et 32e, al. 3, LPers)
+
+1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Musée national suisse
+
+(MNS) a lui aussi qualité d’employeur.
+2 Le Conseil du Musée règle la composition, la procédure d’élection et l’organisa-
+
+tion de l’organe paritaire de la caisse de prévoyance du MNS. Dans les caisses de
+prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
+3 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
+
+tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
+les sexes et les langues officielles doivent être représentés équitablement.
+4 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
+
+mission de la caisse de PUBLICA.
 Art. 3
 
 Controlling
@@ -122,14 +195,6 @@ si les moyens mis en œuvre sont adaptés.
 
 2 Les employeurs rendent compte en particulier:
 
-5
-
-6
-7
-8
-
-2
-
 a.
 
 des aspects quantitatifs et qualitatifs de la gestion des ressources humaines;
@@ -139,23 +204,20 @@ b.
 des changements planifiés et des changements effectifs survenus dans le
 domaine du personnel.
 
-Introduit par le ch. 2 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP (RS 412.106.1).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
-caisse de prévoyance de la Confédération (RS 172.220.141).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-
-Loi sur le personnel de la Confédération - Ordonnance-cadre
-
-172.220.11
-
 3 Le Département fédéral des finances (DFF) peut demander que d’autres données
 
 concernant la politique du personnel lui soient fournies.
+10
+
+Introduit par le ch. I de l'O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5099).
+
+3
+
+172.220.11
+
+Personnel fédéral
+
 4 Le rapport est adressé aux autorités suivantes:
 
 a.
@@ -185,7 +247,7 @@ politique prospective en matière de personnel.
 
 convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les
 indications convenues avec les commissions parlementaires de contrôle concernant
-le personnel des Tribunaux fédéraux et des Services du Parlement.9
+le personnel des Tribunaux fédéraux et des Services du Parlement.11
 Art. 5
 
 Personnel soumis au droit des obligations
@@ -193,7 +255,7 @@ Personnel soumis au droit des obligations
 
 1 Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et
 
-leurs travailleurs à domicile au droit des obligations10.
+leurs travailleurs à domicile au droit des obligations12.
 2 En outre, ils peuvent soumettre au droit des obligations le personnel recruté et
 
 engagé à l’étranger pour autant que la législation en vigueur au lieu d’affectation le
@@ -207,26 +269,25 @@ minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3
 est régi par l’art. 4.
 3bis La Poste et les CFF peuvent engager des cadres jusqu’au deuxième échelon
 hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
-conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les con-
+conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
 
-9
+11
 
-10
+12
+
+4
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
 de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
 (RS 172.220.117).
 RS 220
 
-3
+Loi sur le personnel de la Confédération – Ordonnance-cadre
 
 172.220.11
 
-Personnel fédéral
-
-ditions d’engagement de ces employés en tenant compte de la situation sur le marché
 de l’emploi et dans l’administration fédérale. Les associations du personnel doivent
-être consultées avant l’adoption du règlement.11
+être consultées avant l’adoption du règlement.13
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
 
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
@@ -276,19 +337,17 @@ Temps de travail et vacances
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail12 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail13 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail14.
+durée du travail14 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail15 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail16.
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
-tions15.
+tions17.
 
-11
-12
 13
 14
 15
-
-4
+16
+17
 
 Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240).
 RS 822.21
@@ -296,11 +355,12 @@ RS 822.11
 RS 822.111
 RS 220
 
-Loi sur le personnel de la Confédération - Ordonnance-cadre
-
-Art. 916
+5
 
 172.220.11
+Art. 918
+
+Personnel fédéral
 
 Congé de maternité
 (art. 17, al. 2, LPers)
@@ -319,15 +379,15 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
-perte de gain17 ou des lois cantonales sont réservées.
-Art. 1018
+perte de gain19 ou des lois cantonales sont réservées.
+Art. 1020
 
 Allocations familiales et allocations complémentaires
 (art. 31, al. 1, LPers)
 
 1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
 
-2006 sur les allocations familiales (LAFam)19.
+2006 sur les allocations familiales (LAFam)21.
 2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
 
 l’employeur verse à l’employé des allocations complémentaires conformément aux
@@ -359,22 +419,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-16
-17
 18
 19
+20
+21
+
+6
 
 Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
 de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
 RS 834.1
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2007 sur les allocations
 familiales, en vigueur depuis le 1er janv. 2009 (RS 836.21).
-RS 836.2; RO 2008 131
-
-5
-
-172.220.11
-
-6
-
-Personnel fédéral
+RS 836.2
