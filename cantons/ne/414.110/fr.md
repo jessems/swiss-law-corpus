@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/53615/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/53617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’application de la loi sur la formation professionnelle
 
 Etat au
 er
-1 mars 2008
+1 janvier 2010
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -42,14 +42,14 @@ de formation continue.
 Autorités
 compétentes
 
-Art. 2 1Sous réserve des compétences du Conseil d'Etat, le Département de
+Art. 24) 1Sous réserve des compétences du Conseil d'Etat, le Département de
 l'éducation, de la culture et des sports (ci-après: le département) est chargé de
 l'application des dispositions fédérales et cantonales en matière de formation
 professionnelle et continue.
 2
 
-Le service de la formation professionnelle et des lycées (ci-après: le service)
-exerce les pouvoirs dévolus à l'autorité cantonale.
+Le service des formations postobligatoires (ci-après: le service) exerce les
+pouvoirs dévolus à l'autorité cantonale.
 3
 
 Au surplus, les compétences des organes de la formation professionnelle sont
@@ -59,6 +59,24 @@ TITRE II
 Voies de formation, certifications et validations
 CHAPITRE PREMIER
 Voies de formation
+
+o
+
+FO 2006 N 63
+1)
+RS 412.10
+2)
+RS 412.101
+3)
+RSN 414.10
+4)
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+
+1
+
+414.110
 Formation
 professionnelle
 initiale
@@ -68,18 +86,6 @@ préparatoires
 Art. 3 1Les mesures préparatoires préparent les jeunes gens et jeunes filles à
 la pratique professionnelle afin qu'ils puissent entrer en formation
 professionnelle initiale.
-
-FO 2006 No 63
-1)
-RS 412.10
-2)
-RS 412.101
-3)
-RSN 414.10
-
-1
-
-414.110
 2
 
 Dans ce but, le service, le service de l'emploi, le service cantonal d'orientation
@@ -154,18 +160,18 @@ initiale de trois
 ou quatre ans
 a) passerelles
 
+2
+
 Art. 7 1Les ordonnances sur la formation professionnelle initiale de trois ou
 quatre ans définissent les conditions d'accès en deuxième année pour les
 personnes titulaires d'une attestation fédérale de formation professionnelle
 initiale de deux ans.
+
+414.110
 2
 
 Les conditions d'une validation d'acquis restent réservées pour la définition
 d'autres passerelles.
-
-2
-
-414.110
 b) déroulement
 
 Art. 8 1La formation professionnelle initiale de trois ou quatre ans se déroule
@@ -239,20 +245,20 @@ canton.
 
 Il octroie des mandats de prestations aux
 professionnel pour la mise à disposition de l'offre.
-6. Formation
-professionnelle
-supérieure
 
 lycées
 
 d'enseignement
 
-Art. 12 1Par formation professionnelle supérieure on entend une formation
-tertiaire non universitaire (art. 15 LFP).
-
 3
 
 414.110
+6. Formation
+professionnelle
+supérieure
+
+Art. 12 1Par formation professionnelle supérieure on entend une formation
+tertiaire non universitaire (art. 15 LFP).
 2
 
 Le Conseil d'Etat est compétent pour définir l'offre dispensée par les écoles
@@ -380,8 +386,7 @@ Art. 20 1L'entreprise formatrice prend en charge les frais de matériel génér�
 finances
 par les procédures de qualification subies par l'apprenant-e.
 d'inscription
-2
-a) frais de matériel Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
+a) frais de matériel 2Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
 dus par
 3
 l’entreprise
@@ -410,6 +415,9 @@ du-de la candidat-e.
 
 Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
 
+5
+
+414.110
 5. Résultats et
 titres
 a) généralités
@@ -417,10 +425,6 @@ a) généralités
 Art. 22 1Le certificat fédéral de maturité professionnelle, le diplôme d'école
 supérieure, le certificat fédéral de capacité et l'attestation fédérale de formation
 professionnelle sont délivrés par le département.
-
-5
-
-414.110
 2
 
 Les décisions d'échec au CFC sont émises par le service.
@@ -495,18 +499,18 @@ la procédure d'examen sur les formulaires établis par le service.
 Les indemnités octroyées aux experts et membres des commissions de
 procédures de qualification sont fixées par le Conseil d'Etat.
 
+6
+
+414.110
 CHAPITRE 3
 Autres procédures de qualification
 But
 
-6
-
 Art. 27 Les procédures de reconnaissance et validation des acquis
 permettent de prendre en compte des compétences issues de l'expérience
-
-414.110
 professionnelle et non professionnelle afin de dresser un bilan dans un but de
 certification officielle (art. 19 LFP).
+
 Procédure
 
 Art. 28 1Ces procédures sont ouvertes aux adultes de plus de 25 ans ayant
@@ -578,6 +582,10 @@ Le département fixe le montant de l'émolument requis.
 
 A l'exception de l'entretien d'information et d'orientation qui est gratuit pour lela candidat-e, les frais de la procédure de validation sont à la charge du-de la
 demandeur-euse.
+
+7
+
+414.110
 b) procédure
 
 Art. 32 1La commission de validation reconnaît les acquis sur la base du
@@ -587,9 +595,6 @@ rapport des experts, des attestations de réussite des cours suivis et d'une
 
 Ces décisions peuvent faire l'objet d'un recours.
 
-7
-
-414.110
 TITRE III
 Personnes en formation
 CHAPITRE PREMIER
@@ -653,6 +658,9 @@ l'exception de l'écolage dû et fixé par le Conseil d'Etat.
 Cette gratuité s'étend aux personnes fiscalement imposées dans le canton
 durant les deux années précédant l'entrée en formation.
 
+8
+
+414.110
 CHAPITRE 2
 Droits et devoirs
 Droits
@@ -664,9 +672,6 @@ toute décision importante relative à leur formation.
 
 Le service est tenu informé des questions importantes ou des conflits pouvant
 survenir.
-8
-
-414.110
 3
 
 Les personnes en formation ont le droit à une formation comprenant toutes les
@@ -733,6 +738,10 @@ handicapées
 
 Art. 41 1La personne en formation souffrant d'un handicap avéré en informe
 les prestataires de formation et le service avant l'entrée en formation initiale,
+
+9
+
+414.110
 voire avant l'examen d'admission, afin de permettre la mise en place des
 mesures permettant le bon déroulement de la formation.
 2
@@ -744,10 +753,6 @@ de l'ordonnance sur la formation professionnelle initiale.
 
 Ces mesures sont définies en collaboration avec l'office AI et les questions
 financières sont réglées de cas en cas.
-
-9
-
-414.110
 Encadrement
 spécialisé
 individuel
@@ -817,6 +822,10 @@ fédéral (art. 18, al. 2, LFPr) (art. 30 LFP).
 
 Il décide des modèles appropriés d'accompagnement des apprenants en
 difficulté dans une formation initiale menant à une attestation en fonction des
+
+10
+
+414.110
 réalités du terrain, de la cohérence de l'offre avec les cantons voisins, du
 volume de la demande, de l'efficacité des mesures et du budget à disposition.
 3
@@ -828,10 +837,6 @@ Le service décide de l'octroi des mesures d'encadrement individuel.
 Le service donne le mandat aux organisations spécialisées de mettre en place
 des mesures d'accompagnement, il fixe les conditions et les indicateurs
 d'efficacité ainsi que le budget à disposition.
-
-10
-
-414.110
 Mesures
 particulières
 
@@ -898,26 +903,21 @@ Art. 48 1Les enseignants au bénéfice d'un titre professionnel ou académique
 doivent suivre la formation menant à l'obtention du titre pédagogique délivré
 par l'Institut suisse de pédagogie pour la formation professionnelle ou d'un titre
 équivalent (art. 39 LFP).
+
+11
+
+414.110
 2
 
 Cette formation peut être suivie en cours d'emploi, selon les modalités
 prévues dans l'arrêté concernant les conditions de fréquentation de l'Institut
-suisse de pédagogie pour la formation professionnelle4)5).
+suisse de pédagogie pour la formation professionnelle5)6).
 2. Conséquences
 salariales
 
 Art. 49 1L'enseignant-e qui n'a pas acquis les qualifications pédagogiques
 lors de son engagement subit une réduction de 15% au plan salarial (art. 12
 RTFP) (art. 45 LFP).
-4)
-5)
-
-RSN 415.511
-dès le 1er janvier 2007, Institut fédéral des hautes études en formation professionnelle (IFFP)
-
-11
-
-414.110
 2
 
 Cette réduction sera de 5% dès que la formation pédagogique aura débuté.
@@ -981,6 +981,17 @@ formatrice au maximum la moitié de la durée légale de l'apprentissage.
 L'entreprise ou l'institution formatrice se porte garante de la qualité de la
 formation et demeure l'interlocutrice vis-à-vis des partenaires de la formation
 professionnelle.
+
+5)
+6)
+
+12
+
+RSN 415.511
+er
+dès le 1 janvier 2007, Institut fédéral des hautes études en formation professionnelle (IFFP)
+
+414.110
 3
 
 La durée du ou des stages doit être mentionnée dans le contrat
@@ -994,14 +1005,10 @@ d'entreprises ou
 d'institutions
 formatrices
 
-12
-
 Art. 53 1Le réseau d'entreprises ou d'institutions formatrices désigne une
 entreprise ou une institution principale à qui sera délivrée une autorisation de
 former et agira en tant que représentante du réseau vis-à-vis des partenaires
 de la formation professionnelle.
-
-414.110
 2
 
 L'autorisation de former sera subordonnée à l'organisation de la formation sur
@@ -1065,6 +1072,10 @@ la situation non conforme aux dispositions légales.
 
 Le service peut requérir le préavis des organisations du monde du travail
 avant la délivrance ou le retrait d'une autorisation provisoire ou définitive.
+
+13
+
+414.110
 2. Contenu de
 l’autorisation
 
@@ -1085,10 +1096,6 @@ travail.
 
 En cas de pénurie de places de formation initiale dans un secteur ou en cas
 de circonstances exceptionnelles, le service peut octroyer une dérogation
-
-13
-
-414.110
 temporaire sur le nombre d'apprenants simultanément en formation dans une
 entreprise, une institution ou un réseau ainsi que des conditions particulières y
 afférentes.
@@ -1150,6 +1157,9 @@ applicables.
 
 D’autres mandats demeurent réservés.
 
+14
+
+414.110
 3
 
 Le mandat est conclu entre le département et le prestataire de formation, en
@@ -1168,12 +1178,8 @@ Le service en exerce la surveillance.
 
 2. Contenu
 
-14
-
 Art. 59 1Le mandat de prestations définit les prestations à fournir par
 l'établissement scolaire de la formation professionnelle en matière
-
-414.110
 d'enseignement, de gestion administrative et financière ainsi que de
 ressources humaines.
 2
@@ -1233,6 +1239,10 @@ Les entreprises formatrices se partagent les frais effectifs d'enseignement
 facturés par les organisateurs, sous déduction de la contribution cantonale et
 fédérale, et de la participation éventuelle des organisations du monde du
 travail et du FFPP.
+
+15
+
+414.110
 4
 
 Les organisateurs du cours définissent, en accord avec le service, les experts
@@ -1251,17 +1261,12 @@ l'organisation des procédures de qualification en collaboration avec les
 Les organisations du monde du travail veillent à disposer de suffisamment
 d'experts formés nécessaires au bon déroulement des procédures de
 qualification.
-
-15
-
-414.110
 Autres prestataires Art. 64
 
 1
 
 Le département peut solliciter d'autres prestataires pour une
 prestation particulière liée à la formation sur la base d'un mandat (art. 54 LFP).
-
 2
 
 Il peut solliciter des prestataires privés pour une offre de formation sur la base
@@ -1311,9 +1316,13 @@ d) promouvoir la formation professionnelle dans les entreprises.
 2. Recours à des
 tiers
 
+16
+
 Art. 68 1Le-la conseiller-ère en formation peut faire appel aux compétences
 d'un-e spécialiste selon les problèmes relevés au cours d'une formation initiale
 et qui peut assister aux entretiens.
+
+414.110
 2
 
 Les spécialistes peuvent avoir entre autres des compétences
@@ -1331,15 +1340,10 @@ CHAPITRE 2
 Contrats
 Contrat
 Art. 69 1Un contrat d'apprentissage peut être signé par un-e prestataire à la
-1. D'apprentissage
-pratique professionnelle s'il-elle est au bénéfice d'une autorisation valable de
+1. D'apprentissage pratique professionnelle s'il-elle est au bénéfice d'une autorisation valable de
 a) généralités
 
 former définitive, provisoire ou exceptionnelle dans la profession.
-
-16
-
-414.110
 2
 
 Le contrat d'apprentissage est passé par écrit, sur les formulaires délivrés par
@@ -1407,7 +1411,9 @@ formation pratique dispensée.
 3
 
 Le service peut demander à être informé du contenu de ces conventions.
+17
 
+414.110
 b) durée
 Art. 73 1Les stages de plus de six mois font l'objet d'un contrat de stage
 supérieure à six
@@ -1422,9 +1428,6 @@ l'accueil de personnes en formation pour plus de six mois.
 Le service, avant de rendre sa décision, peut consulter l'entreprise ou
 institution formatrice et la personne en formation.
 
-17
-
-414.110
 CHAPITRE 3
 Mesures
 Mesures pour les
@@ -1486,10 +1489,13 @@ professionnelle
 1. Organes
 décisionnels
 
+18
+
 Art. 77 Les organes décisionnels en matière de formation professionnelle et
 de formation continue, tels que définis dans la LFP sont le Conseil d’Etat, le
 département, le service et les directions.
 
+414.110
 2. Organes
 consultatifs
 
@@ -1506,19 +1512,14 @@ professionnelle
 d'Etat
 
 Art. 79 Le Conseil d'Etat est notamment compétent pour (art. 58 LFP):
-
-18
-
 a) définir périodiquement les grands axes et priorités de la formation
 professionnelle et de la formation continue, dans les limites de la législation
 fédérale et des recommandations ou accords pris par les instances
-
-414.110
 intercantonales de coordination, ainsi que du préavis du Conseil cantonal
 de la formation professionnelle;
 b) déterminer les structures des établissements scolaires conformément au
 décret portant sur les établissements scolaires de la formation
-professionnelle (ci-après: les établissements), du 22 février 20056);
+professionnelle (ci-après: les établissements), du 22 février 20057);
 c) fixer les conditions-cadres permettant aux autres organes d'assurer le
 contrôle et le développement de la formation professionnelle et de la
 formation continue;
@@ -1534,6 +1535,7 @@ administratif;
 i) nommer les membres du Conseil cantonal de la formation professionnelle et
 des commissions par domaine;
 j) fixer les dispositions applicables en matière de personnel s'il y a lieu.
+
 2. Le département Art. 80
 
 Le département est notamment compétent pour (art. 59 LFP):
@@ -1551,6 +1553,14 @@ places d'apprentissage en collaboration avec les organisations du monde
 du travail et les départements ou services de l'Etat concernés;
 f) encourager par des mesures idoines la formation professionnelle et la
 formation continue;
+
+7)
+
+RSN 414.11
+
+19
+
+414.110
 g) conseiller le Conseil d'Etat en matière de formation professionnelle et de
 formation continue, après consultation préalable, et dans la mesure du
 possible, du Conseil cantonal de la formation professionnelle;
@@ -1565,14 +1575,6 @@ Art. 81
 Le service est notamment compétent pour (art. 60 LFP):
 
 a) exercer la surveillance directe de la formation professionnelle;
-
-6)
-
-RSN 414.11
-
-19
-
-414.110
 b) prendre les mesures appropriées pour assurer le bon fonctionnement, la
 qualité et le développement de la formation professionnelle et continue à
 des fins professionnelles;
@@ -1613,22 +1615,22 @@ i) engager le personnel enseignant et se prononcer sur sa nomination;
 j) se prononcer sur l'engagement et la nomination du personnel technique et
 administratif de l'établissement;
 k) procéder aux engagements de droit privé;
+
+20
+
+414.110
 l) encourager le perfectionnement et la formation continue;
 m) conseiller les organes pour toutes les questions liées à l'établissement;
 n) représenter l'établissement vis-à-vis de l'extérieur.
-
 Conseil cantonal
 de la formation
 professionnelle
 1. Nomination
 
-20
-
 Art. 83 Le Conseil d'Etat nomme au début de chaque législature un Conseil
 cantonal de la formation professionnelle (ci-après: le Conseil), qui est réuni
 autant de fois que nécessaire mais au moins trois fois l'an (art. 62 LFP).
 
-414.110
 2. Composition
 
 Art. 84
@@ -1676,20 +1678,19 @@ e) préaviser l'offre globale en matière de formation professionnelle dans le
 canton;
 f) être informé et éventuellement se prononcer sur des éléments statistiques
 et financiers relatifs à la formation professionnelle;
+
+21
+
+414.110
 g) préaviser l'engagement et les nominations des membres des directions des
 établissements;
 h) se prononcer sur les modifications législatives et réglementaires liées à la
 formation professionnelle et continue, y compris les règlements généraux
 d'établissements.
-
 4. Organisation
 
 Art. 86 1Le Conseil désigne un bureau composé de cinq membres choisis en
 son sein.
-
-21
-
-414.110
 2
 
 Le secrétariat est assuré par le service.
@@ -1757,14 +1758,17 @@ c) donner son avis sur les plans de formation, l'évolution et l'adéquation des
 programmes;
 d) déterminer et soutenir les professions émergentes ainsi que les projets de
 développement;
+
+22
+
+414.110
 e) réfléchir sur les éventuels champs professionnels;
 f) assurer le relais avec des organismes romands ou suisses, en susciter la
 création ou l'émergence lorsque ceux-ci n'existent pas;
 g) établir des synergies dans les domaines considérés;
 h) déterminer et
 professionnels.
-
-22
+5. Organisation
 
 soutenir
 
@@ -1777,9 +1781,6 @@ en
 matière
 
 d'équipements
-
-414.110
-5. Organisation
 
 Art. 92 1Chaque commission désigne un-e président-e- et un-e viceprésident-e.
 2
@@ -1845,6 +1846,9 @@ Art. 96
 
 La formation continue est en principe autofinancée (art. 64 LFP).
 
+23
+
+414.110
 2
 
 Un financement de la formation continue peut intervenir si les conditions de la
@@ -1859,10 +1863,6 @@ Par intérêt public au sens de l’article 64 LFP, on entend des formations et
 mesures qui contribuent à l'intégration de l'individu dans la société et dans le
 monde du travail, ainsi qu'à la consolidation des structures économiques,
 sociales et culturelles.
-
-23
-
-414.110
 5
 
 Des directives du département définissent les critères de qualité des actions
@@ -1930,10 +1930,13 @@ Autres efforts en
 faveur de la
 formation
 
+24
+
 Art. 102 Le financement d'autres actions de formation sera fixé dans des
 enveloppes financières complémentaires au budget de l'établissement ou de
 l'institution au bénéfice d'un mandat de prestations (art. 70 LFP).
 
+414.110
 Dérogations
 
 Art. 103 1Le service est compétent pour accorder des dérogations aux
@@ -1945,19 +1948,16 @@ langue, de la filière envisagée (art. 71 LFP).
 Les centres de formation sont chargés de la facturation et de la perception
 des contributions prévues dans les accords intercantonaux.
 
-24
-
-414.110
 TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 1047) 1Les décisions prises en application du présent règlement peuvent
+Art. 1048) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19798), s'applique pour le surplus.
+19799), s'applique pour le surplus.
 Dispositions
 transitoires
 
@@ -1970,66 +1970,64 @@ Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 19829);
+juin 198210);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 200510).
+professionnelle, du 21 septembre 200511).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198411), est modifié comme suit:
-Art. 3, al. 212)
-Art. 413)
+boulanger–pâtissier, du 11 avril 198412), est modifié comme suit:
+Art. 3, al. 213)
+Art. 414)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198414), est modifié comme suit:
-Art. 3, al. 215)
-Art. 416)
-3
+sommelier, sommelière, du 11 avril 198415), est modifié comme suit:
+Art. 3, al. 216)
+Art. 417)
 
-L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
-en apprentissage dans la profession de peintre en automobiles, du 28 août
-198417), est modifié comme suit:
-
-7)
+8)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
-9)
-RLN VIII 299
 10)
-FO 2005 N° 74
+RLN VIII 299
 11)
-RSN 414.301.1
+FO 2005 N° 74
 12)
-Texte inséré dans ledit A
+RSN 414.301.1
 13)
 Texte inséré dans ledit A
 14)
-RSN 414.301.2
-15)
 Texte inséré dans ledit A
+15)
+RSN 414.301.2
 16)
 Texte inséré dans ledit A
 17)
-RSN 414.301.3
-8)
+Texte inséré dans ledit A
+9)
 
 25
 
 414.110
-Art. 3, al. 218)
-Art. 419)
+3
+
+L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
+en apprentissage dans la profession de peintre en automobiles, du 28 août
+198418), est modifié comme suit:
+Art. 3, al. 219)
+Art. 420)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198420), est modifié comme suit:
-Art. 3, al. 221)
-Art. 422)
+198421), est modifié comme suit:
+Art. 3, al. 222)
+Art. 423)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2040,13 +2038,15 @@ législation neuchâteloise.
 
 18)
 
-Texte inséré dans ledit A
+RSN 414.301.3
 Texte inséré dans ledit A
 20)
-RSN 414.310.4
-21)
 Texte inséré dans ledit A
+21)
+RSN 414.310.4
 22)
+Texte inséré dans ledit A
+23)
 Texte inséré dans ledit A
 19)
 
