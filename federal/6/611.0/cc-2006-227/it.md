@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 7 ottobre 2005 (Stato 1° gennaio 2009)
+del 7 ottobre 2005 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 126 e 173 capoverso 2 della Costituzione federale (Cost.)1;
@@ -36,7 +36,7 @@ gestione finanziaria a livello amministrativo e la presentazione dei conti della
 a.
 
 consentire all’Assemblea federale e al Consiglio federale:
-1. di esercitare efficacemente le proprie competenze finanziarie costituzionali;
+1. di esercitare efficacemente le proprie competenze finanziarie costituzionali,
 2. di disporre degli strumenti e delle basi decisionali necessari per la
 gestione finanziaria;
 
@@ -369,10 +369,10 @@ Art. 16
 
 Conto di compensazione
 
-1 Dopo l’approvazione del consuntivo, l’importo massimo fissato ai sensi degli arti-
+1 Dopo l’approvazione del consuntivo, l’importo massimo fissato per le uscite totali
 
-coli 13 o 15 per le uscite totali dell’anno precedente è rettificato sulla base delle
-entrate ordinarie effettivamente conseguite.
+dell’anno precedente è rettificato sulla base delle entrate ordinarie effettivamente
+conseguite.3
 2 Se le uscite totali iscritte nel consuntivo sono superiori o inferiori all’importo mas-
 
 simo rettificato, la differenza è addebitata o accreditata a un conto di compensazione
@@ -384,21 +384,103 @@ Disavanzi del conto di compensazione
 1 I disavanzi del conto di compensazione devono essere compensati sull’arco di più
 
 anni per il tramite della riduzione dell’importo massimo di cui agli articoli 13 o 15.
-2 Se il disavanzo supera il 6 per cento delle uscite totali dell’esercizio annuale prece-
+3
 
-dente, la compensazione deve essere eseguita entro i tre esercizi annuali successivi.
+Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+
 5
 
 611.0
 
 Getione finanziaria
 
+2 Se il disavanzo supera il 6 per cento delle uscite totali dell’esercizio annuale prece-
+
+dente, la compensazione deve essere eseguita entro i tre esercizi annuali successivi.
+Art. 17a4
+
+Conto di ammortamento
+
+1 Le entrate o le uscite straordinarie iscritte nel consuntivo sono accreditate o adde-
+
+bitate a un conto di ammortamento distinto dal consuntivo.
+2 Nel conto di ammortamento non vengono tuttavia allibrate:
+
+a.
+
+le entrate straordinarie a destinazione vincolata;
+
+b.
+
+le uscite straordinarie coperte da entrate secondo la lettera a.
+
+Art. 17b5
+
+Disavanzi del conto di ammortamento
+
+1 I disavanzi del conto di ammortamento dell’esercizio annuale precedente devono
+
+essere compensati sull’arco dei sei esercizi annuali successivi per il tramite della
+riduzione dell’importo massimo di cui agli articoli 13 o 15.
+2 Se
+
+il disavanzo del conto di ammortamento supera di oltre lo 0,5 per cento
+l’importo massimo di cui all’articolo 126 capoverso 2 della Costituzione federale, il
+termine previsto dal capoverso 1 decorre nuovamente.
+
+3 In
+
+casi particolari, l’Assemblea federale può prolungare i termini previsti dai
+capoversi 1 e 2.
+
+4 L’obbligo di equilibrare il conto di ammortamento è differito fintantoché non sia
+
+eliminato il disavanzo del conto di compensazione di cui all’articolo 17.
+5 L’Assemblea federale determina ogni anno l’ammontare delle riduzioni in occa-
+
+sione dell’adozione del preventivo.
+Art. 17c6
+
+Risparmi a titolo precauzionale
+
+1 Al fine di compensare disavanzi prevedibili del conto di ammortamento, l’Assem-
+
+blea federale può, al momento dell’adozione del preventivo, ridurre l’importo massimo di cui agli articoli 13 o 15.
+2 La riduzione presuppone che il conto di compensazione di cui all’articolo 16 sia
+
+almeno in pareggio.
+
+4
+5
+6
+
+6
+
+Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+
+Finanze della Confederazione
+
+Art. 17d7
+
+611.0
+
+Accrediti al conto di ammortamento
+
+Le riduzioni di cui agli articoli 17b capoverso 1 o 17c sono accreditate al conto di
+ammortamento, purché l’accredito non gravi il conto di compensazione.
 Art. 18
 
 Misure di risparmio
 
-1 Il Consiglio federale realizza le riduzioni di cui all’articolo 17 come segue:
+1 Il Consiglio federale realizza le riduzioni di cui agli articoli 17, 17b capoverso 1
 
+o 17c come segue:8
 a.
 
 decreta risparmi supplementari nel proprio ambito di competenza;
@@ -442,19 +524,24 @@ le spese e i ricavi presumibili.
 zione finanziaria, il Consiglio federale espone nel contempo le modalità di finanziamento dell’onere supplementare.
 3 Il Consiglio federale coordina quanto possibile la pianificazione finanziaria della
 Confederazione con quella dei Cantoni.
-4 Il contenuto e l’articolazione della pianificazione finanziaria sono retti dagli articoli 143 capoverso 2 e 146 capoverso 5 della legge del 13 dicembre 20023 sul Parlamento.
 
-3
+7
+8
 
-6
+Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
 
-RS 171.10
-
-Finanze della Confederazione
-
-Art. 20
+7
 
 611.0
+
+Getione finanziaria
+
+4 Il contenuto e l’articolazione della pianificazione finanziaria sono retti dagli articoli 143 capoverso 2 e 146 capoverso 5 della legge del 13 dicembre 20029 sul Parlamento.
+
+Art. 20
 
 Limite di spesa
 
@@ -518,16 +605,20 @@ e secondo le regole tecniche.
 L’unità amministrativa incaricata di approntare la domanda di credito deve indicare
 nella medesima gli elementi di calcolo e i fattori d’incertezza; occorrendo, deve
 espressamente prevedere e indicare le opportune riserve.
+9
+
+8
+
+RS 171.10
+
+Finanze della Confederazione
+
+611.0
+
 3 Ove sia necessario per chiarire la portata e le ripercussioni finanziarie di progetti
 
 complessi, l’unità amministrativa deve domandare previamente un credito di studio.
-
-7
-
-611.0
 Art. 23
-
-Getione finanziaria
 
 Stanziamento
 
@@ -585,16 +676,17 @@ Urgenza
 rizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del credito
 d’impegno. Se possibile, domanda previamente il consenso della Delegazione delle
 finanze delle Camere federali (Delegazione delle finanze).
+
+9
+
+611.0
+
+Getione finanziaria
+
 2 Gli impegni urgenti che il Consiglio federale ha assunto di moto proprio o con il
 
 consenso della Delegazione delle finanze sono poi sottoposti per approvazione
 all’Assemblea federale.
-
-8
-
-Finanze della Confederazione
-
-611.0
 
 Sezione 5: Preventivo e aggiunte
 Art. 29
@@ -664,16 +756,17 @@ mibile.
 
 quali manchi ancora il fondamento legale sono comunque iscritti a preventivo;
 rimangono però bloccati fino all’entrata in vigore del fondamento legale.
+
+10
+
+Finanze della Confederazione
+
+611.0
+
 3 Per i provvedimenti che durano oltre un anno, nella motivazione della domanda di
 
 credito dev’essere menzionato l’ammontare della spesa totale presunta o dell’investimento globale.
-
-9
-
-611.0
 Art. 33
-
-Getione finanziaria
 
 Aggiunte ordinarie
 
@@ -736,18 +829,17 @@ Riporti di credito
 
 carattere individuale e progetti, il Consiglio federale può riportare all’anno successivo i crediti a preventivo e i crediti aggiuntivi già stanziati dall’Assemblea federale
 che non sono stati completamente utilizzati.
+11
+
+611.0
+
+Getione finanziaria
+
 2 Sui riporti di credito il Consiglio federale riferisce all’Assemblea federale nei
 
 messaggi concernenti le domande di crediti aggiuntivi o, se ciò non fosse possibile,
 insieme con il consuntivo.
-
-10
-
-Finanze della Confederazione
-
 Art. 37
-
-611.0
 
 Limitazione delle aggiunte
 
@@ -755,7 +847,7 @@ Per quanto possibile, l’importo totale delle aggiunte al preventivo non deve s
 l’importo totale delle parti dei crediti a preventivo che non saranno probabilmente
 utilizzate.
 
-Sezione 6:4 Blocco e liberazione di crediti
+Sezione 6:10 Blocco e liberazione di crediti
 Art. 37a
 
 Blocco di crediti
@@ -804,24 +896,27 @@ Principi di contabilità
 
 La contabilità è retta dai principi dell’integralità, dell’esattezza, della tempestività e
 della verificabilità.
+
+10
+
+12
+
+Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2008 321; FF 2007 295).
+
+Finanze della Confederazione
+
 Art. 39
+
+611.0
 
 Controllo interno
 
 1 Il Consiglio federale adotta le misure necessarie per:
 
 a.
-4
 
 proteggere il patrimonio della Confederazione;
-Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321;
-FF 2007 295).
-
-11
-
-611.0
-
-Getione finanziaria
 
 b.
 
@@ -874,23 +969,21 @@ Competenza
 
 1 L’Assemblea federale approva nel preventivo annuo i preventivi globali delle unità
 
-amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 19975
+amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 199711
 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’Assemblea federale può determinare valori di pianificazione orientativi per i
 
 costi e i ricavi di singoli gruppi di prodotti.
-
-5
-
-12
+11
 
 RS 172.010
 
-Finanze della Confederazione
-
-Art. 43
+13
 
 611.0
+Art. 43
+
+Getione finanziaria
 
 Preventivo globale
 
@@ -944,7 +1037,7 @@ dovuti a un progetto (riserve a destinazione vincolata);
 
 b.
 
-pur rispettando gli obiettivi di prestazione,
+pur rispettando gli obiettivi di prestazione:
 1. realizzano un maggiore ricavo netto grazie alla fornitura di prestazioni
 supplementari non preventivate (riserve generali), o
 2. rimangono al di sotto della spesa preventivata (riserve generali).
@@ -953,11 +1046,11 @@ supplementari non preventivate (riserve generali), o
 
 blea federale decide insieme con il consuntivo.
 
-13
+14
+
+Finanze della Confederazione
 
 611.0
-
-Getione finanziaria
 
 Capitolo 5: Presentazione dei conti
 Sezione 1: Principi e norme di riferimento
@@ -968,9 +1061,9 @@ Principi
 1 La presentazione dei conti ha lo scopo di esporre la situazione reale inerente al
 
 patrimonio, alle finanze e ai ricavi.
-2 La presentazione dei conti è retta dai principi dell’essenzialità, della comprensibili-
+2 La presentazione dei conti è retta dai principi dell’essenzialità, della comprensibi-
 
-tà, della continuità e dell’espressione al lordo.
+lità, della continuità e dell’espressione al lordo.
 Art. 48
 
 Norme di riferimento
@@ -1018,15 +1111,15 @@ Principi di valutazione
 
 a.
 
-14
-
 al valore di acquisto, dedotti gli ammortamenti pianificati, oppure, se inferiore, al valore di mercato;
 
-Finanze della Confederazione
-
-b.
+15
 
 611.0
+
+Getione finanziaria
+
+b.
 
 in caso di partecipazioni rilevanti, proporzionalmente al valore del loro capitale proprio.
 
@@ -1091,11 +1184,11 @@ Mezzi di terzi e cofinanziamenti
 po o di accordi di cooperazione possono essere contabilizzate su conti di bilancio, al
 di fuori del conto economico.
 
-15
+16
+
+Finanze della Confederazione
 
 611.0
-
-Getione finanziaria
 
 2 Il Consiglio federale disciplina la procedura e le condizioni per la conclusione di
 
@@ -1143,13 +1236,11 @@ Art. 56
 
 Dipartimenti e Cancelleria federale
 
-1 I dipartimenti e la Cancelleria federale perseguono, unitamente al Consiglio federa-
+1 I dipartimenti e la Cancelleria federale perseguono, unitamente al Consiglio fede-
 
-le e all’Assemblea federale, gli obiettivi superiori in materia di politica finanziaria e
-di bilancio.
+rale e all’Assemblea federale, gli obiettivi superiori in materia di politica finanziaria
+e di bilancio.
 2 In particolare, i dipartimenti e la Cancelleria federale:
-
-16
 
 a.
 
@@ -1162,9 +1253,11 @@ provvedono a una visione globale delle finanze delle unità amministrative
 loro attribuite e promuovono la qualità del sistema contabile nell’ambito di
 loro competenza;
 
-Finanze della Confederazione
+17
 
 611.0
+
+Getione finanziaria
 
 c.
 
@@ -1184,8 +1277,10 @@ Unità amministrative
 unità amministrative sono responsabili dell’impiego accurato, economico e
 parsimonioso dei crediti e valori patrimoniali loro affidati.
 
-2 Le unità amministrative possono contrarre impegni ed effettuare pagamenti soltanto nel quadro dei crediti stanziati. I crediti possono essere utilizzati unicamente per
-lo scopo assegnato e per bisogni indispensabili.
+2 Le unità amministrative possono contrarre impegni ed effettuare pagamenti sol-
+
+tanto nel quadro dei crediti stanziati. I crediti possono essere utilizzati unicamente
+per lo scopo assegnato e per bisogni indispensabili.
 3 L’unità amministrativa che gestisce crediti destinati ai bisogni di più unità amministrative accerta la fondatezza delle loro domande di credito. Per il rimanente, le unità
 amministrative richiedenti sono responsabili della valutazione dei bisogni.
 4 Di massima un progetto è finanziato da una sola unità amministrativa. Il Consiglio
@@ -1221,18 +1316,19 @@ finanziarie nell’Amministrazione federale.
 pretese pecuniarie contestate o la reiezione di pretese pecuniarie infondate. Essa può
 rinunciare all’esazione ove appaia che sarà infruttuosa o che il dispendio amministrativo e la spesa risulteranno sproporzionati all’ammontare litigioso.
 
-17
+18
 
-611.0
+Finanze della Confederazione
+
 Art. 60
 
-Getione finanziaria
+611.0
 
 Tesoreria centrale e raccolta di fondi
 
-1 L’AFF gestisce la tesoreria centrale delle istituzioni e unità amministrative sogget-
+1 L’AFF gestisce la tesoreria centrale delle istituzioni e unità amministrative sog-
 
-te alla presente legge, nonché delle Ferrovie federali svizzere, e provvede alla solvibilità permanente.
+gette alla presente legge e provvede alla solvibilità permanente.12
 2 Per garantire la solvibilità, l’AFF può raccogliere fondi sul mercato monetario e su
 quello finanziario.
 3 Il piano finanziario, il preventivo e il consuntivo includono un prospetto, rispetti-
@@ -1246,9 +1342,9 @@ Aggregazione alla tesoreria centrale
 
 aggregare alla tesoreria centrale, per l’amministrazione delle loro liquidità, le unità
 amministrative dell’Amministrazione federale decentralizzata che tengono una contabilità propria.
-2 L’AFF e l’unità amministrativa aggregata definiscono di comune intesa i particola-
+2 L’AFF e l’unità amministrativa aggregata definiscono di comune intesa i partico-
 
-ri dell’aggregazione.
+lari dell’aggregazione.
 Art. 62
 
 Investimento di capitali disponibili
@@ -1272,7 +1368,7 @@ Esecuzione
 1 Il Consiglio federale emana le disposizioni esecutive.
 2 Il Consiglio federale determina in particolare:
 
-18
+12
 
 a.
 
@@ -1290,100 +1386,89 @@ d.
 
 le sottocategorie dei crediti a preventivo e d’impegno.
 
-Finanze della Confederazione
+Nuovo testo giusta il n. II 8 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
 
-Art. 64
+19
 
 611.0
+Art. 64
+
+Getione finanziaria
 
 Diritto previgente: abrogazione
 
-La legge del 6 ottobre 19896 sulle finanze della Confederazione è abrogata.
+La legge del 6 ottobre 198913 sulle finanze della Confederazione è abrogata.
 Art. 65
 
 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-1. Legge del 13 dicembre 20027 sul Parlamento
+1. Legge del 13 dicembre 200214 sul Parlamento
 Art. 25 cpv. 1, primo periodo, e 3
 …
 Art. 142 cpv. 1 lett. a e 4
 …
 Art. 143 cpv. 2 e 3bis
 …
-2. Legge del 21 marzo 19978 sull’organizzazione del Governo
+2. Legge del 21 marzo 199715 sull’organizzazione del Governo
 e dell’Amministrazione
 Art. 44
 …
 Art. 65
 Abrogato
-Art. 66
+Art. 6616
 
-Disposizioni transitorie
+Disposizioni transitorie della modifica del 20 marzo 2009
 
-1. Disposizione transitoria degli art. 13 e 15 (Freno all’indebitamento)
-1 L’importo
+1 Al momento dell’entrata in vigore della presente modifica, il saldo del conto di
 
-massimo delle uscite totali stabilito secondo gli articoli 13 e 15 è
-aumentato del disavanzo strutturale effettivo secondo il consuntivo per l’esercizio
-2003, di 3 miliardi di franchi per l’esercizio 2004, di 2 miliardi per l’esercizio 2005
-e di 1 miliardo per l’esercizio 2006.
+compensazione di cui all’articolo 16 capoverso 2 si riduce di un miliardo di franchi.
+2 L’articolo 17a si applica a tutte le entrate e uscite straordinarie dell’esercizio
 
-2 Il disavanzo strutturale delle finanze federali deve essere eliminato entro la fine del
+annuale in corso al momento dell’entrata in vigore della presente modifica.
 
-2007.
-3 Se gli importi da accreditare al conto di compensazione secondo l’articolo 16 capo-
+13
 
-verso 2 per gli anni 2004–2006 superano gli addebiti da operare nello stesso periodo
-di tempo, alla fine del 2006 il saldo del condo è azzerato.
-
-6
-
-7
-8
-
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
-1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
-2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
-RS 171.10. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 172.010. La modifica qui appresso è inserita nella L menzionata.
-
-19
-
-611.0
-
-Getione finanziaria
-
-2. Disposizione transitoria dell’art. 64 (Diritto previgente: abrogazione)
-La legge del 6 ottobre 19899 sulle finanze della Confederazione continua ad applicarsi:
-a.
-
-all’attuazione dell’ultimo preventivo deciso prima dell’entrata in vigore della presente legge, incluse le relative aggiunte;
-
-b.
-
-alla preparazione, presentazione e approvazione del rispettivo consuntivo.
-
-Art. 67
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° maggio 200610
-Art. 55: 1° gennaio 200911
-L’entrata in vigore dell'art. 41 sarà fissata ulteriormente
-
-9
-
-10
-11
+14
+15
+16
 
 20
 
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
+RS 171.10. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 172.010. La modifica qui appresso è inserita nella L menzionata.
+Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941 5943; FF 2008 7415).
+
+Finanze della Confederazione
+
+Art. 67
+
+611.0
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà a referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° maggio 200617
+Art. 55: 1° gennaio 200918
+L’entrata in vigore dell'art. 41 sarà fissata ulteriormente
+
+17
+18
+
 DCF del 5 apr. 2006 (RU 2006 1294).
 O del 5 dic. 2008 (RU 2008 6453).
+
+21
+
+611.0
+
+22
+
+Getione finanziaria
