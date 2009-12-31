@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2008-11-27"
-source: "https://www.lexfind.ch/tolv/179320/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/179321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -24,35 +24,27 @@ arrête :
 
 Chapitre I Délégation de compétences
 Art. 1 Délégation de compétences
-1 Le chef du département des institutions (ci-après : le département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A, alinéa 2, 42, alinéa
-3, et 43, alinéa 2, de la loi.
+1 Le chef du département des institutions (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A, alinéa 2, 42, alinéa 3,
+et 43, alinéa 2, de la loi.
 2 La délégation de compétences de l’alinéa 1 ne s’étend pas aux fonctions de chef de la police, chef de la police adjoint, chef de la police judiciaire, commandant de la gendarmerie,
 chef de la police de la sécurité internationale, chef des services généraux.
 
-Chapitre II Conditions générales de travail
-Art. 2 Protection de la personnalité
-La règlementation relative à la protection de la personnalité à l'Etat de Genève est applicable aux fonctionnaires de police.
-Art. 3 Egalité entre femmes et hommes
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation
-conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
-2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l’échec de la tentative de conciliation.
-Art. 4 Etat de santé
-1 Le fonctionnaire de police doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction.
-2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat.
-3 Suite à un examen médical, le médecin-conseil remet à l’intéressé, à l’office du personnel, au chef de service intéressé, ainsi qu’à la caisse de prévoyance une attestation d’aptitude,
-d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
-Art. 5 Congé maternité
-1 En cas de maternité, l'intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu'elle exerce une activité régulière faisant l'objet d'une rétribution
-mensuelle.
-2 La durée de ce congé est fixée :
-a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du
-25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;
-b) au-delà du 6 e mois, à 20 semaines;
-3 Le jour de l'accouchement est compté dans la période de congé maternité.
-4 Si, pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le
-premier jour d'absence.
-5 L'adoption est traitée par analogie avec la maternité pour autant qu'il s'agisse de l'adoption d'enfants qui ne soient pas âgés de plus de 10 ans.
+Chapitre II(2) Durée du travail, horaires de service et heures supplémentaires
+Art. 2 (2) Durée du travail
+La durée normale du travail est, en moyenne, de 520 heures par trimestre.
+Art. 3 (2) Horaire de service
+1 Le chef de la police détermine les horaires de service dans le cadre de l'article 2.
+2 Les horaires de service doivent être approuvés par le département et l'office du personnel de l'Etat.
+Art. 4 (2) Heures supplémentaires
+Une heure supplémentaire est une heure effectuée en dépassement du temps de travail planifié.
+Art. 5 (2) Barème de majoration et modes de rémunération des heures supplémentaires
+1 Chaque heure supplémentaire est majorée de 25% en temps ou en francs.
+2 Chaque heure supplémentaire effectuée pendant un jour de liberté ou de repos est rétribuée avec une majoration de 100%.
+3 Les heures supplémentaires sont compensées prioritairement par des congés.
+4 Le fonctionnaire de police peut demander le paiement d'un maximum de 200 heures supplémentaires par année. La demande doit être formulée jusqu'au mois de novembre de
+l'année en cours. Le paiement est effectué le mois de décembre.
+5 Le solde des heures supplémentaires effectuées pendant une année doit être intégralement repris l'année suivante. Des exceptions sont possibles, notamment en cas de maladie,
+d'accident, ou de besoins du service.
 
 Chapitre III Droits et devoirs des fonctionnaires de police
 Art. 6 Droits et devoirs des fonctionnaires de police
@@ -92,13 +84,13 @@ et que l'intéressé au bénéfice d'une nomination dispose des capacités néce
 5 L'intéressé bénéficie d'un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
 6 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction. Tout ce qui a trait à la prévoyance professionnelle est
 réglé conformément aux statuts de la caisse de prévoyance.
-
 7 Le service des ressources humaines du département, agissant d'entente avec l'office du personnel, est l'organe responsable; en cas de reclassement au sein du corps de police, il
 agit d'entente avec le chef de la police.
 Art. 11 Résiliation des rapports de service
 En cas de refus, d'échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 Art. 12 Perte du statut de policier ou du pouvoir d'autorité
 1 Le fonctionnaire de police ou le fonctionnaire doté d'un pouvoir d'autorité peut perdre son statut de policier ou son pouvoir d'autorité lors de son reclassement.
+
 2 Dans la mesure du possible, le maintien du statut de fonctionnaire de police ou de fonctionnaire doté d'un pouvoir d'autorité est favorisé.
 3 Les mesures nécessaires au changement de statut de l'intéressé sont entreprises dans les plus brefs délais. Tout ce qui a trait à la prévoyance professionnelle est réglé
 conformément aux statuts de la caisse de prévoyance.
@@ -153,8 +145,11 @@ Entrée en vigueur
 01.10.2008
 
 19.11.2008
+21.12.2009
 
 27.11.2008
+01.01.2010
 
 Modifications :
 1. n.t. : 17/5, 17/6
+2. n.t. : chap. II, 2, 3, 4, 5
