@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/4486/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/4487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -59,8 +59,6 @@ Kantonspolizei
 Aufgaben der
 Gemeinden
 
-2
-
 § 3
 1
 Die Aufgaben der Kantonspolizei sind
@@ -75,6 +73,10 @@ g) der Betrieb von Notrufzentralen,
 h) die Unterstützung und Beratung der Behörden, Amtsstellen und
 Gemeinden in Sicherheitsfragen,
 i) die Aufsicht über private Sicherheitsdienste.
+k) 1) die Anordnung von Rayonverboten, Meldeauflagen und Polizeigewahrsam gemäss den Art. 4–9 des Konkordats über Massnahmen
+gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 2) sowie die Antragstellung für Ausreisebeschränkungen
+gemäss Art. 24c des Bundesgesetzes über Massnahmen zur Wahrung
+der inneren Sicherheit vom 21. März 1997 3).
 2
 Die Kantonspolizei erfüllt im Rahmen von mehrjährigen
 Vereinbarungen gegen kostendeckende Entschädigung qualifizierte und
@@ -89,6 +91,20 @@ b) das Sicherstellen der dauernden Einsatzbereitschaft von Polizeikräften oder 
 c) die Überwachung und Kontrolle des ruhenden Strassenverkehrs auf
 dem ganzen Gemeindegebiet sowie des fliessenden Strassenverkehrs
 innerorts und auf Gemeindestrassen ausserorts,
+1
+
+1) Fassung gemäss Gesetz vom 30. Juni 2009, in Kraft seit 1. Januar 2010 (AGS
+
+2009 S. 314).
+2) SAR 533.100
+3) SR 120
+
+2
+
+Polizeigesetz (PolG)
+
+531.200
+
 d) verwaltungspolizeiliche Aufgaben.
 3
 Die Kantonspolizei kann in Ausnahmefällen durch Vereinbarung geeigneten Polizeikorps der Gemeinden gegen kostendeckende Entschädigung
@@ -96,12 +112,6 @@ kriminalpolizeiliche Aufgaben übertragen, sofern die Gemeinde die Aufgaben gem�
 4
 Der Grosse Rat legt den Inhalt der lokalen Sicherheit und den Katalog
 der übertragbaren Aufgaben abschliessend durch Dekret fest.
-1
-
-Polizeigesetz (PolG)
-
-531.200
-
 § 5
 1
 Die Kantonspolizei berät die Gemeinden in Fragen der lokalen Sicher- Unterstützung der
@@ -133,22 +143,32 @@ und keine überwiegenden schützenswerten privaten Interessen entgegenstehen.
 Für die Informationstätigkeit im Rahmen des Strafverfahrens gelten die
 Bestimmungen des Strafprozessrechts.
 
+3
+
+531.200
+
+Polizeigesetz (PolG)
+
 B. Innerkantonale und überkantonale Zusammenarbeit
+
+Grundsatz
+
 § 8
 1
-Die Kantonspolizei arbeitet mit den Polizeikräften der Gemeinden und Grundsatz
+Die Kantonspolizei arbeitet mit den Polizeikräften der Gemeinden und
 mit den übrigen Sicherheitsorganen des Kantons, der anderen Kantone,
 des Bundes sowie des Auslands zusammen.
 2
 Der Regierungsrat ist im Rahmen der Finanzhoheit des Grossen Rats
 zuständig für den Abschluss von Polizeiverträgen mit anderen Kantonen
 und mit dem Bund.
-
-3
-
-531.200
-
-Polizeigesetz (PolG)
+§ 9
+Soweit es die Situation erfordert, unterstützen sich die Kantonspolizei
+und die Polizeikräfte der Gemeinden gegenseitig. Besondere Unterstützungsleistungen können nach Aufwand in Rechnung gestellt werden.
+2
+Zur Bewältigung ausserordentlicher Situationen kann der Regierungsrat
+die Kantonspolizei ermächtigen, Polizeikräfte der Gemeinden gegen
+Entschädigung des Aufwands in Anspruch zu nehmen.
 
 Innerkantonale
 Zusammenarbeit
@@ -163,13 +183,8 @@ Polizeieinsatz
 Amts- und
 Vollzugshilfe
 
-§ 9
-Soweit es die Situation erfordert, unterstützen sich die Kantonspolizei
-und die Polizeikräfte der Gemeinden gegenseitig. Besondere Unterstützungsleistungen können nach Aufwand in Rechnung gestellt werden.
-2
-Zur Bewältigung ausserordentlicher Situationen kann der Regierungsrat
-die Kantonspolizei ermächtigen, Polizeikräfte der Gemeinden gegen
-Entschädigung des Aufwands in Anspruch zu nehmen.
+4
+
 § 10
 Der Regierungsrat stellt bei Bedarf das Gesuch um polizeiliche Hilfe zu
 Gunsten des Kantons. Er erteilt auf Gesuch und gegen Aufwandentschädigung die Bewilligung für polizeiliche Hilfe zu Gunsten anderer Kantone.
@@ -191,25 +206,20 @@ vorsehen.
 Die entsprechende Regelung gilt auch für die Amts- und Vollzugshilfe
 durch Polizeikräfte der Gemeinden.
 
+Polizeigesetz (PolG)
+
+531.200
+
 C. Organisation und Dienstrecht der Kantonspolizei
-
-Grundsatz
-
-4
-
 § 12
 1
-Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departements unterstellt. Sie wird von der Polizeikommandantin
+Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zustän- Grundsatz
+digen Departements unterstellt. Sie wird von der Polizeikommandantin
 oder dem Polizeikommandanten geführt.
 2
 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für
 die administrative Leitung, den Einsatz sowie die Aus- und Weiterbildung
 der Kantonspolizei.
-
-Polizeigesetz (PolG)
-
-531.200
-
 § 13
 1
 Das kantonale Polizeikorps setzt sich aus der zur Erfüllung seiner Auf- Zusammenund
@@ -240,17 +250,6 @@ die Dienstpflichten, die Versetzung, die Rotation im Korps, das Disziplinarwesen
 2
 Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen
 einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann
-ihnen die Polizeikommandantin oder der Polizeikommandant auf Kosten
-des Kantons einen Rechtsbeistand zur Verfügung stellen.
-§ 15
-1
-Die Kantonspolizei wird auf Kosten des Kantons uniformiert, ausgerüs- Uniform,
-Ausrüstung
-tet und bewaffnet.
-und Bewaffnung
-2
-Die Verwendung von Uniform und Waffen erfolgt nach Anweisung der
-Polizeikommandantin oder des Polizeikommandanten. Vorbehalten bleiben die Vorschriften über den Einsatz von Waffen gemäss § 46.
 
 1) SAR 165.100
 
@@ -258,12 +257,31 @@ Polizeikommandantin oder des Polizeikommandanten. Vorbehalten bleiben die Vorsch
 
 531.200
 
+Polizeigesetz (PolG)
+
+ihnen die Polizeikommandantin oder der Polizeikommandant auf Kosten
+des Kantons einen Rechtsbeistand zur Verfügung stellen.
+
+Uniform,
+Ausrüstung
+und Bewaffnung
+
 Ausbildung
 
 Aufnahme in die
 Polizeischule
 
-Polizeigesetz (PolG)
+Rückerstattung
+von Ausbildungskosten
+
+6
+
+§ 15
+Die Kantonspolizei wird auf Kosten des Kantons uniformiert, ausgerüstet und bewaffnet.
+2
+Die Verwendung von Uniform und Waffen erfolgt nach Anweisung der
+Polizeikommandantin oder des Polizeikommandanten. Vorbehalten bleiben die Vorschriften über den Einsatz von Waffen gemäss § 46.
+1
 
 § 16
 Die Ausbildung für Angehörige des Polizeikorps erfolgt in der aargauischen oder einer gleichwertigen Polizeischule. Die Polizeikommandantin
@@ -279,9 +297,7 @@ geeignet ist sowie die deutsche Sprache in Wort und Schrift beherrscht.
 
 § 18
 1
-Rückerstattung
-Das zuständige Departement fordert die Rückerstattung eines angemesvon Ausbildungssenen Teils der Ausbildungskosten bei
-kosten
+Das zuständige Departement fordert die Rückerstattung eines angemessenen Teils der Ausbildungskosten bei
 a) einem freiwilligen Austritt aus der Polizeischule,
 b) einem freiwilligen Verzicht auf den Übertritt ins Polizeikorps nach
 Abschluss der Polizeischule,
@@ -294,14 +310,14 @@ die Ausrüstung und das Material.
 3
 Bei Vorliegen wichtiger Gründe für die Beendigung des Arbeitsverhältnisses kann auf die Rückerstattung verzichtet werden.
 
+Polizeigesetz (PolG)
+
+531.200
+
 D. Öffentliche Sicherheit in den Gemeinden
-
-Grundsatz
-
-6
-
 § 19
 1
+Grundsatz
 Die Gemeinden gewährleisten die lokale Sicherheit
 a) mit eigenen Kräften oder
 b) zusammen mit anderen Gemeinden oder
@@ -310,11 +326,6 @@ c) durch Einkauf bei der Kantonspolizei nach Massgabe von § 3 Abs. 2.
 Sie können qualifizierte private Sicherheitsdienste beiziehen, soweit es
 sich nicht um die Erfüllung hoheitlicher polizeilicher Aufgaben im Sinne
 von § 27 Abs. 2 handelt.
-
-Polizeigesetz (PolG)
-
-531.200
-
 § 20
 1
 Polizeikräfte der Gemeinden, die hoheitliche Aufgaben wahrnehmen, Anforderungen
@@ -347,13 +358,7 @@ Gemeinden, die für die Gewährleistung der lokalen Sicherheit die Dien- Abgeltu
 ste der Kantonspolizei in Anspruch nehmen, leisten dem Kanton eine
 Vergütung.
 2
-Der Regierungsrat bestimmt nach Anhörung der Gemeinden die Vergütungsansätze durch Verordnung. Diese decken die Kosten der Kantonspolizei und bemessen sich nach dem Umfang der Leistungen, der Siedlungsform sowie der Einwohnerzahl.
-3
-Ausserordentliche Dienstleistungen stellt die Kantonspolizei nach Aufwand in Rechnung.
-§ 24
-1
-Bei Zuständigkeitskonflikten zwischen Kantonspolizei und Gemeinde- Zuständigkeitspolizei entscheidet das zuständige Departement. Der Rechtsweg an den konflikte
-Regierungsrat bleibt vorbehalten.
+Der Regierungsrat bestimmt nach Anhörung der Gemeinden die Vergütungsansätze durch Verordnung. Diese decken die Kosten der Kantonspo-
 
 7
 
@@ -361,12 +366,22 @@ Regierungsrat bleibt vorbehalten.
 
 Polizeigesetz (PolG)
 
+lizei und bemessen sich nach dem Umfang der Leistungen, der Siedlungsform sowie der Einwohnerzahl.
+3
+Ausserordentliche Dienstleistungen stellt die Kantonspolizei nach Aufwand in Rechnung.
+
+Zuständigkeitskonflikte
+
+§ 24
+Bei Zuständigkeitskonflikten zwischen Kantonspolizei und Gemeindepolizei entscheidet das zuständige Departement. Der Rechtsweg an den
+Regierungsrat bleibt vorbehalten.
+2
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über
 die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
 vom 4. Dezember 2007 1). 2)
 3
 Bis zum Entscheid gilt die Anweisung der Kantonspolizei.
-2
+1
 
 Zweiter Teil
 
@@ -390,16 +405,6 @@ drohenden, erheblichen Gefährdung der öffentlichen Sicherheit und Ordnung sowi
 Das polizeiliche Handeln richtet sich gegen
 a) Personen oder Tiere, welche die öffentliche Sicherheit und Ordnung
 durch ihr Verhalten stören oder unmittelbar gefährden,
-b) Personen, welche die tatsächliche Gewalt über das Tier oder über die
-Sache haben, durch welche die öffentliche Sicherheit und Ordnung
-gestört oder unmittelbar gefährdet wird.
-2
-Zur Abwehr einer Störung oder einer unmittelbar drohenden, erheblichen Gefahr kann sich das polizeiliche Handeln gegen andere Personen
-richten, wenn
-a) Massnahmen gegen die pflichtigen Personen gemäss Absatz 1 nicht
-rechtzeitig möglich und erfolgversprechend sind und
-b) die anderen Personen ohne deren erhebliche Gefährdung in Anspruch
-genommen werden können.
 1
 
 1) SAR 271.200
@@ -414,6 +419,18 @@ Polizeigesetz (PolG)
 
 531.200
 
+b)
+
+Personen, welche die tatsächliche Gewalt über das Tier oder über die
+Sache haben, durch welche die öffentliche Sicherheit und Ordnung
+gestört oder unmittelbar gefährdet wird.
+2
+Zur Abwehr einer Störung oder einer unmittelbar drohenden, erheblichen Gefahr kann sich das polizeiliche Handeln gegen andere Personen
+richten, wenn
+a) Massnahmen gegen die pflichtigen Personen gemäss Absatz 1 nicht
+rechtzeitig möglich und erfolgversprechend sind und
+b) die anderen Personen ohne deren erhebliche Gefährdung in Anspruch
+genommen werden können.
 § 27
 1
 Die Übertragung hoheitlicher polizeilicher Befugnisse an Private, insbe- Gewaltmonopol
@@ -442,7 +459,13 @@ nach Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird.
 2
 Die kontrollierten Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem
 Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse sowie Fahrzeuge zu öffnen.
-3
+
+9
+
+531.200
+
+Polizeigesetz (PolG)
+
 Die Polizei kann die kontrollierten Personen auf den Polizeiposten führen wenn
 a) die Identität an Ort nicht sicher oder nur mit erheblichen
 Schwierigkeiten feststellbar ist oder
@@ -452,24 +475,13 @@ c) ein Anfangsverdacht vorliegt.
 4
 Die notwendigen Abklärungen sind rasch vorzunehmen. Die angehaltenen Personen müssen nach erfolgter Abklärung unverzüglich, spätestens
 aber nach 5 Stunden, entlassen werden.
-
-9
-
-531.200
-
-Polizeigesetz (PolG)
+3
 
 Vorladung
 und Vorführung
 
-1
-
 Polizeigewahrsa
 m
-
-Befragung
-
-Ausschreibung
 
 10
 
@@ -484,6 +496,8 @@ Möglichkeit der Vorführung hingewiesen werden.
 3
 Die Vorführung kann ohne vorherige Vorladung angeordnet werden,
 wenn Gefahr im Verzug ist und befürchtet werden muss, dass der Vorladung nicht Folge geleistet wird.
+1
+
 § 31
 Die Polizei kann Personen in Gewahrsam nehmen, die
 a) andere Personen ernsthaft und unmittelbar gefährden und die Gefahr
@@ -503,25 +517,25 @@ dürfen nicht länger als unbedingt notwendig, längstens aber 24 Stunden,
 in Gewahrsam gehalten werden.
 1
 
+Polizeigesetz (PolG)
+
+531.200
+
 § 32
-Die Polizei kann Personen befragen, soweit dies zur Erfüllung einer polizeilichen Aufgabe von Bedeutung ist.
+Die Polizei kann Personen befragen, soweit dies zur Erfüllung einer poli- Befragung
+zeilichen Aufgabe von Bedeutung ist.
 § 33
 1
-Die Polizei kann Personen mit unbekanntem Aufenthaltsort ausschreiben, wenn
+Die Polizei kann Personen mit unbekanntem Aufenthaltsort ausschrei- Ausschreibung
+ben, wenn
 a) die Voraussetzungen für die Vorführung oder den polizeilichen
 Gewahrsam gegeben sind,
 b) dringender Verdacht besteht, dass sie eine Straftat begehen werden,
 c) sie aus einer Anstalt entwichen sind,
 d) sie vermisst werden.
-
-Polizeigesetz (PolG)
-
-531.200
-
 2
 Die Ausschreibung wird von Amtes wegen oder auf Antrag widerrufen,
 sobald der Grund dafür weggefallen ist.
-
 § 34
 1
 Die Polizei kann Personen vorübergehend von einem Ort wegweisen Wegweisung
@@ -551,7 +565,12 @@ wenn
 a) dies zur Verhinderung oder Aufdeckung von Straftaten dient und
 b) andere Massnahmen weniger Erfolg versprechen oder erschwert
 wären.
-2
+11
+
+531.200
+
+Polizeigesetz (PolG)
+
 Hat die Observation insgesamt 10 Tage gedauert, ist die zuständige
 Untersuchungsbehörde zu informieren. Die Fortsetzung der Massnahme
 bedarf der Bewilligung der Präsidentin oder des Präsidenten der
@@ -564,16 +583,11 @@ Gegen die durchgeführte Observation kann beim Obergericht
 Beschwerde geführt werden.
 5
 Für den Einsatz verdeckter Ermittlungspersonen gelten die Bestimmungen des Bundesgesetzes über die verdeckte Ermittlung (BVE) vom
-
-11
-
-531.200
-
-Polizeigesetz (PolG)
-
 20. Juni 2003 1). Die verdeckte Ermittlung wird durch die Kommandantin
 oder den Kommandanten der Kantonspolizei angeordnet. Genehmigungsbehörde im Sinne von Art. 8 Abs. 1 lit. b des Bundesgesetzes ist die Präsidentin oder der Präsident der Beschwerdekammer in Strafsachen des
 Obergerichts.
+2
+
 § 36
 Die Polizei kann im Zusammenhang mit öffentlichen Veranstaltungen
 und Kundgebungen Personen beobachten und diese sowie deren Äusserungen aufzeichnen, wenn Anzeichen bestehen, dass es zu strafbaren
@@ -594,9 +608,6 @@ Massnahmen
 
 1
 
-Durchsuchung
-a) von Personen
-
 § 37
 Die Polizei kann, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist,
 erkennungsdienstliche Massnahmen vornehmen an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten
@@ -610,18 +621,6 @@ d) die Feststellung äusserlicher körperlicher Merkmale,
 e) Messungen,
 f) Handschriftenproben,
 g) weitere wissenschaftlich anerkannte Methoden.
-§ 38
-Die Polizei kann Personen durchsuchen, wenn
-a) dies zum Schutz der Polizistin oder des Polizisten erforderlich
-erscheint,
-b) dies zur Identitätsfeststellung notwendig erscheint,
-c) der Verdacht besteht, dass sie Sachen in Gewahrsam haben, die
-sicherzustellen sind,
-d) Gründe für den polizeilichen Gewahrsam gegeben sind.
-2
-Die Durchsuchung ist nach Möglichkeit von einer Person gleichen
-Geschlechts vorzunehmen.
-1
 
 1) SR 312.8
 
@@ -631,6 +630,20 @@ Polizeigesetz (PolG)
 
 531.200
 
+§ 38
+1
+Durchsuchung
+Die Polizei kann Personen durchsuchen, wenn
+a) von Personen
+a) dies zum Schutz der Polizistin oder des Polizisten erforderlich
+erscheint,
+b) dies zur Identitätsfeststellung notwendig erscheint,
+c) der Verdacht besteht, dass sie Sachen in Gewahrsam haben, die
+sicherzustellen sind,
+d) Gründe für den polizeilichen Gewahrsam gegeben sind.
+2
+Die Durchsuchung ist nach Möglichkeit von einer Person gleichen
+Geschlechts vorzunehmen.
 § 39
 1
 Die Polizei kann Fahrzeuge oder andere bewegliche Sachen durchsu- b) von Sachen
@@ -663,9 +676,26 @@ b) Abwehr einer unmittelbar drohenden Gefahr,
 c) Abklärung der Eigentumsverhältnisse.
 2
 Der Grund der Sicherstellung ist der Person, bei der die Sache sichergestellt wird, unverzüglich mitzuteilen.
-§ 41
+
+13
+
+531.200
+
+Polizeigesetz (PolG)
+
+b) Herausgabe
+
 1
-Sind die Voraussetzungen für die Sicherstellung weggefallen, ist die b) Herausgabe
+
+c) Verwertung
+und Vernichtung
+
+1
+
+d) Kosten
+
+§ 41
+Sind die Voraussetzungen für die Sicherstellung weggefallen, ist die
 Sache derjenigen Person herauszugeben, bei der sie sichergestellt worden
 ist.
 2
@@ -673,32 +703,18 @@ Nach Verwertung der Sache ist der Erlös nach Abzug der Kosten
 herauszugeben. Für rechtmässig vernichtete Sachen besteht kein
 Anspruch auf Ersatz.
 § 42
-1
-c) Verwertung
 Eine sichergestellte Sache darf verwertet werden, wenn
-und Vernichtung
 a) sie von der berechtigten Person trotz Aufforderung nicht innert drei
 Monaten abgeholt wird,
 b) niemand Anspruch auf die Sache erhebt,
 c) die Sache rasch an Wert verliert,
-13
-
-531.200
-
-Polizeigesetz (PolG)
-
-d)
-
-ihre Verwahrung, Pflege oder Erhaltung mit unverhältnismässig
+d) ihre Verwahrung, Pflege oder Erhaltung mit unverhältnismässig
 hohen Kosten oder Schwierigkeiten verbunden ist.
 2
 Eine sichergestellte Sache darf vernichtet werden, wenn
 a) sie verwertet werden dürfte, die Kosten für die Aufbewahrung und
 Verwertung den erzielbaren Erlös aber offensichtlich übersteigen,
 b) die Vernichtung zur Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung erforderlich erscheint.
-
-d) Kosten
-
 § 43
 1
 Die Kosten für die Sicherstellung, Aufbewahrung, Verwertung und
@@ -715,11 +731,6 @@ II. Polizeilicher Zwang
 Unmittelbarer
 Zwang
 
-Fesselung
-
-Einsatz
-von Waffen
-
 14
 
 § 44
@@ -729,28 +740,26 @@ gegen Personen oder Sachen ausüben und geeignete Hilfsmittel einsetzen.
 2
 Der Ausübung des unmittelbaren Zwangs hat eine Androhung vorauszugehen. Die Androhung kann unterbleiben, wenn die Abwehr der Gefahr
 oder der Zweck der Massnahme dadurch vereitelt würde.
+
+Polizeigesetz (PolG)
+
+531.200
+
 § 45
-Die Polizei darf Personen fesseln, wenn sie polizeilich angehalten, in
+Die Polizei darf Personen fesseln, wenn sie polizeilich angehalten, in Fesselung
 polizeilichem Gewahrsam, vorläufig festgenommen oder verhaftet sind
 und der Verdacht besteht,
 a) dass sie Menschen angreifen oder Widerstand leisten, Tiere verletzen
 oder Sachen beschädigen werden oder
 b) dass sie fliehen wollen oder befreit werden sollen.
 § 46
-Die Polizei darf, wenn andere verfügbare Mittel nicht ausreichen, in
-einer den Umständen angemessenen Weise von der Schuss- oder einer
+1
+Die Polizei darf, wenn andere verfügbare Mittel nicht ausreichen, in Einsatz
+einer den Umständen angemessenen Weise von der Schuss- oder einer von Waffen
 anderen Waffe Gebrauch machen, wenn
 a) Angehörige der Polizei oder andere Personen mit einem gefährlichen
 Angriff unmittelbar bedroht oder gefährlich angegriffen werden,
-1
-
-Polizeigesetz (PolG)
-
-531.200
-
-b)
-
-dienstliche Aufgaben nicht anders als durch Waffengebrauch erfüllt
+b) dienstliche Aufgaben nicht anders als durch Waffengebrauch erfüllt
 werden können, insbesondere
 1. wenn Personen, die eine schwere Straftat begangen haben oder
 einer solchen dringend verdächtigt werden, sich einer Verhaftung, einer vorläufigen Festnahme oder eines polizeilichen
@@ -777,23 +786,31 @@ getötet worden, ist die zuständige Untersuchungsbehörde zu informieren.
 Der Regierungsrat regelt die Einzelheiten des Waffengebrauchs, insbesondere die Frage der Zulässigkeit der Verwendung von besonderer
 Munition und des Einsatzes von Reizstoffen oder Gummigeschossen.
 
-III. Strafbestimmungen
-§ 47
-1
-Wer sich bei bewilligungspflichtigen Kundgebungen auf öffentlichem VermummungsGrund durch Vermummung unkenntlich macht, wird mit Busse bis verbot
-Fr. 5'000.– bestraft.
-2
-Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
-
 15
 
 531.200
 
 Polizeigesetz (PolG)
 
+III. Strafbestimmungen
+
+Vermummungsverbot
+
+§ 47
+1
+Wer sich bei bewilligungspflichtigen Kundgebungen auf öffentlichem
+Grund durch Vermummung unkenntlich macht, wird mit Busse bis
+Fr. 5'000.– bestraft.
+2
+Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
+
 IV. Rechtsschutz
 
-Rechtsschutz
+Rechtsschutz;
+Allgemeines 1)
+
+Rechtsschutz;
+Besonderes
 
 § 48
 1
@@ -801,16 +818,15 @@ Betroffene Personen können gegen die Anordnung und Durchführung
 von polizeilichen Massnahmen und von polizeilichem Zwang Beschwerde
 erheben.
 2
-Das Verfahren richtet sich nach den Bestimmungen des VRPG. 1)
+Das Verfahren richtet sich nach den Bestimmungen des VRPG. 2)
+§ 48bis 3)
+Gegen Massnahmen gemäss den Art. 4–9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde bei der Präsidentin oder beim Präsidenten des
+Rekursgerichts im Ausländerrecht als einziger und letzter kantonaler
+Instanz erheben.
 
 C. Bearbeitung von Personendaten
 
 Grundsatz
-
-Datenbearbeitungssysteme
-
-Bekanntgabe
-von Daten
 
 § 49
 1
@@ -821,29 +837,15 @@ Privaten, die polizeiliche Aufgaben wahrnehmen, darf der Zugriff auf
 besonders schützenswerte Personendaten nicht gewährt werden.
 3
 Es gelten die Bestimmungen des eidgenössischen und kantonalen Datenschutzrechts.
-§ 50
-Die Polizei kann zur Erfüllung ihrer Aufgaben Datenbearbeitungssysteme betreiben.
-2
-Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind
-getrennt zu halten.
-1
+1) Fassung gemäss Gesetz vom 30. Juni 2009, in Kraft seit 1. Januar 2010 (AGS
 
-§ 51
-1
-Zwischen Polizei- und Verwaltungsstellen der Gemeinden, des Kantons,
-der Kantone und des Bundes können Daten ausgetauscht werden, soweit
-dies zur Erfüllung der Aufgaben erforderlich ist.
-2
-Der Zugriff auf polizeiliche Daten im Abrufverfahren ist der Kantonspolizei sowie den Polizeikräften der Gemeinden vorbehalten und nur
-zulässig, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
-2bis
-In Fällen häuslicher Gewalt informieren die Polizeistellen die zuständigen Fachstellen von Amtes wegen. 2)
-1) Fassung gemäss Ziff. II./19. des Gesetzes über die Verwaltungsrechtspflege
+2009 S. 314).
+2) Fassung gemäss Ziff. II./19. des Gesetzes über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
 Januar 2009 (AGS 2008 S. 367).
-2) Eingefügt durch Ziff. 2. des Gesetzes über die Massnahmen gegen häusliche
-Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 100).
+3) Eingefügt durch Gesetz vom 30. Juni 2009, in Kraft seit 1. Januar 2010 (AGS
+2009 S. 314).
 
 16
 
@@ -851,6 +853,23 @@ Polizeigesetz (PolG)
 
 531.200
 
+§ 50
+1
+Die Polizei kann zur Erfüllung ihrer Aufgaben Datenbearbeitungs- Datenbearbeitungssysteme
+systeme betreiben.
+2
+Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind
+getrennt zu halten.
+§ 51
+1
+Zwischen Polizei- und Verwaltungsstellen der Gemeinden, des Kantons, Bekanntgabe
+der Kantone und des Bundes können Daten ausgetauscht werden, soweit von Daten
+dies zur Erfüllung der Aufgaben erforderlich ist.
+2
+Der Zugriff auf polizeiliche Daten im Abrufverfahren ist der Kantonspolizei sowie den Polizeikräften der Gemeinden vorbehalten und nur
+zulässig, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
+2bis
+In Fällen häuslicher Gewalt informieren die Polizeistellen die zuständigen Fachstellen von Amtes wegen. 1)
 3
 Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit
 dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine
@@ -859,7 +878,6 @@ Interesse der betroffenen Personen ist.
 4
 Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt
 verlangt werden.
-
 § 52
 1
 Das Recht der Betroffenen auf Auskunft über die Bearbeitung persönli- Auskunftsrecht
@@ -878,16 +896,34 @@ Berichtigung
 Daten sind von Amtes wegen zu vernichten, wenn sie zur Erfüllung der Vernichtung
 gesetzlichen Aufgaben sowie zu Sicherungs- und Beweiszwecken nicht von Daten
 mehr benötigt werden.
-2
+
+1) Eingefügt durch Ziff. 2. des Gesetzes über die Massnahmen gegen häusliche
+
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 100).
+
+17
+
+531.200
+
+Polizeigesetz (PolG)
+
 Vorbehalten bleiben die Bestimmungen über die Archivierung von
 Daten.
 
+2
+
 D. Kostenersatz und Verantwortlichkeit
+
+Abgeltung
+polizeilicher
+Leistungen
+
+Verantwortlichkeit
+
 § 55
 1
-Besondere polizeiliche Leistungen des Kantons oder der Gemeinden Abgeltung
-sind grundsätzlich kostenpflichtig. Kostenersatz kann insbesondere polizeilicher
-Leistungen
+Besondere polizeiliche Leistungen des Kantons oder der Gemeinden
+sind grundsätzlich kostenpflichtig. Kostenersatz kann insbesondere
 verlangt werden von
 a) der Veranstalterin oder dem Veranstalter für den Ordnungs- und
 Sicherheitsdienst bei Anlässen,
@@ -899,18 +935,8 @@ d) der Gesuchstellerin oder dem Gesuchsteller für den Schutz von überwiegend p
 Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten
 des Aufwands. Der Regierungsrat legt die Ansätze für die kantonalen
 Gebühren durch Verordnung fest.
-17
-
-531.200
-
-Polizeigesetz (PolG)
-
 3
-
-Verantwortlichkeit
-
 Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
-
 § 56
 1
 Für die Haftung bei Schäden, die bei polizeilichen Tätigkeiten entstehen,
@@ -926,26 +952,6 @@ den Gemeinden verursachen.
 Die Gemeinde haftet für Schädigungen durch Einsätze von beauftragten
 privaten Sicherheitsdiensten sowie von Organen des Zivilschutzes und der
 Feuerwehr für die Gewährleistung der lokalen Sicherheit.
-5
-Personen, die den Polizeiorganen Hilfe geleistet haben und dabei Schaden erleiden, können vom zuständigen Gemeinwesen für den erlittenen
-Schaden entschädigt werden.
-
-Dritter Teil
-
-Private Sicherheitsdienste
-Bewilligungsund Meldepflicht
-
-§ 57
-1
-Die folgenden, gewerbsmässig ausgeübten Tätigkeiten privater Sicherheitsdienste unterstehen der Bewilligungspflicht:
-a) der Personenschutz,
-b) die Privatdetektei,
-c) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern
-und Werttransporten im Auftrag von Dritten,
-d) die Wahrnehmung von Sicherheitsaufgaben im Auftrag des Kantons
-oder von Gemeinden.
-2
-Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften und juristische Personen. Die Anstellung von Arbeitnehmerinnen und Arbeitnehmern mit Sicherheitsaufgaben unterliegt der Meldepflicht an die Aufsichtsstelle.
 
 1) SAR 150.100; Gesetz über die Verantwortlichkeit der öffentlichen Beamten und
 
@@ -958,6 +964,25 @@ Polizeigesetz (PolG)
 
 531.200
 
+Personen, die den Polizeiorganen Hilfe geleistet haben und dabei Schaden erleiden, können vom zuständigen Gemeinwesen für den erlittenen
+Schaden entschädigt werden.
+5
+
+Dritter Teil
+
+Private Sicherheitsdienste
+§ 57
+1
+Die folgenden, gewerbsmässig ausgeübten Tätigkeiten privater Sicher- Bewilligungsund Meldepflicht
+heitsdienste unterstehen der Bewilligungspflicht:
+a) der Personenschutz,
+b) die Privatdetektei,
+c) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern
+und Werttransporten im Auftrag von Dritten,
+d) die Wahrnehmung von Sicherheitsaufgaben im Auftrag des Kantons
+oder von Gemeinden.
+2
+Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften und juristische Personen. Die Anstellung von Arbeitnehmerinnen und Arbeitnehmern mit Sicherheitsaufgaben unterliegt der Meldepflicht an die Aufsichtsstelle.
 3
 Voraussetzungen für die Erteilung der Bewilligung sind die Handlungsfähigkeit und der gute Leumund der geschäftsführenden Person.
 4
@@ -967,7 +992,6 @@ anerkannten Qualitätsstandards, insbesondere der Branchen-GAV, eingehalten werd
 5
 Gleichwertige nicht aargauische Bewilligungen werden anerkannt. Über
 die Anerkennung entscheidet das zuständige Departement.
-
 § 58
 1
 Die Tätigkeit der privaten Sicherheitsdienste unterliegt der Aufsicht der Aufsicht und
@@ -984,21 +1008,34 @@ c) Angestellte mit Sicherheitsaufgaben beschäftigt werden, die für die
 Aufgabe nicht geeignet sind.
 3
 Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
-§ 59
-1
+
+19
+
+531.200
+
+Polizeigesetz (PolG)
+
 Verhältnis
-Private Sicherheitskräfte verfügen über keine hoheitlichen Befugnisse.
 zur Polizei
+
+1
+
+Tragen
+von Waffen
+
+Strafbestimmung
+
+§ 59
+Private Sicherheitskräfte verfügen über keine hoheitlichen Befugnisse.
 2
 Sie sind bei gemeinsamen Einsätzen zur zumutbaren Zusammenarbeit
 mit der Polizei verpflichtet.
 § 60
-Das Tragen von Waffen ist nach Massgabe der Waffengesetzgebung des Tragen
-von Waffen
+Das Tragen von Waffen ist nach Massgabe der Waffengesetzgebung des
 Bundes zulässig.
 § 61
 1
-Selbständigerwerbende, Personengesellschaften und juristische Personen Strafbestimmung
+Selbständigerwerbende, Personengesellschaften und juristische Personen
 werden mit Busse bis Fr. 20'000.– bestraft, wenn sie ohne Bewilligung
 eine der Bewilligungspflicht unterstehende Tätigkeit ausüben oder wenn
 sie gegen weitere gesetzliche Bestimmungen oder gegen die mit der
@@ -1007,12 +1044,6 @@ Bewilligung verbundenen Auflagen und Bedingungen verstossen.
 Strafbar ist die vorsätzliche und fahrlässige Begehung.
 3
 Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
-
-19
-
-531.200
-
-Polizeigesetz (PolG)
 
 Vierter Teil
 
@@ -1035,36 +1066,12 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der
 1
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom
 19. Dezember 1978 2) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom
-11. November 1958 3) wird wie folgt geändert:
-2
-
-Text im betreffenden Erlass eingefügt.
-Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar
-1997 4) wird wie folgt geändert:
-
-3
-
-Text im betreffenden Erlass eingefügt.
-
-Übergangsbestimmung
-
-§ 65
-Polizeikräfte der Gemeinden, welche die Anforderungen gemäss § 20
-nicht erfüllen, müssen die notwendige Ausbildung innert zwei Jahren seit
-Inkrafttreten des Gesetzes beziehungsweise Aufnahme der Tätigkeit
-absolvieren. Das zuständige Departement kann in begründeten Fällen
-1
 
 1) AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242 (SAR 531.100)
 2) AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508;
 
 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004
 S. 128; 2005 S. 690 (SAR 171.100)
-3) AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98;
-1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
-4) AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19 (SAR 122.500)
 
 20
 
@@ -1072,6 +1079,22 @@ Polizeigesetz (PolG)
 
 531.200
 
+Text im betreffenden Erlass eingefügt.
+2
+Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom
+11. November 1958 1) wird wie folgt geändert:
+
+Text im betreffenden Erlass eingefügt.
+Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar
+1997 2) wird wie folgt geändert:
+3
+
+Text im betreffenden Erlass eingefügt.
+§ 65
+1
+Polizeikräfte der Gemeinden, welche die Anforderungen gemäss § 20 Übergangsnicht erfüllen, müssen die notwendige Ausbildung innert zwei Jahren seit bestimmung
+Inkrafttreten des Gesetzes beziehungsweise Aufnahme der Tätigkeit
+absolvieren. Das zuständige Departement kann in begründeten Fällen
 Ausnahmen bewilligen, insbesondere wenn die nachträgliche Absolvierung der Ausbildung wegen des Alters der betroffenen Polizeikraft unverhältnismässig wäre, sofern die Qualität der Polizeiarbeit auf Grund der
 langen Berufserfahrung gewährleistet ist.
 2
@@ -1087,5 +1110,10 @@ innert drei Jahren nach Inkrafttreten dieser Bestimmung vorerst auf
 Verhältniszahl errechnete Mindestbestand des Kantonspolizeikorps muss
 jedoch längstens sukzessive innert 10 Jahren nach Inkrafttreten dieses
 Gesetzes erreicht werden.
+
+1) AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98;
+
+1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
+2) AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19 (SAR 122.500)
 
 21
