@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57616/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/57619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ janvier
 Arrêté
 relatif au subventionnement des cours interentreprises
 dans le canton et hors du canton
+
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051);
@@ -69,7 +73,9 @@ concernés une facture annuelle, calculée conformément au règlement relatif
 au subventionnement des cours interentreprises de la Conférence des offices
 de la formation professionnelle.
 
-FO 2008 No 9
+o
+
+FO 2008 N 9
 1)
 RSN 414.10
 2)
@@ -99,18 +105,20 @@ remboursement partiel.
 Liste des
 contributions
 
-Art. 8 Le service de la formation professionnelle et des lycées tiendra à jour
-une liste des contributions par profession pour les durées légales comme pour
-les durées supplémentaires.
+Art. 83) Le service des formations postobligatoires tiendra à jour une liste des
+contributions par profession pour les durées légales comme pour les durées
+supplémentaires.
 
 B. Cours
 organisés par
 des associations au plan
 cantonal
 
-Art. 9 Les associations mandatées pour organiser des cours interentreprises
-dans le canton bénéficient des subventions mentionnées aux articles 2 et 3 du
-présent arrêté.
+Art. 94) Les associations mandatées pour organiser des cours
+interentreprises dans le canton bénéficient d'une contribution fixée
+conformément au règlement relatif au subventionnement des cours
+interentreprises de la Conférence suisse des offices de formation
+professionnelle.
 
 Participation du
 FFPP
@@ -146,17 +154,30 @@ fédérales ne doit pas entraîner de bénéfices pour l'organisateur.
 Abrogation
 
 Art. 14 Le présent arrêté abroge l'arrêté relatif au subventionnement des
-cours interentreprises du secteur commercial, du 3 novembre 20033).
+cours interentreprises du secteur commercial, du 3 novembre 20035).
 
 Entrée en vigueur
 
 Art. 15 Le Département de l'éducation, de la culture et des sports est chargé
 de l'application du présent arrêté qui entre en vigueur au 1er janvier 2008.
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 
 3)
 
+4)
+5)
+
 2
 
+er
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+er
+Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet rétroactif au 1 janvier 2010
 FO 2003 N° 9
+
+414.110.02
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+3
