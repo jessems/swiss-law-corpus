@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "412.111"
 title: "Verordnung über die Zuordnung der vom Kanton besoldeten Pfarrstellen an die evangelischreformierten Kirchgemeinden"
 lang: "fr"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/118187/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21469"
 format: "pdf"
 ---
@@ -93,6 +93,12 @@ pensionnaires ont droit à environ 0,2 pour cent de poste supplémentaire par pe
 
 l’alinéa 1 doivent être établies dans le cahier des charges selon les directives du délégué ou de la
 déléguée aux affaires ecclésiastiques et de l’autorité ecclésiastique supérieure.
+Art. 5a [Introduit le 14. 10. 2009]
+Ministères pastoraux régionaux et tâches spéciales
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques détermine, en accord
+avec l’autorité ecclésiastique supérieure et dans le cadre des postes autorisés par le Grand Conseil, les
+postes d’ecclésiastiques qui seront attribués aux ministères pastoraux régionaux et à l’accomplissement
+de tâches spéciales.
 Art. 6
 Commission préparatoire
 Une commission composée de représentants et de représentantes de l’autorité ecclésiastique supérieure,
@@ -131,6 +137,7 @@ Partage formel de postes
 1 L’organe de nomination compétent peut partager des postes de manière formelle. Cette décision
 
 requiert l’approbation du délégué ou de la déléguée aux affaires ecclésiastiques, qui se prononce en
+
 accord avec l’autorité ecclésiastique supérieure. De tels partages dans des paroisses qui ne comptent
 qu’un seul poste d’ecclésiastique ne peuvent être effectués que de manière formelle.
 2 La démission donnée par l’un ou l'une des titulaires d’un poste partagé de manière formelle vaut
@@ -140,7 +147,6 @@ délai compris entre neuf et douze mois dès la date de la décision. L’aliné
 3 Si le conseil de paroisse souhaite maintenir la répartition formelle du poste et poursuivre les rapports de
 
 travail avec le ou la titulaire non démissionnaire, le poste doit faire l’objet d’une mise au concours régulière
-
 pour la part devenue vacante; une procédure de réélection au sens de l’article 18 de l’ordonnance du 8
 mai 1996 sur l’élection des ecclésiastiques [Abrogée par O du 31. 5. 2006 sur l'élection des ecclésiastiques;
 RSB 410.131] doit être organisée pour celui ou celle des titulaires qui souhaite conserver son poste partiel.
@@ -162,4 +168,8 @@ le président: Annoni
 le chancelier: Nuspliger
 Appendice
 7.122005 O
-ROB 06–27; en viguer dès le 1. 3. 2006
+ROB 06–27; en vigueur dès le 1. 3. 2006
+Modification
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010

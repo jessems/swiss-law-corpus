@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "412.111"
 title: "Verordnung über die Zuordnung der vom Kanton besoldeten Pfarrstellen an die evangelischreformierten Kirchgemeinden"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/118187/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21469"
 format: "pdf"
 ---
@@ -93,6 +93,11 @@ erhalten zusätzlich rund 0,2 Stellenprozente pro Bewohnerin oder Bewohner.
 
 definierten Stellen sind nach den Weisungen der oder des Beauftragten für kirchliche Angelegenheiten
 und der kirchlichen Oberbehörde im Pflichtenheft festzulegen.
+Art. 5a [Eingefügt am 14. 10. 2009]
+Stellen für Regionalpfarrämter und besondere Aufgaben
+Die Justiz-, Gemeinde- und Kirchendirektion definiert im Einvernehmen mit der kirchlichen Oberbehörde
+und im Rahmen des vom Grossen Rat bewilligten Stellenrahmens Pfarrstellen für Regionalpfarrämter und
+für besondere Aufgaben.
 Art. 6
 Vorbereitende Kommission
 Die Vorbereitung und Überprüfung der Zuordnungen zu den Kirchgemeinden erfolgt durch eine
@@ -140,9 +145,7 @@ Abzugsfrist von neun bis zwölf Monaten ab Beschlussfassung einzuräumen. Absatz
 oder dem Mitinhaber der Stelle weiterführen will, ist die frei werdende Teilstelle ordnungsgemäss
 auszuschreiben und für die Mitinhaberin oder den Mitinhaber ein Wiederwahlverfahren nach Artikel 18 der
 Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben durch V vom 31. 5. 2006 über die
-
 Pfarrwahlen, BSG 410.131] durchzuführen.
-
 Art. 12
 Residenzpflicht
 Auch Inhaberinnen und Inhaber von teilzeitlichen Stellen können zur Wohnsitznahme in der
@@ -162,3 +165,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 7.12.2005 V
 BAG 06–27, in Kraft am 1. 3. 2006
+Änderungen
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
