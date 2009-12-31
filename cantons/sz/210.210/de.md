@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.210"
 title: "Verordnung über die Beurkundung und Beglaubigung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/82718/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/82721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16767"
 format: "pdf-layout"
 ---
@@ -33,13 +33,13 @@ beschliesst:
 
 ## 1. Allgemeine Bestimmungen
 
-###### § 2 1. Beurkundungspflicht
+###### § 2[^2] 1. Beurkundungspflicht
 
 <sup>1</sup> Begehren um Vornahme einer Beurkundung haben die zuständigen Amtsnotare innert angemessener Frist zu entsprechen, ausser
 
 - a) wenn sie daran aus wichtigen Gründen verhindert sind;
 - b) wenn das, was beurkundet werden soll, rechtlich unmöglich oder offensichtlich rechts- oder sittenwidrig ist;
-- c) wenn ein Ausstandsgrund gemäss der Gerichtsordnung vorliegt.
+- c) wenn ein Ausstandsgrund gemäss der Schweizerischen Zivilprozessordnung vorliegt.
 
 <sup>2</sup> Die freiberuflich tätigen Urkundspersonen sowie die Gemeindeschreiber und ihre Stellvertreter können ein Beurkundungsmandat ablehnen.
 
@@ -118,7 +118,7 @@ Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgef
 
 <sup>4</sup> Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. Dabei ist anzugeben, an welchem Tag die einzelnen Personen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Ehe- und Erbverträgen ist dieses Vorgehen nicht zulässig.
 
-###### § 12 b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
+###### § 12[^3] b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
 
 <sup>1</sup> Erklärt eine Partei, nicht unterschreiben zu können, so hat ein Zeuge am Beurkundungsvorgang teilzunehmen und an deren Stelle unterschriftlich zu bestätigen, dass die Urkunde den Willen dieser Person enthält.
 
@@ -128,7 +128,7 @@ Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgef
 
 <sup>4</sup> Der Grund zum Beizug eines Zeugen oder Sachverständigen ist in der Urkunde festzuhalten.
 
-<sup>5</sup> Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Zivilprozessordnung, und bezüglich deren Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
+<sup>5</sup> Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Schweizerischen Zivilprozessordnung, und bezüglich deren Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
 
 ###### § 13 c) Bei einseitigen Verträgen
 
@@ -205,7 +205,7 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 ###### § 22 1. Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^2] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^4] aufgehoben.
 
 ###### § 23 2. Fakultatives Referendum, Inkrafttreten
 
@@ -213,13 +213,15 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundun
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^3] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^5] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: Abl 2000 797.
-[^2]: GS 17-133.
-[^3]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
-[^4]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684).
+[^1]: GS 19-597 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82r).
+[^2]: Abs. 1 Bst. c in der Fassung vom 18. November 2009.
+[^3]: Abs. 5 in der Fassung vom 18. November 2009.
+[^4]: GS 17-133.
+[^5]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+[^6]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderung vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508).
