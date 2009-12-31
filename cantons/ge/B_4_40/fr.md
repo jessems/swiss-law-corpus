@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40"
 title: "Loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2009-11-03"
-source: "https://www.lexfind.ch/tolv/175965/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/175966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31467"
 format: "pdf"
 ---
@@ -83,10 +83,10 @@ représentants, si la représentativité et la comparabilité des résultats ou 
 
 Chapitre III Organisation de la statistique cantonale
 Art. 7 Autorité cantonale compétente
-1 1 Le Conseil d​Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l​organe central spécialisé en matière statistique. Elle est
-notamment chargée d​assurer la coordination de la statistique cantonale et d​entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes
-statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d​en assurer la diffusion. L'autorité compétente est habilitée à utiliser le numéro
-d'assuré au sens de l'article 50c de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, dans l'accomplissement de ses tâches légales.(5)
+1 Le Conseil d’Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l’organe central spécialisé en matière statistique. Elle est
+notamment chargée d’assurer la coordination de la statistique cantonale et d’entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes
+statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d’en assurer la diffusion. L'autorité compétente est habilitée à utiliser le numéro
+d'assuré au sens de l'article 50c de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, dans l'accomplissement de ses tâches légales.(6)
 2 Le règlement d’exécution précise les fonctions attribuées à l’autorité compétente.
 3 L’autorité compétente peut effectuer pour des tiers des travaux de durée limitée, tels que conseils, analyses, recherches, liés à la statistique cantonale, si ces derniers prennent en
 charge les frais occasionnés ou fournissent le personnel nécessaire.
@@ -131,7 +131,8 @@ ou des résultats qui permettent l’identification ou la déduction d’informa
 rapportant à des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leurs fonctions.
 Art. 13 Respect de la sphère intime
 1 Les relevés statistiques cantonaux ne portent que sur des faits qui ne relèvent pas de la sphère intime des personnes ou unités interrogées.
-2 Si l’intérêt public le justifie, le Conseil d’Etat peut exceptionnellement déroger, dans un cas déterminé, au principe de l’alinéa 1. Il doit au préalable consulter le conseil technique.
+2 Si l’intérêt public le justifie, le Conseil d’Etat peut exceptionnellement déroger, dans un cas déterminé, au principe de l’alinéa 1. Il doit au préalable consulter le conseil de la statistique
+et le préposé cantonal à la protection des données et à la transparence.(5)
 Art. 14 Protection des données
 1 Les données individuelles détenues à des fins statistiques sont protégées contre toute utilisation abusive par des mesures techniques et d’organisation adéquates. Les données sont
 notamment stockées de telle sorte qu’elles ne peuvent être consultées, modifiées ou détruites par des personnes non autorisées.
@@ -139,10 +140,8 @@ notamment stockées de telle sorte qu’elles ne peuvent être consultées, modi
 personnes interrogées sont protégés puis détruits dès qu’ils ne sont plus raisonnablement indispensables.
 3 Des données individuelles anonymes peuvent être communiquées à des services officiels de statistique ou des organismes de recherche à des fins exclusivement statistiques,
 lesquels doivent s’engager par écrit à respecter les dispositions cantonales en matière de secret statistique.
-4 La loi cantonale sur les informations traitées automatiquement par ordinateur, du 17 décembre 1981, et son règlement d’exécution, du 22 décembre 1982, sont pour le surplus
-applicables.
-5 Lorsque l’autorité compétente, un service cantonal ou toute autre unité mentionnée à l’article 2 de la présente loi exécute ou participe à un relevé statistique fédérale, il respecte les
-dispositions fédérales concernant la protection des données personnelles.
+4 Lorsque l’autorité compétente, un service cantonal ou toute autre unité mentionnée à l’article 2 de la présente loi exécute ou participe à un relevé statistique fédérale, il respecte les
+dispositions fédérales concernant la protection des données personnelles.(5)
 
 Chapitre V Diffusion
 Art. 15 Diffusion et utilisation des résultats statistiques
@@ -197,10 +196,12 @@ Entrée en vigueur
 
 29.06.2001
 18.09.2008
+09.10.2008
 03.04.2009
 
 16.08.2001
 01.01.2009
+01.01.2010
 03.11.2009
 
 Modifications :
@@ -210,4 +211,5 @@ n.t. : 15/4, chap. VI;
 a. : 17
 3. n.t. : 18/3 phr. 1
 4. n.t. : 15/4; a. : 5/2
-5. n. : 7/1 phr. 3
+5. n.t. : 13/2; a. : 14/4 (d. :14/5 >> 14/4)
+6. n. : 7/1 phr. 3
