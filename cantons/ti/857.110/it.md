@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "857.110"
 title: "Regolamento della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119455/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/119462/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21651"
 format: "pdf"
 ---
+
+10.1.4.1.1: R della legge sul rilancio dell'occupazione e sul sostegno ai disoccupati - 4 febbraio 1998
 
 10.1.4.1.1
 Regolamento
@@ -25,32 +27,40 @@ d e c r e t a :
 Capitolo I
 Autorità, competenze e beneficiari
 Autorità
-Art. 11)
+[1]
+Art. 1
 Sono competenti per l’applicazione della LADI e della L-rilocc:
 la Divisione dell’economia;
-la Sezione del lavoro (SdL), gli Uffici regionali di collocamento (URC), l’Ufficio delle misure attive (UMA)
+la Sezione del lavoro (SdL), gli Uﬃci regionali di collocamento (URC), l’Uﬃcio delle misure attive (UMA)
 e l’Ufficio giuridico (UG);
 la Cassa cantonale di assicurazione contro la disoccupazione (CCAD) e le casse di disoccupazione
 private riconosciute dall’Ufficio di compensazione dell’assicurazione contro la disoccupazione;
 le Commissioni tripartite.
-Sezione del lavoro 2)
+Sezione del lavoro
+
+[2]
+
+[3]
 Art. 2
-La Sezione del lavoro è competente per:3)
+La Sezione del lavoro è competente per:
 a) emanare le disposizioni necessarie ad assicurare il funzionamento, la conduzione e la gestione delle
-unità a lei subordinate;4)
+[4]
+unità a lei subordinate;
 b) rendere periodicamente conto alle autorità federali di sorveglianza nell’ambito della LADI (art. 85 cpv. 1
-lett. k LADI);5)
-c)
-prendere le decisioni e svolgere i compiti che l’ordinamento federale e cantonale, in materia di
-disoccupazione e collocamento, non riserva esplicitamente ad altre autorità;6)
+[5]
+lett. k LADI);
+c ) prendere le decisioni e svolgere i compiti che l’ordinamento federale e cantonale, in materia di
+[6]
+disoccupazione e collocamento, non riserva esplicitamente ad altre autorità;
 d) decidere le multe;
 e)
 prendere le decisioni e svolgere i compiti che l’ordinamento federale e cantonale in materia di
 disoccupazione non riserva esplicitamente ad altre autorità;
 f) trasmettere gli atti al Ministero pubblico nel caso di reati penali di cui agli art. 105 e 106 LADI.
-Uffici regionali di collocamento7)
-1
-Art. 2a8)
+[7]
+Uffici regionali di collocamento
+[8] 1
+Art. 2a
 Gli uffici regionali di collocamento (URC) sono competenti per:
 a) la consulenza e il collocamento dei disoccupati (art. 85 cpv. 1 lett. a LADI);
 b)
@@ -62,64 +72,75 @@ e)
 sospendere gli assicurati dal diritto alle prestazioni in relazione alle ricerche di lavoro, al mancato
 rispetto di istruzioni e delle prescrizioni di controllo di loro competenza sino ad un massimo di 18 giorni
 (art. 85 cpv. 1 lett. g LADI).
+[9]
+f) ricevere l’annuncio personale in disoccupazione dell’assicurato (art. 19 OADI).
 2
 Sono costituiti cinque URC, ubicati a: Chiasso, Lugano, Bellinzona, Biasca e Locarno. I comprensori dei
 singoli URC sono determinati mediante l’allegato 2.
+
 Ufficio delle misure attive
-(art. 19 L-rilocc)9)
-Art. 2b10) L’Ufficio delle misure attive è competente per:
+[10]
+(art. 19 L-rilocc)
+[11]
+Art. 2b
+L’Ufficio delle misure attive è competente per:
 a) approntare i provvedimenti del mercato del lavoro;
 b)
 preavvisare, oppure decidere entro i limiti ﬁnanziari ﬁssati dall’autorità di vigilanza federale (art. 81e
-
-c)
-
-d)
-e)
-
 cpv. 4 OADI), le domande di sussidio relative ai provvedimenti collettivi del mercato del lavoro (art. 85
-cpv. 1 lett. h LADI);11)
-decidere in merito all’attribuzione dei sussidi per gli assicurati pendolari e soggiornati settimanali (art.
+[12]
+cpv. 1 lett. h LADI);
+c) decidere in merito all’attribuzione dei sussidi per gli assicurati pendolari e soggiornati settimanali (art.
 68 LADI), degli assegni per il periodo d’introduzione (art. 65 LADI), degli assegni di formazione (art.
 66a LADI), del sostegno al promovimento dell’attività lucrativa indipendente (art. 71a LADI) e dei
-provvedimenti di formazione ad esso connessi;12)
-rendere periodicamente rapporto all’uﬃcio di compensazione in merito alla propria attività (art. 85 cpv.
+[13]
+provvedimenti di formazione ad esso connessi;
+d) rendere periodicamente rapporto all’uﬃcio di compensazione in merito alla propria attività (art. 85 cpv.
 1 lett. j LADI);
-decidere in merito alle misure cantonali di rilancio dell’occupazione e sostegno ai disoccupati.
-
+e) decidere in merito alle misure cantonali di rilancio dell’occupazione e sostegno ai disoccupati.
 Ufficio giuridico
-Art. 2c13) L’ufficio giuridico è competente per:
+[14]
+Art. 2c
+L’ufficio giuridico è competente per:
 a)
-decidere in merito all’idoneità al collocamento e in genere i casi sottoposti per esame dagli Uﬃci
-regionali di collocamento (art. 85 cpv. 1 lett. d LADI);
-b) decidere i casi sottoposti per esame dalle casse di disoccupazione (art. 85 cpv. 1 lett. e LADI);
+b)
 c)
-sospendere gli assicurati dal diritto alle prestazioni in relazione alle ricerche di lavoro, al mancato
-rispetto di istruzioni e delle prescrizioni di controllo oltre la durata di 18 giorni (art. 85 cpv. 1 lett. g
-LADI);
+
 d)
-sospendere gli assicurati dal diritto alle prestazioni in relazione alle ricerche di lavoro, al mancato
-rispetto di istruzioni e delle prescrizioni di controllo per i casi sottoposti per decisione dagli Uﬃci
-regionali di collocamento (art. 85 cpv. 1 lett. g LADI);14)
 e)
+f)
+g)
+h)
+
+[15]
+decidere in merito all’idoneità al collocamento (art. 85 cpv. 1 lett. d LADI);
+decidere i casi sottoposti per esame dalle casse di disoccupazione (art. 85 cpv. 1 lett. e LADI);
+sospendere gli assicurati dal diritto alle prestazioni (art. 85 cpv. 1 lett. g LADI), nella misura in cui tale
+[16]
+competenza non è delegata ad un'altra autorità;
+[17]
+…
 assolvere, nell’ambito delle indennità per lavoro ridotto e intemperie, i compiti riservati ai servizi
 cantonali (art. 85 cpv. 1 lett. g e i LADI);
-f) decidere le contravvenzioni (art. 28 L-rilocc);
-g) trasmette gli atti al Ministero pubblico nel caso di reati penali di cui agli articoli 105 e 106 LADI;
-h)
+decidere le contravvenzioni (art. 28 L-rilocc);
+trasmette gli atti al Ministero pubblico nel caso di reati penali di cui agli articoli 105 e 106 LADI;
 svolgere i compiti assegnati all’autorità cantonale nell’ambito della sorveglianza del collocamento
 privato e della fornitura di personale a prestito giusta la LC, segnatamente riguardo all’esame delle
 domande, al rilascio e alla revoca delle autorizzazioni secondo la legislazione federale applicabile in
-materia.15)
+[18]
+materia.
+
 Cassa cantonale contro la disoccupazione
-a) organizzazione e vigilanza16)
+[19]
+a) organizzazione e vigilanza
 1
 Art. 3
 La CCAD è subordinata, quanto alla sua organizzazione e al suo funzionamento, alla Cassa
 cantonale di compensazione AVS.
 2
-L a Commissione di vigilanza della Cassa cantonale di compensazione AVS/AI/IPG esercita la vigilanza
-sulla CCAD.17)
+La Commissione di vigilanza della Cassa cantonale di compensazione AVS/AI/IPG esercita la vigilanza
+[20]
+sulla CCAD.
 b) compiti
 1
 Art. 4
@@ -130,27 +151,31 @@ La CCAD provvede inoltre alla trattenuta dei premi assicurativi contro il rischi
 disoccupazione, per malattia, maternità o infortunio durante il periodo di indennizzazione della LADI. Per
 l’esercizio di questo compito deve essere tenuta una contabilità separata.
 Beneficiari
+[21]
 1
-Art. 518)
+Art. 5
 Possono beneficiare delle prestazioni cantonali previste dalla L-rilocc:
 a) i cittadini svizzeri e stranieri autorizzati a soggiornare e lavorare in Svizzera in modo duraturo (dimora,
 domicilio), residenti da almeno un anno nel Cantone;
 b) i datori di lavoro (con stabilimenti nel Cantone) che occupano manodopera domiciliata o residente da
 almeno un anno nel Canton Ticino.
+[22]
 2
-Possono beneficiare degli aiuti di cui all’art. 3 L-rilocc unicamente le aziende private. 19)
+Possono beneficiare degli aiuti di cui all’art. 3 L-rilocc unicamente le aziende private.
 3
 Gli aiuti di cui all’art. 6 L-rilocc possono essere concessi esclusivamente in relazione a nuove attività svolte
 nel Cantone.
+
 Domanda
-Art. 5a20) La domanda per l’ottenimento degli aiuti di cui agli art. 3, 4, 4a, 5 e 6 L-rilocc deve essere
+[23]
+Art. 5a
+La domanda per l’ottenimento degli aiuti di cui agli art. 3, 4, 4a, 5 e 6 L-rilocc deve essere
 presentata all’autorità competente entro 30 giorni dall’inizio del rapporto d’impiego, del periodo di pratica
 professionale, rispettivamente dell’attività indipendente.
 Settori
-Art. 5b21)
-
+[24]
+Art. 5b
 Gli aiuti di cui all’art. 3 L-rilocc sono limitati alle aziende private attive nei settori economici
-
 elencati nell’allegato 1.
 Capitolo II
 Misure cantonali
@@ -158,8 +183,9 @@ Sezione 1
 Rilancio dell’occupazione
 Incentivo all’assunzione (art. 3 L-rilocc)
 a) nuovi posti di lavoro
+[25]
 1
-Art. 622)
+Art. 6
 Viene considerato nuovo posto di lavoro:
 a)
 ogni unità supplementare rispetto all’eﬀettivo del personale dell’azienda richiedente nell’anno civile
@@ -192,17 +218,21 @@ L’aiuto ﬁnanziario viene versato annualmente sulla base dei giustiﬁcativi 
 Tali documenti devono essere inoltrati entro i primi 6 mesi dell’anno successivo a quello per il quale si è
 richiesto il rimborso.
 Bonus d’inserimento in azienda
-a) erogazione23)
+[26]
+a) erogazione
+[27]
 1
-Art. 724)
+Art. 7
 Il contributo ﬁnanziario viene versato all’azienda dopo la scadenza del periodo di inserimento
 sulla base dei giustiﬁcativi richiesti dall’autorità cantonale. Tali documenti devono essere inoltrati entro 2
 mesi dopo la scadenza del periodo di inserimento sussidiato.
-b) salario determinante25)
+[28]
+b) salario determinante
 2
 Il salario determinante per il calcolo del contributo ﬁnanziario cantonale (bonus) non può superare il
 guadagno assicurato massimo previsto dalla LADI.
-c) restituzione26)
+[29]
+c) restituzione
 3
 L’azienda che ottiene il contributo è tenuta ad informare tempestivamente le autorità competenti in caso di
 interruzione del rapporto di lavoro prima della scadenza in base all’art. 4 cpv. 5 L-rilocc.
@@ -210,7 +240,9 @@ Incentivo all’assunzione di
 giovani al primo impiego
 a) condizioni relative al datore di lavoro
 1
-Art. 7a27)
+
+[30] 1
+Art. 7a
 I periodi di pratica professionale sussidiati sono limitati a sei mesi al massimo per ogni anno
 civile.
 2
@@ -219,10 +251,10 @@ seguente proporzione in ragione del personale normalmente occupato presso il ric
 uno ogni dieci dipendenti,
 uno per ditte con meno di dieci dipendenti.
 b) condizioni relative al partecipante
-1
-Art. 7b28) L’incentivo può essere concesso solo in relazione all’assunzione di disoccupati che:
+[31] 1
+Art. 7b
+L’incentivo può essere concesso solo in relazione all’assunzione di disoccupati che:
 sono in possesso di un attestato federale di capacità o di una formazione equivalente o di un diploma
-
 superiore,
 hanno concluso la formazione di cui sopra da meno di 24 mesi e
 hanno 30 anni al massimo.
@@ -232,14 +264,17 @@ Il sussidio è erogato dopo la conclusione del periodo di pratica professionale 
 dell’ammontare a carico del datore di lavoro da parte della cassa di disoccupazione competente.
 Assunzione di disoccupati problematici
 (art. 5 L-rilocc)
-a) termini29)
+[32]
+a) termini
+[33]
 1
-Art. 830)
+Art. 8
 Il contributo ﬁnanziario viene versato al termine del periodo sussidiato sulla base dei
 giustiﬁcativi richiesti dall’autorità cantonale e a condizione che il rapporto di lavoro non sia stato sciolto per
 motivi economici. Tali documenti devono essere inoltrati entro 2 mesi dopo la scadenza del periodo
 sussidiato.
-b) eccezioni31)
+[34]
+b) eccezioni
 2
 L’autorità competente può decidere di derogare all’art. 5 cpv. 4 L-rilocc nel caso in cui, nonostante
 l’azienda abbia operato licenziamenti o soppresso posti di lavoro per motivi economici nei 12 mesi
@@ -248,8 +283,9 @@ Regolamento.
 Incentivi per nuove attività indipendenti
 (art. 6 L-rilocc)
 a) presupposti del diritto
+[35]
 1
-Art. 932)
+Art. 9
 Possono chiedere il sostegno di cui all’art. 6 L-rilocc le persone che desiderano avviare una
 nuova attività indipendente se:
 hanno almeno 20 anni e,
@@ -260,7 +296,8 @@ Se il richiedente è un disoccupato al beneﬁcio delle indennità di disoccupaz
 presupposti della legislazione federale per la concessione del sostegno del promovimento dell’attività
 lucrativa indipendente.
 c) domanda
-Art. 1033)
+[36]
+Art. 10
 La domanda deve essere presentata in forma scritta su formulario uﬃciale, corredata dalla
 seguente documentazione:
 a) business plan, comprendente le seguenti informazioni:
@@ -275,9 +312,11 @@ b) attestato di solvibilità rilasciato dal competente Ufficio di esecuzione e f
 c) certificato di domicilio;
 d) notifica di tassazione degli ultimi due anni;
 e) in caso di investimenti immateriali, i giustificativi o le perizie esterne indipendenti.
-d) rimborso degli oneri sociali 34)
-1
-Art. 1135)
+
+[37]
+d) rimborso degli oneri sociali
+[38] 1
+Art. 11
 Se è comprovato il pagamento degli oneri sociali, il sussidio viene versato annualmente sulla
 base dei giustiﬁcativi richiesti dall’autorità cantonale. Tali documenti devono essere inoltrati entro i primi sei
 mesi dell’anno successivo a quello per il quale si è richiesto il rimborso.
@@ -285,8 +324,8 @@ mesi dell’anno successivo a quello per il quale si è richiesto il rimborso.
 I salari massimi di riferimento corrispondono al salario determinante per l’assicurazione contro la
 disoccupazione (guadagno assicurato).
 e) fideiussione
-1
-Art. 11a36)
+[39] 1
+Art. 11a
 L’aiuto cantonale può essere concesso solo in relazione a ﬁdeiussioni accordate da
 organizzazioni che beneﬁciano degli aiuti previsti dalla Legge federale sugli aiuti ﬁnanziari alle
 organizzazioni che concedono fideiussioni alle piccole e medie imprese del 6 ottobre 2006.
@@ -294,9 +333,6 @@ organizzazioni che concedono fideiussioni alle piccole e medie imprese del 6 ott
 I costi relativi all’esame della pratica da parte dell’organizzazione che concede ﬁdeiussioni può essere
 messa a carico del richiedente sino ad un massimo del 50%.
 3
-
-3
-
 La garanzia concessa in base alla L-rilocc non può essere cumulata con altre garanzie previste dal diritto
 cantonale.
 4
@@ -305,23 +341,25 @@ rischi di perdita.
 Indennità di trasloco
 (art. 7 L-rilocc)
 a) domanda
-1
-Art. 1237)
+[40] 1
+Art. 12
 Assieme alla domanda d’indennità il richiedente deve presentare:
 a) …
 b) il contratto di lavoro e di locazione nella regione di destinazione,
 c) tutti i documenti giustificativi comprovanti le spese di trasporto sostenute a causa del trasloco.
-b) termini38)
+[41]
+b) termini
 2
 La domanda d’indennità deve essere presentata all’autorità competente entro 6 mesi dall’inizio dell’attività
 lavorativa.
-c) decisione39)
+[42]
+c) decisione
 3
 L’autorità competente determina l’importo riconosciuto e procede al rimborso direttamente al beneficiario.
 Sezione 2
 Sostegno ai disoccupati
 Indennità straordinarie (art. 10 e 11 L-rilocc)
-1 40)
+1 [43]
 Art. 13
 …
 2
@@ -330,21 +368,25 @@ settimana vengono corrisposte cinque indennità giornaliere.
 3
 Il disoccupato che chiede il versamento delle indennità straordinarie di disoccupazione soggiace alle
 prescrizioni di controllo previste dalla LADI.
-4 41)
+4 [44]
 …
-5 42)
+5 [45]
 …
-6 43)
+6 [46]
 …
 Art. 14
 
-…44)
+…
+
+[47]
 Capitolo III
 Disposizioni diverse
 
 Art. 15
 
-…45)
+…
+
+[48]
 
 Obblighi del datore di lavoro
 (art. 21 L-rilocc)
@@ -352,6 +394,7 @@ a) segnalazioni
 1
 Art. 16
 Sottostanno all’obbligo di segnalazione i datori di lavoro con stabilimenti nel Cantone. Nei casi
+
 di cui all’art. 21 lett. b) e d) L-rilocc la segnalazione deve avvenire al più tardi con l’intimazione della lettera
 di licenziamento.
 b) annuncio di licenziamenti
@@ -363,15 +406,18 @@ e l’ultimo salario percepito;
 b) le eventuali disposizioni previste dall’azienda per favorire il ricollocamento del personale licenziato.
 Art. 17
 
-…46)
+…
+
+[49]
 
 Applicazione della Legge
 sui sussidi cantonali
-Art. 17a47) Per quanto non contemplato dalla L-rilocc e dal presente regolamento sono applicabili le
+[50]
+Art. 17a
+Per quanto non contemplato dalla L-rilocc e dal presente regolamento sono applicabili le
 disposizioni di cui al Capitolo III della Legge sui sussidi cantonali del 22 giugno 1994.
 Capitolo IV
 Restituzione delle prestazioni
-
 Privazione e restituzione
 Art. 18
 La privazione e la restituzione delle prestazioni o indennità previste dalla L-rilocc, sono decise
@@ -385,7 +431,9 @@ Art. 20
 
 È abrogato il Regolamento della legge sul sostegno all’occupazione e ai disoccupati del 9 marzo
 
-…48)
+…
+
+[51]
 
 Entrata in vigore
 Art. 21
@@ -395,53 +443,54 @@ marzo 1998.
 
 Pubblicato nel BU 1998, 37
 
-Allegato 149)
+[52]
+Allegato 1
 Settori d’attività economica particolarmente colpiti
-dalla crisi ai sensi dell’art. 5ter R-rilocc50)
+[53]
+dalla crisi ai sensi dell’art. 5ter R-rilocc
 A
 B
 C
+CB
+D
+DA
+DB
+DC
+DD
+DE
+DF
+DG
+DH
+DI
+DJ
+DK
+DL
+DM
 
 Agricoltura, caccia, selvicoltura
 Pesca e piscicoltura
 Attività estrattive
-CB
 Estrazione di minerali non energetici
-D
 Attività manifatturiere
-DA
 industrie alimentari, delle bevande e del tabacco
-DB
 industria tessile e dell’abbigliamento
-DC
 industria del cuoio e delle calzature
-DD
 industria del legno e dei prodotti in legno (esclusi i mobili)
-DE
 industria della carta e del cartone; editoria e stampa
-DF
 fabbricazione di prodotti di cokeria; raffinazione del petrolio; trattamento
 dei combustibili nucleari
-DG
 industria chimica
-DH
 fabbricazione di articoli in gomma e materie plastiche
-DI
 fabbricazione di altri prodotti minerali non metalliferi
-DJ
 produzione di metalli e fabbricazione di prodotti in metallo
-DK
 fabbricazione di macchine e apparecchi meccanici
-DL
 fabbricazione di macchine e apparecchi elettrici ed elettronici, strumenti
 di precisione e ottici
-DM
 fabbricazione di mezzi di trasporto
+
 DN
 altre industrie manifatturiere
-F
 Costruzioni
-G
 Commercio; riparazione di autoveicoli e di beni per la casa
 50
 Commercio, manutenzione e riparazione di autoveicoli; vendita al
@@ -451,7 +500,8 @@ Commercio al dettaglio (< 10 persone al 100%); riparazione di beni
 personali e per la casa
 H
 Alberghi e ristoranti
-I51) Trasporti e comunicazioni
+[54] Trasporti e comunicazioni
+I
 60.21C Trasporti mediante teleferiche e funicolari
 62
 Trasporti aerei
@@ -479,15 +529,11 @@ Sanità e servizi sociali
 Sanità e servizi sociali (privati)
 O
 Altri servizi pubblici, sociali e personali
-
 90
-91
-92
-
-P
-
 Smaltimento dei rifiuti solidi, delle acque di scarico e simili
+91
 Attività di organizzazioni associative
+92
 Attività ricreative, culturali e sportive
 92.1 Attività cinematografiche e video
 92.2 Attività radiotelevisive
@@ -497,9 +543,13 @@ Attività ricreative, culturali e sportive
 92.6 Attività legate allo sport
 93
 Servizi personali
+P
 Servizi domestici
+F
+G
 
-Allegato 252)
+[55]
+Allegato 2
 Comprensori di competenza degli Uffici
 regionali di collocamento (art. 2a cpv. 2)
 La competenza territoriale degli Uffici regionali di collocamento è stabilita come segue:
@@ -557,6 +607,7 @@ Mairengo
 1compresi Castro, Corzoneso, Dongio, Largario, Leontica, Lottigna, Marolta, Ponto Valentino, Prugiasco
 2compresi Aquila, Campo Blenio, Ghirone, Olivone, Torre
 Ufficio regionale di collocamento di Chiasso
+
 Arzo
 Chiasso
 Balerna
@@ -587,23 +638,19 @@ Vacallo
 
 Ufficio regionale di collocamento di Locarno
 Ascona
-Avegno
-Borgnone
-Bosco-Gurin
-Brione s/Minusio
-
 Brione Verzasca
-Brissago
-Campo (Vallemaggia)
-Caviano
-Cavigliano
-
 Cerentino
+Avegno
+Brissago
 Cevio1
-Contone
+Borgnone
+Campo (Vallemaggia) Contone
+Bosco-Gurin
+Caviano
 Corippo
+Brione s/Minusio
+Cavigliano
 Cugnasco
-
 Frasco
 Linescio
 Ronco s/Ascona
@@ -643,282 +690,209 @@ Lavizzara
 4compresi Aurigeno, Coglio, Giumaglio, Lodano, Moghegno, Someo
 Ufficio regionale di collocamento di Lugano
 Agno
-Cimadera
-Morcote
-1
-4
-Mugena
-Alto Malcantone
-Collina d’Oro
+Alto Malcantone1
 Aranno
-Comano
-Muzzano
 Arogno
-Corticiasca
-Neggio
 Astano
-Croglio
-Novaggio
 Barbengo
-Cureglia
-Origlio
 Bedano
-Curio
-Paradiso
 Bedigliora
-Grancia
-Ponte Capriasca
 Bidogno
-Gravesano
-Ponte Tresa
-Iseo
-Porza
 Bioggio2
 Bironico
-Isone
-Pura
 Bissone
-Lamone
-Rivera
 Bogno
-Lugaggia
-Rovio
-5
 Cademario
-Savosa
-Lugano
 Cadempino
-Magliaso
-Sessa
 Cadro
-Manno
-Sigirino
 Camignolo
-Maroggia
-Sonvico
 Canobbio
-Massagno
-Sorengo
-3
-Medeglia
-Torricella-Taverne
-Capriasca
+Capriasca3
 Carabbia
-Melano
-Valcolla
 Carabbietta
-Melide
-Vernate
 Carona
-Mezzovico-Vira
-Vezia
 Caslano
+
+Cimadera
+Collina d’Oro4
+Comano
+Corticiasca
+Croglio
+Cureglia
+Curio
+Grancia
+Gravesano
+Iseo
+Isone
+Lamone
+Lugaggia
+Lugano5
+Magliaso
+Manno
+Maroggia
+Massagno
+Medeglia
+Melano
+Melide
+Mezzovico-Vira
 Miglieglia
+
+Morcote
+Mugena
+Muzzano
+Neggio
+Novaggio
+Origlio
+Paradiso
+Ponte Capriasca
+Ponte Tresa
+Porza
+Pura
+Rivera
+Rovio
+Savosa
+Sessa
+Sigirino
+Sonvico
+Sorengo
+Torricella-Taverne
+Valcolla
+Vernate
+Vezia
 Vico Morcote
+
 Certara
+
 Monteggio
+
 Villa Luganese
+
 1compresi Arosio, Breno, Fescoggia, Mugena, Vezio
 2compresi Bosco Luganese, Cimo
 3compresi Cagiallo, Lopagno, Roveredo Capriasca, Sala Capriasca, Tesserete, Vaglio
 4compresi Agra, Gentilino, Montagnola
 5compresi Breganzona, Cureggia, Davesco-Soragno, Gandria, Pambio-Noranco, Pazzallo, Pregassona,
+
 Viganello
 
-Note:
-1)
-Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU
-2003, 281 e 513.
-2)
+[1]
 
+Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU 2003, 281 e
+513.
+[2]
 Nota marginale modificata dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-3)
-
+[3]
 Frase modificata dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-4)
-
+[4]
 Lett. modificata dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-5)
-
+[5]
 Lett. modificata dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-6)
-
+[6]
 Lett. modificata dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-7)
-
+[7]
 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-8)
-Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU
-2003, 281 e 513.
-9)
-
+[8]
+Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU 2003, 281 e
+513.
+[9]
+Lett. introdotta dal R 29.9.2009; in vigore dal 1.1.2010 - BU 2009, 492.
+[10]
 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-10)
-
+[11]
 Art. introdotto dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-11)
-
+[12]
 Lett. modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-12)
-
+[13]
 Lett. modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-13)
-
+[14]
 Art. introdotto dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
-
-14)
-
-Lett. modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-15)
-
+[15]
+Lett. modificata dal R 29.9.2009; in vigore dal 1.1.2010 - BU 2009, 492.
+[16]
+Lett. modificata dal R 29.9.2009; in vigore dal 1.1.2010 - BU 2009, 492.
+[17]
+Lett. abrogata dal R 29.9.2009; in vigore dal 1.1.2010 - BU 2009, 492; precedente modifica: BU 2008, 37.
+[18]
 Lett. introdotta dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-16)
-
+[19]
 Nota marginale modificata dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
-
-17)
-
+[20]
 Cpv. introdotto dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
-
-18)
-Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU
-2000, 288.
-19)
-
+[21]
+Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modifica: BU 2000, 288.
+[22]
 Cpv. modificato dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167.
-
-20)
-Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedenti modiﬁche: BU
-2000, 288; BU 2003, 281 e 513.
-21)
-Art. modiﬁcato dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedenti modiﬁche: BU
-2000, 288; BU 2003, 281 e 513.
-22)
-
+[23]
+Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedenti modiﬁche: BU 2000, 288;
+BU 2003, 281 e 513.
+[24]
+Art. modiﬁcato dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedenti modiﬁche: BU 2000, 288;
+BU 2003, 281 e 513.
+[25]
 Art. modificato dal R 27.6.2000; in vigore dal 25.8.2000 - BU 2000, 288.
-
-23)
-Nota marginale modiﬁcata dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente
-modifica: BU 2000, 288.
-24)
-Art. modiﬁcato dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente modiﬁca: BU
+[26]
+Nota marginale modiﬁcata dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente modiﬁca: BU
 2000, 288.
-25)
-Nota marginale modiﬁcata dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente
-modifica: BU 2000, 288.
-26)
+[27]
+Art. modificato dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente modifica: BU 2000, 288.
+[28]
+Nota marginale modiﬁcata dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167; precedente modiﬁca: BU
+2000, 288.
+
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
+[37]
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+[44]
+[45]
+[46]
+[47]
+[48]
+[49]
+[50]
+[51]
+[52]
+[53]
 
 Nota marginale modificata dal R 17.3.2009; in vigore dal 1.1.2009 - BU 2009, 167.
-
-27)
-
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-28)
-
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-29)
-
 Nota marginale modificata dal R 27.6.2000; in vigore dal 25.8.2000 - BU 2000, 288.
-
-30)
-
 Art. modificato dal R 27.6.2000; in vigore dal 25.8.2000 - BU 2000, 288.
-
-31)
-
 Nota marginale modificata dal R 27.6.2000; in vigore dal 25.8.2000 - BU 2000, 288.
-
-32)
-Art. modiﬁcato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modiﬁca: BU
-2000, 288.
-
-33)
-
+Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37; precedente modifica: BU 2000, 288.
 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-34)
-
 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-35)
-
 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-36)
-
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-37)
-
 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-38)
-
 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-39)
-
 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-40)
-Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modiﬁca: BU
-2002, 288.
-41)
-
+Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modifica: BU 2002, 288.
 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-
-42)
-
 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-
-43)
-
 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-
-44)
-
 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-45)
-
 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-46)
-
 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-47)
-
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-48)
-
 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-
-49)
-
 Allegato introdotto dal R 27.6.2000; in vigore dal 25.8.2000 - BU 2000, 290 e 312.
 
-50)
-La suddivisione delle attività segue la sistematica della nomenclatura generale delle attività
-economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 1995).
-51)
-Lett. modiﬁcata dal R 21.9.2004; in vigore dal 24.9.2004 - BU 2004, 332; precedente modiﬁca:
-BU 2003, 240.
-52)
-
+La suddivisione delle attività segue la sistematica della nomenclatura generale delle attività economiche
+(NOGA) dell’Ufficio federale di statistica, Berna (Ed. 1995).
+[54]
+Lett. modificata dal R 21.9.2004; in vigore dal 24.9.2004 - BU 2004, 332; precedente modifica: BU 2003, 240.
+[55]
 Allegato introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
