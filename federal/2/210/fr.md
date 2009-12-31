@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20081205-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ Code civil suisse
 
 210
 
-du 10 décembre 1907 (Etat le 5 décembre 2008)
+du 10 décembre 1907 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64 de la constitution1;2
 vu le message du Conseil fédéral du 28 mai 19043,
 décrète:
 
-Code civil suisse
 Titre préliminaire
 Art. 1
 A. Application
@@ -451,7 +450,7 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la person
 cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007
 (RO 2007 137 139; FF 2005 6437 6461).
 Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778 782; FF 1982 II 661). Abrogé
-par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).Nouvelle teneur
+par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272). Nouvelle teneur
 selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de
 menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139;
 FF 2005 6437 6461).
@@ -565,8 +564,7 @@ a. Principe22
 
 1 Celui qui est directement touché dans sa personnalité par la présen-
 
-tation que font des médias à caractère périodique, notamment la
-presse, la radio et la télévision, de faits qui le concernent, a le droit de
+tation que font des médias à caractère périodique, notamment la presse, la radio et la télévision, de faits qui le concernent, a le droit de
 répondre.
 2 Il n’y a pas de droit de réponse en cas de reproduction fidèle des
 
@@ -991,7 +989,7 @@ surveillance
 exercer la surveillance sur les offices de l’état civil;
 
 RS 143.1
-Nouvelle teneur selon le ch. 4 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes
+Nouvelle teneur selon le ch. 4 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes
 d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 RS 361
 RS 311.0. Actuellement «art. 365».
@@ -1115,7 +1113,8 @@ aux registres à tenir et aux données à enregistrer;
 2.
 
 à l’utilisation du numéro d’assuré au sens de l’art. 50c de la loi
-fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants45 pour permettre l’échange électronique de données entre les registres officiels de personnes;
+fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants45 pour permettre l’échange électronique de données
+entre les registres officiels de personnes;
 
 3.
 
@@ -1720,7 +1719,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
-Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations)(RO 2005 4545;
+Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations) (RO 2005 4545;
 FF 2003 7425 7463). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005
 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme,
 de la société coopérative, du registre du commerce et des raisons de commerce), en
@@ -3122,8 +3121,7 @@ les montants attribués au conjoint et à chaque enfant;
 3.
 
 le montant nécessaire pour assurer l’entretien convenable du
-créancier dans le cas où une augmentation ultérieure de la
-rente a été réservée;
+créancier dans le cas où une augmentation ultérieure de la rente a été réservée;
 
 4.
 
@@ -3787,8 +3785,7 @@ Art. 195a
 courir à la confection d’un inventaire de leurs biens par acte authentique.
 2 L’exactitude de cet inventaire est présumée lorsqu’il a été dressé
 
-dans l’année à compter du jour où les biens sont entrés dans une
-masse.
+dans l’année à compter du jour où les biens sont entrés dans une masse.
 
 Chapitre II:
 Du régime ordinaire de la participation aux acquêts
@@ -6012,8 +6009,7 @@ son éducation en vue de son bien et prennent les décisions nécessaires,
 sous réserve de sa propre capacité.
 2 L’enfant doit obéissance à ses père et mère, qui lui accordent la
 
-liberté d’organiser sa vie selon son degré de maturité et tiennent
-compte autant que possible de son avis pour les affaires importantes.
+liberté d’organiser sa vie selon son degré de maturité et tiennent compte autant que possible de son avis pour les affaires importantes.
 3 L’enfant ne peut quitter la communauté domestique sans l’assenti-
 
 ment de ses père et mère; il ne peut pas non plus leur être enlevé sans
@@ -7439,7 +7435,13 @@ Art. 391
 V. Entrée en
 fonction
 
+104
+
 Dès que la nomination est définitive, le tuteur est investi de ses fonctions par les soins de l’autorité tutélaire.
+
+210
+
+Code civil
 
 Chapitre V: De la curatelle
 Art. 392
@@ -7447,14 +7449,7 @@ A. Causes de la
 curatelle
 I. Représentation
 
-104
-
 L’autorité tutélaire institue une curatelle soit à la requête d’un intéressé, soit d’office, dans les cas prévus par la loi et, en outre:
-
-210
-
-Code civil
-
 1.
 
 lorsqu’un majeur ne peut, pour cause de maladie, d’absence ou
@@ -7520,6 +7515,18 @@ restreinte
 majeures et si néanmoins une privation partielle de l’exercice des
 droits civils est commandée par leur intérêt, elles sont pourvues d’un
 conseil légal, dont le concours est nécessaire:
+
+Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), avec effet au
+1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+105
+
+210
+
+Code civil
+
 1.
 
 pour plaider et transiger;
@@ -7532,17 +7539,6 @@ gages et autres droits réels;
 3.
 
 pour acheter, vendre ou mettre en gage des papiers-valeurs;
-
-Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), avec effet au
-1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
-
-105
-
-210
-
-Code civil
 
 4.
 
@@ -8470,8 +8466,7 @@ Art. 445
 ses fonctions ou d’actes qui le rendent indigne est destitué par l’autorité tutélaire; il en est de même du tuteur qui devient insolvable.
 2 Si le tuteur ne remplit pas convenablement ses fonctions, l’autorité
 
-tutélaire peut, même en l’absence de toute faute, le relever de sa
-charge dès que les intérêts du pupille sont menacés.
+tutélaire peut, même en l’absence de toute faute, le relever de sa charge dès que les intérêts du pupille sont menacés.
 Art. 446
 II. Procédure
 1. Sur requête
@@ -8514,6 +8509,12 @@ Art. 450
 Un recours peut être adressé à l’autorité de surveillance contre les
 décisions de l’autorité tutélaire.
 
+119
+
+210
+
+Code civil
+
 Chapitre III: Des effets de la fin de la tutelle
 Art. 451
 A. Compte
@@ -8522,15 +8523,9 @@ remise des biens
 
 Le tuteur dont les fonctions ont cessé doit faire à l’autorité tutélaire un
 rapport sur son administration, lui remettre un compte final et tenir les
-
-119
-
-210
-
-Code civil
-
 biens à la disposition du pupille ou de ses héritiers, ou à celle du nouveau tuteur.
 Art. 452
+
 B. Examen des
 rapports et
 comptes
@@ -8576,22 +8571,22 @@ Art. 455
 II. Prescription
 extraordinaire
 
+120
+
 1 L’action en responsabilité fondée sur une erreur de comptabilité ou
 
 sur une cause qu’il n’était pas possible de connaître avant le début de
 la prescription ordinaire, se prescrit par un an à compter de la découverte du fait qui lui a donné naissance; elle s’éteint, dans tous les cas,
 dix ans après le début de la prescription ordinaire.
-2 L’action en responsabilité intentée en raison d’un acte délictueux se
-
-prescrit par le même délai que l’action publique, lorsque ce délai est
-plus long que celui de l’action civile.
-
-120
 
 210
 
 Code civil
 
+2 L’action en responsabilité intentée en raison d’un acte délictueux se
+
+prescrit par le même délai que l’action publique, lorsque ce délai est
+plus long que celui de l’action civile.
 Art. 456292
 
 Livre troisième: Des successions
@@ -8638,19 +8633,10 @@ nelle ou maternelle, sa part échoit aux héritiers de la même ligne.
 5 En cas de décès sans postérité des grands-parents d’une ligne, toute
 
 la succession est dévolue aux héritiers de l’autre.
-Art. 460293
-IV. Derniers
-héritiers
 
 292
-293
-
-Parmi les parents, les derniers héritiers sont les grands-parents et leur
-postérité.
 
 Abrogé par le ch. 4 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 121
 
@@ -8658,8 +8644,15 @@ Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
 
 Code civil
 
+Art. 460293
+IV. Derniers
+héritiers
+
+Parmi les parents, les derniers héritiers sont les grands-parents et leur
+postérité.
 Art. 461294
 Art. 462295
+
 B. Conjoint
 survivant,
 partenaire
@@ -8688,15 +8681,7 @@ Art. 466300
 D. Canton et
 commune
 
-A défaut d’héritiers, la succession est dévolue au canton du dernier
-domicile du défunt ou à la commune désignée par la législation de ce
-canton.
-
-Titre quatorzième: Des dispositions pour cause de mort
-Chapitre premier: De la capacité de disposer
-Art. 467
-A. Par testament
-
+293
 294
 295
 296
@@ -8707,10 +8692,12 @@ A. Par testament
 
 122
 
-Toute personne capable de discernement et âgée de 18 ans révolus a la
-faculté de disposer de ses biens par testament, dans les limites et selon
-les formes établies par la loi.
+A défaut d’héritiers, la succession est dévolue au canton du dernier
+domicile du défunt ou à la commune désignée par la législation de ce
+canton.
 
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Voir toutefois
 l’art. 12a du tit. fin.
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
@@ -8728,18 +8715,27 @@ Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
 
 Code civil
 
+Titre quatorzième: Des dispositions pour cause de mort
+Chapitre premier: De la capacité de disposer
+Art. 467
+A. Par testament
+
+Toute personne capable de discernement et âgée de 18 ans révolus a la
+faculté de disposer de ses biens par testament, dans les limites et selon
+les formes établies par la loi.
 Art. 468
+
 B. Dans un pacte
 successoral
 
 Pour conclure un pacte successoral, le disposant doit être majeur.
+Art. 469
 
 C. Dispositions
 nulles
 
 1 Sont nulles toutes dispositions que leur auteur a faites sous l’empire
 
-Art. 469
 d’une erreur, d’un dol, d’une menace ou d’une violence.
 2 Elles sont toutefois maintenues, s’il ne les a pas révoquées dans l’an-
 
@@ -8762,6 +8758,17 @@ son partenaire enregistré, a la faculté de disposer pour cause de mort
 de ce qui excède le montant de leur réserve.301
 2 En dehors de ces cas, il peut disposer de toute la succession.
 
+301
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+123
+
+210
+
+Code civil
+
 Art. 471302
 II. Réserve
 
@@ -8776,22 +8783,6 @@ pour le père ou la mère, de la moitié;
 
 3.303 Pour le conjoint ou le partenaire enregistré survivant, de la
 moitié.
-
-301
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-302 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-303 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-123
-
-210
-
-Code civil
-
 Art. 472304
 III. …
 
@@ -8830,37 +8821,45 @@ Art. 475
 2. Libéralités
 entre vifs
 
-Les libéralités entre vifs s’ajoutent aux biens existants, dans la mesure
-ou elles sont sujettes à réduction.
-Art. 476
-
-3. Assurances en
-cas de décès
-
+302
+303
 304
 305
+306
+307
+
+124
+
+Les libéralités entre vifs s’ajoutent aux biens existants, dans la mesure
+ou elles sont sujettes à réduction.
+
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 269 270; FF 2001 1057 1901 1999).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 269 270; FF 2001 1057 1901 1999).
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+
+210
+
+Code civil
+
+Art. 476
+3. Assurances en
+cas de décès
 
 Les assurances en cas de décès constituées sur la tête du défunt et qu’il
 a contractées ou dont il a disposé en faveur d’un tiers, par acte entre
 vifs ou pour cause de mort, ou qu’il a cédées gratuitement à une tierce
 personne de son vivant, ne sont comprises dans la succession que pour
 la valeur de rachat calculée au moment de la mort.
-
-Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 269 270; FF 2001 1057 1901 1999).
-306 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 269 270; FF 2001 1057 1901 1999).
-307 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-
-124
-
-210
-
-Code civil
-
 Art. 477
+
 B. Exhérédation
 I. Causes
 
@@ -8909,12 +8908,6 @@ d’un insolvable
 être exhérédé pour la moitié de sa réserve, à condition que cette moitié
 soit attribuée à ses enfants nés ou à naître.
 
-2 L’exhérédation devient caduque à la demande de l’exhérédé si, lors
-
-de l’ouverture de la succession, il n’existe plus d’actes de défaut de
-biens ou si le montant total des sommes pour lesquelles il en existe
-encore n’excède pas le quart de son droit héréditaire.
-
 308
 
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
@@ -8925,6 +8918,12 @@ Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 210
 
 Code civil
+
+2 L’exhérédation devient caduque à la demande de l’exhérédé si, lors
+
+de l’ouverture de la succession, il n’existe plus d’actes de défaut de
+biens ou si le montant total des sommes pour lesquelles il en existe
+encore n’excède pas le quart de son droit héréditaire.
 
 Chapitre III: Des modes de disposer
 Art. 481
@@ -8974,11 +8973,6 @@ pas d’institution d’héritier.
 de tout ou partie de celle-ci, soit astreindre ses héritiers ou légataires à
 faire, sur la valeur des biens, des prestations en faveur d’une personne
 ou à la libérer d’une obligation.
-3 Le débiteur du legs d’une chose déterminée qui ne se retrouve pas
-
-dans la succession est libéré, à moins que le contraire ne résulte de la
-disposition.
-
 309
 
 126
@@ -8986,15 +8980,19 @@ disposition.
 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
-Code civil
-
 210
 
+Code civil
+
+3 Le débiteur du legs d’une chose déterminée qui ne se retrouve pas
+
+dans la succession est libéré, à moins que le contraire ne résulte de la
+disposition.
+Art. 485
 II. Délivrance
 
 1 La chose léguée est délivrée dans son état au jour de l’ouverture de la
 
-Art. 485
 succession, avec ses détériorations et ses accroissements, libre ou grevée de charges.
 2 Le débiteur du legs a les droits et les obligations d’un gérant d’affai-
 
@@ -9045,18 +9043,19 @@ fournir des sûretés.
 
 moment où, pour une cause quelconque, la dévolution ne peut plus
 s’accomplir en faveur de l’appelé.
-Art. 490
-III. Sûretés
 
-1 L’autorité compétente fait dresser inventaire de la succession échue
-
-au grevé.
 127
 
 210
 
 Code civil
 
+Art. 490
+III. Sûretés
+
+1 L’autorité compétente fait dresser inventaire de la succession échue
+
+au grevé.
 2 Sauf dispense expresse de la part du disposant, la succession n’est
 
 délivrée au grevé que s’il fournit des sûretés; lorsqu’elle comprend des
@@ -9111,22 +9110,22 @@ succession ou un legs à l’autre partie contractante ou à un tiers.
 
 et les donations inconciliables avec les engagements résultant du pacte
 successoral.
-Art. 495
+
+128
+
+Code civil
+
+210
+
 II. Pacte de
 renonciation
 1. Portée
 
 1 Le disposant peut conclure, à titre gratuit ou onéreux, un pacte de
 
+Art. 495
 renonciation à succession avec l’un de ses héritiers.
 2 Le renonçant perd sa qualité d’héritier.
-
-128
-
-210
-
-Code civil
-
 3 Le pacte est, sauf clause contraire, opposable aux descendants du
 
 renonçant.
@@ -9179,14 +9178,15 @@ l’officier public
 1 Le disposant indique ses volontés à l’officier public; celui-ci les écrit
 
 lui-même ou les fait écrire et les donne ensuite à lire au testateur.
-2 L’acte sera signé du disposant.
-3 Il sera en outre daté et signé par l’officier public.
 
 129
 
 210
 
 Code civil
+
+2 L’acte sera signé du disposant.
+3 Il sera en outre daté et signé par l’officier public.
 
 Art. 501
 c. Concours des
@@ -9230,16 +9230,10 @@ les descendants, ascendants, frères et sœurs du testateur, leurs conjoints et 
 2 L’officier public instrumentant et les témoins, de même que leurs
 
 descendants, ascendants, frères et sœurs ou conjoints, ne peuvent recevoir de libéralités dans le testament.
-Art. 504
-f. Dépôt de l’acte
 
 310
 
 130
-
-Les cantons pourvoient à ce que les officiers publics conservent en
-original ou en copie les testaments qu’ils ont reçus, ou les remettent en
-dépôt à une autorité chargée de ce soin.
 
 La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171
 et 284 CP, dans la teneur du 21 déc. 1937– RS 3 193; RS 311.0 – et des art. 28 al. 2,
@@ -9256,12 +9250,19 @@ militaire, dans des jugements antérieurs au 1er fév. 1975 (RS 321.0 in fine, d
 
 Code civil
 
-Art. 505
+Art. 504
+f. Dépôt de l’acte
+
+Les cantons pourvoient à ce que les officiers publics conservent en
+original ou en copie les testaments qu’ils ont reçus, ou les remettent en
+dépôt à une autorité chargée de ce soin.
+
 3. Forme
 olographe
 
 1 Le testament olographe est écrit en entier, daté et signé de la main du
 
+Art. 505
 testateur; la date consiste dans la mention de l’année, du mois et du
 jour où l’acte a été dressé.311
 2 Les cantons pourvoient à ce que l’acte, ouvert ou clos, puisse être
@@ -9305,20 +9306,11 @@ l’autorité judiciaire.
 Art. 508
 c. Caducité
 
+311
+
 Le testament oral cesse d’être valable, lorsque quatorze jours se sont
 écoulés depuis que le testateur a recouvré la liberté d’employer l’une
 des autres formes.
-
-II. Révocation et
-suppression
-1. Révocation
-
-1 Le disposant peut révoquer son testament en tout temps, à la condi-
-
-Art. 509
-tion d’observer l’une des formes prescrites pour tester.
-2 La révocation peut être totale ou partielle.
-311
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 4882 4883; FF 1994 III 519, V 594).
@@ -9328,6 +9320,16 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1e
 210
 
 Code civil
+
+Art. 509
+II. Révocation et
+suppression
+1. Révocation
+
+1 Le disposant peut révoquer son testament en tout temps, à la condi-
+
+tion d’observer l’une des formes prescrites pour tester.
+2 La révocation peut être totale ou partielle.
 
 Art. 510
 2. Suppression
@@ -9389,8 +9391,14 @@ Art. 514
 b. Pour cause
 d’inexécution
 
+132
+
 Celui à qui le pacte confère la faculté de réclamer des prestations entre
 vifs peut le résilier en conformité du droit des obligations, si les prestations ne sont pas faites ou garanties selon qu’il avait été convenu.
+
+Code civil
+
+210
 
 2. En cas de
 survie du
@@ -9399,15 +9407,7 @@ disposant
 1 Le pacte successoral est résilié de plein droit, lorsque l’héritier ou le
 
 Art. 515
-
-132
-
 légataire ne survit pas au disposant.
-
-210
-
-Code civil
-
 2 Toutefois, les héritiers du prédécédé peuvent, sauf clause contraire,
 
 répéter contre le disposant son enrichissement au jour du décès.
@@ -9446,6 +9446,12 @@ gérer la succession, de payer les dettes, d’acquitter les legs et de procéde
 
 réputés avoir reçu un mandat collectif.
 
+133
+
+210
+
+Code civil
+
 Chapitre VI:
 De la nullité et de la réduction des dispositions du défunt
 Art. 519
@@ -9457,14 +9463,9 @@ disposer,
 au moment de l’acte;
 caractère illicite
 ou immoral de la
-2. lorsqu’elles ne sont pas l’expression d’une volonté libre;
+2.
+lorsqu’elles ne sont pas l’expression d’une volonté libre;
 disposition
-
-133
-
-210
-
-Code civil
 
 3.
 
@@ -9510,6 +9511,18 @@ cas, par dix ans dès la date de l’ouverture de l’acte.
 foi, lorsque les dispositions sont nulles en raison soit de leur caractère
 illicite ou immoral, soit de l’incapacité de leur auteur.
 3 La nullité peut être opposée en tout temps par voie d’exception.
+312
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 4882 4883; FF 1994 III 519, V 594).
+313 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 4882 4883; FF 1994 III 519, V 594).
+
+134
+
+210
+
+Code civil
 
 Art. 522
 B. De l’action en
@@ -9525,19 +9538,6 @@ excédent la quotité disponible.
 
 simples règles de partage, si la disposition ne révèle pas une intention
 contraire de son auteur.
-312
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 4882 4883; FF 1994 III 519, V 594).
-313 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 4882 4883; FF 1994 III 519, V 594).
-
-134
-
-210
-
-Code civil
-
 Art. 523
 2. Libéralités en
 faveur de
@@ -9582,8 +9582,14 @@ Lorsque le legs d’une chose déterminée qui ne peut être partagée sans
 perdre de sa valeur est soumis à réduction, le légataire a le droit soit de
 se faire délivrer la chose contre remboursement de l’excédent, soit de
 réclamer le disponible.
-Art. 527
 
+135
+
+210
+
+Code civil
+
+Art. 527
 3. A l’égard des
 libéralités entre
 vifs
@@ -9600,12 +9606,6 @@ quand elles ne sont pas soumises au rapport;
 
 celles qui sont faites à titre de liquidation anticipée de droits
 héréditaires;
-
-135
-
-210
-
-Code civil
 
 3.
 
@@ -9651,10 +9651,16 @@ Art. 531
 6. En cas de
 substitution
 
+136
+
 Toutes clauses de substitution sont nulles à l’égard de l’héritier, dans
 la mesure où elles grèvent sa réserve.
-Art. 532
 
+210
+
+Code civil
+
+Art. 532
 III. De l’ordre
 des réductions
 
@@ -9669,13 +9675,6 @@ IV. Prescription
 Art. 533
 héritiers connaissent la lésion de leur réserve et, dans tous les cas, par
 dix ans, qui courent, à l’égard des dispositions testamentaires, dès
-
-136
-
-210
-
-Code civil
-
 l’ouverture de l’acte et, à l’égard d’autres dispositions, dès que la succession est ouverte.
 2 Lorsque l’annulation d’une disposition en a fait revivre une précé-
 
@@ -9714,6 +9713,13 @@ réserve du renonçant.
 3 Les prestations sont imputées au renonçant d’après les règles applica-
 
 bles en matière de rapport.
+
+137
+
+210
+
+Code civil
+
 Art. 536
 II. Restitution
 
@@ -9721,12 +9727,6 @@ Le renonçant obligé par la réduction à restituer tout ou partie des
 prestations que le disposant lui a faites, a la faculté d’opter entre cette
 restitution et le rapport de tout ce qu’il a reçu; dans ce dernier cas, il
 intervient au partage comme s’il n’avait pas renoncé.
-
-137
-
-210
-
-Code civil
 
 Deuxième partie: De la dévolution
 Titre quinzième: De l’ouverture de la succession
@@ -9765,6 +9765,8 @@ Art. 540
 2. Indignité
 a. Causes
 
+314
+
 1 Sont
 
 indignes d’être héritiers ou d’acquérir par disposition pour
@@ -9779,6 +9781,16 @@ mort au défunt;
 celui qui, à dessein et sans droit, a mis le défunt dans un état
 d’incapacité permanente de tester;
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+315 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+138
+
+210
+
+Code civil
+
 3.
 
 celui qui, par dol, menace ou violence, a induit le défunt soit à
@@ -9791,18 +9803,6 @@ celui qui a dissimulé ou détruit à dessein et sans droit une dernière dispos
 celui-ci n’a pu la refaire.
 
 2 Le pardon fait cesser l’indignité.
-
-314
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-315 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-138
-
-210
-
-Code civil
 
 Art. 541
 b. Effets
@@ -9853,6 +9853,13 @@ de l’ouverture de la succession.
 2 Les héritiers légaux ont la qualité de grevés, si le défunt n’en a pas
 
 disposé autrement.
+
+139
+
+210
+
+Code civil
+
 Art. 546
 D. Déclaration
 d’absence
@@ -9877,12 +9884,6 @@ l’âge de 100 ans.
 3 Les cinq ans courent dès l’envoi en possession, les quinze ans dès les
 
 dernières nouvelles.
-139
-
-210
-
-Code civil
-
 Art. 547
 2. Restitution
 
@@ -9924,12 +9925,19 @@ sont échus.
 2 Les héritiers de l’absent peuvent de même invoquer le bénéfice d’une
 
 déclaration d’absence prononcée à la requête de ses cohéritiers.
-Art. 550
+
+140
+
+Code civil
+
+210
+
 IV. Procédure
 d’office
 
 1 La déclaration d’absence est prononcée d’office, à la requête de l’au-
 
+Art. 550
 torité compétente, lorsque les biens de la personne disparue ou sa part
 dans une succession ont été administrés d’office pendant dix ans, ou
 lorsque cette personne aurait atteint l’âge de 100 ans.
@@ -9942,12 +9950,6 @@ canton d’origine.
 
 les tiers ayant des droits préférables, selon les mêmes règles que les
 envoyés en possession.
-
-140
-
-210
-
-Code civil
 
 Titre seizième: Des effets de la dévolution
 Chapitre premier: Des mesures de sûreté
@@ -9989,6 +9991,18 @@ fondé de pouvoirs;
 
 à la demande d’un héritier.
 
+316
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+317 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+141
+
+210
+
+Code civil
+
 2 L’inventaire est dressé conformément à la législation cantonale et,
 
 règle générale, dans les deux mois à compter du décès.
@@ -10020,18 +10034,6 @@ lorsque tous les héritiers du défunt ne sont pas connus;
 4.
 
 dans les autres cas prévus par la loi.
-
-316
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-317 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-141
-
-210
-
-Code civil
 
 2 S’il y a un exécuteur testamentaire désigné, l’administration de l’hé-
 
@@ -10068,11 +10070,18 @@ garde ou en a trouvé un parmi les effets du testateur.
 
 possession provisoire des biens ou ordonne l’administration d’office;
 si possible, les intéressés seront entendus.
-Art. 557
+
+142
+
+Code civil
+
+210
+
 II. Ouverture
 
 1 Le testament est ouvert par l’autorité compétente dans le mois qui
 
+Art. 557
 suit la remise de l’acte.
 2 Les héritiers connus de l’autorité sont appelés à l’ouverture.
 3 Si le défunt a laissé plusieurs testaments, ils sont tous déposés entre
@@ -10088,13 +10097,6 @@ de celle-ci, copie des clauses testamentaires qui les concernent.
 2 Ceux qui n’ont pas de domicile connu sont prévenus par sommation
 
 dûment publiée.
-
-142
-
-210
-
-Code civil
-
 Art. 559
 IV. Délivrance
 des biens
@@ -10129,6 +10131,16 @@ succession selon les règles applicables au possesseur.
 Art. 561318
 II …
 
+318
+
+Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
+
+143
+
+210
+
+Code civil
+
 Art. 562
 III. Légataires
 1. Acquisition
@@ -10147,17 +10159,6 @@ ou ne peuvent plus la répudier.
 taires peuvent être actionnés soit en délivrance des biens légués, soit
 en dommages-intérêts si le legs consiste dans l’exécution d’un acte
 quelconque.
-
-318
-
-Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
-
-143
-
-210
-
-Code civil
-
 Art. 563
 2. Objet du legs
 
@@ -10194,18 +10195,24 @@ I. Déclaration
 1. Faculté de
 répudier
 
+144
+
 1 Les héritiers légaux ou institués ont la faculté de répudier la succes-
-
-2. Délai
-a. En général
-
-1 Le délai pour répudier est de trois mois.
 
 sion.
 2 La succession est censée répudiée, lorsque l’insolvabilité du défunt
 
 était notoire ou officiellement constatée à l’époque du décès.
+
+210
+
+Code civil
+
 Art. 567
+2. Délai
+a. En général
+
+1 Le délai pour répudier est de trois mois.
 2 Il court, pour les héritiers légaux, dès le jour où ils ont connaissance
 
 du décès, à moins qu’ils ne prouvent n’avoir connu que plus tard leur
@@ -10215,24 +10222,18 @@ Art. 568
 b. En cas
 d’inventaire
 
-144
-
 Lorsqu’un inventaire a été dressé à titre de mesure conservatoire, le
 délai de répudiation commence à courir pour tous les héritiers dès le
 jour où la clôture de l’inventaire a été portée à leur connaissance par
 l’autorité.
 
-210
-
-Code civil
-
-Art. 569
 3. Transmission
 du droit de
 répudier
 
 1 Le droit de répudier de celui qui meurt avant d’avoir opté passe à ses
 
+Art. 569
 héritiers.
 2 Dans ce cas, le délai pour répudier court dès le jour où ils ont su que
 
@@ -10271,6 +10272,12 @@ cohéritiers
 
 que l’un de ses héritiers répudie, la part du renonçant est dévolue
 comme s’il n’avait pas survécu.
+145
+
+210
+
+Code civil
+
 2 S’il existe des dispositions pour cause de mort, la part de l’héritier
 
 institué qui répudie passe aux héritiers légaux les plus proches du
@@ -10289,21 +10296,14 @@ proche est liquidée par l’office des faillites.
 2 Le solde de la liquidation, après paiement des dettes, revient aux
 
 ayants droit, comme s’ils n’avaient pas répudié.
-
-145
-
-210
-
-Code civil
-
 Art. 574
+
 2. Droit du
 conjoint
 survivant
 
 Lorsque la succession est répudiée par les descendants, le conjoint
 survivant en est avisé par l’autorité et il a un mois pour accepter.
-Art. 575
 
 3. Répudiation
 au profit
@@ -10312,6 +10312,7 @@ d’héritiers
 
 1 En répudiant la succession, les héritiers peuvent demander qu’avant
 
+Art. 575
 la liquidation les héritiers venant immédiatement après eux soient mis
 en demeure de se prononcer.
 2 En pareil cas, ces derniers sont officiellement avisés de la répudia-
@@ -10349,6 +10350,12 @@ prononcée.
 
 demandeurs; il sert ensuite à payer les autres créanciers et le solde
 revient aux héritiers en faveur desquels la répudiation avait eu lieu.
+146
+
+210
+
+Code civil
+
 Art. 579
 VIII. Responsabilité en cas de
 répudiation
@@ -10364,11 +10371,6 @@ usuelles d’établissement par mariage ou des frais d’éducation et d’instr
 3 Les héritiers de bonne foi ne sont tenus que dans la mesure de leur
 
 enrichissement.
-146
-
-210
-
-Code civil
 
 Chapitre III: Du bénéfice d’inventaire
 Art. 580
@@ -10415,6 +10417,12 @@ créances et à déclarer leurs dettes dans un délai déterminé.
 duction.
 3 Le délai est d’un mois au moins à partir de la première publication.
 
+147
+
+210
+
+Code civil
+
 Art. 583
 III. Créances et
 dettes inventoriées d’office
@@ -10433,13 +10441,6 @@ pendant un mois au moins par les intéressés.
 2 Les frais sont supportés par la succession et, en cas d’insuffisance de
 
 celle-ci, par les héritiers qui ont requis l’inventaire.
-
-147
-
-210
-
-Code civil
-
 Art. 585
 C. Situation des 1 Ne seront faits, pendant l’inventaire, que les actes nécessaires d’adhéritiers pendant
 ministration.
@@ -10480,6 +10481,12 @@ de l’héritier
 la liquidation officielle, d’accepter la succession sous bénéfice d’inventaire ou de l’accepter purement et simplement.
 2 Son silence équivaut à l’acceptation sous bénéfice d’inventaire.
 
+148
+
+210
+
+Code civil
+
 Art. 589
 1 En cas d’acceptation bénéficiaire, la succession passe à l’héritier
 III. Effets de
@@ -10501,12 +10508,6 @@ négligé de produire en temps utile ne peuvent rechercher l’héritier ni
 l’inventaire
 
 personnellement ni sur les biens de la succession.
-
-148
-
-210
-
-Code civil
 
 2 L’héritier demeure toutefois obligé, jusqu’à concurrence de son enri-
 
@@ -10548,6 +10549,13 @@ ventaire, requérir la liquidation officielle de la succession.
 2 Il n’est pas fait droit à cette demande, si l’un des héritiers accepte
 
 purement et simplement.
+
+149
+
+210
+
+Code civil
+
 3 En cas de liquidation officielle, les héritiers ne répondent pas des
 
 dettes de la succession.
@@ -10565,13 +10573,6 @@ sûretés.
 2 Les légataires sont autorisés, dans les mêmes circonstances, à requé-
 
 rir des mesures conservatoires pour la sauvegarde de leurs droits.
-
-149
-
-210
-
-Code civil
-
 Art. 595
 1 La liquidation officielle est faite par l’autorité compétente, qui peut
 B. Procédure
@@ -10607,8 +10608,14 @@ III. Liquidation
 selon les règles
 de la faillite
 
+150
+
 La liquidation des successions insolvables se fait par l’office selon les
 règles de la faillite.
+
+210
+
+Code civil
 
 Chapitre V: De l’action en pétition d’hérédité
 Art. 598
@@ -10624,13 +10631,6 @@ possesseur.
 pour garantir ce dernier; ces mesures consisteront, entre autres, dans
 des sûretés ou dans l’autorisation de faire une annotation au registre
 foncier.
-
-150
-
-210
-
-Code civil
-
 Art. 599
 B. Effets
 
@@ -10659,6 +10659,12 @@ L’action du légataire se prescrit par dix ans à compter soit du jour où il
 a été avisé de la libéralité, soit du jour où son legs devient exigible
 postérieurement à l’avis.
 
+151
+
+210
+
+Code civil
+
 Titre dix-septième: Du partage
 Chapitre premier: De la succession avant le partage
 Art. 602
@@ -10678,13 +10684,6 @@ dépendent de la succession, sauf les droits de représentation et d’administr
 
 gner un représentant de la communauté héréditaire jusqu’au moment
 du partage.
-
-151
-
-210
-
-Code civil
-
 Art. 603
 II. Responsabilité des héritiers
 
@@ -10723,6 +10722,18 @@ le partage est ajourné jusqu’à la naissance.
 2 En tant qu’elle en a besoin pour son entretien, la mère a droit dans
 
 l’intervalle à la jouissance des biens indivis.
+
+319
+
+152
+
+Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
+(RO 1973 93 101; FF 1970 I 813, 1971 I 753).
+
+210
+
+Code civil
+
 Art. 606
 D. Droits de
 ceux qui
@@ -10743,17 +10754,6 @@ avec les héritiers institués.
 2 Ils conviennent librement du mode de partage, à moins qu’il n’en soit
 
 ordonné autrement.
-319
-
-152
-
-Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
-(RO 1973 93 101; FF 1970 I 813, 1971 I 753).
-
-210
-
-Code civil
-
 3 Les héritiers possesseurs de biens de la succession ou débiteurs du
 
 défunt sont tenus de fournir à cet égard des renseignements précis lors
@@ -10799,6 +10799,13 @@ héritiers
 2 Ils sont tenus de se communiquer, sur leur situation envers le défunt,
 
 tous les renseignements propres à permettre une égale et juste répartition.
+
+153
+
+210
+
+Code civil
+
 3 Chaque héritier peut demander que les dettes soient payées ou garan-
 
 ties avant le partage.
@@ -10816,13 +10823,6 @@ majorité.
 3 Les héritiers conviennent de l’attribution des lots; sinon, les lots sont
 
 tirés au sort.
-
-153
-
-210
-
-Code civil
-
 Art. 612
 III. Attribution et 1 Les biens de la succession qui ne peuvent être partagés sans subir une
 vente de certains
@@ -10856,22 +10856,6 @@ dans lesquels le défunt exerçait une profession ou exploitait une entreprise s
 4 Le présent article s’applique par analogie aux partenaires enregis-
 
 trés.321
-Art. 613
-1 Les objets qui par leur nature forment un tout ne sont point partagés,
-D. Règles
-relatives à
-si l’un des héritiers s’y oppose.
-certains objets
-I. Objets formant 2
-Les papiers de famille et les choses qui ont une valeur d’affection ne
-un tout, papiers
-de famille
-sont pas vendus, si l’un des héritiers s’y oppose.
-3 Si ces derniers ne peuvent s’entendre, l’autorité décide de la vente ou
-
-de l’attribution de ces objets avec ou sans imputation, en tenant
-compte des usages locaux et, à défaut d’usages, de la situation personnelle des héritiers.
-
 320
 
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
@@ -10885,6 +10869,21 @@ depuis le 1er janv. 2007 (RS 211.231).
 
 Code civil
 
+Art. 613
+1 Les objets qui par leur nature forment un tout ne sont point partagés,
+D. Règles
+relatives à
+si l’un des héritiers s’y oppose.
+certains objets
+I. Objets formant 2
+Les papiers de famille et les choses qui ont une valeur d’affection ne
+un tout, papiers
+de famille
+sont pas vendus, si l’un des héritiers s’y oppose.
+3 Si ces derniers ne peuvent s’entendre, l’autorité décide de la vente ou
+
+de l’attribution de ces objets avec ou sans imputation, en tenant compte des usages locaux et, à défaut d’usages, de la situation personnelle
+des héritiers.
 Art. 613a322
 Ibis. Inventaire
 
@@ -10919,14 +10918,6 @@ d’imputation
 Les immeubles doivent être imputés sur les parts héréditaires à la
 valeur vénale qu’ils ont au moment du partage.
 
-Art. 618
-b. Procédure
-
-1 Lorsque les héritiers ne peuvent se mettre d’accord sur le prix d’attri-
-
-bution, il est fixé définitivement par des experts officiels.
-2 …325
-
 322
 
 Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
@@ -10935,13 +10926,20 @@ depuis le 1er janv. 1994 (RS 211.412.11).
 (RS 211.412.11).
 324 Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
 en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
-325 Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
 
 155
 
 210
 
 Code civil
+
+Art. 618
+b. Procédure
+
+1 Lorsque les héritiers ne peuvent se mettre d’accord sur le prix d’attri-
+
+bution, il est fixé définitivement par des experts officiels.
+2 …325
 
 Art. 619326
 V. Entreprises
@@ -10990,18 +10988,10 @@ sa part héréditaire.
 2 Les autres dispositions du défunt et les droits dérivant de l’action en
 
 réduction demeurent réservés.
-Art. 629
-II. Libéralités
-excédant la
-portion
-héréditaire
-
+325
 326
 
-1 Lorsque les libéralités excédent le montant de la part héréditaire,
-
-l’excédent, sous réserve de l’action en réduction, n’est pas sujet au rapport, si la preuve peut être faite que telle était la volonté du disposant.
-
+Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
 Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
 en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
 327 RS 211.412.11
@@ -11010,10 +11000,19 @@ en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
 
 156
 
-210
-
 Code civil
 
+210
+
+II. Libéralités
+excédant la
+portion
+héréditaire
+
+1 Lorsque les libéralités excédent le montant de la part héréditaire,
+
+Art. 629
+l’excédent, sous réserve de l’action en réduction, n’est pas sujet au rapport, si la preuve peut être faite que telle était la volonté du disposant.
 2 La dispense de rapport est présumée à l’égard des frais d’établisse-
 
 ment faits, dans la mesure usitée, au profit de descendants, lors de leur
@@ -11052,29 +11051,14 @@ partage
 I. Convention de
 partage
 
+329
+
 1 Le partage oblige les héritiers dès que les lots ont été composés et
-
-II. Convention
-sur parts
-héréditaires
-
-1 La forme écrite est nécessaire pour les cessions de droits successifs
 
 reçus ou que l’acte de partage a été passé.
 2 Cet acte n’est valable que s’il est fait en la forme écrite.
 
-Art. 635
-entre cohéritiers.330
-2 Les conventions passées entre l’un des cohéritiers et un tiers ne don-
-
-nent à celui-ci aucun droit d’intervenir dans le partage; le tiers ne peut
-prétendre qu’à la part attribuée à son cédant.
-329
-330
-
 Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 157
 
@@ -11082,6 +11066,18 @@ Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
 
 Code civil
 
+Art. 635
+II. Convention
+sur parts
+héréditaires
+
+1 La forme écrite est nécessaire pour les cessions de droits successifs
+
+entre cohéritiers.330
+2 Les conventions passées entre l’un des cohéritiers et un tiers ne don-
+
+nent à celui-ci aucun droit d’intervenir dans le partage; le tiers ne peut
+prétendre qu’à la part attribuée à son cédant.
 Art. 636
 III. Pactes sur
 successions non
@@ -11129,6 +11125,18 @@ ou à la délégation de ces dettes.
 2 La solidarité cesse toutefois après cinq ans; le délai court dès le par-
 
 tage ou dès l’exigibilité des créances, si elle est postérieure au partage.
+
+330
+
+158
+
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+
+210
+
+Code civil
+
 Art. 640
 II. Recours entre
 héritiers
@@ -11147,12 +11155,6 @@ chargé de la dette lors du partage.
 héritiers contribuent d’ailleurs, sauf stipulation contraire, au
 paiement des dettes en proportion de leur part héréditaire.
 
-158
-
-210
-
-Code civil
-
 Livre quatrième: Des droits réels
 Première partie: De la propriété
 Titre dix-huitième: Dispositions générales
@@ -11161,8 +11163,7 @@ Art. 641
 A. Eléments du
 droit de propriété
 les limites de la loi.
-331
-I. En général
+I. En général331
 2 Il peut la revendiquer contre quiconque la détient sans droit et
 
 repousser toute usurpation.
@@ -11190,6 +11191,20 @@ naturels
 1 Le propriétaire d’une chose l’est également des fruits naturels de
 
 celle-ci.
+
+331
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+332 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
+159
+
+210
+
+Code civil
+
 2 Ces fruits sont les produits périodiques et tout ce que l’usage autorise
 
 à tirer de la chose suivant sa destination.
@@ -11208,19 +11223,6 @@ accessoires, si le contraire n’a été réservé.
 
 la volonté clairement manifestée du propriétaire de la chose principale,
 sont affectés d’une manière durable à l’exploitation, à la jouissance ou
-331
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-332 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-
-159
-
-210
-
-Code civil
-
 à la garde de celle-ci et qu’il y a joints, adaptés ou rattachés pour le
 service de la chose.
 3 Les accessoires ne perdent pas leur qualité lorsqu’ils sont séparés
@@ -11242,7 +11244,8 @@ chose
 I. Copropriété
 copropriétaires.
 1. Rapports entre
-2 Leurs quotes-parts sont présumées égales.
+2
+Leurs quotes-parts sont présumées égales.
 les copropriétaires
 3 Chacun des copropriétaires a les droits et les charges du propriétaire
 
@@ -11254,14 +11257,21 @@ d’utilisation et
 d’administration
 
 1 Les copropriétaires peuvent convenir d’un règlement d’utilisation et
+
 d’administration dérogeant aux dispositions légales et le faire mentionner au registre foncier.
 2 Le règlement ne peut supprimer ou limiter le droit de chaque copro-
 
 priétaire:
-
 333
 
 160
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+210
+
+Code civil
 
 1.
 
@@ -11274,13 +11284,6 @@ et, au besoin, ordonnés par le juge;
 de prendre lui-même, aux frais des copropriétaires, les mesures
 urgentes requises pour préserver la chose d’un dommage
 imminent ou s’aggravant.
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-210
-
-Code civil
 
 Art. 647a334
 3. Actes
@@ -11322,15 +11325,6 @@ a. Nécessaires
 Une décision prise à la majorité de tous les copropriétaires est nécessaire pour les travaux d’entretien, de réparation et de réfection
 qu’exige le maintien de la valeur et de l’utilité de la chose, sauf s’il
 s’agit d’actes d’administration courante que chacun d’eux peut faire.
-Art. 647d337
-
-b. Utiles
-
-1 Les travaux de réfection et de transformation destinés à augmenter la
-
-valeur de la chose ou à améliorer son rendement ou son utilité sont
-décidés à la majorité de tous les copropriétaires représentant en outre,
-leurs parts réunies, plus de la moitié de la chose.
 
 334
 
@@ -11340,8 +11334,6 @@ Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv.
 (RO 1964 989 1001; FF 1962 II 1445).
 336 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
-337 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
 
 161
 
@@ -11349,6 +11341,14 @@ Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv.
 
 Code civil
 
+Art. 647d337
+b. Utiles
+
+1 Les travaux de réfection et de transformation destinés à augmenter la
+
+valeur de la chose ou à améliorer son rendement ou son utilité sont
+décidés à la majorité de tous les copropriétaires représentant en outre,
+leurs parts réunies, plus de la moitié de la chose.
 2 Les modifications ayant pour effet de gêner notablement et durable-
 
 ment, pour un copropriétaire, l’usage ou la jouissance de la chose
@@ -11391,9 +11391,11 @@ qu’ils n’aient unanimement établi d’autres règles à cet égard.
 
 ges foncières, les copropriétaires ne peuvent plus grever la chose ellemême de tels droits.
 
-338
+337
 
 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+338 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
 339 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
@@ -14587,14 +14589,10 @@ droit de se payer sur le prix de l’immeuble.
 nulle toute clause qui autoriserait le créancier à s’approprier
 l’immeuble à défaut de paiement.
 
-3 Si
+3 Si plusieurs immeubles sont constitués en gage pour la même créance, le créancier doit en poursuivre simultanément la réalisation; celleci n’aura toutefois lieu que dans la mesure jugée nécessaire par l’office
+des poursuites.
 
-plusieurs immeubles sont constitués en gage pour la même
-créance, le créancier doit en poursuivre simultanément la réalisation;
-celle-ci n’aura toutefois lieu que dans la mesure jugée nécessaire par
-l’office des poursuites.
 Art. 817
-
 2. Distribution
 du prix
 
@@ -15722,6 +15720,9 @@ créancier gagiste.
 2 L’engagement d’autres papiers-valeurs ne peut avoir lieu que par la
 
 remise du titre muni d’un endossement ou d’une cession.
+3 L’engagement des titres intermédiés est régi exclusivement par la loi
+
+du 3 octobre 2008 sur les titres intermédiés401.402
 Art. 902
 III. Titres
 représentatifs de
@@ -15759,25 +15760,13 @@ sont échues antérieurement.
 2 Lorsque ces prestations accessoires sont représentées par des titres
 
 particuliers, elles ne sont comprises dans le gage, sauf stipulation contraire, que si elles ont été engagées elles-mêmes conformément à la loi.
-Art. 905
-II. Représentation d’actions et
-de parts sociales
-d’une société à
-responsabilité
-limitée données
-en gage 401
 
 401
+402
 
-1 Les actions données en gage sont représentées dans l’assemblée gé-
-
-nérale de la société par l’actionnaire lui-même et non par le créancier
-gagiste.
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+RS 957.1
+Introduit par le ch. 1 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RS 957.1).
 
 227
 
@@ -15785,14 +15774,25 @@ coopérative, du registre du commerce et des raisons de commerce), en vigueur de
 
 Code civil
 
-2 Les parts sociales d’une société à responsabilité limitée données en
+Art. 905
+II. Représentation d’actions et
+de parts sociales
+d’une société à
+responsabilité
+limitée données
+en gage 403
 
-gage sont représentées dans l’assemblée des associés par l’associé luimême et non par le créancier gagiste.402
-Art. 906
+1 Les actions données en gage sont représentées dans l’assemblée
+générale de la société par l’actionnaire lui-même et non par le créancier gagiste.
+
 III. Administration et remboursement
 
 1 Le propriétaire de la créance engagée peut la dénoncer ou en opérer
 
+2 Les parts sociales d’une société à responsabilité limitée données en
+
+gage sont représentées dans l’assemblée des associés par l’associé luimême et non par le créancier gagiste.404
+Art. 906
 le recouvrement et le créancier gagiste a le droit de l’y contraindre, si
 ces mesures sont commandées par l’intérêt d’une bonne gestion.
 2 Le débiteur, avisé du gage, ne peut s’acquitter entre les mains du pro-
@@ -15825,31 +15825,36 @@ temps limité; elle peut être renouvelée.
 2 Elle peut être retirée en tout temps aux prêteurs sur gages qui n’ob-
 
 servent pas les dispositions auxquelles ils sont soumis.
-Art. 909
-B. Prêt sur gages
-I. Constitution
 
-402
+403
 
-228
-
-Le droit de gage est constitué par la remise de la chose contre un reçu.
-
-Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+404 Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+228
 
 210
 
 Code civil
 
-Art. 910
+Art. 909
+B. Prêt sur gages
+I. Constitution
+
+Le droit de gage est constitué par la remise de la chose contre un reçu.
+
 II. Effets
 1. Vente du gage
 
 1 Lorsque le prêt n’est pas remboursé au terme convenu, le créancier
 
+Art. 910
 peut, après avoir préalablement et publiquement sommé le débiteur de
 s’acquitter, faire vendre le gage par les soins de l’autorité compétente.
 2 Le créancier n’a aucune action personnelle contre l’emprunteur.
@@ -15915,10 +15920,10 @@ cantonal
 1 La législation cantonale peut établir d’autres règles pour l’exercice de
 
 la profession de prêteur sur gages.
-2 …403
+2 …405
 
 Chapitre IV: Des lettres de gages
-Art. 916 à 918404
+Art. 916 à 918406
 
 Troisième partie: De la possession et du registre foncier
 Titre vingt-quatrième: De la possession
@@ -15961,11 +15966,11 @@ même ou des moyens qui la font passer en sa puissance.
 
 du possesseur antérieur, en la puissance de l’acquéreur.
 
-403
+405
 
 Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-404 Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage
+406 Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage
 (RS 211.423.4).
 
 230
@@ -16032,6 +16037,13 @@ droit préférable qui l’autoriserait à reprendre la chose au demandeur.
 3 L’action tend à la restitution de la chose et à la réparation du dom-
 
 mage.
+
+231
+
+210
+
+Code civil
+
 Art. 928
 3. Action en
 raison du trouble
@@ -16040,12 +16052,6 @@ de la possession
 1 Le possesseur troublé dans sa possession peut actionner l’auteur du
 
 trouble, même si ce dernier prétend à quelque droit sur la chose.
-231
-
-210
-
-Code civil
-
 2 L’action tend à faire cesser le trouble, à la défense de le causer et à la
 
 réparation du dommage.
@@ -16118,12 +16124,12 @@ volées
 1 Le possesseur auquel une chose mobilière a été volée ou qui l’a per-
 
 due, ou qui s’en trouve dessaisi de quelque autre manière sans sa
-volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.405
+volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.407
 1bis L’action en revendication portant sur des biens culturels au sens de
-l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels406 dont le propriétaire s’est trouvé dessaisi sans sa volonté se
+l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels408 dont le propriétaire s’est trouvé dessaisi sans sa volonté se
 prescrit par un an à compter du moment où le propriétaire a eu
 connaissance du lieu où se trouve l’objet et de l’identité du possesseur,
-mais au plus tard par 30 ans après qu’il en a été dessaisi.407
+mais au plus tard par 30 ans après qu’il en a été dessaisi.409
 2 Lorsque la chose a été acquise dans des enchères publiques, dans un
 
 marché ou d’un marchand d’objets de même espèce, elle ne peut plus
@@ -16161,12 +16167,12 @@ immeubles
 tion du droit et les actions possessoires n’appartiennent qu’à la personne inscrite.
 2 Celle qui a la maîtrise effective de l’immeuble peut toutefois actionner pour cause d’usurpation ou de trouble.
 
-405
+407
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-406 RS 444.1
-407 Introduit par l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels,
+408 RS 444.1
+409 Introduit par l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels,
 en vigueur depuis le 1er juin 2005 (RS 444.1).
 
 233
@@ -16242,13 +16248,13 @@ Code civil
 
 3 Le registre foncier peut être tenu sur papier ou au moyen de l’infor-
 
-matique.408
+matique.410
 4 En cas de tenue informatisée du registre foncier, les données inscrites
 
 produisent des effets juridiques si elles sont correctement enregistrées
 dans le système et si les appareils de l’office du registre foncier en
-permettent la lecture sous forme de chiffres et de lettres par des procédés techniques ou sous forme de plans.409
-Art. 943410
+permettent la lecture sous forme de chiffres et de lettres par des procédés techniques ou sous forme de plans.411
+Art. 943412
 2. Immatriculation
 a. Immeubles
 immatriculés
@@ -16287,7 +16293,7 @@ prévue par la législation cantonale.
 2 Lorsqu’un immeuble immatriculé se transforme en immeuble non
 
 soumis à l’immatriculation, il est éliminé du registre foncier.
-3 …411
+3 …413
 
 Art. 945
 3. Les registres
@@ -16302,15 +16308,15 @@ formes à observer en cas de division d’un immeuble ou de
 réunion de plusieurs fonds sont réglées par une ordonnance du Conseil
 fédéral.
 
-408
+410
 
 Introduit par le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
 en vigueur depuis le 1er janv. 2005 (RS 943.03).
-409 Introduit par le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
+411 Introduit par le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
 en vigueur depuis le 1er janv. 2005 (RS 943.03).
-410 Nouvelle teneur selon le ch. III de la LF du 19 déc. 1963, en vigueur depuis le
+412 Nouvelle teneur selon le ch. III de la LF du 19 déc. 1963, en vigueur depuis le
 1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
-411 Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
+413 Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
 
 235
 
@@ -16372,20 +16378,26 @@ dresser des actes authentiques, les pièces justificatives peuvent être
 remplacées par un recueil des titres, dont les inscriptions ont un caractère d’authenticité.
 Art. 949
 4. Ordonnances
-a. En général412
+a. En général414
+
+414
+
+236
 
 1 Le Conseil fédéral arrête les formulaires du registre foncier, rend les
 
 ordonnances nécessaires et peut prescrire la tenue de registres accessoires.
-2 Les cantons ont le droit d’édicter les dispositions relatives à l’inscription des droits réels sur les immeubles régis par la législation cantonale: la sanction de la Confédération413 demeure réservée.
 
-236
+Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
+électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 210
 
 Code civil
 
-Art. 949a414
+2 Les cantons ont le droit d’édicter les dispositions relatives à l’inscription des droits réels sur les immeubles régis par la législation cantonale: la sanction de la Confédération415 demeure réservée.
+
+Art. 949a416
 b. Tenue informatisée du
 registre foncier
 
@@ -16435,7 +16447,7 @@ la conservation des données à long terme et leur archivage.
 fédéral de la défense, de la protection de la population et des sports
 définissent des modèles de données et des interfaces uniformes pour le
 registre foncier et pour la mensuration cadastrale.
-Art. 950415
+Art. 950417
 5. Mensuration
 officielle
 
@@ -16443,35 +16455,27 @@ officielle
 
 registre foncier s’effectuent sur la base de la mensuration officielle,
 notamment d’un plan du registre foncier.
-2 La loi fédérale du 5 octobre 2007 sur la géoinformation416 fixe les
-exigences qualitatives et techniques applicables à la mensuration
-officielle.
-
-412
-413
-
-414
 
 415
-416
 
-Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
-Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889).
+416 Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889).
 Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
-Nouvelle teneur selon le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation,
+417 Nouvelle teneur selon le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation,
 en vigueur depuis le 1er juillet 2008 (RS 510.62).
-RS 510.62
 
 237
 
 210
 
 Code civil
+
+2 La loi fédérale du 5 octobre 2007 sur la géoinformation418 fixe les
+exigences qualitatives et techniques applicables à la mensuration
+officielle.
 
 Art. 951
 II. Tenue du
@@ -16515,7 +16519,7 @@ ainsi que la surveillance, sont réglés par les cantons.
 2 Les dispositions prises par les cantons, à l’exclusion de celles qui
 
 concernent la nomination et le traitement des fonctionnaires, sont
-soumises à l’approbation de la Confédération.417
+soumises à l’approbation de la Confédération.419
 Art. 954
 3. Emoluments
 
@@ -16531,15 +16535,13 @@ Art. 955
 III. Fonctionnaires
 du registre foncier.
 1. Responsabilité
-2 Ils ont un droit de recours contre les fonctionnaires, les employés et
 
-les autorités de surveillance immédiate qui ont commis une faute.
-3 Ils peuvent exiger une garantie de leurs fonctionnaires et employés.
-
-417
+418
+419
 
 238
 
+RS 510.62
 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369: FF 1988 II 1293).
@@ -16547,6 +16549,11 @@ législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 
 210
 
 Code civil
+
+2 Ils ont un droit de recours contre les fonctionnaires, les employés et
+
+les autorités de surveillance immédiate qui ont commis une faute.
+3 Ils peuvent exiger une garantie de leurs fonctionnaires et employés.
 
 Art. 956
 2. Surveillance
@@ -16564,15 +16571,15 @@ ou à produire.
 ciales.
 Art. 957
 3. Mesures
-disciplinaires418
+disciplinaires420
 
 1 L’autorité cantonale de surveillance punit disciplinairement les fonc-
 
 tionnaires et employés qui contreviennent, intentionnellement ou par
-négligence, aux devoirs de leur charge.419
+négligence, aux devoirs de leur charge.421
 2 Ces peines sont le blâme, l’amende jusqu’à 1000 francs ou, dans les
 
-cas graves, la révocation.420
+cas graves, la révocation.422
 3 Les poursuites pénales demeurent réservées.
 
 Art. 958
@@ -16608,19 +16615,13 @@ foncier dans les cas expressément prévus par la loi.
 2 Ils deviennent ainsi opposables à tout droit postérieurement acquis
 
 sur l’immeuble.
-Art. 960
-1 Les restrictions apportées au droit d’aliéner certains immeubles peub. Restrictions
-du droit d’aliéner
-
-vent être annotées, lorsqu’elles résultent:
-
-418
+420
 
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-419 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+421 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-420 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+422 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
 239
@@ -16629,13 +16630,18 @@ Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 
 Code civil
 
+Art. 960
+1 Les restrictions apportées au droit d’aliéner certains immeubles peub. Restrictions
+du droit d’aliéner
+
+vent être annotées, lorsqu’elles résultent:
 1.
 
 d’une décision officielle, rendue pour la conservation de droits
 litigieux ou de prétentions exécutoires;
 
-2.421 d’une saisie;
-3.422 d’actes juridiques dont la loi autorise l’annotation, tels que la
+2.423 d’une saisie;
+3.424 d’actes juridiques dont la loi autorise l’annotation, tels que la
 substitution fidéicommissaire.
 2 Ces restrictions deviennent, par l’effet de leur annotation, opposables
 
@@ -16662,7 +16668,7 @@ tard, devient opposable aux tiers dès la date de l’inscription provisoire.
 
 tion provisoire, si le droit allégué lui paraît exister; il détermine exactement la durée et les effets de l’inscription et il fixe, le cas échéant, un
 délai dans lequel le requérant fera valoir son droit en justice.
-Art. 961a423
+Art. 961a425
 d. Inscription
 de droits de
 rang postérieur
@@ -16677,17 +16683,17 @@ droit public
 Art. 962
 trictions de la propriété fondées sur le droit public, telles que celles
 résultant d’un plan d’alignement et autres semblables.
-2 La sanction de la Confédération424 demeure réservée.
+2 La sanction de la Confédération426 demeure réservée.
 
-421
+423
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-422 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+424 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-423 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+425 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
-424 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+426 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
 
@@ -16785,11 +16791,11 @@ obligatoires
 tions auxquelles il procède sans qu’ils aient été prévenus; il avise en
 particulier de l’acquisition de la propriété par un tiers les titulaires dont
 le droit de préemption est annoté au registre foncier ou existe en vertu
-de la loi et ressort du registre foncier.425
+de la loi et ressort du registre foncier.427
 2 Les délais pour attaquer ces opérations courent dès que les intéressés
 
 ont été avisés.
-Art. 970426
+Art. 970428
 C. Publicité du
 registre foncier
 I. Communication de renseignements et
@@ -16820,7 +16826,7 @@ faisant, il tient compte de la protection de la personnalité.
 4 Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription
 
 portée au registre foncier.
-Art. 970a427
+Art. 970a429
 II. Publications
 
 1 Les cantons peuvent prévoir que les acquisitions de propriété immo-
@@ -16831,13 +16837,13 @@ bilière sont publiées.
 mariage ou de liquidation du régime, la contre-prestation n’est pas
 publiée.
 
-425
+427
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
-426 Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
+428 Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
-427 Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889).
+429 Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889).
 Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
@@ -16886,7 +16892,7 @@ son acquisition.
 2 Cette disposition ne s’applique pas aux limites des immeubles com-
 
 pris dans les territoires en mouvement permanent désignés comme tels
-par les cantons.428
+par les cantons.430
 Art. 974
 3. A l’égard des 1 Lorsqu’un droit réel a été inscrit indûment, l’inscription ne peut être
 tiers de mauvaise
@@ -16904,7 +16910,7 @@ modification
 I. Inscription
 irrégulière
 
-428
+430
 
 1 Celui dont les droits réels ont été lésés par une inscription faite ou
 
@@ -16923,7 +16929,7 @@ Code civil
 2 Demeurent réservés les droits acquis aux tiers de bonne foi par l’ins-
 
 cription, ainsi que tous dommages-intérêts.
-Art. 976429
+Art. 976431
 II. Extinction
 du droit inscrit
 
@@ -16972,7 +16978,7 @@ en vigueur à l’époque où ces actes ont eu lieu.
 3 Au contraire, les faits postérieurs au 1er janvier 1912 sont régis par le
 présent code, sous réserve des exceptions prévues par la loi.
 
-429
+431
 
 244
 
@@ -17032,7 +17038,8 @@ tions de la présente loi.
 
 les personnes qui, à teneur de l’ancienne loi, étaient
 capables d’exercer leurs droits civils lors de l’entrée en vigueur de la
-loi nouvelle, mais qui ne le seraient plus à teneur de celle-ci, ne subissent aucune diminution de leur capacité.
+loi nouvelle, mais qui ne le seraient plus à teneur de celle-ci, ne
+subissent aucune diminution de leur capacité.
 Art. 6
 vigueur du code civil.
 
@@ -17051,7 +17058,7 @@ règles de ce code, sauf à imputer le temps qui s’est écoulé dans l’inter
 
 Code civil
 
-Art. 6a430
+Art. 6a432
 IIa. Banque de
 données centrale
 de l’état civil
@@ -17062,12 +17069,12 @@ tenue informatisée des registres.
 2 La Confédération prend en charge les frais d’investissement, jusqu’à
 
 concurrence de 5 millions de francs.
-Art. 6b431
+Art. 6b433
 1 Les sociétés organisées corporativement et les établissements ou les
 III. Personnes
 morales
 fondations qui ont acquis la personnalité en vertu de la loi ancienne la
-432
+434
 1. En général
 
 conservent sous l’empire du présent code, même s’ils ne pouvaient
@@ -17083,35 +17090,35 @@ leur qualité de personnes morales.
 3 L’étendue de la personnalité est déterminée dans tous les cas par la
 
 loi nouvelle, aussitôt après l’entrée en vigueur du présent code.
-Art. 6c433
+Art. 6c435
 2. Comptabilité
 et organe de
 révision
 
-Les dispositions de la modification du 16 décembre 2005434 concernant la comptabilité et l’organe de révision sont applicables dès
+Les dispositions de la modification du 16 décembre 2005436 concernant la comptabilité et l’organe de révision sont applicables dès
 l’exercice qui commence avec l’entrée en vigueur de la présente loi ou
 qui la suit.
-Art. 7435
+Art. 7437
 
 C. Droit de la
 famille
 I. Mariage
 
-430
-431
 432
-
 433
-
 434
+
 435
+
 436
+437
+438
 
 246
 
 1 Le mariage est régi par le nouveau droit dès l’entrée en vigueur de la
 
-loi fédérale du 26 juin 1998436.
+loi fédérale du 26 juin 1998438.
 
 Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
 civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
@@ -17139,14 +17146,14 @@ l’entrée en vigueur du nouveau droit, les mariages entachés
 d’une cause de nullité selon l’ancien droit ne peuvent être annulés
 qu’en vertu du nouveau droit, le temps qui s’est écoulé avant cette date
 étant pris en compte pour le calcul des délais.
-Art. 7a437
+Art. 7a439
 
 Ibis. Divorce
 1. Principe
 
 1 Le divorce est régi par le nouveau droit dès l’entrée en vigueur de la
 
-loi fédérale du 26 juin 1998438.
+loi fédérale du 26 juin 1998440.
 2 La loi ne rétroagit pas à l’égard des mariages valablement dissous en
 
 conformité avec l’ancien droit; les nouvelles dispositions sur l’exécution sont applicables aux rentes et aux indemnités en capital destinées
@@ -17155,14 +17162,14 @@ conformité avec l’ancien droit; les nouvelles dispositions sur l’exécution
 
 est régie par l’ancien droit, sous réserve des dispositions relatives aux
 enfants et à la procédure.
-Art. 7b439
+Art. 7b441
 2. Procès en
 divorce pendants
 
 1 Les procès en divorce pendants qui doivent être jugés par une ins-
 
 tance cantonale sont soumis au nouveau droit dès l’entrée en vigueur
-de la loi fédérale du 26 juin 1998440.
+de la loi fédérale du 26 juin 1998442.
 2 Les parties peuvent présenter de nouvelles conclusions sur les ques-
 
 tions touchées par la modification du droit applicable; les points du
@@ -17173,21 +17180,21 @@ encore ouvertes qu’ils justifient une appréciation globale.
 
 quée a été prononcée avant l’entrée en vigueur de la loi fédérale du
 26 juin 1998; il en va de même en cas de renvoi à l’autorité cantonale.
-Art. 7c441
+Art. 7c443
 3. Délai de
 séparation dans
 les procès en
 divorce pendants
 
-437
-438
 439
 440
 441
 442
+443
+444
 
 Dans les procès en divorce pendants lors de l’entrée en vigueur de la
-modification du 19 décembre 2003442 dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
+modification du 19 décembre 2003444 dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
 
 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
 (RO 1999 1118 1142; FF 1996 I 1).
@@ -17205,7 +17212,7 @@ RO 2004 2161
 
 Code civil
 
-Art. 8443
+Art. 8445
 Iter. Effets
 généraux du
 mariage
@@ -17213,7 +17220,7 @@ mariage
 
 Les effets généraux du mariage, sont régis par le nouveau droit, dès
 l’entrée en vigueur de la loi fédérale du 5 octobre 1984.
-Art. 8a 444
+Art. 8a 446
 
 2. Nom
 
@@ -17221,7 +17228,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi
 nouvelle, la femme qui s’est mariée sous l’ancien droit peut déclarer à
 l’officier de l’état civil vouloir faire précéder le nom de famille du
 nom qu’elle portait avant le mariage.
-Art. 8b 445
+Art. 8b 447
 
 3. Droit de cité
 
@@ -17229,7 +17236,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi
 nouvelle, la femme suisse qui s’est mariée sous l’ancien droit peut
 déclarer à l’autorité compétente de son ancien canton d’origine vouloir
 reprendre le droit de cité qu’elle possédait lorsqu’elle était célibataire.
-Art. 9 446
+Art. 9 448
 
 II. Régime
 matrimonial des
@@ -17246,19 +17253,19 @@ matrimonial des
 époux mariés
 après le
 1er janvier
-1912448
+1912450
 1. En général
 
 1 Le régime matrimonial des époux mariés à l’entrée en vigueur de la
 
-Art. 9a 447
+Art. 9a 449
 
-443
-444
 445
 446
 447
 448
+449
+450
 
 248
 
@@ -17285,7 +17292,7 @@ Pour l’application du droit transitoire, voir aussi les anciennes dispositions
 
 Code civil
 
-Art. 9b 449
+Art. 9b 451
 2. Passage de
 l’union des biens
 au régime de la
@@ -17304,14 +17311,14 @@ nouvelle; les biens réservés constitués par contrat de mariage deviennent des
 3 La femme reprend la propriété de ses apports passés dans la propriété
 
 du mari ou, à défaut, exerce la récompense correspondante.
-Art. 9c450
+Art. 9c452
 b. Privilèges
 
 Les dispositions de l’ancienne loi sur la créance de la femme du chef
 de ses apports non représentés dans l’exécution forcée contre le mari
 demeurent applicables pendant dix ans dès l’entrée en vigueur de la loi
 nouvelle.
-Art. 9d451
+Art. 9d453
 
 c. Liquidation du 1 Après l’entrée en vigueur de la loi nouvelle, la liquidation se fait
 régime sous
@@ -17329,7 +17336,7 @@ conformément aux dispositions de l’ancienne loi.
 3 Si un régime matrimonial est dissous par suite de l’admission d’une
 
 demande formée avant l’entrée en vigueur de la loi nouvelle, la liquidation a aussi lieu conformément à la loi ancienne.
-Art. 9e452
+Art. 9e454
 3. Maintien de
 l’union des biens
 
@@ -17337,15 +17344,15 @@ l’union des biens
 
 sans l’avoir modifié par contrat de mariage, peuvent, par une déclaration écrite commune présentée au préposé au registre des régimes
 
-449
+451
 
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-450 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122 153 art. 1; FF 1979 II 1179).
-451 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122 153 art. 1; FF 1979 II 1179).
 452 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122 153 art. 1; FF 1979 II 1179).
+453 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122 153 art. 1; FF 1979 II 1179).
+454 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 249
@@ -17363,7 +17370,7 @@ avoir connaissance.
 3 Les biens réservés des époux sont désormais soumis aux dispositions
 
 sur la séparation de biens de la loi nouvelle.
-Art. 9f453
+Art. 9f455
 4. Maintien de la
 séparation de
 biens légale
@@ -17372,7 +17379,7 @@ ou judiciaire
 Les époux qui étaient placés sous le régime de la séparation de biens
 légale ou judiciaire sont désormais soumis aux dispositions nouvelles
 sur la séparation de biens.
-Art. 10454
+Art. 10456
 
 5. Contrats
 de mariage
@@ -17391,7 +17398,7 @@ sur la séparation de biens de la loi nouvelle.
 
 dans le régime de l’union des biens ne peuvent porter atteinte à la
 réserve des enfants non communs et de leurs descendants.
-Art. 10a455
+Art. 10a457
 b. Effets à
 l’égard des tiers
 
@@ -17403,13 +17410,13 @@ en avoir connaissance.
 les époux sont désormais soumis dans leurs rapports avec eux au
 régime de la participation aux acquêts.
 
-453
+455
 
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-454 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+456 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-455 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+457 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 250
@@ -17418,7 +17425,7 @@ Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv.
 
 Code civil
 
-Art. 10b456
+Art. 10b458
 c. Soumission au
 droit nouveau
 
@@ -17431,7 +17438,7 @@ de la participation aux acquêts.
 
 désormais à la somme des bénéfices des deux époux, sauf convention
 contraire dans un contrat de mariage.
-Art. 10c457
+Art. 10c459
 d. Séparation de
 biens conventionnelle de
 l’ancien droit
@@ -17439,7 +17446,7 @@ l’ancien droit
 Les époux qui avaient adopté par contrat de mariage le régime de la
 séparation de biens sont désormais soumis au régime de la séparation
 de la loi nouvelle.
-Art. 10d458
+Art. 10d460
 
 e. Contrats de
 mariage conclus
@@ -17451,7 +17458,7 @@ loi nouvelle
 Les contrats de mariage conclus avant l’entrée en vigueur de la loi
 fédérale du 5 octobre 1984 et qui ne doivent produire effet que sous le
 nouveau droit ne sont pas soumis à l’approbation de l’autorité tutélaire.
-Art. 10e459
+Art. 10e461
 
 f. Registre des
 régimes
@@ -17462,17 +17469,17 @@ matrimoniaux
 nouvelle inscription ne sera faite dans le registre des régimes matrimoniaux.
 2 Le droit de consulter le registre demeure garanti.
 
-Art. 11460
+Art. 11462
 6. Règlement des
 dettes en cas de
 liquidation
 matrimoniale
 
-456
-457
 458
 459
 460
+461
+462
 
 Lorsque, dans une liquidation matrimoniale consécutive à l’entrée en
 vigueur de la loi nouvelle, le règlement d’une dette ou la restitution
@@ -17497,7 +17504,7 @@ Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
 
 Code civil
 
-Art. 11a461
+Art. 11a463
 7. Protection des
 créanciers
 
@@ -17505,7 +17512,7 @@ Les dispositions relatives au changement de régime matrimonial sont
 applicables, pour la protection des créanciers, aux modifications
 déterminées par l’entrée en vigueur de la loi fédérale du 5 octobre
 1984.
-Art. 12462
+Art. 12464
 
 III. La filiation
 en général
@@ -17524,7 +17531,7 @@ de l’autorité parentale.
 
 sion prise par l’autorité selon le droit précédemment en vigueur
 demeure en force après l’entrée en vigueur de la présente loi.
-Art. 12a463
+Art. 12a465
 IIIbis. Adoption
 1. Maintien de
 l’ancien droit
@@ -17532,7 +17539,7 @@ l’ancien droit
 1 L’adoption prononcée avant l’entrée en vigueur des nouvelles dispo-
 
 sitions de la loi fédérale du 30 juin 1972 modifiant le code civil
-demeure soumise au droit entré en vigueur le 1er janvier 1912464; les
+demeure soumise au droit entré en vigueur le 1er janvier 1912466; les
 consentements qui, selon ce droit, ont été donnés valablement restent
 valables dans tous les cas.
 2 Les personnes âgées de moins de 20 ans au moment de l’entrée en
@@ -17540,14 +17547,14 @@ vigueur de la loi fédérale du 7 octobre 1994 peuvent encore, même si
 elles ont accédé à la majorité, être adoptées selon les dispositions
 applicables aux adoptions de mineurs, pour autant que la demande soit
 déposée dans les deux ans qui suivent l’entrée en vigueur de la loi
-fédérale et avant leur vingtième anniversaire.465
+fédérale et avant leur vingtième anniversaire.467
 
-461
-462
 463
 464
-
 465
+466
+
+467
 
 252
 
@@ -17569,7 +17576,7 @@ Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv.
 
 Code civil
 
-Art. 12b466
+Art. 12b468
 2. Soumission au 1 L’adoption d’une personne mineure, prononcée en vertu de l’ancien
 nouveau droit
 
@@ -17583,7 +17590,7 @@ cette demande.
 3 Les nouvelles dispositions s’appliquent à la procédure de demande;
 
 le consentement des parents n’est pas nécessaire.
-Art. 12c467
+Art. 12c469
 3. Adoption de
 personnes
 majeures ou
@@ -17602,7 +17609,7 @@ applicables.
 
 requête doit être présentée dans les cinq ans dès l’entrée en
 vigueur des nouvelles dispositions.
-Art. 12cbis 468
+Art. 12cbis 470
 
 4. Activité
 d’intermédiaire
@@ -17613,19 +17620,17 @@ d’adoption
 
 matière d’activité d’intermédiaire en vue d’adoption restent valables
 jusqu’à leur expiration.
-2 L’autorité
-
-cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les
+2 L’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les
 procédures d’autorisation déposés dans les cinq années précédant
 l’entrée en vigueur de la modification du 22 juin 2001.
 
-466
+468
 
 Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
-467 Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+469 Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
-468 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
+470 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
 sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale,
 en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
@@ -17635,14 +17640,14 @@ en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 Code civil
 
-Art. 12d469
+Art. 12d471
 IIIter. Contestation de la
 légitimation
 
 Les dispositions de la présente loi relatives à la contestation de la
 reconnaissance après mariage des père et mère s’appliquent par analogie à la contestation d’une légitimation intervenue selon le droit
 précédemment en vigueur.
-Art. 13470
+Art. 13472
 
 IV. Action en
 paternité
@@ -17655,7 +17660,7 @@ jugée d’après celle-ci.
 2 Les effets survenus jusqu’à l’entrée en vigueur de la loi nouvelle se
 
 déterminent d’après la loi ancienne.
-Art. 13a471
+Art. 13a473
 2. Nouvelles
 actions
 
@@ -17670,7 +17675,7 @@ nouvelle.
 
 blable que celle d’un tiers, les prétentions futures de l’enfant à des
 contributions d’entretien s’éteignent.
-Art. 13b472
+Art. 13b474
 IVbis. Délai pour
 agir en constatation ou en
 contestation des
@@ -17680,15 +17685,15 @@ filiation
 Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi
 fédérale du 7 octobre 1994 peut, dans tous les cas, intenter pendant une
 année encore une action en constatation ou en contestation des rapports de filiation.
-Art. 13c473
+Art. 13c475
 
 IVter. Aliments
 
-469
-470
 471
 472
 473
+474
+475
 
 254
 
@@ -17724,7 +17729,7 @@ modifiée par les autorités de tutelle selon les règles du droit nouveau.
 
 plus admissibles à teneur de la loi nouvelle doivent prendre fin; elles
 subsistent toutefois jusqu’à ce qu’elles aient été levées.
-Art. 14a474
+Art. 14a476
 VI. Privation de
 liberté à des fins
 d’assistance
@@ -17772,7 +17777,7 @@ mode de disposer est régie par le présent code à l’égard de toutes les
 dispositions pour cause de mort dont l’auteur est décédé après l’entrée
 en vigueur de la loi nouvelle.
 
-474
+476
 
 Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
 (RO 1980 31 35; FF 1977 III 1).
@@ -17823,7 +17828,7 @@ vigueur de celle-ci.
 
 sur le délai de la loi nouvelle, lorsqu’une prescription qu’elle admet
 aussi a commencé à courir sous l’empire de l’ancienne loi.
-Art. 20475
+Art. 20477
 IV. Droits de
 propriété
 spéciaux
@@ -17831,7 +17836,7 @@ spéciaux
 dans le fonds
 d’autrui
 
-475
+477
 
 256
 
@@ -17849,7 +17854,7 @@ Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
 
 Code civil
 
-Art. 20bis 476
+Art. 20bis 478
 2. Propriété par
 étages
 a. Originaire
@@ -17858,7 +17863,7 @@ La propriété par étages régie par l’ancien droit cantonal est soumise
 aux dispositions nouvelles, même si les étages ou parties d’étages ne
 constituent pas des appartements ou des locaux commerciaux formant
 un tout.
-Art. 20ter 477
+Art. 20ter 479
 
 b. Transformée
 
@@ -17869,7 +17874,7 @@ par la loi entrée en vigueur le 1er janvier 1912.
 2 Cette mesure aura effet dès que les inscriptions au registre foncier
 
 auront été modifiées en conséquence.
-Art. 20quater 478
+Art. 20quater 480
 c. Epuration des
 registres fonciers
 
@@ -17902,13 +17907,13 @@ sens de la loi nouvelle.
 thécaires actuels seront dressés à nouveau, dans un délai déterminé,
 conformément aux dispositions du présent code.
 
-476
+478
 
 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
-477 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+479 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
-478 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+480 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
 (RO 1964 989 1001; FF 1962 II 1445).
 
 257
@@ -18014,7 +18019,7 @@ vigueur du code; les droits particuliers garantis au créancier demeurent
 réservés.
 2 Les
 
-cantons peuvent établir des dispositions transitoires complémentaires.479
+cantons peuvent établir des dispositions transitoires complémentaires.481
 
 Art. 31
 1 Les règles du code civil restreignant d’après la valeur estimative des
@@ -18040,7 +18045,7 @@ les cantons n’en établiront pas de nouvelles.
 
 applicable à la charge maximale prévue pour les hypothèques conventionnelles grevant des immeubles ruraux.
 
-479
+481
 
 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
@@ -18066,7 +18071,7 @@ gage de la loi ancienne est assimilée à l’une des formes de la loi nouvelle.
 2 Le présent code s’applique dès son entrée en vigueur aux gages
 
 immobiliers pour lesquels l’assimilation a été prévue.
-3 …480
+3 …482
 
 Art. 34
 VII. Gage
@@ -18111,7 +18116,7 @@ de la loi ancienne sont régis par le code civil.
 Art. 37
 IX. Possession
 
-480
+482
 
 260
 
@@ -18132,23 +18137,24 @@ foncier
 
 1 Le Conseil fédéral fixe le calendrier de l’introduction du registre
 
-foncier après consultation des cantons. Il peut déléguer cette compétence au département ou à l’office compétent.481
-2 …482
+foncier après consultation des cantons. Il peut déléguer cette compétence au département ou à l’office compétent.483
+2 …484
 
-Art. 39483
+Art. 39485
 2. Mensuration
 officielle
 a. …
+
+Art. 40
 b. Introduction
 du registre
 foncier avant la
 mensuration
 
-Art. 40
 1 La mensuration du sol précédera, dans la règle, l’introduction du
 
 registre foncier.
-2 Toutefois, et avec l’assentiment de la Confédération484, le registre
+2 Toutefois, et avec l’assentiment de la Confédération486, le registre
 
 foncier pourra être introduit auparavant, s’il existe un état des immeubles suffisamment exact.
 Art. 41
@@ -18157,11 +18163,11 @@ mensuration et
 l’introduction du
 registre foncier
 
-1 …485
+1 …487
 2 La mensuration du sol et l’introduction du registre foncier pourront
 
 avoir lieu successivement dans les différentes parties du canton.
-Art. 42486
+Art. 42488
 Art. 43
 
 3. Inscription des 1 Lors de l’introduction du registre foncier, les droits réels antérieuredroits réels
@@ -18172,13 +18178,13 @@ l’inscription
 
 naître et inscrire.
 
-481
-482
 483
 484
-
 485
 486
+
+487
+488
 
 Nouvelle teneur selon le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation,
 en vigueur depuis le 1er juillet 2008 (RS 510.62).
@@ -18217,7 +18223,7 @@ bonne foi aux énonciations du registre foncier.
 
 plète, après sommation publique et à partir d’une date déterminée, de
 tous les droits réels non inscrits au registre foncier.
-Art. 45487
+Art. 45489
 4. Droits réels
 abolis
 
@@ -18259,11 +18265,12 @@ droit cantonal
 
 1 Dès que les dispositions concernant les droits réels seront en vigueur
 
-487
+Art. 48
+
+489
 
 262
 
-Art. 48
 et avant l’introduction du registre foncier, les cantons pourront désigner les formalités susceptibles de produire immédiatement les effets
 
 Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
@@ -18340,14 +18347,14 @@ Code civil
 2 Ils sont tenus de les établir, et ils peuvent le faire, à titre provisoire,
 
 dans des ordonnances d’exécution toutes les fois que les règles complémentaires du droit cantonal sont nécessaires pour l’application du
-code civil.488
+code civil.490
 3 Les règles cantonales portant sur le droit de la filiation, de la tutelle
 
 et des registres, ainsi que celles qui touchent à la rédaction d’actes
-authentiques sont soumises à l’approbation de la Confédération.489
+authentiques sont soumises à l’approbation de la Confédération.491
 4 Les règles cantonales relatives aux autres dispositions du code civil
 
-ne sont approuvées que si elles sont établies à la suite d’une modification du droit fédéral.490
+ne sont approuvées que si elles sont établies à la suite d’une modification du droit fédéral.492
 Art. 53
 II. Règles
 établies par le
@@ -18387,15 +18394,15 @@ authentique.
 2 Ils établissent également les règles à suivre pour la rédaction des
 
 actes authentiques dans une langue étrangère.
-488
+490
 
 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
-489 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+491 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
-490 Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+492 Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
 
@@ -18405,7 +18412,7 @@ législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 
 
 Code civil
 
-Art. 56 491
+Art. 56 493
 E. Concessions
 hydrauliques
 
@@ -18414,39 +18421,39 @@ hydrauliques, jusqu’à ce que la Confédération ait légiféré dans ce
 domaine:
 Les concessions octroyées sur des eaux publiques pour trente ans au
 moins ou pour une durée indéterminée, sans être constituées en servitudes au profit d’un fonds, peuvent être immatriculées au registre foncier à titre de droits distincts et permanents.
-Art. 57492
+Art. 57494
 
 F. à H. …
 
-Art. 58493
+Art. 58495
 J. Poursuite pour
 dettes et faillite
 
-La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite494 est modifiée comme suit à partir de l’entrée en vigueur du présent code:
-…495
-Art. 59496
+La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite496 est modifiée comme suit à partir de l’entrée en vigueur du présent code:
+…497
+Art. 59498
 
 K. Application
 du droit suisse et
 du droit étranger
 
-1 La loi fédérale du 25 juin 1891497 sur les rapports de droit civil des
+1 La loi fédérale du 25 juin 1891499 sur les rapports de droit civil des
 
 citoyens établis ou en séjour continue à régir les Suisses à l’étranger et
 les étrangers en Suisse, ainsi que les conflits de lois cantonales.
-2 …498
+2 …500
 
-491
-492
 493
-
 494
 495
+
 496
-
 497
-
 498
+
+499
+
+500
 
 Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces
 hydrauliques (RS 721.80).
@@ -18472,11 +18479,11 @@ Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
 
 Code civil
 
-3 La loi fédérale du 25 juin 1891499 est complétée comme suit:
+3 La loi fédérale du 25 juin 1891501 est complétée comme suit:
 
 Art. 7a à 7i
 …
-Art. 60500 501
+Art. 60502 503
 L. Droit civil
 fédéral abrogé
 
@@ -18485,16 +18492,16 @@ fédéral abrogé
 les dispositions contraires des lois civiles fédérales.
 2 Sont notamment abrogés:
 
-La loi fédérale du 24 décembre 1874502 concernant l’état civil, la tenue
+La loi fédérale du 24 décembre 1874504 concernant l’état civil, la tenue
 des registres qui s’y rapportent et le mariage;
-La loi fédérale du 22 juin 1881503 sur la capacité civile;
-Le code fédéral des obligations du 14 juin 1881504.
+La loi fédérale du 22 juin 1881505 sur la capacité civile;
+Le code fédéral des obligations du 14 juin 1881506.
 3 Demeurent en vigueur les lois spéciales concernant les chemins de
 
 fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même
 que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code
-fédéral du 14 juin 1881505.
-Art. 61506
+fédéral du 14 juin 1881507.
+Art. 61508
 M. Dispositions
 finales
 
@@ -18504,16 +18511,16 @@ finales
 mettre en vigueur avant cette date l’une ou l’autre des dispositions du
 présent code.
 
-499
-
-500
-
 501
+
 502
+
 503
 504
 505
 506
+507
+508
 
 266
 
@@ -18537,7 +18544,7 @@ Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation
 
 Code civil
 
-Teneur des anciennes dispositions du titre sixième507
+Teneur des anciennes dispositions du titre sixième509
 Titre sixième: Du régime matrimonial
 Chapitre premier: Dispositions générales
 Art. 178
@@ -18596,7 +18603,7 @@ I. Séparation de
 biens légale
 faillite.
 
-507
+509
 
 RS 2 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9a et s. du
 tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
@@ -18924,7 +18931,7 @@ temps sur l’état des biens par elle apportés.
 2 La femme peut en tout temps requérir des sûretés du mari.
 3 L’action révocatoire de la loi fédérale du 11 avril 1889 sur la pour-
 
-suite pour dettes et la faillite508 demeure réservée.
+suite pour dettes et la faillite510 demeure réservée.
 Art. 206
 D. Dettes
 I. Responsabilité
@@ -18948,7 +18955,7 @@ II. Responsabilité de la femme
 1. Sur tous ses
 biens
 
-508
+510
 
 272
 
@@ -19041,9 +19048,9 @@ Art. 211
 
 moitié de ses apports par la reprise de ceux-ci ou garantie dans la
 même mesure par des sûretés, obtient un privilège conformément à la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite509
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite511
 pour le reste de cette moitié.
-509
+511
 
 RS 281.1
 
@@ -19241,7 +19248,7 @@ de la femme
 1 La femme peut, dans la faillite du mari ou la saisie faite sur les biens
 
 de la communauté, réclamer le montant de ses apports; elle jouit, pour
-la moitié de cette créance, d’un privilège conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite510.
+la moitié de cette créance, d’un privilège conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite512.
 2 Sont nulles la cession de ce privilège et la renonciation qui pourrait y
 être faite au profit de certains créanciers.
 
@@ -19262,7 +19269,7 @@ successoraux de l’autre époux.
 communauté plus de droits que ceux qui lui appartiendraient en cas de
 divorce.
 
-510
+512
 
 276
 
