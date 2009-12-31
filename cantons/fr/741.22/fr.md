@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/18101/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -61,16 +61,17 @@ Horaire
 1 L’horaire de travail peut varier selon les saisons. En moyenne annuelle, il
 
 correspond à quarante-deux heures par semaine.
-
 2 Au début de la saison hivernale, un tableau fixant les horaires de travail
 
 et des services spéciaux est établi et communiqué aux surveillants rattachés
 à la centrale, aux chefs d’intervention et aux intervenants.
 3 L’horaire de travail et des services spéciaux est approuvé par le chef de la
 section, sur la proposition des responsables concernés.
+4 Le travail accompli la nuit entre 20 heures et 6 heures est compensé
+conformément à l’article 47a RPers. L’article 4 reste réservé.
 Art. 4
 Heures supplémentaires
-1 Sont considérées comme heures supplémentaires accomplies lors de
+Sont considérées comme heures supplémentaires accomplies lors de
 circonstances extraordinaires (art. 140 RPers) :
 a) les heures effectuées en sus de l’horaire de travail à la suite d’un rappel
 au lieu de travail ;
@@ -81,6 +82,8 @@ permanence ou de surveillance hivernaux.
 raison d’une heure et demie pour une heure de travail ; à défaut de
 compensation, elles donnent droit à une rémunération à raison de 150 % du
 taux horaire.
+1
+
 Art. 5
 
 Dates des vacances et de la compensation des heures
@@ -88,8 +91,6 @@ supplémentaires
 1 Les dates des vacances et de la compensation des heures supplémentaires
 sont fixées sur le préavis des chefs de centres ou des contrôleurs des
 routes, compte tenu des désirs du personnel. Toutefois, selon les nécessités
-de l’organisation du travail, le chef ERN, les chefs de centres ou les
-contrôleurs peuvent imposer des dates.
 
 2
 
@@ -97,9 +98,9 @@ Personnel d'entretien des routes – O
 
 741.22
 
-2
-
-Afin que les heures de repos soient respectées, les heures
+de l’organisation du travail, le chef ERN, les chefs de centres ou les
+contrôleurs peuvent imposer des dates.
+2 Afin que les heures de repos soient respectées, les heures
 supplémentaires des chauffeurs doivent être compensées dès leur
 accomplissement.
 Art. 6
@@ -124,7 +125,6 @@ c) Service de permanence de nuit
 1 Le personnel ERN peut être tenu d’accomplir une partie de son horaire
 
 ordinaire la nuit, au centre.
-
 2 Lorsque le personnel ERN accomplit une période de service de nuit (du
 
 lundi soir au lundi matin suivant), son congé hebdomadaire tombe le lundi
@@ -182,7 +182,6 @@ Véhicule de service
 1 Les conducteurs de véhicules de service sont tenus de suivre strictement
 
 les règles de la circulation et les directives de service.
-
 2 Les conducteurs et utilisateurs de machines et engins (p. ex chasse-neige,
 
 saleuse) sont tenus de suivre scrupuleusement les instructions et normes
