@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordonnance de l'Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires (OMAP)"
 short: "OMAP"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20080401-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance de l’Assemblée fédérale
 relative à la loi sur les moyens alloués aux parlementaires
 (OMAP)1
-du 18 mars 1988 (Etat le 1er avril 2008)
+du 18 mars 1988 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 14 de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires
@@ -371,7 +371,11 @@ Art. 1025
 
 Contributions aux groupes
 
-Le montant de base s’élève à 94 500 francs, celui par député à 17 500 francs26.
+1 Le montant de base s’élève à 144 500 francs, celui par député à 26 800 francs.
+2 Chaque année, au plus tard à la fin du mois de mars, les groupes remettent un
+
+rapport à la Délégation administrative sur l’utilisation des contributions reçues au
+cours de l’exercice précédent.
 Art. 11
 
 Frais de représentation; experts
@@ -381,13 +385,13 @@ Frais de représentation; experts
 tion.
 1 Les experts et autres personnes consultés par les commissions ou les délégations
 reçoivent en règle générale les mêmes indemnités que les députés, à moins qu’ils ne
-donnent des renseignements dans leur propre intérêt.27 Les honoraires versés pour
+donnent des renseignements dans leur propre intérêt.26 Les honoraires versés pour
 des expertises et des consultations régulières sont fixés par contrat écrit; il est tenu
 compte en l’occurrence du travail effectif, des difficultés rencontrées et de
 l’importance du mandat donné. Les tarifs comparables des associations professionnelles sont pris en considération. La Délégation administrative peut fixer d’autres
-indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.28
+indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.27
 
-Art. 1229
+Art. 1228
 
 Restrictions
 
@@ -406,14 +410,11 @@ moins.
 26
 27
 28
-29
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
-Nouveaux montants selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1217
-1218; FF 2008 117 129)
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 11 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6571; FF 2009 5583 5591).
 Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1219 1220;
 FF 2008 117 129).
 Nouvelle teneur de la phrase selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008
@@ -423,23 +424,23 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vi
 
 O de l'Ass. féd. relative à la loi sur les moyens alloués aux parlementaires
 
-Art. 1330
+Art. 1329
 
 171.211
 
 Référendum; entrée en vigueur
 
-1 Le présent arrêté est de portée générale31; toutefois, en vertu de l’art. 14, al. 1, de la
+1 Le présent arrêté est de portée générale30; toutefois, en vertu de l’art. 14, al. 1, de la
 
-loi du 18 mars 1988 sur les indemnités parlementaires32, il n’est pas sujet au référendum.
+loi du 18 mars 1988 sur les indemnités parlementaires31, il n’est pas sujet au référendum.
 2 Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités
 
-parlementaires33.
+parlementaires32.
 
+29
 30
 31
 32
-33
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
