@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104801/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -294,11 +294,12 @@ Art. 6
 Office de la sécurité civile, du sport et des affaires militaires [Teneur du 17. 9. 2003]
 1 L'Office de la sécurité civile, du sport et des affaires militaires [Teneur du 17. 9. 2003] veille à ce que les
 
-plans d'intervention du canton et des districts tiennent compte des dangers potentiels et des risques.
+plans d'intervention du canton et des arrondissements administratifs [Teneur du 14. 10. 2009] tiennent
+compte des dangers potentiels et des risques.
 2 Il est en outre compétent pour proposer au Conseil-exécutif de déclarer un accident majeur cas de
 
 catastrophe au sens de l'article 9 de la loi du 11 septembre 1985 sur les secours en cas de catastrophe et
-la défense générale dans le canton de Berne [Abrogée; actuellement L du 24. 6. 2004 sur la protection de la
+la défense générale dans le canton de Berne [Abrogée; actuellement L du 19. 3. 2014 sur la protection de la
 population et sur la protection civile (LCPPCi); RSB 521.1].
 Art. 7
 
@@ -473,3 +474,6 @@ de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 29.10.2008 O
 ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
