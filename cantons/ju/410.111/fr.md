@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/47132/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/47138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1502,20 +1502,20 @@ normes fixées dans le présent chapitre.
 Le nombre de classes et de modules d'une école est déterminé en fonction
 respectivement de l'effectif probable des élèves de l'ensemble du cercle
 scolaire ou du degré scolaire. Le besoin en classes doit être planifié à moyen
-terme, sur une période de six années. Le Service de l'enseignement fournit
-aux communes et aux autorités des cercles scolaires les informations
-statistiques nécessaires à cet effet.
+terme, sur une période de quatre années. Le Service de l'enseignement
+fournit aux communes et aux autorités des cercles scolaires les informations
+statistiques nécessaires à cet effet.41)
 Nombre de
 classes du cercle
 scolaire
 a) Généralités
 
 Art. 95 1 Le nombre de classes du cercle scolaire est déterminé par l'effectif
-probable des élèves des six années à venir.
+probable des élèves des quatre années à venir.41)
 2
 
-Pour déterminer le besoin de classes enfantines, le nombre d'enfants à
-scolariser en première enfantine compte pour moitié.
+…42)
+
 3
 
 Lorsque l'effectif probable comprend un nombre d'élèves pouvant donner
@@ -1530,66 +1530,38 @@ Les dimensions minimales des cercles scolaires sont définies aux articles
 
 410.111
 
+Art. 9642)
 b) Ecole
-enfantine
+enfantine et
+primaire
 
-Art. 96 1 Le nombre de classes enfantines du cercle est déterminé selon le
-tableau suivant :
-Effectif probable des élèves
-du cercle
-8 à
-16 à
-30 à
+Art. 9741) 1 Le nombre de classes du cercle d'école enfantine et primaire est
+déterminé selon le tableau suivant :
+Effectif probable des élèves du cercle
+
 56 à
-80 à
-108 à
-133 à
-
-18
-36
-60
-88
-120
-144
-168
-
-Nombre de classes
-du cercle
-1
-2
-3
-4
-5
-6
-7
-
-2
-
-Lorsque l'effectif probable des élèves est d'au moins cent trente-trois, le
-nombre de classes au tableau ci-dessus progresse d'une unité par tranche de
-dix-neuf à vingt-quatre élèves.
-c) Ecole primaire
-
-Art. 97 1 Le nombre de classes primaires du cercle est déterminé selon le
-tableau suivant :
-Effectif probable des élèves
-du cercle
-
-Nombre de classes
-du cercle
-
-36 à
-52 à
 75 à
 96 à
-119 à
-136 à
-162 à
-180 à
-198 à
+115 à
+138 à
+161 à
+190 à
+209 à
 228 à
 
-3
+Nombre de classes
+du cercle
+
+74
+95
+114
+137
+160
+189
+210
+231
+252
+
 4
 5
 6
@@ -1600,28 +1572,11 @@ du cercle
 11
 12
 
-57
-76
-100
-126
-154
-176
-207
-230
-253
-300
-
 2
 
-Lorsque l'effectif probable est d'au moins deux cent vingt-huit élèves, le
-nombre de classes au tableau ci-dessus progresse d'une unité par tranche de
-dix-neuf à vingt-cinq élèves.
-
-25
-
-410.111
-
-d) Ecole
+Dès douze classes, le nombre de classes au tableau ci-dessus progresse
+d'une unité par tranche de dix-neuf à vingt et un élèves.
+c) Ecole
 secondaire
 
 Art. 9834) 1 Pour chaque degré du cercle scolaire secondaire, l'enseignement
@@ -1657,6 +1612,10 @@ quarante-six élèves et celui d'un module de trois classes cinquante et un
 Le Département arrête chaque année l'organisation de détail de
 l'enseignement par modules pour chaque cercle, après avoir entendu les
 autorités scolaires locales.
+
+25
+
+410.111
 4
 
 Sous réserve de fluctuations importantes dans l'effectif des élèves,
@@ -1664,7 +1623,7 @@ l'organisation de l'enseignement par modules arrêtée dans le cercle scolaire
 au début du septième degré est valable pour les trois années du cycle
 secondaire.
 
-e) Classe de
+d) Classe de
 transition et de
 soutien
 
@@ -1683,11 +1642,6 @@ inférieur à cinq élèves, ni supérieur à dix élèves.
 Une classe de transition ou une classe de soutien peut être maintenue
 malgré un effectif insuffisant lorsque sa fermeture imposerait un transport
 d'élèves trop long ou trop coûteux.
-
-26
-
-410.111
-
 SECTION 2 : Ouverture et fermeture de classes
 Procédure
 (art. 49 LS)
@@ -1700,12 +1654,13 @@ possible de ces mesures. Les cas exceptionnels demeurent réservés.
 
 Les demandes et les décisions relatives à l'ouverture et à la fermeture de
 classes sont étayées par une analyse des effectifs de l'école et des
-perspectives d'admission à moyen terme (six années).
+perspectives d'admission à moyen terme (quatre années).41)
 3
 
 Avant toute demande et toute décision d'ouverture et de fermeture de
 classe, l'ensemble des possibilités d'aménagement tendant à améliorer l'offre
 d'enseignement au sein même du cercle scolaire doivent être examinées.
+
 Ouverture de
 classes
 (art. 49 LS)
@@ -1717,16 +1672,24 @@ dans les limites admises pour un nombre de classes supérieur.
 
 En principe, le Département communique sa décision au moins trois mois
 avant l'entrée en vigueur de cette dernière.
+
+26
+
+410.111
+
 3
 
-Le Département peut exceptionnellement autoriser une ouverture de classe
-provisoire afin d'absorber des surcroîts d'effectifs momentanés. L'engagement
-de l'enseignant s'effectue alors sur la base d'un contrat de droit administratif.
+Le Département peut autoriser une ouverture de classe provisoire afin
+d'absorber des surcroîts d'effectifs momentanés ou lorsque la répartition des
+élèves par classes d'un ou de deux degrés n'est pas possible. L'engagement
+de l'enseignant s'effectue alors sur la base d'un contrat de droit
+administratif.41)
 4
 
 Lorsque, pour des raisons impérieuses, l'ouverture d'une nouvelle classe
 n'est pas possible (manque de locaux, pénurie d'enseignants), le Service de
-l'enseignement autorise l'enseignement en sections de classe.
+l'enseignement autorise l'enseignement en sections de classe ou sous forme
+de co-enseignement.41)
 Fermeture de
 classes
 (art. 49 LS)
@@ -1739,20 +1702,19 @@ normes qui prévalent pour un nombre de classes inférieur.
 
 Sauf cas particulier, le Département communique sa décision au moins trois
 mois avant l'entrée en vigueur de cette dernière.
-
-27
-
-410.111
-
 3
 
-Lorsque des raisons particulières le justifient, telles que la difficulté de
-répartir les classes, l'impossibilité de procéder immédiatement à un
-regroupement scolaire ou la nécessité de tenir compte d'une situation difficile
-pour un enseignant dont l'emploi serait supprimé, le Département peut
-surseoir à la fermeture d'une classe pour une durée maximale de quatre ans à
-partir du moment où la fermeture devrait normalement être ordonnée.
+Le Département peut surseoir à une fermeture de classe lorsque la
+répartition des élèves par classes d'un ou de deux degrés n'est pas
+possible.41)
+4
 
+Lorsque des raisons particulières le justifient, telles que l'impossibilité de
+procéder immédiatement à un regroupement scolaire ou la nécessité de tenir
+compte d'une situation difficile pour un enseignant dont l'emploi serait
+supprimé, le Département peut surseoir à la fermeture d'une classe pour une
+durée maximale de deux ans à partir du moment où la fermeture devrait
+normalement être ordonnée.42)
 Ouverture et
 fermeture de
 classe
@@ -1770,6 +1732,10 @@ l'entrée en vigueur de la mesure.
 3
 
 L'article 102, alinéa 3, s'applique également en cas de fermeture.
+
+27
+
+410.111
 
 SECTION 3 : Formation et composition des classes
 Formation des
@@ -1807,11 +1773,6 @@ partie des élèves d'une classe ou de plusieurs classes.
 
 En règle générale, la section de classe ne comptera pas moins de six élèves
 et pas plus de treize élèves.
-
-28
-
-410.111
-
 4
 
 Peuvent être enseignées par sections de classe les disciplines ou parties de
@@ -1827,6 +1788,11 @@ Art. 107 1 Dans les classes comprenant des élèves de deuxième enfantine
 
 Le Service de l'enseignement précise les modalités d'application de cette
 disposition.
+
+28
+
+410.111
+
 c) A l'école
 primaire
 
@@ -1859,10 +1825,6 @@ niveau A : entre 15 et 23 élèves;
 niveau B : entre 13 et 21 élèves;
 niveau C : entre 9 et 14 élèves.
 
-29
-
-410.111
-
 Cas particuliers
 
 Art. 110 Dans des situations de rigueur, en particulier dans des cas d'effectifs
@@ -1881,6 +1843,10 @@ disciplines du plan d'études (grilles horaires).
 2
 
 Les plans d'études sont publiés.
+
+29
+
+410.111
 
 3
 
@@ -1919,10 +1885,6 @@ congé
 Art. 115 1 L'aménagement peut notamment consister en une dispense de
 l'enseignement dans les disciplines scolaires correspondant à l'activité en
 raison de laquelle l'allégement est sollicité.
-
-30
-
-410.111
 2
 
 Il peut également comporter des congés qui, sauf circonstance
@@ -1948,6 +1910,10 @@ compétentes
 
 Art. 118 Les cours facultatifs relèvent du Service de l'enseignement; les
 manifestations et les compétitions sportives de l'Office des sports.
+
+30
+
+410.111
 
 c) Forme
 
@@ -1988,15 +1954,11 @@ b) une intervention auprès des élèves de quatrième année scolaire, précéd
 d'une information complète aux parents;
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
-31
-
-410.111
 2
 
 Le directeur de l'école prend, en collaboration avec les enseignants
 concernés, les dispositions administratives en vue de la réalisation du
 programme dans les classes de son établissement.
-
 b) Renonciation
 
 Art. 123 1 Les parents qui entendent dispenser leur enfant du cours
@@ -2008,6 +1970,11 @@ immédiatement informé.
 Le directeur de l'école prend toute disposition utile afin que l'élève concerné
 reste sous la surveillance de l'école durant cet enseignement (salle d'étude,
 placement dans une autre classe, etc.).
+
+31
+
+410.111
+
 c) Animateurs
 
 Art. 124 1 Le cours d'éducation sexuelle est dispensé, hors de la présence de
@@ -2043,10 +2010,6 @@ chaque cycle primaire et secondaire une activité intensive au sens de l'article
 A cet effet, la section de la documentation et des moyens audiovisuels de
 l'Institut pédagogique apporte son appui et met ses moyens à disposition.
 
-32
-
-410.111
-
 Préparation au
 choix d'une
 profession
@@ -2068,6 +2031,11 @@ des stages d'orientation professionnelle d'une durée maximale de cinq jours
 par année scolaire. Ces stages sont conçus pour l'information et sont gérés
 par le Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire.
+
+32
+
+410.111
+
 4
 
 Les associations professionnelles, les entreprises, les écoles
@@ -2105,9 +2073,6 @@ jeunesse
 Art. 128 Les dispositions de l'ordonnance concernant les bibliothèques et la
 promotion de la lecture publique11) s'appliquent aux bibliothèques scolaires et
 de la jeunesse.
-33
-
-410.111
 
 Activités sociales
 (art. 65 LS)
@@ -2128,9 +2093,13 @@ avant le 15 septembre, la liste des maîtres de stage dont il a besoin pour
 l'année scolaire. Le Département informe, par l'intermédiaire du Service de
 l'enseignement, les commissions et directions d'école des cercles scolaires
 concernés.
+
+33
+
+410.111
+
 TITRE QUATRIEME : Parents et élèves
 CHAPITRE PREMIER : Parents
-
 Droits
 individuels,
 information
@@ -2163,11 +2132,6 @@ demander une justification écrite au retour de l'élève.
 L'absence pour maladie ou accident doit être justifiée par les parents au
 moyen d'une déclaration médicale dès qu'elle dépasse dix jours consécutifs
 de classe.
-
-34
-
-410.111
-
 Absences
 justifiées
 
@@ -2190,6 +2154,10 @@ Art. 134 1 En cas d'absences prolongées ou répétées non justifiées d'un
 élève et lorsqu'il apparaît que les parents ne respectent pas leur obligation
 d'envoyer leur enfant à l'école, le directeur les dénonce à la commission
 d'école.
+
+34
+
+410.111
 2
 
 Après enquête, la commission peut prononcer une amende. L'amende est
@@ -2226,9 +2194,6 @@ autorité ou instance appelée à statuer lors de toutes décisions le concernan
 notamment en matière de carrière scolaire (orientation, promotion,
 redoublement) et de sanctions. Demeure cependant réservée la notation des
 travaux.
-35
-
-410.111
 
 Participation des
 élèves
@@ -2241,7 +2206,6 @@ dans la vie et l'organisation de la classe.
 Dans la mesure du possible, les élèves sont associés à la vie et à la gestion
 de la classe et de l'école, en fonction de leur âge, en particulier pour les
 activités parascolaires.
-
 3
 
 Au besoin, le règlement scolaire local précise les modalités de cette
@@ -2254,6 +2218,10 @@ Art. 138 1 Les filles et les garçons reçoivent un enseignement identique,
 organisé selon un programme unique et dispensé dans des classes mixtes. A
 l'école secondaire toutefois, l'enseignement de l'éducation physique peut être
 dispensé partiellement en classes séparées.
+
+35
+
+410.111
 2
 
 Aide aux élèves
@@ -2294,10 +2262,6 @@ Art. 141 Lorsque le comportement ou les activités d'un élève en dehors de
 l'école nuisent à son travail scolaire, l'enseignant, le directeur ou la
 commission d'école interviennent auprès des parents.
 
-36
-
-410.111
-
 Assurance des
 élèves
 (art. 78 LS)
@@ -2312,6 +2276,11 @@ est complémentaire à l'assurance personnelle des élèves (assuranceaccidents 
 ses prestations à titre principal s'il n'existe pas d'assurance personnelle au
 jour de l'accident ou si la couverture de cette dernière est suspendue en
 raison du non-paiement des primes.
+
+36
+
+410.111
+
 b) Activités
 couvertes
 
@@ -2350,11 +2319,6 @@ Lorsque l'assurance personnelle de l'élève prend en charge les frais de
 traitement, l'assurance des élèves couvre, dans le cadre de sa garantie, la
 franchise et les participations éventuelles à charge des parents, ainsi que les
 autres frais non pris en charge.
-
-37
-
-410.111
-
 SECTION 2 : Admission et inscription des élèves
 Admission et
 inscription des
@@ -2374,6 +2338,10 @@ b) Ecole primaire
 Art. 146 1 La commission d'école établit chaque année la liste des enfants
 devant commencer l'école primaire; elle informe les parents concernés
 jusqu'au 31 mars, par pli personnel ou par voie de presse.
+
+37
+
+410.111
 2
 
 Les enfants fréquentant l'école enfantine sont inscrits d'office par
@@ -2415,13 +2383,9 @@ canton ou d'un pays étranger, le conseiller pédagogique décide, sur
 proposition de la commission d'école, de l'affectation de l'élève à l'école
 enfantine et primaire; l'affectation à l'école secondaire est décidée par le
 Service de l'enseignement, sur proposition du directeur.
-
-38
-
-410.111
-
 SECTION 3 : Carrière scolaire des élèves
 Sous-section 1 : Généralités
+
 Evaluation du
 travail scolaire
 (art. 80 LS)
@@ -2432,10 +2396,12 @@ Art. 150 1 Durant la scolarité obligatoire, le travail scolaire des élèves es
 
 Un bulletin officiel du Département est remis au terme de chaque semestre à
 tout élève durant la scolarité obligatoire.
+
 3
 
 Le Département édicte les dispositions nécessaires sur les méthodes
 d'évaluation, sur la forme et la fréquence de la communication de l'évaluation.
+
 Bulletin scolaire
 officiel
 (art. 80 LS)
@@ -2443,6 +2409,9 @@ officiel
 Art. 151 1 Le bulletin scolaire est un document officiel. Il est remis à l'élève à
 l'intention de ses parents, deux fois pas année, à la fin du mois de janvier et à
 la fin de l'année scolaire.
+38
+
+410.111
 2
 
 Les parents sont tenus de signer le bulletin scolaire et de le remettre au
@@ -2469,11 +2438,6 @@ classe.
 
 Cette information intervient notamment par le carnet hebdomadaire et par
 des entretiens particuliers sollicités par les parents ou l'enseignant.
-
-39
-
-410.111
-
 Formes
 officielles de
 l'évaluation du
@@ -2495,7 +2459,8 @@ cinquième année;
 b)40) au moyen d'appréciations dans toutes les autres disciplines du plan
 d'études, à l'exception de l'éducation générale et sociale et des cours
 facultatifs;
-c)40) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
+40)
+c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
 semestre de la troisième année et pour les cours facultatifs.38)
 3
 
@@ -2505,6 +2470,10 @@ les autres disciplines, des appréciations non chiffrées peuvent être utilisé
 4
 
 Le cours d'éducation sexuelle ne fait l'objet d'aucune évaluation ni mention.
+
+39
+
+410.111
 
 5
 
@@ -2541,16 +2510,12 @@ Le redoublement est la répétition d'une année scolaire.
 Art. 155 1 La promotion est en principe automatique à l'intérieur des cycles
 primaires (passage de première en deuxième année, de troisième en
 quatrième et de cinquième en sixième).
-
-40
-
-410.111
-
 2
 
 Lorsque les circonstances le justifient, le redoublement peut être admis à
 l'intérieur d'un cycle, à la demande des parents de l'élève ou moyennant leur
 accord; le consentement du conseiller pédagogique est nécessaire.
+
 2. Admission au
 deuxième cycle
 
@@ -2575,10 +2540,14 @@ remise du bulletin du premier semestre, que la promotion paraissait douteuse.
 
 Le redoublement volontaire peut être admis à la fin de chaque cycle avec
 l'accord du conseiller pédagogique.
+
 3
 
 Il n'est cependant pas possible de redoubler deux fois la même année
 scolaire.
+40
+
+410.111
 4
 
 Un second redoublement dans le cadre de la scolarité primaire ne peut
@@ -2601,11 +2570,6 @@ Le Service de l'enseignement décide sur préavis du conseiller pédagogique
 et sur la base de la demande écrite des parents et des rapports du Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire et du
 titulaire de la classe.
-
-41
-
-410.111
-
 II. Passage de
 l'école primaire à
 l'école
@@ -2631,7 +2595,6 @@ l'issue de la procédure d'orientation de la sixième année (art. 36).
 
 Le Département fixe les seuils pour l'accès à chacun des cours à niveaux.
 Dans les cas limites, l'avis des parents est déterminant.
-
 3. Accès aux
 options
 
@@ -2649,13 +2612,17 @@ Pour suivre les cours de l'option 3, l'élève doit être admis au niveau B dans
 au moins deux des trois disciplines de base.29)
 4
 
+Le choix de l'option 4 est libre.30)
+
+41
+
+410.111
+
 III. Promotion et
 orientation à
 l'école
 secondaire
 1. Principe
-
-Le choix de l'option 4 est libre.30)
 
 Art. 163 1 Mis à part la promotion et le redoublement, l'élève peut connaître à
 l'école secondaire des changements de niveaux et d'options appelés
@@ -2669,10 +2636,6 @@ secondaire.
 
 La promotion anticipée et la possibilité de sauter une année existent aux
 mêmes conditions et selon les mêmes modalités qu'à l'école primaire.
-
-42
-
-410.111
 
 2. Note de
 promotion
@@ -2716,6 +2679,11 @@ dans les trois disciplines enseignées en cours à niveaux.
 Le Département arrête les critères pour les transitions ascendantes ou
 descendantes d'un niveau à l'autre en tenant compte des échelles
 d'évaluation propres à l'enseignement de chaque niveau.
+
+42
+
+410.111
+
 4
 
 A la demande des parents, le directeur peut autoriser un changement de
@@ -2730,10 +2698,6 @@ semaine, sur proposition des enseignants et avec l'accord des parents.
 
 Les transitions ascendantes peuvent avoir lieu au terme de chaque
 semestre. Elles sont facultatives; les parents de l'élève décident.
-
-43
-
-410.111
 3
 
 Les transitions descendantes ont lieu en principe au terme des degrés sept
@@ -2779,6 +2743,11 @@ bénéficier de cours d'appui conformément à l'article 49.
 Art. 171 1 L'élève est tenu de répéter l'année scolaire si ses résultats et son
 profil scolaires ne permettent plus d'autre issue, en dépit des règles sur les
 changements de niveaux et d'options.
+
+43
+
+410.111
+
 2
 
 Les parents peuvent adresser une demande de redoublement au directeur si
@@ -2798,14 +2767,11 @@ Art. 172 1 En cas d'écart de discipline ou de conduite de l'élève, l'enseigna
 prend à son égard les mesures éducatives appropriées. Il peut notamment
 rappeler l'élève à l'ordre, l'amener à expliquer, à comprendre les mobiles de
 son attitude et à en mesurer l'incidence.
-
-44
-
-410.111
 2
 
 Il peut également assigner à l'élève une tâche légère assumée partiellement
 ou totalement en dehors du temps de classe.
+
 Sanctions
 disciplinaires
 (art. 83 LS)
@@ -2838,6 +2804,11 @@ d'emblée vaines.
 Le genre et la mesure de la sanction sont déterminés en fonction de la faute
 de l'élève, des circonstances du cas et de l'atteinte portée à la bonne marche
 de l'école.
+
+44
+
+410.111
+
 Autorités
 disciplinaires
 (art. 83 LS)
@@ -2855,15 +2826,6 @@ Art. 176
 L'exclusion et le déplacement sont du ressort exclusif du
 Département.
 
-2
-
-La commission d'école est compétente pour ordonner la suspension d'un
-élève.
-
-45
-
-410.111
-
 c) Compétence
 d'ordonner des
 mesures moins
@@ -2873,6 +2835,12 @@ menace
 Art. 177 1 La commission d'école et le Département peuvent également
 infliger des sanctions moins graves que celles pour lesquelles ils sont
 compétents.
+
+2
+
+La commission d'école est compétente pour ordonner la suspension d'un
+élève.
+
 2
 
 La menace d'une sanction relève de l'autorité compétente pour prononcer la
@@ -2906,6 +2874,10 @@ Parution
 Art. 180 Les mises au concours paraissent au Journal officiel dans la
 dernière semaine du mois.
 
+45
+
+410.111
+
 Postulations
 
 Art. 181 1 Les postulations sont adressées à la commission d'école.
@@ -2915,10 +2887,6 @@ Lorsqu'un candidat présente un diplôme ou un titre qui n'a pas été délivré
 par le Département pour le niveau ou le type d'enseignement considéré, la
 commission requiert immédiatement l'avis du Service de l'enseignement
 (équivalence).
-
-46
-
-410.111
 
 Dispense de
 mise au
@@ -2973,6 +2941,10 @@ nomination. Au plus tard trois mois avant l'expiration de l'engagement
 provisoire, l'autorité habilitée à nommer, la commission ou le Département,
 communique à l'enseignant concerné soit sa nomination soit la résiliation des
 rapports de service.
+
+46
+
+410.111
 3
 
 Si la commission d'école entend exceptionnellement prolonger d'une année
@@ -2984,9 +2956,6 @@ définitive
 Art. 186 Lorsqu'un poste répond à un besoin stable pour une période de six
 années, il doit conduire à une nomination définitive, sous réserve de
 l'engagement provisoire précédant la nomination.
-47
-
-410.111
 
 Renouvellement
 des rapports de
@@ -3040,17 +3009,17 @@ Art. 192 Lorsque le titulaire d'un poste n'est pas en mesure d'assurer son
 enseignement en raison de maladie, de maternité, de service militaire ou de
 congé, le directeur avise la centrale des remplacements.
 
+47
+
+410.111
+
 Remplaçant
 
 Art. 193 Le statut et les normes de rétribution des remplaçants, les motifs de
 remplacement, les droits et obligations des enseignants remplacés sont
 réglés par l'ordonnance concernant le remplacement des enseignants14).
-
-48
-
-410.111
-
 CHAPITRE II : Situation de l'enseignant
+
 Dérogation à
 l'obligation de
 domicile
@@ -3104,6 +3073,11 @@ sont pas indemnisés.
 L'enseignant titulaire d'un ou plusieurs postes partiels dans une seule école
 peut exceptionnellement recevoir l'indemnité de déplacement s'il s'agit
 d'assurer l'enseignement dans une école isolée.
+
+48
+
+410.111
+
 c) Limitation et
 versement de
 l'indemnité
@@ -3111,10 +3085,6 @@ l'indemnité
 Art. 198 1 Seuls donnent droit à l'indemnité les déplacements justifiés,
 compte tenu des conditions particulières et éventuellement du domicile de
 l'enseignant.
-
-49
-
-410.111
 2
 
 Le décompte est établi en règle générale à la fin du semestre scolaire, en
@@ -3130,7 +3100,6 @@ plus est gratuite.
 
 Elle a lieu en totalité hors du temps scolaire. L'enseignant concerné ne reçoit
 aucune indemnité.
-
 3
 
 Le conseiller pédagogique propose, en collaboration avec l'enseignant
@@ -3141,7 +3110,6 @@ complémentaire; le Service de l'enseignement arrête le programme.
 Ce programme peut être décidé en tout temps, avant et durant toute la
 première année de retour à l'enseignement.
 CHAPITRE III : Devoirs de l'enseignant
-
 Tâches
 administratives
 
@@ -3161,27 +3129,27 @@ caractéristiques du plan d'études, du programme des manifestations et sur les
 particularités et exigences spécifiques du fonctionnement de la classe. Il peut
 requérir la collaboration et la participation occasionnelle du conseiller
 pédagogique et du directeur.
-
 4
 
 L'enseignant se tient à la disposition des parents qui souhaitent un entretien
 particulier.
+
+49
+
+410.111
+
 Devoir de
 suppléance
 
 Art. 201 1 En cas d'absence imprévisible ou de courte durée d'un enseignant,
 le directeur prend les dispositions nécessaires pour assurer la surveillance et
 veiller à l'occupation des élèves.
-
-50
-
-410.111
-
 2
 
 Dans la mesure où les circonstances le permettent, il sollicite la collaboration
 des autres enseignants en veillant à une répartition équitable du travail
 supplémentaire que cela représente.
+
 Excursions et
 manifestations
 scolaires ou
@@ -3195,10 +3163,12 @@ activités culturelles et sociales.
 
 Toute activité parascolaire fait l'objet d'une approbation de la commission
 d'école et d'une information aux parents.
+
 3
 
 L'enseignant qui conduit une activité scolaire hors de l'école en informe le
 directeur.
+
 4
 
 Le Département arrête les instructions nécessaires concernant l'étendue, les
@@ -3223,11 +3193,6 @@ Formation
 permanente
 (art. 93, al. 4, LS)
 
-Devoirs
-particuliers du
-maître de classe
-ou de module
-
 Art. 204 1 L'enseignant veille à tenir à jour les qualifications professionnelles
 attestées par son certificat d'aptitudes pédagogiques et à améliorer ses
 aptitudes dans l'exercice de sa tâche actuelle.
@@ -3238,13 +3203,17 @@ Il fait usage des possibilités que lui offre la législation en la matière.
 3
 
 Il consacre une partie des vacances scolaires à sa formation.
+50
+
+410.111
+
+Devoirs
+particuliers du
+maître de classe
+ou de module
 
 Art. 205 1 Le maître de classe ou de module est chargé de s'occuper au
 premier chef de la vie communautaire de la classe ou du groupe de classes.
-
-51
-
-410.111
 2
 
 Il exécute les travaux administratifs relatifs à la classe ou au groupe de
@@ -3279,7 +3248,6 @@ peut lui impartir un délai n'excédant toutefois pas une année.
 Si la situation n'a pas été régularisée dans le délai imparti, le Département
 interdit à l'enseignant l'activité en question, dans la mesure où elle nuit à
 l'exercice de sa tâche.
-
 CHAPITRE IV : Droits des enseignants
 Appui aux jeunes
 enseignants
@@ -3300,15 +3268,15 @@ Art. 208 1 Les associations professionnelles et les syndicats qui entendent
 l'intention du Gouvernement. Ils joignent leurs statuts à leur requête et
 indiquent le nombre de leurs membres exerçant dans les écoles publiques du
 Canton.
+
+51
+
+410.111
 2
 
 Le Gouvernement reconnaît les associations professionnelles et les
 syndicats dont les statuts prévoient la défense des intérêts professionnels des
 enseignants; il tient compte du nombre d'adhérents concernés.
-
-52
-
-410.111
 3
 
 Le Département et le Service de l'enseignement consultent les associations
@@ -3337,6 +3305,7 @@ Le corps enseignant est représenté à la commission d'école, conformément
 La loi instituant le Conseil scolaire16) règle la participation des enseignants à
 ce conseil.
 CHAPITRE V : Résiliation des rapports de service
+
 Démission
 (art. 102 LS)
 
@@ -3355,6 +3324,11 @@ b) jusqu'au 30 novembre pour le 31 janvier et jusqu'au 31 mai pour le
 31 juillet de la deuxième à la neuvième année de service;
 c) jusqu'au 31 octobre pour le 31 janvier et jusqu'au 30 avril pour le 31 juillet
 dès la dixième année de service.
+
+52
+
+410.111
+
 Indemnité en cas
 de suppression
 du poste
@@ -3364,10 +3338,6 @@ Art. 211 L'indemnisation d'un enseignant en cas de suppression de poste est
 réglée conformément à l'ordonnance concernant l'indemnisation des
 enseignants en cas de licenciement ou de non-reconduction consécutifs à
 une décision de fermeture de classe17).
-
-53
-
-410.111
 
 Licenciement
 pour des motifs
@@ -3385,7 +3355,6 @@ l'enseignement.
 
 Lorsque le Service de l'enseignement constate lui-même de telles
 circonstances, il peut inviter la commission d'école concernée à agir.
-
 CHAPITRE VI : Congés
 Congé
 
@@ -3411,6 +3380,11 @@ d'intérêt général.
 
 Le remplacement de l'enseignant qui a obtenu un congé est régi par
 l'ordonnance concernant le remplacement des enseignants14).
+
+53
+
+410.111
+
 TITRE SIXIEME : Organisation de l'école
 CHAPITRE PREMIER : Dispositions générales
 Cercle scolaire
@@ -3425,9 +3399,6 @@ syndicat ou conclut une entente avec une ou plusieurs communes voisines.
 Le Service de l'enseignement favorise les contacts entre les communes à
 cet effet; il apporte un appui particulier aux communes qui sont dans la
 nécessité de collaborer avec d'autres.
-54
-
-410.111
 3
 
 Lorsqu'une commune ou un groupe de communes refusent de collaborer
@@ -3451,27 +3422,27 @@ Art. 216 Lorsque la nécessité de collaboration ne concerne que quelques
 cercles pour un seul niveau scolaire, le Département peut autoriser une
 convention entre communes portant uniquement sur l'accueil des élèves, sans
 gestion commune du cercle d'accueil.
+Art. 21742)
 
 Dimension des
 cercles scolaires
-(art. 107 et 108
-LS)
-a) Ecole
-enfantine
+a) Ecole primaire
 
-Art. 217 Le cercle scolaire d'école enfantine comporte au minimum une
-classe accueillant les élèves de quatre et cinq ans.
+Art. 21841) 1 Le cercle scolaire d'école primaire comporte quatre classes, soit
+une classe par cycle.
+2
 
-b) Ecole primaire
-
-Art. 218 Le cercle d'école primaire comporte en principe au moins une classe
-par cycle, soit trois classes au minimum.
-
-c) Ecole
+b) Ecole
 secondaire
+
+Dans des cas particuliers, le Département peut autoriser des dérogations.
 
 Art. 219 Le cercle d'école secondaire comporte au minimum deux classes
 par degré.
+
+54
+
+410.111
 
 Création et
 gestion de
@@ -3498,11 +3469,6 @@ La gestion de la classe relève des autorités du cercle de son siège.
 Les dépenses de la commune siège relatives à ces classes, au sens de
 l'article 152, chiffres 1 et 2, de la loi scolaire, sont réparties entre les
 communes de résidence des élèves. En cas de litige, le Département tranche.
-
-55
-
-410.111
-
 Création et
 gestion de
 classes
@@ -3539,6 +3505,11 @@ scolaires par la troupe qu'avec l'accord de la commission d'école. Si l'armée
 occupe des locaux scolaires ou des locaux situés à leurs abords, le conseil
 communal rend attentive l'autorité militaire concernée à l'interdiction de la
 garde armée (art. 43, al. 3, LS).
+
+55
+
+410.111
+
 3
 
 Sauf cas particuliers, les autorités compétentes mettent gratuitement à
@@ -3563,10 +3534,6 @@ Art. 224 La commission d'école contrôle les conditions d'hygiène des locaux
 scolaires. Elle peut solliciter la collaboration du médecin scolaire. Le
 nettoyage des locaux scolaires doit être effectué régulièrement.
 
-56
-
-410.111
-
 1
 Tâches du cercle Art. 225
 L'autorité compétente du cercle scolaire
@@ -3588,6 +3555,7 @@ des autorités locales.
 Le Département veille à la conformité du règlement scolaire local à la
 législation cantonale et, le cas échéant, donne sa ratification. Il tient à la
 disposition des commissions d'école un règlement-type.
+
 CHAPITRE II : Commission d'école
 Nombre de
 membres,
@@ -3595,13 +3563,6 @@ principe
 
 Art. 226 Dans tous les cas, la commission d'école comprend un nombre
 impair de membres.
-
-Membres
-nommés par le
-Gouvernement
-(art. 114, al. 2,
-LS)
-
 Art. 22735)
 
 Désignation des
@@ -3613,6 +3574,11 @@ Art. 228 1 Les membres des commissions d'école des cercles d'école
 primaire et enfantine sont nommés ou élus par l'autorité désignée dans le
 règlement communal ou les statuts de l'entente intercommunale ou du
 syndicat scolaire.
+
+56
+
+410.111
+
 2
 
 Constitution des
@@ -3633,11 +3599,6 @@ de l'exécution et du suivi des décisions de la commission.
 Le directeur communique la composition de la commission d'école au
 Service de l'enseignement. Il porte également cette composition à la
 connaissance des parents d'élèves.
-
-57
-
-410.111
-
 Délégation de
 compétences
 
@@ -3661,12 +3622,10 @@ d'école.
 
 Un représentant des enseignants et un représentant des parents assistent
 aux travaux des sous-commissions.
-
 4
 
 Certaines tâches mineures peuvent être déléguées au bureau de la
 commission ou au président de cette dernière.
-
 Visites de l'école
 et des classes
 (art. 118 LS)
@@ -3678,6 +3637,10 @@ par délégation d'un ou de deux de ses membres.
 
 Les membres de la commission peuvent solliciter de la part de l'enseignant
 des explications sur son travail.
+
+57
+
+410.111
 3
 
 Les membres de la commission s'abstiennent d'intervenir dans le
@@ -3700,9 +3663,6 @@ Art. 233 1 Lorsque des difficultés ne justifiant pas d'emblée une dénonciatio
 surgissent entre parents ou élèves, d'une part, et enseignants, d'autre part, ou
 entre enseignants, la commission d'école s'efforce de clarifier la situation et
 d'amener les intéressés à un règlement à l'amiable, en principe verbalement.
-58
-
-410.111
 2
 
 A cet effet, la commission d'école peut requérir la collaboration du directeur
@@ -3743,6 +3703,10 @@ représentants
 Art. 236 1 Les parents d'élèves ont droit à un représentant à la commission
 d'école lorsque le cercle compte moins de cinq classes, à deux lorsqu'il
 comprend de cinq à dix classes et à trois au-delà.
+
+58
+
+410.111
 2
 
 b) Procédure de
@@ -3765,10 +3729,6 @@ Dans les autres cas, la commission d'école organise la désignation des
 représentants selon l'une des modalités suivantes :
 a) désignation des représentants lors d'une réunion de l'ensemble des
 parents du cercle;
-
-59
-
-410.111
 b) désignation d'un représentant d'un groupe de classes lors d'une réunion
 des parents des élèves de ce groupe;
 c) désignation d'un délégué par classe lors d'une réunion des parents des
@@ -3805,11 +3765,15 @@ Art. 240 1 Les enseignants sont associés à la gestion du cercle scolaire; ils
 participent à l'animation et à l'administration de leur établissement.
 2
 
+Le directeur consulte les enseignants sur les objets qui les concernent.
+
+59
+
+410.111
+
 Collège des
 enseignants
 a) Principe
-
-Le directeur consulte les enseignants sur les objets qui les concernent.
 
 Art. 241 1 Les enseignants du cercle scolaire se réunissent en collège des
 enseignants.
@@ -3832,11 +3796,6 @@ Art. 242 1 Le collège des enseignants est présidé par le directeur ou le vice
 
 Il se réunit sur convocation du président ou à la demande d'au moins un
 cinquième de ses membres.
-
-60
-
-410.111
-
 c) Compétences
 
 Art. 243 Le collège des enseignants est l'organe de participation des
@@ -3864,6 +3823,11 @@ même manière que les postes d'enseignants.
 Dans les cercles primaires comptant moins de dix classes, la mise au
 concours peut s'effectuer par affichage à l'intérieur du cercle scolaire; le
 Service de l'enseignement doit préalablement être informé.
+
+60
+
+410.111
+
 b) Consultation
 des enseignants
 
@@ -3894,11 +3858,6 @@ l'intérieur du bâtiment scolaire; ils exercent les prérogatives générales d
 directeur pour les affaires courantes. Ils sont subordonnés au directeur et
 collaborent avec ce dernier dans l'exercice des tâches qui concernent
 l'ensemble du cercle.
-
-61
-
-410.111
-
 4
 
 La commission d'école apporte les précisions nécessaires dans le cahier
@@ -3920,12 +3879,16 @@ Art. 248 1 Le directeur, le vice-directeur et le répondant administratif sont
 nommés pour la durée de la période administrative des enseignants.
 2
 
+La reconduction tacite de ces fonctions ne peut avoir lieu qu'une seule fois.
+
+61
+
+410.111
+
 f) Tâches des
 directeurs
 (art. 122 et
 123 LS)
-
-La reconduction tacite de ces fonctions ne peut avoir lieu qu'une seule fois.
 
 Art. 249 Dans leur sphère de compétences, les directeurs de cercles et, le
 cas échéant, les directeurs d'écoles secondaires, exercent les tâches
@@ -3951,15 +3914,12 @@ proposer à la commission d'école la répartition des classes et des
 enseignements entre les enseignants;
 mettre en place, gérer et contrôler les classes de devoirs surveillés, les
 cours d'appui et collaborer à la mise en place des mesures de soutien.
-
-62
-
-410.111
 c) Tâches administratives et planificatrices :
 assurer le secrétariat général de l'école et de la commission d'école;
 collaborer à l'établissement du budget et à la tenue des comptes;
 collaborer à l'organisation et à la gestion des transports scolaires;
 planifier les besoins en locaux et équipements.
+
 Rétribution et
 allégement
 d'horaire
@@ -3978,6 +3938,9 @@ Art. 251 1 Le médiateur écoute et conseille les élèves en difficulté qui
 s'adressent à lui; à cet effet, il se tient à la disposition des élèves à des
 moments convenus; en cas de besoin, il les dirige vers les instances
 susceptibles de contribuer à la résolution de ces difficultés.
+62
+
+410.111
 2
 
 Le médiateur est tenu à la confidentialité des informations individuelles
@@ -4010,9 +3973,6 @@ particulier dans les écoles primaires et secondaires :
 a) responsable d'un module à l'école secondaire (art. 39, al. 2);
 b) responsable du matériel scolaire;
 c) responsable des installations sportives scolaires;
-63
-
-410.111
 d) responsable de la bibliothèque;
 e) responsable d'un laboratoire de langue;
 f) responsable d'un atelier informatique;
@@ -4024,7 +3984,6 @@ Dans les écoles secondaires, des enseignants peuvent être chargés de la
 coordination et de l'animation de l'enseignement des trois disciplines de base.
 Dans les grands établissements, cette fonction peut être étendue à d'autres
 disciplines ou groupes de disciplines.
-
 4
 
 Le Département définit le cahier des charges de ces fonctions dans une
@@ -4036,6 +3995,10 @@ a) Désignation
 Art. 253 1 La commission du cercle scolaire nomme, pour la durée d'une
 période de fonction du corps enseignant, sur préavis du directeur, le
 médiateur et les titulaires de mandats particuliers.
+
+63
+
+410.111
 2
 
 Le Service de l'enseignement ratifie la nomination et veille à ce que la
@@ -4067,11 +4030,6 @@ Art. 256 Le Département pourvoit à la formation et au perfectionnement des
 directeurs, vice-directeurs, répondants administratifs et titulaires de fonctions
 dans les écoles enfantines, primaires et secondaires. Il peut rendre
 obligatoires certaines activités de formation.
-
-64
-
-410.111
-
 TITRE SEPTIEME : Services auxiliaires
 CHAPITRE PREMIER : Centre d'orientation scolaire et professionnelle et
 de psychologie scolaire
@@ -4079,6 +4037,7 @@ Art. 257 Les activités et le fonctionnement du Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire font l'objet d'une ordonnance
 particulière.
 CHAPITRE II : Service de santé scolaire et service dentaire scolaire19)
+
 Renvoi
 
 Art. 25819) 1 Le service dentaire scolaire et le service de santé scolaire sont
@@ -4089,6 +4048,11 @@ santé scolaire.
 
 Les activités habituelles du service de santé scolaire se déroulent pendant
 l'horaire scolaire.
+
+64
+
+410.111
+
 CHAPITRE III : Devoirs scolaires et devoirs surveillés
 SECTION 1 : Devoirs à domicile
 Principes
@@ -4109,11 +4073,6 @@ vacances.
 
 Le Département peut réglementer la durée et la nature des devoirs à
 domicile ainsi que leur coordination.
-
-65
-
-410.111
-
 SECTION 2 : Devoirs surveillés
 Principe
 
@@ -4142,6 +4101,10 @@ des prestations.
 
 L'organisation des devoirs surveillés est soumise à la ratification du Service
 de l'enseignement.
+65
+
+410.111
+
 Gratuité
 (art. 138, al. 4,
 LS)
@@ -4170,11 +4133,6 @@ Art. 263 1 La classe de devoirs surveillés est animée par un enseignant dont
 la tâche consiste à s'assurer que les élèves effectuent leurs devoirs
 correctement et dans des conditions propices au travail scolaire; l'enseignant
 fournit aux élèves un appui ponctuel.
-
-66
-
-410.111
-
 2
 
 En l'absence d'une personne qualifiée pour assurer la surveillance et
@@ -4197,6 +4155,11 @@ permanences.
 
 L'organisation des permanences est soumise à la ratification du Service de
 l'enseignement.
+
+66
+
+410.111
+
 CHAPITRE IV : Economat scolaire
 Collaboration
 entre le Service
@@ -4232,11 +4195,6 @@ intercantonale.
 Toute réalisation cantonale en propre implique que le moyen
 d'enseignement soit rendu obligatoire pour les classes. En principe, il en va
 de même de tout engagement à l'égard d'une réalisation intercantonale.
-
-67
-
-410.111
-
 Financement
 (art. 140 et
 141 LS)
@@ -4272,6 +4230,10 @@ Art. 268 L'Economat cantonal réalise et distribue les documents et formules
 officiels élaborés par le Département ou le Service de l'enseignement et
 nécessaires à la gestion des affaires scolaires.
 
+67
+
+410.111
+
 TITRE HUITIEME : Voies de droit
 Dénonciations
 (art. 156 LS)
@@ -4299,10 +4261,6 @@ dénonciation est irrecevable, il transmet le dossier au Département pour
 décision; cette décision est sujette à opposition et à recours auprès du
 Gouvernement.
 
-68
-
-410.111
-
 c) Procédure
 
 Art. 271 1 Le Service de l'enseignement établit d'office les faits et entend les
@@ -4316,6 +4274,7 @@ brièvement motivée.
 
 La décision du Département est sujette à opposition puis à recours auprès
 du Gouvernement.
+
 4
 
 Le Département informe le dénonciateur de la manière dont l'affaire a été
@@ -4327,9 +4286,13 @@ Exécution
 Art. 272 Le Département de l'Education est chargé de l'exécution de la
 présente ordonnance; il peut édicter des directives ou des instructions
 particulières.
+
+68
+
+410.111
+
 CHAPITRE II : Modification et abrogation du droit en vigueur
 SECTION 1 : Modification du droit en vigueur
-
 Modification de
 l'ordonnance
 concernant le
@@ -4357,13 +4320,9 @@ Article premier, alinéa 2, lettre f
 …23)
 Livre troisième, Première partie, Titre quatrième, Chapitre IV bis
 CHAPITRE IV BIS : Enseignement de l'éducation sexuelle
-
-69
-
-410.111
-
 Article 74a à 74c
 …23)
+
 Modification de
 l'ordonnance
 fixant le nombre
@@ -4381,6 +4340,11 @@ CHAPITRE II/Section 1
 SECTION 1 : Les enseignants de l'Institut pédagogique
 Article 8a
 …23)
+
+69
+
+410.111
+
 SECTION 1 bis (anciennement section 1)
 SECTION 1 bis : Les enseignants des écoles moyennes
 Articles 9 et 9a
@@ -4395,10 +4359,6 @@ Article 14
 …23)
 Article 15
 Abrogé
-
-70
-
-410.111
 SECTION 4 : Les maîtresses d'école enfantine
 Article 16
 …23)
@@ -4429,11 +4389,14 @@ TITRE
 Ordonnance concernant l'indemnisation des enseignants en cas de
 licenciement ou de non-reconduction consécutifs à une décision de
 fermeture de classe
+
+70
+
+410.111
 PREAMBULE
 …23)
 Articles 1er et 2
 …23)
-
 Modification de
 l'ordonnance
 concernant le
@@ -4450,16 +4413,13 @@ Articles 17 et 18
 …23)
 Article 40, alinéa 3
 …23)
-
-71
-
-410.111
 Article 43
 …23)
 Article 44, alinéa 2
 …23)
 Article 45, alinéa 4
 …23)
+
 Modification du
 règlement des
 écoles
@@ -4473,6 +4433,11 @@ TITRE TROISIEME : Ecole supérieure de commerce et Ecole de
 culture générale
 Article 15
 …26)
+
+71
+
+410.111
+
 TITRE QUATRIEME (art. 16 à 40)
 Abrogé(s)
 Article 41
@@ -4489,10 +4454,6 @@ Articles 48 et 49
 …26)
 Article 50
 Abrogé
-
-72
-
-410.111
 Articles 51, 52 et 53
 …26)
 Article 54, alinéa 2
@@ -4514,6 +4475,9 @@ Article 9
 …23)
 Article 10, alinéa 1
 …23)
+72
+
+410.111
 Article 11
 …23)
 Article 14, alinéa 2
@@ -4524,7 +4488,6 @@ Articles 21 et 22
 Abrogés
 Article 24, alinéa 2
 …23)
-
 Modification de
 l'ordonnance sur
 les bourses et
@@ -4536,11 +4499,8 @@ Article 8
 …23)
 Article 9
 Abrogé
-73
-
-410.111
-
 SECTION 2 : Abrogation du droit en vigueur
+
 Clause
 abrogatoire
 
@@ -4566,6 +4526,10 @@ primaire et à l'école maternelle;
 l'ouverture et la fermeture des classes de la scolarité obligatoire;
 8. l'ordonnance du 15 juillet 1980 concernant les livrets scolaires et les
 promotions dans les écoles primaires;
+
+73
+
+410.111
 9. l'ordonnance du 6 décembre 1978 concernant la participation d'écoliers à
 des manifestations;
 10. le règlement du 6 décembre 1978 concernant les attributions des
@@ -4591,11 +4555,6 @@ ordonnance.
 Durant la période transitoire (art. 170, al. 2, LS), les mises au concours des
 postes d'enseignants peuvent avoir lieu chaque semaine, selon les besoins,
 en dérogation à l'article 180.
-
-74
-
-410.111
-
 Rapport sur la
 réalisation de la
 réforme scolaire
@@ -4605,17 +4564,21 @@ de la loi scolaire, le Département établit un rapport à l'intention du
 Gouvernement sur la réalisation de la réforme scolaire.
 2
 
-Le Gouvernement rend publics les principaux résultats de cette analyse.
-
 Transports
 scolaires
 reconnus
 antérieurement
 
+Le Gouvernement rend publics les principaux résultats de cette analyse.
+
 Art. 284 Les transports scolaires reconnus à la date d'entrée en vigueur de la
 présente ordonnance conformément au droit antérieur et qui ne répondent
 plus aux critères des articles 15 à 17 de la présente ordonnance restent
 admis à la répartition des charges scolaires jusqu'au 31 juillet 1995.
+
+74
+
+410.111
 
 Enseignement
 des activités
@@ -4745,425 +4708,436 @@ Abrogé par le ch. l de l'ordonnance du 17 mars 2009, en vigueur depuis le 1er a
 40)
 Nouvelle teneur selon le ch. l de l'ordonnance du 17 mars 2009, en vigueur depuis le
 1er août 2009
+41)
+Nouvelle teneur selon le ch. l de l'ordonnance du 27 octobre 2009, en vigueur depuis le
+1er janvier 2010
 2)
 
 76
+
+410.111
+42)
+
+Abrogé par le ch. l de l'ordonnance du 27 octobre 2009, en vigueur depuis le 1er janvier
+2010
+
+77
 
 410.111
 
 TABLE DES MATIERES
 Article
 TITRE PREMIER : Dispositions générales
-Champ d'application et objet (art. 1er LS)....................................................................... 1
-Intégration des handicapés (art. 4 LS)........................................................................... 2
-Mesures préscolaires (art. 4 LS)................................................................................. 2bis
+Champ d'application et objet (art. 1er LS) .......................................................................1
+Intégration des handicapés (art. 4 LS)............................................................................2
+Mesures préscolaires (art. 4 LS)..................................................................................2bis
 Insertion des migrants (art. 5 LS)
-a) Principes d'insertion du nouvel arrivant ..................................................................... 3
-b) Maintien de la culture d'origine .................................................................................. 4
-c) Commission consultative ........................................................................................... 5
-Accès à l'école (art. 6, al. 1, LS) .................................................................................... 6
-Mesures expérimentales d'intégration (art. 4 et 5 LS) ................................................... 7
-Passage de l'école publique à l'enseignement privé...................................................... 8
-Début de la scolarité enfantine (art. 7, al. 1, 3 et 4, LS)................................................. 9
+a) Principes d'insertion du nouvel arrivant ......................................................................3
+b) Maintien de la culture d'origine ...................................................................................4
+c) Commission consultative ............................................................................................5
+Accès à l'école (art. 6, al. 1, LS) .....................................................................................6
+Mesures expérimentales d'intégration (art. 4 et 5 LS) ....................................................7
+Passage de l'école publique à l'enseignement privé ......................................................8
+Début de la scolarité enfantine (art. 7, al. 1, 3 et 4, LS)..................................................9
 Début de la scolarité obligatoire (art. 7, al. 2 à 4, LS)
-a) Règle générale ........................................................................................................ 10
-b) Anticipation .............................................................................................................. 11
-c) Report ...................................................................................................................... 12
+a) Règle générale .........................................................................................................10
+b) Anticipation...............................................................................................................11
+c) Report.......................................................................................................................12
 Transports scolaires gratuits (art. 8, al. 2, LS)
-1. Principe.................................................................................................................... 13
-2. Procédure de reconnaissance ................................................................................. 14
-3. Nécessité du transport............................................................................................. 15
-a) Longueur du trajet ................................................................................................... 15
-b) Caractère dangereux du trajet ................................................................................. 15
-c) Autres circonstances ............................................................................................... 15
-4. Exigences relatives au transport.............................................................................. 16
-5. Modalités du transport ............................................................................................. 17
-6. Indemnités de repas ................................................................................................ 18
+1. Principe.....................................................................................................................13
+2. Procédure de reconnaissance ..................................................................................14
+3. Nécessité du transport..............................................................................................15
+a) Longueur du trajet ....................................................................................................15
+b) Caractère dangereux du trajet..................................................................................15
+c) Autres circonstances ................................................................................................15
+4. Exigences relatives au transport...............................................................................16
+5. Modalités du transport ..............................................................................................17
+6. Indemnités de repas .................................................................................................18
 7. Administration et financement des transports (art. 118, al. 1, lettre e, et 152, ch. 3,
 lettre b, LS)
-a) Organe responsable ................................................................................................ 19
-b) Financement............................................................................................................ 20
-c) Versement et décompte........................................................................................... 21
-Gratuité des moyens d'enseignement (art. 8, al. 3, LS) ............................................... 22
-Contributions pour certaines activités et manifestations (art. 8, al. 3, LS) ................... 23
-Résidence habituelle de l'élève (art. 9 LS)................................................................... 24
-Fréquentation de l'école d'un autre cercle scolaire (art. 10 LS) ................................... 25
+a) Organe responsable .................................................................................................19
+b) Financement.............................................................................................................20
+c) Versement et décompte............................................................................................21
+Gratuité des moyens d'enseignement (art. 8, al. 3, LS)................................................22
+Contributions pour certaines activités et manifestations (art. 8, al. 3, LS) ....................23
+Résidence habituelle de l'élève (art. 9 LS) ...................................................................24
+Fréquentation de l'école d'un autre cercle scolaire (art. 10 LS) ....................................25
 
 TITRE DEUXIEME : Structure de l'école
 CHAPITRE PREMIER : Ecole enfantine et école primaire
-Cycles de l'école primaire (art. 15, al. 2, LS) ............................................................... 26
-77
-
-410.111
-Article
-Enseignement obligatoire à l'école primaire .................................................................27
-Cours facultatifs............................................................................................................28
-Répartition des classes dans l'enseignement primaire (art. 15 LS) ..............................29
-Principe, enseignement par un seul titulaire (art. 15, al. 1, LS) ....................................30
-Exception, enseignement partagé (art. 15, al. 3, LS)
-a) Autorisation ..............................................................................................................31
-b) Engagement commun des deux enseignants...........................................................32
-c) Partage de l'enseignement .......................................................................................33
-d) Difficultés dans l'enseignement partagé ...................................................................34
-e) Démission de l'un des enseignants ..........................................................................35
-Sixième année, orientation, observation (art. 16 LS)
-a) Epreuves communes................................................................................................36
-b) Modalités ..................................................................................................................37
-c) Information................................................................................................................38
-
-CHAPITRE II : Ecole secondaire
-Classe et module, définitions (art. 20 LS) .....................................................................39
-Cours communs (art. 21 et 22, al. 3, LS) ......................................................................11
-Cours séparés (art. 22 LS)
-1. Cours à niveaux (art. 22, al. 2, LS)
-a) Nombre de niveaux ..................................................................................................41
-b) Désignation des niveaux ..........................................................................................42
-c) Répartition des élèves entre les niveaux ..................................................................43
-d) Constitution des groupes pour l'enseignement à niveaux (art. 24 LS).....................44
-2. Cours à option (art. 22, al. 3, LS)..............................................................................45
-3. Cours facultatifs (art. 23 LS) .....................................................................................46
-4. Enseignement du grec ancien ..................................................................................47
-Orientation continue
-a) Information ...............................................................................................................48
-b) Cours d'appui ...........................................................................................................49
-
-CHAPITRE III : Prolongation de la scolarité
-10ème année dans le cadre du programme secondaire (art. 25 et 26 LS) ....................50
-Classe d'orientation (art. 26, al. 2, et 27 LS)...............................................................51
-
-CHAPITRE IV : Mesures de pédagogie compensatoire
-SECTION 1 : Définitions et règles générales
-Classe de transition (art. 30 LS) ...................................................................................52
+Cycles de l'école primaire (art. 15, al. 2, LS) ................................................................26
 78
 
 410.111
 Article
-Enseignement d'appui (art. 31 LS) .............................................................................. 53
-Enseignement d'appui intégré (art. 31, al. 3, LS)......................................................... 54
-Enfants malades (art. 34 LS) ....................................................................................... 55
-Soutien pédagogique ambulatoire (art. 32 LS) ........................................................... 56
-Classe de soutien (art. 33 et 36, al. 2, LS)................................................................... 57
-Réintégration en classe ordinaire (art. 4 et 33 LS)....................................................... 58
-Non-cumul des mesures compensatoires.................................................................... 59
+Enseignement obligatoire à l'école primaire ................................................................ 27
+Cours facultatifs ........................................................................................................... 28
+Répartition des classes dans l'enseignement primaire (art. 15 LS) ............................. 29
+Principe, enseignement par un seul titulaire (art. 15, al. 1, LS) ................................... 30
+Exception, enseignement partagé (art. 15, al. 3, LS)
+a) Autorisation.............................................................................................................. 31
+b) Engagement commun des deux enseignants.......................................................... 32
+c) Partage de l'enseignement ...................................................................................... 33
+d) Difficultés dans l'enseignement partagé .................................................................. 34
+e) Démission de l'un des enseignants ......................................................................... 35
+Sixième année, orientation, observation (art. 16 LS)
+a) Epreuves communes............................................................................................... 36
+b) Modalités ................................................................................................................. 37
+c) Information............................................................................................................... 38
 
-SECTION 2 : Fonctionnement
-Répartition du temps et durée des mesures compensatoires (art. 36, al. 1 et 2, LS) .. 60
-Plan d'études et bulletin scolaire (art. 36, al. 1 et 2, LS) .............................................. 61
+CHAPITRE II : Ecole secondaire
+Classe et module, définitions (art. 20 LS) .................................................................... 39
+Cours communs (art. 21 et 22, al. 3, LS) ..................................................................... 11
+Cours séparés (art. 22 LS)
+1. Cours à niveaux (art. 22, al. 2, LS)
+a) Nombre de niveaux ................................................................................................. 41
+b) Désignation des niveaux ......................................................................................... 42
+c) Répartition des élèves entre les niveaux ................................................................. 43
+d) Constitution des groupes pour l'enseignement à niveaux (art. 24 LS).................... 44
+2. Cours à option (art. 22, al. 3, LS)............................................................................. 45
+3. Cours facultatifs (art. 23 LS) .................................................................................... 46
+4. Enseignement du grec ancien ................................................................................. 47
+Orientation continue
+a) Information............................................................................................................... 48
+b) Cours d'appui .......................................................................................................... 49
 
-SECTION 3 : Dépistage, examen des cas, décision
-Dépistage .................................................................................................................... 62
-Troubles particuliers (art. 32, al. 3, et 36, al. 4, LS) .................................................... 63
-Examen des cas (art. 35 LS)
-a) Equipe de coordination............................................................................................ 64
-b) Décision................................................................................................................. 175
+CHAPITRE III : Prolongation de la scolarité
+10ème année dans le cadre du programme secondaire (art. 25 et 26 LS) ................... 50
+Classe d'orientation (art. 26, al. 2, et 27 LS).............................................................. 51
 
-SECTION 4 : Qualification et statut du personnel
-Titre requis (art. 36, al. 1, LS) ..................................................................................... 66
-Nomination et engagement (art. 87, al. 2, LS) ............................................................ 67
-Rétribution ................................................................................................................... 68
-
-CHAPITRE V : Institutions spécialisées
-Définition (art. 37 LS).................................................................................................. 69
-Institutions hors Canton (art. 37, al. 2, LS) ................................................................. 70
-Placement.................................................................................................................... 71
-Qualification du personnel des institutions (art. 39, al. 2, LS) ..................................... 72
-Création de nouveaux emplois .................................................................................... 73
-Traitements.................................................................................................................. 74
-Budget (art. 40 LS)
-a) Elaboration .............................................................................................................. 75
-b) Approbation par le Département.............................................................................. 76
-c) Insuffisances budgétaires ........................................................................................ 77
-Gestion comptable et financière .................................................................................. 78
-Présentation des comptes ........................................................................................... 79
+CHAPITRE IV : Mesures de pédagogie compensatoire
+SECTION 1 : Définitions et règles générales
+Classe de transition (art. 30 LS) .................................................................................. 52
 79
 
 410.111
 Article
-Financement et répartition des charges (art. 40 LS)....................................................80
-Gestion des subventions ..............................................................................................81
+Enseignement d'appui (art. 31 LS) ...............................................................................53
+Enseignement d'appui intégré (art. 31, al. 3, LS)..........................................................54
+Enfants malades (art. 34 LS) ........................................................................................55
+Soutien pédagogique ambulatoire (art. 32 LS) ............................................................56
+Classe de soutien (art. 33 et 36, al. 2, LS)....................................................................57
+Réintégration en classe ordinaire (art. 4 et 33 LS) .......................................................58
+Non-cumul des mesures compensatoires ....................................................................59
 
-TITRE TROISIEME : Fonctionnement général de l'école
-CHAPITRE PREMIER : Locaux et installations scolaires
-Accès aux bâtiments et locaux scolaires (art. 43 LS) ...................................................82
+SECTION 2 : Fonctionnement
+Répartition du temps et durée des mesures compensatoires (art. 36, al. 1 et 2, LS) ...60
+Plan d'études et bulletin scolaire (art. 36, al. 1 et 2, LS)...............................................61
 
-CHAPITRE II : Temps scolaire et congés spéciaux
-Année scolaire, semestres (art. 46 LS) ........................................................................83
-Congés officiels ............................................................................................................84
-Semaine scolaire (art. 48 LS) .......................................................................................85
-Nombre de leçons (art. 48 LS)
-a) Ecole enfantine.........................................................................................................86
-b) Ecole primaire ..........................................................................................................87
-c) Ecole secondaire ......................................................................................................88
-Durée des leçons (art. 48 LS)......................................................................................89
-Autre découpage du temps d'enseignement (art. 48 LS)..............................................90
-Autres formes d'enseignement .....................................................................................91
-Congé spécial à une école ou une classe (art. 48 LS) .................................................92
-Congé spécial à un élève (art. 48 LS) ..........................................................................93
+SECTION 3 : Dépistage, examen des cas, décision
+Dépistage .....................................................................................................................62
+Troubles particuliers (art. 32, al. 3, et 36, al. 4, LS) .....................................................63
+Examen des cas (art. 35 LS)
+a) Equipe de coordination.............................................................................................64
+b) Décision..................................................................................................................175
 
-CHAPITRE III : Effectif, ouverture, fermeture et composition des classes
-SECTION 1 : Principes et normes relatifs au nombre de classes et de modules du
-cercle scolaire
-Principes (art. 49 LS)....................................................................................................94
-Nombre de classes du cercle scolaire
-a) Généralités ...............................................................................................................95
-b) Ecole enfantine.........................................................................................................96
-c) Ecole primaire...........................................................................................................97
-d) Ecole secondaire......................................................................................................98
-e) Classe de transition et de soutien ............................................................................99
+SECTION 4 : Qualification et statut du personnel
+Titre requis (art. 36, al. 1, LS) ......................................................................................66
+Nomination et engagement (art. 87, al. 2, LS) .............................................................67
+Rétribution ....................................................................................................................68
 
-SECTION 2 : Ouverture et fermeture de classes
-Procédure (art. 49 LS) ...............................................................................................100
-Ouverture de classes (art. 49 LS)..............................................................................101
+CHAPITRE V : Institutions spécialisées
+Définition (art. 37 LS)...................................................................................................69
+Institutions hors Canton (art. 37, al. 2, LS) ..................................................................70
+Placement.....................................................................................................................71
+Qualification du personnel des institutions (art. 39, al. 2, LS) ......................................72
+Création de nouveaux emplois .....................................................................................73
+Traitements...................................................................................................................74
+Budget (art. 40 LS)
+a) Elaboration ...............................................................................................................75
+b) Approbation par le Département ..............................................................................76
+c) Insuffisances budgétaires .........................................................................................77
+Gestion comptable et financière ...................................................................................78
+Présentation des comptes ............................................................................................79
 80
 
 410.111
 Article
-Fermeture de classes (art. 49 LS) ............................................................................ 102
-Ouverture et fermeture de classe ordonnées par le Département (art. 49, al. 2, LS) 103
+Financement et répartition des charges (art. 40 LS)................................................... 80
+Gestion des subventions ............................................................................................. 81
 
-SECTION 3 : Formation et composition des classes
-Formation des unités et organisation de l'enseignement ........................................... 104
-Principe...................................................................................................................... 105
-Enseignement par sections de classe
-a) En général ............................................................................................................. 106
-b) A l'école enfantine ................................................................................................. 107
-c) A l'école primaire ................................................................................................... 108
-Enseignement à niveaux ........................................................................................... 109
-Cas particuliers .......................................................................................................... 110
+TITRE TROISIEME : Fonctionnement général de l'école
+CHAPITRE PREMIER : Locaux et installations scolaires
+Accès aux bâtiments et locaux scolaires (art. 43 LS) .................................................. 82
 
-CHAPITRE IV : Plan d'études
-Publication (art. 50 LS) ............................................................................................. 111
-(article 112 abrogé)
-Athlète ou artiste de haut niveau (art. 56, al.3, LS)
-a) Principe ................................................................................................................. 113
-b) Requête ................................................................................................................. 114
-c) Aménagement d'horaire et congé .......................................................................... 115
-d) Renvoi ................................................................................................................... 116
-Sport scolaire facultatif (art. 57, al. 2, LS)
-a) But ......................................................................................................................... 117
-b) Autorités compétentes........................................................................................... 118
-c) Forme .................................................................................................................... 119
-d) Contenu des activités ............................................................................................ 120
-e) Financement et gestion ......................................................................................... 121
-Education sexuelle (art. 59 LS)
-a) Programme............................................................................................................ 122
-b) Renonciation.......................................................................................................... 123
-c) Animateurs............................................................................................................. 124
-Education aux médias ............................................................................................... 125
-Préparation au choix d'une profession (art. 61 et 62 LS) .......................................... 126
+CHAPITRE II : Temps scolaire et congés spéciaux
+Année scolaire, semestres (art. 46 LS)........................................................................ 83
+Congés officiels ........................................................................................................... 84
+Semaine scolaire (art. 48 LS) ...................................................................................... 85
+Nombre de leçons (art. 48 LS)
+a) Ecole enfantine........................................................................................................ 86
+b) Ecole primaire.......................................................................................................... 87
+c) Ecole secondaire ..................................................................................................... 88
+Durée des leçons (art. 48 LS) ..................................................................................... 89
+Autre découpage du temps d'enseignement (art. 48 LS)............................................. 90
+Autres formes d'enseignement .................................................................................... 91
+Congé spécial à une école ou une classe (art. 48 LS)................................................. 92
+Congé spécial à un élève (art. 48 LS).......................................................................... 93
 
-CHAPITRE V : Activités culturelles et sociales de l'école
-Activités culturelles (art. 63 LS) ................................................................................. 127
-Bibliothèques scolaires et de la jeunesse (art. 64 LS) .............................................. 128
-Activités sociales (art. 65 LS)..................................................................................... 129
+CHAPITRE III : Effectif, ouverture, fermeture et composition des classes
+SECTION 1 : Principes et normes relatifs au nombre de classes et de modules du
+cercle scolaire
+Principes (art. 49 LS) ................................................................................................... 94
+Nombre de classes du cercle scolaire
+a) Généralités .............................................................................................................. 95
+(article 96 abrogé)
+b) Ecole enfantine et primaire ...................................................................................... 97
+c) Ecole secondaire ..................................................................................................... 98
+d) Classe de transition et de soutien............................................................................ 99
 
+SECTION 2 : Ouverture et fermeture de classes
+Procédure (art. 49 LS) .............................................................................................. 100
+Ouverture de classes (art. 49 LS) ............................................................................. 101
 81
 
 410.111
 Article
-CHAPITRE VI : Participation à la formation et au perfectionnement des enseignants
-Liste des maîtres de stage (art. 66 LS).......................................................................130
+Fermeture de classes (art. 49 LS) .............................................................................102
+Ouverture et fermeture de classe ordonnées par le Département (art. 49, al. 2, LS) .103
 
-TITRE QUATRIEME : Parents et élèves
-CHAPITRE PREMIER : Parents
-Droits individuels, information (art. 69 LS) ..................................................................131
-Devoirs en cas d'absence (art. 72 LS)........................................................................132
-Absences justifiées.....................................................................................................133
-Violation des obligations scolaires (art. 73 LS) ..........................................................134
+SECTION 3 : Formation et composition des classes
+Formation des unités et organisation de l'enseignement............................................104
+Principe ......................................................................................................................105
+Enseignement par sections de classe
+a) En général ..............................................................................................................106
+b) A l'école enfantine ..................................................................................................107
+c) A l'école primaire ....................................................................................................108
+Enseignement à niveaux ............................................................................................109
+Cas particuliers...........................................................................................................110
 
-CHAPITRE II : Elèves
-SECTION 1 : Généralités
-Liberté d'information, d'expression et d'association (art. 74, al. 3, LS) .......................135
-Droit d'être entendu (art. 74, al. 4, LS).......................................................................136
-Participation des élèves (art. 74, al. 3, LS) ................................................................137
-Egalité entre garçons et filles (art. 75, al. 2, LS) .........................................................138
-Aide aux élèves en difficulté (art. 75, al. 3, LS)..........................................................139
-Etat des locaux scolaires (art. 77, al. 3, LS) ..............................................................140
-Occupations extrascolaires excessives ......................................................................141
-Assurance des élèves (art. 78 LS)
-a) Principe ..................................................................................................................142
-b) Activités couvertes .................................................................................................143
-c) Prestations..............................................................................................................144
+CHAPITRE IV : Plan d'études
+Publication (art. 50 LS) ..............................................................................................111
+(article 112 abrogé)
+Athlète ou artiste de haut niveau (art. 56, al.3, LS)
+a) Principe ..................................................................................................................113
+b) Requête..................................................................................................................114
+c) Aménagement d'horaire et congé...........................................................................115
+d) Renvoi ....................................................................................................................116
+Sport scolaire facultatif (art. 57, al. 2, LS)
+a) But ..........................................................................................................................117
+b) Autorités compétentes............................................................................................118
+c) Forme .....................................................................................................................119
+d) Contenu des activités .............................................................................................120
+e) Financement et gestion ..........................................................................................121
+Education sexuelle (art. 59 LS)
+a) Programme.............................................................................................................122
+b) Renonciation ..........................................................................................................123
+c) Animateurs .............................................................................................................124
+Education aux médias ................................................................................................125
+Préparation au choix d'une profession (art. 61 et 62 LS)...........................................126
 
-SECTION 2 : Admission et inscription des élèves
-Admission et inscription des élèves
-a) Ecole enfantine.......................................................................................................145
-b) Ecole primaire ........................................................................................................146
-c) Ecole secondaire ....................................................................................................147
-Changement de domicile ou de résidence .................................................................148
-Arrivée en cours de scolarité d'enfants de l'extérieur .................................................149
+CHAPITRE V : Activités culturelles et sociales de l'école
+Activités culturelles (art. 63 LS) ..................................................................................127
+Bibliothèques scolaires et de la jeunesse (art. 64 LS) ...............................................128
+Activités sociales (art. 65 LS) .....................................................................................129
 
 82
 
 410.111
 Article
-SECTION 3 : Carrière scolaire des élèves
-Sous-section 1 : Généralités
-Evaluation du travail scolaire (art. 80 LS) .................................................................. 150
-Bulletin scolaire officiel (art. 80 LS)........................................................................... 151
-Information des parents, carnet hebdomadaire (art. 80 LS) ...................................... 152
-Formes officielles de l'évaluation du travail (art. 80 LS)............................................ 153
+CHAPITRE VI : Participation à la formation et au perfectionnement des enseignants
+Liste des maîtres de stage (art. 66 LS)...................................................................... 130
 
-Sous-section 2 : Promotion et redoublement
-Définitions (art. 81 LS) ............................................................................................... 154
-I. A l'école primaire (art. 81 LS)
-1. A l'intérieur des cycles ........................................................................................... 155
-2. Admission au deuxième cycle................................................................................ 156
-3. Admission au troisième cycle................................................................................. 157
-4. Redoublement ....................................................................................................... 158
-5. Promotion anticipée, possibilité de sauter une classe (art. 75, al. 1, LS).............. 159
-II. Passage de l'école primaire à l'école secondaire
-1. Admission à l'école secondaire.............................................................................. 160
-2. Accès aux cours à niveaux .................................................................................... 161
-3. Accès aux options.................................................................................................. 162
-III. Promotion et orientation à l'école secondaire
-1. Principe.................................................................................................................. 163
-2. Note de promotion ................................................................................................. 164
-3. Maintien du profil scolaire ...................................................................................... 165
-4. Changement de niveaux
-a) Principes et conditions........................................................................................... 166
-b) Périodicité.............................................................................................................. 167
-5. Orientation dans le cadre des options
-a) Maintien de l'option lors d'un changement de degré.............................................. 168
-b) Changement d'option volontaire ............................................................................ 169
-6. Cours d'appui......................................................................................................... 170
-7. Redoublement ....................................................................................................... 171
+TITRE QUATRIEME : Parents et élèves
+CHAPITRE PREMIER : Parents
+Droits individuels, information (art. 69 LS) ................................................................. 131
+Devoirs en cas d'absence (art. 72 LS) ....................................................................... 132
+Absences justifiées .................................................................................................... 133
+Violation des obligations scolaires (art. 73 LS) ......................................................... 134
 
-SECTION 4 : Sanctions disciplinaires
-Mesures éducatives préalables ................................................................................. 172
-Sanctions disciplinaires (art. 83 LS)........................................................................... 173
-Détermination de la sanction (art. 82 LS) ................................................................. 174
-Autorités disciplinaires (art. 83 LS)
-a) Enseignant et commission d'école......................................................................... 175
-b) Département.......................................................................................................... 176
+CHAPITRE II : Elèves
+SECTION 1 : Généralités
+Liberté d'information, d'expression et d'association (art. 74, al. 3, LS) ...................... 135
+Droit d'être entendu (art. 74, al. 4, LS)...................................................................... 136
+Participation des élèves (art. 74, al. 3, LS) ............................................................... 137
+Egalité entre garçons et filles (art. 75, al. 2, LS) ........................................................ 138
+Aide aux élèves en difficulté (art. 75, al. 3, LS)......................................................... 139
+Etat des locaux scolaires (art. 77, al. 3, LS) ............................................................. 140
+Occupations extrascolaires excessives ..................................................................... 141
+Assurance des élèves (art. 78 LS)
+a) Principe ................................................................................................................. 142
+b) Activités couvertes................................................................................................. 143
+c) Prestations............................................................................................................. 144
+
+SECTION 2 : Admission et inscription des élèves
+Admission et inscription des élèves
+a) Ecole enfantine...................................................................................................... 145
+b) Ecole primaire........................................................................................................ 146
+c) Ecole secondaire ................................................................................................... 147
+Changement de domicile ou de résidence................................................................. 148
+Arrivée en cours de scolarité d'enfants de l'extérieur................................................. 149
+
 83
 
 410.111
 Article
-c) Compétence d'ordonner des mesures moins graves et menace ............................177
-Procédure (art. 83 LS) ...............................................................................................178
+SECTION 3 : Carrière scolaire des élèves
+Sous-section 1 : Généralités
+Evaluation du travail scolaire (art. 80 LS) ...................................................................150
+Bulletin scolaire officiel (art. 80 LS) ...........................................................................151
+Information des parents, carnet hebdomadaire (art. 80 LS) .......................................152
+Formes officielles de l'évaluation du travail (art. 80 LS).............................................153
 
-TITRE CINQUIEME : Enseignants
-CHAPITRE PREMIER : Eligibilité et nomination
-Mise au concours et éligibilité (art. 84 et 85 LS) ........................................................179
-Parution ......................................................................................................................180
-Postulations ................................................................................................................181
-Dispense de mise au concours (art. 85, al. 2, LS) .....................................................182
-Nomination par la commission d'école (art. 87 LS)....................................................183
-Nomination par le Département (art. 87, al. 2, LS) ....................................................184
-Engagement provisoire (art. 88 LS)............................................................................185
-Nomination définitive ..................................................................................................186
-Renouvellement des rapports de service (art. 89 LS)................................................187
-Maître auxiliaire
-a) Définition ................................................................................................................188
-b) Engagement ...........................................................................................................189
-c) Autorités compétentes ............................................................................................190
-Centrale des remplacements......................................................................................191
-Empêchement d'un enseignant ..................................................................................192
-Remplaçant ................................................................................................................193
+Sous-section 2 : Promotion et redoublement
+Définitions (art. 81 LS) ................................................................................................154
+I. A l'école primaire (art. 81 LS)
+1. A l'intérieur des cycles ............................................................................................155
+2. Admission au deuxième cycle ................................................................................156
+3. Admission au troisième cycle .................................................................................157
+4. Redoublement ........................................................................................................158
+5. Promotion anticipée, possibilité de sauter une classe (art. 75, al. 1, LS)...............159
+II. Passage de l'école primaire à l'école secondaire
+1. Admission à l'école secondaire...............................................................................160
+2. Accès aux cours à niveaux .....................................................................................161
+3. Accès aux options ..................................................................................................162
+III. Promotion et orientation à l'école secondaire
+1. Principe...................................................................................................................163
+2. Note de promotion ..................................................................................................164
+3. Maintien du profil scolaire .......................................................................................165
+4. Changement de niveaux
+a) Principes et conditions............................................................................................166
+b) Périodicité...............................................................................................................167
+5. Orientation dans le cadre des options
+a) Maintien de l'option lors d'un changement de degré ..............................................168
+b) Changement d'option volontaire .............................................................................169
+6. Cours d'appui..........................................................................................................170
+7. Redoublement ........................................................................................................171
 
-CHAPITRE II : Situation de l'enseignant
-Dérogation à l'obligation de domicile (art. 90, al. 2, LS).............................................194
-Transfert et déplacement de l'enseignant (art. 91 LS) ...............................................195
-Indemnité de déplacement (art. 91, al. 2, LS)
-a) En général ..............................................................................................................196
-b) Titulaire de poste partiel .........................................................................................197
-c) Limitation et versement de l'indemnité....................................................................198
-Retour à l'enseignement (art. 92 LS) .........................................................................199
-
-CHAPITRE III : Devoirs de l'enseignant
-Tâches administratives ...............................................................................................200
-Devoir de suppléance .................................................................................................201
-Excursions et manifestations scolaires ou parascolaires............................................202
-Attitude à l'égard de l'élève.........................................................................................203
-Formation permanente (art. 93, al. 4, LS)..................................................................204
-
+SECTION 4 : Sanctions disciplinaires
+Mesures éducatives préalables ..................................................................................172
+Sanctions disciplinaires (art. 83 LS) ...........................................................................173
+Détermination de la sanction (art. 82 LS) ..................................................................174
+Autorités disciplinaires (art. 83 LS)
+a) Enseignant et commission d'école .........................................................................175
+b) Département...........................................................................................................176
 84
 
 410.111
 Article
-Devoirs particuliers du maître de classe ou de module ............................................. 205
-Activité accessoire (art. 94 LS) ................................................................................. 206
+c) Compétence d'ordonner des mesures moins graves et menace ........................... 177
+Procédure (art. 83 LS) .............................................................................................. 178
 
-CHAPITRE IV : Droits des enseignants
-Appui aux jeunes enseignants (art. 99 LS) ............................................................... 207
-Associations professionnelles (art. 100 LS) ............................................................... 208
-Consultation des enseignants (art. 101 LS).............................................................. 209
+TITRE CINQUIEME : Enseignants
+CHAPITRE PREMIER : Eligibilité et nomination
+Mise au concours et éligibilité (art. 84 et 85 LS) ....................................................... 179
+Parution ..................................................................................................................... 180
+Postulations ............................................................................................................... 181
+Dispense de mise au concours (art. 85, al. 2, LS) .................................................... 182
+Nomination par la commission d'école (art. 87 LS)................................................... 183
+Nomination par le Département (art. 87, al. 2, LS) ................................................... 184
+Engagement provisoire (art. 88 LS) ........................................................................... 185
+Nomination définitive ................................................................................................. 186
+Renouvellement des rapports de service (art. 89 LS)............................................... 187
+Maître auxiliaire
+a) Définition................................................................................................................ 188
+b) Engagement .......................................................................................................... 189
+c) Autorités compétentes ........................................................................................... 190
+Centrale des remplacements ..................................................................................... 191
+Empêchement d'un enseignant ................................................................................. 192
+Remplaçant ............................................................................................................... 193
 
-CHAPITRE V : Résiliation des rapports de service
-Démission (art. 102 LS) ............................................................................................ 210
-Indemnité en cas de suppression du poste (art. 103 LS).......................................... 211
-Licenciement pour des motifs justifiés (art. 104 LS) ................................................. 212
+CHAPITRE II : Situation de l'enseignant
+Dérogation à l'obligation de domicile (art. 90, al. 2, LS)............................................ 194
+Transfert et déplacement de l'enseignant (art. 91 LS) .............................................. 195
+Indemnité de déplacement (art. 91, al. 2, LS)
+a) En général ............................................................................................................. 196
+b) Titulaire de poste partiel ........................................................................................ 197
+c) Limitation et versement de l'indemnité................................................................... 198
+Retour à l'enseignement (art. 92 LS) ........................................................................ 199
 
-CHAPITRE VI : Congés
-Congé ........................................................................................................................ 213
-
-TITRE SIXIEME : Organisation de l'école
-CHAPITRE PREMIER : Dispositions générales
-Cercle scolaire (art. 107 et 108 LS) .......................................................................... 214
-Statuts du syndicat ou de l'entente intercommunale.................................................. 215
-Exceptions (art. 107 et 108 LS) ............................................................................... 216
-Dimension des cercles scolaires (art. 107 et 108 LS)
-a) Ecole enfantine...................................................................................................... 217
-b) Ecole primaire........................................................................................................ 218
-c) Ecole secondaire ................................................................................................... 219
-Création et gestion de classes de transition et de soutien (art. 30, 33, 49, 87, al. 2, et
-108 LS) ...................................................................................................................... 220
-Création et gestion de classes d'orientation (art. 26 et 108, al. 3, LS) ...................... 221
-Locaux scolaires (art. 109 LS)
-a) Usage des locaux scolaires ................................................................................... 222
-b) Transforma- tion des locaux scolaires ................................................................... 223
-c) Salubrité des locaux scolaires ............................................................................... 224
-Tâches du cercle scolaire, règlement scolaire local (art. 109 LS)............................. 225
+CHAPITRE III : Devoirs de l'enseignant
+Tâches administratives .............................................................................................. 200
+Devoir de suppléance ................................................................................................ 201
+Excursions et manifestations scolaires ou parascolaires........................................... 202
+Attitude à l'égard de l'élève ........................................................................................ 203
+Formation permanente (art. 93, al. 4, LS)................................................................. 204
 
 85
 
 410.111
 Article
+Devoirs particuliers du maître de classe ou de module ..............................................205
+Activité accessoire (art. 94 LS) ..................................................................................206
+
+CHAPITRE IV : Droits des enseignants
+Appui aux jeunes enseignants (art. 99 LS) ................................................................207
+Associations professionnelles (art. 100 LS)................................................................208
+Consultation des enseignants (art. 101 LS)...............................................................209
+
+CHAPITRE V : Résiliation des rapports de service
+Démission (art. 102 LS) .............................................................................................210
+Indemnité en cas de suppression du poste (art. 103 LS) ..........................................211
+Licenciement pour des motifs justifiés (art. 104 LS) ..................................................212
+
+CHAPITRE VI : Congés
+Congé .........................................................................................................................213
+
+TITRE SIXIEME : Organisation de l'école
+CHAPITRE PREMIER : Dispositions générales
+Cercle scolaire (art. 107 et 108 LS) ...........................................................................214
+Statuts du syndicat ou de l'entente intercommunale...................................................215
+Exceptions (art. 107 et 108 LS) ................................................................................216
+(article 217 abrogé)
+Dimension des cercles scolaires
+a) Ecole primaire ........................................................................................................218
+b) Ecole secondaire....................................................................................................219
+Création et gestion de classes de transition et de soutien (art. 30, 33, 49, 87, al. 2, et
+108 LS) .......................................................................................................................220
+Création et gestion de classes d'orientation (art. 26 et 108, al. 3, LS).......................221
+Locaux scolaires (art. 109 LS)
+a) Usage des locaux scolaires....................................................................................222
+b) Transformation des locaux scolaires ......................................................................223
+c) Salubrité des locaux scolaires ................................................................................224
+Tâches du cercle scolaire, règlement scolaire local (art. 109 LS)..............................225
+
+86
+
+410.111
+Article
 CHAPITRE II : Commission d'école
-Nombre de membres, principe ...................................................................................226
-Membres nommés par le Gouvernement (art. 114, al. 2, LS)....................................227
-Désignation des membres (art. 110, 111, 112 et 114 LS) .........................................228
-Constitution des commissions ....................................................................................229
-Délégation de compétences .......................................................................................230
-Visites de l'école et des classes (art. 118 LS) ...........................................................231
-Surveillance des enseignants (art. 118 LS) ...............................................................232
-Conciliation (art. 119 LS) ...........................................................................................233
+Nombre de membres, principe................................................................................... 226
+Membres nommés par le Gouvernement (art. 114, al. 2, LS) ................................... 227
+Désignation des membres (art. 110, 111, 112 et 114 LS) ........................................ 228
+Constitution des commissions ................................................................................... 229
+Délégation de compétences ...................................................................................... 230
+Visites de l'école et des classes (art. 118 LS)........................................................... 231
+Surveillance des enseignants (art. 118 LS) .............................................................. 232
+Conciliation (art. 119 LS) .......................................................................................... 233
 Participation des enseignants (art. 120 LS)
-a) Régulière ................................................................................................................234
-b) Occasionnelle.........................................................................................................235
+a) Régulière ............................................................................................................... 234
+b) Occasionnelle ........................................................................................................ 235
 Participation des parents (art. 120 LS)
-a) Nombre de représentants.......................................................................................236
-b) Procédure de désignation.......................................................................................237
-Formation des membres des commissions d'école ....................................................238
-Secret de fonction.......................................................................................................239
+a) Nombre de représentants ...................................................................................... 236
+b) Procédure de désignation...................................................................................... 237
+Formation des membres des commissions d'école ................................................... 238
+Secret de fonction...................................................................................................... 239
 
 CHAPITRE III : Collège des enseignants et directeur
-Participation du corps enseignant (art. 101, al. 1 et 2, LS) .........................................240
+Participation du corps enseignant (art. 101, al. 1 et 2, LS) ........................................ 240
 Collège des enseignants
-a) Principe ..................................................................................................................241
-b) Présidence et réunions...........................................................................................242
-c) Compétences .........................................................................................................243
+a) Principe ................................................................................................................. 241
+b) Présidence et réunions.......................................................................................... 242
+c) Compétences......................................................................................................... 243
 Directeur
-a) Mise au concours (art. 121, al. 2, LS)....................................................................244
-b) Consultation des enseignants ................................................................................245
-c) Vice-directeur et répondant administratif ................................................................246
-d) Cercles secondaires avec plusieurs écoles............................................................247
-e) Durée des fonctions ...............................................................................................248
-f) Tâches des directeurs (art. 122 et 123 LS) ...........................................................249
-Rétribution et allégement d'horaire (art. 123 LS) .......................................................250
+a) Mise au concours (art. 121, al. 2, LS)................................................................... 244
+b) Consultation des enseignants................................................................................ 245
+c) Vice-directeur et répondant administratif ............................................................... 246
+d) Cercles secondaires avec plusieurs écoles ........................................................... 247
+e) Durée des fonctions............................................................................................... 248
+f) Tâches des directeurs (art. 122 et 123 LS)........................................................... 249
+Rétribution et allégement d'horaire (art. 123 LS) ...................................................... 250
 
 CHAPITRE IV : Médiateur et autres fonctions
 
-63
+62
 
-Médiateur (art. 124 LS)..............................................................................................251
-Autres fonctions (art. 125 LS) ....................................................................................252
+Médiateur (art. 124 LS)............................................................................................. 251
+Autres fonctions (art. 125 LS) ................................................................................... 252
 Dispositions communes
-a) Désignation ............................................................................................................253
-b) Subordination .........................................................................................................254
-c) Rétribution et allégement d'horaire .........................................................................255
-86
+a) Désignation............................................................................................................ 253
+b) Subordination ........................................................................................................ 254
+c) Rétribution et allégement d'horaire ........................................................................ 255
+87
 
 410.111
 Article
@@ -5172,7 +5146,7 @@ fonctions
 
 Formation et perfectionnement des directeurs et titulaires de
 
-Formation et perfectionnement professionnel............................................................ 256
+Formation et perfectionnement professionnel.............................................................256
 
 TITRE SEPTIEME : Services auxiliaires
 CHAPITRE PREMIER :
@@ -5180,75 +5154,75 @@ psychologie scolaire
 
 Centre d'orientation scolaire et professionnelle et de
 
-Renvoi ....................................................................................................................... 257
+Renvoi ........................................................................................................................257
 
 CHAPITRE II : Service de santé scolaire et service dentaire scolaire
-Renvoi ....................................................................................................................... 258
+Renvoi ........................................................................................................................258
 
 CHAPITRE III : Devoirs scolaires et devoirs surveillés
 SECTION 1 : Devoirs à domicile
-Principes .................................................................................................................... 259
+Principes.....................................................................................................................259
 
 SECTION 2 : Devoirs surveillés
-Principe...................................................................................................................... 260
-Gratuité (art. 138, al. 4, LS) ...................................................................................... 261
-Organisation (art. 139 LS) ........................................................................................ 262
-Surveillance et animation (art. 138 et 139 LS) ......................................................... 263
-Permanences........................................................................................................... 263a
+Principe ......................................................................................................................260
+Gratuité (art. 138, al. 4, LS) .......................................................................................261
+Organisation (art. 139 LS) .........................................................................................262
+Surveillance et animation (art. 138 et 139 LS)..........................................................263
+Permanences ...........................................................................................................263a
 
 CHAPITRE IV : Economat scolaire
 Collaboration entre le Service de l'enseignement et l'Economat cantonal (art. 140 et
-141 LS) ...................................................................................................................... 267
-Principes d'édition (art. 140 et 141 LS) .................................................................... 265
-Financement (art. 140 et 141 LS) ............................................................................ 266
-Gestion des stocks (art. 141 LS)............................................................................... 267
-Formules administratives et publications du Département (art. 141 LS)................... 268
-
-87
-
-410.111
-Article
-TITRE HUITIEME : Voies de droit
-Dénonciations (art. 156 LS)
-a) Définition et forme ..................................................................................................269
-b) Plaignant ................................................................................................................270
-c) Procédure ...............................................................................................................271
-
-TITRE NEUVIEME : Dispositions transitoires et finales
-CHAPITRE PREMIER : Dispositions d'exécution
-Exécution....................................................................................................................272
-
-CHAPITRE II : Modification et abrogation du droit en vigueur
-SECTION 1 : Modification du droit en vigueur
-Modification de l'ordonnance concernant le séjour et l'établissement des étrangers..273
-Modification de l'ordonnance portant exécution de la loi sur la formation du corps
-enseignant ..................................................................................................................274
-Modification de l'ordonnance fixant le nombre des leçons obligatoires des
-enseignants ................................................................................................................275
-Modification de l'ordonnance concernant l'indemnisation des enseignants en cas de
-licenciement ou de non-réélection consécutifs à une décision de fermeture de classe276
-Modification de l'ordonnance concernant le remplacement des enseignants .............277
-Modification du règlement des écoles moyennes .......................................................278
-Modification de l'ordonnance sur le sport scolaire facultatif........................................279
-Modification de l'ordonnance sur les bourses et prêts d'études..................................280
-
-SECTION 2 : Abrogation du droit en vigueur
-Clause abrogatoire .....................................................................................................281
-
-CHAPITRE III : Dispositions transitoires
-Directives et mises au concours .................................................................................282
-Rapport sur la réalisation de la réforme scolaire ........................................................283
-Transports scolaires reconnus antérieurement...........................................................284
-Enseignement des activités créatrices sur textiles .....................................................285
+141 LS) .......................................................................................................................267
+Principes d'édition (art. 140 et 141 LS).....................................................................265
+Financement (art. 140 et 141 LS) .............................................................................266
+Gestion des stocks (art. 141 LS) ...............................................................................267
+Formules administratives et publications du Département (art. 141 LS) ...................268
 
 88
 
 410.111
 Article
-CHAPITRE IV : Entrée en vigueur
-Entrée en vigueur ...................................................................................................... 286
+TITRE HUITIEME : Voies de droit
+Dénonciations (art. 156 LS)
+a) Définition et forme ................................................................................................. 269
+b) Plaignant ............................................................................................................... 270
+c) Procédure .............................................................................................................. 271
+
+TITRE NEUVIEME : Dispositions transitoires et finales
+CHAPITRE PREMIER : Dispositions d'exécution
+Exécution ................................................................................................................... 272
+
+CHAPITRE II : Modification et abrogation du droit en vigueur
+SECTION 1 : Modification du droit en vigueur
+Modification de l'ordonnance concernant le séjour et l'établissement des étrangers. 273
+Modification de l'ordonnance portant exécution de la loi sur la formation du corps
+enseignant ................................................................................................................. 274
+Modification de l'ordonnance fixant le nombre des leçons obligatoires des
+enseignants ............................................................................................................... 275
+Modification de l'ordonnance concernant l'indemnisation des enseignants en cas de
+licenciement ou de non-réélection consécutifs à une décision de fermeture de classe276
+Modification de l'ordonnance concernant le remplacement des enseignants ............ 277
+Modification du règlement des écoles moyennes ...................................................... 278
+Modification de l'ordonnance sur le sport scolaire facultatif ....................................... 279
+Modification de l'ordonnance sur les bourses et prêts d'études................................. 280
+
+SECTION 2 : Abrogation du droit en vigueur
+Clause abrogatoire .................................................................................................... 281
+
+CHAPITRE III : Dispositions transitoires
+Directives et mises au concours ................................................................................ 282
+Rapport sur la réalisation de la réforme scolaire........................................................ 283
+Transports scolaires reconnus antérieurement.......................................................... 284
+Enseignement des activités créatrices sur textiles..................................................... 285
 
 89
+
+410.111
+Article
+CHAPITRE IV : Entrée en vigueur
+Entrée en vigueur .......................................................................................................286
+
+90
 
 410.111
 
@@ -5344,7 +5318,7 @@ Commissions d'école
 230
 228
 
-90
+91
 
 410.111
 
@@ -5455,7 +5429,7 @@ Ecole enfantine
 7
 
 9
-91
+92
 
 410.111
 
@@ -5576,7 +5550,7 @@ Ordonnance
 56
 60
 
-92
+93
 
 410.111
 
@@ -5692,7 +5666,7 @@ Ordonnance
 55
 150
 
-93
+94
 
 410.111
 
@@ -5818,7 +5792,7 @@ Ordonnance
 210
 199
 200
-94
+95
 
 410.111
 
@@ -5925,7 +5899,7 @@ Institutions spécialisées
 
 39
 
-95
+96
 
 410.111
 
@@ -6028,7 +6002,7 @@ Organes de gestion
 111
 112
 
-96
+97
 
 410.111
 
@@ -6136,7 +6110,7 @@ Pédagogie compensatoire
 52
 62
 
-97
+98
 
 410.111
 
@@ -6230,7 +6204,7 @@ Ordonnance
 163
 171
 
-98
+99
 
 410.111
 
@@ -6332,7 +6306,7 @@ Transition (classe de)
 85
 52
 
-99
+100
 
 410.111
 
@@ -6391,4 +6365,8 @@ Voies de droit
 155
 155
 
-100
+101
+
+410.111
+
+102
