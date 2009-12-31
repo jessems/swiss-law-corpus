@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Finanzhaushaltgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/52074/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/52077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "pdf"
 ---
@@ -35,13 +35,17 @@ G 1977 138 und G 1978 34
 
 Änderungen
 
-Tabelle (22KB)
+Tabelle (48KB)
 
 Rechtstext
 
 HTML
 
+Hinweise
+
 PDF (181KB)
+
+neuer Erlass per 1. Januar 2011
 
 Tabelle der Änderungen des Finanzhaushaltgesetzes vom 13. September 1977 (G 1977 138)
 Nr. der
@@ -82,17 +86,32 @@ G 1987 205
 
 geändert
 
-§§ 13, 21, 23;
-Zwischentitel
-vor § 25; §§ 27, 28
-§ 9a
-§§ 31–33
-§§ 14, 30
-§§ 37, 42
-
-geändert
-
 2.
+
+3.
+
+4.
+5.
+6.
+7.
+
+8.
+9.
+
+10.
+
+G über die
+Arbeitslosenversicherung
+und die
+Arbeitslosenhilfe
+Organisationsgesetz
+Änderung
+Staatsbeitragsgesetz
+Organisationsgesetz, Änderung
+Änderung
+
+Umwandlungsgesetz
+Organisationsgesetz, Änderung
 
 15. 3. 88
 
@@ -105,11 +124,6 @@ G 1988 69
 K 1995 739
 
 G 1995 263
-
-Änderung
-Staatsbeitragsgesetz
-Organisationsgesetz, Änderung
-Änderung
 
 23. 10. 95
 17. 9. 96
@@ -131,9 +145,6 @@ G 2000 273
 K 2000 1738
 
 G 2000 359
-
-Umwandlungsgesetz
-Organisationsgesetz, Änderung
 
 8. 5. 00
 
@@ -179,24 +190,6 @@ K 2007 2468
 G 2007 95
 G 2007 342
 
-3.
-
-4.
-5.
-6.
-7.
-
-8.
-9.
-
-10.
-
-G über die
-Arbeitslosenversicherung
-und die
-Arbeitslosenhilfe
-Organisationsgesetz
-
 14.
 15.
 
@@ -213,17 +206,31 @@ G 2008 256
 G 2008 283
 
 16.
+17.
 
 Änderung
+G über den
+öffentlichen
+Verkehr
 
 3. 11. 08
+22. 6. 09
 
 K 2008 2898
+K 2009 1757
 
 G 2009 1
+G 2009 295
 
 1
 
+§§ 13, 21, 23;
+Zwischentitel
+vor § 25; §§ 27, 28
+§ 9a
+§§ 31–33
+§§ 14, 30
+§§ 37, 42
 Ingress;
 §§ 2, 9, 17, 18
 § 44a
@@ -245,10 +252,13 @@ Ingress
 § 27
 §§ 2, 25, 29
 § 17
+§1
 
 eingefügt
 geändert
 
+geändert
+
 eingefügt
 aufgehoben
 geändert
@@ -266,6 +276,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -292,8 +303,8 @@ das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
 3
 
 Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die
-Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für
-Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt.3
+Familienausgleichskasse des Kantons Luzern, die Gebäudeversicherung, die Arbeitslosenkasse des Kantons Luzern und der Verkehrsverbund Luzern sind dem Gesetz nicht
+unterstellt.3
 
 §2
 
@@ -311,7 +322,8 @@ GR 1977 34
 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008
 (G 2008 256).
 3
-Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+Fassung gemäss Gesetz über den öffentlichen Verkehr vom 22. Juni 2009, in Kraft seit dem
+1. Januar 2010 (G 2009 295).
 
 2
 
