@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.710
 
 (VMSV)
-vom 11. Februar 2004 (Stand am 1. Januar 2009)
+vom 11. Februar 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 3, 8, 43, 57, 106 des Strassenverkehrsgesetzes
@@ -680,7 +680,7 @@ Art. 30
 
 Ausbildungs- und Prüfungsfahrzeuge
 
-Das SVSAA bestimmt im Einvernehmen mit dem ASTRA die einzelnen Kategorien die Ausbildungs- und Prüfungsfahrzeuge sowie deren Ausrüstung.
+Das SVSAA bestimmt im Einvernehmen mit dem ASTRA die einzelnen Kategorien der Ausbildungs- und Prüfungsfahrzeuge sowie deren Ausrüstung.
 
 3. Abschnitt: Führerprüfung
 Art. 31
@@ -1025,7 +1025,7 @@ die gemäss der Verordnung vom 8. Dezember 199734 über den Einsatz militärisch
 
 14
 
-SR 510.212
+SR 513.74
 
 Militärischer Strassenverkehr
 
@@ -1335,12 +1335,11 @@ Ruhe- und Lenkzeit
 
 1 Der Fahrzeugführer oder die Fahrzeugführerin muss zu jedem Zeitpunkt seiner
 
-bzw. ihrer Tätigkeit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von sechs Stunden einhalten.
+bzw. ihrer Tätigkeit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von 6 Stunden einhalten.
 2 Bei Übungen kann die Ruhezeit aufgeteilt werden. In diesem Fall muss sie
 
-mindestens acht Stunden dauern. Möglich ist eine Aufteilung in Blöcke von
-einmal vier und zweimal zwei Stunden, einmal fünf und einmal drei Stunden oder
-zweimal vier Stunden.
+mindestens 8 Stunden dauern. Möglich ist eine Aufteilung in Blöcke von einmal 4
+und zweimal 2 Stunden, einmal 5 und einmal 3 Stunden oder zweimal 4 Stunden.
 3 Als Ruhezeit gilt:
 
 a.
@@ -1353,9 +1352,9 @@ b.
 der allgemeine Urlaub (ohne Hin- und Rückweg).
 
 4 Die befohlenen Essenszeiten gelten nicht als Ruhezeit.
-5 Die reine Lenkzeit darf innerhalb von 24 Stunden zehn Stunden nicht über-
+5 Die reine Lenkzeit darf innerhalb von 24 Stunden 10 Stunden nicht überschrei-
 
-schreiten.
+ten.
 Art. 6240
 
 Einsatzzeitkontrolle
@@ -1363,10 +1362,18 @@ Einsatzzeitkontrolle
 Der Fahrzeugführer oder die Fahrzeugführerin im besoldeten Militärdienst muss
 eine Einsatzzeitkontrolle über die der Fahrt vorangegangenen 24 Stunden führen
 und diese stets auf sich tragen.
+Art. 6341
 
-39
+Alkohol- und Betäubungsmittelkonsum
+
+1 Der Fahrzeugführer oder die Fahrzeugführerin, der oder die weiss oder nach den
+
+Umständen wissen kann, dass er oder sie im Zusammenhang mit einer militäri39
 40
+41
 
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5653).
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
@@ -1375,15 +1382,10 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 19
 
 510.710
-Art. 6341
 
 Organisation und Verwaltung
 
-Alkohol- und Betäubungsmittelkonsum
-
-1 Der Fahrzeugführer oder die Fahrzeugführerin, der oder die weiss oder nach den
-
-Umständen wissen kann, dass er oder sie im Zusammenhang mit einer militärischen Übung oder einer dienstlichen Verrichtung der Truppe ein Motorfahrzeug
+schen Übung oder einer dienstlichen Verrichtung der Truppe ein Motorfahrzeug
 führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.
 2 Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Blutalkohol-
 
@@ -1418,7 +1420,6 @@ Blutuntersuchung
 Eine Blutuntersuchung ist anzuordnen, wenn der tiefere Wert der beiden AtemAlkoholmessungen einer Blutalkoholkonzentration von 0,10 Promille und mehr,
 aber weniger als 0,80 entspricht und der Fahrzeugführer oder die Fahrzeugführerin das Ergebnis der Messungen nicht anerkennt.
 
-41
 42
 43
 44
@@ -1426,8 +1427,6 @@ aber weniger als 0,80 entspricht und der Fahrzeugführer oder die Fahrzeugführe
 
 20
 
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5653).
 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 SR 741.013
@@ -1880,6 +1879,7 @@ Art. 101 Abs. 8 erster Satz
 2. Die Verkehrszulassungsverordnung vom 27. Oktober 197651:
 Art. 130 Abs. 1 zweiter Satz
 …
+
 48
 49
 50
@@ -1959,6 +1959,10 @@ SR 0.741.621
 56
 57
 
+ziviles Personal der Verteidigung, für Beförderungen innerhalb des Departementsbereichs Verteidigung.
+
+c.
+
 auf ausländischem Hoheitsgebiet;
 
 für Beförderungen durch zivile Leistungserbringer;
@@ -1977,11 +1981,7 @@ d.
 
 Die Anhänge 1 und 2 gelten nicht:
 
-ziviles Personal der Verteidigung, für Beförderungen innerhalb des Departementsbereichs Verteidigung.
-
-c.
-
-Fassung gemäss Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+Fassung gemäss Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6435).
 SR 741.621
 SR 0.741.621
 
@@ -1995,21 +1995,21 @@ Die Anhänge 1 und 2 der vorliegenden Verordnung gelten für:
 
 1102
 
-die Truppe im besoldeten Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR57 als Absenderin, Befördererin,
-Empfängerin, Verladerin oder Verpackerin von gefährlichen Gütern beteiligt ist;
+die Truppe im besoldeten Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR57 als Absenderin, Beförderin, Empfängerin, Verladerin oder Verpackerin von gefährlichen Gütern beteiligt ist;
 
-Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der SDR56.
+Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November
+200256 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
 
 1101
+
+a.
+
+Geltungsbereich und Anwendbarkeit
 
 Anhang 155
 (Art. 41 Abs. 2 und 58)
 
 510.710
-
-a.
-
-Geltungsbereich und Anwendbarkeit
 
 1100
 
@@ -2048,8 +2048,7 @@ Freistellungen in Zusammenhang mit der Art der Beförderungsdurchführung
 
 b.
 
-Das SVSAA kann mit Zustimmung des ASTRA Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Fahrzeuge sowie die Kennzeichnung der Versandstücke, Container, Fahrzeuge und
-Aggregate.
+Das SVSAA kann mit Zustimmung des ASTRA Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Fahrzeuge sowie die Kennzeichnung der Versandstücke, Container, Fahrzeuge und Aggregate.
 
 1106
 
@@ -2057,8 +2056,8 @@ Beförderungen von in der Anlage A des ADR nicht näher bezeichneten Maschinen o
 Aufbau oder in ihren Funktionselementen gefährliche Güter enthalten, vorausgesetzt, es werden Massnahmen getroffen,
 die unter normalen Beförderungsbedingungen ein Freiwerden des Inhalts verhindern;
 
-Militärfahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehälter), ortsbewegliche Tanks sowie Batterie-Fahrzeuge und Gascontainer mit mehreren Elementen (MEGC) sowie die
-Führer und Führerinnen solcher Fahrzeuge sind der SDR und dem ADR unterstellt.
+Militärfahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehälter), ortsbewegliche Tanks sowie Batterie-Fahrzeuge und Gascontainer mit mehreren Elementen (MEGC) sowie die Führer
+und Führerinnen solcher Fahrzeuge sind der SDR und dem ADR unterstellt.
 
 1105
 
@@ -2080,17 +2079,21 @@ Organisation und Verwaltung
 
 31
 
-1502
+Gefährliche Güter, die nach den Ziffern 1200–1401 freigestellt sind, bleiben in der Berechnung nach Ziffer 1502 unberücksichtigt.
 
-für feste Stoffe, verflüssigte Gase, tiefgekühlt verflüssigte Gase und gelöste Gase: die Nettomasse in kg;
+1503
 
 für flüssige Stoffe und verdichtete Gase: der nominale Fassungsraum (Nenninhalt) des Gefässes in Liter.
-
-b.
 
 c.
 
 Wenn gefährliche Güter in derselben Beförderungseinheit befördert werden, darf die Summe der Menge der Stoffe und Gegenstände, multipliziert mit dem jeweiligen Faktor des gefährlichen Gutes in Anhang 2 Spalte 8, 1000 (Freigrenze) nicht überschreiten.
+
+für feste Stoffe, verflüssigte Gase, tiefgekühlt verflüssigte Gase und gelöste Gase: die Nettomasse in kg;
+
+b.
+
+1502
 
 für Gegenstände: die Bruttomasse in kg (für Gegenstände der Klasse 1: die Nettomasse des explosiven Stoffes in kg);
 
@@ -2142,69 +2145,56 @@ Freistellungen in Zusammenhang mit der Beförderung von Gasen
 
 Militärischer Strassenverkehr
 
-Gefährliche Güter, die unter den Befreiungsbedingungen der Ziffern 1501–1504 befördert werden, unterliegen in den Tunnels
-gemäss Tabelle 10B denselben Einschränkungen pro Beförderungseinheit wie die nicht befreiten Güter. Beförderungen nach den
-Ziffern 1201 Buchstabe b und 1401 Buchstabe a sind hingegen von diesen Tunneleinschränkungen befreit.
-
-Bei einer Überschreitung der vorgeschriebenen Grenzen für die freie Durchfahrt durch diese Tunnels kann das SVSAA nach
-Rücksprache mit den zuständigen zivilen Behörden eine Einzelbewilligung für die Beförderung gefährlicher Güter erteilen.
-
-1603
-
-1604
-
 32
 
 SR 741.21
 
-Bestimmte, entsprechend signalisierte Strassenstrecken (Anhang 2 Ziffern 2.10.1, 2.11 und Art. 19 Abs. 1 SSV) dürfen von Fahrzeugen mit gefährlichen Gütern nicht, nur mit beschränkten Mengen oder nur mit Bewilligung befahren werden. Die Liste dieser
-Güter, die Strassenstrecken, die Mengenangaben sowie die für die Bewilligung zuständige Behörde sind in den Anhängen 1 und 2
-dieser Verordnung enthalten.
+Bei einer Überschreitung der vorgeschriebenen Grenzen für die freie Durchfahrt durch die in Tabelle 10B aufgeführten Tunnels
+kann das SVSAA in begründeten Ausnahmefällen und im Einvernehmen mit den zuständigen zivilen Behörden eine Einzelbewilligung für die Beförderung gefährlicher Güter erteilen. Dabei können besondere betriebliche Massnahmen angeordnet werden
+(u.a. Durchfahrt während bestimmten Uhrzeiten, Durchfahrt in Konvois mit Begleitfahrzeugen oder Verwendung besonderer
+Warnvorrichtungen).
 
-1602
+1603
 
 59
 
-Beförderungseinschränkungen durch die zuständigen Behörden
+Bestimmte, entsprechend signalisierte Strassenstrecken (Anhang 2 Ziff. 2.10.1, 2.11 und Art. 19 Abs. 1 SSV) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur beschränkt befahren werden. Diese Strecken sowie die Beschränkungen sind in den
+Tabellen 10A und 10B sowie im Anhang 2 dieser Verordnung enthalten.
 
-Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 197959; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen
-verkehren.
+1602
+
+d.
+
+Beförderungseinschränkungen durch die zuständigen Behörden
 
 c.
 
-1601
+Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 197959, SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen
+verkehren.
 
-Teil 8 mit Ausnahme der Ziffern 8101, 8106, 8110–8112, 8205, 8301–8303 und 8305–8403;
+Teil 9;
 
-Teil 9.
+Tabelle 10B.
 
 b.
 
-1600
+1601
 
 Ziffer 1601;
 
-a.
+Teil 8 mit Ausnahme der Ziffern 8101, 8106, 8110–8112, 8205, 8301–8303 und 8305–8403;
 
-Gefährliche Güter, die nach den Ziffern 1200–1401 freigestellt sind, bleiben in der Berechnung nach Ziffer 1502 unberücksichtigt.
+a.
 
 Wenn die nach Ziffer 1502 berechneten Werte nicht überschritten werden, dürfen gefährliche Güter in Versandstücken in derselben Beförderungseinheit befördert werden, ohne dass nachfolgende Vorschriften von Anhang 1 anzuwenden sind:
 
-1504
-
 510.710
 
-1503
+1600
+
+1504
 
 Organisation und Verwaltung
-
-Bewilligungsregelungen für Beförderungen nach den Ziffern 1604–1702 und Kontrollen
-
-Der Fahrzeugführer oder die Fahrzeugführerin muss die vom SVSAA ausgestellte Bewilligung ab Verladeort bis zum Bestimmungsort mit sich führen.
-
-1800
-
-1801
 
 33
 
@@ -2212,9 +2202,36 @@ Der Fahrzeugführer oder die Fahrzeugführerin muss die vom SVSAA ausgestellte B
 
 SR 814.501
 
-3100
+Der Fahrzeugführer oder die Fahrzeugführerin muss die vom SVSAA ausgestellte Bewilligung ab Verladeort bis zum Bestimmungsort mit sich führen.
 
-2100
+1801
+
+Tel.
+Fax
+
+Innerhalb der Bürozeiten
+
+Ausserhalb der Bürozeiten
+
++41 (0)31 323 37 88
+
++41 (0)31 324 29 06
+
+Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA)
+CH-3003 Bern
+oder Mobile
+
++41 (0)79 211 11 31
+
++41 (0)79 211 69 46
+
++41 (0)31 324 10 43
+
+Bewilligungsregelungen für Beförderungen nach den Ziffern 1603–1702 und Kontrollen
+
+1800
+
+oder
 
 In allen anderen Fällen, insbesondere wenn das Material nuklidspezifisch in einer Umgangsbewilligung des BAG aufgeführt ist,
 sind die Vorschriften der SDR/ADR, Klasse 7, zwingend einzuhalten. Beförderungen dieser Art müssen mindestens 10 Tage im
@@ -2222,15 +2239,7 @@ Voraus dem SVSAA gemeldet werden.
 
 1702
 
-Die gefährlichen Güter mit den entsprechenden Sondervorschriften sind in Anhang 2 aufgeführt.
-
-Teil 3
-Verzeichnis der gefährlichen Güter und Sondervorschriften
-
-Die Klassifizierung gefährlicher Güter (Zuordnung der UN-Nr.) richtet sich nach dem ADR.
-
-Teil 2
-Klassifizierung
+Behörde, die das Visum bzw. die Bewilligung erteilt
 
 Beförderung von radioaktiven Stoffen
 
@@ -2248,39 +2257,19 @@ Militärischer Strassenverkehr
 
 34
 
-Die Tanks werden mit dicht verschlossenen Tanköffnungen oder, sofern dies möglich ist, in gedeckten Fahrzeugen oder in
-bedeckten Fahrzeugen mit ausreichender Belüftung befördert.
-
-An den Aussenwänden der Tanks oder ihrer Holzrahmen ist beidseitig sowie vorne und hinten je ein Grosszettel (Placard)
-Nr. 3 angebracht. Wenn die Tanks in bedeckten oder gedeckten Fahrzeugen befördert werden, sind die Grosszettel beidseitig sowie hinten am Fahrzeug anzubringen.
-
-Die Angabe im Beförderungspapier lautet:
-«Leerer Kraftstofftank für Luftfahrzeuge, letztes Ladegut: UN 1223 Kerosin, 3, III».
-
-e.
-
-f.
-
-g.
-
-Alle übrigen Vorschriften der SDR und des ADR bleiben anwendbar.
-
-Zum Transport sind die Entleerungsstutzen mit Gummikappen oder mittels Verschlusseinrichtungen dicht verschlossen.
-
-Die Tanks sind in stapelbaren Holzrahmen so eingesetzt, dass ein Verrutschen und eine Beschädigung ausgeschlossen sind.
-
-d.
+Der Fassungsraum jedes Tanks übersteigt nicht 1500 Liter.
 
 Die Tanks sind zylindrische Behälter aus einer Aluminiumlegierung mit einer Wanddicke von 2–3 mm, mit verschliessbaren Befüllöffnungen und oben liegenden Entleerungsstutzen.
+
+Zum Transport sind die Entleerungsstutzen mit Gummikappen oder mittels Verschlusseinrichtungen dicht verschlossen.
 
 b.
 
 c.
 
-Der Fassungsraum jedes Tanks übersteigt nicht 1500 Liter.
-
 Abweichend von den Bestimmungen der SDR und des ADR dürfen ungereinigte, leere Kraftstofftanks für Luftfahrzeuge der
-Luftwaffe, die Kerosin (UN 1223) enthalten haben, unter folgenden Bedingungen wie ungereinigte, leere Verpackungen der Klasse 3 befördert werden:
+Luftwaffe, die Kerosin (UN 1223) oder Düsenkraftstoff (UN 1863, VG III) enthalten haben, unter folgenden Bedingungen wie
+ungereinigte, leere Verpackungen der Klasse 3 befördert werden:
 
 4200
 
@@ -2289,17 +2278,111 @@ a.
 Gefährliche Güter dürfen nur in bauartgeprüften Original- oder Ordonnanzverpackungen wie Kanistern, Fässern, Kisten, Flaschen
 oder Druckgefässen befördert werden, in denen sie übergeben wurden oder die dafür zur Verfügung gestellt worden sind. Mülloder Hülsensäcke gelten nicht als bauartgeprüfte Verpackungen; sie dürfen namentlich nicht für den Rückschub von unverbrauchter Munition verwendet werden.
 
+Teil 4
+Vorschriften für die Verwendung von Verpackungen und Tanks
+
+Die gefährlichen Güter mit den entsprechenden Sondervorschriften sind in Anhang 2 aufgeführt.
+
+Teil 3
+Verzeichnis der gefährlichen Güter und Sondervorschriften
+
+Die Klassifizierung gefährlicher Güter (Zuordnung der UN-Nr., der Klassifizierungscodes und der allfälligen Verpackungsgruppen) richtet sich nach dem ADR.
+
 510.710
 
 4100
 
-Teil 4
-Vorschriften für die Verwendung von Verpackungen und Tanks
+3100
+
+2100
+
+Teil 2
+Klassifizierung
 
 Organisation und Verwaltung
 
+An den Aussenwänden der Tanks oder ihrer Holzrahmen ist beidseitig sowie vorne und hinten je ein Grosszettel (Placard)
+Nr. 3 angebracht. Wenn die Tanks in bedeckten oder gedeckten Fahrzeugen befördert werden, sind die Grosszettel beidseitig sowie hinten am Fahrzeug anzubringen. Die Beförderungseinheit muss in jedem Fall vorne und hinten mit je einer
+orangefarbenen Tafel versehen sein.
+
+Die Angabe im Beförderungspapier lautet:
+«Leerer Kraftstofftank für Luftfahrzeuge, letztes Ladegut: UN 1223 Kerosin, 3, III, (D/E)» oder
+«Leerer Kraftstofftank für Luftfahrzeuge, letztes Ladegut: UN 1863 Düsenkraftstoff, 3, III, (D/E)».
+
+f.
+
+g.
+
+Kennzeichnung und Bezettelung
+
 Munition in Originalverpackungen darf ohne Kennzeichnung und Bezettelung nach den Abschnitten 5.2.1 und 5.2.2 SDR/ADR
 befördert werden. Dies gilt bis am 31. Dezember 2010 auch für Betriebsstoffkanister, Weissblech-, Aluminium- und Kunststoffgebinde, Transportharasse und Transportkisten.
+
+5200
+
+5201
+
+35
+
+Wer gefährliche Güter versendet, muss sich vergewissern, dass der Transport zu den in dieser Verordnung verlangten Bedingungen
+ausgeführt wird, insbesondere was die Verpackung, das Zusammenladeverbot, das Mitführen der schriftlichen Weisungen und
+allenfalls des Beförderungspapiers betrifft.
+
+Teil 5
+Vorschriften für den Versand
+
+Teilweise oder voll aufmunitionierte Mun-Loader F18 der Luftwaffe dürfen nur mit einer Einzelbewilligung des SVSAA befördert
+werden. Dabei kann das SVSAA besondere betriebliche Massnahmen anordnen.
+
+Alle übrigen Vorschriften der SDR und des ADR bleiben anwendbar.
+
+Die Tanks werden mit dicht verschlossenen Tanköffnungen oder, sofern dies möglich ist, in gedeckten Fahrzeugen oder in
+bedeckten Fahrzeugen mit ausreichender Belüftung befördert.
+
+5100
+
+4300
+
+Die Tanks sind in stapelbaren Holzrahmen so eingesetzt, dass ein Verrutschen und eine Beschädigung ausgeschlossen sind.
+
+e.
+
+510.710
+
+d.
+
+Militärischer Strassenverkehr
+
+Zusammenladeverbote
+
+Versandstücke mit unterschiedlichen Gefahrzetteln dürfen nicht zusammen in ein Fahrzeug oder in einen Container verladen
+werden, sofern die Zusammenladung nicht gemäss nachstehender Tabelle auf der Grundlage der angebrachten Gefahrzettel zugelassen ist.
+
+7200
+
+7201
+
+36
+
+Einzelne Teile einer Ladung gefährlicher Güter sind so anzuordnen und mit geeigneten Mitteln zu sichern, dass sie sich während
+der Fahrt nicht verschieben können.
+
+Teil 7
+Vorschriften für die Beförderung, die Be- und Entladung und die Handhabung
+
+Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks
+gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung des Eidgenössischen Gefahrgutinspektorates Ausnahmen von der SDR und vom ADR bewilligen.
+
+7100
+
+6100
+
+Gefährliche Güter der Klasse 1 können auch in der Armee mit Gefahrzetteln nach Kapitel 5.2 SDR/ADR versehen werden.
+
+5203
+
+Teil 6
+Bau- und Prüfvorschriften für Verpackungen und Tanks
 
 Abweichend zur SDR und zum ADR können Güter der Klasse 1 in der Armee mit folgenden Gefahrzetteln gekennzeichnet werden:
 1.1B für die Verträglichkeitsgruppe B der Unterklassen 1.1, 1.2 und 1.4;
@@ -2308,68 +2391,14 @@ Abweichend zur SDR und zum ADR können Güter der Klasse 1 in der Armee mit folg
 Unterklasse 1.3 sowie die Verträglichkeitsgruppe S der Unterklasse 1.4;
 1.2H Für die Verträglichkeitsgruppe H der Unterklassen 1.2 und 1.3.
 
-Gefährliche Güter der Klasse 1 können auch in der Armee mit Gefahrzetteln nach Kapitel 5.2 SDR/ADR versehen werden.
-
-5201
+510.710
 
 5202
 
-5203
-
-35
-
-6100
-
-Kennzeichnung und Bezettelung
-
-5200
-
-Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks
-gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung des Eidgenössischen Gefahrgutinspektorates Ausnahmen von der SDR und vom ADR bewilligen.
-
-Teil 6
-Bau- und Prüfvorschriften für Verpackungen und Tanks
-
-Wer gefährliche Güter versendet, muss sich vergewissern, dass der Transport zu den in dieser Verordnung verlangten Bedingungen
-ausgeführt wird, insbesondere was die Verpackung, das Zusammenladeverbot, das Mitführen der schriftlichen Weisungen und
-allenfalls des Beförderungspapiers betrifft.
-
-510.710
-
-5100
-
-Teil 5
-Vorschriften für den Versand
-
-Militärischer Strassenverkehr
-
-36
-
-3
-
-1
-2
-
-●
-
-1
-
-●
-
-H
+Organisation und Verwaltung
 
 ●
 ●
-
-●
-
-1
-
-S
-
-●
-●
-
 ●
 
 2
@@ -2380,10 +2409,6 @@ S
 2
 
 ●
-
-Nahrungs-,
-Genuss- und
-Futtermittel
 
 Zusammenladung
 zugelassen
@@ -2406,6 +2431,18 @@ Material
 
 Personen
 
+Die gesamte Nettomasse in kg der explosiven Stoffe (oder, bei Gegenständen mit Explosivstoff, die gesamte Nettomasse des in
+allen Gegenständen enthaltenen Explosivstoffs), die in einer Beförderungseinheit befördert werden darf, ist entsprechend den
+Angaben der folgenden Tabelle begrenzt:
+
+7301
+
+37
+
+Begrenzungen für explosive Stoffe und Gegenstände mit Explosivstoff
+
+7300
+
 Zusammenladung zugelassen, unter Einhaltung eines Sicherheitsabstandes von mindestens 1 m.
 Zusammenladung zugelassen. Ausnahme: Güter der Klasse 3 (entzündbare, flüssige Stoffe), Klasse 6.1 (giftige Stoffe) und Klasse 6.2
 (ansteckungsgefährliche Stoffe) und Klasse 9 dürfen nicht zusammen mit Nahrungs-, Genuss- und Futtermitteln befördert werden, auch wenn
@@ -2413,12 +2450,42 @@ die Gefahr als Nebengefahr gekennzeichnet ist.
 Zusammenladung zugelassen. Ausnahme: Palettierte Munition darf nicht zusammen mit Personen auf der gleichen Ladefläche befördert
 werden.
 
+●
+●
+
+●
+
+1
+
+S
+
+Nahrungs-,
+Genuss- und
+Futtermittel
+
+Das Zusammenladeverbot gilt nicht zwischen Zugfahrzeug und Anhänger.
+
+3
+
+1
+2
+
 Zusammenladung
 verboten
 
 ●
 
 1
+
+●
+
+H
+
+2–9
+
+510.710
+
+7202
 
 2–9
 
@@ -2433,42 +2500,21 @@ S
 
 C/D/E/G
 
-B
+1
 
 Verträglichkeitsgruppe
 
 1
 
-2–9
+●
 
-Versandstücke mit unterschiedlichen Gefahrzetteln dürfen nicht zusammen in ein Fahrzeug oder in einen Container verladen
-werden, sofern die Zusammenladung nicht gemäss nachstehender Tabelle auf der Grundlage der angebrachten Gefahrzettel zugelassen ist.
-
-7201
+B
 
 1
 
-Zusammenladeverbote
-
-7200
-
 Gefahrzettel
 
-Einzelne Teile einer Ladung gefährlicher Güter sind so anzuordnen und mit geeigneten Mitteln zu sichern, dass sie sich während
-der Fahrt nicht verschieben können.
-
-510.710
-
-7100
-
-Teil 7
-Vorschriften für die Beförderung, die Be- und Entladung und die Handhabung
-
-Organisation und Verwaltung
-
-37
-
-7302
+Militärischer Strassenverkehr
 
 1 000 kg NEM
 5 000 kg NEM
@@ -2478,11 +2524,7 @@ Konventionelle Beförderungseinheiten
 EX/II–Beförderungseinheiten
 EX/III–Beförderungseinheiten
 
-1 000 kg NEM
-15 000 kg NEM
-16 000 kg NEM
-
-ausser 1.4S
+1.4
 
 unbegrenzt
 unbegrenzt
@@ -2497,39 +2539,6 @@ unbegrenzt
 Ungereinigte leere
 Verpackungen
 
-Werden Stoffe und Gegenstände verschiedener Unterklassen der Klasse 1 in eine Beförderungseinheit verladen und sind die Zusammenladeverbote der Ziffern 7200–7203 berücksichtigt, so ist die gesamte Ladung so zu behandeln, als ob sie zur gefährlichsten
-Unterklasse gehörte (nach der Reihenfolge 1.1, 1.2, 1.3, 1.4). Jedoch wird die Nettomasse von explosiven Stoffen der Verträglichkeitsgruppe S bei der Begrenzung der beförderten Mengen nicht berücksichtigt.
-
-Für die Beschreibung von Fahrzeugen EX/II siehe Teil 9
-
-(ausser 1.1A)
-
-Verträglichkeitsgruppe
-
-1.4
-
-Die gesamte Nettomasse in kg der explosiven Stoffe (oder, bei Gegenständen mit Explosivstoff, die gesamte Nettomasse des in
-allen Gegenständen enthaltenen Explosivstoffs), die in einer Beförderungseinheit befördert werden darf, ist entsprechend den
-Angaben der folgenden Tabelle begrenzt.
-
-7301
-
-1.1–1.3
-
-Begrenzungen für explosive Stoffe und Gegenstände mit Explosivstoff
-
-7300
-
-Unterklasse
-
-Das Zusammenladeverbot gilt nicht zwischen Zugfahrzeug und Anhänger.
-
-510.710
-
-7202
-
-Militärischer Strassenverkehr
-
 Für die Beförderung von gefährlichen Gütern in Versandstücken ist das Beförderungspapier nach Abschnitt 5.4.1 SDR/ADR nicht
 erforderlich, wenn die Truppe im besoldeten Militärdienst als Absenderin auftritt.
 
@@ -2537,14 +2546,51 @@ Für die Beförderung von gefährlichen Gütern in Militärfahrzeugen mit festve
 Tankcontainern, Tankwechselaufbauten (Tankwechselbehälter), in ortsbeweglichen Tanks sowie in Batterie-Fahrzeugen und
 Gascontainern mit mehreren Elementen (MEGC) ist das Beförderungspapier nach Abschnitt 5.4.1 SDR/ADR immer notwendig.
 
-Bei Gefahrgutbeförderungen über der Freigrenze sind die zutreffenden schriftlichen Weisungen (Unfallmerkblätter) mitzuführen.
+Bei Gefahrgutbeförderungen über der Freigrenze sind die schriftlichen Weisungen gemäss ADR in der Kabine der Fahrzeugbesatzung an leicht zugänglicher Stelle mitzuführen.
 
-Der Fahrzeugführer oder die Fahrzeugführerin muss von den gültigen schriftlichen Weisungen vor der Abfahrt Kenntnis nehmen.
+8102
 
-Die schriftlichen Weisungen sind im Fahrerhaus so aufzubewahren, dass sie leicht auffindbar sind.
+8103
 
-Schriftliche Weisungen, die auf die im Fahrzeug befindlichen Güter nicht zutreffen, müssen zur Vermeidung von Verwechslungen
-von den zutreffenden Dokumenten getrennt aufbewahrt werden.
+38
+
+Allgemeine Vorschriften für die Beförderungseinheiten und das Bordgerät
+
+8101
+
+Teil 8
+Vorschriften für die Fahrzeugbesatzungen, die Ausrüstung, den Betrieb der Fahrzeuge und
+die Dokumentation
+
+Werden Stoffe und Gegenstände verschiedener Unterklassen der Klasse 1 in eine Beförderungseinheit verladen und sind die Zusammenladeverbote der Ziffern 7200–7203 berücksichtigt, so ist die gesamte Ladung so zu behandeln, als ob sie zur gefährlichsten
+Unterklasse gehörte (nach der Reihenfolge 1.1, 1.2, 1.3, 1.4). Jedoch wird die Nettomasse von explosiven Stoffen der Verträglichkeitsgruppe S bei der Begrenzung der beförderten Mengen nicht berücksichtigt.
+
+1 000 kg NEM
+15 000 kg NEM
+16 000 kg NEM
+
+ausser 1.4S
+
+510.710
+
+8100
+
+7302
+
+(ausser 1.1A)
+
+Verträglichkeitsgruppe
+
+Für die Beschreibung von Fahrzeugen EX/II siehe Teil 9
+
+1.1–1.3
+
+Unterklasse
+
+Organisation und Verwaltung
+
+Vor Antritt der Fahrt müssen sich die Mitglieder der Fahrzeugbesatzung selbst über die geladenen gefährlichen Güter informieren
+und die schriftlichen Weisungen über die bei einem Unfall oder Notfall zu ergreifenden Massnahmen einsehen.
 
 Die Truppe im besoldeten Militärdienst, die gefährliche Güter in Versandstücken über der Freigrenze befördert, ist nicht verpflichtet, die in den schriftlichen Weisungen aufgeführte persönliche Schutzausrüstung mitzuführen.
 
@@ -2558,16 +2604,6 @@ In der ausserordentlichen Lage und bei Beförderungen von Munition, welche versc
 Ziffer 8403 und die Liste der gefährlichen Güter, die in Anhang 2 Spalte 3 mit einem Stern versehen sind), ist das Anbringen
 sämtlicher Gefahrgutkennzeichnungen an den Beförderungseinheiten verboten.
 
-8101
-
-8102
-
-8103
-
-8104
-
-8105
-
 8106
 
 8107
@@ -2578,70 +2614,19 @@ sämtlicher Gefahrgutkennzeichnungen an den Beförderungseinheiten verboten.
 
 8110
 
-38
-
-Allgemeine Vorschriften für die Beförderungseinheiten und das Bordgerät
-
-510.710
-
-8100
-
-Teil 8
-Vorschriften für die Fahrzeugbesatzungen, die Ausrüstung, den Betrieb der Fahrzeuge und
-die Dokumentation
-
-Organisation und Verwaltung
-
-510.710
-
 39
 
-von Fahrzeugen, mit denen gefährliche Güter in Tankcontainern, ortsbeweglichen Tanks oder MEGC mit einem Einzelfassungsraum von mehr als 3 m3 auf einer Beförderungseinheit befördert werden;
+8111
 
-von Fahrzeugen mit Kleinbetankungssytemen;
+Der Beförderer oder die Beförderin hat darauf zu achten, dass jedes Mitglied der Fahrzeugbesatzung die Weisungen versteht und
+in der Lage ist, diese richtig anzuwenden.
 
-von Fahrzeugen, mit denen Flaschenbündel auf Wechselbehältern mit gefährlichen Gütern der Klasse 2 über der Freigrenze befördert werden;
-
-c.
-
-d.
-
-e.
-
-Die Bescheinigung über die Ausbildung der Führer und Führerinnen von Motorfahrzeugen zur Beförderung gefährlicher Güter
-nach Unterabschnitt 8.2.2.8 SDR/ADR (ADR-Bescheinigung) benötigen Lenker und Lenkerinnen:
-
-8202
-
-von Batterie-Fahrzeugen mit einem Gesamtfassungsraum von mehr als 1 m3;
-
-Wer Gefahrgut über der Freigrenze transportiert, muss eine entsprechende Schulung absolviert haben.
-
-8201
-
-b.
-
-Vorschriften für die Ausbildung der Fahrzeugführer und Fahrzeugführerinnen
-
-8200
-
-von Fahrzeugen, mit denen gefährliche Güter in festverbundenen Tanks oder Aufsetztanks mit einem Fassungsraum von
-mehr als 1 m3 befördert werden;
-
-Die Standardausrüstung von militärischen Beförderungseinheiten muss nicht mit den in den Abschnitten 8.1.4 und 8.1.5
-SDR/ADR erwähnten Ausrüstungsgegenständen (Feuerlöschausrüstung und sonstige Ausrüstung) ergänzt werden, wenn eine
-Truppe im besoldeten Militärdienst gefährliche Güter befördert.
-
-8112
-
-a.
+8105
 
 Kanisterfahrzeuge (rollende Betriebsstoffmagazine) mit mehr als 500 Liter Güter der Klasse 3 oder mehr als 25 ungereinigten leeren
 oder teilweise gefüllten Treibstoffkanistern müssen mindestens einen Feuerlöscher à 12 kg ABC–Pulver, einen Sack Ölbindemittel,
 eine Schaufel aus nicht funkenerzeugendem Material und zwei selbststehende Warnzeichen mitführen (z. B. reflektierende Kegel oder
 Warndreiecke oder orangefarbene Warnblinkleuchten, die von der elektrischen Ausrüstung des Fahrzeugs unabhängig sind).
-
-8111
 
 In der normalen Lage kann aufgrund der Bedrohungs- oder Gefährdungslage die Informations- und Objektsicherheit das Anbringen sämtlicher Gefahrgutkennzeichnungen an den Beförderungseinheiten zeitlich befristet untersagen (Kapitel 1.10 SDR/ADR;
 Verhinderung von Diebstahl und Missbrauch).
@@ -2649,30 +2634,78 @@ Verhinderung von Diebstahl und Missbrauch).
 In der besonderen Lage entscheidet die für den Einsatz zuständige Stelle bzw. der Kommandant oder die Kommandantin und legt
 in den Einsatz- und Verhaltensregeln die Massnahmen in zeitlicher, räumlicher und sachlicher Hinsicht fest.
 
+Die schriftlichen Weisungen sind vom Beförderer oder der Beförderin vor Antritt der Fahrt den Mitgliedern der Fahrzeugbesatzung in deren Sprachen bereitzustellen.
+
+510.710
+
+8104
+
 Militärischer Strassenverkehr
 
-Die betroffenen Lehrverbände führen sämtliche Erst- oder Auffrischungsschulungen des Basiskurses und die Erst- oder Auffrischungsschulungen des Aufbaukurses sowie die dazugehörenden Prüfungen nach den Vorgaben des SVSAA durch.
+40
 
-Das SVSAA stellt die ADR-Bescheinigungen für Angehörige der Armee und Bedienstete des VBS aus.
+von Batterie-Fahrzeugen mit einem Gesamtfassungsraum von mehr als 1 m3;
+
+von Fahrzeugen, mit denen gefährliche Güter in Tankcontainern, ortsbeweglichen Tanks oder MEGC mit einem Einzelfassungsraum von mehr als 3 m3 auf einer Beförderungseinheit befördert werden;
+
+von Fahrzeugen mit Kleinbetankungssytemen;
+
+von Fahrzeugen, mit denen Flaschenbündel auf Wechselbehältern mit gefährlichen Gütern der Klasse 2 über der Freigrenze befördert werden;
+
+mit einer Fahrberechtigung der Kategorie 930/930E im besoldeten Militärdienst, die die Führerprüfung nach dem 1. Januar
+2004 bestanden haben, wenn sie gefährliche Güter in Versandstücken über der Freigrenze in Fahrzeugen von mehr als 7,5 t
+Gesamtgewicht mitführen;
+
+von Verwaltungseinheiten des Departementsbereichs Verteidigung im Angestelltenverhältnis (Berufspersonal), die gefährliche Güter in Versandstücken über der Freigrenze mitführen, ungeachtet wann sie ihre Führerprüfung bestanden haben.
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+8202
+
+b.
+
+Wer Gefahrgut über der Freigrenze transportiert, muss eine entsprechende Schulung absolviert haben.
+
+Die Bescheinigung über die Ausbildung der Führer und Führerinnen von Motorfahrzeugen zur Beförderung gefährlicher Güter
+nach Unterabschnitt 8.2.2.8 SDR/ADR (ADR-Bescheinigung) benötigen Lenker und Lenkerinnen:
+
+8201
+
+von Fahrzeugen, mit denen gefährliche Güter in festverbundenen Tanks oder Aufsetztanks mit einem Fassungsraum von
+mehr als 1 m3 befördert werden;
+
+Vorschriften für die Ausbildung der Fahrzeugführer und Fahrzeugführerinnen
+
+8200
+
+a.
+
+Die Standardausrüstung von militärischen Beförderungseinheiten muss nicht mit den in den Abschnitten 8.1.4 und 8.1.5
+SDR/ADR erwähnten Ausrüstungsgegenständen (Feuerlöschausrüstung und sonstige Ausrüstung) ergänzt werden, wenn eine
+Truppe im besoldeten Militärdienst gefährliche Güter in Versandstücken befördert.
+
+510.710
+
+8112
+
+Organisation und Verwaltung
 
 Zivile, in der Schweiz ausgestellte ADR-Bescheinigungen behalten in der Armee ihre volle Gültigkeit.
 
 Die Geltungsdauer der ADR-Bescheinigung ist auf 5 Jahre begrenzt und kann vor Ablaufdatum mit einer Auffrischungsschulung
-(Fortbildungslehrgang) und einer anschliessenden Kontrollprüfung auf weitere 5 Jahre verlängert werden.
+und einer anschliessenden Kontrollprüfung auf weitere 5 Jahre verlängert werden.
 
 Kann die Auffrischungsschulung nicht rechtzeitig vor dem Ablaufdatum absolviert werden, so muss der Inhaber oder die Inhaberin
 der verfallenen ADR-Bescheinigung an einem kompletten Basiskurs sowie allfälligen Aufbaukursen teilnehmen und die Prüfungen
 bestanden haben.
-
-Verschiedene Vorschriften, die von der Fahrzeugbesatzung zu beachten sind
-
-Fahrzeugführer und Fahrzeugführerinnen mit Berechtigung nach Ziffer 8203 und technischer Ausbildung am Fahrzeug mit Kleinbetankungssystem sind berechtigt, die Tankmodule (IBC) zwecks Betankung zu öffnen.
-
-Beim Transport, namentlich beim Verladen und Abladen, und in den Fahrzeugen sowie in der Nähe von explosions- oder feuergefährlichen Gütern ist das Rauchen untersagt.
-
-8205
-
-8206
 
 8207
 
@@ -2680,88 +2713,216 @@ Beim Transport, namentlich beim Verladen und Abladen, und in den Fahrzeugen sowi
 
 8209
 
-8300
+41
 
-8301
+Das SVSAA stellt die ADR-Bescheinigungen für Angehörige der Armee und Bedienstete des VBS aus.
 
-8302
+8206
 
-40
+Lenker und Lenkerinnen von Fahrzeugen mit Kleinbetankungssytemen.
+
+d.
+
+Die betroffenen Lehrverbände führen sämtliche Erst- oder Auffrischungsschulungen des Basiskurses und die Erst- oder Auffrischungsschulungen der Aufbaukurse sowie die dazugehörenden Prüfungen nach den Vorgaben des SVSAA durch.
+
+Lenker und Lenkerinnen von Fahrzeugen, mit denen gefährliche Güter in Tankcontainern, ortsbeweglichen Tanks oder
+MEGC mit einem Einzelfassungsraum von mehr als 3 m3 auf einer Beförderungseinheit befördert werden;
+
+c.
+
+8205
+
+Lenker und Lenkerinnen von Batterie-Fahrzeugen mit einem Gesamtfassungsraum von mehr als 1 m3;
+
+b.
 
 Fahrzeugführer und Fahrzeugführerinnen mit einer Fahrberechtigung der Kategorie 930/930E, welche die Führerprüfung vor dem
 1. Januar 2004 bestanden haben, Truppenhandwerker und Truppenhandwerkerinnen mit einer Fahrberechtigung der Kategorie
 930/930E sowie Fahrzeugführer und Fahrzeugführerinnen von Fahrzeugen unter 7,5 t Gesamtgewicht benötigen im besoldeten
 Militärdienst keine ADR-Bescheinigung, wenn sie gefährliche Güter über der Freigrenze im Stückgutverkehr befördern. Sie erhalten jedoch eine Ausbildung im Sinne der Vorschriften der Kapitel 1.3 und 8.2 SDR/ADR.
 
-von Verwaltungseinheiten des Departementsbereichs Verteidigung im Angestelltenverhältnis (Berufspersonal), die gefährliche Güter in Versandstücken über der Freigrenze mitführen, ungeachtet wann sie ihre Führerprüfung bestanden haben.
+Lenker und Lenkerinnen von Fahrzeugen, mit denen gefährliche Güter in fest verbundenen Tanks oder Aufsetztanks mit
+einem Fassungsraum von mehr als 1 m3 befördert werden;
 
-g.
+a.
 
-8204
-
-mit einer Fahrberechtigung der Kategorie 930/930E im besoldeten Militärdienst, die die Führerprüfung nach dem 1. Januar
-2004 bestanden haben, wenn sie gefährliche Güter in Versandstücken über der Freigrenze in Fahrzeugen von mehr als 7,5 t
-Gesamtgewicht mitführen;
+Folgende Lenker und Lenkerinnen der Gruppe Verteidigung müssen an einem Aufbaukurs für die Beförderung gefährlicher Güter
+in Tanks teilgenommen haben:
 
 510.710
 
-f.
+8204
 
-Organisation und Verwaltung
+8203
 
-Zusätzlich hat der Fahrzeugführer oder die Fahrzeugführerin die Massnahmen zu treffen, die in den schriftlichen Weisungen
-vorgeschrieben sind, sofern er oder sie dabei sich selbst oder Dritte nicht unnötigen Gefahren aussetzt.
-
-Mitfahrende sind zur Hilfeleistung beizuziehen.
-
-Vorschriften für die Überwachung der Fahrzeuge
-
-Das freiwillige Halten und Parkieren eines Fahrzeuges mit gefährlichen Gütern ist auf öffentlichen Strassen untersagt, wenn der
-Transport selbst es nicht erfordert (Beladen, Entladen, Kontrolle der Fahrzeuge oder der Ladung, Verpflegung der Fahrzeugbesatzung, schlechte Witterungsverhältnisse). Beim notwendigen Halten und Parkieren ist die Überwachung oder Bewachung des
-Fahrzeuges und der Ladung sicherzustellen. Güter der Klasse 1 sind immer von mindestens 2 Personen zu bewachen.
+Militärischer Strassenverkehr
 
 Bei einer akuten Bedrohungs- oder Gefährdungslage kann die Informations- und Objektsicherheit zusätzliche Sicherungsvorschriften im Sinne von Kapitel 1.10 SDR/ADR erlassen. Ansonsten sind die in den Sicherungsplänen des Departementsbereichs Verteidigung aufgeführten Sicherungsmassnahmen umzusetzen.
 
 Für Munition, welche aufgrund von Missbrauchs- und Diebstahlgefahr verschärften Sicherungsvorschriften unterliegt (in Anhang 2 Spalte 3 mit einem Stern versehen), gelten die in den entsprechenden Weisungen des Chefs der Armee festgelegten erhöhten Sicherungsvorschriften und -anordnungen. Zudem ist Ziffer 8110 zu berücksichtigen.
 
-8304
-
-8305
-
-8400
-
-8401
-
 8402
 
 8403
 
-Sofern nicht anders im Fahrzeugausweis spezifiziert, gelten Militärmotorfahrzeuge mit Kompressionszündung (Dieselantrieb) über
-3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger 9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger des Typs 85 und 87 allesamt mit Plane als EX/II–Beförderungseinheiten und können als solche verwendet werden.
+42
 
-9200
+Vorschriften für die Überwachung der Fahrzeuge
 
-41
+Mitfahrende sind zur Hilfeleistung beizuziehen.
 
-Militärfahrzeuge benötigen keinen Eintrag im Fahrzeugausweis als Nachweis einer erhöhten Haftpflichtversicherung.
+8305
 
-9100
+Das freiwillige Halten und Parken eines Fahrzeuges mit gefährlichen Gütern ist auf öffentlichen Strassen untersagt, wenn der
+Transport selbst es nicht erfordert (Beladen, Entladen, Kontrolle der Fahrzeuge oder der Ladung, Verpflegung der Fahrzeugbesatzung, schlechte Witterungsverhältnisse). Beim notwendigen Halten und Parken ist die Überwachung oder Bewachung des Fahrzeuges und der Ladung sicherzustellen. Güter der Klasse 1 sind immer von mindestens 2 Personen zu bewachen.
 
-Teil 9
-Vorschriften für den Bau und die Zulassung der Fahrzeuge
+Zusätzlich hat der Fahrzeugführer oder die Fahrzeugführerin die Massnahmen zu treffen, die in den schriftlichen Weisungen
+vorgeschrieben sind, sofern er oder sie dabei sich selbst oder Dritte nicht unnötigen Gefahren aussetzt.
+
+8304
+
+8401
 
 Entstehen durch einen Unfall Gefahren für Mitmenschen oder Umwelt, so ist die gefährdete Zone abzusichern und die zivilen
 Rettungsdienste sind zu alarmieren.
 
-510.710
+8400
+
+Beim Transport und bei Ladearbeiten ist das Rauchen in den Fahrzeugen sowie in der Nähe von gefährlichen Gütern verboten.
 
 8303
 
+mit Berechtigung nach Ziffer 8203 und technischer Ausbildung am Fahrzeug mit Kleinbetankungssystem. Diese sind berechtigt, die Tankmodule (IBC) zwecks Betankung zu öffnen.
+
+b.
+
+8302
+
+von Kanisterfahrzeugen (rollenden Betriebstoffmagazinen) nach Ziffer 8111;
+
+Das Öffnen eines Versandstücks mit gefährlichen Gütern durch die Fahrzeugbesatzung oder Mitfahrende ist während der Beförderung verboten. Ausgenommen von dieser Vorschrift sind Lenker und Lenkerinnen:
+
+a.
+
+Verschiedene Vorschriften, die von der Fahrzeugbesatzung zu beachten sind
+
+8301
+
+510.710
+
+8300
+
+Organisation und Verwaltung
+
+43
+
+Nachdem der der gesamten Ladung der Beförderungseinheit zuzuordnende Tunnelbeschränkungscode bestimmt worden ist, gelten
+folgende Beschränkungen für die Durchfahrt dieser Beförderungseinheit durch Tunnels:
+
+8605
+
+B/E
+
+B/D
+
+Durchfahrt verboten durch Tunnels der Kategorien B, C, D und E
+Beförderungen, bei denen die Nettoexplosivstoffmasse je Beförderungseinheit
+– 1000 kg überschreitet: Durchfahrt verboten durch Tunnels der Kategorien B, C, D und E;
+– 1000 kg nicht überschreitet: Durchfahrt verboten durch Tunnels der Kategorien C, D und E.
+Beförderungen in Tanks: Durchfahrt verboten durch Tunnels der Kategorien B, C, D und E.
+Sonstige Beförderungen: Durchfahrt verboten durch Tunnels der Kategorien D und E.
+Beförderungen in Tanks: Durchfahrt verboten durch Tunnels der Kategorien B, C, D und E.
+Sonstige Beförderungen: Durchfahrt verboten durch Tunnels der Kategorie E.
+
+Gefährliche Güter, die in Übereinstimmung mit den Ziffern 1201 bis 1504 befördert werden, unterliegen nicht den Tunnelbeschränkungen und sind bei der Bestimmung des der gesamten Ladung einer Beförderungseinheit zuzuordnenden Tunnelbeschränkungscodes nicht zu berücksichtigen.
+
+8604
+
+B
+B1000C
+
+Wenn eine Beförderungseinheit gefährliche Güter enthält, denen unterschiedliche Tunnelbeschränkungscodes zugeordnet wurden,
+ist der gesamten Ladung der restriktivste dieser Tunnelbeschränkungscodes zuzuordnen.
+
+8603
+
+Beschränkung
+
+Die Beschränkungen für die Beförderung bestimmter gefährlicher Güter durch Tunnels basieren auf dem im Anhang 2 Spalte 10
+angegebenen Tunnelbeschränkungscode dieser Güter. Wenn anstelle eines der Tunnelbeschränkungscodes «–» angegeben ist,
+unterliegen die gefährlichen Güter keiner Tunnelbeschränkung.
+
+8602
+
+Tunnelbeschränkungscode
+der gesamten Ladung
+
+Strassentunnelbeschränkungen für die Durchfahrt von Fahrzeugen mit gefährlichen Gütern
+
+Die Vorschriften dieses Kapitels finden Anwendung, wenn die Durchfahrt von Fahrzeugen durch Strassentunnels gemäss Ziffer
+1602 und Tabelle 10B beschränkt ist.
+
+8601
+
+510.710
+
+8600
+
 Militärischer Strassenverkehr
 
-42
+44
+
+9100
+
+Durchfahrt verboten durch Tunnels der Kategorien C, D und E
+Beförderungen, bei denen die Nettoexplosivstoffmasse je Beförderungseinheit
+– 5000 kg überschreitet: Durchfahrt verboten durch Tunnels der Kategorien C, D und E;
+– 5000 kg nicht überschreitet: Durchfahrt verboten durch Tunnels der Kategorien D und E.
+Beförderungen in Tanks: Durchfahrt verboten durch Tunnels der Kategorien C, D und E.
+Sonstige Beförderungen: Durchfahrt verboten durch Tunnels der Kategorien D und E.
+Beförderungen in Tanks: Durchfahrt verboten durch Tunnels der Kategorien C, D und E.
+Sonstige Beförderungen: Durchfahrt verboten durch Tunnels der Kategorie E.
+Durchfahrt verboten durch Tunnels der Kategorien D und E
+Beförderungen in loser Schüttung oder in Tanks: Durchfahrt verboten durch Tunnels der Kategorien D und E.
+Sonstige Beförderungen: Durchfahrt verboten durch Tunnels der Kategorie E.
+Durchfahrt verboten durch Tunnels der Kategorie E
+Durchfahrt durch alle Tunnels gestattet
+
+C
+C5000D
+
+Militärfahrzeuge benötigen keinen Eintrag im Fahrzeugausweis als Nachweis einer erhöhten Haftpflichtversicherung.
+
+Teil 9
+Vorschriften für den Bau und die Zulassung der Fahrzeuge
+
+Bem. Zum Beispiel ist die Durchfahrt einer Beförderungseinheit mit UN 0487 SIGNALKÖRPER, RAUCH (Heulpet), Klassifizierungscode 1.3G, Tunnelbeschränkungscode C5000D in einer Menge, die einer gesamten Nettoexplosivstoffmasse von 3000 kg
+entspricht, durch Tunnels der Kategorien D und E verboten.
+
+E
+–
+
+D
+D/E
+
+C/E
+
+C/D
+
+Beschränkung
+
+510.710
+
+Tunnelbeschränkungscode
+der gesamten Ladung
+
+Organisation und Verwaltung
+
+45
 
 10A
+
+9200
 
 510.710
 
@@ -2773,11 +2934,6 @@ BL
 BL
 AG
 AG
-AG
-AG
-AG
-AG
-VD
 
 BE
 BE
@@ -2799,29 +2955,54 @@ Sissach, «Grienmattweg» (Strecke zwischen «Stebligerweg» und «Icktenweg», 
 Itingen, «Sonnenbergweg/Weiermattweg» (Strecke zwischen Anschluss T2 und Gemeindegrenze Sissach, Länge 750 m);
 Baden/Dättwil, «Täfernstrasse» (Länge rd. 250 m);
 Frick–Oeschgen, «Oeschgerstrasse» (Länge rd. 600 m);
+
+Liste der Strassenstrecken, auf denen die Beförderung bestimmter gefährlicher Güter verboten oder eingeschränkt ist (Anhang 2
+Spalte 11).
+
+Strassenstrecken in der Nähe geschützter Gewässer
+
+Teil 10
+Strassenstrecken mit Beförderungseinschränkungen
+
+Sofern nicht anders im Fahrzeugausweis spezifiziert, gelten Militärmotorfahrzeuge mit Kompressionszündung (Dieselantrieb) über
+3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger 9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger des Typs 85 und 87 allesamt mit Plane als EX/II–Beförderungseinheiten und können als solche verwendet werden.
+
+Militärischer Strassenverkehr
+
+46
+
+1
+2
+
+GE
+GE
+
+AG
+AG
+AG
+AG
+VD
+VD
+NE
+NE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+
+Zubringerdienst gestattet
+Auf diesen Strassenstrecken ist die Beförderung solcher Flüssigkeiten nur mit Tankfahrzeugen verboten
+
 Reinach, «Brüggelmoosstrasse» (Länge 400 m);
 Spreitenbach, Gemeindestrasse «Müslistrasse» (Länge 250 m);
 KS 335, «Brunnenrainstrasse», Teilstrecke «Berghof» (Punkt 663) bis «Liegenschaft Restaurant Waldegg»;
 KS 420, Strecke zwischen Mülligen, Länge 400 m und Birmenstorf, Länge 500 m1;
 KS 26, Le Brassus–Kreuzung Grand-Fuey (Länge 11 km)1;
-
-Liste der Strassenstrecken, auf denen die Beförderung bestimmter gefährlicher Güter verboten oder eingeschränkt ist (Anhang 2
-Spalte 13).
-
-Strassenstrecken mit zusätzlichen Beförderungseinschränkungen
-
-Teil 10
-Liste der Strassenstrecken, für deren Befahren mit gefährlichen Gütern Einschränkungen gelten
-
-Organisation und Verwaltung
-
-43
-
-10B
-
-Zubringerdienst gestattet
-Auf diesen Strassenstrecken ist die Beförderung solcher Flüssigkeiten nur mit Tankfahrzeugen verboten
-
 KS 289, Orny–Bavois, apr Entreroches (Länge 2200 m);
 KS 414, St-Martin–Sägewerk Debrot (Länge 1 km);
 KS 2233, Strasse südlich von Boveresse bis nördlich von Môtiers, Bahnhofplatz (Länge 950 m)1;
@@ -2836,62 +3017,61 @@ KS 80, Route de Veyrier bis zum Weiler Vessy (Länge 1,1 km)1, 2;
 Uferweg rechts der Rhone von der «Route de Verbois» zum Werk von Verbois und zum Kieswerk von Russin
 (Länge 1 km)1, 2;
 KS 75, Chemin de la Greube bis zum Kieswerk «Bois de Bay» (Länge 1,3 km)1, 2;
-Weg von der »Route de Peney» zur sog. «Maison Carrée» (Länge 1,2 km)1, 2.
+Weg von der «Route de Peney» zur sog. «Maison Carrée» (Länge 1,2 km)1, 2.
+
+Organisation und Verwaltung
 
 510.710
 
-Nationalstrasse = N
-Kantonsstrasse = KS
-
-N2 Stans–Flüelen
-N2 Göschenen–Airolo
-
-Kanton
-
-NW–UR
-UR–TI
-
-Seelisberga
-St. Gotthard
-
-Tunnel
-
-Liste der Strassenstrecken mit Tunnels, für welche für die Beförderung gefährlicher Güter zusätzliche Einschränkungen gelten
-
-Strassenstrecken mit Tunnels
-
-1
-2
-
-GE
-GE
-
-VD
-NE
-NE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
-
-Militärischer Strassenverkehr
-
-44
+47
 
 61
 
+10B
+
 SR 741.11
 
-b
-c
+Seelisberg
+St. Gotthard
+Costoni di Fieud
+Kerenzer
+Via Mala
+Bärenburg
+Rofla
+San Bernardino
+Grosser St. Bernhard
+Rongellen II
+Solis
+Alvaschein
+Landwasser
+Mappo/Morentina
+Galerie du Marcolet
 
-a
+Tunnel
 
+E a)
+E
+E a)
+E a)
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+Kategorie
+
+Die Beschränkungen gelten an Samstagen, Sonntagen und an den in Art. 91 Abs. 1 der Verkehrsregelnverordnung vom
+13. Nov. 196261 erwähnten Feiertagen. An den übrigen Tagen gelten sie von 17:00 Uhr bis 07:00 Uhr.
+
+N2 Stans–Flüelen
+N2 Göschenen–Airolo
 N2 Gotthardpass–Airolo
 N3 Weesen–Murg
 N13 Thusis–San Bernardino
@@ -2906,35 +3086,15 @@ KS Tiefencastel–Davos
 KS Bellinzona–Brissago
 KS Crissier
 
-Costoni di Fieuda
-Kerenzera
-Via Mala
-Bärenburg
-Rofla
-San Bernardino
-Grosser St. Bernhardb
-Rongellen II
-Solis
-Alvaschein
-Landwasser
-Mappo/Morentina
-Galerie du Marcoletc
-
-510.710
-
-Die Einschränkungen gelten an Samstagen, Sonntagen und an den in Artikel 91 Absatz 1 der Verkehrsregelnverordnung vom 13. Nov. 196261
-erwähnten Feiertagen. An den übrigen Tagen gelten sie von 17:00 Uhr bis 07:00 Uhr. Die Bewilligungspflicht nach Anhang 2 Spalte 11
-entfällt für diese Tunnels.
-Ungeachtet der beförderten Menge müssen alle Transporte von gefährlichen Gütern beim SVSAA angemeldet werden.
-Nur bewilligungsfreie Mengen nach Anhang 2 Spalte 10 zugelassen.
-
+NW–UR
+UR–TI
 TI
 GL
 GR
 GR
 GR
 GR
-VS (und Italien)
+VS / Italien
 GR
 GR
 GR
@@ -2942,210 +3102,44 @@ GR
 TI
 VD
 
-Organisation und Verwaltung
+a
 
-45
+Nationalstrasse = N
+Kantonsstrasse = KS
 
-62
+Kanton
 
-Anhang 262
-(Art. 58)
-
-510.710
-
-In nicht metallenen Innen- und Aussenverpackungen
-In Verpackungen bis 50 kg pro Versandstück
-Ungereinigte leere Verpackungen: mit Bewilligung zulässig
-In Gefässen von höchstens 150 l
-Verboten in Batteriefahrzeugen
-Leere, ungereinigte Gefässe, Batteriefahrzeuge und Flaschenbündel: zulässig
-Leere, ungereinigte Gefässe, Flaschenbündel, MEGC und Tanks: zulässig
-Leere, ungereinigte Gefässe und Tanks: mit Bewilligung zulässig
-In Gefässen von höchstens 50 l
-In Versandstücken von höchstens 50 kg
-In Versandstücken von höchstens 30 kg
-In Gefässen von höchstens 250 l
-
-Fassung gemäss Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-
-2
-3
-4
-6
-7
-8
-10
-13
-14
-18
-19
-21
-
-Die in Spalte 12 der Tabelle angegebenen Nummern entsprechen den folgenden Sondervorschriften:
-
-Die Beförderung von gefährlichen Gütern ist in Tanks oder in loser Schüttung nur dann zulässig, wenn dies in Spalte 12 des in der
-Tabelle aufgeführten entsprechenden gefährlichen Guts vorgesehen ist.
-
-Sondervorschriften (Spalte 12 der Tabelle)
-
-Liste der zugelassenen Güter und Mengen
+Strassenstrecken mit Tunnel: Liste der Strecken mit beschränkenden Kategorien
 
 Militärischer Strassenverkehr
 
-46
-
 510.710
-
-Leere, ungereinigte Verpackungen: zulässig
-In Tankfahrzeugen mit Bewilligung des SVSAA erlaubt, wenn keine andere verhältnismässige Transportmöglichkeit
-besteht. Das SVSAA ordnet die notwendigen Sicherheitsmassnahmen an.
-
-Dabei ist n1, n2 usw. die Menge verschiedener Gefahrgüter pro Beförderungseinheit, M1, M2 usw. die für diese Güter aufgeführte
-Höchstmenge. Die in unbeschränkter Menge zugelassenen Güter werden dabei nicht berücksichtigt.
-
-Q = n1/M1 + n2/M2 + n3/M3 + … ≤ 1
-
-Die Menge «Q» der verschiedenen Gefahrgüter die in einer Beförderungseinheit enthalten sind, darf den Wert 1 nicht überschreiten, wobei «Q» nach folgender Formel berechnet wird:
-
-Berechnung der Mengenbegrenzungen für mehrere Gefahrgüter in einer Beförderungseinheit
-
-Dabei ist n1, n2 usw. die Menge verschiedener Gefahrgüter pro Beförderungseinheit, M1, M2 usw. die für diese Güter aufgeführte
-Höchstmenge.
-
-Q = n1/M1 + n2/M2 + n3/M3 + … ≤ 1
-
-Die Mengen der verschiedenen Gefahrgüter (ausgenommen die in unbeschränkter Menge zugelassenen Güter), die in einer Beförderungseinheit enthalten sind, müssen so begrenzt sein, dass «Q» den Wert 1 nicht überschreitet, wobei «Q» nach folgender Formel berechnet wird:
-
-Berechnung der Mengenbegrenzungen für mehrere Gefahrgüter in einer Beförderungseinheit
-
-22
-31
-
-Organisation und Verwaltung
-
-47
-
-Tel.
-Fax
-
-Innerhalb der Bürozeiten
-
-Ausserhalb der Bürozeiten
-
-+41 (0)31 323 37 88
-
-+41 (0)31 324 29 06
-
-Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA)
-CH-3003 Bern
-
-Behörde, die das Visum bzw. die Bewilligung erteilt
-
-Militärischer Strassenverkehr
-
-oder Mobile
-
-oder
-
-+41 (0)79 211 69 46
-+41 (0)79 211 11 31
-
-+41 (0)31 324 10 43
-
-510.710
-
-0012
-
-0012
-
-0012
-
-0012
-0012
-
-590-0516
-
-590-0520
-
-590-0521
-
-590-0525
-590-0530
 
 48
 
-0012
+62
 
 1
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
-1
-
-1
-
-1
-
 1.4S
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2S
-1.2S
-1.4S
-1.2S
-1.2E
-
-unbegrenzt
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-(7)
-
-590-0515
-
-1
-
 1.4S
 1.4S
 1.4S
@@ -3155,47 +3149,53 @@ unbegrenzt
 
 (6)
 
-0012
+1.2E
+1.2S
+1.2S
+1.4S
+1.2S
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 
-1
-1
-1
-1
-1
-1
-
-(5)
-
-590-0511
+Fassung gemäss Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6435).
 
 5,6MM MATCH TRAININGS PAT
 223 SWISS P 4,47G
 6MM SWISS MATCH
 6MM BR NORMA
 7,5MM MATCH TRAINING 11,3G
-7,5MM MATCH PAT TOMBAK
-11,4G KL W 1
-7,5MM MATCH PAT TOMBAK
-11,4G KL W 2
-7,5MM MATCH PAT TOMBAK
-12,4G KL W 1
-7,5MM MATCH PAT TOMBAK
-12,4G KL W 2
-7,5MM MATCH PAT TOMBAK
-13,0G KL W 1
-7,5MM MATCH PAT TOMBAK
-13,0G KL W 2
+7,5MM MATCH PAT TOMBAK 11,4G KL W 1
+7,5MM MATCH PAT TOMBAK 11,4G KL W 2
+7,5MM MATCH PAT TOMBAK 12,4G KL W 1
+7,5MM MATCH PAT TOMBAK 12,4G KL W 2
+7,5MM MATCH PAT TOMBAK 13,0G KL W 1
+7,5MM MATCH PAT TOMBAK 13,0G KL W 2
 7,5MM MATCH TRAININGS PAT
 7,5MM SWISS MATCH 9,7G
 
-(4)
+(5)
 
-0012
-0012
-0012
-0012
-0012
-0012
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+
+(7)
 
 590-0440
 590-0445
@@ -3203,27 +3203,41 @@ unbegrenzt
 590-0501
 590-0509
 590-0510
+590-0511
+590-0515
+590-0516
+590-0520
+590-0521
+590-0525
+590-0530
 
-(3)
+(4)
 
 (2)
 
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 (8)
-
-0.0033
-0.0030
-
-0.0033
-
-0.0033
-
-0.0033
-
-0.0033
-
-0.0033
 
 0.0016
 0.0004
@@ -3231,123 +3245,78 @@ unbegrenzt
 0.0020
 0.0033
 0.0033
+0.0033
+0.0033
+0.0033
+0.0033
+0.0033
+0.0033
+0.0030
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
-tor
+MulNEM
+tiplika- pro Schuss
 oder Stück
+tor
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Explosive Stoffe und Gegenstände mit Explosivstoff
+Klasse 1 – Explosive Stoffe und Gegenstände mit Explosivstoff
 
-Klasse 1
+Liste der zugelassenen Güter und Mengen
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-50
-50
-50
-50
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
+
+Anhang 262
+(Art. 58)
 
 510.710
 
 49
 
-7,5MM SWISS MATCH 10,9G
-7,5MM SWISS MATCH 12,3G
-7,5MM SWISS MATCH 13,0G
-MZGW 91 SCHROT PAT 00
-MZGW 91 SCHROT PAT 02
-MZGW 91 FLINTENLAUF PAT
-MZGW 91 TRAENENGAS PAT CS
-10,4X33MM GW PAT ZU G 150
-20MM FLZ KAN 92 UPAT 92 LSP
-6CM W TEIL LADG ENTS
-7,1CM W TEIL LADG ENTS
-8,1CM MW TEIL LADG ENTS
-12CM MW TEIL LADG ENTS
-10,5CM KAN TEIL LADG ENTS
-10,5CM HB TEIL LADG ENTS
-15CM KAN TEIL LADG ENTS
-15,5CM TEIL LADG ENTS
-TW 91 TRAENENGAS G+GW
-TREIB PAT 44
+inert TW 91 UG
+0012 TW 91 GUMMISCHROT G + GW TREIB PAT 44
+
+1
 
 1
 1
@@ -3367,6 +3336,8 @@ TREIB PAT 44
 1
 1
 1
+
+1.4S
 
 1.4S
 1.4S
@@ -3388,8 +3359,7 @@ TREIB PAT 44
 1.4G
 +6.1
 +8
-
-(5)
+1.2E
 
 1.2E
 1.2E
@@ -3409,8 +3379,8 @@ TREIB PAT 44
 1.2E
 1.2E
 1.2E
-
-(6)
+unbegrenzt
+unbegrenzt
 
 unbegrenzt
 unbegrenzt
@@ -3433,6 +3403,30 @@ unbegrenzt
 
 (7)
 
+590-0921
+590-0922
+
+7,5MM SWISS MATCH 10,9G
+7,5MM SWISS MATCH 12,3G
+7,5MM SWISS MATCH 13,0G
+MZGW 91 SCHROT PAT 00
+MZGW 91 SCHROT PAT 02
+MZGW 91 FLINTENLAUF PAT
+MZGW 91 TRAENENGAS PAT CS
+10,4X33MM GW PAT ZU G 150
+20MM FLZ KAN 92 UPAT 92 LSP
+6CM W TEIL LADG ENTS
+7,1CM W TEIL LADG ENTS
+8,1CM MW TEIL LADG ENTS
+12CM MW TEIL LADG ENTS
+10,5CM KAN TEIL LADG ENTS
+10,5CM HB TEIL LADG ENTS
+15CM KAN TEIL LADG ENTS
+15,5CM TEIL LADG ENTS
+TW 91 TRAENENGAS G+GW TREIB PAT 44
+
+(6)
+
 0012
 0012
 0012
@@ -3452,7 +3446,7 @@ unbegrenzt
 0414
 0301
 
-(4)
+(5)
 
 590-0531
 590-0532
@@ -3473,11 +3467,18 @@ unbegrenzt
 590-0867
 590-0920
 
-(3)
+(4)
 
 (2)
 
 (1)
+
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
 50
@@ -3493,6 +3494,8 @@ unbegrenzt
 3
 
 (8)
+
+0.0022
 
 0.0030
 0.0030
@@ -3515,90 +3518,59 @@ unbegrenzt
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
-5
-50
-5
-50
-50
-50
-50
-50
-50
+E
+
+E
+E
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-100
-1000
-100
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
@@ -3606,17 +3578,17 @@ Wasserschutz
 
 0303 RK 77 EL ZUE
 
-0428 KPET 77 EL ZUE
-1
-0006 12CM WG 68 MVZ 68 LADG 0-6
-1
-LAW ABSCH
-0131 EL ZUE KAP 77
-1
-0414 15,5CM KAN LADUNGEN 7 BIS 9 1
-FÜR BISON
-0408 AMZ M9327A1 (8,1CM MW WG 94 1
-AMZ LADG 0-6)
+0428
+0006
+0131
+0414
+0408
+0012
+0012
+0012
+0012
+0012
+0012
 
 590-0930
 
@@ -3624,70 +3596,51 @@ AMZ LADG 0-6)
 
 590-0932
 590-0948
+590-0950
+591-0109
+591-0235
+591-0311
+591-1050
+591-1050
+591-1051
+591-1055
+591-1060
 
 50
 
-591-0235
-
-590-0950
-591-0109
-
-1
-
-1
-
-1
-
-1.1D
-
-1.4S
-1.2C
-1.1E
-
-1.2E
-1.2E
-
-1.1E
-1.1E
-
-1.2E
-
-1.4S
-1.4G
-+ 6.1
-+8
-1.4G
-+8
-1.2E
-
-1.4S
-
-20
-
-unbegrenzt
-20
-
-20
-20
-
-333
-
-333
-
-333
-
-unbegrenzt
-333
-
-unbegrenzt
-
-unbegrenzt
-unbegrenzt
-
-(7)
-
 0303 TGW 73 NB G
 
+KPET 77 EL ZUE
+12CM WG 68 MVZ 68 LADG 0-6 LAW ABSCH
+EL ZUE KAP 77
+15,5CM KAN LADUNGEN 7 BIS 9 FÜR BISON
+AMZ M9327A1 (8,1CM MW WG 94 AMZ LADG 0-6)
+6,45MM GW PAT 80
+5,6MM GW PAT 90
+TASCHENMUNITION 5,6MM GW PAT 90
+5,6MM GW PAT 30 GEGURTET
+5,6MM GW LSP PAT 90
+5,6MM GW PAT 90 (STGW MAG)
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1
+
+1
+
+1
+
+1.4S
 1.4S
 1.4G
 + 6.1
@@ -3701,69 +3654,119 @@ unbegrenzt
 +8
 1.1G
 1.1E
-
 1.4S
+1.2C
+1.1D
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.1E
+1.1E
+1.2E
+1.2E
+1.1E
+1.2E
+1.2E
+1.2E
+1.4S
+1.2E
+1.2E
 
 1.2E
 
-(6)
+1.4S
+1.4S
+1.4G
++ 6.1
++8
+1.4G
++8
+1.2E
+
+(8)
+
+20
+20
+unbegrenzt
+20
+20
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+
+333
+
+333
+
+333
+
+50
+50
+
+50
+50
+
+3
+
+3
+
+3
+
+unbegrenzt
+unbegrenzt
+333
+3
+
+(7)
 
 590-0927
 
-590-0924
-590-0925
+1
+1
+1
 
-590-0923
+(6)
 
-1.4S
+0368 KIPPHEBELZÜNDER ZU TRÄNENGAS PAT (TW 91)
+0454 ZUE 00 ZU CS G U NB G (TGW 73)
+0301 TGW 73 CS G
 
 (5)
 
-inert TW 91 UG
-0012 TW 91 GUMMISCHROT G + GW 1
-TREIB PAT 44
-0368 KIPPHEBELZÜNDER ZU
-1
-TRÄNENGAS PAT (TW 91)
-0454 ZUE 00 ZU CS G U NB G (TGW 73) 1
-0301 TGW 73 CS G
-1
+590-0923
+590-0924
+590-0925
 
 (4)
-
-590-0921
-590-0922
-
-(3)
 
 (2)
 
 (1)
 
-50
+(3)
 
-50
-
-50
-50
-
-3
-
-3
-
-3
-
-3
-
-(8)
-
-0.0085
-
-0.0001
-13.0000
+Freigrenze
+bei
+Alleingut
+(kg)
 
 0.0750
 3.7200
+0.0001
+13.0000
+0.0085
+0.0016
+0.0016
+0.0800
+0.0016
+0.0019
+0.0016
 
 0.0440
 
@@ -3772,108 +3775,211 @@ TRÄNENGAS PAT (TW 91)
 0.1300
 
 0.0019
-0.1300
-
 0.0019
-
-0.0022
+0.1300
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-5
+B1000C
+B1000C
+E
+B1000C
+B1000C
+E
+E
+E
+E
+E
+E
 
-50
-50
+E
 
-5
-5
+E
 
-50
+E
 
-50
-
-50
-
-50
-50
-
-50
-
-unbeschränkt
-50
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-100
-
-1000
-1000
-
-100
-100
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
 51
 
+5,6MM GW PAT 90 U LSP PAT 90 (3:1)
+7,5MM GP 11
+TASCHENMUNITION 7,5MM GP 11
+7,5MM GP 11 (STGW MAG)
+7,5MM LSP PAT 11
+7,5MM GP U LSP PAT 11 (5:1)
+GW TREIB-PAT 44
+7,96MM PIST PAT 326
+7,65MM PIST PAT 03
+8,6MM GW PAT 04
+8,6MM GW PAT 05 HK
+8,6MM GW PAT 06 TC
+9MM PIST PAT 41
+TASCHENMUNITION 9MM PIST PAT 41
+MZ GW 91 FLINTENLAUF PAT
+12,7MM RPAT 57 LSP
+12,7MM MG 64 PZ BR PAT 65 LSP (GEGURTET)
+12,7MM MG 64 PZ BR PAT 64 + PZ BR PAT 65
+12,7MM MG 64 PZ SPR PAT 92
+12,7MM MG 64 PZ SPR PAT 93 LSP
+12,7MM MG 64 PZ SPR PAT 92 + PZ SPR PAT
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4C
+1.4C
+1.4C
+1.2G
+1.2G
+1.4G
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.4S
+1.4S
+1.4S
+1.2E
+1.2E
+1.4S
+1.2E
+1.2E
+1.2E
+1.2G
+1.2G
+1.2E
+
+(6)
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+333
+333
+333
+20
+20
+333
+
+(7)
+
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0012
+0339
+0339
+0339
+0009
+0009
+0300
+
+(5)
+
+591-1065
+591-1100
+591-1100
 591-1105
 591-1108
 591-1115
@@ -3884,150 +3990,40 @@ Wasserschutz
 591-1236
 591-1237
 591-1240
-
-591-1100
-591-1100
-
-591-1051
-591-1055
-591-1060
-591-1065
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1
-1
-
-1
-1
-1
-1
-
-1
-1
-1
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4S
-1.4S
-
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4S
-1.4S
-1.4S
-
-(5)
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.4S
-1.4S
-1.4S
-1.2E
-
-1.2E
-1.2E
-
-1.4S
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-(6)
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-unbegrenzt
-unbegrenzt
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-(7)
-
-0012 6,45MM GW PAT 80
-0012 5,6MM GW PAT 90
-0012 TASCHENMUNITION 5,6MM GW
-PAT 90
-0012 5,6MM GW PAT 30 GEGURTET
-0012 5,6MM GW LSP PAT 90
-0012 5,6MM GW PAT 90 (STGW MAG)
-0012 5,6MM GW PAT 90 U LSP PAT 90
-(3:1)
-0012 7,5MM GP 11
-0012 TASCHENMUNITION 7,5MM
-GP 11
-0012 7,5MM GP 11 (STGW MAG)
-0012 7,5MM LSP PAT 11
-0012 7,5MM GP U LSP PAT 11 (5:1)
-0012 GW TREIB-PAT 44
-0012 7,96MM PIST PAT 326
-0012 7,65MM PIST PAT 03
-0012 8,6MM GW PAT 04
-0012 8,6MM GW PAT 05 HK
-0012 8,6MM GW PAT 06 TC
-0012 9MM PIST PAT 41
+591-1240
+591-1255
+591-1262
+591-1269
+591-1270
+591-1275
+591-1276
+591-1280
 
 (4)
-
-591-0311
-591-1050
-591-1050
-
-(3)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+3
+3
+3
+50
+50
+3
+
 (8)
 
+0.0016
+0.0033
+0.0800
 0.0033
 0.0038
 0.0038
@@ -4038,857 +4034,528 @@ GP 11
 0.0056
 0.0056
 0.0004
-
-0.0033
-0.0800
-
-0.0016
-0.0019
-0.0016
-0.0016
-
-0.0016
-0.0016
-0.0800
+0.0200
+0.0018
+0.0116
+0.0159
+0.0152
+0.0180
+0.0180
+0.0180
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-50
-50
-
-50
-50
-50
-50
-
-50
-50
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
 52
 
-591-1380
+20MM HISPANO-KAN MI BR G MZ HS 48
+20MM KAN 48/73 MI BR PAT 82 MZ
+20MM KAN 48/73 MI BR PAT 82 MZ LSP
+20MM KAN 48/73 PZ KE PAT 83 LSP
+20MM KAN 48/73 MI BR PAT 82 MZ U MI BR P
+20MM FLAB KAN 54 MI BR G MZ
+20MM FLAB KAN 54 PZ BR G BOZ
+20MM FLAB KAN 54 LSP G 66
+20MM FLAB KAN 54 PZ KE PAT 90 LSP
+20MM FLAB KAN 54 MI BR PAT 90 BOZ
+20MM FLZ KAN 76 MI BR PAT MZ
+20MM FLZ KAN 76 PZ BR PAT
+20MM FLZ KAN 76 MI BR PAT MZ + PZ BR PAT
+20MM FLZ KAN 76 MI BR PAT MZ + PZ BR PAT
+20MM FLZ KAN 92 PZ SPR PAT 92
+20MM FLZ KANN 92 MZWK PAT
+30MM FLZ KAN 58/89 MI BR PAT MZ
+30MM FLZ KAN 65 MI BR G MZ U PZ BR G BOZ
+30MM FLZ KAN 65 MI BR G MZ
+30MM FLZ KAN 65 MI BR G MZ U PZ BR G BOZ
+30MM FLZ KAN 58 U 65 PZ BR G BOZ
 
-591-1370
-
-591-1364
-
-591-1363
-
-591-1362
-
-591-1354
-
-591-1280
-
-591-1275
-591-1276
-
-591-1270
-
-591-1255
-591-1262
-591-1269
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 1.2E
-
 1.2E
-
+1.2E
 1.2G
-
 1.2E
-
 1.2E
-
 1.2E
-
-1.4G
-
-1.2G
-1.2G
-
 1.4C
-
-1.4S
-1.4C
-1.4C
-
-1.4S
-
-(5)
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
 1.2G
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.2G
-
-1.2E
-
-1.4S
+1.4C
 1.2E
 1.2E
+1.2E
+1.2E
+1.2E
 
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.4C
+1.2E
+1.2E
+1.2E
+1.2E
 1.2E
 
 (6)
 
 20
-
 20
-
 20
-
 20
-
 20
-
 20
-
+20
 333
-
 20
 20
-
+20
+20
+20
+20
+20
 333
-
-unbegrenzt
-333
-333
-
-unbegrenzt
+20
+20
+20
+20
+20
 
 (7)
 
-0012 TASCHENMUNITION 9MM PIST 1
-PAT 41
-0012 MZ GW 91 FLINTENLAUF PAT
-1
-0339 12,7MM RPAT 57 LSP
-1
-0339 12,7MM MG 64 PZ BR PAT 65 LSP 1
-(GEGURTET)
-0339 12,7MM MG 64 PZ BR PAT 64 +
-1
-PZ BR PAT 65
-0009 12,7MM MG 64 PZ SPR PAT 92
-1
-0009 12,7MM MG 64 PZ SPR PAT 93
-1
-LSP
-0300 12,7MM MG 64 PZ SPR PAT 92 + 1
-PZ SPR PAT
-0321 20MM HISPANO-KAN MI BR G
-1
-MZ HS 48
-0321 20MM KAN 48/73 MI BR PAT 82
-1
-MZ
-0321 20MM KAN 48/73 MI BR PAT 82
-1
-MZ LSP
-0009 20MM KAN 48/73 PZ KE PAT 83
-1
-LSP
-0321 20MM KAN 48/73 MI BR PAT 82
-1
-MZ U MI BR P
-0321 20MM FLAB KAN 54 MI BR G MZ 1
+0321
+0321
+0321
+0009
+0321
+0321
+0321
+0339
+0009
+0321
+0321
+0322
+0321
+0322
+0009
+0339
+0321
+0321
+0321
+0321
+0321
+
+(5)
+
+591-1354
+591-1362
+591-1363
+591-1364
+591-1370
+591-1380
+591-1382
+591-1388
+591-1390
+591-1391
+591-1400
+591-1402
+591-1403
+591-1404
+591-1420
+591-1430
+591-1470
+591-1491
+591-1492
+591-1496
+591-1497
 
 (4)
-
-591-1240
-
-(3)
 
 (2)
 
 (1)
 
-50
+(3)
 
-50
-
-50
-
-50
-
-50
-
-50
-
-3
-
-50
-50
-
-3
-
-3
-3
-
-(8)
-
-0.0680
-
-0.0808
-
-0.0355
-
-0.0404
-
-0.0404
-
-0.0500
-
-0.0180
-
-0.0180
-0.0180
-
-0.0152
-
-0.0018
-0.0116
-0.0159
-
-0.0200
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+50
+50
+50
+50
+50
+50
+50
+3
+50
+50
+50
+50
+50
+50
+50
+3
+50
+50
+50
+50
+50
+
+(8)
+
+0.0500
+0.0404
+0.0404
+0.0355
+0.0808
+0.0680
+0.0610
+0.0628
+0.0675
+0.0710
+0.0497
+0.0380
+0.0942
+0.0942
+0.4320
+0.0400
+0.0732
+0.0890
+0.0980
+0.0890
+0.0650
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
+
+UN-Nr. Name und Beschreibung
 
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-50
-
-50
-
-50
-50
-50
-
-50
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B
+B1000C
+B
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
 53
 
-591-1497
+30MM SPZ KAN 00 PFEIL PAT LSP
+30MM SPZ KAN 00 MZWK PAT LSP
+35MM FLAB KAN 63 MI BR G MZ
+35MM FLAB KAN 63 LSP G
+35MM FLAB KAN 63/90 MI BR PAT 93 BOZ
+35MM FLAB KAN 63/90 MI BR PAT 93 MZ LSP
+40MM GW SPLI PAT 97 MZ
+6CM W BEL G 87 ZZ
+7,1CM W BEL G 74 ZZ
+8,1CM MW WG 66 + MVZ 55
+8,1CM MW BEL G 73 ZZ LADG 0-6
+8,1CM MW WEITSCHUSSLADG (WG 66)
+8,1CM MW NB WG 68 LADG 0-6
+8,1CM MW WG 91 MVZ LADG 0-6
+8,1CM MW WG 94 AMZ LADG 0-6
+10,5CM KAN U HB ST G OZ
+10,5CM KAN U HB BEL G 64 ZZ
+10,5CM KAN U HB RBR G OZ
+MZZ 44
+MZZ 47
+MVZ 46
 
-591-1492
-591-1496
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
-591-1491
-
-591-1420
-591-1430
-591-1470
-
-591-1404
-
-591-1400
-591-1402
-591-1403
-
-591-1391
-
-591-1388
-591-1390
-
+1.2C
+1.2C
 1.2E
-
+1.2C
 1.2E
 1.2E
-
 1.2E
-
 1.2G
-1.4C
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.4C
 1.2G
+1.2E
+1.2G
+1.3C
+1.2G
+1.2E
+1.2E
+1.2D
+1.2G
+1.2H
+1.2D
+1.2D
+1.2D
 
-1.2E
-
-(5)
-
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-1.4C
-1.2E
-
-1.2E
-
+1.2C
+1.2C
 1.2E
 1.2E
 1.2E
-
-1.2E
-
 1.2E
 1.2E
-
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2H
+1.2E
+1.2E
 1.2E
 
 (6)
 
 20
-
-20
-20
-
-20
-
-20
-333
-20
-
-20
-
 20
 20
 20
-
 20
-
-333
 20
-
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 20
 
 (7)
 
-0321 20MM FLAB KAN 54 PZ BR G
-1
-BOZ
-0339 20MM FLAB KAN 54 LSP G 66
-1
-0009 20MM FLAB KAN 54 PZ KE
-1
-PAT 90 LSP
-0321 20MM FLAB KAN 54 MI BR
-1
-PAT 90 BOZ
-0321 20MM FLZ KAN 76 MI BR PAT MZ 1
-0322 20MM FLZ KAN 76 PZ BR PAT
-1
-0321 20MM FLZ KAN 76 MI BR PAT MZ 1
-+ PZ BR PAT
-0322 20MM FLZ KAN 76 MI BR PAT MZ 1
-+ PZ BR PAT
-0009 20MM FLZ KAN 92 PZ SPR PAT 92 1
-0339 20MM FLZ KANN 92 MZWK PAT 1
-0321 30MM FLZ KAN 58/89 MI BR
-1
-PAT MZ
-0321 30MM FLZ KAN 65 MI BR G MZ 1
-U PZ BR G BOZ
-0321 30MM FLZ KAN 65 MI BR G MZ 1
-0321 30MM FLZ KAN 65 MI BR G MZ 1
-U PZ BR G BOZ
-0321 30MM FLZ KAN 58 U 65 PZ BR
-1
-G BOZ
+0328
+0328
+0321
+0328
+0321
+0321
+0321
+0171
+0171
+0321
+0171
+0242
+0015
+0321
+0321
+0169
+0171
+0243
+0409
+0409
+0409
 
-(4)
+(5)
 
-591-1382
-
-(3)
-
-(2)
-
-(1)
-
-50
-
-50
-50
-
-50
-
-50
-3
-50
-
-50
-
-50
-50
-50
-
-50
-
-3
-50
-
-50
-
-(8)
-
-0.0650
-
-0.0980
-0.0890
-
-0.0890
-
-0.4320
-0.0400
-0.0732
-
-0.0942
-
-0.0497
-0.0380
-0.0942
-
-0.0710
-
-0.0628
-0.0675
-
-0.0610
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Militärischer Strassenverkehr
-
-Tunnel
-
-50
-
-50
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-54
-
-591-1837
-591-1840
-591-1842
-591-2020
-591-2023
-
+591-1500
+591-1505
+591-1540
+591-1544
+591-1545
+591-1546
 591-1560
 591-1570
 591-1601
 591-1823
 591-1831
 591-1833
-
-591-1546
-
-591-1540
-591-1544
-591-1545
-
-591-1505
-
-1.2G
-1.2E
-1.2E
-1.2D
-1.2G
-
-1.2E
-1.2G
-1.2G
-1.2E
-1.2G
-1.3C
-
-1.2E
-
-1.2E
-1.2C
-1.2E
-
-1.2C
-
-1.2C
-
-(5)
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2C
-
-1.2C
-
-(6)
-
-20
-20
-20
-20
-20
-
-20
-20
-20
-20
-20
-20
-
-20
-
-20
-20
-20
-
-20
-
-20
-
-(7)
-
-0328 30MM SPZ KAN 00 PFEIL PAT
-1
-LSP
-0328 30MM SPZ KAN 00 MZWK PAT
-1
-LSP
-0321 35MM FLAB KAN 63 MI BR G MZ 1
-0328 35MM FLAB KAN 63 LSP G
-1
-0321 35MM FLAB KAN 63/90 MI BR
-1
-PAT 93 BOZ
-0321 35MM FLAB KAN 63/90 MI BR
-1
-PAT 93 MZ LSP
-0321 40MM GW SPLI PAT 97 MZ
-1
-0171 6CM W BEL G 87 ZZ
-1
-0171 7,1CM W BEL G 74 ZZ
-1
-0321 8,1CM MW WG 66 + MVZ 55
-1
-0171 8,1CM MW BEL G 73 ZZ LADG 0-6 1
-0242 8,1CM MW WEITSCHUSSLADG 1
-(WG 66)
-0015 8,1CM MW NB WG 68 LADG 0-6 1
-0321 8,1CM MW WG 91 MVZ LADG 0-6 1
-0321 8,1CM MW WG 94 AMZ LADG 0-6 1
-0169 10,5CM KAN U HB ST G OZ
-1
-0171 10,5CM KAN U HB BEL G 64 ZZ
-1
+591-1837
+591-1840
+591-1842
+591-2020
+591-2023
+591-2024
+591-2040
+591-2042
+591-2046
 
 (4)
-
-591-1500
-
-(3)
 
 (2)
 
 (1)
 
-50
-50
-50
-50
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
 50
@@ -4896,239 +4563,213 @@ PAT 93 MZ LSP
 50
 50
 50
-
-50
-
 50
 50
 50
-
 50
-
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
 50
 
 (8)
 
-1.4860
-0.8760
-0.8760
-1.9800
-0.5680
-
+0.1860
+0.1820
+0.4550
+0.3540
+0.4450
+0.4450
 0.0384
 0.2528
 0.5520
 0.5640
 0.7260
 0.0600
-
-0.4450
-
-0.4550
-0.3540
-0.4450
-
-0.1820
-
-0.1860
+1.4860
+0.8760
+0.8760
+1.9800
+0.5680
+2.0690
+0.0028
+0.0080
+0.0080
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Organisation und Verwaltung
-
-Tunnel
-
-50
-50
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
+Militärischer Strassenverkehr
 
 Wasserschutz
 
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
 510.710
 
-0242
-0006
+54
 
-0328
-
-591-2086
-591-2106
-
-591-2110
-
-55
-
-0414
-0414
-0414
-0414
-0414
-
-591-2066
-591-2068
-591-2074
-591-2076
-591-2084
-
-1
-
-1
-1
+10,5CM KAN SP G MZ 63 + HUE, LADG 5-6
+10,5CM KAN SP G MZ 63
+10,5CM KAN HUE
+10,5CM KAN KURZE HUE
+10,5CM KAN ZUE SCHR, ZU ZUE SCHR
+10,5CM KAN HUE, LADG 1-4
+10,5CM KAN HUE, LADG 4-6
+10,5CM KAN LADG 1-4
+10,5CM KAN LADG 4-6
+10,5CM KAN HUE, LADG 5-6 (SP G)
+10,5CM KAN ZU LADG (SP G)
+10,5CM PZ KAN 60 U 61 PZ SPR G BOZ LSP
+10,5CM PZ KAN 60 U 61 PFEIL PAT LSP
+10,5CM PZ KAN 60 U 61 PFEIL PAT 87 LSP
+10,5CM HB HUE, LADG 1-5
+10,5CM HB HUE, LADG 5-6
+12CM MW KA G 98 ZZ LADG 0-5
+12CM MW ZU LADG 6 (12CM MW KA G 98 LADG)
+MVZ 87
+AMZ 87
+12CM MW RBR G 61 + MVZ 61 LADG 0
 
 1
 1
 1
 1
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 1
 1
 1
 
-1.2C
-
-1.3C
-1.1E
-
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-
+1.2E
 1.1D
 1.4C
 1.4C
 1.3G
-
+1.2C
+1.2C
+1.2C
+1.2C
+1.2C
+1.3C
+1.1E
+1.2C
+1.2C
+1.3C
+1.3C
+1.1E
+1.2C
+1.2D
+1.2D
 1.2H
-1.2D
-1.2D
-1.2D
-1.2E
-
-1.2E
 
 1.2E
 1.1E
-
 1.2E
 1.2E
 1.2E
 1.2E
 1.2E
-
+1.2E
+1.2E
+1.2E
+1.2E
 1.1E
 1.2E
 1.2E
 1.2E
-
+1.2E
+1.1E
+1.2E
+1.2E
+1.2E
 1.2H
-1.2E
-1.2E
-1.2E
-1.2E
+
+(6)
 
 20
-
-20
-20
-
-20
-20
-20
-20
-20
-
 20
 333
 333
 20
-
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 20
 20
 20
@@ -5137,85 +4778,81 @@ Wasserschutz
 
 (7)
 
+0321
 0168
 0379
 0379
 0319
+0414
+0414
+0414
+0414
+0414
+0242
+0006
+0328
+0328
+0242
+0242
+0006
+0414
+0409
+0409
+0243
 
-1
-1
-1
-1
-1
+(5)
 
-(6)
-
+591-2058
 591-2059
 591-2060
 591-2062
 591-2064
-
-10,5CM KAN U HB RBR G OZ
-MZZ 44
-MZZ 47
-MVZ 46
-10,5CM KAN SP G MZ 63 + HUE,
-LADG 5-6
-10,5CM KAN SP G MZ 63
-10,5CM KAN HUE
-10,5CM KAN KURZE HUE
-10,5CM KAN ZUE SCHR, ZU ZUE
-SCHR
-10,5CM KAN HUE, LADG 1-4
-10,5CM KAN HUE, LADG 4-6
-10,5CM KAN LADG 1-4
-10,5CM KAN LADG 4-6
-10,5CM KAN HUE, LADG 5-6
-(SP G)
-10,5CM KAN ZU LADG (SP G)
-10,5CM PZ KAN 60 U 61 PZ SPR
-G BOZ LSP
-10,5CM PZ KAN 60 U 61 PFEIL
-PAT LSP
-
-(5)
-
-0243
-0409
-0409
-0409
-0321
+591-2066
+591-2068
+591-2074
+591-2076
+591-2084
+591-2086
+591-2106
+591-2110
+591-2115
+591-2124
+591-2130
+591-2200
+591-2201
+591-2205
+591-2210
+591-2215
 
 (4)
-
-591-2024
-591-2040
-591-2042
-591-2046
-591-2058
-
-(3)
 
 (2)
 
 (1)
 
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
-50
-
-50
-50
-50
-50
-50
-
 50
 3
 3
 50
-
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
 50
 50
 50
@@ -5224,128 +4861,226 @@ PAT LSP
 
 (8)
 
-5.8376
-
-0.1300
-5.1370
-
+7.0200
+2.1200
+0.0260
+0.0260
+0.0260
 1.7000
 4.3000
 1.5050
 4.1000
 4.2500
-
-2.1200
-0.0260
-0.0260
-0.0260
-
-2.0690
-0.0028
-0.0080
-0.0080
-7.0200
+0.1300
+5.1370
+5.8376
+5.8376
+1.3500
+2.2500
+1.6400
+2.3000
+0.0578
+0.0638
+3.0760
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Militärischer Strassenverkehr
-
-Tunnel
-
-50
-
-50
-5
-
-50
-50
-50
-50
-50
-
-5
-50
-50
-50
-
-50
-50
-50
-50
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-100
-
-1000
-1000
-1000
-1000
-1000
-
-100
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
+Organisation und Verwaltung
 
 Wasserschutz
 
+B1000C
+B1000C
+E
+E
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+C5000D
+B1000C
+B1000C
+B1000C
+C5000D
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
 510.710
 
-56
+55
 
-591-2250
-591-2252
-591-2253
+12CM MW RBR G 61 OZ
+MVZ 61 (12CM MW)
+12CM MW LADG 0
+12CM MW ZU LADG 1-5
+12CM MW ZU LADG 6-8
+12CM MW ZU LADG 1-5 U 6-8
+12CM MW WG 68 MVZ 68 LADG 0-7
+MVZ 68
+12CM MW BEL G 74 ZZ LADG 0-7
+12CM MW BEL G 76 ZZ
+12CM MW WG 87 OZ
+12CM MW WG 88 AMZ LADG 0-7
+12CM MW WG 95 MVZ LADG 0-7
+12CM MW WG 93 MVZ LADG 0-8
+12CM MW INT G 96 STRIX Ì;
+12CM MW LADG TRG 96 STRIX Ì;
+12CM MW ZU ANTR 96 STRIX Ì;
+12CM PZ KAN PFEIL PAT 87 LSP
+12CM PZ KAN PFEIL PAT 90 LSP
+12CM PZ KAN PFEIL PAT 98 LSP
+12CM PZ KAN HL PAT 87 LSP
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.2H
+1.2D
+1.2C
+1.3C
+1.3C
+1.3C
+1.2E
+1.2D
+1.2G
+1.2G
+1.2D
+1.2E
+1.2E
+1.2E
+1.1E
+1.1C
+1.2C
+1.2C
+1.2C
+1.2C
+1.1E
+
+1.2H
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.1E
+1.1C
+1.2C
+1.2E
+1.2E
+1.2C
+1.1E
+
+(6)
+
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+(7)
+
+0243
+0409
+0414
+0242
+0242
+0242
+0321
+0409
+0171
+0171
+0169
+0321
+0321
+0321
+0006
+0279
+0281
+0328
+0328
+0328
+0006
+
+(5)
 
 591-2217
 591-2235
@@ -5354,143 +5089,33 @@ Wasserschutz
 591-2242
 591-2243
 591-2248
-
-591-2205
-591-2210
-591-2215
-
-591-2124
-591-2130
-591-2200
-591-2201
-
-1.2D
-1.2G
-1.2G
-
-1.2H
-1.2D
-1.2C
-1.3C
-1.3C
-1.3C
-1.2E
-
-1.2D
-1.2D
-1.2H
-
-1.3C
-1.3C
-1.1E
-1.2C
-
-1.2C
-
-(5)
-
-1.2E
-1.2E
-1.2E
-
-1.2H
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2H
-
-1.2E
-1.2E
-1.1E
-1.2E
-
-1.2E
-
-(6)
-
-20
-20
-20
-
-20
-20
-20
-20
-20
-20
-20
-
-20
-20
-20
-
-20
-20
-20
-20
-
-20
-
-(7)
-
-0328 10,5CM PZ KAN 60 U 61 PFEIL
-1
-PAT 87 LSP
-0242 10,5CM HB HUE, LADG 1-5
-1
-0242 10,5CM HB HUE, LADG 5-6
-1
-0006 12CM MW KA G 98 ZZ LADG 0-5 1
-0414 12CM MW ZU LADG 6
-1
-(12CM MW KA G 98 LADG)
-0409 MVZ 87
-1
-0409 AMZ 87
-1
-0243 12CM MW RBR G 61 + MVZ 61
-1
-LADG 0
-0243 12CM MW RBR G 61 OZ
-1
-0409 MVZ 61 (12CM MW)
-1
-0414 12CM MW LADG 0
-1
-0242 12CM MW ZU LADG 1-5
-1
-0242 12CM MW ZU LADG 6-8
-1
-0242 12CM MW ZU LADG 1-5 U 6-8
-1
-0321 12CM MW WG 68 MVZ 68
-1
-LADG 0-7
-0409 MVZ 68
-1
-0171 12CM MW BEL G 74 ZZ LADG 0-7 1
-0171 12CM MW BEL G 76 ZZ
-1
+591-2250
+591-2252
+591-2253
+591-2255
+591-2256
+591-2257
+591-2258
+591-2260
+591-2261
+591-2262
+591-2270
+591-2271
+591-2272
+591-2275
 
 (4)
-
-591-2115
-
-(3)
 
 (2)
 
 (1)
 
-50
-50
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
 50
@@ -5499,23 +5124,22 @@ LADG 0-7
 50
 50
 50
-
-50
-50
-50
-
 50
 50
 50
 50
-
+50
+50
+50
+50
+50
+50
+50
+50
+50
 50
 
 (8)
-
-0.0110
-2.6070
-1.8000
 
 3.0500
 0.0020
@@ -5524,140 +5148,103 @@ LADG 0-7
 0.9200
 1.3700
 3.8170
-
-0.0578
-0.0638
-3.0760
-
-1.3500
-2.2500
-1.6400
-2.3000
-
-5.8376
+0.0110
+2.6070
+1.8000
+3.0000
+3.8200
+3.8200
+3.8250
+2.8300
+0.6550
+0.9850
+8.0660
+8.0660
+8.0660
+8.1260
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Organisation und Verwaltung
-
-Tunnel
-
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-
-50
-50
-50
-
-50
-50
-5
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-
-1000
-1000
-100
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
+Militärischer Strassenverkehr
 
 Wasserschutz
 
+B1000C
+B1000C
+B1000C
+C5000D
+C5000D
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
 510.710
 
-57
+56
 
-0328
-0328
-0328
-0006
-0320
-0169
-0414
-0414
-0409
-0169
-0414
-
-591-2270
-591-2271
-591-2272
-591-2275
-591-2424
-591-2450
-591-2454
-591-2456
-591-2472
-591-2480
-591-2484
+15CM KAN U HB 42 ZUE PAT
+15CM KAN 42 ST G OZ
+15CM KAN 42 LADG 1-3
+15CM KAN 42 LADG 4-5
+AZ 58
+15CM TURM-KAN 58 ST G OZ
+15CM TURM-KAN 58 HUE, LADG 1-3
+15CM TURM-KAN 58 HUE, LADG 4-5
+15CM TURM-KAN 58 HUE
+15CM TURM-KAN 58 LADG 1-3
+15CM TURM-KAN 58 LADG 4-5
+15,5CM HB 66 ST G OZ
+15,5CM HB 66 BEL G OZ
+15,5CM HB 66 RBR G OZ
+15,5CM HB KA G 88 OZ
+15,5CM HB KA G 90 OZ (GS REICHW)
+15,5CM HB 66 ZUE PAT
+15,5CM HB KA G 88 U 90 EINSCH ZU SPRK
+15,5CM HB 74 ZU LADG 8
+15,5CM HB 66 U 74 LADG 3-7
+15,5CM HB CONT LADG 3-7 GRUNDMODUL
 
 1
 1
@@ -5670,12 +5257,17 @@ Wasserschutz
 1
 1
 1
-
 1
-1.2C
-1.2C
-1.2C
-1.1E
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
 1.4G
 1.2D
 1.2C
@@ -5683,37 +5275,49 @@ Wasserschutz
 1.2D
 1.2D
 1.2C
-
 1.2C
-
-1.2D
-1.2E
-1.2E
-1.2E
-1.1E
-1.1C
-
-1.2E
-1.2E
+1.4C
 1.2C
-1.1E
+1.2C
+1.1D
+1.2G
+1.2H
+1.1D
 1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
+1.4G
+1.1D
+1.2C
+1.2C
 1.2C
 
 1.2E
 1.2E
 1.2E
 1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.1E
-1.1C
+1.2E
+1.2H
+1.1D
+1.2E
+1.2E
+1.1E
+1.2E
+1.2E
+1.2C
 
+(6)
+
+333
+20
+20
+20
 20
 20
 20
@@ -5725,11 +5329,8 @@ Wasserschutz
 20
 20
 20
-
 20
-
-20
-20
+333
 20
 20
 20
@@ -5737,216 +5338,38 @@ Wasserschutz
 
 (7)
 
-0281
-
-1
-1
-1
-1
-1
-1
-
-(6)
-
-591-2262
-
-12CM MW WG 87 OZ
-12CM MW WG 88 AMZ LADG 0-7
-12CM MW WG 95 MVZ LADG 0-7
-12CM MW WG 93 MVZ LADG 0-8
-12CM MW INT G 96 STRIX Ì;
-12CM MW LADG TRG 96
-STRIX Ì;
-12CM MW ZU ANTR 96
-STRIX Ì;
-12CM PZ KAN PFEIL PAT 87 LSP
-12CM PZ KAN PFEIL PAT 90 LSP
-12CM PZ KAN PFEIL PAT 98 LSP
-12CM PZ KAN HL PAT 87 LSP
-15CM KAN U HB 42 ZUE PAT
-15CM KAN 42 ST G OZ
-15CM KAN 42 LADG 1-3
-15CM KAN 42 LADG 4-5
-AZ 58
-15CM TURM-KAN 58 ST G OZ
-15CM TURM-KAN 58 HUE,
-LADG 1-3
+0320
+0169
+0414
+0414
+0409
+0169
+0414
+0414
+0379
+0414
+0414
+0168
+0171
+0243
+0168
+0321
+0320
+0048
+0414
+0414
+0414
 
 (5)
 
-0169
-0321
-0321
-0321
-0006
-0279
-
-(4)
-
-591-2255
-591-2256
-591-2257
-591-2258
-591-2260
-591-2261
-
-(3)
-
-(2)
-
-(1)
-
-50
-50
-50
-50
-3
-50
-50
-50
-50
-50
-50
-
-50
-
-50
-50
-50
-50
-50
-50
-
-(8)
-
-8.0660
-8.0660
-8.0660
-8.1260
-0.0031
-5.6700
-4.0800
-11.4000
-0.0300
-5.6700
-4.0000
-
-0.9850
-
-3.0000
-3.8200
-3.8200
-3.8250
-2.8300
-0.6550
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Militärischer Strassenverkehr
-
-Tunnel
-
-50
-50
-50
-5
-50
-50
-50
-50
-50
-50
-50
-
-50
-
-50
-50
-50
-50
-5
-5
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-100
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-1000
-100
-100
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-58
-
-591-2512
-591-2513
-
-591-2511
-
-591-2508
-591-2509
-591-2510
-
-591-2505
-591-2506
-
+591-2424
+591-2450
+591-2454
+591-2456
+591-2472
+591-2480
+591-2484
+591-2486
 591-2488
 591-2492
 591-2494
@@ -5955,149 +5378,24 @@ Wasserschutz
 591-2502
 591-2503
 591-2504
-
-1
-1
-
-1
-
-1
-1
-1
-
-1
-1
-
-1
-1
-1
-1
-1
-1
-1
-1
-
-1
-
-1.2D
-1.2D
-
-1.2C
-
-1.2C
-1.2C
-1.2C
-
-1.4G
-1.1D
-
-1.4C
-1.2C
-1.2C
-1.1D
-1.2G
-1.2H
-1.1D
-1.2E
-
-1.2C
-
-(5)
-
-1.2E
-1.2E
-
-1.2C
-
-1.2E
-1.2E
-1.2C
-
-1.2E
-1.1E
-
-1.2E
-1.2E
-1.2E
-1.1E
-1.2E
-1.2H
-1.1D
-1.2E
-
-1.2E
-
-(6)
-
-20
-20
-
-20
-
-20
-20
-20
-
-333
-20
-
-333
-20
-20
-20
-20
-20
-20
-20
-
-20
-
-(7)
-
-0414 15CM TURM-KAN 58 HUE,
-LADG 4-5
-0379 15CM TURM-KAN 58 HUE
-0414 15CM TURM-KAN 58 LADG 1-3
-0414 15CM TURM-KAN 58 LADG 4-5
-0168 15,5CM HB 66 ST G OZ
-0171 15,5CM HB 66 BEL G OZ
-0243 15,5CM HB 66 RBR G OZ
-0168 15,5CM HB KA G 88 OZ
-0321 15,5CM HB KA G 90 OZ
-(GS REICHW)
-0320 15,5CM HB 66 ZUE PAT
-0048 15,5CM HB KA G 88 U 90 EINSCH
-ZU SPRK
-0414 15,5CM HB 74 ZU LADG 8
-0414 15,5CM HB 66 U 74 LADG 3-7
-0414 15,5CM HB CONT LADG 3-7
-GRUNDMODUL
-0414 15,5CM HB CONT LADG 3-7
-MODULE
-0409 MVZ 67
-0409 MZZ 68
+591-2505
+591-2506
+591-2508
+591-2509
+591-2510
 
 (4)
-
-591-2486
-
-(3)
 
 (2)
 
 (1)
 
-50
-50
+(3)
 
-50
-
-50
-50
-50
-
-3
-50
+Freigrenze
+bei
+Alleingut
+(kg)
 
 3
 50
@@ -6107,23 +5405,30 @@ MODULE
 50
 50
 50
-
+3
+50
+50
+50
+50
+50
+50
+50
+3
+50
+50
+50
 50
 
 (8)
 
-0.0200
-0.0150
-
-5.4000
-
-2.6000
-5.6000
-3.3500
-
-0.0020
-0.0600
-
+0.0031
+5.6700
+4.0800
+11.4000
+0.0300
+5.6700
+4.0000
+11,4000
 0,0330
 3.9600
 11.4000
@@ -6132,181 +5437,142 @@ MODULE
 7.0120
 2.9600
 3.2100
-
-11,4000
+0.0020
+0.0600
+2.6000
+5.6000
+3.3500
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-50
-
-50
-
-50
-50
-50
-
-50
-5
-
-50
-50
-50
-5
-50
-50
-5
-50
-
-50
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-100
-
-1000
-1000
-1000
-100
-1000
-1000
-100
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-59
+57
 
-591-3210
-
-591-3205
-
-591-3204
-
+15,5CM HB CONT LADG 3-7 MODULE
+MVZ 67
+MZZ 68
 ZZ 565
-1
 ZZ 80
-1
 ZZ 99
-1
 MZZ 88
-1
 15,5CM KAN LADG 7-9
-1
 15,5CM KAN LADG 10
-1
 15,5CM KAN CONT LADG 7-9
-1
-15,5CM KANN INT G 01 SMART 1
+15,5CM KANN INT G 01 SMART
 AMZ 91
-1
 PZF HL PAT 95
-1
 8,3CM RAK ROHR HPZ RAK 89
-1
-8,3CM RAK ROHR LE RAK 56ZZ 1
+8,3CM RAK ROHR LE RAK 56ZZ
 FLAB LWF BL 64 SPRK Ì;
-1
-FLAB LWF BL 64 STA RAK Ì; 1
-FLAB LWF BL 64 STA RAK Z Ì; 1
-FLAB LWF BL 64 SI ARM
-1
-MECH Ì;
-0314 FLAB LWF BL 64 MARSCHTRWK 1
-ZÜ PAT Ì;
-0276 FLAB LWF BL 64 DECKEL
-1
-PAT Ì;
-0182 FLAB LWF BL 84 RAPIER Ì;
-1
-1.2E
+FLAB LWF BL 64 STA RAK Ì;
+FLAB LWF BL 64 STA RAK Z Ì;
+FLAB LWF BL 64 SI ARM MECH Ì;
+FLAB LWF BL 64 MARSCHTRWK ZÜ PAT Ì;
+FLAB LWF BL 64 DECKEL PAT Ì;
 
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.2C
+1.2D
+1.2D
+1.2D
+1.4D
+1.2D
+1.4D
+1.2C
+1.2C
+1.2C
+1.1D
+1.2D
+1.1E
+1.1E
+1.2G
+1.1D
+1.2C
+1.2G
+1.2D
+1.2G
 1.4C
 
-1.2G
-
-1.2D
-1.4D
-1.2D
-1.4D
 1.2C
-1.2C
-1.2C
-1.1D
-1.2D
-1.1E
-1.1E
-1.2G
-1.1D
-1.2C
-1.2G
-1.2D
-
-(5)
-
 1.2E
-
 1.2E
-
-1.2E
-
 1.2E
 1.2E
 1.2D
@@ -6322,16 +5588,15 @@ PAT Ì;
 1.1E
 1.2E
 1.2G
+1.2E
+1.2E
 1.2E
 
 (6)
 
 20
-
-333
-
 20
-
+20
 20
 333
 20
@@ -6348,9 +5613,14 @@ PAT Ì;
 20
 20
 20
+20
+333
 
 (7)
 
+0414
+0409
+0409
 0409
 0410
 0409
@@ -6367,9 +5637,14 @@ PAT Ì;
 0281
 0314
 0409
+0314
+0276
 
-(4)
+(5)
 
+591-2511
+591-2512
+591-2513
 591-2514
 591-2516
 591-2517
@@ -6386,167 +5661,262 @@ PAT Ì;
 591-3201
 591-3202
 591-3203
+591-3204
+591-3205
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-50
+(3)
 
-3
-
-50
-
-50
-3
-50
-3
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-(8)
-
-17.5700
-
-0.0100
-
-0.0500
-
-0.0005
-0.0002
-0.0007
-0.0004
-13.0000
-14.0000
-13.5000
-4.4850
-0.0200
-1.6420
-0.7110
-0.6150
-1.4650
-180.0000
-0.1350
-0.0500
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+50
+50
+50
+50
+3
+50
+3
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+3
+
+(8)
+
+Tunnel
+
+Wasserschutz
+
+510.710
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+5.4000
+B1000C
+0.0200
+B1000C
+0.0150
+B1000C
+0.0005
+B1000C
+0.0002
+E
+0.0007
+B1000C
+0.0004
+E
+13.0000 B1000C
+14.0000 B1000C
+13.5000 B1000C
+4.4850
+B1000C
+0.0200
+B1000C
+1.6420
+B1000C
+0.7110
+B1000C
+0.6150
+B1000C
+1.4650
+B1000C
+180.0000 B1000C
+0.1350
+B1000C
+0.0500
+B1000C
+0.0500
+B1000C
+0.0100
+E
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+58
 
-50
+FLAB LWF BL 84 RAPIER Ì;
+FLAB LWF BL 01 RAPIER Ì;
+L FLAB LWF BL 94 STINGER Ì;
+FLZ LWF LL 63 STABIFL
+FLZ LWF LL 63/91 GEBRAUCHSBEREIT Ì;
+FLZ LWF LL 63/91 STEKO Ì;
+FLZ LWF LL 63/80 SPRK
+FLZ LWF LL 63/80 AZ 63/93 Ì}
+FLZ LWF LL 63/80 RAK ANTR Ì;
+FLZ LWF LL 63/80 STABIFL
+FLZ LWF LL 63/90 STEUERFL
+FLZ LWF LL 97 AMRAAM Ì;
+FLZ LWF LL AIM-9X Ì;
+FLZ LWF LL 64 GEBRAUCHSBEREIT Ì;
+FLZ LWF LL 64/79 GEBRAUCHSBEREIT Ì;
+PAL BB 77 HPZ G Ì}
+PAL BB 77 HPZ G 86 Ì}
+PAL BB 77 HPZ G 90 Ì}
+PAL BB 77 HPZ G 00 Ì}
+FLZ LWF LB 82 MAVERICK Ì;
+TOW HL LWF 89 Ì;
 
-50
+1.2E
+1.2E
+1.1E
+1.1E
+1.4C
+1.1D
+1.2D
+1.3C
 
-50
+1.2E
+1.1E
+1.1E
+1.1E
+1.2E
+1.2E
+1.2E
+1.2E
+1.1E
+1.2E
 
-50
-50
-50
-50
-50
-50
-50
-5
-50
-5
-5
-50
-5
-50
-50
-50
+1
+1
+1
+1
+1
+1
+1
+1
 
-(10)
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
+1.2E
+1.1E
+1.1E
+1.1E
+1.2E
+1.2E
+1.2E
+1.2E
+1.1E
+1.2E
 
-1000
+1.1E
+1.2E
+1.1E
+1.2E
+1.2E
 
-1000
+1.2E
+1.2E
+1.1E
 
-1000
+(6)
 
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-100
-1000
-100
-100
-1000
-100
-1000
-1000
-1000
+20
+20
+20
+unbegrenzt
+20
+333
+20
+20
+20
+unbegrenzt
+unbegrenzt
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 
-(11)
+(7)
 
-(12)
+0182
+0182
+0181
+inert
+0181
+0276
+0286
+0409
+0186
+inert
+inert
+0182
+0181
+0181
+0181
+0182
+0182
+0182
+0182
+0181
+0182
 
-(13)
+(5)
 
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-60
-
-591-3280
-591-3281
-591-3282
-591-3283
-
-591-3265
-
+591-3210
+591-3211
+591-3220
+591-3235
+591-3240
 591-3241
 591-3242
 591-3243
@@ -6556,383 +5926,129 @@ Wasserschutz
 591-3250
 591-3255
 591-3260
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.1E
-
-1.2E
-1.1E
-1.1E
-
-1.2E
-1.1E
-1.1E
-1.1E
-
-1.2E
-1.1E
-1.2E
-1.2E
-
-1.1E
-
-1.4C
-1.1D
-1.2D
-1.3C
-
-1.1E
-
-20
-20
-20
-20
-
-20
-
-333
-20
-20
-20
-unbegrenzt
-unbegrenzt
-20
-20
-20
-
-20
-
-20
-20
-unbegrenzt
-
-(7)
-
-0181 FLZ LWF LL 63/91
-1
-GEBRAUCHSBEREIT Ì;
-0276 FLZ LWF LL 63/91 STEKO Ì;
-1
-0286 FLZ LWF LL 63/80 SPRK
-1
-0409 FLZ LWF LL 63/80 AZ 63/93 Ì} 1
-0186 FLZ LWF LL 63/80 RAK ANTR Ì; 1
-inert FLZ LWF LL 63/80 STABIFL
-inert FLZ LWF LL 63/90 STEUERFL
-0182 FLZ LWF LL 97 AMRAAM Ì;
-1
-0181 FLZ LWF LL AIM-9X Ì;
-1
-0181 FLZ LWF LL 64
-1
-GEBRAUCHSBEREIT Ì;
-0181 FLZ LWF LL 64/79
-1
-GEBRAUCHSBEREIT Ì;
-0182 PAL BB 77 HPZ G Ì}
-1
-0182 PAL BB 77 HPZ G 86 Ì}
-1
-0182 PAL BB 77 HPZ G 90 Ì}
-1
-0182 PAL BB 77 HPZ G 00 Ì}
-1
-
-1.2E
-1.1E
-
-(6)
-
-591-3240
-
-1.2E
-1.1E
-
-(5)
-
-0182 FLAB LWF BL 01 RAPIER Ì;
-1
-0181 L FLAB LWF BL 94 STINGER Ì; 1
-inert FLZ LWF LL 63 STABIFL
+591-3265
+591-3280
+591-3281
+591-3282
+591-3283
+591-3290
+591-3302
 
 (4)
-
-591-3211
-591-3220
-591-3235
-
-(3)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+50
+50
+50
+50
+50
+50
 50
 50
 50
 50
 
 50
-
-50
-50
-50
-
 3
 50
 50
 50
 
 50
-
 50
 50
 
 (8)
 
+54.3000
+30.8000
+34.5000
+34.5000
 2.4270
 2.5620
 2.5750
 2.5750
+67.6320
+6.9500
 
-34.5000
-
-54.3000
-30.8000
-34.5000
-
+24.7200
 0.1340
 4.7500
 0.0360
 19.8000
 
-24.7200
-
+17.5700
 19.2720
 4.9800
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-
-5
-
-50
-5
-50
-50
-unbeschränkt
-unbeschränkt
-50
-5
-5
-
-5
-
-50
-5
-unbeschränkt
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-
-100
-
-1000
-100
-100
-
-1000
-100
-1000
-1000
-
-100
-
-1000
-100
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-61
+59
 
-0048
-0048
-0048
-0048
-
-591-4034
-591-4036
-591-4038
-591-4056
-
-500G BOHR-PAT II
-2,5KG BOHR-PAT III
-500G BOHR-PAT IV, ZUE LOCH
-8KG SPR BUE
-
-1
-1
-1
-1
-
-1
-1.1D
-1.1D
-1.1D
-1.1D
-
-1.1D
-
-1.1E
-1.2E
-1.2E
-1.2D
-1.2D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.2B
-1.1D
-1.4C
-1.1D
-1.1D
-
-1.1E
-1.1E
-1.1E
-1.1E
-
-1.1E
-
-1.1E
-1.2E
-1.2E
-1.2E
-1.2E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1B
-1.1E
-1.2E
-1.1E
-1.1E
-
-20
-20
-20
-20
-
-20
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-333
-20
-20
-
-(7)
-
-0084 100G BOHR-PAT, PLASTIT
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-(6)
-
-591-4030
-
-FLZ LWF LB 82 MAVERICK Ì;
-TOW HL LWF 89 Ì;
 TOW HL LWF 96 PIP Ì;
 HG 85
 SORT HG 85 DEMO
@@ -6946,11 +6062,107 @@ PZAW MI 88
 REAKT SATZ (PZAW MI 88)
 200G SPR PAT, 3 ZUE LOECHER
 1KG SPR PAT, PLASTIT
+100G BOHR-PAT, PLASTIT
+500G BOHR-PAT II
+2,5KG BOHR-PAT III
+500G BOHR-PAT IV, ZUE LOCH
+8KG SPR BUE
+5KG V-LADG 66
+10KG V-LADG 66
+20KG V-LADG 66
 
-(5)
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
-0181
-0182
+1.2E
+1.2D
+1.2D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.2B
+1.1D
+1.4C
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+
+1.2E
+1.2E
+1.2E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1B
+1.1E
+1.2E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+1.1E
+
+(6)
+
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+333
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+(7)
+
 0182
 0285
 0467
@@ -6964,11 +6176,17 @@ REAKT SATZ (PZAW MI 88)
 0276
 0048
 0084
+0084
+0048
+0048
+0048
+0048
+0059
+0059
+0059
 
-(4)
+(5)
 
-591-3290
-591-3302
 591-3303
 591-3470
 591-3471
@@ -6982,22 +6200,28 @@ REAKT SATZ (PZAW MI 88)
 591-3891
 591-4010
 591-4020
+591-4030
+591-4034
+591-4036
+591-4038
+591-4056
+591-4091
+591-4093
+591-4095
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-50
-50
-50
-50
+(3)
 
-50
+Freigrenze
+bei
+Alleingut
+(kg)
 
-50
-50
 50
 50
 50
@@ -7011,18 +6235,17 @@ REAKT SATZ (PZAW MI 88)
 3
 50
 50
+50
+50
+50
+50
+50
+50
+50
+50
 
 (8)
 
-0.4750
-2.4000
-0.4750
-7.8000
-
-0.1000
-
-67.6320
-6.9500
 6.9500
 0.1668
 0.1745
@@ -7036,181 +6259,149 @@ REAKT SATZ (PZAW MI 88)
 0.0200
 0.2030
 1.0000
+0.1000
+0.4750
+2.4000
+0.4750
+7.8000
+5.8500
+11.3000
+22.4000
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-5
-5
-5
-5
-
-5
-
-5
-50
-50
-50
-50
-5
-5
-5
-5
-5
-50
-5
-50
-5
-5
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-100
-100
-100
-100
-
-100
-
-100
-1000
-1000
-1000
-1000
-100
-100
-100
-100
-100
-1000
-100
-1000
-100
-100
-
 (11)
 
-2+3
-+4
-2+3
-+4
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-0084 ZIV SPR STOFF TYP D (DIVERSE) 1
+60
 
-0241 ZIV SPR STOFF TYP E (DIVERSE) 1
-
-inert
-
-0048
-0048
-0048
-0048
-
-591-4143
-
-591-4144
-
-591-4145
-
-591-4160
-591-4162
-591-4164
-591-4168
-
-62
-
-0083 ZIV SPR STOFF TYP C (DIVERSE) 1
-
-591-4142
-
-EXPANSIV-ZEMENT (BRISTAR,
-ANDERE)
+20KG V-LADG 56
+SPR ROHR
+50KG SPR KES 56
+ROHTROTYL
+ZIV SPR STOFF TYP A (DIVERSE)
+ZIV SPR STOFF TYP B (DIVERSE)
+ZIV SPR STOFF TYP C (DIVERSE)
+ZIV SPR STOFF TYP D (DIVERSE)
+ZIV SPR STOFF TYP E (DIVERSE)
+EXPANSIV-ZEMENT (BRISTAR, ANDERE)
 SPRK 75
 500G BOHR-PAT 75
 35KG UTR LADG 75
 BETONK 75
+BLDG VNI SORT
+SPRST SORT (AUSB)
+KMB SORT 95
+33MM KMB LADG 95
+67MM KMB LADG 95
+21MM KMB LADG 96
+20MM KMB LADG 99
+
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 1
 1
 1
 
-1.1D
-1.1D
-1.1D
-1.1D
-
-1.1D
-
-1.1D
-
-1.1D
-
-1.1D
-1.1D
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-
 1.1E
 1.1E
 1.1E
 1.1E
-
 1.1E
-
 1.1E
-
 1.1E
-
+1.1E
+1.1E
 1.1E
 1.1E
 
@@ -7221,23 +6412,25 @@ BETONK 75
 1.1E
 1.1E
 1.1E
+1.1E
+1.1E
+
+(6)
 
 20
 20
 20
 20
-
+50
+50
+20
+50
+50
 unbegrenzt
-
-50
-
-50
-
 20
-
-50
-50
-
+20
+20
+20
 20
 20
 20
@@ -7248,77 +6441,86 @@ unbegrenzt
 
 (7)
 
-0081 ZIV SPR STOFF TYP A (DIVERSE) 1
-0082 ZIV SPR STOFF TYP B (DIVERSE) 1
-
-1
-1
-1
-1
-1
-1
-1
-
-(6)
-
-591-4140
-591-4141
-
-5KG V-LADG 66
-10KG V-LADG 66
-20KG V-LADG 66
-20KG V-LADG 56
-SPR ROHR
-50KG SPR KES 56
-ROHTROTYL
-
-(5)
-
-0059
-0059
-0059
 0059
 0048
 0048
 0209
+0081
+0082
+0083
+0084
+0241
+inert
+0048
+0048
+0048
+0048
+0463
+0048
+0463
+0059
+0059
+0059
+0059
 
-(4)
+(5)
 
-591-4091
-591-4093
-591-4095
 591-4096
 591-4098
 591-4104
 591-4120
+591-4140
+591-4141
+591-4142
+591-4143
+591-4144
+591-4145
+591-4160
+591-4162
+591-4164
+591-4168
+591-4180
+591-4181
+591-4200
+591-4201
+591-4202
+591-4203
+591-4204
 
-(3)
+(4)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+50
+50
+50
+50
+50
+50
+50
 50
 50
 50
 50
 
+50
+50
+50
+50
 20
-
 20
-
 50
-
 20
 20
-
-50
-50
-50
-50
-50
-50
-50
 
 (8)
 
@@ -7326,142 +6528,85 @@ ROHTROTYL
 0.5000
 31.0000
 0.4550
+4.9400
+13.1000
+0.8900
+0.0570
+0.4450
+0.0180
+0.0115
 
-1.0000
-
-1.0000
-
-1.0000
-
-1.0000
-1.0000
-
-5.8500
-11.3000
-22.4000
 22.4000
 3.3200
 50.0000
 1.0000
+1.0000
+1.0000
+1.0000
+1.0000
+1.0000
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-5
-5
-5
-5
-
-unbeschränkt
-
-5
-
-5
-
-5
-
-5
-5
-
-5
-5
-5
-5
-5
-5
-5
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+–
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-100
-100
-100
-100
-
-100
-
-100
-
-100
-
-100
-100
-
-100
-100
-100
-100
-100
-100
-100
-
 (11)
 
-2+3
-+4
-2+4
-2+3
-+4
-2+3
-+4
-2+3
-+4
-2+3
-+4
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-63
+61
 
-BLDG VNI SORT
-SPRST SORT (AUSB)
-KMB SORT 95
-33MM KMB LADG 95
-67MM KMB LADG 95
-21MM KMB LADG 96
-20MM KMB LADG 99
 DETO 82
 SPR KAP 8
 ZUE VOR 90 (SPR ROHR)
@@ -7474,8 +6619,15 @@ ZUE SORT C (EL 56)
 ZUE SORT A LAW D (PYRO)
 SPR SCHNUR 74
 SPR SCHNUR 96, 5G
-ZZUE SCHNUR, 150,3M,
-KONFEKT SPR KAP 8
+ZZUE SCHNUR, 150,3M, KONFEKT SPR KAP 8
+ZZUE SCHNUR,150,2M, KONFEKT SPRKAP 8+SZ83
+ESPR KAP 66 HU, 0/30
+ESPR KAP 66 HU, 3/30
+ESPR KAP 66 HU, 6/30
+ESPR KAP 66 HU, 9/30
+ESPR KAP 66 HU, 12/30
+ZUE SCHLAUCH 50M + 20M
+ZUE SCHLAUCH 10M + MECH SV
 
 1
 1
@@ -7497,14 +6649,8 @@ KONFEKT SPR KAP 8
 1
 1
 1
+1
 
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
 1.4D
 1.1B
 1.4B
@@ -7518,16 +6664,15 @@ KONFEKT SPR KAP 8
 1.1D
 1.1D
 1.4B
+1.4B
+1.4B
+1.4B
+1.4B
+1.4B
+1.4B
+1.1B
+1.4B
 
-(5)
-
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
 1.2E
 1.1B
 1.1B
@@ -7541,16 +6686,17 @@ KONFEKT SPR KAP 8
 1.1E
 1.1E
 1.4B
+1.4B
+1.1B
+1.1B
+1.1B
+1.1B
+1.1B
+1.1B
+1.4B
 
 (6)
 
-20
-20
-20
-20
-20
-20
-20
 333
 20
 333
@@ -7562,18 +6708,19 @@ KONFEKT SPR KAP 8
 333
 333
 20
+20
+333
+333
+333
+333
+333
+333
+333
 20
 333
 
 (7)
 
-0463
-0048
-0463
-0059
-0059
-0059
-0059
 0352
 0029
 0361
@@ -7587,16 +6734,17 @@ KONFEKT SPR KAP 8
 0065
 0065
 0361
+0361
+0255
+0255
+0255
+0255
+0255
+0360
+0361
 
-(4)
+(5)
 
-591-4180
-591-4181
-591-4200
-591-4201
-591-4202
-591-4203
-591-4204
 591-4405
 591-4410
 591-4415
@@ -7610,160 +6758,7 @@ KONFEKT SPR KAP 8
 591-4444
 591-4445
 591-4446
-
-(3)
-
-(2)
-
-(1)
-
-50
-50
-50
-50
-50
-50
-50
-3
-50
-3
-3
-3
-3
-50
-3
-3
-3
-50
-50
-3
-
-(8)
-
-4.9400
-13.1000
-0.8900
-0.0570
-0.4450
-0.0180
-0.0115
-0.0012
-0.0016
-0.0021
-0.0016
-0.0012
-0.5410
-2.8050
-0.2100
-0.2400
-0.3530
-0.0120/m
-0.0050/m
-0.0185
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Militärischer Strassenverkehr
-
-Tunnel
-
-5
-5
-5
-5
-5
-5
-5
-50
-1
-1
-1
-1
-1
-5
-1
-1
-1
-5
-5
-1
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-100
-100
-100
-100
-100
-100
-100
-1000
-20
-20
-20
-20
-20
-100
-20
-20
-20
-100
-100
-20
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-64
-
-591-4700
-
-591-4653
-
-591-4652
-
-591-4651
-
+591-4447
 591-4450
 591-4453
 591-4456
@@ -7771,285 +6766,166 @@ Wasserschutz
 591-4462
 591-4465
 591-4466
-591-4470
-591-4472
-591-4475
-591-4476
-591-4650
-
-1.1E
-
-1.1E
-
-1.1E
-
-1.1B
-1.1B
-1.1B
-1.1B
-1.1B
-1.1B
-1.4B
-1.1B
-1.1B
-1.1E
-1.4B
-1.1E
-
-1.4B
-
-(6)
-
-20
-
-20
-
-20
-
-333
-333
-333
-333
-333
-20
-333
-333
-333
-20
-333
-20
-
-333
-
-(7)
-
-50
-
-50
-
-50
-
-3
-3
-3
-3
-3
-50
-3
-3
-3
-50
-3
-50
-
-3
-
-(8)
-
-0.5900
-
-0.5900
-
-0.3520
-
-0.0007
-0.0007
-0.0007
-0.0007
-0.0007
-0.0500
-0.0010
-0.1890
-0.1450
-1.2040
-0.1500
-6.3800
-
-0.0118
-
-(9)
-
-Tunnel
-
-5
-
-5
-
-5
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-5
-1
-5
-
-1
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-Siehe UN 1950 DRUCKGASPACKUNGEN, entzünbar, 2.1
-
-1.1D
-
-1.1D
-
-1.1D
-
-1.4B
-1.4B
-1.4B
-1.4B
-1.4B
-1.1B
-1.4B
-1.4B
-1.4B
-1.1D
-1.4B
-1.1D
-
-1.4B
-
-(5)
-
-0361 ZZUE SCHNUR,150,2M,
-1
-KONFEKT SPRKAP 8+SZ83
-0255 ESPR KAP 66 HU, 0/30
-1
-0255 ESPR KAP 66 HU, 3/30
-1
-0255 ESPR KAP 66 HU, 6/30
-1
-0255 ESPR KAP 66 HU, 9/30
-1
-0255 ESPR KAP 66 HU, 12/30
-1
-0360 ZUE SCHLAUCH 50M + 20M
-1
-0361 ZUE SCHLAUCH 10M + MECH SV 1
-0350 ZUE SORT SPR O (PYRO)
-1
-0350 ZUE SORT SPR O (PYRO/EL HU) 1
-0463 ZUE SORT A (AUSB)
-1
-0255 ZUE SORT B (AUSB)
-1
-0048 SATZ REAKT SCHUTZ ELE
-1
-15,5CM FEST KAN 93
-0048 REAKT SCHUTZ ELE 15,5CM
-1
-FEST KAN 93
-0048 REAKT SCHUTZ ELE R OBEN
-1
-15,5CM FEST KAN
-0048 REAKT SCHUTZ ELE L OBEN
-1
-15,5CM FEST KAN
-1950 EI SPRAY RSG 2000
-2
 
 (4)
-
-591-4447
-
-(3)
 
 (2)
 
 (1)
 
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
+(3)
 
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+3
+50
+3
+3
+3
+3
+50
+3
+3
+3
+50
+50
+3
+3
+3
+3
+3
+3
+3
+50
+3
+
+(8)
+
+Tunnel
+
+Wasserschutz
+
+510.710
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+0.0012
+E
+0.0016
+B1000C
+0.0021
+E
+0.0016
+E
+0.0012
+E
+0.5410
+E
+2.8050
+B1000C
+0.2100
+E
+0.2400
+E
+0.3530
+E
+0.0120/m B1000C
+0.0050/m B1000C
+0.0185
+E
+0.0118
+E
+0.0007
+E
+0.0007
+E
+0.0007
+E
+0.0007
+E
+0.0007
+E
+0.0500
+B1000C
+0.0010
+E
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Organisation und Verwaltung
+Militärischer Strassenverkehr
 
-100
+62
 
-100
+ZUE SORT SPR O (PYRO)
+ZUE SORT SPR O (PYRO/EL HU)
+ZUE SORT A (AUSB)
+ZUE SORT B (AUSB)
+SATZ REAKT SCHUTZ ELE 15,5CM FEST KAN 93
+REAKT SCHUTZ ELE 15,5CM FEST KAN 93
+REAKT SCHUTZ ELE R OBEN 15,5CM FEST KAN
+REAKT SCHUTZ ELE L OBEN 15,5CM FEST KAN
+EI SPRAY RSG 2000
+RSG 2000
+8,1CM MW EUG 04 MVZ LADG 0-4
+5,6MM RFPAT
+5,6MM FARB PAT ROT STGW 90
+5,6MM FARB PAT BLAU STGW 90
+5,6MM FARB PAT ROT LMG 05
+5,6MM FARB PAT BLAU LMG 05
+7,5MM LSP PAT (TANKBAHN)
+7,5MM UPAT 92 LSP (PZF EI-LAUF)
+.38 FARB PAT ROT MZGW 91
+.38 FARB PAT BLAU MZGW 91
+TGW 73 UG
 
-100
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-100
-20
-100
-
-20
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-0339
-
-0339
-
-592-5142
-
-592-5143
-
-65
-
-0012
-0012
-inert
-0012
-0012
-0339
-0339
+1
+1
+1
+1
+1
+1
+1
+1
+2
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 (7)
 
@@ -8059,167 +6935,123 @@ inert
 
 Tunnel
 
+Wasserschutz
+
+510.710
+
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
+(11)
 
-1.4C
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
 
-1.4C
-
-1.2E
-
-1.4S
-1.4S
-1.2E
-1.2E
-
-1.4S
-1.4S
-1.4C
-1.4C
-1.4C
-
-1.4S
-1.4S
-
-1.4S
-1.4S
-
-333
-
-333
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-333
-333
-
+1.4B 1.1B 333
 3
-
+0.1890
+E
+1.4B 1.1B 333
 3
-
+0.1450
+E
+1.1D 1.1E
+20
+50
+1.2040
+B1000C
+1.4B 1.4B 333
 3
-3
-
-0.0170
-
-0.0170
-
-0.0001
-0.0001
-0.0146
-0.0145
-
-0.0001
-0.0001
-
+0.1500
+E
+1.1D 1.1E
+20
 50
-
+6.3800
+B1000C
+1.1D 1.1E
+20
 50
-
+0.3520
+B1000C
+1.1D 1.1E
+20
 50
+0.5900
+B1000C
+1.1D 1.1E
+20
 50
-unbeschränkt
-50
-50
-50
-50
-
+0.5900
+B1000C
+Siehe UN 1950 DRUCKGASPACKUNGEN, entzünbar, 2.1
 Siehe UN 1950 DRUCKGASPACKUNGEN, entzünbar, 2.1
 1.2E 1.2E
 20
-50 0.2000
 50
+0.2000
+B1000C
 1.4S
 1.2E
 unbegrenzt
 0.0001
-50
+E
+0.0001
+E
+1.4S
+1.4S
+unbegrenzt
 1.4S
 1.4S
 unbegrenzt
 0.0001
-50
+E
 1.4S
 1.4S
 unbegrenzt
 0.0001
-50
+E
+0.0001
+E
 1.4S
 1.4S
 unbegrenzt
-0.0001
-50
-1.4S
-1.4S
-unbegrenzt
-0.0001
-50
 1.4S
 1.2E
 unbegrenzt
 0,0039
-50
+E
 1.4S
 1.2E
 unbegrenzt
 0.0005
-50
+E
+0.0001
+E
+1.4S
+1.4S
+unbegrenzt
+1.4S
+1.4S
+unbegrenzt
+0.0001
+E
+unbegrenzt
+-
 
 (6)
 
-592-5100
-592-5101
-592-5110
-592-5120
-592-5121
-592-5140
-592-5141
-
-RSG 2000
-2
-8,1CM MW EUG 04 MVZ LADG 0-4 1
-5,6MM RFPAT
-1
-5,6MM FARB PAT ROT STGW 90 1
-5,6MM FARB PAT BLAU STGW 90 1
-5,6MM FARB PAT ROT LMG 05
-1
-5,6MM FARB PAT BLAU LMG 05 1
-7,5MM LSP PAT (TANKBAHN)
-1
-7,5MM UPAT 92 LSP
-1
-(PZF EI-LAUF)
-.38 FARB PAT ROT MZGW 91
-1
-.38 FARB PAT BLAU MZGW 91
-1
-TGW 73 UG
-9MM FARB PAT ROT PIST
-1
-9MM FARB PAT BLAU PIST
-1
-12,7MM MG 64 UPAT O LSP
-1
-12,7MM MG 64 UPAT 76 +
-1
-UPAT 77 LSP
-12,7MM MG 64 UPAT 77 LSP
-1
-(GEGURTET)
-12,7MM MG 64 UPAT 04 +
-1
-UPAT 05 LSP (3:1)
-
-(5)
-
+0350
+0350
+0463
+0255
+0048
+0048
+0048
+0048
+1950
 1950
 0321
 0012
@@ -8229,9 +7061,21 @@ UPAT 05 LSP (3:1)
 0012
 0012
 0012
+0012
+0012
+inert
 
-(4)
+(5)
 
+591-4470
+591-4472
+591-4475
+591-4476
+591-4650
+591-4651
+591-4652
+591-4653
+591-4700
 591-4710
 592-0230
 592-5052
@@ -8241,775 +7085,379 @@ UPAT 05 LSP (3:1)
 592-5056
 592-5072
 592-5080
-
-(3)
-
-(2)
-
-(1)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Militärischer Strassenverkehr
-
-1000
-
-1000
-
-1000
-1000
-1000
-1000
-
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-66
-
-592-5190
-592-5191
-592-5194
-
-592-5188
-
-592-5182
-
-592-5180
-
-592-5172
-592-5173
-592-5174
-
-592-5170
-
-1
-1
-1
-
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-1
-
-1.4C
-1.4C
-1.4C
-
-1.2E
-
-1.4C
-
-1.4C
-
-1.4C
-1.4C
-1.2E
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.3C
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.4C
-
-1.2E
-
-1.2E
-
-1.4C
-
-333
-333
-333
-
-20
-
-333
-
-333
-
-333
-333
-20
-
-333
-
-333
-
-333
-
-20
-
-333
-
-(7)
-
-0339 12,7MM MG 64 UPAT 05 LSP
-(GEGURTET)
-0339 20MM HISPANO-KAN UG LSP
-HS 48
-0339 20MM KAN 48/73 UPAT 95 O LSP
-0339 20MM KAN 48/73 UPAT 95 LSP
-0321 20MM HISPANO-KAN EUG VZ
-LSP HS 48
-0339 20MM UG 57 LSP (GESCH EI
-LAEUFE)
-0339 20MM UG 50 LSP (8,3CM RAK
-ROHR EI LAUF)
-0321 20MM FLAB KAN 54 EUG 66 VZ
-LSP
-0339 20MM FLAB KAN 54 UG O LSP
-0339 20MM FLAB KAN 54 UPAT LSP
-0339 20MM FLZ KAN 76 UPAT
-
-1
-
-1
-
-1.4C
-
-(6)
-
-592-5155
-
-592-5150
-
-592-5145
-
-1
-
-(5)
-
-0339 12,7MM MG 64 UPAT 04
-(GEGURTET)
-0417 18MM UPAT LSP + ZÜ KAP
-(PZF EI LAUF)
-0339 18MM UPAT LSP (PZF EI LAUF)
+592-5100
+592-5101
+592-5110
 
 (4)
 
-592-5144
-
-(3)
-
 (2)
 
 (1)
 
-3
-3
-3
+(3)
 
-50
-
-3
-
-3
-
-3
-3
-50
-
-3
-
-3
-
-3
-
-50
-
-3
-
-(8)
-
-0.0560
-0.0637
-0.0390
-
-0.0692
-
-0.0018
-
-0.0018
-
-0.0350
-0.0330
-0.0395
-
-0.0410
-
-0.0170
-
-0.0076
-
-0.0076
-
-0.0150
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
+
+UN-Nr. Name und Beschreibung
 
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+63
 
-50
-50
-50
-
-50
-
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-67
-
-592-5221
-
-592-5212
-592-5220
-
-592-5208
-
-592-5207
-
-592-5206
-
-592-5205
-
-592-5204
-
-592-5203
-
-592-5202
-
-592-5197
-592-5198
-592-5201
-
-1
-
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
+9MM FARB PAT ROT PIST
+9MM FARB PAT BLAU PIST
+12,7MM MG 64 UPAT O LSP
+12,7MM MG 64 UPAT 76 + UPAT 77 LSP
+12,7MM MG 64 UPAT 77 LSP (GEGURTET)
+12,7MM MG 64 UPAT 04 + UPAT 05 LSP (3:1)
+12,7MM MG 64 UPAT 04 (GEGURTET)
+18MM UPAT LSP + ZÜ KAP (PZF EI LAUF)
+18MM UPAT LSP (PZF EI LAUF)
+12,7MM MG 64 UPAT 05 LSP (GEGURTET)
+20MM HISPANO-KAN UG LSP HS 48
+20MM KAN 48/73 UPAT 95 O LSP
+20MM KAN 48/73 UPAT 95 LSP
+20MM HISPANO-KAN EUG VZ LSP HS 48
+20MM UG 57 LSP (GESCH EI LAEUFE)
+20MM UG 50 LSP (8,3CM RAK ROHR EI LAUF)
+20MM FLAB KAN 54 EUG 66 VZ LSP
+20MM FLAB KAN 54 UG O LSP
+20MM FLAB KAN 54 UPAT LSP
+20MM FLZ KAN 76 UPAT
+20MM FLZ KAN 76 UPAT (GEGURTET)
 
 1
 1
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
-1.2C
-
+1.4S
+1.4S
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
+1.3C
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
 1.2E
-1.2C
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.2C
-1.2C
-1.4G
-
+1.4C
+1.4C
+1.2E
+1.4C
+1.4C
+1.4C
 1.4C
 
-(5)
-
-1.2C
-
+1.4S
+1.4S
 1.2E
 1.2E
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
-1.4G
-
+1.2E
+1.4C
+1.4C
 1.2E
 1.2E
-1.4G
-
+1.4C
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.2E
 
 (6)
 
-20
-
-20
-20
-
+unbegrenzt
+unbegrenzt
 333
-
 333
-
 333
-
 333
-
 333
-
-333
-
-333
-
-20
 20
 333
-
+333
+333
+333
+333
+20
+333
+333
+20
+333
+333
+333
 333
 
 (7)
 
-0339 20MM FLZ KAN 76 UPAT
-(GEGURTET)
-0328 20MM FLZ KAN 92 UPAT 92
-0328 20MM FLZ KAN 92 UPAT 97
-0362 22MM EUPAT 73, LADG 1
-(12CM MW EI LAUF)
-0362 22MM EUPAT 73, LADG 2
-(12CM MW EI LAUF)
-0362 22MM EUPAT 73, LADG 3
-(12CM MW EI LAUF)
-0362 22MM EUPAT 73, LADG 4
-(12CM MW EI LAUF)
-0362 22MM EUPAT 86, LADG 1
-(8,1CM MW EI LAUF)
-0362 22MM EUPAT 86, LADG 2
-(8,1CM MW EI LAUF)
-0362 22MM EUPAT 86, LADG 3
-(8,1CM MW EI LAUF)
-0362 22MM EUPAT 86, LADG 4
-(8,1CM MW EI LAUF)
-0321 24MM EUG 55 EL ZUE VZ LSP
-0328 27MM UPAT 90 LSP
-(PZ KAN EI LAEUFE)
-0328 30MM SPZ KAN 00 UPAT LSP
+0012
+0012
+0339
+0339
+0339
+0339
+0339
+0417
+0339
+0339
+0339
+0339
+0339
+0321
+0339
+0339
+0321
+0339
+0339
+0339
+0339
 
-(4)
+(5)
 
+592-5120
+592-5121
+592-5140
+592-5141
+592-5142
+592-5143
+592-5144
+592-5145
+592-5150
+592-5155
+592-5170
+592-5172
+592-5173
+592-5174
+592-5180
+592-5182
+592-5188
+592-5190
+592-5191
+592-5194
 592-5195
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-50
+(3)
 
-50
-50
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-50
-50
-3
-
-3
-
-(8)
-
-0.1820
-
-0.0823
-0.1620
-
-0.0101
-
-0.0097
-
-0.0093
-
-0.0091
-
-0.0116
-
-0.0112
-
-0.0107
-
-0.0390
-0.0380
-0.0103
-
-0.0390
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+3
+3
+3
+3
+3
+50
+3
+3
+3
+3
+3
+50
+3
+3
+50
+3
+3
+3
+3
+
+(8)
+
+0.0001
+0.0001
+0.0146
+0.0145
+0.0170
+0.0170
+0.0150
+0.0076
+0.0076
+0.0170
+0.0410
+0.0350
+0.0330
+0.0395
+0.0018
+0.0018
+0.0692
+0.0560
+0.0637
+0.0390
+0.0390
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-50
-50
-
-50
+E
+E
+E
+E
+E
+E
+E
+C5000D
+E
+E
+E
+E
+E
+B1000C
+E
+E
+B1000C
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-68
+64
 
-0321
-0328
-0328
-0169
+20MM FLZ KAN 92 UPAT 92
+20MM FLZ KAN 92 UPAT 97
+22MM EUPAT 73, LADG 1 (12CM MW EI LAUF)
+22MM EUPAT 73, LADG 2 (12CM MW EI LAUF)
+22MM EUPAT 73, LADG 3 (12CM MW EI LAUF)
+22MM EUPAT 73, LADG 4 (12CM MW EI LAUF)
+22MM EUPAT 86, LADG 1 (8,1CM MW EI LAUF)
+22MM EUPAT 86, LADG 2 (8,1CM MW EI LAUF)
+22MM EUPAT 86, LADG 3 (8,1CM MW EI LAUF)
+22MM EUPAT 86, LADG 4 (8,1CM MW EI LAUF)
+24MM EUG 55 EL ZUE VZ LSP
+27MM UPAT 90 LSP (PZ KAN EI LAEUFE)
+30MM SPZ KAN 00 UPAT LSP
+30MM FLZ KAN 58/89 UPAT
+30MM FLZ KAN 58 U 65 UG
+35MM FLAB KAN 63 UG O LSP
+35MM FLAB KAN 63 UG LSP
+40MM GW UPAT 97
+7,6CM UNB PAT 90 EL ZUE
+7,6CM UNB PAT 97 EL ZUE
+8,1CM MW EUG 66 + MVZ 55
 
-592-5459
-592-5460
-592-5462
-592-5478
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
+1.2C
+1.2C
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
 1.2E
 1.2C
 1.2C
-1.2D
-
-1.2E
-1.2D
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-20
-20
-20
-20
-
-20
-20
-20
-
-20
-20
-20
-20
-333
-333
-333
-20
-20
-20
-20
-20
-20
-
-(7)
-
-0321
-0169
-0321
-
 1.2C
 1.2C
 1.2C
@@ -9018,59 +7466,68 @@ Wasserschutz
 1.4G
 1.4G
 1.2E
+
+1.2E
+1.2E
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.4G
+1.2E
+1.2E
+1.2C
 1.2E
 1.2E
 1.2E
-1.2D
+1.2E
+1.2E
+1.2E
+1.2E
 1.2E
 
 (6)
 
-592-5454
-592-5455
-592-5458
+20
+20
+333
+333
+333
+333
+333
+333
+333
+333
+20
+20
+20
+20
+20
+20
+20
+333
+333
+333
+20
 
-30MM FLZ KAN 58/89 UPAT
-1
-30MM FLZ KAN 58 U 65 UG
-1
-35MM FLAB KAN 63 UG O LSP
-1
-35MM FLAB KAN 63 UG LSP
-1
-40MM GW UPAT 97
-1
-7,6CM UNB PAT 90 EL ZUE
-1
-7,6CM UNB PAT 97 EL ZUE
-1
-8,1CM MW EUG 66 + MVZ 55
-1
-8,1CM MW EUG LSP + MZ 55
-1
-8,1CM MW EUG 91 MVZ LADG 0-6 1
-8,1CM MW EUG 04 MVZ LADG 0-6 1
-10,5CM KAN U HB EUG OZ
-1
-10,5CM PZ KAN 60 U 61 EUG
-1
-MZ 54 LSP
-12CM MW EUG 61 + MVZ 61
-1
-12CM MW EUG 61 OZ
-1
-12CM MW EUG 68 MVZ 68
-1
-LADG 0-7
-12CM MW EUG 93 MVZ LADG 0-7 1
-12CM PZ KAN UHL PAT 87 LSP
-1
-12CM PZ KAN UPFEIL PAT 87 LSP 1
-15CM KAN 42 EUG OZ
-1
+(7)
 
-(5)
-
+0328
+0328
+0362
+0362
+0362
+0362
+0362
+0362
+0362
+0362
+0321
+0328
+0328
 0328
 0328
 0328
@@ -9079,14 +7536,22 @@ LADG 0-7
 0303
 0303
 0321
-0321
-0321
-0321
-0169
-0321
 
-(4)
+(5)
 
+592-5197
+592-5198
+592-5201
+592-5202
+592-5203
+592-5204
+592-5205
+592-5206
+592-5207
+592-5208
+592-5212
+592-5220
+592-5221
 592-5225
 592-5238
 592-5270
@@ -9095,27 +7560,33 @@ LADG 0-7
 592-5350
 592-5355
 592-5363
-592-5364
-592-5365
-592-5366
-592-5430
-592-5440
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-50
-50
-50
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
 50
+3
+3
+3
+3
+3
+3
+3
+3
 50
-
+50
+50
 50
 50
 50
@@ -9123,24 +7594,23 @@ LADG 0-7
 3
 3
 3
-50
-50
-50
-50
-50
 50
 
 (8)
 
-1.1730
-6.2160
-8.0660
-0.5330
-
-1.8360
-0.4840
-1.2060
-
+0.0390
+0.0380
+0.0103
+0.0107
+0.0112
+0.0116
+0.0091
+0.0093
+0.0097
+0.0101
+0.0823
+0.1620
+0.1820
 0.0512
 0.0500
 0.3400
@@ -9149,226 +7619,80 @@ LADG 0-7
 0.5650
 0.0895
 0.1970
-0.1287
-0.1983
-0.2000
-0.3030
-2.5410
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
+B1000C
+B1000C
+E
+E
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+E
+E
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-0016
-0015
-0281
-0314
+65
 
-69
-
-7,6CM NB PAT 95 EL ZUE
-8CM NB PAT 51 EL ZUE
-FLZ STA RAK 69 OZ
-EZ 69 (FLZ STA RAK 69)
-
-1
-1
-1
-1
-
-1
-1
-1
-
-1.4S
-1.4C
-1.2G
-+8
-1.3G
-1.2G
-1.2C
-1.2G
-
-1.2D
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2D
-1.2D
-1.4B
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.1B
-
-20
-20
-20
-20
-
-unbegrenzt
-333
-20
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-333
-
-(7)
-
-593-6067
-593-6070
-593-6100
-593-6101
-
-593-6015
-593-6049
-593-6066
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-(6)
-
+8,1CM MW EUG LSP + MZ 55
+8,1CM MW EUG 91 MVZ LADG 0-6
+8,1CM MW EUG 04 MVZ LADG 0-6
+10,5CM KAN U HB EUG OZ
+10,5CM PZ KAN 60 U 61 EUG MZ 54 LSP
+12CM MW EUG 61 + MVZ 61
+12CM MW EUG 61 OZ
+12CM MW EUG 68 MVZ 68 LADG 0-7
+12CM MW EUG 93 MVZ LADG 0-7
+12CM PZ KAN UHL PAT 87 LSP
+12CM PZ KAN UPFEIL PAT 87 LSP
+15CM KAN 42 EUG OZ
 15,5CM HB 74 EUG OZ
 15,5CM HB 74 ULADG 2
 15,5CM HB ULADG 2 / L47
@@ -9378,17 +7702,111 @@ PZF UPAT 95
 PAL BB 77 UG Ì}
 PAL BB 77 UG 86 Ì}
 PAL BB 77 UG 90 Ì}
-TOW U LWF Ì}
-EUHG 85
-UTR LADG 37 (DEMONSTR)
-ZÜ KAP (18MM UPAT LSP PZF
-EI LAUF)
-0323 SCHLA PAT 84
-0276 FLZ KAN 65 NACHLADEPAT
-0015 7,6CM NB PAT 87 EL ZUE
 
-(5)
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
+1.2E
+1.2E
+1.2E
+1.2D
+1.2E
+1.2E
+1.2D
+1.2E
+1.2E
+1.2C
+1.2C
+1.2D
+1.2D
+1.2C
+1.2C
+1.2C
+1.2C
+1.2C
+1.2C
+1.2C
+1.2C
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+
+(6)
+
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+(7)
+
+0321
+0321
+0321
+0169
+0321
+0321
+0169
+0321
+0321
+0328
+0328
+0169
 0169
 0414
 0414
@@ -9398,13 +7816,21 @@ EI LAUF)
 0281
 0281
 0281
-0281
-0285
-0283
-0378
 
-(4)
+(5)
 
+592-5364
+592-5365
+592-5366
+592-5430
+592-5440
+592-5454
+592-5455
+592-5458
+592-5459
+592-5460
+592-5462
+592-5478
 592-5485
 592-5487
 592-5489
@@ -9414,17 +7840,307 @@ EI LAUF)
 592-5606
 592-5607
 592-5608
-592-5630
-592-5655
-592-5770
-592-5850
 
-(3)
+(4)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+
+(8)
+
+0.1287
+0.1983
+0.2000
+0.3030
+2.5410
+1.8360
+0.4840
+1.2060
+1.1730
+6.2160
+8.0660
+0.5330
+0.5230
+1.0500
+1.1700
+0.2550
+0.2560
+0.1720
+0.8270
+0.8640
+0.8640
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
+
+ALN
+
+Klasse Klassifi- Gefahrzierungs- zettel
+code
+
+UN-Nr. Name und Beschreibung
+
+Gefahrgutdaten
+
+Militärischer Strassenverkehr
+
+Wasserschutz
+
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
+510.710
+
+66
+
+0016
+0015
+0281
+0314
+0238
+0238
+0238
+0238
+0238
+0238
+0238
+0430
+0430
+
+7,6CM NB PAT 95 EL ZUE
+8CM NB PAT 51 EL ZUE
+FLZ STA RAK 69 OZ
+EZ 69 (FLZ STA RAK 69)
+LEINENW AUSR 90, 250M (1 PACK)
+LEINENW AUSR 90, 250M (4 PACK)
+LEINENW AUSR 90, 400M (4 PACK)
+PACK LEINENW RAK 90, LEINE 250M
+PACK LEINENW RAK 90, LEINE 400M
+LEINENW RAK 90, LEINE 250M
+LEINENW RAK 90, LEINE 400M
+BR PLATTE RSZ
+BR BLATT
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1
+1
+1
+1
+1
+1
+1
+
+1.2C
+1.2D
+1.2D
+1.4B
+1.4S
+1.4C
+1.2G
++8
+1.3G
+1.2G
+1.2C
+1.2G
+1.2G
+1.2G
+1.2G
+1.2G
+1.2G
+1.2G
+1.2G
+1.3G
+1.3G
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+
+1.2E
+1.2E
+1.2E
+1.1B
+1.2E
+1.2E
+1.2E
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+20
+20
+20
+333
+unbegrenzt
+333
+20
+
+(7)
+
+593-6067
+593-6070
+593-6100
+593-6101
+593-6150
+593-6152
+593-6153
+593-6155
+593-6156
+593-6157
+593-6158
+593-6404
+593-6405
+
+TOW U LWF Ì}
+EUHG 85
+UTR LADG 37 (DEMONSTR)
+ZÜ KAP (18MM UPAT LSP PZF EI LAUF)
+SCHLA PAT 84
+FLZ KAN 65 NACHLADEPAT
+7,6CM NB PAT 87 EL ZUE
+
+(6)
+
+0281
+0285
+0283
+0378
+0323
+0276
+0015
+
+(5)
+
+592-5630
+592-5655
+592-5770
+592-5850
+593-6015
+593-6049
+593-6066
+
+(4)
+
+(2)
+
+(1)
+
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+50
+50
+50
+50
+50
+50
+50
+50
+50
 50
 50
 50
@@ -9433,15 +8149,6 @@ EI LAUF)
 3
 50
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
 50
 50
 50
@@ -9453,700 +8160,358 @@ EI LAUF)
 1.6235
 32.6000
 0.0463
+0.1000
+0.4000
+0.9840
+0.1000
+0.2460
+0.1000
+0.2460
+0.2200
+0.0200
 
-0.0003
-0.0015
-0.6295
-
-0.5230
-1.0500
-1.1700
-0.2550
-0.2560
-0.1720
-0.8270
-0.8640
-0.8640
 3.7400
 0.1420
 0.0270
 0.0050
+0.0003
+0.0015
+0.6295
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Militärischer Strassenverkehr
-
-Tunnel
-
-50
-50
-50
-50
-
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-1
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-20
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
+Organisation und Verwaltung
 
 Wasserschutz
 
+C5000D
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+C5000D
+C5000D
+
+B1000C
+B1000C
+B1000C
+E
+E
+E
+B1000C
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
 510.710
 
-70
+67
 
-593-6540
-593-6542
+SPEZ RSZ 78
+RSZ 43
+SZ 83
+ZZUE SCHNUR, 150
+PYRO ZUE 74
+12,7MM EL IMPULS KART (EOD GT)
+26,5MM RAKP 78 SIG PAT ROT
+26,5MM RAKP 78 SIG PAT GRUEN
+26,5MM RAKP 78 SIG PAT ROT (PISTENWART)
+26,5MM RAKP 78 LE PAT GELB (FSCH, 300M)
+26,5MM RAKP 78 LE PAT GELB
+SIG PAT 04
+SIGNAL KIT MK 79 MOD 2
+SIG RAK ROT FSCH (HAND)
+SIG FACKEL ORANGE TAG (HAND)
+SIG FACKEL ROT NACHT (HAND)
+F/A18 D SMDC (DODIC MH 03)
+F/A18 D SMDC (DODIC MH 07)
+F/A18 C SMDC (DODIC MH 32)
+F/A18 C SMDC (DODIC MH 33)
+F/A18 C SMDC (DODIC MH 34)
 
-593-6157
-593-6158
-593-6404
-593-6405
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4G
+1.4G
+1.4G
+1.2G
+1.4G
+1.4G
+1.4G
+1.3G
+1.4G
+1.4G
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.4S
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+
+(6)
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+333
+333
+333
+20
+333
+333
+333
+20
+333
+333
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+
+(7)
+
+0131
+0131
+0131
+0105
+0432
+0323
+0312
+0312
+0312
+0171
+0312
+0191
+0191
+0054
+0191
+0191
+0367
+0367
+0367
+0367
+0367
+
+(5)
+
 593-6406
 593-6410
 593-6413
 593-6414
 593-6435
 593-6440
-
-593-6156
-
-593-6155
-
-593-6153
-
-593-6152
-
-1.4G
-1.4G
-
-1.2G
-1.2G
-1.3G
-1.3G
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.2G
-
-1.2G
-
-1.2G
-
-1.2G
-
-1.2G
-
-(5)
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.4S
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-333
-
-20
-20
-20
-20
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-20
-
-20
-
-20
-
-20
-
-20
-
-(7)
-
-0238 LEINENW AUSR 90, 250M
-1
-(1 PACK)
-0238 LEINENW AUSR 90, 250M
-1
-(4 PACK)
-0238 LEINENW AUSR 90, 400M
-1
-(4 PACK)
-0238 PACK LEINENW RAK 90,
-1
-LEINE 250M
-0238 PACK LEINENW RAK 90,
-1
-LEINE 400M
-0238 LEINENW RAK 90, LEINE 250M 1
-0238 LEINENW RAK 90, LEINE 400M 1
-0430 BR PLATTE RSZ
-1
-0430 BR BLATT
-1
-0131 SPEZ RSZ 78
-1
-0131 RSZ 43
-1
-0131 SZ 83
-1
-0105 ZZUE SCHNUR, 150
-1
-0432 PYRO ZUE 74
-1
-0323 12,7MM EL IMPULS KART
-1
-(EOD GT)
-0312 26,5MM RAKP 78 SIG PAT ROT
-1
-0312 26,5MM RAKP 78 SIG PAT GRUEN 1
-
-(4)
-
-593-6150
-
-(3)
-
-(2)
-
-(1)
-
-3
-3
-
-50
-50
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(8)
-
-0.0207
-0.0210
-
-0.1000
-0.2460
-0.2200
-0.0200
-0.0002
-0.0002
-0.0004
-0.0051/m
-0.0229
-0.0105
-
-0.2460
-
-0.1000
-
-0.9840
-
-0.4000
-
-0.1000
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Organisation und Verwaltung
-
-Tunnel
-
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-71
-
+593-6540
+593-6542
+593-6544
+593-6548
+593-6550
+593-6553
+593-6554
+593-6555
+593-6556
 593-6557
 593-6610
 593-6611
 593-6612
 593-6613
 593-6614
-593-6615
-593-6616
-593-6617
-593-6618
-593-6619
-593-6620
-
-593-6550
-593-6553
-593-6554
-593-6555
-593-6556
-
-593-6548
-
-1.4G
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4G
-1.4G
-1.4G
-1.3G
-1.4G
-
-1.2G
-
-1.4G
-
-(5)
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-333
-333
-333
-20
-333
-
-20
-
-333
-
-(7)
-
-0312 26,5MM RAKP 78 SIG PAT ROT
-1
-(PISTENWART)
-0171 26,5MM RAKP 78 LE PAT GELB
-1
-(FSCH, 300M)
-0312 26,5MM RAKP 78 LE PAT GELB
-1
-0191 SIG PAT 04
-1
-0191 SIGNAL KIT MK 79 MOD 2
-1
-0054 SIG RAK ROT FSCH (HAND)
-1
-0191 SIG FACKEL ORANGE TAG
-1
-(HAND)
-0191 SIG FACKEL ROT NACHT (HAND) 1
-0367 F/A18 D SMDC (DODIC MH 03)
-1
-0367 F/A18 D SMDC (DODIC MH 07)
-1
-0367 F/A18 C SMDC (DODIC MH 32)
-1
-0367 F/A18 C SMDC (DODIC MH 33)
-1
-0367 F/A18 C SMDC (DODIC MH 34)
-1
-0367 F/A18 C SMDC (DODIC MH 35)
-1
-0367 F/A18 C SMDC (DODIC MH 36)
-1
-0367 F/A18 C SMDC (DODIC MH 37)
-1
-0367 F/A18 C SMDC (DODIC MH 38)
-1
-0367 F/A18 C SMDC (DODIC MH 39)
-1
-0367 F/A18 C SMDC (DODIC MH 41)
-1
 
 (4)
-
-593-6544
-
-(3)
 
 (2)
 
 (1)
 
-3
+(3)
 
-3
-3
-3
-50
-3
-
-50
-
-3
-
-(8)
-
-0.0730
-0.0002
-0.0010
-0.0003
-0.0005
-0.0002
-0.0002
-0.0003
-0.0006
-0.0005
-0.0002
-0.0002
-
-0.0215
-0.0300
-0.0300
-0.0610
-0.0518
-
-0.0400
-
-0.0510
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+3
+3
+3
+50
+3
+3
+3
+50
+3
+3
+
+(8)
+
+Tunnel
+
+Wasserschutz
+
+510.710
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+0.0002
+E
+0.0002
+E
+0.0004
+E
+0.0051/m E
+0.0229
+E
+0.0105
+E
+0.0207
+E
+0.0210
+E
+0.0510
+E
+0.0400
+B1000C
+0.0215
+E
+0.0300
+E
+0.0300
+E
+0.0610
+C5000D
+0.0518
+E
+0.0730
+E
+0.0002
+E
+0.0010
+E
+0.0003
+E
+0.0005
+E
+0.0002
+E
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+68
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-50
-50
-50
-50
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-72
-
+F/A18 C SMDC (DODIC MH 35)
+F/A18 C SMDC (DODIC MH 36)
+F/A18 C SMDC (DODIC MH 37)
+F/A18 C SMDC (DODIC MH 38)
+F/A18 C SMDC (DODIC MH 39)
+F/A18 C SMDC (DODIC MH 41)
 F/A18 D SMDC (DODIC MH 23)
 F/A18 D SMDC (DODIC MH 24)
 F/A18 D SMDC (DODIC MH 25)
@@ -10162,12 +8527,6 @@ F/A18 D SMDC (DODIC MG 94)
 F/A18 D SMDC (DODIC MH 71)
 F/A18 D SMDC (DODIC MG 95)
 F/A18 D SMDC (DODIC MG 98)
-F/A18 D SMDC (DODIC MH 04)
-F/A18 D SMDC (DODIC MH 08)
-F/A18 D SMDC (DODIC MH 10)
-F/A18 D SMDC (DODIC MH 11)
-F/A18 D SMDC (DODIC MG 96)
-F/A18 D SMDC (DODIC MH 30)
 
 1
 1
@@ -10212,8 +8571,6 @@ F/A18 D SMDC (DODIC MH 30)
 1.4S
 1.4S
 1.4S
-
-(5)
 
 1.2E
 1.2E
@@ -10285,8 +8642,14 @@ unbegrenzt
 0367
 0367
 
-(4)
+(5)
 
+593-6615
+593-6616
+593-6617
+593-6618
+593-6619
+593-6620
 593-6621
 593-6622
 593-6623
@@ -10302,140 +8665,110 @@ unbegrenzt
 593-6633
 593-6634
 593-6635
-593-6636
-593-6637
-593-6638
-593-6639
-593-6640
-593-6641
 
-(3)
+(4)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 (8)
 
-0.0004
-0.0004
-0.0004
-0.0004
-0.0006
-0.0004
-0.0002
-0.0001
-0.0002
-0.0004
-0.0002
-0.0001
-0.0002
-0.0005
-0.0002
-0.0005
-0.0004
-0.0002
 0.0002
 0.0003
 0.0006
+0.0005
+0.0002
+0.0002
+0.0004
+0.0004
+0.0004
+0.0004
+0.0006
+0.0004
+0.0002
+0.0001
+0.0002
+0.0004
+0.0002
+0.0001
+0.0002
+0.0005
+0.0002
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-73
+69
 
+F/A18 D SMDC (DODIC MH 04)
+F/A18 D SMDC (DODIC MH 08)
+F/A18 D SMDC (DODIC MH 10)
+F/A18 D SMDC (DODIC MH 11)
+F/A18 D SMDC (DODIC MG 96)
+F/A18 D SMDC (DODIC MH 30)
 F/A18 D SMDC (DODIC MG 97)
 F/A18 D SMDC (DODIC MH 12)
 F/A18 D SMDC (DODIC MH 13)
@@ -10451,12 +8784,6 @@ F/A18 D SMDC (DODIC MH 29)
 F/A18 D SMDC (DODIC MS 71)
 F/A18 C/D SMDC (DODIC MS 73)
 F/A18 D SMDC (DODIC MU 50)
-F/A18 D SMDC (DODIC MU 51)
-F/A18 D SMDC (DODIC MU 55)
-F/A18 D SMDC (DODIC MU 52)
-F/A18 D SMDC (DODIC MU 53)
-F/A18 D SMDC (DODIC MU 54)
-F/A18 D SMDC (DODIC MU 56)
 
 1
 1
@@ -10501,8 +8828,6 @@ F/A18 D SMDC (DODIC MU 56)
 1.4S
 1.4S
 1.4S
-
-(5)
 
 1.2E
 1.2E
@@ -10574,8 +8899,14 @@ unbegrenzt
 0367
 0367
 
-(4)
+(5)
 
+593-6636
+593-6637
+593-6638
+593-6639
+593-6640
+593-6641
 593-6642
 593-6643
 593-6644
@@ -10591,21 +8922,27 @@ unbegrenzt
 593-6654
 593-6655
 593-6657
-593-6658
-593-6659
-593-6660
-593-6661
-593-6662
-593-6663
 
-(3)
+(4)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 (8)
 
+0.0005
+0.0004
+0.0002
+0.0002
+0.0003
+0.0006
 0.0002
 0.0004
 0.0003
@@ -10621,175 +8958,111 @@ unbegrenzt
 0.0006
 0.0007
 0.0005
-0.0006
-0.0004
-0.0004
-0.0007
-0.0006
-0.0003
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-74
+70
 
-0301 TRAENENGAS-VK, 1 G CS
-
-593-6721
+F/A18 D SMDC (DODIC MU 51)
+F/A18 D SMDC (DODIC MU 55)
+F/A18 D SMDC (DODIC MU 52)
+F/A18 D SMDC (DODIC MU 53)
+F/A18 D SMDC (DODIC MU 54)
+F/A18 D SMDC (DODIC MU 56)
+F/A18 D SMDC (DODIC MU 57)
+F/A18 C SMDC (DODIC MU 59)
+F/A18 D SMDC (DODIC MU 68)
+F/A18 D SMDC (DODIC MU 70)
+F/A18 D SMDC (DODIC MU 71)
+F/A18 D SMDC (DODIC MU 72)
+F/A18 C SMDC (DODIC MU 61)
+F/A18 C SMDC (DODIC MU 62)
+F/A18 C SMDC (DODIC MU 63)
+F/A18 D SMDC (DODIC MU 64)
+F/A18 D SMDC (DODIC MU 65)
+F/A18 D SMDC (DODIC MU 66)
+F/A18 D SMDC (DODIC MU 67)
+RK 70 EL ZUE (HELI), ZUM DELABORIEREN
+IRRITATIONSKOERPER 1 KNALL
 
 1
-
-1.4G
-1.4G
-1.4G
-1.4G
-+ 6.1
-+8
-1.4G
-
-1.4G
-1.4G
-1.4G
-1.4G
-+ 6.1
-+8
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-333
-
-333
-333
-333
-333
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-333
-
-(7)
-
-0431
-0431
-0431
-0301
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 1.4S
 1.4S
@@ -10804,52 +9077,73 @@ unbegrenzt
 1.4S
 1.4S
 1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4G
+1.4G
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.4G
 
 (6)
 
-593-6707
-593-6708
-593-6709
-593-6716
+(8)
 
-F/A18 D SMDC (DODIC MU 57)
-1
-F/A18 C SMDC (DODIC MU 59)
-1
-F/A18 D SMDC (DODIC MU 68)
-1
-F/A18 D SMDC (DODIC MU 70)
-1
-F/A18 D SMDC (DODIC MU 71)
-1
-F/A18 D SMDC (DODIC MU 72)
-1
-F/A18 C SMDC (DODIC MU 61)
-1
-F/A18 C SMDC (DODIC MU 62)
-1
-F/A18 C SMDC (DODIC MU 63)
-1
-F/A18 D SMDC (DODIC MU 64)
-1
-F/A18 D SMDC (DODIC MU 65)
-1
-F/A18 D SMDC (DODIC MU 66)
-1
-F/A18 D SMDC (DODIC MU 67)
-1
-RK 70 EL ZUE (HELI),
-1
-ZUM DELABORIEREN
-IRRITATIONSKOERPER 1 KNALL 1
-IRRITATIONSKOERPER 2 KNALL 1
-IRRITATIONSKOERPER 9 KNALL 1
-TGW 73 CS G
-1
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+333
+3
+333
+3
 
-(5)
+(7)
 
+0367
+0367
+0367
+0367
+0367
+0367
 0367
 0367
 0367
@@ -10864,9 +9158,16 @@ TGW 73 CS G
 0367
 0367
 0197
+0431
 
-(4)
+(5)
 
+593-6658
+593-6659
+593-6660
+593-6661
+593-6662
+593-6663
 593-6664
 593-6665
 593-6666
@@ -10881,31 +9182,27 @@ TGW 73 CS G
 593-6675
 593-6676
 593-6701
+593-6707
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-3
+(3)
 
-3
-3
-3
-3
+Freigrenze
+bei
+Alleingut
+(kg)
 
-3
-
-(8)
-
-0.0045
-
-0.0065
-0.0065
-0.0100
-0.1300
-
+0.0006
+0.0004
+0.0004
+0.0007
+0.0006
+0.0003
 0.0003
 0.0004
 0.0003
@@ -10920,139 +9217,117 @@ TGW 73 CS G
 0.0002
 0.0002
 0.1837
+0.0065
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
+0454 ZUE 00 Z CS G U NB G
+0368 KZUE 05 Z CS G U NB G
+0303 TGW 73 NB G
+
+0303 300G NBK
+
 0303 2KG NBK
 
-0303 NB HG 06 (SPIRCO)
-0276 F/A18 C/D INIT JAU-27/A
-(DODIC MF 72)
-0173 F/A18 C/D INIT JAU-25/A
-(DODIC XW 52)
-0173 F/A18 C/D CART ACT INIT
-(DODIC MJ 98)
-inert F/A18 C/D ACT SWITCH
-SWU 62A (DODIC; XW 71)
-0186 F/A18 C/D ROCK MK109
-MOD 0 (DODIC MF 56)
-0276 F/A18 C CART CCU-71/A
-(DODIC XW 57)
+0303
+0276
+0173
+0173
+inert
+0186
+0276
+
+593-6725
+593-6726
+593-6735
+
+593-6740
 
 593-6742
 
 593-6750
 593-6801
-
-75
-
+593-6802
+593-6803
+593-6804
+593-6805
 593-6806
 
-593-6805
+71
 
-593-6804
+0301 TRAENENGAS-VK, 1 G CS
 
-593-6803
+NB HG 06 (SPIRCO)
+F/A18 C/D INIT JAU-27/A (DODIC MF 72)
+F/A18 C/D INIT JAU-25/A (DODIC XW 52)
+F/A18 C/D CART ACT INIT (DODIC MJ 98)
+F/A18 C/D ACT SWITCH SWU 62A (DODIC; XW 71)
+F/A18 C/D ROCK MK109 MOD 0 (DODIC MF 56)
+F/A18 C CART CCU-71/A (DODIC XW 57)
 
-593-6802
+1
+1
 
-0303 300G NBK
-
-593-6740
-
+1
+1
+1
 1
 
 1
@@ -11060,2706 +9335,1687 @@ MOD 0 (DODIC MF 56)
 1
 
 1
-
 1
 1
 
 1
-
-1
-
-1
-1
-
-1.4C
 
 1.3C
-
-1.4S
-
-1.4S
-
-1.4S
-1.4G
-+8
-1.4G
-+8
-1.4G
-+8
-1.4G
 1.4C
 
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
 1.4G
-1.2E
-
-1.2E
-
-1.4S
 1.4G
+1.4G
++ 6.1
 +8
-1.2E
-
-333
-
-20
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-333
-333
-
-333
-
-333
-
-unbegrenzt
-333
-
-unbegrenzt
-
-(7)
-
-0368 KZUE 05 Z CS G U NB G
-0303 TGW 73 NB G
-
-1.4S
-
+1.4G
 + 6.1
 +8
 1.4S
+1.4S
+1.4G
++8
+1.4G
++8
+1.4G
++8
+1.4G
+1.4C
+1.4S
+1.4S
+1.2E
+1.2E
 
-593-6726
-593-6735
+1.4G
+1.2E
+1.2E
+1.2E
 
+1.2E
+
+1.4S
+1.4S
+1.4G
++8
+1.2E
+
+1.4G
+1.4G
+1.4G
++ 6.1
++8
+1.2E
+3
+
+3
+3
+3
+
+(8)
+
+333
+333
+unbegrenzt
+unbegrenzt
+unbegrenzt
+20
+333
+
+333
+
+333
+
+50
+3
+
+3
+3
+
+3
+
+3
+
+unbegrenzt
+unbegrenzt
+333
+3
+
+333
+
+333
+333
+333
+
+(7)
+
+593-6721
+
+1
+1
 1
 
 (6)
 
+0431 IRRITATIONSKOERPER 2 KNALL
+0431 IRRITATIONSKOERPER 9 KNALL
+0301 TGW 73 CS G
+
 (5)
 
-0454 ZUE 00 Z CS G U NB G
+593-6708
+593-6709
+593-6716
 
 (4)
-
-593-6725
-
-(3)
 
 (2)
 
 (1)
 
-3
+(3)
 
-50
+Freigrenze
+bei
+Alleingut
+(kg)
 
-3
-3
-
-3
-
-3
-
-3
-
-(8)
-
-0.0030
+Tunnel
 
 0.4536
-
-0.0001
-
-0.0002
+0.0030
 
 0.2130
 0.0002
+0.0002
+0.0001
 
 1.9300
 
-0.2360
+E
+E
+E
+E
+C5000D
+E
 
+E
+
+E
+
+E
+E
+E
+
+0.0019
 0.0019
 0.1400
 
-0.0019
+E
+E
+E
+
+(10)
+
+E
+
+0.2360
+
+Wasserschutz
+
+510.710
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+0.0045
+
+0.0065
+0.0100
+0.1300
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+72
 
-50
-
-50
-
-unbeschränkt
-
-50
-
-50
-
-50
-50
-
-50
-
-50
-
-50
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-76
-
-593-6823
-
-593-6822
-
-593-6821
-
-593-6820
-
-593-6819
-
-593-6818
-
-593-6812
-
-593-6811
-
-593-6810
-
-593-6809
-
-593-6808
+F/A18 D CART CCU-72/A (DODIC XW 58)
+F/A18 D EXPL SEQ DCU-241/A (DODIC XW 53)
+F/A18 D EXPL INIT JAU-24/A (DODIC XW 55)
+F/A18 D EXPL INIT JAU-23/A (DODIC XW 54)
+F/A18 C DET CORD RAU-2/A (DODIC SN 97)
+F/A18 D DET CORD RAU-2/A (DODIC SN 98)
+F/A18 C/D FIRE EXT CART (DODIC JL 43)
+F/A18 C/D FIRE EXT CART (DODIC JL 44)
+F/A18 C/D ROCK MK109 MOD 1 (DODIC SS 67)
+F/A18 C/D FIRE EXT CART (DODIC MF 74)
+F/A18 C/D FIRE EXT CART (DODIC MF 73)
+F/A18 C/D FIRE EXT CART (DODIC MF 75)
+F/A18 C/D FIRE EXT CART (DODIC JL 42)
+F/A18C/D SIGNAL MK-124 MOD 0
+F/A18 C/D CART CCU-99/A (DODIC MT 97)
+F/A18 C/D CART CCU-118/A (DODIC MT 13)
+F/A18 C/D CART CCU-105/A (DODIC MT 91)
+F/A18 C/D CART CCU-104/A (DODIC MT 90)
+F/A18 C/D CART CCU-102/A (DODIC MT 98)
+F/A18 C/D CART CCU-101/A (DODIC MT 89)
+F/A18 C/D CART CCU-100/A (DODIC MT 88)
 
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
+1.4C
+1.4C
+1.4C
+1.4C
 1.4S
-
 1.4S
-
-1.4S
-
+1.4C
+1.4C
 1.3C
-
-1.4C
-
-1.4C
-
 1.4S
-
 1.4S
-
+1.4S
+1.4C
+1.4G
+1.4C
+1.4C
+1.4C
+1.4C
+1.4S
+1.4C
 1.4C
 
-1.4C
-
-1.4C
-
-1.4C
-
-(5)
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
 1.2E
-
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.2E
 
 (6)
 
+333
+333
+333
+333
 unbegrenzt
-
 unbegrenzt
-
-unbegrenzt
-
+333
+333
 20
-
-333
-
-333
-
 unbegrenzt
-
 unbegrenzt
-
+unbegrenzt
 333
-
 333
-
 333
-
+333
+333
+333
+unbegrenzt
+333
 333
 
 (7)
 
-0276 F/A18 D CART CCU-72/A
-(DODIC XW 58)
-0351 F/A18 D EXPL SEQ DCU-241/A
-(DODIC XW 53)
-0276 F/A18 D EXPL INIT JAU-24/A
-(DODIC XW 55)
-0276 F/A18 D EXPL INIT JAU-23/A
-(DODIC XW 54)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SN 97)
-0367 F/A18 D DET CORD RAU-2/A
-(DODIC SN 98)
-0276 F/A 18 C/D FIRE EXT CART
-(DODIC JL 43)
-0276 F/A 18 C/D FIRE EXT CART
-(DODIC JL 44)
-0186 F/A 18 C/D ROCK MK109 MOD 1
-(DODIC SS 67)
-0323 F/A18 C/D FIRE EXT CART
-(DODIC MF 74)
-0323 F/A18 C/D FIRE EXT CART
-(DODIC MF 73)
-0323 F/A18 C/D FIRE EXT CART
-(DODIC MF 75)
+0276
+0351
+0276
+0276
+0367
+0367
+0276
+0276
+0186
+0323
+0323
+0323
+0276
+0191
+0276
+0276
+0276
+0276
+0323
+0276
+0276
 
-(4)
+(5)
 
 593-6807
-
-(3)
-
-(2)
-
-(1)
-
-50
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-(8)
-
-0.0004
-
-0.0004
-
-0.0004
-
-0.4536
-
-0.0004
-
-0.0004
-
-0.0005
-
-0.0004
-
-0.0003
-
-0.0003
-
-0.0007
-
-0.0028
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Organisation und Verwaltung
-
-Tunnel
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-77
-
-593-6840
-
-593-6839
-
-593-6838
-
+593-6808
+593-6809
+593-6810
+593-6811
+593-6812
+593-6818
+593-6819
+593-6820
+593-6821
+593-6822
+593-6823
+593-6824
+593-6827
+593-6831
+593-6832
+593-6833
+593-6834
+593-6835
+593-6836
 593-6837
 
-593-6836
-
-593-6835
-
-593-6834
-
-593-6833
-
-593-6832
-
-593-6831
-
-593-6827
-
-0276 F/A18 C/D CART CCU-99/A
-1
-(DODIC MT 97)
-0276 F/A18 C/D CART CCU-118/A
-1
-(DODIC MT 13)
-0276 F/A18 C/D CART CCU-105/A
-1
-(DODIC MT 91)
-0276 F/A18 C/D CART CCU-104/A
-1
-(DODIC MT 90)
-0323 F/A18 C/D CART CCU-102/A
-1
-(DODIC MT 98)
-0276 F/A18 C/D CART CCU-101/A
-1
-(DODIC MT 89)
-0276 F/A18 C/D CART CCU-100/A
-1
-(DODIC MT 88)
-0276 F/A 18 C/D IMPULSE CARTRIDGE 1
-(SEAWARS)
-0276 F/A18 C/D INIT 0.3 SEC DEL
-1
-(DODIC MC 50)
-0276 F/A18 C/D INIT JAU-56/A
-1
-(DODIC MT 07)
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4S
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4G
-
-1.4C
-
-(5)
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-
-333
-
-333
-
-333
-
-333
-
-unbegrenzt
-
-333
-
-333
-
-333
-
-333
-
-333
-
-333
-
-(7)
-
-0276 F/A18 C/D FIRE EXT CART
-1
-(DODIC JL 42)
-0191 F/A18C/D SIGNAL MK-124 MOD 0 1
-
 (4)
-
-593-6824
-
-(3)
 
 (2)
 
 (1)
 
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+3
 3
 
 3
-
+3
+3
+3
+3
 3
 
 3
+3
+50
 
 3
-
 3
-
 3
-
-3
-
-3
-
-3
-
 3
 
 (8)
 
-0.0415
-
-0.0022
-
-0.0001
-
+0.0028
+0.0007
+0.0003
+0.0003
+0.0004
+0.0005
+0.0004
+0.0004
+0.4536
+0.0004
+0.0004
+0.0004
+0.0004
+0.0300
+0.0034
+0.0062
+0.0077
+0.0395
+0.0081
+0.0248
 0.0728
 
-0.0248
-
-0.0081
-
-0.0395
-
-0.0077
-
-0.0062
-
-0.0034
-
-0.0300
-
-0.0004
-
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
-Gefahrgutdaten
-
-Militärischer Strassenverkehr
-
-Tunnel
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-78
-
-593-6852
-
-593-6850
-593-6851
-
-593-6849
-
-593-6848
-
-593-6847
-
-593-6846
-
-593-6845
-
-593-6844
-
-593-6843
-
-593-6842
-
-1
-
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1.4S
-
-1.4S
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.3C
-
-1.3C
-
-1.3C
-
-1.4S
-
-1.4C
-
-1.4C
-
-(5)
-
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-unbegrenzt
-
-unbegrenzt
-333
-
-20
-
-333
-
-333
-
-20
-
-20
-
-20
-
-unbegrenzt
-
-333
-
-333
-
-(7)
-
-0276 F/A18 D INIT JAU-66/A
-(DODIC MT 16)
-0276 F/A18 D INIT 0.75 SEC DEL
-(DODIC M 719)
-0349 F/A18 C/D BATT MXU-792A/A
-(DODIC CWDR)
-0186 F/A18 C/D ROCK MK124 MOD 0
-(DODIC MT 31)
-0186 F/A18 C/D ROCK MK122 MOD 0
-(DODIC MT 29)
-0186 F/A18 D ROCK MK123 MOD 0
-(DODIC MT 30)
-0276 F/A18 C/D T DELAY JAU-77/A
-(DODIC WB 56)
-0276 F/A18 C/D T DELAY JAU-77/A
-(DODIC WB 55)
-0276 F/A18 C/D T DELAY JAU-77/A
-(DODIC WB 56)
-0323 PYRO AUSL VOR
-0276 F/A18 C/D CART CCU-132/A
-(DODIC SR 94)
-0367 F/A18 C/D INIT CCU-133/A
-(DODIC SQ 03)
-
-(4)
-
-593-6841
-
-(3)
-
-(2)
-
-(1)
-
-3
-
-50
-
-3
-
-3
-
-50
-
-50
-
-50
-
-3
-
-3
-
-(8)
-
-0.0020
-
-0.0001
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-3.0969
-
-0.2110
-
-3.0969
-
-0.0001
-
-0.0004
-
-0.0068
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
 UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
 
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
+E
+E
+E
+E
+E
+E
+E
+E
+C5000D
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-79
+73
 
-593-6863
-
-593-6862
-
-593-6861
-
-593-6860
-
-593-6859
-
-593-6858
-
-593-6857
-
-593-6856
-
-1
-
-1
-
-1
-
-1
+F/A18 C/D IMPULSE CARTRIDGE (SEAWARS)
+F/A18 C/D INIT 0.3 SEC DEL (DODIC MC 50)
+F/A18 C/D INIT JAU-56/A (DODIC MT 07)
+F/A18 D INIT JAU-66/A (DODIC MT 16)
+F/A18 D INIT 0.75 SEC DEL (DODIC M 719)
+F/A18 C/D BATT MXU-792A/A (DODIC CWDR)
+F/A18 C/D ROCK MK124 MOD 0 (DODIC MT 31)
+F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
+F/A18 D ROCK MK123 MOD 0 (DODIC MT 30)
+F/A18 C/D T DELAY JAU-77/A (DODIC WB 56)
+F/A18 C/D T DELAY JAU-77/A (DODIC WB 55)
+F/A18 C/D T DELAY JAU-77/A (DODIC WB 56)
+PYRO AUSL VOR
+F/A18 C/D CART CCU-132/A (DODIC SR 94)
+F/A18 C/D INIT CCU-133/A (DODIC SQ 03)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 14)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 12)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 11)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 07)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 10)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 08)
 
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
-1
-
-1
-
-1
-
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
 1.4S
-
+1.3C
+1.3C
+1.3C
+1.4C
+1.4C
+1.4C
 1.4S
-
+1.4C
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
 1.4S
-
-1.4S
-
 1.4S
 
 1.2E
-
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 1.2E
 
-1.2E
+(6)
 
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
+333
+333
+333
+333
+333
 unbegrenzt
-
+20
+20
+20
+333
+333
+20
 unbegrenzt
-
+333
 unbegrenzt
-
 unbegrenzt
-
 unbegrenzt
-
 unbegrenzt
-
 unbegrenzt
-
 unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
 unbegrenzt
 
 (7)
 
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 11)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 07)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 10)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 08)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 17)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 16)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 15)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 18)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 06)
-
-1
-
-1.4S
-
-(6)
-
-593-6855
-
-593-6854
-
-1
+0276
+0276
+0276
+0276
+0276
+0349
+0186
+0186
+0186
+0276
+0276
+0276
+0323
+0276
+0367
+0367
+0367
+0367
+0367
+0367
+0367
 
 (5)
 
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 14)
-0367 F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 12)
+593-6838
+593-6839
+593-6840
+593-6841
+593-6842
+593-6843
+593-6844
+593-6845
+593-6846
+593-6847
+593-6848
+593-6849
+593-6850
+593-6851
+593-6852
+593-6853
+593-6854
+593-6855
+593-6856
+593-6857
+593-6858
 
 (4)
-
-593-6853
-
-(3)
 
 (2)
 
 (1)
 
-(8)
+(3)
 
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+3
+
+50
+50
+50
+3
+3
+50
+
+3
+3
+3
+3
+3
+
+(8)
+
+0.0001
+0.0022
+0.0415
+0.0068
+0.0004
+0.0001
+3.0969
+0.2110
+3.0969
+0.0020
+0.0020
+0.0020
+0.0001
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
+E
+E
+E
+E
+E
+E
+C5000D
+C5000D
+C5000D
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-80
+74
 
-593-6893
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 17)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 16)
+F/A18 C/D DET CORD RAU-2/A (DODIC SP 15)
+F/A18 C DET CORD RAU-2/A (DODIC SP 18)
+F/A18 C DET CORD RAU-2/A (DODIC SP 06)
+F/A18 C DET CORD RAU-2/A (DODIC SP 19)
+F/A18 C DET CORD RAU-2/A (DODIC SP 09)
+F/A18 C DET CORD RAU-2/A (DODIC SP 05)
+F/A18 C DET CORD RAU-2/A (DODIC SP 04)
+F/A18 C/D CUTTER BBU-57/A (DODIC SR 95)
+F/A18 C/D CUTTER BBU-58/A (DODIC SQ 04)
+F/A18 C/D CART CCU-41/B (DODIC MF 60)
+F/A18 C/D CART CCU-63/B (DODIC MF 29)
+F/A18 C/D FLARE (DODIC 2W89)
+F/A18C/D FLARE (KC-001)
+F/A18 C/D CART MK 19 MOD 0 (DODIC MO 12)
+F/A18 C/D CART CCU-45/B (DODIC MD 65)
+F/A18 C/D INIT JAU-874/A (DODIC WB 15)
+F/A18 C/D CART CCU-146/A (DODIC WB 16)
+EKAPP PAT (HELI)
+EKAPP PAT 07 (HELI)
 
-593-6892
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4D
+1.4S
+1.4S
+1.4C
+1.3G
+1.3G
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+
+(6)
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+333
+unbegrenzt
+unbegrenzt
+333
+20
+20
+333
+333
+333
+333
+333
+333
+
+(7)
+
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0237
+0173
+0432
+0276
+0093
+0093
+0276
+0276
+0276
+0276
+0276
+0276
+
+(5)
+
+593-6859
+593-6860
+593-6861
+593-6862
+593-6863
+593-6864
+593-6865
+593-6866
+593-6867
+593-6869
+593-6870
+593-6881
+593-6882
 593-6883
 593-6884
 593-6891
-
-593-6882
-
-593-6881
-
-593-6870
-
-593-6869
-
-593-6867
-
-593-6866
-
-593-6865
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1.4C
-
-1.4C
-
-1.3G
-1.3G
-1.4C
-
-1.4C
-
-1.4S
-
-1.4S
-
-1.4D
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-(5)
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-
-333
-
-20
-20
-333
-
-333
-
-unbegrenzt
-
-unbegrenzt
-
-333
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-unbegrenzt
-
-(7)
-
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 19)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 09)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 05)
-0367 F/A18 C DET CORD RAU-2/A
-(DODIC SP 04)
-0237 F/A18 C/D CUTTER BBU-57/A
-(DODIC SR 95)
-0173 F/A18 C/D CUTTER BBU-58/A
-(DODIC SQ 04)
-0432 F/A18 C/D CART CCU-41/B
-(DODIC MF 60)
-0276 F/A18 C/D CART CCU-63/B
-(DODIC MF 29)
-0093 F/A18 C/D FLARE (DODIC 2W89)
-0093 F/A18C/D FLARE (KC-001)
-0276 F/A18 C/D CART MK 19 MOD 0
-(DODIC MO 12)
-0276 F/A18 C/D CART CCU-45/B
-(DODIC MD 65)
-0276 F/A18 C/D INIT JAU-874/A
-(DODIC WB 15)
+593-6892
+593-6893
+593-6894
+593-6900
+593-6901
 
 (4)
-
-593-6864
-
-(3)
 
 (2)
 
 (1)
 
-3
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 3
-
 50
 50
 3
-
+3
+3
+3
+3
 3
 
 3
 
 (8)
 
-0.0410
-
-0.0088
-
-0.1650
-0.1650
 0.0020
-
-0.0001
-
-0.0002
-
-0.0002
-
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
+0.0020
 0.0159
-
+0.0002
+0.0002
+0.0001
+0.1650
+0.1650
 0.0020
-
-0.0020
-
-0.0020
-
-0.0020
+0.0088
+0.0410
+0.0395
+0.0007
+0.0007
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+C5000D
+C5000D
+E
+E
+E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-100
-
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-81
+75
 
-593-6933
+KAPP-PAT EL ZUE (TAA 76 LLS)
+EPAT 67 (MIRAGE BS/DS HINTEN)
+EPAT 68 (SEPR TRWK NOTABSCH MIRAGE)
+EPAT 69 (LASTENABSCH, MIRAGE)
+LASTENABSCH PAT 78 EL ZUE
+LASTENABSCH PAT 79 EL ZUE (MAU-50,TIGER)
+IR-PAT 80 EL ZUE (1"X1" FLZ)
+IR-PAT 79 EL ZUE (1"X2" TIGER)
+ADS 95 EJECTION ROCKET
+PARACHUTE COVER CUTTER
+ABSCH PAT 79 EL ZUE (DUEPPEL PAT)
+RAK EINH SS SRM 6 (MIRAGE S/RS/BS/DS)
+TEILSATZ SSPAT SS SRM 6 (MIRAGE)
+TEILSATZ SS PAT SS SRM 6 (MIRAGE BS/DS)
+TEILSATZ AUSL PAT TRENNSYST KAB DACH VER
+TEILSATZ TRENN PAT TRENNSYST KAB DACH VE
+SATZ SSPAT (MIRAGE BS U DS VORNE)
+SATZ SSPAT (MIRAGE BS U DS HINTEN)
+FLOESCHPAT 89 EL ZUE(861-345, HINTEN)
+FLOESCHPAT 89 EL ZUE (861-355, VORNE)
+SATZ SS PAT (MK CH11A PC9,VORN U HINT)
 
-593-6932
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
+1.4S
+1.4C
+1.4C
+1.2C
+1.4C
+1.4C
+1.3G
+1.3G
+1.3G
+1.4S
+1.4C
+1.2C
+1.2C
+1.2C
+1.4S
+1.4S
+1.2C
+1.2C
+1.4S
+1.4S
+1.2C
+
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+
+(6)
+
+unbegrenzt
+333
+333
+20
+333
+333
+20
+20
+20
+unbegrenzt
+333
+20
+20
+20
+unbegrenzt
+unbegrenzt
+20
+20
+unbegrenzt
+unbegrenzt
+20
+
+(7)
+
+0323
+0276
+0276
+0381
+0276
+0276
+0093
+0093
+0240
+0070
+0276
+0281
+0381
+0381
+0367
+0367
+0381
+0381
+0323
+0323
+0381
+
+(5)
+
+593-6902
+593-6904
+593-6905
+593-6906
+593-6910
+593-6911
 593-6916
 593-6918
 593-6920
 593-6921
 593-6925
-
-593-6910
-593-6911
-
-593-6906
-
-593-6900
-593-6901
-593-6902
-593-6904
-593-6905
-
-1.2C
-
-1.2C
-
-1.3G
-1.3G
-1.3G
-1.4S
-1.4C
-
-1.4C
-1.4C
-
-1.2C
-
-1.4C
-1.4C
-1.4S
-1.4C
-1.4C
-
-1.4C
-
-(5)
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-(6)
-
-20
-
-20
-
-20
-20
-20
-unbegrenzt
-333
-
-333
-333
-
-20
-
-333
-333
-unbegrenzt
-333
-333
-
-333
-
-(7)
-
-0276 F/A18 C/D CART CCU-146/A
-1
-(DODIC WB 16)
-0276 EKAPP PAT (HELI)
-1
-0276 EKAPP PAT 07 (HELI)
-1
-0323 KAPP-PAT EL ZUE (TAA 76 LLS) 1
-0276 EPAT 67 (MIRAGE BS/DS HINTEN) 1
-0276 EPAT 68 (SEPR TRWK
-1
-NOTABSCH MIRAGE)
-0381 EPAT 69 (LASTENABSCH,
-1
-MIRAGE)
-0276 LASTENABSCH PAT 78 EL ZUE 1
-0276 LASTENABSCH PAT 79 EL ZUE 1
-(MAU-50,TIGER)
-0093 IR-PAT 80 EL ZUE (1"X1" FLZ)
-1
-0093 IR-PAT 79 EL ZUE (1"X2" TIGER) 1
-0240 ADS 95 EJECTION ROCKET
-1
-0070 PARACHUTE COVER CUTTER
-1
-0276 ABSCH PAT 79 EL ZUE
-1
-(DUEPPEL PAT)
-0281 RAK EINH SS SRM 6 (MIRAGE
-1
-S/RS/BS/DS)
-0381 TEILSATZ SSPAT SS SRM 6
-1
-(MIRAGE)
+593-6932
+593-6933
+593-6934
+593-6935
+593-6936
+593-6942
+593-6943
+593-6951
+593-6952
+593-6955
 
 (4)
-
-593-6894
-
-(3)
 
 (2)
 
 (1)
 
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
 
-3
+50
+50
 
+3
 50
 50
 50
 
 3
 3
-
 50
-
 3
 3
-
-3
-3
-
-3
+50
+50
+50
 
 (8)
 
-0.1463
-
-2.6000
-
+0.0004
+0.0003
+0.0003
+0.0064
+0.0043
+0.0152
 0.1378
 0.2960
 0.0850
 0.0001
 0.0002
-
-0.0043
-0.0152
-
-0.0064
-
+2.6000
+0.1463
+0.1463
+0.0050
+0.0080
+0.0980
+0.1020
 0.0007
 0.0007
-0.0004
-0.0003
-0.0003
-
-0.0395
+0.1436
 
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
+
+UN-Nr. Name und Beschreibung
 
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-
-50
-
-50
-50
-50
-50
-50
-
-50
-50
-
-50
-
-50
-50
-50
-50
-50
-
-50
+E
+E
+E
+B1000C
+E
+E
+C5000D
+C5000D
+C5000D
+E
+E
+B1000C
+B1000C
+B1000C
+E
+E
+B1000C
+B1000C
+E
+E
+B1000C
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-
-1000
-
-1000
-1000
-1000
-1000
-1000
-
-100
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-82
-
-593-6962
-
-593-6960
-593-6961
-
-593-6956
-
-593-6955
-
-593-6952
-
-593-6951
-
-593-6943
-
-593-6942
-
-593-6936
-
-593-6935
-
-0381 SATZ SSPAT (MIRAGE BS U DS
-VORNE)
-0381 SATZ SSPAT (MIRAGE BS U DS
-HINTEN)
-0323 FLOESCHPAT 89 EL ZUE
-(861-345, HINTEN)
-0323 FLOESCHPAT 89 EL ZUE
-(861-355, VORNE)
-0381 SATZ SS PAT (MK CH11A
-PC9,VORN U HINT)
-0276 SATZ KDO SYST AUSL PAT
-(SS MK CH11A PC9)
-1268 BR GALLERTE (DEMONSTR)
-0381 SATZ SS PAT SS MK 10 LH
-HAWK (VORN+HINT)
-0281 RAK EINH SS MK 10 LH HAWK
-(VORNE)
-1
-
-3
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-
-20
-
-unbegrenzt
-
-unbegrenzt
-
-20
-
-20
-
-unbegrenzt
-
-unbegrenzt
-
-20
-
-(7)
-
-3
-
-50
-
-50
-
-50
-
-50
-
-(8)
-
-0.0065
-
-0.1436
-
-0.0007
-
-0.0007
-
-0.1020
-
-0.0980
-
-0.0080
-
-0.0050
-
-0.1463
-
-(9)
-
-Tunnel
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-1.2C
-
-1.2E
-
-20
-
-50
-
-2.8000
-
-50
-
-1000
-
-Siehe UN 1268 ERDÖLDESTILLATE, N.A.G. oder ERDÖLPRODUKTE N.A.G., 3, VG III
-1.2C 1.2E
-20
-50 0.1826
-50
-1000
-
-1.4C
-
-1.2C
-
-1.4S
-
-1.4S
-
-1.2C
-
-1.2C
-
-1.4S
-
-1.4S
-
-1.2C
-
-(5)
-
-0381 TEILSATZ SS PAT SS SRM 6
-(MIRAGE BS/DS)
-0367 TEILSATZ AUSL PAT
-TRENNSYST KAB DACH VER
-0367 TEILSATZ TRENN PAT
-TRENNSYST KAB DACH VE
-
-(4)
-
-593-6934
-
-(3)
-
-(2)
-
-(1)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
+TunnelFahrverbot
+beschränkungs- bei
 code
+geschützten
+Gewässern
 
-Gefahrgutdaten
+Tunnel
 
-Organisation und Verwaltung
+510.710
 
-83
+76
 
+593-6961
+593-6962
+593-6963
+593-6964
+593-6965
+593-6966
+593-6967
+593-6968
+593-6982
+593-6983
+593-6984
 593-6985
 593-6986
 593-6987
 593-6988
 593-6989
+593-6990
+593-6991
 
-593-6983
-593-6984
+0381
+0281
+0281
+0276
+0368
+0276
+0367
+0367
+0276
+0276
+0276
+0276
+0276
+0276
+0276
+0381
+0381
+0276
 
-593-6982
+SATZ SS PAT SS MK 10 LH HAWK (VORN+HINT)
+RAK EINH SS MK 10 LH HAWK (VORNE)
+RAK EINH SS MK 10 LH HAWK (HINTEN)
+SATZ KDO SYST AUSL PAT SS MK 10 LH HAWK
+HYDR NOTSYST AUSL PAT HAWK
+SATZ FRAG SYST AUSL PAT KAB DACH HAWK
+SPR SCHNUR KAB DACH FRAG SYST HAWK VORNE
+SPR SCHNUR KAB DACH FRAG SYST HAWK HINT
+SS F-5 E/F MANN/SITZ TRENN PAT
+SS F-5 E/F TREIB PAT
+SS F-5 E/F VERST PAT (PIL SCHIRMAUSZPAT)
+SS F-5 E/F HANDAUSL PAT
+SS F-5 F HANDAUSL PAT
+SS F-5 E/F SITZAUSL PAT
+SS F-5 E/F SITZAUFRICHT PAT
+SS F-5 E/F STABISCHIRM AUSZIEH PAT
+SS F-5 E/F SITZABSCH PAT
+SS F-5 E/F SEILZUG AUSL PAT
 
-593-6968
-
-593-6967
-
-593-6966
-
-593-6965
-
-593-6964
-
-0276 SATZ FRAG SYST AUSL PAT
-KAB DACH HAWK
-0367 SPR SCHNUR KAB DACH FRAG
-SYST HAWK VORNE
-0367 SPR SCHNUR KAB DACH FRAG
-SYST HAWK HINT
-0276 SS F-5 E/F MANN/SITZ TRENN
-PAT
-0276 SS F-5 E/F TREIB PAT
-0276 SS F-5 E/F VERST PAT (PIL
-SCHIRMAUSZPAT)
-0276 SS F-5 E/F HANDAUSL PAT
-0276 SS F-5 F HANDAUSL PAT
-0276 SS F-5 E/F SITZAUSL PAT
-0276 SS F-5 E/F SITZAUFRICHT PAT
-0381 SS F-5 E/F STABISCHIRM
-AUSZIEH PAT
+1
 1
 1
 1
 1
 1
-
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 1
 
 1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1.4C
-1.4C
-1.4C
-1.4C
-1.2C
-
-1.4C
-1.4C
-
-1.4C
-
-1.4S
-
-1.4S
-
-1.4C
-
-1.4S
-
-1.4C
-
-1.2C
-
-(5)
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-333
-333
-333
-20
-
-333
-333
-
-333
-
-unbegrenzt
-
-unbegrenzt
-
-333
-
-unbegrenzt
-
-333
-
-20
+3
 
 (7)
 
-0281 RAK EINH SS MK 10 LH HAWK
-(HINTEN)
-0276 SATZ KDO SYST AUSL PAT SS
-MK 10 LH HAWK
-0368 HYDR NOTSYST AUSL PAT
-HAWK
+(8)
+
+(9)
+
+Tunnel
+
+Wasserschutz
+
+510.710
+
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+1.4C 1.2E
+333
+3
+0.0065
+E
+Siehe UN 1268 ERDÖLDESTILLATE, N.A.G. oder
+ERDÖLPRODUKTE N.A.G., 3, VG III
+1.2C 1.2E
+20
+50
+0.1826
+B1000C
+1.2C 1.2E
+20
+50
+2.8000
+B1000C
+1.2C 1.2E
+20
+50
+2.8000
+B1000C
+1.4C 1.2E
+333
+3
+0.0132
+E
+1.4S
+1.2E
+unbegrenzt
+0.0001
+E
+1.4C 1.2E
+333
+3
+0.0010
+E
+0.0050
+E
+1.4S
+1.2E
+unbegrenzt
+1.4S
+1.2E
+unbegrenzt
+0.0050
+E
+1.4C 1.2E
+333
+3
+0.0030
+E
+1.4C 1.2E
+333
+3
+0.0020
+E
+1.4C 1.2E
+333
+3
+0.0001
+E
+1.4C 1.2E
+333
+3
+0.0035
+E
+1.4C 1.2E
+333
+3
+0.0031
+E
+1.4C 1.2E
+333
+3
+0.0027
+E
+1.4C 1.2E
+333
+3
+0.0040
+E
+1.2C 1.2E
+20
+50
+0.0035
+B1000C
+1.2C 1.2E
+20
+50
+3.2330
+B1000C
+1.4C 1.2E
+333
+3
+0.0058
+E
+
+(6)
+
+0276 SATZ KDO SYST AUSL PAT (SS MK CH11A PC9)
+1268 BR GALLERTE (DEMONSTR)
+
+(5)
+
+593-6956
+593-6960
 
 (4)
-
-593-6963
-
-(3)
 
 (2)
 
 (1)
 
-3
-3
-3
-3
-50
+(3)
 
-3
-3
-
-3
-
-3
-
-3
-
-50
-
-(8)
-
-0.0035
-0.0031
-0.0027
-0.0040
-0.0035
-
-0.0020
-0.0001
-
-0.0030
-
-0.0050
-
-0.0050
-
-0.0010
-
-0.0001
-
-0.0132
-
-2.8000
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
-Militärischer Strassenverkehr
+Organisation und Verwaltung
 
-Tunnel
+77
 
-50
-50
-50
-50
-50
+SS F-5 F ROLLGURTEN PAT
+SS F-5 F TREIB PAT VORNE
+SS F-5 F TREIB PAT HINTEN
+SS F-5 F DACHABWURF VPAT
+SS F-5 F VORDERSITZAUSL VPAT
+SS F-5 E/F DACHABWURF PAT
+SS F-5 E/F PILOTENSCHIRM AUSZIEH PAT
+SS F-5 E ROLLGURTEN PAT
+5,6MM GW MARK PAT 90
+5,6MM GW MARK PAT 90 (gegurtet)
+5,6MM MARK PAT (MM GT)
+7,5MM MARK PAT 85 (STGW U KAR)
+7,5MM MARK PAT MG 51
+9MM PIST MARK PAT 77
+9MM REV KPAT 05
+35MM FLAB KAN 63 MARK PAT
+7,5CM FKAN MARK PAT
+MARK LADG (8,3CM RAK ROHR MARK RAK 50)
+ABSCH MARK PAT 93 (SIM SYST PZF)
+ABSCH MARK PAT 94 (ABSCH SIM STINGER)
+MARK HG 85
 
-50
-50
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-0014
-0014
-0014
-0413
-0413
-
-594-7036
-594-7055
-594-7061
-594-7070
-594-7110
-
-84
-
-0014
-0014
-
-594-7010
-594-7022
+1.2C
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
+1.4C
+1.2C
+1.4S
+1.4S
+1.4S
+1.4S
 1.4S
 1.4S
 1.4S
 1.2C
 1.2C
-
-1.4S
-1.4S
-
+1.4G
+1.4G
 1.2C
-1.4S
-1.4S
 
 1.2E
 1.2E
-1.4S
 1.2E
 1.2E
-
 1.2E
 1.2E
-
+1.2E
 1.2E
 1.2E
 1.4S
+1.2E
+1.2E
+1.2E
+1.2E
+1.4S
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
 
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
+(6)
 
+20
+333
+333
+333
+333
+333
+333
+20
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
 unbegrenzt
 unbegrenzt
 unbegrenzt
 20
 20
-
+333
+333
+50
 unbegrenzt
-unbegrenzt
-
-20
-unbegrenzt
-unbegrenzt
-
-20
-333
-20
-333
-333
-333
-333
-333
-333
 
 (7)
 
 0381
+0276
+0276
+0276
+0276
+0276
+0276
+0381
 0014
 0014
-
-1.2C
-1.4C
-1.2C
-1.4C
-1.4C
-1.4C
-1.4C
-1.4C
-1.4C
-
-(6)
-
-593-6999
-594-7005
-594-7006
-
-SS F-5 E/F SITZABSCH PAT
-1
-SS F-5 E/F SEILZUG AUSL PAT
-1
-SS F-5 F ROLLGURTEN PAT
-1
-SS F-5 F TREIB PAT VORNE
-1
-SS F-5 F TREIB PAT HINTEN
-1
-SS F-5 F DACHABWURF VPAT
-1
-SS F-5 F VORDERSITZAUSL VPAT 1
-SS F-5 E/F DACHABWURF PAT
-1
-SS F-5 E/F PILOTENSCHIRM
-1
-AUSZIEH PAT
-SS F-5 E ROLLGURTEN PAT
-1
-5,6MM GW MARK PAT 90
-1
-5,6MM GW MARK PAT 90
-1
-(gegurtet)
-5,6MM MARK PAT (MM GT)
-1
-7,5MM MARK PAT 85
-1
-(STGW U KAR)
-7,5MM MARK PAT MG 51
-1
-9MM PIST MARK PAT 77
-1
-9MM REV KPAT 05
-1
-35MM FLAB KAN 63 MARK PAT 1
-7,5CM FKAN MARK PAT
-1
+0014
+0014
+0014
+0014
+0014
+0413
+0413
+0312
+0312
+0281
+inert
 
 (5)
 
-0381
-0276
-0381
-0276
-0276
-0276
-0276
-0276
-0276
-
-(4)
-
-593-6990
-593-6991
 593-6992
 593-6993
 593-6994
@@ -13767,45 +11023,51 @@ SS F-5 E ROLLGURTEN PAT
 593-6996
 593-6997
 593-6998
+593-6999
+594-7005
+594-7006
+594-7010
+594-7022
+594-7036
+594-7055
+594-7061
+594-7070
+594-7110
+594-7314
+594-7350
+594-7360
+594-7425
 
-(3)
+(4)
 
 (2)
 
 (1)
 
-50
-50
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
 
 50
+50
+3
+3
+20
 
 50
 3
+3
+3
+3
+3
+3
 50
-3
-3
-3
-3
-3
-3
 
 (8)
 
-0.0007
-0.0003
-0.0003
-0.3035
-0.0730
-
-0.0004
-0.0003
-
-0.0081
-0.0004
-0.0004
-
-3.2330
-0.0058
 0.0081
 0.0031
 0.0052
@@ -13813,374 +11075,218 @@ SS F-5 E ROLLGURTEN PAT
 0.0045
 0.0068
 0.0009
-
-(9)
-
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
-
-ALN
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
-
-Gefahrgutdaten
-
-Organisation und Verwaltung
-
-Tunnel
-
-50
-50
-50
-50
-50
-
-50
-50
-
-50
-50
-50
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-1000
-
-1000
-1000
-1000
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-(11)
-
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
-geschützten
-höchstens (kg)
-Gewässern
-
-Wasserschutz
-
-510.710
-
-85
-
-594-7825
-594-7840
-594-7842
-594-7845
-
-594-7812
-594-7815
-594-7816
-
-594-7425
-594-7426
-594-7427
-594-7428
-594-7710
-594-7770
-
-594-7360
-
-594-7350
-
-1.2G
-1.4G
-1.4G
-1.4S
-
-1.4G
-
-1
-1
-1
-1
-1
-
-1.3G
-
-1.4S
-
-1
-1
-
-1.4S
-1.4S
-
-1.2C
-
-1.4G
-
-1.4G
-
-1
-1
-
-1
-
-1
-
-1
-
-(5)
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-50
-
-333
-
-333
-
-(7)
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-20
-333
-333
-unbegrenzt
-
-20
-unbegrenzt
-(1.4G) 333
-
-1.2E
-
-1.2E
-
-1.2E
-1.4S
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-0312 MARK LADG (8,3CM RAK ROHR
-MARK RAK 50)
-0312 ABSCH MARK PAT 93
-(SIM SYST PZF)
-0281 ABSCH MARK PAT 94
-(ABSCH SIM STINGER)
-inert MARK HG 85
-inert Z KOMPL (MARK HG 85)
-0373 KPAT (MARK HG 85)
-0373 KPAT (MARK HG 85) 153 DB
-inert MARK SPR ROHR
-0312 MARK ZUE VOR 90 (MARK SPR
-ROHR)
-0054 26,5MM RAKP 78 KPAT
-inert U IRRITATIONSKOERPER
-0431 K PAT ZU U
-IRRITATIONSKOERPER
-0171 BL LWF ABSCH MARK PAT 86
-0312 MUEBLI 76 EL ZUE (SIM 74)
-0197 RK 76 EL ZUE (SIM 74)
-0405 ABSCH MARK PAT 83,6 SCHUSS
-(SIM SYST 81)
-
-(4)
-
-594-7314
-
-(3)
-
-(2)
-
-(1)
-
-50
-3
-3
-
-3
-
-50
-
-20
-
-3
-
-3
-
-(8)
-
-0.5000
-0.0270
-0.1327
-0.0216
-
-0.0003
-
-0.0097
-
+0.0081
 0.0004
-
-0.0010
-0.0010
-
+0.0004
+0.0004
+0.0003
+0.0007
+0.0003
+0.0003
+0.3035
+0.0730
+0.0050
+0.0060
 0.2000
 
-0.0060
-
-0.0050
-
 (9)
 
-Multi- NEM
-plika- pro Schuss
+MulNEM
+tiplika- pro Schuss
 tor
 oder Stück
 in kg
 
 Freigrenzenberechnung
-Freigrenze
-bei
-Alleingut
-(kg)
-
-UN-Nr. Name und Beschreibung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
+
+UN-Nr. Name und Beschreibung
 
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+Wasserschutz
 
-50
-50
-50
-50
-
-50
-unbeschränkt
-50
-
-unbeschränkt
-unbeschränkt
-50
-50
-unbeschränkt
-50
-
-50
-
-50
-
-50
+B1000C
+E
+E
+E
+E
+E
+E
+B1000C
+E
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+E
+E
+B1000C
+–
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-1000
-
-1000
-
-1000
-
-1000
-
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-86
+78
 
+Z KOMPL (MARK HG 85)
+KPAT (MARK HG 85)
+KPAT (MARK HG 85) 153 DB
+MARK SPR ROHR
+MARK ZUE VOR 90 (MARK SPR ROHR)
+26,5MM RAKP 78 KPAT
+U IRRITATIONSKOERPER
+K PAT ZU U IRRITATIONSKOERPER
+BL LWF ABSCH MARK PAT 86
+MUEBLI 76 EL ZUE (SIM 74)
+RK 76 EL ZUE (SIM 74)
+ABSCH MARK PAT 83,6 SCHUSS (SIM SYST 81)
+ABSCH MARK PAT 87,20 SCHUSS(SIM SYST 81)
+TREFFER MARK PAT 87, ORANGE (SIM SYST 81)
+MARK PAT SIK, WEISS
+HEULPET ROT
+HEULPET BLAU
+HEULPET GELB
+KPET EL ZUE
+KPET ROT
+KPET BLAU
+1.4S
+1.4S
+1.4S
+1.3G
+1.4G
+1.2G
+1.4G
+1.4G
+1.4S
+1.4G
+1.4G
+1.4G
+1.3G
+1.3G
+1.3G
+1.1D
+1.3G
+1.3G
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+(7)
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+1.2E
+unbegrenzt
+1.2E
+20
+unbegrenzt
+(1.4G) 333
+1.2E
+20
+1.2E
+333
+1.2E
+333
+1.2E
+unbegrenzt
+1.2E
+333
+1.2E
+333
+1.4G 333
+1.3G 20
+1.2E
+20
+1.2E
+20
+1.1E
+20
+1.3G 20
+1.2E
+20
+1.2E
+1.4S
+
+(6)
+
+inert
+0373
+0373
+inert
+0312
+0054
+inert
+0431
+0171
+0312
+0197
+0405
+0431
+0197
+0431
+0487
+0487
+0487
+0048
+0487
+0487
+
+(5)
+
+594-7426
+594-7427
+594-7428
+594-7710
+594-7770
+594-7812
+594-7815
+594-7816
+594-7825
+594-7840
+594-7842
+594-7845
+594-7846
+594-7847
 594-7849
 594-7850
 594-7851
@@ -14188,254 +11294,286 @@ Wasserschutz
 594-7856
 594-7857
 594-7858
-594-7859
-594-7870
-594-7900
-594-7910
-
-594-7847
-1
-1
-1
-1
-1
-1
-1
-1
-1
-2
-2
-
-1
-
-1
-1.2E
-
-1.2E
-
-(6)
-
-333
-
-333
-
-(7)
-
-3
-
-3
-
-(8)
-
-0.0685
-
-0.0840
-
-(9)
-
-Tunnel
-
-50
-
-50
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens (kg)
-
-1.4G 1.4G 333
-3
-0.0050
-50
-1.3G 1.3G 20
-50 0.0380
-50
-1.3G 1.2E
-20
-50 0.0380
-50
-1.3G 1.2E
-20
-50 0.0380
-50
-1.1D 1.1E
-20
-50 0.1800
-5
-1.3G 1.3G 20
-50 0.0500
-50
-1.3G 1.2E
-20
-50 0.0500
-50
-1.3G 1.2E
-20
-50 0.0500
-50
-1.2G 1.2E
-20
-50 0.0260
-50
-Siehe UN 1950 DRUCKGASPACKUNGEN, erstickend, 2.2
-Siehe UN 1950 DRUCKGASPACKUNGEN, erstickend, 2.2
-
-1.4G
-
-1.4G
-
-(5)
-
-0431 ABSCH MARK PAT 87,20
-SCHUSS(SIM SYST 81)
-0197 TREFFER MARK PAT 87,
-ORANGE (SIM SYST 81)
-0431 MARK PAT SIK, WEISS
-0487 HEULPET ROT
-0487 HEULPET BLAU
-0487 HEULPET GELB
-0048 KPET EL ZUE
-0487 KPET ROT
-0487 KPET BLAU
-0487 KPET GELB
-0313 MARK PAT (4KG UBB 81)
-1950 MARK SPRAY MARK RSG 2000
-1950 MARK RSG 2000
 
 (4)
-
-594-7846
-
-(3)
 
 (2)
 
 (1)
 
-Multi- NEM
-plika- pro Schuss
-tor
-oder Stück
-in kg
+(3)
 
-Freigrenzenberechnung
 Freigrenze
 bei
 Alleingut
 (kg)
 
-UN-Nr. Name und Beschreibung
+3
+3
+3
+50
+50
+50
+50
+50
+50
+
+3
+50
+3
+3
+
+50
+
+(8)
+
+0.0003
+0.5000
+0.0270
+0.1327
+0.0216
+0.0840
+0.0685
+0.0050
+0.0380
+0.0380
+0.0380
+0.1800
+0.0500
+0.0500
+
+0.0004
+0.0097
+
+0.0010
+0.0010
+
+(9)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
 
 ALN
 
 Klasse Klassifi- Gefahrzierungs- zettel
 code
 
+UN-Nr. Name und Beschreibung
+
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
-1000
-1000
-1000
-1000
-100
-1000
-1000
-1000
-1000
+Wasserschutz
 
-1000
+–
+E
+E
+–
+E
+C5000D
+–
+E
+B1000C
+E
+E
+E
+E
+E
+E
+C5000D
+C5000D
+C5000D
+B1000C
+C5000D
+C5000D
 
-1000
+(10)
 
 (11)
 
-(12)
-
-(13)
-
-Bewilligungs- TunnelFahrverbot
-pflichtig in
-Sondervor- bei
-Mengen von schrift
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
-höchstens (kg)
 Gewässern
+
+Tunnel
+
+510.710
+
+79
+
+KPET GELB
+MARK PAT (4KG UBB 81)
+MARK SPRAY MARK RSG 2000
+MARK RSG 2000
+
+1
+1
+2
+2
+
+(7)
+
+(8)
+
+(9)
+
+Tunnel
 
 Wasserschutz
 
 510.710
 
-87
+(10)
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+1.3G 1.2E
+20
+50
+0.0500
+C5000D
+1.2G 1.2E
+20
+50
+0.0260
+B1000C
+Siehe UN 1950 DRUCKGASPACKUNGEN, erstickend, 2.2
+Siehe UN 1950 DRUCKGASPACKUNGEN, erstickend, 2.2
+
+(6)
+
+0487
+0313
+1950
+1950
+
+(5)
+
+594-7859
+594-7870
+594-7900
+594-7910
+
+(4)
+
+(2)
+
+(1)
+
+(3)
+
+Freigrenze
+bei
+Alleingut
+(kg)
+
+MulNEM
+tiplika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
+
+ALN
+
+Klasse Klassifi- Gefahrzierungs- zettel
+code
+
+UN-Nr. Name und Beschreibung
+
+Gefahrgutdaten
+
+Militärischer Strassenverkehr
+
+80
+
+III
+II
+III
 
 II
 I
 II
 III
-
-BUTAN
-KOHLENDIOXID
-WASSERSTOFF, VERDICHTET
-
-STICKSTOFF, VERDICHTET
-
-DISTICKSTOFFMONOXID
-
-SAUERSTOFF, VERDICHTET
-
-1011
-1013
-1049
-
-1066
-
-1070
-
-1072
+II
 
 ACETON
 SCHUTZANSTRICHLÖSUNG
 SCHUTZANSTRICHLÖSUNG
 SCHUTZANSTRICHLÖSUNG
-
-ARGON, VERDICHTET
-
-1006
+ETHANOL (ETHYLALKOHOL)
+oder ETHANOL, LÖSUNG (ETHYLALKOHOL, LÖSUNG)
+1188 ETHYLENGLYCOLMONOMETHYLETHER
+1193 ETHYLMETHYLKETON (METHYLETHYLKETON)
+1202 DIESELKRAFTSTOFF oder GASÖL oder HEIZÖL, LEICHT
 
 1090
 1139
 1139
 1139
+1170
+
+1072 SAUERSTOFF, VERDICHTET
 
 ACETYLEN, GELÖST
 LUFT VERDICHTET (DRUCKLUFT)
+ARGON, VERDICHTET
+BUTAN
+KOHLENDIOXID
+WASSERSTOFF, VERDICHTET
+STICKSTOFF, VERDICHTET
+DISTICKSTOFFMONOXID
 
 1001
 1002
+1006
+1011
+1013
+1049
+1066
+1070
+
+3
+3
+3
 
 3
 3
 3
 3
-
-2
-
-2
-
-2
-
-2
-2
-2
+3
 
 2
 
 2
 2
+2
+2
+2
+2
+2
+2
 
+F1
+F1
+F1
+
+F1
 F1
 F1
 F1
@@ -14443,18 +11581,14 @@ F1
 
 1O
 
-2O
-
+4F
 1A
-
+1A
 2F
 2A
 1F
-
 1A
-
-4F
-1A
+2O
 
 (5)
 
@@ -14468,200 +11602,195 @@ F1
 
 Klasse Klassifizierungscode
 
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
 
 Gefahrgutdaten
 
 Übrige Klassen
 
-Militärischer Strassenverkehr
+Organisation und Verwaltung
 
-2.2 +
-5.1
-2.2 +
-5.1
 3
 3
 3
-3
-
-2.2
 
 2.1
 2.2
-2.1
-
 2.2
-
 2.1
 2.2
+2.1
+2.2
+2.2
++ 5.1
+2.2
++ 5.1
+3
+3
+3
+3
+3
 
 (6)
 
-333 l
-20 l
-333 l
-1000 l
+1000 Liter
+333 Liter
+1000 Liter
 
-1000 l
+333 Liter
+20 Liter
+333 Liter
+1000 Liter
+333 Liter
 
-1000 kg
-
-1000 l
-
-333 kg
-1000 kg
-333 l
-
-1000 l
+1000 Liter
 
 333 kg
-1000 l
+1000 Liter
+1000 Liter
+333 kg
+1000 kg
+333 Liter
+1000 Liter
+1000 kg
 
 (7)
 
-3
-50
-3
-1
-
-1
-
-1
-
-1
-
-3
-1
-3
-
-1
-
-3
-1
-
-(8)
-
-Multiplikator
-(9)
-
-NEM
-pro Schuss
-oder Stück
-in kg
-
-Freigrenzenberechnung
 Gefahr- Freigrenze
 zettel
 bei
 Alleingut
 
-Tunnel
+1
+3
+1
 
-50 l
-5l
-50 l
-150 l
+3
+50
+3
+1
+3
 
-1000 l
+1
 
-1000 l
+3
+1
+1
+3
+1
+3
+1
+1
 
-1000 l
+(8)
 
-150 l
-1000 l
-150 l
+(9)
 
-1000 l
+Multi- NEM
+plika- pro Schuss
+tor
+oder Stück
+in kg
 
-150 l
-1000 l
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens
-
-500 l
-50 l
-500 l
-unbschränkt
-
-3000 l
-
-3000 l
-
-3000 l
-
-600 l
-3000 l
-1000 l
-
-3000 l
-
-300 l
-3000 l
-
-(11)
-
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-6+7
-+8
-4 + 21
-4
-4 + 21
-21 + 22
-
-14
-6+7
-+8
-6+7
-+8
-13
-6 + 10
-6+7
-+8
-6+7
-+8
-6 + 10
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-0l
-0l
-0l
-0l
-
-(13)
-
-Fahrverbot
-bei
-geschützten
-Gewässern
+Freigrenzenberechnung
 
 Wasserschutz
 
+D/E
+D/E
+D/E
+
+D/E
+D/E
+D/E
+D/E
+D/E
+
+E
+
+B/D
+E
+E
+B/D
+C/E
+B/D
+E
+C/E
+
+(10)
+
+0 Liter
+0 Liter
+150 Liter
+
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
+
+Tunnel
+
 510.710
 
-1188
+81
 
-1193
+BENZIN oder OTTOKRAFTSTOFF
+HEXANE
+ISOPROPANOL (ISOPROPYLALKOHOL)
+ISOPROPYNITRAT
+KEROSIN
+METHANOL
+METHYLISOBUTYLEKTON
+NITROMETHAN
+FARBE oder FARBZUBEHÖRSTOFFE
+FARBE oder FARBZUBEHÖRSTOFFE
+FARBE oder FARBZUBEHÖRSTOFFE
+ERDÖLDESTILLATE, N.A.G oder ERDÖLPRODUKTE N.A.G.
+ERDÖLDESTILLATE, N.A.G oder ERDÖLPRODUKTE N.A.G.
+TOLUEN
+TERPENTIN
+TERPENTINÖLERSATZ
+HOLZSCHUTZMITTEL, FLÜSSIG
+XYLENE
+METALDEHYD
+TRICHLORETHYLEN
+ÄTZENDER ALKALISCHER FLÜSSIGER STOFF, N.A.G
 
-1202
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+4.1
+6.1
+8
 
 1203
 1208
 1219
-
 1222
 1223
 1230
@@ -14671,330 +11800,7 @@ Wasserschutz
 1263
 1263
 1268
-
-III
-
-II
-
-III
-
-II
-III
-II
-
-II
-III
-II
-II
-II
-I
-II
-III
-II
-
-88
-
-1170
-
-II
-
-ETHANOL (ETHYLALKOHOL)
-3
-oder ETHANOL, LÖSUNG
-(ETHYLALKOHOL, LÖSUNG)
-ETHYLENGLYCOLMONOMETHYLE 3
-THER
-ETHYLMETHYLKETON
-3
-(METHYLETHYLKETON)
-DIESELKRAFTSTOFF oder GASÖL
-3
-oder HEIZÖL, LEICHT
-BENZIN oder OTTOKRAFTSTOFF
-3
-HEXANE
-3
-ISOPROPANOL
-3
-(ISOPROPYLALKOHOL)
-ISOPROPYNITRAT
-3
-KEROSIN
-3
-METHANOL
-3
-METHYLISOBUTYLEKTON
-3
-NITROMETHAN
-3
-FARBE oder FARBZUBEHÖRSTOFFE 3
-FARBE oder FARBZUBEHÖRSTOFFE 3
-FARBE oder FARBZUBEHÖRSTOFFE 3
-ERDÖLDESTILLATE, N.A.G oder
-3
-ERDÖLPRODUKTE N.A.G.
-F1
-F1
-FT1
-F1
-F1
-F1
-F1
-F1
-F1
-
-F1
-F1
-F1
-
-F1
-
-F1
-
-F1
-
-F1
-
-(5)
-
-(4)
-
-(2)
-
-(1)
-
-(3)
-
-Klasse Klassifizierungscode
-
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
-
-Gefahrgutdaten
-
-Organisation und Verwaltung
-
-333 l
-1000 l
-333 l
-
-1000 l
-
-333 l
-
-1000 l
-
-333 l
-
-(7)
-
-2
-333 l
-3
-1000 l
-3 + 6.1 333 l
-3
-333 l
-3
-333 l
-3
-20 l
-3
-333 l
-3
-1000 l
-3
-333 l
-
-3
-3
-3
-
-3
-
-3
-
-3
-
-3
-
-(6)
-
-3
-1
-3
-3
-3
-50
-3
-1
-3
-
-3
-1
-3
-
-1
-
-3
-
-1
-
-3
-
-(8)
-
-Multiplikator
-(9)
-
-NEM
-pro Schuss
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Gefahr- Freigrenze
-zettel
-bei
-Alleingut
-
-Tunnel
-
-50 l
-150 l
-5l
-50 l
-50 l
-5l
-50 l
-150 l
-50 l
-
-50 l
-50 l
-50 l
-
-150 l
-
-50 l
-
-150 l
-
-50 l
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens
-
-4 + 21
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-4 + 21
-
-500 l
-unbeschränkt
-50 l
-500 l
-500 l
-50 l
-500 l
-unbeschränkt
-500 l
-
-4 + 21
-21 + 22
-4
-4 + 21
-4 + 21
-4
-4 + 21
-21 + 22
-4 + 21
-
-unbeschränkt 22 + 21
-+31
-500 l
-4 + 21
-500 l
-4 + 21
-500 l
-4 + 21
-
-500 l
-
-unbeschränkt 21 + 22
-
-500 l
-
-(11)
-
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-0l
-0l
-0l
-0l
-0l
-0l
-0l
-0l
-0l
-
-150 l
-0l
-0l
-
-150 l
-
-0l
-
-0l
-
-0l
-
-(13)
-
-Fahrverbot
-bei
-geschützten
-Gewässern
-
-Wasserschutz
-
-510.710
-
-1748
-
-1760
-
-1779
-1789
-1791
-1805
-1813
-1814
-
-II
-
-III
-
-II
-II
-III
-III
-II
-II
-
-89
-
+1268
 1294
 1299
 1300
@@ -15005,6 +11811,19 @@ II
 1719
 
 II
+II
+II
+II
+III
+II
+II
+II
+I
+II
+III
+II
+III
+II
 III
 III
 III
@@ -15013,66 +11832,19 @@ III
 III
 III
 
-ERDÖLDESTILLATE, N.A.G oder
-ERDÖLPRODUKTE N.A.G.
-TOLUEN
-TERPENTIN
-TERPENTINÖLERSATZ
-HOLZSCHUTZMITTEL, FLÜSSIG
-XYLENE
-METALDEHYD
-TRICHLORETHYLEN
-ÄTZENDER ALKALISCHER
-FLÜSSIGER STOFF, N.A.G
-CALCIUMHYPOCHLORIT,
-TROCKEN oder
-CALCIUMHYPOCHLORIT
-MISCHUNG, TROCKEN
-ÄTZENDER FLÜSSIGER STOFF,
-N.A.G.
-AMEISENSÄURE
-CHLORWASSERSTOFFSÄURE
-HYPOCHLORITLÖSUNG
-PHOSPHORSÄURE, LÖSUNG
-KALIUMHYDROXID, FEST
-KALIUMHYDROXIDLÖSUNG
-8
-8
-8
-8
-8
-8
-
-8
-
-5.1
-
-3
-3
-3
-3
-3
-4.1
-6.1
-8
-
-3
-
-1268
-
-III
-
-C3
-C1
-C9
-C1
-C6
-C5
-
-C9
-
-O2
-
+F1
+F1
+F1
+F1
+F1
+FT1
+F1
+F1
+F1
+F1
+F1
+F1
+F1
 F1
 F1
 F1
@@ -15081,8 +11853,6 @@ F1
 F1
 T1
 C5
-
-F1
 
 (5)
 
@@ -15096,72 +11866,72 @@ F1
 
 Klasse Klassifizierungscode
 
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
 
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-8
-8
-8
-8
-8
-8
-
-8
-
-5.1
-
-3
-3
-3
-3
-3
-4.1
-6.1
-8
-
-3
-
-(6)
-
-333 l
-333 l
-1000 l
-1000 l
-333 kg
-333 l
-
-1000 l
-
-333 l
-
-333 l
-1000 l
-1000 l
-1000 l
-1000 l
-1000 kg
-333 l
-1000 l
-
-1000 l
-
 (7)
 
 3
+333 Liter
 3
-1
-1
+333 Liter
 3
+333 Liter
+2
+333 Liter
 3
+1000 Liter
+3 + 6.1 333 Liter
+3
+333 Liter
+3
+333 Liter
+3
+20 Liter
+3
+333 Liter
+3
+1000 Liter
+3
+333 Liter
+3
+1000 Liter
+3
+333 Liter
+3
+1000 Liter
+3
+1000 Liter
+3
+1000 Liter
+3
+1000 Liter
+4.1
+1000 kg
+6.1
+333 Liter
+8
+1000 Liter
 
-1
+(6)
 
 3
-
+3
+3
+3
+1
+3
+3
+3
+50
+3
+1
+3
+1
 3
 1
 1
@@ -15169,17 +11939,15 @@ Militärischer Strassenverkehr
 1
 1
 3
-1
-
 1
 
 (8)
 
-Multiplikator
 (9)
 
-NEM
-pro Schuss
+Multi- NEM
+plika- pro Schuss
+tor
 oder Stück
 in kg
 
@@ -15189,212 +11957,146 @@ zettel
 bei
 Alleingut
 
-Tunnel
+Wasserschutz
 
-100 l
-100 l
-300 l
-300 l
-100 kg
-100 l
-
-300 l
-
-100 kg
-
-50 l
-150 l
-150 l
-150 l
-150 l
-300 kg
-300 l
-300 l
-
-150 l
+D/E
+D/E
+D/E
+E
+D/E
+D/E
+D/E
+E
+D/E
+D/E
+D/E
+D/E
+D/E
+D/E
+D/E
+D/E
+D/E
+D/E
+E
+E
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens
-(12)
+0 Liter
+0 Liter
 
-Tunnel
-Sondervorschrift
-
-22
-
-4 + 21
-21 + 22
-21 + 22
-21 + 22
-21 + 22
-22
-22
-22
-
-1000 l
-1000 l
-unbeschränkt
-unbeschränkt
-1000 kg
-1000 l
-
-22
-22
-22
-22
-22
-22
-
-unbeschränkt 22
-
-500 kg
-
-500 l
-unbeschränkt
-unbeschränkt
-unbeschränkt
-unbeschränkt
-unbeschränkt
-unbeschränkt
-unbeschränkt
-
-unbeschränkt 21 + 22
+150 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
 
 (11)
 
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-0l
-
-0l
-0l
-0l
-0l
-
-0l
-
-0l
-0l
-
-0l
-0l
-0l
-0l
-0l
-
-0l
-
-(13)
-
-Fahrverbot
-bei
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-90
-
-1950
-
-1950
-
-1950
-
-1950
-
-1950
-
-DRUCKGASPACKUNGEN,
-entzündbar
-DRUCKGASPACKUNGEN,
-entzündbar, ätzend
-DRUCKGASPACKUNGEN,
-oxidierend
-DRUCKGASPACKUNGEN,
-giftig
-DRUCKGASPACKUNGEN,
-giftig, ätzend
-
-1950
-
-DRUCKGASPACKUNGEN,
-giftig, entzündbar
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
 8
 8
 8
 8
+8
+8
+8
+8
+8
+8
+8
+3
 6.1
 2
 2
 2
+2
 
-KALIUMHYDROXIDLÖSUNG
-NATRIUMHYDROXID, FEST
-NATRIUMHYDROXIDLÖSUNG
-SCHWEFELSÄURE
-TETRACHLORETHYLEN
-DRUCKGASPACKUNGEN, erstickend
-DRUCKGASPACKUNGEN, ätzend
-DRUCKGASPACKUNGEN,
-ätzend, oxidierend
+1950 DRUCKGASPACKUNGEN, entzündbar
 
-1814
-1823
-1824
-1830
-1897
-1950
-1950
-1950
+82
 
+III
+II
+II
+III
+III
+II
+II
 III
 II
 II
 II
 III
+III
 
-5TF
+5.1
 
-5TC
+1748 CALCIUMHYPOCHLORIT, TROCKEN
+oder CALCIUMHYPOCHLORIT MISCHUNG, TROCKEN
+1760 ÄTZENDER FLÜSSIGER STOFF, N.A.G.
+1779 AMEISENSÄURE
+1789 CHLORWASSERSTOFFSÄURE
+1791 HYPOCHLORITLÖSUNG
+1805 PHOSPHORSÄURE, LÖSUNG
+1813 KALIUMHYDROXID, FEST
+1814 KALIUMHYDROXIDLÖSUNG
+1814 KALIUMHYDROXIDLÖSUNG
+1823 NATRIUMHYDROXID, FEST
+1824 NATRIUMHYDROXIDLÖSUNG
+1830 SCHWEFELSÄURE
+1863 DÜSENKRAFTSTOFF
+1897 TETRACHLORETHYLEN
+1950 DRUCKGASPACKUNGEN, erstickend
+1950 DRUCKGASPACKUNGEN, ätzend
+1950 DRUCKGASPACKUNGEN, ätzend, oxidierend
 
-5T
-
-5O
-
-5FC
+II
 
 5F
 
+C9
+C3
+C1
+C9
+C1
+C6
+C5
 C5
 C6
 C5
 C1
+F1
 T1
 5A
 5C
 5CO
 
+O2
+
 (5)
 
 (4)
@@ -15407,83 +12109,85 @@ T1
 
 Klasse Klassifizierungscode
 
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
 
 Gefahrgutdaten
 
 Organisation und Verwaltung
 
+333 Liter
+
 (7)
 
-2.2 +
-5.1
-2.2 +
-6.1
-2.2 +
-6.1
-+8
-2.1 +
-6.1
-20 kg
-
-20 kg
-
-20 kg
-
-1000 kg
-
-2.1 + 8 20 kg
-
 8
-1000 l
+1000 Liter
+8
+333 Liter
+8
+333 Liter
+8
+1000 Liter
+8
+1000 Liter
 8
 333 kg
 8
-333 l
+333 Liter
 8
-333 l
+1000 Liter
+8
+333 kg
+8
+333 Liter
+8
+333 Liter
+3
+1000 Liter
 6.1
-333 l
+333 Liter
 2.2
 1000 kg
 2.2 + 8 20 kg
-2.2 + 20 kg
-5.1
+2.2
+20 kg
++ 5.1
 +8
 2.1
 333 kg
 
+5.1
+
 (6)
 
-50
-
-50
-
-50
-
-1
-
-50
-
 3
 
 1
 3
 3
+1
+1
 3
+3
+1
+3
+3
+3
+1
 3
 1
 50
 50
+
+3
 
 (8)
 
-Multiplikator
 (9)
 
-NEM
-pro Schuss
+Multi- NEM
+plika- pro Schuss
+tor
 oder Stück
 in kg
 
@@ -15493,225 +12197,180 @@ zettel
 bei
 Alleingut
 
-Tunnel
+Wasserschutz
 
-150 kg
+D
 
-150 kg
+E
+D/E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+D/E
+E
+E
+E
+E
 
-150 kg
-
-150 kg
-
-150 kg
-
-150 kg
-
-300 l
-100 kg
-100 l
-100 l
-300 l
-300 kg
-150 kg
-150 kg
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens
+0 Liter
+0 Liter
+0 Liter
+0 Liter
 
-1000 kg
+0 Liter
+0 Liter
 
-1000 kg
-
-1000 kg
-
-1000 kg
-
-1000 kg
-
-1000 kg
-
-unbeschränkt
-1000 kg
-1000 l
-1000 l
-unbeschränkt
-2000 kg
-1000 kg
-1000 kg
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
 
 (11)
 
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-19
-
-19
-
-19
-
-19
-
-19
-
-19
-
-22
-22
-22
-22
-22
-18
-19
-19
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-0l
-0l
-0l
-
-0l
-
-(13)
-
-Fahrverbot
-bei
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
 Gewässern
+
+Tunnel
+
+510.710
+
+83
+
+2
+2
+2
+2
+2
+2
+2
+2
+
+2
+2
+2
+
+1950 DRUCKGASPACKUNGEN, entzündbar, ätzend
+
+1950 DRUCKGASPACKUNGEN, oxidierend
+
+1950 DRUCKGASPACKUNGEN, giftig
+
+1950 DRUCKGASPACKUNGEN, giftig, ätzend
+
+1950 DRUCKGASPACKUNGEN, giftig, entzündbar
+
+1950 DRUCKGASPACKUNGEN, giftig, entzündbar, ätzend
+
+1950 DRUCKGASPACKUNGEN, giftig, oxidierend
+
+1950 DRUCKGASPACKUNGEN, giftig, oxidierend, ätzend
+
+1954 VERDICHTETES GAS, ENTZÜNDBAR, N.A.G.
+1956 VERDICHTETES GAS, N.A.G.
+1971 METHAN, VERDICHTET
+oder ERDGAS, VERDICHTET, mit hohem Methangehalt
+
+(6)
+
+333 Liter
+1000 Liter
+333 Liter
+
+20 kg
+
+20 kg
+
+20 kg
+
+20 kg
+
+20 kg
+
+20 kg
+
+1000 kg
+
+20 kg
+
+(7)
+
+B/D
+E
+B/D
+
+3
+1
+3
+
+D
+
+D
+
+D
+
+D
+
+D
+
+E
+
+D
+
+(10)
+
+D
+
+(9)
+
+Tunnel
 
 Wasserschutz
 
 510.710
 
-91
+(11)
 
-III
-III
-
-DRUCKGASPACKUNGEN, giftig,
-oxidierend, ätzend
-
-VERDICHTETES GAS,
-ENTZÜNDBAR, N.A.G.
-
-VERDICHTETES GAS, N.A.G.
-
-METHAN, VERDICHTET oder
-2
-ERDGAS, VERDICHTET, mit hohem
-Methangehalt
-STICKSTOFF, TIEFGEKÜHLT,
-2
-FLÜSSIG
-PROPAN
-2
-ALKOHOLE, N.A.G.
-3
-ENTZÜNBARER FLÜSSIGER STOFF, 3
-N.A.G.
-
-1950
-
-1954
-
-1956
-
-1971
-
-1978
-1987
-1993
-
-1977
-
-DRUCKGASPACKUNGEN, giftig,
-oxidierend
-
-1950
-
-2
-
-2
-
-2
-
-2
-
-2
-
-DRUCKGASPACKUNGEN,
-giftig, entzündbar, ätzend
-
-1950
-
-(6)
-
-(7)
-
-2F
-F1
-F1
-
-3A
-
-1F
-
-1A
-
-2.1
-3
-3
-
-2.2
-
-2.1
-
-2.2
-
-333 kg
-1000 l
-1000 l
-
-1000 l
-
-333 l
-
-1000 l
-
-3
-1
-1
-
-1
-
-3
-
-1
-
-3
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
 
 50
 
 50
+
+50
+
+50
+
+50
+
+50
+
+1
 
 50
 
 (8)
 
-Multiplikator
-(9)
-
-NEM
-pro Schuss
+Multi- NEM
+plika- pro Schuss
+tor
 oder Stück
 in kg
 
@@ -15721,19 +12380,37 @@ zettel
 bei
 Alleingut
 
-5TFC 2.1 + 20 kg
-6.1
+2.1
 +8
-5TO 2.2 + 20 kg
-5.1
+5O
+2.2
++ 5.1
+5T
+2.2
 + 6.1
-5TOC 2.2 + 20 kg
-5.1
-+ 6.1 +
-8
+5TC 2.2
++ 6.1
++8
+5TF 2.1
++ 6.1
+5TFC 2.1
++ 6.1
++8
+5TO 2.2
++ 5.1
++ 6.1
+5TOC 2.2
++ 5.1
++ 6.1
++8
 1F
 2.1
-333 l
+1A
+2.2
+1F
+2.1
+
+5FC
 
 (5)
 
@@ -15747,236 +12424,254 @@ Alleingut
 
 Klasse Klassifizierungscode
 
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
 
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-Tunnel
+3090
 
-150 l
-150 l
-150 l
+II
 
-150 l
+84
 
-1000 l
+2837
+2923
+3084
 
-150 l
+II
+III
+I
 
-150 kg
-
-150 kg
-
-150 kg
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens
-
-15 + 16
-
-6+7
-+ 8 + 11
-+ 12
-6+7
-+8+
-11 + 12
-6 + 7 +8
-
-19
-
-19
-
-19
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-600 l
-13
-unbeschränkt 21 + 22
-unbeschränkt 21 + 22
-
-1000 l
-
-3000 l
-
-450 l
-
-1000 kg
-
-1000 kg
-
-1000 kg
-
-(11)
-
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-0l
-0l
-
-(13)
-
-Fahrverbot
-bei
-geschützten
-Gewässern
-
-Wasserschutz
-
-510.710
+III
+III
+II
 
 2059
-
 2076
 2079
 2208
-
 2582
 2672
 2789
-
-I
-
-II
-II
-III
-
-III
-III
-II
-
-2923
-
-3084
-
-III
-
-I
-
-92
-
-2837
-
-II
-
 2794
 
+STICKSTOFF, TIEFGEKÜHLT, FLÜSSIG
+PROPAN
+ALKOHOLE, N.A.G.
+ENTZÜNBARER FLÜSSIGER STOFF, N.A.G.
+SALPETERSÄURE, andere als rotrauchende, mit mindestens 65 %,
+aber höchstens 70 % Säure
+NITROCELLULOSE, LÖSUNG, ENTZÜNDBAR
+CRESOLE, FLÜSSIG
+DIETHYLENTRIAMIN
+CALCIUMHYPOCHLORIT, MISCHUNG, TROCKEN
+EISEN(III)CHLORID, LÖSUNG
+AMMONIAKLÖSUNG
+EISESSIG oder ESSIGSÄURE, LÖSUNG
+BATTERIEN (AKKUMULATOREN), NASS, GEFÜLLT MIT
+SÄURE, elektrische Sammler
+HYDROGENSULFATE, WÄSSERIGE LÖSUNG
+ÄTZENDER FESTER STOFF, GIFTIG, N.A.G.
+ÄTZENDER FESTER STOFF, ENTZÜNDEND (OXIDIEREND)
+WIRKEND, N.A.G.
+LITHIUM-METALL-BATTERIEN (einschliesslich Batterien aus
+Lithiumlegierungen)
+
+1977
+1978
+1987
+1993
 2031
 
+I
+II
+II
+III
+III
+III
 II
 
-SALPETERSÄURE, andere als rot8
-rauchende, mit mindestens 65 %, aber
-höchstens 70 % Säure
-NITROCELLULOSE, LÖSUNG, ENT- 3
-ZÜNDBAR
-CRESOLE, FLÜSSIG
-6.1
-DIETHYLENTRIAMIN
-8
-CALCIUMHYPOCHLORIT,
-5.1
-MISCHUNG, TROCKEN
-EISEN(III)CHLORID, LÖSUNG
-8
-AMMONIAKLÖSUNG
-8
-EISESSIG oder ESSIGSÄURE,
-8
-LÖSUNG
-BATTERIEN (AKKUMULATOREN), 8
-NASS, GEFÜLLT MIT SÄURE,
-elektrische Sammler
-HYDROGENSULFATE, WÄSSERIGE 8
-LÖSUNG
-ÄTZENDER FESTER STOFF, GIFTIG, 8
-N.A.G.
-ÄTZENDER FESTER STOFF,
-8
-ENTZÜNDEND (OXIDIEREND)
-WIRKEND, N.A.G.
-CO2
+(4)
 
-333 l
+(3)
 
-1000 kg
+(2)
 
-1000 l
-1000 l
-333 l
+(1)
 
-333 l
-333 l
-1000 kg
+9
 
-20 l
-
-8 + 5.1 20 kg
-
-8 + 6.1 1000 kg
-
-8
+M4
 
 C1
+CT2
+CO2
 
-8
-8
-8+3
+D
+TC1
+C7
+O2
+C1
+C5
+CF1
+C11
 
+3
 6.1
 8
 5.1
-
-3
-
+8
+8
+8
+8
+8
+8
 8
 
-CT2
+3A
+2F
+F1
+F1
+CO1
+
+2
+2
+3
+3
+8
+
+(5)
+
+Klasse Klassifizierungscode
+
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
+
+Gefahrgutdaten
+
+Organisation und Verwaltung
 
 (7)
 
-8 + 5.1 333 l
+20 Liter
+333 Liter
+333 Liter
+1000 kg
+1000 Liter
+1000 Liter
+333 Liter
+1000 kg
+
+9
+
+333 kg
+
+8
+333 Liter
+8 + 6.1 1000 kg
+8 + 5.1 20 kg
+
+3
+6.1
+8
+5.1
+8
+8
+8+3
+8
+
+2.2
+1000 Liter
+2.1
+333 kg
+3
+1000 Liter
+3
+1000 Liter
+8 + 5.1 333 Liter
 
 (6)
 
+3
+
+E
+
+E
+E
+E
+
+3
+1
 50
 
-1
+C/E
+B/D
+D/E
+D/E
+E
 
-3
+(10)
 
-1
+B
+D/E
+E
+E
+E
+E
+D/E
+E
 
-1
-1
-3
+(9)
 
-3
-3
-1
+Tunnel
+
+Wasserschutz
+
+0 Liter
+
+0 Liter
+0 Liter
+0 Liter
+
+0 Liter
+0 Liter
+0 Liter
+
+0 Liter
+0 Liter
+0 Liter
+
+(11)
+
+TunnelFahrverbot
+beschränkungs- bei
+code
+geschützten
+Gewässern
 
 50
+3
+3
+1
+1
+1
+3
+1
 
+1
+3
+1
+1
 3
 
 (8)
 
-Multiplikator
-(9)
-
-NEM
-pro Schuss
+Multi- NEM
+plika- pro Schuss
+tor
 oder Stück
 in kg
 
@@ -15986,196 +12681,132 @@ zettel
 bei
 Alleingut
 
-C11
-
-C1
-C5
-CF1
-
-TC1
-C7
-O2
-
-D
-
-CO1
-
-(5)
-
-(4)
-
-(2)
-
-(1)
-
-(3)
-
-Klasse Klassifizierungscode
-
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
-
-Gefahrgutdaten
-
-Organisation und Verwaltung
-
-Tunnel
-
-0 kg
-
-300 kg
-
-100 l
-
-unbeschränkt
-
-300 l
-300 l
-50 l
-
-100 l
-100 l
-300 kg
-
-5l
-
-50 l
-
-(10)
-
-Bewilligungsfrei
-in Mengen von
-höchstens
-
-4
-
-22
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-22
-
-50 kg
-
-4
-
-unbeschränkt 22
-
-1000 l
-
-22
-
-unbeschränkt 22
-unbeschränkt 22
-500 l
-4
-
-1000 l
-22
-1000 l
-22
-unbeschränkt 22
-
-50 l
-
-500 l
-
-(11)
-
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-0l
-
-0l
-0l
-0l
-
-0l
-0l
-
-0l
-
-0l
-
-(13)
-
-Fahrverbot
-bei
-geschützten
-Gewässern
-
-Wasserschutz
-
 510.710
 
-3253
-3264
+85
 
-3265
+II
 
-3271
-3295
+II
+II
+II
+
+III
 
 III
 III
 
-III
-
-II
 II
 
-93
-
-3175
-
-II
-
-3159
-
-3090
-
-II
-
-LITHIUM-METALL-BATTERIEN
+3091 LITHIUM-METALL-BATTERIEN IN AUSRÜSTUNGEN oder
 9
-(einschliesslich Batterien aus Lithiumlegierungen)
-1,1,1,2-TETRAFLUORETHAN
-2
-(GAS ALS KÄLTEMITTEL R 134a)
-FESTE STOFFE oder Gemische aus
+LITHIUM-METALL-BATTERIEN, MIT AUSRÜSTUNGEN
+VERPACKT (einschliesslich Batterien aus Lithiumlegierungen)
+3159 1,1,1,2-TETRAFLUORETHAN (GAS ALS KÄLTEMITTEL R 134a) 2
 4.1
-festen Stoffe (wie Präparate, Zubereitungen und Abfälle), die ENTZÜNDBARE
-FLÜSSIGE STOFFE mit einem Flammpunkt von höchstens 60 °C
-ENTHALTEN, N.A.G.
-DINATRIUMTRIOXOSILICAT
+3175 FESTE STOFFE oder Gemische aus festen Stoffe (wie Präparate,
+Zubereitungen und Abfälle), die ENTZÜNDBARE FLÜSSIGE
+STOFFE mit einem Flammpunkt von höchstens 60 °C ENTHALTEN,
+N.A.G.
+3253 DINATRIUMTRIOXOSILICAT
 8
-ÄTZENDER SAURER
+3264 ÄTZENDER SAURER ANORGANISCHER FLÜSSIGER STOFF, 8
+N.A.G.
 8
-ANORGANISCHER FLÜSSIGER
-STOFF, N.A.G.
-ÄTZENDER SAURER ORGANISCHER 8
-FLÜSSIGER STOFF, N.A.G.
-ETHER, N.A.G.
+3265 ÄTZENDER SAURER ORGANISCHER FLÜSSIGER STOFF,
+N.A.G.
+3271 ETHER, N.A.G.
 3
-KOHLENWASSERSTOFFE,
+3295 KOHLENWASSERSTOFFE, FLÜSSIG, N.A.G.
 3
-FLÜSSIG, N.A.G.
-F1
-F1
+3480 LITHIUM-IONEN-BATTERIEN (einschliesslich Lithium-Ionen9
+Polymer-Batterien)
+9
+3481 LITHIUM-IONEN-BATTERIEN IN AUSRÜSTUNGEN oder
+LITHIUM-IONEN-BATTERIEN, MIT AUSRÜSTUNGEN
+VERPACKT (einschliesslich Lithium-Ionen-Polymer-Batterien)
+
+II
+
+3
+3
+9
+9
+
+M4
+
+8
 
 C3
+F1
+F1
+M4
+
+8
+8
+
+2.2
+4.1
+
+2A
+F1
 
 C6
 C1
 
-F1
+9
 
-2A
+(6)
+
+333 kg
+
+333 Liter
+333 Liter
+333 kg
+
+1000 Liter
+
+1000 kg
+1000 Liter
+
+1000 Liter
+333 kg
+
+333 kg
+
+(7)
+
+3
+
+3
+3
+3
+
+1
+
+1
+1
+
+1
+3
+
+3
+
+(8)
+
+(9)
+
+Multi- NEM
+plika- pro Schuss
+tor
+oder Stück
+in kg
+
+Freigrenzenberechnung
+Gefahr- Freigrenze
+zettel
+bei
+Alleingut
 
 M4
 
@@ -16191,149 +12822,54 @@ M4
 
 Klasse Klassifizierungscode
 
-VerUN-Nr. Name und Beschreibung
-packungsgruppe
+Verpa- UN-Nr. Name und Beschreibung
+ckungsgruppe
 
 Gefahrgutdaten
 
 Militärischer Strassenverkehr
 
-3
-3
+Wasserschutz
 
-8
+E
 
-8
-8
+D/E
+D/E
+E
 
-4.1
+E
 
-2.2
+E
+E
 
-9
+C/E
+E
 
-(6)
-
-333 l
-333 l
-
-1000 l
-
-1000 kg
-1000 l
-
-333 kg
-
-1000 l
-
-20
-
-(7)
-
-3
-3
-
-1
-
-1
-1
-
-3
-
-1
-
-50
-
-(8)
-
-Multiplikator
-(9)
-
-NEM
-pro Schuss
-oder Stück
-in kg
-
-Freigrenzenberechnung
-Gefahr- Freigrenze
-zettel
-bei
-Alleingut
-
-Tunnel
-
-50 l
-5l
-
-300 l
-
-300 kg
-300 l
-
-100 kg
-
-1000 l
-
-100 kg
+E
 
 (10)
 
-Bewilligungsfrei
-in Mengen von
-höchstens
+0 Liter
+0 Liter
 
-6 + 10
+0 Liter
 
-22
-
-(12)
-
-Tunnel
-Sondervorschrift
-
-500 l
-50 l
-
-4 + 21
-4 + 21
-
-unbeschränkt 22
-
-unbeschränkt 22
-unbeschränkt 22
-
-unbeschränkt 22
-
-3000 l
-
-300 kg
+0 Liter
 
 (11)
 
-Bewilligungspflichtig in
-Mengen von
-höchstens
-
-0l
-0l
-
-0l
-
-0l
-
-(13)
-
-Fahrverbot
-bei
+TunnelFahrverbot
+beschränkungs- bei
+code
 geschützten
 Gewässern
 
-Wasserschutz
+Tunnel
 
 510.710
 
-94
+510.710
+
+86
 
 Organisation und Verwaltung
-
-510.710
