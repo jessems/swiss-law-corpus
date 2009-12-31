@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2009-10-21"
-source: "https://www.lexfind.ch/tolv/9927/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
-1
 
 Erlasstitel
 
 Verordnung
 zum Steuergesetz
 
-Verordnung
-zum Steuergesetz
+1
 
 SGS-Nr.
 
@@ -28,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 35.0784
+
+Verordnung
+zum Steuergesetz
 
 Erlass-Datum
 
@@ -40,14 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-21. Oktober 2009
+1. Januar 2010
 
 331.11
 
 Vom 13. Dezember 2005
 
 GS 35.0784
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 197 des Gesetzes vom 7. Februar 1974 1 über die Staats- und Gemeindesteuern (Steuergesetz), beschliesst:
 § 12
 Mietwert selbstgenutzter Liegenschaften (§ 27 ter Abs. 2 StG)
@@ -662,31 +660,6 @@ b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
 c. Aus- und W eiterbildung des Veranlagungspersonals.
 d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
 
-§ 141
-Vergütung für Veranlagung (§ 107a StG)
-Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
-der Steuererklärungen der Steuerperioden 2007 und 2008.
-§ 15
-
-Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
-Abs. 4 StG)
-1
-Die aufgrund des statistischen Zahlenmaterials der Jahre 1946 bis 1965 ermittelten Ertragswertlimiten für landwirtschaftlich genutzten Grund und Boden
-werden in folgende Zonenkategorien eingeteilt:
-a. Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
-Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen,
-Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen, Liestal,
-Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach, Schönenbuch, Sissach und Therwil;
-b. Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten,
-Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen,
-Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, W aldenburg, W intersingen,
-Ziefen und Zunzgen;
-
-1
-
-Fassung vom 13. November 2007 (GS 36.382), in Kraft seit 1. Januar 2008.
-
 11
 
 331.11
@@ -734,6 +707,20 @@ Weiden
 
 Rp.
 
+Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
+Abs. 4 StG)
+1
+Die aufgrund des statistischen Zahlenmaterials der Jahre 1946 bis 1965 ermittelten Ertragswertlimiten für landwirtschaftlich genutzten Grund und Boden
+werden in folgende Zonenkategorien eingeteilt:
+a. Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
+Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen,
+Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen, Liestal,
+Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach, Schönenbuch, Sissach und Therwil;
+b. Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten,
+Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen,
+Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, W aldenburg, W intersingen,
+Ziefen und Zunzgen;
+
 § 16
 Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
 Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
@@ -756,7 +743,18 @@ Unerschlossenes Land ausserhalb des generellen Kanalisationsprojektes, mit
 Bauverbot belegtes Land, Sonderfälle gewerblich oder industriell genutzten
 Landes mit extrem niedriger Ertragsintensität.
 
+1
+
 84 - 1.1.2010
+
+§ 141
+Vergütung für Veranlagung (§ 107a StG)
+Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
+der Steuererklärungen der Steuerperioden 2009 und 2010.
+§ 15
+
+Fassung vom 1. Dezember 2009 (GS 36.1276), in Kraft seit 1. Januar 2010.
 
 12
 
@@ -859,9 +857,9 @@ Kraftstationen, öffentlichen Zwecken dienende Gebäude
 13
 § 191
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
-Der Vergütungszins für das Kalenderjahr 2009 beträgt 1%.
+Der Vergütungszins für das Kalenderjahr 2010 beträgt 0.6%.
 2
-Der Verzugszins für das Kalenderjahr 2009 beträgt 5.0%.
+Der Verzugszins für das Kalenderjahr 2010 beträgt 5.0%.
 1
 
 § 202
@@ -898,7 +896,7 @@ Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen Gemeinden 
 2
 3
 
-Fassung vom 11. November 2008 (GS 36.807), in Kraft seit 1. Januar 2009.
+Fassung vom 10. November 2009 (GS 36.1229), in Kraft seit 1. Januar 2010.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 GS 25.585, SGS 331.11
 
