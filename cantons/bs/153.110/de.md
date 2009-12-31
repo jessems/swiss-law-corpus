@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.110"
 title: "Verordnung betreffend die Zuständigkeiten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20378/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4681"
 format: "pdf"
 ---
@@ -36,6 +36,8 @@ das Präsidialdepartement zuständig.
 b) Den Verkehr mit dem Regierungsrat gemäss § 50 Abs. 3 und die
 Zuteilung des erforderlichen Detektivpersonals gemäss § 51
 Abs. 4 besorgt das Justiz- und Sicherheitsdepartement.
+1a. Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 (SG 211.100)
+Adoptionsbehörde gemäss § 43 ist das Erziehungsdepartement.1a)
 2. Gesetz über die Vormundschaftsbehörde und den behördlichen Jugendschutz (SG 212.400)
 Der Vollzug des Gesetzes obliegt dem Departement für Wirtschaft,
 Soziales und Umwelt.
@@ -47,20 +49,21 @@ Das zuständige Departement für die geheime Überwachung gemäss
 §§ 86 Abs. 3 und 87 Abs. 1 ist das Justiz- und Sicherheitsdepartement.
 5. Grossratsbeschluss betreffend Festsetzung eines Überbauungsplanes, Erlass spezieller Bauvorschriften für das Areal Stadion St. Jakob
 zwischen St. Jakobs-Strasse, Gellertstrasse, Bahnareal und Birsstrasse (SG 730.150 Nr. 148)
-Die Festlegung der Anzahl der zusätzlichen Parkplätze gemäss
-Ziff. 2.6. lit. a obliegt dem Justiz- und Sicherheitsdepartement.
-
 1)
+1a)
 
 SG 153.100.
+§ 1 Ziff. 1a eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
 Regierung und Verwaltung
 
+Die Festlegung der Anzahl der zusätzlichen Parkplätze gemäss
+Ziff. 2.6. lit. a obliegt dem Justiz- und Sicherheitsdepartement.
 6. Grossratsbeschluss betreffend Erlass eines Bebauungsplans für das
 Areal Markthalle Steinentorberg, Viaduktstrasse, Innere Margarethenstrasse (SG 730.150 Nr. 173)
 Die Vereinbarung gemäss Ziff. 2.4. zwischen der Grundeigentümerin
@@ -179,7 +182,7 @@ SG 212.800.
 10)
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
@@ -309,7 +312,7 @@ SG 420.220.
 39)
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
@@ -435,7 +438,7 @@ SG 730.310.
 66)
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
@@ -570,7 +573,7 @@ SG 813.310.
 95)
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
@@ -690,7 +693,7 @@ SG 952.560.
 121)
 
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 153.110
 
@@ -720,4 +723,4 @@ Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der
 
 12
 
-Publiziert am 18. 3. 2009..
+Publiziert am 18. 3. 2009.
