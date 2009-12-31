@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système informatisé de gestion et d’indexation
 de dossiers et de personnes de l’Office fédéral de la police
 (Ordonnance IPAS)
-du 15 octobre 2008 (Etat le 1er janvier 2009)
+du 15 octobre 2008 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
@@ -268,10 +268,10 @@ Art. 7
 
 Communication de données
 
-Sous réserve des dispositions légales régissant le traitement des données signalétiques Interpol, Europol, N-SIS, la recherche de personnes disparues et les documents
-d’identité, fedpol peut, dans le cadre de l’entraide administrative, communiquer sur
-demande des informations enregistrées dans IPAS aux autorités suivantes, pour
-autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:
+1 Fedpol peut, dans le cadre de l’entraide administrative, communiquer sur demande
+
+des informations enregistrées dans IPAS aux autorités suivantes, pour autant que
+cela soit nécessaire à l’accomplissement de leurs tâches légales:2
 a.
 
 les autorités de police ou de poursuite pénale fédérales, cantonales et étrangères;
@@ -282,8 +282,11 @@ les bureaux centraux nationaux Interpol et le Secrétariat général d’Interpo
 
 c.
 
-les services de l’Office fédéral des migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 16 décembre 2005 sur le séjour et l’établissement des étrangers2 et la loi fédérale du 29 septembre 1952
-sur l’acquisition et la perte de la nationalité3;
+les services de l’Office fédéral des migrations compétents pour
+l’identification des requérants d’asile et des personnes à protéger, et pour
+l’accomplissement des tâches prévues par la loi fédérale du 16 décembre
+2005 sur le séjour et l’établissement des étrangers3 et la loi fédérale du 29
+septembre 1952 sur l’acquisition et la perte de la nationalité4;
 
 d.
 
@@ -296,9 +299,34 @@ les services compétents de l’Administration fédérale des douanes;
 f.
 
 les représentations de la Suisse à l’étranger compétentes pour la délivrance
-de visas.
+de visas;
+
+g.5 le Service de renseignement de la Confédération dans le cadre de ses activités selon la LMSI.
+2 Sont réservées les dispositions légales régissant le traitement des données signalé-
+
+tiques, les données Interpol, Europol, N-SIS et les données relatives à la recherche
+de personnes disparues et de documents d’identité perdus.6
+
+2
+3
+4
+5
+6
+
+4
+
+Nouvelle teneur selon le ch. II 16 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+RS 142.20
+RS 141.0
+Introduite par le ch. II 16 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Introduit par le ch. II 16 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+
+Ordonnance IPAS
 
 Art. 8
+
+361.2
 
 Modalités de la communication
 
@@ -308,19 +336,6 @@ portant sur l’utilisation doivent être respectées. Fedpol ne peut communique
 autorités étrangères visées à l’art. 7 des données concernant des demandeurs d’asile,
 des réfugiés ou des personnes provisoirement admises qu’après consultation de
 l’office fédéral compétent.
-
-2
-3
-
-4
-
-RS 142.20
-RS 141.0
-
-Ordonnance IPAS
-
-361.2
-
 2 Fedpol refuse la communication de données enregistrées dans IPAS si des intérêts
 
 prépondérants publics ou privés s’y opposent. Les données qui ne sont pas destinées
@@ -344,9 +359,9 @@ Durée de conservation des données
 1 Les données enregistrées dans IPAS en relation avec des données dactyloscopiques
 
 mémorisées dans le système automatique d’identification des empreintes digitales
-(O du 21 nov. 2001 sur le traitement des données signalétiques4) ou en relation avec
+(O du 21 nov. 2001 sur le traitement des données signalétiques7) ou en relation avec
 des profils d’ADN mémorisés dans le système d’information fondé sur les profils
-d’ADN (O du 3 déc. 2004 sur les profils d’ADN5) sont effacées en même temps que
+d’ADN (O du 3 déc. 2004 sur les profils d’ADN8) sont effacées en même temps que
 les données correspondantes stockées dans ces systèmes d’information.
 2 Lors de l’effacement de profils d’ADN, les autres données relatives à la personne
 
@@ -354,11 +369,9 @@ concernée, conservées dans IPAS, sont effacées si aucun autre matériel signa
 ne se rapporte à la même personne. Lorsque les autres données conservées dans
 IPAS ne peuvent pas être effacées, la note portant sur l’existence d’un profil d’ADN
 doit être effacée en même temps que le profil d’ADN.
-3 Le
+3 Le numéro de contrôle du processus est effacé lorsque la Confédération ne conser-
 
-numéro de contrôle du processus est effacé lorsque la Confédération ne
-conserve plus aucune donnée signalétique relative à la personne concernée.
-
+ve plus aucune donnée signalétique relative à la personne concernée.
 4 Les
 
 données des catégories Recherche de personnes disparues et Documents
@@ -368,21 +381,12 @@ conservées aussi longtemps que les personnes n’ont pas été trouvées, mais 
 tard jusqu’au moment où elles auraient atteint 99 ans.
 
 5 Les données de la catégorie Interpol sont effacées après dix ans.
-6 Les données de la catégorie Europol sont effacées conformément à l’art. 9, ch. 8,
 
-de l’Accord du 24 septembre 2004 entre la Suisse et l’Office européen de la police6.
-7 Les données saisies dans le N-SIS qui sont transmises à titre d’informations supplémentaires dans le cadre de la coopération avec d’autres Etats Schengen sont
-effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 20087.
-
-4
-5
-6
 7
+8
 
-RS 361.3
+RS 361.3. Actuellement " O sur le traitement des données signalétiques biométriques".
 RS 363.1
-RS 0.360.268.2
-RS 362.0
 
 5
 
@@ -390,6 +394,13 @@ RS 362.0
 
 Coordination et prestation de service de la police
 
+6 Les données de la catégorie Europol sont effacées conformément à l’art. 9, ch. 8,
+
+de l’Accord du 24 septembre 2004 entre la Suisse et l’Office européen de la police9.
+7 Les données saisies dans le N-SIS qui sont transmises à titre d’informations sup-
+
+plémentaires dans le cadre de la coopération avec d’autres Etats Schengen sont
+effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 200810.
 8 Les données qui figurent dans le système de gestion des affaires et des dossiers et
 
 ne présentent aucun lien avec d’autres catégories sont effacées après trois ans.
@@ -398,8 +409,8 @@ Art. 10
 Archivage
 
 Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des
-données8, la remise de données du système d’information aux Archives fédérales est
-régie par la loi fédérale du 26 juin 1998 sur l’archivage9.
+données (LPD)11, la remise de données du système d’information aux Archives
+fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage12.
 
 Section 4
 
@@ -410,32 +421,24 @@ Art. 11
 Droits des personnes concernées
 
 Le droit à la consultation, à la rectification et à la suppression des données est régi
-par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)10. L’art. 13 de l’ordonnance Interpol du 1er décembre 198611 est réservé
-s’agissant des données transmises par le canal Interpol. L’art. 7, ch. 5, de l’Accord
-du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police12
-est réservé s’agissant des données transmises par Europol. L’art. 49 de l’ordonnance
-N-SIS du 7 mai 200813 est réservé pour les données en relation avec un signalement
-dans le N-SIS. L’art. 8 LSIP est réservé pour l’inscription de données relevant de la
-compétence de la PJF dans le Système de gestion des affaires et des dossiers de
-fedpol.
+par les dispositions de la LPD13. L’art. 13 de l’ordonnance Interpol du 1er décembre
+198614 est réservé s’agissant des données transmises par le canal Interpol. L’art. 7,
+ch. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office
+européen de police15 est réservé s’agissant des données transmises par Europol.
+L’art. 49 de l’ordonnance N-SIS du 7 mai 200816 est réservé pour les données en
+relation avec un signalement dans le N-SIS. L’art. 8 LSIP est réservé pour
+l’inscription de données relevant de la compétence de la PJF dans le Système de
+gestion des affaires et des dossiers de fedpol.
 Art. 12
 
 Sécurité des données
 
 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
-loi fédérale sur la protection des données14, par l’ordonnance du 26 septembre 2003
-sur l’informatique dans l’administration fédérale15 ainsi que par les directives du CI
+loi fédérale sur la protection des données17, par l’ordonnance du 26 septembre 2003
+sur l’informatique dans l’administration fédérale18 ainsi que par les directives du CI
 du 27 septembre 2004 concernant la sécurité informatique dans l’administration
 fédérale.
-Art. 13
 
-Journalisation
-
-Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal.
-Les procès-verbaux de journalisation sont conservés durant un an.
-
-8
 9
 10
 11
@@ -443,19 +446,33 @@ Les procès-verbaux de journalisation sont conservés durant un an.
 13
 14
 15
+16
+17
+18
 
 6
 
+RS 0.362.2
+RS 362.0
 RS 235.1
 RS 152.1
 RS 235.1
 RS 351.21
-RS 0.360.268.2
+RS 0.362.2
 RS 362.0
 RS 235.11
 RS 172.010.58
 
 Ordonnance IPAS
+
+Art. 13
+
+361.2
+
+Journalisation
+
+Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal.
+Les procès-verbaux de journalisation sont conservés durant un an.
 
 Section 5
 
@@ -465,16 +482,14 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-361.2
-
-L’ordonnance IPAS du 21 novembre 200116 est abrogée.
+L’ordonnance IPAS du 21 novembre 200119 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2008.
 
-16
+19
 
 [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945]
 
@@ -727,11 +742,11 @@ Remarques (questions et réponses liées à l’affaire)
 
 6.
 
-Mesures17
+Mesures20
 
 7.
 
-Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)18
+Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)21
 
 8.
 
@@ -739,8 +754,8 @@ Remarques particulières
 
 Système de gestion des affaires et des dossiers de fedpol
 
-17
-18
+20
+21
 
 10
 
@@ -750,13 +765,15 @@ Processus (nom, description du processus; date et nom d’utilisateur)
 
 2.
 
-Dossier (numéro, type, catégorie et description du dossier; date d’établissement, remarques et nom d’utilisateur)
+Dossier (numéro, type, catégorie et description du dossier; date
+d’établissement, remarques et nom d’utilisateur)
 
 3.
 
 Communication (numéro, type et genre de communication; connexion avec
-le système principal ou un autre système d’information; date et lieu d’entrée/de sortie; expéditeur/destinataire, description succincte de l’annonce;
-délais; nom d’utilisateur et date d’établissement)
+le système principal ou un autre système d’information; date et lieu
+d’entrée/de sortie; expéditeur/destinataire, description succincte de
+l’annonce; délais; nom d’utilisateur et date d’établissement)
 
 4.
 
@@ -797,7 +814,7 @@ Objets (numéro, type, remarques)
 
 12
 
-19
+22
 
 INTERPOL
 
@@ -808,96 +825,96 @@ NSIS
 RECHERCHE
 DISPARUS
 
-G
-A
-A
-
-G
-
-A
-
-G
-
-G
-A
-
-G
-
-A
-
-G
-
-G
-A
-G
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-A
-
-G
-G
-A
-
 DOC. D’IDENTITE
 
+G
+A
+A
+
+G
+
+A
+
+G
+
+G
+A
+
+G
+
+A
+
+G
+
+G
+A
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+A
+
+G
+G
+A
+
 A
 
 G
@@ -912,13 +929,15 @@ G
 G
 A
 
-361.2
-
 G
 G
 A
 
 A
+
+D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
+
+AFIS-ADN
 
 –
 
@@ -930,14 +949,13 @@ A
 
 GAD
 
-Annexe 219
+Annexe 222
 (art. 6, al. 2)
 
-D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
+361.2
 
-AFIS-ADN
-
-Nouvelle teneur selon le ch. I de l'annexe de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 16 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
+(RS 121.1).
 
 Division nationale Systèmes de police
 Division AFIS-ADN
@@ -1408,19 +1426,18 @@ G
 
 15
 
-Etat-major
 Lutte contre le terrorisme
 Extrémisme
 Service de renseignements
 Non-prolifération
-Division Opérations
-Commissariat ED-B
-Commissariat CENTRE
-Commissariat OUED-B
-Division Gestion des informations et cybercriminalité
-Section Analyse préliminaire
-
-Service d’analyse et de prévention
+Opérations intérieur
+OPSEC et Sécurité
+Senseurs transversaux
+Saisie de données et triage
+OSINT
+Service des étrangers
+Analyse
+ComCenter
 
 NSIS
 
@@ -1477,19 +1494,6 @@ G
 G
 G
 G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
 G
 
 G
@@ -1502,22 +1506,11 @@ G
 G
 G
 G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
 G
 G
 
 G
-
+G
 G
 G
 G
@@ -1530,7 +1523,33 @@ G
 G
 
 G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
 G
 G
 G
@@ -1545,6 +1564,8 @@ G
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
 AFIS-ADN
+
+Service de renseignement de la Confédération
 
 Département fédéral de la défense, de la protection de la population et des sports
 
@@ -1560,7 +1581,7 @@ Système informatisé de gestion et d’indexation
 de dossiers et de personnes de l’Office fédéral de la police
 
 –
-
+–
 –
 –
 –
@@ -1595,29 +1616,23 @@ AF
 CO
 GAD
 
+Centre fédéral de situation
+
+AFIS-ADN
+
 INTERPOL
 
 EUROPOL
 
-G
-G
-G
-G
-G
-G
+NSIS
+
+RECHERCHE
+DISPARUS
+
+DOC. D’IDENTITE
 
 G
-G
-G
-G
-G
-G
 
-G
-G
-G
-G
-G
 G
 
 Catégorie «AFIS-ADN»
@@ -1632,51 +1647,18 @@ Affaires
 Contenu
 Système de gestion des affaires et des dossiers de fedpol
 
-Section Open Source Intelligence (OSINT)
-Commissariat Signal Intelligence (SIGINT)
-Section Offices centraux
-Division Analyse
-Service des étrangers
-Centre fédéral de situation
-
-AFIS-ADN
-
-NSIS
-
-RECHERCHE
-DISPARUS
-
-DOC. D’IDENTITE
-
-G
-G
-G
-G
-G
 G
 
 G
-G
-G
-G
-G
-G
 
 G
-G
-G
-G
-G
+
 G
 
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
 Coordination et prestation de service de la police
 
-–
-–
-–
-–
 –
 
 GAD
