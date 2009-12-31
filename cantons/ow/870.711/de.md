@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.711"
 title: "Ausführungsbestimmungen über die Beiträge in der familienergänzenden Kinderbetreuung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/69735/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/69736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13671"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ausführungsbestimmungen
 über die Beiträge in der familienergänzenden
 Kinderbetreuung
 vom 8. Januar 20081
-
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 4 Absatz 1 des Gesetzes über die familienergänzende
 Kinderbetreuung vom 29. November 20072,
@@ -38,12 +37,12 @@ b. Tagesfamilie
 
 Der Norm-Stundenansatz für die Entschädigung der Tagesfamilie beträgt
 Fr. 10.– je Kind.
-Art. 4
+Art. 43
 
 Beiträge
-a. an Kindertagesstätte
+a. an Kindertagesstätten
 
-Die Beiträge an die Kosten der Kindertagesstätte berechnen sich je Kind
+Die Beiträge an die Kosten der Kindertagesstätten berechnen sich je Kind
 und Tag wie folgt:
 Tarifstufen
 
@@ -84,26 +83,6 @@ Fr.
 Fr.
 
 Fr.
-
-bis - 34 000
-34 001 - 37 000
-37 001 - 40 000
-40 001 - 43 000
-43 001 - 46 000
-46 001 - 49 000
-49 001 - 52 000
-52 001 - 55 000
-55 001 - 58 000
-58 001 - 60 000
-60 001 - 62 000
-62 001 - 64 000
-64 001 - 66 000
-66 001 - 69 000
-69 001 - 72 000
-72 001 - 75 000
-75 001 - 78 000
-78 001 - 81 000
-81 001 - 84 000
 
 11.00
 15.60
@@ -165,15 +144,35 @@ bis - 34 000
 11.35
 0
 
+bis - 24 000
+24 001 - 27 000
+27 001 - 30 000
+30 001 - 33 000
+33 001 - 36 000
+36 001 - 39 000
+39 001 - 42 000
+42 001 - 45 000
+45 001 - 48 000
+48 001 - 50 000
+50 001 - 52 000
+52 001 - 54 000
+54 001 - 56 000
+56 001 - 59 000
+59 001 - 62 000
+62 001 - 65 000
+65 001 - 68 000
+68 001 - 71 000
+ab 71 001
+
 AB über die Beiträge in der familienergänzenden Kinderbetreuung
 
-Art. 5
+Art. 54
 
 870.711
 
 b. an Tagesfamilien
 
-Die Beiträge an die Kosten der Tagesfamilie berechnen sich je Kind und je
+Die Beiträge an die Kosten der Tagesfamilien berechnen sich je Kind und je
 Stunde wie folgt:
 Tarifstufen
 
@@ -276,25 +275,25 @@ Fr.
 1.00
 0
 
-bis - 34 000
-34 001 - 37 000
-37 001 - 40 000
-40 001 - 43 000
-43 001 - 46 000
-46 001 - 49 000
-49 001 - 52 000
-52 001 - 55 000
-55 001 - 58 000
-58 001 - 60 000
-60 001 - 62 000
-62 001 - 64 000
-64 001 - 66 000
-66 001 - 69 000
-69 001 - 72 000
-72 001 - 75 000
-75 001 - 78 000
-78 001 - 81 000
-ab 81 001
+bis - 24 000
+24 001 - 27 000
+27 001 - 30 000
+30 001 - 33 000
+33 001 - 36 000
+36 001 - 39 000
+39 001 - 42 000
+42 001 - 45 000
+45 001 - 48 000
+48 001 - 50 000
+50 001 - 52 000
+52 001 - 54 000
+54 001 - 56 000
+56 001 - 59 000
+59 001 - 62 000
+62 001 - 65 000
+65 001 - 68 000
+68 001 - 71 000
+ab 71 001
 Herabgesetzter Tarif
 
 Wird aus einer Familie mehr als ein Kind in einer Kindertagesstätte oder
@@ -317,6 +316,11 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 
 1
 2
+3
+4
 
-ABl 2008, 55
+ABl 2008, 55; geändert durch Nachtrag vom 9. Dezember 2009, in Kraft seit 1. Januar
+2010 (ABl 2009, 2163 und 2259)
 870.7
+Fassung von Art. 4 gemäss Nachtrag vom 9. Dezember 2009
+Fassung von Art. 5 gemäss Nachtrag vom 9. Dezember 2009
