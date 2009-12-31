@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Verordnung vom 9. April 1997 über elektrische Niederspannungserzeugnisse (NEV)"
 short: "NEV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.26
 
 (NEV)
-vom 9. April 1997 (Stand am 1. Januar 2008)
+vom 9. April 1997 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -41,7 +41,7 @@ Gleichspannung (Niederspannungserzeugnisse).
 zialerlassen geregelt ist.
 3 Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verord-
 
-nung vom 9. April 19974 über die elektromagnetische Verträglichkeit.
+nung vom 18. November 20094 über die elektromagnetische Verträglichkeit.5
 Art. 2
 
 Inverkehrbringen
@@ -53,9 +53,6 @@ Schweiz.
 2 Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Niederspannungs-
 
 erzeugnissen zu gewerblichen Zwecken im eigenen Betrieb, falls zuvor kein Inverkehrbringen nach Absatz 1 stattgefunden hat.
-3 Nicht als Inverkehrbringen gilt die Übertragung zur Durchführung von Funktions-
-
-oder Sicherheitstests, zur Weiterbearbeitung oder zum Export.
 
 AS 1997 1016
 1
@@ -66,13 +63,19 @@ SR 819.1
 SR 946.51
 4
 SR 734.5
+5
+Fassung gemäss Anhang 3 Ziff. II 4 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (SR 734.5).
 
 1
 
 734.26
-Art. 3
 
 Energie
+
+3 Nicht als Inverkehrbringen gilt die Übertragung zur Durchführung von Funktions-
+
+oder Sicherheitstests, zur Weiterbearbeitung oder zum Export.
+Art. 3
 
 Sicherheit
 
@@ -87,7 +90,11 @@ Grundlegende Anforderungen
 
 1 Niederspannungserzeugnisse zur Verwendung mit einer Nennspannung zwischen
 
-50 V und 1000 V Wechselspannung oder zwischen 75 V und 1500 V Gleichspannung dürfen nur in Verkehr gebracht werden, wenn sie den grundlegenden Anforderungen nach Anhang I der EG-Richtlinie 73/23 vom 19. Februar 19735 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend elektrische Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen (Niederspannungsrichtlinie) entsprechen.
+50 V und 1000 V Wechselspannung oder zwischen 75 V und 1500 V Gleichspannung dürfen nur in Verkehr gebracht werden, wenn sie den grundlegenden Anforderungen nach Anhang I der Richtlinie 2006/95/EG des Europäischen Parlaments und
+des Rates vom 12. Dezember 20066 zur Angleichung der Rechtsvorschriften der
+Mitgliedstaaten betreffend elektrische Betriebsmittel zur Verwendung innerhalb
+bestimmter Spannungsgrenzen (kodifizierte Fassung; Niederspannungsrichtlinie)
+entsprechen.7
 2 Ausgenommen sind Erzeugnisse und Bereiche, die in Anhang II der Niederspan-
 
 nungsrichtlinie aufgeführt sind.
@@ -95,46 +102,41 @@ Art. 5
 
 Technische Normen
 
-1 Das Bundesamt für Energie6 (Bundesamt) bezeichnet im Einvernehmen mit dem
+1 Das Bundesamt für Energie8 (Bundesamt) bezeichnet im Einvernehmen mit dem
 
-Staatssekretariates für Wirtschaft (SECO)7 und, soweit Niederspannungserzeugnisse
+Staatssekretariat für Wirtschaft (SECO)9 und, soweit Niederspannungserzeugnisse
 für den militärischen Einsatzbereich betroffen sind, mit den zuständigen Stellen des
-Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport8
+Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport10
 die technischen Normen, welche geeignet sind, die grundlegenden Anforderungen
 zu konkretisieren.
 2 Soweit möglich bezeichnet es international harmonisierte Normen.
 3 Das Bundesamt kann unabhängige schweizerische Normenorganisationen beauf-
 
 tragen, technische Normen zu schaffen.
-4 Die bezeichneten technischen Normen werden mit Titel sowie Fundstelle im Bun-
-
-desblatt veröffentlicht9.
-5
 
 6
 7
 8
 9
+10
 
 2
 
-ABl. Nr. L 77 vom 26.3.1973, S. 29, geändert durch die Richtlinie 93/68 vom 14.6.1993
-(ABl. Nr. L 220/1 vom 30.8.1993). Der Text der Richtlinie kann nach der Gebührenverordnung EDMZ vom 21. Dezember 1994 (SR 172.041.11) bei der
-Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, oder beim
-Schweizerischen Informationszentrum für technische Regeln (switec),
-Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
+ABl. L 374 vom 27.12.2006, S. 10; abrufbar unter http://eur-lex-europa.eu
+Fassung gemäss Anhang 3 Ziff. II 4 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (SR 734.5).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Bezeichnung gemäss nicht veröffentlichtem BB vom 19. Dez. 1997.
 Bezeichnung gemäss nicht veröffentlichtem BB vom 19. Dez. 1997.
-Die Listen der Titel der bezeichneten Normen und deren Texte können bei switec bezogen
-werden.
 
 Elektrische Niederspannungserzeugnisse
 
-Art. 6
-
 734.26
+
+4 Die bezeichneten technischen Normen werden mit Titel sowie Fundstelle im Bun-
+
+desblatt veröffentlicht11.
+Art. 6
 
 Konformitätserklärung
 
@@ -181,8 +183,7 @@ kehrbringer nachweisen können, dass die grundlegenden Anforderungen auf andere
 Weise eingehalten werden.
 3 Der Inverkehrbringer muss technische Unterlagen zur Verfügung halten, welche es
 
-der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden
-Anforderungen zu überprüfen.
+der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden Anforderungen zu überprüfen.
 Art. 8
 
 Technische Unterlagen
@@ -192,7 +193,18 @@ Technische Unterlagen
 Englisch abgefasst sein und folgende Angaben enthalten:
 a.
 
+11
+
 eine allgemeine Beschreibung des Erzeugnisses;
+
+Die Listen der Titel der bezeichneten Normen und deren Texte können bei switec bezogen
+werden.
+
+3
+
+734.26
+
+Energie
 
 b.
 
@@ -203,16 +215,10 @@ c.
 die Beschreibungen und Erläuterungen, die zum Verständnis der genannten
 Zeichnungen und Pläne sowie der Funktionsweise der Erzeugnisse erforderlich sind;
 
-3
-
-734.26
-
-Energie
-
 d.
 
-eine Liste der ganz oder teilweise angewandten Normen sowie eine
-Beschreibung der zur Erfüllung der grundlegenden Anforderungen gewählten Lösungen, soweit die bezeichneten Normen nicht angewandt wurden;
+eine Liste der ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung der grundlegenden Anforderungen gewählten
+Lösungen, soweit die bezeichneten Normen nicht angewandt wurden;
 
 e.
 
@@ -241,8 +247,8 @@ nungsrichtlinie fallen oder die in Anhang II der Niederspannungsrichtlinie aufge
 der Technik entsprechen.
 2 Als anerkannte Regeln der Technik gelten insbesondere die international harmoni-
 
-sierten Normen von IEC10 und CENELEC11, und wo solche fehlen, schweizerische
-Normen12.
+sierten Normen von IEC12 und CENELEC13, und wo solche fehlen, schweizerische
+Normen14.
 3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
 
 Normen oder allfällige technische Weisungen zu berücksichtigen.
@@ -256,15 +262,10 @@ muss nachweisen können, dass es den anerkannten Regeln der Technik entspricht.
 2 Für Niederspannungserzeugnisse mit einer Betriebsspannung unter 50 V Wechsel-
 
 spannung oder unter 75 V Gleichspannung und einem Betriebsstrom unter 2 A ist
-der Nachweis nur dann zu erbringen, wenn ihre besondere Funktion oder ihre
-besonderen Einsatzbedingungen Personen oder Sachen gefährden können.
-3 Der Hersteller, sein in der Schweiz niedergelassener Vertreter oder der inländische
-
-Inverkehrbringer muss durch Angaben auf dem Niederspannungserzeugnis, der Verpackung oder den dazugehörigen Dokumenten einfach und unverwechselbar identifiziert werden können.
-
-10
-11
+der Nachweis nur dann zu erbringen, wenn ihre besondere Funktion oder ihre besonderen Einsatzbedingungen Personen oder Sachen gefährden können.
 12
+13
+14
 
 4
 
@@ -277,12 +278,16 @@ Elektrische Niederspannungserzeugnisse
 
 734.26
 
+3 Der Hersteller, sein in der Schweiz niedergelassener Vertreter oder der inländische
+
+Inverkehrbringer muss durch Angaben auf dem Niederspannungserzeugnis, der Verpackung oder den dazugehörigen Dokumenten einfach und unverwechselbar identifiziert werden können.
+
 3. Abschnitt: Freiwilliges Sicherheitszeichen
 Art. 11
 
 Grundsatz
 
-Wer ein elektrisches Erzeugnis13 mit dem freiwilligen Sicherheitszeichen (Art. 16)
+Wer ein elektrisches Erzeugnis15 mit dem freiwilligen Sicherheitszeichen (Art. 16)
 in Verkehr bringen will, braucht eine Bewilligung der Kontrollstelle.
 Art. 12
 
@@ -290,7 +295,7 @@ Voraussetzungen für die Bewilligung
 
 1 Die Bewilligung wird erteilt, wenn der Hersteller, sein in der Schweiz niedergelas-
 
-sener Vertreter oder der Inverkehrbringer nachweist, dass das Erzeugnis14 den
+sener Vertreter oder der Inverkehrbringer nachweist, dass das Erzeugnis16 den
 Anforderungen von Artikel 4 beziehungsweise von Artikel 9 entspricht.
 2 Der Antrag auf Bewilligung muss enthalten:
 
@@ -305,7 +310,7 @@ Daten;
 
 c.
 
-den Nachweis der elektromagnetischen Verträglichkeit nach den Bestimmungen der Verordnung vom 9. April 199715 über die elektromagnetische
+den Nachweis der elektromagnetischen Verträglichkeit nach den Bestimmungen der Verordnung vom 9. April 199717 über die elektromagnetische
 Verträglichkeit;
 
 d.
@@ -325,8 +330,27 @@ Prüf- und Konformitätsbewertungsstellen
 stellen, müssen:
 a.
 
+15
+16
+17
+18
+
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199616 akkreditiert sein;
+199618 akkreditiert sein;
+
+Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
+Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (SR 734.25).
+Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
+Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (SR 734.25).
+[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 2. AS 2009 6243 Anhang 3
+Ziff. I]
+SR 946.512
+
+5
+
+734.26
+
+Energie
 
 b.
 
@@ -341,25 +365,7 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 
 beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifikation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
 THG).
-
-13
-14
-15
-16
-
-Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
-Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (SR 734.25).
-Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
-Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (SR 734.25).
-SR 734.5
-SR 946.512
-
-5
-
-734.26
 Art. 14
-
-Energie
 
 Geltungsdauer der Bewilligung
 
@@ -398,23 +404,22 @@ erfüllen.
 
 unterliegen Niederspannungserzeugnisse hinsichtlich dieser Umbauten oder Erneuerungen den Bestimmungen über das Inverkehrbringen neuer Erzeugnisse.
 
+6
+
+Elektrische Niederspannungserzeugnisse
+
+734.26
+
 4. Kapitel: Ausstellungen und Vorführungen
 Art. 18
 Niederspannungserzeugnisse, welche die Voraussetzungen für das Inverkehrbringen
 nicht erfüllen, dürfen ausgestellt oder vorgeführt werden, wenn:
 a.
 
-6
-
-deutlich darauf hingewiesen wird, dass die Erfüllung der gesetzlichen
-Anforderungen nicht nachgewiesen ist und die Niederspannungserzeugnisse
+deutlich darauf hingewiesen wird, dass die Erfüllung der gesetzlichen Anforderungen nicht nachgewiesen ist und die Niederspannungserzeugnisse
 deshalb noch nicht in Verkehr gebracht werden dürfen;
 
-Elektrische Niederspannungserzeugnisse
-
 b.
-
-734.26
 
 die notwendigen Massnahmen zum Schutz von Personen und Sachen getroffen worden sind.
 
@@ -463,7 +468,12 @@ Anforderungen nicht entspricht, so trägt der Inverkehrbringer die Kosten der Ü
 
 ger Gelegenheit zur Stellungnahme. Für die Überprüfung ist der Kontrollstelle ein
 Niederspannungserzeugnis ihrer Wahl entschädigungslos zur Verfügung zu stellen.
+7
+
+734.26
 Art. 21
+
+Energie
 
 Massnahmen
 
@@ -474,18 +484,11 @@ verletzt sind, so verfügt die Kontrollstelle die geeigneten Massnahmen.
 
 Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die Einziehung
 verfügen sowie die von ihr getroffenen Massnahmen veröffentlichen.
-
-7
-
-734.26
-
-Energie
-
 3 Die Kontrollstelle ist zuständig für die Gewährung der internationalen Amtshilfe
 
 im Rahmen von Artikel 22 THG.
 
-6. Kapitel: Gebühren und Strafbestimmungen17
+6. Kapitel: Gebühren und Strafbestimmungen19
 Art. 22
 
 Gebühren
@@ -493,7 +496,7 @@ Gebühren
 Für Verfügungen im Zusammenhang mit der Kontrolle von Niederspannungserzeugnissen erhebt die Kontrollstelle eine Gebühr nach den Bestimmungen der für
 sie anwendbaren Gebührenordnung. Diese Regelung findet sinngemäss auch auf das
 freiwillige Sicherheitszeichen Anwendung.
-Art. 2318
+Art. 2320
 Art. 24
 
 Strafbestimmung
@@ -502,16 +505,16 @@ Wer vorsätzlich oder fahrlässig das freiwillige Sicherheitszeichen ohne Bewill
 verwendet, wird nach Artikel 55 EleG bestraft.
 
 7. Kapitel: Schlussbestimmungen
-Art. 2519
+Art. 2521
 Art. 26
 
 Inkrafttreten
 
 Die Verordnung tritt am 1. Mai 1997 in Kraft.
 
-17
-18
 19
+20
+21
 
 8
 
@@ -526,32 +529,32 @@ Elektrische Niederspannungserzeugnisse
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Verordnung vom 7. Dezember 199220 über elektrische
+1. Die Verordnung vom 7. Dezember 199222 über elektrische
 Niederspannungserzeugnisse wird aufgehoben.
-2. Die Schwachstromverordnung vom 30. März 199421
+2. Die Schwachstromverordnung vom 30. März 199423
 wird wie folgt geändert:
 Art. 2 Bst. d
-...
+…
 
-3. Die Starkstromverordnung vom 30. März 199422
+3. Die Starkstromverordnung vom 30. März 199424
 wird wie folgt geändert:
 Art. 2 Bst. d
-...
+…
 
-4. Die Verordnung vom 26. Juni 199123 über das Plangenehmigungsverfahren für Starkstromanlagen wird wie folgt geändert:
+4. Die Verordnung vom 26. Juni 199125 über das Plangenehmigungsverfahren für Starkstromanlagen wird wie folgt geändert:
 Art. 1 Abs. 2 Bst. b
-...
+…
 
-5. Die Verordnung vom 5. Dezember 199424 über die elektrischen
+5. Die Verordnung vom 5. Dezember 199426 über die elektrischen
 Anlagen von Bahnen wird wie folgt geändert:
 Art. 2 Bst. h
-...
+…
 
-20
-21
 22
 23
 24
+25
+26
 
 [AS 1992 2504]
 SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
