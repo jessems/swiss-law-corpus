@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.13"
 title: "Verordnung über Massnahmen gegen Gewalt bei Sportveranstaltungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29922/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6249"
 format: "pdf"
 ---
@@ -71,40 +71,14 @@ stattgefunden hat oder stattfinden könnte).
 3 Die Kantonspolizei ist verantwortlich für die Weitergabe von
 persönlichen Daten an die Organisatoren von Sportveranstaltungen in der
 Schweiz (Art. 24a Abs.8 BWIS und Art. 21k VWIS).
-Art. 4
-Rayonverbot (Art. 24b BWIS)
-Das Rayonverbot wird von einem Polizei-Offizier der Kantonspolizei
-angeordnet.
-Art. 5
+Art. 4 bis 6 1)
+1) gültig bis zum 31.12.2009 (vgl. Art. 9 Abs. 2).
 
-Meldeauflage (Art. 24d BWIS)
-
-1 Die Meldeauflage wird von einem Polizei-Offizier der Kantonspolizei
-
-angeordnet.
-
-2 Die Kantonspolizei bestimmt den betreffenden Polizeiposten und setzt
-
-die Meldezeiten fest.
-
-Art. 6
-Polizeigewahrsam (Art. 24e BWIS)
-1 Der Oberamtmann entscheidet nach Anhören eines Polizei-Offiziers über
-den Polizeigewahrsam.
-2 Die Modalitäten des Polizeigewahrsams sind in der Strafprozessordnung,
-die sinngemäss gilt, festgelegt.
 Art. 7
 Rechtsmittel
 Die Entscheide der Kantonspolizei und des Oberamtmannes können
 gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
 angefochten werden.
-
-2
-
-Massnahmen gegen Gewalt bei Sportveranstaltugen – V
-
-550.13
-
 Art. 8
 Übergangsbestimmungen
 1 Die Kantonspolizei bezeichnet bis zum 30. Juni 2007 die Orte, wo grosse
@@ -113,12 +87,9 @@ Sportveranstaltungen regelmässig stattfinden, und die zugehörigen Rayons
 2 Sie teilt diese Informationen dem Dienst der Bundesverwaltung für
 Analyse und Prävention zusammen mit einem Plan mit.
 Art. 9
-
 Inkrafttreten
-
 1 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 2 Die Bestimmungen der Artikel 4, 5 und 6 gelten bis zum 31. Dezember
-
 2009.
 
-3
+2
