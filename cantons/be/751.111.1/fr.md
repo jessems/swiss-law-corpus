@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/106939/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/106957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -812,11 +812,9 @@ Art. 46
 Approbation du règlement communal et du plan du périmètre
 1 Le conseil communal adresse le règlement communal et les projets de plan du périmètre et de registre des
 
-membres au préfet pour que l’Office des ponts et chaussées [Teneur du 29. 10. 2008] les approuve. Il y joint les
-oppositions et ses propositions ainsi que le projet de règlement de la corporation.
-2 Le préfet transmet ces documents, accompagnés de ses propositions, à l’Office des ponts et chaussées [Teneur
-
-du 29. 10. 2008].
+membres à la Direction des travaux publics, des transports et de l’énergie pour approbation. [Teneur du 14. 10. 2009]
+Il y joint les oppositions et ses propositions ainsi que le projet de règlement de la corporation.
+2 La commune transmet une copie de ces documents à la préfecture. [Teneur du 14. 10. 2009]
 3 L’Office des ponts et chaussées contrôle la licéité et l’opportunité du règlement communal et du projet de plan du
 
 périmètre et il met le registre des membres au point. Il consulte pour ce faire l’Office des affaires communales et de
@@ -834,6 +832,7 @@ constitution de la corporation de digues.
 7 ... [Abrogé le 29. 10. 2008]
 
 Art. 47
+
 Effets du plan du périmètre et du registre des membres
 1 Le plan du périmètre approuvé et le registre des membres mis au point désignent les propriétaires d'immeubles et
 
@@ -902,10 +901,10 @@ et de la corporation.
 
 périmètre. Pour être adoptée, la modification du périmètre doit être approuvée par les deux assemblées. La nouvelle
 assemblée statue ensuite sur la modification du règlement de la corporation.
-
 4 Les modifications sont soumises à l'approbation de l’Office des ponts et chaussée qui consulte l’Office des affaires
 
 communales et de l’organisation du territoire. [Teneur du 29. 10. 2008]
+
 5 ... [Abrogé le 29. 10. 2008]
 
 3. Dissolution de la corporation de digues
@@ -965,6 +964,7 @@ des ponts et chaussées [Teneur du 29. 10. 2008] .
 2 Si le délai n'est pas respecté, l’Office des ponts et chaussées [Teneur du 29. 10. 2008] peut impartir un nouveau
 
 délai, éventuellement sous commination d'adaptation d'office.
+
 Art. 58
 2. Adaptation des prescriptions dans les communes avec corporations de digues (art. 61 LAE)
 2.1 Principe
@@ -1113,6 +1113,7 @@ riveraine, courbe
 5m
 
 Annexes II à III [Abrogées le 22. 8. 2001]
+
 Annexe IV [ Abrogée le 22. 2. 1995]
 Annexe V [Annexe introduite le 26. 2. 1997]
 Quote-parts des communes riveraines et bénéficiaires aux frais d'entretien du réseau des canaux de la Ire et
@@ -1197,3 +1198,6 @@ ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des tr
 (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 24.6.2009 O
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée; en vigueur
+dès le 1. 1. 2010
