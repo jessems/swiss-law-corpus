@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 3, 102 capoverso 1bis e 150 capoverso 1 della legge
@@ -155,9 +155,10 @@ c.
 l’attribuzione completa o parziale degli elementi della struttura all’esercito
 attivo o alla riserva.
 
-3 Sono Grandi Unità le brigate, le regioni territoriali, le formazioni d’addestramento
+3 Le brigate, le regioni territoriali, le formazioni d’addestramento e la Sicurezza
 
-e la Sicurezza militare.5
+militare sono Grandi Unità; le regioni della polizia militare sono corpi di truppa e i
+distaccamenti sono unità di truppa.5
 4 Il DDPS disciplina le subordinazioni particolari dei corpi di truppa e delle forma-
 
 zioni nei settori dell’istruzione e degli affari concernenti il personale.
@@ -212,7 +213,8 @@ della presente ordinanza.
 6
 7
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5047).
+Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6499).
 RS 321.0
 RS 172.220.1
 
@@ -259,7 +261,7 @@ Appendice10
 10
 
 La presente appendice, e le sue modifiche, non sono pubblicate nella RU
-(vedi RU 2004 5047, 2005 5253, 2007 79 5253, 2008 6449).
+(vedi RU 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499).
 
 5
 

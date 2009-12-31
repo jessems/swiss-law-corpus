@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2009)
+vom 26. November 2003 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 3, 102 Absatz 1bis und 150 Absatz 1
@@ -103,8 +103,7 @@ Funktion bei der Truppe verwendet werden können;
 f.
 
 Überzählige:
-1. Angehörige der Armee, die ihre Ausbildungsdienstpflicht noch nicht
-erfüllt haben, aber aus Bestandesgründen nicht in die aktive Armee eingeteilt werden können,
+1. Angehörige der Armee, die ihre Ausbildungsdienstpflicht noch nicht erfüllt haben, aber aus Bestandesgründen nicht in die aktive Armee eingeteilt werden können,
 2. Angehörige der Armee, die ihre Ausbildungsdienstpflicht erfüllt haben,
 aber aus Bestandesgründen nicht in die Reserve eingeteilt werden können.
 
@@ -113,7 +112,7 @@ aber aus Bestandesgründen nicht in die Reserve eingeteilt werden können.
 der Armee sichergestellt ist.
 3 Militärdienstpflichtige nach Absatz 1 Buchstabe e dürfen nur zu Dienstleistungen
 
-in der Verwaltung des Departementsbereiches Verteidigung des VBS aufgeboten
+in der Verwaltung des Departementsbereichs Verteidigung des VBS aufgeboten
 werden.
 Art. 4
 
@@ -140,8 +139,8 @@ Armee oder zur Reserve.
 
 3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
 
-als Grosse Verbände.5
-
+als Grosse Verbände; Militärpolizeiregionen als Truppenkörper und Detachemente
+als Truppeneinheiten.5
 3
 4
 5
@@ -150,7 +149,8 @@ als Grosse Verbände.5
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
 SR 512.21
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6499).
 
 513.11
 
@@ -197,9 +197,8 @@ vom 13. Juni 19276 von der Militärdienstleistung oder der Armee ausgeschlossen 
 
 b.
 
-Militärisches Personal, dessen Arbeitsverhältnis beim VBS gestützt auf
-Artikel 12 Absätze 6 Buchstaben a–d oder 7 des Bundespersonalgesetzes
-vom 24. März 20007 aufgelöst wurde.
+Militärisches Personal, dessen Arbeitsverhältnis beim VBS gestützt auf Artikel 12 Absätze 6 Buchstaben a–d oder 7 des Bundespersonalgesetzes vom
+24. März 20007 aufgelöst wurde.
 
 Art. 7
 
@@ -249,4 +248,4 @@ Anhang10
 4
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449).
+(siehe AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499).
