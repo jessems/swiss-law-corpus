@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178933/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/178934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -35,18 +35,18 @@ personnelle du requérant deux ans avant l'année d'ouverture du droit à la pre
 Art. 2A (1) Calcul du revenu déterminant des contribuables soumis à l'impôt au barème ordinaire
 1 En application de l'article 2, le revenu déterminant est établi sur la base des éléments retenus par l'administration fiscale cantonale pour la taxation définitive.
 2 Les montants de revenu et de fortune pris en compte pour le calcul du revenu déterminant sont ceux retenus par l'administration fiscale cantonale pour le taux d'imposition.
-Art. 3 (1) Calcul du revenu déterminant des contribuables imposés à la source
+Art. 3 (3) Calcul du revenu déterminant des contribuables imposés à la source
 Le revenu déterminant est établi sur la base du salaire brut, en application de l'article 2, multiplié par le coefficient suivant :
-a) 1,01 :
+a) 0,91 :
 1° pour les subsides de l'assurance-maladie,
-2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires; (2)
-b) 1,19 pour les prestations tarifaires.
-Art. 4 (1) Calcul du revenu déterminant des autres contribuables
+2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires;
+b) 1,02 pour les prestations tarifaires.
+Art. 4 (3) Calcul du revenu déterminant des autres contribuables
 Le revenu déterminant est établi sur la base du revenu brut fiscal, en application de l'article 2, multiplié par le coefficient suivant :
-a) 0,95 :
+a) 0,91 :
 1° pour les subsides de l'assurance-maladie,
-2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires; (2)
-b) 1,12 pour les prestations tarifaires.
+2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires;
+b) 1,09 pour les prestations tarifaires.
 Art. 5 Période de référence pour le calcul du revenu déterminant pour les prestations de comblement
 1 Pour les prestations de comblement définies à l'article 12, lettre b, de la loi, le revenu déterminant est établi sur la base du revenu actuel.
 2 Lorsqu'un bénéficiaire de prestations de comblement demande des prestations tarifaires, il peut demander que son droit à ces prestations soit établi sur la base de son revenu actuel.
@@ -77,16 +77,22 @@ Entrée en vigueur
 
 01.01.2007
 
-1. n.t. : 2A; n.t.: 2, 3, 4
+1. n. : 2A; n.t. : 2, 3, 4
 
 17.12.2007
 
 01.01.2008
 
-1. n.t. : 3/a, 4/a
+2. n.t. : 3/a, 4/a
 
 01.12.2008
 
 01.01.2009
+
+3. n.t. : 3, 4
+
+28.10.2009
+
+01.01.2010
 
 Modifications :
