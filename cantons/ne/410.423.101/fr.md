@@ -3,56 +3,54 @@ jurisdiction: "NE"
 number: "410.423.101"
 title: "Arrêté fixant la cotisation à la Caisse cantonale de remplacement du personnel des établissements d'enseignement public"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55207/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/55209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10395"
 format: "pdf"
 ---
 
 410.423.101
-21
-novembre
-2007
+3
+juin
+2009
 
 Arrêté
-fixant la cotisation à la Caisse cantonale de
-remplacement du personnel des établissements
-d'enseignement public
+fixant la cotisation à la Caisse cantonale de remplacement
+du personnel des établissements d'enseignement public
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la Caisse cantonale de remplacement du personnel des
-établissements d’enseignement public, du 2 octobre 19681);
-vu le règlement d’exécution de ladite loi, du 8 mai 19872);
-sur le préavis favorable du comité de la Caisse de remplacement;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
+établissements d’enseignement public, du 2 octobre 19681), modifiée le 11
+février 1997;
+vu le règlement d’exécution de ladite loi, du 8 mai 19872), modifié le 8 mai
+1991;
+sur le préavis favorable du comité de la caisse de remplacement;
+sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
+la culture et des sports,
 arrête:
 
-Article premier 1La cotisation à la Caisse cantonale de remplacement du
+Article premier La cotisation à la Caisse cantonale de remplacement du
 personnel des établissements d’enseignement public est fixée globalement à
-1,65%, dès le 1er janvier 2008.
-2
-
-Cette cotisation est répartie de la manière suivante:
-
-– 0,55% à charge de l’employé(e);
-– 1,1% à charge de l’employeur.
-
-La cotisation est calculée sur le traitement brut soumis à l’AVS, y
-Art. 2
-compris sur le 13e salaire.
+1,5%, dès le 1er janvier 2010.
+Cette cotisation est répartie de la manière suivante :
+– 0,5% à charge de l’employé(e);
+– 1,0% à charge de l’employeur.
+Art. 2 La cotisation est calculée sur le traitement brut soumis à l’AVS, y
+compris sur le 13ème salaire.
 Art. 3 Le Département de l'éducation, de la culture et des sports est chargé
-de l’application du présent arrêté qui entre en vigueur le 1er janvier 2008 et
-abroge dès cette date l’arrêté du 13 décembre 20063).
+de l’application du présent arrêté qui entre en vigueur le 1er janvier 2010 et
+abroge dès cette date l’arrêté du 21 novembre 20073).
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2007 No 89
+o
+
+FO 2009 N 22
 1)
 RSN 410.423.1
 2)
 RSN 410.423.10
 3)
-FO 2006 N° 96
+FO 2007 N° 89
 
 1
