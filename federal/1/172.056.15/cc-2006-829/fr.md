@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordonnance du 22 novembre 2006 sur l'organisation des marchés publics de la Confédération (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.056.15
 
 (Org-OMP)
-du 22 novembre 2006 (Etat le 1er janvier 2007)
+du 22 novembre 2006 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du
@@ -36,13 +36,14 @@ Objet et champ d’application
 1 La présente ordonnance règle les tâches et les compétences relatives aux marchés
 
 publics de l’administration fédérale.
-2 Elle s’applique aux unités centralisées et décentralisées de l’administration fédé-
+2 Elle s’applique aux unités centralisées et décentralisées de l’administration fédéra-
 
-rale, mais pas aux unités qui disposent à la fois de la personnalité juridique et de leur
+le, mais pas aux unités qui disposent à la fois de la personnalité juridique et de leur
 propre comptabilité.
 3 Elle ne s’applique pas à l’acquisition de marchés de construction, ces derniers étant
 
-réglés dans l’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération3.
+réglés dans l’ordonnance du 14 décembre 1998 concernant la gestion de
+l’immobilier et la logistique de la Confédération3.
 Art. 2
 
 Définitions
@@ -64,7 +65,9 @@ RS 172.010
 2
 RS 172.056.1
 3
-RS 172.010.21
+[RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
+annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2007 2819 5957 annexe 4 ch. II 1.
+RO 2008 6279 art. 42]. Voir actuellement l'O du 5 déc. 2008 (RS 172.010.21).
 
 1
 
@@ -519,7 +522,8 @@ l’emploi des technologies de l’information dans les marchés publics. Il ass
 particulier les tâches suivantes:
 a.
 
-il répond aux questions des services en matière de technologies de l’information dans le cadre des procédures liées aux marchés publics;
+il répond aux questions des services en matière de technologies de
+l’information dans le cadre des procédures liées aux marchés publics;
 
 7
 
@@ -581,14 +585,19 @@ Emploi des moyens
 
 Les engagements financiers ne peuvent être conclus que si les crédits requis sont
 accordés.
-Art. 26
+Art. 264
 
 Conservation des documents
 
-Les services d’achat et les services demandeurs conservent tous les documents liés à
-la procédure d’adjudication pendant trois ans au minimum à compter de la notification de l’adjudication.
+En l’absence de dispositions plus rigoureuses, les services d’achat et les services
+demandeurs conservent tous les documents liés à une procédure d’adjudication
+pendant au moins trois ans à compter de la clôture définitive de cette dernière.
+4
 
 8
+
+Nouvelle teneur selon le ch. III 2 de l'O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
 
 Organisation des marchés publics de la Confédération
 
@@ -599,8 +608,7 @@ Art. 27
 Instructions du DFF pour les acquisitions en cas d’absence
 de concurrence
 
-Pour les acquisitions non soumises à la concurrence, notamment en cas de monopole, le DFF édicte des instructions afin de protéger les intérêts financiers de la
-Confédération.
+Pour les acquisitions non soumises à la concurrence, notamment en cas de monopole, le DFF édicte des instructions afin de protéger les intérêts financiers de la Confédération.
 
 Chapitre 7
 
@@ -631,23 +639,19 @@ Abrogation et modification du droit en vigueur
 a.
 
 l’ordonnance du Département fédéral des finances du 1er octobre 1999 sur la
-coordination des marchés de services à l’aide d’échelles de tarifs4;
+coordination des marchés de services à l’aide d’échelles de tarifs5;
 
 b.
 
 la liste des centres d’achat de l’administration fédérale du 1er janvier 1990,
-publiée par le DFF5.
+publiée par le DFF6.
 
 2 Les règlements ci-après sont modifiés comme suit:
 
-1. Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)6
+1. Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)7
 Art. 58, 59, 59a, 60 à 68
 Abrogés
-2. Ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et
-la logistique de la Confédération (OIMP)7
-Art. 18, 19, al. 1 à 5, et 20
-Abrogés
-4
+
 5
 6
 7
@@ -655,26 +659,36 @@ Abrogés
 Non publiée au RO.
 Non publiée au RO.
 RS 172.056.11
-RS 172.010.21
 
 9
 
 172.056.15
-Art. 31
 
 Règlements pour l'administration
+
+2. Ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et
+la logistique de la Confédération (OIMP)8
+Art. 18, 19, al. 1 à 5, et 20
+Abrogés
+Art. 31
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
+8
+
 10
+
+[RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
+annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2007 2819 5957 annexe 4 ch. II 1.
+RO 2008 6279 art. 42].
 
 172.056.15
 
 Organisation des marchés publics de la Confédération
 
-Annexe8
+Annexe9
 (art. 3, 4, al. 1, et 5, al. 1)
 
 Biens et services acquis par les services d’achat centraux
@@ -754,13 +768,13 @@ Centrale
 des voyages
 de la Confédération
 
-Informatique et moyens de télécommunication
 x
+Informatique et moyens de télécommunication
 pour les systèmes de conduite et d’intervention de
 l’armée
 Services informatiques
 
-8
+9
 
 x
 
