@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/3750/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/3752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -64,14 +64,10 @@ Vertretung des Kantons in der Konkordatsbehörde der Interkantonalen Polizeischu
 b) 1)an das Amt für Wirtschaft und Arbeit (AWA) 2):
 … 3)
 Bewilligungen nach Ladenschlussgesetz;
-c)
-
-an das Departement Bildung, Kultur und Sport: 4)
-Entscheid über die Unterschutzstellung eines Kulturdenkmals,
+c) 4) an das Departement Bildung, Kultur und Sport:
 Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und
 Einrichtungen sozialer Art,
-Vertretung des Kantons in der Gesellschafterversammlung des Zentrums für Demokratie Aarau (ZDA), bezüglich der Abnahme der
-Jahresrechnung des ZDA im Einvernehmen mit dem Departement
+Vertretung des Kantons in der Gesellschafterversammlung des Zentrums für Demokratie Aarau (ZDA), bezüglich der Abnahme der Jahresrechnung des ZDA im Einvernehmen mit dem Departement
 Finanzen und Ressourcen,
 Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der
 Jahresrechnung der HfH im Einvernehmen mit dem Departement
@@ -85,8 +81,8 @@ vom 23. Dezember 1998, in Kraft seit 1. Februar 1999 (AGS 1999 S. 42).
 (AGS 2003 S. 69).
 3) Aufgehoben durch Verordnung vom 26. September 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 381).
-4) Fassung gemäss Verordnung vom 4. März 2009, in Kraft seit 1. Mai 2009 (AGS
-2009 S. 75).
+4) Fassung gemäss Ziff. II./1. der Verordnung zum Kulturgesetz (VKG) vom 4.
+November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 378).
 
 2
 
@@ -300,39 +296,39 @@ einen bestimmten Anlass;
 b)
 
 Departement Bildung, Kultur und Sport:
+
 Beschwerden gegen Disziplinar- und Promotionsentscheide nach
 § 23 des Dekrets über die Organisation der Mittelschulen
 (Mittelschuldekret) vom 20. August 1991 1);
-
-c)
-
-Departement Gesundheit und Soziales:
-Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Bezirksärztinnen und -ärzte und Bezirkstierärztinnen und
--ärzte gemäss § 64 Abs. 2 des Gesundheitsgesetzes (GesG) vom
-10. November 1987 2);
-
-d)
-
-Departement Bau, Verkehr und Umwelt:
+2)
+c) Departement Gesundheit und Soziales:
+Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und
+Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung
+d) 3) Departement Bau, Verkehr und Umwelt:
 Beschwerden gegen Verfügungen der Gemeinderäte:
 – in Anwendung der Baugesetzgebung einschliesslich der
 Gemeindebauvorschriften und der Vorschriften aus dem Bereich
 der Wasserversorgung,
 – in Anwendung der Gewässerschutzgesetzgebung,
 – über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über
-den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 3),
+den Vollzug des Strassenverkehrsrechtes vom 6. März 1984,
 – über Verkehrsbeschränkungen und -anordnungen.
 Entscheid über Einsprachen und bereinigte Wasserbauprojekte mit
 Baukosten bis zu Fr. 1'000'000.–,
 Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter über:
 – Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung,
-– Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung,
-Beschwerden gegen Verfügungen von Bezirksämtern oder Gemeinderäten nach § 52 Abs. 1 des Gesetzes über Wildschutz, Vogelschutz
-und Jagd (Jagdgesetz) vom 25. Februar 1969 1).
+– Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
+2
 
+… 1)
 1) SAR 423.110
-2) SAR 301.100
-3) SAR 991.100
+2) Fassung gemäss Ziff. II./1. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 412).
+3) Fassung gemäss Ziff. II./2. der Verordnung zum Jagdgesetz des Kantons Aargau
+
+(Jagdverordnung des Kantons Aargau, AJSV) vom 23. September 2009, in Kraft
+seit 1. Januar 2010 (AGS 2009 S. 334).
 
 7
 
@@ -340,36 +336,30 @@ und Jagd (Jagdgesetz) vom 25. Februar 1969 1).
 
 Kompetenzdelegationen des Regierungsrates
 
-2
-
-… 2)
-
-§ 2a 3)
+§ 2a 2)
+1
 Die Departemente instruieren die Einsprachen sowie die Beschwerden
 gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
 2
 Der Rechtsdienst des Regierungsrats und die Departemente sind in Fällen, wo sie Einsprachen oder Beschwerden für den Regierungsrat instruieren, befugt, bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid zu fällen und
 die Verfahrens- und Parteikosten zu verlegen.
-1
-
 § 3
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Januar 1983 in Kraft.
 2
-Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971 4) und die Änderungsverordnungen vom 6. Mai
-1974 5) und vom 5. Juli 1976 6) sind aufgehoben.
+Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971 3) und die Änderungsverordnungen vom 6. Mai
+1974 4) und vom 5. Juli 1976 5) sind aufgehoben.
 
-1) SAR 933.100
-2) Aufgehoben durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
+1) Aufgehoben durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
 
 Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
 Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
-3) Eingefügt durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
+2) Eingefügt durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
 Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
 Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
-4) Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
-5) Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
-6) Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
+3) Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
+4) Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
+5) Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
 
 8
