@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "740.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94774/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18779"
 format: "pdf"
 ---
@@ -21,9 +21,12 @@ eingesehen die Artikel 6, 31 und 69 der Kantonsverfassung;
 eingesehen das Eisenbahngesetz vom 20. Dezember 1957, das am 24. März
 1995 abgeändert wurde und dessen Ausführungsvorschriften;
 auf Antrag des Staatsrates,
-verordnet:
+verordnet:1
 
-1. Abschnitt: Allgemeine Bestimmungen
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Art. 1
 Zweck
 1
@@ -48,10 +51,13 @@ Es dient der Umsetzung des eidgenössischen Eisenbahngesetzes und seiner
 Ausführungsvorschriften.
 5
 Es will ebenfalls die Verwirklichung und Bewirtschaftung der Infrastrukturen unterstützen und fördern, die zur Erschliessung des Kantons im Bereich
-des öffentlichen Verkehrs und auf dem Luftweg notwendig sind.
+1
+
+GS/VS 1999, 6
 
 740.1
--2Art. 2
+-2des öffentlichen Verkehrs und auf dem Luftweg notwendig sind.
+Art. 2
 Grundsätze
 Die Transportunternehmungen erstellen das Angebot und die Kostenplanrechnung für die gemeinsam vom Bund und Kanton bestellten Leistungen im Regionalverkehr und beteiligen sich nötigenfalls und auf Begehren des Departements an der Information der Regionen und Gemeinden.
 Art. 3
@@ -69,8 +75,10 @@ Er kann sich an Transportunternehmungen beteiligen.
 Er kann sich organisatorisch und finanziell an Gründungen und am Betrieb
 von Tarifverbünden und weiteren Tarifmassnahmen beteiligen.
 
-2. Abschnitt: Massnahmen zur Förderung des öffentlichen
-Verkehrs
+2. Abschnitt:
+
+Massnahmen zur Förderung des öffentlichenVer kehrs
+
 Art. 4
 Gewährleistung des Angebots
 1
@@ -87,7 +95,7 @@ Art. 5
 Betriebsbeiträge
 1
 Zur Sicherstellung des Leistungsangebotes nach Artikel 4, Absatz 1 leistet
-der Kanton den Transportunt ernehmungen des Regionalverkehrs nach Massgabe des Bundesrechts Abgeltungen.
+der Kanton den Transportunternehmungen des Regionalverkehrs nach Massgabe des Bundesrechts Abgeltungen.
 2
 Abgeltungen werden insbesondere geleistet für:
 a) ungedeckte geplante Kosten,
@@ -147,8 +155,10 @@ angepasst.
 740.1
 -4-
 
-3. Abschnitt: Die Finanzierung des regionalen öffentlichen
-Verkehrs
+3. Abschnitt:
+
+Die Finanzierung des regionalen öffentlichen Verkehrs
+
 Art. 10
 Grundsätze
 1
@@ -164,7 +174,7 @@ Die Beteiligung des Kantons am Betriebsverlust und an den Investitionskosten der
 5
 Der Grosse Rat bewilligt die jährlich benötigten Kredite für die Bezahlung
 der kantonalen Anteile auf dem Wege des ordentlichen Finanzhaushaltes.
-Art. 111
+Art. 11
 Aufteilung zwischen Kanton und Gemeinden
 1
 Der kantonale Anteil der Finanzhilfe für den Betrieb des Regionalverkehrs
@@ -172,19 +182,34 @@ der vom Bund subventionierten Linien sowie des Agglomerationsverkehrs
 wird zwischen dem Kanton und den Gemeinden entsprechend der Transportart und ihrer Bedeutung aufgeteilt gemäss der Tabelle im Anhang 1 zum vorliegenden Gesetz. Die Ansätze erfahren periodische Anpassungen durch den
 Grossen Rat aufgrund der Entwicklung der vom Bund festgelegten kantonalen
 Beteiligungen sowie anderer gesetzlicher oder struktureller Änderungen des
-Bundes oder des Kantons.
+Bundes oder des Kantons.2
 1bis
 Für die vom Bund nicht subventionierten, aber vom Kanton anerkannten
 Linien kann gestützt auf Artikel 8 eine grundsätzlich auf höchstens 60 Prozent
-begrenzte kantonale Beteiligung gewährt werden.
+begrenzte kantonale Beteiligung gewährt werden.3
 2
 Das Departement wird mit der Aufteilung der Abgeltungen und Finanzhilfen
 zwischen dem Kanton und den Gemeinden, die sich an der Finanzierung der
 Leistungen im Regional- und Agglomerationsverkehr beteiligen, beauftragt.
 3
 Unter Agglomerationsverkehr versteht man jenen Verkehr, welcher Agglomerationen und Städte im Sinne der Definition des Bundesamtes für Statistik
-und der Definition in der Verkehrstrennungsverordnung erschliesst.
-Art. 12
+erschliesst.4
+
+2
+
+Fassung gemäss Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
+der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit dem 1. Jan. 2008 und gültig
+bis zum 31. Dez. 2010 (GS/VS 1999, 176)
+3
+Eingefügt durch Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
+der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit dem 1. Jan. 2008 und gültig
+bis zum 31. Dez. 2010 (GS/VS 1999 176)
+4
+Fassung gemäss Art. 29 des Gesetzes über die Regionalpolitik vom 12. Dez. 2008, in
+Kraft seit dem 1. Jan. 2010 (Abl. Nrn. 3/2009; 51/2009)
+
+740.1
+-5Art. 12
 Interkommunale Aufteilung
 1
 Die Aufteilung der kommunalen Beteiligungen erfolgt nach der jährlich vom
@@ -194,9 +219,7 @@ b) Finanzkraft (Bevölkerung × Finanzkraftindex);
 c) Verkehrsangebot (Anzahl Haltestellen × Anzahl Fahrten).
 2
 Die kommunalen Beteiligungen werden den Gemeinden durch das Departement eröffnet.
-
-740.1
--5Art. 13
+Art. 13
 Beschwerde
 1
 Die Verfügungen betreffend die kommunalen Beteiligungen können beim
@@ -204,7 +227,10 @@ Departement beanstandet werden.
 2
 Der Beschwerdeentscheid wird vom Staatsrat gefällt und kann innert 30 Tagen seit seiner Eröffnung bei dem Kantonsgericht angefochten werden.
 
-4. Abschnitt: Zuständigkeiten
+4. Abschnitt:
+
+Zuständigkeiten
+
 Art. 14
 Grosser Rat
 Der Grosse Rat hat folgende Befugnisse:
@@ -231,14 +257,14 @@ g) er entscheidet über die finanziellen Beiträge im Rahmen seiner Befugnis.
 Art. 16
 Departement
 Das Departement hat namentlich folgende Befugnisse:
-a) es erarbeitet die kantonale Verkehrsplanung und die diesbezügliche Information;
+
+740.1
+-6a) es erarbeitet die kantonale Verkehrsplanung und die diesbezügliche Information;
 b) es entscheidet über die finanziellen Beiträge im Rahmen seiner Befugnisse;
 c) es übt alle verkehrsbedingten Amtsbefugnisse aus, die aufgrund der Gesetzgebung nicht einer anderen Behörde übertragen werden;
 d) es unterbreitet der Bundesbehörde nach Anhörung der betroffenen Gemeinden, Dienst- und Fachstellen die Stellungnahme des Kantons betreffend:
 1. die Konzessionsgesuche im Zuständigkeitsbereich der Bundesbehörde
-
-740.1
--6für die Automobil-, Bus- und Schiffverkehrslinien sowie für die Luftseilbahnanlagen;
+für die Automobil-, Bus- und Schiffverkehrslinien sowie für die Luftseilbahnanlagen;
 2. die Bauvorhaben der Transportunternehmungen und Seilbahnen, deren
 Genehmigung im Zuständigkeitsbereich des Bundes liegt.
 e) es erteilt, nach Anhörung der betroffenen Gemeinden, Dienst- und Fachstellen, die Bau- und Betriebsbewilligungen für die Luftseilbahnen und
@@ -251,9 +277,8 @@ i) es erstellt jährlich in Anwendung von Artikel 12 die Aufteilung der Gemeinde
 Art. 17
 Regionen und Gemeinden
 1
-Als Verkehrsregionen gelten die acht sozioökonomischen Regionen, welche
-in Anwendung des Gesetzes über die Investitionen im Berggebiet gebildet
-wurden.
+Als Verkehrsregionen gelten die drei Regionen, welche in Anwendung des
+kantonalen Gesetzes über Regionalpolitik gebildet wurden.5
 2
 Die Verkehrsregionen gewährleisten die Koordination zwischen den Gemeinden im Rahmen der Ausgestaltung, der Rationalisierung und der Harmonisierung des regionalen Angebots im öffentlichen Verkehr.
 3
@@ -261,14 +286,24 @@ Für die Lösung von transportspezifischen Problemen, welche sie direkt
 betreffen, können sich die Gemeinden nach Orientierung der Region an das
 Departement wenden.
 4
-Jede einzelne Region bestimmt einen(e) Vertreter(in) für die kantonale Fahrplankommission.
+Jede Region bestimmt höchstens drei Vertreter(innen) für die kantonale
+Fahrplankommission.6
 Art. 18
 Kantonale Fahrplankommission
 1
 Die kantonale Fahrplankommission ist ein Konsultativorgan, welches vom
 Staatsrat eingesetzt wird und umfasst namentlich:
 a) zwei Vertreter(innen) des mit dem Verkehr betrauten Departements;
-b) zwei Vertreter(innen) des mit der Erziehung betrauten Departements;
+5
+
+Fassung gemäss Art. 29 des Gesetzes über die Regionalpolitik vom 12. Dez. 2008, in
+Kraft seit dem 1. Jan. 2010 (Abl. Nrn. 3/2009; 51/2009)
+6
+Fassung gemäss Art. 29 des Gesetzes über die Regionalpolitik vom 12. Dez. 2008, in
+Kraft seit dem 1. Jan. 2010 (Abl. Nrn. 3/2009; 51/2009)
+
+740.1
+-7b) zwei Vertreter(innen) des mit der Erziehung betrauten Departements;
 c) einen(e) Vertreter(in) der jeweiligen acht Regionen (Art. 17, Abs. 4);
 d) fünf Vertreter(innen) aus Wirtschafts- und Tourismuskreisen;
 e) zwei Vertreter(innen) der Verkehrs- und Umweltschutzverbände;
@@ -281,12 +316,13 @@ Die Kommission hat folgende Aufgaben:
 a) sie erarbeitet Vorschläge und nimmt Stellung zur öffentlichen Verkehrspolitik sowie zu den gesetzten Zielen;
 b) sie nimmt Stellung zur Schaffung, Abänderung oder Aufhebung von Linien des öffentlichen Verkehrs;
 c) sie nimmt Stellung zu den Angebots- und Fahrplanvorschlägen und prüft
-
-740.1
--7die Abänderungen und Anpassungen, die eine interregionale Koordination
+die Abänderungen und Anpassungen, die eine interregionale Koordination
 und Harmonisierung erfordern.
 
-5. Abschnitt: Übergangs- und Schlussbestimmungen
+5. Abschnitt:
+
+Übergangs- und Schlussbestimmungen
+
 Art. 19
 Vollzugsbestimmungen
 1
@@ -306,20 +342,18 @@ Die Bestimmungen des kantonalen Gesetzes über den öffentlichen Verkehr
 Verkehrsmittel anwendbar.
 Art. 136
 1
-Wurde anstelle eines Verkehrsweges ein öffentliches Transportmittel gebaut
-und erweist sich jedoch der Bau einer Strasse nachträglich aus Gründen des
-öffentlichen Verkehrs dennoch als notwendig, so kann die gemäss Artikel 17
-zuständige Behörde nach Anhören der Gemeinde die Aufhebung oder den
-Weiterbestand des öffentlichen Transportmittels beschliessen. Im Fall des
-Weiterbestehens des öffentlichen Transportmittels sind die Bestimmungen des
-Gesetzes über den öffentlichen Verkehr anwendbar.
+Wurde anstelle eines Verkehrsweges ein öffentliches Transportmittel gebaut und erweist sich jedoch der Bau einer Strasse nachträglich aus Gründen
+des öffentlichen Verkehrs dennoch als notwendig, so kann die gemäss Artikel 17 zuständige Behörde nach Anhören der Gemeinde die Aufhebung oder
+den Weiterbestand des öffentlichen Transportmittels beschliessen. Im Fall
+des Weiterbestehens des öffentlichen Transportmittels sind die Bestimmungen des Gesetzes über den öffentlichen Verkehr anwendbar.
 2
-Im Falle des Bestehens eines kantonalen Verkehrsweges und eines im Eigentum der Gemeinde stehenden öffentlichen Transportmittels und wenn beide
-Werke als Verbindung zum Tal im Interesse des öffentlichen Verkehrs jedoch
-notwendig sind, bleibt die Gemeinde Eigentümerin der Transportanlage. Die
-gemäss Artikel 17 zuständige Behörde kann diesfalls der Gemeinde die vom
-Gesetz über den öffentlichen Verkehr vorgesehenen Abgeltungen und Finanzhilfen gewähren.
-2
+Im Falle des Bestehens eines kantonalen Verkehrsweges und eines im Eigentum der Gemeinde stehenden öffentlichen Transportmittels und wenn
+beide Werke als Verbindung zum Tal im Interesse des öffentlichen Verkehrs jedoch notwendig sind, bleibt die Gemeinde Eigentümerin der Transportanlage. Die gemäss Artikel 17 zuständige Behörde kann diesfalls der
+Gemeinde die vom Gesetz über den öffentlichen Verkehr vorgesehenen Abgeltungen und Finanzhilfen gewähren.
+
+740.1
+-82
+
 Alle diesem Gesetz widersprechenden Vorschriften sind nach dem Inkrafttreten dieses Gesetzes aufgehoben, namentlich:
 a) das Gesetz vom 3. Februar 1975 über die Förderung von Unternehmen des
 öffentlichen Verkehrs;
@@ -329,34 +363,14 @@ Inkrafttreten
 1
 Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-
-740.1
--8So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. September 1998.
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.7
+So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. September 1998.
 Der Präsident des Grossen Rates: François Gay
 Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
-Titel und Änderungen
-G über den öffentlichen Verkehr vom 28. September 1998
-1
-Änderung vom 13. September 2007: n.W.: Art.
-11; n.: Anhang I (gültig bis 31.12.2010)
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
-
-In Kraft
-
-GS/VS 1999, 6
-
-1.6.1999
-
-Abl. Nr. 52/2007
-
-1.1.2008
-
-Anhang I
+Anhang I 8
 Aufteilung des kantonalen Anteils der Finanzhilfe für den Betrieb des öffentlichen Verkehrs zwischen Kanton und Gemeinden
-Der kantonale Anteil der Finanzhilfe für den Betrieb des öffentlichen Verkehrs wird entsp rechend der Transportart und ihrer Bedeutung wie folgt aufgeteilt:
+Der kantonale Anteil der Finanzhilfe für den Betrieb des öffentlichen Verkehrs wird entsprechend der Transportart und ihrer Bedeutung wie folgt aufgeteilt:
 a) Eisenbahnen, öffentlicher Verkehr von interkantonaler und/oder grenzüberschreitender Bedeutung:
 Kanton 86%
 sämtliche Gemeinden des Kantons 7%
@@ -369,3 +383,11 @@ c) öffentlicher Agglomerationsverkehr:
 Kanton 15%
 Gemeinden der Region 15%
 bediente Gemeinden 70%
+
+7
+
+Inkrafttreten am 1. Juni 1999 gemäss Beschluss vom 19. Mai 1999 (GS/VS 1999, 355)
+Eingefügt durch Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
+der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit dem 1. Jan. 2008 und gültig bis zum 31. Dez.
+2010 (GS/VS 1999, 176)
+8
