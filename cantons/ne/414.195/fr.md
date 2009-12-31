@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/61521/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de forestier-bûcheron/forestière-bûcheronne
 avec certificat fédéral de capacité (CFC)
 
 Etat au
-12 novembre 2008
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -44,25 +45,21 @@ Partage de
 compétences
 
 Art. 27) L'application des dispositions légales relève de la compétence du
-service de la formation professionnelle et des lycées s'agissant de la gestion
-administrative et de celle du service de la faune, des forêts et de la nature
-s'agissant de la gestion technique.
+service des formations postobligatoires s'agissant de la gestion administrative
+et de celle du service de la faune, des forêts et de la nature s'agissant de la
+gestion technique.
 
 Visites
 d'entreprises
 
 Art. 38) Le service de la faune, des forêts et de la nature assume les visites
 d'entreprises destinées à s'assurer que les conditions pour former des
-apprenants sont réalisées. Il décide, d'entente avec le service de la formation
-professionnelle et des lycées, de la capacité d'une entreprise à former des
-apprenants.
+apprenants sont réalisées. Il décide, d'entente avec le service des formations
+postobligatoires, de la capacité d'une entreprise à former des apprenants.
 
-Contrat de
-formation
+o
 
-Art. 49) Le contrat de formation professionnelle initiale, muni des signatures
-requises, doit être déposé avant le début de la formation auprès du service de
-FO 2007 No 61
+FO 2007 N 61
 1)
 RS 411.10
 2)
@@ -76,17 +73,25 @@ RSN 921.1
 6)
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 7)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
+er
+N° 39) avec effet rétroactif au 1 janvier 2010
 8)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-9)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
+er
+N° 39) avec effet rétroactif au 1 janvier 2010
 
 1
 
 414.195
+Contrat de
+formation
+
+Art. 49) Le contrat de formation professionnelle initiale, muni des signatures
+requises, doit être déposé avant le début de la formation auprès du service de
 la faune, des forêts et de la nature qui le transmet avec son préavis au service
-de la formation professionnelle et des lycées.
+des formations postobligatoires.
+
 Visites aux
 apprenants
 
@@ -152,6 +157,25 @@ de forestier-bûcheron, du 19 février 199713), ainsi que l'arrêté portant
 modification de l'arrêté concernant l'apprentissage et l'examen de fin
 d'apprentissage de forestier-bûcheron, du 19 février 200714), sont abrogés.
 
+9)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
+er
+N° 39) avec effet rétroactif au 1 janvier 2010
+10)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+12)
+RSN 152.130
+13)
+FO 1997 N° 16
+14)
+FO 2007 N° 15
+
+2
+
+414.195
 Entrée en vigueur
 
 Art. 12 1Le Département de l'éducation, de la culture et des sports et le
@@ -161,16 +185,5 @@ arrêté qui entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-10)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-12)
-RSN 152.130
-13)
-FO 1997 N° 16
-14)
-FO 2007 N° 15
-11)
-
-2
+3
