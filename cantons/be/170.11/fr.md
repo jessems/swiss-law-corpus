@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/122861/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -283,8 +283,18 @@ Vote par correspondance, bureaux électoraux
 conditions que pour les votations cantonales.
 2 Les prescriptions cantonales relatives aux bureaux électoraux sont applicables par analogie.
 
+Art. 22a [Introduit le 31. 3. 2009]
+Vote électronique
+1 Les communes peuvent introduire le vote électronique pour les votations et élections aux urnes dès que
+
+la possibilité en est offerte au niveau cantonal et que les conditions techniques et organisationnelles sont
+réunies.
+2 La volonté des électeurs et électrices doit pouvoir être correctement établie et le secret du vote doit être
+
+garanti.
 Art. 23
 Votation obligatoire
+
 1 Les affaires énumérées ci-après ressortissent exclusivement au corps électoral:
 
 a
@@ -356,6 +366,7 @@ commissions permanentes, pour autant qu'il n'existe pas de prescriptions supéri
 
 varie, la fourchette applicable.
 Art. 29
+
 Commissions non permanentes
 1 Le corps électoral, le parlement communal ou le conseil communal peuvent instituer des commissions
 
@@ -364,7 +375,6 @@ pas de prescriptions supérieures en la matière.
 2 L'arrêté instituant une commission non permanente en fixe les tâches, les compétences, l'organisation
 
 et la composition.
-
 Art. 30
 Délégation de compétences décisionnelles
 Le règlement d'organisation fixe les conditions auxquelles la commune peut accorder à des membres
@@ -421,6 +431,7 @@ mandat au maximum.
 4 L'éligibilité au sein du parlement communal, du conseil communal, de l'organe de vérification des
 
 comptes et des commissions ainsi qu'à la présidence et à la vice-présidence de l'assemblée communale
+
 ne doit pas être restreinte par le biais de limites d'âge. [Introduit le 23. 6. 2004]
 5 Le règlement peut prévoir des limites d'âge minimales et maximales appropriées pour les mandats au
 
@@ -516,7 +527,6 @@ Sont réputés minorités politiques les groupes d'électeurs et d'électrices c
 sens de l'article 60 du Code civil suisse [RS 210] qui ont pour but une activité politique et font valoir leur
 droit à la représentation.
 Art. 41
-
 Droit de proposition
 1 Les minorités peuvent proposer elles-mêmes leurs représentants et représentantes. La majorité peut
 
@@ -608,7 +618,6 @@ et ainsi de suite.
 Art. 44
 3. Election par un organe
 Si un organe est élu par un autre organe, le droit de la minorité à la représentation au sein de l'organe à
-
 élire se détermine en fonction du nombre de suffrages de parti qu'elle a recueillis lors de la dernière
 constitution de l'organe électoral, et à défaut de suffrages de parti, selon la proportion du nombre de
 sièges de la minorité au sein de l'organe électoral par rapport au nombre total de sièges de ce dernier.
@@ -677,6 +686,7 @@ Les délibérations du corps électoral, du parlement, du conseil communal et de
 consignées dans un procès-verbal.
 Art. 49a [Introduit le 10. 4. 2008]
 Obligation de contester
+
 1 Toute violation de prescriptions fixant une compétence ou une procédure lors d’une assemblée
 
 communale ou d’une séance d’un autre organe communal doit être contestée sans délai.
@@ -686,7 +696,6 @@ de la personne concernée qu’elle invoque le vice à temps.
 3 Quiconque contrevient à l’obligation de contester sans délai perd le droit de recourir ultérieurement
 
 contre les élections et arrêtés concernés.
-
 4. Compétences législatives
 Art. 50
 Principe de l'activité législative propre à la commune
@@ -738,13 +747,13 @@ donne lieu à la perception d'aucun émolument. [Teneur du 23. 6. 2004]
 
 compétent en vue d'un examen préalable dont les coûts sont facturés en fonction du temps requis.
 [Teneur du 23. 6. 2004]
+
 3 ... [Abrogé le 23. 6. 2004]
 
 Art. 56
 Approbation du règlement d'organisation
 1 Le règlement d'organisation requiert l'approbation du service cantonal compétent.
 2 Le règlement d'organisation est approuvé s'il est conforme au droit et exempt de contradictions.
-
 3 L’autorité d’approbation connaît en lieu et place du préfet ou de la préfète des recours contre le
 
 règlement d’organisation. Sa décision est susceptible de recours de droit administratif. [Teneur du 10. 4.
@@ -790,6 +799,7 @@ Contrôle de l'accomplissement des tâches
 Les communes contrôlent en permanence qu'elles accomplissent leurs tâches de manière appropriée et
 économique.
 Art. 64
+
 Organes responsables de l'accomplissement des tâches
 1 Sous réserve de dispositions spéciales, les communes peuvent
 
@@ -865,7 +875,11 @@ Surveillance et information
 2 Les communes veillent à ce que les tiers, dans le cadre de leur mandat, fournissent des informations
 
 adéquates et pratiquent une planification financière appropriée.
+Art. 69a [Introduit le 31. 3. 2009]
+Archivage
+La gestion des archives est soumise à la législation cantonale sur l'archivage.
 6. Finances
+
 Art. 70
 Principe
 1 La commune veille à assurer
@@ -929,6 +943,7 @@ Mesures du Conseil-exécutif
 1 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt de la commune en dernière instance
 
 cantonale lorsque [Teneur du 10. 4. 2008]
+
 a
 
 le découvert budgété excède la proportion prévue à l'article 74, 2e alinéa,
@@ -948,16 +963,16 @@ mesures d'assainissement mis à jour.
 découvert amorti conformément à l'article 74, 1er alinéa. Il peut accroître les recettes de la commune ou
 réduire ses dépenses pour autant que cette dernière ne se soit pas engagée vis-à-vis de tiers.
 Art. 77
-
 Communes sans budget
 1 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt en tenant compte de l’article 74 lorsque
 
 l’organe communal compétent n’a pas arrêté le budget le 30 juin de l’exercice comptable. Il statue en
 qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
-2 Si l'organe communal compétent n'a pas arrêté le budget avant le début de l'exercice comptable, le
+2 Si l’organe communal compétent n’a pas arrêté le budget avant le début de l’exercice comptable, le
 
-conseil communal en fait part au préfet ou à la préfète ainsi qu'au service cantonal compétent et les
-informe de la procédure qu'il entend suivre.
+conseil communal en fait part au service compétent de la Direction de la justice, des affaires communales
+et des affaires ecclésiastiques et l’informe de la procédure qu’il entend suivre, avec copie au préfet ou à la
+préfète. [Teneur du 28. 3. 2006]
 Art. 78
 Compétences particulières des services cantonaux
 1 Le service cantonal compétent conseille et surveille les communes dans le domaine de la gestion
@@ -1028,7 +1043,6 @@ révocation sur proposition de l’autorité disciplinaire si, pour cause d’in
 durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un
 autre juste motif, il paraît inacceptable que la personne concernée continue d’exercer ses fonctions. La
 décision peut faire l’objet d’un recours auprès du Tribunal administratif. Ce recours n’a pas d’effet
-
 suspensif, à moins que l’autorité chargée de l’instruction ne l’ordonne. [Teneur du 16. 9. 2004]
 5 Les prescriptions cantonales spéciales en matière disciplinaire sont réservées.
 
@@ -1072,6 +1086,7 @@ recherche les causes et ordonne les mesures nécessaires.
 2 A cette fin, les communes peuvent faire ou demander une enquête officielle.
 
 Art. 87
+
 Surveillance cantonale
 1. Service cantonal compétent
 1 La surveillance cantonale des communes incombe au préfet ou à la préfète, à moins que des
@@ -1151,6 +1166,7 @@ susceptibles de recours au Conseil-exécutif. La procédure est régie par les d
 procédure et la juridiction administratives.
 9. ... [Abrogé le 10. 4. 2008]
 Art. 92 à 107
+
 ... [Abrogés le 10. 4. 2008]
 II. Dispositions spéciales
 1. Communes municipales
@@ -1159,7 +1175,6 @@ Notion
 La commune municipale comprend le territoire qui lui appartient par la tradition ou qui lui a été attribué par
 arrêté du Grand Conseil, ainsi que la population qui y réside.
 Art. 109
-
 Nom et armoiries
 1 Les communes conservent leurs noms et armoiries.
 2 Les noms et armoiries peuvent être modifiés avec l'approbation du Conseil-exécutif.
@@ -1215,6 +1230,7 @@ bourgeoise prend en considération les besoins de la commune municipale.
 2 Elle peut céder tout ou partie de ses biens à la commune municipale, sous réserve des fondations
 
 spéciales, ou en employer les revenus à des fins publiques, notamment en faveur de la commune
+
 municipale. Si elle n'use pas de cette faculté, le rendement de sa fortune est utilisé conformément à
 l'affectation prévue dans les règlements.
 Art. 115
@@ -1226,7 +1242,6 @@ commune municipale, avec l'accord de cette dernière.
 
 Art. 116
 5. Représentation de bourgeoisies non organisées
-
 1 Le conseil de la commune municipale représente la bourgeoisie là où il n'existe pas de commune
 
 bourgeoise.
@@ -1274,6 +1289,7 @@ dans cette dernière qui ont le droit de vote en matière cantonale.
 2 L'assemblée bourgeoise choisit son président ou sa présidente et son vice-président ou sa vice-
 
 présidente parmi ses membres.
+
 Art. 122
 2. Compétences
 1 L'assemblée bourgeoise statue sur
@@ -1338,6 +1354,7 @@ Droit de vote
 
 de la présente loi sont applicables aux paroisses.
 Art. 128
+
 Paroisses générales
 1 Les paroisses générales fixent dans leur règlement d'organisation
 
@@ -1409,6 +1426,7 @@ parlement syndical; elles règlent la question de la suppléance.
 3 Les communes membres d'un syndicat peuvent donner à leurs représentants et représentantes des
 
 instructions qui peuvent être contraignantes.
+
 Art. 134
 Règlement d'organisation
 1 Les syndicats de communes édictent un règlement d'organisation.
@@ -1483,6 +1501,7 @@ applicables par analogie. Le droit de vote appartient aux personnes domiciliées
 concerné qui ont le droit de vote en matière cantonale.
 Art. 139 [Teneur du 17. 6. 2007]
 Périmètre [Teneur du 17. 6. 2007]
+
 1 Le Conseil-exécutif fixe le périmètre de chacune des conférences régionales par voie d'ordonnance. Il
 
 entend les communes au préalable.
@@ -1652,6 +1671,7 @@ législation spéciale sont réservées.
 3 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
 
 d'organisation.
+
 4 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
 
 des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
@@ -1765,7 +1785,6 @@ des autorités.
 
 elle ne peut se rapporter à plus d'un objet et doit contenir une clause de retrait exempte de réserve ainsi
 que le nom des personnes habilitées à la retirer.
-
 4 Les initiatives doivent être déposées au secrétariat six mois au plus tard après le début de la collecte de
 
 signatures.
@@ -1819,6 +1838,7 @@ membres en fonction de leur importance démographique.
 2 L'importance démographique est déterminée en application de l'article 7 de la loi du 27 novembre 2000
 
 sur la péréquation financière et la compensation des charges (LPFC) [RSB 631.1].
+
 3 Le canton accorde des subventions appropriées sous forme de subventions de base complétées par
 
 des subventions par habitant aux conférences régionales pour leurs frais administratifs. Les frais de
@@ -1831,7 +1851,6 @@ cantonales en faveur de projets sont régis par la législation spéciale.
 
 coûts sont régis par voie réglementaire.
 Art. 156 [Teneur du 10. 4. 2008]
-
 Les décisions et les actes législatifs des organes d’une conférence régionale, les élections et votations
 auxquelles ils procèdent ainsi que leurs autres arrêtés sont susceptibles de recours conformément aux
 dispositions de la loi sur la procédure et la juridiction administratives.
@@ -1910,7 +1929,7 @@ plusieurs cantons,
 
 h
 
-concernant la conservation des documents importants.
+... [Abrogée le 31. 3. 2009]
 
 3 Il peut déléguer sa compétence législative selon l'alinéa 2, lettre c en totalité ou en partie à la Direction
 
@@ -1925,7 +1944,9 @@ Les actes législatifs suivants sont modifiés:
 5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants
 (LiLAVS) [RSB 841.11]
 6. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (LPCC) [RSB 841.31]
+survivants et invalidité (LPCC) [Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale
+sur les prestations complémentaires à l'AVS et à l'AI (LiLPC); RSB 841.31]
+
 7. Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels [RSB 555.1]
 8. Loi du 17 avril 1966 sur la projection des films [Abrogée le 14. 4. 2003 (ROB 03–121); RSB 935.41]
 9. Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information; LIn) [RSB 107.1]
@@ -1964,19 +1985,23 @@ Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
 ACE no 1972 du 2 septembre 1998:
+
 entrée en vigueur le 1er janvier 1999
 Appendice
 16.3.1998 L
 ROB 98–57; en vigueur dès le 1. 1. 1999
 Modifications
 23.6.2004 L
-
 ROB 05–14; en vigueur dès le 1. 5. 2005
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 17.6.2007 L
 ROB 07–103; en vigueur dès le 1. 1. 2008 et le 1. 7. 2008 (art. 141, al. 1, lettre c
 ACE no 1764 du 24 octobre 2007:
@@ -1994,3 +2019,7 @@ Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 28.1.2009 L
 ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
+31.3.2009 L
+ROB 09–111 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2010
+31.3.2009 L
+ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
