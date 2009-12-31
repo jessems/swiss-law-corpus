@@ -3,19 +3,21 @@ jurisdiction: "TI"
 number: "6.4.2.1.4"
 title: "Raccomandazioni relative al compenso dei genitori affilianti ai sensi dell’art. 294 CCS"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126430/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126439/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22614"
 format: "pdf"
 ---
 
+6.4.2.1.4: Raccomandazioni relative al compenso dei genitori aﬃlianti ai sensi dell’art. 294 CCS - 15
+dicembre 2010
+
 6.4.2.1.4
 Raccomandazioni
-relative al compenso dei genitori affilianti ai sensi
-dell’art. 294 CCS
-(del 6 novembre 2006)
+relative al compenso dei genitori affilianti ai sensi dell’art. 294 CCS
+(del 15 dicembre 2009)
 Il Dipartimento della sanità e della socialità,
-richiamati
+richiamati:
 gli art. 294 e 276 CCS;
 l’art. 3 cpv. 2 lett. b) dell’Ordinanza sull’accoglimento di minori a scopo di aﬃliazione e di adozione del
 19 ottobre 1977 (OAMin);
@@ -37,24 +39,32 @@ Affidamento professionale e S.O.S.
 
 Compenso mensile
 massimo raccomandato
-CHF 990.-CHF 1800.-CHF 2250.--
+fr. 990.–
+fr. 1800.–
+fr. 2250.–
 
 L’ammontare del contributo al compenso corrisposto dai genitori del minorenne è stabilito in:
 
 Condizioni di reddito familiare
+Famiglia senza prestazioni LAPS
+
+[1]
+
+[2]
+Famiglia con prestazioni LAPS,
+senza prestazioni di assistenza
+[3]
+Famiglia con prestazioni LAPS
+di cui prestazioni di assistenza
 
 Ammontare del contributo
 mensile
-1)
-da CHF 400.-- fino a
-Famiglia senza prestazioni LAPS
-concorrenza del compenso
-corrisposto alla famiglia
-affidataria
-Famiglia con prestazioni LAPS,
-CHF 400.-senza prestazioni di assistenza
-Famiglia con prestazioni LAPS
-CHF 220.-di cui prestazioni di assistenza
+da fr. 220.– fino a concorrenza
+del compenso corrisposto alla
+famiglia affidataria
+fr. 400.–
+fr. 220.–
+
 3.
 
 A partire dal 15° giorno consecutivo di rientro presso la propria famiglia, tutti gli importi mensili indicati
@@ -62,13 +72,29 @@ vengono ridotti del 50%.
 
 4.
 
-Le presenti raccomandazioni sono pubblicate nel bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entrano in vigore il 1° gennaio 2007.
+Per aﬃdamenti multipli nei centri educativi e/o in famiglia aﬃdataria, gli importi mensili indicati al punto
+2 sono ridotti del:
+- 30% a partire dal 3° ﬁglio, per il 3° ﬁglio e i successivi, per le famiglie senza prestazioni LAPS e per
+le famiglie con prestazioni LAPS senza prestazioni di assistenza;
+- 30% a partire dal 2° ﬁglio, per il 2° ﬁglio e i successivi, per le famiglie con prestazioni LAPS di cui
+prestazioni di assistenza.
 
-Pubblicata nel BU 2006, 466.
+5.
 
-Note:
-1)
-2000.
+Nel contributo mensile a carico dei genitori del minorenne (di cui al punto 2), non sono incluse le
+seguenti spese: spese inerenti alla salute, spese personali non indispensabili.
 
-Legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno
+6.
+
+Le presenti raccomandazioni sono pubblicate nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
+entrano in vigore il 1° gennaio 2010.
+
+Pubblicata nel BU 2009, 561.
+
+[1]
+[2]
+[3]
+
+Legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno 2000.
+Legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno 2000.
+Legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno 2000.
