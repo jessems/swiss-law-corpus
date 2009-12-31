@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/96085/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/96086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -321,11 +321,11 @@ Das Vereinsrecht des Beamten ist, unter Vorbehalt der öffentlichenrechtlichen B
 -7-
 
 6. Kapitel: Vorsorgeeinrichtungen
-Art. 293
-Aufnahme in die Vorsorgekasse - Krankenkasse
+Art. 293,6 Aufnahme in die Vorsorgekasse - Krankenkasse
 1
 Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist der Beamte gegen
-die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Vorsorgekasse für das Personal des Staates Wallis (VPSW) versichert.
+die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL
+versichert.
 2
 Aufgehoben
 3
@@ -345,12 +345,11 @@ der Verwaltung oder des Beamten erfordert. Im Falle einer endgültigen Versetzun
 anzuzeigen.
 2
 Im Falle einer Versetzung hat der Beamte das Recht, innert der reglementarischen Kündigungsfrist seine Demission einzureichen.
-Art. 323
-Rücktritt aus Alters- und Gesundheitsgründen
+Art. 323,6 Rücktritt aus Alters- und Gesundheitsgründen
 1
 Das ordentliche Rücktrittsalter wird durch das Gesetz über die Vorsorgekasse für das Personal des Staates Wallis festgelegt. Vorbehalten bleibt die Festlegung des Höchstalters durch den Staatsrat.
 2
-Der Staatsrat kann das Dienstverhältnis eines Beamten bei bleibender Unfähigkeit zur Ausübung seiner Funktion auflösen. Vorbehalten bleiben die Bestimmungen zur Vorsorgekasse für das Personal des Staates Wallis.
+Der Staatsrat kann das Dienstverhältnis eines Beamten bei bleibender Unfähigkeit zur Ausübung seiner Funktion auflösen. Vorbehalten bleiben die Bestimmungen der PKWAL.
 Art. 33
 Auflösung des definitiven Dienstverhältnisses
 1
@@ -444,6 +443,9 @@ Art. 29, 32
 5
 Änderung vom 11. September 2008: n.W.: Art.
 23
+6
+Änderung vom 10. September 2009: n.W.: Art.
+29, 32
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
@@ -466,10 +468,14 @@ GS/VS 2007, 54
 
 1.1.2007
 
-Abl. Nr. 10/2008
+GS/VS 2008, 36
 
 1.8.2008
 
 Abl. Nr. 39/2008
 
 1.1.2009
+
+Abl. Nr. 38/2009
+
+1.1.2010

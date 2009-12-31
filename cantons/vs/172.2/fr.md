@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/96085/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/96086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -317,10 +317,9 @@ Droit d’association
 Le droit d’association est garanti au fonctionnaire sous réserve des dispositions de droit public.
 
 Chapitre 6 : Institutions de prévoyance
-Art. 293
-Affiliation à la caisse de prévoyance - caisse maladie
+Art. 293,6 Affiliation à la caisse de prévoyance - caisse maladie
 1
-Le fonctionnaire est assuré contre les conséquences économiques de la vieillesse, de l'invalidité et du décès auprès de la caisse de prévoyance du personnel de l'Etat du Valais (CPPEV), sous réserve de dispositions légales spéciales.
+Le fonctionnaire est assuré contre les conséquences économiques de la vieillesse, de l'invalidité et du décès auprès de CPVAL, sous réserve de dispositions légales spéciales.
 2
 Abrogé
 3
@@ -352,7 +351,7 @@ prévoyance du canton du Valais. Demeure réservée la fixation par le Conseil
 d'Etat de l'âge limite.
 2
 Le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire atteint d'une incapacité durable d'exercer sa fonction. Demeurent réservées les
-dispositions régissant la caisse de prévoyance du personnel de l'Etat du Valais.
+dispositions régissant CPVAL.
 Art. 33
 Fin des rapports de service en cas de nomination définitive
 1
@@ -430,13 +429,7 @@ Les secrétaires: A. Burrin, P. Amherd
 172.2
 -9-
 
-Intitulé et modifications
-
-Publication
-
-Entrée en
-vigueur
-
+Intitulé et m odifications
 L fixant le statut des fonctionnaires et employés
 de l’Etat du Valais du 11 mai 1983
 1
@@ -449,13 +442,21 @@ modification du 12 octobre 2006: n.t.: art. 29, 32
 modification du 14 février 2008: n.t.: art. 1, 2
 5
 modification du 11 septembre 2008: n.t.: art. 23
+6
+modification du 10 septembre 2009: n.t.: art. 29,
+32
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée en
+vigueur
 
 RO/VS 1984, 1
 RO/VS 1995, 34
 RO/VS 2005, 43
 RO/VS 2007, 54
-BO No 10/2008
+RO/VS 2008, 34
 BO No 39/2008
 
 1.8.1984
@@ -464,3 +465,7 @@ BO No 39/2008
 1.1.2007
 1.8.2008
 1.1.2009
+
+BO No 39/2009
+
+1.1.2010
