@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20070401-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relative à la loi sur les télécommunications
 
 784.101.112
 
-du 17 novembre 1997 (Etat le 1er avril 2007)
+du 17 novembre 1997 (Etat le 1er janvier 2010)
 
 La Commission fédérale de la communication,
 vu les art. 11a, al. 4, 24a, al. 2, et 28, al. 4, de la loi du 30 avril 1997
@@ -258,7 +258,7 @@ l’annexe 3.
 
 4
 
-Introduite par le ch. I de l'O de la Commission fédérale de la communication du
+Introduite par le ch. I de l’O de la Commission fédérale de la communication du
 28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
 
 O relative relative à la LTC
@@ -278,7 +278,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 11
 
-Abrogé par le ch. I de l'O de la Commission fédérale de la communication du
+Abrogé par le ch. I de l’O de la Commission fédérale de la communication du
 28 fév. 2007, avec effet au 1er avril 2007 (RO 2007 987).
 
 5
@@ -297,7 +297,7 @@ des numéros entre fournisseurs de services de télécommunication
 Annexe 2
 
 Prescriptions techniques et administratives concernant le libre choix
-du fournisseur des liaisons nationales et internationales (6e édition)
+du fournisseur des liaisons nationales et internationales (7e édition)
 
 Annexe 3
 
@@ -311,5 +311,5 @@ financières produites par les fournisseurs de services de télécommunication o
 
 Les annexes 1 à 3 et leurs modifications ne sont publiées ni au RO ni au RS.
 Elles peuvent être obtenues auprès de l’Office fédéral de la communication, rue de
-l’Avenir 44, case postale, 2501 Bienne ou être téléchargées à l’adresse Internet
-www.ofcom.ch (voir RO 2003 3244, 2005 5029, 2007 987).
+l’Avenir 44, case postale, 2501 Bienne ou téléchargées à l’adresse Internet
+www.ofcom.ch (voir RO 2003 3244, 2005 5029, 2007 987, 2009 5829).
