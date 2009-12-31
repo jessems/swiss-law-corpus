@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.111"
 title: "Verordnung über die Ausgleichskasse des Kantons Bern und ihre Zweigstellen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/103725/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19968"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 6 Absatz 2, 7 Absatz 5, 9, 11 Absatz 2, 21 Absatz 2 und 24 des
 Einführungsgesetzes vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
-Hinterlassenenversicherung (EG AHVG) [BSG 841.11] ,
+Hinterlassenenversicherung (EG AHVG) [BSG 841.11],
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 I. Ausgleichskasse des Kantons Bern
@@ -33,23 +33,31 @@ Organisation
 1. Aufsichtsrat
 Der Aufsichtsrat hat neben den in Artikel 12 EG AHVG [BSG 841.11] genannten Aufgaben, insbesondere
 a
-b
-c
-d
-
-e
-f
 
 die Revisionsstelle der AKB zu bezeichnen;
+
+b
+
 Dienst- und Aufsichtsbeschwerden gegen die Direktorin oder den Direktor der AKB zu
 behandeln;
-Beschwerden gegen Personalentscheide der Direktorin oder des Direktors der AKB zu
-beurteilen, wobei die Instruktion der Justiz-, Gemeinde- und Kirchendirektion obliegt;
+
+c
+
+... [Aufgehoben am 14. 10. 2009] ;
+
+d
+
 über den Rückgriff auf die verantwortlichen Personen bei Schadenersatzforderungen in
 Anwendung von Artikel 70 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und
 Hinterlassenenversicherung (AHVG) [SR 831.10] zu entscheiden;
+
+e
+
 dringliche Massnahmen im Sinne von Artikel 72 Absatz 2 und 3 AHVG [SR 831.10] anzuordnen
 und
+
+f
+
 Geschäfte des Regierungsrats vorzuprüfen.
 
 Art. 3
@@ -67,12 +75,12 @@ die Geschäftsführung der AKB.
 2 Der Aufsichtsrat erstattet dem Regierungsrat bei besonderen Vorkommnissen Bericht.
 
 Art. 5
+
 Zusammenarbeit zwischen der AKB und anderen Stellen
-
 1. ASVS
-1 Die AKB und das Amt für Sozialversicherung und Stiftungsaufsicht (ASVS) arbeiten kostenlos zusammen
+1 Die AKB und das Amt für Sozialversicherung und Stiftungsaufsicht (ASVS) arbeiten kostenlos
 
-und unterstützen sich gegenseitig beim Erarbeiten von Unterlagen.
+zusammen und unterstützen sich gegenseitig beim Erarbeiten von Unterlagen.
 2 Für die Erfüllung der Aufgaben in der Kinderzulagenordnung räumt die AKB dem ASVS im Sinne eines
 
 Abrufverfahrens den elektronischen Zugriff auf ihr Zentralregister ein.
@@ -88,14 +96,14 @@ den elektronischen Zugriff auf die notwendigen Steuerdaten gegen Entschädigung 
 Steuerverwaltung vom Steuergeheimnis schriftlich entbunden hat. Die kantonale Steuerverwaltung kann
 entsprechende Kontrollen durchführen.
 Art. 7
-3. Regierungsstatthalterämter
-Die AKB und die Regierungsstatthalterämter informieren sich gegenseitig über das Ergebnis der
-vorgenommenen Kontrollbesuche bei den Zweigstellen bzw. den Gemeinden.
+... [Aufgehoben am 14. 10. 2009]
 II. Zweigstellen
 Art. 8
 Träger
 1 Träger einer Zweigstelle ist die Einwohnergemeinde, welche die Zweigstelle führt.
-2 Führen mehrere Gemeinden gemeinsam eine Zweigstelle, so bestimmen sie den Träger der Zweigstelle.
+2 Führen mehrere Gemeinden gemeinsam eine Zweigstelle, so bestimmen sie den Träger der
+
+Zweigstelle.
 3 Der Träger und die für die Führung der Zweigstelle verantwortliche Person sind der AKB zur Kenntnis zu
 
 bringen.
@@ -120,17 +128,24 @@ laufend alle erheblichen Veränderungen.
 
 a
 
-b
-c
-d
-e
-
 Abrechnung von Lohnbeiträgen und der damit verbundenen Überprüfung der
 Versicherungspflicht der Arbeitgeberinnen und Arbeitgeber in der beruflichen Vorsorge und in der
 Unfallversicherung;
+
+b
+
 Registerführung der AKB;
+
+c
+
 Eröffnung und Nachführung von individuellen Konten;
+
+d
+
 Überprüfung von Leistungsansprüchen und -abrechnungen;
+
+e
+
 Überprüfung der Arbeitgeberinnen und Arbeitgeber, die nicht der Arbeitgeberkontrolle
 unterstehen.
 
@@ -169,25 +184,30 @@ Verwaltungskostenbeiträge
 1 Der Verwaltungskostenbeitrag für Selbstständigerwerbende und nichterwerbstätige Personen darf drei
 
 Prozent der geschuldeten persönlichen AHV/IV/EO-Beiträge nicht übersteigen.
-2 Der Verwaltungskostenbeitrag für Arbeitgeberinnen und Arbeitgeber darf zweieinhalb Prozent der auf der
+2 Der Verwaltungskostenbeitrag für Arbeitgeberinnen und Arbeitgeber darf zweieinhalb Prozent der auf
 
-Lohnsumme geschuldeten AHV/IV/EO-Beiträge nicht übersteigen.
+der Lohnsumme geschuldeten AHV/IV/EO-Beiträge nicht übersteigen.
 3 Keine Verwaltungskostenbeiträge werden erhoben auf Beiträgen, die
 
 a
-b
-c
 
 der beitragspflichtigen Person nach den Vorschriften der AHV-Gesetzgebung erlassen werden
 und von der Wohnsitzgemeinde zu bezahlen sind;
+
+b
+
 von Arbeitnehmerinnen und Arbeitnehmern bezahlt werden, deren Arbeitgeberinnen und
 Arbeitgeber nicht der AHV-Beitragspflicht unterstehen;
+
+c
+
 von Lehranstalten bei ihren Schülerinnen, Schülern und Studierenden oder von Anstalten des
 Straf- und Massnahmenvollzugs und von Jugendheimen bei ihren Insassinnen oder Insassen als
 Mindestbeitrag direkt erhoben werden.
 
 Art. 17
 Verwaltungskostenzuschüsse
+
 1. Art
 1 Die AKB entschädigt die Träger der Zweigstellen durch finanzielle Abgeltung.
 2 Sie kann geeignete Zweigstellen zusätzlich mit besonderen Einrichtungen zur Verbesserung der
@@ -195,20 +215,22 @@ Verwaltungskostenzuschüsse
 Geschäftserledigung unterstützen.
 Art. 18
 2. Höhe
-1 Die Träger der Zweigstellen erhalten von der AKB für die Verrichtung ihrer allgemeinen Aufgaben jährlich
+1 Die Träger der Zweigstellen erhalten von der AKB für die Verrichtung ihrer allgemeinen Aufgaben
 
-insgesamt 15 Prozent der von der AKB vereinnahmten Verwaltungskostenbeiträge.
-2 Sie erhalten zusätzlich für die Durchführung der kantonalen Kinderzulagenordnung jährlich insgesamt ein
+jährlich insgesamt 15 Prozent der von der AKB vereinnahmten Verwaltungskostenbeiträge.
+2 Sie erhalten zusätzlich für die Durchführung der kantonalen Kinderzulagenordnung jährlich insgesamt
 
-halbes Prozent bis ein ganzes Prozent der von der AKB vereinnahmten Arbeitgeberbeiträge.
+ein halbes Prozent bis ein ganzes Prozent der von der AKB vereinnahmten Arbeitgeberbeiträge.
 Art. 19
 3. Verteilung
 1 Der auf den Träger einer Zweigstelle entfallende Anteil berücksichtigt
 
 a
-b
 
 zu drei Vierteln die während des Geschäftsjahrs für die AKB vereinnahmte Beitragssumme und
+
+b
+
 zu einem Viertel die Zahl der am Ende des Geschäftsjahres registrierten und für die AKB
 geführten rentenberechtigten Personen.
 
@@ -218,11 +240,15 @@ gewichtet.
 3 Die Gewichtung beträgt
 
 a
-b
-c
 
 100 Prozent für die 120 Zweigstellen mit den grössten Werten;
+
+b
+
 75 Prozent für die nächsten 50 Zweigstellen;
+
+c
+
 50 Prozent für die übrigen Zweigstellen.
 
 Art. 20
@@ -241,7 +267,6 @@ Förderung der Zusammenarbeit der Träger zur gemeinsamen Führung von Zweigstel
 1 Als Entschädigung für den Zusammenschluss von Zweigstellen nach dem 1. Januar 1997 bis vier Jahre
 
 [Fassung vom 25. 10. 2000] nach Inkrafttreten dieser Bestimmung erhält jeder beteiligte Träger von der AKB
-
 einmalig einen Beitrag, der dem Fünffachen der für das Jahr 1996 ausbezahlten
 Verwaltungskostenzuschüsse, höchstens aber 50 000 Franken entspricht.
 2 Als Zusammenschluss gelten alle Zusammenarbeitsformen, bei denen die zusammengeschlossenen
@@ -252,17 +277,21 @@ Zweigstellen nach aussen und gegenüber der AKB als eine einzige Zweigstelle auf
 Zusammenschlussbeiträge der AKB vollumfänglich zurückzuerstatten.
 Art. 23
 Aufhebung bisherigen Rechts
-Die Verordnung vom 9. Dezember 1983 über die Ausgleichskasse des Kantons Bern und ihre Zweigstellen
-wird aufgehoben.
+
+Die Verordnung vom 9. Dezember 1983 über die Ausgleichskasse des Kantons Bern und ihre
+Zweigstellen wird aufgehoben.
 Art. 24
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 Bern, 4. November 1998
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang
-4. 11. 1998 V BAG 98–80, in Kraft am 1. 1. 1999
-Änderung
-25. 10. 2000 V BAG 00–108, in Kraft am 1. 1. 2001
+4.11.1998 V
+BAG 98–80, in Kraft am 1. 1. 1999
+Änderungen
+25.10.2000 V
+BAG 00–108, in Kraft am 1. 1. 2001
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
