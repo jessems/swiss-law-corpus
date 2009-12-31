@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.413"
 title: "Verordnung über die Promotion zur Doktorin / zum Doktor der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/127862/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22807"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ werden für jedes Semester das kommentierte Vorlesungsverzeichnis
 welches mit der Immatrikulation eröffnet wird. Die Informationen gelten als zugegangen, sobald sie von der UniAccess-Mailbox abrufbar
 sind.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 1
 
@@ -126,7 +126,7 @@ Schweizer
 mitglied bereit erklärt, die Betreuung zu übernehmen.
 Universitäten
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 3
 
@@ -215,7 +215,7 @@ riti sowie die Privatdozentinnen und -dozenten der Rechtswissenschaftlichen Faku
 2 Wird die Dissertation durch eine Privatdozentin oder einen Privatdozenten betreut, wirkt stets ein Fakultätsmitglied als weitere Betreuungsperson mit.
 3 Beim allgemeinen Doktorat gilt der Grundsatz der Einzelbetreuung. Auf Antrag des oder der Doktorierenden und mit Zustimmung der hauptverantwortlichen Betreuungsperson wird eine weitere
 Betreuungsperson beigezogen. Der Antrag muss beim Dekanat eingereicht werden.
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 5
 
@@ -299,7 +299,7 @@ rikulation im betreffenden Semester voraus.
 der Doktoratsordnung erfüllt, kann der Promotionsantrag beim Dekanat mit folgenden Unterlagen eingereicht werden:
 a. Anmeldeformular,
 b. Lebenslauf,
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 7
 
@@ -385,7 +385,7 @@ a. die Zulassung zum Doktorat erschlichen worden ist oder
 b. ein unlauteres Verhalten im Sinne von §§ 20 und 30 vorliegt,
 wird dieser durch die Fakultätsversammlung aberkannt; allfällige Urkunden werden eingezogen.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 9
 
@@ -447,18 +447,17 @@ movieren.
 vom 30. August 1994 begonnen hat, kann ab dem Herbstsemester 2009 neuen Ordnung
 in das Doktorat nach neuer Ordnung übertreten, sofern allfällige Auflagen und Bedingungen erfüllt werden.
 2 Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen.
-
-Im Namen des Universitätsrates
-Die Präsidentin: Der Aktuar:
-Aeppli
-Brändli
+§ 46.3 Dem gemäss der Promotionsordnung vom 30. August 1994 Abschluss nach
+erworbenen Titel «Dr. iur.» entspricht die englische Übersetzung «PhD». alter Ordnung
 
 1
-2
 
 OS 64, 313.
 LS 415.31.
+3 Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit
+1. Januar 2010.
+2
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 11
