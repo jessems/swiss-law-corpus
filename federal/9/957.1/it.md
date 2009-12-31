@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20091001-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui titoli contabili
 957.1
 
 (Legge sui titoli contabili, LTCo)
-del 3 ottobre 2008 (Stato 1° ottobre 2009)
+del 3 ottobre 2008 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 98 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
@@ -878,36 +878,24 @@ Le leggi qui appresso sono modificate come segue:
 
 1. Codice civile13
 Art. 901 cpv. 3
-3 La costituzione in pegno di titoli contabili è retta esclusivamente
+…
 
-dalla legge del 3 ottobre 200814 sui titoli contabili.
-
-2. Legge del 25 giugno 193015 sulle obbligazioni fondiarie
+2. Legge del 25 giugno 193014 sulle obbligazioni fondiarie
 Art. 7
-I. Obbligazioni
-fondiarie
-a. Forma
-
-1 Le obbligazioni fondiarie possono essere emesse sotto forma di titoli
-
-di credito, certificati globali o diritti valori. Tali obbligazioni fondiarie
-sono nominative o al portatore.
-2 Le obbligazioni fondiarie possono essere emesse anche sotto forma
-
-di contratti di mutuo scritti.
-3 Se si emettono obbligazioni fondiarie nominative, la centrale tiene
-
-un registro in cui vengono iscritti i proprietari e gli usufruttuari, indicandone nomi e indirizzi. Il registro non è pubblico.
-4 L’iscrizione
-
-nel registro presuppone un certificato dell’acquisto
-dell’obbligazione fondiaria in proprietà o della costituzione di un usufrutto.
-
-5 Nei confronti della centrale è considerato avente diritto chi è iscritto
-
-nel registro.
+…
 Art. 8
-b. Contenuto
+…
+Art. 9
+…
+
+3. Codice delle obbligazioni15
+Art. 470 cpv. 2bis
+2bis …
+
+Art. 622 cpv. 1
+…
+Art. 627 n. 14
+…
 
 13
 14
@@ -915,155 +903,41 @@ b. Contenuto
 
 14
 
-Il Consiglio federale può emanare disposizioni concernenti il contenuto delle obbligazioni fondiarie.
-
-RS 210
-RS 957.1
-RS 211.423.4
+RS 210. La modifica qui appresso é inserita nel codice menzionato.
+RS 211.423.4. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
 
 957.1
 
 LF
 
-Art. 9
-c. Attestazione
-della copertura
-legale
-
-Prima dell’emissione delle obbligazioni fondiarie, gli organi responsabili attestano l’esistenza della copertura legale.
-
-3. Codice delle obbligazioni16
-Art. 470 cpv. 2bis
-2bis …17
-
-Art. 622 cpv. 1
-1 Le azioni sono nominative o al portatore. Le azioni emesse quali
-
-titoli contabili ai sensi della legge del 3 ottobre 200818 sui titoli contabili prendono la forma, dal punto di vista del diritto della società
-anonima, di azioni nominative o di azioni al portatore.
-Art. 627 n. 14
-Non obbligano, se non sono contenute nello statuto, le disposizioni
-riguardanti:
-14. la possibilità di convertire in una forma diversa azioni emesse
-sotto una forma determinata, nonché una ripartizione delle
-spese risultanti, sempre che diverga dalla normativa della
-legge del 3 ottobre 200819 sui titoli contabili.
 Art. 973a
-1 Il depositario è autorizzato a custodire, senza separarli, titoli di
-G. Custodia
-collettiva,
-certificato globale credito fungibili di più deponenti, salvo che un deponente esiga esplie diritti valori
-citamente che i suoi titoli siano custoditi separatamente.
-I. Custodia
-collettiva di titoli 2 Se titoli di credito fungibili sono affidati a un depositario in custodia
-di credito
+…
+Art. 973b
+…
+Art. 973c
+…
 
-collettiva, con la fornitura al depositario il deponente diventa comproprietario per quote dei titoli di credito della stessa categoria appartenenti al portafoglio custodito collettivamente. Per stabilire la quota è
-determinante il valore nominale o, nel caso dei titoli di credito senza
-valore nominale, il loro numero.
+4. Legge federale dell’11 aprile 188916 sulla esecuzione e sul fallimento
+Art. 287 cpv. 3
+…
+
+5. Legge dell’8 novembre 193417 sulle banche
+Capo ottavo (art. 17)
+Abrogato
+Art. 37d
+…
 
 16
 17
-18
-19
 
-RS 220
-La modifica qui appresso é inserita nel codice menzionato.
-RS 957.1
-RS 957.1
+RS 281.1. La modifica qui appresso é inserita nella L menzionata.
+RS 952.0. La modifica qui appresso é inserita nella L menzionata.
 
 15
 
 957.1
 
-Titoli contabili
-
-3 Il deponente ha diritto, in ogni momento e indipendentemente dalla
-
-partecipazione o dal consenso degli altri deponenti, a farsi consegnare,
-nella misura della sua quota, titoli di credito appartenenti al portafoglio custodito collettivamente.
-Art. 973b
-II. Certificato
-globale
-
-1 Il debitore può emettere certificati globali o sostituire con un certifi-
-
-cato globale più titoli di credito fungibili affidati a un solo depositario,
-sempre che le condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
-2 Il certificato globale è un titolo di credito della stessa categoria dei
-
-singoli diritti che esso rappresenta. Esso è comproprietà dei deponenti
-partecipanti, proporzionalmente alla loro partecipazione. Alla posizione giuridica e ai diritti dei comproprietari del certificato globale si
-applica per analogia l’articolo 973a capoverso 2.
-Art. 973c
-III. Diritti valori
-
-1 Il debitore può emettere diritti con la stessa funzione di titoli di
-
-credito (diritti valori) o sostituire con diritti valori titoli di credito o
-certificati globali fungibili affidati a un solo depositario, sempre che le
-condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
-2 Il debitore tiene un registro dei diritti valori che ha emesso, nel quale
-
-iscrive il numero e il taglio dei diritti valori emessi, nonché i creditori.
-Il registro non è pubblico.
-3 I diritti valori sono costituiti con l’iscrizione nel registro e sono
-
-effettivi soltanto in conformità di tale iscrizione.
-4 Il trasferimento di diritti valori necessita di una dichiarazione scritta
-
-di cessione. La loro costituzione in pegno sottostà alle disposizioni
-concernenti il diritto di pegno sui crediti.
-
-4. Legge federale dell’11 aprile 188920 sulla esecuzione e sul fallimento
-Art. 287 cpv. 3
-3 La revocazione non è in particolare ammessa se valori mobiliari,
-
-titoli contabili o altri strumenti finanziari negoziati su un mercato
-rappresentativo sono stati costituiti in garanzia e in precedenza il
-debitore:
-
-20
-
 16
-
-RS 281.1
-
-957.1
-
-LF
-
-1.
-
-si è impegnato ad aumentare la garanzia in caso di cambiamenti del valore della garanzia o dell’importo dell’impegno
-garantito; o
-
-2.
-
-si è fatto concedere il diritto di sostituire una garanzia con una
-garanzia dello stesso valore.
-
-5. Legge dell’8 novembre 193421 sulle banche
-Capo ottavo (art. 17)
-Abrogato
-Art. 37d
-
-Separazione di valori depositati
-
-I valori depositati di cui all’articolo 16 sono separati dalla massa conformemente
-agli articoli 17 e 18 della legge del 3 ottobre 200822 sui titoli contabili. In caso di
-sottodotazione si applica l’articolo 19 della legge 3 ottobre 2008 sui titoli contabili.
-
-21
-22
-
-RS 952.0
-RS 957.1
-
-17
-
-957.1
-
-18
 
 Titoli contabili

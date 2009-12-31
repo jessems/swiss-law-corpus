@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20091001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les titres intermédiés∗
 957.1
 
 (LTI)
-du 3 octobre 2008 (Etat le 1er octobre 2009)
+du 3 octobre 2008 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 98, al. 1, et 122, al. 1, de la Constitution1,
@@ -905,41 +905,23 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 1. Code civil13
 Art. 901, al. 3
-3 L’engagement des titres intermédiés est régi exclusivement par la
+…
 
-loi du 3 octobre 2008 sur les titres intermédiés14.
-
-2. Loi du 25 juin 1930 sur l’émission de lettres de gage15
+2. Loi du 25 juin 1930 sur l’émission de lettres de gage14
 Art. 7
-I. Lettres de gage
-a. Forme
-
-1 Les lettres de gage peuvent être émises sous la forme de papiers-
-
-valeurs, de certificats globaux ou de droits-valeurs. Elles sont nominatives ou au porteur.
-2 Les lettres de gage peuvent également être émises sous la forme de
-
-contrats de prêt écrits.
-3 Lorsqu’elle émet des lettres de gage nominatives, la centrale tient
-
-un registre où sont inscrits le nom et l’adresse des propriétaires et
-des usufruitiers. Ce registre n’est pas public.
-4 L’inscription au registre n’a lieu qu’au vu d’une pièce établissant
-
-l’acquisition de la lettre de gage en propriété ou la constitution d’un
-usufruit.
-5 Dans les rapports avec la centrale, est seul légitimé celui qui est au
-
-bénéfice d’une inscription dans le registre.
+…
 Art. 8
-b. Contenu
-
-Le Conseil fédéral peut édicter des dispositions relatives au contenu
-des lettres de gage.
+…
 Art. 9
+…
 
-c. Attestation de la
-couverture légale
+3. Code des obligations15
+Art. 470, al. 2bis
+…
+Art. 622, al. 1
+…
+Art. 627, ch. 14
+…
 
 13
 14
@@ -947,149 +929,42 @@ couverture légale
 
 14
 
-Les organes responsables attestent avant l’émission des lettres de
-gage que la couverture légale existe.
-
-RS 210
-RS 957.1
-RS 211.423.4
-
-957.1
+RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
+RS 211.423.4. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 Loi fédérale
 
-3. Code des obligations16
-Art. 470, al. 2bis
-…17
-Art. 622, al. 1
-1 Les actions sont nominatives ou au porteur. De même, les actions
+957.1
 
-émises sous forme de titres intermédiés au sens de la loi du 3 octobre
-2008 sur les titres intermédiés18 sont nominatives ou au porteur.
-Art. 627, ch. 14
-Ne sont valables qu’à la condition de figurer dans les statuts les
-dispositions concernant:
-14. la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais
-qui résultent de cette conversion dans la mesure où ces règles
-dérogent à la loi du 3 octobre 2008 sur les titres intermédiés19.
 Art. 973a
-G. Dépôt collectif,
-certificat global et
-droits-valeurs
-I. Dépôt collectif
-de papiers-valeurs
+…
+Art. 973b
+…
+Art. 973c
+…
 
-1 Le dépositaire est autorisé à conserver ensemble les papiers-valeurs
+4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes
+et la faillite16
+Art. 287, al. 3
+…
 
-fongibles de plusieurs déposants à moins qu’un déposant n’exige
-expressément la conservation séparée de ses titres.
-2 Lorsqu’un
-
-déposant remet à un dépositaire des papiers-valeurs
-fongibles pour être conservés en dépôt collectif, il acquiert une part
-de copropriété sur l’ensemble des titres du même genre ainsi conservés. Sa quote-part est proportionnelle à la valeur nominale ou, à
-défaut, au nombre des titres déposés.
-3 Le déposant peut, sans le concours ni le consentement des autres
-
-déposants, exiger en tout temps la remise de papiers-valeurs à charge
-du dépôt collectif à hauteur de sa quote-part.
+5. Loi du 8 novembre 1934 sur les banques17
+Chapitre 8 (art. 17)
+Abrogé
+Art. 37d
+…
 
 16
 17
-18
-19
 
-RS 220
-Texte inséré dans ledit code.
-RS 957.1
-RS 957.1
+RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 15
 
 957.1
 
-Titres intermédiés
-
-Art. 973b
-II. Certificat global
-
-1 Le débiteur peut émettre des certificats globaux ou remplacer par
-un certificat global les papiers-valeurs fongibles conservés par un
-même dépositaire, pour autant que les conditions de l’émission ou
-ses statuts le prévoient ou que les déposants aient donné leur consentement.
-2 Le certificat global est un papier-valeur de même espèce que les
-
-papiers-valeurs qu’il remplace. Il appartient en copropriété aux
-propriétaires des titres qu’il remplace à proportion de leurs quoteparts respectives. L’art. 973a, al. 2, est applicable par analogie aux
-droits des copropriétaires.
-Art. 973c
-III. Droits-valeurs
-
-1 Le débiteur peut émettre des droits ayant la même fonction que des
-papiers-valeurs (droits-valeurs) ou remplacer par de tels droits des
-papiers-valeurs fongibles ou des certificats globaux conservés par un
-même dépositaire, pour autant que les conditions de l’émission ou
-les statuts de l’émetteur le prévoient ou que les déposants aient
-donné leur consentement.
-2 Le débiteur inscrit dans un registre le nombre et la valeur nominale
-
-des droits-valeurs émis ainsi que leurs créanciers. Ce registre n’est
-pas public.
-3 Les droits-valeurs sont créés par l’inscription dans le registre et
-
-n’existent que dans la mesure de cette inscription.
-4 Le transfert des droits-valeurs exige une cession écrite. Leur nan-
-
-tissement est soumis aux règles relatives à l’engagement des créances.
-
-4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite20
-Art. 287, al. 3
-3 La révocation est en particulier exclue lorsque des valeurs mobiliè-
-
-res, des titres intermédiés ou d’autres instruments financiers négociés sur un marché représentatif sont remis en sûreté et que le débiteur remplit une des conditions suivantes:
-
-20
-
 16
-
-RS 281.1
-
-957.1
-
-Loi fédérale
-
-1.
-
-il s’était engagé à compléter la sûreté en cas de modification
-de la valeur de la sûreté ou de la dette garantie;
-
-2.
-
-le droit de remplacer la sûreté par une sûreté de même valeur
-lui avait été octroyé.
-
-5. Loi du 8 novembre 1934 sur les banques21
-Chapitre 8 (art. 17)
-Abrogé
-Art. 37d
-
-Distraction de valeurs déposées
-
-Les valeurs déposées, au sens de l’art. 16, sont distraites conformément aux art. 17
-et 18 de la loi du 3 octobre 2008 sur les titres intermédiés22. En cas de découvert,
-l’art. 19 de cette loi est applicable.
-
-21
-22
-
-RS 952.0
-RS 957.1
-
-17
-
-957.1
-
-18
 
 Titres intermédiés
