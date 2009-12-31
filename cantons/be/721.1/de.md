@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108275/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -17,10 +17,12 @@ Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0],) Artikel 54 des Dekrets
 vom 22. März 1984 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD [BSG 725.1]),
 Artikel 5 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
-Strafgesetzbuches (EG StGB [BSG 311.0]), Artikel 33 des Energiegesetzes vom 14. Mai 1981 (EnG [BSG
-741.1]), Artikel 30 des Gesetzes vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz,
-DPG [BSG 426.41]) und Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
-(Umweltschutzgesetz, USG [SR 814.01]), [Ingress Fassung vom 24. 6. 2009]
+Strafgesetzbuches (EG StGB) [Aufgehoben durch G vom 9. 4. 2009 über das kantonale Strafrecht; BSG 311.1] ,
+Artikel 33 des Energiegesetzes vom 14. Mai 1981 (EnG [BSG 741.1]), Artikel 30 des Gesetzes vom 8.
+September 1999 über die Denkmalpflege (Denkmalpflegegesetz, DPG [BSG 426.41]) und Artikel 36 des
+Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG [SR 814.01]),
+[Ingress Fassung vom 24. 6. 2009]
+
 beschliesst:
 I. Allgemeines
 Art. 1 [Fassung vom 29. 10. 2008]
@@ -201,9 +203,9 @@ Art. 13 [Fassung vom 25. 10. 2000]
 Landschaftsschutzes werden durch die kantonalen Fachstellen in Zusammenarbeit mit den Gemeinden
 erstellt. Mit Zustimmung der Fachämter können die Inventare durch die Gemeinden erstellt werden
 2 Das archäologische Inventar wird durch die zuständige Fachstelle des Kantons erstellt.
-3 In den Inventaren sind die Objekte zu bezeichnen, für die das Inventar als Inventar des Kantons gilt ("K-
+3 In den Inventaren sind die Objekte zu bezeichnen, für die das Inventar als Inventar des Kantons gilt ('K-
 
-Objekte", Art. 22 Abs. 3 BewD [BSG 725.1]). Dazu gehören insbesondere:
+Objekte', Art. 22 Abs. 3 BewD [BSG 725.1]). Dazu gehören insbesondere:
 a
 
 die im Bauinventar als schützenswert bezeichneten Baudenkmäler,
@@ -913,8 +915,8 @@ Art. 45
 Familienwohnungen zu entsprechen.
 2 Für Aufenthaltsbereiche sind 5 Prozent der Bruttogeschossfläche aller Wohnungen, pro
 
-Mehrfamilienhaus mindestens aber 20 m2 [Fassung vom 24. 6. 2009] , vorzusehen beziehungsweise zur
-Fläche gemäss Absatz 1 hinzuzurechnen.
+Mehrfamilienhaus mindestens aber 20 m2, vorzusehen beziehungsweise zur Fläche gemäss Absatz 1
+hinzuzurechnen. [Fassung vom 24. 6. 2009]
 3 Die Baubewilligungsbehörde kann – sofern die zweckmässige Gestaltung der Aufenthaltsbereiche und
 
 Kinderspielplätze gewährleistet bleibt – die erforderliche Mindestfläche angemessen herabsetzen, wenn
@@ -1575,8 +1577,9 @@ c
 
 wird die Fahrbahn in Anspruch genommen, so sind die in der Verordnung über die
 Strassensignalisation [Aufgehoben durch Strassenverkehrsverordnung vom 20. 10. 2004, BSG
-761.111] und in den Normen der Schweizerischer Verband der Strassen- und Verkehrsfachleute
-[Fassung vom 24. 6. 2009] (VSS) vorgesehenen Sicherungsmassnahmen zu treffen.
+761.111] und in den Normen des Schweizerischen Verbandes der Strassen- und
+Verkehrsfachleute [Fassung vom 24. 6. 2009] (VSS) vorgesehenen Sicherungsmassnahmen zu
+treffen.
 
 Art. 77
 4.3 Sanitäre Einrichtungen
@@ -2155,17 +2158,17 @@ Schutzinteresse überwiegendes öffentliches Interesse am Bauvorhaben besteht.
 XV. Baubewilligungs- und Beschwerdeverfahren, Baupolizei
 Art. 101
 1. Zuständigkeit für Gewässer ohne Gemeindehoheit
-1 Für die Bewilligung von Bauvorhaben in Gewässern, die keiner Gemeindehoheit unterliegen, ist der
+1 Für die Bewilligung von Bauvorhaben in Gewässern, die keiner Gemeindehoheit unterliegen, ist das
 
-Regierungsstatthalter zuständig. [Fassung vom 26. 10. 1994]
+Regierungsstatthalteramt [Fassung vom 14. 10. 2009] zuständig. [Fassung vom 26. 10. 1994]
 
 2 Im Baupolizeiverfahren ist die Baupolizeibehörde der Gemeinde zuständig, der die betroffene
 
 Gewässerfläche vorgelagert ist. [Fassung vom 26. 10. 1994]
-3 Ist die Zuständigkeit streitig, so entscheidet über diese unter Gemeinden desselben Amtsbezirks der
+3 Ist die Zuständigkeit streitig, so entscheidet über diese unter Gemeinden desselben Verwaltungskreises
 
-Regierungsstatthalter, im übrigen das Amt für Gemeinden und Raumordnung. [Entspricht dem bisherigen
-Absatz 2]
+das Regierungsstatthalteramt [Fassung vom 14. 10. 2009] , im übrigen das Amt für Gemeinden und
+Raumordnung. [Entspricht dem bisherigen Absatz 2]
 4 ... [Aufgehoben am 26. 10. 1994]
 
 Art. 101a [Fassung vom 26. 10. 1994]
@@ -2460,9 +2463,9 @@ Art. 118
 1 Baureglemente, Zonenpläne und Überbauungsordnungen sind mit dem Bericht über die Information und
 
 die Mitwirkung der Bevölkerung und mit den notwendigen Erläuterungen oder technischen Berichten in der
-mit dem Amt für Gemeinden und Raumordnung für den Einzelfall abgesprochenen Anzahl Exemplaren
-dem Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung einzureichen.
-[Fassung vom 26. 10. 1994]
+für den Einzelfall abgesprochenen Anzahl Exemplaren dem Amt für Gemeinden und Raumordnung
+einzureichen. Eine Kopie des Überweisungsschreibens geht an das Regierungsstatthalteramt. [Fassung
+vom 14. 10. 2009]
 2 Bei besonderen Bauten und Anlagen (Art. 19 und 20 BauG [BSG 721.0] ) und bei
 
 Überbauungsordnungen für Zonen mit Planungspflicht (Art. 92 ff. BauG) sind in der Regel auch über die
@@ -2506,11 +2509,11 @@ Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
 Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss aber gewährleistet sein.
 Art. 120
-4.1.3 Pflichten der Gemeinde und des Regierungsstatthalters
-1 Nach ihrer Annahme durch die Gemeinde sind Vorschriften und Pläne ohne Verzug dem
+4.1.3 Pflichten der Gemeinde und des Regierungsstatthalteramts [Fassung vom 14. 10. 2009]
+1 Nach ihrer Annahme durch die Gemeinde sind Vorschriften und Pläne ohne Verzug in der im
 
-Regierungsstatthalter in der im Vorprüfungsbericht verlangten Anzahl zuhanden des Amtes für Gemeinden
-und Raumordnung einzureichen. [Fassung vom 26. 10. 1994]
+Vorprüfungsbericht verlangten Anzahl dem Amt für Gemeinden und Raumordnung einzureichen. Eine
+Kopie des Überweisungsschreibens geht an das Regierungsstatthalteramt. [Fassung vom 14. 10. 2009]
 2 Der Präsident und der Sekretär des Organs, das für den Beschluss zuständig ist, bezeugen dessen
 
 Annahme unterschriftlich, der Sekretär überdies die ordnungsgemässe Durchführung des
@@ -2531,15 +2534,13 @@ c
 ein Bericht des Gemeinderates über die unerledigten Einsprachen mit begründeter
 Stellungnahme.
 
-4 Der Regierungsstatthalter prüft die eingegangenen Akten vor ihrer Weiterleitung an das Amt für
+4 Das Regierungsstatthalteramt gibt dem Amt für Gemeinden und Raumordnung von Beschwerden
 
-Gemeinden und Raumordnung auf Vollständigkeit und formelle Richtigkeit. Fehlende Unterlagen fordert er
-ein, fehlerhafte weist er zur Verbesserung an die Gemeinde zurück. Er gibt dem Amt für Gemeinden und
-Raumordnung von Beschwerden [Fassung vom 29. 10. 2008] Kenntnis, die gegen die zu genehmigenden
-Vorschriften erhoben worden sind.
+Kenntnis, die gegen die zur Genehmigung eingereichten Vorschriften und Pläne erhoben worden sind.
+[Fassung vom 14. 10. 2009]
+
 Art. 120a [Eingefügt am 24. 6. 2009]
 4.1.4 Digitale Zonenpläne, Datenmodell
-
 1 Bei einer Gesamtrevision ihrer baurechtlichen Grundordnung und bei Teilrevisionen, welche den
 
 Umfang des Baugebietes neu festlegen, müssen die Gemeinden den Zonenplan auch in digitalisierter
@@ -2607,10 +2608,10 @@ Baugesetzes [BSG 721.0]. [Fassung vom 25. 5. 2005]
 
 Regionalversammlung abschliessend. Im Übrigen gelten die Absätze 1 bis 4 sinngemäss. [Fassung vom
 24. 10. 2007]
-
 6 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
 
 öffentliche Einspracheverfahren nach Artikel 60 des Baugesetzes durchzuführen mit dem Hinweis, dass
+
 beabsichtigt ist, die Änderung im Verfahren der geringfügigen Änderung von Nutzungsplänen
 vorzunehmen. [Entspricht dem bisherigen Absatz 5]
 Art. 122a [Fassung vom 10. 6. 1998]
@@ -2859,3 +2860,8 @@ Kraft am 1. 1. 2009
 zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
 24.6.2009 V
 BAG 09–71, in Kraft am 1. 9. 2009
+Übergangsbestimmung
+Spätestens zehn Jahre nach Inkrafttreten dieser Änderung hat jede Gemeinde ihren Zonenplan in
+digitalisierter Form zur Genehmigung einzureichen.
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
