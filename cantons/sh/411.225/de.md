@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.225"
 title: "Verordnung über die Beiträge des Kantons an die Sonderschulung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/72792/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14407"
 format: "pdf"
 ---
@@ -107,9 +107,8 @@ Schaffhauser Rechtsbuch 1997
 411.225
 
 V über die Beiträge des Kantons an die Sonderschulung
-4)
 
-§ 6
+§ 6 4)
 1
 Die abzugeltenden Nettokosten pro Schüler bzw. Schülerin er- Nettokostenrechnen sich aus den budgetierten und zur Erfüllung der Leis- pauschale
 tungsvereinbarung erforderlichen Aufwendungen abzüglich der Beiträge Dritter.
@@ -120,22 +119,17 @@ Ein angebrochenes Quartal gilt im Schulbereich als volles Aufenthaltsquartal. Pr
 Die Abgeltungsmodalitäten werden in der Leistungsvereinbarung Abgeltung
 festgehalten.
 2
-Den Sonderschulinstitutionen ohne Leistungsvereinbarung werden die Betriebsbeiträge wie folgt ausbezahlt:
-a) die Akontobeiträge an das Restdefizit gemäss interkantonaler
-Vereinbarung;
-b) die Restdefizitbeiträge nach erstellter Abrechnung gemäss interkantonaler Vereinbarung. 4)
+… 7)
 
 2.
 
 Anrechenbare Aufwendungen
 
-§ 8 4)
-Für die Ermittlung der Betriebsbeiträge bzw. für die Abgeltung der Betriebsbeiträge
-Abgeltung
-einzelnen Leistungen werden nur jene Aufwendungen angerech- und
-der
-net, welche zur Erfüllung der Aufgabe der Sonderschulung not- Leistungen 4)
-wendig sind und die allgemein üblichen Ansätze nicht übersteigen.
+§ 8 8)
+Für die Abgeltung der einzelnen Leistungen werden nur jene Auf- Abgeltung der
+8)
+wendungen angerechnet, welche zur Erfüllung der Aufgabe der Leistungen
+Sonderschulung notwendig sind und die allgemein üblichen Ansätze nicht übersteigen.
 § 9
 Für das notwendige Personal sind die tatsächlichen Gehaltsauf- Besoldungen
 wendungen anrechenbar. Höchstens anrechenbar sind jedoch die
@@ -153,7 +147,7 @@ marktkonform sind.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2010
 
 3
 
@@ -247,7 +241,7 @@ kaufmännischen Grundsätzen geführte Rechnung.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2010
 
 5
 
@@ -267,37 +261,38 @@ III.
 
 Voraussetzungen
 
+Beiträge an Sonderschulen ausserhalb des
+Kantons Schaffhausen
+
 § 19
 1
 Der Kanton stellt Angebote im Bereich der Sonderschulung, welche im Kanton Schaffhausen nicht abgedeckt werden, durch die
 Übernahme der Kosten auswärtiger Institutionen sicher. 4)
 2
 Die Voraussetzungen richten sich nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember
-2002 bzw. in Fällen, in welchen diese nicht zur Anwendung gelangt, nach der Vereinbarung betreffend die Übernahme der Betriebsdefizite von Sonderschulen vom 3. Juni 1983. 6)
+2002 bzw. in Fällen, in welchen diese nicht zur Anwendung gelangt, nach spezieller Vereinbarung. 8)
 
 IV.
+
+Aufsicht
+4)
+
 Berichterstattung
 
 Audit
 
 6
 
-Beiträge an Sonderschulen ausserhalb des
-Kantons Schaffhausen
-
-Aufsicht
-
-§ 20 4)
+§ 20
 1
-Die Vereinbarungsinstitutionen stehen unter der Aufsicht des
-Kanntons gemäss kantonaler Gesetzgebung.
+Die Vereinbarungsinstitutionen im Kanton stehen unter der Aufsicht des Kantons gemäss kantonaler Gesetzgebung. 8)
 2
 Die Abteilung Sonderpädagogik überprüft im Rahmen der Berichterstattung über die Umsetzung der Leistungsvereinbarung die
 erbrachten Leistungen der Vereinbarungsinstitutionen.
 § 21
 1
 Das Erziehungsdepartement kann jederzeit mittels Auftrag an
-Dritte ein Audit in den Vereinbarungsinstitutionen durchführen.
+Dritte ein Audit in den Vereinbarungsinstitutionen im Kanton durchführen. 8)
 2
 Die Ergebnisse des Audits werden in einem Bericht festgehalten.
 
@@ -332,12 +327,14 @@ am 18. November 2005 (Amtsblatt 2005, S. 1562).
 1. Januar 2008 (Amtsblatt 2007, S. 1797).
 5) Eingefügt durch RRB vom 27. November 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1797).
-6) Fassung gemäss RRB vom 3. Februar 2009, in Kraft getreten am 1.
-Januar 2009 (Amtsblatt 2009, S. 182).
+7) Aufgehoben durch RRB vom 8. Dezember 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1841).
+8) Fassung gemäss RRB vom 8. Dezember 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1841).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2010
 
 7
 
