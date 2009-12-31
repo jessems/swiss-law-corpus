@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20070501-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. Mai 2007)
+vom 10. November 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -69,8 +69,7 @@ Schutz des ökologischen Gleichgewichts
 
 a.
 
-in der Schweiz aus Gründen des Gesundheits- oder des Umweltschutzes
-verboten sind oder strengen Beschränkungen unterliegen (Anhang 1); oder
+in der Schweiz aus Gründen des Gesundheits- oder des Umweltschutzes verboten sind oder strengen Beschränkungen unterliegen (Anhang 1); oder
 
 b.
 
@@ -571,7 +570,7 @@ Arsen
 2,4,5-Trichlorphenoxyacetylverbindungen
 2-(2,4,5-Trichlorphenoxy)-propionsäure
 und ihre Salze
-2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
+2-(2,4,5-Trichlorphenoxy)-propionyl-verbindungen
 
 Asbest:
 
@@ -677,6 +676,8 @@ DDE
 
 72-55-9
 
+Pestizid
+
 DDT #
 
 50-29-3
@@ -693,8 +694,6 @@ Industriechemikalie
 Dicofol
 
 115-32-2
-
-Pestizid
 
 Pestizid
 
@@ -834,12 +833,12 @@ Monomethyldibromdiphenylmethan
 
 99688-47-8
 
-Industriechemikalie
-
 Monomethyldichlordiphenylmethan
 Monomethyltetrachlordiphenylmethan
 
 Industriechemikalie
+Industriechemikalie
+
 76253-60-6
 
 Industriechemikalie
@@ -1062,8 +1061,8 @@ Dieldrin
 
 Pestizid
 
-Dinitro-ortho-cresol (DNOC) und seine
 534-52-1
+Dinitro-ortho-cresol (DNOC) und seine
 Salze (wie Ammoniumsalz, Kaliumsalz und 2980-64-5
 Natriumsalz)
 5787-96-2
@@ -1134,7 +1133,8 @@ Alkyloxyalkyl- und Arylquecksilberverbindungen
 Pestizid
 Pestizid
 
-Fassung gemäss Ziff. I der V des BAFU vom 10. Mai 2005 (AS 2005 1893).
+Fassung gemäss Ziff. I der V des BAFU vom 19. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5431).
 
 814.82
 
@@ -1171,33 +1171,43 @@ Toxaphen
 
 Pestizid
 
+Alle Tributylzinn-Verbindungen,
+einschliesslich:
+– Tributylzinnoxid
+– Tributylzinn-fluorid
+– Tributylzinn-methacrylat
+– Tributylzinn-benzoat
+– Tributylzinn-chlorid
+– Tributylzinn-linoleat
+– Tributylzinn-naphthenat
 Staubformulierungen (DP), die eine
 Kombination enthalten von:
 – Benomyl 7 % oder mehr
 – Carbofuran 10 % oder mehr
 – Thiram 15 % oder mehr
 
+Pestizid
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
 sehr gefährliche
 Pestizidformulierung
 17804-35-2
 1563-66-2
 137-26-8
 
-Monocrotophos (lösliche flüssige Formulie- 6923-22-4
-rungen des Stoffes,deren Wirkstoffgehalt
-600 g/l übersteigt)15
-
-sehr gefährliche
-Pestizidformulierung
-
 Methamidophos (lösliche flüssige Formulie- 10265-92-6
-rungen des Stoffes,deren Wirkstoffgehalt
+rungen des Stoffes, deren Wirkstoffgehalt
 600 g/l übersteigt)
 
 sehr gefährliche
 Pestizidformulierung
 
-Phosphamidon (lösliche flüssige Formulierungen des Stoffes, derenWirkstoffgehalt
+Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt
 1000 g/l übersteigt)
 
 sehr gefährliche
@@ -1229,40 +1239,24 @@ Asbest:
 – Tremolit
 
 Industriechemikalie
-
-15
-
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 
-Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
-
 13
 
 814.82
 
-Stoff/Zubereitung
-
 Schutz des ökologischen Gleichgewichts
+
+Stoff/Zubereitung
 
 Relevante
 CAS-Nummer(n)
 
 Kategorie
-
-56-38-2
-Parathion
-(alle Formulierungen – Aerosole, Staub [DP],
-Emulsionskonzentrat [EC], Granulat [GR]
-und wasserdispergierbares Pulver [WP] –
-dieses Stoffes sind eingeschlossen, jedoch
-keine Kapselsuspensionen [CS])16
-
-sehr gefährliche
-Pestizidformulierung
 
 Polybromierte Biphenyle (PBB)
 
@@ -1307,17 +1301,15 @@ Industriechemikalie
 
 *
 
-Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
-entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
+Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste
+der entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
 Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document,
-DGD)17.
+DGD)15.
 
-16
-17
+15
 
-Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
-Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung
-bezogen, kostenlos eingesehen oder unter der Internetadresse
-http://www.pic.int/en/Table7.htm abgerufen werden.
+Die Texte dieser Dokumente können beim BAFU, 3003 Bern gegen Verrechnung
+bezogen oder kostenlos eingesehen. Sie sind auch über folgenden Link zu finden:
+http://www.pic.int/en/Table7.htm
 
 14

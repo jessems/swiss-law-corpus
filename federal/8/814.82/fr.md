@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20070501-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er mai 2007)
+du 10 novembre 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -307,10 +307,13 @@ Art. 6
 
 Annonce annuelle d’exportation
 
-1 Toute personne qui exporte des substances ou des préparations figurant à l’annexe
+1 Toute
 
-2 doit communiquer à l’OFEV, une fois par année, le type et la quantité de substances ou de préparations ainsi que les pays d’importation. Ces renseignements doivent
-être remis par écrit au plus tard le 30 avril de l’année suivant l’exportation.
+personne qui exporte des substances ou des préparations figurant à
+l’annexe 2 doit communiquer à l’OFEV, une fois par année, le type et la quantité de
+substances ou de préparations ainsi que les pays d’importation. Ces renseignements
+doivent être remis par écrit au plus tard le 30 avril de l’année suivant l’exportation.
+
 2 L’obligation d’annoncer ne s’applique pas si les substances ou préparations ont été
 
 exportées exclusivement à des fins de recherche et d’analyse.
@@ -1144,9 +1147,12 @@ Dieldrine
 
 Pesticide
 
-Dinitro-ortho-crésol (DNOC) et ses sels (tels 534-52-1
-que le sel d’ammonium, le sel de potassium 2980-64-5
-et le sel de sodium)
+Dinitro-ortho-crésol (DNOC) et ses sels
+(tels que le sel d’ammonium,
+le sel de potassium et le sel de sodium)
+
+534-52-1
+2980-64-5
 5787-96-2
 2312-76-7
 
@@ -1209,7 +1215,6 @@ Pesticide
 Composés de mercure, y compris composés
 inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
 Monocrotophos
-
 14
 
 Pesticide
@@ -1218,7 +1223,8 @@ Pesticide
 
 Pesticide
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 10 mai 2005 (RO 2005 1893).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 19 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5431).
 
 13
 
@@ -1251,12 +1257,15 @@ Toxaphène
 
 Pesticide
 
-17804-35-2
-
-Préparation pesticide
-extrêmement
-dangereuse
-
+Tous les composés de tributyl étain,
+y compris:
+– Oxyde de tributylétain
+– Fluorure de tributylétain
+– Méthacrylate de tributylétain
+– Benzoate de tributylétain
+– Chlorure de tributylétain
+– Linoléate de tributylétain
+– Naphténate de tributylétain
 Formulations de poudres pour poudrage
 contenant un mélange:
 – de bénomyle à une concentration égale
@@ -1266,35 +1275,32 @@ ou supérieure à 10 %
 – de thiram à une concentration égale ou
 supérieure à 15 %
 
+Pesticide
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
+Préparation pesticide
+extrêmement
+dangereuse
+17804-35-2
 1563-66-2
 137-26-8
 
-Monocrotophos15
-(formulations liquides solubles de la
-substance qui contiennent plus de 600 g de
-principe actif par litre)
-
-6923-22-4
-
-Préparation pesticide
-extrêmement
-dangereuse
-
 Methamidophos
 (formulations liquides solubles de la
-substance qui contiennent plus de 600 g de
-principe actif par litre)
+substance qui contiennent plus de 600 g
+de principe actif par litre)
 
 10265-92-6
 
-Préparation pesticide
-extrêmement
-dangereuse
-
 Phosphamidon
 (formulations liquides solubles de la
-substance qui contiennent plus de 1000 g de
-principe actif par litre)
+substance qui contiennent plus de 1000 g
+de principe actif par litre)
 
 Préparation pesticide
 13171-21-6
@@ -1315,30 +1321,15 @@ contenant 1,5 % ou plus de principe actif)
 
 298-00-0
 
-Amiante:
-– Actinolite
-– Anthophyllite
-– Amosite
-– Crocidolite
-– Trémolite
-
-15
-
 14
-
-77536-66-4
-77536-67-5
-12172-73-5
-12001-28-4
-77536-68-6
-
-Cette rubrique n’existera plus à partir du 1er janv. 2006.
 
 Préparation pesticide
 extrêmement
 dangereuse
-Produit à usage
-industriel
+
+Préparation pesticide
+extrêmement
+dangereuse
 
 814.82
 
@@ -1346,21 +1337,26 @@ Ordonnance PIC
 
 Substance/préparation
 
+Amiante:
+– Actinolite
+– Anthophyllite
+– Amosite
+– Crocidolite
+– Trémolite
+
 N° CAS
 correspondant(s)
 
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+
 Catégorie
 
-56-38-2
-Parathion16
-(toutes les préparations – aérosols, poudres de
-poudrage, concentrés émulsifiables, granulés
-et poudres mouillables à l’exception des
-suspensions en capsules)
-
-Préparation pesticide
-extrêmement
-dangereuse
+Produit à usage
+industriel
 
 Biphényles polybromés (PBB)
 
@@ -1414,12 +1410,10 @@ industriel
 Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
 analytiques de chimie, on pourra se référer au document d’orientation de décision
-pertinent17.
+pertinent15.
 
-16
-17
+15
 
-Cette rubrique n’existera plus à partir du 1er janv. 2006.
 Ces documents peuvent être obtenus contre facturation auprès de l’Office fédéral de
 l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
 http://www.pic.int/en/Table7.htm.
