@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/112009/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/112035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -149,9 +149,10 @@ garantir le fonctionnement du système éducatif;
 m empêcher les dommages indirects.
 Art. 7
 Subsidiarité
-En cas de catastrophe et en situation d'urgence, les organes compétents du district ou du canton
-n'interviennent que lorsque la commune concernée ou le district n'en sont plus capables ou qu'ils sollicitent
-de l'aide.
+En cas de catastrophe et en situation d'urgence, les organes compétents de l’arrondissement administratif
+[Teneur du 28. 3. 2006] ou du canton n'interviennent que lorsque la commune concernée ou
+l’arrondissement administratif [Teneur du 28. 3. 2006] n'en sont plus capables ou qu'ils sollicitent de l'aide.
+
 Art. 8
 Compétence cantonale
 Lorsque les prescriptions fédérales n'en disposent pas autrement, le canton assure la coordination
@@ -235,16 +236,19 @@ de prestations nécessaires qui règlent également les obligations financières
 compte des besoins des communes.
 Art. 15
 Organes et structure de conduite
-1 Aux échelons du canton, du district et de la commune, des structures de conduite simples sont créées
+1 Aux échelons du canton, de l’arrondissement administratif [Teneur du 28. 3. 2006] et de la commune, des
 
-selon un principe modulaire en fonction des événements potentiels.
+structures de conduite simples sont créées selon un principe modulaire en fonction des événements
+potentiels.
 2 Des organes de conduite sont désignés par mesure de précaution à tous les échelons.
-3 Si les communes d'un district disposent d'un organe de conduite commun, il est renoncé à en créer un à
+3 Si les communes d'un arrondissement administratif [Teneur du 28. 3. 2006] disposent d'un organe de
 
-l'échelon du district. Le préfet ou la préfète assume alors les tâches de coordination.
+conduite commun, il est renoncé à en créer un à l'échelon de l’arrondissement administratif [Teneur du 28.
+3. 2006]. Le préfet ou la préfète assume alors les tâches de coordination.
 4 Le chancelier ou la chancelière est le délégué ou la déléguée du Conseil-exécutif en cas de catastrophe
 
 ou en situation d'urgence.
+
 5 Le Conseil-exécutif peut instituer des états-majors spéciaux.
 
 2.3 Moyens et compétences
@@ -294,20 +298,25 @@ Art. 18
 limites de l'article 17, alinéa 1.
 3 Il ou elle peut solliciter et engager les spécialistes nécessaires auprès de l'administration cantonale ou,
 
-d'entente avec les organes compétents, auprès des districts, des communes ou de tiers.
+d'entente avec les organes compétents, auprès des arrondissements administratifs [Teneur du 28. 3. 2006] ,
+des communes ou de tiers.
 Art. 19
 Organes de conduite des échelons inférieurs
-1 Le Conseil-exécutif édicte des prescriptions sur la structure de l'organe de conduite de district (OCDi) et
+1 Le Conseil-exécutif édicte des prescriptions sur la structure de l'organe de conduite de l’arrondissement
 
-de l'organe de conduite de la commune (OCCne). Il règle l'instruction, le financement et l'assurance de
-l'OCDi. Il propose aux communes, moyennant dédommagement, l'instruction de l'OCCne.
-2 La Direction de la police et des affaires militaires approuve la structure de l'organisation de l'OCDi.
-3 Sur demande, elle peut décider de créer un organe de conduite commun à des districts contigus.
+administratif (OCAA) [Teneur du 28. 3. 2006] et de l'organe de conduite de la commune (OCCne). Il règle
+l'instruction, le financement et l'assurance de l'OCDi. Il propose aux communes, moyennant
+dédommagement, l'instruction de l'OCCne.
+2 La Direction de la police et des affaires militaires approuve la structure de l'organisation de l'OCAA
 
-2.3.2 District
+[Teneur du 28. 3. 2006] .
+3 Sur demande, elle peut décider de créer un organe de conduite commun à des arrondissements
+
+administratifs [Teneur du 28. 3. 2006] contigus.
+2.3.2 Arrondissements administratifs [Teneur du 28. 3. 2006]
 Art. 20
 Tâches
-1 Le préfet ou la préfète organise la conduite du district.
+1 Le préfet ou la préfète organise la conduite de l’arrondissement [Teneur du 28. 3. 2006] .
 2 En cas de catastrophe ou en situation d'urgence, il ou elle accomplit les tâches de conduite et de
 
 coordination qui entrent dans son domaine de compétence.
@@ -316,14 +325,14 @@ coordination qui entrent dans son domaine de compétence.
 formations d'engagement communales, selon les prescriptions de la Direction de la police et des affaires
 militaires et en collaboration avec elle.
 Art. 21
-
 Moyens
 1 Le préfet ou la préfète dispose en particulier des moyens suivants pour faire face à une catastrophe ou
 
 à une situation d'urgence:
 a
 
-l'OCDi ou le soutien en personnel nécessaire pour accomplir les tâches de coordination,
+un ou plusieurs OCAA ou le soutien en personnel nécessaire pour accomplir les tâches de
+coordination, [Teneur du 28. 3. 2006]
 
 b
 
@@ -411,10 +420,11 @@ Organe de conduite régional
 Plusieurs communes peuvent créer ensemble un organe de conduite régional (OCRég).
 Art. 26
 Conduite supralocale
+1 Les tâches de conduite et de coordination incombent à l'OCCant ou à l'OCAA ou aux OCAA [Teneur du
 
-1 Les tâches de conduite et de coordination incombent à l'OCCant ou à l'OCDi en cas de catastrophe ou
+28. 3. 2006] en cas de catastrophe ou en situation d'urgence dépassant le cadre de la commune ou de la
 
-en situation d'urgence dépassant le cadre de la commune ou de la région, sous réserve de l'article 7.
+région, sous réserve de l'article 7.
 2 En cas d'aide supralocale impliquant des moyens d'intervention, la commune touchée conserve ses
 
 tâches de conduite et de coordination.
@@ -449,7 +459,7 @@ d
 
 assure, en particulier par le biais des réseaux publics de télécommunication et du réseau
 cantonal de communications longues distances, la liaison entre l'OCCant et les Directions et la
-Chancellerie d'Etat, les OCDi et les OCCne;
+Chancellerie d'Etat, les OCAA [Teneur du 28. 3. 2006] et les OCCne;
 
 e
 
@@ -475,6 +485,7 @@ loi du 5 juin 2005 sur les soins hospitaliers (LSH) [RSB 812.11].
 2.4.4 Service sanitaire coordonné (SSC)
 Art. 30
 Mission
+
 1 Le Service sanitaire coordonné seconde les organes de la santé publique, par l'intervention coordonnée
 
 des moyens fournis par la protection de la population, par des organisations privées et par l'armée, afin
@@ -484,7 +495,6 @@ d'assister au mieux les patients et patientes en cas de catastrophe ou en situat
 sanitaire coordonné et ordonne les mesures requises. Les dispositions de l'article 31 sont réservées.
 Art. 31
 Compétence
-
 1 En cas de catastrophe ou en situation d'urgence, le Conseil-exécutif est habilité
 
 a
@@ -534,7 +544,7 @@ a
 
 b
 
-à l'échelon du district, au préfet ou à la préfète,
+à l'échelon de l’arrondissement administratif [Teneur du 28. 3. 2006] , au préfet ou à la préfète,
 
 c
 
@@ -546,6 +556,7 @@ Confédération, des cantons voisins et de l'armée.
 3 Elle conseille le Conseil-exécutif et les organes compétents dans le domaine de l'information au public.
 
 2.5.2 Assistance
+
 Art. 36
 Assistance de personnes en quête de protection
 1 Le canton et les communes mettent à disposition des installations pour loger, restaurer et assister les
@@ -620,7 +631,6 @@ Communes
 1 Les communes désignent un organe compétent et en fixent l'organisation selon les prescriptions
 
 cantonales.
-
 2 Sur injonction de la Direction de la police et des affaires militaires, elles prennent les mesures qui
 
 s'imposent pour préparer l'approvisionnement économique.
@@ -672,13 +682,13 @@ structure comprend au moins 80 personnes astreintes, incorporées et actives.
 3 La Direction de la police et des affaires militaires peut autoriser des dérogations dans des cas
 
 particuliers.
+
 Art. 48
 Formations cantonales
 1 Le canton met sur pied des formations cantonales pour accomplir les tâches spéciales qui lui incombent.
 2 Les organisations de protection civile mettent à la disposition du canton les personnes astreintes dont il
 
 a besoin pour ces tâches.
-
 Art. 49
 Attribution, incorporation, réserve
 1 Lors du recrutement auquel elle procède, la Confédération incorpore toutes les personnes astreintes au
@@ -736,6 +746,7 @@ sont pas expressément attribuées au canton ou à une autre institution.
 Art. 54
 Convocation
 Les personnes astreintes peuvent être convoquées par le canton ou les communes
+
 a
 
 en cas de catastrophe ou en situation d'urgence,
@@ -749,7 +760,6 @@ c
 pour des interventions dans l'intérêt de la communauté.
 
 Art. 55
-
 Durée
 1 La durée des services au sens de l'article 54, lettre a n'est pas limitée.
 2 La durée des services au sens de l'article 54, lettre b est limitée à deux semaines par événement. Pour
@@ -796,17 +806,22 @@ jusqu'à une semaine;
 une semaine;
 deux jours par an.
 
-2 Les cadres, les spécialistes ainsi que la troupe qui exerce une activité obligatoire de contrôle ou
+2 Les spécialistes ainsi que la troupe qui exerce une activité obligatoire de contrôle et d'entretien [Teneur
 
-d'entretien peuvent être convoqués jusqu'à trois jours supplémentaires dans le cadre de cours de
+du 19. 11. 2009] peuvent être convoqués jusqu'à trois jours supplémentaires dans le cadre de cours de
+
 répétition.
-3 Le perfectionnement se fait lors des cours de répétition.
-4 Le personnel d'instruction doit remplir les conditions fixées par la Confédération.
+3 Les cadres peuvent être convoqués jusqu'à 14 jours au total dans le cadre de cours de répétition.
+
+[Teneur du 19. 11. 2009]
+4 Le perfectionnement se fait lors des cours de répétition. [Anciens alinéas 3 et 4]
+5 Le personnel d'instruction doit remplir les conditions fixées par la Confédération. [Anciens alinéas 3 et 4]
 
 Art. 60
 Infrastructure
 Les communes prévoient une infrastructure adaptée à leurs besoins.
 Art. 61
+
 Centres d'instruction désaffectés
 1 Si des centres d'instruction de la protection civile sont désaffectés et utilisés à des fins étrangères à leur
 
@@ -817,7 +832,6 @@ remboursées.
 d'organisation (art. 42, al. 2 LPPCi), les subventions cantonales ne doivent pas être remboursées, à
 l'exception de celles qui ont servi à financer l'acquisition du terrain, pour autant que l'aliénation de celui-ci
 rapporte un bénéfice.
-
 3.5 Matériel
 Art. 62
 Matériel cantonal
@@ -872,13 +886,13 @@ Art. 67
 Sûretés
 L'autorité délivrant le permis de construire peut exiger du maître d'ouvrage qu'il fournisse des sûretés, afin
 de garantir le respect des prescriptions applicables à la construction d'abris.
+
 Art. 68
 Abris désaffectés
 En cas de désaffectation d'abris publics en vertu de l'article 49 LPPCi, les subventions cantonales doivent
 être remboursées.
 3.7 Constructions
 Art. 69
-
 Installations des organisations de protection civile
 1 La réalisation, l'équipement, l'entretien et la modernisation des installations cantonales incombent à la
 
@@ -912,9 +926,9 @@ l’organe ordinairement compétent en matière d’autorisation des dépenses.
 propres réglementations.
 Art. 72
 Répartition des frais
-1 Le canton supporte les frais d'organisation et d'instruction de l'OCCant et des OCDi. Il supporte ses
+1 Le canton supporte les frais d'organisation et d'instruction de l'OCCant et des OCAA [Teneur du 28. 3.
 
-propres frais en cas de catastrophe ou en situation d'urgence.
+2006]. Il supporte ses propres frais en cas de catastrophe ou en situation d'urgence.
 2 Les communes supportent les frais d'organisation et d'instruction des OCCne. Elles supportent par
 
 ailleurs leurs propres frais d'intervention, ainsi que les frais des prestations d'aide qu'elles ont ordonnées
@@ -927,8 +941,9 @@ Aide financière, aide immédiate
 1 Le Conseil-exécutif prévoit une solution actuarielle pour le financement du solde des frais d'intervention
 
 et de déblaiement à la charge des communes. Il crée à cet effet une fondation, assumée par les
-communes bernoises, appelée "Assurance pour les frais d'intervention des communes", à laquelle il donne
+communes bernoises, appelée 'Assurance pour les frais d'intervention des communes', à laquelle il donne
 des compétences de décision dans le cadre du but de la fondation.
+
 2 Les communes sont tenues de participer aux frais.
 3 Le Conseil-exécutif institue une instance de recours pour les affaires relatives à l'assurance des frais
 
@@ -939,7 +954,6 @@ administratives (LPJA [RSB 155.21]) s'applique à la procédure.
 
 état.
 Art. 74
-
 Droit au remboursement
 Le canton et les communes peuvent demander que le ou la responsable rembourse les frais occasionnés
 par l'intervention, le déblaiement et la remise en état lorsque les conditions fondant sa responsabilité sont
@@ -986,22 +1000,24 @@ le personnel de la protection civile; sa décision peut être contestée en vert
 2 La législation spéciale ou les dispositions sur la responsabilité de l'Etat des articles 47ss de la loi du 5
 
 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel, LPers) [Abrogée par L du
+
 16. 9. 2004 sur le personnel (LPers); RSB 153.01] ainsi que l'article 84 de la loi du 16 mars 1998 sur les
 communes (LCo [RSB 170.11]) s'appliquent aux demandes en dommages-intérêts et actions récursoires
+
 concernant des dommages liés à des prestations de protection mais ne relevant pas de la législation sur la
 protection civile.
 6. Dispositions transitoires et dispositions finales
 Art. 81
 Adaptations
 Les communes adaptent leur organisation dans les deux années qui suivent l'entrée en vigueur de la
-
 présente loi.
 Art. 82
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés
 1. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA [RSB 152.01]):
-2. Loi du 16 mars 1995 sur les préfets et les préfètes (LPr [RSB 152.321]):
+2. Loi du 16 mars 1995 sur les préfets et les préfètes (LPr) [Abrogée par L du 28. 3. 2006 sur les
+préfets et les préfètes (LPr); RSB 152.321]:
 3. Loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP [RSB
 871.11]):
 Art. 83
@@ -1032,7 +1048,14 @@ Appendice
 24.6.2004 L
 ROB 04–100; en vigueur dès le 1. 1. 2005
 Modifications
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+19.11.2009 L
+ROB 10–35; en vigueur dès le 1. 1. 2010

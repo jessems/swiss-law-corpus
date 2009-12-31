@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/112009/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/112035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -149,9 +149,9 @@ Gewährleistung des Bildungswesens,
 m Verhinderung von Folgeschäden.
 Art. 7
 Subsidiarität
-Bei Katastrophen und in Notlagen greifen die zuständigen Organe des Amtsbezirks bzw. des Kantons erst
-dann ein, wenn die betroffene Gemeinde bzw. der Amtsbezirk dazu nicht mehr in der Lage ist oder um
-Hilfe ersucht.
+Bei Katastrophen und in Notlagen greifen die zuständigen Organe des Verwaltungskreises [Fassung vom
+28. 3. 2006] bzw. des Kantons erst dann ein, wenn die betroffene Gemeinde bzw. der Verwaltungskreis
+[Fassung vom 28. 3. 2006] dazu nicht mehr in der Lage ist oder um Hilfe ersucht.
 Art. 8
 Ereignisse in der Zuständigkeit des Kantons
 Vorbehältlich anders lautender bundesrechtlicher Vorschriften liegt die Verantwortung für die
@@ -234,17 +234,20 @@ Leistungsverträge ab, die auch die finanziellen Verpflichtungen des Kantons reg
 Bedürfnisse der Gemeinden.
 Art. 15
 Führungsorgane, Führungsstruktur
-1 Auf Stufe Kanton, Amtsbezirk und Gemeinde sind einfache Führungsstrukturen zu schaffen, welche sich
+1 Auf Stufe Kanton, Verwaltungskreis [Fassung vom 28. 3. 2006] und Gemeinde sind einfache
 
-an möglichen Ereignissen orientieren und nach dem Baukastenprinzip aufgebaut sind.
+Führungsstrukturen zu schaffen, welche sich an möglichen Ereignissen orientieren und nach dem
+Baukastenprinzip aufgebaut sind.
 2 Auf allen Stufen sind vorsorglich entsprechende Führungsorgane zu bezeichnen.
-3 Auf die Bildung eines Führungsorgans auf Stufe Amtsbezirk wird verzichtet, wenn die Gemeinden
+3 Auf die Bildung eines Führungsorgans auf Stufe Verwaltungskreis [Fassung vom 28. 3. 2006] wird
 
-dieses Amtsbezirks über ein gemeinsames Führungsorgan verfügen. In diesen Fällen übernimmt die
-Regierungsstatthalterin oder der Regierungsstatthalter Koordinationsaufgaben.
+verzichtet, wenn die Gemeinden dieses Verwaltungskreises [Fassung vom 28. 3. 2006] über ein
+gemeinsames Führungsorgan verfügen. In diesen Fällen übernimmt die Regierungsstatthalterin oder der
+Regierungsstatthalter Koordinationsaufgaben.
 4 Die Staatsschreiberin oder der Staatsschreiber ist Delegierte oder Delegierter des Regierungsrates für
 
 Katastrophen und Notlagen.
+
 5 Der Regierungsrat kann Sonderstäbe einsetzen.
 
 2.3 Mittel und Zuständigkeiten
@@ -293,37 +296,42 @@ Art. 18
 Kanton zu erteilen.
 3 Sie oder er kann die benötigten Fachleute aus der kantonalen Verwaltung und nach Rücksprache mit
 
-den zuständigen Stellen aus den Amtsbezirken, aus den Gemeinden und bei Dritten anfordern und
-einsetzen.
+den zuständigen Stellen aus den Verwaltungskreisen [Fassung vom 28. 3. 2006] , aus den Gemeinden und
+bei Dritten anfordern und einsetzen.
 Art. 19
 Führungsorgane unterer Stufen
-1 Der Regierungsrat erlässt Vorgaben zur Struktur von Führungsorganen der Amtsbezirke (BFO) und
+1 Der Regierungsrat erlässt Vorgaben zur Struktur von Führungsorganen der Verwaltungskreise (VKFO)
 
-Gemeinden (GFO). Für die BFO regelt er die Ausbildung, die Finanzierung und die Versicherung. Für die
-GFO bietet er gegen Entgelt Ausbildung an.
-2 Die Polizei- und Militärdirektion genehmigt die Organisationsstruktur der BFO.
-3 Sie kann auf Antrag für benachbarte Amtsbezirke ein gemeinsames BFO bestimmen.
+[Fassung vom 28. 3. 2006] und Gemeinden (GFO). Für die (VKFO) [Fassung vom 28. 3. 2006] regelt er die
+Ausbildung, die Finanzierung und die Versicherung. Für die GFO bietet er gegen Entgelt Ausbildung an.
+2 Die Polizei- und Militärdirektion genehmigt die Organisationsstruktur der (VKFO) [Fassung vom 28. 3.
 
-2.3.2 Amtsbezirk
+2006].
+3 Sie kann auf Antrag für benachbarte Verwaltungskreise [Fassung vom 28. 3. 2006] ein gemeinsames
+
+(VKFO) [Fassung vom 28. 3. 2006] bestimmen.
+2.3.2 Verwaltungskreise [Titel Fassung vom 28. 3. 2006]
 Art. 20
 Aufgaben
-1 Die Regierungsstatthalterinnen und Regierungsstatthalter organisieren die Bezirksführung.
+1 Die Regierungsstatthalterinnen und Regierungsstatthalter organisieren die Kreisführung [Fassung vom
+
+28. 3. 2006].
 2 Sie erfüllen bei Katastrophen und in Notlagen Führungs- und Koordinationsaufgaben in ihrem
 
 Zuständigkeitsbereich.
+
 3 Sie überprüfen periodisch die Vorbereitungen und Einsatzbereitschaft der kommunalen Führungsorgane
 
 und Einsatzformationen nach den Vorgaben und in Zusammenarbeit mit der Polizei- und Militärdirektion.
 Art. 21
-
 Mittel
 1 Die Regierungsstatthalterinnen und Regierungsstatthalter verfügen zur Bewältigung von Katastrophen
 
-und Notlagen insbesondere über
+und Notlagen insbesondere übe
 a
 
-das BFO oder die für die Bewältigung von Koordinationsaufgaben erforderliche personelle
-Unterstützung,
+ein oder mehrere VKFO oder die für die Bewältigung von Koordinationsaufgaben erforderliche
+personelle Unterstützung, [Fassung vom 28. 3. 2006]
 
 b
 
@@ -405,12 +413,13 @@ vertraglich verpflichtete private Institutionen und Einzelpersonen.
 Art. 25
 Regionales Führungsorgan (RFO)
 Mehrere Gemeinden können gemeinsam ein regionales Führungsorgan bilden.
+
 Art. 26
 Überörtliche Führung
 1 Die Führungs- und Koordinationsaufgaben werden bei gemeinde- oder regionsübergreifenden
 
-Katastrophen und Notlagen unter Vorbehalt von Artikel 7 durch das BFO oder durch das KFO
-übernommen.
+Katastrophen und Notlagen unter Vorbehalt von Artikel 7 durch das oder die VKFO [Fassung vom 28. 3.
+2006] oder durch das KFO übernommen.
 2 Im Falle überörtlicher Hilfe mit Einsatzmitteln bleiben die Führungs- und Koordinationsaufgaben bei der
 
 vom Ereignis betroffenen Gemeinde.
@@ -443,7 +452,7 @@ d
 
 gewährleistet insbesondere über die öffentlichen Telekommunikationsnetze sowie über das
 kantonale Weitbereichs-Kommunikationsnetz die Verbindungen vom KFO zu den Direktionen
-und der Staatskanzlei, den BFO und den GFO,
+und der Staatskanzlei, den VKFO [Fassung vom 28. 3. 2006] und den GFO,
 
 e
 
@@ -476,6 +485,7 @@ Patientinnen und Patienten bei Katastrophen oder in Notlagen bestmöglich zu ver
 
 notwendigen Massnahmen an. Artikel 31 bleibt vorbehalten.
 Art. 31
+
 Zuständigkeiten
 1 Der Regierungsrat ist bei Katastrophen oder in Notlagen ermächtigt,
 
@@ -526,7 +536,8 @@ auf Kantonsebene der Regierungsrat,
 
 b
 
-auf Bezirksebene die Regierungsstatthalterin oder der Regierungsstatthalter,
+auf Ebene des Verwaltungskreises [Fassung vom 28. 3. 2006] die Regierungsstatthalterin oder der
+Regierungsstatthalter,
 
 c
 
@@ -610,12 +621,12 @@ Gemeinden
 1 Die Gemeinden bezeichnen eine zuständige Stelle und legen deren Organisation nach den Vorgaben
 
 des Kantons fest.
+
 2 Sie bereiten auf Anweisung der Polizei- und Militärdirektion den Bewirtschaftungsfall vor.
 
 Art. 43
 Wirtschaft
 Die Wirtschaft ist verpflichtet, den zuständigen kantonalen Amtsstellen über den Vollzug der vom Bund
-
 angeordneten Massnahmen der wirtschaftlichen Landesversorgung jederzeit nach Massgabe des
 Bundesrechts Auskunft zu erteilen.
 2.6 Infrastruktur
@@ -666,6 +677,7 @@ Kantonale Formationen
 Verfügung.
 Art. 49
 Zuteilung, Einteilung, Reserve
+
 1 Alle Schutzdienstpflichtigen werden anlässlich der Rekrutierung durch den Bund in eine der
 
 Grundfunktionen eingeteilt und derjenigen Zivilschutzorganisation zugeteilt, der die Wohngemeinde
@@ -673,7 +685,6 @@ angehört.
 2 Die Zivilschutzorganisation entscheidet je nach Bedarf über die Zuteilung zur Dienstleistung in der
 
 eigenen Zivilschutzorganisation oder auf Ersuchen hin über die Zuteilung zur Dienstleistung in einer
-
 benachbarten Zivilschutzorganisation bzw. über die direkte Einteilung in die Reserve.
 3 Gegen den Entscheid der Zivilschutzorganisation kann beim zuständigen Gemeindeorgan und gegen
 
@@ -780,12 +791,19 @@ bis zu einer Woche
 eine Woche
 zwei Tage pro Jahr
 
-2 Kader, Spezialistinnen und Spezialisten sowie Mannschaftsangehörige, die eine vorgeschriebene
+2 Spezialistinnen und Spezialisten sowie Mannschaftsangehörige, die eine vorgeschriebene Unterhalts-
 
-Unterhalts- oder Kontrolltätigkeit ausüben, können im Rahmen der Wiederholungskurse zusätzlich bis zu
-drei Tagen aufgeboten werden.
-3 Die Weiterbildung erfolgt anlässlich der Wiederholungskurse.
-4 Das Lehrpersonal muss die Voraussetzungen des Bundes erfüllen.
+und Kontrolltätigkeit ausüben, können im Rahmen der Wiederholungskurse zusätzlich bis zu drei Tagen
+aufgeboten werden. [Fassung vom 19. 11. 2009]
+3 Kadermitglieder können im Rahmen der Wiederholungskurse insgesamt bis zu 14 Tagen aufgeboten
+
+werden. [Fassung vom 19. 11. 2009]
+4 Die Weiterbildung erfolgt anlässlich der Wiederholungskurse. [Die Absätze 4 und 5 entsprechen den
+
+bisherigen Absätzen 3 und 4]
+5 Das Lehrpersonal muss die Voraussetzungen des Bundes erfüllen. [Die Absätze 4 und 5 entsprechen den
+
+bisherigen Absätzen 3 und 4]
 
 Art. 60
 Ausbildungsinfrastruktur
@@ -801,13 +819,13 @@ aufgehoben (Art. 42 Abs. 2 BZG), so sind keine Kantonsbeiträge zurückzuerstatt
 Landerwerbskosten geleistete Kantonsbeiträge sind zurückzuerstatten, sofern das Land Gewinn bringend
 veräussert wird.
 3.5 Material
+
 Art. 62
 Kantonales Material
 1 Der Kanton beschafft das für seine Formationen zusätzlich benötigte Material.
 2 Er unterhält das Material der Formationen und das nach seinem Entscheid zentral gelagerte
 
 standardisierte Material des Bundes.
-
 Art. 63
 Gemeindeeigenes Material
 Die Gemeinden lagern und unterhalten das ihnen vom Kanton zugeteilte standardisierte Material des
@@ -862,6 +880,7 @@ Werden öffentliche Schutzräume nach Artikel 49 BZG [SR 520.1] aufgehoben, so s
 Kantonsbeiträge zurückzuerstatten.
 3.7 Anlagen
 Art. 69
+
 Anlagen der Zivilschutzorganisationen
 1 Die Polizei- und Militärdirektion sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die
 
@@ -870,7 +889,6 @@ Erneuerung der kantonseigenen Anlagen.
 
 Unterhalt und die Erneuerung der Führungsstandorte und Bereitstellungsanlagen.
 Art. 70
-
 Aufhebung von Schutzanlagen
 Werden Schutzanlagen nach Artikel 55 BZG aufgehoben, so sind die Kantonsbeiträge zurückzuerstatten.
 Erfolgt die Aufhebung aufgrund von Reformen oder neuen Organisationsstrukturen, so sind keine
@@ -888,9 +906,9 @@ Lebensgrundlagen rasch angeordnet werden müssen, der Bekämpfung unmittelbar dr
 oder bei eingetretenen Ereignissen der ersten Schadensbehebung dienen und keinen Aufschub bis zur
 Beschlussfassung durch das nach der ordentlichen Finanzkompetenz abschliessend zuständige Organ
 dulden.
-3 Die Steuerungskommission des Grossen Rates ist umgehend über den Ausgabenbeschluss zu
+3 Die Finanzkommission [Fassung vom 19. 1. 2009] des Grossen Rates ist umgehend über den
 
-orientieren.
+Ausgabenbeschluss zu orientieren.
 4 Der Regierungsrat kann seine Ausgabenbefugnisse übertragen.
 5 Die Absätze 1 und 2 gelten sinngemäss auch für die Gemeinden, falls diese keine eigenen Regelungen
 
@@ -899,8 +917,8 @@ Art. 72
 Kostenaufteilung
 1 Der Kanton trägt die Kosten für Organisation und Ausbildung des kantonalen Führungsorgans und der
 
-Bezirksführungsorgane. Im weiteren trägt er im Rahmen von Katastrophen und Notlagen seine eigenen
-Kosten.
+Kreisführungsorgane [Fassung vom 28. 3. 2006] . Im weiteren trägt er im Rahmen von Katastrophen und
+Notlagen seine eigenen Kosten.
 2 Die Gemeinden tragen die Kosten für Organisation und Ausbildung ihrer Führungsorgane. Ferner tragen
 
 sie die eigenen Einsatzkosten sowie die Kosten der von ihnen angeordneten oder beantragten
@@ -924,13 +942,13 @@ Einsatzkostenversicherung als Rekursinstanz, deren Entscheide kantonal letztinst
 4 Der Kanton trägt seine Einsatzkosten und kann Beiträge an die Räumung und Instandstellung leisten.
 
 Art. 74
+
 Rückforderungsrecht
 Kanton und Gemeinden können die entstandenen Kosten für den Einsatz, die Räumung und die
 Instandstellung von der Verursacherin oder dem Verursacher einfordern, wenn die entsprechenden
 Haftungsvoraussetzungen erfüllt sind.
 Art. 75
 Koordinierter Sanitätsdienst
-
 1 Der Kanton trägt die Kosten für Organisation, Ausbildung und Einsatz der Funktionsträgerinnen und
 
 Funktionsträger im Koordinierten Sanitätsdienst.
@@ -979,16 +997,18 @@ Art. 81
 Anpassungen
 Die Gemeinden passen ihre Organisation innerhalb von zwei Jahren seit Inkrafttreten an die Vorgaben
 dieses Gesetzes an.
+
 Art. 82
 Änderung von Erlassen
 1 Folgende Erlasse werden geändert:
 
 1. Gesetz von 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG) [BSG 152.01]:
-
 2. Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG)
-[BSG 152.321]:
-3. Feuerschutz und Feuerwehrgesetz (FFG) vom 20. Januar 1994 [871.11]:
+[Aufgehoben durch G vom 28. 3. 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter;
+BSG 152.321]:
+
+3. Feuerschutz und Feuerwehrgesetz (FFG) vom 20. Januar 1994 [BSG 871.11]:
 Art. 83
 Aufhebung eines Erlasses
 Das Gesetz vom 11. März 1998 über ausserordentliche Lagen (ALG, BSG 521.1) wird aufgehoben.
@@ -1019,7 +1039,14 @@ Anhang
 24.6.2004 G
 BAG 04–100, in Kraft am 1. 1. 2005
 Änderungen
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+19.11.2009 G
+BAG 10–35, in Kraft am 1. 1. 2010
+19.1.2009 G
+über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
