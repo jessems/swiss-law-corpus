@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/813.155.1-065.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/813.155.1-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -214,7 +214,7 @@ Die Teilpauschale mit Tagesbezug beträgt (in Franken pro Tag):
 
 <sup>2</sup> In Fällen von Abs. 1 lit. a und b werden die auftraggebenden Kantone oder weitere Taxgaranten mindestens alle vier Wochen um Erneuerung der Kostengutsprache angegangen.
 
-###### § 14 Implantatspauschalen, Zuschläge für besondere Instrumente und Materialien
+###### § 14[^4] Implantatspauschalen, Zuschläge für besondere Instrumente und Materialien
 
 <sup>1</sup> Für Implantate werden folgende Pauschalen erhoben (in Franken):
 
@@ -222,13 +222,13 @@ Die Teilpauschale mit Tagesbezug beträgt (in Franken pro Tag):
 - 2. Herzschrittmacher (1 Kammer) einschliesslich Elektroden 10 900
 - 3. Herzschrittmacher (ab 2 Kammern) 13 500 einschliesslich Elektroden
 - 4. Herzklappe/Ventrikelseptumdefekt 5 500
-- 5. System zum transluminalen Verschluss von Herzdefekten/ 10 100 Vorhofseptumdefekt (einschliesslich Einführungskatheter)
+- 5. System zum transluminalen Verschluss von Herzdefekten/ 6 600 Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 - 6. Katarakt (Linse) OL 350
 - 7. Hüftgelenk, einseitig, vollständig 4 000
 - 8. Hüftgelenk, einseitig, partiell 2 100
 - 9. Kniegelenk 5 700
-- 10. Schultergelenk total 5 100
-- 11. Schultergelenk partiell 2 700
+- 10. Schultergelenk total 5 500
+- 11. Schultergelenk partiell 3 200
 - 12. Gefässprothese, pro Stück 1 900
 - 13. Unbeschichteter Stent, pro Stück 1 500
 - 14. Beschichteter Stent, pro Stück 2 400
@@ -236,32 +236,34 @@ Die Teilpauschale mit Tagesbezug beträgt (in Franken pro Tag):
 - 16. Aortenstent, thorakal, pro Stück 14 800
 - 17. Transkatheterklappe, pro Stück 43 000
 - 18. Aortenklappenstent 25 000
-- 19. Gammanagel/Trochanternagel (Femur) 1 200
-- 20. Wirbelsäulenfixateur für erstes Segment 5 000
-- 21. Wirbelsäulenfixateur pro jedes weitere Segment 2 500
-- 22. Intervertebralcage, pro Cage 1 200
-- 23. HWS-Plattenosteosynthese 600
-- 24. Wirbelkörperersatz 3 000
-- 25. Gastric Banding (Magenband bei Übergewicht) 2 500
-- 26. Schmerzpumpe 12 100
-- 27. Neuroschrittmacher/Elektrode 15 000
-- 28. Gehörimplantat einschliesslich Zubehör 28 000
-- 29. Speechprozessor zu Gehörimplantat 10 200 einschliesslich Zubehör
-- 30. Blase/Pumpe 13 000
-- 31. Künstliche Haut (Sheet 20 × <sub>25</sub>
-- cm) 6 000
-  - 32. Künstliche Haut (10 × 25 cm) 3 400
+- 19. Mitralklappen Clip 37 000
+- 20. Gammanagel/Trochanternagel (Femur) 1 200
+- 21. Wirbelsäulenfixateur für erstes Segment 5 000
+- 22. Wirbelsäulenfixateur pro jedes weitere Segment 2 500
+- 23. Intervertebralcage, pro Cage 1 200
+- 24. HWS-Plattenosteosynthese 600
+- 25. Wirbelkörperersatz 3 000
+- 26. Gastric Banding (Magenband bei Übergewicht) 2 500
+- 27. Schmerzpumpe 12 100
+- 28. Neuroschrittmacher/Elektrode 15 000
+- 29. Nervus Okzipitalis Stimulator 40 000
+- 30. Stammhirnsimulator für tiefe Hirnstimulation 50 000
+- 31. Gehörimplantat einschliesslich Zubehör 28 000
+- 32. Speechprozessor zu Gehörimplantat 10 200 einschliesslich Zubehör
 
-| 33. Künstliche Haut (10 × 12,5 cm × 0,5–2 mm) | 2 500 |
+| 33. Blase/Pumpe | 13 000 |
 |---|---|
-| 34 Künstliche Haut (15 × 10,5 cm × 0,5–2 mm) | 1 200 |
-| 35. Seedketten für Brachytherapie | 9 500 |
-| 36. Netz zur Rekonstruktion von Gewebedefekten | 4 300 |
-| 37. Guglielmi Coil (Neuroradiologische Coils) | 1 300 |
-| 38. Keratinozyten (Zuchthaut) 50 cm<sup>2</sup> | 300 |
-| 39. Keratinozyten (Zuchthaut) 80 cm<sup>2</sup> | 800 |
-| 40. Spenderhaut 100 cm<sup>2</sup> | 200 |
-| 41. Brustimplantat | 900 |
+| 34. Künstliche Haut (Sheet 20 ×<sub>25</sub> cm) | 6 000 |
+| 35. Künstliche Haut (10 × 25 cm) | 3 400 |
+| 36. Künstliche Haut (10 × 12,5 cm × 0,5–2 mm) | 2 500 |
+| 37. Künstliche Haut (15 × 10,5 cm × 0,5–2 mm) | 1 200 |
+| 38. Seedketten für Brachytherapie | 9 500 |
+| 39. Dual Mesh | 4 300 |
+| 40. Guglielmi Coil (Neuroradiologische Coils) | 1 300 |
+| 41. Keratinozyten (Zuchthaut) 50 cm<sup>2</sup> | 300 |
+| 42. Keratinozyten (Zuchthaut) 80 cm<sup>2</sup> | 800 |
+| 43. Spenderhaut 100 cm<sup>2</sup> | 200 |
+| 44. Brustimplantat | 900 |
 
 <sup>2</sup> Für andere Implantate, die einem der in Abs. 1 genannten in Art oder Verwendungszweck entsprechen, kann das Spital eine Pauschale zu kostendeckenden Preisen festlegen.
 
@@ -287,18 +289,19 @@ Die Teilpauschale mit Tagesbezug beträgt (in Franken pro Tag):
 | 10. Face Lift Total | 9 000 |
 | 11. Rhinoplastik | 7 100 |
 | 12. Liposuction eine Region | 4 100 |
+
 | 13. Liposuction pro weitere Region | 700 |
+|---|---|
 | 14. Mastopexie | 6 000 |
 | 15. Oberarmlift (beidseits) | 5 300 |
-
-  - 16. Oberschenkellift (beidseitig) 9 000
-  - 17. Narben-/Weichteilkorrektur klein 2 900
-  - 18. Narben-/Weichteilkorrektur mittel 4 400
-  - 19. Narben-/Weichteilkorrektur gross 5 800
-  - 20. Eigenfettunterspritzung 5 000
-  - 21. Laparoskopische Sterilisation 1 900
-  - 22. Abdominale Sterilisation post partum 800
-  - 23. Subkutane Mastektomie (beidseits) 5 200
+| 16. Oberschenkellift (beidseitig) | 9 000 |
+| 17. Narben-/Weichteilkorrektur klein | 2 900 |
+| 18. Narben-/Weichteilkorrektur mittel | 4 400 |
+| 19. Narben-/Weichteilkorrektur gross | 5 800 |
+| 20. Eigenfettunterspritzung | 5 000 |
+| 21. Laparoskopische Sterilisation | 1 900 |
+| 22. Abdominale Sterilisation post partum | 800 |
+| 23. Subkutane Mastektomie (beidseits) | 5 200 |
 
 <sup>2</sup> Bei Eingriffen nach Abs. 1 mit Implantaten werden diese separat gemäss § 14 verrechnet.
 
@@ -342,3 +345,4 @@ Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 [^1]: OS 64, 230.
 [^2]: LS 813.155.
 [^3]: SR 832.10.
+[^4]: Fassung gemäss B vom 9. Dezember 2009 (OS 65, 45). In Kraft seit 1. Januar 2010.
