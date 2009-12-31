@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20090301-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 16. Juni 2006 (Stand am 1. März 2009)
+vom 16. Juni 2006 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
@@ -157,8 +157,6 @@ ausgenommen Zootiere
 2. Wird eine Lieferfrist von weniger als drei Wochen beantragt, so beträgt der
 Zuschlag pro Ohrmarke (für Rinder: Doppelohrmarke) bei Lieferungen innerhalb
 von:
-Fr.
-
 a.
 
 ...
@@ -178,7 +176,8 @@ von 24 Stunden
 
 7.50
 
-5. Gebühr für ein geschlachtetes Tier der Rindergattung
+5. Gebühr für ein geschlachtetes Tier:
+der Rindergattung
 
 5.—
 
@@ -192,35 +191,36 @@ fehlende oder mangelhafte Angabe der Rasse, der Farbe,
 des Geschlechtes, der Nummer der Herkunftstierhaltung
 oder der Abgangsart, pro Meldekarte
 
-2.–
-
 b.
 
-fehlende Meldung oder fehlende oder mangelhafte
-Angabe der Nummer der Tierhaltung,
+Tiere der Rindergattung: fehlende Meldung oder fehlende
+oder mangelhafte Angabe der Nummer der Tierhaltung,
 der Identifikationsnummer des Tieres,
 der Identifikationsnummer des Muttertieres,
-der Identifikationsnummer des Vatertieres, des Geburtsdatums, des Zugangsdatums, des Abgangsdatums,
-des Verendungsdatums oder des Schlachtungsdatums,
-pro Meldekarte
+der Identifikationsnummer des Vatertieres, des Geburtsdatums, des Zugangsdatums, des Abgangsdatums, des
+Verendungsdatums, des Schlachtungsdatums oder
+5.—
+der Anzahl Tiere, pro Meldekarte
 
-5.–
+2.–
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6437), 25. Juni 2008
-(AS 2008 3579) und vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+(AS 2008 3579), 14. Jan. 2009 (AS 2009 581) und Anhang Ziff. 2 der V vom
+19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
 
 3
 
 916.404.2
 
+Landwirtschaft
+
+Fr.
+
 c.
 
 Mahnung für ausstehende Rechnungen
 
-Landwirtschaft
-
 20.–
-Fr
 
 7. Pauschale für Rechnungsstellung, zusätzlich Porto
 nach Posttarif
@@ -230,13 +230,7 @@ nach Posttarif
 8. Gebühren für Abfragen nach Artikel 6 Absatz 2 der TVD-Verordnung vom
 23. November 20059, sofern sie nicht kostenlos sind und für die Datenbeschaffung
 und -verwendung nach Artikel 8 der TVD-Verordnung vom 23. November 2005:
-Fr
-
 a.
-
-b.
-
-c.
 
 für Grunddaten nach Artikel 4 Absatz 1 Buchstabe a der
 TVD-Verordnung sowie Name und Adresse des Tierhalters, der das Tier zum Zeitpunkt der Geburt gehalten
@@ -246,12 +240,16 @@ sind nicht kostenpflichtig.
 
 –.20
 
+b.
+
 für Bewegungsdaten nach Artikel 4 Absatz 1 Buchstaben
 a–g der TVD-Verordnung pro Tier und Datenempfänger.
 Wiederholte Abfragen auf das gleiche Tier durch den
 gleichen Datenempfänger sind nicht kostenpflichtig.
 
 –.50
+
+c.
 
 für Bestandesdaten einer Tierhaltung während einem
 Kalenderjahr nach den Artikeln 2 Buchstabe e, 3 Absatz 1
@@ -262,8 +260,9 @@ oder seit Anfang des Kalenderjahres gestanden sind.
 Diese Gebühr versteht sich pro Kalenderjahr, Tierhaltung
 und Datenempfänger. Wiederholte Abfragen auf die
 gleiche Tierhaltung durch den gleichen Datenempfänger
-sind nur kostenpflichtig, wenn sie in einem neuen Kalen2.–
-derjahr anfallen.
+sind nur kostenpflichtig, wenn sie in einem neuen
+2.–
+Kalenderjahr anfallen.
 
 9. Für nicht ab Internet abrufbare Datenauszüge oder
 deren Auswertung zu Handen der berechtigten Amtsstellen
@@ -274,8 +273,7 @@ deren Auswertung zu Handen der berechtigten Amtsstellen
 
 SR 916.404
 
-nach Zeitaufwand, zu einem
-Stundenansatz
-von 75.–; die
-ersten 500.– sind
-gratis
+nach Zeitaufwand,
+zu einem Stundenansatz von 75.–;
+die ersten 500.–
+sind gratis
