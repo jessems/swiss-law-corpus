@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Ordonnance du 14 novembre 2007 sur les contributions d'estivage (OCest)"
 short: "OCest"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contributions d’estivage
 910.133
 
 (OCest)
-du 14 novembre 2007 (Etat le 1er janvier 2009)
+du 14 novembre 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 77, al. 2 et 3, 168, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -415,40 +415,39 @@ lorsque la charge en UGBFG est durant trois années consécutives inférieure
 et exiger un réexamen de la décision sur la base d’un plan d’exploitation. Il doit
 présenter ce plan dans un délai d’une année.
 
-Section 3
-
-Calcul des contributions
-
-Art. 10
-
-Contributions d’estivage
-
-1 La contribution d’estivage est calculée en fonction de la charge usuelle en bétail
-
-qui a été déterminée et s’élève à:
 5
 
 910.133
 
 Agriculture
 
+Section 3
+
+Calcul des contributions
+
+Art. 102
+
+Contributions d’estivage
+
+1 La contribution d’estivage est calculée en fonction de la charge usuelle en bétail
+
+qui a été déterminée et s’élève à:
 a.
 
 par pâquier normal pour les moutons, brebis laitières exceptées:
-– en cas de surveillance permanente par le berger
-320 francs
+– en cas de surveillance permanente par le berger 330 francs
 – en cas de pâturage tournant
-240 francs
+250 francs
 – dans le cas des autres pâturages
 120 francs
 
 b.
 
-par UGBFG pour les vaches traites, les brebis laitières et les chèvres laitières, avec une durée d’estivage de 56 à 100 jours: 320 francs ;
+par UGBFG pour les vaches traites, les brebis laitières et les chèvres laitières, avec une durée d’estivage de 56 à 100 jours: 330 francs;
 
 c.
 
-par pâquier normal pour les autres UGBFG: 320 francs.
+par pâquier normal pour les autres UGBFG: 330 francs.
 
 Art. 11
 
@@ -488,7 +487,19 @@ Garde des animaux estivés
 
 Les animaux estivés doivent être gardés sur des pâturages clôturés ou être contrôlés
 au moins une fois par semaine.
+
+2
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 2321).
+
+Contributions d'estivage
+
 Art. 14
+
+910.133
 
 Protection des pâturages, des surfaces interdites au pacage
 et des surfaces relevant de la protection de la nature
@@ -500,14 +511,7 @@ destinées à empêcher l’accès des animaux.
 3 Les surfaces relevant de la protection de la nature doivent être exploitées selon les
 
 prescriptions en vigueur.
-
-6
-
-Contributions d'estivage
-
 Art. 15
-
-910.133
 
 Fumure des surfaces pâturables
 
@@ -525,7 +529,7 @@ au prorata, d’engrais de ferme sur les pâturages d’estivage et les pâturag
 journal.
 4 L’annexe 2.6, ch. 3.2.3 de l’ordonnance du 18 mai 2005 sur la réduction des ris-
 
-ques liés aux produits chimiques2 s’applique aux résidus provenant de stations
+ques liés aux produits chimiques3 s’applique aux résidus provenant de stations
 d’épuration non agricoles de 200 équivalents-habitants au maximum ainsi que de
 fosses d’eaux usées non agricoles sans écoulement.
 Art. 16
@@ -548,6 +552,17 @@ Apport d’aliments pour animaux
 
 50 kg, au plus, de fourrage sec ou 140 kg de fourrages ensilés par PN et par période
 d’estivage peuvent être utilisés.
+
+3
+
+RS 814.81
+
+7
+
+910.133
+
+Agriculture
+
 2 Pour les vaches traites et les brebis et chèvres laitières traites, un apport complé-
 
 mentaire de 100 kg de fourrage sec et de 100 kg d’aliments concentrés par PN et par
@@ -558,17 +573,7 @@ complément aux sous-produits du lait produits sur l’alpage.
 4 Tout apport d’aliments pour animaux (date, type, quantité, origine) doit être consi-
 
 gné dans un journal.
-
-2
-
-RS 814.81
-
-7
-
-910.133
 Art. 18
-
-Agriculture
 
 Entretien des bâtiments, des installations et des accès
 
@@ -626,7 +631,14 @@ Traitement de la demande
 
 Le canton vérifie le droit aux contributions, fixe le montant de ces dernières et le
 notifie à l’ayant droit.
+
+8
+
+Contributions d'estivage
+
 Art. 22
+
+910.133
 
 Versement des contributions
 
@@ -636,9 +648,6 @@ l’année de contributions.
 2 Si les bénéficiaires forment un consortage ou une coopérative d’alpage, les contri-
 
 butions peuvent être versées globalement à ces organisations:
-
-8
-
 a.
 
 lorsque les organisations précitées exercent des fonctions importantes dans
@@ -647,10 +656,6 @@ l’exploitation, ou
 b.
 
 lorsque cette formule simplifie considérablement le travail administratif.
-
-Contributions d'estivage
-
-910.133
 
 3 Lorsque les contributions sont versées à une collectivité de droit public (commune,
 
@@ -695,19 +700,16 @@ communautaires et, à des fins de contrôle, met les données à la disposition 
 cantons et de l’OFAG avant le 15 août de l’année de contributions. L’OFAG fixe la
 nature des données en collaboration avec l’exploitant de la banque de données et les
 cantons.
-4 Les contrôles sont régis par l’ordonnance du 14 novembre 2007 sur la coordination
-
-des inspections3.
-
-3
-
-RS 910.15
 
 9
 
 910.133
 
 Agriculture
+
+4 Les contrôles sont régis par l’ordonnance du 14 novembre 2007 sur la coordination
+
+des inspections4.
 
 Section 7
 
@@ -733,7 +735,7 @@ ne dépose pas à temps sa demande de contributions;
 
 d.
 
-ne peut pas présenter les documents sur le trafic des animaux selon l’ordonnance du 23 novembre 2005 sur la BDTA4;
+ne peut pas présenter les documents sur le trafic des animaux selon l’ordonnance du 23 novembre 2005 sur la BDTA5;
 
 e.
 
@@ -742,9 +744,9 @@ ni d’autres charges liées à l’estivage qui lui sont imposées;
 
 f.
 
-ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts5, de la loi fédérale du 24 janvier 1991
-sur la protection des eaux6, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement7, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage8 ou de la loi fédérale du 9 mars 1978 sur la
-protection des animaux9 et que ces violations ont été constatées par la voie
+ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts6, de la loi fédérale du 24 janvier 1991
+sur la protection des eaux7, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement8, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage9 ou de la loi fédérale du 9 mars 1978 sur la
+protection des animaux10 et que ces violations ont été constatées par la voie
 d’une décision ayant force exécutoire;
 
 g.
@@ -765,26 +767,17 @@ Force majeure
 1 Si les dispositions de la présente ordonnance ne peuvent pas être respectées ou ne
 
 sont respectées que partiellement pour cause de force majeure, le canton peut renoncer à la réduction ou à la suppression des contributions.
-2 Sont notamment considérés comme cas de force majeure:
-
 4
 5
 6
 7
 8
 9
+10
 
 10
 
-a.
-
-le décès de l’exploitant;
-
-b.
-
-l’expropriation d’une partie importante de la surface d’estivage si cette
-expropriation n’était pas prévisible le jour du dépôt de la demande;
-
+RS 910.15
 RS 916.404
 RS 921.0
 RS 814.20
@@ -797,6 +790,17 @@ RS 451
 Contributions d'estivage
 
 910.133
+
+2 Sont notamment considérés comme cas de force majeure:
+
+a.
+
+le décès de l’exploitant;
+
+b.
+
+l’expropriation d’une partie importante de la surface d’estivage si cette
+expropriation n’était pas prévisible le jour du dépôt de la demande;
 
 c.
 
@@ -854,21 +858,17 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 mars 2000 sur l’estivage10 est abrogée.
+L’ordonnance du 29 mars 2000 sur l’estivage11 est abrogée.
 Art. 30
 
 Modification du droit en vigueur
 
-L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»11
-dans la désignation des produits agricoles et des produits agricoles transformés est
-modifiée comme suit:
-Art. 9, al. 1
-…
-10
+…12
 11
+12
 
 [RO 2000 1105, 2002 1140, 2005 2695 ch. II 17]
-RS 910.19. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2007 6139.
 
 11
 
@@ -879,17 +879,17 @@ Agriculture
 
 Dispositions transitoires
 
-La charge usuelle fixée sur la base de l’ordonnance du 29 mars 2000 sur les contributions d’estivage12 reste valable aussi longtemps qu’aucune adaptation selon
+La charge usuelle fixée sur la base de l’ordonnance du 29 mars 2000 sur les contributions d’estivage13 reste valable aussi longtemps qu’aucune adaptation selon
 l’art. 9 n’intervient.
-Art. 31a13
+Art. 31a14
 Art. 32
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-12
 13
+14
 
 12
 
