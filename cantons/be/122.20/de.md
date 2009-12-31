@@ -1,0 +1,218 @@
+---
+jurisdiction: "BE"
+number: "122.20"
+title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
+lang: "de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/132406/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
+format: "pdf"
+---
+
+122.20
+20. Januar 2009
+
+Einführungsgesetz zum Ausländer- und zum Asylgesetz
+(EG AuG und AsylG)
+Der Grosse Rat des Kantons Bern,
+in Ausführung von Artikel 12 der Bundesverfassung [SR 101] und Artikel 29 der Kantonsverfassung [BSG
+101.1],
+gestützt auf Artikel 86, 98 Absatz 3 und 124 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über
+die Ausländerinnen und Ausländer (AuG [SR 142.20]), Artikel 88 Absatz 1 der Verordnung des
+Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE [SR 142.201])
+und Artikel 80 und 82 des Asylgesetzes vom 26. Juni 1998 (AsylG [SR 142.31]),
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Gegenstand
+Art. 1
+Dieses Gesetz regelt den Vollzug des AuG und des AsylG auf kantonaler Ebene.
+2. Zuständigkeiten im ausländerrechtlichen Bereich
+Art. 2
+1 Der Regierungsrat bestimmt durch Verordnung die für den Vollzug des AuG zuständigen Stellen der
+
+Polizei- und Militärdirektion und der Volkswirtschaftsdirektion.
+2 Er bestimmt die Aufgaben, die den Gemeinden zur Unterstützung der kantonalen Behörde zukommen.
+3 Er kann die Verfügungskompetenz beim Vollzug des AuG ganz oder teilweise den Gemeinden
+
+übertragen. Gegen Verfügungen der Gemeindeorgane kann bei der Polizei- und Militärdirektion
+Beschwerde geführt werden. Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes vom
+23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+3. Sozialhilfe für Personen des Asylbereichs
+Art. 3
+Zuständigkeiten
+1 Die zuständige Stelle der Polizei- und Militärdirektion ist zuständig für die Gewährung der Sozialhilfe an
+
+folgende Personen:
+a
+
+Asylsuchende, soweit sie nicht von der Sozialhilfe ausgeschlossen sind,
+
+b
+
+Schutzbedürftige ohne Aufenthaltsbewilligung,
+
+c
+
+vorläufig Aufgenommene, die sich seit weniger als sieben Jahren in der Schweiz aufhalten,
+
+d
+
+vorläufig Aufgenommene, die sich seit mehr als sieben Jahren in der Schweiz aufhalten, soweit
+sie offensichtlich nicht integriert sind.
+
+2 Der Regierungsrat regelt durch Verordnung
+
+a
+
+die für die Gewährung der Sozialhilfe nach Absatz 1 zuständige Stelle,
+
+b
+
+die Berechnung der Frist von sieben Jahren nach Absatz 1 Buchstaben c und d,
+
+c
+
+die Voraussetzungen für die Anwendung von Absatz 1 Buchstabe d.
+
+Art. 4
+Übertragung des Vollzugs
+1 Die Behörde nach Artikel 3 Absatz 2 Buchstabe a kann die Gewährung der Sozialhilfe mit einem
+
+Leistungsvertrag an öffentliche oder private Trägerinnen oder Träger übertragen. Sie weist ihnen
+
+Personen nach Artikel 3 Absatz 1 zu. Diese Trägerinnen und Träger können im Rahmen der ihnen
+übertragenen Kompetenzen Verfügungen erlassen. Über Beschwerden entscheidet die Polizei- und
+Militärdirektion.
+2 Der Regierungsrat bestimmt durch Verordnung die Minimalbedingungen für den Abschluss eines
+
+Leistungsvertrages.
+3 Die Polizei- und Militärdirektion setzt bei Leistungsverträgen nach Absatz 1 eine Kommission ein und
+
+bestimmt als Kommissionsmitglieder Vertreterinnen und Vertreter der betroffenen Gemeinden. Sie
+bezeichnet die den Trägerinnen und Trägern zugewiesenen Gebiete.
+4 Die Kommission steht den Trägerinnen und Trägern beratend zur Seite und befasst sich mit allen für die
+
+Gemeinden wesentlichen Fragestellungen, die mit der Umsetzung der Leistungsverträge verbunden sind.
+5 Soweit die Trägerinnen oder Träger nicht genügend Wohnraum auf dem freien Markt beschaffen
+
+können, verpflichtet die Kommission die Gemeinden, Wohnraum zur Verfügung zu stellen. Die Verteilung
+erfolgt soweit möglich im Verhältnis zur Wohnbevölkerung. Über Beschwerden gegen Verfügungen der
+Kommission entscheidet die Polizei- und Militärdirektion.
+Art. 5
+Bemessung der Sozialhilfeleistungen
+1 Der Ansatz für die Unterstützung der Personen nach Artikel 3 Absatz 1 berücksichtigt die Höhe der
+
+Beiträge des Bundes und das Verhalten der bedürftigen Person. Er kann von den Ansätzen für die
+einheimische Bevölkerung abweichen.
+2 Der Regierungsrat erlässt nähere Bestimmungen über die Bemessung der Sozialhilfeleistungen. Er
+
+kann diese Befugnis an die Polizei- und Militärdirektion übertragen.
+Art. 6
+Kürzung der Sozialhilfeleistungen
+1 Die Sozialhilfeleistungen können gekürzt werden, wenn
+
+a
+
+die bedürftige Person ihrer Mitwirkungspflicht gegenüber den für das Asylverfahren zuständigen
+Behörden nicht oder nur ungenügend nachkommt oder
+
+b
+
+ein Tatbestand nach Artikel 83 Absatz 1 AsylG erfüllt ist.
+
+2 Die Leistungskürzung darf den absolut nötigen Existenzbedarf nicht berühren. Sie darf nur die fehlbare
+
+Person selbst treffen.
+Art. 7
+Besondere Leistungsangebote
+Die für die Gewährung der Sozialhilfe für Personen des Asylbereichs zuständige Behörde kann für diese
+Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat
+bereitstellen.
+Art. 8
+Anrechnung Lastenausgleich
+Die Sozialhilfekosten für Personen nach Artikel 3 Absatz 1 Buchstabe d werden dem Lastenausgleich
+Sozialhilfe zugeführt.
+4. Nothilfe
+Art. 9
+1 Personen mit rechtskräftigem negativem Asyl- und Wegweisungsentscheid, deren Ausreisefrist
+
+abgelaufen ist, sind von der Sozialhilfe ausgeschlossen. Sie haben bei Bedarf Anspruch auf Nothilfe.
+2 Die Behörde nach Artikel 3 Absatz 1 ist für die Gewährung der Nothilfe zuständig.
+3 Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen
+
+oder Träger übertragen.
+4 Der Regierungsrat erlässt Bestimmungen über
+
+a
+
+die Voraussetzungen für den Zugang zur Nothilfe, insbesondere über die Feststellung der
+Identität,
+
+b
+
+die Haftung für Kosten für Leistungen, die ohne Auftrag an Personen nach Absatz 1 erbracht
+werden, und
+
+c
+
+die Art und den Inhalt der Nothilfeleistungen.
+
+5 Die Behörde nach Artikel 3 kann zugunsten von unbegleiteten Minderjährigen oder anderen besonders
+
+Verletzlichen von den Bestimmungen nach Absatz 4 Buchstabe c abweichen.
+5. Ausschaffung und Zwangsmassnahmen
+Art. 10
+Zuständigkeit zur Anordnung der Ausschaffung und von Zwangsmassnahmen
+1 Die Anordnung der Ausschaffung, der Durchsuchung und der in Artikel 73 bis 81 AuG aufgeführten
+
+Zwangsmassnahmen obliegt der zuständigen Stelle der Polizei- und Militärdirektion (Art. 2 Abs. 1).
+2 Soweit der Regierungsrat nach Artikel 2 Absatz 3 die Verfügungskompetenz in ausländerrechtlichen
+
+Angelegenheiten an Gemeinden überträgt, kann auch die Zuständigkeit für die Anordnung der
+Ausschaffung und von Zwangsmassnahmen übertragen werden.
+Art. 11
+Verfahren
+1 Zwangsmassnahmen sind schriftlich anzuordnen und zu begründen.
+2 Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert werden, sind in einer ihnen
+
+verständlichen Sprache über die Gründe der Haft und über die ihr zustehenden Rechte zu unterrichten.
+Art. 12
+Beschwerdeinstanzen
+1 Beschwerdeinstanz für die freiheitsentziehenden Massnahmen nach Artikel 73 und 75 bis 82 AuG und
+
+für die Durchsuchung nach Artikel 70 AuG ist das Haftgericht, das der Untersuchungsregion BernMittelland zugeordnet ist. Das Haftgericht entscheidet endgültig.
+2 Beschwerdeinstanz für die freiheitsbeschränkenden Massnahmen nach Artikel 74 AuG ist das
+
+Verwaltungsgericht.
+6. Gebühreninkasso
+Art. 13
+1 Die Gebühren für Verfahren, die sich aus den Zuständigkeiten dieses Gesetzes ergeben, erhebt die
+
+Behörde nach Artikel 2 in der Regel per Rechnung.
+2 Die Gebühren für Verfahren, die sich im Zusammenhang mit Entfernungsmassnahmen ergeben, kann
+
+sie per Nachnahme erheben.
+7. Übergangs- und Schlussbestimmungen
+Art. 14
+Übergangsbestimmung
+Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis spätestens 31. Dezember
+2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom
+11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) erfolgt bis spätestens
+31. Dezember 2010.
+Art. 15
+Änderung eines Erlasses
+Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) wird
+wie folgt geändert:
+Art. 16
+
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 20. Januar 2009
+Im Namen des Grossen Rates
+Die Präsidentin: Loosli-Amstutz
+Der Vizestaatsschreiber: Krähenbühl
+RRB Nr. 1259 vom 1. Juli 2009:
+Inkraftsetzung auf den 1. Januar 2010
+Anhang
+20.1.2009 EG
+BAG 09–78, in Kraft am 1. 1. 2010
