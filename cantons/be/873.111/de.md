@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111"
 title: "Dekret über die Gebäudeversicherung"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/101453/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/101457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19769"
 format: "pdf"
 ---
@@ -93,8 +93,8 @@ III. Versicherungswerte
 Art. 9
 Versicherungswerte
 a Neuwert
-Als Neuwert gilt der Kostenaufwand, den die Erstellung des Gebäudes in gleicher Art, gleicher Grösse und
-gleichem Ausbau erfordert.
+Als Neuwert gilt der Kostenaufwand, den die Erstellung des Gebäudes in gleicher Art, gleicher Grösse
+und gleichem Ausbau erfordert.
 Art. 10
 b Zeitwert
 Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes
@@ -109,12 +109,13 @@ entsprechend erstellt worden sind;
 Art. 12
 Numerierung der Gebäude
 1 Die Gebäude sind zu numerieren.
-2 Die Gebäudeversicherung bestimmt, wer für die Numerierung der Gebäude verantwortlich ist und wer die
+2 Die Gebäudeversicherung bestimmt, wer für die Numerierung der Gebäude verantwortlich ist und wer
 
-Kosten hiefür zu tragen hat.
+die Kosten hiefür zu tragen hat.
 IV. Finanzierung
 Art. 13
 Nichtzuschlagspflichtige Nachbargebäude
+
 1 Der Prämienzuschlag ist für ein Nachbargebäude nicht zu entrichten, wenn dieses durch eine
 
 Brandmauer, durch massive Zwischenbauten oder durch andere gleichwertige Massnahmen von einem
@@ -136,7 +137,7 @@ Apparate, Rohrleitungen, Maschinen usw.) wird noch vorausgesetzt, dass ihre Wand
 solchem Umfange erleidet, dass durch Ausströmen von Gas, Dampf oder Flüssigkeit ein plötzlicher
 Ausgleich der Spannungen innerhalb und ausserhalb des Behälters stattfindet.
 Art. 15 a [Eingefügt am 12. 2. 1976]
-Kriegerische Ereignisse - Innere Unruhen
+Kriegerische Ereignisse – Innere Unruhen
 1 Als kriegerische Ereignisse gelten:
 
 1. Krieg, d. h. die bewaffnete Auseinandersetzung zwischen zwei oder mehreren Staaten sowie
@@ -169,9 +170,9 @@ Schadenereignisses Pfandgläubiger oder Bürgen waren und das Gebäude zur Wahru
 erworben haben; aus wichtigen Gründen können noch andere Personen dem Eigentümer gleichgestellt
 werden.
 Art. 18
+
 Wiederherstellung an anderer Stelle
 Wird das Gebäude in der Nähe wiederhergestellt und erwachsen dem Eigentümer hieraus wesentliche
-
 wirtschaftliche Vorteile, so kann die Gebäudeversicherung die Entschädigung entsprechend kürzen,
 höchstens jedoch bis zum Verkehrswert des Gebäudes.
 Art. 19
@@ -188,22 +189,19 @@ Missverhältnis zur Beschädigung stehen, z. B. für Risse oder blosse Schönhei
 angemessene Minderwert-Entschädigung vergütet werden.
 Art. 22
 Abbruchwert
-Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die Kosten ihres Abbruchs
-übersteigt.
+Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die Kosten ihres
+Abbruchs übersteigt.
 VI. Verfahren im Schadenfall
-Art. 23
+Art. 23 [Fassung vom 28. 3. 2006]
 Schadenmeldeverfahren
-1 Der Eigentümer kann einen Schaden der Gemeinde, dem Regierungsstatthalter oder der
+1 Der Eigentümer kann einen Schaden der Gemeinde oder der Gebäudeversicherung melden.
+2 Die Gemeinde leitet die Meldung unverzüglich an die Gebäudeversicherung weiter.
 
-Gebäudeversicherung melden.
-2 Die Gemeinde und der Regierungsstatthalter leiten die Meldung unverzüglich an die
-
-Gebäudeversicherung weiter.
 Art. 24
 Pflichten des Regierungsstatthalters im Schadenfall
 1 Der Regierungsstatthalter leitet die amtliche Untersuchung zur Ermittlung der Schadenursache (Art. 39
 
-Gesetz [BSG 873.11] .
+Gesetz [BSG 873.11].
 2 Er veranlasst die Einleitung eines Strafverfahrens, wenn Anhaltspunkte dafür bestehen, dass ein
 
 Schaden schuldhaft verursacht worden ist oder eine andere strafbare Handlung vorliegt.
@@ -259,7 +257,7 @@ Mitwirkung des Staates und der Gemeinden
 1 Die Gemeinden haben darüber zu wachen, dass alle versicherungspflichtigen Gebäude und
 
 Bauvorhaben auf ihrem Gebiet bei der Gebäudeversicherung versichert sind.
-2 Die Regierungsstatthalter als Aufsichtsbehörde für die Wehrdienste (Art. 40, 44-47 Dekret über das
+2 Die Regierungsstatthalter als Aufsichtsbehörde für die Wehrdienste (Art. 40, 44–47 Dekret über das
 
 Feuerwehrwesen und die Abwehr von Elementarschäden vom 26. Mai 1953 [Aufgehoben durch
 Feuerschutz- und Wehrdienstgesetz (FWG) vom 20. 1. 1994; BSG 871.11] beraten in Verbindung mit den
@@ -297,6 +295,9 @@ Der Präsident: Cattin
 Der Staatsschreiber i. V.: Kehrli
 Anhang
 Änderungen
-12. 2. 1976 D GS 1976/39, in Kraft am 12. 2. 1976
-23. 3. 1992 D über die Organisation der Volkswirtschaftsdirektion, GS 1992/108 (Art. 14), in Kraft am 1. 1.
-1993
+12.2.1976 D
+GS 1976/39, in Kraft am 12. 2. 1976
+23.3.1992 D
+über die Organisation der Volkswirtschaftsdirektion, GS 1992/108 (Art. 14), in Kraft am 1. 1. 1993
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2010
