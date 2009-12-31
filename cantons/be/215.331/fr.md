@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.331"
 title: "Verordnung über das Seybuch"
 lang: "fr"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/120789/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21861"
 format: "pdf"
 ---
@@ -15,19 +15,19 @@ format: "pdf"
 Ordonnance
 sur le registre des droits d'alpage
 Le Conseil-exécutif du canton de Berne,
-vu l'article 104, alinéa 2 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1]
-,
+vu l'article 104, alinéa 2 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB
+211.1],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 1. Registre
 Art. 1
 Principe
-1 Les bureaux d'arrondissement du registre foncier tiennent un registre des droits d'alpage pour chaque
+1 Les bureaux du registre foncier tiennent un registre des droits d’alpage pour chaque alpe appartenant à
 
-alpe appartenant à une corporation au sens de l'article 20 LiCCS [RSB 211.1] qui est divisée en droits
-d'alpage distincts et commerçables (art. 104 LiCCS). Si l'alpe s'étend sur plusieurs arrondissements du
-registre foncier, le registre des droits d'alpage est tenu par le bureau de l'arrondissement dans lequel est
-située la portion qui a la valeur officielle la plus élevée.
+une corporation au sens de l’article 20 LiCCS [RSB 211.1] qui est divisée en droits d’alpage distincts et
+commerçables (art. 104 LiCCS). Si l’alpe s’étend sur plusieurs régions du registre foncier, le registre des
+droits d’alpage est tenu par le bureau du registre foncier de la région administrative dans laquelle est
+située la portion qui a la valeur officielle la plus élevée. [Teneur du 14. 10. 2009]
 2 L'existence du registre des droits d'alpage doit être notée dans l'état descriptif de l'immeuble sur les
 
 feuillets du registre foncier qui se rapportent à l'alpe.
@@ -42,16 +42,21 @@ d'alpage.
 
 a
 
-b
-c
-d
-
 une vue d'ensemble comprenant le nom de la corporation et celui de l'alpe, l'indication des
 feuillets du registre foncier se rapportant à l'alpe et celle du nombre total des droits d'alpage avec
 les modifications qu'il subit,
+
+b
+
 l'original ou la copie légalisée de documents tels que les statuts et les règlements,
+
+c
+
 les moyens techniques nécessaires pour consigner les conditions et faits juridiques relatifs aux
 droits d'alpage (état des droits d'alpage) et
+
+d
+
 un index alphabétique des noms des ayants droit.
 
 3 L'index alphabétique au sens de l'alinéa 2, lettre d peut également être intégré dans le registre des
@@ -68,6 +73,7 @@ Etat des droits d'alpage
 2 Un folio est établi pour chaque ayant droit. Il contient, dans des colonnes ad hoc, des indications sur la
 
 propriété, sur l'engagement des droits et, le cas échéant, sur l'usufruit.
+
 3 Si l'état des droits d'alpage est informatisé, le système informatique doit proposer les rubriques
 
 nécessaires à cet égard de manière adéquate.
@@ -125,8 +131,8 @@ Les organes des corporations d'alpage sont tenus de fournir au conservateur ou �
 registre foncier toutes les indications nécessaires et de mettre à sa disposition les pièces existantes.
 Art. 11
 Premier établissement
-1. Procédure
 
+1. Procédure
 Lorsqu'il n'existe pas de registre légal des droits d'alpage pour une alpe, le conservateur ou la
 conservatrice du registre foncier fait d'office toutes les recherches que nécessite l'établissement d'un tel
 registre. Il ou elle constitue le registre en se fondant en particulier sur les inscriptions du registre foncier
@@ -135,12 +141,12 @@ Art. 12
 2. Dépôt public
 1 Une fois établi, le registre des droits d'alpage doit être déposé publiquement pendant 30 jours au bureau
 
-d'arrondissement du registre foncier. Le dépôt public sera publié deux fois dans la Feuille officielle
+[Teneur du 14. 10. 2009] du registre foncier. Le dépôt public sera publié deux fois dans la Feuille officielle
 cantonale ainsi que dans la feuille officielle d'avis du district. Le texte de la publication mentionnera le droit
 de former opposition.
-2 Les oppositions doivent être adressées au bureau d'arrondissement du registre foncier par écrit, motifs à
+2 Les oppositions doivent être adressées au bureau [Teneur du 14. 10. 2009] du registre foncier par écrit,
 
-l'appui, dans un délai de 30 jours à compter de la seconde publication.
+motifs à l'appui, dans un délai de 30 jours à compter de la seconde publication.
 Art. 13
 3. Litiges
 1 Le conservateur ou la conservatrice du registre foncier cherche à vider les oppositions à l'amiable. En
@@ -148,7 +154,7 @@ Art. 13
 cas d'échec, il ou elle rend une décision et en informe les intéressés.
 2 La décision peut être attaquée en application des dispositions de la loi du 23 mai 1989 sur la procédure
 
-et la juridiction administratives [RSB 155.21] .
+et la juridiction administratives [RSB 155.21].
 4. Clôture du registre
 Art. 14
 Exécution force
@@ -162,7 +168,7 @@ Art. 16
 Renonciation volontaire
 1 Lorsqu'une corporation ne compte pas plus de six ayants droit, ces derniers peuvent décider, en
 
-respectant le quorum fixé à l'article 106, alinéa 2 LiCCS [RSB 211.1] , de renoncer à la tenue d'un registre
+respectant le quorum fixé à l'article 106, alinéa 2 LiCCS [RSB 211.1], de renoncer à la tenue d'un registre
 des droits d'alpage.
 2 Les membres de la corporation communiquent leur décision par le biais d'un extrait légalisé de procès-
 
@@ -183,7 +189,6 @@ Mise à jour des fractions
 1 Les dispositions portant sur des fractions de droit d'alpage autres que des quarts ne sont admissibles
 
 que si elles permettent la constitution de fractions correctes au sens de la présente ordonnance.
-
 2 Les rapports juridiques existants, fondés sur d'autres fractions que des quarts, ne sont pas affectés par
 
 la présente ordonnance.
@@ -200,20 +205,25 @@ Art. 21
 Introduction
 Le registre des droits d'alpage informatisé est introduit au jour déterminant fixé dans chaque cas,
 conformément aux instructions de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques. Les bureaux d'arrondissement du registre foncier informent la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques de l'introduction ou de l'introduction partielle de tout
-registre des droits d'alpage informatisé.
+ecclésiastiques. Les bureaux [Teneur du 14. 10. 2009] du registre foncier informent la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques de l'introduction ou de l'introduction
+partielle de tout registre des droits d'alpage informatisé.
 Art. 22
 Abrogation d'un acte législatif
 L'ordonnance du 29 décembre 1911 concernant le registre des droits d'alpage (RSB 215.331) est
 abrogée.
 Art. 23
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er février 2003.
+La présente ordonnance entre en vigueur le 1er février 2003.
 Berne, le 20 novembre 2002
 Au nom du Conseil-exécutif,
 la présidente:Zölch
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 17 décembre 2002
 Appendice
-20. 11. 2002 O ROB 03–3; en vigueur dès le 1. 2. 2003
+20.11.2002 O
+ROB 03–3; en vigueur dès le 1. 2. 2003
+Modification
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010

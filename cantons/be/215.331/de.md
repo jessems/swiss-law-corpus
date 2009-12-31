@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.331"
 title: "Verordnung über das Seybuch"
 lang: "de"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/120789/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21861"
 format: "pdf"
 ---
@@ -16,18 +16,18 @@ Verordnung
 über das Seybuch (SeyV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 104 Absatz 2 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches (EG ZGB [BSG 211.1] ),
+Schweizerischen Zivilgesetzbuches (EG ZGB [BSG 211.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 1. Einrichtung
 Art. 1
 Grundsatz
-1 Die Kreisgrundbuchämter führen ein Seybuch für jede Alp, die einer Korporation im Sinne von Artikel 20
+1 Die Grundbuchämter führen ein Seybuch für jede Alp, die einer Korporation im Sinne von Artikel 20 EG
 
-EG ZGB [BSG 211.1] gehört und in Kuhrechte eingeteilt ist, die selbständige Objekte des Verkehrs bilden
-(Art. 104 EG ZGB). Liegt die Alp in verschiedenen Grundbuchkreisen, wird das Seybuch vom
-Kreisgrundbuchamt des Kreises geführt, in dem sich der nach dem amtlichen Wert wertvollere Teil
-befindet.
+ZGB [BSG 211.1]gehört und in Kuhrechte eingeteilt ist, die selbständige Objekte des Verkehrs bilden (Art.
+104 EG ZGB). Liegt die Alp in verschiedenen Grundbuchregionen, wird das Seybuch vom Grundbuchamt
+der Verwaltungsregion geführt, in der sich der nach dem amtlichen Wert wertvollere Teil befindet.
+[Fassung vom 14. 10. 2009]
 2 Auf den für die Alp vorhandenen Grundbuchblättern ist in der Grundstückbeschreibung zu vermerken,
 
 dass für die Alp ein Seybuch besteht.
@@ -41,16 +41,21 @@ Seykontrolle beschränken. Die Übersicht kann im Feld Bemerkungen des Alpgrunds
 
 a
 
-b
-c
-d
-
 eine Übersicht mit dem Namen der Korporation, dem Namen der Alp, der Angabe der für die Alp
 bestehenden Grundbuchblätter, der Gesamtzahl der Kuhrechte und Veränderungen an
 derselben,
+
+b
+
 Statuten, Reglemente etc. im Original oder als beglaubigte Abschrift,
+
+c
+
 die erforderlichen technischen Mittel zur Darstellung der Rechtsverhältnisse an den Kuhrechten
 (Seykontrolle) und
+
+d
+
 ein alphabetisches Namensverzeichnis.
 
 3 Das alphabetische Namensverzeichnis gemäss Absatz 2 Buchstabe d kann auch ins Eigentümerregister
@@ -68,6 +73,7 @@ Seykontrolle
 
 Kolumnen die Angaben über das Eigentum und die Verpfändung sowie über eine allfällige Nutzniessung
 geführt.
+
 3 Eine mit elektronischer Datenverarbeitung geführte Seykontrolle stellt die dafür notwendigen Felder in
 
 geeigneter Weise zur Verfügung.
@@ -125,20 +131,22 @@ alle notwendigen Angaben zu machen und die erforderlichen Akten zur Verfügung z
 Art. 11
 Erste Anlage
 1. Verfahren
-Ist für eine Alp kein gesetzliches Seybuch vorhanden, so hat die Grundbuchverwalterin oder der
 
+Ist für eine Alp kein gesetzliches Seybuch vorhanden, so hat die Grundbuchverwalterin oder der
 Grundbuchverwalter von Amtes wegen alle Erhebungen zu machen, die für die Anlage erforderlich sind.
 Sie oder er stützt sich dabei insbesondere auf die Grundbucheintragungen, vorhandene Bergbücher und
 Titel.
 Art. 12
 2. Auflage
-1 Nach erfolgter Anlage ist das Seybuch während 30 Tagen auf dem Kreisgrundbuchamt öffentlich
+1 Nach erfolgter Anlage ist das Seybuch während 30 Tagen auf dem Grundbuchamt [Fassung vom 14. 10.
 
-aufzulegen. Diese Auflage ist durch zweimalige Veröffentlichung im Amtsblatt und im Amtsanzeiger
-bekannt zu machen. Der Bekanntmachung ist der Hinweis auf das Recht zur Einsprache beizufügen.
+2009] öffentlich aufzulegen. Diese Auflage ist durch zweimalige Veröffentlichung im Amtsblatt und im
+
+Amtsanzeiger bekannt zu machen. Der Bekanntmachung ist der Hinweis auf das Recht zur Einsprache
+beizufügen.
 2 Einsprachen sind innert 30 Tagen seit Erscheinen der zweiten Veröffentlichung schriftlich und begründet
 
-beim Kreisgrundbuchamt einzureichen.
+beim Grundbuchamt [Fassung vom 14. 10. 2009] einzureichen.
 Art. 13
 3. Streitigkeiten
 1 Die Grundbuchverwalterin oder der Grundbuchverwalter versucht, die eingelangten Einsprachen auf
@@ -155,8 +163,8 @@ Wird das Alpgrundstück im Rahmen einer Zwangsvollstreckung versteigert, so ist 
 Abschluss des Verwertungsverfahrens zu schliessen. Sämtliche Einschreibungen sind zu löschen.
 Art. 15
 Konkurs der Korporation
-Wird die Korporation im Konkursverfahren liquidiert, so ist das Seybuch nach Abschluss des Verfahrens zu
-schliessen. Sämtliche Einschreibungen sind zu löschen.
+Wird die Korporation im Konkursverfahren liquidiert, so ist das Seybuch nach Abschluss des Verfahrens
+zu schliessen. Sämtliche Einschreibungen sind zu löschen.
 Art. 16
 Freiwilliger Verzicht
 1 Zählt die Korporation nicht mehr als sechs Anteilhaberinnen oder Anteilhaber, so können diese mit dem
@@ -180,10 +188,10 @@ behandeln, wenn sich das Verfügungsrecht aus den Eintragungen im alten Seybuch 
 Grundbuch unzweifelhaft ergibt.
 Art. 18
 Bereinigung von Bruchteilen
+
 1 Verfügungen über andere Bruchteile von Kuhrechten als Viertel sind dann zulässig, wenn dadurch
 
 korrekte Bruchteile im Sinne dieser Verordnung entstehen.
-
 2 Bestehende Verhältnisse mit anderen Bruchteilen als Vierteln werden durch diese Verordnung nicht
 
 berührt.
@@ -199,9 +207,10 @@ beispielsweise die Aufteilung eines Seybuchs notwendig, sind sie im Verfahren na
 durchzuführen.
 Art. 21
 Einführung
-Das elektronisch geführte Seybuch wird nach den Weisungen der Justiz-, Gemeinde- und Kirchendirektion
-grundsätzlich seybuchweise auf einen bestimmten Stichtag eingeführt. Die Kreisgrundbuchämter melden
-der Justiz-, Gemeinde- und Kirchendirektion die Einführung oder Teileinführung eines Seybuchs.
+Das elektronisch geführte Seybuch wird nach den Weisungen der Justiz-, Gemeinde- und
+Kirchendirektion grundsätzlich seybuchweise auf einen bestimmten Stichtag eingeführt. Die
+Grundbuchämter [Fassung vom 14. 10. 2009] melden der Justiz-, Gemeinde- und Kirchendirektion die
+Einführung oder Teileinführung eines Seybuchs.
 Art. 22
 Aufhebung eines Erlasses
 Die Verordnung vom 29. Dezember 1911 betreffend das Seybuch (BSG 215.331) wird aufgehoben.
@@ -214,4 +223,8 @@ Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 17. Dezember 2002
 Anhang
-20. 11. 2002 V BAG 03–3, in Kraft am 1. 2. 2003
+20.11.2002 V
+BAG 03–3, in Kraft am 1. 2. 2003
+Änderungen
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
