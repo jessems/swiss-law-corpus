@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordinanza del 22 novembre 2006 concernente l'organizzazione degli acquisti pubblici della Confederazione (Org-OAPub)"
 short: "Org-OAPub"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’organizzazione degli acquisti pubblici
 della Confederazione
 (Org-OAPub)
-del 22 novembre 2006 (Stato 1° gennaio 2007)
+del 22 novembre 2006 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -60,7 +60,9 @@ RS 172.010
 2
 RS 172.056.1
 3
-RS 172.010.21
+[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5074 all. II 1, 2004
+305 all. n. II 2, 2005 481, 2006 5613 art 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1. RU
+2008 6279 art. 42]. Vedi ora l'O del 5 dic. 2008 (RS 172.010.21).
 
 1
 
@@ -563,14 +565,15 @@ necessari.
 
 Organizzazione degli acquisti pubblici della Confederazione
 
-Art. 26
+Art. 264
 
 172.056.15
 
 Conservazione dei documenti
 
-I servizi d’acquisto e i servizi richiedenti conservano tutti i documenti relativi alla
-procedura d’aggiudicazione per almeno tre anni dalla notifica dell’aggiudicazione.
+In assenza di disposizioni più restrittive, i servizi d’acquisto e i servizi richiedenti
+conservano tutti i documenti relativi alla procedura d’aggiudicazione per almeno tre
+anni dal giudicato della sua conclusione.
 Art. 27
 
 Istruzioni del DFF per gli acquisti in caso di assenza di concorrenza
@@ -605,27 +608,24 @@ Abrogazione e modifica del diritto vigente
 
 a.
 
-l’ordinanza del DFF del 1° ottobre 19994 concernente il coordinamento delle
+l’ordinanza del DFF del 1° ottobre 19995 concernente il coordinamento delle
 commesse di servizi in applicazione di tariffe quadro;
 
 b.
 
 l’elenco dei servizi degli acquisti dell’Amministrazione federale stilato dal
-DFF il 1° gennaio 19905.
+DFF il 1° gennaio 19906.
 
 2 Le seguenti ordinanze sono modificate come segue:
-
-1. Ordinanza dell’11 dicembre 19956 sugli acquisti pubblici (OAPub)
-Art. 58, 59, 59a, 60–68
-Abrogati
 
 4
 5
 6
 
+Nuovo testo giusta il n. III 2 dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6149).
 Non pubblicata nella RU.
 Non pubblicato nella RU.
-RS 172.056.11
 
 9
 
@@ -633,7 +633,10 @@ RS 172.056.11
 
 Regolamenti per l'amministrazione
 
-2. Ordinanza del 14 dicembre 19987 sulla gestione immobiliare e la logistica della
+1. Ordinanza dell’11 dicembre 19957 sugli acquisti pubblici (OAPub)
+Art. 58, 59, 59a, 60–68
+Abrogati
+2. Ordinanza del 14 dicembre 19988 sulla gestione immobiliare e la logistica della
 Confederazione (OILC)
 Art. 18, 19 cpv. 1–5 e 20
 Abrogati
@@ -644,16 +647,19 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 7
+8
 
 10
 
-RS 172.010.21
+RS 172.056.11
+[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5074 all. II 1,
+2004 305 all. n. II 2, 2005 481, 2007 2819 5957 all. 4 n. II 1. RU 2008 6279 art. 42]
 
 172.056.15
 
 Organizzazione degli acquisti pubblici della Confederazione
 
-Allegato8
+Allegato9
 (art. 3, 4 cpv. 1 e 5 cpv. 1)
 
 Beni e prestazioni di servizi il cui acquisto è di competenza dei
@@ -662,14 +668,6 @@ gruppo
 Armasuisse
 
 Prodotti alimentari e bevande
-
-Ufficio federale
-delle costruzioni e della
-logistica
-
-Centrale
-viaggi della
-Confederazione
 
 x
 
@@ -691,6 +689,14 @@ x
 Prodotti medici e settore farmaceutico
 
 x
+
+Ufficio federale
+delle costruzioni e della
+logistica
+
+Centrale
+viaggi della
+Confederazione
 
 Prestazioni di trasporto, fatta salva la competenza x
 della Centrale viaggi della Confederazione
@@ -728,16 +734,19 @@ Servizi postali, escluso il corriere diplomatico
 x
 
 Informatica e mezzi di telecomunicazione
-
-x
-
 Informatica e mezzi di telecomunicazione per i
 sistemi di condotta e d’impiego dell’esercito
-Prestazioni informatiche
-
-8
 
 x
+x
+
+Prestazioni informatiche
+Prestazioni di servizi necessari per
+9
+
+x
+x
+
 x
 
 RU 2007 2547
@@ -746,7 +755,6 @@ RU 2007 2547
 
 172.056.15
 
-Prestazioni di servizi necessari per
 l’approntamento, l’esercizio e la manutenzione
 di beni
 
@@ -769,12 +777,10 @@ Ufficio federale
 delle costruzioni e della
 logistica
 
-x
 secondo
 il settore
 di competenza
 
-x
 secondo
 il settore
 di competenza
