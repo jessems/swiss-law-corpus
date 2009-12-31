@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49229/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/49232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -38,22 +38,29 @@ Mission
 
 Art. 2 La mission des unités de soins psychiatriques est de fournir à la
 population des prestations de prévention, de soins et de réhabilitation.
-SECTION 2 : Organisation et coordination des unités de soins
-psychiatriques
 
-Département
+Exploitation par
+des tiers
 
-Art. 3 1 Le Département de la Santé et des Affaires sociales (dénommé
-ci-après : "Département") détermine, en fonction des besoins de la
-population et dans le cadre du budget et du plan hospitalier,
-l’organisation générale des différentes unités de soins psychiatriques,
-notamment la capacité d’accueil, les dotations en personnel et la
-localisation.
+Art. 2a11) L'Etat peut confier l'exploitation d'unités psychiatriques à des
+tiers. Dans ce cas, l'organisme chargé de l'exploitation assume la
+responsabilité de l'unité concernée.
 
 1
 
 810.511.1
 
+SECTION 2 : Organisation et coordination des unités de soins
+psychiatriques
+Département
+
+Art. 3 1 Le Département de la Santé et des Affaires sociales (dénommé
+ci-après : "Département") détermine, en fonction des besoins de la
+population et dans le cadre du budget et du plan hospitalier,
+l’organisation générale des unités de soins psychiatriques, notamment la
+capacité d’accueil, les dotations en personnel et la localisation.
+Demeurent réservés les cas où l'exploitation d'une unité psychiatrique
+est confiée à un tiers.12)
 2
 
 A cet égard, il demande à la commission de gestion et de surveillance
@@ -93,10 +100,14 @@ f) la formation postgraduée et continue spécifique, et l’encouragement
 ou la collaboration à des projets de recherche.
 2
 
+II assume toute autre tâche que lui attribue la législation.
+
+2
+
+810.511.1
+
 d) Rapport avec
 les unités
-
-II assume toute autre tâche que lui attribue la législation.
 
 Art. 7 1 Dans le cadre de l’organisation arrêtée par le Département, le
 Centre médico-psychologique fixe les tâches des unités de soins
@@ -112,11 +123,6 @@ a) Tâches
 Art. 8 1 Les unités de soins psychiatriques assument, dans leurs
 secteurs d’activité, les tâches qui leur sont attribuées par le Département
 et le Centre médico-psychologique.
-
-2
-
-810.511.1
-
 2
 
 Les unités de soins psychiatriques sont des établissements hospitaliers
@@ -146,15 +152,18 @@ médico-sociaux ainsi que les services pédagogiques.
 
 Le cas échéant, elles prendront contact avec des établissements
 spécialisés hors Canton.
-
 Commission
 consultative
 
 Art. 11 Le Gouvernement nomme une commission consultative de
 gestion et de surveillance des établissements psychiatriques cantonaux
 dont il définit le mandat.
-SECTION 3 : Direction administrative et médicale
 
+3
+
+810.511.1
+
+SECTION 3 : Direction administrative et médicale
 Centre médicopsychologique
 
 Art. 129) 1 La direction administrative et financière du Centre médicopsychologique est assumée par l'administrateur des unités de soins
@@ -165,17 +174,11 @@ direction de cette unité.
 Le médecin-chef du Centre médico-psychologique pour enfants et
 adolescents et de l'Unité pédopsychiatrique semi-stationnaire (hôpital de
 jour à Porrentruy) en assume la responsabilité médicale.
-
 3
 
 Le médecin-chef de l'unité de psychiatrie des adultes, comprenant le
-Centre médico-psychologique pour adultes et l'Unité hospitalière médicopsychologique, en assume la responsabilité médicale. Il apporte l'appui
-psychiatrique aux unités cantonales de géronto-psychiatrie.
-
-3
-
-810.511.1
-
+Centre médico-psychologique pour adultes, en assume la responsabilité
+médicale.12)
 4
 
 Un comité de coordination, présidé par le collaborateur du Service de la
@@ -206,7 +209,21 @@ personnel6) demeurent réservées.
 
 Pour le surplus, les unités de soins psychiatriques se conforment aux
 dispositions de la législation hospitalière cantonale.
+
+4
+
+810.511.1
+
+Unité hospitalière
+de soins aigus
+
+Art. 13a11) La prise en charge des soins psychiatriques aigus et des
+mesures de privation de liberté à des fins d'assistance est assurée par
+une unité hospitalière de soins aigus dénommée "Unité hospitalière
+médico-psychologique" dont l'exploitation est confiée à l'Hôpital du Jura
+sur la base d'un contrat de droit administratif.
 SECTION 4 : Bâtiments, équipement, personnel
+
 Bâtiments,
 équipement
 
@@ -221,26 +238,19 @@ avantageuse sur le plan financier.
 
 La procédure d’élaboration des projets et d’octroi des crédits est régie
 par la législation hospitalière.
-
 Personnel
 a) Médecinschefs,
 administrateur
 
-1
-Art. 15
-Le Gouvernement nomme les médecins-chefs et
-l’administrateur des unités de soins psychiatriques, après avoir soumis
-leurs candidatures au préavis de la commission de gestion et de
-surveillance.
+Art. 15 1 Le Gouvernement nomme l'administrateur et les médecinschefs des unités psychiatriques, à l'exclusion du médecin-chef de l'Unité
+hospitalière médico-psychologique, après avoir soumis leurs
+candidatures au préavis de la commission de gestion et de
+surveillance.12)
 2
 
 Les rapports de service entre l'Etat et les médecins-chefs sont réglés
-par un contrat de droit administratif.
-
-4
-
-810.511.1
-
+par un contrat de droit administratif. Demeure réservé le statut du
+médecin-chef de l'Unité hospitalière médico-psychologique.12)
 3
 
 b) Autres
@@ -255,12 +265,16 @@ de droit administratif.
 Pour les collaborateurs non médecins, le contenu du contrat
 correspond aux règles du statut du personnel des institutions
 jurassiennes de soins et des services d’aide et de soins à domicile.
-
 3
 
 Les chefs de clinique et médecins-assistants sont engagés par un
 contrat de droit administratif qui s’inspire du contrat-type de travail pour
 les médecins-assistants7).
+
+5
+
+810.511.1
+
 4
 
 Les temporaires, auxiliaires et stagiaires sont engagés sur la base d’un
@@ -279,8 +293,11 @@ de la procédure budgétaire.
 
 Les propositions de création de postes émanent de la direction du
 Centre médico-psychologique.
-SECTION 5 : Financement et gestion
+3
 
+Demeurent réservés les cas des unités dont l'exploitation est confiée à
+des tiers.11)
+SECTION 5 : Financement et gestion
 Dépenses de
 construction et
 d'équipement
@@ -295,14 +312,14 @@ compétences financières.
 Dépenses
 d'exploitation
 
-Art. 19 Les excédents de charges résultant de l’exploitation des
-structures psychiatriques sont pris en charge par I'Etat conformément
-aux dispositions de l’article 79 de la loi sur les hôpitaux.
+Art. 1912) 1 L'Etat supporte les excédents de charges résultant de
+l’exploitation des structures psychiatriques, conformément à l’article 79
+de la loi sur les hôpitaux5).
+2
 
-5
-
-810.511.1
-
+Le Gouvernement règle, dans le cadre du contrat de droit administratif
+passé à cet effet, le financement des unités dont l'exploitation est confiée
+à des tiers.
 SECTION 6 : Rapport avec les usagers
 Règlement
 interne
@@ -311,10 +328,15 @@ Art. 20 Les rapports entre les unités de soins psychiatriques et leurs
 usagers sont précisés dans un règlement interne soumis à l’approbation
 du Département.
 
+6
+
+810.511.1
+
 Responsabilité
 
-Art. 21 L’Etat répond du dommage causé sans droit par le personnel
-des unités.
+Art. 2112) L’Etat répond du dommage causé sans droit par le personnel
+des unités, à l'exclusion de celles dont l'exploitation est confiée à des
+tiers.
 SECTION 7 : Disposition finale
 
 Entrée en
@@ -349,8 +371,18 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 29 juin 2004, en vigueur depui
 1er juillet 2004. Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005,
 en vigueur depuis le 1er janvier 2006
 10)
-Abrogé par le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le 1er
-juillet 2004
+Abrogé par le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le
+1er juillet 2004
+11)
+Introduit par le ch. l de l'ordonnance du 15 décembre 2009, en vigueur depuis le
+1er janvier 2010
+12)
+Nouvelle teneur selon le ch. l de l'ordonnance du 15 décembre 2009, en vigueur
+depuis le 1er janvier 2010
 2)
 
-6
+7
+
+810.511.1
+
+8
