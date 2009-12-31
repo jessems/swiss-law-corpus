@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Loi fédérale du 18 juin 2004 sur les recueils du droit fédéral et la Feuille fédérale (Loi sur les publications officielles, LPubl)"
 short: "LPubl"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20050101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les recueils du droit fédéral et la Feuille fédérale
 170.512
 
 (Loi sur les publications officielles, LPubl)
-du 18 juin 2004 (Etat le 14 décembre 2004)
+du 18 juin 2004 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution (Cst.)1,
@@ -366,12 +366,7 @@ nant soit de l’administration fédérale soit d’une organisation ou d’une 
 droit public ou de droit privé (art. 13, al. 2) ne seront publiées que dans la langue
 officielle de la région linguistique concernée, pour autant qu’elles revêtent une
 importance exclusivement locale.
-Art. 15
-
-Publication en romanche
-
-Les actes de la Confédération d’une importance particulière sont publiés en romanche sous la forme de tirés à part. La Chancellerie fédérale détermine les textes à
-publier après avoir consulté la chancellerie d’Etat du canton des Grisons.
+Art. 155
 Art. 16
 
 Publication sous forme imprimée et publication sous forme
@@ -387,6 +382,11 @@ publiés que sous forme imprimée ou sous forme électronique.
 
 5
 
+Abrogé par le ch. II 1 de l'annexe à la loi du 5 oct. 2007 sur les langues, avec effet au
+1er janv. 2010 (RS 441.1).
+
+5
+
 170.512
 
 Publications officielles
@@ -394,7 +394,7 @@ Publications officielles
 3 A moins que la législation n’en dispose autrement, les textes sous forme électroni-
 
 que qui contiennent des données personnelles au sens de l’art. 3, let. a, de la loi
-fédérale du 19 juin 1992 sur la protection des données5 sont publiés sous une forme
+fédérale du 19 juin 1992 sur la protection des données6 sont publiés sous une forme
 anonyme.
 Art. 17
 
@@ -435,10 +435,10 @@ Art. 20
 
 Abrogation du droit en vigueur
 
-La loi du 21 mars 1986 sur les publications officielles6 est abrogée.
+La loi du 21 mars 1986 sur les publications officielles7 est abrogée.
 
-5
 6
+7
 
 6
 
@@ -454,17 +454,17 @@ Art. 21
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi fédérale du 17 décembre 1976 sur les droits politiques7
+1. Loi fédérale du 17 décembre 1976 sur les droits politiques8
 Art. 32, al. 2
 ...
 Art. 52, al. 3, 2e phrase
 ...
-2. Loi fédérale du 13 décembre 2002 sur la formation professionnelle8
+2. Loi fédérale du 13 décembre 2002 sur la formation professionnelle9
 Art. 19, al. 4
 ...
 Art. 28, al. 2, 4e phrase
 ...
-3. Loi fédérale du 21 juin 1991 sur la radio et la télévision9
+3. Loi fédérale du 21 juin 1991 sur la radio et la télévision10
 Art. 6, al. 3, let. b
 ...
 Art. 22
@@ -474,17 +474,20 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 200510
+Date de l’entrée en vigueur: 1er janvier 200511
 
-7
 8
 9
 10
 
+11
+
 RS 161.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 412.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 784.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-ACF du 17 nov. 2004 (RO 2004 4936
+[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9, 2006 1039 art. 2. RO
+2007 737 annexe ch. I].
+ACF du 17 nov. 2004 (RO 2004 4936)
 
 7
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 short: "PublG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20050101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512
 
 (Publikationsgesetz, PublG)
-vom 18. Juni 2004 (Stand am 14. Dezember 2004)
+vom 18. Juni 2004 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung (BV)1,
@@ -61,8 +61,7 @@ die Verordnungen des Bundesrates;
 e.
 
 die übrigen rechtsetzenden Erlasse der Bundesbehörden sowie von Organisationen und Personen des öffentlichen oder des privaten Rechts, die mit
-Verwaltungsaufgaben betraut sind, jedoch nicht der Bundesverwaltung
-angehören;
+Verwaltungsaufgaben betraut sind, jedoch nicht der Bundesverwaltung angehören;
 
 AS 2004 4929
 1
@@ -339,8 +338,7 @@ oder Bezugsquelle veröffentlicht werden, nicht in allen drei Amtssprachen verö
 wird, wenn:
 a.
 
-die in diesen Texten enthaltenen Bestimmungen die Betroffenen nicht
-unmittelbar verpflichten; oder
+die in diesen Texten enthaltenen Bestimmungen die Betroffenen nicht unmittelbar verpflichten; oder
 
 b.
 
@@ -351,12 +349,7 @@ die Betroffenen diese Texte ausschliesslich in der Originalsprache benützen.
 desverwaltung sowie von Organisationen und Personen des öffentlichen oder des
 privaten Rechts nach Artikel 13 Absatz 2 nur in der Amtssprache des betroffenen
 Sprachgebietes veröffentlicht werden, sofern sie von ausschliesslich lokaler Bedeutung sind.
-Art. 15
-
-Veröffentlichung in rätoromanischer Sprache
-
-Erlasse des Bundes von besonderer Tragweite werden als Einzelausgaben in rätoromanischer Sprache veröffentlicht. Die Bundeskanzlei bestimmt diese Erlasse nach
-Rücksprache mit der Standeskanzlei des Kantons Graubünden.
+Art. 155
 Art. 16
 
 Gedruckte und elektronische Form
@@ -364,6 +357,11 @@ Gedruckte und elektronische Form
 1 Die Sammlungen des Bundesrechts und das Bundesblatt werden in gedruckter und
 
 in elektronischer Form veröffentlicht.
+
+5
+
+Aufgehoben durch Anhang Ziff. II 1 des Sprachengesetzes vom 5. Okt. 2007,
+mit Wirkung seit 1. Jan. 2010 (SR 441.1).
 
 5
 
@@ -377,7 +375,7 @@ werden, kann sich die Veröffentlichung auf die gedruckte oder die elektronische
 Form beschränken.
 3 Sofern die Gesetzgebung nichts anderes bestimmt, werden Texte mit Personen-
 
-daten im Sinne von Artikel 3 Buchstabe a des Bundesgesetzes vom 19. Juni 19925
+daten im Sinne von Artikel 3 Buchstabe a des Bundesgesetzes vom 19. Juni 19926
 über den Datenschutz in der elektronischen Form anonymisiert veröffentlicht.
 Art. 17
 
@@ -417,18 +415,19 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Das Publikationsgesetz vom 21. März 19866 wird aufgehoben.
+Das Publikationsgesetz vom 21. März 19867 wird aufgehoben.
 Art. 21
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Bundesgesetz vom 17. Dezember 19767 über die politischen Rechte
+1. Bundesgesetz vom 17. Dezember 19768 über die politischen Rechte
 Art. 32 Abs. 2
-...
-5
+…
+
 6
 7
+8
 
 6
 
@@ -441,15 +440,15 @@ Publikationsgesetz
 170.512
 
 Art. 52 Abs. 3 zweiter Satz
-...
-2. Berufsbildungsgesetz vom 13. Dezember 20028
+…
+2. Berufsbildungsgesetz vom 13. Dezember 20029
 Art. 19 Abs. 4
-...
+…
 Art. 28 Abs. 2 vierter Satz
-...
-3. Bundesgesetz vom 21. Juni 19919 über Radio und Fernsehen
+…
+3. Bundesgesetz vom 21. Juni 199110 über Radio und Fernsehen
 Art. 6 Abs. 3 Bst. b
-...
+…
 Art. 22
 
 Referendum und Inkrafttreten
@@ -457,14 +456,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:10 1. Januar 2005
+Datum des Inkrafttretens: 1. Januar 200511
 
-8
 9
 10
 
+11
+
 SR 412.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 784.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
+Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9, 2006 1039
+Art. 2. AS 2007 737 Anhang Ziff. I]
 BRB vom 17. Nov. 2004 (AS 2004 4936)
 
 7
