@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/25570/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/25572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -773,8 +773,8 @@ culturels et l’inventaire des biens culturels protégés, à l’exception de
 ceux qui relèvent du Service archéologique et des institutions
 culturelles de l’Etat ;
 g) il propose à la Direction des mesures de protection provisoires, au sens
-des articles 35 LPBC et 63 de la loi du 9 mai 1983 sur l’aménagement
-du territoire et les constructions (LATeC) ;
+des articles 35 LPBC et 76 de la loi du 2 décembre 2008 sur
+l’aménagement du territoire et les constructions (LATeC) ;
 h) il encourage la création de commissions locales pour la protection des
 biens culturels ;
 i) il assure le secrétariat de la Commission, et de son bureau, et de la
@@ -817,7 +817,7 @@ archéologiques, mobiliers et immobiliers, et l’inventaire des biens
 archéologiques protégés, notamment l’inventaire des sites
 archéologiques ;
 g) il propose à la Direction des mesures de protection provisoires, au sens
-des articles 35 LPBC et 63 LATeC ;
+des articles 35 LPBC et 76 LATeC ;
 h) il examine et prépare les dossiers relatifs aux biens culturels
 archéologiques soumis à la Commission et à sa sous-commission ;
 i) il préavise les demandes d’autorisation d’effectuer des fouilles ;
@@ -856,13 +856,9 @@ consultative. Au besoin, le collaborateur qui a traité l’affaire peut être
 appelé à la présenter ou à répondre à des questions en séance.
 Art. 59
 Attributions
-En plus des compétences données par la législation relative à
-l’aménagement du territoire et aux constructions, la Commission :
-a) arrête et tient régulièrement à jour le recensement des biens culturels ;
-b) peut requérir le Ministère public d’intervenir en cas d’aliénation illicite
-de biens culturels meubles protégés ;
-c) propose aux communes et au Conseil d’Etat toute mesure propre à
-promouvoir la protection des biens culturels.
+En plus des compétences données en matière d’aménagement du
+territoire et des constructions, la Commission arrête et tient régulièrement
+à jour le recensement des biens culturels.
 2 La Commission est consultée par la Direction sur toute question
 importante en relation avec les activités du Service des biens culturels et
 du Service archéologique ; elle donne son préavis sur les objets suivants :
@@ -881,6 +877,10 @@ Fonctionnement
 son président l’estime nécessaire. Elle doit être convoquée si cinq de ses
 membres en font la demande ou si le conseiller d’Etat-Directeur le
 requiert.
+2 Elle ne peut prendre de décisions que si la majorité de ses membres sont
+présents. Les décisions sont consignées dans un procès-verbal.
+3 Elle prend ses décisions à la majorité des membres présents. En cas
+d’égalité des voix, le président départage.
 
 19
 
@@ -888,16 +888,11 @@ Protection des biens culturels – R
 
 482.11
 
-2 Elle ne peut prendre de décisions que si la majorité de ses membres sont
+4
 
-présents. Les décisions sont consignées dans un procès-verbal.
-Elle prend ses décisions à la majorité des membres présents. En cas
-d’égalité des voix, le président départage.
-4 La Commission peut, avec l’accord de la Direction, consulter un ou
+La Commission peut, avec l’accord de la Direction, consulter un ou
 plusieurs experts. La Direction décide, d’entente avec la Direction des
 finances, de la rétribution de l’expert et en fixe le montant.
-3
-
 Art. 61
 
 Bureau
@@ -931,6 +926,9 @@ membres nommés par le Conseil d’Etat.
 a) un représentant d’une société ou association fribourgeoise de
 protection des biens culturels ;
 b) un représentant des paroisses ;
+c) un historien de l’art ou un restaurateur d’art.
+2bis Le conservateur des biens culturels assiste aux séances avec voix
+consultative.
 1
 
 20
@@ -939,10 +937,8 @@ Protection des biens culturels – R
 
 482.11
 
-c) un historien de l’art ou un restaurateur d’art.
-2bis Le conservateur des biens culturels assiste aux séances avec voix
-consultative.
 3 Au besoin, l’archéologue cantonal, le responsable du patrimoine religieux
+
 ou du patrimoine artistique participent aux séances avec voix consultative.
 Art. 64
 
@@ -978,13 +974,6 @@ Le règlement du 18 décembre 1984 d’exécution de la loi du 9 mai 1983 sur
 l’aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit :
 ...
-
-21
-
-Protection des biens culturels – R
-
-482.11
-
 Art. 67
 
 Modification de l’arrêté instituant une Commission de
@@ -992,6 +981,12 @@ l’inventaire du patrimoine artistique
 L’arrêté du 20 décembre 1983 instituant une Commission de l’inventaire
 du patrimoine artistique (RSF 482.42) est modifié comme il suit :
 ...
+21
+
+Protection des biens culturels – R
+
+482.11
+
 Art. 68
 
 Modification de l’arrêté relatif à la conservation du patrimoine
