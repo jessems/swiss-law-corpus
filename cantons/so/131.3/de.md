@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/76496/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/76503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-KRB vom 28. Oktober 1997 (Stand 1. Januar 2009)
+KRB vom 28. Oktober 1997 (Stand 1. Januar 2010)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -42,27 +42,23 @@ b) Bezirk Bucheggberg
 3
 2. Kyburg-Buchegg )
 4
-3. Oberramsern )
+3. Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal, Balm) )
 
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
 3
-
-)
-
-4
-
-)
 
 § 1 Buchstabe a Ziffer 3 eingefügt am 8. Mai 2001.
 § 1 Buchstabe a Ziffer 4 eingefügt am 29. Januar 2003.
 § 1 Buchstabe b Ziffer 2 eingefügt am 24. Januar 2006.
-§ 1 Buchstabe b Ziffer 3 eingefügt am 15. Mai 2007.
+§ 1 Buchstabe b Ziffer 3 Fassung vom 24. Juni 2009.
 
 1
 
@@ -89,40 +85,42 @@ d) Bezirk Thierstein
 5
 2. Beinwil )
 e) Bezirk Gösgen
+1.
+2.
+3.
+4.
+
 6
 
-1. Stüsslingen )
+Stüsslingen )
 7
-2. Rohr )
+Rohr )
 8
-3. Erlinsbach SO (ohne Bürgergemeinde Obererlinsbach) )
+Erlinsbach SO (ohne Bürgergemeinde Obererlinsbach) )
+9
+Kienberg )
+
 f) Bezirk Dorneck
 1.
 2.
 3.
 4.
 5.
+6.
 
-9
+10
 
 Büren )
-10
-Seewen )
 11
-Metzerlen-Mariastein )
+Seewen )
 12
-Bättwil )
+Metzerlen-Mariastein )
 13
-Nuglar-St.Pantaleon )
-
-g) Bezirk Wasseramt
+Bättwil )
 14
-
-1. Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf) )
+Nuglar-St.Pantaleon )
 15
-2. Steinhof )
-16
-3. Hersiwil )
+Hofstetten-Flüh )
 
 ________________
 1
@@ -154,8 +152,6 @@ ________________
 )
 15
 )
-16
-)
 2
 3
 
@@ -169,22 +165,37 @@ ________________
 § 1 Buchstabe e Ziffer 1 eingefügt am 11. November 1998.
 § 1 Buchstabe e Ziffer 2 eingefügt am 24. September 2002.
 § 1 Buchstabe e Ziffer 3 eingefügt am 24. Januar 2006.
+§ 1 Buchstabe e Ziffer 4 angefügt am 4. November 2009.
 § 1 Buchstabe f Ziffer 1 eingefügt am 8. Mai 2001.
 § 1 Buchstabe f Ziffer 2 eingefügt am 26. März 2002.
 § 1 Buchstabe f Ziffer 3 eingefügt am 6. Mai 2003.
 § 1 Buchstabe f Ziffer 4 eingefügt am 11. Mai 2005.
 § 1 Buchstabe f Ziffer 5 eingefügt am 11. Mai 2005.
-§ 1 Buchstabe g und Ziffer 1 eingefügt am 5. November 2003.
-§ 1 Buchstabe g Ziffer 2 eingefügt am 15. Mai 2007.
-§ 1 Buchstabe g Ziffer 3 eingefügt am 11. März 2008.
+§ 1 Buchstabe f Ziffer 6 angefügt am 26. Januar 2010.
 
 131.3
+g) Bezirk Wasseramt
 1
 
-h) Bezirk Gäu )
+1. Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf) )
 2
+2. Steinhof )
+3
+3. Hersiwil )
+4
+
+h) Bezirk Gäu )
+5
 
 1. Oberbuchsiten )
+6
+
+i) Bezirk Olten )
+1.
+
+7
+
+Rickenbach )
 
 2. Einwohnergemeinden
 § 2.
@@ -204,12 +215,12 @@ b) Bezirk Lebern
 
 Bellach
 Bettlach
-3
+8
 ... )
 Flumenthal
 Grenchen
 Günsberg
-4
+9
 ... )
 
 8. Langendorf
@@ -219,32 +230,6 @@ Günsberg
 12. Riedholz
 13. Rüttenen
 14. Selzach
-
-c) Bezirk Bucheggberg
-1. Aetigkofen
-2. Aetingen
-3. Balm bei Messen
-4. Bibern
-5. Biezwil
-6. Brügglen
-7. Brunnenthal
-8. Gossliwil
-9. Hessigkofen
-10. Küttigkofen
-
-5
-
-11. .. .
-12. Lüsslingen
-13. Lüterkofen-Ichertswil
-14. Lüterswil-Gächliwil
-15. Messen
-16. Nennigkofen
-6
-17. ... )
-18. Schnottwil
-19. Tscheppach
-20. Unterramsern
 
 ________________
 1
@@ -258,19 +243,57 @@ ________________
 )
 6
 )
+7
+)
+8
+)
+9
+)
 2
 3
 
+§ 1 Buchstabe g und Ziffer 1 eingefügt am 5. November 2003.
+§ 1 Buchstabe g Ziffer 2 eingefügt am 15. Mai 2007.
+§ 1 Buchstabe g Ziffer 3 eingefügt am 11. März 2008.
 § 1 Buchstabe h eingefügt am 11. März 2008.
 § 1 Buchstabe h Ziffer 1 eingefügt am 11. März 2008.
+§ 1 Buchstabe i angefügt am 24. Juni 2009.
+§ 1 Buchstabe i Ziffer 1 angefügt am 24. Juni 2009.
 § 2 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
 § 2 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
-§ 2 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
-§ 2 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
 
 3
 
 131.3
+c) Bezirk Bucheggberg
+1. Aetigkofen
+2. Aetingen
+2
+3. ... )
+4. Bibern
+5. Biezwil
+6. Brügglen
+4
+7. ... )
+8. Gossliwil
+9. Hessigkofen
+10. Küttigkofen
+
+1
+
+11. ... )
+12. Lüsslingen
+13. Lüterkofen-Ichertswil
+14. Lüterswil-Gächliwil
+3
+15. ... )
+16. Nennigkofen
+5
+17. ... )
+18. Schnottwil
+19. Tscheppach
+20. Unterramsern
+
 d) Bezirk Wasseramt
 1. Aeschi
 2. Biberist
@@ -280,9 +303,9 @@ d) Bezirk Wasseramt
 6. Etziken
 7. Gerlafingen
 8. Halten
-2
+7
 9. ... )
-3
+8
 10. ... )
 11. Horriwil
 
@@ -293,7 +316,7 @@ d) Bezirk Wasseramt
 16. Obergerlafingen
 17. Oekingen
 18. Recherswil
-1
+6
 19. ... )
 20. Subingen
 21. Zuchwil
@@ -304,13 +327,13 @@ e) Bezirk Thal
 3.
 4.
 
-4
+9
 
 ... )
 Balsthal
-6
+11
 ... )
-7
+12
 ... )
 
 5.
@@ -319,22 +342,54 @@ Balsthal
 8.
 
 Laupersdorf
-5
+10
 ... )
 Mümliswil-Ramiswil
 Welschenrohr
 
-5.
-6.
-7.
-8.
+________________
+1
 
-Niederbuchsiten
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
 8
-... )
-Oensingen
-Wolfwil
+)
+9
+)
+10
+)
+11
+)
+12
+)
+2
+3
 
+4
+
+§ 2 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
+§ 2 Buchstabe c Ziffer 3 aufgehoben am 24. Juni 2009.
+§ 2 Buchstabe c Ziffer 15 aufgehoben am 24. Juni 2009.
+§ 2 Buchstabe c Ziffer 7 aufgehoben am 24. Juni 2009.
+§ 2 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
+§ 2 Buchstabe d Ziffer 19 aufgehoben am 15. Mai 2007.
+§ 2 Buchstabe d Ziffer 9 aufgehoben am 5. November 2003.
+§ 2 Buchstabe d Ziffer 10 aufgehoben am 11. März 2008.
+§ 2 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
+§ 2 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
+§ 2 Buchstabe e Ziffer 3 aufgehoben am 6. Mai 2003.
+§ 2 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
+
+131.3
 f) Bezirk Gäu
 1.
 2.
@@ -345,6 +400,17 @@ Egerkingen
 Härkingen
 Kestenholz
 Neuendorf
+
+5.
+6.
+7.
+8.
+
+Niederbuchsiten
+1
+... )
+Oensingen
+Wolfwil
 
 g) Bezirk Olten
 1.
@@ -367,43 +433,13 @@ Hägendorf
 
 9. Kappel
 10. Olten
-11. Rickenbach
+2
+11. ... )
 12. Schönenwerd
 13. Starrkirch-Wil
 14. Walterswil
 15. Wangen
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-2
-3
-
-4
-
-§ 2 Buchstabe d Ziffer 19 aufgehoben am 15. Mai 2007.
-§ 2 Buchstabe d Ziffer 9 aufgehoben am 5. November 2003.
-§ 2 Buchstabe d Ziffer 10 aufgehoben am 11. März 2008.
-§ 2 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
-§ 2 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
-§ 2 Buchstabe e Ziffer 3 aufgehoben am 6. Mai 2003.
-§ 2 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
-§ 2 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
-
-131.3
 h) Bezirk Gösgen
 1.
 2.
@@ -413,18 +449,19 @@ h) Bezirk Gösgen
 6.
 
 Hauenstein-Ifenthal
-Kienberg
-Lostorf
 3
 ... )
+Lostorf
+6
+... )
 Niedergösgen
-4
+7
 ... )
 
 7. Obergösgen
-1
+4
 8. ... )
-2
+5
 9. ... )
 10. Trimbach
 11. Winznau
@@ -438,47 +475,26 @@ i) Bezirk Dorneck
 5.
 6.
 
-5
+8
 
 ... )
-7
+10
 ... )
 Dornach
 Gempen
 Hochwald
-Hofstetten-Flüh
+13
+... )
 
-6
+9
 
 7. ... )
-8
+11
 8. ... )
 9. Rodersdorf
-9
+12
 10. ... )
 11. Witterswil
-
-k) Bezirk Thierstein
-1.
-2.
-3.
-4.
-5.
-6.
-
-Bärschwil
-10
-... )
-Breitenbach
-Büsserach
-Erschwil
-Fehren
-
-7. Grindel
-8. Himmelried
-9. Kleinlützel Kleinlützel, Huggerwald
-10. Nunningen
-11. Zullwil
 
 ________________
 1
@@ -500,23 +516,54 @@ ________________
 )
 10
 )
+11
+)
+12
+)
+13
+)
 2
 3
 
+§ 2 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
+§ 2 Buchstabe g Ziffer 11 aufgehoben am 24. Juni 2009.
+§ 2 Buchstabe h Ziffer 2 aufgehoben am 4. November 2009.
 § 2 Buchstabe h Ziffer 8 aufgehoben am 24. September 2002.
 § 2 Buchstabe h Ziffer 9 aufgehoben am 11. November 1998.
 § 2 Buchstabe h Ziffer 4 aufgehoben am 24. Januar 2006.
-§ 2 Buchabe h Ziffer 6 aufgehoben am 24. Januar 2006.
+§ 2 Buchstabe h Ziffer 6 aufgehoben am 24. Januar 2006.
 § 2 Buchstabe i Ziffer 1 aufgehoben am 11. Mai 2005.
 § 2 Buchstabe i Ziffer 7 aufgehoben am 6. Mai 2003.
 § 2 Buchstabe i Ziffer 2 aufgehoben am 8. Mai 2001.
 § 2 Buchstabe i Ziffer 8 aufgehoben am 11. Mai 2005.
 § 2 Buchstabe i Ziffer 10 aufgehoben am 26. März 2002.
-§ 2 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
+§ 2 Buchstabe i Ziffer 6 aufgehoben am 26. Januar 2010.
 
 5
 
 131.3
+k) Bezirk Thierstein
+1.
+2.
+3.
+4.
+5.
+6.
+
+Bärschwil
+1
+... )
+Breitenbach
+Büsserach
+Erschwil
+Fehren
+
+7. Grindel
+8. Himmelried
+9. Kleinlützel Kleinlützel, Huggerwald
+10. Nunningen
+11. Zullwil
+
 3. Bürgergemeinden
 § 3.
 
@@ -535,12 +582,12 @@ b) Bezirk Lebern
 
 Bellach
 Bettlach
-1
+2
 ... )
 Flumenthal
 Grenchen
 Günsberg
-2
+3
 ... )
 
 8. Langendorf
@@ -551,6 +598,23 @@ Günsberg
 13. Rüttenen
 14. Selzach
 
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+6
+
+§ 2 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
+§ 3 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
+§ 3 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
+
+131.3
 c) Bezirk Bucheggberg
 1. Aetigkofen
 2. Aetingen
@@ -563,39 +627,21 @@ c) Bezirk Bucheggberg
 9. Hessigkofen
 10. Küttigkofen
 
-3
+1
 
 11. ... )
 12. Lüsslingen
 13. Lüterkofen-Ichertswil
 14. Lüterswil-Gächliwil
-15. Messen
+2
+15. Alt Messen )
 16. Nennigkofen
-4
+3
 17. ... )
 18. Schnottwil
 19. Tscheppach
 20. Unterramsern
 
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-6
-
-§ 3 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
-§ 3 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
-§ 3 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
-§ 3 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
-
-131.3
 d) Bezirk Wasseramt
 1. Aeschi
 2. Ammannsegg
@@ -606,9 +652,9 @@ d) Bezirk Wasseramt
 7. Etziken
 8. Gerlafingen
 9. Halten
-2
+5
 10. ... )
-3
+6
 11. ... )
 12. Horriwil
 
@@ -619,7 +665,7 @@ d) Bezirk Wasseramt
 17. Obergerlafingen
 18. Oekingen
 19. Recherswil
-1
+4
 20. ... )
 21. Subingen
 22. Winistorf
@@ -631,13 +677,13 @@ e) Bezirk Thal
 3.
 4.
 
-4
+7
 
 ... )
 Balsthal
-6
+9
 ... )
-7
+10
 ... )
 
 5.
@@ -646,22 +692,48 @@ Balsthal
 8.
 
 Laupersdorf
-5
+8
 ... )
 Mümliswil-Ramiswil
 Welschenrohr
 
-5.
-6.
-7.
-8.
+________________
+1
 
-Niederbuchsiten
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
 8
-... )
-Oensingen
-Wolfwil
+)
+9
+)
+10
+)
+2
+3
 
+§ 3 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
+§ 3 Buchstabe c Ziffer 15 Fassung vom 24. Juni 2009.
+§ 3 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
+§ 3 Buchstabe d Ziffer 20 aufgehoben am 15. Mai 2007.
+§ 3 Buchstabe d Ziffer 10 aufgehoben am 5. November 2003.
+§ 3 Buchstabe d Ziffer 1 aufgehoben am 11. März 2008.
+§ 3 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
+§ 3 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
+§ 3 Buchstabe e Ziffer aufgehoben am 6. Mai 2003.
+§ 3 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
+
+7
+
+131.3
 f) Bezirk Gäu
 1.
 2.
@@ -672,6 +744,17 @@ Egerkingen
 Härkingen
 Kestenholz
 Neuendorf
+
+5.
+6.
+7.
+8.
+
+Niederbuchsiten
+1
+... )
+Oensingen
+Wolfwil
 
 g) Bezirk Olten
 1.
@@ -694,43 +777,13 @@ Hägendorf
 
 9. Kappel
 10. Olten
-11. Rickenbach
+2
+11. ... )
 12. Schönenwerd
 13. Starrkirch-Wil
 14. Walterswil
 15. Wangen
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-2
-3
-
-§ 3 Buchstabe d Ziffer 20 aufgehoben am 15. Mai 2007.
-§ 3 Buchstabe d Ziffer 10 aufgehoben am 5. November 2003.
-§ 3 Buchstabe d Ziffer 1 aufgehoben am 11. März 2008.
-§ 3 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
-§ 3 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
-§ 3 Buchstabe e Ziffer aufgehoben am 6. Mai 2003.
-§ 3 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
-§ 3 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
-
-7
-
-131.3
 h) Bezirk Gösgen
 1.
 2.
@@ -740,17 +793,18 @@ h) Bezirk Gösgen
 6.
 
 Hauenstein-Ifenthal
-Kienberg
-Lostorf
 3
+... )
+Lostorf
+6
 ... )
 Niedergösgen
 Obererlinsbach
 
 7. Obergösgen
-1
+4
 8. ... )
-2
+5
 9. ... )
 10. Trimbach
 11. Winznau
@@ -764,47 +818,26 @@ i) Bezirk Dorneck
 5.
 6.
 
-4
+7
 
 ... )
-6
+9
 ... )
 Dornach
 Gempen
 Hochwald
-Hofstetten-Flüh
+12
+... )
 
-5
+8
 
 7. ... )
-7
+10
 8. ... )
 9. Rodersdorf
-8
+11
 10. ... )
 11. Witterswil
-
-k) Bezirk Thierstein
-1.
-2.
-3.
-4.
-5.
-6.
-
-Bärschwil
-9
-... )
-Breitenbach
-Büsserach
-Erschwil
-Fehren
-
-7. Grindel
-8. Himmelried
-9. Kleinlützel Kleinlützel, Huggerwald
-10. Nunningen
-11. Zullwil
 
 ________________
 1
@@ -824,11 +857,20 @@ ________________
 )
 9
 )
+10
+)
+11
+)
+12
+)
 2
 3
 
 8
 
+§ 3 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
+§ 3 Buchstabe g Ziffer 11 aufgehoben am 24. Juni 2009.
+§ 3 Buchstabe h Ziffer 2 aufgehoben am 4. November 2009.
 § 3 Buchstabe h Ziffer 8 aufgehoben am 24. September 2002.
 § 3 Buchstabe h Ziffer 9 aufgehoben am 11. November 1998.
 § 3 Buchstabe h Ziffer 4 aufgehoben am 24. Januar 2006.
@@ -837,9 +879,31 @@ ________________
 § 3 Buchstabe i Ziffer 2 aufgehoben am 8. Mai 2001.
 § 3 Buchstabe i Ziffer 8 aufgehoben am 11. Mai 2005.
 § 3 Buchstabe i Ziffer 10 aufgehoben am 26. März 2002.
-§ 3 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
+§ 3 Buchstabe i Ziffer 6 aufgehoben am 26. Januar 2010.
 
 131.3
+k) Bezirk Thierstein
+1.
+2.
+3.
+4.
+5.
+6.
+
+Bärschwil
+1
+... )
+Breitenbach
+Büsserach
+Erschwil
+Fehren
+
+7. Grindel
+8. Himmelried
+9. Kleinlützel Kleinlützel, Huggerwald
+10. Nunningen
+11. Zullwil
+
 4. Kirchgemeinden
 4.1 Römisch-katholische Kirchgemeinden
 § 4.
@@ -873,6 +937,16 @@ Selzach
 9. St. Niklaus
 Feldbrunnen, St. Niklaus, Steingrubenquartier der Stadt Solothurn, Riedholz, Rüttenen
 
+________________
+1
+
+)
+
+§ 3 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
+
+9
+
+131.3
 b) Bezirke Wasseramt und Bucheggberg
 1. Aeschi
 Aeschi, Bolken, Etziken, Hüniken, Steinhof, Ortsteil Winistorf
@@ -898,9 +972,6 @@ Luterbach
 7. Subingen
 Subingen
 
-9
-
-131.3
 8. Zuchwil
 Zuchwil
 
@@ -935,6 +1006,9 @@ Ortsteil Ramiswil
 10. Welschenrohr
 Welschenrohr
 
+10
+
+131.3
 d) Bezirk Gäu
 1. Egerkingen
 Egerkingen
@@ -960,9 +1034,6 @@ Oensingen
 8. Wolfwil
 Wolfwil
 
-10
-
-131.3
 e) Bezirk Olten
 1. Dulliken
 Dulliken
@@ -994,6 +1065,9 @@ Walterswil-Rothacker
 10. Wangen
 Wangen
 
+11
+
+131.3
 f) Bezirk Gösgen
 1. Erlinsbach
 Niedererlinsbach, Obererlinsbach
@@ -1025,9 +1099,6 @@ Winznau
 10. Wisen
 Wisen
 
-11
-
-131.3
 g) Bezirk Dorneck
 1. Büren
 Büren
@@ -1059,6 +1130,9 @@ Nuglar-St. Pantaleon
 10. Witterswil
 Bättwil, Witterswil
 
+12
+
+131.3
 h) Bezirk Thierstein
 1. Bärschwil
 Bärschwil
@@ -1090,9 +1164,6 @@ Meltingen
 10. Oberkirch
 Nunningen, Zullwil
 
-12
-
-131.3
 4.2. Christkatholische Kirchgemeinden
 § 5.
 Im Kanton Solothurn bestehen folgende christkatholischen Kirchgemeinden:
@@ -1106,6 +1177,9 @@ Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerl
 2. Grenchen
 Grenchen, Bettlach, Selzach
 
+13
+
+131.3
 b) Bezirke Thal, Gäu, Olten und Gösgen
 1
 
@@ -1123,25 +1197,6 @@ Schönenwerd, Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, 
 4
 5. ... )
 
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-§ 5 Buchstabe b Ziffer 1 Fassung vom 24. Juni 2009.
-§ 5 Buchstabe b Ziffer 2 aufgehoben am 24. Juni 2009.
-§ 5 Buchstabe b Ziffer 4 aufgehoben am 8. September 1999.
-§ 5 Buchstabe b Ziffer 5 aufgehoben am 24. Juni 2009.
-
-13
-
-131.3
 4.3 Evangelisch-reformierte Kirchgemeinden
 § 6.
 Im Kanton Solothurn bestehen folgende evangelisch-reformierten
@@ -1167,6 +1222,25 @@ Bernische Gemeinden Etzelkofen, Mülchi, Ruppoldsried, Messen-Scheunen; solothur
 4. Oberwil
 Bernische Gemeinde Oberwil; solothurnische Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil, Schnottwil
 
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+14
+
+§ 5 Buchstabe b Ziffer 1 Fassung vom 24. Juni 2009.
+§ 5 Buchstabe b Ziffer 2 aufgehoben am 24. Juni 2009.
+§ 5 Buchstabe b Ziffer 4 aufgehoben am 8. September 1999.
+§ 5 Buchstabe b Ziffer 5 aufgehoben am 24. Juni 2009.
+
+131.3
 c) Bezirk Wasseramt
 1. Biberist-Gerlafingen
 Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen
@@ -1182,24 +1256,6 @@ Ramiswil, Welschenrohr, Gänsbrunnen )
 3
 
 2. ... )
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-14
-
-§ 6 Buchstabe c Ziffer 2 Fassung vom 11. März 2008.
-§ 6 Buchstabe d Ziffer 1 Fassung vom 24. Januar 2006.
-§ 6 Buchstabe d Ziffer 2 aufgehoben am 24. Januar 2006.
-
-131.3
 e) Bezirk Gäu, Olten und Gösgen
 1. Erlinsbach
 Obererlinsbach, Niedererlinsbach
@@ -1216,12 +1272,12 @@ Oensingen, Kestenholz
 5. Olten
 Olten, Boningen, Dulliken, Hägendorf, Kappel, Rickenbach, Starrkirch-Wil, Walterswil, Wangen,
 Hauenstein-Ifenthal, Trimbach, Winznau, Wisen
-1
+4
 
 6. Niederamt )
 Schönenwerd, Däniken, Eppenberg-Wöschnau, Gretzenbach, Niedergösgen, Lostorf-Mahren,
 Obergösgen, Rohr, Stüsslingen
-2
+5
 
 7. Kienberg )
 Kienberg
@@ -1239,6 +1295,28 @@ Büren, Nuglar-St. Pantaleon
 4. Seewen
 Seewen
 
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 6 Buchstabe c Ziffer 2 Fassung vom 11. März 2008.
+§ 6 Buchstabe d Ziffer 1 Fassung vom 24. Januar 2006.
+§ 6 Buchstabe d Ziffer 2 aufgehoben am 24. Januar 2006.
+§ 6 Buchstabe e Ziffer 6 Fassung vom 8. Mai 2001.
+§ 6 Buchstabe e Ziffer 7 angefügt am 25. Januar 2005.
+
+15
+
+131.3
 g) Bezirk Thierstein
 1. Thierstein
 Bärschwil, Beinwil, Breitenbach, Büsserach, Erschwil, Fehren, Grindel, Himmelried, Meltingen,
@@ -1247,20 +1325,6 @@ Nunningen, Zullwil
 2. Kleinlützel
 Kleinlützel
 
-________________
-1
-
-)
-)
-
-2
-
-§ 6 Buchstabe e Ziffer 6 Fassung vom 8. Mai 2001.
-§ 6 Buchstabe e Ziffer 7 angefügt am 25. Januar 2005.
-
-15
-
-131.3
 5. Inkrafttreten und Referendum
 1
 
@@ -1291,4 +1355,7 @@ Inkrafttreten der Änderungen vom:
 - 24. Januar 2006 am 1. Januar 2006;
 - 15. Mai 2007 am 1. Januar 2007;
 - 11. März 2008 am 1. Januar 2008;
-- 24. Juni 2009 am 1. Januar 2009.
+- 24. Juni 2009 am 1. Januar 2009;
+- 24. Juni 2009 am 1. Januar 2010;
+- 4. November 2009 am 1. August 2009;
+- 26. Januar 2010 am 1. Januar 2010.
