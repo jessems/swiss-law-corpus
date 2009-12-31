@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.210"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/85944/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/85946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17485"
 format: "pdf-layout"
 ---
@@ -160,7 +160,7 @@ Busse in Fr.
 | 1.2 | Verursachen ungebührlichen Lärms (§ 18 StrG) | 100.-- |
 | 1.3 | Wegwerfen von Kleinabfällen (§ 20 StrG) | 80.-- |
 
-| 1.4 | Verrichten der Notdurft ausserhalb sanitärer Anlagen (§ 21 Abs. 1 StrG) | 50.— |
+| 1.4 | Verrichten der Notdurft ausserhalb sanitärer Anlagen (§ 21 Abs. 1 StrG) | 50.-- |
 |---|---|---|
 
 | 1.5 | Verunreinigung und Verunstaltung von Gebäuden und Anlagen (§ 21 Abs. 2 StrG) | 100.-- |
@@ -184,16 +184,16 @@ Busse in Fr.
 - 2.1 Geringfügiger Verstoss gegen die Benützungspflicht der öffentlichen Abfall- und Sammeleinrichtungen der Wohn- bzw. Standortgemeinde (§ 11 Abs. 1 i.V.m. § 36 Abs. 1 Bst. a der Kantonalen Verordnung zum Bundesgesetz über den Umweltschutz vom 24. Mai 2000 [USG-V][^16]) 150.--
 - 2.2 Verstoss gegen ein Feuer- oder Feuerwerksverbot im Freien (§ 14a i.V.m. § 23a der Kantonalen Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998 [KVzWaG][^17]) 250.--
 
-| 2.3 | Verstoss gegen die Pflanzenschutzvorschriften (§ 7 der Verordnung über den Schutz wildwachsender Pflanzen vom 29. Juni 1965 [PSV])[^18]) | 50.-- |
-|---|---|---|
+2.3[^18] Verstoss gegen das Artenschutzgebot (§ 9a Abs. 1 und 2 i.V.m. § 26 der Verordnung über den Biotop- und Artenschutz sowie den ökologischenAusgleich vom
 
-- 2.4 Verstoss gegen die Pilzschutzvorschriften (§ 5 der Verordnung über den Schutz der wild wachsenden Pilze vom 25. Februar 1977 i.V.m.
+| 24. September 1992 [BSV]) | 50.-- |
+|---|---|
 
-| § 7 PSV) | 100.-- |
+| 2.4[^19] Organisiertes Pilzsammeln und Überschreiten der zulässigen Menge gesammelter Pilze bis um das Dreifache (§ 9b i.V.m.§ 26 BSV) | 100.-- |
 |---|---|
 
 - 3. Kantonale Naturschutzgebiete
-- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^19]; § 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Aahorns vom 5. Mai 1980 [VSA][^20]; § 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^21]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^22]; § 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^23]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^24]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^25]) 150.--
+- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^20]; § 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Aahorns vom 5. Mai 1980 [VSA][^21]; § 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^22]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^23]; § 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^24]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^25]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^26]) 150.--
 
 | 3.2 | Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR) | 250.-- |
 |---|---|---|
@@ -225,7 +225,7 @@ Busse in Fr.
 
 - 3.8 Verstoss gegen das Anlegungs-, Stationierungs- und Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 5 Abs. 2 i.V.m. § 12 VSA; § 5 Abs. 2 i.V.m. § 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB; § 6 Abs. 2
 
-| i.V.m. § 14 Abs. 1 VSS) | 100.— |
+| i.V.m. § 14 Abs. 1 VSS) | 100.-- |
 |---|---|
 
 - 3.9 Verstoss gegen das Pflückverbot für Pflanzen, Pilze und Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF; § 6 Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e i.V.m. § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
@@ -236,7 +236,7 @@ Busse in Fr.
 - 4. Jagd
 - 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§ 17 i.V.m. § 55 Abs. 1 Bst. a der Kantonalen Jagd- und Wildschutzverordnung vom
 
-|  | 20. Dezember 1989 [KJWV][^26]) | 50.-- |
+|  | 20. Dezember 1989 [KJWV][^27]) | 50.-- |
 |---|---|---|
 | 4.2 | Unerlaubtes Mitführen eines Hundes auf der Hochwildjagd (§ 26 i.V.m. § 55 Abs. 1 Bst. a KJWV) | 150.-- |
 | 4.3 | Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (inklusive Anlernen) (§ 1 KJWV sowie Jährliche Jagdvorschriften [JVJagd] i.V.m. § 55 Abs. 1 Bst. a KJWV) | 150.-- |
@@ -263,7 +263,7 @@ Busse in Fr.
 | 4.10 Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a KJWV) | 100.-- |
 
 - 5. Fischerei
-- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 19 der Kantonalen Fischereiverordnung vom 9. September 1976 [KFV][^27] i.V.m. § 39
+- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 19 der Kantonalen Fischereiverordnung vom 9. September 1976 [KFV][^28] i.V.m. § 39
 
 | Abs. 1 KFV) | 50.-- |
 |---|---|
@@ -285,10 +285,10 @@ Busse in Fr.
 | 5.6 | Nichtbeaufsichtigung der verwendeten Gerätschaften (§ 3 KFV sowie JVFischerei und Ausführungsbestimmungen der Konkordate i.V.m. § 39 Abs. 1 KFV) | 50.-- |
 |---|---|---|
 
-| 5.7 | Nicht oder nicht vorschriftsgemässes Führen der Fischereistatistik bei der Ausübung der Fischerei (§ 16 und § 20 Abs. 1 i.V.m. § 39 Abs. 1 KFV) | 50.— |
+| 5.7 | Nicht oder nicht vorschriftsgemässes Führen der Fischereistatistik bei der Ausübung der Fischerei (§ 16 und § 20 Abs. 1 i.V.m. § 39 Abs. 1 KFV) | 50.-- |
 |---|---|---|
 
-[^1]: GS 22-60.
+[^1]: GS 22-60 mit Änderung vom 18. November 2009 (BiotopschutzV, GS 22-81a).
 [^2]: SRSZ 100.000.
 [^3]: SRSZ 220.100.
 [^4]: SRSZ 140.100.
@@ -297,7 +297,7 @@ Busse in Fr.
 [^7]: SRSZ 313.110; GS 19-329.
 [^8]: SRSZ 722.411; GS 15-107.
 [^9]: SRSZ 761.110; GS 18-1.
-[^10]: 1. September 2009 (Abl 2009 1986).
+[^10]: 1. September 2009 (Abl 2009 1986). Änderung vom 18. November 2009 ist am 1. Januar 2010 (Abl 2010 66) in Kraft getreten.
 [^11]: SRSZ 220.100.
 [^12]: SRSZ 520.110.
 [^13]: SRSZ 546.100.
@@ -305,13 +305,14 @@ Busse in Fr.
 [^15]: SRSZ 442.110.
 [^16]: SRSZ 711.110.
 [^17]: SRSZ 313.110.
-[^18]: SRSZ 721.110.
-[^19]: SRSZ 722.111.
-[^20]: SRSZ 722.112.
-[^21]: SRSZ 722.113.
-[^22]: SRSZ 722.114.
-[^23]: SRSZ 722.211.
-[^24]: SRSZ 722.311.
-[^25]: SRSZ 722.313.
-[^26]: SRSZ 761.110.
-[^27]: SRSZ 771.110.
+[^18]: Fassung vom 18. November 2009.
+[^19]: Fassung vom 18. November 2009.
+[^20]: SRSZ 722.111.
+[^21]: SRSZ 722.112.
+[^22]: SRSZ 722.113.
+[^23]: SRSZ 722.114.
+[^24]: SRSZ 722.211.
+[^25]: SRSZ 722.311.
+[^26]: SRSZ 722.313.
+[^27]: SRSZ 761.110.
+[^28]: SRSZ 771.110.
