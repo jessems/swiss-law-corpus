@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176441/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/176442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ b) à stimuler la promotion du tourisme pour Genève;
 c) à soutenir l’économie par le développement du tourisme.
 Art. 2 Organismes en charge du tourisme
 Les organismes en charge du tourisme sont :
-a) la Fondation pour le tourisme (ci-après : fondation);
+a) la Fondation pour le tourisme (ci-après : la fondation);
 b) Genève Tourisme.(5)
 
 Chapitre II Fondation pour le tourisme
@@ -90,12 +90,11 @@ Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, 
 d’hébergement à titre onéreux.
 Art. 10 Exonération
 Sont exonérés de cette taxe :
-a) les personnes qui ont leur domicile fiscal dans le canton au sens de l’article 2 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à
-l’impôt);(4)
+a) les personnes qui ont leur domicile fiscal dans le canton au sens de l'article 2 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009; (8)
 b) les personnes incorporées dans l’armée et la protection civile, lorsqu’elles sont en service commandé;
 c) les patients et pensionnaires d’hôpitaux, de cliniques, de homes et d’établissements pour personnes âgées ou handicapées;
-
 d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d’instruction, un institut ou un pensionnat, ou encore pour y faire un
+
 apprentissage.
 Art. 11 Mode de perception
 La taxe de séjour est perçue par personne et par nuitée ou par forfait.
@@ -162,43 +161,30 @@ Art. 25A(5) Etablissements d'hébergement
 1 La taxe de promotion du tourisme due par les établissements d'hébergement appartenant aux catégories K, L et M définies à l'article 51 de la loi sur la restauration, le débit de
 boissons et l'hébergement, du 17 décembre 1987, est déterminée en fonction de la catégorie de l'établissement concerné.
 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
-a)
-
-1 étoile
+a) 1 étoile
 
 entre 20 et 40 F
 
-b)
-
-2 étoiles
+b) 2 étoiles
 
 entre 40 et 60 F
 
-c)
-
-3 étoiles
+c) 3 étoiles
 
 entre 60 et 80 F
 
-d)
-
-4 étoiles
+d) 4 étoiles
 
 entre 80 et 130 F
 
-e)
-
-5 étoiles
-
-entre 130 et 180 F
-
+e) 5 étoiles entre 130 et 180 F
 3 Le Conseil d'Etat détermine les modalités de classification des établissements d'hébergement.
 4 La taxe annuelle est calculée en multipliant la taxe de base par le nombre de lits de l'établissement concerné.
 Art. 25B(5) Imposition dans le temps
+
 1 La taxe est exigible dès le 1 er janvier pour l'année civile en cours. En cas de nouvelle activité assujettie à la taxe de promotion du tourisme au sens de l'article 25, la taxe est calculée
 au prorata du nombre de mois restant à courir jusqu'à la fin de l'année civile.
 2 En cas de cessation de l'activité en cours d'année civile, l'autorité de perception émet un bordereau calculé au prorata du nombre de mois durant lesquels l'activité a été exercée et, le
-
 cas échéant, rembourse la part de la taxe perçue en trop. Le remboursement intervient sans intérêts.
 Art. 26(5) Perception
 L'autorité de perception établit et notifie les bordereaux de taxation sur la base des formules de déclaration remplies par les débiteurs de la taxe.
@@ -299,9 +285,11 @@ Entrée en vigueur
 
 17.11.2006
 26.06.2008
+27.09.2009
 
 27.01.2007
 01.01.2009
+01.01.2010
 
 Modifications :
 1. n.t. : 20/2
@@ -313,3 +301,4 @@ n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, 
 a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22, 23, 24, titre V ( d. : titre VI >> titre V)
 6. n.t. : 35
 7. n.t. : 32/1, 32/2, 32/3
+8. n.t. : 10/a
