@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.041"
 title: "Règlement d'exécution de la loi sur l'intégration des étrangers"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/55330/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/55332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10418"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'intégration des étrangers
 
 Etat au
 er
-1 octobre 2009
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'intégration des étrangers, du 26 août 19961);
@@ -33,8 +33,9 @@ Article premier2) Le Département de l'économie (ci-après: le département)
 est chargé de l'application de la loi sur l'intégration des étrangers, du 26 août
 1996, et de ses dispositions d'exécution.
 
+3)
 Groupe
-Art. 23) Un groupe interdépartemental de coordination est chargé
+Art. 2 Un groupe interdépartemental de coordination est chargé
 interdépartemental
 d'harmoniser et de coordonner les activités cantonales des départements et
 de coordination
@@ -44,7 +45,12 @@ services concernés par l'application de la politique cantonale à l'égard des
 étrangers et des migrations.
 2. Composition
 
-Art. 34) 1Le groupe interdépartemental de coordination est placé sous la
+4)
+
+1
+
+Art. 3
+Le groupe interdépartemental de coordination est placé sous la
 présidence du chef du département et sous la vice-présidence du délégué aux
 étrangers.
 2
@@ -54,17 +60,14 @@ représentant du service de l'enseignement obligatoire, du service de l'action
 sociale, du service de la santé publique, du service de l'emploi, de la police
 neuchâteloise, du service de la justice, du service juridique et du service des
 migrations.
-
 3
 
 Les membres du groupe interdépartemental de coordination sont nommés
 par le Conseil d'Etat.
-
 4
 
 Selon les problèmes à traiter, le président peut solliciter la participation de
 représentants d'autres entités administratives.
-
 3. Fonctionnement
 
 Art. 45) 1Le groupe interdépartemental de coordination se réunit en cas de
@@ -122,14 +125,18 @@ services.
 
 Il adresse une fois par an un rapport de ses activités au chef du Département
 de l'économie.
-
 2. Composition
 
-Art. 5b7) 1Le groupe est composé, selon les besoins, de représentants du
+7)
+
+1
+
+Art. 5b
+Le groupe est composé, selon les besoins, de représentants du
 service des migrations, du service de l'action sociale, du service juridique, du
-service de la formation professionnelle et des lycées et du service de l'emploi.
-Il peut inviter des personnes externes à l'administration, notamment des
-représentants des services sociaux.
+service des formations postobligatoires et du service de l'emploi. Il peut inviter
+des personnes externes à l'administration, notamment des représentants des
+services sociaux.
 2
 
 Il est présidé par le délégué aux étrangers.
@@ -148,11 +155,15 @@ Il se réunit au moins deux fois par an sur convocation du président.
 
 Le secrétariat est assuré par le service mentionné à l'article 12, alinéa 4,
 selon instructions du président.
-
 Communauté
 1. Composition
 
-Art. 69) 1La Communauté de travail pour l'intégration des étrangers (ci-après:
+9)
+
+1
+
+Art. 6
+La Communauté de travail pour l'intégration des étrangers (ci-après:
 la communauté) comprend:
 a) un président et un vice-président;
 b) trois représentants des associations collaborant avec les ressortissants des
@@ -177,7 +188,9 @@ Introduit par A du 23 septembre 1998 (FO 1998 N 74), modifié par A du 24 mai 20
 o
 2006 N° 39) et A du 22 décembre 2008 (FO 2008 N 58)
 o
-Introduit par A du 22 décembre 2008 (FO 2008 N 58)
+Introduit par A du 22 décembre 2008 (FO 2008 N 58), modifié par A du 27 septembre 2010
+er
+(FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
 o
 Introduit par A du 22 décembre 2008 (FO 2008 N 58)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
@@ -198,7 +211,6 @@ Le délégué aux étrangers participe aux séances avec voix consultative.
 Le président, le vice-président et les autres membres de la communauté sont
 nommés par le Conseil d'Etat pour une durée de quatre ans. Ces mandats
 sont immédiatement renouvelables.
-
 2. Bureau
 
 Art. 710) 1Le bureau est composé du président et du vice-président de la
@@ -231,12 +243,10 @@ Entre les réunions de la communauté en séance plénière, le bureau est
 habilité à régler les affaires courantes et à prendre les mesures urgentes qui
 s'avèrent nécessaires. Elles sont soumises à l'approbation de la communauté
 à sa première séance utile.
-
 4
 
 Les conclusions des travaux des sous-commissions sont soumises au bureau
 de la communauté.
-
 5. Information
 
 Art. 1013) La communauté peut informer la population de ses activités par
@@ -245,7 +255,6 @@ voie de conférence ou de communiqué de presse.
 
 La communauté adresse un rapport annuel de son activité et de celle de son
 bureau au chef du département.
-
 6. Indemnisation
 
 Art. 11 Les membres de la communauté ainsi que les personnes consultées
@@ -281,7 +290,6 @@ par l'intégration des étrangers.
 
 Il favorise les contacts, la collaboration et la coordination entre les partenaires
 concernés par l'intégration des étrangers ou les migrations en général.
-
 3
 
 En cas de besoin, le délégué aux étrangers peut assurer des médiations
@@ -315,8 +323,7 @@ j) application des programmes fédéraux de promotion de l'intégration et
 collaboration avec la Commission fédérale pour les questions de migration;
 k) organisation, collaboration, gestion et coordination de l'attribution des
 forfaits fédéraux d'intégration versés en application de l'article 19 de
-16)
-l'ordonnance sur l'intégration des étrangers (OIE), du 24 octobre 2007 ;
+l'ordonnance sur l'intégration des étrangers (OIE), du 24 octobre 200716);
 l) secrétariat de la communauté;
 
 14)
@@ -373,10 +380,7 @@ pluridisciplinaires.
 2
 
 Les aides constituent des aides financières au sens de l'article 3, alinéa 1,
-er
-19)
-lettre b, de la loi sur les subventions, du 1 février 1999 .
-
+lettre b, de la loi sur les subventions, du 1er février 199919).
 2. Conditions
 
 Art. 1620) Les projets doivent répondre aux exigences suivantes:
@@ -420,7 +424,6 @@ doivent être adressées en français au service mentionné à l'article 12, ali
 Le délégué aux étrangers statue sur les demandes d'aides financières qui
 concernent des projets d'intégration dans les limites du budget annuel à
 disposition.
-
 Ressources
 
 Art. 17 Outre le financement par le budget ordinaire de l'Etat, les ressources
@@ -442,7 +445,7 @@ administratives (LPJA), du 27 juin 1979 .
 Disposition
 transitoire
 
-Art. 1923)
+Art. 19
 
 Abrogation
 
@@ -453,6 +456,8 @@ neuchâteloise de travail pour l'intégration sociale des étrangers, du 17 avri
 Entrée en vigueur
 
 Art. 21
+
+23)
 
 1
 
