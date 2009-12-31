@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128885/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les droits politiques (ODP) [Teneur du 18. 10. 2000]
 Le Conseil-exécutif du canton de Berne,
-en exécution des articles 13 et 78 de la loi sur les droits politiques [RSB 141.1] (LDP),
+en exécution des articles 13 et 78 de la loi sur les droits politiques (LDP)[RSB 141.1],
 sur proposition de la Section présidentielle,
 arrête:
 1. Tâches incombant aux autorités
@@ -33,9 +33,9 @@ formules.
 
 scrutin et la communication des résultats, d'étudier si les communes doivent élargir leur bureau électoral
 lors de votations portant sur plusieurs objets ou lors d'élections.
-3 Le préfet communique le résultat des votations et élections obtenu dans son district aussi rapidement
+3 Le préfet communique le résultat des votations et élections obtenu dans son arrondissement
 
-que possible à la Chancellerie d'Etat.
+administratif [Teneur du 14. 10. 2009] aussi rapidement que possible à la Chancellerie d'Etat.
 4 Le préfet présente un rapport à la Chancellerie d'Etat concernant toute irrégularité ou tout retard dans le
 
 dépouillement du scrutin.
@@ -494,9 +494,16 @@ Dépouillement anticipé
 1 Pour les élections et les votations, les communes de plus de 1000 électeurs peuvent ouvrir les urnes le
 
 jour du scrutin à 8 heures, en vue du dépouillement des résultats. [Teneur du 14. 9. 2005]
-2 Le jour du scrutin, des urnes vides et scellées doivent être installées. [Introduit le 16. 10. 1985]
-3 Le dépouillement anticipé doit se dérouler dans une salle séparée du local de vote. [Ancien alinéa 2]
-4 Les résultats du dépouillement anticipé ne peuvent en aucun cas être publiés. [Ancien alinéa 3]
+2 Les communes comptant plus de 5000 électeurs et électrices peuvent ouvrir les urnes la veille du jour
+
+du scrutin de 8 heures à 18 heures en vue du dépouillement anticipé des résultats. [Teneur du 14. 10. 2009]
+3 Le jour du scrutin, des urnes vides et scellées doivent être installées. [Anciens alinéas 2 et 3]
+4 Le dépouillement anticipé doit se dérouler dans une salle séparée du local de vote. [Anciens alinéas 2 et
+
+3]
+5 Les résultats du dépouillement anticipé au sens des alinéas 1 et 2 sont gardés secrets. [Teneur du 14.
+
+10. 2009]
 
 5. Tâches et compétences de la Chancellerie d'Etat
 Art. 44
@@ -515,11 +522,11 @@ au Conseil-exécutif un rapport sur les résultats de la votation ou de l'élect
 6. Validation et publication des résultats
 Art. 45
 Validation
+
 1 Le Conseil-exécutif constate officiellement (valide) les résultats des votations et élections cantonales. La
 
 validation des résultats de l’élection du Conseil du Jura bernois incombe à la Chancellerie d’Etat. [Teneur
 du 29. 10. 2008]
-
 2 Le Conseil-exécutif communique:
 
 a
@@ -631,12 +638,15 @@ Cinq semaines au moins avant l'expiration du délai d'annonce au sens de l'artic
 et b LDP [RSB 141.1], les préfectures publient les conditions de participation à l'envoi des documents de
 propagande électorale dans les feuilles officielles d'avis.
 Art. 51a [Teneur du 3. 9. 1997]
-2. Election des autorités d'arrondissement et des autorités de district [Teneur du 3. 9. 1997]
+2. Election des autorités d’arrondissement [Teneur du 14. 10. 2009]
 Dès qu'il est établi que l'élection va avoir lieu par scrutin public, la préfecture compétente publie les
 conditions dans les feuilles officielles d'avis.
 Art. 51b [Introduit le 3. 9. 1997]
 Coordination
-1 Les préfectures coordonnent dans leur district l'envoi des documents de propagande électorale.
+1 Les préfectures coordonnent dans leur arrondissement administratif l’envoi des documents de
+
+propagande électorale. En particulier, elles désignent un ou plusieurs centres d’envoi. [Teneur du 14. 10.
+2009]
 2 Elles reçoivent les annonces des participants.
 3 Elles communiquent toutes les indications utiles aux participants.
 
@@ -660,19 +670,20 @@ de propagande électorale aux électeurs et électrices domiciliés à l'étrang
 
 l'étranger un bulletin de commande à cet effet.
 8.3 Financement [Titre selon teneur du 3. 9. 1997]
-Art. 53 [Teneur du 17. 4. 1991]
-Fixation des subventions cantonales
-Le Conseil-exécutif fixe chaque année le montant de la subvention cantonale allouée en faveur des frais
-des communes.
 
-Art. 54 [Teneur du 3. 9. 1997]
-Communication des frais
-Dans les quatre semaines qui suivent les élections, les préfectures communiquent à la Chancellerie d'Etat
-le poids des documents de propagande électorale et le nombre d'envois effectués.
-Art. 55 [Teneur du 3. 9. 1997]
-Versement des subventions cantonales
-La Chancellerie d'Etat verse les subventions cantonales aux préfectures ou aux communes deux mois au
-plus tard après les élections.
+Art. 53 [Teneur du 14. 10. 2009]
+Fixation des subventions cantonales
+1 Le canton rembourse aux communes les frais de port supplémentaires résultant du surplus de poids
+
+généré par les documents de propagande électorale.
+2 La Chancellerie d’Etat fixe le montant de l’indemnité par électeur et électrice. Les décomptes sont faits
+
+après les élections; le nombre d’électeurs et d’électrices au moment du scrutin et le poids du matériel
+électoral sont déterminants.
+Art. 54
+... [Abrogé le 14. 10. 2009]
+Art. 55
+... [Abrogé le 14. 10. 2009]
 9. Dispositions finales [Titre selon teneur du 17. 4. 1991, ancien titre 8]
 Art. 56 [Teneur du 17. 4. 1991, ancien article 50]
 Entrée en vigueur
@@ -706,11 +717,11 @@ ROB 94–101; en vigueur dès le 1. 1. 1995
 ROB 94–84 (art. 12); O sur l'élection des officiers et officières de l'état civil; en vigueur dès le 1. 11. 1994
 17.5.1995 O
 ROB 95–36; en vigueur dès le 1. 8. 1995
+
 3.9.1997 O
 ROB 97–73; en vigueur dès le 1. 1. 1998
 18.10.2000 O
 ROB 00–88; en vigueur dès le 1. 1. 2001
-
 15.9.2004 O
 ROB 04–69; en vigueur dès le 1. 1. 2005
 14.9.2005 O
@@ -721,3 +732,6 @@ bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1.
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–115; en vigueur dès le 1. 1. 2010
+La Chancellerie fédérale a approuvé cette modification d'ordonnance le 1er décembre 2009. (ROB 10–14)
