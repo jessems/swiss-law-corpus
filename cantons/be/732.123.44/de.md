@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.123.44"
 title: "Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107282/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20317"
 format: "pdf"
 ---
@@ -524,7 +524,7 @@ von zehn Jahren seit der Fälligkeit.
 
 der Beiträge, spätestens aber zehn Jahre nach ihrer Fälligkeit, ist die Anmerkung im Grundbuch zu
 
-löschen. Der Gemeinderat setzt den Grundbuchverwalter davon in Kenntnis.
+löschen. Der Gemeinderat setzt das Grundbuchamt [Fassung vom 28. 3. 2006] davon in Kenntnis.
 Art. 30
 2. Verrechnung
 Die Beitragsforderungen und die mit dem betreffenden Werk oder der betreffenden Massnahme
@@ -579,6 +579,8 @@ Anhang
 17.9.1992 D
 GS 1992/332, in Kraft am 15. 12. 1992
 
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2010
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
 4.6.2008 D
