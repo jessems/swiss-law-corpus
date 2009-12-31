@@ -3,75 +3,67 @@ jurisdiction: "AI"
 number: "811.003"
 title: "Standeskommissionsbeschluss über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2005-08-16"
-source: "https://www.lexfind.ch/tolv/187791/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/3712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1101"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 1
 
-809
+811.003
 
 Standeskommissionsbeschluss
-über
-die Einschränkung der Zulassung von
+über die Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten der
 obligatorischen Krankenpflegeversicherung
 vom 22. Oktober 20021
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf die Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-vom 3. Juli 2002, 2
+vom 3. Juli 2002,2
 beschliesst:
 Art. 13
-1
+Die Zulassungsbeschränkung gemäss Art. 1 der Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung gilt für selbstständig tätige Leistungserbringer mit
+Ausnahme von Zahnärzten* und Apothekern.
 
-Die Verordnung über die Einschränkung zur Zulassung von Leistungserbringern zur
-Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (Zulassungsstopp) gilt für alle Ärzte* unbesehen ihrer Spezialisierung oder der Fachausrichtung
-ihrer Leistungserbringung.
+Geltungsbereich
 
-Anwendungsbereich
-
-2
-
-Für die übrigen in der eidgenössischen Verordnung aufgeführten Kategorien von
-Leistungserbringern gilt der Zulassungsstopp nicht. Die Angehörigen dieser Berufsgruppen benötigen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung keiner persönlichen Bewilligung.
 Art. 24
-Während der Geltungsdauer der Verordnung werden keine neuen Ärzte als Leistungserbringer zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen.
-
-Grundsatz
-
 Art. 35
-Das zuständige Departement kann einen Arzt ausnahmsweise zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zulassen,
-1 Mit Revisionen vom 16. August 2004 und 16. August 2005.
+Das zuständige Departement kann die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung ausnahmsweise bewilligen,
+a) wenn der bisherige Inhaber einer bestehenden Praxis dem Arzt die Praxis
+übergibt und ausdrücklich auf die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung verzichtet und wenn der Arzt sich verpflichtet, die Praxis
+in ihrer bisherigen fachlichen Ausrichtung zu führen und über eine dazu geeignete Weiterbildung verfügt;
+
+1 Mit Revisionen vom 16. August 2004, 16. August 2005 und 17. November 2009.
 2 Ingress abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert (Abs. 1 Fussnote) durch StKB vom 16. August 2004.
+3 Abgeändert (Abs. 1 Fussnote) durch StKB vom 16. August 2004. Neue Fassung durch StKB vom
+17. November 2009 (Inkrafttreten: 1. Januar 2010).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter
-4 Abgeändert durch StKB vom 16. August 2004.
-5 Abgeändert durch StKB vom 16. August 2004.
+4 Abgeändert durch StKB vom 16. August 2004. Aufgehoben durch StKB vom 17. November 2009
+(Inkrafttreten: 1. Januar 2010).
+5 Abgeändert durch StKB vom 16. August 2004. Abgeändert durch StKB vom 17. November 2009
+(Inkrafttreten: 1. Januar 2010).
 
-Ausnahmen bei
-Ärzten
+Ausnahmen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 2
 
-809
+b)
 
-a) wenn die bisherige Inhaberin bzw. der bisherige Inhaber einer bestehenden
-Praxis dem Arzt die Praxis übergibt und ausdrücklich auf die Tätigkeit zu Lasten
-der obligatorischen Krankenpflegeversicherung verzichtet und wenn der Arzt
-sich verpflichtet, die Praxis in ihrer bisherigen fachlichen Ausrichtung zu führen
-und über eine dazu geeignete Weiterbildung verfügt;
-b) wenn ein unter Berücksichtigung der lokalen oder regionalen Versorgungslage
+811.003
+
+wenn ein unter Berücksichtigung der lokalen oder regionalen Versorgungslage
 ausgewiesener Bedarf nach Ärzten eines spezifischen Fachbereichs besteht.
 Art. 41
+
 Kantonswechsel
 
-Der Zulassungsstopp gilt auch gegenüber Ärzten, die in einem andern Kanton zur
-Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
-Art. 42
+Der Zulassungsstopp gilt auch dann, wenn in einem anderen Kanton eine Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung besteht; vorbehalten bleibt Art. 35 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006.
+Art. 52
 
 Verfall der Zulassung
 
@@ -82,10 +74,11 @@ Monate.
 2
 
 Das Departement kann diese Frist im Einzelfall aus wichtigen Gründen, insbesondere wegen Krankheit, Mutterschaft oder Weiterbildung, auf Antrag verlängern.
-Art. 5
+Art. 6
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-1 Abgeändert durch StKB vom 16. August 2004.
+1 Abgeändert durch StKB vom 16. August 2004. Neue Fassung durch StKB vom 17. November 2009
+(Inkrafttreten: 1. Januar 2010).
 2 Eingefügt durch StKB vom 16. August 2005.
