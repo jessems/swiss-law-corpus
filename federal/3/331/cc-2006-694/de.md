@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 331
 
 (VOSTRA-Verordnung)
-vom 29. September 2006 (Stand am 1. Januar 2009)
+vom 29. September 2006 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 367 Absätze 3 und 6 des Strafgesetzbuches1 (StGB)
@@ -726,10 +726,11 @@ i.18 …
 
 Behörden durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile und
 hängige Strafverfahren, soweit dies für die Durchführung von Einbürgerungsverfahren nötig ist (Art. 367 Abs. 3 StGB).19
-4 Ausserdem kann der Dienst für Analyse und Prävention (DAP) durch ein Abruf-
+4 Ausserdem
 
-verfahren Einsicht in Daten über Urteile und hängige Strafverfahren nehmen, sofern
-dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):
+kann der Nachrichtendienst des Bundes durch ein Abrufverfahren
+Einsicht in Daten über Urteile und hängige Strafverfahren nehmen, sofern dies zur
+Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):20
 a.
 
 Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 BWIS, soweit sie
@@ -750,7 +751,7 @@ d.
 
 Informationsvermittlung an ausländische Sicherheitsbehörden im Rahmen
 von Unbedenklichkeitsanfragen (Clearing-Anfragen); Daten, deren Weitergabe nicht im Interesse der betroffenen Person ist, können nur mit deren
-ausdrücklicher Zustimmung weitergegeben werden.20
+ausdrücklicher Zustimmung weitergegeben werden.21
 
 Art. 22
 
@@ -760,12 +761,14 @@ Auszüge für Schweizer Behörden auf schriftliches Gesuch hin
 
 der nachstehend genannten Aufgaben nötigen Daten über Urteile als Auszug aus
 VOSTRA einholen:
-a. die Behörden nach Artikel 367
-Absatz 2 StGB:
 
 18
 19
 20
+21
+
+a. die Behörden nach Artikel 367
+Absatz 2 StGB:
 
 zur Erfüllung ihrer gesetzlichen Aufgaben
 nach Artikel 365 Absatz 2 StGB;
@@ -776,14 +779,11 @@ Strafentscheide gestützt auf Bundesrecht fällen:
 
 für die Durchführung von Strafverfahren;
 
-c. die für die internationale Rechtshilfe zuständige Stelle des BJ:
-
-für internationale Rechtshilfe- und Auslieferungsverfahren;
-
 Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit
 1. Jan. 2009 (AS 2008 6305).
 Eingefügt durch Ziff. I der V vom 14. Dez. 2007, in Kraft seit 15. Febr. 2008
 (AS 2008 51).
+Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6305).
 
@@ -792,6 +792,10 @@ Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 
 331
 
 Strafregister
+
+c. die für die internationale Rechtshilfe zuständige Stelle des BJ:
+
+für internationale Rechtshilfe- und Auslieferungsverfahren;
 
 d. die kantonalen und kommunalen
 Vormundschaftsbehörden:
@@ -809,14 +813,14 @@ f. die für die Durchführung von
 Personensicherheitsprüfungen zuständigen kantonalen Behörden:
 
 für zivile und militärische Sicherheitsprüfungen im Sinne von Artikel 2
-Absatz 4 Buchstabe c BWIS21;
+Absatz 4 Buchstabe c BWIS22;
 
 g. die für die Begnadigung zuständigen Behörden des Bundes und der
 Kantone:
 
 für die Durchführung von Begnadigungsverfahren;
 
-h. ...22
+h. ...23
 i. die gemäss Artikel 22 Absatz 1
 BWIS für den Personenschutz zuständige Stelle des Bundes:
 
@@ -849,7 +853,21 @@ Auszüge für Privatpersonen
 3 Auszüge über Dritte dürfen nur mit deren schriftlicher Einwilligung an Privatper-
 
 sonen abgegeben werden.
+
+22
+23
+
+12
+
+SR 120
+Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008
+(AS 2008 51).
+
+VOSTRA-Verordnung
+
 Art. 25
+
+331
 
 Inhalt der Auszüge für Privatpersonen
 
@@ -857,18 +875,8 @@ Inhalt der Auszüge für Privatpersonen
 
 Datensatz über Personen (Anhang 1 Ziff. 1):
 1.
-21
-22
-
-12
 
 Nachname, Geburtsname, Vorname (Ziff. 1.2);
-
-SR 120
-Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008
-(AS 2008 51).
-
-VOSTRA-Verordnung
 
 2.
 
@@ -881,8 +889,6 @@ Heimatort, Staatsangehörigkeit (Ziff. 1.6);
 4.
 
 Adresse (Ziff. 1.10).
-
-331
 
 2 Enthält das Strafregister ein Urteil, das gemäss Artikel 371 StGB im Privatauszug
 
@@ -941,16 +947,16 @@ selbständig auszuüben) (Ziff. 4.17);
 18. Strafe vollzogen, nicht vollzogen (Ziff. 5.6);
 19. Massnahme (Aufhebung, Änderung oder neue Massnahme) (Ziff. 5.7);
 20. Dauer der verlängerten Probezeit (Ziff. 5.8);
-21. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
-22. Verwarnung (Ziff. 5.10);
-23. Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
-24. Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
 13
 
 331
 
 Strafregister
 
+21. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
+22. Verwarnung (Ziff. 5.10);
+23. Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
+24. Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
 25. Reststrafe (Ziff. 5.13);
 26. nachträglich bedingter Strafvollzug (Ziff. 5.14);
 27. Begnadigung und Amnestie (Ziff. 5.15).
@@ -964,7 +970,7 @@ Art. 26
 
 ein Eintrag besteht. Gegebenenfalls kann sie den vollständigen sie betreffenden
 Eintrag einsehen; vorbehalten bleiben die Einschränkungen des Auskunftsrechts
-nach Artikel 9 des Bundesgesetzes vom 19. Juni 199223 über den Datenschutz
+nach Artikel 9 des Bundesgesetzes vom 19. Juni 199224 über den Datenschutz
 (DSG).
 2 Wer sein Auskunftsrecht geltend machen will, hat sich über seine Identität auszu-
 
@@ -985,26 +991,19 @@ Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten namentlich:
 
+24
+25
+26
+
+14
+
 a.
 
-die Bundesinformatikverordnung vom 26. September 200324;
+die Bundesinformatikverordnung vom 26. September 200325;
 
 b.
 
-die Verordnung vom 14. Juni 199325 zum Bundesgesetz über den Datenschutz.
-
-2 Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden
-
-organisatorischen und technischen Massnahmen.
-3 Das BJ sorgt dafür, dass die Einhaltung der Informatiksicherheitsmassnahmen bei
-
-den angeschlossenen Behörden kontrolliert wird.
-
-23
-24
-25
-
-14
+die Verordnung vom 14. Juni 199326 zum Bundesgesetz über den Datenschutz.
 
 SR 235.1
 SR 172.010.58
@@ -1012,9 +1011,15 @@ SR 235.11
 
 VOSTRA-Verordnung
 
-Art. 28
-
 331
+
+2 Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden
+
+organisatorischen und technischen Massnahmen.
+3 Das BJ sorgt dafür, dass die Einhaltung der Informatiksicherheitsmassnahmen bei
+
+den angeschlossenen Behörden kontrolliert wird.
+Art. 28
 
 Protokollierung
 
@@ -1048,7 +1053,7 @@ gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im Bereic
 erbringen.
 5 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200426.
+8. September 200427.
 Art. 31
 
 Aufteilung der Kosten zwischen Bund und Kantonen
@@ -1063,18 +1068,9 @@ tragen die Kantone.
 
 Anschaffungs- und Betriebskosten der Bedienungsgeräte tragen die angeschlossenen Behörden.
 
-10. Abschnitt: Forschung, Planung und Statistik
-Art. 32
-
-Anwendbares Recht
-
-Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung,
-Planung und Statistik richtet sich nach Artikel 22 DSG27.
-26
 27
 
 SR 172.041.1
-SR 235.1
 
 15
 
@@ -1082,6 +1078,13 @@ SR 235.1
 
 Strafregister
 
+10. Abschnitt: Forschung, Planung und Statistik
+Art. 32
+
+Anwendbares Recht
+
+Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung,
+Planung und Statistik richtet sich nach Artikel 22 DSG28.
 Art. 33
 
 Datenbekanntgabe
@@ -1098,7 +1101,7 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199928 über das automatisierte Strafregister wird
+Die Verordnung vom 1. Dezember 199929 über das automatisierte Strafregister wird
 aufgehoben.
 Art. 35
 
@@ -1107,9 +1110,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 28
+29
 
 16
 
+SR 235.1
 [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9,
 2006 939]
 
@@ -1423,7 +1428,7 @@ Strafregister
 
 20
 
-29
+30
 
 E
 
@@ -1452,14 +1457,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -1486,72 +1492,43 @@ amt für
 Migration für
 Migration
 Migration
-AsylBürgerbereich
+AsylbeBürgerreich
 Auslän- recht
 derbereich
-
-Fassung gemäss Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-
-A
-
-Militärjustiz
-
-A
-
-Strafjus- Bundestizbehör- amt für
-den
-Polizei
-
-mit direktem Zugriff (online)
-
-Bundesamt für
-Justiz
-
-1. Datensatz über Personen
-Nummer des
-A
-A
-Datensatzes
-über Personen
-(fortlaufende
-Systemnummer)
-Nachname,
-E
-E
-Geburtsname,
-Vorname
-Ehemalige
-E
-A
-Namen
-
-Datenfeldname
-
-A = Abfrage
-E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage
-M = Meldung ohne Abfrage
-
-A
-
-A
-
-A
 
 auf schriftlichem Weg
 
 A
 
+A
+
+A
+
 E
 
 A
 
+A
+
+A
+
+A
+
+Vollzugs- VerwalBundesstelle
+tungsbehör- amt
+für den
+den des
+für
+Zivildienst Bundes,
+Justiz
+die
+RechtsStrafenthilfe
+scheide
+fällen
+
+A
+
 331
-
-A
-
-A
-
-A
 
 A
 
@@ -1577,18 +1554,49 @@ A
 Begnadi- Amnesgungsbe- tiebehörden
 hörde
 
-Anhang 229
+Anhang 230
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Zivildienst Bundes,
+Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+
+A
+
+Militärjustiz
+
+A
+
+Strafjus- Bundestizbehör- amt für
+den
+Polizei
+
+mit direktem Zugriff (online)
+
+Bundesamt für
 Justiz
-die Strafentscheide Rechtshilfe
-fällen
+
+1. Datensatz über Personen
+A
+A
+Nummer des
+Datensatzes
+über Personen
+(fortlaufende
+Systemnummer)
+Nachname,
+E
+E
+Geburtsname,
+Vorname
+Ehemalige
+E
+A
+Namen
+
+Datenfeldname
+
+A = Abfrage
+E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage
+M = Meldung ohne Abfrage
 
 Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
 
@@ -1635,13 +1643,13 @@ Geburtsdatum, E
 -ort, -land
 Geschlecht
 E
-Heimatort,
 E
+Heimatort,
 Staatsangehörigkeit
 Eltern
 E
-Zivilstand,
 E
+Zivilstand,
 Ehepartner oder
 Ehepartnerin
 Adresse,
@@ -1711,14 +1719,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -1758,13 +1767,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -1812,7 +1821,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -1976,14 +1987,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 E
@@ -2043,13 +2055,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -2103,7 +2115,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -2172,26 +2186,26 @@ Militärjustiz
 23
 
 3. Datensatz über hängige Strafverfahren
+A
+A
+A
+A
 Nummer des
-A
-A
-A
-A
 Datensatzes
 über Personen
 gemäss Ziff. 1.1
-Datum der
 E
 E
 A
 E
+Datum der
 Eröffnung des
 Verfahrens
-Zuständige
 E
 E
 A
 E
+Zuständige
 Verfahrensleitung
 Das von der
 E
@@ -2238,14 +2252,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -2279,13 +2294,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -2327,7 +2342,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 –
@@ -2404,9 +2421,9 @@ Bundesamt für
 Justiz
 
 4. Datensatz über Urteile
+A
+A
 Nummer des
-A
-A
 Urteils
 (fortlaufende
 Systemnummer)
@@ -2470,14 +2487,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -2511,13 +2529,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -2559,7 +2577,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -2647,10 +2667,10 @@ Teilzusatzurteil,
 Gesamtstrafe
 Tatbestand und E
 Begehungsform
-AlkoholE
-gewichtspromille
-BegehungsE
-datum (Datum
+AlkoholgeE
+wichtspromille
+Begehungsda- E
+tum (Datum
 oder Zeitraum)
 Art und Höhe
 E
@@ -2715,14 +2735,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -2762,13 +2783,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -2816,7 +2837,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -2965,14 +2988,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -3006,13 +3030,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -3054,7 +3078,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -3199,14 +3225,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -3237,13 +3264,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -3282,7 +3309,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -3334,27 +3363,28 @@ Justiz
 Militärjustiz
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 28
 
 5. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
+A
+A
+A
+A
+A
+A
+A
 Nummer des
-A
-A
-A
-A
-A
-A
-A
 Entscheids
 (fortlaufende
 Systemnummer)
@@ -3384,31 +3414,31 @@ E
 A
 A
 A
-EntlassungsE
+Entlassungsda- E
 E
 A
 E
 A
 A
 A
-datum
-Strafe vollE
+tum
+Strafe vollzoE
 E
 A
 E
 A
 A
 A
-zogen, nicht
+gen, nicht
 vollzogen
+E
+E
+A
+E
+A
+A
+A
 Massnahme
-E
-E
-A
-E
-A
-A
-A
 (Aufhebung,
 Änderung
 oder neue
@@ -3452,13 +3482,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -3509,7 +3539,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -3614,15 +3646,15 @@ Angabe, ob
 E
 Widerruf oder
 kein Widerruf
-Angabe, ob
 E
+Angabe, ob
 Rückversetzung
 oder keine
 Rückversetzung
 Reststrafe
 E
-Nachträglich
 E
+Nachträglich
 bedingter
 Strafvollzug
 Begnadigung
@@ -3692,14 +3724,15 @@ A
 A
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 A
@@ -3745,13 +3778,13 @@ A
 A
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -3805,7 +3838,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 A
@@ -3872,35 +3907,36 @@ Justiz
 Militärjustiz
 
 Personel- Für
-VBS
-les der
-Personensi- Dienst für
+Nachrichles der
+Personensi- tendienst
 Armee
-cherheits- Analyse
+cherheitspr des
 (J1)
-prüfungen und
-zuständige PrävenStelle des tion
+üfungen
+Bundes
+zuständige
+Stelle des
 VBS (IOS)
 
 30
 
 6. Datensatz über Ersuchen an ausländische Strafregister
+E
+E
+–
+E
+–
+–
 Datensatz
-E
-E
-–
-E
-–
-–
 über Personen
 gemäss Ziffer 1
+E
+E
+–
+E
+–
+–
 Grund des
-E
-E
-–
-E
-–
-–
 Ersuchens
 Angabe, ob
 E
@@ -3910,13 +3946,13 @@ E
 –
 –
 Haftsache
+E
+E
+–
+E
+–
+–
 Ersuchende
-E
-E
-–
-E
-–
-–
 Behörde und
 Datum des
 Ersuchens
@@ -3959,13 +3995,13 @@ E
 –
 
 Bundes- Bundes- Bundesamt für
-amt für
 amt
-Migration
+amt für
 Migration für
 Migration
-BürgerAsylAuslän- recht
-bereich
+Migration
+AsylbeBürgerreich
+Auslän- recht
 derbereich
 
 auf schriftlichem Weg
@@ -4007,7 +4043,9 @@ den des
 für
 Zivildienst Bundes,
 Justiz
-die Strafentscheide Rechtshilfe
+die
+RechtsStrafenthilfe
+scheide
 fällen
 
 –
@@ -4050,8 +4088,8 @@ hörde
 
 31
 
-30
 31
+32
 
 A
 A
@@ -4140,8 +4178,8 @@ Koordinationsstellen
 (KOST)
 
 1. Datensatz über Personen
-Nummer des Datensatzes
 A
+Nummer des Datensatzes
 über Personen (fortlaufende
 Systemnummer)
 Nachname, Geburtsname, E
@@ -4182,7 +4220,7 @@ A
 
 A
 
-Nach BWIS31 Begnadifür Personen- gungsbehörsicherheits- den
+Nach BWIS32 Begnadifür Personen- gungsbehörsicherheits- den
 prüfungen
 zuständige
 Behörden
@@ -4198,51 +4236,73 @@ Behörden
 
 Amnestiebehörden
 
-Anhang 330
+Anhang 331
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
 331
 
-E
-
-A
-
-E
-
-A
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-A
-
-A
-
-A
-
 32
 
-E
+Eltern
+Zivilstand, Ehepartner
+oder Ehepartnerin
+Adresse, Wohnort
+unbekannt, ohne festen
+Wohnsitz
+Bearbeitungsvermerk
+(Zusatzinformationen
+zur Identifikation
+von Personen)
+Aufenthaltsstatus
+ausländischer
+Staatsangehöriger
+Angabe, ob Urteil
+Angabe, ob hängiges
+Strafverfahren
+Angabe, ob pendentes
+Ersuchen an ausländisches
+Strafregister
+Datum der Ersterfassung
+und der letzten Mutation
+
+Datenfeldname
+
+Strafregister
 
 E
 E
 
 E
+
+A
+
+E
+
+A
+A
+
+A
+
+A
+
+E
 E
 
 E
 
 A
 
+E
+
+A
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -4255,8 +4315,6 @@ A
 A
 
 A
-A
-
 A
 
 A
@@ -4280,8 +4338,6 @@ A
 A
 
 A
-
-A
 A
 
 A
@@ -4291,8 +4347,6 @@ A
 A
 
 A
-A
-
 A
 
 A
@@ -4316,8 +4370,6 @@ A
 A
 
 A
-
-A
 –
 
 A
@@ -4334,6 +4386,57 @@ A
 A
 
 A
+–
+
+A
+
+A
+
+A
+
+A
+A
+
+VormundFür den fürschaftsbehör- sorgerischen
+den
+Freiheitsentzug
+zuständige
+Behörden
+
+Strassenverkehrsämter
+
+auf schriftlichem Weg
+
+Strafjustizbe- StrafvollAusländerbe- Einbürgehörden
+zugsbehörden hörden
+rungsbehörden
+auf Stufe
+Kanton
+
+mit direktem Zugriff (online)
+
+Koordinationsstellen
+(KOST)
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 A
 –
@@ -4343,6 +4446,169 @@ A
 A
 
 A
+
+A
+A
+
+Nach BWIS Begnadifür Personen- gungsbehörsicherheits- den
+prüfungen
+zuständige
+Behörden
+
+–
+
+–
+
+–
+–
+
+–
+
+–
+
+–
+
+–
+–
+
+Amnestiebehörden
+
+331
+
+33
+
+4. Datensatz über Urteile
+Nummer des Urteils (fortlaufende Systemnummer)
+Urteils-, Eröffnungs- und
+Rechtskraftdatum sowie
+verurteilende Behörde
+
+A
+
+E
+
+A
+
+E
+
+3. Datensatz über hängige Strafverfahren
+Nummer des Datensatzes
+A
+A
+über Personen gemäss
+Ziff. 1.1
+Datum der Eröffnung
+E
+E
+des Verfahrens
+Zuständige VerfahrensE
+E
+leitung
+Das von der zuständigen
+E
+E
+Verfahrensleitung verwendete Referenzzeichen
+Beschuldigungen
+E
+E
+
+E
+E
+
+–
+–
+–
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+–
+
+A
+A
+
+A
+
+E
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
 
 A
 A
@@ -4371,268 +4637,8 @@ Koordinationsstellen
 2. Datensatz über Falschpersonalien
 Name, Vorname
 E
-
-Eltern
-Zivilstand, Ehepartner
-oder Ehepartnerin
-Adresse, Wohnort
-unbekannt, ohne festen
-Wohnsitz
-Bearbeitungsvermerk
-(Zusatzinformationen
-zur Identifikation
-von Personen)
-Aufenthaltsstatus
-ausländischer
-Staatsangehöriger
-Angabe, ob Urteil
-Angabe, ob hängiges
-Strafverfahren
-Angabe, ob pendentes
-Ersuchen an ausländisches
-Strafregister
-Datum der Ersterfassung
-und der letzten Mutation
-
-Datenfeldname
-
-Strafregister
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-–
-
-A
-
-A
-
-A
-
-A
-A
-
-Nach BWIS Begnadifür Personen- gungsbehörsicherheits- den
-prüfungen
-zuständige
-Behörden
-
-–
-
-–
-
-–
-
-–
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-Amnestiebehörden
-
-331
-
-E
-
-E
-
-E
-
-E
-
-E
-
-Datum des vorinstanzlichen E
-Urteils und
-
-33
-
-A
-
-A
-
-4. Datensatz über Urteile
-Nummer des Urteils (fortlaufende Systemnummer)
-Urteils-, Eröffnungs- und
-Rechtskraftdatum sowie
-verurteilende Behörde
-
-–
-–
-–
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-–
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-VormundFür den fürschaftsbehör- sorgerischen
-den
-Freiheitsentzug
-zuständige
-Behörden
-
-Strassenverkehrsämter
-
-auf schriftlichem Weg
-
-Strafjustizbe- StrafvollAusländerbe- Einbürgehörden
-zugsbehörden hörden
-rungsbehörden
-auf Stufe
-Kanton
-
-mit direktem Zugriff (online)
-
-Koordinationsstellen
-(KOST)
-
-3. Datensatz über hängige Strafverfahren
-Nummer des Datensatzes
-A
-A
-über Personen gemäss
-Ziff. 1.1
-Datum der Eröffnung
-E
-E
-des Verfahrens
-Zuständige VerfahrensE
-E
-leitung
-Das von der zuständigen
-E
-E
-Verfahrensleitung verwendete Referenzzeichen
-Beschuldigungen
-E
-E
-
 Geburtsdatum
+E
 
 Datenfeldname
 
@@ -4653,25 +4659,23 @@ A
 A
 
 A
-
 A
 
 A
 
 A
 
+–
+
+–
+
+–
+
+–
+
+–
+
 A
-
-–
-
-–
-
-–
-
-–
-
-–
-
 A
 
 Nach BWIS Begnadifür Personen- gungsbehörsicherheits- den
@@ -4694,7 +4698,6 @@ Behörden
 –
 
 –
-
 –
 
 Amnestiebehörden
@@ -4703,30 +4706,21 @@ Amnestiebehörden
 
 34
 
-Bei Geldstrafe: Anzahl
-Tagessätze sowie Betrag
-und Währung des
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
-vorinstanzliche Behörde
-Das von der urteilenden
-Behörde verwendete
-Referenzzeichen
-Vollzugskanton
-(Militärurteile)
-In Anwesenheit, in contumaciam, Strafmandat
-Einsatz-, Zusatz-, Teilzusatzurteil, Gesamtstrafe
-Tatbestand und
-Begehungsform
-Alkoholgewichtspromille
-Begehungsdatum (Datum
-oder Zeitraum)
-Art und Höhe sowie
-Vollzugsform der Hauptstrafe (unbedingt,
-teilbedingt, bedingt)
+E
 
-Datenfeldname
+E
 
-Strafregister
+A
 
 E
 
@@ -4739,31 +4733,6 @@ E
 
 E
 
-E
-
-E
-
-E
-
-E
-E
-
-E
-
-E
-
-A
-
-A
-
-E
-
-E
-
-E
-
-A
-
 A
 
 A
@@ -4837,21 +4806,6 @@ A
 A
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 A
 
 A
@@ -4885,7 +4839,34 @@ mit direktem Zugriff (online)
 Koordinationsstellen
 (KOST)
 
+Datum des vorinstanzlichen E
+Urteils und
+vorinstanzliche Behörde
+Das von der urteilenden
+E
+Behörde verwendete
+Referenzzeichen
+Vollzugskanton
 A
+(Militärurteile)
+In Anwesenheit, in contu- E
+maciam, Strafmandat
+E
+Einsatz-, Zusatz-, Teilzusatzurteil, Gesamtstrafe
+Tatbestand und
+E
+Begehungsform
+Alkoholgewichtspromille E
+Begehungsdatum (Datum E
+oder Zeitraum)
+E
+Art und Höhe sowie
+Vollzugsform der Hauptstrafe (unbedingt,
+teilbedingt, bedingt)
+
+Datenfeldname
+
+Strafregister
 
 A
 
@@ -4907,6 +4888,8 @@ A
 A
 
 A
+A
+
 A
 
 A
@@ -4927,8 +4910,8 @@ Behörden
 –
 
 –
-
 –
+
 –
 
 –
@@ -4947,6 +4930,9 @@ Amnestiebehörden
 
 35
 
+Bei Geldstrafe: Anzahl
+Tagessätze sowie Betrag
+und Währung des
 einzelnen Tagessatzes
 Bei teilbedingter Strafe:
 Gesamthöhe sowie Höhe
@@ -4968,7 +4954,6 @@ Untersuchungshaft
 Angabe, ob Weisung
 oder Bewährungshilfe
 Nebenstrafen
-Strafzumessungsregeln
 
 Datenfeldname
 
@@ -4977,6 +4962,14 @@ VOSTRA-Verordnung
 E
 
 E
+E
+E
+
+E
+
+E
+
+E
 
 E
 E
@@ -4987,110 +4980,108 @@ E
 E
 
 E
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
 E
 
 E
-
-E
-
-E
-E
-E
-
-E
-
-E
-
-E
-E
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
 
 A
 
@@ -5100,7 +5091,7 @@ Freiheitsentzug
 zuständige
 Behörden
 
-Strassenverkehrsämter
+A
 
 auf schriftlichem Weg
 
@@ -5110,13 +5101,14 @@ rungsbehörden
 auf Stufe
 Kanton
 
+Strassenverkehrsämter
+
 mit direktem Zugriff (online)
 
 Koordinationsstellen
 (KOST)
 
 A
-A
 
 A
 
@@ -5131,14 +5123,17 @@ A
 A
 
 A
-A
 
 A
 
 A
 
 A
+
 A
+A
+A
+
 A
 
 A
@@ -5151,13 +5146,14 @@ zuständige
 Behörden
 
 –
-–
 
 –
 
 –
 
 –
+–
+
 –
 
 –
@@ -5168,16 +5164,18 @@ Amnestiebehörden
 
 331
 
+E
+
+E
+
+A
+
+A
+
 36
 
-Angabe, ob Rückversetzung E
-
-E
-
-E
-
 A
-
+A
 A
 A
 A
@@ -5197,15 +5195,7 @@ A
 A
 A
 A
-
 A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -5244,6 +5234,8 @@ A
 A
 A
 A
+A
+
 A
 
 A
@@ -5272,11 +5264,11 @@ Koordinationsstellen
 (KOST)
 
 5. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
+A
+A
+A
+A
 Nummer des Entscheids
-A
-A
-A
-A
 (fortlaufende Systemnummer)
 Entscheid-, EröffnungsE
 E
@@ -5304,11 +5296,11 @@ E
 E
 A
 nicht vollzogen
-Massnahme (Aufhebung,
 E
 E
 E
 A
+Massnahme (Aufhebung,
 Änderung oder
 neue Massnahme)
 Dauer der verlängerten
@@ -5335,13 +5327,13 @@ E
 A
 oder kein Widerruf
 
+Strafzumessungsregeln
+
 Datenfeldname
 
 Strafregister
 
 A
-
-A
 A
 
 A
@@ -5359,7 +5351,7 @@ A
 
 A
 
-E
+A
 
 E
 E
@@ -5376,6 +5368,8 @@ E
 E
 
 E
+
+A
 
 A
 
@@ -5383,8 +5377,6 @@ Nach BWIS Begnadifür Personen- gungsbehörsicherheits- den
 prüfungen
 zuständige
 Behörden
-
-M
 
 M
 M
@@ -5404,21 +5396,28 @@ M
 
 –
 
+–
+
 Amnestiebehörden
 
 331
 
+E
 A
+A
+
+E
+E
 
 A
 
 37
 
 6. Datensatz über Ersuchen an ausländische Strafregister
+E
+E
+E
 Datensatz über Personen
-E
-E
-E
 gemäss Ziffer 1
 Grund des Ersuchens
 E
@@ -5440,9 +5439,7 @@ E
 Behörde
 
 E
-A
 
-E
 E
 
 –
@@ -5463,11 +5460,16 @@ E
 
 A
 
+A
+A
+
 –
 
 A
 
 A
+A
+
 A
 
 E
@@ -5478,19 +5480,7 @@ A
 A
 
 A
-A
 
-–
-
-–
-–
-–
-
-–
-
-A
-
-A
 A
 
 –
@@ -5504,6 +5494,23 @@ A
 A
 
 A
+A
+
+A
+
+–
+
+–
+–
+–
+
+–
+
+A
+
+A
+A
+
 A
 
 VormundFür den fürschaftsbehör- sorgerischen
@@ -5527,11 +5534,12 @@ mit direktem Zugriff (online)
 Koordinationsstellen
 (KOST)
 
+Angabe, ob Rückversetzung E
 oder keine Rückversetzung
 Reststrafe
 E
-Nachträglich bedingter
 E
+Nachträglich bedingter
 Strafvollzug
 Begnadigung und
 E
@@ -5554,6 +5562,8 @@ A
 A
 A
 
+A
+
 –
 
 –
@@ -5565,6 +5575,8 @@ A
 E
 
 E
+E
+
 E
 
 Nach BWIS Begnadifür Personen- gungsbehörsicherheits- den
@@ -5583,6 +5595,8 @@ Behörden
 M
 
 M
+M
+
 M
 
 Amnestiebehörden
