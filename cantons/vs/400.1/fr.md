@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/97286/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/97290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -855,13 +855,19 @@ appelées à contribuer aux dépenses d'exploitation.
 Cette contribution est fixée par le Grand Conseil.
 
 E. Caisse de retraite
-Art. 9510 Personnel enseignant primaire et secondaire du premier degré
-Le personnel enseignant de l'enseignement primaire et de l'enseignement secondaire du premier degré est assuré contres les conséquences économiques de
-la vieillesse, de l'invalidité et du décès auprès de la caisse de retraite du personnel enseignant du canton du Valais, sous réserve de dispositions légales spéciales.
+Art. 9510,12
+
+Personnel enseignant primaire et secondaire du premier degré
+
+Le personnel enseignant de l'enseignement primaire et de l'enseignement secondaire du premier degré est assuré contre les conséquences économiques de
+la vieillesse, de l'invalidité et du décès auprès de CPVAL, sous réserve de dispositions légales spéciales.
 Deuxième alinéa: abrogé
-Art. 9610 Personnel des établissements cantonaux
-Le personnel enseignant des collèges et établissements cantonaux est affilié à la
-caisse de prévoyance du personnel de l'Etat du Valais.
+Art. 9610,12
+
+Personnel des établissements cantonaux
+
+Le personnel enseignant des collèges et établissements cantonaux est affilié à
+CPVAL.
 Art. 9710
 Abrogé
 
@@ -1246,7 +1252,11 @@ RO/VS 2007, 54
 11
 modification du 14 février 2008: n.t.: art.
 83, 84, 89e
-BO No 10/2008
+RO/VS 2008, 29
+12
+modification du 10 septembre 2009: n.t.:
+art. 95, 96
+BO No 38/2009
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Entrée
@@ -1268,3 +1278,4 @@ en vigueur
 1.7.1997
 1.1.2007
 1.3.2008
+1.1.2010

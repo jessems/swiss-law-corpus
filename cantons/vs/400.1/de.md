@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/97286/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/97290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -853,14 +853,14 @@ herangezogen werden.
 Dieser Beitrag wird vom Grossen Rate festgesetzt.
 
 E. Ruhegehaltskasse
-Art. 9510 Lehrpersonal der Primar- und der Sekundarschulen
+Art. 9510,12 Lehrpersonal der Primar- und der Sekundarschulen
 Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist das Lehrpersonal
 der Primar- und Orientierungsschulen gegen die wirtschaftlichen Folgen von
-Alter, Invalidität und Tod bei der Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons Wallis versichert.
+Alter, Invalidität und Tod bei der PKWAL versichert.
 Absatz 2: aufgehoben
-Art. 9610 Lehrpersonal der kantonalen Bildungsanstalten
+Art. 9610, 12 Lehrpersonal der kantonalen Bildungsanstalten
 Das Lehrpersonal der Kollegien und anderen kantonalen Bildungsanstalten ist
-der Vorsorgekasse für das Personal des Staates Wallis angeschlossen.
+der PKWAL angeschlossen.
 
 400.1
 - 22 Art. 9710
@@ -898,10 +898,11 @@ Die Eltern sind in der Schulkommission vertreten.
 Die Ausführungsbestimmungen betreffend die Zusammensetzung der kommunalen oder interkommunalen Schulkommission werden in einem durch den
 Grossen Rat genehmigten Reglement des Staatsrates festgelegt.
 Art. 1002 Aufgaben der Schulkommission
-Die Schulkommission wacht über die Anwendung der gesetzlichen Bestimmungen und der Weisungen des Departements und der Schulinspektoren sowie
+Die Schulkommission wacht über die Anwendung der gesetzlichen Bestim-
 
 400.1
-- 23 der zuständigen Gemeinde- und Regionalbehörden.
+- 23 mungen und der Weisungen des Departements und der Schulinspektoren sowie
+der zuständigen Gemeinde- und Regionalbehörden.
 Sie hat namentlich folgende Aufgaben und Befugnisse:
 a) sie gibt für die Anstellung und Entlassung des Lehrpersonals, für die Verhängung von Disziplinarmassnahmen und für die Erstellung des Schul- und
 Ferienplans ihre Vormeinung ab;
@@ -935,10 +936,10 @@ d) er wacht über die Anwendung der gesetzlichen Bestimmungen.
 Art. 1052 Organisation der Schulinspektion
 Der Staatsrat ernennt nach öffentlicher Ausschreibung die Schulinspektoren
 und die Fachinspektoren der Orientierungsschule, die mit der Kontrolle eines
-oder mehrerer Fächer beauftragt sind. Er legt den Inspektionskreis bzw. den
 
 400.1
-- 24 Tätigkeitsbereich der Inspektoren fest.
+- 24 oder mehrerer Fächer beauftragt sind. Er legt den Inspektionskreis bzw. den
+Tätigkeitsbereich der Inspektoren fest.
 Das Reglement bestimmt namentlich die erforderliche Ausbildung, die Koordination der Funktionen und die verschiedenen Zuständigkeiten und Aufgaben.
 Der Schulinspektor behält in der Regel einen Teil seiner Unterrichtsstunden.
 Art. 106 Anstände
@@ -1255,7 +1256,11 @@ GS/VS 2007, 54
 11
 Änderung vom 14. Februar 2008: n.W.: Art.
 83, 84, 89e
-Abl. Nr. 10/2008
+GS/VS 2008, 30
+12
+Änderung vom 10. September 2009: n.W.:
+Art. 95, 96
+Abl. Nr. 38/2009
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -1276,3 +1281,4 @@ In Kraft
 1.7.1997
 1.1.2007
 1.3.2008
+1.1.2010
