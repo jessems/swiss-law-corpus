@@ -5,229 +5,118 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/555"
 title: "Legge federale del 18 marzo 2005 sul raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità (Legge sul raccordo RAV, LRAV)"
 short: "LRAV"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/555/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-555-20050901-it-pdf-a.pdf"
-format: "pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/555/20100101/it/xml/fedlex-data-admin-ch-eli-cc-2005-555-20100101-it-xml-6.xml"
+format: "akn"
 ---
 
 742.140.3
-Legge federale
-sul raccordo della Svizzera orientale e della Svizzera
-occidentale alla rete ferroviaria europea ad alta velocità
+
+Legge federale <br>sul raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità
+
 (Legge sul raccordo RAV, LRAV)
-del 18 marzo 2005 (Stato 30 agosto 2005)
+
+del 18 marzo 2005 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 81, 87 e 196 numero 3 della Costituzione federale1;
-in esecuzione della Convenzione del 5 novembre 19992 tra il Consiglio federale
-svizzero e il Governo della Repubblica francese relativa al raccordo della Svizzera
-alla rete ferroviaria francese e in particolare alle linee ad alta velocità;
-in esecuzione dell’Accordo del 6 settembre 19963 tra il Capo del Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e il Ministro
-dei trasporti della Repubblica federale di Germania sulla garanzia della capacità delle
-linee d’accesso nord alla nuova ferrovia transalpina (NFTA);
-visto il messaggio del Consiglio federale del 26 maggio 20044,
+
+visti gli articoli 81, 87 e 196 numero 3 della Costituzione federale[^1];<br>in esecuzione della Convenzione del 5 novembre 1999[^2] tra il Consiglio federale svizzero e il Governo della Repubblica francese relativa al raccordo della Svizzera alla rete ferroviaria francese e in particolare alle linee ad alta velocità;<br>in esecuzione dell’Accordo del 6 settembre 1996[^3] tra il Capo del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e il Ministro dei trasporti della Repubblica federale di Germania sulla garanzia della capacità delle linee d’accesso nord alla nuova ferrovia transalpina (NFTA);<br>visto il messaggio del Consiglio federale del 26 maggio 2004[^4],
+
 decreta:
-Art. 1
 
-Obiettivi
+###### Art. 1 Obiettivi
 
-1 Il raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria
+<sup>1</sup> Il raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità (raccordo alla rete ad alta velocità, raccordo RAV) è volto a rafforzare la Svizzera in quanto piazza economica e Paese turistico nonché a trasferire per quanto possibile su rotaia il traffico stradale e aereo internazionale.
 
-europea ad alta velocità (raccordo alla rete ad alta velocità, raccordo RAV) è volto a
-rafforzare la Svizzera in quanto piazza economica e Paese turistico nonché a trasferire
-per quanto possibile su rotaia il traffico stradale e aereo internazionale.
-2 Il raccordo RAV è inteso segnatamente a ridurre i tempi di percorrenza tra la
+<sup>2</sup> Il raccordo RAV è inteso segnatamente a ridurre i tempi di percorrenza tra la Svizzera e Monaco, Ulm e Stoccarda da un lato, nonché Parigi, Lione e Francia meridionale dall’altro.
 
-Svizzera e Monaco, Ulm e Stoccarda da un lato, nonché Parigi, Lione e Francia
-meridionale dall’altro.
-Art. 2
-
-Oggetto
+###### Art. 2 Oggetto
 
 La presente legge concerne la realizzazione della prima fase del raccordo RAV.
 
-RU 2005 4239
-1
-RS 101
-2
-RS 0.742.140.334.97
-3
-RS 0.742.140.313.69
-4
-FF 2004 3335
+###### Art. 3 Progetto
 
-1
+<sup>1</sup> Il progetto di raccordo RAV comprende i provvedimenti edili necessari per realizzare il raccordo RAV nei limiti dei mezzi stanziati.
 
-742.140.3
-Art. 3
+<sup>2</sup>
 
-Ferrovie
+La prima fase del raccordo RAV prevede i provvedimenti sulle tratte:
 
-Progetto
+- a. Zurigo – San Gallo – Bregenz – Lindau – Geltendorf – Monaco;
+- b. Zurigo – Bülach – Sciaffusa – Singen – Stoccarda;
+- c. Belfort – Digione;
+- d. Losanna – Frasne – Digione e Berna – Neuchâtel – Pontarlier – Frasne – Digione;
+- e. Ginevra – Bellegarde – Nurieux – Bourg-en-Bresse – Mâcon;
+- f. Bienne – Belfort;
+- g. Basilea – Mulhouse;
+- h. Coira – St. Margrethen;
+- i. S. Gallo – Costanza – Singen.
 
-1 Il progetto di raccordo RAV comprende i provvedimenti edili necessari per realiz-
+<sup>3</sup> Nel 2007 il Consiglio federale sottopone all’Assemblea federale un progetto per una panoramica sull’evoluzione ulteriore dei grandi progetti ferroviari, nonché per le fasi ulteriori e per il loro finanziamento.
 
-zare il raccordo RAV nei limiti dei mezzi stanziati.
-2 La prima fase del raccordo RAV prevede i provvedimenti sulle tratte:
+###### Art. 4 Progettazione e costruzione
 
-a.
+<sup>1</sup> I gestori delle infrastrutture progettano e costruiscono il raccordo RAV.
 
-Zurigo – San Gallo – Bregenz – Lindau – Geltendorf – Monaco;
+<sup>2</sup> La Confederazione disciplina i suoi rapporti con i gestori delle infrastrutture per mezzo di convenzioni. In tali convenzioni vengono fissati in dettaglio le tratte, le prestazioni, i costi e le scadenze, la concessione dei mezzi finanziari e l’organizzazione.
 
-b.
+<sup>3</sup> Le convenzioni sottostanno all’approvazione del Consiglio federale.
 
-Zurigo – Bülach – Sciaffusa – Singen – Stoccarda;
+<sup>4</sup> Le convenzioni sui provvedimenti in Svizzera sono sottoposte al Consiglio federale dopo che le approvazioni dei piani conformemente all’articolo 18 della legge federale del 20 dicembre 1957[^5] sulle ferrovie sono passate in giudicato.
 
-c.
+###### Art. 5 Assegnazione di mandati
 
-Belfort – Digione;
+I gestori delle infrastrutture assegnano mandati di fornitura, di prestazioni e di costruzione conformemente alla legislazione federale in materia di acquisti pubblici.
 
-d.
+###### Art. 6 Ottimizzazione costante dei lavori
 
-Losanna – Frasne – Digione e Berna – Neuchâtel – Pontarlier – Frasne –
-Digione;
+Nella realizzazione del raccordo RAV occorre tenere costantemente conto, secondo il principio dell’ottimizzazione economica e aziendale, dei progressi tecnologici in campo ferroviario, delle migliorie organizzative e dell’evoluzione nel traffico viaggiatori e merci.
 
-e.
-
-Ginevra – Bellegarde – Nurieux – Bourg-en-Bresse – Mâcon;
-
-f.
-
-Bienne – Belfort;
-
-g.
-
-Basilea – Mulhouse;
-
-h.
-
-Coira – St. Margrethen;
-
-i.
-
-S. Gallo – Costanza – Singen.
-
-3 Nel 2007 il Consiglio federale sottopone all’Assemblea federale un progetto per una
-
-panoramica sull’evoluzione ulteriore dei grandi progetti ferroviari, nonché per le fasi
-ulteriori e per il loro finanziamento.
-Art. 4
-
-Progettazione e costruzione
-
-1 I gestori delle infrastrutture progettano e costruiscono il raccordo RAV.
-2 La Confederazione disciplina i suoi rapporti con i gestori delle infrastrutture per
-
-mezzo di convenzioni. In tali convenzioni vengono fissati in dettaglio le tratte, le
-prestazioni, i costi e le scadenze, la concessione dei mezzi finanziari e l’organizzazione.
-3 Le convenzioni sottostanno all’approvazione del Consiglio federale.
-4 Le convenzioni sui provvedimenti in Svizzera sono sottoposte al Consiglio federale
-
-dopo che le approvazioni dei piani conformemente all’articolo 18 della legge federale
-del 20 dicembre 19575 sulle ferrovie sono passate in giudicato.
-Art. 5
-
-Assegnazione di mandati
-
-I gestori delle infrastrutture assegnano mandati di fornitura, di prestazioni e di
-costruzione conformemente alla legislazione federale in materia di acquisti pubblici.
-
-5
-
-2
-
-RS 742.101
-
-742.140.3
-
-Raccordo RAV
-
-Art. 6
-
-Ottimizzazione costante dei lavori
-
-Nella realizzazione del raccordo RAV occorre tenere costantemente conto, secondo il
-principio dell’ottimizzazione economica e aziendale, dei progressi tecnologici in
-campo ferroviario, delle migliorie organizzative e dell’evoluzione nel traffico viaggiatori e merci.
-Art. 7
-
-Finanziamento
+###### Art. 7 Finanziamento
 
 L’Assemblea federale stanzia mediante decreto federale il credito d’impegno necessario per realizzare la prima fase del raccordo RAV.
-Art. 8
 
-Modalità di finanziamento
+###### Art. 8 Modalità di finanziamento
 
 La Confederazione, mediante il Fondo per i grandi progetti ferroviari, mette a disposizione come segue i mezzi stanziati:
-a.
 
-per il finanziamento dei provvedimenti in Svizzera sono concessi mutui rimborsabili, a interesse variabile, e contributi a fondo perso;
+- a.[^6] per il finanziamento dei provvedimenti in Svizzera sono concessi mutui rimborsabili condizionalmente, a interesse variabile, e contributi a fondo perso;
+- b. per il prefinanziamento di provvedimenti in Germania sono concessi mutui rimborsabili, a interesse variabile; questi mutui sono contabilizzati nel bilancio corrente del Fondo per i grandi progetti ferroviari;
+- c. per il cofinanziamento di provvedimenti in Francia sono concessi contributi a fondo perso.
 
-b.
-
-per il prefinanziamento di provvedimenti in Germania sono concessi mutui
-rimborsabili, a interesse variabile; questi mutui sono contabilizzati nel bilancio corrente del Fondo per i grandi progetti ferroviari;
-
-c.
-
-per il cofinanziamento di provvedimenti in Francia sono concessi contributi a
-fondo perso.
-
-Art. 9
-
-Vigilanza e controllo
+###### Art. 9 Vigilanza e controllo
 
 Il Consiglio federale assicura la vigilanza e il controllo della realizzazione del raccordo RAV.
-Art. 10
 
-Rendiconto
+###### Art. 10 Rendiconto
 
 Il Consiglio federale informa annualmente l’Assemblea federale circa:
-a.
 
-lo stato dei lavori per il raccordo RAV;
+- a. lo stato dei lavori per il raccordo RAV;
+- b. le spese effettive in base al credito d’impegno stanziato;
+- c. l’onere che ne è risultato per la Confederazione e quello previsto per il quinquennio successivo.
 
-b.
+###### Art. 11 Procedura e competenze
 
-le spese effettive in base al credito d’impegno stanziato;
+La procedura e le competenze relative alla pianificazione, alla costruzione e all’esercizio del raccordo RAV in Svizzera sono rette dalla legge del 20 dicembre 1957[^7] sulle ferrovie.
 
-c.
-
-l’onere che ne è risultato per la Confederazione e quello previsto per il quinquennio successivo.
-
-Art. 11
-
-Procedura e competenze
-
-La procedura e le competenze relative alla pianificazione, alla costruzione e all’esercizio del raccordo RAV in Svizzera sono rette dalla legge del 20 dicembre 19576 sulle
-ferrovie.
-
-6
-
-RS 742.101
-
-3
-
-742.140.3
-Art. 12
-
-Ferrovie
-
-Esecuzione
+###### Art. 12 Esecuzione
 
 Il Consiglio federale emana le disposizioni esecutive.
-Art. 13
 
-Referendum ed entrata in vigore
+###### Art. 13 Referendum ed entrata in vigore
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Data dell'entrata in vigore: 1° settembre 20057
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-7
+Data dell’entrata in vigore: 1° settembre 2005[^8]
 
-4
-
-DCF del 24 ago. 2005 (RU 2005 4239).
+[^1]: RS 101
+[^2]: RS 0.742.140.334.97
+[^3]: RS 0.742.140.313.69
+[^4]: FF 2004 3335
+[^5]: RS 742.101
+[^6]: Nuovo testo giusta il n. II 14 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+[^7]: RS 742.101
+[^8]: DCF del 24 ago. 2005 (RU 2005 4239).
