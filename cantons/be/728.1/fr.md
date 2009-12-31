@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107609/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ concernant le remaniement parcellaire de terrains à bâtir, les
 rectifications de limites et les libérations ou transferts de servitudes
 (Décret sur le remaniement parcellaire de terrains à bâtir/DRTB)
 Le Grand Conseil du canton de Berne,
-vu l'article 143, 1er alinéa, lettre d de la loi du 9 juin 1985 sur les constructions (LC)[RSB 721.0] et les
+vu l'article 143, 1er alinéa, lettre d de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0] et les
 articles 19 à 21 de la loi du 4 juin 2008 sur les routes (LR) [RSB 732.11], [Teneur du 4. 6. 2008]
 sur proposition du Conseil-exécutif,
 décrète:
@@ -186,10 +186,10 @@ Art. 15
 
 transmet au bureau du registre foncier et au service compétent de la Direction des travaux publics, des
 transports et de l'énergie [Teneur du 29. 10. 1997] .
-2 Suite à la communication de la décision d'introduction, le conservateur du registre foncier y mentionne
+2 Suite à la communication de la décision d'introduction, le bureau [Teneur du 28. 3. 2006] du registre
 
-l'inclusion des biens-fonds de l'arrondissement de remaniement dans la procédure de remaniement
-parcellaire.
+foncier y mentionne l'inclusion des biens-fonds de l'arrondissement de remaniement dans la procédure de
+remaniement parcellaire.
 3 Il donne connaissance aux participants des mentions les concernant ou bien publie la décision
 
 d'introduction.
@@ -881,8 +881,8 @@ Art. 72
 3.4.1 Fixation des nouvelles limites
 1 Sitôt la décision d'introduction devenue exécutoire, le préfet, avec la participation du géomètre
 
-d'arrondissement compétent et du conservateur du registre foncier, établit le plan de rectification des
-limites, fixe les indemnités et la répartition des frais.
+d'arrondissement compétent et du bureau [Teneur du 28. 3. 2006] du registre foncier, établit le plan de
+rectification des limites, fixe les indemnités et la répartition des frais.
 2 Le plan de rectification des limites doit répondre aux exigences requises pour l'inscription au registre
 
 foncier de la nouvelle situation juridique.
@@ -997,12 +997,15 @@ BL 1993/461; en vigueur dès le 1. 1. 1994
 ROB 94–78; en vigueur dès le 1. 1. 1995
 29.10.1997 O
 ROB 97–100; en vigueur dès le 1. 1. 1998
+28.3.2006 D
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
+(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 10.4.2008 D
-ROB 08–46; D sur l’adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
+ROB 08–46; D sur l'adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
 en vigueur dès le 1. 1. 2009
 4.6.2008 D
-ROB 08–132 (II.); D concernant la procédure d’octroi du permis de construire (DPC); en vigueur dès le 1.
+ROB 08–132 (II.); D concernant la procédure d'octroi du permis de construire (DPC); en vigueur dès le 1.
 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
