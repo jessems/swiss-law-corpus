@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107960/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -63,9 +63,9 @@ Art. 2 [Teneur du 22. 3. 1994]
 de construction et d'aménagement ainsi qu'aux prescriptions d'autres lois applicables dans le cadre de la
 procédure d'octroi du permis de construire, lorsqu'ils ne mettent pas en danger l'ordre public et qu'aucun
 plan d'affectation ne s'y oppose, au sens des articles 36 et 62.
-2 ... [Abrogés le 22. 3. 1994]
+2 ... [Abrogé le 22. 3. 1994]
 
-3 ... [Abrogés le 22. 3. 1994]
+3 ... [Abrogé le 22. 3. 1994]
 
 Art. 2a [Introduit le 22. 3. 1994]
 3. Coordination
@@ -776,10 +776,10 @@ délai d'opposition ou dans le délai indiqué dans l'avis.
 compensation des charges la date de commencement des travaux immédiatement après le relevé du
 gabarit d'implantation ou, pour les projets qui ne nécessitent pas de gabarit d'implantation, sitôt après
 réception de l'avis du maître de l'ouvrage concernant le commencement des travaux.
-3 A la communication doit être joint l'avis qu'une action en compensation des charges peut être introduite
+3 A la communication doit être joint l’avis qu’une action en compensation des charges peut être introduite
 
-dans les trois mois devant le préfet; la décision du préfet est susceptible d'appel au Tribunal administratif.
-[Teneur du 17. 9. 1992]
+dans les trois mois devant la commission d’estimation en matière d’expropriation compétente à raison du
+lieu, dont la décision est susceptible d’appel au Tribunal administratif. [Teneur du 28. 3. 2006]
 4 Le droit à la compensation des charges est périmé
 
 a
@@ -3126,9 +3126,9 @@ ecclésiastiques [Teneur du 29. 10. 1997] ou d'entente avec lui. [Teneur du 23. 
 
 2 La décision portant introduction de la procédure de remaniement est mentionnée au registre foncier. Le
 
-conservateur du registre foncier communique cette opération aux propriétaires fonciers intéressés. Durant
-la procédure de remaniement parcellaire, les modifications juridiques et objectives susceptibles de
-compromettre le remaniement sont interdites.
+bureau [Teneur du 28. 3. 2006] du registre foncier communique cette opération aux propriétaires fonciers
+intéressés. Durant la procédure de remaniement parcellaire, les modifications juridiques et objectives
+susceptibles de compromettre le remaniement sont interdites.
 3 Le remaniement peut être réalisé soit par création d'un syndicat de remaniement, soit d'office, soit de
 
 gré à gré.
@@ -3156,13 +3156,14 @@ publics, des transports et de l'énergie [Teneur du 29. 10. 1997] . [Teneur du 1
 travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] peuvent être attaquées
 conformément aux dispositions de la loi sur la procédure et la juridiction administratives. [Teneur du 17. 9.
 1992]
-5 Les propriétaires concernés peuvent former opposition contre l'estimation de leur bien-fonds, contre la
+5 Les propriétaires concernés peuvent former opposition contre l’estimation de leur bien-fonds, contre la
 
-redistribution et le montant d'éventuelles indemnités de compensation de même que contre la clé de
+redistribution et le montant d’éventuelles indemnités de compensation, de même que contre la clé de
 répartition des frais du remaniement. La commission de remaniement constituée par le syndicat examine
 les oppositions, cherche à concilier les parties, et vide les oppositions encore pendantes. Ses décisions
-sur opposition sont susceptibles de recours [Teneur du 29. 10. 2008] devant le préfet. Les décisions sur
-recours du préfet peuvent être attaquées devant le Tribunal administratif. [Introduit le 17. 9. 1992]
+sur opposition sont susceptibles de recours [Teneur du 29. 10. 2008] devant la commission d’estimation en
+matière d’expropriation compétente à raison du lieu. Les décisions sur recours rendues par cette dernière
+peuvent être attaquées devant le Tribunal administratif. [Teneur du 28. 3. 2006]
 Art. 123
 1.5 Remaniement d'office
 1 Le conseil communal peut ordonner d'office un remaniement parcellaire si la décision d'introduction
@@ -3219,9 +3220,10 @@ intérêt suffisant du propriétaire du fonds dominant le justifie.
 
 2 La procédure est introduite par une décision de libération ou de transfert rendue par le conseil
 
-communal après qu'il a entendu les propriétaires fonciers intéressés. La décision est susceptible de
-recours [Teneur du 29. 10. 2008] devant le préfet. La décision sur recours rendue par ce dernier peut être
-attaquée devant le Tribunal administratif. [Teneur du 17. 9. 1992]
+communal après qu’il a entendu les propriétaires fonciers intéressés. La décision est susceptible de
+recours [Teneur du 29. 10. 2008] devant la commission d’estimation en matière d’expropriation compétente
+à raison du lieu. Les décisions sur recours rendues par cette dernière peuvent être attaquées devant le
+Tribunal administratif. [Teneur du 28. 3. 2006]
 3 Le propriétaire du fonds dominant doit être indemnisé selon les principes de la législation en matière
 
 d'expropriation. Le propriétaire du fonds servant doit verser une contribution correspondant à l'avantage
@@ -3836,6 +3838,10 @@ ROB 05–49; en vigueur dès le 1. 8. 2005
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 28.11.2006 L
 ROB 07–87; en vigueur dès le 1. 1. 2008
 17.6.2007 L

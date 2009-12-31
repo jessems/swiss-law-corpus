@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107960/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -729,10 +729,10 @@ besonderen Frist bei der bezeichneten Behörde anzumelden.
 
 haben, den Baubeginn unmittelbar nach der Schnurgerüstabnahme an, bei Bauvorhaben, die keine
 Schnurgerüstabnahme erfordern, sofort nach Erhalt der Mitteilung des Bauherrn über den Baubeginn.
-3 Der Anzeige ist der Hinweis beizufügen, dass innert drei Monaten beim Regierungsstatthalter Klage auf
+3 Der Anzeige ist der Hinweis beizufügen, dass innert drei Monaten bei der örtlich zuständigen
 
-Lastenausgleich erhoben werden kann; gegen dessen Urteil kann beim Verwaltungsgericht appelliert
-werden. [Fassung vom 17. 9. 1992]
+Enteignungsschätzungskommission Klage auf Lastenausgleich erhoben werden kann; gegen deren
+Entscheid kann beim Verwaltungsgericht appelliert werden. [Fassung vom 28. 3. 2006]
 4 Der Anspruch auf Lastenausgleich ist verwirkt,
 
 a
@@ -980,7 +980,7 @@ Art. 38a [Eingefügt am 28. 1. 2009]
 Verpflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als
 gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem
 Entscheid. Sie verzichtet darauf, wenn die Vereinbarung Mängel nach Artikel 66 des Gesetzes vom 23.
-Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21] aufweist.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21] aufweist.
 2 Vereinbarungen zwischen Gesuchstellerinnen, Gesuchstellern und privaten Organisationen über
 
 finanzielle oder andere Leistungen sind nicht zulässig, soweit diese bestimmt sind für
@@ -3004,10 +3004,10 @@ durch Anordnung der Bau-, Verkehrs- und Energiedirektion auf Antrag der zuständ
 Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] oder im Einvernehmen mit
 dieser. [Fassung vom 23. 6. 1993]
 
-2 Der Einleitungsbeschluss wird im Grundbuch angemerkt. Der Grundbuchverwalter gibt den beteiligten
+2 Der Einleitungsbeschluss wird im Grundbuch angemerkt. Das Grundbuchamt [Fassung vom 28. 3. 2006]
 
-Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind rechtliche oder tatsächliche
-Änderungen, welche die Umlegung beeinträchtigen könnten, untersagt.
+gibt den beteiligten Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind
+rechtliche oder tatsächliche Änderungen, welche die Umlegung beeinträchtigen könnten, untersagt.
 3 Durchgeführt wird die Baulandumlegung im Verfahren durch Vereinbarung, durch Gründung einer
 
 Umlegungsgenossenschaft oder von Amtes wegen.
@@ -3039,10 +3039,12 @@ Verwaltungsrechtspflege [BSG 155.21] angefochten werden. [Fassung vom 17. 9. 199
 
 die Neuzuteilung und allfällige Ausgleichsentschädigungen sowie bezüglich des Kostenverteilers über die
 Umlegungskosten. Der von der Umlegungsgenossenschaft bestellte Umlegungsausschuss prüft die
-Einsprachen, versucht, eine Verständigung herbeizuführen und entscheidet über unerledigte Einsprachen.
-Gegen seinen Einspracheentscheid kann Beschwerde [Fassung vom 29. 10. 2008] beim
-Regierungsstatthalter geführt werden. Der Beschwerdeentscheid des Regierungsstatthalters kann beim
-Verwaltungsgericht angefochten werden. [Eingefügt am 17. 9. 1992]
+Einsprachen, versucht eine Verständigung herbeizuführen, und entscheidet über unerledigte Einsprachen.
+Gegen seinen Einspracheentscheid kann Beschwerde [Fassung vom 29. 10. 2008] bei der örtlich
+zuständigen Enteignungsschätzungskommission geführt werden. Der Beschwerdeentscheid der
+Enteignungsschätzungskommission kann beim Verwaltungsgericht angefochten werden. [Fassung vom 28.
+3. 2006]
+
 Art. 123
 1.5 Durchführung von Amtes wegen
 1 Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Gründung
@@ -3073,6 +3075,7 @@ Art. 125
 2 Auf Antrag der Gemeinde oder eines interessierten Grundeigentümers leitet der Regierungsstatthalter
 
 die Grenzregulierung ein und führt sie durch. [Fassung vom 10. 4. 2008]
+
 3 Gegen die Verfügung des Regierungsstatthalters kann Beschwerde bei der Bau-, Verkehrs- und
 
 Energiedirektion geführt werden. [Fassung vom 10. 4. 2008]
@@ -3098,8 +3101,8 @@ Folge rechtfertigen würde.
 2 Das Verfahren wird vom Gemeinderat nach Anhörung der beteiligten Grundeigentümer durch eine
 
 Ablösungs- oder Verlegungsverfügung eingeleitet. Gegen die Verfügung kann Beschwerde [Fassung vom
-29. 10. 2008] beim Regierungsstatthalter erhoben werden. Dessen Beschwerdeentscheid kann beim
-Verwaltungsgericht angefochten werden. [Fassung vom 17. 9. 1992]
+29. 10. 2008] bei der örtlich zuständigen Enteignungsschätzungskommission erhoben werden. Deren
+Beschwerdeentscheid kann beim Verwaltungsgericht angefochten werden. [Fassung vom 28. 3. 2006]
 3 Der Dienstbarkeitsberechtigte ist nach enteignungsrechtlichen Grundsätzen zu entschädigen. Der
 
 Eigentümer des dienenden Grundstücks hat einen seinem Vorteil entsprechenden Beitrag an die
@@ -3151,8 +3154,8 @@ Enteignungsrecht besteht.
 
 Gesetz zur Ausführung des Vorhabens befugt sind.
 Art. 130
-3. Materielle Enteignung
 
+3. Materielle Enteignung
 3.1 Im allgemeinen
 1 Eigentumsbeschränkungen, wie der dauernde Einbezug eines Grundstücks in eine Zone für öffentliche
 
@@ -3237,7 +3240,6 @@ ersuchen kann.
 3 Unterlässt das Gemeinwesen die rechtzeitige Planungsanzeige oder werden die massgebenden
 
 Vorschriften oder Pläne nicht fristgemäss aufgehoben oder geändert, so gilt die vom Enteignungsrichter
-
 festgelegte Entschädigung als gebundene Ausgabe des pflichtigen Gemeinwesens. Dasselbe gilt für eine
 vom Enteignungsrichter auf Ersuchen des Berechtigten neu bestimmte Enteignungsentschädigung (Abs. 2
 Bst. d).
@@ -3312,8 +3314,8 @@ Verfügung [Fassung vom 10. 4. 2008] .
 Vorbehalt der Appellation an den Präsidenten der zuständigen Abteilung des Verwaltungsgerichtes
 beurteilt. [Fassung vom 17. 9. 1992]
 5. Finanzierung
-Art. 138
 
+Art. 138
 1. Kostentragung; Grundsatz
 1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
 2 Die Kosten der Regionalplanung werden von den Planungsregionen bzw. Regionalkonferenzen
@@ -3397,7 +3399,6 @@ besonderen Vorteil bringen, nach Massgabe dieses Sondervorteils Beiträge zu lei
 3 Reglemente gemäss Absatz 2 bedürfen obligatorisch der Zustimmung der Stimmberechtigten.
 
 Art. 142
-
 4. Ausgleich von Planungsvorteilen
 Die Planungsvorteile werden durch die Steuergesetzgebung erfasst. Ausserdem können sich die
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile verschafft werden,
@@ -3569,8 +3570,8 @@ baupolizeiliche Massnahmen zum Gegenstand haben, werden nach bisherigem Recht zu
 
 dessen Frist später abläuft, andernfalls nach bisherigem Recht.
 Art. 149
-2. Vorschriften und Pläne
 
+2. Vorschriften und Pläne
 2.1 Im allgemeinen
 1 Die aufgrund des bisherigen Rechts geltenden Vorschriften und Pläne der Gemeinden (u. a.
 
@@ -3644,7 +3645,6 @@ Art. 152 [Fassung vom 8. 9. 1999]
 1 Die kantonale Fachstelle bezeichnet in Zusammenarbeit mit der Gemeinde bis zum 31. Dezember 2004
 
 wenigstens für die Bauzone die Baudenkmäler durch Errichtung eines Bauinventars nach Artikel 10d. Mit
-
 Zustimmung der Fachstelle kann das Bauinventar durch die Gemeinde erstellt werden.
 2 Solange die Baudenkmäler weder durch ein Bauinventar (Art. 10d) noch durch Erlass von Plänen und
 
@@ -3695,8 +3695,8 @@ BAG 97–96, in Kraft am 1. 1. 1998
 BAG 97–100, in Kraft am 1. 1. 1998
 8.9.1999 G
 über die Denkmalpflege, BAG 00–123 (Art. 41), in Kraft am 1. 1. 2001
-4.4.2001 G
 
+4.4.2001 G
 BAG 01–65, in Kraft am 1. 11. 2001
 25.3.2002 G
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
@@ -3706,6 +3706,9 @@ BAG 05–49, in Kraft am 1. 8. 2005
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 28.11.2006 G
 BAG 07–87, in Kraft am 1. 1. 2008
 17.6.2007 G
