@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/105868/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -152,25 +152,7 @@ Angaben zur Verfügung zu stellen, welche zur Planung und Auswertung erforderlic
 unterstützte Institutionen entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende
 Aufwand angemessen entschädigt werden.
 Art. 11
-3. Aufgaben der Regierungsstatthalterin oder des Regierungsstatthalters [Fassung vom 6. 2. 2001]
-Die Regierungsstatthalterin oder der Regierungsstatthalter [Fassung vom 6. 2. 2001]
-a
-
-überwacht die Tätigkeit der Gemeinden ihres Amtsbezirkes im Bereiche des öffentlichen
-Gesundheitswesens;
-
-b
-
-... [Aufgehoben am 6. 2. 2001]
-
-c
-
-... [Aufgehoben am 6. 2. 2001]
-
-d
-
-beurteilt die gemäss Abschnitt VI dieses Gesetzes in ihre Kompetenz fallenden Streitigkeiten.
-
+... [Aufgehoben am 28. 3. 2006]
 Art. 12
 4. Aufgaben der Gemeinden
 1 Den Gemeinden obliegt die örtliche Gesundheitspflege und -polizei. Sie erfüllen zudem die Aufgaben,
@@ -223,7 +205,6 @@ Heilmittel herstellt, vertreibt, verschreibt, abgibt oder anwendet.
 
 nach Artikel 15 ausübt.
 Art. 15 [Fassung vom 6. 2. 2001]
-
 2. Berufsausübungsbewilligung
 2.1 Grundsatz
 1 Wer eine Tätigkeit des Gesundheitswesens ausübt, für die aus Gründen der Qualitätssicherung für den
@@ -309,7 +290,6 @@ Betriebsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirekt
 Art. 16a [Eingefügt am 6. 2. 2001]
 3.2 Ausnahmen
 Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer
-
 Betriebsbewilligung nach Spital- oder Fürsorgegesetzgebung oder nach anderen kantonalen oder
 eidgenössischen Spezialbestimmungen sind.
 Art. 16b [Eingefügt am 6. 2. 2001]
@@ -388,13 +368,13 @@ ausgehende Verfolgungsmassnahme unterbrochen.
 
 Handlung dar, gelten allfällige längere Verjährungsfristen des Strafrechts auch für die aufsichtsrechtliche
 Massnahme.
-
 Art. 19 [Fassung vom 6. 2. 2001]
 5. Freie Tätigkeiten
 5.1 Grundsatz und Einschränkungen
 1 Tätigkeiten des Gesundheitswesens, die nach Artikel 15 nicht bewilligungspflichtig sind, können
 
 grundsätzlich frei ausgeübt werden.
+
 2 Dienstleistungserbringende nach Absatz 1 dürfen
 
 a
@@ -457,7 +437,6 @@ Berufsausübungsbewilligung.
 beachten.
 Art. 23 [Fassung vom 6. 2. 2001]
 2. Zuständigkeitsbereich, Weigerung aus Gewissensgründen
-
 1 Die Fachperson darf Leistungen nur anbieten und erbringen, sofern sie über die erforderliche
 
 Ausbildung und Erfahrung verfügt.
@@ -596,7 +575,6 @@ verpflichtet, die Notfallversorgung mit Heilmitteln zu gewährleisten.
 Notfalldienstes zu orientieren. Sie regelt die Organisation des ambulanten Notfalldienstes, wenn diese
 nicht anderweitig sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht.
 Art. 30b [Eingefügt am 6. 2. 2001]
-
 10.2 Ausnahmen
 1 Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen Grundes eine Person auf
 
@@ -605,6 +583,7 @@ Gesuch hin von der Notfalldienstpflicht befreien oder sie von dieser Pflicht aus
 
 genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur
 Sicherstellung der Versorgung notwendig ist.
+
 3 Fachpersonen, die vom Notfalldienst befreit oder ausgeschlossen sind, können zur Leistung einer
 
 Entschädigung herangezogen werden. Die Entschädigung darf höchstens die anteilmässigen Kosten des
@@ -676,6 +655,7 @@ Art. 35 [Fassung vom 6. 2. 2001]
 1 Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person oder an ihrer Stelle die
 
 nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben.
+
 2 Die Entnahme eines Organs zur Sicherung der Diagnose ist möglich, wenn die berechtigten Personen
 
 nichts anderes verfügt haben.
@@ -726,7 +706,6 @@ Gesundheits- und Fürsorgedirektion delegieren.
 III. Rechte und Pflichten der Patientinnen und Patienten [Titel Fassung vom 6. 2. 2001]
 1. Allgemeine Bestimmungen [Titel eingefügt am 6. 2. 2001]
 Art. 39 [Fassung vom 6. 2. 2001]
-
 1. Aufklärung
 1 Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigkeit vollständig,
 
@@ -801,7 +780,6 @@ Art. 40b [Eingefügt am 6. 2. 2001]
 
 Behandlungsmassnahmen sie im Fall ihrer Urteilsunfähigkeit in einer bestimmten Situation erhalten oder
 verweigern will, so hat die Fachperson dies im Rahmen der Rechtsordnung zu beachten.
-
 2 Jede Person kann im Voraus bestimmen, wer im Fall ihrer Urteilsunfähigkeit über die zu treffenden
 
 Massnahmen aufzuklären und anzuhören ist.
@@ -810,6 +788,7 @@ Massnahmen aufzuklären und anzuhören ist.
 davon erhält, dass sie nicht mehr dem aktuellen Willen der Patientin oder des Patienten entsprechen.
 Art. 40c [Eingefügt am 6. 2. 2001]
 4. Ausführungsbestimmungen
+
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Rechte und Pflichten
 der Patientinnen und Patienten.
 2. Medizinische Zwangsmassnahmen [Titel eingefügt am 6. 2. 2001]
@@ -868,7 +847,6 @@ geeigneter Form zu informieren.
 
 Zweck der medizinischen Zwangsmassnahme nicht verunmöglicht wird.
 Art. 41d [Eingefügt am 6. 2. 2001]
-
 5. Rekurs
 Die von der Zwangsmassnahme betroffene oder eine ihr nahe stehende Person kann gegen die
 Anordnung der Zwangsmassnahme innert zehn Tagen bei der Rekurskommission für fürsorgerische
@@ -876,6 +854,7 @@ Freiheitsentziehung schriftlich Rekurs erheben. Das Verfahren richtet sich nach 
 Gesetzes über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen
 Fürsorge.
 Art. 41e [Eingefügt am 6. 2. 2001]
+
 6. Ausführungsbestimmungen
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Anordnung,
 Durchführung und Beendigung der medizinischen Zwangsmassnahmen.
@@ -932,6 +911,7 @@ nach Artikel 19a ausübt.
 
 Art. 48 [Fassung vom 14. 12. 2004]
 2.2 Andere Widerhandlungen
+
 Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit
 Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50
 000 Franken erkannt werden.
@@ -981,7 +961,6 @@ Privatapotheken
 1 Ärzte, welche beim Inkrafttreten dieses Gesetzes eine Privatapotheke führen, für welche die
 
 Voraussetzungen von Artikel 29 Absatz 2 nicht erfüllt sind, sind zu deren Weiterführung während
-
 längstens zehn Jahren berechtigt, sofern die fachlich einwandfreie Führung der Apotheke gewährleistet ist
 und die erforderlichen Einrichtungen vorhanden sind. Sie haben der Gesundheitsdirektion innert eines
 Jahres Meldung zu erstatten.
@@ -993,6 +972,7 @@ der Gesundheitsdirektion einzureichen.
 Gesetzes durch die Eröffnung einer weiteren öffentlichen Apotheke weg, so ist der Arzt ebenfalls zur
 Weiterführung während längstens zehn Jahren berechtigt.
 3. Schlussbestimmungen
+
 Art. 53
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [RRB Nr. 4718 vom 19. Dezember 1984:
@@ -1032,7 +1012,6 @@ BAG 97–3, in Kraft am 1. 2. 1997
 29.10.1997 V
 BAG 97–95, in Kraft am 1. 1. 1998
 9.9.1997 G
-
 über das Fürsorgewesen, BAG 98–12 (II.), in Kraft am 1. 7. 1998
 27.11. 2000 G
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
@@ -1042,6 +1021,7 @@ BAG 01–43, in Kraft am 1. 8. 2001
 BAG 01–83, in Kraft am 1. 1. 2002
 III.
 Übergangsbestimmungen
+
 1. Die für Ärztinnen und Ärzte geltenden Bestimmungen dieses Gesetzes und seiner
 Ausführungserlasse sind auf Tierärztinnen und Tierärzte sinngemäss anwendbar, solange diese
 nicht einer speziellen Gesetzgebung des Kantons oder des Bundes unterstehen.
@@ -1061,6 +1041,9 @@ beschränkte Bewilligungsdauer.
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 28.11.2006 G
 BAG 07–51, in Kraft am 1. 7. 2007
 31.3.2008 G
