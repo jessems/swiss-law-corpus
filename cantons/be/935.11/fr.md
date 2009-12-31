@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99867/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -647,12 +647,14 @@ délivre les autorisations lui impartit un délai d'une année au plus pour l'ac
 3 L’autorité qui délivre les autorisations peut refuser d’impartir un délai selon l’alinéa 2 si un tel délai a déjà
 
 été octroyé pour le même établissement au cours des cinq dernières années. [Teneur du 21. 11. 2007]
+Art. 33 à 36
+... [Abrogés le 10. 4. 2000]
 VII. Surveillance et mesures administratives
 Art. 37
 Surveillance
 1 Les communes surveillent l'observation de la présente loi.
 2 La police cantonale peut être appelée pour certaines tâches.
-3 Les communes et la police cantonale sont soumises à la surveillance du préfet ou de la préfète.
+3 ... [Abrogé le 28. 3. 2006]
 
 Art. 38
 Fermeture
@@ -695,10 +697,10 @@ personne responsable ne remplit qu’insuffisamment ses obligations. [Teneur du 
 décision en cause le prévoit. [Introduit le 21. 11. 2007]
 Art. 39
 Fermeture temporaire
+
 1 La commune [Teneur du 21. 11. 2007] ou les organes de contrôle peuvent ordonner par voie de décision
 
 [Teneur du 21. 11. 2007] la fermeture temporaire d'un établissement s'il y a danger imminent ou que la
-
 tranquillité et l'ordre soient sérieusement troublés.
 2 L’autorité qui délivre les autorisations doit être immédiatement informée. [Teneur du 21. 11. 2007]
 3 Celle-ci lève la mesure ou édicte une décision selon l’article 38 ou 40. [Teneur du 21. 11. 2007]
@@ -784,6 +786,7 @@ Evaluation
 1 La Direction de l'économie publique édicte des directives pour évaluer la redevance d'alcool et fixe le
 
 montant de l'indemnité de perception.
+
 2 Les directives tiennent compte
 
 a
@@ -863,8 +866,8 @@ de restauration.
 3 Au surplus, la loi de coordination du 21 mars 1994 (LCoord) [RSB 724.1] et la loi du 23 mai 1989 sur la
 
 procédure et la juridiction administratives (LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2000]
-Art. 49
 
+Art. 49
 Dispositions pénales
 1 Sera puni d'une amende de 200 [Teneur du 21. 11. 2007] à 20 000 francs quiconque
 
@@ -956,8 +959,8 @@ Validité
 
 Art. 53
 Droit applicable
-Les procédures en cours à l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
 
+Les procédures en cours à l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
 Art. 54
 Fonds de l'hôtellerie et de la restauration
 1 L'avoir du Fonds de l'hôtellerie et de la restauration est transféré au Fonds de l'hôtellerie conformément
@@ -1007,18 +1010,22 @@ Appendice
 ROB 94–37; en vigueur dès le 1. 7. 1994
 Modifications
 29.10.1997 O
+
 ROB 97–94; en vigueur dès le 1. 1. 1998
 10.4.2000 L
-
 ROB 00–74; en vigueur dès le 1. 12. 2000
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
 21.11.2007 L
 ROB 08–51; en vigueur dès le 1. 7. 2008
-29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
-procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 10.9.2008 L
 ROB 09–26 (art. 8); L sur la protection contre le tabagisme passif (LPTP); en vigueur dès le 1. 7. 2009
+29.10.2008 O
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
