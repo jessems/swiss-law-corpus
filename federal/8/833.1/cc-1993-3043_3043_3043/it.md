@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Legge federale del 19 giugno 1992 sull'assicurazione militare (LAM)"
 short: "LAM"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20080801-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.1
 
 (LAM)
-del 19 giugno 1992 (Stato 1° agosto 2008)
+del 19 giugno 1992 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 18 capoverso 2, 20, 22bis capoverso 61 e 34bis della Costituzione
@@ -32,6 +32,30 @@ diritto delle assicurazioni sociali (LPGA) sono applicabili all’assicurazione 
 sempre che la presente legge non preveda espressamente una deroga alla LPGA.
 2 Non sono applicabili al diritto sanitario né alle tariffe (art. 22–27).
 
+RU 1993 3043
+1
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1 LParl –
+RS 171.10).
+2
+[CS 1 3]. A queste disposizioni corrispondono ora gli art. 59 cpv. 5, 60 cpv. 1 e 2,
+61 cpv. 5, 68 cpv. 3 e 117 della Cost. fed. del 18 apr. 1999 (RS 101).
+3
+Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
+in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+4
+FF 1990 III 185
+5
+Introdotto dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1)
+6
+RS 830.1
+
+1
+
+833.1
+
+Assicurazione militare
+
 Capitolo 1a:7 Presupposti della responsabilità della Confederazione
 Sezione 1: Campo d’applicazione
 Art. 1a8
@@ -43,37 +67,6 @@ Persone assicurate
 a.
 
 chiunque compie un servizio militare o un servizio di protezione civile, obligatorio o volontario;
-
-RU 1993 3043
-1
-Testo rettificato dalla Commissione di redazione dell’Ass. fed. (art. 58, cpv. 1 LParl –
-RS 171.10).
-2
-[CS 1 3]. A queste disposizioni corrispondono ora gli art. 59 cpv. 5, 60 cpv. 1 e 2,
-61 cpv. 5, 68 cpv. 3 e 117 della Cost. fed. del 18 apr. 1999 (RS 101).
-3
-Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
-in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
-4
-FF 1990 III 185
-5
-Introdotto dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1)
-6
-RS 830.1
-7
-Originario Cap. 1.
-8
-Originario art. 1.
-9
-Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-
-1
-
-833.1
-
-Assicurazione militare
 
 b.
 
@@ -96,13 +89,17 @@ d.
 chiunque, in virtù di un ordine di marcia o delle sue funzioni ufficiali, partecipa:
 1. ai reclutamenti,
 2. alle visite sanitarie dell’esercito o della protezione civile11,
-3. alle ispezioni dell’armamento e dell’equipaggiamento,
+3. ...12
 4. alle ispezioni o alle stime di animali o cose previste per la requisizione
 a favore dell’esercito o della protezione civile;
 
-e.12 chiunque partecipa quale persona soggetta all’obbligo di leva all’iscrizione e
+e.13 chiunque partecipa quale persona soggetta all’obbligo di leva all’iscrizione e
 all’informazione per il reclutamento, su convocazione del servizio competente;
+f.
 
+7
+8
+9
 10
 11
 12
@@ -110,11 +107,26 @@ all’informazione per il reclutamento, su convocazione del servizio competente;
 
 2
 
-f.
-
 chiunque partecipa, su convocazione del servizio della protezione civile,
 all’iscrizione e all’informazione in previsione della sua incorporazione nella
 protezione civile;
+
+Originario Cap. 1.
+Originario art. 1.
+Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1 LParl –
+RS 171.10).
+Abrogato dal n. 4 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.91).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 3 feb. 1995 sull’esercito e
+sull’amministrazione militare, in vigore dal 1° gen. 1996 (RS 510.10).
+
+Legge federale
+
+833.1
 
 g.
 
@@ -127,23 +139,11 @@ volontaria fuori servizio nella protezione civile,
 esercizi militari e a servizi d’istruzione della protezione civile,
 5. come membro del personale insegnante o ausiliario a corsi e esercizi di
 difesa integrata organizzati dalla Confederazione,
-6. ...13;
-
-Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1 LParl –
-RS 171.10).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 3 feb. 1995 sull’esercito e
-sull’amministrazione militare, in vigore dal 1° gen. 1996 (RS 510.10).
-Abrogato dal n. II dell’O del 17 dic. 1993 (RU 1994 1390; FF 1993 IV 534).
-
-833.1
-
-Legge federale
+6. ...14;
 
 h.
 
-chiunque presta aiuto giusta la legge federale del 23 marzo 196214 sulla
+chiunque presta aiuto giusta la legge federale del 23 marzo 196215 sulla
 protezione civile durante l’intervento di un organismo di protezione;
 
 i.
@@ -168,32 +168,18 @@ m. chiunque, come membro del corpo svizzero per l’aiuto in caso di catastrofi,
 partecipa ad azioni d’aiuto della Confederazione o alla preparazione di
 queste azioni e al riguardo è vincolato alla Confederazione da rapporti di
 servizio di diritto pubblico.
-n.15 chi presta servizio civile;
-o.16 chi, essendovi convocato, partecipa ad un incontro informativo del servizio
+n.16 chi presta servizio civile;
+o.17 chi, essendovi convocato, partecipa ad un incontro informativo del servizio
 civile, a colloqui personali in potenziali istituti d’impiego e alla necessaria
 formazione introduttiva per gli impieghi;
-p.17 chi in seguito ad una convocazione o ad un invito partecipa a visite sanitarie
-del servizio civile, del Corpo svizzero d’aiuto in caso di catastrofe o a quelle
-delle azioni di mantenimento della pace e dei buoni uffici della Confederazione.
-2 Il Consiglio federale, mediante ordinanza, può stabilire in modo più dettagliato la
-
-cerchia delle persone assicurate e le condizioni per la copertura assicurativa.
-Art. 218
-
-Assicurati a titolo professionale
-
-1 Le persone assicurate secondo l’articolo 1a capoverso 1 lettera b (assicurati a titolo
-
-professionale) versano un premio adeguato in contropartita delle prestazioni fornite
-loro dall’assicurazione militare:
 
 14
-
 15
+
 16
 17
-18
 
+Abrogato dal n. II dell’O del 17 dic. 1993 (RU 1994 1390; FF 1993 IV 534).
 [RU 1962 1131, 1964 485 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III,
 1971 751 1461 n. II art. 6 n. 10, 1978 50 266 484, 1985 1649, 1990 1882 appendice n. 7,
 1992 288 all. n. 22, 1993 3043 all. n. 3. RU 1994 2626 art. 71]. Vedi ora la LF del
@@ -202,10 +188,6 @@ Introdotta dal n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in 
 1° ott. 1996 (RS 824.0).
 Introdotta dal n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° ott. 1996 (RS 824.0).
-Introdotta dal n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-Nuovo testo giusta il n. I 13 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° gen. 2006 (RU 2004 1633; FF 2003 4857).
 
 3
 
@@ -213,16 +195,30 @@ in vigore dal 1° gen. 2006 (RU 2004 1633; FF 2003 4857).
 
 Assicurazione militare
 
+p.18 chi in seguito ad una convocazione o ad un invito partecipa a visite sanitarie
+del servizio civile, del Corpo svizzero d’aiuto in caso di catastrofe o a quelle
+delle azioni di mantenimento della pace e dei buoni uffici della Confederazione.
+2 Il Consiglio federale, mediante ordinanza, può stabilire in modo più dettagliato la
+
+cerchia delle persone assicurate e le condizioni per la copertura assicurativa.
+Art. 219
+
+Assicurati a titolo professionale
+
+1 Le persone assicurate secondo l’articolo 1a capoverso 1 lettera b (assicurati a titolo
+
+professionale) versano un premio adeguato in contropartita delle prestazioni fornite
+loro dall’assicurazione militare:
 a.
 
 in luogo dell’assicurazione obbligatoria delle cure medico-sanitarie secondo
-gli articoli 25–31 della legge federale del 18 marzo 199419 sull’assicurazione
+gli articoli 25–31 della legge federale del 18 marzo 199420 sull’assicurazione
 malattie; e
 
 b.
 
 in luogo dell’assicurazione infortuni obbligatoria per gli infortuni non professionali secondo gli articoli 10–33 della legge federale del 20 marzo
-198120 sull’assicurazione contro gli infortuni.
+198121 sull’assicurazione contro gli infortuni.
 
 2 A partire dal pensionamento, gli assicurati a titolo professionale possono conclude-
 
@@ -230,7 +226,7 @@ re un’assicurazione di base presso l’assicurazione militare per le affezioni
 da una malattia o da un infortunio (assicurazione facoltativa di base per pensionati).
 3 Gli assicurati secondo il capoverso 2 hanno diritto alle prestazioni previste negli
 
-articoli 16 e 18a–21.21 Le altre disposizioni della presente legge si applicano per
+articoli 16 e 18a–21.22 Le altre disposizioni della presente legge si applicano per
 analogia all’assicurazione facoltativa di base per pensionati.
 4 Il Consiglio federale stabilisce mediante ordinanza l’importo dei premi che gli
 
@@ -243,11 +239,35 @@ Durata dell’assicurazione
 
 1 L’assicurazione si estende alla durata complessiva delle situazioni e delle attività
 
-menzionate negli articoli 1a e 2.22
-2 L’assicurazione è sospesa durante il periodo in cui l’assicurato esercita un’attività
+menzionate negli articoli 1a e 2.23
 
+18
+19
+20
+21
+22
+23
+
+4
+
+Introdotta dal n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+Nuovo testo giusta il n. I 13 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2006 (RU 2004 1633; FF 2003 4857).
+RS 832.10
+RS 832.20
+Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+
+833.1
+
+Legge federale
+
+2 L’assicurazione è sospesa durante il periodo in cui l’assicurato esercita un’attività
 lucrativa ed è assicurato obbligatoriamente secondo l’articolo 1a della legge federale
-del 20 marzo 198123 sull’assicurazione contro gli infortuni.24
+del 20 marzo 198124 sull’assicurazione contro gli infortuni.25
 3 L’assicurazione comprende anche il percorso di andata e di ritorno, a condizione
 
 che sia effettuato entro un termine ragionevole prima o dopo il servizio.
@@ -258,39 +278,9 @@ Oggetto dell’assicurazione militare
 1 L’assicurazione militare risponde per tutte le affezioni fisiche, mentali o psichiche
 
 dell’assicurato e per le loro conseguenze pecuniarie dirette, conformemente alle
-disposizioni della presente legge.25 A determinate condizioni, risponde anche per
-lesioni dentarie (art. 18a) e per danni materiali (art. 57).26
-
-19
-20
-21
-22
-23
-24
-25
-26
-
-4
-
-RS 832.10
-RS 832.20
-Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 832.20
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
-in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
-Nuovo testo del per. giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio
-2004, in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-
-833.1
-
-Legge federale
-
-2 L’assicurazione militare risponde inoltre per le affezioni derivanti da misure mediche di prevenzione (art. 63 cpv. 3).27
+disposizioni della presente legge.26 A determinate condizioni, risponde anche per
+lesioni dentarie (art. 18a) e per danni materiali (art. 57).27
+2 L’assicurazione militare risponde inoltre per le affezioni derivanti da misure mediche di prevenzione (art. 63 cpv. 3).28
 3 Se l’assicurazione militare risponde interamente o parzialmente per la lesione di un
 organo doppio, la sua responsabilità si estende in egual misura all’affezione
 complessiva nel caso in cui, in seguito, il secondo organo richieda un trattamento o
@@ -318,7 +308,29 @@ decorso durante il servizio.
 3 L’assicurazione militare, se fornisce la prova prevista al capoverso 2 lettera a ma
 
 non quella menzionata al capoverso 2 lettera b, risponde dell’aggravamento dell’affezione. La prova prevista al capoverso 2 lettera b vale anche per il calcolo dell’affezione assicurata.
+
+24
+25
+26
+27
+28
+
+RS 832.20
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
+in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+Nuovo testo del per. giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio
+2004, in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+
+5
+
+833.1
 Art. 6
+
+Assicurazione militare
 
 Accertamento dell’affezione dopo il servizio
 
@@ -337,17 +349,6 @@ militare risponde interamente dell’affezione annunciata per un anno a partire 
 licenziamento dal servizio. In seguito, la responsabilità dell’assicurazione militare è
 disciplinata dalle disposizioni riguardanti le affezioni accertate durante il servizio
 (art. 5).
-
-27
-
-Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-
-5
-
-833.1
-
-Assicurazione militare
 
 Capitolo 2: Prestazioni assicurative
 Sezione 1: Disposizioni generali
@@ -402,6 +403,9 @@ l.
 la rendita di vecchiaia per gli assicurati invalidi (art. 47);
 
 m. le rendite per menomazione dell’integrità (art. 48–50);
+
+6
+
 n.
 
 le rendite per superstiti (art. 51–53 e 55);
@@ -413,6 +417,10 @@ le rendite per coniugi e per orfani in caso di prestazioni previdenziali insuffi
 p.
 
 l’assunzione di danni materiali (art. 57);
+
+833.1
+
+Legge federale
 
 q.
 
@@ -434,7 +442,7 @@ u.
 
 la prevenzione delle affezioni (art. 62);
 
-v.28 l’esame medico e le misure mediche di prevenzione (art. 63).
+v.29 l’esame medico e le misure mediche di prevenzione (art. 63).
 Art. 9
 
 Inizio del diritto alle prestazioni
@@ -442,28 +450,16 @@ Inizio del diritto alle prestazioni
 1 Le prestazioni dell’assicurazione sono dovute a contare dal giorno in cui, secondo
 
 gli accertamenti medici, ha avuto inizio l’affezione o si è prodotto il danno pecuniario, anche se la notificazione è avvenuta più tardi.
-
-28
-
-6
-
-Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-
-833.1
-
-Legge federale
-
-2 In deroga all’articolo 26 capoverso 2 LPGA29, è dovuto un interesse sulle presta-
+2 In deroga all’articolo 26 capoverso 2 LPGA30, è dovuto un interesse sulle presta-
 
 zioni esclusivamente in caso di comportamento dilatorio o illecito dell’assicurazione
-militare.30
+militare.31
 3 Il Consiglio federale emana mediante ordinanza le prescrizioni concernenti i casi
 
 particolari, segnatamente per quanto riguarda la delimitazione nel tempo delle
 prestazioni dell’assicurazione militare rispetto a quelle della truppa, della protezione
 civile, del servizio civile e dell’ordinamento delle indennità per perdita di guadagno
-(IPG).31
+(IPG).32
 Art. 10
 
 Rimborso di prestazioni
@@ -475,24 +471,11 @@ saranno loro rimborsate entro i limiti delle prestazioni dovute.
 2 Se istituti d’assistenza sociale pubblici o privati hanno accordato all’avente diritto,
 
 prima dell’assunzione del caso, sussidi per il mantenimento o qualsiasi altro aiuto a
-carico dell’assicurazione militare, quest’ultima deve, in deroga all’articolo 22 capoverso 2 LPGA32, rimborsare loro interamente o parzialmente tali spese, entro i limiti
-delle prestazioni dovute.33
+carico dell’assicurazione militare, quest’ultima deve, in deroga all’articolo 22 capoverso 2 LPGA33, rimborsare loro interamente o parzialmente tali spese, entro i limiti
+delle prestazioni dovute.34
 3 In questi casi le pretese dell’assicurato nei confronti dell’assicurazione militare si
 
 estinguono nella proporzione delle prestazioni rimborsate da terzi.
-Art. 11
-
-Compensazione34
-
-1 ...35
-2 I crediti basati sulla presente legge possono essere compensati con prestazioni
-
-correnti. Rimane garantito il minimo vitale giusta la legislazione sulla procedura
-d’esecuzione e di fallimento.
-3 Le restituzioni di indennità giornaliere e rendite dell’AVS, dell’AI, dell’assicu-
-
-razione contro gli infortuni, dell’assicurazione contro la disoccupazione, dell’assicurazione malattie e di prestazioni complementari dell’AVS/AI possono essere
-compensate con prestazioni esigibili.36
 
 29
 30
@@ -500,9 +483,9 @@ compensate con prestazioni esigibili.36
 32
 33
 34
-35
-36
 
+Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -511,37 +494,81 @@ Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civi
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+
+7
+
+833.1
+Art. 11
+
+Assicurazione militare
+
+Compensazione35
+
+1 ...36
+2 I crediti basati sulla presente legge possono essere compensati con prestazioni
+
+correnti. Rimane garantito il minimo vitale giusta la legislazione sulla procedura
+d’esecuzione e di fallimento.
+3 Le restituzioni di indennità giornaliere e rendite dell’AVS, dell’AI, dell’assicu-
+
+razione contro gli infortuni, dell’assicurazione contro la disoccupazione, dell’assicurazione malattie e di prestazioni complementari dell’AVS/AI possono essere
+compensate con prestazioni esigibili.37
+Art. 12
+
+Garanzia delle prestazioni
+
+1 ...38
+2 In deroga all’articolo 20 capoverso 1 LPGA39, anche se non vi è dipendenza
+dall’assistenza pubblica, l’assicurazione militare può prendere provvedimenti affinché le sue prestazioni pecuniarie siano impiegate principalmente per il sostentamento dell’assicurato o delle persone alle quali questi deve provvedere.40
+3 ...41
+4 ...42
+
+Art. 1343
+
+Prestazioni pecuniarie in caso di pena detentiva
+(art. 21 cpv. 5 LPGA44)
+
+Se i congiunti dell’assicurato, alla sua morte, avrebbero diritto a una rendita dell’assicurazione, l’indennità giornaliera o la rendita d’invalidità deve essere loro versata,
+interamente o in parte, durante l’esecuzione della pena e della misura, ove, senza
+questa prestazione, verrebbero a trovarsi nel bisogno.
+
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+
+8
+
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali.
 Introdotto dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-
-7
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+RS 830.1
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
 
 833.1
-Art. 12
 
-Assicurazione militare
+Legge federale
 
-Garanzia delle prestazioni
-
-1 ...37
-2 In deroga all’articolo 20 capoverso 1 LPGA38, anche se non vi è dipendenza
-dall’assistenza pubblica, l’assicurazione militare può prendere provvedimenti affinché le sue prestazioni pecuniarie siano impiegate principalmente per il sostentamento dell’assicurato o delle persone alle quali questi deve provvedere.39
-3 ...40
-4 ...41
-
-Art. 1342
-
-Prestazioni pecuniarie in caso di pena detentiva
-(art. 21 cpv. 5 LPGA43)
-
-Se i congiunti dell’assicurato, alla sua morte, avrebbero diritto a una rendita dell’assicurazione, l’indennità giornaliera o la rendita d’invalidità deve essere loro versata,
-interamente o in parte, durante l’esecuzione della pena e della misura, ove, senza
-questa prestazione, verrebbero a trovarsi nel bisogno.
-Art. 14 a 1544
+Art. 14 a 1545
 
 Sezione 2: Prestazioni in natura e rimborso delle spese
 Art. 16
@@ -556,37 +583,6 @@ il suo stato o la sua capacità al guadagno oppure per evitare un ulteriore preg
 possono essere praticate ambulatoriamente, a domicilio, interamente o parzialmente
 in ospedale e include le analisi, i medicamenti e gli altri mezzi e apparecchi necessari per la terapia. La visita e la cura devono essere effettuate con l’ausilio di mezzi e
 metodi la cui efficacia sia riconosciuta.
-
-37
-38
-39
-40
-41
-42
-43
-44
-
-8
-
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 830.1
-Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-
-833.1
-
-Legge federale
-
 3 Se l’assicurazione militare autorizza il trapianto di un organo a favore di un assicu-
 
 rato da parte di un donatore vivente, questi ha diritto a una cura medica e all’indennizzo della perdita di guadagno secondo le disposizioni della presente legge.
@@ -620,52 +616,46 @@ dalla perdita di guadagno. Sono fatti salvi i casi urgenti.
 paziente in un centro d’accertamento. Nelle sue decisioni, tiene equamente conto dei
 desideri dell’assicurato, dei suoi congiunti e delle proposte del medico curante, del
 dentista o del chiropratico.
-Art. 18
-
-Obbligo di sottoporsi a una cura
-
-1 ...45
-2 Sono considerati ragionevolmente esigibili ai sensi dell’articolo 21 capoverso 4 e
-
-dell’articolo 43 capoverso 2 LPGA46, in particolare, i provvedimenti sanitari necessari per scopi diagnostici o che promettono con grande probabilità un miglioramento
-notevole.47
-3 In caso di rifiuto di provvedimenti sanitari ragionevolmente esigibili destinati
-all’accertamento diagnostico, l’assicurazione militare è responsabile unicamente se è
-provato con probabilità preponderante che l’affezione è stata causata o aggravata
-durante il servizio (art. 6).
 45
-46
-47
 
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali.
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 9
 
 833.1
+Art. 18
 
 Assicurazione militare
 
+Obbligo di sottoporsi a una cura
+
+1 ...46
+2 Sono considerati ragionevolmente esigibili ai sensi dell’articolo 21 capoverso 4 e
+
+dell’articolo 43 capoverso 2 LPGA47, in particolare, i provvedimenti sanitari necessari per scopi diagnostici o che promettono con grande probabilità un miglioramento
+notevole.48
+3 In caso di rifiuto di provvedimenti sanitari ragionevolmente esigibili destinati
+all’accertamento diagnostico, l’assicurazione militare è responsabile unicamente se è
+provato con probabilità preponderante che l’affezione è stata causata o aggravata
+durante il servizio (art. 6).
 4 L’assicurato che rifiuta di sottoporsi a provvedimenti sanitari terapeutici ragione-
 
 volmente esigibili ha diritto unicamente alle prestazioni che avrebbero ancora dovuto essergli versate se tali provvedimenti fossero stati applicati.
-5 ...48
+5 ...49
 6 L’assicurazione militare sopporta il rischio di tutti i provvedimenti sanitari.
 
-Art. 18a49
+Art. 18a50
 
 Cure dentarie
 
 1 In caso di lesioni dentarie, l’obbligo di prestazione dell’assicurazione militare si
 
-fonda sull’articolo 31 capoverso 1 della legge federale del 18 marzo 199450
+fonda sull’articolo 31 capoverso 1 della legge federale del 18 marzo 199451
 sull’assicurazione malattie.
 2 L’assicurazione militare assume inoltre i costi delle cure dentarie causate da un
 
-infortunio (art. 4 LPGA51) durante il servizio.
+infortunio (art. 4 LPGA52) durante il servizio.
 Art. 19
 
 Spese di viaggio e di soccorso
@@ -681,9 +671,37 @@ Indennità per cure a domicilio o cure e assegno per grandi invalidi
 
 1 Se l’assicurato è stato autorizzato a effettuare una cura a domicilio o un soggiorno
 
-di cura privato e l’affezione assicurata o la grande invalidità (art. 9 LPGA52) provoca
+di cura privato e l’affezione assicurata o la grande invalidità (art. 9 LPGA53) provoca
+46
+47
+48
+49
+50
+51
+52
+53
+
+10
+
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+RS 830.1
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+Introdotto dal n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+RS 832.10
+RS 830.1
+RS 830.1
+
+833.1
+
+Legge federale
+
 spese supplementari di alloggio, vitto, cura o assistenza, l’assicurazione militare gli
-concede un’indennità.53
+concede un’indennità.54
 2 Il diritto alle indennità si estingue se l’assicurato è ricoverato in uno stabilimento
 
 ospedaliero a carico dell’assicurazione militare, per cui le spese supplementari
@@ -693,15 +711,6 @@ Art. 21
 Mezzi ausiliari
 
 1 L’assicurato ha diritto ai mezzi ausiliari per:
-
-48
-49
-50
-51
-52
-53
-
-10
 
 a.
 
@@ -714,20 +723,6 @@ esercitare un’attività lucrativa o svolgere la propria attività abituale;
 c.
 
 gli studi e la formazione professionale;
-
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-Introdotto dal n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
-dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-RS 832.10
-RS 830.1
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-
-833.1
-
-Legge federale
 
 d.
 
@@ -771,7 +766,18 @@ Qualifica del personale sanitario e degli stabilimenti
 
 1 Secondo la presente legge sono considerati medici, dentisti e farmacisti le persone
 
-titolari del diploma federale. Sono loro parificate le persone che, in base a un certificato scientifico di capacità, sono autorizzate da un Cantone a esercitare la professione di medico o di dentista. I medici, ai quali un Cantone ha concesso l’autorizzazione di gestire una farmacia privata, sono parificati ai farmacisti entro i limiti di
+titolari del diploma federale. Sono loro parificate le persone che, in base a un certificato scientifico di capacità, sono autorizzate da un Cantone a esercitare la profes54
+
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+
+11
+
+833.1
+
+Assicurazione militare
+
+sione di medico o di dentista. I medici, ai quali un Cantone ha concesso l’autorizzazione di gestire una farmacia privata, sono parificati ai farmacisti entro i limiti di
 questa autorizzazione.
 2 Le persone autorizzate da un Cantone a esercitare la chiropratica in virtù di un
 
@@ -787,13 +793,7 @@ Esclusione di personale sanitario o di stabilimenti
 
 Se, per gravi motivi, l’assicurazione militare vuole negare o revocare a una persona
 esercitante una professione sanitaria, a uno stabilimento, a un centro d’accertamento
-o a un laboratorio il diritto di ordinare o di eseguire provvedimenti a scopo diagno11
-
-833.1
-
-Assicurazione militare
-
-stico o terapeutico, di prescrivere o di fornire medicamenti o di fare analisi, il tribunale arbitrale, istituito giusta l’articolo 27, decide in merito all’esclusione e alla
+o a un laboratorio il diritto di ordinare o di eseguire provvedimenti a scopo diagnostico o terapeutico, di prescrivere o di fornire medicamenti o di fare analisi, il tribunale arbitrale, istituito giusta l’articolo 27, decide in merito all’esclusione e alla
 durata della stessa.
 Art. 24
 
@@ -826,6 +826,12 @@ le condizioni richieste.
 menti tariffali di altri rami delle assicurazioni sociali e può dichiararli applicabili.
 Analogamente, disciplina in via d’ordinanza il rimborso agli assicurati degenti in
 uno stabilimento di cura, cui non è applicabile la convenzione tariffale.
+12
+
+833.1
+
+Legge federale
+
 3 In mancanza di convenzione il Consiglio federale emana le necessarie prescrizioni,
 
 previa consultazione delle parti.
@@ -844,22 +850,14 @@ nente di una di queste persone o di uno di questi stabilimenti.
 3 I Cantoni designano il tribunale arbitrale e stabiliscono la procedura. Il tribunale
 
 arbitrale è composto di un presidente neutrale e di una rappresentanza paritetica
-delle parti. Per quanto il caso non sia già stato sottoposto a un organo di concilia-
-
-12
-
-833.1
-
-Legge federale
-
-zione previsto convenzionalmente, il tribunale arbitrale non può essere adito senza
+delle parti. Per quanto il caso non sia già stato sottoposto a un organo di conciliazione previsto convenzionalmente, il tribunale arbitrale non può essere adito senza
 previa procedura di conciliazione.
 4 Le sentenze sono comunicate alle parti per iscritto, con l’indicazione dei motivi e
 dei rimedi giuridici.
 5 Le
 
 sentenze del tribunale arbitrale sono impugnabili con ricorso al Tribunale
-federale secondo la legge del 17 giugno 200554 sul Tribunale federale.55
+federale secondo la legge del 17 giugno 200555 sul Tribunale federale.56
 
 Sezione 4: Indennità giornaliera
 Art. 28
@@ -871,28 +869,14 @@ Diritto e calcolo
 un’indennità giornaliera.
 2 In caso di incapacità totale al lavoro l’indennità giornaliera corrisponde all’80 per
 
-cento del guadagno assicurato.56 In caso di incapacità parziale al lavoro l’indennità
+cento del guadagno assicurato.57 In caso di incapacità parziale al lavoro l’indennità
 giornaliera è ridotta proporzionalmente.
-3 In deroga all’articolo 6 LPGA57, il grado dell’incapacità al lavoro è determinato
+3 In deroga all’articolo 6 LPGA58, il grado dell’incapacità al lavoro è determinato
 generalmente dal rapporto fra il guadagno che l’assicurato può ancora ragionevolmente conseguire e il guadagno che avrebbe ottenuto nella professione o nelle
-funzioni esercitate senza l’affezione da cui è stato colpito.58 Se una persona svolge
+funzioni esercitate senza l’affezione da cui è stato colpito.59 Se una persona svolge
 esclusivamente o in parte compiti domestici o educativi, il grado d’incapacità è pure
 determinato in funzione dell’impedimento nello svolgere questi compiti.
-4 È assicurato il guadagno che sarebbe stato conseguito durante il periodo dell’in-
 
-capacità al lavoro se non fosse insorta l’affezione assicurata. Per stabilire l’importo
-massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale parte
-dall’importo valido all’entrata in vigore della presente legge e lo adegua, contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evoluzione dell’indice dei salari nominali determinato dall’Ufficio federale competente59.
-5 Il Consiglio federale emana, mediante ordinanza, prescrizioni più precise sulla
-
-determinazione del guadagno assicurato nel caso di lavoro il cui valore pecuniario
-può essere solo stimato.
-6 In
-
-caso di disoccupazione, l’indennità giornaliera corrisponde all’indennità
-dell’assicurazione contro la disoccupazione.
-
-54
 55
 56
 57
@@ -907,14 +891,26 @@ in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 13
 
 833.1
 
 Assicurazione militare
+
+4 È assicurato il guadagno che sarebbe stato conseguito durante il periodo dell’in-
+
+capacità al lavoro se non fosse insorta l’affezione assicurata. Per stabilire l’importo
+massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale parte
+dall’importo valido all’entrata in vigore della presente legge e lo adegua, contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evoluzione dell’indice dei salari nominali determinato dall’Ufficio federale competente60.
+5 Il Consiglio federale emana, mediante ordinanza, prescrizioni più precise sulla
+
+determinazione del guadagno assicurato nel caso di lavoro il cui valore pecuniario
+può essere solo stimato.
+6 In
+
+caso di disoccupazione, l’indennità giornaliera corrisponde all’indennità
+dell’assicurazione contro la disoccupazione.
 
 7 Se l’assicurato maggiorenne segue una formazione o un perfezionamento profes-
 
@@ -927,9 +923,9 @@ Art. 29
 Versamento e contributi alle assicurazioni sociali
 
 1 L’indennità giornaliera è generalmente pagata alla fine di ogni mese.
-2 In deroga all’articolo 19 capoverso 2 LPGA60, l’indennità giornaliera può essere
+2 In deroga all’articolo 19 capoverso 2 LPGA61, l’indennità giornaliera può essere
 
-integralmente versata al datore di lavoro a favore del salariato.61 L’indennità giornaliera è versata direttamente agli indipendenti, alle persone senza attività lucrativa e ai
+integralmente versata al datore di lavoro a favore del salariato.62 L’indennità giornaliera è versata direttamente agli indipendenti, alle persone senza attività lucrativa e ai
 disoccupati.
 3 Sull’indennità giornaliera devono essere pagati contributi:
 
@@ -947,31 +943,23 @@ al regime delle indennità per perdita di guadagno;
 
 d.
 
-se del caso, all’assicurazione contro la disoccupazione.62
+se del caso, all’assicurazione contro la disoccupazione.63
 
-3bis I contributi sono interamente a carico dell’assicurazione militare.63
+3bis I contributi sono interamente a carico dell’assicurazione militare.64
 4 Il Consiglio federale disciplina in via di ordinanza i dettagli e la procedura di
 
 riscossione dei contributi alle assicurazioni sociali. Può dispensare determinate
 categorie di persone dall’obbligo di pagare i contributi e prevedere che, per brevi
-periodi, si rinunci a tale obbligo. Può prevedere un disciplinamento particolare per il
-versamento delle indennità giornaliere agli agenti della Confederazione.
-Art. 30
-
-Indennità per ritardo nella formazione professionale
-
-Se la sua formazione professionale subisce un ritardo di almeno sei mesi a causa
-dell’affezione assicurata, quando l’assicurato è in grado di riprenderla l’assicurazione militare gli accorda un’indennità per il ritardo subìto nell’intraprendere la vita
-attiva. Quest’indennità ammonta annualmente al 10 per cento del guadagno annuo
-massimo assicurato. Il periodo in cui sono versate le indennità giornaliere o le rendite per la riformazione professionale giusta gli articoli 28 capoverso 7 o 37 capoverso 3 è dedotto al momento di calcolare la durata del ritardo.
-
 60
 61
 62
 63
+64
 
 14
 
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -984,7 +972,17 @@ dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 
 Legge federale
 
-Art. 3164
+periodi, si rinunci a tale obbligo. Può prevedere un disciplinamento particolare per il
+versamento delle indennità giornaliere agli agenti della Confederazione.
+Art. 30
+
+Indennità per ritardo nella formazione professionale
+
+Se la sua formazione professionale subisce un ritardo di almeno sei mesi a causa
+dell’affezione assicurata, quando l’assicurato è in grado di riprenderla l’assicurazione militare gli accorda un’indennità per il ritardo subìto nell’intraprendere la vita
+attiva. Quest’indennità ammonta annualmente al 10 per cento del guadagno annuo
+massimo assicurato. Il periodo in cui sono versate le indennità giornaliere o le rendite per la riformazione professionale giusta gli articoli 28 capoverso 7 o 37 capoverso 3 è dedotto al momento di calcolare la durata del ritardo.
+Art. 3165
 
 Deduzione in caso di ricovero e mantenimento a spese
 dell’assicurazione militare
@@ -1016,15 +1014,29 @@ Diritto alle prestazioni
 
 1 Gli
 
-assicurati invalidi o direttamente minacciati da invalidità (art. 8 LPGA65)
+assicurati invalidi o direttamente minacciati da invalidità (art. 8 LPGA66)
 hanno diritto ai provvedimenti d’integrazione necessari e adeguati per conservare o
+
+65
+66
+
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
+
+15
+
+833.1
+
+Assicurazione militare
+
 per migliorare la rimanente capacità al guadagno (art. 7 LPGA) o l’integrazione
-sociale.66 I provvedimenti d’integrazione sono di regola eseguiti in Svizzera.
+sociale.67 I provvedimenti d’integrazione sono di regola eseguiti in Svizzera.
 2 In caso di provvedimenti d’integrazione per conservare o migliorare la capacità al
 
 guadagno, occorre tener conto della durata complessiva di lavoro che ci si può
 attendere dall’assicurato.
-3 ...67
+3 ...68
 
 Art. 34
 
@@ -1034,32 +1046,13 @@ Provvedimenti d’integrazione e di assistenza ulteriore
 
 provvedimenti d’integrazione consistono, prescindendo dalla cura medica
 (art. 16) e dai mezzi ausiliari (art. 21), nell’organizzazione e nel finanziamento di
-
-64
-65
-66
-67
-
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-
-15
-
-833.1
-
-Assicurazione militare
-
 provvedimenti di natura professionale (art. 35–39) e d’integrazione sociale e nel
 risarcimento di una eventuale perdita di guadagno durante l’attuazione dei provvedimenti. Il risarcimento è operato in forma di indennità giornaliera (art. 28) o di rendita (art. 40–42).
+
 2 L’assistenza ulteriore consiste, segnatamente, in prestazioni pecuniarie comple-
 
 mentari fino a concorrenza dell’importo di una indennità giornaliera per sei mesi
-(art. 28), se l’assicurato non può, senza propria colpa, utilizzare la sua capacità lavorativa. Sono computate le prestazioni secondo la legge del 25 giugno 198268
+(art. 28), se l’assicurato non può, senza propria colpa, utilizzare la sua capacità lavorativa. Sono computate le prestazioni secondo la legge del 25 giugno 198269
 sull’assicurazione contro la disoccupazione.
 Art. 35
 
@@ -1078,6 +1071,12 @@ l’affezione cagiona notevoli spese supplementari per la prima formazione profe
 attitudini.
 2 Sono parificati alla prima formazione professionale:
 
+67
+68
+69
+
+16
+
 a.
 
 la preparazione a un lavoro ausiliario o un’attività in un laboratorio protetto;
@@ -1091,6 +1090,15 @@ c.
 
 il perfezionamento professionale, in quanto possa migliorare sostanzialmente
 la capacità al guadagno.
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+RS 837.0
+
+833.1
+
+Legge federale
 
 Art. 37
 
@@ -1108,16 +1116,6 @@ all’invalidità.
 colare le spese per le tasse scolastiche, i sussidi didattici, gli attrezzi e gli abiti
 professionali, il vitto e l’alloggio fuori domicilio, i viaggi e la perdita di guadagno.
 Quest’ultima è risarcita mediante l’indennità giornaliera o una rendita di riformazione.
-68
-
-16
-
-RS 837.0
-
-833.1
-
-Legge federale
-
 Art. 38
 
 Aiuto in capitale
@@ -1160,6 +1158,12 @@ di lavoro dovuto all’invalidità.
 rimborso delle spese supplementari, causate dall’invalidità, per recarsi al lavoro o
 tornare dal medesimo ovvero per l’esercizio della professione.
 
+17
+
+833.1
+
+Assicurazione militare
+
 Sezione 6: Rendita d’invalidità
 Art. 40
 
@@ -1170,35 +1174,18 @@ Diritto e calcolo
 zione della cura non v’è da aspettarsi un sensibile miglioramento dello stato di salute
 dell’assicurato e se l’affezione, dopo l’integrazione ragionevolmente esigibile, causa
 un pregiudizio presumibilmente permanente o di lunga durata della capacità al
-guadagno (invalidità, art. 8 LPGA69).70
+guadagno (invalidità, art. 8 LPGA70).71
 2 Nel caso di invalidità totale, la rendita annua d’invalidità corrisponde all’80 per
-cento del guadagno annuo assicurato.71 Nel caso di invalidità parziale, la rendita è
+cento del guadagno annuo assicurato.72 Nel caso di invalidità parziale, la rendita è
 ridotta proporzionalmente.
 3È
 
 assicurato il guadagno annuo che sarebbe stato presumibilmente conseguito
-durante il periodo d’invalidità se non fosse insorta l’affezione assicurata. Per stabili-
-
-69
-70
-71
-
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-
-17
-
-833.1
-
-Assicurazione militare
-
-re l’importo massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale
+durante il periodo d’invalidità se non fosse insorta l’affezione assicurata. Per stabilire l’importo massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale
 parte dall’importo valido all’entrata in vigore della presente legge e lo adegua,
-contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evoluzione dell’indice dei salari nominali determinato dall’Ufficio federale competente.72
-4 ...73
+contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evoluzione dell’indice dei salari nominali determinato dall’Ufficio federale competente.73
+
+4 ...74
 5 Il Consiglio federale può emanare, mediante ordinanza, prescrizioni più precise
 
 sulla valutazione del guadagno annuo presumibile di cui l’assicurato è privato nel
@@ -1220,11 +1207,33 @@ l’avrebbe presumibilmente conseguito se non fosse stato colpito dall’affezio
 3 Se la rendita è stabilita retroattivamente, sono determinanti, per questo periodo
 
 intermedio, le condizioni di guadagno corrispondenti.
-4 Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la
 
+70
+71
+72
+73
+74
+
+18
+
+RS 830.1
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+
+833.1
+
+Legge federale
+
+4 Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la
 rendita continua ad essere calcolata, sino all’estinzione, sul guadagno annuo presumibile di cui l’assicurato è stato privato. Solo se le probabilità di realizzazione sono
 elevate, le nuove ipotesi di guadagno nell’ambito di una revisione della rendita (art. 17
-LPGA74) possono essere considerate.75
+LPGA75) possono essere considerate.76
 5 Se le spese di vitto e di alloggio sono a carico dell’assicurazione militare, è ammissibile una deduzione giusta l’articolo 31.
 
 Art. 42
@@ -1233,33 +1242,13 @@ Diritto in caso di ripresa delle cure mediche
 
 Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro,
 durante questo periodo la rendita è aumentata o sostituita da un’indennità giornaliera.
-
-72
-73
-74
-75
-
-18
-
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-RS 830.1
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-
-833.1
-
-Legge federale
-
 Art. 43
 
 Adeguamento all’evoluzione dei prezzi e dei salari
 
 1 In via di ordinanza, il Consiglio federale adegua integralmente all’indice dei salari
 
-nominali determinato dal Segretariato di Stato dell’economia (SECO)76 le rendite
+nominali determinato dalla Segreteria di Stato dell’economia (SECO)77 le rendite
 accordate per una durata indeterminata agli assicurati che non hanno ancora raggiunto l’età dell’AVS, come anche ai coniugi e agli orfani dei defunti che, al momento
 dell’adeguamento, non avevano ancora raggiunto l’età AVS.
 2 Tutte le altre rendite concesse per una durata indeterminata devono essere adeguate
@@ -1272,7 +1261,7 @@ guadagno annuo determinante la rendita. Ha luogo simultaneamente all’adeguamen
 
 segnatamente sull’anno determinante e sull’adeguamento delle rendite temporanee e
 delle nuove rendite.
-Art. 44 e 4577
+Art. 44 e 4578
 Art. 46
 
 Riscatto della rendita
@@ -1283,7 +1272,26 @@ le, se il grado d’invalidità non supera il 10 per cento.
 2 Negli altri casi, la rendita è riscattata completamente o parzialmente soltanto su
 
 richiesta dell’assicurato. La richiesta è soddisfatta se appare giustificata in base
-all’apprezzamento medico e alla situazione personale, economica e sociale dell’assicurato. Una rendita può essere riscattata segnatamente per acquistare una proprietà
+all’apprezzamento medico e alla situazione personale, economica e sociale dell’assi75
+76
+77
+78
+
+RS 830.1
+Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali.
+
+19
+
+833.1
+
+Assicurazione militare
+
+curato. Una rendita può essere riscattata segnatamente per acquistare una proprietà
 immobiliare che serva da abitazione all’assicurato.
 3 L’assicurato la cui rendita è stata riscattata può chiedere, nel caso di un ulteriore
 
@@ -1303,22 +1311,8 @@ Rendita di vecchiaia per gli assicurati invalidi
 lidità concessagli per un periodo indeterminato è pagata come rendita di vecchiaia ed
 è calcolata in base alla metà del guadagno annuo determinante la rendita (art. 28
 cpv. 4).
-
-76
-77
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali.
-
-19
-
-833.1
-
-Assicurazione militare
-
-2 In deroga all’articolo 17 capoverso 1 LPGA78, è esclusa la revisione della rendita
-di vecchiaia in seguito a una modifica del grado d’invalidità.79
+2 In deroga all’articolo 17 capoverso 1 LPGA79, è esclusa la revisione della rendita
+di vecchiaia in seguito a una modifica del grado d’invalidità.80
 
 Sezione 7: Rendita per menomazione dell’integrità
 Art. 48
@@ -1327,7 +1321,7 @@ Presupposti e inizio del diritto
 
 1 L’assicurato colpito da una rilevante e durevole menomazione dell’integrità fisica,
 
-mentale o psichica ha diritto a una rendita per menomazione dell’integrità.80
+mentale o psichica ha diritto a una rendita per menomazione dell’integrità.81
 2 La rendita per menomazione dell’integrità è dovuta a partire dal termine della cura
 
 medica o qualora la continuazione della cura non lasci presumere un miglioramento
@@ -1349,20 +1343,6 @@ menomazione dell’integrità del 50 per cento.
 3 La rendita per menomazione dell’integrità è concessa per una durata indeterminata.
 
 In generale è riscattata.
-4 L’importo
-
-annuo che serve da base per il calcolo delle rendite ammonta a
-20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza,
-all’evoluzione dei prezzi.81
-
-Art. 50
-
-Revisione
-
-Nel caso di un successivo rilevante aumento della menomazione dell’integrità,
-l’assicurato può domandare una rendita suppletiva per menomazione dell’integrità.
-
-78
 79
 80
 81
@@ -1374,12 +1354,22 @@ Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte gene
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1)
 Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
 in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
-Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 
 833.1
 
 Legge federale
+
+4 L’importo
+
+annuo che serve da base per il calcolo delle rendite ammonta a
+20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza,
+all’evoluzione dei prezzi.82
+Art. 50
+
+Revisione
+
+Nel caso di un successivo rilevante aumento della menomazione dell’integrità,
+l’assicurato può domandare una rendita suppletiva per menomazione dell’integrità.
 
 Sezione 8: Rendite per superstiti
 Art. 51
@@ -1406,7 +1396,7 @@ calcolo della rendita per superstiti è determinante il guadagno annuo che servi
 base al calcolo della rendita d’invalidità. Se un assicurato che non beneficiava di una
 rendita d’invalidità o di vecchiaia dell’assicurazione militare muore dopo aver
 raggiunto l’età che dà diritto all’AVS, non sussiste nessun diritto a una rendita per
-superstiti.82
+superstiti.83
 5 Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la
 rendita continua ad essere calcolata, sino all’estinzione, sul guadagno annuo presumibile di cui l’assicurato è stato privato.
 
@@ -1420,6 +1410,20 @@ decesso dell’assicurato. La rendita è vitalizia, fatto salvo il capoverso 2.
 2 Se il coniuge superstite si risposa, il diritto alla rendita rimane sospeso per la durata
 
 del nuovo matrimonio.
+82
+83
+
+Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo del per. giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio
+2004, in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+
+21
+
+833.1
+
+Assicurazione militare
+
 3 La rendita per coniugi ammonta al 40 per cento del guadagno annuo assicurato del
 
 defunto.
@@ -1429,18 +1433,7 @@ momento del decesso, era tenuto a pagargli gli alimenti. La rendita corrisponde 
 alimenti di cui il superstite è privato ed ammonta al massimo al 20 per cento del
 guadagno annuo assicurato del defunto. È pagata soltanto per il periodo durante il
 quale il defunto sarebbe stato tenuto a pagare gli alimenti.
-
-82
-
-Nuovo testo del per. giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio
-2004, in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-
-21
-
-833.1
 Art. 53
-
-Assicurazione militare
 
 Rendite per orfani
 
@@ -1487,6 +1480,12 @@ guadagno annuo assicurato del defunto.
 3 Nel caso di modificazione rilevante della situazione economica dell’avente diritto,
 
 la rendita può essere rideterminata o soppressa d’ufficio o su domanda.
+22
+
+833.1
+
+Legge federale
+
 Art. 56
 
 Concorso di rendite per superstiti
@@ -1497,12 +1496,6 @@ l’importo del guadagno annuo assicurato del defunto.
 2 Se successivamente una rendita si estingue, le altre vengono aumentate proporzio-
 
 nalmente sino all’importo massimo.
-
-22
-
-833.1
-
-Legge federale
 
 Sezione 9: Altre prestazioni
 Art. 57
@@ -1550,22 +1543,19 @@ Prevenzione delle affezioni
 1 L’assicurazione militare promuove e sostiene i provvedimenti intesi a prevenire
 
 affezioni.
-2 Collabora con gli organi competenti, in particolare con quelli dell’esercito e della
-
-protezione civile.83
-3 Può partecipare alle spese dei provvedimenti intesi a prevenire le affezioni.
-
-83
-
-Nuovo testo giusta il n. II dell’O del 17 dic. 1993, in vigore dal 1° lug. 1994
-(RU 1994 1390 1391; FF 1993 IV 534).
 
 23
 
 833.1
-Art. 6384
 
 Assicurazione militare
+
+2 Collabora con gli organi competenti, in particolare con quelli dell’esercito e della
+
+protezione civile.84
+3 Può partecipare alle spese dei provvedimenti intesi a prevenire le affezioni.
+
+Art. 6385
 
 Visite mediche e misure mediche di prevenzione
 
@@ -1594,27 +1584,26 @@ Le prestazioni dell’assicurazione militare sono ridotte adeguatamente, se l’
 assicurata è imputabile solo parzialmente agli influssi subiti durante il servizio.
 Art. 65
 
-Riduzione in seguito ad affezione cagionata intenzionalmente85
+Riduzione in seguito ad affezione cagionata intenzionalmente86
 
-1 Se le prestazioni sono ridotte in virtù dell’articolo 21 capoverso 1 LPGA86, l’in-
+1 Se le prestazioni sono ridotte in virtù dell’articolo 21 capoverso 1 LPGA87, l’in-
 
 dennità giornaliera e le rendite d’invalidità o per superstiti possono essere ridotte, in
 deroga all’articolo 21 capoversi 1–3 LPGA, al massimo di un terzo se e fintanto che
-il coniuge o i figli hanno diritto al mantenimento.87
-2 ...88
-3 La decisione sulla riduzione o sul rifiuto di prestazioni deve tener conto di tutte le
-
-circostanze del caso, in particolare del grado di colpa e della situazione economica
-dell’avente diritto.
+il coniuge o i figli hanno diritto al mantenimento.88
+2 ...89
 
 84
 85
 86
 87
 88
+89
 
 24
 
+Nuovo testo giusta il n. II dell’O del 17 dic. 1993, in vigore dal 1° lug. 1994
+(RU 1994 1390 1391; FF 1993 IV 534).
 Nuovo testo giusta il n. 11 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° ott. 1996 (RS 824.0).
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -1629,11 +1618,15 @@ assicurazioni sociali.
 
 Legge federale
 
+3 La decisione sulla riduzione o sul rifiuto di prestazioni deve tener conto di tutte le
+
+circostanze del caso, in particolare del grado di colpa e della situazione economica
+dell’avente diritto.
 Art. 66
 
 Prestazioni sottoposte a riduzione
 
-La riduzione delle prestazioni assicurative prevista nella presente legge e nell’articolo 21 LPGA89 concerne:90
+La riduzione delle prestazioni assicurative prevista nella presente legge e nell’articolo 21 LPGA90 concerne:91
 a.
 
 l’indennità giornaliera (art. 28);
@@ -1682,25 +1675,24 @@ m. il diritto al trattamento di lesioni dentarie.
 
 Capitolo 3: Rapporti con terzi
 Sezione 1: Surrogazione
-Art. 6791
+Art. 6792
 
 Principi
 
 1 In caso di surrogazione dell’assicurazione militare si applicano gli articoli 72–75
 
-LPGA92.
+LPGA93.
 2 Nel caso di danno causato nell’ambito dell’attività di servizio di militari, personale
 
 federale, persone soggette all’obbligo di prestare servizio di protezione civile o
 persone soggette all’obbligo di prestare servizio civile, è fatta salva, in deroga agli
 articoli 72–75 LPGA, la surrogazione di altri organi federali secondo le disposizioni
-speciali.93
-
-89
+speciali.94
 90
 91
 92
 93
+94
 
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -1708,8 +1700,8 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
 
 25
 
@@ -1717,16 +1709,16 @@ Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore
 
 Assicurazione militare
 
-Art. 68 e 6994
+Art. 68 e 6995
 Art. 70
 
 Organi doppi
 
 Se, nel caso di lesione di organi doppi, l’intero danno è a carico dell’assicurazione
-militare giusta l’articolo 4 capoverso 3, quest’ultima subentra nei diritti dell’assicurato e dei suoi superstiti, rispetto a un’assicurazione contro gli infortuni o un’assicurazione contro le malattie, per la lesione del secondo organo. È fatto salvo il disciplinamento sul regresso verso terzi di cui agli articoli 72–75 LPGA95.96
+militare giusta l’articolo 4 capoverso 3, quest’ultima subentra nei diritti dell’assicurato e dei suoi superstiti, rispetto a un’assicurazione contro gli infortuni o un’assicurazione contro le malattie, per la lesione del secondo organo. È fatto salvo il disciplinamento sul regresso verso terzi di cui agli articoli 72–75 LPGA96.97
 
 Sezione 2: Rapporto con altre assicurazioni
-Art. 7197
+Art. 7198
 
 Coordinamento
 
@@ -1739,38 +1731,37 @@ assicurato (art. 3 cpv. 1).
 2 La stessa norma è applicabile ai mezzi ausiliari e ai provvedimenti d’integrazione,
 
 come anche al diritto alle indennità giornaliere nel caso di incapacità al lavoro.
-Art. 72 a 7498
-Art. 7599
+Art. 72 a 7499
+Art. 75100
 
 Assicurazione contro le malattie
 
 Nel caso di concorso di indennità giornaliere conformemente alla presente legge con
-prestazioni secondo la legge federale del 18 marzo 1994100 sull’assicurazione malattie, le indennità dell’assicurazione militare sono poziori.
-Art. 76101
+prestazioni secondo la legge federale del 18 marzo 1994101 sull’assicurazione malattie, le indennità dell’assicurazione militare sono poziori.
+Art. 76102
 
 Assicurazione contro gli infortuni
 
 Se un assicurato ha diritto a prestazioni dell’assicurazione militare e dell’assicurazione contro gli infortuni, ogni assicuratore versa una frazione delle rendite, delle
-94
+95
 
 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali.
-95
-RS 830.1
 96
+RS 830.1
+97
 Nuovo testo del per. giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-97
+98
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1)
-98
+99
 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali.
-99
-Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+100 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-100 RS 832.10
-101 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+101 RS 832.10
+102 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 26
@@ -1780,30 +1771,30 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Legge federale
 
 indennità per menomazione dell’integrità e per grande invalidità, nonché – in deroga
-all’articolo 65 lettera a LPGA102 – per spese funerarie corrispondente alla parte
+all’articolo 65 lettera a LPGA103 – per spese funerarie corrispondente alla parte
 dell’intero danno a suo carico. Tutte le altre prestazioni incombono esclusivamente
 all’assicuratore tenuto direttamente a fornirle secondo la legislazione applicabile.
-Art. 77103
+Art. 77104
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 In caso di concorso di una rendita di vecchiaia per gli assicurati invalidi (art. 47) e di
-una rendita AVS, non vi è, in deroga all’articolo 69 LPGA104, alcuna riduzione per
+una rendita AVS, non vi è, in deroga all’articolo 69 LPGA105, alcuna riduzione per
 sovraindennizzo.
 Art. 78
 
 Assicurazione contro la disoccupazione
 
-Nel caso di concorso di prestazioni previste dalla presente legge e dalla legge federale sulla disoccupazione del 25 giugno 1982105 sono per principio poziori quelle
+Nel caso di concorso di prestazioni previste dalla presente legge e dalla legge federale sulla disoccupazione del 25 giugno 1982106 sono per principio poziori quelle
 dell’assicurazione militare. Resta riservato il computo dell’indennità giornaliera
 dell’assicurazione contro la disoccupazione, secondo l’articolo 34 capoverso 2.
-Art. 79106
+Art. 79107
 
 Previdenza professionale
 
 Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insufficienti
 giusta l’articolo 54 non possono esser computate qualora siano dovute prestazioni
-conformemente alla legge federale del 25 giugno 1982107 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità. Nel caso di concorso di prestazioni
+conformemente alla legge federale del 25 giugno 1982108 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità. Nel caso di concorso di prestazioni
 previste dalla presente legge e dalla legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, sono di principio
 poziori quelle dell’assicurazione militare. Le rendite per coniugi e per orfani in caso
 di prestazioni previdenziali insufficienti giusta l’articolo 54 non possono essere
@@ -1821,12 +1812,12 @@ assicuratore, quest’ultimo deve rimborsare l’importo di cui è stato sgravat
 però a concorrenza dei suoi obblighi contrattuali o legali.
 2 Nel caso di responsabilità soltanto parziale dell’assicurazione militare o dell’assicurazione contro le malattie o gli infortuni private, l’assicurazione sgravata a torto
 
-102
 103
 104
 105
 106
 107
+108
 
 RS 830.1
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -1852,22 +1843,23 @@ contrattuali o legali.
 stazioni.
 
 Capitolo 4:
-Organizzazione, amministrazione, finanziamento e responsabilità108
+Organizzazione, amministrazione, finanziamento e responsabilità109
 Art. 81
 
 Organizzazione e amministrazione
 
 1 L’assicurazione militare è gestita dall’Ufficio federale dell’assicurazione milita-
 
-re.109
+re.110
 2 Il Consiglio federale può trasferire la gestione dell’assicurazione militare all’Isti-
 
-tuto nazionale svizzero di assicurazione contro gli infortuni (INSAI).110
+tuto nazionale svizzero di assicurazione contro gli infortuni (INSAI).111
 3 Per adempiere i loro compiti legali, i partecipanti all’esercizio dell’assicurazione
 
-militare sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della legge federale del 20 dicembre 1946111
-sull’assicurazione per la vecchiaia e per i superstiti.112
-Art. 82113
+militare sono autorizzati a utilizzare sistematicamente il numero d’assicurato
+dell’AVS conformemente alle disposizioni della legge federale del 20 dicembre
+1946112 sull’assicurazione per la vecchiaia e per i superstiti.113
+Art. 82114
 
 Finanziamento
 
@@ -1882,13 +1874,13 @@ dai premi degli assicurati e dai proventi del regresso.
 
 3 Gli importi rimborsati all’INSAI non sono soggetti all’imposta sul valore aggiunto.
 
-108
 109
 110
-
 111
+
 112
 113
+114
 
 28
 
@@ -1910,23 +1902,23 @@ FF 2004 2493).
 
 Legge federale
 
-Art. 82a114
+Art. 82a115
 
 Responsabilità per danni
 
-1 Le domande di risarcimento conformemente all’articolo 78 LPGA115 devono essere
+1 Le domande di risarcimento conformemente all’articolo 78 LPGA116 devono essere
 
 fatte valere dinanzi all’assicurazione militare; quest’ultima statuisce mediante decisione.
 2 Se
 
 l’assicurazione militare è gestita dall’INSAI, le domande di risarcimento
 conformemente all’articolo 78 LPGA devono essere fatte valere presso l’INSAI, che
-pronuncia con decisione formale.116
+pronuncia con decisione formale.117
 
 Capitolo 5:
 Disposizioni speciali relative alla procedura e all’amministrazione
-della giustizia117
-Sezione 1: Obbligo speciale di notificazione118
+della giustizia118
+Sezione 1: Obbligo speciale di notificazione119
 Art. 83
 
 Obbligo di notificazione dell’avente diritto
@@ -1943,21 +1935,21 @@ preponderante, l’affezione è stata causata o aggravata durante il servizio (a
 zio a un medico, un dentista o un chiropratico. Fintanto che non ha ricevuto questa
 notificazione, l’assicurazione militare non è tenuta ad entrare nel merito di una
 domanda.
-3 ...119
+3 ...120
 4 Le prestazioni possono essere ridotte in modo corrispondente nella misura in cui la
 
 violazione intenzionale dell’obbligo di notificazione della persona che pretende
-prestazioni conformemente ai capoversi 1 e 2 come pure all’articolo 31 LPGA120
-cagioni spese supplementari all’assicurazione militare.121
-114
+prestazioni conformemente ai capoversi 1 e 2 come pure all’articolo 31 LPGA121
+cagioni spese supplementari all’assicurazione militare.122
 115
 116
-
 117
+
 118
 119
 120
 121
+122
 
 Introdotto dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -1989,8 +1981,8 @@ affezione e servizio militare. In particolare, deve notificare il caso quando lo
 il paziente o i congiunti di quest’ultimo. Se omette di adempiere a questo obbligo, il
 medico, il dentista o il chiropratico risponde delle conseguenze.
 
-Sezione 2: Particolarità relative alla procedura122
-Art. 85 a 87123
+Sezione 2: Particolarità relative alla procedura123
+Art. 85 a 87124
 Art. 86
 
 Accertamento dei fatti
@@ -2015,23 +2007,23 @@ gravi, rifiutarle.
 4 Con la concessione di un adeguato periodo di riflessione, il richiedente dev’essere
 
 espressamente avvertito delle conseguenze giuridiche dei suoi atti.
-Art. 88124
+Art. 88125
 
 Audizione di testimoni
 
 L’assicurazione militare può ordinare a terzi soggetti all’obbligo di notificare la
 deposizione di una testimonianza formale e la produzione di documenti. Questo vale
 anche se la persona che pretende prestazioni non ha dato l’autorizzazione di cui
-all’articolo 28 capoverso 3 LPGA125.
-122
+all’articolo 28 capoverso 3 LPGA126.
+123
 
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-123 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+124 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
-124 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+125 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-125 RS 830.1
+126 RS 830.1
 
 30
 
@@ -2039,10 +2031,10 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 Legge federale
 
-Art. 89 a 92126
-Art. 93127
+Art. 89 a 92127
+Art. 93128
 
-Perizia (art. 44 LPGA128)
+Perizia (art. 44 LPGA129)
 
 Se l’assicurazione militare e il richiedente o i suoi congiunti non possono accordarsi
 sulla scelta del perito, l’assicurazione militare emana una decisione incidentale
@@ -2055,14 +2047,14 @@ L’assicurazione militare prende, sino alla fine dell’accertamento, i provved
 necessari per il trattamento adeguato, l’osservazione e il controllo del richiedente. Al
 riguardo, essa tiene adeguatamente conto dei desideri del richiedente, se necessario
 dei suoi congiunti, come anche della proposta del medico curante.
-Art. 94a129
+Art. 94a130
 
 Trattamento di dati personali
 
 Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne
 l’esecuzione, possono trattare o far trattare dati personali, compresi dati degni di
 particolare protezione e profili della personalità, di cui necessitano per adempiere i
-compiti conferiti loro dalla presente legge, segnatamente per:130
+compiti conferiti loro dalla presente legge, segnatamente per:131
 a.
 
 stabilire il diritto alle prestazioni, nonché per calcolarle, versarle e coordinarle con quelle di altre assicurazioni sociali;
@@ -2079,11 +2071,10 @@ d.
 
 allestire statistiche;
 
-e.131 assegnare o verificare il numero d’assicurato dell’AVS.
-Art. 94b132
-Art. 95133
+e.132 assegnare o verificare il numero d’assicurato dell’AVS.
+Art. 94b133
+Art. 95134
 
-126
 127
 128
 129
@@ -2091,6 +2082,7 @@ Art. 95133
 131
 132
 133
+134
 
 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
@@ -2104,7 +2096,7 @@ dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 Introdotta dal n. 13 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Abrogato dal
-n. I dell’O dell’Ass. fed. del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
+n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
 Abrogato dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
 
@@ -2114,41 +2106,41 @@ assicurazioni sociali (RS 830.1).
 
 Assicurazione militare
 
-Art. 95a134
+Art. 95a135
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
 
 di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono
-comunicare i dati, in deroga all’articolo 33 LPGA135:136
+comunicare i dati, in deroga all’articolo 33 LPGA136:137
 a.
 
 agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32
 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge federale;
 
-abis.137agli organi di un’altra assicurazione sociale per assegnare o verificare il
+abis.138agli organi di un’altra assicurazione sociale per assegnare o verificare il
 numero d’assicurato dell’AVS;
 
-134
 135
 136
 137
 138
 139
+140
 
 32
 
 b.
 
 alle autorità incaricate dell’esecuzione della legge federale del 12 giugno
-1959138 sulla tassa d’esenzione dall’obbligo militare, conformemente
+1959139 sulla tassa d’esenzione dall’obbligo militare, conformemente
 all’articolo 24 di tale legge;
 
 c.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992139 sulla statistica federale;
+9 ottobre 1992140 sulla statistica federale;
 
 d.
 
@@ -2202,31 +2194,31 @@ Legge federale
 833.1
 
 ai tribunali militari, conformemente all’articolo 18 della procedura
-penale militare del 23 marzo 1979140,
+penale militare del 23 marzo 1979141,
 agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
-legge federale dell’11 aprile 1889141 sulla esecuzione e sul fallimento,
+legge federale dell’11 aprile 1889142 sulla esecuzione e sul fallimento,
 alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi
-in materia fiscale.142
+in materia fiscale.143
 
-2 ...143
+2 ...144
 3 In
 
 deroga all’articolo 33 LPGA, i dati possono altresì essere comunicati alle
 competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo
-19 della legge federale del 13 ottobre 1965144 sull’imposta preventiva.145
+19 della legge federale del 13 ottobre 1965145 sull’imposta preventiva.146
 
 4 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applica-
 
 zione della presente legge possono essere pubblicati. L’anonimato degli assicurati
-dev’essere garantito.146
+dev’essere garantito.147
 5 In deroga all’articolo 33 LPGA, i dati personali relativi ad affezioni comparse
 
 durante il servizio possono eccezionalmente essere comunicati a terzi se è necessario
 per evitare un pericolo per la vita o la salute. Gli interessi privati preponderanti
-devono rimanere tutelati.147
+devono rimanere tutelati.148
 6 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
 
-terzi alle condizioni seguenti:148
+terzi alle condizioni seguenti:149
 a.
 
 per i dati non personali: se la comunicazione è giustificata da un interesse
@@ -2247,7 +2239,6 @@ della persona interessata.
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-140
 141
 142
 143
@@ -2256,35 +2247,42 @@ dispendio di lavoro.
 146
 147
 148
+149
 
 RS 322.1
 RS 281.1
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-Abrogato dal n. I dell’O dell’Ass. fed. del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
+Abrogato dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
 RS 642.21
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU
+2002 3453 3470; FF 2002 715).
 
 33
 
 833.1
-Art. 95b149
 
 Assicurazione militare
 
-Accesso al Sistema di gestione del personale dell’esercito
+Art. 95b150
 
-L’assicurazione militare può accedere mediante procedura di richiamo ai dati del
-Sistema di gestione del personale dell’esercito previsto nell’articolo 146 capoverso 3
-della legge militare del 3 febbraio 1995150, necessari per l’adempimento dei compiti
-legali, segnatamente per verificare il diritto alle prestazioni.
+Accesso mediante procedura di richiamo
+
+L’assicurazione militare ha accesso mediante procedura di richiamo se ciò è necessario per l’adempimento dei compiti legali, ai dati personali:
+a.
+
+del Sistema di gestione del personale dell’esercito;
+
+b.
+
+del Sistema d’informazione medica dell’esercito.
+
 Art. 96 a 103151
 
 Sezione 3:152 Particolarità relative al contenzioso
@@ -2305,8 +2303,8 @@ Sezione 1: Esecuzione
 Art. 108
 Il Consiglio federale emana le disposizioni esecutive.
 
-149
 150
+
 151
 152
 153
@@ -2315,9 +2313,9 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 34
 
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2765; FF 2000 205).
-RS 510.10
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Nuovo testo
+giusta il n. 4 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore
+dal 1° gen. 2010 (RS 510.91).
 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -2325,7 +2323,8 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Abrogato dal n. 112 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, con effetto dal 1° gen. 2007 (RS 173.32).
 RS 830.1
-Abrogato dal n. 112 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 112 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 833.1
 
