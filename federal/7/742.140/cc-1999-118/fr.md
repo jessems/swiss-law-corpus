@@ -4,24 +4,22 @@ sr: "742.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/118"
 title: "Ordonnance de l'Assemblée fédérale du 9 octobre 1998 portant règlement du fonds pour les grands projets ferroviaires"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20050101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance de l'Assemblée fédérale
+Ordonnance de l’Assemblée fédérale
 portant règlement du fonds pour les grands projets
 ferroviaires1
 
 742.140
 
-du 9 octobre 1998 (Etat le 28 juin 2005)
+du 9 octobre 1998 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 23 des dispositions transitoires de la constitution2,
-vu le message du Conseil fédéral du 1er décembre 19973,
-vu le message du Conseil fédéral du 8 septembre 2004 relatif aux modifications
-du financement des projets FTP (notamment annexes 2 et 3)4,5
+vu l’art. 196, ch. 3, al. 3, de la Constitution2,
+vu le message du Conseil fédéral du 1er décembre 19973,4
 arrête:
 Art. 1
 
@@ -37,7 +35,7 @@ règle les procédures présidant à son financement et à l’attribution des m
 
 sur les finances de la Confé-
 
-dération6 sont applicables subsidiairement.
+dération5 sont applicables subsidiairement.
 Art. 2
 
 Composition et structure
@@ -57,39 +55,40 @@ remboursements des engagements liés à la réalisation et au financement des
 projets, des intérêts passifs sur ces engagements et des amortissements des
 actifs.
 
+3 Le bilan comprend l’ensemble des actifs et des engagements liés à la réalisation et
+
+au financement des projets.
 RO 1999 775
 1
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 17 juin 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
 1er janv. 2005 (RO 2005 2517; FF 2004 4977).
 2
-Cette disposition correspond à l’art. 196, ch. 3, de la Constitution du 18 avril 1999
-(RS 101).
+RS 101
 3
 FF 1998 261
 4
-FF 2004 4977
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 1169; FF 2007 7217).
 5
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 17 juin 2005, en vigueur depuis le
-1er janv. 2005 (RO 2005 2517; FF 2004 4977).
-6
-RS 611.0
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
+LF du 7 oct. 2005 (RS 611.0).
 
 1
 
 742.140
+Art. 3
 
 Chemins de fer
-
-3 Le bilan comprend l’ensemble des actifs et des engagements liés à la réalisation et
-
-au financement des projets.
-Art. 3
 
 Procédure de prélèvement
 
 1 L’Assemblée fédérale fixe chaque année par un arrêté fédéral simple, en même
 
-temps que l’arrêté fédéral concernant le budget de la Confédération, les moyens financiers consacrés aux différents projets.
+temps que l’arrêté fédéral concernant le budget de la Confédération, les moyens
+financiers consacrés aux différents projets.
 2 Elle approuve un crédit de paiement pour chaque projet; pour la nouvelle ligne fer-
 
 roviaire à travers les Alpes, elle approuve cinq crédits de paiement destinés respectivement:
@@ -127,7 +126,7 @@ Art. 4
 Procédure d’attribution
 
 Dans le cadre des compétences définies à l’art. 23, al. 2, des dispositions transitoires
-de la constitution fédérale7 et sur la base d’une planification financière garantissant
+de la constitution fédérale6 et sur la base d’une planification financière garantissant
 la couverture des coûts des projets, le Conseil fédéral décide périodiquement dans
 quelle mesure les différents moyens financiers prévus sont versés au fonds.
 Art. 5
@@ -135,13 +134,13 @@ Art. 5
 Participation financière de tiers aux projets
 
 Lorsque le Conseil fédéral détermine les modalités organisationnelles et financières
-permettant la participation directe d’organismes privés ou d’organisations internationales aux projets, la solution retenue ne doit pas conduire à un dépassement de la
-limite d’endettement fixée à l’art. 23, al. 2, let. d, des dispositions transitoires de la
-constitution fédérale8, ni à un accroissement des risques financiers pouvant avoir un
-impact ultérieur sur les comptes de la Confédération.
+permettant la participation directe d’organismes privés ou d’organisations internationales aux projets, la solution retenue ne doit pas conduire à un dépassement de
+la limite d’endettement fixée à l’art. 23, al. 2, let. d, des dispositions transitoires de
+la constitution fédérale7, ni à un accroissement des risques financiers pouvant avoir
+un impact ultérieur sur les comptes de la Confédération.
 
+6
 7
-8
 
 2
 
@@ -150,7 +149,7 @@ impact ultérieur sur les comptes de la Confédération.
 
 Règlement du fonds pour les grands projets ferroviaires
 
-Art. 69
+Art. 68
 
 742.140
 
@@ -167,12 +166,16 @@ situation. L’Assemblée fédérale décide des adaptations nécessaires du pla
 maximal. Pour ce faire, elle tient compte des impératifs techniques, de l’évolution
 des coûts, du calendrier et de la nécessité des projets, mais aussi de l’endettement
 général de la Confédération. Le plafond des avances ne peut pas être augmenté pour
-réaliser de nouveaux projets ou parties de projet. Les avances cumulées sont indexées jusqu’à la fin de 2010.
-3 Les avances sont entièrement remboursables. A partir de 2015, au moins 50 % des
+réaliser de nouveaux projets ou parties de projet. Les avances cumulées sont
+indexées jusqu’à la fin de 2010.
+3 Les avances sont entièrement remboursables. Après la mise en service commer-
 
-apports au fonds affectés au titre de l’art. 196, ch. 3, al. 2, let. b et e, de la Constitution devront être inscrits au budget et dans la planification financière du fonds afin
-de rembourser les avances. Les dispositions relatives aux remboursements ne peuvent pas être assouplies pour réaliser de nouveaux projets ou parties de projet. Cette
-règle s’applique jusqu’à ce que l’ensemble des avances ait été remboursé.
+ciale du tunnel de base du Saint-Gothard, 50 % au moins des apports au fonds
+affecté au titre de l’art. 196, ch. 3, al. 2, let. b et e, de la Constitution devront être
+inscrits au budget et dans la planification financière du fonds afin de rembourser les
+avances. La disposition relative aux remboursements ne peut être assouplie pour
+réaliser de nouveaux projets ou parties de projet. Cette règle s’applique jusqu’à ce
+que l’ensemble des avances ait été remboursé. 9
 4 En cas de retards de construction ou d’autres événements imprévisibles, le Conseil
 
 fédéral peut prolonger de deux ans au plus les délais mentionnés aux al. 2 et 3. Les
@@ -195,25 +198,32 @@ Approbation des comptes et planification financière
 1 Le Conseil fédéral soumet chaque année les comptes du fonds à l’approbation de
 
 l’Assemblée fédérale.
-2 Il établit une planification financière sur quatre ans. Il en informe l’Assemblée fé-
+2 Il établit une planification financière sur trois ans. Il en informe l’Assemblée
 
-dérale parallèlement au budget.
-Art. 9
+fédérale parallèlement au budget.10
 
-Clôture du fonds
-
-Les comptes du fonds sont définitivement clos une fois que les travaux de construction des différents projets ont été terminés et que toutes les avances ont été complètement rémunérées et remboursées.
+8
 9
+10
 
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 17 juin 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
 1er janv. 2005 (RO 2005 2517; FF 2004 4977).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 1169; FF 2007 7217).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 1169; FF 2007 7217).
 
 3
 
 742.140
-Art. 10
+Art. 9
 
 Chemins de fer
+
+Clôture du fonds
+
+Les comptes du fonds sont définitivement clos une fois que les travaux de construction des différents projets ont été terminés et que toutes les avances ont été complètement rémunérées et remboursées.
+Art. 10
 
 Traitement comptable des investissements déjà réalisés
 
@@ -224,33 +234,33 @@ contributions à fonds perdu pour les tunnels de base et en prêts conditionnell
 remboursables à intérêt variable pour les autres projets. De plus, les prêts conditionnellement remboursables à intérêt variable accordés pour le raccordement de la
 Suisse orientale à l’axe du Saint-Gothard sont transformés, à hauteur de 25 % de la
 somme des investissements effectués entre 1998 et 2004, en contributions à fonds
-perdu. Ils restent inscrits dans les comptes du fonds.10
+perdu. Ils restent inscrits dans les comptes du fonds.11
 2 La transformation des prêts est comptabilisée dans le compte capital de la Confédé-
 
 ration.
-Art. 1111
+Art. 1112
 
 Référendum, entrée en vigueur et durée de validité
 
-1 Le présent arrêté12, qui est de portée générale, n’est pas sujet au référendum en ver-
+1 Le présent arrêté13, qui est de portée générale, n’est pas sujet au référendum en
 
-tu de l’art. 23, al. 3, des dispositions transitoires de la constitution.
-2 Il13 entre en vigueur en même temps que l’arrêté fédéral du 20 mars 1998 relatif à
-la réalisation et au financement des projets d’infrastructure des transports publics14,
+vertu de l’art. 23, al. 3, des dispositions transitoires de la constitution.
+2 Il14 entre en vigueur en même temps que l’arrêté fédéral du 20 mars 1998 relatif à
+la réalisation et au financement des projets d’infrastructure des transports publics15,
 avec effet rétroactif au 1er janvier 1998, et reste en vigueur aussi longtemps que ce
 dernier.
 
-10
 11
 12
 13
 14
+15
 
 4
 
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 17 juin 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
 1er janv. 2005 (RO 2005 2517; FF 2004 4977).
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 17 juin 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
 1er janv. 2005 (RO 2005 2517; FF 2004 4977).
 Modifié en «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. – RS 101).
 Modifié en «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. – RS 101).
