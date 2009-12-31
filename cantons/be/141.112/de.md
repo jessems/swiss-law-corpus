@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128885/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ an die Gemeinden weiter.
 
 Meldung der Resultate zu prüfen, ob die Gemeinden an Abstimmungstagen mit mehreren Vorlagen oder
 bei Wahlen die Stimmausschüsse entsprechend erweitern.
-3 Der Regierungsstatthalter meldet das Abstimmungs- oder Wahlergebnis des Amtsbezirkes so rasch als
+3 Der Regierungsstatthalter meldet das Abstimmungs- oder Wahlergebnis des Verwaltungskreises
 
-möglich der Staatskanzlei.
+[Fassung vom 14. 10. 2009] so rasch als möglich der Staatskanzlei.
 4 Über Unregelmässigkeiten oder Verzögerungen bei der Ausmittlung der Ergebnisse erstattet der
 
 Regierungsstatthalter der Staatskanzlei Bericht.
@@ -500,15 +500,19 @@ Vorzeitige Ausmittlung
 1 Die Gemeinden mit über 1000 Stimmberechtigten können die Urnen am Wahl- bzw. Abstimmungstag für
 
 die Ausmittlung der Ergebnisse um 8 Uhr öffnen. [Fassung vom 14. 9. 2005]
-2 Für den Wahl- bzw. Abstimmungstag [Fassung vom 14. 9. 2005] sind leere, versiegelte Urnen
+2 Gemeinden mit über 5000 Stimmberechtigten können die Urnen am Vortag des Wahl- bzw.
 
-aufzustellen. [Eingefügt am 16. 10. 1985]
-3 Die vorzeitige Ausmittlung muss in einem vom Stimmlokal [Fassung vom 14. 9. 2005] getrennten Raum
+Abstimmungstages für die Ausmittlung der Ergebnisse von 08.00 bis 18.00 Uhr öffnen. [Fassung vom 14.
+10. 2009]
+3 Für den Wahl- bzw. Abstimmungstag [Fassung vom 14. 9. 2005] sind leere, versiegelte Urnen
 
-stattfinden. [Entspricht dem bisherigen Absatz 2]
-4 Es dürfen keine Ergebnisse aus der vorzeitigen Ausmittlung bekanntgegeben werden. [Entspricht dem
+aufzustellen. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3]
+4 Die vorzeitige Ausmittlung muss in einem vom Stimmlokal [Fassung vom 14. 9. 2005] getrennten Raum
 
-bisherigen Absatz 3]
+stattfinden. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3]
+5 Die Ergebnisse der vorzeitigen Ausmittlung gemäss den Absätzen 1 und 2 sind geheim zu halten.
+
+[Fassung vom 14. 10. 2009]
 
 5. Aufgaben und Befugnisse der Staatskanzlei
 Art. 44
@@ -521,11 +525,11 @@ Abstimmungsergebnisse.
 Gemeinderat zurück. Die Staatskanzlei kann, wenn sie es als geboten erachtet, die Stimm- und Wahlzettel
 eines Abstimmungskreises nachzählen und mangelhafte Protokolle selber berichtigen. Sie kann dazu
 Vertreter der Gemeinde beiziehen. Die Kosten der Nachzählung können, wenn diese zu einer Berichtigung
+
 führt, der Gemeinde auferlegt werden.
 3 Gestützt auf die Bereinigung und Zusammenstellung der Protokolle erstattet die Staatskanzlei dem
 
 Regierungsrat Bericht über die Abstimmungs- oder Wahlergebnisse.
-
 6. Erwahrung und Veröffentlichung der Ergebnisse
 Art. 45
 Erwahrung
@@ -604,6 +608,7 @@ eigenhändige Unterschrift fehlt. [Eingefügt am 3. 9. 1997]
 3 Die Amtsstelle gibt auf jeder Liste oder in der Gesamtbescheinigung die Anzahl der gültigen und
 
 ungültigen Unterschriften an.
+
 Art. 48
 Gesamtbescheinigung
 1 Die Gesamtbescheinigung muss enthalten:
@@ -646,47 +651,51 @@ Die Regierungsstatthalterämter veröffentlichen spätestens fünf Wochen vor Ab
 gemäss Artikel 77c Absatz 1 Buchstaben a und b des Gesetzes über die politischen Rechte [BSG 141.1] in
 den Amtsanzeigern die Bedingungen zur Teilnahme am Versand des Werbematerials.
 Art. 51a [Fassung vom 3. 9. 1997]
-2. Wahl der Kreis- und Bezirksbehörden [Fassung vom 3. 9. 1997]
+2. Wahl der Kreisbehörden [Fassung vom 14. 10 .2009]
 Sobald die Durchführung eines öffentlichen Wahlganges feststeht, veröffentlicht das zuständige
 Regierungsstatthalteramt die Bedingungen in den Amtsanzeigern.
 Art. 51b [Fassung vom 3. 9. 1997]
 Koordination
-1 Die Regierungsstatthalterämter koordinieren in ihrem Amtsbezirk den Versand des Werbematerials.
+1 Die Regierungsstatthalterämter koordinieren in ihrem Verwaltungskreis den Versand des
+
+Werbematerials. Sie bestimmen insbesondere eine oder mehrere Versandstellen. [Fassung vom 14. 10.
+2009]
 2 Sie nehmen die Anmeldungen der Beteiligten entgegen.
 3 Sie teilen den Beteiligten alle notwendigen Angaben mit.
 
 8.2 Durchführung [Titel Fassung vom 3. 9. 1997]
-Art. 52 [Fassung vom 3. 9. 1997]
-Zentrale Versände [Fassung vom 3. 9. 1997]
-1 In den Amtsbezirken werden für die Nationalrats- und Grossratswahlen sowie für die Wahl des
+Art. 52 [Fassung vom 14. 10. 2009]
+Zentrale Versände
+1 Der Kanton vergütet den Gemeinden die Mehrkosten für Porti, die sich infolge des höheren Gewichts
 
-Bernjurassischen Rats zentrale Versände durchgeführt. Absatz 2 bleibt vorbehalten. [Fassung vom 2. 11.
-2005]
-2 Im Amtsbezirk Bern können die Versände durch die Gemeinden durchgeführt werden. In den anderen
+durch das Wahlwerbematerial ergeben.
+2 Die Staatskanzlei legt die anteilsmässige Abgeltung pro stimmberechtigte Person fest. Die Abrechnung
 
-Amtsbezirken können Gemeinden mit über 20 000 Stimmberechtigten vom zentralen Versand
-ausgenommen werden.
+erfolgt nach den Wahlen; massgebend sind die Anzahl Stimmberechtigter zum Zeitpunkt der Wahlen und
+das Gewicht des Wahlmaterials.
 Art. 52a [Eingefügt am 17. 5. 1995]
+
 Auslandschweizerinnen und Auslandschweizer
 1 Die Gemeinden können den Versand des Werbematerials an Stimmberechtigte mit Wohnsitz im Ausland
 
 auf diejenigen Personen beschränken, welche das Werbematerial schriftlich angefordert haben.
-
 2 Gemeinden, welche die Zustellung einschränken wollen, stellen den Auslandschweizerinnen und
 
 Auslandschweizern rechtzeitig eine entsprechende Bestellkarte zu.
 8.3 Finanzierung [Titel Fassung vom 3. 9. 1997]
-Art. 53 [Eingefügt am 17. 4. 1991]
+Art. 53 [Fassung vom 14. 10. 2009]
 Festlegung der Staatsbeiträge
-Der Regierungsrat legt jährlich den Staatsbeitrag an die Kosten der Gemeinden fest.
-Art. 54 [Fassung vom 3. 9. 1997]
-Meldung des Aufwandes
-Die Regierungsstatthalterämter melden der Staatskanzlei innert vier Wochen nach den Wahlen das
-Gewicht des Werbematerials und die Zahl der versandten Sendungen.
-Art. 55 [Fassung vom 3. 9. 1997]
-Überweisung der Staatsbeiträge
-Die Staatskanzlei überweist den Regierungsstatthalterämtern bzw. den Gemeinden die Staatsbeiträge
-spätestens zwei Monate nach den Wahlen.
+1 Der Kanton vergütet den Gemeinden die Mehrkosten für Porti, die sich infolge des höheren Gewichts
+
+durch das Wahlwerbematerial ergeben.
+2 Die Staatskanzlei legt die anteilsmässige Abgeltung pro stimmberechtigte Person fest. Die Abrechnung
+
+erfolgt nach den Wahlen; massgebend sind die Anzahl Stimmberechtigter zum Zeitpunkt der Wahlen und
+das Gewicht des Wahlmaterials.
+Art. 54
+... [Aufgehoben am 14. 10. 2009]
+Art. 55
+... [Aufgehoben am 14. 10. 2009]
 9. Schlussbestimmungen [Titel Fassung vom 17. 4. 1991; entspricht dem bisherigen Titel 8.]
 Art. 56 [Fassung vom 17. 4. 1991; entspricht dem bisherigen Art. 50]
 Inkraftsetzung
@@ -713,10 +722,10 @@ GS 1985/370, in Kraft am 1. 1. 1986
 GS 1991/95, in Kraft am 1. 7. 1991
 16.12.1992 V
 GS 1992/527, in Kraft am 1. 1. 1993
+
 12.10.1994 V
 BAG 94–101, in Kraft am 1. 1. 1995
 24.8.1994 V
-
 über die Wahl der Zivilstandsbeamtinnen und Zivilstandsbeamten, BAG 94–84 (Art. 12), in Kraft am 1. 1.
 1994
 17.5.1995 V
@@ -733,3 +742,5 @@ BAG 05–108, in Kraft am 1. 1. 2006
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–115, in Kraft am 1. 1. 2010
