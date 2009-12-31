@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/129806/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -189,9 +189,9 @@ Les rapports, études et expertises sont diffusés dans la mesure où aucun int�
 prépondérant ne s'oppose à leur publication.
 Art. 21
 6. Services d'information
-1 Il incombe à l'Office d'information [Teneur du 18. 10. 1995] de fournir au public l'information adaptée aux
+1 Il incombe au service compétent de la Chancellerie d'Etat [Teneur du 31. 3. 2009] de fournir au public
 
-besoins des médias sur les activités des autorités cantonales.
+l'information adaptée aux besoins des médias sur les activités des autorités cantonales.
 2 La législation peut prévoir des services d'information officiels spécifiques pour des secteurs déterminés.
 
 Art. 22
@@ -332,8 +332,8 @@ Art. 32
 1. Canton
 1 Les journalistes qui suivent régulièrement les affaires bernoises peuvent prétendre à être accrédités par
 
-l'Office d'information [Teneur du 18. 10. 1995] .
-2 La Chancellerie d'Etat peut, sur proposition de l'Office d'information [Teneur du 18. 10. 1995] et après
+le service compétent de la Chancellerie d'Etat [Teneur du 31. 3. 2009] .
+2 La Chancellerie d'Etat peut, sur proposition du service compétent [Teneur du 31. 3. 2009] et après
 
 audition des organisations professionnelles de journalistes, retirer l'accréditation d'un ou d'une journaliste
 pour une durée limitée si celui-ci ou celle-ci s'est procuré des informations au mépris des règles
@@ -397,3 +397,5 @@ ROB 95–83 (art. 19); O sur l'organisation et les tâches de la Chancellerie d'
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
+31.3.2009 L
+ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
