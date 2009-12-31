@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Verordnung vom 7. Juni 2004 über das Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Ordipro-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Angelegenheiten
 235.21
 
 (Ordipro-Verordnung)
-vom 7. Juni 2004 (Stand am 1. Januar 2009)
+vom 7. Juni 2004 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001 über die
@@ -63,8 +63,8 @@ SR 235.2
 2
 SR 192.12
 3
-Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
+Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
 4
 SR 0.191.01
 5
@@ -237,16 +237,16 @@ b.
 
 die von den Kantonen und Gemeinden bezeichneten Polizeistellen;
 
-Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
 SR 831.10
-Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657)..
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 831.101
-Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
+Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
 
 3
 
@@ -260,7 +260,7 @@ das Bundesamt für Polizei (fedpol);
 
 d.
 
-das Bundesamt für Migration (BFM)12;
+das Staatssekretariat für Migration (SEM)12;
 
 e.
 
@@ -271,21 +271,18 @@ f.
 die kantonale Ausgleichskasse Genf;
 
 g.13 die Ausgleichskasse Bern;
-h.14 der Dienst für Analyse und Prävention.
-3 Die Motorfahrzeugkontrollen/Strassenverkehrsämter der Kantone sind ausschliess-
+h.14 der Nachrichtendienst des Bundes.
+3 Die
 
-lich zur Kontrolle der Fahrzeuge und zur Identitätsabklärung der Fahrzeugführer und
-Fahrzeugführerinnen zugriffsberechtigt.
+Motorfahrzeugkontrollen/Strassenverkehrsämter der Kantone sind ausschliesslich zur Kontrolle der Fahrzeuge und zur Identitätsabklärung der Fahrzeugführer und Fahrzeugführerinnen zugriffsberechtigt.
+
 4 Der Umfang des Zugriffs der berechtigten Behörden ist in Anhang 2 geregelt.
 
 Art. 6
 
 Erteilung der individuellen Zugriffsberechtigung
 
-Die Projektleitung Ordipro erteilt den Mitarbeitern und Mitarbeiterinnen der
-zugriffsberechtigten Stellen die individuelle Zugriffsberechtigung. Sie überprüft
-jährlich, ob die Voraussetzungen für die in Anhang 2 geregelten Zugriffe auf das
-Ordipro weiterhin bestehen.
+Die Projektleitung Ordipro erteilt den Mitarbeitern und Mitarbeiterinnen der zugriffsberechtigten Stellen die individuelle Zugriffsberechtigung. Sie überprüft jährlich, ob die Voraussetzungen für die in Anhang 2 geregelten Zugriffe auf das Ordipro weiterhin bestehen.
 Art. 7
 
 Regelmässige Bekanntgabe der Daten
@@ -294,16 +291,17 @@ Folgenden Behörden und privaten Institutionen werden zur Erfüllung gesetzliche
 Aufgaben regelmässig Daten bekannt gegeben:
 
 12
+
 13
 14
+
 15
-16
 
 4
 
 a.
 
-dem BFM15;
+dem SEM;
 
 b.
 
@@ -311,7 +309,7 @@ den Steuerbehörden des Bundes, der Kantone und der Gemeinden;
 
 c.
 
-dem Bundesamt für Sozialversicherung16;
+dem Bundesamt für Sozialversicherung15;
 
 d.
 
@@ -332,13 +330,13 @@ den Behörden für die Wehrpflichtersatzabgabe des Bundes und der Kantone,
 ausschliesslich für die Schweizerbürger im Alter zwischen 20 und 30 Jahren;
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
-Eingefügt durch Anhang Ziff. 11 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
+Eingefügt durch Anhang Ziff. 11 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung
+gemäss Anhang 4 Ziff. II 11 der V vom 4. Dez. 2009 über den Nachrichtendienst des
+Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -346,8 +344,8 @@ Ordipro-Verordnung
 
 235.21
 
-h.17 den für die Führung der Einwohnerregister zuständigen Stellen;
-i.18 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
+h.16 den für die Führung der Einwohnerregister zuständigen Stellen;
+i.17 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
 Art. 8
 
 Bekanntgabe der Daten an Personen
@@ -378,7 +376,7 @@ Auskunftsrecht
 
 Ausweisung ihrer Identität Auskunft über die von ihr erfassten Daten verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199219 über
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199218 über
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
 
 Art. 11
@@ -396,14 +394,14 @@ Personendaten vorschriftsgemäss bearbeitet werden.
 2 Sie vergewissern sich, dass die Personendaten, die sie in das Ordipro eingeben
 
 oder die sie bekannt geben, richtig, vollständig und nachgeführt sind.
+16
 17
 18
-19
 
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 235.1
 
 5
@@ -481,25 +479,25 @@ Anbietepflicht an das Bundesarchiv
 Das Protokoll und die Mission bieten die von ihnen bearbeiteten Personendaten vor
 ihrer Vernichtung dem Bundesarchiv an.
 
-5. Abschnitt:20 Schlussbestimmungen
+5. Abschnitt:19 Schlussbestimmungen
 Art. 17a
 
 Übergangsbestimmung zur Änderung vom 21. November 2007
 
 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
 der AHV-Versichertennummer in Ordipro verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
-und 134quater der Verordnung vom 31. Oktober 194721 über die Alters- und Hinterlassenenversicherung.
+und 134quater der Verordnung vom 31. Oktober 194720 über die Alters- und Hinterlassenenversicherung.
 
-6. Abschnitt:22 Inkrafttreten
+6. Abschnitt:21 Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
+19
 20
 21
-22
 
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 831.101
 Ursprünglich 5. Abschn.
 
@@ -594,12 +592,12 @@ Schweiz (SR 0.192.122.972.11).
 
 Datenschutz
 
-Anhang 223
+Anhang 222
 (Art. 5 Abs. 4)
 
 Zugriffsmatrix
 
-23
+22
 
 10
 
