@@ -1,189 +1,75 @@
 ---
 jurisdiction: "TG"
 number: "411.116"
-title: "Verordnung des Regierungsrates über pädagogisch-therapeutische Massnahmen für Kinder im Vorschul- und Schulalter"
+title: "Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/89720/de"
+version: "2010-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.116/versions/760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18100"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.116
 
-Verordnung des Regierungsrates über pädagogischtherapeutische Massnahmen für Kinder im
-Vorschul- und Schulalter
-vom 16. Dezember 1997
+Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule
 
-§ 1
-1
-Diese Verordnung regelt die für Kinder im Vorschul- und Schulalter
-angeordneten pädagogisch-therapeutischen Massnahmen wie Logopädie,
-Legasthenietherapie und psychomotorische Therapien.
-2
-Sie gilt nicht für die Schulische Heilpädagogik und medizinisch-therapeutische Massnahmen wie Physiotherapie oder Ergotherapie sowie die
-Sonderschulen.
-§ 2 1)
-1
-Pädagogisch-therapeutische Massnahmen werden von der Behörde 2) angeordnet.
-3)2 Pädagogisch-therapeutische Massnahmen, die voraussichtlich nicht
-länger als ein Jahr dauern, werden auf Antrag der örtlichen Therapeutin
-oder des örtlichen Therapeuten angeordnet. Länger dauernde
-Massnahmen bedürfen eines Antrages des Amtes für Volksschule.
-3
-Die Massnahmen sind dem Amt 4) mitzuteilen.
-§ 3 3)
-Es gelten die §§ 31 und 32 der Verordnung des Regierungsrates über die
-Volksschule.
+vom 15.12.2009 (Stand 01.01.2010)
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Zuständigkeit
+<sup>1</sup> Diese Verordnung regelt die Rechtsstellung der sonderpädagogischen Fachpersonen an den Volksschulen, namentlich der Fachpersonen für Logopädie und Psychomotoriktherapie (Fachpersonen).
 
-Kosten
+###### § 2 Anstellungsvoraussetzungen
 
-1) Fassung gemäss RRV vom 14. Dezember 1999.
-2) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
+<sup>1</sup> Fachpersonen müssen in der Regel über eine von der Erziehungsdirektorenkonferenz (EDK) anerkannte Ausbildung verfügen.
 
-RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-3) Fassung gemäss RRV vom 4. August 2008, rückwirkend in Kraft gesetzt auf den
-1. August 2008.
-4) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
-2006.
+<sup>2</sup> Das Amt für Volksschule (Amt) kann ausnahmsweise Fachpersonen mit anderen Ausbildungen zulassen.
 
-2/2008
+###### § 3 Einreihung
 
-1
+<sup>1</sup> Fachpersonen mit einer von der EDK anerkannten Ausbildung werden ins Lohnband 5 eingereiht.
 
-411.116
+<sup>2</sup> Fachpersonen mit einer kantonal anerkannten Ausbildung werden ins Lohnband 4 eingereiht.
 
-Anstellungsbedingungen
+###### § 4 Aufgaben
 
-Voraussetzungen
-der Berufsausübung
+<sup>1</sup> Die Therapie beinhaltet die Vorbereitung, Durchführung, Nachbereitung, Administration, das Verfassen der notwendigen Berichte und die Zusammenarbeit mit Eltern, Lehrpersonen und weiteren Fachpersonen.
 
-Einreihung
+<sup>2</sup> Die Schulbehörde oder die Schulleitung können weitere Aufgaben zuweisen, wie Reihenerfassungen, Prävention, Besuch von Weiterbildungsveranstaltungen, Beratung von Eltern und Lehrpersonen.
 
-Pensum
+<sup>3</sup> Die Fachpersonen arbeiten in Arbeitsgruppen zur Team- oder Organisationsentwicklung und in Schulprojekten mit.
 
-Pädagogisch-therapeutische Massnahmen - RRV
+###### § 5 Fachberatung und Aufsicht
 
-§ 4 1)
-1
-Die Anstellungsbedingungen der Therapeuten und Therapeutinnen richten sich nach der Verordnung des Regierungsrates über die Rechtsstellung
-des Staatspersonals, mit Ausnahme der §§ 52 bis 54, sowie dem Berufsauftrag für pädagogische Therapeutinnen und Therapeuten an der Volksschule und der Verordnung des Grossen Rates über die Besoldung des
-Staatspersonals; für die Einstufung und Besoldungsanpassung gelten die
-Vorschriften für Lehrkräfte.
-2
-Vorbehalten bleiben Vereinbarungen mit freiberuflich tätigen Therapeuten und Therapeutinnen.
-§ 5 2)
-1
-Therapeutinnen und Therapeuten müssen in der Regel über eine von der
-Erziehungsdirektorenkonferenz (EDK) anerkannte Ausbildung verfügen.
-2
-Das Amt kann ausnahmsweise Therapeutinnen und Therapeuten mit anderen Ausbildungen zulassen.
-§ 6 2)
-1
-Therapeutinnen und Therapeuten mit einer von der EDK anerkannten
-Ausbildung werden ins Lohnband 5 eingereiht.
-2
-Therapeutinnen und Therapeuten mit einer kürzeren kantonal anerkannten Ausbildung werden ins Lohnband 4 eingereiht.
-§ 6a 1)
-1
-Ein volles Pensum entspricht der Arbeitszeit gemäss § 47 Absatz 1 der
-Verordnung des Regierungsrates zur Besoldungsverordnung.
-2
-Die Therapieeinheiten à 45 Minuten werden mit dem Faktor 2,02 als
-Arbeitszeit angerechnet. Damit sind die Vorbereitung, Durchführung,
-Nachbereitung, Administration der Therapieeinheiten, das Verfassen der
-notwendigen Berichte und die Zusammenarbeit mit Eltern, Lehrkräften
-sowie weiteren Fachpersonen abgegolten.
+<sup>1</sup> Fachberatung und Aufsicht obliegen dem Amt.
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
+###### § 6 Weitere Anstellungsbedingungen
 
-2006.
+<sup>1</sup> Die weiteren Anstellungsbedingungen richten sich nach der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^1], mit Ausnahme der §§ 52 bis 54, dem Berufsauftrag und der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^2]; für die Einstufung und Besoldungsanpassungen gelten die Vorschriften für Lehrpersonen.
 
-2) Fassung gemäss RRV vom 4. August 2008, rückwirkend in Kraft gesetzt auf den
+###### § 7 Übergangsbestimmung
 
-1. August 2008.
+<sup>1</sup> Das Pensum von Fachpersonen, die nach altem Recht angestellt worden sind, ist ab Schuljahr 2010/2011 nach neuem Recht zu berechnen.
 
-2
+<sup>2</sup> Fachpersonen, die vor dem 1. August 2008 angestellt worden sind, werden nach dem vorher geltenden Recht besoldet, sofern ihr Anstellungsentscheid keinen Vorbehalt der Besoldungsanpassung infolge allfälliger Änderung der Besoldungsvorschriften enthält.
 
-2/2008
+###### § 8 ...[^3]
 
-Pädagogisch-therapeutische Massnahmen - RRV
+###### § 9 ...[^4]
 
-411.116
+###### § 10 Inkrafttreten
 
-1)3 Weitere, von der Schulbehörde oder der Schulleitung zugewiesene oder
-genehmigte Arbeiten wie Reihenerfassungen, Prävention, Besuch von
-Weiterbildungsveranstaltungen, Beratung von Eltern und Lehrpersonen,
-deren Kinder nicht in der Therapie sind, sowie Mitarbeit in Arbeitsgruppen zur Team- oder Organisationsentwicklung und in Schulprojekten
-gemäss Vorgabe der Schulleitung werden gesondert erfasst und nach dem
-effektiven Arbeitsaufwand abgerechnet.
-4
-Das Departement für Erziehung und Kultur erlässt ergänzende Bestimmungen.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-§ 6b 2)
-§ 7 3)
-Fachberatung und Aufsicht obliegen dem Amt.
-§ 8
-Die Schulgemeinde trägt die Kosten.
-§ 9 1)
-Therapeutinnen und Therapeuten, die vor Inkrafttreten dieser Verordnung
-angestellt worden sind, werden nach altem Recht besoldet, sofern ihr
-Anstellungsentscheid keinen Vorbehalt der Besoldungsanpassung infolge
-allfälliger Änderung der Besoldungsvorschriften enthält.
+ABl. 51/2009
 
-Fachberatung und
-Aufsicht
+# Änderungstabelle - Nach Paragraph
 
-Kostentragung
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 15.12.2009 | 01.01.2010 | Erstfassung | ABl. 51/2009 |
 
-Übergangsrecht
-
-1) Fassung gemäss RRV vom 4. August 2008, rückwirkend in Kraft gesetzt auf den
-
-1. August 2008.
-
-2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-3) Fassung gemäss RRV über die Sonderschulung vom 4. Dezember 2007, in Kraft
-
-gesetzt auf den 1. Januar 2008.
-
-2/2008
-
-3
-
-411.116
-
-Pädagogisch-therapeutische Massnahmen - RRV
-
-§ 10 1)
-§ 11 2)
-§ 11a 3)
-
-Inkrafttreten
-
-§ 12
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-1) Fassung gemäss RRV über die Sonderschulung vom 4. Dezember 2007, in Kraft
-
-gesetzt auf den 1. Januar 2008.
-
-2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-3) Fassung gemäss RRV vom 9. Dezember 2003, in Kraft gesetzt auf den 1. Januar
-
-2004; Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seiten 2644
-und 2645.
-
-4
-
-2/2008
+[^1]: 177.112
+[^2]: 177.22
+[^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3357.
+[^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3357.
