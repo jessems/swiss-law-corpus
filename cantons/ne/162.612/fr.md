@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.612"
 title: "Loi concernant les mesures de prévoyance en faveur des magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61104/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11557"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les mesures de prévoyance
 en faveur des magistrats de l'ordre judiciaire
 
 Etat au
-er
-1 janvier 2008
+1er janvier 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 5 février 1990,
@@ -58,7 +57,9 @@ l'activité qu'un magistrat a exercée avant son entrée en fonction.
 c) dès l'âge de 55
 ans
 
-Art. 4 1Les magistrats qui ont exercé leurs fonctions pendant vingt-cinq ans
+1
+
+Art. 4 Les magistrats qui ont exercé leurs fonctions pendant vingt-cinq ans
 au moins peuvent prendre une retraite anticipée, moyennant un avertissement
 donné au Grand Conseil six mois à l'avance, dès la fin du mois au cours
 duquel ils ont atteint l'âge de 55 ans.
@@ -71,8 +72,8 @@ a) pension de
 retraite
 
 Art. 5 1Les magistrats non réélus ont droit à une pension de retraite lorsqu'ils
-ont exercé leurs fonctions pendant vingt ans au moins et qu'ils sont âgés de 55
-ans.
+ont exercé leurs fonctions pendant vingt ans au moins et qu'ils sont âgés de
+55 ans.
 2
 
 La pension est complète si la non-réélection intervient après l'âge de 60 ans.
@@ -106,14 +107,15 @@ pensions
 
 Art. 7 Tant et aussi longtemps que les magistrats démissionnaires ou non
 réélus n'ont pas atteint l'âge auquel ils seraient mis d'office à la retraite, les
-pensions qui leur sont dues sont réduites dans la mesure où le total représenté
-par leur montant et le gain provenant d'une activité lucrative dépasse le
-traitement versé pour la fonction qu'ils occupaient auparavant.
+pensions qui leur sont dues sont réduites dans la mesure où le total
+représenté par leur montant et le gain provenant d'une activité lucrative
+dépasse le traitement versé pour la fonction qu'ils occupaient auparavant.
 
 Renvoi
 
-Art. 8 Les dispositions de la loi concernant la Caisse de pensions de l'Etat de
-Neuchâtel, du 19 mars 19903), sont applicables pour le surplus.
+Art. 8 Les dispositions de la loi instituant une Caisse de pensions unique
+pour la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin
+20084), sont applicables pour le surplus.
 
 Intervention de
 l'Etat
@@ -125,11 +127,14 @@ pour elle.
 Modification du
 droit antérieur
 
-Art. 10 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19794),
+Art. 10 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19795),
 est modifiée comme il suit:
-Art. 25, al. 45)
-Art. 44c, al. 36)
 
+3)
+
+Art. 25, al. 46)
+7)
+Art. 44c, al. 3
 Promulgation
 
 Art. 11
@@ -153,10 +158,14 @@ est fixée avec effet au 1er janvier 1991.
 4)
 5)
 6)
+7)
 
 2
 
-RSN 152.551
+er
+
+Teneur selon L du 24 juin 2008 (FO 2008 N° 33) avec effet au 1 janvier 2010
+RSN 152.550
 RSN 161.1
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
