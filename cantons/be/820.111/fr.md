@@ -3,361 +3,222 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104741/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/104757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
 
 820.111
-16 mai 1990
+14 octobre 2009
 
 Ordonnance
-relative à l'étude d'impact sur l'environnement (OCEIE)
+relative à l’étude d’impact sur l’environnement (OCEIE)
 Le Conseil-exécutif du canton de Berne,
-vu
-–
-
-les articles 9, 36 et 37 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement
-[RS 814.01] (LPE),
-
-–
-
-l'ordonnance fédérale du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement [RS
-814.011] (OEIE),
-
-–
-
-la loi de coordination du 21 mars 1994 [RSB 724.1] ainsi que
-
-–
-
-l'article premier et l'article 8 de l'ordonnance du 18 octobre 1995 sur l'organisation et les tâches
-de la Direction des travaux publics, des transports et de l'énergie [RSB 152.221.191],
-
-sur proposition de la Direction des travaux publics, des transports et de l'énergie [Préambule selon teneur
-du 18. 12. 1996],
+vu l’article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE) [RS 814.01] et
+l’ordonnance fédérale du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement (OEIE) [RS
+814.011],
+sur proposition de la Direction des travaux publics, des transports et de l’énergie,
 arrête:
-Article premier
-Champ d'application
-La présente ordonnance règle la réalisation de l'étude d'impact sur l'environnement (art. 9 LPE [RS
-814.01]) dans le canton de Berne.
 
+Art. 1
+Objet
+La présente ordonnance règle la réalisation de l’étude d’impact sur l’environnement (EIE).
 Art. 2
-Droit cantonal de l'environnement
-Dans le cadre de l'étude d'impact sur l'environnement, il est établi si le projet est conforme aux
-prescriptions fédérales (art. 3 OEIE [RS 814.011]) et aux prescriptions cantonales pertinentes.
-Art. 3
-Requérant
-1 Quiconque projette de construire ou de modifier une installation soumise à une EIE au sens de l'OEIE
-
-est tenu, dès la phase de planification, d'établir un rapport qui rende compte de l'impact que l'installation
-aurait sur l'environnement (art. 7 OEIE [RS 814.011]). Cette personne sera considérée comme requérante.
-[Teneur du 3. 3. 2004]
-2 S'il est procédé à une étude d'impact sur l'environnement dans le cadre de l'établissement d'un plan de
-
-quartier, le maître de l'ouvrage est considéré comme requérant.
-3 S'il s'agit d'un projet cantonal ou communal, l'autorité qui prépare le projet est considérée comme
-
-requérante.
-4 Concernant les améliorations foncières, les initiateurs de celles-ci sont considérés comme requérants
-
-jusqu'à la constitution de l'organisme responsable. Ils désignent un représentant commun.
-Art. 4
-Services compétents [Teneur du 3. 3.2004]
-1 En tant que service spécialisé en matière d'EIE, l'Office de la coordination environnementale et de
-
-l'énergie (OCEE) [Teneur du 26. 10. 2005] est compétent pour prêter conseil sur toute question d'ordre
-général ayant trait à l'EIE et assurer la coordination au sens de l'article 14, 1er alinéa et de l'article 21
-OEIE [RS 814.011]. Il soumet son évaluation globale de l'impact sur l'environnement à l'autorité directrice
-(art. 12 et 13 OEIE [RS 814.011]). L'article 6, 4e alinéa est réservé. [Teneur du 18. 12. 1996]
-2 L'évaluation des domaines sectoriels devant être traités dans l'EIE est du ressort des services chargés
-
-d'appliquer les prescriptions en matière de protection de l'environnement dans ces domaines (services
-compétents). [Teneur du 3. 3.2004]
-
-Art. 5
-... [Abrogé le 3. 3. 2004]
-Art. 6
-Autorité compétente (autorité directrice) [Teneur du 18. 12. 1996]
-1 Est considérée comme autorité compétente au sens de l'article 5, 1er alinéa OEIE [RS 814.011] celle qui
-
-prend la décision dans le cadre de la procédure décisive (art. 7 et annexe). En tant qu'autorité directrice au
-sens de l'article 4, 2e alinéa LCoord [RSB 724.1], il lui incombe aussi de préparer l'étude, pour autant que
-des tâches particulières n'aient pas été expressément confiées à d'autres services. [Teneur du 18. 12.
-1996]
-2 Il lui incombe en particulier
-
+Requérants
+Sont considérés comme requérants, au sens des articles 7 ss OEIE,
 a
 
-de décider si la construction ou la modification d'une installation est soumise à une EIE;
+le maître de l’ouvrage, s’il est procédé à une étude d’impact sur l’environnement dans le cadre de
+l’établissement d’un plan de quartier;
 
 b
 
-de consulter l'OCEE [Teneur du 26. 10. 2005] avant de fixer le déroulement de la procédure
-conformément à l'article 6 LCoord [RSB 724.1]; [Teneur du 18. 12. 1996]
+l’autorité qui le prépare, s’il s’agit d’un projet cantonal ou communal;
 
 c
 
-de publier le rapport, les avis et les propositions de l'OCEE [Teneur du 26. 10. 2005] et des
-services spécialisés, ainsi que les conclusions de l'étude; [Les lettres c, d, e correspondent aux
-anciennes lettres b, c, d]
+les initiateurs, qui désignent une représentation commune tant que l’organisme responsable n’a
+pas été constitué, s’il s’agit d’améliorations foncières.
+
+Art. 3
+Services spécialisés compétents
+1 L’Office de la coordination environnementale et de l’énergie (OCEE) est le service cantonal spécialisé
+
+de la protection de l’environnement au sens de l’article 12, alinéa1 OEIE. Il est notamment compétent pour
+a
+
+rédiger la prise de position relative à l’enquête préliminaire et au cahier des charges au sens de
+l’article 8, alinéa 2 OEIE,
+
+b
+
+établir l’évaluation globale de l’impact sur l’environnement au sens de l’article 13, alinéas 3 et 4
+OEIE,
+
+c
+
+coordonner, pour les projets évalués par une autorité fédérale au sens de l’article 12, alinéa 2
+OEIE, les prises de position des services spécialisés, à l’intention de l’Office fédéral de
+l’environnement (OFEV) et de l’autorité cantonale,
 
 d
 
-de statuer sur les conclusions du requérant concernant le respect du secret; [Les lettres c, d, e
-correspondent aux anciennes lettres b, c, d]
+édicter des directives au sens de l’article 10, alinéa 2 OEIE,
 
 e
 
-d'ordonner d'autres études; [Les lettres c, d, e correspondent aux anciennes lettres b, c, d]
+prêter conseil sur toute question d’ordre général ayant trait à l’EIE.
 
-f
+2 L’autorité directrice consulte l’OCEE avant de fixer le déroulement de la procédure.
+3 L’évaluation d’un domaine sectoriel devant être traité dans l’EIE est du ressort du service spécialisé
 
-d'assurer la coordination avec les procédures qui ne sont pas régies par l'article 21 OEIE [RS
-814.011]; [Introduite le 18. 12. 1996]
+chargé d’exécuter les prescriptions en matière de protection de l’environnement dans ce domaine.
+Art. 4
+Procédure décisive
+1 La procédure décisive pour la réalisation d’une étude d’impact sur l’environnement en cas de
 
-g
+construction ou de modification d’installations soumises à EIE est fixée dans l’annexe.
+2 La procédure d’examen préalable et d’approbation du plan de quartier est réputée procédure décisive
 
-de consulter les autorités compétentes en matière de subventions (art. 22 OEIE [RS 814.011]).
-[Introduite le 18. 12. 1996]
+lorsqu’elle permet de réaliser une EIE exhaustive.
 
-3 Si le Grand Conseil ou le Conseil-exécutif est l'autorité directrice, la décision visée au 2e alinéa, lettre a
+Art. 5
+Consultation du rapport d’impact et de la décision
+1 La publication au sens de l’article 15, alinéa 3, et de l’article 20, alinéa1 OEIE est assurée dans la
 
-est rendue par le Conseil-exécutif; les tâches au sens du 2e alinéa, lettres b à g sont assumées par la
-Direction compétente pour l'affaire. [Teneur du 18. 12. 1996]
-4 L'autorité directrice peut décider d'assurer elle-même la coordination des procédures au sens de l'article
+Feuille officielle cantonale et dans la feuille officielle d’avis.
+2 La publication au sens de l’article 15 OEIE est assurée dans les meilleurs délais, au plus tard lorsque le
 
-21 OEIE [RS 814.011]. Dans ce cas, elle recueille le rapport officiel de l'OCEE [Teneur du 26. 10. 2005]
-pour l'évaluation globale. [Introduit le 18. 12. 1996]
+projet est publié dans le cadre de la procédure décisive.
+Art. 6
+Participation de l’OFEV dans la procédure cantonale
+1 Lorsque l’OFEV doit être consulté en vertu de l’annexe à l’OEIE, l’OCEE lui communique la prise de
+
+position relative à l’enquête préliminaire et au cahier des charges, ainsi que l’évaluation globale. Il recueille
+l’avis de l’OFEV et en tient compte dans la version finale des documents de l’étude.
+2 Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur
+
+les forêts (loi sur les forêts, LFo) [RS 921.0], l’Office des forêts (OFOR) organise la consultation et en
+transmet le résultat à l’OCEE.
 Art. 7
-Procédure décisive [Teneur du 18. 12. 1996]
-1 La procédure décisive [Teneur du 18. 12. 1996] pour la réalisation d'une étude d'impact sur
+Coordination avec les décisions de subvention
+1 L’autorité directrice recueille l’avis de l’autorité fédérale compétente en matière de subventions au sens
 
-l'environnement en cas de construction ou de modification d'installations soumises à EIE est fixée dans
-l'annexe, sous réserve du 2e alinéa.
-2 Si la construction d'une installation soumise à EIE donne lieu à l'établissement d'un plan de quartier
+de l’article 22, alinéa 1 OEIE, par l’intermédiaire de l’autorité cantonale compétente en matière de
+subventions.
+2 L’OCEE communique directement à l’OFEV les résultats de son évaluation globale.
 
-cantonal ou communal (art. 88 et 102 LC [RSB 721.0]) et que celui-ci permet la réalisation d'une EIE
-exhaustive (art. 5 OEIE [RS 814.011]), l'établissement du plan de quartier est considéré comme procédure
-décisive. [Teneur du 18. 12. 1996]
-3 Si l'établissement du plan de quartier ne permet pas la réalisation d'une étude d'impact exhaustive, la
-
-1re étape de l'EIE s'inscrit dans le cadre du plan de quartier et la 2e étape dans le cadre de la procédure
-décisive conformément à l'annexe. [Teneur du 18. 12. 1996]
-4 Pour déterminer la procédure applicable en cas de modification d'une installation existante, il n'est pas
-
-important d'établir si la construction de celle-ci avait fait l'objet d'une étude d'impact et, le cas échéant,
-selon quelle procédure. [Ancien 3e alinéa]
 Art. 8
-Cahier des charges
-1 Sur la base des conclusions de l'enquête préliminaire, l'OCEE [Teneur du 26. 10. 2005] rédige son avis
-
-sur le cahier des charges à l’intention de la personne requérante, avec le concours des services
-compétents. [Teneur du 3. 3. 2004]
-2 Il rédige son avis dans un délai de deux mois. S'il s'agit d'un projet sur lequel l'Office fédéral de
-
-l'environnement, des forêts et du paysage (OFEFP) doit être consulté (art. 13a OEIE [RS 814.011]), ce
-délai est de quatre mois. [Teneur du 3. 3. 2004]
-3 ... [Abrogé le 3. 3. 2004]
+Délais de traitement
+Les délais de traitement sont fixés par l’article 2 de la loi de coordination du 21 mars 1994 (LCoord) [RSB
+724.1].
 
 Art. 9
-Publicité du rapport d'impact sur l'environnement
-1 Le rapport d'impact sur l'environnement est rendu public au sens de l'article 15 OEIE [RS 814.011] par
-
-l'insertion, dans la Feuille officielle cantonale et dans la Feuille d'avis, d'une annonce indiquant l'endroit où
-le rapport peut être consulté. La publicité du rapport d'impact est assurée dans les meilleurs délais, au plus
-tard lors de la publication du projet dans le cadre de la procédure décisive [Teneur du 18. 12. 1996] .
-2 ... [Abrogé le 18. 12. 1996]
-
+Abrogation d’un acte législatif
+L’ordonnance du 16 mai 1990 relative à l’étude d’impact sur l’environnement (OCEIE, RSB 820.111) est
+abrogée.
 Art. 10
-Evaluation de l'impact sur l'environnement par les services compétents [Teneur du 3. 3. 2004]
-1 Les services compétents évaluent, dans les limites de leurs attributions, le rapport d'impact sur
-
-l'environnement, ainsi que l'impact sur l'environnement lui-même, et soumettent leur proposition à l'OCEE
-[Teneur du 26. 10. 2005] dans un délai d'un mois. [Teneur du 3. 3. 2004]
-2 Si des autorisations spéciales au sens de l'article 21 OEIE [RS 814.011] sont nécessaires, les services
-
-compétents [Teneur du 3. 3. 2004] formulent dans le même temps une proposition concernant l'octroi de
-l'autorisation par l'autorité directrice et les conditions mises à celle-ci. [Teneur du 18. 12. 1996]
-3 S'il s'agit de projets de construction de routes pour lesquels l'Office des ponts et chaussées agit en
-
-qualité de requérant pour le canton de Berne, il incombe au comité d'experts en matière de bruit d'évaluer
-la conformité du projet aux prescriptions relatives au bruit. [Teneur du 18. 12. 1996]
-4 ... [Abrogé le 3. 3. 2004]
-5 S'il s'agit d'un projet sur lequel l'autorité forestière cantonale doit consulter l'OFEFP au sens de l'article
-
-6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (LFo) [RS 921.0], le délai au sens de l'alinéa 1
-est prolongé de deux mois. [Introduit le 4. 7. 2001]
-Art. 11
-Evaluation globale de l'impact sur l'environnement par l'OCEE [Teneur du 26. 10. 2005]
-1 L'OCEE [Teneur du 26. 10. 2005] établit une évaluation globale de l'impact sur l'environnement au vu des
-
-avis et propositions des services compétents [Teneur du 3. 3. 2004] et soumet sa proposition à l'autorité
-directrice dans un délai d'un mois en y joignant les documents réceptionnés. [Teneur du 18. 12. 1996]
-2 Si les avis des services compétents [Teneur du 3. 3. 2004] sont divergents ou lacunaires, l'OCEE [Teneur
-
-du 26. 10. 2005] dispose d'un délai supplémentaire d'un mois. [Teneur du 18. 12. 1996]
-3 S'il s'agit d'un projet nécessitant la participation de l'OFEFP au sens de l'article 17,
-
-a
-
-le délai d'établissement d'un projet d'évaluation globale à l'intention de l'OFEFP est d'un mois à
-compter de la réception des avis et propositions des services compétents [Teneur du 3. 3. 2004]
-et
-
-b
-
-le délai de présentation d'une proposition à l'autorité directrice est d'un mois à compter de la
-réception de l'avis de l'OFEFP. [Introduite le 18. 12. 1996]
-
-Art. 12
-... [Abrogé le 3. 3. 2004]
-Art. 13 [Teneur du 18. 12. 1996]
-Droit de se prononcer [Teneur du 18. 12. 1996]
-L'autorité directrice informe de manière appropriée la commune d'implantation, le requérant et les
-opposants des résultats de l'évaluation du projet et recueille leur avis.
-Art. 14
-... [Abrogé le 3. 3. 2004]
-Art. 15 [Teneur du 18. 12. 1996]
-
-Publicité au sens de l'article 20 OEIE [Teneur du 18. 12. 1996]
-La publicité au sens de l'article 20 OEIE [RS 814.011] est assurée par insertion, dans la Feuille officielle
-cantonale et dans la feuille officielle d'avis, d'une annonce précisant l'endroit où le dossier peut être
-consulté.
-Art. 16 [Teneur du 3. 3. 2004]
-Tâches du canton en cas d'EIE fédérale
-Pour les projets évalués par une autorité fédérale (selon l'art. 12, al. 2 OEIE [RS 814.011]), l'OCEE
-[Teneur du 26. 10. 2005] assume les tâches suivantes:
-
-a
-
-dans le cadre de la procédure relative à l'EIE, il coordonne les prises de position des services
-cantonaux à l'intention de l'OFEFP;
-
-b
-
-dans le cadre de consultations du canton, conduites en vertu de législations spéciales par une
-autorité fédérale, il coordonne les prises de position des services cantonaux dans le domaine de
-l'environnement à l'intention de l'autorité cantonale compétente, et il en informe l'OFEFP.
-
-Art. 16a [Introduit le 18. 12. 1996]
-Coordination avec les décisions de subvention
-1 S'il ressort de la demande qu'une subvention fédérale est sollicitée et que le projet ne peut
-
-probablement pas être réalisé sans cette subvention, l'autorité directrice recueille l'avis de l'autorité
-fédérale compétente en matière de subventions par l'intermédiaire de l'autorité cantonale compétente en
-matière de subventions.
-2 Dans ces cas, l'OCEE [Teneur du 26. 10. 2005] communique directement à l'OFEFP les résultats de
-
-l'évaluation de l'impact sur l'environnement par les services compétents [Teneur du 3. 3. 2004] .
-Art. 17 [Teneur du 4. 7. 2001]
-Participation de l'OFEFP à des procédures cantonales
-1 Lorsque l'OFEFP doit être consulté (art. 13a OEIE [RS 814.011]), l'OCEE [Teneur du 26. 10. 2005] lui
-
-communique le projet d'évaluation globale en y joignant les avis et les propositions des services
-compétents [Teneur du 3. 3. 2004] , recueille son avis et en tient compte dans sa propre évaluation
-a
-
-de l'enquête préliminaire et du cahier des charges (art. 8 OEIE [RS 814.011]) et
-
-b
-
-du rapport d'impact (art. 13 OEIE [RS 814.011]).
-
-2 L'autorité forestière cantonale consulte l'OFEFP au sens de l'article 6, alinéa 2 LFo [RS 921.0], puis
-
-transmet le résultat de la consultation à l'OCEE [Teneur du 26. 10. 2005] pour évaluation globale.
-3 S'il s'agit d'un projet sur lequel l'OFEFP doit être consulté au sens de l'article 13a OEIE ainsi que de
-
-l'article 6, alinéa 2 LFo, l'OCEE [Teneur du 26. 10. 2005] entend l'office fédéral dans le cadre d'une
-consultation coordonnée.
-Art. 18 [Teneur du 22. 2. 1995]
-Emoluments
-Les émoluments sont régis par l'ordonnance fixant les émoluments de l'administration cantonale [RSB
-154.21].
-
-Art. 19
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er septembre 1990.
-Berne, 16 mai 1990
+La présente ordonnance entre en vigueur le 1er janvier 2010.
+Berne, le 14 octobre 2009
 Au nom du Conseil-exécutif,
-le président: Augsburger
+le président: Käser
 le chancelier: Nuspliger
-Approuvée par le Conseil fédéral le 26 juin 1990
-Annexe [Teneur du 18. 12. 1996]
-(art. 7, 1er al.)
-
+Approuvée par le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (DETEC) le 14 décembre 2009. (ROB 10–14)
+Annexe
+(art. 4, al. 1)
 Installations soumises à EIE et procédures décisives dans le canton de Berne
-L'impact sur l'environnement est examiné dans le cadre des procédures décisives [Teneur du 4. 7. 2001] ciaprès (art. 5 OEIE [RS 814.011]), sous réserve de l'article 7, alinéas 2 et 3.
-Type d'installation
-
+L’impact sur l’environnement est examiné dans le cadre des procédures décisives ci-après (art. 5 OEIE),
+sous réserve de l’article 4, alinéa 2.
+Lorsque le projet concerne un type d’installation marqué d’un astérisque (*), l’OFEV doit être consulté dans
+le cadre de la procédure décisive (art. 12, al. 3 OEIE).
 No
 
-[Lorsque le projet concerne
-un type d'installation marqué
-d'un astérisque *), l'Office
-fédéral de l'environnement,
-des forêts et du paysage
-devra être consulté dans le
-cadre de la procédure
-Procédure décisive
-décisive (art. 12 OEIE).]
+Type d’installation
 
 1
 
-Transports
+Transport
 
 11
 
 Circulation routière
 
+Procédure décisive
+
 Autorité directrice
 
-11.1 [Abrogé le 4. 7.
-2001]
+11.2
 
-11.2 [Teneur du 29. 10. * Routes principales, dont Routes cantonales
-Direction des travaux
-2008]
-la construction bénéficie
-Etablissement du plan publics, des transports
-de contributions de la
-de route (art. 29 de la loi et de l’énergie
-Confédération (art. 12 de sur les routes, RSB
-la loi concernant
-732.11)
-l'utilisation du produit des
-droits d'entrée sur les
-carburants, RS 725.116.2)
-11.3 [Teneur du 29. 10. Autres routes à grand
-2008]
+11.3
+
+* Routes principales qui
+ont été construites avec
+l’aide de la Confédération
+(art. 12 de la loi fédérale
+du 22 mars 1985
+concernant l’utilisation de
+l’impôt sur les huiles
+minérales à affectation
+obligatoire [LUMin] [RS
+725.116.2])
+
+Autres routes à grand
 débit et autres routes
 principales (RGD et RP)
 
+Routes cantonales de
+catégorie A
+Etablissement du plan de
+route (art. 29 de la loi du 4
+juin 2008 sur les routes [LR]
+[RSB 732.11])
+
+Direction des travaux
+publics, des transports
+et de l’énergie
+
+Routes
+communalesEtablissement
+d’un plan de quartier
+communal (art. 43 LR et art.
+88 ss de la loi du 9 juin 1985
+sur les constructions [LC]
+[RSB 721.0] )
+
+Office des affaires
+communales et de
+l’organisation du
+territoire
+
+Routes cantonales des
+catégories B et C
+Etablissement du plan de
+route (LR)
+
+Direction des travaux
+publics, des transports
+et de l’énergie
+
 Routes communales
-Approbation du plan de
-quartier communal (art.
-43 de la loi sur les
-routes, RSB 732.11 et
-art. 88 ss de la loi sur
-les constructions, RSB
-721.0)
-
-Direction de la justice,
-des affaires
-communales et des
-affaires ecclésiastiques
-
+Office des affaires
+Etablissement d’un plan de
+communales et de
+quartier communal (art. 43 LR l’organisation du
+et art. 88 ss LC)
+territoire
 11.4
 
 Parcs de stationnement
-Procédure d'octroi du
-Autorité d'octroi du
-(terrain ou bâtiment) pour permis de construire (loi permis de construire
-plus de 300 voitures
-sur les constructions,
-RSB 721.0)
+Procédure d’octroi du permis
+(terrains ou bâtiments)
+de construire (LC)
+pour plus de 500 voitures
+
+Autorité d’octroi du
+permis de construire
 
 13
 
@@ -370,179 +231,178 @@ installations fixes de
 chargement et de
 déchargement
 
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
 13.3
 
 Ports de plaisance avec
+Procédure d’octroi du permis
 plus de 100 places
-d'amarrage
+de construire (LC)
+d’amarrage dans les lacs
+ou plus de 50 places
+d’amarrage dans les cours
+d’eau
+
+Autorité d’octroi du
+permis de construire
 
 2
 
 Energie
-
-21
-
-Production d'énergie
-
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Production d’énergie
 
 21.2
 
-* Installations thermiques Procédure d'octroi du
-Autorité d'octroi du
-destinées à la production permis de construire (loi permis de construire
-d'énergie, d'une puissance sur les constructions,
-supérieure à 100 MWth
-RSB 721.0)
-beco [Teneur du 26. 2.
-2003]
-Si aucune procédure
-d'octroi du permis de
-construire n'est menée:
-procédure d'approbation
-d'installations (loi sur le
-travail, les entreprises et
-les installations, RSB
-832.01)
+* Installations destinées à Procédure d’octroi du permis
+la production d’énergie,
+de construire (LC)
+d’une puissance
+thermique ou pyrolytique
+– supérieure à 100 MWth
+pour les énergies fossiles
+– supérieure à 20 MWth
+pour les énergies
+renouvelables
+– supérieure à 20MWth
+pour les énergies
+combinées (fossiles et
+renouvelables)
+
+Autorité d’octroi du
+permis de construire
+
+21.2a
+
+Installations de
+fermentation d’une
+capacité de traitement
+supérieure à 5000 t de
+substrat (substance
+fraîche) par an
+
+Procédure d’octroi du permis
+de construire (LC)
 
 21.3
 
 * Centrales à
-Autorité concédante (loi
+Autorité concédante
 1re étape
-accumulation et centrales procédure d'octroi de la sur l'utilisation des
-au fil de l'eau ainsi que
-eaux, RSB 752.41)
-concession [Pour les
-centrales à pompageinstallations touchant les
-turbinage d'une puissance eaux internationales:
-supérieure à 3 MW
-procédure fédérale] (loi
-fédérale sur l'utilisation
-des forces hydrauliques,
-RS 721.80)
-
-Autorité d'octroi de
+accumulation et centrales Procédure d’octroi de la
+au fil de l’eau ainsi que
+concession [Cf. article 38 de la
+centrales à pompageloi fédérale du 22 décembre
+turbinage d’une puissance 1916 sur l’utilisation des forces
+installée supérieure à 3
+hydrauliques (LFH, RS 721.80)]
+MW
+(loi du 23 novembre 1997 sur
+l’utilisation des eaux [LUE]
+[RSB 752.41])
 2e étape
-procédure d'octroi du l'autorisation
-permis de construire
-(loi sur l'utilisation des
-eaux, RSB 752.41)
+Procédure d’octroi du permis
+de construire (LC)
+
 21.4
 
+Autorité d’octroi du
+permis de construire
+
+Office des eaux et des
+déchets
+
 Installations
-géothermiques (y compris
+Procédure d’octroi de la
+Autorité concédante
+géothermiques (y compris concession (LUE ou loi du 18
 celles qui exploitent la
+juin 2003 sur la régale des
 chaleur des eaux
-souterraines) d'une
+mines [LRéMi] [RSB 931.1])
+souterraines) d’une
 puissance supérieure à 5
 MWth
+Si aucune procédure d’octroi
+de concession n’est menée:
+procédure d’octroi du permis
+de construire (LC)
 
-Procédure d'octroi de la Autorité concédante
-concession (loi sur
-l'utilisation des eaux,
-Autorité d'octroi du
-LUE, RSB 752.41 ou loi permis de construire
-sur la régale des mines,
-LRéMi, RSB 931.1)
-[Teneur du 3. 3. 2004]
+Autorité d’octroi du
+permis de construire
 
-Si aucune procédure
-d'octroi de concession
-n'est menée: procédure
-d'octroi du permis de
-construire (loi sur les
-constructions, RSB
-721.0)
-21.5
+Procédure d’octroi du permis
+de construire (LC)
 
-Usines à gaz, cokeries,
-installations de
-liquéfaction du charbon
-
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Autorité d’octroi du
+permis de construire
 
 21.6
 
 * Raffineries de pétrole
 
-Si aucune procédure
-beco [Teneur du 26. 2.
-2003]
-d'octroi du permis de
-construire n'est menée:
-procédure d'approbation
-d'installations (loi sur le
-travail, les entreprises et
-les installations, RSB
-832.01)
-
 21.7
 
-Installations destinées à
-Concession
-l'extraction du pétrole, du d'exploitation (loi sur la
-gaz naturel ou du charbon régale des mines,
-LRéMi, RSB 931.1)
-[Teneur du 3. 3. 2004]
+Installations destinées à Concession d’exploitation
+l’extraction du pétrole, du (LRéMi)
+gaz naturel ou du charbon
 
-Conseil-exécutif
+Conseil-exécutif,
+agissant par la
+Direction des travaux
+publics, des transports
+et de l’énergie
 
-Si aucune procédure Autorité d'octroi du permis
-d'octroi de concession de construire
-n'est menée:
-procédure d'octroi du
+Si aucune procédure d’octroi Autorité d’octroi du
+de concession n’est
 permis de construire
-(loi sur les
-constructions, RSB
-721.0)
+nécessaire: procédure d’octroi
+du permis de construire (LC)
+21.8
+
+Installations d’exploitation Procédure d’octroi du permis
+de l’énergie éolienne
+de construire (LC)
+d’une puissance installée
+supérieure à 5 MW
+
+Autorité d’octroi du
+permis de construire
+
+21.9
+
+Installations
+Procédure d’octroi du permis
+photovoltaïques d’une
+de construire (LC)
+puissance installée
+supérieure à 5 MW, qui ne
+sont pas fixées sur des
+bâtiments
+
+Autorité d’octroi du
+permis de construire
+
 22
 
 Transport et stockage
-d'énergie
+d’énergie
 
 22.3
 
 Réservoirs destinés au
-Procédure d'octroi du
-Autorité d'octroi du
+Procédure d’octroi du permis
 stockage de gaz, de
-permis de construire (loi permis de construire
+de construire (LC)
 combustible ou de
-sur les constructions,
-carburants, d'une capacité RSB 721.0)
-beco [Teneur du 26. 2.
-2003]
-supérieure, en conditions Si aucune procédure
-3
-d'octroi
-du
-permis
-de
-normales, à 50 000 m de
-gaz ou 5000 m3 de liquide construire n'est menée:
-procédure d'approbation
-d'installations (loi sur le
-travail, les entreprises et
-les installations, RSB
-832.01)
-
-22.4
-
-Entrepôts à charbon d'une Procédure d'octroi du
-Autorité d'octroi du
-capacité supérieure à 50 permis de construire (loi permis de construire
-sur les constructions,
-000 m3
-RSB 721.0)
+carburants, d’une capacité
+supérieure, en conditions
+normales, à 50 000 m3 de
+gaz ou 5000 m3 de liquide
 
 3
 
@@ -552,163 +412,213 @@ Aménagement des eaux
 
 Ouvrages de
 régularisation du niveau
-ou de l'écoulement des
+ou de l’écoulement des
 eaux de lacs naturels
-d'une superficie moyenne
-supérieure à 0,5 km2 et
+d’une superficie moyenne
+supérieure à 3 km2, et
 prescriptions relatives au
 fonctionnement
 
+Autorité d’octroi du
+permis de construire
+
+Approbation du plan
+Office des ponts et
+d’aménagement des eaux de chaussées
+la commune ou de la
+corporation de digues (loi du
+14 février 1989 sur l’entretien
+et sur l’aménagement des
+eaux [LAE] [RSB 751.11]) ou
+établissement du plan
+Direction des travaux
+cantonal d’aménagement des publics, des transports
+eaux (LAE)
+et de l’énergie
+
 30.2
 
-Construction: permis
-d'aménagement des
-eaux (loi sur
-l'aménagement des
-eaux, RSB 751.11)
-Prescriptions relatives
-au fonctionnement:
-approbation du
-règlement de régulation
-
-Direction des travaux
-publics, des transports
-et de l'énergie
-Conseil-exécutif
-
-Mesures d'aménagement Approbation du plan
-Direction des travaux
-hydraulique telles que:
-d'aménagement des
-publics, des transports
-endiguements,
-eaux de la commune ou et de l'énergie
-corrections, construction de la corporation de
-d'installations de rétention digues, ou
-des matériaux charriés ou établissement du plan
-Office des ponts et
-des crues, lorsque le devis cantonal
-chaussées
-excède 15 millions de
-d'aménagement des
-francs
-eaux (loi sur
-l'aménagement des
-eaux, RSB 751.11)
 Si aucun plan
-d'aménagement des
-eaux n'est établi: permis
-d'aménagement des
-eaux (loi sur
-l'aménagement des
-eaux, RSB 751.11)
+d’aménagement des eaux
+n’est établi: permis
+d’aménagement des eaux
+(LAE) ou
+
+Office des ponts et
+chaussées
+
+procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
+Prescriptions d’exploitation:
+approbation du règlement de
+régulation
+
+Conseil-exécutif,
+agissant par la
+Direction des travaux
+publics, des transports
+et de l’énergie
+
+Mesures d’aménagement Approbation du plan
+Office des ponts et
+hydraulique telles que:
+d’aménagement des eaux de chaussées
+mesures de stabilisation la commune ou de la
+des berges,
+corporation de digues, ou
+endiguements,
+établissement du plan
+corrections, construction cantonal d’aménagement des
+d’installations de rétention eaux (LAE) ou
+des crues ou des
+matériaux charriés,
+lorsque le devis excède
+10 millions de francs
+établissement du plan
+Direction des travaux
+cantonal d’aménagement des publics, des transports
+eaux (LAE)
+et de l’énergie
 
 30.3
 
 Déchargements de plus
-de 10 000 m3 dans des
-lacs
+de 10 000 m3 de
+matériaux dans des lacs
 
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Si aucun plan
+d’aménagement des eaux
+n’est établi: permis
+d’aménagement des eaux
+(LAE)
+
+Office des ponts et
+chaussées
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 30.4
 
 Extraction de plus de 50
 000 m3 par an de gravier,
-de sable ou d'autres
-matériaux des eaux (sauf
+de sable ou d’autres
+matériaux de lacs ou de
+cours d’eau (sauf
 extraction ponctuelle pour
 des raisons de prévention
 des crues)
 
-Procédure d'octroi d'une Office des ponts et
-concession ou d'une
-chaussées ou autorité
-autorisation de police
-compétente pour
-des eaux (loi sur
-l'utilisation des eaux
-l'aménagement des
-eaux, RSB 751.11)
+Procédure d’octroi d’une
+concession ou d’une
+autorisation de police des
+eaux (LAE)
+
+Office des ponts et
+chaussées ou pour les
+eaux gérées par la Ire
+ou IIe correction des
+eaux du Jura: Office
+des eaux et des
+déchets
 
 4
 
 Elimination des déchets
 
-40.3
-
-Déchiqueteurs de voitures Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
-
 40.4
 
-Décharges pour matériaux Si aucune procédure
-beco [Teneur du 26. 2.
-2003]
-inertes, d'un volume
-d'octroi du permis de
-construire n'est menée:
-supérieur à 500 000 m3
-procédure d'approbation
-d'installations (loi sur le
-travail, les entreprises et
-les installations, RSB
-832.01)
+Décharges contrôlées
+pour matériaux inertes,
+d’un volume supérieur à
+500 000 m3
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 40.5
 
-Décharges bioactives
+Décharges contrôlées
+bioactives
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 40.6
 
-Décharges pour résidus
-stabilisés
+Décharges contrôlées
+pour résidus stabilisés
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 40.7
 
-Installations destinées au
-tri, au traitement, au
-recyclage ou à
-l'incinération de déchets,
-d'une capacité supérieure
-à 1000 t par an
+Installations de traitement Procédure d’octroi du permis
+des déchets:
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
+a. installations
+destinées au tri ou
+au traitement
+physique de plus de
+10 000 t de déchets
+par an
+b. installations
+destinées au
+traitement
+biologique de plus
+de 5000 t de
+déchets par an
+c.
+
+installations
+destinées au
+traitement
+thermique ou
+chimique de plus de
+1000 t de déchets
+par an
 
 40.8
 
-Entrepôts provisoires pour
-plus de 1000 t de déchets
-spéciaux sous forme
-liquide ou plus de 5000 t
-de déchets spéciaux sous
-forme solide ou boueuse
+Entrepôts provisoires pour Procédure d’octroi du permis
+plus de 5000 t de déchets de construire (LC)
+spéciaux
+
+Autorité d’octroi du
+permis de construire
 
 40.9
 
-Installations d'épuration
-des eaux usées d'une
+Installations d’épuration
+Procédure d’octroi du permis
+des eaux usées d’une
+de construire (LC)
 capacité supérieure à 20
 000 équivalents-habitants
 
-5
-
-Constructions et
-installations militaires
-
-50.5
-
-Installations de tir à 300 m Procédure d'octroi du
-Autorité d'octroi du
-avec plus de 15 cibles
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Autorité d’octroi du
+permis de construire
 
 6
 
@@ -716,54 +626,82 @@ Sport, tourisme et loisirs
 
 60.2
 
-Pistes destinées à des
-manifestations de sport
-motorisé
+Téléskis pour mettre en
+Procédure d’octroi du permis
+valeur de nouvelles zones de construire (LC)
+ou relier entre eux
+différents domaines de
+sports d’hiver
 
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Autorité d’octroi du
+permis de construire
 
 60.3
 
-Pistes skiables dont
-l'aménagement exige une
-modification de terrain
-supérieure à 2000 m2 ,
-lorsque le projet n'a été
-évalué ni dans la
-procédure applicable aux
-téléphériques, ni dans
-celle qui est appliquée aux
-téléskis
+Modifications de terrain
+supérieures à 5000 m2
+pour des installations de
+sports d’hiver
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 60.4
 
 Canons à neige, si la
+Procédure d’octroi du permis
 surface destinée à être
+de construire (LC)
 enneigée est supérieure à
-5 ha
+50 000 m2
+
+Autorité d’octroi du
+permis de construire
 
 60.5
 
 Stades comprenant des
-tribunes fixes pour plus de
+Procédure d’octroi du permis
+tribunes fixes pour plus de de construire (LC)
 20 000 spectateurs
+
+Autorité d’octroi du
+permis de construire
 
 60.6
 
-Parcs d'attractions d'une
-superficie supérieure à 75
-000 m2 ou d'une capacité
+Parcs d’attractions d’une Procédure d’octroi du permis
+superficie supérieure à 75 de construire (LC)
+000 m2 ou d’une capacité
 de plus de 4000 visiteurs
 par jour
 
+Autorité d’octroi du
+permis de construire
+
 60.7
 
-Terrains de golf de 9 trous
-et plus
+Terrains de golf de neuf
+trous et plus
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
+60.8
+
+Pistes pour véhicules
+Procédure d’octroi du permis
+motorisés destinées à des de construire (LC)
+manifestations sportives
+
+Autorité d’octroi du
+permis de construire
 
 7
 
@@ -771,369 +709,347 @@ Entreprises industrielles
 
 70.1
 
-* Usines d'aluminium
+* Usines d’aluminium
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 70.2
 
 Aciéries
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 70.3
 
 Usines de métaux non
 ferreux
 
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
 70.4
 
-Installations destinées au
-prétraitement et à la fonte
+Installations destinées au Procédure d’octroi du permis
+prétraitement et à la fonte de construire (LC)
 de ferraille et de vieux
 métaux
 
+Autorité d’octroi du
+permis de construire
+
 70.5
 
-Installations pour la
-synthèse des produits
-chimiques, d'une surface
-d'exploitation supérieure à
-5000 m2 ou d'une
+Installations d’une surface Procédure d’octroi du permis
+d’exploitation supérieure à de construire (LC)
+5000 m2 ou d’une
 capacité de production
 supérieure à 1000 t par an
+pour la synthèse de
+produits chimiques
+
+Autorité d’octroi du
+permis de construire
+
+70.5a
+
+Installations d’une
+Procédure d’octroi du permis
+capacité de production
+de construire (LC)
+supérieure à 100 t par an
+pour la synthèse de
+substances actives de
+produits phytosanitaires,
+de biocides et de
+médicaments
+
+Autorité d’octroi du
+permis de construire
 
 70.6
 
-Installations pour la
-transformation des
-produits chimiques, d'une
-surface d'exploitation
-supérieure à 5000 m2 ou
-d'une capacité de
-production supérieure à
-10 000 t par an
+Installations d’une surface Procédure d’octroi du permis
+d’exploitation supérieure à de construire (LC)
+5000 m2 ou d’une
+capacité de production
+supérieure à 10 000 t par
+an pour la transformation
+de produits chimiques
+synthétisés selon les
+types d’installation no 70.5
+et 70.5a
 
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
-
-Si aucune procédure
-beco [Teneur du 26. 2.
-2003]
-d'octroi du permis de
-construire n'est menée:
-procédure d'approbation
-d'installations (loi sur le
-travail, les entreprises et
-les installations, RSB
-832.01)
+Autorité d’octroi du
+permis de construire
 
 70.7
 
 Entrepôts destinés au
+Procédure d’octroi du permis
 stockage des produits
-chimiques, d'une capacité
+de construire (LC)
+chimiques, d’une capacité
 utile supérieure à 1000 t
+
+Autorité d’octroi du
+permis de construire
 
 70.8
 
-Fabriques d'explosifs et
+Fabriques d’explosifs et
 fabriques de munitions
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 70.9
 
-Abattoirs et boucheries en
-gros d'une capacité de
+Abattoirs et boucheries en Procédure d’octroi du permis
+gros d’une capacité de
+de construire (LC)
 production supérieure à
 5000 t par an
+
+Autorité d’octroi du
+permis de construire
 
 70.10
 
 Cimenteries
 
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
+
+70.10a
+
+Unités de fabrication de
+Procédure d’octroi du permis
+revêtement d’une capacité de construire (LC)
+de production supérieure
+à 20 000 t par an
+
+Autorité d’octroi du
+permis de construire
+
 70.11
 
-Verreries d'une capacité
+Verreries d’une capacité
 de production supérieure
 à 30 000 t par an
+
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 70.12
 
 Fabriques de cellulose
-d'une capacité de
+d’une capacité de
 production supérieure à
 50 000 t par an
 
-70.13
+Procédure d’octroi du permis
+de construire (LC)
 
-Installations destinées à
-l'extraction et la
-transformation de
-l'amiante et de matériaux
-contenant de l'amiante
+Autorité d’octroi du
+permis de construire
 
 70.14
 
 Usines fabriquant des
-panneaux d'aggloméré
+panneaux d’aggloméré
 
-70.15
+Procédure d’octroi du permis
+de construire (LC)
 
-Installations dont le débit
-massique de gaz non
-épurés (en cas de nonfonctionnement du
-système d'épuration des
-fumées) dépasse, en
-situation d'exploitation à
-pleine charge, les valeurs
-limites de l'ordonnance sur
-la protection de l'air
+Autorité d’octroi du
+permis de construire
 
 8
 
-a
-
-de plus de vingt fois
-pour les substances
-consignées au
-chiffre 5 de l'annexe
-1, ou
-
-b
-
-de plus de cent fois
-pour les autres
-substances
-consignées dans
-l'annexe 1
-
 Autres installations
 
-80.1 [Teneur du 4. 7.
-2001]
-
-80.2 [Teneur du 4. 7.
-2001]
+80.1
 
 Améliorations foncières
-Procédure d'approbation
-générales, c'est-à-dire
-en une ou deux étapes
-remaniements parcellaires au sens de la loi sur les
-touchant plus de 400 ha
-améliorations foncières
-de terrain, ou
-et forestières (LPAF,
-accompagnées de
-RSB 913.1):
-mesures techniques à des 1re étape:
-fins agricoles, telles
-Direction de l'économie
-approbation du projet
-l'irrigation ou le drainage
-publique
-de terres agricoles d'une 2e étape:
-superficie supérieure à 20 approbation du projet de Direction de l'économie
-ha, ou accompagnées de construction
-publique
-modifications de terrain
-portant sur plus de 5 ha,
-ainsi que projets généraux
-de desserte agricole
-concernant une zone
-supérieure à 400 ha
-Projets généraux de
-remaniement parcellaire
-forestier et projets
-généraux de desserte
+générales:
+a. améliorations
+foncières générales
+de plus de 400 ha
+b. améliorations
+foncières générales
+avec irrigation ou
+drainage de terres
+agricoles d’une
+superficie
+supérieure à 20 ha,
+ou modifications de
+terrain supérieures
+à 5 ha
+c.
+
+projets généraux de
+desserte agricole
+concernant une
+zone supérieure à
+400 ha
+
+Procédure selon la loi du 16 Office de l’agriculture
+juin 1997 sur la procédure
+et de la nature
+des améliorations foncières et
+forestières (LPAF) [RSB
+913.1]
+
+80.2
+
+Projets de desserte
+Procédure selon la LPAF
 forestière concernant une
 zone supérieure à 400 ha
 (selon le périmètre
-délimité dans l'étude
+délimité dans l’étude
 préliminaire)
 
-Procédure d'approbation
-en une ou deux étapes
-au sens de la loi sur les
-améliorations foncières
-et forestières (LPAF,
-RSB 913.1):
-1re étape:
-Direction de l'économie
-approbation du projet
-publique
-2e étape:
-approbation du projet de Direction de l'économie
-publique
-construction
+Office des forêts
 
 80.3
 
 Gravières, sablières,
 carrières et autres
-exploitations d'extraction
+exploitations d’extraction
 de matériaux non utilisés
 à des fins de production
-d'énergie, d'un volume
-global d'exploitation
+d’énergie, d’un volume
+global d’exploitation
 supérieur à 300 000 m3
 
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 80.4
 
-Installations destinées à
-Procédure d'octroi du
-Autorité d'octroi du
-l'élevage d'animaux de
-permis de construire (loi permis de construire
-rente, comprenant plus de sur les constructions,
-RSB 721.0)
-– 125 places pour le
-gros bétail (étables
-d'alpage exceptées)
-ou
-–
+Installations destinées à Procédure d’octroi du permis
+l’élevage d’animaux de
+de construire (LC)
+rente, lorsque la capacité
+de l’exploitation (étables
+d’alpage exceptées) est
+supérieure à 125 unités
+de gros bétail (UGB).
+Selon l’ordonnance du 7
+décembre 1998 sur la
+terminologie agricole et la
+reconnaissance des
+formes d’exploitation
+(ordonnance sur la
+terminologie agricole
+[OTerm]) [RS 910.91], le
+coefficient de conversion
+en UGB des animaux
+consommant des
+fourrages grossiers est de
+0,5.
 
-100 places pour les
-veaux à l'engrais ou
-
-–
-
-75 places pour les
-truies mères ou
-
-–
-
-500 places pour les
-porcs à l'engrais ou
-
-–
-
-6000 places pour
-les pondeuses ou
-
-–
-
-6000 places pour
-les poulets à
-l'engrais ou
-
-–
-
-1500 places pour
-les dindes à
-l'engrais.
+Autorité d’octroi du
+permis de construire
 
 80.5
 
-Centres commerciaux
-d'une surface de vente
-supérieure à 5000 m2
+Centres commerciaux et
+magasins spécialisés
+d’une surface de vente
+supérieure à 7500 m2
 
-Procédure d'octroi du
-Autorité d'octroi du
-permis de construire (loi permis de construire
-sur les constructions,
-RSB 721.0)
+Procédure d’octroi du permis
+de construire (LC)
+
+Autorité d’octroi du
+permis de construire
 
 80.6
 
-Places de transbordement Si aucune procédure
-beco [Teneur du 26. 2.
-2003]
+Places de transbordement Procédure d’octroi du permis
 des marchandises et
-d'octroi du permis de
-centres de distribution,
-construire n'est menée:
-disposant d'une surface
-procédure d'approbation
-de stockage supérieure à d'installations (loi sur le
-travail, les entreprises et
-20 000 m2
-les installations, RSB
-832.01)
+de construire (LC)
+centres de distribution
+disposant d’une surface
+de stockage des
+marchandises supérieure
+à 20 000 m2 ou d’un
+volume de stockage
+supérieur à 120 000 m3
+
+Autorité d’octroi du
+permis de construire
 
 80.7
 
 Installations fixes de
-Procédure d'octroi du
-Autorité d'octroi du
-radiocommunication [Pour permis de construire (loi permis de construire
-la définition officielle de ce
-sur les constructions,
-beco [Teneur du 26. 2.
-terme, il est renvoyé à
-2003]
-RSB 721.0)
-l'article premier de
-Si aucune procédure
-l'ordonnance du 25 mars
-d'octroi du permis de
-1992 sur les concessions en construire n'est menée:
-matière de
-procédure d'approbation
-télécommunications (RS
-d'installations (loi sur le
-784.102.1)] (uniquement
-travail, les entreprises et
-les équipements de
-les installations, RSB
-transmission) d'une
-832.01)
+radiocommunication
+(uniquement les
+équipements de
+transmission) d’une
 puissance de 500 kW ou
-plus
+plus [Cf. article 2 de
 
-80.8 [Introduit le 4. 7.
-2001]
+Autorité d’octroi du
+permis de construire
 
-Entreprises dont les
-Procédure d'octroi du
-Autorité d'octroi du
-activités impliquent des
-permis de construire (loi permis de construire
+l’ordonnance fédérale du 14
+juin 2002 sur les
+installations de
+télécommunication (RS
+784.101.2)]
+
+Procédure d’octroi du permis
+de construire (LC)
+
+80.8
+
+Entreprises dans
+Procédure d’octroi du permis
+lesquelles doit être
+de construire (LC)
+réalisée une activité
+impliquant des
 organismes
-sur les constructions,
 génétiquement modifiés
-RSB 721.0)
-ou pathogènes de classe
-de risque 3 ou 4 au sens
-de l'ordonnance du 25
-août 1999 sur l'utilisation
-des organismes en milieu
+ou pathogènes des
+classes 3 ou 4 au sens de
+l’ordonnance fédérale du
+25 août 1999 sur
+l’utilisation des
+organismes en milieu
 confiné (ordonnance sur
-l'utilisation confinée, OUC)
-[RS 814.912]
+l’utilisation confinée
+[OUC]) [RS 814.912]
 
 Appendice
-16.5.1990 O
-BL 1990/282; en vigueur dès le 1. 9. 1990
-Modifications
-24.3.1993 O
-BL 1993/268; en vigueur dès le 1. 1. 1993
-19.5.1993 O
-BL 1993/383; O sur le travail, les entreprises et les installations (art. 7); en vigueur dès le 1. 7. 1993
-22.2.1995 O
-ROB 95–24 (art. 37); O fixant les émoluments de l'administration cantonale; en vigueur dès le 1. 5. 1995
-18.12.1996 O
-ROB 97–17; en vigueur dès le 1. 3. 1997
-Dispostion transitoire
-Toute autorité mène à leur terme les procédures pendantes, selon l'ancien droit. Si la procédure
-d'établissement d'un plan de quartier au sens de l'article 7 et de l'annexe ou la procédure d'édiction d'un
-plan d'aménagement des eaux est réputée procédure décisive, la procédure est considérée comme
-pendante à compter du dépôt du projet pour examen préalable.
-4.7.2001 O
-ROB 01–50; en vigueur dès le 1. 10. 2001
-26.2.2003 O
-ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
-ECO, OO ECO); en vigueur dès le 1. 5. 2003
-3.3.2004 O
-ROB 04–26; en vigueur dès le 1. 7. 2004
-26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
-29.10.2008 O
-ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–117; en vigueur dès le 1. 1. 2010
+
+Autorité d’octroi du
+permis de construire
