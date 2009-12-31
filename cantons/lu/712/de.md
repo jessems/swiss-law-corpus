@@ -3,107 +3,17 @@ jurisdiction: "LU"
 number: "712"
 title: "Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60828/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11511"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-712
-
-Titel
-
-Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw
-
-Abkürzung
-Datum
-
-23. April 1996
-
-Inkrafttreten
-
-1. Juli 1996
-
-Fundstelle
-
-G 1996 71
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (109KB)
-
-Tabelle der Änderungen der Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw
-vom 23. April 1996 (G 1996 71)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Planungs- und
-Bauverordnung
-Änderung
-Änderung
-
-27. 11. 01
-
-—
-
-G 2001 385
-
-§§ 11, 12
-
-geändert
-
-12. 12. 06
-11. 12. 07
-
-—
-—
-
-G 2006 451
-G 2007 445
-
-§ 13
-§§ 2, 12
-
-geändert
-geändert
-
-2.
-3.
-
-1
-
-SRL Nr. 712
+Nr. 712
 Verordnung
 zum Schutz des Steinibachriedes
 in der Gemeinde Horw
-vom 23. April 1996*
+vom 23. April 1996* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
@@ -126,15 +36,17 @@ Die Renaturierung beeinträchtigter Teile des Schutzgebiets ist zu fördern.
 §2
 
 Geschütztes Gebiet
-
-1
-
 Das geschützte Gebiet wird in eine Naturschutzzone, eine Umgebungszone und eine
 Wasserzone eingeteilt.
+1
+
 2
 
 Die Zonen sind in einem Plan 1:2000 vom 23. April 1996 eingezeichnet. Der Plan ist
 Bestandteil dieser Verordnung.
+3
+Der Plan liegt in der Gemeinde Horw und in der Dienststelle Landwirtschaft und
+Wald2 zur Einsicht auf. 3
 
 * G 1996 71
 1
@@ -144,12 +56,7 @@ SRL Nr. 709a
 
 Nr. 712
 
-3
-Der Plan liegt in der Gemeinde Horw und in der Dienststelle Umwelt und Energie zur
-Einsicht auf.2
-
 §3
-
 Bauten und Anlagen
 Bauten und Anlagen im Sinn der Verordnung sind
 a. Hoch- und Tiefbauten aller Art,
@@ -164,13 +71,13 @@ II. Schutzbestimmungen
 §4
 
 Naturschutzzone
-
-1
-
 In der Naturschutzzone sind alle Vorkehrungen untersagt, die eine Veränderung des
 Wasser- oder des Stoffhaushaltes oder die Beeinträchtigung der moortypischen Fauna
 und Flora bewirken.
+1
+
 2
+
 Insbesondere ist es verboten,
 a. Dünger aller Art auszubringen,
 b. Pflanzenbehandlungsmittel zu verwenden,
@@ -186,21 +93,22 @@ Die Naturschutzzone darf nur auf dem bestehenden Weg westlich des Dorfbachs betr
 §5
 
 Umgebungszone
+In der Umgebungszone sind alle Veränderungen des Wasser- und des Stoffhaushalts
+untersagt, die sich auf die Naturschutzzone nachhaltig auswirken.
 
 1
 
-In der Umgebungszone sind alle Veränderungen des Wasser- und des Stoffhaushalts
-untersagt, die sich auf die Naturschutzzone nachhaltig auswirken.
 2
 
 Insbesondere ist es verboten,
-
+a. Dünger aller Art auszubringen,
 2
-
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 2, 9, 10 und 12 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+3
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 Nr. 712
-a.
 b.
 c.
 d.
@@ -210,7 +118,6 @@ g.
 
 3
 
-Dünger aller Art auszubringen,
 Pflanzenbehandlungsmittel zu verwenden,
 Gartenbau zu betreiben,
 Laub-, Garten- und sonstige Abfälle zu deponieren,
@@ -219,24 +126,18 @@ standortfremde, nicht einheimische Pflanzen und Tiere einzusetzen,
 Hunde laufen zu lassen.
 
 §6
+1
+2
 
 Wasserzone
-
-1
-
 In der Wasserzone sind sämtliche Erholungs- und Sportaktivitäten verboten.
-
-2
 
 Die Wasserzone wird in geeigneter Weise markiert.
 
 §7
-
 Verbot von Bauten und Anlagen
-
 Im geschützten Gebiet ist es verboten, Bauten und Anlagen zu errichten oder ihren
 Zweck wesentlich zu ändern.
-
 §8
 
 Pflanzen- und Tierschutz
@@ -246,7 +147,6 @@ Pflanzen- und Tierschutz
 Im geschützten Gebiet dürfen Pflanzen weder gepflückt, ausgegraben, ausgerissen
 noch auf andere Weise zum Absterben gebracht werden. Vorbehalten bleibt § 10 Absatz 3.
 2
-
 Es ist untersagt, Tiere zu töten, zu verletzen, zu fangen und zu stören oder ihre Eier,
 Larven, Puppen, Nester und Brutstätten zu beschädigen, zu zerstören oder wegzunehmen.
 3
@@ -256,8 +156,8 @@ Die Ausübung der Jagd und die Sportfischerei sind verboten.
 §9
 
 Gehölze
-
-Pflegemassnahmen für Gehölze sind nach Massgabe der Dienststelle Umwelt und Energie3 durchzuführen. Im übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 19894.
+Pflegemassnahmen für Gehölze sind nach Massgabe der Dienststelle Landwirtschaft und
+Wald durchzuführen. Im übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 19894.
 
 § 10
 
@@ -267,58 +167,56 @@ Pflege und Bewirtschaftung
 
 Die Pflege und Bewirtschaftung der geschützten Gebiete bleibt grundsätzlich den
 Grundeigentümern und Bewirtschaftern überlassen.
+2
 
-3
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den
-§§ 9, 10 und 12 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt
-und Energie» ersetzt.
+Die Dienststelle Landwirtschaft und Wald legt die sachgemässe Pflege in einem Pflegeplan fest. Sie kann mit Grundeigentümern und Bewirtschaftern Pflegevereinbarungen
+treffen.
+
 4
+
 SRL Nr. 717
 
 4
 
 Nr. 712
 
-2
-Die Dienststelle Umwelt und Energie legt die sachgemässe Pflege in einem Pflegeplan
-fest. Sie kann mit Grundeigentümern und Bewirtschaftern Pflegevereinbarungen treffen.
 3
 
 Die Streue ist, soweit notwendig, einmal im Zeitraum von Mitte September bis Mitte
 Februar zu schneiden und wegzuführen.
+
 4
 
 Wird die Pflege der Naturschutzzone vernachlässigt, sorgt der Kanton dafür. Die
 Grundeigentümer und Bewirtschafter haben nach § 28 Absatz 3 des Gesetzes über den
-Natur- und Landschaftsschutz5 die erforderlichen Pflegemassnahmen zu dulden.
+Natur- und Landschaftsschutz 5 die erforderlichen Pflegemassnahmen zu dulden.
 
 § 11
 
 Ausnahmen
-
-1
-
 Ausnahmen von den Zonenvorschriften können bewilligt werden,
 a. im Interesse der Schutzziele oder
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht beeinträchtigt werden.
+1
+
 2
 
-Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 19996,
-die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 19797
-und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 19898.9
+Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 6,
+die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 7
+und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 19898. 9
 
 § 12
 
 Zuständigkeit
-
+Zuständig ist
+a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 10 gemäss § 58 der Planungs- und Bauverordnung vom 27. November 200111, 12
+b. für Baubewilligungen die Gemeinde, 13
+c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 1
 
-Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation10 gemäss § 58 der Planungs- und Bauverordnung vom 27. November 200111,12
-b. für Baubewilligungen die Gemeinde,13
-c. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
 2
-Die Dienststelle Umwelt und Energie ist bei sämtlichen Bewilligungsverfahren für
+
+Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für
 Bauten und Anlagen anzuhören.
 
 5
@@ -351,11 +249,10 @@ III. Widerhandlungen
 § 13
 
 Strafbestimmungen
-
+Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen
+oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 14
 1
 
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen
-oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.14
 2
 
 Wer gegen die Vorschriften der §§ 4, 5, 6 Absatz 1, 7, 8, 9 und 10 Absatz 3 verstösst,
@@ -367,7 +264,6 @@ IV. Schlussbestimmungen
 § 14
 
 Aufhebung eines Erlasses
-
 Die Verordnung zum Schutze des Steinibachriedes (Horwerbucht) in der Gemeinde
 Horw vom 5. Mai 197215 wird aufgehoben.
 
