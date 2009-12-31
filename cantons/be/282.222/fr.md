@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.222"
 title: "Verordnung über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/120035/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21735"
 format: "pdf"
 ---
@@ -56,14 +56,17 @@ analogue ou un certificat de capacité équivalent, fédéral ou d’un autre ca
 préposées aux poursuites et faillites en fonction au moment de l’entrée en vigueur de la présente
 ordonnance, ne sont pas tenus d’être titulaires d’un certificat de capacité. L’autorité cantonale de
 surveillance statue sur les autres exceptions.
-Art. 3
+Art. 3 [Teneur du 14. 10. 2009]
 Commissions de la formation
 1. Nomination
-1 L’autorité cantonale de surveillance nomme une commission francophone et une commission
+1 Les commissions de la formation francophone et germanophone se constituent elles-mêmes. Chacune
 
-germanophone de la formation.
-2 Elle désigne le président ou la présidente de chacune des deux commissions.
+nomme ses nouveaux membres ainsi que son président ou sa présidente en tenant compte des
+dispositions de l’article 4.
+2 Si une commission de formation ne peut procéder aux nominations, l’autorité cantonale de surveillance
 
+s’en charge à titre supplétif après avoir consulté la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques et le directoire des offices des poursuites et des faillites.
 Art. 4
 2. Composition
 1 Chacune des deux commissions de la formation se compose au minimum d’un ou d’une juge à la Cour
@@ -71,7 +74,6 @@ Art. 4
 suprême, de toutes les personnes chargées de la formation, et d’un représentant ou d’une représentante
 de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. Un membre peut
 siéger simultanément dans les deux commissions.
-
 2 La durée du mandat est de quatre ans. Le mandat se termine automatiquement si un membre quitte la
 
 fonction en raison de laquelle il a été nommé. Un remplaçant ou une remplaçante est nommée pour la
@@ -142,9 +144,9 @@ autres modules introduits par les commissions de la formation.
 personnes qu’elle emploie les coûts de fréquentation des modules ou d’une formation externe analogue.
 Art. 10
 Indemnités
+
 Les membres des commissions ainsi que les personnes chargées de la formation touchent les indemnités
 suivantes:
-
 a
 
 Formation:
@@ -181,6 +183,9 @@ Approuvée par le Département fédéral de justice et police le 15 janvier 200
 Appendice
 20.12.2006 O
 ROB 07–22; en vigueur dès le 1. 3. 2007
-Modification
+Modifications
 19.12.2007 O
 ROB 08–15; en vigueur dès le 1. 4. 2008
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
