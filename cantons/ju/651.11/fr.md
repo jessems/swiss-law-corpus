@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651.11"
 title: "Ordonnance concernant la péréquation financière"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45548/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/45551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8495"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant la péréquation financière
 du 23 mai 2006
 
 Le Gouvernement de la République et Canton du Jura,
-vu la loi du 20 octobre 2004 concernant la péréquation financière1),
+vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 arrête :
 
 CHAPITRE PREMIER : Indice des ressources
@@ -24,15 +24,16 @@ SECTION 1 : Généralités
 Principe
 
 Article premier 1 L'indice des ressources de chaque commune est déterminé
-conformément à l'article 6 de la loi concernant la péréquation financière1) et
+conformément à l'article 6 de la loi concernant la péréquation financière 1) et
 aux dispositions de la présente ordonnance.
-2
-
 Il se calcule au moyen de la formule qui se trouve dans l’annexe de la
 présente ordonnance sous chiffre 12).
+2
+
 Base
 
-Art. 2 Les éléments nécessaires à la détermination de l’indice des
+Art. 2
+Les éléments nécessaires à la détermination de l’indice des
 ressources et aux autres calculs de la péréquation sont extraits des comptes
 communaux.
 SECTION 2 : Détermination de l'indice des ressources
@@ -42,10 +43,10 @@ Rendement brut
 Art. 3 1 Le rendement brut est égal à la somme des éléments énumérés aux
 lettres a à f :
 a) Impôts des personnes physiques :
-impôt sur le revenu;
-impôt sur la fortune;
-impôt à la source;
-part communale au produit de l'impôt des travailleurs frontaliers, prise en
+ impôt sur le revenu;
+ impôt sur la fortune;
+ impôt à la source;
+ part communale au produit de l'impôt des travailleurs frontaliers, prise en
 compte à sa valeur effective.
 b) Impôts des personnes morales
 
@@ -54,29 +55,27 @@ b) Impôts des personnes morales
 651.11
 c) Taxe immobilière
 d) Variations d'impôts ordinaires (augmentations) :
-impôt sur le revenu et la fortune;
-impôt sur le bénéfice et le capital;
-taxe immobilière.
+ impôt sur le revenu et la fortune;
+ impôt sur le bénéfice et le capital;
+ taxe immobilière.
 e) Partages d'impôts (augmentations) :
-impôt sur les personnes physiques;
-impôt sur les personnes morales.
+ impôt sur les personnes physiques;
+ impôt sur les personnes morales.
 f) Autres impôts :
-impôts sur les gains en capital;
-impôts supplémentaires et répressifs.
+ impôts sur les gains en capital;
+ impôts supplémentaires et répressifs.
 Rendement net
 
-2
+2 Le rendement net s'obtient en déduisant du rendement brut les éléments
 
-Le rendement net s'obtient en déduisant du rendement brut les éléments
 énumérés aux lettres g à i :
-
 g) Variation d'impôts ordinaires (diminutions) :
-impôt sur le revenu et la fortune;
-impôt sur le bénéfice et le capital;
-taxe immobilière.
+ impôt sur le revenu et la fortune;
+ impôt sur le bénéfice et le capital;
+ taxe immobilière.
 h) Partages d'impôts (diminutions) :
-impôt sur les personnes physiques;
-impôt sur les personnes morales.
+ impôt sur les personnes physiques;
+ impôt sur les personnes morales.
 i) Contributions liées aux révisions, recours, remises et éliminations d'impôts
 Taxe immobilière
 
@@ -116,9 +115,7 @@ absolue
 
 Art. 8 1 La capacité contributive absolue s’obtient en divisant le rendement
 net défini à l’article 3 par la quotité d’impôt.
-2
-
-La capacité contributive absolue s’exprime en francs.
+2 La capacité contributive absolue s’exprime en francs.
 
 CHAPITRE II : Péréquation des ressources
 SECTION 1 : Alimentation du fonds de péréquation financière
@@ -149,17 +146,16 @@ des moyens disponibles.
 
 La zone neutre commence où la réduction des disparités se termine, à
 savoir en principe à un indice des ressources de 90.
-3
+3 Elle prend fin où l’alimentation du fonds de péréquation commence, à savoir
 
-Elle prend fin où l’alimentation du fonds de péréquation commence, à savoir
 en principe à un indice des ressources de 100.
 Réduction des
 disparités
 
 Art. 12 Le montant versé à titre de la réduction des disparités aux
 communes dont l’indice des ressources se situe au-dessous de la zone
-neutre (art. 10 de la loi concernant la péréquation financière1)) se calcule au
-moyen de la formule qui figure dans l’annexe sous chiffre 42).
+neutre (art. 10 de la loi concernant la péréquation financière 1)) se calcule au
+moyen de la formule qui figure dans l’annexe sous chiffre 4 2).
 
 3
 
@@ -177,11 +173,9 @@ redistribution
 Art. 14 1 Le coefficient de limitation de la redistribution (art. 12 de la loi
 concernant la péréquation financière1)) est déterminé au moyen de la formule
 qui figure dans l'annexe sous chiffre 62).
-2
+2 Le montant de la prestation réduite s'obtient en multipliant la valeur de la
 
-Le montant de la prestation réduite s'obtient en multipliant la valeur de la
 prestation versée en plein par le coefficient de limitation de redistribution.
-
 Transfert de la
 charge fiscale
 ordinaire
@@ -189,14 +183,12 @@ ordinaire
 Art. 14a3) 1 Un coefficient, appelé coefficient de transfert de la charge fiscale
 (kf), peut être introduit dans le calcul de l'alimentation (art. 9), de la réduction
 des disparités (art. 12) et de la dotation minimale (art. 13).
-2
+2 Le coefficient de transfert de la charge fiscale prend en compte tous les
 
-Le coefficient de transfert de la charge fiscale prend en compte tous les
 transferts de la charge fiscale ordinaire entre l'Etat et les communes qui ont
 eu lieu depuis le 1er janvier 2005.
-3
+3 Le Gouvernement détermine, par voie d'arrêté, la valeur du coefficient de
 
-Le Gouvernement détermine, par voie d'arrêté, la valeur du coefficient de
 transfert de la charge fiscale.
 CHAPITRE III : Compensation des charges structurelles
 SECTION 1 : Charges structurelles topographiques
@@ -239,47 +231,54 @@ Art. 17 1 Par charges nettes de commune-centre (art. 19 de la loi concernant
 la péréquation financière1)), il faut comprendre les charges liées à des
 prestations produites par les communes de Delémont et de Porrentruy pour
 une région définie.
-2
+2 Sont compensées les charges nettes annuelles des prestations suivantes
 
-Sont compensées les charges nettes annuelles des prestations suivantes
 des communes-centres :
-a) pour Delémont :
-la bibliothèque de la ville;
-la ludothèque;
-les piscines couverte et de plein air;
-b) pour Porrentruy :
-la bibliothèque municipale;
-la piscine de plein air.
-3
+a)
 
-D'autres prestations donnant droit à compensation peuvent être arrêtées par
+pour Delémont :
+ la bibliothèque de la ville;
+ la ludothèque;
+ les piscines couverte et de plein air;
+b)4) pour Porrentruy :
+ la bibliothèque municipale;
+ la bibliothèque municipale des jeunes;
+ le centre de la jeunesse;
+ la ludothèque municipale;
+ la piscine de plein air.
+3 D'autres prestations donnant droit à compensation peuvent être arrêtées par
+
 le Gouvernement en fonction, notamment, des éléments suivants :
+
+
+
+
+
+Niveaux de
+répartition
+
 les recettes et les charges de fonctionnement de l'année considérée;
 l’importance du cercle des communes bénéficiaires;
 le nombre de lieux de production d’une tâche donnée;
 les éventuelles répartitions de charges existant entre les communes
 concernées.
-Niveaux de
-répartition
 
 Art. 18 1 Les charges nettes de commune-centre sont réparties selon trois
 niveaux différents dans chaque district :
 1. La commune-centre, à savoir Delémont, respectivement Porrentruy.
 2. La couronne urbaine.
 Font partie de la couronne urbaine :
-pour la commune de Delémont : Courrendlin, Courroux, Courtételle,
+ pour la commune de Delémont : Courrendlin, Courroux, Courtételle,
 Develier, Rossemaison et Soyhières;
-pour la commune de Porrentruy : Alle, Bressaucourt, Bure, Coeuve,
-Courchavon, Courgenay, Courtedoux et Fontenais.
-3. Les autres communes du district.
 
 5
 
 651.11
+ pour la commune de Porrentruy : Alle, Bressaucourt, Bure, Coeuve,
+Courchavon, Courgenay, Courtedoux et Fontenais.
+3. Les autres communes du district.
+2 La clé de répartition est fonction, pour la commune-centre, des avantages
 
-2
-
-La clé de répartition est fonction, pour la commune-centre, des avantages
 qu’elle retire des prestations et, pour les autres communes, de l’utilisation par
 leur population et de la distance en temps qui sépare la commune de sa
 commune-centre.
@@ -291,22 +290,19 @@ Art. 19 1 Une aide financière du fonds de soutien stratégique n’est octroyé
 que si la commune requérante se trouve dans une gêne financière à laquelle
 elle ne peut remédier par ses propres moyens, soit en augmentant ses
 recettes, soit en réduisant ses dépenses.
-2
+2 L’octroi de l’aide tient compte des besoins et des moyens financiers de l’Etat
 
-L’octroi de l’aide tient compte des besoins et des moyens financiers de l’Etat
 et des communes.
 Procédure
 
 Art. 20 1 La commune adresse par écrit sa requête au Service des
 communes.
-2
+2 Le Service des communes entreprend les démarches nécessaires et utiles
 
-Le Service des communes entreprend les démarches nécessaires et utiles
 et soumet une proposition au préavis de la commission du fonds de
 péréquation.
-3
+3 Le Gouvernement détermine annuellement, par voie d'arrêté, les communes
 
-Le Gouvernement détermine annuellement, par voie d'arrêté, les communes
 bénéficiaires et les montants à octroyer.
 Plan d'action
 
@@ -328,13 +324,12 @@ de l'aide
 Art. 23 Il est loisible au Gouvernement de prescrire le remboursement total
 ou partiel de l’aide, si :
 a) la situation financière de la commune s'améliore considérablement;
-b) l’utilisation de l’aide ne respecte pas le plan d’action ou les conditions
-d’octroi.
 
 6
 
 651.11
-
+b) l’utilisation de l’aide ne respecte pas le plan d’action ou les conditions
+d’octroi.
 CHAPITRE V : Procédure d'alimentation et de versement du fonds de
 péréquation financière
 Part des
@@ -349,25 +344,21 @@ nette du fonds de péréquation financière dépasse 200 000 francs s’acquitte
 de leur part en dix versements égaux échelonnés entre les mois de mars et
 de décembre de l’année durant laquelle l’alimentation est due. Le dernier jour
 de chaque mois est pris comme valeur de crédit.
-2
+2 Les communes pour lesquelles ce montant est supérieur à 10 000 francs
 
-Les communes pour lesquelles ce montant est supérieur à 10 000 francs
 mais inférieur ou égal à 200 000 francs s’acquittent de leur part en trois
 versements égaux pour les mois d’avril, juin et septembre de l’année durant
 laquelle l’alimentation est due. Le dernier jour de ces mois est pris comme
 valeur de crédit.
-3
+3 Les communes pour lesquelles ce montant est inférieur ou égal à 10 000
 
-Les communes pour lesquelles ce montant est inférieur ou égal à 10 000
 francs s’acquittent de leur part en un versement unique pour le 30 avril de
 l’année durant laquelle l’alimentation est due.
-4
+4 Si le
 
-Si le versement n’a pas été effectué en temps utile, un intérêt moratoire
+versement n’a pas été effectué en temps utile, un intérêt moratoire
 correspondant au taux fixé par le Gouvernement est facturé aux communes.
-5
-
-Les versements anticipés ne donnent pas lieu à des intérêts rémunératoires.
+5 Les versements anticipés ne donnent pas lieu à des intérêts rémunératoires.
 
 b) aux
 versements du
@@ -395,14 +386,14 @@ provenant du fonds de soutien stratégique (art. 26, lettre b, de la loi
 concernant la péréquation financière1)) sont effectués selon les modalités
 définies aux articles 25 et 26 de la présente ordonnance.
 
+7
+
+651.11
+
 Abrogation
 
 Art. 28 L’ordonnance du 13 décembre 1988 réglant le mode de calcul de la
 capacité économique et financière des communes est abrogée.
-
-7
-
-651.11
 
 Entrée en vigueur
 
@@ -419,10 +410,14 @@ Le chancelier : Sigismond Jacquod
 
 3)
 
+4)
+
 RSJU 651
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
 se trouve dans le Journal officiel 2006, n° 26, p. 412-416
-Introduit par le ch. l de l'ordonnance du 12 décembre 2006, en vigueur depuis le 1er janvier
+Introduit par le ch. l de l'ordonnance du 12 décembre 2006, en vigueur depuis le 1 er janvier
 2007
+Nouvelle teneur selon le ch. I de l'ordonnance du 27 octobre 2009, en vigueur depuis le
+1er janvier 2010
 
 8
