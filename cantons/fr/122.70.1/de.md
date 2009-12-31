@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28847/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -171,8 +171,11 @@ Anstalt fallen, an Stabseinheiten oder an die Dienstchefinnen und
 Dienstchefs delegieren. Die Genehmigung durch den Staatsrat nach Artikel
 8 Bst. e bleibt vorbehalten.
 Art. 10
+
 Dienstchefin oder Dienstchef
+
 1 Die Dienstchefinnen oder -chefs haben folgende Aufgaben:
+
 a) Sie geben die notwendigen Anweisungen, damit das Personal der
 Dienststelle seine Arbeit im Hinblick auf die zu erreichenden Ziele
 planen und organisieren kann.
@@ -1018,6 +1021,7 @@ eingeholt werden.
 erhebliches öffentliches Interesse dies erfordert.
 3 Die gleichen Vorschriften gelten für das Vorlegen offizieller Akten vor
 Gericht und für das Aushändigen von Bestätigungen.
+
 21
 
 Staatspersonal – G
@@ -1357,8 +1361,8 @@ Arbeitgeberzulage für Kinder, sofern sie für deren Unterhalt aufkommen.
 2 Die Anspruchsberechtigung für eine Arbeitgeberzulage für Kinder richtet
 sich nach Artikel 7 des Gesetzes vom 26. September 1990 über die
 Familienzulagen.
-3 Die Zulage wird bis zum vollendeten 15. Altersjahr des Kindes
-ausgerichtet ; für Kinder in Ausbildung oder invalide Kinder wird der
+3 Die Zulage wird bis zum vollendeten 16. Altersjahr des Kindes
+ausgerichtet; für Kinder in Ausbildung oder invalide Kinder wird der
 Anspruch auf die Zulage bis zum vollendeten 25. Altersjahr verlängert.
 4 Die Ausführungsbestimmungen legen ausserdem fest :
 a) die Höhe der Zulage sowie die Einzelheiten für die Gewährung ;
@@ -1387,7 +1391,6 @@ Staatspersonal – G
 2 Das Geschenk besteht wahlweise in einem Geldbetrag, einem bezahlten
 
 Urlaub oder einer Kombination dieser beiden.
-
 3 Die Mitarbeiterinnen und Mitarbeiter können den bezahlten Urlaub in
 
 einem Mal beziehen oder ihn im Rahmen der Arbeitszeitgestaltung
@@ -1544,8 +1547,17 @@ Staatspersonal – G
 
 122.70.1
 
-Art. 115 Soziale Hilfe
+Art. 114a Vaterschaft
+1 Bei der Geburt seines Kindes hat der Mitarbeiter Anspruch auf bezahlten
+Vaterschaftsurlaub von fünf Arbeitstagen.
+2 Der Staatsrat regelt die Einzelheiten für die Gewährung dieses bezahlten
+Urlaubs.
+Art. 115
+
+Soziale Hilfe
+
 1 Gerät eine Mitarbeiterin oder ein Mitarbeiter in Not, so kann sie oder er
+
 eine zeitweilige materielle Hilfe aus dem Sozialfonds beantragen.
 2 Die Bedingungen und die Einzelheiten für die Gewährung der Hilfe
 werden in den Ausführungsbestimmungen geregelt.
@@ -1574,8 +1586,15 @@ bezahlten Kurzurlaub.
 2 Den Mitarbeiterinnen und Mitarbeitern kann auch längerer bezahlter
 Urlaub gewährt werden, und zwar für eine Ausbildung, eine Aufgabe von
 allgemeinem Interesse oder aus anderen triftigen Gründen.
+
+34
+
+Staatspersonal – G
+
+122.70.1
+
 Art. 119 b) Öffentliche Ämter
-Mitarbeiterinnen und Mitarbeiter haben für die Ausübung eines
+1 Die Mitarbeiterinnen und Mitarbeiter haben für die Ausübung eines
 gemäss
 eidgenössischer
 und
@@ -1586,14 +1605,6 @@ obligatorischen öffentlichen Amtes Anspruch auf höchstens 15 Arbeitstage
 bezahlten Urlaub pro Jahr.
 2 Die Ausübung eines öffentlichen Amtes bedarf der Bewilligung. Diese
 kann nur dann verweigert werden, wenn das Amt mit der beim Staat
-1 Die
-
-34
-
-Staatspersonal – G
-
-122.70.1
-
 ausgeübten Funktion nicht vereinbar ist. Um die Bewilligung muss
 rechtzeitig nachgesucht werden, so dass die Situation im Fall einer Wahl
 klar ist, bevor die Kandidatur eingereicht wird.
@@ -1619,6 +1630,13 @@ Mitarbeiterinnen und Mitarbeitern.
 Art. 122 Vereinsrecht
 Das Vereinsrecht ist den Mitarbeiterinnen und Mitarbeitern im Rahmen der
 Bundesverfassung gewährleistet.
+
+35
+
+Staatspersonal – G
+
+122.70.1
+
 Art. 123 Recht auf Konsultation und Information
 1 Das Personal hat das Recht, zu Entwürfen von Gesetzesbestimmungen
 und von allgemein verbindlichen Entscheiden, die das Personal betreffen,
@@ -1628,12 +1646,6 @@ Dienststellen sowie über die Personalverbände konsultiert.
 3 Das Vernehmlassungsverfahren erfolgt in der Regel schriftlich. Die Frist
 beträgt mindestens 2 Monate. Für periodische Massnahmen, die sich zum
 Beispiel aus der Anwendung von Artikel 81 ergeben, kann die
-35
-
-Staatspersonal – G
-
-122.70.1
-
 Vernehmlassung jedoch auch mündlich und in einer kürzeren Frist
 erfolgen.
 Art. 124 Schutz der Personaldaten
@@ -1666,7 +1678,15 @@ ihrer
 Funktion
 vermutlich
 ungerechtfertigten Drohungen und Angriffen ausgesetzt sind.
-2 Wird gegen Mitarbeiterinnen und Mitarbeiter wegen einer strafbaren
+36
+
+Staatspersonal – G
+
+122.70.1
+
+2 Wird
+
+gegen Mitarbeiterinnen und Mitarbeiter wegen einer strafbaren
 Handlung, die sie in Ausübung ihrer Funktion Dritten gegenüber begangen
 haben sollen, Strafklage oder Anzeige erhoben, so gewährt ihnen der Staat
 auf Verlangen Rechtsschutz. Dasselbe gilt, wenn eine Mitarbeiterin oder
@@ -1676,12 +1696,6 @@ Klage einreichen muss.
 3 Werden Mitarbeiterinnen und Mitarbeiter für schuldig befunden, so
 werden ihnen die Kosten dieses Rechtsschutzes auferlegt, sofern sie ihre
 Dienstpflichten vorsätzlich oder grobfahrlässig verletzt haben.
-36
-
-Staatspersonal – G
-
-122.70.1
-
 12. KAPITEL
 Berufsverbände und Gewerkschaften
 Art. 128 Anerkannte Sozialpartner
@@ -1706,16 +1720,6 @@ oder dieser die Beitragszahlung nicht ausdrücklich ablehnt.
 4 Die Beitragshöhe und die Zahlungsart sowie die Form der
 Ablehnungserklärung und die Frist für die Einreichung werden in den
 Ausführungsbestimmungen geregelt.
-13. KAPITEL
-Administrativuntersuchung
-Art. 129
-Im Falle einer Administrativuntersuchung über den Betrieb einer
-Verwaltungseinheit sind die Mitarbeiterinnen und Mitarbeiter verpflichtet,
-die Untersuchung durch Zeugenaussagen und Beibringen aller nötigen
-Beweismittel zu unterstützen.
-2 Die Administrativuntersuchung kann zur Einleitung eines Verfahrens
-gegen Mitarbeiterinnen und Mitarbeiter führen.
-1
 
 37
 
@@ -1723,8 +1727,16 @@ Staatspersonal – G
 
 122.70.1
 
+13. KAPITEL
+Administrativuntersuchung
+Art. 129
+1 Im Falle einer Administrativuntersuchung über den Betrieb einer
+Verwaltungseinheit sind die Mitarbeiterinnen und Mitarbeiter verpflichtet,
+die Untersuchung durch Zeugenaussagen und Beibringen aller nötigen
+Beweismittel zu unterstützen.
+2 Die Administrativuntersuchung kann zur Einleitung eines Verfahrens
+gegen Mitarbeiterinnen und Mitarbeiter führen.
 3 Die Ergebnisse einer Administrativuntersuchung dürfen nur dann gegen
-
 Mitarbeiterinnen und Mitarbeiter verwendet werden, wenn diese davon in
 Kenntnis gesetzt werden und ihr Anspruch auf rechtliches Gehör
 gewährleistet ist.
@@ -1752,6 +1764,13 @@ Art. 131 Verfahren zur Wiedererwägung der Personalbeurteilung
 Der Staatsrat erlässt Vorschriften über die Wiedererwägung der
 Personalbeurteilung einer Mitarbeiterin oder eines Mitarbeiters durch die
 vorgesetzte Behörde. Er kann die Dienstchefinnen oder -chefs und die
+
+38
+
+Staatspersonal – G
+
+122.70.1
+
 Direktorinnen oder Direktoren der Anstalten als letzte Stufe zur
 Behandlung von Wiedererwägungsgesuchen bezeichnen.
 Art. 132
@@ -1765,17 +1784,9 @@ hin zum Staatsrat, angefochten werden.
 2 Die erstinstanzlichen Entscheide und Beschwerdeentscheide des
 Staatsrats können mit einer Beschwerde an das Kantonsgericht
 angefochten werden.
-38
-
-Staatspersonal – G
-
-122.70.1
-
 3 Entscheide, die eine Personalbeurteilung betreffen, können jedoch nicht
-
 selbständig Gegenstand einer Beschwerde sein.
 4 Die Spezialgesetze bleiben vorbehalten.
-
 Art. 133 b) Verfahren
 1 Das Beschwerdeverfahren richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege; vorbehalten bleiben die folgenden Absätze.
@@ -1797,6 +1808,13 @@ Anstellungsvertrag festgesetzten Probezeit bleibt das alte Gesetz auf die
 Mitarbeiterinnen und Mitarbeiter anwendbar.
 2 Nach Ablauf der Probezeit nach altem Recht unterstehen die
 Mitarbeiterinnen und Mitarbeiter der in Artikel 31 vorgesehenen
+
+39
+
+Staatspersonal – G
+
+122.70.1
+
 einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
 wird dabei angerechnet.
 3 Ernennung und Bestätigung werden nach dem Inkrafttreten des Gesetzes
@@ -1806,13 +1824,6 @@ Art. 135 Administrativ- und Disziplinarverfahren
 Gesetzes hängig sind, werden nach dem alten Gesetz weitergeführt.
 2 Entscheide, die im Rahmen dieser Verfahren gefällt werden, behalten ihre
 Wirkung nach dem alten Gesetz.
-
-39
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 136 Besitzstand des Funktionsgehalts
 Beim Übergang vom alten zum neuen Gesetz muss beim Funktionsgehalt
 der Besitzstand zum Zeitpunkt des Inkrafttretens des neuen Gesetzes
@@ -1844,6 +1855,13 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
+
+40
+
+Staatspersonal – G
+
+122.70.1
+
 Art. 140 b) Gesetz über die Besoldung des Staatspersonals
 Das Gesetz vom 26. Februar 1987 über die Besoldungen des
 Staatspersonals
@@ -1857,13 +1875,6 @@ Art. 141 c) Gesetz über die Pensionskasse des Staatspersonals
 Das Gesetz vom 29. September 1993 über die Pensionskasse des
 Staatspersonals (PKG, SGF 122.73.1) wird wie folgt geändert:
 ...
-
-40
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 142 d) Andere Gesetze
 Die mit Inkrafttreten dieses Gesetzes erforderlichen Änderungen anderer
 Gesetze und Reglemente erfolgen in einem Gesetz und in einem
