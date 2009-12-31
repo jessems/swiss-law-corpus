@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/175117/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/175118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31388"
 format: "pdf"
 ---
@@ -85,8 +85,8 @@ c) les sommes versées au titre d’une obligation d’entretien en vertu du dro
 2 Le Conseil d’Etat fixe par voie réglementaire les limites du loyer maximum pris en compte.
 3 L’Hospice général est autorisé à demander à la caisse-maladie du bénéficiaire toute information au sujet des cotisations qu’il doit acquitter.
 Art. 7 Fortune
-1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l’intéressé les éléments suivants, évalués conformément à la loi sur l’imposition des
-personnes physiques (Impôt sur la fortune) :(3)
+1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l'intéressé les éléments suivants, évalués conformément à la loi surl'imposition des
+personnes physiques, du 27 septembre 2009 :(9)
 a) les immeubles, quel que soit le lieu de leur situation;
 b) les valeurs mobilières de toute nature, les mises de fonds, apports et commandites, représentant une part d’intérêt dans une entreprise, une société ou une association;
 c) les créances hypothécaires et chirographaires;
@@ -94,7 +94,7 @@ d) le capital engagé dans une entreprise y compris les marchandises, les approv
 e) les assurances-vie et vieillesse pour leur valeur de rachat;
 f) l’argent comptant, les dépôts dans les banques et caisses d’épargne, les soldes de comptes courants et tous titres représentant la possession d’une somme d’argent;
 g) le cheptel, tant mort que vif.
-2 Les diminutions et les déductions prévues aux articles 7, lettre e, et 15 de la loi sur l’imposition des personnes physiques (Impôt sur la fortune) ne sont pas applicables. (3)
+2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (9)
 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient.
 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8)
 
@@ -310,6 +310,10 @@ Entrée en vigueur
 01.01.2005
 01.07.2008
 
+27.09.2009
+
+01.01.2010
+
 Modifications :
 1. n.t. : 25/4, 31/1a, 37-38
 2. n. : 43; n.t. : 2/2
@@ -320,3 +324,4 @@ Modifications :
 7. n.t. : 40/1
 8. n.t. : 3/1, 5/2a, 7/4, 8/1, 18/4, 22/3, 25/3;
 a. : 7/5
+9. n.t. : 7/1 phr. 1, 7/2
