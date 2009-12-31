@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/3670/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/3672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Verordnung
 Vom 25. April 1988
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 60a Abs. 2 und 3 sowie § 61 Abs. 2 und 3 des Schulgesetzes
-vom 17. März 1981 2), die §§ 6a Abs. 3, 16 Abs. 1 und 22 des Dekrets
-über die Schuldienste vom 29. April 1986 3) sowie § 3 Abs. 2 des Gesundheitsgesetzes (GesG) vom 10. November 1987 4), 5)
+gestützt auf die §§ 60a Abs. 2 und 3 sowie 61 Abs. 2 und 3 des Schulgesetzes vom 17. März 1981 2), die §§ 6a Abs. 3, 16 Abs. 1 und 22 des
+Dekrets über die Schuldienste vom 29. April 1986 3) sowie § 2 Abs. 1 des
+Gesundheitsgesetzes (GesG) vom 20. Januar 2009 4), 5)
 beschliesst:
 
 A. Bildungsberatung 6)
@@ -33,9 +33,9 @@ der zuständigen Schulleitung.
 2) SAR 401.100
 3) SAR 405.110
 4) SAR 301.100
-5) Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006
+5) Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
 
-(AGS 2005 S. 622).
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
 6) Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006
 
 (AGS 2005 S. 622).
@@ -302,8 +302,8 @@ erstmaligen Anstellung im Kanton einer ärztlichen Untersuchung nach vorgängig
 Anstellung
 vorgeschriebenem Untersuchungsformular zu unterziehen.
 2
-Die Untersuchung erfolgt durch den Bezirksarzt oder den Vertrauensarzt
-der zuständigen beruflichen Vorsorgeeinrichtung.
+Die Untersuchung erfolgt durch den Amtsarzt oder den Vertrauensarzt
+der zuständigen beruflichen Vorsorgeeinrichtung. 1)
 3
 In besonderen Fällen kann der untersuchende Arzt weitere Spezialuntersuchungen anordnen.
 4
@@ -335,21 +335,23 @@ Untersuchung hat der Schulträger zu übernehmen.
 1
 Die Lehrer an der Volksschule haben die Gesundheitserziehung als Gesundheitspräventivmedizinische Massnahme dem Lehrplan entsprechend in ihrem erziehung
 Unterricht durchzuführen.
-2
-Sofern bestimmte Unterrichtsthemen es erfordern, können im Einverständnis mit der Schulpflege der Schularzt oder andere Fachkräfte beigezogen werden.
 
+1) Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
 7
 
 405.111
 
 V Schuldienste
 
+Sofern bestimmte Unterrichtsthemen es erfordern, können im Einverständnis mit der Schulpflege der Schularzt oder andere Fachkräfte beigezogen werden.
+3
 Das Erziehungsdepartement sorgt in Zusammenarbeit mit dem Gesundheitsdepartement für die nötige Aus- und Weiterbildung in diesem
 Bereich. Das didaktische Zentrum des Erziehungsdepartementes steht
 Lehrkräften und Schulärzten für Informationen und Dokumentation zur
 Verfügung.
-
-3
+2
 
 Schutzimpfungen
 
@@ -370,16 +372,15 @@ Massnahmen
 
 Tuberkulose
 
-§ 31
+§ 31 1)
 1
-Der Schularzt veranlasst nach Rücksprache mit dem Bezirksarzt die
+Der Schularzt veranlasst nach Rücksprache mit dem Amtsarzt die
 vorgeschriebenen Massnahmen gegen übertragbare Krankheiten gemäss
-Bundesgesetz über die Bekämpfung übertragbarer Krankheiten
-(Epidemiengesetz) vom 18. Dezember 1970 1).
+Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 2).
 2
-Der Bezirksarzt ist befugt, zur Epidemienbekämpfung an den Schulen
-prophylaktische Impfungen und Untersuchungen anzuordnen.
+Der Amtsarzt ist befugt, zur Epidemienbekämpfung an den Schulen prophylaktische Impfungen und Untersuchungen anzuordnen.
 § 32
+1
 Bei einer Erkrankung an offener Tuberkulose oder bei auffällig vielen
 Spontan-Tuberkulinkonvertoren sind alle Schüler einzelner Klassen oder
 ganzer Schulen und deren Lehrkräfte durch den Schularzt oder einen
@@ -387,9 +388,11 @@ Spezialarzt zu untersuchen.
 2
 Die Tuberkulinproben werden nach den Weisungen des kantonsärztlichen Dienstes vom Schularzt durchgeführt. Dieser entscheidet auf Grund
 der Testresultate über weitere Massnahmen.
-1
 
-1) SR 818.101
+1) Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
+2) SR 818.101
 
 8
 
@@ -415,18 +418,35 @@ Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung.
 
 7. Administration
 § 36
-Das Erziehungs- und das Gesundheitsdepartement stellen die notwendigen Formulare
-Formulare zur Verfügung:
+Das Departement Bildung, Kultur und Sport und das Departement Formulare
+Gesundheit und Soziales stellen die notwendigen Formulare zur Verfügung 1):
 a) Für den Schularzt:
 – obligatorische ärztliche Schülerkarte;
 – Mitteilung an die Eltern über das Ergebnis der ärztlichen
 Untersuchung;
 – Schlussbericht über die schulärztliche Tätigkeit an der Volksschule.
-b) Für den Bezirksarzt oder den Vertrauensarzt der zuständigen beruflichen Vorsorgeeinrichtung:
+b) 2) Für den Amtsarzt oder den Vertrauensarzt der zuständigen beruflichen Vorsorgeeinrichtung:
 – ärztliche Untersuchung vor der erstmaligen Anstellung.
+
+1) Fassung
+
+des Einleitungssatzes gemäss Ziff. II./9. der Verordnung zum
+Gesundheitsgesetz (GesV) vom 11. November 2009, in Kraft seit 1. Januar 2010
+(AGS 2009 S. 418).
+2) Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
+9
+
+405.111
+
+Schülerkarte
+
+Tätigkeitsberichte
+
+V Schuldienste
+
 § 37
 1
-Schülerkarte
 Der Schularzt führt über jeden Schüler eine Schülerkarte.
 2
 Bei einem Wechsel der Schule ist die Schülerkarte nach Mitteilung der
@@ -434,19 +454,8 @@ Schulleitung dem zuständigen Schularzt der neuen Schule zu übergeben.
 3
 Nach Abschluss der obligatorischen Schulzeit sowie der Ausbildung an
 Mittelschulen oder Lehrerbildungsanstalten ist die Schülerkarte dem
-
-9
-
-405.111
-
-V Schuldienste
-
 Inhaber der elterlichen Gewalt bzw. dem volljährigen Schüler auszuhändigen.
-
-Tätigkeitsberichte
-
 § 38
-1
 Der Schularzt erstattet auf dem vorgeschriebenen Formular der Schulpflege zuhanden des Schulrates des Bezirks Bericht über die Tätigkeit im
 vergangenen Schuljahr an der Volksschule.
 2
@@ -459,6 +468,7 @@ mit dem Erziehungsdepartement.
 Der Schularzt an Mittelschulen und Lehrerbildungsanstalten erstattet der
 Schulleitung zuhanden des Erziehungsdepartementes nach Abschluss
 eines Schuljahres einen Bericht über seine Tätigkeit.
+1
 
 8. Entschädigung
 § 39 1)
@@ -472,30 +482,24 @@ Stunde.
 Der TARMED-Taxpunktwert entspricht demjenigen für den Unfall-,
 Invaliden- und Militärversicherungsbereich.
 
-III. Schulzahnpflege
-1. Allgemeines
-
-Qualitätssicherung
-
-§ 40 2)
-Die Qualitätssicherung der vorbeugenden Massnahmen obliegt den
-Schulpflegen. Die Gemeinden sind berechtigt, generell oder im Bedarfs1) Fassung gemäss Verordnung vom 17. September 2003, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 17. September 2003, in Kraft seit 1. Januar
 
 2003 (AGS 2003 S. 247).
-2) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
-
-1998 (AGS 1997 S. 387).
 10
 
 V Schuldienste
 
 405.111
 
+III. Schulzahnpflege
+1. Allgemeines
+§ 40 1)
+Die Qualitätssicherung der vorbeugenden Massnahmen obliegt den QualitätsSchulpflegen. Die Gemeinden sind berechtigt, generell oder im Bedarfs- sicherung
 fall einen Zahnarzt beizuziehen, der über eine Berufsausübungsbewilligung gemäss der kantonalen Gesundheitsgesetzgebung verfügt.
 
-2. ... 1)
-§§ 41 und 42 2)
-§ 42a 3)
+2. ... 2)
+§§ 41 und 42 3)
+§ 42a 4)
 1
 Beratung und
 Der Kantonszahnarzt überwacht die Schulzahnpflege.
@@ -508,55 +512,56 @@ Verfügung.
 § 43
 Als Schulzahnpflegehelferin ist wählbar, wer die von der Zahnärzte- Wählbarkeit
 gesellschaft des Kantons Aargau empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
-§ 44
-Die Schulzahnpflegehelferin wird auf Antrag der Schulpflege vom Wahl
-Gemeinderat gewählt. Die Amtsdauer entspricht derjenigen der übrigen
-Gemeindeangestellten.
-§ 45
-1
-Die Schulzahnpflegehelferin führt die vorbeugenden Massnahmen Aufgaben 4)
-gemäss Pflichtenheft durch.
-2
-Die Schulpflege erlässt gemäss den in § 19 des Dekretes über die psychologischen und ärztlichen Schuldienste vom 29. April 1986 5) formu1) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+
+1) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
 2) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-3) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+3) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-4) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+4) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-5) SAR 405.110; AGS 1997 S. 385
-
 11
 
 405.111
 
+Wahl
+
+Aufgaben 1)
+
 V Schuldienste
 
-lierten Vorgaben das Pflichtenheft. Der Kantonszahnarzt stellt den Schulpflegen hierzu ein Musterpflichtenheft zur Verfügung. 1)
+§ 44
+Die Schulzahnpflegehelferin wird auf Antrag der Schulpflege vom
+Gemeinderat gewählt. Die Amtsdauer entspricht derjenigen der übrigen
+Gemeindeangestellten.
+§ 45
+1
+Die Schulzahnpflegehelferin führt die vorbeugenden Massnahmen
+gemäss Pflichtenheft durch.
+2
+Die Schulpflege erlässt gemäss den in § 19 des Dekretes über die psychologischen und ärztlichen Schuldienste vom 29. April 1986 2) formulierten Vorgaben das Pflichtenheft. Der Kantonszahnarzt stellt den Schulpflegen hierzu ein Musterpflichtenheft zur Verfügung. 3)
 3
-Die Schulzahnpflegehelferin hat sich regelmässig fortzubilden. 2)
+Die Schulzahnpflegehelferin hat sich regelmässig fortzubilden. 4)
 
 4. Lehrer
 § 46
 Aufgaben
 
-... 3)
+... 5)
 Die Lehrkräfte unterstützen in geeigneter Weise Behörden und Zahnarzt
 im Bemühen um gesunde Zähne.
 
 1
 2
 
-5. Allgemein vorbeugende Massnahmen 4)
+5. Allgemein vorbeugende Massnahmen 6)
 
 Umfang
-
-Durchführung
 
 § 47
 1
@@ -565,29 +570,20 @@ Die Prophylaxe umfasst die Instruktion und Information der Schüler
 wissenschaftlichen Grundsätzen.
 2
 In der Unterstufe der Primarschule sind die Instruktion und die vorbeugenden Massnahmen obligatorisch.
-3
-Während der übrigen Volksschulzeit ist die Information über die kariesund parodontal-prophylaktischen Massnahmen obligatorisch.
-§ 48
-Die Durchführung der allgemein vorbeugenden Massnahmen kann von
-der zuständigen Schulpflege geeigneten Lehrkräften übertragen werden.
-Deren Instruktion durch einen Zahnarzt ist zu gewährleisten. 5)
-2
-Dieselbe Aufgabe kann wählbaren Schulzahnpflegehelferinnen übertragen werden.
-1
-
 1) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-2) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+2) SAR 405.110; AGS 1997 S. 385
+3) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-3) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+4) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-4) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+5) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-5) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+6) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
 12
@@ -596,11 +592,21 @@ V Schuldienste
 
 405.111
 
+Während der übrigen Volksschulzeit ist die Information über die kariesund parodontal-prophylaktischen Massnahmen obligatorisch.
+3
+
+§ 48
+1
+Die Durchführung der allgemein vorbeugenden Massnahmen kann von Durchführung
+der zuständigen Schulpflege geeigneten Lehrkräften übertragen werden.
+Deren Instruktion durch einen Zahnarzt ist zu gewährleisten. 1)
+2
+Dieselbe Aufgabe kann wählbaren Schulzahnpflegehelferinnen übertragen werden.
 3
 Die Gemeinden können ausserdem die Dienste einer ProphylaxeGehilfin der Zahnärztegesellschaft des Kantons Aargau beanspruchen.
 
 6. Untersuchung
-§ 49 1)
+§ 49 2)
 1
 Zu Beginn jedes Schuljahres geben die Schulen den Inhabern der elter- Kontrolllichen Gewalt pro volksschulpflichtiges Kind einen Gutschein für die untersuchung
 zahnärztliche Kontrolluntersuchung ab.
@@ -608,60 +614,62 @@ zahnärztliche Kontrolluntersuchung ab.
 Innert Monatsfrist nach Abschluss des Schuljahres reichen die Zahnärzte
 die eingelösten Gutscheine den zuständigen Gemeinden bzw.
 Gemeindeverbänden zur Abrechnung ein.
-§§ 50–60 2)
+§§ 50–60 3)
 
 C. Schlussbestimmungen
-§ 60a 3)
+§ 60a 4)
 Die in dieser Verordnung verwendeten Funktions-, Berufs- und Perso- Funktions-,
 Berufs- und
 nenbezeichnungen beziehen sich auf beide Geschlechter.
 Personenbezeichnung
 
-§ 61
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten,
-zusammen mit dem Dekret über die psychologischen und ärztlichen Aufhebung
-bisherigen
-Rechts,
-Schuldienste vom 29. April 1986 4) am 1. Juli 1988 in Kraft.
-Anpassungsfrist
-2
-Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
-a) Verordnung über die Gesundheitspflege und die Gesundheitserziehung in der Volksschule vom 18. Juli 1968 5);
-b) Verordnung über die Entschädigung der Schulärzte vom 3. November 1975 6);
-
 1) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-2) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+2) Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-3) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
+3) Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
 1998 (AGS 1997 S. 387).
-4) SAR 405.110
-5) AGS Bd. 7 S. 97; Bd. 9 S. 414
-6) AGS Bd. 9 S. 193
+4) Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar
 
+1998 (AGS 1997 S. 387).
 13
 
 405.111
 
+Inkrafttreten,
+Aufhebung
+bisherigen
+Rechts,
+Anpassungsfrist
+
 V Schuldienste
 
-c)
-
-Verordnung über den schul- und sportärztlichen Dienst an den
-kantonalen Lehranstalten vom 10. Februar 1955 1);
+§ 61
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+zusammen mit dem Dekret über die psychologischen und ärztlichen
+Schuldienste vom 29. April 1986 1) am 1. Juli 1988 in Kraft.
+2
+Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
+a) Verordnung über die Gesundheitspflege und die Gesundheitserziehung in der Volksschule vom 18. Juli 1968 2);
+b) Verordnung über die Entschädigung der Schulärzte vom 3. November 1975 3);
+c) Verordnung über den schul- und sportärztlichen Dienst an den
+kantonalen Lehranstalten vom 10. Februar 1955 4);
 d) Verordnung über die jugendpsychologischen Dienste vom 29. August
-1977 2);
+1977 5);
 e) Reglement über die Zahnpflege in der Volksschule vom 29. August
-1968 3).
+1968 6).
 3
 Die Gemeinden haben die erforderlichen Anpassungen an die Bestimmungen dieser Verordnung bis zum 1. Januar 1990 vorzunehmen.
 
-1) AGS Bd. 4 S. 237
-2) AGS Bd. 9 S. 427; Bd. 10 S. 106
-3) Nicht in der AGS publiziert.
+1) SAR 405.110
+2) AGS Bd. 7 S. 97; Bd. 9 S. 414
+3) AGS Bd. 9 S. 193
+4) AGS Bd. 4 S. 237
+5) AGS Bd. 9 S. 427; Bd. 10 S. 106
+6) Nicht in der AGS publiziert.
 
 14
