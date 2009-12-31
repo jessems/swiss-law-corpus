@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/181174/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/181182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -646,21 +646,21 @@ II.
 Staatsanwaltschaft angezeigt wurden, werden nach bisherigem Recht
 geahndet.
 
-Anhang99
+Anhang
 Bussenerhebung auf der Stelle
 Nr.
 
 Fr.
 
-Ordnungsbussengesetz vom 24. Juni 1970 (OBG) 100
-Ordnungsbussenverordnung vom 4. März 1996 (OBV)101
+Ordnungsbussengesetz vom 24. Juni 1970 (OBG) 99
+Ordnungsbussenverordnung vom 4. März 1996 (OBV)100
 0
 
 Übertretungen von Strassenverkehrsvorschriften, die mit
 Ordnungsbusse geahndet werden (Art. 1 OBV)
 
 Bundesgesetz über die Ausländerinnen und Ausländer vom
-16. Dezember 2005 (AuG102)
+16. Dezember 2005 (AuG101)
 1
 1.1
 1.2
@@ -686,8 +686,8 @@ Nichteinhalten einer mit der Bewilligung verknüpften Bedingung
 Nichtnachkommen der Mitwirkungspflicht bei der Beschaffung von 100.Ausweispapieren (Art. 90 Bst. c und Art. 120 Abs. 1 Bst. e AuG)
 
 Bundesgesetz über Waffen, Waffenzubehör und Munition
-vom 20. Juni 1997103
-5ter104
+vom 20. Juni 1997102
+5ter103
 
 unberechtigte Einfuhr von Hieb- und Stichwaffen in leichten Fällen
 (Art. 33 Abs. 1 Bst. a und Abs. 2)
@@ -695,7 +695,7 @@ unberechtigte Einfuhr von Hieb- und Stichwaffen in leichten Fällen
 100.-
 
 Bundesgesetz über den Transport im öffentlichen Verkehr
-vom 4. Oktober 1985105
+vom 4. Oktober 1985104
 6
 7
 
@@ -718,7 +718,7 @@ Verunreinigung von Anlagen oder Fahrzeugen (Art. 51 Abs. 2 lit. d)
 30.100.50.-
 
 Verordnung über die Schiffahrt auf schweizerischen
-Gewässern vom 8. November 1978 (BSV)106/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO107)
+Gewässern vom 8. November 1978 (BSV)105/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO106)
 11
 12
 
@@ -846,19 +846,19 @@ Landestellen (Art. 52 Abs. 3 BSV; Art. 6.10 Abs. 3 und 4 BSO)
 50.-
 
 Bundesgesetz über den Umweltschutz vom 7. Oktober
-1983108
-36
-37
+1983107
+36108
+37109
 
-Vorschriftwidriges Verbrennen von Abfällen in leichten Fällen
-(Art. 30c Abs. 2 und Art. 61 Abs. 1 lit. f)
+Vorschriftswidriges Verbrennen von Abfällen in leichten Fällen
+(Art. 30c Abs. 2 und Art. 61 Abs. 1 Bst. f)
 Vorschriftswidrige Ablagerung von Abfällen in leichten Fällen
-(Art. 30e Abs. 1 und Art. 61 Abs. 1 lit. g)
+(Art. 30e Abs. 1 und Art. 61 Abs. 1 Bst. g)
 
-100.100.-
+300.300.-
 
 Bundesgesetz über die Betäubungsmittel und die
-psychotropen Stoffe vom 3. Oktober 1951109
+psychotropen Stoffe vom 3. Oktober 1951110
 38
 
 Konsum oder Besitz von Betäubungsmitteln zum Eigenkonsum in
@@ -867,8 +867,8 @@ einfachen Fällen (Art. 19a Abs. 1)
 50.-
 
 Bundesgesetz über den Wald vom 4. Oktober 1991
-(WG)110/Einführungsgesetz zur eidgenössischen
-Waldgesetzgebung (EGzWG)111
+(WG)111/Einführungsgesetz zur eidgenössischen
+Waldgesetzgebung (EGzWG)112
 39
 40
 41
@@ -881,33 +881,33 @@ Missachten eines allgemeinen Reitverbots (Art. 15 Abs. 3 lit. a und
 30.Art. 39 Abs. 1 lit. b EGzWG)
 
 Bundesgesetz über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 20. Juni 1986112
-41bis113
+Säugetiere und Vögel vom 20. Juni 1986113
+41bis114
 
 Missachtung von Massnahmen zum Schutz der Tiere vor Störung in 100.leichten Fällen, namentlich durch Nichtanleinen von Hunden (Art. 18
 Abs. 1 Bst. e und Abs. 2 und 3)
 
 Bundesgesetz über explosionsgefährliche Stoffe vom
-25. März 1977114/
+25. März 1977115/
 Verordnung über explosionsgefährliche Stoffe vom
-27. November 2000 115
+27. November 2000 116
 
-41ter116
+41ter117
 
 Einfuhr von bodenknallendem Feuerwerk für den Eigengebrauch in 100.leichten Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a
 der Verordnung)
 
-41quater117 Einfuhr von pyrotechnischen Gegenständen zu Vergnügungszwecken 200.mit einem Gesamtgewicht von mehr als 2,5 kg brutto in leichten
+41quater118 Einfuhr von pyrotechnischen Gegenständen zu Vergnügungszwecken 200.mit einem Gesamtgewicht von mehr als 2,5 kg brutto in leichten
 Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a der
 Verordnung)
 
 Bundesgesetz über das Gewerbe der Reisenden vom
-23. März 2001118 und eidgenössische Verordnung dazu vom
-4. September 2002119
+23. März 2001119 und eidgenössische Verordnung dazu vom
+4. September 2002120
 42
 
 Nichtmitführen der Ausweiskarte (Art. 14 Abs. 1 Bst. f des Gesetzes; 20.Art. 12 der Verordnung)
-Gesundheitsgesetz vom 28. Juni 1979 120
+Gesundheitsgesetz vom 28. Juni 1979 121
 
 42bis
 
@@ -917,12 +917,12 @@ Rauchen in allgemein zugänglichen, geschlossenen Räumen
 40.-
 
 Verordnung über Niederlassung und Aufenthalt vom
-18. November 2008 121
+18. November 2008 122
 43
 43.1
 43.2
 43bis
-44122
+44123
 
 Versäumen der Melde-, Auskunfts-, Hinterlegungs- und
 Mitwirkungspflicht (Art. 3 bis 11):
@@ -931,13 +931,13 @@ bis 3 Monate
 Unwahre Angaben machen (Art. 3 bis 6, 8 und 9)
 
 Gesetz über Ruhetag und Ladenöffnung vom 29. Juni
-2004123
+2004124
 
 50.100.100.60.-
 
 Ruhestörung an öffentlichen Ruhetagen und Missachtung der
 Ladenöffnungszeiten in leichten Fällen
-Hundegesetz vom 5. Dezember 1985 124
+Hundegesetz vom 5. Dezember 1985 125
 45
 46
 47
@@ -952,7 +952,7 @@ Unberechtigtes Betreten von fremden Anlagen (Art. 7 Abs. 1 und
 Art. 14)
 Nichtbeseitigen des Hundekots (Art. 7 Abs. 2)
 Missachtung der Leinenpflicht (Art. 7 Abs. 3 und Art. 14)
-Gastwirtschaftsgesetz vom 26. November 1995125
+Gastwirtschaftsgesetz vom 26. November 1995126
 
 50.50.-
 
@@ -961,7 +961,7 @@ Bewirten von Gästen oder Duldung ihrer Anwesenheit während der
 Schliessungszeit (Art. 16 bis 19 und Art. 28 lit. b):
 bis 2 Stunden
 bis 4 Stunden
-Baugesetz vom 6. Juni 1972 126
+Baugesetz vom 6. Juni 1972 127
 
 200.-
 
@@ -974,7 +974,7 @@ Baugesetz vom 6. Juni 1972 126
 Erstellen, Verändern oder Abbrechen von unbedeutenden Bauten oder 200.Anlagen ohne Bewilligung der zuständigen Behörde, wenn die
 Bewilligung nachträglich erteilt werden kann, oder geringfügiges
 Abweichen vom bewilligten Projekt (Art. 78 und 132)
-Fischereiverordnung vom 11. November 1980 127
+Fischereiverordnung vom 11. November 1980 128
 
 52
 53
@@ -983,33 +983,45 @@ Fischereiverordnung vom 11. November 1980 127
 
 Fischen ohne Patent oder Fangermächtigung (Art. 4, 26 und 56)
 100.Fischen während der Nacht ohne Bewilligung (Art. 34 und 56)
-50.Fischen mit verbotenen Fanggeräten oder Ködern (Art. 35, 37 und 56) 100.Nichtmitführen oder Nichtvorweisen des Ausweises (Art. 54 und 56) 20.Gesetz über den Feuerschutz vom 18. Juni 1968 128
+50.Fischen mit verbotenen Fanggeräten oder Ködern (Art. 35, 37 und 56) 100.Nichtmitführen oder Nichtvorweisen des Ausweises (Art. 54 und 56) 20.Gesetz über den Feuerschutz vom 18. Juni 1968 129
 
 56
 
 Errichtung oder Änderung von Gebäuden oder Gebäudeteilen ohne
 Bewilligung des zuständigen Feuerschutzorgans, wenn die
 Bewilligung nachträglich erteilt werden kann (Art. 15 und 52)
-Übertretungsstrafgesetz vom 13. Dezember 1984 129
+Übertretungsstrafgesetz vom 13. Dezember 1984 130
+
+100.-
+
+56bis131
+
+Wegwerfen oder Zurücklassen von einzelnen Kleinabfällen
+
+50.-
+
+56ter132
+
+Wegwerfen oder Zurücklassen von mehreren Kleinabfällen
+
+200.-
 
 57
 
 Mutwillige Belästigung (Art. 8)
-60.Missachten eines Verbots zum Schutz eines Grundstücks (Art. 10):
+Missachten eines Verbots zum Schutz eines Grundstücks (Art. 10):
 Parkieren innerhalb des signalisierten Halteverbots bis 60 Minuten
-120.Halten innerhalb des signalisierten Halteverbots
-80.Parkieren innerhalb des signalisierten Parkverbots:
+Halten innerhalb des signalisierten Halteverbots
+Parkieren innerhalb des signalisierten Parkverbots:
 bis 2 Stunden
-40.mehr als 2, nicht aber mehr als 4 Stunden
-60.mehr als 4, nicht aber mehr als 10 Stunden
-100.Überschreiten der zulässigen Parkzeit:
+mehr als 2, nicht aber mehr als 4 Stunden
+mehr als 4, nicht aber mehr als 10 Stunden
+Überschreiten der zulässigen Parkzeit:
 um bis 2 Stunden
-40.um mehr als 2, nicht aber mehr als 4 Stunden
-60.um mehr als 4, nicht aber mehr als 10 Stunden
-100.Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
-Parkieren ausserhalb von Parkfeldern:
-bis 2 Stunden
-40.-
+um mehr als 2, nicht aber mehr als 4 Stunden
+um mehr als 4, nicht aber mehr als 10 Stunden
+
+60.-
 
 60
 61
@@ -1019,24 +1031,31 @@ bis 2 Stunden
 65
 66
 67
+
+120.80.40.60.100.40.60.100.-
+
 68
 
 69
-
-100.-
-
 70
 71
-
-um mehr als 2, nicht aber mehr als 4 Stunden
-um mehr als 4, nicht aber mehr als 10 Stunden
-Parkieren eines nichtberechtigten Fahrzeugs:
-
-60.100.-
-
 72
 73
+73.1
+73.2
+73.3
+74
+74.1
+74.2
+74.3
+75
 
+Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
+Parkieren ausserhalb von Parkfeldern:
+bis 2 Stunden
+40.um mehr als 2, nicht aber mehr als 4 Stunden
+um mehr als 4, nicht aber mehr als 10 Stunden
+Parkieren eines nichtberechtigten Fahrzeugs:
 auf einem Gehbehindertenparkplatz bis 60 Minuten
 auf einem Parkfeld, das grössenmässig nicht für diese Fahrzeugart
 bestimmt ist:
@@ -1051,16 +1070,7 @@ um mehr als 4, nicht aber mehr als 10 Stunden
 Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt
 verboten»
 
-120.-
-
-73.1
-73.2
-73.3
-74
-74.1
-74.2
-74.3
-75
+60.100.120.-
 
 40.60.100.-
 
@@ -1088,17 +1098,16 @@ Betteln
 50.50.50.50.50.100.40.-
 
 Widerhandlungen gegen Gemeindereglemente
-83
+83133
 84
 85
 
-Wegwerfen und Zurücklassen von Kleinabfall im Freien (Littering)
 Entsorgung von Hauskehricht und Gewerbeabfall ohne
 Gebührenmarken
 Entsorgung von Hauskehricht in öffentlichen Abfallbehältern,
 Mulden und Spezialsammelstellen
 
-50.100.100.-
+100.100.-
 
 1 nGS 35-44; nGS 42-57. Im Amtsblatt veröffentlicht am 26. Juni 2000, ABl
 2000, 1625; in Vollzug ab 1. Juli 2000. Geändert durch Nachtrag vom
@@ -1107,7 +1116,8 @@ Nachtrag vom 12. Dezember 2006, nGS 42-32; Abschnitt II Ziff. 74 des VI.
 Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3);
 IV. Nachtrag vom 11. März 2008, nGS 43-81; V. Nachtrag vom
 30. September 2008, nGS 43-160; VI. Nachtrag vom 18. November 2008,
-nGS 44-35; VII. Nachtrag vom 3. März 2009, nGS 44-56.
+nGS 44-35; VII. Nachtrag vom 3. März 2009, nGS 44-56; VIII. Nachtrag vom
+6. Oktober 2009, nGS 44-125.
 2 sGS 962.1
 3 Fassung gemäss VII. Nachtrag.
 4 Fassung gemäss III. Nachtrag.
@@ -1131,13 +1141,13 @@ Art. 56 der Fischereiverordnung, sGS 854.11.
 16 Art. 24 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
 SR 451; Art. 25 der Naturschutzverordnung, sGS 671.1; Art. 132 Abs. 1
 Bst. c und Abs. 2 des Baugesetzes, sGS 731.1.
+
 17 Art. 16 ff. des BG gegen den unlauteren Wettbewerb vom 19. Dezember
 1986, SR 241; Art. 11 des BG über das Messwesen vom 9. Juni 1977,
 SR 941.20; eidgV über die Bekanntgabe von Preisen vom 11. Dezember
 1978, SR 942.211.
 18 sGS 552.4.
 19 Art. 14 f. des BG über das Gewerbe der Reisenden vom 23. März 2001,
-
 SR 943.1.
 20 Art. 59 des BG über die Arbeit in Industrie, Gewerbe und Handel vom
 13. März 1964, SR 822.11.
@@ -1204,13 +1214,13 @@ Menschen vom 18. Dezember 1970, SR 818.101.
 51 Geändert durch VI. Nachtrag zum GeschR.
 52 Art. 13 ff. der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz
 vom 19. September 2006, SR 311.01.
+
 53 Geändert durch VI. Nachtrag zum GeschR.
 54 Geändert durch VI. Nachtrag zum GeschR.
 55 Eingefügt durch III. Nachtrag.
 56 Fassung gemäss III. Nachtrag.
 57 Fassung gemäss III. Nachtrag.
 58 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-
 59 Geändert durch VI. Nachtrag zum GeschR.
 60 Geändert durch VI. Nachtrag zum GeschR.
 61 Geändert durch VI. Nachtrag zum GeschR.
@@ -1263,24 +1273,24 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 96 sGS 962.18.
 97 nGS 40-64.
 98 nGS 43-160.
-99 Fassung gemäss V. Nachtrag.
-100 SR 741.03.
-101 SR 741.031.
-102 SR 142.20.
-103 SR 514.54.
-104 Eingefügt durch II. Nachtrag.
-105 SR 742.40.
-106 SR 747.201.11.
-107 SR 747.223.1.
-108 SR 814.01.
-109 SR 812.121.
-110 SR 921.0.
-111 sGS 651.1.
-112 SR 922.0.
-113 Eingefügt durch II. Nachtrag.
-114 SR 941.41.
-115 SR 941.411.
+99 SR 741.03.
+100 SR 741.031.
+101 SR 142.20.
+102 SR 514.54.
+103 Eingefügt durch II. Nachtrag.
+104 SR 742.40.
+105 SR 747.201.11.
+106 SR 747.223.1.
+107 SR 814.01.
+108 Fassung gemäss VIII. Nachtrag
+109 Fassung gemäss VIII. Nachtrag
 
+110
+111
+112
+113
+114
+115
 116
 117
 118
@@ -1295,7 +1305,18 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 127
 128
 129
+130
+131
+132
+133
 
+SR 812.121.
+SR 921.0.
+sGS 651.1.
+SR 922.0.
+Eingefügt durch II. Nachtrag.
+SR 941.41.
+SR 941.411.
 Eingefügt durch II. Nachtrag.
 Eingefügt durch II. Nachtrag.
 SR 943.1.
@@ -1310,3 +1331,6 @@ sGS 731.1.
 sGS 854.11.
 sGS 871.1.
 sGS 921.1.
+Eingefügt durch VIII. Nachtrag
+Eingefügt durch VIII. Nachtrag
+Aufgehoben durch VIII. Nachtrag.
