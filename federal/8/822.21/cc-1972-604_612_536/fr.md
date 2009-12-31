@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Loi fédérale du 8 octobre 1971 sur le travail dans les entreprises de transports publics (Loi sur la durée du travail, LDT)"
 short: "LDT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de transports publics
 822.21
 
 (Loi sur la durée du travail, LDT)1
-du 8 octobre 1971 (Etat le 1er janvier 2007)
+du 8 octobre 1971 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24ter, 26, 34ter, 36 et 64bis de la constitution2,
@@ -29,19 +29,11 @@ Art. 1
 
 Entreprises
 
-1 Sont soumis à la loi:
+1 Sont soumises à la loi:4
 
-a.4 la Poste Suisse;
-b.
-
-les Chemins de fer fédéraux ainsi que les entreprises de chemins de fer et de
-trolleybus concessionnaires;
-
-c.
-
-les entreprises d’automobiles concessionnaires assurant des services publics
-de lignes;
-
+a.5 la Poste Suisse;
+b.6 les entreprises de chemins de fer et de trolleybus concessionnaires;
+c.7 les entreprises d’automobiles concessionnaires;
 d.
 
 les entreprises de navigation concessionnaires;
@@ -50,11 +42,51 @@ e.
 
 les entreprises de téléphériques concessionnaires;
 
-f.
+f.8
 
 les entreprises qui sont chargées par une entreprise mentionnée aux let. a à e
-ci-dessus d’exécuter des courses selon un horaire.
+d’effectuer régulièrement des courses à titre professionnel.
 
+RO 1972 612
+1
+Sigle introduit par le ch. I de la LF du 20 mars 1981, en vigueur depuis le 1er janv. 1981
+(RO 1981 1120; FF 1980 III 413).
+2
+[RS 1 3; RO 1976 2001]
+3
+FF 1971 I 455
+4
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+5
+Nouvelle teneur selon le ch. 20 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 2001 (RS 783.1).
+6
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+7
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+8
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+
+1
+
+822.21
+
+Protection des travailleurs
+
+1bis Sont réputées concessionnaires les entreprises de chemins de fer qui disposent
+d’une concession en vertu de l’art. 5 de la loi fédérale du 20 décembre 1957 sur les
+chemins de fer9 ou d’une concession ou d’une autorisation en vertu des art. 6 à 8 de
+la loi du 20 mars 2009 sur le transport de voyageurs10. Sont assimilées aux entreprises concessionnaires les entreprises de chemins de fer dont les véhicules ont accès
+au réseau ou qui empruntent l’infrastructure d’une entreprise concessionnaire sur
+une base contractuelle.11
 2 Si certaines parties seulement d’une entreprise servent aux transports publics, elles
 
 sont seules soumises à la loi.
@@ -66,41 +98,49 @@ dans chaque cas.
 4 Les services accessoires qui constituent un complément nécessaire ou utile à l’une
 
 des entreprises mentionnées à l’al. 1 peuvent être soumis à la loi par ordonnance.
-RO 1972 612
-1
-Sigle introduit par le ch. I de la LF du 20 mars 1981, en vigueur depuis le 1er janv. 1981
-(RO 1981 1120; FF 1980 III 413).
-2
-[RS 1 3; RO 1976 2001]
-3
-FF 1971 I 455
-4
-Nouvelle teneur selon le ch. 20 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 2001 (RS 783.1).
-
-1
-
-822.21
 Art. 2
-
-Protection des travailleurs
 
 Travailleurs
 
 1 La loi s’applique aux travailleurs qui sont occupés par l’une des entreprises visées
 
 à l’art. 1 et sont tenus à un service exclusivement personnel. La loi est aussi applicable lorsque l’activité s’exerce à l’étranger; des conventions entre Etats ou des dispositions plus sévères de législations étrangères sont réservées.
-2 La loi ne s’applique aux entrepreneurs postaux et aux propriétaires d’entreprises
+2 La loi s’applique aux entrepreneurs de cars postaux et aux autres sous-traitants,
 
-d’automobiles concessionnaires assurant des services publics de lignes que s’ils font
-eux-mêmes des courses pour lesdits services.
-3 L’ordonnance réglera l’application de la loi aux travailleurs qui ne sont occupés
-que dans une faible mesure par une des entreprises visées à l’art. 1, ainsi qu’aux
-aides privés des buralistes postaux, des titulaires d’agence postale et des porteurs
-d’exprès et de télégrammes.
+ainsi qu’aux propriétaires d’entreprises de transport concessionnaires, dans la mesure où ils effectuent eux-mêmes des courses soumises à concession.12
+3 L’applicabilité de la loi aux travailleurs qui ne sont occupés que dans une faible
+
+mesure dans une entreprise visée par l’art. 1 et à ceux qui sont employés par des
+agences postales est régie dans l’ordonnance.13
 4 La loi ne s’applique pas aux travailleurs des services administratifs dont les rap-
 
 ports de service sont de droit public.
+
+9
+10
+11
+
+12
+
+13
+
+2
+
+RS 742.101
+RS 745.1
+Introduit par le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+
+Durée du travail dans les entreprises de transport public – LF
+
+822.21
 
 II. Durée du travail et du repos
 1. Travailleurs du service de l’exploitation
@@ -114,7 +154,7 @@ Art. 4
 
 Durée du travail
 
-1 En moyenne de 28 jours, la durée quotidienne du travail est de sept heures au plus.5
+1 En moyenne annuelle, la durée quotidienne du travail est de sept heures au plus.14
 2 Dans les services où le temps de travail comprend plus de deux heures de simple
 
 présence, la durée quotidienne moyenne du travail peut être prolongée de quarante
@@ -122,28 +162,13 @@ minutes au plus. Ces services sont désignés dans l’ordonnance.
 3 La durée du travail ne doit pas dépasser dix heures dans un même tour de service,
 
 ni neuf heures en moyenne dans un groupe de sept jours de travail consécutifs.
-Art. 4bis 6
+Art. 4bis 15
 
 Bonification en temps
 
 Le travail fourni entre 22 heures et 6 heures donne droit en principe à une bonification en temps. Le Conseil fédéral fixe les taux de bonification et les tranches de
 temps auxquelles ils s’appliquent; il règle la compensation.
-
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-Introduit par le ch. I de la LF du 19 mars 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 2916 2917; FF 1991 III 1281).
-
-Durée du travail dans les entreprises de transport public - LF
-
 Art. 5
-
-822.21
 
 Travail supplémentaire
 
@@ -160,7 +185,22 @@ l’exploitation, obligent à dépasser de plus de dix minutes la durée maximum
 heures doit être compensé par un congé de même durée dans les trois jours de travail
 suivants; en outre, une indemnité calculée selon l’al. 2 est versée.
 
+14
+
+15
+
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+Introduit par le ch. I de la LF du 19 mars 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 2916 2917; FF 1991 III 1281).
+
+3
+
+822.21
 Art. 6
+
+Protection des travailleurs
 
 Tour de service
 
@@ -189,19 +229,7 @@ Une pause doit durer au moins trente minutes.
 
 raison de 30 pour cent au moins de leur durée. Celles qui sont accordées au lieu de
 service comptent comme temps de travail à raison de 20 % au moins lorsque plus de
-deux pauses sont prévues dans le même tour de service.7
-
-7
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-
-3
-
-822.21
-
-Protection des travailleurs
-
+deux pauses sont prévues dans le même tour de service.16
 4 Après avoir entendu les travailleurs ou leurs représentants, on peut renoncer à une
 
 pause si le tour de service ne dépasse pas neuf heures et si le travailleur a la possibilité de prendre une collation; il y a lieu alors de prévoir à cet effet une interruption
@@ -221,12 +249,24 @@ douze heures en moyenne dans un groupe de trois jours de travail consécutifs.
 3 Lorsque le service le permet, le tour de repos doit pouvoir être passé au lieu de
 
 domicile.
+
+16
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
+(RO 1987 735 737; FF 1986 II 565).
+
+Durée du travail dans les entreprises de transport public – LF
+
 Art. 9
+
+822.21
 
 Travail de nuit
 
 1 L’occupation entre minuit et 4 heures est réputée travail de nuit.
-2 ...8
+2 …17
 3 Le travailleur ne peut être astreint au travail de nuit plus de sept fois de suite ni
 
 pendant plus de quatorze jours dans une période de vingt-huit jours.
@@ -243,27 +283,13 @@ Jour de repos
 1 Le travailleur a droit à 62 jours de repos payés par année civile. Ils doivent être
 
 répartis judicieusement sur l’ensemble de l’année. Vingt d’entre eux, au moins, doivent coïncider avec un dimanche. Le Nouvel-An, l’Ascension, Noël et cinq jours
-fériés cantonaux au plus sont assimilés aux dimanches.9
+fériés cantonaux au plus sont assimilés aux dimanches.18
 2 Pour certaines catégories de travailleurs des chemins de fer secondaires, des télé-
 
 phériques et des entreprises de navigation ou d’automobiles, le nombre des dimanches de repos peut, par ordonnance, être réduit à douze.
 3 Le jour de repos est de vingt-quatre heures consécutives et doit pouvoir être passé
 
 au domicile.
-
-8
-9
-
-4
-
-Abrogé par le ch. I de la LF du 19 mars 1993 (RO 1993 2916; FF 1991 III 1281).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1981, en vigueur depuis le
-1er janv. 1981 (RO 1981 1120; FF 1980 III 413).
-
-Durée du travail dans les entreprises de transport public - LF
-
-822.21
-
 4 Le jour de repos sera précédé d’un tour de repos qui doit être d’au moins douze
 
 heures en moyenne dans un groupe de quarante-deux jours; le tour de repos ne doit
@@ -280,11 +306,27 @@ Conducteur de véhicule
 1 Le service de conducteur d’un véhicule à moteur, d’un trolleybus ou d’un conduc-
 
 teur de tramway sera réglé par ordonnance.
-2 Des prescriptions particulières peuvent être édictées par ordonnance, dans les limi-
+2 Les conducteurs de véhicules à moteur qui assurent d’autres transports en plus de
 
-tes de la législation fédérale sur la durée du travail et du repos des chauffeurs professionnels, pour les conducteurs de véhicules à moteur qui, outre des services
-publics de lignes, assurent encore d’autres transports.
+ceux qui relèvent d’une concession peuvent être assujettis à des dispositions particulières figurant dans une ordonnance relevant de la législation fédérale sur la durée du
+travail et du repos des conducteurs professionnels de véhicules à moteur.19
+17
+18
+19
+
+Abrogé par le ch. I de la LF du 19 mars 1993 (RO 1993 2916; FF 1991 III 1281).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1981, en vigueur depuis le
+1er janv. 1981 (RO 1981 1120; FF 1980 III 413).
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+
+5
+
+822.21
 Art. 12
+
+Protection des travailleurs
 
 Tableaux de service et de répartition des services
 
@@ -313,19 +355,7 @@ Vacances
 1 Le travailleur a droit, chaque année civile, à quatre semaines au moins de vacances
 
 payées. L’ordonnance fixe l’âge à partir duquel le travailleur a droit à cinq ou six
-semaines de vacances payées.10
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1981, en vigueur depuis le
-1er janv. 1981 (RO 1981 1120; FF 1980 III 413).
-
-5
-
-822.21
-
-Protection des travailleurs
-
+semaines de vacances payées.20
 2 Pour les travailleurs du service de l’exploitation, chaque période de sept jours de
 
 vacances comprend un jour de repos payé.
@@ -336,7 +366,7 @@ jours de vacances.
 4 L’ordonnance règle l’imputation sur les vacances des absences pour cause de mala-
 
 die, d’accident, de service militaire, de service civil ou de service dans la protection
-civile, de congé ou pour d’autres motifs.11
+civile, de congé ou pour d’autres motifs.21
 
 IV. Hygiène et prévention des accidents
 Art. 15
@@ -346,82 +376,95 @@ Hygiène, prévention des accidents et des maladies professionnelles
 1 L’application et l’exécution des prescriptions fédérales sur l’hygiène et la préven-
 
 tion des accidents et des maladies professionnelles seront réglées par ordonnance.
+
+20
+21
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1981, en vigueur depuis le
+1er janv. 1981 (RO 1981 1120; FF 1980 III 413).
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
+
+Durée du travail dans les entreprises de transport public – LF
+
+822.21
+
 2 Des dispositions spéciales dérogeant à ces prescriptions ou les complétant pourront
 
 être édictées par ordonnance s’il y a lieu de tenir compte des conditions particulières
 des entreprises.
 
-V. Protection spéciale12
-Art. 16
+V. Protection spéciale22
+Art. 1623
 
-Jeunes gens
+Jeunes travailleurs
 
-1 Sont réputés jeunes gens les travailleurs jusqu’à l’âge de 20 ans révolus.13
-2 L’entreprise doit avoir les égards voulus pour la santé des jeunes gens et veiller
+Les jeunes travailleurs sont assujettis aux dispositions spéciales de protection prévues par la loi du 13 mars 1964 sur le travail24.
+Art. 1725
 
-notamment à ce qu’ils ne soient pas surmenés pendant le travail.
-3 Il est interdit d’employer des jeunes gens âgés de moins de 15 ans révolus. Pour
+Autres groupes d’employés
 
-l’exécution de certains travaux, une limite d’âge supérieure peut être fixée par ordonnance ou règlements internes approuvés.
-Art. 1714
+1 La protection de la santé, l’emploi, le travail de remplacement et le paiement du
 
-Autres groupes de travailleurs
+salaire en cas de maternité sont régis par les dispositions de la loi du 13 mars 1964
+sur le travail26.
+2 Le Conseil fédéral peut interdire que les femmes enceintes ou, pour des raisons de
 
-1 Les femmes enceintes ne peuvent être occupées qu’avec leur accord et en aucun
-
-cas au-delà de la durée quotidienne ordinaire du travail. Sur simple avis, elles peuvent renoncer à se rendre à leur travail ou le quitter.
-
-11
-12
-13
-14
-
-6
-
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-
-Durée du travail dans les entreprises de transport public - LF
-
-822.21
-
-2 Les accouchées ne peuvent être occupées pendant les huit semaines qui suivent
-
-l’accouchement. A leur demande, l’entreprise peut toutefois réduire cette période à
-six semaines, à condition que le rétablissement de la capacité de travail soit attesté
-par certificat médical.
-3 Même au bout des huit semaines qui suivent l’accouchement, les mères qui allai-
-
-tent leur enfant ne peuvent être occupées qu’avec leur accord. L’entreprise leur donnera le temps nécessaire pour l’allaitement.
-4 Le Conseil fédéral peut interdire l’emploi des femmes enceintes et d’autres grou-
-
-pes de travailleurs à certains travaux pour raisons de santé ou le subordonner à des
-conditions spéciales.
+santé, d’autres groupes d’employés effectuent certains travaux; il peut également
+soumettre l’exercice de ces tâches à des conditions particulières.
 
 VI. Exécution de la loi
 Art. 18
 
-Surveillance15
+Surveillance27
 
 1 Les offices du Département fédéral de l’environnement, des transports, de l’énergie
 
-et de la communication16 et auxquels incombent la surveillance et l’exécution de la
+et de la communication28 et auxquels incombent la surveillance et l’exécution de la
 loi sont désignés par ordonnance.
 2 Les autorités de surveillance statuent sur l’assujettissement à la loi de certaines
 
 entreprises, parties d’entreprise ou services accessoires ainsi que sur l’application de
 la loi à certains travailleurs. Elles statuent aussi lors de contestations entre entreprises et travailleurs relatives à l’application de la loi, de l’ordonnance et des décisions
+
+22
+23
+
+24
+25
+
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
+(RO 1987 735 737; FF 1986 II 565).
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+RS 822.11
+Nouvelle teneur selon le ch. II 21 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+RS 822.11
+Nouvelle teneur selon le ch. 99 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+7
+
+822.21
+
+Protection des travailleurs
+
 prises en application de ces dispositions. Les entreprises ainsi que les travailleurs et
 leurs représentants peuvent présenter des propositions.
-3 ...17
+3 …29
 
-Art. 1918
+Art. 1930
 
 Mesures destinées à empêcher l’application de décisions
 et de dispositions illégales
@@ -430,27 +473,7 @@ Les autorités de surveillance sont tenues d’annuler, de modifier ou d’empê
 l’exécution de décisions et de dispositions prises par les organes ou services d’une
 entreprise lorsqu’elles sont contraires à la loi, à l’ordonnance, aux instructions, à la
 concession ou à des conventions internationales.
-
-15
-16
-17
-18
-
-Nouvelle teneur selon le ch. 99 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Abrogé par le ch. 99 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 2916 2917; FF 1991 III 1281).
-
-7
-
-822.21
 Art. 20
-
-Protection des travailleurs
 
 Obligation de renseigner
 
@@ -484,7 +507,22 @@ en nombre égal.
 
 rités fédérales, sur les questions de législation et d’exécution qu’elle suscite. Elle
 peut faire des suggestions de son propre chef.
+
+29
+30
+
+8
+
+Abrogé par le ch. 99 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1993, en vigueur depuis le
+1er janv. 1994 (RO 1993 2916 2917; FF 1991 III 1281).
+
+Durée du travail dans les entreprises de transport public – LF
+
 Art. 23
+
+822.21
 
 Dispositions d’exécution
 
@@ -509,11 +547,8 @@ pour eux, qui, intentionnellement ou par négligence, enfreignent une prescripti
 la présente loi ou de l’ordonnance, ou encore une décision prise par les autorités
 compétentes en application de ces dispositions, sur:
 a.
-8
 
 la durée du travail et du repos;
-
-Durée du travail dans les entreprises de transport public - LF
 
 b.
 
@@ -523,23 +558,21 @@ c.
 
 l’hygiène et la prévention des accidents;
 
-d.19
+d.31
 
 protection spéciale.
-
-822.21
 
 2 Est punissable le travailleur qui, intentionnellement ou par négligence, enfreint une
 
 prescription de la présente loi ou de l’ordonnance, ou encore une décision prise par
 les autorités compétentes en application de ces dispositions, sur la durée du travail et
 du repos et sur l’hygiène et la prévention des accidents.
-3 La peine est l’amende.20
-4 Si le travailleur commet une infraction à cette loi sous l’influence de son em-
+3 La peine est l’amende.32
+4 Si
 
-ployeur ou de son supérieur ou si ceux-ci n’ont pas fait leur possible pour empêcher
-cette infraction, ils sont passibles de la même peine que le travailleur. La peine du
-travailleur peut être atténuée ou supprimée lorsque les circonstances le justifient.
+le travailleur commet une infraction à cette loi sous l’influence de son
+employeur ou de son supérieur ou si ceux-ci n’ont pas fait leur possible pour empêcher cette infraction, ils sont passibles de la même peine que le travailleur. La peine
+du travailleur peut être atténuée ou supprimée lorsque les circonstances le justifient.
 Art. 25
 
 Poursuite pénale. Réserve concernant le code pénal
@@ -547,17 +580,35 @@ Poursuite pénale. Réserve concernant le code pénal
 1 Lorsque le tort causé ou la faute de l’auteur sont de peu d’importance, l’autorité
 
 compétente renonce à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger
-une peine.21
-2 Les dispositions spéciales du code pénal suisse22 sont réservées.
+une peine.33
+2 Les dispositions spéciales du code pénal suisse34 sont réservées.
 3 La poursuite pénale incombe aux cantons.
+31
+32
+33
+34
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
+(RO 1987 735 737; FF 1986 II 565).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1993, en vigueur depuis le
+1er janv. 1994 (RO 1993 2916 2917; FF 1991 III 1281).
+RS 311.0
+
+9
+
+822.21
+
+Protection des travailleurs
 
 VIII. Dispositions finales et transitoires
-Art. 2623
+Art. 2635
 Art. 27
 
 Dispositions transitoires
 
-1 ...24
+1 …36
 2 Le salaire annuel global que le travailleur touchait avant l’entrée en vigueur de la
 
 loi ne peut être réduit par suite de l’application de celle-ci.
@@ -568,57 +619,38 @@ Abrogation et modification de dispositions légales
 1 Sont abrogées dès l’entrée en vigueur de la présente loi toutes les dispositions qui
 
 sont contraires à celle-ci, notamment:
-19
-20
-21
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juin 1987
-(RO 1987 735 737; FF 1986 II 565).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 2916 2917; FF 1991 III 1281).
-RS 311.0
-Abrogé par le ch. I de la LF du 20 mars 1981 (RO 1981 1120; FF 1980 III 413).
-Abrogé par le ch. I de la LF du 20 mars 1981 (RO 1981 1120; FF 1980 III 413).
-
-9
-
-822.21
-
-Protection des travailleurs
-
 –
 
-la loi fédérale du 6 mars 1920 concernant la durée du travail dans l’exploitation des chemins de fer et autres entreprises de transport et de communications25;
+la loi fédérale du 6 mars 1920 concernant la durée du travail dans l’exploitation des chemins de fer et autres entreprises de transport et de communications37;
 
 –
 
 l’art. 66 de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie,
-l’artisanat et le commerce26.
+l’artisanat et le commerce38.
 
 2 La loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le
 
-commerce27 est modifiée comme il suit:
+commerce39 est modifiée comme il suit:
 Art. 2, al. 1, let. B
-...
+…
 Art. 29
 
 Entrée en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur: 28 mai 197228
+Date de l’entrée en vigueur: 28 mai 197240
 
-25
-26
-27
-28
+35
+36
+37
+38
+39
+40
 
 10
 
+Abrogé par le ch. I de la LF du 20 mars 1981 (RO 1981 1120; FF 1980 III 413).
+Abrogé par le ch. I de la LF du 20 mars 1981 (RO 1981 1120; FF 1980 III 413).
 [RS 8 154; RO 1948 957, 1956 1337, 1966 57 art. 66]
 RS 822.11
 RS 822.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
