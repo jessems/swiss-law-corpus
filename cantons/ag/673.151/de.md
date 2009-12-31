@@ -3,439 +3,303 @@ jurisdiction: "AG"
 number: "673.151"
 title: "Verordnung für die Gebäudewasserversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3984/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.151/versions/870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1161"
-format: "pdf"
+format: "lexwork"
 ---
 
 673.151
 
-Verordnung
-für die Gebäudewasserversicherung
-(GebWVV) 1)
-Vom 13. November 1996
+Verordnung<br>für die Gebäudewasserversicherung \*
+
+(GebWVV)
+
+Vom 13.11.1996 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 36 Abs. 3 des Gesetzes über die Gebäudeversicherung
-(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 2), 3)
+
+gestützt auf § 36 Abs. 3 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1], \*
+
 beschliesst:
-§ 1 4)
-Die Aargauische Gebäudeversicherung (AGV) betreibt im Kanton eine Versicherungsobjekte
-Versicherung zur Deckung von Wasserschäden an Gebäuden.
-§ 2
-1
-Die Gebäudewasserversicherung deckt das in der Police bezeichnete Deckungsumfang
-Gebäude gegen Schäden, die entstehen durch:
-a) 5) Wasser, das aus privaten Leitungen, an die das versicherte Gebäude
-angeschlossen ist und an denen der bzw. die Versicherte Eigentum
-hat, oder aus den daran installierten Einrichtungen und Apparaten
-ausgeflossen ist;
-b) Wasser, das aus Wasserbetten, Aquarien und Zierbrunnen im Innern
-des Gebäudes plötzlich und unfallmässig, nicht aber allmählich ausgelaufen ist;
-
-1) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-2) SAR 673.100
-3) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-4) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-5) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-
-1
-
-673.151
-
-V Gebäudewasserversicherung
-
-c) 1) Regen-, Schnee- und Schmelzwasser, das durch das Dach des versicherten Gebäudes, aus dessen Dachrinnen oder Aussenablaufrohren
-oder durch dessen geschlossene Fenster, Türen und Oberlichter ins
-Gebäude eingedrungen ist; nicht versichert sind Schäden an der
-Hausfassade (Aussenmauern samt Isolation) und am Dach (an der
-tragenden Konstruktion, dem Dachbelag und der Isolation), ferner
-das Auftauen und Reparieren von Dachrinnen und Aussenablaufrohren, die Kosten für das Wegräumen von Schnee und Eis sowie Schäden infolge Eindringens von Wasser durch offene Fenster, Türen,
-Oberlichter und durch Öffnungen im Dach bei Neubauten, Umbauund anderen Arbeiten;
-d) Rückstau aus der Abwasserkanalisation im Innern des Gebäudes,
-sofern dafür nicht der Eigentümer bzw. die Eigentümerin der Kanalisation haftbar ist;
-e) Grundwasser im Innern des Gebäudes;
-f) Wasser und andere Flüssigkeiten, die aus den zum versicherten
-Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen
-sowie aus Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen ausgelaufen sind; Schäden beim Auffüllen der Flüssigkeitsbehälter und bei Revisionsarbeiten sind nicht versichert.
-2
-Versichert sind ferner:
-a) 2) Kosten für das Suchen (Lecksuchkosten) und Freilegen geborstener
-sowie das Zumauern oder Eindecken reparierter privater Leitungen,
-auch solcher ausserhalb des Gebäudes. Die Entschädigung erfolgt im
-Rahmen des Anteils, für den der bzw. die Versicherte den Unterhalt
-als Eigentümer bzw. Eigentümerin der beschädigten Leitung zu tragen hat. Sie beträgt pro Schadenereignis höchstens Fr. 10'000.–;
-b) 3) Frostschäden, d.h. Kosten für das Auftauen und Reparieren eingefrorener oder durch Frost beschädigter Wasserleitungen und daran
-angeschlossener Apparate im Innern des Gebäudes und Leitungen
-ausserhalb im Boden, soweit diese nur dem versicherten Gebäude
-dienen;
-c) Ausfall des Mietertrages während der Dauer der Unbenützbarkeit der
-ganz oder teilweise beschädigten Räume, längstens aber während
-eines Jahres ab Datum des Schadeneintrittes. Diese Deckung gilt
-nicht bei Hotels, Gaststätten, Ferienhäusern und -wohnungen.
-
-1) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-2) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-3) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-
-2
-
-V Gebäudewasserversicherung
-
-d)
-
-e)
-
-673.151
-
-Aufräumungskosten, d.h. Kosten für die Räumung der Schadenstätte
-von nicht mehr verwendbaren Teilen des versicherten Gebäudes und
-für deren Abfuhr bis zum nächsten geeigneten Ablagerungsort sowie
-für Ablagerung, Entsorgung und Vernichtung. Nicht entschädigt
-werden die Kosten für die Entsorgung oder Dekontamination
-(Recycling) von Luft, Wasser und Erdreich (inkl. Fauna und Flora),
-und zwar auch dann, wenn sie mit versicherten Sachen durchmischt
-oder belegt sind.
-Schadenminderungskosten, die nach einem versicherten Schaden
-durch geeignete Massnahmen entstehen, die zum Zweck der Rettung
-der versicherten Sachen oder zur Verminderung des daran entstandenen Schadens unternommen werden.
-
-§ 3
-Ausschlüsse
-Von der Gebäudewasserversicherung ausgeschlossen sind:
-a) Schäden, verursacht durch Bodensenkungen, schlechten Baugrund,
-fehlerhafte bauliche Konstruktion, mangelhaften Gebäudeunterhalt
-oder Unterlassung von Abwehrmassnahmen;
-b) ... 1)
-c) Kosten für die Reinigung der Wasserleitungen und die Behebung der
-Schadenursache (z.B. Reparatur oder Ersatz der defekten Leitung),
-ausgenommen bei Frostschäden;
-d) Schadenverhütungskosten;
-e) Schäden infolge Eindringens von Regen-, Hang- und Quellwasser
-durch Umfassungswände und Böden;
-f) durch künstlich erzeugten Frost verursachte Schäden;
-g) durch Kondenswasserbildung entstandene Schäden;
-h) Schäden, die als Folge von Brand, Rauch, Blitzschlag, Explosion,
-Elementarereignissen und abstürzenden oder notlandenden zivilen
-Luft- und Raumfahrzeugen oder Teilen davon sowie Luftfracht am
-Gebäude entstehen;
-i) Schäden zufolge kriegerischer Ereignisse, Neutralitätsverletzungen,
-Unruhen aller Art, Erdbeben, Veränderungen der Atomkernstruktur.
-§ 4
-1
-Die Versicherten sind zur Sorgfalt verpflichtet und haben namentlich die Sorgfaltspflichten
-nach den Umständen gebotenen Massnahmen zum Schutze des versicherten Gebäudes gegen die versicherten Gefahren zu treffen. Insbe1) Aufgehoben durch Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-
-3
-
-673.151
-
-V Gebäudewasserversicherung
-
-sondere haben sie die Wasserleitungen, die daran angeschlossenen Einrichtungen und Apparate auf ihre Kosten in Stand zu halten, verstopfte
-Wasserleitungsanlagen reinigen zu lassen und das Einfrieren durch
-geeignete Massnahmen zu verhindern.
-2
-Solange das Gebäude, wenn auch nur vorübergehend, unbewohnt ist,
-müssen die Wasserleitungen, die daran angeschlossenen Einrichtungen
-und Apparate entleert sein, es sei denn, die Heizungsanlage werde unter
-angemessener Kontrolle in Betrieb gehalten.
-3
-Mieter bzw. Mieterinnen von Gebäuden sind auf diese Sorgfaltspflichten
-aufmerksam zu machen.
-
-Obliegenheiten
-im Schadenfall
-
-§ 5
-Die Versicherten haben bei Eintritt eines versicherten Ereignisses:
-a) 1) den Schaden unverzüglich der AGV zu melden;
-b) jede Auskunft über Ursache, Höhe und nähere Umstände des Schadens zu erteilen und jede hiezu notwendige Abklärung zu gestatten;
-c) 2) während und nach dem Schadenereignis nach Möglichkeit für die
-Erhaltung und Rettung der versicherten Sache und für die Minderung
-des Schadens zu sorgen und dabei die Anordnungen der AGV zu
-befolgen;
-d) Veränderungen am beschädigten Gebäude, welche die Feststellung
-der Schadenursache oder Höhe des Schadens erschweren oder vereiteln könnten, zu unterlassen, sofern sie nicht der Schadenminderung
-dienen oder im öffentlichen Interesse liegen.
-
-§ 6
-Missachtung von 1 Bei schuldhafter Missachtung von Sorgfaltspflichten, von vertraglichen
-Sorgfaltspflichten
-oder gesetzlichen Sicherheitsvorschriften oder von anderen Obliegenheiund Obliegenten sowie bei einer Gefahrenerhöhung, die schuldhaft nicht angezeigt
-heiten
-worden ist, kann die Entschädigung in dem Ausmass herabgesetzt werden,
-als Eintritt und Umfang des Schadens dadurch beeinflusst wurden.
-2
-Die an die Gefahrserhöhung geknüpften Rechtsfolgen treten nicht ein,
-wenn: 3)
-a) die Gefahrserhöhung in der Absicht, das Interesse des Versicherers
-zu wahren, vorgenommen worden ist;
-1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-3) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-
-4
-
-V Gebäudewasserversicherung
-
-b)
-
-673.151
-
-die Gefahrserhöhung durch ein Gebot der Menschlichkeit veranlasst
-worden ist.
-
-§ 7
-1
-Die Entschädigung wird nach dem Neuwert (Brandversicherungswert) Ermittlung der
-ermittelt, d.h. es sind die Wiederherstellungskosten massgebend. Schäden Entschädigung
-an Gebäuden mit einer Altersentwertung von mehr als 35 % berechnen
-sich nach dem Zeitwert.
-2
-Die Entschädigung ist begrenzt durch den am Schadentag gültigen
-Versicherungswert.
-3
-Sind die Wiederherstellungskosten im Verhältnis zum entstandenen
-Teilschaden unverhältnismässig hoch, wird eine Minderwertentschädigung bezahlt.
-4
-Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht
-mehr benützbar sind, beschränkt sich die Entschädigung auf den
-Abbruchwert. Bei Teilschäden an solchen Gebäuden werden die Kosten
-einer behelfsmässigen Reparatur vergütet, sofern sich eine solche lohnt,
-höchstens jedoch der Abbruchwert.
-5
-Wird ein Schaden nicht behoben, richtet sich die Entschädigung nach
-dem Zeitwert am Schadentag.
-§ 8 1)
-Versicherungswert und Prämie werden alljährlich auf den Prämienverfall Automatische
-an
-(1. Januar) gestützt auf den Zürcher Index der Wohnbaupreise angepasst, Anpassung
-die Teuerung
-wenn die Veränderung der Baukosten 2 % oder mehr beträgt. Bruchteile
-von Indexpunkten werden bis 0,4 ab- und ab 0,5 aufgerundet.
-§ 9 2)
-Die Entschädigung wird 30 Tage nach dem Zeitpunkt fällig, in welchem Zahlung der
-die AGV die zur Feststellung der Höhe des Schadens und ihrer Haftung Entschädigung
-erforderlichen Unterlagen erhalten hat. Bei grösseren Schäden können
-Teilzahlungen je nach dem Stand der Wiederherstellung geleistet werden.
-§ 10
-1
-Der Antrag zum Abschluss der Versicherung ist der AGV schriftlich Beginn und
-der
-einzureichen. Der Antragssteller bzw. die Antragstellerin bleibt, sofern er Dauer
-Versicherung
-bzw. sie nicht für die Annahme eine kürzere Frist gesetzt hat, 14 Tage seit
-1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-
-5
-
-673.151
-
-V Gebäudewasserversicherung
-
-der Übergabe oder Absendung des Antrags an die AGV gebunden. Die
-Versicherung beginnt mit der Annahme der Offerte durch die AGV
-gemäss dem auf der Police ausgewiesenen Datum. 1)
-2
-Der Versicherungsvertrag gilt jeweils bis zum Jahresende und erneuert
-sich stillschweigend um ein weiteres Jahr, wenn er nicht 3 Monate vor
-Ablauf schriftlich gekündigt wird. Besteht für ein gegen Wasserschäden
-versichertes Gebäude gleichzeitig eine Bauzeitversicherung, ist die Kündigung der Gebäudewasserversicherung erstmals auf den Ablauf der Bauzeitversicherung möglich; sie muss um gültig zu sein zudem spätestens im
-Zeitpunkt der Schätzung schriftlich erfolgen. 2)
-3
-Nach Eintritt eines ersatzpflichtigen Schadens können beide Parteien
-spätestens bei Auszahlung der Entschädigung die Versicherung kündigen.
-Die Haftung der AGV erlischt 14 Tage nachdem der anderen Partei die
-Kündigung mitgeteilt wurde. Die Prämie ist nur für die Zeit bis zur Vertragsauflösung geschuldet, es sei denn, der bzw. die Versicherte habe den
-Vertrag während des auf den Vertragsabschluss folgenden Jahres gekündigt. 3)
-4
-Bei Änderungen der Versicherungsbedingungen oder der Prämiensätze
-gibt die AGV den Versicherten spätestens 30 Tage vor der nächsten Prämienfälligkeit die neuen Bedingungen oder Prämiensätze bekannt. Versicherte, die mit diesen Änderungen nicht einverstanden sind, können die
-Wasserversicherung per nächsten Prämienverfall kündigen. Erhält die
-AGV bis zum nächsten Prämienverfall keine Kündigung, gilt dies als
-Zustimmung zu den Vertragsänderungen. 4)
-
-Konkurs des
-Versicherungsnehmers bzw. der
-Versicherungsnehmerin
-Prämienberechnung
-
-§ 10a 5)
-Fällt der Versicherungsnehmer bzw. die Versicherungsnehmerin in Konkurs, so endet der Vertrag mit der Konkurseröffnung.
-§ 11
-Für die Prämienberechnung ist der Brandversicherungswert massgebend.
-Die Prämie ist im Voraus zu entrichten.
-1
-
-1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-2) Fassung gemäss Verordnung vom 10. November 2004, in Kraft seit 1. Januar
-
-2005 (AGS 2004 S. 299).
-3) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-4) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-5) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-
-6
-
-V Gebäudewasserversicherung
-
-673.151
-
-2
-Die Prämiensätze werden durch den Verwaltungsrat der AGV festgesetzt. 1)
-
-§ 12 2)
-Versicherte, die ihrer Zahlungspflicht nicht innert 30 Tagen nachkommen, Einstellung der
-werden unter Androhung der Säumnisfolgen schriftlich aufgefordert, Leistungspflicht
-innert 14 Tagen Zahlung zu leisten. Bleibt die Mahnung ohne Erfolg, ruht
-die Leistungspflicht der AGV vom Ablauf der Mahnfrist an bis zur vollständigen Zahlung der Prämien und Kosten (Deckungsunterbruch).
-§ 13
-1
-Wechselt das Eigentum am versicherten Gebäude, endet der Vertrag Handänderung
-zum Zeitpunkt der Handänderung. 3)
-2
-… 4)
-3
-… 5)
-§ 14 6)
-Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäu- Doppelversicherung
-dewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig.
-§ 15 7)
-1
-Der Anspruch auf Schadenersatz erlischt, sofern nicht innert Jahresfrist Erlöschen des
-Anspruches
-nach Eintritt des Schadenereignisses bei der AGV Anzeige erfolgt.
-2
-Die Rechtsfolge tritt nicht ein, wenn die Verletzung der Anzeigepflicht
-nach den Umständen als eine unverschuldete anzusehen ist.
-
-1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-3) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-4) Aufgehoben durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-5) Aufgehoben durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-6) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-7) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-
-7
-
-673.151
-
-Einsprache
-
-Beschwerde
-
-Ergänzendes
-Recht
-
-V Gebäudewasserversicherung
-
-§ 16 1)
-1
-Gegen Entscheidungen der Gebäudeversicherung kann innert 30 Tagen
-nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige
-Beweismittel sind beizulegen oder zu bezeichnen. 2)
-2
-Die Gebäudeversicherung überprüft ihren Entscheid und die Vorbringen
-in der Einsprache und erlässt einen schriftlich begründeten Entscheid.
-§ 16a 3)
-1
-Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine
-Beschwerde bei der Schätzungskommission nach Baugesetz eingereicht
-werden. 4)
-2
-Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar.
-3
-Die Schätzungskommission entscheidet als letzte kantonale Instanz.
-§ 17
-Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen
-des Bundesgesetzes über den Versicherungsvertrag 5).
-§ 17a 6)
-
-Inkrafttreten,
-Aufhebung
-bisherigen Rechts
-
-§ 18
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. Januar 1997 in Kraft.
-2
-Das Regulativ betreffend die Gebäudewasserversicherung vom 18.
-August 1982 7) ist aufgehoben.
-1
-
-1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
-(AGS 2007 S. 185).
-2) Fassung gemäss Ziff. 36. der Verordnung über die Anpassung der kantonalen
-
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 467).
-3) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 185).
-4) Fassung gemäss Ziff. 36. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 467).
-5) SR 221.229.1
-6) Aufgehoben durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 185).
-7) Nicht in der AGS publiziert.
-
-8
-
-V Gebäudewasserversicherung
-
-673.151
-
-9
+
+###### § 1 \* Versicherungsobjekte
+
+<sup>1</sup> Die Aargauische Gebäudeversicherung (AGV) betreibt im Kanton eine Versicherung zur Deckung von Wasserschäden an Gebäuden.
+
+###### § 2 \* Deckungsumfang
+
+<sup>1</sup> Die Gebäudewasserversicherung deckt das in der Police bezeichnete Gebäude gegen Schäden, die entstehen durch
+
+- a) ausfliessendes Wasser aus
+  -  privaten Wasserleitungen, die dem versicherten Gebäude dienen,
+  -  Anlagen, Einrichtungen und Apparaten, die an diesen Leitungen angeschlossen sind,
+  -  Wasserbetten, Aquarien und Zierbrunnen;
+- b) Regen-, Schnee- und Schmelzwasser, das durch das Dach des versicherten Gebäudes, aus dessen Dachrinnen oder Aussenablaufrohren oder durch dessen geschlossene Fenster, Türen und Oberlichter ins Gebäude eingedrungen ist;
+- c) Wasser und andere Flüssigkeiten, die aus den zum versicherten Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen sowie aus Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen ausgelaufen sind.
+
+<sup>2</sup> Versichert sind ferner Schäden im Innern des Gebäudes durch
+
+- a) Rückstau aus der Abwasserkanalisation des versicherten Gebäudes;
+- b) Grundwasser.
+
+###### § 2a \* Nebenleistungen
+
+<sup>1</sup> Die Gebäudeversicherung ersetzt zudem
+
+- a) Kosten für das Suchen (Lecksuchkosten) und Freilegen geborstener sowie das Zumauern oder Eindecken reparierter privater, flüssigkeitsführender Leitungen, auch solcher ausserhalb des Gebäudes, wenn diese dem versicherten Gebäude, den darin enthaltenen Anlagen, Einrichtungen und Apparaten sowie gegebenenfalls mitversicherten baulichen Anlagen der Umgebung dienen. Die Entschädigung erfolgt im Rahmen des Anteils, für den der bzw. die Versicherte den Unterhalt als Eigentümer bzw. Eigentümerin der beschädigten Leitung zu tragen hat. Sie beträgt pro Schadenereignis höchstens Fr. 10'000.–;
+- b) Kosten für das Auftauen und Reparieren eingefrorener oder durch Frost beschädigter Wasserleitungen und daran angeschlossener Anlagen, Einrichtungen und Apparate im Innern des Gebäudes und Leitungen ausserhalb im Boden, wenn diese nur dem versicherten Gebäude sowie gegebenenfalls mitversicherter baulicher Anlagen der Umgebung dienen (Frostschäden);
+- c) Ausfall des Mietertrages während der Dauer der Unbenutzbarkeit der ganz oder teilweise beschädigten Räume, längstens aber während eines Jahres ab Datum des Schadeneintrittes. Diese Deckung gilt nicht bei Hotels und Gastwirtschaften;
+- d) Kosten für die Räumung der Schadenstätte von nicht mehr verwendbaren Teilen des versicherten Gebäudes und für deren Abfuhr bis zum nächsten geeigneten Ablagerungsort sowie für Ablagerung, Entsorgung und Vernichtung (Aufräumungskosten). Nicht entschädigt werden die Kosten für die Entsorgung oder Dekontamination (Recycling) von Luft, Wasser und Erdreich (inkl. Fauna und Flora), und zwar auch dann, wenn sie mit versicherten Sachen durchmischt oder belegt sind;
+- e) Schadenminderungskosten, die nach einem versicherten Schadensereignis durch geeignete Massnahmen entstehen, um die versicherten Sachen zu retten oder den daran entstandenen Schaden zu vermindern.
+
+###### § 2b \* Freiwillige Zusatzversicherung
+
+<sup>1</sup> Es kann eine Zusatzversicherung mit folgendem Leistungsumfang abgeschlossen werden:
+
+- a) Erhöhung der in § 2a lit. a vorgesehenen Entschädigung auf insgesamt höchstens Fr. 20'000.–;
+- b) Kosten für ein Wasserleitungsprovisorium, soweit dieses im Zusammenhang mit einem versicherten Schaden notwendig wird, bis höchstens Fr. 1'000.–;
+- c) Kosten für die Reparatur der beschädigten und das Spülen flüssigkeitsführender Leitungen, soweit im Zusammenhang mit einem versicherten Schaden notwendig, bis höchstens Fr. 500.–;
+- d) Kosten bis höchstens Fr. 2'000.– für die zweckmässige Suche nach der Ursache eines versicherten Schadens, wenn dieser nicht im Zusammenhang mit einem Leitungsbruch steht;
+- e) Schäden an dem in der Police bezeichneten Gebäude durch
+  -  Wasser, das aus im Freien aufgestellten Bade- und Planschbecken ausgelaufen ist,
+  -  Kondenswasser, das aus Kühlanlagen (z.B. Gefrierschränken und Gefriertruhen, Klimaanlagen) ausgelaufen ist. Nicht versichert sind Schäden an den Kühlanlagen selbst;
+- f) Schäden an von dem Gebäudeeigentümer bzw. der Gebäudeeigentümerin selbst angeschafften und zwischengelagerten Baumaterialien soweit diese für einen Neu- bzw. Umbau bestimmt sind und für diesen eine Bauzeitversicherung (steigende Versicherung) besteht.
+
+###### § 3 \* Ausschlüsse
+
+<sup>1</sup> Von der Gebäudewasserversicherung ausgeschlossen sind:
+
+- a) Schäden, verursacht durch Bodensenkungen, schlechten Baugrund, fehlerhafte bauliche Konstruktion, mangelhaften Gebäudeunterhalt oder Unterlassung von Abwehrmassnahmen;
+- b) Kosten für die Behebung der Schadenursache, z.B. Reinigung, Ersatz oder Reparatur der schadenverursachenden Leitungen, Anlagen, Einrichtungen und Apparate, ausgenommen bei Frostschäden;
+- c) Unterhalts- und Schadenverhütungskosten;
+- d) Schäden durch Grund-, Regen-, Schnee-, Schmelzwasser an der Hausfassade (Aussenmauern samt Isolation) und am Dach (an der tragenden Konstruktion, dem Dachbelag und der Isolation) sowie Schäden infolge Eindringens von Wasser durch Hausfassaden, offene Fenster, Türen, Oberlichter und durch Öffnungen im Dach bei Neubauten, Umbauarbeiten und anderen Arbeiten;
+- e) Kosten für das Auftauen und Reparieren von Dachrinnen und Aussenablaufrohren sowie für das Wegräumen von Schnee und Eis;
+- f) Schäden durch stetig ins Gebäude eindringendes Grundwasser;
+- g) Schäden durch künstlich erzeugten Frost;
+- h) Schäden durch Kondenswasserbildung;
+- i) Schäden beim Auffüllen der Flüssigkeitsbehälter und bei Revisionsarbeiten im Zusammenhang mit den zum versicherten Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen sowie Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen;
+- k) Schäden, die als Folge von Feuer, Rauch, Hitze, Blitzschlag, Explosion, Implosion, Sprengung, abstürzenden oder notlandenden Flugkörpern oder Teilen davon, Luftfracht eingeschlossen, sowie Elementarereignissen am Gebäude entstanden sind;
+- l) Schäden zufolge kriegerischer Ereignisse, Neutralitätsverletzungen, Unruhen aller Art, Erdbeben, Veränderungen der Atomkernstruktur.
+
+###### § 4 Sorgfaltspflichten
+
+<sup>1</sup> Die Versicherten sind zur Sorgfalt verpflichtet und haben namentlich die nach den Umständen gebotenen Massnahmen zum Schutz des versicherten Gebäudes gegen die versicherten Gefahren zu treffen. Insbesondere haben sie die Wasserleitungen, die daran angeschlossenen Anlagen, Einrichtungen und Apparate auf ihre Kosten in Stand zu halten, verstopfte Wasserleitungsanlagen reinigen zu lassen und das Einfrieren durch geeignete Massnahmen zu verhindern. \*
+
+<sup>2</sup> Solange das Gebäude, wenn auch nur vorübergehend, unbewohnt ist, müssen die Wasserleitungen, die daran angeschlossenen Einrichtungen und Apparate entleert sein, es sei denn, die Heizungsanlage werde unter angemessener Kontrolle in Betrieb gehalten.
+
+<sup>3</sup> Mieter bzw. Mieterinnen von Gebäuden sind auf diese Sorgfaltspflichten aufmerksam zu machen.
+
+###### § 5 Obliegenheiten im Schadenfall
+
+<sup>1</sup> Die Versicherten haben bei Eintritt eines versicherten Ereignisses:
+
+- a) \* den Schaden unverzüglich der AGV zu melden;
+- b) jede Auskunft über Ursache, Höhe und nähere Umstände des Schadens zu erteilen und jede hiezu notwendige Abklärung zu gestatten;
+- c) \* während und nach dem Schadenereignis nach Möglichkeit für die Erhaltung und Rettung der versicherten Sache und für die Minderung des Schadens zu sorgen und dabei die Anordnungen der AGV zu befolgen;
+- d) Veränderungen am beschädigten Gebäude, welche die Feststellung der Schadenursache oder Höhe des Schadens erschweren oder vereiteln könnten, zu unterlassen, sofern sie nicht der Schadenminderung dienen oder im öffentlichen Interesse liegen.
+
+###### § 6 Missachtung von Sorgfaltspflichten und Obliegenheiten
+
+<sup>1</sup> Bei schuldhafter Missachtung von Sorgfaltspflichten, von vertraglichen oder gesetzlichen Sicherheitsvorschriften oder von anderen Obliegenheiten sowie bei einer Gefahrenerhöhung, die schuldhaft nicht angezeigt worden ist, kann die Entschädigung in dem Ausmass herabgesetzt werden, als Eintritt und Umfang des Schadens dadurch beeinflusst wurden.
+
+<sup>2</sup> Die an die Gefahrserhöhung geknüpften Rechtsfolgen treten nicht ein, wenn: \*
+
+- a) die Gefahrserhöhung in der Absicht, das Interesse des Versicherers zu wahren, vorgenommen worden ist;
+- b) die Gefahrserhöhung durch ein Gebot der Menschlichkeit veranlasst worden ist.
+
+###### § 7 \* Berechnung der Entschädigung
+
+<sup>1</sup> Die Entschädigung wird berechnet auf der Basis der Schadensumme, unter Berücksichtigung der Nebenleistungen und einer allfälligen Kürzung.
+
+###### § 7a \* Ermittlung der Schadensumme
+
+<sup>1</sup> Die Schadensumme entspricht den Wiederherstellungskosten, im Maximum jedoch dem Versicherungswert. Die Schadensumme an Gebäuden mit einer Altersentwertung von mehr als 35 % berechnet sich nach dem Zeitwert. Sie ist in diesem Fall um den Mehrwert, der sich durch die Wiederherstellung ergibt, zu kürzen.
+
+<sup>2</sup> Sind die Wiederherstellungskosten im Vergleich zum Schaden unverhältnismässig hoch, kann anstelle der Wiederherstellung der Minderwert als Schadensumme bestimmt werden.
+
+<sup>3</sup> Ist ein Gebäude zum Abbruch bestimmt, entspricht die Schadensumme maximal dem Abbruchwert.
+
+<sup>4</sup> Wird ein Schaden nicht behoben, entspricht die Schadensumme dem Zeitwert der nicht wiederhergestellten Sache am Schadentag.
+
+###### § 8 \* Automatische Anpassung an die Teuerung
+
+<sup>1</sup> Versicherungswert und Prämie werden alljährlich auf den Prämienverfall (1. Januar) gestützt auf den Zürcher Index der Wohnbaupreise angepasst, wenn die Veränderung der Baukosten 2 % oder mehr beträgt. Bruchteile von Indexpunkten werden bis 0,4 ab- und ab 0,5 aufgerundet.
+
+###### § 9 \* Zahlung der Entschädigung
+
+<sup>1</sup> Die Entschädigung wird 30 Tage nach dem Zeitpunkt fällig, in welchem die AGV die zur Feststellung der Höhe des Schadens und ihrer Haftung erforderlichen Unterlagen erhalten hat. Bei grösseren Schäden können Teilzahlungen je nach dem Stand der Wiederherstellung geleistet werden.
+
+###### § 10 Beginn und Dauer der Versicherung
+
+<sup>1</sup> Der Antrag zum Abschluss der Versicherung ist der AGV schriftlich einzureichen. Der Antragssteller bzw. die Antragstellerin bleibt, sofern er bzw. sie nicht für die Annahme eine kürzere Frist gesetzt hat, 14 Tage seit der Übergabe oder Absendung des Antrags an die AGV gebunden. Die Versicherung beginnt mit der Annahme der Offerte durch die AGV gemäss dem auf der Police ausgewiesenen Datum. \*
+
+<sup>2</sup> Der Versicherungsvertrag gilt jeweils bis zum Jahresende und erneuert sich stillschweigend um ein weiteres Jahr, wenn er nicht 3 Monate vor Ablauf schriftlich gekündigt wird. Besteht für ein gegen Wasserschäden versichertes Gebäude gleichzeitig eine Bauzeitversicherung, ist die Kündigung der Gebäudewasserversicherung erstmals auf den Ablauf der Bauzeitversicherung möglich; sie muss um gültig zu sein zudem spätestens im Zeitpunkt der Schätzung schriftlich erfolgen. \*
+
+<sup>3</sup> Nach Eintritt eines ersatzpflichtigen Schadens können beide Parteien spätestens bei Auszahlung der Entschädigung die Versicherung kündigen. Die Haftung der AGV erlischt 14 Tage nachdem der anderen Partei die Kündigung mitgeteilt wurde. Die Prämie ist nur für die Zeit bis zur Vertragsauflösung geschuldet, es sei denn, der bzw. die Versicherte habe den Vertrag während des auf den Vertragsabschluss folgenden Jahres gekündigt. \*
+
+<sup>4</sup> Bei Änderungen der Versicherungsbedingungen oder der Prämiensätze gibt die AGV den Versicherten spätestens 30 Tage vor der nächsten Prämienfälligkeit die neuen Bedingungen oder Prämiensätze bekannt. Versicherte, die mit diesen Änderungen nicht einverstanden sind, können die Wasserversicherung per nächsten Prämienverfall kündigen. Erhält die AGV bis zum nächsten Prämienverfall keine Kündigung, gilt dies als Zustimmung zu den Vertragsänderungen. \*
+
+###### § 10a \* Konkurs des Versicherungsnehmers bzw. der Versicherungsnehmerin
+
+<sup>1</sup> Fällt der Versicherungsnehmer bzw. die Versicherungsnehmerin in Konkurs, so endet der Vertrag mit der Konkurseröffnung.
+
+###### § 11 \* Prämienberechnung
+
+<sup>1</sup> Für die Prämienberechnung ist der Feuerversicherungswert massgebend. Die Prämie ist im Voraus zu entrichten.
+
+<sup>2</sup> Der Verwaltungsrat der AGV setzt den Prämientarif fest. Er kann Selbstbehalte vorsehen.
+
+###### § 12 \* Einstellung der Leistungspflicht
+
+<sup>1</sup> Versicherte, die ihrer Zahlungspflicht nicht innert 30 Tagen nachkommen, werden unter Androhung der Säumnisfolgen schriftlich aufgefordert, innert 14 Tagen Zahlung zu leisten. Bleibt die Mahnung ohne Erfolg, ruht die Leistungspflicht der AGV vom Ablauf der Mahnfrist an bis zur vollständigen Zahlung der Prämien und Kosten (Deckungsunterbruch).
+
+###### § 13 \* Handänderung
+
+<sup>1</sup> Wechselt das Eigentum am versicherten Gebäude, gehen die Rechte und Pflichten aus der Gebäudewasserversicherung auf den Erwerber bzw. die Erwerberin über. Für die zur Zeit der Handänderung fällige Prämie haftet neben dem Erwerber bzw. der Erwerberin auch der bisherige Eigentümer bzw. die bisherige Eigentümerin.
+
+<sup>2</sup> Der Versicherungsvertrag geht nicht auf den Erwerber bzw. die Erwerberin über, wenn er bzw. sie der AGV innert 14 Tagen nach Zustellung der Police schriftlich mitteilt, dass er bzw. sie den Übergang der Versicherung ablehnt. In diesem Fall wird die auf die nicht abgelaufene Versicherungszeit entfallende Prämie dem bisherigen Eigentümer bzw. der bisherigen Eigentümerin rückvergütet, wenn keine schriftliche Abtretung an den Erwerber bzw. die Erwerberin vorliegt.
+
+<sup>3</sup> Die AGV ist berechtigt, innert 14 Tagen, nachdem sie von der Handänderung Kenntnis erhalten hat, die Gebäudewasserversicherung auf 30 Tage zu kündigen, unter Rückerstattung der auf die nicht abgelaufene Versicherungszeit entfallende Prämie an den Erwerber bzw. die Erwerberin.
+
+###### § 14 \* Doppelversicherung
+
+<sup>1</sup> Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäudewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig.
+
+###### § 15 \* Erlöschen des Anspruches
+
+<sup>1</sup> Der Anspruch auf Schadenersatz erlischt, sofern nicht innert Jahresfrist nach Eintritt des Schadenereignisses bei der AGV Anzeige erfolgt.
+
+<sup>2</sup> Die Rechtsfolge tritt nicht ein, wenn die Verletzung der Anzeigepflicht nach den Umständen als eine unverschuldete anzusehen ist.
+
+###### § 15a \* Verjährung
+
+<sup>1</sup> Die Forderungen aus dem Versicherungsvertrag verjähren drei Jahre nach Eintritt der Tatsache, welche die Leistungspflicht begründet.
+
+###### § 15b \* Regressrecht
+
+<sup>1</sup> Für die ausgerichteten Entschädigungen kann die AGV auf die für den Schaden Verantwortlichen Rückgriff nehmen.
+
+###### § 16 \* Einsprache
+
+<sup>1</sup> Gegen Entscheidungen der Gebäudeversicherung kann innert 30 Tagen nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. \*
+
+<sup>2</sup> Die Gebäudeversicherung überprüft ihren Entscheid und die Vorbringen in der Einsprache und erlässt einen schriftlich begründeten Entscheid.
+
+###### § 16a \* Beschwerde
+
+<sup>1</sup> Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine Beschwerde bei der Schätzungskommission nach Baugesetz eingereicht werden. \*
+
+<sup>2</sup> Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar.
+
+<sup>3</sup> Die Schätzungskommission entscheidet als letzte kantonale Instanz.
+
+###### § 17 Ergänzendes Recht
+
+<sup>1</sup> Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen des Bundesgesetzes über den Versicherungsvertrag[^2].
+
+###### § 17a \* Übergangsrecht zur Änderung vom 14. Oktober 2009
+
+<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Oktober 2009 bestehenden Versicherungsverhältnisse gilt das neue Recht.
+
+<sup>2</sup> Die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Oktober 2009 hängigen Verfahren sowie eingetretenen Schadenfälle werden nach bisherigem Recht beurteilt.
+
+###### § 18 Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1997 in Kraft.
+
+<sup>2</sup> Das Regulativ betreffend die Gebäudewasserversicherung vom 18. August 1982[^3] ist aufgehoben.
+
+Aarau, den 13. November 1996
+
+Regierungsrat Aargau
+
+Landammann
+
+Bircher
+
+Staatsschreiber
+
+i.V. Meier
+
+1996 S. 357
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 13.11.1996 | 01.01.1997 | Erlass | Erstfassung | 1996 S. 357 |
+| 10.11.2004 | 01.01.2005 | Erlasstitel | geändert | 2004 S. 299 |
+| 10.11.2004 | 01.01.2005 | § 10 Abs. 2 | geändert | 2004 S. 299 |
+| 02.05.2007 | 01.01.2008 | Ingress | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 1 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 5 Abs. 1, lit. a) | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 5 Abs. 1, lit. c) | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 6 Abs. 2 | eingefügt | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 8 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 9 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 10 Abs. 1 | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 10 Abs. 3 | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 10 Abs. 4 | geändert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 10a | eingefügt | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 12 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 14 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 15 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 16 | totalrevidiert | 2007 S. 185 |
+| 02.05.2007 | 01.01.2008 | § 16a | eingefügt | 2007 S. 185 |
+| 21.05.2008 | 01.01.2009 | § 16 Abs. 1 | geändert | 2008 S. 467 |
+| 21.05.2008 | 01.01.2009 | § 16a Abs. 1 | geändert | 2008 S. 467 |
+| 14.10.2009 | 01.01.2010 | § 2 | totalrevidiert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 2a | eingefügt | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 2b | eingefügt | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 3 | totalrevidiert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 4 Abs. 1 | geändert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 7a | eingefügt | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 11 | totalrevidiert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 13 | totalrevidiert | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 15a | eingefügt | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 15b | eingefügt | 2009 S. 338 |
+| 14.10.2009 | 01.01.2010 | § 17a | totalrevidiert | 2009 S. 338 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.11.1996 | 01.01.1997 | Erstfassung | 1996 S. 357 |
+| Erlasstitel | 10.11.2004 | 01.01.2005 | geändert | 2004 S. 299 |
+| Ingress | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 1 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 2 | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+| § 2a | 14.10.2009 | 01.01.2010 | eingefügt | 2009 S. 338 |
+| § 2b | 14.10.2009 | 01.01.2010 | eingefügt | 2009 S. 338 |
+| § 3 | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+| § 4 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 2009 S. 338 |
+| § 5 Abs. 1, lit. a) | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 5 Abs. 1, lit. c) | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 6 Abs. 2 | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 185 |
+| § 7 | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+| § 7a | 14.10.2009 | 01.01.2010 | eingefügt | 2009 S. 338 |
+| § 8 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 9 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 10 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 10 Abs. 2 | 10.11.2004 | 01.01.2005 | geändert | 2004 S. 299 |
+| § 10 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 10 Abs. 4 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 185 |
+| § 10a | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 185 |
+| § 11 | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+| § 12 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 13 | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+| § 14 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 15 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 15a | 14.10.2009 | 01.01.2010 | eingefügt | 2009 S. 338 |
+| § 15b | 14.10.2009 | 01.01.2010 | eingefügt | 2009 S. 338 |
+| § 16 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 185 |
+| § 16 Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 467 |
+| § 16a | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 185 |
+| § 16a Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 467 |
+| § 17a | 14.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 338 |
+
+[^1]: SAR 673.100
+[^2]: SR 221.229.1
+[^3]: Nicht in der AGS publiziert.
