@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Dolmetscherverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/124753/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/124757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ des Dolmetscher- und Übersetzungswesens.
 5 Sie sorgt insbesondere durch Auswahl, Schulung und Kontrolle
 für eine hohe Qualität der Dolmetscher- und Übersetzungsleistungen.
 
-1. 7. 06 - 53
+1. 1. 10 - 67
 
 1
 
@@ -57,9 +57,8 @@ Beschlussfassung
 
 § 4. 1 Die Fachgruppe entscheidet mit einfachem Mehr der anwesenden Mitglieder. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
 Der oder die Vorsitzende stimmt mit und hat bei gleich geteilten Stimmen den Stichentscheid.
-2 Über die Löschung von Einträgen und über grundsätzliche
-Belange entscheidet die Fachgruppe. Andere Entscheide können
-einem Ausschuss übertragen werden.
+2 Über die Löschung von Einträgen und über grundsätzliche Belange
+entscheidet die Fachgruppe. Andere Entscheide können einem Ausschuss übertragen werden.
 3 In dringenden Fällen entscheidet der oder die Vorsitzende mit
 nachträglicher Genehmigung durch die Fachgruppe oder den Ausschuss.
 4 Administrative Mutationen veranlasst der oder die Vorsitzende.
@@ -92,9 +91,9 @@ a. kein Vertragsverhältnis zwischen der betreffenden Person und den
 Behörden,
 b. keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme
 von Aufträgen.
-4 Die Fachgruppe kann vorsehen, dass registrierte Personen,
-welche die von der Fachgruppe empfohlenen Ausbildungen absolviert
-haben, bei der Auftragserteilung bevorzugt werden.
+4 Die Fachgruppe kann vorsehen, dass registrierte Personen, welche
+die von der Fachgruppe empfohlenen Ausbildungen absolviert haben,
+bei der Auftragserteilung bevorzugt werden.
 
 2
 
@@ -129,7 +128,7 @@ b. über einen guten Leumund, insbesondere in strafrechtlicher Hinsicht, verfüg
 c. in der Regel Schweizer Bürgerin oder Bürger ist oder seit mehreren Jahren über eine Aufenthaltsbewilligung verfügt,
 d. gestützt auf die bisherige Tätigkeit eine unabhängige Auftragserfüllung und ein korrektes Verhalten gewährleisten kann.
 
-1. 7. 06 - 53
+1. 1. 10 - 67
 
 3
 
@@ -172,9 +171,7 @@ Verzeichnis
 § 15. Einsicht in das Verzeichnis erhalten:
 a. die Gerichts- und Verwaltungsbehörden,
 b. die eingetragene Person in Bezug auf ihren Eintrag,
-c. auf Anfrage die im Kanton Zürich tätigen Anwältinnen und
-Anwälte, die Personen vor Gerichts- und Verwaltungsbehörden
-vertreten, bei der jeweils zuständigen Behörde,
+c. auf Anfrage die im Kanton Zürich tätigen Anwältinnen und Anwälte, die Personen vor Gerichts- und Verwaltungsbehörden vertreten, bei der jeweils zuständigen Behörde,
 d. weitere Behörden und Personen, sofern ein schutzwürdiges, insbesondere amtliches oder berufliches Interesse glaubhaft gemacht
 wird und soweit die eingetragene Person hierzu ihr Einverständnis
 erklärt hat, bei der Zentralstelle Dolmetscher- und Übersetzungswesen.
@@ -196,7 +193,9 @@ sich dabei jeglicher eigenen Deutung und Parteinahme.
 2 Die Beauftragten sind zur wahrheitsgemässen Übersetzung
 (Art. 307 StGB5) und zur Wahrung des Amtsgeheimnisses (Art. 320
 StGB5) verpflichtet.
-3 Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung der auftraggebenden Behörde zulässig.
+3 Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung
+auf Dritte ist nur mit vorgängiger Zustimmung der auftraggebenden
+Behörde zulässig.
 4 Sie informieren die auftraggebende Behörde, wenn Ausschluss-,
 Ablehnungs- oder Ausstandsgründe im Sinne des Gerichtsverfassungsgesetzes3 oder Verwaltungsrechtspflegegesetzes2 vorliegen.
 § 18. 1 Die Entschädigung für Dolmetschereinsätze richtet sich Entschädigung
@@ -215,7 +214,7 @@ abgegolten.
 kunft gibt. Sie übermittelt diesen der für die Leistung der Vergütung
 zuständigen Stelle.
 
-1. 7. 06 - 53
+1. 1. 10 - 67
 
 5
 
@@ -231,7 +230,8 @@ Stellung
 
 § 20. Für ihre Tätigkeit im Auftrag von Gerichts- und Verwaltungsbehörden gelten dolmetschende oder übersetzende Personen
 sozialversicherungsrechtlich als Unselbstständigerwerbende, sofern
-sie nicht nachweisen, dass sie von der zuständigen Ausgleichskasse dafür als Selbstständigerwerbende anerkannt worden sind.
+sie nicht nachweisen, dass sie von der zuständigen Ausgleichskasse
+dafür als Selbstständigerwerbende anerkannt worden sind.
 
 E. Schluss- und Übergangsbestimmungen
 Rechtsschutz
@@ -261,6 +261,8 @@ LS 175.2.
 4 SR 220.
 5 SR 311.0.
 6 Heute: Sicherheitsdirektion (OS 61, 112).
+7 Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009,
+2277). In Kraft seit 1. Januar 2010.
 2
 
 6
@@ -271,24 +273,24 @@ Dolmetscherverordnung
 
 Anhang: Entschädigungstarif
 1. Ansätze für Dolmetschen (einschliesslich Wartezeit)
-a. Werktage zwischen 06.00 Uhr
+a.7 Werktage zwischen 06.00 Uhr
 und 20.00 Uhr
-Fr. 70/Std.
+Fr. 75/Std.
 b. Reisezeit
 höchstens 30 Min. pro Weg
-c. Ausserordentlich schwierige
+c.7 Ausserordentlich schwierige
 Übersetzungen (besondere
 Gerichtsverfahren, komplexe
 Fachsprachen)
-Fr. 90/Std.
+Fr. 95/Std.
 d. Einsatz zwischen 20.00 Uhr
 und 06.00 Uhr oder an
 Samstagen, Sonntagen und
 Feiertagen
 Zuschlag von insgesamt 25%
-e. Übersetzung besonders
+e.7 Übersetzung besonders
 seltener Sprachen
-Fr. 90/Std. oder
+Fr. 95/Std. oder
 nach Vereinbarung
 f. Übersetzung auf Dienstreisen
 nach Vereinbarung
@@ -297,14 +299,14 @@ insbesondere dauerhaften
 Überwachungsmassnahmen
 nach Vereinbarung
 2. Ansätze für schriftliche Übersetzungen
-a. Entschädigung pro produzierte
+a.7 Entschädigung pro produzierte
 A4-Seite (mittleres Schriftbild;
 Aufrundung auf halbe bzw.
 ganze Seite)
-Fr. 70
-b. Ausserordentlich schwierige
+Fr. 75
+b.7 Ausserordentlich schwierige
 Übersetzungen
-Fr. 90/Seite
+Fr. 95/Seite
 c. Angeordnete Übersetzungen
 zwischen 20.00 Uhr und
 06.00 Uhr oder an Samstagen,
@@ -318,6 +320,6 @@ dauerhaften Überwachungsmassnahmen
 nach Vereinbarung
 Die Ansätze verstehen sich ohne Mehrwertsteuer.
 
-1. 7. 06 - 53
+1. 1. 10 - 67
 
 7
