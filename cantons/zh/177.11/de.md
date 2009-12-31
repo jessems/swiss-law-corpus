@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/177.11-065.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/177.11-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,15 +122,15 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>2</sup> Die Vollzugsverordnung[^4] regelt die Einzelheiten und legt fest, auf welchen Zulagen der 13. Monatslohn entrichtet wird.
 
-###### § 13 Lohnklassen und Stufen
+###### § 13[^5] Lohnklassen und Lohnstufen
 
-<sup>1</sup> Für jede Lohnklasse bestehen ein Minimum, ein erstes und ein zweites Maximum. Das erste Maximum beträgt rund 128% des Minimums, das zweite rund 146%.
+<sup>1</sup> Für jede Lohnklasse besteht ein Minimum und ein Maximum. Das Maximum beträgt rund 146% des Minimums.
 
-<sup>2</sup> In jeder Lohnklasse bestehen acht Erfahrungsstufen bis zum ersten Maximum und sechs Leistungsstufen bis zum zweiten Maximum. In der Lohnklasse 28 bestehen fünf, in der Lohnklasse 29 vier Leistungsstufen.
+<sup>2</sup> Jede Lohnklasse besteht aus 29 Lohnstufen. In der Lohnklasse 28 bestehen 27, in der Lohnklasse 29 bestehen 25 Lohnstufen.
 
 <sup>3</sup> Dem Minimum der Lohnklassen sind zwei Anlaufstufen vorangestellt, die rund 7 bzw. 3,5% unterhalb des Minimums der betreffenden Lohnklasse liegen.
 
-<sup>4</sup> Das Minimum sowie das erste und zweite Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Stufen in der Vollzugsverordnung[^4].
+<sup>4</sup> Das Minimum sowie das Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Lohnstufen in der Vollzugsverordnung[^4].
 
 ###### § 14 Leistungsklassen
 
@@ -140,7 +140,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 ###### § 15 Anfangslohn, Anlaufstufen
 
-<sup>1</sup> Der Anfangslohn wird in der Regel in den Erfahrungsstufen der Einreihungsklasse festgesetzt.
+<sup>1</sup> Der Anfangslohn wird in der Regel in den Lohnstufen 1– 17 der Einreihungsklasse festgesetzt.[^5]
 
 <sup>2</sup> Bei der Festsetzung werden namentlich Erfahrungen in früherer Stellung, ausgewiesene Fähigkeiten und besondere Eignung für die neue Stelle berücksichtigt. Erfahrungen in Haus-, Erziehungs- und Betreuungsarbeit werden angemessen berücksichtigt.
 
@@ -150,55 +150,59 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 - b. eine besonders intensive Einarbeitung benötigt,
 - c. die Funktion anfänglich nur mit beschränkter Verantwortung übernimmt.
 
-<sup>4</sup> Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier Jahre in die Erfahrungsstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen sowie aus denselben in die Erfahrungsstufen ist auf Beginn eines Monats zulässig.
+<sup>4</sup> Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.[^5]
 
-###### § 16 Stufenaufstieg zum ersten Maximum der Einreihungsklasse
+###### § 16[^5] Lohnentwicklung
 
-<sup>1</sup> Für Angestellte in den Erfahrungsstufen, die mindestens mit «Gut» qualifiziert werden, wird der Lohn jeweils auf Beginn des Kalenderjahres um die nächste Erfahrungsstufe erhöht. Vorbehalten bleiben Einschränkungen gemäss § 21 Abs. 1 und 3.
+<sup>1</sup> Die durchschnittliche Lohnentwicklung orientiert sich grundsätzlich an jener von Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich. Die Situation des kantonalen Finanzhaushalts wird dabei angemessen berücksichtigt.
 
-<sup>2</sup> Bei einer Qualifikation «Genügend» oder schlechter wird der Aufstieg unterbrochen.
+<sup>2</sup> Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung, eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung entwickeln.
 
-###### § 17 Beförderung – a. Einreihungsklasse
+###### § 17[^5] Individuelle Lohnerhöhungen – a. Einreihungsklasse
 
-<sup>1</sup> Angestellte in den Erfahrungsstufen, die mit «Sehr gut» oder «Vorzüglich» qualifiziert werden, können um bis zu drei Erfahrungsstufen pro Kalenderjahr bis zum ersten Maximum befördert werden.
+<sup>1</sup> Angestellten mit der Qualifikation «Gut» kann eine Individuelle Lohnerhöhung bis zwei Lohnstufen pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt werden.
 
-<sup>2</sup> Ist der Aufstieg nach § 16 gestützt auf § 21 ausgesetzt, ist mit der Qualifikation «Gut» die Beförderung um eine Stufe zulässig.
+<sup>2</sup> Angestellten, die mit mindestens «Sehr gut» qualifiziert werden, kann eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt werden.
 
-<sup>3</sup> Angestellte, die in Erfahrungsstufe sechs oder höher eingestuft sind und mit «Sehr gut» oder «Vorzüglich» qualifiziert werden, können aus den Erfahrungs- in die Leistungsstufen befördert werden.
+###### § 18[^5] b. Leistungsklassen
 
-<sup>4</sup> Angestellte in den Leistungsstufen, die mit «Sehr gut» oder «Vorzüglich» qualifiziert werden, können um bis zu zwei Leistungsstufen pro Kalenderjahr bis zum zweiten Maximum befördert werden.
+<sup>1</sup> Angestellten in Lohnstufe 25 oder höher der Einreihungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
 
-###### § 18 b. Leistungsklassen
+<sup>2</sup> Angestellten in Lohnstufe 25 oder höher der ersten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann eine Individuelle Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 
-<sup>1</sup> Angestellte, die in Erfahrungsstufe sechs der Einreihungsklasse oder höher eingestuft sind und mit «Vorzüglich» qualifiziert werden, können in eine Leistungsklasse befördert werden.
+<sup>3</sup> Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
 
-<sup>2</sup> Bei der Beförderung wird der Lohn in der Regel um mindestens eine Leistungsstufe der neuen Klasse erhöht.
+<sup>4</sup> Angestellten in der ersten Leistungsklasse, die mit mindestens «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen gewährt werden.
 
-<sup>3</sup> Angestellte in den Leistungsklassen, die mit «Vorzüglich» qualifiziert werden, können in sinngemässer Anwendung von § 17 bis zum zweiten Maximum der Leistungsklasse befördert werden.
+###### § 19[^5] Rückstufung
 
-###### § 19 Rückstufung
+<sup>1</sup> Angestellte in der Einreihungsklasse können um bis zwei Lohnstufen zurückversetzt werden, wenn sie mit «Ungenügend» qualifiziert werden.
 
-<sup>1</sup> Angestellte in der Einreihungsklasse können in eine tiefere Stufe derselben zurückversetzt werden, wenn sie in den Erfahrungsstufen mit «Ungenügend» oder in den Leistungsstufen höchstens noch mit «Genügend» qualifiziert werden.
+<sup>2</sup> Angestellte in der ersten Leistungsklasse können um eine bis vier Lohnstufen oder in die Einreihungsklasse zurückversetzt werden, wenn sie höchstens noch mit «Genügend» qualifiziert werden.
 
-<sup>2</sup> Angestellte in den Leistungsklassen können um eine bis zwei Stufen oder in die nächsttiefere Leistungsklasse oder, bei Einreihung in der ersten Leistungsklasse, in die Einreihungsklasse zurückversetzt werden, wenn sie höchstens noch mit «Gut» qualifiziert werden.
+<sup>3</sup> Angestellte in der zweiten Leistungsklasse können um eine bis vier Lohnstufen oder in die erste Leistungsklasse zurückversetzt werden, wenn sie höchstens noch mit «Gut» qualifiziert werden.
 
-<sup>3</sup> Eine Rückstufung gemäss Abs. 1 und 2 setzt zwei entsprechende Mitarbeiterbeurteilungen voraus. Bei der ersten Mitarbeiterbeurteilung ist eine Bewährungsfrist von drei bis sechs Monaten anzusetzen und die Rückstufung anzudrohen. Führt die zweite Mitarbeiterbeurteilung zu einem Rückstufungsantrag, ist die oder der Angestellte zur Stellungnahme einzuladen. Die Stellungnahme wird der entscheidenden Instanz mit den Akten vorgelegt.
+<sup>4</sup> Eine Rückstufung gemäss Abs. 1–3 setzt zwei entsprechende Mitarbeiterbeurteilungen voraus. Bei der ersten Mitarbeiterbeurteilung ist eine Bewährungsfrist von drei bis sechs Monaten anzusetzen und die Rückstufung anzudrohen. Führt die zweite Mitarbeiterbeurteilung zu einem Rückstufungsantrag, ist die oder der Angestellte zur Stellungnahme einzuladen. Die Stellungnahme wird der entscheidenden Instanz mit den Akten vorgelegt.
 
-<sup>4</sup> Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 3 anzusetzen.
+<sup>5</sup> Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 4 anzusetzen.
+
+###### § 19a[^6] Förderung der Gleichstellung
+
+<sup>1</sup> Bei Individuellen Lohnerhöhungen ist darauf zu achten, dass bei gleicher Leistung das Verhältnis zwischen Frauen und Männern sowie zwischen Angestellten in den unteren, mittleren und oberen Lohnklassen ausgewogen ist.
+
+<sup>2</sup> Das Personalamt berichtet dem Regierungsrat jährlich, inwieweit diese Vorgaben eingehalten werden. Bei Bedarf trifft dieser Massnahmen.
 
 ###### § 20 Mitarbeiterbeurteilung
 
-<sup>1</sup> Stufenaufstieg, Beförderungen und Rückstufungen setzen eine Mitarbeiterbeurteilung mit den gemäss §§ 16 bis 19 verlangten Qualifikationen voraus.
+<sup>1</sup> Individuelle Lohnerhöhungen und Rückstufungen setzen eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.[^5]
 
 <sup>2</sup> Die Vollzugsverordnung[^4] regelt das Nähere.
 
-###### § 21 Ergänzende Bestimmungen und Sonderregelungen
+###### § 21[^5] Ergänzende Bestimmungen und Sonderregelungen
 
-<sup>1</sup> Stufenaufstieg und Beförderungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
+<sup>1</sup> Individuelle Lohnerhöhungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 
-<sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln übereinstimmend weitere Einzelheiten über die Beförderungen, namentlich Bestandesquoten in den Leistungsklassen, Wartefristen sowie besondere Verhältnisse.
-
-<sup>3</sup> Der Regierungsrat kann, wenn der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden Rechnung dies gebietet, ausnahmsweise und befristet für alle Angestellten Stufenaufstieg und Beförderungen aufschieben oder ganz aussetzen.
+<sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln übereinstimmend weitere Einzelheiten über die Individuellen Lohnerhöhungen, namentlich Bestandesquoten in den Leistungsklassen, Wartefristen sowie besondere Verhältnisse.
 
 ###### § 22 Naturalleistungen
 
@@ -224,15 +228,15 @@ Die Anstellungsbehörde gewährt Angestellten, denen während mindestens zwei Mo
 
 <sup>2</sup> In besondern Fällen kann der Stellenplan eine ständige Funktionszulage für sich aus der Stellenbeschreibung ergebende Aufgaben vorsehen, wenn diese durch die bestehende Einreihung nicht hinreichend abgedeckt sind, eine Höhereinreihung aber nicht gerechtfertigt ist. Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen und zu bemessen.
 
-<sup>3</sup> Besondere Leistungen können durch einmalige Zulagen oder andere Anreize, wie zusätzliche Frei-Tage oder Naturalien, belohnt werden. Der Regierungsrat regelt die Einzelheiten.
+<sup>3</sup> Besondere Leistungen können durch Einmalzulagen oder andere Anreize, wie durch zusätzliche Frei-Tage oder Naturalien, belohnt werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt die Einzelheiten.[^5]
 
-<sup>4</sup> Der Regierungsrat regelt die Ausrichtung von einmaligen Zulagen an das Personal, die über Rücklagen finanziert werden.
+<sup>4</sup> Einmalzulagen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.[^5]
 
 ###### § 27 Gewinnung oder Erhaltung vorzüglicher Angestellter
 
 Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen Höchstlohn gewähren.
 
-###### § 28[^5] Dienstaltersgeschenk
+###### § 28[^7] Dienstaltersgeschenk
 
 <sup>1</sup> Für treue Tätigkeit im Staatsdienst wird den Angestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
 
@@ -253,7 +257,7 @@ Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestel
 
 ###### § 29 Grundsatz, Beschäftigungsgrad, Geschäftslast
 
-<sup>1</sup> Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss erster bis dritter Leistungsstufe der jeweiligen Lohnklasse.
+<sup>1</sup> Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen Lohnklasse.[^5]
 
 <sup>2</sup> Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
 
@@ -289,9 +293,9 @@ Die Mitglieder nebenamtlicher Behörden gemäss §§ 34 und 35 sowie 37 bis 39 e
 
 Ersatzmitglieder der Baurekurskommissionen erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorbereitung einer Halbtagssitzung steht ihnen zusätzlich ein halbes, für die Vorbereitung einer Ganztagssitzung ein ganzes Taggeld zu. Für Referententätigkeit, Augenscheine und Fachberichte werden zusätzlich die besondern Vergütungen nach § 31 ausgerichtet.
 
-###### § 36[^6]
+###### § 36[^8]
 
-###### § 37[^7]
+###### § 37[^9]
 
 ###### § 38 Handelsgericht, Geschworenengericht
 
@@ -325,25 +329,27 @@ Den in §§ 34 und 35 sowie 37 bis 39 dieser Verordnung genannten Behördemitgli
 
 <sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördemitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-## D. Teuerungszulagen, Familienzulagen[^3]
+## D. Teuerungszulagen, Reallohnerhöhung[^5]
 
 ### 1. Teuerungszulagen
 
-###### § 42 Grundsatz und Vollzug
+###### § 42[^5] Grundsatz und Vollzug
 
-<sup>1</sup> Der Regierungsrat setzt jeweils gemäss dem Zürcher Index vom November die Teuerungszulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei angemessen die Situation des kantonalen Finanzhaushalts sowie das wirtschaftliche Umfeld.
+<sup>1</sup> Der Regierungsrat setzt jeweils gemäss dem Stand des Landesindexes der Konsumentenpreise vom September die Teuerungszulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
 
-<sup>2</sup> Die Teuerungszulage wird in den Grundlohn eingebaut.
+<sup>2</sup> Über die Teuerungszulage hinaus kann der Regierungsrat eine Reallohnerhöhung gewähren, wenn dies aufgrund der Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich oder aufgrund reduzierter Teuerungszulagen der Vorjahre als angemessen erscheint.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+<sup>3</sup> Die Teuerungszulage und die Reallohnerhöhung werden in den Grundlohn eingebaut.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ### 2. Familienzulagen[^3]
 
 ###### § 43[^3] Massgebendes Recht
 
-Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^8] und dem hierzu erlassenen kantonalen Einführungsrecht[^9].
+Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^10] und dem hierzu erlassenen kantonalen Einführungsrecht[^11].
 
-###### § 44[^7]
+###### § 44[^9]
 
 ## E. Mitsprache
 
@@ -370,7 +376,7 @@ Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Fa
 
 ###### § 47 b. Aufgaben und Befugnisse
 
-<sup>1</sup> Die Personalausschüsse wahren die Interessen des von ihnen vertretenen Personals in betrieblichen und organisatorischen Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie Anstellung, Einreihung, Beförderung, Versetzung oder Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und dem Personal.
+<sup>1</sup> Die Personalausschüsse wahren die Interessen des von ihnen vertretenen Personals in betrieblichen und organisatorischen Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie Anstellung, Einreihung, Individuelle Lohnerhöhung, Versetzung oder Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und dem Personal.[^5]
 
 <sup>2</sup> Die Personalausschüsse haben insbesondere folgende Befugnisse:
 
@@ -427,7 +433,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 ###### § 53 Inkrafttreten, Aufhebung früheren Rechts
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^10] am 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^12] am 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom 15. Mai 1991 aufgehoben.
 
@@ -437,54 +443,56 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^11]
+# Anhang[^5]
 
-## Beträge des Minimums sowie des 1. und 2. Maximums der Lohnklassen
+# Mindest- und Höchstbeträge der Lohnklassen
 
-| Lohnklasse | Minimum (ES 0) | 1. Maximum (ES 8) | 2. Maximum (LS 6) |
-|---|---|---|---|
-| 1 | 45 462 | 57 747 | 65 643 |
-| 2 | 46 056 | 58 508 | 66 514 |
-| 3 | 46 809 | 59 474 | 67 617 |
-| 4 | 47 741 | 60 668 | 68 974 |
-| 5 | 48 867 | 62 109 | 70 620 |
-| 6 | 50 208 | 63 827 | 72 579 |
-| 7 | 51 781 | 65 842 | 74 878 |
-| 8 | 53 613 | 68 179 | 77 544 |
-| 9 | 55 714 | 70 869 | 80 615 |
-| 10 | 58 106 | 73 936 | 84 111 |
-| 11 | 60 820 | 77 409 | 88 071 |
-| 12 | 63 871 | 81 313 | 92 529 |
-| 13 | 67 284 | 85 684 | 96 722 |
-| 14 | 71 082 | 90 544 | 102 266 |
-| 15 | 75 289 | 95 138 | 108 407 |
-| 16 | 79 927 | 101 077 | 114 393 |
-| 17 | 85 024 | 107 601 | 121 833 |
-| 18 | 90 601 | 113 955 | 129 980 |
-| 19 | 95 903 | 121 747 | 138 867 |
-| 20 | 102 528 | 130 226 | 148 539 |
-| 21 | 109 711 | 139 421 | 159 027 |
-| 22 | 116 698 | 149 373 | 170 378 |
-| 23 | 125 089 | 160 113 | 182 630 |
-| 24 | 134 126 | 171 679 | 195 821 |
-| 25 | 143 834 | 184 108 | 209 996 |
-| 26 | 154 246 | 197 435 | 225 196 |
-| 27 | 165 388 | 211 700 | 241 467 |
-| 28 | 177 297 | 226 938 | 253 532 \* |
-| 29 | 189 993 | 243 192 | 265 990 \*\* |
+| Lohnklasse | Minimum (LS 1) | Maximum (LS 29) |
+|---|---|---|
+| 1 | 45 462 | 65 643 |
+| 2 | 46 056 | 66 514 |
+| 3 | 46 809 | 67 617 |
+| 4 | 47 741 | 68 974 |
+| 5 | 48 867 | 70 620 |
+| 6 | 50 208 | 72 579 |
+| 7 | 51 781 | 74 878 |
+| 8 | 53 613 | 77 544 |
+| 9 | 55 714 | 80 615 |
+| 10 | 58 106 | 84 111 |
+| 11 | 60 820 | 88 071 |
+| 12 | 63 871 | 92 529 |
+| 13 | 67 284 | 96 722 |
+| 14 | 71 082 | 102 266 |
+| 15 | 75 289 | 108 407 |
+| 16 | 79 927 | 114 393 |
+| 17 | 85 024 | 121 833 |
+| 18 | 90 601 | 129 980 |
+| 19 | 95 903 | 138 867 |
+| 20 | 102 528 | 148 539 |
+| 21 | 109 711 | 159 027 |
+| 22 | 116 698 | 170 378 |
+| 23 | 125 089 | 182 630 |
+| 24 | 134 126 | 195 821 |
+| 25 | 143 834 | 209 996 |
+| 26 | 154 246 | 225 196 |
+| 27 | 165 388 | 241 467 |
+| 28 | 177 297 | 253 532 \* |
+| 29 | 189 993 | 265 990 \*\* |
 
-\* In Lohnklasse 28 entspricht das 2. Maximum der LS 5.
+\* In Lohnklasse 28 entspricht das Maximum der LS 27.
 
-\*\* In Lohnklasse 29 entspricht das 2. Maximum der LS 4.
+\*\* In Lohnklasse 29 entspricht das Maximum der LS 25.
 
 [^1]: OS 55, 196.
 [^2]: LS 177.10.
 [^3]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
 [^4]: LS 177.111.
-[^5]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^6]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^7]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^8]: SR 836.2.
-[^9]: LS 836.1, LS 836.11.
-[^10]: Genehmigt am 22. März 1999.
-[^11]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^5]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
+[^6]: Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
+[^7]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^8]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^9]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^10]: SR 836.2.
+[^11]: LS 836.1, LS 836.11.
+[^12]: Genehmigt am 22. März 1999.
+[^13]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
