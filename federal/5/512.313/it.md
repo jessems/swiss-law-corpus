@@ -4,8 +4,8 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sugli ufficiali federali di tiro e sulle commissioni cantonali di tiro (Ordinanza sugli ufficiali di tiro)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20040101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordinanza del DDPS
 sull’organizzazione e sui compiti delle commissioni di tiro
 (Ordinanza sulle commissioni di tiro)
-dell’11 dicembre 2003 (Stato 13 gennaio 2004)
+dell’11 dicembre 2003 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport,
 d’intesa con il Dipartimento federale delle finanze,
-visti gli articoli 30, 32 capoverso 4, 40 capoverso 1 lettera b e 55 dell’ordinanza del
-5 dicembre 20031 sul tiro fuori del servizio,
+visti gli articoli 30, 32 capoverso 4, 40 capoverso 1 lettera b e 55 dell’ordinanza
+del 5 dicembre 20031 sul tiro fuori del servizio,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -50,7 +50,8 @@ Art. 3
 Commissione federale di tiro è una commissione extraparlamentare giusta
 l’ordinanza sulle commissioni del 3 giugno 19962 e consta degli ufficiali federali di
 tiro (UFT) nominati dal capo del DDPS, ciascuno dei quali dirige un circondario di
-tiro federale. Il presidente della Commissione è designato dall’Aggruppamento Difesa.
+tiro federale. Il presidente della Commissione è designato dall’Aggruppamento
+Difesa.
 2 La Commissione è convocata alla conferenza federale di tiro una volta l’anno,
 
 prima dell’inizio degli esercizi di tiro. Le deliberazioni sono registrate in un verbale.
@@ -82,7 +83,8 @@ perito federale degli impianti di tiro.
 2 L’UFT risponde direttamente a tutte le domande che gli sono indirizzate e che
 
 rientrano nel suo ambito di competenza. Nel caso in cui la competenza spetta
-all’Aggruppamento Difesa, al perito federale degli impianti di tiro o all’autorità militare cantonale, l’UFT trasmette le domande a chi di dovere con il suo preavviso.
+all’Aggruppamento Difesa, al perito federale degli impianti di tiro o all’autorità
+militare cantonale, l’UFT trasmette le domande a chi di dovere con il suo preavviso.
 3 L’Aggruppamento Difesa può affidare agli UFT compiti speciali.
 
 Art. 5
@@ -148,10 +150,10 @@ Art. 8
 
 Controllo degli esercizi di tiro e del tiro in campagna
 
-1 Fondandosi sui rapporti di controllo delle commissioni cantonali di tiro, l’UFT di-
+1 Fondandosi sui rapporti di controllo delle commissioni cantonali di tiro, l’UFT
 
-spone, in caso di necessità, che i tiri di una determinata società vengano sottoposti a
-controlli supplementari. Questi controlli supplementari sono eseguiti dal presidente
+dispone, in caso di necessità, che i tiri di una determinata società vengano sottoposti
+a controlli supplementari. Questi controlli supplementari sono eseguiti dal presidente
 competente della commissione cantonale di tiro o dallo stesso UFT.
 2 Nel suo circondario l’UFT può controllare, in collaborazione con la FST e le auto-
 
@@ -162,7 +164,8 @@ Controllo degli impianti di tiro
 
 1 L’UFT sorveglia, conformemente all’ordinanza del 27 marzo 19914 sugli impianti
 
-per il tiro fuori del servizio, gli impianti di tiro dei Comuni e delle società di tiro riconosciute del suo circondario. Egli provvede affinché le pertinenti prescrizioni
+per il tiro fuori del servizio, gli impianti di tiro dei Comuni e delle società di tiro
+riconosciute del suo circondario. Egli provvede affinché le pertinenti prescrizioni
 siano osservate.
 2 Assiste i Cantoni, i Comuni e le società di tiro in tutte le questioni riguardanti
 nuove costruzioni, ampliamenti o trasformazioni di impianti di tiro.
@@ -173,11 +176,9 @@ Art. 10
 
 Rapporto annuale
 
-1 Ogni
+1 Ogni anno l’UFT presenta all’Aggruppamento Difesa un rapporto annuale sull’atti-
 
-anno l’UFT presenta all’Aggruppamento Difesa un rapporto annuale
-sull’attività della commissione nel suo circondario.
-
+vità della commissione nel suo circondario.
 2 Sui corsi di tiro devono essere allestiti rapporti particolari.
 3 L’Aggruppamento Difesa stabilisce i temi dei rapporti e le scadenze.
 
@@ -207,12 +208,13 @@ Art. 12
 
 Commissioni cantonali di tiro
 
-1 Le commissioni cantonali di tiro sono tecnicamente subordinate all’UFT del ri-
+1 Le commissioni cantonali di tiro sono tecnicamente subordinate all’UFT del rispet-
 
-spettivo circondario di tiro.
+tivo circondario di tiro.
 2 Esse sorvegliano e assistono i circondari di tiro cantonali loro assegnati. Ciascuna
 
-commissione consta di un presidente e di un determinato numero di membri che dipende dal numero delle società di tiro subordinate.
+commissione consta di un presidente e di un determinato numero di membri che
+dipende dal numero delle società di tiro subordinate.
 3 L’UFT competente può proporre all’autorità militare cantonale la revoca del presidente o di membri di una commissione cantonale di tiro a causa di carenze a livello
 tecnico, organizzativo o della comunicazione. L’Aggruppamento Difesa deve esserne informato senza indugio.
 
@@ -380,7 +382,8 @@ un programma obbligatorio delle società di tiro con la pistola.
 
 2 Il controllo comprende l’andamento completo dei tiri e le condizioni all’interno e
 
-nelle vicinanze degli impianti di tiro interessati. Al riguardo, sono determinanti segnatamente i criteri di controllo stabiliti ogni anno dall’Aggruppamento Difesa.
+nelle vicinanze degli impianti di tiro interessati. Al riguardo, sono determinanti
+segnatamente i criteri di controllo stabiliti ogni anno dall’Aggruppamento Difesa.
 6
 
 Commissioni di tiro
@@ -432,7 +435,8 @@ Indennità per le commissioni di tiro
 
 Le indennità per le commissioni di tiro sono stabilite nell’allegato. Per ottenere dette
 indennità, i membri delle commissioni di tiro allestiscono il rendiconto delle spese.
-Il rendiconto delle spese va trasmesso, per la via di servizio, all’Aggruppamento Difesa.
+Il rendiconto delle spese va trasmesso, per la via di servizio, all’Aggruppamento
+Difesa.
 
 7
 
@@ -495,7 +499,7 @@ Non pubblicata nella RU.
 Commissioni di tiro
 
 Allegato 1
-(Art. 2)
+(art. 2)
 
 Circondari di tiro federali
 Circon- Cantoni
@@ -635,8 +639,8 @@ Baden, Bremgarten, Muri, Brugg e Zurzach
 
 Istruzione
 
-Allegato 2
-(Art. 32)
+Allegato 26
+(art. 32)
 
 Elenco delle indennità per le commissioni di tiro
 1
@@ -691,33 +695,36 @@ possibilità di alloggio, è possibile pernottare gratuitamente negli stessi.
 
 L’indennità è versata soltanto su presentazione di un giustificativo contabile.
 
-3
-3.1
+6
 
 10
 
-Indennità per il controllo dei fogli di stand
-Per ogni foglio di stand verificato è corrisposta un’indennità di 30 centesimi.
-Sono considerati fogli di stand quelli:
+Aggiornato dal n. II dell'O del DDPS del 30 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5557).
 
 Commissioni di tiro
 
-a.
-b.
-c.
-3.2
-
-4
+3
 
 512.313
 
-per le armi da fuoco portatili (programma obbligatorio e tiro in campagna);
-per le armi corte da fuoco (programma obbligatorio 25/50 m e tiro in
+Indennità per il controllo dei fogli di stand
+
+3.1
+
+Per ogni foglio di stand verificato è corrisposta un’indennità di 30 centesimi.
+Sono considerati fogli di stand quelli:
+a. per le armi da fuoco portatili (programma obbligatorio e tiro in campagna);
+b. per le armi corte da fuoco (programma obbligatorio 25/50 m e tiro in
 campagna con la pistola);
-per i giovani tiratori.
+c. per i giovani tiratori.
+
+3.2
 
 Per i fogli di stand insufficientemente verificati non sussiste alcun diritto alle
 indennità.
+
+4
 
 Indennità forfetarie
 
@@ -760,27 +767,32 @@ l’autorizzazione generale per l’utilizzazione di autoveicoli privati per le 
 ed è calcolato sulla base del tragitto più breve tra il luogo di partenza e il
 luogo d’impiego.
 
-5.3
-
-L’indennità chilometrica per l’utilizzazione di autoveicoli privati per le
-necessità di servizio, indipendentemente dalla loro cilindrata, è di:
-a. 60 centesimi per le automobili;
-b. 25 centesimi per le motociclette e gli scooter, compresi le motociclette
-leggere e i ciclomotori.
 11
 
 512.313
-
-6
+5.3
 
 Istruzione
+
+Per l’uso di veicoli privati in servizio, l’indennità chilometrica è di:
+
+a.
+
+70 centesimi per le autovetture;
+
+b.
+
+30 centesimi per le motociclette e le motorette.
+
+6
 
 Indennità per i segretari e gli aiuto istruttori provenienti
 dalle società di tiro (art. 24 cpv. 2)
 
 6.1
 
-I segretari e gli aiuto istruttori provenienti dalle società di tiro assunti al posto dei membri ordinari delle commissioni cantonali di tiro hanno diritto a
+I segretari e gli aiuto istruttori provenienti dalle società di tiro assunti al
+posto dei membri ordinari delle commissioni cantonali di tiro hanno diritto a
 un’indennità giornaliera pari all’ammontare di quella corrisposta a un membro della commissione cantonale di tiro per una prestazione giornaliera
 (compreso il viaggio) di almeno sei ore e a mezza indennità giornaliera per
 una prestazione (compreso il viaggio) che dura meno di sei ore.
@@ -800,6 +812,7 @@ anche nel caso di corsi che durano più giorni.
 12
 
 Funzionari in servizio militare
-I funzionari che sono in servizio militare e ricevono il soldo non hanno diritto alle indennità previste ai numeri 1 e 5. Essi sono considerati distaccati
+I funzionari che sono in servizio militare e ricevono il soldo non hanno
+diritto alle indennità previste ai numeri 1 e 5. Essi sono considerati distaccati
 dalla loro unità, dal loro corpo di truppa o dalla loro Grande Unità e ricevono
 le indennità stabilite nelle pertinenti prescrizioni dell’esercito.
