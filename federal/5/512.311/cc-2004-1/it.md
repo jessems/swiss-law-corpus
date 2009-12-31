@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sul tiro fuori del servizio (Ordinanza del DDPS sul tiro)"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20091001-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul tiro fuori del servizio
 512.311
 
 (Ordinanza del DDPS sul tiro)
-dell’11 dicembre 2003 (Stato 1° ottobre 2009)
+dell’11 dicembre 2003 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS),
@@ -664,17 +664,17 @@ Istruzione all’arma
 istruite alla pertinente arma.
 2 È istruito alla pertinente arma chi:
 
-a.
-
+a.10 ha prestato almeno 45 giorni in una scuola reclute o 35 giorni in un servizio
+d’istruzione di base per aspiranti quadri e quadri equipaggiato con il fucile
+d’assalto 90 o la pistola 75;
 9
+10
 
 10
 
-ha prestato almeno 45 giorni in una scuola reclute o 35 giorni in un servizio
-d’istruzione di base per aspiranti quadri e quadri equipaggiato con il fucile
-d’assalto 57, il fucile d’assalto 90 o la pistola 75;
-
 Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+Nuovo testo giusta il n. I dell'O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6733).
 
 Tiro fuori del servizio. O del DDPS
 
@@ -709,12 +709,12 @@ a.
 dichiarati inabili al servizio giusta i numeri NM IV (R) oppure NM 2460–
 2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970,
 3060–3074, 3910, 3920 e 3930 o NM 240–247, 250, 251, 253, 259–262,
-270–275, 280–290, 306, 307, 392 e 393 dei codici della Nosologia Militaris10;
+270–275, 280–290, 306, 307, 392 e 393 dei codici della Nosologia Militaris11;
 
 b.
 
 esclusi dal servizio o dall’esercito conformemente alla legge militare del
-3 febbraio 199511 e al Codice penale militare del 13 giugno 192712;
+3 febbraio 199512 e al Codice penale militare del 13 giugno 192713;
 
 c.
 
@@ -752,11 +752,11 @@ Armi personali in prestito
 
 Le armi personali in prestito possono essere prestate a terzi per partecipare a esercizi
 di tiro fuori del servizio e a gare militari ai sensi dell’articolo 41 capoverso 3
-dell’ordinanza del DDPS del 9 dicembre 200313 sull’equipaggiamento personale dei
-10
+dell’ordinanza del DDPS del 9 dicembre 200314 sull’equipaggiamento personale dei
 11
 12
 13
+14
 
 Reg. 59.10, non pubblicato nella RU.
 RS 510.10
@@ -813,21 +813,7 @@ g.
 i funzionari dirigenti della FST su decisione dell’Aggruppamento Difesa: per
 la durata del loro mandato.
 
-Art. 43
-
-Fucile d’assalto 57 in prestito
-
-Le seguenti persone istruite al fucile d’assalto 57 possono ottenere tale arma in
-prestito per il periodo in cui partecipano regolarmente agli esercizi federali:
-a.
-
-i militari;
-
-b.
-
-i membri delle società di tiro di nazionalità svizzera non incorporati
-nell’esercito.
-
+Art. 4315
 Art. 44
 
 Pistola 75 in prestito
@@ -850,17 +836,21 @@ Precondizione per la consegna di un’arma personale in prestito
 
 vano, all’arsenale competente, che negli ultimi tre anni hanno effettuato due volte il
 programma obbligatorio e due volte il tiro in campagna.
+2 Il libretto delle prestazioni o il libretto di tiro deve contenere le relative iscrizioni.
+3 I monitori di tiro e i monitori dei giovani tiratori ottengono un’arma in prestito se
+
+provano di esercitare il pertinente mandato presentando il loro libretto di servizio, il
+15
 
 12
+
+Abrogato dal n. I dell'O del DDPS del 2 dic. 2009, con effetto dal 1° gen. 2010
+(RU 2009 6733).
 
 Tiro fuori del servizio. O del DDPS
 
 512.311
 
-2 Il libretto delle prestazioni o il libretto di tiro deve contenere le relative iscrizioni.
-3 I monitori di tiro e i monitori dei giovani tiratori ottengono un’arma in prestito se
-
-provano di esercitare il pertinente mandato presentando il loro libretto di servizio, il
 libretto delle prestazioni o il libretto di tiro nonché un’attestazione scritta del presidente della società.
 4 I tiratori previsti per un corso per monitori di tiro o per un corso per monitori dei
 
@@ -870,6 +860,10 @@ marcia.
 
 la loro arma personale come arma in prestito, sempre che siano in grado di fornire il
 certificato di tiro conformemente al capoverso 1.
+6 Gli ex militari e i membri delle società di tiro non incorporati nell’esercito di cui
+
+agli articoli 42 lettera b e 44 lettera b ricevono l’arma personale in prestito se presentano un permesso d’acquisto di armi valido giusta l’articolo 8 capoverso 1 della
+legge sulle armi del 20 giugno 199716.17
 Art. 46
 
 Controllo delle armi in prestito
@@ -909,6 +903,10 @@ titolari del loro mandato o della loro funzione.
 competente ritira immediatamente l’arma consegnata in prestito
 
 quando:
+
+16
+17
+
 a.
 
 sono state effettuate o permesse modificazioni non regolamentari all’arma in
@@ -922,17 +920,20 @@ c.
 
 le condizioni per la conservazione di un’arma in prestito non sono più
 adempiute.
-
-5 L’Aggruppamento Difesa può riesaminare in ogni momento il diritto di conservare
-
-l’arma in prestito.
+RS 514.54
+Introdotto dal n. I dell'O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6733).
 
 13
 
 512.311
-Art. 47
 
 Istruzione
+
+5 L’Aggruppamento Difesa può riesaminare in ogni momento il diritto di conservare
+
+l’arma in prestito.
+Art. 47
 
 Restituzione
 
@@ -982,19 +983,19 @@ Art. 50
 
 Armi in prestito a stranieri in possesso di un permesso di domicilio
 
-1 Le società di tiro riconosciute possono ottenere un fucile d’assalto 57 in prestito
+1 Le società di tiro riconosciute possono ottenere un fucile d’assalto 90 in prestito
 
-per i tiratori stranieri autorizzati in possesso di un permesso di domicilio. Lo straniero deve produrre il certificato di tiro secondo l’articolo 45 capoverso 1.
-2 L’arsenale competente iscrive la consegna in prestito dell’arma nel libretto delle
-prestazioni o nel libretto di tiro. L’arsenale competente allestisce il libretto delle
-prestazioni necessario.
-
-14
+per i tiratori stranieri autorizzati in possesso di un permesso di domicilio. Lo straniero deve produrre il certificato di tiro secondo l’articolo 45 capoverso 1 e presen14
 
 Tiro fuori del servizio. O del DDPS
 
 512.311
 
+tare un permesso d’acquisto di armi valido giusta l’articolo 8 capoverso 1 della legge
+sulle armi del 20 giugno 199718.19
+2 L’arsenale competente iscrive la consegna in prestito dell’arma nel libretto delle
+prestazioni o nel libretto di tiro. L’arsenale competente allestisce il libretto delle
+prestazioni necessario.
 3 Le società di tiro responsabili devono presentare spontaneamente, almeno ogni tre
 
 anni, le armi in prestito giusta il capoverso 1 all’arsenale che le ha consegnate, per
@@ -1010,16 +1011,11 @@ Responsabilità
 
 per l’istruzione dei giovani tiratori, per l’istruzione dei giovani al tiro alla pistola e
 per gli stranieri siano sottoposte a manutenzione, custodite e impiegate correttamente.
-2 Le armi in prestito non devono essere consegnate in custodia:
+2 È consentito consegnare in custodia ai giovani tiratori un fucile d’assalto in prestito
+soltanto se privo dell’otturatore.20
+3 Non è consentito consegnare in custodia ai giovani tiratori alla pistola le pistole in
 
-a.
-
-ai giovani tiratori che non hanno compiuto il 18º anno d’età;
-
-b.
-
-ai giovani tiratori alla pistola che non hanno compiuto il 18º anno d’età.
-
+prestito.21
 Art. 52
 
 Spese di riparazione e di pulizia
@@ -1042,6 +1038,25 @@ le armi d’ordinanza nonché in tutti gli esercizi di tiro e in tutti i corsi
 d’istruzione di cui all’articolo 4 dell’ordinanza sul tiro può essere sparata soltanto
 munizione d’ordinanza non modificata.
 
+18
+19
+20
+21
+
+RS 514.54
+Nuovo testo giusta il n. I dell'O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6733).
+Nuovo testo giusta il n. I dell'O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6733).
+Introdotto dal n. I dell'O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6733).
+
+15
+
+512.311
+
+Istruzione
+
 2 Può essere consegnata ai tiratori unicamente la quantità di munizione gratuita e di
 
 munizione a pagamento necessaria per il pertinente esercizio di tiro.
@@ -1058,13 +1073,7 @@ Art. 55
 Centri di fornitura
 
 La munizione d’ordinanza per il tiro fuori servizio è consegnata dall’Aggruppamento Difesa.
-
-15
-
-512.311
 Art. 56
-
-Istruzione
 
 Diritto all’ottenimento
 
@@ -1082,7 +1091,7 @@ Utilizzazione
 1 La munizione ritirata per il tiro fuori del servizio può essere utilizzata unicamente
 
 negli impianti di tiro o sulle piazze di tiro autorizzate.
-2 e 3 …14
+2 e 3 …22
 
 Art. 58
 
@@ -1112,18 +1121,23 @@ Art. 59
 Contabilità
 
 Le società di tiro riconosciute tengono una contabilità della munizione ritirata, sparata e riconsegnata; esse conservano tale contabilità durante cinque anni.
+22
+
+16
+
+Abrogati dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+Tiro fuori del servizio. O del DDPS
+
 Art. 60
+
+512.311
 
 Munizione difettosa
 
 1 In caso di difetti alla munizione, si devono spedire immediatamente al centro di
 
 fornitura della munizione:
-
-14
-
-16
-
 a.
 
 le cartucce o i bossoli in questione;
@@ -1139,20 +1153,9 @@ un rapporto con:
 1. una breve descrizione del difetto (cartucce inesplose, deformazione del
 bossolo, fenomeni insoliti durante il tiro),
 2. la designazione e il numero dell’arma,
-
-Abrogati dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-Tiro fuori del servizio. O del DDPS
-
-3.
-4.
-5.
-
-512.311
-
-una descrizione dello stato dell’arma (se possibile allegando una fotografia),
-una descrizione del magazzino della munizione,
-i dati personali del tiratore, del monitore di tiro e del presidente della
+3. una descrizione dello stato dell’arma (se possibile allegando una fotografia),
+4. una descrizione del magazzino della munizione,
+5. i dati personali del tiratore, del monitore di tiro e del presidente della
 società.
 
 2 Se contemporaneamente al difetto della munizione si è manifestato un difetto
@@ -1188,6 +1191,12 @@ Bossoli
 1 Le società di tiro o gli organizzatori di manifestazioni di tiro possono disporre dei
 
 bossoli.
+17
+
+512.311
+
+Istruzione
+
 2 In caso di rinvio al centro di fornitura, il ricupero non è rimborsato.
 3 Con le armi d’ordinanza è vietato sparare cartucce con bossoli d’ordinanza ricari-
 
@@ -1200,13 +1209,7 @@ Prestazioni a favore della FST
 
 Le indennità alla FST sono versate conformemente all’allegato 6 in base ai rapporti
 di tiro ricevuti.
-
-17
-
-512.311
 Art. 65
-
-Istruzione
 
 Prestazioni a favore delle società
 
@@ -1238,6 +1241,12 @@ Art. 67
 Le scadenze che devono essere rispettate dalle società di tiro sono stabilite
 dall’Aggruppamento Difesa prima di ogni stagione di tiro in un apposito elenco ufficiale.
 
+18
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 Sezione 2: Libretto delle prestazioni o libretto di tiro
 Art. 68
 
@@ -1251,13 +1260,6 @@ Iscrizione nel libretto delle prestazioni
 1 I risultati degli esercizi federali sono iscritti dalla società di tiro nel libretto delle
 
 prestazioni o nel libretto di tiro.
-
-18
-
-Tiro fuori del servizio. O del DDPS
-
-512.311
-
 2 L’esattezza
 
 delle iscrizioni dev’essere attestata dalla firma di un membro del
@@ -1309,6 +1311,12 @@ Rapporto di tiro
 1 Sulla base dei fogli di stand, il comitato della società di tiro allestisce il rapporto di
 
 tiro annuale.
+19
+
+512.311
+
+Istruzione
+
 2 Il comitato della società di tiro certifica, con la sua firma, l’esattezza del rapporto
 
 di tiro e dei fogli di stand.
@@ -1327,12 +1335,7 @@ c.
 
 l’ordinazione di munizione per il tiro fuori del servizio per l’anno successivo.
 
-19
-
-512.311
 Art. 73
-
-Istruzione
 
 Conservazione dei fogli di stand e dei rapporti di tiro
 
@@ -1373,6 +1376,13 @@ saldato entro 30 giorni dalla data dell’invio del rendiconto.
 
 che stabilisce un nuovo termine. Se detta sollecitatoria non ha successo, contro le
 società interessate possono essere presi provvedimenti giusta l’articolo 51 capoverso 2 dell’ordinanza sul tiro.
+
+20
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 4 I reclami contro il rendiconto annuo o eventuali decisioni di revisione devono es-
 
 sere presentati all’Aggruppamento Difesa, per la via di servizio, entro dieci giorni
@@ -1385,22 +1395,16 @@ Esecuzione
 
 L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza.
 
-20
-
-Tiro fuori del servizio. O del DDPS
-
 Art. 79
-
-512.311
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 29 febbraio 199615 sul tiro fuori del servizio è abrogata.
+L’ordinanza del DDPS del 29 febbraio 199623 sul tiro fuori del servizio è abrogata.
 Art. 80
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-15
+23
 
 [RU 1996 1351, 1999 1378, 2003 362]
 
@@ -2200,7 +2204,7 @@ da colpi sparati troppo tardi, sono considerati come zeri.
 
 Tiro fuori del servizio. O del DDPS
 
-Allegato 416
+Allegato 424
 (art. 54, 56 cpv. 2, 58 cpv. 2)
 
 Ordinazione e restituzione della munizione
@@ -2254,7 +2258,7 @@ richiesta, la munizione per manifestazioni di tiro poco importanti, fino a
 
 2 Per la procedura è applicabile il numero 3.
 
-16
+24
 
 Aggiornato dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
 

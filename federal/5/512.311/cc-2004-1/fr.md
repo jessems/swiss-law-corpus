@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordonnance du DDPS du 11 décembre 2003 sur le tir hors du service (Ordonnance du DDPS sur le tir)"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20091001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le tir hors du service
 512.311
 
 (Ordonnance du DDPS sur le tir)
-du 11 décembre 2003 (Etat le 1er octobre 2009)
+du 11 décembre 2003 (Etat le 1er janvier 2010)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -692,17 +692,17 @@ Instruction à l’arme
 à l’arme en question.
 2 Est réputé instruit à l’arme en question quiconque:
 
-a.
-
+a.10 équipé du F ass 90 ou du pistolet 75, a accompli au moins 45 jours d’école
+de recrues ou 35 jours dans un service d’instruction de base des candidats
+cadres et des cadres;
 9
+10
 
 10
 
-équipé du F ass 57, du F ass 90 ou du pistolet 75, a accompli au moins
-45 jours d’école de recrues ou 35 jours dans un service d’instruction de base
-des candidats cadres et des cadres;
-
 Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
 
 Tir hors du service – O du DDPS
 
@@ -737,13 +737,13 @@ sont déclarés inaptes au service selon les ch. NM IV (R) ou NM 2460 à
 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à
 2970, 3060 à 3074, 3910, 3920 et 3930 ou NM 240 à 247, 250, 251, 253,
 259 à 262, 270 à 275, 280 à 290, 306, 307, 392 et 393 du code de Nosologia
-Militaris10;
+Militaris11;
 
 b.
 
 sont exclus du service personnel ou de l’armée en vertu de la loi fédérale du
-3 février 1995 sur l’armée et l’administration militaire11 ou du code pénal
-militaire12 du 13 juin 1927;
+3 février 1995 sur l’armée et l’administration militaire12 ou du code pénal
+militaire13 du 13 juin 1927;
 
 c.
 
@@ -777,9 +777,9 @@ Réserve quant aux stocks
 
 Les armes personnelles en prêt ne sont remises que si les stocks le permettent.
 
-10
 11
 12
+13
 
 Règl 59.10; non publié dans le RO
 RS 510.10
@@ -796,7 +796,7 @@ Prêt d’armes personnelles en prêt
 
 Les armes personnelles en prêt peuvent être prêtées à des tiers qui participent à des
 exercices de tir hors du service et à des concours militaires, conformément à
-l’art. 41, al. 3, de l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires13, pour autant que l’utilisateur offre la garantie qu’il
+l’art. 41, al. 3, de l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires14, pour autant que l’utilisateur offre la garantie qu’il
 maniera, entretiendra et conservera l’arme conformément aux prescriptions.
 Art. 42
 
@@ -838,21 +838,7 @@ g.
 commissaires dirigeants de la FST sur décision du Groupement Défense:
 pour la durée de leur mandat.
 
-Art. 43
-
-F ass 57 en prêt
-
-Pour autant qu’elles soient instruites au F ass 57, les personnes suivantes reçoivent
-un F ass 57 en prêt pour la durée de leur participation régulière aux exercices fédéraux:
-a.
-
-militaires;
-
-b.
-
-membres des sociétés de tir de nationalité suisse qui ne sont pas incorporés
-dans l’armée.
-
+Art. 4315
 Art. 44
 
 Pistolet 75 en prêt
@@ -861,13 +847,10 @@ Pour autant qu’elles soient instruites au pistolet 75, les personnes suivantes
 un pistolet 75 en prêt pour la durée de leur participation régulière aux exercices
 fédéraux:
 
-13
+14
+15
 
 12
-
-RS 514.101
-
-Tir hors du service – O du DDPS
 
 a.
 
@@ -876,6 +859,12 @@ moniteurs de tir à 25/50 m: pour la durée de leur mandat;
 b.
 
 anciens militaires qui étaient équipés d’un pistolet personnel.
+
+RS 514.101
+Abrogé par le ch. I de l’O du DDPS du 2 déc. 2009, avec effet au 1er janv. 2010
+(RO 2009 6733).
+
+Tir hors du service – O du DDPS
 
 Art. 45
 
@@ -901,6 +890,10 @@ sur présentation de l’ordre de marche.
 5 Les militaires déclarés inaptes au service peuvent, sous réserve de l’art. 39, garder
 
 leur arme personnelle en prêt dans la mesure où ils apportent la preuve de leur activité au tir conformément à l’al. 1.
+6 Les anciens militaires ainsi que les membres de sociétés de tir qui ne sont pas
+
+incorporés dans l’armée selon les art. 42, let. b, et 44, let. b, reçoivent l’arme personnelle en prêt après présentation d’un permis d’acquisition d’armes valable selon
+l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes16.17
 Art. 46
 
 Contrôle des armes en prêt
@@ -934,17 +927,23 @@ mandat ou leur fonction.
 
 3 Les frais de voyage et de transport sont à la charge du détenteur de l’arme en prêt.
 4 L’arsenal compétent retire sans délai l’arme en prêt si:
+16
+17
 
-a.
-
-des modifications non réglementaires ont été apportées à l’arme en prêt ou
-autorisées;
+RS 514.54
+Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
 
 13
 
 512.311
 
 Instruction
+
+a.
+
+des modifications non réglementaires ont été apportées à l’arme en prêt ou
+autorisées;
 
 b.
 
@@ -1018,10 +1017,12 @@ Art. 50
 
 Armes en prêt pour étrangers titulaires d’un permis d’établissement
 
-1 Les sociétés de tir reconnues peuvent demander des F ass 57 en prêt pour leurs
+1 Les sociétés de tir reconnues peuvent demander des F ass 90 en prêt pour des
 
-membres étrangers qui sont titulaires d’un permis d’établissement. Le tireur étranger
-doit prouver son activité au tir au sens de l’art. 45, al. 1.
+tireurs étrangers dûment autorisés et titulaires d’un permis d’établissement. La
+personne étrangère doit apporter la preuve des tirs selon l’art. 45, al. 1, et présenter
+un permis d’acquisition d’armes valable selon l’art. 8, al. 1, de la loi du 20 juin 1997
+sur les armes18.19
 2 L’arsenal compétent doit inscrire la remise de l’arme en prêt dans le livret de per-
 
 formances ou de tir. Il établit le livret de performances nécessaire.
@@ -1040,16 +1041,12 @@ Responsabilité
 
 pour l’instruction des jeunes tireurs, des juniors qui pratiquent le tir au pistolet et des
 étrangers soient entretenues, conservées et utilisées dans les règles.
-2 Les armes en prêt ne peuvent pas être laissées, pour conservation:
+2 Les fusils d’assaut en prêt ne peuvent être laissés que sans culasse pour conser-
 
-a.
+vation aux jeunes tireurs. 20
+3 Les pistolets en prêt ne peuvent pas être laissés, pour conservation, aux juniors
 
-aux jeunes tireurs qui n’ont pas 18 ans révolus;
-
-b.
-
-aux juniors pratiquant le tir au pistolet qui n’ont pas 18 ans révolus.
-
+pratiquant le tir au pistolet. 21
 Art. 52
 
 Frais de réparation et de nettoyage
@@ -1060,6 +1057,25 @@ la Confédération.
 2 Les frais de réparation et de nettoyage des armes occasionnés par un entretien
 
 insuffisant ou par une négligence sont à la charge de la société de tir.
+
+18
+19
+20
+21
+
+RS 514.54
+Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
+Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
+
+15
+
+512.311
+
+Instruction
 
 Chapitre 8
 
@@ -1084,12 +1100,7 @@ Art. 54
 Commandes et évacuation
 
 Les commandes et l’évacuation de munitions sont réglées à l’annexe 4.
-15
-
-512.311
 Art. 55
-
-Instruction
 
 Centres de distribution
 
@@ -1114,7 +1125,7 @@ Utilisation
 1 Les munitions acquises pour le tir hors du service ne peuvent être utilisées que
 
 dans des installations de tir agréées ou sur des terrains de tir autorisés.
-2 et 3 …14
+2 et 3 …22
 
 Art. 58
 
@@ -1125,6 +1136,10 @@ Remise de munitions à des tiers
 organisations ou à des unités militaires.
 2 Font exception à cette règle:
 
+22
+
+16
+
 a.
 
 les munitions remises contre bon pour des cours de tir;
@@ -1134,13 +1149,18 @@ b.
 les munitions remises conformément à l’annexe 4, ch. 3, pour des tirs de peu
 d’importance;
 
-c.
+Abrogés par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
 
-les échanges d’une nombre de munitions inférieur ou égal à 5000 coups,
-entre sociétés de tir reconnues.
+Tir hors du service – O du DDPS
+
+c.
 
 Art. 59
 
+512.311
+
+les échanges d’une nombre de munitions inférieur ou égal à 5000 coups,
+entre sociétés de tir reconnues.
 Comptabilité
 
 Les sociétés de tir reconnues doivent tenir une comptabilité de leurs munitions
@@ -1152,11 +1172,6 @@ Dérangements dus aux munitions
 1 Lors de dérangements provoqués par les munitions, il importe de faire parvenir
 
 sans retard au centre de distribution des munitions:
-
-14
-
-16
-
 a.
 
 la cartouche ou la douille en cause;
@@ -1167,13 +1182,7 @@ le paquet avec le solde de munitions ainsi que, s’ils n’ont pas été jetés
 papier d’emballage avec l’étiquette portant les indications de fabrication, le
 plomb et la fiche d’emballage;
 
-Abrogés par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-Tir hors du service – O du DDPS
-
 c.
-
-512.311
 
 un rapport mentionnant:
 1. une brève description du dérangement (raté, défaut dans la forme de la
@@ -1207,6 +1216,13 @@ munitions sont réglées dans des directives.
 doivent être renvoyées immédiatement au centre de distribution. Le rapport précisant
 la cause des dégâts, visé par la commission de tir concernée, doit être adressé au
 Groupement Défense. Celui-ci décide si les munitions doivent être remplacées.
+
+17
+
+512.311
+
+Instruction
+
 3 Les cartouches endommagées doivent être renvoyées au centre de distribution. Ces
 
 cartouches ne sont pas remplacées, mais elles sont bonifiées à la société de tir dans
@@ -1224,12 +1240,6 @@ indemnité.
 3 Les douilles de cartouches d’ordonnance rechargées ne doivent pas être tirées avec
 
 des armes d’ordonnance.
-
-17
-
-512.311
-
-Instruction
 
 Section 9
 
@@ -1270,6 +1280,12 @@ munitions d’ordonnance, les armes en prêt et le matériel de corps entreposé
 des sociétés de tir reconnues et, sur leurs instructions, auprès de tiers.
 2 Tous les dommages doivent être annoncés au Groupement Défense.
 
+18
+
+Tir hors du service – O du DDPS
+
+512.311
+
 Chapitre 10 Dispositions administratives
 Section 1
 Délais
@@ -1285,14 +1301,7 @@ Art. 68
 Remise du livret de performances
 
 Le livret de performances est remis gratuitement par l’autorité militaire cantonale.
-
-18
-
-Tir hors du service – O du DDPS
-
 Art. 69
-
-512.311
 
 Inscription dans le livret de performances
 
@@ -1344,6 +1353,11 @@ Liste des tireurs restés
 Art. 71
 La société de tir annonce les tireurs restés au membre responsable de la commission
 cantonale de tir.
+19
+
+512.311
+
+Instruction
 
 Section 4
 
@@ -1362,13 +1376,6 @@ dans le rapport de tir et sur les feuilles de stand.
 3 Les sociétés de tir transmettent chaque année au membre responsable de la com-
 
 mission de tir:
-
-19
-
-512.311
-
-Instruction
-
 a.
 
 les feuilles de stand de la société de tir et du cours pour jeunes tireurs;
@@ -1422,6 +1429,12 @@ achetées et les éventuels autres postes de compensation.
 
 avant la fin de l’année. S’il est bouclé au profit de la Confédération, le montant dû
 est versé dans les 30 jours qui suivent l’établissement du décompte.
+20
+
+Tir hors du service – O du DDPS
+
+512.311
+
 3 Les sociétés retardataires font l’objet d’un seul rappel du Groupement Défense,
 
 avec indication d’un délai. Si ce rappel est sans effet, des mesures peuvent être prises contre la société concernée conformément à l’art. 51, al. 2, de l’ordonnance sur
@@ -1429,12 +1442,6 @@ le tir.
 4 Les recours contre les décomptes annuels ou les décisions de révision sont adressés
 
 par la voie hiérarchique au Groupement Défense, dans les dix jours suivant la réception des documents.
-
-20
-
-Tir hors du service – O du DDPS
-
-512.311
 
 Chapitre 11 Dispositions finales
 Art. 78
@@ -1446,14 +1453,14 @@ Art. 79
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 29 février 1996 sur le tir15 est abrogée.
+L’ordonnance du DDPS du 29 février 1996 sur le tir23 est abrogée.
 Art. 80
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-15
+23
 
 [RO 1996 1351, 1999 1378, 2003 362]
 
@@ -2274,7 +2281,7 @@ coups tirés trop tard, comptent comme zéros.
 
 Tir hors du service – O du DDPS
 
-Annexe 416
+Annexe 424
 (art. 54, 56, al. 2, 58, al. 2)
 
 Commande et évacuation des munitions
@@ -2327,7 +2334,7 @@ jusqu’à 5000 coups par sorte de munitions, peuvent être retirées auprès d�
 de tir.
 2 La procédure est régie par le ch. 3.
 
-16
+24
 
 Mise à jour selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
 
