@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28847/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -1262,7 +1262,7 @@ Personnel de l'Etat – L
 
 122.70.1
 
-3 L’allocation est versée jusqu’à ce que l’enfant ait atteint l’âge de 15 ans
+3 L’allocation est versée jusqu’à ce que l’enfant ait atteint l’âge de 16 ans
 
 révolus ; le droit à l’allocation est prolongé jusqu’à l’âge de 25 ans révolus
 pour les enfants en formation ou invalides.
@@ -1387,7 +1387,6 @@ Personnel de l'Etat – L
 3 L’Etat peut prendre en charge, totalement ou partiellement, la part des
 
 primes afférentes aux risques non professionnels.
-
 Art. 109 Assurance-maladie
 Le collaborateur ou la collaboratrice doit s’assurer pour les soins en cas de
 maladie non professionnelle, conformément à la législation sur
@@ -1441,6 +1440,10 @@ Art. 114 Adoption
 payé.
 2 Le collaborateur peut bénéficier d’un congé payé allant jusqu’à quatre
 semaines, lorsque les démarches visant à accueillir l’enfant le nécessitent.
+Art. 114a Paternité
+1 Lors de la naissance de son enfant, le collaborateur a droit à un congé
+payé de paternité de cinq jours ouvrables.
+2 Le Conseil d’Etat fixe les modalités d’octroi de ce congé payé.
 Art. 115 Aide sociale
 1 Le collaborateur ou la collaboratrice en difficulté peut demander une aide
 matérielle temporaire au Fonds d’entraide sociale.
@@ -1456,9 +1459,6 @@ Art. 117 Vacances
 1 La durée des vacances est au minimum de quatre semaines. Elle peut être
 différente selon les catégories de personnel et l’âge du collaborateur ou de
 la collaboratrice.
-2 Les dispositions d’exécution fixent la durée des vacances ainsi que les
-règles de réduction en cas d’absence du collaborateur ou de la
-collaboratrice.
 
 33
 
@@ -1466,6 +1466,10 @@ Personnel de l'Etat – L
 
 122.70.1
 
+2 Les dispositions d’exécution fixent la durée des vacances ainsi que les
+
+règles de réduction en cas d’absence du collaborateur ou de la
+collaboratrice.
 Art. 118
 
 Congés payés
@@ -1499,13 +1503,6 @@ collaboratrice une diminution du taux d’activité ou un transfert.
 Art. 120 Congés non payés
 Pour les motifs évoqués aux articles 118 et 119, le collaborateur ou la
 collaboratrice peut également bénéficier de congés non payés.
-CHAPITRE XI
-Autres droits
-Art. 121 Droit au perfectionnement professionnel
-1 Dans la mesure où le fonctionnement du service le permet, le
-collaborateur ou la collaboratrice a le droit de se perfectionner
-professionnellement, en sus des programmes obligatoires prévus à l’article
-73.
 
 34
 
@@ -1513,10 +1510,15 @@ Personnel de l'Etat – L
 
 122.70.1
 
+CHAPITRE XI
+Autres droits
+Art. 121 Droit au perfectionnement professionnel
+1 Dans la mesure où le fonctionnement du service le permet, le
+collaborateur ou la collaboratrice a le droit de se perfectionner
+professionnellement, en sus des programmes obligatoires prévus à l’article
+73.
 2 Les modalités du perfectionnement professionnel volontaire font l’objet
-
 d’une convention entre l’Etat et l’intéressé-e.
-
 Art. 122 Droit d’association
 Dans les limites de la Constitution fédérale, le droit d’association est
 garanti au collaborateur ou à la collaboratrice.
@@ -1542,6 +1544,12 @@ Quelle que soit la périodicité du système d’évaluation des prestations
 adopté selon l’article 22, le collaborateur ou la collaboratrice peut exiger,
 au moins une fois par année, un entretien d’évaluation portant sur ses
 prestations, son comportement et ses aptitudes.
+35
+
+Personnel de l'Etat – L
+
+122.70.1
+
 Art. 126 Certificat de service
 1 Le collaborateur ou la collaboratrice peut demander en tout temps à
 l’autorité compétente un certificat portant sur la nature et la durée des
@@ -1549,12 +1557,6 @@ rapports de service ainsi que sur la qualité de ses prestations, de son
 comportement et de ses aptitudes.
 2 A la demande expresse du collaborateur ou de la collaboratrice, le
 certificat ne porte que sur la nature et la durée des rapports de service.
-35
-
-Personnel de l'Etat – L
-
-122.70.1
-
 Art. 127
 
 Protection contre les menaces ou attaques injustifiées et
@@ -1585,14 +1587,6 @@ organisations syndicales.
 2 Le Conseil d’Etat traite avec ces mêmes partenaires lorsqu’il décide de
 soumettre certains objets de portée générale, en négociation avec le
 personnel.
-Art. 128a Contribution de soutien facultative
-Le collaborateur ou la collaboratrice engagé-e pour une période
-indéterminée est appelé-e à verser facultativement une contribution
-annuelle de soutien en faveur de la Fédération des associations du
-personnel des services publics du canton de Fribourg.
-2 La contribution sert à financer une partie des frais administratifs de la
-Fédération en tant que partenaire reconnu au sens de l’article 128.
-1
 
 36
 
@@ -1600,8 +1594,14 @@ Personnel de l'Etat – L
 
 122.70.1
 
+Art. 128a Contribution de soutien facultative
+1 Le collaborateur ou la collaboratrice engagé-e pour une période
+indéterminée est appelé-e à verser facultativement une contribution
+annuelle de soutien en faveur de la Fédération des associations du
+personnel des services publics du canton de Fribourg.
+2 La contribution sert à financer une partie des frais administratifs de la
+Fédération en tant que partenaire reconnu au sens de l’article 128.
 3 La contribution est prélevée automatiquement sur le traitement. Elle est
-
 présumée acceptée, à moins que le collaborateur ou la collaboratrice
 n’exprime expressément son refus.
 4 Les dispositions d’exécution fixent le montant et le mode de perception
@@ -1625,6 +1625,12 @@ contre le collaborateur ou la collaboratrice et soumise aux dispositions du
 code de procédure et de juridiction administrative.
 1
 
+37
+
+Personnel de l'Etat – L
+
+122.70.1
+
 CHAPITRE XIV
 Procédure et voies de droit
 Art. 130 Procédure en cas d’atteinte à la personnalité
@@ -1635,13 +1641,6 @@ sexuel et psychologique causés au lieu ou dans le cadre du travail par des
 collaborateurs ou collaboratrices.
 2 Les dispositions d’exécution instituent une procédure informelle de
 plainte et de conciliation.
-
-37
-
-Personnel de l'Etat – L
-
-122.70.1
-
 Art. 131 Procédure de réexamen de l’évaluation des prestations
 Le Conseil d’Etat édicte des règles relatives au réexamen par l’autorité
 hiérarchique supérieure de l’évaluation des prestations du collaborateur ou
@@ -1666,7 +1665,16 @@ juridiction administrative, sous réserve des alinéas suivants.
 2 Le recours n’a pas d’effet suspensif. L’autorité de recours peut
 cependant, sur requête du recourant ou de la recourante, attribuer un effet
 suspensif au recours.
-3 La procédure de recours hiérarchique est gratuite. Des frais peuvent
+
+38
+
+Personnel de l'Etat – L
+
+122.70.1
+
+3 La
+
+procédure de recours hiérarchique est gratuite. Des frais peuvent
 cependant être mis à la charge du recourant ou de la recourante s’il ou si
 elle les a occasionnés par sa faute ou en cas de procédure téméraire,
 abusive ou introduite à la légère.
@@ -1678,22 +1686,14 @@ Passage de l’ancien au nouveau statut
 droit reste applicable au collaborateur ou à la collaboratrice
 jusqu’au terme du temps d’essai fixé dans la décision ou le contrat
 d’engagement.
-
-1 L’ancien
-
-38
-
-Personnel de l'Etat – L
-
-122.70.1
-
 2 Dès l’expiration du temps d’essai, le collaborateur ou la collaboratrice est
-
 soumis-e à la période probatoire prévue à l’article 31, pour la durée d’une
 année, déduction faite du temps d’essai. Les articles 32 et suivants sont par
 la suite applicables.
 3 La nomination et la confirmation ne produisent pas d’effets au-delà de la
 date d’entrée en vigueur de la loi.
+1 L’ancien
+
 Art. 135 Procédures administratives et disciplinaires
 1 Les procédures administratives ou disciplinaires pendantes lors de
 l’entrée en vigueur de la loi sont poursuivies conformément à l’ancien
@@ -1711,16 +1711,7 @@ montant est bloqué au niveau acquis.
 2 Une partie de la prime de fidélité peut être intégrée dans les échelles de
 traitement lors d’adaptations annuelles des traitements à l’évolution des
 salaires réels décidées en application de l’article 81. La première
-adaptation intégrant une partie de la prime de fidélité a lieu dès l’entrée en
-vigueur de la loi.
 1
-
-Art. 138 Droit au traitement
-1 Le Conseil d’Etat édicte les dispositions transitoires nécessaires pour les
-collaborateurs et collaboratrices qui ont un droit au traitement pour cause
-de maladie, accident, grossesse, maternité, service militaire, lors de
-l’entrée en vigueur de la présente loi.
-2 En principe, l’ancien droit reste applicable.
 
 39
 
@@ -1728,6 +1719,14 @@ Personnel de l'Etat – L
 
 122.70.1
 
+adaptation intégrant une partie de la prime de fidélité a lieu dès l’entrée en
+vigueur de la loi.
+Art. 138 Droit au traitement
+1 Le Conseil d’Etat édicte les dispositions transitoires nécessaires pour les
+collaborateurs et collaboratrices qui ont un droit au traitement pour cause
+de maladie, accident, grossesse, maternité, service militaire, lors de
+l’entrée en vigueur de la présente loi.
+2 En principe, l’ancien droit reste applicable.
 Art. 139
 
 Abrogation et modification d’autres lois
@@ -1757,3 +1756,9 @@ janvier 2004 (O 3.11.2003) et des art. 92 à 94 dont l’entrée en vigueur sera
 fixée ultérieurement (O 25.6.2002).
 
 40
+
+Personnel de l'Etat – L
+
+122.70.1
+
+41
