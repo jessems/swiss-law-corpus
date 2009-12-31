@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130239/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -32,7 +32,9 @@ der deutschsprachigen und der französischsprachigen Schweiz.
 Art. 3
 Kantonsgebiet
 1 Der Kanton umfasst das Gebiet, das ihm durch die Eidgenossenschaft gewährleistet ist.
-2 Er ist in Amtsbezirke und Gemeinden gegliedert.
+2 Er ist in Verwaltungsregionen, Verwaltungskreise, Amtsbezirke sowie Gemeinden gegliedert. [Fassung
+
+vom 24. 9. 2006]
 3 Zur Lösung besonderer Aufgaben können regionale Organisationen gebildet werden.
 
 Art. 4
@@ -42,36 +44,49 @@ Minderheiten
 
 Art. 5
 Berner Jura
-1 Dem Berner Jura, bestehend aus den Amtsbezirken Courtelary, Moutier und La Neuveville, wird eine
+1 Dem Berner Jura, der die Verwaltungsregion Berner Jura bildet, wird eine besondere Stellung
 
-besondere Stellung zuerkannt. Diese soll es ihm ermöglichen, seine Identität zu bewahren, seine
-sprachliche und kulturelle Eigenart zu erhalten und an der kantonalen Politik aktiv teilzunehmen.
+zuerkannt. Diese soll es ihm ermöglichen, seine Identität zu bewahren, seine sprachliche und kulturelle
+Eigenart zu erhalten und an der kantonalen Politik aktiv teilzunehmen. [Fassung vom 24. 9. 2006]
 2 Der Kanton trifft Vorkehren, um die Verbundenheit zwischen dem Berner Jura und dem übrigen Kanton
 
 zu stärken.
 Art. 6
 Sprachen
 1 Das Deutsche und das Französische sind die bernischen Landes- und Amtssprachen.
-2 Die Amtssprachen sind
+2 Die Amtssprachen sind [Absatz 2 Fassung vom 24. 9. 2006]
 
 a
 
-im Berner Jura das Französische,
+das Französische in der Verwaltungsregion Berner Jura,
 
 b
 
-im Amtsbezirk Biel das Deutsche und das Französische,
+das Deutsche und das Französische in der Verwaltungsregion Seeland sowie im
+Verwaltungskreis Biel/Bienne,
 
 c
 
-in den übrigen Amtsbezirken das Deutsche.
+das Deutsche in den übrigen Verwaltungsregionen sowie im Verwaltungskreis Seeland.
 
-3 Kanton und Gemeinden können besonderen Verhältnissen, die sich aus der Zweisprachigkeit des
+3 Die Amtssprachen der Gemeinden in den Verwaltungskreisen der Verwaltungsregion Seeland sind
 
-Kantons ergeben, Rechnung tragen.
-4 An die für den ganzen Kanton zuständigen Behörden können sich alle in der Amtssprache ihrer Wahl
+[Absatz 3 Fassung vom 24. 9. 2006]
 
-wenden.
+a
+
+das Deutsche und das Französische für die Gemeinden Biel/Bienne und Leubringen,
+
+b
+
+das Deutsche für die übrigen Gemeinden.
+
+4 Kanton und Gemeinden können besonderen Verhältnissen, die sich aus der Zweisprachigkeit des
+
+Kantons ergeben, Rechnung tragen. [Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
+5 An die für den ganzen Kanton zuständigen Behörden können sich alle in der Amtssprache ihrer Wahl
+
+wenden. [Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
 Art. 7
 Bürgerrecht
 1 Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts werden im Rahmen des Bundesrechts
@@ -116,13 +131,13 @@ Persönlichkeitsrechte
 
 Unversehrtheit und auf Bewegungsfreiheit.
 2 Folter, unmenschliche und erniedrigende Strafen oder Behandlungen sind in keinem Fall zulässig.
+
 3 Jede Person hat ein Recht auf Achtung ihrer Privatsphäre, ihrer Wohnung und ihres Brief- und
 
 Fernmeldeverkehrs.
 Art. 13
 Ehe und gemeinschaftliches Zusammenleben
 1 Das Recht auf Ehe und Familienleben ist geschützt.
-
 2 Die freie Wahl einer anderen Form des gemeinschaftlichen Zusammenlebens ist gewährleistet.
 
 Art. 14
@@ -172,13 +187,13 @@ Petitionsrecht
 
 ohne Nachteile zu erleiden.
 2 Einschränkungen des Rechts, individuelle Petitionen einzureichen, sind in keinem Fall zulässig.
+
 3 Petitionen müssen von der zuständigen Behörde innerhalb eines Jahres geprüft und beantwortet
 
 werden.
 Art. 21
 Unterrichts- und Wissenschaftsfreiheit
 1 Die Befugnis zu unterrichten sowie die Freiheit von Forschung und Lehre sind gewährleistet.
-
 2 Die in Wissenschaft, Forschung und Lehre tätigen Personen nehmen ihre Verantwortung gegenüber der
 
 Integrität des Lebens von Menschen, Tieren, Pflanzen und deren Lebensgrundlagen wahr.
@@ -238,6 +253,7 @@ Richterinnen und Richter.
 
 Entscheid innert angemessener Frist sowie auf eine Rechtsmittelbelehrung.
 3 Minderbemittelte haben ein Recht auf unentgeltlichen Rechtsschutz.
+
 4 Jede Person gilt als unschuldig, bis sie in einem gerichtlichen Verfahren rechtskräftig verurteilt ist. Im
 
 Zweifel ist zugunsten der Angeschuldigten zu entscheiden.
@@ -245,7 +261,6 @@ Zweifel ist zugunsten der Angeschuldigten zu entscheiden.
 
 war, ist in keinem Fall zulässig.
 Art. 27
-
 Geltung der Grundrechte
 1 Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 2 Wer öffentliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden und trägt zu ihrer Verwirklichung
@@ -324,7 +339,6 @@ der verfügbaren Mittel.
 3. Öffentliche Aufgaben
 3.1 Umwelt-, Landschafts- und Heimatschutz
 Art. 31
-
 Umweltschutz
 1 Die natürliche Umwelt ist für die gegenwärtigen und künftigen Generationen gesund zu erhalten. Sie soll
 
@@ -383,7 +397,6 @@ verwertbare Abfälle sind umweltgerecht zu entsorgen.
 3.4 Öffentliche Ordnung und Sicherheit
 Art. 37
 Kanton und Gemeinden sorgen für die öffentliche Ordnung und Sicherheit.
-
 3.5 Soziale Sicherheit
 Art. 38
 Sozialhilfe
@@ -488,6 +501,7 @@ ausgewogene, leistungsfähige Wirtschaft.
 2 Sie streben die Erhaltung existenzfähiger Klein- und Mittelbetriebe sowie eines breit gestreuten
 
 Detailhandels an.
+
 Art. 51
 Land- und Forstwirtschaft
 1 Der Kanton trifft Massnahmen für eine leistungsfähige und umweltgerechte Land- und Forstwirtschaft.
@@ -572,7 +586,6 @@ Regierungsrates verlangen. Die neu gewählte Behörde beendet die Amtsdauer der 
 2 Das Begehren ist innert drei Monaten nach Einreichung der Volksabstimmung zu unterbreiten. Stimmt
 
 das Volk zu, so sind unverzüglich Neuwahlen anzuordnen.
-
 4.3 Initiativen
 Art. 58
 Anwendungsbereich
@@ -735,7 +748,6 @@ Gewaltenteilung
 1 Die Organisation der Behörden richtet sich nach dem Grundsatz der Gewaltenteilung. Keine Behörde
 
 darf staatliche Macht unkontrolliert und unbegrenzt ausüben.
-
 2 Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung und Gesetzgebung gebunden.
 3 Kantonale Erlasse, die höherrangigem Recht widersprechen, dürfen von den Justizbehörden nicht
 
@@ -765,7 +777,8 @@ die Mitglieder der kantonalen richterlichen Behörden,
 
 c
 
-das Personal der kantonalen Zentral- und Bezirksverwaltung,
+das Personal der zentralen und der dezentralen kantonalen Verwaltung, [Fassung vom 24. 9.
+2006]
 
 d
 
@@ -819,7 +832,6 @@ Art. 70
 Information
 Die Behörden müssen über ihre Tätigkeit ausreichend informieren.
 Art. 71
-
 Haftung
 1 Der Kanton und die anderen Träger öffentlicher Aufgaben haften für den Schaden, den ihre Organe bei
 
@@ -842,10 +854,9 @@ Wahl
 
 Berner Jura werden zwölf Mandate garantiert. Es ist eine angemessene Vertretung der
 französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen. [Fassung vom 22. 9. 2002]
-4 Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen. In
+4 Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen.
 
-Wahlkreisen mit mehreren Amtsbezirken erhält jeder Amtsbezirk mindestens einen Sitz. [Fassung vom 22.
-9. 2002]
+[Fassung vom 30. 11. 2008]
 
 Art. 74
 Rechtsetzung
@@ -1048,7 +1059,6 @@ Rechenschaft ab.
 Art. 88
 Rechtsetzung
 1 Der Regierungsrat leitet in der Regel das Vorverfahren der Rechtsetzung.
-
 2 Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
 3 Er kann in Fällen zeitlicher Dringlichkeit Bestimmungen, die zur Einführung übergeordneten Rechts nötig
 
@@ -1126,41 +1136,26 @@ unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie 
 begegnen. Verordnungen sind sofort durch den Grossen Rat genehmigen zu lassen; sie fallen spätestens
 ein Jahr nach ihrem Inkrafttreten dahin.
 5.4 Kantonale Verwaltung
+
 Art. 92
 Zentralverwaltung
 1 Die Zentralverwaltung des Kantons ist in Direktionen gegliedert.
 2 Die Staatskanzlei ist Stabs- und Verbindungsstelle des Grossen Rates und des Regierungsrates.
 3 Ein angemessener Anteil des Personals ist französischer Sprache.
 
-Art. 93
+Art. 93 [Fassung vom 24. 9. 2006]
 Bezirksverwaltung
-1 Die Amtsbezirke sind Verwaltungseinheiten des Kantons. Sie werden durch das Gesetz bezeichnet.
-2 Für jeden Amtsbezirk wählen die Stimmberechtigten eine Regierungsstatthalterin oder einen
+1 Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen
 
-Regierungsstatthalter. Das Gesetz kann in grossen Amtsbezirken eine besondere Organisation vorsehen.
-3 Die Regierungsstatthalterinnen und Regierungsstatthalter erfüllen in ihren Amtsbezirken insbesondere
+Verwaltungseinheiten des Kantons. Sie werden durch das Gesetz bezeichnet.
+2 Die Stimmberechtigten wählen für jeden Verwaltungskreis eine Regierungsstatthalterin oder einen
 
-die folgenden Aufgaben. Sie
-a
+Regierungsstatthalter.
+3 Das Gesetz legt die Aufgaben der Regierungsstatthalterinnen und Regierungsstatthalter fest.
+4 Das Gesetz bestimmt, welche weiteren Regional- oder Kreisbehörden durch die Stimmberechtigten
 
-vertreten den Regierungsrat;
-
-b
-
-überwachen den ordnungsgemässen Gang der Bezirksverwaltung und beaufsichtigen die
-Gemeinden;
-
-c
-
-sind in den von der Gesetzgebung bezeichneten Fällen Bewilligungs-, Genehmigungs-,
-Verwaltungsjustiz- und Vollzugsbehörden;
-
-d
-
-wirken als Polizeibehörde und erfüllen in ausserordentlichen Lagen Führungs- und
-Koordinationsaufgaben.
-
-4 Das Gesetz bestimmt, welche weiteren Bezirksbehörden durch die Stimmberechtigten gewählt werden.
+gewählt werden.
+5 Das Gesetz bezeichnet die Amtsbezirke.
 
 Art. 94
 Regionale Aufgabenerfüllung
@@ -1710,3 +1705,9 @@ Diese Änderung tritt am 1. Januar 2008 in Kraft. Sie gelangt erstmals für den 
 Aufgaben- und Finanzplan 2010–2012 sowie den Geschäftsbericht 2009 zur Anwendung.
 Die eidgenössischen Räte haben der Verfassungsänderung am 1. Dezember 2008 (Ständerat) und am 18.
 Dezember 2008 (Nationalrat) die Gewährleistung erteilt. [BAG 09–14]
+24.9.2006 V
+BAG 09–83, in Kraft am 1. 1. 2010
+30.11.2008 V
+BAG 09–84, in Kraft am 1. 1. 2010
+Die eidgenössischen Räte haben der Verfassungsänderung am 23. November 2009 (Ständerat) und am
+10. Dezember 2009 (Nationalrat) die Gewährleistung erteilt. [BAG 10–14]
