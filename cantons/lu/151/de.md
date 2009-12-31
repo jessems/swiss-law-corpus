@@ -3,62 +3,32 @@ jurisdiction: "LU"
 number: "151"
 title: "Verordnung über die Gemeinden im Kanton Luzern"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/62073/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/62078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11731"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-151
-
-Titel
-
-Verordnung über die Gemeinden im Kanton Luzern
-
-Abkürzung
-
-GV
-
-Datum
-
-13. Februar 2009
-
-Inkrafttreten
-
-1. März 2009
-
-Fundstelle
-
-G 2009 53
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (65KB)
-
-SRL Nr. 151
+Nr. 151
 Verordnung
 über die Gemeinden im Kanton Luzern
-vom 13. Februar 2009*
+vom 13. Februar 2009* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 20041,
+gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 2004 1,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
-I.
+I. 2
 Im Kanton Luzern bestehen folgende Gemeinden:
 
-*
+* G 2009 53; Abkürzung GV
 1
-
-G 2009 53
 SRL Nr. 150
+2
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
 
+2
 Adligenswil
 Alberswil
 Aesch
@@ -88,8 +58,9 @@ Flühli
 Gettnau
 Geuensee
 Gisikon
-Greppen
 
+Nr. 151
+Greppen
 Grossdietwil
 Grosswangen
 Hasle
@@ -103,7 +74,6 @@ Horw
 Inwil
 Knutwil
 Kriens
-Littau
 Luthern
 Luzern
 Malters
@@ -119,8 +89,8 @@ Nottwil
 Oberkirch
 Ohmstal
 Pfaffnau
-Pfeffikon
 
+Pfeffikon
 Rain
 Reiden
 Rickenbach
@@ -152,7 +122,6 @@ Zell
 
 II.
 Die Verordnung tritt am 1. März 2009 in Kraft. Sie ist zu veröffentlichen.
-
 Luzern, 13. Februar 2009
 Im Namen des Regierungsrates
 Der Präsident: Max Pfister
