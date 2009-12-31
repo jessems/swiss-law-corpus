@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "833"
 title: "Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58771/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/58773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11109"
 format: "pdf"
 ---
@@ -32,17 +32,13 @@ G 1977 21
 
 Änderungen
 
-Tabelle (20KB)
+Tabelle (42KB)
 
 Rechtstext
 
 HTML
 
-Hinweise
-
 PDF (108KB)
-
-Erlass ändert per 1. Januar 2010
 
 Tabelle der Änderungen der Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel
 vom 27. Dezember 1976 (G 1977 21)
@@ -97,6 +93,14 @@ geändert
 Verordnung
 4. 9. 07
 zum Datenschutzgesetz, Änderung
+Änderung
+15. 12. 09
+
+K 2003 941 G 2003 76
+—
+G 2006 451
+—
+G 2007 291
 
 §6
 §§ 7, 10
@@ -106,15 +110,19 @@ zum Datenschutzgesetz, Änderung
 §9
 §3
 
-K 2003 941 G 2003 76
-—
-G 2006 451
-—
-G 2007 291
-
 eingefügt
 geändert
 geändert
+
+—
+
+§8
+
+geändert
+
+6.
+
+G 2009 467
 
 Genehmigung
 des
@@ -290,26 +298,16 @@ Es stellt die Angaben auf Anfrage hin den Strafverfolgungsbehörden zur Verfügu
 
 III. Gebühren14
 § 715
-§8
+§ 816
 
 Gebühren
 
-1
-
-Es werden folgende Gebühren erhoben:
-a. für die erstmalige Erteilung einer Bewilligung (Art. 4 und 14 BetMG sowie Art. 7
-und 43 eidg. VV) Fr. 150.– bis Fr. 700.–;
-b. für die Erneuerung einer Bewilligung (Art. 14 eidg. VV) Fr. 50.– bis Fr. 150.–.
-2
-Vorbehalten bleiben Gebühren für besondere Verfügungen und Kontrollen, die im
-Rahmen der Verordnung über die Gebühren der Staatsverwaltung festgelegt werden
-(Art. 34 Abs. 3 BetMG).
+Die Höhe der Gebühren für kantonale Bewilligungen, besondere Verfügungen und Kontrollen richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198217.
 
 10
 
 Gemäss Änderung vom 21. Januar 1980, in Kraft seit dem 23. August 1980 (G 1980 105), wurde
 Absatz 4 neu gefasst, und der frühere Absatz 4 wurde zu Absatz 5.
-11
 Gemäss Änderung vom 21. Januar 1980, in Kraft seit dem 23. August 1980 (G 1980 105), wurde
 Absatz 4 neu gefasst, und der frühere Absatz 4 wurde zu Absatz 5.
 12
@@ -323,24 +321,29 @@ durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
 15
 Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
+16
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 467).
+17
+SRL Nr. 681
+11
 
 Nr. 833
 
 5
 
-IV. Strafen16
+IV. Strafen18
 §9
 
 Strafbestimmungen
 
 1
 
-Übertretungen der §§ 4 Abs. 1 und 3, 5 und 6 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleiben die Strafbestimmungen des Bundesgesetzes über die Betäubungsmittel.17
+Übertretungen der §§ 4 Abs. 1 und 3, 5 und 6 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleiben die Strafbestimmungen des Bundesgesetzes über die Betäubungsmittel.19
 2
 
 Die Strafverfolgung richtet sich nach den Bestimmungen des Gesetzes über die Strafprozessordnung (Art. 28 und 34 Abs. 1d BetMG).
 
-§ 1018
+§ 1020
 
 V. Schlussbestimmung
 § 11
@@ -350,25 +353,25 @@ Inkrafttreten
 1
 
 Diese Verordnung ist nach der Genehmigung durch den Bundesrat zu veröffentlichen.
-Sie tritt mit der Veröffentlichung in Kraft19.
+Sie tritt mit der Veröffentlichung in Kraft21.
 2
 
 Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Verordnung vom 28. Januar
-1954 über die Durchführung des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel20 aufgehoben.
+1954 über die Durchführung des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel22 aufgehoben.
 
 Luzern, 27. Dezember 1976
 Im Namen des Regierungsrates
 Der Schultheiss: Gut
 Der Staatsschreiber: Schwegler
 
-16
+18
 
 Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-19
+21
 Diese Verordnung wurde in der Gesetzessammlung des Kantons Luzern vom 5. März 1977 veröffentlicht.
-20
+22
 V XV 27
-17
-18
+19
+20
