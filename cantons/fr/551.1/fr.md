@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29348/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -642,21 +642,22 @@ Frais
 
 arrêté par le Conseil d’Etat :
 a) les services fournis principalement dans l’intérêt des particuliers ;
-b) certains frais liés à des opérations de police judiciaire.
-Art. 43
-
-Assistance prêtée par des tiers
-
-1 L’Etat indemnise le tiers qui subit un dommage en prêtant assistance,
-
-spontanément ou sur demande, à un agent de la Police cantonale agissant
-
+b) certains frais liés à des opérations de police judiciaire ;
+c) tout ou partie des frais liés au service d’ordre et de protection à
+l’occasion de manifestations sportives ou culturelles. Ces frais sont dus
+par les personnes qui ont participé à des actes de violence et par les
+organisateurs de la manifestation s’ils ont gravement contrevenu à
+leurs obligations dans le domaine de la sécurité.
 14
 
 Police cantonale – L
 
 551.1
 
+Art. 43
+Assistance prêtée par des tiers
+1 L’Etat indemnise le tiers qui subit un dommage en prêtant assistance,
+spontanément ou sur demande, à un agent de la Police cantonale agissant
 dans l’exercice de ses fonctions. La procédure est réglée par la loi sur la
 responsabilité civile des collectivités publiques et de leurs agents,
 applicable par analogie.
@@ -694,14 +695,13 @@ Art. 45
 Modifications
 a) Loi sur les préfets
 La loi du 20 octobre 1975 sur les préfets est modifiée comme suit :
-...
-
 15
 
 Police cantonale – L
 
 551.1
 
+...
 Art. 46
 b) Loi d’application du code pénal
 La loi du 9 mai 1974 d’application du code pénal est modifiée comme
