@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/122861/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -284,6 +284,14 @@ Briefliche Stimmabgabe, Stimmausschüsse
 gestattet wie für kantonale Abstimmungen.
 2 Die kantonalen Vorschriften über die Stimmausschüsse gelten sinngemäss.
 
+Art. 22a [Eingefügt am 31. 3. 2009]
+Elektronische Stimmabgabe
+1 Die Gemeinden können für Urnenabstimmungen und -wahlen die elektronische Stimmabgabe einführen,
+
+sobald dies kantonal möglich ist und die technischen und organisatorischen Voraussetzungen erfüllt sind.
+2 Der Wille der Stimmberechtigten muss korrekt festgestellt werden können, und das Stimmgeheimnis
+
+muss gewahrt bleiben.
 Art. 23
 Obligatorische Volksabstimmung
 1 Den Stimmberechtigten stehen als unübertragbare Geschäfte zu
@@ -358,6 +366,7 @@ ständigen Kommissionen, soweit nicht übergeordnete Vorschriften bestehen.
 Mitgliederzahl fest.
 Art. 29
 Nichtständige Kommissionen
+
 1 Die Stimmberechtigten, das Gemeindeparlament oder der Gemeinderat können zur Behandlung
 
 einzelner in ihre Zuständigkeit fallender Geschäfte nichtständige Kommissionen einsetzen, soweit nicht
@@ -366,7 +375,6 @@ einzelner in ihre Zuständigkeit fallender Geschäfte nichtständige Kommissione
 
 nichtständigen Kommissionen.
 Art. 30
-
 Delegation von Entscheidbefugnissen
 Das Organisationsreglement bestimmt die Voraussetzungen, unter denen die Gemeinde einzelnen
 Mitgliedern oder Ausschüssen von Kommissionen für bestimmte Geschäfte oder Geschäftsbereiche
@@ -424,6 +432,7 @@ Amtsdauer.
 Rechnungsprüfungsorgans und von Kommissionen sowie die Wählbarkeit des Präsidiums und des
 Vizepräsidiums der Gemeindeversammlung darf nicht durch Höchstaltersgrenzen beschränkt werden.
 [Eingefügt am 23. 6. 2004]
+
 5 Das Reglement kann für Jugendparlamente angemessene Höchst- und Mindestaltersgrenzen festlegen.
 
 [Eingefügt am 23. 6. 2004]
@@ -433,7 +442,6 @@ Unvereinbarkeit
 1 Unvereinbar mit der Mitgliedschaft in einem Gemeindeparlament, im Gemeinderat oder in einer
 
 Kommission mit Entscheidbefugnis sind
-
 a
 
 die Mitgliedschaft im Regierungsrat,
@@ -521,7 +529,6 @@ Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss Artik
 Schweizerischen Zivilgesetzbuches [SR 210] mit dem Zweck der politischen Betätigung organisiert sind
 und einen Vertretungsanspruch geltend machen.
 Art. 41
-
 Vorschlagsrecht
 1 Die Minderheiten können ihre Vertreterinnen und Vertreter selber vorschlagen. Die Mehrheit kann einen
 
@@ -607,7 +614,6 @@ und so fort.
 Art. 44
 3. Wahl durch ein Organ
 Wird ein Organ von einem andern gewählt, bestimmt sich der Vertretungsanspruch der Minderheit im zu
-
 wählenden Organ aufgrund der Parteistimmenzahl, die sie anlässlich der letzten Neubestellung des
 Wahlorgans erzielt hat, bei deren Fehlen nach dem Verhältnis ihrer Sitze im Wahlorgan zu dessen
 Gesamtsitzzahl.
@@ -674,6 +680,7 @@ Protokoll
 Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des Gemeinderates und der
 Kommissionen ist Protokoll zu führen.
 Art. 49a [Eingefügt am 10. 4. 2008]
+
 Rügepflicht
 1 Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der Gemeindeversammlung oder an
 
@@ -685,7 +692,6 @@ nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
 
 nicht mehr Beschwerde führen.
 4. Rechtsetzung
-
 Art. 50
 Grundsatz der Selbstgesetzgebung
 1 Die Gemeinden erlassen im Rahmen des übergeordneten Rechts die für ihre Organisation und zur
@@ -736,6 +742,7 @@ Vorprüfung wird keine Gebühr erhoben. [Fassung vom 23. 6. 2004]
 2 Nicht genehmigungspflichtige Erlasse können der zuständigen kantonalen Stelle zur Vorprüfung
 
 unterbreitet werden. Für die Vorprüfung wird eine Gebühr nach Zeitaufwand erhoben. [Fassung vom 23. 6.
+
 2004]
 3 ... [Aufgehoben am 23. 6. 2004]
 
@@ -788,6 +795,7 @@ Art. 63
 Überprüfung der Aufgabenerfüllung
 Die Gemeinden überprüfen die sachgerechte und wirtschaftliche Aufgabenerfüllung laufend.
 Art. 64
+
 Träger der Aufgaben
 1 Die Gemeinden können unter Vorbehalt besonderer Bestimmungen die Aufgaben
 
@@ -806,7 +814,6 @@ an Dritte ausserhalb der Verwaltung übertragen.
 2 Die Aufgaben können durch Erlass, Verfügung oder Vertrag zugewiesen oder übertragen werden.
 
 Art. 65
-
 Gemeindeunternehmen
 1. Ausgestaltung
 1 Die Gemeinden können geeignete Verwaltungszweige als Gemeindeunternehmen (Anstalten)
@@ -864,7 +871,11 @@ Aufsicht und Information
 2 Die Gemeinden sorgen im Rahmen der übertragenen Aufgaben für eine angemessene Information und
 
 Finanzplanung durch die Dritten.
+Art. 69a [Eingefügt am 31. 3. 2009]
+Archivierung
+Für die Archivführung gelten die Vorschriften der kantonalen Gesetzgebung über die Archivierung.
 6. Finanzhaushalt
+
 Art. 70
 Grundsatz
 1 Die Gemeinde sorgt für
@@ -886,7 +897,6 @@ ein aussagekräftiges und vergleichbares Rechnungswesen.
 
 Art. 71
 Verantwortlichkeit
-
 Der Gemeinderat ist für den Finanzhaushalt verantwortlich.
 Art. 72
 Rechnungsprüfung
@@ -952,13 +962,12 @@ Gemeinden ohne Voranschlag
 1 Der Regierungsrat beschliesst den Voranschlag und legt unter Berücksichtigung von Artikel 74 die
 
 Steueranlage fest, wenn das zuständige Gemeindeorgan den Voranschlag bis zum 30. Juni des
-
 Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4.
 2008]
-2 Der Gemeinderat informiert die Regierungsstatthalterin oder den Regierungsstatthalter sowie die
+2 Der Gemeinderat informiert die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion mit Kopie
 
-zuständige kantonale Stelle über das weitere Vorgehen, wenn das zuständige Organ den Voranschlag bis
-Ende des Vorjahres nicht beschlossen hat.
+an das Regierungsstatthalteramt über das weitere Vorgehen, wenn das zuständige Organ den
+Voranschlag bis Ende des Vorjahres nicht beschlossen hat. [Fassung vom 28. 3. 2006]
 Art. 78
 Besondere Befugnisse der kantonalen Fachstelle
 1 Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im Bereich des
@@ -1032,7 +1041,6 @@ aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an. [Fassung 
 5 Besondere kantonale Disziplinarvorschriften bleiben vorbehalten.
 
 Art. 82
-
 2. Massnahmen des Kantons
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter leitet ein Disziplinarverfahren ein, wenn die
 
@@ -1096,7 +1104,6 @@ die Gemeinde die Angelegenheit nicht gemäss Artikel 86 selber ordnet.
 2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
 Art. 89
-
 3. Massnahmen
 1 Die zuständige kantonale Stelle kann
 
@@ -1153,6 +1160,7 @@ Verwaltungsrechtspflege [BSG 155.21].
 Art. 92–107
 ... [Aufgehoben am 10. 4. 2008]
 II. Besondere Bestimmungen
+
 1. Einwohnergemeinden
 Art. 108
 Begriff
@@ -1165,7 +1173,6 @@ Namen und Wappen
 
 Art. 110
 Aufgaben
-
 Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besonderer Vorschriften
 von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
 Art. 111
@@ -1218,6 +1225,7 @@ Einwohnergemeinde abzutreten oder seinen Ertrag zu öffentlichen Zwecken, nament
 Einwohnergemeinde, zu verwenden. Geschieht dies nicht, so wird der Vermögensertrag nach seiner in
 den Reglementen umschriebenen Bestimmung verwendet.
 Art. 115
+
 4. Übertragung der Verwaltung an die Einwohnergemeinde
 1 Die Burgergemeinden können in ihrem Reglement die Besorgung ihrer Aufgaben der
 
@@ -1233,7 +1241,6 @@ Art. 116
 Genehmigung der zuständigen kantonalen Stelle. Deren Verfügung unterliegt der Beschwerde an die
 Justiz-, Gemeinde- und Kirchendirektion. [Fassung vom 10. 4. 2008]
 Art. 117
-
 Burgerliche Korporationen
 Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder Zünfte der Burgergemeinde
 Bern und die burgerlichen Nutzungskörperschaften anerkannt.
@@ -1366,7 +1373,6 @@ Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde n
 bestimmt.
 Art. 129
 Mittelbeschaffung, Haftung
-
 1 Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die
 
 Bestimmungen der Kirchengesetzgebung.
@@ -1409,6 +1415,7 @@ Weisungen erteilen.
 Art. 134
 Organisationsreglement
 1 Die Gemeindeverbände erlassen ein Organisationsreglement.
+
 2 Das Organisationsreglement ordnet mindestens
 
 a
@@ -1442,7 +1449,6 @@ die Information der Verbandsgemeinden.
 Art. 135
 Haftung bei Liquidation
 Bei der Liquidation eines Gemeindeverbandes haften die Verbandsgemeinden für die zur Zeit der
-
 Auflösung bestehenden Verbandsschulden solidarisch.
 7. Schwellenkorporationen
 Art. 136
@@ -1487,6 +1493,7 @@ abweichende Regelungen in der besonderen Gesetzgebung.
 3 Der Regierungsrat bezeichnet die Gemeinden, die gleichzeitig zwei benachbarten Regionalkonferenzen
 
 als Mitglied angehören können (Doppelmitgliedschaft).
+
 Art. 140 [Fassung vom 17. 6. 2007]
 Grenzüberschreitende Zusammenarbeit und Beizug Dritter
 1 Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden in den bernischen
@@ -1590,7 +1597,6 @@ Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
 davon abweichende Regelungen erlassen, soweit die Verordnung dafür Raum lässt. Die Regelungen der
 Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale Stelle.
 Art. 145 [Eingefügt am 17. 6. 2007]
-
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
 1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
@@ -1654,6 +1660,7 @@ Geschäftsreglement.
 des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein
 Stimmrecht.
 Art. 148 [Eingefügt am 17. 6. 2007]
+
 Beschlussfassung und Stimmkraft
 1 Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
 2 Bei Abstimmungen entscheidet die Mehrheit der vertretenen Stimmen. Vorbehalten bleibt Absatz 4. Das
@@ -1675,7 +1682,6 @@ oder einen Bruchteil davon zusätzlich
 4 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
 
 Jura bernois gilt Folgendes:
-
 a
 
 Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten, die den Berner Jura
@@ -1771,7 +1777,6 @@ Initiativkomitees ungültig.
 6 Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die Auflösung einer
 
 Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
-
 Art. 152 [Eingefügt am 17. 6. 2007]
 Gemeinsame Bestimmung
 1 Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie
@@ -1820,6 +1825,7 @@ Finanz- und Lastenausgleich (FILAG [BSG 631.1]) ermittelt.
 
 Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
 Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
+
 4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
 
 Vorhaben im Bereich der obligatorischen Aufgaben.
@@ -1907,13 +1913,12 @@ Kantone bestehen,
 
 h
 
-die Aufbewahrung wichtiger Akten.
+... [Aufgehoben am 31. 3. 2009]
 
 3 Er kann die Rechtsetzungsbefugnis gemäss Absatz 2 Buchstabe c ganz oder teilweise an die Justiz-,
 
 Gemeinde- und Kirchendirektion übertragen. [Eingefügt am 23. 6. 2004]
 Art. 162 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
-
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1]
@@ -1923,7 +1928,10 @@ Folgende Erlasse werden geändert:
 5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung [BSG 841.11]
 6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELGK) [BSG 841.31]
+Invalidenversicherung (ELGK) [Aufgehoben durch EinführungsG vom 27. 11. 2008 zum
+Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG
+841.31]
+
 7. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
 8. Gesetz vom 17. April 1966 über die Vorführung von Filmen [Aufgehoben durch BAG 03–121]
 9. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)
@@ -1964,6 +1972,7 @@ Bern, 16. März 1998
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
+
 RRB Nr. 1972 vom 2. September 1998
 Inkraftsetzung auf den 1. Januar 1999
 Anhang
@@ -1976,8 +1985,10 @@ BAG 05–14, in Kraft am 1. 5. 2005
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 17.6.2007 G
-
 BAG 07–103, in Kraft am 1. 1. 2008 bzw. am 1. 7. 2008
 RRB Nr. 1764 vom 24. Oktober 2007:
 2. Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a des kantonalen Gesetzes vom 16. Juni 1997
@@ -1992,3 +2003,7 @@ Artikel 141 Absatz 1 Buchstabe c tritt am 1. Juli 2008 in Kraft.
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 28.1.2009 G
 Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
+31.3.2009 G
+über die politischen Rechte, BAG 09–111 (II.), in Kraft am 1. 1. 2010
+31.3.2009 G
+über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
