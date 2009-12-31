@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107044/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -546,10 +546,11 @@ projets.
 2 Ils informent la population sur les mesures d'aménagement des eaux prévues et lui donnent la possibilité
 
 de participer. Ils peuvent y renoncer si le projet fait l'objet du plan directeur des eaux.
-3 Ils remettent le projet accompagné du rapport sur la procédure de participation au préfet; celui-ci le
+3 Ils remettent le projet accompagné du rapport sur la procédure de participation au service compétent de
 
-transmet, avec son propre rapport, au service compétent de la Direction des travaux publics, des
-transports et de l'énergie [Teneur du 29. 10. 1997] pour qu'il procède à l'examen préalable.
+la Direction des travaux publics, des transports et de l’énergie. Une copie est adressée à la préfecture.
+[Teneur du 28. 3. 2006]
+
 Art. 24
 3.2 Dépôt public et opposition
 1 Le projet doit faire l'objet d'une publication et d'un dépôt public pendant au moins 30 jours dans toute
@@ -1327,6 +1328,10 @@ ROB 01–87; en vigueur dès le 1. 1. 2002
 14.12.2004 L
 
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 28.1.2009 L
