@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/181067/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/181071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -156,17 +156,17 @@ St.Gallen
 
 14
 
-Wienerberg Wohn- und Pflegehaus
-
-St.Gallen
+Wienerberg Wohn- und Pflegehaus St.Gallen
 
 63
 
-Alters- und Pflegeheim Notkerianum St.Gallen
+Alters- und Pflegeheim
+Notkerianum
+Evang. Pflegeheim Heiligkreuz
+
+St.Gallen
 
 80
-
-Evang. Pflegeheim Heiligkreuz
 
 St.Gallen
 
@@ -430,12 +430,6 @@ Oberriet
 
 65
 
-Altersheim Franziskusheim
-
-Oberriet
-
-6
-
 Altersheim Forstegg
 
 Sennwald
@@ -521,9 +515,7 @@ Mels
 
 84
 
-Alters- und Pflegeheim Kirchbünte
-
-Flums
+Alters- und Pflegeheim Kirchbünte Flums
 
 53
 
@@ -551,8 +543,12 @@ Weesen
 
 43
 
-alle
-Pflegestufen
+Alters- und Pflegeheim St.Josef
+
+Weesen
+
+13
+
 alle
 Pflegestufen
 alle
@@ -616,24 +612,16 @@ alle
 Pflegestufen
 alle
 Pflegestufen
+alle
+Pflegestufen
 
-Alters- und Pflegeheim St.Josef
-
-Weesen
-
-13
-
-Alters- und Pflegeheim Eichen
+Alters- und Pflegezentrum
+Kreuzstift
+Altersheim Tschächli
 
 Schänis
 
-31
-
-Alters- und Pflegezentrum Kreuzstift Schänis
-
 69
-
-Altersheim Tschächli
 
 Benken
 
@@ -645,11 +633,13 @@ Kaltbrunn
 
 44
 
-Alters- und Pflegeheim Bellevue AG Rieden
+Alters- und Pflegeheim Bellevue
+AG
+Pflegeheim Harder
+
+Rieden
 
 22
-
-Pflegeheim Harder
 
 Rieden
 
@@ -719,9 +709,7 @@ Eschenbach
 
 42
 
-Alters- und Pflegeheim Alpenblick
-
-Eschenbach
+Alters- und Pflegeheim Alpenblick Eschenbach
 
 17
 
@@ -729,10 +717,6 @@ Altersheim Berg
 
 St.Gallenkappel 29
 
-alle
-Pflegestufen
-alle
-Pflegestufen
 alle
 Pflegestufen
 alle
@@ -784,43 +768,32 @@ Unterwasser
 
 10
 
-Wohn- und Pflegeheim Heimetli
-
 NesslauKrummenau
-NesslauKrummenau
-Ebnat-Kappel
+Alters- und Pflegeheim Churfirsten NesslauKrummenau
+Alters- und Pflegeheim EbnatEbnat-Kappel
+Kappel
+Alters- und Pflegeheim Risi
+Wattwil
 
 24
 
+Wohn- und Pflegeheim
+Kronenwiese
+Pflegeheim Loreto
+
 Wattwil
-
-91
-
-Wattwil
-
-19
-
-Wohn- und Pflegeheim Kronenwiese Wattwil
 
 21
 
-Pflegeheim Loreto
+Lichtensteig
 
 16
 
-Alters- und Pflegeheim Churfirsten
-Alters- und Pflegeheim EbnatKappel
-Alters- und Pflegeheim Risi
-Alters- und Pflegeheim Gärtli AG
-
-Lichtensteig
-
-59
-117
-
-Dorfplatz Pflege und Kur für Betagte Oberhelfenschwil 31
+Dorfplatz Pflege und Kur für
+Betagte
 Alters- und Pflegeheim
 
+Oberhelfenschwil 31
 Brunnadern
 
 64
@@ -849,44 +822,18 @@ Kirchberg
 
 71
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+Wohn- und Pflegeheim Heimetli
 
 Alters- und Pflegeheim Mogelsberg Mogelsberg
+
+59
+117
+91
 
 38
 
 alle
 Pflegestufen
-
 alle
 Pflegestufen
 alle
@@ -898,11 +845,26 @@ Pflegestufen
 alle
 Pflegestufen
 alle
-Pflegestufen11
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 8
 Wahlkreis Wil
-
 Dörfli Seniorenwohnsitz AG
 
 Schwarzenbach
@@ -911,11 +873,12 @@ Schwarzenbach
 
 Betreuungs- und Pflegezentrum
 Wolfgang
-Wohn- und Pflegeheim Christa
 
 Oberuzwil
 
 46
+
+Wohn- und Pflegeheim Christa
 
 Oberuzwil
 
@@ -933,19 +896,19 @@ Niederuzwil
 
 55
 
-Alterspflegeheim Steinegg
+Wohn- und Pflegeheime Steinegg
+und Feldegg
+Alterszentrum Sonnenhof
 
 Degersheim
 
 60
 
-Alterszentrum Sonnenhof
-
 Wil
 
 96
 
-Pflegeheim Fürstenau Wil12
+Pflegezentrum Fürstenau Wil14
 
 Wil
 
@@ -979,12 +942,6 @@ Züberwangen
 
 20
 
-Sonnental Pflegeheim AG
-
-Oberbüren
-
-7
-
 Wohn- und Pflegeheim Flawil
 
 Flawil
@@ -1008,25 +965,33 @@ Pflegestufen
 alle
 Pflegestufen
 alle
-Pflegestufen13
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 1 nGS 40-75. Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005,
 1695; in Vollzug ab 1. September2005. Geändert durch Nachtrag vom
 3. Oktober 2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 4249; III. Nachtrag vom 30. Mai 2007, nGS 42-97; IV. Nachtrag vom
-18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136; VI. Nachtrag vom 3. Februar 2009, nGS 44-71.
+18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136; VI. Nachtrag vom 3. Februar 2009, nGS 44-71; VII. Nachtrag vom
+22. Dezember 2009, nGS 45-28.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss VI. Nachtrag
+7 Fassung gemäss VII. Nachtrag
 8 Fassung gemäss IV. Nachtrag
-9 Fassung gemäss VI. Nachtrag.
-10 Fassung gemäss VI. Nachtrag
-11 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
-Betagten- und Pflegeheime VBP und santésuisse St.Gallen-Thurgau-Glarus
-festgelegten Zulassungsbedingungen für Institutionen sind einzuhalten.
-12 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
-13 Die im Tarifvertrag zwischen santésuisse Ostschweiz und dem Verband
-der Betagten- und Pflegeheime St.Gallen festgelegten
-Zulassungsbedingungen sind einzuhalten.
+9 Fassung gemäss VII. Nachtrag
+10 Fassung gemäss VI. Nachtrag.
+11 Fassung gemäss VII. Nachtrag
+12 Fassung gemäss VII. Nachtrag
+13 Fassung gemäss VII. Nachtrag
+14 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
