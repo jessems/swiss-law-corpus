@@ -4,16 +4,18 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+Ordonnance sur le système informatisé de la Police
+judiciaire fédérale
+
 360.2
-Ordonnance
-sur le système informatisé de la Police judiciaire fédérale
+
 (Ordonnance JANUS)
-du 15 octobre 2008 (Etat le 1er janvier 2009)
+du 15 octobre 2008 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 13, al. 1, et 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux
@@ -74,8 +76,7 @@ de compétence en matière de poursuite pénale au sens de l’art. 13 LSIP;
 
 d.
 
-le système de gestion des affaires et des dossiers de l’Office fédéral de la
-police (fedpol) au sens de l’art. 18 LSIP.
+le système de gestion des affaires et des dossiers de l’Office fédéral de la police (fedpol) au sens de l’art. 18 LSIP.
 
 RO 2008 4971
 1
@@ -108,13 +109,13 @@ la Police judiciaire fédérale;
 
 b.
 
-l’exécution, dans les domaines de compétence de la Confédération, des
-enquêtes préliminaires;
+l’exécution, dans les domaines de compétence de la Confédération, des enquêtes préliminaires;
 
 c.
 
-la coopération de la Police judiciaire fédérale avec les organes de surveillance des frontières et les services douaniers, les autorités cantonales de
-poursuite pénale et les services de police criminelle des cantons qui participent dans le cadre de leurs compétences à la lutte contre le crime intercantonal ou international;
+la coopération de la Police judiciaire fédérale avec les organes de surveillance des frontières et les services douaniers, les autorités cantonales de poursuite pénale et les services de police criminelle des cantons qui participent
+dans le cadre de leurs compétences à la lutte contre le crime intercantonal ou
+international;
 
 d.
 
@@ -144,7 +145,6 @@ l’art. 2 LOC dans les domaines suivants:
 4
 5
 6
-7
 
 2
 
@@ -159,19 +159,18 @@ b.
 la reconnaissance et la lutte contre le crime organisé au sens des art. 7 et 8
 LOC et 337, al. 1, du code pénal (CP)6;
 
-c.
-
-la lutte contre la fausse monnaie, au sens de la Convention internationale du
-20 avril 1929 pour la répression du faux monnayage7;
-
 RS 312.0
 RS 812.121
 RS 311.0
-RS 0.311.51
 
 Système informatisé de la Police judiciaire fédérale
 
 360.2
+
+c.
+
+la lutte contre la fausse monnaie, au sens de la Convention internationale du
+20 avril 1929 pour la répression du faux monnayage7;
 
 d.
 
@@ -217,11 +216,8 @@ police14.
 coopération avec d’autres Etats Schengen. Leur saisie et leur traitement se font
 conformément aux dispositions de la présente ordonnance et de l’ordonnance N-SIS
 du 7 mai 200815.
-5 Les autorités cantonales de poursuite pénale et les services de police criminelle des
 
-cantons peuvent également traiter dans les sous-catégories «Journaux» et «Personnes
-et antécédents» de JANUS des données se rapportant à des infractions qui n’entrent
-pas dans la compétence fédérale et qui ne tombent pas sous le coup des dispositions
+7
 8
 9
 10
@@ -231,13 +227,14 @@ pas dans la compétence fédérale et qui ne tombent pas sous le coup des dispos
 14
 15
 
+RS 0.311.51
 RS 0.311.31
 RS 0.311.32
 RS 0.311.33
 RS 0.311.34
 RS 0.311.41
 RS 0.311.42
-RS 0.360.268.2
+RS 0.362.2
 RS 362.0
 
 3
@@ -246,6 +243,11 @@ RS 362.0
 
 Coordination et prestation de service de la police
 
+5 Les autorités cantonales de poursuite pénale et les services de police criminelle des
+
+cantons peuvent également traiter dans les sous-catégories «Journaux» et «Personnes
+et antécédents» de JANUS des données se rapportant à des infractions qui n’entrent
+pas dans la compétence fédérale et qui ne tombent pas sous le coup des dispositions
 de la PPF16, de la LOC et de la LMSI. Ces données sont gérées séparément de celles
 désignées aux al. 1 à 4. Leur traitement se fait conformément aux dispositions cantonales.
 Art. 4
@@ -303,7 +305,13 @@ e.
 l’accomplissement des tâches telles que répertoires téléphoniques, extraits de
 presse, descriptifs des compétences de diverses administrations ou informations provenant de sources accessibles au public;
 
+RS 312.0
+
+Système informatisé de la Police judiciaire fédérale
+
 f.
+
+360.2
 
 «Rapport de situation» (LA), où sont enregistrés des rapports décrivant la
 situation nationale et internationale;
@@ -311,12 +319,6 @@ situation nationale et internationale;
 g.
 
 «Analyses» (AN), où sont enregistrés les résultats des mandats d’analyse;
-
-RS 312.0
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
 
 h.
 
@@ -383,18 +385,19 @@ Sous-catégorie «Gestion des affaires et des dossiers» (GA)
 gestion des documents et des dossiers de fedpol qui se rapportent à des affaires
 impliquant des personnes physiques, des personnes morales ou des objets. Il peut
 contenir toutes les communications, notamment les appels téléphoniques, les messages électroniques et les lettres, adressées à fedpol ou émanant de lui.
-2 Il donne accès:
-
-a.
-
-aux documents informatisés se rapportant aux affaires traitées par la Police
-judiciaire fédérale, sous forme de textes ou d’images;
 
 5
 
 360.2
 
 Coordination et prestation de service de la police
+
+2 Il donne accès:
+
+a.
+
+aux documents informatisés se rapportant aux affaires traitées par la Police
+judiciaire fédérale, sous forme de textes ou d’images;
 
 b.
 
@@ -429,9 +432,8 @@ des organisations criminelles au sens de l’art. 260ter CP17;
 
 b.
 
-les personnes que l’on peut raisonnablement soupçonner de préparer, de
-faciliter ou commettre à des actes délictueux dont on peut présumer qu’ils
-sont le fait d’une organisation au sens de la let. a;
+les personnes que l’on peut raisonnablement soupçonner de préparer, de faciliter ou commettre à des actes délictueux dont on peut présumer qu’ils sont
+le fait d’une organisation au sens de la let. a;
 
 c.
 
@@ -454,8 +456,6 @@ n’a été enregistrée ne peuvent être traitées dans JANUS que si cela s’a
 
 les sous-catégories «Personnes et antécédents» et «Journaux» pour autant qu’elles
 soient en rapport avec une identité ou une affaire déjà traitée en vertu des al. 1 à 4.
-7 Seules les données énumérées à l’annexe 1 peuvent être traitées dans JANUS.
-
 17
 
 6
@@ -466,6 +466,7 @@ Système informatisé de la Police judiciaire fédérale
 
 360.2
 
+7 Seules les données énumérées à l’annexe 1 peuvent être traitées dans JANUS.
 8 Peuvent être traitées temporairement dans JANUS les données relatives à la coor-
 
 dination d’enquêtes internationales ou intercantonales au sens de l’art. 2, let. b,
@@ -545,15 +546,17 @@ leurs compétences à la lutte contre le crime intercantonal ou international.
 électronique peuvent en outre être mises à la disposition des personnes qui apportent
 un soutien logistique ou organisationnel à la bonne marche de JANUS et contribuent
 à la gestion et à la formation de ses utilisateurs.
-4 La messagerie électronique, à l’exclusion des contenus de l’intranet JANUS, peut
 
-être utilisée par la Police judiciaire fédérale et par d’autres autorités chargées de
-tâches de poursuite pénale pour se communiquer des données de manière sécurisée.
 7
 
 360.2
 
 Coordination et prestation de service de la police
+
+4 La messagerie électronique, à l’exclusion des contenus de l’intranet JANUS, peut
+
+être utilisée par la Police judiciaire fédérale et par d’autres autorités chargées de
+tâches de poursuite pénale pour se communiquer des données de manière sécurisée.
 
 Section 3
 
@@ -567,55 +570,73 @@ Accès en général
 
 consulter JANUS en ligne, pour autant que cela soit nécessaire à
 l’accomplissement de leurs tâches légales:
-a.
-
-la Police judiciaire fédérale, les divisions Engagement et recherches ainsi
-que Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division
-principale Services;
-
+a.18 la Police judiciaire fédérale, la division Engagement et recherches ainsi que
+la section Coopération policière opérationnelle de la division principale
+Coopération policière internationale et la section Systèmes de police de la
+division principale Services;
 b.
 
 le Ministère public de la Confédération;
 
-c.
+c.19
 
-les services de police criminelle des cantons qui, dans le cadre de leurs attributions, collaborent avec la Police judiciaire fédérale, la division Analyse de
-l’office ainsi que l’Analyse du Service d’analyse et de prévention (SAP)
-(art. 10, al. 4, let. c, et 11, al. 5, let. c, LSIP);
+les services de police criminelle des cantons qui, dans le cadre de leurs attributions, collaborent avec la Police judiciaire fédérale et la division Analyse
+de l’office fédéral de même qu’avec la division Analyse du Service de renseignement de la Confédération (SRC) (art. 10, al. 4, let. c, et 11, al. 5, let. c,
+LSIP);
 
-d.
+d.20 la division Analyse de l’office ainsi que le domaine du SRC chargé des analyses dans le cadre de ses activités exercées selon la LMSI;
+e.21 le SRC, pour l’examen de mesures d’éloignement au sens des art. 67, al. 2,
+et 68 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)22 pour
+le maintien de la sécurité intérieure et extérieure de la Suisse;
 
-la division Analyse de l’office ainsi que l’Analyse du SAP;
+18
+19
+20
+21
+22
+23
 
-e.
-
-le SAP, pour l’examen de mesures d’éloignement au sens de l’art. 67, al. 2,
-et de l’art. 68 de la loi fédérale du 16 décembre 2005 sur les étrangers
-(LEtr)18 pour le maintien de la sécurité intérieure et extérieure de la Suisse;
+8
 
 f.
 
-le Service juridique de l’office pour décider de mesures d’éloignement
-visant à la sauvegarde de la sécurité intérieure et extérieure de la Suisse
+le Service juridique de l’office pour décider de mesures d’éloignement visant à la sauvegarde de la sécurité intérieure et extérieure de la Suisse
 conformément à l’art. 67, al. 2, et à l’art. 68 LEtr;
 
 g.
 
 le service de contrôle;
 
-h.
+h.23
 
-le conseiller à la protection des données de l’office, de même que le conseiller à la protection des données du SAP;
+le conseiller ou la conseillère à la protection des données de l’office et du
+SRC;
 
 i.
 
 le chef de projet et les administrateurs du système;
 
+Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+RS 142.20
+Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+
+Système informatisé de la Police judiciaire fédérale
+
 j.
 
+360.2
+
 le Domaine de direction Entraide judiciaire internationale de l’Office fédéral
-de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi fédérale du 20 mars 1981 sur l’entraide internationale
-en matière pénale19.20
+de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi fédérale du 20 mars 1981 sur l’entraide internationale en
+matière pénale24.25
 
 2 Les services de fedpol qui ne participent pas à la poursuite pénale, mais qui assurent le triage et la gestion des dossiers peuvent, pour accomplir leurs tâches légales,
 bénéficier d’un accès en ligne à JANUS limité à leurs besoins.
@@ -625,21 +646,6 @@ visées à l’art. 10 LSIP qui concernent les procédures pénales qu’elle di
 données sont désignées en tant que telles dans JANUS, classées électroniquement en
 fonction des procédures pénales et séparées des autres données par des moyens
 techniques.
-18
-19
-20
-
-8
-
-RS 142.20
-RS 351.1
-Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
 4 Sur
 
 demande et pour des procédures déterminées, l’accès en ligne à la souscatégorie «Journaux» peut être accordé aux autorités d’instruction pénale des cantons. Fedpol précise les modalités dans le règlement sur le traitement des données.
@@ -670,6 +676,19 @@ cantonales chargées de l’enquête peuvent leur refuser cet accès en ligne.
 service cantonal compétent peuvent étendre l’accès aux données en ligne à l’autorité
 correspondante du canton concerné. Ils prennent auparavant contact avec les autorités cantonales chargées de l’enquête.
 
+24
+25
+
+RS 351.1
+Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+9
+
+360.2
+
+Coordination et prestation de service de la police
+
 Section 4
 
 Traitement des données
@@ -696,13 +715,6 @@ Actualité et intégrité des données
 
 systématiquement dans JANUS les informations en relation avec leur obligation
 d’informer au sens des art. 8 et 10 LOC.
-
-9
-
-360.2
-
-Coordination et prestation de service de la police
-
 2 Les services de la Police judiciaire fédérale saisissent sans retard et systématique-
 
 ment dans JANUS les informations qui rentrent dans le champ d’application défini à
@@ -734,7 +746,14 @@ aux dispositions de la présente ordonnance.
 5 Fedpol précise les modalités de la vérification des données dans le règlement sur le
 
 traitement des données.
+
+10
+
+Système informatisé de la Police judiciaire fédérale
+
 Art. 16
+
+360.2
 
 Appréciation générale et périodique des données de la sous-catégorie
 «Personnes et antécédents»
@@ -762,15 +781,7 @@ conditions ne sont pas remplies, il efface le bloc de données.
 
 3 Les informations concernant des tierces personnes enregistrées depuis plus de trois
 
-ans sans qu’un bloc de données propre n’ait été ouvert pour elles sont rendues ano-
-
-10
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
-nymes lors de l’appréciation générale, à moins qu’elles ne servent dans une procédure pénale déterminée.
+ans sans qu’un bloc de données propre n’ait été ouvert pour elles sont rendues anonymes lors de l’appréciation générale, à moins qu’elles ne servent dans une procédure pénale déterminée.
 Lorsque ces informations sont en rapport avec des infractions relevant du crime
 organisé, les données sont rendues anonymes pour autant qu’elles aient été saisies
 plus de cinq ans auparavant.
@@ -807,6 +818,11 @@ police administrative de la Confédération et des cantons, ainsi que les autori
 c.
 
 les organes de surveillance des frontières et les services douaniers;
+11
+
+360.2
+
+Coordination et prestation de service de la police
 
 d.
 
@@ -818,8 +834,7 @@ e.
 
 les contrôles des habitants et les autorités chargées de l’administration des
 registres du commerce, des registres d’état civil, des registres fiscaux, des
-registres de la circulation routière, des registres de l’aviation civile et des
-registres fonciers;
+registres de la circulation routière, des registres de l’aviation civile et des registres fonciers;
 
 f.
 
@@ -835,21 +850,13 @@ certains biens.
 ciaire fédérale peut en outre communiquer, sur demande, des données personnelles
 enregistrées dans JANUS aux autorités suivantes, pour autant qu’elles en aient
 besoin dans l’accomplissement de leurs tâches légales:
-
-11
-
-360.2
-
-Coordination et prestation de service de la police
-
 a.
 
 les autorités mentionnées à l’al. 1, let. a, dans le cadre de procédures pénales, d’enquêtes de police judiciaire et de procédures d’entraide judiciaire;
 
 b.
 
-les autorités mentionnées à l’al. 1, let. b et c, dans le cadre d’enquêtes de
-police judiciaire, ainsi que pour l’accomplissement de tâches relatives à
+les autorités mentionnées à l’al. 1, let. b et c, dans le cadre d’enquêtes de police judiciaire, ainsi que pour l’accomplissement de tâches relatives à
 l’application de la LMSI;
 
 c.
@@ -862,7 +869,7 @@ aux dispositions relatives à l’entrée et au séjour des étrangers et à la 
 
 autorités citées à l’al. 2 sont régies par l’art. 4, al. 2 à 4, de l’ordonnance du
 30 novembre 2001 concernant l’exécution de tâches de police judiciaire au sein de
-l’Office fédéral de la police21.
+l’Office fédéral de la police26.
 Art. 19
 
 Communication de données à d’autres destinataires
@@ -871,19 +878,23 @@ Communication de données à d’autres destinataires
 
 motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut
 communiquer des données personnelles enregistrées dans JANUS à d’autres destinataires, à savoir:
+a.
 
-21
-22
+26
 
 12
-
-a.
 
 les autorités d’autres Etats exerçant des fonctions de poursuite pénale et de
 police, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC
 sont remplies;
 
+RS 360.1
+
+Système informatisé de la Police judiciaire fédérale
+
 b.
+
+360.2
 
 les tribunaux internationaux, ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et
 Interpol), dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC
@@ -899,11 +910,11 @@ l’Administration fédérale des finances;
 
 e.
 
-l’Autorité fédérale de surveillance des marchés financiers22;
+l’Autorité fédérale de surveillance des marchés financiers27;
 
 f.
 
-l’autorité de contrôle en matière de lutte contre le blanchiment d’argent;
+l’Autorité fédérale de surveillance des marchés financiers28;
 
 g.
 
@@ -922,15 +933,6 @@ j.
 
 l’Office fédéral de l’aviation civile;
 
-RS 360.1
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
 k.
 
 les autorités compétentes en matière d’acquisition de terrains par des personnes résidant à l’étranger;
@@ -946,6 +948,11 @@ m. les autorités de surveillance de la Confédération et des cantons.
 
 nées personnelles enregistrées dans JANUS aux autorités suivantes, pour autant
 qu’elles en aient besoin dans l’accomplissement de leurs tâches légales:
+
+27
+
+28
+
 a.
 
 les autorités d’autres Etats exerçant des fonctions de poursuite pénale, pour
@@ -959,8 +966,22 @@ conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 
 c.
 
-les autorités financières de la Confédération et des cantons, pour leurs
-enquêtes de police judiciaire dans le domaine fiscal;
+les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte. Précédemment: la Commission fédérale
+des banques.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte. Précédemment: l’autorité de contrôle en
+matière de lutte contre le blanchiment d’argent.
+
+13
+
+360.2
+
+Coordination et prestation de service de la police
 
 d.
 
@@ -969,7 +990,7 @@ administratives qu’elle mène;
 
 e.
 
-l’Autorité fédérale de surveillance des marchés financiers, pour l’assister
+l’Autorité fédérale de surveillance des marchés financiers29, pour l’assister
 dans son activité de surveillance découlant de la législation sur les banques,
 les bourses et les fonds de placement, s’il s’agit d’informations fiables qui
 sont nécessaires à une procédure ou de nature à entraîner l’ouverture d’une
@@ -977,10 +998,9 @@ procédure;
 
 f.
 
-l’autorité de contrôle en matière de lutte contre le blanchiment d’argent,
-pour l’assister dans son activité de surveillance découlant de la loi du
-10 octobre 1997 sur le blanchiment d’argent23, s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou de nature à entraîner l’ouverture
-d’une procédure;
+l’Autorité fédérale de surveillance des marchés financiers30, pour l’assister
+dans son activité de surveillance découlant de la loi du 10 octobre 1997 sur
+le blanchiment d’argent31, s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou de nature à entraîner l’ouverture d’une procédure;
 
 g.
 
@@ -997,17 +1017,7 @@ LMSI, pour leurs investigations, s’il s’agit d’informations fiables.
 surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la
 protection des données et à la transparence, pour l’exercice de leurs fonctions de
 contrôle.
-
-23
-
-RS 955.0
-
-13
-
-360.2
 Art. 20
-
-Coordination et prestation de service de la police
 
 Autres dispositions relatives à la communication de données
 
@@ -1031,6 +1041,20 @@ autorités de poursuite pénale et de police de leur canton. La Police judiciair
 de leur fiabilité et de leur actualité. Il ne peut les utiliser que dans le but en vue
 duquel elles lui ont été communiquées. Il doit être prévenu des restrictions d’emploi
 et du fait que la Police judiciaire fédérale se réserve le droit d’exiger des informations sur l’utilisation qui aura été faite de ces données.
+29
+30
+31
+
+14
+
+Précédemment: la Commission fédérale des banques.
+Précédemment: l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
+RS 955.0
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
+
 5 La communication, ainsi que le destinataire, l’objet et le motif de la demande de
 
 renseignements sont enregistrés dans JANUS.
@@ -1066,12 +1090,6 @@ Durée de conservation
 
 contenues dans JANUS échoit huit ans après la saisie du premier antécédent ou de la
 première inscription se rapportant à ce bloc de données.
-14
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
 2 Chaque nouvelle saisie d’un antécédent ou de détails dans la sous-catégorie «Per-
 
 sonnes et antécédents» (art. 6) fait courir un nouveau délai de quatre ans. Si ce
@@ -1081,16 +1099,29 @@ dernier dépasse la durée de conservation générale, celle-ci sera prolongée 
 
 données enregistrées dans les sous-catégories liées à la coopération avec
 Europol sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre
-2004 entre la Confédération suisse et l’Office européen de police24.
+2004 entre la Confédération suisse et l’Office européen de police32.
 
 5 Les données enregistrées dans les sous-catégories et qui ont été transmises à titre
 d’informations complémentaires dans le cadre de la coopération avec d’autres Etats
 Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai
-200825.
+200833.
 6 Les données des sous-catégories «Gestion des affaires et des dossiers» et «Rap-
 
 ports de police» qui ne sont pas mises en relation avec d’autres sous-systèmes ou
 sous-catégories sont effacées trois ans après la saisie.
+
+32
+33
+
+RS 0.362.2
+RS 362.0
+
+15
+
+360.2
+
+Coordination et prestation de service de la police
+
 7 Les données des sous-catégories visées à l’art. 5, let. i et j, qui ne sont pas mises en
 
 relation avec d’autres sous-systèmes ou sous-catégories sont effacées dix ans après
@@ -1108,8 +1139,8 @@ Archivage
 
 1 Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des
 
-données26, la remise de données du système d’information aux Archives fédérales
-est régie par la loi fédérale du 26 juin 1998 sur l’archivage27.
+données34, la remise de données du système d’information aux Archives fédérales
+est régie par la loi fédérale du 26 juin 1998 sur l’archivage35.
 2 La Police judiciaire fédérale propose aux Archives fédérales, au plus tard lors de
 
 l’effacement d’un bloc de données, les données et documents qui s’y rapportent.
@@ -1117,22 +1148,6 @@ l’effacement d’un bloc de données, les données et documents qui s’y rapp
 
 font pas partie d’un dossier personnel, au plus tard dès l’effacement, dans JANUS,
 du dernier antécédent ou de la dernière inscription qui s’y rapporte.
-
-24
-25
-26
-27
-
-RS 0.360.268.2
-RS 362.0
-RS 235.1
-RS 152.1
-
-15
-
-360.2
-
-Coordination et prestation de service de la police
 
 Section 5
 
@@ -1143,6 +1158,13 @@ Art. 25
 Droit des personnes concernées à être renseignées
 
 Toute demande de renseignements concernant JANUS est régie par:
+
+34
+35
+36
+
+16
+
 a.
 
 l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 1;
@@ -1150,9 +1172,8 @@ l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 1;
 b.
 
 l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 3; la consultation de la partie qui transmet les données demandée à l’art. 7, al. 5, de
-l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office
-européen de police28 a lieu dans le cadre de la vérification exercée en vertu
-de l’art. 8, al. 1, let. a, LSIP.
+l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police36 a lieu dans le cadre de la vérification exercée en vertu de
+l’art. 8, al. 1, let. a, LSIP.
 
 c.
 
@@ -1162,13 +1183,21 @@ d.
 
 le droit cantonal pour les données saisies en vertu de l’art. 3, al. 5.
 
+RS 235.1
+RS 152.1
+RS 0.362.2
+
+Système informatisé de la Police judiciaire fédérale
+
 Art. 26
+
+360.2
 
 Sécurité des données
 
 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
-loi fédérale sur la protection des données29, par l’ordonnance du 26 septembre 2003
-sur l’informatique dans l’administration fédérale30 et par les directives du CI du
+loi fédérale sur la protection des données37, par l’ordonnance du 26 septembre 2003
+sur l’informatique dans l’administration fédérale38 et par les directives du CI du
 27 septembre 2004 concernant la sécurité informatique dans l’administration fédérale.
 Art. 27
 
@@ -1190,12 +1219,6 @@ transmission des données jusqu’à un dispositif central de connexion (distrib
 principal) sis dans le chef-lieu du canton.
 2 Les cantons assument:
 
-28
-29
-30
-
-16
-
 a.
 
 les frais d’acquisition et d’entretien de leurs appareils;
@@ -1205,15 +1228,7 @@ b.
 les frais d’installation et d’exploitation du réseau de redistribution sur leur
 territoire.
 
-RS 0.360.268.2
-RS 235.11
-RS 172.010.58
-
-Système informatisé de la Police judiciaire fédérale
-
 Art. 29
-
-360.2
 
 Exigences techniques
 
@@ -1230,15 +1245,19 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance JANUS du 30 novembre 200131 est abrogée.
+L’ordonnance JANUS du 30 novembre 200139 est abrogée.
 Art. 31
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2008.
 
-31
+37
+38
+39
 
+RS 235.11
+RS 172.010.58
 [RO 2002 96, 2006 941, 2007 6707]
 
 17
@@ -1247,9 +1266,9 @@ La présente ordonnance entre en vigueur le 5 décembre 2008.
 
 Coordination et prestation de service de la police
 
-Annexes 1 et 232
+Annexes 1 et 240
 
-32
+40
 
 18
 
