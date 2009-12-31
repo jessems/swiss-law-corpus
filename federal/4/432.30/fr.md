@@ -5,730 +5,353 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/598"
 title: "Loi fédérale du 12 juin 2009 sur les musées et les collections de la Confédération (Loi sur les musées et les collections, LMC)"
 short: "LMC"
 lang: "fr"
-version: "2009-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/598/20091019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-598-20091019-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/598/20100101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-598-20100101-fr-xml-8.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les musées et les collections de la Confédération∗
-
 432.30
+
+Loi fédérale<br>sur les musées et les collections de la Confédération[^1]*
 
 (Loi sur les musées et les collections, LMC)
-du 12 juin 2009 (Etat le 19 octobre 2009)
+
+du 12 juin 2009 (État le 1<sup>er</sup> janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 69, al. 2, de la Constitution1,
-vu le message du Conseil fédéral du 21 septembre 20072,
+
+vu l’art. 69, al. 2, de la Constitution[^2], <br>vu le message du Conseil fédéral du 21 septembre 2007[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente loi règle les tâches et l’organisation des musées et des collections de la Confédération.
 
-Objet
-
-La présente loi règle les tâches et l’organisation des musées et des collections de la
-Confédération.
-Art. 2
-
-Buts
+###### Art. 2 Buts
 
 La Confédération poursuit notamment les buts suivants:
-a.
 
-sauvegarder les biens culturels meubles importants de la Suisse;
+- a. sauvegarder les biens culturels meubles importants de la Suisse;
+- b. sensibiliser la population aux cultures de la Suisse;
+- c. doter les musées et les collections de la Confédération d’une identité forte;
+- d. améliorer la collaboration au sein du paysage muséal suisse;
+- e. apporter un soutien spécialisé à d’autres musées et collections de la Suisse;
+- f. contribuer par le biais des musées et des collections de la Confédération à l’attrait de la Suisse comme lieu de formation et de recherche, place économique et destination touristique.
 
-b.
-
-sensibiliser la population aux cultures de la Suisse;
-
-c.
-
-doter les musées et les collections de la Confédération d’une identité forte;
-
-d.
-
-améliorer la collaboration au sein du paysage muséal suisse;
-
-e.
-
-apporter un soutien spécialisé à d’autres musées et collections de la Suisse;
-
-f.
-
-contribuer par le biais des musées et des collections de la Confédération à
-l’attrait de la Suisse comme lieu de formation et de recherche, place économique et destination touristique.
-
-RO 2009 5113
-∗
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2007 6437
-
-1
-
-432.30
-
-Archives. Bibliothèques. Musées
-
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente loi, on entend par:
-a.
 
-musée de la Confédération: tout musée rattaché, sur le plan organisationnel,
-à l’administration fédérale centrale ou à l’administration fédérale décentralisée;
+- a. *musée de la Confédération:* tout musée rattaché, sur le plan organisationnel, à l’administration fédérale centrale ou à l’administration fédérale décentralisée;
+- b. *collection de la Confédération:* tout ensemble de biens culturels meubles appartenant à la Confédération ou à une unité de l’administration fédérale décentralisée.
 
-b.
+# Chapitre 2 Tâches des musées et des collections de la Confédération
 
-collection de la Confédération: tout ensemble de biens culturels meubles
-appartenant à la Confédération ou à une unité de l’administration fédérale
-décentralisée.
+###### Art. 4
 
-Chapitre 2
+<sup>1</sup>
 
-Tâches des musées et des collections de la Confédération
+Les musées et les collections de la Confédération ont pour tâches:
 
-Art. 4
-1 Les musées et les collections de la Confédération ont pour tâches:
+- a. de conserver la mémoire matérielle et immatérielle du pays, en collaboration avec d’autres musées et collections en Suisse;
+- b. d’élaborer des concepts de collection, de les coordonner entre eux et avec ceux des autres musées et collections en Suisse;
+- c. d’effectuer des recherches sur les objets;
+- d. de présenter à la population des thèmes relatifs à la société, aux cultures et à l’identité suisses, notamment par le biais d’expositions et de publications;
+- e. de favoriser l’accès du public à la culture;
+- f. d’offrir leurs services à d’autres musées et collections en Suisse;
+- g. de promouvoir la formation muséologique.
 
-a.
+<sup>2</sup> Le Conseil fédéral précise les tâches des musées rattachés à l’administration fédérale décentralisée et des collections appartenant à une unité de l’administration fédérale décentralisée.
 
-de conserver la mémoire matérielle et immatérielle du pays, en collaboration
-avec d’autres musées et collections en Suisse;
+<sup>3</sup> L’Office fédéral de la culture précise les tâches des musées rattachés à l’administration fédérale centrale et des collections appartenant à la Confédération, en collaboration avec l’unité administrative concernée.
 
-b.
+# Chapitre 3 Musée national suisse
 
-d’élaborer des concepts de collection, de les coordonner entre eux et avec
-ceux des autres musées et collections en Suisse;
+## Section 1 Forme juridique et domaines d’activité
 
-c.
+###### Art. 5 Forme juridique
 
-d’effectuer des recherches sur les objets;
+<sup>1</sup> Le Musée national suisse (MNS) est un établissement de droit public doté de la personnalité juridique.
 
-d.
+<sup>2</sup> Il règle lui-même son organisation et tient sa propre comptabilité.
 
-de présenter à la population des thèmes relatifs à la société, aux cultures et à
-l’identité suisses, notamment par le biais d’expositions et de publications;
-
-e.
-
-de favoriser l’accès du public à la culture;
-
-f.
-
-d’offrir leurs services à d’autres musées et collections en Suisse;
-
-g.
-
-de promouvoir la formation muséologique.
-
-2 Le Conseil fédéral précise les tâches des musées rattachés à l’administration fédé-
-
-rale décentralisée et des collections appartenant à une unité de l’administration
-fédérale décentralisée.
-3 L’Office fédéral de la culture précise les tâches des musées rattachés à l’admini-
-
-stration fédérale centrale et des collections appartenant à la Confédération, en collaboration avec l’unité administrative concernée.
-
-Chapitre 3
-Section 1
-
-Musée national suisse
-Forme juridique et domaines d’activité
-
-Art. 5
-
-Forme juridique
-
-1 Le Musée national suisse (MNS) est un établissement de droit public doté de la
-
-personnalité juridique.
-2 Il règle lui-même son organisation et tient sa propre comptabilité.
-
-2
-
-Loi sur les musées et les collections
-
-Art. 6
-
-432.30
-
-Composition
+###### Art. 6 Composition
 
 Le MNS comprend:
-a.
 
-le Musée national de Zurich;
+- a. le Musée national de Zurich;
+- b. le Château de Prangins;
+- c. le Forum de l’histoire suisse de Schwyz;
+- d. le Centre des collections d’Affoltern am Albis.
 
-b.
-
-le Château de Prangins;
-
-c.
-
-le Forum de l’histoire suisse de Schwyz;
-
-d.
-
-le Centre des collections d’Affoltern am Albis.
-
-Art. 7
-
-Tâches
+###### Art. 7 Tâches
 
 Le MNS remplit les tâches visées à l’art. 4 dans le domaine de l’histoire de la culture. Cette mission comprend notamment les tâches suivantes:
-a.
 
-présenter l’histoire de la Suisse;
+- a. présenter l’histoire de la Suisse;
+- b. étudier l’identité de la Suisse;
+- c. conseiller et soutenir les autres musées et collections en Suisse.
 
-b.
+###### Art. 8 Activités commerciales
 
-étudier l’identité de la Suisse;
+<sup>1</sup> Le MNS peut fournir des prestations commerciales à des tiers ou leur octroyer des droits contre rémunération, pour autant que cela soit étroitement lié à l’accomplissement de ses tâches et n’y nuise pas.
 
-c.
+<sup>2</sup>
 
-conseiller et soutenir les autres musées et collections en Suisse.
+Il peut en particulier:
 
-Art. 8
+- a. fournir des prestations à des musées ou à des institutions similaires;
+- b. gérer des exploitations annexes ou en confier la gestion à des tiers;
+- c. mettre à la disposition de tiers des objets culturels, des bâtiments ou des biens-fonds ou leur concéder des droits sur ceux-ci.
 
-Activités commerciales
+<sup>3</sup> Les activités commerciales doivent être facturées aux prix du marché et la comptabilité d’exploitation doit être conçue de manière à ce que les coûts et les recettes de chacune des activités commerciales apparaissent. La subvention croisée des activités commerciales est interdite.
 
-1 Le MNS peut fournir des prestations commerciales à des tiers ou leur octroyer des
+<sup>4</sup> Dans ses activités commerciales, le MNS est soumis aux mêmes règles que les prestataires privés.
 
-droits contre rémunération, pour autant que cela soit étroitement lié à l’accomplissement de ses tâches et n’y nuise pas.
-2 Il peut en particulier:
+###### Art. 9 Rapports de droit
 
-a.
+Dans la mesure où la présente loi n’en dispose pas autrement, les rapports de droit du MNS sont soumis au droit privé.
 
-fournir des prestations à des musées ou à des institutions similaires;
+## Section 2 Organes et personnel
 
-b.
+###### Art. 10 Organes
 
-gérer des exploitations annexes ou en confier la gestion à des tiers;
+<sup>1</sup>
 
-c.
+Les organes du MNS sont:
 
-mettre à la disposition de tiers des objets culturels, des bâtiments ou des
-biens-fonds ou leur concéder des droits sur ceux-ci.
+- a. le conseil du musée;
+- b. la direction;
+- c. l’organe de révision.
 
-3 Les activités commerciales doivent être facturées aux prix du marché et la comptabilité d’exploitation doit être conçue de manière à ce que les coûts et les recettes de
-chacune des activités commerciales apparaissent. La subvention croisée des activités
-commerciales est interdite.
-4 Dans ses activités commerciales, le MNS est soumis aux mêmes règles que les
+<sup>2</sup> Les membres du conseil du musée et de la direction défendent les intérêts du MNS. Tout membre impliqué dans un conflit d’intérêts est tenu de se récuser. Un conflit d’intérêts durable exclut toute appartenance au conseil du musée ou à la direction.
 
-prestataires privés.
-Art. 9
+###### Art. 11 Conseil du musée
 
-Rapports de droit
+<sup>1</sup> Le conseil du musée se compose de sept à neuf membres qualifiés.
 
-Dans la mesure où la présente loi n’en dispose pas autrement, les rapports de droit
-du MNS sont soumis au droit privé.
+<sup>2</sup> Le Conseil fédéral nomme le président et les autres membres du conseil du musée pour un mandat de quatre ans. Une représentation adéquate des régions linguistique est assurée. Chaque membre est rééligible une fois.
 
-3
+<sup>3</sup> Le Conseil fédéral peut, pour des motifs importants, révoquer les membres du conseil du musée.
 
-432.30
+<sup>4</sup>
 
-Archives. Bibliothèques. Musées
+Le conseil du musée:
 
-Section 2
+- a. veille à la mise en œuvre des objectifs stratégiques et présente au Conseil fédéral un rapport sur leur réalisation;
+- b. adopte le budget;
+- c. adopte le rapport d’activité et le publie une fois qu’il a été approuvé par le Conseil fédéral;
+- d. nomme le directeur, sous réserve de l’approbation du Conseil fédéral;
+- e. nomme les autres membres de la direction sur proposition du directeur;
+- f. contrôle la gestion;
+- g. édicte le règlement du personnel, sous réserve de l’approbation du Conseil fédéral;
+- h. édicte le règlement d’organisation.
 
-Organes et personnel
+###### Art. 12 Direction
 
-Art. 10
+<sup>1</sup> La direction est l’organe opérationnel. Elle remplit toutes les tâches qui ne sont pas assignées à un autre organe.
 
-Organes
+<sup>2</sup>
 
-1 Les organes du MNS sont:
+Le directeur préside la direction. Ses tâches sont les suivantes:
 
-a.
+- a. assurer la responsabilité de la gestion opérationnelle du MNS;
+- b. engager le personnel du MNS;
+- c. représenter le MNS.
 
-le conseil du musée;
+<sup>3</sup> Le règlement d’organisation fixe les modalités.
 
-b.
+###### Art. 13 Organe de révision
 
-la direction;
+<sup>1</sup> L’organe de révision est nommé par le Conseil fédéral.
 
-c.
+<sup>2</sup> Les art. 727 à 731*a* du code des obligations[^4] s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au système de rapports de l’organe de révision, sous réserve de l’al. 3.
 
-l’organe de révision.
+<sup>3</sup> L’organe de révision présente au conseil du musée et au Conseil fédéral un rapport sur le résultat de sa vérification.
 
-2 Les membres du conseil du musée et de la direction défendent les intérêts du MNS.
+<sup>4</sup> Le Conseil fédéral peut, pour des motifs importants, révoquer l’organe de révision.
 
-Tout membre impliqué dans un conflit d’intérêts est tenu de se récuser. Un conflit
-d’intérêts durable exclut toute appartenance au conseil du musée ou à la direction.
-Art. 11
+###### Art. 14 Personnel
 
-Conseil du musée
+<sup>1</sup> Les rapports de travail du personnel du MNS sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^5].
 
-1 Le conseil du musée se compose de sept à neuf membres qualifiés.
-2 Le Conseil fédéral nomme le président et les autres membres du conseil du musée
-pour un mandat de quatre ans. Une représentation adéquate des régions linguistique
-est assurée. Chaque membre est rééligible une fois.
-3 Le Conseil fédéral peut, pour des motifs importants, révoquer les membres du
+<sup>2</sup> Le personnel du MNS est assuré auprès de la Caisse fédérale de pensions (PUBLICA).
 
-conseil du musée.
-4 Le conseil du musée:
+## Section 3 Objets de collection et biens-fonds
 
-a.
+###### Art. 15 Objets de collection
 
-veille à la mise en œuvre des objectifs stratégiques et présente au Conseil
-fédéral un rapport sur leur réalisation;
+<sup>1</sup> La Confédération attribue au MNS l’usufruit des objets de collection qui lui appartiennent et qui sont gérés par le Groupe MUSEE SUISSE au moment de l’entrée en vigueur de la présente loi, ainsi que l’usufruit des droits immatériels afférents. Sont réservés les objets de collection qui relèvent du Musée des automates à musique de Seewen.
 
-b.
+<sup>2</sup> La Confédération peut attribuer au MNS l’usufruit d’autres objets de collection et d’autres droits immatériels.
 
-adopte le budget;
+<sup>3</sup> Tout nouvel objet de collection acquis par le MNS est propriété de la Confédération de par la loi*.* Le MNS reçoit ces objets et les droits immatériels afférents en usufruit.
 
-c.
+<sup>4</sup> En règle générale, le MNS n’assure pas les objets de collection de la Confédération qui lui sont confiés. La Confédération peut prévoir une couverture de risques pour les objets de collection qu’elle-même ou des tiers ont confiés au MNS.
 
-adopte le rapport d’activité et le publie une fois qu’il a été approuvé par le
-Conseil fédéral;
+<sup>5</sup> Les modalités de l’usufruit et de la couverture de risques sont réglées dans un contrat de droit public conclu entre la Confédération et le MNS.
 
-d.
+###### Art. 16 Biens-fonds
 
-nomme le directeur, sous réserve de l’approbation du Conseil fédéral;
+<sup>1</sup> La Confédération attribue au MNS l’usufruit des biens-fonds utilisés par les musées et le Centre des collections visés à l’art. 6. Ces biens-fonds restent propriété de la Confédération et sont entretenus par elle.
 
-e.
+<sup>2</sup> La Confédération décompte au MNS une indemnité appropriée pour l’utilisation des biens-fonds.
 
-nomme les autres membres de la direction sur proposition du directeur;
+<sup>3</sup> La constitution de l’usufruit et les modalités de l’utilisation des biens-fonds sont réglées dans un contrat de droit public conclu entre la Confédération et le MNS.
 
-f.
+## Section 4 Finances
 
-contrôle la gestion;
+###### Art. 17 Financement
 
-g.
+<sup>1</sup> Le MNS dispose d’un plafond de dépenses pluriannuel. La Confédération accorde au MNS des crédits annuels.
 
-édicte le règlement du personnel, sous réserve de l’approbation du Conseil
-fédéral;
+<sup>2</sup>
 
-h.
+Le MNS se procure des fonds supplémentaires, constitués notamment par:
 
-édicte le règlement d’organisation.
+- a. les recettes de l’exploitation des musées;
+- b. le produit des prestations commerciales et de l’octroi de droits;
+- c. le produit du sponsoring;
+- d. les contributions des cantons et des communes dans lesquels se trouvent les musées et collections visés à l’art. 6;
+- e. les dons de tiers.
 
-Art. 12
+###### Art. 18 Trésorerie
 
-Direction
+<sup>1</sup> L’Administration fédérale des finances gère les liquidités du MNS dans le cadre de la trésorerie centrale.
 
-1 La direction est l’organe opérationnel. Elle remplit toutes les tâches qui ne sont pas
+<sup>2</sup> Elle accorde des prêts au MNS aux conditions du marché pour lui permettre d’assurer les paiements nécessaires à l’accomplissement de ses tâches aux termes de l’art. 7.
 
-assignées à un autre organe.
+<sup>3</sup> Les modalités sont réglées dans un contrat de droit public conclu entre la Confédération et le MNS.
 
-4
+###### Art. 19 Présentation des comptes
 
-Loi sur les musées et les collections
+<sup>1</sup> Les comptes du MNS sont établis de manière à présenter l’état réel de la fortune, des finances et des revenus.
 
-432.30
+<sup>2</sup> Ils sont établis selon les principes de l’importance relative, de la clarté, de la continuité et de la présentation brute, et se fondent sur les normes généralement reconnues.
 
-2 Le directeur préside la direction. Ses tâches sont les suivantes:
+<sup>3</sup> Les règles d’inscription au bilan et d’évaluation découlant des principes de présentation des comptes doivent être publiées.
 
-a.
+<sup>4</sup> Le Conseil fédéral peut édicter des dispositions relatives à la présentation des comptes.
 
-assurer la responsabilité de la gestion opérationnelle du MNS;
+###### Art. 20 Impôts
 
-b.
+<sup>1</sup> Dans le cadre de ses activités non commerciales, le MNS est exonéré de tout impôt de la Confédération, des cantons et des communes.
 
-engager le personnel du MNS;
+<sup>2</sup>
 
-c.
+Sont réservés les impôts fédéraux suivants:
 
-représenter le MNS.
+- a. la taxe sur la valeur ajoutée;
+- b. l’impôt anticipé;
+- c. les droits de timbre.
 
-3 Le règlement d’organisation fixe les modalités.
+<sup>3</sup> Les bénéfices réalisés par le MNS dans le cadre de ses activités commerciales (art. 8) sont imposables.
 
-Art. 13
+## Section 5 Protection des intérêts fédéraux
 
-Organe de révision
+###### Art. 21 Surveillance
 
-1 L’organe de révision est nommé par le Conseil fédéral.
-2 Les art. 727 à 731a du code des obligations3 s’appliquent par analogie à la mission,
+<sup>1</sup> Le MNS est soumis à la surveillance du Conseil fédéral.
 
-à la position, aux qualifications, à l’indépendance, à la durée du mandat et au
-système de rapports de l’organe de révision, sous réserve de l’al. 3.
-3 L’organe de révision présente au conseil du musée et au Conseil fédéral un rapport
+<sup>2</sup> Le Conseil fédéral exerce sa fonction de surveillance notamment en nommant le conseil du musée, en approuvant son rapport d’activité et en lui donnant décharge.
 
-sur le résultat de sa vérification.
-4 Le Conseil fédéral peut, pour des motifs importants, révoquer l’organe de révision.
+###### Art. 22 Objectifs stratégiques
 
-Art. 14
+<sup>1</sup> Tous les quatre ans, le Conseil fédéral fixe les objectifs stratégiques du MNS. Il veille à ce que le conseil du musée soit entendu au préalable.
 
-Personnel
+<sup>2</sup> Il contrôle annuellement la réalisation des objectifs stratégiques en se basant sur le rapport du conseil du musée et d’autres éclaircissements éventuels.
 
-1 Les rapports de travail du personnel du MNS sont régis par la loi du 24 mars 2000
+# Chapitre 4 Autres musées et collections de la Confédération
 
-sur le personnel de la Confédération4.
-2 Le
+###### Art. 23 Tâches
 
-personnel du MNS est assuré auprès de la Caisse fédérale de pensions
-(PUBLICA).
+Les autres musées et collections de la Confédération remplissent les tâches visées à l’art. 4 dans les domaines qui ne sont pas couverts par le MNS.
 
-Section 3
+###### Art. 24 Cession à des tiers et gestion par des tiers
 
-Objets de collection et biens-fonds
+Le Conseil fédéral peut céder à des tiers des musées rattachés à l’administration fédérale centrale et des collections appartenant à la Confédération, ou en transférer la gestion à des tiers.
 
-Art. 15
+###### Art 25 Fonds du musée
 
-Objets de collection
+<sup>1</sup> Il est crée un fonds spécial (fonds du musée) au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances[^6], destiné à financer l’accomplissement des tâches des musées directement gérés par la Confédération.
 
-1 La Confédération attribue au MNS l’usufruit des objets de collection qui lui appar-
+<sup>2</sup>
 
-tiennent et qui sont gérés par le Groupe MUSEE SUISSE au moment de l’entrée en
-vigueur de la présente loi, ainsi que l’usufruit des droits immatériels afférents. Sont
-réservés les objets de collection qui relèvent du Musée des automates à musique de
-Seewen.
-2 La Confédération peut attribuer au MNS l’usufruit d’autres objets de collection et
+Le fonds du musée est alimenté notamment par:
 
-d’autres droits immatériels.
-3 Tout nouvel objet de collection acquis par le MNS est propriété de la Confédéra-
+- a. les contributions des cantons et des communes dans lesquels se trouvent les musées et collections visés dans le présent chapitre;
+- b. les dons de tiers;
+- c. les recettes provenant des entrées et des prestations commerciales;
+- d. les recettes provenant de la vente d’objets de collections.
 
-tion de par la loi. Le MNS reçoit ces objets et les droits immatériels afférents en
-usufruit.
-4 En règle générale, le MNS n’assure pas les objets de collection de la Confédération
+<sup>3</sup> Le Conseil fédéral fixe par voie d’ordonnance le domaine d’application du présent article et la gestion du fonds. Il définit les principes de placement et les autres modalités régissant l’alimentation et le débit du fonds du musée.
 
-qui lui sont confiés. La Confédération peut prévoir une couverture de risques pour
-les objets de collection qu’elle-même ou des tiers ont confiés au MNS.
-3
-4
+# Chapitre 5 Dispositions finales
 
-RS 220
-RS 172.220.1
-
-5
-
-432.30
-
-Archives. Bibliothèques. Musées
-
-5 Les modalités de l’usufruit et de la couverture de risques sont réglées dans un
-
-contrat de droit public conclu entre la Confédération et le MNS.
-Art. 16
-
-Biens-fonds
-
-1 La Confédération attribue au MNS l’usufruit des biens-fonds utilisés par les mu-
-
-sées et le Centre des collections visés à l’art. 6. Ces biens-fonds restent propriété de
-la Confédération et sont entretenus par elle.
-2 La Confédération décompte au MNS une indemnité appropriée pour l’utilisation
-
-des biens-fonds.
-3 La constitution de l’usufruit et les modalités de l’utilisation des biens-fonds sont
-
-réglées dans un contrat de droit public conclu entre la Confédération et le MNS.
-
-Section 4
-
-Finances
-
-Art. 17
-
-Financement
-
-1 Le MNS dispose d’un plafond de dépenses pluriannuel. La Confédération accorde
-
-au MNS des crédits annuels.
-2 Le MNS se procure des fonds supplémentaires, constitués notamment par:
-
-a.
-
-les recettes de l’exploitation des musées;
-
-b.
-
-le produit des prestations commerciales et de l’octroi de droits;
-
-c.
-
-le produit du sponsoring;
-
-d.
-
-les contributions des cantons et des communes dans lesquels se trouvent les
-musées et collections visés à l’art. 6;
-
-e.
-
-les dons de tiers.
-
-Art. 18
-
-Trésorerie
-
-1 L’Administration fédérale des finances gère les liquidités du MNS dans le cadre de
-
-la trésorerie centrale.
-2 Elle accorde des prêts au MNS aux conditions du marché pour lui permettre
-
-d’assurer les paiements nécessaires à l’accomplissement de ses tâches aux termes de
-l’art. 7.
-3 Les modalités sont réglées dans un contrat de droit public conclu entre la Confédé-
-
-ration et le MNS.
-Art. 19
-
-Présentation des comptes
-
-1 Les comptes du MNS sont établis de manière à présenter l’état réel de la fortune,
-
-des finances et des revenus.
-
-6
-
-Loi sur les musées et les collections
-
-432.30
-
-2 Ils sont établis selon les principes de l’importance relative, de la clarté, de la conti-
-
-nuité et de la présentation brute, et se fondent sur les normes généralement reconnues.
-3 Les règles d’inscription au bilan et d’évaluation découlant des principes de présen-
-
-tation des comptes doivent être publiées.
-4 Le Conseil fédéral peut édicter des dispositions relatives à la présentation des
-
-comptes.
-Art. 20
-
-Impôts
-
-1 Dans le cadre de ses activités non commerciales, le MNS est exonéré de tout impôt
-
-de la Confédération, des cantons et des communes.
-2 Sont réservés les impôts fédéraux suivants:
-
-a.
-
-la taxe sur la valeur ajoutée;
-
-b.
-
-l’impôt anticipé;
-
-c.
-
-les droits de timbre.
-
-3 Les bénéfices réalisés par le MNS dans le cadre de ses activités commerciales
-
-(art. 8) sont imposables.
-
-Section 5
-
-Protection des intérêts fédéraux
-
-Art. 21
-
-Surveillance
-
-1 Le MNS est soumis à la surveillance du Conseil fédéral.
-2 Le Conseil fédéral exerce sa fonction de surveillance notamment en nommant le
-
-conseil du musée, en approuvant son rapport d’activité et en lui donnant décharge.
-Art. 22
-
-Objectifs stratégiques
-
-1 Tous les quatre ans, le Conseil fédéral fixe les objectifs stratégiques du MNS. Il
-
-veille à ce que le conseil du musée soit entendu au préalable.
-2 Il contrôle annuellement la réalisation des objectifs stratégiques en se basant sur le
-
-rapport du conseil du musée et d’autres éclaircissements éventuels.
-
-Chapitre 4
-
-Autres musées et collections de la Confédération
-
-Art. 23
-
-Tâches
-
-Les autres musées et collections de la Confédération remplissent les tâches visées à
-l’art. 4 dans les domaines qui ne sont pas couverts par le MNS.
-
-7
-
-432.30
-
-Archives. Bibliothèques. Musées
-
-Art. 24
-
-Cession à des tiers et gestion par des tiers
-
-Le Conseil fédéral peut céder à des tiers des musées rattachés à l’administration
-fédérale centrale et des collections appartenant à la Confédération, ou en transférer
-la gestion à des tiers.
-Art 25
-
-Fonds du musée
-
-1 Il est crée un fonds spécial (fonds du musée) au sens de l’art. 52 de la loi du
-
-7 octobre 2005 sur les finances5, destiné à financer l’accomplissement des tâches des
-musées directement gérés par la Confédération.
-2 Le fonds du musée est alimenté notamment par:
-
-a.
-
-les contributions des cantons et des communes dans lesquels se trouvent les
-musées et collections visés dans le présent chapitre;
-
-b.
-
-les dons de tiers;
-
-c.
-
-les recettes provenant des entrées et des prestations commerciales;
-
-d.
-
-les recettes provenant de la vente d’objets de collections.
-
-3 Le Conseil fédéral fixe par voie d’ordonnance le domaine d’application du présent
-
-article et la gestion du fonds. Il définit les principes de placement et les autres modalités régissant l’alimentation et le débit du fonds du musée.
-
-Chapitre 5
-
-Dispositions finales
-
-Art. 26
-
-Abrogation du droit en vigueur
+###### Art. 26 Abrogation du droit en vigueur
 
 Sont abrogés:
-a.
 
-la loi fédérale du 27 juin 1890 concernant la création d’un musée national
-suisse6;
+- a. la loi fédérale du 27 juin 1890 concernant la création d’un musée national suisse[^7];
+- b. l’arrêté fédéral du 5 mars 1970 concernant le crédit pour l’acquisition d’antiquités nationales[^8].
 
-b.
+###### Art. 27 Modification du droit en vigueur
 
-l’arrêté fédéral du 5 mars 1970 concernant le crédit pour l’acquisition d’antiquités nationales7.
+...[^9]
 
-Art. 27
+###### Art. 28 Création du MNS
 
-Modification du droit en vigueur
+<sup>1</sup> Le Conseil fédéral fixe la date à laquelle le MNS acquiert la personnalité juridique et se subroge aux musées et au Centre des collections visés à l’art. 6. Le MNS reprend les rapports de droit en vigueur et les révise si nécessaire.
 
-La loi fédérale du 16 décembre 1994 sur les marchés publics8 est modifiée comme
-suit:
-Art. 2, al. 1, let. f
-1 Sont soumis à la présente loi:
+<sup>2</sup>
 
-f.
+Le Conseil fédéral prend les mesures suivantes concernant le transfert des valeurs, droits et obligations au MNS ainsi que le début des activités de celui-ci:
 
-5
-6
-7
-8
+- a. il fixe la date de la notification de l’inscription au registre foncier de l’usufruit visé à l’art. 16, al. 1; l’inscription est exempte d’impôts et d’émoluments;
+- b. il approuve l’inventaire des objets de collection qui relèvent du Musée des automates à musique de Seewen en vertu de dispositions contractuelles ou pour des raisons thématiques ou encore qui y sont conservés depuis de nombreuses années.
 
-8
+<sup>3</sup>
 
-le Musée national suisse.
+Il prend en outre les mesures suivantes:
 
-RS 611.0
-RS 11 636; RO 1973 929, 1985 152
-RO 1970 1033, 1987 32
-RS 172.056.1
+- a. il transfère au MNS les ressources du fonds spécial du Groupe MUSEE SUISSE;
+- b. il approuve le bilan d’ouverture du MNS;
+- c. il fixe la date à partir de laquelle les autres droits et obligations en rapport avec le MNS ont force de droit.
 
-Loi sur les musées et les collections
+###### Art. 29 Transfert des rapports de travail
 
-Art. 28
+Les rapports de travail des collaborateurs des musées et du Centre des collections visés à l’art. 6, sont repris par le MNS à la date où celui-ci acquiert la personnalité juridique.
 
-432.30
+###### Art. 30 Employeur compétent
 
-Création du MNS
+<sup>1</sup>
 
-1 Le Conseil fédéral fixe la date à laquelle le MNS acquiert la personnalité juridique
+Le MNS est l’employeur compétent pour les bénéficiaires de rentes qui remplissent les conditions suivantes:
 
-et se subroge aux musées et au Centre des collections visés à l’art. 6. Le MNS
-reprend les rapports de droit en vigueur et les révise si nécessaire.
-2 Le Conseil fédéral prend les mesures suivantes concernant le transfert des valeurs,
+- a. ils relèvent administrativement des musées et du Centre des collections du Groupe MUSEE SUISSE;
+- b. leurs rentes AVS ont commencé à être versées par PUBLICA avant l’entrée en vigueur de la présente loi.
 
-droits et obligations au MNS ainsi que le début des activités de celui-ci:
-a.
+<sup>2</sup> Le MNS est également réputé être l’employeur compétent dans le cas où une rente d’invalidité débute après l’entrée en vigueur de la présente loi alors que l’incapacité de travail à la source de l’invalidité est survenue à une date antérieure.
 
-il fixe la date de la notification de l’inscription au registre foncier de l’usufruit visé à l’art. 16, al. 1; l’inscription est exempte d’impôts et d’émoluments;
+###### Art. 31 Référendum et entrée en vigueur
 
-b.
+<sup>1</sup> La présente loi est sujette au référendum.
 
-il approuve l’inventaire des objets de collection qui relèvent du Musée des
-automates à musique de Seewen en vertu de dispositions contractuelles ou
-pour des raisons thématiques ou encore qui y sont conservés depuis de nombreuses années.
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-3 Il prend en outre les mesures suivantes:
+Date de l'entrée en vigueur: <br>art. 9 à 14, 15, al. 5, 16, al. 3, 18, al. 3, 19 à 22 et 28: 19 octobre 2009[^10].<br>toutes les autres dispositions: 1<sup>er</sup> janvier 2010[^11]
 
-a.
-
-il transfère au MNS les ressources du fonds spécial du Groupe MUSEE
-SUISSE;
-
-b.
-
-il approuve le bilan d’ouverture du MNS;
-
-c.
-
-il fixe la date à partir de laquelle les autres droits et obligations en rapport
-avec le MNS ont force de droit.
-
-Art. 29
-
-Transfert des rapports de travail
-
-Les rapports de travail des collaborateurs des musées et du Centre des collections
-visés à l’art. 6, sont repris par le MNS à la date où celui-ci acquiert la personnalité
-juridique.
-Art. 30
-
-Employeur compétent
-
-1 Le MNS est l’employeur compétent pour les bénéficiaires de rentes qui remplissent
-
-les conditions suivantes:
-a.
-
-ils relèvent administrativement des musées et du Centre des collections du
-Groupe MUSEE SUISSE;
-
-b.
-
-leurs rentes AVS ont commencé à être versées par PUBLICA avant l’entrée
-en vigueur de la présente loi.
-
-2 Le MNS est également réputé être l’employeur compétent dans le cas où une rente
-
-d’invalidité débute après l’entrée en vigueur de la présente loi alors que l’incapacité
-de travail à la source de l’invalidité est survenue à une date antérieure.
-
-9
-
-432.30
-Art. 31
-
-Archives. Bibliothèques. Musées
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l'entrée en vigueur:
-art. 9 à 14, 15, al. 5, 16, al. 3, 18, al. 3, 19 à 22 et 28: 19 octobre 20099.
-Les autres art. entreront en vigueur ultérieurement
-
-9
-
-10
-
-O du 30 sept. 2009 (RS 432.301)
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2007 6437
+[^4]: RS 220
+[^5]: RS 172.220.1
+[^6]: RS 611.0
+[^7]: [RS 11 636; RO 1973 929, 1985 152]
+[^8]: [RO 1970 1033, 1987 32]
+[^9]: La mod. peut être consultée au RO 2009 5113.
+[^10]: O du 30 sept. 2009 (RS 432.301)
+[^11]: O du 4 déc. 2009 (RO 2009 6427)
