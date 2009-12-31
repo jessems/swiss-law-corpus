@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "428.83"
-title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
+title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg --> 432.12.57"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29770/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/29773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6228"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Vu les directives cadres du 10 mars 2006 sur l’organisation des études
 bachelor HES-SO ;
 Vu les directives de filière du Bachelor of Science HES-SO en soins
 infirmiers du 8 septembre 2006 ;
-Vu les directives d’admission dans les domaines de la santé et du travail
-social HES-SO des 1er et 2 septembre 2005 ;
+Vu les directives d’admission en Bachelor dans le domaine Santé HES-SO
+du 16 octobre 2008, modifiées le 6 mars 2009 » ;
 Vu les directives cadres du 10 mars 2006 sur le statut des étudiant-e-s
 bachelor en HES-SO ;
 Vu les directives transitoires de passage en formation bachelor pour les
@@ -43,6 +43,7 @@ Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
+
 1
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
@@ -53,19 +54,20 @@ CHAPITRE PREMIER
 Disposition générale
 Art. 1
 Buts
-1 Le présent règlement fixe les dispositions régissant la formation initiale
+1 Le présent règlement fixe les dispositions régissant la formation bachelor
 (ci-après : la formation) des futurs infirmiers et infirmières de la Haute
-Ecole de santé Fribourg (HEdS-FR).
+Ecole de santé Fribourg (ci-après : HEdS-FR).
 2 Au terme de la formation, le diplôme de « Bachelor of Science HES-SO
 en soins infirmiers » est délivré.
 CHAPITRE 2
 Admission
 Art. 2
+
 Principe
-L’admission à la HEdS-FR est régie par la convention intercantonale
-créant la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2)
-ainsi que par les directives d’admission dans les domaines de la santé et du
-travail social HES-SO et leurs dispositions d’application.
+
+L’admission à la HEdS-FR est régie par la convention intercantonale créant
+la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2) ainsi
+que par les directives d’admission en Bachelor dans le domaine Santé HESSO et les conditions d’admission en formation Bachelor du domaine Santé.
 Art. 3
 
 Commission d’admission HEdS-FR
@@ -74,33 +76,40 @@ La commission d’admission HEdS-FR est une sous-commission
 d’admission au sens de l’article 11 al. 2 de la loi du 21 juin 1994 sur
 l’Ecole du personnel soignant (LEPS).
 Art. 4
+
 b) Composition et organisation
+
 1 Elle se compose du directeur ou de la directrice de la HEdS-FR, de la
+
 personne responsable de filière, de deux personnes enseignant à la HEdSFR et de deux personnes représentant le personnel soignant et pratiquant
 leur art.
 2 Elle est désignée par le conseil de direction de la HEdS-FR.
 3 Elle est présidée par la personne responsable de filière.
 Art. 5
+
 c) Attributions
+
 La commission exerce les tâches suivantes :
 a) elle examine les dossiers de candidature ;
-
+b) elle décide de l’admission ou du refus des personnes candidates, sur la
+base du dossier de candidature et de la synthèse des experts et expertes ;
+c) elle informe la personne candidate ;
 2
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-b) elle décide de l’admission ou du refus des personnes candidates, sur la
-base du dossier de candidature et de la synthèse des experts et
-expertes ;
-c) elle informe la personne candidate ;
 d) elle délivre le certificat d’admission donnant droit à l’immatriculation ;
 e) elle évalue les critères et la procédure d’admission propres à la HEdSFR et propose au conseil de direction de la HEdS-FR les modifications
 qu’elle juge utiles.
 Art. 6
+
 d) Fonctionnement
-1 La commission ne peut prendre de décisions que si la majorité de ses
+
+1
+
+La commission ne peut prendre de décisions que si la majorité de ses
 membres est présente.
 2 La personne responsable de filière présente les dossiers des personnes
 candidates.
@@ -115,11 +124,9 @@ e) Décisions
 1 Les admissions peuvent être prononcées sous réserve de l’obtention du titre
 
 requis.
-
 2 Les décisions de non-admission sont motivées et contiennent l’indication des
 
 voies de droit.
-
 CHAPITRE 3
 Cadre général de formation
 Art. 8
@@ -129,13 +136,20 @@ Plan d’études
 1 La formation est dispensée conformément au plan d’études cadre de la
 
 filière bachelor en soins infirmiers de la HES-SO.
-
 2 Elle est organisée selon un système modulaire, avec attribution de crédits
 
 ECTS (European Credit Transfer System), selon l’article 11 des directives
 cadres du 10 mars 2006 sur le statut des étudiant-e-s bachelor en HES-SO.
 3 Elle est construite sur la base du référentiel de compétences défini dans le
 plan d’études cadre du bachelor en soins infirmiers de la HES-SO.
+Art. 9
+
+Durée des études
+
+1 La formation dure au minimum six semestres à plein temps et ne doit pas
+
+excéder douze semestres.
+2 Des dérogations peuvent être accordées dans des cas particuliers.
 
 3
 
@@ -143,58 +157,67 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-Art. 9
-Durée des études
-1 La formation dure au minimum six semestres à plein temps et ne doit pas
-excéder douze semestres.
-2 Des dérogations peuvent être accordées dans des cas particuliers.
 3 La durée maximale des études n’inclut pas les périodes d’interruption
+
 dans le cadre des congés.
 Art. 10
+
 Formation en alternance
+
 1 La formation se déroule en alternance entre des temps de formation en
+
 école et des temps de formation sur les lieux d’exercice de la pratique
 professionnelle (formation pratique au sens large).
-2 Le temps de formation pratique s’élève à 32 semaines, réparties sur
+2 Le temps de formation pratique s’élève à 40 semaines, réparties sur
 l’ensemble de la formation.
 3 Les périodes de formation pratique sont organisées conformément au
 dispositif de formation pratique HES-S2 de la HES-SO et ses trois niveaux
 contractuels, à savoir :
-a) la Convention sur formation pratique HES-S2 (entre la HES-S2 et
+a) la Convention sur la formation pratique HES-S2 (entre la HES-SO et
 l’institution) ;
 b) l’Accord sur l’organisation de la formation pratique HES-S2 (entre le
 site de formation et l’institution) ;
 c) le Contrat pédagogique tripartite.
 Art. 11
+
 Passage intrafilière
+
 Les étudiants et étudiantes peuvent demander à changer de site de
 formation dans la même filière selon les modalités définies à l’article 4 des
 directives de filière du Bachelor of Science HES-SO en soins infirmiers.
 CHAPITRE 4
 Organisation des études
 Art. 12
-Calendrier
-1 Le début de l’année académique est fixé au début de la 38e semaine.
-2 L’année académique comprend deux semestres, un semestre d’hiver qui
-commence au début de la semaine 38 et un semestre d’été qui commence
-au début de la semaine 8.
 
+Calendrier
+
+1 Le début de l’année académique est fixé au début de la 38e semaine.
+2 L’année académique comprend deux semestres, un semestre d’automne
+
+qui commence au début de la semaine 38 et un semestre de printemps qui
+commence au début de la semaine 8.
+Art. 13
+
+Organisation modulaire
+
+1 La formation comprend des modules d’enseignement, des modules de
+
+formation pratique et un module de travail de bachelor (bachelor thesis).
+2 Chaque semestre comprend quatre modules d’enseignement de 5 crédits
+
+ECTS et un module de formation pratique de 10 crédits ECTS. Lors de la
+dernière année, le temps alloué au module de travail de bachelor équivaut à
+deux modules d’enseignement.
 4
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
+Art. 14
+
 428.83
 
-Art. 13
-Organisation modulaire
-1 La formation comprend des modules d’enseignement, des modules de
-formation pratique et un module de travail de bachelor (bachelor thesis).
-2 Chaque semestre comprend quatre modules d’enseignement de 5 crédits
-ECTS et un module de formation pratique de 10 crédits ECTS. Lors de la
-dernière année, le temps alloué au module de travail de bachelor équivaut à
-deux modules d’enseignement.
-Art. 14
 Langues d’enseignement
+
 Les langues d’enseignement sont le français ou l’allemand.
 Art. 15
 Formation bilingue
@@ -221,13 +244,27 @@ cours en cas de nombre insuffisant d’inscriptions.
 2
 
 Art. 17
+
 Fréquentation des périodes de formation pratique
+
 1 Dans tous les cas, la fréquentation des périodes de formation pratique est
+
 obligatoire. En cas d’absence, l’étudiant ou l’étudiante est tenu-e d’avertir
 le lieu de formation pratique et la HEdS-FR. La personne responsable
 locale de filière décide des modalités de compensation de l’absence, sur la
 proposition de la personne responsable du module.
 2 Les absences doivent être justifiées.
+3 Tout comportement non compatible avec les exigences de la formation et
+de l’exercice professionnel est signalé par la personne référente ou
+praticienne formatrice à la personne responsable locale de filière.
+Art. 18
+Congé de longue durée
+L’étudiant ou l’étudiante qui désire interrompre sa formation avec
+l’intention de la reprendre ultérieurement peut demander un congé. La
+direction de la HEdS-FR statue, sur le préavis de la personne responsable
+locale de filière.
+
+1
 
 5
 
@@ -235,22 +272,11 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-3 Tout comportement non compatible avec les exigences de la formation et
-
-de l’exercice professionnel est signalé par la personne référente ou
-praticienne formatrice à la personne responsable locale de filière.
-
-Art. 18
-Congé de longue durée
-1 L’étudiant ou l’étudiante qui désire interrompre sa formation avec
-l’intention de la reprendre ultérieurement peut demander un congé. La
-direction de la HEdS-FR statue, sur le préavis de la personne responsable
-locale de filière.
 2 Le congé est accordé pour une période d’un semestre ou d’une année. Il
+
 est renouvelable. La durée cumulée totale du congé ne doit pas excéder
 deux ans.
-3 Durant son congé, l’étudiant ou l’étudiante reste immatriculé-e à la
-HEdS-FR et est dispensé-e du paiement de la taxe de cours.
+3 Durant son congé, l’étudiant ou l’étudiante reste immatriculé-e à la HEdSFR et est dispensé-e du paiement de la taxe de cours.
 Art. 19
 Recherche appliquée et développement
 Les étudiants et étudiantes peuvent être associés aux travaux de recherche
@@ -267,27 +293,20 @@ bloc.
 documentation spécifique destinée aux étudiants et étudiantes et aux lieux
 d’exercice de la pratique professionnelle.
 Art. 21
+
 Echelle de notation
+
 L’évaluation des prestations des étudiants et étudiantes se fait selon
 l’échelle de notation ECTS et correspond aux appréciations ci-dessous :
 A
 B
 C
-
-acquis
-acquis
-acquis
-
-Excellent
-Très bien
-Bien
-6
-
-Haute Ecole de santé, formation bachelor en soins infirmiers – O
-
 D
 E
 
+acquis
+acquis
+acquis
 acquis
 acquis
 
@@ -299,8 +318,9 @@ F
 
 non acquis
 
-428.83
-
+Excellent
+Très bien
+Bien
 Satisfaisant
 Passable – Le résultat satisfait aux critères
 minimaux
@@ -309,10 +329,20 @@ remédiation
 Résultat insuffisant exigeant la répétition du
 module
 
+6
+
+Haute Ecole de santé, formation bachelor en soins infirmiers – O
+
 Art. 22
+
+428.83
+
 Répétition
-L’étudiant ou l’étudiante qui n’obtient pas les crédits affectés à un
-module doit le répéter dès que possible.
+
+1 L’étudiant ou l’étudiante qui n’obtient pas les crédits affectés à un module
+
+doit le valider en le répétant ou en réussissant l’évaluation dudit module
+une seconde fois.
 2 Chaque module ne peut être répété qu’une seule fois. Les abandons sont
 considérés comme des échecs.
 3 Pour un même module, les formes d’enseignement peuvent être
@@ -323,74 +353,99 @@ locale de filière, sur la proposition de la personne responsable du module.
 5 La note obtenue lors de la répétition remplace l’ancienne note.
 6 Un second échec entraîne l’échec définitif au module et l’exclusion de la
 filière.
-1
-
 Art. 23
 
 Remédiation
 
-1 Lorsqu’un module a la qualification FX, l’étudiant ou l’étudiant peut
+1
 
+Lorsqu’un module a la qualification FX, l’étudiant ou l’étudiant peut
 bénéficier d’une remédiation.
-
 2 Il n’y a pas de remédiation pour les modules de formation pratique.
-3
-
-Les modalités de la remédiation sont précisées dans le descriptif du
+3 Les modalités de la remédiation sont précisées dans le descriptif du
 module et déterminées par la personne responsable locale de filière, sur la
 proposition de la personne responsable du module.
 4 Selon la qualification obtenue après la remédiation, A à E ou F (sauf
 restriction explicitement mentionnée dans le descriptif du module), les
 crédits sont alloués ou refusés.
 Art. 24
+
 Validation des périodes de formation pratique
+
 1 Toutes les périodes de formation pratique doivent être validées.
 2 Les conditions de fréquentation doivent être respectées, conformément à
+
 l’article 17.
+Art. 25
+
+Echec en formation pratique
+
+1 En cas d’échec à un module de formation pratique, le module doit être
+
+répété.
+Un second échec consécutif entraîne l’échec définitif au module et
+l’exclusion de la filière.
+
+2
+
 7
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
+Art. 26
+
 428.83
 
-Art. 25
-Echec en formation pratique
-1 En cas d’échec à un module de formation pratique, le module doit être
-répété.
-2 Un second échec consécutif entraîne l’échec définitif au module et
-l’exclusion de la filière.
-Art. 26
 Travail de bachelor
-1 Les étudiants et étudiantes doivent réaliser un travail de bachelor
+
+1
+
+Les étudiants et étudiantes doivent réaliser un travail de bachelor
 représentant une initiation à la recherche et contribuant au développement
 des compétences professionnelles.
-2 Le travail de bachelor équivaut à 15 crédits ECTS et englobe deux
-parties, à savoir :
+2 Le travail de bachelor équivaut à 15 crédits ECTS et englobe deux parties,
+à savoir :
 a) une partie attribuée à l’élaboration du projet de travail de bachelor
 créditée de 5 crédits ECTS ;
-b) une partie de réalisation et soutenance du travail de bachelor créditée
-de 10 crédits ECTS.
+b) une partie de réalisation et soutenance du travail de bachelor créditée de
+10 crédits ECTS.
 3 Le travail de bachelor fait l’objet d’un rapport écrit et d’une soutenance
-orale devant un jury composé d’au minimum deux personnes, dont une qui
-enseigne à la HEdS-FR.
-4 Le travail de bachelor est réalisé conformément aux modalités
-d’évaluation du travail de bachelor et de la soutenance de la filière
-bachelor en soins infirmiers de la HES-SO.
+orale devant un jury composé d’au minimum deux personnes, dont le
+directeur ou la directrice du travail de bachelor et une personne experte
+externe issue de la pratique professionnelle.
+4 Le travail de bachelor est réalisé conformément au cadre général de
+réalisation et d’évaluation du travail de bachelor de la filière bachelor en
+soins infirmiers de la HES-SO.
 Art. 27
+
 Echec au travail de bachelor – Répétition
+
 1 En cas d’obtention de la note F, l’étudiant ou l’étudiante peut bénéficier
+
 d’une seule répétition dont les modalités sont déterminées par le directeur
 ou la directrice du travail de bachelor.
 2 La note obtenue lors de cette répétition remplace l’ancienne note.
 3 Un second échec entraîne l’échec définitif au travail de bachelor et
 l’exclusion de la filière.
 Art. 28
+
 Diplôme
+
 1 L’obtention du diplôme est subordonnée à l’acquisition des 180 crédits
+
 ECTS requis.
 2 Le diplôme porte les signatures du directeur ou de la directrice de la
-HEdS-FR et du Directeur ou de la Directrice de la Direction de
-l’instruction publique, de la culture et du sport.
+
+HEdS-FR et du Directeur ou de la Directrice de la Direction de l’instruction
+publique, de la culture et du sport.
+Art. 29
+
+Exclusion définitive de la filière
+
+1 En cas d’échec définitif à un module défini comme obligatoire par la
+
+filière pour acquérir le profil de formation correspondant, l’étudiant ou
+l’étudiante est exclu-e de la filière.
 
 8
 
@@ -398,12 +453,8 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-Art. 29
-Exclusion définitive de la filière
-1 En cas d’échec définitif à un module défini comme obligatoire par la
-filière pour acquérir le profil de formation correspondant, l’étudiant ou
-l’étudiante est exclu-e de la filière.
 2 L’étudiant ou l’étudiante est également exclu-e de la filière lorsqu’il ou
+
 elle n’a pas obtenu les crédits nécessaires à l’obtention du titre de bachelor
 dans le temps imparti.
 3 La décision d’exclusion est prise par le directeur ou la directrice de la
@@ -411,16 +462,19 @@ HEdS-FR, sur le préavis de la personne responsable de filière.
 CHAPITRE 6
 Protection de la santé
 Art. 30
+
 Responsabilité
+
 1 Le directeur ou la directrice de la HEdS-FR ou l’institution de formation
+
 pratique est responsable de la protection de la santé des étudiants et
 étudiantes pendant la durée de leur formation.
 2 Demeurent réservées les périodes de formation pratique à l’étranger.
 Art. 31
-…
 
 Assurances
 
+…
 Art. 32
 Mesures prophylactiques
 La HEdS-FR émet des recommandations concernant les mesures
@@ -435,6 +489,11 @@ que les étudiants et étudiantes ont pris toutes les mesures prophylactiques
 d’usage, connaissent les mesures de prévention à respecter sur le terrain et
 disposent d’une couverture d’assurances pour les risques de maladie et
 d’accident à l’étranger.
+Art. 34
+Situations à risques
+La HEdS-FR émet des directives à l’intention des étudiants et étudiantes
+concernant la conduite à adopter en cas d’exposition à des situations à
+risques lors des périodes de formation pratique.
 
 9
 
@@ -442,11 +501,6 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-Art. 34
-Situations à risques
-La HEdS-FR émet des directives à l’intention des étudiants et étudiantes
-concernant la conduite à adopter en cas d’exposition à des situations à
-risques lors des périodes de formation pratique.
 CHAPITRE 7
 Statut des étudiants et étudiantes
 Art. 35
@@ -471,53 +525,67 @@ Un compte rendu du congrès ou de la conférence peut être demandé à leur
 retour.
 Art. 39
 
-Echanges internationaux
+Echanges nationaux et internationaux
 
 1 Durant leurs études, et selon le cadre défini par la HES-SO, les étudiants
 
-et étudiantes peuvent demander à participer à des échanges internationaux.
-Un soutien financier et logistique peut être accordé aux étudiants et
-étudiantes qui désirent effectuer une partie de leurs études à l’étranger,
-auprès d’une institution de formation partenaire.
-
-2
+et étudiantes peuvent demander à participer à des échanges nationaux ou
+internationaux.
+2 La HEdS-FR établit, avec l’étudiant ou l’étudiante concerné-e et
+l’établissement d’accueil, un contrat d’études définissant les modules que la
+HEdS-FR reconnaît en cas de réussite comme modules n’entraînant aucune
+prolongation de la formation bachelor.
+3 Un échec définitif à ces modules n’entraîne pas l’exclusion de la filière. Les
+crédits ECTS ne sont alors pas accordés et doivent être compensés dans le
+cursus de formation bachelor de la HEdS-FR.
+4 Un soutien financier et logistique peut être accordé aux étudiants et
+étudiantes qui désirent effectuer une partie de leur formation en dehors de
+la HES-SO auprès d’un établissement partenaire.
 
 10
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
+Art. 40
+
 428.83
 
-Art. 40
 Frais d’études
+
 1 Une taxe de cours, dont le montant est fixé par le Conseil d’Etat sur la
+
 base du montant arrêté par le comité stratégique de la HES-S2, est perçue.
-2 Elle est facturée en deux tranches, au début de chaque semestre
+Elle est facturée en deux tranches, au début de chaque semestre
 académique.
 3 Le montant n’est pas remboursé en cas d’interruption des études.
 4 D’autres taxes ou émoluments, dont le montant est fixé par le Conseil
 d’Etat, peuvent être perçus.
+2
+
 Art. 41
 Frais de logement, de repas ou de déplacements
 Les frais de logement, de repas ou de déplacements sont à la charge des
-étudiants et étudiantes durant les périodes de formation à la HEdS-FR et
-les périodes de formation pratique.
+étudiants et étudiantes durant les périodes de formation à la HEdS-FR et les
+périodes de formation pratique.
 Art. 42
+
 Secret professionnel
-Les étudiants et étudiantes sont tenus au secret professionnel et de
-fonction.
+
+Les étudiants et étudiantes sont tenus au secret professionnel et de fonction.
 Art. 43
 Responsabilité civile
-1 L’assurance responsabilité civile pendant les périodes de formation
+L’assurance responsabilité civile pendant les périodes de formation
 pratique est prise en charge par le lieu de formation pratique.
 2 Lors de périodes de formation pratique à l’étranger, la HEdS-FR s’assure
 que les étudiants et étudiantes ont contracté une assurance responsabilité
 civile privée couvrant les dommages survenus à l’étranger.
+1
+
 CHAPITRE 8
 Sanctions disciplinaires
 Art. 44
 Violation des dispositions normatives
-1 L’étudiant ou l’étudiante qui viole des dispositions normatives, dont
+L’étudiant ou l’étudiante qui viole des dispositions normatives, dont
 l’absence injustifiée se prolonge ou qui perturbe par son comportement le
 déroulement normal des modules d’enseignement, de formation pratique et
 du travail de bachelor est passible des sanctions disciplinaires suivantes,
@@ -525,15 +593,18 @@ prononcées par le directeur ou la directrice de la HEdS-FR :
 a) l’avertissement ;
 b) la suspension d’une période d’enseignement ou d’un module de
 formation ;
+c) l’exclusion d’une période d’enseignement, d’un module de formation,
+d’une séance d’évaluation ou d’examen ou d’une période de formation
+pratique ;
+
+1
+
 11
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-c) l’exclusion d’une période d’enseignement, d’un module de formation,
-d’une séance d’évaluation ou d’examen ou d’une période de formation
-pratique ;
 d) le blâme ;
 e) l’exclusion de la HEdS-FR ;
 f) l’exclusion de la filière Bachelor of Science HES-SO en soins
@@ -542,59 +613,73 @@ infirmiers.
 entendu-e.
 3 La décision est communiquée par écrit.
 Art. 45
+
 Fraude
+
 Toute fraude, y compris le plagiat, ou toute tentative de fraude dans les
 travaux d’évaluation, les examens et l’élaboration du travail de bachelor
 entraîne la non-acquisition des crédits ECTS correspondants, voire la nonobtention du diplôme ou son annulation.
 CHAPITRE 9
 Voies de droit
 Art. 46
+
 Principe
-1 Conformément aux directives interprétatives des 5 et 6 juin 2003 de
+
+1
+
+Conformément aux directives interprétatives des 5 et 6 juin 2003 de
 l’article 42 de la convention intercantonale créant la HES-S2, peuvent faire
 l’objet d’un recours les décisions prises par la HEdS-FR envers une
 personne candidate ou envers un étudiant ou une étudiante, notamment au
 sujet de l’admission, de la promotion, des examens, de la certification
 finale, et toute mesure pouvant conduire à l’exclusion de la filière.
-2 Ces mêmes décisions peuvent au préalable faire l’objet d’une
-réclamation.
+2 Ces mêmes décisions peuvent au préalable faire l’objet d’une réclamation.
 Art. 47
+
 Réclamation
+
 1 La réclamation est soumise aux conditions de l’article 25 LEPS.
 2 Elle s’exerce au moyen d’un acte écrit, motivé, daté et signé par la personne
+
 candidate ou par l’étudiant ou l’étudiante, voire par leur mandataire, et
 s’accompagne, le cas échéant, d’une procuration et des pièces nécessaires à
 son instruction.
 3 L’autorité de réclamation mène la procédure avec célérité. Elle peut
 entendre oralement la personne concernée, si les circonstances le justifient.
-12
-
-Haute Ecole de santé, formation bachelor en soins infirmiers – O
-
-428.83
-
 4 La décision sur réclamation est rendue par écrit et est motivée. Lorsqu’elle
-
 donne entièrement satisfaction à l’auteur-e de la réclamation, l’autorité de
 réclamation peut, si aucune partie ne l’exige, renoncer à la motivation ou ne
 donner les motifs qu’oralement.
 
+12
+
+Haute Ecole de santé, formation bachelor en soins infirmiers – O
+
 Art. 48
+
+428.83
+
 Recours
-1 Les décisions prises sur réclamation peuvent faire l’objet d’un recours
+
+1
+
+Les décisions prises sur réclamation peuvent faire l’objet d’un recours
 auprès de la Direction de l’instruction publique, de la culture et du sport.
-2 Le recours doit être déposé dans un délai de trente jours dès réception de la
-décision sur réclamation. Il s’exerce au moyen d’un acte écrit, motivé, daté et
-signé par la personne candidate ou par l’étudiant ou l’étudiante, voire par
+2 Le recours doit être déposé dans un délai de dix jours dès réception de la
+décision sur réclamation. Il s’exerce au moyen d’un acte écrit, motivé, daté
+et signé par la personne candidate ou par l’étudiant ou l’étudiante, voire par
 leur mandataire, et s’accompagne, le cas échéant, d’une procuration et des
 pièces nécessaires à son instruction.
 3 Les décisions prises sur recours par la Direction de l’instruction publique,
 de la culture et du sport peuvent être attaquées auprès de la commission de
 recours de la HES-S2.
 Art. 49
+
 Plainte
+
 1 La plainte est soumise aux conditions de l’article 29 LEPS.
 2 Elle s’exerce au moyen d’un acte écrit, motivé, daté et signé par la personne
+
 candidate ou par l’étudiant ou l’étudiante, voire par leur mandataire, et
 s’accompagne, le cas échéant, d’une procuration et des pièces nécessaires à
 son instruction.
@@ -613,16 +698,17 @@ motivée.
 LEPS, les dépenses occasionnées spécialement par l’instruction de la
 plainte, notamment les frais causés par l’administration de preuves, les
 indemnités de déplacements et les honoraires de tiers.
+Art. 50
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er
+septembre 2006.
 
 13
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
-
-Art. 50
-Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er
-septembre 2006.
 
 14
