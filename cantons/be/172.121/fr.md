@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122407/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -183,7 +183,7 @@ Thunstetten
 
 35.
 
-Untersteckholz
+... [Abrogé le 11. 11. 2009]
 
 36.
 
@@ -472,7 +472,7 @@ District de Cerlier
 119. Tschugg
 120. Vinelz
 District de Fraubrunnen
-121. Ballmoos
+121. ... [Abrogé le 11. 11. 2009]
 122. Bangerten
 [Bangerten bei Dieterswil]
 123. Bätterkinden
@@ -536,7 +536,7 @@ District d'Interlaken
 176. Unterseen
 177. Wilderswil
 District de Konolfingen
-178. Aeschlen
+178. ... [Abrogé le 15. 10. 2008]
 178a. Allmendingen [Introduit le 19. 5. 1993]
 179. Arni (BE) [Teneur du 1. 11. 2006]
 [Arni bei Biglen]
@@ -647,8 +647,8 @@ District de Nidau
 281. Studen (BE) [Teneur du 30. 3. 1988]
 282. Sutz-Lattrigen
 283. Täuffelen
-284. Tüscherz-Alfermée
-285. Twann
+284. ... [Abrogé le 11. 11. 2009]
+285. Twann-Tüscherz [Teneur du 11. 11. 2009]
 286. Walperswil
 
 287. Worben
@@ -837,4 +837,6 @@ ROB 06–126; en vigueur dès le 1. 1. 2007
 24.10.2007 ACE
 ROB 07–132; en vigueur dès le 1. 1. 2008
 15.10.2008 ACE
-ROB 08–116; en vigueur dès le 1. 1. 2009
+ROB 08–116; en vigueur dès le 1. 1. 2009 et le 1. 1. 2010 (ch. 178)
+11.11.2009 ACE
+ROB 09–143; en vigueur dès le 1. 1. 2010
