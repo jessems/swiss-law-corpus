@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/175.2-066.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/175.2-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -262,7 +262,7 @@ Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau bezeichnet und
 
 Die Vorbereitung von Entscheiden über Rekurse, die sich gegen Anordnungen von Direktionen oder ihnen gleichgestellten Kommissionen richten, obliegt einem zentralen Rechtsdienst.
 
-###### § 27 VI. Rekurserledigung – 1. Überprüfungsbefugnis
+###### § 27 VI. Rekurserledigung – 1. Überprü-fungsbefugnis
 
 Die Rekursinstanz kann zugunsten des Rekurrenten über die Rekursbegehren hinausgehen oder die angefochtene Anordnung zu seinem Nachteil abändern.
 
@@ -393,11 +393,11 @@ Soweit gesetzlich nichts anderes vorgesehen ist, richtet sich das Verfahren für
 
 ## B. Das Verwaltungsgericht als Beschwerdeinstanz
 
-###### § 41[^3] I. Zulässigkeit der Beschwerde – 1. Grundsatz
+###### § 41 I. Zulässigkeit der Beschwerde – 1. Grundsatz
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen letztinstanzliche Anordnungen von Verwaltungsbehörden sowie gegen Anordnungen der Baurekurskommissionen, soweit dieses oder ein anderes Gesetz keine abweichende Zuständigkeit vorsieht oder eine Anordnung als endgültig bezeichnet.
+<sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen letztinstanzliche Anordnungen von Verwaltungsbehörden und kirchlichen Behörden sowie gegen Anordnungen der Baurekurskommissionen, soweit nicht dieses, ein anderes Gesetz oder die Kirchenordnung eine abweichende Zuständigkeit vorsehen oder eine Anordnung als endgültig bezeichnen.[^31]
 
-<sup>2</sup> Ausserdem ist die Beschwerde zulässig gegen Anordnungen[^31]
+<sup>2</sup> Ausserdem ist die Beschwerde zulässig gegen Anordnungen[^32]
 
 - a. des Obergerichts im Zusammenhang mit der Erteilung des Anwaltspatentes und mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises für Betreibungsbeamte und des Fähigkeitsausweises oder Wahlfähigkeitszeugnisses für Notare;
 - b. der Prüfungskommissionen betreffend die Fähigkeitsprüfung für Betreibungsbeamte und Notare;
@@ -413,20 +413,20 @@ Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verw
 
 - a. auf dem Gebiet von Wahlen und Abstimmungen;
 - b. auf dem Gebiet des Personalwesens;
-- c. [^32] über die Gewährung von Kostenbeiträgen und Subventionen;
+- c. [^33] über die Gewährung von Kostenbeiträgen und Subventionen;
 - d. über die Genehmigung von Erlassen; zulässig ist die Beschwerde gegen Nichtgenehmigungen und nicht vorbehaltlose Genehmigungen auf dem Gebiet des Raumplanungs-, Bau- und Strassenrechts;
 - e. über Erlass und Stundung geschuldeter Abgaben;
-- f. [^33] von Zulassungsbeschränkungen an Hochschulen;
+- f. [^34] von Zulassungsbeschränkungen an Hochschulen;
 - g. in Straf- und Polizeistrafsachen, einschliesslich Vollzug von Strafen und Massnahmen;
 - h. auf dem Gebiet der Fremdenpolizei;
 - i. auf dem Gebiet des Militärwesens und des Zivilschutzes;
-- k. im Bereich des Kirchenwesens;
+- k. [^31] im Bereich des Kirchenwesens bei Kultusfragen;
 - l. über den Erwerb des Bürgerrechts, sofern kein Anspruch auf Einbürgerung besteht;
 - m. des Verkehrsrates über die Ausgestaltung der Grundversorgung und die Festlegung der übrigen Verkehrsangebote.
 
-<sup>2</sup> Soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht oder wenn es sich um Angelegenheiten gemäss Art. 6 Ziffer 1 EMRK handelt, ist die Beschwerde auch in den Fällen von Abs. 1 zulässig.\*\*
+<sup>2</sup> Soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht oder wenn es sich um Angelegenheiten gemäss Art. 6 Ziffer 1 EMRK handelt, ist die Beschwerde auch in den Fällen von Abs. 1 zulässig.\*\* \* Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können ( OS 61, 480). \*\* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen ( OS 61, 480).
 
-<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Zwischenentscheide, Entscheide über Verfahrenskosten und Entschädigungen. \* Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können ( OS 61, 480). \*\* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen ( OS 61, 480).
+<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Zwischenentscheide, Entscheide über Verfahrenskosten und Entschädigungen.
 
 §§ 44–47.[^11]
 
@@ -459,7 +459,9 @@ Mit der Beschwerde an das Verwaltungsgericht kann jede für den Entscheid erhebl
 
 ###### § 52 3. Neue Beweismittel und Tatsachen
 
-Die Beschwerde kann sich auf neue Beweismittel berufen. Entscheidet das Verwaltungsgericht als zweite gerichtliche Instanz, können neue Tatsachen nur soweit geltend gemacht werden, als es durch die angefochtene Anordnung notwendig geworden ist.[^3]
+Die Beschwerde kann sich auf neue Beweismittel berufen.
+
+Entscheidet das Verwaltungsgericht als zweite gerichtliche Instanz, können neue Tatsachen nur soweit geltend gemacht werden, als es durch die angefochtene Anordnung notwendig geworden ist.[^3]
 
 ###### § 53[^3] VI. Die Beschwerde und ihre Wirkung – 1. Frist
 
@@ -501,7 +503,7 @@ Die Vorinstanz und die am Verfahren Beteiligten erhalten Gelegenheit zur schrift
 
 ###### § 60 5. Beweiserhebungen
 
-Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung über das Beweisverfahren[^34] sind sinngemäss anzuwenden.
+Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung über das Beweisverfahren[^35] sind sinngemäss anzuwenden.
 
 ###### § 61 6. Schlussverhandlung
 
@@ -527,7 +529,7 @@ Sind Beweise erhoben worden, so erhalten die am Beschwerdeverfahren Beteiligten 
 
 ###### § 65 3. Form und Mitteilung des Entscheides
 
-<sup>1</sup> Der Entscheid des Verwaltungsgerichts ist den am Verfahren Beteiligten und dem Regierungsrat schriftlich und begründet mitzuteilen. Der Entscheid wird zudem der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes[^8] mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.[^35]
+<sup>1</sup> Der Entscheid des Verwaltungsgerichts ist den am Verfahren Beteiligten und dem Regierungsrat schriftlich und begründet mitzuteilen. Der Entscheid wird zudem der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes[^8] mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.[^36]
 
 <sup>2</sup> Der Entscheid kann vor der schriftlichen Mitteilung mündlich oder durch Zustellung des Dispositives eröffnet werden.
 
@@ -543,25 +545,27 @@ Soweit keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorsc
 
 ###### § 71[^3] 2. Gerichtsverfassungsgesetz
 
-Die für Zivilsachen geltenden allgemeinen Vorschriften des Gerichtsverfassungsgesetzes[^36] betreffend das Verfahren finden ergänzend Anwendung.
+Die für Zivilsachen geltenden allgemeinen Vorschriften des Gerichtsverfassungsgesetzes[^37] betreffend das Verfahren finden ergänzend Anwendung.
 
 ## C. Das Verwaltungsgericht als Rekurs- und Beschwerdeinstanz in Steuersachen
 
 ###### § 72 I. Zuständigkeit
 
-Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^37].
+Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^38].
 
 ###### § 73[^3] II. Verfahren
 
-Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^37].
+Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^38].
 
 ## D. Das Verwaltungsgericht als Personalgericht[^3]
 
-###### § 74 I. Beschwerde – 1. Anfechtbare Anordnungen
+###### § 74[^31] I. Beschwerde – 1. Anfechtbare Anordnungen
 
-<sup>1</sup> Mit Beschwerde können personalrechtliche Anordnungen der Geschäftsleitung des Kantonsrates, des Regierungsrates, der obersten kantonalen Gerichte, des Bildungsrates\* , des Kirchenrats und der römisch-katholischen Zentralkommission, der Ombudsperson, der oder des Beauftragten für den Datenschutz, des Leiters der Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen anderer Organe angefochten werden.[^6]
+<sup>1</sup> Mit Beschwerde können personalrechtliche Anordnungen des Regierungsrates, der obersten kantonalen Gerichte, des Universitätsrates, des Fachhochschulrates, der Ombudsperson, des Leiters der Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen anderer Organe angefochten werden.
 
-<sup>2</sup> Die Beschwerde ist unzulässig in Disziplinarsachen sowie gegen Anordnungen und Rekursentscheide über die Begründung von Dienstverhältnissen und die Einreihung und Beförderung in Besoldungsklassen und -stufen.
+<sup>2</sup> Personalrechtliche Anordnungen des Kirchenrates, des Synodalrates und der Kirchenpflege der Christkatholischen Kirchgemeinde können mit Beschwerde angefochten werden, sofern nach der Kirchenordnung nicht die Rekurskommission zuständig ist.
+
+<sup>3</sup> Die Beschwerde ist unzulässig in Disziplinarsachen sowie gegen Anordnungen und Rekursentscheide über die Begründung von Dienstverhältnissen und die Einreihung und Beförderung in Besoldungsklassen und -stufen.
 
 ###### § 75[^3] 2. Beschwerdegründe
 
@@ -570,19 +574,15 @@ Mit der Beschwerde können geltend gemacht werden:
 - a. Rechtsverletzungen einschliesslich Überschreitung oder Missbrauch des Ermessens;
 - b. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
 
-###### § 76 II. Disziplinarrekurs – 1. Anfechtbare Anordnungen
+###### § 76[^31] II. Disziplinarrekurs – 1. Anfechtbare Anordnungen
 
-<sup>1</sup> Mit dem Rekurs können Disziplinarmassnahmen der obersten kantonalen Gerichte, des Bildungsrates[^38], des Kirchenrates und der römisch-katholischen Zentralkommission, der Ombudsperson sowie erstinstanzliche Rekursentscheide über Disziplinarmassnahmen anderer Organe angefochten werden.[^24]
+<sup>1</sup> Mit dem Rekurs können Disziplinarmassnahmen der obersten kantonalen Gerichte, des Bildungsrates, der Ombudsperson sowie erstinstanzliche Rekursentscheide über Disziplinarmassnahmen anderer Organe angefochten werden.
 
-<sup>2</sup> Ausgeschlossen ist der Rekurs gegen Verweise.
+<sup>2</sup> Disziplinarmassnahmen des Kirchenrates, des Synodalrates und der Kirchenpflege der Christkatholischen Kirchgemeinde können mit Rekurs angefochten werden, sofern nach der Kirchenordnung nicht die Rekurskommission zuständig ist.
+
+<sup>3</sup> Ausgeschlossen ist der Rekurs gegen Verweise.
 
 ###### § 77[^11]
-
-\* Durch das Fachhochschulgesetz vom
-
-2. April 2007 wurde der Ausdruck «des Bildungsrates» ersetzt durch die Ausdrücke «des Universitätsrates» und «des Fachhochschulrates» (
-
-OS 62, 189, 202).
 
 ###### § 78 2. Rekursgründe
 
@@ -624,28 +624,26 @@ Soweit für die personalrechtlichen Verfahren keine besonderen Bestimmungen best
 
 ## E. Das Verwaltungsgericht als einzige Instanz
 
-###### § 81 I. Zuständigkeit – 1. Streitigkeiten zwischen Körperschaften des öffentlichen Rechts
+###### § 81[^31] I. Zuständigkeit – 1. Streitigkeiten zwischen Körperschaften des öffentlichen Rechts
 
 Das Verwaltungsgericht beurteilt als einzige Instanz:
 
 - a. vermögensrechtliche Streitigkeiten aus öffentlichem Recht zwischen Gemeinden oder Gemeindeverbänden, soweit ein Gesetz deren Beurteilung nicht einer anderen Behörde überträgt;
-- b. [^39] Streitigkeiten über die Ablösung staatlicher Leistungen für kirchliche Zwecke;
-- c. Streitigkeiten über Rückgriffsansprüche von Planungs- und Werkträgern.
-- d. [^40]
+- b. Streitigkeiten über Rückgriffsansprüche von Planungs- und Werkträgern.
+- c. [^39]
 
 ###### § 82 2. Andere Streitigkeiten aus öffentlichem Recht
 
-Das Verwaltungsgericht beurteilt ferner als einzige Instanz:
+Das Verwaltungsgericht beurteilt ferner als einzige Instanz: a.[^11]
 
-- a. [^11]
 - b. vermögensrechtliche Streitigkeiten zwischen dem Inhaber einer behördlichen Konzession und der die Konzession erteilenden Körperschaft des kantonalen öffentlichen Rechtes;
-- c. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^41];
-- d. [^42] Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^41];
+- c. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^40];
+- d. [^41] Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^40];
 - e. Ansprüche des Viehbesitzers gegen öffentliche Viehversicherungskassen;
-- f. [^43]
+- f. [^42]
 - g. [^3] Streitigkeiten über Rückforderungen von im Enteignungsverfahren abgetretenen Rechten;
-- h. [^44] Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des Gemeinwesens nach dem Planungs- und Baugesetz[^45], dem Abfallgesetz[^46] und dem Einführungsgesetz zum Gewässerschutzgesetz[^47];
-- i. [^48] Streitigkeiten der Elektrizitätswerke des Kantons Zürich mit den Wiederverkäufern über die Verteilung der elektrischen Energie im Absatzgebiet sowie mit Selbstversorgern über die Abnahme überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes[^49];
+- h. [^43] Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des Gemeinwesens nach dem Planungs- und Baugesetz[^44], dem Abfallgesetz[^45] und dem Einführungsgesetz zum Gewässerschutzgesetz[^46];
+- i. [^47] Streitigkeiten der Elektrizitätswerke des Kantons Zürich mit den Wiederverkäufern über die Verteilung der elektrischen Energie im Absatzgebiet sowie mit Selbstversorgern über die Abnahme überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes[^48];
 - k. [^4] Streitigkeiten aus verwaltungsrechtlichen Verträgen.
 
 ###### § 83 II. Verfahren – 1. Klageschrift
@@ -705,15 +703,15 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^24] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-<sup>3</sup> ...[^50]
+<sup>3</sup> ...[^49]
 
-###### § 87a[^51] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 87a[^50] Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^52] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^51] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^52] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^51] gelten sinngemäss.
 
 ###### § 88 II. Sitz und Organisation
 
@@ -721,22 +719,22 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Die Ombudsperson[^24] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
 
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^53] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^54]
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^52] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^53]
 
-###### § 89[^55] III. Aufgabenbereich – 1. Grundsatz
+###### § 89[^54] III. Aufgabenbereich – 1. Grundsatz
 
 <sup>1</sup> Die Ombudsperson[^24] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
 
-<sup>2</sup> Als Behörden gelten
+<sup>2</sup> Als Behörden gelten[^31]
 
-- a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der unselbstständigen und der selbstständigen kantonalen Anstalten, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
+- a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der unselbstständigen und der selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
 - b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
 
 ###### § 90 2. Ausnahmen
 
 Der Überprüfung durch die Ombudsperson[^24] sind entzogen:
 
-- a. der Kantonsrat und die Kirchensynode;
+- a. [^31] der Kantonsrat und die Kirchensynoden;
 - b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht im Bereich der Justizverwaltung tätig sind;
 - c. andere Behörden
   - hinsichtlich Vorbereitung, Erlass, Änderung, Aufhebung und Genehmigung allgemein verbindlicher Anordnungen,
@@ -766,17 +764,17 @@ Die Ombudsperson[^24] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 - b. die Angelegenheit mit den Behörden besprechen;
 - c. nötigenfalls eine schriftliche Empfehlung zuhanden der überprüften Behörde erlassen. Sie stellt diese Empfehlung auch der vorgesetzten Verwaltungsstelle, dem Beschwerdeführer und nach ihrem Ermessen weiteren Beteiligten und andern daran interessierten kantonalen Behörden zu.
 
-###### § 94[^1] 4. Kosten
+###### § 94 4. Kosten
 
-Die Inanspruchnahme der Ombudsperson[^24] ist unentgeltlich.
+<sup>1</sup> Die Inanspruchnahme der Ombudsperson[^24] ist unentgeltlich.
 
-<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.
+<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^53]
 
-<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
+<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^53]
 
-<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.
+<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^53]
 
-###### § 94a[^54] 5. Schweigepflicht
+###### § 94a[^53] 5. Schweigepflicht
 
 <sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 21 StPO[^17].
 
@@ -793,17 +791,15 @@ Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften früherer Gese
 
 ###### § 96 2. Gesetz über die Streitigkeiten im Verwaltungsfach und über die Konflikte
 
-Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom
-
--
+Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom 23. Juni 1831 werden aufgehoben.
 
 ###### § 97 3. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^56]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^55]
 
 ###### § 98 4. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^56]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^55]
 
 ###### § 99 5. Steuergesetze
 
@@ -813,7 +809,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 6. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^56]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^55]
 
 ###### § 101 II. Übergangsbestimmungen – 1. Anhängige Verfahren
 
@@ -873,34 +869,35 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^28]: LS 175.21.
 [^29]: LS 175.252.
 [^30]: Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^31]: Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft seit 1. Januar 2009.
-[^32]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar 2006.
-[^33]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^34]: §§ 133 ff. der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
-[^35]: Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57, 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
-[^36]: §§ 95–103 und 121–200 des Gerichtsverfassungsgesetzes vom 13. Juni 1976 (LS 211.1).
-[^37]: LS 631.1; LS 632.1.
-[^38]: Fassung gemäss G vom 29. November 1998 (OS 55, 71). In Kraft seit 1. Juli 1999 (OS 55, 231).
-[^39]: Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49, 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
-[^40]: Aufgehoben durch EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
-[^41]: SR 721.80.
-[^42]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^43]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^44]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
-[^45]: LS 700.1.
-[^46]: LS 712.1.
-[^47]: LS 711.1.
-[^48]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
-[^49]: LS 732.1.
-[^50]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^51]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^52]: LS 611.
-[^53]: LS 101.
-[^54]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^55]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^56]: Text siehe OS 40, 566 ff.
-[^57]: LS 413.30.
+[^31]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^32]: Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft seit 1. Januar 2009.
+[^33]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar 2006.
+[^34]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^35]: §§ 133 ff. der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
+[^36]: Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57, 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
+[^37]: §§ 95–103 und 121–200 des Gerichtsverfassungsgesetzes vom 13. Juni 1976 (LS 211.1).
+[^38]: LS 631.1; LS 632.1.
+[^39]: Aufgehoben durch EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^40]: SR 721.80.
+[^41]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^42]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^43]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
+[^44]: LS 700.1.
+[^45]: LS 712.1.
+[^46]: LS 711.1.
+[^47]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
+[^48]: LS 732.1.
+[^49]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^50]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^51]: LS 611.
+[^52]: LS 101.
+[^53]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^54]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^55]: Text siehe OS 40, 566 ff.
+[^56]: LS 413.30.
+[^57]: Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49, 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
 [^58]: Eingefügt durch G Aufgabenteilung und Lastenausgleich (Trägerschaft der Berufsschulen) vom 2. Dezember 1984 (OS 49, 232). In Kraft seit 1. Januar 1986 (OS 49, 404).
 [^59]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^60]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
-[^61]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
+[^60]: Fassung gemäss G vom 29. November 1998 (OS 55, 71). In Kraft seit 1. Juli 1999 (OS 55, 231).
+[^61]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
+[^62]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
