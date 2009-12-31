@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/123511/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/123514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ beschliesst:
 1. Teil: Regierungsrat
 1. Abschnitt: Aufgaben
 A. Planung und Steuerung
-§ 1. 1 Die Richtlinien der Regierungspolitik geben Auskunft über: Richtlinien der
-Regierungsa. die langfristigen Ziele des Kantons,
+§ 1. 1 Die Richtlinien der Regierungspolitik geben Auskunft über: Richtlinien
+der Regierungsa. die langfristigen Ziele des Kantons,
 politik
 b. die Legislaturziele des Regierungsrates,
 a. Inhalt
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 1
 
@@ -140,7 +140,7 @@ des laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 3
 
@@ -152,10 +152,12 @@ Weitere
 Planungen
 a. Vorbereitung
 
-§ 11. Die Direktionen bereiten die Planungen ihrer Politikbereiche vor.
+§ 11. Die Direktionen bereiten die Planungen ihrer Politikbereiche
+vor.
 
 b. Ausrichtung
-und Koordination
+und
+Koordination
 
 § 12. 1 Planungen, die den Legislaturzielen nachgeordnet sind,
 werden auf diese inhaltlich ausgerichtet. Andere Planungen werden
@@ -235,7 +237,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 5
 
@@ -326,7 +328,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 7
 
@@ -413,7 +415,7 @@ d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 9
 
@@ -475,9 +477,7 @@ VOG RR
 C. Vorbereitung von Geschäften
 § 37. 1 Die Staatskanzlei weist Eingaben an den Regierungsrat Geschäftsden Direktionen und der Staatskanzlei zur Antragstellung an den zuweisung
 Regierungsrat oder zur direkten Erledigung zu.
-2 Bei Geschäften, die in den Zuständigkeitsbereich mehrerer
-Direktionen fallen, bezeichnet die Staatskanzlei die federführende
-Direktion. Diese koordiniert die Bearbeitung.
+2 Bei Geschäften, die in den Zuständigkeitsbereich mehrerer Direktionen fallen, bezeichnet die Staatskanzlei die federführende Direktion. Diese koordiniert die Bearbeitung.
 § 38. 1 Der Regierungsrat richtet seine laufenden Regierungs- Übereinstimgeschäfte an den Richtlinien der Regierungspolitik aus. Die Direktio- mung mit der
 Planung
 nen und die Staatskanzlei beachten diese bei der Antragstellung.
@@ -504,7 +504,7 @@ Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 11
 
@@ -531,11 +531,11 @@ Stelle verantwortlich.
 die zweitletzte Sitzung vor Fristablauf traktandiert werden können.
 
 Einreichung
-und Traktandierung
+und
+Traktandierung
 
-§ 44. 1 Anträge, die bis Dienstagmittag einer Woche bei der
-Staatskanzlei eingereicht oder angemeldet werden, werden für die
-Sitzung der Folgewoche traktandiert.
+§ 44. 1 Anträge, die bis Dienstagmittag einer Woche bei der Staatskanzlei eingereicht oder angemeldet werden, werden für die Sitzung
+der Folgewoche traktandiert.
 2 Anträge zu angemeldeten Geschäften sind der Staatskanzlei mit
 den Akten einzureichen:
 a. bei Besonderen Geschäften bis Mittwochabend,
@@ -547,8 +547,11 @@ wesentlichen Akten bei. Die Staatskanzlei legt diese auf.
 
 Antragsverteilung
 
-§ 45. 1 Die Direktionen und die Staatskanzlei stellen ihre Anträge zu Summarischen und Besonderen Geschäften sowie die Unterlagen zu Schwerpunktthemen in Kopie den anderen Regierungsmitgliedern zu. Anträgen zu Besonderen Geschäften sind Kopien der
-wichtigsten Akten beizulegen.
+§ 45. 1 Die Direktionen und die Staatskanzlei stellen ihre Anträge
+zu Summarischen und Besonderen Geschäften sowie die Unterlagen
+zu Schwerpunktthemen in Kopie den anderen Regierungsmitgliedern
+zu. Anträgen zu Besonderen Geschäften sind Kopien der wichtigsten
+Akten beizulegen.
 2 Die Direktionen und die Staatskanzlei stellen ihre Anträge in die
 entsprechende Datenbank des Regierungsrates ein.
 
@@ -599,7 +602,7 @@ besondere Vollmachten erteilen.
 Beschlüssen
 oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 13
 
@@ -701,7 +704,7 @@ der Mittel von Fonds.
 weiteren, in Anhang 2 dieser Verordnung bezeichneten Verwaltungseinheiten gegliedert.
 2 Änderungen der Gliederung einer Direktion, welche die Verwaltungseinheiten mit Amtsstruktur betreffen, beschliesst der Regierungsrat.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 15
 
@@ -730,8 +733,7 @@ e.5 Grundsätze der Information und Kommunikation der Direktionen, einschliessli
 Regelungen.
 2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
-Globalbudget mittels Leistungsaufträgen auf einen oder mehrere
-nachgeordnete Leistungserbringer aufteilen.
+Globalbudget mittels Leistungsaufträgen auf einen oder mehrere nachgeordnete Leistungserbringer aufteilen.
 
 Generalsekretärin oder
 Generalsekretär
@@ -794,7 +796,7 @@ gegenüber ihren Vorgesetzten für die Führung der ihnen unterstellten
 Einheiten sowie für die Erfüllung der diesen übertragenen Aufgaben
 verantwortlich.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 17
 
@@ -808,8 +810,8 @@ Unterschriftsberechtigung.
 und die Nachvollziehbarkeit des Verwaltungshandelns sicher.
 
 3. Teil: Koordinationsorgane der Direktionen
-Konferenz der
-Generalsekretärinnen
+Konferenz
+der Generalsekretärinnen
 und -sekretäre
 a. Zusammensetzung
 
@@ -861,8 +863,8 @@ Stand des Vollzugs.
 fest, setzt sie den betreffenden Stellen eine angemessene Nachfrist an.
 Nach deren unbenütztem Ablauf stellt die Staatsschreiberin oder der
 Staatsschreiber dem Regierungsrat Antrag zum weiteren Vorgehen.
-§ 72. 1 Das Controlling-Forum wird von der Staatsschreiberin Controllingoder dem Staatsschreiber geleitet und setzt sich aus folgenden Mit- Forum
-a. Zusammengliedern zusammen:
+§ 72. 1 Das Controlling-Forum wird von der Staatsschreiberin oder Controllingdem Staatsschreiber geleitet und setzt sich aus folgenden Mitgliedern Forum
+a. Zusammenzusammen:
 setzung
 a. je eine Vertretung der Controllingdienste des Regierungsrates,
 b. eine Controllerin oder ein Controller aus jeder Direktion des
@@ -878,7 +880,7 @@ Staatskanzlei zusammen, die mit Fragen der Aussenbeziehungen ver- Aussenbeziehun
 traut ist. Die Vertreterin oder der Vertreter der Staatskanzlei leitet das
 Gremium.
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 19
 
@@ -927,6 +929,10 @@ LS 170.4.
 4 LS 172.1.
 5 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
+6 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
+Kraft seit 1. Januar 2010.
+7 Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In
+Kraft seit 1. Januar 2010.
 2
 
 20
@@ -968,7 +974,7 @@ unter Vorbehalt der Zuständigkeit anderer Direktionen
 25. Enteignungsrecht
 26. Rechtsetzungstechnik
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 21
 
@@ -1050,7 +1056,7 @@ E. Gesundheitsdirektion
 8. Lebensmittelkontrolle
 9. Veterinärwesen, Viehhandel, Tierseuchen und Tierschutz
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 23
 
@@ -1107,7 +1113,7 @@ VOG RR
 25. Fischerei und Jagd
 26. Lärmschutz
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 25
 
@@ -1179,23 +1185,22 @@ c. Verkehr und Infrastruktur Strasse
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 27
 
 172.11
-5. Gesundheitsdirektion
+5. Gesundheitsdirektion6
 5.1 Verwaltungseinheiten mit Amtsstruktur
 a. Psychiatrische Universitätsklinik Zürich
 b. Psychiatriezentrum Rheinau
-c. Psychiatrie-Zentrum Hard
-d. Integrierte Psychiatrie Winterthur
-e. Kinder- und Jugendpsychiatrischer Dienst
-f. Zentralwäscherei Zürich
-g. Kantonsapotheke
-h. Kantonale Heilmittelkontrolle
-i. Kantonales Laboratorium
-j. Veterinäramt
+c. Integrierte Psychiatrie Winterthur
+d. Kinder- und Jugendpsychiatrischer Dienst
+e. Zentralwäscherei Zürich
+f. Kantonsapotheke
+g. Kantonale Heilmittelkontrolle
+h. Kantonales Laboratorium
+i. Veterinäramt
 6. Bildungsdirektion
 6.1 Verwaltungseinheiten mit Amtsstruktur
 a. Volksschulamt
@@ -1260,13 +1265,13 @@ Anordnungen betreffend die Erwerbstätigkeit
 kontrollpflichtiger Ausländer.
 Gesamter Aufgabenbereich.
 
-5. Gesundheitsdirektion
+5. Gesundheitsdirektion6
 5.1 Veterinäramt
 
 5.2 Kantonales Laboratorium
 5.3 Kantonsapotheke
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 Gesamter Aufgabenbereich, ausgenommen
 Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Tierärztin oder
@@ -1285,7 +1290,7 @@ Verwaltungseinheit
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
-5.4
+5.4 Heilmittelkontrolle
 
 Gesamter Aufgabenbereich, ausgenommen
 Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Apothekerin,
@@ -1293,26 +1298,20 @@ Apotheker, Drogistin, Drogist, Augenoptikerin
 oder Augenoptiker.
 Gesamter Aufgabenbereich.
 
-Heilmittelkontrolle
-
-5.5
-
-Psychiatrische Universitätsklinik
+5.5 Psychiatrische Universitätsklinik
 Zürich
 5.6 Psychiatriezentrum Rheinau
-5.7 Psychiatrie-Zentrum Hard
-5.8 Integrierte Psychiatrie Winterthur
-5.9 Kinder- und Jugendpsychiatrischer
+5.7 Integrierte Psychiatrie Winterthur
+5.8 Kinder- und Jugendpsychiatrischer
 Dienst
-5.10 Zentralwäscherei Zürich
+5.9 Zentralwäscherei Zürich
 
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
-Gesamter Aufgabenbereich.
 
-6. Bildungsdirektion
+6. Bildungsdirektion7
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
@@ -1320,22 +1319,43 @@ Gesamter Aufgabenbereich.
 
 6.4 Amt für Jugend und Berufsberatung
 
+30
+
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Anordnungen betreffend Lohneinstufung,
-Urlaub, Entlassung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen.
-Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999,
-ausgenommen Anordnungen gemäss
-§§ 3 Abs. 1 und 4, 10, 14 Abs. 2 und 20.
+Urlaub, Entlastung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen.
+a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1,
+10, 14 Abs. 2 und 20,
+b. Anordnungen beim Vollzug von § 12
+des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999,
+c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005,
+d. Anordnungen im Zusammenhang mit der
+Aufsicht über die Privatschulen und den
+Privatunterricht gestützt auf § 70 VSG,
+e. Anerkennung von Kursen in heimatlicher
+Sprache und Kultur gestützt auf § 15 VSG,
+f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt
+auf § 62 Abs. 3 VSG,
+g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG.
 a. Ausrichtung und Rückforderung von
 Ausbildungsbeiträgen,
 b. Aufsicht über die Adoptionsvermittlung.
 
+VOG RR
+Verwaltungseinheit
+
+172.11
+Sachbereiche mit Entscheidungskompetenz
+im eigenen Namen
+
 7. Baudirektion
 7.1 Amt für Landschaft und Natur
 
-30
+1. 1. 10 - 67
 
 Gesamter Aufgabenbereich, ausgenommen
 Erlasse von Schutzanordnungen im Bereich
 Naturschutz, Entscheide über Einsprachen im
 landwirtschaftlichen Pachtrecht sowie Festsetzung von Waldentwicklungsplänen.
+
+31
