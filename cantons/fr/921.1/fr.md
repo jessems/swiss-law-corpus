@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26735/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/26738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -946,13 +946,16 @@ conformément au code de procédure et de juridiction administrative.
 2 Toutefois, les décisions du Service prises en application des articles 28 al.
 1, 31, 32 al. 1 et 45 de la présente loi sont sujettes à recours au Tribunal
 cantonal.
-
+3 La Direction a qualité pour recourir contre les décisions des préfets et des
+communes prises en application de la loi sur l’aménagement du territoire et
 21
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+les constructions, relativement aux forêts et à la protection contre les
+catastrophes naturelles.
 CHAPITRE 9
 Dispositions pénales
 Art. 77
@@ -989,16 +992,17 @@ l’obligation de dénoncer est passible des sanctions prévues à l’article 1
 du code de procédure pénale.
 2 Toutes les personnes auxquelles la législation confère des attributions de
 police doivent le seconder dans sa tâche.
-Art. 80
-Contraventions commises dans la gestion d’une entreprise
-1 Lorsqu’une contravention cantonale est commise dans la gestion d’une
-personne morale, d’une société de personnes, d’une entreprise individuelle
+
 22
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+Art. 80
+Contraventions commises dans la gestion d’une entreprise
+1 Lorsqu’une contravention cantonale est commise dans la gestion d’une
+personne morale, d’une société de personnes, d’une entreprise individuelle
 ou dans le cadre de la gestion d’une collectivité ou d’un établissement de
 droit public, les dispositions pénales s’appliquent à la personne physique
 qui a ou aurait dû agir en son nom.
@@ -1032,15 +1036,16 @@ c) suppression et assainissement des décharges illégales en forêt (art. 33
 et 34) : cinq ans ;
 d) mise en œuvre de la formation des travailleurs et travailleuses
 forestiers (art. 61 al. 2) : trois ans.
-Art. 83a d) Répartition des tâches entre la Confédération et les cantons
-1 Les prestations financières formellement garanties par l’Etat avant
-l’entrée en vigueur de la nouvelle répartition des tâches entre la
+
 23
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+Art. 83a d) Répartition des tâches entre la Confédération et les cantons
+1 Les prestations financières formellement garanties par l’Etat avant
+l’entrée en vigueur de la nouvelle répartition des tâches entre la
 Confédération et les cantons ne sont fournies que si le décompte final
 relatif au projet réalisé est présenté jusqu’au 31 décembre 2010.
 2 Les prestations financières garanties par l’Etat dans le cadre de la
@@ -1076,17 +1081,18 @@ d) Loi sur les impôts communaux
 La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est
 modifiée comme il suit :
 ...
-Art. 89
-e) Loi sur l’aménagement du territoire et les constructions
-La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
-(RSF 710.1) est modifiée comme il suit :
-...
+
 24
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+Art. 89
+e) Loi sur l’aménagement du territoire et les constructions
+La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
+(RSF 710.1) est modifiée comme il suit :
+...
 Art. 90
 f) Loi sur les routes
 La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée
@@ -1119,3 +1125,9 @@ Département fédéral de l’environnement, des transports, de l’énergie et 
 la communication le 13.7.1999.
 
 25
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
+26

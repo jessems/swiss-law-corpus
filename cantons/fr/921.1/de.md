@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26735/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/26738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -533,7 +533,6 @@ von Wald nach Massgabe des Bundesrechts bewilligen.
 3 Die Gesetzgebung über das bäuerliche Bodenrecht bleibt vorbehalten.
 2. ABSCHNITT
 Forstliche Planung
-
 Art. 46
 Zweck und Elemente
 1 Die forstliche Planung hat zum Zweck, die Entwicklungs- und
@@ -996,6 +995,10 @@ angefochten werden.
 2 Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses
 Gesetzes getroffenen Entscheide des Amtes können mit Beschwerde an das
 Kantonsgericht angefochten werden.
+3 Die Direktion ist befugt, gegen Entscheide der Oberamtspersonen und
+der Gemeinden bezüglich Wälder und des Schutzes vor Naturereignissen,
+die in Anwendung des Raumplanungs- und Baugesetzes getroffen wurden,
+Beschwerde zu erheben.
 
 22
 
@@ -1176,3 +1179,9 @@ Eidgenössischen Departement für Umwelt, Verkehr, Energie und
 Kommunikation am 13.7.1999 genehmigt worden.
 
 26
+
+Wald und Schutz vor Naturereignissen – G
+
+921.1
+
+27
