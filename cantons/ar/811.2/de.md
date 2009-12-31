@@ -3,62 +3,48 @@ jurisdiction: "AR"
 number: "811.2"
 title: "Verordnung zur Einführung der eidgenössischen Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/187052/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/187051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1931"
 format: "pdf"
 ---
 
-912627
+1151
 
 Ausserrhodische Gesetzessammlung
 
 811.2
 
 Verordnung
-zur Einführung der eidgenössischen Verordnung vom 3. Juli 2002 über die Einschränkung
-der Zulassung von Leistungserbringern zur
-Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-Änderung vom 28. Juni 2005
+zur Einführung der eidgenössischen Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern
+zur Tätigkeit zu Lasten der obligatorischen
+Krankenpflegeversicherung
+Änderung vom 16. Februar 2010
 Der Regierungsrat von Appenzell Ausserrhoden
 beschliesst:
 I.
 Die Verordnung vom 29. Oktober 2002 zur Einführung der eidgenössischen
-Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung wird wie folgt geändert:
-Art. 4
-
-Ausnahmen
-
-Bei Ärztinnen und Ärzten kann das Departement Gesundheit im begründeten Einzelfall Ausnahmen von der Einschränkung der Tätigkeit zu Lasten der
-obligatorischen Krankenpflegeversicherung bewilligen.
-
+Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von
+Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Kranken1)
+pflegeversicherung wird wie folgt geändert:
+Art. 1
 1
 
-(Abs. 2 unverändert)
-Die Bewilligung nach Abs. 2 lit. a und b kann an zwei Personen im Jobsharing
-erteilt werden, sofern insgesamt nicht mehr Leistungen zu Lasten der Krankenpflegegrundversicherung erbracht werden, wie wenn eine vollzeittätige Einzelperson eine Bewilligung erhalten hätte.
+Die Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversi2)
+cherung (Zulassungsstopp) gilt nach Massgabe der Bundesgesetzgebung
+für Ärztinnen und Ärzte.
+2
 
-3
-
-811.2
-
-Einschränkung der Zulassung von Leistungserbringern
-in der obligatorischen Krankenpflegeversicherung
-
-Art. 4a
-
-Frist für den Verfall der Zulassung
-
-912
-
-Die Verfallsfrist nach Art. 3a Abs. 1 der eidgenössischen Verordnung über die
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten
-der obligatorischen Krankenpflegeversicherung vom 3. Juli 20021) beträgt ein
-Jahr.
-
+Sie gilt nicht für:
+a) Zahnärztinnen und Zahnärzte;
+b) Apothekerinnen und Apotheker;
+c) die Tätigkeit in Spitalambulatorien.
 II.
-Diese Änderung tritt am 1. Juli 2005 in Kraft.
-
+Diese Änderung tritt am 1. Januar 2010 in Kraft.
 1)
+2)
 
-SR 832.103
+bGS 811.2
+VEZL (SR 832.103)
+
+1
