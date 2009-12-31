@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.6"
 title: "Spesenverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/80274/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/80277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16231"
 format: "pdf"
 ---
@@ -92,56 +92,61 @@ Zwecke verwendet.
 Privatfahrzeuge
 a) Kilometerentschädigung
 1. Personenwagen
-Art. 10.
-1 Die Vergütung für die Benützung von Personenwagen beträgt:
-WagenKlasse
+Art. 10.3
+1
+Die Vergütung für die Benützung des eigenen Personenwagens beträgt:
+Ansätze je km und Kalenderjahr
+1 bis 5000 5001 bis 10 000 über 10 000
+Rp.
+Rp.
+Rp.
+
+Wagen- Klasse
+
 I
 II
 
-bis 1590 cm³
-Hubraum
-über 1590 cm³
-Hubraum
+bis 1590 cm³ Hubraum
+über 1590 cm³ Hubraum
 
-Ansätze je km und Kalenderjahr
-1 bis 5000 km 5001 bis 10 000 km über 10 000 km
-Rp.
-Rp.
-Rp.
 58
-48
-41
 78
 
+48
 65
 
+41
 56
+
+2
+
+Die Leiterinnen und Leiter der Ämter, Anstalten und Generalsekretariate
+können Mitarbeitenden im Einvernehmen mit dem Personalamt einen
+Zuschlag von fünf Rappen je Kilometer ausrichten, wenn deren
+Personenwagen vorwiegend unter besonders schwierigen Verhältnissen
+eingesetzt werden.
 
 2. Kleinfahrzeuge
 Art. 11.
-1
-Die Vergütung für die Benützung von Kleinfahrzeugen beträgt:
+1 Die Vergütung für die Benützung von Kleinfahrzeugen beträgt:
 a) für Motorfahrräder 20 Rp./km;
 b) für Motorräder und Roller 30 Rp./km.
 
 b) Vergütung von Unfallschäden
 Art. 12.
-1
-Die Kilometerentschädigung gilt die Kosten für eine private
+1 Die Kilometerentschädigung gilt die Kosten für eine private
 Kaskoversicherung anteilmässig ab.
 
 IV. Andere Auslagen
 Voraussetzung
 Art. 13.
-1
-Andere Auslagen werden entschädigt, soweit sie durch Belege
+1 Andere Auslagen werden entschädigt, soweit sie durch Belege
 nachgewiesen sind.
 
 V. Zuständigkeiten
 Spesenabrechnung
 Art. 14.
-1
-Die Leiterinnen und Leiter der Ämter, Anstalten und Generalsekretariate
+1 Die Leiterinnen und Leiter der Ämter, Anstalten und Generalsekretariate
 überprüfen und visieren die Spesenabrechnungen.
 2
 Die Spesenabrechnungen der Leiterinnen und Leiter der Ämter und
@@ -151,25 +156,24 @@ Departementsvorsteherin und den Departementsvorsteher überprüft und
 visiert.
 Delegation
 Art. 15.
-1 Die Kompetenzen nach Art. 2, Art. 5 Abs. 1 sowie Art. 14 Abs. 1 dieses
+1
+Die Kompetenzen nach Art. 2, Art. 5 Abs. 1 sowie Art. 14 Abs. 1 dieses
 Erlasses können den Abteilungen delegiert werden.
-2
-Die Kompetenzen nach Art. 14 Abs. 2 dieses Erlasses können einem
+2 Die Kompetenzen nach Art. 14 Abs. 2 dieses Erlasses können einem
 geeigneten Dienst im Departement delegiert werden.
 
 VI. Schlussbestimmungen
-
 Aufhebung bisherigen Rechts
 Art. 16.
 1 Die Verordnung über die Spesenvergütungen an das Staatspersonal vom
-21. November 1972 3 wird aufgehoben.
+21. November 1972 4 wird aufgehoben.
 Änderung bisherigen Rechts
 Art. 17.
 Die Verordnung über die Vergütungen an Kommissionen und Experten der
-staatlichen Verwaltung vom 10. Februar 1970 4 wird wie folgt geändert:
+staatlichen Verwaltung vom 10. Februar 1970 5 wird wie folgt geändert:
 b) private Fahrzeuge
 
-Art. 7.5
+Art. 7.
 1
 Die Vergütung für die Benützung des eigenen Autos richtet
 sich nach der Spesenverordnung.
@@ -186,27 +190,18 @@ billiger ausgeführt werden könnten, werden nur die Kosten der
 Benützung des öffentlichen Verkehrsmittels vergütet.
 b) Mahlzeitenvergütungen
 
-Art. 10.6
-1 Die Mahlzeitenvergütung richtet sich nach der
+Art. 10.
+1
+Die Mahlzeitenvergütung richtet sich nach der
 Spesenverordnung vom 6. Dezember 2004.
 Vollzugsbeginn
 Art. 18.
-1 Diese Verordnung wird ab 1. Januar 2005 angewendet.
-Der Präsident der Regierung:
-Dr. Josef Keller
-Der Staatssekretär:
-lic. iur. Martin Gehrer
-
 1
-2
-3
-4
-5
-6
+Diese Verordnung wird ab 1. Januar 2005 angewendet.
 
-In Vollzug ab 1. Januar 2005.
-sGS 143.20.
-nGS 29-47 (sGS 143.6).
-sGS 145.1.
-Geändert durch SpesV (sGS 143.6).
-Geändert durch SpesV (sGS 143.6).
+1 nGS 40-3. In Vollzug ab 1. Januar 2005. Geändert durch Nachtrag vom
+10. November 2009, nGS 45-3.
+2 sGS 143.20.
+3 Fassung gemäss Nachtrag.
+4 nGS 29-47 (sGS 143.6).
+5 sGS 145.1.
