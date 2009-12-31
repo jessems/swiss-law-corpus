@@ -5,30 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA)"
 short: "BSDA"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20080801-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über Fürsorgeleistungen an Auslandschweizer
+über Sozialhilfe und Darlehen an
+Schweizer Staatsangehörige im Ausland
 
 852.1
 
-vom 21. März 1973 (Stand am 1. August 2008)
+(BSDA)1
+vom 21. März 1973 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 45bis der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 6. September 19723,
+gestützt auf die Artikel 40 und 54 der Bundesverfassung2,3
+nach Einsicht in eine Botschaft des Bundesrates vom 6. September 19724,
 beschliesst:
 
+1. Kapitel: Sozialhilfeleistungen an Auslandschweizer5
 1. Abschnitt: Geltungsbereich
 Art. 1
 
 Im Allgemeinen
 
 Der Bund gewährt im Rahmen dieses Gesetzes Auslandschweizern, die sich in einer
-Notlage befinden, Fürsorgeleistungen.
+Notlage befinden, Sozialhilfeleistungen6.
 Art. 2
 
 Begriff des Auslandschweizers
@@ -43,7 +46,32 @@ Unterstützung bei Heimkehr
 
 haben, nach ihrer Rückkehr in die Schweiz unterstützt werden, so übernimmt der
 Bund die Kosten längstens für drei Monate, vom Tage der Rückkehr an gerechnet.
-Die Fürsorgeleistungen richten sich in diesem Falle nach den Bestimmungen des
+AS 1975 498
+1
+Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
+2
+SR 101
+3
+Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
+4
+BBl 1972 II 548
+5
+Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
+6
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551). Diese Änd wurde
+im ganzen Text vorgenommen.
+
+1
+
+852.1
+
+Fürsorge
+
+Die Sozialhilfeleistungen richten sich in diesem Falle nach den Bestimmungen des
 Aufenthaltskantons.
 2 Diese Bestimmung findet keine Anwendung auf Personen, die zur Zeit ihrer Rück-
 
@@ -52,35 +80,20 @@ Art. 4
 
 Vorbeugende Massnahmen
 
-1 Der Bund kann in besondern Fällen Massnahmen treffen oder unterstützen, die
+1 Der Bund kann in besonderen Fällen Massnahmen treffen oder unterstützen, die
 
 geeignet sind, Auslandschweizer vor drohender Not zu schützen.
 2 Er kann Organisationen, die Auslandschweizern Hilfe gewähren, fördern und ihnen
 
 insbesondere Beiträge leisten.
-AS 1973 1976
-1
-[BS 1 3; AS 1966 1672]. Der genannten Bestimmung entspricht heute Art. 40 der BV
-vom 18. April 1999 (SR 101).
-2
-Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235.2).
-3
-BBl 1972 II 548
 
-1
-
-852.1
-
-Auslandschweizer
-
-2. Abschnitt: Voraussetzungen der Fürsorgeleistungen
+2. Abschnitt: Voraussetzungen der Sozialhilfeleistungen
 Art. 5
 
 Grundsatz
 
-Fürsorgeleistungen werden nur Auslandschweizern gewährt, die ihren Lebensunterhalt nicht hinreichend aus eigenen Kräften und Mitteln, Beiträgen von privater Seite
-oder Hilfeleistungen des Aufenthaltsstaates bestreiten können.
+Sozialhilfeleistungen werden nur Auslandschweizern gewährt, die ihren Lebensunterhalt nicht hinreichend aus eigenen Kräften und Mitteln, Beiträgen von privater
+Seite oder Hilfeleistungen des Aufenthaltsstaates bestreiten können.
 Art. 6
 
 Doppelbürger
@@ -89,9 +102,16 @@ Doppelbürger, deren ausländisches Bürgerrecht vorherrscht, werden in der Rege
 nicht unterstützt.
 Art. 7
 
-Ausschlusssgründe
+Ausschlussgründe
 
-Die Fürsorge kann abgelehnt oder entzogen werden, wenn der Gesuchsteller
+Die Sozialhilfe7 kann abgelehnt oder entzogen werden, wenn der Gesuchsteller
+
+7
+
+8
+
+2
+
 a.
 
 schweizerische öffentliche Interessen schwer geschädigt hat;
@@ -103,7 +123,7 @@ erwirkt oder zu erwirken versucht;
 
 c.
 
-sich weigert, den Fürsorgeorganen über seine persönlichen Verhältnisse
+sich weigert, den Sozialhilfeorganen8 über seine persönlichen Verhältnisse
 Auskunft zu erteilen oder sie zur Einholung von Auskünften zu ermächtigen;
 
 d.
@@ -118,37 +138,40 @@ das ihm Zumutbare, um seine Lage zu verbessern, offensichtlich unterlässt;
 f.
 
 Unterstützungen missbräuchlich verwendet.
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551). Diese Änd. wurde
+im ganzen Text vorgenommen.
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
 
-3. Abschnitt: Fürsorgeleistungen
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
+
+852.1
+
+3. Abschnitt: Sozialhilfeleistungen
 Art. 8
 
 Art und Mass
 
-1 Art und Mass der Fürsorge richten sich nach den besondern Verhältnissen des
+1 Art und Mass der Sozialhilfe richten sich nach den besonderen Verhältnissen des
 
 Aufenthaltsstaates, unter Berücksichtigung der notwendigen Lebensbedürfnisse
 eines sich dort aufhaltenden Schweizers.
 2 Unter Wahrung dieses Grundsatzes können Auslandschweizern, die vom Aufent-
 
-haltsstaat Fürsorgeleistungen beziehen, zusätzliche Beihilfen gewährt werden.
+haltsstaat Sozialhilfeleistungen beziehen, zusätzliche Beihilfen gewährt werden.
 Art. 9
 
 Bedingungen und Auflagen
 
-Fürsorgeleistungen können mit Bedingungen und Auflagen verbunden werden.
+Sozialhilfeleistungen können mit Bedingungen und Auflagen verbunden werden.
 Art. 10
 
 Abtretung und Verpfändung
 
 Zugesicherte Unterstützungen dürfen weder abgetreten noch verpfändet werden.
 Jede Abtretung oder Verpfändung ist nichtig.
-2
-
-Fürsorgeleistungen – BG
-
 Art. 11
-
-852.1
 
 Heimkehr
 
@@ -172,12 +195,20 @@ Art. 13
 
 Anmeldung
 
-1 Wer eine Fürsorgeleistung des Bundes im Ausland beansprucht, hat sich an die für
+1 Wer eine Sozialhilfeleistung des Bundes im Ausland beansprucht, hat sich an die
 
-ihn zuständige schweizerische diplomatische oder konsularische Vertretung zu wenden.
+für ihn zuständige schweizerische diplomatische oder konsularische Vertretung zu
+wenden.
+
+3
+
+852.1
+
+Fürsorge
+
 2 Die schweizerische Vertretung prüft und ergänzt das Gesuch und überweist es mit
 
-Bericht und Antrag dem Bundesamt für Justiz4 des Eidgenössischen Justiz- und
+Bericht und Antrag dem Bundesamt für Justiz9 des Eidgenössischen Justiz- und
 Polizeidepartements (Bundesamt).
 Art. 14
 
@@ -203,19 +234,7 @@ Mitwirkung der Hilfsvereine
 
 Die schweizerischen Hilfsvereine im Ausland können von den schweizerischen
 Vertretungen zur Mitarbeit herangezogen werden.
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Erlass vorgenommen.
-
-3
-
-852.1
 Art. 16
-
-Auslandschweizer
 
 Betreuung nach Heimkehr
 
@@ -228,14 +247,30 @@ Amtshilfe
 
 Die Amtsstellen des Bundes, der Kantone und Gemeinden sind verpflichtet, bei der
 Abklärung der Verhältnisse unentgeltlich mitzuwirken.
-Art. 17a5
+Art. 17a10
 
 Datenbearbeitung
 
 Zur Prüfung von Gesuchen führen die in Artikel 13 Absatz 2 genannten Behörden
 eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Datensammlung kann Angaben über die Vermögens- und Einkommensverhältnisse sowie
-besonders schützenswerte Daten über Fürsorgeleistungen und über die Gesundheit
+besonders schützenswerte Daten über Sozialhilfeleistungen und über die Gesundheit
 enthalten.
+
+9
+
+10
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
+Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
+Personendaten im EDA, in Kraft seit 1. Sept. 2000 (SR 235.2).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
+
+852.1
 
 5. Abschnitt: Unterhalts- und Verwandtenbeiträge; Rückerstattung
 Art. 18
@@ -253,7 +288,7 @@ Rückerstattung
 bedarf und ein angemessener Lebensunterhalt für ihn und seine Familie gesichert ist.
 2 Unterstützungen, die jemand vor seiner Mündigkeit oder für seine Ausbildung über
 
-diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.6
+diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.11
 3 Wer eine Unterstützung für sich oder einen andern wissentlich durch unwahre oder
 
 unvollständige Angaben erwirkt hat, ist in allen Fällen zur Rückerstattung verpflichtet.
@@ -263,26 +298,11 @@ pflichtet, soweit sie aus dem Nachlass bereichert werden.
 5 Über die Rückerstattung entscheidet das Bundesamt. Es kann ganz oder teilweise
 
 auf die Rückerstattung verzichten, sofern es die Umstände rechtfertigen.
-
-5
-6
-
-4
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit 1. Sept. 2000 (SR 235.2).
-Fassung gemäss Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-
-Fürsorgeleistungen – BG
-
 Art. 20
-
-852.1
 
 Befristung und Unverzinslichkeit
 
-Eine Fürsorgeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch das Bundesamt
+Eine Sozialhilfeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch das Bundesamt
 festgesetzt worden ist. Rückerstattungsforderungen sind unverzinslich.
 
 6. Abschnitt: Kostenverteilung
@@ -294,18 +314,85 @@ stützungen.
 
 Schweiz zurückfordern kann, sind durch das zuständige Gemeinwesen des Heimatkantons zu tragen.
 
+11
+
+Fassung gemäss Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
+(AS 1995 1126 1131; BBl 1993 I 1169).
+
+5
+
+852.1
+
+Fürsorge
+
 7. Abschnitt: Beschwerde
-Art. 227
+Art. 2212
 Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
 Bundesamt.
 
-8. Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 238
+2. Kapitel:13
+Darlehen an vorübergehend im Ausland weilende Schweizer
+Staatsangehörige in Not
+Art. 22a
+
+Geltungsbereich
+
+Unterstützung nach diesem Kapitel erhalten Schweizer Staatsangehörige, anerkannte
+Flüchtlinge und Staatenlose mit Wohnsitz in der Schweiz, die sich weniger als drei
+Monate im Ausland aufhalten.
+Art. 22b
+
+Voraussetzungen
+
+1 Der Bund kann im Rahmen der bewilligten Kredite in Not geratenen Personen
+
+zinslose Darlehen (Vorschüsse) gewähren.
+2 Die Gewährung von Vorschüssen ist möglich:
+
+a.
+
+für die Finanzierung der Heimreise in die Schweiz;
+
+b.
+
+als Überbrückungshilfe;
+
+c.
+
+für Spital- und Arztkosten.
+
+3. Kapitel: Schlussbestimmungen14
+Art. 2315
 Art. 24
 
 Ausserordentliche Hilfeleistungen
 
-1 ...9
+1 ...16
+
+12
+13
+
+14
+
+15
+
+6
+
+Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
+Ursprünglich 8. Abschn. Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die
+Schaffung gesetzlicher Grundlagen für die finanzielle Unterstützung von Schweizer
+Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008
+3551).
+Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
+
+852.1
+
 2 Geraten
 
 grössere Gruppen von Auslandschweizern durch ausserordentliche
@@ -315,33 +402,26 @@ Art. 25
 Vollzug
 
 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die erforderlichen Ausführungsbestimmungen.
-7
-8
-9
-
-Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-
-5
-
-852.1
 Art. 26
-
-Auslandschweizer
 
 Schlussbestimmung
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197410
+Datum des Inkrafttretens: 1. Januar 197417
 
-10
+16
+17
 
-6
-
+Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 26. Nov. 1973 (AS 1973 1982).
+
+7
+
+852.1
+
+8
+
+Fürsorge
