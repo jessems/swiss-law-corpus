@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110477/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/110487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -1045,8 +1045,10 @@ Ausgleichskasse)
 
 841.31
 
-Gesetz vom 16. 11. 89 über
-Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
+Einführungsgesetz vom 27. 11. 2008 zum
+Bundesgesetz über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und
+Invalidenversicherung [Fassung vom 27. 11. 2008]
 Art. 1 ff. (Ergänzungsleistungen)
 
 842.11
@@ -1087,9 +1089,9 @@ Massnahmen)
 854.13
 
 Dekret vom 10. 11. 80 (Dekret II)
-
 Art. 1/4 (Beiträge an die Kosten zur Verbesserung
 der Wohnverhältnisse)
+
 854.14
 
 Dekret vom 11. 11. 80 (Dekret III)
@@ -1173,7 +1175,6 @@ die Wehrdienste)
 
 Gesetz vom 12. 12. 71 über die Förderung der
 Wirtschaft
-
 Art. 1 ff. (Vergünstigungen im Zusammenhang mit
 Grundstückgeschäften, Beiträge und Darlehen für
 Strukturverbesserungen und Innovationen, zur
@@ -1181,6 +1182,7 @@ Erleichterung von Geschäftsübernahmen,
 Firmengründungen und
 Unternehmensansiedlungen usw., Garantien für
 Bürgschaftsverluste)
+
 901.21
 
 Dekret vom 15. 9. 71 über die Organisation der
@@ -1240,9 +1242,9 @@ Bergbauernbetriebe)
 Art. 9 (Beiträge an Belagserneuerungen)
 Art. 10 (Beiträge an landwirtschaftliche
 Hochbauten)
+
 Art. 10a (Beiträge an einzelbetriebliche
 Massnahmen)
-
 Art. 11 (Beiträge an Wasserversorgungen)
 Art. 12 (Beiträge an Wiederaufbaukosten)
 914.1
@@ -1314,9 +1316,9 @@ kantonalen Familienzulagen)
 Dekret vom 11. 2. 86 betreffend Abstufung der
 Einkommensgrenze für Kinderzulagen in der
 Landwirtschaft
+
 Art. 1 ff. (Beiträge an die Finanzierung der
 kantonalen Familienzulagen)
-
 917.142
 
 Dekret vom 4. 11. 87 betreffend Neufestsetzung
@@ -1434,3 +1436,6 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 4.6.2008 G
 Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
+27.11.2008 EG
+zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
+BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
