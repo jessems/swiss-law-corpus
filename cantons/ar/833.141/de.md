@@ -1,0 +1,250 @@
+---
+jurisdiction: "AR"
+number: "833.141"
+title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
+lang: "de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9411/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2620"
+format: "pdf"
+---
+
+833.141
+
+Verordnung
+zum Gesetz über die Einführung des
+Bundesgesetzes über die
+Krankenversicherung
+(V zum KVG)
+vom 5. Januar 2010 (Stand 1. Januar 2010)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf das Einführungsgesetz vom 14. September 2009 zum Bundesgesetz über die Krankenversicherung1),
+verordnet:
+
+I. Obligatorische Krankenversicherung
+Art. 1
+1
+
+b)
+
+benachrichtigt die Wohnsitzgemeinde der versicherten Person über
+den Leistungsaufschub;
+stellt bei der Wohnsitzgemeinde Antrag auf Ersatzleistungen. Er legt
+dem Gesuch den Verlustschein und die Forderungsbelege bei.
+
+Art. 2
+
+b) Ersatzleistungen
+
+Die Wohnsitzgemeinde der versicherten Person:
+
+a)
+
+1)
+
+Leistungsaufschub
+a) Meldung
+
+Der Versicherer:
+
+a)
+
+1
+
+(1.)
+
+prüft den Antrag des Versicherers und richtet die Ersatzleistungen
+nach Art. 10 Abs. 2 EG zum KVG aus;
+
+EG zum KVG (bGS 833.14)
+
+1127
+
+1
+
+833.141
+b)
+
+Ausserrhodische Gesetzessammlung
+
+leitet den Verlustschein und die Forderungsbelege zur Vergütung der
+Ersatzleistungen für Prämien an die Ausgleichskasse weiter.
+
+Art. 3
+
+c) Vergütung
+
+1
+
+Die Ausgleichskasse vergütet der Wohnsitzgemeinde quartalsweise die
+Kosten nach Art. 10 Abs. 3 EG zum KVG.
+2
+
+Die Vergütung wird aus den Mitteln der Prämienverbilligung ausgerichtet.
+
+Art. 4
+
+Ausstand des Leistungserbringers
+
+1
+
+Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des
+Bundesgesetzes über die Krankenversicherung1) dem Departement Gesundheit.
+
+II. Individuelle Prämienverbilligung
+Art. 5
+1
+
+b)
+c)
+d)
+
+der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der
+25 000 Franken übersteigt;
+der Einkaufsbeitrag an eine Einrichtung der beruflichen Vorsorge, der
+25 000 Franken übersteigt;
+der Liegenschaftsaufwand, der grösser ist als 20 Prozent des Eigenmietwerts bzw. der Mieteinnahmen;
+10 Prozent des steuerbaren Vermögens.
+
+Art. 6
+
+2)
+
+2
+
+Anspruchsberechtigung
+
+Der Anspruch auf Prämienverbilligung beginnt:
+
+a)
+b)
+1)
+
+Massgebendes Einkommen
+
+Zum steuerbaren Einkommen werden hinzugezählt:
+
+a)
+
+1
+
+(2.)
+
+mit dem der Geburt folgenden Monat;
+bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
+
+KVG (SR 832.10)
+BVG (SR 831.40)
+
+Ausserrhodische Gesetzessammlung
+
+833.141
+
+2
+
+Er endet bei Wegzug ins Ausland und bei Tod ab dem darauffolgenden
+Monat.
+Art. 7
+
+Höhe der Prämienverbilligung
+
+1
+
+Die Prämienverbilligung übersteigt die Höhe der Prämie für die obligatorische Krankenversicherung mit der ordentlichen Franchise und mit Unfalldeckung nicht.
+Art. 8
+
+Information
+
+1
+
+Die Ausgleichskasse informiert die Bevölkerung regelmässig über die Möglichkeit der Prämienverbilligung und das Antragsverfahren.
+Art. 9
+
+Auskunfts- und Meldepflicht
+
+1
+
+Personen, die Anspruch auf Prämienverbilligung erheben, sowie die Versicherer erteilen den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu.
+Art. 10
+
+Antrag
+a) Einreichung
+
+1
+
+Personen, die Anspruch auf Prämienverbilligung erheben, reichen ihren
+Antrag bis spätestens 31. März bei der AHV-Gemeindezweigstelle der Gemeinde ein, in welcher sie am 1. Januar des Jahres Wohnsitz hatten.
+2
+
+Die Ausgleichskasse kann in Härtefällen die Frist für die Einreichung des
+Antrags bis spätestens 30. April verlängern.
+Art. 11
+1
+
+b) Vorprüfung
+
+Die zuständige AHV-Gemeindezweigstelle:
+
+a)
+b)
+c)
+
+prüft den eingereichten Antrag auf Vollständigkeit;
+kontrolliert die Richtigkeit der Personalien;
+veranlasst die notwendigen Ergänzungen und Abklärungen.
+
+2
+
+Sie leitet die Anträge mit den nötigen Hinweisen an die Ausgleichskasse
+weiter.
+
+3
+
+833.141
+Art. 12
+1
+
+Ausserrhodische Gesetzessammlung
+
+Ergänzende Abklärungen
+
+Die Ausgleichskasse trifft die erforderlichen zusätzlichen Abklärungen.
+
+2
+
+Personen, die einen Antrag auf Prämienverbilligung stellen, übermitteln der
+Ausgleichskasse innert der von ihr gesetzten Frist die erforderlichen Angaben.
+3
+
+Die Ausgleichskasse kann eine Nachfrist ansetzen.
+
+Art. 13
+
+Modalitäten der Auszahlung
+
+1
+
+Beträge unter 20 Franken werden nicht ausbezahlt.
+
+2
+
+Die Ausgleichskasse richtet weder Vergütungs- noch Verzugszinsen aus.
+
+Art. 14
+
+Verwaltungskosten
+
+1
+
+Der Kanton vergütet der Ausgleichskasse auf der Basis einer Leistungsvereinbarung die Verwaltungskosten für den Vollzug der Prämienverbilligung.
+
+III. Inkrafttreten
+Art. 15
+1
+
+4
+
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+(3.)
