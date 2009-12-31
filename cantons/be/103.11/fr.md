@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129896/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -119,7 +119,8 @@ les annonces en faveur ou contre la signature d'initiatives, de référendums ou
 c
 
 les publications en relation avec les élections et votations de la Confédération, du canton, des
-districts et des communes.
+districts, des régions administratives, des arrondissements administratifs et des communes.
+[Teneur du 14. 10. 2009]
 
 2 Toute publication de caractère politique indiquera le nom de la personne, physique ou morale, qui en est
 
@@ -194,3 +195,6 @@ ROB 06–107; en vigueur dès le 1. 1. 2007
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
