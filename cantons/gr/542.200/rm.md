@@ -3,145 +3,112 @@ jurisdiction: "GR"
 number: "542.200"
 title: "Ausführungsbestimmungen zur Verordnung des Bundesrates über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "rm"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/44863/rm"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/44865/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8345"
 format: "pdf"
 ---
 
-542.200 Disposiziuns executivas tar l'ordinaziun dal cussegl federal davart la limitaziun da l'admissiun da
-furniturs da prestaziuns per pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns
-sa basond sin ils art. 2 e 3 da l'ordinaziun dal cussegl federal davart la limitaziun da l'admissiun da furniturs da
-prestaziuns per pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns dals 3 da fanadur 2002 1
+542.200
+
+Disposiziuns executivas tar l'ordinaziun dal cussegl
+federal davart la limitaziun da l'admissiun da
+furniturs da prestaziuns per pratitgar a quint da
+l'assicuranza obligatorica per la tgira da malsauns
+sa basond sin ils art. 2 e 3 da l'ordinaziun dal cussegl federal davart la
+limitaziun da l'admissiun da furniturs da prestaziuns per pratitgar a quint
+da l'assicuranza obligatorica per la tgira da malsauns dals 3 da fanadur
+2002 1)
 relaschadas da la regenza ils 22 d'october 2002
-Art.
-
-1
-
-Excepziuns dal stop d'admissiun
+Art. 1 2)
+Per cumplettar l'artitgel 1 alinea 2 da l'ordinaziun dal cussegl federal Excepziuns dal
+d'admissiun
+davart la limitaziun da l'admissiun da furniturs da prestaziuns per pratitgar stop
 1. en general
+a quint da l'assicuranza obligatorica per la tgira da malsauns vegnan
+apotecras ed apotechers sco er dentistas e dentists exceptads dal stop
+d'admissiun.
+Art. 2
+1 3)
+Tar medias u tar medis po l'uffizi da sanadad permetter – en il cas 2. en il cas singul
+singul motivà – excepziuns da la limitaziun per pratitgar a quint da
+l'assicuranza obligatorica per la tgira da malsauns.
+2
+Sco cas singul motivà valan:
+a) il surpigliar ed il manar vinavant ina pratica existenta, sche l'anteriura
+possessura u sche l'anteriur possessur renunzia en scrit a l'activitad a
+quint da l'assicuranza obligatorica per la tgira da malsauns, sche
+l'anteriura possessura u sche l'anteriur possessur cumprova che la
+pratica è vegnida manada effectivamain durant almain 5 mezs dis per
+emna ils ultims 12 mais e sche la successura u sch'il successur
+s'oblighescha da manar vinavant la pratica en sia direcziun speziala
+da fin ussa;
+b) sch'igl è avant maun – considerond la situaziun da provediment
+locala u regiunala – in basegn cumprovà da medias e da medis d'in
+sectur spezial specific;
 
-Las furnituras ed ils furniturs da prestaziuns menziunads qua sutvart vegnan exceptads dal stop d'admissiun per
-pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns:
-a)
+1) CS 832.103
+2) versiun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
+3) versiun tenor CR dals 28 da mars 2006; entra en vigur il 1. d'avrigl 2006
 
-apotecras ed apotechers;
+1-1-2010
 
-b)
-
-chiropraticantas e chiropraticants;
-
-c)
-
-ergoterapeutas ed ergoterapeuts;
-
-d)
-
-cussegliadras e cussegliaders da nutriment;
-
-e)
-
-spendreras e spendrers sco er assistentas ed assistents al part;
-
-f)
-
-tgirunzas e tgirunzs;
-
-g)
-
-laboratoris;
-
-h)
-
-logopedas e logopeds;
-
-i)
-
-organisaziuns da la tgira da persunas malsaunas e da l'agid a chasa (spitex);
-
-k)
-
-fisioterapeutas e fisioterapeuts;
-
-l)
-
-dentistas e dentists.
-
-Art.
 1
 
-2
+542.200
 
-2. en il cas singul
-
-2 Tar medias u tar medis po l'uffizi da sanadad permetter – en il cas singul motivà – excepziuns da la limitaziun per
-
-pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns.
-2 Sco cas singul motivà valan:
-
-a)
-
-il surpigliar e manar vinavant ina pratica existenta, sche l'anteriura possessura u sche l'anteriur possessur renunzia
-en scrit a l'activitad a quint da l'assicuranza obligatorica per la tgira da malsauns, sche l'anteriura possessura u
-sche l'anteriur possessur cumprova che la pratica è vegnida manada effectivamain durant almain tschintg mezs
-dis per emna ils ultims dudesch mais e sche la successura u sch'il successur s'oblighescha da manar vinavant la
-pratica en sia orientaziun speziala d'enfin uss;
-
-b)
-
-sch'igl è avant maun – considerond la situaziun da provediment locala u regiunala – in basegn cumprovà da medias
-e da medis d'in sectur spezial specific;
-
+Limitaziun per pratitgar a quint da l'assicuranza per la tgira da malsauns
 c)
 
-sch'i dat medias e medis ch'èn engaschads en in ospital u en ina clinica e che han la permissiun da pratitgar sco
-media privata u sco medi privat. L'admissiun per pratitgar a quint da l'assicuranza obligatorica per la tgira da
-malsauns vegn concedida per la durada da lur engaschament.
+sch'i dat medias e medis ch'èn engaschads en in ospital u en ina
+clinica e che han la permissiun da pratitgar sco media privata u sco
+medi privat. L'admissiun per pratitgar a quint da l'assicuranza
+obligatorica per la tgira da malsauns vegn concedida per la durada da
+lur engaschament.
+3 1)
+L'alinea 2 vala confurm al senn er per medias spezialistas e per medis
+spezialists ch'èn activs en instituziuns tenor l'artitgel 36a da la lescha
+federala davart l'assicuranza da malsauns.
 
-Art.
+Scadenza da
+l'admissiun
 
-2a 3
+Art. 2a 2)
+1
+Il termin da scadenza tenor l'artitgel 3a alinea 1 da l'ordinaziun dal
+cussegl federal davart la limitaziun da l'admissiun da furniturs da
+prestaziuns per pratitgar a quint da l'assicuranza obligatorica per la tgira
+da malsauns importa 12 mais.
+2 3)
+Sch'il termin na po betg vegnir observà pervia da motivs impurtants,
+spezialmain pervia da malsogna, pervia da maternitad u pervia da
+perfecziunament, al po l'uffizi da sanadad prolungar sin dumonda.
 
-Scadenza da l'admissiun
+Midada da
+chantun
 
-1 Il termin da scadenza tenor l'artitgel 3a alinea 1 da l'ordinaziun dal cussegl federal davart la limitaziun da l'admissiun da
-
-furniturs da prestaziuns per pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns importa dudesch mais.
-2 Sch'il termin na po betg vegnir observà pervi da motivs impurtants, spezialmain pervi da malsogna, pervi da maternitad
-
-u pervi da perfecziunament, al po il departament prolungar sin dumonda.
-Art.
-
-3
-
-Midada da chantun
-
-Il stop d'amissiun vala er per medias e per medis ch'èn admess en in auter chantun per pratitgar a quint da l'assicuranza
-obligatorica per la tgira da malsauns.
-Art.
-
-4
+Art. 3
+Il stop d'admissiun vala er per medias e per medis ch'èn admess en in
+auter chantun per pratitgar a quint da l'assicuranza obligatorica per la tgira
+da malsauns.
 
 Taxa
 
-Per giuditgar la dumonda, sch'ina media u sch'in medi vegnia admess per pratitgar a quint da l'assicuranza obligatorica
-per la tgira da malsauns, vegn incassada ina taxa da 600 francs.
-Art.
-
-5
+Art. 4
+Per giuditgar la dumonda, sch'ina media u sch'in medi vegnia admess per
+pratitgar a quint da l'assicuranza obligatorica per la tgira da malsauns,
+vegn incassada ina taxa da 600 francs.
 
 Entrada en vigur
 
-Questas disposiziuns executivas entran en vigur retroactivamain per ils 4 da fanadur 2002.
-annotaziun finala
-1
+Art. 5
+Questas disposiziuns executivas entran en vigur retroactivamain per ils 4
+da fanadur 2002.
 
-CS 832.103
+1) integrà tras CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
+2) integrà tras CR dals 28 da zercladur 2005; entra en vigur ils 4 da fanadur 2005
+3) versiun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
 
 2
 
-versiun tenor CR dals 28 da mars 2006; entra en vigur il 1. d'avrigl 2006
-
-3
-
-integraziun tenor CR dals 28 da zercladur 2005; entra en vigur ils 4 da fanadur 2005
+1-1-2010
