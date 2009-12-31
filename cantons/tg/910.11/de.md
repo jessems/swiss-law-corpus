@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Verordnung des Regierungsrates zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87780/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/87781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ für Landwirtschaft
 
 nuar 2008.
 
-1/2008
+1/2010
 
 1
 
@@ -103,7 +103,7 @@ nuar 2008.
 
 2
 
-1/2008
+1/2010
 
 Landwirtschaft - RRV zum G
 
@@ -150,7 +150,7 @@ die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft
 (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
 2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-1/2008
+1/2010
 
 3
 
@@ -196,14 +196,6 @@ oder unmittelbar von Schaden bedroht sind.
 1
 Die Fachstelle bezeichnet die zu kontrollierenden oder zu bekämpfenden
 Wirtspflanzen des Feuerbrandes und des Gitterrostes.
-2
-Für die Kontrolle der Wirtspflanzen sowie die Bekämpfungsmassnahmen
-sind zuständig:
-1. die Bewirtschaftenden für ihre Erwerbsobstanlagen;
-2. das kantonale Tiefbauamt für die Pflanzen entlang von National- und
-Staatsstrassen;
-3. die Gemeinde für die Pflanzen in Hausgärten und entlang von
-Gemeindestrassen;
 
 1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
@@ -211,35 +203,77 @@ nuar 2008.
 
 4
 
-1/2008
+1/2010
 
 Landwirtschaft - RRV zum G
 
-4.
-
 910.11
 
-die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige
+Für die Kontrolle der Wirtspflanzen sowie die Bekämpfungsmassnahmen
+sind zuständig:
+1. 1) die Bewirtschaftenden für ihre Erwerbsobstanlagen und ihre
+Hochstamm- Kernobstbäume;
+2. 1) das kantonale Tiefbauamt für die Pflanzen entlang von Staatsstrassen;
+3. die Gemeinde für die Pflanzen in Hausgärten und entlang von
+Gemeindestrassen;
+4. die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige
 Gebiet.
+2
 
 § 18a 1)
 1
 Der Anbau und das Anpflanzen der in Anhang 4 zu dieser Verordnung
 genannten Wirtspflanzen des Feuerbrandes sind im gesamten Kantonsgebiet verboten.
 2
-Die Fachstelle kann nebst der Entfernung von Neupflanzen weitere
-geeignete Bekämpfungsmassnahmen anordnen, insbesondere:
-1. das Vernichten befallener oder befallsverdächtiger Pflanzen;
-2. das Entfernen vorbestehender Wirtspflanzen, die eine konkrete
-Gefährdung für Obstkulturen und Obstgärten darstellen.
+Innerhalb von Schutzobjekten sind alle Wirtspflanzen intensiv zu überwachen und es ist der Feuerbrand zu bekämpfen. Als Bekämpfungsmassnahmen kann die Fachstelle insbesondere anordnen, dass
+1. befallene oder befallsverdächtige Pflanzen vernichtet werden;
+2. Wirtspflanzen, die eine konkrete Gefährdung für Obstkulturen und
+Obstgärten darstellen, entfernt werden.
+3
+Als Schutzobjekte gelten:
+1. die im Anhang 5 zu dieser Verordnung aufgeführten Politischen Gemeinden (Obstbauzone 1) und
+2. einzelne wertvolle Bestände von Wirtspflanzen des Feuerbrandes im
+übrigen Kantonsgebiet (Obstbauzone 2), die auf Gesuch des Grundeigentümers oder der Grundeigentümerin von der Fachstelle als
+Schutzobjekte anerkannt worden sind.
+4
+Das Departement legt das Verfahren und die Voraussetzungen für die
+Anerkennung von Schutzobjekten in der Obstbauzone 2 und die
+Kontroll- und Bekämpfungsmassnahmen innerhalb der Schutzobjekte
+fest.
 
-Bekämpfung
+Überwachung
+und Bekämpfung
 des Feuerbrandes
 
+1) Fassung gemäss RRV vom 17. November 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+1/2010
+
+5
+
+910.11
+
+Landwirtschaft - RRV zum G
+
 2. Pflanzenschutzfonds
+Zweck
+
+Beitragseinzug,
+gesamter Beitrag
+
+Beiträge der
+Gemeinden
+
+Beitragspflicht
+
+Beiträge
+der Bewirtschaftenden
+
 § 19
 Der Pflanzenschutzfonds dient der Deckung von Schäden gemäss § 14
-Absatz 1 des Gesetzes 2) sowie der Finanzierung von Vorbeuge- und
+Absatz 1 des Gesetzes 1) sowie der Finanzierung von Vorbeuge- und
 Bekämpfungsmassnahmen.
 § 20
 Der Regierungsrat entscheidet entsprechend dem Fondsbestand über die
@@ -252,52 +286,25 @@ betragen je ein Drittel des gesamten Beitrages.
 
 § 21
 Die Beiträge der einzelnen Gemeinden bemessen sich nach der Wohnbevölkerung.
-
-Zweck
-
-Beitragseinzug,
-gesamter Beitrag
-
-Beiträge der
-Gemeinden
-
-1) Fassung gemäss RRV vom 11. Dezember 2001.
-2) 910.1
-
-1/2008
-
-5
-
-910.11
-
-Beitragspflicht
-
-Beiträge
-der Bewirtschaftenden
-
-Ausschluss des
-Entschädigungsanspruchs
-
-Schätzungskommission
-
-Schadenvergütung
-
-Kürzung oder
-Verweigerung
-
-Landwirtschaft - RRV zum G
-
 § 22
 Beitragspflichtig sind Bewirtschaftende mit einer Nutzfläche von mindestens einer Hektare bei landwirtschaftlich und gartenbaulich genutztem
 Boden sowie 0,5 Hektaren bei Spezialkulturen wie Obst, Reben und
 Beeren.
 § 23
+1
 Die Beiträge der einzelnen Bewirtschaftenden bemessen sich nach der
 Nutzfläche.
 2
 Für Spezialkulturen im Sinne des Bundesrechtes werden entsprechend
 der Ertragskraft höhere Beiträge erhoben.
-1
+
+1) 910.1
+
+6
+
+1/2010
+
+Landwirtschaft - RRV zum G
 
 § 24
 Ein Entschädigungsanspruch ist ausgeschlossen für:
@@ -321,48 +328,64 @@ Schäden nach Massgabe von § 15 Absatz 2 des Gesetzes 1).
 2
 Der Regierungsrat bezeichnet die gefährdeten Gebiete und die anfälligen
 Kulturen.
-
-1) 910.1
-
-6
-
-1/2008
-
-Landwirtschaft - RRV zum G
-
 § 28
-1
 Über Zahlungen an Vorbeuge- und Bekämpfungsmassnahmen entscheidet das Landwirtschaftsamt auf Antrag der Fachstelle.
 2
 Massgebend sind die Bestimmungen und Ansätze des Bundes.
+1
 
 910.11
+
+Ausschluss des
+Entschädigungsanspruchs
+
+Schätzungskommission
+
+Schadenvergütung
+
+Kürzung oder
+Verweigerung
 
 Zahlungen an
 Vorbeugung
 und Bekämpfung
 
-VI. Vollzug von Bundesrecht
-1. Direktzahlungen
-§ 29
-Das Landwirtschaftsamt führt die notwendigen Erhebungen und Berechnungen durch und besorgt die Auszahlungen.
-§ 30
-1
-Im Auftrag des Landwirtschaftsamtes führen das BBZ Arenenberg 1) mit
-seiner Kontrollstelle für Ökomassnahmen und Labelproduktion (KOL)
-sowie andere akkreditierte Kontroll- oder Inspektionsstellen die vom
-Bund vorgeschriebenen Kontrollen durch.
-2
-Die betreffenden Stellen setzen die kontrollierenden Personen ein und
-sorgen für deren Aus- und Weiterbildung.
+1) 910.1
 
-Erhebungen,
-Auszahlungen
+1/2010
+
+7
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+VI. Vollzug von Bundesrecht
+1. Direktzahlungen und Kontrollen 1)
+Direktzahlungen
 
 Kontrollen
 
+§ 29 1)
+Das Landwirtschaftsamt führt die notwendigen Erhebungen und Berechnungen durch und besorgt die Auszahlungen.
+§ 30 1)
+1
+Das Landwirtschaftsamt ist die Koordinationsstelle gemäss Artikel 4 der
+eidgenössischen Verordnung über die Koordination der Inspektionen auf
+Landwirtschaftsbetrieben 2).
+2
+Im Auftrag des Landwirtschaftsamtes führen das BBZ Arenenberg mit
+seiner Kontrollstelle für Ökomassnahmen und Labelproduktion (KOL)
+sowie andere akkreditierte Kontroll- oder Inspektionsstellen die vom
+Bund vorgeschriebenen Kontrollen durch.
+3
+Die betreffenden Stellen setzen die kontrollierenden Personen ein und
+sorgen für deren Aus- und Weiterbildung.
+
 2. Weinwirtschaft
-§ 31 1)
+Vollzug
+
+§ 31 3)
 1
 Der fachtechnische Vollzug sowie der Vollzug der Bestimmungen über
 die kontrollierte Ursprungsbezeichnung (Appellation d’origine contrôlée,
@@ -373,33 +396,27 @@ Dem Kantonalen Laboratorium obliegt die Buch- und Kellerkontrolle
 bei jenen Weinproduktionsbetrieben, die ihre eigenen Produkte
 verarbeiten und verkaufen und jährlich weniger als 20 hl zukaufen.
 
-Vollzug
+1) Fassung gemäss RRV vom 17. November 2009, in Kraft gesetzt auf den 1. Ja-
 
-1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+nuar 2010.
+
+2) SR 910.15
+3) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
-1/2008
+8
 
-7
-
-910.11
+1/2010
 
 Landwirtschaft - RRV zum G
 
-Rebbaukataster,
-Rebsortenliste
-
 § 32 1)
+1
 Die Fachstelle führt den Rebbaukataster und die Rebsortenliste.
 2
 Flächen können aus dem Kataster gelöscht werden, wenn sie überbaut
 oder seit mehr als fünf Jahren nicht mehr bestockt sind.
-
-Neupflanzungen
-
-1
-
 § 33
 1
 Über Bewilligungen für Neupflanzungen entscheidet das Landwirtschaftsamt auf Antrag der Fachstelle und nach Anhörung des Amtes für
@@ -410,14 +427,18 @@ Das Landwirtschaftsamt erlässt die Bewilligungskriterien.
 Die Fachstelle nimmt die Gesuche entgegen und holt Stellungnahmen
 der Berufsorganisationen ein.
 
-Erneuerungen
+910.11
+
+Rebbaukataster,
+Rebsortenliste
+
+Neupflanzungen
 
 § 34
 Erneuerungen von Rebflächen sind jeweils bis zum 31. Mai der Fachstelle
 zu melden.
 
-Weinlesekontroll
-e
+Erneuerungen
 
 § 35
 1
@@ -425,9 +446,7 @@ Die Fachstelle organisiert die Weinlesekontrolle, setzt die kontrollierenden Per
 2
 Die Kosten der Weinlesekontrolle trägt das BBZ Arenenberg 1).
 
-Gebietsbezeichnungen
-
-Meldepflicht
+Weinlesekontrolle
 
 § 36 1)
 In den Anhängen zu dieser Verordnung werden festgelegt:
@@ -438,19 +457,43 @@ In den Anhängen zu dieser Verordnung werden festgelegt:
 Wein erzeugende Betriebe, welche kontrollierte Ursprungsbezeichnungen
 verwenden wollen, haben sich bei der Fachstelle anzumelden.
 
+Gebietsbezeichnungen
+
+Meldepflicht
+
 1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
-8
+1/2010
 
-1/2008
+9
+
+910.11
 
 Landwirtschaft - RRV zum G
+
+Anbaumethoden,
+Weinbereitung
 
 § 36b 1)
 Die zugelassenen Methoden des Anbaus und der Weinbereitung richten
 sich nach der guten önologischen Praxis und der Lebensmittelgesetzgebung.
+
+Mischverhältnis
+
+Wein mit
+kontrollierter
+Ursprungsbezeichnung
+
+Analyse und
+sensorische
+Prüfung
+
+Ergebnis der
+Prüfung,
+Ausschluss
+
 § 36c 1)
 1
 Weine mit kontrollierter Ursprungsbezeichnung nach Gemeinde müssen
@@ -485,42 +528,21 @@ Die Fachstelle informiert die Betriebe über das Ergebnis der Prüfung.
 2
 Genügt ein Los Wein den Anforderungen nicht, wird es von der Verwendung der kontrollierten Ursprungsbezeichnung ausgeschlossen.
 
-910.11
-
-Anbaumethoden,
-Weinbereitung
-
-Mischverhältnis
-
-Wein mit
-kontrollierter
-Ursprungsbezeichnung
-
-Analyse und
-sensorische
-Prüfung
-
-Ergebnis der
-Prüfung,
-Ausschluss
-
 1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
-1/2008
+10
 
-9
-
-910.11
+1/2010
 
 Landwirtschaft - RRV zum G
 
-Der Entscheid der Fachstelle kann mit Einsprache an das Landwirtschaftsamt weitergezogen werden.
-3
+910.11
 
-Kostenpflicht,
-Gebührentarif
+Der Entscheid der Fachstelle kann mit Einsprache an das Landwirtschaftsamt weitergezogen werden.
+
+3
 
 § 36g 1)
 1
@@ -528,19 +550,16 @@ Das Analyse- und Prüfungsverfahren für Weine mit kontrollierter Ursprungsbezei
 2
 Das BBZ Arenenberg erlässt einen Gebührentarif.
 
-Grenzübergreifende
-Rebflächen
+Kostenpflicht,
+Gebührentarif
 
 § 36h 1)
 Bei Rebflächen, die sich über die Kantonsgrenze hinaus erstrecken, kann
 das Departement die Verwendung einer Thurgauer Ursprungsbezeichnung
 für die ganze Rebfläche bewilligen, sofern eine entsprechende geographische Einheit gegeben ist.
 
-Wein mit
-Fantasiebezeichnung
-
-Mengenbegrenzung,
-Mindestzuckergehalt
+Grenzübergreifende
+Rebflächen
 
 § 36i 1)
 1
@@ -553,28 +572,37 @@ Das Landwirtschaftsamt legt die Höchstmengen und die Mindestzuckergehalte fest.
 2
 Die Festlegung erfolgt auf Antrag der Fachstelle, welche die Berufsorganisationen anhört.
 
-3. Investitionskredite und Betriebshilfe
-Vollzugsübertragung
+Wein mit
+Fantasiebezeichnung
 
+Mengenbegrenzung,
+Mindestzuckergehalt
+
+3. Investitionskredite und Betriebshilfe
 § 38
 1
 Der Vollzug der bundesrechtlichen Bestimmungen über die Gewährung
 von Investitionskrediten und Betriebshilfedarlehen wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB)
 übertragen.
+
+Vollzugsübertragung
+
 1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
-10
+1/2010
 
-1/2008
-
-Landwirtschaft - RRV zum G
+11
 
 910.11
 
-Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+Landwirtschaft - RRV zum G
+
 2
+Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+
+Leistungsvereinbarung
 
 § 39
 1
@@ -582,7 +610,7 @@ Das Departement schliesst mit der GLIB eine Leistungsvereinbarung ab.
 2
 Die Leistungsvereinbarung bedarf der Genehmigung durch den Regierungsrat.
 
-Leistungsvereinbarung
+Kantonsvertretung
 
 § 40
 1
@@ -591,34 +619,32 @@ einzuräumen.
 2
 Der Regierungsrat bezeichnet die den Kanton vertretenden Personen.
 
-Kantonsvertretung
+Genehmigungsund Mitteilungspflicht
 
 § 41
 Die Statuten der GLIB bedürfen der Genehmigung durch den Regierungsrat.
 
-Genehmigungsund Mitteilungspflicht
+Personelles
 
 § 42
 Die Anstellungs- und Besoldungsbedingungen richten sich nach den
 Bestimmungen für das Staatspersonal.
 
-Personelles
+Haftung
 
 § 43 1)
 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und
 Angestellten richten sich nach dem Gesetz über die Verantwortlichkeit
 (Verantwortlichkeitsgesetz) 2).
 
-Haftung
-
 VII. Schlussbestimmungen
 § 44 3)
-§ 45
-Das Landwirtschaftsgesetz vom 25. Oktober 2000 und diese Verordnung
-treten auf den 1. Mai 2001 in Kraft.
 
 Inkrafttreten
 
+§ 45
+Das Landwirtschaftsgesetz vom 25. Oktober 2000 und diese Verordnung
+treten auf den 1. Mai 2001 in Kraft.
 1) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
 
 zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
@@ -626,9 +652,9 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 2) 170.3
 3) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 928 f.
 
-1/2008
+12
 
-11
+1/2010
 
 910.11
 
@@ -664,9 +690,9 @@ Mammern, Salenstein, Steckborn, Tägerwilen
 
 nuar 2008.
 
-12
+1/2010
 
-1/2008
+13
 
 910.11
 
@@ -728,9 +754,9 @@ Dettighofen
 
 nuar 2008.
 
-1/2008
+14
 
-13
+1/2010
 
 910.11
 
@@ -744,14 +770,14 @@ Uesslingen-Buch
 Warth-Weiningen
 Weinfelden
 
-14
+1/2010
 
 Götighofen
 Iselisberg
 Dietingen
 Ottoberg
 
-1/2008
+15
 
 910.11
 
@@ -882,9 +908,9 @@ nuar 2008.
 
 2) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-1/2008
+16
 
-15
+1/2010
 
 910.11
 
@@ -1048,9 +1074,9 @@ Sulgen
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-16
+1/2010
 
-1/2008
+17
 
 910.11
 
@@ -1178,9 +1204,9 @@ Weinfelden
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-1/2008
+18
 
-17
+1/2010
 
 910.11
 
@@ -1216,9 +1242,9 @@ Reblagen im Hagholz
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-18
+1/2010
 
-1/2008
+19
 
 910.11
 
@@ -1248,6 +1274,75 @@ eingehalten wird.
 
 1) Fassung gemäss RRV vom 11. Dezember 2001.
 
-1/2008
+20
 
-19
+1/2010
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+Anhang 5
+
+1)
+
+Politische Gemeinden als Schutzobjekte gemäss § 18a
+Absatz 3 Ziffer 1
+Altnau
+Amriswil
+Arbon
+Berg
+Berlingen
+Birwinken
+Bottighofen
+Bürglen
+Dozwil
+Egnach
+Erlen
+Ermatingen
+Eschenz
+Felben-Wellhausen
+Frauenfeld
+Gottlieben
+
+Güttingen
+Hefenhofen
+Herdern
+Hohentannen
+Homburg
+Hüttlingen
+Hüttwilen
+Kemmental
+Kesswil
+Kreuzlingen
+Langrickenbach
+Lengwil
+Mammern
+Märstetten
+Müllheim
+Münsterlingen
+
+Pfyn
+Raperswilen
+Roggwil
+Romanshorn
+Salenstein
+Salmsach
+Sommeri
+Steckborn
+Sulgen
+Tägerwilen
+Uttwil
+Wäldi
+Warth-Weiningen
+Weinfelden
+Wigoltingen
+Zihlschlacht-Sitterdorf
+
+1) Fassung gemäss RRV vom 17. November 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+1/2010
+
+21
