@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Verordnung vom 3. Dezember 1973 über die Stempelabgaben (StV)"
 short: "StV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.101
 
 (StV)
-vom 3. Dezember 1973 (Stand am 1. Januar 2009)
+vom 3. Dezember 1973 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22 Buchstabe a und 54 des Bundesgesetzes
@@ -134,7 +134,7 @@ Realkaution, Bürgschaften, Garantien oder Kautionsversicherung zu leisten.
 [AS 1957 509, 1975 2373 Art. 19 Abs. 1 Bst. b. AS 1986 154 Art. 51 Ziff. 3]. Heute: gemäss
 Art. 49 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 641.101
 
@@ -219,8 +219,8 @@ Gesellschaft mit beschränkter Haftung beim kantonalen Handelsregisteramt die en
 Partizipationsscheinen oder Stammanteilen angemeldet, so hat die Gesellschaft die
 Abgabe aufgrund der Abrechnung nach amtlichem Formular innert 30 Tagen nach der
 Eintragung im Handelsregister unaufgefordert der Eidgenössischen Steuerverwaltung
-zu entrichten. Für Beteiligungsrechte, die im Verfahren der bedingten Kapitalerhöhung ausgegeben werden, ist die Abgabe aufgrund der Abrechnung nach amtlichem
-Formular innert 30 Tagen nach Ablauf des Vierteljahres, in welchem die Beteiligungsrechte ausgegeben wurden, zu entrichten.11
+zu entrichten. Für Beteiligungsrechte, die im Verfahren der bedingten Kapitalerhöhung ausgegeben werden, ist die Abgabe aufgrund der Abrechnung nach amtlichem Formular innert 30 Tagen nach Ablauf des Vierteljahres, in welchem die
+Beteiligungsrechte ausgegeben wurden, zu entrichten.11
 2 Der Abrechnung sind die öffentliche Urkunde über die Gründung oder die Kapital-
 
 erhöhung, ein unterzeichnetes Exemplar der Statuten oder des Protokolls der Generalversammlung über die Statutenänderung, der Beschluss des Verwaltungsrates über
@@ -257,7 +257,7 @@ Fassung gemäss Ziff. I 1 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5073).
 Aufgehoben durch Ziff. I der V vom 28. Okt. 1992 (AS 1993 228).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 Art. 10
 
@@ -385,7 +385,7 @@ Aufgehoben durch Ziff. I der V vom 28. Okt. 1992 (AS 1993 228).
 Fassung gemäss Ziff. I 1 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5073).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 Art. 17
 
@@ -399,7 +399,8 @@ oder stillen Sanierung entstanden sind (Art. 12 des Gesetzes), ist bei der Eidge
 die zu ihrer Beseitigung getroffenen und vorgesehenen Massnahmen darzustellen;
 Unterlagen über die Sanierung, wie Rundschreiben, Rechenschaftsberichte, Generalversammlungsprotokolle sowie die Geschäftsberichte oder Jahresrechnungen der
 letzten Jahre und eine Aufstellung der Sanierungsbuchungen sind beizulegen. Mit
-besonderem amtlichem Formular sind die von den Gesellschaftern oder Genossenschaftern bei der Sanierung erlittenen Einbussen und ihre in Beteiligungsrechte umgewandelten Forderungen zu melden.
+besonderem amtlichem Formular sind die von den Gesellschaftern oder Genossenschaftern bei der Sanierung erlittenen Einbussen und ihre in Beteiligungsrechte
+umgewandelten Forderungen zu melden.
 2 Die Eidgenössische Steuerverwaltung kann vom Gesuchsteller über alle Tatsachen,
 
 die für die Stundung oder den Erlass von Bedeutung sein können, die erforderlichen
@@ -513,7 +514,7 @@ bei der Eidgenössischen Steuerverwaltung anzumelden.
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2006 2349).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 641.101
 
@@ -651,7 +652,7 @@ Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2
 Eingefügt durch Ziff. I der V vom 28. Okt. 1992 (AS 1993 228). Fassung gemäss Ziff. I der
 V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2006 2349).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 641.101
 
@@ -792,7 +793,7 @@ SR 952.0
 SR 220
 SR 952.02
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 641.101
 
@@ -816,9 +817,9 @@ Art. 26
 
 Anmeldung als Abgabepflichtiger
 
-1 Die der Aufsicht des Bundes unterstellten sowie die inländischen öffentlichrechtli-
+1 Die der Aufsicht des Bundes unterstellten sowie die inländischen öffentlichrecht-
 
-chen Versicherer haben sich, bevor sie Versicherungen übernehmen, unaufgefordert
+lichen Versicherer haben sich, bevor sie Versicherungen übernehmen, unaufgefordert
 bei der Eidgenössischen Steuerverwaltung anzumelden. Nicht verpflichtet zur
 Anmeldung sind Versicherer, die ausschliesslich Versicherungen übernehmen, deren
 Prämien von der Abgabe ausgenommen sind (Art. 22 des Gesetzes).
@@ -873,8 +874,8 @@ Versicherungen mit indexierten Prämien;
 
 c.
 
-Versicherungen, bei denen die höchste der für die ersten fünf Jahre der Vertragslaufzeit vereinbarten Jahresprämien die tiefste um nicht mehr als 20
-Prozent übersteigt;
+Versicherungen, bei denen die höchste der für die ersten fünf Jahre der Vertragslaufzeit vereinbarten Jahresprämien die tiefste um nicht mehr als
+20 Prozent übersteigt;
 
 d.
 
@@ -901,10 +902,10 @@ Art. 27
 
 Fahrzeugkaskoversicherung
 
-1 Als Fahrzeugkaskoversicherung im Sinne der Artikel 22 Buchstabe k und 24 Absatz
+1 Als
 
-1 des Gesetzes gilt jede Versicherung gegen die Gefahr irgendeiner Beschädigung
-oder eines Diebstahls des Fahrzeuges.
+Fahrzeugkaskoversicherung im Sinne der Artikel 22 Buchstabe k und 24
+Absatz 1 des Gesetzes gilt jede Versicherung gegen die Gefahr irgendeiner Beschädigung oder eines Diebstahls des Fahrzeuges.
 2 Die Prämie der Kaskoversicherung für ein Luftfahrzeug gemäss Artikel 22 Buch-
 
 stabe k des Gesetzes ist von der Abgabe ausgenommen, wenn sein Abfluggewicht
@@ -913,10 +914,13 @@ Art. 28
 
 Abgabeabrechnung
 
-1 Der Versicherer hat die Abgabe auf Grund der Abrechnung nach amtlichem For-
+1 Der Versicherer hat die Abgabe aufgrund der Abrechnung nach amtlichem Formular
 
-mular innert 30 Tagen nach Ablauf des Geschäftsvierteljahres für die in diesem Zeitraum vereinnahmten Prämien (Art. 23 der Gesetzes), gesondert nach Versicherungszweigen, unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten. Die
-Aufteilung auf Versicherungszweige erstreckt sich auch auf kombinierte Versicherungen, sofern die Prämienanteile verschiedenen Abgabesätzen unterliegen.
+innert 30 Tagen nach Ablauf des Geschäftsvierteljahres für die in diesem Zeitraum
+vereinnahmten Prämien (Art. 23 des Gesetzes), gesondert nach Versicherungszweigen, unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten. Die
+Aufteilung auf Versicherungszweige erstreckt sich auch auf kombinierte Versicherungen, sofern die Prämienanteile verschiedenen Abgabesätzen unterliegen. Enthält
+die Prämienrechnung aufgrund gesetzlicher Bestimmungen eines Kantons oder des
+Bundes Forderungen, die nicht als Prämienzahlung für eine Versicherung qualifizie-
 
 43
 
@@ -924,16 +928,18 @@ Aufteilung auf Versicherungszweige erstreckt sich auch auf kombinierte Versicher
 
 Eingefügt durch Ziff. I der V vom 9. März 1998 (AS 1998 961).
 
-Stempelabgaben - V
+Stempelabgaben – V
 
 641.101
 
+ren, so sind diese eindeutig zu bezeichnen und gesondert aufzuführen; andernfalls ist
+die Abgabe auf dem Gesamtbetrag geschuldet.44
 2 Wird eine Versicherung von mehreren Versicherern gemeinschaftlich übernommen
 
 (Mitversicherung), so hat jeder Versicherer die Abgabe nach Absatz 1 für den auf ihn
 entfallenden Prämienanteil zu entrichten. Sind an einem Mitversicherungsvertrag
 jedoch ausschliesslich der Aufsicht des Bundes unterstellte oder inländische öffentlich-rechtliche Versicherer beteiligt, so hat der federführende Versicherer die gesamte
-Abgabe zu entrichten.44
+Abgabe zu entrichten.45
 3 Der abgabepflichtige inländische Versicherungsnehmer (Art. 25 Satz 2 des Geset-
 
 zes) hat die Abgabe innert 30 Tagen nach Ablauf jedes Quartals für die in diesem
@@ -946,8 +952,8 @@ verwaltung ein von den Absätzen 1 und 3 abweichendes Abgabeabrechnungsverfahren
 
 Übergangsbestimmungen
 
-Art. 29 und 3045
-Art. 30a46
+Art. 29 und 3046
+Art. 30a47
 
 Lebensversicherungen
 
@@ -964,11 +970,8 @@ Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
 am 1. Juli 1974:
-– die Vollziehungsverordnung vom 7. Juni 192847 zu den Bundesgesetzen
+– die Vollziehungsverordnung vom 7. Juni 192848 zu den Bundesgesetzen
 über die Stempelabgaben, mit Ausnahme der Artikel 75–83;
-– die Vollziehungsverordnung vom 1. Oktober 193748 zum Bundesgesetz
-vom 24. Juni 1937 über Ergänzung und Abänderung der eidgenössischen
-Stempelgesetzgebung;
 
 44
 45
@@ -976,13 +979,14 @@ Stempelgesetzgebung;
 47
 48
 
+Fassung gemäss Ziff. I 1 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2010
+(AS 2008 5073).
 Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2006 2349).
 Aufgehoben durch Ziff. I der V vom 24. Mai 2006, mit Wirkung seit 1. Juli 2006
 (AS 2006 2349).
 Eingefügt durch Ziff. I der V vom 9. März 1998 (AS 1998 961).
 [BS 6 134; AS 1954 1145 Ziff. I, 1958 362 UeB Art. 7 Abs. 1,
 1966 371 Art. 71 Abs. 1 1688]
-[BS 6 170; AS 1954 1145 Ziff. II]
 
 15
 
@@ -990,8 +994,14 @@ Eingefügt durch Ziff. I der V vom 9. März 1998 (AS 1998 961).
 
 Steuern
 
+–
+
+die Vollziehungsverordnung vom 1. Oktober 193749 zum Bundesgesetz
+vom 24. Juni 1937 über Ergänzung und Abänderung der eidgenössischen
+Stempelgesetzgebung;
+
 am 1. Januar 1975:
-– die Artikel 75–83 der Vollziehungsverordnung vom 7. Juni 192849 zu
+– die Artikel 75–83 der Vollziehungsverordnung vom 7. Juni 192850 zu
 den Bundesgesetzen über die Stempelabgaben.
 Art. 32
 
@@ -1001,14 +1011,14 @@ Diese Verordnung tritt wie folgt in Kraft:
 am 1. Juli 1974: die Artikel 1–25 und 29–31;
 am 1. Januar 1975: die Artikel 26–28.
 
-Schlussbestimmungen der Änderung vom 28. Oktober 199250
-1 Die Effektenhändlererklärungen, welche vor dem Inkrafttreten dieser Änderung ab-
+Schlussbestimmungen der Änderung vom 28. Oktober 199251
+1 Die Effektenhändlererklärungen, welche vor dem Inkrafttreten dieser Änderung
 
-gegeben wurden, sind ab 1. April 1993 nicht mehr gültig.
+abgegeben wurden, sind ab 1. April 1993 nicht mehr gültig.
 2 Neben den in Artikel 23 Absatz 1 genannten Banken und Pfandbriefzentralen darf
 
 der Effektenhändler nur solche Gegenparteien zu den Effektenhändlern zählen, welche sich ihm gegenüber als Abgabepflichtige ausweisen, die nach der Änderung vom
-4. Oktober 1991 des Gesetzes51 registriert worden sind.
+4. Oktober 1991 des Gesetzes52 registriert worden sind.
 3 Für die in Artikel 13 Absatz 3 Buchstabe d des Gesetzes erwähnten Gesellschaften
 
 und Genossenschaften beginnt die Pflicht zur Entrichtung der Umsatzabgabe am
@@ -1018,9 +1028,11 @@ steuerbare Urkunden von mehr als 10 Millionen Franken ausweist.
 49
 50
 51
+52
 
 16
 
+[BS 6 170; AS 1954 1145 Ziff. II]
 [BS 6 134; AS 1954 1145 Ziff. I, 1958 362 UeB Art. 7 Abs. 1,
 1966 371 Art. 71 Abs. 1 1688]
 AS 1993 228
