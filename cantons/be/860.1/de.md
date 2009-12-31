@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102736/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -601,6 +601,7 @@ Rückerstattungsanspruch mehr.
 
 Art. 46
 Wohnsitz- und Aufenthaltsgemeinde
+1. Allgemeines [Fassung vom 20. 1.2009]
 1 Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt der Gemeinde, in der die
 
 bedürftige Person ihren zivilrechtlichen Wohnsitz hat.
@@ -609,9 +610,39 @@ bedürftige Person ihren zivilrechtlichen Wohnsitz hat.
 oder wenn eine Person ausserhalb der Wohnsitzgemeinde auf sofortige Hilfe angewiesen ist.
 3 Zuständigkeitsstreitigkeiten zwischen Gemeinden entscheidet auf Klage hin die Regierungsstatthalterin
 
-oder der Regierungsstatthalter des Amtsbezirks der beklagten Gemeinde.
+oder der Regierungsstatthalter des Verwaltungskreises [Fassung vom 28. 3. 2006] der beklagten
+Gemeinde.
 4 Vorbehalten bleibt die Zuständigkeit des Kantons gemäss besonderer Gesetzgebung.
 
+Art. 46a [Eingefügt am 20.1. 2009]
+2. Personen des Asylbereichs
+1 Die Zuständigkeit nach Artikel 46 Absätze 1 und 2 gilt auch für folgende Personen des Asylbereichs:
+
+a
+
+Flüchtlinge, sofern der Bund für sie keine Beiträge an die Sozialhilfe mehr ausrichtet,
+
+b
+
+Schutzbedürftige mit Aufenthaltsbewilligung, sofern der Bund für sie keine Beiträge für die
+Sozialhilfe mehr ausrichtet,
+
+c
+
+vorläufig Aufgenommene, die sich seit mehr als sieben Jahren ordnungsgemäss in der Schweiz
+aufhalten.
+
+2 Die Gesundheits- und Fürsorgedirektion ist zuständig für Flüchtlinge und Schutzbedürftige mit
+
+Aufenthaltsbewilligung, solange der Bund Beiträge an die Sozialhilfe für diese Personen ausrichtet.
+3 Die Gesundheits- und Fürsorgedirektion und die Gemeinden können die Gewährung der Sozialhilfe in
+
+ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerinnen oder
+Träger übertragen. Diese Trägerinnen oder Träger können im Rahmen der übertragenen Kompetenzen
+Verfügungen erlassen.
+4 Der Regierungsrat kann durch Verordnung Minimalbedingungen für den Abschluss eines
+
+Leistungsvertrags festlegen.
 Art. 47
 Burgergemeinden
 1. Burgerliche Sozialhilfe
@@ -639,6 +670,7 @@ Festsetzungsverfahren und die Befreiung von der Beitragspflicht.
 6. Verfahren
 Art. 49
 Gesuch
+
 1 Das Verfahren zur Gewährung der Sozialhilfe wird in der Regel auf Gesuch hin und in Ausnahmefällen
 
 von Amtes wegen eröffnet.
@@ -662,7 +694,6 @@ Verfügung.
 
 ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 Art. 52
-
 Beschwerde
 1 Gegen Verfügungen der Sozialdienste kann bei der Regierungsstatthalterin oder beim
 
@@ -687,43 +718,17 @@ Art. 54
 Leistungsangebote unterliegt im Rahmen der Bestimmungen von Artikel 78 ff. dem Lastenausgleich.
 2 Der Aufwand der Burgergemeinden unterliegt nicht dem Lastenausgleich.
 
-8. Massnahmen im Asylbereich
-Art. 55
-Gewährung der Sozialhilfe
-1 Die Gewährung der Sozialhilfe an Schutzbedürftige mit Aufenthaltsbewilligung sowie an Flüchtlinge
-
-richtet sich nach den Bestimmungen dieses Gesetzes.
-2 Die Gewährung der Sozialhilfe an Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und
-
-vorläufig Aufgenommene richtet sich nach den Bestimmungen des Bundesrechts und nach den vom Bund
-gewährten Beiträgen.
-3 Der Vollzug der Sozialhilfe für Asylsuchende, Schutzbedürftige, vorläufig Aufgenommene und
-
-Flüchtlinge kann mittels Leistungsvertrag geeigneten privaten oder öffentlichen Trägerschaften übertragen
-werden.
-Art. 56
-Zuweisung von Personen
-1 Die Zuweisung von Personen an die Gemeinden ist Sache des Kantons. Mit der Zuweisung an die
-
-Gemeinden wird deren Sozialhilfezuständigkeit begründet.
-2 Jede Gemeinde ist verpflichtet, die ihr zugewiesene Anzahl Personen des Asylbereichs aufzunehmen.
-3 Der Regierungsrat erlässt die nötigen Ausführungsbestimmungen. Er legt nach Anhörung der
-
-Regierungsstatthalterinnen und der Regierungsstatthalter sowie der Gemeinden die Verteilung und das
-Zuweisungsverfahren fest.
-Art. 57
-Besondere Leistungsangebote
-Die Polizei- und Militärdirektion [Fassung vom 26. 6. 2003] kann für Asylsuchende und Schutzbedürftige
-besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat sowie zur
-Ausbildung, Beschäftigung und Integration bereitstellen.
+8. ... [Aufgehoben am 20. 1. 2009]
+Art. 55 bis 57
+... [Aufgehoben am 20. 1. 2009]
 IV. Leistungsangebote der institutionellen Sozialhilfe
 1. Allgemeines
 Art. 58
 Institutionelle Leistungsangebote
-
 1 Die institutionellen Leistungsangebote umfassen stationäre und nichtstationäre Leistungen,
 
 insbesondere der Vorsorge, Beratung und Betreuung, Pflege und Therapie, Unterbringung, Erziehung und
+
 Bildung, Beschäftigung und Integration.
 2 Die Leistungen werden von öffentlichen oder privaten Trägerschaften erbracht (Leistungserbringer).
 3 Die institutionellen Leistungsangebote sind bei ausgewiesenem Bedarf grundsätzlich allen Personen mit
@@ -786,6 +791,7 @@ Ausbildungs- und Praktikumsplätze zur Verfügung stellen.
 4 In den Verträgen sind soweit möglich qualitativ und quantitativ überprüfbare Ziele festzulegen, die eine
 
 nachträgliche Kontrolle der Wirkung der Leistungsangebote ermöglichen.
+
 Art. 64
 Wirkungskontrolle
 1 Die institutionellen Leistungsangebote und die erbrachten Leistungen werden regelmässig auf ihre
@@ -845,10 +851,10 @@ und Pflegeabteilungen in Spitälern.
 Art. 69
 Gesundheitsförderung und Suchthilfe
 1. Leistungsangebote
-
 1 Die Gesundheits- und Fürsorgedirektion stellt in Zusammenarbeit mit den Gemeinden die erforderlichen
 
 Angebote der allgemeinen Gesundheitsförderung, der Suchtprävention und der Suchthilfe bereit.
+
 2 Zu den Angeboten gehören die Leistungen insbesondere von Einrichtungen zur Prävention, Beratung
 
 und Information, Früherkennung, Betreuung und Behandlung.
@@ -916,8 +922,8 @@ Organisationen des Sozialwesens gewähren.
 Entwicklung und Umsetzung von neuen Präventions- und Integrationsmodellen, Anreizsystemen und
 Abgeltungsformen ausgerichtet sind.
 4. Leistungsabgeltung
-
 Art. 74
+
 Gewährung von Beiträgen
 1 Die Leistungen der Leistungserbringer werden vom Kanton oder von den Gemeinden mit Beiträgen
 
@@ -983,8 +989,8 @@ die Aufwendungen gemäss besonderer Gesetzgebung.
 2 Der Regierungsrat erlässt nähere Vorschriften über die anrechenbaren Aufwendungen.
 
 Art. 80
-
 Aufwand der Gemeinden
+
 1 Lastenausgleichsberechtigt sind folgende Aufwendungen der Gemeinden:
 
 a
@@ -1116,9 +1122,9 @@ Art. 89
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen,
-
 2. Dekret vom 17. September 1968 über die Aufwendungen des Staates und der Gemeinden für
 Fürsorgeheime,
+
 3. Verordnung vom 29. Juni 1962 über die Aufwendungen des Staates und der Gemeinden für
 besondere Wohlfahrts- und Fürsorgeeinrichtungen,
 4. Verordnung vom 13. März 1974 über die Bekämpfung des Alkoholismus,
@@ -1144,3 +1150,8 @@ BAG 01–84, in Kraft am 1. 1. 2002
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
+20.1.2009 EG
+zum Ausländer- und zum Asylgesetz, BAG 09–78 (Art. 15), in Kraft am 1. 1. 2010
