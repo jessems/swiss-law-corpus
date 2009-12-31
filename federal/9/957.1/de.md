@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG)"
 short: "BEG"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20091001-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 957.1
 
 (Bucheffektengesetz, BEG)
-vom 3. Oktober 2008 (Stand am 1. Oktober 2009)
+vom 3. Oktober 2008 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 98 Absatz 1 und 122 Absatz 1 der Bundesverfassung1,
@@ -945,47 +945,31 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 1. Zivilgesetzbuch17
 Art. 901 Abs. 3
-3 Die
+…
 
-Verpfändung von Bucheffekten richtet sich ausschliesslich
-nach dem Bucheffektengesetz vom 3. Oktober 200818.
-
-2. Pfandbriefgesetz vom 25. Juni 193019
+2. Pfandbriefgesetz vom 25. Juni 193018
 Art. 7
-I. Pfandbriefe
-a. Form
-
-1 Pfandbriefe können in Form von Wertpapieren, Globalurkunden
-
-oder Wertrechten ausgegeben werden. Diese Pfandbriefe lauten auf
-den Namen oder auf den Inhaber.
-2 Pfandbriefe können auch in Form von schriftlichen Darlehensver-
-
-trägen ausgegeben werden.
-3 Werden
-
-Pfandbriefe auf den Namen ausgegeben, so führt die
-Pfandbriefzentrale ein Buch, in welches die Eigentümer und Nutzniesser mit Namen und Adresse eingetragen werden. Das Buch ist
-nicht öffentlich.
-4 Die Eintragung in das Buch setzt einen Ausweis über den Erwerb
-
-des Pfandbriefes zu Eigentum oder die Begründung einer Nutzniessung voraus.
-5 Im Verhältnis zur Pfandbriefzentrale gilt als berechtigt, wer im
-
-Buch eingetragen ist.
+…
 Art. 8
-b. Inhalt
+…
+Art. 9
+…
+
+3. Obligationenrecht19
+Art. 470 Abs. 2bis
+…
+Art. 622 Abs. 1
+…
+Art. 627 Ziff. 14
+…
 
 17
 18
 19
 
-Der Bundesrat kann Vorschriften über den Inhalt von Pfandbriefen
-erlassen.
-
-SR 210
-SR 957.1
-SR 211.423.4
+SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 211.423.4. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 15
 
@@ -993,135 +977,28 @@ SR 211.423.4
 
 Bucheffekten
 
-Art. 9
-c. Bescheinigung
-der gesetzlichen
-Deckung
-
-Die verantwortlichen Organe bescheinigen vor der Ausgabe von
-Pfandbriefen, dass die gesetzliche Deckung vorhanden ist.
-
-3. Obligationenrecht20
-Art. 470 Abs. 2bis21
-…
-Art. 622 Abs. 1
-1 Die Aktien lauten auf den Namen oder auf den Inhaber. Als Buch-
-
-effekten im Sinne des Bucheffektengesetzes vom 3. Oktober 200822
-ausgegebene Aktien werden aktienrechtlich entweder als Namenoder Inhaberaktien ausgestaltet.
-Art. 627 Ziff. 14
-Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten
-Bestimmungen über:
-14. die Möglichkeit, in bestimmter Form ausgegebene Aktien in
-eine andere Form umzuwandeln, sowie eine Verteilung der
-dabei entstehenden Kosten, soweit sie von der Regelung des
-Bucheffektengesetzes vom 3. Oktober 200823 abweicht.
 Art. 973a
-1 Der Aufbewahrer ist befugt, vertretbare Wertpapiere mehrerer
-G. Sammelverwahrung, GlobalurHinterleger ungetrennt zu verwahren, es sei denn, ein Hinterleger
-kunde und
-Wertrechte
-verlangt ausdrücklich die gesonderte Verwahrung seiner WertI. Sammelpapiere.
-verwahrung von
-Wertpapieren
-2 Werden vertretbare Wertpapiere einem Aufbewahrer zur Sammel-
-
-verwahrung anvertraut, so erwirbt der Hinterleger mit der Einlieferung beim Aufbewahrer Miteigentum nach Bruchteilen an den zum
-Sammelbestand gehörenden Wertpapieren gleicher Gattung. Für die
-Bestimmung des Bruchteils ist der Nennwert, bei Wertpapieren ohne
-Nennwert die Stückzahl massgebend.
-
-20
-21
-22
-23
-
-16
-
-SR 220
-Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 957.1
-SR 957.1
-
-957.1
-
-Bundesgesetz
-
-3 Der Hinterleger hat einen jederzeitigen, von der Mitwirkung oder
-
-Zustimmung der anderen Hinterleger unabhängigen Anspruch auf
-Herausgabe von Wertpapieren aus dem Sammelbestand im Umfang
-seines Bruchteils.
+…
 Art. 973b
-II. Globalurkunde
-
-1 Der Schuldner kann Globalurkunden ausgeben oder mehrere ver-
-
-tretbare Wertpapiere, die einem einzigen Aufbewahrer anvertraut
-sind, durch eine Globalurkunde ersetzen, sofern die Ausgabebedingungen oder die Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.
-2 Die Globalurkunde ist ein Wertpapier gleicher Art wie die durch
-
-sie verkörperten Einzelrechte. Sie steht im Miteigentum der daran
-beteiligten Hinterleger, und zwar im Verhältnis ihrer Beteiligung.
-Für die Stellung und die Rechte der Miteigentümer an der Globalurkunde gilt Artikel 973a Absatz 2 sinngemäss.
+…
 Art. 973c
-III. Wertrechte
+…
 
-1 Der Schuldner kann Rechte mit gleicher Funktion wie Wertpapiere
-
-(Wertrechte) ausgeben oder vertretbare Wertpapiere oder Globalurkunden, die einem einzigen Aufbewahrer anvertraut sind, durch
-Wertrechte ersetzen, sofern die Ausgabebedingungen oder die
-Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre
-Zustimmung erteilt haben.
-2 Der Schuldner führt über die von ihm ausgegebenen Wertrechte ein
-
-Buch, in das die Anzahl und Stückelung der ausgegebenen Wertrechte sowie die Gläubiger einzutragen sind. Das Buch ist nicht
-öffentlich.
-3 Die Wertrechte entstehen mit Eintragung in das Buch und bestehen
-
-nur nach Massgabe dieser Eintragung.
-4 Zur
-
-Übertragung von Wertrechten bedarf es einer schriftlichen
-Abtretungserklärung. Ihre Verpfändung richtet sich nach den Vorschriften über das Pfandrecht an Forderungen.
-
-17
-
-957.1
-
-Bucheffekten
-
-4. Bundesgesetz vom 11. April 188924
+4. Bundesgesetz vom 11. April 188920
 über Schuldbetreibung und Konkurs
 Art. 287 Abs. 3
-3 Die Anfechtung ist insbesondere ausgeschlossen, wenn Effekten,
+…
 
-Bucheffekten oder andere an einem repräsentativen Markt gehandelte Finanzinstrumente als Sicherheit bestellt wurden und der
-Schuldner sich bereits früher:
-1.
-
-verpflichtet hat, die Sicherheit bei Änderungen im Wert der
-Sicherheit oder im Betrag der gesicherten Verbindlichkeit
-aufzustocken; oder
-
-2.
-
-das Recht einräumen liess, eine Sicherheit durch eine
-Sicherheit gleichen Werts zu ersetzen.
-
-5. Bankengesetz vom 8. November 193425
+5. Bankengesetz vom 8. November 193421
 Achter Abschnitt (Art. 17)
 Aufgehoben
 Art. 37d
-Depotwerte gemäss Artikel 16 werden nach den Artikeln 17 und 18 des Bucheffektengesetzes vom 3. Oktober 200826 abgesondert. Im Falle eines Unterbestandes
-findet Artikel 19 des Bucheffektengesetzes vom 3. Oktober 2008 Anwendung.
+…
 
-24
-25
-26
+20
+21
 
-18
+16
 
-SR 281.1
-SR 952.0
-SR 957.1
+SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 952.0. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
