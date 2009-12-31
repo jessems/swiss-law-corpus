@@ -1,98 +1,81 @@
 ---
 jurisdiction: "SO"
 number: "614.159.08"
-title: "Steuerverordnung Nr. 8 - Auskünfte aus dem Steuerregister"
+title: "Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/77130/de"
+version: "2010-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.08/versions/3412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15463"
-format: "pdf"
+format: "lexwork"
 ---
 
 614.159.08
-Steuerverordnung Nr. 8
 
-Auskünfte aus dem Steuerregister
-RRB vom 1. Juli 1986
+Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister
+
+Vom 01.07.1986 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 118 Absatz 2, 128 Absatz 3, 131, 256 Absatz 2 und 264
-Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. De1
-zember 1985 )
+
+gestützt auf §§ 118 Absatz 2, 128 Absatz 3, 131, 256 Absatz 2 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]
+
 beschliesst:
-§ 1.
-1. Steuerregister
-Das Staatssteuerregister enthält nur die Endzahlen des steuerbaren Einkommens, Vermögens und Grundstückgewinnes, die Sozialabzüge und die
-Steuerbeträge.
-§ 2.
-2. Auskünfte an Behörden
-Das Staatssteuerregister steht den Steuerbehörden des Staates und der
-Gemeinden zur Erfüllung ihrer Aufgaben offen.
-2
-Das Staatssteuerregister darf auch von der Rechnungsprüfungskommission zur Kontrolle des Gemeindesteuerregisters auf Vollständigkeit und
-Richtigkeit verwendet werden.
-1
 
-§ 3.
+###### § 1 1. Steuerregister
 
-3. Auskünfte an Dritte
-a) Berechtigte
-1
-Auskünfte aus dem Steuerregister werden erteilt:
-a) dem Steuerpflichtigen über seine eigenen Steuerverhältnisse;
-b) dem Ehegatten des Steuerpflichtigen über die Steuerverhältnisse in der
-Zeit der gemeinsamen Besteuerung;
-c) Dritten über die Steuerverhältnisse des Steuerpflichtigen und, für die
-Zeit der gemeinsamen Besteuerung, seines Ehegatten, jedoch nur im
-schriftlichen Einverständnis des Steuerpflichtigen oder seines Ehegatten.
-2
-Auskünfte aus dem Steuerregister werden nur über rechtskräftige Veranlagungen erteilt.
-§ 4.
-b) Auskunftsstelle
-Auskünfte aus dem Steuerregister werden über natürliche Personen von
-der Veranlagungsbehörde, über juristische Personen von der kantonalen
-Steuerverwaltung erteilt. Auskünfte aus dem Steuerregister über natürliche und juristische Personen können auch die im Gemeindesteuerreglement bezeichneten Behörden erteilen.
+<sup>1</sup> Das Staatssteuerregister enthält nur die Endzahlen des steuerbaren Einkommens, Vermögens und Grundstückgewinnes, die Sozialabzüge und die Steuerbeträge.
 
-________________
-1
+###### § 2 2. Auskünfte an Behörden
 
-)
+<sup>1</sup> Das Staatssteuerregister steht den Steuerbehörden des Staates und der Gemeinden zur Erfüllung ihrer Aufgaben offen.
 
-BGS 614.11.
+<sup>2</sup> Im Übrigen haben das Recht auf Einsicht in das Staatssteuerregister und auf Auskünfte daraus:\*
 
-1
+- a) die Rechnungsprüfungskommission zur Kontrolle des Gemeindesteuerregisters auf Vollständigkeit und Richtigkeit;
+- b) der Gemeindepräsident oder die Gemeindepräsidentin zur Erfüllung ihrer Aufgaben;
+- c) das Amt für Gemeinden zur Ausübung der Aufsicht über die Gemeinden.
 
-614.159.08
-§ 5.
-c) Gebühr
-1
-Für eine Auskunft aus dem Staatssteuerregister wird eine Gebühr von
-1
-20 Franken pro Steuerpflichtigen und Steuerjahr erhoben. )
-2
-Für eine Auskunft aus dem Gemeindesteuerregister ist die von der Gemeinde festgesetzte Gebühr zu entrichten.
-§ 6.
-4. Inkrafttreten
-2
-Diese Verordnung tritt sofort in Kraft. ) Die Steuerweisung Nr. 6 vom
-3
-10. Januar 1975 ) ist aufgehoben.
+###### § 3 3. Auskünfte an Dritte a) Berechtigte
 
-_______________
-1
+<sup>1</sup> Auskünfte aus dem Steuerregister werden erteilt:
 
-)
-)
+- a) dem Steuerpflichtigen über seine eigenen Steuerverhältnisse;
+- b) dem Ehegatten des Steuerpflichtigen über die Steuerverhältnisse in der Zeit der gemeinsamen Besteuerung;
+- c) Dritten über die Steuerverhältnisse des Steuerpflichtigen und, für die Zeit der gemeinsamen Besteuerung, seines Ehegatten, jedoch nur im schriftlichen Einverständnis des Steuerpflichtigen oder seines Ehegatten.
 
-2
+<sup>2</sup> Auskünfte aus dem Steuerregister werden nur über rechtskräftige Veranlagungen erteilt.
 
-3
+###### § 4 b) Auskunftsstelle
 
-)
+<sup>1</sup> Auskünfte aus dem Steuerregister werden über natürliche Personen von der Veranlagungsbehörde, über juristische Personen von der kantonalen Steuerverwaltung erteilt. Auskünfte aus dem Steuerregister über natürliche und juristische Personen können auch die im Gemeindesteuerreglement bezeichneten Behörden erteilen.
 
-2
+###### § 5 c) Gebühr
 
-§ 5 Abs. 1 Fassung vom 22. September 1992; GS 92, 587.
-Inkrafttreten der Änderungen vom:
-- 22. September 1992 am 1. Januar 1993.
-GS 86, 552.
+<sup>1</sup> Für eine Auskunft aus dem Staatssteuerregister wird eine Gebühr von 20 Franken pro Steuerpflichtigen und Steuerjahr erhoben.\*
+
+<sup>2</sup> Für eine Auskunft aus dem Gemeindesteuerregister ist die von der Gemeinde festgesetzte Gebühr zu entrichten.
+
+###### § 6 4. Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. Die Steuerweisung Nr. 6 vom 10. Januar 1975[^2] ist aufgehoben.
+
+GS 90, 499
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 01.07.1986 | 01.07.1986 | Erlass | Erstfassung | GS 90, 499 |
+| 22.09.1992 | 01.01.1993 | § 5 Abs. 1 | geändert | - |
+| 24.08.2009 | 01.01.2010 | § 2 Abs. 2 | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.1986 | 01.07.1986 | Erstfassung | GS 90, 499 |
+| § 2 Abs. 2 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 5 Abs. 1 | 22.09.1992 | 01.01.1993 | geändert | - |
+
+[^1]: BGS 614.11.
+[^2]: GS 86, 552.
