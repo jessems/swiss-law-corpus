@@ -3,185 +3,185 @@ jurisdiction: "AG"
 number: "153.311"
 title: "Verordnung über den Rechtsdienst des Regierungsrates"
 lang: "de"
-version: "1972-06-01"
-source: "https://www.lexfind.ch/tolv/1207/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.311/versions/307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/420"
-format: "pdf"
+format: "lexwork"
 ---
 
 153.311
 
-Verordnung
-über den Rechtsdienst des Regierungsrates
-Vom 17. Mai 1972
+Verordnung<br>über den Rechtsdienst des Regierungsrates
+
+Vom 17.05.1972 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Aargau,
-in Ausführung des Grossratsbeschlusses über die Einsetzung eines
-Rechtskonsulenten vom 29. Juni 1965,
-in der Absicht, eine vorläufige, die bisherige Lösung ersetzende Regelung
-für Amt und Tätigkeit zu treffen,
+
+in Ausführung des Grossratsbeschlusses über die Einsetzung eines Rechtskonsulenten vom 29. Juni 1965,
+
+in der Absicht, eine vorläufige, die bisherige Lösung ersetzende Regelung für Amt und Tätigkeit zu treffen,
+
 beschliesst:
 
-I. Organisation
-§ 1
-1
-Der Rechtsdienst ist die ständige Beratungsstelle des Regierungsrates in Stellung
-Rechtsfragen.
-2
-Er setzt sich aus einem Chef sowie den erforderlichen Mitarbeitern
-zusammen und untersteht funktionell unmittelbar dem Regierungsrat.
-3
-Die ordentliche Dienstaufsicht wird vom Landammann ausgeübt.
-§ 2
-Die Sekretariatsgeschäfte des Rechtsdienstes besorgt die Staatskanzlei.
+# 1. Organisation
 
-Kanzlei
+###### § 1 Stellung
 
-II. Mitwirkung bei der verwaltungsinternen Rechtspflege
-§ 3
-1
-Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat Grundsatz
-gerichteten Beschwerden gegen Verfügungen und Entscheide von Departementen.
-2
-Beschwerden gegen Verfügungen und Entscheide anderer Amtsstellen,
-z.B. selbstständige Ämter oder Gemeinderat, werden durch den Regierungsrat auf Antrag des Departements entschieden, in dessen Sachbereich
-der Beschwerdegegenstand gehört. Ausgenommen sind diejenigen Fälle,
-1
+<sup>1</sup> Der Rechtsdienst ist die ständige Beratungsstelle des Regierungsrates in Rechtsfragen.
 
-153.311
+<sup>2</sup> Er setzt sich aus einem Chef sowie den erforderlichen Mitarbeitern zusammen und untersteht funktionell unmittelbar dem Regierungsrat.
 
-Rechtsdienst Regierungsrat
+<sup>3</sup> Die ordentliche Dienstaufsicht wird vom Landammann ausgeübt.
 
-in denen die angefochtene Verfügung auf verbindliche Weisungen oder
-Teilverfügungen eines Departements zurückzuführen ist oder wenn es
-sich um den Entscheid einer Kommission handelt, bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen Departements mitwirkte.
+###### § 2 Kanzlei
 
-Aktenbeschaffung,
-Vernehmlassung,
-vorsorgliche
-Verfügungen
+<sup>1</sup> Die Sekretariatsgeschäfte des Rechtsdienstes besorgt die Staatskanzlei.
 
-Ermittlungen
+# 2. Mitwirkung bei der verwaltungsinternen Rechtspflege
 
-2
+###### § 3 Grundsatz
 
-§ 4
-1
-Mit der Zuweisung der Beschwerdeschrift übergibt das beschwerdebeklagte Departement dem Rechtsdienst des Regierungsrates sämtliche
-einschlägigen Akten. Es ist ihm freigestellt, gleichzeitig eine Vernehmlassung zu erstatten.
-2
-Muss auf Antrag des Beschwerdeführers oder nach der Sachlage über die
-Anordnung einer vorläufigen Massnahme (Erteilung der aufschiebenden
-Wirkung u.Ä.) entschieden werden, so ist die Beschwerdeschrift samt den
-Vorakten unverzüglich dem Rechtsdienst zuzustellen, der sie dem
-Regierungsrat oder dem Landammann zum Entscheid unterbreitet. Das
-beschwerdebeklagte Departement wird später zur Stellungnahme eingeladen.
-3
-Erweist sich im Verlaufe des Verfahrens, dass Vorakten, Akten zusammenhängender oder präjudizieller Fälle der Staatsverwaltung oder andere
-Behörden nötig sind, so werden sie vom Rechtsdienst eingeholt.
-§ 5
-Der Chef des Rechtsdienstes orientiert sich umfassend über die tatsächlichen und rechtlichen Grundlagen der Beschwerdesache.
-2
-Zu diesem Zwecke kann er im Rahmen der Gesetze alle dienlichen Vorkehren treffen; insbesondere steht ihm zu:
-a) schriftliche Vernehmlassungen vom beschwerdebeklagten Departement und von sachinteressierten Departementen sowie von allfälligen
-weiteren Vorinstanzen und beteiligten Amtsstellen oder Personen zu
-verlangen,
-b) schriftliche oder mündliche Auskünfte von Regierungsräten und
-Sachbearbeitern einzuholen,
-c) Augenscheine vorzunehmen,
-d) den Beschwerdeführer und Auskunftspersonen einzuvernehmen,
-e) zur gemeinsamen Erörterung von Rechts- und Tatfragen den
-Beschwerdeführer, die zuständigen Beamten betroffener Departemente und interessierter Amtsstellen sowie Sachverständige einzuladen.
-3
-Alle Vorkehren sind aktenkundig zu machen.
-1
+<sup>1</sup> Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat gerichteten Beschwerden gegen Verfügungen und Entscheide von Departementen.
 
-Rechtsdienst Regierungsrat
+<sup>2</sup> Beschwerden gegen Verfügungen und Entscheide anderer Amtsstellen, z.B. selbstständige Ämter oder Gemeinderat, werden durch den Regierungsrat auf Antrag des Departements entschieden, in dessen Sachbereich der Beschwerdegegenstand gehört. Ausgenommen sind diejenigen Fälle, in denen die angefochtene Verfügung auf verbindliche Weisungen oder Teilverfügungen eines Departements zurückzuführen ist oder wenn es sich um den Entscheid einer Kommission handelt, bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen Departements mitwirkte.
 
-153.311
+###### § 4 Aktenbeschaffung, Vernehmlassung, vorsorgliche Verfügungen
 
-§ 6
-Wenn die Abklärung der Entscheidungsgrundlagen es erfordert, stellt der Fortgesetzter
-Chef des Rechtsdienstes die Vernehmlassungen oder die Auskünfte des Schriftenwechsel
-beschwerdebeklagten Departements dem Beschwerdeführer zur schriftlichen Rückäusserung zu (Replik), worauf dem Departement nochmals
-Gelegenheit zur Stellungnahme (Duplik) zu geben ist.
-§ 7
-Wenn Unsicherheit über wesentliche Entscheidungsgrundlagen bestehen Beizug von
-bleibt, kann der Chef des Rechtsdienstes im Einverständnis mit dem Sachverständigen
-Regierungsrat Sachverständige beiziehen.
-§ 8
-1
-Nach Eingang der Beschwerdeschrift steht die Aktenherausgabe an den Aktenherausgabe
-Beschwerdeführer oder an Behörden gemäss den gesetzlichen Vorschriften, den allgemeinen verwaltungsrechtlichen Grundsätzen oder den regierungsrätlichen Weisungen dem Chef des Rechtsdienstes zu.
-2
-Er benachrichtigt vorgängig das beschwerdebeklagte Departement.
-Erhebt dieses Einsprache gegen die Herausgabe bestimmter Dokumente,
-entscheidet bei Uneinigkeit der Regierungsrat.
-§ 9
-Der Chef des Rechtsdienstes stellt dem Regierungsrat schriftlich begrün- Antrag
-dete Anträge.
-§ 10
-Der Chef des Rechtsdienstes wohnt den Verhandlungen des Regierungs- Beratung
-rates über die von ihm instruierten Beschwerden mit beratender Stimme
-bei.
-§ 11
-Die endgültige Redaktion der Erwägungen und des Dispositivs besorgt in Redaktion
-der Regel der Rechtsdienst des Regierungsrates.
+<sup>1</sup> Mit der Zuweisung der Beschwerdeschrift übergibt das beschwerdebeklagte Departement dem Rechtsdienst des Regierungsrates sämtliche einschlägigen Akten. Es ist ihm freigestellt, gleichzeitig eine Vernehmlassung zu erstatten.
 
-III. Rechtsberatung des Regierungskollegiums
-§ 12
-1
-Der Chef des Rechtsdienstes prüft die dem Regierungskollegium vorge- Prüfungsrecht
-legten Geschäfte unter rechtlichen Gesichtspunkten.
+<sup>2</sup> Muss auf Antrag des Beschwerdeführers oder nach der Sachlage über die Anordnung einer vorläufigen Massnahme (Erteilung der aufschiebenden Wirkung u.Ä.) entschieden werden, so ist die Beschwerdeschrift samt den Vorakten unverzüglich dem Rechtsdienst zuzustellen, der sie dem Regierungsrat oder dem Landammann zum Entscheid unterbreitet. Das beschwerdebeklagte Departement wird später zur Stellungnahme eingeladen.
 
-3
+<sup>3</sup> Erweist sich im Verlaufe des Verfahrens, dass Vorakten, Akten zusammenhängender oder präjudizieller Fälle der Staatsverwaltung oder andere Behörden nötig sind, so werden sie vom Rechtsdienst eingeholt.
 
-153.311
+###### § 5 Verfahrensleitung \*
 
-Rechtsdienst Regierungsrat
+<sup>1</sup> Der Chef des Rechtsdienstes orientiert sich umfassend über die tatsächlichen und rechtlichen Grundlagen der Beschwerdesache.
 
-Er hat volle Akteneinsicht und kann zu den Sitzungen des Regierungsrates zugezogen werden.
-2
+<sup>2</sup> Zu diesem Zwecke kann er im Rahmen der Gesetze alle dienlichen Vorkehren treffen; insbesondere steht ihm zu:
 
-Vorschlagsrecht,
-Mitberichtsverfahren
+- a) schriftliche Vernehmlassungen vom beschwerdebeklagten Departement und von sachinteressierten Departementen sowie von allfälligen weiteren Vorinstanzen und beteiligten Amtsstellen oder Personen zu verlangen,
+- b) schriftliche oder mündliche Auskünfte von Regierungsräten und Sachbearbeitern einzuholen,
+- c) Augenscheine vorzunehmen,
+- d) den Beschwerdeführer und Auskunftspersonen einzuvernehmen,
+- e) \* zur gemeinsamen Erörterung von Rechts- und Tatfragen den Beschwerdeführer, die zuständigen Mitarbeitenden betroffener Departemente und interessierter Amtsstellen sowie Sachverständige einzuladen,
+- f) \* Sanktionen gemäss § 25 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^1] anzuordnen.
 
-Selbstständige
-Aufträge
+<sup>3</sup> Alle Vorkehren sind aktenkundig zu machen.
 
-Gutachten
+###### § 6 Fortgesetzter Schriftenwechsel
 
-§ 13
-1
-Der Chef des Rechtsdienstes kann mündlich oder schriftlich rechtliche
-Bedenken gegen Vorschläge anbringen, die dem Regierungsrat von
-Departementen oder von dritter Seite unterbreitet werden. Er ist befugt,
-die Zuweisung von Geschäften zum Mitbericht zu beantragen.
-2
-Dem Rechtsdienst sind im Besonderen alle generellen Erlasse, welche
-der Regierungsrat zu beschliessen oder zuhanden des Grossen Rates zu
-verabschieden hat (Entwürfe für Verordnungen, Dekrete, Gesetze usw.),
-vor der Beratung durch das Kollegium zur Vernehmlassung zuzustellen.
-§ 14
-Der Regierungsrat kann dem Rechtsdienst besondere Aufträge erteilen.
-§ 15
-Der Regierungsrat bestimmt einen verwaltungsunabhängigen Experten,
-den er mit der Begutachtung von besonderen Rechtsfragen beauftragen
-kann.
+<sup>1</sup> Wenn die Abklärung der Entscheidungsgrundlagen es erfordert, stellt der Chef des Rechtsdienstes die Vernehmlassungen oder die Auskünfte des beschwerdebeklagten Departements dem Beschwerdeführer zur schriftlichen Rückäusserung zu (Replik), worauf dem Departement nochmals Gelegenheit zur Stellungnahme (Duplik) zu geben ist.
 
-IV. Schlussbestimmung
+###### § 7 \* Expertisen
 
-Inkrafttreten,
-Veröffentlichung
+<sup>1</sup> Zur Klärung von Entscheidgrundlagen kann der Rechtsdienst Expertisen anordnen. Verursachen diese mutmassliche Kosten von mehr als Fr. 10'000.–, ist vorgängig das Einverständnis des Regierungsrates einzuholen.
 
-§ 16
-1
-Diese Verordnung tritt am 1. Juni 1972 in Kraft. Sie ist in der Sammlung
-der Amtsblattbeilagen zu veröffentlichen. 1)
-2
-Das Reglement über den Rechtskonsulenten des Regierungsrates vom 3.
-Dezember 1965 ist aufgehoben.
+###### § 8 Aktenherausgabe
 
-1) Hinfällig geworden durch die §§ 1 und 15 des Publikationsgesetzes.
+<sup>1</sup> Nach Eingang der Beschwerdeschrift steht die Aktenherausgabe an den Beschwerdeführer oder an Behörden gemäss den gesetzlichen Vorschriften, den allgemeinen verwaltungsrechtlichen Grundsätzen oder den regierungsrätlichen Weisungen dem Chef des Rechtsdienstes zu.
 
-4
+<sup>2</sup> Er benachrichtigt vorgängig das beschwerdebeklagte Departement. Erhebt dieses Einsprache gegen die Herausgabe bestimmter Dokumente, entscheidet bei Uneinigkeit der Regierungsrat.
+
+###### § 9 Antrag
+
+<sup>1</sup> Der Chef des Rechtsdienstes stellt dem Regierungsrat schriftlich begründete Anträge.
+
+###### § 10 Beratung
+
+<sup>1</sup> Der Chef des Rechtsdienstes wohnt den Verhandlungen des Regierungsrates über die von ihm instruierten Beschwerden mit beratender Stimme bei.
+
+###### § 11 Redaktion
+
+<sup>1</sup> Die endgültige Redaktion der Erwägungen und des Dispositivs besorgt in der Regel der Rechtsdienst des Regierungsrates.
+
+###### § 11a \* Delegierte Entscheide
+
+<sup>1</sup> Der Rechtsdienst
+
+- a) erklärt den Verzicht auf den Entscheid, wenn die Beschwerdeführenden einer Sprungbeschwerde zustimmen,
+- b) fällt bei Nichtbezahlung des Kostenvorschusses den Nichteintretensentscheid,
+- c) erteilt die Zustimmung zur Wiedererwägung,
+- d) fällt Teil- oder Zwischenentscheide,
+- e) fällt bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid und verlegt die Verfahrens- und Parteikosten,
+- f) legt die Höhe der Parteikosten fest.
+
+<sup>2</sup> In Fällen von Absatz 1 lit. a und d kann er das Geschäft dem Regierungsrat zum Entscheid unterbreiten, wenn es sich um eine Angelegenheit von grundsätzlicher Bedeutung handelt oder die Umstände des Falls es als angezeigt erscheinen lassen.
+
+# 3. Rechtsberatung des Regierungskollegiums
+
+###### § 12 Prüfungsrecht
+
+<sup>1</sup> Der Chef des Rechtsdienstes prüft die dem Regierungskollegium vorgelegten Geschäfte unter rechtlichen Gesichtspunkten.
+
+<sup>2</sup> Er hat volle Akteneinsicht und kann zu den Sitzungen des Regierungsrates zugezogen werden.
+
+###### § 13 Vorschlagsrecht, Mitberichtsverfahren
+
+<sup>1</sup> Der Chef des Rechtsdienstes kann mündlich oder schriftlich rechtliche Bedenken gegen Vorschläge anbringen, die dem Regierungsrat von Departementen oder von dritter Seite unterbreitet werden. Er ist befugt, die Zuweisung von Geschäften zum Mitbericht zu beantragen.
+
+<sup>2</sup> Dem Rechtsdienst sind im Besonderen alle generellen Erlasse, welche der Regierungsrat zu beschliessen oder zuhanden des Grossen Rates zu verabschieden hat (Entwürfe für Verordnungen, Dekrete, Gesetze usw.), vor der Beratung durch das Kollegium zur Vernehmlassung zuzustellen.
+
+###### § 14 Selbstständige Aufträge
+
+<sup>1</sup> Der Regierungsrat kann dem Rechtsdienst besondere Aufträge erteilen.
+
+###### § 15 Gutachten
+
+<sup>1</sup> Der Regierungsrat bestimmt einen verwaltungsunabhängigen Experten, den er mit der Begutachtung von besonderen Rechtsfragen beauftragen kann.
+
+###### § 15a \* Akzessorische Normenkontrolle
+
+<sup>1</sup> Zweifelt eine kantonale Verwaltungsbehörde an der Rechtmässigkeit einer von ihr anzuwendenden bundesrechtlichen oder kantonalen Norm, setzt sie das Verfahren aus und ersucht den Regierungsrat um eine akzessorische Normenkontrolle.
+
+<sup>2</sup> Den am ausgesetzten Verfahren Beteiligten kommt keine Parteistellung zu.
+
+<sup>3</sup> Der Rechtsdienst nimmt die erforderlichen Abklärungen vor und stellt dem Regierungsrat Antrag.
+
+# 4. Schlussbestimmung
+
+###### § 16 Inkrafttreten, Veröffentlichung
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 1972 in Kraft. Sie ist in der Sammlung der Amtsblattbeilagen zu veröffentlichen.[^2]
+
+<sup>2</sup> Das Reglement über den Rechtskonsulenten des Regierungsrates vom 3. Dezember 1965 ist aufgehoben.
+
+Aarau, den 17. Mai 1972
+
+Regierungsrat Aargau
+
+Landammann
+
+Dr. Louis Lang
+
+Staatsschreiber
+
+Dr. Hans Suter
+
+1996 S. 189
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.05.1972 | 01.06.1972 | Erlass | Erstfassung | 1996 S. 189 |
+| 18.11.2009 | 01.01.2010 | § 5 | Titel geändert | 2009 S. 486 |
+| 18.11.2009 | 01.01.2010 | § 5 Abs. 2, lit. e) | geändert | 2009 S. 486 |
+| 18.11.2009 | 01.01.2010 | § 5 Abs. 2, lit. f) | geändert | 2009 S. 486 |
+| 18.11.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 486 |
+| 18.11.2009 | 01.01.2010 | § 11a | eingefügt | 2009 S. 486 |
+| 18.11.2009 | 01.01.2010 | § 15a | eingefügt | 2009 S. 486 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.1972 | 01.06.1972 | Erstfassung | 1996 S. 189 |
+| § 5 | 18.11.2009 | 01.01.2010 | Titel geändert | 2009 S. 486 |
+| § 5 Abs. 2, lit. e) | 18.11.2009 | 01.01.2010 | geändert | 2009 S. 486 |
+| § 5 Abs. 2, lit. f) | 18.11.2009 | 01.01.2010 | geändert | 2009 S. 486 |
+| § 7 | 18.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 486 |
+| § 11a | 18.11.2009 | 01.01.2010 | eingefügt | 2009 S. 486 |
+| § 15a | 18.11.2009 | 01.01.2010 | eingefügt | 2009 S. 486 |
+
+[^1]: SAR 271.200
+[^2]: Hinfällig geworden durch die §§ 1 und 15 des Publikationsgesetzes.
