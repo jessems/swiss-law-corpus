@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2009"
+title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/75083/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/75084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Regierungsbeschluss
 über die Besoldungsansätze für die Volksschul-Lehrpersonen im
-Jahr 2009
-vom 2. Dezember 2008 1
+Jahr 2010
+vom 8. Dezember 2009 1
 Die Regierung
 erlässt
 in Ausführung von Art. 18 des Gesetzes über die Besoldung der
@@ -23,34 +23,33 @@ als Beschluss:
 
 Besoldungsansätze
 Art. 1.
-1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2009 gelten die
+1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2010 gelten die
 Ansätze gemäss Anhang zu diesem Beschluss.
 Aufhebung bisherigen Rechts
 Art. 2.
-1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrkräfte im Jahr 2008 vom 4. Dezember 20073 wird aufgehoben.
+1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrpersonen im Jahr 2009 vom 2. Dezember 20083 wird aufgehoben.
 Vollzug
 Art. 3.
-1 Dieser Beschluss wird im Jahr 2009 angewendet.
-Die Präsidentin der Regierung
-Heidi Hanselmann
-Der Leiter der Staatskanzlei a.i.:
-Rolf Vorburger
+1 Dieser Beschluss wird im Jahr 2010 angewendet.
+Der Präsident der Regierung:
+Josef Keller
+Der Staatssekreträr:
+Canisius Braun
 
 Anhang
-Besoldung der Volksschul-Lehrpersonen im Jahr 2009
+Besoldung der Volksschul-Lehrkräfte im Jahr 2010
 
 1.Gehälter
-Klasse/Stufe Primar-Lehrpersonen sowie
+Primar-Lehrpersonen sowie Arbeits- und
 Kindergarten-Lehrpersonen
-Arbeits- und HauswirtschaftsLehrpersonen
-Jahresgehalt
-Jahresgehalt mit Jahresgehalt ohne 13. Jahresgehalt mit 13.
-ohne 13.
-13.
-Monatsgehalt
-Monatsgehalt
-Monatsgehalt
-Monatsgehalt
+Hauswirtschafts-Lehrpersonen
+Jahresgehalt ohne
+Jahresgehalt mit
+Jahresgehalt ohne
+Jahresgehalt mit
+13. Monatsgehalt
+13. Monatsgehalt 13. Monatsgehalt 13. Monatsgehalt
+Klasse/Stufe
 Fr.
 Fr.
 Fr.
@@ -78,6 +77,8 @@ C7
 C8
 C9
 D1
+D2
+D3
 
 65 929.50
 69 120.15
@@ -101,6 +102,8 @@ D1
 101 021.75
 101 021.75
 102 084.85
+103 254.35
+104 317.45
 
 71 423.65
 74 880.15
@@ -124,6 +127,8 @@ D1
 109 440.25
 109 440.25
 110 591.90
+111 858.90
+113 010.55
 
 53 168.55
 55 296.05
@@ -147,6 +152,8 @@ D1
 80 285.70
 80 285.70
 81 348.80
+82 411.90
+83 476.30
 
 57 599.25
 59 904.05
@@ -170,58 +177,43 @@ D1
 86 976.20
 86 976.20
 88 127.85
-
-D2
-
-103 254.35
-
-111 858.90
-
-82 411.90
-
 89 279.55
+90 432.65
 
-D3
 D4
+
+105 381.80
+
+114 163.60
+
+84 539.40
+
+91 584.35
+
 D5
 D6
 
-104 317.45
-105 381.80
 106 551.35
 107 614.45
 
-113 010.55
-114 163.60
 115 430.65
 116 582.30
 
-83 476.30
-84 539.40
 85 602.50
 86 665.55
 
-90 432.65
-91 584.35
 92 736.05
 93 887.70
 
-Schulische Heilpädagoginnen und Real- und Sekundar-Lehrpersonen sowie
-Heilpädagogen ohne Lehrdiplom Schulische Heilpädagoginnen und
-für Regelklassen oder
-Heilpädagogen mit Lehrdiplom für
-Kindergarten
-Regelklassen oder Kindergarten
-Klasse/Stufe Jahresgehalt
-Jahresgehalt mit Jahresgehalt ohne 13. Jahresgehalt mit 13.
-ohne 13.
-13.
-Monatsgehalt
-Monatsgehalt
-Monatsgehalt
-Monatsgehalt
-Fr.
-Fr.
+Schulische Heilpädagoginnen und
+Heilpädagogen ohne Lehrdiplom
+für Regelklassen oder Kindergarten
+Jahresgehalt
+Jahresgehalt mit
+ohne
+13. Monatsgehalt
+13. Monatsgehalt
+Klasse/Stufe
 Fr.
 Fr.
 
@@ -306,6 +298,20 @@ D4
 126 144.55
 127 296.15
 
+Real- und Sekundar-Lehrpersonen sowie
+Schulische Heilpädagoginnen und
+Heilpädagogen mit Lehrdiplom für
+Regelklassen oder Kindergarten
+Jahresgehalt ohne
+13. Monatsgehalt
+
+Jahresgehalt mit
+13. Monatsgehalt
+
+Fr.
+
+Fr.
+
 83 689.25
 87 304.20
 90 919.25
@@ -366,8 +372,8 @@ Fr.
 Lehrpersonen mit mehr als drei Klassen
 Primar-Lehrpersonen mit drei Klassen und wenigstens 16 Schülerinnen und
 Schülern
-Klassenlehrerzulage Kindergarten/Primarschule
-Klassenlehrerzulage Oberstufe/Kleinklassen
+Klassenlehrerzulage Kindergarten / Primarschule
+Klassenlehrerzulage Oberstufe / Kleinklassen
 
 6343.25
 4228.90
@@ -390,12 +396,12 @@ Geburtszulage
 1360.00
 
 4.Besondere Leistungsprämien
-Für besondere Leistungsprämien stehen 0,4 Prozent der Lohnsumme der
+Für besondere Leistungsprämien stehen 0,3 Prozent der Lohnsumme der
 Lehr-Personen der Volksschule und des Kindergartens sowie der FachLehrpersonen für Therapien und Stützunterricht, einschliesslich
-Arbeitgeberbeiträge an die Personalversicherungen zur Verfügung.
-Massgebend ist die Rechnung des Jahres 2008.
+Arbeitgeberbeiträge an die Personalversicherungen, zur Verfügung.
+Massgebend ist die Rechnung des Jahres 2009.
 
-1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2009 (SchBl 2009,
-Nr. 1); in Vollzug ab 1. Januar2009.
-2 sGS 231.51.
-3 nGS 42-108 (sGS 213.513).
+1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2010 (SchBl 2010,
+Nr. 1); in Vollzug ab 1. Januar2010.
+2 sGS 213.51.
+3 nGS 43-147 (sGS 213.513).
