@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "731.01.1"
 title: "RÈGLEMENT d'application de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public et de la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a692e7df-2c0b-49c8-b4a7-49af13ff59af/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/731.01.1?id=0e33142a-3426-4fd5-9e14-f65caf8654bf"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18466"
 format: "portal-html"
 ---
@@ -21,15 +21,15 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi fédérale sur l'utilisation des forces hydrauliques du 22 décembre 1916, modifiée par la loi du 20 juin 1952[^1] , et ses dispositions d'application[^2]
 
-vu la loi fédérale sur la pêche, du 21 décembre 1888 , et ses dispositions d'application[^3]
+vu la loi fédérale sur la pêche, du 21 décembre 1888[^3] , et ses dispositions d'application[^4]
 
-vu la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public, modifiée par la loi du 27 novembre 1951[^4]
+vu la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public, modifiée par la loi du 27 novembre 1951[^5]
 
-vu la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal[^5]
+vu la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal[^6]
 
-vu la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans riverains[^6]
+vu la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans riverains[^7]
 
-vu le préavis du Département des travaux publics
+vu le préavis du Département des travaux publics[^8]
 
 arrête
 
@@ -39,33 +39,33 @@ arrête
 
 <sup>1</sup> Le présent règlement est applicable sous réserve des lois fédérales et de leurs ordonnances d'application, particulièrement en matière d'utilisation des forces hydrauliques, de pêche, de navigation, de police des eaux, d'installations électriques, d'hygiène, ainsi que des lois et règlements cantonaux concernant l'utilisation des lacs et cours d'eau, les eaux souterraines, le marchepied, les constructions, les installations électriques et industrielles, la pêche, la police des eaux, la protection des eaux contre la pollution, la navigation.
 
-###### Art. 2 Terminologie[^7]
+###### Art. 2 Terminologie[^9]
 
 <sup>1</sup> Dans le présent règlement :
 
 - "usager" désigne, d'une manière générale, l'usinier, le titulaire de concession perpétuelle, à terme ou à bien plaire, ainsi que celui qui pratique l'irrigation ;
 - "requérant", celui qui demande une concession ;
 - "concessionnaire", le titulaire d'une concession de n'importe quelle nature ;
-- "département", le Département des travaux publics ;
+- "département", le Département de la sécurité et de l'environnement ;
 - LUFH : la loi fédérale sur l'utilisation des forces hydrauliques[^1] ;
-- LVU : la loi vaudoise sur l'utilisation des lacs et cours d'eau[^4] ;
-- LVES : la loi vaudoise sur les eaux souterraines[^5] .
+- LVU : la loi vaudoise sur l'utilisation des lacs et cours d'eau[^5] ;
+- LVES : la loi vaudoise sur les eaux souterraines[^6] .
 
-###### Art. 3 …[^8]
+###### Art. 3 …[^10]
 
-###### Art. 3a Ouvrages fixes[^9]
+###### Art. 3a Ouvrages fixes[^11]
 
 <sup>1</sup> Tout ouvrage fixe établi sur le domaine public en vertu d'une concession demeure accessible au public.
 
-<sup>2</sup> A titre exceptionnel, la concession peut stipuler une interdiction d'accès ou d'un usage spécifique qui est affichée, à la diligence du concessionnaire, au pilier de la commune et sur l'ouvrage qu'elle doit protéger. Celui qui contrevient à cette interdiction est passible d'une amende de 30 francs au maximum, peine qui peut être doublée en cas de récidive. La poursuite n'a lieu que sur plainte du concessionnaire. Elle est régie par la loi sur les contraventions[^10] .
+<sup>2</sup> A titre exceptionnel, la concession peut stipuler une interdiction d'accès ou d'un usage spécifique qui est affichée, à la diligence du concessionnaire, au pilier de la commune et sur l'ouvrage qu'elle doit protéger. Celui qui contrevient à cette interdiction est passible d'une amende de 30 francs au maximum, peine qui peut être doublée en cas de récidive. La poursuite n'a lieu que sur plainte du concessionnaire. Elle est régie par la loi sur les contraventions[^12] .
 
 <sup>3</sup> Pour les fonds faisant partie du domaine public et compris dans le périmètre de la concession, les alinéas 1 et 2 du présent article sont applicables par analogie.
 
-###### Art. 3b Constructions légères[^11]
+###### Art. 3b Constructions légères[^13]
 
-<sup>1</sup> L'accès à toute construction légère au sens de l'article 677 du Code civil suisse établie sur le domaine public en vertu d'une autorisation ou d'une concession est interdit au public à moins que le propriétaire de cette construction ne l'autorise sous sa seule responsabilité.
+<sup>1</sup> L'accès à toute construction légère au sens de l'article 677 du Code civil suisse[^14] établie sur le domaine public en vertu d'une autorisation ou d'une concession est interdit au public à moins que le propriétaire de cette construction ne l'autorise sous sa seule responsabilité.
 
-<sup>2</sup> L'interdiction d'accès est affichée, à la diligence du propriétaire de la construction, au pilier de la commune et sur la construction qu'elle doit protéger. Celui qui contrevient à cette interdiction est passible d'une amende de 30 francs au maximum, peine qui peut être doublée en cas de récidive. La poursuite n'a lieu que sur plainte du propriétaire. Elle est régie par la Loi sur les contraventions[^10] .
+<sup>2</sup> L'interdiction d'accès est affichée, à la diligence du propriétaire de la construction, au pilier de la commune et sur la construction qu'elle doit protéger. Celui qui contrevient à cette interdiction est passible d'une amende de 30 francs au maximum, peine qui peut être doublée en cas de récidive. La poursuite n'a lieu que sur plainte du propriétaire. Elle est régie par la Loi sur les contraventions[^12] .
 
 <sup>3</sup> Les fonds faisant partie du domaine public et compris dans le périmètre de l'autorisation ou de la concession demeurent accessibles au public. A titre exceptionnel, l'autorisation ou la concession peut stipuler une interdiction d'accès ou d'un usage spécifique; dans un tel cas, l'article 3a, alinéa 2 du présent règlement est applicable par analogie.
 
@@ -105,13 +105,13 @@ arrête
 
 ###### Art. 11 Taxes et redevances. Hypothèque légale
 
-<sup>1</sup> Pour toutes les taxes et redevances dues en vertu des articles 13 et 27 LVU[^4] , l'Etat est au bénéfice de l'hypothèque légale prévue à l'article 188 de la loi d'introduction du code civil suisse (LVU, art. 30).
+<sup>1</sup> Pour toutes les taxes et redevances dues en vertu des articles 13 et 27 LVU[^5] , l'Etat est au bénéfice de l'hypothèque légale prévue à l'article 188 de la loi d'introduction du code civil suisse (LVU, art. 30).
 
 ###### Art. 12 Echéance
 
 <sup>1</sup> La taxe de concession est exigible lors de l'octroi de la concession. Elle reste acquise à l'Etat, même si la concession accordée n'est pas utilisée.
 
-<sup>2</sup> La redevance annuelle doit être acquittée en mains du receveur pour le 31 mai. En cas de retard, il est dû un intérêt moratoire au taux fixé par la loi annuelle d'impôt[^12] .
+<sup>2</sup> La redevance annuelle doit être acquittée en mains du receveur pour le 31 mai. En cas de retard, il est dû un intérêt moratoire au taux fixé par la loi annuelle d'impôt[^15] .
 
 <sup>3</sup> Si la taxe ou la redevance annuelle n'est pas acquittée après sommation, la concession peut être retirée.
 
@@ -119,7 +119,7 @@ arrête
 
 ## Titre I Demande de concession
 
-###### Art. 13 Demande[^13]
+###### Art. 13 Demande[^16]
 
 <sup>1</sup> La demande est adressée au département accompagnée de l'avant-projet des travaux envisagés.
 
@@ -145,7 +145,7 @@ arrête
 
 <sup>1</sup> Les cotes d'altitude du projet sont rattachées au nivellement topographique cantonal ou fédéral (R.P.N. 373,60 m).
 
-###### Art. 16 Transmission à l'autorité fédérale[^14]
+###### Art. 16 Transmission à l'autorité fédérale[^17]
 
 <sup>1</sup> Si aucun motif d'intérêt public ne s'oppose à l'octroi de la concession, le département adresse la demande au Département fédéral compétent avec le rapport explicatif exigé par l'autorité fédérale.
 
@@ -165,9 +165,9 @@ arrête
 
 <sup>6</sup> Le département peut ouvrir l'enquête durant l'examen du dossier par l'autorité fédérale; la décision de cette dernière est réservée.
 
-###### Art. 18 Expertise[^15]
+###### Art. 18 Expertise[^18]
 
-<sup>1</sup> Si le Conseil d'Etat juge nécessaire de faire procéder à une expertise, il désigne à cet effet au moins deux experts pour examiner les oppositions.
+<sup>1</sup> Si le département juge nécessaire de faire procéder à une expertise, il désigne à cet effet au moins deux experts pour examiner les oppositions.
 
 <sup>2</sup> Les experts adressent un rapport écrit au département, qui n'est pas tenu de le communiquer aux intéressés.
 
@@ -179,11 +179,11 @@ arrête
 
 <sup>3</sup> Si le dépôt requis n'est pas effectué dans le délai fixé, il n'est pas entré en matière sur la demande.
 
-###### Art. 20 Oppositions et octroi[^16]
+###### Art. 20 Oppositions et octroi[^19]
 
-<sup>1</sup> La concession est accordée par le Conseil d'Etat qui statue définitivement sur les oppositions ne relevant pas des tribunaux.
+<sup>1</sup> La concession est accordée par le département qui statue sur les oppositions ne relevant pas des tribunaux.
 
-###### Art. 21 Teneur de la concession[^17]
+###### Art. 21 Teneur de la concession[^20]
 
 <sup>1</sup> L'acte de concession doit mentionner :
 
@@ -201,10 +201,10 @@ arrête
 - l. la participation de l'Etat aux bénéfices et les contrôles qu'elle entraîne ;
 - m. la participation de l'Etat à l'administration de l'entreprise ;
 - n. la justification du capital de construction, l'établissement des comptes de construction et d'exploitation et les taux d'amortissement de ceux-ci ; la fixation de la valeur d'origine des installations ;
-- o. les tarifs de vente de l'énergie, la fourniture d'énergie à titre gratuit ou à prix réduits, la réduction des tarifs en raison du rendement financier et le versement de ristournes aux communes desservies ;
-- p. la délimitation des réseaux de distribution ;
+- o. ...
+- p. ...
 - q. la participation du concessionnaire aux frais de correction et d'entretien du cours d'eau ;
-- r. le droit d'établissement des électriciens autorisés à effectuer les travaux d'installations intérieures ou de réparation ;
+- r. ...
 - s. l'obligation de maintenir en bon état les installations soumises au droit de retour et au droit de rachat.
 
 ###### Art. 22 Acceptation
@@ -215,19 +215,19 @@ arrête
 
 ### Chapitre I Exécution des travaux et surveillance
 
-###### Art. 23 Enquête sur projet définitif[^18]
+###### Art. 23 Enquête sur projet définitif[^21]
 
 <sup>1</sup> Avant le commencement des travaux, le projet définitif est soumis à une enquête publique de trente jours au greffe municipal de la commune intéressée.
 
 <sup>2</sup> Si l'enquête intéresse le territoire de plusieurs communes, elle a lieu à la préfecture.
 
-<sup>3</sup> Le Conseil d'Etat statue définitivement sur les oppositions, sous réserve des droits des tiers.
+<sup>3</sup> Le département statue sur les oppositions, sous réserve des droits des tiers.
 
 ###### Art. 24 Plans des barrages
 
 <sup>1</sup> Les plans des barrages doivent être accompagnés des calculs statiques et des rapports géologiques.
 
-###### Art. 25 Délais d'exécution[^19]
+###### Art. 25 Délais d'exécution[^22]
 
 <sup>1</sup> Les travaux doivent être commencés à la date fixée par l'autorité concédante et achevés dans le délai imparti par l'acte de concession, sous peine de déchéance de celle-ci.
 
@@ -273,9 +273,9 @@ arrête
 
 <sup>2</sup> Il ne peut être fait aucun apport de matériaux (déblais, gravois, etc.) dans le lit des lacs et cours d'eau ou à proximité immédiate sans l'autorisation du département.
 
-###### Art. 32 Usage de l'eau[^20]
+###### Art. 32 Usage de l'eau[^23]
 
-<sup>1</sup> L'eau ne peut être utilisée d'une manière ou dans un but autres que ceux prévus dans la concession sans l'autorisation du Conseil d'Etat.
+<sup>1</sup> L'eau ne peut être utilisée d'une manière ou dans un but autres que ceux prévus dans la concession sans l'autorisation du département.
 
 ###### Art. 33
 
@@ -287,13 +287,13 @@ arrête
 
 ###### Art. 34 Participation aux travaux d'endiguement
 
-<sup>1</sup> Indépendamment des contributions périmétriques qui peuvent lui être imposées en vertu de la loi sur la police des eaux[^21] , le concessionnaire peut être appelé à participer par une contribution spéciale aux travaux de correction et d'entretien de la section du cours d'eau concédée.
+<sup>1</sup> Indépendamment des contributions périmétriques qui peuvent lui être imposées en vertu de la loi sur la police des eaux[^24] , le concessionnaire peut être appelé à participer par une contribution spéciale aux travaux de correction et d'entretien de la section du cours d'eau concédée.
 
 <sup>2</sup> Cette contribution spéciale ne dépassera pas le 25 % du coût des travaux, déduction faite des subsides fédéral et cantonal.
 
 ###### Art. 35 Mise en service
 
-<sup>1</sup> L'usine ne peut être mise en service qu'après reconnaissance des travaux par le département (Cf. LVU, art. 12)[^4] .
+<sup>1</sup> L'usine ne peut être mise en service qu'après reconnaissance des travaux par le département (Cf. LVU, art. 12)[^5] .
 
 ###### Art. 36 Rétablissement des passages
 
@@ -321,7 +321,7 @@ arrête
 
 ###### Art. 40 Occupation des biens publics
 
-<sup>1</sup> Si l'érection d'ouvrages du concessionnaire nécessite la constitution de droits de superficie sur des biens dépendant du domaine public ou du chapitre de l'Etat, les contributions périmétriques découlant de la loi sur la police des eaux[^21] qui frappent les parcelles grevées du droit de superficie sont supportées par le concessionnaire.
+<sup>1</sup> Si l'érection d'ouvrages du concessionnaire nécessite la constitution de droits de superficie sur des biens dépendant du domaine public ou du chapitre de l'Etat, les contributions périmétriques découlant de la loi sur la police des eaux[^24] qui frappent les parcelles grevées du droit de superficie sont supportées par le concessionnaire.
 
 ###### Art. 41 Déversements dans les biefs usiniers
 
@@ -337,9 +337,9 @@ arrête
 
 ### Chapitre II Modifications aux travaux résultant d'une concession
 
-###### Art. 43 Procédure[^22]
+###### Art. 43 Procédure[^25]
 
-<sup>1</sup> Le concessionnaire ne peut, sans l'autorisation préalable du Conseil d'Etat, modifier les travaux exécutés pour utiliser la concession, moteurs hydrauliques compris.
+<sup>1</sup> Le concessionnaire ne peut, sans l'autorisation préalable du département, modifier les travaux exécutés pour utiliser la concession, moteurs hydrauliques compris.
 
 <sup>2</sup> La demande d'autorisation est accompagnée des pièces requises par le département.
 
@@ -347,9 +347,9 @@ arrête
 
 ### Chapitre III Transfert de la concession
 
-###### Art. 44 Agrément[^23]
+###### Art. 44 Agrément[^26]
 
-<sup>1</sup> La concession ne peut être transférée sans l'agrément du Conseil d'Etat si elle porte sur 100 CV et plus, et du département dans les autres cas.
+<sup>1</sup> La concession ne peut être transférée sans l'agrément du département.
 
 <sup>2</sup> L'agrément ne peut être refusé si l'acquéreur satisfait à toutes les exigences de la concession et si le transfert n'est pas contraire à l'intérêt public.
 
@@ -377,9 +377,9 @@ arrête
 
 <sup>2</sup> L'immatriculation a lieu, à la requête et aux frais du concessionnaire, sur présentation de l'acte de concession et des plans reconnus comme annexe et partie intégrante de celui-ci.
 
-###### Art. 49 Transfert[^24]
+###### Art. 49 Transfert[^27]
 
-<sup>1</sup> Le conservateur du registre foncier ne peut effectuer le transfert d'une concession immatriculée à titre de droit distinct et permanent sans s'être assuré de l'agrément du Conseil d'Etat.
+<sup>1</sup> Le conservateur du registre foncier ne peut effectuer le transfert d'une concession immatriculée à titre de droit distinct et permanent sans s'être assuré de l'agrément du département.
 
 ### Chapitre V Mention du droit de retour au registre foncier
 
@@ -393,9 +393,9 @@ arrête
 
 <sup>1</sup> La redevance annuelle est exigible dès la mise en service de l'usine. En cas de mise en service partielle avant l'achèvement des travaux, la redevance est perçue proportionnellement à la force effectivement utilisée.
 
-###### Art. 52 Réductions - Usage momentané de la force[^25]
+###### Art. 52 Réductions - Usage momentané de la force[^28]
 
-<sup>1</sup> Pour les établissements qui ne font qu'un usage momentané de la force, tels que battoirs, huileries, la redevance annuelle est réduite au prorata du temps employé, mais de 75 % au maximum; la redevance minimum est de Fr. 20.- (cf. LVU, art. 14)[^4] .
+<sup>1</sup> Pour les établissements qui ne font qu'un usage momentané de la force, tels que battoirs, huileries, la redevance annuelle est réduite au prorata du temps employé, mais de 75 % au maximum; la redevance minimum est de Fr. 20.- (cf. LVU, art. 14)[^5] .
 
 ###### Art. 53 Suspension d'exploitation
 
@@ -405,24 +405,16 @@ arrête
 
 ### Chapitre VII Dispositions spéciales applicables aux entreprises de production d'énergie
 
-###### Art. 54 Commission de surveillance[^26]
-
-<sup>1</sup> L'exécution des diverses obligations du concessionnaire, découlant des lois et règlements ainsi que de l'acte de concession, est contrôlée par une «commission cantonale de surveillance des entreprises électriques» agissant comme organe consultatif au nom du Conseil d'Etat.
-
-<sup>2</sup> La composition et les attributions de cette commission font l'objet d'un règlement du Conseil d'Etat.
-
-<sup>3</sup> Les frais de la commission sont supportés par les entreprises concessionnaires au prorata de leur production d'énergie.
+###### Art. 54 …[^29]
 
 ###### Art. 55 Rachat
 
 <sup>1</sup> Moyennant avertissement donné cinq ans à l'avance, l'Etat peut racheter en tout temps, après un terme égal ou supérieur au tiers de la durée de la concession, mais au moins vingt ans, l'entreprise du concessionnaire, contre paiement :
 
 - a. pour les installations soumises au droit de retour en vertu de l'article 67 a) LUFH[^1] , du solde du compte de construction établi conformément à l'article 60 ci-après ;
-- b. pour les autres installations (LUFH, art. 67 b), d'une juste indemnité fixée par des experts et, à défaut d'entente, par arbitrage conformément au Code de procédure civile[^27] . En aucun cas, cette indemnité ne peut être inférieure au montant total du compte de construction, déduction faite des amortissements conventionnels et du solde du fonds de renouvellement.
+- b. pour les autres installations (LUFH, art. 67 b), d'une juste indemnité fixée par des experts et, à défaut d'entente, par arbitrage conformément au Code de procédure civile[^30] . En aucun cas, cette indemnité ne peut être inférieure au montant total du compte de construction, déduction faite des amortissements conventionnels et du solde du fonds de renouvellement.
 
-###### Art. 56 Contrats en cours[^28]
-
-<sup>1</sup> L'Etat a la faculté et, si le concessionnaire le demande, l'obligation de reprendre et de maintenir les contrats de livraison en vigueur, à l'exception cependant de ceux qui n'ont pas été approuvés par le Conseil d'Etat, conformément à l'article 67 ci-après.
+###### Art. 56 …[^31]
 
 ###### Art. 57 Retour
 
@@ -439,22 +431,19 @@ arrête
 
 <sup>1</sup> En cas de rachat ou à l'expiration de la concession, le concessionnaire doit remettre en bon état d'entretien tous les ouvrages et installations repris par l'Etat. A ce défaut, l'Etat peut retenir le coût des réparations sur les indemnités dues au concessionnaire.
 
-###### Art. 60 Compte de construction[^29]
+###### Art. 60 Compte de construction[^32]
 
-<sup>1</sup> Le concessionnaire doit tenir un compte de construction dont le montant est diminué annuellement des amortissements dont les taux sont fixés d'un commun accord ou, à ce défaut, par des experts.
+<sup>1</sup> …
 
-<sup>2</sup> Il est tenu des comptes séparés :
+<sup>2</sup> …
 
-- a. des installations soumises au droit de retour selon l'article 67 a) LUFH ;
-- b. des installations qui peuvent être reprises moyennant indemnité selon l'article 67 b) LUFH, y compris les lignes principales de transport à haute tension. En cas de dévaluation monétaire, le solde de ces comptes est revalorisé en conséquence.
+<sup>3</sup> …
 
-<sup>3</sup> Si une installation figure encore au compte de construction lors de son remplacement ou de sa suppression, le montant à amortir est annulé. Le taux d'amortissement de la nouvelle installation peut être révisé en conséquence.
-
-<sup>4</sup> Durant les dix dernières années de la concession, ainsi que dès la notification de la décision de rachat, le concessionnaire ne peut plus incorporer de nouvelles valeurs au compte de construction sans l'autorisation de l'Etat. Le Conseil d'Etat arrête, d'entente avec le concessionnaire, l'amortissement spécial de ces nouvelles installations. A défaut d'autorisation, ces valeurs sont considérées comme totalement amorties lors de la prise de possession par l'Etat.
+<sup>4</sup> Durant les dix dernières années de la concession, ainsi que dès la notification de la décision de rachat, le concessionnaire ne peut plus incorporer de nouvelles valeurs au compte de construction sans l'autorisation de l'Etat. Le département arrête, d'entente avec le concessionnaire, l'amortissement spécial de ces nouvelles installations. A défaut d'autorisation, ces valeurs sont considérées comme totalement amorties lors de la prise de possession par l'Etat.
 
 ###### Art. 61 Participation à l'administration
 
-<sup>1</sup> L'Etat peut exiger de participer à l'administration de l'entreprise concessionnaire par la désignation d'administrateurs conformément aux articles 762 et 926 du Code des obligations[^30] .
+<sup>1</sup> L'Etat peut exiger de participer à l'administration de l'entreprise concessionnaire par la désignation d'administrateurs conformément aux articles 762 et 926 du Code des obligations[^33] .
 
 ###### Art. 62 Participation au capital
 
@@ -462,11 +451,11 @@ arrête
 
 <sup>2</sup> Il peut céder ce droit à la Compagnie vaudoise d'électricité ou à d'autres établissements placés sous son contrôle.
 
-###### Art. 63 Part au bénéfice[^31]
+###### Art. 63 Part au bénéfice[^34]
 
 <sup>1</sup> Le concessionnaire verse annuellement à l'Etat une participation au bénéfice dès que le dividende dépasse 4 %.
 
-<sup>2</sup> Cette participation est égale au 50 % du solde du compte de pertes et profits, après déduction des amortissements normaux, fixés conformément à l'article 60 ci-dessus, des versements légaux au fonds de réserve, des versements aux fonds spéciaux autorisés par le Conseil d'Etat et d'un premier dividende de 4 %.
+<sup>2</sup> Cette participation est égale au 50 % du solde du compte de pertes et profits, après déduction des amortissements normaux, fixés conformément à l'article 60 ci-dessus, des versements légaux au fonds de réserve, des versements aux fonds spéciaux autorisés par le département et d'un premier dividende de 4 %.
 
 ###### Art. 64 Compte annuel
 
@@ -478,49 +467,33 @@ arrête
 
 <sup>1</sup> Le concessionnaire doit se soumettre à tout contrôle de la comptabilité et des installations par la commission de surveillance ou par une fiduciaire désignée à cet effet.
 
-###### Art. 66 Versement proportionnel à la production[^32]
+###### Art. 66 Versement proportionnel à la production[^35]
 
 <sup>1</sup> Le concessionnaire a la faculté de se libérer du versement de la participation au bénéfice et des contrôles prévus aux articles 63, 64, 2e alinéa, et 65 ci-dessus moyennant un versement proportionnel aux kilowattheures produits par les eaux vaudoises.
 
-<sup>2</sup> Le Conseil d'Etat en fixe le montant et les conditions ; il peut les modifier en tout temps.
+<sup>2</sup> Le département en fixe le montant et les conditions ; il peut les modifier en tout temps.
 
-###### Art. 67 Vente de l'énergie. Approbation par le Conseil d'Etat[^33]
+###### Art. 67 …[^36]
 
-<sup>1</sup> Tous les tarifs de vente de l'énergie électrique, ainsi que les conventions conclues entre le concessionnaire et les communes (ou services intercommunaux) relatives aux prix de l'énergie, aux ristournes et à la délimitation des réseaux doivent être approuvés par le Conseil d'Etat.
+###### Art. 68 …[^37]
 
-###### Art. 68 Prix de l'énergie[^34]
-
-<sup>1</sup> Le Conseil d'Etat peut exiger que le concessionnaire réduise les prix de l'énergie livrée dans son réseau si, compte tenu de tous les éléments d'appréciation, ses conditions sont nettement plus onéreuses que celles faites dans les autres réseaux du canton.
-
-###### Art. 69 Services publics[^35]
-
-<sup>1</sup> Le prix de l'énergie fournie aux services publics (hôpitaux, infirmeries, bâtiments d'instruction, éclairage public) doit être inférieur d'au moins 20 % au tarif général, à l'exception de certains tarifs réduits spéciaux (eau chaude, chauffage, cuisson, etc.).
+###### Art. 69 …[^38]
 
 ###### Art. 70 Durée des contrats
 
 <sup>1</sup> Le concessionnaire ne peut conclure aucun contrat de vente d'énergie d'une durée de plus de vingt ans ou dont la durée dépasse l'échéance de sa concession.
 
-###### Art. 71 Délimitation des réseaux[^36]
+###### Art. 71 …[^39]
 
-<sup>1</sup> Le Conseil d'Etat peut s'opposer à toute modification des réseaux vaudois de distribution qui aurait pour effet de provoquer des enchevêtrements de réseaux, une multiplication des lignes aériennes ou un renchérissement du prix de l'énergie.
+###### Art. 72 …[^40]
 
-<sup>2</sup> Les réseaux doivent être conçus de manière à ménager le plus possible la beauté des sites et à limiter au strict minimum les supports des lignes aériennes dans les terres cultivables.
+###### Art. 73 …[^41]
 
-###### Art. 72 …[^37]
+###### Art. 74 …[^42]
 
-###### Art. 73 …[^38]
+###### Art. 75 …[^43]
 
-###### Art. 74 …[^39]
-
-###### Art. 75 …[^40]
-
-###### Art. 76 Monopole des installations[^41]
-
-<sup>1</sup> Le concessionnaire ne peut réserver, soit à son profit, soit en faveur d'un tiers, le monopole des travaux d'installations intérieures et de vente du matériel dans son réseau de distribution.
-
-<sup>2</sup> Il est tenu d'accorder l'autorisation d'établir des installations intérieures aux gens du métier, au sens des articles 120 et suivants de l'ordonnance fédérale du 7 juillet 1933 sur l'établissement, l'exploitation et l'entretien des installations électriques à fort courant, modifiée par l'arrêté du Conseil fédéral du 24 octobre 1949.
-
-<sup>3</sup> Il peut cependant subordonner cette autorisation à la condition que le bénéficiaire ait un service de réparation et qu'il soit établi à distance raisonnable de la zone desservie.
+###### Art. 76 …[^44]
 
 ## Titre IV Droits perpétuels
 
@@ -550,7 +523,7 @@ arrête
 
 <sup>2</sup> Elle mentionne le nom, le prénom, la filiation et le domicile du requérant; s'il s'agit d'une personne morale, la raison sociale et le siège. Elle indique en outre le lac ou le cours d'eau, ainsi que le but de la demande.
 
-###### Art. 80 Pièces à fournir[^42]
+###### Art. 80 Pièces à fournir[^45]
 
 <sup>1</sup> Le projet, présenté en trois exemplaires, comprend en règle générale, le plan de situation extrait du plan cadastral, dressé par un géomètre officiel ainsi que les coupes nécessaires à l'intelligence du projet.
 
@@ -558,7 +531,7 @@ arrête
 
 <sup>3</sup> …
 
-<sup>4</sup> S'il s'agit de captages, la demande est adressée, par l'intermédiaire de la préfecture, accompagnée des pièces mentionnées dans les «instructions sur la procédure à suivre pour l'obtention du droit de dériver une source»[^43] .
+<sup>4</sup> S'il s'agit de captages, la demande est adressée, par l'intermédiaire de la préfecture, accompagnée des pièces mentionnées dans les «instructions sur la procédure à suivre pour l'obtention du droit de dériver une source»[^46] .
 
 <sup>5</sup> S'il s'agit de pompes hydrothermiques, la demande doit être accompagnée des pièces exigées par la circulaire du Conseil fédéral du 18 octobre 1949.
 
@@ -570,19 +543,15 @@ arrête
 
 <sup>2</sup> Le département peut dispenser de l'enquête les demandes de minime importance.
 
-###### Art. 82 Oppositions[^44]
+###### Art. 82 Oppositions[^47]
 
-<sup>1</sup> Le Conseil d'Etat statue définitivement sur les oppositions qui ne relèvent pas des tribunaux.
+<sup>1</sup> Le département statue sur les oppositions qui ne relèvent pas des tribunaux.
 
-###### Art. 83 Octroi de la concession. Compétence[^45]
+###### Art. 83 …[^48]
 
-<sup>1</sup> La concession est accordée par le Conseil d'Etat s'il s'agit d'installations durables et d'une certaine importance, telles que dérivation d'eau pour l'alimentation d'un réseau public, utilisation d'eau industrielle dans les fabriques, pompes hydrothermiques, piscicultures de commerce, établissements de bains publics, ports, ouvrages de défense contre l'érosion. L'assentiment de l'autorité fédérale demeure réservé pour les pompages hydrothermiques.
+###### Art. 84 Forme et durée[^49]
 
-<sup>2</sup> Le département est compétent pour autoriser les installations temporaires ou peu importantes, entre autres les pompages pour arrosage, les piscicultures d'élevage, les viviers, les petites constructions nautiques, ainsi que les installations tolérées dans les zones frappées d'interdiction de bâtir.
-
-###### Art. 84 Forme et durée[^46]
-
-<sup>1</sup> L'autorisation du Conseil d'Etat est donnée sous forme de concession dont la durée n'excède pas cinquante ans s'il s'agit d'installations communales et trente ans s'il s'agit d'installations privées.
+<sup>1</sup> L'autorisation est donnée sous forme de concession dont la durée n'excède pas cinquante ans s'il s'agit d'installations communales et trente ans s'il s'agit d'installations privées.
 
 <sup>2</sup> A l'exception du permis de vivier et du permis d'extraction de matériaux, l'autorisation du département est accordée à bien plaire; elle est révocable en tout temps.
 
@@ -596,13 +565,13 @@ arrête
 
 <sup>3</sup> Les viviers non autorisés sont séquestrés par la gendarmerie et leur contenu versé au cours d'eau.
 
-###### Art. 86 …[^47]
+###### Art. 86 …[^50]
 
-###### Art. 87 …[^48]
+###### Art. 87 …[^51]
 
 ###### Art. 88 Reconnaissance du droit de captage
 
-<sup>1</sup> Celui qui estime être au bénéfice d'un droit de captage, au sens de l'article 8 de la loi du 12 mai 1948 sur les eaux souterraines[^5] , est tenu d'en fournir la preuve avant le 1er janvier 1957, et d'adresser au département le pièces justificatives, ainsi que les plans nécessaires à l'établissement de l'acte récognitif.
+<sup>1</sup> Celui qui estime être au bénéfice d'un droit de captage, au sens de l'article 8 de la loi du 12 mai 1948 sur les eaux souterraines[^6] , est tenu d'en fournir la preuve avant le 1er janvier 1957, et d'adresser au département le pièces justificatives, ainsi que les plans nécessaires à l'établissement de l'acte récognitif.
 
 ###### Art. 89 Dispositions applicables
 
@@ -616,7 +585,7 @@ arrête
 
 <sup>1</sup> La concession s'éteint de plein droit par l'expiration de sa durée ou par la renonciation écrite du concessionnaire.
 
-<sup>2</sup> Le concessionnaire n'est libéré de ses obligations qu'après reconnaissance des lieux par le département. L'article 19 LVU[^4] est applicable par analogie.
+<sup>2</sup> Le concessionnaire n'est libéré de ses obligations qu'après reconnaissance des lieux par le département. L'article 19 LVU[^5] est applicable par analogie.
 
 ###### Art. 92 Déchéance
 
@@ -626,13 +595,13 @@ arrête
 - b. lorsqu'il interrompt l'usage de la concession pendant deux ans et ne le reprend pas dans le délai fixé par le département;
 - c. lorsque, malgré les avertissements de l'autorité, il contrevient à des devoirs essentiels.
 
-###### Art. 93[^49]
+###### Art. 93[^52]
 
-<sup>1</sup> Le titulaire d'une concession du Conseil d'Etat paie à l'Etat, outre une taxe de concession de Fr. 60.-, une redevance annuelle de Fr. 40.- au minimum.
+<sup>1</sup> Le titulaire d'une concession paie à l'Etat, outre une taxe de concession de Fr. 60.–, une redevance annuelle de Fr. 40.– au minimum.
 
 <sup>2</sup> Le titulaire d'une autorisation du département paie à l'Etat une redevance annuelle de Fr. 40.- au minimum.
 
-<sup>3</sup> Les redevances annuelles sont fixées selon un tarif arrêté par le Conseil d'Etat[^50] .
+<sup>3</sup> Les redevances annuelles sont fixées selon un tarif arrêté par le Conseil d'Etat[^53] .
 
 ###### Art. 94 Pompages
 
@@ -642,7 +611,7 @@ arrête
 
 ###### Art. 95 Droits du public
 
-<sup>1</sup> Il ne peut être apporté aucune entrave à la circulation du public sur les passages créés en vertu de concessions ou en application de la loi sur le marchepied[^6] .
+<sup>1</sup> Il ne peut être apporté aucune entrave à la circulation du public sur les passages créés en vertu de concessions ou en application de la loi sur le marchepied[^7] .
 
 <sup>2</sup> Il est interdit d'apposer dans les zones concédées ou aux abords de celles-ci des écriteaux de nature à induire le public en erreur quant à ses droits.
 
@@ -652,65 +621,65 @@ arrête
 
 ###### Art. 96
 
-<sup>1</sup> Celui qui contrevient au présent règlement est puni conformément à l'article 28 de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^4] , modifiée par la loi du 27 novembre 1951.
+<sup>1</sup> Celui qui contrevient au présent règlement est puni conformément à l'article 28 de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^5] , modifiée par la loi du 27 novembre 1951.
 
 ###### Art. 97
 
 <sup>1</sup> Le présent règlement abroge le règlement du 26 avril 1901 pour l'utilisation des lacs et cours d'eau dépendant du domaine public.
 
-<sup>2</sup> Le Département des travaux publics est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+<sup>2</sup> Le Département des travaux publics[^8] est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 [^1]: Loi fédérale du 22.12.1916 sur l'utilisation des forces hydrauliques (RS 721.80)
 [^2]: RS 721.801 à 721.832
-[^3]: Ordonnance du 24.11.1993 relative à la loi fédérale sur la pêche (RS 923.01)
-[^4]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
-[^5]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
-[^6]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09)
-[^7]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^8]: Historique: Modif. 7 du 21.06.1991 (Abrogation Art. 3; entrée en vigueur au 01.07.1991)
-[^9]: Historique: Modif. 9 du 23.09.2002 (Introduction Art. 3a; entrée en vigueur au 23.09.2002)
-[^10]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^11]: Historique: Modif. 9 du 23.09.2002 (Introduction Art. 3b; entrée en vigueur au 23.09.2002)
-[^12]: Publiée au Receuil annuel, mais ne figurant pas au RSV
-[^13]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 1; entrée en vigueur au 05.07.1955)
-[^14]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 2; entrée en vigueur au 05.07.1955; Abrogation Al. 1; entrée en vigueur au 05.07.1955)
-[^15]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^16]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 20; entrée en vigueur au 01.01.2010)
-[^17]: Historique: Modif. 11 du 20.01.2010 (Abrogation Al. 1 o,p,r; entrée en vigueur au 01.01.2010)
-[^18]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 3; entrée en vigueur au 01.01.2010)
-[^19]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 2; entrée en vigueur au 05.07.1955)
-[^20]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 32; entrée en vigueur au 01.01.2010)
-[^21]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-[^22]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^23]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 1; entrée en vigueur au 05.07.1955) / Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^24]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 49; entrée en vigueur au 01.01.2010)
-[^25]: Historique: Modif. 8 du 13.12.1991 (Modification Art. 52; entrée en vigueur au 01.01.1992)
-[^26]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 54; entrée en vigueur au 01.01.2010)
-[^27]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^28]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 56; entrée en vigueur au 01.01.2010)
-[^29]: Historique: Modif. 11 du 20.01.2010 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2010; Modification Al. 4; entrée en vigueur au 01.01.2010)
-[^30]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^31]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 2; entrée en vigueur au 01.01.2010)
-[^32]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 2; entrée en vigueur au 01.01.2010)
-[^33]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 67; entrée en vigueur au 01.01.2010)
-[^34]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 68; entrée en vigueur au 01.01.2010)
-[^35]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 69; entrée en vigueur au 01.01.2010)
-[^36]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 71; entrée en vigueur au 01.01.2010)
-[^37]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 72; entrée en vigueur au 01.01.2007)
-[^38]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 73; entrée en vigueur au 01.01.2007)
-[^39]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 74; entrée en vigueur au 01.01.2007)
-[^40]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 75; entrée en vigueur au 01.01.2007)
-[^41]: Historique: Modif. 4 du 02.10.1970 (Modification Al. 3; entrée en vigueur au 02.10.1970) / Modif. 11 du 20.01.2010 (Abrogation Art. 76; entrée en vigueur au 01.01.2010)
-[^42]: Historique: Modif. 3 du 26.12.1958 (Abrogation Al. 3; entrée en vigueur au 26.12.1958)
-[^43]: Voir règlement du 25.08.1982 sur l'utilisation des pompes à chaleur (BLV 730.05.1)
-[^44]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^45]: Historique: Modif. 3 du 26.12.1958 (Modification Al. 1,2; entrée en vigueur au 26.12.1958) / Modif. 11 du 20.01.2010 (Abrogation Art. 83; entrée en vigueur au 01.01.2010)
-[^46]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^47]: Historique: Modif. 2 du 29.08.1958 (Abrogation Art. 86; entrée en vigueur au 29.08.1958)
-[^48]: Historique: Modif. 2 du 29.08.1958 (Abrogation Art. 87; entrée en vigueur au 29.08.1958)
-[^49]: Historique: Modif. 5 du 24.12.1971 (Modification Art. 93; entrée en vigueur au 01.01.1972) / Modif. 6 du 18.11.1983 (Modification Art. 93; entrée en vigueur au 01.01.1984) / Modif. 8 du 13.12.1991 (Modification Al. 1,2; entrée en vigueur au 01.01.1992) / Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^50]: Tarif du 18.11.1983 pour les concessions et autorisations d'utilisation des eaux publiques à d'autres usages que la force motrice (BLV 721.07.1)
-[^51]: Voir l'organigramme de l'Etat de Vaud
-[^52]: Code civil suisse du 10 décembre 1907, RS 210
-[^53]: Code des obligations du 30 mars 1911, RS 220
-[^54]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+[^3]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+[^4]: Ordonnance du 24.11.1993 relative à la loi fédérale sur la pêche (RS 923.01)
+[^5]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
+[^6]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
+[^7]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09)
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^10]: Historique: Modif. 7 du 21.06.1991 (Abrogation Art. 3; entrée en vigueur au 01.07.1991)
+[^11]: Historique: Modif. 9 du 23.09.2002 (Introduction Art. 3a; entrée en vigueur au 23.09.2002)
+[^12]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^13]: Historique: Modif. 9 du 23.09.2002 (Introduction Art. 3b; entrée en vigueur au 23.09.2002)
+[^14]: Code civil suisse du 10 décembre 1907, RS 210
+[^15]: Publiée au Receuil annuel, mais ne figurant pas au RSV
+[^16]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 1; entrée en vigueur au 05.07.1955)
+[^17]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 2; entrée en vigueur au 05.07.1955; Abrogation Al. 1; entrée en vigueur au 05.07.1955)
+[^18]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^19]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 20; entrée en vigueur au 01.01.2010)
+[^20]: Historique: Modif. 11 du 20.01.2010 (Abrogation Al. 1 o,p,r; entrée en vigueur au 01.01.2010)
+[^21]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 3; entrée en vigueur au 01.01.2010)
+[^22]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 2; entrée en vigueur au 05.07.1955)
+[^23]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 32; entrée en vigueur au 01.01.2010)
+[^24]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
+[^25]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^26]: Historique: Modif. 1 du 05.07.1955 (Modification Al. 1; entrée en vigueur au 05.07.1955) / Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^27]: Historique: Modif. 11 du 20.01.2010 (Modification Art. 49; entrée en vigueur au 01.01.2010)
+[^28]: Historique: Modif. 8 du 13.12.1991 (Modification Art. 52; entrée en vigueur au 01.01.1992)
+[^29]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 54; entrée en vigueur au 01.01.2010)
+[^30]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^31]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 56; entrée en vigueur au 01.01.2010)
+[^32]: Historique: Modif. 11 du 20.01.2010 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2010; Modification Al. 4; entrée en vigueur au 01.01.2010)
+[^33]: Code des obligations du 30 mars 1911, RS 220
+[^34]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 2; entrée en vigueur au 01.01.2010)
+[^35]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 2; entrée en vigueur au 01.01.2010)
+[^36]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 67; entrée en vigueur au 01.01.2010)
+[^37]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 68; entrée en vigueur au 01.01.2010)
+[^38]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 69; entrée en vigueur au 01.01.2010)
+[^39]: Historique: Modif. 11 du 20.01.2010 (Abrogation Art. 71; entrée en vigueur au 01.01.2010)
+[^40]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 72; entrée en vigueur au 01.01.2007)
+[^41]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 73; entrée en vigueur au 01.01.2007)
+[^42]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 74; entrée en vigueur au 01.01.2007)
+[^43]: Historique: Modif. 10 du 04.10.2006 (Abrogation Art. 75; entrée en vigueur au 01.01.2007)
+[^44]: Historique: Modif. 4 du 02.10.1970 (Modification Al. 3; entrée en vigueur au 02.10.1970) / Modif. 11 du 20.01.2010 (Abrogation Art. 76; entrée en vigueur au 01.01.2010)
+[^45]: Historique: Modif. 3 du 26.12.1958 (Abrogation Al. 3; entrée en vigueur au 26.12.1958)
+[^46]: Voir règlement du 25.08.1982 sur l'utilisation des pompes à chaleur (BLV 730.05.1)
+[^47]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^48]: Historique: Modif. 3 du 26.12.1958 (Modification Al. 1,2; entrée en vigueur au 26.12.1958) / Modif. 11 du 20.01.2010 (Abrogation Art. 83; entrée en vigueur au 01.01.2010)
+[^49]: Historique: Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^50]: Historique: Modif. 2 du 29.08.1958 (Abrogation Art. 86; entrée en vigueur au 29.08.1958)
+[^51]: Historique: Modif. 2 du 29.08.1958 (Abrogation Art. 87; entrée en vigueur au 29.08.1958)
+[^52]: Historique: Modif. 5 du 24.12.1971 (Modification Art. 93; entrée en vigueur au 01.01.1972) / Modif. 6 du 18.11.1983 (Modification Art. 93; entrée en vigueur au 01.01.1984) / Modif. 8 du 13.12.1991 (Modification Al. 1,2; entrée en vigueur au 01.01.1992) / Modif. 11 du 20.01.2010 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^53]: Tarif du 18.11.1983 pour les concessions et autorisations d'utilisation des eaux publiques à d'autres usages que la force motrice (BLV 721.07.1)
+[^54]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
