@@ -1,247 +1,141 @@
 ---
 jurisdiction: "GR"
 number: "545.100"
-title: "Vollziehungsverordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
+title: "Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/44663/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/44665/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8300"
 format: "pdf"
 ---
 
-545.100 Ordinanza d'esecuzione della legge federale sul collocamento e il personale a prestito
-emanata dal Gran Consiglio il 26 novembre 1991 1
-in base agli art. 40 e 41 cpv. 2 della legge federale sul collocamento e il personale a prestito del 6 ottobre 1989 (LC) 2 e
-all'art. 15 cpv. 3 della costituzione cantonale 3
-I.
+545.100
 
-Competenza
+Legge d'applicazione sul collocamento e
+sull'assicurazione contro la disoccupazione
+del 19 ottobre 2005
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visti gli art. 40 e 41 della legge federale del 6 ottobre 1989 sul
+collocamento e il personale a prestito (LC) 2) e l'art. 113 della legge
+federale sull'assicurazione obbligatoria contro la disoccupazione e
+l'indennità per insolvenza (LADI) 3);
+visto il messaggio del Governo del 5 luglio 2005 4),
+decide:
 
-Art.
+Servizio pubblico di collocamento
+Art. 1
+1
+L'Ufficio esercita la vigilanza sugli uffici comunali del lavoro, emana le Compiti
+necessarie direttive e provvede alla formazione e al perfezionamento del
+personale.
+2
+Esso provvede a un'efficace collaborazione:
+a) tra gli uffici responsabili del collocamento e dell'assicurazione contro
+la disoccupazione;
+b) con le associazioni dei datori di lavoro e dei lavoratori, nonché con
+altre organizzazioni attive nel campo del collocamento.
+Art. 2
+Per la Cassa di disoccupazione pubblica dei Grigioni il Governo emana un Cassa di disoccupazione pubblica
+regolamento della cassa ai sensi dell'articolo 79 LADI 5).
+Art. 3
+1
+I comuni designano un ufficio quale ufficio comunale del lavoro, che Comuni
+esegue i compiti attribuitigli dalla Confederazione e dal Cantone.
+1) PGC 2005/2006, 600
+2) RS 823.11
+3) RS 837.0
+4) pagina 915
+5) RS 837.0
+
+1.1.2010
 
 1
 
-Principio
+545.100
 
-1 L'Ufficio per l'economia e il turismo dei Grigioni (Ufficio) è responsabile dell'esecuzione della legislazione federale sul
-
-collocamento e il personale a prestito.
-2 Esso rappresenta il Cantone nei confronti degli uffici federali.
-
-II.
-
-Servizio pubblico di collocamento
-
-Art.
-
-2
-
-Ufficio per l'economia e il turismo
-
-1 L'Ufficio esegue le prescrizioni sul servizio pubblico di collocamento.
-2 Esso esercita l'alta vigilanza sugli uffici comunali del lavoro, emana le necessarie istruzioni e provvede alla formazione
-
-e al perfezionamento del personale.
-3 Esso provvede a un'efficace collaborazione
-
-a)
-
-tra gli uffici responsabili del collocamento e dell'assicurazione contro la disoccupazione;
-
-b)
-
-con le associazioni dei datori di lavoro e dei lavoratori nonché con altre organizzazioni attive nel campo del
-collocamento.
-
-Art.
-
+LA della LC e della LADI
+L'ufficio comunale del lavoro riceve in particolare l'annuncio ai sensi
+dell'articolo 17 capoverso 2 LADI 1).
 3
-
-Comuni
-
-1 I comuni gestiscono a proprie spese un ufficio del lavoro.
-2 L'uffcio comunale del lavoro esegue secondo le istruzioni dell'Ufficio le prescrizioni sul servizio pubblico di
-
-collocamento.
-3 Esso può essere chiamato a collaborare in altri provvedimenti relativi al collocamento e alla statistica del mercato del
-
-lavoro.
-4 Con il consenso del Governo i comuni o le corporazioni di comuni possono allestire uffici regionali di collocamento. 4
-
-Art.
-
-4
-
-Sistema d'informazione
-
-1 L'Ufficio gestisce in collaborazione con la Confederazione e gli altri cantoni un sistema elettronico d'informazione sulle
-
-persone in cerca d'impiego e sui posti vacanti (AVAM).
-2 Il sistema d'informazione serve al collocamento, all'osservazione del mercato del lavoro nonché alla statistica e viene
-
-impiegato per appoggiare gli uffici comunali e regionali del lavoro.
-3 Con il consenso dell'Ufficio federale dell'industria, delle arti e mestieri e del lavoro, come pure dell'Ufficio gli uffici
-
-regionali comunali del lavoro possono allacciarsi al sistema d'informazione.
-Art.
-
-5
+Esso può essere chiamato a collaborare in altri provvedimenti relativi al
+collocamento e alla statistica del mercato del lavoro.
+4 2)
+Con il consenso del Governo, i comuni o le corporazioni di comuni
+possono allestire uffici regionali di collocamento. La decisione del
+Governo è definitiva.
+2
 
 Sussidi
 
-Il Governo può versare sussidi nei limiti del preventivo, specialmente in tempi con un'elevata disoccupazione:
-a)
+Art. 4
+1
+Il Governo può versare sussidi nei limiti del preventivo, specialmente in
+tempi con un'elevata disoccupazione:
+a) allo stipendio del personale degli uffici comunali del lavoro;
+b) all'allacciamento di uffici regionali e comunali del lavoro al sistema
+elettronico d'informazione e alle risultanti spese d'istruzione e d'esercizio;
+c) a uffici di collocamento privati di utilità pubblica, attivi per incarico
+del Cantone.
+2 3)
+La decisione del Governo è definitiva.
 
-allo stipendio del personale degli uffici comunali del lavoro;
-
-b)
-
-all'allacciamento di uffici regionali e comunali del lavoro al sistema elettronico d'informazione e alle risultanti spese
-d'istruzione e d'esercizio;
-
-c)
-
-per incarico del Cantone a uffici privati di collocamento attivi nel campo dell'utilità pubblica.
-
-III.
-
-Collocamento e personale a prestito privati
-
-Art.
-
-6
-
-Autorizzazione
-
-1 L'Ufficio è responsabile del rilascio e ritiro delle autorizzazioni di collocamento e personale a prestito privati.
-
-2 Le domande per il rilascio di un'autorizzazione devono essere presentate all'Ufficio.
-3 L'Ufficio è autorizzato in ogni momento a verificare l'esistenza dei presupposti per il rilascio dell'autorizzazione presso
-
-le imprese private di collocamento e personale a prestito.
-4 Se la situazione lo richiede, l'autorizzazione può essere ritirata oppure munita di oneri.
-
-Art.
-
-7
-
-Cauzione
-
-1 Le cauzioni ai sensi dell'articolo 14 della legge federale sul collocamento e il personale a prestito 5 devono essere
-
-prestate alla Ragioneria di Stato dei Grigioni.
-2 Il pagamento in contanti di interessi delle cauzioni si conforma all'articolo 9 delle disposizioni di attuazione della legge
-
-sul conguaglio finanziario. 6
-Art.
-
-8
-
-Obbligo di notifica dei datori di lavoro
-
-1 Le notifiche dei datori di lavoro da effettuarsi secondo le prescrizioni federali di licenziamenti di lavoratori e sulle
-
-chiusure d'imprese nonché sulla statistica del mercato del lavoro devono essere inoltrate all'Ufficio, sezione industria, arti
-e mestieri e lavoro.
-2 In tempi con un'elevata disoccupazione il Governo può introdurre l'obbligo di notifica per tutti i posti vacanti.
-
-IV.
-
-Mezzi legali e procedura penale
-
-Art.
-
-9 7
-
-Gravame
-
-1 Contro le disposizioni dell'Ufficio si può presentare gravame al Dipartimento dell'interno e dell'economia pubblica.
-2 Le decisioni del Dipartimento possono essere impugnate con ricorso al Tribunale amministrativo.
-
-Art.
-
-10 8
+II. Rimedi giuridici e procedura penale
+Ricorso
 
 Procedura penale
 
-1 Le contravvenzioni alla presente ordinanza e contro le disposizioni d'attuazione 9 emanate in base ad essa vengono
+Art. 5
+1
+La procedura dei rimedi giuridici nel settore della LADI 4) si conforma
+alla legge federale sulla parte generale del diritto delle assicurazioni
+sociali (LPGA) 5).
+2
+Contro le decisioni dell'Ufficio nel settore della LC 6) è data facoltà di
+ricorso al Dipartimento competente.
+3
+Le decisioni del Dipartimento possono essere impugnate con ricorso al
+Tribunale amministrativo.
+Art. 6
+Le infrazioni alla presente legge e a relative disposizioni esecutive
+vengono punite dal Dipartimento competente con multa fino a 5 000
+franchi.
 
-punite dal Dipartimento dell'interno e dell'economia pubblica con multa fino a 5 000 franchi.
-2 La procedura si conforma alle disposizioni sulla procedura penale dinanzi alle autorità amministrative della legge sulla
-
-giustizia penale. 10
-V.
-
-Esecuzione
-
-Art.
-
-11
-
-Disposizioni di attuazione
-
-Il Governo può emanare le disposizioni di attuazione 11 necessarie all'esecuzione della presente ordinanza.
-VI.
-
-Disposizione finale
-
-Art.
-
-12
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1o gennaio 1992. Con la dichiarazione in vigore viene abrogata l'ordinanza di
-esecuzione della legge federale sul servizio di collocamento del 28 novembre 1951. 12
-Note finali
 1
 
-M 27 ago. 1991, 199; PGC 1991/92, 534
+1) RS 837.0
+2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3411; entrata in vigore il 1° gennaio 2007
+3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3412; entrata in vigore il 1° gennaio 2007
+4) RS 837.0
+5) RS 830.1
+6) RS 823.11
 
 2
 
-RS 823.11
+1.1.2010
+
+LA della LC e della LADI
+
+545.100
+
+2
+La procedura si conforma alle disposizioni sulla procedura penale
+dinanzi alle autorità amministrative della legge sulla giustizia penale 1).
+
+III. Disposizione finale
+Art. 7
+La presente legge viene posta in vigore dal Governo 2) dopo la scadenza Entrata in vigore
+del termine di referendum 3) e l'approvazione da parte della
+Confederazione 4).
+
+1) CSC 350.000
+2) Posta in vigore il 1° gennaio 2010 con DG del 7 dicembre 2009
+3) Il termine di referendum è scaduto inutilizzato il 25 gennaio 2006
+4) Approvata dalla Confederazione il 28 agosto 2009
+
+1.1.2010
 
 3
-
-CSC 110.100
-
-4
-
-Con l'art. 12 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC170.340, la
-competenza per autorizzare i comuni o le corporazioni di comuni ad allestire uffici regionali di collocamento viene
-delegata al Dipartimento; entrata in vigore il 1° gennaio 2009
-
-5
-
-RS 823.11
-
-6
-
-CSC 710.110
-
-7
-
-Testo giusta revisione tramite art. 1 cif. 14 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
-Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
-
-8
-
-Testo giusta revisione tramite art. 1 cif. 14 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
-Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
-
-9
-
-Per il momento non vengono emanate
-
-10
-
-CSC 350.000
-
-11
-
-Per il momento non vengono emanate
-
-12
-
-RC 1959, 62

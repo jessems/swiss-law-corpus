@@ -1,250 +1,157 @@
 ---
 jurisdiction: "GR"
 number: "545.100"
-title: "Vollziehungsverordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
+title: "Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/44663/rm"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/44665/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8300"
 format: "pdf"
 ---
 
-545.100 Ordinaziun executiva tar la lescha federala davart l'intermediaziun da lavur e l'emprest da persunal
-sa basond sin l'art. 40 e sin l'art. 41 al. 2 da la lescha federala davart l'intermediaziun da lavur e l'emprest da persunal
-dals 6 d'october 1989 (LIL) 1 e sin l'art. 15 al. 3 da la constituziun chantunala 2
-relaschada dal cussegl grond ils 26 da november 1991 3
+545.100
+
+Lescha introductiva tar l'intermediaziun da lavur e
+tar l'assicuranza cunter la dischoccupaziun
+dals 19 d'october 2005
+Il cussegl grond dal chantun Grischun 1),
+sa basond sin ils art. 40 e 41 da la lescha federala davart l'intermediaziun
+da lavur e l'emprest da persunal dals 6 d'october 1989 (LIL) 2) e sin l'art.
+113 da la lescha federala davart l'assicuranza obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza (LADI) 3),
+suenter avair gì invista da la missiva da la regenza dals 5 da fanadur
+2005 4),
+concluda:
+
 I.
-
-Cumpetenza
-
-Art.
-
-1
-
-Princip
-
-1 L'uffizi per economia e turissem dal Grischun (uffizi) è cumpetent per l'execuziun da la legislaziun federala davart
-
-l'intermediaziun da lavur e l'emprest da persunal.
-2 El represchenta il chantun envers ils uffizis federals.
-
-II.
 
 Intermediaziun publica da lavur
 
-Art.
-
+Art. 1
+1
+L'uffizi ha la surveglianza suprema dals uffizis da lavur communals, Incumbensas
+relascha las directivas necessarias e procura per la scolaziun e per il
+perfecziunament dal persunal.
 2
+El procura per ina collavuraziun efficazia:
+a) tranter ils posts ch'èn cumpetents per l'intermediaziun da lavur e per
+l'assicuranza cunter la dischoccupaziun;
+b) cun las federaziuns da las patrunas resp. dals patruns e da las lavurantas resp. dals lavurants sco er cun autras organisaziuns ch'èn activas
+sin il champ da l'intermediaziun da lavur.
+Art. 2
+La regenza relascha in reglament da cassa en il senn da l'artitgel 79 Cassa publica da
+dischoccupaziun
+LADI 5) per la cassa publica da dischoccupaziun dal Grischun.
 
-Uffizi per economia e turissem
+1) PCG 2005/2006, 600
+2) CS 823.11
+3) CS 837.0
+4) pagina 915
+5) CS 837.0
 
-1 L'uffizi exequescha las prescripziuns davart l'intermediaziun publica da lavur.
-2 El ha la surveglianza suprema dals uffizis communals da lavur, relascha las directivas necessarias e procura per la
+1-1-2010
 
-scolaziun e per la furmaziun supplementara dal persunal.
-3 El procura per ina collavuraziun efficazia
+1
 
-a)
-
-tranter ils posts ch'èn cumpetents per l'intermediaziun da lavur e per l'assicuranza cunter la dischoccupaziun,
-
-b)
-
-cun las federaziuns da las patrunas e dals patruns, cun las federaziuns da las lavurantas e dals lavurants sco er
-cun autras organisaziuns ch'èn activas sin il champ da l'intermediaziun da lavur.
-
-Art.
-
-3
+545.100
 
 Vischnancas
 
-1 Las vischnancas mainan in uffizi da lavur sin agens custs.
-2 Tenor las directivas da l'uffizi exequescha l'uffizi da lavur communal las prescripziuns davart l'intermediaziun publica da
-
-lavur.
-3 El po vegnir engaschà per ulteriuras mesiras che stattan en connex cun l'intermediaziun da lavur e cun la statistica dal
-
-martgà da lavur.
-4 Cun il consentiment da la regenza pon las vischnancas u las corporaziuns da vischnancas endrizzar posts regiunals
-
-d'intermediaziun da lavur 4 .
-Art.
-
-4
-
-Sistem d'infurmaziun
-
-1 En collavuraziun cun la confederaziun e cun auters chantuns maina l'uffizi in sistem d'infurmaziun electronic davart
-
-persunas che tschertgan ina lavur e davart plazzas libras (PLASTA).
-2 Il sistem d'infurmaziun serva a l'intermediaziun da lavur, a l'observaziun dal martgà da lavur sco er a la statistica e vegn
-
-applitgà per sustegnair ils uffizis da lavur communals e regiunals.
-3 Cun il consentiment da l'uffizi federal d'industria, mastergn e lavur sco er da l'uffizi pon ils uffizis da lavur communals da
-
-la regiun s'unir al sistem d'infurmaziun.
-Art.
-
-5
-
 Contribuziuns
 
-En il rom dal preventiv po la regenza pajar contribuziuns – spezialmain en temps cun ina gronda dischoccupaziun:
-a)
+Lescha introductiva tar la LIL e tar la LADI
 
-a la salarisaziun dal persunal dals uffizis da lavur communals;
+Art. 3
+1
+Las vischnancas designeschan in post sco uffizi da lavur communal che
+exequescha las incumbensas che al vegnan assegnadas da la
+confederaziun e dal chantun.
+2
+L'uffizi da lavur communal prenda encunter en spezial l'annunzia en il
+senn da l'artitgel 17 alinea 2 LADI 1).
+3
+El po vegnir engaschà per ulteriuras mesiras che stattan en connex cun
+l'intermediaziun da lavur e cun la statistica dal martgà da lavur.
+4 2)
+Cun il consentiment da la regenza pon las vischnancas u las
+corporaziuns da vischnancas endrizzar posts regiunals d'intermediaziun da
+lavur. La decisiun da la regenza è definitiva.
+Art. 4
+1
+En il rom dal preventiv po la regenza pajar contribuziuns – spezialmain
+en temps da gronda dischoccupaziun:
+a) a la salarisaziun dal persunal dals uffizis da lavur communals;
+b) a la colliaziun dals uffizis da lavur regiunals e communals al sistem
+d'infurmaziun electronic sco er als custs da scolaziun e da gestiun che
+resultan da quai;
+c) a posts d'utilitad publica privats ch'intermedieschan lavur e che
+lavuran per incumbensa dal chantun.
+2 3)
+La decisiun da la regenza è definitiva.
 
-b)
-
-a la colliaziun dals uffizis da lavur regiunals e communals al sistem d'infurmaziun electronic ed als custs da
-scolaziun e da gestiun che resultan da quai;
-
-c)
-
-a posts d'utilitad publica privats ch'intermedieschan lavur e che lavuran per incumbensa dal chantun.
-
-III.
-
-Intermediaziun privata da lavur ed emprest da persunal
-
-Art.
-
-6
-
-Permissiun
-
-1 Per conceder e per retrair permissiuns per l'intermediaziun privata da lavur e per l'emprest privat da persunal è
-
-cumpetent l'uffizi.
-2 Dumondas per survegnir ina permissiun ston vegnir inoltradas tar l'uffizi.
-3 L'uffizi ha da tut temp il dretg da controllar interpresas privatas d'intermediaziun da lavur e d'emprest da persunal, sche
-
-las premissas per conceder ina permissiun èn avant maun.
-4 Sche las relaziuns pretendan quai, po la permissiun vegnir retratga u munida cun cundiziuns.
-
-Art.
-
-7
-
-Cauziun
-
-1 Cauziuns tenor l'artitgel 14 da la lescha federala davart l'intermediaziun da lavur e l'emprest da persunal 5 ston vegnir
-
-deponidas tar l'uffizi da contabilitad dal Grischun.
-2 Las cauziuns en daner contant vegnan tschainsidas tenor l'artitgel 9 da las disposiziuns executivas tar la lescha davart
-
-las finanzas 6 .
-Art.
-
-8
-
-Obligaziun d'annunzia da las patrunas e dals patruns
-
-1 Ils rapports che ston vegnir fatgs tenor las prescripziuns federalas da las patrunas e dals patruns davart relaschadas
-
-da lavurantas e da lavurants e davart las serradas da manaschis sco er per la statistica dal martgà da lavur ston vegnir
-inoltrads tar la partiziun industria, mastergn e lavur da l'uffizi.
-2 En temps cun ina dischoccupaziun considerabla po la regenza introducir l'obligaziun d'annunzia per tut las plazzas
-
-libras.
-IV.
+II.
+Recurs
 
 Meds legals e proceduras penalas
 
-Art.
-
-9 7
-
-Recurs
-
-1 Cunter disposiziuns da l'uffizi po vegnir recurrì tar il departament da l'intern e da l'economia publica.
-2 Cunter decisiuns dal departament po vegnir fatg recurs tar la dretgira administrativa.
-
-Art.
-
-10 8
-
-Procedura penala
-
-1 Cuntravenziuns cunter questa ordinaziun sco er cunter las disposiziuns executivas 9 che sa basan sin ella vegnan
-
-chastiadas dal departament da l'intern e da l'economia publica cun multa fin 5 000 francs.
-2 La procedura sa drizza tenor las disposiziuns davart la procedura penala davant autoritads administrativas da la lescha
-
-davart la procedura penala 10 .
-V.
-
-Execuziun
-
-Art.
-
-11
-
-Disposiziuns executivas
-
-La regenza po relaschar las disposiziuns executivas 11 ch'èn necessarias per l'execuziun da questa ordinaziun.
-VI.
-
-Disposiziun finala
-
-Art.
-
-12
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur il 1. da schaner 1992. Cun l'entrada en vigur vegn abolida l'ordinaziun executiva
-chantunala tar la lescha federala davart l'intermediaziun da lavur dals 28 da november 1951 12 .
-annotaziun finala
+Art. 5
 1
+La procedura da meds legals en il sectur da la LADI 4) sa drizza tenor la
+lescha federala davart la part generala dal dretg d'assicuranza sociala
+(LPGA) 5).
+2
+Cunter disposiziuns da l'uffizi en il sectur da la LIL 6) poi vegnir fatg
+recurs tar il departament cumpetent.
 
-CS 823.11
+1) CS 837.0
+2) versiun
+
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3318; entrà en vigur il 1. da schaner 2007
+3) integrà tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+CUL 2006, FUC 3318; entrà en vigur il 1. da schaner 2007
+4) CS 837.0
+5) CS 830.1
+6) CS 823.11
 
 2
 
-DG 110.100
+1-1-2010
+
+Lescha introductiva tar la LIL e tar la LADI
+
+545.100
+
+3 1)
+Cunter decisiuns dal departament poi vegnir fatg recurs tar la dretgira
+administrativa.
+
+Art. 6
+1
+Cuntravenziuns cunter questa lescha e cunter las disposiziuns executivas Procedura penala
+correspundentas vegnan chastiadas dal departament cumpetent cun ina
+multa da fin 5 000 francs.
+2
+La procedura sa drizza tenor las disposiziuns davart la procedura penala
+davant autoritads administrativas da la lescha davart la procedura
+penala 2).
+
+III.
+
+Disposiziun finala
+
+Art. 7
+La regenza metta en vigur 3) questa lescha suenter la scadenza dal termin Entrada en vigur
+da referendum 4) e suenter l'approvaziun tras la confederaziun 5).
+
+1) versiun
+
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3318; entrà en vigur il 1. da schaner 2007
+2) DG 350.000
+3) messa en vigur cun CR dals 7 da december 2009 per il 1. da schaner 2010
+4) il termin da referendum è scadì ils 25 da schaner 2006, entaifer quest termin
+n'èn vegnids inoltrads nagins referendums
+5) approvada da la confederaziun ils 28 d'avust 2009
+1-1-2010
 
 3
-
-M dals 27 d'avust 1991, 199; PCG 1991/92, 534
-
-4
-
-tras l'art. 12 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da
-servetsch (DG 170.340) vegn la cumpetenza da vischnancas u da corporaziuns da vischnancas d'endrizzar posts
-regiunals per intermediaziun da lavur delegada al departament; entrà en vigur il 1. da schaner 2009
-
-5
-
-CS 823.11
-
-6
-
-DG 710.110
-
-7
-
-versiun tenor la revisiun tras l'art. 1 cifra 14 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG; CUL 1995, 3419
-
-8
-
-versiun tenor la revisiun tras l'art. 1 cifra 14 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG; CUL 1995, 3419
-
-9
-
-na vegnan per entant betg relaschadas
-
-10
-
-DG 350.000
-
-11
-
-na vegnan per entant betg relaschadas
-
-12
-
-CUL 1959, 62
