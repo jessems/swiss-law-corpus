@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2008-08-27"
-source: "https://www.lexfind.ch/tolv/56820/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/56823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-27 août 2008
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -81,7 +82,9 @@ fonctions
 Art. 42) La classification de chaque fonction fait l'objet d'un arrêté du Conseil
 d'Etat.
 
-FO 2005 No 20
+o
+
+FO 2005 N 20
 1)
 RSN 152.510
 2)
@@ -183,7 +186,7 @@ Fr.
 
 premier quart ...........................................
 deuxième quart ........................................
-troisième quart .........................................
+troisième quart ........................................
 dernier quart ............................................
 
 Maximum
@@ -245,13 +248,13 @@ D5
 D6
 D7
 
-..............................................
-..............................................
-..............................................
-..............................................
-..............................................
-..............................................
-..............................................
+.............................................
+.............................................
+.............................................
+.............................................
+.............................................
+.............................................
+.............................................
 
 Minimum
 
@@ -311,25 +314,25 @@ Fr.
 Maximum
 Fr.
 
-Hors classe a ..............................................
+Hors classe a .............................................
 Classe
-1a ............................................
-2a ............................................
-3a ............................................
-4a ............................................
-5a ............................................
-6a ............................................
-7a ............................................
-8a ............................................
-9a ............................................
-10a ............................................
-11a ............................................
-12a ............................................
-13a ............................................
-14a ............................................
-15a ............................................
-16a ............................................
-17a ............................................
+1a ..........................................
+2a ..........................................
+3a ..........................................
+4a ..........................................
+5a ..........................................
+6a ..........................................
+7a ..........................................
+8a ..........................................
+9a ..........................................
+10a ..........................................
+11a ..........................................
+12a ..........................................
+13a ..........................................
+14a ..........................................
+15a ..........................................
+16a ..........................................
+17a ..........................................
 
 101.675.–
 98.876.–
@@ -403,8 +406,9 @@ a) professeur-es
 
 Art. 13 1L'échelle des traitements des professeur-es de l'Université est fixée
 comme suit (base 2001):
-Tarif A .........................................................
-Tarif B .........................................................
+
+Tarif A ........................................................
+Tarif B ........................................................
 
 Minimum
 Fr.
@@ -439,8 +443,7 @@ CHAPITRE 3
 Fixation et évolution du traitement
 Fonctionnaires
 Art. 15 1Le traitement initial tient compte de la formation, de l'expérience et
-a) traitement initial
-des qualités particulières de l'intéressé-e, en relation avec le rôle attendu et les
+a) traitement initial des qualités particulières de l'intéressé-e, en relation avec le rôle attendu et les
 aa) critères de
 responsabilités de la fonction considérée.
 fixation
@@ -490,14 +493,15 @@ automatique
 Art. 19 1Le traitement des fonctionnaires nommé-es est augmenté d'un
 échelon par année jusqu'au troisième quartile de la rémunération prévue pour
 la fonction.
+
+4
+
+152.511.10
 2
 
 L'augmentation intervient à la fin de l'année civile. Si les rapports de service
 ont commencé en cours d'année, le droit à l'augmentation n'est reconnu
 qu'aux fonctionnaires entré-es en fonction avant le 1er juillet.
-4
-
-152.511.10
 3
 
 Lorsque le ou la fonctionnaire est absent-e plus de 120 jours ouvrables durant
@@ -642,11 +646,9 @@ d'assistant équivalent à une annuité de haute-paie d'enseignant.
 4)
 5)
 6)
-7)
 
 6
 
-Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
@@ -719,9 +721,11 @@ Aussi longtemps que 180 jours d’absence totale ou partielle par période de
 181e jour d’absence totale ou partielle, le traitement correspondant aux
 absences du/de la titulaire est servi à 80%.
 
+7)
 8)
 9)
 
+Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
 
@@ -772,8 +776,7 @@ La réduction ou la suppression du droit au traitement en cas de faute grave
 est réservée.
 En cas de
 Art. 32 Lorsqu'un ou une titulaire de fonction publique a épuisé les droits que
-cessation d'activité
-lui confèrent les articles 29 et 30 et qu'il ou elle ne peut prétendre en cas
+cessation d'activité lui confèrent les articles 29 et 30 et qu'il ou elle ne peut prétendre en cas
 pour cause
 d'incapacité totale de travail à aucune prestation de la Caisse de pensions, le
 d'atteinte à la
@@ -899,24 +902,28 @@ Art. 40 Le Conseil d'Etat peut accorder une rétribution spéciale individuelle
 ou collective, sous forme de prime d'équipe, aux titulaires de fonctions
 publiques qui rendent à leur employeur des services remarquables.
 
+Service de piquet
+
+Art. 40a13) Le service de piquet est traité dans un arrêté séparé.
+
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 41 Sont abrogés:
 a) le règlement concernant les traitements de la fonction publique, du
-18 décembre 199613);
-b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 198214);
+18 décembre 199614);
+b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 198215);
 c) l'arrêté relatif à l'allocation de ménage prévue par la loi concernant le
-personnel relevant du budget de l'Etat, du 25 juin 198415);
-d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 198616);
+personnel relevant du budget de l'Etat, du 25 juin 198416);
+d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 198617);
 e) l'arrêté fixant les valeurs des prestations en nature dont bénéficient certains
 membres du personnel des établissements et institutions dépendant de
-l'Etat, du 5 février 199217);
+l'Etat, du 5 février 199218);
 f) l'arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de
-fonctions publiques, du 20 décembre 200218);
+fonctions publiques, du 20 décembre 200219);
 g) l'arrêté fixant l'indemnité forfaitaire pour le service "piquet d'été", du 24 mai
-200019).
+200020).
 
 Entrée en vigueur
 et publication
@@ -930,17 +937,21 @@ législation neuchâteloise.
 
 13)
 
+er
+
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 janvier 2010
 FO 1996 N° 97
-RLN VIII 340
 15)
-RLN X 277
+RLN VIII 340
 16)
-RLN XI 296
+RLN X 277
 17)
-RLN XVI 228
+RLN XI 296
 18)
-FO 2002 N° 97
+RLN XVI 228
 19)
+FO 2002 N° 97
+20)
 FO 2000 N° 41
 14)
 
