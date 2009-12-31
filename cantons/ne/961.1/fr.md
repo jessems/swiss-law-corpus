@@ -3,335 +3,533 @@ jurisdiction: "NE"
 number: "961.1"
 title: "Loi sur la Caisse cantonale d'assurance populaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/55682/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/55684/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10491"
 format: "pdf"
 ---
 
 961.1
-21
-avril
-1949
+1er
+septembre
+2009
 
 Loi
-sur la Caisse cantonale d'assurance populaire
-
-Etat au
-er
-1 janvier 2009
+sur la Caisse cantonale d'assurance populaire (LCCAP)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat et d'une commission spéciale,
+vu les articles 5, alinéa 1, lettre h, et 55 de la Constitution de la République et
+Canton de Neuchâtel (Cst. NE), du 24 septembre 20001);
+vu le préavis du Conseil d’administration et de la commission de contrôle de la
+CCAP, du 10 avril 2008;
+sur la proposition du Conseil d'Etat, du 16 février 2009,
 décrète:
 
 CHAPITRE PREMIER
-Caractère et but
-Article premier 1La Caisse cantonale d'assurance populaire, créée en 1898
-avec la participation de l'Etat, est un établissement de droit public. Elle forme
-un être juridique distinct de l'Etat; elle jouit de la personnalité civile. Elle a son
-siège à Neuchâtel.
+Dispositions générales
+Dénomination,
+statut et siège
+
+Article premier 1La Caisse cantonale d'assurance populaire (ci-après: la
+CCAP) est un établissement autonome de droit public indépendant de l'Etat et
+doté de la personnalité juridique.
 2
 
-Dans la présente loi, elle est désignée par l'expression: la caisse cantonale.
+Elle a son siège à Neuchâtel.
 
-Art. 2 La caisse cantonale a un caractère social; son activité est basée sur le
-principe de la mutualité absolue.
-Art. 3 1La caisse cantonale a pour but d'encourager et de faciliter à chacun
-l'habitude de la prévoyance et de l'assurance, quels que soient l'état de santé
-ou la condition sociale du candidat.
+But
+
+Art. 2 1La CCAP a un caractère social et a pour but de pratiquer toutes les
+formes de l’assurance sur la vie et combinaisons d’assurance de personnes,
+conformément au principe de la mutualité.
 2
 
-A cette fin, elle peut faire toutes les opérations d'assurance sur la vie et
-combinaisons d'assurances des personnes.
-3
+Pour accomplir ses tâches, elle peut assumer la gérance et la gestion
+d’institutions de prévoyance.
 
-Avec l'autorisation du Grand Conseil, elle peut étendre son activité à d'autres
-branches d'assurances.
-Art. 4 La caisse cantonale peut se charger de la gérance de caisses ou
-d'institutions de retraite et de prévoyance et en accepter la réassurance.
-Art. 5 La caisse cantonale st administrée par des délégués désignés par le
-Conseil d'Etat, d'une part, et par les assurés, d'autre part, avec le concours et
-sous la surveillance de l'Etat.
-Art. 61) La caisse cantonale est exonérée de tout impôt dans le canton, à
-l'exception des lods selon la loi concernant la perception de droits de mutation
-sur les transferts immobiliers, du 20 novembre 19912), et des impôts fonciers
-perçus par le canton et les communes selon la loi sur les contributions directes
-(LCdir), du 21 mars 20003).
-RLN II 186
+Garantie
+
+Art. 3 1L’Etat peut garantir les engagements financiers de la CCAP.
+2
+
+Le Conseil d'Etat en fixe les modalités.
+
+Patrimoine
+
+Art. 4 Le patrimoine de la CCAP est constitué des biens dont elle est
+propriétaire et qu’elle gère de manière autonome.
+
+Exonération fiscale Art. 5
+
+La CCAP est exonérée de tout impôt direct à l’exception des droits de
+mutation sur les transferts immobiliers et des impôts fonciers perçus par le
+canton et les communes.
+
+CHAPITRE 2
+Organisation
+Conseil d’Etat
+
+Art. 6
+
+1
+
+Le Conseil d’Etat exerce la haute surveillance de la CCAP.
+
+o
+
+FO 2009 N 36
 1)
-Teneur selon L du 6 décembre 2006 (FO 2006 N° 95)
-2)
-RSN 635.0
-3)
-RSN 631.0
+RSN 101
 
 1
 
 961.1
-CHAPITRE 2
-Les assurés
-Art. 7 1Toutes les personnes domiciliées dans le canton et les Neuchâtelois
-domiciliés hors du canton ont le droit de s'assurer auprès de la caisse
-cantonale.
 2
 
-D'autres personnes peuvent exceptionnellement être admises à l'assurance,
-si leur état de santé est normal.
+Il peut exiger du Conseil d’administration ou des organes de contrôle fiduciaire
+et actuariel tous les renseignements et documents dont il a besoin dans
+l’exercice de sa tâche.
+
 3
 
-Les entreprises industrielles ou commerciales ayant leur siège dans le canton,
-peuvent assurer leur personnel auprès de la caisse cantonale. Avec
-l'autorisation du conseil d'administration de la caisse cantonale, les effets de
-l'assurance pourront être étendus au personnel de sièges situés dans d'autres
-cantons. L'assurance peut être conclue par l'institution de prévoyance en
-faveur du personnel.
+Il donne décharge au Conseil d’administration sur la base de son rapport
+annuel et celui de la commission de contrôle.
 4
 
-Tout titulaire d'une police qui transfère son domicile hors du canton reste
-assuré, aux mêmes conditions.
-Art. 8 Le conseil d'administration fixe dans un règlement soumis à la sanction
-du Conseil d'Etat, le maximum et le minimum de la somme qui peut être
-assurée sur la même tête et dont la caisse cantonale prend la couverture à sa
-charge.
-Art. 9 1Les assurances couvrant des risques de décès sont conclues avec
-examen médical; les frais de cet examen sont à la charge de la caisse
-cantonale.
+Il nomme les représentants de l’Etat au sein du Conseil d’administration et les
+membres de la commission de contrôle.
+Organes
+
+Art. 7 Les organes de la CCAP sont:
+a) l’assemblée générale des assurés;
+b) le Conseil d'administration;
+c) la commission de contrôle;
+d) le directeur.
+
+Assemblée
+générale des
+assurés
+1. Généralités
+
+Art. 8 1L'assemblée générale est composée de l’ensemble des assurés de la
+CCAP.
 2
 
-Toutefois, si le capital assuré ne dépasse pas le montant fixé par le conseil
-d'administration, l'examen médical est supprimé, le candidat étant appelé à
-répondre à un questionnaire concernant son état de santé, et la police peut
-prévoir une réduction des prestations de la caisse cantonale, si le décès
-survient pendant les premières années d'assurance.
+Elle se réunit obligatoirement au début de chaque période administrative.
+
 3
 
-Le médecin-conseil de la caisse cantonale procède au classement des
-candidats, au vu du certificat médical ou des réponses données dans le
-questionnaire.
-Art. 10 1Aucune différence n'est faite entre les assurés, dans la quotité de la
-prime, en raison de leur état de santé.
+Pour le surplus, l’organisation est fixée dans le règlement.
+
+2. Compétences
+
+Art. 9 L’assemblée générale des assurés est compétente pour:
+a) élire les représentants des assurés au Conseil d’administration;
+b) soumettre au Conseil d’administration toute proposition de nature à
+contribuer à l’amélioration et au développement de la CCAP;
+c) se prononcer sur tout objet soumis à son examen par les autres organes.
+
+Conseil
+d’administration
+1. Composition
+
+Art. 10 1Le Conseil d'administration est composé de quatre membres élus par
+l’assemblée générale des assurés et trois membres nommés par le Conseil
+d'Etat pour une période administrative.
 2
 
-Toutefois les personnes ne jouissant pas d'une santé normale sont soumises
-à un délai d'attente et à des conditions spéciales en ce qui concerne les
-sommes assurées. Ce délai d'attente et ces conditions spéciales sont fixés par
-le conseil d'administration, sous réserve de leur approbation par le Conseil
-d'Etat.
-Art. 11 S'il y a des raisons de craindre, au décès d'un assuré, que le capital
-de son assurance ne soit dissipé par l'ayant-droit, le conseil d'administration ou
-l'autorité communale peuvent demander à l'autorité tutélaire les mesures
-nécessaires pour la conservation du capital ou son emploi judicieux.
-Art. 12 1Les droits et obligations qui découlent de l'assurance sont constatés
-par une police et éventuellement ses avenants.
+Les membres du Conseil d'administration sont immédiatement rééligibles.
+L’âge limite est fixé à septante ans.
+3
 
+Le président est nommé par le Conseil d'Etat, sur proposition du Conseil
+d'administration.
+
+2. Compétences
+
+Art. 11
+
+1
+
+Le Conseil d’administration est compétent pour:
+
+a) définir la politique générale de la CCAP et prendre les mesures nécessaires
+à l’accomplissement du but défini par la loi;
+b) arrêter les tarifs et les conditions générales d’assurance dans les limites
+prévues par la loi;
+c) nommer le directeur et le cas échéant, le révoquer;
+d) édicter les règlements internes et veiller à leur application;
+e) mandater un actuaire-conseil et expert en prévoyance professionnelle,
+chargé d'établir son rapport annuel et le transmettre à l’autorité de
+surveillance au sens de la législation;
+f) prendre connaissance des rapports de la commission de contrôle, de
+l’organe de contrôle et de l’actuaire-conseil;
 2
+
+961.1
+g) ratifier le budget et les comptes annuels après approbation de la
+commission de contrôle;
+h) établir et transmettre son rapport annuel au Conseil d’Etat;
+i) définir les compétences de la direction et du personnel en matière de
+signature.
+2
+
+Le Conseil d’administration dispose en outre de toutes les compétences que
+le droit fédéral ou le droit cantonal ne réserve pas à un autre organe ou à une
+autre autorité ou qu’il n’a pas lui-même délégué à un autre organe.
+
+3. Organisation
+
+Art. 12 1Le Conseil d’administration s’organise lui-même, notamment en
+désignant son vice-président et son secrétaire. Ce dernier peut être désigné en
+dehors des membres du conseil.
+2
+
+Pour le surplus, l’organisation est fixée dans le règlement.
+
+Commission de
+contrôle
+1. Composition
+
+Art. 13 1La commission de contrôle est composée de trois membres nommés
+par le Conseil d'Etat pour une période administrative.
+2
+
+Les membres de la commission de contrôle sont immédiatement rééligibles.
+L’âge limite est fixé à septante ans.
+
+3
+
+Son organisation est fixée dans le règlement.
+
+2. Compétences
+
+Art. 14
+
+1
+
+La commission de contrôle est compétente pour:
+
+a) contrôler la gestion, les opérations de la CCAP et l’emploi des fonds;
+b) ratifier et contrôler la politique de placements décidée par le Conseil
+d’administration;
+c) approuver le budget;
+d) approuver les comptes de chaque exercice sur la base du rapport d’un
+organe de contrôle externe;
+e) rendre compte de son mandat dans un rapport annuel adressé au Conseil
+d’Etat.
+2
+
+En cas de divergence entre la commission de contrôle et le Conseil
+d’administration, la commission de contrôle fait un rapport au Conseil d’Etat qui
+décide.
+
+Directeur
+1. Statut
+
+Art. 15 Le directeur est nommé par le Conseil d’administration et placé sous
+son contrôle.
+
+2. Compétences
+
+Art. 16
+
+1
+
+Le directeur est compétent pour:
+
+a) diriger la CCAP dans les limites fixées par la loi, ses dispositions
+d’exécution, les règlements de la CCAP et les instructions du Conseil
+d’administration;
+b) représenter la CCAP vis-à-vis des tiers;
+c) engager, gérer le personnel et fixer sa rémunération;
+d) élaborer le projet de budget et soumettre les comptes annuels;
+e) proposer
+notamment
+l’introduction
+de
+nouvelles
+d’assurances, la modification des tarifs en vigueur.
+
+combinaisons
+
+3
 
 961.1
 2
 
-Les conditions générales de la police posent notamment les règles relatives
-aux valeurs de règlement, à la mise en gage de l'assurance et à la clause
-bénéficiaire.
+Il est responsable de la gestion de la CCAP vis-à-vis du Conseil
+d’administration et de la commission de contrôle.
+
 3
 
-La loi fédérale sur le contrat d'assurance et le code fédéral des obligations
-sont applicables à titre de droit cantonal supplétif pour tout ce qui n'est pas
-prévu par la police et ses avenants, la présente loi ou son règlement
-d'exécution.
+Il participe avec voix consultative aux séances du Conseil d’administration et
+de la commission de contrôle.
+
+Statut du
+personnel
+
+Art. 17 1Le directeur et le personnel de la CCAP sont engagés sur la base
+d'un contrat de droit privé soumis au code des obligations.
+2
+
+Les conditions de travail font l’objet d’une réglementation interne.
 
 CHAPITRE 3
-Prestations de l'Etat
-Art. 13 à 154)
+Autres dispositions
+Devoir de
+discrétion
 
-CHAPITRE 4
-Organisation
-Art. 16 La caisse cantonale a pour organes:
-a) les assemblées générales des assurés dans chaque district;
-b) les comités de district;
-c) le conseil d'administration;
-d) la commission de contrôle.
-Art. 17 Les assurés de chaque district composent l'assemblée générale du
-district. Cette assemblée se réunit obligatoirement au début de chaque période
-législative pour élire le comité de district, et aussi souvent que ce dernier ou le
-directeur de la caisse cantonale le jugent utile.
-Art. 18 Les comité de district choisit parmi ses membres un président, un
-vice-président et un secrétaire, ainsi que son délégué au conseil
-d'administration. Les membres du comité de district sont rééligibles.
-Art. 19 1Le conseil d'administration est élu pour une période législative, au
-début de celle-ci.
+Art. 18 1Toutes les personnes qui, en raison de leur fonction ou de leur
+emploi, ont connaissance des affaires de la CCAP ont un devoir de discrétion.
 2
 
-Il se compose de onze membres. Six membres sont nommés par les comités
-de district et cinq par le Conseil d'Etat.
+Cette obligation subsiste au-delà du terme de la fonction ou de l’emploi à la
+CCAP.
+Incompatibilités
+
+Art. 19 1Les membres du Conseil d’administration, de la commission de
+contrôle, le directeur et le personnel ne peuvent faire partie des organes ou du
+personnel d’autres établissements actifs dans le domaine de l’assurance de
+personnes, sans l’autorisation du Conseil d’administration.
+2
+
+Les membres du Conseil d'administration et de la commission de contrôle ne
+doivent être ni directement, ni indirectement fournisseurs de la CCAP, ou
+chargés de mandats pour son compte.
+
 3
 
-Le président est élu par le Conseil d'Etat, sur présentation du conseil
-d'administration. Ce dernier choisit un vice-président, un secrétaire et un
-secrétaire adjoint parmi ses membres.
+Les membres du personnel actif et retraité ne peuvent pas siéger au conseil
+d’administration de la CCAP.
+
+Inhabilités
+
+Art. 20 Les membres des organes de la CCAP ne peuvent pas prendre part à
+une décision:
+a) qui les concerne directement ou indirectement, à titre personnel, comme
+organe d'une personne morale ou comme membre de l'organe exécutif
+d'une collectivité publique;
+b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens
+de la législation fédérale ou cantonale sur le partenariat, même après
+dissolution ou radiation du partenariat, l’un de leurs parents ou alliés
+jusqu’au troisième degré inclusivement;
+c) qui concerne une personne dont ils sont les représentants légaux, les
+associés ou les mandataires.
+
+Responsabilité
+
+Art. 21 1La CCAP est responsable des actes illicites commis par ses organes,
+par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
+2
+
+Elle a une action récursoire contre les personnes qui ont causé le dommage
+intentionnellement ou par négligence grave.
+
 4
 
-Les membres du conseil d'administration sont immédiatement rééligibles.
+961.1
+CHAPITRE 4
+Assurés et prestations
+Section 1: Les assurés
+Assurés
+individuels
 
-5
-
-Tout membre du conseil d'administration qui meurt ou démissionne au cours
-d'une période législative doit être remplacé.
-Art. 20 Les membres du conseil d'administration ne peuvent être au service
-d'une entreprise privée d'assurance sur la vie, ni appartenir à l'un des organes
-d'une telle entreprise.
-Art. 21
-4)
+Art. 22
 
 1
 
-Le conseil administre les affaires de la caisse cantonale.
+Peuvent s’assurer auprès de la CCAP:
 
-Abrogés par L du 21 novembre 1984 (RLN X 478) avec effet au 1er janvier 1986
-
-3
-
-961.1
+a) les personnes physiques domiciliées dans le canton ou;
+b) les personnes d’origine neuchâteloise ou;
+c) les personnes exerçant une activité lucrative dans le canton ou;
+d) d’autres personnes à titre exceptionnel.
 2
 
-Il arrête les tarifs et les conditions générales d'assurance, dans les limites de
-la présente loi et de son règlement d'exécution.
-3
+Toute personne titulaire d’une police d’assurance qui ne remplit plus l’un des
+critères de l’alinéa 1 peut rester assurée.
 
-Il publie chaque année un rapport sur la gestion, les opérations et les comptes
-de la caisse cantonale.
-Art. 22 1La direction de la caisse cantonale est confiée à un directeur,
-nommé par le Conseil d'Etat, sur présentation du conseil d'administration.
-2
-Le directeur répond de sa gestion vis-à-vis du conseil d'administration.
-3
-Le conseil d'administration peut, avec l'approbation du Conseil d'Etat, nommer
-d'autres directeurs avec compétences déterminées.
-Art. 23 Le conseil d'administration désigne un actuaire-conseil, chargé
-d'examiner et d'approuver les bases techniques des tarifs de la caisse
-cantonale, de contrôler en fin d'exercice et avant l'établissement des comptes
-annuels les réserves mathématiques à porter au bilan, de présenter un rapport
-à ce sujet.
-Art. 245) 1Le Conseil d'administration est compétent pour statuer sur toutes
-les réclamations soulevées par les preneurs d'assurance, assurés ou ayants
-droit.
+Assurés collectifs
+
+Art. 23 1Les collectivités, les associations, les indépendants et les personnes
+morales ayant leur siège ou une succursale dans le canton peuvent assurer
+leur personnel ou leurs membres auprès de la CCAP.
 2
 
-Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du
-Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+Les effets de l’assurance peuvent être étendus au personnel de sièges situés
+dans d’autres cantons.
 3
 
-Toutefois, le Tribunal administratif connaît en instance unique des
-contestations relevant de la prévoyance professionnelle et qui opposent la
-caisse cantonale, employeurs et ayants droit. Les dispositions de la LPJA
-relatives à l'action de droit administratif sont applicables.
-Art. 25 1Au début de chaque période législative, le Conseil d'Etat désigne une
-commission de trois membres chargée de contrôler la gestion, les opérations
-de la caisse cantonale, l'emploi et le placement des fonds.
+D’autres collectivités, associations, indépendants ou personnes morales
+peuvent assurer, à titre exceptionnel, leur personnel ou leurs membres auprès
+de la CCAP.
+
+4
+
+L’assurance peut être conclue directement par une institution de prévoyance
+en faveur du personnel.
+
+Section 2: Prestations
+Activités
+
+Art. 24 1La CCAP pratique l’assurance sur la vie à savoir, l’assurance de
+capitaux, l’assurance de rentes ainsi que les assurances complémentaires.
 2
-Chaque année, cette commission rend compte de son mandat dans un
-rapport adressé au Conseil d'Etat et rendu public.
-Art. 26 Les attributions et compétences des assemblées générales de
-district, des comités de district, du conseil d'administration, de la commission
-de contrôle, leur mode de convocation et de délibération, ainsi que les
-obligations du directeur, les attributions de l'actuaire-conseil sont précisés
-dans le règlement d'exécution prévu à l'article 35 de la présente loi.
+
+Elle déploie également des activités dans le cadre de la prévoyance
+professionnelle vieillesse, survivants et invalidité.
+
+Contrats-types et
+conditions
+générales
+
+Art. 25 Les formes d’assurance pratiquées par la CCAP font l’objet de
+contrats-types et de conditions générales.
 
 CHAPITRE 5
-Comptes, réserves, emploi des excédents
-Art. 27 Les comptes de la caisse cantonale sont arrêtés au 31 décembre de
-chaque année.
+Bilan technique, rapport annuel et placements
+Bilan technique et
+rapport annuel
 
-5)
-6)
+Art. 26 La CCAP établit chaque année le bilan technique de ses opérations,
+ainsi qu’un rapport détaillé sur celles-ci, sa situation financière et la nature de
+ses placements.
 
-4
+Placements
 
-Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
-RSN 152.130
-
-961.1
-Art. 28 Les réserves mathématiques doivent être calculées chaque année et
-inscrites au passif du bilan.
-Art. 29
-
-1
-
-La caisse cantonale dispose:
-
-a) d'un fonds de garantie;
-b) d'un fonds de répartition aux assurés;
-c) d'un fonds de secours en faveur des assurés.
-2
-
-Le conseil d'administration peut créer d'autres fonds.
-
-Art. 30 1Le fonds de garantie ne peut être employé qu'à couvrir des pertes, à
-renforcer les réserves mathématiques lors de l'introduction de nouvelles bases
-techniques et à prendre toutes mesures en rapport avec le but de la caisse
-cantonale.
-2
-
-Ce fonds est alimenté jusqu'à ce qu'il ait atteint un montant égal au vingtième
-des réserves mathématiques et du fonds de répartition aux assurés.
-Art. 31 1Le fonds de répartition aux assurés est destiné à permettre
-l'attribution aux assurés de parts d'excédents, sous la forme et selon les
-modalités fixées par le conseil d'administration.
-2
-
-Il est alimenté par une part du solde annuel disponible ou par des attributions
-passées par le compte de profits et pertes.
-3
-
-Ce fonds peut être affecté au renforcement des réserves mathématiques, en
-cas de modification des bases techniques et d'insuffisance du fonds de
-garantie. Il ne peut servir à couvrir des pertes qu'après épuisement du même
-fonds.
-Art. 32 1Le fonds de secours est constitué notamment par des dons et legs
-faits à la caisse cantonale sans destination spéciale. Il porte intérêt au taux
-moyen des actifs de la caisse cantonale.
-2
-
-Le capital de ce fonds est inaliénable. Ses revenus sont affectés au paiement
-des primes dues par des assurés se trouvant, sans leur faute, dans
-l'impossibilité momentanée de s'acquitter de leurs obligations.
-Art. 33 Le solde annuel disponible du compte de profits et pertes reçoit
-l'affectation suivante:
-1. un montant de dix pour-cent au moins est versé au fonds de garantie, dans
-les limites de l'article 30;
-2. un montant fixé par le conseil d'administration est attribué au fonds de
-répartition aux assurés;
-3. le solde est laissé à disposition du conseil d'administration; il peut être
-reporté à compte nouveau, en tout ou partie.
+Art. 27 La CCAP administre sa fortune de manière à garantir la sécurité des
+placements, un rendement raisonnable, une répartition appropriée des risques
+et la couverture des besoins prévisibles de liquidités, tout en veillant à
+préserver l’équilibre des investissements dans les différentes régions du
+canton et en étant attentif aux principes de développement durable.
 
 5
 
 961.1
 CHAPITRE 6
-Dispositions transitoires et finales
-Art. 34 Les assurés à la date du 10 juillet 1906 demeurent au bénéfice des
-droits et avantages que leur reconnaissant les articles 28, 39 et 40 de la loi du
-29 mars 1898.
-Art. 35 Le Conseil d'Etat est chargé de déterminer, dans un règlement, toutes
-les mesures propres à assurer l'exécution de la présente loi.
-Art. 36 La loi sur la Caisse cantonale d'assurance populaire, du 15 mai 1906,
-modifiée les 21 février 1927, 19 novembre 1929 et 5 juillet 1937, est abrogée.
-Art. 37 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
+Mesures d’exécution
+Subrogation
 
-Loi promulguée par le Conseil d'Etat le 19 juillet 1949, avec effet au 1er juillet
-1949.
+Art. 28 La CCAP peut exiger de celui qui demande des prestations de
+survivants ou d’invalidité qu’il lui cède ses droits envers le tiers responsable du
+dommage jusqu’à concurrence du montant de ses prestations.
 
-Disposition transitoire à la modification du 21 novembre 19847)
-Pour 1985, les subventions versées à la caisse cantonale d'assurance
-populaire, en application des articles 13 et 14 de la loi du 21 avril 19498), sont
-réduites de 50%.
+Droit supplétif
 
-7)
-8)
+Art. 29 La loi fédérale sur le contrat d'assurance (LCA)2), la loi sur la
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP)3) et le code
+fédéral des obligations (CO)4) sont applicables pour tout ce qui n'est pas prévu
+par la présente loi ou son règlement d'exécution, par les conditions générales
+d’assurance, par la police et ses avenants.
+
+Restitution de
+prestations
+
+Art. 30 1Les prestations indûment touchées doivent être restituées dans les
+limites des articles 62 et ss CO.
+2
+
+Des intérêts sont dus lorsque des prestations ont été obtenues de manière
+abusive.
+3
+
+L’intéressé peut être libéré de tout ou partie de la restitution due en vertu de
+l’alinéa premier, lorsqu’il était de bonne foi et serait mis dans une situation
+difficile.
+
+4
+
+Les dispositions de la loi sur la prévoyance professionnelle vieillesse,
+survivants et invalidité (LPP) sont réservées.
+
+CHAPITRE 7
+Voies de droit
+Section 1: En général
+Réclamation
+
+Art. 31 1Tout assuré ou ayant droit peut déposer une réclamation contre une
+communication de la CCAP portant sur ses droits et ses obligations.
+2
+
+La réclamation doit être écrite, brièvement motivée et adressée à la CCAP
+dans les 30 jours dès la notification de la communication.
+
+3
+
+Après examen de la réclamation, la CCAP notifie à l’intéressé une décision
+motivée qui indique les voies et délai de recours prévus à l’article 32.
+
+4
+
+A défaut de réclamation ou de recours, la décision est exécutoire au sens de
+l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite, du 11 avril
+18895).
+
+Recours
+
+Art. 32 1Tout assuré ou ayant droit peut interjeter recours auprès du Tribunal
+administratif contre les décisions portant sur ses droits et ses obligations.
+2
+
+Le recours doit être adressé par écrit dans les 30 jours à compter de la
+notification de la décision attaquée.
+
+3
+
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19796).
+2)
+3)
+4)
+5)
 
 6
 
-RLN X 478
+RS 221.229.1
+RS 831.40
+RS 220
+RS 281.1
+
+961.1
+Section 2: En matière de prévoyance professionnelle
+Action
+
+Art. 33 1Le Tribunal administratif connaît en instance unique, conformément
+aux articles 58 ss LPJA, des contestations relevant de la prévoyance
+professionnelle.
+
+CHAPITRE 8
+Dispositions finales
+Abrogation
+
+Art. 34 La loi sur la Caisse cantonale d'assurance populaire, du 21 avril
+19497), est abrogée.
+
+Entrée en vigueur
+
+Art. 35 La présente loi entre en vigueur le 1er janvier 2010.
+
+Référendum,
+promulgation et
+exécution
+
+Art. 36
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
+Loi promulguée par le Conseil d'Etat le 14 octobre 2009.
+
+6)
+7)
+
+RSN 152.130
 RLN II 186
+
+7
