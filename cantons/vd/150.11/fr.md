@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "150.11"
 title: "LOI sur les associations illicites"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/95738/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/95740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18919"
 format: "pdf"
 ---
@@ -21,18 +21,9 @@ du 21 novembre 1938
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 56 de la Constitution fédérale du 29 mai 1874
-
-A
-
-vu les articles 52 et 78 du code civil suisse du 10 décembre 1907
-
-B
-
-vu les articles 8 et 8 bis de la Constitution vaudoise du 1er mars 1885
-
-C
-
+vu l'article 56 de la Constitution fédérale du 29 mai 1874 A
+vu les articles 52 et 78 du code civil suisse du 10 décembre 1907 B
+vu les articles 8 et 8 bis de la Constitution vaudoise du 1er mars 1885 C
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -40,8 +31,8 @@ Art. 1
 1
 
 Les associations, organisations et groupements dont l'activité ou le but est contraire à l'ordre public, notamment ceux qui
-poursuivent le renversement par la violence des pouvoirs constitutionnels et des institutions publiques sont, quels que soient
-leur dénomination, leurs moyens et leurs buts apparents, illicites et interdits sur territoire vaudois.
+poursuivent le renversement par la violence des pouvoirs constitutionnels et des institutions publiques sont, quels que
+soient leur dénomination, leurs moyens et leurs buts apparents, illicites et interdits sur territoire vaudois.
 2
 
 Est également illicite et interdite sur territoire vaudois l'activité de telles associations, organisations et de tels groupements
@@ -51,17 +42,11 @@ ayant leur siège ou leur direction hors du canton.
 En conséquence, toute activité, politique ou autre, publique ou privée, est interdite notamment aux associations,
 organisations et groupements qui sont affiliés directement ou indirectement à l'Internationale communiste, ainsi qu'à toute
 autre organisation internationale ou étrangère dont l'activité est contraire à l'ordre public, ou qui travaillent dans l'intérêt des
-A
-organisations précitées .
-Art. 2
-
-4
-
+organisations précitées A.
+Art. 2 4
 1
 
-A
-
-Le département en charge de la police (ci-après :le département) est chargé de prévenir et de faire cesser l'activité des
+Le département en charge de la police (ci-après :le département) Aest chargé de prévenir et de faire cesser l'activité des
 associations, organisations et groupements visés à l'article premier.
 2
 
@@ -72,68 +57,51 @@ par eux de tous autres moyens de diffusion.
 
 Il a le droit de séquestrer et de confisquer les objets ou valeurs servant à l'exercice de l'activité interdite.
 
-Art. 3
-Art. 4
-Art. 5
-Art. 6
+Art. 3 4
+
+…
+
+Art. 4 3
+
+…
+
+Art. 5 3
+
+…
+
+Art. 6 1, 2, 4
 1
-
-4
-
-3
-
-3
-
-…
-…
-…
-
-1, 2, 4
 
 Celui qui enfreint l'article premier de la présente loi sera puni de l'amende.
 
 2
 
-A
-
-Celui qui viole une décision prise par le département conformément à l'article 2 de la présente loi, est puni, sur la
+Celui qui viole une décision prise par le département Aconformément à l'article 2 de la présente loi, est puni, sur la
 dénonciation de cette autorité, de l'amende.
 3
 
 Celui dont les fonctions ont expiré en raison des articles 4 et 5 de la présente loi et qui continue l'exercice des fonctions
 dont il était revêtu ou qui refuse de restituer les archives, sceaux ou autres objets appartenant à son office, est puni
-B
-conformément à l'article 18 de la loi pénale vaudoise .
-Art. 7
-1
-
+conformément à l'article 18 de la loi pénale vaudoise B.
+Art. 7 1
 1
 
 Celui qui, au cours de l'exécution d'un des délits prévus aux articles 1 et 2 ou à l'occasion de ceux-ci, commet un autre
 délit, est en outre passible de la peine établie pour ce délit, conformément aux règles sur le concours d'infractions.
+Art. 8 1, 5
+1
+
+La loi sur l'organisation judiciaire A, les dispositions générales sur les délits de la loi pénale vaudoise Bet le code de
+procédure pénale Csont en outre applicables aux infractions prévues par la présente loi.
 
 150.11
-Art. 8
 
 L. associations illicites
 
-1
-
-1
-
-A
-
-B
-
-La loi sur l'organisation judiciaire , les dispositions générales sur les délits de la loi pénale vaudoise et le code de
-C
-procédure pénale sont en outre applicables aux infractions prévues par la présente loi.
 Art. 9
 1
 
-A
-
-La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910 , est complétée par un article 8
+La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910 A, est complétée par un article 8
 bis de la teneur suivante:«La Cour civile du Tribunal cantonal est compétente pour connaître des actions en dissolution
 d'associations dont le but est illicite ou contraire aux moeurs (article 78 CCS).»
 Art. 10
@@ -317,6 +285,30 @@ bloc le 19.05.2009
 Actes liés
 Art.
 8
+
+150.11-06
+
+Alinéa(s)
+
+En vigueur le
+
+modif. en
+bloc le 16.12.2009
+
+Etat
+Abrogation
+
+(RA/FAO 26.01.2010)
+
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 27.04.2010)
+
+Actes liés
+Art.
+9
 
 Alinéa(s)
 
