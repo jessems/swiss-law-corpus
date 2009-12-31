@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12026/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/12027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ k) Gelegentlicher Nebenerwerb . . . . . . . . . . . . . . . . . . . . . . . . . 
 9
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -310,7 +310,7 @@ in der Schweiz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 39
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -523,7 +523,7 @@ b) Gebühren für Fristerstreckungen . . . . . . . . . . . . . . . . . . . . . .
 58
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -607,7 +607,7 @@ bleiben vorbehalten.
 SG 640.100.
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -698,7 +698,7 @@ Die mit der Diensttätigkeit im Zusammenhang stehenden Gewinnungskosten können 
 Franken abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
 9
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -793,7 +793,7 @@ Titel d und § 15 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 200
 publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 11
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -891,7 +891,7 @@ am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 7)
 
 13
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -990,7 +990,7 @@ am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 10)
 
 15
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1074,7 +1074,7 @@ für Porti, Telefon, Inserate, Formulare und Betreibungen; ferner die
 tatsächlichen Entschädigungen an Liegenschaftsverwalter oder -verwalterin, nicht hingegen die kalkulatorischen Kosten für die eigene Arbeit des Hauseigentümers oder der Hauseigentümerin.
 
 17
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1140,7 +1140,7 @@ d) die Baurechtszinsen bei selbstgenutzten Wohnliegenschaften
 (Einfamilienhäuser und Eigentumswohnungen).
 
 19
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1246,7 +1246,7 @@ Hauptsache bestreitet und nicht im Konkubinat mit dem anderen Elternteil oder ei
 § 42 Abs. 2 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 21
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1323,7 +1323,7 @@ Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und
 buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 
 23
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1424,7 +1424,7 @@ des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundst
 1563).
 
 25
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1519,7 +1519,7 @@ eines Grundstücks oder bei einer Änderung der Nutzungsart.24)
 23)
 
 27
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1586,7 +1586,7 @@ Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-
 § 61 Abs. 3 beigefügt durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 29
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1661,7 +1661,7 @@ Personen (§ 30) gelten sinngemäss auch für die juristischen Personen.
 § 69 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 7. 2004, publiziert am 16. 10. 2004).
 
 31
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1743,7 +1743,7 @@ Bestimmend für den Steuersatz sind die der Besteuerung unterliegenden Erträge.
 steuerbare Eigenkapital zu Beginn der Steuerperiode.
 
 33
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1817,7 +1817,7 @@ und im Ausland keinerlei, in der Schweiz höchstens eine völlig untergeordnete 
 c) 15 Prozent für Kapitalgesellschaften, Genossenschaften oder Stiftungen, die eine ausschliesslich oder überwiegend auslandbezogene Geschäftstätigkeit ausüben.
 
 35
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1887,7 +1887,7 @@ dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil
 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 37
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -1955,7 +1955,7 @@ Schuldner oder die Schuldnerin der steuerbaren Leistung zu eigenen
 Lasten übernimmt.
 
 39
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2048,7 +2048,7 @@ Persönliche Arbeitsleistungen des Veräusserers oder der Veräussererin können
 § 87 Abs. 5 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
 
 41
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2123,7 +2123,7 @@ von Aktenkopien kann eine angemessene Kopiaturgebühr verlangt
 werden.
 
 43
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2189,7 +2189,7 @@ Steuerzahlung erklärt.
 § 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
 
 45
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2286,7 +2286,7 @@ zu einem Jahr erstreckt werden.
 2001).
 
 47
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2371,7 +2371,7 @@ Tarif des für die Besteuerung zuständigen Kantons erheben und sie direkt diese
 § 117, Titel: Siehe Fussnote 42.
 
 49
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2467,7 +2467,7 @@ im Sinne von § 76 mittels einer gemäss Weisungen der Steuerverwaltung aufgegli
 § 121, Titel: Siehe Fussnote 42.
 
 51
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2551,7 +2551,7 @@ Die Kommissionssekretäre und Kommissionssekretärinnen haben in
 den Verhandlungen beratende Stimme.
 
 53
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2629,7 +2629,7 @@ sie verpflichtet, dem Kanton die Verfahrens- und Anwaltskosten zu
 vergüten.
 
 55
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2727,7 +2727,7 @@ Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006);
 Abs. 3 beigefügt durch den vorerwähnten RRB vom 5. 12. 2006.
 
 57
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2808,7 +2808,7 @@ der Genehmigung durch das Finanzdepartement.
 § 148 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
 
 59
-1. 7. 2009 82
+1. 1. 2010 83
 
 640.110
 
@@ -2838,7 +2838,7 @@ Anwendung.
 55)
 
 Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom
-9. 12. 2009 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 56)
 Titel I, Titel II und § 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit
 1. 1. 2001, publiziert am 7. 7. 2001).
@@ -2870,4 +2870,4 @@ Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 Titel 9. Teil: Siehe Fussnote 60.
 
 61
-1. 7. 2009 82
+1. 1. 2010 83
