@@ -3,253 +3,158 @@ jurisdiction: "AG"
 number: "371.311"
 title: "Verordnung über die Leichenschau, die Legalinspektion und die Legalobduktion"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/313/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.311/versions/853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/66"
-format: "pdf"
+format: "lexwork"
 ---
 
 371.311
 
-Verordnung
-über die Leichenschau, die Legalinspektion
-und die Legalobduktion
-Vom 9. Dezember 1946
+Verordnung<br>über die Leichenschau, die Legalinspektion und die Legalobduktion
+
+Vom 09.12.1946 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 1 der Vollziehungsverordnung vom 26. Februar 1946 zum
-Gesetz über das öffentliche Gesundheitswesen vom 28. November 1919 1),
+
+gestützt auf § 116 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^1], \*
+
 beschliesst:
 
-I. Leichenschau
-§ 1
-1
-Bei jeder im Kanton verstorbenen Person und jeder im Kanton aufge- Begriff und
-Zweck
-fundenen Leiche ist eine Leichenschau vorzunehmen.
-2
-Die Leichenschau besteht in der Feststellung und Bescheinigung des
-eingetretenen Todes und der Identität des Verstorbenen.
-3
-Die Leichenschau soll die Bestattung Scheintoter verhindern und die
-Entdeckung gewaltsamer Todesursachen ermöglichen.
-§ 2
-1
-Die Leichenschau ist durch den behandelnden Arzt, oder wenn ein sol- Leichenschauer
-cher fehlt bzw. wenn er ablehnt, durch den Bezirksarzt vorzunehmen.
-2
-Wenn der Bezirksarzt verhindert ist, kann er die Leichenschau einem
-andern Arzt übertragen.
+# 1. Leichenschau
 
-1) AGS
+###### § 1 \* …
 
-Bd. 3 S. 434; der genannten Bestimmung entspricht heute § 61 des
-Gesundheitsgesetzes (GesG) vom 10. November 1987, in Kraft seit 1. Mai 1988
-(SAR 301.100).
+###### § 2 \* …
 
-1
+###### § 3 \* …
 
-371.311
+###### § 4 \* …
 
-Meldepflicht
+###### § 5 \* …
 
-Vornahme der
-Leichenschau
+###### § 6 \* …
 
-Aufbahrung
-der Leiche
+# 2. Legalinspektion und Legalobduktion
 
-Kosten
+###### § 7 Legalinspektion a) Voraussetzung, Meldepflicht
 
-Leichenschau
+<sup>1</sup> Bemerkt der Leichenschauer Anzeichen, die einen gewaltsamen Tod als möglich erscheinen lassen, ist die Todesursache unabgeklärt oder ist die Identität der Leiche unbekannt, so hat der Leichenschauer dem Bezirksamt sofort Mitteilung zu machen. Dieses ordnet eine Legalinspektion an.
 
-§ 3
-1
-Jeder Todesfall ist von den Angehörigen oder, wo solche fehlen, von
-jeder Person, welche von einem Todesfall Kenntnis erhält, dem behandelnden Arzt sowie der Gemeindekanzlei unverzüglich zu melden.
-2
-Die Gemeindekanzlei veranlasst die Leichenschau, sofern diese noch
-nicht erfolgt ist.
-§ 4
-Die Leichenschau ist in der Regel innert 24 Stunden nach der Meldung
-durch den pflichtigen Arzt, der die Todesbescheinigung auf amtlichem
-Formular ausstellt, persönlich vorzunehmen.
-2
-Die Todesbescheinigung ist unverzüglich dem für die Beurkundung des
-Todes zuständigen Zivilstandsamt zu übermitteln. 1)
-1
+<sup>2</sup> Die Pflicht zur Erstattung einer Anzeige liegt jedermann, insbesondere Ärzten, Mitgliedern von Gemeindebehörden und Beamten ob, die Wahrnehmungen machen, welche auf einen gewaltsamen oder unabgeklärten Tod hinweisen.
 
-§ 5
-Die Leiche darf erst nach durchgeführter Leichenschau in den Sarg gelegt
-werden. Die Aufbahrung soll an einem schicklichen Ort erfolgen.
-§ 6 2)
-1
-Die Kosten der Leichenschau sind aus dem Nachlass des Verstorbenen
-zu decken.
-2
-Bei mittellos Verstorbenen gehen die Kosten zu Lasten der aargauischen
-Wohngemeinde (Einwohnerkasse) oder, wenn der letzte Wohnsitz nicht
-im Kanton Aargau liegt bzw. unbekannt ist, zu Lasten der Einwohnergemeinde, in welcher die Leichenschau vorgenommen wird.
-3
-Wird die Leichenschau durch eine Legalinspektion ergänzt, so sind für
-die Tragung sämtlicher Kosten die Vorschriften des § 14 3) massgebend.
+###### § 8 b) Aufgaben
 
-II. Legalinspektion und Legalobduktion
-§ 7
-1
-Legalinspektion
-Bemerkt der Leichenschauer Anzeichen, die einen gewaltsamen Tod als
-a) Voraussetzung,
-möglich erscheinen lassen, ist die Todesursache unabgeklärt oder ist die
-Meldepflicht
-Identität der Leiche unbekannt, so hat der Leichenschauer dem Bezirksamt sofort Mitteilung zu machen. Dieses ordnet eine Legalinspektion an.
-1) Fassung
+<sup>1</sup> Die Legalinspektion besteht in einer genauen Untersuchung der Leiche, deren Effekten und, wenn erforderlich, auch des Fundortes und dessen Umgebung.
 
-gemäss der Kantonalen Zivilstandsverordnung (KZStV) vom 23.
-Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
-2) Heute: § 60 Abs. 4 GesG
-3) Heute: § 60 Abs. 4 GesG
+<sup>2</sup> Wichtige Funde sind zu zeichnen, zu fotografieren und eventuell auf andere Weise sicherzustellen. Spuren sind zu sichern.
 
-2
+<sup>3</sup> Kann die Identität der Leiche nicht festgestellt werden oder ist sie zweifelhaft, so ist die Leiche in der Regel zu fotografieren; es sind Finger- und eventuell Zahnabdrücke zu nehmen, insbesondere die persönlichen Merkmale genau festzustellen und Kleiderstoffproben aufzubewahren.
 
-Leichenschau
+###### § 9 c) Organisation
 
-371.311
+<sup>1</sup> An der Legalinspektion haben der Bezirksamtmann, der Amtsarzt, ein Kantonspolizist sowie ein Protokollführer teilzunehmen. Nötigenfalls ist ein Vertreter der Gemeindebehörden zuzuziehen. \*
 
-Die Pflicht zur Erstattung einer Anzeige liegt jedermann, insbesondere
-Ärzten, Mitgliedern von Gemeindebehörden und Beamten ob, die Wahrnehmungen machen, welche auf einen gewaltsamen oder unabgeklärten
-Tod hinweisen.
-2
+<sup>2</sup> Wird ein Verbrechen vermutet, so ist sofort die Staatsanwaltschaft zu benachrichtigen.
 
-§ 8
-1
-Die Legalinspektion besteht in einer genauen Untersuchung der Leiche, b) Aufgaben
-deren Effekten und, wenn erforderlich, auch des Fundortes und dessen
-Umgebung.
-2
-Wichtige Funde sind zu zeichnen, zu fotografieren und eventuell auf
-andere Weise sicherzustellen. Spuren sind zu sichern.
-3
-Kann die Identität der Leiche nicht festgestellt werden oder ist sie zweifelhaft, so ist die Leiche in der Regel zu fotografieren; es sind Finger- und
-eventuell Zahnabdrücke zu nehmen, insbesondere die persönlichen
-Merkmale genau festzustellen und Kleiderstoffproben aufzubewahren.
-§ 9
-1
-An der Legalinspektion haben der Bezirksamtmann, der Bezirksarzt, ein c) Organisation
-Kantonspolizist sowie ein Protokollführer teilzunehmen. Nötigenfalls ist
-ein Vertreter der Gemeindebehörden zuzuziehen.
-2
-Wird ein Verbrechen vermutet, so ist sofort die Staatsanwaltschaft zu
-benachrichtigen.
-§ 10
-1
-Die Legalinspektion ist möglichst bald und in der Regel am Fundort der d) Zeit und Ort
-Leiche durchzuführen.
-2
-Nach der genauen Untersuchung des Fundortes kann die Legalinspektion
-an einem geeigneten Ort beendigt werden.
-§ 11
-1
-Über die gemachten Feststellungen ist ein eingehendes Protokoll zu füh- e) Protokoll
-ren.
-2
-Dieses hat Auskunft über die Teilnehmer, Ort und Zeit der Legalinspektion und nötigenfalls auch über Witterungs- und Klimaverhältnisse der
-letzten Zeit zu geben.
-3
-Im übrigen sind alle Untersuchungsergebnisse aufzuführen, die dem
-Zweck der Legalinspektion dienen. Abschliessend soll sich der Untersuchungsbericht über die Identität der Leiche, die Todesursache und den
-Grad der Wahrscheinlichkeit der gezogenen Schlüsse äussern.
+###### § 10 d) Zeit und Ort
 
-3
+<sup>1</sup> Die Legalinspektion ist möglichst bald und in der Regel am Fundort der Leiche durchzuführen.
 
-371.311
+<sup>2</sup> Nach der genauen Untersuchung des Fundortes kann die Legalinspektion an einem geeigneten Ort beendigt werden.
 
-Leichenschau
+###### § 11 e) Protokoll
 
-Als Ergänzung zum Protokoll über die Legalinspektion erstattet der
-Bezirksarzt einen schriftlichen Bericht, der eine medizinische Begründung
-der gezogenen Schlüsse enthält.
+<sup>1</sup> Über die gemachten Feststellungen ist ein eingehendes Protokoll zu führen.
 
-4
+<sup>2</sup> Dieses hat Auskunft über die Teilnehmer, Ort und Zeit der Legalinspektion und nötigenfalls auch über Witterungs- und Klimaverhältnisse der letzten Zeit zu geben.
 
-§ 12
-Wird durch die Legalinspektion der Verdacht eines Verbrechens nicht
-mit Sicherheit ausgeschlossen oder ist anzunehmen, dass eine bessere
-Abklärung der Todesursache erreicht werden kann, so ordnet das Bezirksamt von sich aus oder auf Antrag des Bezirksarztes die Legalobduktion
-an.
-2
-Diese ist in der Regel durch die Ärzte der kantonalen Prosektur vorzunehmen und besteht in der Öffnung und Untersuchung des Körpers nach
-den hiefür geltenden wissenschaftlichen Grundsätzen.
+<sup>3</sup> Im übrigen sind alle Untersuchungsergebnisse aufzuführen, die dem Zweck der Legalinspektion dienen. Abschliessend soll sich der Untersuchungsbericht über die Identität der Leiche, die Todesursache und den Grad der Wahrscheinlichkeit der gezogenen Schlüsse äussern.
 
-Legalobduktion
+<sup>4</sup> Als Ergänzung zum Protokoll über die Legalinspektion erstattet der Amtsarzt einen schriftlichen Bericht, der eine medizinische Begründung der gezogenen Schlüsse enthält. \*
 
-1
+###### § 12 Legalobduktion
 
-Zulässigkeit
-der Bestattung
+<sup>1</sup> Wird durch die Legalinspektion der Verdacht eines Verbrechens nicht mit Sicherheit ausgeschlossen oder ist anzunehmen, dass eine bessere Abklärung der Todesursache erreicht werden kann, ordnet das Bezirksamt von sich aus oder auf Antrag des Amtsarzts die Legalobduktion an. \*
 
-§ 13
-In allen Fällen von Legalinspektionen und Legalobduktionen darf die
-Bestattung der Leiche erst auf Anordnung des Bezirksamtes, das nötigenfalls die Zustimmung der Staatsanwaltschaft einzuholen hat, stattfinden.
+<sup>2</sup> Diese ist in der Regel durch die Ärzte der kantonalen Prosektur vorzunehmen und besteht in der Öffnung und Untersuchung des Körpers nach den hiefür geltenden wissenschaftlichen Grundsätzen.
 
-Kosten
+###### § 13 Zulässigkeit der Bestattung
 
-1
+<sup>1</sup> In allen Fällen von Legalinspektionen und Legalobduktionen darf die Bestattung der Leiche erst auf Anordnung des Bezirksamtes, das nötigenfalls die Zustimmung der Staatsanwaltschaft einzuholen hat, stattfinden.
 
-§ 14
-Die Kosten der Legalinspektion bzw. Legalobduktion sind aus dem
-Nachlass des Verstorbenen zu decken.
-2
-Falls kein Nachlass vorhanden ist oder die Belastung für die Hinterbliebenen eine unbillige Härte bedeuten würde, werden die Kosten vom Staat
-getragen.
-3
-Im Zweifelsfall entscheidet das Departement Gesundheit und Soziales
-über die Höhe der Kosten und die Zahlungspflicht. 1)
-4
-Findet eine gerichtliche Beurteilung statt, so entscheidet das Gericht
-über die entstandenen Kosten der Inspektion und Obduktion nach den
-Vorschriften der Strafprozessordnung.
+###### § 14 \* Kosten
 
-1) Fassung
+<sup>1</sup> Die Kosten der Legalinspektionen, Legalobduktionen und behördlich angeordneten Exhumierungen trägt der Kanton. Vorbehalten bleibt der Kostenentscheid in einem Strafverfahren.
 
-gemäss Ziff. 49 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 400).
+# 3. Schlussbestimmungen
 
-4
+###### § 15 \* …
 
-Leichenschau
+###### § 16 Aufgehobenes Recht
 
-371.311
+<sup>1</sup> Es werden folgende Verordnungen aufgehoben:
 
-III. Schlussbestimmungen
-§ 15
-Bezüglich des Verwaltungszwangs, des Beschwerdeverfahrens und der VerwaltungsStrafbestimmungen gelten die Vorschriften der §§ 15–17 der Vollzie- zwang,
-Beschwerdehungsverordnung vom 26. Februar 1946 zum Gesetz über das öffentliche verfahren und
-StrafbestimGesundheitswesen vom 28. November 1919 1).
-mungen
-§ 16
-Die Verordnung betreffend die Leichenschau vom 15. August 1877 und Aufgehobenes
-die zugehörige Instruktion der Justizdirektion für die Leichenschauer vom Recht
-15. April 1882,
-die Verordnung über die Vornahme gerichtsärztlicher Obduktionen vom
-7. Brachmonat 1847 und
-die Regierungsverordnung betreffend die Kostentragung für gerichtsärztliche Leicheninspektionen und Leichenobduktionen vom 21. Dezember
-1888
-werden aufgehoben.
-§ 17
-1
-Vollzug und
-Diese Verordnung tritt am 1. Januar 1947 in Kraft.
-Inkrafttreten
-2
-Das Departement Gesundheit und Soziales wird mit dem Vollzug beauftragt. 2)
+- a) Verordnung betreffend die Leichenschau vom 15. August 1877 und die zugehörige Instruktion der Justizdirektion für die Leichenschauer vom 15. April 1882,
+- b) Verordnung über die Vornahme gerichtsärztlicher Obduktionen vom 7. Brachmonat 1847 und
+- c) Regierungsverordnung betreffend die Kostentragung für gerichtsärztliche Leicheninspektionen und Leichenobduktionen vom 21. Dezember 1888.
 
-1) Heute: §§ 64–66 GesG
-2) Fassung
+###### § 17 Vollzug und Inkrafttreten
 
-gemäss Ziff. 49 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 400).
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1947 in Kraft.
 
-5
+<sup>2</sup> Das Departement Gesundheit und Soziales wird mit dem Vollzug beauftragt. \*
+
+Aarau, den 9. Dezember 1946
+
+Im Namen des Regierungsrates
+
+Der Landammann
+
+Zaugg
+
+Der Staatsschreiber
+
+Dr. W. Heuberger
+
+Bd. 3 S. 496
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 09.12.1946 | 01.01.1947 | Erlass | Erstfassung | Bd. 3 S. 496 |
+| 10.08.2005 | 01.09.2005 | § 17 Abs. 2 | geändert | 2005 S. 400 |
+| 11.11.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 417 |
+| 11.11.2009 | 01.01.2010 | § 1 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 2 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 3 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 4 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 5 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 6 | aufgehoben | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 9 Abs. 1 | geändert | 2009 S. 417 |
+| 11.11.2009 | 01.01.2010 | § 11 Abs. 4 | geändert | 2009 S. 417 |
+| 11.11.2009 | 01.01.2010 | § 12 Abs. 1 | geändert | 2009 S. 417 |
+| 11.11.2009 | 01.01.2010 | § 14 | totalrevidiert | 2009 S. 471 |
+| 11.11.2009 | 01.01.2010 | § 15 | aufgehoben | 2009 S. 417 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.12.1946 | 01.01.1947 | Erstfassung | Bd. 3 S. 496 |
+| Ingress | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 1 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 2 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 3 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 4 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 5 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 6 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 9 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 11 Abs. 4 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 12 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 14 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 471 |
+| § 15 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 417 |
+| § 17 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 400 |
+
+[^1]: SAR 251.100
