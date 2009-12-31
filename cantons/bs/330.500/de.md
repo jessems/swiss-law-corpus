@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Regierungsratsbeschluss betreffend gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft (somatische Akutmedizin) Spitalliste für den Kanton Basel-Stadt (Rehabilitation, Geriatrie, Psychiatrie, Spezialangebote)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/11050/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/11051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. 11. 2008
 2)
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 Rechtsträger Status/Finanzierung
 
@@ -171,7 +171,7 @@ Spitalliste BS und BL: RRB
 
 s3
 
-1. 1. 2009 81
+1. 1. 2010 83
 
 UniversitätsKinderspital
 beider Basel
@@ -338,7 +338,7 @@ privat
 
 s5
 
-1. 1. 2009 81
+1. 1. 2010 83
 
 Ita-WegmanKlinik
 4144 Arlesheim
@@ -487,7 +487,7 @@ Die hier zitierte Verordnung ist aufgehoben. Massgebend ist die Verordnung
 9)
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 330.500
 
@@ -567,7 +567,7 @@ Basler Kantonen regeln. (Fussnote ist Bestandteil des Erlasses.)
 Siehe Fussnote 7.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 330.500
 
@@ -643,7 +643,7 @@ zum Zeitpunkt des Erlasses einer neu festgesetzten Spitalliste.
 Die gemeinsame Spitalliste für die Kantone Basel-Stadt und BaselLandschaft tritt per 1. Januar 1998 in Kraft.
 
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 330.500
 
@@ -651,7 +651,7 @@ s12
 
 12
 
-4. Spitalliste für den Kanton Basel-Stadt per 1. Januar 200820) – Rehabilitation / Geriatrie / Psychiatrie / Spezialangebote:21)
+4. Spitalliste für den Kanton Basel-Stadt per 1. Januar 201020) – Rehabilitation / Geriatrie / Psychiatrie / Spezialangebote:21)
 A. Rehabilitation
 Institution
 
@@ -688,10 +688,10 @@ Diese figurieren
 sowohl in der Spitalliste des Kantons Basel-Stadt
 als auch in der Spitalliste des Kantons Basel-Landschaft
 
-Titel: Datum geändert durch RRB vom 22. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 26. 1. 2008).
+Titel: Datum geändert durch RRB vom 24. 11. 2009 (wirksam seit 1. 1. 2010).
 Ziff. 4 geändert durch RRB vom 24. 11. 1998 (wirksam seit 1. 1. 1999), RRB vom 8. 2. 2000 (wirksam seit 1. 1. 2000, publiziert am 12. 2. 2000), RRB vom
-15. 1. 2002 (wirksam seit 1. 1. 2002, publiziert am 19. 1. 2002), RRB vom 1. 4. 2003 (wirksam seit 1. 1. 2003, publiziert am 5. 4. 2003) und RRB vom
-22. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 26. 1. 2008).
+15. 1. 2002 (wirksam seit 1. 1. 2002, publiziert am 19. 1. 2002), RRB vom 1. 4. 2003 (wirksam seit 1. 1. 2003, publiziert am 5. 4. 2003), RRB vom
+22. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 26. 1. 2008) und durch RRB vom 24. 11. 2009 (wirksam seit 1. 1. 2010).
 
 Spitäler / Sanitätsdienst
 
@@ -736,7 +736,7 @@ meinde Basel)
 
 s13
 
-1. 1. 2009 81
+1. 1. 2010 83
 
 Bürgerspital Basel
 Chrischonaklinik
@@ -746,6 +746,8 @@ Bettingen
 330.500
 
 13
+
+Institution
 
 Rechtsträger
 
@@ -775,18 +777,6 @@ voll subventioniert > Geriatrie A (Akut)
 
 28
 
-Gemeindespital
-4125 Riehen
-
-öffentlich
-(Gemeinde
-Riehen)
-
-voll subventioniert > Geriatrie B (Rehabilitation)
-(Gemeinde Riehen) > Geriatrie C (Langzeitpflege m.e.A.)
-
-28
-
 Adullam Geriatriespital
 4003 Basel
 
@@ -795,13 +785,9 @@ privat
 subventioniert
 gemäss Vertrag
 
-85
-
-22)
+113
 
 Siehe Fussnote 7.
-
-Leistungsauftrag
 
 > Geriatrie A (Akut)
 > Geriatrie B (Rehabilitation)
@@ -813,7 +799,9 @@ Bemerkungen
 
 Spitäler / Sanitätsdienst
 
-Institution
+22)
+
+Leistungsauftrag
 
 330.500
 
@@ -877,7 +865,7 @@ Spitalliste BS und BL: RRB
 
 s15
 
-1. 1. 2009 81
+1. 1. 2010 83
 
 C. Psychiatrie
 
@@ -976,7 +964,7 @@ Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes vom
 25)
 
 17
-1. 1. 2009 81
+1. 1. 2010 83
 
 330.500
 
@@ -1058,4 +1046,4 @@ Die Spitalliste für den Kanton Basel-Stadt tritt per 1. Januar 1998 in
 Kraft.
 
 19
-1. 1. 2009 81
+1. 1. 2010 83
