@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/25570/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/25572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -36,10 +36,12 @@ finanzieller Art sein.
 Interesse sein.
 Art. 2
 Verfahren und Zuständigkeit
-1 Das Unterstützungsgesuch ist zusammen mit einer Beschreibung des
+Das Unterstützungsgesuch ist zusammen mit einer Beschreibung des
 Projekts, einem detaillierten Voranschlag und einem Finanzierungsplan
 schriftlich an das Amt für Kulturgüter zu richten. Auf Verlangen hat der
 Gesuchsteller alle weiteren Auskünfte und Belege nachzuliefern.
+
+1
 
 1
 
@@ -58,7 +60,7 @@ Subvention.
 2. Finanzielle Unterstützung (Art. 13–18 KGSG)
 Art. 3
 Gegenstand
-1 Die Erhaltungs- und die Restaurationskosten für die geschützten
+Die Erhaltungs- und die Restaurationskosten für die geschützten
 Kulturgüter sind Gegenstand einer finanziellen Unterstützung des Staates.
 2 Als Erhaltungskosten gelten die tatsächlichen Kosten für die zur
 Erhaltung der Bausubstanz und der charakteristischen Elemente des
@@ -67,6 +69,8 @@ Unterhaltskosten.
 3 Als Restaurationskosten gelten die tatsächlichen Kosten für die zur
 Wiederherstellung der Bausubstanz und der charakteristischen Elemente
 des beschädigten Kulturgutes nötigen Studien und Arbeiten.
+1
+
 Art. 4
 
 Empfänger
@@ -80,12 +84,15 @@ Beitrags durch die Gemeinde, den Bund oder Dritte abhängig gemacht
 werden.
 Art. 5
 b) Juristische Personen des öffentlichen Rechts
-1 Juristische Personen des öffentlichen Rechts, einschliesslich der
+Juristische Personen des öffentlichen Rechts, einschliesslich der
 juristischen Personen des Kirchenrechts, können finanzielle Unterstützung
 erhalten, wenn:
 a) bei unbeweglichen Kulturgütern:
 1. die Kosten für die Erhaltung oder die Restauration des geschützten
 Kulturgutes auf mehr als 50 000 Franken veranschlagt werden;
+
+1
+
 2
 
 Kulturgüterschutz – R
@@ -103,8 +110,11 @@ Staates rechtfertigen.
 Beitrags durch die Gemeinde, den Bund oder Dritte abhängig gemacht
 werden.
 Art. 6
+
 Gesuch
+
 1 Bevor ein Gesuch um finanzielle Unterstützung eingereicht wird, setzt
+
 sich der Gesuchsteller mit dem Amt für Kulturgüter in Verbindung, um die
 Bedingungen für die Gewährung einer allfälligen Subvention zu erfahren.
 2 Das Gesuch um finanzielle Unterstützung ist vor Beginn der Arbeiten
@@ -189,8 +199,11 @@ Kulturgüterschutz – R
 Weitere Auflagen können von der Behörde, die die finanzielle
 Unterstützung gewährt, festgelegt werden.
 Art. 10
+
 Beitragssatz
+
 1 Der Beitragssatz beträgt 9, 15 oder 22 % der anrechenbaren Kosten. Er
+
 wird festgesetzt auf:
 a) 22 % für Kulturgüter von hoher Qualität, die als Kulturgüter von
 nationaler Bedeutung einen Bundesbeitrag erhalten;
@@ -220,12 +233,13 @@ des
 
 Art. 12
 Auszahlung der Subvention
-1 Die Subvention wird grundsätzlich nach Abschluss der Arbeiten
+Die Subvention wird grundsätzlich nach Abschluss der Arbeiten
 aufgrund der Schlussabrechnungen, die vom Amt für Kulturgüter
 genehmigt wurden, ausgezahlt. Den Schlussabrechnungen sind die
 quittierten Rechnungen beizulegen.
 2 Aus nachweisbar gerechtfertigten Gründen können im Rahmen des
 Voranschlags während der Arbeiten Vorauszahlungen geleistet werden.
+1
 
 5
 
@@ -258,8 +272,11 @@ Der Rückerstattungsbetrag ist innert 30 Tagen einzuzahlen. Werden andere
 Zahlungsbedingungen gewährt, so wird ab Fälligkeit ein Jahreszins von 5
 % erhoben.
 Art. 16
+
 Widerruf der finanziellen Unterstützung
+
 1 Eine finanzielle Unterstützung, die nicht als Subvention gewährt wurde,
+
 wird vom Staatsrat in den Fällen gemäss Artikel 13 dieses Reglementes
 widerrufen.
 2 Wurde sie vertraglich zugesprochen, so kann sie geändert werden. Wird
@@ -293,15 +310,21 @@ nötig erfolgt die Mitteilung durch Veröffentlichung im Amtsblatt.
 3 Die Direktion trifft allenfalls die nötigen vorsorglichen Massnahmen zur
 Erhaltung des Kulturgutes, dessen Unterschutzstellung beantragt wurde.
 Art. 19
+
 b) Auf Gesuch des Eigentümers
+
 1 Die Eigentümer können mit einem an die Unterkommission gerichteten
+
 schriftlichen Gesuch um die Unterschutzstellung ihrer beweglichen
 Kulturgüter ersuchen.
 2 Die Unterkommission prüft das Gesuch und nimmt zuhanden der
 Direktion Stellung.
 Art. 20
+
 Art
+
 1 Die Unterschutzstellung eines beweglichen Kulturgutes kann kollektiv
+
 oder individuell erfolgen.
 2 Ein einzelnes bewegliches Kulturgut oder eine Gruppe beweglicher
 Kulturgüter, die eine Einheit bilden, werden individuell unter Schutz
@@ -327,8 +350,11 @@ und 30 KGSG sowie die übrigen Wirkungen der Unterschutzstellung.
 3 Die Unterschutzstellung eines beweglichen Kulturgutes durch eine
 Massnahme der Raumplanung bleibt vorbehalten.
 Art. 22
+
 Änderung
+
 1 Die Verfügung über die Unterschutzstellung wird geändert, wenn dies
+
 nötig ist, um das Kulturgut zu erhalten oder zur Geltung zu bringen. Der
 Vertrag wird geändert, wenn dies nötig ist, um das Kulturgut zu erhalten
 oder zur Geltung zu bringen. Kommt keine Einigung zustande, bleibt die
@@ -350,8 +376,11 @@ beweglichen Kulturgutes ist schriftlich an das Amt für Kulturgüter zu
 richten. Es muss die Art der Übertragung und, wenn bekannt, den Namen
 des voraussichtlichen Erwerbers enthalten.
 Art. 24
+
 Bedingungen und Auflagen
+
 1 Die Bewilligung zur Veräusserung kann mit Bedingungen und Auflagen
+
 verbunden werden, um zu gewährleisten, dass das Kulturgut erhalten und
 zur Geltung gebracht wird oder gegebenenfalls im Kanton verbleibt.
 
@@ -372,7 +401,7 @@ des Gesuchs.
 3. Vorkaufsrecht (Art. 25 und 26 KGSG)
 Art. 26
 Verkaufsankündigung
-1 Jeder Eigentümer eines geschützten beweglichen Kulturgutes muss
+Jeder Eigentümer eines geschützten beweglichen Kulturgutes muss
 dessen Verkauf melden und den Namen des Käufers mitteilen:
 a) dem Amt für Kulturgüter;
 b) seiner Wohnsitzgemeinde;
@@ -381,6 +410,8 @@ beweglichen Kulturgutes hat, der Gemeinde, in der sich das Kulturgut
 befindet.
 2 Die zuständigen Behörden wachen darüber, dass die Meldepflicht
 eingehalten wird.
+1
+
 Art. 27
 
 Ausübung des Vorkaufsrechts
@@ -396,10 +427,13 @@ und alle verlangten Belege vorlegen.
 entscheiden darüber, ob sie das Vorkaufsrecht ausüben wollen.
 Art. 28
 b) Zuständigkeit
-1 Die Zuständigkeit des Staates, das Vorkaufsrecht auszuüben oder zu
+Die Zuständigkeit des Staates, das Vorkaufsrecht auszuüben oder zu
 übertragen, liegt bei der Direktion, wenn der Erwerbspreis nicht mehr als
 20 000 Franken betragt. Über höhere Betrage entscheidet der Staatsrat auf
 Antrag der Direktion.
+
+1
+
 9
 
 482.11
@@ -411,11 +445,8 @@ Die Bestimmungen der Finanzgesetzgebung des Staates bleiben
 vorbehalten.
 4. Kontrolle der Restauration und des Handels (Art. 30 und 31 KGSG)
 Art. 29
-
 Kontrolle der Restauration
-
 1 Für die Restauration geschützter beweglicher Kulturgüter, die für den
-
 Kanton von ausserordentlicher Bedeutung sind, ist eine Bewilligung des
 Amts für Kulturgüter erforderlich, das aufgrund der Stellungnahme der
 Unterkommission entscheidet.
@@ -470,8 +501,11 @@ ausgeübt.
 Kulturgüterschutz-Instanzen des Bundes, der Kantone und der Gemeinden
 zusammen.
 Art. 33
+
 Befugnisse des Amts für Kulturgüter
+
 1 Im Rahmen der Aufgaben, die das Gesetz dem Staat übertragt (Art. 33
+
 KGSG), hat das Amt für Kulturgüter insbesondere folgende Befugnisse:
 a) Es beantragt beim Schweizerischen Komitee für Kulturgüterschutz die
 Nachführung des Schweizerischen Inventars der Kulturgüter von
@@ -493,10 +527,11 @@ die Mithilfe des Amts für Militär und Bevölkerungsschutz anfordern.
 Meldepflicht (Art. 34 KGSG)
 Art. 34
 Verfahren
-1 Die zuständige Dienststelle, der die Entdeckung eines Kulturgutes
+Die zuständige Dienststelle, der die Entdeckung eines Kulturgutes
 gemeldet werden muss, ist das Amt für Kulturgüter.
 2 Wenn das entdeckte Kulturgut archäologische Eigenschaften aufweist, ist
 auch das Amt für Archäologie zu informieren.
+1
 
 11
 
@@ -512,17 +547,23 @@ vorsorglichen Massnahmen trifft.
 Archäologische Ausgrabungen (Art. 37–43 KGSG)
 Art. 35
 Begriff
-1 Als archäologische Ausgrabungen (die Ausgrabungen) gelten die
+Als archäologische Ausgrabungen (die Ausgrabungen) gelten die
 Notgrabungen, die geplanten Forschungsgrabungen, die dringenden und
 geplanten Bauuntersuchungen sowie die archäologischen Aufnahmen und
 ähnliche Arbeiten.
 2 Die Ausgrabungen werden im Erdboden ausgeführt. Wenn nötig können
 sie auch in einem Gebäude vorgenommen werden; in diesem Fall arbeiten
 das Amt für Archäologie und das Amt für Kulturgüter zusammen.
+1
+
 Art. 36
+
 Zuständigkeit
+
 1 Die Direktion entscheidet über die Durchführung von Ausgrabungen.
-2 Diese Zuständigkeit kann im Falle von Notsondierungen und
+2
+
+Diese Zuständigkeit kann im Falle von Notsondierungen und
 -untersuchungen sowie für die Aufnahmen an das Amt für Archäologie
 übertragen werden.
 3 Das Amt für Archäologie entscheidet über die Ausführung der nötigen
@@ -530,12 +571,17 @@ Vorarbeiten.
 4 Die Ausgrabungen werden vom Amt für Archäologie ausgeführt.
 Vorbehalten bleiben die Artikel 45 und 46 dieses Reglementes.
 Art. 37
+
 Anhörung und Information
+
 1 Ausser in Notfällen werden die Eigentümer und die anderen Betroffenen
+
 bezüglich des Zeitpunktes der Ausgrabungen angehört.
-2 Die Gemeinde, der Eigentümer und die von den Ausgrabungen
+Die Gemeinde, der Eigentümer und die von den Ausgrabungen
 betroffenen Nachbarn werden über den Beginn der Ausgrabungen
 informiert.
+2
+
 Art. 38
 Form des Entscheids
 Der Entscheid über die Ausgrabungen hat die Form:
@@ -562,8 +608,11 @@ Enteignung anwendbar.
 detaillierte Berechnung der Höhe des Schadens und alle verlangten Belege
 vorlegen.
 Art. 40
+
 Abschluss von Verträgen
+
 1 Die Direktion ist befugt, mit den betreffenden Eigentümern Vertrage über
+
 die Ausgrabungen abzuschliessen, wenn:
 a) die Ausgrabungen voraussichtlich länger dauern als zwei Wochen;
 b) im Rahmen des Baubewilligungsverfahrens allfällige Ausgrabungen
@@ -623,7 +672,7 @@ einzureichen.
 Direktion.
 Art. 45
 b) Zuständigkeit
-1 Die Direktion kann Dritten bewilligen, Ausgrabungen vorzunehmen,
+Die Direktion kann Dritten bewilligen, Ausgrabungen vorzunehmen,
 wenn:
 a) der Gesuchsteller über die nötigen beruflichen Fähigkeiten und
 Kenntnisse verfügt;
@@ -634,6 +683,7 @@ d) er unter Vorbehalt des Artikels 46 dieses Reglements in der Lage ist,
 die Ausgrabungen zu finanzieren.
 2 Die Direktion legt die Auflagen fest, die mit der Bewilligung verbunden
 sind.
+1
 
 14
 
@@ -663,8 +713,11 @@ Kulturgüter gemäss Artikel 3 KGSG erstellt wird.
 zu seinem Zustand und bei unbeweglichen Kulturgütern zu deren Standort
 innerhalb der Stätte.
 Art. 48
+
 b) Wert des Kulturgutes
+
 1 Der Wert des Objekts als Kulturgut wird wie folgt eingestuft:
+
 A = Hohe Qualität: besonders repräsentatives, seltenes und/oder
 hervorragend gestaltetes Objekt, dessen ursprüngliche Substanz
 erhalten ist.
@@ -737,7 +790,9 @@ des Kirchenrechts, an den Kosten der Aufnahme ins Verzeichnis von
 Gegenständen, deren Eigentümer sie sind.
 2. Inventar (Art. 48 KGSG)
 Art. 54
+
 1 Für die geschützten beweglichen und unbeweglichen Kulturgüter werden
+
 getrennte Inventare geführt.
 2 Die Direktion kann für eigenständige Kategorien geschützter Kulturgüter
 die Erstellung von Sonderinventaren beschliessen.
@@ -751,7 +806,7 @@ Die Direktion übt ihre Befugnisse auf dem Gebiet des Kulturgüterschutzes
 über das Amt für Kulturgüter und das Amt für Archäologie aus.
 Art. 56
 Amt für Kulturgüter
-1 Der Konservator der Kulturgüter besorgt die administrative und die
+Der Konservator der Kulturgüter besorgt die administrative und die
 wissenschaftliche Leitung des Amts für Kulturgüter.
 2 Er wird von der Direktion angestellt und untersteht ihr.
 3 Das Amt für Kulturgüter hat die folgenden Befugnisse:
@@ -759,6 +814,7 @@ a) Es arbeitet mit den Gemeinden bei der Ausübung ihrer Aufgaben im
 Kulturgüterschutz zusammen, insbesondere bei der Erarbeitung der
 Ortsplanung und deren Revision, bei der Bestimmung der Schutzzonen
 und der geschützten Bauten.
+1
 
 17
 
@@ -781,8 +837,8 @@ und das Inventar der geschützten Kulturgüter, mit Ausnahme
 derjenigen, für die das Amt für Archäologie oder die kulturellen
 Institutionen des Staates zuständig sind.
 g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen vor im Sinne
-der Artikel 35 KGSG und 63 des Raumplanungs- und Baugesetzes vom
-9. Mai 1983 (RPBG).
+der Artikel 35 KGSG und 76 des Raumplanungs- und Baugesetzes vom
+2. Dezember 2008 (RPBG).
 h) Es fördert die Schaffung lokaler Kommissionen für den
 Kulturgüterschutz.
 i) Es besorgt das Sekretariat der Kommission, des Büros und der
@@ -811,8 +867,8 @@ Kulturgüterschutz – R
 
 482.11
 
-d) Es arbeitet mit den Eigentümern und den Gemeinden zusammen bei der
-Ausführung ihrer Aufgaben für den Schutz der archäologischen
+d) Es arbeitet mit den Eigentümern und den Gemeinden zusammen bei
+der Ausführung ihrer Aufgaben für den Schutz der archäologischen
 Kulturgüter.
 e) Es macht, im Rahmen der verfügbaren Mittel, das Wissen seiner
 Fachleute über Arten und Techniken der Erhaltung und der
@@ -822,7 +878,7 @@ und der unbeweglichen archäologischen Kulturgüter und das Inventar
 der geschützten archäologischen Kulturgüter, namentlich das Inventar
 der archäologischen Stätten.
 g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen im Sinne der
-Artikel 35 KGSG und 63 RPBG vor.
+Artikel 35 KGSG und 76 RPBG vor.
 h) Akten betreffend den archäologischen Kulturgüterschutz, die der
 Kommission und der Unterkommission vorgelegt werden, werden von
 ihm geprüft und vorbereitet.
@@ -858,20 +914,19 @@ Sitzungen teil.
 3 Die Zusammensetzung der Kommission berücksichtigt die Vielfalt der
 
 kulturellen und regionalen Identitäten.
-4 Ein Vertreter der Direktion und ein Vertreter des Bau- und
+Ein Vertreter der Direktion und ein Vertreter des Bau- und
 Raumplanungsamts nehmen mit beratender Stimme an den Sitzungen teil.
 Nach Bedarf kann der Mitarbeiter, der das Geschäft bearbeitet hat,
 aufgeboten werden, es vorzustellen und in der Sitzung Fragen zu
 beantworten.
+
+4
+
 Art. 59
 Befugnisse
-1 Ausser den Zuständigkeiten, die ihr durch die Bau- und RaumplanungsGesetzgebung übertragen sind, erfüllt die Kommission folgende Aufgaben:
-a) Sie beschliesst das Verzeichnis der Kulturgüter und führt es
-regelmässig nach.
-b) Sie kann im Falle unbefugter Veräusserung geschützter beweglicher
-Kulturgüter das Einschreiten der Staatsanwaltschaft beantragen.
-c) Sie schlägt den Gemeinden und dem Staatsrat alle geeigneten
-Massnahmen zur Förderung des Kulturgüterschutzes vor.
+Zusätzlich zu den durch die Bau- und Raumplanungsgesetzgebung
+übertragenen Kompetenzen beschliesst die Kommission das Verzeichnis
+der Kulturgüter und führt es regelmässig nach.
 2 Die Kommission wird von der Direktion in allen wichtigen Fragen zu den
 Tätigkeiten des Amts für Kulturgüter und des Amts für Archäologie
 beigezogen. Sie nimmt Stellung zu:
@@ -879,9 +934,14 @@ a) den Entscheiden über die Gewährung finanzieller Unterstützungen;
 b) den Bewilligungen über die Veräusserung beweglicher Kulturgüter, die
 juristischen Personen des öffentlichen Rechts, einschliesslich der
 juristischen Personen des Kirchenrechts, gehören.
+1
+
 Art. 60
+
 Arbeitsweise
+
 1 Die Kommission tagt mindestens zweimal jährlich und sooft ihr Präsident
+
 es für nötig hält. Sie muss einberufen werden, wenn fünf ihrer Mitglieder
 oder der Direktionsvorsteher es verlangen.
 2 Sie ist nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend
@@ -890,6 +950,14 @@ ist. Die Beschlüsse werden in einem Protokoll festgehalten.
 Stimmengleichheit gibt der Präsident den Stichentscheid.
 4 Die Kommission kann mit der Zustimmung der Direktion einen oder
 mehrere Experten beiziehen. Die Direktion entscheidet im Einvernehmen
+mit der Finanzdirektion über die Entschädigung der Experten und legt die
+Höhe fest.
+Art. 61
+Büro
+Das Büro der Kommission besteht aus dem Präsidenten und vier
+Mitgliedern der Kommission; unter ihnen sind mindestens:
+
+1
 
 20
 
@@ -897,12 +965,6 @@ Kulturgüterschutz – R
 
 482.11
 
-mit der Finanzdirektion über die Entschädigung der Experten und legt die
-Höhe fest.
-Art. 61
-Büro
-1 Das Büro der Kommission besteht aus dem Präsidenten und vier
-Mitgliedern der Kommission; unter ihnen sind mindestens:
 a) ein Vertreter der Gemeinden;
 b) ein Vertreter einer freiburgischen Vereinigung oder einer Organisation
 für den Kulturgüterschutz.
@@ -924,15 +986,24 @@ Einsetzung
 Es wird eine Unterkommission für bewegliche Kulturgüter (die
 Unterkommission) eingesetzt.
 Art. 63
+
 Zusammensetzung
+
 1 Die Unterkommission setzt sich aus einem Präsidenten und vier weiteren
+
 Mitgliedern zusammen, die vom Staatsrat ernannt werden.
-2 Sie setzt sich aus vier Mitgliedern der Kommission zusammen; unter
+Sie setzt sich aus vier Mitgliedern der Kommission zusammen; unter
 ihnen sind mindestens:
 a) ein Vertreter einer freiburgischen Vereinigung oder einer Organisation
 für den Kulturgüterschutz;
 b) ein Vertreter der Pfarreien und Kirchgemeinden;
 c) ein Kunsthistoriker oder ein Kunstrestaurator.
+2bis Der Konservator der Kulturgüter nimmt mit beratender Stimme an den
+Sitzungen teil.
+3 Nach Bedarf nehmen der Kantonsarchäologe, der Verantwortliche für die
+kirchliche Kunst oder der Verantwortliche für die Kunstdenkmäler mit
+beratender Stimme an den Sitzungen teil.
+2
 
 21
 
@@ -940,13 +1011,6 @@ Kulturgüterschutz – R
 
 482.11
 
-2bis Der Konservator der Kulturgüter nimmt mit beratender Stimme an den
-
-Sitzungen teil.
-3 Nach Bedarf nehmen der Kantonsarchäologe, der Verantwortliche für die
-
-kirchliche Kunst oder der Verantwortliche für die Kunstdenkmäler mit
-beratender Stimme an den Sitzungen teil.
 Art. 64
 Befugnisse
 1 Die Unterkommission begutachtet zuhanden der Direktion:
@@ -959,11 +1023,16 @@ Kulturgütern und des Handels mit diesen Kulturgütern.
 2 Sie begutachtet zuhanden der Kommission das Verzeichnis der
 beweglichen Kulturgüter.
 Art. 65
+
 Arbeitsweise
+
 1 Die Unterkommission tagt, sooft ihr Präsident dies für nötig hält. Sie
+
 muss einberufen werden, wenn zwei Mitglieder es verlangen.
 2 Im übrigen ist der Artikel 60 Abs. 2 bis 4 sinngemäss anwendbar.
-3 Die Mitarbeiter des Staates werden für ihre Tätigkeit in der
+3
+
+Die Mitarbeiter des Staates werden für ihre Tätigkeit in der
 Unterkommission nicht entschädigt.
 8. KAPITEL
 Schlussbestimmungen
@@ -978,13 +1047,14 @@ Kommission für das Inventar der Kunstdenkmäler
 Der Beschluss vom 20. Dezember 1983 über die Einsetzung einer
 Kommission für das Inventar der Kunstdenkmäler (SGF 482.42) wird wie
 folgt geändert:
+...
+
 22
 
 Kulturgüterschutz – R
 
 482.11
 
-...
 Art. 68
 
 Änderung des Beschlusses über die Erhaltung des
