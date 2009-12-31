@@ -3,198 +3,94 @@ jurisdiction: "LU"
 number: "776"
 title: "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/59387/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/59390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11237"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-776
-
-Titel
-
-Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen
-Strassenverkehrsrechtes
-
-Abkürzung
-Datum
-
-15. März 1994
-
-Inkrafttreten
-
-1. Oktober 1994
-
-Fundstelle
-
-K 1994 705 und G 1994 81
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (117KB)
-
-Tabelle der Änderungen des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 (G 1994 81)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-16. 9. 96
-28. 1. 02
-
-—
-K 2002 237
-
-G 1997 201
-G 2002 96
-
-3.
-4.
-5.
-
-Änderung
-Änderung
-Änderung
-
-10. 9. 07
-28. 4. 08
-28. 4. 08
-
-K 2007 2468
-K 2008 1145
-K 2008 1187
-
-G 2007 342
-G 2008 256
-G 2008 294
-
-§9
-§§ 12, 13
-§ 7a
-§9
-Ingress
-§5
-
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-1
-
-SRL Nr. 776
+Nr. 776
 Gesetz
-über die Verkehrsabgaben und den Vollzug
-des eidgenössischen Strassenverkehrsrechtes
-vom 15. März 1994*
+über die Verkehrsabgaben und den Vollzug des
+eidgenössischen Strassenverkehrsrechtes
+vom 15. März 1994 (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 6. Juli 19931,2
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Juli 1993 1, *
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Gegenstand
-
 Dieses Gesetz regelt die Besteuerung von Fahrzeugen, die Erhebung von Gebühren sowie die Zuständigkeiten für den Vollzug dieses Gesetzes und die Ermächtigung des Regierungsrates zum Erlass von Vollzugsvorschriften zum Strassenverkehrsgesetz.
+1
 
-§2
+§ 2
 
 Steuerpflicht
-
 Die Halter und Halterinnen von Motorfahrzeugen und Anhängern, die mit luzernischen
 Kontrollschildern verkehrsberechtigt sind, haben eine Verkehrssteuer zu entrichten.
+1
 
-§3
+§ 3
 
 Steuerperiode
-
 Als Steuerperiode gilt das Kalenderjahr. Die Verkehrssteuer ist im voraus für die ganze
 Steuerperiode oder deren Rest zu entrichten.
-
-* K 1994 705 und G 1994 81
 1
+
+§ 4
+1
+
+1
+
+*
+
+Steuerberechnung
+Die Verkehrssteuer wird nach Tagen berechnet.
 GR 1993 1016
-2
-Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008
-(G 2008 256).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 1994 705 | G 1994 81
 
 2
 
 Nr. 776
 
-§4
-
-Steuerberechnung
-
-Die Verkehrssteuer wird nach Tagen berechnet.
-
-§5
+§ 5
 
 Steuerbefreiung
-
-1
-
 Von der Steuerpflicht befreit sind Fahrzeuge
-a. der Eidgenossenschaft, des Kantons und der Gemeinden des Kantons Luzern (Einwohnergemeinden, Kirchgemeinden sowie Gemeindeverbände), sofern sie ausschliesslich im öffentlichen Dienst verwendet werden,3
-b. der öffentlichen und privaten Transportunternehmungen, mit denen fahrplanmässig
-konzessionierte Fahrten ausgeführt werden; bei nur teilweiser Verwendung für solche Fahrten wird die Steuer anteilsmässig festgesetzt.
+a. * der Eidgenossenschaft, des Kantons und der Gemeinden des Kantons Luzern
+(Einwohnergemeinden, Kirchgemeinden sowie Gemeindeverbände), sofern sie
+ausschliesslich im öffentlichen Dienst verwendet werden,
+b.
+der öffentlichen und privaten Transportunternehmungen, mit denen fahrplanmässig konzessionierte Fahrten ausgeführt werden; bei nur teilweiser Verwendung für
+solche Fahrten wird die Steuer anteilsmässig festgesetzt.
 2
-
 Der Regierungsrat kann besonders emissionsarme und umweltfreundliche Fahrzeuge
 sowie Fahrzeuge mit einem ausserordentlich geringen Treibstoffverbrauch teilweise von
 der Verkehrssteuer befreien.
-
-§6
-
-Steuererlass oder -ermässigung
-
 1
 
+§ 6
+
+Steuererlass oder -ermässigung
 Die Verkehrssteuer wird auf Gesuch hin erlassen oder ermässigt für Fahrzeuge
-a. von Behinderten, die zur Fortbewegung auf die Benützung eines Fahrzeugs angewiesen sind und nicht in guten finanziellen Verhältnissen leben,
-b. von Personen, die nicht in guten finanziellen Verhältnissen leben und zur Betreuung
-einer im gemeinsamen Haushalt lebenden behinderten Person auf ein Fahrzeug angewiesen sind,
-c. von gemeinnützigen Organisationen, die ihre Fahrzeuge ausschliesslich für soziale
+a.
+von Behinderten, die zur Fortbewegung auf die Benützung eines Fahrzeugs angewiesen sind und nicht in guten finanziellen Verhältnissen leben,
+b.
+von Personen, die nicht in guten finanziellen Verhältnissen leben und zur Betreuung einer im gemeinsamen Haushalt lebenden behinderten Person auf ein Fahrzeug angewiesen sind,
+c.
+von gemeinnützigen Organisationen, die ihre Fahrzeuge ausschliesslich für soziale
 Aufgaben oder im Dienst der Kranken-, Behinderten- oder Betagtenhilfe einsetzen
 und damit keinen Betriebsgewinn erzielen.
 2
-
 Über Gesuche entscheidet das Strassenverkehrsamt.
+1
 
-§7
+§ 7
 
 Abgabe für Sonderbewilligungen
 Wer über eine Dauerbewilligung für Ausnahmefahrzeuge, Ausnahmetransporte sowie
@@ -206,337 +102,371 @@ für Sonntags- und Nachtfahrten verfügt, hat zusätzlich zur Behandlungsgebühr
 Die Abgabe beträgt höchstens 500 Franken. Der Regierungsrat legt die Höhe für die
 einzelnen Bewilligungsarten fest.
 
-3
+§ 7a *
 
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
-
-Nr. 776
-
-§ 7a4
-
-3
 Kontrollschilder
-
 Kontrollschilder mit fünf und weniger Ziffern oder mit besonders begehrten Zahlenkombinationen werden gegen Entrichtung eines Aufpreises abgegeben oder an die
 Meistbietenden versteigert.
-
-§8
-
-Gebühren
-
 1
 
+§ 8
+
+Gebühren
 Der Regierungsrat setzt die Gebühren für die Verrichtungen des Strassenverkehrsamtes
 fest.
+1
+
 2
 
 Die Gebühren dürfen höchstens 3000 Franken betragen.
 
-§ 95
+Nr. 776
+
+3
+
+§ 9*
 
 Verwendung des Steuerertrags
-
 Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 80 Prozent für die
 Strassenaufwendungen des Kantons und der Gemeinden gemäss den §§ 83 und 83a des
-Strassengesetzes6, zu 5 Prozent für die kantonalen Aufwendungen für den öffentlichen
-Verkehr gemäss § 28 des Gesetzes über den öffentlichen Verkehr und den schienengebundenen Güterverkehr sowie zu 15 Prozent für die Aufwendungen der Verkehrspolizei
-zu verwenden.
+Strassengesetzes2, zu 5 Prozent für die kantonalen Aufwendungen für den öffentlichen
+Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr3 sowie zu 15 Prozent für die Aufwendungen der Verkehrspolizei zu
+verwenden.
+1
 
 § 10
 
 Meldung nichtbezahlter Abgaben
-
 Stellt die Strafbehörde in einem Verfahren wegen Widerhandlung gegen die Vorschriften über den Strassenverkehr fest, dass eine Steuer oder Gebühr nicht bezahlt wurde,
 meldet sie es dem Strassenverkehrsamt.
+1
 
 § 11
 
 Einsprache
-
 Gegen Verfügungen, die zur Zahlung von Verkehrssteuern oder Gebühren verpflichten,
 kann innert 20 Tagen nach deren Zustellung beim Strassenverkehrsamt Einsprache nach
-§ 117 des Gesetzes über die Verwaltungsrechtspflege7 erhoben werden.
+§ 117 des Gesetzes über die Verwaltungsrechtspflege 4 erhoben werden.
+1
 
-4
-
-Eingefügt durch Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96).
-Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-SRL Nr. 755
-7
-SRL Nr. 40
-5
-6
-
-4
-
-Nr. 776
-
-II. Steuerberechnung
+2 Steuerberechnung
 § 12
 
 Bemessungsgrundlagen
-
 Als Bemessungsgrundlagen dienen
-a. die Steuerpferdestärke (PS) des Motors von Personenwagen und Motorrädern,
-b. die Zahl der Sitzplätze von Kleinbussen und Gesellschaftswagen,
-c. das gemäss Fahrzeugausweis zulässige Gesamtgewicht aller übrigen Motorwagen
-und Anhänger. Ist dieses höher als das national zulässige Gesamtgewicht, gilt Letzteres für die Steuerberechnung8.
+a.
+die Steuerpferdestärke (PS) des Motors von Personenwagen und Motorrädern,
+b.
+die Zahl der Sitzplätze von Kleinbussen und Gesellschaftswagen,
+c. * das gemäss Fahrzeugausweis zulässige Gesamtgewicht aller übrigen Motorwagen
+und Anhänger. Ist dieses höher als das national zulässige Gesamtgewicht, gilt
+Letzteres für die Steuerberechnung.
+1
 
 § 13
 
 Steueransätze
-
 Die jährlichen Verkehrssteuern betragen für
-a. Personenwagen
-bis
-2 PS
+a.
+Personenwagen
+1.
+bis 2 PS
+2.
+bis 3 PS
+3.
+bis 4 PS
+4.
+bis 5 PS
+1
+
+2
+3
+4
+
+SRL Nr. 755
+SRL Nr. 775
+SRL Nr. 40
+
 Fr. 206.–
-18 PS Fr. 686.–
-3 PS
 Fr. 222.–
-19 PS Fr. 725.–
-4 PS
 Fr. 239.–
-20 PS Fr. 764.–
-5 PS
 Fr. 276.–
-21 PS Fr. 804.–
-6 PS
-Fr. 293.–
-22 PS Fr. 843.–
-7 PS
-Fr. 309.–
-23 PS Fr. 884.–
-8 PS
-Fr. 353.–
-24 PS Fr. 933.–
-9 PS
-Fr. 370.–
-25 PS Fr. 983.–
-10 PS
-Fr. 389.–
-26 PS Fr. 1032.–
-11 PS
-Fr. 417.–
-27 PS Fr. 1082.–
-12 PS
-Fr. 444.–
-28 PS Fr. 1131.–
-13 PS
-Fr. 473.–
-29 PS Fr. 1182.–
-14 PS
-Fr. 501.–
-30 PS Fr. 1230.–
-15 PS
-Fr. 528.–
-31 PS Fr. 1280.–
-16 PS
-Fr. 606.–
-32 PS Fr. 1331.–
-17 PS
-Fr. 645.–
-33 PS Fr. 1380.–
-Für jede weitere PS beträgt die Verkehrssteuer
-Fr. 45.–.
-Bruchteile bis 0,5 PS fallen ausser Betracht; dagegen werden solche über 0,5 PS als
-volle PS berechnet.
-b. zweirädrige Motorräder mit und ohne Sozius bis 1 PS
-Fr. 60.–.
-Für jede weitere PS beträgt die Verkehrssteuer
-Fr. 24.–.
-Bruchteile bis 0,5 PS fallen ausser Betracht, Bruchteile über 0,5 PS werden als volle
-PS berechnet.
-Für dreirädrige Motorräder und Motorräder mit Seitenwagen wird ein Zuschlag von
-Fr. 60.– erhoben.
 
-8
-
-Fassung gemäss Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96).
+4
 
 Nr. 776
-c. Gesellschaftswagen und Kleinbusse
-Für jeden im Fahrzeugausweis eingetragenen
-Fahrgast-Sitzplatz
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+34.
+
+b.
+
+c.
+d. *
+
+bis 6 PS
+Fr. 293.–
+bis 7 PS
+Fr. 309.–
+bis 8 PS
+Fr. 353.–
+bis 9 PS
+Fr. 370.–
+bis 10 PS
+Fr. 389.–
+bis 11 PS
+Fr. 417.–
+bis 12 PS
+Fr. 444.–
+bis 13 PS
+Fr. 473.–
+bis 14 PS
+Fr. 501.–
+bis 15 PS
+Fr. 528.–
+bis 16 PS
+Fr. 606.–
+bis 17 PS
+Fr. 645.–
+bis 18 PS
+Fr. 686.–
+bis 19 PS
+Fr. 725.–
+bis 20 PS
+Fr. 764.–
+bis 21 PS
+Fr. 804.–
+bis 22 PS
+Fr. 843.–
+bis 23 PS
+Fr. 884.–
+bis 24 PS
+Fr. 933.–
+bis 25 PS
+Fr. 983.–
+bis 26 PS
+Fr. 1032.–
+bis 27 PS
+Fr. 1082.–
+bis 28 PS
+Fr. 1131.–
+bis 29 PS
+Fr. 1182.–
+bis 30 PS
+Fr. 1230.–
+bis 31 PS
+Fr. 1280.–
+bis 32 PS
+Fr. 1331.–
+bis 33 PS
+Fr. 1380.–
+für jede weitere PS beträgt die Verkehrssteuer
+Fr. 45.–
+Bruchteile bis 0,5 PS fallen ausser Betracht; dagegen werden solche über
+0,5 PS als volle PS berechnet.
+zweirädrige Motorräder
+1.
+mit und ohne Sozius bis 1 PS
+Fr. 60.–
+2.
+für jede weitere PS beträgt die Verkehrssteuer
+Fr. 24.–
+3.
+Bruchteile bis 0,5 PS fallen ausser Betracht, Bruchteile über 0,5 PS werden
+als volle PS berechnet.
+4.
+Für dreirädrige Motorräder und Motorräder mit Seitenwagen wird ein Zuschlag von Fr. 60.– erhoben.
+Gesellschaftswagen und Kleinbusse
+1.
+für jeden im Fahrzeugausweis eingetragenen Fahrgast-Sitzplatz
+Fr. 35.–
+Lieferwagen, Lastwagen, Sattelschlepper (ohne Sattelanhänger), Sattelmotorfahrzeuge, Motorwagen mit aufgebautem Nutzraum
+1.
+bis 1500 kg Gesamtgewicht
+Fr. 280.–
+2.
+bis 2000 kg Gesamtgewicht
+Fr. 330.–
+
+Nr. 776
+
+e. *
+f. *
+g. *
+
+3.
+bis 2500 kg Gesamtgewicht
+4.
+bis 3000 kg Gesamtgewicht
+5.
+bis 3500 kg Gesamtgewicht
+6.
+bis 6000 kg Gesamtgewicht
+7.
+bis 8000 kg Gesamtgewicht
+8.
+bis 10 000 kg Gesamtgewicht
+9.
+bis 12 000 kg Gesamtgewicht
+10. bis 14 000 kg Gesamtgewicht
+11. bis 16 000 kg Gesamtgewicht
+12. bis 19 000 kg Gesamtgewicht
+13. bis 22 000 kg Gesamtgewicht
+14. bis 25 000 kg Gesamtgewicht
+15. bis 28 000 kg Gesamtgewicht
+16. bis 29 000 kg Gesamtgewicht
+17. bis 30 000 kg Gesamtgewicht
+18. bis 31 000 kg Gesamtgewicht
+19. bis 32 000 kg Gesamtgewicht
+20. bis 33 000 kg Gesamtgewicht
+21. bis 34 000 kg Gesamtgewicht
+22. bis 35 000 kg Gesamtgewicht
+23. bis 36 000 kg Gesamtgewicht
+24. bis 37 000 kg Gesamtgewicht
+25. bis 38 000 kg Gesamtgewicht
+26. bis 39 000 kg Gesamtgewicht
+27. bis 40 000 kg Gesamtgewicht
+…
+…
+Transportanhänger
+1.
+bis 500 kg Gesamtgewicht
+2.
+bis 1000 kg Gesamtgewicht
+3.
+bis 2500 kg Gesamtgewicht
+4.
+bis 5000 kg Gesamtgewicht
+5.
+bis 8000 kg Gesamtgewicht
+6.
+bis 12 000 kg Gesamtgewicht
+7.
+bis 16 000 kg Gesamtgewicht
+8.
+bis 20 000 kg Gesamtgewicht
+9.
+bis 21 000 kg Gesamtgewicht
+10. bis 22 000 kg Gesamtgewicht
+11. bis 23 000 kg Gesamtgewicht
+12. bis 24 000 kg Gesamtgewicht
+13. bis 25 000 kg Gesamtgewicht
+14. bis 26 000 kg Gesamtgewicht
+15. bis 27 000 kg Gesamtgewicht
+16. bis 28 000 kg Gesamtgewicht
 
 5
-
-Fr. 35.–
-
-d. Lieferwagen, Lastwagen, Sattelschlepper (ohne Sattelanhänger), Sattelmotorfahrzeuge, Motorwagen mit aufgebautem Nutzraum
-bis
-1 500 kg Gesamtgewicht
-Fr.
-280.–
-2 000 kg Gesamtgewicht
-Fr.
-330.–
-2 500 kg Gesamtgewicht
-Fr.
-380.–
-3 000 kg Gesamtgewicht
-Fr.
-450.–
-3 500 kg Gesamtgewicht
-Fr.
-530.–
-6 000 kg Gesamtgewicht
-Fr.
-650.–
-8 000 kg Gesamtgewicht
-Fr.
-800.–
-10 000 kg Gesamtgewicht
-Fr.
-950.–
-12 000 kg Gesamtgewicht
+Fr. 380.–
+Fr. 450.–
+Fr. 530.–
+Fr. 650.–
+Fr. 800.–
+Fr. 950.–
 Fr. 1100.–
-14 000 kg Gesamtgewicht
 Fr. 1250.–
-16 000 kg Gesamtgewicht
 Fr. 1400.–
-19 000 kg Gesamtgewicht
 Fr. 1600.–
-22 000 kg Gesamtgewicht
 Fr. 1800.–
-25 000 kg Gesamtgewicht
 Fr. 2000.–
-28 000 kg Gesamtgewicht
 Fr. 2200.–
-29 000 kg Gesamtgewicht
 Fr. 2275.–
-30 000 kg Gesamtgewicht
 Fr. 2350.–
-31 000 kg Gesamtgewicht
 Fr. 2425.–
-32 000 kg Gesamtgewicht
 Fr. 2500.–
-33 000 kg Gesamtgewicht
 Fr. 2575.–
-34 000 kg Gesamtgewicht
 Fr. 2650.–
-35 000 kg Gesamtgewicht
 Fr. 2725.–
-36 000 kg Gesamtgewicht
 Fr. 2800.–
-37 000 kg Gesamtgewicht
 Fr. 2875.–
-38 000 kg Gesamtgewicht
 Fr. 2950.–
-39 000 kg Gesamtgewicht
 Fr. 3025.–
-40 000 kg Gesamtgewicht
-Fr. 3100.–9
-e. ...10
-f.
+Fr. 3100.–
 
-...11
-
-9
-Gemäss Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96), wurden die Unterabsätze d und g neu gefasst und die Unterabsätze e und f aufgehoben.
-10
-Gemäss Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96), wurden die Unterabsätze d und g neu gefasst und die Unterabsätze e und f aufgehoben.
-11
-Gemäss Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96), wurden die Unterabsätze d und g neu gefasst und die Unterabsätze e und f aufgehoben.
+Fr. 90.–
+Fr. 120.–
+Fr. 180.–
+Fr. 240.–
+Fr. 360.–
+Fr. 480.–
+Fr. 600.–
+Fr. 720.–
+Fr. 750.–
+Fr. 780.–
+Fr. 810.–
+Fr. 840.–
+Fr. 870.–
+Fr. 900.–
+Fr. 930.–
+Fr. 960.–
 
 6
-g. Transportanhänger
-bis
-500 kg Gesamtgewicht
-1 000 kg Gesamtgewicht
-2 500 kg Gesamtgewicht
-5 000 kg Gesamtgewicht
-8 000 kg Gesamtgewicht
-12 000 kg Gesamtgewicht
-16 000 kg Gesamtgewicht
-20 000 kg Gesamtgewicht
-21 000 kg Gesamtgewicht
-22 000 kg Gesamtgewicht
-23 000 kg Gesamtgewicht
-24 000 kg Gesamtgewicht
-25 000 kg Gesamtgewicht
-26 000 kg Gesamtgewicht
-27 000 kg Gesamtgewicht
-28 000 kg Gesamtgewicht
-29 000 kg Gesamtgewicht
-30 000 kg Gesamtgewicht
-31 000 kg Gesamtgewicht
-32 000 kg Gesamtgewicht
-33 000 kg Gesamtgewicht
-34 000 kg Gesamtgewicht
 
 Nr. 776
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+h.
 
-90.–
-120.–
-180.–
-240.–
-360.–
-480.–
-600.–
-720.–
-750.–
-780.–
-810.–
-840.–
-870.–
-900.–
-930.–
-960.–
-990.–
-1020.–
-1050.–
-1080.–
-1110.–
-1140.–12
-
-h. Arbeitsmotorwagen sowie Traktoren, Motorkarren und Motoreinachser, die gewerblich verwendet werden,
-bis
-1 000 kg Gesamtgewicht
-Fr.
-66.–
-2 000 kg Gesamtgewicht
-Fr.
-132.–
-4 000 kg Gesamtgewicht
-Fr.
-264.–
-8 000 kg Gesamtgewicht
-Fr.
-396.–
-16 000 kg Gesamtgewicht
-Fr.
-528.–
-32 000 kg Gesamtgewicht
-Fr.
-660.–
-32 000 kg Gesamtgewicht
-Fr.
-792.–
-über
+17. bis 29 000 kg Gesamtgewicht
+Fr. 990.–
+18. bis 30 000 kg Gesamtgewicht
+Fr. 1020.–
+19. bis 31 000 kg Gesamtgewicht
+Fr. 1050.–
+20. bis 32 000 kg Gesamtgewicht
+Fr. 1080.–
+21. bis 33 000 kg Gesamtgewicht
+Fr. 1110.–
+22. bis 34 000 kg Gesamtgewicht
+Fr. 1140.–
+Arbeitsmotorwagen sowie Traktoren, Motorkarren und Motoreinachser, die
+gewerblich verwendet werden,
+1.
+bis 1000 kg Gesamtgewicht
+Fr. 66.–
+2.
+bis 2000 kg Gesamtgewicht
+Fr. 132.–
+3.
+bis 4000 kg Gesamtgewicht
+Fr. 264.–
+4.
+bis 8000 kg Gesamtgewicht
+Fr. 396.–
+5.
+bis 16 000 kg Gesamtgewicht
+Fr. 528.–
+6.
+bis 32 000 kg Gesamtgewicht
+Fr. 660.–
+7.
+über 32 000 kg Gesamtgewicht
+Fr. 792.–
 
 § 14
 
@@ -546,14 +476,8 @@ Motorwagen und von Motorrädern (FAV 1–3) nicht erfüllen, die Verkehrssteuer 
 höchstens 30 Prozent erhöhen.
 1
 
-12
-Gemäss Änderung vom 28. Januar 2002, in Kraft seit dem 1. Mai 2002 (G 2002 96), wurden die Unterabsätze d und g neu gefasst und die Unterabsätze e und f aufgehoben.
-
-Nr. 776
-
-7
-
 2
+
 Der Steuerzuschlag darf nur bei einem Halterwechsel oder bei erster Inverkehrsetzung
 im Kanton Luzern erhoben werden.
 3
@@ -566,34 +490,45 @@ Für Veteranenfahrzeuge wird kein Steuerzuschlag erhoben.
 § 15
 
 Andere Verkehrssteuern
-
-1
-
 Verkehrssteuern bis zum Höchstbetrag von 50 Franken werden vom Regierungsrat für
 folgende Fahrzeugarten festgelegt:
-a. landwirtschaftliche Motorfahrzeuge,
-b. Arbeitsanhänger,
-c. Kleinmotorräder sowie Anhänger für Motorräder und Kleinmotorräder,
-d. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren
+a.
+landwirtschaftliche Motorfahrzeuge,
+b.
+Arbeitsanhänger,
+c.
+Kleinmotorräder sowie Anhänger für Motorräder und Kleinmotorräder,
+d.
+Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren
 verwendet werden,
-e. Motorfahrräder.
+e.
+Motorfahrräder.
 2
 Für neue Fahrzeugarten bestimmt der Regierungsrat eine angemessene Verkehrssteuer
 im Rahmen der durch dieses Gesetz festgelegten Ansätze.
+1
+
+Nr. 776
+
+7
 
 § 16
 
 Fahrzeuge mit Händlerschildern
-Für Fahrzeuge, die mit Händlerschildern gefahren werden, sind Kollektivsteuern zu entrichten. Sie betragen für
-a. Motorwagen
+Für Fahrzeuge, die mit Händlerschildern gefahren werden, sind Kollektivsteuern zu
+entrichten. Sie betragen für
+a.
+Motorwagen
 Fr. 600.–
-b. Motorräder
+b.
+Motorräder
 Fr. 200.–
-c. Kleinmotorräder
+c.
+Kleinmotorräder
 Fr. 100.–
-d. landwirtschaftliche Motorfahrzeuge,
-Arbeitsmotorfahrzeuge, Anhänger
-Fr. 250.–
+d.
+landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge, Anhänger Fr. 250.–
+1
 
 § 17
 
@@ -607,49 +542,172 @@ Steueransatz (ohne Berücksichtigung des Steuerzuschlags nach § 14) zu entricht
 Für jedes Wechselkontrollschild wird zusätzlich eine jährliche Verkehrssteuer bis zum
 Höchstbetrag von 500 Franken erhoben.
 3
+
 Der Regierungsrat legt die Höhe der Verkehrssteuer nach Absatz 2 für die einzelnen
 Fahrzeugarten fest.
+
+§ 18
+
+Fahrzeuge mit Tagesschildern
+Für Fahrzeuge mit Tagesschildern wird eine Pauschalsteuer von höchstens 100 Franken
+erhoben.
+1
+
+2
+
+Der Regierungsrat legt die Höhe der Pauschale für die einzelnen Fahrzeugarten fest.
+
+3 Ausführungs- und Schlussbestimmungen
+§ 19
+
+Vollzug
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes und des Strassenverkehrsrechts notwendigen Vorschriften und bezeichnet die zur Durchführung zuständigen Instanzen.
+1
+
+§ 20
+
+Aufhebung bisherigen Rechts
+Das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 13. September 19835 wird aufgehoben.
+1
+
+§ 21
+
+Inkrafttreten
+Das Gesetz tritt am 1. Oktober 1994 in Kraft. Es unterliegt dem fakultativen Referendum.6
+1
+
+5
+6
+
+G 1983 197 (SRL Nr. 776)
+Die Referendumsfrist lief am 20. Mai 1994 unbenützt ab (K 1994 1444).
 
 8
 
 Nr. 776
 
-§ 18
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Ingress
+§ 5 Abs. 1, a.
+§ 7a
+§9
+§ 12 Abs. 1, c.
+§ 13 Abs. 1, d.
+§ 13 Abs. 1, e.
+§ 13 Abs. 1, f.
+§ 13 Abs. 1, g.
 
-Fahrzeuge mit Tagesschildern
-
-1
-
-Für Fahrzeuge mit Tagesschildern wird eine Pauschalsteuer von höchstens 100 Franken erhoben.
-2
-
-Der Regierungsrat legt die Höhe der Pauschale für die einzelnen Fahrzeugarten fest.
-
-III. Ausführungs- und Schlussbestimmungen
-§ 19
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes und des Strassenverkehrsrechts notwendigen Vorschriften und bezeichnet die zur Durchführung zuständigen Instanzen.
-
-§ 20
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 13. September 198313 wird aufgehoben.
-
-§ 21
+Beschlussdatum
+15.03.1994
+28.04.2008
+28.04.2008
+28.01.2002
+22.06.2009
+28.01.2002
+28.01.2002
+28.01.2002
+28.01.2002
+28.01.2002
 
 Inkrafttreten
-Das Gesetz tritt am 1. Oktober 1994 in Kraft. Es unterliegt dem fakultativen Referendum.14
+01.10.1994
+01.08.2008
+01.08.2008
+01.05.2002
+01.01.2010
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
 
-Luzern, 15. März 1994
-Im Namen des Grossen Rates
-Der Präsident: Anton F. Steffen
-Der Staatsschreiber: Viktor Baumeler
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
-13
-14
+Fundstelle G
+K 1994 705 | G 1994 81
+G 2008 256
+G 2008 294
+G 2002 96
+G 2009 295
+G 2002 96
+G 2002 96
+G 2002 96
+G 2002 96
+G 2002 96
 
-G 1983 197 (SRL Nr. 776)
-Die Referendumsfrist lief am 20. Mai 1994 unbenützt ab (K 1994 1444).
+Nr. 776
+
+9
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+15.03.1994
+28.01.2002
+28.01.2002
+28.01.2002
+28.01.2002
+28.01.2002
+28.01.2002
+28.04.2008
+28.04.2008
+22.06.2009
+
+Inkrafttreten
+01.10.1994
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
+01.08.2008
+01.08.2008
+01.01.2010
+
+Element
+Erlass
+§ 7a
+§ 12 Abs. 1, c.
+§ 13 Abs. 1, d.
+§ 13 Abs. 1, e.
+§ 13 Abs. 1, f.
+§ 13 Abs. 1, g.
+Ingress
+§ 5 Abs. 1, a.
+§9
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+K 1994 705 | G 1994 81
+G 2002 96
+G 2002 96
+G 2002 96
+G 2002 96
+G 2002 96
+G 2002 96
+G 2008 256
+G 2008 294
+G 2009 295
