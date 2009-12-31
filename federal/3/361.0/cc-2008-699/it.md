@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Ordinanza del 15 ottobre 2008 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema di ricerca informatizzato di polizia
 361.0
 
 (Ordinanza RIPOL)
-del 15 ottobre 2008 (Stato 1° gennaio 2009)
+del 15 ottobre 2008 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 della legge federale del 13 giugno 20081 sui sistemi
@@ -246,9 +246,9 @@ d’identità, per verificare eventuali motivi di rifiuto;
 
 j.5
 
-il Servizio di analisi e prevenzione (SAP), per la ricerca del luogo di dimora
-di persone e per la ricerca di veicoli conformemente alla legge federale del
-21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna;
+il Servizio delle attività informative della Confederazione (SIC), per la
+ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla legge federale del 21 marzo 1997 sulle misure per la salvaguardia
+della sicurezza interna;
 
 k.
 
@@ -276,9 +276,10 @@ Accesso ai dati
 
 1 I diritti d’accesso e di trattamento sono disciplinati nell’allegato.
 2 Fedpol emana un regolamento sulla modalità del trattamento dei dati nonché sul
-diritto d’accesso degli utenti alle singole banche dati. Gli allarmi di cui all’articolo 12 capoverso 1 possono essere consultati soltanto da fedpol, dalle autorità di
-polizia e dai servizi delle guardie di confine, dal SAP nonché dagli organi doganali
-con accesso ai dati personali.6
+diritto d’accesso degli utenti alle singole banche dati. Gli allarmi di cui all’articolo
+12 capoverso 1 possono essere consultati soltanto da fedpol, dalle autorità di polizia
+e dai servizi delle guardie di confine, dal SIC nonché dagli organi doganali con
+accesso ai dati personali.6
 
 Sezione 4: Comunicazione dei dati
 Art. 7
@@ -288,9 +289,7 @@ Comunicazione dei dati del RIPOL
 1 I dati del RIPOL servono a fedpol per l’elaborazione del Repertorio svizzero dei
 
 segnalamenti nonché del Foglio di ricerca RIPOL.
-2 Tali dati possono essere comunicati alle autorità seguenti per l’adempimento dei
 
-loro compiti legali in virtù dell’articolo 15 LSIP o degli obblighi internazionali:
 3
 4
 5
@@ -300,15 +299,18 @@ loro compiti legali in virtù dell’articolo 15 LSIP o degli obblighi internazi
 
 RS 120
 RS 143.1
-Nuovo testo giusta il n. 10 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. 10 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Nuovo testo giusta il n. II 15 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 15 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Ordinanza RIPOL
 
 361.0
 
+2 Tali dati possono essere comunicati alle autorità seguenti per l’adempimento dei
+
+loro compiti legali in virtù dell’articolo 15 LSIP o degli obblighi internazionali:
 a.
 
 le autorità di polizia;
@@ -390,6 +392,13 @@ nazionalità, luogo d’origine;
 e.
 
 stato civile;
+RS 0.362.2
+
+5
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 f.
 
@@ -398,14 +407,6 @@ genitori;
 g.
 
 coniuge;
-
-RS 0.360.268.2
-
-5
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 h.
 
@@ -519,8 +520,9 @@ indizio in relazione all’ordine della pubblicazione.
 3 La diffusione attiva della ricerca secondo persone note per nome contiene i dati
 
 seguenti:
-
 6
+
+Ordinanza RIPOL
 
 a.
 
@@ -529,8 +531,6 @@ numero di referenza;
 b.
 
 diffusione;
-
-Ordinanza RIPOL
 
 c.
 
@@ -651,6 +651,12 @@ h.
 
 autorità;
 
+7
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 i.
 
 numero d’incarto;
@@ -658,12 +664,6 @@ numero d’incarto;
 j.
 
 data di scadenza;
-
-7
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 k.
 
@@ -784,6 +784,8 @@ g.
 
 responsabile e data del rapporto;
 
+Ordinanza RIPOL
+
 h.
 
 servizio, documenti federali e cantonali e numero cantonale;
@@ -791,8 +793,6 @@ servizio, documenti federali e cantonali e numero cantonale;
 i.
 
 autorità richiedente;
-
-Ordinanza RIPOL
 
 361.0
 
@@ -915,18 +915,16 @@ k.
 
 lingua, parole parlate;
 
+9
+
+361.0
 l.
+
+Coordinamento e prestazioni di servizio della polizia
 
 altri particolari;
 
 m. segni del corpo, parte del corpo, posizione e descrizione;
-
-9
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 n.
 
 data e motivo della revoca;
@@ -1000,6 +998,8 @@ luogo e ora di ritrovamento.
 
 5 L’entità principale «tracce» contiene i dati seguenti:
 
+10
+
 a.
 
 numero della traccia (numero del sistema continuo);
@@ -1044,18 +1044,15 @@ k.
 
 colore, disegno, foto;
 
+Ordinanza RIPOL
+
 l.
+
+361.0
 
 altra descrizione;
 
 m. data e motivo della revoca.
-
-10
-
-Ordinanza RIPOL
-
-361.0
-
 6 L’entità principale «dati di vettura relativa a l’autore/il danneggiato» contiene i dati
 seguenti:
 
@@ -1482,14 +1479,11 @@ UFG UFM
 
 B
 
-Allegato12
-(art. 6 cpv. 1)
-
-361.0
+SIC
 
 B
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+POLC DStr UCS UIAML PLCi PLCo
 
 ESPM RE IP
 
@@ -1515,7 +1509,12 @@ ESPM
 RE
 IP
 
-Nuovo testo giusta il n. 10 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+Allegato12
+(art. 6 cpv. 1)
+
+361.0
+
+Nuovo testo giusta il n. II 15 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 1. Banca dei dati personali
 B = RIPOL Controllo se registrato
@@ -1546,8 +1545,8 @@ CFCG
 Commissione federale delle case da gioco
 GM
 Autorità della giustizia militare
-SAP
-Servizio di analisi e prevenzione
+SIC
+Servizio delle attività informative della Confederazione
 
 A = Visualizzazione
 B = Controllo se registrato o non registrato
@@ -1882,6 +1881,8 @@ A
 
 A
 
+SIC
+
 M
 
 A
@@ -2002,7 +2003,7 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -2066,7 +2067,7 @@ ESPM RE IP
 
 361.0
 
-M
+A
 
 M
 
@@ -2089,14 +2090,6 @@ M
 M
 
 M
-
-M
-
-b. Schema dei dati di ricerca e
-di pubblicazione
-Indizio:
-
-Diffusione:
 
 Data d’evasione:
 
@@ -2125,6 +2118,44 @@ Indizio alla ricerca e alla revoca:
 
 19
 
+A
+
+M
+
+Diffusione:
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+b. Schema dei dati di ricerca e
+di pubblicazione
+Indizio:
+
+M
+
+MPC
+
 M
 
 UFP
@@ -2132,36 +2163,6 @@ UFP
 Indizio d’identificazione:
 
 Ordinanza RIPOL
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-MPC
 
 A
 
@@ -2385,6 +2386,8 @@ A
 
 A
 
+SIC
+
 M
 
 M
@@ -2497,7 +2500,7 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -2569,6 +2572,10 @@ M
 
 M
 
+M
+
+Priorità:
+
 Ordine di ricerca:
 
 Indizio:
@@ -2588,7 +2595,7 @@ M
 Indizio in relazione all’ordine
 della pubblicazione:
 
-Priorità:
+Diffusione:
 
 M
 
@@ -2596,11 +2603,17 @@ Tribunale, data di sentenza:
 
 M
 
+A
+
 M
 
 Luogo e data del reato:
 
-Diffusione:
+c. Diffusione attiva della ricerca
+secondo persone note per nome:
+Numero di referenza:
+
+A
 
 M
 
@@ -2611,47 +2624,37 @@ M
 
 M
 
-Professione:
-
-c. Diffusione attiva della ricerca
-secondo persone note per nome:
-Numero di referenza:
+M
 
 M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+M
+
+Professione:
+
+A
+
+M
+
+MPC
 
 Indirizzo:
 
 UFP
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-MPC
 
 M
 
@@ -2885,6 +2888,8 @@ A
 
 A
 
+SIC
+
 M
 
 M
@@ -2997,7 +3002,7 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -3384,6 +3389,8 @@ A
 
 A
 
+SIC
+
 M
 
 M
@@ -3482,7 +3489,7 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -3546,11 +3553,38 @@ ESPM RE IP
 
 A
 
+Numero di telaio (prefisso, nume- M
+ro progressivo, cifra terminale):
+
+M
+
 M
 
 M
 
 M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Numero di matricola:
+
+Colore:
+
+Motivo della ricerca:
+
+Data e luogo del reato:
 
 Autorità:
 
@@ -3560,40 +3594,13 @@ Data di scadenza:
 
 Data di revoca:
 
-22
-
-M
-
-M
-
-Data e luogo del reato:
-
-Statuto:
-
-M
-
-Motivo della ricerca:
-
-M
-
-M
-
-Colore:
-
-M
-
-M
-
-Numero di matricola:
+Autori (solo numero):
 
 Data di registrazione:
 
-A
+Statuto:
 
-Numero di telaio (prefisso, nume- M
-ro progressivo, cifra terminale):
-
-Autori (solo numero):
+22
 
 A
 
@@ -3782,61 +3789,7 @@ A
 
 A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+SIC
 
 M
 
@@ -3894,7 +3847,63 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -3972,9 +3981,9 @@ M
 
 M
 
-A
-
 M
+
+A
 
 M
 
@@ -4012,11 +4021,7 @@ Statuto:
 
 Data di revoca:
 
-Allarme:
-
 23
-
-M
 
 M
 
@@ -4058,8 +4063,6 @@ A
 
 A
 
-A
-
 MPC
 
 UFG UFM
@@ -4094,32 +4097,6 @@ A
 
 A
 
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
 M
 
 M
@@ -4130,7 +4107,25 @@ M
 
 A
 
-A
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
 
 A
 
@@ -4224,9 +4219,7 @@ A
 
 A
 
-A
-
-M
+SIC
 
 M
 
@@ -4285,8 +4278,6 @@ A
 A
 
 A
-
-M
 
 M
 
@@ -4348,11 +4339,7 @@ A
 
 A
 
-A
-
-SAP POLC DStr UCS UIAML PLCi PLCo
-
-A
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -4408,15 +4395,17 @@ ESPM RE IP
 
 361.0
 
+M
+
+Indizi di ricerca:
+
 A
 A
 
-M
+A
+A
 
-Diffusione (nazionale o regionale), M
-trattamento, pubblicazione:
-
-M
+A
 
 M
 
@@ -4428,6 +4417,14 @@ M
 
 Data denuncia:
 
+Diffusione (nazionale o regionale), M
+trattamento, pubblicazione:
+
+M
+
+Responsabile mutazione,
+data e ora di mutazione:
+
 Responsabile e data del rapporto:
 
 Servizio, documenti federali e
@@ -4438,38 +4435,27 @@ Autorità richiedente:
 Luogo e data del delitto, strada,
 posto:
 
-Allarme:
-
 24
 
 A
 
-A
-
-Responsabile mutazione,
-data e ora di mutazione:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 M
 
+Detentore originale e attivo:
+
+A
+
+A
+
 A
 
 A
 
 A
 
-M
+A
+
+A
 
 M
 
@@ -4490,6 +4476,8 @@ M
 A
 
 A
+
+M
 
 M
 
@@ -4543,9 +4531,7 @@ A
 
 SR AFD RP,AS SCInc SECO CFCG GM
 
-Detentore originale e attivo:
-
-A
+Operatore, data e ora di registrazione:
 
 UFG UFM
 
@@ -4553,19 +4539,20 @@ A
 
 A
 
-M
+A
 
 MPC
 
-Operatore, data e ora di registrazione:
-
 a. Entità principale «avvenimento»
 Numero di avvenimento:
+A
 
 3. Banca dei dati di reati non
 chiariti e ricerca di oggetti
 
-Indizi di ricerca:
+M
+
+Allarme:
 
 UFP
 
@@ -4595,7 +4582,7 @@ A
 
 A
 
-M
+SIC
 
 M
 
@@ -4619,6 +4606,7 @@ A
 
 M
 
+M
 A
 
 M
@@ -4633,8 +4621,6 @@ M
 
 M
 
-M
-
 A
 
 M
@@ -4645,7 +4631,7 @@ A
 
 M
 
-A
+M
 
 A
 
@@ -4669,9 +4655,9 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
-
 A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -4723,6 +4709,8 @@ ESPM RE IP
 
 361.0
 
+A
+
 M
 
 M
@@ -4734,36 +4722,18 @@ avvenimenti):
 
 A
 
+A
+
 M
 
-Genere d’identità:
-
-Cognome, nome, nome della ditta: M
-
-25
-
-A
-
-A
+Detentore originale e attivo:
 
 Responsabile mutazione, data e
 ora di mutazione:
 
-A
+Genere d’identità:
 
-A
-
-A
-
-Detentore originale e attivo:
-
-A
-
-A
-
-A
-
-A
+25
 
 A
 
@@ -4775,6 +4745,8 @@ detentore, trovatore»
 Numero del danneggiato (numero A
 del sistema continuo):
 
+A
+
 M
 
 Data e motivo della revoca:
@@ -4783,8 +4755,21 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
 M
 
+Refurtiva, importo delitto, danni,
+nota:
+
 M
 
 A
@@ -4794,6 +4779,8 @@ A
 A
 
 A
+
+M
 
 M
 
@@ -4851,12 +4838,13 @@ A
 
 SR AFD RP,AS SCInc SECO CFCG GM
 
-M
+A
 
 UFG UFM
 
-Refurtiva, importo delitto, danni,
-nota:
+Articolo legge, prescrizione, modo M
+di operare, mezzo ausiliario
+utilizzato:
 
 MPC
 
@@ -4864,9 +4852,9 @@ A
 
 UFP
 
-Articolo legge, prescrizione, modo M
-di operare, mezzo ausiliario
-utilizzato:
+M
+
+Allarme:
 
 Ordinanza RIPOL
 
@@ -4892,7 +4880,7 @@ A
 
 A
 
-M
+SIC
 
 M
 
@@ -4936,7 +4924,7 @@ M
 
 M
 
-A
+M
 
 A
 
@@ -4958,7 +4946,9 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -5010,9 +5000,12 @@ ESPM RE IP
 
 A
 A
+A
 
 A
 A
+
+Indirizzo (in Svizzera e all’estero): M
 
 M
 
@@ -5021,8 +5014,6 @@ M
 A
 
 A
-
-M
 
 M
 
@@ -5054,29 +5045,23 @@ Genere di connotati:
 Altezza, corporatura, età, sesso,
 tipo, colore pelle:
 
-Foto, faccia, barba:
-
 26
 
 A
 
-Indirizzo (in Svizzera e all’estero): M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 M
+
+Sesso:
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -5095,6 +5080,8 @@ A
 A
 
 A
+
+M
 
 M
 
@@ -5160,16 +5147,16 @@ A
 
 SR AFD RP,AS SCInc SECO CFCG GM
 
-Sesso:
+Data di nascita, nazionalità,
+luogo d’origine:
 
 UFG UFM
 
-M
+A
 
 MPC
 
-Data di nascita, nazionalità,
-luogo d’origine:
+Cognome, nome, nome della ditta: M
 
 UFP
 
@@ -5201,7 +5188,7 @@ A
 
 A
 
-M
+SIC
 
 M
 
@@ -5253,7 +5240,7 @@ M
 
 M
 
-A
+M
 
 A
 
@@ -5279,7 +5266,9 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -5355,8 +5344,6 @@ A
 
 M
 
-M
-
 Altri particolari:
 
 Segni del corpo, parte del corpo,
@@ -5370,7 +5357,8 @@ d. Entità principale «oggetto»
 Numero d’oggetto (numero del
 sistema continuo):
 
-Operatore, data e ora di registrazione:
+Operatore, data e ora di
+registrazione:
 
 Detentore originale e attivo:
 
@@ -5378,8 +5366,6 @@ Responsabile mutazione, data e
 ora di mutazione:
 
 Trattamento:
-
-Codice oggetti, data di scadenza:
 
 27
 
@@ -5409,19 +5395,21 @@ A
 
 A
 
-A
+M
+
+Colore occhi, occhiali:
 
 M
 
+A
+
+A
+
+A
+
+A
+
 M
-
-A
-
-A
-
-A
-
-A
 
 M
 
@@ -5491,11 +5479,12 @@ A
 
 SR AFD RP,AS SCInc SECO CFCG GM
 
-M
+A
 
 UFG UFM
 
-Colore occhi, occhiali:
+Colore, lunghezza, tono e pettina- M
+tura dei capelli:
 
 MPC
 
@@ -5503,8 +5492,9 @@ A
 
 UFP
 
-Colore, lunghezza, tono e pettina- M
-tura dei capelli:
+M
+
+Foto, faccia, barba:
 
 Ordinanza RIPOL
 
@@ -5534,7 +5524,7 @@ A
 
 A
 
-M
+SIC
 
 M
 
@@ -5586,7 +5576,7 @@ M
 
 M
 
-A
+M
 
 A
 
@@ -5612,9 +5602,9 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
-
 A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -5683,6 +5673,9 @@ ESPM RE IP
 361.0
 
 A
+
+A
+A
 A
 
 M
@@ -5695,11 +5688,15 @@ M
 
 M
 
-A
+M
 
 A
 
 A
+
+A
+
+Incisione/iscrizione:
 
 Grandezza, calibro, materiale,
 colore dell’oggetto:
@@ -5710,7 +5707,7 @@ Descrizione, opera di, valore, foto: M
 
 M
 
-Incisione/iscrizione:
+Marca, tipo, numero d’identificazione, genere del numero:
 
 Numero, genere e colore delle
 pietre:
@@ -5733,9 +5730,7 @@ A
 
 M
 
-Marca, tipo, numero d’identificazione, genere del numero:
-
-A
+Provenienza (nazione, Cantone):
 
 A
 
@@ -5782,6 +5777,12 @@ M
 M
 
 M
+
+M
+
+A
+
+A
 
 A
 
@@ -5841,11 +5842,11 @@ M
 
 UFG UFM
 
-Provenienza (nazione, Cantone):
+Quantità, indicazione d’oggetto:
 
 MPC
 
-Quantità, indicazione d’oggetto:
+Codice oggetti, data di scadenza:
 
 UFP
 
@@ -5879,29 +5880,7 @@ A
 
 A
 
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
+SIC
 
 A
 
@@ -5929,7 +5908,35 @@ M
 
 M
 
+M
+
 A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
 
 A
 
@@ -5955,7 +5962,17 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+A
+
+A
+
+POLC DStr UCS UIAML PLCi PLCo
+
+A
+
+A
+
+A
 
 A
 
@@ -6032,6 +6049,10 @@ A
 ESPM RE IP
 
 361.0
+
+A
+
+A
 
 A
 A
@@ -6074,7 +6095,8 @@ A
 
 Genere traccia, quantità:
 
-Operatore, data e ora di registrazione:
+Operatore, data e ora di
+registrazione:
 
 Detentore originale e attivo:
 
@@ -6085,10 +6107,6 @@ A
 M
 
 Codice traccia:
-
-A
-
-A
 
 A
 
@@ -6229,31 +6247,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
+SIC
 
 A
 
@@ -6287,7 +6281,23 @@ A
 
 A
 
-A
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
 
 A
 
@@ -6307,7 +6317,17 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+A
+
+A
+
+A
+
+A
+
+A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
@@ -6491,21 +6511,7 @@ A
 
 A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
+SIC
 
 M
 
@@ -6523,7 +6529,19 @@ M
 
 A
 
-A
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
 
 A
 
@@ -6539,7 +6557,11 @@ A
 
 A
 
-SAP POLC DStr UCS UIAML PLCi PLCo
+A
+
+A
+
+POLC DStr UCS UIAML PLCi PLCo
 
 A
 
