@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.23"
 title: "Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat"
 lang: "fr"
-version: "2006-10-03"
-source: "https://www.lexfind.ch/tolv/63108/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12009"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Décret
 relatif à l’utilisation du fonds destiné aux réformes
 de structures de l’Etat
+
+Etat au
+er
+1 janvier 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le décret relatif à l'utilisation de la part de la vente d'or excédentaire de la
@@ -41,7 +45,6 @@ cantonale.
 
 Le personnel nécessaire sous alinéa 1, lettre b, est engagé uniquement sous
 contrat de droit privé pour une durée limitée à celle de la législature.
-
 Modalités
 d’attribution
 
@@ -52,10 +55,12 @@ montant alloué par le fonds.
 Les décisions du Conseil d'Etat entraînant une dépense de plus de 400.000
 francs sont soumises à la ratification de la commission de gestion et des
 finances du Grand Conseil.
+
 3
 
 Le Conseil d'Etat informe celle-ci à chacune de ses séances de l'utilisation
 faite du fonds.
+
 Information
 
 Art. 3 Le Conseil d’Etat informe régulièrement le Grand Conseil de l’utilisation
@@ -63,22 +68,28 @@ du FRSE.
 
 Validité
 
-Art. 4
+Art. 41)
+1bis
 
 1
 
 La validité du présent décret est limitée au 31 décembre 2009.
 
-2
+La validité du présent décret est prolongée jusqu'au 31 décembre 2013.
 
-A l’échéance du décret, le Grand Conseil décide de l’affectation du solde du
-FRSE.
+o
 
-FO 2006 No 79
+FO 2006 N 79
+1)
+Teneur selon D du 2 décembre 2009 (FO 2009 N° 49)
 
 1
 
 601.23
+2
+
+A l’échéance du décret, le Grand Conseil décide de l’affectation du solde du
+FRSE.
 Référendum
 
 Art. 5 Le présent décret est soumis au référendum facultatif.
