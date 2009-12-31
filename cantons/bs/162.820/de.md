@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.820"
 title: "Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/14436/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/14439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3454"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2008 78
+1. 1. 2010 83
 
 162.820
 
@@ -123,7 +123,7 @@ Ausgenommen bleiben Entschädigungen für die Teilnahme am Unterricht der Berufs
 § 12 Abs. 1: Verweis redaktionell berichtigt.
 
 3
-1. 1. 2008 78
+1. 1. 2010 83
 
 162.820
 
@@ -214,7 +214,7 @@ nach den Erfordernissen des Betriebes über die Einreichung von Dispensationsges
 § 16: Diese V ist aufgehoben. Massgebend ist jetzt die Ferien- und Urlaubsverordnung vom 6. 7. 2004 (SG 162.410).
 
 5
-1. 1. 2008 78
+1. 1. 2010 83
 
 162.820
 
@@ -259,7 +259,7 @@ Spitälern vom 26. Juni 1984.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2004 wirksam.
 
 7
-1. 1. 2008 78
+1. 1. 2010 83
 
 162.820
 
@@ -286,23 +286,23 @@ CHF
 7
 8
 
-75'948
-81'756
-88'110
-92'115
-96'120
-100'128
-104'130
-108'132
+77'163.00
+83'064.00
+89'520.00
+93'588.00
+97.659.00
+101'730.00
+105'795.00
+109'863.00
 
-82'277.00
-88'569.00
-95'452.50
-99'791.25
-104'130.00
-108'472.00
-112'807.50
-117'143.00
+83'593.25
+89'986.00
+96'980.00
+101'387.00
+105'797.25
+110'207.50
+114'611.25
+119'018.25
 
 Lohnskala für stellvertretende Oberärztinnen und -ärzte
 Ansatz
@@ -325,25 +325,25 @@ CHF
 8
 9
 
-111'822
-116'478
-121'140
-125'802
-129'294
-132'789
-135'114
-137'448
-139'776
+113'610.00
+118'341.00
+123'078.00
+127'815.00
+131'364.00
+134'913.00
+137'277.00
+139'647.00
+142'011.00
 
-121'140.50
-126'184.50
-131'235.00
-136'285.50
-140'068.50
-143'854.75
-146'373.50
-148'902.00
-151'424.00
+123'077.50
+128'202.75
+133'334.50
+138'466.25
+142'311.00
+146'155.75
+148'716.75
+151'284.25
+153'845.25
 
 Lohnskala für Oberärztinnen und -ärzte
 Ansatz
@@ -366,28 +366,28 @@ CHF
 8
 9
 
-116'478
-121'140
-125'802
-129'294
-132'789
-135'114
-137'448
-139'776
-142'104
+118'341.00
+123'078.00
+127'815.00
+131'364.00
+134'913.00
+137'277.00
+139'647.00
+142'011.00
+144'378.00
 
-126'184.50
-131'235.00
-136'285.50
-140'068.50
-143'854.75
-146'373.50
-148'902.00
-151'424.00
-153'946.00
+128'202.75
+133'334.50
+138'466.25
+142'311.00
+146'155.75
+148'716.75
+151'284.25
+153'845.25
+156'409.50
 
 7)
 
 8
 
-Anhang I in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008).
+Anhang I in der Fassung des RRB vom 15. 12. 2009 (wirksam seit 1. 1. 2010).
