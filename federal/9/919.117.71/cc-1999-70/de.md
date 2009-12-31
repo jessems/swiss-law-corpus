@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Verordnung vom 7. Dezember 1998 über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von landwirtschaftlichen Daten
 919.117.71
 
 (Landwirtschaftliche Datenverordnung)
-vom 7. Dezember 1998 (Stand am 1. Januar 2009)
+vom 7. Dezember 1998 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1, 181 Absatz 1bis und 185 Absätze 2 und 3
@@ -95,24 +95,25 @@ Bundes, im Rahmen ihrer Mitwirkungspflicht;
 
 d.6 Daten, für die Strukturverbesserungsmassnahmen und die Betriebshilfe als
 soziale Begleitmassnahme (Anhang 2, Nummer XX und XXI);
-e.7 Daten zu Tierhaltungen mit Klauentieren nach Art. 6 Bst. o der Tierseuchenverordnung vom 27. Juni 19958, die dem Vollzug des Tierseuchengesetzes vom 1. Juli 19669 dienen, soweit die Daten nicht schon im Rahmen
-von Abs. 1 Bst. a und b erfasst wurden (Anhang 2, Nummern I und II);
+e.7 Daten zu Tierhaltungen mit Klauentieren, Equiden, Hausgeflügel, Fischen,
+ausgenommen Zierfische, oder Bienen nach den Artikeln 7 und 18a der
+Tierseuchenverordnung vom 27. Juni 19958, die dem Vollzug des Tierseuchengesetzes vom 1. Juli 19669 dienen, soweit die Daten nicht schon im
+Rahmen von Absatz 1 Buchstaben a und b erfasst wurden (Anhang 2,
+Teil A, Nummern I und II);
 f.10 Daten zu Betrieben, die gemäss der Verordnung über die Primärproduktion
 vom 23. November 200511 meldepflichtig sind, sofern sie nicht schon im
 Rahmen von Absatz 1 Buchstaben a, b oder e erfasst wurden (Anhang 2,
 Nrn. I–V);
 g.12 Daten und Ergebnisse zu einzelbetrieblichen Kontrollen, welche im Rahmen
-der Verordnung vom 14. November 200713 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben erhoben werden. Das Bundesamt
+der Verordnung vom 14. November 200713 über die Koordination der
+Inspektionen auf Landwirtschaftsbetrieben erhoben werden. Das Bundesamt
 definiert, in Absprache mit den Kantonen und den direkt betroffenen Stellen,
 den Detaillierungsgrad der Kontrolldaten und Kontrollergebnisse zu Anhang
 2, Nummer XXII.
-2 Die
+2 Die Betriebsstrukturdaten werden bei der Bewirtschafterin oder dem Bewirtschaf-
 
-Betriebsstrukturdaten werden bei der Bewirtschafterin oder dem Bewirtschafter des Betriebes erhoben.
-
+ter des Betriebes erhoben.
 3 Das Bundesamt erhebt:
-
-a.
 
 4
 5
@@ -127,14 +128,12 @@ a.
 
 2
 
-die Verarbeitungs- und Buchführungsdaten im Obstbereich (Anhang 2,
-Nummer XVIII und XIX);
-
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 SR 431.012.1
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 1. März 2006 (AS 2006 897). Fassung gemäss Anhang
+Ziff. 4 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
 SR 916.401
 SR 916.40
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -146,9 +145,14 @@ SR 910.15
 
 Landwirtschaftliche Datenverordnung
 
-b.
-
 919.117.71
+
+a.
+
+die Verarbeitungs- und Buchführungsdaten im Obstbereich (Anhang 2,
+Nummer XVIII und XIX);
+
+b.
 
 Daten über die Erträge der Apfel- und Birnenkulturen der Schweiz nach der
 Verordnung über die Durchführung von statistischen Erhebungen des Bundes (Anhang 2, Nummer XVIII).
@@ -269,9 +273,6 @@ Zeitpunkt und Häufigkeit der Erhebungen
 1 Die Erhebung der Daten nach Artikel 2 Absatz 1 Buchstaben a und b wird jährlich
 
 anfangs Mai durchgeführt. Das Bundesamt legt den Stichtag fest.
-1bis Die Daten nach Anhang 2, Nummern I und II werden fortlaufend aufgrund der
-
-eingehenden Meldungen (Art. 14 Abs. 1 der Tierseuchenverordnung vom 27. Juni
 
 22
 23
@@ -287,6 +288,8 @@ Landwirtschaftliche Datenverordnung
 
 919.117.71
 
+1bis Die Daten nach Anhang 2, Nummern I und II werden fortlaufend aufgrund der
+eingehenden Meldungen (Art. 14 Abs. 1 der Tierseuchenverordnung vom 27. Juni
 199524 oder Art. 3 Abs. 1 der V vom 23. Nov. 200525 über die Primärproduktion)
 kontrolliert und aktualisiert, insbesondere auch bei Wechsel des Tierhalters.26
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe c und 3 werden erhoben:
@@ -323,7 +326,9 @@ Sömmerung;
 
 b.
 
-bei den Handelsbetrieben, die Milch und Milchprodukte exportieren, wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines Exportes.
+bei den Handelsbetrieben, die Milch und Milchprodukte exportieren,
+wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines
+Exportes.
 
 5 Die Daten nach Artikel 2 Absatz 6 werden nach Bedarf erhoben.
 6 Die Daten nach Artikel 2 Absatz 1 Buchstabe d werden für die Behandlung der
@@ -401,26 +406,18 @@ Weiterleitung der erfassten Daten
 
 1 Die Daten sind wie folgt an das Bundesamt weiterzuleiten:
 
+a.
+
 30
 31
 32
 33
 34
-35
 
 6
 
-a.
-
 Daten nach Artikel 2 Absatz 1 Buchstabe a: jährlich bis spätestens am
 30. September;
-
-b.
-
-Daten nach Artikel 8 zu Tierhaltungen mit Klauentieren und Tierhaltern
-nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 199535:
-innert 7 Tagen nach Neuerfassungen und Mutationen der entsprechenden
-Daten;
 
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
@@ -429,13 +426,19 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 SR 910.91
 SR 916.401
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-SR 916.401
 
 Landwirtschaftliche Datenverordnung
 
-c.
-
 919.117.71
+
+b.
+
+Daten nach Artikel 8 zu Tierhaltungen mit Klauentieren und Tierhaltern
+nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 199535:
+innert 7 Tagen nach Neuerfassungen und Mutationen der entsprechenden
+Daten;
+
+c.
 
 Daten nach Artikel 8 zu Betriebs- und Gemeinschaftsformen nach den Artikeln 6–12 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember
 199836, die Milch und Milchprodukte in Verkehr bringen: innert Monatsfrist
@@ -463,11 +466,10 @@ Art. 11
 
 Verantwortung für die Informationssysteme
 
-1 Das
+1 Das Bundesamt ist für die Entwicklung und den Betrieb seiner Informationssys-
 
-Bundesamt ist für die Entwicklung und den Betrieb seiner Informationssysteme verantwortlich. Es koordiniert seine Tätigkeiten mit den Erhebungsorganen
+teme verantwortlich. Es koordiniert seine Tätigkeiten mit den Erhebungsorganen
 und den Datenempfängern.
-
 2 Die ASMB ist für die Entwicklung und den Betrieb seiner Informationssysteme
 
 verantwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenlieferanten und Datenempfängern.40
@@ -475,20 +477,14 @@ verantwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenlieferanten und D
 
 mentes unterstützt das Bundesamt in technischer Hinsicht in der Entwicklung und
 dem Betrieb der Informationssysteme.41
-Art. 12
-
-Eingabe und Mutation der Daten
-
-1 Das Bundesamt liest die von den Erhebungsorganen erfassten und weitergeleiteten
-
-Daten nach vorgängiger Prüfung in seine Informationssysteme ein.
+35
 36
 37
 38
 39
 40
-41
 
+SR 916.401
 SR 910.91
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006, mit Ausnahme
 von Bst. b, welcher am 1. Jan. 2007 in Kraft tritt (AS 2006 897).
@@ -496,17 +492,24 @@ Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 
 Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. Sept. 2006
 (AS 2006 897).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 7
 
 919.117.71
+Art. 12
 
 Landwirtschaft
 
-2 Es ist zuständig für die Mutation der eingelesenen Daten und informiert die zu-
+Eingabe und Mutation der Daten
 
-ständigen Erhebungsorgane über Änderungen.
+1 Das Bundesamt liest die von den Erhebungsorganen erfassten und weitergeleiteten
+
+Daten nach vorgängiger Prüfung in seine Informationssysteme ein.
+2 Es
+
+ist zuständig für die Mutation der eingelesenen Daten und informiert die
+zuständigen Erhebungsorgane über Änderungen.
+
 3 Die ASMB liest die erhobenen Daten nach vorgängiger Prüfung in ihr Informa-
 
 tionssystem ein und ist zuständig für die Mutationen.
@@ -563,17 +566,17 @@ Evaluation bestehender und Vorbereitung neuer Massnahmen.
 Leistungsauftrag (Art. 18 der V vom 7. Dez. 199844 über Zielpreis, Zulagen und
 Beihilfen im Milchbereich) festgehaltenen Aufgaben.
 
+41
 42
 43
-44
 
 8
 
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2009
 (AS 2007 6443).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
-SR 916.350.2. Heute: die V über Zulagen und Beihilfen im Milchbereich.
 
 Landwirtschaftliche Datenverordnung
 
@@ -588,9 +591,11 @@ Bekanntgabe der Daten45
 a.47 an das Bundesamt für Statistik: sämtliche Daten der Informationssysteme
 für die Durchführung des Mehrjahresprogramms der statistischen Tätigkeiten gemäss Anhängen 2 und 3, jedoch ohne die Daten zu Strukturverbesserungsmassnahmen, Betriebshilfen, Kontrollen und Kontrollergebnissen
 (Anhang 2, Nrn. XX–XXII);
-b.48 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur Milchkontingentierung (Anhang 2,
+b.48 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur
+Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur Milchkontingentierung (Anhang 2,
 Nummern I und III–VII) sowie Daten über die Milchbeihilfen (Anhang 3,
-Nummern I–VI) und die Lagerhaltung von Obst und Obstprodukten (Anhang 2, Nummer XIX) für die Planung der Ernährungssicherung;
+Nummern I–VI) und die Lagerhaltung von Obst und Obstprodukten
+(Anhang 2, Nummer XIX) für die Planung der Ernährungssicherung;
 c.49 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
 zur Personenidentifikation, zum Tierbestand, zu den Anbauflächen inkl.
 Rebflächen in Steil- und Terrassenlagen, Hochstamm-Feldobstbäumen und
@@ -601,11 +606,10 @@ d.50 an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenide
 (Anhang 2, Nummern I bis V) für die Mineralölsteuerrückerstattung sowie
 Daten über exportierte Milch und Milchprodukte (Anhang 3, Nummern I bis
 V) für den Massnahmenvollzug Milchbeihilfen;
-e.51 an das Bundesamt für Umwelt: Daten zur Betriebs- und Personenidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
-zu den Auszahlungsdaten (Anhang 2 Nummern I–V, IX, XI, XIII–XVII)
-sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation bestehender und die Vorbereitung neuer Massnahmen sowie das Register über
-die Freisetzung von Schadstoffen sowie den Transfer von Abfällen und von
-Schadstoffen in Abwasser;
+e.51 an das Bundesamt für Umwelt: Daten zur Betriebs- und Personenidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und zu den
+Auszahlungsdaten (Anhang 2 Nummern I–V, IX, XI, XIII–XVII) sowie der
+Lagerhaltung von Obst und Obstprodukten für die Evaluation bestehender
+und die Vorbereitung neuer Massnahmen sowie das Register über die Frei44
 
 45
 46
@@ -615,6 +619,8 @@ Schadstoffen in Abwasser;
 50
 51
 
+[AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 Anhang 4 Ziff. 57. AS 2008 3839 Art. 15 Ziff. 1]. Siehe heute: die Milchpreisstützungsverordnung vom 25. Juni 2008 (SR 916.350.2).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
@@ -637,14 +643,16 @@ in Kraft seit 1. März 2007 (SR 814.017).
 
 Landwirtschaft
 
+setzung von Schadstoffen sowie den Transfer von Abfällen und von Schadstoffen in Abwasser;
 f.52 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
 und Immunprophylaxe, an die kantonalen Veterinärämter und den Betreiber
 der TVD: Daten zu Betriebsidentifikation, Personenidentifikation, Tierbestand, Sömmerung und zu der auf dem Betrieb verwerteten Milchmenge
 (Anhang 2, Nrn. I–IV, XVI und XXII; Anhang 3, Nummern I–IV) für veterinärrechtliche Massnahmen und zur Vollzugsunterstützung (TVD) sowie
 Daten für den Vollzug des Lebensmittelgesetzes vom 9. Oktober 199253 und
-des Anhangs 11 des Abkommens vom 21. Juni 199954 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den
-Handel mit landwirtschaftlichen Erzeugnissen (Anhang 2, Nrn. I–V, VII,
-XVI und XXII; Anhang 3, Nrn. I–VII);
+des Anhangs 11 des Abkommens vom 21. Juni 199954 zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
+über den Handel mit landwirtschaftlichen Erzeugnissen (Anhang 2, Nrn. I–
+V, VII, XVI und XXII; Anhang 3, Nrn. I–VII);
 g.
 
 an das Bundesamt für Sozialversicherung: Daten zur Betriebsidentifikation
@@ -662,8 +670,8 @@ Obstkulturen (Anhang 2, Nr. XVIII) für den Vollzug obstwirtschaftlicher
 Massnahmen sowie Kontrolldaten und Kontrollergebnisse (Anhang 2,
 Nr. XXII);
 k.59 an die ZSBIO: Daten nach Anhang 2 mit Ausnahme der Daten der Nummern VI, X, XII, XVIII–XXI;
-l.60 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
-Tier- und Flächendaten nach Anhang 2; der genaue Datenumfang wird orga52
+
+52
 53
 54
 55
@@ -671,7 +679,6 @@ Tier- und Flächendaten nach Anhang 2; der genaue Datenumfang wird orga52
 57
 58
 59
-60
 
 10
 
@@ -686,33 +693,28 @@ Eingefügt durch Ziff. I der V vom 12. Januar 2000 (AS 2000 646). Fassung gemäs
 der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2009 (AS 2007 6443).
 Eingefügt durch Ziff. I der V vom 31. Mai 2000 (AS 2000 1492). Fassung gemäss Ziff. I
 der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3857).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
-der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3857).
 
 Landwirtschaftliche Datenverordnung
 
 919.117.71
 
-nisationsspezifisch jeweils in einer Vereinbarung mit dem Bundesamt festgelegt;
+l.60 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
+Tier- und Flächendaten nach Anhang 2; der genaue Datenumfang wird organisationsspezifisch jeweils in einer Vereinbarung mit dem Bundesamt festgelegt;
 m.61 an das Bundesamt für Gesundheit und die für den Vollzug des Lebensmittelgesetzes zuständigen kantonalen Stellen: Daten des Informationssystems
-zum Vollzug des Lebensmittelgesetzes vom 9. Oktober 1992 und des Anhangs 11 des Abkommens vom 21. Juni 1999 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
-mit
-landwirtschaftlichen
-Erzeugnissen
-sowie
-zum
-Vollzug
+zum Vollzug des Lebensmittelgesetzes vom 9. Oktober 1992 und des
+Anhangs 11 des Abkommens vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den
+Handel mit landwirtschaftlichen Erzeugnissen sowie zum Vollzug
 von diesbezüglichen Verordnungen in kantonaler Zuständigkeit (Anhang 2,
 Nrn. I–V, VII, XVI und XXII; Anhang 3, Nrn. I–VII);
 n.62 an die zuständigen kantonalen Stellen und die von diesen beauftragten Kontrollorganisationen zur Überwachung der Hofdüngerflüsse die Daten nach
 Anhang 2, Nummern I–IV;
-o.63 an die Kontrollorganisationen: Daten nach Anhang 2 mit Ausnahme der Daten der Nrn. VI, VII, X, XII und XVIII–XXI;
-p.64 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Labelinhaber oder deren Kontrollstellen sowie Zertifizierungsstellen: Daten aus
-Anhang 2, die gemäss label- oder produktespezifischer Vereinbarung mit
-dem Bundesamt für ihre Kontrolltätigkeit nötig sind;
-q.65 an die Schweizerische Akkreditierungsstelle: Daten nach Anhang 2 mit
-Ausnahme der Daten der Nummern VI, XVIII–XXI.
+o.63 an die Kontrollorganisationen: Daten nach Anhang 2 mit Ausnahme der
+Daten der Nrn. VI, VII, X, XII und XVIII–XXI;
+p.64 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten
+Labelinhaber oder deren Kontrollstellen sowie Zertifizierungsstellen: Daten
+aus Anhang 2, die gemäss label- oder produktespezifischer Vereinbarung
+mit dem Bundesamt für ihre Kontrolltätigkeit nötig sind;
+q.65 an die Schweizerische Akkreditierungsstelle: Daten nach Anhang 2 mit Ausnahme der Daten der Nummern VI, XVIII–XXI.
 1bis Das Bundesamt kann einen Online-Zugriff auf Daten von Anhang 2 Nummern I
 
 und II sowie IV–VI für das Bundesamt für Statistik und die zuständigen kantonalen
@@ -723,7 +725,7 @@ schungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwen
 3 Die Datenempfänger nach Absatz 1 sind in ihrem Aufgabenbereich für den Daten-
 
 schutz verantwortlich.
-
+60
 61
 62
 63
@@ -732,6 +734,8 @@ schutz verantwortlich.
 66
 67
 
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
+der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3857).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
 der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2009 (AS 2007 6443).
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
@@ -899,7 +903,7 @@ Landwirtschaft
 
 Datenweitergabe an andere Systeme
 
-BFSZählungen
+BFS-Zählungen
 ESSA
 OZD
 
@@ -1770,8 +1774,8 @@ Torfland, Hecken- und
 Feldgehölze)
 – Pachtland
 A
-– Angestammte Flächen
 A
+– Angestammte Flächen
 im Ausland
 – Nicht angestammte Flächen
 A
@@ -2189,8 +2193,8 @@ IX
 Bemerkungen
 
 – Beitragsberechtigte Nutz- Auszahlungsdaten für
-fläche nach Flächenkatego- den Flächenbeitrag
-rien
+den Flächenbeitrag
+fläche nach Flächenkategorien
 – Abzug infolge Überschreitung der Einkommens- und
 Vermögensgrenze
 – Flächenbeitrag
@@ -2421,27 +2425,22 @@ C
 C
 C
 C
-
-A
-A
-A
-A
-A
-A
-A
-A
 C
-
 C
-
-A
-
-A
-
 C
 C
 C
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -2806,11 +2805,11 @@ XV
 
 Bemerkungen
 
-– Fläche in Hanglagen im
 Auszahlungsdaten für
+– Fläche in Hanglagen im
 Futter- und Ackerbau nach Hangbeiträge im Acker-,
-Beitragskategorien
 Futter- und Rebbau
+Beitragskategorien
 – Fläche in Steillagen im
 Futter- und Ackerbau nach
 Beitragskategorien
@@ -2834,8 +2833,8 @@ Auszahlungsbetrag
 – Anzahl RGVE
 Auszahlungsdaten für
 – Anzahl beitragsberechtigte die Haltung Raufutter
-RGVE nach Beitragskate- verzehrender Nutztiere
-gorien
+verzehrender Nutztiere
+RGVE nach Beitragskategorien
 – Anzahl RGVE nach Förderlimite
 – Anzahl gesömmerte
 RGVE
@@ -2855,13 +2854,7 @@ Nr.
 Landwirtschaft
 
 C
-C
-C
-C
 
-A
-A
-A
 A
 
 C
@@ -2874,14 +2867,24 @@ C
 C
 C
 
+A
+
+A
+
+A
+A
+
+C
+
+C
 C
 
 A
-
 A
 
 A
-A
+
+C
 
 A
 
@@ -3301,6 +3304,8 @@ Nr.
 Landwirtschaft
 
 C
+
+C
 C
 C
 
@@ -3312,24 +3317,24 @@ C
 C
 C
 C
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-C
-
 C
 
 A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+Jährliche Erhebung über BFS- A
+die Obstkulturen in der ZähSchweiz
+lungen
 
 C
 
@@ -3374,9 +3379,7 @@ andere
 TVD
 Systeme
 
-Jährliche Erhebung über BFS- A
-die Obstkulturen in der ZähSchweiz
-lungen
+A
 
 Bemerkungen
 
@@ -3487,9 +3490,9 @@ Strukturverbesserungen
 – Eingang, Verwertung,
 Ausgang und Vorratshaltung
 von Apfel- und Birnenprodukten
-– Lagerhaltung von Obst
-Planung der Ernährungsund Obstprodukten
+Planung der Ernährungs– Lagerhaltung von Obst
 sicherung
+und Obstprodukten
 
 XIX Kernobstbuchführung:
 – Herkunft, Verarbeitung
@@ -3502,13 +3505,7 @@ Landwirtschaftliche Datenverordnung
 
 C
 
-C
-
-C
-
-C
-
-C
+A
 
 C
 
@@ -3520,14 +3517,19 @@ C,D C
 
 C,D C
 C,D C
+
+C
 
 A
 
-A
+C
+
+C
 
 A
-
 A
+
+C
 
 A
 
@@ -3886,9 +3888,6 @@ Produktebezeichnung
 gemäss Verzeichnis
 Produkteliste ASMB
 (Homepage BLW)
-ESSA
-
-ESSA
 
 919.117.71
 
@@ -3963,10 +3962,6 @@ C
 
 C
 
-C
-
-C
-
 BWL
 
 C
@@ -3983,6 +3978,16 @@ C
 
 C
 
+ESSA
+
+C
+
+C
+
+C
+
+C
+
 C
 
 FA
@@ -3990,9 +3995,7 @@ BFS
 HS
 SBV
 
-C
-
-C
+ESSA
 
 C
 
