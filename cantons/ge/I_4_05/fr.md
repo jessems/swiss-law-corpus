@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/173197/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/173198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -47,8 +47,7 @@ disposent, outre la possibilité d'achat de gré à gré, du droit de préemptio
 publique.
 Art. 2A (37) Fonds propre affecté pour la construction de logements d'utilité publique
 1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et
-par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. Le droit de préemption ne peut s’exercer qu’aux fins de construction de logements au sens de la présente
-loi.
+par la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du
 financement sera assuré par un autre financement.
 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton.
@@ -62,8 +61,8 @@ représentant désigné par l'association des communes genevoises. La compositio
 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants.
 8 En cas de situation particulière :
 – le Conseil d'Etat peut temporairement s'écarter de cette proportion;
-– le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel
-inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
+– le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant
+annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 Section 2 Droit de préemption
 Art. 3 Définitions et titulaires
@@ -96,8 +95,8 @@ tour, de manière séparée, aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
-
 d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
+
 procédure d’expropriation conformément à l’article 6.(25)
 3 Dans les communes de moins de 3000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3.
 Remboursement des frais
@@ -183,8 +182,8 @@ c) 5 ans avant l’échéance du droit, les parties doivent s’avertir de leurs
 de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
 Art. 13B(26) Coopératives bénéficiaires
 La Fondation ne peut conclure des contrats de droit de superficie, au sens des articles 779 et suivants du code civil, avec des coopératives d’habitation que si celles-ci répondent aux
-
 conditions suivantes :
+
 a) elles poursuivent des activités sans but lucratif;
 b) elles réservent la location de leurs appartements à leurs coopérateurs;
 c) elles procèdent au rachat obligatoire à la valeur nominale des parts sociales de leurs membres lorsqu’ils quittent leur appartement;
@@ -500,9 +499,9 @@ prévoyance professionnelle (2e et 3 e piliers) ne sont, en principe, pas pris e
 continues dans les cinq dernières années.(25)
 Art. 31C(6) Définitions
 1 Au sens de la présente loi, les termes ci-après ont la signification suivante :
-a) revenu : par revenu, il faut entendre le revenu déterminant, c’est-à-dire l’ensemble des ressources au sens des articles 1 et suivants de la loi sur l’imposition des personnes
-physiques (Impôt sur le revenu), du titulaire du bail, additionnées à celles des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la 1ère
-personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(25)
+a) revenu : par revenu, il faut entendre le revenu déterminant, c'est-à-dire l'ensemble des ressources au sens des articles 17 et suivants de la loi sur l'imposition des personnes
+physiques, du 27 septembre 2009, du titulaire du bail, additionnées à celles des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la première
+personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(38)
 b) loyer effectif : le loyer effectif du logement équivaut au loyer autorisé, au sens des articles 27 et 42, à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage.
 Lorsque le loyer perçu est inférieur au loyer autorisé, il est tenu compte de celui-là;
 c) loyer théorique : le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
@@ -629,6 +628,7 @@ b) les échanges et les transferts effectués dans le cadre d’opérations de r
 4° du 8 mai 1980, zone industrielle du Bois-de-Bay. (3)
 
 Chapitre VI Protection des locataires
+
 Section 1 En matière de loyers
 Art. 42 Modification de l’état locatif
 1 Pendant toute la durée du contrôle des loyers institué par l’article 1, alinéa 3, l’état locatif agréé de l’immeuble ne peut être modifié qu’en raison de la diminution légale des prestations
@@ -713,7 +713,6 @@ Aide de l’Etat
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
 b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
-
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 RSG
@@ -763,8 +762,8 @@ b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété pri
 12. n. : 23A
 27.11.1986 24.01.1987
 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
-Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article
-23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à
+l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
 13. n.t. : 42/3-7, 43-44
 05.06.1987 01.08.1987
 14. n.t. : 23
@@ -788,7 +787,7 @@ a. : 30/4, 31/5, 32
 20. n.t. : 3/1-2, 4/1-2, 5
 11.02.1993 17.04.1993
 21. n. : 23B, 24/1d, 30A;
-13.10.1995 09.12.1995
+13.10.19956 09.12.1995
 n.t. : 16, 25/a, 26/d, 30/1, 31A
 22. n.t. : 13
 20.02.1998 25.04.1998
@@ -819,17 +818,34 @@ n.t. : 14F/1
 35. n.t. : 36
 36. a. : 51/2h, 51/3
 37. n. : 2A; n.t. : chap. II, 2
+38. n.t. : 31C/1a
 
 30.08.2001 27.10.2001
 
-30.08.2001 27.10.2001
-05.10.2001 01.12.2001
-23.01.2004 20.03.2004
-07.10.2005 10.12.2005
-17.02.2006 29.04.2006
-20.05.2007 19.06.2007
-16.12.2007 29.01.2008
-14.03.2008 13.01.2009
-26.06.2008 01.01.2009
-10.10.2008 13.12.2008
-14.05.2009 31.10.2009
+30.08.2001
+05.10.2001
+23.01.2004
+07.10.2005
+17.02.2006
+
+27.10.2001
+01.12.2001
+20.03.2004
+10.12.2005
+29.04.2006
+
+20.05.2007
+16.12.2007
+14.03.2008
+26.06.2008
+10.10.2008
+14.05.2009
+27.09.2009
+
+19.06.2007
+29.01.2008
+13.01.2009
+01.01.2009
+13.12.2008
+31.10.2009
+01.01.2010
