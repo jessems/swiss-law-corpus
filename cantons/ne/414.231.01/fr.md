@@ -1,172 +1,224 @@
 ---
 jurisdiction: "NE"
 number: "414.231.01"
-title: "Règlement du Centre neuchâtelois d'intégration professionnelle (CNIP)"
+title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57325/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/57327/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
 
 414.231.01
-4
-juillet
-1994
+15
+janvier
+2010
 
 Règlement
-du Centre neuchâtelois
-d'intégration professionnelle (CNIP)
-
-Etat au
-24 mai 2006
+d'organisation du Centre neuchâtelois d'intégration
+professionnelle (CNIP)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la formation professionnelle, du 23 juin 19811);
-vu la loi fédérale, du 19 juin 19592), sur l'assurance-invalidité, notamment en
-matière de réadaptation professionnelle;
-vu le règlement du Centre cantonal de formation professionnelle du Val-deTravers, du 22 décembre 19823);
-vu le préavis de la commission du Centre cantonal de formation
-professionnelle du Val-de-Travers;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
+1er avril 20091);
+sur la proposition du conseiller d'Etat, chef du Département de l’Economie,
 arrête:
 
-A. Dispositions générales
-Dénomination
-
-Article premier 1Il est institué un Centre
-professionnelle (dénommé ci-après: CNIP).
-
-neuchâtelois
-
-d'intégration
-
-2
-
-Le CNIP est rattaché au Centre cantonal de formation professionnelle du Valde-Travers (dénommé ci-après: CPVT).
+CHAPITRE PREMIER
+Dispositions générales
 But
 
-Art. 2 1Le CNIP a pour but de favoriser, dans toute la mesure du possible,
-l'intégration professionnelle des personnes relevant de l'assurance-invalidité et
-souffrant essentiellement d'un handicap physique.
+Article premier Le présent règlement a pour but d’organiser et de régir
+l’activité du Centre neuchâtelois d'intégration professionnelle (ci-après: CNIP),
+établissement reconnu comme entreprise formatrice au sens de l’article 50 de
+la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052).
+
+CHAPITRE 2
+Structure de l’établissement
+Structure
+
+Art. 2
+
+1
+
+Le CNIP est organisé en secteurs principaux d'activités:
+
+a) le secteur formation, dont le but est d'assurer une mission pédagogique
+favorisant l’acquisition de connaissances et de compétences;
+b) le secteur d'aide à l'insertion, dont le but est d'apporter l'encadrement
+socioprofessionnel nécessaire au maintien de l'employabilité sur le marché
+du travail;
+c) le secteur production industrielle, dont le but est de développer les
+compétences acquises dans un cadre organisé de manière professionnelle;
+d) le secteur administratif, dont le but est d’organiser l'ensemble des
+ressources nécessaires à l’activité du centre.
 2
 
-Ses tâches sont les suivantes:
+Chaque secteur est placé sous la conduite d'un responsable nommé par le
+directeur.
+Comité de
+direction
 
-a) l'observation et l'orientation professionnelle;
-b) la formation initiale;
-c) la mise à niveau;
-d) le reclassement professionnel;
-e) la fabrication et la vente de produits réalisés;
-f) l'organisation de stages pratiques.
-3
+Art. 3
 
-Le CNIP applique les mesures de réadaptation au sens de la loi fédérale, du
-19 juin 1959, sur l'assurance-invalidité et contribue au placement des assurés.
+1
 
-FO 1994 No 52
+Le directeur du CNIP s'appuie sur un comité de direction qu'il préside.
+
+2
+
+Le comité de direction est composé des responsables des secteurs principaux
+d’activités énumérés à l'article 2, alinéa 1.
+
+o
+
+FO 2010 N 3
 1)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+RSN 414.231.0
 2)
-RS 831.20
-3)
-RLN IX 120
+RSN 414.10
 
 1
 
 414.231.01
-B. Placement
-Placement
+CHAPITRE 3
+Organisation et compétence
+Le département
 
-Art. 3 Le CNIP collabore avec l'office régional de réadaptation
-professionnelle dans le placement des assurés dont il assure la réadaptation
-professionnelle, tant dans le secteur public que dans le secteur privé.
+Art. 4 Le Département de l'économie est le département désigné par le
+Conseil d'Etat pour exercer la surveillance du CNIP.
 
-C. Organisation
-Statut juridique
+Directeur
 
-Art. 44)
-CPVT.
+Art. 5 Le directeur exerce les compétences qui sont dévolues au Conseil
+d’Etat par la loi sur le statut de la fonction publique (LSt), du 28 juin 19953), et
+par ses dispositions d’exécution, sous réserve des compétences du Conseil.
+
+CHAPITRE 4
+Le Conseil
+Organisation
+
+Art. 6 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour
+assurer la bonne marche du CNIP mais au minimum deux fois par année.
+2
+
+Il désigne en son sein un vice-président et un secrétaire.
+
+Attributions
+
+Art. 7 Comme organe supérieur du CNIP, le Conseil a notamment les
+attributions suivantes:
+a) veiller au respect, par le CNIP, des objectifs fixés par le contrat de
+prestations passé avec l'Etat;
+b) approuver le budget et les comptes du CNIP;
+c) approuver les règlements internes du CNIP;
+d) fixer l'organisation générale du CNIP;
+e) régler, dans le cadre des prescriptions sur le statut de la fonction publique
+et après avoir consulté le personnel, les conditions générales d'engagement
+et de rémunération du personnel;
+f) proposer l'engagement du directeur;
+g) approuver les engagements par le directeur des responsables de secteurs
+et octroyer les droits de signature;
+h) exercer la surveillance sur le directeur;
+i) fixer les principes de la comptabilité et du contrôle financier ainsi que choisir
+le cadre de référence.
+
+Réunions et
+décisions
+
+Art. 8 Le Conseil est convoqué par son président ou son vice-président. Il
+peut l'être également à la demande motivée par écrit de 3 de ses membres.
+Art. 9 1Le Conseil est habilité à décider lorsque la majorité absolue de ses
+membres sont présents.
+2
+
+Il prend ses décisions et procède aux nominations à la majorité des voix
+émises. En cas d’égalité des voix, celle du président est prépondérante et, en
+cas de nomination, il est procédé par tirage au sort.
+
+3)
+
+2
+
+RSN 152.510
+
+414.231.01
+3
+
+A la requête du président ou du vice-président, les décisions du Conseil
+peuvent aussi être prises par voie de circulation, à moins que des délibérations
+orales ne soient demandées par l’un de ses membres.
+
+Procès-verbal
+
+Art. 10 1Les décisions mais également les délibérations et les nominations
+sont consignées dans un procès-verbal.
+2
+
+Il mentionne les membres présents et est signé par le président et le
+secrétaire.
+
+Droit aux
+renseignements et
+à la consultation
+
+Art. 11 1Chaque membre du Conseil a le droit d’obtenir des renseignements
+sur toutes les affaires du CNIP.
+2
+
+Pendant les séances, chaque membre du Conseil peut exiger des
+renseignements des autres membres ainsi que du directeur.
+
+3
+
+En dehors des séances, chaque membre du Conseil peut exiger du directeur
+des renseignements sur la marche du CNIP et, avec l’autorisation du
+président, sur des affaires déterminées.
+
+Indemnités
+
+Art. 12 Pour leur activité, les membres du Conseil ont droit à une indemnité
+fixée par le Conseil d’Etat sur la base des articles 127, alinéa 1 et 129, alinéa 1
+et 2 de la loi d'organisation du Grand Conseil (OGC)4).
+
+CHAPITRE 5
+Dispositions transitoires et finales
+Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
+(CNIP), du 4 juillet 19945) est abrogé.
+Voies de recours
+
+Art. 14 Toute décision prise par le directeur en application du présent
+règlement concernant la situation d’un collaborateur peut faire l’objet d’un
+recours au Conseil, puis au Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+
+Dispositions
+transitoires
+
+Art. 15 Dès l’entrée en vigueur du présent arrêté, les rapports de service
+existants se poursuivent conformément au nouveau droit.
+
+Entrée en vigueur
+et publication
+
+Art. 16
+2010.
 
 1
 
-Le CNIP est un établissement d'enseignement public rattaché au
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 2
 
-Il est placé sous la surveillance du Conseil d'Etat, qui l'exerce par le
-Département de l'économie (dénommé ci-après: le département).
-3
-
-Les règlements internes doivent être approuvés par le Conseil d'Etat.
-
-Commission
-technique
-
-Art. 5 1Le Conseil d'Etat nomme une commission technique chargée de
-mettre sur pied et d'appliquer les différentes modalités de fonctionnement du
-CNIP.
-2
-
-Cette commission est constituée comme suit:
-
-a) le directeur du CPVT;
-b) un(e) représentant(e) du service des mineurs et des tutelles;
-c) un(e) représentant(e) de l'office régional de réadaptation professionnelle;
-d) un(e) représentant(e) de la Fondation neuchâteloise des centres ASI;
-e) un(e) représentant(e) de Pro Infirmis;
-f) un(e) représentant(e)
-professionnelle;
-
-du
-
-service
-
-de
-
-la
-
-formation
-
-technique
-
-et
-
-g) un(e) représentant(e) des milieux économiques;
-h) un(e) représentant(e) de la commission du CPVT.
-Organisation de
-l'enseignement
-
-Art. 6 L'enseignement est organisé conformément aux directives édictées par
-la commission du CNIP et agréées par l'Office fédéral des assurances sociales
-(dénommé ci-après OFAS).
-
-Animateurs
-
-Art. 7 Compte tenu de la structure particulière de l'enseignement dispensé au
-CNIP, le statut des animateurs est réglé par un arrêté du département.
-
-D. Dispositions financières
-Budget et comptes Art. 8
-
-Le budget et les comptes du CNIP sont intégrés au budget de l'Etat de
-Neuchâtel.
-Art. 9 Le département établit chaque année un décompte permettant l'octroi
-de la subvention versée par l'OFAS au titre de l'assurance-invalidité.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 4)
+5)
+6)
 
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-414.231.01
-E. Dispositions finales
-Entrée en vigueur
-
-Art. 10 Le présent arrêté entre en vigueur le 15 août 1994. Sa validité est
-limitée à une période expérimentale de deux ans sous réserve de l'octroi des
-subventions de l'Office fédéral des assurances sociales.
+RSN 151.10
+FO 1994 N° 52
+RSN 152.130
 
 3
