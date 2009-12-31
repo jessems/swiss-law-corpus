@@ -1,251 +1,210 @@
 ---
 jurisdiction: "VD"
 number: "832.05.1"
-title: "ARRÊTÉ d'application de l'ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
+title: "ARRÊTÉ sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/98088/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/98090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19233"
 format: "pdf"
 ---
 
-Adopté le 02.07.2008, entrée en vigueur le 04.07.2008 - Etat au 01.05.2009 (en vigueur)
+Adopté le 16.12.2009, entrée en vigueur le 01.01.2010 - Etat au 01.01.2010 (en vigueur)
 
 ARRÊTÉ
 832.05.1
-d'application de l'ordonnance du 3 juillet 2002 sur la limitation de l'admission des
-fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
-(AVOLAMal )
-du 2 juillet 2008
+sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de
+l'assurance-maladie obligatoire
+(AVOLAF)
+du 16 décembre 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie A
-vu l'ordonnnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de
-l'assurance-maladie obligatoire B
+vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) A
+vu l'ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de
+l'assurance-maladie obligatoire (OLAF) B
 vu le préavis du Département de la santé et de l'action sociale
 arrête
 
 Art. 1
-Buts
+But
 1
-Le présent arrêté a pour buts :
-a.
-b.
-c.
-
-de prévoir les exceptions à la limitation de l'admission des fournisseurs de prestations à pratiquer à la
-charge de l'assurance-maladie obligatoire ;
-de définir la procédure applicable à la gestion de ces exceptions ;
-de fixer les modalités d'application relatives à l'expiration de l'admission à pratiquer à la charge de
-l'assurance-maladie obligatoire.
-
+Le présent arrêté a pour but de fixer les modalités d'application des dispositions fédérales relatives à la limitation de
+l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire.
 Art. 2
+Principe
+1
+Les fournisseurs de prestations exerçant une activité dépendante ou indépendante au sens des articles 36 et 37 LAMal A,
+ainsi que les médecins exerçant au sein d'institutions de soins ambulatoires au sens de l'article 36a LAMal et dans le
+domaine ambulatoire des hôpitaux au sens de l'article 39 LAMal (ci-après : les fournisseurs de prestations) sont en principe
+soumis à la limitation de l'admission à pratiquer à charge de l'assurance-maladie obligatoire.
+2
+
+Le département augmente de manière adéquate les limites fixées à l'annexe 1 de l'OLAF B.
+
+Art. 3
 Exception générale
 1
-Les catégories suivantes de fournisseurs de prestations sont admises sans limitation à pratiquer à la charge de
+Les catégories suivantes de fournisseurs de prestations sont admises sans limitation à pratiquer à charge de
 l'assurance-maladie obligatoire :
 a.
 b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-l.
 
-pharmaciens ;
-laboratoires ;
-physiothérapeutes ;
-infirmières ;
-sages-femmes ;
-ergothérapeutes ;
-logopédistes ;
-organisations d'aide et de soins à domicile ;
-diététiciens ;
-organisations d'ergothérapie ;
-chiropraticiens ;
-médecins-dentistes.
-
-Exceptions particulières 1
-a) Conditions
-1
-Les autres fournisseurs de prestations (médecins, toutes spécialités confondues ainsi que les institutions de soins
-ambulatoires au sens de l’art. 36a de la loi fédérale sur l’assurance maladie A- ci-après les institutions) sont en principe
-soumis à la limitation de l’admission à pratiquer à charge de l’assurance-maladie obligatoire.
-Art. 3
-
+les médecins-dentistes ;
+les médecins exclus en vertu du droit fédéral, soit les médecins au bénéfice d'un des titres postgrades suivants :
+– médecine générale ;
+– médecin praticien, pour autant que le praticien concerné ne soit pas au bénéfice d'un autre titre postgrade ;
+– médecine interne, pour autant que le praticien concerné ne soit pas au bénéfice d'un autre titre postgrade ;
+– pédiatrie ;
+c. les médecins assistants et chefs de clinique, toutes spécialités confondues ;
+d. les pharmaciens ;
+e. les chiropraticiens.
 2
-
-Cette soumission ne concerne pas :
-a.
-
-les médecins titulaires d’une autorisation de pratiquer délivrée avant le 4 juillet 2002 ou qui ont demandé une
-telle autorisation à cette date. L’article 6 est réservé.
-b. les institutions pour l’activité des médecins exerçant en leur sein avant le 1 ermai 2009.
-3
-Les médecins soumis à la limitation ne peuvent se prévaloir d'une exception que dans les cas suivants :
-a.
-
-ils remplacent un fournisseur de prestations admis à pratiquer à charge de l'assurance-maladie obligatoire
-avant le 4 juillet 2002 ;
-b. ils pallient à l'insuffisance de la couverture des besoins de la population dans une région et/ou dans une
-spécialité donnée ; dans ce cas, l'autorisation de pratiquer à la charge de l'assurance-maladie obligatoire est
-limitée à la région et/ou à la spécialité en question ;
-c. ils remplacent un médecin-cadre qui a le droit d'exercer une activité indépendante dans un hôpital figurant
-sur la liste des hôpitaux admis à pratiquer à la charge de l'assurance obligatoire des soins.
-4
-Les institutions soumises à la limitation ne peuvent se prévaloir d’une exception que dans les cas suivants :
+Sont également admis sans limitation à pratiquer à charge de l'assurance-maladie obligatoire :
+a. les médecins exerçant à titre indépendant ou
+b. les médecins exerçant dans une institution de soins ambulatoires ou dans le domaine ambulatoire d'un hôpital
+à qui le département a confié l'exécution d'une tâche spécifique de santé publique ou un mandat portant sur tout ou
+partie de l'activité ambulatoire. Dans ce dernier cas, le mandat fait l'objet d'une convention précisant les
+engagements du médecin (a), de l'institution de soins ambulatoires ou de l'hôpital (b), notamment en termes de
+volume d'activité.
+Art. 4
+Exceptions particulières
+1
+Les fournisseurs de prestations ne peuvent se prévaloir d'une exception que dans l'un des deux cas suivants :
 a.
 b.
 
-le médecin appelé à exercer dans l’institution remplace un médecin engagé avant le 1 er mai 2009 ;
-les institutions pallient une insuffisance de la couverture des besoins de la population dans une région et/ou
+le médecin concerné remplace un médecin admis à pratiquer à charge de l'assurance-maladie, soit à titre
+individuel, soit dans une institution de soins ambulatoires ou dans un hôpital ;
+le médecin pallie à une insuffisance de la couverture des besoins de la population dans une région et/ou dans
+une spécialité donnée.
+
+Art. 5
+Transmission de la demande
+1
+Le fournisseur de prestations qui entend se prévaloir d'une exception au sens de l'article 4 s'adresse au Département de la
+santé et de l'action sociale (ci-après : le département) par l'intermédiaire du Service de la santé publique.
 
 832.05.1
 
-A. d'applic. OLAMal
+A.d'applic. OLAF
 
-dans une spécialité donnée ; dans ce cas, l’autorisation de pratiquer à la charge de l’assurance-maladie est
-limitée à la région et/ou à la spécialité en question. Elle est délivrée pour un nombre défini de médecins.
-b) Procédure
-Art. 4
-1
-Le fournisseur de prestations qui entend se prévaloir d'une exception au sens de l'article 3 s'adresse au Département de la
-santé et de l'action sociale (ci-après : le département).
-2
-
-Avant de se prononcer, le département peur requérir l'avis de l'association professionnelle de la spécialité concernée, de
-l'organisation cantonale des assureurs-maladie santésuisse Vaud (ci-après : santésuisse Vaud), des organisations de patients
-ou des fournisseurs de prestations actifs dans la ville ou la région où le fournisseur entend s'installer.
-3
-
-La décision du département est communiquée à l'intéressé, ainsi qu'à santésuisse Vaud et à la Société vaudoise de
-médecine.
-4
-
-Elle peut faire l'objet d'un recours auprès du Tribunal cantonal des assurances dans les trente jours suivant sa
-communication. Pour le surplus, la loi du 2 décembre 1959 sur le Tribunal des assurances Aest applicable.
-c) Emolument
-Art. 5
-1
-L'octroi d'une autorisation de pratiquer à la charge de l'assurance-maladie obligatoire donne lieu à la perception d'un
-émolument de CHF 560.-.
 Art. 6
-Expiration des admissions 1
+Instruction
 1
-Tout médecin qui entend pratiquer à la charge de l’assurance-maladie obligatoire doit faire usage de son admission à cet
-égard dans les douze mois dès sa délivrance. Si tel n’est pas le cas, cette admission sera déclarée caduque par le
-département. En ce qui concerne les institutions, le délai applicable est de six mois.
+Avant de se prononcer, le département peut requérir l'avis de l'association faîtière professionnelle concernée, de
+santésuisse et des organisations de patients ou de fournisseurs de prestations actifs dans la ville ou la région où le
+fournisseur de prestations entend pratiquer.
+Art. 7
+Décision
+1
+La décision du département est communiquée au demandeur, ainsi qu'à santésuisse et à l'association faîtière concernée.
 2
 
-L'alinéa 1 s'applique également aux médecins admis moins de douze mois avant l'entrée en vigueur du présent arrêté.
+Le département peut assortir l'admission à pratiquer de conditions, en particulier la limiter à une région ou à une
+spécialité.
+3
+
+La décision peut faire l'objet d'un recours auprès du Tribunal cantonal dans les trente jours suivant la communication.
+Pour le surplus, la loi du 28 octobre 2008 sur la procédure administrative As'applique.
+Art. 8
+Emolument
+1
+L'octroi d'une autorisation de pratiquer à charge de l'assurance-maladie obligatoire donne lieu à la perception d'un
+émolument de CHF 560.–.
+Art. 9
+Devoir d'information
+1
+Les hôpitaux doivent annoncer au Service de la santé publique, dans les 60 jours à compter de l'entrée en vigueur du
+présent arrêté, les médecins exerçant dans le domaine ambulatoire des hôpitaux, leur période d'emploi, la spécialité dans
+laquelle ils exercent, ainsi que le taux d'activité consacré par ces médecins au domaine ambulatoire.
+2
+
+Toute modification du nombre de médecins exerçant dans une institution de soins ambulatoires ou dans le domaine
+ambulatoire des hôpitaux ainsi que toute modification relative à leur période d'emploi, leur spécialité ou leur taux d'activité,
+doit être annoncée dans le délai d'un mois au Service de la santé publique.
+3
+
+Le département est habilité à solliciter toute autre information utile auprès des institutions de soins ambulatoires et des
+hôpitaux.
+Art. 10
+Expiration des admissions
+1
+L'admission est caduque lorsque le fournisseur de prestations n'en fait pas usage dans un délai de douze mois après sa
+délivrance en pratiquant à la charge de l'assurance obligatoire des soins.
+2
+
+L'alinéa 1 s'applique également aux fournisseurs admis moins de douze mois avant l'entrée en vigueur du présent arrêté.
 
 3
 
-Fait usage de son admission à pratiquer à charge de l’assurance-maladie obligatoire au sens du présent arrêté, le
-fournisseur de prestations qui dispose d’un numéro de registre du code créancier auprès de l’organisation faîtière des
-assureurs-maladie santésuisse en vigueur à l’échéance du délai fixé à l’alinéa premier.
+Fait usage de son admission à pratiquer à charge de l'assurance-maladie obligatoire au sens du présent arrêté, le
+fournisseur de prestations qui dispose d'un numéro de registre du code créancier auprès des assureurs-maladie en vigueur à
+l'échéance du délai fixé. Pour les hôpitaux et les institutions de soins ambulatoires, il incombe à ces derniers de démontrer
+que cette condition est satisfaite.
 4
 
 Tout fournisseur de prestations peut demander une prolongation du délai fixé aux alinéas 1 et 2. La demande doit être
-formulée par écrit et motivée. Le département n’accorde la prolongation que si elle se fonde sur de justes motifs.
+formulée par écrit et motivée. Le département n'accorde la prolongation que si elle est fondée sur de justes motifs.
 5
 
 Les décisions rendues par le département en application du présent article peuvent faire l'objet d'un recours selon les
-modalités prévues à l'article 4, alinéa 4.
-Art. 7
-Disposition transitoire
+modalités prévues à l'article 7, alinéa 3 du présent arrêté.
+Art. 11
+Abrogation
 1
-Dès le 1er janvier 2009, la Cour des assurances sociales du Tribunal cantonal sera compétente pour connaître des recours
-prévus aux articles 4, alinéa 4 et 6, alinéa 5 du présent arrêté.
-Art. 8
-Exécution et entrée en vigueur
+L'arrêté d'application du 2 juillet 2008 de l'ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs
+de prestations à pratiquer à la charge de l'assurance-maladie obligatoire est abrogé.
+Art. 12
+Entrée en vigueur
 1
-Le département est chargé de l'exécution du présent arrêté qui entre en vigueur le 4 juillet 2008 et échoit au plus tard
-le 31 décembre 2009.
-
-Tableau des modifications ( AVOLAMal )
+Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er
+janvier 2010.
 
 832.05.1
+
+Tableau des modifications ( AVOLAF )
 
 en vigueur
-Etat au 01.05.2009
+Etat au 01.01.2010
 
-Arrêté d'application de l'ordonnance du 3 juillet 2002 sur la
-limitation de l'admission des fournisseurs de prestations à pratiquer
-à la charge de l'assurance-maladie obligatoire (AVOLAMal )
+Arrêté sur la limitation de l'admission des fournisseurs de
+prestations à pratiquer à la charge de l'assurance-maladie
+obligatoire (AVOLAF)
+du 16.12.2009
 
-832.05.1-01
+(RA/FAO 08.01.2010)
 
-du 02.07.2008
+ev le 01.01.2010
 
-(RA/FAO 08.07.2008)
-
-ev le 04.07.2008
-
-(RA/FAO 08.07.2008)
-
-modif. en
-
-(RA/FAO 05.06.2009)
-
-ev le 01.05.2009
-
-(RA/FAO 05.06.2009)
-
-bloc le 27.05.2009
-Actes liés
-Art.
-3
-3
-6
-
-Alinéa(s)
-1,3
-4
-1,3,4
-
-En vigueur le
-
-Etat
-Modification
-Introduction
-Modification
-
-historique
-historique
-historique
+(RA/FAO 08.01.2010)
 
 832.05.1
 
-Tableau des commentaires (AVOLAMal )
+Tableau des commentaires (AVOLAF)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Arrêté d'application de l'ordonnance du 3 juillet 2002 sur la limitation de
-l'admission des fournisseurs de prestations à pratiquer à la charge de
-l'assurance-maladie obligatoire (AVOLAMal )
-du 02.07.2008
+Arrêté sur la limitation de l'admission des fournisseurs de prestations à
+pratiquer à la charge de l'assurance-maladie obligatoire (AVOLAF)
+du 16.12.2009
 Préambule
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 Comm. B : Ordonnance du 03.07.2002 sur la limitation de l’admission des fournisseurs de prestations à
 pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
 
-Art. 3
+Art. 2
 
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Ordonnance du 03.07.2002 sur la limitation de l’admission des fournisseurs de prestations à
+pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
 
-Art. 4
+Art. 7
 
 lien vers article
 
-Comm. A : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
