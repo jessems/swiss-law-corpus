@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20081201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° dicembre 2008)
+del 4 aprile 2007 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -676,13 +676,12 @@ esenti
 
 Ortaggi, freschi o congelati:
 – per sorta, sino a 20 kg per persona
-– quantità eccedente 20 kg
 
 esenti
-3.70 il kg
 
-Aggiornato dal n. III dell’O del DFF del 3 mar. 2008 (RU 2008 693) e n. I dell’O del DFF
-del 26 nov. 2008, in vigore dal 1° dic. 2008 (RU 2008 5731).
+Aggiornato dal n. III dell'O del DFF del 3 mar. 2008 (RU 2008 693), dai n. I delle O del
+DFF del 26 nov. 2008 (RU 2008 5731) e del 6 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5559).
 
 631.011
 
@@ -692,6 +691,13 @@ Gruppo
 tariffale
 
 Designazione della merce
+
+Aliquota forfetaria
+(franchi)
+
+– quantità eccedente 20 kg
+
+3.70 il kg
 
 8
 
@@ -744,9 +750,6 @@ esenti
 
 13
 
-Aliquota forfetaria
-(franchi)
-
 Vini di uve fresche:
 – vini spumanti
 – vini naturali rossi e bianchi
@@ -794,24 +797,28 @@ di distillazione:
 Manufatti di tabacco:
 – sigari
 – sigarette
-– tabacco trinciato
 
-15.— il kg
+18.— il kg
 148.90 il kg
-11.— il kg
 11
 
 631.011
 
-Ordinamento generale
-
 Gruppo
 tariffale
+
+Ordinamento generale
 
 Designazione della merce
 
 Aliquota forfetaria
 (franchi)
+
+– tabacco trinciato fine (tabacco per sigarette)
+– tabacco trinciato (tabacco da pipa)
+
+69.— il kg
+14.— il kg
 
 18
 
