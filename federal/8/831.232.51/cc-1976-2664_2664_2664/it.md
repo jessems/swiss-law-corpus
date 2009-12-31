@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’assicurazione per l’invalidità
 831.232.51
 
 (OMAI)1
-del 29 novembre 1976 (Stato 1° gennaio 2008)
+del 29 novembre 1976 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 14 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per
@@ -243,6 +243,12 @@ Diritto alla rifusione delle spese cagionate da servizi di terzi
 
 comprovate e causate da servizi speciali di terze persone, di cui necessita al posto di
 mezzi ausiliari, per
+
+15
+16
+
+4
+
 a.
 
 recarsi al lavoro;
@@ -256,14 +262,6 @@ c.
 acquisire particolari attitudini che permettono di mantenere i contatti con il
 proprio ambiente.16
 
-2 Il rimborso mensile non può superare né l’importo del reddito mensile dell’attività
-lucrativa svolta dell’assicurato, né quello pari a una volta e mezzo l’importo minimo
-della rendita ordinaria di vecchiaia.17
-15
-16
-
-4
-
 Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6039).
 Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986
@@ -272,6 +270,10 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° 
 Consegna di mezzi ausiliari
 
 831.232.51
+
+2 Il rimborso mensile non può superare né l’importo del reddito mensile dell’attività
+lucrativa svolta dell’assicurato, né quello pari a una volta e mezzo l’importo minimo
+della rendita ordinaria di vecchiaia.17
 
 Sezione 4: Disposizione finale
 Art. 10
@@ -349,7 +351,7 @@ Ortesi cervicali
 
 3
 
-...
+…
 
 20
 
@@ -359,8 +361,9 @@ Aggiornato giusta dai n. I delle O del DFI del 21 set. 1982 (RU 1982 1931), del
 2 ago. 1983 (RU 1983 1165), del 13 nov. 1985 (RU 1985 2010), del 24 nov. 1988
 (RU 1988 2236), del 9 ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), il n. II
 dell’O del DFI del 19 dic. 1996 (RU 1997 563), il n. I dell’O del DFI del 16 dic. 1999
-(RU 2000 616), del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069) e dal
-n. II dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039)
+(RU 2000 616), del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal
+n. II dell’O del DFI del 22 nov. 2007 (RU 2007 6039) e dal n. I dell’O del DFI del
+24 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6555).
 
 Consegna di mezzi ausiliari
 
@@ -441,11 +444,12 @@ Assicurazione per l’invalidità
 Apparecchi acustici in caso d’ipoacusia
 se, grazie a questo apparecchio, l’acutezza uditiva può essere migliorata
 considerevolmente e l’assicurato può comunicare più facilmente con
-l’ambiente circostante. Consegna in prestito. Rimborso secondo la convenzione tariffale conclusa con lo «Schweizerischer Fachverband der
-Hörgeräteakustik» e lo «Hörzentralen-Verband der Schweiz»
-(AKUSTIKA/HZV). Sussidio per le batterie: 90 franchi l’anno per apparecchi monoauricolari e 180 franchi l’anno per apparecchi biauricolari. Sussidio
-per le batterie per impianti cocleari e impianti FM: 485 franchi l’anno o, se
-documentate, le spese effettive fino ad un importo di 970 franchi l’anno.
+l’ambiente circostante. Consegna in prestito. Rimborso secondo la convenzione tariffale conclusa con lo «Schweizerischer Fachverband der Hörgeräteakustik» e lo «Hörzentralen-Verband der Schweiz»
+(AKUSTIKA/HZV). Sussidio per le batterie: 60 franchi l’anno per
+apparecchi monoauricolari e 120 franchi l’anno per apparecchi biauricolari.
+Sussidio per le batterie per impianti cocleari: 485 franchi l’anno o,
+se documentate, le spese effettive fino ad un importo di 970 franchi l’anno.
+Sussidio per le batterie per impianti FM: 60 franchi l’anno.
 
 5.08
 
@@ -453,7 +457,7 @@ Apparecchi ortofonici dopo laringectomia
 
 6
 
-...
+…
 
 7
 
@@ -469,7 +473,7 @@ sanitari d’integrazione.
 
 8
 
-...
+…
 
 9
 
@@ -652,6 +656,15 @@ abitazioni.
 Se, anziché una carrozzella cingolata, viene installato un elevatore per scale,
 il sussidio massimo ammonta a 8000 franchi. In questo caso le spese di
 riparazione non sono rimborsate dall’AI. Consegna in prestito.
+14.06 Cani d’accompagnamento per disabili motori
+se è comprovato che l’assicurato sa occuparsi di un cane d’accompagnamento e grazie a quest’ultimo può vivere a casa sua in modo più autonomo.
+Vi hanno diritto soltanto gli adulti disabili motori che ricevono un assegno
+per grandi invalidi di grado medio o elevato. Al momento della consegna
+del cane d’accompagnamento l’assicurazione versa un sussidio forfetario
+di 15 500 franchi, suddiviso nel modo seguente: 12 500 franchi per
+l’acquisto del cane d’accompagnamento e 3000 franchi per le spese
+per il cibo e il veterinario. La prestazione dell’assicurazione può essere
+richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane.
 
 15
 
@@ -670,6 +683,13 @@ al suo uso. Consegna in prestito.
 se l’assicurato, affetto da paralisi, non può leggere libri da solo e necessita di
 un tale apparecchio per riprodurre la documentazione sonora registrata.
 Il sussidio massimo ammonta a 200 franchi. Consegna in prestito.
+
+12
+
+Consegna di mezzi ausiliari
+
+831.232.51
+
 15.04 Volta pagine
 per gli assicurati che adempiono le condizioni di cui al n. 15.03 e
 abbiso-gnano di un tale apparecchio al posto di un magnetofono. Consegna
@@ -680,12 +700,6 @@ ospedale né in un istituto specializzato per malati cronici, può stabilire
 contatti con l’ambiente solo grazie a un tale dispositivo o se questo gli
 permette di spostarsi in modo autonomo nell’abitazione con la carrozzella
 con motore elettrico. Consegna in prestito.
-12
-
-Consegna di mezzi ausiliari
-
-831.232.51
-
 15.06 Apparecchi telefonici scriventi e videofoni
 se una persona gravemente audiolesa, sorda o che soffre di gravi difficoltà di
 eloquio non può altrimenti stabilire i necessari contatti con l’ambiente, o non

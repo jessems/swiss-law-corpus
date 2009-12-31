@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’assurance-invalidité
 831.232.51
 
 (OMAI1)
-du 29 novembre 1976 (Etat le 1er janvier 2008)
+du 29 novembre 1976 (Etat le 1er janvier 2010)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 14 du règlement du 17 janvier 19612 sur l’assurance-invalidité (RAI),
@@ -89,9 +89,9 @@ Forme de la remise
 
 Art. 38
 
-1 Les moyens auxiliaires sont remis en propriété, à moins que la présente ordon-
+1 Les moyens auxiliaires sont remis en propriété, à moins que la présente ordonnan-
 
-nance n’en dispose autrement.
+ce n’en dispose autrement.
 2 Les moyens auxiliaires coûteux qui, par nature, pourraient servir à d’autres person-
 
 nes sont remis en prêt.
@@ -373,14 +373,15 @@ l’être qu’insuffisamment.
 
 Orthèses cervicales
 
-...
+…
 
 Mise à jour selon le ch. I des O du DFI du 21 sept. 1982 (RO 1982 1931), du 2 août 1983
 (RO 1983 1165), du 13 nov. 1985 (RO 1985 2010), du 24 nov. 1988 (RO 1988 2236),
 du 9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O du DFI
 du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du
-18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069) et le ch. II de l’O du DFI
-du 22 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6039).
+18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
+du 22 nov. 2007 (RO 2007 6039) et le ch. I de l'O du DFI du 24 nov. 2009, en vigueur
+depuis le 1er janv. 2010 (RO 2009 6555).
 
 Remise de moyens auxiliaires
 
@@ -403,12 +404,11 @@ s’élève à 70 francs par année civile.
 
 4.02
 
+4.03
+
 Retouches orthopédiques coûteuses/éléments orthopédiques coûteux
 incorporés aux chaussures de confection ou aux chaussures orthopédiques
 spéciales
-
-4.03
-
 Chaussures orthopédiques spéciales:
 l’assuré doit participer aux frais à raison de 70 francs jusqu’à l’âge de
 douze ans et de 120 francs dès l’âge de douze ans. En cas de réparation, la
@@ -441,11 +441,11 @@ Epithèses faciales
 
 5.03
 
-...
+…
 
 5.04
 
-...
+…
 
 5.05*
 
@@ -466,16 +466,15 @@ contribution annuelle maximale: 1500 francs.
 
 Assurance-invalidité
 
-Appareils acoustiques en cas de déficience de l’ouïe,
-lorsqu’un tel appareil améliore notablement la capacité auditive et les
-possibilités de communication de l’assuré avec son entourage. La remise a
-lieu sous forme de prêt. Remboursement selon convention tarifaire avec
-l’Union Suisse des fabricants, grossistes et détaillants d’appareils acoustiques et le «Hörzentralen-Verband der Schweiz» (AKUSTIKA/HZV).
-Contribution à l’achat de piles: par année civile, 90 francs pour correction
-monaurale et 180 francs pour correction binaurale. Contribution à l’achat
-de piles pour implants cochléaires et dispositifs FM: par année civile,
-485 francs ou, sur présentation d’un justificatif, les frais effectifs jusqu’à
-970 francs au plus..
+Appareils acoustiques en cas de déficience de l’ouïe
+lorsqu’un tel appareil améliore notablement la capacité auditive et les possibilités de communication de l’assuré avec son entourage. La remise a lieu
+sous forme de prêt. Remboursement selon convention tarifaire avec l’Association suisse des audioprothésistes et le «Hörzentralen-Verband der
+Schweiz» (AKUSTIKA/HZV). Contribution à l’achat de piles: par année
+civile, 60 francs pour correction monaurale et 120 francs pour correction
+binaurale. Contribution à l’acquisition de piles pour implants cochléaires:
+par année civile, 485 francs ou, sur présentation d’un justificatif, les frais
+effectifs jusqu’à 970 francs au plus. Contribution à l’achat de piles pour les
+dispositifs FM: 60 francs par année civile.
 
 5.08
 
@@ -483,7 +482,7 @@ Appareils orthophoniques après opération du larynx
 
 6
 
-...
+…
 
 7
 
@@ -503,7 +502,7 @@ complément important de mesures médicales de réadaptation.
 
 8
 
-...
+…
 
 9
 
@@ -552,7 +551,7 @@ l’indemnité d’amortissement annuelle s’élève à 750 francs.
 
 10.03*
 
-...
+…
 
 10.04*
 
@@ -588,7 +587,7 @@ présentation des justificatifs correspondants.
 
 11.03
 
-...
+…
 
 11.04
 
@@ -628,11 +627,11 @@ capacité visuelle.
 
 11.08
 
-...
+…
 
 11.09
 
-...
+…
 
 12
 12.01
@@ -703,11 +702,11 @@ lieu sous forme de prêt.
 
 13.06*
 
-...
+…
 
 13.07*
 
-...
+…
 
 14
 
@@ -733,8 +732,8 @@ accessoires)
 pour l’utilisation au domicile privé des assurés qui en dépendent pour se
 coucher et se lever. La remise a lieu sous forme de prêt. Les assurés
 durablement grabataires sont exclus de ce droit.
-Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs. La
-contribution aux frais de livraison du lit électrique s’élève à 250 francs.
+Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs.
+La contribution aux frais de livraison du lit électrique s’élève à 250 francs.
 
 11
 
@@ -764,6 +763,19 @@ permettant de monter et descendre des escaliers, la contribution maximale
 s’élève à 8000 francs. Dans ce cas, les frais de réparation ne sont pas
 remboursés. La remise a lieu sous forme de prêt.
 
+14.06
+
+Chiens d’assistance pour handicapés moteurs,
+s’il est établi que l’assuré saura s’occuper d’un chien d’assistance et que,
+grâce à celui-ci, il sera capable de vivre à domicile de manière plus autonome. Le droit est limité aux adultes présentant un handicap moteur grave
+qui perçoivent une allocation pour impotent pour une importance moyenne
+ou grave. L’assurance verse, au moment de la remise du chien d’assistance,
+une contribution forfaitaire d’un montant de 15 500 francs, répartie de la
+manière suivante: 12 500 francs pour l’achat du chien d’assistance et
+3000 francs pour les frais de nourriture et de vétérinaire. La prestation de
+l’assurance peut être revendiquée au maximum tous les huit ans, mais une
+seule fois pour le même chien.
+
 15
 15.01
 
@@ -782,7 +794,13 @@ dépendent d’un tel appareil pour entretenir des contacts quotidiens avec
 leur entourage et qui disposent des facultés intellectuelles et motrices
 nécessaires à son utilisation. La remise a lieu sous forme de prêt.
 
+12
+
+Remise de moyens auxiliaires
+
 15.03
+
+831.232.51
 
 Appareils d’écoute pour supports sonores,
 lorsque la personne paralysée qui ne peut pas lire de livres de façon indépendante a réellement besoin d’un tel appareil pour écouter des textes
@@ -796,13 +814,7 @@ lorsque l’assuré remplissant les conditions fixées sous ch. 15.03 a besoin
 d’un tel appareil en lieu et place d’un magnétophone. La remise a lieu sous
 forme de prêt.
 
-12
-
-Remise de moyens auxiliaires
-
 15.05
-
-831.232.51
 
 Appareils de contrôle de l’environnement,
 lorsque l’assuré très gravement paralysé, qui n’est ni hospitalisé, ni placé
