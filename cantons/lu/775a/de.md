@@ -3,70 +3,40 @@ jurisdiction: "LU"
 number: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/59416/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/59418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11245"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-775a
-
-Titel
-
-Verordnung über den öffentlichen Verkehr
-
-Abkürzung
-
-öVV
-
-Datum
-
-20. Oktober 2009
-
-Inkrafttreten
-
-1. Januar 2010
-
-Fundstelle
-
-G 2009 309
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (138KB)
-
-SRL Nr. 775a
+Nr. 775a
 Verordnung
 über den öffentlichen Verkehr
-vom 20. Oktober 2009*
+vom 20. Oktober 2009* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 36 der Verordnung über die Personenbeförderungskonzession vom
 25. November 19981 sowie die §§ 9 Absatz 3, 10 Absatz 3, 14, 16 Absatz, 18 Absatz 2
-und 27 Absatz 3 des Gesetzes über den öffentlichen Verkehr vom 22. Juni 20092,
+und 27 Absatz 3 des Gesetzes über den öffentlichen Verkehr vom 22. Juni 2009 2,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
 I. Verkehrsverbund Luzern
 §1
+
 Aufgaben
 Der Verkehrsverbund Luzern ist in Ergänzung zu den im Gesetz genannten Aufgaben
 zuständig
 a. für das Marketing,
 b. für die Führung der Kasse des Tarifverbundes.
+
 §2
 
 Verbundrat
-
-1
-
 Der Verbundrat besteht aus sieben Mitgliedern, wovon drei Mitglieder den Kanton und
 vier Mitglieder die Gemeinden vertreten.
+1
+
 2
 
 Das Präsidium übt ein den Kanton vertretendes Mitglied aus.
@@ -74,6 +44,7 @@ Das Präsidium übt ein den Kanton vertretendes Mitglied aus.
 3
 
 Die Mitglieder des Verbundrates dürfen nicht dem Verwaltungsrat eines Transportunternehmens im Sinn von § 3 Unterabsatz d des Gesetzes über den öffentlichen Verkehr
+
 * G 2009 309; Abkürzung öVV
 1
 SR 744.11
@@ -99,7 +70,6 @@ regelmässig sowie auf Verlangen Bericht.
 1
 
 Revisionsstelle
-
 Revisionsstelle des Verkehrsverbundes ist die Finanzkontrolle des Kantons Luzern.
 
 2
@@ -107,6 +77,7 @@ Revisionsstelle des Verkehrsverbundes ist die Finanzkontrolle des Kantons Luzern
 Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen
 Anforderungen entsprechen. Der Verbundrat und die Geschäftsleitung des Verkehrsverbundes übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen die benötigten Auskünfte, auf Verlangen auch schriftlich.
 3
+
 Die Revisionsstelle erstattet dem Regierungsrat Bericht über die Prüfung der Jahresrechnung und die Einhaltung der gesetzlichen Vorschriften. Sie empfiehlt Abnahme mit
 oder ohne Einschränkungen oder Rückweisung der Jahresrechnung.
 
@@ -120,6 +91,9 @@ II. Angebotsstufen
 §5
 
 Grundsatz
+
+1
+
 Die Linien des öffentlichen Personenverkehrs werden den folgenden Angebotsstufen
 zugeordnet:
 a. Angebotsstufe 1: Grundversorgung in dünn besiedelten Gebieten mit geringer Nachfrage; Mindestangebot: vier Kurspaare pro Tag,
@@ -129,9 +103,7 @@ Stundentakt mit 18 Kurspaaren pro Tag,
 c. Angebotsstufe 3: sehr gutes Angebot, starke Marktstellung des öffentlichen Verkehrs; Mindestangebot: tagsüber in der Regel durchgehender Halbstundentakt mit
 Verdichtungsleistungen zu den Hauptverkehrszeiten,
 d. Angebotsstufe 4: flächendeckendes Angebot aufgrund starker Nachfrage in grossen
-und dicht besiedelten Gebieten, Entlastung des motorisierten Individualverkehrs, Si1
-
-3
+und dicht besiedelten Gebieten, Entlastung des motorisierten Individualverkehrs, Si3
 
 SRL Nr. 775. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -147,14 +119,12 @@ Massgebend sind die Fahrten nach Fahrplan auf den Linien des öffentlichen Perso
 §6
 
 Ausnahmen
-
 Vom Mindestangebot je Angebotsstufe gemäss § 5 kann im Einzelfall abgewichen werden, wenn die betrieblichen Rahmenbedingungen, die Nachfrage oder die Kostendeckung einer Linie dies rechtfertigen.
 
 III. Kostendeckung
 §7
 
 Berechnung des Kostendeckungsgrades
-
 Der Kostendeckungsgrad einer Linie des öffentlichen Personenverkehrs entspricht dem
 in Prozenten ausgedrückten Verhältnis des gesamten Ertrags (ohne Abgeltungen) zu den
 Vollkosten der Linie.
@@ -162,8 +132,8 @@ Vollkosten der Linie.
 §8
 
 Minimale Kostendeckungsgrade
-
 Die minimalen Kostendeckungsgrade werden wie folgt festgesetzt:
+
 Verkehrsmittel
 
 Bahn (Eisenbahn, Seilbahn,
@@ -171,8 +141,6 @@ Zahnradbahn)
 Bus (Autobus,
 Trolleybus)
 Schiff
-
-§9
 
 Angebotsstufe 1
 
@@ -202,12 +170,13 @@ Angebotsstufe 4
 35%
 50%
 
+§9
+
 Ausnahmen
-
-1
-
 Für Linien des öffentlichen Personenverkehrs, die ganzjährig von mehr als 100 Personen bewohnte und ausschliesslich mit dem öffentlichen Verkehr erreichbare Siedlungen
 erschliessen, gelten die minimalen Kostendeckungsgrade gemäss § 8 nicht.
+1
+
 2
 
 Die minimalen Kostendeckungsgrade gemäss § 8 dürfen während höchstens vier Jahren unterschritten werden,
@@ -236,7 +205,7 @@ b. wenn andere wichtige Gründe vorliegen.
 
 Soweit die Vorschriften des Bundes nichts anderes bestimmen, findet für das Vergabeverfahren sinngemäss das kantonale Beschaffungsrecht Anwendung. Insbesondere sind
 die Vergabegrundsätze gemäss § 4 des Gesetzes über die öffentlichen Beschaffungen
-vom 19. Oktober 19984 zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
+vom 19. Oktober 1998 4 zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
 3
 Nach Möglichkeit sind die Ausschreibung sowie die Erteilung, Erneuerung, Änderung
 oder Übertragung einer Konzession oder Bewilligung für die regelmässige und gewerbsmässige Personenbeförderung zeitlich und inhaltlich aufeinander abzustimmen.
@@ -249,11 +218,10 @@ volks- oder betriebswirtschaftliche Gründe dagegensprechen oder dies für eine 
 
 V. Personenbeförderungsbewilligungen
 § 12
-1
 
 Bewilligungs- und Aufsichtsbehörde
-
 Die im Reglement für den Verkehrsverbund Luzern bezeichnete Stelle bewilligt regelmässige und gewerbsmässige Personenbeförderungen im Binnenverkehr, soweit dafür
+1
 
 4
 
@@ -271,13 +239,13 @@ Der Verbundrat übt die Aufsicht aus. Insbesondere sorgt er oder die von ihm bez
 § 13
 
 Verfahren
-
-1
-
 Das Gesuch um Erteilung, Erneuerung, Änderung oder Übertragung der Bewilligung
 ist der im Reglement bezeichneten Stelle spätestens drei Monate vor der geplanten Aufnahme der zu bewilligenden Personenbeförderung dreifach in Papierform sowie digital
 einzureichen.
+1
+
 2
+
 Das Gesuch ist zu begründen und hat die für dessen Prüfung und Beurteilung notwendigen Angaben und Unterlagen zu enthalten. Es ist das vom Verkehrsverbund zur Verfügung gestellte Gesuchsformular zu verwenden.
 3
 
@@ -287,15 +255,16 @@ kann weitere Behörden und Organisationen anhören.
 § 14
 
 Entscheid
+Die im Reglement bezeichnete Stelle entscheidet über das Gesuch, sobald die Stellungnahmen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist.
 
 1
 
-Die im Reglement bezeichnete Stelle entscheidet über das Gesuch, sobald die Stellungnahmen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist.
 2
 
 Sie erhebt für die Entscheide Gebühren, die an die Verwaltungskosten des Verkehrsverbundes angerechnet werden. Für die Gebührenhöhe finden die Ansätze gemäss § 2
 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai
 19826 Anwendung.
+
 3
 
 Der Entscheid ist den am Verfahren Beteiligten sowie dem Bundesamt für Verkehr zuzustellen.
@@ -308,11 +277,9 @@ Erteilung, Erneuerung, Änderung und Übertragung der Bewilligung.
 1
 
 Dauer, Verzicht und Widerruf
-
 Die Bewilligung wird für höchstens zehn Jahre erteilt.
 
 2
-
 Will der Inhaber oder die Inhaberin der Bewilligung die Personenbeförderung während
 der Bewilligungsdauer aufgeben, ist der im Reglement für den Verkehrsverbund Luzern
 bezeichneten Stelle rechtzeitig ein Gesuch um Aufhebung der Bewilligung einzureichen.
@@ -341,27 +308,26 @@ VI. Kostenanteil Gemeinden
 § 17
 
 Haltestellenabfahrten
-Die Gewichtung der Haltestellenabfahrten gemäss § 27 Absatz 2a öVG wird aus einem
-Verkehrsmittelgewicht und einem Siedlungsgewicht errechnet.
+
 1
 
+Die Gewichtung der Haltestellenabfahrten gemäss § 27 Absatz 2a öVG wird aus einem
+Verkehrsmittelgewicht und einem Siedlungsgewicht errechnet.
 2
 
 Die Zahl der Haltestellenabfahrten wird jährlich nachgeführt.
 
 § 18
-
 Verkehrsmittelgewicht
-
 Das Verkehrsmittelgewicht wird wie folgt festgesetzt:
 Verkehrsmittel
-
-Verkehrsmittelgewicht
 
 Trolleybus
 Autobus
 Schiff
 Bahn (Eisenbahn, Seilbahn, Zahnradbahn)
+
+Verkehrsmittelgewicht
 
 Faktor 0,5
 Faktor 1
@@ -377,22 +343,22 @@ Arbeitsplätze im anrechenbaren Umkreis:
 
 Einwohnerzahl plus Anzahl Arbeitsplätze im anrechenbaren Umkreis
 
-Siedlungsgewicht
-
 bis 10
 11 bis 50
 51 bis 150
 über 150
+2
+
+Siedlungsgewicht
 
 Faktor 0,2
 Faktor 0,5
 Faktor 0,8
 Faktor 1
 
-2
-
 Der Radius des anrechenbaren Umkreises beträgt für Bushaltestellen 300 m, für alle
 anderen Haltestellen 1000 m.
+
 7
 
 SR 745.1
@@ -413,20 +379,18 @@ VII. Schlussbestimmungen
 § 20
 
 Aufhebung von Erlassen
-
 Folgende Erlasse werden aufgehoben:
-a. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 19968,
+a. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 1996 8,
 b. Verordnung über die Personenbeförderung vom 25. Februar 19979.
 
 § 21
 
 Änderung von Erlassen
-
-Folgende Erlasse werden gemäss Anhang10 geändert:
+Folgende Erlasse werden gemäss Anhang 10 geändert:
 a. Informatikverordnung vom 1. Juli 200811,
 b. Statistikverordnung vom 11. Dezember 200712,
 c. Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu
-den Departementen vom 6. Mai 200313,
+den Departementen vom 6. Mai 2003 13,
 d. Verordnung zum Datenschutzgesetz vom 26. Februar 199114,
 e. Strassenverordnung vom 19. Januar 199615.
 
@@ -434,7 +398,6 @@ e. Strassenverordnung vom 19. Januar 199615.
 
 G 1996 371 (SRL Nr. 775a)
 G 1997 84 (SRL Nr. 775b)
-10
 Die Erlassänderungen, die der Regierungsrat am 20. Oktober 2009 zusammen mit der Verordnung
 über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 21 einen Bestandteil dieser Verordnung.
 Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung
@@ -452,19 +415,18 @@ SRL Nr. 38b
 SRL Nr. 756
 9
 
-8
+10
 
-Nr. 775a
+8
 
 § 22
 
 Inkrafttreten
-
-1
-
 Die Verordnung tritt wie folgt in Kraft:
 a. § 2 am 1. November 2009,
 b. die übrigen Bestimmungen am 1. Januar 2010.
+1
+
 2
 
 Die Verordnung ist zu veröffentlichen.
@@ -473,3 +435,5 @@ Luzern, 20. Oktober 2009
 Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
+
+Nr. 775a
