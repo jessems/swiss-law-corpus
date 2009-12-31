@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/18743/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ a) die Verfassung und die Institutionen;
 b) die Sprachenpolitik;
 c) die Beziehungen zwischen den Kirchen und dem Staat;
 d) die politischen Rechte;
-e) die Gleichstellung von Frau und Mann und die Familie;
+e) …
 f) die Einbürgerungen;
 g) den Zivilstandsdienst;
 h) die Oberämter;
@@ -175,7 +175,7 @@ m) die Unterhaltsbeiträge;
 n) den Jugendschutz und die Einrichtungen zur Betreuung von Kindern
 im Vorschulalter;
 o) die Opferhilfe;
-p) …
+p) die Gleichstellung von Frau und Mann und die Familie;
 q) die Aufnahme und die Betreuung von Asylsuchenden und
 Flüchtlingen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
