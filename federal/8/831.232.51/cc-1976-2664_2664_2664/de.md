@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Invalidenversicherung
 831.232.51
 
 (HVI)1
-vom 29. November 1976 (Stand am 1. Januar 2008)
+vom 29. November 1976 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 14 der Verordnung vom 17. Januar 19612
@@ -105,7 +105,7 @@ c.
 
 die Mietkosten für ein gemietetes Hilfsmittel übernehmen.
 
-2 Die Höhe der Vergütungen sind im Anhang festgelegt.
+2 Die Höhe der Vergütungen ist im Anhang festgelegt.
 
 4
 5
@@ -140,7 +140,7 @@ Art. 4
 
 können leihweise abgegebene Hilfsmittel dem Versicherten zu weiterem Gebrauch
 überlassen werden, solange er sie zur Fortbewegung, zur Herstellung des Kontaktes
-mit der Umwelt oder zur Selbstsorge benötigt. ...11
+mit der Umwelt oder zur Selbstsorge benötigt. …11
 2 Dem Versicherten steht jederzeit das Recht zu, leihweise abgegebene Hilfsmittel
 
 zu einem angemessenen Kaufpreis als Eigentum zu erwerben.
@@ -237,10 +237,10 @@ Art. 9
 
 Anspruch auf Vergütung von Dienstleistungen
 
-1 Der Versicherte hat Anspruch auf Vergütung der ausgewiesenen invaliditätsbe-
+1 Der
 
-dingten Kosten für besondere Dienstleistungen, die von Dritten erbracht werden und
-anstelle eines Hilfsmittels notwendig sind, um
+Versicherte hat Anspruch auf Vergütung der ausgewiesenen invaliditätsbedingten Kosten für besondere Dienstleistungen, die von Dritten erbracht werden
+und anstelle eines Hilfsmittels notwendig sind, um
 a.
 
 den Arbeitsweg zu überwinden;
@@ -351,15 +351,15 @@ nicht oder nur ungenügend zu beeinflussen ist.
 
 Halsorthesen
 
-...
+…
 
 Bereinigt gemäss Ziff. I der V des EDI vom 21. Sept. 1982 (AS 1982 1931), vom
 2. Aug. 1983 (AS 1983 1165), vom 13. Nov. 1985 (AS 1985 2010), vom 24. Nov. 1988
 (AS 1988 2236), vom 9. Okt. 1992 (AS 1992 2406), vom 8. Jan. 1996 (AS 1996 768),
 Ziff. II der V des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vom
 16. Dez. 1999 (AS 2000 616), vom 18. Dez. 2000 (AS 2000 3085), vom 17. Nov. 2003
-(AS 2003 4069) und Ziff. II der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6039).
+(AS 2003 4069), Ziff. II der V des EDI vom 22. Nov. 2007 (AS 2007 6039) und Ziff. I
+der V des EDI vom 24. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6555).
 
 Abgabe von Hilfsmitteln
 
@@ -378,7 +378,8 @@ Fertigungskosten,
 sofern eine Versorgung gemäss der Ziffern 4.02–4.04 nicht möglich ist. Die
 Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
 12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
-Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro
+Kalenderjahr.
 
 4.02
 
@@ -390,7 +391,8 @@ Konfektionsschuhen oder orthopädischen Spezialschuhen
 Orthopädische Spezialschuhe
 Die Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
 12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
-Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro
+Kalenderjahr.
 
 4.04
 
@@ -415,11 +417,11 @@ Gesichtsepithesen
 
 5.03
 
-...
+…
 
 5.04
 
-...
+…
 
 5.05* Zahnprothesen,
 sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
@@ -428,29 +430,30 @@ sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen da
 Perücken:
 Jährlicher Höchstbeitrag: 1500 Franken.
 
-5.07
-
-Hörgeräte bei Schwerhörigkeit,
 7
 
 831.232.51
 
+5.07
+
 Invalidenversicherung
 
+Hörgeräte bei Schwerhörigkeit,
 sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
-und die versicherte Person sich wesentlich besser mit der Umwelt verständigen kann. Die Abgabe erfolgt leihweise. Vergütung gemäss Tarifvertrag mit dem Schweizerischen Fachverband der Hörgeräteakustik und
-dem Hörzentralen-Verband der Schweiz (AKUSTIKA/HZV). Beitrag für
-Batteriekosten: pro Kalenderjahr 90 Franken bei monauraler Versorgung
-und 180 Franken bei binauraler Versorgung. Beitrag für Batteriekosten bei
-Cochlea-Implantaten und FM-Anlagen: pro Kalenderjahr 485 Franken oder
-unter Beilage der Belege die effektiven Kosten bis höchstens 970 Franken.
+und die versicherte Person sich wesentlich besser mit der Umwelt verständigen kann. Die Abgabe erfolgt leihweise. Vergütung gemäss Tarifvertrag
+mit dem Schweizerischen Fachverband der Hörgeräteakustik und dem Hörzentralen-Verband der Schweiz (AKUSTIKA/HZV). Beitrag für Batteriekosten: pro Kalenderjahr 60 Franken bei monauraler Versorgung und
+120 Franken bei binauraler Versorgung. Beitrag für Batteriekosten bei
+Cochlea-Implantaten: pro Kalenderjahr 485 Franken oder unter Beilage
+der Belege die effektiven Kosten bis höchstens 970 Franken. Beitrag für
+Batteriekosten bei FM-Anlagen: pro Kalenderjahr 60 Franken.
+
 5.08
 
 Sprechhilfegeräte nach Kehlkopfoperationen
 
 6
 
-...
+…
 
 7
 
@@ -465,7 +468,7 @@ Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
 
 8
 
-...
+…
 
 9
 
@@ -504,7 +507,7 @@ Der jährliche Amortisationsbeitrag beträgt 480 Franken für zweirädrige und
 2500 Franken für drei- und vierrädrige Motorfahrräder.
 10.02* Kleinmotorräder und Motorräder:
 Der jährliche Amortisationsbeitrag beträgt 750 Franken.
-10.03* ...
+10.03* …
 10.04* Automobile:
 Der jährliche Amortisationsbeitrag beträgt 3000 Franken. Der Beitrag an
 einen automatischen Garagentoröffner beträgt 1500 Franken.
@@ -523,7 +526,7 @@ Der Beitrag an die Futterkosten beträgt pro Monat 150 Franken, der Beitrag
 an die Tierarztkosten 40 Franken. Übersteigen die Tierarztkosten
 480 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der
 entsprechenden Belege zurückerstattet.
-11.03 ...
+11.03 …
 11.04 Abspielgeräte für Tonträger:
 Für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
 gesprochener Literatur. Der Höchstbeitrag beträgt 200 Franken. Die Abgabe
@@ -548,8 +551,8 @@ erfolgt leihweise.
 11.07 Lupenbrillen, Ferngläser und Filtergläser,
 für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen
 können oder dadurch ihre visuelle Situation erheblich verbessert wird.
-11.08 ...
-11.09 ...
+11.08 …
+11.09 …
 
 12
 
@@ -634,6 +637,15 @@ verlassen können.
 Wird anstelle eines Treppenfahrstuhls ein Treppenlift eingebaut, so beträgt
 der Höchstbeitrag 8000 Franken. In diesem Fall besteht kein Anspruch auf
 Vergütung von Reparaturkosten. Die Abgabe erfolgt leihweise.
+14.06 Assistenzhund für körperbehinderte Personen,
+sofern die Eignung der versicherten Person als Assistenzhundhalterin
+erwiesen ist und sie dank dieser Hilfe eigenständiger zu Hause leben kann.
+Der Anspruch besteht nur für schwer körperbehinderte Erwachsene, die
+eine Entschädigung für eine Hilflosigkeit mittleren oder schweren Grades
+beziehen. Die Versicherung leistet zum Zeitpunkt der Abgabe des Assistenzhundes einen Pauschalbetrag von 15 500 Franken, der sich wie folgt
+zusammensetzt: 12 500 Franken für die Anschaffungskosten und
+3000 Franken für Futter- und Tierarztkosten. Die Leistung kann maximal
+alle acht Jahre eingefordert werden, für jeden Hund jedoch nur einmal.
 
 15
 
@@ -656,12 +668,6 @@ Literatur auf einen solchen Behelf angewiesen ist. Der Höchstbeitrag beträgt
 sofern eine versicherte Person, welche die Voraussetzungen von Ziffer 15.03
 erfüllt, ein solches Gerät anstelle eines Tonbandgerätes benötigt.
 Die Abgabe erfolgt leihweise.
-15.05 Umweltkontrollgeräte,
-sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
-oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
-nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
-sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
-leihweise.
 
 12
 
@@ -669,6 +675,12 @@ Abgabe von Hilfsmitteln
 
 831.232.51
 
+15.05 Umweltkontrollgeräte,
+sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
+oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
+nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
+sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
+leihweise.
 15.06 Schreibtelefone und Videophone,
 sofern es einer hochgradig schwerhörigen, gehörlosen oder schwer sprechbehinderten versicherten Person nicht möglich oder nicht zumutbar ist, die
 notwendigen Kontakte zur Umwelt auf anderem Wege herzustellen und sie
