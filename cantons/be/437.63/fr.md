@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.63"
 title: "Sportfondsverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/113250/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/113256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20938"
 format: "pdf"
 ---
@@ -292,8 +292,10 @@ sport et que la subvention à prélever sur ce fonds ou la dépense totale dépa
 Direction, une seule et même affaire est soumise au Conseil-exécutif.
 5 Les compétences du Conseil du Jura bernois en vertu de l'article 19 de la loi du 13 septembre 2004 sur
 
-le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le
-statut particulier, LStP) [RSB 102.1] sont réservées. [Introduit le 2. 11. 2005]
+le statut particulier du Jura bernois et sur la minorité francophone de l’arrondissement administratif de
+Biel/Bienne [Teneur du 14. 10. 2009] (loi sur le statut particulier, LStP) [RSB 102.1] sont réservées. [Introduit
+le 2. 11. 2005]
+
 Art. 19
 Gestion
 1 Le Fonds du sport est géré par l'Office de la population et des migrations.
@@ -305,8 +307,8 @@ Placement
 2 La fortune du Fonds du sport est rémunérée au taux d'intérêt sur compte courant de la Banque
 
 cantonale bernoise valable pour le canton de Berne, additionné de deux points de pourcentage. Tout solde
-négatif du Fonds donne lieu au versement d'intérêts passifs au taux d'intérêt sur compte courant de la
 
+négatif du Fonds donne lieu au versement d'intérêts passifs au taux d'intérêt sur compte courant de la
 Banque cantonale bernoise valable pour le canton de Berne.
 8. Dispositions transitoires et dispositions finales
 Art. 21
@@ -332,3 +334,6 @@ ROB 05–126; en vigueur dès le 1. 1. 2006
 2.11.2005 O
 ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010

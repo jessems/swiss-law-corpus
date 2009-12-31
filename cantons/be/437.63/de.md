@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.63"
 title: "Sportfondsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/113250/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/113256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20938"
 format: "pdf"
 ---
@@ -287,9 +287,8 @@ Sportfonds oder die Gesamtausgabe die Direktionskompetenz übersteigt.
 5 Vorbehalten bleiben die Befugnisse des Bernjurassischen Rats gemäss Artikel 19 des Gesetzes vom
 
 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige
-Minderheit des zweisprachigen Amtsbezirks Biel [Sonderstatutsgesetz, SStG]) [BSG 102.1]. [Eingefügt am
-2. 11. 2005]
-
+Minderheit des zweisprachigen Verwaltungskreises Biel/Bienne [Fassung vom 14. 10. 2009]
+[Sonderstatutsgesetz, SStG]) [BSG 102.1]. [Eingefügt am 2. 11. 2005]
 Art. 19
 Verwaltung
 1 Der Sportfonds wird durch das Amt für Migration und Personenstand verwaltet.
@@ -321,10 +320,12 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
-29102003 V
+29.10.2003 V
 BAG 03–103, in Kraft am 1. 1. 2004
 Änderungen
 2.11.2005 V
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 26.10.2005 V
 BAG 05–126, in Kraft am 1. 1. 2006
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
