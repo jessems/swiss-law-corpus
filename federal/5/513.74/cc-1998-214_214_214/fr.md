@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Ordonnance du 8 décembre 1997 réglant l'engagement de moyens militaires dans le cadre d'activités civiles et d'activités hors du service (OEMC)"
 short: "OEMC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,7 @@ Ordonnance
 réglant l’engagement de moyens militaires
 dans le cadre d’activités civiles et d’activités hors du service
 (OEMC)
-du 8 décembre 1997 (Etat le 28
-
-novembre 2006)
+du 8 décembre 1997 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -150,7 +148,7 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 (RO 2003 5093).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
-RS 510.213
+RS 513.75
 
 Engagement de moyens militaires dans le cadre d’activités civiles
 et d’activités hors du service
@@ -353,18 +351,25 @@ transports aériens, lequel planifie les interventions et les mène à bien.
 
 major de conduite de l’armée. Les crédits de vol sont octroyés par le commandant
 des Forces aériennes sur proposition du chef de l’Etat-major de conduite de l’armée.
-Art. 16
+Art. 1617
 
-Aide aux interventions de la police civile
+Aide aux autorités civiles
 
-1 Le commandant des Forces aériennes peut fournir des hélicoptères de l’armée ainsi
+1 Le commandement des Forces aériennes peut mettre à disposition des aéronefs et
 
-que des pilotes militaires pour les interventions de la police civile limitées dans le
-temps et pour la formation nécessaire. Les pilotes militaires ne sont pas investis des
-pouvoirs de police.
-2 Les organes de police adressent leur demande au Service fédéral de sécurité qui la
+des équipages militaires pour des engagements relevant de l’art. 181, al. 2, de la loi
+fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée (LSIA)18 et
+pour l’instruction correspondante. Les équipages ne sont pas investis de pouvoirs de
+police.
+2 L’Etat-major de conduite de l’armée statue sur les demandes visées à l’art. 181,
 
-transmet, accompagnée de sa proposition, au commandement des Forces aériennes.17
+al. 2, LSIA après entente avec le commandement des Forces aériennes. Les organes
+de police adressent leur demande au Service fédéral de sécurité; ce dernier la transmet, accompagnée de sa proposition, à l’Etat-major de conduite de l’armée. Les
+autres autorités civiles adressent leur demande directement à l’Etat-major de conduite de l’armée.
+3 Au demeurant, les dispositions de l’ordonnance du 16 décembre 2009 sur les
+
+systèmes d’information de l’armée19 s’appliquent à l’engagement de moyens de
+surveillance avec appui aérien.
 Art. 17
 
 Compétences, émoluments et charges
@@ -385,23 +390,23 @@ les autres interventions aériennes.
 
 engagements aériens impliquant la présence de pilotes militaires de carrière ou de
 milice. Cet émolument est prélevé par les Forces aériennes, conformément à
-l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS18. L’art. 10 est
-applicable pour la remise de matériel d’armée supplémentaire.19
-4 Le commandement des Forces aériennes décide si le requérant doit conclure un
-
-contrat d’assurance prévoyant une couverture spécifique.
-
+l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS20. L’art. 10 est
+applicable pour la remise de matériel d’armée supplémentaire.21
 16
 17
 18
 19
+20
+21
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
+Nouvelle teneur selon le ch. 1 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes
+d'information de l'armée, en vigueur depuis le 1er janv. 2010 (RS 510.911).
+RS 510.91
+RS 510.911
 RS 172.045.103
 Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
 en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
@@ -409,22 +414,26 @@ en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
 Engagement de moyens militaires dans le cadre d’activités civiles
 et d’activités hors du service
 
+513.74
+
+4 Le commandement des Forces aériennes décide si le requérant doit conclure un
+
+contrat d’assurance prévoyant une couverture spécifique.
+
 Section 5
 
 Dispositions finales
 
-Art. 1820
+Art. 1822
 
 Exécution
-
-513.74
 
 Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
 Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 novembre 199521 réglant l’engagement de moyens militaires
+L’ordonnance du 29 novembre 199523 réglant l’engagement de moyens militaires
 dans le cadre d’activités civiles et d’activités hors du service est abrogée.
 Art. 20
 
@@ -432,8 +441,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-20
-21
+22
+23
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
