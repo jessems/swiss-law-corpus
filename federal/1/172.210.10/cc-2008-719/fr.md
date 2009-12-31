@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de la Chancellerie fédérale
 172.210.10
 
 (Org ChF)
-du 29 octobre 2008 (Etat le 1er janvier 2009)
+du 29 octobre 2008 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -268,8 +268,8 @@ données la concernant.
 
 Art. 6
 
-Jurisprudence des autorités administratives de la Confédération et
-portail des autorités
+Publication de la Jurisprudence des autorités administratives de
+la Confédération et d’études, d’évaluations et de rapports externes5
 
 1 La Chancellerie fédérale publie, en collaboration avec les services concernés, les
 
@@ -277,13 +277,40 @@ textes relatifs au droit fédéral qui sont d’une importance fondamentale pour
 émanent notamment du Conseil fédéral, d’un département, de la Chancellerie fédérale ou d’une autre unité de l’administration fédérale (jurisprudence administrative
 des autorités fédérales, JAAC). Elle publie périodiquement la JAAC sous forme
 électronique.
-2 Elle peut mettre en ligne, à la disposition du public, l’ensemble des informations et
-des prestations offertes par les autorités fédérales, cantonales et communales, de
-même que par d’autres organisations qui accomplissent des tâches étatiques. La
-collaboration entre la Confédération et les cantons et la participation financière de
-ceux-ci sont réglées dans des conventions de droit public.
+2 Elle offre, de manière centralisée, une plate-forme sur laquelle peuvent être publiés
+
+des études, des évaluations et des rapports élaborés à l’extérieur de l’administration
+fédérale. La publication s’accompagne d’indications, notamment sur le donneur
+d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
+Elle a lieu de façon décentralisée et relève des départements et des offices. 6
+Art. 6a7
+
+Portail des autorités
+
+La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l’ensemble
+des informations et des prestations offertes par les autorités fédérales, cantonales et
+communales, de même que par d’autres organisations qui accomplissent des tâches
+étatiques. La collaboration entre la Confédération et les cantons et la participation
+financière de ceux-ci sont réglées dans des conventions de droit public.
+
+5
+6
+7
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+
+Organisation de la Chancellerie fédérale
 
 Art. 7
+
+172.210.10
 
 Autres compétences dans le domaine de l’information et
 de la communication
@@ -299,14 +326,7 @@ les Services du Parlement.
 5 Elle représente les intérêts des départements auprès de la bibliothèque du Parle-
 
 ment.
-
-4
-
-Organisation de la Chancellerie fédérale
-
 Art. 8
-
-172.210.10
 
 Légalisations
 
@@ -320,7 +340,7 @@ tâches publiques dans l’intérêt du pays tout entier;
 
 b.
 
-l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers5 et de l’arrêté fédéral du 27 avril 19726
+l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers8 et de l’arrêté fédéral du 27 avril 19729
 approuvant ladite convention.
 
 Art. 9
@@ -345,6 +365,18 @@ Art. 10
 1 Le Préposé à la protection des données et à la transparence (PFPDT) est rattaché
 
 administrativement à la Chancellerie fédérale.
+8
+9
+
+RS 0.172.030.4
+RO 1973 346
+
+5
+
+172.210.10
+
+Chancellerie fédérale et départements fédéraux
+
 2 L’organisation et les tâches du PFPDT sont régies par la législation sur la protec-
 
 tion des données.
@@ -357,23 +389,9 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale7 est
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale10 est
 abrogée.
-
-5
-6
-7
-
-RS 0.172.030.4
-RO 1973 346
-[RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7]
-
-5
-
-172.210.10
 Art. 12
-
-Chancellerie fédérale et départements fédéraux
 
 Modification du droit en vigueur
 
@@ -384,7 +402,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
+10
+
 6
+
+[RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7]
 
 Organisation de la Chancellerie fédérale
 
@@ -395,19 +417,19 @@ Annexe
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 17 novembre 2004 sur les publications officielles8
+1. Ordonnance du 17 novembre 2004 sur les publications officielles11
 Art. 16a
 …
 Art. 29, al. 3
 …
 
 2. Ordonnance du 10 septembre 1969 sur les frais et
-indemnités en procédure administrative9
+indemnités en procédure administrative12
 Art. 18
 …
 
 3. Ordonnance du 19 juin 1995 sur la traduction
-au sein de l’administration générale de la Confédération10
+au sein de l’administration générale de la Confédération13
 Titre précédant l’art. 12a
 …
 Art. 12a
@@ -415,9 +437,9 @@ Art. 12a
 Titre précédant l’art. 13
 …
 
-8
-9
-10
+11
+12
+13
 
 RS 170.512.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
