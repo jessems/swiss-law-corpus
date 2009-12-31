@@ -4,8 +4,8 @@ sr: "748.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/570"
 title: "Verordnung vom 17. August 2005 über die Flugplanvermittlung und die Koordination von Zeitnischen (Slots) auf Flughäfen"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20051001-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ auf Flughäfen
 748.131.2
 
 (Slotkoordinationsverordnung)
-vom 17. August 2005 (Stand am 6. September 2005)
+vom 17. August 2005 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 in Verbindung mit Artikel 3 Absatz 3 sowie auf
@@ -102,6 +102,11 @@ Koordinationspflichten
 1 Auf den vollständig koordinierten Flughäfen in der Schweiz bestehen folgende
 
 Koordinationspflichten:
+
+4
+
+2
+
 a.
 
 Die Luftfahrtunternehmen müssen alle beabsichtigten Starts und Landungen
@@ -116,24 +121,19 @@ c.
 Die Luftfahrtunternehmen müssen dem Koordinator diejenigen Slots, die sie
 nicht für Flüge im Linien- und Nichtlinienverkehr benützen wollen, unverzüglich zurückgeben.
 
-2 Die Zuweisung von Slots verleiht einem Luftfahrtunternehmen auf einem vollstän-
-
-dig koordinierten Flughafen zu bestimmten Daten und Uhrzeiten für die Dauer der
-Erlaubnis das Recht auf Zugang und Nutzung der Flughafeneinrichtungen zum
-Landen und Starten.
-
-4
-
-2
-
 Die Liste der koordinierten und der vollständig koordinierten Flughäfen kann beim BAZL
 eingesehen werden (www.aviation.admin.ch).
 
 Slotkoordinationsverordnung
 
-Art. 6
-
 748.131.2
+
+2 Die Zuweisung von Slots verleiht einem Luftfahrtunternehmen auf einem vollstän-
+
+dig koordinierten Flughafen zu bestimmten Daten und Uhrzeiten für die Dauer der
+Erlaubnis das Recht auf Zugang und Nutzung der Flughafeneinrichtungen zum
+Landen und Starten.
+Art. 6
 
 Entgelt
 
@@ -178,7 +178,17 @@ Art. 9
 Haftung des Bundes
 
 Der Bund haftet für die Tätigkeit des Koordinators nach Massgabe des Verantwortlichkeitsgesetzes vom 14. März 19585.
+
+5
+
+SR 170.32
+
+3
+
+748.131.2
 Art. 10
+
+Luftfahrt
 
 Änderung bisherigen Rechts
 
@@ -193,17 +203,15 @@ Inkrafttreten und Geltungsdauer
 2 Sie gilt bis zum Inkrafttreten einer entsprechenden gesetzlichen Regelung in der
 
 Luftfahrtgesetzgebung, längstens aber bis zum 31. Dezember 2009.
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
 
-5
+gert.7
+
 6
-
-SR 170.32
-SR 748.01
-
-3
-
-748.131.2
+7
 
 4
 
-Luftfahrt
+SR 748.01
+Eingefügt durch Ziff. I der V vom 16. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 7089).

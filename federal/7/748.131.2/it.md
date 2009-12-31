@@ -4,8 +4,8 @@ sr: "748.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/570"
 title: "Ordinanza del 17 agosto 2005 concernente la facilitazione degli orari e il coordinamento delle bande orarie negli aeroporti"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20051001-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ delle bande orarie negli aeroporti
 748.131.2
 
 (Ordinanza sul coordinamento delle bande orarie)
-del 17 agosto 2005 (Stato 6 settembre 2005)
+del 17 agosto 2005 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero;
 visti l’articolo 36 capoverso 1 in relazione con l’articolo 3 capoverso 3 nonché gli
@@ -137,7 +137,7 @@ da lui sostenuti.
 
 2
 
-Coordinamento delle bande orarie
+Ordinanza sul coordinamento delle bande orarie
 
 Art. 7
 
@@ -184,12 +184,15 @@ Entrata in vigore
 2 Si applica sino all’entrata in vigore di una corrispondente normativa legale nella
 
 legislazione sulla navigazione aerea, ma al più tardi sino al 31 dicembre 2009.
+3 La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.7
 
 5
 6
+7
 
 RS 170.32
 RS 748.01
+Introdotto dal n. I dell'O del 16 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 7089).
 
 3
 
