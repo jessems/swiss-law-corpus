@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107701/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -252,10 +252,10 @@ l’article 10c, alinéa 1 LC, sont soumises à l’octroi d’un permis de cons
 III. Compétence
 Art. 8
 Principe
-1 Sont compétents pour l'octroi du permis de construire le préfet ou la préfète du district dans lequel est
+1 Sont compétents pour l'octroi du permis de construire le préfet ou la préfète de l’arrondissement
 
-prévue la réalisation du projet, ou les communes selon l'article 33 de la loi sur les constructions [RSB
-721.0].
+administratif [Teneur du 28. 3. 2006] dans lequel est prévue la réalisation du projet, ou les communes selon
+l'article 33 de la loi sur les constructions [RSB 721.0].
 
 2 Les projets portant sur l'hôtellerie et la restauration ou propres à la commune sont toujours du ressort du
 
@@ -1337,6 +1337,9 @@ du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 fév
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
+28.3.2006 D
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
+(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 4.6.2008 D
 ROB 08–132; en vigueur dès le 1. 1. 2009
 28.1.2009 D
