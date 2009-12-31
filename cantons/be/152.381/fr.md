@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.381"
 title: "Verordnung über die Sprachenregelung in der Gerichts- und Justizverwaltung des Amtsbezirks Biel"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/126404/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22611"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur l'usage des langues dans l'administration de la justice et des
 tribunaux du district de Bienne
 Le Conseil-exécutif du canton de Berne,
 vu les articles 40 et 50, lettre f de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de
-l'administration [RSB 152.01] (loi d'organisation, LOCA),
+l'administration (loi d'organisation, LOCA) [RSB 152.01],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 Article premier
@@ -33,21 +33,24 @@ pour les procédures émanant du district de Bienne.
 déterminée de la façon suivante:
 a
 
-b
-c
-
 dans les affaires civiles, la langue utilisée est la langue maternelle de la partie défenderesse ou
 de la personne requise. Si la partie défenderesse est constituée de plusieurs personnes, la
 langue déterminante est celle de la majorité de ces dernières;
+
+b
+
 dans les affaires de poursuite et de faillite, la langue utilisée est la langue maternelle du débiteur
 ou de la débitrice;
+
+c
+
 dans les affaires pénales, la langue utilisée est la langue maternelle des personnes inculpées,
 des principales personnes inculpées ou de la majorité de ces dernières.
 
-3 Toute partie n'étant ni de langue maternelle française, ni de langue maternelle allemande, mais ayant fait
+3 Toute partie n'étant ni de langue maternelle française, ni de langue maternelle allemande, mais ayant
 
-sa scolarité dans l'une de ces deux langues ou l'ayant adoptée comme deuxième langue est considérée
-comme francophone ou germanophone.
+fait sa scolarité dans l'une de ces deux langues ou l'ayant adoptée comme deuxième langue est
+considérée comme francophone ou germanophone.
 4 D'entente avec toutes les personnes participant à la procédure, le tribunal peut déterminer autrement la
 
 langue de la procédure.
@@ -60,9 +63,9 @@ les citations et les ordonnances sont notifiées aux parties dans les deux langu
 les personnes appelées à fournir des renseignements et les témoins sont entendus en français ou en
 allemand conformément à leurs souhaits; leurs déclarations sont traduites par le tribunal si une partie le
 requiert.
-7 Si une partie en fait la demande, le jugement clôturant une procédure émanant du district de Bienne sera
+7 Si une partie en fait la demande, le jugement clôturant une procédure émanant du district de Bienne
 
-résumé dans l'autre langue judiciaire immédiatement après le prononcé oral.
+sera résumé dans l'autre langue judiciaire immédiatement après le prononcé oral.
 Art. 3
 Service de juges d'instruction
 1 Les langues judiciaires au sein du service régional de juges d'instruction I du Jura bernois-Seeland sont
@@ -72,6 +75,7 @@ le français et l'allemand pour les procédures émanant du district de Bienne.
 
 maternelle des personnes inculpées, des principales personnes inculpées ou de la majorité de ces
 dernières.
+
 3 Toute personne inculpée n'étant ni de langue maternelle française, ni de langue maternelle allemande,
 
 mais ayant fait sa scolarité dans l'une de ces deux langues ou l'ayant adoptée comme deuxième langue
@@ -87,24 +91,25 @@ allemand conformément à leurs souhaits; leurs déclarations sont traduites par
 d'instruction si une partie le requiert.
 Art. 4
 Registre foncier
-Au sein du bureau d'arrondissement du registre foncier de Bienne-Nidau, les inscriptions concernant le
+Au sein du bureau du registre foncier du Seeland [Teneur du 14. 10. 2009] , les inscriptions concernant le
 district de Bienne s'effectuent et sont publiées en français ou en allemand suivant la langue utilisée dans la
 réquisition d'inscription ou la pièce justificative.
 Art. 5
 Registre du commerce
-Au sein de l'Office régional du registre du commerce du Jura bernois-Seeland, les inscriptions concernant
-le district de Bienne s'effectuent et sont publiées en français ou en allemand suivant la langue utilisée
-dans la réquisition d'inscription ou dans l'acte.
+Au sein de l’Office du registre du commerce du canton de Berne [Teneur du 14. 10. 2009] , les inscriptions
+concernant le district de Bienne s'effectuent et sont publiées en français ou en allemand suivant la langue
+utilisée dans la réquisition d'inscription ou dans l'acte.
 Art. 6
-Office régional des poursuites et des faillites
-1 Les réquisitions et les écrits concernant le district de Bienne peuvent être adressés à l'Office régional des
+Office des poursuites et des faillites [Teneur du 14. 10. 2009]
+1 Les réquisitions et les écrits concernant le district de Bienne peuvent être adressés à l’Office des
 
-poursuites et des faillites du Jura bernois-Seeland dans l'une ou l'autre des deux langues nationales.
-2 L'office notifie dans les deux langues les commandements de payer au débiteur ou à la débitrice. Dans
+poursuites et des faillites du Seeland [Teneur du 14. 10. 2009] dans l'une ou l'autre des deux langues
+nationales.
+2 L’office notifie les commandements de payer dans la langue du débiteur ou de la débitrice. Il en est de
 
-la continuation de la poursuite, la langue du débiteur ou de la débitrice est déterminante.
+même dans la continuation de la poursuite. [Teneur du 14. 10. 2009]
 3 Les plaintes sont jugées dans la langue du débiteur ou de la débitrice.
-4 L'article 2, 3 e alinéa s'applique par analogie à la procédure de poursuite.
+4 L'article 2, 3e alinéa s'applique par analogie à la procédure de poursuite.
 
 Art. 7
 Procédures de faillite
@@ -122,24 +127,27 @@ Art. 9
 Autorités cantonales et administration
 Les prescriptions de la présente ordonnance s'appliquent par analogie au Conseil-exécutif, aux Directions
 et aux tribunaux cantonaux pour les affaires émanant du district de Bienne.
-Art. 10
+Art. 10 [Teneur du 14. 10. 2009]
 Publications dans les feuilles officielles
-Les publications concernant le district de Bienne ordonnées par les autorités du district de Bienne, les
-autorités de l'arrondissement de Bienne-Nidau et les autorités de la région du Jura bernois-Seeland
-paraissent en français dans la Feuille officielle du Jura bernois et en allemand dans l'Amtsblatt des
-Kantons Bern.
+Si elles concernent le district de Biel/Bienne, les publications ordonnées par les autorités de
+l’arrondissement de Biel/Bienne et des régions du Jura bernois et du Seeland paraissent en français dans
 
+la Feuille officielle du Jura bernois et en allemand dans l’Amtsblatt des Kantons Bern.
 Art. 11
 Abrogation d'un texte législatif
 L'arrêté du Conseil-exécutif du 25 mars 1955 concernant les inscriptions en langue française au registre
 du commerce de Bienne est abrogé.
 Art. 12
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 1997.
+La présente ordonnance entre en vigueur le 1er janvier 1997.
 Berne, 18 octobre 1995
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 Appendice
+18.10.1995 O
+ROB 95–91; en vigueur dès le 1. 1. 1997
 Modification
-18. 10. 1995 O ROB 95-91; en vigueur dès le 1. 1. 1997
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
