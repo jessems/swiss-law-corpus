@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV)"
 short: "GgV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20050101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.232.21
 
 (GgV)
-vom 9. Dezember 1985 (Stand am 14. Dezember 2004)
+vom 9. Dezember 1985 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591
@@ -152,23 +152,24 @@ epiphysaria multiplex)
 
 Enchondromatose
 
-123.
-
-Angeborene Dysostosen
-
 4
 
 Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367),
 28. Sept. 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995
 (AS 1995 5244), 9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731),
 25. Juni 1999 (AS 1999 2402), 10. Juli 2000 (AS 2000 2754), 11. Sept. 2002
-(AS 2002 4232) und 1. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4977).
+(AS 2002 4232), 1. Dez. 2004 (AS 2004 4977) und vom 24. Nov. 2009, in Kraft seit
+1. Jan. 2010 (AS 2009 6553).
 
 3
 
 831.232.21
 
 Invalidenversicherung
+
+123.
+
+Angeborene Dysostosen
 
 124.
 
@@ -208,7 +209,7 @@ Platybasie (basale Impression)
 b. Wirbelsäule
 151.
 
-...
+…
 
 152.
 
@@ -260,7 +261,7 @@ Angeborene Pseudarthrosen der Extremitäten
 
 174.
 
-...
+…
 
 176.
 
@@ -271,16 +272,16 @@ Amelien, Dysmelien und Phokomelien
 Übrige angeborene Defekte und Missbildungen der Extremitäten, sofern
 Operation, Apparateversorgung oder Gipsverband notwendig sind
 
-178.
-
-Angeborene Tibia-Innen- und Aussentorsion, ab vollendetem vierten
-Lebensjahr, sofern Operation notwendig ist
-
 4
 
 Geburtsgebrechen
 
+178.
+
 831.232.21
+
+Angeborene Tibia-Innen- und Aussentorsion, ab vollendetem vierten
+Lebensjahr, sofern Operation notwendig ist
 
 III. Gelenke, Muskeln und Sehnen
 180.
@@ -369,16 +370,16 @@ Dentition nach Durchbruch hochgradig befallen sind, bei der Odontodysplasie (gho
 Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen
 oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne
 
-207.
-
-Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine
-apparative Behandlung verlangt
-
 5
 
 831.232.21
 
 Invalidenversicherung
+
+207.
+
+Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine
+apparative Behandlung verlangt
 
 208.
 
@@ -814,12 +815,11 @@ Kongenitale Paralysen und Paresen
 XVI. Psychische Erkrankungen und schwere Entwicklungsrückstände
 401.
 
-Frühkindliche primäre Psychosen und infantiler Autismus, sofern diese bis
-zum vollendeten 5. Lebensjahr erkennbar werden
+…
 
 402.
 
-...
+…
 
 403.
 
@@ -835,10 +835,21 @@ Geburtsgebrechen
 831.232.21
 
 Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
-Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom, kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
+Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom,
+kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
 hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
 solche vor Vollendung des 9. Altersjahres behandelt worden sind
 (kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
+
+405.
+
+Autismus-Spektrum-Störungen, sofern diese bis zum vollendeten
+5. Lebensjahr erkennbar werden
+
+406.
+
+Frühkindliche primäre Psychosen, sofern diese bis zum vollendeten
+5. Lebensjahr erkennbar werden
 
 XVII. Sinnesorgane
 a. Auge
@@ -898,6 +909,12 @@ Retinoblastom
 
 Angeborene tapetoretinale Degenerationen
 
+11
+
+831.232.21
+
+Invalidenversicherung
+
 423.
 
 Missbildungen und angeborene Erkrankungen des Nervus opticus mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur) oder
@@ -906,12 +923,6 @@ Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
 424.
 
 Angeborene Tumoren der Augenhöhle
-
-11
-
-831.232.21
-
-Invalidenversicherung
 
 425.
 
@@ -981,17 +992,17 @@ Angeborene Störungen des Aminosäuren- und Eiweissstoffwechsels
 Syndrom Lowe, angeborene Störungen des Harnstoff-Zyklus und andere
 angeborene Hyperammoniämien)
 
-453.
-
-Angeborene Störungen des Fett- und Lipoprotein-Stoffwechsels
-(wie Amaurotische Idiotie, Morbus Niemann-Pick, Morbus Gaucher,
-hereditäre Hypercholesterinämie, hereditäre Hyperlipämie, Leukodystrophien)
-
 12
 
 Geburtsgebrechen
 
 831.232.21
+
+453.
+
+Angeborene Störungen des Fett- und Lipoprotein-Stoffwechsels
+(wie Amaurotische Idiotie, Morbus Niemann-Pick, Morbus Gaucher,
+hereditäre Hypercholesterinämie, hereditäre Hyperlipämie, Leukodystrophien)
 
 454.
 
@@ -1075,6 +1086,11 @@ Angiomatosis cerebri et retinae (von Hippel-Lindau)
 483.
 
 Angiomatosis encephalo-trigeminalis (Sturge-Weber-Krabbe)
+13
+
+831.232.21
+
+Invalidenversicherung
 
 484.
 
@@ -1083,11 +1099,6 @@ Ataxia teleangiectatica (Louis Bar)
 485.
 
 Kongenitale Dystrophien des Bindegewebes (wie Marfan-Syndrom, EhlersDanlos-Syndrom, Cutis laxa congenita, Pseudoxanthoma elasticum)
-13
-
-831.232.21
-
-Invalidenversicherung
 
 486.
 
