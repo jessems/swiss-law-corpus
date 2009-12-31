@@ -3,47 +3,19 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/61937/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/61942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-26a
-
-Titel
-
+Nr. 26a
 Informatikverordnung
-
-Abkürzung
-Datum
-
-1. Juli 2008
-
-Inkrafttreten
-
-1. August 2008
-
-Fundstelle
-
-G 2008 313
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (112KB)
-
-SRL Nr. 26a
-Informatikverordnung
-vom 1. Juli 2008*
+vom 1. Juli 2008* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom
-7. März 20051 sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 19902,
+7. März 2005 1 sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990 2,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
@@ -51,21 +23,23 @@ I. Anwendungsbereich
 §1
 
 Zweck
+
 Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige
 Bestimmungen des Datenschutzes, namentlich die Verordnung über die Benutzung von
-Informatikmitteln am Arbeitsplatz vom 10. Dezember 20023 und die Verordnung über
+Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 3 und die Verordnung über
 die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen
-Datenaustausches vom 23. April 19964.
+Datenaustausches vom 23. April 1996 4.
 
 §2
 
 Geltungsbereich
+Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
 
 1
 
-Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
 2
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im
+
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Lu-
 
 * G 2008 313
 1
@@ -81,7 +55,7 @@ SRL Nr. 39b
 
 Nr. 26a
 
-Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.
+zerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität. 5
 3
 
 Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
@@ -91,7 +65,7 @@ II. Allgemeines
 
 Begriffe
 Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz
-vom 7. März 20055. Darunter fällt insbesondere auch die Telefonie.
+vom 7. März 2005 6. Darunter fällt insbesondere auch die Telefonie.
 
 §4
 1
@@ -123,9 +97,10 @@ Die Departementsinformatik umfasst
 a. die Gestaltung der Geschäftsprozesse und deren Unterstützung durch Informatikanwendungen,
 b. die Verarbeitung der zur Aufgabenerfüllung notwendigen Informationen,
 c. die Ausgestaltung und den Einsatz von Fachanwendungen.
-
 5
-
+Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem
+1. Januar 2010 (G 2009 309).
+6
 SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 26a
@@ -185,6 +160,7 @@ g. Ansprechpartner für die Konzerninformatik.
 
 Anwendungsverantwortliche
 Die Departemente, die Staatskanzlei und die Gerichte können in ihrem Zuständigkeitsbereich bei Bedarf Anwendungsverantwortliche bestimmen.
+
 1
 
 4
@@ -288,6 +264,7 @@ Leistungskatalog
 1
 
 Die DIN erstellt und bewirtschaftet einen Leistungskatalog, der mindestens die Leistungen (Services) der Konzerninformatik enthält.
+
 2
 
 Die Ausgestaltung der Leistungen und die Regeln für ihre Abgeltung werden mit den
@@ -335,12 +312,10 @@ Die Informatikleistungen werden bei den Leistungsbezügern budgetiert.
 
 VIII. Controlling
 § 25
-
 Gegenstand
 Das Informatikcontrolling umfasst alle Massnahmen und Instrumente, die dazu dienen,
 den Informatikeinsatz und die Einhaltung der Vorschriften zur Informatik zu überprüfen
 und zu steuern.
-
 § 26
 
 Zuständigkeit
@@ -356,10 +331,9 @@ IX. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 
-Die Informatikverordnung vom 10. Dezember 20026 wird aufgehoben.
+Die Informatikverordnung vom 10. Dezember 2002 7 wird aufgehoben.
 
 § 28
-
 Inkrafttreten
 Die Verordnung tritt am 1. August 2008 in Kraft. Sie ist zu veröffentlichen.
 
@@ -368,6 +342,6 @@ Im Namen des Regierungsrates
 Der Präsident: Markus Dürr
 Der Staatsschreiber: Markus Hodel
 
-6
+7
 
 G 2002 625 (SRL Nr. 39)
