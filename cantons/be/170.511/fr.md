@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/122518/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -134,6 +134,7 @@ Art. 4
 Principes de comptabilité
 Les principes suivants doivent être observés en sus de ceux énoncés aux articles 61 à 63 OCo [RSB
 170.111]:
+
 a
 
 vote des crédits selon le principe du produit brut,
@@ -366,10 +367,10 @@ comptable.
 
 Art. 17
 Immeubles du patrimoine financier
-La tâche 942 (immeubles du patrimoine financier) comprend, en plus des charges en espèces, les charges
-de personnel et les biens, services et marchandises imputés, les charges d'intérêt standard ainsi que les
-éventuelles attributions au financement spécial destiné à couvrir la dépréciation découlant de l'usage et
-l'entretien apériodique.
+La tâche 942 (immeubles du patrimoine financier) comprend, en plus des charges en espèces, les
+charges de personnel et les biens, services et marchandises imputés, les charges d'intérêt standard ainsi
+que les éventuelles attributions au financement spécial destiné à couvrir la dépréciation découlant de
+l'usage et l'entretien apériodique.
 Art. 18
 Financements spéciaux
 1 Les attributions aux financements spéciaux ont lieu par le biais de la nature 380 et les prélèvements par
@@ -791,6 +792,7 @@ Art. 45
 Planification de la vérification
 Les collectivités de droit communal, à l'exception des petites collectivités (art. 64a, al. 2 OCo [RSB
 170.111]), établissent un plan annuel et un plan pluriannuel de vérification qu'elles actualisent
+
 régulièrement, mais au moins une fois par année.
 Art. 46
 Rapport succinct
@@ -809,10 +811,11 @@ faussent fondamentalement l'impression d'ensemble de l'état des finances commun
 
 participe obligatoirement à l'assemblée de l'organe communal compétent dont l'ordre du jour prévoit
 l'approbation du compte annuel.
-6 Immédiatement après l'entretien final, l'organe de vérification des comptes remet à la préfecture, à
+6 Immédiatement après l’entretien final, l’organe de vérification des comptes remet à la préfecture et à
 
-l'attention de l'OACOT, une copie de son rapport succinct contenant des réserves ou une proposition de
-renvoi.
+l’OACOT une copie de son rapport succinct contenant des réserves ou une proposition de renvoi. [Teneur
+du 6. 10. 2009]
+
 8. Principes de nouvelle gestion publique et dérogation aux dispositions relatives aux finances
 Art. 47
 Principe
@@ -1039,7 +1042,8 @@ Bâtiments administratifs
 
 091–099
 
-Libres pour d'autres tâches (p. ex. salle polyvalente)
+Libres pour d'autres tâches (p. ex. salle
+polyvalente)
 
 1
 
@@ -1123,8 +1127,8 @@ Degré primaire (1ère à 6e année scolaire)
 
 212
 
-Degré secondaire 1 (7e à 9e année scolaire, écoles générales et
-écoles secondaires)
+Degré secondaire 1 (7e à 9e année scolaire,
+écoles générales et écoles secondaires)
 
 214
 
@@ -1132,8 +1136,8 @@ Ecoles de musique
 
 217
 
-Bâtiments scolaires (école enfantine si non ventilable, degré
-primaire, degré secondaire 1)
+Bâtiments scolaires (école enfantine si non
+ventilable, degré primaire, degré secondaire 1)
 
 218
 
@@ -1141,7 +1145,8 @@ Ecoles de jour
 
 219
 
-Tâches non ventilables des écoles publiques et des écoles de jour
+Tâches non ventilables des écoles publiques et
+des écoles de jour
 
 22
 
@@ -1265,8 +1270,8 @@ Sports
 
 341–349
 
-Libres pour d'autres tâches, sans le sport scolaire (p. ex. piscines,
-patinoires, places de sport)
+Libres pour d'autres tâches, sans le sport scolaire
+(p. ex. piscines, patinoires, places de sport)
 
 35
 
@@ -1278,7 +1283,8 @@ Autres loisirs
 
 351–359
 
-Libres pour d'autres tâches (p. ex. colonies de vacances)
+Libres pour d'autres tâches (p. ex. colonies de
+vacances)
 
 39
 
@@ -1450,7 +1456,8 @@ Aide sociale
 
 581
 
-Allocations spéciales en faveur des personnes de condition modeste
+Allocations spéciales en faveur des personnes de
+condition modeste
 
 582
 
@@ -1462,13 +1469,13 @@ Demandeurs d’asile
 
 584
 
-Frais de personnel admis à la compensation des charges (assistants
-sociaux)
+Frais de personnel admis à la compensation des
+charges (assistants sociaux)
 
 585
 
-Aide au recouvrement et avance des contributions d’entretien pour
-enfants
+Aide au recouvrement et avance des contributions
+d’entretien pour enfants
 
 587
 
@@ -1520,7 +1527,8 @@ Places de stationnement
 
 622–629
 
-Libres pour d'autres tâches (p. ex. parking couvert, dépôt, atelier)
+Libres pour d'autres tâches (p. ex. parking
+couvert, dépôt, atelier)
 
 63
 
@@ -1580,7 +1588,8 @@ Trafic, autres tâches
 
 7
 
-Protection de l’environnement et aménagement
+Protection de l’environnement et
+aménagement
 
 70
 
@@ -1724,7 +1733,8 @@ Entretien des routes et des chemins
 
 814
 
-Entretien des ouvrages de protection et d’assainissement
+Entretien des ouvrages de protection et
+d’assainissement
 
 815
 
@@ -1808,8 +1818,8 @@ Autres exploitations artisanales
 
 871–879
 
-Libres pour d'autres tâches (p. ex. scierie, gravière, congélateur
-public)
+Libres pour d'autres tâches (p. ex. scierie,
+gravière, congélateur public)
 
 9
 
@@ -1951,7 +1961,8 @@ Biens, services et marchandises
 
 310
 
-Fournitures de bureau, imprimés et moyens d'enseignement
+Fournitures de bureau, imprimés et moyens
+d'enseignement
 
 311
 
@@ -1967,11 +1978,13 @@ Autres marchandises
 
 314
 
-Prestations de tiers pour l'entretien des immeubles
+Prestations de tiers pour l'entretien des
+immeubles
 
 315
 
-Prestations de tiers pour l'entretien d'objets mobiliers
+Prestations de tiers pour l'entretien d'objets
+mobiliers
 
 316
 
@@ -2019,11 +2032,13 @@ Patrimoine financier
 
 331
 
-Patrimoine administratif – dépréciations harmonisées
+Patrimoine administratif – dépréciations
+harmonisées
 
 332
 
-Patrimoine administratif – dépréciations complémentaires
+Patrimoine administratif – dépréciations
+complémentaires
 
 333
 
@@ -2039,7 +2054,8 @@ Canton
 
 35
 
-Dédommagements versés à des collectivités publiques
+Dédommagements versés à des collectivités
+publiques
 
 351
 
@@ -2195,7 +2211,8 @@ Immeubles du patrimoine financier
 
 424
 
-Gains comptables sur placements du patrimoine financier
+Gains comptables sur placements du patrimoine
+financier
 
 425
 
@@ -2203,7 +2220,8 @@ Prêts du patrimoine administratif
 
 426
 
-Participations permanentes du patrimoine administratif
+Participations permanentes du patrimoine
+administratif
 
 427
 
@@ -2211,7 +2229,8 @@ Immeubles du patrimoine administratif
 
 428
 
-Excédent de recettes du compte des investissements
+Excédent de recettes du compte des
+investissements
 
 429
 
@@ -2231,7 +2250,8 @@ Emoluments administratifs
 
 432
 
-Recettes hospitalières et d'établissements, pensions
+Recettes hospitalières et d'établissements,
+pensions
 
 433
 
@@ -2239,7 +2259,8 @@ Ecolages
 
 434
 
-Autres redevances d'utilisation et prestations de services
+Autres redevances d'utilisation et prestations de
+services
 
 435
 
@@ -2263,7 +2284,8 @@ Autres dédommagements
 
 44
 
-Parts à des recettes et contributions sans affectation
+Parts à des recettes et contributions sans
+affectation
 
 441
 
@@ -2525,7 +2547,8 @@ Recettes reportées au bilan
 
 592
 
-Report d'un excédent de recettes au compte de fonctionnement
+Report d'un excédent de recettes au compte de
+fonctionnement
 
 595
 
@@ -2577,7 +2600,8 @@ Subventions acquises de tiers
 
 62
 
-Remboursement de prêts et participations permanentes
+Remboursement de prêts et participations
+permanentes
 
 621
 
@@ -2605,7 +2629,8 @@ Personnes physiques
 
 629
 
-Autres remboursements de prêts et participations permanentes
+Autres remboursements de prêts et participations
+permanentes
 
 63
 
@@ -2720,6 +2745,7 @@ Dépenses reportées au bilan
 Report d'immeubles du patrimoine financier
 
 Annexe 4:
+
 Comptes du bilan
 1
 
@@ -2951,12 +2977,13 @@ Avances aux financements spéciaux
 
 1280
 
-Avances aux financements spéciaux fondés sur le droit supérieur
+Avances aux financements spéciaux fondés sur le
+droit supérieur
 
 1281
 
-Avances aux financements spéciaux fondés sur un règlement
-communal
+Avances aux financements spéciaux fondés sur
+un règlement communal
 
 13
 
@@ -2992,7 +3019,8 @@ Dépôts de tiers
 
 2003
 
-Dédommagements à verser à des collectivités publiques
+Dédommagements à verser à des collectivités
+publiques
 
 2004
 
@@ -3072,7 +3100,8 @@ Caisses d'épargne
 
 2033
 
-Fondations dépendantes administrées par la collectivité
+Fondations dépendantes administrées par la
+collectivité
 
 2034
 
@@ -3112,11 +3141,13 @@ Engagements envers les financements spéciaux
 
 2280
 
-Financements spéciaux fondés sur le droit supérieur
+Financements spéciaux fondés sur le droit
+supérieur
 
 2281
 
-Financements spéciaux fondés sur un règlement communal
+Financements spéciaux fondés sur un règlement
+communal
 
 23
 
@@ -3133,3 +3164,7 @@ Fortune nette
 Appendice
 23.2.2005 OD
 ROB 05–20; en vigueur dès le 1. 5. 2005
+Modification
+6.10.2009 OD
+ROB 09–114; O de Direction sur l’adaptation d’ordonnances de Direction à la réforme de l’administration
+cantonale décentralisée; en vigueur dès le 1. 1. 2010
