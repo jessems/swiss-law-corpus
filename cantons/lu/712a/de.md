@@ -3,136 +3,41 @@ jurisdiction: "LU"
 number: "712a"
 title: "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60809/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11509"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-712a
-
-Titel
-
-Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen
-
-Abkürzung
-Datum
-
-16. Dezember 1974
-
-Inkrafttreten
-
-1. Januar 1975
-
-Fundstelle
-
-V XVIII 960
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (103KB)
-
-Tabelle der Änderungen der Verordnung zum Schutze des Breitenacherriedes in der Gemeinde
-Greppen vom 16. Dezember 1974 (V XVIII 960)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-23. 3. 04
-
-—
-
-G 2004 176
-
-2.
-3.
-
-Änderung
-Änderung
-
-12. 12. 06
-11. 12. 07
-
-—
-—
-
-G 2006 451
-G 2007 445
-
-Titel vor § 12
-Ingress, §§ 5, 9–11
-Titel vor § 11
-§ 11
-§2
-
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-
-1
-
-SRL Nr. 712a
+Nr. 712a
 Verordnung
 zum Schutze des Breitenacherriedes
 in der Gemeinde Greppen
-vom 16. Dezember 1974*
+vom 16. Dezember 1974* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901,2
+18. September 19901, 2
 beschliesst:
 
 I. Geschütztes Gebiet
 §1
-
 Zweck
-
 Das Breitenacherried und das ihm vorgelagerte Seegebiet des Vierwaldstättersees werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Tier- und
 Pflanzenwelt unter Schutz gestellt.
-
 §2
 
 Geschütztes Gebiet
-
-1
-
 Das geschützte Gebiet wird eingeteilt in:
 a. eine Wasserzone, die das dem Naturschutzgebiet vorgelagerte Seegebiet (Grundstück Nr. 141) umfasst;
 b. ein Naturschutzgebiet.
+1
+
 2
 
 Das geschützte Gebiet ist auf einem Plan 1:2000 eingezeichnet, welcher Bestandteil
 dieser Verordnung ist.
+
 * V XVIII 960
 1
 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -145,8 +50,8 @@ Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1.
 Nr. 712a
 
 3
-Der Plan liegt in der Gemeinde Greppen und in der Dienststelle Umwelt und Energie
-zur Einsicht auf.3
+Der Plan liegt in der Gemeinde Greppen und in der Dienststelle Landwirtschaft und
+Wald3 zur Einsicht auf. 4
 
 II. Zonenvorschriften
 §3
@@ -161,6 +66,7 @@ Vogelbrut sowie das Feuermachen untersagt.
 
 Die Ufervegetation (wie Schilf- und Binsenbestände usw.) darf weder gerodet noch
 überschüttet noch auf andere Weise zum Absterben gebracht werden.
+
 3
 
 Die Ausübung der Jagd ist untersagt.
@@ -168,7 +74,6 @@ Die Ausübung der Jagd ist untersagt.
 §4
 
 Schutz des Riedes
-
 Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch Abgrabungen, Aufschüttungen, Entwässerungen oder sonstige Veränderungen des Wasserhaushaltes sowie die Düngung sind untersagt.
 
 §5
@@ -180,16 +85,27 @@ Masten, Freileitungen, festen Einfriedungen und Reklamevorrichtungen errichtet w
 
 2
 
-…4
+…5
 
 §6
 
 Ablagerungen, Campieren
-
 Im geschützten Gebiet sind verboten:
 a. das Ablagern von Materialien jeder Art, wie Schutt, Kehricht, Motorfahrzeuge und
 dergleichen;
 b. das Aufstellen von Zelten, Wohnwagen und dergleichen.
+
+3
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 2, 7 und 10 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+4
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+5
+Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+Nr. 712a
+
+3
 
 §7
 
@@ -203,18 +119,8 @@ Die Ausübung der Fischerei in der Wasserzone ist gewährleistet.
 
 3
 
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-4
-
-Nr. 712a
-
-3
-
-3
 Ufergehölze, Einzelbäume, Baum- und Gebüschgruppen dürfen nur mit Bewilligung
-der Dienststelle Umwelt und Energie5 geschlagen oder entfernt werden.
+der Dienststelle Landwirtschaft und Wald geschlagen oder entfernt werden.
 
 §8
 
@@ -234,7 +140,6 @@ a. im Interesse der Schutzziele oder
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
 werden.
 2
-
 Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom
 22. Juni 19797 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom
 7. März 19898.
@@ -242,23 +147,21 @@ Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung 
 § 109
 
 Zuständigkeit
-
 Zuständig ist
 a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200110,
-b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-5
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
 6
+
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-7
 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-8
 SRL Nr. 735
 9
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 10
 SRL Nr. 736
+7
+8
 
 4
 
@@ -268,22 +171,20 @@ IV. Straf- und Schlussbestimmungen11
 § 1112
 
 Strafbestimmungen
-
-1
-
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
 bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist
-die Strafe Busse bis 40 000 Franken.13
+die Strafe Busse bis 40 000 Franken. 13
+1
+
 2
 Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 3 verstösst, wird
 gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse
 bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-…14
+… 14
 § 12
 
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Januar 1975 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 16. Dezember 1974
