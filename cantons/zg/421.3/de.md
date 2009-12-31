@@ -1,45 +1,34 @@
 ---
 jurisdiction: "ZG"
 number: "421.3"
-title: "Kantonsratsbeschluss betreffend Beiträge an kulturelle Institutionen in Zürich und Luzern"
+title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/110600/de"
+version: "2010-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/421.3/versions/3010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20651"
-format: "pdf"
+format: "lexwork"
 ---
 
 421.3
 
-Kantonsratsbeschluss
-betreffend Beiträge an kulturelle Institutionen in Zürich
-und Luzern
-vom 16. Dezember 19991)
-Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung2),
-beschliesst:
-§1
-Der Kanton gewährt den nachstehenden kulturellen Institutionen Jahresbeiträge im Gesamtbetrag von 1 Mio. Franken:
-a) Opernhaus Zürich;
-b) Schauspielhaus Zürich;
-c) Zürcher Tonhalle-Orchester;
-d) Theater am Neumarkt;
-e) Luzerner Theater;
-f) Luzerner Sinfonieorchester.
-2
-Der Regierungsrat setzt die Höhe der einzelnen Jahresbeiträge fest.
-3
-Diese Beiträge werden bis zum Inkrafttreten interkantonaler Vereinbarungen gewährt.
-1
+Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen
 
-§2
-Dieser Beschluss untersteht dem fakultativen Referendum gemäss § 34
-der Kantonsverfassung. Er tritt am 1. September 2000 in Kraft.
+Vom 1. Juli 2003 (Stand 1. Januar 2010)
 
-1)
-2)
+Dieser Erlass wird nur noch über die interkantonale Publikationsplattform Intlex publiziert und dort nachgeführt.
 
-GS 26, 575
-BGS 111.1
+Er ist abrufbar in Intlex unter der Nummer **iSR 4.9-1**.
 
-2. A. – 1. 1. 2007 – 0
+GS 29, 999
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 01.07.2003 | 01.01.2010 | Erlass | Erstfassung | GS 29, 999 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.2003 | 01.01.2010 | Erstfassung | GS 29, 999 |
