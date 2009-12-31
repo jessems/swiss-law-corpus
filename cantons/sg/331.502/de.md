@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.502"
 title: "Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu TARMED zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer Krankenversicherer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82400/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/82402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16715"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Regierungsbeschluss
 über den Tarifvertrag über den Taxpunktwert zu TARMED
 zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
-subventionierten Spitäler und Kliniken und santésuisse – Die
+subventionierten Spitäler und Kliniken und santésuisse - Die
 Schweizer Krankenversicherer
 vom 4. März 2008 1
 Die Regierung des Kantons St.Gallen
@@ -25,27 +25,30 @@ als Beschluss:
 
 Art. 1.
 1 Der zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
-subventionierten Spitäler und Kliniken und santésuisse – Die Schweizer
+subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer
 Krankenversicherer abgeschlossene Tarifvertrag über den Taxpunktwert zu
 TARMED vom 12. Februar 2008 wird genehmigt.
+Art. 1a.3
+1 Der zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
+subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer
+Krankenversicherer am 19. Januar 2010 vereinbarte Anhang A zum
+Tarifvertrag wird genehmigt.
 Art. 2.
 1 Der Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu
 TARMED zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
-subventionierten Spitäler und Kliniken und santésuisse – Die Schweizer
-Krankenversicherer vom 9. Januar 20073 wird aufgehoben.
+subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer
+Krankenversicherer vom 9. Januar 20074 wird aufgehoben.
 Art. 3.
 1 Dieser Beschluss wird ab 1. Januar 2008 angewendet.
 Art. 4.
 1 Gegen diesen Beschluss kann nach Art. 34 des Bundesgesetzes über das
-Bundesverwaltungsgericht vom 17. Juni 20054 Beschwerde an das
+Bundesverwaltungsgericht vom 17. Juni 20055 Beschwerde an das
 Bundesverwaltungsgericht erhoben werden.
-Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
-Der Vizestaatssekretär:
-Georg Wanner, Fürsprecher
 
-1 Im Amtsblatt veröffentlicht am 17. März 2008, ABl 2008, 922; in Vollzug
-ab 1. Januar 2008.
+1 nGS 43-99. Im Amtsblatt veröffentlicht am 17. März 2008, ABl 2008,
+922; in Vollzug ab 1. Januar2008. Geändert durch Nachtrag vom 2. Februar
+2010, nGS 45-51.
 2 SR 832.10.
-3 nGS 42–43 (sGS 331.502).
-4 SR 173.32.
+3 Eingefügt durch Nachtrag.
+4 nGS 42-43 (sGS 331.502).
+5 SR 173.32.
