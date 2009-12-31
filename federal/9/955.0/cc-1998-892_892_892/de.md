@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Terrorismusfinanzierung im Finanzsektor1
 955.0
 
 (Geldwäschereigesetz, GwG)
-vom 10. Oktober 1997 (Stand am 1. Februar 2009)
+vom 10. Oktober 1997 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31quater, 34 Absatz 2 und 64bis
@@ -50,8 +50,7 @@ kollektiven Kapitalanlage anbieten oder vertreiben;
 
 AS 1998 892
 1
-Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
-Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
 (AS 2009 361 367; BBl 2007 6269).
 2
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 95, 98, 103 und 123
@@ -154,9 +153,9 @@ SR 935.52
 Aufgehoben durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
 
-955.0
+Gesetz
 
-BG
+955.0
 
 c.
 
@@ -297,7 +296,7 @@ SR 311.0
 
 955.0
 
-BG
+Gesetz
 
 2 Er bewahrt die Belege so auf, dass er allfälligen Auskunfts- und Beschlagnahme-
 
@@ -437,7 +436,7 @@ Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
 
 955.0
 
-BG
+Gesetz
 
 4 Der Finanzintermediär, der gestützt auf Absatz 2 oder 3 informiert worden ist,
 
@@ -567,13 +566,12 @@ in Kraft seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361 367;
 BBl 2007 6269).
 SR 311.0
-Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
-Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
-(AS 2009 361 367; BBl 2007 6269).
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361 367;
+BBl 2007 6269).
 
 955.0
 
-BG
+Gesetz
 
 2 Diese
 
@@ -717,9 +715,9 @@ Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 SR 221.302
 
-955.0
+Gesetz
 
-BG
+955.0
 
 b.
 
@@ -785,9 +783,8 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 360
 SR 311.0
-Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
-Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
-(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361 367;
+BBl 2007 6269).
 
 11
 
@@ -820,10 +817,12 @@ Revisionsstellen:
 3. von der Geschäftsleitung und der Verwaltung der zu kontrollierenden
 Finanzintermediäre unabhängig sind.
 
-2 Die Selbstregulierungsorganisationen der Unternehmung «Die Schweizerische Post»
+2 Die
 
-nach dem Postgesetz vom 30. April 199757 und der Schweizerischen Bundesbahnen
-nach dem Bundesgesetz vom 20. März 199858 über die Schweizerischen Bundesbahnen müssen von deren Geschäftsleitung unabhängig sein.59
+Selbstregulierungsorganisationen der Unternehmung «Die Schweizerische
+Post» nach dem Postorganisationsgesetz vom 30. April 199757 sowie diejenige der
+konzessionierten Transportunternehmen nach dem Personenbeförderungsgesetz vom
+20. März 200958 müssen von der Geschäftsleitung unabhängig sein.59
 Art. 25
 
 Reglement
@@ -862,16 +861,16 @@ nen Finanzintermediäre und über die Personen, denen sie den Anschluss verweige
 
 12
 
-SR 783.0
-SR 742.31
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 783.1
+SR 745.1
+Fassung gemäss Ziff. II 22 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 
 955.0
 
-BG
+Gesetz
 
 Art. 2761
 
@@ -910,7 +909,7 @@ Berichtsperiode ergangenen Sanktionsentscheide.
 dacht schöpfen, dass:
 a.
 
-eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis des Strafgesetzbuches62 vorliegt;
+eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis StGB62 vorliegt;
 
 b.
 
@@ -947,9 +946,8 @@ unterstellt.
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 SR 311.0
-Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
-Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
-(AS 2009 361 367; BBl 2007 6269).
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009(AS 2009 361 367;
+BBl 2007 6269).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 SR 956.1
@@ -1032,7 +1030,7 @@ SR 311.0
 
 955.0
 
-BG
+Gesetz
 
 4 Die
 
@@ -1174,7 +1172,7 @@ Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
 
 955.0
 
-BG
+Gesetz
 
 a.
 
@@ -1220,8 +1218,12 @@ Art. 4190
 
 Vollzug
 
-Die FINMA und die Eidgenössische Spielbankenkommission erlassen in ihrem
-Zuständigkeitsbereich die zum Vollzug dieses Gesetzes notwendigen Bestimmungen, soweit diese nicht in der Selbstregulierung enthalten sind.
+1 Der Bundesrat erlässt die zur Umsetzung dieses Gesetzes notwendigen Bestim-
+
+mungen.
+2 Er kann die FINMA sowie die Eidgenössische Spielbankenkommission ermächti-
+
+gen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.
 
 87
 88
@@ -1234,8 +1236,8 @@ Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401;
+BBl 2007 6269).
 
 17
 

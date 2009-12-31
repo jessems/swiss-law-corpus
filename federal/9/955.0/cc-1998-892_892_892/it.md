@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 relativa alla lotta contro il riciclaggio di denaro
 e il finanziamento del terrorismo nel settore finanziario
 (Legge sul riciclaggio di denaro, LRD)1
-del 10 ottobre 1997 (Stato 1° febbraio 2009)
+del 10 ottobre 1997 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31quater, 34 capoverso 2 e 64bis
@@ -77,8 +77,9 @@ bbis.8 le società di investimento a capitale variabile, le società in accomand
 investimenti collettivi di capitale, le società di investimento a capitale fisso e
 i gerenti patrimoniali ai sensi della legge del 23 giugno 20069 sugli investimenti collettivi, sempreché offrano o distribuiscano essi stessi quote di
 investimenti collettivi di capitale;
-c.10 gli istituti d’assicurazione secondo la legge del 17 dicembre 200411 sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita od
-offrono o distribuiscono quote di una società collettiva di capitali;
+c.10 gli istituti d’assicurazione secondo la legge del 17 dicembre 200411 sulla
+sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita
+od offrono o distribuiscono quote di una società collettiva di capitali;
 d.
 
 i commercianti di valori mobiliari conformemente alla legge del 24 marzo
@@ -826,15 +827,15 @@ c.
 
 assicurano che le persone e gli organi di revisione ai quali hanno affidato il
 controllo:
-1. dispongano delle conoscenze professionali necessarie;
-2. offrano la garanzia di un’attività di controllo ineccepibile; e
+1. dispongano delle conoscenze professionali necessarie,
+2. offrano la garanzia di un’attività di controllo ineccepibile, e
 3. siano indipendenti dalla direzione e dall’amministrazione degli intermediari finanziari da controllare.
 
 2 Gli organismi di autodisciplina dell’impresa «La Posta Svizzera» ai sensi della
 
-legge del 30 aprile 199756 sulle poste e delle Ferrovie federali svizzere ai sensi della
-legge federale del 20 marzo 199857 sulle Ferrovie federali svizzere devono essere
-indipendenti dalla direzione.58
+legge del 30 aprile 199756 sulle poste e delle imprese di trasporto titolari di una
+concessione secondo la legge del 20 marzo 200957 sul trasporto di viaggiatori
+devono essere indipendenti dalla direzione.58
 Art. 25
 
 Regolamento
@@ -855,10 +856,10 @@ liati, disciplinati dal capitolo 2, e stabilisce il modo in cui essi devono esse
 Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361 367; FF 2007 5687).
-RS 783.0
-RS 742.31
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+RS 783.1
+RS 745.1
+Nuovo testo giusta il n. II 22 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
 
 955.0
 
@@ -1248,10 +1249,15 @@ Riciclaggio di denaro
 Capitolo 7: Disposizioni finali
 Art. 4189
 
-Esecuzione
+Attuazione
 
-La FINMA e la Commissione federale delle case da gioco emanano, nel loro ambito
-di competenza, le disposizioni necessarie all’esecuzione della presente legge, sempreché non siano contenute nel regolamento di autodisciplina.
+1 Il Consiglio federale emana le disposizioni necessarie all’attuazione della presente
+
+legge.
+2 Esso può autorizzare la FINMA e la Commissione federale delle case da gioco a
+
+emanare disposizioni di esecuzione negli ambiti di portata ridotta, segnatamente
+negli ambiti prevalentemente tecnici.
 Art. 42
 
 Disposizioni transitorie
@@ -1272,7 +1278,6 @@ l’articolo 14.
 
 esercitano l’attività di intermediari finanziari devono affiliarsi a un organismo di
 autodisciplina.
-
 Art. 43
 
 Modifica del diritto vigente
@@ -1288,10 +1293,12 @@ Referendum ed entrata in vigore
 Data dell’entrata in vigore: 1° aprile 199890
 
 89
+
 90
 
 18
 
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010
+(RU 2009 361 6401; FF 2007 5687).
 DCF del 16 mar. 1998 (RU 1998 904).
