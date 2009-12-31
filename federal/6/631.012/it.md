@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° dicembre 2009)
+del 4 aprile 2007 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -774,7 +774,8 @@ DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell'O del DFF del 17 lug. 2009
 (RU 2009 3731), dal n. I delle O della DGD del 29 lug. 2009 (RU 2009 3945), del
 28 ago. 2009 (RU 2009 4551), del 30 set. 2009 (RU 2009 5175), del 29 ott. 2009,
-(RU 2009 5691) e del 25 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 6509).
+(RU 2009 5691), del 25 nov. 2009, (RU 2009 6509) e del 23 dic. 2009, in vigore dal
+1° gen. 2010 (RU 2010 67).
 RS 632.10 all.
 
 11
@@ -1195,6 +1196,20 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 
+esenti
+
+per la fabbricazione
+di paste alimentari
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per la produzione di
+alcol o per usi tecnici
+
+9.50
+
 1008.
 
 1008.
@@ -1232,33 +1247,25 @@ Semole, semolini e agglomerati in forma
 di pellets, di cereali
 – semole e semolini
 11 19 – – semolino di grano duro
-per la fabbricazione
-di paste alimentari
-per usi tecnici
 11 19 – – semolino di grano duro
 11 99 – – altri
-per usi tecnici
 13 90 – – di granoturco
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 13 90 – – di granoturco
-per la produzione di
-alcol o per usi tecnici
 – – di altri cereali
 19 19 – – – di segala, di frumento segalato
-per l’alimentazione
 o di triticale
-umana, senza residui
-per il foraggiamento
 19 19 – – – di segala, di frumento segalato
-per usi tecnici
 o di triticale
 19 29 – – – di avena
+19 29 – – – di avena
+
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-19 29 – – – di avena
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 per usi tecnici
 
 Dazio dii
@@ -1266,19 +1273,16 @@ favore
 Fr. / 100 kg
 peso lordo
 
-esenti
-
 4.––
 
 8.50
 
-7.50
+7.––
 
 20.—
 20.—
 20.—
 
-9.50
 4.50
 40.—
 4.50
@@ -1504,7 +1508,7 @@ per il foraggiamento
 4.50
 
 10.—
-14.40
+13.80
 
 10.—
 10.—
@@ -2550,12 +2554,13 @@ Oli di colza, di ravizzone o di senape,
 99 91
 99 99
 1514.
-
 Oli di colza, di ravizzone o di senape,
 19 91 e loro frazioni, anche raffinati, ma non
 99 91 modificati chimicamente
 
 1515.
+
+28
 
 Altri grassi e oli vegetali (compreso
 11 90 l’olio di ioioba) e loro frazioni, fissi,
@@ -2579,8 +2584,6 @@ Altri grassi e oli vegetali (compreso
 90 39
 90 98
 90 99
-
-28
 
 Impiego
 
@@ -2673,6 +2676,7 @@ L’agevolazione doganale è accordata
 solo se le frazioni subiscono un
 procedimento di fabbricazione per
 effetto della loro miscelazione con altre
+materie prime e sostanze. Un semplice
 
 Impiego
 
@@ -2733,7 +2737,6 @@ Ordinamento generale
 
 Designazione della merce
 
-materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate forme per
 la vendita al minuto, non basta.
 1516.
@@ -2832,14 +2835,14 @@ esente
 
 per usi tecnici
 
-2.07
+1.70
 
 utilizzato come sostanza
 nutritiva per i batteri
 nell’ambito della
 fabbricazione di prodotti farmaceutici
 
-––.30
+––.20
 
 631.012
 

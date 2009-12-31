@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Dezember 2009)
+vom 4. April 2007 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -719,22 +719,23 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
-2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
-2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
-2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
-vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
-vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
-vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
-2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
-5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V der OZD vom 23. Dez.
-2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom 27. Febr. 2009 (AS 2009
-1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom
-27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des
-EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009
-3945), vom 28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29.
-Okt. 2009 (AS 2009 5691) und vom 25. Nov. 2009, in Kraft seit 1. Dez. 2009 (AS 2009
-6509).
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
+24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
+27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
+31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
+OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
+EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
+(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008
+(AS 2008 4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008
+(AS 2008 5161), vom 26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008
+(AS 2009 87), der V der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009
+(AS 2009 579), vom 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009
+(AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
+(AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
+17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
+28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29. Okt. 2009
+(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509) und vom 23. Dez. 2009, in Kraft
+seit 1. Jan. 2010 (AS 2010 67).
 SR 632.10 Anhang
 
 631.012
@@ -1265,7 +1266,7 @@ brutto
 frei
 4.––
 8.50
-7.50
+7.––
 20.—
 20.—
 20.—
@@ -1345,45 +1346,31 @@ Triticale
 
 – – von anderem Getreide
 
-1104.
-
 12 90
 
-19 29
-19 99
-19 99
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
 Getreidekörner, anders bearbeitet (z. B.
-geschält, gequetscht, in Flocken, gerollt,
-geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken
-oder gemahlen
+geschält, gequetscht, in Flocken,
+gerollt, geschnitten oder geschrotet),
+ausgenommen Reis der Nr. 1006;
+Getreidekeime, ganz, gequetscht, in
+Flocken oder gemahlen
 – Körner, gequetscht oder in Flocken
 – – von Hafer
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
+
+19 29
+
 – – von anderem Getreide
 – – – von Gerste
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
+
+19 99
+
 – – – von anderem Getreide
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
+
+19 99
+
 – – – Flocken von anderem Getreide
-zu technischen
-Zwecken
+
+1104.
 
 Zollansatz
 Fr. je 100 kg
@@ -1396,14 +1383,39 @@ brutto
 10.—
 10.—
 
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
 40.—
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+10.—
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+10.—
+
 40.—
 10.—
 10.—
 
-10.—
-
-10.—
 10.—
 10.—
 
@@ -1415,29 +1427,27 @@ Tarifnummer
 
 22 20
 22 20
-
-– – von Hafer
-
 22 20
 
-– – Mahlhafer, geschält, noch ca. 10 %
-ungeschälte Körner enthaltend
-
 23 90
-
-– – von Mais
-
 23 90
-
-– – Maisgrütze, d. h. grob gebrochene
-(geschrotete) Maiskörner, entkeimt
-und geschält
-– – Maiskörner geschrotet
+23 90
 
 29 13
 29 18
+29 22
+29 22
+.
+
+29 32
+29 32
+29 99
+29 99
+30 89
 
 16
+
+Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
@@ -1446,115 +1456,86 @@ Warenbezeichnung
 oder geschrotet)
 – – von Hafer
 
-23 90
+Verwendung
 
-.
-
-Zollordnung im Allgemeinen
-
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+– – von Hafer
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+– – Mahlhafer, geschält, noch ca. 10 % zur Herstellung von
+ungeschälte Körner enthaltend
+fertigen Haferprodukten
+für die menschliche
+Ernährung
+– – von Mais
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+– – Maisgrütze, d. h. grob gebrochene zur Herstellung von
+(geschrotete) Maiskörner, entkeimt Cornflakes
+und geschält
+– – Maiskörner geschrotet
+zu technischen
+Zwecken
 – – von anderem Getreide
 – – – von Dinkel, geschält oder
 gerollt
-
-29 22
-
+zu technischen
+Zwecken
 – – – von Weizen, Roggen,
+zu technischen
 Mengkorn oder Triticale,
+Zwecken
 geschält oder gerollt
 – – – von Hirse
-
-29 22
-
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 – – – von Hirse
-
-29 32
-
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 – – – von Gerste
-
-29 32
-
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 – – – von Gerste
-
-29 99
-
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 – – – von anderem Getreide
-
-29 99
-
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 – – – von anderem Getreide
-
-30 89
-
+zu technischen
+Zwecken
 – Weizenkeime, ganz, gequetscht,
+zur menschlichen
 in Flocken oder gemahlen
-
-Verwendung
+Ernährung, jedoch nicht
+zur Teilentfettung
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-fertigen Haferprodukten
-für die menschliche
-Ernährung
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Herstellung von
-Cornflakes
-
 10.—
-
-zu technischen
-Zwecken
-
-1.—
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-40.—
-
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung, jedoch nicht
-zur Teilentfettung
-
 12.––
 —.60
 
 10.—
 4.50
+1.—
 
+40.—
 40.—
 1.—
 10.—
-14.40
+13.80
 10.—
 10.—
 10.—
@@ -1817,7 +1798,12 @@ Rapssamen
 Schweineschmalz, ausgeschmolzen
 oder ausgepresst
 Schweineschmalz
-Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett
+
+als Hilfsmittel bei der
+Schinkenherstellung
+Schweinefett (einschliesslich Schweine- zu technischen
+schmalz) und Geflügelfett
+Zwecken
 
 Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
 Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
@@ -1834,13 +1820,8 @@ brutto
 3.—
 
 20.—
-
-als Hilfsmittel bei der
-Schinkenherstellung
-zu technischen
-Zwecken
-
 20.—
+1.—
 
 zur Herstellung von
 Speisefetten
@@ -1854,8 +1835,6 @@ Zwecken
 
 zu technischen
 Zwecken
-
-1.—
 
 1.—
 
@@ -2686,6 +2665,13 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
+155.70
+
+zur Herstellung von
+Speiseölen und -fetten
+
+160.95
+
 1513.
 
 1513.
@@ -2721,9 +2707,7 @@ kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
 Fraktionen von Palmkernöl oder
-zur Herstellung von
 Babassuöl, nicht chemisch modifiziert,
-Speiseölen und -fetten
 mit einem Schmelzpunkt, der über
 demjenigen des Palmkern- oder
 Babassuöls liegt, raffiniert
@@ -2736,20 +2720,17 @@ kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
 Rapsöl, Rüböl oder Senföl und ihre
-zu technischen
 Fraktionen, auch raffiniert, aber nicht
-Zwecken
 chemisch modifiziert
+
+zu technischen
+Zwecken
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-155.70
-
 159.60
-
-160.95
 
 1.—
 
@@ -3078,7 +3059,7 @@ frei
 zu technischen
 Zwecken
 
-2.07
+1.70
 
 als Nährstoff für
 Bakterien bei der
@@ -3087,7 +3068,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.30
+––.20
 
 zur industriellen
 Weiterverarbeitung
@@ -3235,6 +3216,11 @@ Andere Säfte als von tropischen
 Früchte, ohne Zusatz von Zucker
 oder anderen Süssstoffen
 
+3.—
+––.10
+
+––.10
+
 zur Herstellung von
 alkoholfreiem
 Traubensaft oder alkoholfreien Mischungen
@@ -3242,17 +3228,15 @@ von Traubensaft mit
 anderen Fruchtsäften
 zur industriellen
 Weiterverarbeitung
+
+15.—
+
 zur Herstellung von
 Produkten der
 Tarifnummer 2007
 
-3.—
 ––.10
 
-––.10
-15.—
-
-––.10
 ––.10
 
 631.012
@@ -3614,24 +3598,6 @@ Karton zu Verpackungszwecken oder Displays
 
 ––.10
 
-zur Herstellung von
-Karton zu Verpackungszwecken oder Displays
-
-––.10
-
-zur Herstellung von
-Zigaretten-Verpackungs-Zuschnitten,
-sog. hinge lid (HL)
-zur Beschichtung von
-geschäumten
-Polystyrolplatten
-zur Verwendung für
-den Displaymarkt oder
-als Standbaumaterial
-für Messen
-
-6.—
-
 4802.
 
 4804.
@@ -3695,6 +3661,24 @@ brutto
 ––.10
 
 ––.10
+
+zur Herstellung von
+Karton zu Verpackungszwecken oder Displays
+
+––.10
+
+zur Herstellung von
+Zigaretten-Verpackungs-Zuschnitten,
+sog. hinge lid (HL)
+zur Beschichtung von
+geschäumten
+Polystyrolplatten
+zur Verwendung für
+den Displaymarkt oder
+als Standbaumaterial
+für Messen
+
+6.—
 
 6.—
 
@@ -3862,26 +3846,6 @@ Weben
 
 ––.50
 
-zum Zwirnen oder
-Weben
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
-zum Umspinnen oder
-Umzwirnen
-
-10.—
-
-zur Herstellung von
-Bürsten- und Pinselwaren, Besen und Staubwischern
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-
-30.—
-
 11 00
 19 00
 11 00/
@@ -3937,6 +3901,26 @@ Fibrillierte Streifen aus Polypropylen
 10.—
 
 55.—
+
+zum Zwirnen oder
+Weben
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
+zum Umspinnen oder
+Umzwirnen
+
+10.—
+
+zur Herstellung von
+Bürsten- und Pinselwaren, Besen und Staubwischern
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+
+30.—
 
 10.—
 
