@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le relevé et le traitement de données agricoles
 919.117.71
 
 (Ordonnance sur les données agricoles)
-du 7 décembre 1998 (Etat le 1er janvier 2009)
+du 7 décembre 1998 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 177, al. 1, 181, al. 1bis et 185, al. 2 et 3, de la loi du 29 avril 1998
@@ -90,7 +90,8 @@ Agriculture
 relative à la taille minimale fixée par l’Office fédéral de la statistique; ces
 données sont énumérées à l’annexe 2 (nos I à VI);
 b.4 servant à l’exécution de la loi sur l’agriculture, notamment celles relatives à
-l’octroi de contributions (annexe 2, nos I à VI, VIII à XVII) et à l’administration du contingentement laitier (annexe 2, nos I à V);
+l’octroi de contributions (annexe 2, nos I à VI, VIII à XVII) et à
+l’administration du contingentement laitier (annexe 2, nos I à V);
 c.
 
 nécessaires aux relevés statistiques prévus par l’ordonnance du 30 juin 1993
@@ -99,8 +100,12 @@ leur obligation de collaborer.
 
 d.6 relatives aux mesures d’améliorations structurelles et à l’aide aux exploitations paysannes considérée comme mesure d’accompagnement social
 (annexe 2, nos XX et XXI);
-e.7 relatives aux unités d’élevage au sens de l’art. 6, let. o, de l’ordonnance du
-27 juin 1995 sur les épizooties8, et comprenant des animaux à onglons, lorsque ces données servent à l’exécution de la loi du 1er juillet 1966 sur les épizooties9, pour autant qu’elles ne soient pas déjà saisies dans le cadre des dispositions énoncées à l’al. 1, let. a et b (annexe 2, nos I et II);
+e.7 relatives aux unités d’élevage comprenant des animaux à onglons, des équidés, de la volaille domestique, des poissons, poissons d’ornement exceptés,
+ou des abeilles, visées aux art. 7 et 18a de l’ordonnance du 27 juin 2005 sur
+les épizooties8, lorsque ces données servent à l’exécution de la loi du
+1er juillet 1966 sur les épizooties9, pour autant qu’elles ne soient pas déjà
+saisies dans le cadre de dispositions énoncées à l’al. 1, let. a et b (annexe 2,
+partie A, numéros I et II);
 f.10 relatives aux exploitations visées dans l’ordonnance du 23 novembre 2005
 sur la production primaire11, pour autant qu’elles ne soient pas encore saisies
 en vertu de l’al. 1, let. a, b ou e (annexe 2, nos I à V);
@@ -112,14 +117,12 @@ données et résultats de contrôle au sens de l’annexe 2, no XXII.
 2 Les données portant sur les structures des exploitations sont relevées auprès des
 
 exploitants.
-3 L’office relève les données:
-
-a.
 
 4
 5
 6
 7
+
 8
 9
 10
@@ -129,15 +132,14 @@ a.
 
 2
 
-sur la transformation et la comptabilité dans le secteur des fruits (annexe 2,
-nos XVIII et XIX);
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 RS 431.012.1
 Introduite par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3554).
-Introduite par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
+Introduite par le ch. I de l’O du 1er mars 2006 (RO 2006 897). Nouvelle teneur selon le
+ch. 4 de l’annexe à l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
 RS 916.401
 RS 916.40
 Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -149,9 +151,16 @@ RS 910.15
 
 Données agricoles
 
-b.
-
 919.117.71
+
+3 L’office relève les données:
+
+a.
+
+sur la transformation et la comptabilité dans le secteur des fruits (annexe 2,
+nos XVIII et XIX);
+
+b.
 
 sur le rendement des cultures fruitières de pommes et de poires en Suisse,
 conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des
@@ -413,6 +422,8 @@ Transmission des données
 
 1 La transmission des données à l’office a lieu:
 
+a.
+
 30
 31
 32
@@ -421,15 +432,8 @@ Transmission des données
 
 6
 
-a.
-
 chaque année, jusqu’au 30 septembre au plus tard, pour les données visées à
 l’art. 2, al. 1, let. a;
-
-b.
-
-dans un délai de 7 jours après toute nouvelle saisie ou mutation, pour les
-données visées à l’art. 8 et relatives aux unités d’élevage comprenant des
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3554).
@@ -444,8 +448,13 @@ Données agricoles
 
 919.117.71
 
+b.
+
+dans un délai de 7 jours après toute nouvelle saisie ou mutation, pour les
+données visées à l’art. 8 et relatives aux unités d’élevage comprenant des
 animaux à onglons et aux détenteurs d’animaux au sens de l’art. 6, let. o, de
 l’ordonnance du 27 juin 1995 sur les épizooties35;
+
 c.
 
 dans un délai d’un mois après toute nouvelle saisie ou mutation, pour les
@@ -495,7 +504,6 @@ l’office une assistance technique pour le développement et l’exploitation d
 38
 39
 40
-41
 
 RS 916.401
 RS 910.91
@@ -504,8 +512,6 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er sept. 2006 (RO 2006 897).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 
@@ -582,19 +588,22 @@ f.
 
 définies par le mandat de prestations (art. 18 de l’O du 7 déc. 1998 concernant le
 prix-cible, les suppléments et les aides dans le domaine du lait44).
-
+41
 42
 43
 44
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2009
 (RO 2007 6443).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4963).
-RS 916.350.2. Actuellement «O concernant les suppléments et les aides dans le domaine
-du lait».
+[RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 annexe 4 ch. 57. RO 2008 3839 art. 15 ch. 1]. Voir actuellement l’O du
+25 juin 2008 (RS 916.350.2).
 
 Données agricoles
 
@@ -606,10 +615,11 @@ Communication des données
 
 1 L’office peut transmettre, selon les annexes 1 à 3: 45
 
-a.46 à l’Office fédéral de la statistique: toutes les données des systèmes d’information, sauf celles portant sur les mesures visant à améliorer les structures,
-l’aide aux exploitations, les contrôles et les résultats de contrôle (annexe 2,
-nos XX, XXI et XXII), en vue de l’exécution du programme pluriannuel des
-activités statistiques;
+a.46 à l’Office fédéral de la statistique: toutes les données des systèmes
+d’information, sauf celles portant sur les mesures visant à améliorer les
+structures, l’aide aux exploitations, les contrôles et les résultats de contrôle
+(annexe 2, nos XX, XXI et XXII), en vue de l’exécution du programme
+pluriannuel des activités statistiques;
 b.47 à l´Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
 l’estivage, aux surfaces cultivées, à la main-d’œuvre et au contingentement
 laitier (annexe 2, nos I et III à VII) ainsi que celles portant sur les aides versées dans le domaine laitier (annexe 3, nos I à VI) et sur le stockage de fruits
@@ -658,8 +668,8 @@ transferts de déchets et de polluants dans les eaux usées, en vigueur depuis l
 
 Agriculture
 
-f.51 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie et aux offices vétérinaires cantonaux et à l’exploitant de la BDTA: les
-données relatives à l’identification des exploitations et des personnes, à
+f.51 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie et aux offices vétérinaires cantonaux et à l’exploitant de la BDTA:
+les données relatives à l’identification des exploitations et des personnes, à
 l’effectif de bétail, à l’estivage et à la quantité de lait transformée dans
 l’exploitation (annexe 2, nos I à IV, XVI et XXII; annexe 3, nos I à IV) pour
 la mise en œuvre de mesures relevant du droit vétérinaire, le soutien de
@@ -1957,9 +1967,9 @@ A
 Remarques
 
 – surfaces herbagères subdivisées selon les cultures
-– surfaces de cultures
 données concernant les
 A
+– surfaces de cultures
 pérennes, subdivisées selon surfaces selon questionles cultures
 naires
 – surfaces cultivées toute
@@ -1973,15 +1983,15 @@ litière, tourbières, haies et
 bosquets champêtres)
 – terres affermées
 A
-– surfaces exploitées par
 A
+– surfaces exploitées par
 tradition à l’étranger
 – surfaces à l’étranger qui
 A
 ne sont pas exploitées par
 tradition
-– surfaces viticoles en forte
 A
+– surfaces viticoles en forte
 pente et en terrasses
 (déclivité à partir de 30 %)
 
@@ -2108,12 +2118,6 @@ Données agricoles
 
 C
 
-C
-C
-
-A
-
-A
 A
 
 A
@@ -2126,19 +2130,27 @@ A
 D
 A
 
+C
+C
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
+
+A
+
 A
 
 C
-C
-C
 
-C
-C
-
-C
-C
-
-C
+A
 
 C
 
@@ -2319,11 +2331,11 @@ IX
 
 Remarques
 
-– surface utile donnant
 données relatives
-droit à la contribution,
-au versement des contrisubdivisée selon les
+– surface utile donnant
+au versement des contridroit à la contribution,
 butions à la surface
+subdivisée selon les
 catégories de surface
 – réduction pour dépassement
 des limites de revenu et de
@@ -2952,8 +2964,8 @@ Remarques
 données relatives au
 versement de contributions pour la garde
 nombre d’UGBFG donnant d’animaux consommant
-droit aux contributions,
 des fourrages grossiers
+droit aux contributions,
 selon les différentes
 catégories de contributions
 nombre d’UGBFG selon
@@ -2985,31 +2997,26 @@ No
 Données agricoles
 
 C
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
 C
 
 C
 C
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
 C
 
 C
-
 C
-
 C
 
 C
@@ -3198,9 +3205,13 @@ Agriculture
 C
 
 C
+
 C
 C
 C
+C
+
+A
 
 A
 A
@@ -3210,15 +3221,11 @@ A
 C
 
 C
-
-C
 C
 
 C
 
 C
-
-A
 
 A
 
@@ -3367,9 +3374,9 @@ Remarques
 25
 
 XVII – surfaces affectées au colza, données relatives au
-au soja, au tournesol, aux
-versement des contribucourges à huile et au lin
+versement des contribuau soja, au tournesol, aux
 tions à la culture
+courges à huile et au lin
 (oléagineux)
 – surfaces affectées aux
 féveroles, aux lupins et aux
@@ -3582,7 +3589,9 @@ légumineuses à graines
 – montant versé pour les
 plantes à fibres
 – montant versé pour les
-betteraves sucrières destinées à la fabrication de sucre
+betteraves sucrières
+destinées à la fabrication de
+sucre
 – quantité se sucre
 – montant versé pour la
 production de plants et
@@ -3608,6 +3617,7 @@ C
 C
 C
 C
+
 C
 C
 C
@@ -3623,6 +3633,7 @@ A
 A
 A
 A
+
 A
 A
 A
@@ -3812,8 +3823,8 @@ des cultures de pommes
 et de poires en Suisse
 – échantillon d’utilisation
 A
-– échantillon de la charge et évaluation du rendement
 A
+– échantillon de la charge et évaluation du rendement
 du calibre des fruits
 des cultures de pommes
 et de poires en Suisse
