@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118944/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -467,7 +467,8 @@ Abgeltungen [Fassung vom 12. 9. 1995]
 Abgeltungen der Gemeinden für die Benützung von Eigentum der Kirchgemeinde wie kirchliche Gebäude,
 Orgeln, Glocken, Kirchenuhren, Kirchgemeindehäuser und dergleichen sind im Rahmen besonderer
 Vereinbarungen zu regeln. Kommt keine Verständigung über solche Abgeltungen zustande, verfügt der
-Regierungsstatthalter des Amtsbezirks, dem die Kirchgemeinde angehört.
+Regierungsstatthalter des Verwaltungskreises [Fassung vom 28. 3. 2006] , dem die Kirchgemeinde
+angehört.
 Art. 59
 Gemeindebeiträge an die Landeskirchen [Fassung vom 12. 9. 1995]
 1 Die Beiträge der Kirchgemeinden an die Landeskirchen sind nach der finanziellen Leistungsfähigkeit der
@@ -492,8 +493,8 @@ Zugehörigkeit
 1 Die evangelisch-reformierte Landeskirche bekennt sich nach ihrer kirchlichen Ordnung zum Evangelium
 
 Jesu Christi gemäss den Grundsätzen der Reformation. Sie ist ein Glied der allgemeinen christlichen
-Kirche und gehört mit den übrigen evangelischen Kirchen zum Schweizerischen evangelischen
 
+Kirche und gehört mit den übrigen evangelischen Kirchen zum Schweizerischen evangelischen
 Kirchenbund.
 2 Angehörige der evangelisch-reformierten Landeskirche sind alle Einwohner des Kantons Bern
 
@@ -542,7 +543,7 @@ Kirchensynode
 
 jeweils auf eine Amtsdauer von vier Jahren durch die in kirchlichen Angelegenheiten Stimmberechtigten
 gewählt.
-Wählbarkeit [Randtitel eingefügt am 11. 12. 1985]
+Wählbarkeit [Randtitel Eingefügt am 11. 12. 1985]
 2 Wählbar in die Kirchensynode sind alle in kirchlichen Angelegenheiten Stimmberechtigten. [Fassung
 
 vom 12. 9. 1995]
@@ -558,8 +559,8 @@ zwischen den Ständen Bern und Solothurn [BSG 411.232.12] mit den seitherigen Er
 
 letztinstanzlich über Beschwerden gegen die Wahl von Abgeordneten. [Fassung vom 10. 4. 2008]
 Art. 65
-Synodalrat
 
+Synodalrat
 1 Oberste Vollzugs-, Aufsichts- und Verwaltungsbehörde der evangelisch-reformierten Landeskirche ist
 
 der Synodalrat. [Fassung vom 5. 11. 1980]
@@ -617,8 +618,8 @@ Stellung zum Bistum Basel
 
 Herstellung und neuen Umschreibung des Bistums Basel [BSG 410.331] diejenige der hohen Stände
 Luzern, Bern, Solothurn und Zug vom 28. März/24. April/2. Mai 1828 für die Organisation des Bistums
-Basel [BSG 410.332] die Übereinkunft vom 11./12. Juni 1864/28. Juli 1865 betreffend die Einverleibung
 
+Basel [BSG 410.332] die Übereinkunft vom 11./12. Juni 1864/28. Juli 1865 betreffend die Einverleibung
 des alten Kantonsteils Bern in das Bistum Basel [BSG 410.334] sowie alle seither ergangenen, in Kraft
 stehenden Beschlüsse der Diözesankonferenz des Bistums Basel, soweit ihnen der Kanton Bern
 zugestimmt hat.
@@ -677,8 +678,8 @@ der kantonalen Synode oder vom Synodalrat ausgeübt werden.
 Art. 73 [Fassung vom 12. 9. 1995]
 Zugehörigkeit
 Angehörige der christkatholischen Landeskirche sind alle Einwohner des Kantons Bern, welche die von
-dieser Landeskirche aufgestellten kirchlichen Erfordernisse erfüllen. Vorbehalten bleiben die
 
+dieser Landeskirche aufgestellten kirchlichen Erfordernisse erfüllen. Vorbehalten bleiben die
 Bestimmungen von Artikel 6.
 Art. 74
 Organisation
@@ -825,6 +826,9 @@ BAG 04–72, in Kraft am 1. 1. 2005
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 23.2.2005 G
 BAG 05–107, in Kraft am 1. 1. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V

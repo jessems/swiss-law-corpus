@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118944/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -473,8 +473,8 @@ Art. 58 [Teneur du 12. 9. 1995]
 Indemnités [Teneur du 12. 9. 1995]
 Les indemnités que doivent verser les communes en dédommagement de l'usage des biens appartenant
 à la paroisse, tels que églises, orgues, cloches, horloges, maisons paroissiales, etc., sont fixées dans le
-cadre d'accords particuliers. Si aucun accord n'intervient quant à ces indemnités, le préfet du district
-auquel appartient la paroisse rend une décision.
+cadre d'accords particuliers. Si aucun accord n'intervient quant à ces indemnités, le préfet de
+l’arrondissement administratif [Teneur du 28. 3. 2006] auquel appartient la paroisse rend une décision.
 Art. 59
 Contributions des paroisses aux Eglises nationales [Teneur du 12. 9. 1995]
 1 Les contributions des paroisses aux Eglises nationales sont calculées en fonction de la capacité
@@ -756,7 +756,7 @@ Au nom du Grand Conseil,
 le président: Meyer
 le chancelier: Schneider
 Appendice
-24.1.1945 L
+6.5.1945 L
 BL 1945/93, en vigueur dès le 1.1.1946
 Modifications
 8.2.1965 L
@@ -842,8 +842,13 @@ l'énergie; en vigueur dès le 1. 1. 2005
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 23.2.2005 L
 ROB 05–107; en vigueur dès le 1. 1. 2006
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+
 29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
