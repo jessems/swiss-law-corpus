@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/180984/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/180987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -56,9 +56,11 @@ Gesetz über die direkten Steuern
 2
 Für die Berechnung der geschuldeten Kantonssteuer wird die einfache Steuer mit dem Steuerfuss multipliziert.
 3
-Der Kantonsrat bestimmt jährlich mit der Genehmigung des Voranschlages den Steuerfuss in Prozenten der einfachen Kantonssteuer. 2)
+Der Kantonsrat bestimmt jährlich mit der Genehmigung des Voranschlages den Steuerfuss in Prozenten der einfachen Kantons2)
+steuer.
+14)
 4
-… 14)
+…
 5
 Der Kanton kann für natürliche und juristische Personen unterschiedliche Steuerfüsse festlegen. 3)
 
@@ -173,9 +175,8 @@ und Grundstücke ausserhalb des Kantons.
 2
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Einkommens und Vermögens, für die nach
 den Art. 5 und 6 eine Steuerpflicht im Kanton besteht.
-14)
 3
-…
+… 14)
 4
 Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zu andern Kantonen
 und zum Ausland nach den Grundsätzen des Bundesrechts über
@@ -667,7 +668,8 @@ b) Kapitalgewinne auf beweglichem Privatvermögen;
 c) Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung; vorbehalten
 sind in all diesen Fällen die Bestimmungen des Erbschafts- und
 Schenkungssteuergesetzes;
-d) Zahlungen aus rückkaufsfähigen privaten Kapitalversicherungen, Art. 22 Abs. 1 lit. a bleibt vorbehalten; 2)
+d) Zahlungen aus rückkaufsfähigen privaten Kapitalversicherun2)
+gen, Art. 22 Abs. 1 lit. a bleibt vorbehalten;
 4)
 e) ...
 f) Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber bzw.
@@ -918,40 +920,40 @@ Art. 37
 1
 Vom Reineinkommen werden als steuerfreie Beträge abgezogen:
 a) ... 5)
-18)
+21)
 als Kinderabzug
 b)
-für minderjährige oder in beruflicher Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige
-Person zur Hauptsache sorgt
+für minderjährige oder in beruflicher Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige Person zur Hauptsache sorgt
 pro Kind
-8000 Fr.
-Werden die Eltern getrennt veranlagt, so steht der
-Abzug jenem Elternteil zu, der zur Hauptsache an
-den Unterhalt des Kindes beiträgt. Der Abzug kann
-nicht beansprucht werden für Kinder, für die der
-steuerpflichtigen Person ein Abzug nach Art. 35 Abs.
+8'400 Fr.
+Werden die Eltern getrennt veranlagt, so steht der Abzug jenem
+Elternteil zu, der zur Hauptsache an den Unterhalt des Kindes
+beiträgt. Der Abzug kann nicht beansprucht werden für Kinder,
+für die der steuerpflichtigen Person ein Abzug nach Art. 35 Abs.
 1 lit. c gewährt wird;
-c) 6) als Unterstützungsabzug
-für jede erwerbsunfähige oder beschränkt arbeitsfähige Person, die unterstützungsbedürftig ist und an
-deren Unterhalt die steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt,
-1'200 Fr.
-Der Abzug kann nicht beansprucht werden, wenn ein
-Abzug nach lit. b oder nach Art. 35 Abs. 1 lit. c gewährt wird;
-d) als Entlastungsabzug
+c) 21) als Unterstützungsabzug
+für jede erwerbsunfähige oder beschränkt arbeitsfähige Person,
+die unterstützungsbedürftig ist und an deren Unterhalt die steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt,
+1'300 Fr.
+Der Abzug kann nicht beansprucht werden, wenn ein Abzug
+nach lit. b oder nach Art. 35 Abs. 1 lit. c gewährt wird;
+d) 21) als Entlastungsabzug
 1. für Personen, die eine AHV-Rente beziehen oder die altershalber zum Bezug einer AHV-Rente berechtigt wären, zum
 Bezug einer IV-Rente Berechtigte sowie vorzeitig pensionierte Steuerpflichtige
-- 9'000 Fr. für in ungetrennter Ehe lebende Steuerpflichtige mit einem Reineinkommen bis 24'000 Fr.
-- 4'500 Fr. für Alleinstehende mit einem Reineinkommen
-bis 16'000 Fr.
+– 9'400 Fr. für in ungetrennter Ehe lebende Steuerpflichtige mit einem Reineinkommen bis 25'200 Fr.
+– 4'700 Fr. für Alleinstehende mit einem Reineinkommen
+bis 16'800 Fr.
 Für je 800 Fr. Reineinkommen mehr beträgt der Abzug 200
-Fr. weniger.
+Fr. weniger;
 2. für die übrigen Steuerpflichtigen
-- 4'500 Fr. für in ungetrennter Ehe lebende Steuerpflichtige mit einem Reineinkommen bis 24'000 Fr.
-- 2'250 Fr. für Alleinstehende mit einem Reineinkommen
-bis 16'000 Fr.
+– 4'700 Fr. für in ungetrennter Ehe lebende Steuerpflichtige mit einem Reineinkommen bis 25'200 Fr.
+– 2'350 Fr. für Alleinstehende mit einem Reineinkommen
+bis 16'800 Fr.
 Für je 800 Fr. Reineinkommen mehr beträgt der Abzug 100
 Fr. weniger;
-e) 2) als Kinderbetreuungsabzug
+21)
+e)
+als Kinderbetreuungsabzug
 
 Schaffhauser Rechtsbuch 1997
 
@@ -963,7 +965,7 @@ Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
 
-höchstens 9'000 Fr. für jedes Kind unter 15 Jahren, für das ein
+höchstens 9'400 Fr. für jedes Kind unter 15 Jahren, für das ein
 Abzug gemäss lit. b dieser Bestimmung beansprucht werden
 kann, soweit Kosten für die Betreuung durch Drittpersonen anfallen, wenn die gemeinsam steuerpflichtigen Eltern einer Erwerbstätigkeit nachgehen oder einer der beiden dauernd arbeitsunfähig ist oder der ledige, getrennt lebende, geschiedene
 oder verwitwete Steuerpflichtige einer Erwerbstätigkeit nachgeht oder dauernd arbeitsunfähig ist.
@@ -980,37 +982,39 @@ V. Steuerberechnung
 1. Tarif 6)
 Art. 38
 1
-Die Einkommenssteuer beträgt: 18)
+Die Einkommenssteuer beträgt: 21)
 0 Prozent für die ersten
-6’000 Fr.
+6’300 Fr.
 1 Prozent für die weiteren
 300 Fr.
 2 Prozent für die weiteren
-1’600 Fr.
+1’700 Fr.
 3 Prozent für die weiteren
-2’000 Fr.
+2’100 Fr.
 4 Prozent für die weiteren
-2'200 Fr.
+2’300 Fr.
 5 Prozent für die weiteren
-7'500 Fr.
+7'900 Fr.
 6 Prozent für die weiteren
-7'500 Fr.
+7’900 Fr.
 7 Prozent für die weiteren
-7’500 Fr.
+7’900 Fr.
 8 Prozent für die weiteren
-7'500 Fr.
+7’900 Fr.
 9 Prozent für die weiteren
-12'000 Fr.
+12’600 Fr.
 10 Prozent für die weiteren
-12'000 Fr.
+12’600 Fr.
 11 Prozent für die weiteren
-68'100 Fr.
+71’500 Fr.
 12 Prozent für die weiteren
-65'800 Fr.
-Für Einkommen über 200’000 Fr. beträgt der Steuersatz einheitlich
+69’100 Fr.
+Für Einkommen über 210’100 Fr. beträgt der Steuersatz einheitlich
 9,9 Prozent.
 2
-Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichtige, die mit Kindern im Sinne von Art. 37 Abs. 1 lit. b zusammenle22
+Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichti-
+
+22
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1018,20 +1022,20 @@ Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
 
-ben, ist für die Ermittlung des satzbestimmenden Einkommens das
+ge, die mit Kindern im Sinne von Art. 37 Abs. 1 lit. b zusammenleben, ist für die Ermittlung des satzbestimmenden Einkommens das
 steuerbare Gesamteinkommen durch den Divisor 1,9 zu teilen.
-Steuerbare Gesamteinkommen über 380'000 Fr. sind nicht zu tei15)
+Steuerbare Gesamteinkommen über 399’400 Fr. sind nicht zu tei21)
 len.
 3
 Massgebend sind die Verhältnisse am Ende der Steuerperiode
-6)
-oder der Steuerpflicht.
+oder der Steuerpflicht. 6)
 3a
 Für ausgeschüttete Gewinne aus Kapitalgesellschaften und Genossenschaften mit Sitz in der Schweiz wird die Steuer zum halben
 Satz des steuerbaren Gesamteinkommens berechnet, sofern die
 steuerpflichtige Person eine Beteiligungsquote von mindestens 20
 Prozent am Kapital hält oder die Beteiligung einen Verkehrswert
-von mindestens 2 Millionen Franken aufweist. 3)
+3)
+von mindestens 2 Millionen Franken aufweist.
 4
 Das steuerpflichtige Einkommen wird für die Steuerberechnung
 auf die nächsten hundert Franken abgerundet.
@@ -1057,14 +1061,13 @@ kannten Form der gebundenen Selbstvorsorge, gleichartige Kapitalabfindungen des 
 einmalige Zahlungen bei Tod oder für bleibende körperliche oder
 gesundheitliche Nachteile werden gesondert besteuert. Sie unterliegen stets einer vollen Jahressteuer.
 2
-Die Steuer wird zu einem Fünftel des Tarifs nach Art. 38 berech6)
-net.
+Die Steuer wird zu einem Fünftel des Tarifs nach Art. 38 berechnet. 6)
 3
 Die Sozialabzüge nach Art. 37 werden nicht gewährt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2010
 
 23
 
@@ -1533,7 +1536,8 @@ dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen be
 j) die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern
 deren Anleger ausschliesslich steuerbefreite Einrichtungen der
 beruflichen Vorsorge nach lit. d oder steuerbefreite inländische
-Sozialversicherungs- und Ausgleichskassen nach lit. e sind. 16)
+16)
+Sozialversicherungs- und Ausgleichskassen nach lit. e sind.
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -1864,9 +1868,7 @@ Gesetz über die direkten Steuern
 rechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und
 Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne
 der Art. 69, 76 und 77 in kausalem Zusammenhang stehen.
-2)
-
-Art. 78
+Art. 78 2)
 Kapitalgesellschaften und Genossenschaften, deren statutarischer HoldingZweck zur Hauptsache in der dauernden Verwaltung von Beteili- gesellschaften
 gungen besteht und die in der Schweiz keine Geschäftstätigkeit
 ausüben, entrichten auf dem Reingewinn keine Steuer, sofern die
@@ -1999,7 +2001,8 @@ d)
 Beteiligungen gemäss Art. 76 entfällt, wird eine Kapitalsteuer
 15)
 von 0,5 ‰ erhoben;
-bei Holdinggesellschaften (Art. 78) und Verwaltungsgesellschaften (Art. 79) 0,025 ‰ des steuerpflichtigen Eigenkapitals, mindestens jedoch 100 Fr. (einfache Steuer); 2)
+bei Holdinggesellschaften (Art. 78) und Verwaltungsgesellschaften (Art. 79) 0,025 ‰ des steuerpflichtigen Eigenkapi2)
+tals, mindestens jedoch 100 Fr. (einfache Steuer);
 bei Vereinen, Stiftungen und den übrigen juristischen Personen 0,3 ‰ des steuerpflichtigen Eigenkapitals; 100'000 Fr.
 werden als steuerfreier Betrag in Abzug gebracht; 15)
 bei kollektiven Kapitalanlagen mit direktem Grundbesitz 0,3 ‰
@@ -2031,7 +2034,8 @@ Von der Minimalsteuer auf Grundstücken sind ausgenommen:
 a) neugegründete juristische Personen im Gründungsjahr und in
 den folgenden drei Steuerjahren, wenn sie nicht aus Umwandlungen hervorgegangen sind;
 b) Juristische Personen, welche die Voraussetzungen für die
-Bundeshilfe gemäss Art. 33 des Wohnraumförderungsgesetzes oder Art. 51 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen; 15)
+Bundeshilfe gemäss Art. 33 des Wohnraumförderungsgesetzes oder Art. 51 und 52 des Wohnbau- und Eigentumsförde15)
+rungsgesetzes erfüllen;
 c)
 Vereine, Stiftungen und die übrigen juristischen Personen, die
 kein nach kaufmännischer Art geführtes Gewerbe betreiben;
@@ -2238,7 +2242,6 @@ Referentinnen
 48
 
 Art. 98
-1
 Im Ausland wohnhafte Künstler bzw. Künstlerinnen, Sportler bzw.
 Sportlerinnen und Referenten bzw. Referentinnen sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für
 weitere damit verbundene Entschädigungen steuerpflichtig. Dies
@@ -2253,6 +2256,7 @@ Die Steuer beträgt:
 25 %;
 - bei Tageseinkünften über 3'000 Fr.
 30 %.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2309,10 +2313,17 @@ Schaffhauser Rechtsbuch 1997
 
 641.100
 
-Empfänger und
-Empfängerinnen von
-privatrechtlichen
-Vorsorgeleistungen
+Gesetz über die direkten Steuern
+
+Art. 102
+Empfänger und 1 Im Ausland wohnhafte Empfänger bzw. Empfängerinnen von
+EmpfängerLeistungen aus schweizerischen privatrechtlichen Einrichtungen
+innen von
+privatrechtlichen der beruflichen Vorsorge oder aus anerkannten Formen der geVorsorgebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton
+leistungen
+sind hierfür steuerpflichtig.
+2
+Die Steuer beträgt bei Renten 10 % der Bruttoeinkünfte; bei Kapitalleistungen 7 %.
 
 Arbeitnehmer
 und Arbeitnehmerinnen
@@ -2322,16 +2333,6 @@ Transporten
 
 Begriffsbestimmung
 
-Gesetz über die direkten Steuern
-
-Art. 102
-1
-Im Ausland wohnhafte Empfänger bzw. Empfängerinnen von
-Leistungen aus schweizerischen privatrechtlichen Einrichtungen
-der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton
-sind hierfür steuerpflichtig.
-2
-Die Steuer beträgt bei Renten 10 % der Bruttoeinkünfte; bei Kapitalleistungen 7 %.
 Art. 103
 Im Ausland wohnhafte Arbeitnehmer bzw. Arbeitnehmerinnen, die
 für Arbeit im internationalen Verkehr an Bord eines Schiffes oder
@@ -2988,9 +2989,8 @@ Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
 2
 Eine von einer Behörde angesetzte Frist wird erstreckt, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch innert
 der Frist gestellt worden ist.
-8)
 3
-Bezüglich Gerichtsferien gilt Art. 39 Abs. 2 VRG.
+Bezüglich Gerichtsferien gilt Art. 39 Abs. 2 VRG. 8)
 
 62
 
@@ -3287,10 +3287,7 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
-
-Art. 152
-
-19)
+Art. 152 19)
 
 Art. 153
 Im Einspracheverfahren hat die Steuerbehörde die gleichen Be- Befugnisse der
@@ -3559,10 +3556,8 @@ Art. 172
 1
 Die Steuerforderungen von Kanton, Gemeinde und Kirchgemeinde sind gleich zu behandeln; insbesondere werden bezogene und
 erlassene Steuern anteilmässig angerechnet.
-2)
 2
-Der Kantonsrat
-regelt den Bezug der Steuern oder einzelner
+Der Kantonsrat 2) regelt den Bezug der Steuern oder einzelner
 Steuerarten durch Dekret.
 
 Vorläufige
@@ -4101,7 +4096,8 @@ Beweismittel aus einem Nachsteuerverfahren dürfen in einem
 Strafverfahren wegen Steuerhinterziehung nur dann verwendet
 werden, wenn sie weder unter Androhung einer Veranlagung nach
 pflichtgemässem Ermessen (Art. 148 Abs. 2) mit Umkehr der Beweislast im Sinne von Art. 150 Abs. 2 noch unter Androhung einer
-Busse wegen Verletzung von Verfahrenspflichten beschafft wurden. 20)
+Busse wegen Verletzung von Verfahrenspflichten beschafft wur20)
+den.
 2
 Nach Abschluss der Untersuchung trifft die kantonale Steuerverwaltung eine Straf- oder Einstellungsverfügung, die sie den betroffenen Personen schriftlich eröffnet.
 Schaffhauser Rechtsbuch 1997
@@ -4440,9 +4436,6 @@ Art. 232 7)
 Die Art. 21, 68 und 71 Abs. 1a in der Fassung gemäss Beschluss
 des Kantonsrates vom 5. September 2005 finden erstmals Anwendung auf Umstrukturierungstatbestände, die sich ab dem 1. Juli
 2004 verwirklicht haben.
-Fussnoten:
-1) Amtsblatt 2000, S. 1243.
-2) Fassung gemäss G vom 15. September 2003, in Kraft getreten am
 
 92
 
@@ -4452,6 +4445,9 @@ Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
 
+Fussnoten:
+1) Amtsblatt 2000, S. 1243.
+2) Fassung gemäss G vom 15. September 2003, in Kraft getreten am
 1. Januar 2004 (Amtsblatt 2003, S. 1821, S. 1820).
 3) Eingefügt durch G vom 15. September 2003, in Kraft getreten am 1.
 Januar 2004 (Amtsblatt 2003, S. 1821, S. 1820).
@@ -4490,6 +4486,8 @@ Januar 2009 (Amtsblatt 2009, S. 282, S. 283).
 1. Januar 2009 (Amtsblatt 2009, S. 282, S. 283).
 20) Eingefügt durch KRB vom 27. Oktober 2008, in Kraft getreten am 1.
 Januar 2009 (Amtsblatt 2009, S. 282, S. 283).
+21) Fassung gemäss KRB vom 16. März 2009, in Kraft getreten am 1.
+Januar 2010 (Amtsblatt 2009, S. 442).
 
 Schaffhauser Rechtsbuch 1997
 
