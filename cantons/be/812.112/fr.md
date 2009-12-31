@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105389/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -165,7 +165,7 @@ développements aux plans national et international, la planification des soins,
 investissements et les essais pilotes.
 Art. 16
 4. Organisation et indemnisation
-1 Le secrétariat est assuré par l’Office du médecin cantonal.
+1 Le secrétariat est assuré par l’Office des hôpitaux [Teneur du 20. 1. 2010] .
 2 L’article 7, alinéas 2 et 3 ainsi que l’article 8 sont applicables par analogie.
 
 Art. 17
@@ -201,16 +201,17 @@ Le service de la SAP compétent pour exécuter les tâches découlant de la lég
 hospitaliers est
 a
 
-l’Office des hôpitaux pour les soins somatiques,
+l’Office des hôpitaux pour les soins somatiques, préhospitaliers et psychiatriques, [Teneur du 20.
+1. 2010]
 
 b
 
-le Secrétariat général pour les soins psychiatriques ainsi que la préparation et la mise en œuvre
-de la stratégie de propriétaire selon les articles 94 et 95,
+le Secrétariat général pour la préparation et la mise en œuvre de la stratégie de propriétaire
+selon les articles 94 et 95. [Teneur du 20. 1. 2010]
 
 c
 
-l’Office du médecin cantonal pour les soins préhospitaliers.
+... [Abrogée le 20. 1. 2010]
 
 2. Soins hospitaliers
 2.1 Contrats de prestations
@@ -282,6 +283,7 @@ des consultations en matière de grossesse.
 
 Art. 24
 Assurance-qualité
+
 1 Sont mentionnés dans le contrat cadre
 
 a
@@ -348,8 +350,8 @@ obligations et le volume des prestations à fournir par voie de décision.
 2.2 Financement
 2.2.1 Dispositions générales
 Art. 30
-Principe
 
+Principe
 1 La rétribution des prestations hospitalières et des prestations de formation au sens de la LSH et de la
 
 présente ordonnance requiert la conclusion d’un contrat de prestations avec le canton.
@@ -476,15 +478,29 @@ Principe
 1 Le canton verse chaque année aux prestataires une rétribution dépendante des prestations sous forme
 
 de forfait d’investissement à affectation liée.
-2 Le forfait d’investissement est fixé par la SAP et correspond à un pourcentage de la rétribution annuelle
+2 Le forfait d’investissement est fixé par la SAP et correspond à un pourcentage des charges annuelles
 
-des prestations.
-3 Les prestataires utilisent le forfait pour financer les investissements inférieurs à 500 000 francs. Pour
+d’exploitation nettes. [Teneur du 28. 10. 2009]
+3 Les charges d’exploitation nettes sont calculées selon l’article 44a. [Teneur du 28. 10. 2009]
+4 Les prestataires utilisent le forfait pour financer les investissements inférieurs à 500 000 francs. Pour
 
-l’Hôpital de l’Ile, le seuil est fixé à 2 millions de francs.
+l’Hôpital de l’Ile, le seuil est fixé à 2 millions de francs. [Ancien alinéa 3]
+Art. 44a [Introduit le 28. 10. 2009]
+Calcul des charges d’exploitation nettes
+1 Pour autant que le canton rétribue les prestations de traitement et de séjour des patients et des
+
+patientes selon le système du forfait par cas, les charges d’exploitation nettes équivalent à la somme des
+sorties pondérées multipliée par le prix de base.
+2 Si les prestations sont rétribuées selon un système évoqué à l’article 35, les charges d’exploitation
+
+nettes équivalent à la somme des journées de soins multipliée par le forfait journalier.
+3 Le forfait journalier est calculé par analogie selon les dispositions de l’article 34, alinéas 1 à 3.
+
 Art. 45
 Affectation
-1 La rétribution liée aux prestations sert à financer
+1 La rétribution liée aux prestations sert à financer les coûts des investissements pour [Teneur du 28. 10.
+
+2009]
 
 a
 
@@ -587,6 +603,7 @@ Art. 55
 Les coûts d’acquisition du terrain comprennent le prix d’achat ainsi que les coûts accessoires tels que les
 frais d’estimation, de bornage et de mutation.
 Art. 56
+
 3. Coûts de construction
 Sont considérés comme coûts de construction les frais engagés par le prestataire pour
 a
@@ -691,7 +708,6 @@ Calcul du remboursement
 1 Le montant à rembourser équivaut au montant de la rétribution après déduction des amortissements
 
 annuels depuis son versement, majoré d’un intérêt courant à compter de la naissance du droit au
-
 remboursement.
 2 Lorsqu’un prestataire utilise les recettes provenant du changement d’affectation ou de l’aliénation
 
@@ -748,6 +764,7 @@ Art. 66
 Les charges d’infrastructure, les charges de personnel et les charges pour biens, services et
 marchandises occasionnées par l’activité médicale privée pour les consultations en cabinet privé sont
 intégralement rétribuées sur la base d’un accord contractuel entre l’hôpital et le médecin habilité.
+
 Art. 67
 Indemnité
 1. Règlement
@@ -811,6 +828,7 @@ Art. 73
 Convention avec l’Hôpital de l’Ile
 Le Conseil-exécutif conclut avec l’organe compétent de la fondation de l’Hôpital de l’Ile une convention
 réglant la direction, l’organisation et les conditions de propriété de l’hôpital.
+
 2 Sont réservés les instruments de pilotage prévus dans la LSH, en particulier la conclusion des contrats
 
 cadres et des contrats de prestations annuels. Une réglementation divergente peut être adoptée pour la
@@ -819,7 +837,6 @@ Art. 74
 Rattachement administratif
 En ce qui concerne les prestations régies par la LSH, l’Hôpital de l’Ile est rattaché administrativement à la
 SAP.
-
 Art. 75
 Remise de rapports au Conseil-exécutif
 1 Le conseil d’administration de l’Hôpital de l’Ile remet au moins une fois par année au Conseil-exécutif un
@@ -895,6 +912,7 @@ Audition préalable aux nominations
 SAP et la Direction de l’instruction publique avant de nommer le président ou la présidente de sa direction
 ainsi que les membres de cette dernière responsables du domaine médical et du domaine de
 l’enseignement et de la recherche.
+
 2 Le Conseil-exécutif entend la direction de l’Université avant de nommer le président ou la présidente du
 
 comité de direction de l’hôpital psychiatrique universitaire.
@@ -905,7 +923,6 @@ l’Université, la SAP et la Direction de l’instruction publique avant d’at
 sein des unités administratives figurant à l’annexe 2 de l’ordonnance du 27 mai 1998 sur l’Université
 (OUni) [RSB 436.111.1] .
 3. Soins préhospitaliers
-
 3.1 Prestataires et contrats de prestations
 Art. 78
 Centrale d’appels sanitaires urgents
@@ -940,9 +957,9 @@ Services de sauvetage régionaux et autres prestataires
 1 Les services de sauvetage régionaux assurent les soins préhospitaliers en faveur de la population de la
 
 zone d’intervention qui leur est attribuée par le Conseil-exécutif.
-2 En suivant les directives de l’Office du médecin cantonal, les services de sauvetage régionaux et les
+2 En suivant les directives de l’Office des hôpitaux, les services de sauvetage régionaux et les autres
 
-autres prestataires selon l’article 57 LSH
+prestataires selon l’article 57 LSH [Teneur du 20. 1. 2010]
 a
 
 tiennent à disposition le personnel et le matériel sanitaire nécessaires pour les interventions de
@@ -968,6 +985,7 @@ Les articles 25 à 29 s’appliquent par analogie.
 Art. 82
 Tarif et prix
 Les prestations de sauvetage sont rétribuées par les patients et les patientes ou leurs assureurs selon les
+
 tarifs et les prix en vigueur conformément aux prescriptions du droit fédéral des assu-rances sociales.
 Art. 83
 Prestation de base fixe
@@ -976,7 +994,6 @@ Prestation de base fixe
 
 distincte versée au prestataire.
 Art. 84
-
 Formation
 Des contributions forfaitaires particulières sont versées pour rétribuer les prestations fournies au titre de la
 formation pratique d’ambulanciers et d’ambulancières.
@@ -985,10 +1002,11 @@ formation pratique d’ambulanciers et d’ambulancières.
 prestations de formation.
 Art. 85
 Service de garde des médecins de service
-1 L’Office du médecin cantonal verse aux médecins de service une indemnité forfaitaire fixée
+1 L’Office des hôpitaux [Teneur du 20. 1. 2010] verse aux médecins de service une indemnité forfaitaire
 
-périodiquement par le Conseil-exécutif pour leur disponibilité à effectuer des interventions de sauvetage
-(service de garde), indépendamment de la rémunération due par des tiers pour les interventions effectives.
+fixée périodiquement par le Conseil-exécutif pour leur disponibilité à effectuer des interventions de
+sauvetage (service de garde), indépendamment de la rémunération due par des tiers pour les
+interventions effectives.
 2 La SAP octroie aux médecins de service une indemnité pour les frais occasionnés par la participation
 
 aux cours de formation continue.
@@ -1020,17 +1038,17 @@ Art. 90
 Dispositions applicables
 Les articles 49 et 50, les articles 52 à 59, l’article 60, lettres a à e ainsi que les articles 61 et 62 sont
 applicables par analogie pour le financement des investissements.
+
 Art. 91
 Acquisition commune
 1 Au moment d’autoriser la rétribution, il est possible d’imposer à des prestataires d’acquérir en commun
 
 des biens d’investissement.
-2 L’Office du médecin cantonal fixe la date de l’acquisition commune.
+2 L’Office des hôpitaux [Teneur du 20. 1. 2010] fixe la date de l’acquisition commune.
 
 4. Service sanitaire coordonné
 Art. 92
 Les tâches et les compétences de la SAP en matière de protection de la population sont déterminées par
-
 la loi cantonale du 24 juin 2004 sur la protection de la population et sur la protection civile (LCPPCi) [RSB
 521.1]et par l’ordonnance cantonale du 27 octobre 2004 sur la protection de la population (OPP) [RSB
 521.10].
@@ -1088,6 +1106,7 @@ lettre a LCCF.
 
 risques.
 Art. 97
+
 Prêts et cautionnements
 L’organe cantonal compétent en matière d’autorisation de dépenses peut accorder des prêts et des
 cautionnements aux sociétés afin d’assurer les ressources financières nécessaires.
@@ -1096,7 +1115,6 @@ cautionnements aux sociétés afin d’assurer les ressources financières néce
 Art. 98
 Conditions d’octroi d’une autorisation
 1. Conditions générales
-
 1 L’autorisation d’exploiter requise selon l’article 71 LSH est délivrée aux prestataires de soins hospitaliers
 
 lorsque les conditions d’octroi prévues par les dispositions de la LSH et de la présente ordonnance sont
@@ -1155,12 +1173,13 @@ Art. 102
 1 L’approvisionnement pharmaceutique est assuré dans les hôpitaux par une pharmacie d’hôpital interne
 
 à l’établissement et dans les autres institutions de soins aigus par une pharmacie privée interne
-conformément aux dispositions de la loi du 2 décembre 1984 sur la santé publique (LSP)[RSB 811.01] et
+conformément aux dispositions de la loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01] et
 de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire
-(ordonnance sur la santé publique, OSP)[RSB 811.111].
+(ordonnance sur la santé publique, OSP) [RSB 811.111].
 2 Il peut être renoncé exceptionnellement à cette exigence lorsque la gestion d’une pharmacie d’hôpital ou
 
 d’une pharmacie privée interne n’est pas pertinente pour des raisons d’exploitation.
+
 3 La procédure d’autorisation concernant une pharmacie d’hôpital ou une pharmacie privée est intégrée
 
 dans la procédure d’autorisation d’exploiter un hôpital ou une autre institution de soins aigus.
@@ -1173,7 +1192,6 @@ Les titulaires d’une autorisation d’exploiter sont tenus d’informer l’au
 des modifications importantes concernant le programme d’exploitation, la prise en charge des urgences et
 l’approvisionnement pharmaceutique.
 6.2 Prestataires de soins préhospitaliers
-
 Art. 104
 Conditions d’octroi d’une autorisation
 1. Conditions générales
@@ -1212,8 +1230,9 @@ les moyens de transport disponibles et leur équipement.
 
 Art. 107
 Obligation d’informer
-Les titulaires d’une autorisation d’exploiter sont tenus d’informer l’Office du médecin cantonal avant de
-procéder à des modifications importantes du programme d’exploitation.
+Les titulaires d’une autorisation d’exploiter sont tenus d’informer l’Office des hôpitaux [Teneur du 20. 1.
+2010] avant de procéder à des modifications importantes du programme d’exploitation.
+
 6.3 Remise de données, établissement de statistiques et protection des données
 Art. 108
 Remise de données et établissement de statistiques
@@ -1226,6 +1245,7 @@ la statistique médicale et la statistique des établissements de santé non hos
 
 planification des soins hospitaliers et préhospitaliers.
 Art. 109
+
 Loi sur la protection des données
 La Commission des soins hospitaliers, la Commission des soins psychiatriques, la Commission des soins
 préhospitaliers, l’organe de médiation ainsi que les prestataires de soins hospitaliers et préhospitaliers qui
@@ -1236,7 +1256,6 @@ Art. 110
 7. Dispositions transitoires
 Art. 111
 Commission des soins hospitaliers
-
 La Commission des soins hospitaliers entre en activité le 1er juillet 2006.
 Art. 112
 Commission des soins psychiatrique
@@ -1284,7 +1303,6 @@ Compétence des centrales d’appels sanitaires urgents
 Les centrales d’appels sanitaires urgents en activité restent compétentes pour la zone qui leur est
 attribuée jusqu’à la mise en service de la centrale unique couvrant l’ensemble du territoire cantonal.
 Art. 121
-
 Autorisation d’exploiter
 1. Prestataires de soins hospitaliers
 1 Les autorisations d’exploiter délivrées aux prestataires de soins hospitaliers en vertu de l’ancien droit
@@ -1324,6 +1342,7 @@ institution de soins aux malades (RSB 812.131.11),
 (OCASS) (RSB 812.143.21)
 5. ordonnance du 30 juin 1999 sur l’école préparant aux soins infirmiers en psychiatrie (OPsy) (RSB
 812.241),
+
 6. ordonnance du 16 décembre 1981 sur la Commission de surveillance des cliniques
 psychiatriques (RSB 812.511.1),
 7. ordonnance du 19 décembre 1979 concernant les taxes de traitement ambulatoire dans les
@@ -1390,10 +1409,13 @@ Perfectionnement:
 Appendice
 30.11.2005 O
 ROB 06–10; en vigueur dès le 1. 1. 2006, le 1. 7. 2006, le 1. 1. 2007 et le 1. 1. 2008
-
 Modifications
 22.10.2008 O
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 21.1.2009 O
 ROB 09–18 (II.); O sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance
 sociale (O d'organisation SAP, OO SAP); en vigueur dès le 1. 1. 2009
+28.10.2009 O
+ROB 09–129; en vigueur dès le 1. 1. 2010
+20.1.2010 O
+ROB 10–21; en vigueur dès le 1. 1. 2010
