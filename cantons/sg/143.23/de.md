@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2009"
+title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/78116/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/78117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 143.23
 
 Regierungsbeschluss
-über die Besoldungsansätze für das Staatspersonal im Jahr 2009
-vom 9. Dezember 2008 1
+über die Besoldungsansätze für das Staatspersonal im Jahr 2010
+vom 8. Dezember 2009 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 21 Abs. 2 der Besoldungsverordnung vom
@@ -23,76 +23,31 @@ als Beschluss:
 Art. 1.
 1 Die Jahresbesoldungen gemäss Besoldungsverordnung sowie
 Entschädigungen und Zulagen nach Art. 10 der Besoldungsverordnung
-werden um 3,0 Prozent erhöht.3
+bleiben unverändert.3
 Art. 2.
 1 Die Inkonvenienzzulagen, die Ansätze der Kinder- und Ausbildungszulagen
 sowie die Geburts- und Familienzulage bleiben unverändert.
 Art. 3.
 1 Der Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal
-im Jahr 2008 vom 4. Dezember 20074 wird aufgehoben.
+im Jahr 2009 vom 9. Dezember 20084 wird aufgehoben.
 Art. 4.
-1 Dieser Regierungsbeschluss wird ab 1. Januar 2009 angewendet.
-Die Präsidentin der Regierung:
-Heidi Hanselmann
-Der Leiter der Staatskanzlei a.i.:
-Rolf Vorburger
+1 Dieser Regierungsbeschluss wird ab 1. Januar 2010 angewendet.
+Der Präsident der Regierung:
+Josef Keller
+Der Staatssekretär:
+Canisius Braun
 Anhang
 
-Besoldungstabelle für das Jahr 2009
+Besoldungstabelle für das Jahr 2010
 nach Art. 2 ff. der Besoldungsverordnung5 sowie in Anwendung des
 Regierungsbeschlusses über die Besoldungsansätze für das Staatspersonal im
-Jahr 2009 vom 9. Dezember 2008.
+Jahr 2010 vom 8. Dezember 2009.
 
 1.Ansätze der Besoldungsklassen
-Grundbesoldung
-(ohne 13. Monatsgehalt
-
-Jahresbesoldung
-(mit 13. Monatsgehalt)
-
-29 827.20 bis
-32 010.00 bis
-34 197.60 bis
-36 326.40 bis
-38 457.60 bis
-40 844.40 bis
-43 238.40 bis
-45 633.60 bis
-48 025.20 bis
-50 725.20 bis
-53 690.40 bis
-56 392.80 bis
-59 046.00 bis
-61 194.00 bis
-63 865.20 bis
-66 530.40 bis
-69 724.80 bis
-73 183.20 bis
-76 654.80 bis
-80 119.20 bis
-
-32 312.80 bis
-34 677.50 bis
-37 047.40 bis
-39 353.60 bis
-41 662.40 bis
-44 248.10 bis
-46 841.60 bis
-49 436.40 bis
-52 027.30 bis
-54 952.30 bis
-58 164.60 bis
-61 092.20 bis
-63 966.50 bis
-66 293.50 bis
-69 187.30 bis
-72 074.60 bis
-75 535.20 bis
-79 281.80 bis
-83 042.70 bis
-86 795.80 bis
-
 Klasse
+
+Grundbesoldung
+(ohne 13. Monatsgehalt)
 
 1
 2
@@ -114,6 +69,31 @@ Klasse
 18
 19
 20
+21
+22
+
+29 827.70 bis
+32 010.00 bis
+34 197.60 bis
+36 326.40 bis
+38 457.60 bis
+40 844.40 bis
+43 238.40 bis
+45 633.60 bis
+48 025.20 bis
+50 725.20 bis
+53 690.40 bis
+56 392.80 bis
+59 046.00 bis
+61 194.00 bis
+63 865.20 bis
+66 530.40 bis
+69 724.80 bis
+73 183.20 bis
+76 654.80 bis
+80 119.20 bis
+83 846.40 bis
+87 579.60 bis
 
 36 682.80
 39 370.80
@@ -135,6 +115,34 @@ Klasse
 90 015.60
 94 285.20
 98 546.40
+103 130.40
+107 721.60
+
+Jahresbesoldung
+(mit 13. Monatsgehalt)
+
+32 312.80 bis
+34 677.50 bis
+37 047.40 bis
+39 353.60 bis
+41 662.40 bis
+44 248.10 bis
+46 841.60 bis
+49 436.40 bis
+52 027.30 bis
+54 952.30 bis
+58 164.60 bis
+61 092.20 bis
+63 966.50 bis
+66 293.50 bis
+69 187.30 bis
+72 074.60 bis
+75 535.20 bis
+79 281.80 bis
+83 042.70 bis
+86 795.80 bis
+90 833.60 bis
+94 877.90 bis
 
 39 739.70
 42 651.70
@@ -156,19 +164,19 @@ Klasse
 97 516.90
 102 142.30
 106 758.60
-
-21
-
-83 846.40 bis
-
-103 130.40
-
-90 833.60 bis
-
 111 724.60
+116 698.40
 
-22
 23
+
+91 580.40 bis
+
+112 640.40
+
+99 212.10 bis
+
+122 027.10
+
 24
 25
 26
@@ -184,8 +192,6 @@ Klasse
 36
 37
 
-87 579.60 bis
-91 580.40 bis
 95 574.00 bis
 99 573.60 bis
 104 098.80 bis
@@ -201,8 +207,6 @@ Klasse
 208 665.60
 218 503.20
 
-107 721.60
-112 640.40
 117 553.20
 122 474.40
 128 041.20
@@ -212,8 +216,6 @@ Klasse
 152 953.20
 159 510.00
 
-94 877.90 bis
-99 212.10 bis
 103 538.50 bis
 107 871.40 bis
 112 773.70 bis
@@ -229,8 +231,6 @@ Klasse
 226 054.40
 236 711.80
 
-116 698.40
-122 027.10
 127 349.30
 132 680.60
 138 711.30
@@ -243,29 +243,27 @@ Klasse
 2.Sozialzulagen
 Fr.
 
-Jährliche Familienzulage (Härtefallregelung)
+Jährliche Familienzulage
 Jährliche Kinderzulage für in der Schweiz wohnhafte Kinder6
 
-2520.00
+2520.-
 
-- für das erste und das zweite Kind je
-- für das dritte und jedes weitere Kind je
+für das erste und das zweite Kind je
+für das dritte und jedes weitere Kind je
 Jährliche Ausbildungszulage für in der Schweiz wohnhafte Kinder7
 
-2400.00
-2816.40
+2400.2816.40
 
-- für jedes Kind je
+für jedes Kind je
 Geburtszulage
 
-3000.00
-1360.00
+3000.1360.-
 
-1 In Vollzug ab 1. Januar 2009.
-2 sGS 143.2..
+1 In Vollzug ab 1. Januar 2010.
+2 sGS 143.2.
 3 Ausgeglichener Indexstand 106,0 Punkte (Basis Dezember 2005 = 100
 Indexpunkte).
-4 nGS 31-113 (sGS 143.23).
+4 nGS 43-144 (sGS 143.23).
 5 sGS 143.2.
 6 Regelung für Kinderzulagen für Kinder im Ausland nach Art. 4 Abs. 3 des
 Bundesgesetzes über die Familienzulagen (SR 836.2; abgekürzt FamZG) und
