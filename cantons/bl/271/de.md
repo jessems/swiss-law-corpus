@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/10230/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/10231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2788"
 format: "pdf"
 ---
@@ -55,6 +55,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+07.05.2009
+
+36.1212
+
+01.01.2010
+
+LRV 2008-227 (G Familienzulagen)
 
 24.04.2008
 
@@ -156,7 +164,7 @@ Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 SR 830.1
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 2
 
@@ -269,7 +277,7 @@ Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 4
 
@@ -396,7 +404,7 @@ Vorinstanz zurück.
 
 GS 22.34, SGS 221
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 6
 
@@ -522,7 +530,7 @@ Ergänzung vom 17. November 2005 (GS 35.895), in Kraft seit 1. März 2006.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 GS 22.34, SGS 221
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 8
 
@@ -649,7 +657,7 @@ Fassung vom 8. Januar 1998 (GS 33.331), in Kraft seit 1. Januar 1999.
 Fassung vom 8. Januar 1998 (GS 33.332), in Kraft seit 1. Januar 1999.
 Fassung vom 8. Januar 1998 (GS 33.332), in Kraft seit 1. Januar 1999.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 10
 
@@ -754,7 +762,7 @@ Angefochten werden können:
 a. Beschlüsse des Landrates;
 b. Verfügungen und Entscheide des Regierungsrates bei W ahlen und Abstimmungen;
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 12
 
@@ -775,10 +783,8 @@ d.
 
 271
 
-4
-
-In Verbindung mit der Verletzung der Gemeindeautonomie können überdies die
 mit der verwaltungsgerichtlichen Beschwerde zulässigen Rügen (§ 45) vorgebracht werden.
+
 V.
 
 Kompetenzstreitigkeiten
@@ -862,11 +868,8 @@ Zur Beschwerde ist die vollziehende Behörde der Gemeinde berechtigt.
 3
 Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich
 beim Verfassungsgericht einzureichen.
-
-3
-
-Die Zuständigkeit des Zivilgerichts schliesst die Zuständigkeit des Kantonsgerichts als Verwaltungsgericht aus.
-
+4
+In Verbindung mit der Verletzung der Gemeindeautonomie können überdies die
 1
 2
 3
@@ -877,13 +880,16 @@ GS 27.820, SGS 120
 Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
 GS 27.820, SGS 120
 
+3
+
+Die Zuständigkeit des Zivilgerichts schliesst die Zuständigkeit des Kantonsgerichts als Verwaltungsgericht aus.
 1
 2
 
 Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 14
 
@@ -992,7 +998,7 @@ werden.
 Ergänzung vom 8. Januar 1998 (GS 33.333), in Kraft seit 1. Januar 1999.
 Fassung vom 17. November 2005 (GS 35.895), in Kraft seit 1. März 2006.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 16
 II.
@@ -1087,22 +1093,22 @@ Dezember 2004 5 .
 
 Das Kantonsgericht ist ferner für die Beurteilung folgender kantonalrechtlicher
 Sozialversicherungsstreitigkeiten zuständig:
-a. Beschwerden gegen Einspracheentscheide oder gegen Verfügungen, gegen
-welche eine Einsprache ausgeschlossen ist, gemäss § 40 des Familienzulagengesetzes vom 9. Juni 2005 6 .
+a.6 Beschwerden gegen Verfügungen von Familienausgleichskassen gemäss §
+40 des Einführungsgesetzes vom 7. Mai 2009 7 zum Bundesgesetz über die
+Familienzulagen;
 b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons
-Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996 7
+Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996 8
 zum Bundesgesetz über die Krankenversicherung (EG KVG).
 
 § 55
 Präsidialentscheid
 1
 Streitigkeiten bis zu einem Streitwert von 10'000 Franken entscheidet die
-präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts durch Präsidialentscheid.8
+präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts durch Präsidialentscheid.9
 2
 Der Landrat kann durch Dekret die Streitwertgrenze der Teuerung anpassen.
 3
-Stellen sich Rechtsfragen von grundsätzlicher Bedeutung, kann die präsidierende Person den Fall der Dreierkammer zur Beurteilung übertragen.9
-1
+Stellen sich Rechtsfragen von grundsätzlicher Bedeutung, kann die präsidieren1
 2
 3
 4
@@ -1117,39 +1123,48 @@ SR 830.1
 SR 831.20
 SR 831.40
 SR 960.01
-GS 35.689, SGS 838
+Fassung vom 7. Mai 2009 (GS 36.1212), in Kraft seit 1. Januar 2010.
+GS 36.1200, SGS 838
 GS 32.474, SGS 362
 Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
-Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 18
 
 271
 
-§ 561
+de Person den Fall der Dreierkammer zur Beurteilung übertragen.1
+
+19
+II.
+
+271
+Verfahren vor Schiedsgericht
+(Artikel 89 KVG und Artikel 57 UVG)1
+
+§ 562
 § 57
 Umfang der Beurteilung
-Vor dem Kantonsgericht können gerügt werden:2
-a.3 Rechtsverletzungen einschliesslich Überschreitung, Unterschreitung oder
+Vor dem Kantonsgericht können gerügt werden:3
+a.4 Rechtsverletzungen einschliesslich Überschreitung, Unterschreitung oder
 Missbrauch des Ermessens;
 b. unrichtige oder unvollständige Feststellung des Sachverhalts,
 c. Unangemessenheit.
-§ 57a 4
+§ 57a 5
 Beschwerdebefugnis
 Zur Beschwerde ist berechtigt, wer durch die angefochtene Verfügung oder den
 Einspracheentscheid berührt ist und ein schutzwürdiges Interesse an deren
 Aufhebung oder Änderung hat.
-§ 57b5
+§ 57b6
 Fristen
 Die Beschwerde ist vorbehältlich spezialgesetzlicher Bestimmungen des Bundesrechts innerhalb von 30 Tagen nach Eröffnung des Einspracheentscheides
 oder der Verfügung einzureichen.
 2
-Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 20006 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
+Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 2000 7 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
 1
 
-§ 587
+§ 588
 
 Änderung der angefochtenen Verfügung oder des
 Einspracheentscheides
@@ -1171,7 +1186,9 @@ ist.
 5
 6
 7
+8
 
+Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 Aufgehoben am 24. Januar 2008 (GS 36.678), mit Wirkung ab 1. August 2008.
 Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
@@ -1179,13 +1196,6 @@ Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 SR 830.1
 Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
-
-19
-II.
-
-271
-Verfahren vor Schiedsgericht
-(Artikel 89 KVG und Artikel 57 UVG)1
 
 § 59
 Geltungsbereich
@@ -1215,6 +1225,7 @@ Sie kann persönliches Erscheinen anordnen.
 Die Vermittlungsverhandlung schliesst den ganzen Prozessstoff ein.
 3
 Erscheint eine Partei ohne stichhaltigen Grund nicht zur Vermittlungsverhandlung, so wird das Schiedsgerichtsverfahren fortgesetzt.
+
 § 63
 Kosten
 1
@@ -1225,7 +1236,8 @@ Zu den ordentlichen Kosten gehören auch die Vergütungen an die Mitglieder
 des Schiedsgerichts. Diese erhalten das gleiche Sitzungsgeld wie die Mitglieder
 des Bezirksgerichts. In ausserordentlichen Fällen kann das Schiedsgericht
 höhere Vergütungen festlegen.
-
+3
+Die vorsitzende Person und der Gerichtsschreiber oder die Gerichtsschreiberin
 1
 2
 3
@@ -1234,19 +1246,16 @@ Fassung vom 25. März 1996 (GS 32.477), rückwirkend in Kraft seit 1. Januar 199
 Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 20
 
 271
 
-3
-
 21
 
 271
 
-Die vorsitzende Person und der Gerichtsschreiber oder die Gerichtsschreiberin
 üben ihre Tätigkeit im Rahmen ihrer Funktion in der Abteilung Sozialversicherungsrecht des Kantonsgerichts aus.1
 
 § 69
@@ -1273,8 +1282,6 @@ Expertisen, können in Rechnung gestellt werden.
 
 1
 
-E.
-
 § 71
 Änderung des Gemeindegesetzes
 Das Gesetz vom 28. Mai 19705 über die Organisation und die Verwaltung der
@@ -1284,6 +1291,8 @@ Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...6
 Das Gesetz vom 30. Mai 19117 über die Einführung des Zivilgesetzbuches (EG
 ZGB) wird wie folgt geändert: ...8
 
+E.
+
 Schlussbestimmungen
 
 § 65
@@ -1292,7 +1301,7 @@ Das Gesetz vom 25. November 1851 3 für Verantwortlichkeit der Behörden und
 Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ...4
 § 66
 Änderung des Gerichtsverfassungsgesetzes
-Das Gesetz vom 30. Oktober 1941 5 betreffend die Organisation der richterlichen
+Das Gesetz vom 30. Oktober 19415 betreffend die Organisation der richterlichen
 Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...6
 § 67 Änderung des Jugendstrafrechtspflegegesetzes
 Das Gesetz vom 1. Dezember 19807 über die Jugendstrafrechtspflege (Jugendstrafrechtspflegegesetz) wird wie folgt geändert: ...8
@@ -1342,7 +1351,7 @@ Das Advokaturgesetz vom 6. Dezember 1976 15 wird wie folgt geändert: ...16
 15 GS 23.306, SGS 178
 16 GS 31.869
 
-81 - 1.9.2008
+84 - 1.1.2010
 
 22
 
@@ -1358,6 +1367,10 @@ c. das Gesetz vom 8. April 1878 3 betreffend die Patentierung der Geschäftsmän
 Kaution;
 d. das Reglement vom 20. August 1878 4 zu dem Gesetz vom 8. April 1878
 betreffend Patentierung der Geschäftsmänner und deren Kaution.
+
+23
+www.bl.ch/lex
+
 § 78
 Übergangsbestimmung
 Für die bei Inkrafttreten dieses Gesetzes vor dem Verfassungs-, Verwaltungs-,
@@ -1383,3 +1396,7 @@ GS 10.873, SGS 548
 GS 10.875, SGS 548.11
 In Kraft seit 1. Januar 1995
 Genehmigt am 30. September 1994.
+
+84 - 1.1.2010
+
+271
