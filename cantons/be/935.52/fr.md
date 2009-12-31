@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99654/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -57,24 +57,22 @@ numéros et les concours du Sport-Toto (art. 2, lit. b et c). [Teneur du 25. 6. 
 
 délivrée par le service compétent de la Direction de la police et des affaires militaires (ci-après le service
 compétent).
-3 L'exploitation des opérations au sens de l'article 2, lettre e est subordonnée à l'octroi d'une autorisation
+3 ... [Abrogé le 28. 3. 2006]
 
-délivrée par le préfet compétent ou la préfète compétente. L'article 23 est réservé. [Teneur du 11. 3. 1998]
 Art. 4
 Surveillance
 1 L'autorité ayant délivré l'autorisation surveille l'exploitation des opérations au bénéfice d'une autorisation
 
 ainsi que l'utilisation des bénéfices. Les dispositions régissant l'utilisation des bénéfices des loteries
 attribués au canton sont réservées.
-2 Les organes de police du canton et des communes exercent le contrôle direct, sous la surveillance du
+2 Les organes de police du canton et des communes exercent le contrôle direct. Ils peuvent adresser des
 
-préfet ou de la préfète lorsqu'il s'agit d'opérations au sens de l'article 3, 1er et 2e alinéas. Ils peuvent
-adresser des instructions aux organisateurs des opérations et, si de graves irrégularités ont été commises,
-ordonner l'interruption de la vente des billets et l'arrêt de l'opération.
+instructions aux organisateurs des opérations et, si de graves irrégularités ont été commises, ordonner
+l’interruption de la vente des billets et l’arrêt de l’opération. [Teneur du 28. 3. 2006]
 2. ... [Abrogé le 25. 6. 2003]
 Art. 5 et 6
-
 ... [Abrogés le 25. 6. 2003]
+
 3. ... [Abrogé le 25. 6. 2003]
 Art. 7
 ... [Abrogé le 25. 6. 2003]
@@ -148,8 +146,8 @@ en limitant les territoires de vente.
 Art. 11
 Type d'opérations
 Seules les opérations pour lesquelles la participation consiste à acheter un billet sont autorisées.
-
 Art. 12
+
 Valeur des lots
 La valeur des lots doit représenter 50 pour cent au moins du plan de tirage s'ils sont en espèces et 70
 pour cent au moins s'ils sont en nature.
@@ -194,17 +192,11 @@ Les tombolas et les lotos sont des opérations au sens de l'article 2 de la loi 
 l'occasion d'une réunion récréative, dont les lots ne consistent pas en espèces et pour lesquelles
 l'émission des billets ou des cartes, le tirage des billets ou des numéros ainsi que la délivrance des lots
 sont en corrélation directe avec la réunion récréative.
-Art. 18
-Organisateurs admis
-1 Les autorisations d'exploiter des tombolas et des lotos ne sont délivrées qu'aux associations, sociétés
-
-coopératives, fondations, corporations ou institutions de droit public ayant leur siège dans le canton de
-Berne.
-2 Les associations de personnes qui ont un caractère fermé ou qui ne participent pas à la vie publique
-
-ainsi que les entreprises à but lucratif n'ont pas droit à l'autorisation d'exploiter une tombola ou un loto.
+Art. 18 [Teneur du 28. 3. 2006]
+Buts admis [Teneur du 28. 3. 2006]
+Les bénéfices provenant de lotos et de tombolas doivent être affectés uniquement à des buts d’utilité
+publique ou de bienfaisance.
 Art. 19
-
 Lots
 1 Les seuls lots admis sont des marchandises ainsi que des bons pour des marchandises et des services
 
@@ -212,6 +204,7 @@ dont la nature et la valeur sont précisées.
 2 Le Conseil-exécutif édicte des dispositions complémentaires sur la nature et la valeur des lots. Il peut
 
 fixer des maxima.
+
 Art. 20
 Valeur des lots des tombolas
 La valeur des lots doit représenter 70 pour cent au moins du plan de tirage.
@@ -224,9 +217,7 @@ Affectation liée des bénéfices
 L'affectation des bénéfices doit être conforme au but statutaire de l'organisateur. Les bénéfices peuvent
 également servir à couvrir les frais de la réunion récréative.
 Art. 23
-Opérations exemptes d'autorisation
-Les tombolas et les lotos des cercles fermés ainsi que les petits lotos à quatre séries au plus ne
-nécessitent pas d'autorisation.
+... [Abrogé le 28. 3. 2006]
 Art. 24
 Dispositions complémentaires
 Le Conseil-exécutif édicte des dispositions complémentaires sur les tombolas et les lotos. Il peut limiter
@@ -258,7 +249,6 @@ Autres loteries selon la législation fédérale et tombolas
 
 canton, représentant un à cinq pour cent du plan de tirage. Les dispositions de la convention
 intercantonale sur l'organisation commune des loteries sont réservées. [Teneur du 25. 6. 2003]
-
 2 La redevance due pour les loteries est versée au canton, celle due pour les tombolas est partagée par
 
 moitié entre le canton et la commune concernée.
@@ -267,6 +257,7 @@ moitié entre le canton et la commune concernée.
 Art. 27
 Lotos
 1 Les organisateurs de lotos versent une redevance comprise entre 50 et 1000 francs par jour.
+
 2 La redevance est partagée par moitié entre le canton et la commune concernée.
 3 Le Conseil-exécutif fixe le tarif des redevances, en fonction de l'ampleur de l'opération.
 
@@ -275,17 +266,17 @@ Rapport avec le droit fiscal
 L'imposition des organisateurs selon les dispositions de la législation fiscale est réservée.
 6.2 Emoluments
 Art. 29
-1 En plus des redevances, le service compétent, les préfets, les préfètes et les autorités communales
+1 En plus des redevances, le service compétent et les autorités communales perçoivent des émoluments
 
-perçoivent des émoluments pour les opérations qu'ils accomplissent. Le tarif est conforme aux
-prescriptions qui leur sont applicables.
+pour les opérations qu’ils accomplissent. Le tarif est conforme aux prescriptions qui leur sont applicables.
+[Teneur du 28. 3. 2006]
 2 L'article 25 [Teneur du 11. 3. 1998] , 4e alinéa est réservé.
 
 7. Voies de droit
 Art. 30
-1 Les décisions rendues par le service compétent ou par le préfet ou la préfète sont susceptibles de
+1 Les décisions rendues par le service compétent sont susceptibles de recours administratif à la Direction
 
-recours [Teneur du 29. 10. 2008] à la Direction de la police et des affaires militaires.
+de la police et des affaires militaires. [Teneur du 28. 3. 2006]
 2 ... [Abrogé le 10. 4. 2008]
 3 ... [Abrogé le 10. 4. 2008]
 4 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
@@ -310,20 +301,20 @@ procédure pénale, elle exerce les droits de partie.
 loi fédérale ou de la présente loi.
 Art. 32
 Blocage des autorisations
-1 L'organisateur qui contrevient, lors de la préparation ou de l'exploitation d'une tombola ou d'un loto, aux
+1 L'organisateur qui contrevient, lors de la préparation ou de l'exploitation d'une tombola ou d'un loto,
 
-charges ou aux prescriptions ou qui ne se soumet pas aux ordres exécutoires des autorités de
+[Teneur du 28. 3. 2006] aux prescriptions ou qui ne se soumet pas aux ordres exécutoires des autorités de
 surveillance, peut être interdit d'autorisation au sens de la présente loi pendant une durée d'un an au
 moins et de trois ans au plus.
 2 Les organisateurs ou leurs organes qui ont été condamnés pour infraction à la loi fédérale ou à la
 
-présente loi ou qui n'ont pas acquitté des redevances ou des émoluments fixés par décision entrée en
-force peuvent être interdits d'autorisation au sens de la présente loi pendant une durée d'un an au moins
-et de cinq ans au plus par le service compétent de la Direction de la police et des affaires militaires ou par
-la préfecture compétente.
+présente loi, ou qui n’ont pas payé des redevances ou des émoluments fixés par décision entrée en force
+peuvent être interdits d’autorisation au sens de la présente loi pendant une durée d’un an au moins et de
+cinq ans au plus par l’autorité compétente. [Teneur du 28. 3. 2006]
 II. Affectation des bénéfices des loteries attribués au canton (recettes de loterie)
 1. Dispositions communes
 1.1 Généralités
+
 Art. 33
 Champ d'application
 Les dispositions du présent chapitre s'appliquent à la part des bénéfices nets des loteries et concours
@@ -373,7 +364,6 @@ déterminant la compétence financière.
 
 deux montants sont additionnés et soumis, dans une même affaire, à l'approbation de l'autorité
 financièrement compétente. Le Conseil-exécutif règle la procédure.
-
 Art. 38
 Promesses de subvention
 1 Seule l'autorité financièrement compétente peut valablement promettre le versement de subventions.
@@ -383,6 +373,7 @@ conditions et de charges.
 3 Le Conseil-exécutif garantit le respect des promesses de subvention, dans la limite des arrêtés au sens
 
 de l'article 45 [Teneur du 11. 3. 1998] .
+
 Art. 39
 Présentation des comptes
 1 Le Conseil-exécutif présente les comptes annuels des fonds alimentés par les recettes de loterie au
@@ -438,7 +429,6 @@ Grand Conseil et la fixation d'un montant inférieur à la proposition du requé
 doit exposer les arguments de ces derniers dans le rapport.
 Art. 44
 Contrôle, restitution des subventions
-
 1 Les bénéficiaires des recettes de loterie sont tenus de fournir des renseignements sur l'affectation des
 
 recettes au service compétent ou à la Direction et de produire tous les documents nécessaires au
@@ -450,6 +440,7 @@ intérêts.
 3 La restitution est décidée par la Direction compétente. Celle-ci entend préalablement le Conseil du Jura
 
 bernois s’il s’agit d’une subvention qu’il a octroyée. La décision de restitution est susceptible de recours de
+
 droit administratif, conformément à la loi sur la procédure et la juridiction administratives. [Teneur du 13. 9.
 2004]
 
@@ -613,6 +604,7 @@ Le Conseil-exécutif peut édicter des dispositions complémentaires sur l'affec
 particulier sur les conditions d'octroi et le montant des subventions. [Teneur du 14. 4. 2003]
 IV. ... [Abrogé le 25. 6. 2003]
 1. ... [Abrogé le 25. 6. 2003]
+
 Art. 54 à 56
 ... [Abrogés le 25. 6. 2003]
 2. ... [Abrogé le 25. 6. 2003]
@@ -647,7 +639,6 @@ droit.
 2. Fonds
 Art. 77
 Dissolution et nouvelle dénomination de fonds
-
 1 Le Fonds de la protection du patrimoine rural de la Direction de l'instruction publique et le Fonds des
 
 transports de la Direction des travaux publics, des transports et de l'énergie sont dissous à l'entrée en
@@ -660,6 +651,7 @@ Fonds en faveur des associations de gymnastique et de sport de la Direction de l
 sports de la Direction de l'instruction publique (administré par l'Office du sport), le Fonds des
 manifestations sportives (administré par la Chancellerie d'Etat) et le Fonds du sport militaire et du tir
 (administré par la Direction de la police et des affaires militaires) sont dissous à l'entrée en vigueur de la
+
 présente loi. Leur fortune est versée au Fonds du sport de la Direction de l'instruction publique.
 3. Constitution de la Société coopérative de loterie SEVA
 Art. 78
@@ -703,7 +695,6 @@ Les textes législatifs suivants sont abrogés:
 1. ordonnance du 1er juillet 1924 portant exécution de la loi fédérale du 8 juin 1923 sur les loteries
 et les paris professionnels;
 2. ordonnance du 3 août 1926 concernant les appareils de jeu à l'argent et les totalisateurs;
-
 3. ordonnance du 21 mai 1946 réglant l'affectation de la part du canton de Berne au rendement des
 concours du Sport-Toto;
 4. ordonnance du 27 août 1986 réglant l'affectation des recettes de loterie.
@@ -711,6 +702,7 @@ Art. 83
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 4 mai 1993
+
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
@@ -747,6 +739,10 @@ ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la min
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O

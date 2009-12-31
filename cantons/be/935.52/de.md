@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99654/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -58,25 +58,21 @@ Wettbewerbe (Art. 2 Bst. b und c). [Fassung vom 25. 6. 2003]
 
 zuständigen Stelle der Polizei- und Militärdirektion (im folgenden zuständige Stelle genannt) bewilligt
 worden sind.
-3 Veranstaltungen gemäss Artikel 2 Buchstabe e dürfen nur durchgeführt werden, wenn sie von den
+3 ... [Aufgehoben am 28. 3. 2006]
 
-zuständigen Regierungsstatthalterinnen und Regierungsstatthaltern bewilligt worden sind. Artikel 23 bleibt
-vorbehalten. [Fassung vom 11. 3. 1998]
 Art. 4
 Aufsicht
 1 Die Bewilligungsbehörde beaufsichtigt die Durchführung der bewilligten Veranstaltungen und die
 
 Verwendung der Erträge. Die Bestimmungen über die Verwendung der dem Kanton zufliessenden Erträge
 aus Lotterien bleiben vorbehalten.
-2 Die Polizeiorgane des Kantons und der Gemeinden üben – bei Veranstaltungen gemäss Artikel 3
+2 Die Polizeiorgane des Kantons und der Gemeinden üben die unmittelbare Kontrolle aus. Sie können
 
-Absätze 1 und 2 unter Aufsicht der Regierungsstatthalterinnen und Regierungsstatthalter – die
-unmittelbare Kontrolle aus. Sie können den Veranstaltern Weisungen erteilen und bei schweren
-Unregelmässigkeiten den Unterbruch des Verkaufs von Losen und den Abbruch von Veranstaltungen
-verfügen.
-
+den Veranstaltern Weisungen erteilen und bei schweren Unregelmässigkeiten den Unterbruch des
+Verkaufs von Losen und den Abbruch von Veranstaltungen verfügen. [Fassung vom 28. 3. 2006]
 2. ... [Titel aufgehoben am 25. 6. 2003]
 Art. 5 und 6
+
 ... [Aufgehoben am 25. 6. 2003]
 3. ... [Titel aufgehoben am 25. 6. 2003]
 Art. 7
@@ -149,9 +145,9 @@ g
 Beschränkung der Verkaufsgebiete.
 
 Art. 11
-
 Art der Veranstaltungen
 Es werden nur Veranstaltungen bewilligt, bei denen die Teilnahme durch den Kauf eines Loses erfolgt.
+
 Art. 12
 Gewinnsumme
 Die Gewinnsumme hat bei Geldlotterien mindestens 50 Prozent und bei Warenlotterien mindestens 70
@@ -198,16 +194,10 @@ Tombolas und Lottos sind Veranstaltungen im Sinne von Artikel 2 des Bundesgesetz
 Unterhaltungsanlass durchgeführt werden, deren Gewinne nicht in Geldbeträgen bestehen und bei denen
 die Ausgabe der Lose bzw. der Einsatzkarten, die Ziehung der Lose bzw. der Nummern und die
 Ausrichtung der Gewinne in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass erfolgen.
-Art. 18
-Zugelassene Veranstalter
-1 Bewilligungen für die Durchführung von Tombolas und Lottos werden nur an Vereine,
-
-Genossenschaften, Stiftungen, öffentlichrechtliche Körperschaften oder Anstalten mit Sitz im Kanton Bern
-erteilt.
-2 Personenvereinigungen, die einen geschlossenen Charakter aufweisen oder die im öffentlichen Leben
-
-nicht in Erscheinung treten, und Erwerbsunternehmungen erhalten keine Tombola- oder
-Lottobewilligungen.
+Art. 18 [Fassung vom 28. 3. 2006]
+Zulässige Zwecke
+Die Erträge aus Lottos und Tombolas dürfen nur für gemeinnützige und wohltätige Zwecke eingesetzt
+werden.
 Art. 19
 Gewinne
 1 Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach Art und Wert genau bezeichnete
@@ -228,9 +218,7 @@ Zweckgebundenheit der Erträge
 Die Erträge dürfen nur im Rahmen des statutarischen Zwecks des Veranstalters und für die Deckung der
 Kosten des Unterhaltungsanlasses verwendet werden.
 Art. 23
-Bewilligungsfreie Anlässe
-Tombolas und Lottos in geschlossenen Gesellschaften sowie Kleinlottos bis zu vier Spielgängen bedürfen
-keiner Bewilligung.
+... [Aufgehoben am 28. 3. 2006]
 Art. 24
 Ergänzende Bestimmungen
 Der Regierungsrat erlässt ergänzende Bestimmungen über Tombolas und Lottos. Er kann die
@@ -257,7 +245,6 @@ Art. 26
 1 Die Veranstalter von Lotterien nach eidgenössischem Recht und von Tombolas haben dem Kanton eine
 
 Abgabe von einem bis fünf Prozent der Plansumme zu leisten. Die Bestimmungen der interkantonalen
-
 Vereinbarung betreffend die gemeinsame Durchführung von Lotterien bleiben vorbehalten. [Fassung vom
 25. 6. 2003]
 2 Die Abgabe für Lotterien geht an den Kanton, diejenige für Tombolas zu 50 Prozent an den Kanton und
@@ -267,6 +254,7 @@ zu 50 Prozent an die zuständige Gemeinde.
 
 Plansumme zu verhalten.
 Art. 27
+
 Lottos
 1 Die Veranstalter von Lottos haben eine Abgabe von 50 bis 1000 Franken pro Tag zu leisten.
 2 Diese Abgabe geht zu 50 Prozent an den Kanton und zu 50 Prozent an die zuständige Gemeinde.
@@ -278,18 +266,16 @@ Verhältnis zum Steuerrecht
 Die Besteuerung der Veranstalter nach den Bestimmungen der Steuergesetzgebung bleibt vorbehalten.
 6.2 Gebühren
 Art. 29
-1 Die zuständige Stelle, die Regierungsstatthalterinnen und Regierungsstatthalter sowie die
+1 Die zuständige Stelle und die Gemeindebehörden erheben für ihre Verrichtungen zusätzlich zu den
 
-Gemeindebehörden erheben für ihre Verrichtungen zusätzlich zu den Abgaben Gebühren nach Massgabe
-der für sie geltenden Gebührenvorschriften.
+Abgaben Gebühren nach Massgabe der für sie geltenden Gebührenvorschriften. [Fassung vom 28. 3. 2006]
 2 Artikel 25 [Fassung vom 11. 3. 1998] Absatz 4 bleibt vorbehalten.
 
 7. Rechtspflege
 Art. 30
-1 Gegen Verfügungen der zuständigen Stelle sowie gegen solche der Regierungsstatthalterinnen und
+1 Gegen Verfügungen der zuständigen Stelle kann Beschwerde [Fassung vom 29. 10. 2008] bei der
 
-Regierungsstatthalter kann Beschwerde [Fassung vom 29. 10. 2008] bei der Polizei- und Militärdirektion
-erhoben werden.
+Polizei- und Militärdirektion erhoben werden. [Fassung vom 28. 3. 2006]
 2 ... [Aufgehoben am 10. 4. 2008]
 3 ... [Aufgehoben am 10. 4. 2008]
 4 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
@@ -314,19 +300,19 @@ Strafverfahren stehen ihr die Rechte einer Partei zu.
 Strafurteilen Kenntnis zu geben.
 Art. 32
 Bewilligungssperre
+1 Werden bei der Vorbereitung oder Durchführung einer Tombola oder eines Lottos Vorschriften [Fassung
 
-1 Werden bei der Vorbereitung oder Durchführung einer Tombola oder eines Lottos Auflagen oder
+vom 28. 3. 2006] missachtet oder wird vollstreckbaren Anordnungen der Aufsichtsbehörde nicht Folge
 
-Vorschriften missachtet oder wird vollstreckbaren Anordnungen der Aufsichtsbehörde nicht Folge geleistet,
-so kann der Veranstalter für mindestens ein Jahr und höchstens drei Jahre von der Erteilung von
+geleistet, so kann der Veranstalter für mindestens ein Jahr und höchstens drei Jahre von der Erteilung von
 Bewilligungen nach diesem Gesetz ausgeschlossen werden.
-2 Die zuständige Stelle der Polizei- und Militärdirektion bzw. das zuständige Regierungsstatthalteramt
+2 Die jeweilige Bewilligungsbehörde kann Veranstalter, die oder deren Organe wegen einer
 
-können Veranstalter, die oder deren Organe wegen einer Widerhandlung gegen das Bundesgesetz oder
-dieses Gesetz bestraft wurden oder die rechtskräftig festgesetzte Abgaben oder Gebühren nicht bezahlt
-haben, für mindestens ein Jahr und höchstens fünf Jahre von der Erteilung von Bewilligungen nach
-diesem Gesetz ausschliessen.
+Widerhandlung gegen das Bundesgesetz oder dieses Gesetz bestraft wurden, oder die rechtskräftig
+festgesetzte Abgaben oder Gebühren nicht bezahlt haben, für mindestens ein Jahr und höchstens fünf
+Jahre von der Erteilung von Bewilligungen nach diesem Gesetz ausschliessen. [Fassung vom 28. 3. 2006]
 III. Verwendung der dem Kanton zufliessenden Erträge aus Lotterien (Lotteriegelder)
+
 1. Gemeinsame Bestimmungen
 1.1 Allgemeines
 Art. 33 [Fassung vom 25. 6. 2003]
@@ -383,6 +369,7 @@ Zusicherungen von Beiträgen
 2 Zusicherungen von Beiträgen sind zu befristen. Sie können mit Bedingungen und Auflagen verbunden
 
 werden.
+
 3 Der Regierungsrat stellt im Rahmen der Beschlüsse nach Artikel 45 [Fassung vom 11. 3. 1998] sicher,
 
 dass die bestehenden Zusicherungen von Beiträgen eingehalten werden können.
@@ -449,6 +436,7 @@ Regierungsrat erlässt ergänzende Vorschriften.
 2 Werden Auflagen oder Bedingungen verletzt oder subventionierte Anlagen zweckentfremdet, ist der
 
 Beitrag samt Zinsen dem betreffenden Fonds in der Regel ganz oder teilweise zurückzuerstatten.
+
 3 Die Rückerstattung wird durch die zuständige Direktion verfügt. Diese hört vorgängig den
 
 Bernjurassischen Rat an, wenn es sich um einen von ihm ausgerichteten Beitrag handelt. Gegen die
@@ -522,7 +510,6 @@ Fonds für kulturelle Aktionen
 
 aller Art.
 Art. 48
-
 Grundsätze für die Ausrichtung von Beiträgen
 1 Beiträge aus dem Lotteriefonds und dem Fonds für kulturelle Aktionen werden in der Regel nur
 
@@ -611,6 +598,7 @@ Ergänzende Bestimmungen
 Der Regierungsrat kann ergänzende Bestimmungen über die Verwendung des Sportfonds, insbesondere
 über Voraussetzungen und Umfang von Beiträgen erlassen.
 IV. ... [Titel Aufgehoben am 25. 6. 2003]
+
 1. ... [Titel Aufgehoben am 25. 6. 2003]
 Art. 54 bis 56
 ... [Aufgehoben am 25. 6. 2003]
@@ -643,7 +631,6 @@ Art. 76
 
 2. Fonds
 Art. 77
-
 Auflösung und Umbenennung von Fonds
 1 Der Fonds für ländliche Denkmalpflege der Erziehungsdirektion und der Verkehrsfonds der Bau-,
 
@@ -656,6 +643,7 @@ Turn- und Sportkommission), der Fonds für Jugend und Sport der Erziehungsdirekt
 für Sport), der Fonds für Sportanlässe (Verwaltung: Staatskanzlei) und der Fonds für Wehrsport und
 Schiesswesen (Verwaltung: Polizei- und Militärdirektion) werden auf den Zeitpunkt des Inkrafttretens
 dieses Gesetzes aufgelöst und ihre Mittel in den Sportfonds der Erziehungsdirektion überführt.
+
 3. Errichtung der SEVA Lotteriegenossenschaft
 Art. 78
 Übernahmevertrag
@@ -699,7 +687,6 @@ betreffend die Lotterien und die gewerbsmässigen Wetten,
 2. Verordnung vom 3. August 1926 betreffend Glücksspiele und Totalisatoren,
 3. Verordnung vom 21. Mai 1946 über die Verwendung des dem Kanton Bern zufallenden Anteils
 aus den Sport-Toto-Wettbewerben,
-
 4. Verordnung vom 27. August 1986 über die Verwendung von Lotteriegeldern.
 Art. 83
 Inkrafttreten
@@ -709,6 +696,7 @@ Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3751 vom 20. Oktober 1993:
+
 Inkraftsetzung auf den 1. Januar 1994
 Anhang
 4.5.1993 G
@@ -739,6 +727,9 @@ Umsetzung von Artikel 48a zur Gewährung wiederkehrender Beiträge.
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
