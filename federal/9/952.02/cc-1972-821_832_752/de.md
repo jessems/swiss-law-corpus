@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20090601-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV1)2
-vom 17. Mai 1972 (Stand am 1. Juni 2009)
+vom 17. Mai 1972 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absatz 2, 4bis Absatz 2,
@@ -24,13 +24,12 @@ gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absatz 2, 4bis Absatz 2,
 8. November 19343 (im folgenden Gesetz genannt),
 verordnet:
 
-1. Geltungsbereich des Gesetzes
-Art. 1 und 24
-Art. 2a5
+1. Geltungsbereich der Verordnung4
+Art. 1 und 25
+Art. 2a6
 Als Banken im Sinne von Artikel 1 Absatz 1 des Gesetzes gelten Unternehmen, die
 hauptsächlich im Finanzbereich tätig sind und insbesondere:
-a.6 gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich
-dafür empfehlen, um damit auf eigene Rechnung eine unbestimmte Zahl von
+a.7 gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich dafür empfehlen, um damit auf eigene Rechnung eine unbestimmte Zahl von
 Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendwelche Art zu finanzieren, oder
 b.
 
@@ -38,7 +37,7 @@ sich in erheblichem Umfang bei mehreren nicht massgebend an ihnen beteiligten Ba
 
 c.
 
-…7
+…8
 
 AS 1972 821
 1
@@ -50,15 +49,18 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 1989, in Kraft seit 1. Jan. 1990
 3
 SR 952.0
 4
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5279).
+5
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-5
+6
 Eingefügt durch Ziff. I der V vom 23. Aug. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 1772).
-6
+7
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
-7
+8
 Aufgehoben durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996 (SR 954.11).
 
 1
@@ -67,7 +69,7 @@ Aufgehoben durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996 (SR 954.
 
 Kredit
 
-Art. 38
+Art. 39
 1 Wem es nach Artikel 1 Absatz 2 des Gesetzes untersagt ist, gewerbsmässig Publi-
 
 kumseinlagen entgegenzunehmen, der darf auch nicht in irgendeiner Form dafür
@@ -77,7 +79,7 @@ elektronischen Medien.
 
 den Artikeln 5 Absatz 2 und 6 Absatz 6 des Gesetzes, wenn sich ihre Werbung einzig auf ihre Tätigkeit als Vermögensverwalter oder Effektenhändler bezieht, ohne
 das Einlagengeschäft zu umfassen.
-Art. 3a9
+Art. 3a10
 1 Ausser
 
 den Banken dürfen nur Körperschaften und Anstalten des öffentlichen
@@ -90,33 +92,32 @@ kumseinlagen entgegennimmt.
 
 a.
 
-Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des
-Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
+Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
 
 b.
 
 Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Schuldverschreibungen oder nicht verurkundete Rechte mit gleicher
 Funktion (Wertrechte), wenn die Gläubiger in einem dem Artikel 1156 des
-Obligationenrechts10 entsprechenden Umfang informiert werden;
+Obligationenrechts11 entsprechenden Umfang informiert werden;
 
-c.11 Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, welche einzig der Abwicklung
+c.12 Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, welche einzig der Abwicklung
 von Kundengeschäften dienen, wenn dafür kein Zins bezahlt wird;
 d.
 
 Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit
 einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen
 anerkannten Vorsorgeformen nach Artikel 82 des Bundesgesetzes vom
-25. Juni 198212 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge stehen.
+25. Juni 198213 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge stehen.
 
 4 Keine Publikumseinlagen sind Einlagen von:
 
 a.
 
-8
 9
 10
 11
 12
+13
 
 2
 
@@ -143,8 +144,10 @@ c.
 
 institutionellen Anlegern mit professioneller Tresorerie;
 
-d.13 Einlegern bei Vereinen, Stiftungen oder Genossenschaften, sofern diese
-einen ideellen Zweck oder die gemeinsame Selbsthilfe verfolgen und in keiner Weise im Finanzbereich tätig sind; oder
+d.14 Einlegern bei Vereinen, Stiftungen oder Genossenschaften, sofern sie nicht
+im Finanzbereich tätig sind, einen ideellen Zweck oder die gemeinsame
+Selbsthilfe verfolgen, die Einlagen ausschliesslich dafür verwenden und die
+Laufzeit der Einlagen mindestens sechs Monate beträgt; oder
 e.
 
 Arbeitnehmern und Arbeitnehmerinnen sowie pensionierten Arbeitnehmern
@@ -157,20 +160,18 @@ Art. 4
 Mindestkapital muss mindestens 10 Millionen Franken betragen. Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Umfang der Passiven
 durch eine von der Eidgenössischen Finanzmarktaufsicht (FINMA) zugelassene
 Prüfgesellschaft zu überprüfen; das gilt auch bei der Umwandlung eines bestehenden
-Unternehmens in eine Bank.14
+Unternehmens in eine Bank.15
 2 Wird ein bestehendes Unternehmen in eine Bank umgewandelt, so darf das voll
 
 einbezahlte Kapital weniger als 10 Millionen Franken betragen, wenn das bereinigte
 Kernkapital im Sinne des Artikels 23 der Eigenmittelverordnung vom 29. September
-2006 (ERV)15 diesen Betrag erreicht. Die FINMA16 entscheidet darüber im Einzelfall.17
+2006 (ERV)16 diesen Betrag erreicht. Die FINMA17 entscheidet darüber im Einzelfall.18
 3 In besonderen Fällen kann die FINMA Ausnahmen gewähren, namentlich sofern:
 
-13
 14
 15
 16
 17
-
 18
 
 a.
@@ -182,11 +183,8 @@ b.
 die zentrale Organisation und die angeschlossenen Banken die Vorschriften
 über die Eigenmittel und die Risikoverteilung auf konsolidierter Basis erfüllen; und
 
-c.
-
-die Leitung der zentralen Organisation den angeschlossenen Banken verbindliche Weisungen erteilen kann.18
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2003 (AS 2003 4077).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5279).
 Fassung gemäss Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (SR 956.161).
 SR 952.03
@@ -195,14 +193,15 @@ Ausdruck gemäss Anhang Ziff. 7 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253). Fassung gemäss
 Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006, in Kraft seit 1. Jan. 2007
 (SR 952.03).
-Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 253).
 
 3
 
 952.02
+c.
 
 Kredit
+
+die Leitung der zentralen Organisation den angeschlossenen Banken verbindliche Weisungen erteilen kann.19
 
 Art. 5
 1 Das Gegenrecht im Sinne von Artikel 3bis Absatz 1 des Gesetzes ist insbesondere
@@ -219,7 +218,7 @@ diese Banken im ausländischen Staat in der Ausübung ihrer Geschäftstätigkeit
 2 Für ständige Vertreter einer ausländischen Bank im Sinne von Artikel 3bis Absatz 1
 
 des Gesetzes ist das Gegenrecht gewährleistet, wenn schweizerische Banken im ausländischen Staat ständige Vertretungen mit gleichen Funktionen eröffnen können.
-Art. 619
+Art. 620
 1 In Bewilligungsgesuchen von neuen Banken sind Angaben über die mit der Ver-
 
 waltung und Geschäftsführung betrauten Personen nach Artikel 3 Absatz 2 Buchstabe c des Gesetzes sowie über die Inhaber einer qualifizierten Beteiligung nach
@@ -227,8 +226,7 @@ Artikel 3 Absatz 2 Buchstabe cbis des Gesetzes zu machen. Die Gesuche haben insb
 a.
 
 bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte
-Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, sowie einen unterzeichneten Lebenslauf, Referenzen und
-einen Strafregisterauszug;
+Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, sowie einen unterzeichneten Lebenslauf, Referenzen und einen Strafregisterauszug;
 
 b.
 
@@ -244,11 +242,13 @@ müssen die in Absatz 1 verlangten Angaben enthalten.
 Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch
 für Dritte erwerben und ob sie für diese Beteiligung Optionen oder ähnliche Rechte
 eingeräumt haben.
-
 19
+20
 
 4
 
+Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 253).
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 
@@ -256,7 +256,7 @@ Bankenverordnung
 
 952.02
 
-Art. 6a20
+Art. 6a21
 1 Die Bank hat der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine
 
 Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
@@ -267,7 +267,7 @@ dem Vorjahr.
 3 Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen
 
 nach Artikel 6 Absätze 1 und 3 beizufügen.
-Art. 6b21
+Art. 6b22
 1 Bevor eine Bank im Sinne von Artikel 3 Absatz 7 des Gesetzes im Ausland tätig
 
 wird, sind der FINMA alle die zur Beurteilung der Tätigkeit nötigen Angaben zu
@@ -301,17 +301,17 @@ tätigkeit im Ausland sowie einen Wechsel der Prüfgesellschaft oder der Aufsich
 Art. 7
 1 Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen
 
-oder Reglementen sachlich und geografisch genau umschreiben.22
-2 …23
+oder Reglementen sachlich und geografisch genau umschreiben.23
+2 …24
 3 Aufgabenkreis
 
 und geographischer Geschäftsbereich müssen den finanziellen
 Möglichkeiten sowie der Verwaltungsorganisation entsprechen.
 
-20
 21
 22
 23
+24
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -331,7 +331,7 @@ Kredit
 
 ben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung,
 sofern die Bank Teil einer im Finanzbereich tätigen Gruppe bildet, welche einer
-angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.24
+angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.25
 Art. 8
 1 Wenn der Geschäftszweck oder der Geschäftsumfang ein besonderes Organ für die
 
@@ -343,7 +343,7 @@ Organs einer Bank darf der Geschäftsführung angehören.
 3 Die FINMA kann in besonderen Fällen einer Bank eine an Bedingungen geknüpfte
 
 Ausnahme bewilligen.
-Art. 925
+Art. 926
 1 Die Bank sorgt für eine wirksame betriebsinterne Funktionentrennung zwischen
 
 Handel, Vermögensverwaltung und Abwicklung. Die FINMA kann in begründeten
@@ -354,19 +354,19 @@ und das Verfahren für die Bewilligung von risikobehafteten Geschäften in einem
 Reglement oder in internen Richtlinien. Sie muss insbesondere Markt-, Kredit-, Ausfall-, Abwicklungs-, Liquiditäts- und Imagerisiken sowie operationelle und rechtliche Risiken erfassen, begrenzen und überwachen.
 3 Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung
 
-der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.26
+der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.27
 4 Die Bank sorgt für ein wirksames internes Kontrollsystem. Sie bestellt insbeson-
 
 dere eine von der Geschäftsführung unabhängige interne Revision (Inspektorat). Die
 FINMA kann in begründeten Einzelfällen eine Bank von der Pflicht, eine interne
-Revision zu bestellen, befreien.27
+Revision zu bestellen, befreien.28
 Art. 10
 Die Privatbankiers haben die erforderlichen organisatorischen Bestimmungen in den
 Gesellschaftsvertrag oder in ein Reglement aufzunehmen.
-24
 25
 26
 27
+28
 
 6
 
@@ -383,7 +383,7 @@ Bankenverordnung
 
 952.02
 
-4.28 Gruppen- und Konglomeratsaufsicht
+4.29 Gruppen- und Konglomeratsaufsicht
 Art. 11
 
 Finanzbereich
@@ -404,7 +404,7 @@ qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehme
 
 Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der
 Tätigkeit im Finanzbereich gleichgestellt, sofern für sie nicht in dieser Verordnung
-oder in der ERV29 abweichende Regelungen vorgesehen sind.
+oder in der ERV30 abweichende Regelungen vorgesehen sind.
 
 Art. 12
 
@@ -442,15 +442,14 @@ Art. 14
 
 Umfang der konsolidierten Aufsicht
 
-1 Die
+1 Die Gruppenaufsicht durch die FINMA umfasst sämtliche im Finanzbereich ge-
 
-Gruppenaufsicht durch die FINMA umfasst sämtliche im Finanzbereich
-gemäss Artikel 11 Absatz 1 tätigen Gruppengesellschaften einer Finanzgruppe. Im
+mäss Artikel 11 Absatz 1 tätigen Gruppengesellschaften einer Finanzgruppe. Im
 Rahmen der Konglomeratsaufsicht sind zusätzlich Gruppengesellschaften gemäss
 Artikel 11 Absatz 2 erfasst.
 
-28
 29
+30
 
 Fassung gemäss Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006, in Kraft seit
 1. Jan. 2007 (SR 952.03).
@@ -486,8 +485,7 @@ b.
 
 c.
 
-die mit ihrer Geschäftstätigkeit verbundenen Risiken angemessen erfasst,
-begrenzt und überwacht;
+die mit ihrer Geschäftstätigkeit verbundenen Risiken angemessen erfasst, begrenzt und überwacht;
 
 d.
 
@@ -519,8 +517,8 @@ i.
 Inhalt nach Absatz 1 abweichen.
 
 5. Liquidität
-Art. 1530
-Art. 1631
+Art. 1531
+Art. 1632
 
 Liquide Aktiven
 
@@ -528,8 +526,8 @@ Liquide Aktiven
 
 Buchwert:
 
-30
 31
+32
 
 8
 
@@ -550,7 +548,7 @@ Bankenverordnung
 
 952.02
 
-c.32 Schuldverschreibungen inländischer Schuldner, die an einem repräsentativen
+c.33 Schuldverschreibungen inländischer Schuldner, die an einem repräsentativen
 Markt gehandelt werden, mit Ausnahme von eigenen Schuldverschreibungen
 der Bank sowie solcher von Gesellschaften, die mit der Bank eine wirtschaftliche Einheit bilden;
 d.
@@ -564,8 +562,7 @@ werden;
 
 f.
 
-Schuldverschreibungen und Akzepte erstklassiger ausländischer Banken
-sowie andere gleichwertige Papiere, die innerhalb von sechs Monaten fällig
+Schuldverschreibungen und Akzepte erstklassiger ausländischer Banken sowie andere gleichwertige Papiere, die innerhalb von sechs Monaten fällig
 werden;
 
 g.
@@ -573,7 +570,7 @@ g.
 Edelmetalle (Gold, Silber, Platin, Palladium) und die innerhalb eines Monats
 fälligen Edelmetallguthaben, soweit ihnen nicht je entsprechende Verpflichtungen gegenüberstehen;
 
-h.33 Kontokorrent-Debitoren und die innerhalb eines Monats fälligen festen Vorschüsse, die durch Werte gemäss Buchstaben b und c gedeckt sind;
+h.34 Kontokorrent-Debitoren und die innerhalb eines Monats fälligen festen Vorschüsse, die durch Werte gemäss Buchstaben b und c gedeckt sind;
 i.
 
 ein Überschuss der zu verrechnenden liquiden Aktiven (Art. 16a) über die zu
@@ -586,25 +583,25 @@ Schweiz gesichert ist.
 3 Verpfändete liquide Aktiven müssen abgezogen werden, soweit sie einschliesslich
 
 der Deckungsmarge für bestehende Verpflichtungen haften.
-Art. 16a34
+Art. 16a35
 
-Zu verrechnende liquide Aktiven35
+Zu verrechnende liquide Aktiven36
 
 Zu verrechnen sind folgende liquide Aktiven, wenn sie innerhalb eines Monats fällig
-werden:36
+werden:37
 
-32
 33
 34
 35
 36
 37
+38
 
 a.
 
 Bankendebitoren auf Sicht oder auf Zeit;
 
-b.37
+b.38
 
 Schuldverschreibungen, sofern nicht unter Artikel 16 angerechnet;
 
@@ -635,12 +632,12 @@ d.
 
 unter den sonstigen Aktiven bilanzierte Guthaben.
 
-Art. 1738
+Art. 1739
 
-Zu unterlegende kurzfristige Verbindlichkeiten39
+Zu unterlegende kurzfristige Verbindlichkeiten40
 
-Zu unterlegen sind folgende kurzfristige Verbindlichkeiten:40
-a.41 ein Überschuss der zu verrechnenden kurzfristigen Verbindlichkeiten
+Zu unterlegen sind folgende kurzfristige Verbindlichkeiten:41
+a.42 ein Überschuss der zu verrechnenden kurzfristigen Verbindlichkeiten
 (Art. 17a) über die zu verrechnenden liquiden Aktiven (Art. 16a);
 b.
 
@@ -652,21 +649,21 @@ c.
 15 Prozent der Einlagen auf Spar-, Depositen- und Einlageheften und
 -konten sowie ähnlichen Konten mit Rückzugsbeschränkung (ohne gebundene Vorsorgegelder).
 
-Art. 17a42
+Art. 17a43
 
-Zu verrechnende kurzfristige Verbindlichkeiten43
+Zu verrechnende kurzfristige Verbindlichkeiten44
 
 1 Zu verrechnen sind folgende kurzfristige Verbindlichkeiten, wenn sie innerhalb
 
-eines Monats fällig werden:44
+eines Monats fällig werden:45
 
-38
 39
 40
 41
 42
 43
 44
+45
 
 10
 
@@ -717,17 +714,17 @@ Bankenverordnung
 2 Die gegen Verpfändung liquider Aktiven eingegangenen kurzfristigen Verbind-
 
 lichkeiten (Art. 16 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht in die
-Verrechnung.45
-Art. 1846
+Verrechnung.46
+Art. 1847
 
-Unterlegungssatz, Meldepflicht und Konsolidierung47
+Unterlegungssatz, Meldepflicht und Konsolidierung48
 
 1 Die liquiden Aktiven (Art. 16) müssen ständig mindestens 33 Prozent der kurzfris-
 
 tigen Verbindlichkeiten (Art. 17) betragen. Für die Berechnung sind vorgängig
 liquide Aktiven nach Artikel 16a und kurzfristige Verbindlichkeiten nach Artikel 17a zu verrechnen. Der Saldo ergibt den Überschuss gemäss Artikel 16 Absatz 1
-Buchstabe i oder gemäss Artikel 17 Buchstabe a.48
-2 Die Bank hat die Prüfgesellschaft49 zu unterrichten, wenn ihre auf Sicht lautenden
+Buchstabe i oder gemäss Artikel 17 Buchstabe a.49
+2 Die Bank hat die Prüfgesellschaft50 zu unterrichten, wenn ihre auf Sicht lautenden
 
 und innerhalb eines Monats fälligen Verpflichtungen gegenüber einem Kunden oder
 einer Bank 10 Prozent der gesamten unverrechneten, auf Sicht lautenden und innerhalb eines Monats fälligen Verbindlichkeiten übersteigen. Einlagen nach Artikel 17
@@ -736,8 +733,8 @@ Buchstabe c sind dabei nur zum dort vorgesehenen Prozentsatz einzubeziehen. Verp
 werden als Einheit behandelt.
 3 Die Banken haben für eine angemessene Liquidität auf Stufe der Finanzgruppe und
 
-des Finanzkonglomerates entsprechend den Artikeln 6–12 der ERV50 zu sorgen.51
-Art. 1952
+des Finanzkonglomerates entsprechend den Artikeln 6–12 der ERV51 zu sorgen.52
+Art. 1953
 
 Zusatzliquidität
 
@@ -750,7 +747,6 @@ Artikel 16 halten.
 Summe:
 a.
 
-45
 46
 47
 48
@@ -758,6 +754,7 @@ a.
 50
 51
 52
+53
 
 der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Artikel 25 Absatz 1 Ziffern 2.3–2.5 ausgewiesenen Einlagen;
 
@@ -785,22 +782,20 @@ b.
 Kredit
 
 der Einlagen nach Buchstabe a, die nach den Artikeln 37b des Gesetzes
-und 23 der Bankenkonkursverordnung vom 30. Juni 2005 (BKV)53 privilegiert sind;
+und 23 der Bankenkonkursverordnung vom 30. Juni 2005 (BKV)54 privilegiert sind;
 
-c.54 der Einlagen nach Buchstabe b, die nach Artikel 37h des Gesetzes gesichert
+c.55 der Einlagen nach Buchstabe b, die nach Artikel 37h des Gesetzes gesichert
 sind.
 3 Die FINMA berechnet gestützt auf die nach Absatz 2 Buchstabe c gemeldeten
 
 Angaben die erforderliche Zusatzliquidität und teilt diese den einzelnen Banken
-mit.55
+mit.56
 4 Die Zusatzliquidität ist jeweils ab dem 1. Juli anteilmässig sicherzustellen.
-5 Die
+5 Die FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach Ab-
 
-FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach
-Absatz 2 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn
-dies zum Schutz der nicht privilegierten Gläubiger als notwendig erscheint.56
-
-Art. 2057
+satz 2 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn dies
+zum Schutz der nicht privilegierten Gläubiger als notwendig erscheint.57
+Art. 2058
 
 Liquiditätsausweis
 
@@ -812,10 +807,10 @@ dität bei.
 Banken haben vierteljährlich einen Liquiditätsausweis zu erstellen. Die
 FINMA legt ein entsprechendes Formular fest.
 
-6.58…
+6.59…
 Art. 21−22
 
-7.59 Jahresrechnungen
+7.60 Jahresrechnungen
 Art. 23
 
 Inhalt
@@ -824,13 +819,13 @@ Inhalt
 
 Sie wird durch den Jahresbericht ergänzt; dieser enthält auch Angaben über alle
 wesentlichen Ereignisse, die nach dem Bilanzstichtag eingetreten sind.
-53
 54
 55
 56
 57
 58
 59
+60
 
 12
 
@@ -894,8 +889,7 @@ dies für eine möglichst zuverlässige Beurteilung der Vermögens-, Finanzund E
 e.
 
 die Bank eine oder mehrere Banken, Finanz- oder Immobiliengesellschaften
-mit Sitz im Ausland durch Stimmenmehrheit oder auf andere Weise
-beherrscht.
+mit Sitz im Ausland durch Stimmenmehrheit oder auf andere Weise beherrscht.
 
 5 Ein schweizerischer Bankkonzern, der als Teilkonzern in die Konzernrechnung
 
@@ -903,8 +897,7 @@ einer Obergesellschaft einbezogen ist, muss unter Vorbehalt von Absatz 4 Buchsta
 a.
 
 die Konzernrechnung der Obergesellschaft nach den Bestimmungen dieser
-Verordnung oder gleichwertigen ausländischen Vorschriften erstellt und
-geprüft wird; und
+Verordnung oder gleichwertigen ausländischen Vorschriften erstellt und geprüft wird; und
 
 b.
 
@@ -1469,8 +1462,7 @@ Domizilprinzip, sofern die Bank eine Bilanzsumme von wenigstens
 
 3.15
 
-Aufgliederung des Totals der Aktiven nach Ländern oder Ländergruppen, sofern das Auslandgeschäft wesentlich ist und die Bank eine
-Bilanzsumme von wenigstens 1 Milliarde Franken oder mehr als
+Aufgliederung des Totals der Aktiven nach Ländern oder Ländergruppen, sofern das Auslandgeschäft wesentlich ist und die Bank eine Bilanzsumme von wenigstens 1 Milliarde Franken oder mehr als
 50 Beschäftigte aufweist;
 
 3.15.1
@@ -1555,7 +1547,7 @@ und Aufwänden sowie zu wesentlichen Auflösungen von stillen Reserven, Reserven
 
 5.6
 
-Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts60); die Aufwertungen
+Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts61); die Aufwertungen
 sind zu begründen;
 
 5.7
@@ -1595,7 +1587,7 @@ nach der Quotenkonsolidierung einbezogen werden, wenn die Vorschriften über die
 eigenen Mittel eine solche vorschreiben. Ein bedeutender Einfluss wird bei einer
 Beteiligung ab 20 Prozent am stimmberechtigten Kapital angenommen.
 
-60
+61
 
 SR 220
 
@@ -1618,8 +1610,7 @@ Equity-Methode erfasst werden.
 
 6 Vorübergehende Beteiligungen sind nicht zu konsolidieren. Die Bilanzierung der
 
-nicht konsolidierten Beteiligungen hat zu Anschaffungswerten abzüglich der
-betriebsnotwendigen Abschreibungen zu erfolgen.
+nicht konsolidierten Beteiligungen hat zu Anschaffungswerten abzüglich der betriebsnotwendigen Abschreibungen zu erfolgen.
 Art. 25f
 
 Gliederung der Konzernbilanz
@@ -1757,17 +1748,17 @@ sind die Richtlinien der FINMA zu befolgen.
 2 Die FINMA kann in ihren Richtlinien eine von den vorstehenden Bestimmungen
 
 abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des
-Publikums gewährleisten.61
+Publikums gewährleisten.62
 
-8.62 …
+8.63 …
 Art. 29
 
-9.63 …
+9.64 …
 Art. 30
 
-61
 62
 63
+64
 
 24
 
@@ -1780,42 +1771,35 @@ Bankenverordnung
 
 952.02
 
-10.64 …
+10.65 …
 Art. 31 und 32
 
-11. Verpfändungsverträge
+11.66 …
 Art. 33
-1 Die
-
-zur Weiterverpfändung eines Faustpfandes ermächtigte Bank hat gemäss
-Artikel 17 Absatz 2 des Gesetzes dafür zu sorgen, dass an den weiterverpfändeten
-Titeln keine Rechte Dritter, namentlich keine Retentionsrechte, für einen höheren
-Betrag entstehen, als sie von ihrem Pfandschuldner zu fordern hat. Sie ist verpflichtet, nach vertragsgemässer Bezahlung der Pfandschuld die Pfandtitel dem Verpfänder sofort freizugeben.
-
-2 Die Ermächtigung zur Verwendung eines Faustpfandes für Reportgeschäfte der
-
-Bank muss die Angabe des Zeitpunktes enthalten, auf den die Bank dem Verpfänder
-für die reportierten Pfandtitel das Eigentum an gleichen Titeln (nicht notwendigerweise mit den gleichen Nummern) wieder zu übertragen hat.
-3 Die gesamte Weiterverpfändung verschiedener Faustpfanddepots ist unzulässig.
-4 Lässt sich eine Bank von ihrem Schuldner für ihre Forderung zusätzlich Wechsel
-
-unterzeichnen, so hat sie bei der Verpfändung oder Rediskontierung dieser Wechsel
-dafür zu sorgen, dass gegenüber ihrem Schuldner keine höheren Forderungen
-begründet werden, als sie ihm gegenüber selber hat.
 
 12. …
-Art. 3465
-Art. 35–4066
-Art. 40a67
-Art. 41 und 4268
-64
+Art. 3467
+Art. 35–4068
+Art. 40a69
+Art. 41 und 4270
+
+13. …
+Art. 43–4771
+Art. 47a72
+
 65
 66
 67
-
 68
+69
+
+70
+71
+72
 
 Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
+Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5279).
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
@@ -1824,6 +1808,11 @@ Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
+Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(SR 956.161).
 
 25
 
@@ -1831,57 +1820,16 @@ mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 
 Kredit
 
-13. …
-Art. 43–4769
-Art. 47a70
-Art. 48 und 4971
+Art. 48 und 4973
 
 14. …
-Art. 5072
-Art. 50a73
-Art. 5174
-Art. 51a und 51b75
-Art. 52–5476
+Art. 5074
+Art. 50a75
+Art. 5176
+Art. 51a und 51b77
+Art. 52–5478
 
-69
-70
-
-71
-72
-73
-
-74
-75
-
-76
-
-26
-
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
-Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
-(SR 956.161).
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
-Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
-(SR 956.161).
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
-Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
-(SR 956.161).
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-
-Bankenverordnung
-
-952.02
-
-15.77 Einlagensicherung
+15.79 Einlagensicherung
 Art. 55
 
 Mitteilungspflicht
@@ -1889,15 +1837,50 @@ Mitteilungspflicht
 1 Die FINMA teilt die Anordnung einer Schutzmassnahme nach Artikel 26 Absatz 1
 
 Buchstaben e–h des Gesetzes oder die Eröffnung des Bankenkonkurses nach Artikel 33 des Gesetzes dem Träger der Einlagensicherung mit und informiert ihn über
-die letzten nach Artikel 19 Absatz 2 Buchstabe c gemeldeten Angaben.78
+die letzten nach Artikel 19 Absatz 2 Buchstabe c gemeldeten Angaben.80
 2 Sie kann die Mitteilung unterlassen, solange im Rahmen einer Sanierung:
 
 a.
 
+73
+74
+75
+
+76
+77
+
+78
+79
+80
+
+26
+
 begründete Aussicht besteht, dass die angeordneten Schutzmassnahmen wieder aufgehoben werden; oder
 
-b.79 die nach Artikel 37h des Gesetzes gesicherten Forderungen von den
-angeordneten Schutzmassnahmen nicht betroffen sind.
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
+Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(SR 956.161).
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Eingefügt durch Ziff. I der V vom 14. Jan. 1976 (AS 1976 91). Aufgehoben durch Anhang
+Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(SR 956.161).
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+Aufgehoben durch Ziff. I der V vom 31. März 2004 (AS 2004 2777). Fassung gemäss
+Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4849).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+
+Bankenverordnung
+
+952.02
+
+b.81 die nach Artikel 37h des Gesetzes gesicherten Forderungen von den angeordneten Schutzmassnahmen nicht betroffen sind.
 Art. 56
 
 Frist
@@ -1917,7 +1900,7 @@ Auszahlungsplan
 
 von der FINMA eingesetzte Konkursliquidator, Sanierungs- oder Untersuchungsbeauftragte (Beauftragter) erstellt einen Auszahlungsplan mit den aus den
 Büchern ersichtlichen Forderungen, die nach Artikel 37h des Gesetzes als gesicherte
-Einlagen gelten und nicht nach Artikel 37abis des Gesetzes befriedigt werden.80
+Einlagen gelten und nicht nach Artikel 37abis des Gesetzes befriedigt werden.82
 
 2 Der Beauftragte ist nicht verpflichtet, die aufgrund der Bücher in den Auszah-
 
@@ -1926,14 +1909,31 @@ Forderungen werden nicht in den Auszahlungsplan aufgenommen.
 3 Der Träger der Einlagensicherung kann beim Beauftragten Einsicht in den Aus-
 
 zahlungsplan nehmen.
+Art. 58
 
-77
-78
-79
-80
+Auszahlung der gesicherten Einlagen
 
-Aufgehoben durch Ziff. I der V vom 31. März 2004 (AS 2004 2777). Fassung gemäss
-Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4849).
+1 Der Träger der Einlagensicherung stellt dem Beauftragten den zur Auszahlung not-
+
+wendigen Betrag zur Verfügung. Der Beauftragte zahlt die gesicherten Einlagen aus.83
+2 Genügt dieser Betrag nicht zur Auszahlung sämtlicher im Auszahlungsplan aufge-
+
+nommenen Forderungen, so erfolgt die Auszahlung anteilmässig.
+Art. 5984
+
+Anspruch der Einleger
+
+Nach Ablauf der Frist nach Artikel 56 haben die Einleger gegenüber dem Träger der
+Einlagensicherung einen Anspruch auf Auszahlung ihrer in den Auszahlungsplan
+nach Artikel 57 aufgenommenen gesicherten Einlagen.
+
+81
+82
+83
+84
+
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
 (AS 2009 2465).
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
@@ -1944,30 +1944,14 @@ Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
 27
 
 952.02
-Art. 58
 
 Kredit
 
-Auszahlung der gesicherten Einlagen
+Art. 60 und 6185
 
-1 Der Träger der Einlagensicherung stellt dem Beauftragten den zur Auszahlung not-
-
-wendigen Betrag zur Verfügung. Der Beauftragte zahlt die gesicherten Einlagen aus.81
-2 Genügt dieser Betrag nicht zur Auszahlung sämtlicher im Auszahlungsplan aufge-
-
-nommenen Forderungen, so erfolgt die Auszahlung anteilmässig.
-Art. 5982
-
-Anspruch der Einleger
-
-Nach Ablauf der Frist nach Artikel 56 haben die Einleger gegenüber dem Träger der
-Einlagensicherung einen Anspruch auf Auszahlung ihrer in den Auszahlungsplan
-nach Artikel 57 aufgenommenen gesicherten Einlagen.
-Art. 60 und 6183
-
-16. Schlussbestimmungen84
-Art. 6285
-Art. 62a86
+16. Schlussbestimmungen86
+Art. 6287
+Art. 62a88
 
 Übergangsbestimmungen der Änderung vom 14. März 2008
 
@@ -1980,20 +1964,33 @@ genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilli
 3 In besonderen Fällen kann die Aufsichtsbehörde die in diesem Artikel genannten
 
 Fristen erstrecken.
+Art. 62b89
 
-81
-82
-83
-84
+Übergangsbestimmungen der Änderung vom 14. Oktober 2009
+
+1 Vereine, Stiftungen und Genossenschaften, die aufgrund dieser Änderung neu unter
+
+das Verbot von Artikel 1 Absatz 2 des Gesetzes fallende Publikumseinlagen halten,
+haben diese innert zwei Jahren nach Inkrafttreten zurückzuzahlen.
+2 In begründeten Fällen kann die Aufsichtsbehörde die Frist erstrecken.
+
+Art. 63
+
+Inkrafttreten90
+
+1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
+2 …91
+
 85
 86
+87
+88
+89
+90
+91
 
 28
 
-Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
-(AS 2009 2465).
-Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
-(AS 2009 2465).
 Aufgehoben durch Ziff. I der V vom 31. März 2004, mit Wirkung seit 1. Juli 2004
 (AS 2004 2777).
 Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
@@ -2001,36 +1998,29 @@ Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 Eingefügt durch Ziff. I der V vom 14. März 2008 (AS 2008 1199).
-
-Bankenverordnung
-
-Art. 63
-
-952.02
-
-Inkrafttreten87
-
-1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
-2 …88
-
-Schlussbestimmungen der Änderung vom 23. August 198989
-Schlussbestimmungen der Änderung vom 4. Dezember 198990
-Schlussbestimmungen der Änderung vom 12. Dezember 199491
-Schlussbestimmungen der Änderung vom 29. November 199592
-Schlussbestimmungen der Änderung vom 8. Dezember 199793
-
-87
-88
-89
-90
-91
-92
-93
-
+Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5279).
 Eingefügt durch Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit 1. Jan. 2006
 (AS 2005 4849).
+
+Bankenverordnung
+
+952.02
+
+Schlussbestimmungen der Änderung vom 23. August 198992
+Schlussbestimmungen der Änderung vom 4. Dezember 198993
+Schlussbestimmungen der Änderung vom 12. Dezember 199494
+Schlussbestimmungen der Änderung vom 29. November 199595
+Schlussbestimmungen der Änderung vom 8. Dezember 199796
+
+92
+93
+94
+95
+96
+
 AS 1989 1772. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 1. Jan. 2006 (AS 2005 4849).
 AS 1989 2542. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
@@ -2048,9 +2038,9 @@ AS 1998 16. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 
 Kredit
 
-Anhang I94
+Anhang I97
 
-94
+97
 
 30
 
@@ -2060,9 +2050,9 @@ Aufgehoben durch Ziff. II der V vom 24. März 2004, mit Wirkung seit 1. Jan. 200
 Bankenverordnung
 
 952.02
-Anhang II95
+Anhang II98
 
-95
+98
 
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
 
