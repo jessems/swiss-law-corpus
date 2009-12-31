@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.123.44"
 title: "Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107282/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20317"
 format: "pdf"
 ---
@@ -540,7 +540,7 @@ de dix ans à compter de l'exigibilité, un droit de gage légal postérieur aux
 4 Le conseil communal est autorisé à requérir la mention de ce droit de gage au registre foncier. La
 
 mention doit être radiée après le paiement des contributions, mais au plus tard dix ans après leur
-exigibilité. Le conseil communal en informe le conservateur du registre foncier.
+exigibilité. Le conseil communal en informe le bureau [Teneur du 28. 3. 2006] du registre foncier.
 Art. 30
 2. Compensation
 Les créances en contributions peuvent être compensées avec les créances du propriétaire foncier liées à
@@ -600,6 +600,9 @@ BL 1985/66; en vigueur dès le 1. 1. 1986
 Modifications
 17.9.1992 D
 BL 1992/361; en vigueur dès le 15. 12. 1992
+28.3.2006 D
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
+(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 4.6.2008 D
 ROB 08–132 (II.); D concernant la procédure d’octroi du permis de construire (DPC); en vigueur dès le 1.
 1. 2009
