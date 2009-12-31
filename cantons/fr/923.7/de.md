@@ -1,125 +1,140 @@
 ---
 jurisdiction: "FR"
 number: "923.7"
-title: "Vereinbarung zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane"
+title: "Vereinbarung zwischen den Kantonen Bern und Freiburg über die Fischerei in den Grenzgewässern der Sense und Saane"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/28534/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6060"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-923.7
-Vereinbarung
-vom 7. August und 10. Dezember 1985
+Vereinbarung zwischen den Kantonen Bern und Freiburg über die Fischerei in den Grenzgewässern der Sense und Saane
 
-zwischen den Kantonen Bern und Freiburg betreffend die
-Fischerei in den Grenzgewässern der Sense und Saane
+vom 02.06.2009 und vom 18.06.2009 (Fassung in Kraft getreten am 01.01.2010)
 
-Die Regierung des Kantons Bern und der Staatsrat des
-Kantons Freiburg
-gestützt auf Artikel 4 des Bundesgesetzes über die Fischerei vom
-14. Dezember 1973;
-auf Vorschlag des Direktors der Forsten des Kantons Bern und des
-Direktors des Innern und der Landwirtschaft des Kantons Freiburg,
+Der Kanton Bern,
+
+handelnd durch den Volkswirtschaftsdirektor, und
+
+# Der Kanton Freiburg,
+
+handelnd durch den Direktor der Institutionen und der Land- und Forstwirtschaft,
+
+gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei;
+
+gestützt auf die Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei;
+
+gestützt auf die Tierschutzverordnung vom 23. April 2008;
+
+gestützt auf das freiburgische Gesetz vom 15. Mai 1979 über die Fischerei;
+
+gestützt auf das bernische Fischereigesetz vom 21. Juni 1995;
+
+gestützt auf die bernische Fischereiverordnung vom 20. September 1995;
 
 beschliessen:
-Art. 1
-Diese Vereinbarung gilt für die Sense, vom Zusammenfluss der
-Muscherensense mit der Kalten Sense bei Sangernboden abwärts bis zur
-Einmündung in die Saane bei Laupen, einschliesslich das Teilstück, wo die
-Sense über das Gebiet der bernischen Gemeinde Albligen fliesst, sowie für
-die Saane von der Kantonsgrenze bei Niederbösingen bis zur Einmündung
-der Sense.
-Art. 2
-Nicht unter die Bestimmungen dieser Übereinkunft fällt die
-Muscherensense. Die Muscherensense, soweit sie die Grenze zwischen den
-Kantonen Bern und Freiburg bildet, wird vom Kanton Bern nach den
-geltenden Vorschriften verpachtet.
-Art. 3
-Die von den Kantonen Bern und Freiburg erteilten Angelfischerpatente
-berechtigen zum Fischen auf beiden Seiten der Sense und der Saane
-innerhalb der in Artikel 1 festgelegten Grenzen.
 
-1
+# 1. KAPITEL Gegenstand und Geltungsbereich
 
-Fischerei in den Grenzgewässern der Sense und Saane – Vereinbarung
+###### Art. 1
 
-923.7
+Diese Vereinbarung gilt für die Sense vom Zusammenfluss der Muscherensense mit der Kalten Sense bei Sangernboden abwärts bis zur Einmündung in die Saane bei Laupen, einschliesslich des Teilstücks, wo die Sense über das bernische Gebiet bei Albligen fliesst, sowie für die Saane von der Kantonsgrenze bei Niederbösingen bis zur Einmündung der Sense.
 
-Art. 4
-Es dürfen in der Sense eine Angelrute und in der Saane höchstens zwei
-Angelruten verwendet werden. Diese müssen beaufsichtigt werden. In der
-Sense ist die Ausübung der Spinnangelei mit Widerhaken verboten.
-Art. 5
+###### Art. 2
+
+Nicht unter die Bestimmung dieser Vereinbarung fällt die Muscherensense. Die Muscherensense, soweit sie die Grenze zwischen den Kantonen Bern und Freiburg bildet, wird vom Kanton Bern nach den geltenden Vorschriften verpachtet.
+
+# 2. KAPITEL Ausübung der Fischerei
+
+###### Art. 3
+
+Die von den Kantonen Bern und Freiburg erteilten Angelfischerpatente berechtigen zum Fischen auf beiden Seiten der Sense und der Saane innerhalb der in Artikel 1 festgelegten Grenzen.
+
+###### Art. 4
+
+Es darf in der Sense und in der Saane höchstens eine Angelrute verwendet werden. Diese muss beaufsichtigt werden.
+
+###### Art. 5
+
 Es gelten folgende Fangmindestmasse:
-– Forellen:
-24 cm;
-– Äsche:
-30 cm.
-Art. 6
-Die Fischerei ist gestattet vom 16. März bis 30. September in der Sense
-und während des ganzen Jahres in der Saane.
-Art. 7
+
+– Forellen 24 cm
+
+– Äsche 36 cm
+
+###### Art. 6
+
+Die Fischerei ist gestattet vom 16. März bis 30. September in der Sense und während des ganzen Jahres in der Saane.
+
+###### Art. 7
+
 Es gelten folgende Schonzeiten:
-– Forellen:
-1. Oktober - 15. März;
-– Äsche:
-1. Januar - 15. Mai.
-Art. 8
-Pro Tag dürfen höchstens sechs Edelfische (Forellen und Äschen)
-behändigt werden.
-Art. 9
-Jede Netzfischerei ist verboten.
-Art. 10
-Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich
-zur Gewinnung von Laich für die Fischzucht, können die
-Fischereibehörden beider Kantone im gegenseitigen Einvernehmen
-Massnahmen treffen, die von den Bestimmungen dieser Übereinkunft
-abweichen. Unter den gleichen Voraussetzungen können sie bestimmte
-Gewässerabschnitte als Schonstrecken bezeichnen.
-Art. 11
-Beide Kantone beteiligen sich gemeinsam an ökologisch zweckmässigen
-Besatzmassnahmen. Sie setzen jährlich eine Mindestzahl an Besatzfischen
-im Gegenwert von je 4000 Bachforellensömmerlingen aus.
-2
 
-Fischerei in den Grenzgewässern der Sense und Saane – Vereinbarung
+– Forellen 1. Oktober – 15. März
 
-923.7
+– Äsche 1. Januar – 15. Mai
 
-Art. 12
-Sofern in dieser Übereinkunft nichts Besonderes festgelegt ist, gelten für
-die Inhaber eines bernischen Angelfischerpatentes subsidiär die bernischen
-Fischereivorschriften und für die Inhaber eines freiburgischen
-Angelfischerpatentes
-die
-freiburgischen
-Fischereivorschriften,
-unbekümmert darum, ob die Fischerei auf dem bernischen oder
-freiburgischen Ufer ausgeübt wird.
-Art. 13
-Die Aufsichtsorgane beider Kantone üben die Aufsicht über die
-Gesamtheit der unter die Bestimmungen dieser Übereinkunft fallenden
-Gewässer aus.
-Art. 14
-Übertretungen der Bestimmungen dieser Übereinkunft und der übrigen
-fischereigesetzlichen Bestimmungen werden durch die zuständigen
-Gerichtsbehörden beurteilt.
-Art. 15
-Diese Übereinkunft tritt am 1. Januar 1986 in Kraft. Mit ihrem
-Inkrafttreten wird die Vereinbarung vom 17. Oktober und 3. November
-1967 zwischen den Kantonen Bern und Freiburg betreffend die Fischerei
-in den Grenzgewässern der Sense und Saane aufgehoben.
-Art. 16
-Diese Übereinkunft kann durch jeden Kanton mittels einer Mitteilung an
-den anderen Kanton, die mindestens sechs Monate zum voraus zu erfolgen
-hat, gekündigt werden. Eine Kündigung ist erstmals auf den 1. Januar 1989
-möglich. Nach diesem Zeitpunkt bleibt diese Übereinkunft jeweils
-stillschweigend ein weiteres Jahr in Kraft, sofern sie nicht vom einen oder
-anderen Kanton mittels anderslautender Mitteilung sechs Monate vor
-Ablauf der Gültigkeit gekündigt wird.
+– Barbe keine
 
-Beitritt durch Dekret vom 6.11.1986; Promulgierung am 16.2.1987
+– Alet keine
 
-3
+###### Art. 8
+
+Für die Tages- und Jahresfangzahlbeschränkungen gelten die Vorschriften desjenigen Kantons, der das Patent ausgestellt hat.
+
+# 3. KAPITEL Bewirtschaftungsmassnahmen und Schongebiete
+
+###### Art. 9
+
+1 Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich zur Gewinnung von Laich für die Fischzucht, können die Fischereibehörden beider Kantone im gegenseitigen Einvernehmen Massnahmen treffen, die von den Bestimmungen dieser Vereinbarung abweichen.
+
+2 Unter den gleichen Voraussetzungen können sie bestimmte Gewässerabschnitte als Schonstrecken bezeichnen.
+
+###### Art. 10
+
+Die Fischereiverwaltungen beider Kantone können gemeinsame Bewirtschaftungsmassnahmen festlegen und beteiligen sich gemeinsam an ökologisch zweckmässigen Besatzmassnahmen.
+
+###### Art. 11
+
+Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für die Inhaberinnen und Inhaber eines bernischen Angelfischerpatentes subsidiär die bernischen Fischereivorschriften und für die Inhaberinnen und Inhaber eines freiburgischen Angelfischerpatentes die freiburgischen Fischereivorschriften, unabhängig davon, ob die Fischerei auf dem bernischen oder freiburgischen Ufer ausgeübt wird.
+
+# 4. KAPITEL Fischereiaufsicht
+
+###### Art. 12
+
+Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
+
+###### Art. 13
+
+Übertretungen der Bestimmungen dieser Vereinbarung und der übrigen fischereigesetzlichen Bestimmungen werden durch die zuständigen Gerichtsbehörden beurteilt.
+
+# 5. KAPITEL Schlussbestimmungen
+
+###### Art. 14
+
+Diese Vereinbarung ersetzt die Übereinkunft zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und der Saane vom 7. August/11. Dezember 1985.
+
+###### Art. 15
+
+Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung gekündigt werden.
+
+###### Art. 16
+
+Diese Vereinbarung tritt am 1. Januar 2010 in Kraft.
+
+Genehmigung
+
+Die Artikel 3–7, 9 und 10 dieser Vereinbarung sind von dem eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 20.7.2009 genehmigt worden.
+
+Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 02.06.2009 | Erlass | Grunderlass | 01.01.2010 | 2009_106 |
+
+Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 02.06.2009 | 01.01.2010 | 2009_106 |
