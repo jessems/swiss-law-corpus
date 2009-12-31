@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11794/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/11796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
@@ -156,7 +156,7 @@ SG 153.110).
 § 36 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
@@ -172,6 +172,9 @@ I. Gebühren der Vormundschaftsbehörde19)
 – Abänderung gerichtlicher Entscheide über die elterliche Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – Anfechtung der Anerkennung der Vaterschaft . .
 – Entscheid über Bedürfnis der elterlichen Zustimmung zur Adoption . . . . . . . . . . . . . . . . . . . . . . . . .
+– Auskünfte an Adoptierte über ihre Abstammung,
+die über die blosse Bekanntgabe der Personalien
+der leiblichen Eltern hinausgehen . . . . . . . . . . . . .
 – Genehmigung von Unterhaltsverträgen . . . . . . . .
 – Übertragung der elterlichen Sorge an den Vater .
 – Übertragung der gemeinsamen elterlichen Sorge
@@ -192,8 +195,6 @@ Intervention im Gerichtsverfahren . . . . . . . . . . . .
 – Weisungen und Anordnungen über den persönlichen Verkehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – Kindesschutzmassnahmen . . . . . . . . . . . . . . . . . . .
 
-– Anordnung und Prüfung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen sowie von anderen Schutzmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
 18)
 19)
 
@@ -205,6 +206,7 @@ ZGB Art.
 259 Abs. 2 Ziff. 3,
 260a
 265d
+268c
 287
 298
 298a Abs. 1
@@ -225,18 +227,17 @@ ZGB Art.
 315a Abs. 3,
 324 Abs. 1
 
-318 Abs. 3,
-322 Abs. 2,
-324 Abs. 2
-
 § 37 in der Fassung des RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
 § 38 Abschn. I: Ziff. 1 und 8 in der Fassung des RRB vom 12. 5. 1992 (wirksam
 seit 17. 5. 1992); Ziff. 1 zudem geändert durch RRB vom 31. 8. 1999 (wirksam
-seit 1. 1. 2000); Ziff. 4, 5 und 6 in der Fassung des RRB vom 17. 10. 1995 (wirksam seit 1. 9. 1995, publiziert am 21. 10. 1995).
+seit 1. 1. 2000); Ziff. 1 ergänzt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1.
+2010, publiziert am 30. 1. 2010); Ziff. 4, 5 und 6 in der Fassung des RRB vom
+17. 10. 1995 (wirksam seit 1. 9. 1995, publiziert am 21. 10. 1995).
 
 211.110
 
 Einführungsgesetz zum ZGB: V
+– Anordnung und Prüfung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen sowie von anderen Schutzmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – Anordnung einer Beistandschaft zur Verwaltung
 des Kindesvermögens . . . . . . . . . . . . . . . . . . . . . . .
 – Anordnung einer Vormundschaft, Beiratschaft
@@ -254,6 +255,9 @@ Art. 421f. angeführten Geschäfte . . . . . . . . . . . . . .
 – Aufhebung einer Vormundschaft, Beiratschaft
 oder Beistandschaft . . . . . . . . . . . . . . . . . . . . . . . . .
 
+318 Abs. 3,
+322 Abs. 2,
+324 Abs. 2
 325
 368–372,
 392–395
@@ -294,18 +298,18 @@ von Fr. 1 000 000.–
 1,0‰, mindestens Fr. 1100.–
 b) 1% vom Einkommen aus Erwerbstätigkeit, Ersatzeinkommen sowie Eingängen aus Familienrecht, Alimenten und Unterstützungen, sofern diese
 vom Vormund, Beirat oder Beistand effektiv verwaltet werden.
-6. Eine Grundgebühr von Fr. 2.– und Fr. –.50 pro Seite für Photokopien.
-Fr. 20.– bis Fr. 50.– für Bescheinigungen.
-7. Fr. 50.– bis Fr. 1000.– für:
-Aufwendige Berichte oder Auskünfte über Fragen aus dem Recht und der Praxis der Vormundschaftsbehörde ausserhalb eines laufenden Falles. Hält der
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+6. Eine Grundgebühr von Fr. 2.– und Fr. –.50 pro Seite für Photokopien.
+Fr. 20.– bis Fr. 50.– für Bescheinigungen.
+7. Fr. 50.– bis Fr. 1000.– für:
+Aufwendige Berichte oder Auskünfte über Fragen aus dem Recht und der Praxis der Vormundschaftsbehörde ausserhalb eines laufenden Falles. Hält der
 Adressat Gegenrecht, so kann die Vormundschaftsbehörde auf die Erhebung
 einer Gebühr ganz oder teilweise verzichten.
 8. a) Eine zusätzliche Gebühr bis zu Fr. 3400.–
@@ -320,11 +324,8 @@ ZGB Art. EG §
 1. Entscheid betreffend Namensänderung21) . . . . . . . . . 30
 6
 2.
-3. Adoptionsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . . 268
-43
-4. Entscheid betreffend Bewilligung zur berufsmässigen Vermittlung von Kindern zur späteren Adoption 269c
-44
-5.–9. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3.–4.
+5.–9.
 10. Ermächtigung zur Aufhebung einer altrechtlichen
 Kindesannahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . alt 269
 alt 44
@@ -332,37 +333,42 @@ In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
+IIa. Gebühren des Erziehungsdepartements21a)
+CHF 35 bis CHF 850 werden erhoben für:
+Adoptionsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ZGB
+Art. 268
+
+EG
+§ 43
+
+In verwickelten Fällen kann die Gebühr bis zu 100% erhöht werden.
+Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
+1972.
 III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt22)
 CHF 35 bis CHF 850 werden erhoben für:
 ZGB Art.
 1. Genehmigung einer Abfindungsvereinbarung . . . . . 288
 2. Entziehung der elterlichen Sorge . . . . . . . . . . . . . . . . 311/313
-3. Anordnung einer Familienvormundschaft und Bestellung eines Familienrates, Bestimmung der Sicherheiten, Aufhebung der Familienvormundschaft 363/366
-4. Entscheid über Rekurse gegen die Vormundschaftsbehörde, in gebührenpflichtigen Angelegenheiten,
-falls unbegründet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 420
-5. Zustimmung zu den in ZGB Art. 422 genannten
-Rechtshandlungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 422
-6. Entscheid betreffend Amtsenthebung eines Vormundes oder über andere Massregeln . . . . . . . . . . . . 445-447,
-449-450
-7. Zustimmung zur Aufhebung der Annahme eines Bevormundeten an Kindesstatt oder zur Aufhebung
-der Kindesannahme seitens eines Bevormundeten . 269 (alt)
+
 20)
 
 EG §
 51
 
-109
-
 § 38: Abschn. II Titel geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom
 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110);
 Abschn. II in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992);
-Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1. 1996),
+Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1. 1996);
 dadurch wurden die bisherigen Ziff. 2, 3 und 5–12 zu Ziff. 1–10; Ziff. 2 aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam seit
-1. 2. 2004, publiziert am 7. 2. 2004); Ziff. 6 geändert durch RRB vom 31. 8. 1999
-(wirksam seit 1. 1. 2000); Ziff. 5–9 aufgehoben durch den vorerwähnten § 3
-Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008.
+1. 2. 2004, publiziert am 7. 2. 2004); Ziff. 3 und 4 aufgehoben durch RRB vom
+26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010); Ziff. 5–9 aufgehoben durch den vorerwähnten § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
+2008.
 21)
 § 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
+21a)
+Abschn. IIa. eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
 22)
 § 38 Abschn. III in der Fassung von § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
@@ -372,7 +378,24 @@ Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008.
 211.110
 
 Einführungsgesetz zum ZGB: V
+3. Anordnung einer Familienvormundschaft und Bestellung eines Familienrates, Bestimmung der Sicherheiten, Aufhebung der Familienvormundschaft
+4. Entscheid über Rekurse gegen die Vormundschaftsbehörde, in gebührenpflichtigen Angelegenheiten,
+falls unbegründet . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Zustimmung zu den in ZGB Art. 422 genannten
+Rechtshandlungen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6. Entscheid betreffend Amtsenthebung eines Vormundes oder über andere Massregeln . . . . . . . . . . . .
 
+363/366
+420
+
+109
+
+422
+445-447,
+449-450
+
+7. Zustimmung zur Aufhebung der Annahme eines Bevormundeten an Kindesstatt oder zur Aufhebung
+der Kindesannahme seitens eines Bevormundeten . 269 (alt)
 In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
@@ -406,9 +429,6 @@ Grenzacherhorn
 2
 Vorbehalten bleiben die für den Uferschutz notwendigen Vorkehren
 und, soweit sie nach den §§ 42ff. gestattet sind, Überbauungen oder Benützungen für Rheinschiffahrtszwecke.
-c) Bäume
-§ 41. Zum Schutze besonders schöner Bäume kann der Regierungsrat die geeigneten Massnahmen ergreifen; er ist befugt, ihre Beseitigung, Verstümmelung oder sonstige Beeinträchtigung zu untersagen.
-Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind.
 
 23)
 
@@ -419,11 +439,15 @@ Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind
 8. 9. 1998 (wirksam seit 8. 11. 1998, SG 789.110).
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+c) Bäume
+§ 41. Zum Schutze besonders schöner Bäume kann der Regierungsrat die geeigneten Massnahmen ergreifen; er ist befugt, ihre Beseitigung, Verstümmelung oder sonstige Beeinträchtigung zu untersagen.
+Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind.
 
 b. stadtbildpflege und denkmalschutz25)
 §§ 42–47.26)
@@ -449,11 +473,6 @@ c. aufsicht über das grundbuch- und vermessungsamt29)
 und zwar das eine Mal durch die Vorsteherin oder den Vorsteher des
 Bau- und Verkehrsdepartements, das andere Mal durch ein Mitglied
 der Grundbuch- und Vermessungskommission, inspiziert.
-2
-Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem Bau- und Verkehrsdepartement schriftlich einzureichen. Sie werden gebührenfrei erledigt.
-3
-Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht.
-
 25)
 
 Titel in der Fassung der V vom 22. 12. 1980.
@@ -477,6 +496,12 @@ der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
 Einführungsgesetz zum ZGB: V
 
 211.110
+
+2
+
+Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem Bau- und Verkehrsdepartement schriftlich einzureichen. Sie werden gebührenfrei erledigt.
+3
+Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht.
 
 d. grundbuchgebühren
 § 51.31)
@@ -504,6 +529,20 @@ f) Anlegung oder Löschung eines Grundstücks
 Anlegung einer Parzelle oder Eintragung eines Parzellenindexes:
 Fr. 100.–.
 Löschung einer Parzelle: Fr. 50.–.
+
+31)
+
+§ 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
+2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
+
+9
+1. 1. 2010 83
+
+211.110
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 2. Eigentum
 a) Handänderung
 Handänderungen an Grundstücken: 1‰ des Wertes bzw. Preises.
@@ -514,20 +553,7 @@ Handänderungen kraft Gütergemeinschaft sind bis zu deren gesetzlichen Höhe ge
 Für Änderungen am Grundeigentum, welche keine wirtschaftliche Handänderung beinhalten und ausschliesslich natürliche Personen betreffen, wird die Minimalgebühr erhoben.
 b) Stockwerkeigentum
 Begründung von Stockwerkeigentum: ¼‰ des Grundstückwertes
-einschliesslich des Wertes des zu errichtenden oder fertigzustellen31)
-
-§ 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
-2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
-
-9
-1. 7. 2009 82
-
-211.110
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-den Gebäudes. Erfolgt die Begründung anlässlich einer Erbteilung, so ist letztere ebenfalls zu berechnen.
+einschliesslich des Wertes des zu errichtenden oder fertigzustellenden Gebäudes. Erfolgt die Begründung anlässlich einer Erbteilung, so ist letztere ebenfalls zu berechnen.
 Änderung von Stockwerkeigentum:
 Quotenänderung: ¼‰ des gemäss vorstehendem Absatz zu ermittelnden Wertes der betroffenen Stockwerkeigentumsparzellen.
 Änderung des Stockwerkeigentums infolge Begründung oder Löschung eines selbstständigen und dauernden Rechtes: ¼‰, maximal Fr. 200.–.
@@ -550,6 +576,13 @@ b) Andere Dienstbarkeiten
 Eintragung und Änderung des Inhalts: Fr. 100.–.
 5. Anmerkungen und Vormerkungen
 Eintragung und Änderung: Fr. 100.–.
+
+10
+
+Einführungsgesetz zum ZGB: V
+
+211.110
+
 6. Pfandrechte und Grundlasten
 a) Eintragung und Erhöhung der Pfand- oder Grundlastsumme: 1‰
 der Summe bzw. des Erhöhungsbetrages.
@@ -558,13 +591,6 @@ c) Eintragung einer vorbehaltenen leeren Pfandstelle: Fr. 100.–.
 d) Eintragung oder Änderung eines Grundpfandgläubigers oder Forderungspfandgläubigers, einer Nutzniessung an einem Pfandrecht,
 eines Bevollmächtigten gemäss Art. 860 ZGB: je Fr. 100.–.
 e) Alle übrigen Änderungen: Fr. 100.–.
-
-10
-
-Einführungsgesetz zum ZGB: V
-
-211.110
-
 7. Verschiedenes
 a) Beglaubigung: Fr. 20.–.
 b) Schriftliche Bescheinigung: eines Grundbucheintrages pro Grundstück Fr. 20.–.
@@ -576,8 +602,8 @@ unbeglaubigt: Fr. 20.– pro Parzelle; Fr. 10.– für jede zusätzlich erforder
 f) beglaubigt mit Plan bis A3-Format: Fr. 105.– pro Parzelle
 g) Fotokopien: Fr. 2.– pro Seite
 h) Mündliche Auskünfte: Fr. 5.– pro Grundstück, Inhalt einer Dienstbarkeit und Adresse eines Eigentümers.
-Telefonische Auskünfte: Fr. 2.– bis Fr.––––––
-5.– pro Minute und Anruf.
+Telefonische Auskünfte: Fr. 2.– bis Fr. 5.– pro Minute und Anruf.
+––––––
 Abgabe von Eigentümeradressen: √Anzahl × Fr. 10.– zuzüglich
 einer Grundgebühr von Fr. 20.–.
 i) Die Kosten für Porti, Verpackung und andere Auslagen sind hinzuzurechnen.
@@ -593,18 +619,14 @@ a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
 c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-§ 51a.32)
-
-32)
-
-§ 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
-
 11
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+§ 51a.32)
 
 e. vermessungsgebühren33)
 § 52.33) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
@@ -639,6 +661,25 @@ Für Projektberechnungen, Abklärungen und Besprechungen sowie
 bei schwer zugänglichen Baustellen oder anderen erschwerten Arbeitsbedingungen werden die Ansätze entsprechend dem grösseren
 Zeitaufwand gemäss Ziff. 7 lit. b berechnet.
 Grenzsteine, Grenzbolzen und Pfähle werden zum Selbstkostenpreis, unter Berechnung der Transportkosten, an Ort und Stelle geliefert.
+
+32)
+33)
+
+12
+
+§ 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
+§ 52 Ziff. 1, 2, 3 Einleitungsgesetz sowie lit. a und b, 4, 5 und 6 in der Fassung
+des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1.
+2006, publiziert am 13. 5. 2006); Ziff. 3 Titel und lit. c in der Fassung des RRB
+vom 28. 10. 2008 (wirksam seit 2. 11. 2008); Abschnittstitel E sowie Ziff. 7 in der
+Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003) und lit. a und b geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
+2009, publiziert am 18. 3. 2009, SG 153.110).; Ziff. 10 samt Titel in der Fassung
+des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+
+Einführungsgesetz zum ZGB: V
+
+211.110
+
 2. Abgabe von Koordinaten/Höhen, Massberechnungen und georeferenzierten Gebäudeadressen
 Für die Angabe von Projekthöhen, die erste Höhenkote . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fr. 72.–
@@ -653,23 +694,6 @@ Abgabe von einzelnen Koordinaten pro Anzahl=k . . . √––
 k × Fr. 26.–
 Abgabe von georeferenzierten Gebäudeadressen . . . √k × Fr. 10.–
 Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
-
-33)
-
-12
-
-§ 52 Ziff. 1, 2, 3 Einleitungsgesetz sowie lit. a und b, 4, 5 und 6 in der Fassung
-des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1.
-2006, publiziert am 13. 5. 2006); Ziff. 3 Titel und lit. c in der Fassung des RRB
-vom 28. 10. 2008 (wirksam seit 2. 11. 2008); Abschnittstitel E sowie Ziff. 7 in der
-Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003) und lit. a und b geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
-2009, publiziert am 18. 3. 2009, SG 153.110).; Ziff. 10 samt Titel in der Fassung
-des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-
-Einführungsgesetz zum ZGB: V
-
-211.110
-
 3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
 und Abgeltung von Reproduktions- und Urheberrechten33)
 Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
@@ -703,6 +727,14 @@ für Stadt- und Ortspläne in den Massstäben
 Fr. 7.–
 für Orthofotos und historische Planwerke (grossmassstäblich) sowie Pläne der amtlichen Vermessung 1:2 000, 1:500 . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fr. 331.–
+
+13
+1. 1. 2010 83
+
+211.110
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 c) Abgeltung von Reproduktions- und Urheberrechten
 Für die gewerbliche Nutzung und Veröffentlichung von Rasterdatenauszügen des Orthofotos, des offiziellen Stadtplans, der
 Stadt- und Ortspläne des Trinationalen Eurodistricts Basel
@@ -715,14 +747,6 @@ M: Massstabszahl
 F: Fläche in km2
 I: Faktor für Informationsdichte
 A: Auflagenhöhe
-
-13
-1. 7. 2009 82
-
-211.110
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 Der Faktor für die Informationsdichte (I) beträgt:
 für Orthofoto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7
@@ -750,6 +774,13 @@ für Datenbezug ohne Liegenschaften . . . . . . . . . .
 Fr. 290.–
 für Datenbezug mit Liegenschaften . . . . . . . . . . . .
 Fr. 393.–
+
+14
+
+Einführungsgesetz zum ZGB: V
+
+211.110
+
 b) Datenbereitstellung und Datenaufbereitung
 Für die Datenbereitstellung gemäss Bundesmodell = 100%-Anteil, der %-Satz richtet sich nach der Aufteilung des GVA und
 kann 100% übersteigen,
@@ -764,13 +795,6 @@ c) Zuschläge
 Für jede zusätzliche Datenebene der Kant. Mehranforderungen
 werden Fr. 52.– zusätzlich verrechnet.
 Für besondere Auswertungen erhöht sich die Gebühr um den zusätzlichen Aufwand.
-
-14
-
-Einführungsgesetz zum ZGB: V
-
-211.110
-
 5. Berechnen und Erstellen von Mutationsplänen, von Servitut- und
 Parzellenvereinigungsplänen sowie deren Eintragung in die Datenbestände
 a) Festlegen und Berechnen der Grenzen und Flächenabschnitte
@@ -813,7 +837,7 @@ Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
 infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
@@ -915,7 +939,7 @@ der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils gel
 auf und kann dort eingesehen werden.
 
 17
-1. 7. 2009 82
+1. 1. 2010 83
 
 211.110
 
@@ -977,4 +1001,4 @@ Notariatsgesetz bestimmt.
 vom 13. 12. 1935.
 
 19
-1. 7. 2009 82
+1. 1. 2010 83
