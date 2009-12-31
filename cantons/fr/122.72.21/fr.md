@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/20968/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -1012,11 +1012,11 @@ Personnel de l'Etat, classification des fonctions – A
 080
 120
 160
+170
 3 50
 090
 110
 3 60
-010
 
 Fonctions :
 
@@ -1067,6 +1067,9 @@ Professeur/e HE
 25 m
 Professeur/e spécialisé/e HE
 26–27 m
+Praticien/ne formateur/trice HE
+Rémunération
+par indemnité
 Ecoles du degré secondaire supérieur
 (DSS)
 Enseignant/e DSS
@@ -1074,9 +1077,6 @@ Enseignant/e DSS
 Proviseur/e de collège
 26
 Consultants – inspecteurs scolaires –
-directeurs d’école
-Collaborateur/trice pédagogique
-19–25 m
 13
 
 122.72.21
@@ -1085,6 +1085,7 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+010
 020
 030
 050
@@ -1110,9 +1111,9 @@ Fonctions :
 130
 140
 150
-4 00
-4 10
 
+directeurs d’école
+Collaborateur/trice pédagogique
 Conseiller/ère pédagogique
 …
 …
@@ -1143,12 +1144,13 @@ Directeur/trice d’institut Uni
 Professeur associé/e
 Professeur/e extraordinaire
 Professeur/e ordinaire
-Manuel et exploitation
-Manuel
 
 CL
 
+19–25
 21
+
+m
 
 22
 
@@ -1178,13 +1180,16 @@ m
 31
 35
 36
-
 14
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+4 00
+4 10
 010
 030
 050
@@ -1213,13 +1218,9 @@ Personnel de l'Etat, classification des fonctions – A
 110
 130
 4 35
-010
-030
 
-Fonctions :
-
-CL
-
+Manuel et exploitation
+Manuel
 Ouvrier/ière
 Ouvrier/ière spécialisé/e
 Ouvrier/ière qualifié/e
@@ -1248,8 +1249,8 @@ Chauffeur/e machiniste
 Chef d’équipe
 Chef d’exploitation
 Archéologie (SAEF)
-Fouilleur/euse
-Restaurateur/trice SAEF
+
+CL
 
 04–06
 06–08
@@ -1287,20 +1288,14 @@ m
 m
 m
 
-05–07
-08–10
-
-m
-m
-
 15
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
+010
+030
 4 40
 010
 020
@@ -1327,9 +1322,13 @@ Fonctions :
 5 10
 010
 030
-050
-070
 
+Fonctions :
+
+CL
+
+Fouilleur/euse
+Restaurateur/trice SAEF
 Surveillance
 Garde-faune
 Coordinateur/trice de région
@@ -1359,10 +1358,12 @@ Technique et scientifique
 Domaine général technique et scientifique
 Employé/e technique
 Employé/e technique qualifié/e
-Dessinateur/trice
-Préparateur/trice
 
-CL
+05–07
+08–10
+
+m
+m
 
 12–14
 14–16
@@ -1394,8 +1395,6 @@ DI–06
 
 06–08
 08–12
-08–12
-08–13
 
 16
 
@@ -1403,6 +1402,8 @@ DI–06
 
 Personnel de l'Etat, classification des fonctions – A
 
+050
+070
 090
 110
 130
@@ -1428,13 +1429,13 @@ Personnel de l'Etat, classification des fonctions – A
 050
 070
 5 25
-010
-020
 
 Fonctions :
 
 CL
 
+Dessinateur/trice
+Préparateur/trice
 Assistant/e technique
 Collaborateur/trice technique
 Collaborateur/trice technique supérieur/e
@@ -1465,9 +1466,9 @@ Restaurateur/trice d’art
 Collaborateur/trice scientifique
 spécialisé/e
 Archéologie (SAEF)
-Technicien/ne de fouille
-Technicien/ne de fouille spécialisé/e
 
+08–12
+08–13
 10–14
 10–14
 16–18
@@ -1500,17 +1501,14 @@ c
 18–20
 18–20
 
-13
-16
-
-m
-
 17
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+010
+020
 030
 050
 5 30
@@ -1539,13 +1537,13 @@ Personnel de l'Etat, classification des fonctions – A
 050
 070
 090
-110
-130
 
 Fonctions :
 
 CL
 
+Technicien/ne de fouille
+Technicien/ne de fouille spécialisé/e
 Assistant/e scientifique SAEF
 Chef de secteur SAEF
 Forêts
@@ -1575,9 +1573,9 @@ Opérateur/trice de saisie
 Chef opérateur/trice de saisie
 Moniteur/trice de bureautique
 Opérateur/trice
-Technicien/ienne infocentre
-Préparateur/trice-dispatcher
 
+13
+16
 18–20
 22–24
 
@@ -1585,6 +1583,8 @@ m
 
 15–16
 28
+
+m
 
 m
 
@@ -1608,14 +1608,14 @@ m
 12–14
 13–16
 14–16
-15–18
-18
 18
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+110
+130
 150
 170
 190
@@ -1644,13 +1644,13 @@ Personnel de l'Etat, classification des fonctions – A
 090
 110
 130
-150
-170
 
 Fonctions :
 
 CL
 
+Technicien/ienne infocentre
+Préparateur/trice-dispatcher
 Programmeur/euse
 Programmeur/euse système
 Analyste-programmeur/euse
@@ -1679,9 +1679,9 @@ Directeur/trice école ménagère agricole
 Inspecteur/trice de laiterie
 Chef d’atelier IAG
 Chef de la culture maraîchère IAG
-Sous-chef d’exploitation IAG
-Chef d’exploitation IAG
 
+15–18
+18
 15–18
 18–20
 18–23
@@ -1710,8 +1710,6 @@ m
 16–20
 19
 20
-15–19
-17–21
 
 19
 
@@ -1719,6 +1717,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+150
+170
 190
 210
 230
@@ -1744,13 +1744,13 @@ Personnel de l'Etat, classification des fonctions – A
 070
 090
 110
-130
-150
 
 Fonctions :
 
 CL
 
+Sous-chef d’exploitation IAG
+Chef d’exploitation IAG
 Technicien/ienne IAG
 Collaborateur/trice technique supérieur/e
 IAG
@@ -1780,9 +1780,9 @@ Infirmier/ière de santé publique
 Conseiller/ère en santé sexuelle
 et reproductive
 Formateur/trice en santé sexuelle
-Collaborateur/trice social/e
-Assistant/e social/e diplômé/e B
 
+15–19
+17–21
 10–12
 15–18
 18–22
@@ -1806,13 +1806,12 @@ Assistant/e social/e diplômé/e B
 14
 18
 18
-18
-13
-16–18
 
 m
 m
-m
+
+18
+
 m
 20
 
@@ -1820,6 +1819,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+130
+150
 160
 170
 190
@@ -1848,13 +1849,13 @@ Personnel de l'Etat, classification des fonctions – A
 020
 030
 040
-050
-060
 
 Fonctions :
 
 CL
 
+Collaborateur/trice social/e
+Assistant/e social/e diplômé/e B
 Assistant/e social/e diplômé/e A
 ...
 Logopédiste
@@ -1883,16 +1884,12 @@ Assistant/e technique
 Auxiliaire de soins
 Aide soignant/e
 Gestionnaire en intendance
-Nurse
-Assistant/e
-en
-soins
-et
-santé
-communautaire
 
+13
+16–18
 18–20
 
+m
 m
 
 20
@@ -1925,10 +1922,6 @@ m
 06
 07
 8
-08
-10–12
-
-m
 
 21
 
@@ -1936,8 +1929,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
+050
+060
 070
 090
 110
@@ -1960,10 +1953,18 @@ Fonctions :
 050
 070
 090
-110
-130
-150
 
+Fonctions :
+
+CL
+
+Nurse
+Assistant/e
+en
+soins
+et
+santé
+communautaire
 Infirmier/ière assistant/e CC CRS
 Infirmier/ière assistant/e CC CRS
 spécialisé/e
@@ -1985,19 +1986,11 @@ Infirmier/ière-chef/fe adjoint/e
 de clinique/service
 Infirmier/ière-chef/fe de clinique/service
 Infirmier/ière-chef/fe de site
-Infirmier/ière-chef général/e
-Personnel médico-technique et
-thérapeutique
-Aide-animateur/trice
-Aide-moniteur/trice
-Assistant/e en pharmacie
-Aide de pathologie
-Moniteur/trice d’atelier
-Moniteur/trice socioprofessionnel/elle
-Animateur/trice
-Employé/e de laboratoire
 
-CL
+08
+10–12
+
+m
 
 10
 10
@@ -2026,6 +2019,15 @@ m
 m
 m
 
+Infirmier/ière-chef général/e
+Personnel médico-technique et
+thérapeutique
+Aide-animateur/trice
+Aide-moniteur/trice
+Assistant/e en pharmacie
+Aide de pathologie
+Moniteur/trice d’atelier
+
 17–18
 21–22
 
@@ -2045,9 +2047,6 @@ m
 11
 06–09
 10–12
-10–12
-10–12
-06–08
 
 m
 
@@ -2057,6 +2056,9 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+110
+130
+150
 160
 170
 180
@@ -2082,6 +2084,9 @@ Fonctions :
 
 CL
 
+Moniteur/trice socioprofessionnel/elle
+Animateur/trice
+Employé/e de laboratoire
 Assistant/e médical/e
 Laborantin/e médical/e
 Technicien/ne en analyses biomédicales
@@ -2104,11 +2109,14 @@ Intendante
 Chef d’exploitation
 Sous-directeur/trice technique
 
+10–12
+10–12
+06–08
 11–12
 13–14
 15–16
 12
-15
+16
 17
 17
 15
@@ -2118,7 +2126,6 @@ Sous-directeur/trice technique
 
 m
 
-m
 m
 m
 m
