@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/121849/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -60,8 +60,8 @@ moyens financiers suffisants, le service compétent peut percevoir un émolument
 montant recouvré. Les moyens financiers de l’ayant droit sont considérés comme suffisants lorsque son
 revenu imposable au sens de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] excède le double du
 montant supérieur destiné à la couverture des besoins vitaux pour les personnes non pensionnaires de
-home prévu à l'article 3b de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité (LPC) [RS 831.30].
+home prévu à l’article 10, alinéa 1, lettre a de la loi fédérale du 6 octobre 2006 sur les prestations
+complémentaires à l’AVS et à l’AI (LPC) [RS 831.30]. [Teneur du 27. 11. 2008]
 Art. 2
 Réserve
 Dans la mesure où un soutien financier est accordé par l'aide sociale ou si une telle aide s'impose, les
@@ -237,3 +237,6 @@ ROB 97–96; en vigueur dès le 1. 1. 1998
 ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 2002
 19.2.2004 L
 ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueur dès le 1. 1. 2005
+27.11.2008 Li
+ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
+et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
