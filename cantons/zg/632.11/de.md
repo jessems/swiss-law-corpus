@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106534/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/106536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 §3
@@ -116,7 +116,7 @@ das Bestehen einer effektiven Unternutzung.
 Der Anspruch auf Reduktion des Marktmietwertes setzt kumulativ
 voraus:
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 a) Mindestgrösse der Wohnung: 5 Zimmer;
@@ -176,8 +176,7 @@ Bei Fremdvermietung sind alle an Dritte bezahlten Gewinnungskosten abzugsfähig,
 Bst. a StG.
 3
 Nicht abziehbar sind grundsätzlich:
-a) Kosten zur Instandstellung einer neu erworbenen, vom vorangehenden Eigentümer vernachlässigten Liegenschaft in den ersten fünf Jahren nach
-dem Erwerb;
+a) …1)
 b) einmalige Beiträge des Grundeigentümers wie Erschliessungsbeiträge
 und Anschlussgebühren an Ver- und Entsorgungsanlagen;
 c) Kosten einer Heizanlage oder zentralen Warmwasseraufbereitungsanlage
@@ -192,8 +191,12 @@ werden, können nur die tatsächlichen Kosten abgezogen werden.
 § 14
 Schuldzinsen
 1
-Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils, der ein5
-2. A. – 1. 1. 2009 – 6
+Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils, der ein1)
+
+Aufgehoben durch Änderung vom 1. Dez. 2009 (GS 30, 341); in Kraft am 1. Jan. 2010.
+
+5
+2. A. – 1. 1. 2010 – 9
 
 632.11
 getragenen Partnerin oder des eingetragenen Partners und der gemeinsam mit
@@ -276,7 +279,7 @@ SR 822.41
 2)
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 2
@@ -358,7 +361,7 @@ a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist
 Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit
@@ -432,7 +435,7 @@ Bemessungs- und Steuerjahr folgenden Jahres fällig.
 Die übrigen Steuern wie insbesondere Erbschafts- und Schenkungssteuern, Nachsteuern, Sondersteuern auf Liquidationsgewinnen, Kapitalabfindungen usw. sowie Bussen, Gebühren und Verfahrenskosten werden mit der
 Rechnungsstellung fällig.
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 Die Zahlungsfrist beträgt 30 Tage.
@@ -511,7 +514,7 @@ sind bei der durch die Überführung ins Geschäftsvermögen vorzunehmenden
 Besteuerung die Investitionen für die Steuersatzberechnung als Anlagekosten
 mitzuberücksichtigen.
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 8. Abschnitt
@@ -588,7 +591,7 @@ Fassung gemäss Änderung vom 9. Dez. 2008 (GS 29, 1029); in Kraft am 1. Jan. 20
 SR 642.21
 
 15
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 § 50
@@ -676,7 +679,7 @@ GS 17, 293
 3)
 
 17
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.11
 6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
