@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Ordonnance du 9 avril 1997 sur les matériels électriques à basse tension (OMBT)"
 short: "OMBT"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les matériels électriques à basse tension
 734.26
 
 (OMBT)
-du 9 avril 1997 (Etat le 1er janvier 2008)
+du 9 avril 1997 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 55, ch. 3, de la loi fédérale du 24 juin 19021 concernant
@@ -42,9 +42,9 @@ continu (matériels à basse tension).
 2 Elle ne s’applique pas aux matériels dont la sécurité électrique fait l’objet de dispo-
 
 sitions particulières.
-3 La compatibilité électromagnétique est soumise aux dispositions de l’ordonnance
+3 Les dispositions de l’ordonnance du 18 novembre 2009 sur la compatibilité élec-
 
-du 9 avril 19974 sur la compatibilité électromagnétique.
+tromagnétique4 sont applicables.5
 Art. 2
 
 Mise sur le marché
@@ -52,14 +52,6 @@ Mise sur le marché
 1 On entend par mise sur le marché le transfert ou la remise, à titre payant ou gratuit,
 
 de matériels à basse tension destinés à être commercialisés ou utilisés en Suisse.
-2 La mise en service de matériels à basse tension à des fins professionnelles dans
-
-l’entreprise est assimilée à une mise sur le marché, si celle-ci n’a pas déjà eu lieu
-conformément à l’al. 1.
-3 Le transfert d’un matériel destiné à subir des tests de fonctionnement ou de sécu-
-
-rité, des modifications ultérieures ou destiné à l’exportation, n’est pas considéré
-comme une mise sur le marché.
 
 RO 1997 1016
 1
@@ -70,13 +62,25 @@ RS 819.1
 RS 946.51
 4
 RS 734.5
+5
+Nouvelle teneur selon le ch. II 4 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité
+électromagnétique, en vigueur depuis le 1er janv. 2010 (RS 734.5).
 
 1
 
 734.26
-Art. 3
 
 Energie
+
+2 La mise en service de matériels à basse tension à des fins professionnelles dans
+
+l’entreprise est assimilée à une mise sur le marché, si celle-ci n’a pas déjà eu lieu
+conformément à l’al. 1.
+3 Le transfert d’un matériel destiné à subir des tests de fonctionnement ou de sécu-
+
+rité, des modifications ultérieures ou destiné à l’exportation, n’est pas considéré
+comme une mise sur le marché.
+Art. 3
 
 Sécurité
 
@@ -98,8 +102,10 @@ Exigences essentielles
 
 50 V et 1000 V en courant alternatif ou entre 75 V et 1500 V en courant continu ne
 peuvent être mis sur le marché que s’ils satisfont aux exigences essentielles figurant
-à l’annexe I de la directive CEE 73/23 du 19 février 19735 concernant le rapprochement des législations des Etats membres relatives au matériel électrique destiné à
-être employé dans certaines limites de tension (directive basse tension).
+à l’annexe I de la directive 2006/95/CE du Parlement européen et du Conseil du
+12 décembre 2006 concernant le rapprochement des législations des Etats membres
+relatives au matériel électrique destiné à être employé dans certaines limites de
+tension (version codifiée, directive basse tension)6. 7
 2 Ne sont pas visés par l’al. 1, les matériels et phénomènes énumérés à l’annexe II de
 
 la directive basse tension.
@@ -109,16 +115,34 @@ Normes techniques
 
 1 L’Office fédéral de l’énergie (office) désigne, d’entente avec le Secrétariat d’Etat à
 
-l’économie6 et, lorsque des matériels à basse tension à usage militaire sont visés
+l’économie8 et, lorsque des matériels à basse tension à usage militaire sont visés
 d’entente avec les services compétents du Département fédéral de la défense, de la
-protection de la population et des sports7, les normes techniques propres à concrétiser les exigences essentielles.
+protection de la population et des sports9, les normes techniques propres à concrétiser les exigences essentielles.
 2 Dans la mesure du possible, il désigne des normes internationales harmonisées.
+
+6
+7
+8
+9
+
+2
+
+JO no L 374 du 27.12.2006, p. 10, disponible sous http://eur-lex-europa.eu.
+Nouvelle teneur selon le ch. II 4 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité
+électromagnétique, en vigueur depuis le 1er janv. 2010 (RS 734.5).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+Matériels électriques à basse tension
+
+734.26
+
 3 L’office peut charger des organismes suisses de normalisation indépendants d’éla-
 
 borer des normes techniques.
 4 Les normes techniques désignées sont publiées dans la Feuille fédérale avec men-
 
-tion de leur titre et indication de la référence8.
+tion de leur titre et indication de la référence10.
 Art. 6
 
 Déclaration de conformité
@@ -127,27 +151,6 @@ Déclaration de conformité
 
 senter une déclaration de conformité attestant que le matériel satisfait aux exigences
 essentielles.
-5
-
-6
-7
-8
-
-2
-
-JO no L 77 du 26 mars 1973, p. 29, modifié par la directive 93/68 du 14 juin 1993
-(JO no L 220/1 du 30 août 1993). Le texte de la directive peut être demandé à l’EDMZ,
-3003 Berne, aux conditions prévues par l’O du 21 déc. 1994 sur les émoluments de
-l’OCFIM (RS 172.041.11) ou au Centre d’informations suisse sur les règles techniques
-(switec), Mühlebachstrasse 54, 8008 Zurich.
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-On peut obtenir auprès du switec la liste des titres des normes désignées et leur texte.
-
-Matériels électriques à basse tension
-
-734.26
-
 2 Une seule déclaration peut être établie lorsque le matériel tombe sous le coup de
 
 plusieurs réglementations exigeant une déclaration de conformité.
@@ -197,6 +200,17 @@ Dossier technique
 1 Le dossier technique doit être rédigé dans une des langues officielles de la Suisse
 
 ou en anglais, et contenir les indications suivantes:
+
+10
+
+On peut obtenir auprès du switec la liste des titres des normes désignées et leur texte.
+
+3
+
+734.26
+
+Energie
+
 a.
 
 une description générale du matériel;
@@ -227,13 +241,6 @@ les comptes rendus d’essais, internes ou établis par des tiers.
 
 nécessaires pour son évaluation sont livrés dans une des langues officielles de la
 suisse ou en anglais.
-
-3
-
-734.26
-
-Energie
-
 3 Le dossier technique doit pouvoir être présenté durant dix ans à compter du jour de
 
 la fabrication du matériel à basse tension. Lorsque celui-ci est fabriqué en série, le
@@ -253,7 +260,7 @@ qui figurent dans son annexe II ne peuvent être mis sur le marché que s’ils 
 aux règles techniques reconnues.
 2 Les règles techniques reconnues comprennent en particulier les normes internatio-
 
-nales harmonisées IEC9 et CENELEC10 ou, à défaut, les normes suisses11.
+nales harmonisées IEC11 et CENELEC12 ou, à défaut, les normes suisses13.
 3 A défaut de normes techniques appropriées, on s’inspirera de normes applicables
 
 par analogie ou de directives techniques.
@@ -265,6 +272,22 @@ Respect des règles techniques reconnues
 
 définition de l’art. 9, al. 1, doit pouvoir prouver que ledit matériel satisfait aux règles
 techniques reconnues.
+
+11
+12
+13
+
+4
+
+International Electronical Commission.
+Comité de Normalisation ELECtrotechnique.
+Les normes peuvent être demandées au Centre suisse d’informations pour règles
+techniques (switec), Mühlebachstrasse 54, 8008 Zurich.
+
+Matériels électriques à basse tension
+
+734.26
+
 2 Les matériels électriques dont la tension d’exploitation ne dépasse pas 50 V en
 
 courant alternatif ou 75 V en courant continu et dont le courant de régime n’excède
@@ -284,36 +307,22 @@ Art. 11
 
 Principe
 
-Quiconque entend mettre sur le marché un matériel électrique12 muni du signe de
+Quiconque entend mettre sur le marché un matériel électrique14 muni du signe de
 sécurité facultatif (art. 16) doit obtenir une autorisation de l’organe de contrôle.
-
-9
-10
-11
-12
-
-4
-
-International Electronical Commission.
-Comité de Normalisation ELECtrotechnique.
-Les normes peuvent être demandées au Centre suisse d’informations pour règles
-techniques (switec), Mühlebachstrasse 54, 8008 Zurich.
-Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
-d’approbation des plans des installations électriques (RS 734.25).
-
-Matériels électriques à basse tension
-
 Art. 12
-
-734.26
 
 Conditions d’autorisation
 
 1 L’autorisation est octroyée lorsque le fabricant, son représentant établi en Suisse ou
 
-la personne responsable de la mise sur le marché apporte la preuve que le matériel13
+la personne responsable de la mise sur le marché apporte la preuve que le matériel15
 satisfait aux exigences citées à l’art. 4 ou 9.
 2 La demande d’autorisation doit comporter:
+
+14
+15
+
+16
 
 a.
 
@@ -326,7 +335,7 @@ sa marque de fabrique, le type et les principales caractéristiques techniques;
 c.
 
 la preuve de sa compatibilité électromagnétique au sens des dispositions de
-l’ordonnance du 9 avril 199714 sur la compatibilité électromagnétique;
+l’ordonnance du 9 avril 199716 sur la compatibilité électromagnétique;
 
 d.
 
@@ -337,6 +346,20 @@ e.
 
 sur demande, un échantillon du matériel et les documents qui s’y rapportent.
 
+Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
+d’approbation des plans des installations électriques (RS 734.25).
+Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
+d’approbation des plans des installations électriques (RS 734.25). Il a été tenu compte de
+cette modification dans tout le présent texte.
+[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
+Voir actuellement l'O du 18 nov. 2009 (RS 734.5).
+
+5
+
+734.26
+
+Energie
+
 Art. 13
 
 Laboratoires d’essais et organismes d’évaluation de la conformité
@@ -346,7 +369,7 @@ Laboratoires d’essais et organismes d’évaluation de la conformité
 tent des rapports ou des attestations doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 199615 sur l’accréditation et sur la désignation; ou
+être accrédités conformément à l’ordonnance du 17 juin 199617 sur l’accréditation et sur la désignation; ou
 
 b.
 
@@ -374,24 +397,6 @@ Art. 15
 Retrait de l’autorisation
 
 L’autorisation est retirée lorsque les conditions d’octroi ne sont plus remplies.
-
-13
-
-14
-15
-
-Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
-d’approbation des plans des installations électriques (RS 734.25). Il a été tenu compte de
-cette modification dans tout le présent texte.
-RS 734.5
-RS 946.512
-
-5
-
-734.26
-
-Energie
-
 Art. 16
 
 Signe de sécurité
@@ -406,7 +411,17 @@ d
 
 l’organe de contrôle peut autoriser une autre forme d’apposition.
 
+17
+
+6
+
+RS 946.512
+
+Matériels électriques à basse tension
+
 Chapitre 3
+
+734.26
 
 Mise sur le marché de matériels usagés
 
@@ -449,12 +464,6 @@ répondent aux prescriptions de la présente ordonnance.
 2 A cet effet, il procède par sondages et effectue un contrôle lorsqu’il y a des raisons
 
 de penser qu’un matériel ne répond pas aux prescriptions.
-6
-
-Matériels électriques à basse tension
-
-734.26
-
 3 Il peut demander à l’Administration des douanes de lui fournir, pendant un temps
 
 déterminé, des renseignements sur les importations de matériels à basse tension clairement désignés.
@@ -467,6 +476,13 @@ Compétences de l’organe de contrôle
 ments et informations nécessaires à l’établissement de la conformité du matériel,
 prélever des échantillons, faire procéder à des essais et pénétrer dans les locaux de
 l’entreprise pendant les heures de travail habituelles.
+
+7
+
+734.26
+
+Energie
+
 2 Si la personne responsable de la mise sur le marché néglige de fournir les pièces
 
 demandées ou une partie d’entre elles dans le délai fixé par l’organe de contrôle, ce
@@ -503,25 +519,25 @@ publier les mesures prises.
 
 nationale dans les limites de l’art. 22 LETC.
 
-7
+8
 
-734.26
-
-Energie
+Matériels électriques à basse tension
 
 Chapitre 6
 
-Emoluments et dispositions pénales16
+Emoluments et dispositions pénales18
 
 Art. 22
 
 Emoluments
 
+734.26
+
 Pour les décisions prises au titre du contrôle des matériels à basse tension, l’organe
 de contrôle perçoit un émolument conformément aux dispositions du règlement
 applicable. Le présent article s’applique également à l’apposition facultative du
 signe de sécurité.
-Art. 2317
+Art. 2319
 Art. 24
 
 Disposition pénale
@@ -533,69 +549,78 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 2518
+Art. 2520
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 1997.
 
-16
-17
 18
-
-8
+19
+20
 
 Nouvelle teneur selon le ch. I 3 de l’O du 2 fév. 2000 (RO 2000 762).
 Abrogé par le ch. I 3 de l’O du 2 fév. 2000 (RO 2000 762).
 Abrogé par le ch. IV 23 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-Matériels électriques à basse tension
+9
 
 734.26
+
+Energie
+
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance du 7 décembre 199219 sur les matériels électriques
+1. L’ordonnance du 7 décembre 199221 sur les matériels électriques
 à basse tension est abrogée.
-2. L’ordonnance du 30 mars 199420 sur le courant faible
+2. L’ordonnance du 30 mars 199422 sur le courant faible
 est modifiée comme suit:
 Art. 2, let. d
 ...
 
-3. L’ordonnance du 30 mars 199421 sur les installations électriques
+3. L’ordonnance du 30 mars 199423 sur les installations électriques
 à courant fort est modifiée comme suit:
 Art. 2, let. d
 ...
 
-4. L’ordonnance du 26 juin 199122 sur la procédure d’approbation
+4. L’ordonnance du 26 juin 199124 sur la procédure d’approbation
 des projets d’installations à courant fort est modifiée comme suit:
 Art. 1, al. 2, let. b
 ...
 
-5. L’ordonnance du 5 décembre 199423 sur les installations électriques
-des chemins de fer est modifiée comme suit:
-Art. 2, let. h
-...
-
-19
-20
 21
 22
 23
+24
+
+10
 
 [RO 1992 2504]
 RS 734.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 734.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1998 54 annexe ch. 3,
 1999 704 ch. II 19 754 annexe ch. 2. RO 2000 734 art. 18]
-RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-9
+Matériels électriques à basse tension
 
 734.26
 
-10
+5. L’ordonnance du 5 décembre 199425 sur les installations électriques
+des chemins de fer est modifiée comme suit:
+Art. 2, let. h
+...
+
+25
+
+RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+11
+
+734.26
+
+12
 
 Energie
