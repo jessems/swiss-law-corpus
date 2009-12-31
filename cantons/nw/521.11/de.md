@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/181025/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/181026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -37,7 +37,10 @@ Wohnsitzwechsel innerhalb des Kantons
 
 1 Beim Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons bleibt die Steuerpflicht für das laufende
 Steuerjahr in der bisherigen Steuergemeinde unverändert.
-2 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte.
+2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unterschiedlichen Steuergemeinden steuerrechtlichen
+Wohnsitz hatten, für die laufende Steuerperiode in derjenigen Steuergemeinde besteuert, in welcher sie am Ende dieser
+Periode ihren steuerrechtlichen Wohnsitz haben. 24
+3 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte. 24
 
 § 3
 
@@ -61,11 +64,10 @@ letztwilligen Verfügung.
 Besteuerung nach dem Aufwand
 
 1 Die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens richtet sich sinngemäss nach der
-
 Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer 3 .
 2 Das dem Aufwand entsprechende steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand
-entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der
-3 sich aus den Vermögenswerten gemäss Art. 16 Abs. 3 des Steuergesetzes ergibt.
+entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den
+Vermögenswerten gemäss Art. 16 Abs. 3 des Steuergesetzes ergibt.
 
 § 6
 
@@ -169,6 +171,7 @@ Umstrukturierungen
 1 ... 19
 2 Bei einer Überführung eines Personenunternehmens in eine Holdinggesellschaft oder Verwaltungsgesellschaft
 werden die stillen Reserven im Zeitpunkt des Übergangs festgehalten. Die steuerpflichtige Person hat zu diesem Zweck
+
 eine Steuerbilanz zu erstellen.
 3 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit diese
 im Zeitpunkt der Realisierung noch vorhanden sind.
@@ -251,11 +254,12 @@ abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 4. übrige Berufskosten
 
 1 Der Pauschalabzug für die übrigen notwendigen Berufskosten richtet sich nach dem Anhang.
+
 2 ... 15
 3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der
 Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV) 4 ist
-
 sinngemäss anwendbar.
+
 § 20
 
 5. nebenberufliche Behördentätigkeit
@@ -414,6 +418,7 @@ Biomasse inklusive Holz oder Biogas.
 
 3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug
 nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
+
 4 Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien
 beträgt in den ersten 5 Jahren nach Anschaffung 50 Prozent, nachher 100 Prozent.
 
@@ -459,20 +464,7 @@ Steuerperiode sowie das erste Bezugsdatum des Gebäudes massgebend; es werden nu
 
 § 33
 
-5. anschaffungsnahe Aufwendungen
-
-1 Aufwendungen für die Instandstellung einer neu erworbenen, bisher vernachlässigten Liegenschaft innerhalb der
-ersten 5 Jahre nach dem Erwerb stellen keine abzugsfähigen Unterhaltskosten dar; sie gelten als wertvermehrende
-Aufwendungen.
-2 Sind keine Hinweise auf vernachlässigten Unterhalt vorhanden, können die vollen Unterhaltskosten abgezogen
-werden. Der volle Abzug gilt auch für kleinere Renovationsarbeiten, periodisch anfallende Arbeiten bei Wechsel der
-Mieterin oder des Mieters sowie Ersatzbeschaffungen von Einrichtungen, die entsprechend der normalen Lebensdauer
-anfallen.
-3 Bei Grundstücken mit vernachlässigtem Unterhalt wird den abzugsfähigen Kosten dadurch Rechnung getragen, dass
-von den gesamten tatsächlichen Unterhaltskosten die Hälfte berücksichtigt wird.
-4 Bei Handänderungen von Liegenschaften infolge Schenkung, Erbgang, Erbvorbezug, Erbteilung oder Übertragung
-auf den Ehegatten zur Tilgung güterrechtlicher Forderungen wird Abs. 1 nicht angewendet; die Unterhaltskosten sind voll
-abzugsberechtigt.
+... 24
 
 § 34
 
@@ -499,7 +491,6 @@ Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten 18
 1 Abzugsfähig sind nur diejenigen Kosten, die von der steuerpflichtigen Person selbst getragen werden. Als solche
 gelten diejenigen Kosten, die der steuerpflichtigen Person nach Abzug aller Leistungen insbesondere öffentlicher,
 beruflicher oder privater Versicherungen und Institutionen zur Zahlung verbleiben.
-
 2 Die von der steuerpflichtigen Person für sich oder für eine von ihr unterhaltene Person geltend gemachten krankheits, unfall- und behinderungsbedingten Kosten sind durch ärztliche Bescheinigungen, Rechnungen oder andere Belege
 nachzuweisen.
 3 Anstelle des Abzuges der effektiven Mehrkosten kann bei einer ärztlich angeordneten, lebensnotwendigen Diät eine
@@ -512,6 +503,7 @@ Pauschalabzug geltend machen. Der Pauschalabzug richtet sich nach dem Anhang.
 Sozialabzüge
 
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
+
 § 37
 
 Reduzierter Steuersatz für ausgeschüttete Gewinne
@@ -596,6 +588,7 @@ nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstüc
 
 2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so
 können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
+
 3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für
 den Wert eines Grundstückes von Bedeutung sind.
 4 Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann auf die Schatzung von Grundstücken
@@ -618,9 +611,8 @@ angewendet werden.
 
 b) landwirtschaftliche Grundstücke
 
-1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der Anleitung für die
-
-Schätzung des landwirtschaftlichen Ertragswertes 8 .
+1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden
+Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
 3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirtschaftlichen Grundstücken zu bewerten, wenn
@@ -657,7 +649,6 @@ Bemessung des Einkommens
 Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate
 umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden
 auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten
-
 Einkommen zusammengezählt. Art. 41 und 42 des Steuergesetzes bleiben vorbehalten.
 § 47
 
@@ -672,6 +663,7 @@ weniger als 12 Monate umfasst.
 Steuerperiode massgeblichen Einkommens herangezogen.
 3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung
 heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die
+
 Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der
 Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht,
 können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate
@@ -698,9 +690,9 @@ Internationale Steuerausscheidung
 Im internationalen Verhältnis kann die Steuerausscheidung objektmässig vorgenommen werden, wenn dadurch auf
 Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine
 objektmässige Ausscheidung vorgenommen wird.
-§ 50
-
 Sitzwechsel innerhalb des Kantons 15
+
+§ 50
 
 1 Beim Wechsel des steuerrechtlichen Sitzes innerhalb des Kantons bleibt die Steuerpflicht für die laufende
 Steuerperiode in der bisherigen Steuergemeinde unverändert.
@@ -750,6 +742,7 @@ den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserv
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
 6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
 im Zeitpunkt der Realisierung noch vorhanden sind.
+
 7 ... 19
 
 § 55
@@ -933,16 +926,18 @@ Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes 20
 Anwendbares Recht 20
 
 1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
+
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
 2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
-direkten Bundessteuer (Quellensteuerverordnung) 21 .
 
+direkten Bundessteuer (Quellensteuerverordnung) 21 .
 IV.
-§ 68
 
 VERKEHRSSTEUERN AUF GRUNDSTÜCKEN
 Aufschiebende Wirkung bei der Grundstückgewinnsteuer 12
+
+§ 68
 
 1 Bei einem Aufschub der Grundstückgewinnsteuer werden die bisherigen Anlagekosten als Erwerbspreis
 übernommen.
@@ -969,9 +964,11 @@ Steuersätze
 Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf dem aufgeschobenen Gewinnanteil nicht
 unterbrochen.
 V.
-§ 71
 
 ERBSCHAFTS- UND SCHENKUNGSSTEUERN
+
+§ 71
+
 Gegenstand der Erbschafts- und Schenkungssteuer
 
 1 Für die Ermittlung der Erbanteile gilt § 4 sinngemäss.
@@ -990,7 +987,6 @@ Ziff. 4 des Steuergesetzes).
 ausschliesslich und unwiderruflich zugunsten einer genau umschriebenen Personengruppe erfolgt, kann bei der
 Festlegung des Steuersatzes auf das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter
 abgestellt werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1 Ziff. 1–4 des Steuergesetzes gegeben,
-
 erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
 3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die
 bei der Errichtung der Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer
@@ -1006,6 +1002,7 @@ Beträgt die zugewendete beziehungsweise zugewiesene Beteiligung weniger als 20 
 oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung mindestens 20 Prozent des einbezahlten
 Kapitals oder bestimmt die Empfängerin oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung nach
 den Stimmrechtsverhältnissen über mindestens 20 Prozent des Kapitals, so wird die Ermässigung ebenfalls gewährt.
+
 VI.
 
 VERFAHRENSRECHT
@@ -1041,7 +1038,6 @@ der Regel erforderlichen vorgängigen Augenschein durch.
 Verwaltungskosten
 
 1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem
-
 Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
@@ -1091,29 +1087,25 @@ das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das 
 4. 22
 5.
 
-das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
-kantonale Steueramt;
-
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und
 Einzelpersonen an das kantonale Steueramt;
 
 6. 22
+§ 77
+
+das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
+kantonale Steueramt;
 
 das Amt für Wirtschaft und Standortentwicklung: jede erteilte Bewilligung zur Berufsausübung an das
 Gemeindesteueramt.
-
-§ 77
-
 Feststellung des Steuerdomizils
 
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
 C.
-
-Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
-
 § 78
 
+Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
 Steuererklärung bei unbeschränkter Steuerpflicht
 
 Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den
@@ -1199,9 +1191,9 @@ mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im H
 3.
 
 im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre Beteiligung an
+
 einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte, ihren inländischen Grundbesitz oder ihre
 durch inländische Grundstücke gesicherte Forderung aufgibt;
-
 4.
 
 bei Konkurseröffnung über die steuerpflichtige Person;
@@ -1447,3 +1439,7 @@ Fassung gemäss Regierungsratsbeschluss vom 2. September 2008, A 2008, 1835; in 
 23
 
 Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in Kraft seit 1. Januar 2009
+
+24
+
+Fassung gemäss Regierungsratsbeschluss vom 22. Dezember 2009, A 2010, 8; in Kraft seit 1. Januar 2010
