@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 27 dicembre 2006)
+del 23 giugno 2006 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -76,17 +76,17 @@ FF 2005 793
 1
 
 743.01
+Art. 3
 
 Funivie e funicolari
-
-Art. 3
 
 Principi
 
 1 Chi intende costruire o gestire un impianto a fune destinato al trasporto regolare e
 
 commerciale di persone, che necessita di una concessione per il trasporto di persone
-secondo la legge del 18 giugno 19933 sul trasporto viaggiatori (impianto a fune soggetto a concessione federale), deve ottenere dall’Ufficio federale dei trasporti (Ufficio federale):
+secondo la legge del 18 giugno 19933 sul trasporto viaggiatori (impianto a fune soggetto a concessione federale), deve ottenere dall’Ufficio federale dei trasporti
+(UFT4):
 a.
 
 un’approvazione dei piani;
@@ -114,11 +114,10 @@ Requisiti essenziali e norme tecniche
 1 Il Consiglio federale determina in un’ordinanza i requisiti essenziali; a tal fine
 
 tiene conto del diritto internazionale.
-2 In tal ambito, l’Ufficio federale, d’intesa con il Segretariato di Stato dell’economia
+2 In tal ambito, l’UFT, d’intesa con la Segreteria di Stato dell’economia5 e dopo aver
 
-e dopo aver consultato i Cantoni e le cerchie interessate, designa le norme tecniche
-atte a concretizzare i requisiti essenziali. Per quanto possibile, definisce norme
-armonizzate sul piano internazionale.
+consultato i Cantoni e le cerchie interessate, designa le norme tecniche atte a concretizzare i requisiti essenziali. Per quanto possibile, definisce norme armonizzate sul
+piano internazionale.
 Art. 5
 
 Adempimento dei requisiti essenziali
@@ -131,21 +130,29 @@ requisiti essenziali sono adempiuti.
 
 pianto a fune è allestito o fabbricato conformemente alle norme tecniche, si presume
 che i requisiti essenziali siano adempiuti.
-3 Chi mette in servizio un impianto a fune o immette in commercio sottosistemi o
-
-componenti di sicurezza di un impianto a fune non conformi alle norme tecniche
-deve poter dimostrare che i requisiti essenziali sono adempiuti in altro modo.
 
 3
+4
+
+5
 
 2
 
 RS 744.10
+Nuova espr. giusta il n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). Di detta
+modifica é stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Legge sugli impianti a fune
 
 743.01
 
+3 Chi mette in servizio un impianto a fune o immette in commercio sottosistemi o
+
+componenti di sicurezza di un impianto a fune non conformi alle norme tecniche
+deve poter dimostrare che i requisiti essenziali sono adempiuti in altro modo.
 4 Qualora non siano stati stabiliti requisiti essenziali, si deve poter dimostrare che
 
 l’impianto a fune, il sottosistema o la componente di sicurezza è stato fabbricato
@@ -178,19 +185,17 @@ Art. 8
 
 Raccolta, trattamento e pubblicazione dei dati
 
-1 L’Ufficio federale è autorizzato a raccogliere e a trattare i dati relativi a imprese di
+1 L’UFT è autorizzato a raccogliere e a trattare i dati relativi a imprese di trasporto a
 
-trasporto a fune necessari all’adempimento dei suoi compiti di vigilanza e ai fini
-delle statistiche ufficiali.
-2 L’Ufficio federale può raccogliere e trattare i dati di persone necessari al rilascio di
+fune necessari all’adempimento dei suoi compiti di vigilanza e ai fini delle statistiche ufficiali.
+2 L’UFT può raccogliere e trattare i dati di persone necessari al rilascio di documenti
 
-documenti di legittimazione.
-3 Dopo aver esaminato la proporzionalità del provvedimento, l’Ufficio federale può
+di legittimazione.
+3 Dopo aver esaminato la proporzionalità del provvedimento, l’UFT può pubblicare
 
-pubblicare dati degni di particolare protezione concernenti un’impresa di trasporto a
-fune se i dati in questione permettono di verificare che detta impresa rispetta le
-disposizioni rilevanti in materia di sicurezza. La pubblicazione avviene sotto forma
-di comunicato stampa o in un altro modo appropriato.
+dati degni di particolare protezione concernenti un’impresa di trasporto a fune se i
+dati in questione permettono di verificare che detta impresa rispetta le disposizioni
+rilevanti in materia di sicurezza. La pubblicazione avviene sotto forma di comunicato stampa o in un altro modo appropriato.
 4 Sono dati degni di particolare protezione segnatamente le informazioni concernenti
 
 la revoca di un’autorizzazione.
@@ -210,15 +215,15 @@ Art. 9
 
 Approvazione dei piani
 
-1 L’approvazione dei piani conferisce il diritto di costruire l’impianto a fune. Con es-
+1 L’approvazione dei piani conferisce il diritto di costruire l’impianto a fune. Con
 
-sa sono rilasciate tutte le autorizzazioni necessarie alla costruzione dell’impianto. Il
-diritto cantonale è preso in considerazione nella misura in cui non ostacoli in modo
-sproporzionato l’impresa di trasporto a fune nell’adempimento dei suoi compiti.
+essa sono rilasciate tutte le autorizzazioni necessarie alla costruzione dell’impianto.
+Il diritto cantonale è preso in considerazione nella misura in cui non ostacoli in
+modo sproporzionato l’impresa di trasporto a fune nell’adempimento dei suoi compiti.
 2 Contemporaneamente
 
 all’approvazione dei piani è rilasciata la corrispondente
-concessione per il trasporto di persone secondo la legge del 18 giugno 19934 sul
+concessione per il trasporto di persone secondo la legge del 18 giugno 19936 sul
 trasporto viaggiatori.
 
 3 L’approvazione dei piani è rilasciata quando:
@@ -239,7 +244,7 @@ adempiute.
 
 4 I bisogni dei disabili devono essere presi in considerazione ai sensi della legge del
 
-13 dicembre 20025 sui disabili.
+13 dicembre 20027 sui disabili.
 5 Le procedure d’approvazione dei piani devono essere svolte speditamente da tutte
 
 le autorità coinvolte. Il Consiglio federale stabilisce termini a tal fine.
@@ -254,20 +259,19 @@ Art. 11
 
 Apertura della procedura d’approvazione dei piani
 
-1 La domanda di approvazione dei piani deve essere presentata all’Ufficio federale
+1 La domanda di approvazione dei piani deve essere presentata all’UFT corredata dei
 
-corredata dei documenti richiesti.
-2 L’Ufficio federale verifica se il dossier è completo e, se del caso, ne chiede il
-
-completamento.
+documenti richiesti.
+2 L’UFT verifica se il dossier è completo e, se del caso, ne chiede il completamento.
 3 Il Consiglio federale determina i documenti che il richiedente deve presentare.
 
-4
-5
+6
+7
 
 4
 
-RS 744.10
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2. RU 2009 5631 art. 64].
+Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
 RS 151.3
 
 Legge sugli impianti a fune
@@ -278,10 +282,10 @@ Art. 12
 
 Consultazione, pubblicazione e deposito dei piani
 
-1 L’Ufficio federale trasmette la domanda ai Cantoni interessati, invitandoli a espri-
+1 L’UFT trasmette la domanda ai Cantoni interessati, invitandoli a esprimere il loro
 
-mere il loro parere entro tre mesi. In casi motivati, può eccezionalmente ridurre o
-prorogare tale termine.
+parere entro tre mesi. In casi motivati, può eccezionalmente ridurre o prorogare tale
+termine.
 2 La domanda dev’essere pubblicata negli organi ufficiali dei Cantoni e dei Comuni
 interessati e depositata pubblicamente durante 30 giorni.
 
@@ -292,9 +296,9 @@ Opposizione
 1 Chiunque
 
 ha qualità di parte secondo le disposizioni della legge federale del
-20 dicembre 19686 sulla procedura amministrativa o della legge federale del
-20 giugno 19307 sull’espropriazione può, durante il termine di deposito dei piani,
-fare opposizione presso l’Ufficio federale.
+20 dicembre 19688 sulla procedura amministrativa o della legge federale del
+20 giugno 19309 sull’espropriazione può, durante il termine di deposito dei piani,
+fare opposizione presso l’UFT.
 2 I Comuni tutelano i propri interessi mediante opposizione.
 3 Chi non fa opposizione è escluso dal seguito della procedura.
 
@@ -304,7 +308,8 @@ Accentramento delle procedure decisionali nell’Amministrazione
 federale
 
 Il seguito della procedura in seno all’Amministrazione federale si svolge conformemente all’accentramento delle procedure decisionali di cui agli articoli 62a segg.
-della legge federale del 21 marzo 19978 sull’organizzazione del Governo e dell’Amministrazione.
+della legge federale del 21 marzo 199710 sull’organizzazione del Governo e
+dell’Amministrazione.
 Art. 15
 
 Procedura semplificata
@@ -323,15 +328,14 @@ agli impianti a fune che al più tardi dopo tre anni vengono rimossi.
 2 La procedura semplificata si applica altresì alla presentazione successiva di piani di
 
 dettaglio eventualmente prevista in sede di approvazione dei piani.
-3 L’Ufficio federale può ordinare il picchettamento.
+3 L’UFT può ordinare il picchettamento.
 4 La domanda non è né pubblicata né depositata pubblicamente.
-5 L’Ufficio federale sottopone il progetto agli interessati, sempreché questi ultimi
+5 L’UFT sottopone il progetto agli interessati, sempreché questi ultimi non abbiano
+dato previamente il loro consenso scritto, concedendo loro un termine di opposizione di 30 giorni.
 
-non abbiano dato previamente il loro consenso scritto, concedendo loro un termine
-di opposizione di 30 giorni.
-6
-7
 8
+9
+10
 
 RS 172.021
 RS 711
@@ -343,9 +347,8 @@ RS 172.010
 
 Funivie e funicolari
 
-6 L’Ufficio federale può chiedere un parere a Cantoni e Comuni. Assegna un termine
-
-adeguato a tal fine.
+6 L’UFT può chiedere un parere a Cantoni e Comuni. Assegna un termine adeguato
+a tal fine.
 7 Per il resto, si applicano le disposizioni sulla procedura ordinaria; in caso di dub-
 
 bio, si applica quest’ultima.
@@ -354,7 +357,7 @@ Art. 16
 Diritto applicabile
 
 La procedura di approvazione dei piani è retta, in subordine, dalla legge federale del
-20 dicembre 19579 sulle ferrovie e dalla legge federale del 20 giugno 193010
+20 dicembre 195711 sulle ferrovie e dalla legge federale del 20 giugno 193012
 sull’espropriazione.
 
 Sezione 3: Esercizio
@@ -367,7 +370,7 @@ Autorizzazione d’esercizio
 sciata da:
 a.
 
-l’Ufficio federale per gli impianti a fune soggetti a concessione federale;
+l’UFT per gli impianti a fune soggetti a concessione federale;
 
 b.
 
@@ -410,8 +413,8 @@ Obbligo di diligenza
 
 Il titolare dell’autorizzazione d’esercizio è responsabile della sicurezza dell’esercizio. Deve segnatamente provvedere a una manutenzione dell’impianto a fune tale da
 garantirne la sicurezza in ogni momento.
-9
-10
+11
+12
 
 6
 
@@ -420,9 +423,16 @@ RS 711
 
 Legge sugli impianti a fune
 
-Art. 19
+Art. 18a13
 
 743.01
+
+Diritto applicabile
+
+Per l’esercizio di attività rilevanti ai fini della sicurezza del personale, per il finanziamento dell’infrastruttura e per l’inchiesta indipendente in caso di incidenti si
+applicano per analogia le relative prescrizioni della legge federale del 20 dicembre
+195714 sulle ferrovie.
+Art. 19
 
 Smantellamento dell’impianto a fune
 
@@ -431,12 +441,12 @@ smantellato a spese del proprietario. L’autorità competente decide in qual mi
 dev’essere ripristinato lo stato anteriore.
 
 Sezione 4: Responsabilità e obbligo di assicurazione
-Art. 20
+Art. 2015
 
 Responsabilità
 
-Il gestore di un impianto a fune soggiace alla legge federale del 28 marzo 190511
-sulla responsabilità delle imprese di strade ferrate e di piroscafi, e della Posta svizzera.
+La responsabilità del gestore di un impianto a fune è retta dagli articoli 40b–40f
+della legge federale del 20 dicembre 195716 sulle ferrovie.
 Art. 21
 
 Obbligo di assicurazione
@@ -465,22 +475,31 @@ le pretese derivanti da danni materiali alle cose trasportate.
 3 I contratti d’assicurazione e le loro successive modifiche devono essere notificati
 
 all’autorità competente. L’assicuratore è tenuto a rilasciare un certificato di assicurazione a destinazione dell’autorità competente.
-4 L’assicuratore deve comunicare all’autorità competente la sospensione o la cessa-
 
-zione dell’assicurazione.
-5 L’autorità competente può esigere un aumento della copertura assicurativa, qualora
+13
+14
+15
+16
 
-quest’ultima sia palesemente insufficiente.
-
-11
-
-RS 221.112.742
+Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
+dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+RS 742.101
+Nuovo testo giusta il n. I 4 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
+in vigore dal 1° gen. 2010 (RU 2009 5973 5980; FF 2007 3997).
+RS 742.101
 
 7
 
 743.01
 
 Funivie e funicolari
+
+4 L’assicuratore deve comunicare all’autorità competente la sospensione o la cessa-
+
+zione dell’assicurazione.
+5 L’autorità competente può esigere un aumento della copertura assicurativa, qualora
+
+quest’ultima sia palesemente insufficiente.
 
 Sezione 5: Vigilanza
 Art. 22
@@ -490,7 +509,7 @@ Autorità di vigilanza
 L’autorità di vigilanza è:
 a.
 
-l’Ufficio federale per gli impianti a fune soggetti a concessione federale;
+l’UFT per gli impianti a fune soggetti a concessione federale;
 
 b.
 
@@ -541,6 +560,10 @@ b.
 gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
 (art. 17) o in violazione della stessa;
 
+Legge sugli impianti a fune
+
+743.01
+
 c.
 
 contravviene all’obbligo di diligenza (art. 18), all’obbligo di notifica (art. 24
@@ -551,23 +574,14 @@ d.
 contravviene a una prescrizione d’esecuzione la cui violazione è dichiarata
 punibile dal Consiglio federale;
 
-Legge sugli impianti a fune
-
 e.
-
-743.01
 
 contravviene a una decisione intimatagli in virtù della presente legge o di
 una prescrizione d’esecuzione e sotto comminatoria di una pena ai sensi del
 presente articolo
 
 è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
-2 Se i reati di cui al capoverso 1 sono commessi nel campo d’attività di una persona
-
-giuridica o di una società commerciale di diritto pubblico o privato, le disposizioni
-penali sono applicabili alle persone che hanno agito o che avrebbero dovuto agire
-per essa; la persona giuridica o la società commerciale risponde solidalmente della
-pena pecuniaria e delle spese.
+2 ...17
 3 Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai Can-
 
 toni.
@@ -608,20 +622,24 @@ Art. 28
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
+
+17
+
+Abrogato dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
+dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+
+9
+
+743.01
 Art. 29
+
+Funivie e funicolari
 
 Disposizioni transitorie
 
 1 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
 
 trattate secondo il diritto anteriore dall’autorità competente in virtù del medesimo.
-
-9
-
-743.01
-
-Funivie e funicolari
-
 2 Le concessioni federali rilasciate conformemente al diritto anteriore rimangono
 
 valide fino alla loro scadenza. Alle autorizzazioni d’esercizio rilasciate conformemente al diritto cantonale o federale si applica l’articolo 17 capoverso 4.
@@ -632,9 +650,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 200712
+Data dell’entrata in vigore: 1° gennaio 200718
 
-12
+18
 
 10
 
@@ -649,27 +667,27 @@ Allegato
 Modifica del diritto vigente
 Le seguenti leggi sono modificate come segue:
 
-1. Legge federale del 20 dicembre 195713 sulle ferrovie
+1. Legge federale del 20 dicembre 195719 sulle ferrovie
 Art. 2 cpv. 1
-...
+…
 
-2. Legge del 18 giugno 199314 sul trasporto viaggiatori
+2. Legge del 18 giugno 199320 sul trasporto viaggiatori
 Art. 1 cpv. 2
-...
+…
 Art. 4 cpv. 1bis e 4, frase introduttiva
-...
+…
 Art. 4a
-...
+…
 Art. 4b
 Ex art. 4a
 Art. 18a
-...
+…
 
-13
-14
+19
+20
 
 RS 742.101. La modifica qui appresso é inserita nella L menzionata.
-RS 744.10. Le modifiche qui appresso sono inserite nella L menzionata.
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2. RU 2009 5631 art. 64].
 
 11
 

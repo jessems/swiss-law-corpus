@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20070101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 27. Dezember 2006)
+vom 23. Juni 2006 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -78,10 +78,9 @@ BBl 2005 895
 1
 
 743.01
+Art. 3
 
 Seilbahnen
-
-Art. 3
 
 Grundsätze
 
@@ -89,7 +88,7 @@ Grundsätze
 
 eine Seilbahn bauen oder betreiben will, die für die regelmässige und
 gewerbsmässige Personenbeförderung bestimmt ist und für die nach dem Personenbeförderungsgesetz vom 18. Juni 19933 eine Personenbeförderungskonzession notwendig ist (Seilbahn mit Bundeskonzession), benötigt vom Bundesamt für Verkehr
-(Bundesamt):
+(BAV4):
 a.
 
 eine Plangenehmigung;
@@ -117,11 +116,11 @@ Grundlegende Anforderungen und technische Normen
 1 Der Bundesrat legt die grundlegenden Anforderungen in einer Verordnung fest; er
 
 berücksichtigt dabei das internationale Recht.
-2 In diesem Rahmen bezeichnet das Bundesamt im Einvernehmen mit dem Staats-
+2 In diesem Rahmen bezeichnet das BAV im Einvernehmen mit dem Staatssekreta-
 
-sekretariat für Wirtschaft und nach Anhörung der Kantone und der interessierten
-Kreise die technischen Normen, welche geeignet sind, die grundlegenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte
-Normen.
+riat für Wirtschaft und nach Anhörung der Kantone und der interessierten Kreise die
+technischen Normen, welche geeignet sind, die grundlegenden Anforderungen zu
+konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen.
 Art. 5
 
 Erfüllung der grundlegenden Anforderungen
@@ -139,12 +138,15 @@ dass die grundlegenden Anforderungen erfüllt werden.
 
 einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
 Weise erfüllt werden.
-
 3
+4
 
 2
 
 SR 744.10
+Abkürzung gemäss Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2, in
+Kraft seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 743.01
 
@@ -183,13 +185,13 @@ Art. 8
 
 Erhebung, Bearbeitung und Bekanntgabe von Daten
 
-1 Das Bundesamt ist befugt, von Seilbahnunternehmen diejenigen Daten zu erheben
+1 Das BAV ist befugt, von Seilbahnunternehmen diejenigen Daten zu erheben und
 
-und zu bearbeiten, die zur Erfüllung seiner aufsichtsrechtlichen Pflichten und für die
+zu bearbeiten, die zur Erfüllung seiner aufsichtsrechtlichen Pflichten und für die
 Zwecke der amtlichen Statistik benötigt werden.
-2 Es kann zur Ausstellung von Ausweisen Daten von Personen erheben und bearbei-
+2 Es kann zur Ausstellung von Ausweisen Daten von Personen erheben und bear-
 
-ten.
+beiten.
 3 Es kann nach Vornahme einer Verhältnismässigkeitsprüfung der Öffentlichkeit
 
 besonders schützenswerte Daten über Seilbahnunternehmen bekannt geben, sofern
@@ -219,7 +221,7 @@ werden sämtliche für den Bau der Seilbahn erforderlichen Bewilligungen erteilt
 Dabei ist das kantonale Recht zu berücksichtigen, soweit es die Seilbahnunternehmung in der Erfüllung von Aufgaben nicht unverhältnismässig einschränkt.
 2 Gleichzeitig mit der Plangenehmigung wird die entsprechende Personenbeförde-
 
-rungskonzession nach dem Personenbeförderungsgesetz vom 18. Juni 19934 erteilt.
+rungskonzession nach dem Personenbeförderungsgesetz vom 18. Juni 19935 erteilt.
 3 Die Plangenehmigung wird erteilt, wenn:
 
 a.
@@ -239,7 +241,7 @@ erfüllt sind.
 
 4 Die Bedürfnisse der Menschen mit Behinderungen sind im Sinne des Behinderten-
 
-gleichstellungsgesetzes vom 13. Dezember 20025 zu berücksichtigen.
+gleichstellungsgesetzes vom 13. Dezember 20026 zu berücksichtigen.
 5 Plangenehmigungsverfahren sind von allen involvierten Behörden beförderlich zu
 
 behandeln. Der Bundesrat legt dazu Fristen fest.
@@ -254,22 +256,25 @@ Art. 11
 
 Einleitung des Plangenehmigungsverfahrens
 
-1 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen beim Bundes-
+1 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen beim BAV
 
-amt einzureichen.
-2 Das Bundesamt prüft die Unterlagen auf ihre Vollständigkeit und verlangt allen-
+einzureichen.
+2 Das BAV prüft die Unterlagen auf ihre Vollständigkeit und verlangt allenfalls
 
-falls Ergänzungen.
+Ergänzungen.
 3 Der Bundesrat legt fest, welche Unterlagen der Gesuchsteller oder die Gesuchstel-
 
 lerin beizubringen hat.
 
-4
 5
 
+6
+
 4
 
-SR 744.10
+[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2.
+AS 2009 5631 Art. 64]. Siehe heute: das BG über die Personenbeförderung vom
+20. März 2009 (SR 745.1).
 SR 151.3
 
 743.01
@@ -280,10 +285,9 @@ Art. 12
 
 Anhörung, Publikation und Auflage
 
-1 Das Bundesamt übermittelt das Gesuch den betroffenen Kantonen und fordert sie
+1 Das BAV übermittelt das Gesuch den betroffenen Kantonen und fordert sie auf,
 
-auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Es kann die Frist in
-begründeten Fällen ausnahmsweise verkürzen oder verlängern.
+innerhalb von drei Monaten dazu Stellung zu nehmen. Es kann die Frist in begründeten Fällen ausnahmsweise verkürzen oder verlängern.
 2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und
 
 Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
@@ -291,11 +295,10 @@ Art. 13
 
 Einsprache
 
-1 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19686 über
+1 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19687 über
 
-das Verwaltungsverfahren oder des Bundesgesetzes vom 20. Juni 19307 über die
-Enteignung Partei ist, kann während der Auflagefrist beim Bundesamt Einsprache
-erheben.
+das Verwaltungsverfahren oder des Bundesgesetzes vom 20. Juni 19308 über die
+Enteignung Partei ist, kann während der Auflagefrist beim BAV Einsprache erheben.
 2 Die Gemeinden wahren ihre Interessen mit Einsprache.
 3 Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 
@@ -304,7 +307,7 @@ Art. 14
 Konzentriertes Entscheidverfahren in der Bundesverwaltung
 
 Das weitere Verfahren innerhalb der Bundesverwaltung richtet sich nach dem konzentrierten Entscheidverfahren gemäss den Artikeln 62a ff. des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19978.
+Verwaltungsorganisationsgesetzes vom 21. März 19979.
 Art. 15
 
 Vereinfachtes Verfahren
@@ -313,7 +316,8 @@ Vereinfachtes Verfahren
 
 a.
 
-Änderung oder Umnutzung einer Seilbahn, die deren äusseres Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
+Änderung oder Umnutzung einer Seilbahn, die deren äusseres Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter
+berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
 
 b.
 
@@ -322,21 +326,20 @@ Seilbahnen, die spätestens nach drei Jahren wieder entfernt werden.
 2 Ist in einer Plangenehmigung vorgesehen, dass Detailpläne nachträglich vorgelegt
 
 werden müssen, so findet dafür das vereinfachte Verfahren Anwendung.
-3 Das Bundesamt kann die Aussteckung anordnen.
+3 Das BAV kann die Aussteckung anordnen.
 4 Das Gesuch wird nicht publiziert und nicht öffentlich aufgelegt.
-5 Das
+5 Das BAV unterbreitet die Planvorlage den Betroffenen, soweit sie nicht vorher
 
-Bundesamt unterbreitet die Planvorlage den Betroffenen, soweit sie nicht
-vorher schriftlich ihre Einwilligung gegeben haben, und setzt ihnen eine Einsprachefrist von 30 Tagen.
-
+schriftlich ihre Einwilligung gegeben haben, und setzt ihnen eine Einsprachefrist
+von 30 Tagen.
 6 Es kann bei Kantonen und Gemeinden Stellungnahmen einholen. Es setzt dafür
 eine angemessene Frist.
 7 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren; im Zweifels-
 
 fall wird dieses durchgeführt.
-6
 7
 8
+9
 
 SR 172.021
 SR 711
@@ -353,8 +356,8 @@ Art. 16
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich subsidiär nach dem Eisenbahngesetz
-vom 20. Dezember 19579 und nach dem Bundesgesetz vom 20. Juni 193010 über die
-Enteignung.
+vom 20. Dezember 195710 und nach dem Bundesgesetz vom 20. Juni 193011 über
+die Enteignung.
 
 3. Abschnitt: Betrieb
 Art. 17
@@ -365,7 +368,7 @@ Betriebsbewilligung
 
 a.
 
-das Bundesamt bei Seilbahnen mit Bundeskonzession;
+das BAV bei Seilbahnen mit Bundeskonzession;
 
 b.
 
@@ -408,8 +411,8 @@ Sorgfaltspflicht
 Der Inhaber oder die Inhaberin der Betriebsbewilligung ist für die Sicherheit des
 Betriebs verantwortlich. Namentlich muss er oder sie die Seilbahn so in Stand halten, dass die Sicherheit jederzeit gewährleistet ist.
 
-9
 10
+11
 
 6
 
@@ -420,6 +423,11 @@ SR 711
 
 Seilbahngesetz
 
+Art. 18a12
+
+Anwendbares Recht
+
+Für die Ausübung sicherheitsrelevanter Tätigkeiten des Personals, für die Finanzierung der Infrastruktur und für die unabhängige Unfalluntersuchung gelten die entsprechenden Vorschriften des Eisenbahngesetzes vom 20. Dezember 195713 sinngemäss.
 Art. 19
 
 Beseitigung der Seilbahn
@@ -428,12 +436,11 @@ Wird der Betrieb einer Seilbahn definitiv eingestellt, so sind die Anlagen auf K
 des Eigentümers oder der Eigentümerin zu entfernen. Die zuständige Behörde entscheidet, inwieweit der ursprüngliche Zustand wiederherzustellen ist.
 
 4. Abschnitt: Haftung und Versicherungspflicht
-Art. 20
+Art. 2014
 
 Haftung
 
-Der Betreiber oder die Betreiberin einer Seilbahn ist dem Bundesgesetz vom
-28. März 190511 über die Haftpflicht der Eisenbahn- und Dampfschifffahrtsunternehmungen und der Schweizerischen Post unterstellt.
+Für die Haftung des Betreibers oder der Betreiberin einer Seilbahn gelten die Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195715.
 Art. 21
 
 Versicherungspflicht
@@ -463,22 +470,30 @@ Ansprüche aus Sachschäden an beförderten Sachen.
 3 Die Versicherungsverträge und deren nachträgliche Änderungen sind der zuständi-
 
 gen Behörde mitzuteilen. Das Versicherungsunternehmen hat zuhanden der zuständigen Behörde einen Versicherungsnachweis auszustellen.
-4 Das Versicherungsunternehmen muss der zuständigen Behörde melden, wenn eine
 
-Versicherung ausgesetzt oder beendet wird.
-5 Die zuständige Behörde kann eine Erhöhung der Versicherungssumme verlangen,
+12
+13
+14
+15
 
-wenn diese offensichtlich ungenügend ist.
-
-11
-
-SR 221.112.742
+Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+SR 742.101
+Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973 5980; BBl 2007 4377).
+SR 742.101
 
 7
 
 743.01
 
 Seilbahnen
+
+4 Das Versicherungsunternehmen muss der zuständigen Behörde melden, wenn eine
+
+Versicherung ausgesetzt oder beendet wird.
+5 Die zuständige Behörde kann eine Erhöhung der Versicherungssumme verlangen,
+
+wenn diese offensichtlich ungenügend ist.
 
 5. Abschnitt: Aufsicht
 Art. 22
@@ -488,7 +503,7 @@ Aufsichtsbehörde
 Aufsichtsbehörde ist:
 a.
 
-das Bundesamt für Seilbahnen mit Bundeskonzession;
+das BAV für Seilbahnen mit Bundeskonzession;
 
 b.
 
@@ -525,13 +540,16 @@ Art. 25
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
 
 oder fahrlässig:
+a.
 
 8
 
-a.
-
 eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
 bei Seilbahnen ohne Bundeskonzession, ohne die dafür erforderliche kantonale Bewilligung oder in Widerspruch dazu baut oder bauen lässt;
+
+743.01
+
+Seilbahngesetz
 
 b.
 
@@ -546,22 +564,13 @@ d.
 
 einer Ausführungsvorschrift zuwiderhandelt, deren Verletzung vom Bundesrat für strafbar erklärt wird;
 
-743.01
-
-Seilbahngesetz
-
 e.
 
 gegen eine an ihn gerichtete Verfügung verstösst, welche auf dieses Gesetz
 oder eine Ausführungsbestimmung gestützt ist und auf die Strafandrohung
 dieses Artikels hinweist.
 
-2 Werden strafbare Handlungen nach Absatz 1 im Geschäftsbereich einer juristi-
-
-schen Person oder einer Handelsgesellschaft des öffentlichen oder privaten Rechts
-begangen, so finden die Strafbestimmungen auf die Personen Anwendung, welche
-für sie gehandelt haben oder hätten handeln sollen, unter solidarischer Mithaftung
-der juristischen Person oder Handelsgesellschaft für Geldstrafe und Kosten.
+2 …16
 3 Die Verfolgung und Beurteilung strafbarer Handlungen nach diesem Gesetz ist
 
 Sache der Kantone.
@@ -601,20 +610,24 @@ Art. 28
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+16
+
+Aufgehoben durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2,
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+
+9
+
+743.01
 Art. 29
+
+Seilbahnen
 
 Übergangsbestimmungen
 
 1 Gesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden
 
 von der nach bisherigem Recht zuständigen Behörde nach bisherigem Recht beurteilt.
-
-9
-
-743.01
-
-Seilbahnen
-
 2 Nach bisherigem Recht erteilte eidgenössische Konzessionen bleiben bis zu ihrem
 
 Ablauf gültig. Für nach bisherigem kantonalen oder Bundesrecht erteilte Betriebsbewilligungen gilt Artikel 17 Absatz 4.
@@ -625,9 +638,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200712
+Datum des Inkrafttretens: 1. Januar 200717
 
-12
+17
 
 10
 
@@ -643,27 +656,28 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Eisenbahngesetz vom 20. Dezember 195713
+1. Eisenbahngesetz vom 20. Dezember 195718
 Art. 2 Abs. 1
-...
+…
 
-2. Personenbeförderungsgesetz vom 18. Juni 199314
+2. Personenbeförderungsgesetz vom 18. Juni 199319
 Art. 1 Abs. 2
-...
+…
 Art. 4 Abs. 1bis sowie 4 Einleitungssatz
-...
+…
 Art. 4a
-...
+…
 Art. 4b
 Bisheriger Art. 4a
 Art. 18a
-...
+…
 
-13
-14
+18
+19
 
 SR 742.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 744.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
+[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2.
+AS 2009 5631 Art. 64]
 
 11
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 27 décembre 2006)
+du 23 juin 2006 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -92,7 +92,7 @@ Principes
 transport régulier et professionnel de personnes et pour laquelle une concession est
 nécessaire selon la loi du 18 juin 1993 sur le transport de voyageurs3 (installation à
 câbles soumise à concession fédérale), doit obtenir de l’Office fédéral des transports
-(office):
+(OFT4):
 a.
 
 une approbation des plans;
@@ -124,11 +124,10 @@ Exigences essentielles et normes techniques
 Conseil fédéral définit dans une ordonnance les exigences essentielles en
 matière d’installations à câbles; il tient compte du droit international.
 
-2 Dans ce cadre, l’office désigne, d’entente avec le secrétariat d’Etat à l’économie
-
-et
+2 Dans ce cadre, l’OFT désigne, d’entente avec le secrétariat d’Etat à l’économie et
 après avoir entendu les cantons et les milieux intéressés, les normes techniques
 propres à concrétiser les exigences essentielles. Dans la mesure du possible, il désigne des normes harmonisées à l’échelle internationale.
+
 Art. 5
 
 Conformité aux exigences essentielles
@@ -141,22 +140,27 @@ conformes aux exigences essentielles.
 
 ou fabriqués conformément aux normes techniques sont présumés satisfaire aux
 exigences essentielles.
-3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
-
-des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
-normes techniques doit pouvoir apporter la preuve qu’ils répondent d’une autre
-manière aux exigences essentielles.
 
 3
+4
 
 2
 
-RS 744.10
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2. RO 2009 5631
+art. 64]. Voir actuellement la loi du 20 mars 2009 (RS 745.1).
+Nouvelle expression selon le ch. II 18 de la loi du 20 mars 2009 sur la réforme des
+chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005
+2269, 2007 2517). Il a été tenu compte de cette modification dans tout le présent texte.
 
 Loi sur les installations à câbles
 
 743.01
 
+3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
+
+des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
+normes techniques doit pouvoir apporter la preuve qu’ils répondent d’une autre
+manière aux exigences essentielles.
 4 Lorsqu’aucune exigence essentielle n’a été définie, la preuve doit pouvoir être
 
 apportée que l’installation à câbles, le sous-système ou le composant de sécurité a
@@ -190,9 +194,9 @@ Art. 8
 
 Collecte, traitement et publication des données
 
-1 L’office est autorisé à collecter et à traiter les données des entreprises de transport
+1 L’OFT est autorisé à collecter et à traiter les données des entreprises de transport à
 
-à câbles nécessaires à l’accomplissement de ses tâches de surveillance et à la statistique officielle.
+câbles nécessaires à l’accomplissement de ses tâches de surveillance et à la statistique officielle.
 2 Il peut collecter et traiter les données personnelles nécessaires à l’établissement
 
 d’un certificat.
@@ -226,7 +230,7 @@ tions nécessaires à la construction de l’installation sont octroyées avec e
 cantonal est pris en compte dans la mesure où il n’entrave pas de manière disproportionnée l’entreprise de transport à câbles dans l’accomplissement de ses tâches.
 2 La concession pour le transport de personnes est octroyée en vertu de la loi du
 
-18 juin 1993 sur le transport de voyageurs4 en même temps que l’approbation des
+18 juin 1993 sur le transport de voyageurs5 en même temps que l’approbation des
 plans.
 3 L’approbation des plans est octroyée lorsque:
 
@@ -248,7 +252,7 @@ remplies.
 
 4 Les besoins des handicapés sont pris en compte conformément à la loi du 13 dé-
 
-cembre 2002 sur l’égalité pour les handicapés5.
+cembre 2002 sur l’égalité pour les handicapés6.
 5 Toutes les autorités concernées mènent les procédures d’approbation des plans
 
 avec célérité. Le Conseil fédéral fixe les délais.
@@ -263,18 +267,19 @@ Art. 11
 
 Ouverture de la procédure d’approbation des plans
 
-1 La demande d’approbation des plans doit être présentée à l’office avec les docu-
+1 La demande d’approbation des plans doit être présentée à l’OFT avec les docu-
 
 ments requis.
-2 L’office examine le dossier et le fait compléter au besoin.
+2 L’OFT examine le dossier et le fait compléter au besoin.
 3 Le Conseil fédéral désigne les documents que le requérant doit fournir.
 
-4
 5
+6
 
 4
 
-RS 744.10
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2. RO 2009 5631
+art. 64]. Voir actuellement la loi du 20 mars 2009 (RS 745.1).
 RS 151.3
 
 Loi sur les installations à câbles
@@ -285,7 +290,7 @@ Art. 12
 
 Consultation, publication et mise à l’enquête
 
-1 L’office transmet la demande aux cantons concernés et les invite à se prononcer
+1 L’OFT transmet la demande aux cantons concernés et les invite à se prononcer
 
 dans les trois mois. Si la situation le justifie, il peut exceptionnellement prolonger ou
 raccourcir ce délai.
@@ -298,7 +303,7 @@ Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
 
-la procédure administrative6 ou de la loi fédérale du 20 juin 1930 sur l’expropriation7 peut faire opposition auprès de l’office pendant le délai de mise à l’enquête.
+la procédure administrative7 ou de la loi fédérale du 20 juin 1930 sur l’expropriation8 peut faire opposition auprès de l’OFT pendant le délai de mise à l’enquête.
 2 Les communes font valoir leurs intérêts par voie d’opposition.
 3 Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
@@ -308,7 +313,7 @@ Concentration des décisions au sein de l’administration fédérale
 
 La poursuite de la procédure au sein de l’administration fédérale est soumise à la
 concentration des procédures d’élaboration des décisions au sens des art. 62a ss de
-la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration8.
+la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration9.
 Art. 15
 
 Procédure simplifiée
@@ -328,19 +333,19 @@ aux installations à câbles qui sont démontées après trois ans au plus.
 2 Si l’approbation des plans prévoit la présentation ultérieure de plans de détail, ces
 
 derniers sont soumis à la procédure simplifiée.
-3 L’office peut ordonner le piquetage.
+3 L’OFT peut ordonner le piquetage.
 4 La demande n’est ni publiée ni mise à l’enquête.
-5 L’office soumet le projet aux intéressés, qui peuvent faire opposition dans un délai
+5 L’OFT soumet le projet aux intéressés, qui peuvent faire opposition dans un délai
 
 de 30 jours, sauf s’ils ont donné leur accord écrit auparavant.
 6 Il peut solliciter l’avis des cantons et des communes. Il leur accorde un délai rai-
 
 sonnable pour se prononcer.
-7 Dans les autres cas et en cas de doute, l’office applique la procédure ordinaire.
+7 Dans les autres cas et en cas de doute, l’OFT applique la procédure ordinaire.
 
-6
 7
 8
+9
 
 RS 172.021
 RS 711
@@ -357,8 +362,8 @@ Art. 16
 Droit applicable
 
 La procédure d’approbation des plans est régie subsidiairement par la loi fédérale du
-20 décembre 1957 sur les chemins de fer9 et par la loi fédérale du 20 juin 1930 sur
-l’expropriation10.
+20 décembre 1957 sur les chemins de fer10 et par la loi fédérale du 20 juin 1930 sur
+l’expropriation11.
 
 Section 3
 
@@ -372,7 +377,7 @@ Autorisation d’exploiter
 
 a.
 
-l’office, pour les installations soumises à concession fédérale;
+l’OFT, pour les installations soumises à concession fédérale;
 
 b.
 
@@ -415,14 +420,9 @@ Devoir de diligence
 
 Le titulaire de l’autorisation d’exploiter est responsable de la sécurité de l’exploitation. Il doit notamment maintenir l’installation dans un état garantissant la sécurité
 à tout moment.
-Art. 19
 
-Démantèlement de l’installation
-
-Lorsque l’installation à câbles est mise hors service définitivement, elle est démantelée aux frais du propriétaire. L’autorité compétente décide dans quelle mesure l’état
-antérieur devra être rétabli.
-9
 10
+11
 
 6
 
@@ -431,19 +431,31 @@ RS 711
 
 Loi sur les installations à câbles
 
+Art. 18a12
+
+743.01
+
+Droit applicable
+
+Les dispositions correspondantes de la loi fédérale du 20 décembre 1957 sur les
+chemins de fer13 s’appliquent par analogie à l’accomplissement par les employés des
+tâches relevant de la sécurité, au financement de l’infrastructure et à l’enquête indépendante en cas d’accident.
+Art. 19
+
+Démantèlement de l’installation
+
+Lorsque l’installation à câbles est mise hors service définitivement, elle est démantelée aux frais du propriétaire. L’autorité compétente décide dans quelle mesure l’état
+antérieur devra être rétabli.
+
 Section 4
 
 Responsabilité et assurance obligatoire
 
-Art. 20
+Art. 2014
 
 Responsabilité
 
-743.01
-
-Les exploitants d’installations à câbles sont soumis à la loi fédérale du 28 mars 1905
-sur la responsabilité civile des entreprises de chemins de fer et de bateaux à vapeur
-et de la Poste Suisse11.
+Les art. 40b à 40f de la loi du 20 décembre 1957 sur les chemins de fer15 s’appliquent à la responsabilité de l’exploitant d’une installation de transport à câbles.
 Art. 21
 
 Assurance obligatoire
@@ -465,7 +477,7 @@ b.
 
 les prétentions découlant de dommages matériels causés aux parents de la
 personne tenue de réparer le dommage, à savoir:
-1. son conjoint ou sont partenaire enregistré,
+1. son conjoint ou son partenaire enregistré,
 2. ses ascendants ou descendants,
 3. ses frères et sœurs vivant en ménage commun avec lui;
 
@@ -477,6 +489,25 @@ les prétentions découlant de dommages causés à des biens transportés.
 
 muniqués à l’autorité compétente. L’entreprise d’assurance établit une attestation
 d’assurance à l’attention de l’autorité compétente.
+
+12
+13
+14
+15
+
+Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en
+vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+RS 742.101
+Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les modifications du droit
+des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973 5980; FF 2007 4147).
+RS 742.101
+
+7
+
+743.01
+
+Téléphériques et funiculaires
+
 4 L’entreprise d’assurance doit annoncer à l’autorité compétente la suspension ou la
 
 cessation de l’assurance.
@@ -493,24 +524,13 @@ Art. 22
 Autorité de surveillance
 
 L’autorité de surveillance est:
-
-11
-
 a.
 
-l’office pour les installations à câbles à concession fédérale;
+l’OFT pour les installations à câbles à concession fédérale;
 
 b.
 
 l’autorité cantonale compétente pour les autres installations à câbles.
-
-RS 221.112.742
-
-7
-
-743.01
-
-Téléphériques et funiculaires
 
 Art. 23
 
@@ -546,6 +566,9 @@ Art. 25
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une amende
 
 quiconque, intentionnellement ou par négligence:
+
+8
+
 a.
 
 construit ou fait construire une installation à câbles sans disposer de
@@ -556,6 +579,10 @@ sans disposer de l’autorisation cantonale on en contradiction avec celle-ci;
 b.
 
 exploite ou fait exploiter une installation à câbles sans disposer d’une autorisation d’exploiter (art. 17) ou en contradiction avec celle-ci;
+
+Loi sur les installations à câbles
+
+743.01
 
 c.
 
@@ -572,17 +599,7 @@ e.
 ne se conforme pas à une décision fondée sur la présente loi ou une disposition d’exécution qui lui a été signifiée sous la menace de la peine prévue au
 présent article.
 
-2 Si des infractions prévues à l’al. 1 sont commises dans le champ d’activité d’une
-
-personne morale ou d’une société commerciale du droit public ou privé, les dispositions pénales sont applicables aux personnes qui ont agi pour elle ou qui auraient
-dû agir, les personnes morales ou la société commerciale étant solidairement responsables de l’amende et de la couverture des frais.
-
-8
-
-Loi sur les installations à câbles
-
-743.01
-
+2 ...16
 3 La poursuite et le jugement des infractions selon la présente loi incombent aux
 
 cantons.
@@ -635,6 +652,17 @@ Dispositions transitoires
 1 Les demandes pendantes lors de l’entrée en vigueur de la présente loi sont jugées
 
 selon l’ancien droit par l’autorité compétente selon l’ancien droit.
+16
+
+Abrogé par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+
+9
+
+743.01
+
+Téléphériques et funiculaires
+
 2 Les concessions fédérales fondées sur l’ancien droit restent valables jusqu’à leur
 
 expiration. L’art. 17, al. 4, s’applique aux autorisations d’exploiter fondées sur
@@ -646,43 +674,50 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200712
-12
+Date de l’entrée en vigueur: 1er janvier 200717
+
+17
+
+10
 
 ACF du 21 déc. 2006 (RO 2006 5762).
 
-9
+Loi sur les installations à câbles
 
 743.01
-
-Téléphériques et funiculaires
-
 Annexe
 (art. 28)
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 20 décembre 1957 sur les chemins de fer13
+1. Loi fédérale du 20 décembre 1957 sur les chemins de fer18
 Art. 2, al. 1
-...
+…
 
-2. Loi du 18 juin 1993 sur le transport de voyageurs14
+2. Loi du 18 juin 1993 sur le transport de voyageurs19
 Art. 1, al. 2
-...
+…
 Art. 4, al. 1bis et 4, phrase introductive
-...
+…
 Art. 4a
-...
+…
 Art. 4b
 Ancien art. 4a
 Art. 18a
-...
+…
 
-13
-14
-
-10
+18
+19
 
 RS 742.101. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 744.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2. RO 2009 5631
+art. 64]
+
+11
+
+743.01
+
+12
+
+Téléphériques et funiculaires
