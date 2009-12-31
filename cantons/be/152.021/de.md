@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.021"
 title: "Verordnung über die Beglaubigung von Unterschriften"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/128622/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22916"
 format: "pdf"
 ---
@@ -15,26 +15,17 @@ format: "pdf"
 Verordnung über die Beglaubigung von Unterschriften (BegV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des
-Regierungsrates und der Verwaltung [BSG 152.01] (Organisationsgesetz, OrG), Artikel 15 Absatz 3 des
-Gesetzes vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter [BSG
-152.321] (RstG) und in Ausführung des Haager Übereinkommens vom 5. Oktober 1961 zur Befreiung
-ausländischer öffentlicher Urkunden von der Beglaubigung,
+Regierungsrates und der Verwaltung [BSG 152.01] (Organisationsgesetz, OrG), Artikel 9 des Gesetzes
+vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG [BSG 152.321])
+[Fassung vom 14. 10. 2009] und in Ausführung des Haager Übereinkommens vom 5. Oktober 1961 zur
+Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung,
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion und der Staatskanzlei,
 beschliesst:
 1. Grundsätze
-Art. 1
+Art. 1 [Fassung vom 14. 10. 2009]
 Gegenstand
-Diese Verordnung regelt
-a
-
-die Beglaubigung der Unterschriften von Behörden und Amtspersonen von Kanton und
-Gemeinden;
-
-b
-
-die Beglaubigung der Unterschriften von Privaten, soweit diese nicht durch eine Notarin oder
-einen Notar erfolgt.
-
+Diese Verordnung regelt die Beglaubigung der Unterschriften von Behörden und Amtspersonen von
+Kanton und Gemeinden.
 Art. 2
 Beglaubigung
 a Inhalt
@@ -57,9 +48,7 @@ angehängt werden, so ist die Klebestelle mit dem Amtsstempel zu versehen.
 
 weiteren Sprachen vornehmen, namentlich in englischer, italienischer und spanischer Sprache.
 Art. 4
-Unterschriften von Privaten
-Soweit diese Verordnung nichts Abweichendes regelt, ist zur Beglaubigung der Unterschriften von Privaten
-die Notarin oder der Notar zuständig.
+... [Aufgehoben am 14. 10. 2009]
 2. Zuständigkeit
 Art. 5
 Staatskanzlei
@@ -118,7 +107,7 @@ im Kanton Bern zur Berufsausübung befugte Notarinnen und Notare,
 
 o
 
-Handelsregisterämter,
+Vorsteherin oder Vorsteher des Handelsregisteramts, [Fassung vom 14. 10. 2009]
 
 p
 
@@ -126,7 +115,7 @@ Bernische Handelskammer,
 
 q
 
-Interkantonale Kontrollstelle für Heilmittel (IKS).
+... [Aufgehoben am 14. 10. 2009]
 
 r
 
@@ -144,10 +133,9 @@ wenn die Beglaubigung zuhanden einer diplomatischen oder konsularischen Vertretu
 fremden Staates erfolgt.
 
 Art. 6
-Regierungsstatthalterinnen und Regierungsstatthalter
-a Unterschriften von Behörden und Amtspersonen
+Regierungsstatthalterinnen und Regierungsstatthalter [Fassung vom 14. 10. 2009]
 Die Regierungsstatthalterinnen und Regierungsstatthalter beglaubigen die Unterschriften folgender
-Amtspersonen und Behörden mit Amtssitz in ihrem Amtsbezirk:
+Amtspersonen und Behörden mit Amtssitz in ihrem Verwaltungskreis: [Fassung vom 14. 10. 2009] :
 a
 
 Gemeinderat,
@@ -186,28 +174,7 @@ i
 Betreibungs- und Konkursämter.
 
 Art. 7
-b Unterschriften von Privaten
-1 Die Regierungsstatthalterinnen und Regierungsstatthalter beglaubigen die Unterschriften von Privaten
-
-a
-
-auf Urkunden zuhanden der Handelsregisterämter, soweit das Bundesrecht nicht eine öffentliche
-Beurkundung verlangt,
-
-b
-
-auf weiteren Urkunden zuhanden der eidgenössischen und kantonalen Verwaltung, soweit das
-Bundesrecht nicht eine öffentliche Beurkundung verlangt.
-
-2 Die Privatperson unterschreibt in Anwesenheit der Regierungsstatthalterin oder des
-
-Regierungsstatthalters.
-
-3 Die Privatperson muss sich durch einen Pass, eine schweizerische Identitätskarte oder einen
-
-schweizerischen Führerausweis über ihre Identität ausweisen. In der Bescheinigung werden Art und
-Registernummer des Ausweispapiers festgehalten.
-
+... [Aufgehoben am 14. 10. 2009]
 Art. 8
 Direktionen
 1 Die Direktionen können in ihrem Zuständigkeitsbereich Beglaubigungen der Unterschriften auf amtlichen
@@ -219,6 +186,7 @@ werden.
 2 Die Direktionen stellen der Staatskanzlei jährlich eine Liste der Urkunden zu, auf welchen sie
 
 Unterschriften beglaubigen.
+
 Art. 9
 Unterschriftenverzeichnis
 1 Die Staatskanzlei, die Regierungsstatthalterämter und die Direktionen führen ein Verzeichnis mit den
@@ -241,6 +209,7 @@ Aufhebung einer Rechtsvorschrift
 
 Regierungsstatthalter betreffend Legalisation der Unterschriften wird aufgehoben.
 2
+
 Art. 12
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
@@ -249,6 +218,10 @@ Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 Anhang
-23. 10. 1996 V BAG 96&ndash;106, in Kraft am 1. 1. 1997
-Änderung
-12. 5. 1999 V über das Zivilstandswesen, BAG 99&ndash;48 (Art. 30), in Kraft am 1. 1. 2000
+23. 10. 1996 V
+BAG 96–106, in Kraft am 1. 1. 1997
+Änderungen
+12. 5. 1999 V
+über das Zivilstandswesen, BAG 99–48 (Art. 30), in Kraft am 1. 1. 2000
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
