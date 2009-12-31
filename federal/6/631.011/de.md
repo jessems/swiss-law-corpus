@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20081201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Dezember 2008)
+vom 4. April 2007 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -71,9 +71,11 @@ Zollordnung im Allgemeinen
 Pauschalansätze
 (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
-1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
+1 Für
 
-hang 1.
+zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach
+Anhang 1.
+
 2 In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr.
@@ -163,7 +165,8 @@ Anzahl, Gattung, Rasse, Geschlecht, Alter, Herkunftsort und Identitätsmerkmale 
 
 b.
 
-Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der Geburt;
+Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der
+Geburt;
 
 c.
 
@@ -265,9 +268,9 @@ c.
 
 in den übrigen Fällen: in bar in Schweizerfranken oder mittels von der Zollverwaltung anerkannter Schecks.
 
-2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen entge-
+2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen ent-
 
-gennehmen.
+gegennehmen.
 
 4
 
@@ -334,7 +337,8 @@ die Eigentümerin oder den Eigentümer des Zollpfands;
 
 c.
 
-die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
+die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache
+befindet.
 
 SR 641.201.49
 
@@ -401,10 +405,12 @@ Bezahlung des Steigerungspreises
 1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
 
 OR7).
-2 Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Si-
+2 Die
 
-cherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
+versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter
+Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
 Steigerin oder des Steigerers.
+
 3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
 
 die Zollverwaltung entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit
@@ -663,8 +669,9 @@ Schnittblumen:
 zollfrei
 35.— je kg
 
-Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693) und Ziff. I
-der V des EFD vom 26. Nov. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 5731).
+Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. I
+der V des EFD vom 26. Nov. 2008 (AS 2008 5731) und vom 6. Nov. 2009, in Kraft seit
+1. Jan. 2010 (AS 2009 5559).
 
 631.011
 
@@ -794,7 +801,8 @@ Warenbezeichnung
 Tabakwaren:
 – Zigarren
 – Zigaretten
-– Schnitttabak
+– Feinschnitttabak (Zigarettentabak)
+– Schnitttabak (Pfeifentabak)
 
 18
 
@@ -809,9 +817,10 @@ Andere Waren
 Pauschalansatz
 Franken
 
-15.— je kg
+18.— je kg
 148.90 je kg
-11.— je kg
+69.— je kg
+14.— je kg
 –.75 je l
 zollfrei
 

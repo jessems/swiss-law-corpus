@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20081201-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er décembre 2008)
+du 4 avril 2007 (Etat le 1er janvier 2010)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -314,8 +314,9 @@ Art. 17
 Intérêt moratoire et intérêt rémunératoire
 (art. 74, al. 2 et 4, LD; art. 187, al. 1, et 188, al. 2, OD)
 
-Le taux de l’intérêt moratoire et de l’intérêt rémunératoire et les exceptions à l’assujettissement à l’intérêt sont régis par l’art. 1 de l’ordonnance du DFF du 4 avril 2007
-sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire4.
+Le taux de l’intérêt moratoire et de l’intérêt rémunératoire et les exceptions à
+l’assujettissement à l’intérêt sont régis par l’art. 1 de l’ordonnance du DFF du 4 avril
+2007 sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire4.
 
 Section 5
 Art. 18
@@ -426,7 +427,8 @@ Paiement du prix d’adjudication
 son offre (art. 231 CO7).
 2 La marchandise ou la chose vendue aux enchères n’est délivrée qu’après paiement
 
-ou fourniture de sûretés. La conservation a lieu aux frais et aux risques de l’enchérisseur.
+ou fourniture de sûretés. La conservation a lieu aux frais et aux risques de
+l’enchérisseur.
 
 5
 6
@@ -522,9 +524,11 @@ b.
 si le délai imparti pour le paiement de la dette douanière conformément à
 l’art. 196 OD a expiré sans avoir été mis à profit.
 
-3 La vente de titres est effectuée par la Banque nationale suisse sur ordre de l’admi-
+3 La
 
-nistration des douanes.
+vente de titres est effectuée par la Banque nationale suisse sur ordre de
+l’administration des douanes.
+
 4 Au surplus, l’art. 25 est applicable par analogie.
 
 Section 6
@@ -696,8 +700,9 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693) et le ch. I de l'O
-du DFF du 26 nov. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5731).
+Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693), le ch. I des
+O du DFF du 26 nov. 2008 (RO 2008 5731) et du 6 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5559).
 
 631.011
 
@@ -807,23 +812,28 @@ Eaux-de-vie, liqueurs et autres spiritueux:
 Tabacs manufacturés:
 – cigares
 – cigarettes
-– tabac coupé
 
-15.— par kg
+18.— par kg
 148.90 par kg
-11.— par kg
+
 11
 
 631.011
 
-Régime général
-
 Groupe
 tarifaire
+
+Régime général
 
 Désignation des marchandises
 
 Taux forfaitaire en francs
+
+– tabac à coupe fine (tabac pour cigarettes)
+– tabac coupé (tabac pour la pipe)
+
+69.— par kg
+14.— par kg
 
 18
 
