@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/725_724_724"
 title: "Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)"
 short: "LNI"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la navigation intérieure
 747.201
 
 (LNI1)
-du 3 octobre 1975 (Etat le 1er janvier 2007)
+du 3 octobre 1975 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 24ter de la constitution2,3
@@ -40,19 +40,13 @@ bateaux au sens de la présente loi.
 3 Les dispositions des conventions internationales ainsi que les dispositions prises en
 
 application de ces conventions sont réservées.
-Art. 2
+4 Les dispositions concernant l’expropriation, la surveillance, l’enquête indépendante
 
-Exercice de la navigation
-
-1 La navigation sur les voies d’eau publiques est libre dans les limites des disposi-
-
-tions de la présente loi.
-2 L’usage particulier et l’usage accru de ces voies d’eau sont subordonnés à l’autori-
-
-sation du canton sur le territoire duquel se trouve la voie d’eau utilisée.
-3 Les bateaux au service de la Confédération peuvent naviguer sur toutes les voies
-
-d’eau.
+sur les accidents, les restrictions dans l’intérêt de la sécurité du chemin de fer, la
+construction d’installations de signalisation et de transmission, les entreprises accessoires, les litiges, les prestations spéciales pour les administrations publiques et la
+perception de taxes ainsi que les dispositions pénales et les mesures administratives
+de la loi fédérale du 20 décembre 1957 sur les chemins de fer5 s’appliquent par
+analogie à la navigation intérieure exercée par des entreprises concessionnaires.6
 
 RO 1976 724
 1
@@ -68,13 +62,31 @@ dispositions du droit fédéral en matière d’organisation, en vigueur depuis 
 (RO 2003 187 188; FF 2001 3657).
 4
 FF 1974 I 1491
+5
+RS 742.101
+6
+Introduit par le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
 
 1
 
 747.201
-Art. 3
+Art. 2
 
 Navigation intérieure
+
+Exercice de la navigation
+
+1 La navigation sur les voies d’eau publiques est libre dans les limites des disposi-
+
+tions de la présente loi.
+2 L’usage particulier et l’usage accru de ces voies d’eau sont subordonnés à l’autori-
+
+sation du canton sur le territoire duquel se trouve la voie d’eau utilisée.
+3 Les bateaux au service de la Confédération peuvent naviguer sur toutes les voies
+
+d’eau.
+Art. 3
 
 Souveraineté des cantons sur les eaux
 
@@ -120,18 +132,6 @@ ou inaptes à la navigation ainsi que les autres objets qui entravent ou mettent
 2 En cas de danger imminent ou lorsque ni le détenteur ni le propriétaire ne peuvent
 
 être atteints, les autorités peuvent prendre immédiatement les mesures utiles.
-Art. 7
-
-Concessions, autorisations
-
-1 Le droit de transporter régulièrement et professionnellement des personnes par
-
-bateau est réservé à la Confédération. Elle peut octroyer des concessions ou accorder
-des autorisations.
-2 Après avoir consulté les cantons, le Conseil fédéral édicte les dispositions relatives
-
-aux concessions et aux autorisations. Il peut prévoir des exceptions à l’obligation
-d’avoir une concession ou une autorisation.
 
 2
 
@@ -139,11 +139,18 @@ d’avoir une concession ou une autorisation.
 
 Loi fédérale
 
+Art. 77
+
+Concessions et autorisations
+
+Le droit de transporter des voyageurs régulièrement et à titre professionnel est
+octroyé en vertu des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs8.
+
 Chapitre 2
 
-Installations portuaires5
+Installations portuaires9
 
-Art. 86
+Art. 810
 
 Construction et exploitation d’installations portuaires
 
@@ -154,8 +161,8 @@ ne peuvent être construits, transformés ou exploités que si les plans du proj
 approuvés par l’Office fédéral des transports.
 2 La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre
 
-1957 sur les chemins de fer7.
-3 ...8
+1957 sur les chemins de fer11.
+3 …12
 4 Toutes les autres installations sont soumises à la surveillance des cantons.
 
 Art. 9
@@ -169,7 +176,37 @@ des installations des ports, des places de transbordement et des débarcadères.
 
 gement de telles installations.
 
-Chapitre 39 Bateaux et conducteurs de bateaux
+7
+
+8
+9
+
+10
+
+11
+12
+
+Nouvelle teneur selon le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+RS 745.1
+Introduit par le ch. I 12 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+FF 1998 2221).
+Nouvelle teneur selon le ch. I 12 de la LF du 18 juin 1999 sur la coordination et
+la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+RS 742.101
+Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+3
+
+747.201
+
+Navigation intérieure
+
+Chapitre 313 Bateaux et conducteurs de bateaux
 Section 1
 Bateaux
 Art. 10
@@ -182,32 +219,7 @@ aux règles de route et à ne pas exposer à des risques les personnes à bord, 
 2 Les bateaux ne peuvent naviguer que s’ils sont en état de navigabilité et conformes
 
 aux prescriptions.
-
-5
-
-6
-
-7
-8
-9
-
-Introduit par le ch. I 12 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
-Nouvelle teneur selon le ch. I 12 de la LF du 18 juin 1999 sur la coordination et
-la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-RS 742.101
-Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Anciennement chap. 2.
-
-3
-
-747.201
 Art. 11
-
-Navigation intérieure
 
 Construction et équipement des bateaux
 
@@ -250,6 +262,17 @@ changement de propriétaire, un nouveau permis de navigation doit être établi.
 pour lesquels il est exigé un permis spécial. Il peut admettre comme valables des
 permis de navigation étrangers ou accorder des facilités lorsqu’il s’agit de bateaux
 stationnant à l’étranger qui ne naviguent que temporairement en Suisse.
+
+13
+
+4
+
+Anciennement chap. 2.
+
+747.201
+
+Loi fédérale
+
 Art. 14
 
 Inspection officielle
@@ -262,8 +285,6 @@ cielle.
 fait l’objet d’une expertise des types.
 3 Des inspections subséquentes doivent avoir lieu:
 
-4
-
 a.
 
 à intervalles réguliers;
@@ -275,10 +296,6 @@ lorsque le bateau ne paraît plus offrir la sécurité requise pour la navigatio
 c.
 
 si le bateau a subi des modifications essentielles.
-
-747.201
-
-Loi fédérale
 
 4 Le détenteur ou le propriétaire du bateau est tenu d’annoncer les modifications
 
@@ -324,6 +341,13 @@ règles de route et qu’il est apte à conduire avec sûreté un bateau de la c
 3 Le Conseil fédéral peut subordonner à un permis l’exercice d’autres fonctions à
 
 bord.
+
+5
+
+747.201
+
+Navigation intérieure
+
 4 Les permis ne sont pas délivrés lorsque le candidat:
 
 a.
@@ -343,12 +367,6 @@ membre de l’équipage.
 5 Si la capacité du conducteur ou d’un membre de l’équipage suscite des doutes, on
 
 procédera à un nouvel examen.
-
-5
-
-747.201
-
-Navigation intérieure
 
 Section 3
 
@@ -402,9 +420,14 @@ c.
 fait un usage abusif d’un permis.
 
 Un simple avertissement pourra être donné dans les cas de peu de gravité.
-2 Le permis sera retiré lorsque son titulaire:
 
 6
+
+747.201
+
+Loi fédérale
+
+2 Le permis sera retiré lorsque son titulaire:
 
 a.
 
@@ -428,10 +451,6 @@ e.
 ne s’efforce pas ou est incapable de conduire un bateau sans mettre en danger
 les tiers ou les incommoder.
 
-747.201
-
-Loi fédérale
-
 Art. 21
 
 Durée du retrait des permis
@@ -454,7 +473,7 @@ commise dans les deux ans à compter du dernier retrait.
 
 tionnellement si l’on peut admettre que la mesure a atteint son but.
 
-Chapitre 410 Règles de route
+Chapitre 414 Règles de route
 Section 1
 Obligations générales
 Art. 22
@@ -476,6 +495,17 @@ Obligation de secourir
 1 Si lors d’un accident, des personnes à bord se trouvent en danger, le conducteur du
 
 bateau et l’équipage doivent tout mettre en oeuvre pour sauver ces personnes.
+
+14
+
+Anciennement chap. 3.
+
+7
+
+747.201
+
+Navigation intérieure
+
 2 Si, sur une voie d’eau, des personnes se trouvent en danger, tout conducteur de
 
 bateau est tenu de leur prêter assistance dans la mesure ou cela peut raisonnablement
@@ -491,16 +521,6 @@ rapidement que possible.
 2 Celui qui endommage un signal pour la navigation ou une balise doit en aviser sans
 
 délai la police.
-
-10
-
-Anciennement chap. 3.
-
-7
-
-747.201
-
-Navigation intérieure
 
 Section 2
 
@@ -546,6 +566,13 @@ Manifestations nautiques et exercices militaires
 
 que pour les courses d’essai au cours desquelles il est dérogé aux prescriptions. Le
 canton peut assortir l’autorisation de conditions particulières.
+
+8
+
+747.201
+
+Loi fédérale
+
 2 Les cantons peuvent, pour un temps limité, interdire entièrement ou partiellement la
 
 navigation dans la zone de la manifestation.
@@ -556,13 +583,7 @@ qu’avec l’autorisation de la Confédération.
 
 temporaire de la navigation lors d’exercices militaires.
 
-8
-
-747.201
-
-Loi fédérale
-
-Chapitre 511 Dispositions particulières pour la navigation rhénane
+Chapitre 515 Dispositions particulières pour la navigation rhénane
 internationale
 Art. 28
 
@@ -570,10 +591,10 @@ Police de la navigation
 
 1 Le Département fédéral de l’environnement, des transports de l’énergie et de la
 
-communication12 édicte les dispositions nécessaires à la sécurité et à l’ordre de la
+communication16 édicte les dispositions nécessaires à la sécurité et à l’ordre de la
 navigation rhénane internationale, notamment celles qui découlent des résolutions de
 la Commission centrale pour la navigation du Rhin. Il peut aussi déclarer ces prescriptions applicables sur le tronçon du Rhin entre Bâle et Rheinfelden.
-2 L’Office fédéral des transports13 édicte les prescriptions de police de navigation qui
+2 L’Office fédéral des transports17 édicte les prescriptions de police de navigation qui
 
 n’ont qu’un caractère temporaire et les publie dans le Recueil des lois.
 Art. 29
@@ -597,20 +618,10 @@ séjour du candidat ou du détenteur du permis.
 intéressés, confier à l’un d’eux l’exécution des prescriptions de police de navigation
 et celles qui ont trait à l’économie des transports sur le Rhin.
 
-Chapitre 614 Assurance
-Art. 31
+15
+16
 
-Assurance obligatoire
-
-1 Un bateau ne peut être mis en circulation avant qu’ait été conclue une assurance-
-
-responsabilité civile.
-
-11
-12
-
-13
-14
+17
 
 Anciennement chap. 4.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
@@ -618,7 +629,6 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a ét�
 cette modification dans tout le présent texte.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Anciennement chap. 5.
 
 9
 
@@ -626,6 +636,22 @@ Anciennement chap. 5.
 
 Navigation intérieure
 
+Chapitre 6
+
+Responsabilité et assurance18
+
+Art. 30a19
+
+Responsabilité
+
+Les art. 40b à 40f de la loi du 20 décembre 1957 sur les chemins de fer20 s’appliquent à la responsabilité des entreprises de navigation concessionnaires.
+Art. 31
+
+Assurance obligatoire
+
+1 Un bateau ne peut être mis en circulation avant qu’ait été conclue une assurance-
+
+responsabilité civile.
 2 L’assurance doit couvrir la responsabilité civile:
 
 a.
@@ -651,6 +677,14 @@ Art. 32
 Limitations de l’assurance
 
 Peuvent être exclues de l’assurance:
+
+18
+
+19
+20
+
+10
+
 a.
 
 les prétentions du propriétaire, du détenteur et du conducteur du bateau;
@@ -676,6 +710,17 @@ e.
 
 les prétentions qui découlent des accidents survenus lors de courses pour lesquelles a été conclue une assurance-responsabilité civile particulière.
 
+Anciennement avant l'art. 31. Nouvelle teneur selon le ch. I 6 de la LF du 19 déc. 2008
+sur les modifications du droit des transports, en vigueur depuis le 1er janv. 2010
+(RO 2009 5973 5980; FF 2007 4147).
+Introduit par le ch. I 6 de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5973 5980; FF 2007 4147).
+RS 742.101
+
+747.201
+
+Loi fédérale
+
 Art. 33
 
 Action directe contre l’assureur. Exceptions
@@ -685,31 +730,19 @@ Action directe contre l’assureur. Exceptions
 civile obligatoire, le lésé peut intenter une action directe contre l’assureur.
 2 Les exceptions découlant du contrat ou de la loi fédérale du 2 avril 1908 sur le
 
-contrat d’assurance15 ne peuvent pas être opposées au lésé.
+contrat d’assurance21 ne peuvent pas être opposées au lésé.
 Art. 34
 
 Droit de recours de l’assureur
 
 1 L’assureur a un droit de recours contre le preneur d’assurance ou l’assuré dans la
 
-mesure où il aurait été autorisé à refuser ou à réduire ses prestations d’après le contrat ou la loi fédérale du 2 avril 1908 sur le contrat d’assurance16 .
+mesure où il aurait été autorisé à refuser ou à réduire ses prestations d’après le contrat ou la loi fédérale du 2 avril 1908 sur le contrat d’assurance22 .
 2 Lorsqu’un lésé n’est pas couvert complètement par les prestations de l’assurance,
 
 les assureurs ne peuvent faire valoir leur droit de recours contre les responsables du
 dommage ou leurs assureurs en responsabilité civile que si le lésé n’en subit aucun
 préjudice.
-15
-16
-
-10
-
-RS 221.229.1
-RS 221.229.1
-
-747.201
-
-Loi fédérale
-
 3 L’action en recours de l’assureur se prescrit par un an à partir du jour où l’assureur
 
 a complètement exécuté sa prestation et le responsable est connu.
@@ -745,29 +778,11 @@ Cas spéciaux
 2 Le présent chapitre n’est pas applicable aux bateaux affectés à la navigation rhé-
 
 nane internationale.
+21
+22
 
-Chapitre 717 For18
-Art. 3819
-Art. 39
-
-...20
-
-1 Les actions civiles consécutives à un accident de navigation seront intentés devant
-
-le juge du lieu de l’accident ou du domicile du défendeur.
-
-17
-18
-19
-20
-
-Anciennement chap. 6.
-Nouvelle teneur selon le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+RS 221.229.1
+RS 221.229.1
 
 11
 
@@ -775,12 +790,20 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Navigation intérieure
 
+Chapitre 723 For24
+Art. 3825
+Art. 39
+
+…26
+
+1 Les actions civiles consécutives à un accident de navigation seront intentés devant
+le juge du lieu de l’accident ou du domicile du défendeur.
 2 Les dispositions relatives aux fors spéciaux prévus pour les actions dirigés contre la
 
 Confédération ou contre les entreprises concessionnaires de navigation ainsi que les
 conventions internationales sont réservées.
 
-Chapitre 821 Dispositions pénales
+Chapitre 827 Dispositions pénales
 Section 1
 Délits et contraventions
 Art. 40
@@ -790,17 +813,47 @@ Violation des règles de route
 1 Quiconque viole les règles de route de la loi, des conventions internationales ou des
 
 dispositions d’exécution édictées par la Confédération et les cantons, est puni de
-l’amende.22
+l’amende.28
 2 Quiconque, par une violation grave des règles de route, crée un sérieux danger pour
 
 la sécurité d’autrui ou en prend le risque, est puni d’une peine privative de liberté de
-trois ans au plus ou d’une peine pécuniaire.23
-3 Dans les cas de ce genre, l’art. 237, ch. 2, du code pénal suisse24 n’est pas applica-
+trois ans au plus ou d’une peine pécuniaire.29
+3 Dans les cas de ce genre, l’art. 237, ch. 2, du code pénal suisse30 n’est pas applica-
 
 ble.
-Art. 4125
 
-Ivresse
+23
+24
+25
+26
+27
+28
+29
+30
+
+12
+
+Anciennement chap. 6.
+Nouvelle teneur selon le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 80 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Anciennement chap. 7.
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+RS 311.0
+
+747.201
+
+Loi fédérale
+
+Art. 4131
+
+Conduite en état d’inaptitude au service32
 
 1 Quiconque conduit un bateau ou participe à sa conduite alors que, étant pris de
 
@@ -811,7 +864,12 @@ puni d’une peine pécuniaire de 180 jours-amende au plus.
 passible des mêmes peines quiconque, intentionnellement, s’oppose ou se
 dérobe à une prise de sang ou à un examen médical complémentaire ordonné par
 l’autorité ou fait en sorte que des mesures de ce genre ne puissent atteindre leur but.
-Art. 4226
+
+3 Pour les entreprises de navigation au bénéfice d’une concession fédérale, les dispo-
+
+sitions relatives à l’inaptitude au service, notamment les dispositions pénales, de la
+loi fédérale du 20 décembre 1957 sur les chemins de fer33 sont applicables par analogie. 34
+Art. 4235
 
 Violation des devoirs en cas d’accident
 
@@ -822,32 +880,7 @@ puni de l’amende.
 
 accident, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
-
-21
-22
-23
-24
-25
-26
-
-12
-
-Anciennement chap. 7.
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-RS 311.0
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-747.201
-
-Loi fédérale
-
-Art. 4327
+Art. 4336
 
 Etat défectueux du bateau
 
@@ -861,23 +894,50 @@ au plus ou d’une peine pécuniaire.
 commandée par les circonstances qu’il ne répond pas aux prescriptions relatives à la
 sécurité, ou par négligence tolère qu’un tel bateau soit utilisé par d’autres, est puni de
 l’amende.
+
+31
+32
+
+33
+34
+35
+36
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+RS 742.101
+Introduit par le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+13
+
+747.201
 Art. 44
+
+Navigation intérieure
 
 Vol d’usage
 
 1 Quiconque soustrait un bateau pour en faire usage ou en profite à titre de conduc-
 
 teur ou de passager, en sachant dès le début que le bateau est soustrait, est puni d’une
-peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.28
+peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.37
 2 Si l’un des auteurs appartient aux proches ou familiers du détenteur ou du proprié-
 
-taire il n’est puni que sur plainte; la peine est l’amende.29
+taire il n’est puni que sur plainte; la peine est l’amende.38
 3 Quiconque, pour faire des courses qu’il n’est manifestement pas autorisé à entre-
 
-prendre, utilise un bateau qui lui a été confié est, sur plainte, puni de l’amende.30
-4 Dans ces cas, l’art. 143 du code pénal suisse31 n’est pas applicable.
+prendre, utilise un bateau qui lui a été confié est, sur plainte, puni de l’amende.39
+4 Dans ces cas, l’art. 143 du code pénal suisse40 n’est pas applicable.
 
-Art. 4532
+Art. 4541
 
 Conduite d’un bateau sans permis de conduire
 
@@ -888,35 +948,10 @@ quiconque met un bateau à la disposition d’un conducteur dont il sait ou pour
 savoir en prêtant toute l’attention commandée par les circonstances qu’il n’est pas
 titulaire du permis nécessaire,
 est puni de l’amende.
+Art. 4642
 
-27
-28
-29
-30
-31
-32
-
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-RS 311.0
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-13
-
-747.201
-
-Navigation intérieure
-
-Art. 4633
-
-Conduite d’un bateau sans permis de navigation, sans signes distinctifs ou sans assurance-responsabilité civile
+Conduite d’un bateau sans permis de navigation,
+£sans signes distinctifs ou sans assurance-responsabilité civile
 
 Quiconque conduit un bateau alors que le permis de navigation ou l’autorisation
 cantonale nécessaire fait défaut ou que le bateau est dépourvu de signes distinctifs ou
@@ -926,7 +961,33 @@ permis de navigation, notamment pour ce qui a trait au nombre de personnes pouva
 être pris à bord ou le maximum de charge admissible,
 quiconque conduit un bateau en sachant qu’il n’est pas couvert par l’assuranceresponsabilité civile prescrite ou doit le savoir en prêtant toute l’attention commandée par les circonstances,
 est puni de l’amende.
-Art. 4734
+
+37
+38
+39
+40
+41
+42
+
+14
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+RS 311.0
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+747.201
+
+Loi fédérale
+
+Art. 4743
 
 Signaux et balises
 
@@ -934,7 +995,7 @@ Quiconque, intentionnellement, déplace, endommage, enlève ou modifie un signal
 une balise,
 quiconque place un signal ou une balise sans l’assentiment de l’autorité,
 est puni de l’amende.
-Art. 4835
+Art. 4844
 
 Autres infractions
 
@@ -947,30 +1008,10 @@ Transport illicite de voyageurs
 
 1 Quiconque viole les prescriptions régissant les transports réguliers et professionnels
 
-de personnes par bateau est puni de l’amende.36
+de personnes par bateau est puni de l’amende.45
 2 Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à concurrence de
 
 5000 francs.
-
-33
-34
-35
-36
-
-14
-
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon le ch. II de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986
-(RO 1986 1130 1134; FF 1984 II 1477).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-747.201
-
-Loi fédérale
 
 Section 2
 
@@ -997,6 +1038,24 @@ Courses d’apprentissage
 
 ducteur qui accompagne un élève conducteur est responsable des actes punissables
 commis lors des courses d’apprentissage.
+
+43
+44
+45
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon le ch. II de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986
+(RO 1986 1130 1134; FF 1984 II 1477).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+15
+
+747.201
+
+Navigation intérieure
+
 2 L’élève conducteur est responsable des contraventions qu’il aurait pu éviter suivant
 
 le degré de son instruction.
@@ -1012,16 +1071,16 @@ Art. 54
 
 Relation avec d’autres lois pénales
 
-1 Les dispositions générales du code pénal suisse37 s’appliquent aux infractions men-
+1 Les dispositions générales du code pénal suisse46 s’appliquent aux infractions men-
 
 tionnées aux art. 40 à 48.
 2 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le droit pénal
 
-administratif38 s’appliquent aux infractions mentionnées à l’art. 49.
+administratif47 s’appliquent aux infractions mentionnées à l’art. 49.
 3 S’il y a contravention aux prescriptions de police de navigation sur la partie du
 
 Rhin régie par la convention revisée pour la navigation du Rhin du 17 octobre
-186839, il ne pourra être prononcé que les peines prévues par cette convention.
+186848, il ne pourra être prononcé que les peines prévues par cette convention.
 Art. 55
 
 Poursuite pénale
@@ -1029,46 +1088,50 @@ Poursuite pénale
 1 Les cantons poursuivent et jugent les infractions prévues aux art. 40 à 48.
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication poursuit et juge les infractions mentionnées à l’art. 49 selon la pro37
-38
-39
-
-RS 311.0
-RS 313.0
-RS 0.747.224.101
-
-15
-
-747.201
-
-Navigation intérieure
-
-cédure instituée par la loi fédérale du 22 mars 1974 sur le droit pénal administratif40.
+communication poursuit et juge les infractions mentionnées à l’art. 49 selon la procédure instituée par la loi fédérale du 22 mars 1974 sur le droit pénal administratif49.
 Ce département peut déléguer à des services subordonnés la poursuite et le jugement
 de certaines infractions ainsi que l’exécution des peines.
 
-Chapitre 941 Attributions des autorités
+Chapitre 950 Attributions des autorités
 Section 1
 Compétence des autorités fédérales
 Art. 56
 
-Dispositions d’exécution
+...51
 
 1 Après avoir entendu les cantons et les associations intéressées, le Conseil fédéral
 
-édicte les dispositions d’exécution.42
+édicte les dispositions d’exécution.52
+46
+47
+48
+49
+50
+51
+52
+
+16
+
+RS 311.0
+RS 313.0
+RS 0.747.224.101
+RS 313.0
+Anciennement chap. 8.
+Abrogé par le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+
+747.201
+
+Loi fédérale
+
 2 Il peut édicter des prescriptions sur la navigation découlant du droit international.
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication réglemente les émoluments perçus par les autorités fédérales.43
-Art. 57
-
-Application de la loi
-
-1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication est compétent pour toutes les questions relatives aux concessions.
-2 ...44
+communication réglemente les émoluments perçus par les autorités fédérales.53
+Art. 5754
 
 Section 2
 
@@ -1086,32 +1149,6 @@ une autorité fédérale.
 
 inspection, pour le jaugeage ainsi que pour la délivrance et le retrait du permis de
 navigation. Le Conseil fédéral précise comment il faut déterminer le lieu de stationnement.
-
-40
-41
-42
-
-43
-
-44
-
-16
-
-RS 313.0
-Anciennement chap. 8.
-Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-Introduit par le ch. II 7 de la LF du 22 mars 2002 sur l’adaptation des dispositions du droit
-fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187 188;
-FF 2001 3657).
-Abrogé par le ch. I 12 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision (RO 1999 3071; FF 1998 2221).
-
-747.201
-
-Loi fédérale
-
 3 Les permis de conduire et les permis des membres d’équipage sont délivrés et reti-
 
 rés par le canton dans lequel le candidat ou le titulaire a son domicile ou, à défaut,
@@ -1137,6 +1174,22 @@ bateau, la police l’empêchera de continuer sa course et saisira son permis de
 
 une violation grave des règles élémentaires de route, a prouvé qu’il était particulièrement dangereux ou qui a intentionnellement violé les prescriptions sur la protection
 des eaux ou de l’environnement.
+53
+
+54
+
+Introduit par le ch. II 7 de la LF du 22 mars 2002 sur l’adaptation des dispositions du droit
+fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187 188;
+FF 2001 3657).
+Abrogé par le ch. II 20 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+
+17
+
+747.201
+
+Navigation intérieure
+
 4 Les permis saisis par la police seront immédiatement transmis à l’autorité compé-
 
 tente pour prononcer le retrait. Cette autorité prendra sans délai une décision. Jusqu’à
@@ -1163,12 +1216,6 @@ autorités cantonales annoncent à l’Administration des douanes les bateaux co
 2 La police et les autorités de poursuite porteront à la connaissance de l’autorité
 
 compétente les infractions à la présente loi pouvant entraîner une mesure administrative.
-
-17
-
-747.201
-
-Navigation intérieure
 
 Section 4
 
@@ -1204,6 +1251,12 @@ percevoir l’impôt.
 
 ainsi que les bateaux affectés à la navigation rhénane internationale ne peuvent faire
 l’objet d’une imposition de la part des cantons.
+18
+
+747.201
+
+Loi fédérale
+
 Art. 62
 
 Taxes
@@ -1217,13 +1270,7 @@ des bateaux de la Confédération et pour le simple passage des bateaux.
 transbordement ou de débarcadères par la navigation professionnelle, doivent, à
 conditions égales et sur une même voie d’eau, être les mêmes pour tous les utilisateurs.
 
-18
-
-747.201
-
-Loi fédérale
-
-Chapitre 1045
+Chapitre 1055
 Art. 63
 
 Dispositions finales
@@ -1231,8 +1278,8 @@ Dispositions finales
 Abrogation du droit antérieur
 
 Toutes les dispositions contraires à la présente loi sont abrogées, en particulier
-l’art. 66, al. 2, de la loi fédérale du 28 septembre 192346 sur le registre des bateaux.
-Art. 63a47
+l’art. 66, al. 2, de la loi fédérale du 28 septembre 192356 sur le registre des bateaux.
+Art. 63a57
 
 Dispositions transitoires relatives à la modification du 18 juin 1999
 
@@ -1251,23 +1298,23 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
 Date de l’entrée en vigueur:
-Chap. 4, art. 56, chap. 7, art. 63: 1er avril 197648
-Toutes les autres dispositions: 1er avril 197949
+Chap. 4, art. 56, chap. 7, art. 63: 1er avril 197658
+Toutes les autres dispositions: 1er avril 197959
 
-45
-46
-47
+55
+56
+57
 
-48
-49
+58
+59
 
 Anciennement chap. 9.
 RS 747.11. Cette disposition a actuellement une nouvelle teneur.
 Introduit par le ch. I 12 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
-ACF du 12 mars 1976 (RS 747.201.01).
-ACF du 8 nov. 1978 (RS 747.201.02).
+ACF du 12 mars 1976 [RO 1976 744]
+ACF du 8 nov. 1978 [RO 1979 336]
 
 19
 
