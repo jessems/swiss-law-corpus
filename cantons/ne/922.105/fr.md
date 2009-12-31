@@ -3,119 +3,111 @@ jurisdiction: "NE"
 number: "922.105"
 title: "Barème pour le calcul de l'indemnité due par l'Etat en cas de dommages causés aux cultures et aux pâturages par certaines espèces de gibier"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/60536/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11455"
 format: "pdf"
 ---
 
 922.105
-5
-mai
-1997
+24
+mars
+2010
 
 Barème
-pour le calcul de l'indemnité due par l'Etat
-en cas de dommages causés aux cultures
-et aux pâturages par certaines espèces de gibier
-
-Etat au
-er
-1 juillet 2009
+pour le calcul de l'indemnité due par l'Etat en cas de
+dommages causés aux cultures et aux pâturages par
+certaines espèces de gibier
 
 Le Département de la gestion du territoire de la République et Canton de
 Neuchâtel,
 vu l'article 23, alinéa 1, du règlement d'exécution de la loi sur la faune
 sauvage, du 27 novembre 19961);
-sur la proposition du service de la faune et du service de l'économie agricole,
+sur la proposition du service de la faune, des forêts et de la nature et du
+service de l'agriculture,
 arrête:
 
 But
 
-Article premier2) 1Le présent barème a pour but le calcul de l'indemnité due
-par l'Etat en cas de dommages causés aux cultures et aux pâturages par
+Article premier 1Le présent barème a pour but le calcul de l'indemnité due
+par l'Etat en cas de dommages causés aux cultures et aux prairies par
 certaines espèces de gibier lorsque:
 a) les mesures de protection nécessaires ont été prises;
 b) la culture a fait l'objet des soins requis;
 c) les dommages ont été annoncés à temps.
 2
 
-Les dommages inférieurs à 100 francs sont considérés comme insignifiants
-(art. 13, al. 1, LChP) et ne sont pas indemnisés.
+Les dommages inférieurs à 250 francs sont considérés comme insignifiants
+(art. 13, al. 1, LChP2)) et ne sont pas indemnisés.
 Dommages
-Art. 23) 1Les dommages causés par le gibier aux cultures avant la récolte, à
-causés à certaines
-un moment où il n'est plus possible de procéder à un nouvel ensemencement,
+Art. 2 1Les dommages causés par le gibier aux cultures avant la récolte, à un
+causés à certaines moment où il n'est plus possible de procéder à un nouvel ensemencement,
 cultures
 sont indemnisés de la manière suivante, en cas de perte totale (en francs par
 a) lorsqu'un
-nouvel enseare):
-mencement
-Fr.
-n'est plus
+are):
+nouvel
+ensemence40.–
+ment n'est plus Froment
 possible
+Seigle d’automne
+36.–
 
-froment ..........................................................................................
-seigle d'automne ............................................................................
-triticale ...........................................................................................
-orge d'automne ..............................................................................
-orge de printemps ..........................................................................
-avoine ............................................................................................
-maïs grain ......................................................................................
-maïs ensilage .................................................................................
-pommes de terre
-– variétés de consommation .........................................................
-– variétés de transformation industrielle .......................................
-betteraves ......................................................................................
-colza, soja, tournesol .....................................................................
+Triticale
+Orge d’automne
+Orge de printemps
+Avoine
+Maïs grain
+Maïs ensilage
+Pommes de terre
+– Variété de consommation
+– Variété de transformation industrielle
+Betteraves
+Colza
+Soja, tournesol
+Pois, féverole
 
-46.–
-39.–
-38.–
-38.–
-28.–
-32.–
-37.–
-32.–
-
-156.–
-122.–
-82.–
+30.–
+30.–
+24.–
+25.–
+31.–
+29.–
+146.–
+100.–
+62.–
 27.–
-
-o
-
-FO 1997 N 34
-1)
-RSN 922.101
-2)
-Teneur selon A du 31 mars 2004 (FO 2004 N° 27) et A du 20 février 2006 (FO 2006 N° 15)
-3)
-o
-Teneur selon A du 28 avril 2003 (FO 2003 N 36) et A du 20 février 2006 (FO 2006 N° 15)
-
-1
-
-922.105
-pois, féveroles ................................................................................
-
+22.–
 21.–
 
 2
 
 Si le dommage est partiel, l'indemnité est réduite en proportion.
+o
 
+FO 2010 N 13
+1)
+RSN 922.101
+2)
+RS 922.0
+
+1
+
+922.105
 b) lorsqu'un
-Art. 34) 1Les dommages causés par le gibier aux cultures après le semis, à
-nouvel enseun moment où il est encore possible de procéder à un nouvel
-mencement est
-encore possible ensemencement, sont indemnisés de la manière suivante:
+Art. 3 1Les dommages causés par le gibier aux cultures après le semis, à un
+nouvel
+moment où il est encore possible de procéder à un nouvel ensemencement,
+ensemencement est encore sont indemnisés de la manière suivante:
+possible
 
-a) remboursement du prix d'achat des nouvelles semences;
+a) remboursement du prix d'achat des nouvelles semences: 10.– par kg ou
+300.– par ha;
 b) remboursement des frais de mise en place d'une nouvelle culture à raison
 de:
-– Fr. 300.– par hectare pour la préparation d'un lit de semences et le
-semis à l'aide d'un tracteur;
+
+– Fr. 300.– par hectare pour la préparation d'un lit de semences et le semis
+à l'aide d'un tracteur;
 – Fr. 30.– l'heure si ces travaux doivent se faire manuellement.
 2
 
@@ -125,136 +117,119 @@ encore possible, l'indemnité est calculée selon les mêmes critères, comme si
 l'ensemencement avait eu lieu.
 Dommages
 causés aux
-prairies et aux
-pâturages
+prairies
 
-5) 1
-Les dommages causés par les sangliers aux prairies et aux
-Art. 4
-pâturages sont indemnisés de la manière suivante (en francs par are):
+Art. 4 1Les dommages causés par les sangliers aux prairies sont indemnisés
+de la manière suivante (en francs par are):
+a) Prairies et pâturages de plaine:
+– du 1er mars au 30 juin
+– du 1er juillet jusqu'à fin février
 
-Fr.
-a) prairies et pâturages de plaine
+18.–
+12.–
 
-.
+b) Prairies en zone de montagne:
+– du 1er mars au 30 juin
+– du 1er juillet jusqu'à fin février
 
-– du 1er mars au 30 juin ...........................................................
-– du 1er juillet à fin février .........................................................
+18.–
+9.–
 
-20.–
-15.–
+c) Pâturages en zone de montagne:
+– du 1er mars au 30 juin
+– du 1er juillet jusqu'à fin février
 
-b) prairies en zone de montagne
-– du 1er mars au 30 juin ...........................................................
-– du 1er juillet à fin février .........................................................
-
-20.–
 10.–
-
-c) pâturages en zone de montagne
-– du 1er mars au 30 juin ...........................................................
-er
-– du 1 juillet à fin février .........................................................
-
-15.–
-5.–
+4.–
 
 2
 
-Une indemnité de 30 francs l'heure est versée en outre pour les travaux de
-remise en état. La base de calcul est de deux ares à l'heure.
-
+Les dégâts de l'année précédente constatés au début l'année suivante sont
+indemnisés au barème de l'année précédente à la période où ils ont été
+perpétrés
 3
 
-Les dommages causés en dehors des périodes prévues au premier alinéa ne
-donnent lieu à aucune indemnité.
-
+Une indemnité de 30 francs l'heure est versée en outre pour les travaux de
+remise en état. La base de calcul est de deux ares à l'heure.
 Dommages
-Art. 4a6) 1Les dommages qui nécessitent un réensemencement des prairies
+Art. 5 1Les dommages qui nécessitent un réensemencement
 nécessitant un
 sont indemnisés de la manière suivante:
 réensemencement
 des prairies
 a) remboursement du prix d'achat des semences;
 
+des prairies
+
 b) remboursement des frais de mise en place de la nouvelle prairie à raison
 de:
-– Fr. 500.– par hectare pour la préparation, le semis et le roulage;
-
-4)
-5)
-6)
-
-2
-
-o
-
-Teneur selon A du 28 avril 2003 (FO 2003 N 36)
-o
-o
-Teneur selon A du 12 mai 1998 (FO 1998 N 36) et A du 28 avril 2003 (FO 2003 N 36)
-o
-Introduit par A du 28 avril 2003 (FO 2003 N 36)
-
-922.105
+– Fr. 400.– par hectare pour la préparation, le semis et le roulage;
 – Fr. 30.– de l'heure si ces travaux doivent se faire manuellement. La base
-de calcul est de deux ares à l’heure.
+de calcul est de deux ares à l'heure.
 2
 
 L'indemnité pour réensemencement n'est versée que pour les prairies de
-fauche et pour une surface touchée minimale de 5 ares.
+fauche d'une surface touchée minimale de 5 ares.
 
+2
+
+922.105
 3
 
 Sauf cas particulier, les prairies extensives (au sens de l'ordonnance sur les
-paiements directs, OPD) ne doivent pas être réensemencées.
-7)
+paiements directs, OPD3) ne doivent pas être réensemencées.
+Mesures de
+protection
+particulières
+
+Art. 6 Dans des zones à haut risque reconnues par le service de la faune,
+des forêts et de la nature, à proximité des réserves, une indemnité de 275
+francs par hectare pourra être versée pour la protection des champs de maïs,
+moyennant accord préalable avec la chambre neuchâteloise d'agriculture et de
+viticulture.
 
 Montant net
 
-Art. 4b En vertu de l’article 23, alinéa 1, du règlement d’exécution de la loi
-sur la faune sauvage, du 27 novembre 1996, il est déjà tenu compte de la
-réduction de 10% dans le tarif, de sorte que le montant des indemnités,
-calculé conformément aux articles 2 à 4a du présent barème, est net.
+Art. 7 En vertu de l'article 23, alinéa 1, du règlement d'exécution de la loi sur
+la faune sauvage, du 27 novembre 1996, il est déjà tenu compte de la
+réduction de 10% dans le tarif, de sorte que le montant des indemnités, calculé
+conformément aux articles 2 à 4 du présent barème, est net.
 
 Autres dommages
 
-Art. 5 Les autres dommages causés aux cultures par le gibier sont
+Art. 8 Les autres dommages causés aux cultures par le gibier sont
 indemnisés jusqu'à concurrence du 90% de leur montant selon les critères
 fixés de cas en cas par le Département de la gestion du territoire, après
 consultation du service de l'agriculture.
 
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 9 Le barème du Département de la gestion du territoire pour le calcul de
+antérieur
+l'indemnité due par l'Etat en cas de dommages causés aux cultures et aux
 
-Art. 6 L'arrêté du département de l'Agriculture fixant le barème selon lequel
-est calculée l'indemnité due par l'Etat en cas de dommages causés à des
-9)
-biens-fonds par certaines espèces de gibier, du 20 août 1987 , est abrogé.
-
+pâturages par certaines espèces de gibier, du 5 mai 19974), est abrogé, ainsi
+que les arrêtés portant révision de ce barème, des 12 mai 1998, 28 avril 2003
+et 20 février 2006.
+Art. 10 Tous les paiements aux agriculteurs seront effectués en fin d'année
+au prorata de l'enveloppe budgétaire disponible pour l'année en cours. Aucun
+montant ne pourra être reporté sur l'exercice suivant.
 Disposition finale
 
-Art. 7
-
-8)
+Art. 11
+2010.
 
 1
 
-Le présent barème entre immédiatement en vigueur.
+Le présent barème entre en vigueur rétroactivement le 1er janvier
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Il sera publié dans le Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-8)
-9)
+3)
+4)
 
-o
-
-Introduit par A du 28 avril 2003 (FO 2003 N 36)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-RLN XIII 32
+RS 910.13
+FO 1997 N° 34
 
 3
