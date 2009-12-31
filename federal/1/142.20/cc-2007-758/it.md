@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli stranieri
 142.20
 
 (LStr)
-del 16 dicembre 2005 (Stato 1° gennaio 2009)
+del 16 dicembre 2005 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;
@@ -54,14 +54,14 @@ se l’Accordo del 21 giugno 20014 di emendamento della Convenzione istitutiva
 dell’Associazione europea di libero scambio non contiene disposizioni derogatorie o
 se la presente legge prevede disposizioni più favorevoli.
 
+RU 2007 5437
 1
-2
-3
-4
-
 RS 101
+2
 FF 2002 3327
+3
 RS 0.142.112.681
+4
 RS 0.632.31. Per i rapporti Svizzera-Liechtenstein si applica il Prot. del 21 giu. 2001,
 il quale è parte integrante dell’Acc.
 
@@ -452,7 +452,8 @@ mercato svizzero del lavoro e nel contesto sociopolitico.
 
 a.
 
-investitori e imprenditori che mantengono posti di lavoro o ne creano di nuovi;
+investitori e imprenditori che mantengono posti di lavoro o ne creano di
+nuovi;
 
 b.
 
@@ -1469,19 +1470,18 @@ ha dovuto essere oggetto di carcerazione preliminare, in vista di rinvio coatto 
 
 2 L’Ufficio federale di polizia (fedpol) può disporre, previa consultazione del Servi-
 
-zio di analisi e prevenzione (SAP), un divieto d’entrata nei confronti di uno straniero
-allo scopo di salvaguardare la sicurezza interna o esterna della Svizzera.30
+zio delle attività informative della Confederazione (SIC)30, un divieto d’entrata nei
+confronti di uno straniero allo scopo di salvaguardare la sicurezza interna o esterna
+della Svizzera.31
 3 Il divieto d’entrata è pronunciato per una durata determinata o, in casi gravi, indeterminata.
-4 L’Ufficio federale di polizia può, per motivi gravi, sospendere temporaneamente il
-
-divieto.
-
 27
 28
 
 29
 
 30
+
+31
 
 RS 142.31
 Nuovo testo giusta l’art. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto
@@ -1492,6 +1492,10 @@ Nuovo testo giusta l’art. 2 del DF del 13 giu. 2008 che approva e traspone nel
 svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente
 il recepimento del codice frontiere Schengen, in vigore dal 12 dic. 2008
 (RU 2008 5629 5405 art. 2 lett. b; FF 2007 7149).
+Nuova espr. giusta il n. I 2 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali
+in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RU 2009 6921). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
 Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
 e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -1499,15 +1503,19 @@ e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 21
 
 142.20
-Art. 68
 
 Cittadinanza. Domicilio. Dimora
 
+4 L’Ufficio federale di polizia può, per motivi gravi, sospendere temporaneamente il
+
+divieto.
+Art. 68
+
 Espulsione
 
-1 Fedpol può disporre, previa consultazione del SAP, l’espulsione nei confronti di
+1 Fedpol può disporre, previa consultazione del SIC, l’espulsione nei confronti di
 
-uno straniero allo scopo di salvaguardare la sicurezza interna o esterna della Svizzera.31
+uno straniero allo scopo di salvaguardare la sicurezza interna o esterna della Svizzera.32
 2 Con l’espulsione è impartito un termine di partenza adeguato.
 3 L’espulsione è accompagnata da un divieto d’entrare in Svizzera di durata deter-
 
@@ -1551,17 +1559,10 @@ persona dello stesso sesso.
 2 Se è stata emanata una decisione di prima istanza di allontanamento o di espulsione, l’autorità giudiziaria può ordinare la perquisizione di un’abitazione o di altri
 locali se vi è il sospetto che lo straniero vi si nasconda.
 
-Art. 71
-
-Assistenza della Confederazione alle autorità d’esecuzione
-
-Il Dipartimento federale di giustizia e polizia assiste i Cantoni incaricati dell’esecuzione dell’allontanamento o dell’espulsione di stranieri, in particolare:
-a.
-31
+32
 
 22
 
-collaborando all’ottenimento dei documenti di viaggio;
 Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
 e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -1569,6 +1570,15 @@ e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 142.20
 
 Stranieri. LF
+
+Art. 71
+
+Assistenza della Confederazione alle autorità d’esecuzione
+
+Il Dipartimento federale di giustizia e polizia assiste i Cantoni incaricati dell’esecuzione dell’allontanamento o dell’espulsione di stranieri, in particolare:
+a.
+
+collaborando all’ottenimento dei documenti di viaggio;
 
 b.
 
@@ -1578,7 +1588,7 @@ c.
 
 assicurando la collaborazione tra i Cantoni coinvolti e il Dipartimento federale degli affari esteri.
 
-Art. 7232
+Art. 7233
 
 Sezione 5: Misure coercitive
 Art. 73
@@ -1620,7 +1630,18 @@ legittimità del fermo.
 
 in vista di rinvio coatto, di un’eventuale carcerazione preliminare o di un’eventuale
 carcerazione cautelativa.
+
+33
+
+Abrogato dal n. IV 2 della L del 16 dic. 2005, con effetto dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+
+23
+
+142.20
 Art. 74
+
+Cittadinanza. Domicilio. Dimora
 
 Assegnazione di un luogo di soggiorno e divieto di accedere
 a un dato territorio
@@ -1630,21 +1651,12 @@ di non accedere a un dato territorio se:
 
 a.
 
-32
-
 lo straniero non è in possesso di un permesso di soggiorno di breve durata, di
 un permesso di dimora o di un permesso di domicilio e perturba o mette
 in pericolo la sicurezza e l’ordine pubblici, segnatamente mediante traffico
 illecito di stupefacenti; o
-Abrogato dal n. IV 2 della L del 16 dic. 2005, con effetto dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
 
-23
-
-142.20
 b.
-
-Cittadinanza. Domicilio. Dimora
 
 è stata pronunciata nei suoi confronti una decisione di allontanamento o di
 espulsione passata in giudicato e lo straniero non ha rispettato il termine di
@@ -1666,6 +1678,9 @@ Carcerazione preliminare
 tente autorità cantonale può far incarcerare per sei mesi al massimo, durante la
 preparazione della decisione in merito al diritto di soggiorno, lo straniero privo di
 permesso di soggiorno di breve durata, di dimora o di domicilio che:
+
+24
+
 a.
 
 nella procedura d’asilo o d’allontanamento rifiuta di dichiarare la propria
@@ -1697,8 +1712,12 @@ f.
 soggiorna illegalmente in Svizzera e presenta una domanda d’asilo allo scopo evidente di eludere l’imminente esecuzione di un allontanamento o di
 un’espulsione; tale scopo è presunto allorché sarebbe stato possibile e ragionevolmente esigibile presentare prima la domanda d’asilo e quest’ultima è
 presentata in prossimità di una carcerazione, di un procedimento penale,
-dell’esecuzione di una pena o dell’emanazione di una decisione di allontanamento;
 
+142.20
+
+Stranieri. LF
+
+dell’esecuzione di una pena o dell’emanazione di una decisione di allontanamento;
 g.
 
 minaccia in modo grave o espone a serio pericolo la vita o la salute altrui e
@@ -1711,13 +1730,6 @@ h.
 2 L’autorità competente decide senza indugio in merito al diritto di soggiorno dello
 
 straniero incarcerato.
-
-24
-
-142.20
-
-Stranieri. LF
-
 Art. 76
 
 Carcerazione in vista di rinvio coatto
@@ -1733,14 +1745,14 @@ b.
 
 incarcerare lo straniero se:
 1. sono dati motivi giusta l’articolo 75 capoverso 1 lettere b, c, g o h,
-2. l’Ufficio federale ha pronunciato una decisione di non entrata nel merito ai sensi degli articoli 32 capoverso 2 lettere a–c o 33 LAsi33,
+2. l’Ufficio federale ha pronunciato una decisione di non entrata nel merito ai sensi degli articoli 32 capoverso 2 lettere a–c o 33 LAsi34,
 3. indizi concreti fanno temere ch’egli intenda sottrarsi al rinvio coatto, in
 particolare perché non si attiene all’obbligo di collaborare secondo
 l’articolo 90 della presente legge e l’articolo 8 capoverso 1 lettera a o
 capoverso 4 LAsi,
 4. il suo comportamento precedente indica ch’egli non si attiene alle
 disposizioni delle autorità,
-5.34 la decisione d’allontanamento è notificata in un centro d’accoglienza in
+5.35 la decisione d’allontanamento è notificata in un centro d’accoglienza in
 virtù degli articoli 32–35a LAsi e l’esecuzione dell’allontanamento è
 presumibilmente attuabile.
 
@@ -1757,7 +1769,20 @@ secondo il capoverso 2.
 
 passi necessari per l’esecuzione dell’allontanamento o dell’espulsione sono
 intrapresi senza indugio.
+
+34
+35
+
+RS 142.31
+Nuovo testo giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+
+25
+
+142.20
 Art. 77
+
+Cittadinanza. Domicilio. Dimora
 
 Carcerazione in vista di rinvio coatto per carente collaborazione
 nel procurare i documenti di viaggio
@@ -1778,20 +1803,6 @@ c.
 l’autorità ha dovuto procurare i documenti di viaggio per l’interessato.
 
 2 La carcerazione può durare 60 giorni al massimo.
-
-33
-34
-
-RS 142.31
-Nuovo testo giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
-
-25
-
-142.20
-
-Cittadinanza. Domicilio. Dimora
-
 3I
 
 passi necessari per l’esecuzione dell’allontanamento o dell’espulsione sono
@@ -1822,6 +1833,8 @@ giudiziaria in base a un’udienza in procedura orale. Il potere d’esame è re
 5 Le condizioni della carcerazione sono rette dall’articolo 81.
 6 La carcerazione termina se:
 
+26
+
 a.
 
 la partenza volontaria e regolare non è possibile benché lo straniero abbia
@@ -1839,6 +1852,10 @@ d.
 
 viene accolta una domanda di scarcerazione.
 
+142.20
+
+Stranieri. LF
+
 Art. 79
 
 Durata massima della carcerazione
@@ -1847,13 +1864,6 @@ La carcerazione preliminare e in vista di rinvio coatto secondo gli articoli 75�
 carcerazione cautelativa secondo l’articolo 78 non possono, assieme, durare più di
 24 mesi. Se l’incarcerato è un minore tra i 15 e i 18 anni, tale durata massima è di
 12 mesi.
-
-26
-
-142.20
-
-Stranieri. LF
-
 Art. 80
 
 Ordine di carcerazione ed esame della carcerazione
@@ -1864,10 +1874,11 @@ dell’allontanamento o dell’espulsione. Nei casi di cui all’articolo 76 cap
 lettera b numero 5, la carcerazione è ordinata dall’Ufficio federale.
 2 La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudi-
 
-ziaria entro 96 ore nell’ambito di un’udienza in procedura orale. Se si tratta di una
-carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5, la competenza e
-la procedura d’esame sono rette dagli articoli 105 capoverso 1, 108, 109 e 111
-LAsi35.36
+ziaria entro 96 ore nell’ambito di un’udienza in procedura orale. Se la carcerazione è
+stata disposta secondo l’articolo 77, la procedura di esame si svolge per scritto. Se si
+tratta di una carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5, la
+competenza e la procedura d’esame sono rette dagli articoli 105 capoverso 1, 108,
+109 e 111 LAsi36.37
 3 L’autorità giudiziaria può rinunciare all’udienza in procedura orale se il rinvio
 
 coatto sarà eseguito presumibilmente entro otto giorni a decorrere dall’ordine di
@@ -1884,6 +1895,9 @@ tare istanza di scarcerazione. L’autorità giudiziaria decide in merito entro 
 feriali, nell’ambito di un’udienza in procedura orale. Una nuova istanza di scarcerazione può essere presentata dopo un mese nel caso di carcerazione secondo l’articolo 75 e dopo due mesi nel caso di carcerazione secondo l’articolo 76.
 6 La carcerazione ha termine se:
 
+36
+37
+
 a.
 
 il motivo è venuto a mancare o si rivela che l’esecuzione dell’allontanamento o dell’espulsione è inattuabile per motivi giuridici o di fatto;
@@ -1897,7 +1911,16 @@ c.
 la persona incarcerata comincia a scontare una pena o misura privativa della
 libertà.
 
+RS 142.31
+Nuovo testo del per. giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+
+27
+
+142.20
 Art. 81
+
+Cittadinanza. Domicilio. Dimora
 
 Condizioni di carcerazione
 
@@ -1908,19 +1931,7 @@ sia informata. L’incarcerato può comunicare verbalmente e per scritto con il 
 assieme a persone in carcerazione preventiva o che scontano la pena. Per quanto
 possibile, all’incarcerato è offerta un’occupazione adeguata.
 
-35
-36
-
-RS 142.31
-Nuovo testo del per. giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
-
-27
-
-142.20
 Art. 82
-
-Cittadinanza. Domicilio. Dimora
 
 Finanziamento da parte della Confederazione
 
@@ -1943,7 +1954,7 @@ d’allontanamento dell’Ufficio federale;
 
 d.
 
-rifugiati espulsi secondo l’articolo 65 LAsi37.
+rifugiati espulsi secondo l’articolo 65 LAsi38.
 
 Capitolo 11: Ammissione provvisoria
 Art. 83
@@ -1965,23 +1976,30 @@ impegni di diritto internazionale pubblico della Svizzera.
 gine o di provenienza, lo straniero venisse a trovarsi concretamente in pericolo in
 seguito a situazioni quali guerra, guerra civile, violenza generalizzata o emergenza
 medica.
-5 …38
+5 …39
 6 L’ammissione provvisoria può essere proposta dalle autorità cantonali.
-7 L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero allon-
 
-tanato o espulso:
-
-37
 38
 39
 
 28
 
+RS 142.31
+Abrogato dal n. IV 2 della L del 16 dic. 2005, con effetto dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+
+142.20
+
+Stranieri. LF
+
+7 L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero allon-
+
+tanato o espulso:
 a.
 
 è stato condannato in Svizzera o all’estero a una pena detentiva di lunga
 durata o nei suoi confronti è stata ordinata una misura penale ai sensi degli
-articoli 64 o 61 del Codice penale39;
+articoli 64 o 61 del Codice penale40;
 
 b.
 
@@ -1989,22 +2007,13 @@ ha violato in modo rilevante o ripetutamente o espone a pericolo la sicurezza
 e l’ordine pubblici in Svizzera o all’estero o costituisce una minaccia per la
 sicurezza interna o esterna della Svizzera; o
 
-RS 142.31
-Abrogato dal n. IV 2 della L del 16 dic. 2005, con effetto dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
-RS 311.0
-
-142.20
-
-Stranieri. LF
-
 c.
 
 ha causato, con il suo comportamento, l’impossibilità di eseguire l’allontanamento o l’espulsione.
 
 8 I rifugiati per i quali esistono motivi di esclusione dall’asilo secondo gli articoli 53
 
-e 54 LAsi40 sono ammessi provvisoriamente.
+e 54 LAsi41 sono ammessi provvisoriamente.
 Art. 84
 
 Fine dell’ammissione provvisoria
@@ -2016,9 +2025,9 @@ provvisoria sono ancora soddisfatte.
 2 Se le condizioni non sono più soddisfatte, l’Ufficio federale revoca l’ammissione
 
 provvisoria e ordina l’esecuzione dell’allontanamento o dell’espulsione.
-3 Su richiesta delle autorità cantonali, di fedpol o del SAP, l’Ufficio federale può
+3 Su richiesta delle autorità cantonali, di fedpol o del SIC, l’Ufficio federale può
 
-revocare l’ammissione provvisoria ordinata perché l’esecuzione non era ragionevolmente esigibile o possibile (art. 83 cpv. 2 e 4) e ordinare l’esecuzione dell’allontanamento se sussistono motivi di cui all’articolo 83 capoverso 7.41
+revocare l’ammissione provvisoria ordinata perché l’esecuzione non era ragionevolmente esigibile o possibile (art. 83 cpv. 2 e 4) e ordinare l’esecuzione dell’allontanamento se sussistono motivi di cui all’articolo 83 capoverso 7.42
 4 L’ammissione provvisoria si estingue al momento della partenza definitiva o
 dell’ottenimento di un permesso di dimora.
 5 Le domande di rilascio di un permesso di dimora presentate da stranieri ammessi
@@ -2038,24 +2047,14 @@ dal Cantone di soggiorno ed è, se del caso, da questo prorogata fatto salvo l�
 
 2 Per la ripartizione delle persone ammesse provvisoriamente si applica per analogia
 
-l’articolo 27 LAsi42.
-3 Lo straniero ammesso provvisoriamente in Svizzera che intende cambiare Cantone
-
-deve farne domanda all’Ufficio federale. Dopo aver sentito i Cantoni interessati,
-quest’ultimo decide definitivamente, fatto salvo il capoverso 4.
-4 La decisione relativa al cambiamento di Cantone può essere impugnata unicamente
-
-per violazione del principio dell’unità familiare.
-5 Lo
-
-straniero ammesso provvisoriamente può scegliere liberamente il luogo di
-residenza nell’attuale Cantone di soggiorno o nel Cantone attribuitogli.
-
+l’articolo 27 LAsi43.
 40
 41
-
 42
 
+43
+
+RS 311.0
 RS 142.31
 Nuovo testo giusta il n.I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
@@ -2067,6 +2066,18 @@ RS 142.31
 142.20
 
 Cittadinanza. Domicilio. Dimora
+
+3 Lo straniero ammesso provvisoriamente in Svizzera che intende cambiare Cantone
+
+deve farne domanda all’Ufficio federale. Dopo aver sentito i Cantoni interessati,
+quest’ultimo decide definitivamente, fatto salvo il capoverso 4.
+4 La decisione relativa al cambiamento di Cantone può essere impugnata unicamente
+
+per violazione del principio dell’unità familiare.
+5 Lo
+
+straniero ammesso provvisoriamente può scegliere liberamente il luogo di
+residenza nell’attuale Cantone di soggiorno o nel Cantone attribuitogli.
 
 6 Le autorità cantonali possono rilasciare allo straniero ammesso provvisoriamente
 
@@ -2094,13 +2105,13 @@ Aiuto sociale e assicurazione malattie
 1 I Cantoni disciplinano la determinazione e il versamento delle prestazioni di aiuto
 
 sociale e del soccorso d’emergenza per gli stranieri ammessi provvisoriamente. Sono
-applicabili le disposizioni degli articoli 80–84 LAsi43 concernenti i richiedenti
+applicabili le disposizioni degli articoli 80–84 LAsi44 concernenti i richiedenti
 l’asilo. Per quanto concerne gli standard dell’aiuto sociale, per i rifugiati ammessi
 provvisoriamente si applicano le condizioni valide per i rifugiati cui la Svizzera ha
 concesso asilo.
 2 Per quanto concerne l’assicurazione obbligatoria malattie per gli stranieri ammessi
 provvisoriamente, si applicano le corrispondenti disposizioni per i richiedenti l’asilo
-della LAsi e della legge federale del 18 marzo 199444 sull’assicurazione malattie.
+della LAsi e della legge federale del 18 marzo 199445 sull’assicurazione malattie.
 
 Art. 87
 
@@ -2108,9 +2119,15 @@ Contributi federali
 
 1 La Confederazione versa ai Cantoni:
 
+44
+45
+46
+
+30
+
 a.
 
-per ogni straniero ammesso provvisoriamente, una somma forfettaria secondo gli articoli 88 capoversi 1 e 2 e 89 LAsi45 e un contributo alla promozione
+per ogni straniero ammesso provvisoriamente, una somma forfettaria secondo gli articoli 88 capoversi 1 e 2 e 89 LAsi46 e un contributo alla promozione
 dell’integrazione sociale e dell’indipendenza economica di tali persone; questa somma forfettaria per l’integrazione può essere subordinata al raggiungimento di obiettivi sociopolitici ed essere limitata a determinati gruppi di
 persone; il Consiglio federale ne determina l’ammontare;
 
@@ -2118,37 +2135,28 @@ b.
 
 per ogni rifugiato ammesso provvisoriamente, una somma forfettaria secondo gli articoli 88 capoverso 3 e 89 LAsi;
 
-c.46 per le persone la cui ammissione provvisoria è stata soppressa mediante
-decisione passata in giudicato, la somma forfettaria di cui all’articolo 88
-capoverso 4 LAsi, sempre che la stessa non sia già stata versata precedentemente.
-2 L’assunzione delle spese di partenza e il versamento di un aiuto al ritorno sono
-
-retti dagli articoli 92 e 93 LAsi.
-43
-44
-45
-46
-
-30
-
 RS 142.31
 RS 832.10
 RS 142.31
-Introdotta dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
 
 142.20
 
 Stranieri. LF
 
+c.47 per le persone la cui ammissione provvisoria è stata soppressa mediante
+decisione passata in giudicato, la somma forfettaria di cui all’articolo 88
+capoverso 4 LAsi, sempre che la stessa non sia già stata versata precedentemente.
+2 L’assunzione delle spese di partenza e il versamento di un aiuto al ritorno sono
+
+retti dagli articoli 92 e 93 LAsi.
 3 Le somme forfettarie di cui al capoverso 1 sono versate per un periodo massimo di
 
 sette anni dopo l’entrata in Svizzera.
-Art. 8847
+Art. 8848
 
 Contributo speciale
 
-Gli stranieri ammessi provvisoriamente sottostanno al contributo speciale e al prelevamento di valori patrimoniali secondo gli articoli 86 e 87 LAsi48. Sono applicabili
+Gli stranieri ammessi provvisoriamente sottostanno al contributo speciale e al prelevamento di valori patrimoniali secondo gli articoli 86 e 87 LAsi49. Sono applicabili
 le disposizioni del capitolo 5 sezione 2 e del capitolo 10 LAsi.
 
 Capitolo 12: Obblighi
@@ -2166,6 +2174,11 @@ Obbligo di collaborare
 Lo straniero e i terzi che partecipano a una procedura secondo la presente legge sono
 tenuti a collaborare all’accertamento dei fatti determinanti per l’applicazione della
 presente legge. In particolare devono:
+
+47
+48
+49
+
 a.
 
 fornire indicazioni corrette ed esaustive sugli elementi essenziali per la regolamentazione del soggiorno;
@@ -2180,6 +2193,18 @@ c.
 procurarsi documenti di legittimazione (art. 89) o collaborare a tal fine con
 le autorità.
 
+Introdotta dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
+(RU 2006 4745, 2007 5573; FF 2002 6087).
+RS 142.31
+
+31
+
+142.20
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 91
 
 Obbligo di diligenza del datore di lavoro e del destinatario di servizi
@@ -2193,21 +2218,8 @@ l’interessato è autorizzato a esercitare un’attività lucrativa in Svizzera
 carta di soggiorno o informandosi presso le autorità competenti, che il prestatore dei
 servizi è autorizzato a esercitare un’attività lucrativa in Svizzera.
 
-47
-48
-
-Nuovo testo giusta il n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen 2008
-(RU 2006 4745, 2007 5573; FF 2002 6087).
-RS 142.31
-
-31
-
-142.20
-
-Cittadinanza. Domicilio. Dimora
-
 Sezione 2: Obblighi delle imprese di trasporto
-Art. 9249
+Art. 9250
 
 Obbligo di diligenza e assistenza da parte delle autorità
 
@@ -2224,7 +2236,7 @@ imprese di trasporto aereo, stradale o di navigazione.
 aereo, stradale o di navigazione. Le modalità della cooperazione vanno disciplinate
 nell’autorizzazione d’esercizio o nell’ambito di un accordo stipulato con l’impresa
 dall’Ufficio federale.
-Art. 9350
+Art. 9351
 
 Obbligo di assistenza e copertura dei costi
 
@@ -2250,11 +2262,19 @@ questione parte o entra in Svizzera.
 
 dimostrare di aver adempiuto il proprio obbligo di diligenza è inoltre tenuta ad
 assumere:
-
-49
 50
+51
 
 32
+
+Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008
+(RU 2008 5405 art. 2 lett. a).
+Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008
+(RU 2008 5405 art. 2 lett. a).
+
+142.20
+
+Stranieri. LF
 
 a.
 
@@ -2270,24 +2290,15 @@ c.
 
 i costi del rinvio coatto.
 
-Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008
-(RU 2008 5405 art. 2 lett. a).
-Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008
-(RU 2008 5405 art. 2 lett. a).
-
-142.20
-
-Stranieri. LF
-
 4 Il capoverso 3 non si applica nel caso in cui la persona trasportata era autorizzata a
 
-entrare in Svizzera in virtù dell’articolo 22 LAsi51. Il Consiglio federale può prevedere ulteriori deroghe, in particolare in presenza di circostanze eccezionali quali
-guerre o calamità naturali.52
+entrare in Svizzera in virtù dell’articolo 22 LAsi52. Il Consiglio federale può prevedere ulteriori deroghe, in particolare in presenza di circostanze eccezionali quali
+guerre o calamità naturali.53
 5 Il Consiglio federale può stabilire una somma forfetaria basata sulle spese prevedibili.
 6 Si possono chiedere garanzie.
 
-Art. 9453
-Art. 9554
+Art. 9454
+Art. 9555
 
 Altre imprese di trasporto
 
@@ -2308,18 +2319,8 @@ dello straniero.
 un provvedimento si giustifica ma risulta inadeguato alle circostanze, alla
 persona interessata può essere rivolto un ammonimento con la comminazione di tale
 provvedimento.
-Art. 97
 
-Assistenza amministrativa e comunicazione di dati55
-
-1 Le autorità incaricate dell’esecuzione della presente legge collaborano nell’adem-
-
-pimento dei compiti loro assegnati. Esse forniscono le informazioni necessarie e, su
-richiesta, consentono la consultazione degli atti ufficiali.
-
-51
 52
-
 53
 
 54
@@ -2336,9 +2337,6 @@ degli accordi d’associazione alla normativa di Schengen e Dublino), con effett
 Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della
 trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino),
 in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-Per i dati relativi al lavoro nero fanno stato gli art. 11 e 12 della LF del 17 giu. 2005
-concernente i provvedimenti in materia di lotta contro il lavoro nero, in vigore dal
-1° gen. 2008 (RS 822.41).
 
 33
 
@@ -2346,6 +2344,14 @@ concernente i provvedimenti in materia di lotta contro il lavoro nero, in vigore
 
 Cittadinanza. Domicilio. Dimora
 
+Art. 97
+
+Assistenza amministrativa e comunicazione di dati56
+
+1 Le autorità incaricate dell’esecuzione della presente legge collaborano nell’adem-
+
+pimento dei compiti loro assegnati. Esse forniscono le informazioni necessarie e, su
+richiesta, consentono la consultazione degli atti ufficiali.
 2 Le altre autorità federali, cantonali e comunali sono tenute, su richiesta, a fornire
 
 alle autorità menzionate nel capoverso 1 i dati e le informazioni necessari per
@@ -2379,17 +2385,17 @@ riservati ad altre autorità federali o alle autorità cantonali.
 2 Il Consiglio federale disciplina l’entrata, la partenza, l’ammissione e il soggiorno
 
 delle persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2
-capoverso 2 della legge del 22 giugno 200756 sullo Stato ospite.57
+capoverso 2 della legge del 22 giugno 200757 sullo Stato ospite.58
 3 I Cantoni designano le autorità competenti per svolgere i compiti loro attribuiti.
 
-Art. 98a58
+Art. 98a59
 
-Coercizione di polizia e misure di polizia da parte
-delle autorità d’esecuzione
+Coercizione di polizia e misure di polizia
+da parte delle autorità d’esecuzione
 
 Le persone incaricate dell’esecuzione della presente legge possono applicare la
 coercizione di polizia e misure di polizia se il loro mandato lo richiede e per quanto i
-beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 200859 sulla
+beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 200860 sulla
 coercizione è applicabile.
 Art. 99
 
@@ -2398,15 +2404,18 @@ Procedura d’approvazione
 Il Consiglio federale determina i casi in cui i permessi di soggiorno di breve durata,
 di dimora e di domicilio nonché le decisioni preliminari delle autorità cantonali
 preposte al mercato del lavoro sono soggetti all’approvazione dell’Ufficio federale.
-Quest’ultimo può rifiutare l’approvazione o limitare la portata della decisione cantonale.
-
 56
+
 57
 58
 59
+60
 
 34
 
+Per i dati relativi al lavoro nero fanno stato gli art. 11 e 12 della LF del 17 giu. 2005
+concernente i provvedimenti in materia di lotta contro il lavoro nero, in vigore dal
+1° gen. 2008 (RS 822.41).
 RS 192.12
 Nuovo testo giusta l’art. 35 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
 1° gen. 2008 (RS 192.12).
@@ -2418,9 +2427,10 @@ RS 364
 
 Stranieri. LF
 
+Quest’ultimo può rifiutare l’approvazione o limitare la portata della decisione cantonale.
 Art. 100
 
-Trattati internazionali60
+Trattati internazionali61
 
 1 Il Consiglio federale promuove partenariati bilaterali e multilaterali con altri Stati
 
@@ -2428,7 +2438,7 @@ in materia di migrazioni. Può concludere accordi per rafforzare la cooperazione
 settore delle migrazioni nonché per ridurre le migrazioni illegali e le loro conseguenze negative.
 2 Il Consiglio federale può concludere con altri Stati o organizzazioni internazionali
 
-accordi su:61
+accordi su:62
 a.
 
 l’obbligo del visto e l’esecuzione del controllo al confine;
@@ -2463,15 +2473,13 @@ h.
 la condizione giuridica delle persone di cui all’articolo 98 capoverso 2.
 
 3 Negli accordi di riammissione e transito, il Consiglio federale può, nei limiti delle
+
 sue competenze, concedere o denegare prestazioni e vantaggi. Al riguardo tiene
 conto degli impegni internazionali, nonché del complesso delle relazioni della Svizzera con lo Stato estero interessato.
 4 I dipartimenti competenti possono concludere con autorità estere o con organizza-
 
-zioni internazionali convenzioni sull’applicazione tecnica di accordi di cui al capoverso 2.62
-5 Fino alla conclusione di un accordo di riammissione ai sensi del capoverso 2 lettera b, il Dipartimento federale di giustizia e polizia può, d’intesa con il Dipartimento federale degli affari esteri, concludere con le autorità estere competenti convenzioni che disciplinano questioni organizzative riguardanti il ritorno degli stranieri
-nel loro Paese d’origine nonché l’aiuto al ritorno e la reintegrazione.63
-
-60
+zioni internazionali convenzioni sull’applicazione tecnica di accordi di cui al capoverso 2.63
+5 Fino alla conclusione di un accordo di riammissione ai sensi del capoverso 2 lettera b, il Dipartimento federale di giustizia e polizia può, d’intesa con il Dipartimento federale degli affari esteri, concludere con le autorità estere competenti con-
 
 61
 
@@ -2488,9 +2496,6 @@ in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
 Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della
 trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino),
 in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione
-degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
 
 35
 
@@ -2498,8 +2503,11 @@ degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore 
 
 Cittadinanza. Domicilio. Dimora
 
+venzioni che disciplinano questioni organizzative riguardanti il ritorno degli stranieri
+nel loro Paese d’origine nonché l’aiuto al ritorno e la reintegrazione.64
+
 Capitolo 14: Protezione dei dati
-Art. 10164
+Art. 10165
 
 Trattamento dei dati
 
@@ -2527,7 +2535,7 @@ Sorveglianza dell’arrivo all’aeroporto
 
 1 L’arrivo di passeggeri all’aeroporto può essere sorvegliato mediante tecniche di
 
-individuazione. Le autorità competenti per il controllo al confine (art. 7 e 9) utilizzano i dati così ottenuti al fine di:65
+individuazione. Le autorità competenti per il controllo al confine (art. 7 e 9) utilizzano i dati così ottenuti al fine di:66
 a.
 
 risalire all’impresa di trasporto aereo e al luogo del decollo per le persone
@@ -2538,24 +2546,21 @@ b.
 procedere al confronto con i dati contenuti nei sistemi di ricerca di persone
 per tutti coloro che entrano in Svizzera.
 
-2 Le autorità competenti comunicano al SAP le eventuali minacce concrete per la
+2 Le autorità competenti comunicano al SIC le eventuali minacce concrete per la
 
-sicurezza interna o esterna del Paese constatate grazie alla sorveglianza. Esse possono trasmettere, oltre alla notificazione, anche i pertinenti dati.66
-3 I dati rilevati devono essere cancellati entro 30 giorni. Il Consiglio federale può
-
-prevedere che determinati dati siano conservati più a lungo se necessari per una
-procedura pendente di diritto penale, d’asilo o in materia di stranieri.
-4 La Confederazione può versare ai Cantoni in cui sono ubicati gli aeroporti inter-
-
-nazionali contributi ai costi di sorveglianza secondo il capoverso 1.
-
+sicurezza interna o esterna del Paese constatate grazie alla sorveglianza. Esse possono trasmettere, oltre alla notificazione, anche i pertinenti dati.67
 64
 
 65
+
 66
+67
 
 36
 
+Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione
+degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
 Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
@@ -2569,11 +2574,18 @@ e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 Stranieri. LF
 
+3 I dati rilevati devono essere cancellati entro 30 giorni. Il Consiglio federale può
+
+prevedere che determinati dati siano conservati più a lungo se necessari per una
+procedura pendente di diritto penale, d’asilo o in materia di stranieri.
+4 La Confederazione può versare ai Cantoni in cui sono ubicati gli aeroporti inter-
+
+nazionali contributi ai costi di sorveglianza secondo il capoverso 1.
 5 Il Consiglio federale disciplina le specificazioni che i sistemi di riconoscimento dei
 
 tratti del viso devono soddisfare, nonché i dettagli della procedura di sorveglianza e
-la comunicazione di informazioni al SAP.67
-Art. 10468
+la comunicazione di informazioni al SIC.68
+Art. 10469
 
 Obbligo di comunicazione delle imprese di trasporto aereo
 
@@ -2627,12 +2639,9 @@ trasporto aereo cancellano i dati di cui al capoverso 2.
 6 Il servizio designato dall’Ufficio federale trasmette i dati di cui al capoverso 2 alle
 
 autorità incaricate di effettuare i controlli al confine all’aeroporto. Cancella tali dati
-entro 24 ore dalla ricezione purché non siano indispensabili per svolgere una procedura di diritto penale, d’asilo o in materia di stranieri oppure, in forma anonima, per
-scopi statistici.
+entro 24 ore dalla ricezione purché non siano indispensabili per svolgere una proce68
 
-67
-
-68
+69
 
 Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
@@ -2647,6 +2656,8 @@ in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
 
 Cittadinanza. Domicilio. Dimora
 
+dura di diritto penale, d’asilo o in materia di stranieri oppure, in forma anonima, per
+scopi statistici.
 Art. 105
 
 Comunicazione di dati personali all’estero
@@ -2774,7 +2785,7 @@ g.
 
 indicazioni su procedimenti penali, se necessario nel caso concreto per assicurare la riammissione e per salvaguardare la sicurezza e l’ordine pubblici
 nello Stato d’origine e sempreché non ne risulti un pericolo per la persona
-interessata; l’articolo 2 della legge federale del 20 marzo 198169 sull’assistenza internazionale in materia penale si applica per analogia.
+interessata; l’articolo 2 della legge federale del 20 marzo 198170 sull’assistenza internazionale in materia penale si applica per analogia.
 
 3 Ai fini del transito di cittadini di Stati terzi, possono essere comunicati all’altro
 
@@ -2796,7 +2807,7 @@ indicazioni sulla regolamentazione del soggiorno e i visti accordati.
 dati possono essere utilizzati, eventuali provvedimenti di sicurezza e le autorità
 competenti.
 
-69
+70
 
 RS 351.1
 
@@ -2806,8 +2817,8 @@ RS 351.1
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 108 e 10970
-Art. 11071
+Art. 108 e 10971
+Art. 11072
 
 Sistema di fascicoli personali e di documentazione
 
@@ -2861,8 +2872,8 @@ visti di ritorno.
 5 L’Ufficio federale può rendere accessibili i dati da esso registrati secondo il capoverso 2 alle seguenti autorità o servizi, mediante procedura di richiamo, sempreché
 tali autorità o servizi ne abbisognino per l’adempimento dei loro compiti:
 
-70
 71
+72
 
 40
 
@@ -2891,7 +2902,7 @@ per la ricezione di notificazioni concernenti documenti di viaggio smarriti.
 
 6 Il Consiglio federale emana le disposizioni d’esecuzione.
 
-Capitolo 14bis:72 Protezione dei dati nell’ambito degli Accordi
+Capitolo 14bis:73 Protezione dei dati nell’ambito degli Accordi
 di associazione alla normativa di Schengen
 Art. 111a
 
@@ -2948,7 +2959,7 @@ Scambio di dati
 
 dati personali necessari per soddisfare l’obbligo di diligenza di cui all’articolo 92 e
 l’obbligo di assistenza di cui all’articolo 93.
-72
+73
 
 Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
 
@@ -3037,7 +3048,7 @@ Art. 111f
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dall’articolo 8 LPD73. Il detentore della collezione di dati
+Il diritto d’accesso è retto dall’articolo 8 LPD74. Il detentore della collezione di dati
 fornisce inoltre le informazioni di cui dispone sull’origine dei dati.
 Art. 111g
 
@@ -3045,7 +3056,7 @@ Rifiuto e limitazione del diritto d’accesso
 
 1 La restrizione dell’obbligo d’informare e del diritto d’accesso è retta dall’articolo 9
 
-capoversi 1, 2 e 4 LPD74.
+capoversi 1, 2 e 4 LPD75.
 2 Se è stata rifiutata, limitata o differita, l’informazione o la comunicazione delle
 
 informazioni oggetto del diritto d’accesso deve avvenire non appena sia cessato il
@@ -3055,9 +3066,9 @@ Art. 111h
 Ricorso dell’Incaricato della protezione dei dati
 
 L’Incaricato federale della protezione dei dati è legittimato a ricorrere contro le
-decisioni ai sensi dell’articolo 27 capoverso 5 LPD75 e contro le decisioni dell’autorità di ricorso.
+decisioni ai sensi dell’articolo 27 capoverso 5 LPD76 e contro le decisioni dell’autorità di ricorso.
 
-Capitolo 14ter:76 Eurodac
+Capitolo 14ter:77 Eurodac
 Art. 111i
 1 I posti di confine e le autorità di polizia dei Cantoni e dei Comuni rilevano senza
 indugio le impronte di tutte le dita agli stranieri di età superiore ai 14 anni che entrano illegalmente in Svizzera da uno Stato non vincolato a un accordo di associazione
@@ -3091,10 +3102,10 @@ superiore ai 14 anni che soggiornano illegalmente in Svizzera, al fine di verifi
 hanno già presentato una domanda d’asilo in un altro Stato vincolato da un accordo
 di associazione alla normativa di Dublino.
 
-73
 74
 75
 76
+77
 
 RS 235.1
 RS 235.1
@@ -3128,12 +3139,12 @@ c.
 
 ha ottenuto la cittadinanza di uno Stato vincolato da un accordo di associazione alla normativa di Dublino.
 
-6 Le procedure di cui ai capoversi 1–5 sono rette dagli articoli 102b–102g LAsi77.
+6 Le procedure di cui ai capoversi 1–5 sono rette dagli articoli 102b–102g LAsi78.
 
 Capitolo 15: Rimedi giuridici
 Art. 112
 
-…78
+…79
 
 1 La procedura delle autorità federali è retta dalle disposizioni generali sull’organiz-
 
@@ -3141,7 +3152,7 @@ zazione giudiziaria federale.
 2 Le disposizioni relative alla sospensione dei termini non si applicano alle proce-
 
 dure previste negli articoli 65 e 76 capoverso 1 lettera b numero 5.
-Art. 113 e 11479
+Art. 113 e 11480
 
 Capitolo 16: Disposizioni penali e sanzioni amministrative
 Art. 115
@@ -3153,10 +3164,10 @@ senza autorizzazione
 
 que:
 
-77
 78
-
 79
+
+80
 
 44
 
@@ -3337,7 +3348,7 @@ disposizioni d’esecuzione della presente legge.
 
 Stranieri. LF
 
-Art. 120a80
+Art. 120a81
 
 Violazione dell’obbligo di diligenza delle imprese di trasporto
 
@@ -3363,7 +3374,7 @@ l’impresa di trasporto è stata costretta a trasportare una persona;
 
 d.
 
-la persona trasportata era autorizzata a entrare in Svizzera in virtù dell’articolo 22 LAsi81;
+la persona trasportata era autorizzata a entrare in Svizzera in virtù dell’articolo 22 LAsi82;
 
 e.
 
@@ -3377,7 +3388,7 @@ coatto.
 4 Nella determinazione della multa è tenuto conto dell’esistenza di un accordo di
 
 cooperazione secondo l’articolo 92 capoverso 3.
-Art. 120b82
+Art. 120b83
 
 Violazione dell’obbligo di comunicazione delle imprese
 di trasporto aereo
@@ -3395,10 +3406,10 @@ tive ragionevoli e indispensabili per impedire una violazione dell’obbligo di 
 
 cooperazione secondo l’articolo 92 capoverso 3.
 
-80
-
 81
+
 82
+83
 
 Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione
 degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal
@@ -3411,7 +3422,7 @@ degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore 
 47
 
 142.20
-Art. 120c83
+Art. 120c84
 
 Cittadinanza. Domicilio. Dimora
 
@@ -3421,13 +3432,13 @@ imprese di trasporto
 1 La violazione dell’obbligo di diligenza (art. 120a) o dell’obbligo di comunicazione
 
 (art. 120b) è perseguita anche se commessa all’estero. È applicabile per analogia
-l’articolo 6 capoversi 3 e 4 del Codice penale84.
+l’articolo 6 capoversi 3 e 4 del Codice penale85.
 2 La rappresentanza dell’impresa di trasporto è retta dall’articolo 102a del Codice
 
 penale.
 3 L’azione penale si prescrive in sette anni, la pena in cinque anni.
 
-Art. 120d85
+Art. 120d86
 
 Perseguimento penale
 
@@ -3437,7 +3448,7 @@ Se un’infrazione è stata commessa in più Cantoni, la competenza spetta al Ca
 che per primo ha iniziato il perseguimento.
 2 L’Ufficio federale è competente per giudicare e perseguire in primo grado le infra-
 
-zioni giusta gli articoli 120a e 120b. La legge federale del 22 marzo 197486 sul
+zioni giusta gli articoli 120a e 120b. La legge federale del 22 marzo 197487 sul
 diritto penale amministrativo è applicabile in quanto la presente legge non contenga
 disposizioni divergenti.
 Art. 121
@@ -3461,12 +3472,12 @@ stesse sono presentate da un datore di lavoro che ha violato reiteratamente la p
 tunio, dalla malattia oppure dal viaggio di ritorno del lavoratore straniero non autorizzato a esercitare un’attività lucrativa sono a carico del datore di lavoro che lo ha
 assunto o che aveva l’intenzione di assumerlo.
 
-83
-
 84
-85
 
+85
 86
+
+87
 
 48
 
@@ -3525,25 +3536,25 @@ anche alle infrazioni commesse prima della sua entrata in vigore.
 5 L’articolo 107 vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.
 6 Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del
 
-20 giugno 200387 sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+20 giugno 200388 sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 
-87
+88
 
 RS 142.51
 
 49
 
 142.20
-Art. 126a88
+Art. 126a89
 
 Cittadinanza. Domicilio. Dimora
 
 Disposizioni transitorie relative alla modifica del 16 dicembre 2005
-della LAsi89
+della LAsi90
 
 1 Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005,
 sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo
-l’articolo 87 LAsi nel tenore del 26 giugno 199890, il conteggio intermedio o finale e
+l’articolo 87 LAsi nel tenore del 26 giugno 199891, il conteggio intermedio o finale e
 la liquidazione del saldo sono effettuati secondo il diritto previgente.
 2 Il Consiglio federale disciplina la procedura di conteggio, nonché l’entità e la dura-
 
@@ -3570,7 +3581,7 @@ federale ne stabilisce l’ammontare.
 6 Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del
 
 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del
-19 dicembre 200391, pendenti al momento dell’entrata in vigore della modifica della
+19 dicembre 200392, pendenti al momento dell’entrata in vigore della modifica della
 LAsi del 16 dicembre 2005, si applica il diritto previgente.
 7 Se l’ammissione provvisoria di uno straniero è stata soppressa prima dell’entrata in
 
@@ -3583,10 +3594,10 @@ Coordinamento con gli Accordi relativi alla normativa di Schengen
 
 Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normativa di
 Schengen i seguenti articoli della presente legge sono adattati come segue:
-88
 89
 90
 91
+92
 
 50
 
@@ -3600,7 +3611,7 @@ RU 2004 1633
 
 Stranieri. LF
 
-…92
+…93
 Art. 128
 
 Referendum ed entrata in vigore
@@ -3608,12 +3619,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:93 1° gennaio 2008
-Articoli 92–95 e 127: 12 dicembre 200894
+Data dell’entrata in vigore:94 1° gennaio 2008
+Articoli 92–95 e 127: 12 dicembre 200895
 
-92
 93
 94
+95
 
 Le modifiche sono inserite nel presente testo.
 DCF del 24 ott. 2007 (RU 2007 5487).
@@ -3625,39 +3636,39 @@ Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 195
+Allegato 196
 (art. 2 cpv. 4 e 64a cpv. 4)
 
 1. Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-95
+96
 
 a.
 
-Accordo del 26 ottobre 200496 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200497 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200497 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200498 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200498 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200499 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200599 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 2005100 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 2008100 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 2008101 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -3667,15 +3678,14 @@ dell’acquis di Schengen.
 Introdotto dal n. III cpv. 1 della LF del 13 giu. 2008 (Complementi nel quadro della
 trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino),
 in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-96
-RS 0.360.268.1
 97
-RS 0.360.268.10
+RS 0.362.31
 98
-RS 0.360.598.1
+RS 0.362.1
 99
-RS 0.360.314.1
-100 RS 0.360.514.1. Non ancora pubblicato.
+RS 0.362.32
+100 RS 0.362.33
+101 RS 0.362.311. Non ancora pubblicato.
 
 52
 
@@ -3686,32 +3696,32 @@ Stranieri. LF
 2. Accordi di associazione alla normativa di Dublino
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-101
 102
 103
 104
+105
 
 a.
 
-Accordo del 26 ottobre 2004101 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per
+Accordo del 26 ottobre 2004102 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per
 l’esame di una domanda di asilo presentata in uno degli Stati membri o in
 Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004102 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004103 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008103 tra la Confederazione Svizzera e la
+Protocollo del 28 febbraio 2008104 tra la Confederazione Svizzera e la
 Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una
 domanda di asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008104 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008105 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
@@ -3728,22 +3738,22 @@ RS 0.142.395.141. Non ancora pubblicato.
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 2105
+Allegato 2106
 (art. 125)
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 26 marzo 1931106 concernente la dimora e il domicilio degli
+La legge federale del 26 marzo 1931107 concernente la dimora e il domicilio degli
 stranieri è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Legge del 26 giugno 1998107 sull’asilo
+1. Legge del 26 giugno 1998108 sull’asilo
 Art. 43 cpv. 1bis
 …
 Art. 44 cpv. 2
 …
-Art. 60 cpv. 2108
+Art. 60 cpv. 2109
 …
 Art. 75 cpv. 1, secondo periodo
 …
@@ -3751,17 +3761,17 @@ Art. 76 cpv. 4
 …
 Art. 79
 …
-105
 106
+107
 
-Oriqinario allegato.
+Originario allegato.
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1,
 2007 359 all. n. 1]
-107 RS 142.31. Le modifiche qui apresso sono state inserite nel testo menzionato.
-108 Questa disp. ha ora un nuovo testo.
+108 RS 142.31. Le modifiche qui apresso sono inserite nel testo menzionato.
+109 Questa disp. ha ora un nuovo testo.
 
 54
 
@@ -3769,18 +3779,18 @@ all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 
 
 Stranieri. LF
 
-Art. 84109
+Art. 84110
 …
 Art. 107 cpv. 1
 …
-Art. 108a, rubrica e cpv. 2110
-Art. 109, rubrica e cpv. 3111
+Art. 108a, rubrica e cpv. 2111
+Art. 109, rubrica e cpv. 3112
 …
 …
-Art. 111 cpv. 2 lett. d112
+Art. 111 cpv. 2 lett. d113
 …
 
-2. Legge federale del 20 giugno 2003113 sul sistema d’informazione
+2. Legge federale del 20 giugno 2003114 sul sistema d’informazione
 per il settore degli stranieri e dell’asilo
 Art. 1 cpv. 2
 …
@@ -3793,11 +3803,11 @@ Art. 11 cpv. 1
 Art. 12 cpv. 1
 …
 
-109
 110
 111
 112
 113
+114
 
 Questa disp. ha ora un nuovo testo.
 Questa disp. è abrogata.
@@ -3814,11 +3824,11 @@ Cittadinanza. Domicilio. Dimora
 Art. 15
 …
 
-3.114 Legge del 17 giugno 2005115 sul Tribunale federale
+3.115 Legge del 17 giugno 2005116 sul Tribunale federale
 Art. 83 lett. c n. 5 e 6
 …
 
-4. Codice civile116
+4. Codice civile117
 Art. 97a
 …
 Art. 105 n. 4
@@ -3826,20 +3836,20 @@ Art. 105 n. 4
 Art. 109 cpv. 3
 …
 
-5. Legge del 18 giugno 2004117 sull’unione domestica registrata
+5. Legge del 18 giugno 2004118 sull’unione domestica registrata
 Art. 6 cpv. 2 e 3
 …
 Art. 9 cpv. 1 lett. c
 …
 
-114
+115
 
 Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-115 RS 173.110. La modifica qui apresso è inserita nel testo menzionato.
-116 RS 210. Le modifiche qui apresso sono inserite nel testo menzionato.
-117 RS 211.231. Le modifiche qui apresso sono inserite nel testo menzionato.
+116 RS 173.110. La modifica qui apresso è inserita nel testo menzionato.
+117 RS 210. Le modifiche qui apresso sono inserite nel testo menzionato.
+118 RS 211.231. Le modifiche qui apresso sono inserite nel testo menzionato.
 
 56
 
@@ -3847,22 +3857,22 @@ Stranieri. LF
 
 142.20
 
-6. Legge federale del 20 giugno 2003118 sull’inchiesta mascherata
+6. Legge federale del 20 giugno 2003119 sull’inchiesta mascherata
 Art. 4 cpv. 2 lett. h
 …
 
-7. Legge federale del 6 ottobre 2000119 sulla sorveglianza
+7. Legge federale del 6 ottobre 2000120 sulla sorveglianza
 della corrispondenza postale e del traffico delle telecomunicazioni
 Art. 3 cpv. 2 lett. g
 …
 
-8. Legge del 6 ottobre 1989120 sul collocamento
+8. Legge del 6 ottobre 1989121 sul collocamento
 Art. 21
 …
 
-118
 119
 120
+121
 
 RS 312.8. La modifica qui apresso è inserita nel testo menzionato.
 RS 780.1. La modifica qui apresso è inserita nel testo menzionato.
