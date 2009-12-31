@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/130735/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "pdf"
 ---
 
-Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2009 (en vigueur)
+Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 sur les Retraites Populaires
@@ -106,14 +106,14 @@ Chapitre III
 Gestion et contrôle
 
 Art. 11
-Rapport annuel et bilan technique 1
+Rapport annuel et bilan technique 1, 3
 1
 Les RP établissent chaque année le bilan technique de leurs opérations, ainsi qu'un rapport détaillé sur celles-ci, leur
 situation financière et la nature de leurs placements.
 2
 
-L'excédent ressortant du bilan technique, après alimentation des réserves nécessaires, est versé à un fonds de
-compensation.
+Un expert technique est chargé de contrôler le bilan technique annuel. Il établit un rapport qu'il adresse au Conseil d'Etat.
+
 3
 
 En cas de découvert du bilan technique, l'article 12, lettre g) s'applique. Le montant nécessaire est d'abord prélevé sur le
@@ -124,19 +124,56 @@ taux technique.
 En contrepartie du risque assumé selon l'alinéa 3 ci-dessus, les RP versent à l'Etat une contribution annuelle correspondant
 à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la réserve effective
 au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après consultation des RP.
-Art. 12
-Organisation et contrôle
+Art. 11a
+Mesures 3
 1
-Le Conseil d'Etat:
-a. fixe par voie réglementaire l'organisation et le contrôle des RP;
-b. ratifie les contrats-types et conditions générales mentionnés à l'article 6;
-c. approuve les tarifs, les bases techniques et les conditions appliquées aux opérations des RP et à leur bilan
-technique;
-d. approuve les traités de réassurance conclus par les RP;
-e. approuve la convention de collaboration mentionnée à l'article 8, alinéa 3;
-f. autorise les RP à se charger de la gérance d'institutions de pensions ou d'assurances au sens de l'article 9;
-g. met les RP en demeure, si leur situation financière se détériore et que les intérêts des assurés paraissent
-menacés, de prendre les mesures nécessaires.
+En cas de découvert du bilan technique :
+a.
+b.
+c.
+d.
+
+Les RP informent sans délai le Conseil d'Etat de la situation, proposent les mesures à prendre, et les échéances
+dans lesquelles elles seront prises.
+Le Conseil d'Etat demande aux RP de prendre les mesures nécessaires pour résorber le découvert dans un délai
+approprié.
+Le Conseil d'Etat instaure un suivi particulier tant que le découvert perdure.
+L'expert technique établit un rapport spécifique sur l'efficacité des mesures proposées.
+
+Art. 11b
+Garantie de l'Etat 3
+1
+Si l'expert technique constate que les RP ne peuvent faire face durablement à leurs engagements et que les intérêts des
+assurés paraissent menacés, l'Etat supporte l'intérêt du découvert à un taux supérieur de ¼ % au taux technique.
+2
+
+En contrepartie du risque assumé selon l'alinéa 1er ci-dessus, les RP versent à l'Etat une contribution annuelle
+correspondant à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la
+réserve effective au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après
+consultation des RP.
+Art. 12
+Organisation et contrôle 3
+1
+Le Conseil d'Etat :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+fixe par voie réglementaire l'organisation et le contrôle des RP ;
+ratifie les contrats-types et conditions générales mentionnés à l'article 6 ;
+approuve les tarifs, les bases techniques et les conditions appliquées aux opérations des RP et à leur bilan
+technique ;
+approuve les traités de réassurance conclus par les RP ;
+approuve la convention de collaboration mentionnée à l'article 8, alinéa 3 ;
+autorise les RP à se charger de la gérance d'institutions de pensions ou d'assurances au sens de l'article 9 ;
+désigne, sur préavis du conseil d'administration, l'expert technique chargé de contrôler le bilan technique,
+d'établir le rapport spécifique prévu à l'article11a, lettre d et de procéder à l'analyse prévue à l'article11b,
+alinéa1. Cet expert doit être agréé au sens de la LPP A.
+
 Art. 13
 Conseil d'administration
 1
@@ -150,6 +187,11 @@ ans. Les années passées au conseil d'administration par un conseiller d'Etat e
 
 Le conseil d'administration s'organise lui-même notamment en désignant son vice-président et son secrétaire. Ce dernier
 peut être pris en dehors des membres du conseil.
+
+Prévoyance professionnelle
+
+831.41
+
 Art. 14
 Compétences du Conseil d'administration
 1
@@ -181,11 +223,7 @@ Art. 16
 Restitution des prestations
 1
 Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO A.
-
-Prévoyance professionnelle
 2
-
-831.41
 
 Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
 
@@ -221,7 +259,7 @@ Tout assuré ou ayant droit peut déposer auprès des RP une réclamation contre
 obligations.
 2
 
-La loi sur la procédure administrative A est applicable.
+La loi sur la procédure administrative Aest applicable.
 
 3
 
@@ -234,7 +272,7 @@ L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal co
 d'administration portant sur leurs droits ou leurs obligations.
 2
 
-La loi sur la procédure administrative A est applicable.
+La loi sur la procédure administrative Aest applicable.
 
 Chapitre VI
 
@@ -244,6 +282,11 @@ Art. 22
 Abrogation
 1
 La présente loi remplace et abroge la loi du 22 novembre 1939 sur la Caisse cantonale vaudoise des retraites populaires.
+
+831.41
+
+L. Retraites populaires
+
 Art. 23
 Entrée en vigueur
 1
@@ -260,7 +303,7 @@ Tableau des modifications ( LRP )
 831.41
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 
 Loi sur les Retraites Populaires (LRP)
 du 26.09.1989
@@ -328,12 +371,48 @@ Art.
 Alinéa(s)
 1-2
 
+831.41-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Modification
 
+(RA/FAO 25/29.12.2009)
+
+historique
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 19.02.2010)
+
+bloc le 09.12.2009
+Actes liés
+Art.
+11
+11a
+11b
+12
+
+Alinéa(s)
+2
+
+1g
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Introduction
+Modification
+
+historique
+historique
 historique
 historique
 
@@ -350,6 +429,10 @@ du 26.09.1989
 Art. 5 lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS
 831.40)
+
+Art. 12 lien vers article
+Comm. A : Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel ( RSV
+172.45)
 
 Art. 14 lien vers article
 Comm. A : Règlement du 05.01.1990 d'organisation des Retraites Populaires ( RSV 831.41.2)
