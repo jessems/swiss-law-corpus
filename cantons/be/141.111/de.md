@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Abstimmungskreise"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/129048/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -33,36 +33,43 @@ die Gemeinden Uttigen und Kienersrüti (Amtsbezirk Seftigen) mit Sitz in Uttigen
 
 b
 
-die Gemeinden Kirchdorf, Jaberg und Noflen (Amtsbezirk Seftigen) mit Sitz in Kirchdorf,
+die Gemeinden Kirchdorf, Jaberg und Noflen (Verwaltungskreis Thun [Fassung vom 14. 10. 2009] )
+mit Sitz in Kirchdorf,
 
 c
 
-die Gemeinden Wald (BE) und Niedermuhlern (Amtsbezirk Seftigen) mit Sitz in Wald,
+die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis Thun [Fassung vom 14. 10.
+2009]) mit Sitz in Wald,
 
 d
 
-die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Amtsbezirk Fraubrunnen) mit Sitz
-in Wiggiswil,
+die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland
+[Fassung vom 14. 10. 2009] ) mit Sitz in Wiggiswil,
 
 e
 
-die Gemeinden Mötschwil und Rüti bei Lyssach (Amtsbezirk Burgdorf) mit Sitz in Mötschwil,
+die Gemeinden Mötschwil und Rüti bei Lyssach (Verwaltungskreis Emmental [Fassung vom 14.
+10. 2009]) mit Sitz in Mötschwil,
 
 f
 
-die Gemeinden Höchstetten und Hellsau (Amtsbezirk Burgdorf) mit Sitz in Höchstetten,
+die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental [Fassung vom 14. 10.
+2009]) mit Sitz in Höchstetten,
 
 g
 
-die Gemeinden Ersigen, Niederösch und Oberösch (Amtsbezirk Burgdorf) mit Sitz in Ersigen,
+die Gemeinden Ersigen, Niederösch und Oberösch (Verwaltungskreis Emmental [Fassung vom
+14. 10. 2009]) mit Sitz in Ersigen,
 
 h
 
-die Gemeinden Büren an der Aare und Meienried (Amtsbezirk Büren) mit Sitz in Büren,
+die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland [Fassung vom 14.
+10. 2009]) mit Sitz in Büren,
 
 i
 
-die Gemeinden Münchenwiler und Clavaleyres (Amtsbezirk Laupen) mit Sitz in Münchenwiler.
+die Gemeinden Münchenwiler und Clavaleyres (Verwaltungskreis Bern-Mittelland [Fassung vom
+14. 10. 2009]) mit Sitz in Münchenwiler.
 
 Art. 3
 Abstimmungskreis Eriz
@@ -73,13 +80,16 @@ Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 
 vom 16. März 1998 (GG [BSG 170.11]) bildet jede Einwohner- und jede gemischte Gemeinde einen
 eigenen Abstimmungskreis.
 Art. 5
+
 Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 Bern, 12. März 2008
-
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
 12.3.2008 V
 BAG 08–33, in Kraft am 1. 5. 2008
+Änderungen
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
