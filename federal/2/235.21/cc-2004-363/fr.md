@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordonnance du 7 juin 2004 relative au système d'information Ordipro du Département fédéral des affaires étrangères (O Ordipro)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Département fédéral des affaires étrangères
 235.21
 
 (O Ordipro)
-du 7 juin 2004 (Etat le 1er janvier 2009)
+du 7 juin 2004 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données
@@ -57,6 +57,7 @@ b.
 à l’établissement et à la gestion des différentes catégories de cartes de légitimation.
 
 2 Il comprend les fichiers du protocole et de la mission.
+3 Le département est habilité à mettre à jour l’annexe 1.
 
 RO 2004 2951
 1
@@ -64,8 +65,8 @@ RS 235.2
 2
 RS 192.12
 3
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte
-(RS 192.121).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur
+depuis le 1er janv. 2008 (RO 2007 6657).
 4
 RS 0.191.01
 5
@@ -76,8 +77,6 @@ RS 0.191.02
 235.21
 
 Protection des données
-
-3 Le département est habilité à mettre à jour l’annexe 1.
 
 Section 2
 
@@ -173,21 +172,24 @@ litiges, procédures pénales, civiles et administratives;
 v.6 numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
 sur l’assurance-vieillesse et survivants7 (numéro d’assuré AVS);
 w.8 lieu de naissance.
+
 6
 7
 8
 
 2
 
-Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
+Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6657).
 RS 831.10
-Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
-
-Système d'information Ordipro du DFAE
-
-Art. 3a9
+Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte en vigueur depuis
+le 1er janv. 2008 (RO 2007 6657).
 
 235.21
+
+O Ordipro
+
+Art. 3a9
 
 Saisie courante du numéro d’assuré AVS
 
@@ -247,7 +249,7 @@ l’Office fédéral de la police (fedpol);
 
 d.
 
-l’Office fédéral des migrations (ODM)12;
+le Secrétariat d’Etat aux migrations (SEM)12;
 
 e.
 
@@ -258,21 +260,23 @@ f.
 la Caisse cantonale de compensation de Genève;
 
 g.13 la Caisse de compensation de Berne;
-
 9
 10
 11
 12
+
 13
 
 Introduit par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.021).
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 831.101
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte
-(RS 192.121).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte (RS 192.121).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur
+depuis le 1er janv. 2008 (RO 2007 6657).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6657).
 
 3
 
@@ -280,7 +284,7 @@ Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôt
 
 Protection des données
 
-h.14 le Service d’analyse et de prévention.
+h.14 le Service de renseignement de la Confédération.
 3 Les services des automobiles et les offices de la circulation routière des cantons ont
 
 un droit d’accès limité au contrôle des véhicules et à la vérification de l’identité des
@@ -302,7 +306,7 @@ Les données sont régulièrement communiquées aux autorités et institutions p
 suivantes, afin qu’elles puissent s’acquitter de tâches légales:
 a.
 
-l’Office fédéral des migrations (ODM)15;
+le SEM;
 
 b.
 
@@ -320,8 +324,7 @@ e.
 
 les personnes fournissant des prestations qui, selon les accords de siège
 énumérés dans l’annexe 1, ne sont soumises ni à rémunération, ni à la TVA,
-ni aux droits de douane, aux personnes visées à l’art. 1, al. 2, en vue de
-contrôler si ces dernières y ont droit;
+ni aux droits de douane, aux personnes visées à l’art. 1, al. 2, en vue de contrôler si ces dernières y ont droit;
 
 f.
 
@@ -334,35 +337,34 @@ les autorités de la Confédération et des cantons chargées de percevoir la ta
 d’exemption de l’obligation de servir, uniquement pour les citoyens suisses
 âgés de 20 à 30 ans;
 
-h.16 les services chargés de tenir les registres des habitants;
-i.17 la CdC pour l’attribution et la communication du numéro d’assuré AVS.
+h.15 les services chargés de tenir les registres des habitants;
+i.16 la CdC pour l’attribution et la communication du numéro d’assuré AVS.
 Art. 8
 
 Communication des données à des personnes
 
 Les données visées à l’art. 3, let. a à i, m à q et s peuvent être communiquées à des
 personnes morales et physiques qui font état d’un besoin particulier.
+
 14
+
 15
 16
-17
 
 4
 
-Introduite par le ch. 11 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
-2009 (RO 2008 6305).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par le ch. 11 de l’annexe à l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle
+teneur selon le ch. II 11 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.021).
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.021).
-
-Système d'information Ordipro du DFAE
-
-Art. 9
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 
 235.21
+
+O Ordipro
+
+Art. 9
 
 Communication des données dans le cadre de l’entraide
 administrative
@@ -391,7 +393,7 @@ en justifiant de son identité, des renseignements sur les données la concernan
 3 La communication des renseignements demandés peut être refusée, restreinte ou
 
 différée, conformément à l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection
-des données18.
+des données17.
 Art. 11
 
 Droit de rectification
@@ -421,7 +423,7 @@ techniques conformes aux dispositions sur la protection des données.
 3 Tout traitement de données doit être protégé au moyen de profils d’utilisateurs
 
 individuels et de mots de passe.
-18
+17
 
 RS 235.1
 
@@ -481,9 +483,11 @@ données personnelles qu’ils ont traitées.
 
 6
 
-Système d'information Ordipro du DFAE
+235.21
 
-Section 519
+O Ordipro
+
+Section 518
 
 Dispositions finales
 
@@ -492,25 +496,23 @@ Art. 17a
 Dispositions transitoires relatives à la modification
 du 21 novembre 2007
 
-235.21
-
 Le numéro d’assuré AVS des personnes déjà enregistrées dans Ordipro à la date de
 la première attribution globale et de la communication du numéro d’assuré AVS est
-saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants20.
+saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants19.
 
-Section 621
+Section 620
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 
+18
 19
 20
-21
 
 Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.021).
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 831.101
 Anciennement section 5.
 
@@ -557,7 +559,7 @@ en Suisse (RS 0.192.122.42);
 
 8
 
-Système d'information Ordipro du DFAE
+O Ordipro
 
 235.21
 
@@ -594,12 +596,12 @@ déterminer le statut juridique du Centre en Suisse (RS 0.192.122.972.11).
 
 Protection des données
 
-Annexe 222
+Annexe 221
 (art. 5, al. 4)
 
 Matrice d’accès
 
-22
+21
 
 10
 
