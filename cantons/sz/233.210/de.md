@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.210"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/85944/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/85946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17485"
 format: "pdf"
 ---
@@ -266,7 +266,7 @@ Wegwerfen von Kleinabfällen (§ 20 StrG)
 Verrichten der Notdurft ausserhalb sanitärer
 Anlagen (§ 21 Abs. 1 StrG)
 
-50.—
+50.--
 
 Verunreinigung und Verunstaltung von
 Gebäuden und Anlagen (§ 21 Abs. 2 StrG)
@@ -346,24 +346,20 @@ zum Bundesgesetz über den Wald vom 21. Oktober 1998
 
 250.--
 
-Verstoss gegen die Pflanzenschutzvorschriften
-(§ 7 der Verordnung über den Schutz wildwachsender
-Pflanzen vom 29. Juni 1965 [PSV])18)
+2.3 18 Verstoss gegen das Artenschutzgebot (§ 9a Abs. 1 und 2
+i.V.m. § 26 der Verordnung über den Biotop- und
+Artenschutz sowie den ökologischenAusgleich vom
+24. September 1992 [BSV])
 
 50.--
 
-Verstoss gegen die Pilzschutzvorschriften
-(§ 5 der Verordnung über den Schutz der wild
-wachsenden Pilze vom 25. Februar 1977 i.V.m.
-§ 7 PSV)
+2.4 19 Organisiertes Pilzsammeln und Überschreiten der
+zulässigen Menge gesammelter Pilze bis um das
+Dreifache (§ 9b i.V.m.§ 26 BSV)
 
 100.--
 
 2.2
-
-2.3
-
-2.4
 
 3.
 
@@ -373,22 +369,22 @@ Kantonale Naturschutzgebiete
 
 Verstoss gegen das Lagerungs- oder Campierverbot
 (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum
-Schutze des Frauenwinkels vom 5. Mai 1980 [VSF]19;
+Schutze des Frauenwinkels vom 5. Mai 1980 [VSF]20;
 § 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze des Aahorns vom 5. Mai 1980 [VSA]20;
+Schutze des Aahorns vom 5. Mai 1980 [VSA]21;
 § 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze
-des Nuoler Riedes vom 5. Mai 1980 [VSN]21;
+des Nuoler Riedes vom 5. Mai 1980 [VSN]22;
 § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze der Bätzimatt vom 11. Oktober 1983 [VSB]22;
+Schutze der Bätzimatt vom 11. Oktober 1983 [VSB]23;
 § 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung
 zum Schutze der Gebiete Sägel und Schutt sowie des
-Lauerzersees vom 16. Dezember 1986 [VSS]23;
+Lauerzersees vom 16. Dezember 1986 [VSS]24;
 § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung
 betreffend die Moorlandschaft Rothenthurm
-vom 6. September 2007 [VMR]24; § 4 Bst. a i.V.m. § 21
+vom 6. September 2007 [VMR]25; § 4 Bst. a i.V.m. § 21
 der Verordnung zum Schutze der Gebiete Schwantenau,
 Roblosen, Breitried, Schützenried, Oberer Sihlsee und
-Allmig vom 29. August 1994 [VSR]25)
+Allmig vom 29. August 1994 [VSR]26)
 
 6
 
@@ -463,7 +459,7 @@ Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF;
 § 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB; § 6 Abs. 2
 i.V.m. § 14 Abs. 1 VSS)
 
-100.—
+100.--
 
 Verstoss gegen das Pflückverbot für Pflanzen, Pilze und
 Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF; § 6
@@ -472,9 +468,11 @@ i.V.m. § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1
 VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
 § 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR)
 
+50.--
+
 SRSZ 1.2.2010
 
-50.-7
+7
 
 233.210
 4.
@@ -486,7 +484,7 @@ Jagd
 Nichtmitführen des Jagdpatents oder der Gästekarte bei
 der Jagdausübung (§ 17 i.V.m. § 55 Abs. 1 Bst. a der
 Kantonalen Jagd- und Wildschutzverordnung vom
-20. Dezember 1989 [KJWV]26)
+20. Dezember 1989 [KJWV]27)
 
 50.--
 
@@ -562,7 +560,7 @@ Fischerei
 5.1
 
 Nichtmitführen des Fischereipatents oder der Gästekarte
-bei der Fischereiausübung (§ 19 der Kantonalen Fischereiverordnung vom 9. September 1976 [KFV]27 i.V.m. § 39
+bei der Fischereiausübung (§ 19 der Kantonalen Fischereiverordnung vom 9. September 1976 [KFV]28 i.V.m. § 39
 Abs. 1 KFV)
 
 8
@@ -618,11 +616,11 @@ Konkordate i.V.m. § 39 Abs. 1 KFV)
 Nicht oder nicht vorschriftsgemässes Führen der Fischereistatistik bei der Ausübung der Fischerei (§ 16 und
 § 20 Abs. 1 i.V.m. § 39 Abs. 1 KFV)
 
-50.—
+50.--
 
 1
 
-GS 22-60.
+GS 22-60 mit Änderung vom 18. November 2009 (BiotopschutzV, GS 22-81a).
 SRSZ 100.000.
 3
 SRSZ 220.100.
@@ -639,7 +637,8 @@ SRSZ 722.411; GS 15-107.
 9
 SRSZ 761.110; GS 18-1.
 10
-1. September 2009 (Abl 2009 1986).
+1. September 2009 (Abl 2009 1986). Änderung vom 18. November 2009 ist am 1. Januar
+2010 (Abl 2010 66) in Kraft getreten.
 11
 SRSZ 220.100.
 12
@@ -661,25 +660,28 @@ SRSZ 1.2.2010
 9
 
 233.210
+
 18
 
-SRSZ 721.110.
-SRSZ 722.111.
+Fassung vom 18. November 2009.
+Fassung vom 18. November 2009.
 20
-SRSZ 722.112.
+SRSZ 722.111.
 21
-SRSZ 722.113.
+SRSZ 722.112.
 22
-SRSZ 722.114.
+SRSZ 722.113.
 23
-SRSZ 722.211.
+SRSZ 722.114.
 24
-SRSZ 722.311.
+SRSZ 722.211.
 25
-SRSZ 722.313.
+SRSZ 722.311.
 26
-SRSZ 761.110.
+SRSZ 722.313.
 27
+SRSZ 761.110.
+28
 SRSZ 771.110.
 19
 
