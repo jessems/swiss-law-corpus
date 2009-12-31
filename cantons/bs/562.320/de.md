@@ -1,308 +1,412 @@
 ---
 jurisdiction: "BS"
 number: "562.320"
-title: "Verordnung betreffend die Märkte in Basel"
+title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/14519/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/14520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "pdf"
 ---
 
-Marktverordnung
+Messen und Märkte. V
 
 562.320
 
-Verordnung betreffend die Märkte in Basel
-Vom 8. Oktober 1929
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 153 des
-Polizeistrafgesetzes1), beschliesst was folgt:
-§ 1. In Basel werden folgende Märkte abgehalten:
-Für den Verkauf von Gemüse, Obst, Südfrüchten, Blumen, Eiern,
-Naturhonig, Käse usw., jedoch nicht für Brot- und Backwaren,
-jeden Werktag:
-a) in der Markthalle an der Viaduktstrasse für den Engros- und
-Migroshandel (in der Regel über 5 kg) nach den besonderen
-Vorschriften der Hallenordnung;
-2)
-b)2) Stadtmarkt:
-3)
-Auf dem Marktplatz für den Kleinverkauf täglich von 06.00 bis
-13.30 Uhr und Montag, Mittwoch und Freitag durchgehend bis
-19.00 Uhr.
-Die ausschliessliche Teilnahme am Markt zwischen 13.30 und
-19.00 Uhr ist nicht statthaft.
-Ausserhalb der Marktzeiten dürfen keine Bewilligungen zum
-Verkauf von Produkten auf dem Marktplatz erteilt werden,
-die nach dieser Verordnung zugelassen sind.
-Bei Inanspruchnahme des Marktplatzes durch Veranstaltungen übergeordneter Bedeutung kann der Markt aufgehoben
-werden.
-Bestimmungen bezüglich Marktablauf sind in der vom Sicherheitsdepartement3), gestützt auf die Verordnung über die
-Zuteilung von Standplätzen im Bereich Messen und Märkte,
-erlassenen Ausführungsvorschrift für den Stadtmarkt geregelt.
-Bestimmungen bezüglich Marktgebühren sind in der Gebührenverordnung für Standplätze im Bereich Messen und
-Märkte geregelt.
-Für allfällige amtliche Wägungen finden die in der Gebührenverordnung für die Markthalle Basel festgelegten Ansätze entsprechende Anwendung.
+Verordnung betreffend Messen und Märkte
+in der Stadt Basel
+Vom 16. Juni 2009
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 73 des
+Kantonalen Übertretungsstrafgesetzes1) und gestützt auf § 1 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und
+durch Private2), beschliesst:
 
-I.
-
+I. Allgemeine Bestimmungen
+Geltungsbereich
+§ 1. Diese Verordnung enthält ausführende Bestimmungen betreffend die in der Stadt Basel stattfindenden, von der zuständigen Behörde durchgeführten Messen und Märkte.
+2
+Ergänzende Vorschriften betreffend die Durchführung der einzelnen
+Veranstaltungen können von der zuständigen Behörde erlassen werden.
+Begriffe
+§ 2. Messen und Märkte im Sinne dieser Verordnung sind die darin
+aufgezählten regelmässig wiederkehrenden öffentlichen Veranstaltungen, an denen insbesondere Fliegende Bauten, Spiel- und Schiessgeschäfte, Handels- und Handwerksstände, Verpflegungs- und Süsswarenstände betrieben oder Waren und Lebensmittel ausserhalb von
+ständigen Verkaufsräumen feilgeboten werden.
+Zuständige Behörden
+§ 3. Zuständig für die Erteilung und den Entzug von Bewilligungen
+gemäss dieser Verordnung ist die Abteilung Aussenbeziehungen und
+Standortmarketing des Präsidialdepartements.
+2
+Zuständige Behörde für den Vollzug dieser Verordnung ist die Fachstelle Messen und Märkte der Abteilung Aussenbeziehungen und
+Standortmarketing des Präsidialdepartements. Vorbehalten bleiben
+abweichende besondere Bestimmungen.
+3
+Die für Messen und Märkte erforderlichen Plätze auf Allmend werden der Abteilung Aussenbeziehungen und Standortmarketing durch
+das Tiefbauamt des Bau- und Verkehrsdepartements zur Verfügung gestellt. Das Tiefbauamt bezeichnet die Rahmenbedingungen.
+4
+Für Allmendnutzungsbewilligungen ausserhalb der in dieser Verordnung und in den entsprechenden Vorschriften festgeschriebenen
+Markt- und Messezeiten ist das Tiefbauamt zuständig.
 1)
-
-Das Polizeistrafgesetz ist aufgehoben und ersetzt durch das Kantonale Übertretungsstrafgesetz vom 15. 6. 1978.
-§ 1 Ziff. I lit. b in der Fassung des RRB vom 17. 6. 2003 (wirksam seit 22. 6.
-2003).
-3)
-§ 1 Ziff. I lit. b: Umbenennung «Polizei- und Militärdepartement des Kantons
-Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
-RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 2)
+
+SG 253.100.
+SG 724.100.
 
 1
-1. 10. 2008 80
+1. 1. 2010 83
 
 562.320
 
 Handel / Märkte / Schaustellungen
 
-II.
-
-Für den Verkauf von Geflügel, Wildbret, Zicklein, Kaninchen
-usw. auf dem Andreasplatz am Freitag zu den gleichen Zeiten wie
-auf dem Marktplatz.
-Marktgebühren:
-Geflügel- und Wildbretstände per m2 und per ½ Tag . . . Fr. –.30
-Geflügel (zahmes und wildes)
-der kleine Gitterkorb . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. –.10
-der grosse Gitterkorb . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. –.20
-übrige Körbe und Garne . . . . . . . . . . . . . . . . . . . . . . . Fr. –.10
-Zicklein per Stück . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. –.10
-Hasen, Kaninchen per Stück . . . . . . . . . . . . . . . . . . . . . . Fr. –.10
-Rehe und sonstiges Grosswild per Stück . . . . . . . . . . . . Fr. –.20
-6)
-5)
-4)
-7)
-III.
-Für den Verkauf von Fischen, Krebsen usw. auf dem Fischmarkt4)
-und am Riehenring am Freitag zu den gleichen Zeiten wie auf
-dem Marktplatz. Das Sicherheitsdepartement5) kann den Verkauf
-von Fischen und Krebsen auf dem Fischmarkt6) auch am Dienstag
-gestatten. Während des Nasenstrichs dürfen mit besonderer Bewilligung des Sicherheitsdepartements7) Nasen an sämtlichen
-Werktagen auf dem Marktplatz verkauft werden.
-Marktgebühren:
-Verkaufsstände bzw. der Platz, den Stand und
-Körbe einnehmen, per m2 und per ½ Tag . . . . . . . . Fr. –.40
-Fische, Frösche, Froschschenkel usw.
-der kleine Züber oder Korb . . . . . . . . . . . . . . . . . . . Fr. –.10
-der grosse Züber oder Korb . . . . . . . . . . . . . . . . . . Fr. –.20
-8)
-IV. Für den Verkauf von Holz und Wellen am Riehenring und in der
-Umgebung der Heuwage an der Binningerstrasse.
-Marktgebühren: keine.
-Holzsetzergebühren:
-für Holz zu messen per Ster . . . . . . . . . . . . . . . . . . . . . Fr. –.50
-für einen Bruchteil . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. –.20
-Abweichungen von diesem Tarif im Interesse des Marktverkehrs
-dürfen nur in begründeten Fällen mit Bewilligung des Sicherheitsdepartements8) stattfinden.
-9) 9)
-V. Waaggebühren für das Tarieren leerer Fahrzeuge oder das Wägen
-beladener Fahrzeuge:
-Einzelfahrzeuge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 20.–
-Lastzüge (Motorwagen mit Anhänger oder Sattelschlepper) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.–
-Waagegebühren für das Wägen und Tarieren auf der gleichen
-Waage:
-Einzelfahrzeuge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-Lastzüge (Motorwagen mit Anhänger oder Sattelschlepper) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 60.–
-4)
-
-§ 1 Ziff. III: Gemäss RRB vom 23. 8. 1977 findet der Verkauf von Fischen auf
-dem Marktplatz statt.
-§ 1 Ziff. III: Siehe Fussnote 3.
-6)
-§ 1 Ziff. III: Siehe Fussnote 4
-7)
-§ 1 Ziff. III: Siehe Fussnote 3.
-8)
-§ 1 Ziff. IV: Siehe Fussnote 3.
-9)
-§ 1 Ziff. V in der Fassung des RRB vom 23. 4. 1985 (wirksam seit 28. 4. 1985).
-5)
+Bewilligungspflicht
+§ 4. Die Teilnahme an einer Veranstaltung im Sinn von § 2 untersteht
+der Bewilligungspflicht, sofern keine abweichenden Bestimmungen
+bestehen.
+Bewilligungsverfahren
+§ 5. Die Bewilligungsbehörde kann bei Vorliegen der in dieser Verordnung und in den entsprechenden Vorschriften festgelegten Kriterien eine Standbewilligung erteilen.
+2
+Die Bewilligungsbehörde kann zusätzlich zu den in dieser Verordnung enthaltenen Regeln der Standnutzung Auflagen in die Standbewilligung aufnehmen.
+3
+Wird die nachgesuchte Standbewilligung nicht erteilt, so teilt die Bewilligungsbehörde dies den Gesuchstellenden schriftlich mit, verbunden mit dem Hinweis, dass die Gesuchstellenden berechtigt sind, innert
+14 Tagen seit Zustellung dieser Mitteilung den Erlass einer begründeten und kostenpflichtigen Verfügung zu verlangen.
+Zuteilung der Standplätze
+§ 6. Die Anzahl der möglichen Bewilligungen richtet sich nach der
+Anzahl der zur Verfügung stehenden Standplätze.
+2
+Es besteht kein Anspruch auf Zuteilung eines Standplatzes oder
+eines bestimmten Standplatzes; auch nicht für Personen, denen früher
+eine Standplatzbewilligung erteilt worden ist.
+3
+Das zuständige Departement kann für die Basler Herbstmesse und
+den Basler Weihnachtsmarkt eine befristete Dauerbewilligung einführen (Stammbeschickung), für die ein Gebührenzuschlag von 20% erhoben wird. Das Nähere regelt ein Reglement.
+Auswahlverfahren
+§ 7. Liegen mehr Gesuche vor, als Standplätze zur Verfügung stehen,
+so findet ein Auswahlverfahren statt.
+2
+Als massgebliche Kriterien sind dabei in erster Linie zu beachten:
+a) die Attraktivität des Standes, insbesondere Angebot und Präsentation, unter Berücksichtigung des Charakters der Veranstaltung
+und des Publikumsbedürfnisses,
+b) das Rotationsprinzip: bei gleichwertigen Ständen hat regelmässig
+ein Wechsel stattzufinden, vorbehalten bleibt § 6 Abs. 3,
+c) das öffentliche Interesse an Ruhe, Ordnung und Sicherheit.
+3
+Abweichende Bestimmungen zu einzelnen Veranstaltungen bleiben
+vorbehalten.
 
 2
 
-Marktverordnung
+Messen und Märkte. V
 
 562.320
 
-Zur Feststellung des Nettogewichts von Wagenladungen sind das
-Tara- und das Bruttogewicht auf der gleichen Waage zu ermitteln.
-Das Vormerken des Taragewichts auf dem Waagschein ist nur gestattet, wenn es am gleichen Tage und auf der gleichen Waage
-festgestellt worden ist. Für alle Wägungen sind Waagscheine im
-Doppel auszustellen. Das Doppel des Waagscheins ist vom Waaginhaber während zehn Jahren aufzubewahren. Diese Vorschriften
-gelten für alle amtlichen Fuhrwerks- und Autowaagen.
-VI.10) Andere Basler Märkte:
-11)
-a) Der Verkauf von Weihnachtsbäumen wird auf geeigneten,
-vom Sicherheitsdepartement11) bezeichneten Plätzen vom
-1. bis am 24. Dezember durchgeführt. Bestimmungen bezüglich Marktablauf sind in der vom Sicherheitsdepartement11),
-gestützt auf die Verordnung über die Zuteilung von Standplätzen im Bereich Messen und Märkte, erlassenen Ausführungsvorschrift zum Verkauf von Weihnachtsbäumen auf Allmend
-und Parkanlagen in Basel geregelt. Bestimmungen bezüglich
-Marktgebühren sind in der Gebührenverordnung für Standplätze im Bereich Messen und Märkte geregelt.
-b) Der Weihnachtsmarkt wird grundsätzlich vom letzten Dienstag im November bis zum 23. Dezember auf dem Barfüsserplatz und dessen Umgebung durchgeführt. Bestimmungen bezüglich Marktablauf sind in der vom Sicherheitsdepartement11), gestützt auf die Verordnung über die Zuteilung von
-Standplätzen im Bereich Messen und Märkte, erlassenen Ausführungsvorschrift für den Basler Weihnachtsmarkt geregelt.
-Bestimmungen bezüglich Marktgebühren sind in der Gebührenverordnung für Standplätze im Bereich Messen und
-Märkte geregelt.
-c) Die Bestimmungen betreffend Durchführung der Basler Flohmärkte sind in der vom Sicherheitsdepartement11), gestützt auf
-die Verordnung über die Zuteilung von Standplätzen im Bereich Messen und Märkte, erlassenen Ausführungsvorschrift
-für die Basler Flohmärkte geregelt. Bestimmungen bezüglich
-Marktgebühren sind in der Gebührenverordnung für Standplätze im Bereich Messen und Märkte geregelt.
-d) Die Bestimmungen betreffend Durchführung des sogenannten «Barfimärt» (Neuwarenmarkt Barfüsserplatz) sind in der
-vom Sicherheitsdepartement11), gestützt auf die Verordnung
-über die Zuteilung von Standplätzen im Bereich Messen und
-Märkte, erlassenen Ausführungsvorschrift für den Barfimärt
-geregelt. Bestimmungen bezüglich Marktgebühren sind in der
-Gebührenverordnung für Standplätze im Bereich Messen und
-Märkte geregelt.
-
-10)
-11)
-
-§ 1 Ziff. VI in der Fassung des RRB vom 17. 6. 2003 (wirksam seit 22. 6. 2003).
-§ 1 Ziff. VI: Lit. a, b, c und d: Siehe Fussnote 3.
+Konsultativkommission
+§ 8. Die Vorsteherin oder der Vorsteher des Präsidialdepartements
+bestellt für die Standplatzzuteilung bei der Basler Herbstmesse und
+beim Basler Weihnachtsmarkt eine Konsultativkommission, in der
+mehrheitlich Mitglieder privater, messe- und marktneutraler Organisationen des Kantons Basel-Stadt Einsitz nehmen.
+2
+Die Vollzugsbehörde legt der Kommission die vorgesehene Zuteilung der Standplätze zur Begutachtung und zur Abgabe allfälliger
+Empfehlungen vor.
+Vorübergehende Aufhebung der Standplätze
+§ 9. Die für Messen und Märkte vorgesehenen Standplätze können
+vorübergehend für öffentliche Veranstaltungen von übergeordneter
+Bedeutung oder bei Vorliegen eines anderen vorrangigen öffentlichen
+Interesses in Anspruch genommen werden.
+2
+Die Vollzugsbehörde informiert die Betroffenen zum frühestmöglichen Zeitpunkt.
+3
+Die bereits entrichteten Gebühren werden anteilsmässig zurückerstattet.
+Dauerhafte Verlegung und Ausweitung von Veranstaltungen
+§ 10. Eine dauerhafte Verlegung einer Veranstaltung oder Teile
+davon auf andere, gleichwertige Areale beziehungsweise eine Ausweitung von Veranstaltungen auf weitere Areale kann vom Tiefbauamt bewilligt werden, wenn ein vorrangiges öffentliches Interesse dies erfordert. Besondere Bestimmungen bleiben vorbehalten.
+2
+Ein vorrangiges öffentliches Interesse besteht namentlich bei der
+Umsetzung von wichtigen öffentlichen Bau- und Verkehrsprojekten.
+Sicherheit und Hygiene
+§ 11. Die Standbetreiberinnen oder Standbetreiber haben für einen
+stets sicheren Betrieb besorgt zu sein.
+2
+Die Standbetreiberinnen und Standbetreiber haben eine der Natur
+des Standes entsprechende und genügende Betriebshaftpflichtversicherung abzuschliessen.
+3
+Wer Lebensmittel- und Verpflegungsstände betreibt, hat die von der
+Vollzugsbehörde erlassenen Vorschriften für die jeweilige Veranstaltung über die Hygiene zu beachten.
 
 3
-1. 10. 2008 80
+1. 1. 2010 83
 
 562.320
 
 Handel / Märkte / Schaustellungen
 
-12)
-
-VII. Die Fronfastenmärkte12) viermal jährlich auf dem für sie bestimmten Platz nach den geltenden besonderen Bestimmungen, und
-zwar am zweiten Donnerstag und Freitag nach den ersten und am
-Donnerstag und Freitag nach den übrigen drei Fronfasten.
-Marktgebühren: nach der dafür bestehenden besonderen Verordnung.
-VIII. Die Messe einmal jährlich vom Samstag vor dem 30. Oktober bis
-am dritten darauffolgenden Sonntag abends auf den hierfür bestimmten Plätzen gemäss besonderer Ordnung.
-Gebühren: nach der dafür bestehenden besonderen Verordnung.
-§ 1a.13) Besteht für einzelne in § 1 genannte Märkte kein Bedürfnis
-oder erweist sich ihre Abhaltung aus andern triftigen Gründen als untunlich, so kann der Regierungsrat ihre zeitweilige oder dauernde Aufhebung beschliessen.
-§ 2. Wenn einer der genannten Plätze für die Marktzwecke vorübergehend nicht verwendet werden kann, so wird das Sicherheitsdepartement14) einen andern Platz dafür anweisen. Zu einer bleibenden Verlegung ist die Zustimmung des Regierungsrates erforderlich. Die Erstellung einzelner Verkaufsstände auf andern als den oben aufgeführten
-Plätzen kann vom Sicherheitsdepartement14) bewilligt werden. Ohne
-polizeiliche Bewilligung darf kein anderer Markt oder stehender Verkauf auf öffentlichen Plätzen oder Strassen eröffnet werden.
-§ 3. Vor Beginn der festgesetzten Marktzeiten dürfen weder auf den
-Märkten noch auf öffentlichen Strassen und Plätzen Marktartikel verkauft werden.
-
-§ 4.15) Das Hausieren mit Marktgegenständen, worunter insbesondere verstanden sind: Gemüse, Obst, Südfrüchte, Eier, lebende Fische,
-Brennholz und Wellen, ist an Werktagen gestattet, und es bedarf hierfür keiner besonderen Bewilligung.
+Sicherheit bei fliegenden Bauten und Fahrgeschäften
+§ 12. Betreiberinnen oder Betreiber von Fahrgeschäften und Fliegenden Bauten haben mit dem Gesuch Sicherheitsnachweise von behördlich anerkannten Prüfungsstellen vorzulegen.
 2
-Die Hausierer sollen sich auf den Strassen und Plätzen nicht länger
-aufhalten, als zur Abgabe der verkauften Waren nötig ist, insofern sie
-nicht eine besondere polizeiliche Bewilligung hierzu erhalten haben.
-Dabei ist ihnen der Gebrauch von grösseren, den Verkehr hindernden
-Wagen untersagt.
+Die Betreiberinnen und Betreiber von Fahrgeschäften und Fliegenden Bauten haben eine Betriebshaftpflichtversicherung abzuschliessen, deren Deckungshöhe sich nach dem Gefährdungspotential der
+Anlage richtet.
 3
-Der Strassenverkauf hat in der Zeit vom 1. Oktober bis 31. März um
-6 Uhr abends und während der übrigen Jahreszeit um 7 Uhr abends aufzuhören. Während der Herbstmesse, in der Zeit vom 15. bis 31. Dezember und während der Mustermesse darf dieser Verkauf jedoch bis 8 Uhr
-abends stattfinden. Die Zufuhr von Milch, Rahm und dergleichen,
-sowie von Brot und Backwaren ist am Ostermontag, am Pfingstmontag,
-am 1. Mai und am Stephanstag bis 12.30 Uhr mittags gestattet.
-12)
+Die Betreiberinnen oder Betreiber von Fahrgeschäften und Fliegenden Bauten haben während der Veranstaltung zur Gewährleistung der
+Sicherheit des Publikums alle notwendigen Massnahmen zu treffen
+sowie ihre Fahrgeschäfte und Fliegenden Bauten laufend auf Mängel
+hin zu kontrollieren beziehungsweise kontrollieren zu lassen.
+Platzreinigung und Abfallbeseitigung
+§ 13. Alle Plätze sind geräumt und in gereinigtem Zustand zu hinterlassen. Abfälle müssen von der Standbetreiberin oder dem Standbetreiber gemäss den Vorschriften, die die Vollzugsbehörde für die jeweilige Veranstaltung erlässt, entsorgt werden.
+Gebühren
+§ 14. Die gestützt auf diese Verordnung zu erhebenden Gebühren
+werden in einer separaten Gebührenverordnung geregelt.
+2
+Wird die Bewilligungsgebühr nicht vorgängig in Rechnung gestellt,
+kann sie von der Vollzugsbehörde vor Ort einkassiert werden.
 
-Gemäss RRB vom 3. 3. 1936 wird von der Abhaltung der Fronfastenmärkte bis
-auf weiteres abgesehen.
-§ 1a eingefügt durch V vom 6. 2. 1954.
-14)
-§ 2: Siehe Fussnote 3.
-15)
-§ 4: Abs. 1 teilweise gestrichen durch V vom 16. 6. 1934; Abs. 3 in der Fassung
-derselben V.
-13)
+II. Besondere Bestimmungen (einzelne Veranstaltungen)
+1. Abschnitt: Basler Herbstmesse
+Begriff
+§ 15. Die Basler Herbstmesse ist eine traditionelle, im regionalen und
+nationalen Brauchtum verankerte, jährlich wiederkehrende öffentliche Veranstaltung, an der Fliegende Bauten, Spiel- und Schiessgeschäfte, Handels- und Handwerksstände, Verpflegungs- und Süsswarenstände betrieben und Waren und Lebensmittel ausserhalb von
+ständigen Verkaufsräumen feilgeboten werden. Sie richtet sich an die
+Basler Bevölkerung sowie die Besucherinnen und Besucher der Stadt
+Basel als Zielpublikum.
+2
+Die Standorte der Basler Herbstmesse sollen auf die Basler Innerstadt konzentriert werden.
+3
+Mit der Auswahl der Geschäfte, welche an der Basler Herbstmesse
+vertreten sind, soll unter Berücksichtigung des nationalen Charakters
+der Veranstaltung eine Attraktivitätssteigerung der Stadt Basel erreicht werden.
 
 4
 
-Marktverordnung
+Messen und Märkte. V
 
 562.320
 
-§ 5.16) Für den Verkauf von frischen Schwämmen ist die Verordnung
-vom 16. März 191217) massgebend.
-§ 6. Das Sicherheitsdepartement18) ist ermächtigt, allgemein oder für
-bestimmte Markt- und Hausierartikel das Anschreiben der Preise zu
-verlangen.
+Dauer
+§ 16. Die Basler Herbstmesse beginnt am Samstag vor dem 30. Oktober um 12.00 Uhr und endet am dritten darauf folgenden Sonntag. Auf
+dem Petersplatz und in seiner Umgebung dürfen Waren bis am Dienstag nach Schluss der Messe zum Verkauf angeboten werden.
+Messestandorte
+§ 17. Die zur Durchführung der Basler Herbstmesse vom Kanton zur
+Verfügung gestellten Örtlichkeiten sind der Petersplatz mit Bernoullistrasse, der Spalen- und Petersgraben, der Barfüsserplatz, der Münsterplatz, der Claraplatz, der Messeplatz und die Rosentalanlage sowie das
+Kasernenareal.
+Messezeiten
+§ 18. Die Messezeiten für die einzelnen Standorte werden in einer
+Vorschrift der Vollzugsbehörde festgehalten.
+2. Abschnitt: Basler Weihnachtsmarkt
+Begriff
+§ 19. Am Basler Weihnachtsmarkt werden Waren vertrieben, welche
+in einem direkten Zusammenhang zur Adventszeit und zum Weihnachtsfest stehen. Es soll vorweihnachtliche Stimmung verbreitet werden. Der Basler Weihnachtsmarkt ist ein wichtiger Bestandteil der Basler Weihnacht und auf die Basler Innenstadt ausgerichtet. Ziel der Basler Weihnacht und damit des Basler Weihnachtsmarktes ist es, der Bevölkerung sowie den Besucherinnen und Besuchern der Stadt Basel
+während der Vorweihnachtszeit eine besonders attraktive Innerstadt
+zu bieten.
 2
-Die Verkäufer sind verpflichtet, die von ihnen feilgehaltene Ware auf
-Angebot jedem Käufer zu dem angeschriebenen Preise abzugeben, soweit das Verkaufsverbot nicht entgegensteht. Verkaufte Waren sind
-möglichst rasch vom Markte wegzunehmen oder dem Marktaufseher
-als verkauft zu melden.
-§ 7. Die Marktpolizei wird durch Angestellte des Sicherheitsdepartements19) gehandhabt. Die Angestellten des Sicherheitsdepartements19)
-sorgen für zweckmässige Einteilung und Anordnung der verschiedenen Märkte. Sie weisen den Verkäufern die Plätze an, stellen die nötigen Bänke auf, sorgen für Einhaltung der Ordnung und ziehen die im
-nachstehenden Tarif20) vorgesehenen Gebühren ein. Für jede bezahlte
-Gebühr ist dem Verkäufer eine Bescheinigung auszustellen. Die Polizeiangestellten haben darauf zu achten, dass keine gesundheitsgefährlichen Gegenstände und keine verdorbenen Nahrungsmittel auf den
-Märkten und von den Hausierern feilgehalten werden, und haben im
-Falle, wo solche gefunden werden, deren Verkauf zu verhindern, bis die
-Beamten des Sanitätsdepartements darüber entschieden haben werden. Ferner haben sie darauf zu achten, dass unreifes Obst nur unter
-der durch Art. 185 der eidgenössischen Lebensmittelverordnung vom
-1. März 1995 vorgeschriebenen Bezeichnung «Einmachobst» oder
-«Kochobst» zum Verkauf gelangt.21)
-§ 8. Die Polizeiangestellten sollen darauf sehen, dass auf den Märkten und von den Hausierern gesetzlich geeichte Masse, Gewichte und
-Waagen gebraucht und dass keine betrügerischen Übervorteilungen
-beim Messen und Wägen vorkommen.
+Zur Ergänzung des Marktgeschehens werden Verpflegungsstände
+bewilligt.
+Dekorationspflicht
+§ 20. Die Marktstände müssen der Adventszeit entsprechend gestaltet und geschmückt sein.
+Marktstandort
+§ 21.3) Der Basler Weihnachtsmarkt findet auf dem Barfüsserplatz
+statt.
 2
-Das Sicherheitsdepartement22) kann Inhabern geeigneter Waagen
-die Ermächtigung zur Vornahme amtlicher Wägungen erteilen. Für
-alle amtlichen Wägungen sind die Gebühren gemäss § 1 Ziff. V zu entrichten.23)
-3
-Nur auf den vom Sicherheitsdepartement24) zugelassenen Waagen
-darf um Lohn gewogen werden.
+Das zuständige Departement kann zudem den Theaterplatz und/
+oder den Münsterplatz zur Verfügung stellen.
 
-16)
+3)
 
-§ 5: Früherer Abs. 1 gestrichen durch V vom 16. 6. 1934.
-Die V vom 16. 3. 1912 ist aufgehoben. Massgebend ist jetzt die VV zum BG
-über Lebensmittel und Gebrauchsgegenstände vom 8. 7. 2008 (SG 351.100).
-18)
-§ 6 Abs. 1: Siehe Fussnote 3.
-19)
-§ 7: Siehe Fussnote 3.
-20)
-Tarif siehe § 1.
-21)
-§ 7 letzter Satz in der Fassung von § 13 Ziff. 5 der VV zum BG über Lebensmittel und Gebrauchsgegenstände vom 12. 3. 1996.
-22)
-§ 8 Abs. 2: Siehe Fussnote 3.
-23)
-§ 8 Abs. 2 in der Fassung der V vom 23. 4. 1974.
-24)
-§ 8 Abs. 3: Siehe Fussnote 3.
-17)
+§ 21 in der Fassung des RRB vom 2. 2. 2010 (wirksam seit 1. 1. 2010).
 
 5
-1. 10. 2008 80
+1. 1. 2010 83
 
 562.320
 
 Handel / Märkte / Schaustellungen
 
-§ 9. Das Messen von Brennholz um Lohn steht nur den hierfür ernannten Holzmessern zu gegen die für sie im Gebührentarif enthaltene
-Entschädigung.
-§ 10. Wer sich den Anordnungen der Polizei auf den Märkten und
-beim Hausieren nicht fügt, kann sofort vom Markt und von den öffentlichen Strassen und Plätzen weggewiesen und muss verzeigt werden.
-§ 11. Zuwiderhandlungen gegen diese Verordnung unterliegen den
-Strafbestimmungen des § 153 des Polizeistrafgesetzes.25) Überdies kann
-den Fehlbaren vom Sicherheitsdepartement26) der Kauf oder Verkauf
-auf den Märkten und das Hausieren verboten werden.
-Übergangsbestimmungen
-Diese Verordnung ist zu publizieren; sie tritt auf den 15. Oktober
-1929 in Wirksamkeit.
-Die Verordnung betreffend die Märkte in Basel vom 18. Mai 1921,
-sowie die Verordnung betreffend die Waaggebühren vom 21. September 1920 in der Fassung vom 27. Februar 1925 werden dadurch aufgehoben.
-
-25)
-
-Das Polizeistrafgesetz ist aufgehoben. Siehe jetzt § 73 des Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978.
-26)
-§ 11: Siehe Fussnoe 3.
+Dauer
+§ 22. Der Basler Weihnachtsmarkt beginnt jeweils am Donnerstag
+vor dem letzten Samstag im November und dauert bis zum 23. Dezember.
+Marktzeiten
+§ 23. Die Stände müssen von Montag bis Sonntag von 11.00–20.00
+Uhr geöffnet sein.
+2
+Die Stände können ihren Betrieb bereits um 7.30 Uhr aufnehmen
+und bis spätestens 21.00 Uhr fortsetzen.
+3
+Am ersten Tag des Weihnachtsmarktes muss jeder Stand um 11.00
+Uhr geöffnet werden, am letzten Tag müssen alle Stände um 20.00 Uhr
+schliessen.
+4
+Allfällige kurzfristige Änderungen der Marktzeiten durch die Vollzugsbehörde bleiben vorbehalten.
+3. Abschnitt: Basler Stadtmarkt
+Begriff
+§ 24. Am Basler Stadtmarkt werden Frischwaren zum Verkauf angeboten.
+2
+Verpflegungseinheiten können zur Ergänzung des Angebots bewilligt werden.
+3
+Der Verkauf von weiteren Marktwaren kann in Einzelfällen bewilligt
+werden.
+Marktstandort
+§ 25. Der Basler Stadtmarkt findet ganzjährig auf dem Marktplatz
+statt.
+Marktzeiten
+§ 26. Es gelten folgende Marktzeiten:
+a) Montag, Mittwoch, Freitag: 6.00–19.00 Uhr
+b) Dienstag, Donnerstag: 6.00–13.30 Uhr
+c) Samstag: 6.00–13.30 Uhr; zweiter und letzter Samstag im Monat:
+6.00–18.00 Uhr.
+2
+Vor und während Feiertagen sowie bei übergeordneten Anlässen gelten die von der Vollzugsbehörde festgelegten Marktzeiten. Diese sind
+rechtzeitig zu kommunizieren.
+3
+Die Teilnahme am Markt ausschliesslich am Nachmittag, d.h. nur zu
+einem Zeitpunkt zwischen 13.30 und 19.00 Uhr, ist nicht erlaubt.
 
 6
+
+Messen und Märkte. V
+
+562.320
+
+Stammplatz
+§ 27. Die Bewilligung zum Betrieb eines Standes auf dem Basler
+Stadtmarkt ist auf ein Jahr befristet.
+2
+Die Bewilligung wird automatisch um ein Jahr verlängert, sofern sie
+nicht von der Standbetreiberin beziehungsweise dem Standbetreiber
+oder der Bewilligungsbehörde mindestens zwei Monate vor Ablauf der
+Bewilligung gekündigt wird.
+4. Abschnitt: Neuwarenmarkt
+Begriff
+§ 28. Am Neuwarenmarkt werden neue Waren zum Verkauf angeboten.
+2
+In Ergänzung zum Angebot können Lebensmittel- und Verpflegungsstände bewilligt werden.
+Marktstandort
+§ 29. Der Neuwarenmarkt wird auf dem Barfüsserplatz durchgeführt.
+Marktzeiten
+§ 30. Der Neuwarenmarkt findet vom ersten Donnerstag im Januar
+bis drittletzten Donnerstag im Oktober grundsätzlich jeden Donnerstag jeweils von 7.00–20.00 Uhr statt.
+Stammplatz
+§ 31. Die Bewilligungsbehörde (§ 3 Abs. 1) kann einen Stammplatz
+bewilligen, sofern an mindestens drei Vierteln aller Markttage des Vorjahres ein Stand betrieben wurde.
+2
+Die Bewilligung für einen Stammplatz ist ein Jahr gültig.
+5. Abschnitt: Flohmärkte
+Begriff
+§ 32. Am Flohmarkt wird mit alten sowie gebrauchten Waren jeglicher Art gehandelt.
+2
+In Ergänzung zum Angebot können einzelne Verpflegungsstände bewilligt werden.
+Marktstandorte
+§ 33. Flohmärkte werden auf dem Barfüsserplatz und dem Petersplatz durchgeführt.
+
+7
+1. 1. 2010 83
+
+562.320
+
+Handel / Märkte / Schaustellungen
+
+Marktzeiten
+§ 34. Es gelten folgende Marktzeiten:
+a) Barfüsserplatz: vom zweiten Mittwoch im Januar bis zum zweiten
+Mittwoch im Oktober jeweils am zweiten und vierten Mittwoch
+eines jeden Monats von 6.30–19.00 Uhr.
+b) Petersplatz: in der Zeit vom ersten Samstag im Januar bis zum ersten oder zweiten Samstag im Oktober sowie ab dem vierten Samstag im November bis am Samstag vor der Weihnachtswoche
+grundsätzlich jeden Samstag von 7.30–16.00 Uhr.
+2
+Allfällige kurzfristige Änderungen der Marktzeiten bleiben vorbehalten.
+Platzzuteilung
+§ 35. Die Zuteilung der Standplätze, Verpflegungsstände ausgenommen, erfolgt gemäss Eingang der Anmeldungen.
+2
+Die Bewilligungsbehörde (§ 3 Abs. 1) kann einen Stammplatz bewilligen, sofern an mindestens drei Vierteln aller Markttage des Vorjahres
+ein Stand betrieben wurde.
+3
+Die Bewilligung für einen Stammplatz ist ein Jahr gültig.
+4
+Betreiberinnen und Betreiber von Verpflegungsständen benötigen
+eine Bewilligung.
+6. Abschnitt: Quartiermärkte
+Begriff
+§ 36. An einem Quartiermarkt werden Frischwaren und neue Waren
+feilgeboten. Verpflegungsstände können zur Ergänzung des Angebots
+bewilligt werden.
+2
+Die Durchführung von Quartiermärkten wird auf Anfrage von Anspruchsgruppen des jeweiligen Quartiers geprüft und realisiert.
+Marktstandorte
+§ 37. Quartiermärkte werden auf geeigneten, von der Bewilligungsbehörde in Absprache mit dem Tiefbauamt bezeichneten Plätzen
+durchgeführt.
+7. Abschnitt: Weihnachtsbaummarkt
+Begriff
+§ 38. Am Weihnachtsbaummarkt werden ausschliesslich Weihnachtsbäume zum Verkauf angeboten.
+Marktzeiten
+§ 39. Der Weihnachtsbaummarkt findet jeweils vom 1. bis zum
+24. Dezember während der regulären Ladenöffnungszeiten statt.
+
+8
+
+Messen und Märkte. V
+
+562.320
+
+Marktstandorte
+§ 40. Der Verkauf von Weihnachtsbäumen wird auf geeigneten, von
+der Bewilligungsbehörde in Absprache mit dem Tiefbauamt bezeichneten Plätzen durchgeführt.
+8. Abschnitt: Zirkusse
+Begriff
+§ 41. Mit einer Zirkusbewilligung räumt die Bewilligungsbehörde
+das Recht ein, auf bestimmten Plätzen zirzensische Vorstellungen darzubieten.
+Standort
+§ 42. Die von der Bewilligungsbehörde bewilligten Zirkusse spielen
+auf der Rosentalanlage.
+
+III. Weitere Bestimmungen
+Administrative Massnahmen
+§ 43. Die Abteilung Aussenbeziehungen und Standortmarketing ist
+befugt, gegen Personen, die dieser Verordnung oder darauf gestützten
+ergänzenden Vorschriften (§ 1 Abs. 2) zuwiderhandeln, administrative
+Massnahmen zu ergreifen oder ihnen die Bewilligung zu entziehen.
+2
+Die Bewilligung kann nach Mahnung und Gewährung des rechtlichen Gehörs insbesondere in folgenden Fällen durch Verfügung entzogen werden:
+a) Wenn die Voraussetzungen für die Erteilung nicht mehr bestehen
+oder Tatsachen bekannt werden, aufgrund derer die Bewilligung
+hätte verweigert werden müssen;
+b) Wenn die Betriebsführung zu Beanstandungen Anlass gibt;
+c) Wenn die Gebühren nicht fristgerecht entrichtet werden;
+d) Wenn den Weisungen der Fachstelle Messen und Märkte oder der
+Kantonspolizei nicht Folge geleistet wird;
+e) Wenn von der Bewilligung kein oder nicht gemäss den Vorgaben
+Gebrauch gemacht wird;
+f) Wenn die in der Bewilligung festgelegten Bedingungen beziehungsweise Auflagen nicht befolgt werden.
+3
+Bei schwerwiegenden Verstössen oder wenn Gefahr in Verzug ist,
+kann der Stand überdies sofort und entschädigungslos geschlossen werden.
+4
+Die Behebung der Beanstandung vermittelt keinen Anspruch auf
+Neuerteilung der Bewilligung.
+5
+Als administrative Massnahme kann auch eine gebührenpflichtige
+Verwarnung ausgesprochen werden.
+9
+
+1. 1. 2010 83
+
+562.320
+
+Handel / Märkte / Schaustellungen
+
+Strafrechtliche Massnahmen
+§ 44. Die Abteilung Aussenbeziehungen und Standortmarketing ist
+ermächtigt, bei Verstössen gegen diese Verordnung oder den entsprechenden Vorschriften im Sinne der massgeblichen Bestimmungen zu
+verzeigen.
+Rechtspflege
+§ 45. Das Rechtsmittelverfahren gegen auf diese Verordnung gestützte Verfügungen oder Entscheide richtet sich nach den Vorschriften des Gesetzes über die Organisation des Regierungsrates und der
+Verwaltung des Kantons Basel-Stadt.
+
+IV. Schlussbestimmungen
+Aufhebung bisherigen Rechts
+§ 46. Auf den Zeitpunkt des Wirksamwerdens dieser Verordnung
+werden folgende Verordnungen aufgehoben:
+a) Mess- und Fronfastenmarktordnung für die Stadt Basel vom
+8. Januar 1921,
+b) Verordnung betreffend die Märkte in Basel vom 8. Oktober 1929,
+c) Verordnung über die Zuteilung von Standplätzen im Bereich
+Messen und Märkte vom 28. März 2000.
+Wirksamkeit
+§ 47. Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2010
+wirksam.
+
+10
