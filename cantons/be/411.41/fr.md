@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118278/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ vu les articles 108 et 123, 2e alinéa de la Constitution cantonale [RSB 101.1] 
 de la loi du 6 mai 1945 sur l'organisation des cultes [RSB 410.11],
 sur proposition du Conseil-exécutif,
 arrête:
-Art. 1 [Teneur du 5. 8. 2008]
+Art. 1
 L'Eglise nationale catholique chrétienne comprend, dans le canton de Berne, les paroisses de Berne,
 Bienne, St-Imier et Thoune qui couvrent les territoires suivants:
-Paroisse de Berne
+Paroisse de Berne [Teneur du 5. 8. 2008]
 Les districts de Berne, Aarwangen, Berthoud, Fraubrunnen, Laupen, Schwarzenbourg, Signau,
 Trachselwald, Wangen, ainsi que les communes de Allmendingen bei Bern, Arni, Biglen, Bowil,
 Freimettigen, Grosshöchstetten, Häutligen, Konolfingen, Landiswil, Mirchel, Münsingen, Niederhünigen,
@@ -35,9 +35,9 @@ Paroisse de Bienne
 Les districts de Bienne, Aarberg, Büren, Cerlier, La Neuveville et Nidau.
 Paroisse de St-Imier
 Les districts de Courtelary et Moutier.
-Paroisse de Thoune
+Paroisse de Thoune [Teneur du 5. 8. 2008]
 Les districts de Thoune, du Bas-Simmental, de Frutigen, de Gessenay, du Haut-Simmental, d'Interlaken,
-de l'Oberhasli, ainsi que les communes de Aeschlen, Bleiken, Brenzikofen, Herbligen, Kiesen, Linden,
+de l'Oberhasli, ainsi que les communes de Bleiken, Brenzikofen, Herbligen, Kiesen, Linden,
 Oberdiessbach, Oppligen et Wichtrach du district de Konolfingen et Burgistein, Gurzelen, Jaberg,
 Kienersrüti, Kirchdorf, Noflen, Seftigen, Uttigen et Wattenwil du district de Seftigen.
 Art. 2
@@ -64,7 +64,10 @@ le vice-chancelier: Krähenbühl
 Appendice
 16.1.1996 AGC
 ROB 96-27; en vigueur dès le 1. 7. 1996
-Modification
+Modifications
 5.8.2008 AGC
 ROB 08–105 (ch. 4); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
 Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
+5.8.2008 AGC
+ROB 08–104 (ch. 5); AGC concernant la fusion des communes municipales de Aeschlen et de
+Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
