@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/55627/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/55630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ G IX 315
 
 Änderungen
 
-Tabelle (34KB)
+Tabelle (65KB)
 
 Rechtstext
 
@@ -178,15 +178,13 @@ Kantonsblatt
 Jahrgang
 Seite
 
+K 1969 562
+
 Gesetzessammlung
 Band/Jahrgang
 Seite
 
-K 1969 562
-
 G XVII 502
-
-1
 
 Geänderte Stellen
 
@@ -368,6 +366,8 @@ Titel vor § 342; §§ 343,
 342ter, 342quater
 § 78
 
+geändert
+
 22. 11. 93
 
 K 1993 2900
@@ -410,23 +410,24 @@ Zivilgesetzbuches
 Gesetz über die
 Zivilprozessordnung (ZPO)
 
-Organisationsgesetz
-Änderung
-
 27. 6. 94
 
 K 1994 2001
 
 eingefügt
-geändert
 
 geändert
+
+Organisationsgesetz
+Änderung
 
 13. 3. 95
 
 K 1995 739
 
 G 1995 263
+
+geändert
 
 25. 6. 96
 
@@ -440,6 +441,14 @@ G 1996 173
 
 geändert
 eingefügt
+
+EG zum BG über
+Schuldbetreibung
+und Konkurs
+Änderung
+Änderung
+Änderung
+EGZGB
 
 22. 10. 96
 
@@ -513,31 +522,26 @@ geändert
 geändert
 geändert
 
-EG zum BG über
-Schuldbetreibung
-und Konkurs
-Änderung
-Änderung
-Änderung
-EGZGB
-
-2
-
-geändert
-
 34.
+35.
+36.
+37.
+38.
+39.
+40.
+41.
+42.
+
+43.
+44.
+45.
+46.
+47.
 
 G über die Vereini- 3. 5. 04
 K 2004 1197
 G 2004 341
 gung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
-
-§ 30
-
-geändert
-
-35.
-
 G über die Vereini- 3. 5. 04
 K 2004 1201
 G 2004 345
@@ -571,6 +575,31 @@ gung der Einwohnergemeinden Ettiswil und Kottwil
 K 2005 1104
 G 2005 205
 
+G über die Vereini- 15. 5. 06
+K 2006 1165
+G 2006 225
+gung der Einwohnergemeinden Hohenrain und Lieli
+Änderung
+10. 9. 07
+K 2007 2468
+G 2007 342
+G über die Vereini- 3. 12. 07
+K 2007 3408
+G 2008 101
+gung der Einwohnergemeinden Beromünster und Gunzwil
+Änderung
+3. 12. 07
+K 2007 3413
+G 2008 106
+Änderung
+28. 4. 08
+K 2008 1168
+G 2008 278
+
+§ 30
+
+geändert
+
 § 30
 
 geändert
@@ -603,6 +632,8 @@ Titel vor § 37bis; § 37bis
 
 aufgehoben
 geändert
+eingefügt
+geändert
 
 § 29
 § 30
@@ -613,46 +644,6 @@ geändert
 § 40
 §§ 2, 13, 16, 17, 30, 33,
 34, 37
-
-eingefügt
-geändert
-
-36.
-37.
-38.
-39.
-40.
-41.
-42.
-
-43.
-44.
-45.
-46.
-47.
-
-G über die Vereini- 15. 5. 06
-K 2006 1165
-G 2006 225
-gung der Einwohnergemeinden Hohenrain und Lieli
-Änderung
-10. 9. 07
-K 2007 2468
-G 2007 342
-G über die Vereini- 3. 12. 07
-K 2007 3408
-G 2008 101
-gung der Einwohnergemeinden Beromünster und Gunzwil
-Änderung
-3. 12. 07
-K 2007 3413
-G 2008 106
-Änderung
-28. 4. 08
-K 2008 1168
-G 2008 278
-
-3
 
 eingefügt
 geändert
@@ -1202,20 +1193,20 @@ Nr. 260
 
 11. Horw,
 12. Kriens,
-13. Littau,
+13. Littau,57
 14. Malters,
 15. Schwarzenberg.
 III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 1. Ballwil,
 2. Hochdorf,
 3. Hohenrain,
-4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,57,58
-5. Aesch, bestehend aus den Gemeinden Aesch und Mosen,59
-6. Ermensee,60
-7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz,61,62
-8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,63
-9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis,64
-10. ...65
+4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,58,59
+5. Aesch, bestehend aus den Gemeinden Aesch und Mosen,60
+6. Ermensee,61
+7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz,62,63
+8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,64
+9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis,65
+10. ...66
 11. Schongau,
 12. Emmen,
 13. Eschenbach,
@@ -1229,46 +1220,48 @@ IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
 4. Oberkirch,
 5. Schenkon,
 6. Sursee,
-7. Büron,
 57
 
+Gehört seit 1. Januar 2010 zum Friedensrichterkreis Luzern-Stadt (G 2009 460).
+Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom
+3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10
+aufgehoben.
+59
+Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).
+60
+Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).
+61
+Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).
+62
+Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom
+15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+63
+Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
+64
+Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
+65
+Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302).
+66
 Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom
 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10
 aufgehoben.
 58
-Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).
-59
-Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).
-60
-Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).
-61
-Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom
-15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
-62
-Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
-63
-Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
-64
-Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302).
-65
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom
-3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10
-aufgehoben.
 
 Nr. 260
 
 11
 
-8. ...66
+7. Büron,
+8. ...67
 9. Schlierbach,
-10. Triengen,67,68
-11. Winikon,69
-12. ...70
+10. Triengen,68,69
+11. Winikon,70
+12. ...71
 13. Beromünster,
 14. Neudorf,
 15. Pfeffikon,
 16. Rickenbach,
-17. ...71
+17. ...72
 18. Eich,
 19. Hildisrieden,
 20. Neuenkirch,
@@ -1279,37 +1272,34 @@ Nr. 260
 25. Ruswil,
 26. Wolhusen.
 V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
-1. Ettiswil,72
+1. Ettiswil,73
 2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal,
 3. Hergiswil,
 4. Menznau,
-5. Willisau,73
-6. ...74
-66
+5. Willisau,74
+6. ...75
+
+67
 
 Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
 vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer
 10 neu gefasst.
-67
+68
 Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
 vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer
 10 neu gefasst.
-68
-Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).
 69
-Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).
+Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).
 70
+Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).
+71
 Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil
 vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).
-71
-Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
 72
+Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+73
 Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom
 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
-73
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
-vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und
-Ziffer 6 aufgehoben.
 74
 Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
 vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und
@@ -1325,11 +1315,11 @@ Nr. 260
 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil,
 11. Nebikon,
 12. Schötz,
-13. ...75
-14. ...76
+13. ...76
+14. ...77
 15. Pfaffnau,
 16. Reiden,
-17. ...77
+17. ...78
 18. Roggliswil,
 19. Wikon,
 20. Altbüron,
@@ -1337,7 +1327,7 @@ Nr. 260
 22. Grossdietwil,
 23. Luthern,
 24. Ufhusen,
-25. Zell.78
+25. Zell.79
 VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 1. Doppleschwand,
 2. Entlebuch,
@@ -1351,30 +1341,33 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 2
 
 Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise
-aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.79
+
 75
 
+Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
+vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und
+Ziffer 6 aufgehoben.
+76
 Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen
 und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197).
-76
-Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und
-Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
 77
 Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und
 Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
 78
+Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und
+Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
+79
 Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem
 1. Juli 1958 (G XV 414).
-79
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz
-2 neu gefasst und Absatz 3 eingefügt.
 
 Nr. 260
 
 13
 
+aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.80
 3
-Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.80
+
+Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.81
 
 § 31
 1
@@ -1386,9 +1379,9 @@ Jeder Friedensrichterkreis wählt einen Friedensrichter.
 2
 
 Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der
-Amtsgerichte statt.81
+Amtsgerichte statt.82
 
-§ 3282
+§ 3283
 
 C. Zuständigkeit
 
@@ -1397,10 +1390,10 @@ C. Zuständigkeit
 Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 2
 
-...83
+...84
 
 Fünfter Abschnitt: Konkursämter
-§ 3384
+§ 3385
 1
 
 Konkursämter
@@ -1410,36 +1403,40 @@ Jeder Amtsgerichtskreis bildet einen Konkurskreis.
 2
 
 Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der
-gleiche Konkursbeamte kann für mehrere Kreise gewählt werden.85
+gleiche Konkursbeamte kann für mehrere Kreise gewählt werden.86
 3
+
 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch
-Kantonsratsbeschluss, welchem Konkurskreis die Gemeinden zuzuteilen sind.86
+Kantonsratsbeschluss, welchem Konkurskreis die Gemeinden zuzuteilen sind.87
 
 80
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz
 2 neu gefasst und Absatz 3 eingefügt.
-81
-Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz
+2 neu gefasst und Absatz 3 eingefügt.
 82
+Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
+83
 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
 1. Januar 1995 (G 1994 229).
-83
+84
 Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000,
 in Kraft seit dem 1. Januar 2002 (G 2001 1).
-84
-Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
 85
+Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
+86
 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
-86
+87
 Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
+81
 
 14
 
 Nr. 260
 
-§ 33bis87
+§ 33bis88
 
 Sechster Abschnitt: Betreibungsämter
 § 34
@@ -1449,64 +1446,64 @@ Betreibungsämter
 1
 
 Jede Einwohnergemeinde bildet einen Betreibungskreis mit einem Betreibungsbeamten
-und einem Stellvertreter.88
+und einem Stellvertreter.89
 2
 
-Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Betreibungskreis vereinigen.89
+Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Betreibungskreis vereinigen.90
 3
 Der Regierungsrat kann bei Vereinigungen oder Aufteilungen von Gemeinden eine
-abweichende Regelung bewilligen.90
+abweichende Regelung bewilligen.91
 4
-
-…91
-
-5
 
 …92
 
-87
+5
+
+…93
+
+88
 
 Aufgehoben durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
 Absätze 3–5 aufgehoben.
-89
-Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
-Absätze 3–5 aufgehoben.
 90
-Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-91
 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
 Absätze 3–5 aufgehoben.
+91
+Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 92
 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
 Absätze 3–5 aufgehoben.
-88
+93
+Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
+1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
+Absätze 3–5 aufgehoben.
+89
 
 Nr. 260
 
 15
 
 Siebenter Abschnitt: Schlichtungsbehörde für Miete
-und Pacht93
-§ 3594
+und Pacht94
+§ 3595
 1
 
 Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und
 nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu machen.
 2
 
-Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht95.
+Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht96.
 
-...96
-§ 35bis97
+...97
+§ 35bis98
 
-Achter Abschnitt: Arbeitsgericht98
-§ 3699
+Achter Abschnitt: Arbeitsgericht99
+§ 36100
 
 Arbeitsgericht
 
@@ -1518,25 +1515,25 @@ ff. des Obligationenrechts besteht ein Arbeitsgericht.
 
 Wahlart, Organisation, Kompetenzen und Verfahren des Arbeitsgerichts regelt das Gesetz.
 
-93
+94
 
 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973
 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom
 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
-94
+95
 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973
 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom
 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
-95
-SRL Nr. 263
 96
-Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+SRL Nr. 263
 97
 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 98
+Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+99
 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977
 (SRL Nr. 275).
-99
+100
 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977
 (SRL Nr. 275).
 
@@ -1553,16 +1550,16 @@ Beeidigung
 
 Die Gerichtsbehörden werden beeidigt:
 a. der Obergerichtspräsident vom Kantonsrate;
-b. die Präsidenten der untern Gerichte und die amtlichen Verteidiger vom Obergerichte;100
+b. die Präsidenten der untern Gerichte und die amtlichen Verteidiger vom Obergerichte;101
 c. die Mitglieder, Ersatzmänner, ausserordentlichen Stellvertreter und Gerichtsbeamten
-vom Präsidenten des betreffenden Gerichtes;101
+vom Präsidenten des betreffenden Gerichtes;102
 d. die Friedensrichter, Betreibungsbeamten und Konkursbeamten vom Gerichtspräsidenten ihres Kreises.
 2
 
-Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.102
+Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.103
 
-Zehnter Abschnitt: Führung103
-§ 37bis104
+Zehnter Abschnitt: Führung104
+§ 37bis105
 
 Leistungsauftrag
 
@@ -1584,31 +1581,31 @@ d. die allgemeinen Rahmenbedingungen.
 4
 Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
-§ 37ter105
+§ 37ter106
 
 Leistungsgruppen
 
 Das Obergericht bestimmt die Zahl und die Zusammensetzung der Leistungsgruppen im
 Gerichtswesen mit Ausnahme der Verwaltungsgerichtsbarkeit.
-100
+101
 
 Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
 Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
 Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-103
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 104
 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 105
+Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+106
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-101
 102
+103
 
 Nr. 260
 
 17
 
-§ 37quater106
+§ 37quater107
 
 Organisationsübergreifende Leistungsgruppen
 
@@ -1616,11 +1613,11 @@ Gerichte und Dienststellen, die Leistungen für eine gemeinsame Leistungsgruppe
 erbringen, regeln das Zusammenwirken selber. Das Obergericht kann entsprechende
 Reglemente oder Weisungen erlassen.
 
-§ 37quinquies107 Globalbudget
+§ 37quinquies108 Globalbudget
 Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden
 des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
 
-§ 37sexies108
+§ 37sexies109
 
 Controlling
 
@@ -1628,40 +1625,40 @@ Das Obergericht, die ihm unterstellten Dienststellen sowie die Koordinationsorga
 Leistungsgruppen nehmen das Controlling eigenständig wahr.
 
 Übergangsbestimmungen
-§ 38109
+§ 38110
 
-Vor der Einführung des Grundbuchs110
+Vor der Einführung des Grundbuchs111
 
 Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
 1. Die in § 150 des Organisationsgesetzes vom 8. März 1899 umschriebenen Bezirksgerichtskreise bleiben bis zur Einführung des Grundbuches als Hypothekarkreise bestehen.
 2. Für jeden Hypothekarkreis wird ein Hypothekarschreiber gewählt. Er ist für mehrere
 Kreise wählbar.
 3. Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von §
-107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch111.112
+107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch112.113
 4. Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt
 ist.
 5. Für die Wahlfähigkeit gelten die gleichen Vorschriften wie für die Gerichtsschreiber.
-106
+107
 
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-108
-Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 109
-Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
+Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 110
+Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
+111
 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
 1. Januar 1995 (G 1994 229).
-111
-SRL Nr. 200
 112
+SRL Nr. 200
+113
 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in
 Kraft seit dem 1. Januar 2002 (G 2001 1).
-107
+108
 
 18
 
-§ 39113
+§ 39114
 
 Nr. 260
 Amtsdauer 1993–1997
@@ -1675,7 +1672,7 @@ Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus
 Amt aus oder ist in dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines
 Amtsgerichts zu erhöhen, fasst der Kantonsrat einen Beschluss gemäss § 17 Absatz 2.
 
-§ 40114
+§ 40115
 
 Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
 Die Mitglieder, Ersatzmitglieder und der Präsident des Kriminalgerichtes, die Mitglieder, Ersatzmitglieder und Präsidenten der Amtsgerichte, die Mitglieder und der Präsident des Arbeitsgerichtes, die Mitglieder und der Präsident der Schlichtungsbehörde für
@@ -1686,8 +1683,8 @@ neuen schweizerischen Prozessordnungen (Schweizerische Strafprozessordnung,
 Schweizerische Zivilprozessordnung) im Kanton Luzern Funktion oder Stellung der
 Amtsträgerinnen und -träger wesentlich ändert.
 
-...115
-§§ 1–379116
+...116
+§§ 1–379117
 
 C. Schlusstitel
 §1
@@ -1696,64 +1693,64 @@ Inkrafttreten
 I. Zeitpunkt
 Dieses Gesetz findet Anwendung auf die Wahlen der Gerichtsbehörden für die Amtsperiode 1913/1917 und tritt im übrigen in Kraft auf den 1. Juli 1913.
 
-113
+114
 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
 1. Januar 1995 (G 1994 229).
-114
+115
 Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008
 (G 2008 106).
-115
-Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
 116
+Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
+117
 Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
 
 Nr. 260
 
 19
 
-§ 2117
+§ 2118
 §3
 
 B. Aufhebung
 
 Mit Inkrafttreten dieses Gesetzes sind unter Vorbehalt von § 2 oben aufgehoben und treten ausser Kraft:
-a. die §§ 137 bis und mit 165 des Organisationsgesetzes vom 8. März 1899;118
-b. das Gesetz betreffend Reorganisation des Obergerichtes vom 7. März 1901;119
-c. die §§ 223, 224 und der letzte Absatz des § 259 des Gesetzes über das Strafrechtsverfahren vom 7. Juni 1865;120
-d. der § 98 des Gesetzes über den Gebührentarif vom 4. März 1903, soweit die gerichtlichen Behörden und Beamten betreffend;121
-e. das Gesetz über das Zivilrechtsverfahren vom 5. März 1895;122
-f. das Gesetz über das Verfahren in Injurienstreitsachen vom 23. Mai 1906;123
+a. die §§ 137 bis und mit 165 des Organisationsgesetzes vom 8. März 1899;119
+b. das Gesetz betreffend Reorganisation des Obergerichtes vom 7. März 1901;120
+c. die §§ 223, 224 und der letzte Absatz des § 259 des Gesetzes über das Strafrechtsverfahren vom 7. Juni 1865;121
+d. der § 98 des Gesetzes über den Gebührentarif vom 4. März 1903, soweit die gerichtlichen Behörden und Beamten betreffend;122
+e. das Gesetz über das Zivilrechtsverfahren vom 5. März 1895;123
+f. das Gesetz über das Verfahren in Injurienstreitsachen vom 23. Mai 1906;124
 g. alle weitern mit diesem Gesetze in Widerspruch stehenden Gesetzesbestimmungen
 und obergerichtlichen Verordnungen.
 
 §4
 
 C. Vollziehung
-Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung124 und – vorbehältlich einer allfälligen Volksabstimmung125 – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
+Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung125 und – vorbehältlich einer allfälligen Volksabstimmung126 – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
 
 Luzern, 28. Januar 1913
 Namens des Grossen Rates
 Der Präsident: Dr. J. Schmid
 Die Sekretäre: J. Banz, Andr. Zimmermann
 
-117
+118
 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
 1. Januar 1995 (G 1994 229).
-118
-SRL Nr. 20
 119
-G VIII 257
+SRL Nr. 20
 120
-G IV 251
+G VIII 257
 121
-G VIII 302
+G IV 251
 122
-G VII 332
+G VIII 302
 123
-G VIII 543
+G VII 332
 124
+G VIII 543
+125
 Das Gesetz über die Gerichtsorganisation und die Zivilprozessordnung wurde am 14. Februar 1913
 veröffentlicht (K 1913 162).
-125
+126
 Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 27. April 1913
 wurde das Gesetz angenommen; es trat am 1. Juli 1913 in Kraft (K 1913 591).
