@@ -3,578 +3,1171 @@ jurisdiction: "BE"
 number: "215.321.2"
 title: "Verordnung betreffend das kantonale Grundbuch und die Einführung des schweizerischen Grundbuches"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/121239/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21926"
 format: "pdf"
 ---
 
+1
+
 215.321.2
-9. Dezember 1911
 
 Verordnung
-betreffend das kantonale Grundbuch und die
-Einführung des schweizerischen Grundbuches
+betreffend das kantonale Grundbuch und die Einführung des
+schweizerischen Grundbuches
+vom 09.12.1911 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 171 des Gesetzes vom 28. Mai 1911 [BSG 211.1] betreffend die Einführung des
-schweizerischen Zivilgesetzbuches [SR 210] ,
-auf Antrag der Justizdirektion,
+gestützt auf Artikel 171 des Gesetzes vom 28. Mai 1911 1) betreffend die Einführung des schweizerischen Zivilgesetzbuches2), auf Antrag der Justizdirektion,
 beschliesst:
-A. Das kantonale Grundbuch
-Art. 1
-I. Inkrafttreten
-1. Im allgemeinen
-Das neue kantonale Grundbuch kann für einen ganzen Amtsbezirk oder für einzelne Gemeinden
-eingeführt werden. Es tritt gesondert in Kraft:
-1. für alle dinglichen Rechte mit Ausnahme der Grundpfandrechte;
-2. für die Grundpfandrechte.
-Art. 2
-2. In bezug auf die dinglichen Rechte ohne Grundpfandrechte
-1 Das Inkrafttreten für alle dinglichen Rechte mit Ausnahme der Grundpfandrechte erfolgt, nachdem:
 
-1. die seit dem 1. Oktober 1909 neu begründeten dinglichen Rechte und die seither
-vorgekommenen Veränderungen auf den Grundbuchblättern eingetragen sind;
-2. die Frist zur Anhebung der Einspruchsklage gegen den Entscheid des Sachverständigen
-verstrichen ist (Art. 10 Abs. 6 des Gesetzes vom 27. Juni 1909 [Aufgehoben durch G vom 14. 3.
-1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen; BSG 161.1] ;
-3. die Veränderungen, die dem Entscheid des Sachverständigen entsprechen, auf den
-Grundbuchblättern eingetragen und die anhängig gemachten Einspruchsklagen vermerkt sind.
-2 Der Amtsschreiber macht den Zeitpunkt des Inkrafttretens durch dreimalige Publikation im Amtsblatt und
+1 ... *
+Art. 1 *
 
-in den betreffenden Amts- oder Ortsanzeigern, sowie in anderer ortsüblicher Weise bekannt.
-3 Mit der Publikation ist die Aufforderung zu nachträglicher Geltendmachung nicht eingetragener dinglicher
+…
 
-Rechte zu verbinden (Art. 6).
-Art. 3
-3. In bezug auf die Grundpfandrechte
-Das Inkrafttreten in bezug auf die Grundpfandrechte erfolgt, wenn das Verfahren gemäss Artikel 12
-durchgeführt ist und eine Prüfung der Pfandrechtseinträge stattgefunden hat. Der Regierungsrat setzt den
-Zeitpunkt fest und macht ihn öffentlich bekannt.
-Art. 4
-II. Wirkung
-Der Eintragung in das kantonale Grundbuch kommt für die Entstehung, die Übertragung, die Umänderung
-und den Untergang dinglicher Rechte die Grundbuchwirkung des neuen Rechtes zu (Art. 48 Schlusstitel
-ZGB, Art. 168 EG zum ZGB).
-Art. 5
-III. Übergangsbestimmung
-Die Verträge, welche vor Inkrafttreten des kantonalen Grundbuches gemäss Artikel 2 zur grundbuchlichen
-Behandlung abgegeben, aber nach diesem Zeitpunkt behandelt werden, haben die Anzeige aller aus den
+Art. 2 *
 
-Einträgen im neuen Grundbuch sich ergebenden Rechte und Lasten zu enthalten.
-B. Nachträgliche Eintragung dinglicher Rechte in das kantonale Grundbuch
-Art. 6
-I. Im allgemeinen
-1. Frist
-1 Innerhalb der Frist von neun Monaten nach Inkrafttreten des kantonalen Grundbuches im Sinne von
+…
 
-Artikel 2 können dingliche Rechte, deren Anmeldung bisher unterlassen wurde, nachträglich geltend
-gemacht werden.
-2 Innert dieser Frist sind ebenfalls allfällige Begehren über Eintragung von Wasserrechtskonzessionen als
+Art. 3 *
 
-selbständige und dauernde Rechte ins Grundbuch einzureichen.
-Art. 7
-2. Voraussetzungen
-Eingetragen werden nur solche dingliche Rechte, die nach dem schweizerischen Zivilgesetzbuch
-begründet werden können. Andere Rechte werden in der Kolumne «Anmerkungen» aufgenommen, sofern
-die Parteien sich nicht über einen Eintrag im Sinne des Zivilgesetzbuches verständigen (Art. 45
-Schlusstitel ZGB).
-Art. 8
-II. Dienstbarkeiten und Grundlasten
-1. Im allgemeinen
-1 Dienstbarkeiten und Grundlasten werden nachträglich eingetragen, wenn sie rechtsförmig begründet
+…
 
-wurden oder wenn der Eigentümer des belasteten Grundstückes sich schriftlich mit dem Eintrag
-einverstanden erklärt oder wenn sie auf gerichtlichem Urteil beruhen.
-2 Hat seit der Erstellung des kantonalen Grundbuches (Art. 2) eine Handänderung stattgefunden, so muss
+Art. 4 *
 
-die Zustimmungserklärung des Eigentümers des belasteten Grundstückes auch dann beigebracht werden,
-wenn es sich um rechtsförmig begründete Rechte handelt.
-3 Diese Erklärung ist der Anmeldung nachzutragen.
+…
 
-Art. 9
-2. Schatzung bei Grundlasten
-Bei Anmeldung einer Grundlast ist zugleich ihr Gesamtwert in einer bestimmten Summe anzugeben. Wo
-sich aus dem Errichtungsvertrag eine solche Festsetzung nicht ergibt, hat der Eigentümer des belasteten
-Grundstücks sich mit dem verlangten Eintrag in bezug auf die Schatzung einverstanden zu erklären. Die
-Erklärung ist der Anmeldung nachzutragen.
-Art. 10
-III. Selbständige und dauernde Rechte
-1. Im allgemeinen
-Die Anlage eines Grundbuchblattes für ein selbständiges und dauerndes Recht erfolgt nur dann, wenn sich
-nach Prüfung der tatsächlichen und rechtlichen Verhältnisse ergibt, dass dem angemeldeten Recht dieser
-Charakter zukommt, oder die Beteiligten eine Vereinbarung über den Eintrag in diesem Sinne treffen. Ein
-solches Abkommen ist der Anmeldung nachzutragen.
-Art. 11
-2. Wasserrechtskonzessionen
-1 Die Anmeldung einer Wasserrechtskonzession muss auf Grundlage der Konzessionsurkunde im Sinne
+Art. 5 *
 
-des Gesetzes vom 26. Mai 1907 betreffend die Nutzbarmachung der Wasserkräfte [Aufgehoben; jetzt
-WassernutzungsG vom 23. 11. 1997; BSG 752.41] stattfinden.
-2 Die Eintragung im Grundbuch hat auf den Wasserrechtskataster Bezug zu nehmen.
+…
 
-Art. 12
-IV. Grundpfandrechte
-1. Aufforderung der Gläubiger
+2…*
+Art. 6 *
 
-1 Der Amtsschreiber hat binnen acht Monaten nach Inkrafttreten des kantonalen Grundbuches die alten
+…
 
-Grundbücher hinsichtlich der eingetragenen Grundpfandrechte nachzuschlagen.
-2 Kommen Grundpfandrechte zum Vorschein, deren Anmeldung im Bereinigungsverfahren unterlassen
+Art. 7 *
 
-wurde, so fordert er den Gläubiger zur nachträglichen Anmeldung innert der neunmonatlichen Frist auf. Mit
-der Aufforderung ist die Anzeige zu verbinden, dass im Falle der Unterlassung der Anmeldung des
-Grundpfandrecht Dritten, die sich gutgläubig auf die Eintragungen im kantonalen Grundbuch verlassen
-haben, nicht mehr entgegengehalten werden könne.
-3 Die erfolgte Aufforderung ist bei der betreffenden Grundbuchstelle zu vermerken.
-4 Wegen Unterlassung dieser Aufforderung besteht keine Verantwortlichkeit des Amtsschreibers oder des
+…
 
-Staates. Es hat vielmehr bei dem in Artikel 12 Absatz 4 des Gesetzes vom 27. Juni 1909 aufgestellten
-Grundsatz sein Bewenden.
-Art. 13
-2. Voraussetzung
-1 Die Anmeldung eines Grundpfandrechtes wird nur soweit berücksichtigt, als sie mit dem Eintrag im
+Art. 8 *
 
-frühern kantonalen Grundbuch übereinstimmt.
-2 Ergibt sich aus der Anmeldung, dass die Anmerkung eines Gläubigerwechsels oder einer
+…
 
-Kapitalveränderung im Grundbuch unterlassen wurde, so sind die Beteiligten aufzufordern, diese innerhalb
-dreissig Tagen vornehmen zu lassen.
-Art. 14
-V. Verfahren
-1. Anmeldung
-a Ort
-1 Die Anmeldung erfolgt auf der Amtsschreiberei des Bezirkes, in dem sich das belastete Grundstück
+Art. 9 *
 
-befindet. Liegen belastete Grundstücke in mehreren Bezirken, so hat die Anmeldung in jedem Bezirk zu
-erfolgen.
-2 Liegt das berechtigte Grundstück in einem andern Bezirk, so hat der Amtsschreiber eine Abschrift der
+…
 
-Anmeldung dem Amtsschreiber dieses Bezirkes zuzustellen.
-Art. 15
-b Form und Inhalt
-1 Die Anmeldung erfolgt auf amtlichem Formular, das durch die Amtsschreibereien unentgeltlich
+Art. 10 *
 
-abgegeben wird.
-2 Jede Anmeldung hat die in Artikel 5 des Gesetzes vom 27. Juni 1909 über die Bereinigung der
+…
 
-Grundbücher verlangten Angaben zu enthalten. Unvollständig oder unrichtig ausgefüllte Formulare hat der
-Amtsschreiber, unter Hinweis auf das Fehlerhafte, zurückzuweisen.
-Art. 16
-c Formulare
-1 Für jedes einzelne anzumeldende Recht ist ein besonderes Formular zu verwenden. Sind mehrere
+Art. 11 *
 
-Grundstücke desselben Eigentümers aus dem nämlichen Begründungsakt für dasselbe Recht berechtigt,
-so erfolgt die Anmeldung auf einem Formular. Dasselbe geschieht in bezug auf die belasteten
-Grundstücke, auch wenn diese verschiedenen Eigentümern gehören.
-2 Die Anmeldungen sind stempelfrei.
+…
 
-Art. 17
-d Kontrolle
-1 Jede Anmeldung wird sofort nach Eingang mit einem Eingangsvermerk versehen, erhält eine
+Art. 12 *
 
-Ordnungsnummer und wird in eine Kontrolle eingetragen.
-2 Für jede Einwohnergemeinde sind zwei Kontrollen zu führen; die eine über Dienstbarkeiten, Grundlasten
+…
 
-und selbständige und dauernde Rechte, die andere über Grundpfandrechte.
-Art. 18
-2. Eintragung
+1)
 
-a Prüfung
-1 Der Amtsschreiber prüft die Anmeldungen. Er weist die anbegehrte Eintragung ab, wenn die
+BSG 211.1
+SR 210
+* Änderungstabellen am Schluss des Erlasses
+II d 548 | II f 477
+2)
 
-vorgeschriebenen Erfordernisse fehlen oder der Eintrag als unnötig erscheint, andernfalls trägt er das
-angemeldete Recht in das Grundbuch ein.
-2 Betrifft die Anmeldung Grundstücke in verschiedenen Bezirken, so haben sich die Amtsschreiber in
+215.321.2
 
-bezug auf die zu treffende Verfügung zu verständigen.
-3 Die Verfügung ist auf der Anmeldung nachzutragen.
+2
 
-Art. 19
-b Verfügung
-Die Verfügung des Amtsschreibers ändert am materiellen Bestand des Rechts und an der Beweislast im
-Prozesse nichts.
-Art. 20
-c Eröffnung
-1 Die Abweisung einer Anmeldung ist durch den Amtsschreiber dem Anmeldenden zu eröffnen.
-2 Dem Eigentümer des belasteten Grundstückes ist von jeder Eintragung einer Dienstbarkeit oder einer
+Art. 13 *
 
-Grundlast, die ohne seine Zustimmung erfolgt ist, Kenntnis zu geben.
-Art. 21
-VI. Streitigkeiten
-1. Beschwerde
-1 Gegen die Verfügung des Amtsschreibers können die Beteiligten innerhalb der Frist von 30 Tagen
+…
 
-[Fassung vom 2. 12. 1992] nach Eröffnung bei der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10.
-11. 1993] Beschwerde führen.
-2 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] macht von Amtes wegen die
+Art. 14 *
 
-nötigen Erhebungen. Mit dem Entscheid in der Hauptsache ist auch die Kostenfrage zu ordnen.
-Art. 22
-2. Klage
-a Frist
-1 Wer durch den Beschwerdeentscheid seine Interessen in materieller Beziehung verletzt erachtet, hat
+…
 
-innerhalb der Frist von dreissig Tagen nach Eröffnung gegen die Beteiligten beim Richter Klage zu
-erheben.
-2 Wird die Klage nicht eingereicht, so macht der Beschwerdeentscheid in bezug auf den Grundbucheintrag
+Art. 15 *
 
-Regel. Dasselbe ist der Fall bezüglich der Verfügung des Amtsschreibers gegen die nicht Beschwerde
-geführt wurde.
-Art. 23
-b Mitteilung der Klage
-1 Von jeder eingelangten Einspruchsklage hat der Richter dem Amtsschreiber unter Angabe der Parteien
+…
 
-und des Rechtsbegehrens Mitteilung zu machen.
-2 Wird die Klage erhoben wegen Abweisung einer Anmeldung, so trägt der Amtsschreiber das Recht
+Art. 16 *
 
-nachträglich in die betreffenden Grundbuchblätter ein mit dem Vermerk als streitig. Erfolgt die Klage
-wegen vorgenommener Eintragung eines Rechts, so ist der betreffende Eintrag als streitig zu vermerken.
-Art. 24
-c Prozessverfahren
-1 Für die Beurteilung der Einspruchsklagen ist der Gerichtspräsident nach den Bestimmungen der Artikel 3
+…
 
-und 175 des Einführungsgesetzes zum Zivilgesetzbuch zuständig.
-2 Der Richter gibt dem Amtsschreiber von dem rechtskräftigen Entscheide, der sich auf den materiellen
+Art. 17 *
 
-Bestand der in Betracht fallenden Rechte erstrecken soll, Kenntnis. Gestützt darauf erfolgt die endgültige
-Eintragung des anerkannten, oder die Löschung des aberkannten Rechts.
-Art. 25
+…
 
-d Kosten
-1 Für jede nachträglich eingereichte Anmeldung ist durch die Amtsschreiberei zuhanden des Staates eine
+Art. 18 *
 
-Gebühr von 4 Franken zu beziehen.
-2 Die Kosten der Anmeldung und der Einsprache trägt der Ansprecher. Über die Kostentragung im
+…
 
-Einspruchsverfahren entscheidet der Richter nach den Vorschriften des Zivilprozessverfahrens
-[Aufgehoben durch ZPO vom 7. 7. 1918; BSG 271.1] ohne jedoch an die Bestimmung des Artikels 305
-betreffend die Höhe derselben gebunden zu sein.
-Art. 26
-VII. Schutz bestehender Einträge
-Die gestützt auf die vorstehenden Bestimmungen erfolgenden Einträge geschehen ohne Nachteil für die
-Rechte, die seit dem Inkrafttreten des kantonalen Grundbuches durch Dritte erworben wurden, welche sich
-in gutem Glauben auf dasselbe verlassen haben.
-C. Die Anlage des schweizerischen Grundbuches
+Art. 19 *
+
+…
+
+Art. 20 *
+
+…
+
+Art. 21 *
+
+…
+
+Art. 22 *
+
+…
+
+Art. 23 *
+
+…
+
+Art. 24 *
+
+…
+
+Art. 25 *
+
+…
+
+Art. 26 *
+
+…
+
+3 Die Anlage des schweizerischen Grundbuches
 Art. 27
-I. Im allgemeinen
-1. Grundlage
-Die Anlage des schweizerischen Grundbuches erfolgt auf Grund der Vermessungswerke der Gemeinden
-und des neuen kantonalen Grundbuches.
+
+Im allgemeinen
+1 Grundlage
+1
+Die Anlage des schweizerischen Grundbuches erfolgt auf Grund der Vermessungswerke der Gemeinden und des neuen kantonalen Grundbuches.
 Art. 28
-2. Liegenschaftsverzeichnisse
-1 Wo Vermessungswerke nicht bestehen, gelten die Grundbuchblätter des kantonalen Grundbuches als
+2 Liegenschaftsverzeichnisse
+1
+Wo Vermessungswerke nicht bestehen, gelten die Grundbuchblätter des
+kantonalen Grundbuches als Liegenschaftsverzeichnisse im Sinne des Artikels
+40 Schlusstitel ZGB. Wenn die Verhältnisse es erfordern, können besondere
+Liegenschaftsverzeichnisse angefertigt werden.
+2
 
-Liegenschaftsverzeichnisse im Sinne des Artikels 40 Schlusstitel ZGB. Wenn die Verhältnisse es
-erfordern, können besondere Liegenschaftsverzeichnisse angefertigt werden.
-2 Die Organe der Gemeinden sind verpflichtet, alle erforderlichen Ergänzungen und notwendigen
+Die Organe der Gemeinden sind verpflichtet, alle erforderlichen Ergänzungen
+und notwendigen Feststellungen vorzunehmen.
 
-Feststellungen vorzunehmen.
+3
+
+215.321.2
+
 Art. 29
-3. Übertragung
-1 Die im kantonalen Grundbuch vorhandenen Aufnahmen und Einträge werden, nach Prüfung durch den
+3 Übertragung
+1
+Die im kantonalen Grundbuch vorhandenen Aufnahmen und Einträge werden,
+nach Prüfung durch das Grundbuchamt gemäss den folgenden Bestimmungen,
+gemeindeweise auf die für das schweizerische Grundbuch bestehenden Formulare übertragen. *
+2
 
-Amtsschreiber gemäss den folgenden Bestimmungen, gemeindeweise auf die für das schweizerische
-Grundbuch bestehenden Formulare übertragen.
-2 Die Justiz-, Gemeinde- und Kirchendirektion bestimmt, welches System hinsichtlich der
-
-Grundbuchformulare für eine Gemeinde zur Anwendung kommt (vgl. Kreisschreiben des schweizerischen
-Bundesrates vom 22. März 1910).
+Die Justiz-, Gemeinde- und Kirchendirektion bestimmt, welches System hinsichtlich der Grundbuchformulare für eine Gemeinde zur Anwendung kommt
+(vgl. Kreisschreiben des schweizerischen Bundesrates vom 22. März 1910). *
 Art. 30
-4. Unzulässige dingliche Rechte
-Dingliche Rechte, deren Begründung nach dem Zivilgesetzbuch nicht möglich ist, werden, wenn die
-Beteiligten sich nicht innerhalb der Frist von drei Monaten nach Aufforderung durch den Amtsschreiber
-über die Umwandlung in zulässige dingliche Rechte verständigen können (z. B. bei Stockwerkseigentum:
-Miteigentum an Grund und Boden für sämtliche Berechtigten und übertragbare Dienstbarkeit für jeden
-einzelnen Miteigentümer; bei Wald- und Streueansprachen ohne Grund und Boden als Miteigentum), bei
-der Übertragung in der Kolumne «Anmerkungen» aufgenommen.
+4 Unzulässige dingliche Rechte
+1
+Dingliche Rechte, deren Begründung nach dem Zivilgesetzbuch nicht möglich
+ist, werden, wenn die Beteiligten sich nicht innerhalb der Frist von drei Monaten
+nach Aufforderung durch das Grundbuchamt über die Umwandlung in zulässige dingliche Rechte verständigen können (z. B. bei Stockwerkseigentum: Miteigentum an Grund und Boden für sämtliche Berechtigten und übertragbare
+Dienstbarkeit für jeden einzelnen Miteigentümer; bei Wald- und Streueansprachen ohne Grund und Boden als Miteigentum), bei der Übertragung in der Kolumne «Anmerkungen» aufgenommen. *
 Art. 31
-5. Bereinigung der Einträge
-Vor der Übertragung sind die im kantonalen Grundbuch vorhandenen Einträge und Aufnahmen durch den
-Amtsschreiber nochmals eingehend zu prüfen, namentlich alle Einträge an Hand der Anmeldungen zu
-kontrollieren und wo nötig zu berichtigen. Wo die Verhältnisse es erfordern, sind die Verbindungen unter
-den Grundbuchblättern verschiedener Bezirke durch Anbringung zweckmässiger Verweisungen
-herzustellen.
+5 Bereinigung der Einträge
+1
+Vor der Übertragung sind die im kantonalen Grundbuch vorhandenen Einträge und Aufnahmen durch das Grundbuchamt nochmals eingehend zu prüfen,
+namentlich alle Einträge an Hand der Anmeldungen zu kontrollieren und wo nötig zu berichtigen. Wo die Verhältnisse es erfordern, sind die Verbindungen unter den Grundbuchblättern verschiedener Bezirke durch Anbringung zweckmässiger Verweisungen herzustellen. *
 Art. 32
 
-II. Eigentum
-1. Nachprüfung
-Die Nachprüfung über den Eigentumserwerb erfolgt in der Weise, dass die alten Grundbücher in bezug auf
-die sogenannten offenen Erwerbtitel nachgeschlagen werden. Durch Vermerk der Blattnummern des
-neuen Grundbuches bei der Grundbuchstelle des Erwerbtitels wird die Verbindung zwischen beiden
+Eigentum
+1 Nachprüfung
+1
+Die Nachprüfung über den Eigentumserwerb erfolgt in der Weise, dass die alten Grundbücher in bezug auf die sogenannten offenen Erwerbtitel nachgeschlagen werden. Durch Vermerk der Blattnummern des neuen Grundbuches
+bei der Grundbuchstelle des Erwerbtitels wird die Verbindung zwischen beiden
 Grundbüchern hergestellt.
+
+215.321.2
+
+4
+
 Art. 33
-2. Neue Grundbuchblätter
-Kommen Grundstücke zum Vorschein oder sind öffentliche Grundstücke des Staates oder von Gemeinden
-vorhanden, wofür Grundbuchblätter nicht existieren, so sind solche, unter Benachrichtigung des
-Eigentümers, nachträglich durch den Amtsschreiber anzufertigen. Die Organe der Gemeinden haben die
-erforderlichen Ergänzungen unentgeltlich zu besorgen.
+2 Neue Grundbuchblätter
+1
+Kommen Grundstücke zum Vorschein oder sind öffentliche Grundstücke des
+Staates oder von Gemeinden vorhanden, wofür Grundbuchblätter nicht existieren, so sind solche, unter Benachrichtigung des Eigentümers, nachträglich
+durch das Grundbuchamt anzufertigen. Die Organe der Gemeinden haben die
+erforderlichen Ergänzungen unentgeltlich zu besorgen. *
 Art. 34
-3. Zugehör
-Wo nach bisherigem Recht Beweglichkeiten als Zugehör zu Immobilien mitverpfändet wurden, werden
-dieselben von Amtes wegen in der Kolumne «Anmerkungen» aufgenommen. Sind besondere Inventare
-vorhanden, so genügt der Hinweis auf sie.
+3 Zugehör
+1
+Wo nach bisherigem Recht Beweglichkeiten als Zugehör zu Immobilien mitverpfändet wurden, werden dieselben von Amtes wegen in der Kolumne «Anmerkungen» aufgenommen. Sind besondere Inventare vorhanden, so genügt
+der Hinweis auf sie.
 Art. 35
-III. Dienstbarkeiten
-1. Prüfung
-1 Ist bei einer Dienstbarkeit als Begründungsakt ein im alten Grundbuch eingetragener Titel angegeben, so
 
-hat der Amtsschreiber sich von der Richtigkeit der Angabe zu überzeugen, eventuell die erforderliche
-Abänderung vorzunehmen.
-2 Einträge, die sich als überflüssig erweisen, sind durch den Amtsschreiber zu löschen.
+Dienstbarkeiten
+1 Prüfung
+1
+Ist bei einer Dienstbarkeit als Begründungsakt ein im alten Grundbuch eingetragener Titel angegeben, so hat das Grundbuchamt sich von der Richtigkeit
+der Angabe zu überzeugen, eventuell die erforderliche Abänderung vorzunehmen. *
+2
 
+Einträge, die sich als überflüssig erweisen, sind durch das Grundbuchamt zu
+löschen. *
 Art. 36
-2. Reihenfolge der Eintragung
+2 Reihenfolge der Eintragung
+1
 Die Dienstbarkeiten werden bei der Übertragung in der Reihenfolge ihrer Enstehung eingetragen.
 Art. 37
-3. Ausscheidung
-Bei den eingetragenen Dienstbarkeiten hat der Amtsschreiber auszuscheiden, was nach Zivilgesetzbuch
-als blosse Vormerkung oder Anmerkung und was als Dienstbarkeit oder Grundlast im schweizerischen
-Grundbuch eingetragen werden muss. Er verlangt allfällig notwendige Ergänzungen durch die Beteiligten.
-Der Übertrag findet nach erfolgter Ausscheidung statt.
+3 Ausscheidung
+1
+Bei den eingetragenen Dienstbarkeiten hat das Grundbuchamt auszuscheiden, was nach Zivilgesetzbuch als blosse Vormerkung oder Anmerkung und
+was als Dienstbarkeit oder Grundlast im schweizerischen Grundbuch eingetragen werden muss. Er verlangt allfällig notwendige Ergänzungen durch die Beteiligten. Der Übertrag findet nach erfolgter Ausscheidung statt. *
 Art. 38
-4. Alignementspläne
-1 Der Amtsschreiber erlässt an die zuständigen Gemeindeorgane die Aufforderung, ihm innert der Frist
+4 Alignementspläne
+1
+Das Grundbuchamt erlässt an die zuständigen Gemeindeorgane die Aufforderung, ihm innert der Frist von drei Monaten eine Anmeldung über die durch bestehende Alignementspläne geschaffenen Eigentumsbeschränkungen gemäss
+Baugesetzgebung einzureichen. *
 
-von drei Monaten eine Anmeldung über die durch bestehende Alignementspläne geschaffenen
-Eigentumsbeschränkungen einzureichen (Gesetz vom 15. Juli 1894 betreffend die Aufstellung von
-Alignementsplänen und baupolizeilichen Vorschriften durch die Gemeinden [Aufgehoben; jetzt Baugesetz
-vom 9. 6. 1985, BSG 721.0] .
-2 Die Anmeldung hat eine genaue Bezeichnung der Eigentumsbeschränkung, sowie die Angaben über
+5
 
-jede einzelne belastete Parzelle und deren Eigentümer zu enthalten; sie ist durch die zuständigen Organe
-der Gemeinde zu unterzeichnen.
-3 Gestützt auf die Anmeldung und den vom Regierungsrat genehmigten Alignementsplan nimmt der
+215.321.2
 
-Amtsschreiber die erforderlichen Anmerkungen vor. Von den erfolgten Anmerkungen hat er den
-betreffenden Eigentümern Kenntnis zu geben. [Fassung vom 8. 6. 1934]
-4 Die Einzeichnung der Baulinien in den der Gemeinde gehörenden Kopien der Grundbuchpläne kann
+2
 
-unabhängig von der Anmerkung im Grundbuch von den Gemeindebehörden da angeordnet werden, wo es
-zweckmässig erscheint. [Fassung vom 8. 6. 1934]
+Die Anmeldung hat eine genaue Bezeichnung der Eigentumsbeschränkung,
+sowie die Angaben über jede einzelne belastete Parzelle und deren Eigentümer zu enthalten; sie ist durch die zuständigen Organe der Gemeinde zu unterzeichnen.
+3
+
+Gestützt auf die Anmeldung und den vom Regierungsrat genehmigten Alignementsplan nimmt das Grundbuchamt die erforderlichen Anmerkungen vor.
+Von den erfolgten Anmerkungen hat er den betreffenden Eigentümern Kenntnis
+zu geben. *
+4
+
+Die Einzeichnung der Baulinien in den der Gemeinde gehörenden Kopien der
+Grundbuchpläne kann unabhängig von der Anmerkung im Grundbuch von den
+Gemeindebehörden da angeordnet werden, wo es zweckmässig erscheint.
 Art. 39
-
-IV. Grundlasten
-Bei der Übertragung von Grundlasten ist deren Gesamtwert in einem bestimmten Betrage einzutragen.
-Enthält der Errichtungsvertrag darüber keine Angaben (Art. 783 Abs. 2 ZGB), so erfolgt die Festsetzung,
-wenn eine Vereinbarung zwischen Parteien nicht möglich ist, durch den Amtsschreiber.
+Grundlasten
+1
+Bei der Übertragung von Grundlasten ist deren Gesamtwert in einem bestimmten Betrage einzutragen. Enthält der Errichtungsvertrag darüber keine
+Angaben (Art. 783 Abs. 2 ZGB), so erfolgt die Festsetzung, wenn eine Vereinbarung zwischen Parteien nicht möglich ist, durch das Grundbuchamt. *
 Art. 40
-V. Selbständige und dauernde Rechte
-1. Im allgemeinen
-Erzeigt es sich, dass selbständige Grundbuchblätter für Rechte angelegt wurden, denen der selbständige
-und dauernde Charakter fehlt, so sind diese Verhältnisse bei der Übertragung richtig zu stellen. Hat der
-Eigentümer des belasteten Grundstücks durch Unterlassung der Einsprache oder Abgabe einer Erklärung
-ein Recht als selbständig und dauernd anerkannt, so bleibt das betreffende Blatt bestehen, wenn nicht aus
-grundbuchtechnischen Rücksichten eine Änderung erforderlich ist.
+
+Selbständige und dauernde Rechte
+1 Im allgemeinen
+1
+Erzeigt es sich, dass selbständige Grundbuchblätter für Rechte angelegt wurden, denen der selbständige und dauernde Charakter fehlt, so sind diese Verhältnisse bei der Übertragung richtig zu stellen. Hat der Eigentümer des belasteten Grundstücks durch Unterlassung der Einsprache oder Abgabe einer Erklärung ein Recht als selbständig und dauernd anerkannt, so bleibt das betreffende Blatt bestehen, wenn nicht aus grundbuchtechnischen Rücksichten eine
+Änderung erforderlich ist.
 Art. 41
-2. Baurechte
-Für Gebäulichkeiten aller Art, die auf fremdem Grund und Boden stehen und nicht Fahrnisbauten (Art. 677
-ZGB) sind, wie Alphütten, Ställe, Ofenhäuser, Speicher u. dgl., sind von Amtes wegen selbständige und
-dauernde Baurechte auf besondern Grundbuchblättern einzutragen, sofern Grundpfandrechte auf
+2 Baurechte
+1
+Für Gebäulichkeiten aller Art, die auf fremdem Grund und Boden stehen und
+nicht Fahrnisbauten (Art. 677 ZGB) sind, wie Alphütten, Ställe, Ofenhäuser,
+Speicher u. dgl., sind von Amtes wegen selbständige und dauernde Baurechte
+auf besondern Grundbuchblättern einzutragen, sofern Grundpfandrechte auf
 denselben haften. Vom Eintrag sind die Beteiligten zu benachrichtigen.
 Art. 42
-3. Wasserrechtskonzessionen
-In gleicher Weise ist die Eintragung von Wasserrechtsverleihungen, die verpfändet sind, vorzunehmen.
-Die Eintragung erfolgt auf Grundlage der Konzessionsurkunde und des Wasserrechtskatasters.
-Art. 43
-VI. Grundpfandsrechte
-1. Gültbriefe und Überbundspfandrechte
-a Vormerkung
-1 Die im alten Kantonsteil bestehenden Gültbriefe und solche Forderungstitel, die ursprünglich kein
+3 Wasserrechtskonzessionen
+1
+In gleicher Weise ist die Eintragung von Wasserrechtsverleihungen, die verpfändet sind, vorzunehmen. Die Eintragung erfolgt auf Grundlage der Konzessionsurkunde und des Wasserrechtskatasters.
 
-Grundpfandrecht hatten, solches vielmehr erst durch Überbund oder Anweisung erhalten haben, werden
-bei der Übertragung nur vorgemerkt.
-2 Die Pfandstelle bleibt jedoch unverändert.
-3 Der Amtsschreiber hat die Beteiligten darauf aufmerksam zu machen, dass gemäss Artikel 160 und 161
+215.321.2
 
-des Einführungsgsetzes zum Zivilgesetzbuch für die bezüglichen Forderungstitel neue Pfandtitel auf
-Grundlage des Zivilgesetzbuches anzufertigen sind. Die erfolgte Avisierung ist bei der betreffenden
-Grundbuchstelle zu vermerken.
-Art. 44
-b Ausfertigung der neuen Titel
-Die Ausfertigung der neuen Titel erfolgt auf Grund einer Vereinbarung zwischen Gläubiger und Schuldner,
-die dem Forderungstitel nachzutragen ist. Die Vereinbarung ist bei der Grundbuchstelle im alten
-Grundbuch anzumerken. Die alten Titel werden durch die Amtsschreiberei verwahrt.
+6
+
+Art. 43 *
+
+…
+
+Art. 44 *
+
+…
+
 Art. 45
-2. Unzulässige Grundpfandrechte
-Pfandrechte, die auf sogenannten Wald- und Streueansprachen ohne Grund und Boden oder
-Stockrechten und dergleichen haften, sind abzulösen; der Amtsschreiber hat die Beteiligten davon zu
-benachrichtigen. Bei der Übertragung werden diese Rechte auf dem für das dienende Grundstück
-bestehenden Grundbuchblatt angemerkt.
+2 Unzulässige Grundpfandrechte
+1
+Pfandrechte, die auf sogenannten Wald- und Streueansprachen ohne Grund
+und Boden oder Stockrechten und dergleichen haften, sind abzulösen; das
+Grundbuchamt hat die Beteiligten davon zu benachrichtigen. Bei der Übertragung werden diese Rechte auf dem für das dienende Grundstück bestehenden
+Grundbuchblatt angemerkt.
 Art. 46
-3. Haft mehrerer Grundstücke
-1 Haftet ein Grundpfandrecht auf mehreren Grundstücken, so wird es, wenn die Beteiligten nicht eine
+3 Haft mehrerer Grundstücke
+1
+Haftet ein Grundpfandrecht auf mehreren Grundstücken, so wird es, wenn die
+Beteiligten nicht eine andere Abrede treffen, auf allen für die belasteten Grundstücke bestehenden Grundbuchblättern in seinem Gesamtbetrage eingetragen
+(Art. 26 Schlusstitel ZGB).
+2
 
-andere Abrede treffen, auf allen für die belasteten Grundstücke bestehenden Grundbuchblättern in seinem
-Gesamtbetrage eingetragen (Art. 26 Schlusstitel ZGB).
+Bei jedem Eintrag ist unter den Bemerkungen ein Hinweis auf die mitverhafteten Grundstücke aufzunehmen.
+3
 
-2 Bei jedem Eintrag ist unter den Bemerkungen ein Hinweis auf die mitverhafteten Grundstücke
-
-aufzunehmen.
-3 Als Grundstück im Sinne dieser Bestimmung ist jedoch nur die für sich als ganzes bestehende Parzelle
-
-mit eigenem Grundbuchblatt aufzufassen.
+Als Grundstück im Sinne dieser Bestimmung ist jedoch nur die für sich als
+ganzes bestehende Parzelle mit eigenem Grundbuchblatt aufzufassen.
 Art. 47
-1. Zusammenlegungen
-1 Sind einzelne Grundstücke, die für sich mit Grundpfandrechten belastet waren, im Vermessungswerk
+4 Zusammenlegungen
+1
+Sind einzelne Grundstücke, die für sich mit Grundpfandrechten belastet waren, im Vermessungswerk oder im neuen Grundbuch zu einer Parzelle zusammengelegt, so ist, wo die Verhältnisse es zulassen und die Beteiligten über
+eine andere Lösung sich nicht verständigen können, der frühere Zustand wieder herzustellen. Die bezüglichen Kosten trägt der Schuldner. Für jede früher
+bestandene Parzelle ist nach erfolgter Ausscheidung ein besonderes Grundbuchblatt anzulegen.
+2
 
-oder im neuen Grundbuch zu einer Parzelle zusammengelegt, so ist, wo die Verhältnisse es zulassen und
-die Beteiligten über eine andere Lösung sich nicht verständigen können, der frühere Zustand wieder
-herzustellen. Die bezüglichen Kosten trägt der Schuldner. Für jede früher bestandene Parzelle ist nach
-erfolgter Ausscheidung ein besonderes Grundbuchblatt anzulegen.
-2 Gestatten die Verhältnisse eine derartige Lösung nicht, so erfolgt die Erledigung nach den
-
-Bestimmungen über Teilhaft.
+Gestatten die Verhältnisse eine derartige Lösung nicht, so erfolgt die Erledigung nach den Bestimmungen über Teilhaft.
 Art. 48
-5. Teilhaft
-a Im allgemeinen
-1 Belastet ein Grundpfandrecht nur einen Teil eines Grundstückes, so fordert der Amtsschreiber die
 
-Beteiligten auf, innert der Frist von drei Monaten für Entlassung zu sorgen.
-2 Erfolgt die Entlassung des Teilstückes nicht innert der gegebenen Frist, so ist das Pfandrecht nach
+5 Teilhaft
+5.1 Im allgemeinen
+1
+Belastet ein Grundpfandrecht nur einen Teil eines Grundstückes, so fordert
+das Grundbuchamt die Beteiligten auf, innert der Frist von drei Monaten für
+Entlassung zu sorgen. *
 
-Abrede unter den Beteiligten oder Verfügung des Amtsschreibers auf das ganze Grundstück
-auszudehnen, und in der Weise zu übertragen.
-Art. 49
-b Abtrennung kleiner Stücke
-1 Ist der haftende Teil auf weniger als den zwanzigsten Teil der Pfandforderung zu werten, so kann der
+7
 
-Gläubiger die Entlassung nicht verweigern, sobald eine verhältnismässige Abzahlung geleistet wird, oder
-das ihm verbleibende Grundpfand hinreichende Sicherheit bietet (Art. 811 ZGB).
-2 Bei Forderungen der Hypothekarkasse ist für eine solche Pfandentlassung die in Artikel 6 des
+215.321.2
 
-Geschäftsreglementes vom 28. März 1890 [Aufgehoben] geforderte Bestätigung und Einwilligung des
-Gemeinderates nicht erforderlich.
+2
+
+Erfolgt die Entlassung des Teilstückes nicht innert der gegebenen Frist, so ist
+das Pfandrecht nach Abrede unter den Beteiligten oder Verfügung des Grundbuchamtes auf das ganze Grundstück auszudehnen, und in der Weise zu übertragen. *
+Art. 49 *
+5.2 Abtrennung kleiner Stücke
+1
+Ist der haftende Teil auf weniger als den zwanzigsten Teil der Pfandforderung
+zu werten, so kann der Gläubiger die Entlassung nicht verweigern, sobald eine
+verhältnismässige Abzahlung geleistet wird, oder das ihm verbleibende Grundpfand hinreichende Sicherheit bietet (Art. 811 ZGB).
 Art. 50
-6. Pfandstelle
-Vor der Übertragung der Pfandrechte sind die Pfandstellen nach Massgabe der Eintragungen im alten
-kantonalen Grundbuch festzustellen. Lässt sich das Rangverhältnis nicht genau bestimmen, oder erleidet
-es infolge Ausdehnung des Pfandrechts gemäss Artikel 48 eine Veränderung, so erfolgt die Festsetzung
-der Pfandstelle, wenn eine Vereinbarung durch die Beteiligten nicht möglich ist, durch den Amtsschreiber.
-Wo es nach den Verhältnissen als gegeben erscheint, kann für mehrere Pfandrechte die nämliche
-Pfandstelle bestimmt werden.
+6 Pfandstelle
+1
+Vor der Übertragung der Pfandrechte sind die Pfandstellen nach Massgabe
+der Eintragungen im alten kantonalen Grundbuch festzustellen. Lässt sich das
+Rangverhältnis nicht genau bestimmen, oder erleidet es infolge Ausdehnung
+des Pfandrechts gemäss Artikel 48 eine Veränderung, so erfolgt die Festsetzung der Pfandstelle, wenn eine Vereinbarung durch die Beteiligten nicht möglich ist, durch das Grundbuchamt. Wo es nach den Verhältnissen als gegeben
+erscheint, kann für mehrere Pfandrechte die nämliche Pfandstelle bestimmt
+werden. *
 Art. 51
-7. Anmerkung der Vereinbarungen
-Die gemäss Artikel 46 bis 50 zwischen den Beteiligten getroffenen Vereinbarungen sind den Forderungsund Pfandrechtstiteln nachzutragen. Sie werden durch den Amtsschreiber in zweckdienlicher Weise bei
-der betreffenden Grundbuchstelle vermerkt. Im alten Kantonsteil werden die Erklärungen zudem im
-Zessionen- beziehungsweise Ablosungenmanual abschriftlich eingetragen. Die Eintragung im neuen
-Grundbuch erfolgt nur nach Vorlage des Titels.
+7 Anmerkung der Vereinbarungen
+1
+Die gemäss Artikel 46 bis 50 zwischen den Beteiligten getroffenen Vereinbarungen sind den Forderungs- und Pfandrechtstiteln nachzutragen. Sie werden
+durch das Grundbuchamt in zweckdienlicher Weise bei der betreffenden
+Grundbuchstelle vermerkt. Im alten Kantonsteil werden die Erklärungen zudem
+im Zessionen- beziehungsweise Ablosungenmanual abschriftlich eingetragen.
+Die Eintragung im neuen Grundbuch erfolgt nur nach Vorlage des Titels. *
 Art. 52
-8. Eintragung im Titel
-Jede durch den Amtsschreiber gemäss Artikel 48 und 50 zu treffende Verfügung ist in den
-Pfandrechtstiteln einzutragen und ebenso zu behandeln wie die Parteiabreden. Die Beteiligten sind
-aufzufordern, die Titel innert der Frist von dreissig Tagen nach Erhalt der Mitteilung zu dem Zwecke
-einzureichen. Die der Verfügung entsprechende Eintragung im Grundbuch darf erst nach Vorlage des
-Titels geschehen. Wird der Titel nicht abgegeben, so ist das betreffende Pfandrecht vorzumerken (Art. 961
+8 Eintragung im Titel
+1
+Jede durch das Grundbuchamt gemäss Artikel 48 und 50 zu treffende Verfügung ist in den Pfandrechtstiteln einzutragen und ebenso zu behandeln wie die
+Parteiabreden. Die Beteiligten sind aufzufordern, die Titel innert der Frist von
+dreissig Tagen nach Erhalt der Mitteilung zu dem Zwecke einzureichen. Die der
+Verfügung entsprechende Eintragung im Grundbuch darf erst nach Vorlage des
+Titels geschehen. Wird der Titel nicht abgegeben, so ist das betreffende Pfandrecht vorzumerken (Art. 961 ZGB). *
 
-ZGB).
+215.321.2
+
+8
+
 Art. 53
-9. Einsprache
-Will ein Gläubiger die gemäss Artikel 48 und 50 getroffene Ordnung bezüglich der Pfandrechte nicht
-annehmen, so kann er binnen dreissig Tagen nach der Eröffnung verlangen, dass seine Pfandforderung
-innerhalb eines Jahres getilgt werde (Art. 833 ZGB).
+9 Einsprache
+1
+Will ein Gläubiger die gemäss Artikel 48 und 50 getroffene Ordnung bezüglich
+der Pfandrechte nicht annehmen, so kann er binnen dreissig Tagen nach der
+Eröffnung verlangen, dass seine Pfandforderung innerhalb eines Jahres getilgt
+werde (Art. 833 ZGB).
 Art. 54
-VII. Eröffnung der Verfügungen
-1 Der Amtsschreiber hat die Beteiligten von jeder gemäss den vorstehenden Bestimmungen getroffenen
+Eröffnung der Verfügungen
+1
+Das Grundbuchamt hat die Beteiligten von jeder gemäss den vorstehenden
+Bestimmungen getroffenen Verfügung in Kenntnis zu setzen. *
+2
 
-Verfügung in Kenntnis zu setzen.
-2 Bei der Ordnung der Pfandrechtsverhältnisse erfolgt die Kenntnisgabe mit der Aufforderung zur
-
-Titeleinreichung.
+Bei der Ordnung der Pfandrechtsverhältnisse erfolgt die Kenntnisgabe mit der
+Aufforderung zur Titeleinreichung.
 Art. 55
-VIII. Streitigkeiten
-1. Beschwerde
-1 Gegen die Verfügung des Amtsschreibers können die Beteiligten innerhalb der Frist von 30 Tagen
 
-[Fassung vom 2. 12. 1992] nach Eröffnung bei der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10.
-11. 1993] Beschwerde führen.
-2 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] macht von Amtes wegen die
+Streitigkeiten
+1 Beschwerde *
+1
+Gegen die Verfügung des Grundbuchamts können die Beteiligten innerhalb
+der Frist von 30 Tagen nach Eröffnung bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde führen. *
+2
 
-nötigen Erhebungen. Mit dem Entscheid in der Hauptsache ist auch die Kostenfrage zu ordnen.
+Die Justiz-, Gemeinde- und Kirchendirektion macht von Amtes wegen die nötigen Erhebungen. Mit dem Entscheid in der Hauptsache ist auch die Kostenfrage zu ordnen.
 Art. 56
-2. Klage
-1 Wer durch den Beschwerdeentscheid seine Interessen in materieller Beziehung verletzt erachtet, hat
+2 Klage
+1
+Wer durch den Beschwerdeentscheid seine Interessen in materieller Beziehung verletzt erachtet, hat innerhalb der Frist von dreissig Tagen nach Eröffnung gegen die Beteiligten beim Richter Klage zu erheben. *
+2
 
-innerhalb der Frist von dreissig Tagen nach Eröffnung gegen die Beteiligten beim Richter Klage zu
-erheben.
-2 Für die Erledigung derartiger Streitfälle finden die in Artikel 22 ff. hiervor aufgestellten Vorschriften
+Für die Erledigung derartiger Streitfälle finden die in Artikel 22 ff. hiervor aufgestellten Vorschriften sinngemässe Anwendung.
+3
 
-sinngemässe Anwendung.
-3 Wird die Klage nicht eingereicht, so macht der Beschwerdeentscheid in bezug auf den Grundbucheintrag
-
-Regel. Dasselbe ist der Fall bezüglich der Verfügung des Amtsschreibers, gegen die nicht Beschwerde
-geführt wurde.
+Wird die Klage nicht eingereicht, so macht der Beschwerdeentscheid in bezug
+auf den Grundbucheintrag Regel. Dasselbe ist der Fall bezüglich der Verfügung des Grundbuchamts, gegen die nicht Beschwerde geführt wurde. *
 Art. 57
-IX. Anwendung eidgenössischer Vorschriften
-Bei Durchführung der Übertragungsarbeiten finden die bundesrechtlichen Vorschriften über das
-Grundbuch und die Grundbuchführung zweckentsprechende Anwendung.
-D. Die Einführung des schweizerischen Grundbuches
-Art. 58
-I. Zeitpunkt der Einführung
-Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] bestimmt den Zeitpunkt der
-Einführung des Grundbuches für einen Bezirk oder eine Gemeinde. Dabei ist auf die besondern
-Verhältnisse Rücksicht zu nehmen. Vor Einführung hat durch die Justizdirektion eine Prüfung sowohl der
-Aufnahmen als der Eintragungen im neu erstellten Grundbuch stattzufinden.
+Anwendung eidgenössischer Vorschriften
+1
+Bei Durchführung der Übertragungsarbeiten finden die bundesrechtlichen
+Vorschriften über das Grundbuch und die Grundbuchführung zweckentsprechende Anwendung.
+
+9
+
+215.321.2
+
+4 Die Einführung des schweizerischen Grundbuches
+Art. 58 *
+Zeitpunkt der Einführung
+1
+Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Zeitpunkt der Einführung des Grundbuchs für eine Gemeinde. Dabei ist auf die besonderen Verhältnisse Rücksicht zu nehmen. Vor Einführung hat durch die Justiz-,
+Gemeinde- und Kirchendirektion eine Prüfung sowohl der Aufnahmen als der
+Eintragungen im neu erstellten Grundbuch stattzufinden.
 Art. 59
-II. Bekanntmachung
-Der Zeitpunkt der Einführung des schweizerischen Grundbuches ist spätestens sechs Monate vorher
-öffentlich bekannt zu machen. Die Publikation erfolgt durch den Amtsschreiber je dreimal im Amtsblatt, im
-betreffenden Amts- oder Ortsanzeiger, sowie in anderer ortsüblicher Weise.
+Bekanntmachung
+1
+Der Zeitpunkt der Einführung des schweizerischen Grundbuches ist spätestens sechs Monate vorher öffentlich bekannt zu machen. Die Publikation erfolgt
+durch das Grundbuchamt je dreimal im Amtsblatt, im betreffenden Amts- oder
+Ortsanzeiger, sowie in anderer ortsüblicher Weise. *
 Art. 60
+Eigentümerwechsel
+1
+Die Grundeigentümer, die ihr Eigentumsrecht nicht nach gesetzlicher Vorschrift im kantonalen Grundbuch haben eintragen lassen, sind durch das
+Grundbuchamt brieflich aufzufordern, dies innert der Frist von drei Monaten,
+von der ersten Publikation gemäss Artikel 59 an gerechnet, vorzunehmen. Die
+Organe der Gemeinden sind verpflichtet, dem Grundbuchamt alle zur Ermittlung dieser Grundeigentümer erforderlichen Angaben unentgeltlich zu machen.
+2
 
-III. Eigentümerwechsel
-1 Die Grundeigentümer, die ihr Eigentumsrecht nicht nach gesetzlicher Vorschrift im kantonalen
-
-Grundbuch haben eintragen lassen, sind durch den Amtsschreiber brieflich aufzufordern, dies innert der
-Frist von drei Monaten, von der ersten Publikation gemäss Artikel 59 an gerechnet, vorzunehmen. Die
-Organe der Gemeinden sind verpflichtet, dem Amtsschreiber alle zur Ermittlung dieser Grundeigentümer
-erforderlichen Angaben unentgeltlich zu machen.
-2 Nach Ablauf dieser Frist hat der Einwohnergemeinderat derjenigen Gemeinde, in der sich die fraglichen
-
-Liegenschaften befinden, die Eintragung auf Kosten des Säumigen von Amtes wegen zu veranlassen.
+Nach Ablauf dieser Frist hat der Einwohnergemeinderat derjenigen Gemeinde, in der sich die fraglichen Liegenschaften befinden, die Eintragung auf
+Kosten des Säumigen von Amtes wegen zu veranlassen.
 Art. 61
-IV. Bestandteile des Grundbuches
-Die während der Dauer des Bereinigungsverfahrens der Grundbücher und vor Inkrafttreten des
-schweizerischen Grundbuches abgegebenen Anmeldungen über die Eintragung dinglicher Rechte, sowie
-die eingereichten Grundbuchbelege (Art. 16 des Gesetzes vom 27. Juni 1909 über die Breinigung der
-Grundbücher) bilden Bestandteile des Grundbuches. Dasselbe ist der Fall in bezug auf die Eintragungen
-im alten Grundbuch (Grundprotokoll), soweit im neuen Grundbuch Verweisungen auf dieselben enthalten
-sind.
+Bestandteile des Grundbuches
+1
+Die während der Dauer des Bereinigungsverfahrens der Grundbücher und vor
+Inkrafttreten des schweizerischen Grundbuches abgegebenen Anmeldungen
+über die Eintragung dinglicher Rechte, sowie die eingereichten Grundbuchbelege (Art. 16 des Gesetzes vom 27. Juni 1909 über die Bereinigung der Grundbücher) bilden Bestandteile des Grundbuches. Dasselbe ist der Fall in bezug
+auf die Eintragungen im alten Grundbuch (Grundprotokoll), soweit im neuen
+Grundbuch Verweisungen auf dieselben enthalten sind.
+
+215.321.2
+
+10
+
 Art. 62
-V. Belege
-1. Inhalt
-Nach Inkrafttreten des schweizerischen Grundbuches haben die Verträge über dingliche Rechte an
-Grundstücken nur die Benennung der Rechte und Lasten wie sie aus dem Grundbuche sich ergibt, zu
-enthalten.
+
+Belege
+1 Inhalt
+1
+Nach Inkrafttreten des schweizerischen Grundbuches haben die Verträge
+über dingliche Rechte an Grundstücken nur die Benennung der Rechte und
+Lasten wie sie aus dem Grundbuche sich ergibt, zu enthalten.
 Art. 63
-2. Format
-Für die Anfertigung der auf den Eigentumsübergang, die Verpfändung, die Dienstbarkeits- und
-Grundlasterrichtung Bezug habenden Belege ist ein einheitliches Papierformat zu verwenden. Der Staat
-stellt das Papier zum Selbstkostenpreise zur Verfügung.
+2 Format
+1
+Für die Anfertigung der auf den Eigentumsübergang, die Verpfändung, die
+Dienstbarkeits- und Grundlasterrichtung Bezug habenden Belege ist ein einheitliches Papierformat zu verwenden. Der Staat stellt das Papier zum Selbstkostenpreise zur Verfügung.
 Art. 64
-3. Ordnung und Aufbewahrung
-Die Belege werden bezirksweise in chronologischer Reihenfolge aufbewahrt. Über die Art und Weise der
-Numerierung und Einordnung wird die Justiz-, Gemeinde- und Kirchendirektion die nähern Vorschriften
-erlassen.
-E. Schluss- und Übergangsbestimmungen
+3 Ordnung und Aufbewahrung
+1
+Die Belege werden bezirksweise in chronologischer Reihenfolge aufbewahrt.
+Über die Art und Weise der Numerierung und Einordnung wird die Justiz-,
+Gemeinde- und Kirchendirektion die nähern Vorschriften erlassen. *
+
+5 Schluss- und Übergangsbestimmungen
 Art. 65
-I. Kantonales Grundbuch, Weiterführung
-Wo nach Vollendung der Übertragungen auf das schweizerische Grundbuchformular die Umstände die
-Einführung des schweizerischen Grundbuches noch nicht zulassen, wird das neu geschaffene Grundbuch
-als kantonales Grundbuch weitergeführt.
+Kantonales Grundbuch, Weiterführung
+1
+Wo nach Vollendung der Übertragungen auf das schweizerische Grundbuchformular die Umstände die Einführung des schweizerischen Grundbuches noch
+nicht zulassen, wird das neu geschaffene Grundbuch als kantonales Grundbuch weitergeführt.
 Art. 66
-II. Instruktionen der Justiz-, Gemeinde- und Kirchendirektion
-Die Justiz-, Gemeinde- und Kirchendirektion hat den Amtsschreibern die erforderlichen Weisungen und
-Instruktionen über die Durchführung des vorgesehenen Verfahrens zu erteilen.
+Instruktionen der Justiz-, Gemeinde- und Kirchendirektion *
+1
+Die Justiz-, Gemeinde- und Kirchendirektion hat den Grundbuchämtern die
+erforderlichen Weisungen und Instruktionen über die Durchführung des vorgesehenen Verfahrens zu erteilen. *
 Art. 67
+1
 Diese Verordnung tritt sofort in Kraft und ist in die Gesetzessammlung aufzunehmen.
+
 Bern, 9. Dezember 1911
+
 Im Namen des Regierungsrates
 Der Präsident: Burren
 Der Staatsschreiber: Kistler
 
-Anhang
-Änderungen
-15. 5. 1970 V über die Delegation von Verwaltungsbefugnissen des Regierungsrates, GS 1970/140 (Art.
-6), BSG 152.021, in Kraft am 1. 1. 1971
-2. 12. 1992 V GS 1992/440, in Kraft am 31. 12. 1992
-10. 11. 1993 V GS 1993/682, in Kraft am 1. 1. 1994
+11
+
+215.321.2
+
+Änderungstabelle - nach Beschluss
+Beschluss
+09.12.1911
+15.05.1970
+02.12.1992
+10.11.1993
+10.11.1993
+10.11.1993
+10.11.1993
+10.11.1993
+10.11.1993
+10.11.1993
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+
+Inkrafttreten
+09.12.1911
+01.01.1971
+31.12.1992
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Element
+Erlass
+Art. 58
+Art. 55 Abs. 1
+Art. 29 Abs. 2
+Art. 55
+Art. 55 Abs. 1
+Art. 56 Abs. 1
+Art. 64 Abs. 1
+Art. 66
+Art. 66 Abs. 1
+Titel 1
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Titel 2
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 29 Abs. 1
+Art. 30 Abs. 1
+Art. 31 Abs. 1
+Art. 33 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+II d 548 | II f 477
+1970 d 138 | f 142
+1992 d 440 | f 461
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+
+215.321.2
+Beschluss
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+
+12
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Element
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 39 Abs. 1
+Art. 43
+Art. 44
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49
+Art. 50 Abs. 1
+Art. 51 Abs. 1
+Art. 52 Abs. 1
+Art. 54 Abs. 1
+Art. 55 Abs. 1
+Art. 56 Abs. 3
+Art. 58
+Art. 59 Abs. 1
+Art. 66 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+
+13
+
+215.321.2
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 1
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Titel 2
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 1
+Art. 31 Abs. 1
+Art. 33 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 39 Abs. 1
+Art. 43
+Art. 44
+
+Beschluss
+09.12.1911
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+10.11.1993
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+
+Inkrafttreten
+09.12.1911
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.1994
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Änderung
+Erstfassung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+II d 548 | II f 477
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+1993 d 682 | f 725
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+
+215.321.2
+Element
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49
+Art. 50 Abs. 1
+Art. 51 Abs. 1
+Art. 52 Abs. 1
+Art. 54 Abs. 1
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 1
+Art. 55 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 3
+Art. 58
+Art. 58
+Art. 59 Abs. 1
+Art. 64 Abs. 1
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 1
+
+14
+Beschluss
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+10.11.1993
+02.12.1992
+10.11.1993
+14.10.2009
+10.11.1993
+14.10.2009
+15.05.1970
+14.10.2009
+14.10.2009
+10.11.1993
+10.11.1993
+10.11.1993
+14.10.2009
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.1994
+31.12.1992
+01.01.1994
+01.01.2010
+01.01.1994
+01.01.2010
+01.01.1971
+01.01.2010
+01.01.2010
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.2010
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+09-119
+1993 d 682 | f 725
+1992 d 440 | f 461
+1993 d 682 | f 725
+09-119
+1993 d 682 | f 725
+09-119
+1970 d 138 | f 142
+09-119
+09-119
+1993 d 682 | f 725
+1993 d 682 | f 725
+1993 d 682 | f 725
+09-119
