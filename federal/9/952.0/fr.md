@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)"
 short: "LB"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.0
 
 (Loi sur les banques, LB)1
-du 8 novembre 1934 (Etat le 1er janvier 2009)
+du 8 novembre 1934 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, 64 et 64bis de la constitution2,
@@ -48,6 +48,10 @@ b.
 aux gérants de fortune, aux notaires et aux agents d’affaires qui se bornent à
 administrer les fonds de leurs clients sans exercer d’activité bancaire.
 
+4 Seuls les établissements qui ont reçu une autorisation de l’Autorité fédérale de
+surveillance des marchés financiers (FINMA) en tant que banques peuvent faire
+figurer le terme de «banque» ou de «banquier» dans leur raison sociale ou dans la
+
 RO 51 121 et RS 10 325
 1
 Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
@@ -58,7 +62,7 @@ Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1
 FF 1934 I 172
 4
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1 ; FF 1970 I 1157).
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 5
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 1er fév. 1995 (RO 1995 246 252; FF 1993 I 757). Voir aussi les disp. fin. de cette
@@ -68,11 +72,8 @@ modification, à la fin du présent texte.
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
-4 Seuls les établissements qui ont reçu une autorisation de l’Autorité fédérale de
-surveillance des marchés financiers (FINMA) en tant que banques peuvent faire
-figurer le terme de «banque» ou de «banquier» dans leur raison sociale ou dans la
 désignation de leur but social ou encore s’en servir à des fins de publicité. L’art. 2,
 al. 3, est réservé.6
 5 La Banque nationale suisse et les centrales d’émission de lettres de gage ne sont
@@ -100,8 +101,7 @@ aux succursales de banques étrangères en Suisse;
 
 b.
 
-aux représentants de banques étrangères qui exercent leur activité en
-Suisse.11
+aux représentants de banques étrangères qui exercent leur activité en Suisse.11
 
 2 La FINMA édicte les dispositions de détail. Elle peut en particulier exiger que les
 
@@ -111,7 +111,8 @@ comptoirs disposent d’un capital de dotation suffisant et demander des sûret�
 principe de la reconnaissance mutuelle de réglementations équivalentes des activités
 bancaires et de mesures équivalentes prises dans le domaine de la surveillance des
 banques, qui prévoient que les banques des Etats parties au traité peuvent, sans
-
+requérir l’autorisation de la FINMA, ouvrir une succursale ou une représentation en
+Suisse.12
 6
 7
 8
@@ -119,6 +120,7 @@ banques, qui prévoient que les banques des Etats parties au traité peuvent, sa
 9
 10
 11
+12
 
 2
 
@@ -131,16 +133,16 @@ des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1). Il a é
 compte de cette modification dans tout le présent texte.
 RS 951.11
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1 ; FF 1970 I 1157).
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle
+teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 Banques et caisses d’épargne – LF
 
 952.0
-
-requérir l’autorisation de la FINMA, ouvrir une succursale ou une représentation en
-Suisse.12
 
 Chapitre II Autorisation pour la banque d’exercer son activité13
 Art. 314
@@ -171,8 +173,11 @@ influence n’est pas susceptible d’être exercée au détriment d’une gesti
 prudente et saine de la banque;
 d.17 les membres de la direction de la banque ont leur domicile en un lieu qui
 leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
-12
+3 La banque remettra à la FINMA ses statuts, ses contrats de société et ses règle-
 
+ments, et l’informera de toutes les modifications qui y seront apportées ultérieurement, en tant qu’elles ont trait au but social, à l’activité de l’établissement, au capital
+social ou à l’organisation interne. Les modifications ne pourront être inscrites au
+registre du commerce qu’après avoir été approuvées par la FINMA.
 13
 14
 15
@@ -180,13 +185,10 @@ leur permet d’exercer la gestion effective des affaires et d’en assumer la r
 
 17
 
-Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle
-teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1 ; FF 1970 I 1157).
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1 ; FF 1970 I 1157).
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 1er fév. 1995 (RO 1995 246 252; FF 1993 I 757).
 Introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995
@@ -200,13 +202,8 @@ modification, à la fin du présent texte.
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
-3 La banque remettra à la FINMA ses statuts, ses contrats de société et ses règle-
-
-ments, et l’informera de toutes les modifications qui y seront apportées ultérieurement, en tant qu’elles ont trait au but social, à l’activité de l’établissement, au capital
-social ou à l’organisation interne. Les modifications ne pourront être inscrites au
-registre du commerce qu’après avoir été approuvées par la FINMA.
 4 …18
 5 Toute personne physique ou morale qui envisage de détenir, ou de cesser de déte-
 
@@ -228,6 +225,10 @@ de vote. Il peut garantir l’intégralité ou une partie des engagements de la 
 Art. 3b23
 Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier,
 la FINMA peut subordonner l’octroi d’une autorisation à l’existence d’une surveillance consolidée adéquate par une autorité de surveillance des marchés financiers.
+Art. 3c24
+1 Deux ou plusieurs entreprises constituent un groupe financier si les conditions
+
+suivantes sont remplies:
 
 18
 19
@@ -237,6 +238,7 @@ la FINMA peut subordonner l’octroi d’une autorisation à l’existence d’u
 22
 
 23
+24
 
 4
 
@@ -254,15 +256,13 @@ Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1
 à la fin du présent texte.
 Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
 des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
+Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
 Banques et caisses d’épargne – LF
 
 952.0
 
-Art. 3c24
-1 Deux ou plusieurs entreprises constituent un groupe financier si les conditions
-
-suivantes sont remplies:
 a.
 
 au moins une banque ou un négociant en valeurs mobilières sont actifs dans
@@ -312,13 +312,11 @@ individuelle d’une banque.
 
 surveillance individuelle d’une banque ou d’une entreprise d’assurance ainsi qu’à
 celle d’un groupe financier ou d’assurance par l’autorité compétente.
-24
+
 25
 26
 27
 
-Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
 des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
@@ -330,7 +328,7 @@ des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Art. 3f28
 1 Les personnes chargées de la gestion, d’une part, et celles responsables de la haute
@@ -359,7 +357,7 @@ Art. 3bis 31
 
 réalisation des conditions ci-après, lorsqu’il s’agit d’une banque organisée selon le
 droit suisse mais qui est en mains étrangères, d’une succursale ou du représentant
-permanent d’une banque étrangère: 32
+permanent d’une banque étrangère:32
 a.33 la réciprocité est garantie par les Etats où les étrangers détenant des participations qualifiées ont leur domicile civil ou leur siège; les dispositions
 divergentes d’engagements internationaux sont réservées;
 
@@ -457,7 +455,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Art. 3quater 40
 1 Le Conseil fédéral peut prévoir, dans des traités internationaux, que les conditions
@@ -577,7 +575,7 @@ Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Art. 549
 
@@ -633,11 +631,11 @@ Banques et caisses d’épargne – LF
 
 952.0
 
-Chapitre V ...
+Chapitre V …
 Art. 7 à 956
 Art. 1057
 
-Chapitre VI ...
+Chapitre VI …
 Art. 11 à 1358
 Art. 1459
 
@@ -653,7 +651,7 @@ entreprises ne sont pas autorisées à accepter de tels dépôts et il leur est 
 propos des fonds déposés chez elles, de faire figurer le mot d’«épargne» dans leur
 raison sociale ou dans la désignation de leur but social, ou encore de s’en servir à
 des fins de publicité.61
-2 et 3 ...62
+2 et 3 …62
 
 56
 57
@@ -681,7 +679,7 @@ FF 1991 III 1).
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Art. 1663
 Sont réputées valeurs déposées selon l’art. 37d:64
@@ -699,18 +697,11 @@ fiduciaire pour le compte des clients déposants;
 les prétentions disponibles de la banque à des livraisons à l’encontre de tiers,
 résultant d’opérations au comptant, d’opérations à terme échues, d’opérations de couverture ou d’émissions pour le compte des clients déposants.
 
-Chapitre VIII Contrats de nantissement
+Chapitre VIII65 …
 Art. 17
-1 Toute banque qui se réserve le droit d’engager les valeurs reçues en nantissement,
 
-ou de les placer en report, est tenue de se faire donner par un acte spécial le consentement du débiteur gagiste.
-2 La banque ne doit à aucun moment engager les valeurs reçues en nantissement ni
-
-les placer en report pour un montant supérieur à celui dont elle est elle-même créancière à l’égard de son propre débiteur gagiste. Elle doit en outre veiller qu’aucun
-autre droit ne soit constitué au profit de tiers pour une valeur dépassant ce montant.
-
-Chapitre IX Contrôle et audit65
-Art. 1866
+Chapitre IX Contrôle et audit66
+Art. 1867
 1 Les banques, les groupes financiers et les conglomérats financiers chargent une
 
 société d’audit agréée d’effectuer un audit annuel. Celle-ci examine:
@@ -727,11 +718,17 @@ s’ils respectent le droit de la surveillance (audit prudentiel).
 
 organe de révision interne, celui-ci doit présenter ses rapports à la société d’audit.
 Les audits qui font double emploi doivent être évités.
+3 Le Conseil fédéral édicte des dispositions d’exécution relatives au contenu et à
+
+l’exécution des audits, à la forme des rapports et aux exigences applicables à la
+société d’audit. Il peut autoriser la FINMA à édicter des dispositions d’exécution sur
+les questions techniques.
 
 63
 64
 65
 66
+67
 
 12
 
@@ -739,6 +736,8 @@ Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigu
 le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+Abrogé par le ch. 5 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés, avec effet
+au 1er janv. 2010 (RS 957.1).
 Nouvelle expression selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance
 des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
@@ -748,38 +747,39 @@ Banques et caisses d’épargne – LF
 
 952.0
 
-3 Le Conseil fédéral édicte des dispositions d’exécution relatives au contenu et à
+Art. 19 à 2268
 
-l’exécution des audits, à la forme des rapports et aux exigences applicables à la
-société d’audit. Il peut autoriser la FINMA à édicter des dispositions d’exécution sur
-les questions techniques.
-Art. 19 à 2267
-
-Chapitre X Surveillance68
-Art. 2369
+Chapitre X Surveillance69
+Art. 2370
 La FINMA peut procéder elle-même à des contrôles directs auprès de banques, de
 groupes bancaires et de conglomérats financiers, lorsque de tels contrôles s’avèrent
 nécessaires en raison de leur importance économique, de la complexité des faits ou
 du contrôle de modèles internes.
-Art. 23bis 70
-1 et 2 ...71
+Art. 23bis 71
+1 et 2 …72
 3 La FINMA est autorisée à transmettre aux autres autorités suisses chargées de la
 
 surveillance des marchés financiers ainsi qu’à la Banque nationale les renseignements et les documents non accessibles au public dont elles ont besoin pour
-s’acquitter de leurs tâches.72
+s’acquitter de leurs tâches.73
 4 Dans la surveillance des exploitants de systèmes de paiement et de systèmes de
 
 règlement des opérations sur titres qui sont soumis à la présente loi, la FINMA
 collabore avec la Banque nationale. Elle coordonne ses activités avec celles de la
-Banque nationale et consulte celle-ci avant de rendre une décision.73
+Banque nationale et consulte celle-ci avant de rendre une décision.74
+Art. 23ter 75
+Afin d’assurer l’application de l’art. 3, al. 2, let. cbis, et 5, de la présente loi, la
+FINMA peut en particulier suspendre l’exercice des droits de vote attachés aux
+actions ou parts détenues par des actionnaires ou des associés ayant une participation
+qualifiée.
 
-67
 68
 69
 70
 71
 72
 73
+74
+75
 
 Abrogés par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RS 956.1).
@@ -795,28 +795,26 @@ Introduit par le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque n
 en vigueur depuis le 1er mai 2004 (RS 951.11).
 Introduit par le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
 en vigueur depuis le 1er mai 2004 (RS 951.11).
+Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808 art. 1; FF 1970 I 1157).
+Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 13
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
-Art. 23ter 74
-Afin d’assurer l’application de l’art. 3, al. 2, let. cbis, et 5, de la présente loi, la
-FINMA peut en particulier suspendre l’exercice des droits de vote attachés aux
-actions ou parts détenues par des actionnaires ou des associés ayant une participation
-qualifiée.
-Art. 23quater 75
-Art. 23quinquies 76
+Art. 23quater 76
+Art. 23quinquies 77
 1 En cas de retrait de leur autorisation d’exercer par la FINMA, les personnes mora-
 
 les, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et les
 raisons individuelles, radiées du registre du commerce. La FINMA désigne le liquidateur et surveille son activité.
 2 Les mesures désignées au chapitre XI sont réservées.
 
-Art. 23sexies 77
-Art. 23septies 78
+Art. 23sexies 78
+Art. 23septies 79
 1 Si une autorité étrangère de surveillance des marchés financiers, lors d’audits
 
 directs en Suisse, souhaite avoir accès à des informations qui sont liées directement
@@ -825,11 +823,8 @@ compte de clients, la FINMA recueille elle-même ces informations et les transme
 l’autorité requérante.
 2 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative79.
-
-74
-
-75
+administrative80.
+Art. 23octies 81
 
 76
 
@@ -839,11 +834,11 @@ administrative79.
 
 79
 
+80
+81
+
 14
 
-Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808 art. 1; FF 1970 I 1157).
-Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157).
 Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RS 956.1).
@@ -857,24 +852,26 @@ Introduit par le ch. I de la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). N
 teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 RS 172.021
+Introduit par le ch. I de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). Abrogé par
+le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers,
+avec effet au 1er janv. 2009 (RS 956.1).
 
 Banques et caisses d’épargne – LF
 
 952.0
 
-Art. 23octies 80
-Art. 2481
-1 ...82
+Art. 2482
+1 …83
 2 Dans les procédures visées aux chap. XI et XII, les créanciers et les propriétaires
 
-d’une banque ne peuvent recourir que contre l’homologation du plan d’assainissement et les opérations de réalisation. Les recours au sens de l’art. 17 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)83 sont exclus dans
-ces procédures.84
+d’une banque ne peuvent recourir que contre l’homologation du plan d’assainissement et les opérations de réalisation. Les recours au sens de l’art. 17 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)84 sont exclus dans
+ces procédures.85
 3 Le recours devant le Tribunal administratif fédéral n’a pas d’effet suspensif dans
 
 les cas visés à l’al. 2. Le juge instructeur peut restituer l’effet suspensif sur requête
-d’une partie.85
+d’une partie.86
 
-Chapitre XI86 Mesures en cas de risque d’insolvabilité
+Chapitre XI87 Mesures en cas de risque d’insolvabilité
 Art. 25
 
 Conditions
@@ -898,20 +895,22 @@ la liquidation de la banque (faillite bancaire) selon les art. 33 à 37g.
 2 Les mesures protectrices peuvent être ordonnées isolément ou conjointement à une
 
 procédure d’assainissement ou de liquidation.
+3 Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP88), à
 
-80
+l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO89) ainsi qu’à
+l’obligation d’aviser le juge (art. 729b, al. 2,90 CO) ne s’appliquent pas aux banques.
 
-81
 82
 83
 84
 85
-
 86
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). Abrogé par
-le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers,
-avec effet au 1er janv. 2009 (RS 956.1).
+87
+88
+89
+90
+
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
@@ -920,31 +919,30 @@ RS 281.1
 Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
 (RO 2004 2767 2776; FF 2002 7476).
 Introduit par le ch. I 16 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
-d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
+Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+RS 281.1
+RS 220
+Actuellement «art. 728c al. 3».
 
 15
 
 952.0
-
-Surveillance des banques, des caisses d'épargne et des fonds de placement
-
-3 Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP87), à
-
-l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO88) ainsi qu’à
-l’obligation d’aviser le juge (art. 729b, al. 2,89 CO) ne s’appliquent pas aux banques.
 Art. 26
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Mesures protectrices
 
-1 La FINMA peut prendre les mesures protectrices suivantes, notamment:90
+1 La FINMA peut prendre les mesures protectrices suivantes, notamment:91
 
 a.
 
 donner des instructions aux organes de la banque;
 
-b. 91 nommer un chargé d’enquête;
+b.92 nommer un chargé d’enquête;
 c.
 
 retirer aux organes leur pouvoir de représentation ou les démettre de leurs
@@ -953,7 +951,7 @@ fonctions;
 d.
 
 révoquer la société d’audit au sens de la présente loi ou l’organe de révision
-institué par le CO92;
+institué par le CO93;
 
 e.
 
@@ -976,7 +974,7 @@ des centrales d’émission de lettres de gage.
 2 Elle fait publier ces mesures de manière appropriée lorsque la publication est
 
 nécessaire à l’exécution des mesures ou à la protection de tiers.
-3 Le sursis déploie les effets prévus à l’art. 297 LP93, dans la mesure où la FINMA
+3 Le sursis déploie les effets prévus à l’art. 297 LP94, dans la mesure où la FINMA
 
 n’en décide pas autrement pour ce qui est du cours des intérêts.
 Art. 27
@@ -993,20 +991,18 @@ leur entrée en vigueur.
 système avant que la FINMA prenne des mesures, ou avant le moment où
 l’exploitant du système a eu ou aurait dû avoir connaissance de ces mesures, ne
 peuvent être révoqués que si les règles du système le permettent.
+3 Les mesures prévues à l’art. 26, al. 1, let. f à h, ne portent pas atteinte à la validité
 
-87
-88
-89
-90
+juridique des accords conclus préalablement en matière de compensation ou de réalisation de gré à gré de sûretés, lorsque ces dernières se composent de titres ou
+d’autres instruments financiers négociés sur un marché représentatif.
+
 91
 92
 93
+94
 
 16
 
-RS 281.1
-RS 220
-Actuellement «art. 728c al. 3».
 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
@@ -1016,13 +1012,9 @@ RS 281.1
 
 Banques et caisses d’épargne – LF
 
-952.0
-
-3 Les mesures prévues à l’art. 26, al. 1, let. f à h, ne portent pas atteinte à la validité
-
-juridique des accords conclus préalablement en matière de compensation ou de réalisation de gré à gré de sûretés, lorsque ces dernières se composent de titres ou
-d’autres instruments financiers négociés sur un marché représentatif.
 Art. 28
+
+952.0
 
 Délégué à l’assainissement et gestion de la banque pendant
 la procédure
@@ -1057,7 +1049,7 @@ Refus du plan d’assainissement
 
 Si, dans le délai de notification des objections, des créanciers représentant selon les
 livres de la banque plus de la moitié des créances colloquées en troisième classe
-selon l’art. 219, al. 4, LP94, refusent le plan d’assainissement, la FINMA ordonne la
+selon l’art. 219, al. 4, LP95, refusent le plan d’assainissement, la FINMA ordonne la
 liquidation en vertu des art. 33 à 37g.
 Art. 31
 
@@ -1065,7 +1057,7 @@ Homologation du plan d’assainissement
 
 La FINMA homologue le plan d’assainissement notamment s’il:
 
-94
+95
 
 a.
 
@@ -1080,14 +1072,6 @@ c.
 
 tient compte de manière appropriée des objections soulevées par les créanciers et les propriétaires;
 
-RS 281.1
-
-17
-
-952.0
-
-Surveillance des banques, des caisses d'épargne et des fonds de placement
-
 d.
 
 tient compte de la priorité des intérêts des créanciers sur ceux des propriétaires, ainsi que de l’ordre de collocation des créanciers;
@@ -1097,14 +1081,21 @@ e.
 garantit qu’après l’assainissement les conditions requises pour l’obtention
 d’une autorisation et les autres prescriptions légales seront respectées.
 
+RS 281.1
+
+17
+
+952.0
 Art. 32
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Prétentions
 
 1 Une fois que la FINMA a homologué le plan d’assainissement, la banque est
 
 autorisée à demander la révocation d’actes juridiques conformément aux art. 285 à
-292 LP95.
+292 LP96.
 2 Si le plan d’assainissement exclut pour la banque le droit de demander la révoca-
 
 tion d’actes juridiques prévue à l’al. 1, chaque créancier est habilité à demander une
@@ -1119,7 +1110,7 @@ décidée est déterminant.
 
 au sens de l’art. 39.
 
-Chapitre XII96 Liquidation de banques insolvables (faillite bancaire)
+Chapitre XII97 Liquidation de banques insolvables (faillite bancaire)
 Art. 33
 
 Ordre de liquidation et nomination des liquidateurs
@@ -1142,13 +1133,21 @@ Effets et procédure
 
 1 La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des
 
-art. 197 à 220 LP97.
+art. 197 à 220 LP98.
 2 Sous réserve des dispositions qui suivent, la liquidation est effectuée selon les
 
 règles prescrites aux art. 221 à 270 LP.
-95
+3 La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
+
+Art. 35
+
+Assemblée des créanciers et commission de surveillance
+
+1 Une assemblée des créanciers n’a lieu que si les liquidateurs l’estiment opportun.
+
 96
 97
+98
 
 18
 
@@ -1161,13 +1160,6 @@ Banques et caisses d’épargne – LF
 
 952.0
 
-3 La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
-
-Art. 35
-
-Assemblée des créanciers et commission de surveillance
-
-1 Une assemblée des créanciers n’a lieu que si les liquidateurs l’estiment opportun.
 2 La FINMA peut désigner une commission de surveillance. Elle en définit les
 tâches.
 
@@ -1189,60 +1181,72 @@ Engagements contractés lors de mesures protectrices
 En cas de liquidation, les engagements que la banque était habilitée à contracter
 durant la période d’exécution des mesures prévues à l’art. 26, al. 1, let. e à h, sont
 honorés avant toutes les autres créances.
-Art. 37a
+Art. 37a99
+Art. 37abis100 Remboursement immédiat
+1 Les dépôts visés à l’art. 37b, al. 1bis, sont payés immédiatement, hors de la collocation, à partir des actifs liquides disponibles, toute compensation étant exclue.
+2 La FINMA fixe dans chaque cas le montant maximal des dépôts immédiatement
 
-Petits dépôts
-
-1 Dans
-
-la mesure où il est possible de les contacter, les déposants au sens de
-l’art. 37b qui disposent d’une créance totale exigible de 5000 francs au plus sont
-désintéressés hors de la collocation aussi rapidement que possible, toute compensation étant exclue.
-2 La FINMA peut abaisser ce montant.
-
+remboursables. Elle tient compte de l’ordre des autres créanciers conformément à
+l’art. 219 LP101.
 Art. 37b
 
 Dépôts privilégiés
 
-1 Les dépôts qui ne sont pas libellés au porteur, y compris les obligations de caisse
-
-déposées auprès de la banque au nom du déposant, sont attribués, jusqu’à un montant maximal de 30 000 francs par créancier, à la deuxième classe au sens de
-l’art. 219, al. 4, LP98.
+1 …102
+1bis Les dépôts qui ne sont pas libellés au porteur, y compris les obligations de caisse
+déposées auprès de la banque au nom du déposant, sont attribués, jusqu’à un montant maximal de 100 000 francs par créancier, à la deuxième classe au sens de
+l’art. 219, al. 4, LP103.104
 2 Les dépôts auprès d’entreprises exerçant les activités d’une banque sans avoir reçu
 
 d’autorisation de la part de la FINMA ne jouissent d’aucun privilège.
 3 Une créance n’est privilégiée qu’une fois, même si elle a plusieurs titulaires.
+99
+100
+101
+102
+103
+104
 
+Cette disposition est suspendue du 20 déc. 2008 au 31 déc. 2010 (ch. II de la mod. du
+19 déc. 2008 – RO 2009 55; FF 2008 7951).
+Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+RS 281.1
+Cette disposition est suspendue du 20 déc. 2008 au 31 déc. 2010 (ch. II de la mod. du
+19 déc. 2008 – RO 2009 55; FF 2008 7951).
+RS 281.1
+Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+
+19
+
+952.0
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
+4 Les créances des fondations bancaires reconnues comme institutions de prévoyan-
+
+ce au sens de l’art. 82 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité105 ainsi que les créances des fondations
+de libre passage reconnues comme institutions de libre passage au sens de la loi du
+17 décembre 1993 sur le libre passage106 sont considérées comme des dépôts de
+chacun des preneurs de prévoyance ou assurés. Elles sont privilégiées, indépendamment des autres dépôts de chacun des preneurs de prévoyance ou assurés, à concurrence du montant maximal fixé à l’al. 1bis. 107
+5 Les banques doivent disposer en permanence de créances couvertes en Suisse, ou
+
+d’autres actifs situés en Suisse, à hauteur de 125 % de leurs dépôts privilégiés. La
+FINMA peut relever ce taux et, si les circonstances le justifient, accorder des dérogations, en particulier aux établissements qui disposent, de par la structure de leurs
+activités, d’une couverture équivalente.108
 Art. 37c
 
 Adaptation à la dévaluation de la monnaie
 
 Le Conseil fédéral peut adapter les montants figurant aux art. 37a et 37b à la dévaluation de la monnaie.
-98
+Art. 37d109
 
-RS 281.1
+Distraction de valeurs déposées
 
-19
-
-952.0
-Art. 37d
-
-Surveillance des banques, des caisses d'épargne et des fonds de placement
-
-Traitement des valeurs déposées
-
-1 En cas de liquidation de la banque, les valeurs déposées, au sens de l’art. 16, sont
-
-distraites de la masse en liquidation au bénéfice du déposant, sous réserve des droits
-de la banque à l’encontre du déposant.
-2 Si la banque en liquidation est elle-même déposante auprès d’un tiers, les valeurs
-
-déposées sont présumées être celles de ses clients; elles sont dès lors distraites de la
-masse en liquidation, conformément à l’al. 1.
-3 Le liquidateur de la banque doit remplir à l’encontre des tiers dépositaires les obli-
-
-gations relatives au dépôt et les obligations résultant d’opérations prévues à l’art. 16,
-ch. 3.
+Les valeurs déposées, au sens de l’art. 16, sont distraites conformément aux art. 17 et
+18 de la loi du 3 octobre 2008 sur les titres intermédiés110. En cas de découvert,
+l’art. 19 de cette loi est applicable.
 Art. 37e
 
 Distribution et fin de la procédure
@@ -1259,6 +1263,27 @@ Coordination avec des procédures à l’étranger
 1 Si la banque fait l’objet d’une procédure d’exécution forcée à l’étranger, la FINMA
 
 coordonne autant que possible la faillite bancaire avec les organes étrangers compétents.
+
+105
+106
+107
+
+RS 831.40
+RS 831.42
+Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+108 Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+109 Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RS 957.1).
+110 RS 957.1
+
+20
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 2 Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure
 étrangère liée à la faillite de la banque, le montant qu’il a obtenu sera imputé, après
 déduction des frais encourus, sur le dividende qui lui revient dans la procédure
@@ -1279,31 +1304,21 @@ l’Etat où la banque a son siège effectif.
 inclus dans l’état de collocation.
 4 Au surplus, les art. 166 à 175 de la loi fédérale du 18 décembre 1987 sur le droit
 
-international privé99 sont applicables.
+international privé111 sont applicables.
 
-99
-
-20
-
-RS 291
-
-Banques et caisses d’épargne – LF
-
-Chapitre XIII100
+Chapitre XIII112
 Art. 37h
-
-952.0
 
 Garantie des dépôts
 
 Principe
 
-1 Les banques veillent à garantir auprès de leurs comptoirs suisses les dépôts privilé-
-
-giés au sens de l’art. 37b. Celles qui détiennent de tels dépôts sont tenues d’adhérer à
-cet effet au système d’autorégulation des banques.
+1 …113
+1bis Les banques veillent à garantir auprès de leurs comptoirs suisses les dépôts
+privilégiés au sens de l’art. 37b, al. 1bis. Celles qui détiennent de tels dépôts sont
+tenues d’adhérer à cet effet au système d’autorégulation des banques.114
 2 Le système d’autorégulation est soumis à l’approbation de la FINMA.
-3 Il est approuvé s’il:
+3 Le système d’autorégulation est approuvé s’il:
 
 a.
 
@@ -1313,8 +1328,35 @@ l’ouverture de la procédure de liquidation prévue aux art. 33 à 37g;
 
 b.
 
-limite à 4 milliards de francs au maximum la somme de l’ensemble des
+…115
+
+bbis.116 limite à 6 milliards de francs au maximum la somme de l’ensemble des
 contributions dues;
+
+111
+112
+113
+114
+115
+116
+
+RS 291
+Anciennement avant art. 36. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003,
+en vigueur depuis le 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+Cette disposition est suspendue du 20 déc. 2008 au 31 déc. 2010 (ch. II de la mod. du
+19 déc. 2008 – RO 2009 55; FF 2008 7951).
+Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+Cette disposition est suspendue du 20 déc. 2008 au 31 déc. 2010 (ch. II de la mod. du
+19 déc. 2008 – RO 2009 55; FF 2008 7951).
+Introduit par le ch. I de la LF du 19 déc. 2008 (Renforcement de la protection des
+déposants), en vigueur du 20 déc. 2008 au 31 déc. 2010 (RO 2009 55; FF 2008 7951).
+
+21
+
+952.0
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 c.
 
@@ -1335,34 +1377,44 @@ Cession légale
 Les organismes de garantie au sens de l’art. 37h mis sur pied dans le cadre du système d’autorégulation sont subrogés dans les droits des déposants à raison du montant de leurs versements.
 
 Chapitre XIV Responsabilité et dispositions pénales
-Art. 38101
-1 La responsabilité civile des banquiers privés est régie par le CO102.
+Art. 38117
+1 La responsabilité civile des banquiers privés est régie par le CO118.
 2 Pour les autres banques, l’art. 39 est applicable.
 
-100
-
-Anciennement avant art. 36. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003,
-en vigueur depuis le 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-101 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-102 RS 220
-
-21
-
-952.0
-
-Surveillance des banques, des caisses d'épargne et des fonds de placement
-
-Art. 39103
+Art. 39119
 1 La responsabilité des fondateurs d’une banque, celle des organes chargés de la
 
 gestion, de la direction générale, de la surveillance et du contrôle de la banque et
-celle des liquidateurs et des sociétés d’audit104 nommés par la banque, sont régies
-par les dispositions du droit de la société anonyme (art. 752 à 760 CO105).
-2 ... 106
+celle des liquidateurs et des sociétés d’audit120 nommés par la banque, sont régies
+par les dispositions du droit de la société anonyme (art. 752 à 760 CO121).
+2 …122
 
-Art. 40 à 45107
-Art. 46108
+117
+118
+119
+120
+121
+122
+
+22
+
+Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
+1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+Nouvelle expression selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+RS 220
+Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
+
+Banques et caisses d’épargne – LF
+
+952.0
+
+Art. 40 à 45123
+Art. 46124
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire celui qui, intentionnellement:
@@ -1383,21 +1435,10 @@ conformément à l’art. 6.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
 
 peine pécuniaire est de 45 jours-amende au moins.
-Art. 47109
+Art. 47125
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire celui qui, intentionnellement:
-
-103
-104
-105
-106
-107
-108
-109
-
-22
-
 a.
 
 en sa qualité d’organe, d’employé, de mandataire ou de liquidateur d’une
@@ -1408,24 +1449,6 @@ son emploi;
 b.
 
 incite autrui à violer le secret professionnel.
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-Nouvelle expression selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance
-des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-RS 220
-Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juillet 2004
-(RO 2004 2767 2776; FF 2002 7476).
-Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-
-Banques et caisses d’épargne – LF
-
-952.0
 
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
@@ -1439,9 +1462,26 @@ l’emploi ou l’exercice de la profession a pris fin.
 gner l’autorité et de témoigner en justice sont réservées.
 6 La poursuite et le jugement des infractions réprimées par la présente disposition
 
-incombent aux cantons. Les dispositions générales du code pénal110 sont applicables.
-Art. 48111
-Art. 49112
+incombent aux cantons. Les dispositions générales du code pénal126 sont applicables.
+
+123
+
+Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juillet 2004
+(RO 2004 2767 2776; FF 2002 7476).
+124 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+125 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+126 RS 311.0
+
+23
+
+952.0
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
+Art. 48127
+Art. 49128
 1 Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement:
 
 a.
@@ -1462,150 +1502,151 @@ public sans bénéficier de l’autorisation imposée par la loi.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
 l’amende est de 10 000 francs au moins.
+Art. 50129
+Art. 50bis 130
+Art. 51131
+Art. 51bis 132
 
-110
-111
+127
+128
+129
+130
 
-RS 311.0
+131
+132
+
+24
+
 Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RS 956.1).
-112 Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
+Introduit par le ch. 22 de l’annexe au DPA (RS 313.0). Abrogé par le ch. 15 de l’annexe à
+la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au
+1er janv. 2009 (RS 956.1).
+Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
+Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé
+par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
 
-23
+Banques et caisses d’épargne – LF
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
-
-Art. 50113
-Art. 50bis 114
-Art. 51115
-Art. 51bis 116
-
 Chapitre XV Dispositions transitoires et finales
-Art. 52117
+Art. 52133
 Art. 53
 1 A l’entrée en vigueur de la présente loi sont abrogés:
 
-a.118 les dispositions cantonales sur les banques, à l’exception toutefois de celles
+a.134 les dispositions cantonales sur les banques, à l’exception toutefois de celles
 qui visent les banques cantonales, de celles qui régissent le commerce, à titre
 professionnel, des papiers-valeurs et de celles qui règlent la surveillance de
 l’application des prescriptions de droit cantonal contre les abus en matière
 d’intérêts;
 b.
 
-l’art. 57 du tit. fin. du code civil suisse119.
+l’art. 57 du tit. fin. du code civil suisse135.
 
 2 Les dispositions cantonales sur le privilège légal en faveur des dépôts d’épargne
 
 cessent leur effet si elles n’ont pas été remplacées, dans les trois ans à partir de
 l’entrée en vigueur de la présente loi, par de nouvelles dispositions conformes aux
 art. 15 et 16.
+Art. 54136
+Art. 55137
+Art. 56
+Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente loi et édictera
+les prescriptions nécessaires à son exécution.
+Date de l’entrée en vigueur: 1er mars 1935138
 
-113
-114
+Dispositions finales de la modification du 11 mars 1971139
+1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi140 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
+leur activité.
 
-115
-116
+133
+134
+135
+136
+137
+138
+139
+140
 
-117
-118
-119
-
-24
-
-Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Introduit par le ch. 22 de l’annexe au DPA (RS 313.0). Abrogé par le ch. 15 de l’annexe à
-la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv.
-2009 (RS 956.1).
-Abrogé par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé
-par le ch. 15 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RS 956.1).
 Disp. trans. sans objet.
 Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
 le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 RS 210
-
-Banques et caisses d’épargne – LF
-
-952.0
-
-Art. 54120
-Art. 55121
-Art. 56
-Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente loi et édictera
-les prescriptions nécessaires à son exécution.
-Date de l’entrée en vigueur: 1er mars 1935122
-
-Dispositions finales de la modification du 11 mars 1971123
-1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi124 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
-leur activité.
-2 Les sociétés financières qui sont désormais soumises à la présente loi s’annonce-
-
-ront à la FINMA dans les trois mois qui suivent son entrée en vigueur.
-3 Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans
-
-qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2,
-let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c125. A défaut, l’autorisation peut
-leur être retirée.
-4 A l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses
-
-de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions
-particulières.
-
-Dispositions finales de la modification du 18 mars 1994126
-1 Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la
-
-modification du 18 mars 1994127 de la présente loi, détiennent des dépôts du public
-de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux
-ans dès l’entrée en vigueur de la présente modification. La FINMA peut, le cas
-échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le
-justifient.
-
-120
-121
-122
-123
-124
-
 Abrogé par le ch. 17 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157).
 ACF du 26 fév. 1935 (RO 51 141)
 RO 1971 808; FF 1970 I 1157
 Cette loi est entrée en vigueur le 1er juillet 1971 (art. 1 de l’ACF du 24 juin 1971 –
 RO 1971 825).
-125 Cette disposition est abrogée.
-126 RO 1995 246; FF 1993 I 757
-127 RO 1995 246
 
 25
 
 952.0
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
+2 Les sociétés financières qui sont désormais soumises à la présente loi s’annonce-
+
+ront à la Commission des banques dans les trois mois qui suivent son entrée en
+vigueur.
+3 Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans
+
+qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2,
+let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c141. A défaut, l’autorisation peut
+leur être retirée.
+4 A l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses
+
+de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions
+particulières.
+
+Dispositions finales de la modification du 18 mars 1994142
+1 Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la
+
+modification du 18 mars 1994143 de la présente loi, détiennent des dépôts du public
+de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux
+ans dès l’entrée en vigueur de la présente modification. La Commission des banques
+peut, le cas échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le justifient.
 2 Les sociétés financières à caractère bancaire qui, avant l’entrée en vigueur de la
 
 présente modification, ont fait appel au public pour recevoir des fonds en dépôt avec
-l’autorisation de la FINMA, sont dispensées de requérir une nouvelle autorisation
-pour exercer une activité bancaire. Elles doivent se conformer aux prescriptions des
-art. 4bis et 4ter dans un délai d’une année à compter de l’entrée en vigueur de la
-présente modification.
+l’autorisation de la Commission des banques, sont dispensées de requérir une nouvelle autorisation pour exercer une activité bancaire. Elles doivent se conformer aux
+prescriptions des art. 4bis et 4ter dans un délai d’une année à compter de l’entrée en
+vigueur de la présente modification.
 3 Dans un délai d’une année à compter de l’entrée en vigueur de la présente modification, les banques sont tenues de se conformer aux dispositions de l’art. 3, al. 2,
 let. cbis et d, et de l’art. 4, al. 2bis.
 4 Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modifi-
 
-cation, les cantons doivent assurer le respect des dispositions de l’art. 3a128, al. 1, et
+cation, les cantons doivent assurer le respect des dispositions de l’art. 3a144, al. 1, et
 de l’art. 18, al. 1. Lorsque la surveillance au sens de l’art. 3a, al. 2, est transférée à la
-FINMA avant l’expiration de ce délai, la condition requise à l’art. 18, al. 1 doit être
-remplie au moment du transfert.
+Commission des banques avant l’expiration de ce délai, la condition requise à
+l’art. 18, al. 1 doit être remplie au moment du transfert.
 5 Toute personne physique ou morale qui détient dans une banque une participation
 
-qualifiée au sens de l’art. 3, al. 2, let. cbis, doit communiquer celle-ci à la FINMA
-dans un délai d’une année qui suit l’entrée en vigueur de la présente modification.
+qualifiée au sens de l’art. 3, al. 2, let. cbis, doit communiquer celle-ci à la Commission des banques dans un délai d’une année qui suit l’entrée en vigueur de la présente modification.
+
+141
+142
+143
+144
+
+26
+
+Cette disposition est abrogée.
+RO 1995 246; FF 1993 I 757
+RO 1995 246
+Cet article a actuellement une nouvelle teneur.
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 6 Les banques sont tenues de procéder à la communication annuelle conformément à
 
 l’art. 3, al. 6, la première fois une année au plus tard après l’entrée en vigueur de la
@@ -1613,14 +1654,14 @@ présente modification.
 7 Les banques organisées selon le droit suisse doivent, dans un délai de trois mois à
 
 compter de l’entrée en vigueur de la présente modification, communiquer à la
-FINMA toutes les filiales, succursales, agences et représentations qu’elles ont créées
-à l’étranger.
+Commission des banques toutes les filiales, succursales, agences et représentations
+qu’elles ont créées à l’étranger.
 
-Dispositions finales de la modification du 22 avril 1999129
+Dispositions finales de la modification du 22 avril 1999145
 1 Les banques cantonales qui étaient entièrement soumises à la surveillance de la
 
-FINMA au moment de l’entrée en vigueur de la présente loi sont considérées comme
-ayant obtenu l’autorisation conformément à l’art. 3.
+Commission des banques au moment de l’entrée en vigueur de la présente loi sont
+considérées comme ayant obtenu l’autorisation conformément à l’art. 3.
 2 En ce qui concerne la banque cantonale de Zoug, le canton n’est pas soumis à
 
 l’obligation de détenir plus d’un tiers des voix prévue à l’art. 3a, pour autant que le
@@ -1630,45 +1671,25 @@ décisions importantes ne puissent en aucun cas être prises sans l’accord du 
 
 assimilée à la participation du canton au sens de l’art. 3a, pour autant que la participation existante du canton ne soit pas réduite.
 
-128
-129
+Dispositions finales de la modification du 3 octobre 2003146
+1 Le système d’autorégulation est soumis à l’approbation de la Commission des
 
-26
+banques dans l’année qui suit l’entrée en vigueur de la présente modification.
+2 Si la Commission des banques décide la liquidation d’une banque avant l’entrée en
 
-Cet article a actuellement une nouvelle teneur.
-RO 1999 2405; FF 1998 3349
+vigueur de cette modification, la liquidation, le sursis bancaire ou le sursis concordataire sont régis par l’ancien droit.
 
-Banques et caisses d’épargne – LF
-
-952.0
-
-Dispositions finales de la modification du 3 octobre 2003130
-1 Le système d’autorégulation est soumis à l’approbation de la FINMA dans l’année
-
-qui suit l’entrée en vigueur de la présente modification.
-2 Si la FINMA décide la liquidation d’une banque avant l’entrée en vigueur de cette
-
-modification, la liquidation, le sursis bancaire ou le sursis concordataire sont régis
-par l’ancien droit.
-
-Dispositions finales de la modification du 17 décembre 2004131
+Dispositions finales de la modification du 17 décembre 2004147
 1 Quiconque dirige de fait depuis la Suisse, sans détenir une banque en Suisse, un
 
-groupe financier ou un conglomérat financier, doit s’annoncer auprès de la FINMA
-dans les trois mois à compter de l’entrée en vigueur de la présente modification.
-2 Les
+groupe financier ou un conglomérat financier, doit s’annoncer auprès de la Commission des banques dans les trois mois à compter de l’entrée en vigueur de la présente
+modification.
 
-groupes financiers et les conglomérats financiers existants sont tenus de
-s’adapter aux nouvelles dispositions dans le délai de deux ans à compter de l’entrée
-en vigueur de la présente modification.
+145
+146
+147
 
-3 Sur requête motivée, déposée avant l’échéance du délai, la FINMA peut prolonger
-
-celui-ci.
-
-130
-131
-
+RO 1999 2405; FF 1998 3349
 RO 2004 2767; FF 2002 7476
 RO 2005 5269; FF 2003 3353
 
@@ -1676,6 +1697,16 @@ RO 2005 5269; FF 2003 3353
 
 952.0
 
-28
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
-Surveillance des banques, des caisses d'épargne et des fonds de placement
+2 Les
+
+groupes financiers et les conglomérats financiers existants sont tenus de
+s’adapter aux nouvelles dispositions dans le délai de deux ans à compter de l’entrée
+en vigueur de la présente modification.
+
+3 Sur requête motivée, déposée avant l’échéance du délai, la Commission des ban-
+
+ques peut prolonger celui-ci.
+
+28
