@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2009-04-22"
-source: "https://www.lexfind.ch/tolv/59088/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/59090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ août
 
 Arrêté
 concernant les subventions sur l'énergie
-§
 
 Etat au
-22 avril 2009
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -77,20 +77,18 @@ Les communes n’ont droit qu’aux subventions pour les installations de
 chauffage au bois automatique avec réseaux de chaleur à distance.
 5
 
-Les subventions, pour des installations de chauffage automatique au bois,
-sans réseau de chaleur à distance, pour des installations solaires et pour des
-bâtiments MINERGIE et MINERGIE-P, sont réservées aux personnes
-physiques, y compris les PPE, et aux coopératives d'habitation.
-
+Les sociétés détenues en majorité par des communes ont les mêmes droits
+aux subventions que celles-ci.
 Objets
 subventionnés
 
 Art. 36) Peuvent bénéficier de subventions:
 a) les installations de chauffage au bois à alimentation automatique assurant
 la base des besoins en chaleur avec réseau de chaleur à distance;
+
 o
 
-§FO 2004 N 68
+FO 2004 N 68
 1)
 RSN 740.1
 2)
@@ -100,8 +98,9 @@ RSN 601.80
 4)
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16)
 5)
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93) , A du 20 décembre 2006 (FO 2006
-N° 98) et A du 15 décembre 2008 (FO 2008 N° 57)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) , A du 15 décembre 2008 (FO 2008
+er
+N° 57) et A du 17 février 2010 (FO 2010 N° 7) avec e ffet rétroactif au 1 janvier 2010
 6)
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) , A du 15 décembre 2008 (FO 2008
 N° 57) et A du 22 avril 2009 (FO 2009 N° 16)
@@ -128,7 +127,7 @@ construire a été octroyé avant le 1er janvier 2005.
 
 Conditions d'octroi
 
-Art. 4 1Les conditions générales sont fixées par des critères d'accès et des
+Art. 47) 1Les conditions générales sont fixées par des critères d'accès et des
 exigences, conformément au modèle d'encouragement harmonisé des cantons
 approuvé par la Conférence des directeurs cantonaux de l'énergie.
 2
@@ -138,7 +137,7 @@ L'annexe 1 du présent arrêté présente ces conditions.
 3
 
 Les conditions détaillées figurent sur les formulaires de requête édités par le
-service cantonal de l'énergie (ci-après: le service).
+service cantonal de l’énergie et de l’environnement (ci-après: le service).
 Tarifs
 
 Art. 5
@@ -185,7 +184,7 @@ Les dossiers incomplets ne seront pas traités.
 
 Promesse
 
-Art. 77) 1Après examen,
+Art. 78) 1Après examen,
 subventionnement.
 
 le
@@ -194,21 +193,25 @@ service
 
 statue
 
-2
-
-Celle-ci peut être assortie de charges ou conditions.
-
-7)
-
-2
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
 sur
 
 la
 
 promesse
+
+2
+
+Celle-ci peut être assortie de charges ou conditions.
+
+7)
+8)
+
+2
+
+er
+
+Teneur selon A du 17 février 2010 (FO 2010 N° 7) av ec effet rétroactif au 1 janvier 2010
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 
 de
 
@@ -232,8 +235,8 @@ mesuré du bâtiment est déterminant.
 
 Délais
 
-Art. 88) 1Si les travaux ont commencé avant l'octroi de la promesse de
-subventionnement par le service, le droit au subventionnement s'éteint.
+Art. 89) 1Aucune subvention n’est accordée pour des travaux déjà en cours ou
+achevés.
 2
 
 Le service peut toutefois tolérer le début des travaux s'il n'est pas possible
@@ -244,6 +247,10 @@ Ceci ne donne cependant aucun droit à la subvention requise.
 Le requérant a le devoir d'avertir le service de la fin des travaux, au plus tard
 24 mois après la date de la promesse. Passé ce délai et si aucune
 prolongation n'a été accordée par le service, le droit à la subvention s'éteint.
+
+4
+
+Sauf cas exceptionnel, la prolongation n’excédera pas une année.
 
 Contrôles
 
@@ -304,15 +311,17 @@ suspendus.
 
 Pour les subventions calculées sur la base d'une prévision énergétique, une
 partie de l'aide financière pourra être versée seulement après le contrôle des
-résultats de la première période complète d'exploitation. Ce dernier versement
-pourra être réduit si les résultats s'écartent de la prévision.
-8)
+9)
 
-Teneur selon A du 11 février 2009 (FO 2009 N°6)
+Teneur selon A du 11 février 2009 (FO 2009 N°6) et A du 17 février 2010 (FO 2010 N° 7)
+er
+avec effet rétroactif au 1 janvier 2010
 
 3
 
 740.100
+résultats de la première période complète d'exploitation. Ce dernier versement
+pourra être réduit si les résultats s'écartent de la prévision.
 5
 
 Les versements se font dans les limites des disponibilités budgétaires de
@@ -342,51 +351,46 @@ Le présent arrêté entre en vigueur le 1er septembre 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 décembre 20069)
+Disposition transitoire à la modification du 20 décembre 200610)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 28 novembre 200710)
+Disposition transitoire à la modification du 28 novembre 200711)
 Les demandes de subventions déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 15 décembre 200811)
+Disposition transitoire à la modification du 15 décembre 200812)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 11 février 200912)
+Disposition transitoire à la modification du 11 février 200913)
 Les demandes de subvention déjà enregistrées par le service, avant le 1er
 janvier 2009, sont traitées conformément à l'ancien droit.
 
-9)
+10)
 
 FO 2006 N° 98
 FO 2007 N° 91
-11)
-FO 2008 N° 57
 12)
+FO 2008 N° 57
+13)
 FO 2009 N°6
-10)
+11)
 
 4
 
 740.100
-ANNEXE 1
+ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 200913)
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 201014)
 (SELON MODELE HARMONISE DES CANTONS)
 Domaine
 
 Critères
 d’accès
-
-Exigences
-
-Tarifs des subventions aux
-propriétaires
 
 Bâtiment
 MINERGIE (y
@@ -398,80 +402,131 @@ d’habitation
 (catégorie I et II
 selon SIA 380/1)
 
+Exigences
 Construction neuve:
 label MINERGIE-P
 
--
+Tarifs des subventions aux
+propriétaires
+- Villa individuelle:
+10000 francs (forfait)
+- Villa jumelée ou en chaînette:
+2
+50 francs/m SRE
+2
+max. 180 m par unité
+d’habitation
+- Habitat collectif:
+2
+50 francs/m SRE
+2
+max. 130 m par logement
+2
+max. 800 m par immeuble
+Les cas des lotissements sont
+réservés
 
-Villa individuelle:
-7000 francs (forfait)
-
-Construction
-existante rénovée:
+Construction existante
+modernisée:
 label MINERGIE et
 MINERGIE-P
 
--
-
-Villa jumelée ou en chaînette:
+MINERGIE
+- Villa individuelle: 40 francs/m
+SRE
 2
-30 francs/m SRE
-2
-max. 180 m par unité d’habitation
+max. 200 m
 
--
-
-Habitat collectif:
 2
-30 francs/m SRE
+
+- Villa jumelée ou en chaînette:
+2
+40 francs/m SRE
+2
+max. 180 m par unité
+d’habitation
+- Habitat collectif : 40 francs/m
+SRE
 2
 max. 130 m par logement
 2
 max. 800 m par immeuble
 
-Les cas des lotissements sont réservés
-Emoluments d’attribution du label:
-A payer par les requérants selon les tarifs
-du règlement MINERGIE
-Après l’attribution d’un label définitif
-MINERGIE-P, l’émolument est remboursé
-Installation de
+2
+
+MINERGIE-P
+- Villa individuelle: 60 francs/m
+SRE
+2
+max. 200 m
+
+2
+
+- Villa jumelée ou en chaînette:
+2
+60 francs/m SRE
+2
+max. 180 m par unité
+d’habitation
+-
+
+Habitat collectif: 60 francs/m
+SRE
+2
+max. 130 m par logement
+2
+max. 800 m par immeuble
+
+Cette subvention cantonale
+s’additionne à celle du
+Programme national
+d’assainissement des bâtiments.
+Les cas des lotissements sont
+réservés
+
+14)
+
+er
+
+Teneur selon A du 17 février 2010 (FO 2010 N° 7) av ec effet rétroactif au 1 janvier 2010
+
+5
+
+2
+
+740.100
+Installation de Sur des
 capteurs
+bâtiments
 solaires
+existants
 thermiques
 
-Sur des
-bâtiments
-existants
+Essai de performance
+selon EN 12975-1/-2
 
-Essai de
-performance selon
-EN 12975-1/-2
-Garantie de
-performance
-SuisseEnergie
-
--
-
-Habitat individuel: 1'500 francs
+- Habitat individuel: 1500 francs
 (forfait)
 
--
+Garantie de performance
+SuisseEnergie
 
-Habitat collectif (le forfait est le
+- Habitat collectif (le forfait est le
 minimum)
-Capteurs tubulaires: 750 francs + 150
+Capteurs tubulaires: 750
+2
+francs + 150 francs/m
+Capteurs plats vitrés: 500
+2
+francs + 100 francs/m
+Capteurs plats non vitrés,
+sélectifs: 500 francs + 75
 2
 francs/m
-Capteurs plats vitrés: 500 francs +
-2
-100 francs/m
-Capteurs plats non vitrés, sélectifs:
-2
-500 francs + 75 francs/m
 2
 
-Max. 7m par unité d’habitation
+Max. 7 m par unité
+d’habitation
 Installation de
 chauffage
 central
@@ -483,76 +538,82 @@ plaquettes)
 Dans des
 bâtiments
 existants
+ou
+alimentant des
+réseaux de
+chaleur à
+distance
 
-Label de qualité
-Energie-bois Suisse
-Garantie de
-performance
+Label de qualité Energiebois Suisse
+
+Puissance nominale jusqu’à 70
+kW:
+
+Garantie de performance
 SuisseEnergie
 
-Puissance nominale jusqu’à 70 kW:
--
-
-Nouvelle installation: 700 francs + 100
-francs/kW, au minimum 3000 francs
-
--
-
-Remplacement: 280 francs + 40
-francs/kW
+- Nouvelle installation: 1000
+francs + 100 francs/kW, au
+minimum 3500 francs
+- Remplacement: 400 francs +
+40 francs/kW
 2
 
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
+max. 50 W/m SRE pour
+bâtiment postérieur à 1980
 2
 
-max. 70 W/m SRE pour bâtiment
-antérieur à 1980
+max. 70 W/m SRE pour
+bâtiment antérieur à 1980
+Puissance nominale de 70 à 500
+kW:
+Emission de particules solides
+3
+≤50 mg/m
+- Pour des installations
+équipées d’un filtre à
+particules, d’un électro filtre ou
+d’un laveur de gaz de fumée
+avec récupération de chaleur
+1) Installation ≤1000 MWh/a:
+10000 francs + 55 francs/
+MWh*a
+2) Installation >1000 MWh/a:
+55000 francs + 10 francs/
+MWh*a
+3) Installation >2000 MWh/a :
+évaluation de cas en cas
+- Pour des installations sans
+filtre à particules, électro filtre
+ou laveur de gaz de fumée
+avec récupération de chaleur
+1) Installation ≤1000 MWh/a:
+5000 francs + 50 francs/
+MWh*a
+2) Installation >1000 MWh/a:
+48000 francs + 7 francs/
+MWh*a
+3) Installation >2000 MWh/a:
 
-13)
-
-Teneur selon A du 15 décembre 2008 (FO 2008 N° 57), A du 11 février 2009 (FO 2009 N°6)
-et A du 22 avril 2009 (FO 2009 N° 16)
-
-5
+6
 
 740.100
-Puissance nominale de plus de 70 kW:
--
-
-Les 200 premiers MWh/a:
-75 ou 150 francs/MWh*a
-
--
-
-Dès le 201 MWh/a, par MWh/a
-suppl.: 55 ou 70 francs/MWh*a
-
--
-
-Dès le 401 MWh/a, par MWh/a
-suppl.: 45 ou 55 francs/MWh*a
-
--
-
-Dès le 1001 MWh/a, par MWh/a
-suppl.: 5 francs/MWh*a
-
-e
-
-e
-
-e
-
-En cas de remplacement: 40% des
-valeurs
-Les valeurs minimales s’appliquent aux
-installations qui ne respectent pas les
-exigences de l’OPAIR pour 2012
-Les valeurs maximales s’appliquent aux
-installations mises en service avant le 31
-décembre 2011, qui respectent les
-exigences de l’OPAIR 2012
+évaluation de cas en cas
+Puissance nominale supérieure à
+500 kW :
+Emission de particules solides
+3
+≤20 mg/m
+1) Installation ≤1000 MWh/a:
+10000 francs + 55 francs/
+MWh*a
+2) Installation >1000 MWh/a:
+55000 francs + 10 francs/
+MWh*a
+3) Installation >2000 MWh/a:
+évaluation de cas en cas
+En cas de remplacement 40%
+des valeur
 Réseau de
 chaleur à
 distance
@@ -562,10 +623,9 @@ extension ou
 densification
 
 Le réseau doit être
-alimenté tout ou
-partie par du bois
-
-Pour les propriétaires de réseaux:
+Pour les propriétaires de
+alimenté tout ou partie par réseaux:
+du bois
 30 francs/MWh*a
 
 Pompe à
@@ -577,100 +637,29 @@ de chauffages
 des bâtiments
 existants
 
-Certificat de qualité
-international pour
-pompes à chaleur
-Certificat de qualité
-des entreprises de
-forage géothermique
-Garantie de
-performance
+Label de qualité
+international pour pompes
+à chaleur
+Label de qualité des
+sondes géothermiques
+pour les entreprises de
+forage
+Garantie de performance
 SuisseEnergie
 
--
-
-Pompe à chaleur air-eau:
+- Pompe à chaleur air-eau:
 2000 francs (forfait)
-
--
-
-Pompe à chaleur sol/eau et eau/eau:
+- Pompe à chaleur sol/eau et
+eau/eau:
 1700 francs + 70 francs/kW,
 au minimum 3000 francs
-
-Pour les propriétaires privés de bâtiments
-existants raccordés: déductions fiscales
-
 2
 
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
+max. 50 W/m SRE pour
+bâtiment postérieur à 1980
 2
 
-max. 70 W/m SRE pour bâtiment
-antérieur à 1980
-
-6
-
-740.100
-ACTIONS SPECIALES 2009 DANS LE CADRE DES MESURES
-CONJONCTURELLES EN CAS DE CRISE
-Remplacement de
-chauffages
-électriques
-
-En cas de remplacement complet de chauffages électriques dans des bâtiments
-ne disposant pas de réseau hydraulique, les subventions pour chauffage au bois
-et pompe à chaleur sont triplées.
-Si le nouveau chauffage est assuré par un raccordement à un réseau de chaleur
-à distance utilisant des énergies renouvelables ou des rejets de chaleur, les
-tarifs des subventions pour chauffage au bois s’appliquent et sont doublées.
-
-Remplacement de
-fenêtres
-
-Les bâtiments faisant l’objet de remplacement de fenêtres, pour un montant d’au
-moins 10'000 francs, sans autres actions sur l’enveloppe de bâtiment,
-bénéficient d’une subvention cantonale équivalent à deux fois le tarif du
-programme bâtiment de la Fondation du Centime Climatique (PB-FCC) pour
-autant que les conditions de ce programme soient satisfaites pour les fenêtres.
-2
-Un bonus de 20 francs/m s’ajoute pour les fenêtres en bois.
-Les subventions pour rénovations MINERGIE peuvent être cumulées.
-
-Assainissement
-thermique de
-l’enveloppe des
-bâtiments (toit,
-dalles des
-combles, mur,
-fenêtre, sol) en
-collaboration avec
-le PB-FCC
-
-Les bâtiments faisant l’objet de travaux d’assainissement thermique de leur
-enveloppe et satisfaisant à toutes les conditions du PB-FCC, bénéficient d’une
-subvention cantonale équivalente à celle du PB-FCC et s’y additionnant.
-Les bâtiments faisant l’objet de travaux d’assainissement thermique de leur
-enveloppe, satisfaisant à toutes les conditions du PB-FCC excepté le fait qu’il ne
-sont pas chauffés avec des énergies fossiles, bénéficient d’une subvention
-cantonale équivalente à deux fois le tarif du PB-FCC.
-Les subventions pour rénovations MINERGIE peuvent être cumulées.
-
-Relations avec les Si la Confédération propose des mesures temporaires de stabilisation
-mesures fédérales conjoncturelle dans les mêmes domaines que ceux concernés par le présent
-arrêté, les subventions fédérales et cantonales peuvent être cumulées. Les
-conditions des alinéas 4 à 6 de l’article 5 s’appliquent au total des subventions.
-En cas de dépassement des budgets alloués par la Confédération et pour autant
-que les budgets cantonaux le permettent, le Canton peut compenser la perte de
-subvention fédérale. La même disposition s’applique en cas de désaccord entre
-la Confédération et le Canton portant sur les conditions d’octroi.
-Délais
-
-Les demandes doivent être adressées sur les formulaires ad hoc jusqu’au 31
-décembre 2009.
-En dérogation à l’article 8, alinéa 3, les travaux doivent être achevés au plus tard
-douze mois après l’établissement de la promesse de subventionnement par le
-service.
+max. 70 W/m SRE pour
+bâtiment antérieur à 1980
 
 7
