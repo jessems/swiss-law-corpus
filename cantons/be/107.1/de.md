@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/129806/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -192,9 +192,9 @@ Berichte, Studien und Gutachten werden zugänglich gemacht, wenn nicht überwieg
 private Interessen entgegenstehen.
 Art. 21
 6. Informationsstellen
-1 Die mediengerechte Information der Bevölkerung über die Tätigkeit der kantonalen Behörden obliegt
+1 Die mediengerechte Information der Bevölkerung über die Tätigkeit der kantonalen Behörden obliegt der
 
-dem Amt für Information [Fassung vom 18. 10. 1995] .
+zuständigen Stelle der Staatskanzlei [Fassung vom 31. 3. 2009] .
 2 Die Gesetzgebung kann für Teilbereiche besondere amtliche Informationsstellen vorsehen.
 
 Art. 22
@@ -333,11 +333,11 @@ Art. 32
 1. Kanton
 1 Medienschaffende, die sich regelmässig mit bernischen Angelegenheiten befassen, haben ein Recht auf
 
-Akkreditierung beim Amt für Information [Fassung vom 18. 10. 1995] .
-2 Die Staatskanzlei kann auf Antrag des Amtes für Information [Fassung vom 18. 10. 1995] und nach
+Akkreditierung bei der zuständigen Stelle der Staatskanzlei [Fassung vom 31. 3. 2009] .
+2 Die Staatskanzlei kann auf Antrag der zuständigen Stelle [Fassung vom 31. 3. 2009] und nach Anhörung
 
-Anhörung der journalistischen Berufsorganisationen die Akkreditierung von Medienschaffenden befristet
-aufheben, wenn diese unter Missachtung der von den journalistischen Berufsorganisationen anerkannten
+der journalistischen Berufsorganisationen die Akkreditierung von Medienschaffenden befristet aufheben,
+wenn diese unter Missachtung der von den journalistischen Berufsorganisationen anerkannten
 Standesregeln Informationen erlangen oder missbräuchlich verwenden.
 3 Eine Verordnung des Regierungsrats regelt die Einzelheiten, namentlich die mit der Akkreditierung
 
@@ -396,3 +396,5 @@ BAG 94–36, in Kraft am 1. 1. 1995
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
+31.3.2009 G
+über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
