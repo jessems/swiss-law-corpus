@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)"
 short: "VPRG"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20080401-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ zum Parlamentsressourcengesetz
 171.211
 
 (VPRG)1
-vom 18. März 1988 (Stand am 1. April 2008)
+vom 18. März 1988 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 14 des Parlamentsressourcengesetzes vom 18. März 19882
 (PRG),3
 beschliesst:
-Art. 1–24
+Art. 1 und 24
 Art. 35
 
 Mahlzeiten- und Übernachtungsentschädigung
@@ -364,7 +364,12 @@ Art. 1025
 
 Fraktionsbeiträge
 
-Der Grundbeitrag beträgt 94 500 Franken26, der Beitrag pro Mitglied 17 500 Franken27.
+1 Der Grundbeitrag beträgt 144 500 Franken, der Beitrag pro Mitglied 26 800 Fran-
+
+ken.
+2 Die Fraktionen berichten jeweils bis Ende März der Verwaltungsdelegation über
+
+die Verwendung der Beiträge im vergangen Rechnungsjahr.
 Art. 11
 
 Repräsentationsauslagen und Experten
@@ -373,12 +378,12 @@ Repräsentationsauslagen und Experten
 
 2 Die von den Kommissionen und Delegationen beigezogenen Experten und Aus-
 
-kunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.28 Für Gutachten und
+kunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.26 Für Gutachten und
 ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung
 festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen
 berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen
-festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.29
-Art. 1230
+festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.27
+Art. 1228
 
 Einschränkungen
 
@@ -396,17 +401,11 @@ teilnimmt.
 26
 27
 28
-29
-30
 
 6
 
-Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
-(AS 2005 713 715; BBl 2004 1485 1497).
-Beitrag gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217 1218; BBl
-2008 149 161).
-Beitrag gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217 1218; BBl
-2008 149 161).
+Fassung gemäss Ziff. I der V der BVers vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6571; BBl 2009 6197 6205).
 Fassung gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1219 1220;
 BBl 2008 149 161).
 Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008
@@ -416,22 +415,22 @@ Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez.
 
 V der BVers zum Parlamentsressourcengesetz
 
-Art. 1331
+Art. 1329
 
 171.211
 
 Referendum und Inkrafttreten
 
-1 Dieser Beschluss ist allgemeinverbindlich32; er untersteht jedoch auf Grund von
+1 Dieser Beschluss ist allgemeinverbindlich30; er untersteht jedoch auf Grund von
 
-Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198833 nicht dem
+Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198831 nicht dem
 Referendum.
-2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198834 in Kraft.
+2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198832 in Kraft.
 
+29
+30
 31
 32
-33
-34
 
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3632 3634; BBl 2002 4001 4006).
