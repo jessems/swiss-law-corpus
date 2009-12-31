@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "785.131"
 title: "Verordnung über den Schutz der einheimischen Pflanzen- und Tierwelt und ihrer Lebensräume"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2401/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/255447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/814"
 format: "pdf"
 ---
@@ -12,260 +12,313 @@ format: "pdf"
 785.131
 
 Verordnung
-über den Schutz der einheimischen Pflanzenund Tierwelt und ihrer Lebensräume
-(Naturschutzverordnung)
-Vom 17. September 1990
+über den Schutz der einheimischen Pflanzen- und Tierwelt
+und ihrer Lebensräume (Naturschutzverordnung)
+Vom 17. September 1990 (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 18 ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966 1) und § 23 des Dekretes über den Natur- und
-Landschaftsschutz vom 26. Februar 1985 2),
+gestützt auf Art. 18 ff. des Bundesgesetzes über den Natur- und Heimatschutz vom
+1. Juli 1966 1) und § 23 des Dekretes über den Natur- und Landschaftsschutz vom
+26. Februar 1985 2),
 beschliesst:
 
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
+Zweck
 1
-Diese Verordnung bezweckt die Erhaltung und Förderung der einheimi- Zweck
-schen wild wachsenden Pflanzen und frei lebenden Tiere, insbesondere
-deren seltener oder gefährdeter Arten, mit ihren Lebensräumen und
-Lebensbedingungen.
+Diese Verordnung bezweckt die Erhaltung und Förderung der einheimischen wild
+wachsenden Pflanzen und frei lebenden Tiere, insbesondere deren seltener oder gefährdeter Arten, mit ihren Lebensräumen und Lebensbedingungen.
 2
-Die eidgenössischen und kantonalen Bestimmungen über Jagd- und
-Vogelschutz sowie über die Fischerei bleiben vorbehalten.
+Die eidgenössischen und kantonalen Bestimmungen über Jagd- und Vogelschutz
+sowie über die Fischerei bleiben vorbehalten.
 § 2
+Mittel der Erhaltung
 1
-Mittel der
 Die Erhaltung wird verwirklicht durch
-Erhaltung
-– Bestimmungen des Artenschutzes
-– Schutz der Lebensräume (Biotopschutz)
-– Massnahmen des ökologischen Ausgleichs.
-2
-Das Departement Bau, Verkehr und Umwelt sorgt, in Zusammenarbeit
-mit den interessierten Organisationen und Amtsstellen, für die Verbreitung der Idee des Artenschutzes, des Biotopschutzes und des ökologi1) SR 451
-2) SAR 785.110
+a)
+Bestimmungen des Artenschutzes;
+b)
+Schutz der Lebensräume (Biotopschutz);
+c)
+Massnahmen des ökologischen Ausgleichs.
+
+1)
+2)
+
+SR 451
+SAR 785.110
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 785.131
-
-Naturschutzverordnung
-
-schen Ausgleichs in der Bevölkerung. Das Departement Bildung, Kultur
-und Sport sorgt für die Berücksichtigung dieser Anliegen im Schulunterricht. 1)
-
-Sammeln und
-Fangen zu
-Erwerbszwecken
-
-§ 3
-Bewilligungen für das Sammeln wildwachsender Pflanzen und für das
-Fangen freilebender Tiere zu Erwerbszwecken gemäss Art. 19 des Bundesgesetzes über den Natur- und Heimatschutz werden vom Departement
-Bau, Verkehr und Umwelt nur so weit erteilt, als der Weiterbestand einer
-Art am betreffenden Ort nicht gefährdet wird. 2)
 2
-Das organisierte Sammeln oder Fangen sowie die Werbung dafür sind
-verboten.
+
+Das Departement Bau, Verkehr und Umwelt sorgt, in Zusammenarbeit mit den interessierten Organisationen und Amtsstellen, für die Verbreitung der Idee des Artenschutzes, des Biotopschutzes und des ökologischen Ausgleichs in der Bevölkerung.
+Das Departement Bildung, Kultur und Sport sorgt für die Berücksichtigung dieser
+Anliegen im Schulunterricht. *
+§ 3
+Sammeln und Fangen zu Erwerbszwecken
 1
+Bewilligungen für das Sammeln wildwachsender Pflanzen und für das Fangen freilebender Tiere zu Erwerbszwecken gemäss Art. 19 des Bundesgesetzes über den Natur- und Heimatschutz werden vom Departement Bau, Verkehr und Umwelt nur so
+weit erteilt, als der Weiterbestand einer Art am betreffenden Ort nicht gefährdet
+wird. *
+2
+Das organisierte Sammeln oder Fangen sowie die Werbung dafür sind verboten.
 
-II. Artenschutz
-
-Geschützte
-Pflanzenarten
-
-Geschützte
-Tierarten
-
+2. Artenschutz
 § 4
+Geschützte Pflanzenarten
 1
 Die in Anhang A aufgeführten Pflanzenarten sind geschützt.
 2
-Es ist untersagt, Pflanzen dieser Arten zu beeinträchtigen oder in ihrem
-Bestand zu vermindern, namentlich zu pflücken, auszugraben, auszureissen, wegzuführen, anzubieten, zu verkaufen, zu kaufen oder sonst wie zu
-vernichten.
+Es ist untersagt, Pflanzen dieser Arten zu beeinträchtigen oder in ihrem Bestand zu
+vermindern, namentlich zu pflücken, auszugraben, auszureissen, wegzuführen, anzubieten, zu verkaufen, zu kaufen oder sonst wie zu vernichten.
 § 5
-Die in Anhang B aufgeführten Tierarten sind geschützt, zusätzlich zu
-den in der Jagd- und Fischereigesetzgebung des Bundes und des Kantons
-geschützten Arten.
+Geschützte Tierarten
+1
+Die in Anhang B aufgeführten Tierarten sind geschützt, zusätzlich zu den in der
+Jagd- und Fischereigesetzgebung des Bundes und des Kantons geschützten Arten.
 2
 Es ist untersagt
-– Tiere dieser Arten zu töten oder zu fangen sowie ihre Eier, Larven,
-Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder
-wegzunehmen
-– Tiere dieser Arten lebend oder tot, einschliesslich der Eier, Larven,
-Puppen und Nester, mitzuführen, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen
-oder bei solchen Handlungen mitzuwirken.
-1
-
-1) Fassung
-
-gemäss Ziff. 96 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 439).
-2) Fassung gemäss Ziff. 96 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 439).
-
-2
-
-Naturschutzverordnung
-
-785.131
-
+a)
+Tiere dieser Arten zu töten oder zu fangen sowie ihre Eier, Larven, Puppen,
+Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen;
+b)
+Tiere dieser Arten lebend oder tot, einschliesslich der Eier, Larven, Puppen
+und Nester, mitzuführen, zu versenden, anzubieten, auszuführen, andern zu
+überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
 § 6
+Schutz in Naturschutzzonen
 1
-In den Naturschutzzonen unterstehen alle Pflanzen und nicht jagdbaren Schutz in NaturTiere den Bestimmungen des Artenschutzes. Vorbehalten bleiben not- schutzzonen
-wendige Pflege- und Überwachungsmassnahmen.
+In den Naturschutzzonen unterstehen alle Pflanzen und nicht jagdbaren Tiere den
+Bestimmungen des Artenschutzes. Vorbehalten bleiben notwendige Pflege- und
+Überwachungsmassnahmen.
 2
-Naturschutzzonen sind Vogelreservate und unterliegen dem Verbot der
-Jagd gemäss Art. 11 Abs. 5 des Bundesgesetzes über die Jagd und den
-Schutz wild lebender Säugetiere und Vögel vom 20. Juni 1986 1). Ausgenommen sind Massnahmen der Hege und der Seuchenpolizei sowie zur
-Erhaltung der Artenvielfalt und zum Schutz der Lebensräume. Die
-Zuständigkeiten richten sich nach den kantonalen Vorschriften über Jagdaufsicht und Jagdpolizei.
-§ 7 2)
-Ausnahmebewilligungen für das Sammeln und Ausgraben geschützter AusnahmePflanzen und für das Fangen geschützter Tiere zu wissenschaftlichen bewilligungen
-sowie zu Lehr- und Heilzwecken gemäss Art. 22 Abs. 1 des Bundesgesetzes über den Natur- und Heimatschutz können vom Departement Bau,
-Verkehr und Umwelt nur so weit erteilt werden, als der Weiterbestand
-einer Art am betreffenden Ort nicht gefährdet wird.
+…*
 
-III. Schutz von Lebensräumen (Biotopschutz)
-§ 8
-Der Biotopschutz bezweckt die Erhaltung natürlicher Lebensräume und Zweck
--bedingungen für die wild wachsenden Pflanzen und frei lebenden Tiere.
-§ 9
-1
-Die Bezeichnung und Abgrenzung der Biotope richtet sich nach dem Schutzwürdigkeit
-System ökologischer Kennarten gemäss Anhang C sowie nach dem Vor- der Biotope
-kommen geschützter oder gefährdeter Pflanzen und Tiere. Es sind genügend Pufferflächen einzubeziehen.
 2
-Die Bewertung der Biotope richtet sich nach den Kriterien von § 6
-Abs. 3 des Dekretes über den Natur- und Landschaftsschutz.
-
-1) SR 922.0
-2) Fassung
-
-gemäss Ziff. 96 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 439).
-
-3
 
 785.131
+§ 7*
+Ausnahmebewilligungen
+1
+Ausnahmebewilligungen für das Sammeln und Ausgraben geschützter Pflanzen
+und für das Fangen geschützter Tiere zu wissenschaftlichen sowie zu Lehr- und
+Heilzwecken gemäss Art. 22 Abs. 1 des Bundesgesetzes über den Natur- und Heimatschutz können vom Departement Bau, Verkehr und Umwelt nur so weit erteilt
+werden, als der Weiterbestand einer Art am betreffenden Ort nicht gefährdet wird.
 
-Verfahren
-
-Kennzeichnung
-im Gelände
-
-Nutzung
-
-Naturschutzverordnung
-
+3. Schutz von Lebensräumen (Biotopschutz)
+§ 8
+Zweck
+1
+Der Biotopschutz bezweckt die Erhaltung natürlicher Lebensräume und -bedingungen für die wild wachsenden Pflanzen und frei lebenden Tiere.
+§ 9
+Schutzwürdigkeit der Biotope
+1
+Die Bezeichnung und Abgrenzung der Biotope richtet sich nach dem System ökologischer Kennarten gemäss Anhang C sowie nach dem Vorkommen geschützter
+oder gefährdeter Pflanzen und Tiere. Es sind genügend Pufferflächen einzubeziehen.
+2
+Die Bewertung der Biotope richtet sich nach den Kriterien von § 6 Abs. 3 des Dekretes über den Natur- und Landschaftsschutz.
 § 10
-Biotope sind grundsätzlich in der Nutzungsplanung als Schutzzonen
-auszuscheiden, sofern nicht andere Schutzmassnahmen in Frage kommen.
-Ihr Schutz ist nötigenfalls mit vorsorglichen Massnahmen gemäss § 9 des
-Dekretes über den Natur- und Landschaftsschutz sicherzustellen.
+Verfahren
+1
+Biotope sind grundsätzlich in der Nutzungsplanung als Schutzzonen auszuscheiden, sofern nicht andere Schutzmassnahmen in Frage kommen. Ihr Schutz ist nötigenfalls mit vorsorglichen Massnahmen gemäss § 9 des Dekretes über den Naturund Landschaftsschutz sicherzustellen.
 § 11
-Geschützte Biotope werden, soweit dies zweckmässig ist, im Gelände mit
-Markierungstafeln gemäss Anhang D gekennzeichnet.
+Kennzeichnung im Gelände
+1
+Geschützte Biotope werden, soweit dies zweckmässig ist, im Gelände mit Markierungstafeln gemäss Anhang D gekennzeichnet.
 § 12
+Nutzung
+1
 Die Nutzung der Biotope richtet sich in erster Linie nach der massgebenden Nutzungsordnung.
 2
-Soweit die Nutzungsordnung oder ein Bewirtschaftungsvertrag keine
-Ausnahmen vorsehen, darf in den geschützten Biotopen nichts vorgekehrt
-werden, was ihre Funktion als natürliche Lebensräume für Pflanzen und
-Tiere beeinträchtigen könnte.
-1
+Soweit die Nutzungsordnung oder ein Bewirtschaftungsvertrag keine Ausnahmen
+vorsehen, darf in den geschützten Biotopen nichts vorgekehrt werden, was ihre
+Funktion als natürliche Lebensräume für Pflanzen und Tiere beeinträchtigen könnte.
 
-IV. Ökologischer Ausgleich
-
-Zweck
-
-Umsetzung
-
-4
-
-§ 13
-Der ökologische Ausgleich nach Art. 18b Abs. 2 des Bundesgesetzes über
-den Natur- und Heimatschutz bezweckt insbesondere
-– den wild wachsenden Pflanzen und frei lebenden Tieren auch ausserhalb geschützter Biotope natürliche Lebensbedingungen zu erhalten
-und womöglich zu schaffen
-– den biologischen Austausch zwischen Biotopen durch Vernetzung zu
-fördern
-– die Artenvielfalt zu bewahren und wenn möglich zu mehren
-– das Landschaftsbild naturnah zu beleben
-– die möglichst naturnahe und schonende Bodennutzung zu erreichen.
-§ 14
-Bei Planungen, Güterregulierungen, bei der Erteilung von Bewilligungen
-und bei Unterhaltungsarbeiten von Kanton, Gemeinden und anderen
-Körperschaften und Anstalten des öffentlichen Rechts ist für Ausgleichsmassnahmen nach § 13 zu sorgen.
-
-Naturschutzverordnung
+3
 
 785.131
-
-V. Vollzug
-§ 15 1)
+4. Ökologischer Ausgleich
+§ 13
+Zweck
 1
-Kantonale Fachstelle gemäss Art. 25 Abs. 2 des Bundesgesetzes über Zuständigkeiten
-den Natur- und Heimatschutz ist die Abteilung Landschaft und Gewässer
-des Departements Bau, Verkehr und Umwelt.
+Der ökologische Ausgleich nach Art. 18b Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz bezweckt insbesondere
+a)
+den wild wachsenden Pflanzen und frei lebenden Tieren auch ausserhalb geschützter Biotope natürliche Lebensbedingungen zu erhalten und womöglich
+zu schaffen;
+b)
+den biologischen Austausch zwischen Biotopen durch Vernetzung zu fördern;
+c)
+die Artenvielfalt zu bewahren und wenn möglich zu mehren;
+d)
+das Landschaftsbild naturnah zu beleben;
+e)
+die möglichst naturnahe und schonende Bodennutzung zu erreichen.
+§ 14
+Umsetzung
+1
+Bei Planungen, Güterregulierungen, bei der Erteilung von Bewilligungen und bei
+Unterhaltungsarbeiten von Kanton, Gemeinden und anderen Körperschaften und
+Anstalten des öffentlichen Rechts ist für Ausgleichsmassnahmen nach § 13 zu sorgen.
+
+5. Vollzug
+§ 15 * Zuständigkeiten
+1
+Kantonale Fachstelle gemäss Art. 25 Abs. 2 des Bundesgesetzes über den Naturund Heimatschutz ist die Abteilung Landschaft und Gewässer des Departements
+Bau, Verkehr und Umwelt.
 2
-Zuständig für alle gestützt auf das Bundesgesetz über Natur- und Heimatschutz und die Verordnung über den Natur- und Heimatschutz zu
-erteilenden Bewilligungen sowie für Wiederherstellungsverfügungen
-gemäss Art. 24 des genannten Gesetzes ist das Departement Bau, Verkehr
-und Umwelt.
+Zuständig für alle gestützt auf das Bundesgesetz über Natur- und Heimatschutz und
+die Verordnung über den Natur- und Heimatschutz zu erteilenden Bewilligungen sowie für Wiederherstellungsverfügungen gemäss Art. 24 des genannten Gesetzes ist
+das Departement Bau, Verkehr und Umwelt.
 3
-Das Departement Bau, Verkehr und Umwelt kann durch Verfügung das
-Vorhandensein von geschützten Arten gemäss §§ 4 und 5 feststellen.
+Das Departement Bau, Verkehr und Umwelt kann durch Verfügung das Vorhandensein von geschützten Arten gemäss §§ 4 und 5 feststellen.
 § 16
+Überwachungsorgane und freiwillige Hilfskräfte
 1
-Die Gemeinderäte, die Kantonspolizei, das Forstpersonal, die Jagd- und Überwachungsund
-Fischereiaufseher sowie das Unterhaltspersonal für Gewässer und Natur- organe
-freiwillige
-schutzgebiete wachen über die Befolgung dieser Verordnung und bringen Hilfskräfte
-Verstösse zur Anzeige.
+Die Gemeinderäte, die Kantonspolizei, das Forstpersonal, die Jagd- und Fischereiaufseher sowie das Unterhaltspersonal für Gewässer und Naturschutzgebiete wachen
+über die Befolgung dieser Verordnung und bringen Verstösse zur Anzeige.
 2
-Das Departement Bau, Verkehr und Umwelt kann freiwillige Hilfskräfte
-ausbilden und einsetzen, welche die Idee und Informationen über den
-Biotop- und Artenschutz verbreiten sowie im Vollzug der Vorschriften
-und bei der Kontrolle über die Entwicklung der einheimischen Pflanzen
-und Tiere mitwirken. Sie erhalten einen Ausweis des Departements Bau,
-Verkehr und Umwelt. 2)
+Das Departement Bau, Verkehr und Umwelt kann freiwillige Hilfskräfte ausbilden
+und einsetzen, welche die Idee und Informationen über den Biotop- und Artenschutz
+verbreiten sowie im Vollzug der Vorschriften und bei der Kontrolle über die Entwicklung der einheimischen Pflanzen und Tiere mitwirken. Sie erhalten einen Ausweis des Departements Bau, Verkehr und Umwelt. *
+4
+
+785.131
 § 17
+Strafbestimmungen, Wiederherstellung
 1
-Verstösse gegen diese Verordnung oder gegen die gestützt auf sie ergan- Strafgenen Verfügungen werden gemäss Art. 24–24d des Bundesgesetzes über bestimmungen,
-Wiederden Natur- und Heimatschutz bestraft.
-herstellung
+Verstösse gegen diese Verordnung oder gegen die gestützt auf sie ergangenen Verfügungen werden gemäss Art. 24–24d des Bundesgesetzes über den Natur- und Heimatschutz bestraft.
 2
-Unabhängig von einem Strafverfahren kann gemäss Art. 24e des Bundesgesetzes über den Natur- und Heimatschutz die Wiederherstellung
-verlangt werden.
+Unabhängig von einem Strafverfahren kann gemäss Art. 24e des Bundesgesetzes
+über den Natur- und Heimatschutz die Wiederherstellung verlangt werden.
+§ 18
+Inkrafttreten und Aufhebung bisherigen Rechts
+1
+Diese Verordnung ist mit den Anhängen A–D in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1991 in Kraft.
+2
+Die Verordnung über den Schutz der einheimischen Pflanzenwelt vom 20. März
+1970 3) ist aufgehoben.
 
-1) Fassung
+Aarau, den 17. September 1990
 
-gemäss Ziff. 96 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 439).
-2) Fassung gemäss Ziff. 96 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 440).
+Regierungsrat Aargau
+Landammann
+SIEGRIST
+Staatsschreiber
+SIEBER
+
+3)
+
+AGS Bd. 7 S. 411
 
 5
 
 785.131
 
-Naturschutzverordnung
+Änderungstabelle - Nach Beschluss
+Beschluss
+17.09.1990
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+23.09.2009
 
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+6
 
-§ 18
-1
-Diese Verordnung ist mit den Anhängen A–D in der Gesetzessammlung
-zu publizieren. Sie tritt am 1. Januar 1991 in Kraft.
-2
-Die Verordnung über den Schutz der einheimischen Pflanzenwelt vom
-20. März 1970 1) ist aufgehoben.
+Inkrafttreten
+01.01.1991
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2010
+
+Element
+Erlass
+§ 2 Abs. 2
+§ 3 Abs. 1
+§7
+§ 15
+§ 16 Abs. 2
+§ 6 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+
+AGS Fundstelle
+Bd. 13 S. 305
+2005 S. 439
+2005 S. 439
+2005 S. 439
+2005 S. 439
+2005 S. 440
+2009 S. 334
+
+785.131
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 6 Abs. 2
+§7
+§ 15
+§ 16 Abs. 2
+
+Beschluss
+17.09.1990
+10.08.2005
+10.08.2005
+23.09.2009
+10.08.2005
+10.08.2005
+10.08.2005
+
+Inkrafttreten
+01.01.1991
+01.09.2005
+01.09.2005
+01.01.2010
+01.09.2005
+01.09.2005
+01.09.2005
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+
+AGS Fundstelle
+Bd. 13 S. 305
+2005 S. 439
+2005 S. 439
+2009 S. 334
+2005 S. 439
+2005 S. 439
+2005 S. 440
+
+7
+
+Anhang A
+
+785.131
 
 Anhang A
 
@@ -295,9 +348,13 @@ Coronilla coronata
 Cyclamen europaeum
 Cytisus sp.
 Daphne mezereum
-1) AGS Bd. 7 S. 411
-
-6
+Dianthus sp. 1)
+Digitalis sp.
+Drosera sp. 1)
+Epilobium dodonaei
+Eriophorum sp.
+Filipendula hexapetala
+Galanthus nivalis
 
 Dichtblättriger Eisenhut
 Graslilie
@@ -324,18 +381,16 @@ Berg-Kronwicke
 Europäische Zyklame
 Geissklee
 Gewöhnlicher Seidelbast
+Nelke
+Fingerhut
+Sonnentau
+Dodonaeus’ Weidenröschen
+Wollgras
+Sechskronblättrige Rüsterstaude
+Schneeglöcklein
+1
 
 785.131
-
-Naturschutzverordnung
-
-Dianthus sp. 1)
-Digitalis sp.
-Drosera sp. 1)
-Epilobium dodonaei
-Eriophorum sp.
-Filipendula hexapetala
-Galanthus nivalis
 Genista sp.
 Gentiana sp. 1)
 Geranium palustre
@@ -366,14 +421,18 @@ Narcissus pseudonarcissus
 Nuphar luteum 1)
 Nymphaea alba 1)
 Orchidaceae sp. 1)
+Ornithogalum sp.
+Parnassia palustris
+Phyllitis scolopendrium 1)
+Phyteuma orbiculare
+Pinguicula sp.
+Polystichum sp. 1)
+Potentilla verna
+Primula auricula
+2
 
-Nelke
-Fingerhut
-Sonnentau
-Dodonaeus’ Weidenröschen
-Wollgras
-Sechskronblättrige Rüsterstaude
-Schneeglöcklein
+Anhang A
+
 Ginster
 Enzian
 Sumpf-Storchschnabel
@@ -404,21 +463,19 @@ Osterglocke
 Gelbe Teichrose
 Weisse Seerose
 Orchideen
-
-7
+Milchstern
+Sumpf-Studentenröschen
+Hirschzunge
+Rundköpfige Rapunzel
+Fettblatt
+Schildfarn
+Frühlings-Fingerkraut
+Aurikel
 
 785.131
 
-Naturschutzverordnung
+Anhang A
 
-Ornithogalum sp.
-Parnassia palustris
-Phyllitis scolopendrium 1)
-Phyteuma orbiculare
-Pinguicula sp.
-Polystichum sp. 1)
-Potentilla verna
-Primula auricula
 Primula farinosa
 Prunella grandiflora
 Pulsatilla vulgaris 1)
@@ -448,17 +505,12 @@ Trifolium montanum
 Trifolium rubens
 Tulipa silvestris 1)
 Typha sp.
+Utricularia sp.
+Vaccinium uliginosum
+Vaccinium vitis-idaea
+Veronica teucrium
+1)
 
-8
-
-Milchstern
-Sumpf-Studentenröschen
-Hirschzunge
-Rundköpfige Rapunzel
-Fettblatt
-Schildfarn
-Frühlings-Fingerkraut
-Aurikel
 Mehl-Primel
 Grossblütige Brunelle
 Gewöhnliche Küchenschelle
@@ -488,24 +540,25 @@ Berg-Klee
 Purpur-Klee
 Wilde Tulpe
 Rohrkolben
-
-785.131
-
-Naturschutzverordnung
-
-Utricularia sp.
-Vaccinium uliginosum
-Vaccinium vitis-idaea
-Veronica teucrium
-1)
-
 Wasserschlauch
 Echte Moorbeere
 Preiselbeere
 Grosser Ehrenpreis
 
-Geschützt gemäss Verordnung des Bundesrates über den Natur- und
-Heimatschutz (NHVO).
+Geschützt gemäss Verordnung des Bundesrates über den Natur- und Heimatschutz
+(NHVO).
+
+3
+
+785.131
+
+4
+
+Anhang A
+
+785.131
+
+Anhang B
 
 Anhang B
 
@@ -538,6 +591,11 @@ Coenonympha oedippus
 Coenonympha hero
 Everes argiades
 Maculinea alcon
+Maculinea arion
+Maculinea teleius
+Maculinea nausithous
+Eurodryas aurinia
+Lycaena dispar
 
 Rote Waldameise (Gruppe)
 Hirschkäfer
@@ -562,24 +620,17 @@ Moorwiesenvögelchen
 Waldwiesenvögelchen
 Kurzschwänziger Bläuling
 Kleiner Moorbläuling
-
-9
-
-785.131
-
-Naturschutzverordnung
-
-Maculinea arion
-Maculinea teleius
-Maculinea nausithous
-Eurodryas aurinia
-Lycaena dispar
-
 Schwarz gefleckter Bläuling
 Grosser Moorbläuling
 Dunkler Moorbläuling
 Skabiosenscheckenfalter
 Grosser Feuerfalter
+
+1
+
+785.131
+
+Anhang B
 
 Vertebrata
 
@@ -589,25 +640,36 @@ Chiroptera
 Reptilia
 
 alle Fledermäuse
-alle Kriechtiere (Schlangen,
-Eidechsen, Blindschleichen)
-alle Lurche (Frösche, Unken,
-Kröten Salamander, Molche)
+alle Kriechtiere (Schlangen, Eidechsen,
+Blindschleichen)
+alle Lurche (Frösche, Unken, Kröten
+Salamander, Molche)
 Igel
 alle Spitzmäuse
 alle Schläfer
 Zwergmaus
-Edelmarder
 
 Amphibia
 Erinaceus europaeus
 Soricidae
 Gliridae
 Micromys minutus
-Martes martes
+... 1)
 
-Das eidgenössische und kantonale Jagd- und Fischereirecht führt weitere
-geschützte Wirbeltiere auf.
+Das eidgenössische und kantonale Jagd- und Fischereirecht führt weitere geschützte
+Wirbeltiere auf.
+
+1)
+
+2
+
+Aufgehoben durch Ziff. II./1. der Verordnung zum Jagdgesetz des Kantons Aargau
+(Jagdverordnung des Kantons Aargau, AJSV) vom 23. September 2009, in Kraft seit
+1. Januar 2010 (AGS 2009 S. 334).
+
+785.131
+
+Anhang C
 
 Anhang C
 
@@ -624,7 +686,6 @@ Eriophorum sp. *
 Menyanthes trifoliata *
 Oxycoccus quadripetalus
 Sphagnum sp. *
-10
 
 Rosmarinheide
 Moor-Birke
@@ -637,10 +698,6 @@ Wollgras
 Fieberklee
 Vierkronblättrige Moosbeere
 Torfmoose
-
-785.131
-
-Naturschutzverordnung
 
 Mergelböden, Quellsümpfe, Uferbereiche,
 Verlandungsgesellschaften und Flachmoore
@@ -658,6 +715,24 @@ Carex paradoxa
 Carex stellulata
 Carex tomentosa
 Carex vesicaria
+
+Kurzgranniger Fuchsschwanz
+Schwanenblume
+Scharfkantige Segge
+Davalls Segge
+Steife Segge
+Gelbe Segge
+Zierliche Segge
+Hosts Segge
+Hirsenfrüchtige Segge
+Rispen-Segge
+Sonderbare Segge
+Stern-Segge
+Filzfrüchtige Segge
+Blasen-Segge
+1
+
+785.131
 Ceratophyllum sp.
 Cirsium tuberosum *
 Equisetum limosum
@@ -679,21 +754,27 @@ Parnassia palustris *
 Peucedanum palustre
 Phragmites-Bestände
 Pinguicula sp. *
+Polygala amarella
+Potamogeton-Bestände
+Ranunculus sp.
+Rorippa amphibia
+Salix aurita
+Salix repens *
+Schoenoplectus lacustris *
+Schoenus sp.
+Scutellaria galericulata
+Senecio paludosus
+Serratula tinctoria *
+Sieglingia decumbens
+Sparganium sp. *
+Succisa pratensis *
+Tetragonolobus siliquosus *
+Tofieldia calyculata *
+Typha sp. *
+2
 
-Kurzgranniger Fuchsschwanz
-Schwanenblume
-Scharfkantige Segge
-Davalls Segge
-Steife Segge
-Gelbe Segge
-Zierliche Segge
-Hosts Segge
-Hirsenfrüchtige Segge
-Rispen-Segge
-Sonderbare Segge
-Stern-Segge
-Filzfrüchtige Segge
-Blasen-Segge
+Anhang C
+
 Hornblatt
 Knollige Kratzdistel
 Schlamm-Schachtelhalm
@@ -715,32 +796,6 @@ Sumpf-Studentenröschen
 Sumpf-Haarstrang
 Schilf-Bestände
 Fettblatt
-11
-
-785.131
-
-Naturschutzverordnung
-
-Polygala amarella
-Potamogeton-Bestände
-Ranunculus sp.
-Rorippa amphibia
-Salix aurita
-Salix repens *
-Schoenoplectus lacustris *
-Schoenus sp.
-Scutellaria galericulata
-Senecio paludosus
-Serratula tinctoria *
-Sieglingia decumbens
-Sparganium sp. *
-Succisa pratensis *
-Tetragonolobus siliquosus *
-Tofieldia calyculata *
-Typha sp. *
-Utricularia sp. *
-Veronica scutellata
-
 Sumpf-Kreuzblume
 Laichkraut-Bestände
 Hahnenfuss (weissblühend)
@@ -758,6 +813,14 @@ Wiesen-Abbiskraut
 Spargelerbse
 Kelch-Liliensimse
 Rohrkolben
+
+785.131
+
+Anhang C
+
+Utricularia sp. *
+Veronica scutellata
+
 Wasserschlauch
 Schild-Ehrenpreis
 
@@ -778,7 +841,22 @@ Carlina simplex *
 Carlina vulgaris *
 Centaurea scabiosa *
 Cirsium acaule *
-12
+Dianthus carthusianorum *
+Euphorbia verrucosa
+Globularia sp. *
+Helianthemum nummularium *
+Hippocrepis comosa *
+Linum tenuifolium *
+Ononis sp.
+Phyteuma orbiculare *
+Pimpinella saxifraga
+Potentilla verna *
+Primula veris
+Prunella grandiflora *
+Pulsatilla vulgaris *
+Ranunculus bulbosus
+Salvia pratgensis
+Scabiosa columbaria *
 
 Genfer-Günsel
 Gewöhnlicher Wundklee
@@ -796,34 +874,6 @@ Einfache Eberwurz
 Gewöhnliche Eberwurz
 Skabiosen-Flockenblume
 Stängellose Kratzdistel
-
-785.131
-
-Naturschutzverordnung
-
-Dianthus carthusianorum *
-Euphorbia verrucosa
-Globularia sp. *
-Helianthemum nummularium *
-Hippocrepis comosa *
-Linum tenuifolium *
-Ononis sp.
-Phyteuma orbiculare *
-Pimpinella saxifraga
-Potentilla verna *
-Primula veris
-Prunella grandiflora *
-Pulsatilla vulgaris *
-Ranunculus bulbosus
-Salvia pratgensis
-Scabiosa columbaria *
-Sedum sexangulare *
-Stachys recta *
-Teucrium chamaedrys *
-Teucrium montanum *
-Trifolium montanum *
-Veronica teucrium *
-
 Karthäuser-Nelke
 Warzen-Wolfsmilch
 Kugelblume
@@ -840,6 +890,19 @@ Gewöhnliche Küchenschelle
 Knolliger Hahnenfuss
 Wiesen-Salbei
 Tauben-Skabiose
+
+3
+
+785.131
+Sedum sexangulare *
+Stachys recta *
+Teucrium chamaedrys *
+Teucrium montanum *
+Trifolium montanum *
+Veronica teucrium *
+
+Anhang C
+
 Falscher Mauerpfeffer
 Aufrechter Ziest
 Echter Gamander
@@ -869,14 +932,8 @@ Mandel-Weide
 Wasser-Sternmiere
 Wiesenrauten
 
-13
-
-785.131
-
-Naturschutzverordnung
-
-Trockene Wälder (Föhren, Flaumeichen, Traubeneichen
-usw.) und Gebüsche
+Trockene Wälder (Föhren, Flaumeichen, Traubeneichen usw.) und
+Gebüsche
 Acer opalus
 Amelanchier ovalis
 Campanula persicifolia *
@@ -891,10 +948,8 @@ purpureo-coeruleum *
 Ornithogalum pyrenaicum *
 Prunus mahaleb
 Pyrola sp. *
-Rosa sp.
-(ohne arvensis und canina)
-Sorbus aria
-Stellaria holostea
+
+4
 
 Schneeballblättriger Ahorn
 Felsenmispel
@@ -909,13 +964,21 @@ Blauer Steinsame
 Pyrenäen-Milchstern
 Felsenkirsche
 Wintergrün
-Rose (ohne Feldrose und
-Hundsrose)
+
+785.131
+
+Anhang C
+
+Rosa sp.
+(ohne arvensis und canina)
+Sorbus aria
+Stellaria holostea
+
+Rose (ohne Feldrose und Hundsrose)
 Mehlbeerbaum
 Grossblumige Sternmiere
 
-Feuchte Wälder, Schluchtwälder, Wälder an Steilhängen
-usw.
+Feuchte Wälder, Schluchtwälder, Wälder an Steilhängen usw.
 Actaea spicata
 Alnus viridis
 Blechnum spicant *
@@ -930,7 +993,9 @@ Phyllitis scolopendrium *
 Polygonatum verticillatum
 Polystichum lonchitis *
 Pyrola sp. *
-14
+Ranunculus aconitifolius
+Scrophularia alata
+Taxus baccata
 
 Ähriges Christophskraut
 Grün-Erle
@@ -946,15 +1011,6 @@ Hirschzunge
 Quirlblättriges Salomonssiegel
 Lanzen-Schildfarn
 Wintergrün
-
-785.131
-
-Naturschutzverordnung
-
-Ranunculus aconitifolius
-Scrophularia alata
-Taxus baccata
-
 Eisenhutblättriger Hahnenfuss
 Geflügelte Braunwurz
 Eibe
@@ -980,6 +1036,12 @@ Aurikel
 Steinbrech
 Mauerpfeffer
 
+5
+
+785.131
+
+Anhang C
+
 Säume
 Agrimonia eupatoria
 Anthericum ramosum *
@@ -1002,6 +1064,9 @@ Trifolium alpestre *
 Trifolium rubens *
 Vicia dumetorum
 Vicia silvatica
+*
+
+6
 
 Gewöhnlicher Odermennig
 Ästige Graslilie
@@ -1024,18 +1089,21 @@ Hügel-Klee
 Purpur-Klee
 Hecken-Wicke
 Wald-Wicke
-15
-
-785.131
-
-Naturschutzverordnung
-
-*
 
 Diese Arten sind gleichzeitig gemäss Anhang A geschützt.
 
 Anhang D
 
+785.131
+
+Anhang D
+
 Kennzeichen zur Markierung von Naturschutzzonen
 
-16
+1
+
+785.131
+
+2
+
+Anhang D
