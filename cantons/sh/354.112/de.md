@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.112"
 title: "Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/72487/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14343"
 format: "pdf"
 ---
@@ -20,7 +20,9 @@ vom 2. März 2004
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 23 Abs. 4 des Gesetzes über die Organisation des
 Polizeiwesens (Polizeiorganisationsgesetz) vom 21. Februar
-2000 1) und Art. 87 der Strafprozessordnung für den Kanton
+1)
+und Art. 87 der Strafprozessordnung für den Kanton
+2000
 2)
 Schaffhausen (StPO) vom 15. Dezember 1986 ,
 verordnet:
@@ -50,7 +52,7 @@ Daten
 Amtsblatt 2004, S. 293.
 Schaffhauser Rechtsbuch 1997
 
-1/2004
+1/2010
 
 1
 
@@ -82,6 +84,19 @@ die Daten zur Erfüllung ihrer Aufgaben benötigen. Sie sind zur strikten Beacht
 Das Polizeikommando erteilt die Zugriffsberechtigungen und erlässt die nötigen Weisungen für den Datenzugriff sowie die Datensicherung.
 § 4
 Die Daten sind von den Bearbeitenden auf ihre Richtigkeit und Aktualität hin zu überprüfen.
+7)
+
+Nationaler
+Polizeiindex
+
+§ 4a
+1
+Zur Verbesserung der Suche nach Informationen über Personen
+und zur Vereinfachung der Rechtshilfe schliesst die Schaffhauser
+Polizei ihre Informationssysteme nach Massgabe des Bundesgesetzes über die polizeilichen Informationssysteme (BPI) an den Nationalen Polizeiindex an.
+2
+Der Umfang der erfassten Daten richtet sich nach Art. 17 Abs. 3
+BPI. Aus ermittlungstaktischen Gründen oder zum Schutz besonders sensibler Daten kann der Umfang der Datenweitergabe eingeschränkt werden.
 
 II.
 
@@ -89,6 +104,14 @@ Tagesjournal
 
 § 5
 Die Polizei führt mittels elektronischer Datenverarbeitung ein Tagesjournal.
+
+2
+
+Schaffhauser Rechtsbuch 1997
+
+354.112
+
+Registraturen und Datenverarbeitung bei der SH Polizei
 
 III.
 
@@ -99,27 +122,14 @@ Geschäftskontrolle
 1
 Die Polizei führt mittels elektronischer Datenverarbeitung eine
 Auftrags-, Pendenzen- und Geschäftskontrolle.
-
-Auftrags- und
-Pendenzenkontrolle
-
-2
-
 § 7
 1
-Die Auftrags- und Pendenzenkontrolle dient der Kontrolle über
-den Eingang, den Bearbeitungsstand und die Erledigung von Geschäften (inklusive Anzeigen und Requisitionen).
-
-Schaffhauser Rechtsbuch 1997
-
-354.112
-
-Registraturen und Datenverarbeitung bei der SH Polizei
-
+Die Auftrags- und Pendenzenkontrolle dient der Kontrolle über Auftrags- und
+den Eingang, den Bearbeitungsstand und die Erledigung von Ge- Pendenzenkontrolle
+schäften (inklusive Anzeigen und Requisitionen).
 2
 Die Abteilungen sind mit Zustimmung des Kommandanten befugt,
 eine eigene Auftrags- und Pendenzenkontrolle zu führen.
-
 § 8
 Die Geschäftskontrolle enthält die Daten über alle bearbeiteten be- Geschäftsziehungsweise erledigten Geschäfte. Sie bezweckt die Informati- kontrolle
 onsbeschaffung zur Aufklärung von Straftaten. Dazu gehören unter
@@ -146,6 +156,17 @@ Waffengesetzgebung gespeichert werden.
 In der Regel können folgende Grunddaten über natürliche Personen gespeichert werden:
 a) Name, Vorname, Geburtsname;
 b) Genannt- und Spitznamen;
+
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+3
+
+354.112
+
+Registraturen und Datenverarbeitung bei der SH Polizei
+
 c) Geburtsdatum und Geburtsort;
 d) Heimatort oder Heimatland; Ausländerstatus;
 e) Geschlecht;
@@ -156,17 +177,6 @@ i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail
 und Pager;
 j) Zivilstand, Geburtsdaten sowie Namen und Vornamen des Ehegatten und Angehöriger;
 k) Gesetzliche Vertreter;
-
-Schaffhauser Rechtsbuch 1997
-
-1/2004
-
-3
-
-354.112
-
-Registraturen und Datenverarbeitung bei der SH Polizei
-
 l) Beruf, Inhaberverhältnisse von Firmen;
 m) Militärische Einteilung;
 n) Verbindungen;
@@ -184,9 +194,6 @@ Angaben über die politische und religiöse Tätigkeit oder Gesinnung werden nic
 
 Geschäftsdaten
 
-Erkennungsdienstliche
-Daten
-
 4
 
 § 10
@@ -203,23 +210,27 @@ e) Hinweise auf die Täterschaft;
 f) Spuren;
 g) getroffene oder zu treffende Massnahmen;
 h) Verfügungen und Registraturvermerke.
-3
-Das Tatvorgehen bestimmt sich auf Grund des Polizeirapportes.
-§ 11
-1
-Erkennungsdienstliche Daten sind Angaben über erkennungsdienstliche Unterlagen.
-2
-In der Regel können folgende erkennungsdienstliche Daten gespeichert werden:
-a) Abnahmestelle, Abnahmedatum und Abnahmegrund;
-b) Ausweisdaten;
-c) Fotodatum und Fotonummer;
-d) Signalement und besondere Merkmale;
 Schaffhauser Rechtsbuch 1997
 
 354.112
 
 Registraturen und Datenverarbeitung bei der SH Polizei
 
+3
+
+Das Tatvorgehen bestimmt sich auf Grund des Polizeirapportes.
+
+§ 11
+1
+Erkennungsdienstliche Daten sind Angaben über erkennungs- Erkennungsdienstliche
+dienstliche Unterlagen.
+Daten
+2
+In der Regel können folgende erkennungsdienstliche Daten gespeichert werden:
+a) Abnahmestelle, Abnahmedatum und Abnahmegrund;
+b) Ausweisdaten;
+c) Fotodatum und Fotonummer;
+d) Signalement und besondere Merkmale;
 e) Profile auf bestimmte Tatvorgehen;
 f) Hinweise auf Fingerabdrücke, DNA-Profile, Schriftproben und
 Spurenvergleiche etc.
@@ -243,6 +254,16 @@ a) Ein- und Austrittsdatum, Ort;
 b) Haftart, Grund, Delikt;
 c) Verfügungen und Registraturvermerke.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2010
+
+5
+
+354.112
+
+Registraturen und Datenverarbeitung bei der SH Polizei
+
 V.
 
 Datensammlung gemäss Waffengesetzgebung
@@ -256,16 +277,6 @@ Juni 1997 5) .
 2
 Das Register enthält die anhand der eidgenössischen Formulare
 erhobenen Personendaten sowie die Waffendaten.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2004
-
-5
-
-354.112
-
-Registraturen und Datenverarbeitung bei der SH Polizei
 
 VI.
 
@@ -290,8 +301,6 @@ Tagesjournal
 
 Grunddaten
 
-Geschäftsdaten
-
 6
 
 § 17
@@ -302,18 +311,7 @@ Daten der Auftrags- und Pendenzenkontrolle werden nach 3 Jahren gelöscht.
 § 18
 1
 Grunddaten von natürlichen Personen werden nach deren Tode
-oder nach dem 80. Altersjahr gelöscht, sofern keine Geschäftsdaten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der
-Geschäftsdaten.
-2
-Grunddaten von Firmen und juristischen Personen werden nach
-deren Auflösung gelöscht, sofern keine Geschäftsdaten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der Geschäftsdaten.
-§ 19
-1
-Geschäftsdaten werden wie folgt gelöscht:
-a) nach 20 Jahren, soweit das Gesetz keine andere Regelung
-enthält;
-b) tatbestandsbezogene Daten mit unbekannter Täterschaft nach
-15 Jahren, bei Kapitalverbrechen nach 30 Jahren;
+oder nach dem 80. Altersjahr gelöscht, sofern keine Geschäftsda-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -321,6 +319,19 @@ Schaffhauser Rechtsbuch 1997
 
 Registraturen und Datenverarbeitung bei der SH Polizei
 
+ten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der
+Geschäftsdaten.
+2
+Grunddaten von Firmen und juristischen Personen werden nach
+deren Auflösung gelöscht, sofern keine Geschäftsdaten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der Geschäftsdaten.
+§ 19
+1
+Geschäftsdaten
+Geschäftsdaten werden wie folgt gelöscht:
+a) nach 20 Jahren, soweit das Gesetz keine andere Regelung
+enthält;
+b) tatbestandsbezogene Daten mit unbekannter Täterschaft nach
+15 Jahren, bei Kapitalverbrechen nach 30 Jahren;
 c) tatbestandsbezogene Daten mit bekannter Täterschaft nach 20
 Jahren, sofern kein weiteres polizeiliches Interesse daran besteht;
 d) administrative Geschäftsdaten nach 10 Jahren;
@@ -346,25 +357,9 @@ in hängigen Verfahren nach den entsprechenden Verfahrensordnungen.
 Die Daten der Geschäftskontrolle können ungeachtet der Erledigung des Verfahrens nur dann vorzeitig gelöscht oder berichtigt
 werden, wenn ein Eintrag nicht mit dem entsprechenden Polizeirapport übereinstimmt oder der Betroffene beweisen kann, dass
 der Eintrag offensichtlich falsch ist.
-
-IX.
-
-Schlussbestimmung
-
-§ 22
-1
-In-Kraft-Treten
-Diese Verordnung tritt am 1. April 2004 in Kraft.
-6)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Sie ersetzt die Verordnung über Registraturen bei der Kantonspolizei vom 18. Dezember 1990.
-Fussnoten:
-
 Schaffhauser Rechtsbuch 1997
 
-1/2004
+1/2010
 
 7
 
@@ -372,12 +367,28 @@ Schaffhauser Rechtsbuch 1997
 
 Registraturen und Datenverarbeitung bei der SH Polizei
 
+IX.
+
+In-Kraft-Treten
+
+Schlussbestimmung
+
+§ 22
+1
+Diese Verordnung tritt am 1. April 2004 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 6) und in die kantonale Gesetzessammlung aufzunehmen.
+3
+Sie ersetzt die Verordnung über Registraturen bei der Kantonspolizei vom 18. Dezember 1990.
+
+Fussnoten:
 1)
 2)
 3)
 4)
 5)
 6)
+7)
 
 8
 
@@ -387,5 +398,7 @@ SHR 174.100.
 SHR 174.101.
 SR 514.54f.
 Amtsblatt 2004, S. 293.
+Eingefügt durch RRB vom 24. November 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1773).
 
 Schaffhauser Rechtsbuch 1997
