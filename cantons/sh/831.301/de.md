@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/72965/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ taxen höchstens folgende Prozentsätze des allgemeinen Lebens8)
 bedarfes für Alleinstehende vergütet:
 a) bei einem Betreuungsaufwand der Stufe 0 des BewohnerinnenEinstufungs- und Abrechnungssystems (BESA) bis zu 240 Prozent (Fr. 123.--/Tag);
 b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1 bis zu
-240 Prozent (Fr. 123.--/Tag);
+260 Prozent (Fr. 133.--/Tag); 9)
 c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2 bis zu
 280 Prozent (Fr. 143.--/Tag);
 d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3 bis zu
@@ -49,7 +49,7 @@ bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung der B
 Amtsblatt 2007, S. 1773
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2010
 
 1
 
@@ -161,7 +161,7 @@ die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2010
 
 3
 
@@ -203,8 +203,7 @@ massgebend.
 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 3'000.-- Franken, so ist der AHVAusgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen. Sind die Voraussetzungen nach Absatz 1 nicht erfüllt,
 kann eine Kostenübernahme verweigert werden.
 4
-Innerhalb von zwölf Monaten können höchstens 5’000 Franken
-Zahnbehandlungskosten vergütet werden. In begründeten Ausnahmefällen kann die Höhe der Vergütung auch darüber liegen. 8)
+… 10)
 5
 Die Kostenvoranschläge und Rechnungen sind entsprechend den
 Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
@@ -460,10 +459,15 @@ Fussnoten:
 7) Amtsblatt 2007, S. 1773.
 8) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am 1. Januar 2009 (Amtsblatt 2008, S. 1787); genehmigt vom Eidgenössischen Departement des Innern am 16.
 Januar 2009.
+9) Fassung gemäss RRB vom 24. November 2009, in Kraft getreten am 1. Januar 2010 (Amtsblatt 2009, S. 1772); genehmigt vom Eidgenössischen Departement des Innern am 22.
+Dezember 2009.
+10) Aufgehoben durch RRB vom 24. November 2009, in Kraft
+getreten am 1. Januar 2010 (Amtsblatt 2009, S. 1772); genehmigt vom Eidgenössischen Departement des Innern am
+22. Dezember 2009.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 9
 
