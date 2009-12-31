@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "743.100"
 title: "Legge istituente l’Azienda elettrica ticinese"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/113826/it"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/113830/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20982"
 format: "pdf"
 ---
+
+9.1.7.2: L istituente l’Azienda elettrica ticinese - 25 giugno 1958
 
 9.1.7.2
 Legge
@@ -22,9 +24,11 @@ Art. 1
 Sotto la denominazione “Azienda elettrica ticinese” è istituita un’azienda cantonale, indipendente
 dalla amministrazione dello Stato, avente personalità giuridica propria e sede a Bellinzona.
 Lo Stato ne garantisce gli impegni.
-Scopo e indirizzi dell’azienda1)
+[1]
+Scopo e indirizzi dell’azienda
+[2]
 1L’azienda ha per scopo la produzione e il commercio di energia.
-Art. 22)
+Art. 2
 2L’azienda, tenuto conto delle norme della Legge cantonale sull’energia e degli indirizzi energetici cantonali
 concorre all’attuazione e al coordinamento delle scelte di politica energetica cantonale, alla produzione e
 alla commercializzazione di energia elettrica, di gas naturale e di energie alternative; promuove l’uso
@@ -33,52 +37,51 @@ nonché le ricerche e le sperimentazioni in materia di energie alternative.
 3In materia di altre energie, segnatamente di gas naturale, essa collabora con gli Enti pubblici, parapubblici
 e privati che si preﬁggono lo stesso scopo e concorre con essi alla realizzazione e alla gestione dei relativi
 impianti.
-Mezzi3)
-Art. 2a4) Per adempiere ai suoi compiti l’AET dispone:
+Mezzi
+
+[3]
+[4]
+Art. 2a
+Per adempiere ai suoi compiti l’AET dispone:
 a) dei mezzi che il Cantone le mette a disposizione (Titolo III della Legge cantonale sull’energia);
 b)
 delle forze idriche che lo Stato decide di utilizzare in proprio, secondo la legislazione cantonale e
 federale, di altri impianti propri, nonché delle quote di energia provenienti da esistenti o future
 partecipazioni.
+
 Amministrazione dell’azienda
-Art. 2b5)
+[5]
+Art. 2b
 Avuto riguardo al fabbisogno energetico cantonale, l’AET è amministrata secondo criteri
 commerciali.
-Energia elettrica di complemento6)
-Art. 37)
-Le aziende di distribuzione di energia nel Cantone coprono il fabbisogno di energia elettrica di
-complemento presso l’AET, acquistando da essa l’energia non proveniente da impianti propri o dalla propria
-quota di partecipazione a impianti idrici nel Cantone o da altri impianti già esistenti o da produttori in proprio
-ai sensi del l’articolo 15 della Legge cantonale sull’energia, a condizione che l’AET sia in grado di fornire
-l’energia a prezzi competitivi.
-Fornitura diretta
-Art. 3a8) Fatta eccezione per i casi in cui la fornitura, per ragioni tecniche, non risulta economica, spetta
-all’AET il diritto di fornire direttamente:
-a) l’energia necessaria ad opere e a cantieri propri o del Cantone, in particolare agli impianti delle strade
-nazionali, così come a importanti opere federali;
-b)
-l’energia necessaria alle industrie nel Cantone aventi un consumo annuo superiore ai 20 milioni di
-kWh, previa decisione del Consiglio di Stato, avuto riguardo degli obiettivi della legge cantonale
-sull’energia e degli interessi dei comuni toccati.
+Art. 3-3a…
+
+[6]
+
 Prezzi
-Art. 3b9) 1L’AET, con riserva di particolari circostanze di fatto che fossero d’ostacolo, fornisce l’energia a
+[7] 1
+Art. 3b
+L’AET, con riserva di particolari circostanze di fatto che fossero d’ostacolo, fornisce l’energia a
 prezzi competitivi alle aziende comunali o consortili o a organizzazioni di Comuni analoghe ai Consorzi che
 ne fanno richiesta.
 2Allo scopo di far fronte a tale impegno, l’AET favorisce la costituzione di consorzi regionali di distribuzione
-
 e programma i suoi interventi in vista delle scadenze delle concessioni di distribuzione.
 Esonero dalle imposte; compenso e riparto
 1L’azienda cantonale è esonerata da imposte e tasse che non siano quelle di concessione e di
 Art. 4
 esercizio.
 2A titolo di compenso per la perdita delle imposte comunali su impianti assunti o costruiti dall’azienda,
-questa versa ai Comuni un’indennità di fr. 13,60 per anno e per chilowatt lordo10).
-3Da tale importo viene in primo luogo dedotta la somma necessaria a corrispondere un’indennità di fr. 5.per testa di popolazione ai Comuni del bacino imbrifero, ritenuto un minimo di fr. 8'750.11).
+[8]
+questa versa ai Comuni un’indennità di fr. 13,60 per anno e per chilowatt lordo .
+3Da tale importo viene in primo luogo dedotta la somma necessaria a corrispondere un’indennità di fr. 5.[9]
+per testa di popolazione ai Comuni del bacino imbrifero, ritenuto un minimo di fr. 8'750. .
 4L’importo da ripartire per questo titolo non può essere superiore alla metà della somma disponibile.
+
 Qualora lo superi, si decurtano in primo luogo, proporzionalmente, gli importi eccedenti il minimo assicurato
 ad ogni Comune, indi, per la rimanenza, i minimi medesimi.
 5Nel caso di impianti sovrastanti l’uno all’altro, appartenenti a diverse aziende, l’indennità per testa di
-popolazione è decurtata degli importi provenienti da terzi, così da non superare, complessivamente, i fr. 5.per abitante ed il massimo di fr. 8’750.-12).
+popolazione è decurtata degli importi provenienti da terzi, così da non superare, complessivamente, i fr. 5.[10]
+per abitante ed il massimo di fr. 8’750..
 6L’indennità non distribuita per questo titolo viene aggiunta alla porzione residuante per l’ulteriore riparto.
 7L’indennità residuante è assegnata, per il 50%, in ragione della perequazione.
 8L’ulteriore 50% è attribuito:
@@ -89,7 +92,9 @@ b) per il 40% ai medesimi Comuni in proporzione della cifra indicativa costituit
 lunghezze di sponda dei corsi d’acqua entro le giurisdizioni comunali, moltiplicate per i rispettivi deflussi
 naturali misurati alla captazione.
 Vigilanza
-Art. 513) 1L’azienda è posta sotto la vigilanza dello Stato.
+[11]
+1L’azienda è posta sotto la vigilanza dello Stato.
+Art. 5
 2Il rapporto di gestione, i conti ed il rapporto dei revisori sono sottoposti ogni anno al Gran Consiglio per la
 ratifica.
 3Ogni due anni l’AET sottopone al Gran Consiglio per discussione un rapporto sull’attività prevista che
@@ -100,10 +105,12 @@ commerciali, in quanto domandino l’accensione di mutui eccedenti il normale fa
 concessione di importanti garanzie a lunga scadenza, sono soggetti all’approvazione del Gran Consiglio.
 Commissione del controllo
 del mandato pubblico dell’AET
+[12]
 1
-Art. 5a14) L’adempimento del mandato pubblico attribuito all’Azienda dalla presente legge viene veriﬁcato
-da una Commissione di controllo composta da un membro per gruppo parlamentare, nominati dal Gran
-Consiglio tra i membri della Commissione speciale dell’energia per la durata della legislatura.
+Art. 5a
+L’adempimento del mandato pubblico attribuito all’Azienda dalla presente legge viene
+veriﬁcato da una Commissione di controllo composta da un membro per gruppo parlamentare, nominati dal
+Gran Consiglio tra i membri della Commissione speciale dell’energia per la durata della legislatura.
 2
 I membri sono rieleggibili.
 3
@@ -119,17 +126,18 @@ Organi
 Art. 6
 Gli organi dell’ azienda sono:
 1. Il consiglio di amministrazione;
-2. …15)
+[13]
+2. …
 3. La direzione;
 4. L’ufficio di revisione.
 a) Consiglio di amministrazione; composizione
+[14]
 1
-Art. 716)
-Il consiglio di amministrazione si compone di 7 membri scelti fra cittadini svizzeri domiciliati nel
-Cantone; esso è nominato dal Consiglio di Stato.
+Art. 7
+Il consiglio di amministrazione si compone di 7 membri scelti fra cittadini svizzeri domiciliati
+nel Cantone; esso è nominato dal Consiglio di Stato.
 2
 Non sono eleggibili i membri dei consigli di amministrazione, di consigli direttivi, il personale dirigente di
-
 aziende elettriche private, i funzionari e gli impiegati dello Stato.
 3
 I suoi membri stanno in carica tre anni con scadenza il 31 agosto. I membri uscenti sono rieleggibili ﬁno a
@@ -137,17 +145,21 @@ una durata massima del mandato di 12 anni.
 4
 A scadenze annuali il Consiglio di Stato rinnova, rispettivamente due, due e tre mandati.
 5
-Verificandosi una vacanza fra i membri del consiglio di amministrazione, il Consiglio di Stato provvede
+Veriﬁcandosi una vacanza fra i membri del consiglio di amministrazione, il Consiglio di Stato provvede
 all’elezione complementare. Il periodo di nomina dell’eletto coincide con quello del suo predecessore.
 6
 Il consiglio di amministrazione nomina tra i suoi membri un presidente e un vice-presidente.
 7
 Nomina pure un segretario scelto fra i dipendenti dell’azienda.
+
 Criteri di nomina
-Art. 7a17) La formazione, la competenza e l’esperienza professionale sono criteri determinanti per la
+[15]
+Art. 7a
+La formazione, la competenza e l’esperienza professionale sono criteri determinanti per la
 nomina dei membri del consiglio di amministrazione.
 Convocazioni e sedute
-Art. 818)
+[16]
+Art. 8
 Il consiglio si riunisce, su convocazione del presidente o del vice-presidente, ogni qualvolta gli
 affari lo richiedono.
 Deve pure essere convocato quando un amministratore o il direttore lo chiedono con domanda scritta e
@@ -173,11 +185,18 @@ g) approva i contratti di acquisto e di vendita dell’energia, in quanto non de
 h) delibera sul rapporto di gestione, i conti annuali e il bilancio, all’intenzione del Consiglio di Stato e del
 Gran Consiglio;
 i) sottopone al Consiglio di Stato per l’approvazione le convenzioni sulla delimitazione delle zone.
-b) Regolamentazione interna19)
-Art. 1020) Il consiglio di amministrazione adotta un regolamento di gestione e di organizzazione.
-Art. 11-12 …21)
+[17]
+b) Regolamentazione interna
+[18]
+Art. 10
+Il consiglio di amministrazione adotta un regolamento di gestione e di organizzazione.
+Art. 11-12 …
+
+[19]
+
 c) La direzione: competenze
-Art. 13
+Art.
+13
 La direzione gestisce gli aﬀari correnti dell’azienda, e provvede al suo sviluppo. Essa
 rappresenta l’azienda e istruisce le pratiche di competenza del comitato e del consiglio, formulando il suo
 preavviso.
@@ -194,14 +213,15 @@ le decisioni degli organi dell’azienda, il conto perdite e profitti e il bilan
 Esso presenta annualmente il suo rapporto al Consiglio di Stato per il Gran Consiglio.
 I membri dell’ufficio hanno in ogni tempo il diritto di prendere visione dei libri contabili dell’azienda.
 Emolumenti
-
-Art. 1622)
+[20]
+Art. 16
 Gli emolumenti e indennità spettanti ai membri del consiglio e dell’uﬃcio di revisione, sono
 stabiliti dal Consiglio di Stato.
 Conti
 Art. 17
 L’esercizio dell’azienda si chiude il 31 dicembre di ogni anno.
 Entro tre mesi il conto di esercizio dovrà essere approvato dal consiglio di amministrazione e sottoposto
+
 all’ufficio di revisione.
 Entro sei mesi il conto di esercizio dovrà essere sottoposto al Gran Consiglio.
 Bilancio
@@ -213,20 +233,25 @@ Per compensare le perdite di valore degli impianti a seguito di usura e deterior
 amministrazione costituirà riserve da fissare di volta in volta.
 Il consiglio di amministrazione dovrà pure costituire riserve destinate a coprire le perdite di anni sfavorevoli.
 Destinazione dell’utile
-Art. 1923)
+[21]
+Art. 19
 L’utile rimanente dell’azienda, risultante dopo l’applicazione dell’articolo 18, è devoluto allo
 Stato.
 Rimedi di diritto
-Art. 19a24) Contro le decisioni di diritto amministrativo dell’azienda è dato ricorso al Tribunale cantonale
+[22]
+Art. 19a
+Contro le decisioni di diritto amministrativo dell’azienda è dato ricorso al Tribunale cantonale
 amministrativo.
 Entrata in vigore
 Art. 20
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato fissa la data dell’entrata in vigore. 25)
+[23]
+Il Consiglio di Stato fissa la data dell’entrata in vigore.
 
 Norma transitoria della legge 25 giugno 2009 che modiﬁca la legge istituente l’Azienda elettrica ticinese
-del 25 giugno 1958.26)
+[24]
+del 25 giugno 1958.
 1
 Il 31 agosto 2009 decadono tutti i mandati dei membri del consiglio di amministrazione.
 2
@@ -239,100 +264,59 @@ Successivamente i mandati vengono attribuiti in base all’art. 7.
 
 Pubblicata nel BU 1958, 145.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Nota marginale modificata dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-
-2)
-
 Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-
-3)
-
 Nota marginale modificata dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
 
-4)
-Art. modiﬁcato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; introdotto dalla L
-15.12.1981 - BU 1982, 13.
-5)
-
+Art. modiﬁcato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; introdotto dalla L 15.12.1981 - BU
+1982, 13.
+[5]
 Art. introdotto dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-
-6)
-
-Nota marginale modificata dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-
-7)
-Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
-precedente modifica: BU 1994, 105.
-
-8)
-Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
-precedente modifica: BU 1994, 105.
-9)
-Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
-precedente modifica: BU 1994, 105.
-10)
-Cpv. modiﬁcato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324; precedente modiﬁca:
-BU 1969, 69.
-11)
-
+[6]
+Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedenti modiﬁche: BU 1994, 105; BU
+2009, 54.
+[7]
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54; precedente modiﬁca:
+BU 1994, 105.
+[8]
+Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324; precedente modifica: BU 1969, 69.
+[9]
+Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
+[10]
 Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
 
-12)
-
-Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
-
-13)
+[11]
+[12]
+621.
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
 
 Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-
-14)
-Art. modiﬁcato dalla L 22.4.2009; in vigore dal 16.6.2009 - BU 2009, 250; precedente modiﬁca:
-BU 2007, 621.
-15)
-
+Art. modiﬁcato dalla L 22.4.2009; in vigore dal 16.6.2009 - BU 2009, 250; precedente modiﬁca: BU 2007,
 Numero abrogato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-16)
-Art. modiﬁcato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367; precedente modiﬁca:
-BU 1988, 347.
-17)
-
+Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367; precedente modifica: BU 1988, 347.
 Art. introdotto dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-18)
-
 Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-19)
-
 Nota marginale modificata dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-20)
-
 Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-21)
-
 Art. abrogati dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-22)
-
 Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-23)
-Art. modiﬁcato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; precedente modiﬁca:
-BU 1969, 69.
-24)
-
+Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; precedente modifica: BU 1969, 69.
 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
-
-25)
-
 Entrata in vigore: 1° settembre 1958 - BU 1958, 145.
-
-26)
-
 Nota transitoria introdotta il 25 giugno 2009; in vigore dal 1.9.2009 - BU 2009, 367.
