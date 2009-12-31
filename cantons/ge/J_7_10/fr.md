@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177081/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/177082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31567"
 format: "pdf"
 ---
@@ -42,9 +42,9 @@ c) les frais de maladie et d'invalidité qui peuvent être remboursés, en appli
 2 Pour les personnes vivant dans un home ou dans un établissement médico-social, en dérogation à l'article 11, alinéa 1, lettre c, de la loi fédérale, la part de la fortune nette prise en
 compte dans le calcul du revenu déterminant est de un huitième, respectivement de un cinquième pour les bénéficiaires de rentes de vieillesse, après déduction des franchises prévues
 par cette disposition.
-3 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant
-les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15, de ladite loi, qui ne sont pas applicables. Les règles
-d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
+3 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, à l'exception des règles concernant les diminutions de la valeur des
+immeubles et les déductions sociales sur la fortune, prévues aux articles 50, lettre e, et 58 de ladite loi, qui ne sont pas applicables. (21) Les règles d'évaluation prévues par la loi
+fédérale et ses dispositions d'exécution sont réservées.
 
 Chapitre II Organisation
 Art. 3 Organe d’exécution
@@ -179,10 +179,12 @@ l’assurance-invalidité
 17.11.2006
 13.12.2007
 11.11.2008
+27.09.2009
 
 27.01.2007
 01.01.2008
 11.11.2008
+01.01.2010
 
 Modifications :
 1. n. : (d. : 9/2 >> 9/3) 9/2;
@@ -212,3 +214,4 @@ n.t. : 1/a, 3/1, 4/1, 5, 6, chap. III
 18. a. : 14
 19. n. : cons., 1/2; n.t. : 2, 5, 6, 11/c, 13
 20. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 4/1, 4/2, 5B/1, 5B/3, 5B/4, 6, 7, 8/1, 10/1, 10/2, 10/3, 11, 12/1)
+21. n.t. : 2/3 phr. 1
