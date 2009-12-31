@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20091001-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° ottobre 2009)
+del 21 maggio 2008 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
@@ -808,68 +808,357 @@ c.
 
 entità stimata delle riscossioni di emolumenti.
 
+Art. 42a5
+
+Organizzazioni internazionali
+
+1 Lo scambio di dati con organizzazioni internazionali sulla base di obblighi di
+
+diritto internazionale è considerato scambio di dati tra autorità.
+2 Esso è gratuito, sempre che il diritto internazionale non preveda un’indennità.
+
 Sezione 11:
 Principi su cui si fonda la riscossione dell’emolumento
 da parte della Confederazione
-Art. 43
+Art. 436
 
 Campo di applicazione della sezione
 
-La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
-LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
-È fatto salvo l’articolo 41.
-Art. 44
+1 La presente sezione si applica a tutte le decisioni e a tutti i servizi per i quali sono
 
-Emolumento
+riscossi emolumenti conformemente alla presente ordinanza.
 
-1 L’emolumento per l’utilizzazione di geodati di base della Confederazione è deter-
+5
+6
 
-minato in base al quantitativo e al genere delle unità d’informazione.
-2 L’emolumento si compone:
-
-a.
-
-in caso di utilizzazione per uso privato: al massimo dei costi marginali e di
-un contributo adeguato all’infrastruttura;
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
 
 11
 
 510.620
-b.
 
 Organizzazione e amministrazione
 
-in caso di utilizzazione commerciale: dei costi marginali e di un contributo
-adeguato, in considerazione dell’utilizzazione, all’infrastruttura e ai costi di
-investimento e di aggiornamento.
+2 La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
 
-Art. 45
+LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
+È fatto salvo l’articolo 41.
+Art. 43a7
 
-Sconti
+Applicabilità dell’ordinanza generale sugli emolumenti
 
-Sulla base dell’emolumento ai sensi dell’articolo 44, il disciplinamento può prevedere sconti in considerazione:
+Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono
+applicabili le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
+Art. 449
+
+Calcolo dell’emolumento
+
+1 L’emolumento per l’utilizzazione di geodati di base si compone:
+
 a.
 
-dell’intensità dell’utilizzazione;
+dell’emolumento di base, dedotti gli eventuali sconti (art. 45–45c);
 
 b.
 
-della durata dell’utilizzazione;
+dei costi di approntamento fissi;
 
 c.
 
-delle particolari caratteristiche dell’utente.
+dei costi di approntamento variabili;
 
-Art. 46
+d.
 
-Emolumento forfettario
+dei costi di trasporto.
 
-1 In luogo del calcolo per il caso specifico, il disciplinamento può prevedere emolu-
+2 L’emolumento di base è calcolato come segue:
 
-menti forfettari.
-2 Detti emolumenti forfettari sono stabiliti in considerazione dei principi di cui agli
+a.
 
-articoli 44 e 45.
+in caso di utilizzazione per uso privato: moltiplicando il numero di unità di
+informazione consegnate per l’aliquota conformemente alle tariffe degli
+emolumenti del Dipartimento;
+
+b.
+
+in caso di utilizzazione commerciale: moltiplicando il numero di unità di
+informazione impiegate nel prodotto finale per l’aliquota conformemente
+alle tariffe degli emolumenti del Dipartimento e per il numero dei prodotti
+ceduti nell’ambito dell’utilizzazione commerciale.
+
+3 Chi utilizza geodati di base a scopi commerciali è tenuto al pagamento dell’emo-
+
+lumento di base per l’utilizzazione commerciale indipendentemente dal fatto che i
+geodati di base impiegati siano stati ottenuti presso l’Ufficio federale competente o
+presso terzi.
+4 Chi è titolare di un’autorizzazione all’utilizzazione commerciale e non presenta un
+
+prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è
+tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
+Art. 4510
+
+Sconti
+
+1 Nelle tariffe degli emolumenti del Dipartimento possono essere previsti sconti in
+
+base:
+7
+8
+9
+10
+
+12
+
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+RS 172.041.1
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
+
+Geoinformazione. O
+
+a.
+
+all’intensità dell’utilizzazione;
+
+b.
+
+alla durata dell’utilizzazione;
+
+c.
+
+a un particolare genere di utilizzazione;
+
+d.
+
+alla quantità di unità di informazione;
+
+e.
+
+alla cifra d’affari.
+
+510.620
+
+2 Gli sconti sono calcolati moltiplicando l’emolumento di base per un fattore di
+
+sconto. Possono essere cumulati, tranne in presenza di diversi sconti in base a diversi
+generi particolari di utilizzazione.
+Art. 45a11
+
+Sconti in caso di utilizzazione per uso privato
+
+1 Se la funzionalità o l’utilizzabilità dei geodati di base è ridotta a causa dell’inten-
+
+sità della loro utilizzazione per uso privato o in seguito a una loro trasformazione, è
+concesso uno sconto.
+2 Per gli abbonati è applicato un fattore di sconto particolare.
+
+Art. 45b12
+
+Sconti in caso di utilizzazione commerciale
+
+1 Se, nel prodotto finale, la rilevanza, la funzionalità o l’utilizzabilità dei geodati di
+
+base è ridotta a causa dell’intensità della loro utilizzazione commerciale o in seguito
+a una loro trasformazione, è concesso uno sconto.
+2 Per i seguenti generi particolari di utilizzazione commerciale sono applicabili i
+
+fattori di sconto indicati qui di seguito. L’utente:
+a.
+
+è un’istituzione o un’organizzazione di utilità pubblica esentata dall’obbligo
+fiscale e utilizza i dati nel quadro delle proprie attività statutarie: 0,5;
+
+b.
+
+è un istituto d'insegnamento statale o riconosciuto dallo Stato e utilizza i dati
+nel quadro del proprio mandato di formazione: 0,5;
+
+c.
+
+utilizza i dati esclusivamente per rivenderli: da 0,5 a 0,7;
+
+d.
+
+utilizza i dati in mezzi didattici: 0,5;
+
+e.
+
+utilizza i dati per trasmetterli ad abbonati: 0,3.
+
+Art. 45c13
+
+Sconti in base alla quantità e alla cifra d’affari
+
+1 Sono concessi sconti di quantità in base:
+
+11
+12
+13
+
+a.
+
+al numero di unità di informazione;
+
+b.
+
+all’entità della tiratura;
+
+c.
+
+al numero di transazioni.
+
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+13
+
+510.620
+
+Organizzazione e amministrazione
+
+2 Per la rivendita di prodotti editoriali è concesso uno sconto sulla cifra d’affari in
+
+base alla cifra d’affari per anno civile.
+3 Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
+
+Art. 45d14
+
+Costi di approntamento fissi
+
+Per indennizzare i costi di approntamento fissi sono riscossi i seguenti emolumenti:
+a.
+
+approntamento fuori rete (offline) in forma analogica o digitale: 50 franchi al
+massimo per ogni ordinazione pervenuta;
+
+b.
+
+approntamento in rete (online) in forma digitale: 30 franchi al massimo per
+ogni ordinazione pervenuta o 3000 franchi al massimo l’anno per ogni collegamento.
+
+Art. 45e15
+
+Costi di approntamento variabili
+
+1 Per indennizzare i costi di approntamento variabili sono riscossi, in caso di appron-
+
+tamento fuori rete (offline), i seguenti emolumenti:
+a.
+
+supporto di dati analogico o digitale: prezzo di fabbricazione per unità;
+
+b.
+
+scrittura dei dati sul supporto di dati: 20–500 franchi per unità;
+
+c.
+
+imballaggio e spedizione: 5–25 franchi per unità di spedizione.
+
+2 Per indennizzare i costi di approntamento variabili è riscosso, in caso di appronta-
+
+mento in rete (online), un emolumento conformemente alle tariffe degli emolumenti
+del Dipartimento.
+3 Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto
+
+un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
+Art. 45f16
+
+Costi di trasporto
+
+1 Le spese di porto sono fatturate conformemente alle tariffe della Posta svizzera.
+2 Se, per ragioni tecniche o su richiesta della persona che effettua l’ordinazione, il
+
+trasporto ha luogo da parte di altri fornitori di servizi di trasporto, sono fatturati i
+costi di trasporto effettivi.
+Art. 4617
+
+Emolumenti forfettari
+
+1 Sono riscossi emolumenti forfettari per:
+
+14
+15
+16
+17
+
+14
+
+a.
+
+carte e atlanti analogici;
+
+b.
+
+casi particolari di pubblicazione di geodati di base;
+
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
+
+Geoinformazione. O
+
+c.
+
+software;
+
+d.
+
+rapporti e studi;
+
+510.620
+
+e.
+
+l’elenco ufficiale delle località;
+
+f.
+
+prestazioni ufficiali di raccolte e di servizi d’informazione geologica;
+
+g.
+
+modifiche di autorizzazioni e licenze;
+
+h.
+
+la procedura per l’autorizzazione a posteriori (art. 27);
+
+i.
+
+la decisione di distruzione o di confisca (art. 33).
+
+2 Oltre all’emolumento forfettario sono riscossi:
+
+a.
+
+i costi di approntamento fissi conformemente all’articolo 45d;
+
+b.
+
+i costi di imballaggio e i costi di spedizione conformemente all’articolo 45e
+capoverso 1 lettera c;
+
+c.
+
+i costi di trasporto conformemente all’articolo 45f.
+
+3 Le rimanenti disposizioni degli articoli 44–45f non sono applicabili.
+
+Art. 46a18
+
+Tariffe degli emolumenti
+
+Il Dipartimento competente emana le tariffe degli emolumenti. Nel quadro delle
+tariffe degli emolumenti, esso stabilisce le aliquote per l’emolumento di base, i
+fattori di sconto, i costi di approntamento e gli emolumenti forfettari.
 Art. 47
 
 Esenzione dagli emolumenti
@@ -895,7 +1184,7 @@ utilizzazioni, ad eccezione della trasmissione a terzi.
 
 accesso e di utilizzazione:
 
-12
+18
 
 a.
 
@@ -906,9 +1195,13 @@ b.
 necessitano di un onere di elaborazione straordinario, ad esempio perché
 implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
 
-Geoinformazione. O
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+15
 
 510.620
+
+Organizzazione e amministrazione
 
 Sezione 12: Coordinamento e partecipazione
 Art. 48
@@ -918,7 +1211,7 @@ Organo di coordinamento
 1 Per il coordinamento nel settore della geoinformazione della Confederazione è
 
 istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del
-21 marzo 19975 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 199719 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’organo di coordinamento ha i compiti seguenti:
 
 a.
@@ -969,7 +1262,9 @@ Infrazioni e perseguimento penale
 
 1 È punito con la multa fino a 5000 franchi chi:
 
-5
+19
+
+16
 
 a.
 
@@ -981,11 +1276,9 @@ utilizza senza previa autorizzazione geodati di base o geoservizi;
 
 RS 172.010
 
-13
+Geoinformazione. O
 
 510.620
-
-Organizzazione e amministrazione
 
 c.
 
@@ -1013,7 +1306,8 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
-1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 20096 sul Catasto delle restrizioni di diritto pubblico della proprietà.7
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200920 sul
+Catasto delle restrizioni di diritto pubblico della proprietà.21
 2 Per
 
 il passaggio del sistema e del quadro di riferimento planimetrici da
@@ -1029,26 +1323,45 @@ per il passaggio nell’ambito dei rimanenti geodati di base: entro il 31 dicemb
 
 3 L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
 
+Art. 53a22
+
+Disposizioni transitorie della modifica del 18 novembre 2009
+
+1 Alle procedure di autorizzazione pendenti sono applicabili i disciplinamenti sugli
+
+emolumenti vigenti prima dell’entrata in vigore della presente modifica.
+2 I rimanenti contratti esistenti al momento dell’entrata in vigore della presente
+
+modifica e concernenti l’utilizzazione di geodati di base, l’utilizzazione di geoservizi
+e i pertinenti emolumenti da versare sono efficaci sino alla fine della durata convenuta, al più tardi tuttavia sino al 31 dicembre 2014.
+
+20
+21
+22
+
+RS 510.622.4
+Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
+pubblico della proprietà, in vigore dal 1° ott. 2009 (RS 510.622.4).
+Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+17
+
+510.620
 Art. 54
+
+Organizzazione e amministrazione
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-6
-7
-
-14
-
-RS 510.622.4
-Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
-pubblico della proprietà, in vigore dal 1° ott. 2009 (RS 510.622.4).
+18
 
 510.620
 
 Geoinformazione. O
 
-Allegato 18
+Allegato 123
 (art. 1 cpv. 2)
 
 Servizio
@@ -1159,7 +1472,7 @@ eGRISDM
 RS 211.432.1
 art. 6 segg.
 
-8
+23
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1179,7 +1492,7 @@ Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835) e dal n. 2 dell’a
 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal
 1° ott. 2009 (RS 510.622.4).
 
-15
+19
 
 510.620
 
@@ -1353,7 +1666,7 @@ RS 451.31
 d’importanza nazionale
 art. 1 segg.
 
-16
+20
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1571,11 +1884,11 @@ Geoinformazione. O
 
 25
 
-17
+21
 
 510.620
 
-18
+22
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1906,7 +2219,7 @@ X
 
 46
 
-19
+23
 
 510.620
 
@@ -1980,7 +2293,7 @@ Nomenclatura
 Beni immobili
 (misurazione ufficiale)
 
-20
+24
 
 A
 
@@ -2293,7 +2606,7 @@ all’accesso
 
 Geoinformazione. O
 
-21
+25
 
 510.620
 
@@ -2371,7 +2684,7 @@ rilevamenti)
 Compendio degli impianti
 idroelettrici (WASTA)
 
-22
+26
 
 RS 700 art. 27
 RS 700.1 art. 14
@@ -2718,7 +3031,7 @@ X
 
 97
 
-23
+27
 
 510.620
 
@@ -2865,7 +3178,7 @@ pubbliche di telefonia
 mobile e delle stazioni di
 radiodiffusione
 
-24
+28
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -3107,11 +3420,11 @@ X
 
 121
 
-25
+29
 
 510.620
 
-26
+30
 
 Identificatore
 
@@ -3468,7 +3781,7 @@ X
 141
 142
 
-27
+31
 
 510.620
 
@@ -3612,7 +3925,7 @@ Zone declive e zone in
 forte pendenza
 Superfici agricole
 
-28
+32
 
 Cantoni
 [UFAM]
@@ -3838,7 +4151,7 @@ B
 
 165
 
-29
+33
 
 510.620
 
@@ -3923,7 +4236,7 @@ Zone di protezione ittica
 Strutture della rete
 POLYCOM
 
-30
+34
 
 RS 922.0 art. 11
 cpv. 4
@@ -4017,74 +4330,74 @@ Allegato 2
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 7 marzo 20039 sull’organizzazione
+1. Ordinanza del 7 marzo 200324 sull’organizzazione
 del Dipartimento federale della difesa, della protezione
 della popolazione e dello sport
 Art. 13 lett. c
 …
 
-2. Ordinanza del 16 gennaio 199110 sulla protezione della natura e
+2. Ordinanza del 16 gennaio 199125 sulla protezione della natura e
 del paesaggio
 Art. 27b
 …
 
-3. Ordinanza del 26 novembre 198611 sui percorsi pedonali ed i sentieri
+3. Ordinanza del 26 novembre 198626 sui percorsi pedonali ed i sentieri
 Art. 10 cpv. 3
 …
 
-4. Ordinanza del 2 novembre 199412 sulla sistemazione dei
+4. Ordinanza del 2 novembre 199427 sulla sistemazione dei
 corsi d’acqua
 Art. 20a
 …
 Art. 27 cpv. 3
 …
 
-9
-10
-11
-12
+24
+25
+26
+27
 
 RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
 RS 451.1. La modifica qui appresso é inserita nell’O menzionata.
 RS 704.1. La modifica qui appresso é inserita nell’O menzionata.
 RS 721.100.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-31
+35
 
 510.620
 
 Organizzazione e amministrazione
 
-5. Ordinanza del 27 febbraio 199113 sulla protezione contro gli
+5. Ordinanza del 27 febbraio 199128 sulla protezione contro gli
 incidenti rilevanti
 Art. 23 cpv. 3
 …
 
-6. Ordinanza del 1° luglio 199814 contro il deterioramento del suolo
+6. Ordinanza del 1° luglio 199829 contro il deterioramento del suolo
 Art. 13 cpv. 3
 …
 
-7. Ordinanza del 28 ottobre 199815 sulla protezione delle acque
+7. Ordinanza del 28 ottobre 199830 sulla protezione delle acque
 Art. 49a
 …
 
-8. Ordinanza del 16 dicembre 198516 contro l’inquinamento atmosferico
+8. Ordinanza del 16 dicembre 198531 contro l’inquinamento atmosferico
 Art. 39a
 …
 
-9. Ordinanza del 15 dicembre 198617 contro l’inquinamento fonico
+9. Ordinanza del 15 dicembre 198632 contro l’inquinamento fonico
 Art. 45 rubrica
 …
 Art. 46
 …
 
-13
-14
-15
-16
-17
-
+28
+29
+30
+31
 32
+
+36
 
 RS 814.012. La modifica qui appresso é inserita nell’O menzionata.
 RS 814.12. La modifica qui appresso é inserita nell’O menzionata.
@@ -4096,22 +4409,22 @@ Geoinformazione. O
 
 510.620
 
-10. Ordinanza tecnica del 10 dicembre 199018 sui rifiuti
+10. Ordinanza tecnica del 10 dicembre 199033 sui rifiuti
 Art. 46 rubrica
 …
 Art. 46a
 …
 
-11. Ordinanza del 26 agosto 199819 sul risanamento dei siti inquinati
+11. Ordinanza del 26 agosto 199834 sul risanamento dei siti inquinati
 Art. 25a
 …
 
-12. Ordinanza del 23 dicembre 199920 sulla protezione dalle
+12. Ordinanza del 23 dicembre 199935 sulla protezione dalle
 radiazioni non ionizzanti
 Art. 19a
 …
 
-13. Ordinanza del 30 novembre 199221 sulle foreste
+13. Ordinanza del 30 novembre 199236 sulle foreste
 Art. 15 cpv. 4
 …
 Art. 16 cpv. 3
@@ -4121,17 +4434,17 @@ Titolo prima dell’articolo 32
 Titolo prima dell’articolo 37a
 …
 
-18
-19
-20
-21
+33
+34
+35
+36
 
 RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 814.680. La modifica qui appresso é inserita nell’O menzionata.
 RS 814.710. La modifica qui appresso é inserita nell’O menzionata.
 RS 921.01. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-33
+37
 
 510.620
 
@@ -4142,19 +4455,19 @@ Art. 37a
 Art. 66a
 …
 
-14. Ordinanza del 29 febbraio 198822 sulla caccia
+14. Ordinanza del 29 febbraio 198837 sulla caccia
 Art. 18 cpv. 3
 …
 
-15. Ordinanza del 24 novembre 199323 concernente la legge federale
+15. Ordinanza del 24 novembre 199338 concernente la legge federale
 sulla pesca
 Art. 17a cpv. 6
 …
 
-22
-23
+37
+38
 
-34
+38
 
 RS 922.01. La modifica qui appresso é inserita nell’O menzionata.
 RS 923.01. La modifica qui appresso é inserita nell’O menzionata.

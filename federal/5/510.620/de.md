@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20091001-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Oktober 2009)
+vom 21. Mai 2008 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -51,8 +51,7 @@ von Geobasisdaten;
 
 c.
 
-Archivierung: periodisches Erstellen von Kopien des Datenbestands und
-deren dauerhafte und sichere Aufbewahrung;
+Archivierung: periodisches Erstellen von Kopien des Datenbestands und deren dauerhafte und sichere Aufbewahrung;
 
 d.
 
@@ -86,8 +85,7 @@ durch die Nutzerin oder den Nutzer.
 g.
 
 gewerbliche Leistungen: Dienstleistungen, Produkte und ähnliche Leistungen, die von Organisationseinheiten der öffentlichen Verwaltung ausserhalb
-ihrer amtlichen Tätigkeit im Wettbewerb zu privaten Anbieterinnen und
-Anbietern erbracht werden;
+ihrer amtlichen Tätigkeit im Wettbewerb zu privaten Anbieterinnen und Anbietern erbracht werden;
 
 h.
 
@@ -96,8 +94,7 @@ kann;
 
 i.
 
-Darstellungsdienst: Internetdienst, mit dem darstellbare Geodatensätze
-angezeigt, vergrössert, verkleinert und verschoben, Daten überlagert und die
+Darstellungsdienst: Internetdienst, mit dem darstellbare Geodatensätze angezeigt, vergrössert, verkleinert und verschoben, Daten überlagert und die
 für die Daten relevanten Inhalte von Geometadaten angezeigt werden können und der ein Navigieren in den Geodaten ermöglicht;
 
 j.
@@ -468,8 +465,7 @@ Kantonen beeinträchtigt werden können;
 
 e.
 
-die wirtschafts-, geld- und währungspolitischen Interessen der Schweiz
-gefährdet werden können;
+die wirtschafts-, geld- und währungspolitischen Interessen der Schweiz gefährdet werden können;
 
 f.
 
@@ -548,8 +544,7 @@ wird;
 
 e.
 
-Daten der Zugangsberechtigungsstufe B auch den Dritten zugänglich
-gemacht werden dürfen, an welche die Weitergabe vorgesehen ist.
+Daten der Zugangsberechtigungsstufe B auch den Dritten zugänglich gemacht werden dürfen, an welche die Weitergabe vorgesehen ist.
 
 3 Die Einwilligung zur Nutzung kann befristet werden, wenn der Verlust der Aktua-
 
@@ -670,10 +665,9 @@ Art. 35
 
 Dienste für Geometadaten
 
-1 Die
+1 Die Geometadaten der Geobasisdaten werden durch Suchdienste zugänglich ge-
 
-Geometadaten der Geobasisdaten werden durch Suchdienste zugänglich
-gemacht.
+macht.
 
 9
 
@@ -734,8 +728,7 @@ wenn:
 a.
 
 die Geobasisdaten der Zugangsberechtigungsstufe B oder C zugewiesen sind
-und die anfragende Stelle kein öffentliches Interesse am Zugang geltend
-machen kann;
+und die anfragende Stelle kein öffentliches Interesse am Zugang geltend machen kann;
 
 b.
 
@@ -768,8 +761,7 @@ hat, unabhängig davon, ob diese bearbeitet werden, Dritten Zugang gewähren und
 die Nutzung erlauben, wenn sie:
 a.
 
-für die Regelung von Zugang und Nutzung die gleichen Vorschriften
-anwendet, wie die nach Artikel 8 Absatz 1 GeoIG zuständige Stelle;
+für die Regelung von Zugang und Nutzung die gleichen Vorschriften anwendet, wie die nach Artikel 8 Absatz 1 GeoIG zuständige Stelle;
 
 b.
 
@@ -777,8 +769,7 @@ auf den Stand der Aktualität hinweist;
 
 c.
 
-die vorgeschriebenen Gebühren erhebt und an die Stelle nach Artikel 8
-Absatz 1 GeoIG weiterleitet.
+die vorgeschriebenen Gebühren erhebt und an die Stelle nach Artikel 8 Absatz 1 GeoIG weiterleitet.
 
 2 Gibt sie die Geobasisdaten kostenlos weiter, so trägt sie die vorgeschriebenen
 
@@ -806,42 +797,103 @@ c.
 
 geschätzte Gebühreneinnahmen.
 
+Art. 42a5
+
+Internationale Organisationen
+
+1 Der Datenaustausch mit internationalen Organisationen auf der Grundlage völker-
+
+rechtlicher Verpflichtungen gilt als Datenaustausch unter Behörden.
+2 Er ist kostenfrei, sofern das Völkerrecht nicht eine Abgeltung vorsieht.
+
 11. Abschnitt: Grundsätze für die Gebührenregelungen des Bundes
-Art. 43
+Art. 436
 
 Geltungsbereich des Abschnitts
 
-Dieser Abschnitt gilt nicht für den Austausch unter Behörden nach Artikel 14 GeoIG
-und für die Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags. Vorbehalten bleibt Artikel 41.
-Art. 44
+1 Dieser Abschnitt findet auf alle Verfügungen und Dienstleistungen Anwendung,
 
-Gebühr
+für die nach dieser Verordnung Gebühren erhoben werden.
 
-1 Die Gebühr für die Nutzung von Geobasisdaten des Bundes bemisst sich nach der
+5
+6
 
-Zahl und der Art der Informationseinheiten.
-2 Die Gebühr setzt sich zusammen:
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
 
-a.
-
-bei Nutzung zum Eigengebrauch: aus höchstens den Grenzkosten und einem
-angemessenen Beitrag an die Infrastruktur;
-
-b.
-
-bei gewerblicher Nutzung: aus den Grenzkosten und einem der Nutzung
-angemessenen Beitrag an die Infrastruktur sowie an die Investitions- und
-Nachführungskosten.
 11
 
 510.620
-Art. 45
 
 Organisation und Verwaltung
 
+2 Er gilt nicht für den Austausch unter Behörden nach Artikel 14 GeoIG und für die
+
+Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags. Vorbehalten
+bleibt Artikel 41.
+Art. 43a7
+
+Anwendbarkeit der Allgemeinen Gebührenverordnung
+
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20048.
+Art. 449
+
+Gebührenbemessung
+
+1 Die Gebühr für die Nutzung von Geobasisdaten setzt sich zusammen aus:
+
+a.
+
+der Grundgebühr, vermindert durch allfällige Rabatte (Art. 45–45c);
+
+b.
+
+den festen Bereitstellungskosten;
+
+c.
+
+den variablen Bereitstellungskosten;
+
+d.
+
+den Transportkosten.
+
+2 Die Grundgebühr wird berechnet:
+
+a.
+
+für die Nutzung zum Eigengebrauch: durch Multiplikation der abgegebenen
+Anzahl Informationseinheiten mit dem Ansatz nach dem Gebührentarif des
+Departements;
+
+b.
+
+für die gewerbliche Nutzung: durch Multiplikation der im Endprodukt verwendeten Anzahl Informationseinheiten mit dem Ansatz nach dem Gebührentarif des Departements und mit der Anzahl der bei der gewerblichen Nutzung weitergegebenen Produkte.
+
+3 Wer Geobasisdaten gewerblich nutzt, schuldet die Grundgebühr für die gewerb-
+
+liche Nutzung unabhängig davon, ob die genutzten Geobasisdaten beim zuständigen
+Bundesamt oder bei Dritten bezogen werden.
+4 Wer
+
+eine Einwilligung zur gewerblichen Nutzung besitzt und innerhalb von
+12 Monaten oder einer längeren, vertraglich festgelegten Frist kein Endprodukt
+vorlegt, schuldet die Grundgebühr nach Absatz 2 Buchstabe a.
+Art. 4510
+
 Rabatte
 
-Ausgehend von der Gebühr nach Artikel 44 können die Regelungen Rabatte vorsehen auf der Grundlage:
+1 Der Gebührentarif des Departements kann Rabatte vorsehen aufgrund:
+
+7
+8
+9
+10
+
+12
+
 a.
 
 der Intensität der Nutzung;
@@ -850,19 +902,252 @@ b.
 
 der Dauer der Nutzung;
 
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+SR 172.041.1
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+
+Geoinformationsverordnung
+
 c.
 
-der besonderen Eigenschaften der Nutzerin oder des Nutzers.
+einer besonderen Art der Nutzung;
 
-Art. 46
+d.
 
-Pauschale
+der Menge der Informationseinheiten;
 
-1 Anstelle der Bemessung im Einzelfall können die Regelungen pauschale Gebühren
+e.
 
-vorsehen.
-2 Sie berücksichtigen dabei die Grundsätze nach den Artikeln 44 und 45.
+der Umsätze.
 
+510.620
+
+2 Die Rabatte werden durch Multiplikation der Grundgebühr mit einem Rabattfaktor
+
+berechnet. Sie können kumuliert werden, ausser es handle sich um mehrere Rabatte
+aufgrund verschiedener besonderer Arten der Nutzung.
+Art. 45a11
+
+Rabatte für die Nutzung zum Eigengebrauch
+
+1 Wird die Funktionalität oder Nutzbarkeit der Geobasisdaten durch die Intensität
+
+ihrer Nutzung zum Eigengebrauch oder durch ihre Umarbeitung vermindert, so wird
+ein Rabatt gewährt.
+2 Für Abonnentinnen und Abonnenten wird ein besonderer Rabattfaktor angewendet.
+
+Art. 45b12
+
+Rabatte für die gewerbliche Nutzung
+
+1 Wird die Bedeutung, Funktionalität oder Nutzbarkeit der Geobasisdaten im End-
+
+produkt durch die Intensität ihrer gewerblichen Nutzung oder durch ihre Umarbeitung vermindert, so wird ein Rabatt gewährt.
+2 Für folgende besondere Arten der gewerblichen Nutzung gelten die nachfolgenden
+
+Rabattfaktoren. Die Nutzerin oder der Nutzer:
+a.
+
+ist eine steuerbefreite gemeinnützige Institution oder Organisation und nutzt
+die Daten im Rahmen ihrer statutarischen Tätigkeiten: 0,5;
+
+b.
+
+ist eine staatliche oder staatlich anerkannte Bildungseinrichtung und nutzt
+die Daten im Rahmen ihres Bildungsauftrags: 0,5;
+
+c.
+
+nutzt die Daten ausschliesslich zum Wiederverkauf: 0,5 bis 0,7;
+
+d.
+
+nutzt die Daten in Lehrmitteln: 0,5;
+
+e.
+
+nutzt die Daten zur Weitergabe an Abonnentinnen und Abonnenten: 0,3.
+
+Art. 45c13
+
+Rabatte nach Mengen und Umsätzen
+
+1 Mengenrabatte werden gewährt aufgrund:
+
+11
+12
+13
+
+a.
+
+der Anzahl Informationseinheiten;
+
+b.
+
+der Höhe der Auflage;
+
+c.
+
+der Anzahl Transaktionen.
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+
+13
+
+510.620
+
+Organisation und Verwaltung
+
+2 Für den Wiederverkauf von Verlagsprodukten wird ein Umsatzrabatt aufgrund des
+
+Umsatzes pro Kalenderjahr gewährt.
+3 Rabatte nach Absatz 1 Buchstaben a und c dürfen nicht kumuliert werden.
+
+Art. 45d14
+
+Feste Bereitstellungskosten
+
+Zur Abgeltung der festen Bereitstellungskosten werden folgende Gebühren erhoben:
+a.
+
+nicht netzgebundene Bereitstellung (offline) in analoger oder digitaler Form:
+höchstens 50 Franken für jede eingegangene Bestellung;
+
+b.
+
+netzgebundene Bereitstellung (online) in digitaler Form: entweder höchstens
+30 Franken für jede eingegangene Bestellung oder höchstens 3000 Franken
+pro Jahr für jeden Anschluss.
+
+Art. 45e15
+
+Variable Bereitstellungskosten
+
+1 Zur Abgeltung der variablen Bereitstellungskosten bei nicht netzgebundener Be-
+
+reitstellung (offline) werden die folgenden Gebühren erhoben:
+a.
+
+analoger oder digitaler Datenträger: Einstandspreis pro Einheit;
+
+b.
+
+Beschreiben des Datenträgers: 20–500 Franken pro Einheit;
+
+c.
+
+Verpackung und Versand: 5–25 Franken pro Versandeinheit.
+
+2 Zur Abgeltung der variablen Bereitstellungskosten bei netzgebundener Bereitstel-
+
+lung (online) wird eine Gebühr nach dem Gebührentarif des Departements erhoben.
+3 Mit Abonnentinnen und Abonnenten sowie gewerblichen Nutzerinnen und Nutzern
+
+kann vertraglich eine Pauschale für eine bestimmte oder unbeschränkte Anzahl
+Informationseinheiten oder Anzahl Benutzungen eines Geodienstes vereinbart
+werden.
+Art. 45f16
+
+Transportkosten
+
+1 Das Porto wird entsprechend den Tarifen der Schweizerischen Post in Rechnung
+
+gestellt.
+2 Erfolgt der Transport aus technischen Gründen oder auf Wunsch der Bestellerin
+
+oder des Bestellers mit anderen Anbieterinnen und Anbietern von Transportdiensten,
+so werden die effektiven Transportkosten in Rechnung gestellt.
+
+14
+15
+16
+
+14
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+
+Geoinformationsverordnung
+
+Art. 4617
+
+510.620
+
+Pauschalgebühren
+
+1 Pauschalgebühren werden erhoben für:
+
+a.
+
+analoge Karten und Atlanten;
+
+b.
+
+besondere Fälle der Veröffentlichung von Geobasisdaten;
+
+c.
+
+Software;
+
+d.
+
+Berichte und Studien;
+
+e.
+
+das amtliche Ortschaftenverzeichnis;
+
+f.
+
+amtliche Leistungen von Sammlungen und geologischen Informationsstellen;
+
+g.
+
+Änderungen von Einwilligungen und Lizenzen;
+
+h.
+
+das Verfahren der nachträglichen Einwilligung (Art. 27);
+
+i.
+
+die Verfügung der Vernichtung oder Einziehung (Art. 33).
+
+2 Zusätzlich zur Pauschalgebühr erhoben werden:
+
+a.
+
+die festen Bereitstellungskosten nach Artikel 45d;
+
+b.
+
+die Verpackungs- und Versandkosten nach Artikel 45e Absatz 1 Buchstabe c;
+
+c.
+
+die Transportkosten nach Artikel 45f.
+
+3 Die übrigen Bestimmungen der Artikel 44–45f sind nicht anwendbar.
+
+Art. 46a18
+
+Gebührentarife
+
+Das zuständige Departement erlässt einen Gebührentarif. Darin legt es die Ansätze
+für die Grundgebühr, die Rabattfaktoren, die Bereitstellungskosten und die Pauschalgebühren fest.
 Art. 47
 
 Gebührenfreiheit
@@ -870,6 +1155,10 @@ Gebührenfreiheit
 1 Von einer Gebühr für die Nutzung der Geobasisdaten des Bundes mit Ausnahme
 
 des Bereitstellungs- und Vertriebsaufwands befreit sind:
+
+17
+18
+
 a.
 
 öffentliche Bildungsinstitutionen des Bundes, der Kantone und der Gemeinden: für den Eigengebrauch;
@@ -883,6 +1172,17 @@ c.
 steuerbefreite gemeinnützige Organisationen: für alle Nutzungen, ausser für
 die Weitergabe an Dritte.
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+
+15
+
+510.620
+
+Organisation und Verwaltung
+
 2 In den Fällen nach Absatz 1 kann eine Gebühr erhoben werden, wenn die Gesuche
 
 um Zugang und Nutzung:
@@ -893,8 +1193,7 @@ offensichtlich unsinnig, missbräuchlich oder querulatorisch sind;
 b.
 
 einen ausserordentlichen Bearbeitungsaufwand erfordern, beispielsweise
-durch umfangreiche Recherchen, besondere Arten der Reproduktion oder
-eine besondere elektronische Verarbeitung.
+durch umfangreiche Recherchen, besondere Arten der Reproduktion oder eine besondere elektronische Verarbeitung.
 
 12. Abschnitt: Koordination, Mitwirkung
 Art. 48
@@ -903,18 +1202,7 @@ Koordinationsorgan
 
 1 Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koor-
 
-dinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19975 eingesetzt.
-
-5
-
-12
-
-SR 172.010
-
-Geoinformationsverordnung
-
-510.620
-
+dinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199719 eingesetzt.
 2 Das Koordinationsorgan hat folgende Aufgaben:
 
 a.
@@ -960,6 +1248,16 @@ Bei der Vorbereitung von technischen Normen und anderen Vorgaben des Bundes
 im Geltungsbereich dieser Verordnung, die nicht ausschliesslich die Bundesverwaltung betreffen, stellt der Bund die Mitwirkung der Kantone und die Anhörung der
 Partnerorganisationen auf geeignete Weise sicher.
 
+19
+
+16
+
+SR 172.010
+
+Geoinformationsverordnung
+
+510.620
+
 13. Abschnitt: Ordnungswidrigkeiten
 Art. 51
 
@@ -985,12 +1283,6 @@ Vorschriften über die Nutzung, namentlich über die Quellenangabe, missachtet.
 
 2 Die Strafverfolgung obliegt den Kantonen.
 
-13
-
-510.620
-
-Organisation und Verwaltung
-
 14. Abschnitt: Schlussbestimmungen
 Art. 52
 
@@ -1008,8 +1300,8 @@ Verordnung auf technische Normen und Vorgaben, die beim Inkrafttreten noch nicht
 bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Kantonen
 mitgeteilt werden.
 1bis Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen
-abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 20096 über
-den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.7
+abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 200920 über
+den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.21
 2 Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu
 
 CH1903+/LV95 werden folgende Übergangsfristen festgelegt:
@@ -1023,30 +1315,50 @@ für den Wechsel bei den übrigen Geobasisdaten bis zum 31. Dezember 2020.
 
 3 Artikel 4 Absatz 1 Buchstabe a tritt am 1. Januar 2021 ausser Kraft.
 
+Art. 53a22
+
+Übergangsbestimmungen zur Änderung vom 18. November 2009
+
+1 Für hängige Einwilligungsverfahren gelten die vor dem Inkrafttreten der Änderung
+
+geltenden Gebührenregelungen.
+20
+21
+22
+
+SR 510.622.4
+Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6189).
+
+17
+
+510.620
+
+Organisation und Verwaltung
+
+2 Die übrigen im Zeitpunkt des Inkrafttretens der Änderung bestehenden Verträge
+
+über die Nutzung von Geobasisdaten und Geodiensten und über die dafür zu entrichtenden Gebühren bleiben bis zum Ende der vereinbarten Dauer, längstens aber
+bis zum 31. Dezember 2014 in Kraft.
 Art. 54
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-6
-7
-
-14
-
-SR 510.622.4
-Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
+18
 
 510.620
 
 Geoinformationsverordnung
 
-Anhang 18
+Anhang 123
 (Art. 1 Abs. 2)
 
 Katalog der Geobasisdaten des Bundesrechts
 
-8
+23
 
 Zugangsberechtigungsstufe
 
@@ -1176,7 +1488,7 @@ X
 Bereinigt gemäss Ziff. II der V vom 6. Mai 2009 (AS 2009 1835) und Anhang Ziff. 2 der
 V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
 
-15
+19
 
 510.620
 
@@ -1363,7 +1675,7 @@ Amphibienlaichgebiete
 SR 451.34
 von nationaler Bedeutung Art. 1 ff.
 
-16
+20
 
 ÖREB Kataster
 
@@ -1581,7 +1893,7 @@ X
 
 34
 
-17
+21
 
 510.620
 
@@ -1738,7 +2050,7 @@ Klimaatlas der Schweiz
 
 Geologisches Kartenwerk
 
-18
+22
 
 ÖREB Kataster
 
@@ -1968,7 +2280,7 @@ X
 
 56
 
-19
+23
 
 510.620
 
@@ -2135,7 +2447,7 @@ güter von nationaler und
 regionaler Bedeutung
 Inventar Trinkwasserversorgung in Notlagen
 
-20
+24
 
 SR 531.32
 Art. 8
@@ -2366,7 +2678,7 @@ X
 
 79
 
-21
+25
 
 510.620
 
@@ -2455,7 +2767,7 @@ Projektierungszonen
 Eisenbahnanlagen
 Baulinien Eisenbahnanlagen
 
-22
+26
 
 SR 721.821 Art. 5
 SR 725.11 Art. 9
@@ -2824,7 +3136,7 @@ C
 
 113
 
-23
+27
 
 510.620
 
@@ -2973,7 +3285,7 @@ Eisenbahnanlagen
 SR 814.41
 Art. 37, 45
 
-24
+28
 
 ÖREB Kataster
 
@@ -3234,7 +3546,7 @@ X
 
 139
 
-25
+29
 
 510.620
 
@@ -3326,7 +3638,7 @@ Kulturflächen
 Art. 40,
 Anhang 1.2
 
-26
+30
 
 Kantone
 [BAFU]
@@ -3619,7 +3931,7 @@ A
 
 X
 
-27
+31
 
 510.620
 
@@ -3664,7 +3976,7 @@ SR 520.19,
 POLYCOM
 Art. 4
 
-28
+32
 
 Identifikator
 
@@ -3768,71 +4080,71 @@ Anhang 2
 Änderungen bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 7. März 20039 für das Eidgenössische
+1. Organisationsverordnung vom 7. März 200324 für das Eidgenössische
 Departement für Verteidigung, Bevölkerungsschutz und Sport
 Art. 13 Bst. c
 …
 
-2. Verordnung vom 16. Januar 199110 über den Natur- und
+2. Verordnung vom 16. Januar 199125 über den Natur- und
 Heimatschutz
 Art. 27b
 …
 
-3. Verordnung vom 26. November 198611 über Fuss- und Wanderwege
+3. Verordnung vom 26. November 198626 über Fuss- und Wanderwege
 Art. 10 Abs. 3
 …
 
-4. Wasserbauverordnung vom 2. November 199412
+4. Wasserbauverordnung vom 2. November 199427
 Art. 20a
 …
 Art. 27 Abs. 3
 …
 
-9
-10
-11
-12
+24
+25
+26
+27
 
 SR 172.214.1
 SR 451.1
 SR 704.1
 SR 721.100.1
 
-29
+33
 
 510.620
 
 Organisation und Verwaltung
 
-5. Störfallverordnung vom 27. Februar 199113
+5. Störfallverordnung vom 27. Februar 199128
 Art. 23 Abs. 3
 …
 
-6. Verordnung vom 1. Juli 199814 über die Belastungen des Bodens
+6. Verordnung vom 1. Juli 199829 über die Belastungen des Bodens
 Art. 13 Abs. 3
 …
 
-7. Gewässerschutzverordnung vom 28. Oktober 199815
+7. Gewässerschutzverordnung vom 28. Oktober 199830
 Art. 49a
 …
 
-8. Luftreinhalte-Verordnung vom 16. Dezember 198516
+8. Luftreinhalte-Verordnung vom 16. Dezember 198531
 Art. 39a
 …
 
-9. Lärmschutz-Verordnung vom 15. Dezember 198617
+9. Lärmschutz-Verordnung vom 15. Dezember 198632
 Art. 45 Sachüberschrift
 …
 Art. 46
 …
 
-13
-14
-15
-16
-17
-
+28
+29
 30
+31
+32
+
+34
 
 SR 814.012
 SR 814.12
@@ -3844,22 +4156,22 @@ Geoinformationsverordnung
 
 510.620
 
-10. Technische Verordnung vom 10. Dezember 199018 über Abfälle
+10. Technische Verordnung vom 10. Dezember 199033 über Abfälle
 Art. 46 Sachüberschrift
 …
 Art. 46a
 …
 
-11. Altlasten-Verordnung vom 26. August 199819
+11. Altlasten-Verordnung vom 26. August 199834
 Art. 25a
 …
 
-12. Verordnung vom 23. Dezember 199920 über den
+12. Verordnung vom 23. Dezember 199935 über den
 Schutz vor nichtionisierender Strahlung
 Art. 19a
 …
 
-13. Waldverordnung vom 30. November 199221
+13. Waldverordnung vom 30. November 199236
 Art. 15 Abs. 4
 …
 Art. 16 Abs. 3
@@ -3867,17 +4179,17 @@ Art. 16 Abs. 3
 Gliederungstitel vor Art. 32
 …
 
-18
-19
-20
-21
+33
+34
+35
+36
 
 SR 814.600
 SR 814.680
 SR 814.710
 SR 921.01
 
-31
+35
 
 510.620
 
@@ -3890,19 +4202,19 @@ Art. 37a
 Art. 66a
 …
 
-14. Jagdverordnung vom 29. Februar 198822
+14. Jagdverordnung vom 29. Februar 198837
 Art. 18 Abs. 3
 …
 
-15. Verordnung vom 24. November 199323 zum Bundesgesetz
+15. Verordnung vom 24. November 199338 zum Bundesgesetz
 über die Fischerei
 Art. 17a Abs. 6
 …
 
-22
-23
+37
+38
 
-32
+36
 
 SR 922.01
 SR 923.01
