@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103847/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -319,8 +319,7 @@ Inspektionen vorzunehmen,
 
 c
 
-einen Amtsbericht der Gemeinde am Geschäftssitz oder am Wohnsitz der Bewerberin oder des
-Bewerbers sowie des Regierungsstatthalteramts einzuholen,
+... [Aufgehoben am 14. 10. 2009]
 
 d
 
@@ -421,3 +420,5 @@ Anhang 2
 BAG 03–99, in Kraft am 1. 1. 2004
 19.9.2007 V
 BAG 07–100, in Kraft am 1. 1. 2008
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010

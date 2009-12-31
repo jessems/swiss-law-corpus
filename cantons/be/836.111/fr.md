@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103847/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -328,8 +328,7 @@ procéder à des inspections,
 
 c
 
-requérir un rapport officiel auprès de la commune du siège social de l'entreprise ou du domicile
-du requérant ou de la requérante et auprès de la préfecture,
+... [Abrogée le 14. 10. 2009]
 
 d
 
@@ -429,6 +428,9 @@ d'enregistrement, conformément à l'article 16, alinéa 3.
 Appendice
 29.10.2003 O
 ROB 03–99; en vigueur dès le 1. 1. 2004
-Modification
+Modifications
 19.9.2007 O
 ROB 07–100; en vigueur dès le 1. 1. 2008
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
