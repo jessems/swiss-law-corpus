@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20239/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Militärversicherung gilt nicht als Kostenvergütung einer anderen Versicherung.
 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4
 ELG oder Art. 19b der Verordnung über die Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971, so wird die Hilflosenentschädigung der IV und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten
-nach den §§ 13–17 dieser Verordnung abgezogen. Der Höchstbetrag
-nach Art. 14 Abs. 3 lit. a ELG darf jedoch nicht unterschritten werden.
+nach den §§ 13–16 dieser Verordnung abgezogen. Der Höchstbetrag
+nach Art. 14 Abs. 3 lit. a ELG darf jedoch nicht unterschritten werden.3)
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der
 Unfallversicherung angerechnet, so wird die Hilflosenentschädigung
@@ -42,13 +42,15 @@ im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 sinngemäss.
 
 1)
-2)
 
 Vom Eidgenössischen Departement des Innern genehmigt am 4. Februar 2008.
 SG 832.700.
+3)
+§ 2 Abs. 2 in der Fassung des RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
+2)
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 832.720
 
@@ -136,7 +138,7 @@ des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu
 tragen.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 832.720
 
@@ -212,12 +214,19 @@ Abs. 1 gilt sinngemäss auch für die Vergütung der Kosten für Hilfe,
 Pflege und Betreuung in Nachtstrukturen.
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 832.720
 
 AHV und IV / Alters- und Invalidenhilfe
 
+3
+
+Bei invaliden Personen in Heimen erfolgt eine Vergütung der Kosten
+für Hilfe, Pflege und Betreuung in einer Tagesstruktur, sofern eine
+Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt vorliegt. § 17 Abs. 1 Satz 2
+dieser Verordnung gelangt nicht zur Anwendung. Der Höchstbetrag
+gemäss Art. 14 Abs. 3 lit. b ELG wird in diesen Fällen auf 25'000 Franken erhöht.4)
 Transportkosten
 § 18. Ausgewiesene Transportkosten werden vergütet, soweit sie in
 der Schweiz durch einen Notfalltransport oder durch eine notwendige
@@ -233,10 +242,12 @@ b) Personenwagen: höchstens 65 Rappen pro km;
 c) Taxi: Tatsächliche Auslagen.
 3
 Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von Abs. 2 gleichgestellt.
+4
+Kosten für Fahrbegleitungen werden nicht vergütet.5)
 
 iii. hilfsmittel und hilfsgeräte
 Anspruch
-§ 19.3) Bezügerinnen und Bezüger von Ergänzungsleistungen haben
+§ 19.6) Bezügerinnen und Bezüger von Ergänzungsleistungen haben
 im Rahmen von Art. 14 Abs. 1 lit. f ELG Anspruch auf die Vergütung
 der Anschaffungskosten oder der Mietkosten der in der Liste des Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die
 Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen.
@@ -246,7 +257,24 @@ Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
 a) die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln
 durch die Altersversicherung (HVA) vom 28. August 1978 aufgeführt sind; und
 b) an welche die AHV einen Kostenbeitrag geleistet hat.
+4)
+
+§§ 17 Abs. 3 und 18 Abs. 4 beigefügt durch RRB vom 22. 12. 2009 (wirksam seit
+1. 1. 2010).
+§ 18 Abs. 4: Siehe Fussnote 4.
+6)
+§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+5)
+
+6
+
+Krankheits- und Behindertenkosten. V
+
+832.720
+
 3
+
 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die
 im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 4
@@ -260,17 +288,6 @@ Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des H
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und
 Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-3)
-
-6
-
-§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-
-Krankheits- und Behindertenkosten. V
-
-832.720
-
 Abklärung
 § 20. Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät
 notwendig oder dessen Ausführung einfach und zweckmässig ist, hat
@@ -289,11 +306,11 @@ Wirksamkeit
 § 21. Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit
 der Änderung des Gesetzes über die Einführung des Bundesgesetzes
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen
-(EG/ELG) vom 7. November 2007 wirksam.4)
+(EG/ELG) vom 7. November 2007 wirksam.7)
 
-4)
+7)
 
 Wirksam seit 1. 1. 2008.
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
