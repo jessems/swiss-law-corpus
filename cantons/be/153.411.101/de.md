@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.411.101"
 title: "Reglement Nr. 1, Mitgliedschaft und Leistungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/125552/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/125575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ format: "pdf"
 
 Reglement Nr. 1, Mitgliedschaft und Leistungen
 Die Verwaltungskommission,
-gestützt auf Artikel 12 und 25 des Gesetzes vom 30. Juni 1993 über die Bernische Pensionskasse [BSG 153.41]
-(BPKG), auf Artikel 50 des Bundesgesetzes vom 25. Juni 1982 über die Berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge [SR 831.40] (BVG) und auf Artikel 27 Absatz 2 des Bundesgesetzes vom 17. Dezember 1993
-über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (FZG [SR 831.42]),
+gestützt auf Artikel 12 und 25 des Gesetzes vom 30. Juni 1993 über die Bernische Pensionskasse [Aufgehoben
+durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] (BPKG), auf Artikel 50 des Bundesgesetzes
+vom 25. Juni 1982 über die Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge [SR 831.40] (BVG) und auf
+Artikel 27 Absatz 2 des Bundesgesetzes vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-,
+Hinterlassenen- und Invalidenvorsorge (FZG [SR 831.42]),
 beschliesst:
 I. Mitgliederkreis und allgemeine Bestimmungen
 Art. 1
@@ -102,7 +103,9 @@ Direktion auch Personen gemäss Absatz 1 Buchstabe a, b bzw. c aufnehmen.
 
 registrierten Vorsorgeeinrichtung versichert, so kann die Direktion auf ihren bzw. seinen Antrag von einer Aufnahme
 absehen. Die Arbeitgeber überweisen die Arbeitgeberbeiträge an die andere Vorsorgeeinrichtung gemäss deren
-Bestimmungen, höchstens aber im Umfang der Beiträge gemäss Artikel 6 BPKG. [BSG 153.41]
+Bestimmungen, höchstens aber im Umfang der Beiträge gemäss Artikel 6 BPKG. [Aufgehoben durch G vom 18. 5.
+2014 über die kantonalen Pensionskassen; BSG 153.41]
+
 Art. 5
 Beginn und Ende der Mitgliedschaft
 1 Die Mitgliedschaft beginnt mit dem Antritt des Dienst- oder Arbeitsverhältnisses, jedoch frühestens am 1. Januar
@@ -1600,13 +1603,14 @@ die BPK unter Vorbehalt des Entscheids der BVG-Rechtspflegeinstanzen verbindlich
 4 Der Kanton erstattet der BPK die Mehrleistung gegenüber Artikel 34 und Artikel 54 bzw. die Mehrbelastung
 
 gegenüber Artikel 32, die ausfallenden Arbeitgeberbeiträge gemäss Artikel 6 BPKG und die Arbeitnehmerbeiträge
-gemäss Artikel 7 BPKG [BSG 153.41] bis zur Vollendung des 65. Altersjahres des Mitgliedes zurück.
+gemäss Artikel 7 BPKG [Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] bis zur
+Vollendung des 65. Altersjahres des Mitgliedes zurück.
 5 Nimmt eine Person, die eine Sonderrente bezieht, die Erwerbstätigkeit wieder auf, so kommen sinngemäss die
 
 Artikel 29 und 42 zur Anwendung.
 Art. 52
-Personal der angeschlossenen Organisationen
 
+Personal der angeschlossenen Organisationen
 1 Artikel 51 gilt für die Mitglieder der angeschlossenen Organisationen sinngemäss, wenn diese Organisationen bei
 
 der Aufnahme keine Erklärung abgeben, die seine Anwendbarkeit ausschliesst.
@@ -1619,9 +1623,9 @@ ist für die BPK verbindlich.
 und der BPK den Streit zu verkünden.
 4 Die angeschlossene Organisation erstattet der BPK die Mehrleistung gegenüber Artikel 34 und Artikel 54 bzw. die
 
-Mehrbelastung gegenüber Artikel 32, die ausfallenden Arbeitgeberbeiträge gemäss Artikel 6 BPKG [BSG 153.41]
-und die Arbeitnehmerbeiträge gemäss Artikel 7 BPKG bis zur Vollendung des 65. Altersjahres des Mitgliedes
-zurück. [Fassung vom 10. 2. 2000]
+Mehrbelastung gegenüber Artikel 32, die ausfallenden Arbeitgeberbeiträge gemäss Artikel 6 BPKG [Aufgehoben
+durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] und die Arbeitnehmerbeiträge gemäss
+Artikel 7 BPKG bis zur Vollendung des 65. Altersjahres des Mitgliedes zurück. [Fassung vom 10. 2. 2000]
 5 Im Falle der Auflösung der Anschlussvereinbarung richten sich die Rechte der Mitglieder nach deren
 
 Bestimmungen.
@@ -1678,12 +1682,12 @@ gemäss Artikel 64 gilt Tabelle B. Weitere Details sowie die Interpolation regel
 3 Werden beim Barwert der erworbenen Leistungen Eintrittsgelder und Eintrittsleistungen mitberücksichtigt, die
 
 noch nicht oder nur teilweise beglichen wurden, so wird der noch nicht beglichene Teil samt Zinsen abgezogen.
-Noch nicht beglichene Verdiensterhöhungsbeiträge gemäss Artikel 7 Buchstaben c und d BPKG [BSG 153.41]
-werden ebenfalls abgezogen.
+Noch nicht beglichene Verdiensterhöhungsbeiträge gemäss Artikel 7 Buchstaben c und d BPKG [Aufgehoben durch
+G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] werden ebenfalls abgezogen.
+
 4 Das Mitglied hat mindestens Anspruch auf die eingebrachten Eintrittsleistungen samt Zinsen sowie auf die von
 
 ihm während der Beitragsdauer geleisteten Beiträge gemäss Artikel 7 und Artikel 8 Absatz 1 BPKG ohne Zinsen
-
 samt einem Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent (siehe
 Tabelle C im Anhang). Das Alter ergibt sich aus der Differenz zwischen dem Kalenderjahr und dem Geburtsjahr.
 5 Das Mitglied hat mindestens Anspruch auf das Altersguthaben nach Artikel 15 BVG. [SR 831.40]
@@ -1745,6 +1749,7 @@ Wiedereintritt
 2 ... [Aufgehoben am 9. 11. 2005]
 
 Art. 60
+
 Änderung des Beschäftigungsgrades
 1 Wird der versicherte Verdienst wegen Erhöhung des Beschäftigungsgrades heraufgesetzt, so wird die
 
@@ -1782,7 +1787,7 @@ oder einer Erhöhung des Beschäftigungsgrades hinaufgesetzt. In diesem Falle wi
 weiterversicherte Verdienstanteil um diese Erhöhung gekürzt. Ist der neue versicherte Verdienst bei
 gleichbleibendem Beschäftigungsgrad höher, bezahlt das Mitglied einen Deckungskapitalbeitrag; begrenzt
 auf den Verdiensterhöhungsbeitrag gemäss Artikel 6 Buchstabe d BPKG und Artikel 7 Buchstabe d BPKG
-[BSG 153.41];
+[Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] ;
 
 b
 
@@ -1815,9 +1820,9 @@ Regierungsrates die Bestimmungen dieses Reglementes Anwendung.
 2 Austrittsleistungen anderer Vorsorgeeinrichtungen sind der BPK zu überweisen. Sie werden für den Einkauf
 
 verwendet. Für den Einkauf von fünf zusätzlichen Versicherungsjahren, höchstens aber bis zum 30. Altersjahr
+
 zurück, übernimmt der Kanton die Kosten. Die restliche Eintrittsleistung geht zu Lasten des Mitgliedes des
 Regierungsrates.
-
 3 Beim Ausscheiden aus dem Amt richtet sich die Höhe der Leistung nach dem Rücktrittsalter und der Zahl der im
 
 Zeitpunkt des Rücktrittes zurückgelegten Dienstjahre im Regierungsrat. Für ganze Jahre und bei einem erfolgten
@@ -2657,11 +2662,11 @@ und mehr
 65,0
 
 Die Leistungen werden in Abweichung zu Artikel 31 mit dem Ausscheiden aus dem Amt fällig.
+
 4 Die Kapitalabfindung setzt sich aus dem Betrag der vom Mitglied des Regierungsrates und vom Kanton
 
 geleisteten Eintrittsleistung samt einfachem Zins sowie aus 200 Prozent der vom Mitglied des Regierungsrates
 geleisteten Beiträge ohne Zinsen zusammen. Die Abfindung wird gemäss den Regeln von Artikel 53 Absätze 2–5
-
 ausgerichtet.
 5 Die Rente wird für jedes nicht bis zum 30. Altersjahr zurück eingekaufte Versicherungsjahr um 2 Prozent des
 
@@ -2675,9 +2680,9 @@ Altersjahres oder nach Vollendung des 55. Altersjahres und mindestens 12 Dienstj
 Sonderrente. [Fassung vom 10. 2. 2000]
 8 Der Kanton vergütet der BPK die Mehrleistung gegenüber Artikel 54 bzw. die Leistung gemäss Artikel 63 Absatz
 
-3, die Kinderrente gemäss Artikel 63 sowie die Arbeitgeberbeiträge gemäss Artikel 6 BPKG [BSG 153.41] und die
-Arbeitnehmerbeiträge gemäss Artikel 7 BPKG , bis das Mitglied des Regierungsrates das 65. Altersjahr vollendet
-hat. [Fassung vom 10. 2. 2000]
+3, die Kinderrente gemäss Artikel 63 sowie die Arbeitgeberbeiträge gemäss Artikel 6 BPKG [Aufgehoben durch G
+vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41] und die Arbeitnehmerbeiträge gemäss Artikel 7
+BPKG , bis das Mitglied des Regierungsrates das 65. Altersjahr vollendet hat. [Fassung vom 10. 2. 2000]
 9 Erzielt das ausgeschiedene Mitglied des Regierungsrates vor dem Alter 60 ein Erwerbseinkommen, das
 
 zusammen mit der Rente sein auf den jeweiligen Zeitpunkt umgerechnetes früheres Gesamteinkommen übersteigt,
@@ -2995,9 +3000,9 @@ Bern, 27. September 1993
 Für die Verwaltungskommission
 Der Präsident: Niklaus
 Der Direktor: Wieland
-Anhang I [Fassung vom 12. 12. 2007]
+Anhang I [Fassung vom 2. 12. 2009]
 Höhe der Beiträge
-Gültig ab 1. Januar 2008
+Gültig ab 1. Januar 2010
 Die Höhe der Beiträge nach Artikel 7 des vorliegenden Reglements betragen:
 Wiederkehrender Beitrag
 Der wiederkehrende oder ordentliche Beitrag beträgt in Prozenten des versicherten Verdienstes:
@@ -3008,9 +3013,9 @@ Mitglied
 
 Arbeitgeber
 
-8,4
+9,2
 
-10,4
+11,8
 
 Verdiensterhöhungsbeitrag
 Bei Erhöhung des versicherten Verdienstes bei gleichbleibendem Beschäftigungsgrad werden folgende
@@ -3022,11 +3027,13 @@ Mitglied
 
 Arbeitgeber
 
-25 – 44
-
 40
 
 180
+
+Verdiensterhöhungsbeitrag in % der
+Erhöhung
+25 – 44
 
 45 – 49
 
@@ -3039,9 +3046,6 @@ Arbeitgeber
 100
 
 180
-
-Verdiensterhöhungsbeitrag in % der
-Erhöhung
 
 60 – 65
 
@@ -3124,10 +3128,10 @@ Temporäre Leistungen nach Artikel 17 Absatz 2 FZG [SR 831.42] werden bei der Ba
 weggelassen.
 
 Tabelle A [Fassung vom 1. 7. 2001]
+
 Barwert der erworbenen Leistungen in % des versicherten Jahresverdienstes
 massgebendes
 aktuelles Eintrittsalter
-
 Alter
 
 20
@@ -9761,7 +9765,6 @@ Alter
 
 Tabelle D
 Eintrittsleistung in % des versicherten Jahresverdienstes
-
 massgebendes
 aktuelles Eintrittsalter
 Alter
@@ -10462,6 +10465,7 @@ Alter
 
 Tabelle D
 Eintrittsleistung in % des versicherten Jahresverdienstes
+
 massgebendes
 aktuelles Eintrittsalter
 Alter
@@ -15614,11 +15618,11 @@ geführt hat, vor dem 1. Januar 2006 eingetreten ist, gelten die zum damaligen Z
 weiterhin, auch für den Fall einer Rentenrevision.
 Für alle andern Fälle gelten ab 1. Januar 2006 die neuen Bestimmungen.
 2. Inkrafttreten
+
 Diese Änderung tritt am 1. Januar 2006 in Kraft.
 12.12.2007 R
 BAG 08–4, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009 (Art. 5)
 Übergangs- und Schlussbestimmungen
-
 Übergangsbestimmungen ab 1. Januar 2008
 Die Sonderbestimmungen des Artikels 64 gelten nicht für die im Rahmen der Kantonalen Einheitspolizei in die
 KAPO übernommenen Mitarbeiterinnen und Mitarbeiter der Gemeinden, die im Zeitpunkt der Integration in die
@@ -15627,3 +15631,5 @@ Inkrafttreten
 Dieses Reglement ist am 1. Januar 1994 in Kraft getreten und wurde per 1. Januar 1995, per 1. Januar 1997, per 1.
 Januar 2000, per 1. Dezember 2000, per 1. Juli 2001, per 1. Januar 2003, per 1. Juli 2003, per 14. Dezember 2004,
 per 1. Juli 2005, per 1. Januar 2006, per 1. Januar 2007, per 1. Januar 2008 und 1. Januar 2009 revidiert.
+2.12.2009 R
+BAG 10–3, in Kraft am 1. 1. 2010
