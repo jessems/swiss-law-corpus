@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "227.1"
 title: "Loi d'introduction des titres vingt-troisième à trente-quatrième de la loi fédérale complétant le code civil suisse (Livre cinquième: Droit des obligations)"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/60370/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11423"
 format: "pdf"
 ---
@@ -22,21 +22,21 @@ le code civil suisse
 
 Etat au
 er
-1 novembre 2008
+1 janvier 2010
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 122 de la Constitution fédérale, du 18 décembre 19981);
 vu la loi fédérale complétant le code civil suisse (Livre cinquième: Droit des
 obligations), du 30 mars 19112);
+vu l’ordonnance sur le registre du commerce (ORC), du 17 octobre 20073) 4);
 sur la proposition du Conseil d'Etat, du 11 janvier 2006,
 décrète:
 
-CHAPITRE PREMIER3)
+CHAPITRE PREMIER5)
 Compétence des tribunaux
 Compétence du
-Article premier4) Le Tribunal de district statue, en la procédure écrite
-Tribunal de district:
-(art. 295 à 340 du code de procédure civile (CPCN), du 30 septembre 19915)),
+Article premier6) Le Tribunal de district statue, en la procédure écrite
+Tribunal de district: (art. 295 à 340 du code de procédure civile (CPCN), du 30 septembre 19917)),
 1. Procédure
 dans les cas suivants prévus dans la loi fédérale complétant le code civil
 écrite
@@ -44,6 +44,7 @@ dans les cas suivants prévus dans la loi fédérale complétant le code civil
 suisse (Livre cinquième: Droit des obligations) (ci-après: le code des
 obligations):
 1. Société simple, société en nom collectif et société en commandite
+
 a) dissolution pour justes motifs d'une société simple, d'une société en nom
 collectif ou d'une société en commandite (art. 545, 574, 579, al. 2, 619);
 b) dissolution d'une société en nom collectif ou d'une société en
@@ -55,24 +56,30 @@ d) décision d'opérer ou de refuser une vente en bloc ou décision relative au
 mode adopté pour l'aliénation d'immeubles en cas de liquidation d'une
 société en nom collectif (art. 585, al. 3) ou en commandite (art. 619, al.
 1);
-e) désignation d'expert en matière de contrôle de l'exactitude du compte de
-profits et pertes et du bilan d'une société en commandite (art. 600, al. 3).
 
-FO 2006 No 26
+o
+
+FO 2006 N 26
 1)
 RS 101
 2)
 RS 220
 3)
-Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
+RS 221.411
 4)
-Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
 5)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43 )
+6)
+Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
+7)
 RSN 251.1
 
 1
 
 227.1
+e) désignation d'expert en matière de contrôle de l'exactitude du compte de
+profits et pertes et du bilan d'une société en commandite (art. 600, al. 3).
 2. Société anonyme
 a) abrogé
 b) dissolution de la société en cas de violation de dispositions légales ou
@@ -113,11 +120,10 @@ i) désignation et révocation d'un liquidateur (art. 826, al. 2).
 5. Société coopérative
 a) dissolution de la société lorsque le nombre de ses associés tombe audessous du minimum légal ou lorsque la société ne possède pas les
 organes nécessaires à son fonctionnement (art. 831);
-b) exclusion d'un associé (art. 846, al. 3);
-
 2
 
 227.1
+b) exclusion d'un associé (art. 846, al. 3);
 c) exercice du droit aux renseignements des associés (art. 857, al. 3);
 d) convocation de l'assemblée générale (art. 881, al. 3);
 e) révocation des administrateurs et des contrôleurs (art. 890, al. 2);
@@ -138,7 +144,7 @@ c) convocation de l'assemblée des créanciers (art. 1165, al. 3).
 2. Procédure
 sommaire
 
-Art. 26) Le Tribunal de district statue en la procédure en sommaire (art. 376 à
+Art. 28) Le Tribunal de district statue en la procédure en sommaire (art. 376 à
 383 CPCN), dans les cas suivants:
 a) en cas de retrait provisoire, pour un associé dans la société en nom collectif
 ou pour un associé indéfiniment responsable dans la société en
@@ -159,17 +165,14 @@ f) en cas d’intérêt manifesté au maintien de l’inscription (art. 938a, al
 3. Avis de
 surendettement
 
-Art. 37) 1Le Tribunal de district reçoit et se prononce sur l'avis en cas de
+Art. 39) 1Le Tribunal de district reçoit et se prononce sur l'avis en cas de
 surendettement (société anonyme: art. 716a, al. 1, ch. 7, 725, al. 2, 728c, al. 3,
 729c, 743, al. 2; société en commandite par actions: art. 764, al. 2, 770, al. 2;
 société à responsabilité limitée: art. 810, al. 2, ch. 7, 820; société coopérative:
 art. 903, al. 2).
-2
 
-En tant que besoin, la procédure sommaire est applicable (art. 376 à 383
-CPCN).
-6)
-7)
+8)
+9)
 
 Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
 Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
@@ -177,49 +180,54 @@ Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
 3
 
 227.1
+2
+
+En tant que besoin, la procédure sommaire est applicable (art. 376 à 383
+CPCN).
+
 3
 
 Les procédures en relation avec la faillite de sociétés sont régies par la loi
 d'exécution de la loi fédérale sur la poursuite pour dettes et la faillite (LELP),
-du 12 novembre 19968).
+du 12 novembre 199610).
+
 4. Désignation de
 l'organe de
 révision
 5. Annulation des
 papiers-valeurs
 
-Art. 49)
+Art. 411)
 Art. 5 Le Tribunal de district statue sur l'annulation des papiers-valeurs (art.
 971, 977, 981 à 987, 1072 à 1080, 1098, 1143, ch. 19, 1147, 1151, 1152; art.
 9, dispositions finales et transitoires des titres vingt-quatrième à trentetroisième). En tant que besoin, la procédure orale est applicable (art. 341 à
 356 CPCN).
 
-6. Autres mesures Art. 6
+6. Autres mesures Art. 6 Le Tribunal de district prend toutes mesures et décisions en dehors de
 et décisions
-
-Le Tribunal de district prend toutes mesures et décisions en dehors de
 la procédure contentieuse ordinaire qui ne seraient pas mentionnées dans la
-présente loi.
 
+présente loi.
 Autres
 contestations
 
 Art. 7 Les autres contestations appelant l'application des titres vingt-troisième
 à trente-quatrième du code des obligations sont soumises aux règles de la
 compétence ordinaire, telles qu'elles sont fixées par la loi d'organisation
-judiciaire neuchâteloise (OJN), du 27 juin 197910), et le code de procédure
+judiciaire neuchâteloise (OJN), du 27 juin 197912), et le code de procédure
 civile, du 30 septembre 1991.
 
-CHAPITRE 211)
+CHAPITRE 213)
 Registre du commerce
 Organisation
 
-Art. 7a12) 1Le canton de Neuchâtel possède un registre du commerce pour
+Art. 7a14) 1Le canton de Neuchâtel possède un registre du commerce pour
 l’ensemble du canton (art. 927, al. 1).
 2
 
 Le registre du commerce est tenu par le préposé à l’office du registre du
 commerce (art. 927, al. 3).
+
 3
 
 Le siège du registre du commerce est au lieu désigné par le Conseil d’Etat.
@@ -229,14 +237,36 @@ Le siège du registre du commerce est au lieu désigné par le Conseil d’Etat.
 L’autorité de surveillance est le département désigné par le Conseil d’Etat
 (art. 927, al. 3).
 
-CHAPITRE 313)
+Autorité de recours Art. 7b15)
+
+Le Tribunal administratif est l’autorité de recours contre les
+décisions de l’office du registre du commerce.
+
+10)
+
+RSN 261.1
+Abrogé par L du 3 septembre 2008 (FO 2008 N° 43)
+12)
+RSN 161.1
+13)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43 )
+14)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43 )
+15)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
+11)
+
+4
+
+227.1
+CHAPITRE 316)
 Dispositions finales
 Abrogation et
 modification du
 droit en vigueur
 
 Art. 8 1La loi concernant l'entrée en vigueur du code des obligations révisé,
-du 18 mai 193714), est abrogée.
+du 18 mai 193717), est abrogée.
 2
 
 Les modifications du droit en vigueur figurent en annexe.
@@ -246,25 +276,7 @@ transitoire
 
 Art. 9 Les procédures en cours lors de l'entrée en vigueur de la présente loi
 sont continuées selon l'ancien droit par les autorités saisies.
-8)
 
-RSN 261.1
-Abrogé par L du 3 septembre 2008 (FO 2008 N° 43)
-10)
-RSN 161.1
-11)
-Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
-12)
-Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
-13)
-Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
-14)
-RLN I 675
-9)
-
-4
-
-227.1
 Référendum
 facultatif
 
@@ -289,20 +301,24 @@ ANNEXE
 Article 8
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Code de procédure civile, du 30 septembre 199115)
-Art. 295, al. 2, lettre c (nouvelle)16)
+1. Code de procédure civile, du 30 septembre 199118)
+Art. 295, al. 2, lettre c (nouvelle)19)
 2. Loi d'exécution de la loi fédérale sur la poursuite pour dettes et la
-faillite (LELP), du 12 novembre 199617)
-Art. 10, al. 5 (nouveau)18)
+faillite (LELP), du 12 novembre 199620)
+Art. 10, al. 5 (nouveau)21)
 
-15)
-
-RSN 251.1
-Texte inséré dans ledit C
-17)
-RSN 261.1
-18)
-Texte inséré dans ladite L
 16)
+
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43 )
+RLN I 675
+18)
+RSN 251.1
+19)
+Texte inséré dans ledit C
+20)
+RSN 261.1
+21)
+Texte inséré dans ladite L
+17)
 
 5
