@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/95088/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/95092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Baugesetz
 vom 8. Februar 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 6, 31 und 69 der Kantonsverfassung;
 auf Antrag des Staatsrates,
@@ -51,10 +51,10 @@ b) in den Landwirtschaftszonen;
 c) in den Schutzzonen;
 d) in den Zonen für Materialabbau und Deponien;
 e) in den geschützten Landwirtschaftszonen;
+f) in den übrigen Zonen für Sport und Erholung (beispielsweise Skipisten,
 
 705.1
--2f) in den übrigen Zonen für Sport und Erholung (beispielsweise Skipisten,
-Golfplätze usw.);
+-2Golfplätze usw.);
 g) innerhalb des Waldareals und weiteren Nutzungszonen.
 2
 Die kantonale Baukommission ist ebenfalls zuständig für Bauvorhaben, bei
@@ -257,11 +257,8 @@ Die zuständige Baubewilligungsbehörde kann verfügen, dass Gebäude oder
 andere Anlagen, die so verfallen sind, dass sie das Landschafts- und Ortsbild
 beeinträchtigen oder für die Öffentlichkeit eine Gefahr darstellen, wieder instandgestellt oder beseitigt werden.
 Art. 181
-
 Besonders schutzwürdige Objekte
-
 1
-
 Einen besonderen Ortsbild- und Landschaftsschutz geniessen namentlich:
 a) Seen, Flüsse, Bäche und ihre Ufer. Die See- und Flussufer sind öffentlich
 zugänglich zu machen, soweit nicht Gründe des Natur- oder Landschaftsschutzes entgegenstehen oder unverhältnismässige Eingriffe in privates
@@ -287,10 +284,8 @@ von Fall zu Fall durch die zuständige Behörde zu beschliessen.
 6
 Der Schutz von Objekten, die aufgrund besonderer Gesetzgebung in Inventaren des Bundes oder des Kantons verzeichnet sind, wird durch jene Gesetzgebung umschrieben.
 Art. 19
-1
-
 Bauvorhaben in und an Gewässern
-
+1
 In Gewässern und im geschützten Uferbereich sind nur Bauten und Anlagen
 gestattet, welche für die öffentliche Nutzung und den Unterhalt der Gewässer
 notwendig sind, wie Anlagen für die Schiffahrt und den Bade- und Wassersport, Bootshäfen, Strandwege, Uferanlagen und dergleichen.
@@ -441,14 +436,14 @@ dartut und einstweilen keine öffentlichen oder wesentlichen Nachbarinteressen e
 3
 Bei Bauvorhaben mit sowohl architektonisch als auch bautechnisch traditionellem oder experimentellem Charakter können die zuständigen Bewilligungsbehörden im Rahmen ihrer Zuständigkeiten, unter Beachtung der Rechte
 Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von den in
-diesem Gesetz, seinen Ausführungsbestimmungen und in den Gemeindebaureglementen
-festgelegten Vorschriften bewilligen.
-Art. 311
-Ausnahmen nach Art. 24c Abs. 2 RPG und Art. 42 RPV
+diesem Gesetz, seinen Ausführungsbestimmungen und in den Gemeindebaureglementen festgelegten Vorschriften bewilligen.
 
 705.1
 - 10 1
 
+Art. 31
+Ausnahmen nach Art. 24c Abs. 2 RPG und Art. 42 RPV
+1
 Bestehende Bauten und Anlagen ausserhalb der Bauzone können erneuert,
 teilweise verändert oder wiederaufgebaut werden, wenn sie ihre Zweckbestimmung, ihr Volumen und ihre äussere Gestalt im wesentlichen beibehalten,
 sofern sie auf legalem Wege erstellt oder umgebaut wurden und dies mit den
@@ -515,7 +510,7 @@ Die Befristung, die Wegbedingung der Entschädigung (Beseitigungs- und
 Mehrwertrevers), die Zweckentfremdungs- Abparzellierungs- und Aufteilungsverbote sowie die Pflicht zur Sicherheitsleistung sind vor Baubeginn im
 Grundbuch anzumerken.
 
-5. Kapitel: B aubewilligungsverfahren und Baupolizei
+5. Kapitel: Baubewilligungsverfahren und Baupolizei
 A. Allgemeines
 Art. 331
 Aufgabe und Befugnisse
@@ -604,11 +599,11 @@ Zur Einsprache sind befugt:
 a) Personen, die durch das Bauvorhaben unmittelbar in ihren eigenen schützenswerten Interessen betroffen sind;
 b) jede andere natürliche oder juristische Person, welche durch das Gesetz
 ermächtigt ist, Einsprache zu erheben.
-Art. 41
+Art. 412
 Frist und Form
 1
-Die Einsprachefrist beträgt zehn Tage und beginnt mit der Veröffentlichung
-im Amtsblatt zu laufen.
+Die Einsprachefrist beträgt 30 Tage und beginnt mit der Veröffentlichung im
+Amtsblatt zu laufen.
 2
 Die Einsprachen sind schriftlich bei der in der Publikation für zuständig genannten Behörde einzureichen. Sie sind zu begründen.
 3
@@ -631,15 +626,13 @@ zuständige Baubewilligungsbehörde die Beteiligten zu einer Einigungsverhandlun
 Über das Verhandlungsergebnis und die unerledigten Einsprachen ist ein
 Protokoll zu führen.
 
-E. Vorentscheid
-
 705.1
-- 14 Art. 44
+- 14 -
 
+E. Vorentscheid
+Art. 44
 Vorentscheid
-
 1
-
 Die zuständige Baubewilligungsbehörde kann um einen Vorentscheid über
 wichtige Bau- und Nutzungsfragen ersucht werden.
 2
@@ -650,27 +643,20 @@ Der Vorentscheid hat die gleiche Geltungsdauer wie die Baubewilligung.
 
 F. Bauentscheid
 Art. 45
-
 Bauentscheid
-
 1
-
 Der Bauentscheid umfasst die Beurteilung des Baugesuches, der zugehörigen
 Ausnahmegesuche sowie der unerledigten Einsprachen.
 2
 Massgebend ist das im Zeitpunkt der Entscheidung geltende Recht.
 3
-
 Mit dem Bauentscheid sind den Beteiligten die Entscheide über die erforderlichen weiteren Bewilligungen zu eröffnen, soweit nicht Bestimmungen der
 besonderen Gesetzgebung entgegenstehen.
 
 G. Beschwerde
 Art. 461
-
 Baubeschwerde; aufschiebende Wirkung
-
 1
-
 Bauentscheide können innert 30 Tagen seit ihrer Eröffnung mit schriftlicher
 und begründeter Beschwerde beim Staatsrat angefochten werden.
 2
@@ -681,16 +667,13 @@ Das Gesuch um Gewährung der aufschiebenden Wirkung ist innert der Frist
 von zehn Tagen zu stellen. Bis zur rechtskräftigen Erledigung des Gesuches
 betreffend die aufschiebende Wirkung darf mit den Bauarbeiten nicht begonnen werden.
 4
-
 Der Inhaber einer Baubewilligung für den vollständigen oder teilweisen Abbruch eines Gebäudes darf davon nicht Gebrauch machen, bevor sie rechtskräftig ist.
 5
 Mit Ausnahme der Entscheide bezüglich der aufschiebenden Wirkung und
 allfälliger vorsorglicher Massnahmen obliegt die Baupolizei während des Beschwerdeverfahrens der erstinstanzlichen Behörde.
 Art. 47
-1
-
 Sicherheiten
-
+1
 Wurde die aufschiebende Wirkung auf Antrag des Beschwerdeführers angeordnet, so kann von diesem die Leistung von Sicherheiten für Verfahrenskosten und für allfällige Parteientschädigung verlangt werden.
 
 705.1
@@ -781,13 +764,11 @@ zugleich darüber, ob und inwieweit der rechtmässige Zustand wiederherzustellen
 Nach Ablauf von zehn Jahren, seitdem die Rechtswidrigkeit erkennbar war,
 kann die Wiederherstellung des rechtmässigen Zustandes nur verlangt werden,
 wenn zwingende öffentliche Interessen es erfordern. Die Wiederherstellungsverfügung verjährt in jedem Fall nach 30 Jahren seit Beendigung der Bauarbeiten.
-Art. 52
-
-Störungen der öffentlichen Ordnung
 
 705.1
-- 17 1
-
+- 17 Art. 52
+Störungen der öffentlichen Ordnung
+1
 Landschaft, Umwelt, Siedlungen, Sicherheit und Gesundheit von Personen
 sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft unterhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und Anlagen
 beeinträchtigt werden.
@@ -826,11 +807,10 @@ c) wer in irgendeiner anderen Weise gegen die Bestimmungen dieses Gesetzes oder 
 2
 In schweren Fällen, insbesondere bei Ausführung von Bauten und Anlagen
 trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus Habgier oder im Wiederholungsfall kann die Busse bis auf 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 58 des
-Schweizerischen Strafgesetzbuches einzuziehen.
 
 705.1
-- 18 3
-
+- 18 Schweizerischen Strafgesetzbuches einzuziehen.
+3
 Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
 demjenigen ausgesprochen, der Bauarbeiten weiterführt oder Bauten und Anlagen weiterhin benutzt, obwohl ihm eine Baueinstellung oder ein Benutzungsverbot zugestellt wurde.
 4
@@ -843,11 +823,8 @@ In leichten Fällen kann die in Absatz 1 vorgesehene Busse reduziert werden.
 6
 Strengere Strafbestimmungen anderer Gesetze und Reglemente bleiben vorbehalten.
 Art. 55
-
 Verjährung
-
 1
-
 Die Widerhandlungen verjähren in drei Jahren seit Erkennbarkeit. Die Bussen verjähren in der gleichen Frist seit Rechtskraft der Busse.
 2
 Die Verfolgungsverjährung wird durch jede Untersuchungshandlung, die
@@ -855,13 +832,10 @@ Vollstreckungsverjährung durch jede Vollstreckungshandlung unterbrochen.
 3
 Die absolute Verjährung tritt nach sechs Jahren ein; bei kumulativ ausgesprochenen Bussen nach zehn Jahren.
 Art. 56
-
 Verschiedene Bestimmungen
-
 1
-
 Ist die strafbare Handlung unter der Führung einer juristischen Person, einer
-Kollektiv- oder Kommandit gesellschaft begangen worden, so haften deren
+Kollektiv- oder Kommanditgesellschaft begangen worden, so haften deren
 Organe solidarisch für die Busse, für die konfiszierbaren Gewinne, Gebühren
 und Kosten. Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 2
@@ -873,24 +847,59 @@ Das Strafverfahren ist durch die kantonale Spezialgesetzgebung geregelt.
 7. Kapitel: Übergangs- und Schlussbestimmungen
 Änderung und Aufhebung von Erlassen, Inkrafttreten
 Art. 57
-1
-
 Aufhebung von Erlassen
-
+1
 Alle diesem Gesetz widersprechenden Vorschriften sind mit seinem Inkrafttreten aufgehoben.
 2
 Insbesondere sind aufgehoben:
 a) das Gesetz vom 19. Mai 1924 betreffend das Bauwesen;
 b) die Artikel 41, 42 und 43 des Gesetzes vom 23. Januar 1987 zur Ausführung des Bundesgesetzes über die Raumplanung vom 22. Juni 1979;
 c) das Dekret vom 31. Januar 1992 über das Baubewilligungsverfahren (Baubewilligungsdekret);
-
-705.1
-- 19 d) die Artikel 11, 12 und 13 des Gesetzes vom 18. November 1977 zum
+d) die Artikel 11, 12 und 13 des Gesetzes vom 18. November 1977 zum
 Schutz gegen Feuer und Naturelemente sowie die Artikel 42, 43, 44, 45
 und 46 des Vollziehungsreglementes vom 4. Oktober 1978 zum Gesetz
 vom 18. November 1977 zum Schutz gegen Feuer und Naturelemente;
-e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
+
+705.1
+- 19 e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
 Bergwerke und Steinbrüche.
+Art. 57bis2 Abänderung geltenden Rechts
+Ab dem Inkrafttreten des vorliegenden Gesetzes werden wie folgt abgeändert:
+a) Gesetz über die Gewerbepolizei vom 8. Februar 2007:
+Art. 28 Abs. 1
+1
+Die Einsprachen gegen ein Gesuch betreffend einen Spielsalon oder eine
+ähnliche Einrichtung können bei der zuständigen Behörde innerhalb von
+30 Tagen ab Veröffentlichung im Amtsblatt eingereicht werden.
+b) Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit
+alkoholischen Getränken vom 8. April 2004:
+Art. 30 Abs. 4
+4
+Einsprachen gegen ein Gesuch können bei der Entscheidbehörde
+innerhalb von 30 Tagen ab Veröffentlichung im Amtsblatt eingereicht
+werden.
+c) Gesetz zur Ausführung des Bundesgesetzes über die Raumplanung vom
+23. Januar 1987:
+Art. 34 Abs. 4
+4
+Im Falle einer teilweisen Änderung des Zonennutzungsplans und des
+Baureglements sowie für die Sondernutzungspläne werden die Fristen für
+die öffentliche Auflage und die Einsprachen auf 20 Tage herabgesetzt.
+d) Enteignungsgesetz vom 8. Mai 2008:
+Art. 25 Abs. 4
+4
+Die Frist für die öffentliche Auflage und die Einsprache wird auf 20 Tage
+herabgesetzt, wenn der Antrag auf vorzeitige Besitznahme nach Ablauf der
+in Artikel 21 vorgesehen Frist erfolgt.
+e) Strassengesetz vom 3. September 1965:
+Art. 44
+In dringenden Fällen können die in diesem Gesetz vorgesehenen Fristen
+auf 20 Tage herabgesetzt werden, sofern die betroffenen Eigentümer
+vorgängig hierüber informiert werden.
+f) Gesetz über den Wasserbau vom 15. März 2007:
+Art. 41 Abs. 5
+5
+Die Frist der öffentlichen Auflage beträgt 20 Tage.
 Art. 58
 Vollzug
 1
@@ -902,7 +911,9 @@ b) das Verfahren über die Inventarisierung besonders schützenswerter Objekte;
 c) das Baubewilligungsverfahren und die Baupolizei;
 d) die Begriffsbestimmungen sowie Vorschriften über die Berechnungsweise
 und Berechnungsart.
-Art. 59
+
+705.1
+- 20 Art. 59
 Anpassung von Vorschriften
 1
 Die materiellen Vorschriften der Gemeinden und des Kantons sind, soweit
@@ -923,27 +934,32 @@ Inkrafttreten
 1
 Das vorliegende Gesetz untersteht dem fakultativen Gesetzesreferendum.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 1.
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, am 8. Februar
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Sekretäre: Florian Boisset, Herbert Marty
-
-705.1
-- 20 Titel und Änderungen
+Titel und Änderungen
 Baugesetz vom 8. Februar 1996
 1
 Änderung vom 4. September 2003: n.: Art. 27bis,
 31bis; n.W.: Art. 2, 11, 12, 16, 18, 30, 31, 33, 37, 46,
 48, 49, 54
+2
+Änderung vom 12. November 2009: n.: Art. 57bis;
+n.W.: Art. 41
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
-GS/VS 1997, 84
+GS/VS 1996, 84
 
 In Kraft
 1.1.1997
 
-Abl. Nr. 39/2003
+GS/VS 2004, 2
 
 1.7.2004
+
+Abl. Nr. 1/2010
+
+1.1.2010
