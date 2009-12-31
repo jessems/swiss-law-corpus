@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "771.310"
 title: "Verordnung zum Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9935/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2750"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ und an den Gewerbeteichen
 2
 Handelt es sich um ein Wasserwerk am St. Albanteich, ist eine Vernehmlassung der Teichkorporation einzuholen.
 3
-Zur Untersuchung kann die Direktion der Industriellen Werke beigezogen werden.
+Zur Untersuchung kann die Geschäftsleitung der Industriellen
+Werke beigezogen werden.
 Ibis Erlaubnis zur Nutzbarmachung
 § 1a.4) Die Erlaubnis gemäss § 2 Abs. 1 des Gesetzes erteilt das Bauund Verkehrsdepartement.
 II. Gesuche um Verleihung von Wasserrechten
@@ -39,13 +40,14 @@ im Einzelfalle.
 Der Regierungsrat teilt dem Petenten den Entwurf der Verleihungsbedingungen mit und legt den Entwurf dem Grossen Rate mit der Erklärung des Petenten darüber, ob er sich ihnen unterzieht, zur Beschlussfassung vor. Für die Prüfung des Gesuches ist eine Gebühr von
 Fr. 50.– bis Fr. 500.– zu entrichten, die vom Regierungsrat festgesetzt
 wird.
-
 1)
 
 Vom BR genehmigt am 16. 2. 1918.
 SG 771.300.
 § 1: Abs. 1 und 2 in der Fassung von § 114 der Bau- und PlanungsV vom 19. 12.
-2000 (wirksam seit 1. 1. 2001, SG 730.110); Abs. 4 aufgehoben durch dieselbe V.
+2000 (wirksam seit 1. 1. 2001, SG 730.110); Abs. 3 in der Fassung von Abschn. II
+der V zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit
+1. 1. 2010, SG 772.301); Abs. 4 aufgehoben durch dieselbe V.
 4)
 § 1a eingefügt durch § 3 Ziff. 79 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
 seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
@@ -53,7 +55,7 @@ seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 3)
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 771.310
 
