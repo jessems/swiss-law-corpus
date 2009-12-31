@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz, VG)"
 short: "VG"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20081212-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sowie seiner Behördemitglieder und Beamten
 170.32
 
 (Verantwortlichkeitsgesetz)
-vom 14. März 1958 (Stand am 12. Dezember 2008)
+vom 14. März 1958 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 117 der Bundesverfassung1;2
@@ -104,8 +104,9 @@ len, richtet sich die Haftung des Bundes nach jenen besonderen Bestimmungen.
 
 gegen den ein Rückgriff in Frage kommen kann, sofort zu benachrichtigen.
 Art. 48
-Hat der Geschädigte in die schädigende Handlung eingewilligt oder haben Umstände, für die er einstehen muss, auf die Entstehung oder Verschlimmerung des Schadens eingewirkt, so kann die zuständige Behörde die Ersatzpflicht ermässigen oder
-gänzlich von ihr entbinden.
+Hat der Geschädigte in die schädigende Handlung eingewilligt oder haben Umstände, für die er einstehen muss, auf die Entstehung oder Verschlimmerung des
+Schadens eingewirkt, so kann die zuständige Behörde die Ersatzpflicht ermässigen
+oder gänzlich von ihr entbinden.
 Art. 5
 1 Im Falle der Tötung eines Menschen sind die entstandenen Kosten, insbesondere
 
@@ -119,13 +120,13 @@ ihren Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
 
 2
 
-Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Dez. 2003 (SR 171.10).
-[BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
+Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
+seit 1. Dez. 2003 (SR 171.10).
+[BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
 Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
 Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
+Bun-desgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+[AS 1993 901].
 
 Verantwortlichkeitsgesetz
 
@@ -157,7 +158,7 @@ Art. 8
 Der Beamte haftet dem Bund für den Schaden, den er ihm durch vorsätzliche oder
 grobfahrlässige Verletzung seiner Dienstpflicht unmittelbar zufügt.
 Art. 9
-1 Auf die Ansprüche des Bundes gemäss den Artikeln 7 und 8 sind im übrigen die
+1 Auf die Ansprüche des Bundes gemäss den Artikeln 7 und 8 sind im Übrigen die
 
 Bestimmungen des Obligationenrechts12 über die Entstehung von Obligationen
 durch unerlaubte Handlungen entsprechend anwendbar.
@@ -173,12 +174,10 @@ nach der Grösse des Verschuldens.
 11
 12
 
-Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
-Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
+Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+[AS 1993 901].
+Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+[AS 1993 901].
 Fassung gemäss Ziff. II 2 des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985
 (AS 1984 778 782; BBl 1982 II 636).
 SR 220
@@ -239,8 +238,8 @@ SR 173.110
 Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 321.0
-[BS 3 456; AS 1951 437 Ziff. II, 1968 212 Ziff. III. SR 322.1 Art. 219].
-Heute: des Militärstrafprozesses vom 23. März 1979 (SR 322.1).
+[BS 3 456; AS 1951 437 Ziff. II, 1968 212 Ziff. III. SR 322.1 Art. 219]. Siehe heute:
+das Militärstrafprozesses vom 23. März 1979 (SR 322.1).
 
 Verantwortlichkeitsgesetz
 
@@ -256,7 +255,7 @@ amtliche Tätigkeit oder Stellung beziehen, bedarf einer Ermächtigung der eidge
 zur Prüfung. Die Kommission stellt, nachdem sie dem Beschuldigten Gelegenheit zu
 einer Stellungnahme gegeben hat, Antrag, ob die Ermächtigung zu erteilen oder zu
 verweigern sei.
-3 ...20
+3 …20
 4 Stimmen beide Räte darin überein, dass die Ermächtigung zu erteilen ist, so
 beschliessen sie auch über die vorläufige Einstellung im Amte.21
 5 Wo es nach den Umständen des Falles gerechtfertigt erscheint, kann der Beschul-
@@ -266,7 +265,7 @@ Handlung der kantonalen Gerichtsbarkeit untersteht.22
 6 Wird die Ermächtigung zur Strafverfolgung erteilt und der Fall dem Bundesstraf-
 
 gericht überwiesen, so hat die Vereinigte Bundesversammlung einen ausserordentlichen Bundesanwalt zu bezeichnen.23
-Art. 14bis24
+Art. 14bis 24
 1 Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Ver-
 
 hinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach
@@ -289,12 +288,12 @@ Ermächtigung verweigert.
 25
 26
 
-Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Dez. 2003 (SR 171.10).
-Aufgehoben durch Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002,
-mit Wirkung seit 1. Dez. 2003 (SR 171.10).
-Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Dez. 2003 (SR 171.10).
+Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
+seit 1. Dez. 2003 (SR 171.10).
+Aufgehoben durch Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, mit
+Wirkung seit 1. Dez. 2003 (SR 171.10).
+Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
+seit 1. Dez. 2003 (SR 171.10).
 Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. Aug. 2003 (SR 173.71).
 Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
@@ -352,7 +351,6 @@ folgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweige
 27
 
 28
-
 29
 
 6
@@ -360,9 +358,8 @@ folgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweige
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
 betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
 1. Juli 1973 (AS 1973 925 928; BBl 1971 II 369 481).
-Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 (AS 2000 273;
-BBl 1999 4809 5979). Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Ausdruck gemäss Ziff. 1 des Anhangs zum BG vom 19. Dez. 1986, in Kraft seit
 1. Juli 1987 (AS 1987 932 939; BBl 1986 II 313). Diese Änderung ist im ganzen Erlass
 berücksichtigt.
@@ -376,9 +373,9 @@ Verantwortlichkeitsgesetz
 Polizeidepartement oder die Verwaltungsdelegation der Bundesversammlung ist die
 Beschwerde an das Bundesverwaltungsgericht zulässig. Entscheide der eidgenössischen Gerichte über die Ermächtigung sind endgültig.30
 5bis Der öffentliche Ankläger des Begehungskantons ist zur Beschwerde berechtigt.31
-6 Artikel 105 des Bundesstrafrechtspflegegesetzes vom 15. Juni 193432 und Artikel
+6 Artikel 105 des Bundesstrafrechtspflegegesetzes vom 15. Juni 193432 und Arti-
 
-65 des Geschäftsverkehrsgesetzes vom 23. Mai 196233 bleiben vorbehalten.34
+kel 65 des Geschäftsverkehrsgesetzes vom 23. Mai 196233 bleiben vorbehalten.34
 Art. 16
 1 Begeht ein Beamter eine strafbare Handlung gegen die Amtspflicht, so ist er dem
 
@@ -409,8 +406,8 @@ eine disziplinarische Massnahme nicht berührt.
 Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 (AS 2000 273;
-BBl 1999 4809 5979). Aufgehoben durch Anhang Ziff. 4 des Strafgerichtsgesetzes vom
-4. Okt. 2002 (SR 173.71). Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+BBl 1999 4809 5979). Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 312.0
 [AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -422,7 +419,7 @@ Anhang Ziff. 8, 1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Zi
 13. Dez. 2002 (SR 171.10).
 Fassung gemäss Ziff. II des BG vom 6. Okt. 1995, in Kraft seit 1. März 1996
 (AS 1996 2868 2869; BBl 1994 II 1409, 1995 II 1358).
-SR 311.0
+SR 311.0. Siehe heute: Art. 7.
 
 7
 
@@ -461,16 +458,20 @@ oder Angestellten und subsidiär die Organisation. Artikel 8 und 9 sind
 anwendbar.
 
 2 Auf die strafrechtliche Verantwortlichkeit finden die Artikel 13 ff. entsprechend
-Anwendung.
+
+Anwendung. Dies gilt nicht für Angestellte und Beauftragte konzessionierter Transportunternehmen.36
 3 Über streitige Ansprüche von Dritten oder des Bundes gegen die Organisation
 
 sowie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Das Beschwerdeverfahren richtet sich nach den allgemeinen
-Bestimmungen über die Bundesrechtspflege.36
+Bestimmungen über die Bundesrechtspflege.37
 
 36
+37
 
 8
 
+Fassung gemäss Ziff. II 1 des BG über die Bahnreform 2 vom 20. März 2009, in Kraft seit
+1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
 Eingefügt durch Anhang Ziff. 1 des BG vom 4. Okt. 1991 (AS 1992 288;
 BBl 1991 II 465). Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -479,7 +480,7 @@ Verantwortlichkeitsgesetz
 
 170.32
 
-Va. Abschnitt:37
+Va. Abschnitt:38
 Haftung für Schäden im Zusammenhang mit dem Betrieb
 des Schengener Informationssystems
 Art. 19a
@@ -493,8 +494,7 @@ Art. 19b
 Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Widerrechtlichkeit, wenn:
 a.
 
-die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen38 gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat;
-und
+die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen39 gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat; und
 
 b.
 
@@ -507,9 +507,9 @@ Art. 19c
 gegenüber einem Kanton erlässt die zuständige Behörde des Bundes eine Verfügung.
 Artikel 10 Absatz 1 ist sinngemäss anwendbar.
 
-37
-
 38
+
+39
 
 Eingefügt durch Art. 3 Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und die
 Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
@@ -518,13 +518,13 @@ AS 2008 5405 Art. 1 Bst. b).
 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
 Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
+(SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+(SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
 Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
 Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
-der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32).
 
 9
 
@@ -539,12 +539,12 @@ Art. 20
 auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des
 Schadens einreicht, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
-2 Das Begehren ist dem Eidgenössischen Finanzdepartement39 einzureichen.
+2 Das Begehren ist dem Eidgenössischen Finanzdepartement40 einzureichen.
 3 Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder
 
 erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser
-innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.40
-Art. 2141
+innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.41
+Art. 2142
 Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert eines Jahres seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 Art. 22
@@ -565,21 +565,21 @@ Schadenersatzanspruch des Bundes gegenüber einem Beamten aus Amtspflichtverletz
 Kenntnis erhalten hat, jedenfalls in fünf Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 
-39
-
 40
+
 41
+42
 
 10
 
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
+Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über
+die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
 Departemente und Ämter.
 Fassung gemäss Anhang Ziff. 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
 (AS 1992 288 337 Art. 2 Abs. 1; BBl 1991 II 465).
 Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
+[AS 1993 901].
 
 Verantwortlichkeitsgesetz
 
@@ -608,12 +608,11 @@ dem Inkrafttreten dieses Gesetzes entstanden ist, sofern weder Verjährung noch
 Verwirkung gemäss Artikel 20 eingetreten ist.
 3 Anhängige Gesuche um Ermächtigung zur Anhebung einer Zivilklage gegen einen
 
-Beamten sind als Gesuche um Stellungnahme zum Anspruch im Sinne von Artikel
-10 Absatz 2 zu behandeln; sie sind von Amtes wegen der zuständigen Stelle zu
+Beamten sind als Gesuche um Stellungnahme zum Anspruch im Sinne von Artikel 10 Absatz 2 zu behandeln; sie sind von Amtes wegen der zuständigen Stelle zu
 übermitteln.
 4 Ist jedoch über ein solches Ermächtigungsgesuch schon entschieden, so ist der Fall
 nach altem Recht zu erledigen.
-5 Im übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
+5 Im Übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
 
 Bundes auf Fehlbare ausschliesslich das neue Gesetz.
 
@@ -628,24 +627,24 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechende
 Bestimmungen aufgehoben, so insbesondere:
 a.
 
-das Bundesgesetz vom 9. Dezember 185042 über die Verantwortlichkeit der
+das Bundesgesetz vom 9. Dezember 185043 über die Verantwortlichkeit der
 eidgenössischen Behörden und Beamten;
 
 b.
 
-Artikel 91 des Bundesgesetzes vom 5. April 191043 betreffend das schweizerische Postwesen;
+Artikel 91 des Bundesgesetzes vom 5. April 191044 betreffend das schweizerische Postwesen;
 
 c.
 
-die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192744 über das
+die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192745 über das
 Dienstverhältnis der Bundesbeamten.
 
-Datum des Inkrafttretens: 1. Januar 195945
+Datum des Inkrafttretens: 1. Januar 195946
 
-42
 43
 44
 45
+46
 
 12
 

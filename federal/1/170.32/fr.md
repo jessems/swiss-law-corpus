@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (Loi sur la responsabilité, LRCF)"
 short: "LRCF"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20081212-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des membres de ses autorités et de ses fonctionnaires
 170.32
 
 (Loi sur la responsabilité)
-du 14 mars 1958 (Etat le 12 décembre 2008)
+du 14 mars 1958 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 117 de la constitution1,2
@@ -125,7 +125,7 @@ en vigueur depuis le 1er déc. 2003 (RS 171.10).
 ch. I 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+en vigueur depuis le 1er janv. 1994 [RO 1993 901].
 
 170.32
 
@@ -141,9 +141,10 @@ sante les suites des lésions corporelles, l’autorité compétente a le droit 
 une révision de la décision pendant un délai de deux ans au plus à compter du jour
 où elle a prononcé.9
 Art. 6
-1 Si le fonctionnaire a commis une faute, l’autorité compétente peut, en tenant
-compte de circonstances particulières, allouer à la victime de lésions corporelles ou,
-en cas de mort d’homme, à la famille, une indemnité équitable à titre de réparation
+1 Si le fonctionnaire a commis une faute, l’autorité compétente peut, en tenant comp-
+
+te de circonstances particulières, allouer à la victime de lésions corporelles ou, en
+cas de mort d’homme, à la famille, une indemnité équitable à titre de réparation
 morale.10
 2 Celui qui subit une atteinte illicite à sa personnalité a droit, en cas de faute du fonctionnaire, à une somme d’argent à titre de réparation morale, pour autant que la gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement11 12.
 
@@ -170,10 +171,10 @@ Confédération résultant des art. 7 et 8.
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+en vigueur depuis le 1er janv. 1994 [RO 1993 901].
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+en vigueur depuis le 1er janv. 1994 [RO 1993 901].
 Dans le texte allemand «… und diese nicht anders wiedergutgemacht worden ist» et dans
 le texte italien «… e questa non sia stata riparata in altro modo ….» (… et que le
 préjudice subi n’ait pas été réparé autrement …).
@@ -263,7 +264,6 @@ Art. 14bis 25
 
 des télécommunications au sens de l’art. 321ter du code pénal26, à l’égard de l’une
 des personnes mentionnées à l’art. 14, lorsqu’il s’agit de poursuivre ou de prévenir
-une infraction.27 L’autorisation sera toujours nécessaire lorsque de telles mesures
 
 18
 19
@@ -275,7 +275,6 @@ une infraction.27 L’autorisation sera toujours nécessaire lorsque de telles m
 25
 
 26
-27
 
 RS 321.0
 [RS 3 451; RO 1951 439 ch. II, 1968 228 ch. III. RO 1979 1059 art. 219]. Actuellement
@@ -294,8 +293,6 @@ Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relati
 postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
 1er juillet 1973 (RO 1973 925 928; FF 1971 II 373 480).
 RS 311.0
-Nouvelle teneur selon le ch. 2 de l’appendice à la LF du 30 avril 1997 sur la poste,
-en vigueur depuis le 1er janv. 1998 (RS 783.0).
 
 5
 
@@ -303,6 +300,7 @@ en vigueur depuis le 1er janv. 1998 (RS 783.0).
 
 Responsabilité
 
+une infraction.27 L’autorisation sera toujours nécessaire lorsque de telles mesures
 sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec
 lequel elle est en relation à raison de ses fonctions officielles.
 2 Dans ce cas, une commission formée des présidents et des vice-présidents des deux
@@ -343,18 +341,20 @@ Tribunal fédéral, du Tribunal pénal fédéral et du Tribunal administratif f�
 dénoncées doivent immédiatement requérir cette autorisation et prendre les mesures
 conservatoires urgentes.
 
+27
 28
 
 29
 
 6
 
+Nouvelle teneur selon le ch. 2 de l’appendice à la LF du 30 avril 1997 sur la poste,
+en vigueur depuis le 1er janv. 1998 (RS 783.0).
 Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
 postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
 1er juillet 1973 (RO 1973 925 928; FF 1971 II 373 480).
-Phrase introduite par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 273;
-FF 1999 4471). Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 170.32
 
@@ -402,8 +402,7 @@ modification dans tout le présent texte.
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 273;
-FF 1999 4471). Abrogé par le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
-pénal fédéral (RS 173.71). Nouvelle teneur selon le ch. 8 de l’annexe à la loi du
+FF 1999 4471). Nouvelle teneur selon le ch. 8 de l’annexe à la loi du
 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007
 (RS 173.32).
 RS 312.0
@@ -416,7 +415,7 @@ RS 312.0
 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 Nouvelle teneur selon le ch. II de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
 (RO 1996 2868 2869; FF 1994 II 1406, 1995 II 1308).
-RS 311.0. Voir actuellement les art. 5 al. 2, 6 al. 3 et 7 al. 4.
+RS 311.0. Voir actuellement l'art. 7.
 RS 311.0
 
 7
@@ -460,26 +459,30 @@ les organes ou les employés fautifs répondent en premier lieu et l’instituti
 à titre subsidiaire du dommage causé à la Confédération. Les art. 8 et 9 sont
 applicables.
 
-2 Les art. 13 et suivants sont applicables par analogie à la responsabilité pénale.
-3 L’institution statue sur les réclamations contestées de tiers ou de la Confédération
+2 Les art. 13 ss s’appliquent par analogie à la responsabilité pénale. Ils ne s’appli-
 
-qui sont dirigées contre elle ainsi que sur les réclamations de l’institution dirigées
-contre les organes ou les employés fautifs. La procédure de recours est régie par les
-dispositions générales de la procédure fédérale.38
+quent pas à la responsabilité pénale des employés et des délégués des entreprises de
+transport concessionnaires.38
 
 38
 
 8
 
-Introduit par le ch. 1 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. II 1 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
 
 170.32
 
 Loi
 
-Chapitre Va39
+3 L’institution statue sur les réclamations contestées de tiers ou de la Confédération
+
+qui sont dirigées contre elle ainsi que sur les réclamations de l’institution dirigées
+contre les organes ou les employés fautifs. La procédure de recours est régie par les
+dispositions générales de la procédure fédérale.39
+
+Chapitre Va40
 Responsabilité des dommages découlant de l’exploitation du Système
 d’information Schengen
 Art. 19a
@@ -494,7 +497,7 @@ La Confédération répond du dommage causé à un tiers lésé sans qu’une ac
 illicite soit prouvée, aux conditions suivantes:
 a.
 
-les autorités d’un autre Etat lié par un des accords d’association à Schengen40 ont, lors de l’utilisation du Système d’information Schengen, saisi des
+les autorités d’un autre Etat lié par un des accords d’association à Schengen41 ont, lors de l’utilisation du Système d’information Schengen, saisi des
 données inexactes ou enregistré sans droit un signalement;
 
 b.
@@ -505,24 +508,28 @@ Art. 19c
 L’autorité fédérale compétente statue sur les droits contestés que des tiers font valoir
 contre la Confédération ou que la Confédération fait valoir contre un canton.
 L’art. 10, al. 1, est applicable par analogie.
-
 39
 
 40
 
+41
+
+Introduit par le ch. 1 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par l’art. 3 ch. 3 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RS 362; RO 2008 5405 art. 1 let. b).
 Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
 européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application
-et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
+et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
-en Islande ou en Norvège (RS 0.360.598.1).
+en Islande ou en Norvège (RS 0.362.32).
 
 9
 
@@ -537,12 +544,12 @@ Art. 20
 demande de dommages-intérêts ou d’indemnité à titre de réparation morale dans
 l’année à compter du jour où il a eu connaissance du dommage, et en tout cas dans
 les dix ans à compter de l’acte dommageable du fonctionnaire.
-2 La demande doit être adressée au Département fédéral des finances41.
+2 La demande doit être adressée au Département fédéral des finances42.
 3 Si, dans les cas visés à l’art. 10, al. 2, la Confédération conteste la demande ou si
 
 elle ne prend pas position dans les trois mois, le lésé doit introduire action dans un
-nouveau délai de six mois sous peine de péremption.42
-Art. 2143
+nouveau délai de six mois sous peine de péremption.43
+Art. 2144
 Le droit de recours de la Confédération contre le fonctionnaire se prescrit par un an à
 compter de la reconnaissance ou de la constatation exécutoire de la responsabilité de
 la Confédération et en tout cas par dix ans à compter de l’acte dommageable du
@@ -564,11 +571,10 @@ causé par une violation des devoirs de service (art. 8 et 19) se prescrit par u
 à compter du jour où le service ou l’autorité compétente pour faire valoir ce droit a
 eu connaissance du dommage et dans tous les cas par cinq ans à compter de l’acte
 dommageable du fonctionnaire.
-
-41
-
 42
+
 43
+44
 
 10
 
@@ -579,7 +585,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 1991, en vigueur
 1er janv. 1994 (RO 1992 288 337 art. 2 al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+en vigueur depuis le 1er janv. 1994 [RO 1993 901].
 
 Loi
 
@@ -633,22 +639,22 @@ entrée en vigueur, notamment:
 a.
 
 la loi fédérale du 9 décembre 1850 sur la responsabilité des autorités et des
-fonctionnaires de la Confédération44;
+fonctionnaires de la Confédération45;
 
 b.
 
-l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses45;
+l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses46;
 
 c.
 
-les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires46.
+les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires47.
 
-Date de l’entrée en vigueur: 1er janvier 195947
+Date de l’entrée en vigueur: 1er janvier 195948
 
-44
 45
 46
 47
+48
 
 12
 
