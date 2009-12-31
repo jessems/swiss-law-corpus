@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.261"
 title: "Verordnung über die Steuerbefreiung juristischer Personen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109696/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20579"
 format: "pdf"
 ---
@@ -207,12 +207,14 @@ morale.
 2 La procédure de taxation est suspendue durant la procédure d'exonération.
 3 Les institutions de prévoyance sont tenues de joindre à leur demande une attestation prouvant que leurs
 
-statuts et règlements ont été approuvés par l'autorité de surveillance.
-Art. 18
+statuts ont été approuvés et que leur règlement a été examiné par l’autorité de surveillance. [Teneur du 21.
+10. 2009]
+
+Art. 18 [Teneur du 21. 10. 2009]
 Modification des statuts et des règlements; obligation de renseigner
-Les personnes morales exonérées de l'impôt ainsi que l'Office des assurances sociales et de la
-surveillance des fondations sont tenus de communiquer à l'Intendance cantonale des impôts toute
-modification approuvée des statuts et des règlements.
+Les personnes morales exonérées de l’impôt ainsi que l’Office des assurances sociales et de la
+surveillance des fondations sont tenus de communiquer à l’Intendance cantonale des impôts toute
+modification approuvée des statuts et le résultat de l’examen de toute modification de règlement.
 Art. 19
 Durée de l'exonération d'impôt
 1 La décision d'exonération vaut aussi pour les années fiscales ultérieures à moins d'une nouvelle
@@ -243,6 +245,10 @@ le chancelier: Nuspliger
 Appendice
 18.10.2000 O
 ROB 00–93; en vigueur dès le 1. 1. 2001
-Modification
+Modifications
 17.10.2007 O
 ROB 07–109; en vigueur dès le 1. 1. 2008
+21.10.2009 O
+
+ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI); en
+vigueur dès le 1. 1. 2010
