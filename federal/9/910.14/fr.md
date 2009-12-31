@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE)"
 short: "OQE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la mise en réseau des surfaces de compensation
 910.14
 
 (Ordonnance sur la qualité écologique, OQE)
-du 4 avril 2001 (Etat le 1er janvier 2008)
+du 4 avril 2001 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 76, al. 3, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -105,21 +105,20 @@ h.9 surfaces viticoles présentant une biodiversité naturelle.
 
 équivalentes aux exigences minimales fixées dans l’annexe 1, aux instructions
 prévues à l’art. 20 et être approuvées par l’Office fédéral de l’agriculture (OFAG).10
+3 Des contributions peuvent être versées pour les bas-marais, les sites de reproduc-
+
+tion des batraciens, les prairies et les pâturages secs d’importance nationale, visés à
+l’art. 18a LPN, lorsqu’ils sont annoncés comme surfaces de compensation écologique, au sens de l’art. 40 OPD et de l’annexe, ch. 3.1.2.1 et 3.1.2.2, OPD, que leur
+protection est garantie au moyen de conventions conclues entre le canton et
+l’exploitant et qu’ils satisfont aux exigences correspondantes.11
 Art. 4
 
 Mise en réseau
 
 1 Donnent droit aux contributions pour la mise en réseau les SCE visées à l’annexe,
 
-ch. 3.1, OPD11, qui sont considérées comme surface agricole utile et répondent aux
+ch. 3.1, OPD12, qui sont considérées comme surface agricole utile et répondent aux
 exigences du canton en matière de mise en réseau.
-2 Ces contributions ne sont accordées que si les surfaces sont aménagées et exploi-
-
-tées selon les directives d’un projet régional de mise en réseau approuvé par le canton.
-3 Les exigences du canton en matière de mise en réseau des SCE doivent être équi-
-
-valentes aux exigences minimales définies dans l’annexe 2 et approuvées par
-l’OFAG.12
 
 5
 6
@@ -143,28 +142,40 @@ Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv.
 (RO 2007 6157).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6157).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
 RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-
-910.14
 
 O sur la qualité écologique
 
-Art. 5
+910.14
+
+2 Ces contributions ne sont accordées que si les surfaces sont aménagées et exploi-
+
+tées selon les directives d’un projet régional de mise en réseau approuvé par le
+canton. Un projet de mise en réseau dure six ans.13
+3 Les exigences du canton en matière de mise en réseau des SCE doivent être équi-
+
+valentes aux exigences minimales définies dans l’annexe 2 et approuvées par
+l’OFAG.14
+Art. 515
+
 Cumul des contributions
+
 Une même surface de compensation écologique peut donner droit aux contributions
-à la qualité biologique (art. 3) et aux contributions pour la mise en réseau (art. 4).
+à la qualité biologique (art. 3) et aux contributions pour la mise en réseau (art. 4),
+pour autant qu'elle réponde aux exigences fixées aux art. 3 et 4.
 Art. 6
 
 Durée d’utilisation obligatoire
 
-1 L’exploitant qui demande des contributions à la qualité écologique doit s’engager,
+1 Les contributions pour la qualité sont octroyées lorsque l’exploitant s’engage à
 
-dès lors que le canton a accepté de les accorder, à exploiter les surfaces conformément aux exigences mentionnées à l’art. 3 ou 4 pendant six ans au moins. Les périodes d’engagement suivantes durent également six ans.13
-1bis Si le projet régional de mise en réseau prend fin avant la sixième année de la
-durée obligatoire d’utilisation des surfaces, les obligations concernant l’exploitation
-et le versement de contributions selon l’art. 4 s’éteignent à partir de l’année suivante.14
+exploiter les surfaces durant six ans au moins de manière qu’elles satisfassent aux
+exigences de l’art. 3. Les périodes d’engagement suivantes durent également six
+ans.16
+1bis Les contributions pour la mise en réseau sont octroyées lorsque l’exploitant
+s’engage à exploiter les surfaces jusqu’à l’échéance de la durée du projet, de manière qu’elles satisfassent aux exigences de l’art. 4. Les périodes d’engagement suivantes durent six ans.17
 2 Au terme de la durée d’utilisation obligatoire, les surfaces pour lesquelles des
 
 contributions sont versées en vertu de la présente ordonnance peuvent, dans les limites des autres prescriptions légales, retrouver leur affectation antérieure.
@@ -173,11 +184,38 @@ Section 3
 
 Montant des aides financières de la Confédération
 
-Art. 715
+Art. 718
 1 Les aides financières allouées par la Confédération pour le versement de contribu-
 
 tions à la qualité écologique par les cantons se montent à 80 % des contributions
 imputables.
+
+13
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6157). Nouvelle teneur selon le
+ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6313).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+3
+
+910.14
+
+Agriculture
+
 2 Sont imputables les contributions versées aux exploitants, à concurrence de:
 Pour la qualité biologique
 (fr. par ha et an ou par arbre par an)
@@ -219,23 +257,6 @@ de 50 % au plus pour la flore et
 des structures.
 
 300.–
-
-13
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-
-3
-
-910.14
-
-Agriculture
 
 Haies, bosquets champêtres
 et berges boisées
@@ -302,10 +323,17 @@ Examen du droit aux contributions
 1 Le canton vérifie le droit des requérants aux contributions ainsi que la qualité bio-
 
 logique ou la mise en réseau des différentes surfaces; il fixe le montant des contributions en fonction de la situation au jour de référence.
+
+4
+
+O sur la qualité écologique
+
+910.14
+
 2 Le
 
 jour de référence est la date de relevé selon l’art. 5 de l’ordonnance du
-7 décembre 1998 sur les données agricoles16.
+7 décembre 1998 sur les données agricoles19.
 
 Art. 10
 
@@ -320,21 +348,25 @@ Versement des contributions
 
 Le canton verse les contributions aux bénéficiaires d’ici au 31 décembre de l’année
 de contributions.
+Art. 1220
 
-16
-
-4
-
-RS 919.117.71
-
-O sur la qualité écologique
-
-910.14
-
-Art. 12
 Contrôles
-Le canton effectue au moins un contrôle pendant la durée d’utilisation obligatoire de
-six ans.
+
+Le canton contrôle:
+a.
+
+les surfaces répondant aux exigences de la qualité biologique: pendant la
+dernière année de la durée d’engagement, pour autant que l’exploitant
+s’engage pour une nouvelle période;
+
+b.
+
+les surfaces mises en réseau: au moins une fois durant la durée d’engagement;
+
+c.
+
+au moins 10 % de l’ensemble des surfaces en l’espace de six ans.
+
 Art. 13
 
 Recours à des organisations
@@ -351,6 +383,9 @@ Réduction et refus des contributions
 Art. 14
 1 Les cantons réduisent ou refusent les contributions lorsque les requérants:
 
+19
+20
+
 a.
 
 donnent, intentionnellement ou par négligence, des indications fausses;
@@ -363,6 +398,16 @@ c.
 
 omettent d’annoncer à temps les mesures qu’ils entendent appliquer;
 
+RS 919.117.71
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+
+5
+
+910.14
+
+Agriculture
+
 d.
 
 ne respectent pas les conditions et les charges de la présente ordonnance ni
@@ -371,8 +416,8 @@ d’autres qui leur ont été imposées en vertu de celle-ci;
 e.
 
 ne respectent pas les dispositions applicables à l’agriculture de la loi du
-24 janvier 1991 sur la protection des eaux17, de la loi du 7 octobre 1983 sur
-la protection de l’environnement18, ou de la LPN.
+24 janvier 1991 sur la protection des eaux21, de la loi du 7 octobre 1983 sur
+la protection de l’environnement22, ou de la LPN.
 
 2 La violation des prescriptions visées à l’al. 1, let. e, doit être constatée par la voie
 
@@ -387,25 +432,12 @@ Art. 15
 
 Dépôt de la demande par le canton
 
-1 Le canton transmet sa demande d’aides financières à l’OFAG.19
+1 Le canton transmet sa demande d’aides financières à l’OFAG.23
 2 Cette demande doit contenir les renseignements minimaux suivants:
 
 a.
-17
-18
-19
 
 montant des contributions qu’il est prévu de verser aux exploitants;
-RS 814.20
-RS 814.01
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-
-5
-
-910.14
-
-Agriculture
 
 b.
 
@@ -420,7 +452,7 @@ Art. 16
 Examen de la demande
 
 1 L’OFAG examine la demande du canton.
-2 Il associe l’Office fédéral de l’environnement (OFEV)20 à cet examen.
+2 Il associe l’Office fédéral de l’environnement (OFEV)24 à cet examen.
 3 Pour ce faire, il peut aussi avoir recours à des experts externes.
 
 Art. 17
@@ -435,6 +467,26 @@ Versement des aides financières et transmission des décomptes
 1 L’OFAG contrôle la liste des paiements établie par le canton et lui verse l’inté-
 
 gralité de la somme.
+
+21
+22
+23
+24
+
+6
+
+RS 814.20
+RS 814.01
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+O sur la qualité écologique
+
+910.14
+
 2 Le canton est tenu de rembourser les contributions qui n’ont pu être versées aux
 
 bénéficiaires dans les cinq ans.
@@ -453,36 +505,17 @@ l’octroi de contributions sont communiquées sur demande uniquement.
 2 Il établit, selon les instructions de l’OFAG et de l’OFEV, un rapport périodique sur
 
 l’exécution des mesures. Il fournit à l’OFAG, avant le 1er décembre de l’année de
-contributions, une liste des projets de mise en réseau approuvés.21
+contributions, une liste des projets de mise en réseau approuvés.25
 
 Section 7
 
 Dispositions finales
 
-Art. 2022
+Art. 2026
 
 Instructions
 
 Pour la détermination de la qualité biologique des prairies extensives et peu intensives et des surfaces à litière, des pâturages utilisés de manière extensive, des pâturages boisés, des surfaces viticoles présentant une biodiversité naturelle et des arbres
-20
-
-21
-22
-
-6
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-
-O sur la qualité écologique
-
-910.14
-
 fruitiers haute-tige, l’OFAG peut éditer, en collaboration avec l’OFEV, des instructions relatives à l’annexe 1. Elles comprennent en particulier:
 a.
 
@@ -508,7 +541,20 @@ che n’incombe pas aux cantons.
 cernés.
 3 En collaboration avec l’OFEV, il supervise l’exécution dans les cantons.
 
-Art. 21a23
+25
+26
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+7
+
+910.14
+Art. 21a27
+
+Agriculture
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
@@ -516,45 +562,51 @@ Les exigences en vigueur des annexes 1 et 2 sont applicables pendant la période
 d’utilisation obligatoire en cours pour les surfaces visées à l’art. 3 qui ont été annoncées avant le jour de référence en 2007 et pour les projets régionaux de mise en
 réseau visés à l’art. 4 qui ont été autorisés par le canton avant la fin 2007. Le canton
 peut fixer un délai transitoire plus court.
+Art. 21b28
+
+Disposition transitoire relative à la modification
+du 18 novembre 2009
+
+Les exploitants qui ont annoncé les surfaces visées à l’art. 4 avant le 1er janvier
+2010, reçoivent les contributions selon l’ancien droit jusqu’à l’échéance de la durée
+d’engagement convenue. Le canton peut prévoir une réglementation dérogatoire.
 Art. 22
 
 Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
-1. Ordonnance du 7 décembre 1998 sur les paiements directs24
+1. Ordonnance du 7 décembre 1998 sur les paiements directs29
 Art. 41, al. 1
 ...
 Art. 45, al. 2, introduction et 3bis
 ...
-2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage25
+2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage30
 Art. 19
 ...
-23
-24
-25
-
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
-RS 910.13. Les modifications mentionnées ci-dessus sont insérées dans ladite ordonnance.
-RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonnance.
-
-7
-
-910.14
 Art. 23
-
-Agriculture
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
+27
+28
+29
+30
+
 8
+
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+RS 910.13. Les modifications mentionnées ci-dessus sont insérées dans ladite ordonnance.
+RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonnance.
 
 O sur la qualité écologique
 
 910.14
-Annexe 126
+Annexe 131
 (art. 3)
 
 Qualité biologique: exigences minimales en matière de qualité,
@@ -603,10 +655,10 @@ Exigences minimales en matière de qualité
 
 Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces végétales indicatrices ou les éléments de structure nécessaires.
 
-26
+31
 
-Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
+Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6157). Mise à jour selon
+le ch. II de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6313).
 
 9
 
@@ -664,7 +716,7 @@ moins 1 arbre caractéristique du paysage rural par 30 m courants. La circonfér
 
 3.2
 
-27
+32
 
 10
 
@@ -680,7 +732,7 @@ b.
 
 La bande herbeuse peut être exploitée une fois par année au maximum. La
 première moitié de cette bande herbeuse peut être exploitée au plus tôt à la
-date indiquée à l’art. 45, al. 2 ou 3, OPD27. La seconde moitié peut être
+date indiquée à l’art. 45, al. 2 ou 3, OPD32. La seconde moitié peut être
 exploitée au plus tôt 6 semaines après l’exploitation de la première moitié.
 
 RS 910.13
@@ -748,8 +800,7 @@ La qualité biologique est déterminée conformément aux exigences approuvées 
 
 c.
 
-On distingue sur un plan d’ensemble les arbres qui présentent la qualité
-minimale requise et ceux qui n’y sont pas conformes.
+Il est reporté sur un plan d’ensemble la surface corrélée, les arbres qui présentent la qualité minimale requise et ceux qui ne la présentent pas.
 
 11
 
@@ -775,7 +826,7 @@ obligatoire.
 O sur la qualité écologique
 
 910.14
-Annexe 228
+Annexe 233
 (art. 4)
 
 Exigences minimales en matière de mise en réseau
@@ -790,26 +841,26 @@ différents éléments du paysage. Les éléments suivants, au moins, doivent fi
 le plan:
 –
 
-la surface agricole utile (SAU),
+la surface agricole utile (SAU);
 
 –
 
 les surfaces de compensation écologique (y compris celles satisfaisant aux
-exigences de la qualité biologique) (SCE),
+exigences de la qualité biologique) (SCE);
 
 –
 
-les objets listés dans les inventaires de la Confédération et des cantons,
+les objets listés dans les inventaires de la Confédération et des cantons;
 
 –
 
 les milieux naturels à importante valeur écologique situés à l’intérieur ou à
-l’extérieur de la SAU,
+l’extérieur de la SAU;
 
 –
 
-la région d’estivage, les forêts, les zones de protection des eaux et les zones
-à bâtir.
+la région d’estivage, les forêts, les zones de protection des eaux souterraines
+et les zones à bâtir.
 
 L’état initial est décrit.
 
@@ -824,7 +875,7 @@ de la faune dans la région concernée.
 Les objectifs doivent être établis sur la base des critères suivants:
 a.
 
-28
+33
 
 Les espèces-cibles et les espèces caractéristiques doivent être spécifiées. Les
 espèces-cibles sont des espèces menacées envers lesquelles la zone du projet
@@ -834,8 +885,8 @@ doivent être prises en considération. Le choix et la présence effective ou
 potentielle des espèces-cibles et des espèces caractéristiques doivent être
 examinés au cours de visites sur le terrain.
 
-Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6157).
+Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6157). Mise à jour selon
+le ch. II de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6313).
 
 13
 
@@ -858,8 +909,7 @@ minimale ainsi que la situation géographique doivent être déterminés. Dans
 la région de plaine et dans les zones de montagne I et II, il convient de viser
 l’objectif suivant: 5 % au moins (valeur cible) de la SAU, par zone, doivent
 être des SCE de qualité particulièrement bonne au plan écologique, au terme
-de la première période de mise en réseau de 6 ans. Pour les périodes suivantes de mise en réseau, une valeur cible de 12 à 15 % SCE de la SAU, par
-zone, doivent être exigés, dont 50 % au moins doivent être de qualité particulièrement bonne au plan écologique. Sont considérées comme SCE de
+de la première période de mise en réseau de 6 ans. Pour les périodes suivantes de mise en réseau, une valeur cible de 12 à 15 % SCE de la SAU, par zone, doivent être exigés, dont 50 % au moins doivent être de qualité particulièrement bonne au plan écologique. Sont considérées comme SCE de
 qualité particulièrement bonne au plan écologique, les surfaces:
 – qui satisfont aux critères de la qualité biologique,
 – qui sont exploitées en qualité de jachère florale, de jachère tournante,
@@ -870,10 +920,9 @@ des espèces-cibles et espèces caractéristiques sélectionnées.
 d.
 
 Des objectifs qualitatifs de mise en œuvre (mesures) doivent être fixés.
-Lorsque les espèces-cibles et les espèces caractéristiques présentent des exigences relatives à l’espace vital dont les prescriptions en matière d’exploitation des SCE prévues dans l’OPD29 ne peuvent pas tenir compte, des prescriptions particulières en matière d’exploitation et de revalorisation doivent
-être établies. Les espèces-cibles et les espèces caractéristiques sont en
-grande partie tributaires d’exigences en matière d’exploitation, allant au-delà
-de celles requises dans l’OPD.
+Lorsque les espèces-cibles et les espèces caractéristiques présentent des exigences relatives à l’espace vital dont les prescriptions en matière d’exploitation des SCE prévues dans l’OPD34 ne peuvent pas tenir compte, des prescriptions particulières en matière d’exploitation et de revalorisation doivent
+être établies. Les espèces-cibles et les espèces caractéristiques sont en grande partie tributaires d’exigences en matière d’exploitation, allant au-delà de
+celles requises dans l’OPD.
 
 e.
 
@@ -902,11 +951,11 @@ naturelles, de promotion des espèces et d’aménagement du paysage.
 Etat souhaité
 
 L’aménagement en état final des SCE doit être reporté sur un plan.
-29
+34
 
 14
 
-RS 910.13; RO 2007 6117
+RS 910.13
 
 O sur la qualité écologique
 

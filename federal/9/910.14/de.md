@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV)"
 short: "ÖQV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20080101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ in der Landwirtschaft
 910.14
 
 (Öko-Qualitätsverordnung, ÖQV)
-vom 4. April 2001 (Stand am 1. Januar 2008)
+vom 4. April 2001 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 76 Absatz 3 und 177 des Landwirtschaftsgesetzes
@@ -37,6 +37,13 @@ mit Finanzhilfen.
 
 Bewirtschafter und Bewirtschafterinnen für ökologische Ausgleichsflächen von besonderer biologischer Qualität und für die Vernetzung von ökologischen Ausgleichsflächen im Rahmen der Bedingungen des 2. und 4. Abschnitts ausrichten (ÖkoQualitätsbeiträge).
 
+2. Abschnitt:
+Voraussetzungen für die Ausrichtung von Öko-Qualitätsbeiträgen
+Art. 2
+
+Beitragsempfänger und -empfängerinnen
+
+Beiträge erhalten Bewirtschafter oder Bewirtschafterinnen, die Anspruch auf Direktzahlungen nach der Direktzahlungsverordnung vom 7. Dezember 19984 (DZV) haben.
 AS 2001 1310
 1
 SR 910.1
@@ -45,6 +52,8 @@ SR 451
 3
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4871).
+4
+SR 910.13
 
 1
 
@@ -52,14 +61,6 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
-2. Abschnitt:
-Voraussetzungen für die Ausrichtung von Öko-Qualitätsbeiträgen
-Art. 2
-
-Beitragsempfänger und -empfängerinnen
-
-Beiträge erhalten Bewirtschafter oder Bewirtschafterinnen, die Anspruch auf Direktzahlungen nach der Direktzahlungsverordnung vom 7. Dezember 19984 (DZV)
-haben.
 Art. 3
 
 Biologische Qualität
@@ -98,15 +99,20 @@ h.9 Rebflächen mit natürlicher Artenvielfalt.
 
 Ausgleichsflächen müssen den Weisungen nach Art. 20 und den Mindestanforderungen nach Anhang 1 entsprechen und vom Bundesamt für Landwirtschaft (BLW)
 genehmigt werden.10
+3 Für Flachmoore und Amphibienlaichgebiete sowie Trockenwiesen und -weiden
+
+von nationaler Bedeutung nach Artikel 18a des NHG können Beiträge ausgerichtet
+werden, wenn sie als ökologische Ausgleichsflächen nach Artikel 40 DZV und
+Anhang Ziffer 3.1.2.1 und 3.1.2.2 DZV angemeldet sind, der Schutz mit Vereinbarungen zwischen dem Kanton und den Bewirtschaftern und Bewirtschafterinnen
+sichergestellt ist und die entsprechenden Anforderungen erfüllt sind.11
 Art. 4
 
 Vernetzung
 
 1 Beiträge werden ausgerichtet an ökologische Ausgleichsflächen nach dem Anhang
 
-Ziffer 3.1 DZV11, die als landwirtschaftliche Nutzfläche gelten und die Anforderungen des Kantons an die Vernetzung erfüllen.
+Ziffer 3.1 DZV12, die als landwirtschaftliche Nutzfläche gelten und die Anforderungen des Kantons an die Vernetzung erfüllen.
 
-4
 5
 6
 7
@@ -114,11 +120,11 @@ Ziffer 3.1 DZV11, die als landwirtschaftliche Nutzfläche gelten und die Anforde
 9
 10
 11
+12
 
 2
 
 SR 910.13
-SR 910.13
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -129,58 +135,72 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
 SR 910.13
 
 Öko-Qualitätsverordnung
 
 910.14
 
-2 Beiträge für die Vernetzung von ökologischen Ausgleichsflächen werden nur ge-
+2 Beiträge
 
-währt, wenn die Flächen nach den Vorgaben eines vom Kanton genehmigten regionalen Vernetzungsprojektes angelegt und bewirtschaftet werden.
+für die Vernetzung von ökologischen Ausgleichsflächen werden nur
+gewährt, wenn die Flächen nach den Vorgaben eines vom Kanton genehmigten
+regionalen Vernetzungsprojektes angelegt und bewirtschaftet werden. Ein Vernetzungsprojekt dauert jeweils sechs Jahre.13
+
 3 Die Anforderungen des Kantons an die Vernetzung von ökologischen Ausgleichs-
 
 flächen müssen den Mindestanforderungen nach Anhang 2 entsprechen und vom
-BLW genehmigt werden.12
-Art. 5
+BLW genehmigt werden.14
+Art. 515
 
 Kumulierung
 
-Für die gleiche ökologische Ausgleichsfläche können gleichzeitig Beiträge für die
-biologische Qualität (Art. 3) und Beiträge für die Vernetzung (Art. 4) ausgerichtet
-werden.
+Für die gleiche ökologische Ausgleichsfläche können Beiträge für die biologische
+Qualität (Art. 3) und Beiträge für die Vernetzung (Art. 4) ausgerichtet werden,
+sofern sowohl die Anforderungen nach Artikel 3 als auch die Anforderungen nach
+Artikel 4 eingehalten sind.
 Art. 6
 
 Verpflichtungsdauer
 
-1 Wer Öko-Qualitätsbeiträge beantragt, muss sich verpflichten, die Flächen nach der
+1 Beiträge für die Qualität werden ausgerichtet, wenn sich der Bewirtschafter oder
 
-Genehmigung der Beiträge durch den Kanton während mindestens sechs Jahren so
-zu bewirtschaften, dass sie die Anforderungen nach Artikel 3 oder 4 erfüllen. Weitere Verpflichtungsperioden dauern ebenfalls sechs Jahre.13
-1bis Wird das regionale Vernetzungsprojekt vor dem sechsten Jahr der Verpflichtungsdauer der Fläche beendet, so entfällt die Verpflichtung der Bewirtschaftung
-und der Beitragszahlung nach Artikel 4 ab dem folgenden Jahr.14
+die Bewirtschafterin verpflichtet, die Flächen während mindestens sechs Jahren so
+zu bewirtschaften, dass sie die Anforderungen nach Artikel 3 erfüllen. Weitere
+Verpflichtungsperioden dauern ebenfalls sechs Jahre.16
+1bis Beiträge für die Vernetzung werden ausgerichtet, wenn sich der Bewirtschafter
+oder die Bewirtschafterin verpflichtet, die Flächen bis zum Ablauf der Projektdauer
+so zu bewirtschaften, dass sie die Anforderungen nach Artikel 4 erfüllen. Weitere
+Verpflichtungsperioden dauern jeweils sechs Jahre.17
 2 Flächen, für die Beiträge nach dieser Verordnung ausgerichtet werden, können im
 
 Rahmen der übrigen gesetzlichen Vorschriften nach Ablauf der Verpflichtungsdauer
 wieder wie vor der Beitragsgewährung bewirtschaftet werden.
 
 3. Abschnitt: Höhe der Finanzhilfen des Bundes
-Art. 715
+Art. 718
 1 Die Höhe der Finanzhilfen des Bundes für die von den Kantonen ausgerichteten
 
 Öko-Qualitätsbeiträge beträgt 80 Prozent der anrechenbaren Beiträge.
-
-12
 13
 14
 15
+16
+17
+18
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6157).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6157).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6157). Fassung gemäss
+Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6313).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
 
@@ -198,8 +218,8 @@ Für die biologische Qualität
 bzw. pro Baum und Jahr)
 
 Für die Vernetzung
-(Fr. pro ha und Jahr bzw. pro Baum
-und Jahr)
+(Fr. pro ha und Jahr bzw. pro
+Baum und Jahr)
 
 Tal–Bergzone II
 
@@ -306,7 +326,7 @@ setzt den Beitrag auf Grund der Verhältnisse am Stichtag fest.
 2 Der
 
 Stichtag ist das Erhebungsdatum nach Artikel 5 der Landwirtschaftlichen
-Datenverordnung vom 7. Dezember 199816.
+Datenverordnung vom 7. Dezember 199819.
 
 Art. 10
 
@@ -320,12 +340,25 @@ Art. 11
 Auszahlung der Beiträge
 
 Der Kanton zahlt die Beiträge an die Beitragsempfänger oder die Beitragsempfängerinnen bis zum 31. Dezember des Beitragsjahres aus.
-Art. 12
+Art. 1220
 
 Kontrollen
 
-Der Kanton führt während der Verpflichtungsdauer innerhalb von sechs Jahren
-mindestens eine Kontrolle durch.
+Der Kanton kontrolliert:
+a.
+
+Flächen mit biologischer Qualität im letzten Jahr der Verpflichtungsdauer,
+sofern der Bewirtschafter oder die Bewirtschafterin eine weitere Verpflichtungsperiode eingeht;
+
+b.
+
+Flächen mit Vernetzung mindestens einmal während der Verpflichtungsdauer;
+
+c.
+
+zusätzlich mindestens zehn Prozent sämtlicher Flächen innerhalb von sechs
+Jahren.
+
 Art. 13
 
 Beizug von Organisationen
@@ -343,9 +376,8 @@ Art. 14
 
 Gesuchstellerin:
 
-16
-17
-18
+19
+20
 
 a.
 
@@ -354,6 +386,16 @@ vorsätzlich oder fahrlässig falsche Angaben macht;
 b.
 
 Kontrollen erschwert;
+
+SR 919.117.71
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
+
+5
+
+910.14
+
+Landwirtschaft
 
 c.
 
@@ -367,17 +409,8 @@ oder die ihm oder ihr gestützt auf diese Verordnung auferlegt worden sind;
 e.
 
 landwirtschaftsrelevante Vorschriften des Gewässerschutzgesetzes vom
-24. Januar 199117, des Umweltschutzgesetzes vom 7. Oktober 198318 oder
+24. Januar 199121, des Umweltschutzgesetzes vom 7. Oktober 198322 oder
 des NHG nicht einhält.
-SR 919.117.71
-SR 814.20
-SR 814.01
-
-5
-
-910.14
-
-Landwirtschaft
 
 2 Die Nichteinhaltung von Vorschriften nach Absatz 1 Buchstabe e muss mit einem
 
@@ -393,7 +426,7 @@ Art. 15
 
 Gesuchseinreichung
 
-1 Der Kanton reicht das Gesuch für die Finanzhilfe dem BLW ein.19
+1 Der Kanton reicht das Gesuch für die Finanzhilfe dem BLW ein.23
 2 Das Gesuch gibt mindestens Auskunft über:
 
 a.
@@ -413,7 +446,7 @@ Art. 16
 Prüfung des Gesuchs
 
 1 Das BLW prüft das Gesuch des Kantons.
-2 Es zieht für die Gesuchsprüfung das Bundesamt für Umwelt (BAFU)20 bei.
+2 Es zieht für die Gesuchsprüfung das Bundesamt für Umwelt (BAFU)24 bei.
 3 Für die Gesuchsprüfung können externe Experten oder Expertinnen beigezogen
 
 werden.
@@ -422,7 +455,27 @@ Art. 17
 Bewilligung des Gesuchs und Festsetzung der Finanzhilfe
 
 Das BLW bewilligt das Gesuch und setzt die Höhe der Finanzhilfe fest.
+
+21
+22
+23
+24
+
+6
+
+SR 814.20
+SR 814.01
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6157).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Öko-Qualitätsverordnung
+
 Art. 18
+
+910.14
 
 Überweisung der Finanzhilfe und Einreichung der Abrechnungen
 
@@ -437,23 +490,7 @@ werden können, zurückerstatten.
 Kanton reicht jeweils die Hauptabrechnung mit der Sammelliste bis zum
 1. Dezember des Beitragsjahres und die Schlussabrechnung bis zum 1. März des
 folgenden Jahres dem BLW ein.
-
-19
-20
-
-6
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6157).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-Öko-Qualitätsverordnung
-
 Art. 19
-
-910.14
 
 Eröffnung von Entscheiden, Berichterstattung
 
@@ -463,10 +500,10 @@ sind nur auf Verlangen zuzustellen.
 2 Er erstattet nach Vorgabe des BLW und des BAFU periodisch Bericht über den
 
 Vollzug. Er reicht beim BLW bis zum 1. Dezember des Beitragsjahres eine Liste mit
-den bewilligten Vernetzungsprojekten ein.21
+den bewilligten Vernetzungsprojekten ein.25
 
 7. Abschnitt: Schlussbestimmungen
-Art. 2022
+Art. 2026
 
 Weisungen
 
@@ -494,40 +531,44 @@ sind.
 2 Es zieht dafür das BAFU und, soweit nötig, andere interessierte Bundesämter bei.
 3 Es beaufsichtigt unter Beizug des BAFU den Vollzug in den Kantonen.
 
-Art. 21a23
-
-Übergangsbestimmungen zur Änderung vom 14. November 2007
-
-Für Flächen nach Artikel 3, die bis zum Stichtag im Jahr 2007 angemeldet wurden,
-und für regionale Vernetzungsprojekte nach Artikel 4, die bis Ende 2007 vom Kanton genehmigt wurden, gelten während der laufenden Verpflichtungsdauer die bisherigen Anforderungen der Anhänge 1 und 2. Der Kanton kann eine kürzere Übergangsfrist festlegen.
-
-21
-22
-23
+25
+26
 
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6157).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
 
 7
 
 910.14
-Art. 22
+Art. 21a27
 
 Landwirtschaft
+
+Übergangsbestimmungen zur Änderung vom 14. November 2007
+
+Für Flächen nach Artikel 3, die bis zum Stichtag im Jahr 2007 angemeldet wurden,
+und für regionale Vernetzungsprojekte nach Artikel 4, die bis Ende 2007 vom Kanton genehmigt wurden, gelten während der laufenden Verpflichtungsdauer die bisherigen Anforderungen der Anhänge 1 und 2. Der Kanton kann eine kürzere Übergangsfrist festlegen.
+Art. 21b28
+
+Übergangsbestimmungen zur Änderung vom 18. November 2009
+
+Bewirtschafter und Bewirtschafterinnen, die Flächen nach Artikel 4 vor dem
+1. Januar 2010 angemeldet haben, erhalten die Beiträge nach bisherigem Recht bis
+zum Ablauf der vereinbarten Verpflichtungsdauer. Der Kanton kann abweichende
+Regelungen vorsehen.
+Art. 22
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Direktzahlungsverordnung vom 7. Dezember 199824
+1. Direktzahlungsverordnung vom 7. Dezember 199829
 Art. 41 Abs. 1
 …
 Art. 45 Abs. 2 Einleitung und 3bis
 …
-2. Verordnung vom 16. Januar 199125 über den Natur- und Heimatschutz
+2. Verordnung vom 16. Januar 199130 über den Natur- und Heimatschutz
 Art. 19
 …
 Art. 23
@@ -536,18 +577,24 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
 
-24
-25
+27
+28
+29
+30
 
 8
 
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6157).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6313).
 SR 910.13. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 451.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Öko-Qualitätsverordnung
 
 910.14
-Anhang 126
+Anhang 131
 (Art. 3)
 
 Biologische Qualität: Mindestanforderungen an die Qualität,
@@ -597,7 +644,7 @@ Mindestanforderungen an die Qualität
 
 Die Parzelle weist die zur Erreichung der Mindestqualität notwendigen IndikatorPflanzenarten oder Strukturen auf.
 
-26
+31
 
 Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6157).
@@ -656,7 +703,7 @@ Stammes muss auf 1,5 m Höhe mindestens 170 cm betragen.
 
 3.2
 
-27
+32
 
 10
 
@@ -671,7 +718,7 @@ Stock gesetzt.
 b.
 
 Der Krautsaum darf jährlich maximal einmal genutzt werden. Die erste Hälfte des Krautsaums darf frühestens nach den in Artikel 45 Absatz 2 oder 3
-DZV27 bestimmten Terminen genutzt werden. Die zweite Hälfte darf frühestens sechs Wochen nach der ersten Hälfte genutzt werden.
+DZV32 bestimmten Terminen genutzt werden. Die zweite Hälfte darf frühestens sechs Wochen nach der ersten Hälfte genutzt werden.
 
 SR 910.13
 
@@ -764,7 +811,7 @@ Die Anzahl Bäume bleibt während der Verpflichtungsdauer mindestens konstant.
 
 Öko-Qualitätsverordnung
 
-Anhang 228
+Anhang 233
 (Art. 4)
 
 Mindestanforderungen an die Vernetzung
@@ -794,7 +841,7 @@ bedeutende ökologische Lebensräume innerhalb und ausserhalb der landwirtschaft
 
 –
 
-Sömmerungsgebiet, Wald, Gewässerschutzzonen, Bauzonen.
+Sömmerungsgebiet, Wald, Grundwasserschutzzonen, Bauzonen.
 
 Der Ausgangszustand wird beschrieben.
 
@@ -808,7 +855,7 @@ Inventaren, wissenschaftlichen Grundlagen, Zielvorstellungen oder Leitbildern. S
 berücksichtigen das spezifische Entwicklungspotenzial für Flora und Fauna des bezeichneten Gebietes.
 In den Zielen müssen folgende Angaben enthalten sein:
 
-28
+33
 
 a.
 
@@ -820,8 +867,8 @@ b.
 
 Wirkungsziele sind zu definieren. Sie orientieren über die angestrebte Wirkung im Hinblick auf die gewählten Ziel- und Leitarten. Die Ziel- und Leitarten sind durch das Projekt zu erhalten oder zu fördern.
 
-Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6157).
+Fassung gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6157). Bereinigt gemäss
+Ziff. II der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6313).
 
 13
 
@@ -847,7 +894,7 @@ d.
 
 Qualitative Umsetzungsziele (Massnahmen) sind zu definieren. Wenn die
 ausgewählten Ziel- und Leitarten Lebensraumansprüche aufweisen, die mit
-den Bewirtschaftungsvorschriften der öAF nach der DZV29 nicht berücksichtigt werden, müssen die entsprechenden Bewirtschaftungsmassnahmen
+den Bewirtschaftungsvorschriften der öAF nach der DZV34 nicht berücksichtigt werden, müssen die entsprechenden Bewirtschaftungsmassnahmen
 und Aufwertungen definiert werden. Ziel- und Leitarten sind grösstenteils
 auf über die DZV-Anforderungen hinausführende Bewirtschaftungsvorschriften angewiesen.
 
@@ -882,7 +929,7 @@ Umsetzung
 
 In einem Umsetzungskonzept sind aufzuzeigen:
 
-29
+34
 
 14
 
