@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "642.11"
 title: "Verordnung des Regierungsrates zum Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89545/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/89547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18076"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ Der Vollzug des Bundesgesetzes vom 14. Dezember 1990 über die direkte
 Bundessteuer 1) wird folgenden Organen übertragen:
 1. dem Departement für Finanzen und Soziales;
 2. der Steuerverwaltung;
-3. den Steuerkommissären und Steuerkommissärinnen der Steuerverwaltung;
+3. 2) den Veranlagungsexperten und Veranlagungsexpertinnen der Steuerverwaltung;
 4. der Steuerrekurskommission;
-5. 2) dem Verwaltungsgericht;
-6. 2) den Notariaten.
+5. 3) dem Verwaltungsgericht;
+6. 3) den Notariaten.
 § 2
 Die kantonale Aufsicht obliegt dem Departement.
 2
@@ -39,9 +39,6 @@ Kantonale Verwaltung für die direkte Bundessteuer ist die Steuerverwaltung.
 2
 Sie leitet und überwacht den Vollzug und die einheitliche Anwendung
 des Gesetzes 1). Sie kann die notwendigen Weisungen erlassen.
-3
-Sie ist insbesondere zuständig für:
-1. die Abrechnung mit dem Bund (Artikel 89, 101 und 196);
 
 Organe
 
@@ -50,11 +47,15 @@ Departement
 Steuerverwaltung
 
 1) SR 642.11
-2) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
+2) Fassung gemäss RRV vom 12. Januar 2010, rückwirkend in Kraft gesetzt auf
+
+den 1. Januar 2010.
+
+3) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
 
 2005.
 
-1/2008
+2/2010
 
 1
 
@@ -62,9 +63,13 @@ Steuerverwaltung
 
 Direkte Bundessteuer - RRV
 
+3
+Sie ist insbesondere zuständig für:
+1. die Abrechnung mit dem Bund (Artikel 89, 101 und 196);
 2. Bezug und Sicherung der Steuer;
-3. 1) Erlassentscheide über weniger als Fr. 5 000.– pro Jahr (Artikel 4 Absatz 2 der Verordnung über die Behandlung von Erlassgesuchen für
-die direkte Bundessteuer vom 19. Dezember 1994 2));
+3. 1) Erlassentscheide über weniger als Fr. 25 000.– pro Jahr (Artikel 4
+Absatz 2 der Verordnung über die Behandlung von Erlassgesuchen
+für die direkte Bundessteuer 2));
 4. die Verfolgung der Steuerhinterziehungen und der Verletzungen von
 Verfahrenspflichten (Artikel 182 Absatz 4);
 5. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Artikel 188 Absatz 1).
@@ -73,9 +78,8 @@ Veranlagungsbehörde
 
 Steuerrekurskommission
 
-§ 4
-Der Steuerkommissär oder die Steuerkommissärin veranlagt die direkte
-Bundessteuer und entscheidet über Einsprachen.
+§ 4 1)
+Der Veranlagungsexperte oder die Veranlagungsexpertin veranlagt die direkte Bundessteuer und entscheidet über Einsprachen.
 § 5
 Kantonale Rekurskommission ist die Steuerrekurskommission.
 
@@ -95,13 +99,12 @@ Gemeinden
 
 § 7
 1
-Die Munizipalgemeinden haben bei den Vorbereitungsarbeiten, bei der
-Veranlagung und beim Bezug nach den Weisungen der Steuerverwaltung
-mitzuwirken. Sie haben die notwendigen Auskünfte zu erteilen.
+Die Politischen Gemeinden 1) haben bei den Vorbereitungsarbeiten, bei
+der Veranlagung und beim Bezug nach den Weisungen der Steuerverwaltung mitzuwirken. Sie haben die notwendigen Auskünfte zu erteilen.
 
-1) Fassung gemäss RRV vom 4. Dezember 2007, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 12. Januar 2010, rückwirkend in Kraft gesetzt auf
 
-2008.
+den 1. Januar 2010.
 
 2) SR 642.121
 3) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
@@ -110,7 +113,7 @@ mitzuwirken. Sie haben die notwendigen Auskünfte zu erteilen.
 
 2
 
-1/2008
+2/2010
 
 Direkte Bundessteuer - RRV
 
@@ -162,7 +165,7 @@ Erlass
 
 5) SR 642.11
 
-1/2008
+2/2010
 
 3
 
@@ -198,4 +201,4 @@ RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
 4
 
-1/2008
+2/2010
