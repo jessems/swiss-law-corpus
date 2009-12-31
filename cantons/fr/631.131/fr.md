@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2009"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2010"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/27266/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/27267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Ordonnance
-du 18 décembre 2008
+du 4 décembre 2009
 
 relative à la perception des créances fiscales pour l’année
-2009
+2010
 
 La Direction des finances
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts
@@ -33,19 +33,19 @@ moratoires et compensatoires afférents aux paiements d’impôts périodiques
 et non périodiques, à l’impôt à la source et aux amendes. Elle détermine en
 outre les conditions auxquelles il n’est pas compté d’intérêt pour des
 raisons d’économie ou par simplification administrative.
-Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2009.
+Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2010.
 
 Ordonne :
 Art. 1
 Intérêt moratoire
-Le taux de l’intérêt moratoire est fixé à 4,0 %.
+Le taux de l’intérêt moratoire est fixé à 3,5 %.
 Art. 2
 Intérêt rémunératoire sur les acomptes
 1 Le taux de l’intérêt rémunératoire bonifié sur les acomptes payés de
-manière anticipée est fixé à 1,5 %.
+manière anticipée est fixé à 1,0 %.
 1
 
-Perception des créances fiscales pour l'année 2009 – O
+Perception des créances fiscales – O
 
 631.131
 
@@ -61,10 +61,10 @@ lors du décompte final.
 Art. 3
 Intérêt rémunératoire sur les montants payés en trop
 Le taux de l’intérêt rémunératoire bonifié sur les montants payés en trop
-est fixé à 4,0 %.
+est fixé à 3,5 %.
 Art. 4
 Intérêt compensatoire
-Le taux de l’intérêt compensatoire est fixé à 2,5 %.
+Le taux de l’intérêt compensatoire est fixé à 2,0 %.
 Art. 5
 
 Limites en durée
@@ -98,7 +98,7 @@ acomptes.
 application de l’alinéa 2, tous les intérêts sur les impôts de l’année fiscale
 2
 
-Perception des créances fiscales pour l'année 2009 – O
+Perception des créances fiscales – O
 
 631.131
 
@@ -111,6 +111,6 @@ contribuable n’excède pas 10 francs, il n’y a respectivement ni
 encaissement ni remboursement de ce montant.
 Art. 7
 Disposition finale
-Cette ordonnance est applicable pour l’année civile 2009.
+Cette ordonnance est applicable pour l’année civile 2010.
 
 3
