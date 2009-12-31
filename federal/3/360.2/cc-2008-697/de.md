@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Informationssystem der Bundeskriminalpolizei
 (JANUS-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2009)
+vom 15. Oktober 2008 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13 Absatz 1 und 15 des Bundesgesetzes vom
@@ -225,7 +225,7 @@ SR 0.311.33
 SR 0.311.34
 SR 0.311.41
 SR 0.311.42
-SR 0.360.268.2
+SR 0.362.2
 SR 362.0
 
 3
@@ -541,31 +541,30 @@ Zugriff im Allgemeinen
 1 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge not-
 
 wendig ist, durch ein Abrufverfahren Zugriff (Online-Zugriff) auf das JANUS:
-a.
-
-die Bundeskriminalpolizei, die Abteilungen Einsatz und Fahndung sowie
-Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation und die Sektion Polizeisysteme der Hauptabteilung Dienste;
-
+a.18 die Bundeskriminalpolizei, die Abteilung Einsatzzentrale und die Abteilung
+Operative Polizeikooperation bei der Hauptabteilung Internationale Polizeikooperation sowie die Sektion Polizeisysteme der Hauptabteilung Dienste;
 b.
 
 die Bundesanwaltschaft;
 
-c.
-
-die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei, der Abteilung Analyse des Bundesamtes sowie der Abteilung Analyse des Dienstes für Analyse und Prävention
-(DAP) zusammenarbeiten (Art. 10 Abs. 4 Bst. c und 11 Abs. 5 Bst. c BPI);
-
-d.
-
-die Abteilung Analyse des Bundesamtes sowie die Abteilung Analyse des
-DAP;
-
-e.
-
-der DAP zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren
+c.19 die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei und der Abteilung Analyse des Bundesamtes sowie der Abteilung Analyse des Nachrichtendienstes des Bundes
+(NDB) zusammenarbeiten (Art. 10 Abs. 4 Bst. c und 11 Abs. 5 Bst. c BPI);
+d.20 die Abteilung Analyse des Bundesamtes sowie der Bereich Auswertung des
+NDB zur Erstellung von Analysen im Rahmen seiner Tätigkeit nach dem
+BWIS;
+e.21 der NDB zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren
 und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68
-des Bundesgesetzes vom 16. Dezember 200518 über die Ausländerinnen und
+des Bundesgesetzes vom 16. Dezember 200522 über die Ausländerinnen und
 Ausländer (AuG);
+
+18
+19
+20
+21
+22
+23
+
+8
 
 f.
 
@@ -577,42 +576,42 @@ g.
 
 der Kontrolldienst;
 
-h.
+h.23
 
 die Datenschutzberaterin oder der Datenschutzberater des Bundesamtes und
-des DAP;
+des NDB;
 
 i.
 
 die Projektleiterin oder der Projektleiter und die Systemadministratoren;
 
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+SR 142.20
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+
+JANUS-Verordnung
+
 j.
 
+360.2
+
 der Direktionsbereich Internationale Rechtshilfe des Bundesamtes für Justiz
-ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 198119 über die internationale
-Rechtshilfe in Strafsachen.20
+ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 198124 über die internationale
+Rechtshilfe in Strafsachen.25
 
 2 Den Stellen bei fedpol, die keine Strafverfolgungsaufgaben wahrnehmen, aber für
 
 die Triage und Verwaltung der Dossiers zuständig sind, kann zur Erfüllung ihrer
 gesetzlichen Aufgaben ein auf ihre Bedürfnisse beschränkter Online-Zugriff auf
 JANUS gewährt werden.
-
-18
-19
-20
-
-8
-
-SR 142.20
-SR 351.1
-Fassung gemäss Anhang Ziff. 15 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-
-JANUS-Verordnung
-
-360.2
-
 3 Die Bundesanwaltschaft hat einen Online-Zugriff auf diejenigen Daten nach Arti-
 
 kel 10 BPI, die von ihr geführte hängige Strafverfahren betreffen. Die entsprechenden Daten sind im JANUS gekennzeichnet, elektronisch nach den jeweiligen Strafverfahren gegliedert und von den übrigen Daten logisch abgetrennt.
@@ -651,6 +650,19 @@ ein weiterer Kanton durch das Ermittlungsverfahren betroffen, können die
 Bundeskriminalpolizei oder die zuständige kantonale Dienststelle der entsprechenden Behörde jenes Kantons das Online-Zugriffsrecht ebenfalls einräumen. Sie
 nehmen vorher mit den für das Ermittlungsverfahren zuständigen kantonalen Behörden Kontakt auf.
 
+24
+25
+
+SR 351.1
+Fassung gemäss Anhang Ziff. 15 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+9
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 4. Abschnitt: Datenbearbeitung
 Art. 13
 
@@ -662,17 +674,10 @@ Kantone geben die von ihnen erhobenen Daten selbst ins JANUS ein. Sie bestimmen
 dabei die Kategorien der Vorgänge und qualifizieren die erfassten Vorgänge als
 gesichert oder ungesichert anhand ihrer Herkunft, der Art der Beschaffung, ihres
 Inhalts und bereits vorhandener Daten.
-
-9
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
 2 Ausser den Daten nach Artikel 3 Absatz 5 werden bis zu ihrer Überprüfung durch
 
-den Kontrolldienst die Daten in den Unterkategorien «Personen und Vorgänge»
-provisorisch erfasst.
+den Kontrolldienst die Daten in der Unterkategorie «Personen und Vorgänge»
+provisorisch erfasst.26
 Art. 14
 
 Aktualität und Integrität der Daten
@@ -710,7 +715,18 @@ Einträge auf ihre Vereinbarkeit mit der vorliegenden Verordnung sowie mit den
 Unterlagen hin zu überprüfen.
 5 Fedpol regelt die Einzelheiten der Datenkontrolle im Bearbeitungsreglement.
 
+26
+
+10
+
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+
+JANUS-Verordnung
+
 Art. 16
+
+360.2
 
 Periodische Gesamtüberprüfung der Daten in der Unterkategorie
 «Personen und Vorgänge»
@@ -723,19 +739,13 @@ und Vorgänge» vor.
 
 a.
 
-10
-
 ob die erfassten Daten jedes einzelnen Vorganges den Bestimmungen dieser
 Verordnung entsprechen. Er überprüft in Übereinstimmung mit Artikel 8, ob
 der Vorgang hinsichtlich Zuverlässigkeit und Alter noch Verdachtselemente
 gegen die betroffene Person liefern kann. Ist dies nicht der Fall, werden die
 Daten korrigiert oder gelöscht;
 
-JANUS-Verordnung
-
 b.
-
-360.2
 
 ob die Eintragungen in ihrer Gesamtheit pro Datenblock noch verhältnismässig und die Einträge insgesamt geeignet sind, eine Verdachtsgrundlage
 für weitere Abklärungen zu bilden. Sind diese Bedingungen nicht erfüllt,
@@ -779,6 +789,12 @@ c.
 
 den Grenzwacht- und Zollorganen;
 
+11
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 d.
 
 den Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und
@@ -798,12 +814,6 @@ sind;
 g.
 
 anderen Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind.
-
-11
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 2 Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Perso-
 
@@ -825,7 +835,7 @@ den Behörden nach Absatz 1 Buchstabe d für die Wahrnehmung ausländerrechtlich
 3 Die Voraussetzungen der Auskunftserteilung von Behörden nach Absatz 2 ergeben
 
 sich sinngemäss aus Artikel 4 Absätze 2–4 der Verordnung vom 30. November
-200121 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt
+200127 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt
 für Polizei.
 Art. 19
 
@@ -835,8 +845,7 @@ Weitergabe von Daten an weitere Empfänger
 
 Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten folgenden weiteren Empfängern bekannt geben:
 
-21
-22
+27
 
 12
 
@@ -855,6 +864,11 @@ Absatz 2 ZentG erfüllt sind;
 c.
 
 den Finanzbehörden des Bundes und der Kantone;
+SR 360.1
+
+JANUS-Verordnung
+
+360.2
 
 d.
 
@@ -862,11 +876,11 @@ der Eidgenössischen Finanzverwaltung;
 
 e.
 
-der Eidgenössischen Finanzmarktaufsicht22;
+der Eidgenössischen Finanzmarktaufsicht28;
 
 f.
 
-der Kontrollstelle für Geldwäscherei;
+der Eidgenössischen Finanzmarktaufsicht29;
 
 g.
 
@@ -880,14 +894,6 @@ i.
 
 Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d des BWIS
 betraut sind;
-SR 360.1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-JANUS-Verordnung
-
-360.2
 
 j.
 
@@ -907,6 +913,13 @@ m. den Aufsichtsbehörden des Bundes und der Kantone.
 2 Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personen-
 
 daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
+
+28
+
+29
+
+30
+
 a.
 
 den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeiliche Ermittlungen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
@@ -929,15 +942,26 @@ Verfahren;
 
 e.
 
-der Eidgenössischen Finanzmarktaufsicht zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Banken-, Börsen- und Anlagefondsgesetzgebung,
-soweit es sich um gesicherte Informationen handelt, die für ein Verfahren
-benötigt werden oder ein solches in Gang setzen können;
+der Eidgenössischen Finanzmarktaufsicht30 zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Banken-, Börsen- und Anlagefondsgesetzgebung, soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei
+Vormals: Eidgenössische Bankenkommission.
+
+13
+
+360.2
+
+Polizeikoordination und Dienstleistungen
 
 f.
 
-der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199723, soweit
-es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt
-werden oder ein solches in Gang setzen können;
+der Eidgenössischen Finanzmarktaufsicht31 zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober
+199732, soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
 
 g.
 
@@ -951,17 +975,7 @@ von Artikel 2 Absatz 4 Buchstaben c und d des BWIS betrauten Bundesbehörden fü
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
 und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten auf Verlangen alle Personendaten bekannt gegeben.
-
-23
-
-SR 955.0
-
-13
-
-360.2
 Art. 20
-
-Polizeikoordination und Dienstleistungen
 
 Weitere Bestimmungen zur Datenweitergabe
 
@@ -990,7 +1004,20 @@ verlangen.
 5 Die Weitergabe sowie Empfänger, Gegenstand und Grund des Auskunftsersuchens
 
 sind im JANUS zu registrieren.
+
+31
+32
+
+14
+
+Vormals: Kontrollstelle für Geldwäscherei.
+SR 955.0
+
+JANUS-Verordnung
+
 Art. 21
+
+360.2
 
 Bearbeitung von Daten in externen Analysesystemen
 
@@ -1013,13 +1040,7 @@ Spezialisten der Kantone, nach Information der für den Datenschutz zuständigen
 digung des Auftrages zu vernichten.
 3 Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-14
-
-JANUS-Verordnung
-
 Art. 22
-
-360.2
 
 Aufbewahrungsdauer
 
@@ -1035,12 +1056,12 @@ letztere entsprechend verlängert.
 3 Die Löschung nach den Artikeln 15 und 16 bleibt vorbehalten.
 4 Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur
 
-Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 200424 zwischen der Schweiz und dem Europäischen
+Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 200433 zwischen der Schweiz und dem Europäischen
 Polizeiamt gelöscht.
 5 Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im
 
 Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden,
-werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200825 gelöscht.
+werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200834 gelöscht.
 6 Daten der Unterkategorien «Geschäfts- und Aktenverwaltung» und «Polizeirap-
 
 portsystem», die nicht mit anderen Subsystemen oder Unterkategorien verknüpft
@@ -1048,7 +1069,18 @@ sind, werden drei Jahre nach deren Erfassung gelöscht.
 7 Daten der Unterkategorien nach Artikel 5 Bst. i und j, die nicht mit anderen Sub-
 
 systemen oder Unterkategorien verknüpft sind, werden zehn Jahre nach deren Erfassung gelöscht.
+33
+34
+
+SR 0.362.2
+SR 362.0
+
+15
+
+360.2
 Art. 23
+
+Polizeikoordination und Dienstleistungen
 
 Mitteilung der Löschung von Daten
 
@@ -1061,8 +1093,8 @@ Archivierung
 
 1 Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv
 
-richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199226 über den
-Datenschutz nach dem Archivierungsgesetz vom 26. Juni 199827.
+richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199235 über den
+Datenschutz nach dem Archivierungsgesetz vom 26. Juni 199836.
 2 Die Bundeskriminalpolizei bietet spätestens bei der Löschung eines ganzen Daten-
 
 blocks die dazugehörigen Daten und Unterlagen dem Bundesarchiv an.
@@ -1071,21 +1103,6 @@ blocks die dazugehörigen Daten und Unterlagen dem Bundesarchiv an.
 persönlichen Dossier gehören. Dieses Angebot erfolgt spätestens, nachdem der letzte
 dazugehörige Vorgang oder das letzte dazugehörige Detail im JANUS gelöscht
 worden ist.
-24
-25
-26
-27
-
-SR 0.360.268.2
-SR 362.0
-SR 235.1
-SR 152.1
-
-15
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 5. Abschnitt: Datenschutz und Datensicherheit
 Art. 25
@@ -1100,7 +1117,7 @@ nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 1;
 b.
 
 nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 3. Die nach
-Artikel 7 Absatz 5 des Abkommens vom 24. September 200428 zwischen der
+Artikel 7 Absatz 5 des Abkommens vom 24. September 200437 zwischen der
 Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung
 nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
 
@@ -1117,14 +1134,33 @@ Art. 26
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-199329 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 26. September 200330 sowie die Weisungen des Informatikrates Bund vom
+199338 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 26. September 200339 sowie die Weisungen des Informatikrates Bund vom
 27. September 2004 über die Informatiksicherheit in der Bundesverwaltung.
+
+35
+36
+37
+38
+39
+
+16
+
+SR 235.1
+SR 152.1
+SR 0.362.2
+SR 235.11
+SR 172.010.58
+
+JANUS-Verordnung
+
 Art. 27
+
+360.2
 
 Protokollierung
 
-1 Jeder Bearbeitung von Daten im JANUS ist in einem Protokoll festzuhalten. Die
+1 Jede Bearbeitung von Daten im JANUS ist in einem Protokoll festzuhalten. Die
 
 Protokolle werden ein Jahr lang aufbewahrt.
 2 Das Eidgenössische Justiz- und Polizeidepartement (Departement) erlässt Weisun-
@@ -1155,20 +1191,6 @@ Technische Anforderungen
 1 Die von den Kantonen verwendeten Endgeräte müssen den technischen Vorschrif-
 
 ten des Bundes entsprechen.
-28
-29
-30
-
-16
-
-SR 0.360.268.2
-SR 235.11
-SR 172.010.58
-
-JANUS-Verordnung
-
-360.2
-
 2 Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
 6. Abschnitt: Schlussbestimmungen
@@ -1176,14 +1198,14 @@ Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die JANUS-Verordnung vom 30. November 200131 wird aufgehoben.
+Die JANUS-Verordnung vom 30. November 200140 wird aufgehoben.
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
-31
+40
 
 [AS 2002 96, 2006 941, 2007 6707]
 
@@ -1193,9 +1215,9 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhänge 1 und 232
+Anhänge 1 und 241
 
-32
+41
 
 18
 
