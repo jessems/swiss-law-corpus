@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118278/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ Kirchgemeinde St. Immer
 Die Amtsbezirke Courtelary und Moutier.
 Kirchgemeinde Thun
 Die Amtsbezirke Thun, Frutigen, Interlaken, Oberhasli, Obersimmental, Niedersimmental und Saanen
-sowie die Gemeinden Aeschlen, Bleiken, Brenzikofen, Herbligen, Kiesen, Linden, Oberdiessbach,
-Oppligen und Wichtrach des Amtsbezirks Konolfingen und Burgistein, Gurzelen, Jaberg, Kienersrüti,
-Kirchdorf, Noflen, Seftigen, Uttigen und Wattenwil des Amtsbezirks Seftigen. [Fassung vom 5. 8. 2008]
+sowie die Gemeinden Bleiken, Brenzikofen, Herbligen, Kiesen, Linden, Oberdiessbach, Oppligen und
+Wichtrach des Amtsbezirks Konolfingen und Burgistein, Gurzelen, Jaberg, Kienersrüti, Kirchdorf, Noflen,
+Seftigen, Uttigen und Wattenwil des Amtsbezirks Seftigen. [Fassung vom 5. 8. 2008]
 Art. 2
 Angehörige der christkatholischen Landeskirche sind alle Einwohner, die in einer der vorstehend
 umschriebenen Kirchgemeinde wohnhaft sind und die aufgestellten kirchlichen Erfordernisse dieser
@@ -68,3 +68,5 @@ BAG 96–27, in Kraft am 1. 7. 1996
 Änderungen
 5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
+5.8.2008 GRB
+BAG 08–104, in Kraft am 1. 1. 2010
