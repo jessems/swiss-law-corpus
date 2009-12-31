@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27466/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/27469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ b) Kulturgut
 geschichtliches oder zeitgenössisches Objekt, das für die Allgemeinheit als
 Zeuge der geistigen Tätigkeit, des Kunstschaffens oder des
 gesellschaftlichen Lebens von Bedeutung ist.
+
 1
 
 Kulturgüterschutz – G
@@ -54,7 +55,6 @@ Kulturgüterschutz – G
 Stätte oder eine historische oder archäologische Stätte.
 3 Der Ausdruck bewegliches Objekt bezeichnet eine bewegliche Sache
 irgendwelcher Art.
-
 Art. 4
 c) Geschütztes Kulturgut
 Der Ausdruck geschütztes Kulturgut bezeichnet ein Kulturgut, das gemäss
@@ -260,24 +260,33 @@ zur Geltung zu bringen ist, mit ergänzenden Wirkungen ausgestattet
 werden.
 3 Auf Ersuchen des Eigentümers, der Gemeinde oder der Direktion werden
 die Schutzmassnahmen im Grundbuch angemerkt.
-4 Zudem bleiben die weiteren, in der Raumplanungs- und Baugesetzgebung
-vorgesehenen Wirkungen vorbehalten.
-Art. 24
-b) Veräusserung geschützter beweglicher Kulturgüter
-1 Die juristischen Personen des öffentlichen Rechts, einschliesslich der
-juristischen Personen des Kirchenrechts, können bewegliche Kulturgüter,
-die unter Schutz stehen, nicht ohne Bewilligung der Direktion veräussern;
-die Direktion entscheidet auf Antrag der Kulturgüterkommission.
-
+4 Der Umbau eines unter Schutz stehenden unbeweglichen Kulturguts kann
+nur bewilligt werden, wenn dadurch dessen Charakter oder der Charakter
+des Ortsbildes nicht verletzt wird.
+5 Die Verlegung oder der Abbruch eines unter Schutz stehenden
+unbeweglichen Kulturguts kann nur bewilligt werden, wenn überwiegende
+Interessen es rechtfertigen. Dasselbe gilt für einen Umbau, der den
+Charakter des Kulturguts beeinträchtigt.
+6 In einer archäologischen Stätte, die unter Schutz gestellt ist, dürfen ohne
+Bewilligung der Direktion keine Eingriffe, die im Sinne der Bau- und
 6
 
 Kulturgüterschutz – G
 
 482.1
 
-2
-
-Die Bewilligung kann verweigert werden, wenn die Erhaltung des
+Raumplanungsgesetzgebung der Baubewilligungspflicht unterstehen,
+vorgenommen werden.
+7
+Zudem bleiben die weiteren, in der Raumplanungs- und
+Baugesetzgebung vorgesehenen Wirkungen vorbehalten.
+Art. 24
+b) Veräusserung geschützter beweglicher Kulturgüter
+juristischen Personen des öffentlichen Rechts, einschliesslich der
+juristischen Personen des Kirchenrechts, können bewegliche Kulturgüter,
+die unter Schutz stehen, nicht ohne Bewilligung der Direktion veräussern;
+die Direktion entscheidet auf Antrag der Kulturgüterkommission.
+2 Die Bewilligung kann verweigert werden, wenn die Erhaltung des
 Kulturgutes oder sein Verbleib im Kanton nicht gesichert ist, wenn das
 Kulturgut eng mit der Geschichte und der Identität seines Eigentümers
 verbunden ist oder wenn die Veräusserung aus anderen Gründen mit dem
@@ -287,6 +296,8 @@ werden.
 4 Eine nicht bewilligte Veräusserung ist nichtig. Die Staatsanwaltschaft
 veranlasst die Feststellung der Nichtigkeit und sorgt für die Rückführung
 der veräusserten Kulturgüter.
+1 Die
+
 2. ABSCHNITT
 Erwerb von Kulturgütern durch die öffentliche Hand
 Art. 25
@@ -305,7 +316,15 @@ b) Frist
 Tage an gerechnet, an dem der Staat oder die Gemeinde vom Verkauf
 Kenntnis erhalten hat. Das Recht erlischt mit dem Ablauf von fünf Jahren
 nach der Veräusserung.
+
+7
+
+Kulturgüterschutz – G
+
+482.1
+
 2 Der Eigentümer eines unter Schutz stehenden beweglichen Kulturgutes
+
 muss dessen Verkauf der Direktion und der Gemeinde melden.
 Art. 27
 Enteignung von unbeweglichen Kulturgütern
@@ -315,14 +334,7 @@ Kantons Freiburg von überragender Bedeutung ist, enteignen, um
 sicherzustellen, dass es:
 a) erhalten bleibt oder restauriert wird;
 b) einem öffentlichen Zweck gewidmet wird.
-7
-
-Kulturgüterschutz – G
-
-482.1
-
 2 Im Bedarfsfall können sie unbewegliche Objekte auch enteignen, um:
-
 a) die Gestaltung der Stätte oder der Umgebung eines Kulturgutes
 sicherzustellen;
 b) die Ausstattung oder den Bau von Räumlichkeiten für den Schutz der
@@ -347,6 +359,13 @@ ihr nur auf Verlangen und gegen Bezahlung einer Entschädigung, die der
 Hälfte des ordentlichen Verkaufspreises entspricht, abzugeben.
 3 Die Dokumente der Kantonsverwaltung unterliegen den besonderen
 Bestimmungen über die Archivierung.
+
+8
+
+Kulturgüterschutz – G
+
+482.1
+
 Art. 29
 b) Abgabe- oder meldepflichtige Personen
 Abgabe- oder meldepflichtig sind, in dieser Rangfolge und subsidiär, der
@@ -355,18 +374,10 @@ Drucker oder Hersteller, der Verleger und der Autor.
 Kontrolle der Restauration und des Handels
 Art. 30
 Kontrolle der Restauration
-Der Staat kann verlangen, dass über die Restaurationsarbeiten an
+1 Der Staat kann verlangen, dass über die Restaurationsarbeiten an
 geschützten Kulturgütern eine Dokumentation erstellt wird.
 2 Er kann die Restauration unter Schutz stehender beweglicher Kulturgüter
 einer Bewilligungspflicht unterstellen.
-1
-
-8
-
-Kulturgüterschutz – G
-
-482.1
-
 Art. 31
 Kontrolle des Handels
 Der Handel mit beweglichen Kulturgütern kann Bedingungen und
@@ -392,6 +403,12 @@ Kulturgüter von lokaler Bedeutung, die er den Bundesbestimmungen
 unterstellen will.
 b) Er legt für die in die Verzeichnisse aufgenommenen Gegenstände eine
 Sicherstellungsdokumentation an.
+9
+
+Kulturgüterschutz – G
+
+482.1
+
 c) Er sorgt für die Ausstattung oder den Bau von Schutzräumen für die
 Kulturgüter, die in seinem Eigentum stehen oder ihm anvertraut sind.
 d) Er beteiligt sich an der Finanzierung der Einrichtung und des Baus von
@@ -405,12 +422,6 @@ Zusammenarbeit mit den Gemeinden und den für den
 Bevölkerungsschutz zuständigen Organen.
 g) Er sorgt für die Ausbildung der Personen, die mit dem Schutz der
 Kulturgüter bei bewaffneten Konflikten und im Krisenfall betraut sind.
-9
-
-Kulturgüterschutz – G
-
-482.1
-
 5. ABSCHNITT
 Meldepflicht und vorsorgliche Massnahmen
 Art. 34
@@ -440,9 +451,20 @@ Frist
 ein
 Unterschutzstellungsverfahren eingeleitet worden ist, über die Zeit bis zum
 Inkrafttreten des Entscheides über die Schutzmassnahme.
+10
+
+482.1
+
+Kulturgüterschutz – G
 3
-Eine Handlung, die entgegen einer Verfügungsbeschränkung
+
+Eine Handlung, die entgegen
 vorgenommen wird, ist nichtig.
+
+einer
+
+Verfügungsbeschränkung
+
 6. ABSCHNITT
 Delegation an Dritte
 Art. 36
@@ -452,19 +474,15 @@ Kontrolle bestimmte Aufgaben im Bereich des Kulturgüterschutzes zu
 erfüllen.
 2 Für den Staat wird die Delegation an Dritte durch den Staatsrat
 vorgenommen.
-
-10
-
-Kulturgüterschutz – G
-
-482.1
-
 4. KAPITEL
 Archäologische Ausgrabungen
 Art. 37
+
 Zuständigkeit des Staates
+
 1 Für archäologische Ausgrabungen ist der Staat zuständig.
 2 Wird ausnahmsweise Dritten eine Bewilligung für Ausgrabungen erteilt,
+
 so kann sich der Staat das Eigentum an der Grabungsdokumentation und
 das ausschliessliche Recht zur Veröffentlichung der Ergebnisse
 vorbehalten.
@@ -483,9 +501,16 @@ Eigentum
 Die bei Ausgrabungen des Staates oder Dritter zutage gebrachten
 archäologischen Objekte fallen in das Eigentum des Staates, mit Ausnahme
 derjenigen, die zur Erhaltung am Ausgrabungsort gelassen werden.
+
+11
+
+Kulturgüterschutz – G
+
+482.1
+
 Art. 40
 Entschädigung und Vergütung
-Der Eigentümer wird für den durch die Ausgrabungen verursachten
+1 Der Eigentümer wird für den durch die Ausgrabungen verursachten
 Sachschaden entschädigt.
 2 Für anderen Schaden hat er Anspruch auf Entschädigung, wenn die
 Möglichkeit der Vornahme einer Ausgrabung nicht vorbehalten worden
@@ -495,14 +520,6 @@ Enteignung gleichkommt.
 Zivilgesetzbuches vorgesehene Vergütung vorbehalten.
 4 Kommt keine Einigung zustande, so werden die Entschädigung und die
 Vergütung vom Enteignungsrichter festgesetzt.
-1
-
-11
-
-Kulturgüterschutz – G
-
-482.1
-
 Art. 41
 Vorsorgliche Massnahmen
 Die vorsorglichen Massnahmen werden durch Artikel 35 geregelt.
@@ -528,7 +545,16 @@ a) Grundsätze
 1 Der Staat führt ein Verzeichnis der in Artikel 19 erwähnten Kulturgüter.
 Es enthält einen Kurzbeschrieb der Kulturgüter, die für den Kanton von
 Interesse sind.
-2 Es werden getrennte Verzeichnisse für bewegliche und unbewegliche
+
+12
+
+Kulturgüterschutz – G
+
+482.1
+
+2 Es
+
+werden getrennte Verzeichnisse für bewegliche und unbewegliche
 Kulturgüter geführt; bei Bedarf können Sonderverzeichnisse für
 eigenständige Kategorien von Kulturgütern erstellt werden.
 Art. 45
@@ -543,21 +569,18 @@ Grundlagen dar, denen die Gemeinden bei der Ausarbeitung und bei der
 Änderung der Ortsplanung Rechnung tragen. Die zuständigen
 Dienststellen der Direktion beraten die Gemeinden bei der Ausarbeitung
 und bei der Änderung der Pläne und der dazugehörenden Reglemente.
-
-12
-
-Kulturgüterschutz – G
-
-482.1
-
 Art. 46
 c) Verfahren
 Das Verzeichnis wird von der Kulturgüterkommission beschlossen und
 regelmässig nachgeführt.
 Art. 47
+
 d) Finanzierung
+
 1 Die Kosten für das Verzeichnis werden vom Staat getragen.
-2 Die juristischen Personen des öffentlichen Rechts, einschliesslich
+2
+
+Die juristischen Personen des öffentlichen Rechts, einschliesslich
 derjenigen des Kirchenrechts, können durch Verfügung des Staatsrates zur
 Leistung eines Beitrages an die Kosten der Aufnahme der Kulturgüter, die
 in ihrem Eigentum stehen, herangezogen werden; der ihnen auferlegte
@@ -573,12 +596,16 @@ Art. 49
 Wiederinstandsetzungspflicht
 Wird ein geschütztes Kulturgut widerrechtlich beschädigt, so ist der
 Eigentümer verpflichtet, es in gehöriger Weise wieder instand zu setzen.
+
+13
+
+Kulturgüterschutz – G
+
+482.1
+
 Art. 50
-
 Ausführung durch den Staat oder einen Dritten
-
 1 Nimmt der Eigentümer eines geschützten Kulturgutes eine ihm aufgrund
-
 des vorliegenden Gesetzes auferlegte Aufgabe nicht wahr, so kann die
 Direktion die geeigneten Massnahmen auf Kosten des Eigentümers von
 einer Dienststelle des Staates oder von einem Dritten ausführen lassen. Die
@@ -590,13 +617,6 @@ Massnahmen ein unbewegliches Objekt, so wird der Anspruch des Staates
 gegen den Eigentümer gemäss Artikel 324 Ziff. 6 des Einführungsgesetzes
 zum Schweizerischen Zivilgesetzbuch durch ein gesetzliches Pfandrecht
 sichergestellt.
-
-13
-
-Kulturgüterschutz – G
-
-482.1
-
 Art. 51
 Strafbestimmungen
 1 Die Strafbestimmungen der Raumplanungs- und Baugesetzgebung sind
@@ -620,6 +640,13 @@ b) Er erlässt die Ausführungsbestimmungen, namentlich die
 Organisations- und die Verfahrensvorschriften.
 c) Er übt die übrigen Befugnisse aus, die ihm durch dieses Gesetz und die
 Ausführungsbestimmungen übertragen werden.
+
+14
+
+Kulturgüterschutz – G
+
+482.1
+
 d) Er trifft alle Massnahmen, die geeignet sind, auf dem Gebiet der
 Kulturgüter die interkantonale Zusammenarbeit sicherzustellen.
 Art. 54
@@ -634,12 +661,6 @@ c) Sie übt im Bereiche des Kulturgüterschutzes alle Befugnisse aus, die
 durch dieses Gesetz, die Ausführungsbestimmungen oder die
 Spezialgesetzgebung nicht ausdrücklich einem andern Organ
 zugewiesen werden.
-14
-
-Kulturgüterschutz – G
-
-482.1
-
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 55
@@ -666,6 +687,13 @@ b) Organisation
 1 Die Kommission ist der Direktion administrativ zugewiesen.
 2 Das Büro der Kommission besteht aus dem Präsidenten und vier weiteren
 vom Staatsrat ernannten Kommissionsmitgliedern. Es behandelt, aufgrund
+
+15
+
+Kulturgüterschutz – G
+
+482.1
+
 einer Kompetenzübertragung, Gegenstände untergeordneter Bedeutung
 und dringliche Fälle.
 3 Zur Erfüllung besonderer Aufgaben kann der Staatsrat Subkommissionen
@@ -675,18 +703,26 @@ Art. 58
 c) Befugnisse
 1 Die Kommission hat die folgenden Befugnisse:
 a) Sie schlägt Massnahmen zur Förderung des Kulturgüterschutzes vor.
-b) Sie übt die Befugnisse aus, die ihr durch dieses Gesetz, durch die
+b) Sie schlägt den Gemeinden und dem Staatsrat die geeigneten
+Schutzmassnahmen vor.
+c) Sie nimmt Stellung zu den allgemeinen Grundsätzen des
+Kulturgüterschutzes.
+d) Auf Gesuch der Direktion oder der Ämter begutachtet sie die
+Raumplanungs- und Bauprojekte, welche die im Inventar aufgeführten
+Objekte betreffen.
+e) Auf Gesuch der Gemeinde oder des für die Bau- und Raumplanung
+zuständigen Amtes 1) begutachtet sie Bauvorhaben, die von
+ästhetischem oder geschichtlichem Interesse sind, und zu Vorhaben,
+die für das allgemeine Erscheinungsbild einer Landschaft, einer
+Ortschaft, eines Quartiers, einer Strasse oder eines Platzes von
+Bedeutung sind, selbst wenn diese im Inventar nicht enthalten sind.
+f) Sie übt die Befugnisse aus, die ihr durch dieses Gesetz, durch die
 Ausführungsbestimmungen und durch die Spezialgesetzgebung
 übertragen werden.
-2 Sie
-ist befugt, das Eingreifen der Staatsanwaltschaft gegen
+2
+Sie ist befugt, das Eingreifen der Staatsanwaltschaft gegen
 widerrechtliche Veräusserungen (Art. 24) zu verlangen.
-
-15
-
-Kulturgüterschutz – G
-
-482.1
+1) Heute: Bau- und Raumplanungsamt.
 
 8. KAPITEL
 Rechtsmittel
@@ -695,13 +731,22 @@ Einsprache und Beschwerde
 1 Gegen die Verfügungen der Direktion über die Gewährung einer
 finanziellen Unterstützung kann innert dreissig Tagen bei der Direktion
 Einsprache erhoben werden.
-2 Gegen die Einspracheentscheide und die übrigen Entscheide der
+
+16
+
+Kulturgüterschutz – G
+
+482.1
+
+2
+
+Gegen die Einspracheentscheide und die übrigen Entscheide der
 Direktion kann Beschwerde gemäss dem Gesetz über die
 Verwaltungsrechtspflege erhoben werden.
-3 Die Rechtsmittel gegen Entscheide im Bereich des Kulturgüterschutzes,
-die im Rahmen von Raumplanungs- und Baumassnahmen getroffen
-werden, werden durch die Spezialgesetzgebung geregelt. Die Artikel 61
-und 62 sind jedoch anwendbar.
+3 Die Direktion ist befugt, gegen Entscheide der Oberamtspersonen und der
+Gemeinden betreffend Kulturgüterschutz, die in Anwendung des
+Raumplanungs- und Baugesetzes getroffen wurden, Beschwerde zu
+erheben.
 Art. 60
 
 Legitimation
@@ -722,13 +767,6 @@ bezweckt, ist berechtigt, gegen Entscheide im Bereich des
 Kulturgüterschutzes, die Objekte aus seinem üblichen Tätigkeitsgebiet
 betreffen, Einsprache oder Beschwerde zu erheben, sofern er zur Zeit der
 Geltendmachung seiner Rechte seit mindestens fünf Jahren besteht.
-
-16
-
-Kulturgüterschutz – G
-
-482.1
-
 9. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 63
@@ -742,6 +780,12 @@ Art. 64
 b) Gesetz über die Kantonssteuern
 Das Gesetz vom 7. Juli 1972 über die Kantonssteuern wird wie folgt
 ergänzt:
+17
+
+Kulturgüterschutz – G
+
+482.1
+
 ...
 Art. 65
 c) Raumplanungs- und Baugesetz
@@ -769,18 +813,10 @@ Gegenstand einer besonderen Schutzmassnahme im Sinne des
 Raumplanungs- und Baugesetzes waren, gelten jetzt, in den durch den
 Ortsplan und seine Vorschriften oder durch die Schutzmassnahme
 festgelegten Grenzen, als geschützt im Sinne des vorliegenden Gesetzes.
-17
-
-Kulturgüterschutz – G
-
-482.1
-
 2 Der Absatz 1 ist auf Kulturgüter anwendbar, die in ein Inventar im Sinne
-
 des alten Rechts aufgenommen sind, wenn ein Nutzungsplan oder das
 dazugehörende Reglement auf das Inventar verweist und der Verweis in
 den öffentlich aufgelegten Akten enthalten war.
-
 Art. 69
 c) Inventar
 1 Die in das Inventar im Sinne des alten Rechts aufgenommenen
@@ -789,12 +825,16 @@ bleibt vorbehalten.
 2 Diejenigen dieser Kulturgüter, deren Aufnahme in das Inventar dem
 Eigentümer mitgeteilt worden ist, unterstehen zudem Artikel 195 Abs. 2
 des Raumplanungs- und Baugesetzes.
+
+18
+
+Kulturgüterschutz – G
+
+482.1
+
 Art. 70
-
 d) Dienstbarkeit (Art. 313 Abs. 2 EGZGB)
-
 1 Kulturgüter, die mit einer Dienstbarkeit im Sinne von Artikel 313 Abs. 2
-
 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch belastet
 worden sind, gelten jetzt als geschützt im Sinne des vorliegenden Gesetzes.
 2 Der Staatsrat kann auf dem Reglementsweg oder von Fall zu Fall die
@@ -815,4 +855,4 @@ bestimmt den Zeitpunkt des Inkrafttretens. 1)
 dessen Inkrafttreten auf den 1. Januar 1995 festgesetzt ist (StRB 17.3.1992 mit
 der Änderung gemäss Beschluss vom 22.2.1994).
 
-18
+19

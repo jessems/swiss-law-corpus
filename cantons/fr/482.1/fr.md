@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27466/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/27469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -255,7 +255,18 @@ conserver l’objet.
 les conditions de conservation et sur la mise en valeur de l’objet.
 3 Si le propriétaire, la commune ou la Direction le demandent, les mesures
 de protection sont mentionnées au registre foncier.
-4 Sont en outre réservés les autres effets prévus par la législation sur
+4 La transformation d’un bien culturel immeuble protégé ne peut être
+autorisée que si elle ne porte pas atteinte à son caractère ou à celui du site.
+5 Le déplacement ou la démolition d’un bien culturel immeuble protégé ne
+peut être autorisé que si des intérêts prépondérants le justifient. Il en va de
+même d’une transformation qui porte atteinte à son caractère.
+6
+
+Dans un site archéologique protégé, aucune intervention soumise à
+l’obligation de permis de construire, au sens de la législation sur
+l’aménagement du territoire et les constructions, ne peut se faire sans
+l’autorisation de la Direction.
+7 Sont en outre réservés les autres effets prévus par la législation sur
 l’aménagement du territoire et les constructions.
 Art. 24
 
@@ -271,8 +282,6 @@ maintien dans le canton n’est pas assurée, si l’objet est étroitement lié
 l’histoire et à l’identité de son propriétaire ou si, pour d’autres motifs,
 l’aliénation apparaît contraire à la protection des biens culturels.
 3 L’autorisation peut être assortie de conditions ou de charges.
-4 L’aliénation non autorisée est nulle. Le Ministère public fait constater la
-nullité et veille à la réintégration des objets aliénés.
 
 6
 
@@ -280,6 +289,9 @@ Protection des biens culturels – L
 
 482.1
 
+4 L’aliénation non autorisée est nulle. Le Ministère public fait constater la
+
+nullité et veille à la réintégration des objets aliénés.
 SECTION 2
 Acquisition de biens culturels par la collectivité publique
 Art. 25
@@ -319,18 +331,19 @@ b) l’aménagement ou la construction d’abris pour la protection de biens
 culturels en cas de conflit armé et de crise.
 3 La commune peut exercer son droit en premier.
 4 La loi sur l’expropriation est applicable.
-Art. 28
 
-Dépôt obligatoire des imprimés et enregistrements
-a) Objets soumis
-1 Tout imprimé ou enregistrement destiné au public, quel qu’en soit le
-support ou le mode de reproduction, dont l’éditeur, l’imprimeur, le
 7
 
 Protection des biens culturels – L
 
 482.1
 
+Art. 28
+
+Dépôt obligatoire des imprimés et enregistrements
+a) Objets soumis
+1 Tout imprimé ou enregistrement destiné au public, quel qu’en soit le
+support ou le mode de reproduction, dont l’éditeur, l’imprimeur, le
 producteur ou l’auteur est établi ou domicilié dans le canton, doit être
 remis gratuitement à la Bibliothèque cantonale et universitaire.
 2 Cependant, les imprimés ou enregistrements dont le prix de l’unité est
@@ -365,16 +378,15 @@ Art. 32
 Devoirs des propriétaires et des possesseurs
 Le propriétaire et le possesseur d’un bien culturel, au sens de la loi
 fédérale sur la protection des biens culturels en cas de conflit armé, ont le
-devoir de prendre ou de permettre des mesures en vue d’en assurer la
-protection en cas de conflit armé et de crise conformément aux
-dispositions y relatives.
-
 8
 
 Protection des biens culturels – L
 
 482.1
 
+devoir de prendre ou de permettre des mesures en vue d’en assurer la
+protection en cas de conflit armé et de crise conformément aux
+dispositions y relatives.
 Art. 33
 Tâches de l’Etat
 L’Etat assume les tâches suivantes :
@@ -409,15 +421,15 @@ Mesures provisoires
 d’exportation, qu’il paraît devoir être protégé et qu’il ne l’est pas encore
 ou que les mesures prises se révèlent insuffisantes, la Direction prend les
 mesures provisoires nécessaires telles que :
-a) l’examen préalable de l’objet ;
-b) l’interdiction de modifier ou de détruire l’objet, malgré, le cas échéant,
-l’octroi préalable d’un permis de construire ou de démolir ;
 9
 
 Protection des biens culturels – L
 
 482.1
 
+a) l’examen préalable de l’objet ;
+b) l’interdiction de modifier ou de détruire l’objet, malgré, le cas échéant,
+l’octroi préalable d’un permis de construire ou de démolir ;
 c) l’exécution de sondages ou de relevés ;
 d) l’ordre d’effectuer des travaux de consolidation ou d’entretien ;
 e) la restriction du pouvoir de disposition ;
@@ -433,11 +445,9 @@ Art. 36
 1 La commune et l’Etat peuvent confier à des tiers l’exercice, sous leur
 
 contrôle, de tâches déterminées de protection de biens culturels.
-
 2 La délégation à des tiers par décision de l’Etat est de la compétence du
 
 Conseil d’Etat.
-
 CHAPITRE IV
 Fouilles archéologiques
 Art. 37
@@ -454,9 +464,6 @@ Droit de l’Etat d’effectuer des fouilles
 1 L’Etat a le droit d’effectuer les fouilles nécessaires si des biens culturels
 enfouis sont exposés à un risque de destruction ou de disparition en raison
 de travaux ou pour un autre motif pertinent.
-2 A défaut d’un tel risque, les fouilles nécessaires ne peuvent être
-effectuées que si l’importance présumée des biens culturels enfouis le
-justifie.
 
 10
 
@@ -464,16 +471,18 @@ Protection des biens culturels – L
 
 482.1
 
-3
+2
 
-Les voisins doivent aussi, au besoin, permettre les empiétements
+A défaut d’un tel risque, les fouilles nécessaires ne peuvent être
+effectuées que si l’importance présumée des biens culturels enfouis le
+justifie.
+3 Les voisins doivent aussi, au besoin, permettre les empiétements
 nécessaires aux accès et aux fouilles.
 Art. 39
 Propriété
 Les objets archéologiques mis au jour lors de fouilles effectuées par l’Etat
 ou par des tiers deviennent la propriété de l’Etat, à l’exception de ceux qui
 sont laissés sur place pour y être conservés.
-
 Art. 40
 Indemnisation
 Le propriétaire est indemnisé pour les dégâts matériels résultant des
@@ -560,7 +569,6 @@ Inventaire des biens culturels protégés
 1 Les biens culturels protégés sont portés dans un inventaire, qui est établi
 
 par l’Etat.
-
 2 L’inventaire est tenu par les services concernés de la Direction.
 
 12
@@ -680,10 +688,31 @@ c) Attributions
 
 a) elle propose toute mesure propre à promouvoir la protection des biens
 culturels ;
-b) elle exerce les attributions qui lui sont confiées par la présente loi, par
+b) elle propose aux communes et au Conseil d’Etat les mesures de
+protection adéquates ;
+c) elle donne son avis sur les principes généraux régissant la protection
+des biens culturels ;
+d) sur requête de la Direction ou de ses services, elle donne son préavis
+sur les projets de plans d’aménagement et de travaux relatifs à des
+objets figurant à l’inventaire ;
+e) sur requête de la commune ou du Service chargé de l’aménagement du
+territoire et des constructions 1), elle donne son préavis sur des projets
+de travaux relatifs à des bâtiments présentant un intérêt esthétique ou
+historique, ainsi que sur des projets importants, à ce même titre, pour
+l’aspect général d’un site, d’une localité, d’un quartier, d’une rue ou
+d’une place, même si ces objets ne figurent pas à l’inventaire ;
+f) elle exerce les attributions qui lui sont confiées par la présente loi, par
 la réglementation d’exécution et par la législation spéciale.
 2 Elle est légitimée à requérir l’intervention du Ministère public contre les
 aliénations illicites (art. 24).
+1) Actuellement : Service des constructions et de l’aménagement.
+
+15
+
+Protection des biens culturels – L
+
+482.1
+
 CHAPITRE VIII
 Voies de droit
 Art. 59
@@ -694,17 +723,10 @@ la Direction.
 2 Les décisions sur réclamation et les autres décisions de la Direction sont
 sujettes à recours conformément au code de procédure et de juridiction
 administrative.
-3 Les voies de droit contre les décisions relatives à la protection des biens
-culturels prises dans le cadre de l’aménagement du territoire et des
-constructions sont réglées par la législation spéciale. Toutefois, les articles
-61 et 62 sont applicables.
-
-15
-
-Protection des biens culturels – L
-
-482.1
-
+3 La Direction a qualité pour recourir contre les décisions des préfets et des
+communes prises en application de la législation sur l’aménagement du
+territoire et les constructions, relativement à la protection des biens
+culturels.
 Art. 60
 
 Qualité pour agir
@@ -725,6 +747,13 @@ contre les décisions relatives à la protection des biens culturels qui
 touchent des objets entrant dans la sphère de ses activités ordinaires, pour
 autant qu’elle existe depuis au moins cinq ans au moment où elle fait
 valoir ses droits.
+
+16
+
+Protection des biens culturels – L
+
+482.1
+
 CHAPITRE IX
 Dispositions transitoires et finales
 Art. 63
@@ -744,13 +773,6 @@ c) Loi sur l’aménagement du territoire et les constructions
 La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
 est modifiée comme il suit :
 ...
-
-16
-
-Protection des biens culturels – L
-
-482.1
-
 Art. 66
 Abrogation
 La loi du 8 février 1974 sur le dépôt obligatoire des imprimés et des
@@ -774,6 +796,13 @@ b) Mesures d’aménagement
 qui ont fait l’objet d’une mesure particulière de protection au sens de la loi
 sur l’aménagement du territoire et les constructions sont désormais
 considérés comme mis sous protection, au sens de la présente loi, dans les
+
+17
+
+Protection des biens culturels – L
+
+482.1
+
 limites déterminées par le plan d’aménagement local et sa réglementation
 ou par la mesure de protection.
 2 L’alinéa 1 est applicable aux biens culturels figurant dans un inventaire
@@ -801,12 +830,6 @@ d) Servitude (art. 313 al. 2 LACCS)
 considérés comme mis sous protection au sens de la présente loi.
 2 Le Conseil d’Etat peut déterminer, par voie réglementaire ou de cas en
 cas, les effets complémentaires de la mise sous protection.
-17
-
-Protection des biens culturels – L
-
-482.1
-
 Art. 71
 e) Autorisation d’aliéner (art. 314 LACCS)
 Les biens culturels meubles d’une personne morale de droit public au sens
