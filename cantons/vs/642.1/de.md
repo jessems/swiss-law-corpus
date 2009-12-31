@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97492/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/97494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "pdf"
 ---
@@ -570,15 +570,14 @@ verrechnet worden sind.
 3
 Die Absätze 1 und 2 gelten auch bei der Verlegung des steuerrechtlichen
 Wohnsitzes oder des Geschäftsortes innerhalb der Schweiz.
-Art. 283,10 4. Bei Vermögensbesitz
+Art. 283,10,20 4. Bei Vermögensbesitz
 1
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch
 Dritte und die weder rückforderbaren noch anrechenbaren ausländischen
 Quellensteuern abgezogen werden.
 2
-Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die
-Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen
-werden.
+Bei Liegenschaften im Privatvermögen können die für ihren Unterhalt notwendigen Kosten, die Kosten für die Wiederinstandstellung kürzlich erworbener Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung
+durch Dritte abgezogen werden.
 Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die
 dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten
 gleichgestellt werden können.
@@ -590,7 +589,7 @@ Behörden oder auf deren Anordnung hin vorgenommen hat, soweit diese Arbeiten ni
 Der Steuerpflichtige kann für Grundstücke des Privatvermögens anstelle der
 tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der
 Staatsrat regelt diesen Pauschalabzug.
-Art. 293,5,10,16,18 5. Allgemeine Abzüge
+Art. 293,5,10,16,18,20 5. Allgemeine Abzüge
 1
 Von den Einkünften werden abgezogen:
 a) die privaten Schuldzinsen im Umfang der nach den Artikeln 16, 33d und
@@ -601,10 +600,9 @@ getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil f�
 Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 d) die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien
 und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenenund Invalidenversicherung und aus den Familienzulagekassen sowie die
-Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenver-
 
 642.1
-- 14 sicherung und für die obligatorische Unfallversicherung;
+- 14 Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und für die obligatorische Unfallversicherung;
 e) die von Arbeitnehmern und Selbständigerwerbenden nach Gesetz, Statut
 oder Reglement geleisteten Einlagen, Prämien und Beiträge zum Erwerb
 von Ansprüchen aus Einrichtungen der beruflichen Vorsorge;
@@ -619,7 +617,7 @@ die der Steuerpflichtige den Abzug gemäss Artikel 31 Absatz 1 Buchstabe b gelte
 Der Grosse Rat kann diesen Abzug bis zu 30 Prozent erhöhen.
 h) aufgehoben;
 i) die freiwilligen Zuwendungen an juristische Personen, die im Hinblick auf
-öffentliche oder auf ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind, bis zu 10% des Reineinkommens;
+öffentliche oder auf ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind, bis zu 20 Prozent des Reineinkommens;
 j) die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm
 unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt
 und diese zwei Prozent des steuerbaren Einkommens, vermindert um die in
@@ -641,19 +639,22 @@ b) die Ausbildungskosten;
 c) die Aufwendungen für Schuldentilgung;
 d) die Aufwendung für die Anschaffung, Herstellung oder Wertvermehrung
 von Vermögensgegenständen;
-e) Einkommens-, Grundstückgewinn- und Vermögenssteuern von Bund, Kantonen und Gemeinden und gleichartige ausländische Steuern.
 
 642.1
-- 15 Art. 313,5,10,11
-IV. Steuerfreie Beträge
+- 15 e) Einkommens-, Grundstückgewinn- und Vermögenssteuern von Bund, Kantonen und Gemeinden und gleichartige ausländische Steuern.
+Art. 313,5,10,11, 20 IV. Steuerfreie Beträge
 1
 Vom Reineinkommen werden abgezogen:
 a) aufgehoben;
 b) für jedes minderjährige oder in der beruflichen Ausbildung oder im Studium stehende Kind, für dessen Unterhalt der Steuerpflichtige aufkommt:
-– Fr. 4000.– bis zum sechsten Altersjahr,
-– Fr. 5000.– vom sechsten bis zum 16. Altersjahr,
-– Fr. 6000.– ab dem 16. Altersjahr;
-Der Grosse Rat kann diesen Abzug bis zu 30% erhöhen;
+– Fr. 7'510.– bis zum sechsten Altersjahr,
+– Fr. 8'560.– vom sechsten bis zum 16. Altersjahr,
+– Fr. 11'410.– ab dem 16. Altersjahr;
+Hat der Steuerpflichtige drei und mehr Kinder, wird ab dem dritten Kind
+für jedes Kind ein zusätzlicher Abzug von Fr. 1'200.- gewährt.
+Diese Abzüge werden um den Betrag der Geburts- und Adoptionszulagen
+erhöht.
+Der Grosse Rat kann diesen Abzug bis zu 30 Prozent erhöhen;
 c) für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren
 Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzuges beträgt
 Fr. 1250.–. Der Abzug kann nicht beansprucht werden für die Ehefrau und
@@ -661,8 +662,8 @@ für Kinder, für die dem Steuerpflichtigen ein Abzug nach Buchstabe b gewährt 
 d) für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und
 beide einer Erwerbstätigkeit nachgehen oder, wenn einer der Ehegatten
 dauernd invalid ist, und für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene oder ledige Steuerpflichtige, die einer Erwerbstätigkeit nachgehen oder dauernd invalid sind, die tatsächlichen, üblicherweise anfallenden Kosten, die für die Betreuung durch Drittpersonen
-von Kindern bis zum Eintritt in die obligatorische Schulpflicht oder bei invaliden Kindern bis zum 16. Altersjahr anfallen, höchstens Fr. 2000.- pro
-Kind bis zu einem Reineinkommen von Fr. 70 000.-;
+von Kindern oder bei invaliden Kindern bis zum 16. Altersjahr anfallen,
+höchstens 4'000 Franken pro Kind;
 e) vom Einkommen von Lehrlingen und Studenten Fr. 5000.-.
 f) für AHV- oder IV-Rentner und Rentnerinnen, die sich in einem anerkannten Pflege- oder Krankenheim aufhalten, wird das steuerbare Einkommen
 auf Null festgesetzt, sofern
@@ -670,7 +671,11 @@ auf Null festgesetzt, sofern
 Ergänzungs leistungen nach Abzug der Heimkosten nur noch die vom
 Staatsrat festgesetzte freie Quote zur Bestreitung der persönlichen Auslagen übrig bleibt und
 – die steuerpflichtige Person über kein steuerbares Vermögen verfügt;
-g) für jeden Schüler der Orientierungs- und Mittelschulstufe pro Jahr maximal Fr. 5000.- der effektiven Kosten für Internat oder Gastfamilie.
+g) für jeden Schüler der Orientierungs- und Mittelschulstufe pro Jahr maximal Fr. 5000.- der effektiven Kosten für Internat oder Gastfamilie;
+h) für jedes Kind, das eine tertiäre Bildung geniesst und dauerhaft ausserhalb
+des elterlichen Wohnsitzes logieren muss, 5'000 Franken pro Jahr maximal. Der Abzug wird nicht gewährt, wenn das Kind eine gleichwertige
+Ausbildung an einer Bildungsanstalt mit Sitz im Kanton Wallis absolvieren
+kann.
 2
 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode
 (Art. 61) oder der Steuerpflicht festgesetzt.
@@ -678,7 +683,11 @@ Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden
 die Sozialabzüge anteilsmässig gewährt. Für die Satzbestimmung werden sie
 voll angerechnet.
-Art. 31a16
+
+642.1
+- 16 16
+
+Art. 31a
 V. Kinderabzug auf die Einkommenssteuer
 Für jedes minderjährige oder in der beruflichen Ausbildung oder im Studium
 stehende Kind, für dessen Unterhalt der Steuerpflichtige aufkommt, wird von
@@ -689,9 +698,7 @@ anwendbar.
 Art. 323,5,10,13,16 VI. Steuerberechnung 1. Steuersätze
 1
 Die Steuer vom Einkommen für ein Steuerjahr beträgt:
-
-642.1
-- 16 Klassen
+Klassen
 Steuersatz% Steuerbetrag
 500 bis
 6 300
@@ -795,7 +802,10 @@ deren Unterhalt zur Hauptsache bestreiten, ermässigt sich die Steuer um
 35 Prozent, jedoch mindestens um Fr. 600.– und höchstens um
 Fr. 4’500.–. Der Grosse Rat kann diese Ermässigung auf maximal Fr.
 6000.– anheben.
-b) Unter Vorbehalt des nachfolgenden Buchstabens wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von Fr. 10 200.– gewährt. Dieser Abzug nimmt um jeweils Fr. 850.– für jede weiteren angebrochenen Fr. 1700.– ab, welche das steuerbare Nettoeinkommen von
+b) Unter Vorbehalt des nachfolgenden Buchstabens wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von Fr. 10 200.– gewährt. Dieser Abzug nimmt um jeweils Fr. 850.– für jede weiteren an-
+
+642.1
+- 17 gebrochenen Fr. 1700.– ab, welche das steuerbare Nettoeinkommen von
 Fr. 10 200.– übersteigen. Der Abzug entfällt, sobald das steuerbare Nettoeinkommen Fr. 28 900.- überschreitet.
 c) Die unter den Buchstaben a und b vorgesehenen Abzüge werden nicht
 gewährt an Personen, die in freier Gemeinschaft zusammenleben.
@@ -804,9 +814,7 @@ Jedesmal, wenn der Index der Konsumentenpreise um 10 Prozent steigt,
 werden die obigen Ansätze automatisch auf um 10 Prozent höhere Einkommen anwendbar. Wenn es die finanzielle Situation des Kantons verlangt, kann
 der Grosse Rat beschliessen, die Auswirkungen der kalten Progression nicht
 oder nur teilweise auszumerzen.
-
-642.1
-- 17 Die Anpassung erfolgt erstmals für die Veranlagungsperiode 1989-1990, sofern der Index der Konsumentenpreise seit dem 1. Januar 1987 um 10 Prozent
+Die Anpassung erfolgt erstmals für die Veranlagungsperiode 1989-1990, sofern der Index der Konsumentenpreise seit dem 1. Januar 1987 um 10 Prozent
 gestiegen ist. Massgebend ist der Index zu Beginn einer Einschätzungsperiode. Die Veränderung des Indexes, die früher nicht berücksichtigt wurde, wird
 ebenfalls in Betracht gezogen. Das umgekehrte Verfahren kann bei sinkendem
 Index angewandt werden, wobei die Steuerbelastung gemäss Absatz 1 als
@@ -842,7 +850,10 @@ oder eine Bestätigung über den Steuerabzug aus. Sie überweist der zuständige
 5
 Das Recht auf eine Bezugsprovision nach Artikel 108a Absatz 4 wird auf die
 zuständige AHV-Ausgleichskasse übertragen.
-6
+
+642.1
+- 18 6
+
 Der Staatsrat regelt die Einzelheiten unter Berücksichtigung von Artikel
 108a.
 Art. 33b18
@@ -854,9 +865,7 @@ Nachteile, werden diese für sich allein besteuert. Sie unterliegen stets einer
 vollen Jahressteuer. Die Steuer wird zum Satz berechnet, der anwendbar wäre,
 wenn wiederkehrende Leistungen ausgerichtet würden, auf jeden Fall kommt
 der Mindestansatz zur Anwendung, höchstens aber der Maximalsatz von
-
-642.1
-- 18 4 Prozent. Ist gemäss Artikel 18 nur ein Teil der Kapitalabfindung oder Ersatzleistung steuerbar, so ist für die Berechnung der wiederkehrenden Leistungen dieser Teil massgebend. Die Sozialabzüge gemäss den Artikeln 31 und
+4 Prozent. Ist gemäss Artikel 18 nur ein Teil der Kapitalabfindung oder Ersatzleistung steuerbar, so ist für die Berechnung der wiederkehrenden Leistungen dieser Teil massgebend. Die Sozialabzüge gemäss den Artikeln 31 und
 32 sind nicht zulässig.
 2
 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr
@@ -885,6 +894,9 @@ Art. 33d18
 Erträge aus Beteiligungen
 Für Einkünfte aus Beteiligungen an Kapitalgesellschaften oder Genossenschaften mit Sitz in der Schweiz wird der für das steuerbare Gesamteinkommen massgebliche Steuersatz um 50 Prozent reduziert, sofern die Beteiligungsquote mindestens 10 Prozent des Grund- oder Stammkapitals beträgt.
 
+642.1
+- 19 -
+
 3. Kapitel: Beteiligungsgewinnsteuer
 Art. 34 bis 433
 
@@ -896,9 +908,7 @@ Art. 443,10 I. Gegenstand der Steuer
 Der Grundstückgewinnsteuer unterliegen Gewinne, die sich bei Veräusserung eines Grundstückes des Privatvermögens oder eines land- oder forstwirtschaftlichen Grundstückes sowie von Anteilen daran ergeben.
 2
 Bei gleichzeitiger oder aufeinanderfolgender Veräusserung mehrerer Grundstücke, die eine wirtschaftliche Einheit bilden, wird der Gesamtgewinn für die
-
-642.1
-- 19 für die Berechnung der Steuer dieser Veräusserungen in Betracht gezogen.
+Berechnung der Steuer dieser Veräusserungen in Betracht gezogen.
 Art. 45
 II. Veräusserung: 1. Steuerbegründete Veräusserungen
 1
@@ -926,7 +936,12 @@ Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstückes oder zur
 Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird;
 e) Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung), soweit der dabei erzielte Erlös innert angemessener Frist zum Erwerb oder zum Bau einer
 gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
-Art. 4710 III. Steuersubjekt
+
+642.1
+- 20 10
+
+Art. 47
+III. Steuersubjekt
 1
 Steuerpflichtig ist der Veräusserer.
 2
@@ -940,9 +955,7 @@ und den Anlagekosten (Erwerbspreis zuzüglich Aufwendungen oder Ersatzwert).
 2
 Bei Veräusserung nach Steueraufschub gemäss Artikel 46, Buchstaben a bis
 c wird für die Berechnung der Anlagekosten auf die letzte steuerbegründende
-
-642.1
-- 20 Veräusserung abgestellt.
+Veräusserung abgestellt.
 3
 Bei Veräusserung nach Steueraufschub gemäss Artikel 46, Buchstaben d bis
 e gelten als Anlage kosten die um den aufgeschobenen steuerbaren Gewinn
@@ -954,7 +967,7 @@ sind.
 Art. 49
 2. Veräusserungserlös
 1
-Als Erlös gelten alle Leistungen des Erwerbers.
+Als Erlös ge lten alle Leistungen des Erwerbers.
 2
 Bei Überführung von Grundstücken, von Anteilen an solchen sowie von
 diesen gleichgestellten Vermögensobjekten aus dem Privatvermögen in das
@@ -984,7 +997,9 @@ worden sind, und der Wert eigener Arbeit, der nicht als Einkommen versteuert
 worden ist, können nicht geltend gemacht werden.
 3
 Versicherungsleistungen sowie Beiträge von Bund, Kanton oder Gemeinde,
-für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, werden
+
+642.1
+- 21 für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, werden
 von den Anlagekosten abgerechnet.
 Art. 5210,13 V. Steuerberechnung
 1
@@ -994,9 +1009,7 @@ a) 12 Prozent für die Gewinne bis zu Fr. 50 000.-;
 24 Prozent für die Gewinne über Fr. 100 001.-.
 b) Hatte die steuerpflichtige Person das veräusserte Grundstück während
 mindestens sechs Jahren zu Eigentum, so ermässigt sich die Steuer pro Jahr
-
-642.1
-- 21 um jeweils 4 Prozent ab dem sechsten Jahr.
+um jeweils 4 Prozent ab dem sechsten Jahr.
 Nach 25 Jahren gelten nachfolgende Sätze:
 1 Prozent für die Gewinne bis zu Fr. 50 000.-;
 2 Prozent für die Gewinne von Fr. 50 001.- bis Fr. 100 000.-;
@@ -1053,7 +1066,9 @@ Zum steuerbaren Vermögen gehören die gesamten unbeweglichen und beweglichen Ak
 2
 Das Vermögen wird unter Vorbehalt der nachfolgenden Bestimmungen zum
 Verkehrswert bewertet.
-Art. 5410 Grundstücke
+
+642.1
+- 22 Art. 5410 Grundstücke
 1
 Zum unbeweglichen Vermögen gehören namentlich:
 a) Grundstücke im Sinne von Artikel 655 ZGB unter Einschluss der Bestandteile (Art. 642 ZGB) und der mit ihnen verbundenen Nutzungsrechte,
@@ -1063,9 +1078,7 @@ c) Bauten, die aufgrund eines im Grundbuch eingetragenen unselbständigen
 Baurechts auf fremdem Boden errichtet worden sind;
 d) im Grundbuch eingetragene Personaldienstbarkeiten;
 e) Strom- und Gasleitungen sowie ähnliche andere Anlagen;
-
-642.1
-- 22 f) Wasserkräfte, die aufgrund einer Konzession ausgebeutet werden;
+f) Wasserkräfte, die aufgrund einer Konzession ausgebeutet werden;
 g) andere Konzessionen und Werke, namentlich Tunnel und Autobahnraststätten.
 2
 Aufgehoben.
@@ -1077,7 +1090,7 @@ Land- und forstwirtschaftliche Grundstücke werden zum Ertragswert bewertet.
 3
 Die Schatzungsrichtlinien, die Organisation und das Verfahren (allgemeine
 Revision, Nachführungen) werden vom Staatsrat mittels Verordnung festgelegt. Diese unterliegt der Genehmigung durch den Grossen Rat.
-Art. 5610,18 Bewertung des beweglichen Vermögens
+Art. 5610,18,20 Bewertung des beweglichen Vermögens
 1
 Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen
 der steuerpflichtigen Person gehören, werden zu dem für die Einkommenssteuer massgeblichen Wert bewertet.
@@ -1087,11 +1100,14 @@ durchschnittliche Kurswert im letzten Monat der Steuerperiode als Verkehrs3wert.
 Wertpapiere ohne regelmässige Kursnotierung werden auf der Basis des
 Substanz- und Ertragswertes bewertet. Das Unternehmerrisiko ist bei der Berechnung zu berücksichtigen.
 4
+Für qualifizierte Beteiligungen im Sinne von Artikel 33d wird der gemäss
+Absatz 2 und 3 bestimmte Wert auf 60 Prozent festgesetzt.
+5
 Die Viehhabe ist zum Einheitswert (Mittel des Verkehrs- und Nutzwertes)
 nach Anhören der Walliser Landwirtschaftskammer zu besteuern.
-5
-Lebensversicherungen werden zu ihrem Rückkaufswert besteuert. Die rückkaufsfähigen Rentenversicherungen sind den Lebensversicherungen gleichgestellt, solange der Bezug der Rente aufge schoben ist.
 6
+Lebensversicherungen werden zu ihrem Rückkaufswert besteuert. Die rückkaufsfähigen Rentenversicherungen sind den Lebensversicherungen gleichgestellt, solange der Bezug der Rente aufgeschoben ist.
+7
 Bei der Bewertung bestrittener und gefährdeter Forderungen und Rechte ist
 dem Grad der Verlustwahrscheinlichkeit angemessen Rechnung zu tragen.
 Art. 5710 4. Fahrnis
@@ -1099,7 +1115,10 @@ Art. 5710 4. Fahrnis
 Fahrnis, die zum Geschäftsvermögen gehört, wird zu dem für die Einkommenssteuer massgebenden Wert besteuert.
 2
 Aufgehoben.
-3
+
+642.1
+- 23 3
+
 Die Art und Weise der Berechnung des Verkehrswertes wird für bewegliches
 Vermögen im Reglement bestimmt.
 Art. 58
@@ -1114,9 +1133,7 @@ und nicht der Erfüllung familienrechtlicher Pflichten dient.
 Art. 5916 IV. Steuerberechnung - 1. Steuerabzüge
 1
 Für die Steuerberechnung werden vom Reinvermögen abgezogen:
-
-642.1
-- 23 a) für Ledige, Verwitwete und Geschiedene ohne Kinderlasten: Fr. 30 000.–
+a) für Ledige, Verwitwete und Geschiedene ohne Kinderlasten: Fr. 30 000.–
 b) für Ehepaare sowie für Verwitwete und Geschiedene
 mit Kinderlasten:
 Fr. 60 000.–.
@@ -1221,7 +1238,10 @@ Steuersatz ‰ Steuer
 2 001 000 und mehr
 3,0
 2
-Restbeträge von weniger als Fr. 1000.– fallen für die Festsetzung des steuerbaren Vermögens ausser Betracht.
+Restbeträge von weniger als Fr. 1000.– fallen für die Festsetzung des steuer-
+
+642.1
+- 24 baren Vermögens ausser Betracht.
 Absätze 3 und 4: aufgehoben.
 
 6. Kapitel: Zeitliche Bemessung
@@ -1236,10 +1256,7 @@ Massgeblich für die Bemessung des steuerbaren Einkommens sind die in der
 Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch wenn die
 Steuerpflicht nur während eines Teils der Steuerperiode bestanden hat.
 4
-Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regel-
-
-642.1
-- 24 mässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende
+Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende
 Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf zwölf Monate umgerechneten Einkommen zusammengezählt. Artikel 33 bleibt vorbehalten.
 Art. 6211 Bemessung des Einkommens (Selbständigerwerbende)
 1
@@ -1264,7 +1281,10 @@ Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umf
 Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 Art. 6311 Obliegenheiten (Selbständigerwerbende)
 1
-Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode einen Geschäftsabschluss erstellen, dies unter Vorbehalt einer unterschiedlichen Praxis zur direkten Bundessteuer.
+Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerpe-
+
+642.1
+- 25 riode einen Geschäftsabschluss erstellen, dies unter Vorbehalt einer unterschiedlichen Praxis zur direkten Bundessteuer.
 2
 Ein Geschäftsabschluss ist einzureichen, wenn die Steuerpflicht kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt, in jedem Fall aber bei Aufgabe der selbständigen Erwerbstätigkeit. Wird bei Fortführung der bisherigen
 Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit Geschäftsvermögen in Privatvermögen, ausländische Betriebe oder Betriebsstätten überführt, genügt die Einreichung eines Zwischenabschlusses (Art. 14
@@ -1274,9 +1294,7 @@ Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht oder der Aufgabe
 der selbständigen Erwerbstätigkeit unterliegen alle davon betroffenen, bisher
 unversteuert gebliebenen stillen Reserven gesamthaft einer vollen Jahressteuer
 zu dem Satz, der sich für diese Einkünfte allein ergibt. Auf die so errechnete
-
-642.1
-- 25 Steuer wird ein Abschlag von 50 Prozent gewährt. Artikel 29 Absatz 2, Artikel 31, Artikel 32 Absatz 3 und Artikel 178 Absatz 3 sind bei der Ermittlung
+Steuer wird ein Abschlag von 50 Prozent gewährt. Artikel 29 Absatz 2, Artikel 31, Artikel 32 Absatz 3 und Artikel 178 Absatz 3 sind bei der Ermittlung
 des Steuerbetrages nicht anwendbar. Diese Einkünfte werden bei der Ermittlung der Hauptveranlagung nicht berücksichtigt. Die Steuer wird in dem Steuerjahr erhoben, in dem die Einkünfte zugeflossen sind.
 4
 Die Liquidationsgewinne unterliegen stets einer Jahressteuer nach Absatz 3.
@@ -1307,9 +1325,14 @@ Kanton als demjenigen des steuerrechtlichen Wohnsitzes besteht für die gesamte 
 oder aufgehoben wird. In diesem Falle wird der Wert der Vermögensobjekte
 im Verhältnis zur Dauer dieser Zugehörigkeit vermindert. Im Übrigen werden
 das Einkommen und das Vermögen zwischen den beteiligten Kantonen in
-sinngemässer Anwendung der Grundsätze des Bundesrechts über das Verbot
+sinnge mässer Anwendung der Grundsätze des Bundesrechts über das Verbot
 der interkantonalen Doppelbesteuerung ausgeschieden.
-Art. 6611 Bemessung des Vermögens
+
+642.1
+- 26 11
+
+Art. 66
+Bemessung des Vermögens
 1
 Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der Steuerperiode oder der Steuerpflicht.
 2
@@ -1324,9 +1347,7 @@ es anfällt.
 4
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so wird
 der diesem Zeitraum entsprechende Betrag erhoben. Artikel 65 Absatz 2
-
-642.1
-- 26 bleibt vorbehalten.
+bleibt vorbehalten.
 Art. 67 bis 7011
 Aufgehoben.
 Art. 713 Veranlagung der Grundstückgewinne
@@ -1357,7 +1378,9 @@ Verwaltung haben, sind kraft wirtschaftlicher Zugehörigkeit steuerpflichtig,
 wenn sie:
 a) im Kanton Betriebsstätten unterhalten;
 b) an geschäftlichen Betrieben im Kanton beteiligt sind;
-c) an im Kanton gelegenen Grundstücken Eigentum oder dingliche oder diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte haben.
+
+642.1
+- 27 c) an im Kanton gelegenen Grundstücken Eigentum oder dingliche oder diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte haben.
 2
 Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind
 ausserdem steuerpflichtig, soweit sie:
@@ -1367,9 +1390,7 @@ c) mit im Kanton gelegenen Grundstücken handeln oder solche vermitteln.
 3
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens ganz oder teilweise ausgeübt wird. Betriebsstätten
 sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten,
-
-642.1
-- 27 Verkaufsstellen, ständige Vertretungen, Baustellen, Bergwerke und andere
+Verkaufsstellen, ständige Vertretungen, Baustellen, Bergwerke und andere
 Stätten der Ausbeutung von Bodenschätzen.
 Art. 7510 3. Umfang der Steuerpflicht
 1
@@ -1404,7 +1425,12 @@ Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland entrichten
 die Steuern für Betriebsstätten und für Grundstücke im Kanton mindestens zu
 dem Steuersatz, der dem im Kanton erzielten Gewinn und dem im Kanton
 gelegenen Kapital entspricht.
-Art. 7710,11,13 III. Beginn, Wechsel und Ende der Steuerpflicht
+
+642.1
+- 28 10,11,13
+
+Art. 77
+III. Beginn, Wechsel und Ende der Steuerpflicht
 1
 Die Steuerpflicht beginnt mit der Gründung, mit der Verlegung des Sitzes
 oder der tatsächlichen Verwaltung in den Kanton, mit dem Erwerb von im
@@ -1418,10 +1444,7 @@ Veranlagungsbehörde ist diejenige des Kantons des Sitzes oder der tatsächliche
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit im Sinne von
 Artikel 74 in einem anderen Kanton als demjenigen des Sitzes oder der tatsächlichen Verwaltung besteht für die gesamte Steuerperiode, auch wenn sie
 während der Steuerperiode begründet, verändert oder aufgehoben wird.
-
-642.1
-- 28 4
-
+4
 Der Gewinn und das Kapital werden zwischen den beteiligten Kantonen in
 sinngemässer Anwendung der Grundsätze des Bundesrechts über das Verbot
 der interkantonalen Doppelbesteuerung ausgeschieden.
@@ -1454,7 +1477,9 @@ a) der Bund und seine Anstalten nach Massgabe des Bundesrechtes;
 b) der Kanton und seine Anstalten, soweit sie nach Massgabe des kantonalen
 Rechtes öffentlichen Zwecken dienen.
 Die Walliser Kantonalbank AG unterliegt der kantonalen und kommunalen
-Steuerpflicht gemäss den für die Kapitalgesellschaften geltenden Bestimmungen. Sie ist proportional zum Anteil des Kantons am Aktienkapital von
+
+642.1
+- 29 Steuerpflicht gemäss den für die Kapitalgesellschaften geltenden Bestimmungen. Sie ist proportional zum Anteil des Kantons am Aktienkapital von
 den kantonalen und kommunalen Gewinn- und Kapitalsteuern befreit;
 c) die Gemeinden, die Kirchgemeinden, die Burgerschaften und die anderen
 Gebietskörperschaften des Kantons und ihre Anstalten, insofern sie öffentlichen Zwecken dienen;
@@ -1463,9 +1488,7 @@ Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen
 der beruflichen Vorsorge dienen;
 e) inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden-, Hinterlassenenversicherungs- und Familienzulagekassen, mit Ausnahme der konzessionierten
 Versicherungsgesellschaften;
-
-642.1
-- 29 f) die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind
+f) die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind
 grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von
 wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden;
 g) die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und
@@ -1492,7 +1515,12 @@ Aufgehoben.
 Art. 80
 I. Steuerobjekt 1. Grundsatz
 Gegenstand der Steuer ist der Reingewinn.
-Art. 813,5 2. Berechnung des Reingewinnes: a) Im allgemeinen
+
+642.1
+- 30 3,5
+
+Art. 81
+2. Berechnung des Reingewinnes: a) Im allgemeinen
 1
 Der steuerbare Reingewinn setzt sich zusammen aus:
 a) dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages
@@ -1502,9 +1530,7 @@ Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig be
 die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des
 Anlagevermögens, geschäftsmässig nicht begründete Abschreibungen und
 Rückstellungen, Einlagen in die Reserven, Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
-
-642.1
-- 30 c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss
+c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss
 der Kapital-, Liquidations- und Aufwertungsgewinne, vorbehältlich Artikel
 85. Der Liquidation ist die Verlegung des Sitzes, der Verwaltung oder einer Betriebsstätte in das Ausland gleichgestellt;
 d) aufgehoben;
@@ -1537,7 +1563,9 @@ Kein steuerbarer Gewinn entsteht durch:
 a) Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich der Aufgelder und Leistungen à fonds perdu;
 b) Kapitalzuwachs aus Erbschaft, Vermächtnis und Schenkung.
 c) Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer
-Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder
+
+642.1
+- 31 Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder
 buchmässigen Aufwertungen vorgenommen werden.
 Art. 845,10,16 d) Umstrukturierungen
 1
@@ -1548,9 +1576,7 @@ a) bei der Umwandlung in eine Personenunternehmung oder in eine andere
 juristische Person;
 b) bei der Auf- oder Abspaltung einer juristischen Person, sofern ein oder
 mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach
-
-642.1
-- 31 der Spaltung bestehenden juristischen Personen einen Betrieb oder Teilbetrieb weiterführen;
+der Spaltung bestehenden juristischen Personen einen Betrieb oder Teilbetrieb weiterführen;
 c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich
 einer Umstrukturierung oder von fusionsähnlichen Zusammenschlüssen;
 d) bei der Übertragung von Beteiligungen oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder
@@ -1574,7 +1600,10 @@ Absatz 1 Buchstabe d.
 Werden im Fall einer Übertragung nach Absatz 3 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach den Artikeln 158 und 159 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im
 Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für
 die Nachsteuer solidarisch.
-5
+
+642.1
+- 32 5
+
 Über stille Reserven, die im Rahmen einer Umstrukturierung (Art. 84 Abs.
 1) oder einer Vermögensübertragung (Art. 84 Abs. 3) in eine Holding- oder
 Domizilgesellschaft überführt werden, wird steuerlich abgerechnet. Ausgenommen sind stille Reserven auf Beteiligungen (Art. 90) und auf Liegenschaften. Die stillen Reserven auf Beteiligungen werden durch Verfügung festgelegt und unterliegen der Besteuerung nach Artikel 92 Absatz 5. Die stillen
@@ -1584,9 +1613,7 @@ Absätze 4 und 7.
 Buchmässige Aufwertungen und Ausgleichsleistungen unterliegen der Besteuerung nach den allgemeinen Bestimmungen über die Ermittlung des Reingewinnes.
 7
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder Genossenschaft, deren Beteiligungsrechte der übernehmenden
-
-642.1
-- 32 Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der
+Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der
 Beteiligung, so kann dieser steuerlich nicht berücksichtigt werden; ein allfälliger Buchgewinn auf der Beteiligung ist steuerbar.
 Art. 853,10,16,18 e) Ersatzbeschaffungen
 1
@@ -1623,7 +1650,9 @@ Mitgliederbeiträge übersteigen.
 3
 Die Anlagefonds (Art. 72, Abs. 1, Bst. c) unterliegen der Gewinnsteuer für
 den Ertrag aus direktem Grundbesitz.
-Art. 883,5,11 h) Verlustverrechnung
+
+642.1
+- 33 Art. 883,5,11 h) Verlustverrechnung
 1
 Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode (Art. 105) vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinnes dieser Jahre nicht
 berücksichtigt werden konnten.
@@ -1633,9 +1662,7 @@ können auch Verluste verrechnet werden, die in früheren Geschäftsperioden
 entstanden und noch nicht mit Gewinnen verrechnet worden sind.
 3
 Die Absätze 1 und 2 gelten auch bei Verlegung des Sitzes oder der tatsächlichen Verwaltung innerhalb der Schweiz.
-
-642.1
-- 33 Art. 893,5,10,13,16 II. Steuerberechnung 1. Kapitalgesellschaften
+Art. 893,5,10,13,16 II. Steuerberechnung 1. Kapitalgesellschaften
 und Genossenschaften
 Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften wird ratenweise gemäss folgenden Ansätzen erhoben:
 a) 3 Prozent für die ersten Fr. 100 000.-;
@@ -1665,23 +1692,23 @@ nur berücksichtigt, soweit auf der gleichen Beteiligung zu Lasten des steuerbar
 im Zusammenhang steht.
 4
 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
-a) soweit der Veräusserungserlös die Gestehungskosten übersteigt. Wertberichtigungen und getätigte Abschreibungen auf den Gestehungskosten von
+
+642.1
+- 34 a) soweit der Veräusserungserlös die Gestehungskosten übersteigt. Wertberichtigungen und getätigte Abschreibungen auf den Gestehungskosten von
 Beteiligungen von mindestens 10 Prozent werden dem steuerbaren Gewinn
 zugerechnet, soweit sie nicht mehr begründet sind;
 b) wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder
 Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf
 mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der
-veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die
+veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die
+Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die
 Ermässigung für jeden folgenden Veräusserungsgewinn nur beansprucht
 werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem
-
-642.1
-- 34 Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.
+Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.
+5
 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes oder zu einer
 Kürzung der Ermässigung. Eine unge rechtfertigte Steuerersparnis liegt vor,
 wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen in kausalem Zusammenhang stehen.
-5
-
 Art. 925,10,16 3. Holdinggesellschaften
 1
 Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur
@@ -1712,16 +1739,17 @@ Juristische Personen, die im Kanton nur ihren Sitz haben und weder Einnahmen aus
 Schweiz Ware einkaufen, sind von der Entrichtung der Steuer auf den Reingewinn befreit.
 7
 Für den Besitz von Grundeigentum dieser Gesellschaften gilt Absatz 4.
-8
+
+642.1
+- 35 8
+
 Juristische Personen, die gemäss Absatz 5 besteuert werden und quellenbesteuerte Einnahmen aus Staaten erhalten, mit denen die Schweiz Staatsverträge abgeschlossen hat, entrichten, sofern sie Vergünstigungen der Doppelbesteuerungsabkommen beanspruchen wollen, auf dem Reingewinn dieser Erträge die Reingewinnsteuer nach Artikel 89.
 Art. 92a16 4. Domizilgesellschaften und gemischte Gesellschaften
 1
 Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der Schweiz
 eine Verwaltungstätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
 a) Erträge aus Beteiligungen im Sinne der Artikel 91 und 92 sowie Kapitalund Aufwertungsgewinne auf solche Beteiligungen sind steuerfrei;
-
-642.1
-- 35 b) die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert;
+b) die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert;
 c) die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der
 Verwaltungstätigkeit in der Schweiz ordentlich besteuert;
 d) der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen
@@ -1754,7 +1782,9 @@ ausserordentliche Abschreibung verrechnet werden.
 Art. 94
 1. Steuerobjekt
 Gegenstand der Kapitalsteuer ist das Eigenkapital.
-Art. 953
+
+642.1
+- 36 Art. 953
 
 2. Kapitalgesellschaften und Genossenschaften:
 a) Allgemeines
@@ -1767,10 +1797,7 @@ Als steuerbares Eigenkapital der Kapitalgesellschaften und der Genossenschaften,
 ihr Reinvermögen.
 Art. 9610 b) Verdecktes Eigenkapital
 1
-Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Teil des Fremdkapitals erhöht, dem wirtschaftlich die Be-
-
-642.1
-- 36 deutung von Eigenkapital zukommt.
+Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Teil des Fremdkapitals erhöht, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 2
 Aufgehoben.
 Art. 97
@@ -1800,10 +1827,13 @@ Der Grosse Rat kann die in Absatz 1 vorgesehenen Steuersätze um maximum 0,5 Pro
 Für die in Artikel 92 erwähnten Gesellschaften beträgt die Steuer 0,1 Promille des steuerbaren Eigenkapitals.
 Art. 100 2. Vereine, Stiftungen und übrige juristische Personen
 1
-Die Kapitalsteuer des Kantons, der Munizip algemeinden, der Burgerschaften, der Vereine, Stiftungen und übrigen juristischen Personen wird nach dem
+Die Kapitalsteuer des Kantons, der Munizipalgemeinden, der Burgerschaften, der Vereine, Stiftungen und übrigen juristischen Personen wird nach dem
 für die Vermögenssteuer der natürlichen Personen massgebenden Satz berechnet.
 2
 Eigenkapital unter 10 000 Franken wird nicht besteuert.
+
+642.1
+- 37 -
 
 4. Kapitel: Grundstücksteuer
 Art. 1013,5,16 Gegenstand
@@ -1817,14 +1847,11 @@ Der Ansatz der Grundstücksteuer beträgt 0,8 Promille.
 5. Kapitel: Mindeststeuer
 Art. 102 1. Gegenstand
 1
-Die juristischen Personen, die ein Unternehmen betreiben, haben eine Min-
-
-642.1
-- 37 deststeuer auf den Rohumsatz zu entrichten. Diese Steuer ist an Stelle der
+Die juristischen Personen, die ein Unternehmen betreiben, haben eine Mindeststeuer auf den Rohumsatz zu entrichten. Diese Steuer ist an Stelle der
 Steuer auf das Kapital und den Gewinn geschuldet (Art. 94 und 80), wenn sie
 höher ist als die zwei letzten.
 2
-Die konzessionierten Transportunternehmungen, die den Charakter von öffentlichen Diensten haben, sind der Mindeststeuer nicht unterworfen.
+Die konzessionierten Transportunt ernehmungen, die den Charakter von öffentlichen Diensten haben, sind der Mindeststeuer nicht unterworfen.
 Art. 103 2. Rohumsatz
 1
 Der Rohumsatz umfasst alle Einnahmen aus der Tätigkeit der Gesellschaft
@@ -1854,7 +1881,10 @@ Art. 10610 II. Bemessung des Reingewinns
 1
 Die Steuer vom Reingewinn wird nach dem in der Steuerperiode erzielten
 Reingewinn bemessen.
-2
+
+642.1
+- 38 2
+
 Umfasst ein Geschäftsjahr mehr oder weniger als zwölf Monate, so bestimmt
 sich der Steuersatz nach dem auf zwölf Monate berechneten Reingewinn.
 3
@@ -1867,9 +1897,6 @@ Die Steuer vom Eigenkapital wird nach dem Stand am Ende einer Steuerperiode beme
 2
 Die Grundstücksteuer wird auf den Steuerwert der Grundstücke am Ende des
 Geschäftsjahres bemessen.
-
-642.1
-- 38 -
 
 3. Titel: Quellensteuern für natürliche und juristische Personen
 1. Kapitel: Natürliche Personen mit steuerrechtlichem Wohnsitz
@@ -1904,7 +1931,10 @@ Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 29, Abs. 2) berücksichtigt.
 8
 Die der Quellensteuer unterliegenden Personen werden für Vermögen und
 Einkommen, die dem Steuerabzug an der Quelle nicht unterworfen sind, im
-ordentlichen Verfahren veranlagt. Für den Steuersatz ist das gesamte Einkommen und Vermögen zu berücksichtigen.
+ordentlichen Verfahren veranlagt. Für den Steuersatz ist das gesamte Ein-
+
+642.1
+- 39 kommen und Vermögen zu berücksichtigen.
 9
 Übersteigt das jährliche der Quellensteuer unterliegende Bruttoeinkommen
 des Steuerpflichtigen oder seines im gemeinsamen Haushalt lebenden Ehegatten einen durch das Finanzdepartement festgesetzten Betrag, wird nachträglich eine ordentliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird dabei angerechnet.
@@ -1919,9 +1949,7 @@ Art. 108a10 Pflichten des Schuldners
 1
 Der Schuldner der steuerbaren Leistung ist verpflichtet:
 a) bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten
-
-642.1
-- 39 und bei anderen Leistungen, insbesondere Naturalleistungen und Trinkgeldern, die geschuldete Steuer vom Arbeitnehmer einzufordern;
+und bei anderen Leistungen, insbesondere Naturalleistungen und Trinkgeldern, die geschuldete Steuer vom Arbeitnehmer einzufordern;
 b) dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den
 Steuerabzug auszustellen;
 c) die Steuern periodisch der zuständigen Steuerbehörde abzuliefern, mit ihr
@@ -1942,7 +1970,7 @@ entrichten für ihr Erwerbseinkommen die Quellensteuer nach Artikel 108.
 Art. 108c10 Künstler und Sportler
 1
 Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten sind für
-Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für
+Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch fü r
 Einkünfte und Entschädigungen, die nicht dem Künstler oder Referenten selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
 2
 Die Steuer beträgt:
@@ -1954,7 +1982,9 @@ Fr. 201.- bis Fr. 1000.-;
 Fr. 1001.- bis Fr. 3000.-;
 – 10 % für den Kanton und 10 % für die Gemeinde bei Tageseinkünften über
 Fr. 3001.-.
-Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtigung der Ent wicklung der Lebenshaltungskosten.
+
+642.1
+- 40 Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtigung der Ent wicklung der Lebenshaltungskosten.
 3
 Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen
 und Nebenbezüge, nach Abzug der Gewinnungskosten.
@@ -1967,10 +1997,7 @@ Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von j
 Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen
 Entschädigungen und ähnlichen Vergütungen steuerpflichtig.
 2
-Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäfts-
-
-642.1
-- 40 führung ausländischer Unternehmungen, welche im Kanton Betriebsstätten
+Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung ausländischer Unternehmungen, welche im Kanton Betriebsstätten
 unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten
 Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen steuerpflichtig.
 3
@@ -2007,16 +2034,15 @@ Die Steuer für den Kanton beträgt:
 10 Prozent für Bruttoeinkünfte über Fr. 80 001.-.
 3
 Für die Gemeinde gelten die gleichen Sätze.
-Art. 108h10,13 Transportunternehmen
+
+642.1
+- 41 Art. 108h10,13 Transportunternehmen
 Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber
 mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese Leistungen
 nach Artikel 108 besteuert.
 Art. 108i 10
 Substitution
 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundes steuer, der Kantons- und Gemeindesteuer.
-
-642.1
-- 41 -
 
 3. Kapitel: Erhebung der Quellensteuer im interkantonalen
 und interkommunalen Verhältnis
@@ -2054,7 +2080,11 @@ bezogene Steuern werden zurückerstattet, zuwenig bezogene Steuern nachgefordert
 Verlegt eine nach Artikel 108 Absatz 1 steuerpflichtige natürliche Person
 innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, so steht dem jeweiligen Wohnsitz- oder Aufenthaltskanton das Besteuerungsrecht im Verhältnis
 zur Dauer der Steuerpflicht zu.
-Art. 110b11
+
+642.1
+- 42 11
+
+Art. 110b
 d) Interkommunale Steuerpflicht
 1
 Die kantonale Steuerverwaltung erhebt sämtliche Quellensteuern (Bundes-,
@@ -2067,13 +2097,9 @@ der sie ihre Erwerbstätigkeit ausüben;
 c) Steuerpflichtige gemäss den Artikeln 108d, 108f, 108g und 108h in der
 Gemeinde, in der sich der Sitz, die tatsächliche Verwaltung oder die Betriebsstätte der Unternehmung oder die Einrichtung, welche die Leistungen
 ausrichtet, befindet;
-d) Steuerpflichtige gemäss Artikel 108e in der Gemeinde, in der sich die Lie-
-
-642.1
-- 42 genschaft befindet.
-Die kantonale Steuerverwaltung erstellt jährlich bis zum 30. Juni eine Abrechnung der Anteile, die dem Bund, dem Kanton und den Gemeinden zustehen.
+d) Steuerpflichtige gemäss Artikel 108e in der Gemeinde, in der sich die Liegenschaft befindet.
 3
-
+Die kantonale Steuerverwaltung erstellt jährlich bis zum 30. Juni eine Abrechnung der Anteile, die dem Bund, dem Kanton und den Gemeinden zustehen.
 Art. 110c16 e) Entschädigung
 Die kantonale Steuerverwaltung erhält für den Steuerbezug von den Gemeinden eine Entschädigung von drei Prozent der eingezogenen Gemeindesteuern.
 
@@ -2085,7 +2111,7 @@ Erbrechtes anfallenden Zugänge (Art. 457-640 ZGB) sowie auf alle Zugänge
 aus Schenkungen (Art. 239-252 OR).
 2
 Aufgehoben.
-Art. 1125,10 b) Ausnahmen von der Steuerpflicht
+Art. 1125,10,20 b) Ausnahmen von der Steuerpflicht
 1
 Die Steuer wird nicht erhoben:
 a) auf Erbschaften, Schenkungen und anderen Leistungen zugunsten Blutsverwandter in gerader Linie, Ehegatten in ungetrennter Ehe und Adoptivkindern;
@@ -2096,7 +2122,10 @@ d) auf Leistungen und Zuwendungen, die ein Arbeitgeber aufgrund eines Arbeitsver
 e) auf Versicherungsentschädigungen, sofern der Empfänger der Einkommenssteuer unterliegt;
 f) auf Zuwendungen an ausschliesslich gemeinnützige juristische Personen,
 sofern eine zweckwidrige Verwendung ausgeschlossen ist;
-g) auf Zuwendungen an ausserkantonale juristische Personen, sofern der Sitzkanton Gegenrecht hält. Es liegt in der Kompetenz des Staatsrates, Gegenrechtsvereinbarungen abzuschliessen.
+g) auf Zuwendungen an ausserkantonale juristische Personen, sofern der Sitzkanton Gegenrecht hält. Es liegt in der Kompetenz des Staatsrates, Gegenrechtsvereinbarungen abzuschliessen;
+
+642.1
+- 43 h) auf Zuwendungen zu Gunsten von Kultur- und Sportvereine ohne Erwerbszweck.
 2
 Aufgehoben.
 Art. 1135 c) Örtliche und zeitliche Voraussetzungen
@@ -2111,10 +2140,7 @@ Kanton gelegen ist.
 Aufgehoben.
 Art. 1145 II. Bezug: a) Bewertung
 1
-Für die Berechnung der Erbschafts- und Schenkungssteuer ist der Verkehrs-
-
-642.1
-- 43 wert massgebend.
+Für die Berechnung der Erbschafts- und Schenkungssteuer ist der Verkehrswert massgebend.
 2
 Für Grundstücke gilt der Katasterwert als Verkehrswert.
 3
@@ -2147,7 +2173,9 @@ Zwei Drittel des Reinertrages der Steuer gehören der Gemeinde. Die Bestimmungen
 Art. 117 d) Fälligkeit und Verjährung
 1
 Die Erbschaftssteuer wird beim Anfall der Erbschaft, die Schenkungssteuer
-nach vollzogener Schenkung erhoben.
+
+642.1
+- 44 nach vollzogener Schenkung erhoben.
 2
 Beim Erbschaftsanteil infolge Verschollenheitserklärung kann die Steuer ab
 dem Datum der Auslieferung des Vermögens erhoben werden (Art. 548
@@ -2162,9 +2190,6 @@ Die Steuer ist vom Empfänger der steuerbaren Zuwendung geschuldet.
 2
 Für die Bezahlung der Schenkungssteuer haftet der Schenker solidarisch,
 wenn der Beschenkte im Zeitpunkt der Schenkung seinen Wohnsitz im Ausland hat.
-
-642.1
-- 44 -
 
 5. Titel: Hundesteuer
 Art. 1195,12 Taxpflicht
@@ -2195,7 +2220,10 @@ Die mit dem Vollzug dieses Gesetzes betrauten Behörden unterstützen sich
 gegenseitig in der Erfüllung ihrer Aufgabe; sie haben den Steuerbehörden
 anderer Kantone die benötigten Auskünfte kostenlos zu erteilen und ihnen auf
 Verlangen Einsicht in amtliche Akten zu gewähren. Die in Anwendung dieser
-Vorschrift gemeldeten oder festgestellten Tatsachen unterliegen der Geheimhaltung nach Artikel 120.
+Vorschrift gemeldeten oder festgestellten Tatsachen unterliegen der Geheim-
+
+642.1
+- 45 haltung nach Artikel 120.
 Art. 122 b) Andere Behörden
 1
 Die Behörden des Kantons, der Bezirke, der Gemeinde-Zweckverbände und
@@ -2211,9 +2239,7 @@ Der Steuerpflichtige ist berechtigt, in die von ihm eingereichten oder von
 ihm unterzeichneten Akten Einsicht zu nehmen. Gemeinsam zu veranlagenden Ehegatten steht ein gegenseitiges Akteneinsichtsrecht zu.
 2
 Die übrigen Akten stehen dem Steuerpflichtigen zur Einsicht offen, sofern
-
-642.1
-- 45 die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht die Wahrung öffentlicher oder privater Interessen die Geheimhaltung einzelner Aktenstücke erfordert. Im Falle einer Buchprüfung wird dem Steuerpflichtigen ein
+die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht die Wahrung öffentlicher oder privater Interessen die Geheimhaltung einzelner Aktenstücke erfordert. Im Falle einer Buchprüfung wird dem Steuerpflichtigen ein
 Exemplar des Prüfungsberichtes übergeben.
 3
 Wird einem Steuerpflichtigen die Einsichtnahme in ein Aktenstück verweigert, so darf darauf zum Nachteil des Steuerpflichtigen nur abgestellt werden,
@@ -2243,7 +2269,9 @@ Als Vertreter wird zugelassen, wer handlungsfähig ist und in bürgerlichen
 Ehren und Rechten steht. Der Vertreter hat sich über seine Vollmacht auszuweisen.
 3
 Haben Ehegatten, welche in rechtlich und tatsächlich ungetrennter Ehe leben, keinen gemeinsamen Vertreter oder Zustellungsberechtigten bestellt, so
-ergehen sämtliche Zustellungen an die Ehegatten gemeinsam.
+
+642.1
+- 46 ergehen sämtliche Zustellungen an die Ehegatten gemeinsam.
 4
 Zustellungen an Ehegatten, die in gerichtlich oder tatsächlich getrennter Ehe
 leben, erfolgen an jeden Ehegatten gesondert.
@@ -2256,12 +2284,7 @@ Die im vorliegenden Gesetz bestimmten Fristen können nicht erstreckt werden.
 2
 Eine von einer Behörde angesetzte Frist kann erstreckt werden, wenn zureichende Gründe vorliegen und wenn das Erstreckungsgesuch innert der Frist
 gestellt worden ist.
-
-642.1
-- 46 10
-
-Art. 129
-IV. Verjährung 1. Veranlagungsverjährung
+Art. 12910 IV. Verjährung 1. Veranlagungsverjährung
 1
 Das Recht, eine Steuer zu veranlagen, verjährt, vorbehältlich der Artikel 159
 und 210, fünf Jahre nach Ablauf der Steuerperiode.
@@ -2293,7 +2316,10 @@ dem die Steuern rechtskräftig festgesetzt worden sind.
 Art. 131 I. Verfahrenspflichten 1. Aufgaben der Steuerbehörden
 1
 Die Steuerbehörden haben zusammen mit dem Steuerpflichtigen die für eine
-vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse festzustellen.
+vollständige und richtige Besteuerung massgebenden tatsächlichen und recht-
+
+642.1
+- 47 lichen Verhältnisse festzustellen.
 2
 Sie können Sachverständige beiziehen, Augenscheine durchführen und Geschäftsbücher und Belege an Ort und Stelle einsehen.
 Art. 131bis3,10 Stellung der Ehegatten im Verfahren
@@ -2308,9 +2334,7 @@ Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn
 ein Ehegatte innert der Frist handelt.
 4
 Sämtliche Mitteilungen der Steuerbehörden an verheiratete Steuerpflichtige,
-
-642.1
-- 47 die in recht lich und tatsächlich ungetrennter Ehe leben, werden an die Ehegatten gemeinsam gerichtet.
+die in recht lich und tatsächlich ungetrennter Ehe leben, werden an die Ehegatten gemeinsam gerichtet.
 Art. 132 2. Obliegenheiten des Steuerpflichtigen: a) Steuererklärung
 1
 Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung
@@ -2338,7 +2362,9 @@ kaufmännischer Art geführten Buchhaltung, Aufstellungen über Aktiven und
 Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen der Steuererklärung beizulegen.
 Art. 134 c) Weitere Obliegenheiten
 Im Veranlagungs- und Einspracheverfahren hat der Steuerpflichtige der Veranlagungsbehörde alle Unterlagen und Auskünfte zu geben, die für seine Besteuerung notwendig sind.
-Art. 135 3. Unterlagen
+
+642.1
+- 48 Art. 135 3. Unterlagen
 1
 Auf Verlangen des Steuerpflichtigen haben Dritte ihm Bescheinigungen auszustellen, die von der Veranlagungsbehörde als Unterlagen für die Steuererklärung oder bei Einsprache gefordert werden.
 2
@@ -2351,9 +2377,7 @@ Art. 13610 4. Meldepflicht Dritter
 Den Veranlagungsbehörden haben für jedes Steuerjahr eine Bescheinigung
 einzureichen:
 a) juristische Personen über die den Mitgliedern der Verwaltung und anderer
-
-642.1
-- 48 Organe ausgerichteten Leistungen;
+Organe ausgerichteten Leistungen;
 b) Stiftungen über die ihren Begünstigten erbrachten Leistungen;
 c) Personengesellschaften über die Anteile ihrer Teilhaber am Einkommen
 und Vermögen der Gesellschaft sowie über ihre sonstigen Ansprüche gegenüber der Gesellschaft und alle Verhältnisse, die für die Veranlagung der
@@ -2377,8 +2401,13 @@ Die Steuerbehörde setzt in der Veranlagungsverfügung die Steuerfaktoren
 2
 Die Steuerbehörde muss Abweichungen von der Steuererklärung auf der
 Veranlagungsverfügung aufführen.
-Art. 13910
-III. Einsprache 1. Voraussetzungen
+Art. 138bis20 Gebühren im Veranlagungsverfahren
+Die kantonale Steuerverwaltung erhebt im Rahmen des Veranlagungsverfahrens eine Verwaltungsgebühr für die Behandlung eines Einzel- oder Globalgesuchs für Fristverlängerungen, für den Versand einer Mahnung, für Vormei-
+
+642.1
+- 49 nungen und für juristische Auskünfte, für Nachforschungen, für den Versand
+von Kopien und Steuerbescheinigungen. Die Gebühren werden in einem Beschluss des Staatsrates festgesetzt.
+Art. 13910 III. Einsprache 1. Voraussetzungen
 1
 Gegen die Veranlagungsverfügung kann der Steuerpflichtige innert 30 Tagen nach Zustellung bei der Veranlagungsbehörde schriftlich Einsprache erheben. Eine Veranlagung nach pflichtgemässem Ermessen kann der Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten.
 2
@@ -2393,9 +2422,7 @@ Art. 140 2. Fristen
 1
 Die Frist beginnt mit dem auf die Eröffnung folgenden Tage. Sie gilt als
 eingehalten, wenn die Einsprache am letzten Tag der Frist bei der Veranlagungsbehörde eingelangt ist oder der schweizerischen Post übergeben wurde.
-
-642.1
-- 49 Fällt der letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten
+Fällt der letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten
 Feiertag, so läuft die Frist am nächstfolgenden Werktag ab.
 2
 Die bei einer unzuständigen Amtsstelle eingereichte Einsprache ist von dieser der zuständigen Veranlagungsbehörde zu übermitteln. Die Frist zur Einreichung der Einsprache gilt als eingehalten, wenn diese am letzten Tag der Frist
@@ -2418,7 +2445,10 @@ Einsprache. Sie kann alle Steuerfaktoren neu festsetzen und, nach Anhören
 des Steuerpflichtigen, die Veranlagung auch zu seinem Nachteil abändern.
 2
 Der Entscheid ist zu begründen und dem Steuerpflichtigen schriftlich mitzuteilen.
-3
+
+642.1
+- 50 3
+
 Das Einspracheverfahren ist kostenfrei. Dem Einsprecher können indessen
 die Kosten einer Bücheruntersuchung oder anderer Untersuchungsmassnahmen, die er durch grobe Verletzung der ihm obliegenden Verfahrenspflichten
 veranlasst hat, ganz oder teilweise überbunden werden.
@@ -2441,10 +2471,7 @@ melden.
 4
 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder besteht die
 Gefahr, dass die von ihm geschuldete Steuer nicht bezahlt wird, so kann die
-Veranlagungsbehörde in den Fällen von Artikel 45, Absatz 1 die Sicherstel-
-
-642.1
-- 50 lung der Grundstückgewinnsteuer vor der Eintragung im Grundbuch, in den
+Veranlagungsbehörde in den Fällen von Artikel 45, Absatz 1 die Sicherstellung der Grundstückgewinnsteuer vor der Eintragung im Grundbuch, in den
 Fällen von Artikel 45, Absatz 2 die sofortige Sicherstellung der Grundstückgewinnsteuer verlangen. In diesem Falle setzt sie den sicherzustellenden Betrag fest. Die Eröffnung der Sicherstellungsverfügung gilt als Einleitung der
 Veranlagung. Die Artikel 169 und 170 finden Anwendung.
 5
@@ -2469,7 +2496,9 @@ Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt
 vorbehalten.
 5
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
-vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
+
+642.1
+- 51 vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
 6
 Verfügungen über Quellensteuern stehen Veranlagungsverfügungen gleich.
 7
@@ -2491,9 +2520,7 @@ beauftragten Personen als bevollmächtigte Vertreter aller Erben und Vermächtni
 Art. 148 2. Schenkung
 Von Zuwendungen unter Lebenden hat der Steuerpflichtige innert 60 Tagen
 oder spätestens mit der ordentlichen Steuererklärung die kantonale Steuerverwaltung in Kenntnis zu setzen.
-
-642.1
-- 51 Art. 149 3. Weitere Verfügungen
+Art. 149 3. Weitere Verfügungen
 Im Übrigen bestimmt das Reglement das Einschätzungsverfahren und den
 Bezug der Erbschafts- und Schenkungssteuer.
 
@@ -2521,7 +2548,9 @@ Art. 1511,5,9
 1
 Die kantonale Steuerrekurskommission prüft die Zulässigkeit von Amtes
 wegen. Genügt die Rekursschrift den formellen Voraussetzungen nicht, so ist
-dem Rekurrenten unter Androhung des Nichteintretens eine angemessene Frist
+
+642.1
+- 52 dem Rekurrenten unter Androhung des Nichteintretens eine angemessene Frist
 zur Verbesserung anzusetzen.
 2
 Sofern sich der Rekurs nicht offensichtlich als unzulässig erweist, wird die
@@ -2542,10 +2571,7 @@ Verwaltungsrechtspflege sinngemäss anwendbar.
 4
 Werden Augenscheine vorgenommen, so sind der Steuerpflichtige, sein
 Rechtsnachfolger, sein Mieter oder alle anderen Personen mit Besitzesrecht
-verpflichtet, der kantonalen Kommission den Zutritt zu Grundstücken, Ge-
-
-642.1
-- 52 bäuden und Räumen zu gestatten, soweit dies für die Beurteilung des Rekurses notwendig ist.
+verpflichtet, der kantonalen Kommission den Zutritt zu Grundstücken, Gebäuden und Räumen zu gestatten, soweit dies für die Beurteilung des Rekurses notwendig ist.
 5
 Erscheint der Steuerpflichtige zu einer Einvernahme oder zu einem Augenschein nicht, legt er einverlangte Beweismittel nicht vor oder widersetzt er
 sich sonst irgendwie der Durchführung einer Untersuchungsmassnahme, so
@@ -2573,7 +2599,10 @@ Der Rekursentscheid ist zu begründen und dem Steuerpflichtigen, sowie der
 Veranlagungsbehörde, der kantonalen Steuerverwaltung sowie den interessierten Gemeinden schriftlich mitzuteilen. Es kann jedoch den Parteien auch nur
 das Judikatum zugestellt werden. Dieses erwächst 30 Tage nach Zustellung in
 Rechtskraft, wenn innert dieser Frist keine der Parteien oder interessierten
-Behörden schriftlich einen ausgefertigten Entscheid mit Motiven und Erwägungen verlangt.
+Behörden schriftlich einen ausgefertigten Entscheid mit Motiven und Erwä-
+
+642.1
+- 53 gungen verlangt.
 Art. 152bis9 b) Entscheid in der Plenarsitzung
 1
 Unter Vorbehalt der Artikel 152ter und 152quater werden die Rekurse durch
@@ -2592,10 +2621,7 @@ Rekursen in Kammern mit drei Mitgliedern teilen, wobei die beiden Landessprachen
 2
 Den Vorsitz in den Kammern führen der Präsident oder die Vizepräsidenten
 der Kommission.
-
-642.1
-- 53 3
-
+3
 Verlangt ein Mitglied einer Kammer die Beurteilung durch die Kommission
 in einer Plenarsitzung, so wird das Geschäft an diese überwiesen.
 4
@@ -2625,7 +2651,9 @@ Verhalten erschwert hat.
 5
 Ausser den Fällen, für die Artikel 88, Absatz 5 VVRG anwendbar ist, gewährt die Rekursbehörde gemäss Artikel 91 VVRG der ganz oder teilweise
 obsiegenden Partei auf Begehren die Rückerstattung der notwendigen Kosten,
-die ihr entstanden sind (Auslagen).
+
+642.1
+- 54 die ihr entstanden sind (Auslagen).
 6
 Die Beschwerdeinstanz oder ihr Schreiber können vom Rekurrenten einen
 Kostenvorschuss verlangen. Sie setzen ihm hierzu unter Androhung des
@@ -2647,9 +2675,7 @@ werden;
 b) wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende
 Beweismittel, die ihr bekannt waren oder bekannt sein mussten, ausser acht
 gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt
-
-642.1
-- 54 hat.
+hat.
 c) wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid
 beeinflusst hat.
 2
@@ -2675,7 +2701,10 @@ Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und
 Entscheiden können innert fünf Jahren seit der Eröffnung auf Antrag oder von
 Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen sind.
 2
-Gegen die Berichtigung oder deren Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder Entscheidung ergriffen werden.
+Gegen die Berichtigung oder deren Ablehnung können die gleichen Rechts-
+
+642.1
+- 55 mittel wie gegen die Verfügung oder Entscheidung ergriffen werden.
 Art. 15810,16 III. Nachsteuern 1. Voraussetzungen
 1
 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben
@@ -2694,10 +2723,7 @@ Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach
 Ablauf der Steuerperiode, für die eine Veranlagung zu Unrecht unterblieben
 oder eine rechtskräftige Veranlagung unvollständig ist.
 2
-Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung oder Steuer-
-
-642.1
-- 55 vergehens gilt zugleich als Einleitung des Nachsteuerverfahrens.
+Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung oder Steuervergehens gilt zugleich als Einleitung des Nachsteuerverfahrens.
 3
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der
 Steuerperiode, auf die sie sich bezieht.
@@ -2725,7 +2751,10 @@ Bei Selbstanzeige wird die verkürzte Nachsteuer nur für die drei Jahre vor
 dem Todesjahr nach den Vorschriften der ordentlichen Veranlagung berechnet. Es werden keine Verzugszinsen nachgefordert.
 3
 Die Haftung für die Nachsteuer richtet sich nach Artikel 10.
-4
+
+642.1
+- 56 4
+
 Die vorliegende Bestimmung findet keine Anwendung, wenn die Erbschaft
 amtlich oder konkursamtlich liquidiert wird.
 Art. 16010 Inventar
@@ -2744,9 +2773,7 @@ Die Festsetzung besonderer Fälligkeitstermine für die Steuer von Steuerpflicht
 3
 Mit der Zustellung der Veranlagungsverfügung werden fällig:
 a) alle übrigen Steuern, die in den Absätzen 1 und 2 nicht vorgesehen sind;
-
-642.1
-- 56 b) die Nachsteuern;
+b) die Nachsteuern;
 c) die Bussen.
 4
 In jedem Fall wird die Steuer fällig:
@@ -2772,7 +2799,10 @@ vorgenommen, so wird die Steuer provisorisch gemäss Steuererklärung oder
 letzter Veranlagung oder nach Massgabe des mutmasslich geschuldeten Betrages bezogen.
 2
 Gewinn- und Kapitalsteuern sowie die Grundstücksteuer werden provisorisch gemäss letzter Veranlagung oder nach Massgabe des mutmasslich geschuldeten Betrages bezogen.
-3
+
+642.1
+- 57 3
+
 Provisorisch bezogene Steuern werden auf die gemäss definitiver Veranlagung geschuldeten Steuern angerechnet.
 4
 Aufgehoben.
@@ -2794,10 +2824,7 @@ wird, ausgenommen beim ratenweisen Bezug, nach Ablauf der Zahlungsfrist
 eine Mahnung zugestellt.
 2
 Ist bei Eintritt der Fälligkeit aus Gründen, die der Zahlungspflichtige nicht zu
-vertreten hat, eine Steuerrechnung noch nicht zugestellt, so beginnt die Zins-
-
-642.1
-- 57 pflicht 30 Tage nach deren Zustellung.
+vertreten hat, eine Steuerrechnung noch nicht zugestellt, so beginnt die Zinspflicht 30 Tage nach deren Zustellung.
 Art. 164a16 4. Schlussabrechnung
 1
 Nach Vornahme der Veranlagung wird der steuerpflichtigen Person die
@@ -2815,14 +2842,27 @@ Fälligkeitstermin der Steuer nachgefordert.
 6
 Der Staatsrat setzt folgende Zinssätze fest:
 a) Vergütungszinsen für im Voraus bezahlte Akontozahlungen;
-b) Verzugszinsen für nicht bezahlte oder zu spät bezahlte Akontozahlungen;
+b) Verzugszinsen für nicht bezahlte oder zu spät bezahlte Akontoz ahlungen;
 c) Rückerstattungszinsen für zuviel fakturierte und bezahlte Beträge;
 d) Ausgleichszinsen für Steuern, die beim allgemeinen Fälligkeitstermin nicht
 bezahlt sind. Zinsbeträge unter Fr. 500.- werden nicht in Rechnung gestellt.
 7
 Das Finanzdepartement legt die Bedingungen fest, unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder zur Vermeidung unnötiger
 Umtriebe verzichtet wird.
-Art. 165 4. Zwangsvollstreckung
+Art. 164b20 5. Entscheid über Zinsen
+1
+Der Steuerpflichtige kann gegen den Entscheid über die Zinsen bei der Bezugsbehörde innert 30 Tagen nach Mitteilung schriftlich Einsprache erheben.
+2
+Die Bezugsbehörde entscheidet gestützt auf die Untersuchung über die Ein-
+
+642.1
+- 58 sprache.
+3
+Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen
+von der Zustellung an gerechnet Rekurs an die kantonale Steuerrekurskommission erheben.
+4
+Die Bestimmungen des Veranlagungsverfahrens, Einsprache- und Rekursverfahrens sind analog anwendbar.
+Art. 165 6. Zwangsvollstreckung
 1
 Wird der Steuerbetrag auf Mahnung hin nicht bezahlt, so ist Betreibung einzuleiten.
 2
@@ -2834,7 +2874,7 @@ Die rechtskräftigen Veranlagungen, Verfügungen und Entscheide der mit
 dem Vollzug dieses Gesetzes betrauten Behörden stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleich.
 4
 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
-Art. 166 5. Zahlungserleichterungen
+Art. 166 7. Zahlungserleichterungen
 1
 Ist die Zahlung der Steuer, Zinsen und Kosten oder einer Busse wegen Übertretung innert der vorgeschriebenen Frist für den Zahlungspflichtigen mit einer erheblichen Härte verbunden, so kann die Bezugsbehörde die Zahlungsfrist erstrecken oder Ratenzahlungen bewilligen. Sie kann darauf verzichten,
 wegen eines solchen Zahlungsaufschubes Zinsen zu berechnen. Hier sind insbesondere die Fälle, in denen durch den Übergang von Geschäftsvermögen ins
@@ -2844,9 +2884,11 @@ Die Gewährung von Zahlungserleichterungen kann von einer angemessenen
 Sicherheitsleistung abhängig gemacht werden.
 3
 Gewährte Zahlungserleichterungen sind zu widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, die an sie geknüpft sind, nicht
-
-642.1
-- 58 erfüllt werden.
+erfüllt werden.
+Art. 166bis20 8. Gebühren im Bezugsverfahren
+Die kantonale Steuerverwaltung erhebt im Rahmen von Massnahmen im Bezugsverfahren eine Verwaltungsgebühr für den Versand einer Mahnung, für
+die Einleitung der Betreibung, für die Einräumung einer Zahlungsfrist und für
+einen Erlassentscheid. Die Gebühren werden in einem Beschluss des Staatsrates festgesetzt.
 Art. 167 III. Erlass der Steuer
 1
 Den Steuerpflichtigen, die in Not geraten oder aus anderen Gründen in eine
@@ -2856,6 +2898,21 @@ geschuldeten Beträge ganz oder teilweise erlassen werden.
 2
 Das Erlassgesuch ist mit schriftlicher Begründung und unter Beilage der
 nötigen Beweismittel der zuständigen kantonalen Behörde einzureichen.
+
+642.1
+- 59 Art. 167bis20
+1
+Die Erlassbehörde nimmt die notwendigen Untersuchungshandlungen vor
+und fällt hernach ihren Entscheid.
+2
+Gegen den Entscheid kann innert einer Frist von 30 Tagen bei der Behörde,
+die den Entscheid gefällt hat, Einsprache erhoben werden.
+3
+Gegen den Einspracheentscheid kann der Steuerpflichtige innert 30 Tagen ab
+Zustellung des Einspracheentscheides Rekurs an die kantonale Steuerrekurskommission erheben.
+4
+Die Bestimmungen des Veranlagungs-, Einsprache- und Rekursverfahrens
+sind analog anwendbar.
 Art. 1685 IV. Rückforderung bezahlter Steuern
 1
 Der Steuerpflichtige kann einen von ihm bezahlten Steuerbetrag zurückfordern, wenn er irrtümlicherweise eine ganz oder teilweise nicht geschuldete
@@ -2893,10 +2950,10 @@ gerichtlichen Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetr
 Die Sicherstellung ist in Geld, durch Hinterlegung sicherer, marktgängiger
 Wertschriften oder durch Bankbürgschaft zu leisten.
 3
-Die Sicherstellungsverfügung wird dem Steuerpflichtigen schriftlich eröffnet. Sie kann durch Rekurs an die kantonale Steuerrekurskommission ange-
+Die Sicherstellungsverfügung wird dem Steuerpflichtigen schriftlich eröff-
 
 642.1
-- 59 fochten werden.
+- 60 net. Sie kann durch Rekurs an die kantonale Steuerrekurskommission angefochten werden.
 4
 Der Rekurs hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 5
@@ -2944,10 +3001,10 @@ Eintragung in das Grundbuch auf den Grundstücken und stellt die Bezahlung
 nachfolgender Kantons- und Gemeindesteuern sowie kantonaler Gebühren
 sicher:
 Steuer auf das Vermögen und den Vermögensertrag;
-Grundstückgewinnsteuer;
 
 642.1
-- 60 Erbschafts- und Schenkungssteuer;
+- 61 Grundstückgewinnsteuer;
+Erbschafts- und Schenkungssteuer;
 Beiträge für Mehrwerte und Anschlussgebühren.
 2
 Dieses Pfandrecht geht allen anderen voran. Die Gemeindesteuern und die
@@ -2993,7 +3050,10 @@ c) die mündigen Lehrlinge und Studenten sowie andere Personen, die weder
 über persönliches Einkommen noch Vermögen verfügen.
 
 642.1
-- 61 Art. 1783,5,10 III. Ansatz der Einkommenssteuer
+- 62 3,5,10
+
+Art. 178
+III. Ansatz der Einkommenssteuer
 1
 Der Ansatz der Einkommenssteuer wird festgesetzt wie folgt:
 Klassen
@@ -3113,7 +3173,7 @@ Die Gemeinden wenden auf die vorstehenden Grundansätze einen Koeffizienten von 
 Jedesmal, wenn der Index der Konsumentenpreise um 10% steigt, sind die
 
 642.1
-- 62 Gemeindesteuersätze automatisch auf um 10% gestiegene Einkommen anwendbar. Sofern die finanzielle Lage der Gemeinde es erfordert, kann die
+- 63 Gemeindesteuersätze automatisch auf um 10% gestiegene Einkommen anwendbar. Sofern die finanzielle Lage der Gemeinde es erfordert, kann die
 Urversammlung beschliessen, die kalte Progression nicht oder nur teilweise
 auszumerzen.
 Die Anpassung wird erstmals für die Steuerperiode 1993-1994 anhand der für
@@ -3128,10 +3188,8 @@ Betracht.
 2
 Die Bestimmungen des Absatzes 4 im vorhergehenden Artikel sind sinngemäss anwendbar.
 Art. 180 V. Ansätze für die juristischen Personen
-Die Ansätze für die Steuer auf das Kapital und auf den Gewinn und gegebenenfalls 3,5,10,11
-für die Mindeststeuer sind dieselben wie für die Kantonssteuern.
-Art. 181
-VI. Grundstücksteuer
+Die Ansätze für die Steuer auf das Kapital und auf den Gewinn und gegebenenfalls für die Mindeststeuer sind dieselben wie für die Kantonssteuern.
+Art. 1813,5,10,11 VI. Grundstücksteuer
 1
 Die Gemeinde erhebt alljährlich eine Grundstücksteuer auf alle in ihrem
 Gebiet gelegenen Grundstücke, berechnet auf den Steuerwert per 31. Dezember, ohne Abzug von Schulden zum Ansatz von 1 ‰ für die natürlichen Personen und 1,25 ‰ für die juristischen Personen.
@@ -3160,11 +3218,11 @@ Gemeinderat ein schriftliches Gesuch zu stellen.
 3
 Wird das Gesuch abgewiesen, so bleibt die Beschwerde an den Staatsrat
 vorbehalten.
-4
-Der Entscheid des Staatsrates kann beim Verwaltungsgericht mit Beschwerde angefochten werden.
 
 642.1
-- 63 -
+- 64 4
+
+Der Entscheid des Staatsrates kann beim Verwaltungsgericht mit Beschwerde angefochten werden.
 
 2. Titel: Die interkommunale Steueraufteilung
 Art. 184 I. Allgemeine Regeln
@@ -3183,12 +3241,13 @@ Vorausanteil von 25 bis 50 % zuerkannt.
 2
 Feste Einrichtungen oder Arbeiten, deren Dauer sechs Monate übersteigen,
 werden einer Betriebsstätte gleichgestellt.
-Art. 186 2. Sonderbestimmung
+Art. 18620 2. Sonderbestimmung
 1
 Um die wirtschaftliche Entwicklung zu fördern, können die Gemeinden
 durch gemeindeinterne Abkommen, die vom Staatsrat zu genehmigen sind,
-für die Verteilung der Steuern von Industriebetrieben, Wasserkraftwerken und
-touristischen Anlagen von den in diesem Gesetz vorgesehenen Verteilungsgrundsätzen abweichen, um die Eröffnung solcher Betriebe zu erleichtern.
+von den in diesem Gesetz vorgesehenen Verteilungsgrundsätzen abweichen:
+a) um die Eröffnung von Industriebetrieben, Wasserkraftwerken und touristischen Anlagen zu erleichtern;
+b) im Rahmen von interkommunalen Gewerbe-, Industrie oder Geschäftszonen.
 2
 Bei Zwistigkeiten betreffend den Beitritt zu einem solchen Abkommen oder
 betreffend den Verteilungsmodus entscheidet der Staatsrat letztinstanzlich.
@@ -3205,15 +3264,15 @@ Art. 188 4. Vermögen und Vermögensertrag
 1
 Besteht die Steuerpflicht im Kanton kraft persönlicher Zugehörigkeit, werden Vermögen und Vermögensertrag in der Wohnsitz- oder Aufenthaltsgemeinde besteuert. Diese entschädigt die Gemeinde, in der sich überbaute
 Grundstücke befinden, mit 2‰ des Steuerwertes dieser Grundstücke.
-2
+
+642.1
+- 65 2
+
 Maklerprovisionen und ähnliche Entschädigungen, die Franken 5000.– übersteigen, sind jedoch unter Abzug eines angemessenen Spesenanteils und eines
 Vorausanteils am Ort des Grundstückes steuerbar, auf welche sich die Entschädigung bezieht.
 3
 Kapitalgewinne auf Grundstücke sind am Ort der gelegenen Sache steuerpflichtig.
-
-642.1
-- 64 4
-
+4
 Die Steuer auf das Einkommen und Vermögen von im Kanton gelegenen
 Liegenschaften, deren Eigentümer im Wallis nur kraft wirtschaftlicher Zugehörigkeit steuerpflichtig sind, wird von der Gemeinde, in der sie liegen, erhoben.
 5
@@ -3251,14 +3310,13 @@ Art. 1921 2. Zuständige Behörde
 Die kantonale Steuerverwaltung ist das zur Vornahme der interkommunalen
 Aufteilung zuständige Organ. Wenn sie den Grundsatz der Aufteilung anerkennt, nimmt sie die diesbezüglichen Berechnungen vor und teilt sie dem
 Steuerpflichtigen und den beteiligten Gemeinden mit, welche unverzüglich
-eine auf dieser Grundlage berechnete Steuerrechnung zustellen sollen.
+
+642.1
+- 66 eine auf dieser Grundlage berechnete Steuerrechnung zustellen sollen.
 2
 Bei Uneinigkeit steht sowohl den Gemeinden als auch den Steuerpflichtigen
 das Einsprache- und Beschwerdeverfahren gemäss Artikeln 139bis 142 und
 150 bis 153bis offen.
-
-642.1
-- 65 -
 
 3. Titel: Der Steuerbezug
 Art. 193 1. Allgemeine Bestimmungen
@@ -3297,15 +3355,15 @@ höchstens einen Drittel erhöhen oder ermässigen.
 3
 Für die Äufnung des laufenden Jahres werden die Ergebnisse der vorletzten
 Periode berücksichtigt.
-Art. 197 III. Bezug
+
+642.1
+- 67 Art. 197 III. Bezug
 Der Einzug der für den Fonds bestimmten Beträge obliegt dem kantonalen
 Finanzinspektorat.
 Art. 198 IV. Verwaltung
 Der Fonds wird vom Finanzdepartement verwaltet, das die verlangte Hilfe in
 Form von Beiträgen oder, wenn die Mittel es erlauben, in Form von zinslosen
-
-642.1
-- 66 Darlehen gewährt.
+Darlehen gewährt.
 Art. 199 V. Bezeichnung der anspruchsberechtigten Gemeinden
 1
 Einen Anspruch auf Leistungen des Ausgleichsfonds haben nur Gemeinden,
@@ -3345,7 +3403,10 @@ ordentlichen Fonds und des Spezialfonds festlegen.
 Art. 202 I. Übertretungen 1. Verletzung von Verfahrenspflichten
 1
 Wer einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach
-einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz öffentlicher Aufforderung oder persönlicher Mahnung schuldhaft nicht nachkommt,
+einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz öffentli-
+
+642.1
+- 68 cher Aufforderung oder persönlicher Mahnung schuldhaft nicht nachkommt,
 insbesondere:
 a) die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht;
 b) eine Auskunfts- oder Bescheinigungspflicht nicht erfüllt;
@@ -3353,9 +3414,7 @@ c) Pflichten verletzt, die ihm als Erben obliegen;
 wird mit Busse bestraft.
 2
 Die Busse beträgt bis zu Fr. 1000.–; in schweren Fällen oder bei Rückfall bis
-
-642.1
-- 67 zu Fr. 10 000.–.
+zu Fr. 10 000.–.
 3
 Wird eine amtliche Anordnung, wegen deren Missachtung eine Busse verhängt worden ist, wiederholt, so ist auch die Nichtbefolgung der neuen Anordnung nach den Absätzen 1 und 2 strafbar. Der Gesamtbetrag der Busse
 darf pro Steuerperiode Fr. 10 000.– nicht übersteigen.
@@ -3393,13 +3452,13 @@ Art. 20510 c) Anstiftung, Hilfeleistung, Mitwirkung
 1
 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als
 Vertreter des Steuerpflichtigen eine Steuerhinterziehung bewirkt oder an einer
-solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft. Die Steuerbehörde kann überdies von ihm die solidarische Haftung für die hinterzogene Steuer verlangen.
+
+642.1
+- 69 solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft. Die Steuerbehörde kann überdies von ihm die solidarische Haftung für die hinterzogene Steuer verlangen.
 2
 Die Busse beträgt bis zu Fr. 10 000.-, in schweren Fällen oder bei Rückfall
 bis zu Fr. 50 000.-.
-
-642.1
-- 68 Art. 205bis10
+Art. 205bis10
 
 Verheimlichung oder Beiseiteschaffung von Nachlasswerten
 im Inventarverfahren
@@ -3446,16 +3505,19 @@ Nachweis, wird der andere Ehegatte wie für die Hinterziehung eigener Steuerfakt
 5
 Die Nachsteuer nach den Artikeln 158 und 159 sowie die Bestrafung gemäss
 Artikel 205 bleiben vorbehalten.
-Art. 2081,5,16 5. Verfahren: a) Im allgemeinen
+
+642.1
+- 70 1,5,16
+
+Art. 208
+5. Verfahren: a) Im allgemeinen
 1
 Die Einleitung eines Strafverfahrens wegen Steuerübertretung ist dem Betroffenen schriftlich mitzuteilen.
 2
 Nach Abschluss der Untersuchung trifft die Behörde eine Straf- oder Einstellungsverfügung, die sie dem Betroffenen schriftlich eröffnet.
 3
 Gegen Bussenverfügungen kann bei der Behörde eingesprochen werden,
-
-642.1
-- 69 welche die Verfügung erlassen hat.
+welche die Verfügung erlassen hat.
 4
 Der Einspracheentscheid unterliegt der Berufung an den Einzelrichter des
 Kantonsgerichts.
@@ -3496,16 +3558,16 @@ Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem
 Steuerpflichtigen oder gegenüber einer der in Artikel 207 genannten Personen
 unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um
 mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
-Art. 211 7. Bezug und Verjährung der Bussen und Kosten
+
+642.1
+- 71 Art. 211 7. Bezug und Verjährung der Bussen und Kosten
 1
 Bussen und Kosten verjähren fünf Jahre nach Ablauf des Kalenderjahres, in
 dem sie rechtskräftig festgesetzt worden sind.
 2
 Im Übrigen finden beim Bezug der wegen Übertretungen ausgestellten Bussen und Kosten die Artikel 163, Absatz 1, 170 bis 174 und hinsichtlich ihrer
 Verjährung Artikel 130 sinngemäss Anwendung.
-
-642.1
-- 70 Art. 21210 II. Vergehen 1. Steuerbetrug
+Art. 21210 II. Vergehen 1. Steuerbetrug
 1
 Wer zum Zwecke einer Steuerhinterziehung im Sinne der Artikel 203 bis
 205 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Gefängnis oder mit Busse bis zu Fr. 30 000.- bestraft.
@@ -3545,6 +3607,9 @@ Artikel 68 des Strafgesetzbuches findet nur auf Freiheitsstrafen Anwendung.
 Die Strafen, welche für Übertretungen ausgesprochen wurden, können nicht
 in Haft umgewandelt werden.
 
+642.1
+- 72 -
+
 5. Teil: Steuerbehörden und Steuerregister
 Art. 216 I. Steuerbehörden 1. Organisation
 1
@@ -3552,10 +3617,7 @@ Die Aufsicht über die Anwendung dieses Gesetzes wird vom Finanzdepartement ausg
 2
 Die kantonale Steuerverwaltung sorgt für die gleichmässige Anwendung der
 Vorschriften dieses Gesetzes im Gebiete des Kantons. Sie erlässt die für die
-richtige und einheitliche Veranlagung und den Bezug der Steuern erforderli-
-
-642.1
-- 71 chen Anordnungen. Sie kann die Verwendung bestimmter Formulare vorschreiben.
+richtige und einheitliche Veranlagung und den Bezug der Steuern erforderlichen Anordnungen. Sie kann die Verwendung bestimmter Formulare vorschreiben.
 Art. 217 2. Aufsicht
 Die kantonale Steuerverwaltung ist in Ausübung ihres Aufsichtsrechtes insbesondere befugt:
 a) bei den kantonalen und kommunalen Veranlagungs- und Bezugsbehörden
@@ -3565,42 +3627,41 @@ und Anträge zu stellen;
 c) im Einzelfalle Untersuchungsmassnahmen anzuordnen oder, wenn es sich
 als notwendig erweist, von sich aus solche zu treffen;
 d) im Einzelfalle zu verlangen, dass die Veranlagung und der Einspracheentscheid auch ihr eröffnet werde.
-Art. 2183,11 3. Veranlagungsbehörden
-Die Veranlagungsbehörden sind:
+Art. 2183,11,20 3. Veranlagungsbehörden
 1
-Für die Einkommens-, Vermögens- und Grundstücksteuer der natürlichen
-Personen (Art. 12 bis 33 und 53 bis 60 und 181): die Bezirks- oder Kreissteuerkommissionen bestehend aus drei Mitgliedern, nämlich:
-einem Beamten der kantonalen Steuerverwaltung, der den Vorsitz hat;
-einem vom Bezirksrat bezeichneten Bezirksdelegierten;
-einem Vertreter der interessierten Gemeinde.
-Die Gemeinden haben überdies einen zweiten Vertreter zu bestimmen, der
-beratende Stimme hat. Auf jeden Fall muss einer der Gemeindevertreter der
-Steuerregisterhalter sein.
-Im Falle der zeitweisen Abwesenheit eines Mitgliedes kann die Kommission
-weiter amten. Sie kann sich auch von Experten verbeiständen lassen. Überdies
-befragt sie auf Verlangen die interessierten Gemeinden.
+Für unselbständige Steuerpflichtige:
+Die Veranlagungs- und Einsprachebehörde für die Einkommens-, Vermögensund Grundstücksteuer ist die kantonale Steuerverwaltung.
 2
-Für die Liegenschaftsgewinnsteuer (Art. 44 bis 52) sowie für die Erbschaftsund Schenkungssteuer (Art. 111 bis 118): die kantonale Steuerverwaltung.
+Für selbständige Steuerpflichtige:
+Die Veranlagungsbehörden für die Einkommens-, Vermögens- und Grundstücksteuer sind die kommunalen Steuerkommissionen oder – auf Delegation
+der betroffenen Gemeinde hin – die kantonale Steuerverwaltung. Diese Kommissionen setzen sich zusammen aus einem Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, und zwei Vertretern der betroffenen Gemeinde.
+Die Einsprachebehörde für die Einkommens-, Vermögens- und Grundstücksteuer ist die kantonale Steuerkommission für die natürlichen Personen.
+Diese Kommission setzt sich zusammen aus einem Vertreter der kantonalen
+Steuerverwaltung, der den Vorsitz hat, sowie aus zwei Mitgliedern und zwei
+Stellvertretern, welche vom Staatsrat für vier Jahre ernannt werden.
+Im Falle der zeitweisen Abwesenheit eines Mitgliedes können die Kommissionen weiter amten. Sie können sich von Experten verbeiständen lassen.
 3
-Für die Steuern der juristischen Personen (Art. 72 bis 104): die kantonalen
-Kommissionen für die Steuern der juristischen Personen. Die kantonalen
-Steuerkommissionen für die juristischen Personen bestehen aus einem Beamten der kantonalen Steuerverwaltung, der den Vorsitz hat, aus zwei Mitgliedern und zwei Ersatzmännern, die vom Staatsrat für vier Jahre ernannt werden.
+Für juristische Personen
+Die Veranlagungs- und Einsprachebehörde ist die kantonale Steuerkommission für die juristischen Personen. Diese setzt sich zusammen aus einem Beamten der kantonalen Steuerverwaltung, der den Vorsitz hat, sowie aus zwei
+Mitgliedern und zwei Stellvertretern, die vom Staatsrat für vier Jahre ernannt
+werden.
 Der Vorsteher des Finanzdepartementes kann den Sitzungen mit beratender
 Stimme beiwohnen.
-Die Kommissionen können sich dazu noch von Experten verbeiständen lassen.
-Sie hören die Gemeinden an, die es verlangen.
+Die Kommission kann sich von Experten verbeiständen lassen. Sie hört die
+
+642.1
+- 73 Gemeinden an, die dies verlangen.
 4
-Für die Quellensteuern der natürlichen und juristischen Personen: die kantonale Steuerverwaltung.
+Für die Grundstückgewinnsteuer, Erbschafts- und Schenkungssteuer, Quellensteuer
+Die Veranlagungs- und Einsprachebehörde ist die kantonale Steuerverwaltung.
 5
-Für die Hundesteuer (Art. 119 und 182): die kantonale Steuerverwaltung und
-die Gemeindeverwaltungen.
+Für die Hundesteuer
+Die Veranlagungs- und Einsprachebehörden sind die kantonale Steuerverwaltung und die Gemeindeverwaltungen.
 Art. 2191,3,9,10,11 4. Übrige Behörden: a) erster Instanz
 1
 Bezugsbehörden:
 a) Für die Kantonssteuern auf das Einkommen und Vermögen der natürlichen
-
-642.1
-- 72 Personen sowie die Kantonssteuern der juristischen Personen, die Liegenschaftsgewinn-, Erbschafts- und Schenkungssteuern, für die Quellensteuern (Art. 108), die kantonale Hundesteuer: die kantonale Steuerverwaltung.
+Personen sowie die Kantonssteuern der juristischen Personen, die Liegenschaftsgewinn-, Erbschafts- und Schenkungssteuern, für die Quellensteuern (Art. 108), die kantonale Hundesteuer: die kantonale Steuerverwaltung.
 b) Für die Gemeindesteuern auf das Einkommen und Vermögen der natürlichen Personen, für die Gemeindesteuer der juristischen Personen, für die
 Grundstücksteuer und für die Hundesteuer der Gemeinde: die Gemeindeverwaltungen.
 2
@@ -3621,29 +3682,34 @@ Für die interkommunale Aufteilung zuständige Behörde: die kantonale Steuerver
 Für den Finanzausgleich zuständige Behörde: das kantonale Finanzinspektorat.
 6
 Aufgehoben.
-Art. 219bis9,17 b) Kantonale Steuerrekurskommission
+Art. 219bis9,17,20 b) Kantonale Steuerrekurskommission
 1
 Eine kantonale Steuerrekurskommission entscheidet als verwaltungsunabhängige Justizbehörde und unmittelbare Vorinstanz des Bundesgerichts über
-alle Rekurse gegen die Verfügungen der in Artikel 218 erwähnten Veranlagungsbehörden und gegen Verfügungen betreffend die Rückforderung bezahlter Steuern (Art. 168) und die interkommunale Steueraufteilung (Art. 184 ff.).
+alle Rekurse gegen die Verfügungen der in Artikel 218 erwähnten Veranlagungsbehörden, gegen die Entscheide der in den Artikel 219 Absätze 1 und 2
+bezeichneten Bezugsbehörden betreffend Zinsen und der Erlassbehörden,
+gegen Verfügungen betreffend die Rückforderung bezahlter Steuern (Art.
+168) und die interkommunale Steueraufteilung (Art. 184 ff.).
 2
 Sie setzt sich zusammen aus:
-a) einem Präsidenten
-b) je einem Vizepräsidenten beider Landessprachen
-c) vier weiteren Mitgliedern und
+a) einem Präsidenten;
+b) je einem Vizepräsidenten beider Landessprachen;
+
+642.1
+- 74 c) vier weiteren Mitgliedern und
 d) sieben Ersatzmitgliedern.
 3
 Die Mitglieder der Kommission werden vom Grossen Rat für eine Periode
-von vier Jahren gewählt, die jeweils am 1. September nach der Wahl des Grossen Rates und des Staatsrates beginnt. Der Grosse Rat wählt ebenfalls den Präsidenten und die Vizepräsidenten. Er achtet auf eine angemessene Vertretung
-der verschiedenen Landesteile.
+von vier Jahren gewählt, die jeweils am 1. September nach der Wahl des
+Grossen Rates und des Staatsrates beginnt. Der Grosse Rat wählt ebenfalls
+den Präsidenten und die Vizepräsidenten. Er achtet auf eine angemessene
+Vertretung der verschiedenen Landesteile.
 4
 Die Kommission wird von einem Schreiber und von Kanzleipersonal verbeiständet, die vom Staatsrat ernannt werden.
 5
 Der Staatsrat setzt die Entschädigung der Kommissionsmitglieder fest.
 6
 Die Kommission erlässt ein Reglement über ihre Organisation und ihre Tätigkeit.
-
-642.1
-- 73 Art. 220 5. Katastertaxen
+Art. 220 5. Katastertaxen
 1
 Der Staatsrat erlässt ein Reglement, das vom Grossen Rat zu genehmigen ist
 und in welchem alles geordnet wird, was auf die Katasterschatzungen und die
@@ -3678,7 +3744,10 @@ Im letzteren Falle kann der Steuerpflichtige den Ausstand selbst verlangen.
 Im Streitfalle entscheidet der Vorsteher des Finanzdepartementes unter Vorbehalt der Beschwerde an den Staatsrat.
 4
 Der Entscheid des Staatsrates kann mit Beschwerde beim Verwaltungsgericht angefochten werden.
-5
+
+642.1
+- 75 5
+
 Die Beschwerdeverfahren richten sich nach den Bestimmungen des Gesetzes
 über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 Art. 223 8. Gehälter und Entschädigungen
@@ -3690,10 +3759,7 @@ Die Gemeindevertreter und die Gemeindekommission werden von der Gemeinde entsch�
 Art. 224 9. Steuerregister: a) Allgemeines
 1
 Jede Gemeinde hat folgende Register zu führen:
-a) das Grundstückregister, in dem alle auf dem Gebiet der Gemeinde gelege-
-
-642.1
-- 74 nen Grundstücke unter Angabe der Eigentümer und der Katasterschatzungen eingetragen sind;
+a) das Grundstückregister, in dem alle auf dem Gebiet der Gemeinde gelegenen Grundstücke unter Angabe der Eigentümer und der Katasterschatzungen eingetragen sind;
 b) das Steuerregister mit dem Verzeichnis der Steuerpflichtigen, die ihren
 Hauptsteuerwohnsitz in der Gemeinde haben, sowie dem Summarbestand
 ihres steuerbaren Vermögens und Einkommens.
@@ -3720,7 +3786,10 @@ eine Polizeigebühr. Sie kann in dem Masse den Charakter einer Nutzungsgebühr h
 Art. 2274 II. Beitrag für Mehrwerte
 1
 Wenn eine öffentlich-rechtliche Körperschaft Werke öffentlichen Nutzens
-ausführt, wie Abwasseranlage, Trinkwasserversorgungen, touristische Einrichtungen usw., die in besonderer Weise einer Gruppe von Grundstückbesitzern zugute kommen, können diese zu einer ausserordentlichen Beitragsleistung in dem Masse herangezogen werden, als dadurch für ihr Eigentum
+ausführt, wie Abwasseranlage, Trinkwasserversorgungen, touristische Einrichtungen usw., die in besonderer Weise einer Gruppe von Grundstückbesitzern zugute kommen, können diese zu einer ausserordentlichen Beitragsleis-
+
+642.1
+- 76 tung in dem Masse herangezogen werden, als dadurch für ihr Eigentum
 Mehrwerte entstehen. Die Höchstbeteiligung beträgt 75 % der auf die Gemeinde entfallenden Kosten des Werkes, das den Mehrwert auslöst, Artikel 76
 des Strassengesetzes vom 3. September 1965 bleibt vorbehalten.
 2
@@ -3729,9 +3798,7 @@ zur Inkraftsetzung dieses Dekretes ist das Verfahren gemäss Artikel 70 und
 folgende des Strassengesetzes vom 3. September 1965 anwendbar. Das vorgenannte Dekret kann die Verfahrensvorschriften des Strassengesetzes abändern.
 3
 Zur Sicherung des Beitrages für die Mehrwerte, der nach Absatz 1 oder aufgrund besonderer Gesetze geschuldet ist, können die Gemeinden die Eintragung eines Grundpfandrechtes auf die aufgewerteten Grundstücke im Grundbuch verlangen, das allen anderen Belastungen mit Ausnahme der geschuldeten Steuern auf diese Grundstücke vorangeht.
-
-642.1
-- 75 Art. 22814
+Art. 22814
 Aufgehoben
 Art. 229 IV. Besonderer Beamter
 1
@@ -3762,10 +3829,14 @@ der Primar- und Orientierungsschulen
 1
 Die Bezahlung des Anfangsgehaltes und der Wohnortszulagen des Lehrpersonals der Primarschulen ist bis auf ein Maximum von 5 bis 8 Prozent der
 zum mittleren Steuerfuss aller Walliser Gemeinden berechneten Steuereinnahmen und zu 2 Prozent der besonderen Einkünfte zu Lasten der Gemeinden.
-2
+
+642.1
+- 77 2
+
 Der Ansatz wird vom Grossen Rat festgesetzt.
-3
 Die Beteiligung der Gemeinden am Gehalt des Lehrpersonals der Orientierungsschulen wird durch Grossratsdekret festgesetzt.
+3
+
 Art. 235bis 8
 Vorbehalt des Subventionsgesetzes
 Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
@@ -3776,9 +3847,7 @@ Art. 2363,5 XI. Sozialabzüge und Steuerfuss:
 a) Indexierung der Sozialabzüge
 1
 Die in den Artikeln 29 und 31 vorgesehenen Pauschalabzüge werden jede
-
-642.1
-- 76 Einschätzungsperiode dem Index der Konsumentenpreise angepasst. Dasselbe
+Einschätzungsperiode dem Index der Konsumentenpreise angepasst. Dasselbe
 gilt für den Minimal- und Maximalbetrag in den Artikeln 32, Absatz 3 und
 178, Absatz 3. Restbeträge unter Fr. 10.— werden nicht berücksichtigt.
 2
@@ -3791,8 +3860,7 @@ kantonale Einkommenssteuer bis zu 10 % und den Steuerfuss der kantonalen
 Vermögenssteuer bis zu 20 % erhöhen oder herabsetzen.
 2
 Eine Erhöhung kann nur in Ausnahmefällen zur Verwirklichung ausserordentlicher Werke von allgemeinem Nutzen oder zur Deckung eines Budgetfehlbetrages beschlossen werden, wenn die zwei vorausgehenden Rechnungsbeschlüsse einen Ausgabenüberschuss aufweisen. Dieser Beschluss ist anlässlich der Beratung des Kostenvoranschlages und unter Berücksichtigung desselben durch ein Dekret zu fassen.
-Art. 2383,10
-XII. Neue Unternehmen
+Art. 2383,10,20 Steuerbefreiung für neue Unternehmen
 1
 Der Staatsrat kann neu eröffnete Unternehmen, welche den wirtschaftlichen
 Interessen des Kantons dienen, für das Gründungsjahr und die neun darauffolgenden Jahre ganz oder teilweise von den Kantonssteuern und, nach Anhören der Gemeinden, von den Gemeindesteuern befreien. Eine wesentliche
@@ -3805,6 +3873,12 @@ gewährt. Die Steuerbefreiung kann höchstens für zehn Jahre gewährt werden.
 3
 Die Vergünstigung ist auf den Zeitpunkt der Gewährung widerruflich, wenn
 die Bedingungen nicht eingehalten werden.
+4
+Der Staatsrat erhebt für jeden Entscheid betreffend Steuerbefreiung eine
+Siegelgebühr von 100 Franken bis 10'000 Franken.
+
+642.1
+- 78 -
 
 7. Teil: Übergangs- und Aufhebungsbestimmungen
 Art. 239 I. Übergangsbestimmungen - a) für juristische Personen
@@ -3820,9 +3894,7 @@ Rückstellungen.
 Soweit das im Kalenderjahr 1977 zu Ende gehende Geschäftsjahr in das Kalenderjahr 1976 hineinreicht, wird die diesem Zeitraum entsprechende Steuer
 nach bisherigem Recht auf die auf den gleichen Zeitraum entfallende, gemäss
 diesem Gesetz erhobene Steuer berechnet; ein Überschuss wird nicht zurückerstattet.
-
-642.1
-- 77 Art. 239bis7,10
+Art. 239bis7,10
 
 b)Steuerermässigung bei Liquidation von Immobiliengesellschaften
 1
@@ -3854,23 +3926,23 @@ oder Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar
 2
 Für Beteiligungen, die vor dem 1. Januar 2000 im Besitz der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn
 des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
-3
+
+642.1
+- 79 3
+
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von
 mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften,
 die vor dem 1. Januar 2000 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, so wird die Differenz zwischen dem Gewinnsteuerwert und
 dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In
 diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand
 der vor dem 1. Januar 2000 gehaltenen Beteiligungen. Gleichzeitig ist die
-Kapitalgesellschaft oder Genossenschaft berechtigt , in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden
+Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden
 Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert
 oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat
 jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die
 eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31. Dezember
 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
-
-642.1
-- 78 4
-
+4
 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird
 die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 Art. 239quater10,19 Ausmerzung der kalten Progression
@@ -3897,7 +3969,12 @@ Art. 241bis10,16 Kapitalversicherungen mit Einmalprämie
 Artikel 16 Absatz 1 Buchstabe a ist anwendbar auf rückkaufsfähige Kapitalversicherungen mit Einmalprämie, die nach dem 31. Dezember 1998 abgeschlossen wurden.
 Art. 241ter11 Beginn der Steuerpflicht
 Bei Beginn der Steuerpflicht in den Jahren 2001 und 2002 wird das Einkommen der natürlichen Personen nach dem seit Beginn der Steuerpflicht erzielten, auf zwölf Monate umgerechneten Einkommen bemessen.
-Art. 241quater11 Interkantonale Verhältnisse
+
+642.1
+- 80 11
+
+Art. 241quater
+Interkantonale Verhältnisse
 Treten im einzelnen Schwierigkeiten im interkantonalen Verhältnis auf, insbesondere zwischen Kantonen mit unterschiedlicher zeitlicher Bemessung, wird
 auf das Bundesrecht verwiesen.
 Art. 241quinquies15 Kinderabzug
@@ -3911,9 +3988,7 @@ Die Ermässigung wird nach Abzug der Sozialabzüge gemäss Artikel 31 und
 nach Gewährung des Ehegattenrabatts gemäss Artikel 32 Absatz 3 Buchstabe a vorgenommen.
 3
 Der Abzug wird nicht gemäss Artikel 236 des vorliegenden Gesetzes angepasst.
-
-642.1
-- 79 Art. 241sexies16 Verkürzte Nachsteuer für die Erben
+Art. 241sexies16 Verkürzte Nachsteuer für die Erben
 Artikel 159a ist für die ab dem 1. Januar 2005 eröffneten Erbgänge anwendbar.
 Art. 241septies18 Dividendenabzug auf einer Privatbeteiligung
 1
@@ -3934,7 +4009,9 @@ Der Staatsrat erlässt zudem alle zur Anwendung dieses Gesetzes notwendigen Best
 sind dem Grossen Rat zur Genehmigung zu unterbreiten (ausdrückliche Delegation).
 Art. 24411 Grundsatz
 Das neue Recht ist erstmals für die Steuerperiode 2003 anwendbar.
-Art. 24511 Übergang zur einjährigen Besteuerung der natürlichen Personen
+
+642.1
+- 81 Art. 24511 Übergang zur einjährigen Besteuerung der natürlichen Personen
 Die Regeln betreffend den Übergang zur einjährigen Besteuerung der natürlichen Personen gelten für die Steuerpflichtigen, die zu Beginn des Jahres 2003
 im Kanton steuerpflichtig sind und auch in der Steuerperiode 2001/2002 steuerpflichtig waren.
 Art. 24611 Verlustvortrag
@@ -3946,11 +4023,7 @@ Berechnung des steuerbaren Einkommens der Vorjahre noch nicht berücksichtigt wo
 Die durchschnittlichen Verlustüberschüsse der Geschäftsjahre 1995 und
 1996 können auf das Steuerjahr 2004 vorgetragen werden, soweit sie bei der
 Berechnung des steuerbaren Einkommens der Vorjahre noch nicht berücksichtigt worden sind.
-
-642.1
-- 80 11
-
-Art. 247 Ausserordentliche Einkünfte
+Art. 24711 Ausserordentliche Einkünfte
 1
 Ausserordentliche Einkünfte, die in den Jahren 2001 und 2002 oder in einem
 Geschäftsjahr erzielt werden, das in dieser Periode abgeschlossen wird, unterliegen für das Steuerjahr, in dem sie zugeflossen sind, einer vollen Jahressteuer zu dem Satz, der sich für diese Einkünfte allein ergibt.
@@ -3975,7 +4048,9 @@ gelegten steuerbaren Einkommen in Abzug gebracht werden, wenn am 1. Januar 2003 
 revidiert. Das Einreichen der Steuererklärung gilt als Revisionsgesuch.
 2
 Als ausserordentliche Aufwendungen gelten:
-a) Unterhaltskosten für Liegenschaften, einschliesslich für Liegenschaften,
+
+642.1
+- 82 a) Unterhaltskosten für Liegenschaften, einschliesslich für Liegenschaften,
 die zum Geschäftsvermögen gehören und für Liegenschaften, die zum Privatvermögen gehören und hauptsächlich für geschäftliche oder berufliche
 Zwecke von Dritten genutzt werden, soweit diese jährlich den Pauschalabzug übersteigen;
 b) Beiträge des Versicherten an Einrichtungen der beruflichen Vorsorge für
@@ -3985,9 +4060,7 @@ auf öffentliche oder ausschliesslich gemeinnützige Zwecke von den Steuern befr
 übersteigen.
 3
 Die Abzüge sind aufgrund des Zahlungsdatums vorzunehmen.
-
-642.1
-- 81 Art. 25011 Wohnsitzwechsel
+Art. 25011 Wohnsitzwechsel
 Die Artikel 244, 247 Absätze 1 und 2 sowie 249 Absätze 1 und 2 und 251
 Absatz 1 sind für natürliche Personen, die ihren steuerrechtlichen Wohnsitz
 während der ersten Steuerperiode(n) innerhalb der Schweiz verlegen, gemäss
@@ -4013,126 +4086,162 @@ So angenommen in zweiter Lesung, in der Sitzung des Grossen Rates, zu Sitten, de
 Der Präsident des Grossen Rates: Cl. Riand
 Die Schriftführer: E. Rossier, P. Pfammatter
 
-Titel und Änderungen
-
-Publikation
-
+642.1
+- 83 Titel und Änderungen
 Steuergesetz vom 10. März 1976
-GS/VS 1976, 203
 1
 G über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976: n.: Art.
 153bis, n.W.: Art. 150-153, 183, 192, 200, 208, 219,
 222
-GS/VS 1976, 284
 2
 G über die Gemeindeordnung vom 13. November
-GS/VS 1980, 23
 1980: a.: Art. 231, Abs. 2
 3
 Änderung vom 26. September 1986: a.: Art. 34-43,
 56, 143, 144, n.: Art. 131bis, n.W.: Art. 1, 3, 6, 1012, 14, 16-18, 20, 26-29, 31-33, 44, 46, 48, 67, 69,
 71, 79, 81, 83, 85, 88, 89, 95, 99, 101, 108, 123, 145,
 161, 178, 181, 201, 203, 218, 219, 236, 238
-GS/VS 1986, 18
 4
 G zur Ausführung des Bundesgesetzes über die
 Raumplanung vom 23. Januar 1987: n.W.: Art. 227
-GS/VS 1988, 1
-
-In Kraft
-1.3.1977
-
-2.1.1978
-1.2.1981
-
-1.1.1987
-1.1.1989
-
-642.1
-- 82 5
-
+5
 Änderung vom 15. Mai 1992: a.: Art. 172; n.: Art.
 56, 108a-i, 110a, 115bis; n.W.: Art. 1, 4, 10, 14-16,
 18-20, 22, 24, 25, 29, 31-33, 46, 55, 56, 60, 67, 69,
 72, 74, 79, 81, 84, 87-89, 91-93, 101, 107-115, 118,
 119, 146, 151, 153, 153bis, 155, 157, 159, 161, 163,
 164, 168, 178, 181, 182, 207-209, 232, 236
-GS/VS 1992, 149
-1.1.1993
 6
 G über das Verhältnis zwischen Kirchen und Staat
 vom 13. November 1991: a.: Art. 240
-GS/VS 1993, 2
-1.8.1993
 7
 D betreffend die Steuerermässigung bei Liquidation von Immobiliengesellschaften vom 17. Februar
-GS/VS 1995, 57 17.2.1995
 1995 (gültig bis 31. Dezember 1999): n.: Art. 239bis
 8
 Subventionsgesetz vom 13. November 1995: n.:
 Art. 235bis
-GS/VS 1996, 55
-1.5.1996
 9
 Änderung vom 13. November 1995: n.: Art.
 150bis, 151bis, 151ter, 152bis-quater, 219bis; n.W.:
 Art. 150-153, 219
-GS/VS 1996
-1.9.1996
 10
 Änderung vom 27. Juni 2000
-GS/VS 2000, 83
-1.1.2001
 Art. 235
-Abl. Nr. 16/2005
-1.1.2005
 11
 Änderung vom 13. September 2001: a.: Art. 6770; n.: Art. 110b, 241ter, 241quater, 244-251; n.W.:
 Art. 18, 27, 31, 48, 61-66, 77, 88, 107, 110, 110a,
-1.1.2001
 161, 181, 189, 218, 219
-Abl. Nr. 43/2001
-1.1.2003
 12
 Änderung vom 6. Dezember 2002: n.t.: Art. 119,
 182
-GS/VS 2003, 2
-1.1.2004
 13
 Redaktionelle Berichtigung von März 2003: Art.
 11, 32, 52, 77, 89, 108h
 14
 Gemeindegesetz vom 5. Februar 2004: a.: Art.
 228, 230, 231, 233, 234; n.W.: Art. 232
-GS/VS 2004, 25
-1.7.2004
 15
 Dekret vom 9. Juni 2004: n.: Art. 241quinquies
-GS/VS 2004, 133 1.1.2004
-16
+
+Publikation
+In Kraft
+GS/VS 1976, 203 1.3.1977
+
+GS/VS 1976, 284
+
+2.1.1978
+
+GS/VS 1980, 23
+
+1.2.1981
+
+GS/VS 1986, 18
+
+1.1.1987
+
+GS/VS 1988, 1
+
+1.1.1989
+
+GS/VS 1992, 149
+
+1.1.1993
+
+GS/VS 1993, 2
+
+1.8.1993
+
+GS/VS 1995, 57 17.2.1995
+GS/VS 1996, 55
+
+1.5.1996
+
+GS/VS 1996
+GS/VS 2000, 83
+Abl. Nr. 16/2005
+
+1.9.1996
+1.1.2001
+1.1.2005
+
+Abl. Nr. 43/2001
+
+1.1.2001
+1.1.2003
+
+GS/VS 2003, 2
+
+1.1.2004
+
+GS/VS 2004, 25
+GS/VS 2004, 133
+
+1.7.2004
+1.1.2004
+
+642.1
+- 84 16
+
 Dekret vom 17. Juni 2005: n.: Art. 31a, 92a, 92b,
 110c, 159a, 164a, 241sexies; n.W.: Art. 15, 24-26,
 29, 32, 33, 59, 79, 84, 85, 89, 92, 93, 99, 101, 158,
 162, 163, 189, 203, 207, 208, 240, 241bis
-GS/VS 2005, 87
-1.1.2006
 17
 Änderung vom 9. November 2006: a.: Art. 153bis;
 n.W.: Art. 150, 219bis
-GS/VS 2007, 64
-1.7.2007
 18
 Änderung vom 8. November 2007: a.: Art. 33bis;
 n.: Art. 14a, 14b, 16a, 33a, 33b, 33c, 33d,
 241septies; n.W.: Art. 14, 16, 29, 33, 56, 85, 90, 91,
-1.1.2007
 159, 207, 209
-Abl. Nr. 49/2007
-1.1.2008
 19
 Änderung vom 9. September 2008: n.W.: Art.
 239quater (gültig längstens bis zum 31. Dezember
 2012)
-Abl. Nr. 40/2008
-1.1.2008
+20
+Änderung vom 12. Dezember 2008: n.: Art.
+138bis, 164b, 166bis, 167bis; n.W.: Art. 28 Abs. 2,
+29, 31, 56, 112, 186, 218, 219bis, 238
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+GS/VS 2005, 87
+
+1.1.2006
+
+GS/VS 2007, 64
+
+1.7.2007
+
+Abl. Nr. 49/2007
+
+1.1.2007
+1.1.2008
+
+Abl. Nr. 40/2008
+
+1.1.2008
+
+Abl. Nr. 3/2009
+
+1.1.2009
+1.1.2010
