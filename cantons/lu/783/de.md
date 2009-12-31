@@ -3,230 +3,104 @@ jurisdiction: "LU"
 number: "783"
 title: "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59278/de"
+version: "2010-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/783/versions/2507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11219"
-format: "pdf"
+format: "lexwork"
 ---
-
-SRL-Nummer
 
 783
 
-Titel
+Gesetz<br>über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege
 
-Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen
-Strassen und Wege
+(GVM)
 
-Abkürzung
+vom 10.04.1973 (Stand 01.01.2010)
 
-GVM
+Der Grosse Rat des Kantons Luzern,
 
-Datum
+nach Einsichtnahme in die Botschaft des Regierungsrates vom 20. November 1972[^1],
 
-10. April 1973
+beschliesst:
 
-Inkrafttreten
+###### § 1 Grundsatz
 
-1. Juli 1973
+<sup>1</sup> Der Verkehr mit Motorfahrzeugen ist unter Vorbehalt der §§ 3 und 4 verboten:
 
-Fundstelle
+- a. ausserhalb der öffentlichen Strassen und Wege im Sinne des Bundesgesetzes über den Strassenverkehr[^2];
+- b. auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen sowie auf Wegen anderer Art, die sich für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich nicht dafür bestimmt sind.
+
+###### § 2 Motorfahrzeuge
+
+<sup>1</sup> Das Gesetz gilt für alle Motorfahrzeuge im Sinne von Art. 7 des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958, namentlich auch für Motorschlitten, Raupenfahrzeuge, Luftkissenfahrzeuge und andere geländegängige Fahrzeuge.
+
+###### § 3 Ausnahmen ohne Bewilligung
+
+<sup>1</sup> Vom Verbot des § 1 sind ausgenommen:
+
+- a. die berufliche oder dienstliche Verwendung von Motorfahrzeugen für:
+  -  Land- und Forstwirtschaft, einschliesslich Gartenbau;
+  -  medizinische Betreuung, Sanitäts- und Rettungsdienst;
+  -  Polizei, Feuerwehr, Ölwehr;
+  -  Armee, Zivilschutz, Gesamtverteidigung und Katastrophenhilfe;
+  -  Hoch- und Tiefbau, einschliesslich Strassenunterhalt;
+  -  werkinternen Verkehr;
+- b. der Motorfahrzeugverkehr der Berechtigten auf privaten Strassen, Wegen und Plätzen, die für den Verkehr mit Motorfahrzeugen bestimmt oder geeignet sind;
+- c. der Zubringerdienst zu abgelegenen Gebäuden, die auf öffentlichen Strassen nicht erreichbar sind, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung geben;
+- d. der Einsatz von Fahrzeugen der Pisten- und Loipenbearbeitung, wenn sie mit Kontrollschildern und Fahrzeugausweis versehen sind und der Führer den entsprechenden Führerausweis besitzt.
+
+###### § 4 Ausnahmen mit Bewilligung
+
+<sup>1</sup> Die Luzerner Polizei[^3] kann Ausnahmebewilligungen erteilen, wenn eine Notlage oder besondere Bedürfnisse dies rechtfertigen. \*
+
+<sup>2</sup> Die erlaubte Strecke oder Region, der Verwendungszweck und allfällige Auflagen sind in der Bewilligung anzugeben.
+
+<sup>3</sup> Bei Missbrauch ist die Bewilligung zu entziehen.
+
+###### § 5 Haftpflichtversicherung
+
+<sup>1</sup> Die Ausnahmen der §§ 3 und 4 gelten nur für Motorfahrzeuge, für welche eine Haftpflichtversicherung besteht, die den Mindestanforderungen des Bundesgesetzes über den Strassenverkehr genügt.
+
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundesrechtes für bundeseigene Fahrzeuge.
+
+###### § 6 \* Rechtsmittel
+
+<sup>1</sup> Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^4] angefochten werden.
+
+###### § 7 Strafbestimmung
+
+<sup>1</sup> Mit Busse wird bestraft, wer den Vorschriften des § 1 und des § 5 (Versicherungspflicht) zuwiderhandelt. \*
+
+###### § 8 \* …
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Juli 1973 in Kraft. Es ist zu veröffentlichen[^5].
 
 G XVIII 338
 
-Änderungen
+# Änderungstabelle - nach Paragraf
 
-Tabelle (20KB)
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.04.1973 | 01.07.1973 | Erstfassung | G XVIII 338 |
+| § 4 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 6 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 7 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 8 | 16.06.2008 | 01.01.2009 | aufgehoben | G 2008 333 |
 
-Rechtstext
+# Änderungstabelle - nach Beschlussdatum
 
-HTML
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.04.1973 | 01.07.1973 | Erlass | Erstfassung | G XVIII 338 |
+| 11.09.2006 | 01.01.2007 | § 7 Abs. 1 | geändert | G 2006 277 |
+| 16.06.2008 | 01.01.2009 | § 4 Abs. 1 | geändert | G 2008 333 |
+| 16.06.2008 | 01.01.2009 | § 6 | geändert | G 2008 333 |
+| 16.06.2008 | 01.01.2009 | § 8 | aufgehoben | G 2008 333 |
 
-PDF (94KB)
-
-Tabelle der Änderungen des Gesetzes über die Verwendung von Motorfahrzeugen ausserhalb
-der öffentlichen Strassen und Wege vom 10. April 1973 (G XVIII 338)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-1.
-2.
-
-EGUSG
-6. 3. 89
-Strafprozess11. 9. 06
-ordnung, Änderung
-Änderung
-16. 6. 08
-
-3.
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-K 1989 494
-K 2006 2147
-
-G 1989 197
-G 2006 277
-
-§§ 4, 6, 8
-§7
-
-geändert
-geändert
-
-K 2008 1660
-
-G 2008 333
-
-§8
-§§ 4, 6
-
-aufgehoben
-geändert
-
-1
-
-SRL Nr. 783
-Gesetz
-über die Verwendung von Motorfahrzeugen
-ausserhalb der öffentlichen Strassen und Wege
-vom 10. April 1973*
-
-Der Grosse Rat des Kantons Luzern,
-nach Einsichtnahme in die Botschaft des Regierungsrates vom 20. November 19721,
-beschliesst:
-
-§1
-
-Grundsatz
-
-Der Verkehr mit Motorfahrzeugen ist unter Vorbehalt der §§ 3 und 4 verboten:
-a. ausserhalb der öffentlichen Strassen und Wege im Sinne des Bundesgesetzes über
-den Strassenverkehr2;
-b. auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen sowie auf Wegen anderer
-Art, die sich für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich
-nicht dafür bestimmt sind.
-
-§2
-
-Motorfahrzeuge
-
-Das Gesetz gilt für alle Motorfahrzeuge im Sinne von Art. 7 des Bundesgesetzes über
-den Strassenverkehr vom 19. Dezember 19583, namentlich auch für Motorschlitten,
-Raupenfahrzeuge, Luftkissenfahrzeuge und andere geländegängige Fahrzeuge.
-
-§3
-
-Ausnahmen ohne Bewilligung
-
-Vom Verbot des § 1 sind ausgenommen:
-a. die berufliche oder dienstliche Verwendung von Motorfahrzeugen für:
-1. Land- und Forstwirtschaft, einschliesslich Gartenbau;
-* G XVIII 338
-1
-GR 1972 866
-2
-SR 741.01
-3
-SR 741.01
-
-2
-
-Nr. 783
-
-2. medizinische Betreuung, Sanitäts- und Rettungsdienst;
-3. Polizei, Feuerwehr, Ölwehr;
-4. Armee, Zivilschutz, Gesamtverteidigung und Katastrophenhilfe;
-5. Hoch- und Tiefbau, einschliesslich Strassenunterhalt;
-6. werkinternen Verkehr;
-b. der Motorfahrzeugverkehr der Berechtigten auf privaten Strassen, Wegen und Plätzen, die für den Verkehr mit Motorfahrzeugen bestimmt oder geeignet sind;
-c. der Zubringerdienst zu abgelegenen Gebäuden, die auf öffentlichen Strassen nicht
-erreichbar sind, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung geben;
-d. der Einsatz von Fahrzeugen der Pisten- und Loipenbearbeitung, wenn sie mit Kontrollschildern und Fahrzeugausweis versehen sind und der Führer den entsprechenden Führerausweis besitzt.
-
-§4
-
-Ausnahmen mit Bewilligung
-
-1
-
-Die Kantonspolizei kann Ausnahmebewilligungen erteilen, wenn eine Notlage oder besondere Bedürfnisse dies rechtfertigen.4
-2
-Die erlaubte Strecke oder Region, der Verwendungszweck und allfällige Auflagen sind
-in der Bewilligung anzugeben.
-3
-
-Bei Missbrauch ist die Bewilligung zu entziehen.
-
-§5
-
-Haftpflichtversicherung
-
-1
-
-Die Ausnahmen der §§ 3 und 4 gelten nur für Motorfahrzeuge, für welche eine Haftpflichtversicherung besteht, die den Mindestanforderungen des Bundesgesetzes über den
-Strassenverkehr5 genügt.
-2
-
-Vorbehalten bleiben die Vorschriften des Bundesrechtes für bundeseigene Fahrzeuge.
-
-§ 66
-
-Rechtsmittel
-Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege7 angefochten werden.
-
-§7
-
-Strafbestimmung
-Mit Busse8 wird bestraft, wer den Vorschriften des § 1 und des § 5 (Versicherungspflicht) zuwiderhandelt.
-
-4
-
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-SR 741.01
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-7
-SRL Nr. 40
-8
-Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
-dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-5
-6
-
-Nr. 783
-
-3
-
-§ 89
-§9
-
-Inkrafttreten
-
-Dieses Gesetz tritt am 1. Juli 1973 in Kraft. Es ist zu veröffentlichen10.
-
-Luzern, 10. April 1973
-Im Namen des Grossen Rates
-Der Präsident: Erwin Müller
-Die Sekretäre: Josef Stöckli, Kurt Stalder
-
-9
-
-Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-Dieses Gesetz wurde am 14. April 1973 im Kantonsblatt veröffentlicht (K 1973 513). Die Referendumsfrist lief am 12. Juni 1973 unbenützt ab (K 1973 788).
-10
+[^1]: GR 1972 866
+[^2]: SR 741.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^4]: SRL Nr. 40
+[^5]: Dieses Gesetz wurde am 14. April 1973 im Kantonsblatt veröffentlicht (K 1973 513). Die Referendumsfrist lief am 12. Juni 1973 unbenützt ab (K 1973 788).
