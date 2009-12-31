@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20070701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 1° luglio 2007)
+del 18 marzo 2004 (Stato 1° gennaio 2010)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 3 e 23
@@ -119,9 +119,11 @@ poste (LPO).
 2 La Banca nazionale fornisce ulteriori definizioni nell’allegato alla presente ordi-
 
 nanza e nel modulo di notifica.
-3 A complemento sono determinanti le definizioni contenute nelle prescrizioni della
+3A
 
-Commissione federale delle banche in materia di allestimento dei conti delle banche10.
+complemento sono determinanti le definizioni contenute nelle prescrizioni
+dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) in materia di
+presentazione dei conti di banche10.11
 
 6
 7
@@ -129,6 +131,7 @@ Commissione federale delle banche in materia di allestimento dei conti delle ban
 8
 9
 10
+11
 
 2
 
@@ -140,8 +143,10 @@ all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la LF del del 17 
 sulla sorveglianza degli assicuratori (RS 961.01).
 RS 831.40
 RS 783.0
-Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB del
-14 dic. 1994 sulle prescrizioni in materia di allestimento dei conti (DPAC-CFB).
+Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA 2008/2
+del 20 nov. 2008 concernenti la presentazione dei conti di banche.
+Nuovo testo giusta il n. I dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6373).
 
 Ordinanza sulla Banca nazionale
 
@@ -338,7 +343,7 @@ della Banca nazionale.
 3 I terzi devono provare di avere adottato le misure tecniche e organizzative neces-
 
 sarie all’elaborazione di questi dati conformemente all’ordinanza del 14 giugno
-199311 relativa alla legge federale sulla protezione dei dati.
+199312 relativa alla legge federale sulla protezione dei dati.
 Art. 10
 
 Forma delle dichiarazioni
@@ -356,7 +361,7 @@ Confidenzialità e protezione dei dati
 confidenziale i dati raccolti. Esse provvedono affinché i dati raccolti siano conservati in un luogo sicuro.
 2 La conservazione delle dichiarazioni delle persone tenute a informare dopo la loro
 
-elaborazione è retta dalla legge federale del 26 giugno 199812 sull’archiviazione.
+elaborazione è retta dalla legge federale del 26 giugno 199813 sull’archiviazione.
 
 Capitolo 3: Riserve minime
 Art. 12
@@ -368,8 +373,8 @@ Campo d’applicazione
 
 tenere riserve minime a livello di gruppo.
 
-11
 12
+13
 
 RS 235.11
 RS 152.1
@@ -478,8 +483,8 @@ chiuso deve versare alla Banca nazionale, per il numero di giorni del rispettivo
 periodo di riferimento, un interesse sull’importo mancante. Il saggio d’interesse
 supera di 4 punti percentuali il tasso overnight per gli investimenti in franchi, che
 doveva essere versato nella media del rispettivo periodo di riferimento. La base è
-costituita dal «repo overnight index» (BNS). In caso di inadempimento è dovuto un
-importo di almeno 500 franchi.13
+costituita dal SARON (fixing alla fine della giornata di negoziazione). In caso di
+inadempimento è dovuto un importo di almeno 500 franchi.14
 2 La Banca nazionale impone alla banca di pagare l’interesse fino alla fine del
 
 secondo mese successivo alla chiusura del periodo di riferimento. La banca che non
@@ -518,10 +523,10 @@ attraverso i quali sono computati e gestiti crediti e impegni monetari tra clien
 unico e medesimo intermediario finanziario (cosiddetti sistemi di pagamento interni
 o «inhouse») qualora l’esercente sia assoggettato a una vigilanza prudenziale.
 
-13
+14
 
-Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2791).
+Nuovo testo giusta il n. I dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6373).
 
 7
 
@@ -539,8 +544,7 @@ nazionale. A questo scopo essa richiede dall’esercente i dati e i documenti ne
 stabilisce un termine per il loro inoltro e la forma della dichiarazione.
 2 Prima di constatare se il sistema è importante per la stabilità del sistema finanziario
 
-svizzero e se l’esercente deve pertanto adempiere le esigenze minime, essa gli fornisce la possibilità di prendere posizione e consulta la Commissione federale delle
-banche.
+svizzero e se l’esercente deve pertanto adempiere le esigenze minime, essa gli fornisce la possibilità di prendere posizione e consulta la FINMA15.
 3 La Banca nazionale comunica all’esercente per scritto questo accertamento.
 4 L’esercente che non condivide l’accertamento della Banca nazionale può chiedere
 
@@ -567,6 +571,8 @@ presso gli intermediari finanziari gravi problemi di credito o di liquidità.
 2 Per accertare se un sistema è importante per la stabilità del sistema finanziario
 
 svizzero, la Banca nazionale considera in particolare:
+
+15
 
 8
 
@@ -598,6 +604,10 @@ f.
 
 la possibilità dei partecipanti di ripiegare rapidamente sul sistema di un altro
 esercente per la gestione di operazioni.
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
+è stato tenuto conto in tutto il presente testo.
 
 Ordinanza sulla Banca nazionale
 
@@ -645,9 +655,9 @@ all’azienda (compliance).
 6 Esso
 
 fa esaminare periodicamente da un ufficio interno o esterno qualificato
-l’adeguatezza e l’osservanza delle procedure e delle concezioni tecniche, in particolare nell’ambito della politica di sicurezza e della gestione dei rischi.14
+l’adeguatezza e l’osservanza delle procedure e delle concezioni tecniche, in particolare nell’ambito della politica di sicurezza e della gestione dei rischi.16
 
-14
+16
 
 Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2791).
@@ -698,7 +708,7 @@ sistema, accordi esaurienti sui diritti e sugli obblighi reciproci.
 4 L’esercente verifica periodicamente l’efficacia e l’attuabilità delle basi contrattuali
 
 secondo gli ordinamenti giuridici applicabili e prende provvedimenti adeguati per
-limitare eventuali rischi giuridici.15
+limitare eventuali rischi giuridici.17
 Art. 25
 
 Controllo dei rischi legati ai crediti e alla liquidità da parte
@@ -717,7 +727,7 @@ di partecipazione al sistema.
 
 procedimenti e strumenti tali da consentire la registrazione, limitazione e sorveglianza ininterrotte di questi rischi.
 
-15
+17
 
 10
 
@@ -883,7 +893,8 @@ Verificabilità
 
 1 L’esercente assicura che le operazioni siano registrate per tutti gli stadi di elabora-
 
-zione essenziali, in particolare al momento dell’immissione nel sistema e dell’emissione dallo stesso.
+zione essenziali, in particolare al momento dell’immissione nel sistema e
+dell’emissione dallo stesso.
 2 Gli interventi manuali sul sistema, come le modifiche del software o dei parametri
 
 del sistema, devono essere registrati e sorvegliati.
@@ -901,7 +912,7 @@ za dell’esercente, a mezzi finanziari sufficienti o a competenze tecniche e op
 3 Esso può limitare l’accesso, se in tal modo è possibile ottenere una diminuzione
 
 dei rischi o un aumento dell’efficienza e tale effetto non è ottenibile con altre misure. Se l’accesso a un sistema è limitato per ragioni d’efficienza, la Banca nazionale
-consulta la Commissione della concorrenza (Comco) nel quadro della sua valutazione
+consulta la Commissione della concorrenza nel quadro della sua valutazione
 4 L’esercente stabilisce e pubblica le condizioni di partecipazione.
 
 Art. 34
@@ -1006,7 +1017,7 @@ b.
 gli eventi che limitano in maniera essenziale la disponibilità del sistema
 secondo l’articolo 30.
 
-Art. 3716
+Art. 3718
 
 Adeguamento delle basi contrattuali
 
@@ -1014,7 +1025,7 @@ Adeguamento delle basi contrattuali
 
 delle basi contrattuali concernenti:
 
-16
+18
 
 14
 
@@ -1052,9 +1063,9 @@ Raccomandazioni della Banca nazionale
 1 Se un sistema non soddisfa le esigenze minime del presente capitolo, la Banca
 
 nazionale formula una raccomandazione all’attenzione dell’esercente.
-2 Prima di emanare la raccomandazione, la Banca nazionale consulta la Commis-
+2 Prima di emanare la raccomandazione, la Banca nazionale consulta la FINMA e
 
-sione federale delle banche e concede all’esercente la possibilità di prendere posizione.
+concede all’esercente la possibilità di prendere posizione.
 Art. 39
 
 Decisioni della Banca nazionale
@@ -1064,7 +1075,9 @@ Decisioni della Banca nazionale
 Banca nazionale emana una decisione qualora l’esercente non osservi una
 raccomandazione o chieda l’emanazione di una decisione.
 
-2 Prima di emanare la decisione, la Banca nazionale consulta la Commissione federale delle banche e concede all’esercente la possibilità di prendere posizione.
+2 Prima di emanare la decisione, la Banca nazionale consulta la FINMA e concede
+
+all’esercente la possibilità di prendere posizione.
 
 Capitolo 5: Controllo
 Art. 40
@@ -1108,7 +1121,7 @@ La presente ordinanza entra in vigore il 1° maggio 2004.
 
 Ordinanza sulla Banca nazionale
 
-Allegato17
+Allegato19
 Denominazione della
 rilevazione:
 
@@ -1116,14 +1129,13 @@ Bilancio mensile dettagliato
 
 Oggetto della rilevazione:
 
-Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni della Commissione federale
-delle banche concernenti l’allestimento dei conti
-delle banche18; suddivisione per durata residua,
-valuta (franco svizzero, dollaro US, euro, yen), sede
-o domicilio dei clienti in Svizzera o all’estero nonché
-settori economici; registrazione dei crediti e impegni
-non monetari iscritti a bilancio per operazioni di
-prestito e di pronti contro termine
+Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni della FINMA concernenti la
+presentazione dei conti di banche20; suddivisione per
+durata residua, valuta (franco svizzero, dollaro US,
+euro, yen), sede o domicilio dei clienti in Svizzera o
+all’estero nonché settori economici; registrazione dei
+crediti e impegni non monetari iscritti a bilancio per
+operazioni di prestito e di pronti contro termine
 
 Tipo di rilevazione:
 
@@ -1155,15 +1167,15 @@ statistica relativa alla massa monetaria)
 
 Disposizioni speciali:
 
-17
-18
+19
+20
 
 –
 
-Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2791).
-Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB
-del 14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
+Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6373).
+Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA 2008/2
+del 20 nov. 2008 concernenti la presentazione dei conti di banche.
 
 17
 
@@ -1188,8 +1200,8 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Le banche le cui somme delle poste di bilancio
-rilevanti per M3 superano 300 milioni di franchi
+Banche le cui somme delle poste di bilancio rilevanti
+per M3 superano 1,5 miliardi di franchi
 
 Livello della rilevazione:
 
@@ -1221,26 +1233,23 @@ Statistica dettagliata di fine anno
 
 Oggetto della rilevazione:
 
-Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni della Commissione federale delle banche concernenti l’allestimento dei conti
-delle banche19 (in funzione dell’impiego degli utili);
-suddivisione per durata residua, valuta (franco svizzero, dollaro US, euro, yen), sede o domicilio dei
-clienti in Svizzera o all’estero nonché settori economici; conto economico e dati complementari; ripartizione per Stato degli attivi e passivi e delle operazioni fiduciarie; registrazione dei crediti e impegni
-non monetari iscritti a bilancio per operazioni di
-prestito e di pronti contro termine
+Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni della FINMA concernenti
+la presentazione dei conti di banche21; suddivisione
+per durata residua, valuta (franco svizzero, dollaro
+US, euro, yen), sede o domicilio dei clienti in Svizzera o all’estero; conto economico e dati complementari; ripartizione per Stato degli attivi e passivi e
+delle operazioni fiduciarie; registrazione dei crediti e
+impegni non monetari iscritti a bilancio per operazioni di prestito e di pronti contro termine
 
 Tipo di rilevazione:
 
 Rilevazione totale
 Rilevazione parziale per la ripartizione per Stato
-nonché per la ripartizione per settori economici
 
 Istituti tenuti a informare:
 
 Tutte le banche
 Ripartizione per Stato: banche che devono inoltrare
 la statistica relativa alle divise in euro
-Ripartizione per settori economici: banche i cui attivi
-in Svizzera superano 900 milioni di franchi
 
 Livello della rilevazione:
 
@@ -1259,10 +1268,10 @@ Disposizioni speciali:
 
 –
 
-19
+21
 
-Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB
-del 14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
+Art. 23–27 dell’ordinanza del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA
+2008/2 del 20 nov. 2008 concernenti la presentazione dei conti di banche.
 
 19
 
@@ -1278,9 +1287,10 @@ Statistica relativa al volume dei crediti
 Oggetto della rilevazione:
 
 Attività creditizia (limiti, impiego, accantonamenti,
-ammortamenti); ripartizione dei crediti per tipo di
-credito (crediti di costruzioni, crediti ipotecari e altri
-crediti), per rami economici, sede o domicilio dei
+ammortamenti) e crediti a rischio; ripartizione dei
+crediti per poste di bilancio (crediti ipotecari e crediti
+[garantiti e non garantiti] verso i clienti), per durata
+residua, per rami economici, sede o domicilio dei
 clienti in Svizzera o all’estero nonché dimensioni
 dell’impresa del beneficiario del credito
 
@@ -1290,8 +1300,7 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Banche i cui crediti al settore non bancario in Svizzera rispettivamente all’estero superano 280 milioni
-di franchi
+Banche i cui crediti al settore non bancario in Svizzera superano 280 milioni di franchi
 
 Livello della rilevazione:
 
@@ -1319,12 +1328,15 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Rilevazione preliminare concernente la statistica
-relativa al volume dei crediti
+Statistica relativa alla qualità dei crediti
 
 Oggetto della rilevazione:
 
-Poste scelte della statistica sul volume dei crediti
+Indicazioni sulla qualità dei crediti (probabilità di
+inadempienza e perdita attesa) e sulla quantità dei
+crediti (crediti verso i clienti e crediti ipotecari);
+ripartizione per rami economici, nonché sede o
+domicilio dei clienti in Svizzera o all’estero.
 
 Tipo di rilevazione:
 
@@ -1332,22 +1344,21 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Banche che devono fornire dati nell’ambito della
-rilevazione riguardante le poste scelte di bilancio per
-la statistica monetaria
+Banche, le cui voci di bilancio «crediti verso i clienti» e «crediti ipotecari in Svizzera» superano in totale
+15 miliardi di franchi
 
 Livello della rilevazione:
 
-Direzione
+Gruppo di società (conglomerato)
 
 Periodicità:
 
-Mensile
+Trimestrale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
 
-10 giorni
+2 mesi
 
 Disposizioni speciali:
 
@@ -1423,10 +1434,11 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Banche che inoltrano dati nel quadro della rilevazione di poste di bilancio scelte per la statistica relativa
-alla massa monetaria (senza i banchieri privati che
-non si rivolgono al pubblico per raccogliere depositi
-di capitali)
+Banche il cui totale dei depositi di risparmio in
+franchi, altri impegni verso i clienti e obbligazioni di
+cassa in Svizzera supera 500 milioni di franchi
+(senza i banchieri privati che non si rivolgono al
+pubblico per raccogliere depositi di capitali)
 
 Livello della rilevazione:
 
@@ -1458,11 +1470,12 @@ Portafogli titoli
 
 Oggetto della rilevazione:
 
-Entità dei titoli nei depositi dei clienti aperti; ripartizione per categorie di titoli (in particolare valori del
-mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati, altri titoli), provenienza
-dell’emittente (Svizzera o estero) e valuta; ripartizione dei titolari di deposito per settori economici e per
-sede o domicilio in Svizzera o all’estero; entità dei
-titoli prestati
+Entità dei titoli nei depositi aperti dei clienti; ripartizione per categorie di titoli (in particolare valori del
+mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di
+capitale, prodotti strutturati), provenienza dell’emittente (Svizzera o estero) e valuta; ripartizione dei
+titolari di deposito per settori economici e per sede o
+domicilio in Svizzera o all’estero; entità dei titoli
+prestati
 
 Tipo di rilevazione:
 
@@ -1473,7 +1486,6 @@ Istituti tenuti a informare:
 Le banche la cui situazione di deposito supera 4,3
 miliardi di franchi procedono a una notifica mensile;
 tutte le altre banche procedono a una notifica annuale
-nell’ambito della statistica dettagliata di fine anno
 
 Livello della rilevazione:
 
@@ -1506,13 +1518,13 @@ Cifre d’affari concernenti titoli
 
 Oggetto della rilevazione:
 
-Cifre d’affari concernenti depositi di clienti aperti
+Cifre d’affari concernenti depositi aperti dei clienti,
 provenienti da operazioni di compravendita; ripartizione dei titolari di deposito per sede o domicilio in
 Svizzera o all’estero; ripartizione delle cifre d’affari
 per categorie di titoli (in particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni,
 azioni, quote di investimenti collettivi di capitale,
-prodotti strutturati, altri titoli), provenienza
-dell’emittente (Svizzera o estero) nonché per valuta
+prodotti strutturati), provenienza dell’emittente
+(Svizzera o estero) nonché per valuta
 
 Tipo di rilevazione:
 
@@ -1558,10 +1570,11 @@ ripartizione dei valori patrimoniali in Svizzera e
 all’estero per valuta e categorie d’investimento
 (strumenti del mercato monetario, crediti da operazioni di pensione, obbligazioni, azioni e altri titoli di
 partecipazione, quote di altri investimenti collettivi
-di capitale, fondi e immobili, altri titoli); ripartizione
-degli impegni in Svizzera e all’estero; ripartizione
-degli investimenti collettivi di capitale secondo la
-forma giuridica; conto economico
+di capitale, fondi e immobili, prodotti strutturati, altri
+titoli); ripartizione degli impegni in Svizzera e all’estero; ripartizione degli investimenti collettivi di
+capitale secondo la forma giuridica e secondo il tipo
+di investimento collettivo aperto previsto dalla legge;
+conto economico
 
 Tipo di rilevazione:
 
@@ -1571,9 +1584,7 @@ Istituti tenuti a informare:
 
 Direzioni di fondi svizzeri, società svizzere per
 investimenti collettivi di capitale secondo la legge
-del 23 giugno 200620 sugli investimenti collettivi,
-nonché rappresentanti di investimenti collettivi esteri
-in Svizzera
+del 23 giugno 200622 sugli investimenti collettivi
 
 Livello della rilevazione:
 
@@ -1592,7 +1603,7 @@ Disposizioni speciali:
 
 –
 
-20
+22
 
 26
 
@@ -1605,13 +1616,12 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Rischi di perdita degli indirizzi in ambito
-interbancario
+Rischi di controparte in ambito interbancario
 
 Oggetto della rilevazione:
 
 Annotazione delle 10 rispettivamente 20 maggiori
-posizioni relativi a crediti e impegni nei confronti di
+posizioni relative a crediti e impegni nei confronti di
 altre banche rispettivamente gruppi bancari in Svizzera e all’estero
 
 Tipo di rilevazione:
@@ -1656,9 +1666,9 @@ Ripartizione per Stato dei portafogli titoli
 Oggetto della rilevazione:
 
 Annotazione delle entità dei titoli di emittenti esteri
-in depositi bancari di clienti svizzeri; ripartizione per
+in depositi aperti dei clienti svizzeri; ripartizione per
 categorie delle entità di titoli (titoli del mercato
-monetario, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati, e altri
+monetario, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati e altri
 titoli) e Stato d’origine degli emittenti
 
 Tipo di rilevazione:
@@ -1838,8 +1848,7 @@ dei pagamenti
 
 Oggetto della rilevazione:
 
-Commercio internazionale con merci (tranne il
-commercio con l’estero in base alla rilevazione della
+Commercio internazionale di merci (tranne il commercio con l’estero in base alla rilevazione della
 Direzione generale delle dogane) e servizi, commercio di transito, redditi internazionali da lavoro e
 capitale, trasferimenti e movimenti di capitale
 (flussi) conformemente alle direttive del Fondo
@@ -1867,13 +1876,12 @@ Trimestrale o annuale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
-
-1 mese
-
 Disposizioni speciali:
 
 32
 
+Notifica trimestrale: 1 mese;
+Notifica annuale: 3 mesi
 L’obbligo di fornire informazioni è adempiuto anche
 se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento
 
@@ -1885,8 +1893,8 @@ Denominazione della
 rilevazione:
 
 Crediti e impegni finanziari nei confronti
-dell’estero e investimenti diretti (statistica dei
-beni all’estero)
+dell’estero e investimenti diretti (statistica del
+patrimonio all’estero)
 
 Oggetto della rilevazione:
 
@@ -1919,8 +1927,8 @@ Termine d’inoltro dopo il
 giorno di riferimento:
 Disposizioni speciali:
 
-1 mese (notifiche trimestrali), 3 mesi (notifiche
-annuali)
+Notifica trimestrale: 1 mese
+Notifica annuale: 3 mesi
 –
 
 33
@@ -1946,10 +1954,7 @@ Rilevazione parziale
 Istituti tenuti a informare:
 
 Banche, commercianti di titoli e gestori patrimoniali
-i cui beni all’estero, rispettivamente impegni
-all’estero, superano 500 milioni di franchi e/o che
-amministrano per clienti stranieri titoli di un valore
-superiore a 500 milioni di franchi
+i cui beni all’estero, rispettivamente impegni all’estero, superano 1,5 miliardi di franchi e/o che amministrano per clienti stranieri titoli di un valore superiore a 1,5 miliardi di franchi
 
 Livello della rilevazione:
 
@@ -2162,8 +2167,8 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Traffico scritturale dei pagamenti – traffico
-degli assegni
+Traffico scritturale dei pagamenti – traffico degli
+assegni
 
 Oggetto della rilevazione:
 
