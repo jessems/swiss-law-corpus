@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB)"
 short: "LCB"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ et militaires et des biens militaires spécifiques
 946.202
 
 (Loi sur le contrôle des biens, LCB)
-du 13 décembre 1996 (Etat le 1er janvier 2009)
+du 13 décembre 1996 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1,
-vu l’art. 64bis de la constitution fédérale2;3
+vu l’art. 64bis de la constitution2,3
 vu le message du Conseil fédéral du 22 février 19954,
 arrête:
 
@@ -50,8 +50,8 @@ RO 1997 1697
 1
 Cette compétence correspond à l’art. 54, al. 1 de la cst. du 18 avril 1999 (RS 101).
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 123 de la cst. du
-18 avril 1999 (RS 101).
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 123 de la
+Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
@@ -258,27 +258,30 @@ prescriptions plus rigoureuses du droit de procédure en cas de présomption d�
 punissables.
 2 Ils peuvent faire appel aux organes de police des cantons et des communes ainsi
 
-qu’aux organes d’enquête de l’administration fédérale des douanes. En présence
-d’indices d’infraction à la présente loi, ils peuvent faire appel au Service d’analyse et
-de prévention et aux organes de police compétents de la Confédération.12
+qu’aux organes d’enquête de l’administration fédérale des douanes.12 En présence
+d’indices d’infraction à la présente loi, ils peuvent faire appel au Service de renseignement de la Confédération et aux organes de police compétents de cette dernière.13
 3 Les organes de contrôle sont habilités, dans la limite des objectifs de la présente
 
 loi, à traiter des données personnelles. En ce qui concerne les données personnelles
-sensibles, seules peuvent être traitées les données sur des poursuites ou des sanctions
-pénales et administratives. Le traitement d’autres données personnelles sensibles est
-autorisé lorsqu’il est indispensable au règlement d’un cas.
 
 12
+
+13
 
 4
 
 Nouvelle teneur selon le ch. I 8 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
 légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+Nouvelle teneur de la phrase selon le ch. I 9 de l’O du 4 déc. 2009 concernant l’adaptation
+de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
 
 Loi sur le contrôle des biens
 
 946.202
 
+sensibles, seules peuvent être traitées les données sur des poursuites ou des sanctions
+pénales et administratives. Le traitement d’autres données personnelles sensibles est
+autorisé lorsqu’il est indispensable au règlement d’un cas.
 4 Les organes de contrôle sont tenus au secret de fonction et doivent prendre, dans la
 
 limite de leurs compétences, toutes les précautions propres à éviter l’espionnage
@@ -294,7 +297,7 @@ Compétence et procédure
 
 Le Conseil fédéral désigne les services compétents et règle le détail de la procédure.
 Le contrôle à la frontière incombe aux organes de douane.
-Art. 1213
+Art. 1214
 
 Voies de droit
 
@@ -309,7 +312,7 @@ par le biais des rapports sur la politique économique extérieure.
 
 Section 5
 
-Dispositions pénales14
+Dispositions pénales15
 
 Art. 14
 
@@ -318,22 +321,15 @@ Crimes et délits
 1 Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus
 
 quiconque, intentionnellement:
-
-13
+a.
 
 14
 
-a.
+15
 
 sans être titulaire d’un permis, fabrique, entrepose, transfère, utilise, importe,
 exporte, fait transiter ou se livre au courtage des marchandises ou n’observe
 pas les conditions et les charges prévues dans un permis;
-
-b.
-
-sans être titulaire d’un permis, transfère des technologies ou des logiciels à
-des destinataires à l’étranger ou se livre à leur courtage ou n’observe pas les
-conditions et les charges prévues dans un permis;
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
@@ -347,6 +343,12 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 946.202
 
 Commerce extérieur
+
+b.
+
+sans être titulaire d’un permis, transfère des technologies ou des logiciels à
+des destinataires à l’étranger ou se livre à leur courtage ou n’observe pas les
+conditions et les charges prévues dans un permis;
 
 c.
 
@@ -399,26 +401,20 @@ d’exécution dont la violation est déclarée punissable, ou encore à une dé
 4 L’action pénale se prescrit par cinq ans. En cas d’interruption de la prescription, ce
 
 délai ne peut être dépassé de plus de la moitié.
-Art. 15a15
+
+6
+
+Loi sur le contrôle des biens
+
+Art. 15a16
+
+946.202
 
 Inobservation de prescriptions d’ordre
 
 1 Sera puni d’une amende de 5000 francs au plus quiconque, intentionnellement ou
 
 par négligence, contrevient:
-
-15
-
-6
-
-Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
-sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
-
-Loi sur le contrôle des biens
-
-946.202
-
 a.
 
 à une disposition de la présente loi ou à une disposition d’exécution dont la
@@ -435,8 +431,8 @@ Art. 16
 Infractions dans les entreprises
 
 En cas d’infraction commise dans une entreprise, l’art. 6 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif16 est applicable.
-Art. 1717
+22 mars 1974 sur le droit pénal administratif17 est applicable.
+Art. 1718
 
 Confiscation de matériel
 
@@ -444,31 +440,33 @@ Le juge prononce, alors même qu’aucune personne déterminée n’est punissab
 confiscation du matériel en cause si aucune garantie ne peut être donnée pour une
 utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit
 éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
-confisquées18.
+confisquées19.
 Art. 18
 
 Juridiction, obligation de dénoncer
 
 1 La poursuite et le jugement des infractions visées aux art. 14 et 15 relèvent de la
 
-juridiction pénale fédérale.19
-1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif20 est applicable à
-
-la poursuite et au jugement des infractions visées à l’art. 15a.21
+juridiction pénale fédérale.20
+1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif21 est applicable à
+la poursuite et au jugement des infractions visées à l’art. 15a.22
 2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
 
 police des cantons et des communes, ainsi que les organes des douanes sont tenus de
-dénoncer au Ministère public de la Confédération les infractions à la présente loi
-qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
 
 16
+
 17
 18
 19
-
 20
-21
 
+21
+22
+
+Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
+sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
+vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 RS 313.0
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 19 mars 2004 sur le partage des
 valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
@@ -486,6 +484,9 @@ vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 946.202
 
 Commerce extérieur
+
+dénoncer au Ministère public de la Confédération les infractions à la présente loi
+qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
 
 Section 6
 
@@ -552,17 +553,16 @@ judiciaire internationale.
 niquer les données en question à des organisations internationales ou à des enceintes
 internationales si les conditions prévues à l’al. 3 sont réunies, nonobstant l’exigence
 de réciprocité.
-5 Les dispositions relatives à l’entraide judiciaire internationale en matière pénale
-
-sont réservées.
-
 8
 
 Loi sur le contrôle des biens
 
-Art. 2122
-
 946.202
+
+5 Les dispositions relatives à l’entraide judiciaire internationale en matière pénale
+
+sont réservées.
+Art. 2123
 
 Service d’information
 
@@ -578,7 +578,7 @@ Art. 22
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 Le Département fédéral de l’économie23 peut adapter les listes que le Conseil
+2 Le Département fédéral de l’économie24 peut adapter les listes que le Conseil
 fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
 
 Art. 23
@@ -588,12 +588,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199724
-
-22
+Date de l’entrée en vigueur: 1er octobre 199725
 
 23
+
 24
+25
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des

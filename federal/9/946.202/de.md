@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202
 
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 1. Januar 2009)
+vom 13. Dezember 1996 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -236,9 +236,8 @@ belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehend
 Bestimmungen des Verfahrens- und Prozessrechtes vorbehalten.
 2 Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die
 
-Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen. Bestehen
-Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Dienst für
-Analyse und Prävention und die zuständigen Polizeiorgane des Bundes beiziehen.11
+Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen.11 Bestehen
+Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Nachrichtendienst des Bundes und die zuständigen Polizeiorgane des Bundes beiziehen.12
 3 Die Kontrollorgane können im Rahmen der Zweckbestimmung dieses Gesetzes
 
 Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen
@@ -251,32 +250,37 @@ Art. 11
 Zuständigkeit und Verfahren
 
 Der Bundesrat bezeichnet die zuständigen Stellen und regelt die Verfahren im einzelnen. Die Kontrolle an der Grenze obliegt den Zollorganen.
-Art. 12
-
-Rechtsschutz
-
-Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich
-nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
 11
+
+12
 
 4
 
 Fassung gemäss Ziff. I 8 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
 Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
 Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung des zweiten Satzes gemäss Ziff. I 9 der V vom 4. Dez. 2009 über die Anpassung
+gesetzlicher Bestimmungen infolge der Schaffung des Nachrichtendienstes des Bundes, in
+Kraft seit 1. Jan. 2010 (AS 2009 6921).
 
 Güterkontrollgesetz
 
-Art. 13
+Art. 12
 
 946.202
+
+Rechtsschutz
+
+Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich
+nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+Art. 13
 
 Berichterstattung
 
 Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
 
-5. Abschnitt: Strafbestimmungen12
+5. Abschnitt: Strafbestimmungen13
 Art. 14
 
 Verbrechen und Vergehen
@@ -298,7 +302,7 @@ c.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-d.13 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
+d.14 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
 anmeldet;
 e.
 
@@ -317,19 +321,11 @@ Busse bis zu 5 Millionen Franken verbunden werden.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Gefängnis bis zu sechs Monaten
 
 oder Busse bis zu 100 000 Franken.
-Art. 15
-
-Übertretungen
-
-1 Mit Haft oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
-
-a.
-
-12
 
 13
 
-die Auskünfte, die Herausgabe von Unterlagen oder den Zutritt zu den Geschäftsräumen nach den Artikeln 9 und 10 Absatz 1 verweigert oder in diesem Zusammenhang falsche Angaben macht;
+14
+
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
@@ -339,9 +335,19 @@ Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft se
 5
 
 946.202
-b.
+Art. 15
 
 Aussenhandel
+
+Übertretungen
+
+1 Mit Haft oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+
+a.
+
+die Auskünfte, die Herausgabe von Unterlagen oder den Zutritt zu den Geschäftsräumen nach den Artikeln 9 und 10 Absatz 1 verweigert oder in diesem Zusammenhang falsche Angaben macht;
+
+b.
 
 auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter
 Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem andern Straftatbestand vorliegt.
@@ -351,7 +357,7 @@ Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandel
 4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
 
 chung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 15a14
+Art. 15a15
 
 Ordnungswidrigkeiten
 
@@ -375,8 +381,8 @@ Art. 16
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197415.
-Art. 1716
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197416.
+Art. 1717
 
 Einziehung von Material
 
@@ -384,17 +390,9 @@ Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Perso
 Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine
 rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie
 ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200417 über die Teilung eingezogener Vermögenswerte dem Bund.
-Art. 18
-
-Gerichtsbarkeit und Anzeigepflicht
-
-1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
-
-unterstehen der Bundesstrafgerichtsbarkeit.18
-14
-
+19. März 200418 über die Teilung eingezogener Vermögenswerte dem Bund.
 15
+
 16
 17
 18
@@ -407,14 +405,19 @@ SR 313.0
 Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung
 eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
 SR 312.4
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 
 Güterkontrollgesetz
 
+Art. 18
+
 946.202
 
-1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197419 verfolgt und beurteilt.20
+Gerichtsbarkeit und Anzeigepflicht
+
+1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
+
+unterstehen der Bundesstrafgerichtsbarkeit.19
+1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197420 verfolgt und beurteilt.21
 2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der
 
 Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses
@@ -451,7 +454,9 @@ gebunden sind und in ihrem Bereich Schutz vor Wirtschaftsspionage garantieren.
 mien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben über:
 
 19
+
 20
+21
 
 a.
 
@@ -462,10 +467,8 @@ b.
 Personen, die an der Herstellung, Lieferung oder Vermittlung von Gütern
 beteiligt sind;
 
-c.
-
-die finanzielle Abwicklung des Geschäfts.
-
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 SR 313.0
 Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
 Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
@@ -473,8 +476,11 @@ Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 7
 
 946.202
+c.
 
 Aussenhandel
+
+die finanzielle Abwicklung des Geschäfts.
 
 3 Hält der ausländische Staat Gegenrecht, so können die Behörden des Bundes nach
 
@@ -495,7 +501,7 @@ Organisationen oder Gremien unter den Voraussetzungen von Absatz 3 bekanntgeben,
 5 Die Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben vor-
 
 behalten.
-Art. 2121
+Art. 2122
 
 Informationsdienst
 
@@ -519,11 +525,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199722
-
-21
+Datum des Inkrafttretens: 1. Oktober 199723
 
 22
+
+23
 
 8
 
