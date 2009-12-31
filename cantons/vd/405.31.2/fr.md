@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "405.31.2"
 title: "RÈGLEMENT relatif aux congés sabbatiques du corps enseignant et à leur financement"
 lang: "fr"
-version: "2003-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eec136ef-d4ee-48be-91a0-7d3f5b638d00/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/405.31.2?id=1bf4944d-47f0-4743-86c4-36b798de4ecc"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20897"
 format: "portal-html"
 ---
@@ -27,13 +27,15 @@ arrête
 
 ###### Art. 1[^2]
 
-<sup>1</sup> Le fonds prévu à l'article 87a de la loi scolaire[^1] est alimenté chaque année à hauteur de trois millions.
+<sup>1</sup> Le fonds prévu à l'article 87a de la loi scolaire[^1] est alimenté chaque année à hauteur de un million et demi.
 
-<sup>2</sup> Ce montant suit l'indexation annuelle des salaires telle que décidée par le Conseil d'Etat en application de l'article 25 de la loi sur le personnel.
+<sup>2</sup> Parallèlement, un montant de un million et demi de francs est affecté annuellement aux mesures particulières dans le domaine du secondaire I et du secondaire II prises en vertu des articles 8 et suivants de l'arrêté relatif à la mise en œuvre de la nouvelle politique salariale de l'Etat de Vaud[^3] .
+
+<sup>3</sup> Ces montants suivent l'indexation annuelle des salaires telle que décidée par le Conseil d'Etat en application de l'article 25 de la loi sur le personnel[^4].
 
 ###### Art. 2
 
-<sup>1</sup> Le fonds est exploité par le Département de la formation et de la jeunesse (ci-après : le département). Il est administré par le département des finances. Les modalités d'exploitation sont précisées par des directives émises conjointement par ces départements.
+<sup>1</sup> Le fonds est exploité par le Département de la formation et de la jeunesse (ci-après : le département)[^5]. Il est administré par le département des finances. Les modalités d'exploitation sont précisées par des directives émises conjointement par ces départements.
 
 ###### Art. 3
 
@@ -99,7 +101,7 @@ arrête
 
 ###### Art. 12
 
-<sup>1</sup> La décision du comité peut faire l'objet d'un recours auprès du Tribunal de prud'hommes de l'administration cantonale vaudoise[^3] .
+<sup>1</sup> La décision du comité peut faire l'objet d'un recours auprès du Tribunal de prud'hommes de l'administration cantonale vaudoise .
 
 ###### Art. 13
 
@@ -125,7 +127,7 @@ arrête
 
 [^1]: Loi scolaire du 12.06.1984 (BLV 400.01)
 [^2]: Historique: Modif. 1 du 20.01.2010 (Modification Al. 1-2; entrée en vigueur au 01.01.2010; Introduction Al. 3; entrée en vigueur au 01.01.2010)
-[^3]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^4]: Voir l'organigramme de l'Etat de Vaud
-[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^6]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^3]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
