@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/55388/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/55390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ janvier
 Arrêté
 fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
-§
 
 Etat au
 er
-1 avril 2009
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -193,8 +192,6 @@ collecteur de sous-produits animaux
 
 selon arrêté spécial
 
-Teneur selon A du 18 avril 2007 (FO 2007 N° 30)
-
 Fr.
 
 150.–
@@ -219,6 +216,10 @@ Fr.
 300.– à 600.–
 60.– à 200.–
 
+Teneur selon A du 18 avril 2007 (FO 2007 N° 30) et A du 22 février 2010 (FO 2010 N° 8)
+er
+avec effet rétroactif au 1 janvier 2010
+
 806.15
 2.3.
 
@@ -235,9 +236,21 @@ Protection des animaux
 
 3.1
 
-Examen d'une demande d'expériences sur
+Examen d'une demande d'expérience sur
 animaux
+– octroi d'une autorisation de pratiquer
+l'expérimentation animale
 
+Fr.
+
+400.– / tonne
+
+Fr.
+
+100.–
+
+– frais de traitement selon convention avec le
+SCAV VD
 3.2
 
 3.3.
@@ -250,12 +263,6 @@ Rédaction d'une décision administrative:
 – frais d'enquête et de traitement
 – frais administratifs
 – frais de déplacement
-
-400.– / tonne
-
-Fr.
-
-250.–
 
 selon le tarif horaire (art. 1)
 Fr.
@@ -289,7 +296,15 @@ Animaux trouvés:
 – frais de déplacement
 – émolument téléphonique
 
-Fr.
+4.
+
+Vérifications métrologiques
+
+4.1.
+
+Émoluments de vérification
+
+tarif spécial
 
 Fr.
 
@@ -336,15 +351,13 @@ Fr.
 1.– / km
 Fr.
 2,30 / minute
+selon l'ordonnance sur les
+émoluments de vérification,
+du 23 novembre 2005
 
-4.
+3
 
-Vérifications métrologiques
-
-4.1.
-
-Émoluments de vérification
-
+806.15
 4.2.
 4.2.1.
 
@@ -356,54 +369,42 @@ Pour la première balance (si plusieurs balances
 doivent être vérifiées, la balance ayant la plus
 grande capacité fait référence pour l'application
 du tarif):
-
-selon l'ordonnance sur les
-émoluments de vérification,
-du 23 novembre 2005
-
-3
-
-806.15
 – jusqu'à 5 kg
-– plus de 5 kg jusqu'à 20 kg
-– plus de 20 kg jusqu'à 50 kg
-– plus de 50 kg jusqu'à 100 kg
-– plus de 100 kg jusqu'à 200 kg
-– plus de 200 kg jusqu'à 500 kg
-– plus de 500 kg jusqu'à 1000 kg
-– plus de 1000 kg jusqu'à 2000 kg
-– plus de 2000 kg jusqu'à 3000 kg
-– plus de 3000 kg
+Fr.
+12.– plus de 5 kg jusqu'à 20 kg
+Fr.
+15.– plus de 20 kg jusqu'à 50 kg
+Fr.
+25.– plus de 50 kg jusqu'à 100 kg
+Fr.
+30.– plus de 100 kg jusqu'à 200 kg
+Fr.
+40.– plus de 200 kg jusqu'à 500 kg
+Fr.
+50.– plus de 500 kg jusqu'à 1000 kg
+Fr.
+75.– plus de 1000 kg jusqu'à 2000 kg
+Fr.
+90.– plus de 2000 kg jusqu'à 3000 kg
+Fr.
+110.– plus de 3000 kg
+selon le tarif horaire (art. 1)
 et pour chaque balance supplémentaire:
 – jusqu'à 200 kg
-– plus de 200 kg jusqu'à 1000 kg
-– plus de 1000 kg jusqu'à 3000 kg
-– plus de 3000 kg
+6.– plus de 200 kg jusqu'à 1000 kg
+20.– plus de 1000 kg jusqu'à 3000 kg
+40.– plus de 3000 kg
+selon le tarif horaire (art. 1)
+
 4.2.2.
-
-4.3.3
-
-6.20.40.selon le tarif horaire (art. 1)
 
 Pour le déplacement et le transport du matériel
 lors du contrôle des stations essence:
 – par station et
 – par pistolet
 – pour une colonne 2 temps
-Pour le déplacement, le transport du matériel et
-l'emploi des gaz de référence et d'étalonnage
-ainsi que l'utilisation de l'appareil mesureur de
-filtres gris lors du contrôle des appareils
-mesureurs des gaz d'échappement:
-– pour le premier appareil
-– par appareil supplémentaire
-– pour les gaz de référence et d'étalonnage
-– pour l'utilisation de l'appareil mesureur de
-filtres gris
 
-Fr.
-Fr.
-Fr.
+4.3.3
 
 50.5.18.-
 
@@ -430,23 +431,30 @@ Pour l'utilisation de la jauge étalon de 60 litres:
 
 4.3.6.
 
+4.3.7
+
 4
 
+Pour le déplacement, le transport du matériel et
+l'emploi des gaz de référence et d'étalonnage
+ainsi que l'utilisation de l'appareil mesureur de
+filtres gris lors du contrôle des appareils
+mesureurs des gaz d'échappement:
+– pour le premier appareil
+– par appareil supplémentaire
+– pour les gaz de référence et d'étalonnage
+– pour l'utilisation de l'appareil mesureur de
+filtres gris
+
 Fr.
-12.Fr.
-15.Fr.
-25.Fr.
-30.Fr.
-40.Fr.
-50.Fr.
-75.Fr.
-90.Fr.
-110.selon le tarif horaire (art. 1)
+Fr.
+Fr.
 
 Pour tous autres travaux, instruments et
 matériels nécessaires à la vérification:
 a. travaux
 b. frais de déplacement
+Certificats de vérification et de contrôle
 
 Fr.
 
@@ -455,15 +463,11 @@ Fr.
 selon le tarif horaire (art. 1)
 Fr.
 1.– / km
-
-4.3.7
-
-Certificats de vérification et de contrôle
-
 Fr.
 
 60.-
 
+806.15
 5.
 
 Police des chiens
@@ -484,29 +488,39 @@ Fr.
 Rédaction d'une décision administrative:
 – frais d'enquête et de traitement
 – frais administratifs
+– frais de déplacement
+
+6.
+6.1.
+
+6.2.
+
+6.3.
 
 selon le tarif horaire (art. 1)
 Fr.
 30.–
-
-806.15
-– frais de déplacement
-6.
+Fr.
+1.– / km
 
 Eaux de baignade
-– diverses expertises
+Contrôle ayant donné lieu à contestation
+– selon tarif horaire (art. 1)
 – frais administratifs
 – frais de déplacement
-
-Fr.
-
-1.– / km
-
-selon le tarif horaire (art. 1)
-Fr.
-30.–
-Fr.
-1.– / km
+(les contrôles de routine sont exemptés)
+Autorisation
+– autorisation d'exploiter une piscine publique
+neuve
+– autorisation d'exploiter une piscine publique
+après transformation
+Prestations spéciales et autres contrôles qui ne
+sont pas effectués d'office et qui occasionnent un
+surcroît de travail dépassant le cadre des
+contrôles ordinaires:
+– selon le tarif horaire (art. 1)
+– frais administratifs
+– frais de déplacement
 
 7.
 
@@ -518,6 +532,24 @@ Contrôles:
 – contrôle d'une pharmacie privée de vétérinaire
 – contrôle de la remise de médicaments
 vétérinaires à des apiculteurs
+
+Fr.
+
+30.–
+1.- Fr./km
+
+Fr.
+
+500.–
+
+Fr.
+
+300.–
+
+Fr.
+
+30.–
+1.- Fr./km
 
 Fr.
 
@@ -555,16 +587,6 @@ médecin-vétérinaire
 avec diplôme étranger non reconnu équivalent
 – autorisation de pratiquer en qualité de
 professionnel paravétérinaire
-– prolongation ou renouvellement d'une
-autorisation de pratiquer
-– autorisation de pratiquer plus de deux ans en
-qualité d'assistant auprès du même cabinet
-vétérinaire
-– retrait d'une autorisation de pratiquer
-– autorisation d'ouvrir et d'exploiter une
-pharmacie privée de vétérinaire
-– autorisation de remise de médicaments
-vétérinaires à des apiculteurs
 
 Fr.
 
@@ -577,6 +599,20 @@ Fr.
 Fr.
 
 100.– à 300.–
+
+5
+
+806.15
+– prolongation ou renouvellement d'une
+autorisation de pratiquer
+– autorisation de pratiquer plus de deux ans en
+qualité d'assistant auprès du même cabinet
+vétérinaire
+– retrait d'une autorisation de pratiquer
+– autorisation d'ouvrir et d'exploiter une
+pharmacie privée de vétérinaire
+– autorisation de remise de médicaments
+vétérinaires à des apiculteurs
 
 Fr.
 
@@ -596,13 +632,13 @@ Fr.
 
 100.– à 300.–
 
-Fr.
-
-15.– la pièce
-
 7.4.
 
 Blocs d'ordonnances vétérinaires:
+
+Fr.
+
+15.– la pièce
 
 8.
 
@@ -633,23 +669,21 @@ Importation d'animaux vivants nécessitant des
 mesures de surveillance:
 a. le premier animal
 b. les animaux suivants
+c. frais administratifs
 
+Fr.
 Fr.
 Fr.
 
 60.–
 10.–
+30.–
 
 8.2.
 
 8.3.
 
-5
-
-806.15
-c. frais administratifs
-
-30.–
+6
 
 8.4.
 
@@ -727,17 +761,16 @@ selon tarif spécial
 Divers mandats pour tiers
 – frais d'analyse
 
-– frais d'expertise
-– frais administratifs
-– frais de déplacement
-Réductions
-
-Fr.
-
 selon les tarifs pour le contrôle officiel des
 denrées alimentaires de l’Association des
 chimistes cantonaux de Suisse et selon le
 tarif spécial pour les analyses vétérinaires
+
+806.15
+– frais d'expertise
+– frais administratifs
+– frais de déplacement
+Réductions
 
 selon le tarif horaire (art. 1)
 Fr.
@@ -765,27 +798,27 @@ Sont abrogées les dispositions légales suivantes:
 cantonal, du 22 janvier 200312);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
 cantonal, du 12 novembre 200313);
-12)
-13)
-
-6
-
-FO 2003 N° 8
-FO 2003 N° 88
-
-806.15
 - le règlement concernant l'office de vérification en métrologie, du 23
 décembre 199814).
 Entrée en vigueur
 
-Art. 5 1Le présent arrêté entre en vigueur le 1er janvier 2007.
+Art. 5
+
+1
+
+Le présent arrêté entre en vigueur le 1er janvier 2007.
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14)
+12)
 
+FO 2003 N° 8
+FO 2003 N° 88
+14)
 FO 1999 N° 1
+13)
 
 7
