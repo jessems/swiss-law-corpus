@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "365"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/9493/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2651"
 format: "pdf"
 ---
@@ -53,6 +53,14 @@ In Kraft seit
 
 Bemerkungen
 
+17.11.2009
+
+36.1252
+
+01.01.2010
+
+Mit Verordnung 365.11 geändert!
+
 02.11.2006
 
 36.8
@@ -100,7 +108,7 @@ b. Personen ohne Schweizer Bürgerrecht mit einer kantonalen Niederlassungsbewil
 In der Volksabstimmung vom 12. März 1995 angenommen.
 GS 29.276, SGS 100
 
-78 - 1.1.2007
+84 - 1.1.2010
 
 2
 
@@ -204,39 +212,40 @@ Kindesalimente. Bestand nie eine Regelung der elterlichen Gewalt, so bilden die
 anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrkosten in die Berechnung einbezogen werden.
 4
 Für jedes Kind der Familie, das zu einem Steuerabzug berechtigt, wird der
-Grundbetrag um 4000 Fr. vermindert.
+Grundbetrag um 4'400 Fr. vermindert.2
 5
 Für jedes in Ausbildung stehende Kind der Familie wird der Grundbetrag um
-zusätzlich 5000 Fr. vermindert.
+zusätzlich 5'500 Fr. vermindert.3
 6
 Sind beide Elternteile berufstätig, so wird der Grundbetrag angemessen vermindert.
 7
 Der Regierungsrat regelt das Nähere in der Verordnung.
-
 1
+2
+3
 
 Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010.
+Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010.
 
-78 - 1.1.2007
+84 - 1.1.2010
 
 4
 
 365
 
-§ 10
+§ 101
 Höhe der Stipendien
-1
-Der Mindestbetrag für ein Stipendium beträgt 1000 Fr. für ein Ausbildungsjahr.
+Der Mindestbetrag für ein Stipendium beträgt 1'100 Fr. für ein Ausbildungsjahr.
 2
 Die Höchstbeträge für Stipendien für ein Ausbildungsjahr im ersten Bildungsgang betragen:
-a. für Ausbildungen an Universitäten, Fachhochschulen,
-Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche,
-höheren technischen und landwirtschaftlichen Lehranstalten
-sowie höheren Handels- und Verwaltungsschulen
-7600 Fr.
-b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen,
-Schulen für Allgemeinbildung, an Fachschulen und paramedizinischen Berufsschulen, Berufslehren und Anlehren
-4000 Fr.
+a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren technischen und landwirtschaftlichen Lehranstalten sowie höheren Handels- und Verwaltungsschulen
+8'400 Fr.
+b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen, Schulen für
+Allgemeinbildung, Fachschulen und paramedizinischen Berufsschulen,
+Berufslehren und Anlehren 4'400 Fr.
+
+1
 
 5
 
@@ -265,21 +274,21 @@ Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei Bewerber
 und Bewerberinnen in W eiterbildung, Zweitausbildung oder Umschulung aus
 wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach
 erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller
-Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 13 000 Fr.
+Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 14'400 Fr.
 4
 Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei verheirateten Bewerbern und Bewerberinnen für das Ehepaar und bei in eingetragener
-Partnerschaft sich befindenden Bewerbern und Bewerberinnen für das Partnerpaar 18'000 Fr.1
+Partnerschaft sich befindenden Bewerbern und Bewerberinnen für das Partnerpaar 20'000 Fr.
 5
 W enn der Schulbesuch Unterkunft und Verpflegung ausserhalb des W ohnsitzes
 bedingt, weil keine gleichwertige Ausbildungsmöglichkeit in der Region besteht,
 können im Rahmen der dadurch verursachten Mehrkosten zusätzliche Beiträge
-bis höchstens 5400 Fr. für jedes Ausbildungsjahr ausgerichtet werden.
+bis höchstens 6'000 Fr. für jedes Ausbildungsjahr ausgerichtet werden.
 6
-Hohe Schulgelder von über 1200 Fr. im Ausbildungsjahr werden bis höchstens
-5000 Fr. für ein Jahr in Anrechnung gebracht.
+Hohe Schulgelder von über 1'300 Fr. im Ausbildungsjahr werden bis höchstens
+5'500 Fr. für ein Jahr in Anrechnung gebracht.
 7
 Für jedes unterstützungsberechtigte Kind des Bewerbers oder der Bewerberin
-werden weitere 3000 Fr. ausgerichtet.
+werden weitere 3'300 Fr. ausgerichtet.
 § 11
 Höhe der Darlehen
 1
@@ -288,10 +297,10 @@ Der Mindestbetrag für ein Darlehen beträgt 1000 Fr. für jedes Ausbildungsjahr
 Der Höchstbetrag für ein Darlehen beträgt für jedes Ausbildungsjahr:
 a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren
 technischen und landwirtschaftlichen Lehranstalten sowie höheren Handels- und Verwaltungsschulen
-7000 Fr.
+7'000 Fr.
 b. für Ausbildungen an Vollzeitberufsschulen, Fachschulen und
 paramedizinischen Berufsschulen
-7000 Fr.
+7'000 Fr.
 1
 
 § 14
@@ -333,9 +342,9 @@ Zu Unrecht bezogene Stipendien sind zurückzuerstatten.
 Von Stipendiaten und Stipendiatinnen wird die Rückzahlung der Stipendien
 erwartet, wenn sie sich später in guten wirtschaftlichen Verhältnissen befinden.
 
-Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010.
 
-78 - 1.1.2007
+84 - 1.1.2010
 
 6
 
@@ -429,4 +438,9 @@ GS 23.62
 GS 25.793, SGS 365.1
 In Kraft seit 1. Juli 1995.
 
-78 - 1.1.2007
+84 - 1.1.2010
+
+8
+www.bl.ch/lex
+
+365
