@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99867/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -640,9 +640,8 @@ Art. 37
 Aufsicht
 1 Die Gemeinden überwachen die Einhaltung dieses Gesetzes.
 2 Die Kantonspolizei kann für bestimmte Aufgaben beigezogen werden.
-3 Gemeinden und Kantonspolizei stehen unter der Aufsicht der Regierungsstatthalterin oder des
+3 ... [Aufgehoben am 28. 3. 2006]
 
-Regierungsstatthalters.
 Art. 38
 Schliessung
 1 Die Bewilligungsbehörde verfügt die Schliessung eines Betriebs, wenn
@@ -692,8 +691,8 @@ wenn Gefahr im Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
 
 Art. 40 [Fassung vom 21. 11. 2007]
 Verwaltungszwang
-
 Die Bewilligungsbehörde kann im Rahmen von Artikel 1 Absatz 2 insbesondere Folgendes verfügen:
+
 a
 
 Auflagen wie das Schliessen von Fenstern oder das Beschränken der Verstärkerleistung,
@@ -791,7 +790,6 @@ jährliche Betriebszeit.
 Art. 44
 Bezug
 1 Die Bewilligungsbehörde bezieht die Abgaben oder beauftragt die Standortgemeinde mit dem Bezug.
-
 2 Für die Abgabe eines Jahres haften solidarisch
 
 a
@@ -952,10 +950,10 @@ Anpassung an das neue Recht
 
 Bewilligungsabgaben Übergangsfristen fest.
 2 Bisherige, nicht mehr vorgesehene Betriebsarten sind in der Regel dem neuen Recht anzupassen.
-
 3 Ist eine Anpassung aus besonderen Gründen ausgeschlossen, bleiben sie im bisherigen Umfang
 
 gestattet.
+
 Art. 56
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
@@ -989,6 +987,9 @@ BAG 97–94, in Kraft am 1. 1. 1998
 BAG 00–74, in Kraft am 1. 12. 2000
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 12.6.2006 G
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
 21.11.2007 G
