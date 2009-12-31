@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107609/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -182,10 +182,10 @@ Art. 15
 
 Grundbuchamt und der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4.
 2008] mitzuteilen.
-2 Auf die Mitteilung des Einleitungsbeschlusses hin merkt der Grundbuchverwalter im Grundbuch den
+2 Auf die Mitteilung des Einleitungsbeschlusses hin merkt das Grundbuchamt [Fassung vom 28. 3. 2006] im
 
-Einbezug der Grundstücke des Umlegungsgebietes in das Umlegungsverfahren an.
-3 Er gibt allen Beteiligten von den sie betreffenden Anmerkungen Kenntnis oder veröffentlicht den
+Grundbuch den Einbezug der Grundstücke des Umlegungsgebietes in das Umlegungsverfahren an.
+3 Es gibt allen Beteiligten von den sie betreffenden Anmerkungen Kenntnis oder veröffentlicht den
 
 Einleitungsbeschluss.
 4 Die Anmerkung bleibt bis zum Abschluss des Umlegungsverfahrens (Art. 10 Abs. 4) bestehen.
@@ -860,8 +860,8 @@ Art. 72
 
 1 Der Regierungsstatthalter erstellt, sobald der Einleitungsbeschluss rechtskräftig ist, unter Mitwirkung des
 
-zuständigen Kreisgeometers und des Grundbuchverwalters den Grenzregulierungsplan, bestimmt die
-Entschädigungen und die Kostenverteilung.
+zuständigen Kreisgeometers und des Grundbuchamtes [Fassung vom 28. 3. 2006] den
+Grenzregulierungsplan, bestimmt die Entschädigungen und die Kostenverteilung.
 2 Der Grenzregulierungsplan muss den Anforderungen für die Eintragung des neuen Rechtszustandes im
 
 Grundbuch entsprechen.
@@ -978,8 +978,10 @@ GS 1993/440, in Kraft am 1. 1. 1994
 BAG 94–78, in Kraft am 1. 1. 1995
 29.10.1997 D
 BAG 97–100, in Kraft am 1. 1. 1998
-10.4.2008 D
+28.3.2006 D
 
+BAG 08–135, in Kraft am 1. 1. 2010
+10.4.2008 D
 BAG 08–46, in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
