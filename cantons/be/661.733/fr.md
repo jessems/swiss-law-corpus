@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109342/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -641,107 +641,111 @@ Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe [Teneur du 17. 12. 2008]
-Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2008 est
-indiqué dans le tableau ci-dessous: [Ce tableau indique pour mémoire les taux d'intérêt, toujours valables, des
-années fiscales antérieures de 1997 à 2008]:
+Annexe [Teneur du 2. 12. 2009]
+Le taux de l’intérêt moratoire et de l’intérêt rémunératoire applicable au cours de l’année fiscale 2010 est
+indiqué dans le tableau ci-dessous [Ce tableau indique pour mémoire les taux d’intérêt, toujours valables, des
+années fiscales antérieures, de 1997 à 2009]:
 Année fiscale
 
-Taux de l'intérêt
+Taux de l’intérêt
 Année fiscale
-moratoire et de l'intérêt
+moratoire et de l’intérêt
 rémunératoire
 
-2009
-
-3,5
-
-2008 [Modification du
-
-4,0
-
-12.12.2007 de l’annexe de
-l’ordonnance sur la
-perception]
-
-2007 [Modification du
-29.11.2006 de l’annexe de
-l’ordonnance sur la
-perception]
-
-2002 [ACE du
-
-Taux de l'intérêt
-moratoire et de l'intérêt
+Taux de l’intérêt
+moratoire et de l’intérêt
 rémunératoire
 
-3,75
-
-19.12.2001 pour l’année
-fiscale 2002]
-
-3,5
-
-2001 [ACE du
-20.12.2000 pour l'année
-fiscale 2001]
-
-4,25
-
-2006
+2010
 
 3,25
 
+3,50
+
+2003 [Ordonnance du
+27.11.2002 sur les intérêts
+moratoires et les intérêts
+rémunératoires en matière
+d’impôts directs, valable
+pour l’année fiscale 2003]
+
+2009 [Modification du
+17.12.2008 de l’annexe
+de l’ordonnance sur la
+perception]
+
+3,50
+
+2002 [ACE du
+19.12.2001 pour l’année
+fiscale 2002]
+
+3,75
+
+2008 [Modification du
+
+4,00
+
+12.12.2007 de l’annexe
+de l’ordonnance sur la
+perception]
+
+2007 [Modification du
+
+4,25
+
+20.12.2000 pour l’année
+fiscale 2001]
+
+3,50
+
+29.11.2006 de l’annexe
+de l’ordonnance sur la
+perception]
+
+2006
+
+2001 [ACE du
+
 2000 [ACE du
 
-4
+4,00
 
-14.12.1999 pour l'année
+14.12.1999 pour l’année
 fiscale 2000]
-
-2005
 
 3,25
 
 1999 [ACE du
 
-4
+4,00
 
-20.12.1998 pour l'année
+20.12.1998 pour l’année
 fiscale 1999]
 
-2004 [Modification du
+2005
 
 3,25
 
-29.10.2003 de
-l’ordonnance sur la
-perception]
-
-2003 [Ordonnance du
-
 1998 [ACE du
 
-4
+4,00
 
-22.10.1997 pour l'année
+22.10.1997 pour l’année
 fiscale 1998]
 
-3,5
-
-27.11.2002 sur les intérêts
-moratoires et les intérêts
-rémunératoires en matière
-d'impôts directs (RSB
-661.738.2) valable pour
-l'année fiscale 2003]
+2004 [Modification du 29 3,25
 
 1997 [ACE du
 
-4,5
+octobre 2003 de
+l’ordonnance sur la
+perception]
 
-13.11.1996 pour l'année
+13.11.1996 pour l’année
 fiscale 1997]
+
+4,50
 
 Appendice
 18.10.2000 O
@@ -764,3 +768,5 @@ ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi 
 administratives; en vigueur dès le 1. 1. 2009
 17.12.2008 O
 ROB 09–4; en vigueur dès le 1. 1. 2009
+2.12.2009 O
+ROB 10–2; en vigueur dès le 1. 1. 2010
