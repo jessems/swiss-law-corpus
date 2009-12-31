@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/28934/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/28937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -385,6 +385,28 @@ isolément.
 législation sur l’aménagement du territoire et les constructions. En cas de
 dérogation, l’Inspection cantonale du feu exige des mesures spéciales de
 protection.
+Art. 23a Sécurité parasismique
+L’Etablissement dispose, pour l’examen des demandes de permis de
+construire sous l’angle de la sécurité parasismique, d’un service spécialisé.
+2 Les demandes de permis qui ont pour objet la construction d’un ouvrage
+nécessitant une protection accrue (classes d’ouvrage II et III) doivent être
+accompagnées d’un concept parasismique et celles qui ont pour objet une
+transformation notable d’un tel ouvrage, d’une évaluation de la sécurité
+parasismique.
+3 Le certificat de conformité doit comprendre, pour les nouvelles
+constructions et installations, une déclaration de la personne qualifiée
+1
+
+9
+
+Police du feu – R
+
+731.0.11
+
+attestant que l’ouvrage respecte les normes des structures porteuses de la
+SIA.
+4 L’Etablissement précise, dans des directives, le contenu des documents à
+fournir.
 Art. 24
 
 Toitures combustibles
@@ -396,13 +418,6 @@ pour autant que ces toitures ne mettent pas en danger, en cas d’incendie,
 les bâtiments eux-mêmes ou les bâtiments voisins.
 2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
 être de 30 mètres au minimum.
-
-9
-
-Police du feu – R
-
-731.0.11
-
 Art. 25
 
 Cheminées en bois
@@ -431,6 +446,12 @@ Installations de chauffage
 1 Les installations de chauffage à combustibles solides d’une puissance
 supérieure à 20 kW, les installations de chauffage automatiques à
 combustibles solides et liquides ainsi que les installations fixes au gaz
+10
+
+Police du feu – R
+
+731.0.11
+
 doivent faire l’objet d’une demande de permis selon la procédure prévue
 par la législation sur l’aménagement du territoire et les constructions.
 2 La demande de permis est présentée sur une formule officielle spéciale.
@@ -443,13 +464,6 @@ b) les plans (plan horizontal et coupe) des locaux contenant les
 installations et locaux voisins avec leur destination, sur lesquels
 figureront les canaux de fumée, les chaudières, les réservoirs d’huile,
 etc. ainsi que toutes les cotes et mesures ;
-
-10
-
-Police du feu – R
-
-731.0.11
-
 c) pour les citernes placées à l’extérieur des bâtiments, un plan de
 situation établi et signé par un géomètre patenté.
 4 Pour les fourneaux et poêles avec cheminées en tout genre, les plans ne
@@ -476,7 +490,16 @@ Paratonnerres
 a) Généralités
 1 L’obligation d’installer des dispositifs de protection contre la foudre ainsi
 que leur subventionnement sont régis par la législation spéciale.
-2 Les dispositifs de protection contre la foudre et leur installation ne
+
+11
+
+Police du feu – R
+
+731.0.11
+
+2 Les
+
+dispositifs de protection contre la foudre et leur installation ne
 donnent droit aux subventions prévues par la législation spéciale que s’ils
 sont effectués par un installateur autorisé par l’Etablissement.
 3 Toute installation nouvelle est annoncée à l’Etablissement qui en organise
@@ -489,13 +512,6 @@ b) Autorisation d’installer
 l’installation de protection contre la foudre doit en faire la demande par
 écrit à l’Etablissement en justifiant de ses connaissances.
 2 L’autorisation est accordée à celui qui :
-
-11
-
-Police du feu – R
-
-731.0.11
-
 a) est en possession d’un certificat de capacité dans le domaine de la
 construction ou est au bénéfice d’une formation jugée équivalente ;
 b) a suivi avec succès les cours organisés par l’Etablissement et a
@@ -521,6 +537,14 @@ sondages, la pose des nouvelles installations ainsi que la transformation, la
 rénovation et le remplacement de celles-ci afin de s’assurer de leur
 conformité avec les prescriptions cantonales.
 2 Ne sont pas compris dans le contrôle cantonal :
+1
+
+12
+
+Police du feu – R
+
+731.0.11
+
 a) les élévateurs de bateaux ;
 b) les élévateurs d’automobiles destinés aux travaux de réparation et
 d’entretien ;
@@ -528,8 +552,6 @@ c) les convoyeurs et appareils de levage utilisés pour l’alimentation de
 machines, réservoirs ou installations analogues.
 3 Par prescriptions cantonales, on entend les prescriptions en matière de
 police du feu et celles qui régissent l’installation des appareils.
-1
-
 Art. 31
 
 c) Procédure d’autorisation
@@ -538,12 +560,6 @@ c) Procédure d’autorisation
 
 installations électriques :
 a) les données techniques de l’appareil ;
-12
-
-Police du feu – R
-
-731.0.11
-
 b) la liste des prescriptions, normes ou spécifications applicables à
 l’appareil.
 2 A la fin des travaux de pose et de remplacement de l’installation,
@@ -573,17 +589,17 @@ transformations ou réparations commandées par les circonstances.
 3 L’Inspection cantonale des installations électriques notifie à l’organe
 fédéral compétent les défauts constatés à l’appareil à l’occasion du
 contrôle cantonal.
-Art. 33 à 68ter
-...
-CHAPITRE IV à IX
-Art. 69 à 416
-...
-
 13
 
 Police du feu – R
 
 731.0.11
+
+Art. 33 à 68ter
+...
+CHAPITRE IV à IX
+Art. 69 à 416
+...
 
 CHAPITRE X
 Installations électriques
@@ -610,10 +626,6 @@ constatés.
 elle peut prendre de son propre chef toutes les mesures urgentes
 commandées par les circonstances, notamment la suppression de
 l’alimentation en électricité.
-3 Elle dénonce au préfet les propriétaires qui refusent de remédier aux
-défauts dûment constatés.
-Art. 431 à 433
-...
 
 14
 
@@ -621,6 +633,12 @@ Police du feu – R
 
 731.0.11
 
+3 Elle dénonce
+
+au préfet les propriétaires qui refusent de remédier aux
+défauts dûment constatés.
+Art. 431 à 433
+...
 CHAPITRE XI
 Service de ramonage
 Art. 434
@@ -650,9 +668,6 @@ bénéfice d’une concession, en tenant compte de la situation géographique
 et économique des intéressés.
 2 Dans ce cas, une nouvelle mise au concours publique doit avoir lieu dans
 l’année.
-Art. 436a Assurance responsabilité civile professionnelle
-La couverture d’assurance responsabilité civile professionnelle est fixée à
-un montant minimal de 3 millions de francs.
 
 15
 
@@ -660,6 +675,9 @@ Police du feu – R
 
 731.0.11
 
+Art. 436a Assurance responsabilité civile professionnelle
+La couverture d’assurance responsabilité civile professionnelle est fixée à
+un montant minimal de 3 millions de francs.
 Art. 437 Mésentente avec le client
 1 En cas de mésentente avec un propriétaire ou un locataire,
 l’Etablissement peut exceptionnellement, sur requête écrite et motivée,
@@ -703,17 +721,16 @@ qu’occasionnellement (cheminées de salon,
 fourneaux-cheminées, etc.) doivent être contrôlées
 et, si nécessaire, nettoyées
 1 fois
-c) Installations à combustibles gazeux
-1. Les installations avec brûleur atmosphérique
-doivent être contrôlées et, si nécessaire, nettoyées
-1 fois
-
 16
 
 Police du feu – R
 
 731.0.11
 
+c) Installations à combustibles gazeux
+1. Les installations avec brûleur atmosphérique
+doivent être contrôlées et, si nécessaire, nettoyées
+1 fois
 2. Les installations avec brûleur à air soufflé doivent
 être contrôlées et, si nécessaire, nettoyées
 1 fois
@@ -752,15 +769,15 @@ Art. 441 Ramonages plus fréquents
 seront, d’entente avec le propriétaire et le gérant, ramonées plus souvent
 selon le genre de ces installations et la quantité de suie qu’elles produisent.
 Les cas de mésentente sont tranchés par la direction de l’Etablissement.
-2 L’Etablissement peut aussi imposer des ramonages plus fréquents lorsque
-cela se révèle nécessaire.
-
 17
 
 Police du feu – R
 
 731.0.11
 
+2 L’Etablissement peut aussi imposer des ramonages plus fréquents lorsque
+
+cela se révèle nécessaire.
 Art. 442 Ramonages moins fréquents
 Sur demande et après avoir pris l’avis du ramoneur, l’Etablissement peut
 autoriser le ramonage moins fréquent d’installations qui ne sont pas
@@ -799,16 +816,16 @@ sécheresse.
 reconnus par l’Etablissement.
 1
 
-Art. 446
-…
-
-Négligences du ramoneur
-
 18
 
 Police du feu – R
 
+Art. 446
+…
+
 731.0.11
+
+Négligences du ramoneur
 
 Art. 447 Visites du feu
 La commission locale du feu peut se faire accompagner du ramoneur de
@@ -848,10 +865,6 @@ Organisation
 1 Chaque commune a l’obligation d’organiser, d’instruire et d’entretenir, à
 
 ses frais, un service de défense contre l’incendie.
-2 Le corps de sapeurs-pompiers doit intervenir aux frais de la commune en
-
-cas d’incendie et de dommages causés par les éléments naturels, en
-particulier en cas d’inondations et autres catastrophes.
 
 19
 
@@ -859,9 +872,11 @@ Police du feu – R
 
 731.0.11
 
-3
+2 Le corps de sapeurs-pompiers doit intervenir aux frais de la commune en
 
-Le service de défense contre l’incendie comprend, au minimum, les
+cas d’incendie et de dommages causés par les éléments naturels, en
+particulier en cas d’inondations et autres catastrophes.
+3 Le service de défense contre l’incendie comprend, au minimum, les
 services suivants :
 a) alarme
 b) sapeurs-pompiers
@@ -895,8 +910,7 @@ b) officier : avoir suivi des cours de cadres pour sous-officiers et avoir
 suivi avec succès un cours cantonal pour officiers ;
 c) commandant : avoir suivi avec succès les cours prévus sous let. a et b
 et un cours cantonal pour commandants.
-2 Un commandant ne pourra être promu au grade de capitaine que s’il a
-suivi avec succès un cours pour commandants.
+
 1
 
 20
@@ -905,6 +919,9 @@ Police du feu – R
 
 731.0.11
 
+2 Un commandant ne pourra être promu au grade de capitaine que s’il a
+
+suivi avec succès un cours pour commandants.
 3 Un commandant ne pourra être promu au grade de major qu’après avoir
 
 suivi avec succès le cours fédéral d’instructeurs et s’il a sous ses ordres un
@@ -942,8 +959,6 @@ l’intervention d’un service de premier secours.
 7 Le commandant veille à ce que les cotisations d’assurance à la caisse de
 secours de la Société suisse des sapeurs-pompiers soient payées dans les
 délais.
-8 Il doit annoncer, dans les délais, les cas d’accident ou de maladie,
-survenus ou contractés en service commandé, au président de la dite
 1
 
 21
@@ -952,6 +967,10 @@ Police du feu – R
 
 731.0.11
 
+8
+
+Il doit annoncer, dans les délais, les cas d’accident ou de maladie,
+survenus ou contractés en service commandé, au président de la dite
 caisse, respectivement à l’Etablissement lorsqu’il s’agit d’un civil
 intervenant bénévolement ou sur réquisition.
 Art. 461 Service de police
@@ -987,7 +1006,6 @@ administrativement à l’Etablissement.
 Art. 462b c) Commission cantonale
 La Commission cantonale de l’instruction conseille l’Inspection
 cantonale des sapeurs-pompiers dans le domaine de l’instruction et donne
-son avis sur les projets qui s’y rapportent. Elle coopère, par sa sous-
 
 1
 
@@ -997,7 +1015,7 @@ Police du feu – R
 
 731.0.11
 
-commission technique, à l’élaboration et à la mise en œuvre des concepts,
+son avis sur les projets qui s’y rapportent. Elle coopère, par sa souscommission technique, à l’élaboration et à la mise en œuvre des concepts,
 directives et programmes dans ce domaine.
 2 La Commission se compose :
 a) de l’inspecteur cantonal des sapeurs-pompiers, président ;
@@ -1233,7 +1251,7 @@ Police du feu – R
 2.19. Procédure d’homologation et de certification
 2.20. Répertoire « Définitions », édition 2003
 2.21. Répertoire « Autres dispositions », édition 2003
-B. Normes, directives et recommandations essentielles d’autres
+B. Normes, directives et recommandations techniques d’autres
 institutions (liste non exhaustive)
 1. Norme suisse de la Société suisse des ingénieurs et des
 architectes, ascenseurs : SIA 370/10, édition 1979.
@@ -1293,6 +1311,8 @@ de protection contre la foudre, édition 1995.
 17. Instructions de la Société suisse de l’industrie du gaz et des eaux
 concernant le contrôle et le nettoyage des installations de
 chauffage à combustible gazeux, édition 1989.
+18. Normes suisses de la Société suisse des ingénieurs et des
+architectes, structures porteuses : SIA 260 à 267, édition 2003.
 Ces textes peuvent être obtenus ou consultés auprès des secrétariats des
 institutions concernées.
 
