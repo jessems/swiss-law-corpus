@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121629/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -378,9 +378,8 @@ Suchtkranker.
 
 Erfahrung in der Behandlung oder Betreuung psychisch kranker oder verhaltensschwieriger Kinder und
 Jugendlicher verfügen.
-5 Die Fachrichter und Fachrichterinnen werden vom Regierungsstatthalter oder von der
+5 ... [Aufgehoben am 28. 3. 2006]
 
-Regierungsstatthalterin ihres Wohnortes beeidigt.
 Art. 39
 Wählbarkeit als Fachrichter oder Fachrichterin
 1 Wählbar als Fachrichter oder Fachrichterin sind die im Kantonsgebiet wohnhaften, stimmberechtigten
@@ -559,6 +558,9 @@ BAG 00–64, in Kraft am 1. 10. 2000
 BAG 04–8, in Kraft am 1. 3. 2004
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 22.11.2007 G

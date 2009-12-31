@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121629/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -375,7 +375,7 @@ personnes alcooliques ou toxicomanes et quant aux conseils à leur donner.
 
 de traitement ou d'encadrement d'enfants et adolescents malades psychiquement ou présentant des
 troubles du comportement.
-5 Les juges spécialisés sont assermentés par le préfet de leur lieu de domicile.
+5 ... [Abrogé le 28. 3. 2006]
 
 Art. 39
 Eligibilité en qualité de juges spécialisés
@@ -555,6 +555,10 @@ ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 20
 ROB 04–8; en vigueur dès le 1. 3. 2004
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 22.11.2007 L
