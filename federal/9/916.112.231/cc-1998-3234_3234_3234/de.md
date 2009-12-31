@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ausbeuteziffern und Standardrezepturen1
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 1. Dezember 2009)
+vom 7. Dezember 1998 (Stand am 1. Januar 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19982
@@ -154,12 +154,6 @@ Raffinat
 2220
 3120
 3220
-1104.
-
-3011
-3012
-3021
-3039
 1201.
 0021
 0023
@@ -171,6 +165,9 @@ Raffinat
 1021
 1023
 1024
+1026
+1027
+2021
 
 11
 
@@ -186,15 +183,6 @@ in der Schale:
 zur Ölgewinnung
 ohne Schale:
 zur Ölgewinnung
-Getreidekeime, ganz, gequetscht, in Flocken oder
-gemahlen: zur Herstellung von Ölen oder Fetten zu
-Speisezwecken oder zu technischen Zwecken:
-Maiskeime:
-für Extraktionswerke
-für Presswerke
-Weizenkeime
-andere
-Ölsaaten und ölhaltige Früchte:
 Sojabohnen, auch geschrotet:
 zur Ölgewinnung:
 zu Futterzwecken
@@ -212,6 +200,14 @@ zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+geschält oder geschrotet:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+geschält oder geschrotet:
 
 Extraktionsschrot/
 Presskuchen
@@ -220,17 +216,6 @@ Presskuchen
 87,5
 62,5
 62,5
-
-40
-35
-3
-50
-
-55
-60
-92
-45
-
 82
 17
 13
@@ -246,8 +231,12 @@ Presskuchen
 
 50
 55
+50
+55
+55.5
 
-Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153).
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153) und vom
+18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6359).
 
 3
 
@@ -255,20 +244,6 @@ Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153).
 
 Zolltarifnummer
 
-Landwirtschaft
-
-Warenbezeichnung
-
-Belastung beim Import
-Ausbeute pro 100 kg
-Rohware in Prozent
-Öl/Fett
-Basis
-Raffinat
-
-1026
-1027
-2021
 2023
 2024
 2026
@@ -296,17 +271,18 @@ Raffinat
 1053
 1054
 1056
+1057
+
+9021
+9023
+9024
 
 4
 
-andere:
-durch Extraktion
-durch Pressen
-geschält oder geschrotet:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-geschält oder geschrotet:
+Landwirtschaft
+
+Warenbezeichnung
+
 durch Extraktion
 durch Pressen
 andere:
@@ -350,13 +326,25 @@ durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
+durch Pressen
+andere:
+Rübsensamen:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+
+Belastung beim Import
+Ausbeute pro 100 kg
+Rohware in Prozent
+Öl/Fett
+Basis
+Raffinat
 
 Extraktionsschrot/
 Presskuchen
 
-50
-55
-55.5
 43
 39,5
 
@@ -399,6 +387,14 @@ Presskuchen
 53
 58
 53
+58
+
+63
+37
+32
+
+58
+63
 
 916.112.231
 
@@ -415,11 +411,6 @@ Rohware in Prozent
 Basis
 Raffinat
 
-1057
-
-9021
-9023
-9024
 9026
 9027
 9051
@@ -445,15 +436,12 @@ Raffinat
 1024
 1026
 1027
+2021
+2023
+2024
+2026
+2027
 
-durch Pressen
-andere:
-Rübsensamen:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
 andere:
 durch Extraktion
 durch Pressen
@@ -498,22 +486,21 @@ durch Extraktion
 durch Pressen
 Baumwollsamen:
 zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+Rizinussamen:
 
 Extraktionsschrot/
 Presskuchen
 
 58
-
-63
-37
-32
-
-58
 63
 58
-63
-58
-
 42
 37
 
@@ -548,6 +535,15 @@ Presskuchen
 58
 53
 58
+80
+
+20
+15
+
+75
+80
+75
+80
 
 5
 
@@ -566,11 +562,6 @@ Rohware in Prozent
 Basis
 Raffinat
 
-2021
-2023
-2024
-2026
-2027
 3021
 3023
 3024
@@ -595,17 +586,14 @@ Raffinat
 9114
 9115
 9116
+9117
+9922
+9923
+9924
+9925
 
 6
 
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-Rizinussamen:
 zur Ölgewinnung:
 zu Futterzwecken
 zur Herstellung von Speiseöl:
@@ -649,20 +637,20 @@ durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
+durch Pressen
+Sheanüsse:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
 
 Extraktionsschrot/
 Presskuchen
 
-80
-20
-15
-
-75
-80
-75
-80
 55
-
 45
 40
 
@@ -705,6 +693,15 @@ Presskuchen
 55
 60
 55
+60
+65
+
+35
+30
+
+60
+65
+60
 
 916.112.231
 
@@ -721,11 +718,6 @@ Rohware in Prozent
 Basis
 Raffinat
 
-9117
-9922
-9923
-9924
-9925
 9926
 9993
 9994
@@ -733,15 +725,6 @@ Raffinat
 9996
 9997
 
-durch Pressen
-Sheanüsse:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
 durch Pressen
 andere:
 zur Ölgewinnung:
@@ -756,17 +739,8 @@ durch Pressen
 Extraktionsschrot/
 Presskuchen
 
-60
-65
-35
-30
-
-60
-65
-60
 65
 65
-
 50
 45
 

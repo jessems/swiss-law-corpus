@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente le agevolazioni doganali, i valori di resa e le
 ricette standard1
-del 7 dicembre 1998 (Stato 1° dicembre 2009)
+del 7 dicembre 1998 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
@@ -124,7 +124,7 @@ quintale dal 1° luglio 2009 fino al 30 giugno 2011.
 Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Nuovo testo giusta il
 n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827). Vedi
 anche la disp. trans. della modifica del 25 giu. 2008 alla fine del presente testo.
-RS 632.10 allegato
+RS 632.10, all.
 Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002 (RU 2003 131).
 RU 2008 3827
 
@@ -154,12 +154,6 @@ Base: raffinati
 2220
 3120
 3220
-1104.
-
-3011
-3012
-3021
-3039
 1201.
 0021
 0023
@@ -171,7 +165,12 @@ Base: raffinati
 1023
 1024
 1026
-
+1027
+2021
+2023
+2024
+2026
+2027
 11
 
 Altre frutta a guscio, fresche o secche, anche
@@ -186,19 +185,6 @@ con guscio:
 per la fabbricazione di oli
 sgusciate:
 per la fabbricazione di oli
-Germi di cereali, interi, schiacciati, in fiocchi
-o macinati per la fabbricazione di oli e grassi
-per l’alimentazione umana o per usi tecnici:
-germi di granoturco:
-per imprese di estrazione
-40
-per imprese di pressatura
-35
-germi di frumento
-3
-altri:
-50
-Semi e frutti oleosi:
 Fave di soia, anche frantumate:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
@@ -219,6 +205,16 @@ tramite estrazione
 tramite pressatura
 altre:
 tramite estrazione
+tramite pressatura
+sgusciate o frantumate:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
+tramite estrazione
+tramite pressatura
+altre:
+tramite estrazione
+tramite pressatura
 
 Panelli e grumi
 oleosi/estrazione
@@ -227,12 +223,6 @@ oleosi/estrazione
 87,5
 62,5
 62,5
-
-55
-60
-92
-45
-
 82
 78
 82
@@ -246,8 +236,19 @@ oleosi/estrazione
 50
 55
 50
+55
+55.5
 
-Aggiornato dal n. I dell’O del DFE del 2 mag. 2005 (RU 2005 2153).
+43
+39,5
+
+52
+55,5
+52
+55,5
+
+Aggiornato dal n. I dell’O del DFE del 2 mag. 2005 (RU 2005 2153) e del 18 nov. 2009
+in vigore dal 1° gen. 2010 (RU 2009 6359).
 
 3
 
@@ -266,12 +267,6 @@ in per cento
 Oli/grassi
 Base: raffinati
 
-1027
-2021
-2023
-2024
-2026
-2027
 1203.
 0021
 0023
@@ -295,21 +290,16 @@ Base: raffinati
 1053
 1054
 1056
+1057
+
+9021
+9023
+9024
+9026
+9027
 
 4
 
-tramite pressatura
-sgusciate o frantumate:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-43
-39,5
-tramite pressatura
-altre:
-tramite estrazione
-tramite pressatura
 Copra:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
@@ -342,8 +332,8 @@ per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
 tramite estrazione
 37
-32
 tramite pressatura
+32
 altri:
 tramite estrazione
 tramite pressatura
@@ -353,20 +343,27 @@ per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
 tramite estrazione
 42
+tramite pressatura
 37
+altri:
+tramite estrazione
+tramite pressatura
+altri:
+semi di ravizzone:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
+tramite estrazione
+37
+32
 tramite pressatura
 altri:
 tramite estrazione
+tramite pressatura
 
 Panelli e grumi
 oleosi/estrazione
 
-55
-55.5
-52
-55,5
-52
-55,5
 41
 37
 41
@@ -387,6 +384,13 @@ oleosi/estrazione
 53
 58
 53
+58
+
+63
+58
+63
+58
+63
 
 916.112.231
 
@@ -404,13 +408,6 @@ in per cento
 Oli/grassi
 Base: raffinati
 
-1057
-
-9021
-9023
-9024
-9026
-9027
 9051
 9053
 9054
@@ -436,18 +433,13 @@ Base: raffinati
 1024
 1026
 1027
+2021
+2023
+2024
+2026
+2027
+3021
 
-tramite pressatura
-altri:
-semi di ravizzone:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
 semi di colza:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
@@ -488,22 +480,22 @@ tramite estrazione
 tramite pressatura
 Semi di cotone:
 per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
+tramite estrazione
+tramite pressatura
+altri:
+tramite estrazione
+tramite pressatura
+Semi di ricino:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
 
 Panelli e grumi
 oleosi/estrazione
 
 58
-
-63
-37
-32
-
-58
-63
-58
-63
-58
-
 42
 37
 
@@ -538,6 +530,16 @@ oleosi/estrazione
 58
 53
 58
+80
+
+20
+15
+
+75
+80
+75
+80
+55
 
 5
 
@@ -546,22 +548,8 @@ oleosi/estrazione
 Voce
 di tariffa
 
-Agricoltura
-
 Designazione della merce
 
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-2021
-2023
-2024
-2026
-2027
-3021
 3023
 3024
 3026
@@ -586,20 +574,17 @@ Base: raffinati
 9115
 9116
 9117
+9922
+9923
+9924
+9925
+9926
+9993
 
 6
 
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di ricino:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
+Agricoltura
+
 tramite estrazione
 tramite pressatura
 altri:
@@ -642,19 +627,26 @@ tramite estrazione
 tramite pressatura
 Semi di karité:
 per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
+tramite estrazione
+tramite pressatura
+altri:
+tramite estrazione
+tramite pressatura
+altri:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali
+per la fabbricazione di oli commestibili:
+
+Onere all’importazione
+Resa per 100 kg di merce grezza
+in per cento
+Oli/grassi
+Base: raffinati
 
 Panelli e grumi
 oleosi/estrazione
-
-80
-20
-15
-
-75
-80
-75
-80
-55
 
 45
 50
@@ -699,6 +691,16 @@ oleosi/estrazione
 60
 55
 60
+65
+
+35
+30
+
+60
+65
+60
+65
+50
 
 916.112.231
 
@@ -710,52 +712,25 @@ di tariffa
 
 Designazione della merce
 
+9994
+9995
+9996
+9997
+
+tramite estrazione
+tramite pressatura
+altri:
+tramite estrazione
+tramite pressatura
+
 Onere all’importazione
 Resa per 100 kg di merce grezza
 in per cento
 Oli/grassi
 Base: raffinati
 
-9922
-9923
-9924
-9925
-9926
-9993
-9994
-9995
-9996
-9997
-
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-altri:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-
 Panelli e grumi
 oleosi/estrazione
-
-65
-35
-30
-
-60
-65
-60
-65
-50
 
 50
 45
