@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/18101/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/18103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -57,7 +57,6 @@ Wöchentliche Arbeitszeit
 1 Die wöchentliche Arbeitszeit kann saisonal variieren. Im Jahresschnitt
 
 entspricht sie 42 Stunden pro Woche.
-
 2 Zu Beginn der Wintersaison wird ein Arbeitsplan mit den Arbeitszeiten
 
 und
@@ -71,6 +70,8 @@ dem
 Einsatzpersonal mitgeteilt wird.
 3 Der Arbeitsplan mit den Arbeitszeiten und den Sonderdiensten wird vom
 Sektionschef auf Antrag der zuständigen Verantwortlichen genehmigt.
+4 Der nachts zwischen 20 Uhr und 6 Uhr geleistete Dienst wird gemäss
+Artikel 47a StPR kompensiert. Artikel 4 bleibt vorbehalten.
 Art. 4
 
 Überstunden
@@ -96,8 +97,7 @@ bestimmt, wobei den Wünschen des Personals Rechnung getragen wird.
 Unter Berücksichtigung der Bedürfnisse der Arbeitsorganisation können
 der Chef des Sektors Unterhalt der Nationalstrassen, die Leiter der
 Werkhöfe oder die Strassenkontrolleure den Zeitpunkt vorschreiben.
-2 Zur Einhaltung der Ruhezeiten kompensieren die Fahrer ihre
-Überstunden fortlaufend.
+
 1
 
 2
@@ -106,6 +106,10 @@ Strassenunterhaltspersonal – V
 
 741.22
 
+2
+
+Zur Einhaltung der Ruhezeiten kompensieren die Fahrer ihre
+Überstunden fortlaufend.
 Art. 6
 
 Besondere Dienstzeiten
@@ -140,7 +144,6 @@ d) Winterüberwachungsdienst
 1 Das Unterhaltspersonal der KS kann verpflichtet werden, anstelle seiner
 
 ordentlichen Arbeitszeit einen Winterüberwachungsdienst zu leisten.
-
 2 Während dieses Dienstes kontrolliert es den Zustand der ihm zugeteilten
 
 Strassenabschnitte.
@@ -192,7 +195,6 @@ Dienstfahrzeug
 1 Die Dienstfahrzeugführer haben sich strikte an die Verkehrsvorschriften
 
 und die Dienstanweisungen zu halten.
-
 2 Die Führer und Benützer von Maschinen und Geräten (z.B. Schneepflug,
 
 Salzstreuer) haben die Weisungen und Benützungsnormen strikte
