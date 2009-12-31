@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Geodatenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120615/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -1446,6 +1446,20 @@ x
 
 x
 
+ADM_HRA: Handelsregisterämter
+[Fassung vom 14. 10. 2009]
+
+Amt für Geoinformation
+Handelsregisteramt
+
+7
+
+ADM_IHG: IHG-Regionen
+Amt für Geoinformation
+IHG-Regionen
+
+8
+
 Bezirksnummer
 
 x
@@ -1455,18 +1469,6 @@ x
 x
 
 x
-
-ADM_HRA: Handelsregisterämter
-Amt für Geoinformation
-Handelsregisterämter
-
-7
-
-ADM_IHG: IHG-Regionen
-Amt für Geoinformation
-IHG-Regionen
-
-8
 
 Kantonsnummer
 
@@ -1638,7 +1640,7 @@ x
 
 x
 
-Kreisgrundbuchamtnummer
+Grundbuchamtnummer
 
 x
 
@@ -1648,7 +1650,7 @@ x
 
 x
 
-Kreisgrundbuchamtname
+Grundbuchamtname
 
 x
 
@@ -1658,7 +1660,7 @@ x
 
 x
 
-Kreisgrundbuchamtbezeichnung
+Grundbuchamtbezeichnung
 
 x
 
@@ -1668,7 +1670,7 @@ x
 
 x
 
-Adresse des Kreisgrundbuchamtes
+Adresse des Grundbuchamtes
 
 x
 
@@ -1679,7 +1681,7 @@ x
 x
 
 Postleitzahl und Ort des
-Kreisgrundbuchamtes
+Grundbuchamtes
 
 x
 
@@ -1689,8 +1691,15 @@ x
 
 x
 
-Telefonnummer des
-Kreisgrundbuchamtes
+Telefonnummer des Grundbuchamtes x
+
+x
+
+x
+
+x
+
+Faxnummer des Grundbuchamtes
 
 x
 
@@ -1700,16 +1709,7 @@ x
 
 x
 
-Faxnummer des Kreisgrundbuchamtes x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse des
-Kreisgrundbuchamtes
+E-Mail-Adresse des Grundbuchamtes
 
 x
 
@@ -1719,7 +1719,7 @@ x
 
 x
 
-Name der Zweigstelle
+Name der Dienststelle
 
 x
 
@@ -1729,7 +1729,7 @@ x
 
 x
 
-Adresse der Zweigstelle
+Adresse der Dienststelle
 
 x
 
@@ -1739,7 +1739,7 @@ x
 
 x
 
-Postleitzahl und Ort der Zweigstelle
+Postleitzahl und Ort der Dienststelle
 
 x
 
@@ -1749,7 +1749,7 @@ x
 
 x
 
-Telefonnummer der Zweigstelle
+Telefonnummer der Dienststelle
 
 x
 
@@ -1759,7 +1759,7 @@ x
 
 x
 
-Faxnummer der Zweigstelle
+Faxnummer der Dienststelle
 
 x
 
@@ -1769,17 +1769,7 @@ x
 
 x
 
-E-Mail-Adresse der Zweigstelle
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
+E-Mail-Adresse der Dienststelle
 
 x
 
@@ -1795,11 +1785,23 @@ Jugendgerichtskreise
 
 9
 
-ADM_KGBA: Kreisgrundbuchämter
+ADM_GBA: Grundbuchämter
+[Fassung vom 14. 10. 2009]
+
 Amt für Geoinformation
-Kreisgrundbuchämter
+Grundbuchämter
 
 10
+
+Objektcode
+
+x
+
+x
+
+x
+
+x
 
 Seenummer
 
@@ -2099,16 +2101,6 @@ x
 
 x
 
-RAV-Regionstelefonnummer
-
-x
-
-x
-
-x
-
-x
-
 ADM_NAK:
 Naturschutzaufsichtskreise
 Amt für Geoinformation
@@ -2122,6 +2114,16 @@ Amt für Geoinformation
 RAV-Stützpunkte
 
 RAV-Regionen
+
+RAV-Regionstelefonnummer
+
+x
+
+x
+
+x
+
+x
 
 RAV-Regionsfaxnummer
 
@@ -2473,16 +2475,6 @@ x
 
 x
 
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
 RAV-Zentren
 
 12
@@ -2491,13 +2483,16 @@ ADM_RHG: Regionale Haftgerichte
 Amt für Geoinformation
 Regionale Haftgerichte
 
+Identifikationscode
 13
 
-ADM_RP: Raumplanungsregionen
-Amt für Geoinformation
-Raumplanungsregionen
+x
 
-14
+x
+
+x
+
+x
 
 Raumplanungsregionsnummer
 
@@ -2747,6 +2742,18 @@ x
 
 x
 
+ADM_RP: Raumplanungsregionen
+Amt für Geoinformation
+Raumplanungsregionen
+
+14
+
+ADM_RSI: Regionale
+Schulinspektorate
+Amt für Geoinformation
+Kreise der regionalen
+Schulinspektorate
+
 Faxnummer des regionalen
 Schulinspektorats
 
@@ -2757,12 +2764,6 @@ x
 x
 
 x
-
-ADM_RSI: Regionale
-Schulinspektorate
-Amt für Geoinformation
-Kreise der regionalen
-Schulinspektorate
 
 Regionaler
 Schulinspektoratskreisname,
@@ -3043,17 +3044,6 @@ x
 
 x
 
-Telefonnummer der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
 Regionale Schulinspektorate
 
 15
@@ -3064,6 +3054,17 @@ Amt für Geoinformation
 Regionale Verkehrskonferenzen
 
 16
+
+Telefonnummer der Kontaktstelle der
+Verkehrskonferenz
+
+x
+
+x
+
+x
+
+x
 
 Faxnummer der Kontaktstelle der
 Verkehrskonferenz
@@ -3363,22 +3364,23 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
 ADM_TBA: Tiefbauamtkreise
 Amt für Geoinformation
 Oberingenieurkreise
 
 Strasseninspektorate
-Oberingenieurkreisnummer
 
 17
+
+Oberingenieurkreisnummer
+
+x
+
+x
+
+x
+
+x
 
 Strasseninspektoratsnummer
 
@@ -3680,6 +3682,14 @@ x
 
 x
 
+ADM_USRA:
+Untersuchungsregionen
+Amt für Geoinformation
+Untersuchungsregionen
+Untersuchungsrichteramtsnummer
+
+18
+
 Kantonsnummer
 
 x
@@ -3700,14 +3710,7 @@ x
 
 x
 
-ADM_USRA:
-Untersuchungsregionen
-Amt für Geoinformation
-Untersuchungsregionen
-Untersuchungsrichteramtsnummer
-
 Identifikationscode
-18
 
 x
 
@@ -4011,16 +4014,6 @@ x
 
 x
 
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
 ADM_WABT: Waldabteilungen
 Amt für Geoinformation
 Waldabteilungen
@@ -4032,9 +4025,15 @@ Wildhüteraufsichtskreise
 Amt für Geoinformation
 Regionen der Wildhüteraufsicht
 
-Wildhüteraufsichtskreise
+Identifikationscode
 
-20
+x
+
+x
+
+x
+
+x
 
 Wildhüterregionsnummer
 
@@ -4351,6 +4350,15 @@ x
 
 x
 
+Wildhüteraufsichtskreise
+
+20
+
+AMO: Bearbeitungslose und Stand
+der amtlichen Vermessung
+Amt für Geoinformation
+Ersterhebungen
+
 Einzelobjekte und Linienelemente
 
 x
@@ -4370,11 +4378,6 @@ x
 x
 
 x
-
-AMO: Bearbeitungslose und Stand
-der amtlichen Vermessung
-Amt für Geoinformation
-Ersterhebungen
 
 Nomenklatur
 
@@ -4643,28 +4646,6 @@ x
 
 x
 
-Standortnummer
-
-x
-
-x
-
-x
-
-x
-
-Zusatzinfo zu Standort
-
-x
-
-x
-
-x
-
-x
-
-Art des Standortes (Code)
-
 x
 
 x
@@ -4685,8 +4666,29 @@ Amt für Wasser und Abfall [Fassung
 vom 29. 10. 2008]
 
 Belastete Standorte
+Standortnummer
 
 22
+
+Zusatzinfo zu Standort
+
+x
+
+x
+
+x
+
+x
+
+Art des Standortes (Code)
+
+x
+
+x
+
+x
+
+x
 
 Art des Standortes
 
@@ -4987,6 +4989,12 @@ x
 
 x
 
+DIPANU: Digitale Parzellennummern
+Amt für Geoinformation
+Digitale Parzellennummern
+
+23
+
 Grundstückbezeichnung
 
 x
@@ -5006,12 +5014,6 @@ x
 x
 
 x
-
-DIPANU: Digitale Parzellennummern
-Amt für Geoinformation
-Digitale Parzellennummern
-
-23
 
 Lagekoordinate X
 
@@ -5262,14 +5264,6 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
 ESP: Entwicklungsschwerpunkte
 Amt für Gemeinden und Raumordnung
 Entwicklungsschwerpunkte Standorte
@@ -5287,15 +5281,18 @@ Feuchtgebiete
 FFF: Fruchtfolgeflächen
 Amt für Gemeinden und Raumordnung
 Fruchtfolgeflächen
-Fruchtfolgeflächen
 
+Fruchtfolgeflächen
 26
 
-GBO: Geschützte botanische
-Objekte
-Naturschutzinspektorat
-Geschützte botanische Objekte
-(Flächen)
+x
+
+x
+
+x
+
+x
+
 Objektnummer
 
 x
@@ -5568,15 +5565,11 @@ x
 
 x
 
-Gemeindename
-
-x
-
-x
-
-x
-
-x
+GBO: Geschützte botanische
+Objekte
+Naturschutzinspektorat
+Geschützte botanische Objekte
+(Flächen)
 
 Geschützte botanische Objekte
 (Punkte)
@@ -5590,6 +5583,16 @@ Gemeinde- und
 Grundbuchkreisgrenzen
 
 28
+
+Gemeindename
+
+x
+
+x
+
+x
+
+x
 
 Grundbuchkreisnummer innerhalb
 Gemeinde
@@ -5883,16 +5886,6 @@ x
 
 x
 
-Bemerkungen zu Flächen
-
-x
-
-x
-
-x
-
-x
-
 GEBADR: Gebäudeadressen,
 basierend auf GRUDA A47
 Amt für Geoinformation
@@ -5906,8 +5899,19 @@ Naturschutzinspektorat
 Geschützte geologische Objekte
 (Punkte)
 
-Bemerkungen zur Digitalisierung
 30
+
+Bemerkungen zu Flächen
+
+x
+
+x
+
+x
+
+x
+
+Bemerkungen zur Digitalisierung
 
 x
 
@@ -6519,16 +6523,6 @@ x
 
 x
 
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
 Gefahrengebiete: Sturzgefahren
 
 Gefahrengebiete: Wassergefahren
@@ -6545,6 +6539,16 @@ Gefahrenindex: Lawinengefahren
 Gefahrenindex: Sturzgefahren
 
 Gefahrenindex: Wassergefahren
+
+X-Koordinate
+
+x
+
+x
+
+x
+
+x
 
 Y-Koordinate
 
@@ -7157,7 +7161,6 @@ Zuströmbereiche
 
 Fassungen und Schüttungen bzw.
 Konzessionsentnahmemengen
-
 Interne Nummerierung WEA
 
 x
@@ -7428,6 +7431,7 @@ und Areale
 42
 
 GW25: Digitale Grundwasserkarte
+
 Amt für Wasser und Abfall [Fassung
 vom 29. 10. 2008]
 
@@ -7751,6 +7755,13 @@ x
 
 x
 
+Oberflächengewässer (Flächen)
+Typ der Gewässerfläche
+Grundwasserfliessrichtungen (Linien)
+
+Grundwasserspiegel-Isohypsen
+(Linien)
+
 Datenquelle
 
 x
@@ -7759,19 +7770,7 @@ x
 
 x
 
-Oberflächengewässer (Flächen)
-Typ der Gewässerfläche
-Grundwasserfliessrichtungen (Linien)
-
-Grundwasserspiegel-Isohypsen
-(Linien)
-
 x
-
-Grundwasservorkommen in
-Lockergesteinen
-
-43
 
 Fläche des Teilgebietes
 
@@ -8063,15 +8062,10 @@ x
 
 x
 
-Störungen und Folgen 4
+Grundwasservorkommen in
+Lockergesteinen
 
-x
-
-x
-
-x
-
-x
+43
 
 HISTGP: Historische Grenzpunkte
 Amt für Geoinformation
@@ -8086,9 +8080,15 @@ Hochmoore
 Naturschutzinspektorat
 Vegetation (Flächen)
 
-Erhebungsperimeter
+Störungen und Folgen 4
 
-45
+x
+
+x
+
+x
+
+x
 
 Objektnummer Hochmoorinventar
 (numerisch)
@@ -8303,8 +8303,6 @@ x
 
 x
 
-Objektnummer
-
 x
 
 x
@@ -8313,15 +8311,9 @@ x
 
 x
 
-Objektname
+Erhebungsperimeter
 
-x
-
-x
-
-x
-
-x
+45
 
 IVS: Inventar historischer
 Verkehrswege der Schweiz
@@ -8346,9 +8338,21 @@ KLEK Aufwertungsgebiete
 
 KLEK Verbreitungshindernisse für
 Wildtiere
+Objektnummer
+
+47
+
+Objektname
+
+x
+
+x
+
+x
+
+x
 
 Bemerkungen
-47
 
 x
 
@@ -8600,7 +8604,6 @@ Abbaustandorte
 Abfallentsorgungsanlagen
 
 Energieerzeugungsanlagen
-
 Objektnummer
 
 x
@@ -8881,18 +8884,6 @@ x
 
 x
 
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Nummer der Strasse
-
 x
 
 x
@@ -8918,6 +8909,17 @@ Fertigstellung des
 Nationalstrassennetzes
 
 Aufwertung der Strassenklassen
+Objektnummer
+
+Nummer der Strasse
+
+x
+
+x
+
+x
+
+x
 
 Abschnitt von ... bis …
 
@@ -9180,14 +9182,6 @@ x
 
 x
 
-Gemeindename
-
-x
-
-x
-
-x
-
 Fahrleistungsmodell
 
 51
@@ -9206,10 +9200,19 @@ Bewertung der Grundstücke und
 Wasserkräfte
 Landrichtwerte (Flächen)
 
+53
+
+Gemeindename
+
+x
+
+x
+
+x
+
 x
 
 Landrichtwert
-53
 
 x
 
@@ -9402,16 +9405,6 @@ x
 
 x
 
-Beschlussdatum
-
-x
-
-x
-
-x
-
-x
-
 LWEK74: Landwirtschaftliche
 Eignungskarte
 Amt für Landwirtschaft und Natur
@@ -9441,6 +9434,16 @@ Naturschutzinspektorat
 Perimeter der Naturschutzgebiete
 
 57
+
+Beschlussdatum
+
+x
+
+x
+
+x
+
+x
 
 Anzahl Vorranggebiete
 
@@ -9689,16 +9692,6 @@ x
 
 x
 
-Absturzhöhe [cm]
-
-x
-
-x
-
-x
-
-x
-
 O_BIEL: Orthofoto-Mosaik der
 Region Biel
 Amt für Geoinformation
@@ -9715,6 +9708,16 @@ OEKOMORF: Ökomorphologie der
 Fliessgewässer
 Gewässer- und Bodenschutzlabor
 Abstürze
+
+Absturzhöhe [cm]
+
+x
+
+x
+
+x
+
+x
 
 Details zum Absturz
 
@@ -10045,6 +10048,12 @@ x
 
 x
 
+Bauwerke
+
+Ökomorphologie der Fliessgewässer
+
+60
+
 Berechnete Uferbereichsbreite nach
 BWG rechts
 
@@ -10054,13 +10063,7 @@ x
 
 x
 
-Bauwerke
-
-Ökomorphologie der Fliessgewässer
-
 x
-
-60
 
 Bewuchs Uferbereich links
 
@@ -10385,7 +10388,6 @@ Ortsverkehrshaltestellen
 Bushaltestellen
 
 Seilbahnhaltestellen
-
 Haltestellennummer
 
 x
@@ -10707,14 +10709,6 @@ x
 x
 
 Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -10735,7 +10729,16 @@ Ortsverkehrslinien
 Buslinien
 
 Seilbahnlinien
+
 Linienabschnitt
+
+x
+
+x
+
+x
+
+x
 
 Linien
 
@@ -12601,3 +12604,5 @@ BAG 07–105, in Kraft am 1. 1. 2008
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
 Kraft am 1. 1. 2009
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
