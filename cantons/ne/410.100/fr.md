@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.100"
 title: "Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63699/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12158"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ août
 Règlement
 concernant les fonds spéciaux existant dans les lycées
 et les établissements de la formation professionnelle
+
+Etat au
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -69,11 +73,10 @@ fonds
 Art. 4 1Chaque lycée ou établissement de la formation professionnelle
 dispose dans le compte de fonctionnement de l'Etat d'un seul et unique centre
 financier pour gérer son propre fonds.
-2
 
-La création d'un fonds est soumise à l'autorisation du Département de
-l'éducation, de la culture et des sports.
-FO 2008 No 39
+o
+
+FO 2008 N 39
 1)
 RSN 601
 2)
@@ -84,6 +87,10 @@ RSN 414.110
 1
 
 410.100
+2
+
+La création d'un fonds est soumise à l'autorisation du Département de
+l'éducation, de la culture et des sports.
 3
 
 Les projets, mandats ou acquisitions sont gérés dans SAP de manière
@@ -167,8 +174,8 @@ finances, du 21 octobre 19804), aux directives du service financier de l'Etat,
 aux présentes directives ainsi qu'aux usages commerciaux.
 Surveillance
 
-Art. 11 1Le service de la formation professionnelle et des lycées est chargé
-de contrôler l'application conforme des présentes directives.
+Art. 115) 1Le service des formations postobligatoires est chargé de contrôler
+l'application conforme des présentes directives.
 2
 
 A cette fin, les états financiers relatifs aux fonds lui sont transmis à la fin de
@@ -184,7 +191,7 @@ Entrée en vigueur
 et dispositions
 transitoires
 
-Art. 12
+Art. 126)
 
 1
 
@@ -194,9 +201,9 @@ Le présent règlement entrera en vigueur au 1er janvier 2009.
 
 Les directions des lycées et des établissements de la formation
 professionnelle ont jusqu'au 30 avril 2009 pour établir les directives selon les
-dispositions de l'article 10. Les directions en transmettent copie au service de
-la formation professionnelle et des lycées, au service financier de l'Etat, ainsi
-qu'au contrôle des finances.
+dispositions de l'article 10. Les directions en transmettent copie au service des
+formations postobligatoires, au service financier de l'Etat, ainsi qu'au contrôle
+des finances.
 3
 
 Les directions des lycées et des établissements de la formation
@@ -208,7 +215,16 @@ Le présent règlement fera l'objet d'une publication dans la Feuille officielle
 sera intégré au Recueil systématique de la législation neuchâteloise.
 
 4)
+5)
+
+6)
 
 RSN 601
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
 
 3
