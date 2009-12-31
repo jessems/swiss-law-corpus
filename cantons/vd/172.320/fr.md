@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.320"
 title: "DÉCRET relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/135460/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/135461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24215"
 format: "pdf"
 ---
 
-Adopté le 25.11.2008, entrée en vigueur le 01.07.2009 - Etat au 01.07.2009 (en vigueur)
+Adopté le 25.11.2008, entrée en vigueur le 01.07.2009 - Etat au 01.01.2010 (en vigueur)
 
 DÉCRET
 172.320
@@ -58,25 +58,31 @@ Enseignants des classes enfantines du cycle initial
 1
 En dérogation à l'article 75, alinéa 1, lettre a) de la loi scolaire du 12 juin 1984 A, le nombre de périodes d'enseignement
 pour les maîtres des classes enfantines s'élève à 24, jusqu'à l'entrée en vigueur de l'accord HarmoS.
-Art. 5
-
-Recours individuel
+Recours individuel 1
 a) Autorité
 1
 Une commission de recours (ci-après : la commission) chargée de traiter les contestations individuelles liées au niveau du
 poste est instituée.
+Art. 5
+
 2
 
-La commission est composée :
+Sont membres de la Commission :
 –
 
-de deux représentants du personnel désignés conjointement par les 3 syndicats et associations faîtières du
-personnel reconnus au sens de l'article 13 LPers A ;
-– d'un nombre identique de représentants de l'employeur ;
-– d'un président externe à l'administration cantonale désigné par les membres désignés. En cas de désaccord sur
-le choix du président, l'Organe de conciliation et d'arbitrage désigne le président.
+trois représentants du personnel désignés par les 3 syndicats et associations faîtières du personnel reconnus au
+sens de l'article 13 LPers A
+– un nombre identique de représentants de l'employeur
+– un président externe à l'administration cantonale désigné par les autres membres. En cas de désaccord sur le
+choix du président, l'Organe de conciliation et d'arbitrage désigne le président.
+2bis
+La commission siège à trois magistrats, soit le président, un représentant du personnel et un représentant de l'employeur.
+Le président choisit parmi les membres le représentant du personnel et de l'employeur, si possible en fonction de la nature
+de l'affaire.
 3
+
 La commission bénéficie de l'appui technique et administratif du Service du personnel.
+
 4
 
 Les membres externes à l'administration sont rémunérés selon l'arrêté sur les commissions B. Il en va de même pour les
@@ -90,13 +96,12 @@ commission.
 
 Le recours s'exerce par acte écrit et motivé dans les 40 jours suivant la réception de l'avenant au contrat.
 
+172.320
 3
 
-Le recours n'a pas d'effet suspensif.
-
-172.320
-
 D. nouvelle classification des fonctions
+
+Le recours n'a pas d'effet suspensif.
 
 4
 
@@ -155,17 +160,21 @@ Disposition finale
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte, conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Ce décret a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 23 décembre 2008 (FAO 09.01.2009), rejetée
-le 24 juin 2009 (FAO 30.06.2009). Entrée en vigueur : 01.07.2009
-
-172.320
+le 24 juin 2009 (FAO 30.06.2009).
+Entrée en vigueur : 01.07.2009
 
 Tableau des modifications ( DecFo )
 
+172.320
+
 en vigueur
-Etat au 01.07.2009
+Etat au 01.01.2010
 
 Décret relatif à la nouvelle classification des fonctions et à la
 nouvelle politique salariale de l'Etat de Vaud (DecFo)
+
+172.320-01
+
 du 25.11.2008
 
 (RA/FAO 02.12.2008)
@@ -173,6 +182,33 @@ du 25.11.2008
 ev le 01.07.2009
 
 (RA/FAO 10.07.2009)
+
+modif. en
+
+(RA/FAO 25/29.12.2009)
+
+ev le 01.01.2010
+
+(RA/FAO 19.02.2010)
+
+bloc le 09.12.2009
+Actes liés
+Art.
+5
+5
+
+Alinéa(s)
+2
+2bis
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+
+historique
+historique
 
 172.320
 
