@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.472"
-title: "Reglement betreffend die Kosten und Entschädigungen im Veterinärwesen"
+title: "Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/93654/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/93659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18617"
 format: "pdf"
 ---
@@ -14,412 +14,280 @@ format: "pdf"
 
 Reglement
 betreffend die Kosten und Entschädigungen im
-Veterinärwesen
-vom 13. April 2005
-
+Bereich Veterinärwesen
+vom 10. Februar 2010
 Der Staatsrat des Kantons Wallis
-eingesehen das eidgenössische Tierschutzgesetz vom 9. März 1978 (TSchG);
-eingesehen das Gesetz welches das eidgenössische Tierschutzgesetz vollzieht
-vom 14. November 1984;
-eingesehen das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG);
-eingesehen die kantonale Vollziehungsverordnung zum Bundesgesetz über die
-Bekämpfung von Tierseuchen und seiner Verordnung vom 11. Juni 1969;
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
 vom 9. Oktober 1992 (LMG);
-eingesehen das Gesetz betreffend die Anwendung des Bundesgesetzes über
-Lebensmittel und Gebrauchsgegenstände vom 21. Mai 1996;
-eingesehen die Verordnung über die Haltung und Schlachtung von Tieren
-vom 11. Dezember 1996;
-eingesehen die Artikel 88 und folgende des Gesetzes über das Verwaltungsverfahren und die Verwaltungspflege vom 6. Oktober 1976;
+eingesehen das kantonale Gesetz betreffend die Anwendung des
+Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 21. Mai
+1996;
+eingesehen das eidgenössische Tierschutzgesetz vom 16. Dezember 2005
+(TSchG);
+eingesehen das kantonale Gesetz welches das eidgenössische Tierschutzgesetz
+vollzieht vom 14. November 1984;
+eingesehen das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG);
+eingesehen das kantonale Ausführungsgesetz zum eidgenössischen
+Tierseuchengesetz vom 13. November 2008;
+eingesehen die eidgenössische Verordnung vom 24. Januar 2007 über die
+Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst;
+eingesehen die kantonale Verordnung über die Haltung und die Schlachtung
+von Tieren. vom 11. Dezember 1996;
+eingesehen die Artikel 88 ff. des Gesetzes vom 6. Oktober 1976 über das
+Verwaltungsverfahren und die Verwaltungsrechtspflege;
 eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen
 vor Gerichts- oder Verwaltungsbehörden vom 14. Mai 1998;
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
 beschliesst:
 Art. 1
-Das vorliegende Reglement setzt die erhobenen Gebühren und Auslagen sowie die Entschädigungen fest, die durch die verschiedenen für den Bereich des
-Veterinärwesens zuständigen Organe ausbezahlt werden, namentlich:
-a) der Staatsrat des Kantons Wallis durch die Departemente und die Dienststellen;
-b die Gemeindebehörden;
-c) die offiziellen Tierärzte;
+1
+Das vorliegende Reglement setzt die erhobenen Gebühren und Auslagen
+sowie die Entschädigungen fest, die durch die verschiedenen für den Bereich
+des Veterinärwesens zuständigen Organe ausbezahlt werden, namentlich:
+a) der Staatsrat des Kantons Wallis durch die Departemente und die
+Dienststellen;
+b) die Gemeindebehörden;
+c) die amtlichen und nicht amtlichen Tierärzte;
 d) die kantonale, kommunale und interkommunale Polizei;
-e) die durch den Veterinärdienst beauftragte Personen.
-Art. 2
-2.1
-
-Erhobene Gebühren im Bereich Tierschutz
-Bewilligungen
-a) Prüfung eines Tierversuchprogramms Fr. 200.– bis Fr.
-
-500.–
+e) die durch das Veterinäramt beauftragten Personen.
+2
+Der Tarif der Gebühren und Entschädigungen ist durch Punkte bestimmt,
+ausser für die Tarife, die bereits in anderen Gesetzen in Franken festgelegt
+wurden. Der Richtwert von einem Punkt (Tierarzt Tarif) ist auf einen Franken
+festgelegt, wenn das vorliegende Reglement in Kraft tritt. Dieser Tarif wird
+automatisch am 1. Januar jeden Jahres angepasst, gemäss dem Index der
 
 916.472
--2-
-
-2.2
-
-2.3
-2.4
+-2Konsumentenpreise (IKP).
+Art. 2
+Erhobene Gebühren im Bereich Tierschutz
+Erhobene Gebühren für alle speziellen Leistungen, die Mehrarbeit verursacht
+haben
+a) Erstellung von Bewilligungen /Stunde
+80 Pkt.
+b) Kontrollen /Stunde
+80 Pkt.
+c) Erstellung eines Rapportes /Stunde
+80 Pkt.
+d) Intervention/Stunde
+80 Pkt.
 Art. 3
-3.1
 
-3.1.1
-
-b) Bewilligung für Haltung von
-Wildtieren
-Fr. 50.– bis Fr. 100.–
-c) Bewilligung für den Betrieb einer
-Kleintierhandlung
-Fr. 200.–
-d) Bewilligung für die Organisation einer
-Tierausstellung
-Fr. 50.– bis Fr. 100.–
-e) Bewilligung für die Werbung mit
-Tieren
-Fr. 100.–
-f) Bewilligung für den Betrieb eines
-zoologischen Gartens
-oder eines Tierparks
-Fr. 300.– bis Fr. 500.–
-g) andere Bewilligungen
-Fr. 100.– bis Fr. 300.–
-Kontrollen
-a) Kontrolle/Erneuerung der Bewilligung für die
-Wildtierhaltung
-Fr.
-50.–
-b) Kontrolle Kleintierhandel
-Fr.
-70.–
-c) verschiedene Kontrollen
-Fr. 50.– bis Fr. 300.–
-Erstellung eines Berichtes: Untersuchungskosten und Kosten der
-Berichtverfassung:
-pro Stunde
-Fr.
-70.–
-Aufgefundene und beschlagnahmte Hunde:
-Administrativkosten
-Fr.
-30.–
-Erhobene Gebühren und Entschädigungen im Bereich
+Erhobene Gebühren
 Lebensmittel
-Erhobene Gebühren und Entschädigungen im Zusammenhang
-mit der Haltung und der Schlachtung von Tieren
-I Schlachttier- und Fleischuntersuchung:
-a) Grundgebühr pro Besichtigung des Schlachtbetriebs Fr.
-20.–
-b) Rindvieh
+
+und
+
+Entschädigungen
+
+im
+
+3.1 Erhobene Gebühren und Entschädigungen an nicht tierärztliche
+Kontrolleure im Zusammenhang mit der Schlachtung von Tieren
+(gemäss VSFK Art. 63 und 64)
+Tierkontrolle vor und nach der Schlachtung:
+a) Grundgebühr pro Besuch der Schlachtanlage
 Fr.
-12.–
-c) Kalb
+b) Tier der Rindergattung, älter als 6 Wochen
 Fr.
-8.–
+c) Tier der Rindergattung, jünger als 6 Wochen
+Fr.
 d) Schaf, Ziege
 Fr.
-8.–
-e) Schwein
+e) Lamm (Schlachtgewicht weniger als 12 kg), Zicklein
 Fr.
-8.–
-f) Pferd
-Fr.
-12.–
-g) anderes Schlachtvieh
-Fr.
-8.–
-h) Klauenzuchtwild
-Fr.
-8.–
-i) Wildschwein
-Fr.
-8.–
-II. Tierärztliche Kontrolle eines kranken oder verdächtigen Tieres:
-a) Fleischkontrolle: siehe Ziffer I;
-b) Entnahmekosten für mikrobiologische
-Fleischuntersuchung
-Fr.
-15.–
-(wie auch die Untersuchungskosten, gehen zu Lasten des Kantons);
-c) Kontrolle des Tierkörpers nach mikrobiologischer Untersuchung:
-siehe Ziffer I;
-Weiterbildungskosten
-Entschädigungen der Fleischkontrolleure für die Teilnahme an Weiterbildungskursen:
+f) Schwein
+g) Ferkel
+h) Pferd
+i) anderes Schlachtvieh
+j) Klauenzuchtwild
+k) Wildschwein
 
-916.472
--3a) tierärztliche Kontrolleure
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
 
-3.1.2
+Bereich
 
-3.2
-3.3
-3.4
+20.-12.-8.-8.-3.--1
+8.-3.-12.-8.-8.-8.--
 
+3.2 Erhobene Gebühren für Leistungen, Kontrollen und
+120 Pkt. / Stunde
+spezielle Bewilligungen im Sinne von Art. 45 Abs. 2
+Bst. b bis e des Lebensmittelgesetzes vom 9. Oktober
+1992
 Art. 4
 4.1
-4.2.
+4.2
 
-4.2.1.
+4.2.1
 
-pro Tag
-Fr. 220.–
-pro Halbtag
-Fr. 120.–
-b) nicht tierärztliche Kontrolleure pro Tag
-Fr. 140.–
-pro Halbtag
-Fr.
-80.–
-Entschädigung der Fleischkontrolleure
-a) Die Gemeinde berechnet und erhebt die Gebühren gemäss Ziffer
-3.1 und bezahlt den Gesamtbetrag dem Fleischkontrolleur.
-b) In den Grossbetrieben kann eine Globalgebühr, berechnet aus den
-effektiven Kosten, erhoben werden.
-c) Die durch eine Gemeinde vollamtlich angestellten Fleischkontrolleure werden für ihre Teilnahme an Weiterbildungskursen nicht
-entschädigt.
-d) die Entschädigung für Weiterbildungskurse der anderen Fleischkontrolleure geht zu Lasten des Kantons.
-Erhobene Gebühren für Kontrollen aufgrund Beanstandungen:
-a) Untersuchungskosten: pro Stunde
-Fr.
-70.–
-b) Entnahmekosten und Porto
-Fr.
-50.–
-Erhobene Gebühren für spezielle Verrichtungen und Kontrollen:
-Entnahmekosten und Porto
-Fr.
-50.–
-Bewilligung:
-Bewilligung für den Betrieb eines
-Schlachthofes
-Fr. 200.– bis Fr. 800.–
 Erhobene Gebühren und Entschädigungen im Bereich Tierseuchen
-Grundgebühr: pro Betrieb
-Fr.
-26.–
+Grundgebühr pro Betrieb
+26 Pkt.
 Besondere Verrichtungen
-Die unten aufgeführten Gebühren beinhalten die Kennzeichnung der
-Tiere, die Verfassung der Berichte, die Verpackung und den Versand
-der Berichte und des erhobenen Materials.
-Bei grossräumigen Interventionen in einer Region wird ein besonderer Tarif erlassen.
+Die unten aufgeführten Gebühren beinhalten die Identifizierung der
+Tiere, die Verfassung der Berichte inkl. elektronische, die
+Verpackung und den Versand der Berichte und des erhobenen
+Materials.
+Bei grossräumigen Interventionen in einer Region wird ein
+besonderer Tarif erlassen.
 Blutentnahme
-a) Rindvieh (mit Ausnahme der Zuchtstiere, der Masttiere und Mutterkühen)
-aa) Einzeltier
-Fr.
-15.–
-ab) mehrere Tiere
-- 1 bis 30 Tiere
-Fr.
-8.–
-- jedes weitere Tier
-Fr.
-7.–
-b) Zuchtstiere (ab 18 Monate)
-Fr.
-15.–
-c) Mutterkühe und Maststiere (in Freilaufhaltung)
-ca) Einzeltier
-Fr.
-15.–
-cb) mehrere Tiere
-- 1 bis 30 Tiere
-Fr.
-10.–
-- jedes weitere Tier
-Fr.
-8.–
-d) Schweine: pro Tier
-Fr.
-15.–
-e) Ziegen, Schafe, Büffel, Wild, Lamas
-ea) Einzeltier
-Fr.
-15.–
-eb) mehrere Tiere
-- 1 bis 30 Tiere
-Fr.
-8.–
+
+916.472
+-3a) Rindvieh (ausgenommen der unter b aufgeführten Arten)
+8 Pkt.
+pro Tier
+b) Mutterkühe, Maststiere (in Freilaufhaltung), Zuchtstiere
+15 Pkt.
+und Büffel (ab 12 Monate) pro Tier
+c) Schweine pro Tier
+15 Pkt.
+d) Ziegen, Schafe, Wild, Lamas pro Tier
+8 Pkt.
+e) Geflügel pro Tier
+9 Pkt.
+4.2.2 Blutentnahme in den Schlachthöfen (sämtliche
+8 Pkt.
+Tierkategorien) pro Tier
+4.2.3 Milchprobe
+6 Pkt.
+4.2.4 Nachgeburtsentnahme
+18 Pkt.
+4.2.5 Kotentnahme
+8 Pkt.
+4.2.6 Tuberkulinisierung inkl. Nachkontrolle pro Tier
+10 Pkt.
+4.2.7 subkutane oder intramuskuläre Injektion
+4 Pkt.
+4.2.8 Entnahme von Organen, Fleischproben in Schlachthöfen
+12 Pkt.
+pro Tier
+4.2.9 Entnahme von Hirnproben mittels Löffel (BSE, TSE)
+12 Pkt.
+pro Tier
+4.2.10 Autopsie inkl. Probeentnahmen
+Kleinvieh
+40 Pkt.
+Grossvieh
+80 Pkt.
+4.2.11 Wartezeit verursacht durch mangelhafte Vorbereitung oder 148 Pkt.
+zuwenig Personal und Infrastruktur pro Stunde
+Art. 5
+5.1
+5.1.1
+
+5.1.2
+
+5.1.3
+
+5.2
+5.2.1
+
+Entschädigungen im tierärztlichen Bereich
+Amtliche Verrichtungen auf Verlangen des Kantonstierarztes
+Besondere Verrichtungen (praktische Verrichtungen)
+pro Stunde
+148 Pkt.
+pro Halbtag (< 4h15)
+350 Pkt.
+pro ganzer Tag (8h30)
+560 Pkt.
+Bildungskurs
+pro Stunde
+70 Pkt.
+pro Halbtag (< 4h15)
+210 Pkt.
+pro ganzer Tag (8h30)
+390 Pkt.
+Verschiedenes
+a) Bescheinigungen, Bewilligungen, spezielle
+80 Pkt. / Stunde
+Berichte
+b) Reisezeit
+70 Pkt. / Stunde
+c) Portokosten
+gemäss Quittung
+Nichtamtliche Verrichtungen auf Verlangen des Kantonstierarztes
+Besondere Verrichtungen (praktische
 
 916.472
 -4-
 
-4.2.2.
-4.2.3.
-4.2.4.
-4.2.5.
-4.2.6.
-4.2.7.
-4.2.8.
-4.2.9.
-
-4.2.10
-4.3
-4.3.1.
-
-4.3.2
-
-4.4
-4.5
-
-- jedes weitere Tier
-Fr.
-7.–
-f) Geflügel: pro Tier
-Fr.
-9.–
-Blutentnahme in den Schlachthöfen
-(sämtliche Tierkategorien)
-Fr.
-8.–
-Milchprobe
-- Milchprobe (inkl. Schalmtest): pro Tier
-Fr.
-6.–
-- Sammelmilchprobe: pro Betrieb
-Fr.
-16.–
-Nachgeburtsentnahme
-Fr.
-17.–
-Kotentnahme
-- pro Tier
-Fr.
-7.–
-- Sammelkotprobe
-Fr.
-13.–
-Tuberkulinisierung inkl. Nachkontrolle: (pro Tier)
-- 1 bis 10 Tiere
-Fr.
-10.–
-- jedes weitere Tier
-Fr.
-7.–
-Bekämpfung der Dasselkrankheit: pro Tier
-- subkutane Injektion
-Fr.
-4.–
-Impfung (Rauschbrand etc.) und intramuskuläre Injektion
--1 bis 30 Tiere
-Fr.
-5.–
--jedes weitere Tier
-Fr.
-3.–
-Entnahme von Organen, Fleischproben und Hirnproben
-- Entnahme von Organen und Fleischproben in
-Schlachthöfen: pro Tier
-Fr.
-12.–
-- Entnahme von Hirnproben mittels Löffel (BSE – TSE)
-in Schlachthöfen: pro Tier
-a) BSE
-Fr.
-12.–
-b) TSE
-Fr.
-8.–
-Autopsie inkl. Probeentnahmen
--Kleinvieh
-Fr.
-40.–
--Grossvieh
-Fr.
-80.–
-Amtliche Verrichtungen auf Verlangen des Kantonstierarztes
-Bildungskurs
-- pro Stunde
-Fr. 120.–
-- pro Halbtag (Maximum)
-Fr. 250.–
-- pro ganzer Tag (Maximum)
-Fr. 390.–
-Besondere Verrichtungen (praktische Verrichtung)
--pro Stunde
-Fr. 148.–
--pro Halbtag (Maximum)
-Fr. 350.–
--pro ganzer Tag (Maximum)
-Fr. 560.–
-Verschiedenes
-a) Bescheinigungen und spezielle Berichte
-Fr.
-20.–
-b) Portokosten
-gemäss Quittung
-Bewilligungen
-a) Bewilligung für die Verfütterung von Küchenabfällen
-an Schweine
-Fr. 100.–
-b) Bewilligung für die künstlichen Besamung
-Fr. 100.–
-c) Bewilligung für Klauenpfleger
-Fr.
-60.–
-d) Bewilligungserneuerung
-Fr.
-20.–
-e) Bewilligung für die Organisation einer
-Viehausstellung oder eines Viehmarktes Fr. 50.– bis Fr. 150.–
-
-916.472
--54.6
-
-4.7
-4.8
-
-Art. 5
-
-f) andere Bewilligungen
-Fr. 50.– bis Fr. 200.–
-Import
-a) Bewilligung für den Import von Eintagsküken
-Fr.
-50.–
-b) Bewilligung für den Import anderer Vogelarten
-Fr.
-10.–
-c) Import von lebenden Tieren, für welche Überwachungsmassnahmen erforderlich sind:
-ca) das erste Tier
-Fr.
-50.–
-cb) die folgenden Tiere
-Fr.
-10.–
-Export
-a) Erstellen einer Exportbescheinigung
-Fr.
-30.–
-b) Bestätigung einer Exportbescheinigung
-Fr.
-20.–
-Entschädigungen im Bereich Bienenkrankheiten
-Tag
-Halbtag pro einzelne
-Stunde
-a) Kantonale Bieneninspektoren Fr. 220.– Fr. 140.– Fr. 35.–
-b) Regionale Inspektoren und
-Hilfsbieneninspektoren
-Fr. 185.– Fr. 110.– Fr. 30.–
-c) Schätzungs-Experten
-Fr. 185.– Fr. 110.– Fr. 30.–
-Allgemeine Bestimmung
-Reisekosten pro km:
-
-Fr. 0,70
+5.2.2
 
 Art. 6
+
+Verrichtungen)
+pro Stunde
+pro Halbtag (< 4h15)
+pro ganzer Tag (8h30)
+Verschiedenes
+a) spezielle Berichte
+b) Reisezeit
+c) Portokosten
+
+40 Pkt.
+140 Pkt.
+230 Pkt.
+30 Pkt. / Stunde
+30 Pkt. / Stunde
+gemäss Quittung
+
+Entschädigungen im Bereich Bienenkrankheiten
+
+a) Kantonale Bieneninspektoren:
+pro Stunde
+pro Halbtag (< 4h15)
+pro ganzer Tag (8h30)
+
+40 Pkt.
+140 Pkt.
+230 Pkt.
+
+b) Regionale Inspektoren und Hilfsbieneninspektoren, Schätzungs-Experten
+pro Stunde
+30 Pkt.
+pro Halbtag (< 4h15)
+120 Pkt.
+pro ganzer Tag (8h30)
+200 Pkt.
+Art. 7
+7.1
+
+7.2
+7.3
+
+Allgemeine Bestimmungen
+Entschädigungen für alle speziellen Leistungen die Mehrarbeit
+verursacht haben
+a) Erstellung von Bewilligungen / Stunde
+80 Pkt.
+b) Kontrollen / Stunde
+80 Pkt.
+c) Erstellung eines Rapportes / Stunde
+80 Pkt.
+d) Intervention / Stunde
+80 Pkt.
+Reisekosten pro km
+0.70 Rp.
+Die Entschädigungen werden pro Stunde berechnet, aber Maximum
+bis zur Entschädigung pro Halbtag, gegebenenfalls pro Tag
+
+Art. 8
 Schlussbestimmungen
 1
-Mit dem vorliegenden Reglement werden aufgehoben:
-- der Beschluss welcher die Gebührentarife für Amtsverrichtungen der Schätzungs-Experten und Markierer, der kantonalen, regionalen und Hilfsbieneninspektoren, der Bienenberater, der Königinnenzüchter, der Viehinspektoren und Fleischschauer im Kanton Wallis festsetzt vom 18. März 1992;
-- der Beschluss über die zur Ausführung der Tierschutzgesetzgebung erhobenen Gebühren vom 1. Mai 1985;
-- der Beschluss über die Entschädigung der Tierärzte für die Bekämpfung
-von Tierseuchen vom 17. Januar 2001;
-- der Beschluss betreffend die Organisation der Fleischschau vom 25. August
-1971;
-- die Artikel 16, 17 und 18 der Verordnung über die Haltung und die
-Schlachtung von Tieren vom 11. Dezember 1996.
+Das vorliegende Reglement hebt das Reglement betreffend die Kosten und
+Entschädigungen im Bereich Veterinärwesen vom 13. April 2005 auf.
 2
-Das vorliegende Reglement tritt am 1. Juni 2005 in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 13. April 2005.
-Der Präsident des Staatsrates: Jean-René Fournier
+Das vorliegende Reglement, im Amtsblatt veröffentlicht, tritt am 1. Januar
+2010 in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 10. Februar 2010.
+Der Präsident des Staatsrates: Claude Roch
 Der Staatskanzler: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
