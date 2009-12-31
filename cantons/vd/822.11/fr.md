@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107132/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "pdf"
 ---
 
-Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
+Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2010 (en vigueur)
 
 LOI
 sur l'emploi
@@ -104,15 +104,12 @@ Suisse et aux mesures d'accompagnement à la libre circulation des personnes ;
 g. à la lutte contre le travail au noir.
 2
 Elle institue des mesures cantonales relatives :
-–
-–
+a.
 
 à l'insertion professionnelle, conformément au revenu d'insertion (ci-après : RI) prévu par la loi
 du 2 décembre 2003 sur l'action sociale vaudoise (ci-après : LASV) A;
-...
-
+b. ...
 3
-
 Elle prévoit la possibilité pour le Conseil d'Etat de signer des conventions avec des tiers, en particulier avec les partenaires
 sociaux.
 Art. 3
@@ -454,6 +451,10 @@ Sanctions 6
 1
 Le non-respect par les bénéficiaires de leurs devoirs dans le cadre de leur prise en charge par l'ORP est sanctionné par une
 réduction des prestations financières au sens de la LASV A.
+Art. 23c
+Effet suspensif 8
+1
+Les sanctions administratives au sens de l'article 23b sont directement exécutoires. Les recours n'ont pas d'effet suspensif.
 
 SECTION II
 
@@ -1273,7 +1274,7 @@ Tableau des modifications ( LEmp )
 822.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2010
 
 Loi sur l'emploi (LEmp)
 du 05.07.2005
@@ -1284,6 +1285,12 @@ EMPL :
 
 (RA/FAO 05.08.2005)
 
+modif. en
+
+(RA/FAO 10.11.2006)
+
+(RA/FAO 23.12.2005)
+
 ev le 01.01.2006
 
 1er débat :
@@ -1291,15 +1298,10 @@ ev le 01.01.2006
 31.05.2005 am 906 pm 1049 14.06.2005 am 1386 pm 1424 28.06.2005 am 1765,
 pm 1776
 
-modif. en
-
-(RA/FAO 10.11.2006)
-
-ev le 01.01.2007
-
-(RA/FAO 23.12.2005)
 3ème débat :
 05.07.2005 am 2046
+
+ev le 01.01.2007
 
 (RA/FAO 16.01.2007)
 
@@ -1386,16 +1388,29 @@ modif. en
 Etat
 Modification
 
-(RA/FAO 09.03.2007)
-
 historique
+
+(RA/FAO 09.03.2007)
 
 ev le 01.09.2007
 
 (RA/FAO 21.08.2007)
 
-bloc le 17.06.2007
+2ème débat :
+13.02.2007 am 8597
+
+3ème débat :
+20.02.2007 am 8773
+
 Actes liés
+
+bloc le 17.06.2007
+EMPL :
+06.02.2007 pm 8428
+
+1er débat :
+06.02.2007 pm 8428
+
 Cette modification résulte d' une initiative législative acceptée en votation le 17 juin 2007.
 Art.
 Alinéa(s)
@@ -1446,8 +1461,6 @@ Actes liés
 Art.
 T1, C3
 T2, C3
-T2, C3, S2,
-Ss5
 
 Alinéa(s)
 
@@ -1456,12 +1469,12 @@ En vigueur le
 Etat
 Introduction
 Modification
-Abrogation
 
 historique
 historique
-historique
 
+T2, C3, S2,
+Ss5
 T3, C1, S10
 T4, C1
 T5
@@ -1501,45 +1514,6 @@ T5bis
 85
 86
 
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-
 2f
 1
 2b
@@ -1568,7 +1542,48 @@ t,2
 
 modif. en
 
-(RA/FAO 11.11.2008)
+Abrogation
+
+historique
+
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Introduction
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
 
 historique
 historique
@@ -1608,6 +1623,8 @@ historique
 historique
 historique
 historique
+
+(RA/FAO 11.11.2008)
 
 ev le 01.01.2009
 
@@ -1623,11 +1640,16 @@ Art.
 85
 
 Alinéa(s)
+
+En vigueur le
+
 1-2
 1
 2
 
-En vigueur le
+822.11-08
+
+modif. en
 
 Etat
 Abrogation
@@ -1636,10 +1658,30 @@ Modification
 Modification
 Abrogation
 
+(RA/FAO 25/29.12.2009)
+
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 19.02.2010)
+
+bloc le 09.12.2009
+Actes liés
+Art.
+23c
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
 historique
 
 Tableau des commentaires (LEmp)
@@ -1653,7 +1695,7 @@ lien vers acte en vigueur
 Loi sur l'emploi (LEmp)
 du 05.07.2005
 Préambule
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
 Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
 Comm. C : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
@@ -1698,20 +1740,20 @@ Art. 8
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A :
 
 Art. 9
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A :
 Comm. B : Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A :
 
 Art. 11
 
@@ -1838,7 +1880,7 @@ Art. 42
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A :
 Comm. B : Ordonnance du 16.01.1991 sur le service de l’emploi et la location de services (RS 823.111)
 
 Art. 43
@@ -1933,6 +1975,7 @@ lien vers article
 
 Comm. A : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
 de véhicules automobiles (RS 822.221)
+
 Comm. B : Ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels
 de véhicules légers aﬀectés au transport de personnes et de voitures de tourisme lourdes (RS
 822.222)
@@ -2034,8 +2077,6 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
-Comm. B : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
-travailleurs détachés en Suisse et sur les mesures d’accompagnement (RS 823.20)
 Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 84
@@ -2060,4 +2101,4 @@ Art. 86
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
