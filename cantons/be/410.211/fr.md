@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118817/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -551,7 +551,7 @@ Grenchen-Bettlach
 
 Solothurn
 
-Annexe II
+Annexe II [Teneur du 28. 3. 2006]
 au décret du 11 décembre 1985 concernant l'élection des délégués au Synode de l'Eglise réformée
 évangélique
 Liste des préfectures compétentes
@@ -562,88 +562,103 @@ Préfecture
 
 1. Interlaken-Oberhasli
 
-Interlaken
+Interlaken-Oberhasli
 
-2. Frutigen-Niedersimmental
+2. Frutigen-Bas-Simmental
 
-Bas-Simmental à Wimmis
+Frutigen-Bas-Simmental
 
-3. Obersimmental-Saanen
+3. Haut-Simmental-Gessenay
 
-Haut-Simmental à Blankenburg
+Haut-Simmental-Gessenay
 
-4. Thun
+4. Thoune
 
 Thoune
 
 5. Seftigen
 
-Seftigen à Belp
+Berne-Mittelland
 
 6. Schwarzenburg
 
-Schwarzenburg
+Berne-Mittelland
 
-7. Bern-Stadt
+7. Berne ville
 
-Berne
+Berne-Mittelland
 
 8. Bolligen
 
-Berne
+Berne-Mittelland
 
 9. Köniz
 
-Berne
+Berne-Mittelland
 
 10. Zollikofen
 
-Berne
+Berne-Mittelland
 
 11. Konolfingen
 
-Konolfingen à Schlosswil
+Berne-Mittelland
 
-12. Oberemmental
+12. Haut-Emmental
 
-Signau à Langnau i. E.
+Emmental
 
-13. Burgdorf-Fraubrunnen
+13. Berthoud-Fraubrunnen
 
-Berthoud
+Emmental
 
-14. Oberaargau
+14. Haute-Argovie
 
-Aarwangen à Langenthal
+Haute-Argovie
 
 15. Laupen
 
-Laupen
+Berne-Mittelland
 
 16. Aarberg
 
-Aarberg
+Seeland
 
 17. Büren
 
-Büren
+Seeland
 
 18. Seeland
 
-Nidau
+Seeland
 
-19. Biel
+19. Bienne
 
-Bienne
+Biel/Bienne
 
-20. Bienne-Jura bernois-Laufen
+20. Bienne-Jura bernois
 
-Moutier
+Jura bernois
 
 21. Bucheggberg
+
+conformément à la convention conclue le 23
+décembre 1958 entre les Etats de Berne et de
+Soleure
+
 22. Kriegstetten
+
+conformément à la convention conclue le 23
+décembre 1958 entre les Etats de Berne et de
+Soleure
+
 23. Lebern
-24. Solothurn
+
+conformément à la convention conclue le 23
+décembre 1958 entre les Etats de Berne et de
+Soleure
+
+24. Soleure
 
 conformément à la convention conclue le 23
 décembre 1958 entre les Etats de Berne et de
@@ -660,6 +675,10 @@ paroisses autonomes, Heimberg et Steffisburg (art. 5); en vigueur dès le 1. 7. 
 BL 1992/346; en vigueur dès le 15. 12. 1992
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
+
+28.3.2006 D
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
+(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009

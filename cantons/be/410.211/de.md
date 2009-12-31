@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118817/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -555,7 +555,7 @@ Grenchen-Bettlach
 
 Solothurn
 
-Anhang II
+Anhang II [Fassung vom 28. 3. 2006]
 zum Dekret vom 11. Dezember 1985 über die Wahl der Abgeordneten in die evangelisch-reformierte
 Kirchensynode
 
@@ -566,15 +566,15 @@ Regierungsstatthalteramt
 
 1. Interlaken-Oberhasli
 
-Interlaken
+Interlaken-Oberhasli
 
 2. Frutigen-Niedersimmental
 
-Niedersimmental in Wimmis
+Frutigen-Niedersimmental
 
 3. Obersimmental-Saanen
 
-Obersimmental in Blankenburg
+Obersimmental-Saanen
 
 4. Thun
 
@@ -582,67 +582,67 @@ Thun
 
 5. Seftigen
 
-Seftigen in Belp
+Bern-Mittelland
 
 6. Schwarzenburg
 
-Schwarzenburg
+Bern-Mittelland
 
 7. Bern-Stadt
 
-Bern
+Bern-Mittelland
 
 8. Bolligen
 
-Bern
+Bern-Mittelland
 
 9. Köniz
 
-Bern
+Bern-Mittelland
 
 10. Zollikofen
 
-Bern
+Bern-Mittelland
 
 11. Konolfingen
 
-Konolfingen in Schlosswil
+Bern-Mittelland
 
 12. Oberemmental
 
-Signau in Langnau i.E.
+Emmental
 
 13. Burgdorf-Fraubrunnen
 
-Burgdorf
+Emmental
 
 14. Oberaargau
 
-Aarwangen in Langenthal
+Oberaargau
 
 15. Laupen
 
-Laupen
+Bern-Mittelland
 
 16. Aarberg
 
-Aarberg
+Seeland
 
 17. Büren
 
-Büren
+Seeland
 
 18. Seeland
 
-Nidau
+Seeland
 
 19. Biel
 
-Biel
+Biel/Bienne
 
-20. Bienne-Jura bernoise-Laufen
+20. Bienne-Jura bernois
 
-Moutier
+Berner Jura
 
 21. Bucheggberg
 
@@ -673,5 +673,7 @@ Kirchgemeinden Heimberg und Steffisburg, GS 1987/175 (Art. 5), in Kraft am 1. 7.
 GS 1992/332, in Kraft am 15. 12. 1992
 10.11.1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2010
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
