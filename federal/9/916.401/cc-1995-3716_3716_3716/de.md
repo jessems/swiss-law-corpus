@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Tierseuchenverordnung vom 27. Juni 1995 (TSV)"
 short: "TSV"
 lang: "de"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20090301-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Tierseuchenverordnung
 916.401
 
 (TSV)
-vom 27. Juni 1995 (Stand am 1. März 2009)
+vom 27. Juni 1995 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661
-(Gesetz),
+gestützt auf die Artikel 20 Absatz 3 und 53 Absatz 1 des Tierseuchengesetzes
+vom 1. Juli 19661 (Gesetz),2
 verordnet:
 
 1. Titel: Gegenstand, Tierseuchen und Bekämpfungsziel
@@ -72,7 +72,7 @@ Rifttalfieber;
 
 i.
 
-…2
+…3
 
 k.
 
@@ -83,24 +83,26 @@ l.
 Pferdepest;
 
 m. Afrikanische Schweinepest;
-n.
-
-Klassische Schweinepest;
-
 AS 1995 3716
 1
 SR 916.40
 2
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+3
 Aufgehoben durch Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008
 (AS 2008 2275).
 
 1
 
 916.401
+n.
 
 Landwirtschaft
 
-o.3 Geflügelpest (Aviäre Influenza);
+Klassische Schweinepest;
+
+o.4 Geflügelpest (Aviäre Influenza);
 p.
 Art. 3
 
@@ -136,7 +138,7 @@ g.
 
 Infektiöse bovine Rhinotracheitis/Infektiöse pustulöse Vulvovaginitis;
 
-gbis.4Bovine Virus-Diarrhoe;
+gbis.5 Bovine Virus-Diarrhoe;
 h.
 
 Bovine spongiforme Enzephalopathie und Traberkrankheit;
@@ -163,12 +165,12 @@ o.
 
 Brucellose der Schweine;
 
-obis.5 Porcines reproduktives und respiratorisches Syndrom;
+obis.6 Porcines reproduktives und respiratorisches Syndrom;
 
-3
 4
 5
 6
+7
 
 2
 
@@ -180,7 +182,7 @@ q.
 
 Virale hämorrhagische Septikämie;
 
-r.6
+r.7
 
 Infektiöse Anämie der Salmonidae.
 
@@ -207,7 +209,7 @@ Leptospirose;
 
 b.
 
-…7
+…8
 
 c.
 
@@ -215,7 +217,7 @@ Salmonellose;
 
 d.
 
-…8
+…9
 
 e.
 
@@ -227,9 +229,9 @@ Brucellose der Widder;
 
 g.
 
-…9
+…10
 
-gbis.10 Blauzungenkrankheit (Bluetongue);
+gbis.11 Blauzungenkrankheit (Bluetongue);
 h.
 
 Ansteckende Pferdemetritis;
@@ -242,7 +244,7 @@ k.
 
 Chlamydiose der Vögel;
 
-l.11
+l.12
 
 Salmonella-Infektion des Geflügels und der Schweine;
 
@@ -273,11 +275,11 @@ Zu überwachende Seuchen
 
 Als zu überwachende Seuchen gelten folgende Tierkrankheiten:
 
-7
 8
 9
 10
 11
+12
 
 a.
 
@@ -319,11 +321,11 @@ Yersiniose;
 
 g.
 
-…12
+…13
 
 Landwirtschaft
 
-gbis.13 Lungenseuche der Schafe und Ziegen;
+gbis.14 Lungenseuche der Schafe und Ziegen;
 h.
 
 Maedi-Visna;
@@ -345,7 +347,7 @@ n.
 
 Equine Arteritis;
 
-o.14
+o.15
 
 Rauschbrand;
 
@@ -369,22 +371,20 @@ t.
 
 Virale hämorrhagische Krankheit der Kaninchen;
 
-u.15
+u.16
 
-Milbenkrankheiten der Bienen (Varroa jacobsoni, Acarapis woodi und
-Tropilaelaps spp.);
+Milbenkrankheiten der Bienen (Varroa destructor, Acarapis woodi und Tropilaelaps spp.);
 
-ubis.16 Befall mit dem kleinen Bienenstockkäfer (Aethina tumida);
-v.17 Neosporose;
+ubis.17 Befall mit dem kleinen Bienenstockkäfer (Aethina tumida);
+v.18 Neosporose;
 w.
 
 Frühlingsvirämie der Karpfen;
 
-x.18 Coxiellose;
-y.19 Kryptosporidiose;
-z.20 Proliferative Nierenkrankheit der Fische.
+x.19 Coxiellose;
+y.20 Kryptosporidiose;
+z.21 Proliferative Nierenkrankheit der Fische.
 
-12
 13
 14
 15
@@ -393,6 +393,7 @@ z.20 Proliferative Nierenkrankheit der Fische.
 18
 19
 20
+21
 
 4
 
@@ -401,8 +402,8 @@ Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009
 Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
@@ -432,8 +433,8 @@ c.
 
 IVI: Institut für Viruskrankheiten und Immunprophylaxe;
 
-d.21 Zentrum für Bienenforschung: Zentrum für Bienenforschung der Forschungsanstalt Agroscope Liebefeld-Posieux ALP;
-e.22 VTNP: Verordnung vom 23. Juni 200423 über die Entsorgung von tierischen
+d.22 Zentrum für Bienenforschung: Zentrum für Bienenforschung der Forschungsanstalt Agroscope Liebefeld-Posieux ALP;
+e.23 VTNP: Verordnung vom 23. Juni 200424 über die Entsorgung von tierischen
 Nebenprodukten;
 f.
 
@@ -450,7 +451,7 @@ Amtlicher Tierarzt: nach Artikel 302 vom Kanton ernannter Tierarzt;
 
 i.
 
-…24
+…25
 
 k.
 
@@ -461,8 +462,8 @@ l.
 
 Tierseuchen: die in den Artikeln 2–5 bezeichneten Tierkrankheiten;
 
-lbis.25 Zoonose: auf den Menschen übertragbare Tierkrankheit;
-m.26 Ausmerzen: Tiere aus einem Bestand entfernen, wobei sie entweder getötet
+lbis.26 Zoonose: auf den Menschen übertragbare Tierkrankheit;
+m.27 Ausmerzen: Tiere aus einem Bestand entfernen, wobei sie entweder getötet
 und als tierische Nebenprodukte entsorgt oder geschlachtet und verwertet
 werden;
 n.
@@ -470,18 +471,18 @@ n.
 Ausrotten: eine Seuche so auslöschen, dass weder kranke Tiere noch Tiere,
 die Träger des Seuchenerregers sind, zurückbleiben;
 
-o.27 Tierhaltung:
-1. landwirtschaftliche Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199828 (LBV),
+o.28 Tierhaltung:
+1. landwirtschaftliche Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199829 (LBV),
 2. Wanderherden,
-21
 22
 23
 24
-
 25
+
 26
 27
 28
+29
 
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
@@ -510,7 +511,7 @@ Viehhandelsunternehmen, Tierkliniken, Schlachtbetriebe,
 Viehmärkte, Viehauktionen, Viehausstellungen und ähnliche Veranstaltungen,
 nichtkommerzielle Tierhaltungen;
 
-p.29
+p.30
 
 Bestand (Herde): Tiere einer Tierhaltung, die eine epidemiologische Einheit
 bilden; eine Tierhaltung kann einen oder mehrere Bestände umfassen;
@@ -528,24 +529,26 @@ s.
 
 Verseuchtes Tier: Tier, das die charakteristischen Seuchenmerkmale aufweist oder bei dem die Seuche oder die Ansteckung durch anerkannte diagnostische Methoden bestätigt ist;
 
-t.30 Klauentiere: Haustiere der Rinder-, Schaf-, Ziegen- und Schweinegattung
+t.31 Klauentiere: Haustiere der Rinder-, Schaf-, Ziegen- und Schweinegattung
 einschliesslich Büffel und Neuweltkameliden (Lamas, Alpakas) sowie in
 Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen Zootiere;
 u.
 
 Vieh: Haustiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung;
 
-v.31 Exotische Tiere nach Artikel 34 Absatz 2 Ziffer 1 des Gesetzes: natürlicherweise in der Schweiz nicht vorkommende Tiere mit Ausnahme der Tiere
+v.32 Exotische Tiere nach Artikel 34 Absatz 2 Ziffer 1 des Gesetzes: natürlicherweise in der Schweiz nicht vorkommende Tiere mit Ausnahme der Tiere
 nach Buchstabe t;
-w.32 Geflügel: Vögel der Ordnungen Hühnervögel (Galliformes), Gänsevögel
+w.33 Geflügel: Vögel der Ordnungen Hühnervögel (Galliformes), Gänsevögel
 (Anseriformes) und Laufvögel (Struthioniformes);
-x.33 Hausgeflügel: in Gefangenschaft gehaltenes Geflügel.
+x.34 Hausgeflügel: in Gefangenschaft gehaltenes Geflügel;
+y.35 Equiden: domestizierte Tiere der Pferdegattung (Pferde, Ponys, Esel, Maultiere, Maulesel).
 
-29
 30
 31
 32
 33
+34
+35
 
 6
 
@@ -557,6 +560,8 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 
 Tierseuchenverordnung
 
@@ -564,10 +569,10 @@ Tierseuchenverordnung
 
 2. Titel: Verkehr mit Tieren, tierischen Stoffen, Samen und Embryonen
 1. Kapitel: Tiere
-1. Abschnitt:34
+1. Abschnitt:36
 Registrierung und Kennzeichnung von sowie Verkehr mit
-Klauentieren35
-Art. 736
+Klauentieren37
+Art. 738
 
 Registrierung
 
@@ -578,7 +583,7 @@ a.
 
 für Tierhaltungen nach Artikel 6 Buchstabe o Ziffer 1 Name, Adresse und
 kantonale Identifikationsnummer des Tierhalters gemäss Artikel 11 Absatz 4
-LBV37;
+LBV39;
 
 b.
 
@@ -589,19 +594,15 @@ c.
 
 Tierhaltungstyp nach Artikel 6 Buchstabe o;
 
-d.
-
-Standort der Tierhaltung und der Bestände mit den dazugehörenden Koordinaten;
-
+d.40 die Standortadresse und die Koordinaten der Tierhaltung;
 e.
 
 gehaltene Klauentiergattungen;
 
-f.
-
-Gemeindenummer nach der Verordnung vom 30. Dezember 197038 über
-Orts-, Gemeinde- und Stationsnamen.
-
+f.41 bei Schweinen: die Haltungsform (ohne Auslauf, planbefestigter Auslauf,
+unbefestigter Auslauf, Weidehaltung);
+g.42 Gemeindenummer nach Artikel 19 Absatz 1 Buchstabe a der Verordnung
+vom 21. Mai 200843 über die geografischen Namen.
 2 Die kantonale Stelle teilt jeder Tierhaltung nach Artikel 6 Buchstabe o eine Identi-
 
 fikationsnummer zu. Wenn es zur Kontrolle des Tierverkehrs erforderlich ist, kann
@@ -613,12 +614,14 @@ amt für Landwirtschaft elektronisch übermittelt.
 4 Das Bundesamt für Landwirtschaft erlässt im Einvernehmen mit dem Bundesamt
 
 Vorschriften technischer Art zu den Absätzen 1–3.
-
-34
-35
 36
 37
 38
+39
+40
+41
+42
+43
 
 Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
@@ -627,24 +630,29 @@ Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2007
 (AS 2005 5647).
 SR 910.91
-[AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14.
-AS 2008 2861 Art. 38]. Siehe heute: die V vom 21. Mai 2008 über die geografischen
-Namen (SR 510.625).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+SR 510.625
 
 7
 
 916.401
-Art. 839
+Art. 844
 
 Landwirtschaft
 
 Verzeichnis der Klauentiere
 
-Der Tierhalter hat für jede Tierhaltung40 ein Verzeichnis der vorhandenen Tiere zu
+Der Tierhalter hat für jede Tierhaltung ein Verzeichnis der vorhandenen Tiere zu
 führen. Es enthält die Zu- und Abgänge, für Tiere der Rinder- und Ziegengattung
 zusätzlich die Kennzeichen sowie die Belegungs-, Besamungs- und Sprungdaten.
-Das Verzeichnis ist stets auf dem neusten Stand zu halten.
-Art. 941
+Das Verzeichnis ist stets auf dem neuesten Stand zu halten. Der Tierhalter hat es
+dem Betreiber der Tierverkehr-Datenbank auf Verlangen zu übermitteln.
+Art. 945
 Art. 10
 
 Kennzeichnung und Identifikation der Klauentiere
@@ -655,7 +663,7 @@ und die Identifikation des einzelnen Tieres ermöglichen. Das Bundesamt erlässt
 Vorschriften technischer Art über die Art und die Durchführung der Kennzeichnung.
 2 Die Kennzeichnung von Tieren der Schweinegattung und von Wild muss nur die
 
-Identifikation der Tierhaltung, in der das Tier geboren wurde, ermöglichen.42
+Identifikation der Tierhaltung, in der das Tier geboren wurde, ermöglichen.46
 3 Die Kennzeichnung muss spätestens erfolgen:
 
 a.
@@ -670,37 +678,35 @@ c.
 
 bei den übrigen Klauentieren: 30 Tage nach der Geburt;
 
-d.43
-
-bei den Zwergformen der übrigen Klauentiere (Minipigs, Zwergziegen
+d.47 bei den Zwergformen der übrigen Klauentiere (Minipigs, Zwergziegen
 usw.): nach Weisung des Bundesamtes.
-
 4 Die Kennzeichen dürfen nur mit der Genehmigung der zuständigen kantonalen
 
 Stelle entfernt werden.
 5 Nicht
 
 gekennzeichnete Klauentiere dürfen nicht von einer Tierhaltung in eine
-andere verbracht werden.44
+andere verbracht werden.48
 
 6 Die
 
 Kennzeichen umgestandener oder getöteter Klauentiere dürfen erst in der
-Entsorgungsanlage entfernt werden.45
+Entsorgungsanlage entfernt werden.49
 
-39
-40
-41
-42
-43
+Art. 1150
+
 44
 45
+46
+47
+48
+49
+50
 
 8
 
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Ausdruck gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006
 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -709,43 +715,44 @@ Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006
+(AS 2004 3065).
 
 Tierseuchenverordnung
 
-916.401
-
-Art. 1146
 Art. 12
+
+916.401
 
 Ausstellen des Begleitdokumentes
 
 1 Wird ein Klauentier in eine andere Tierhaltung verbracht, so muss der Tierhalter
 
-ein Begleitdokument ausstellen und ein Doppel davon aufbewahren.47
+ein Begleitdokument ausstellen und ein Doppel davon aufbewahren.51
 2 Das Begleitdokument muss folgende Angaben enthalten:
 
 a.
 
 die Adresse der Tierhaltung, aus der das Tier verbracht wird, und die ihr
-vom Betreiber der Tierverkehr-Datenbank (V vom 23. Nov. 200548 über die
-Tierverkehr-Datenbank) zugeteilte Nummer;49
+vom Betreiber der Tierverkehr-Datenbank (V vom 23. Nov. 200552 über die
+Tierverkehr-Datenbank) zugeteilte Nummer;53
 
 b.
 
 die Tierart;
 
-c.50
+c.54
 
 für Tiere der Rinder- und Ziegengattung die Identifikationsnummer;
 
-d.51 für Tiere der Rindergattung das Alter (Monat, Jahr) und das Geschlecht;
-e.52 für Tiere der Schaf- und Schweinegattung sowie für in Gehegen gehaltenes
+d.55 für Tiere der Rindergattung das Alter (Monat, Jahr) und das Geschlecht;
+e.56 für Tiere der Schaf- und Schweinegattung sowie für in Gehegen gehaltenes
 Wild die Anzahl Tiere aus der gleichen Tierhaltung;
 f.
 
 das Datum, an dem das Tier aus der Tierhaltung verbracht wird;
 
-g.53 die Adresse der Tierhaltung, in die das Tier verbracht wird;
+g.57 die Adresse der Tierhaltung, in die das Tier verbracht wird;
 h.
 
 eine unterschriftliche Bestätigung des Tierhalters, dass seine Tierhaltung
@@ -756,18 +763,17 @@ keinen seuchenpolizeilichen Sperrmassnahmen unterworfen ist.
 Begleitdokument nur mit Bescheinigung eines seuchenpolizeilichen Organs ausgestellt werden.
 4 Das Begleitdokument ist während des Transportes mitzuführen und muss dem
 
-neuen Tierhalter abgegeben werden.54
+neuen Tierhalter abgegeben werden.58
 5 Der Kantonstierarzt kann bei erhöhter Seuchengefahr vorschreiben, dass:
 
-46
-47
-48
-49
-50
 51
 52
 53
 54
+55
+56
+57
+58
 
 a.
 
@@ -777,8 +783,6 @@ b.
 
 die Begleitdokumente der Tiere von einem seuchenpolizeilichen Organ ausgestellt werden.
 
-Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006
-(AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
 SR 916.404
@@ -804,7 +808,7 @@ Begleitdokument ist nur am Tag der Standortveränderung gültig. Davon
 ausgenommen sind Begleitdokumente für mehrtägige Märkte, Ausstellungen und
 ähnliche Veranstaltungen sowie für die Sömmerung, sofern die Angaben bei der
 Rückkehr in die Tierhaltung, aus der das Tier verbracht wurde, weiterhin zutreffen.
-Für Schweine, die über Nacht zur Schlachtung verbracht werden, gilt das Begleitdokument bis zur Ankunft in der Schlachtanlage.55
+Für Schweine, die über Nacht zur Schlachtung verbracht werden, gilt das Begleitdokument bis zur Ankunft in der Schlachtanlage.59
 
 Art. 13
 
@@ -820,24 +824,22 @@ verwenden.
 3 Die Verzeichnisse der Klauentiere, die Bestandeskontrollen sowie die Begleit-
 
 dokumente und ihre Doppel sind während drei Jahren aufzubewahren.
-Art. 1456
+Art. 1460
 
 Meldungen über den Tierverkehr
 
 1 Der Tierhalter hat der zuständigen kantonalen Stelle innert drei Arbeitstagen eine
 
-neue Tierhaltung mit Klauentieren und den Wechsel des Tierhalters zu melden.57
+neue Tierhaltung mit Klauentieren, den Wechsel des Tierhalters sowie die Auflösung der Tierhaltung zu melden.61
 2 Er meldet der Tierverkehr-Datenbank:
 
-a.
-
-innert drei Arbeitstagen den Zu- und Abgang von Tieren der Rindergattung
-sowie den Verlust von Ohrmarken;
-
+a.62 innert drei Arbeitstagen den Zu- und Abgang und die Verendung von Tieren
+der Rindergattung sowie den Verlust von Ohrmarken;
 b.
 
-auf Verlangen das Verzeichnis der Klauentiere.
+auf Verlangen das Verzeichnis der Klauentiere;
 
+c.63 innert 30 Tagen die Geburt von Tieren der Rindergattung.
 3 Er ist verpflichtet, der Tierverkehr-Datenbank Auskunft über den Verkehr mit
 
 Klauentieren zu erteilen.
@@ -845,9 +847,11 @@ Klauentieren zu erteilen.
 
 Vorschriften technischer Art über das Meldewesen.
 
-55
-56
-57
+59
+60
+61
+62
+63
 
 10
 
@@ -855,12 +859,16 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Fassung gemäss
 Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 
 Tierseuchenverordnung
 
-Art. 1558
+Art. 1564
 
 916.401
 
@@ -870,41 +878,41 @@ Registrierung, Kennzeichnung und Verkehr mit Klauentieren
 1 Über Tierhaltungen, in denen sich ein oder mehrere nicht gekennzeichnete, nicht
 
 gemeldete oder nicht im Verzeichnis aufgeführte Klauentiere oder mehr als 20 Prozent mangelhaft gekennzeichnete Klauentiere befinden, wird die einfache Sperre
-1. Grades verfügt.59
+1. Grades verfügt.65
 2 Mangelhaft gekennzeichnete Klauentiere oder solche ohne Begleitdokument sind
 
 nach Artikel 67 abzusondern, solange sie nicht identifiziert sind.
 3 Befinden sich Klauentiere nach Absatz 1 oder 2 in Schlachtanlagen, die über keine
 
 genügende Absonderungsmöglichkeit verfügen, können sie geschlachtet werden. Ihr
-Fleisch ist vom amtlichen Tierarzt60 zu beschlagnahmen, bis die Identifikation der
+Fleisch ist vom amtlichen Tierarzt66 zu beschlagnahmen, bis die Identifikation der
 Tiere erfolgt ist.
 
-2. Abschnitt:61 Kennzeichnung und Registrierung anderer Tiere
-Art. 1662
+2. Abschnitt:67 Kennzeichnung und Registrierung anderer Tiere
+Art. 1668
 
 Kennzeichnung der Hunde
 
 1 Hunde müssen spätestens drei Monate nach der Geburt, in jedem Fall jedoch vor
 
 der Weitergabe durch den Tierhalter, bei dem der Hund geboren wurde, mit einem
-Mikrochip gekennzeichnet werden.63
+Mikrochip gekennzeichnet werden.69
 2 Der Mikrochip muss den ISO-Normen 11784 und 11785 entsprechen und einen
 
 Code für das Herkunftsland und den Hersteller beinhalten. Vorbehalten bleiben
-zudem die Bestimmungen der Verordnung vom 14. Juni 200264 über Fernmeldeanlagen betreffend Anbieten und Inverkehrbringen von Fernmeldeanlagen.
-2bis Mikrochips dürfen nur an in der Schweiz tätige Tierärzte geliefert und weitergegeben werden.65
+zudem die Bestimmungen der Verordnung vom 14. Juni 200270 über Fernmeldeanlagen betreffend Anbieten und Inverkehrbringen von Fernmeldeanlagen.
+2bis Mikrochips dürfen nur an in der Schweiz tätige Tierärzte geliefert und weitergegeben werden.71
 
-58
-
-59
-60
-
-61
-62
-63
 64
+
 65
+66
+
+67
+68
+69
+70
+71
 
 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Fassung gemäss
 Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in Kraft seit
@@ -932,8 +940,7 @@ Landwirtschaft
 2ter Vertreiber von Mikrochips müssen dem Betreiber der Datenbank für jede Liefe-
 
 rung den belieferten Tierarzt und die Mikrochip-Nummern nennen. Der Tierarzt
-muss dem Betreiber der Datenbank die Weitergabe der Mikrochips und den
-Empfänger melden.66
+muss dem Betreiber der Datenbank die Weitergabe der Mikrochips und den Empfänger melden.72
 3 Mit der Kennzeichnung werden folgende Daten über den Hund erhoben:
 
 a.
@@ -948,11 +955,11 @@ c.
 
 Geburtsdatum;
 
-d.67
+d.73
 
 Rasse oder Rassetyp;
 
-dbis.68 Abstammung des Hundes (Mikrochip- oder Tätowierungsnummern der
+dbis.74 Abstammung des Hundes (Mikrochip- oder Tätowierungsnummern der
 Eltern);
 e.
 
@@ -976,15 +983,15 @@ Datum der Kennzeichnung.
 a.
 
 für Hunde nach Artikel 74 Absatz 1 der Tierschutzverordnung vom 23. April
-200869: den Beginn der Schutzdienstausbildung;
+200875: den Beginn der Schutzdienstausbildung;
 
 b.
 
-für Herdenschutzhunde: den vorgesehenen Einsatz als Herdenschutzhund.70
+für Herdenschutzhunde: den vorgesehenen Einsatz als Herdenschutzhund.76
 
 4 Die Kennzeichnung darf ausschliesslich von in der Schweiz tätigen Tierärzten vor-
 
-genommen werden. Diese müssen über ein Lesegerät verfügen.71
+genommen werden. Diese müssen über ein Lesegerät verfügen.77
 5 Die mit der Kennzeichnung erhobenen Daten sind von den Tierärzten der vom
 
 Wohnsitzkanton des Tierhalters bestimmten Stelle innert zehn Tagen zu melden.
@@ -995,15 +1002,15 @@ Registrierung der Hunde
 1 Die Kantone können die mit der Kennzeichnung erhobenen Daten selbst in einer
 
 Datenbank erfassen oder eine Institution damit beauftragen. Sie können weitere
-Daten erfassen oder erfassen lassen.72
+Daten erfassen oder erfassen lassen.78
 
-66
+72
 
-67
-68
-69
-70
-71
+73
+74
+75
+76
+77
 
 12
 
@@ -1025,16 +1032,15 @@ Tierseuchenverordnung
 916.401
 
 1bis Tierhalter, die einen Hund erwerben oder für länger als drei Monate übernehmen, sind verpflichtet, Adress- und Handänderungen innerhalb von 10 Tagen dem
-Betreiber der Datenbank zu melden.73
-1ter Ebenso müssen die Tierhalter den Tod eines Hundes melden.74
+Betreiber der Datenbank zu melden.79
+1ter Ebenso müssen die Tierhalter den Tod eines Hundes melden.80
 2 Die Mikrochip-Nummer ist in Zahlenform zu erfassen.
 3 Die Kantone und Gemeinden gewähren dem Kantonstierarzt jederzeit Einsicht in
 
 die Hunderegister, die im Zusammenhang mit der Hundesteuer geführt werden.
-4 Die Betreiber von Datenbanken sind verpflichtet, allen Kantonstierärzten Einsicht
+4 Die Betreiber von Datenbanken sind verpflichtet, dem Bundesamt und allen Kan-
 
-in die Daten zu gewähren. Daten von Hunden, die den Kanton verlassen haben,
-dürfen nicht gelöscht werden.
+tonstierärzten Einsicht in die Daten zu gewähren. Daten von Hunden, die den Kanton verlassen haben, dürfen nicht gelöscht werden.81
 Art. 18
 
 Hundeausweis
@@ -1043,32 +1049,44 @@ Hundeausweis
 
 dem die Nummer des Mikrochips oder der Tätowierung, die Datenbank, in welcher
 der Hund registriert ist, sowie die Angaben nach Artikel 16 Absätze 3 Buchstaben a–
-e und 3bis aufgeführt sind.75
+e und 3bis aufgeführt sind.82
 2 Wer einen Hund hält, ist verpflichtet, den Organen der Seuchenpolizei und weite-
 
 ren vom Kanton bestimmten Behörden den Hundeausweis vorzulegen und namentlich Auskunft über die Herkunft des Hundes zu erteilen.
-Art. 18a76
+Art. 18a83
 
-Registrierung von Hausgeflügel
+Registrierung von Tierhaltungen mit Equiden, Hausgeflügel,
+Fischen oder Bienen
 
-1 Die Kantone erfassen alle Tierhaltungen, in denen Hausgeflügel gehalten wird.
-2 Sie erheben den Namen und die Adresse des Halters, Grösse und Standort des
+1 Die Kantone erfassen alle Tierhaltungen, in denen Equiden, Hausgeflügel oder
 
-Bestandes, die Haltungsform sowie gegebenenfalls die der Tierhaltung vom Betreiber der Tierverkehr-Datenbank zugeteilte Nummer.
-3 Der Tierhalter hat der zuständigen kantonalen Stelle innert drei Arbeitstagen eine
+Fische, ausgenommen Zierfische, gehalten werden. Sie bezeichnen dazu eine Stelle,
+die folgende Daten erhebt:
 
-neue Tierhaltung mit Hausgeflügel und den Wechsel des Tierhalters zu melden.
-Art. 19
+78
+79
+80
+81
+82
+83
 
-Kennzeichnung der Papageienvögel
+a.
 
-Wer mit Papageienvögeln (Psittaciformes) Handel treibt, hat sie dauerhaft individuell zu kennzeichnen. Das Kennzeichen ist in die Bestandeskontrolle einzutragen.
+den Namen und die Adresse des Tierhalters;
 
-72
-73
-74
-75
-76
+b.
+
+die Standortadresse und die Koordinaten der Tierhaltungen;
+
+c.
+
+bei Hausgeflügel: die Geflügelarten und die Haltungsform (ohne Auslauf,
+Auslauf mit Aussenklimabereich, Auslauf ins Freie);
+
+d.
+
+bei Zuchtgeflügel: die Nutzungsrichtung (Elterntiere Legelinien, Elterntiere
+Mastlinien);
 
 Fassung gemäss Ziff. II der V vom 12. April 2006, in Kraft seit 15. Aug. 2006
 (AS 2006 1427).
@@ -1076,10 +1094,12 @@ Eingefügt durch Ziff. II der V vom 12. April 2006, in Kraft seit 15. Aug. 2006
 (AS 2006 1427).
 Eingefügt durch Ziff. II der V vom 12. April 2006, in Kraft seit 15. Aug. 2006
 (AS 2006 1427).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 Fassung gemäss Anhang 6 Ziff. II 2 der Tierschutzverordnung vom 23. April 2008,
 in Kraft seit 1. Sept. 2008 (SR 455.1).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Fassung gemäss
+Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
 
 13
 
@@ -1087,10 +1107,55 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 
 Landwirtschaft
 
-3. Abschnitt:77
+e.
+
+bei Fischen: die gehaltenen Fischarten;
+
+f.
+
+gegebenenfalls die der Tierhaltung vom Betreiber der TierverkehrDatenbank zugeteilte Nummer.
+
+2 Die Kantone erfassen alle besetzten und unbesetzten Bienenstände. Sie bezeichnen
+
+dazu eine Stelle, die den Namen und die Adresse des Imkers sowie die Anzahl, den
+Standort und die Koordinaten aller Bienenstände erhebt.
+3 Der Tierhalter hat der zuständigen kantonalen Stelle innert zehn Arbeitstagen eine
+
+neue Tierhaltung, den Wechsel des Tierhalters sowie die Auflösung der Tierhaltung
+zu melden.
+4 Die kantonale Stelle teilt jedem Tierhalter und jeder Tierhaltung mit Equiden,
+
+Hausgeflügel oder Fischen sowie jedem Imker und jedem Bienenstand eine Identifikationsnummer zu.
+5 Die kantonale Stelle übermittelt die Daten und die damit verbundenen Mutationen
+
+dem Bundesamt für Landwirtschaft elektronisch.
+6 Das Bundesamt für Landwirtschaft erlässt im Einvernehmen mit dem Bundesamt
+
+Vorschriften technischer Art zu den Absätzen 1, 2 und 4.
+Art. 19
+
+Kennzeichnung der Papageienvögel
+
+Wer mit Papageienvögeln (Psittaciformes) Handel treibt, hat sie dauerhaft individuell zu kennzeichnen. Das Kennzeichen ist in die Bestandeskontrolle einzutragen.
+Art. 19a84
+
+Kennzeichnung von Bienenständen und Meldung des Verstellens
+
+Bienenstände sind von aussen gut sichtbar mit der kantonalen Identifikationsnummer zu kennzeichnen.
+2 Bevor Bienen in einen anderen Inspektionskreis verbracht werden, muss der Imker
+
+dies dem Bieneninspektor des alten sowie des neuen Standorts melden. Der Bieneninspektor des alten Standorts führt nötigenfalls eine Gesundheitskontrolle durch. Das
+Verstellen von Begattungseinheiten auf Belegstationen muss nicht gemeldet werden.
+
+3. Abschnitt:85
 Bestandeskontrolle für Geflügel, Papageienvögel und Bienenvölker
 Art. 20
 1 Eine Bestandeskontrolle hat zu führen:
+
+84
+85
+
+14
 
 a.
 
@@ -1100,18 +1165,27 @@ b.
 
 wer Bienenvölker hält, kauft, verkauft oder verstellt.
 
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Fassung gemäss
+Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
+
+Tierseuchenverordnung
+
+916.401
+
 2 In die Bestandeskontrolle sind alle Zu- und Abgänge einzutragen. Bei Bienen sind
 
-zusätzlich die Standorte der Völker und die Verstelldaten festzuhalten.78
+zusätzlich die Standorte der Völker und die Verstelldaten festzuhalten.86
 3 Den Vollzugsorganen der Tierseuchen-, der Landwirtschafts-, der Tierschutz- und
 
-der Lebensmittelgesetzgebung ist auf Verlangen jederzeit Einsicht in die Bestandeskontrolle zu gewähren.79
-4 Die Bestandeskontrollen sind während drei Jahren aufzubewahren.80
+der Lebensmittelgesetzgebung ist auf Verlangen jederzeit Einsicht in die Bestandeskontrolle zu gewähren.87
+4 Die Bestandeskontrollen sind während drei Jahren aufzubewahren.88
 
-Art. 21–2381
+Art. 21–2389
 
 4. Abschnitt: Tiertransport
-Art. 2482
+Art. 2490
 Art. 25
 
 Anforderungen an Transportmittel für Tiere
@@ -1124,18 +1198,23 @@ ausfliessen oder herausfallen können.
 2 Für Tiertransporte im Bahnverkehr sind in der Regel geschlossene Bahnwagen zu
 
 benützen.
+3 Die dem Tiertransport dienenden Einrichtungen und Geräte, wie Rampen, Verlade-
 
-77
-78
-79
-80
-81
-82
+plätze, Bahnwagen, Schiffe und Fahrzeuge, sind ständig in sauberem Zustand zu
+halten und nach jedem Tiertransport gründlich zu reinigen. Diese Reinigung hat für
+Fahrzeuge, mit denen Tiere in Schlachtanlagen transportiert werden, vor Verlassen
+der Schlachtanlage zu erfolgen. Bahnwagen, Schiffe und Strassenfahrzeuge sind
+periodisch, stets aber nach dem Transport verseuchter oder verdächtiger Tiere sowie
+auf behördliche Anordnung zu desinfizieren. Das Bundesamt erlässt Vorschriften
+technischer Art über die Anlagen zur Reinigung und Desinfektion.91
 
-14
+86
+87
+88
+89
+90
+91
 
-Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Fassung gemäss
-Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
@@ -1145,24 +1224,19 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 5217).
+Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
 
-Tierseuchenverordnung
+15
 
 916.401
 
-3 Die dem Tiertransport dienenden Einrichtungen und Geräte, wie Rampen, Verlade-
+Landwirtschaft
 
-plätze, Bahnwagen, Schiffe und Fahrzeuge, sind ständig in sauberem Zustand zu
-halten und nach jedem Tiertransport gründlich zu reinigen. Diese Reinigung hat für
-Fahrzeuge, mit denen Tiere in Schlachtanlagen transportiert werden, vor Verlassen
-der Schlachtanlage zu erfolgen. Bahnwagen, Schiffe und Strassenfahrzeuge sind
-periodisch, stets aber nach dem Transport verseuchter oder verdächtiger Tiere sowie
-auf behördliche Anordnung zu desinfizieren. Das Bundesamt erlässt Vorschriften
-technischer Art über die Anlagen zur Reinigung und Desinfektion.83
 4 Im Übrigen gelten die besonderen Bestimmungen der Transportverordnung vom
 
-5. November 198684, der Verkehrsregelnverordnung vom 13. November 196285, der
-Verordnung vom 19. Juni 199586 über die technischen Anforderungen an Strassenfahrzeuge und der Tierschutzverordnung vom 27. Mai 198187.
+5. November 198692, der Verkehrsregelnverordnung vom 13. November 196293, der
+Verordnung vom 19. Juni 199594 über die technischen Anforderungen an Strassenfahrzeuge und der Tierschutzverordnung vom 27. Mai 198195.
 Art. 26
 
 Aufsicht über Tiertransporte
@@ -1176,7 +1250,7 @@ ausgeübt.
 3 Das
 
 Bundesamt erlässt Vorschriften technischer Art über die Aufzeichnungen
-betreffend den Tiertransport.88
+betreffend den Tiertransport.96
 
 5. Abschnitt:
 Viehmärkte, Viehausstellungen und ähnliche Veranstaltungen
@@ -1186,55 +1260,57 @@ Allgemeines
 
 1 Die Viehmärkte sind dem Kantonstierarzt im Voraus zu melden. Dauern sie länger
 
-als einen Tag oder besitzen sie überregionale Bedeutung, bedürfen sie einer Bewilligung.89
+als einen Tag oder besitzen sie überregionale Bedeutung, bedürfen sie einer Bewilligung.97
 2 Der Kantonstierarzt trifft die notwendigen Anordnungen für die seuchenpolizei-
 
-liche Überwachung der Viehmärkte.90
+liche Überwachung der Viehmärkte.98
 3 Die für Viehmärkte geltenden Vorschriften finden sinngemäss Anwendung für
 
-Viehausstellungen, Viehauktionen und ähnliche Veranstaltungen.91
-83
-84
-85
-86
-87
+Viehausstellungen, Viehauktionen und ähnliche Veranstaltungen.99
+Art. 28
 
-88
-89
-90
+Überwachung
 
-Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
+1 Das Aufführen von Tieren und der Viehmarkt sind, wenn dafür eine Bewilligung
+
+erforderlich ist, durch den amtlichen Tierarzt zu überwachen. Die übrigen Viehmärkte werden durch den amtlichen Tierarzt stichprobenweise überwacht.100
+
+92
+93
+94
+95
+
 SR 742.401
 SR 741.11
 SR 741.41
 [AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
 2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1. AS 2008 2985
 Anhang 6 Ziff. I]. Siehe heute: die V vom 23. April 2008 (SR 455.1).
+96
 Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
+97
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+98
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+99
+Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+100 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
-15
+16
+
+Tierseuchenverordnung
 
 916.401
-Art. 28
 
-Landwirtschaft
-
-Überwachung
-
-1 Das Aufführen von Tieren und der Viehmarkt sind, wenn dafür eine Bewilligung
-
-erforderlich ist, durch den amtlichen Tierarzt zu überwachen. Die übrigen Viehmärkte werden durch den amtlichen Tierarzt stichprobenweise überwacht.92
 2 Die Behörde des Ortes, an dem ein Viehmarkt stattfindet, oder der Veranstalter des
 
-Viehmarktes hat die nötigen Massnahmen für dessen Durchführung zu treffen.93
+Viehmarktes hat die nötigen Massnahmen für dessen Durchführung zu treffen.101
 3 Sie hat insbesondere dafür zu sorgen, dass für jede Tiergattung ein besonderer
 
 Platz zur Verfügung steht.
-Art. 2994
+Art. 29102
 
 Kontrolle des Tierverkehrs
 
@@ -1247,12 +1323,12 @@ verkehrs.
 Art. 30
 
 Viehmärkte mit regionaler und lokaler Bedeutung sowie
-Veranstaltungen mit anderen Tieren95
+Veranstaltungen mit anderen Tieren103
 
 1 Der Kantonstierarzt kann Viehmärkte mit lokaler oder regionaler Bedeutung von
 der Einhaltung der Vorschriften nach den Artikeln 27–29 entbinden, sofern es die
 seuchenpolizeiliche Lage gestattet. Handelt es sich um eine lokale Viehschau ohne
-Handel, müssen keine Begleitdokumente vorgewiesen werden.96
+Handel, müssen keine Begleitdokumente vorgewiesen werden.104
 2 Für Märkte oder Ausstellungen von anderen Tieren, wie Hunden, Katzen, Kanin-
 
 chen und Geflügel, hat der Kantonstierarzt von Fall zu Fall die nötigen Massnahmen
@@ -1271,27 +1347,6 @@ zu treffen.
 
 Tierhalters abzusondern.
 
-91
-92
-93
-94
-95
-96
-
-16
-
-Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-
-Tierseuchenverordnung
-
-916.401
-
 6. Abschnitt: Sömmerung und Winterung, Wanderherden
 Art. 32
 
@@ -1300,10 +1355,27 @@ Sömmerung und Winterung
 1 Die Kantone erlassen seuchenpolizeiliche Vorschriften über die Sömmerung und
 
 Winterung.
+
+101
+102
+103
+104
+
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+
+17
+
+916.401
+
+Landwirtschaft
+
 2 Klauentiere, die innerhalb der gleichen Gemeinde zur Sömmerung, zur Winterung
 
 oder zum Weidgang in andere Bestände der gleichen Tierhaltung mit gleicher
-Nummer verstellt werden, benötigen kein Begleitdokument.97
+Nummer verstellt werden, benötigen kein Begleitdokument.105
 Art. 33
 
 Wanderherden
@@ -1325,114 +1397,205 @@ sich in der Herde keine trächtigen Tiere befinden.
 Kantonstierarzt regelt in der Bewilligung die seuchenpolizeiliche Überwachung der Tiere vor und während der Wanderung.
 
 7. Abschnitt: Viehhandel
-Art. 34
+Art. 34106
 
-Begriff
+Viehhandelspatent
 
-1 Als Viehhandel gilt der gewerbsmässige An- und Verkauf, der Tausch und die
+1 Personen, die Viehhandel betreiben, benötigen ein Viehhandelspatent.
+2 Das
 
-Vermittlung lebender Tiere der Rinder-, Schaf-, Ziegen-, Pferde- und Schweinegattung.
-2 Der mit dem Betrieb eines land- oder alpwirtschaftlichen Gewerbes oder mit einer
+Viehhandelspatent wird vom Kanton ausgestellt, in dem der Viehhändler
+seinen Geschäftssitz hat. Es ist drei Jahre lang gültig und berechtigt zum Viehhandel
+in der ganzen Schweiz.
 
-Mästerei ordentlicherweise verbundene Wechsel des Viehbestandes, die Veräusserung von selbstgezüchtetem oder selbstgemästetem Vieh, der Erwerb von Vieh zum
-Zwecke der Selbstversorgung sowie der Erwerb durch Metzger zum Schlachten für
-den eigenen Gebrauch fallen nicht unter den Begriff des Viehhandels.
-Art. 35
+3 Es wird erteilt, wenn der Gesuchsteller:
 
-Zuständigkeiten
+a.
 
-1 Die Kantone ordnen den Viehhandel. Sie stellen insbesondere Vorschriften hin-
+einen Einführungskurs besucht und die Prüfung bestanden hat;
 
-sichtlich der Durchführung einer einheitlichen Aufsicht über die Einhaltung der vom
-Bund auf dem Gebiete des Viehhandels erlassenen Bestimmungen auf.
+b.
 
-97
+über einen Stall verfügt, der in Bezug auf Standort und bauliche Einrichtungen sowie Organisation und Führung den Grundsätzen der Seuchenhygiene
+genügt.
+
+4 Das Viehhandelspatent kann ausnahmsweise provisorisch erteilt werden, bevor der
+Gesuchsteller den Einführungskurs absolviert hat.
+5 Viehhändler, die ihre Tiere direkt an die Schlachtanlagen liefern, sind von der
+
+Verpflichtung zur Haltung eines Stalles befreit.
+6 Die Ausstellung des Viehhandelspatentes ist vom Kantonstierarzt im zentralen
+
+Informationssystem nach Artikel 54a des Gesetzes zu erfassen.
+
+105
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
+106 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
 
-17
+18
+
+Tierseuchenverordnung
+
+Art. 35107
+
+916.401
+
+Erneuerung und Entzug des Viehhandelspatentes
+
+1 Das Viehhandelspatent wird erneuert, wenn der Viehhändler innerhalb der dreijäh-
+
+rigen Geltungsdauer einen Fortbildungskurs besucht hat.
+2 Viehhändler,
+
+deren Tätigkeit zu Beanstandungen Anlass gibt, können vor der
+Erneuerung des Viehhandelspatentes zur Wiederholung des Einführungskurses
+verpflichtet werden.
+
+3 Die Erneuerung des Viehhandelspatentes wird verweigert oder das bereits erteilte
+
+Viehhandelspatent wird entzogen, wenn:
+a.
+
+kein Stall vorhanden ist oder der Stall den Grundsätzen der Seuchenhygiene
+nicht genügt;
+
+b.
+
+der Viehhändler oder sein Personal wiederholt oder in schwerwiegender
+Weise Vorschriften der Tierseuchen-, Tierschutz-, Lebensmittel-, Heilmitteloder Landwirtschaftsgesetzgebung missachtet haben;
+
+c.
+
+der Fortbildungskurs nicht besucht oder der Einführungskurs nicht wiederholt wurde.
+
+4 Der Entzug oder die Verweigerung des Viehhandelspatentes ist vom Kantonstier-
+
+arzt im zentralen Informationssystem nach Artikel 54a des Gesetzes zu erfassen.
+Art. 36108
+
+Einführungs- und Fortbildungskurse für Viehhändler
+
+1 Die Kantonstierärzte führen die Einführungs- und die Fortbildungskurse für Vieh-
+
+händler durch. Solche Kurse können für mehrere Kantone gemeinsam abgehalten
+werden.
+2 Mit der Durchführung der Kurse kann eine Organisation beauftragt werden. Eine
+
+solche Organisation muss den Nachweis erbringen, dass:
+a.
+
+sie über die für die Ausbildung qualifizierten Lehrkräfte verfügt; und
+
+b.
+
+eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+1996109 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
+
+3 In den Einführungskursen werden die Teilnehmer in die Pflichten des Viehhändlers
+
+und in die Tierseuchen-, Tierschutz-, Lebensmittel- und Heilmittelgesetzgebung
+eingeführt.
+4 In den Fortbildungskursen werden die Teilnehmer über den aktuellen Kenntnis-
+
+stand in Bezug auf Tierseuchenprävention, Tierschutz sowie Lebensmittel- und
+Heilmittelsicherheit informiert.
+
+107
+
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+108 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+109 SR 946.512
+
+19
 
 916.401
 
 Landwirtschaft
 
-2 Sie erteilen die Patente. Sie sind ermächtigt vorzuschreiben, unter welchen Vor-
+5 Das Bundesamt erlässt nach Anhörung der Kantonstierärzte ein Reglement über
 
-aussetzungen ein Patent ausnahmsweise vor Absolvierung eines Einführungskurses
-provisorisch erteilt werden darf.
-3 Sie führen Einführungskurse für Viehhändler durch, an denen die Teilnehmer in
+die Einführungs- und Fortbildungskurse für Viehhändler. In diesem werden Umfang
+und Inhalt der Kurse festgehalten.
+Art. 37110
 
-die Pflichten des Viehhändlers und in die Tierseuchen- und Tierschutzgesetzgebung
-eingeführt werden. Solche Kurse können für mehrere Kantone gemeinsam abgehalten werden. Die Einführungskurse für Viehhändler werden aufgrund eines vom
-Bundesamt im Einvernehmen mit den Kantonen aufgestellten Reglementes durchgeführt.
-Art. 36
-
-Patent
-
-1 Wer den Viehhandel auf eigene oder fremde Rechnung betreiben will, bedarf eines
-
-Patentes. Dieses wird für die Dauer eines Kalenderjahres ausgestellt.
-2 Das Patent darf nur erteilt werden, wenn der Gesuchsteller nachstehende Voraus-
-
-setzungen erfüllt:
-a.
-
-Er muss einen Einführungskurs für Viehhändler besucht und die Prüfung mit
-Erfolg bestanden haben.
-
-b.
-
-Er muss einen Händlerstall besitzen, der in Bezug auf Standort und bauliche
-Einrichtungen sowie Organisation und Führung den Grundsätzen der Seuchenhygiene genügt. Der Kanton, in dem sich der Händlerstall befindet,
-prüft, ob der Stall diese Anforderungen erfüllt. Viehhändler, die ihre Tiere
-direkt an die Schlachtanlagen liefern, sind von der Verpflichtung zur Haltung eines Stalles befreit.
-
-3 Viehhändler,
-
-deren Tätigkeit zu Beanstandungen Anlass gibt, können vor der
-Erneuerung des Patentes zur Wiederholung des Einführungskurses verpflichtet werden.
-
-4 Die
-
-Erneuerung des Patentes muss verweigert oder das bereits ausgehändigte
-Patent entzogen werden, wenn die zuständige kantonale Stelle feststellt, dass der
-Bewerber, der Patentinhaber oder sein Personal seuchenpolizeiliche Vorschriften
-wiederholt missachtet haben, oder wenn eine der Voraussetzungen von Absatz 2
-nicht mehr erfüllt ist.
-
-5 Von Behörden oder Organisationen delegierte ausländische Käufer und Kommis-
-
-sionen, die in der Schweiz Vieh ankaufen, sind nicht patentpflichtig.
-Art. 37
-
-Pflichten des Viehhändlers
+Pflichten der Viehhändler
 
 Die Viehhändler sind verpflichtet:
 a.
 
-18
+den Verdacht auf eine Seuche oder den Ausbruch einer Seuche sowie gehäufte Verendungen und Aborte unverzüglich einem Tierarzt zu melden;
 
-eine lückenlose Viehhandelskontrolle zu führen, in der laufend jeder Tierzugang, -zuwachs und -abgang einzutragen ist; die kantonale Patentausgabestelle kann Metzgereiinhaber davon befreien, Schlachttiere für den eigenen
-Bedarf in der Viehhandelskontrolle zu erfassen, sofern der Tierverkehr auf
-andere Weise festgestellt werden kann;
+b.
+
+für den Tiertransport ausschliesslich Fahrzeuge zu verwenden, die Artikel 25
+Absatz 1 entsprechen;
+
+c.
+
+das Personal im Hinblick auf die Einhaltung der Vorschriften zu informieren
+und periodisch aus- und weiterzubilden;
+
+d.
+
+die Seuchenmeldungen des Bundesamtes regelmässig zu verfolgen;
+
+e.
+
+das Viehhandelspatent beim Handel mit und dem Transport von Tieren mit
+sich zu führen.
+
+Art. 37a111
+
+Anforderungen an die Ställe
+
+Der Stall eines Viehhändlers muss verfügen über:
+a.
+
+ausreichende Kapazität für die Absonderung kranker Tiere;
+
+b.
+
+gegebenenfalls ausreichende Kapazität für die Absonderung von Tieren, die
+zur Ausfuhr bestimmt sind;
+
+c.
+
+geeignete Anlagen für das Entladen, Unterbringen, Tränken, Füttern und
+Pflegen der Tiere;
+
+d.
+
+eine geeignete Fläche für die Aufnahme von Einstreu und Mist;
+
+e.
+
+eine Jauchegrube.
+
+Art. 37b112
+
+Amtstierärztliche Überwachung
+
+Der Kantonstierarzt veranlasst, dass die Ställe von Viehhändlern und die Aufzeichnungen über den Tierverkehr in regelmässigen Abständen risikobasiert amtstierärztlich kontrolliert werden.
+
+110
+
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+111 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+112 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+
+20
 
 Tierseuchenverordnung
 
 916.401
-
-b.
-
-die Viehhandelskontrolle nach den Weisungen der zuständigen kantonalen
-Behörde zu führen;
-
-c.
-
-den seuchenpolizeilichen Organen auf Verlangen Einsicht in die Viehhandelskontrollen zu gewähren;
-
-d.
-
-das amtliche Mitteilungsorgan des Bundesamtes zu abonnieren.
 
 8. Abschnitt: Schlachtanlagen
 Art. 38
@@ -1442,7 +1605,7 @@ Anforderungen an Schlachtanlagen
 1 Die seuchenpolizeilichen Anforderungen an den Betrieb und die Einrichtungen von
 
 Schlachtanlagen richten sich nach Artikel 4 der Verordnung vom 23. November
-200598 über das Schlachten und die Fleischkontrolle.99
+2005113 über das Schlachten und die Fleischkontrolle.114
 2 In Grossbetrieben hat der amtliche Tierarzt einen Katalog der Sofortmassnahmen
 
 zu erstellen, die zu treffen sind, wenn eine hochansteckende Seuche festgestellt wird
@@ -1457,44 +1620,56 @@ ren, lagern sowie an- und verkaufen, haben dafür zu sorgen, dass Bienen keinen
 Zugang zum Honig finden. Sie achten insbesondere darauf, dass keine leeren Honiggebinde im Freien deponiert werden.
 2 Für die Herstellung von Bienenfuttermitteln, die gehandelt werden, darf nur Honig
 
-verwendet werden, der als frei von Sporen des Faulbruterregers Bacillus larvae
-befunden worden ist.
+verwendet werden, der als frei von Sporen des Faulbruterregers Paenibacillus larvae
+befunden worden ist.115
 
-98
-99
+2. Abschnitt:
+Tierische Nebenprodukte und Nebenprodukte der
+Milchverarbeitung116
+Art. 40
+
+Entsorgung von tierischen Nebenprodukten117
+
+1 Tierische Nebenprodukte müssen nach den Vorschriften der VTNP118 entsorgt
+
+werden, sofern die vorliegende Verordnung keine besondere Behandlung vorschreibt.119
+2 Sie dürfen nicht zusammen mit Tieren transportiert werden.
+
+113
+114
+115
+116
+117
+118
+119
 
 SR 817.190
-Fassung gemäss Anhang Ziff II 3 der V vom 23. Nov. 2005 über das Schlachten und die
+Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2005 über das Schlachten und die
 Fleischkontrolle, in Kraft seit 1. Jan. 2006 (SR 817.190).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+SR 916.441.22
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 
-19
+21
 
 916.401
 
 Landwirtschaft
 
-2. Abschnitt:
-Tierische Nebenprodukte und Nebenprodukte der
-Milchverarbeitung100
-Art. 40
-
-Entsorgung von tierischen Nebenprodukten101
-
-1 Tierische Nebenprodukte müssen nach den Vorschriften der VTNP102 entsorgt
-
-werden, sofern die vorliegende Verordnung keine besondere Behandlung vorschreibt.103
-2 Sie dürfen nicht zusammen mit Tieren transportiert werden.
-
-Art. 41−46104
+Art. 41−46120
 Art. 47
 
 Nebenprodukte der Milchverarbeitung
 
 Beim Auftreten einer Seuche, die durch Milch verbreitet werden kann, schreibt der
 Kanton vor, dass Nebenprodukte aus der Milchverarbeitung wie Schotte, Magerund Buttermilch, die als Futter für Klauentiere verwertet werden, vor der Abgabe
-aus der Milchsammelstelle pasteurisiert werden müssen (Art. 40 der Lebensmittelverordnung vom 1. März 1995105).
+aus der Milchsammelstelle pasteurisiert werden müssen (Art. 40 der Lebensmittelverordnung vom 1. März 1995121).
 
-3. Abschnitt: Behandlungsmittel, immunbiologische Erzeugnisse und
+3. Abschnitt:
+Behandlungsmittel, immunbiologische Erzeugnisse und
 tierpathogene Mikroorganismen
 Art. 48
 
@@ -1504,38 +1679,10 @@ Tierseuchen
 1 Zur Erkennung einer Seuche am Tier und zur Vorbeugung und Behandlung von
 
 Tierseuchen dürfen nur immunbiologische Erzeugnisse verwendet werden, die nach
-der Heilmittelgesetzgebung und zusätzlich vom Bundesamt zugelassen sind. Sie dürfen nur an Tierärzte und Behörden abgegeben werden.106
+der Heilmittelgesetzgebung und zusätzlich vom Bundesamt zugelassen sind. Sie dürfen nur an Tierärzte und Behörden abgegeben werden.122
 2 Das Bundesamt veröffentlicht periodisch das Verzeichnis der zu diesem Zweck
 
-zugelassenen immunbiologischen Erzeugnisse.107
-
-100
-101
-102
-103
-104
-105
-
-Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-SR 916.441.22
-Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-Aufgehoben durch Ziff. III der V vom 7. März 2008 (AS 2008 1189).
-[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108, 1999 303 Ziff. I 8
-1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063 2695
-Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute die Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23 Nov. 2005 (SR 817.02).
-106 Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3294).
-107 Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3294).
-
-20
-
-Tierseuchenverordnung
-
-916.401
-
+zugelassenen immunbiologischen Erzeugnisse.123
 3 Das Bundesamt kann das Anpreisen von Stoffen und Präparaten zur Vorbeugung
 
 und Behandlung von Tierseuchen verbieten, wenn deren Wirkung wissenschaftlich
@@ -1555,8 +1702,26 @@ ums zuständigen Kantonstierarzt Ausnahmen gewähren und bestimmt dabei die
 Sicherheitsvorkehren und Kontrollen.
 3 Im Übrigen gelten für die Verwendung von tierpathogenen Organismen die Ein-
 
-schliessungsverordnung vom 25. August 1999108 und die Freisetzungsverordnung
-vom 10. September 2008109.110
+schliessungsverordnung vom 25. August 1999124 und die Freisetzungsverordnung
+vom 10. September 2008125.126
+120
+121
+
+Aufgehoben durch Ziff. III der V vom 7. März 2008 (AS 2008 1189).
+[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108, 1999 303 Ziff. I 8
+1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063 2695
+Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute die Lebensmittel- und
+Gebrauchsgegenständeverordnung vom 23 Nov. 2005 (SR 817.02).
+122 Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+123 Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+
+22
+
+Tierseuchenverordnung
+
+916.401
 
 3. Kapitel: Künstliche Besamung und Embryotransfer
 1. Abschnitt: Gemeinsame Bestimmungen
@@ -1578,10 +1743,6 @@ Zuständigkeiten
 
 1 Das Bundesamt hat folgende Aufgaben:
 
-108
-109
-110
-
 a.
 
 Es regelt die Ausbildung der Besamungstechniker und der Tierhalter, die in
@@ -1591,28 +1752,37 @@ b.
 
 Es anerkennt die Ausbildungsstätten.
 
-SR 814.912
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 15 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
-
-21
-
-916.401
-
-Landwirtschaft
-
 c.
 
 Es erteilt den Fähigkeitsausweis an Besamungstechniker.
 
 d.
 
-…111
+…127
 
-e.112 Es erlässt Vorschriften technischer Art über die seuchenpolizeilichen Anforderungen an Tierhaltungen, in denen Tiere für die Samengewinnung gehalten werden (Besamungsstationen), an Tiere, die für die Samengewinnung
+e.128 Es erlässt Vorschriften technischer Art über die seuchenpolizeilichen Anforderungen an Tierhaltungen, in denen Tiere für die Samengewinnung gehalten werden (Besamungsstationen), an Tiere, die für die Samengewinnung
 gehalten werden, sowie über die Kontrolle der Gewinnung, Lagerung und
 Übertragung von Samen.
+
+124
+125
+126
+
+SR 814.912
+SR 814.911
+Fassung gemäss Anhang 5 Ziff. 15 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
+127 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2711).
+128 Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2711).
+
+23
+
+916.401
+
+Landwirtschaft
+
 2 Der Kanton erteilt die Bewilligung zum Besamen an:
 
 a.
@@ -1634,9 +1804,9 @@ die seuchenpolizeiliche Überwachung zuständig ist.
 
 b.
 
-…113
+…129
 
-c.114 Er erteilt die Betriebsbewilligung, wenn die Besamungsstation den Anforderungen von Artikel 54 entspricht.
+c.130 Er erteilt die Betriebsbewilligung, wenn die Besamungsstation den Anforderungen von Artikel 54 entspricht.
 Art. 52
 
 Gewinnung und Aufbereitung von Samen
@@ -1662,24 +1832,7 @@ für die künstliche Besamung von Klauentieren in der eigenen Tierhaltung.
 4 Der Tierarzt meldet dem Kantonstierarzt im Voraus, wo der Samen gewonnen
 
 wird.
-111
-
-Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
-(AS 2007 2711).
-112 Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2711).
-113 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
-(AS 2007 2711).
-114 Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2711).
-
-22
-
-Tierseuchenverordnung
-
 Art. 53
-
-916.401
 
 Durchführung der künstlichen Besamung
 
@@ -1694,13 +1847,26 @@ Anforderungen an Besamungsstationen
 Krankheiten weder in die Besamungsstation noch durch die Samenübertragung in
 andere Bestände verschleppt werden können. Sie stehen unter der fachtechnischen
 Leitung eines Tierarztes.
-2 Die Person, die eine Besamungsstation führt, trifft insbesondere folgende Massnahmen:115
+129
 
-a.116 Sie errichtet die Besamungsstation und allfällige dazugehörige Aufzucht-,
+Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2711).
+130 Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2711).
+
+24
+
+Tierseuchenverordnung
+
+916.401
+
+2 Die Person, die eine Besamungsstation führt, trifft insbesondere folgende Massnahmen:131
+
+a.132 Sie errichtet die Besamungsstation und allfällige dazugehörige Aufzucht-,
 Warte- und Quarantänestationen an einem seuchenpolizeilich unbedenklichen Standort und getrennt von anderen Tierhaltungen.
 b.
 
-…117
+…133
 
 c.
 
@@ -1742,28 +1908,30 @@ b.
 Tierhalter, die über eine Bewilligung nach Artikel 51 Absatz 2 Buchstabe b
 verfügen;
 
-115
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-116 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-117 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
-(AS 2007 2711).
-
-23
-
-916.401
 c.
 
-Landwirtschaft
-
-Depotstellen, die als befristetes Zwischenlager für Schweinesperma dienen.118
+Depotstellen, die als befristetes Zwischenlager für Schweinesperma dienen.134
 
 2 Die
 
 Unterlagen sind drei Jahre aufzubewahren und den seuchenpolizeilichen
 Organen auf Verlangen vorzuweisen.
+
+131
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+132 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+133 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2711).
+134 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+
+25
+
+916.401
+
+Landwirtschaft
 
 3. Abschnitt: Embryotransfer
 Art. 56
@@ -1821,21 +1989,17 @@ eine vorgängige Untersuchung der beteiligten Spender- und Empfängertiere.
 
 Embryonen sowie über die vorgeschriebenen Untersuchungen der Spender- und
 Empfängertiere.
-118
-
-24
-
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-
-Tierseuchenverordnung
-
-916.401
-
 4 Wer Eizellen und Embryonen lagert, hat darüber eine Kontrolle zu führen.
 5 Die
 
 Unterlagen sind drei Jahre aufzubewahren und den seuchenpolizeilichen
 Organen auf Verlangen vorzuweisen.
+
+26
+
+Tierseuchenverordnung
+
+916.401
 
 3. Titel: Bekämpfungsmassnahmen
 1. Kapitel: Allgemeine Bestimmungen
@@ -1849,7 +2013,10 @@ kehren zu treffen, um sie gesund zu erhalten.
 in ihren Beständen, wie Überwachung und Untersuchung der Tiere, Registrierung
 und Kennzeichnung, Impfung, Verlad und Tötung, zu unterstützen und das dafür
 notwendige Material, soweit vorhanden, zur Verfügung zu stellen. Für ihre Mithilfe
-haben sie keinen Entschädigungsanspruch.119
+haben sie keinen Entschädigungsanspruch.135
+3 Imker haben sowohl die besetzten als auch die unbesetzten Bienenstände ord-
+
+nungsgemäss zu warten und alle Vorkehrungen zu treffen, damit von den Bienenständen keine Seuchengefahr ausgeht.136
 
 2. Abschnitt: Meldepflicht und erste Massnahmen
 Art. 60
@@ -1866,22 +2033,25 @@ Meldepflicht
 
 und jede verdächtige Erscheinung, die den Ausbruch einer solchen befürchten lässt,
 unverzüglich einem Tierarzt zu melden.
-1bis Ebenso sind umgestandene Klauentiere der vom Kanton bezeichneten Stelle zu
-melden.120
+1bis Ebenso sind umgestandene Klauentiere, ausgenommen Tiere der Rindergattung,
+der vom Kanton bezeichneten Stelle zu melden.137
 2 Der Meldepflicht unterstehen auch die Viehinspektoren, Fachassistenten, Mitar-
 
-beiter der Tiergesundheitsdienste und der Kontrolle der Primärproduktion, Besamungstechniker, Wasenmeister, das Schlachtpersonal sowie die Polizei- und Zollfunktionäre.121
+beiter der Tiergesundheitsdienste und der Kontrolle der Primärproduktion, Besamungstechniker, Wasenmeister, das Schlachtpersonal sowie die Polizei- und Zollfunktionäre.138
 3 Bienenseuchen oder der Verdacht auf solche sind dem Bieneninspektor zu melden.
-119
+135
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
-120 Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575).
-121 Fassung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+136 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+137 Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575). Fassung gemäss
+Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+138 Fassung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (SR 916.402).
 
-25
+27
 
 916.401
 
@@ -1889,7 +2059,8 @@ Landwirtschaft
 
 4 Die privaten Eigentümer, die Pächter von Fischereirechten und die Organe der
 
-Fischereiaufsicht sind verpflichtet, den Verdacht und den Ausbruch einer Fischseuche unverzüglich der für die Fischereiaufsicht zuständigen kantonalen Stelle zu melden.
+Fischereiaufsicht sind verpflichtet, den Verdacht und den Ausbruch einer Fischseuche unverzüglich der für die Fischereiaufsicht zuständigen kantonalen Stelle zu
+melden.
 5 Untersuchungslaboratorien, die eine Seuche feststellen oder einen Verdacht auf
 
 deren Vorhandensein hegen, melden dies dem für den Bestand zuständigen Kantonstierarzt.
@@ -1911,7 +2082,7 @@ Erste Massnahmen seuchenpolizeilicher Organe
 
 Der amtliche Tierarzt, der Fachassistent, der Bieneninspektor oder die Organe der
 Fischereiaufsicht, denen ein Seuchenausbruch oder Seuchenverdacht gemeldet
-wird:122
+wird:139
 a.
 
 nehmen unverzüglich eine klinische Untersuchung und die Entnahme von
@@ -1941,9 +2112,9 @@ Erste Massnahmen des Kantonstierarztes
 
 die Lage zu unterrichten, eine epidemiologische Untersuchung durchzuführen und
 die bereits getroffenen Massnahmen zu bestätigen, abzuändern oder zu ergänzen.
-122
+139
 
-26
+28
 
 Fassung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
@@ -1970,12 +2141,13 @@ Kantonsgebiet festgestellten Seuchenfälle, die Ergebnisse der Abklärungen von
 Verdachtsfällen und die Anzahl der gesperrten Bestände sowie über besondere Vorkommnisse betreffend die Tiergesundheit.
 2 Er gibt die Ergebnisse der angeordneten Kontrollen und Untersuchungen in das
 
-zentrale Informationssystem (Art. 65a) ein und berichtet dem Bundesamt auf Verlangen über die angeordneten Massnahmen.123
+zentrale Informationssystem (Art. 65a) ein und berichtet dem Bundesamt auf Verlangen über die angeordneten Massnahmen.140
 3 Das
 
 Bundesamt veröffentlicht die Seuchenmeldungen der Kantone in seinem
-amtlichen Mitteilungsorgan. Dieses wird den für die Tierseuchenbekämpfung zuständigen Kantons- und Bezirksbehörden, den für die Jagd und Fischerei zuständigen kantonalen Stellen, den Viehinspektoren, den Bieneninspektoren, den amtlichen Tierärzten sowie auf Verlangen den übrigen Tierärzten unentgeltlich zugestellt124. 125
-Art. 65a126
+amtlichen Mitteilungsorgan. Dieses wird den für die Tierseuchenbekämpfung
+zuständigen Kantons- und Bezirksbehörden, den für die Jagd und Fischerei zuständigen kantonalen Stellen, den Viehinspektoren, den Bieneninspektoren, den amtlichen Tierärzten sowie auf Verlangen den übrigen Tierärzten unentgeltlich zugestellt141. 142
+Art. 65a143
 
 Elektronische Erfassung der Tierseuchenberichte
 
@@ -1985,14 +2157,14 @@ lichen Kontrollen aus dem Vollzug des Tierseuchengesetzes werden in einem zentra
 2 Das Bundesamt erlässt Vorschriften technischer Art über die Eingaben in das
 zentrale Informationssystem und die Auswertung der Daten.
 
-Art. 65b127
+Art. 65b144
 
-123
-124
-125
+140
+141
+142
 
-126
-127
+143
+144
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
@@ -2007,7 +2179,7 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durc
 Art. 25 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen
 Veterinärdienst, mit Wirkung seit 1. Jan. 2009 (SR 916.408).
 
-27
+29
 
 916.401
 
@@ -2072,11 +2244,11 @@ und den mit der Wartung betrauten Personen gestattet.
 
 vermuteten Seuche.
 
-28
+30
 
 Tierseuchenverordnung
 
-Art. 68a128
+Art. 68a145
 
 916.401
 
@@ -2101,7 +2273,7 @@ anderer Bestände ist verboten.
 3 Die gesperrten Bestände dürfen weder durch Abgabe von Tieren in andere Bestän-
 
 de noch durch Einstellen von Tieren aus solchen verändert werden.
-4 Die Abgabe von Tieren direkt zur Schlachtung ist gestattet. …129
+4 Die Abgabe von Tieren direkt zur Schlachtung ist gestattet. …146
 
 Art. 70
 
@@ -2119,7 +2291,7 @@ Die unter Sperre stehenden Tiere sind in dem für sie bestimmten Raum eingesperr
 
 b.
 
-Die Abgabe direkt zur Schlachtung ist nur mit Bewilligung des Kantonstierarztes gestattet. Dieser bezeichnet die Schlachtanlage. …130
+Die Abgabe direkt zur Schlachtung ist nur mit Bewilligung des Kantonstierarztes gestattet. Dieser bezeichnet die Schlachtanlage. …147
 
 3 Der Personenverkehr wird wie folgt eingeschränkt:
 
@@ -2142,14 +2314,14 @@ Verschärfte Sperre
 1 Die verschärfte Sperre wird bei hochansteckenden Seuchen verhängt, wenn zur
 
 Verhinderung der Verschleppung der Seuche neben der Sperre des Tier- und Personenverkehrs auch die Sperre des Warenverkehrs notwendig ist.
-128
+145
 
 Eingefügt durch Ziff. I del V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4659).
-129 Satz aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
-130 Satz aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
+146 Satz aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
+147 Satz aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
 
-29
+31
 
 916.401
 
@@ -2165,7 +2337,7 @@ und Nacht überwacht werden.
 b.
 
 Tiere einer Art, die für die Seuche nicht empfänglich sind, dürfen den
-Bestand131 mit Bewilligung des Kantonstierarztes nach sachgemässer Desinfektion verlassen.
+Bestand148 mit Bewilligung des Kantonstierarztes nach sachgemässer Desinfektion verlassen.
 
 c.
 
@@ -2215,9 +2387,9 @@ geändert oder aufgehoben werden.
 
 tierarzt angeordneten und vom amtlichen Tierarzt durchgeführten Schlussuntersuchung.
 
-131
+148
 
-30
+32
 
 Ausdruck gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -2235,7 +2407,7 @@ Grundsätze
 
 fektion sowie im Bedarfsfall eine Entwesung an. Er beaufsichtigt die Arbeiten und
 stellt sicher, dass die Personen, die diese Arbeiten durchführen, über das notwendige
-Fachwissen verfügen.132
+Fachwissen verfügen.149
 2 Bei hochansteckenden Tierseuchen ist in der Regel vor der Reinigung eine Vor-
 
 desinfektion anzuordnen.
@@ -2253,8 +2425,8 @@ Zuständigkeiten
 
 1 Für die amtlich angeordneten Desinfektionen dürfen nur Mittel angewandt werden,
 
-die nach der Biozidprodukteverordnung vom 18. Mai 2005133 in Verkehr gebracht
-werden dürfen.134
+die nach der Biozidprodukteverordnung vom 18. Mai 2005150 in Verkehr gebracht
+werden dürfen.151
 2 Das Bundesamt erlässt Vorschriften technischer Art über die Reinigung, Desinfek-
 
 tion und Entwesung sowie über die bei den einzelnen Seuchen einzusetzenden Desinfektionsmittel.
@@ -2266,23 +2438,23 @@ tionen zur Verfügung.
 spektors die Reinigung und Desinfektion vorzunehmen und ihr Personal sowie das
 vorhandene Material zur Verfügung zu stellen. Sofern nicht genügend Personal zur
 Verfügung steht, hat das zuständige Gemeinwesen für das notwendige Hilfspersonal
-zu sorgen.135
+zu sorgen.152
 5 Die Kantone können namentlich im Fall von hochansteckenden Seuchen speziali-
 
 sierte Unternehmen mit der Reinigung und Desinfektion beauftragen und die Tierhalter an den Kosten beteiligen.
 
-132
+149
 
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
-133 SR 813.12
-134 Fassung gemäss Ziff. II 20 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+150 SR 813.12
+151 Fassung gemäss Ziff. II 20 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-135 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+152 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
 
-31
+33
 
 916.401
 
@@ -2304,43 +2476,43 @@ Franken
 
 a.
 
-136
-137
-138
-139
-140
-141
-142
-143
-144
+153
+154
+155
+156
+157
+158
+159
+160
+161
 
-32
+34
 
 Pferde
 
 8000.–
 
-b.136 Haustiere der Rindergattung, Büffel und Bisons
+b.153 Haustiere der Rindergattung, Büffel und Bisons
 
 6000.–
 
-c.137 Schafe
+c.154 Schafe
 
 1600.–
 
-d.138 Ziegen
+d.155 Ziegen
 
 1200.–
 
-e.139 Schweine
+e.156 Schweine
 
 1600.–
 
-ebis.140 in Gehegen gehaltenes Wild der Ordnung Paarhufer
+ebis.157 in Gehegen gehaltenes Wild der Ordnung Paarhufer
 
 1500.–
 
-eter.141 Neuweltkameliden
+eter.158 Neuweltkameliden
 
 8000.–
 
@@ -2362,16 +2534,16 @@ Kaninchen
 
 30.–
 
-i.142 Bienenvolk
+i.159 Bienenvolk
 
 170.–
 
-k.143 Speisefische
+k.160 Speisefische
 
 5.–
 pro kg
 
-l.144 Besatzfische
+l.161 Besatzfische
 
 20.–
 per kg
@@ -2453,7 +2625,7 @@ Diagnostik
 und Untersuchungslaboratorium zuständig.
 2 Es ist befugt, Untersuchungen in anderen Laboratorien durchführen zu lassen.
 
-33
+35
 
 916.401
 Art. 81
@@ -2489,12 +2661,12 @@ Massnahmen nach amtlicher Bestätigung des Verdachtsfalls
 
 Fälle, bei denen der Verdacht aufgrund der amtstierärztlichen Abklärung bestätigt
 wurde, unverzüglich in das zentrale Informationssystem nach Artikel 65a ein. Das
-Bundesamt kann Weisungen über Form, Inhalt und Fristen der Eingabe erlassen.145
+Bundesamt kann Weisungen über Form, Inhalt und Fristen der Eingabe erlassen.162
 2 Er ordnet zudem folgende Massnahmen an:
 
 a.
 
-die einfache Sperre 2. Grades über den Bestand146;
+die einfache Sperre 2. Grades über den Bestand163;
 
 b.
 
@@ -2513,14 +2685,14 @@ Seuchenfall
 
 fache Sperre 2. Grades.
 
-145
+162
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2009
 (AS 2006 5217, 2008 5587 Abs. 1 Bst. a).
-146 Begriff gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+163 Begriff gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-34
+36
 
 Tierseuchenverordnung
 
@@ -2598,7 +2770,7 @@ b.
 rote Anschläge, die an öffentlichen Anschlagstellen innerhalb der Schutzund Überwachungszonen anzubringen sind; sie enthalten Angaben über die
 wichtigsten Krankheitsmerkmale der betreffenden Seuche, die Verhaltensregeln und Auszüge aus den einschlägigen Vorschriften.
 
-35
+37
 
 916.401
 Art. 88
@@ -2670,7 +2842,7 @@ tung in eine in der Schutzzone befindliche Schlachtanlage verbracht werden. Befi
 Schlachtanlage innerhalb der Überwachungszone; in diesem Fall dürfen die Tiere
 erst in die Schlachtanlage verbracht werden, wenn der amtliche Tierarzt im Bestand
 
-36
+38
 
 Tierseuchenverordnung
 
@@ -2694,7 +2866,7 @@ Personenverkehr in der Schutzzone
 werden, ist nur den seuchenpolizeilichen Organen, den Tierärzten für kurative
 Tätigkeiten und den mit der Wartung betrauten Personen gestattet. Insbesondere ist
 fremden Personen der Zutritt zur Durchführung der künstlichen Besamung, der
-Klauenpflege und des Viehhandels untersagt.147
+Klauenpflege und des Viehhandels untersagt.164
 2 Bleibt die Schutzzone länger als 21 Tage bestehen, kann der Kantonstierarzt zur
 
 Durchführung der künstlichen Besamung Erleichterungen gewähren.
@@ -2727,12 +2899,12 @@ der Anordnung der Überwachungszone kein neuer Seuchenfall mehr aufgetreten ist.
 
 amtliche Tierarzt alle Tiere der empfänglichen Arten im Bestand untersucht hat.
 
-147
+164
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-37
+39
 
 916.401
 
@@ -2742,7 +2914,7 @@ Landwirtschaft
 
 tungen mit Tieren der empfänglichen Arten sowie das Treiben von Wanderschafherden sind verboten. Das Bundesamt kann dieses Verbot für grössere Gebiete oder
 landesweit anordnen.
-5–6 …148
+5–6 …165
 
 Art. 93
 
@@ -2792,9 +2964,9 @@ Buchstabe c. Nach Aufhebung der Schutzzone gelangen die für die Überwachungszo
 wenn die Massnahmen in der betroffenen Schutzzone ebenfalls aufgehoben werden
 können.
 
-148
+165
 
-38
+40
 
 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
 
@@ -2819,7 +2991,7 @@ gestatten (Art. 90 und 92);
 
 c.
 
-…149
+…166
 
 d.
 
@@ -2861,16 +3033,16 @@ Seuche umgestanden sind oder ausgemerzt werden müssen. Er hört dabei die Eigen
 3 Das Bundesamt trifft den Schätzungsentscheid und legt darin die Höhe der Ent-
 
 schädigung fest. Der Entscheid wird dem Eigentümer der Tiere direkt zugestellt.
-…150
+…167
 
-149
-150
+166
+167
 
 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
 Dritter Satz aufgehoben durch Ziff. IV 74 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
-39
+41
 
 916.401
 
@@ -2925,15 +3097,15 @@ b.
 
 auf direktem Weg in die Annahmestelle gelangt, wo sie vor der Verarbeitung
 oder der Abgabe nach Artikel 40 der Lebensmittelverordnung vom 1. März
-1995151 pasteurisiert wird.
+1995168 pasteurisiert wird.
 
 2 Der Kantonstierarzt sorgt dafür, dass:
 
 a.
 
-151
+168
 
-40
+42
 
 verseuchte Räume und Einrichtungen von Milchannahmestellen, in die während der Zeit zwischen der mutmasslichen Einschleppung der Seuche in den
 Bestand bis zur Verhängung der Sperrmassnahmen Milch abgeliefert wurde,
@@ -2951,7 +3123,7 @@ Tierseuchenverordnung
 b.
 
 Milchprodukte, die mit mutmasslich verseuchter Milch hergestellt wurden,
-als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP152 153 entsorgt oder in einer Weise verwertet werden, die geeignet ist, eine Seuchenverschleppung zu verhindern;
+als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP169 170 entsorgt oder in einer Weise verwertet werden, die geeignet ist, eine Seuchenverschleppung zu verhindern;
 
 c.
 
@@ -2999,14 +3171,14 @@ Allgemeines
 arten, einschliesslich Wildschweine.
 2 Die Inkubationszeit beträgt 14 Tage.
 
-152
-153
+169
+170
 
 SR 916.441.22
 Ausdruck gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065). Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 
-41
+43
 
 916.401
 Art. 105
@@ -3021,7 +3193,7 @@ Kantonstierarzt sorgt dafür, dass Fleisch von Schweinen aus verseuchten
 Beständen, das in der Zeit zwischen der mutmasslichen Einschleppung der Seuche in
 den Bestand und der Verhängung der Sperrmassnahmen gewonnen wurde, soweit
 wie möglich ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2
-nach Artikel 5 VTNP154 entsorgt wird.
+nach Artikel 5 VTNP171 entsorgt wird.
 
 2 Aus
 
@@ -3067,9 +3239,9 @@ Seuchenfall
 
 unverzügliche Schlachtung der klinisch gesunden Tiere der Rindergattung anordnen.
 
-154
+171
 
-42
+44
 
 SR 916.441.22
 
@@ -3078,7 +3250,7 @@ Tierseuchenverordnung
 916.401
 
 2 Kopf und innere Organe der geschlachteten Tiere sind als tierische Nebenprodukte
-der Kategorie 2 nach Artikel 5 VTNP155 zu entsorgen.
+der Kategorie 2 nach Artikel 5 VTNP172 zu entsorgen.
 
 Art. 110
 
@@ -3104,7 +3276,7 @@ Epidemiologische Abklärungen
 Das Bundesamt ordnet bei Feststellung von Lungenseuche die Erhebung und die
 Untersuchung einer repräsentativen Stichprobe an, damit die Seuchenlage gesamtschweizerisch erfasst werden kann.
 
-4a. Abschnitt:156 …
+4a. Abschnitt:173 …
 Art. 111a−111g
 
 5. Abschnitt: Pferdepest
@@ -3121,14 +3293,14 @@ die Impfung von Pferden, die für die Ausfuhr bestimmt sind, und die Einfuhr
 geimpfter Pferde gestatten.
 3 Die Inkubationszeit beträgt 21 Tage.
 
-155
-156
+172
+173
 
 SR 916.441.22
 Eingefügt durch Ziff. I der V vom 16. Mai 2007 (AS 2007 2711). Aufgehoben durch
 Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 2275).
 
-43
+45
 
 916.401
 Art. 113
@@ -3187,7 +3359,7 @@ Allgemeines
 Schweinearten, einschliesslich Wildschweine.
 2 Die Inkubationszeit beträgt für die Afrikanische Schweinepest 40 Tage und für die
 
-Klassische Schweinepest 21 Tage.157
+Klassische Schweinepest 21 Tage.174
 3 Die Artikel 117–120 gelten nicht für freilebende Wildschweine.
 
 Art. 117
@@ -3200,9 +3372,9 @@ getrennt aufgestallt und zeitlich oder örtlich getrennt geschlachtet werden.
 2 Wird Schweinepest in einer Schlachtanlage festgestellt, sind alle Schweine, die
 
 zusammen mit dem verseuchten Tier transportiert wurden, zu töten und zu entsorgen.
-157
+174
 
-44
+46
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
@@ -3220,7 +3392,7 @@ Kantonstierarzt sorgt dafür, dass Fleisch von Schweinen aus verseuchten
 Beständen, das in der Zeit zwischen der mutmasslichen Einschleppung der Seuche in
 den Bestand und der Verhängung der Sperrmassnahmen gewonnen wurde, soweit
 wie möglich ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2
-nach Artikel 5 VTNP158 entsorgt wird.
+nach Artikel 5 VTNP175 entsorgt wird.
 
 5 Aus
 
@@ -3269,14 +3441,14 @@ Nach Aufhebung der einfachen Sperre 2. Grades kann die Wiederbesetzung wie
 folgt vorgenommen werden:
 a.
 
-158
+175
 
 bei Freilandhaltung, nachdem Überwachungs-Ferkel (als Sentinelle) zweimal im Abstand von drei Wochen serologisch untersucht worden sind und
 der Befund negativ ist;
 
 SR 916.441.22
 
-45
+47
 
 916.401
 b.
@@ -3313,35 +3485,35 @@ a.
 
 ordnet das Bundesamt die notwendigen Untersuchungen an, damit die Ausbreitung der Seuche festgestellt werden kann;
 
-b.159 erarbeitet das Bundesamt zusammen mit dem Bundesamt für Umwelt160,
+b.176 erarbeitet das Bundesamt zusammen mit dem Bundesamt für Umwelt177,
 dem Kantonstierarzt, der kantonalen Jagdbehörde und weiteren Fachleuten
 Massnahmen zur Ausrottung der Seuche;
-c.161 ordnet der Kantonstierarzt Massnahmen zur Vermeidung von Kontakten
+c.178 ordnet der Kantonstierarzt Massnahmen zur Vermeidung von Kontakten
 zwischen Haus- und Wildschweinen an; und
-d.162 kann der Kantonstierarzt nach Absprache mit der kantonalen Jagdbehörde
+d.179 kann der Kantonstierarzt nach Absprache mit der kantonalen Jagdbehörde
 die Jagd auf Wild aller Arten einschränken oder verbieten.
 3 Das Bundesamt erlässt im Einvernehmen mit dem Bundesamt für Umwelt Vor-
 
 schriften technischer Art über Massnahmen gegen die Schweinepest bei freilebenden
-Wildschweinen.163
+Wildschweinen.180
 
-159
-160
+176
+177
 
 Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
-161 Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
-162 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-163 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+178 Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
+179 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+180 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
 
-46
+48
 
 Tierseuchenverordnung
 
 916.401
 
-7. Abschnitt:164 Viruserkrankungen der Vögel
+7. Abschnitt:181 Viruserkrankungen der Vögel
 A. Geflügelpest (Aviäre Influenza)
 Art. 122
 
@@ -3395,12 +3567,12 @@ Bestände, in die mutmasslich verseuchte Tiere oder Bruteier verbracht wurden.
 kann nach fünf Tagen in eine einfache Sperre 2. Grades umgewandelt werden.
 4 Die Sperrmassnahmen können auf weitere Tierarten ausgedehnt werden.
 
-164
+181
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-47
+49
 
 916.401
 Art. 122b
@@ -3469,7 +3641,7 @@ in der Schutzzone braucht es eine Bewilligung des amtlichen Tierarztes.
 
 bewilligen.
 
-48
+50
 
 Tierseuchenverordnung
 
@@ -3487,7 +3659,7 @@ a.
 die aus verseuchten Beständen stammenden Produkte wie Geflügelfleisch,
 Konsumeier sowie Bruteier und daraus geschlüpfte Küken, die in der Zeit
 zwischen der mutmasslichen Einschleppung der Seuche und der Verhängung
-der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP165 entsorgt werden und die Bestimmungsbetriebe gereinigt und desinfiziert werden;
+der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP182 entsorgt werden und die Bestimmungsbetriebe gereinigt und desinfiziert werden;
 
 b.
 
@@ -3540,13 +3712,13 @@ Hochpathogene Geflügelpest bei freilebenden Wildvögeln
 
 a.
 
-165
+182
 
 ordnet das Bundesamt die notwendigen Untersuchungen an, damit die Ausbreitung der Seuche festgestellt werden kann;
 
 SR 916.441.22
 
-49
+51
 
 916.401
 
@@ -3598,7 +3770,7 @@ den. Für das Ausbringen in der Schutzzone braucht es eine Bewilligung des amtli
 Produkte wie Geflügelfleisch, Konsumeier sowie Bruteier und daraus geschlüpfte
 Küken, die in der Zeit zwischen der mutmasslichen Einschleppung der Seuche und
 der Verhängung der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und
-als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP166 entsorgt werden.
+als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP183 entsorgt werden.
 Art. 123b
 
 Tierverkehr in den Schutz- und Überwachungszonen
@@ -3607,9 +3779,9 @@ Tierverkehr in den Schutz- und Überwachungszonen
 
 ständnis mit dem Bundesamt bewilligen, dass:
 
-166
+183
 
-50
+52
 
 a.
 
@@ -3655,7 +3827,7 @@ Newcastle Krankheit der Tauben und Ziervögel keine Anwendung.
 2 Das Bundesamt kann in Abweichung von Artikel 81 die Impfung von Tauben
 
 zulassen; für die Teilnahme an Ausstellungen, Wettflügen und ähnlichen Veranstaltungen kann es die Impfung vorschreiben.
-Art. 124 und 125167
+Art. 124 und 125184
 
 8. Abschnitt: Andere hochansteckende Seuchen
 Art. 126
@@ -3685,7 +3857,7 @@ Rifttalfieber;
 
 f.
 
-…168
+…185
 
 g.
 
@@ -3697,14 +3869,14 @@ Tierverkehr in den Schutz- und Überwachungszonen
 
 Das Bundesamt kann in Abweichung von den Artikeln 90 und 92 für den Verkehr
 mit Tieren und Tierprodukten in den Schutz- und Überwachungszonen je nach Seuchenlage zusätzliche Einschränkungen verfügen oder Erleichterungen gewähren.
-167
+184
 
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 5217).
-168 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
+185 Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
 (AS 2007 2711).
 
-51
+53
 
 916.401
 
@@ -3725,7 +3897,7 @@ Abklärung von Abortursachen
 1 Der Tierhalter meldet jeden Abort von Tieren der Rindergattung, die drei Monate
 
 oder mehr trächtig waren, sowie jedes Verwerfen von Tieren der Schaf-, Ziegen-,
-und Schweinegattung dem amtlichen Tierarzt169.
+und Schweinegattung dem amtlichen Tierarzt186.
 2 Der amtliche Tierarzt hat eine Untersuchung durchzuführen, wenn sich ein Abort
 
 in einem Händlerstall oder während der Sömmerung ereignet hat und wenn in einem
@@ -3736,8 +3908,8 @@ a.
 
 bei Rindern: Brucella abortus, Coxiella burnetii sowie IBR-IPV (serologisch);
 
-b.170 bei Schafen und Ziegen: Brucella melitensis, Coxiella burnetii sowie Chlamydophila;
-c.171 bei Schweinen: Brucella suis, Porcines reproduktives und respiratorisches
+b.187 bei Schafen und Ziegen: Brucella melitensis, Coxiella burnetii sowie Chlamydophila;
+c.188 bei Schweinen: Brucella suis, Porcines reproduktives und respiratorisches
 Syndrom.
 4 Der amtliche Tierarzt veranlasst die Untersuchung von Nachgeburten und abortier-
 
@@ -3756,15 +3928,15 @@ Tiere überwacht.
 
 einer auszurottenden Seuche ist.
 
-169
+186
 
 Bezeichnung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiterund Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit
 1. April 2007 (SR 916.402). Die Anpassung wurde im ganzen Text vorgenommen.
-170 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-171 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+187 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+188 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-52
+54
 
 Tierseuchenverordnung
 
@@ -3776,16 +3948,16 @@ a.
 
 in welchen Zeitabständen die Stichproben zu erheben sind;
 
-b.172 die notwendige Grösse der Stichprobe;
+b.189 die notwendige Grösse der Stichprobe;
 c.
 
 welches Untersuchungsverfahren angewandt und welches Probematerial entnommen wird;
 
-d.173 die Laboratorien, in denen die Stichproben untersucht werden.
+d.190 die Laboratorien, in denen die Stichproben untersucht werden.
 4 Es ordnet nach Absprache mit den Kantonstierärzten die weiteren Untersuchungen
 
 an, wenn ein oder mehrere verseuchte Bestände festgestellt wurden.
-Art. 131174
+Art. 131191
 
 Entschädigung
 
@@ -3827,19 +3999,19 @@ b.
 
 die Tötung der erkrankten Tiere ohne Blutentzug;
 
-c.175 die Entsorgung der getöteten oder umgestandenen Tiere;
+c.192 die Entsorgung der getöteten oder umgestandenen Tiere;
 
-172
-173
-174
-175
+189
+190
+191
+192
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
-53
+55
 
 916.401
 
@@ -3908,7 +4080,7 @@ Seuchenfall
 1 Der Kantonstierarzt ordnet bei Feststellung von Aujeszkyscher Krankheit im ver-
 
 seuchten Schweinebestand folgende Massnahmen an:
-54
+56
 
 Tierseuchenverordnung
 
@@ -3959,7 +4131,7 @@ Diagnose
 trale.
 2 Die Inkubationszeit beträgt 100 Tage.
 
-Art. 142a176
+Art. 142a193
 
 Amtliche Anerkennung
 
@@ -3980,11 +4152,11 @@ Tier verletzt worden oder mit einem solchen in Berührung gekommen sind.
 
 fälle, bei denen Personen gefährdet sein könnten.
 
-176
+193
 
 Eingefügt durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
 
-55
+57
 
 916.401
 
@@ -4033,8 +4205,7 @@ zuvor geimpft worden sind; für nachgeimpfte Tiere kann die Absonderungsperiode 
 
 c.
 
-müssen am Ende der Absonderungsperiode durch den amtlichen Tierarzt
-untersucht werden.
+müssen am Ende der Absonderungsperiode durch den amtlichen Tierarzt untersucht werden.
 
 Art. 146
 
@@ -4046,7 +4217,7 @@ Seuchenfall
 Falles und den topographischen Verhältnissen angemessenes Sperrgebiet. Er verfügt
 zudem:
 
-56
+58
 
 a.
 
@@ -4099,7 +4270,7 @@ das Einfangen nach Möglichkeit beizuziehen.
 
 f.
 
-Getötete Tiere, Fallwild und abgetrennte Köpfe sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP177 zu entsorgen, sofern die Tierkörper oder Köpfe nicht zur Untersuchung einzusenden sind.
+Getötete Tiere, Fallwild und abgetrennte Köpfe sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP194 zu entsorgen, sofern die Tierkörper oder Köpfe nicht zur Untersuchung einzusenden sind.
 
 g.
 
@@ -4133,11 +4304,11 @@ und weitere Haustiere gegen Tollwut geimpft werden.
 
 sind im Sperrgebiet insbesondere Plakate mit Angaben der wichtigsten Krankheitsmerkmale, Verhaltensmassregeln und Auszügen aus den einschlägigen Vorschriften
 anzubringen.
-177
+194
 
 SR 916.441.22
 
-57
+59
 
 916.401
 
@@ -4154,7 +4325,7 @@ Impfungen
 
 Hunden muss die Nummer des Mikrochips oder der Tätowierung im Impfausweis
 eingetragen sein. Das Bundesamt erlässt Vorschriften technischer Art über die
-Durchführung der Impfungen.178
+Durchführung der Impfungen.195
 2 Für Wildtiere gelten folgende Bestimmungen:
 
 a.
@@ -4210,9 +4381,9 @@ im Untersuchungsmaterial Brucella abortus nachgewiesen wurde.
 
 2 Die Inkubationszeit beträgt 180 Tage.
 
-178
+195
 
-58
+60
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 
@@ -4280,7 +4451,7 @@ geschlachtet werden;
 c.
 
 alle Nachgeburten und abortierten Föten als tierische Nebenprodukte der
-Kategorie 2 nach Artikel 5 VTNP179 entsorgt werden;
+Kategorie 2 nach Artikel 5 VTNP196 entsorgt werden;
 
 d.
 
@@ -4296,12 +4467,12 @@ die Stallungen gereinigt und desinfiziert werden.
 
 a.
 
-179
+196
 
 alle Tiere des Bestandes ausgemerzt und die Stallungen gereinigt und desinfiziert worden sind; oder
 SR 916.441.22
 
-59
+61
 
 916.401
 b.
@@ -4362,7 +4533,7 @@ Befund ergeben hat.
 
 2 Die Inkubationszeit beträgt 150 Tage.
 
-60
+62
 
 Tierseuchenverordnung
 
@@ -4401,7 +4572,8 @@ arzt im betroffenen Bestand bis zur Widerlegung des Verdachts die einfache Sperr
 a.
 
 das verdächtige Tier geschlachtet und kein Erreger nachgewiesen wurde
-sowie die Tuberkulinproben bei allen Rindern, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben haben;
+sowie die Tuberkulinproben bei allen Rindern, die älter sind als sechs
+Wochen, ausschliesslich negative Befunde ergeben haben;
 
 b.
 
@@ -4415,27 +4587,27 @@ Seuchenfall
 1 Der Kantonstierarzt verhängt bei Feststellung von Tuberkulose die einfache Sperre
 
 1. Grades über den verseuchten Bestand. Ausserdem ordnet er an, dass:
-a.180 verseuchte und verdächtige Tiere sofort abgesondert werden;
-abis.181 innert 10 Tagen die verdächtigen Tiere geschlachtet und die verseuchten
+a.197 verseuchte und verdächtige Tiere sofort abgesondert werden;
+abis.198 innert 10 Tagen die verdächtigen Tiere geschlachtet und die verseuchten
 Tiere getötet werden;
 b.
 
 die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte
-der Kategorie 2 nach Artikel 5 VTNP182 entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
+der Kategorie 2 nach Artikel 5 VTNP199 entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
 
 c.
 
 die Stallungen gereinigt und desinfiziert werden.
 
-180
+197
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
-181 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+198 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
-182 SR 916.441.22
+199 SR 916.441.22
 
-61
+63
 
 916.401
 
@@ -4482,7 +4654,7 @@ Amtliche Anerkennung und Überwachung
 
 Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung der
 Sperre entzogen.
-2 …183
+2 …200
 
 Art. 168
 
@@ -4495,9 +4667,9 @@ an EBL erkrankt ist, so ordnet er eine serologische, und wenn diese nicht durchg
 2 Der Kantonstierarzt verhängt über den verdächtigen Bestand bis zur Widerlegung
 des Verdachtes die einfache Sperre 1. Grades.
 
-183
+200
 
-62
+64
 
 Aufgehoben durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
@@ -4564,7 +4736,7 @@ die verseuchten Tiere und, falls es sich um Kühe handelt, auch deren neugeboren
 
 b.
 
-alle übrigen Tiere zweimal, im Abstand von mindestens 90 Tagen, serologisch untersucht worden und die Befunde negativ gewesen sind.184
+alle übrigen Tiere zweimal, im Abstand von mindestens 90 Tagen, serologisch untersucht worden und die Befunde negativ gewesen sind.201
 
 3 Die erste Probe für die serologischen Untersuchungen darf frühestens 90 Tage
 
@@ -4580,11 +4752,11 @@ Diagnose
 1 Infektiöse bovine Rhinotracheitis/Infektiöse pustulöse Vulvovaginitis (IBR/IPV)
 
 liegt vor, wenn:
-184
+201
 
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
-63
+65
 
 916.401
 
@@ -4610,7 +4782,7 @@ oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung
 der Sperre entzogen.
 2 Zuchtstiere, die älter sind als 24 Monate, werden durch eine jährliche blutserologi-
 
-sche Untersuchung überwacht.185
+sche Untersuchung überwacht.202
 Art. 172
 
 Verdachtsfall
@@ -4659,9 +4831,9 @@ Künstliche Besamung
 Samen von Stieren, die serologisch positiv sind oder waren, darf nicht für die künstliche Besamung verwendet werden. Das Bundesamt kann nach Absprache mit den
 Kantonstierärzten die Verwendung von Samen, der vor dem mutmasslichen Zeitpunkt der Ansteckung gewonnen wurde, bewilligen.
 
-185
+202
 
-64
+66
 
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
@@ -4669,7 +4841,7 @@ Tierseuchenverordnung
 
 916.401
 
-8a. Abschnitt:186 Bovine Virus-Diarrhoe (BVD)
+8a. Abschnitt:203 Bovine Virus-Diarrhoe (BVD)
 Art. 174a
 
 Geltungsbereich und Diagnose
@@ -4719,12 +4891,12 @@ drei Jahren ab Beginn der Initialphase ausschliesslich direkt zur Schlachtung ab
 Tierhaltungen, die mit dem Ausrottungsprogramm begonnen haben, dürfen
 keine Rinder aus Tierhaltungen eingestellt werden, die noch nicht mit dem Ausrottungsprogramm begonnen haben.
 
-186
+203
 
 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4659).
 
-65
+67
 
 916.401
 
@@ -4800,7 +4972,7 @@ nach Artikel 129 Absatz 3 Buchstabe a mit virologischen oder immunhistochemische
 durchgeführt, so kann die Probenahme gleichzeitig mit der Kennzeichnung der
 Kälber vom Tierhalter selbst durchgeführt werden.
 
-66
+68
 
 Tierseuchenverordnung
 
@@ -4879,7 +5051,7 @@ e.
 die virologische Untersuchung der Kälber von Tieren nach Buchstabe d bis
 spätestens fünf Tage nach der Geburt;
 
-67
+69
 
 916.401
 
@@ -4904,7 +5076,7 @@ Impfungen
 
 Impfungen gegen BVD sind ab Beginn des Ausrottungsprogramms verboten.
 
-9. Abschnitt:187 Transmissible spongiforme Enzephalopathien
+9. Abschnitt:204 Transmissible spongiforme Enzephalopathien
 A. Gemeinsame Bestimmungen
 Art. 175
 
@@ -4924,8 +5096,7 @@ die histologische Untersuchung einen positiven Befund ergeben hat und dieser vom
 
 b.
 
-verändertes Prion-Protein mit einem vom Bundesamt genehmigten Verfahren nachgewiesen und der Befund vom Referenzlaboratorium bestätigt
-wurde.
+verändertes Prion-Protein mit einem vom Bundesamt genehmigten Verfahren nachgewiesen und der Befund vom Referenzlaboratorium bestätigt wurde.
 
 2 Probenahmen an geschlachteten Tieren müssen unter der direkten Aufsicht des
 
@@ -4935,7 +5106,7 @@ amtlichen Tierarztes durchgeführt und aufgezeichnet werden.
 nach Artikel 312 Absatz 2 Buchstaben a und c erfüllen und vom Bundesamt anerkannt sind. Die Untersuchungsverfahren müssen vom Bundesamt genehmigt sein.
 4 Das Bundesamt erlässt Vorschriften technischer Art über die Probenahme, die
 
-Behandlung der Schlachttierkörper und die weiteren Untersuchungen.188
+Behandlung der Schlachttierkörper und die weiteren Untersuchungen.205
 Art. 177
 
 Überwachung
@@ -4943,10 +5114,10 @@ Art. 177
 1 Das Bundesamt legt nach Anhörung der Kantone ein Programm zur Überwachung
 
 der Rinder-, Schaf- und Ziegenbestände fest.
-187
-188
+204
+205
 
-68
+70
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
@@ -5026,7 +5197,7 @@ c.
 alle Tiere der Rindergattung registriert werden, die im Zeitraum von einem
 Jahr vor bis einem Jahr nach der Geburt des verseuchten Tieres geboren
 wurden und sich in diesem Zeitraum in einem Bestand, in dem das verseuchte Tier geboren und aufgezogen wurde, befunden haben.
-69
+71
 
 916.401
 
@@ -5061,11 +5232,10 @@ Bestand sind, in welchem:
 1. sich das verseuchte Tier unmittelbar vor der Tötung befunden hat,
 2. das verseuchte Tier geboren und aufgezogen wurde;
 
-c.189 alle Tiere der Rindergattung, die im Zeitraum von einem Jahr vor bis einem
+c.206 alle Tiere der Rindergattung, die im Zeitraum von einem Jahr vor bis einem
 Jahr nach der Geburt des verseuchten Tieres geboren wurden und sich in
 diesem Zeitraum in einem Bestand nach Buchstabe b Ziffer 2 befunden
-haben, registriert und spätestens am Ende der Produktionsphase getötet
-werden;
+haben, registriert und spätestens am Ende der Produktionsphase getötet werden;
 d.
 
 alle direkten Nachkommen verseuchter Kühe, die in den zwei Jahren vor der
@@ -5090,9 +5260,9 @@ und andere Massnahmen beim Schlachten und Zerlegen
 
 1 Als spezifiziertes Risikomaterial gelten:
 
-189
+206
 
-70
+72
 
 a.
 
@@ -5115,13 +5285,14 @@ c.
 916.401
 
 von Tieren der Rindergattung, bei denen vier permanente Schneidezähne das
-Zahnfleisch durchbrochen haben: die Wirbelsäule ohne Schwanzwirbel, ohne Dorn- und Querfortsätze der Hals-, Brust- und Lendenwirbel, ohne Crista
-sacralis mediana und Kreuzbeinflügel, aber einschliesslich Spinalganglien.190
+Zahnfleisch durchbrochen haben: die Wirbelsäule ohne Schwanzwirbel,
+ohne Dorn- und Querfortsätze der Hals-, Brust- und Lendenwirbel, ohne
+Crista sacralis mediana und Kreuzbeinflügel, aber einschliesslich Spinalganglien.207
 
 2 Das
 
 spezifische Risikomaterial ist direkt nach dem Schlachten als tierisches
-Nebenprodukt der Kategorie 1 zu entsorgen (Art. 13 VTNP191). Die folgenden Teile
+Nebenprodukt der Kategorie 1 zu entsorgen (Art. 13 VTNP208). Die folgenden Teile
 können auch erst beim Zerlegen vom Fleisch getrennt werden und sind anschliessend zu entsorgen:
 a.
 
@@ -5131,7 +5302,8 @@ von 150 kg;
 b.
 
 die Wirbelsäule, einschliesslich Kreuzbein, von Tieren der Rindergattung,
-bei denen vier permanente Schneidezähne das Zahnfleisch durchbrochen haben.192
+bei denen vier permanente Schneidezähne das Zahnfleisch durchbrochen
+haben.209
 
 3 Die Hirnbasis darf nach dem Betäuben nicht zerstört werden.
 4 Das Bundesamt kann Ausnahmen von den Absätzen 1–3 gestatten, sofern die
@@ -5165,15 +5337,15 @@ Massnahmen im Verdachtsfall
 1 Besteht ein klinischer Verdacht auf Traberkrankheit, muss der Tierhalter einen
 
 Tierarzt beiziehen.
-190
+207
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
-191 SR 916.441.22
-192 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+208 SR 916.441.22
+209 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-71
+73
 
 916.401
 
@@ -5208,7 +5380,7 @@ Anzeichen von Traberkrankheit festgestellt, muss dies unverzüglich der Fleischk
 verändertes Prion-Protein labordiagnostisch nachgewiesen, so muss das
 Probematerial zur Bestätigung des Befundes umgehend an das Referenzlaboratorium
 weitergeleitet werden.
-Art. 180b193
+Art. 180b210
 
 Seuchenfall
 
@@ -5251,9 +5423,9 @@ umgestandenen Tiere in das Referenzlaboratorium.
 
 Desinfektion der Stallungen aufgehoben.
 
-193
+210
 
-72
+74
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
@@ -5271,7 +5443,7 @@ die einfache Sperre 1. Grades aufgehoben.
 4 Werden Tiere geschlachtet, die jünger sind als zwei Monate (Abs. 1 Bst. f), so
 
 müssen deren Kopf und Organe des Bauchraumes nach Artikel 13 Absatz 1
-VTNP194 entsorgt werden.
+VTNP211 entsorgt werden.
 5 Nach Absprache mit dem Bundesamt kann der Kantonstierarzt ausnahmsweise bei
 
 seltenen Rassen auf die Tötung des Bestandes (Abs. 1 Bst. f) verzichten. In diesem
@@ -5299,7 +5471,7 @@ von Schafen und Ziegen jeden Alters: die Milz und der Krummdarm (Ileum).
 2 Das
 
 spezifizierte Risikomaterial ist direkt nach dem Schlachten als tierisches
-Nebenprodukt der Kategorie 1 zu entsorgen (Art. 13 VTNP195). Das Rückenmark
+Nebenprodukt der Kategorie 1 zu entsorgen (Art. 13 VTNP212). Das Rückenmark
 kann auch erst nach dem Zerlegen entsorgt werden, wenn es von ungespaltenen
 Schlachttierkörpern stammt, deren Wirbelsäule einschliesslich Rückenmark ungeöffnet wie spezifiziertes Risikomaterial entsorgt wird.
 3 Die Hirnbasis darf nach dem Betäuben nicht zerstört werden.
@@ -5313,13 +5485,13 @@ Separatorenfleisch ist verboten.
 
 der Massnahmen je in ihrem Zuständigkeitsbereich.
 
-194
-195
+211
+212
 
 SR 916.441.22
 SR 916.441.22
 
-73
+75
 
 916.401
 
@@ -5337,7 +5509,7 @@ pers verbrannt werden.
 
 pathie bei anderen Tierarten.
 
-9a. Abschnitt:196 Porcines reproduktives und respiratorisches Syndrom
+9a. Abschnitt:213 Porcines reproduktives und respiratorisches Syndrom
 Art. 182
 
 Diagnose
@@ -5392,9 +5564,9 @@ die serologische Untersuchung bei einem Tier einen positiven Befund ergeben hat.
 
 PRRS.
 
-196
+213
 
-74
+76
 
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
@@ -5469,7 +5641,7 @@ Tieres erhoben werden.
 
 nach Rücksprache mit dem Bundesamt aufgrund der Bestandesdaten.
 
-75
+77
 
 916.401
 
@@ -5540,7 +5712,7 @@ Geltungsbereich und Diagnose
 
 Schafe und Ziegen infolge von Infektionen mit Brucella melitensis.
 
-76
+78
 
 Tierseuchenverordnung
 
@@ -5621,7 +5793,7 @@ c.
 
 alle Nachgeburten und abortierten Föten entsorgt werden;
 
-77
+79
 
 916.401
 
@@ -5630,7 +5802,7 @@ Landwirtschaft
 d.
 
 die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte
-der Kategorie 2 nach Artikel 5 VTNP197 entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
+der Kategorie 2 nach Artikel 5 VTNP214 entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
 
 e.
 
@@ -5694,9 +5866,9 @@ In Gebieten, in denen die Infektiöse Agalaktie endemisch vorkommt, ordnet der
 Kantonstierarzt die periodische Überwachung der Bestände mittels serologischer
 Untersuchungen an.
 
-197
+214
 
-78
+80
 
 SR 916.441.22
 
@@ -5734,11 +5906,12 @@ alle Tiere des Bestandes geschlachtet und die Stallungen gereinigt und desinfizi
 b.
 
 die verseuchten und verdächtigen Tiere geschlachtet worden sind und zwei
-serologische Untersuchungen aller übrigen Tiere ein negatives Resultat ergeben haben; die erste Untersuchung darf frühestens nach Ausmerzung des
+serologische Untersuchungen aller übrigen Tiere ein negatives Resultat
+ergeben haben; die erste Untersuchung darf frühestens nach Ausmerzung des
 letzten verdächtigen oder verseuchten Tieres und die zweite frühestens zwei
 Monate nach der ersten Untersuchung erfolgen.
 
-13. Abschnitt:198 Caprine Arthritis-Encephalitis
+13. Abschnitt:215 Caprine Arthritis-Encephalitis
 Art. 200
 
 Diagnose
@@ -5749,7 +5922,7 @@ Arthritis-Encephalitis (CAE) liegt vor, wenn die serologische Untersuchung einen
 
 2 Die Inkubationszeit beträgt zwei Jahre.
 
-Art. 201199
+Art. 201216
 
 Amtliche Anerkennung und Überwachung
 
@@ -5762,14 +5935,14 @@ Sperre entzogen.
 
 Kantonstierarzt zu melden.
 
-198
+215
 
 Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
-199 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+216 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
 
-79
+81
 
 916.401
 Art. 201a
@@ -5797,7 +5970,7 @@ b.
 das verdächtige Tier unverzüglich ausgemerzt wurde und sechs Monate
 danach eine Untersuchung aller Tiere einen negativen Befund ergeben hat.
 
-Art. 202200
+Art. 202217
 
 Seuchenfall
 
@@ -5823,13 +5996,11 @@ a.
 
 alle Tiere des Bestandes ausgemerzt und die Stallungen gereinigt und desinfiziert worden sind; oder
 
-b.201 drei im Abstand von mindestens sechs Monaten vorgenommene serologische
-Untersuchungen einen negativen Befund ergeben haben; die erste
-Untersuchung darf erst sechs Monate nach Ausmerzung der verseuchten und
-verdächtigen Tiere sowie ihrer Nachkommen und nach Abschluss der Reinigung und Desinfektion erfolgen.
+b.218 drei im Abstand von mindestens sechs Monaten vorgenommene serologische
+Untersuchungen einen negativen Befund ergeben haben; die erste Untersuchung darf erst sechs Monate nach Ausmerzung der verseuchten und verdächtigen Tiere sowie ihrer Nachkommen und nach Abschluss der Reinigung und Desinfektion erfolgen.
 3 Der Kantonstierarzt kann die Sperre nach sechs Monaten aufheben, wenn:
 
-200
+217
 
 a.
 
@@ -5846,14 +6017,14 @@ einen negativen Befund ergeben hat.
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
-201 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+218 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
 
-80
+82
 
 Tierseuchenverordnung
 
-Art. 203202
+Art. 203219
 
 916.401
 
@@ -5914,7 +6085,7 @@ einfache Sperre 1. Grades über den seuchen- oder ansteckungsverdächtigen Besta
 an.
 2 Im Seuchenfall ordnet der Kantonstierarzt an:
 
-202
+219
 
 a.
 
@@ -5927,7 +6098,7 @@ die epidemiologische Abklärung;
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-81
+83
 
 916.401
 
@@ -6004,7 +6175,7 @@ Bei Seuchen- oder Ansteckungsverdacht auf Brucellose der Schweine ordnet der
 Kantonstierarzt bis zur Widerlegung des Verdachts die einfache Sperre 1. Grades
 über den betroffenen Bestand an.
 
-82
+84
 
 Tierseuchenverordnung
 
@@ -6031,7 +6202,7 @@ Tiere vor dem Abgang des Fruchtwassers abgesondert werden;
 c.
 
 alle Nachgeburten und abortierten Föten bakteriologisch untersucht und als
-tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP203 entsorgt
+tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP220 entsorgt
 werden;
 
 d.
@@ -6063,22 +6234,21 @@ Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Leptospirosen bei
 Rindern und Schweinen.
+
+220
+
+SR 916.441.22
+
+85
+
+916.401
 Art. 214
+
+Landwirtschaft
 
 Meldepflicht und erste Massnahmen
 
 1 Jeder Tierarzt ist verpflichtet, Verdacht auf Leptospirose abzuklären.
-
-203
-
-SR 916.441.22
-
-83
-
-916.401
-
-Landwirtschaft
-
 2 Das Untersuchungslaboratorium meldet serologisch oder bakteriologisch positive
 
 Befunde (Ausnahme: Serovar hardjö) dem Kantonstierarzt.
@@ -6114,7 +6284,7 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b des Gesetzes werden nicht
 entschädigt.
 
-3. Abschnitt:204 …
+3. Abschnitt:221 …
 Art. 217–221
 
 4. Abschnitt: Salmonellosen
@@ -6131,21 +6301,21 @@ Meldepflicht
 1 Der Kantonstierarzt meldet den Ausbruch von Salmonellose bei Kühen, Ziegen
 
 oder Milchschafen dem Kantonsarzt und dem Kantonschemiker.
-2 Der Halter von Kühen, Ziegen oder Milchschafen muss seinem Tierarzt melden,
+221
 
-wenn festgestellt wird, dass er oder das Personal, das den Tierbestand betreut, Salmonellen ausscheidet.
-204
-
-84
+86
 
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009
 (AS 2009 581).
 
 Tierseuchenverordnung
 
-Art. 224
-
 916.401
+
+2 Der Halter von Kühen, Ziegen oder Milchschafen muss seinem Tierarzt melden,
+
+wenn festgestellt wird, dass er oder das Personal, das den Tierbestand betreut, Salmonellen ausscheidet.
+Art. 224
 
 Seuchenfall
 
@@ -6175,7 +6345,7 @@ gekocht wird, falls sie als Tierfutter verwertet wird.
 
 2 Der Tierhalter darf nur klinisch gesunde Tiere zur Schlachtung abgeben. Er benö-
 
-tigt hierzu die Bewilligung des amtlichen Tierarztes. Dieser bringt auf dem Begleitdokument den Vermerk «Salmonellose, zur direkten Schlachtung in …» an.205
+tigt hierzu die Bewilligung des amtlichen Tierarztes. Dieser bringt auf dem Begleitdokument den Vermerk «Salmonellose, zur direkten Schlachtung in …» an.222
 3 Erkranken andere Tiere als Klauentiere an Salmonellose, so müssen Massnahmen
 
 nach den Absätzen 1 und 2 getroffen werden, soweit sie geeignet sind, eine Gefährdung des Menschen oder eine Weiterverbreitung der Seuche zu verhindern.
@@ -6198,7 +6368,18 @@ Prophylaktische Massnahmen des Tierhalters
 Die Halter von Klauentieren und Geflügel treffen hygienische Massnahmen zur
 Verhinderung von Salmonelleninfektionen. Sie sorgen insbesondere für die Reinigung und Desinfektion der Stallungen und Geräte vor jeder Wiederbesetzung sowie
 für die Bekämpfung von Schädlingen.
+
+222
+
+Fassung des Satzes gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+
+87
+
+916.401
 Art. 226
+
+Landwirtschaft
 
 Überwachung der Futtermittel
 
@@ -6208,17 +6389,6 @@ keine Salmonellen verschleppt werden.
 2 Sie untersuchen die Futtermittel stichprobenweise auf Salmonellen und entkeimen
 
 verseuchte Futtermittel.
-205
-
-Fassung des Satzes gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-
-85
-
-916.401
-
-Landwirtschaft
-
 3 Die Kantone sorgen auf Kosten der Betriebe dafür, dass:
 
 a.
@@ -6236,7 +6406,7 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d des Gesetzes werden
 nicht entschädigt.
 
-5. Abschnitt:206 …
+5. Abschnitt:223 …
 Art. 228 und 229
 
 6. Abschnitt: Dasselkrankheit
@@ -6262,18 +6432,9 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und c des Gesetzes werden nicht
 entschädigt.
 
-7. Abschnitt: Brucellose der Widder
-Art. 233
+223
 
-Geltungsbereich und Diagnose
-
-1 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der
-
-Widder infolge von Infektionen mit Brucella ovis.
-
-206
-
-86
+88
 
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009
 (AS 2009 581).
@@ -6282,6 +6443,14 @@ Tierseuchenverordnung
 
 916.401
 
+7. Abschnitt: Brucellose der Widder
+Art. 233
+
+Geltungsbereich und Diagnose
+
+1 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der
+
+Widder infolge von Infektionen mit Brucella ovis.
 2 Brucellose der Widder liegt vor, wenn die serologische Untersuchung einen positi-
 
 ven Befund ergeben hat oder im Untersuchungsmaterial Brucella ovis nachgewiesen
@@ -6321,10 +6490,21 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und c des Gesetzes werden
 nicht entschädigt.
 
-8. Abschnitt:207 …
+8. Abschnitt:224 …
 Art. 237–239
 
-8a. Abschnitt:208 Blauzungenkrankheit (Bluetongue)
+224
+
+Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009
+(AS 2009 581).
+
+89
+
+916.401
+
+Landwirtschaft
+
+8a. Abschnitt:225 Blauzungenkrankheit (Bluetongue)
 Art. 239a
 
 Allgemeines
@@ -6335,20 +6515,7 @@ und Kameliden.
 2 Die Blauzungenkrankheit liegt vor, wenn in einem Bestand mit empfänglichen
 
 Tieren bei mindestens einem Tier ein Bluetongue-Virus nachgewiesen wurde.
-
-207
-
-Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009
-(AS 2009 581).
-208 Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
-
-87
-
-916.401
 Art. 239b
-
-Landwirtschaft
 
 Überwachung
 
@@ -6398,6 +6565,10 @@ Massnahmen zur Verminderung des Mückenbefalls.
 
 2 Er hebt die Sperrmassnahmen auf, wenn alle empfänglichen Tiere des Bestandes:
 
+225
+
+90
+
 a.
 
 zweimal im Abstand von mindestens 60 Tagen serologisch untersucht wurden und keine neue Ansteckung festgestellt wurde; oder
@@ -6406,7 +6577,14 @@ b.
 
 mindestens 60 Tage vorher gegen Blauzungenkrankheit geimpft wurden.
 
+Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+Tierseuchenverordnung
+
 Art. 239e
+
+916.401
 
 Bluetongue-Zone
 
@@ -6423,14 +6601,7 @@ zwei Jahren bei empfänglichen Tieren keine Bluetongue-Viren festgestellt wurden
 
 deren Samen, Eizellen und Embryonen aus der Bluetongue-Zone verbracht werden
 dürfen.
-
-88
-
-Tierseuchenverordnung
-
 Art. 239f
-
-916.401
 
 Vektorfreie Perioden und Gebiete
 
@@ -6447,8 +6618,7 @@ Art. 239g
 Impfungen
 
 Das Bundesamt kann nach Anhören der Kantone für empfängliche Tiere Impfungen
-gegen Bluetongue-Viren vorschreiben. Es bestimmt in einer Verordnung die
-Gebiete, in denen eine Impfung vorgeschrieben ist, sowie Art und Einsatz der Impfstoffe.
+gegen Bluetongue-Viren vorschreiben. Es bestimmt in einer Verordnung die Gebiete, in denen eine Impfung vorgeschrieben ist, sowie Art und Einsatz der Impfstoffe.
 Art. 239h
 
 Entschädigung
@@ -6469,7 +6639,13 @@ Pferdemetritis bei Pferden und Eseln infolge von Infektionen mit Taylorella equi
 Pferdemetritis (CEM) liegt vor, wenn im Untersuchungsmaterial
 Taylorella equigenitalis bakteriologisch nachgewiesen wurde. Das Bundesamt kann
 weitere Untersuchungsmethoden zulassen.
+
+91
+
+916.401
 Art. 241
+
+Landwirtschaft
 
 Meldepflicht
 
@@ -6495,11 +6671,6 @@ c.
 Tiere, die aus dem Ausland eingeführt, im Ausland gedeckt oder zum
 Decken verwendet wurden, vor dem Decken in der Schweiz bakteriologisch
 auf CEM untersuchen lassen.
-89
-
-916.401
-
-Landwirtschaft
 
 2 Die Halter von Zuchthengsten müssen diese jährlich zwischen dem 1. Januar und
 
@@ -6552,6 +6723,13 @@ Abständen von einer Woche entnommen wurden, keine Erreger nachgewiesen werden.
 
 nächsten Deckperiode durch eine weitere bakteriologische Untersuchung bestätigt
 werden.
+
+92
+
+Tierseuchenverordnung
+
+916.401
+
 4 Wer ein verseuchtes oder verdächtiges Tier veräussert, muss den Erwerber über
 
 den Gesundheitszustand des Tieres informieren und dem Kantonstierarzt den Erwerber melden.
@@ -6561,21 +6739,15 @@ Entschädigung
 
 Tierverluste wegen CEM werden nicht entschädigt.
 
-90
-
-Tierseuchenverordnung
-
-916.401
-
 10. Abschnitt:
 Lungenentzündungen der Schweine: Enzootische Pneumonie und
 Actinobacillose
-Art. 245209
+Art. 245226
 
 Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch Mycoplasma hyopneumoniae (Enzootische Pneumonie) und Actinobacillus pleuropneumoniae (Actinobacillose) verursachten Lungenentzündungen der Schweine.
-Art. 245a210
+Art. 245a227
 
 Diagnose
 
@@ -6588,7 +6760,7 @@ oder der makroskopische Lungenbefund für eine EP sprechen; oder
 
 b.
 
-drei der vier folgenden Kriterien für eine EP sprechen: die klinischen Symptome, der makroskopische Lungenbefund, die serologischen Untersuchungen oder die epidemiologischen Abklärungen.211
+drei der vier folgenden Kriterien für eine EP sprechen: die klinischen Symptome, der makroskopische Lungenbefund, die serologischen Untersuchungen oder die epidemiologischen Abklärungen.228
 
 2 Actinobacillose (APP) liegt vor, wenn:
 
@@ -6600,12 +6772,29 @@ b.
 
 in Beständen, die im Zusammenhang mit klinischen Fällen nach Buchstabe a
 als ursächliche Infektionsquelle identifiziert wurden, die serologische Untersuchung einen positiven Befund ergeben hat oder der Erreger nachgewiesen
-wurde.212
+wurde.229
 
 3 Die Interpretation der Befunde richtet sich nach den vom Bundesamt erlassenen
 
 Vorschriften technischer Art über die Entnahme und Untersuchung von Proben.
-Art. 245b213
+
+226
+227
+228
+
+Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+229 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+
+93
+
+916.401
+Art. 245b230
+
+Landwirtschaft
 
 Amtliche Anerkennung
 
@@ -6613,8 +6802,7 @@ Ein Bestand wird als frei von EP und APP anerkannt, wenn:
 a.
 
 der Bestand nach den Bestimmungen dieser Verordnung oder bereits im
-Rahmen eines früheren Bekämpfungsprogramms des Kantons oder des
-Beratungs- und Gesundheitsdienstes in der Schweinehaltung untersucht und
+Rahmen eines früheren Bekämpfungsprogramms des Kantons oder des Beratungs- und Gesundheitsdienstes in der Schweinehaltung untersucht und
 saniert wurde; oder
 
 b.
@@ -6622,24 +6810,7 @@ b.
 die im Verdachts- oder Seuchenfall angeordneten Massnahmen mit Erfolg
 durchgeführt wurden.
 
-209
-210
-211
-
-Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-212 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-213 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-
-91
-
-916.401
-Art. 245c214
-
-Landwirtschaft
+Art. 245c231
 
 Meldepflicht und Überwachung
 
@@ -6648,14 +6819,14 @@ Meldepflicht und Überwachung
 auf EP oder APP.
 2 Die Beratungs- und Gesundheitsdienste, die in der Schweinehaltung tätig sind,
 
-melden dem zuständigen Kantonstierarzt jeden Verdacht auf EP und APP.215
+melden dem zuständigen Kantonstierarzt jeden Verdacht auf EP und APP.232
 3 Die Schweinebestände werden überwacht, indem die Tiere bei der Fleischunter-
 
 suchung auf verdächtige Lungenläsionen untersucht werden. Von den verdächtigen
 Organen ist eine Probe zur Sicherung der Diagnose zu entnehmen.
-4 …216
+4 …233
 
-Art. 245d217
+Art. 245d234
 
 EP-Verdachtsfall
 
@@ -6670,7 +6841,7 @@ b.
 bei der Fleischuntersuchung oder der Sektion verdächtige Lungenläsionen
 festgestellt werden;
 
-c.218 der Erregernachweis für eine EP spricht;
+c.235 der Erregernachweis für eine EP spricht;
 d.
 
 die serologische Untersuchung ein positives Resultat ergeben hat; oder
@@ -6684,24 +6855,35 @@ epidemiologische Abklärungen auf eine Verseuchung hindeuten.
 einfache Sperre 1. Grades über den betroffenen Bestand an. Gehört dieser Bestand
 einer Organisation an, die Tiere regelmässig unter ihren Beständen austauscht, sind
 alle Bestände dieser Organisation zu sperren.
+
+230
+231
+232
+
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+233 Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 5217).
+234 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+235 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+
+94
+
+Tierseuchenverordnung
+
+916.401
+
 3 Der Verdacht auf EP gilt als widerlegt, wenn in weiteren Abklärungen die Krite-
 
-rien nach Artikel 245a Absatz 1 nicht erfüllt werden.219
-Art. 245e220
+rien nach Artikel 245a Absatz 1 nicht erfüllt werden.236
+Art. 245e237
 
 APP-Verdachtsfall
 
 1 Verdacht auf APP liegt vor, wenn:
-
-214
-215
-216
-217
-218
-219
-220
-
-92
 
 a.
 
@@ -6711,23 +6893,7 @@ b.
 
 bei der Fleischuntersuchung oder bei der Sektion verdächtige Lungenläsionen festgestellt werden; oder
 
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 5217).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-
-Tierseuchenverordnung
-
-916.401
-
-c.221 epidemiologische Abklärungen auf eine Verseuchung hindeuten.
+c.238 epidemiologische Abklärungen auf eine Verseuchung hindeuten.
 2 Im Verdachtsfall ordnet der Kantonstierarzt bis zur Widerlegung des Verdachts die
 
 einfache Sperre 1. Grades über den betroffenen Bestand an. Gehört dieser Bestand
@@ -6736,7 +6902,7 @@ alle Bestände dieser Organisation zu sperren.
 3 Der Verdacht auf APP gilt als widerlegt, wenn kein Erreger nachgewiesen werden
 
 konnte oder die serologische Untersuchung einen negativen Befund ergeben hat.
-Art. 245f222
+Art. 245f239
 
 EP-Seuchenfall
 
@@ -6755,33 +6921,23 @@ werden;
 b.
 
 dass in Masttierhaltungen die Stallungen des verseuchten Bestandes gereinigt und desinfiziert werden, sobald die Tiere aus den Stallungen entfernt
-worden sind.223
+worden sind.240
 
 2 Er kann zusätzlich anordnen, dass Tiere aus Masttierhaltungen, Zuchttierhaltungen
 
 und geschlossenen Zuchtmasttierhaltungen in Absonderungsstallungen verbracht
-werden, die vom Kantonstierarzt des Standortskantons anerkannt sind.224
-3 Besteht eine akute Gefährdung benachbarter Bestände, kann der Kantonstierarzt
+werden, die vom Kantonstierarzt des Standortskantons anerkannt sind.241
 
-die umgehende Schlachtung aller Tiere des verseuchten Bestandes sowie die Reinigung und Desinfektion der Stallungen anordnen. Er kann die umgehende Schlachtung oder die Massnahmen nach den Absätzen 1 und 2 auch auf die ansteckungsgefährdeten Bestände ausdehnen.
-4 Nach Aufhebung der Sperrmassnahmen unterliegt der Bestand der Überwachung
+236
+237
+238
+239
+240
+241
 
-nach Artikel 245c Absatz 3.
-Art. 245g225
-
-APP-Seuchenfall
-
-1 Der
-
-Kantonstierarzt verhängt bei Feststellung von APP die einfache Sperre
-1. Grades über den verseuchten Bestand und ordnet an, dass:
-
-221
-222
-223
-224
-225
-
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
@@ -6789,14 +6945,27 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
 
-93
+95
 
 916.401
 
 Landwirtschaft
 
+3 Besteht eine akute Gefährdung benachbarter Bestände, kann der Kantonstierarzt
+
+die umgehende Schlachtung aller Tiere des verseuchten Bestandes sowie die Reinigung und Desinfektion der Stallungen anordnen. Er kann die umgehende Schlachtung oder die Massnahmen nach den Absätzen 1 und 2 auch auf die ansteckungsgefährdeten Bestände ausdehnen.
+4 Nach Aufhebung der Sperrmassnahmen unterliegt der Bestand der Überwachung
+
+nach Artikel 245c Absatz 3.
+Art. 245g242
+
+APP-Seuchenfall
+
+1 Der
+
+Kantonstierarzt verhängt bei Feststellung von APP die einfache Sperre
+1. Grades über den verseuchten Bestand und ordnet an, dass:
 a.
 
 in Zuchttierhaltungen alle Tiere des verseuchten Bestandes geschlachtet und
@@ -6808,60 +6977,54 @@ in geschlossenen Zuchtmasttierhaltungen und Besamungsstationen Massnahmen zur Ve
 
 c.
 
-in Masttierhaltungen Vorsichtsmassnahmen zur Verhinderung der Verschleppung der Infektion während der Mast getroffen werden und die Stallungen anschliessend gereinigt und desinfiziert werden.226
+in Masttierhaltungen Vorsichtsmassnahmen zur Verhinderung der Verschleppung der Infektion während der Mast getroffen werden und die Stallungen anschliessend gereinigt und desinfiziert werden.243
 
 2 Nach Aufhebung der Sperrmassnahmen unterliegt der Bestand der Überwachung
 
-nach Artikel 245c Absatz 3.227
-Art. 245h228
+nach Artikel 245c Absatz 3.244
+Art. 245h245
 
 Tierverkehr
 
 In Bestände, die als EP/APP-frei anerkannt sind, dürfen nur Schweine eingestellt
 werden, die ebenfalls aus solchen Beständen stammen.
-Art. 245i229
+Art. 245i246
 
 Impfungen
 
 Impfungen gegen EP und APP sind verboten.
-Art. 246–247230
-Art. 248231
+
+242
+243
+
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+244 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+245 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+246 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+
+96
+
+Tierseuchenverordnung
+
+916.401
+
+Art. 246–247247
+Art. 248248
 
 Mitwirkung von Beratungs- und Gesundheitsdiensten
 
 Die Kantone können Beratungs- und Gesundheitsdienste, die in der Schweinehaltung tätig sind, zur Mitarbeit bei der Durchführung von Sanierungsmassnahmen und
 der Überwachung der anerkannt EP/APP-freien Bestände heranziehen.
-Art. 249232
+Art. 249249
 
 Entschädigung
 
 Tierverluste wegen EP und APP werden grundsätzlich nicht entschädigt. Tritt in
 einem anerkannt EP/APP-freien Bestand EP oder APP auf, werden Tierverluste nach
 Artikel 32 Absatz 1 Buchstabe c des Gesetzes entschädigt.
-
-226
-227
-228
-229
-230
-231
-232
-
-94
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Aufgehoben durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
-
-Tierseuchenverordnung
-
-916.401
 
 11. Abschnitt: Chlamydiose der Vögel
 Art. 250
@@ -6870,7 +7033,7 @@ Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Chlamydiose bei
 Vögeln (Psittacose-Ornithose).
-Art. 251233
+Art. 251250
 
 Überwachung
 
@@ -6891,6 +7054,12 @@ Seuchenfall
 
 Kantonstierarzt ordnet bei Feststellung von Chlamydiose im verseuchten
 Bestand an:
+
+247
+248
+249
+250
+
 a.
 
 die einfache Sperre 2. Grades;
@@ -6898,6 +7067,18 @@ die einfache Sperre 2. Grades;
 b.
 
 die Kennzeichnung mittels Fussringen und die Registrierung aller Psittaciden;
+
+Aufgehoben durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+
+97
+
+916.401
+
+Landwirtschaft
 
 c.
 
@@ -6930,18 +7111,7 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b des Gesetzes werden nicht
 entschädigt.
 
-233
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-
-95
-
-916.401
-
-Landwirtschaft
-
-12. Abschnitt:234 Salmonella-Infektion des Geflügels und der Schweine
+12. Abschnitt:251 Salmonella-Infektion des Geflügels und der Schweine
 Art. 255
 
 Geltungsbereich und Diagnose
@@ -6958,8 +7128,8 @@ b.
 
 Legehennen zur Produktion von Konsumeiern (Legehennen);
 
-c.235 Masttiere zur Produktion von Poulet- oder Trutenfleisch (Masttiere);
-d.236 Zucht- und Mastschweine.
+c.252 Masttiere zur Produktion von Poulet- oder Trutenfleisch (Masttiere);
+d.253 Zucht- und Mastschweine.
 2 Eine Salmonella-Infektion liegt vor, wenn der Erreger bei Geflügel, in Eiern oder
 
 in Schlachttierkörpern von Geflügel oder Schweinen nachgewiesen wurde.
@@ -6974,6 +7144,19 @@ Meldepflicht
 1 Die Laboratorien teilen die Ergebnisse der Untersuchungen nach Artikel 257 dem
 
 Kantonstierarzt mit.
+251
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5217).
+252 In Kraft seit 1. Jan. 2008.
+253 Noch nicht in Kraft gesetzt.
+
+98
+
+Tierseuchenverordnung
+
+916.401
+
 2 Der
 
 Kantonstierarzt meldet verseuchte oder verdächtige Legehennenbestände
@@ -6997,22 +7180,7 @@ b.
 
 von Legehennen alle 15 Wochen während der Legezeit, erstmals in der vierundzwanzigsten Lebenswoche;
 
-c.237 von Masttieren frühestens drei Wochen vor der Schlachtung.
-
-234
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5217).
-235 In Kraft seit 1. Jan. 2008.
-236 Noch nicht in Kraft gesetzt.
-237 In Kraft seit 1. Jan. 2008.
-
-96
-
-Tierseuchenverordnung
-
-916.401
-
+c.254 von Masttieren frühestens drei Wochen vor der Schlachtung.
 3 Der amtliche Tierarzt nimmt Proben:
 
 a.
@@ -7030,14 +7198,14 @@ b.
 von Legehennen:
 1. im Alter von 15–20 Wochen, in jedem Fall zwei Wochen vor dem
 Wechsel in den Legestall,
-2. frühestens neun Wochen vor der Schlachtung.
+2.255 frühestens neun Wochen vor Ende der Legezeit.
 
 4 Brütereien
 
 mit mehr als 1000 Eierplätzen müssen von jedem Schlupf Proben
 nehmen und diese untersuchen lassen.
 
-5 Zucht- und Mastschweine werden bei der Schlachtung stichprobenweise auf Salmonella-Infektionen untersucht.238
+5 Zucht- und Mastschweine werden bei der Schlachtung stichprobenweise auf Salmonella-Infektionen untersucht.256
 
 Art. 258
 
@@ -7049,6 +7217,21 @@ sucht werden.
 2 Das Bundesamt erlässt für die Entnahme von Proben und deren Untersuchung
 
 Vorschriften technischer Art.
+
+254
+255
+
+In Kraft seit 1. Jan. 2008.
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+256 Noch nicht in Kraft gesetzt.
+
+99
+
+916.401
+
+Landwirtschaft
+
 3 Die Laborbefunde müssen durch die Brütereien, die Geflügelhaltungen sowie die
 
 Betriebe, in denen Schweine geschlachtet werden, während 24 Monaten aufbewahrt
@@ -7058,8 +7241,6 @@ Art. 259
 Verdachtsfall
 
 1 Es besteht der Verdacht, dass ein Bestand verseucht ist, wenn:
-
-238
 
 a.
 
@@ -7075,14 +7256,6 @@ c.
 
 die Abklärungen darauf hindeuten, dass Menschen infolge des Konsums von
 Eiern oder Fleisch aus dem betreffenden Bestand erkrankt sind.
-
-Noch nicht in Kraft gesetzt.
-
-97
-
-916.401
-
-Landwirtschaft
 
 2 Der
 
@@ -7102,7 +7275,7 @@ der verseuchte Bestand geschlachtet oder getötet wird;
 b.
 
 die Eier nicht mehr zu Brutzwecken verwendet werden und sie entweder als
-tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP239 zu entsorgen oder vor ihrem Inverkehrbringen zu Speisezwecken einer Behandlung
+tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP257 zu entsorgen oder vor ihrem Inverkehrbringen zu Speisezwecken einer Behandlung
 zur Tilgung der Salmonellen zu unterziehen sind;
 
 c.
@@ -7121,7 +7294,18 @@ bakteriologische Untersuchung überprüft worden sind.
 3 Er ordnet an, dass nachweislich durch Salmonellen kontaminiertes Frischfleisch
 
 von Schweinen vor dem Inverkehrbringen einer Behandlung zur Tilgung der Salmonellen unterzogen wird.
+
+257
+
+100
+
+SR 916.441.22
+
+Tierseuchenverordnung
+
 Art. 261
+
+916.401
 
 Entschädigung
 
@@ -7147,17 +7331,7 @@ das ILT-Virus (Herpesvirus) nachgewiesen wurde.
 
 3 Die Inkubationszeit beträgt 21 Tage.
 
-239
-
-98
-
-SR 916.441.22
-
-Tierseuchenverordnung
-
 Art. 263
-
-916.401
 
 Verdachtsfall
 
@@ -7198,7 +7372,13 @@ Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Myxomatose der
 Wild- und Hauskaninchen.
+
+101
+
+916.401
 Art. 267
+
+Landwirtschaft
 
 Seuchenfall
 
@@ -7236,11 +7416,6 @@ c.
 
 Falls die Myxomatose bei Wildkaninchen auftritt, ordnet der Kanton die zur
 Reduktion der Bestände notwendigen Massnahmen an.
-99
-
-916.401
-
-Landwirtschaft
 
 3 Die Sperrmassnahmen dürfen frühestens 30 Tage nach dem letzten Seuchenfall
 
@@ -7252,18 +7427,33 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstabe a des Gesetzes werden nicht entschädigt.
 
 15. Abschnitt: Faulbrut der Bienen
-Art. 269
+Art. 269258
 
 Diagnose
 
-Faulbrut der Bienen liegt vor, wenn in der erkrankten Brut Bacillus larvae nachgewiesen wurde.
-Art. 270
+Faulbrut der Bienen liegt vor, wenn in der erkrankten Brut Paenibacillus larvae
+nachgewiesen wurde.
+Art. 270259
 
 Verdachtsfall
 
 Besteht Verdacht auf Faulbrut der Bienen, hat der Bieneninspektor Probematerial
-zur Untersuchung auf Bacillus larvae an ein Untersuchungslaboratorium einzusenden.
+zur Untersuchung auf Paenibacillus larvae an ein Untersuchungslaboratorium einzusenden.
+
+258
+
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+259 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+
+102
+
+Tierseuchenverordnung
+
 Art. 271
+
+916.401
 
 Seuchenfall
 
@@ -7274,15 +7464,12 @@ a.
 
 sämtliche Völker vom Bieneninspektor unverzüglich untersucht werden;
 
-b.240 alle Völker und deren Waben oder die erkrankten und verdächtigen Völker
+b.260 alle Völker und deren Waben oder die erkrankten und verdächtigen Völker
 innert zehn Tagen nach den Anweisungen des Bieneninspektors vernichtet
 werden;
-c.241 Honig nicht zu Fütterungszwecken verwendet oder verkauft wird;
-d.
-
-alte Waben, Wachs und Honig nach den Weisungen des Bieneninspektors
+c.261 Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
+d.262 alte Waben, Wachs und Honig nach den Anweisungen des Bieneninspektors
 verwertet werden;
-
 e.
 
 die Bienenkasten und Geräte gereinigt und desinfiziert werden.
@@ -7290,23 +7477,8 @@ die Bienenkasten und Geräte gereinigt und desinfiziert werden.
 1bis Er legt nach Rücksprache mit dem zuständigen Bieneninspektor ein Sperrgebiet
 
 fest, das in der Regel ein Gebiet im Umkreis von 2 km vom verseuchten Stand
-erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.242
-240
-
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-241 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-242 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-
-100
-
-Tierseuchenverordnung
-
-916.401
-
-2 Im Sperrgebiet gilt:243
+erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.263
+2 Im Sperrgebiet gilt:264
 
 a.
 
@@ -7328,11 +7500,33 @@ des Sperrgebietes auf Faulbrut der Bienen durch.
 
 a.
 
+260
+261
+262
+263
+264
+
 30 Tage nach der Vernichtung aller Bienenvölker und Waben des verseuchten Standes, sofern die Bienenkasten und Geräte gereinigt und desinfiziert
 worden sind, und die Kontrollen im Sperrgebiet keinen neuen Verdacht
 erbracht haben;
 
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 581).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 581).
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 581).
+
+103
+
+916.401
 b.
+
+Landwirtschaft
 
 60 Tage nach der Vernichtung der erkrankten und verdächtigen Völker,
 sofern weder die Nachkontrolle des befallenen Standes noch die Kontrollen
@@ -7340,7 +7534,15 @@ im Sperrgebiet einen neuen Verdacht erbracht haben.
 
 4 Die Bienenstände im ehemaligen Sperrgebiet müssen im folgenden Frühjahr nach
 
-den Anweisungen des Bieneninspektors nachkontrolliert werden.244
+den Anweisungen des Bieneninspektors nachkontrolliert werden.265
+Art. 271a266
+
+Vorschriften zur Bekämpfung der Faulbrut
+
+Das Bundesamt kann im Einvernehmen mit dem Zentrum für Bienenforschung
+Vorschriften technischer Art zur Bekämpfung der Faulbrut der Bienen erlassen, die
+insbesondere die Massnahmen zur Verhinderung der Seuchenverschleppung, die
+diagnostischen Untersuchungen, die Reinigung und Desinfektion sowie die Nachkontrollen regeln.
 Art. 272
 
 Entschädigung
@@ -7348,7 +7550,7 @@ Entschädigung
 Tierverluste nach Artikel 32 Absatz 1 Buchstabe a des Gesetzes werden nicht entschädigt.
 
 16. Abschnitt: Sauerbrut der Bienen
-Art. 273245
+Art. 273267
 
 Bekämpfung
 
@@ -7369,25 +7571,7 @@ alle Völker und deren Waben oder die erkrankten und verdächtigen Völker
 innert zehn Tagen nach den Anweisungen des Bieneninspektors vernichtet
 werden;
 
-243
-
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-244 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-245 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 581).
-
-101
-
-916.401
-
-Landwirtschaft
-
-d.
-
-Honig nicht zu Fütterungszwecken verwendet oder verkauft wird;
-
+d.268 Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
 e.
 
 die Bienenkasten und Geräte gereinigt und desinfiziert werden.
@@ -7395,7 +7579,24 @@ die Bienenkasten und Geräte gereinigt und desinfiziert werden.
 2 Er legt nach Rücksprache mit dem zuständigen Bieneninspektor ein Sperrgebiet
 
 fest, das in der Regel ein Gebiet im Umkreis von 1 km vom verseuchten Stand
-erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.
+erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berück265
+
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 581).
+266 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+267 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 581).
+268 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+
+104
+
+Tierseuchenverordnung
+
+916.401
+
+sichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.
 3 Im Sperrgebiet gilt:
 
 a.
@@ -7432,12 +7633,31 @@ im Sperrgebiet einen neuen Verdacht erbracht haben.
 7 Die Bienenstände im ehemaligen Sperrgebiet müssen im folgenden Frühjahr nach
 
 den Anweisungen des Bieneninspektors nachkontrolliert werden.
+Art. 273a269
+
+Vorschriften zur Bekämpfung der Sauerbrut
+
+Das Bundesamt kann im Einvernehmen mit dem Zentrum für Bienenforschung
+Vorschriften technischer Art zur Bekämpfung der Sauerbrut der Bienen erlassen, die
+insbesondere die Massnahmen zur Verhinderung der Seuchenverschleppung, die
+diagnostischen Untersuchungen, die Reinigung und Desinfektion sowie die Nachkontrollen regeln.
 Art. 274
 
 Entschädigung
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b des Gesetzes werden nicht
 entschädigt.
+
+269
+
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4255).
+
+105
+
+916.401
+
+Landwirtschaft
 
 5. Kapitel: Fischseuchen
 1. Abschnitt: Gemeinsame Bestimmungen
@@ -7446,21 +7666,11 @@ Art. 275
 Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten für alle Fische mit Ausnahme der Zierfische. Sie gelten sinngemäss auch für die Süsswasserkrebse.
-
-102
-
-Tierseuchenverordnung
-
 Art. 276
-
-916.401
 
 Fischhaltungsbetriebe
 
-1 Wer Fische in einer Anlage hält, deren Abwasser in ein öffentliches oder privates
-
-Gewässer fliesst, hat dies der für die Fischereiaufsicht zuständigen kantonalen Stelle
-zu melden.
+1 …270
 2 Wer lebende Fische, Fischeier oder Fischsamen kauft, verkauft oder in andere
 
 Gewässer oder Anlagen einsetzt, hat eine Bestandeskontrolle zu führen über:
@@ -7476,11 +7686,11 @@ die festgestellte Mortalität.
 3 Die Bestandeskontrolle ist den Organen der Seuchenpolizei und der Fischereiauf-
 
 sicht auf Verlangen vorzuweisen. Die Aufzeichnungen sind drei Jahre über die letzte
-Eintragung hinaus aufzubewahren.246
+Eintragung hinaus aufzubewahren.271
 4 Werden lebende Fische, Fischeier oder Fischsamen in einen anderen Betrieb ver-
 
 bracht, so muss der Tierhalter ein Begleitdokument ausstellen und ein Doppel davon
-aufbewahren. Die Bestimmungen der Artikel 12 und 13 gelten sinngemäss.247
+aufbewahren. Die Bestimmungen der Artikel 12 und 13 gelten sinngemäss.272
 Art. 277
 
 Fischuntersuchungsstelle
@@ -7502,18 +7712,19 @@ Umwelt zusammen.
 2 Die Kantone sorgen für die Zusammenarbeit zwischen den Organen der Tier-
 
 seuchenpolizei und den für die Fischerei zuständigen kantonalen Stellen.
+270
 
-246
-
-Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+Aufgehoben durch Ziff. I der V vom 19. Aug. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 4255).
+271 Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
-247 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+272 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 
-103
+106
+
+Tierseuchenverordnung
 
 916.401
-
-Landwirtschaft
 
 2. Abschnitt:
 Infektiöse hämatopoietische Nekrose und Virale hämorrhagische
@@ -7550,7 +7761,7 @@ und deren Abgabe als Lebensmittel erlauben. Ausserdem ordnet er an, dass:
 a.
 
 tote Fische und Abfälle geschlachteter Fische als tierische Nebenprodukte
-der Kategorie 2 nach Artikel 5 VTNP248 entsorgt werden;
+der Kategorie 2 nach Artikel 5 VTNP273 entsorgt werden;
 
 b.
 
@@ -7578,7 +7789,7 @@ dies erlauben, gesperrt werden;
 
 c.
 
-tote und getötete Fische sowie die Abfälle der geschlachteten Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP249 entsorgt werden;
+tote und getötete Fische sowie die Abfälle der geschlachteten Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP274 entsorgt werden;
 
 d.
 
@@ -7587,17 +7798,17 @@ die Teiche sowie die Geräte gereinigt und desinfiziert werden.
 2 Er veranlasst die Untersuchung der benachbarten Fischanlagen desselben Wasser-
 
 einzugsgebietes auf Anzeichen von IHN oder VHS.
-248
-249
-
-104
+273
+274
 
 SR 916.441.22
 SR 916.441.22
 
-Tierseuchenverordnung
+107
 
 916.401
+
+Landwirtschaft
 
 3 Er hebt die Sperre auf, nachdem alle Fische ausgemerzt sind und die Reinigung
 
@@ -7654,12 +7865,13 @@ Diagnose
 
 Krebspest liegt vor, wenn Aphanomyces astaci nachgewiesen wurde.
 
-105
+108
 
-916.401
+Tierseuchenverordnung
+
 Art. 289
 
-Landwirtschaft
+916.401
 
 Bekämpfung
 
@@ -7676,7 +7888,7 @@ werden.
 b.
 
 Tote und getötete Krebse, die nicht als Lebensmittel verwertet werden, sind
-als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP250 zu entsorgen.
+als tierische Nebenprodukte der Kategorie 2 nach Artikel 5 VTNP275 zu entsorgen.
 
 3 Im übrigen ordnet der Kanton die zur Vermeidung einer Verschleppung des Erre-
 
@@ -7702,21 +7914,21 @@ abgeklärt werden.
 
 oder Ausrottung einer in den Artikeln 2–4 nicht aufgeführten und in der Schweiz
 zum ersten Mal diagnostizierten Seuche anordnen, wenn dafür ein gesundheitliches
-oder wirtschaftliches Bedürfnis besteht.251
+oder wirtschaftliches Bedürfnis besteht.276
 
-250
-251
-
-106
+275
+276
 
 SR 916.441.22
 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 
-Tierseuchenverordnung
+109
 
 916.401
 
-7. Kapitel:252 Spezielle Vorschriften für Zoonosen
+Landwirtschaft
+
+7. Kapitel:277 Spezielle Vorschriften für Zoonosen
 Art. 291a
 
 Überwachung von Zoonosen
@@ -7808,16 +8020,16 @@ Futtermittelproduktion.
 
 der Tierseuchen- und Lebensmittelgesetzgebung.
 
-252
+277
+
+110
 
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-107
+Tierseuchenverordnung
 
 916.401
-
-Landwirtschaft
 
 3 Das Bundesamt erlässt nach Anhören der Bundesämter für Gesundheit und für
 
@@ -7859,50 +8071,49 @@ amtes. Es überwacht die von den Kantonen getroffenen Massnahmen und ist befugt,
 ungenügende oder unzweckmässige Massnahmen abzuändern oder aufzuheben.
 2 Das Bundesamt kann die Aufsicht nach Programmen durchführen, die es mit dem
 
-Kantonstierarzt vereinbart.253
+Kantonstierarzt vereinbart.278
 3 Die zuständigen kantonalen Behörden können die Aufsichtsorgane des Bundes
 
-begleiten.254
-4 Das Bundesamt teilt das Ergebnis der Aufsicht dem Kantonstierarzt mit.255
+begleiten.279
+4 Das Bundesamt teilt das Ergebnis der Aufsicht dem Kantonstierarzt mit.280
 
-253
-254
-255
-
-108
+278
+279
+280
 
 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 
-Tierseuchenverordnung
-
-Art. 292a256
+111
 
 916.401
+Art. 292a281
+
+Landwirtschaft
 
 Amtstierärztliche Inspektionen in Betrieben mit Nutztierhaltung
 
 1 Die Inspektionsfrequenz der amtstierärztlichen Inspektionen richtet sich nach der
 
-Inspektionskoordinationsverordnung vom 14. November 2007257.
+Inspektionskoordinationsverordnung vom 14. November 2007282.
 2 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
 
-Norm ISO/IEC 17020258 «Allgemeine Kriterien für den Betrieb verschiedener
+Norm ISO/IEC 17020283 «Allgemeine Kriterien für den Betrieb verschiedener
 Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 1996259 akkreditiert sind.
+Bezeichnungsverordnung vom 17. Juni 1996284 akkreditiert sind.
 3 Das Bundesamt für Veterinärwesen erlässt zu den amtstierärztlichen Inspektionen
 in Betrieben mit Nutztierhaltung Vorschriften technischer Art.
 
 Art. 293
 
 Zusammenarbeit bei der Überwachung und Bekämpfung
-von Zoonosen260
+von Zoonosen285
 
 1 Bund und Kantone sorgen für die Zusammenarbeit zwischen den seuchen- und den
 
 sanitätspolizeilichen Organen sowie der Lebensmittelkontrolle zur Überwachung
-und Bekämpfung der Zoonosen.261
+und Bekämpfung der Zoonosen.286
 2 Sie arbeiten bei der Beschaffung von Daten und Informationen zur Überwachung
 
 der Gesundheit von Menschen und Tieren eng zusammen.
@@ -7928,13 +8139,15 @@ Mitwirkung von Behörden und Organisationen
 1 Die kantonalen Polizeibehörden, die Organe der milchwirtschaftlichen Inspektions-
 
 und Beratungsdienste, der Tiergesundheitsdienste nach Artikel 11a des Gesetzes und
-der Lebensmittelkontrolle sowie die für die Jagd und Fischerei zuständigen kanto256
-257
-258
+der Lebensmittelkontrolle sowie die für die Jagd und Fischerei zuständigen kanto281
+282
+283
 
-259
-260
-261
+284
+285
+286
+
+112
 
 Eingefügt durch Anhang Ziff. 1 der Inspektionskoordinationsverordnung vom
 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
@@ -7948,11 +8161,9 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
 
-109
+Tierseuchenverordnung
 
 916.401
-
-Landwirtschaft
 
 nalen Stellen haben die seuchenpolizeilichen Organe in ihrer amtlichen Tätigkeit zu
 unterstützen.
@@ -7985,37 +8196,37 @@ Vollzug im Inland
 
 a.
 
-…262
+…287
 
-b.263 Es bezeichnet die nationalen Referenzlaboratorien für die Überwachung der
+b.288 Es bezeichnet die nationalen Referenzlaboratorien für die Überwachung der
 Diagnostik von Tierseuchen und der Antibiotikaresistenz und anerkennt die
 Laboratorien, die Untersuchungen im Rahmen der Tierseuchenbekämpfung
 und zur Überwachung der Resistenzlage durchführen.
-c.264 Es erlässt Vorschriften technischer Art für die Entnahme von Proben, die
+c.289 Es erlässt Vorschriften technischer Art für die Entnahme von Proben, die
 Zulassung von Veterinärdiagnostika und die Untersuchungen zur Feststellung von Seuchen.
-cbis.265 Es erstellt zur Kontrolle des Tierverkehrs Musterdokumente und Anleitungen zuhanden der Kantone.
+cbis.290 Es erstellt zur Kontrolle des Tierverkehrs Musterdokumente und Anleitungen zuhanden der Kantone.
 d.
-
-262
 
 Es sorgt zusammen mit den Kantonen für die Aus- und Weiterbildung der
 Kantonstierärzte und der amtlichen Tierärzte.
 
+287
+
 Aufgehoben durch Ziff. I der V vom 12. Sept. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 4659).
-263 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-264 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+288 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+289 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
-265 Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+290 Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
 
-110
-
-Tierseuchenverordnung
+113
 
 916.401
 
-e.266 Es genehmigt die Bekämpfungsprogramme von Branchenorganisationen,
+Landwirtschaft
+
+e.291 Es genehmigt die Bekämpfungsprogramme von Branchenorganisationen,
 sofern sie den Zielen der Tierseuchenbekämpfung entsprechen. Die Genehmigung ist mit der Auflage zu verbinden, dass ihm die Ergebnisse regelmässig gemeldet werden.
 2 Das Bundesamt hat zudem die folgenden Befugnisse:
 
@@ -8040,7 +8251,7 @@ d.
 Es kann prophylaktische oder therapeutische Massnahmen für bestimmte
 Seuchen und Tiergattungen gebietsweise oder für einzelne Bestände vorschreiben;
 
-e.267 Es kann festlegen, welche Untersuchungsverfahren zur Überwachung und
+e.292 Es kann festlegen, welche Untersuchungsverfahren zur Überwachung und
 Bekämpfung der einzelnen Tierseuchen anzuwenden sind.
 Art. 298
 
@@ -8049,7 +8260,7 @@ Vollzug bei der Ein-, Durch- und Ausfuhr
 1 Das Bundesamt sorgt für die Seuchenbekämpfung an der Zoll- und an der Landes-
 
 grenze.
-2 Es kontrolliert Tiere und Waren nach der Verordnung vom 20. April 1988268 über
+2 Es kontrolliert Tiere und Waren nach der Verordnung vom 20. April 1988293 über
 
 die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten.
 3 Besteht
@@ -8064,28 +8275,28 @@ Vollzug in der Armee
 
 unverzüglich dem Bundesamt und den betroffenen Kantonen.
 
-266
+291
 
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5217).
-267 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+292 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
-268 [AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+293 [AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
 Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
 Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294, 2002 1411 4065 Ziff. III 2, 2003 1598,
 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007 1469
 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe heute: die V vom
 18. April 2007 (SR 916.443.10).
 
-111
+114
+
+Tierseuchenverordnung
 
 916.401
 
-Landwirtschaft
-
 2 Die übrigen tierseuchenpolizeilichen Massnahmen der Armee und der Anstalten
 
-der Militärverwaltung richten sich nach der Verordnung vom 25. Oktober 1955269
+der Militärverwaltung richten sich nach der Verordnung vom 25. Oktober 1955294
 über seuchenpolizeiliche Massnahmen der Armee.
 
 3. Kapitel: Kanton
@@ -8096,7 +8307,7 @@ Kantonstierarzt
 1 Der Kanton wählt einen Kantonstierarzt zum Leiter des kantonalen Veterinärdien-
 
 stes und regelt dessen Stellvertretung.
-2 …270
+2 …295
 
 Art. 301
 
@@ -8141,24 +8352,24 @@ h.
 
 Er sorgt für die technische Infrastruktur zur Seuchenbekämpfung;
 
-i.271 Er anerkennt Tierhaltungen, Besamungsstationen, Anlagen zur Entsorgung
+i.296 Er anerkennt Tierhaltungen, Besamungsstationen, Anlagen zur Entsorgung
 tierischer Nebenprodukte, Viehmärkte und ähnliche Einrichtungen, sofern
 zur Ausfuhr von Tieren und tierischen Produkten eine Anerkennung erforderlich ist. Das Bundesamt kann die Kriterien und Verfahren für die Anerkennung in Vorschriften technischer Art festlegen.
-269
-270
+294
+295
 
 SR 510.35
 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007
 (SR 916.402).
-271 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
+296 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4659).
 
-112
-
-Tierseuchenverordnung
+115
 
 916.401
+
+Landwirtschaft
 
 2 Die Kantone können dem Kantonstierarzt weitere Aufgaben zuweisen, die sein
 Tätigkeitsgebiet berühren.
@@ -8173,7 +8384,7 @@ Tierärzte und deren Stellvertreter ein. Er ernennt in der Regel pro Amtsbezirk 
 amtlichen Tierarzt. Er kann für mehrere Amtsbezirke einen gemeinsamen amtlichen
 Tierarzt ernennen.
 1bis Mehrere Kantone können einen gemeinsam bestimmten amtlichen Tierarzt mit
-Kontrollaufträgen betrauen.272
+Kontrollaufträgen betrauen.297
 2 Der amtliche Tierarzt hat die folgenden Aufgaben:
 
 a.
@@ -8197,15 +8408,15 @@ im Bereich des Tierschutzes;
 
 b.
 
-im Vollzug von Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 1992273;
+im Vollzug von Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 1992298;
 
 c.
 
-…274.275
+…299.300
 
-4 …276
+4 …301
 
-Art. 303277
+Art. 303302
 
 Kontrollen in Schlachtanlagen
 
@@ -8219,37 +8430,37 @@ b.
 
 die Massnahmen aufgrund des Ergebnisses der Untersuchung.
 
-272
-273
-274
+297
+298
+299
 
 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 SR 817.0
 Aufgehoben durch Anhang 3 Ziff. 3 der Tierarzneimittelverordnung vom 18. Aug. 2004
 (SR 812.212.27).
-275 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-276 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+300 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+301 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007
 (SR 916.402).
-277 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+302 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst (SR 916.402). Fassung gemäss
 Anhang 3 Ziff. 4 der V vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren
 und Tierprodukten, in Kraft seit 1. Juli 2007 (SR 916.443.10).
 
-113
+116
+
+Tierseuchenverordnung
 
 916.401
 
-Landwirtschaft
-
-Art. 304278
+Art. 304303
 Art. 305
 
 Viehinspektor
 
 1 Die Kantone sorgen für die Ausbildung der Viehinspektoren und ihrer Stellvertre-
 
-ter.279
+ter.304
 2 Der Kantonstierarzt kann gegen die Wahl eines Viehinspektors oder dessen Stell-
 
 vertreters Einsprache erheben. Er hat bei der Wahlbehörde ihre Absetzung zu verlangen, wenn sie sich für die Aufgabe nicht oder nicht mehr eignen.
@@ -8259,7 +8470,7 @@ weder als Viehinspektor noch als Stellvertreter wählbar.
 4 Weder der Viehinspektor noch sein Stellvertreter dürfen in eigener Sache Amts-
 
 handlungen vornehmen.
-Art. 306 und 307280
+Art. 306 und 307305
 Art. 308
 
 Bieneninspektor
@@ -8274,8 +8485,8 @@ Aufgaben des Bieneninspektors
 1 Der Bieneninspektor vollzieht unter Leitung des Kantonstierarztes die Vorschriften
 
 zur Bekämpfung der Bienenseuchen.
-2 Er führt ein Verzeichnis über die Standorte der Bienenvölker in seinem Kreis.281
-3 …282
+2 Er führt ein Verzeichnis über die Standorte der Bienenvölker in seinem Kreis.306
+3 …307
 
 Art. 310
 
@@ -8283,17 +8494,15 @@ Ausbildung und Fähigkeitsausweis für Bieneninspektoren
 
 1 Die Kantone führen zur Ausbildung der Bieneninspektoren und ihrer Stellvertreter
 
-in Zusammenarbeit mit dem Zentrum für Bienenforschung Instruktions- und Ergänzungskurse durch.283
+in Zusammenarbeit mit dem Zentrum für Bienenforschung Instruktions- und Ergänzungskurse durch.308
 
-278
+303
 
-279
-280
-281
-282
-283
-
-114
+304
+305
+306
+307
+308
 
 Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007
@@ -8307,9 +8516,11 @@ Aufgehoben durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 581).
 
-Tierseuchenverordnung
+117
 
 916.401
+
+Landwirtschaft
 
 2 Nach Absolvierung der Instruktionskurse sind den Bieneninspektoren und ihren
 
@@ -8325,7 +8536,7 @@ Bekämpfung;
 
 c.
 
-Abfassung kurzer Berichte.284
+Abfassung kurzer Berichte.309
 
 3 Der Fähigkeitsausweis ist von der zuständigen kantonalen Stelle zu entziehen,
 
@@ -8334,7 +8545,7 @@ oder sich für seine Aufgabe nicht mehr eignet.
 4 Für die Bieneninspektoren und ihre Stellvertreter ist die Teilnahme an den Instruk-
 
 tions- und Ergänzungskursen obligatorisch.
-Art. 311285
+Art. 311310
 
 Wasenmeister
 
@@ -8347,20 +8558,11 @@ Art. 312
 1 Laboratorien, einschliesslich Institute für Pathologie, bedürfen zur Durchführung
 
 von Untersuchungen, die von seuchenpolizeilichen Organen angeordnet werden, der
-Anerkennung durch das Bundesamt.286 Vorbehalten bleiben die Bestimmungen der
-Einschliessungsverordnung vom 25. August 1999287.288
+Anerkennung durch das Bundesamt.311 Vorbehalten bleiben die Bestimmungen der
+Einschliessungsverordnung vom 25. August 1999312.313
 2 Sie werden anerkannt, wenn sie:
 
-a.289 für die amtliche Seuchendiagnostik nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996290 akkreditiert sind;
-
-284
-285
-286
-287
-288
-289
-290
-
+a.314 für die amtliche Seuchendiagnostik nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996315 akkreditiert sind;
 b.
 
 unter der Leitung eines auf dem Gebiete der Diagnostik ausgewiesenen Tierarztes stehen;
@@ -8368,6 +8570,17 @@ unter der Leitung eines auf dem Gebiete der Diagnostik ausgewiesenen Tierarztes 
 c.
 
 an den von den Referenzlaboratorien durchgeführten Ringversuchen teilnehmen.
+
+309
+310
+311
+312
+313
+314
+315
+
+118
+
 Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
@@ -8377,11 +8590,9 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 SR 946.512
 
-115
+Tierseuchenverordnung
 
 916.401
-
-Landwirtschaft
 
 3 Das
 
@@ -8392,39 +8603,29 @@ werden muss.
 
 anerkannten Laboratorien geben die Angaben über die Herkunft und die
 Ergebnisse aller Proben, die auf meldepflichtige Seuchen untersucht worden sind,
-regelmässig in die Labor-Datenbank des Bundesamtes (ITS-Datenbank = Informationszentrum Tiergesundheit Schweiz) ein.291
+regelmässig in die Labor-Datenbank des Bundesamtes (ITS-Datenbank = Informationszentrum Tiergesundheit Schweiz) ein.316
 
-4bis Das Bundesamt kann Informationen über unerwartet gehäufte Untersuchungsergebnisse von neuartigen, nicht meldepflichtigen Seuchen sowie über die Resistenzlage einfordern.292
+4bis Das Bundesamt kann Informationen über unerwartet gehäufte Untersuchungsergebnisse von neuartigen, nicht meldepflichtigen Seuchen sowie über die Resistenzlage einfordern.317
 5 Das Bundesamt meldet die zugelassenen Untersuchungen und den Zeitpunkt der
 
 Anerkennung der Laboratorien der Kontaktstelle Biotechnologie des Bundes
-(Art. 15 der Einschliessungsverordnung vom 25. Aug. 1999).293
+(Art. 15 der Einschliessungsverordnung vom 25. Aug. 1999).318
 6 Das Bundesamt erlässt Vorschriften technischer Art über die Methoden zur Dia-
 
-gnostik von Tierseuchen und über die Berichterstattung der anerkannten Laboratorien an das Bundesamt.294
+gnostik von Tierseuchen und über die Berichterstattung der anerkannten Laboratorien an das Bundesamt.319
 
 5. Kapitel: Gebühren
 Art. 313
 Die Gebühren für Dienstleistungen des Bundesamtes, wie namentlich Prüfungen,
 Untersuchungen, Bewilligungen und Kontrollen an der Zoll- und Landesgrenze oder
-im Landesinnern, richten sich nach der Verordnung vom 30. Oktober 1985295 über
+im Landesinnern, richten sich nach der Verordnung vom 30. Oktober 1985320 über
 Gebühren des Bundesamtes für Veterinärwesen.
 
-5. Titel: Schlussbestimmungen
-Art. 314
-
-Aufhebung und Änderung bisherigen Rechts
-
-1. Die Tierseuchenverordnung vom 15. Dezember 1967296 wird aufgehoben.
-
-291
-292
-293
-294
-295
-296
-
-116
+316
+317
+318
+319
+320
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2009
 (AS 2006 5217, 2008 5587 Abs. 1 Bst. a).
@@ -8433,16 +8634,20 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259). Fassung gemäss Ziff. I
 der V vom 28. März 2001 (AS 2001 1337).
 SR 916.472
-[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
-1980 1064, 1981 572 Art. 72 Ziff. 4, 1982 1300, 1084 1039, 1985 1346,
-1988 206 800 Art. 89 Ziff. 4, 1990 375, 1991 370 Anhang Ziff. 22 1333,
-1993 920 Art. 29 Ziff. 4 3373]
 
-Tierseuchenverordnung
+119
 
 916.401
 
-2. Die Verordnung vom 20. April 1988297 über die Ein-, Durch- und Ausfuhr von
+Landwirtschaft
+
+5. Titel: Schlussbestimmungen
+Art. 314
+
+Aufhebung und Änderung bisherigen Rechts
+
+1. Die Tierseuchenverordnung vom 15. Dezember 1967321 wird aufgehoben.
+2. Die Verordnung vom 20. April 1988322 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten wird wie folgt geändert:
 Art. 1 Ziff. 1 Bst. gbis
 …
@@ -8458,7 +8663,7 @@ Art. 315
 
 1 Die Kennzeichnungspflicht nach Artikel 9 gilt für Schafe, Ziegen und Schweine
 
-erst ab 1. Juli 1999.298
+erst ab 1. Juli 1999.323
 2 Bei der Bekämpfung der CAE wird den Kantonen für den Vollzug der Artikel 61
 
 Absätze 1 und 2 (Meldepflicht), 62–64 (erste Massnahmen), 202 (Bekämpfung) und
@@ -8472,33 +8677,35 @@ bis spätestens am 1. Januar 2000 erlangt haben.
 amtliche Tierärzte, die ihr Amt vor Inkrafttreten dieser Verordnung angetreten haben.
 5 Artikel 178 Absatz 2 findet auch Anwendung auf die Nachkommen von Kühen,
 
-die vor dessen Inkrafttreten an BSE erkrankt sind.299
-Art. 315a300
+die vor dessen Inkrafttreten an BSE erkrankt sind.324
+
+321
+
+[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
+1980 1064, 1981 572 Art. 72 Ziff. 4, 1982 1300, 1084 1039, 1985 1346,
+1988 206 800 Art. 89 Ziff. 4, 1990 375, 1991 370 Anhang Ziff. 22 1333,
+1993 920 Art. 29 Ziff. 4 3373]
+322 [AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303 Ziff. I 19, 2001 1337
+Anhang Ziff. 5 3294, 2002 1411 4065 Ziff. III 2, 2003 1598, 2004 3113, 2005 5493
+Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007 1469 Anhang 4 Ziff. 60
+1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]
+323 Fassung gemäss Ziff. I der V vom 25. Juni 1997(AS 1997 1568).
+324 Eingefügt durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2559)
+
+120
+
+Tierseuchenverordnung
+
+Art. 315a325
+
+916.401
 
 Übergangsbestimmungen zur Änderung vom 15. März 1999
 
 1 Verkehrsscheine, die vor dem 1. Juli 1999 ausgestellt worden sind, behalten ihre
 
 Gültigkeit. Sie müssen während drei Jahren aufbewahrt werden.
-
-297
-
-[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
-Ziff. III, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303 Ziff. I 19, 2001 1337
-Anhang Ziff. 5 3294, 2002 1411 4065 Ziff. III 2, 2003 1598, 2004 3113, 2005 5493
-Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007 1469 Anhang 4 Ziff. 60
-1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]
-298 Fassung gemäss Ziff. I der V vom 25. Juni 1997(AS 1997 1568).
-299 Eingefügt durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2559)
-300 Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-
-117
-
-916.401
-
-Landwirtschaft
-
 2 Die Vorschriften des Bundesamtes über die Kennzeichnung gelten:
 
 a.
@@ -8511,24 +8718,24 @@ für neugeborene Tiere der Schaf-, Ziegen- und Schweinegattung sowie für in
 Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen für Zootiere,
 ab dem 1. April 2000 (Art. 10);
 
-c.301 ab dem 1. Juni 2001 für alle Tiere der Rindergattung, die vor dem 1. Oktober
-1999 geboren wurden und nicht mit einer anerkannten Herdebuchkennzeichnung oder einer vom Kanton Neuenburg angeordneten Tätowierung versehen sind.302
+c.326 ab dem 1. Juni 2001 für alle Tiere der Rindergattung, die vor dem 1. Oktober
+1999 geboren wurden und nicht mit einer anerkannten Herdebuchkennzeichnung oder einer vom Kanton Neuenburg angeordneten Tätowierung versehen sind.327
 3 Kann das Begleitdokument nicht vollständig ausgefüllt werden, weil die amtliche
 
 Zuteilung der Nummer der Tierhaltung oder der Identifikationsnummern noch
 aussteht (Art. 12), sind die Tierhaltungen und Tiere so zu beschreiben, dass deren
-Identifikation trotzdem möglich ist.303
-Art. 315b304
+Identifikation trotzdem möglich ist.328
+Art. 315b329
 
 Übergangsbestimmungen zur Änderung vom 18. August 1999
 
 1 Die Meldepflicht nach Artikel 14 Absatz 1 Buchstabe b gilt für den Tierhalter ab
 
 dem Zeitpunkt, da er das Verzeichnis der Tiere erstmals der Tierverkehr-Datenbank
-gemeldet hat (Art. 14 Abs. 2 Bst. b).305
+gemeldet hat (Art. 14 Abs. 2 Bst. b).330
 2 Für neugeborene Kälber gilt die Meldepflicht ab dem 1. Oktober 1999.
 
-Art. 315c306
+Art. 315c331
 
 Übergangsbestimmung zur Änderung vom 20. Dezember 2000
 
@@ -8540,23 +8747,17 @@ werden vom Bundesamt überprüft.
 
 Zertifizierung bis spätestens am 1. Januar 2002 erlangt haben. Bis zur Zertifizierung
 müssen sie vom Kantonstierarzt verstärkt überwacht werden.
-3 Futtermittel nach Artikel 183 Absatz 1 dürfen anderen Tieren als Wiederkäuern bis
 
-zum 28. Februar 2001 verfüttert werden.
-4 Das Verfüttern von Wiederkäuerabfällen in Beständen nach Artikel 183 Absatz 4
+325
+326
+327
+328
+329
+330
+331
 
-ist in Abweichung von Artikel 183 Absatz 3 Buchstabe d bis zum 28. Februar 2001
-zulässig.
-
-301
-302
-303
-304
-305
-306
-
-118
-
+Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 Fassung gemäss Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank,
 in Kraft seit 1. Okt. 1999 [AS 1999 2622].
@@ -8568,11 +8769,20 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5647).
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
 
-Tierseuchenverordnung
-
-Art. 315d307
+121
 
 916.401
+
+Landwirtschaft
+
+3 Futtermittel nach Artikel 183 Absatz 1 dürfen anderen Tieren als Wiederkäuern bis
+
+zum 28. Februar 2001 verfüttert werden.
+4 Das Verfüttern von Wiederkäuerabfällen in Beständen nach Artikel 183 Absatz 4
+
+ist in Abweichung von Artikel 183 Absatz 3 Buchstabe d bis zum 28. Februar 2001
+zulässig.
+Art. 315d332
 
 Übergangsbestimmung zur Änderung vom 28. März 2001
 
@@ -8580,7 +8790,7 @@ Die Datenübermittlung der anerkannten Laboratorien an die Labor-Datenbank des
 Bundesamtes (Art. 312 Abs. 4) muss spätestens ab 1. Januar 2003 vollständig und
 regelmässig erfolgen. Solange dies nicht der Fall ist, stellen die Laboratorien dem
 Bundesamt jährlich einen Bericht zu, der je Tierseuche alle Daten der durchgeführten Untersuchungen enthält.
-Art. 315e308
+Art. 315e333
 
 Übergangsbestimmungen zur Änderung vom 9. April 2003
 
@@ -8592,7 +8802,7 @@ und saniert wurden, finden bis Ende 2004 die nachstehenden Bestimmungen
 Anwendung.
 2 Bestände von Zuchttierhaltungen und geschlossenen Zuchtmasttierhaltungen sind
 
-serologisch auf APP Serotyp 2 zu untersuchen.309 Ergibt diese Untersuchung einen
+serologisch auf APP Serotyp 2 zu untersuchen.334 Ergibt diese Untersuchung einen
 positiven Befund, so sind alle Tiere zu schlachten. Ergibt sie einen negativen
 Befund, so ordnet der Kantonstierarzt zur Bekämpfung der EP an, dass:
 a.
@@ -8611,7 +8821,7 @@ die Stallungen gereinigt und desinfiziert werden.
 3 Für
 
 Masttierhaltungen ordnet der Kantonstierarzt eine mastfreie Phase von
-14 Tagen sowie die Reinigung und Desinfektion der Stallungen an.310
+14 Tagen sowie die Reinigung und Desinfektion der Stallungen an.335
 
 4 Schweinebestände sind zu überwachen, indem:
 
@@ -8619,8 +8829,27 @@ a.
 
 die Tiere bei der Fleischuntersuchung auf verdächtige Lungenläsionen untersucht werden;
 
-b.311 die Tierhaltungen regelmässig vom amtlichen Tierarzt kontrolliert werden;
+b.336 die Tierhaltungen regelmässig vom amtlichen Tierarzt kontrolliert werden;
+332
+333
+334
+
+Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+335 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+336 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5647).
+
+122
+
+Tierseuchenverordnung
+
 c.
+
+916.401
 
 in besonderen Fällen vom Kantonstierarzt eine Überwachung mit Sentinellen-Tieren angeordnet wird (Mischmasten).
 
@@ -8631,26 +8860,7 @@ bescheinigen mit ihrer Unterschrift, dass sie in anerkannt EP/APP-freie Beständ
 ausnahmslos Tiere liefern, die ebenfalls aus solchen Beständen stammen. Diese
 Tiere dürfen auch während des Transportes keinen Kontakt mit Schweinen haben,
 die nicht aus anerkannt EP/APP-freien Beständen stammen.
-
-307
-308
-309
-
-Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-310 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-311 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5647).
-
-119
-
-916.401
-Art. 315f312
-
-Landwirtschaft
+Art. 315f337
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -8677,8 +8887,14 @@ Inkrafttreten
 Kraft.
 2 Das Inkrafttreten von Artikel 8 wird später bestimmt.
 
-312
-
-120
+337
 
 Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+
+123
+
+916.401
+
+124
+
+Landwirtschaft
