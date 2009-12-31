@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "833.21"
 title: "Gesetz über die Einigungsämter"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103949/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19988"
 format: "pdf"
 ---
@@ -46,23 +46,23 @@ vor der vertraglichen Einigungsstelle, so kann das Einigungsamt angerufen werden
 
 Einigungsstelle.
 II. Organisation und Zusammensetzung der Einigungsämter
-Art. 4 [Fassung vom 23. 6. 2003]
-Kreise und Zusammensetzung
-1 Der Kanton wird in fünf Amtskreise eingeteilt und in jedem Kreis besteht ein Einigungsamt.
+Art. 4
+Einigungsämter und Zusammensetzung [Fassung vom 28. 3. 2006]
+1 In jeder der fünf Verwaltungsregionen des Kantons besteht ein Einigungsamt. [Fassung vom 28. 3. 2006]
 2 Jedes Einigungsamt besteht aus einem Präsidenten und vier Mitgliedern. Ausserdem werden für den
 
-Präsidenten und jedes Mitglied je zwei Ersatzmitglieder gewählt.
-3 Der Regierungsrat ordnet die Gemeinden durch Verordnung den Amtskreisen zu.
+Präsidenten und jedes Mitglied je zwei Ersatzmitglieder gewählt. [Fassung vom 23. 6. 2003]
+3 ... [Aufgehoben am 28. 3. 2006]
 
 Art. 5
 Wählbarkeitsvoraussetzungen
-1 Der Präsident, seine Stellvertreter, die Mitglieder sowie die Ersatzmitglieder müssen im jeweiligen
+1 Der Präsident, seine Stellvertreter, die Mitglieder sowie die Ersatzmitglieder müssen in der jeweiligen
 
-Amtskreis wohnen und in kantonalen Angelegenheiten stimmberechtigt sein. [Fassung vom 23. 6. 2003]
+Verwaltungsregion [Fassung vom 28. 3. 2006] wohnen und in kantonalen Angelegenheiten stimmberechtigt
+sein. [Fassung vom 23. 6. 2003]
 2 Der Präsident und seine Stellvertreter müssen Inhaber des bernischen Fürsprecher- oder
 
 Notariatspatentes sein.
-
 3 Die Mitglieder und Ersatzmitglieder setzen sich paritätisch aus Arbeitgebern und Arbeitnehmern
 
 zusammen.
@@ -93,15 +93,14 @@ Präsidenten.
 2 Wählbar als Sekretär ist jede Person, die zum Mitglied des Einigungsamtes gewählt werden kann.
 
 Art. 9
-Vereidigung
-Der Präsident, sein Stellvertreter, die Mitglieder und die Ersatzmitglieder sowie der Sekretär und sein
-Stellvertreter werden durch den Regierungsstatthalter des Wohnbezirks vereidigt.
+... [Aufgehoben am 28. 3. 2006]
 III. Vermittlungsverfahren
 Art. 10
 Örtliche Zuständigkeit
-1 Für die Beilegung einer Kollektivstreitigkeit ist das Einigungsamt zuständig, in dessen Amtskreis sich die
+1 Für die Beilegung einer Kollektivstreitigkeit ist das Einigungsamt zuständig, in dessen Verwaltungsregion
 
-Mehrheit der betroffenen Arbeitsplätze befindet. [Fassung vom 23. 6. 2003]
+[Fassung vom 28. 3. 2006] sich die Mehrheit der betroffenen Arbeitsplätze befindet. [Fassung vom 23. 6.
+2003]
 2 Verneint der Präsident des Einigungsamtes die örtliche Zuständigkeit, so bestimmt die
 
 Volkswirtschaftsdirektion das zuständige Einigungsamt.
@@ -124,10 +123,11 @@ Einberufung
 
 Berufszweig vertraut sind, welchem die Parteien angehören. Bei der Bestimmung der Mitglieder ist zudem
 die Parität der Arbeitgeber und Arbeitnehmer zu beachten.
-3 Für den Ausstand und die Ablehnung der Mitglieder des Einigungsamtes sind die Artikel 10–14 der
+3 Für den Ausstand und die Ablehnung der Mitglieder des Einigungsamtes sind die entsprechenden
 
-Zivilprozessordnung [BSG 271.1] für den Kanton Bern sinngemäss anwendbar. Das Einigungsamt wird
-nötigenfalls von der Volkswirtschaftsdirektion durch Mitglieder benachbarter Einigungsämter ergänzt.
+Artikel [Fassung vom 28. 3. 2006] der Zivilprozessordnung [BSG 271.1] für den Kanton Bern sinngemäss
+anwendbar. Das Einigungsamt wird nötigenfalls von der Volkswirtschaftsdirektion durch Mitglieder
+benachbarter Einigungsämter ergänzt.
 Art. 14
 Säumnis der Mitglieder
 1 Mitglieder und Ersatzmitglieder, welche ohne genügende rechtzeitige Entschuldigung den Sitzungen
@@ -177,6 +177,7 @@ diese kann erstreckt werden.
 
 Art. 19
 Protokollführung
+
 1 Über die Verhandlungen wird ein Protokoll geführt, in das die Zusammensetzung des Einigungsamtes,
 
 die Anträge der Parteien, der Gang der Verhandlungen sowie der Vermittlungsvorschlag aufzunehmen
@@ -251,6 +252,9 @@ Vom Bundesrat am 5. 9. 1978 genehmigt.
 Anhang
 7.2.1978 G
 GS 1978/33, in Kraft am 1. 11. 1978
-Änderung
+Änderungen
 23.6.2003 G
 Arbeitsmarktgesetz, BAG 03–117 (Art. 38), in Kraft am 1. 1. 2004
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
