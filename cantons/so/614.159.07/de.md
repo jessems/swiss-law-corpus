@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7 - Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78524/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/78526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung Nr. 7
 Auskünfte aus Steuerakten und
 Herausgabe von Steuerakten an
 Verwaltungsbehörden und Gerichte
-RRB vom 1. Juli 1986 (Stand 1. Januar 2008)
+RRB vom 1. Juli 1986 (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2, 128 Absatz 3, 129 und 264 Absatz 2 des Ge1
@@ -126,31 +126,28 @@ ________________
 
 BGS 614.12.
 neue Departementsbezeichnung ab 1. August 2000.
-§ 4 Abs. 2 Satz 1 Fassung vom 21. April 1998.
+§ 4 Absatz 2 Satz 1 Fassung vom 21. April 1998.
 neue Departementsbezeichnung ab 1. August 2000.
 neue Departementsbezeichnung ab 1. August 2000.
-§ 5 Abs. 1 lit. b Fassung vom 3. September 1996.
+§ 5 Absatz 1 Buchstabe b Fassung vom 3. September 1996.
 BGS 419.11.
 BGS 212.233.1.
-§ 5 Abs. 1 lit. d Fassung vom 28. März 1995; GS 93, 501.
+§ 5 Absatz 1 Buchstabe d Fassung vom 28. März 1995; GS 93, 501.
 
 614.159.07
 hörden gemäss Buchstabe d, ausserdem zur Feststellung der Personali1
 en von Grundeigentümern; )
 f) dem Amt für Landwirtschaft zum Vollzug der Landwirtschaftsgesetz2
 gebung; )
-g) den Oberämtern für Abklärungen über die Alimentenbevorschussung
-(§ 8 der Vollzugsverordnung zum Alimentenbevorschussungsgesetz
-3
-vom 16. Dezember 1980 );
-h) den Sozialhilfebehörden, den vormundschaftlichen Behörden und den
-von diesen beauftragten Polizeiorganen, soweit sie Tatsachen von Am4
-tes wegen feststellen müssen; )
-i) den zuständigen Behörden zur Ermittlung der Prämienverbilligung in
-der obligatorischen Krankenpflegeversicherung (Bundesgesetz über
+g) den zuständigen Behörden für die Festlegung, Änderung, Sicherstellung, Auszahlung und Rückforderung von Sozialleistungen gemäss So3
+4
+zialgesetz ) (§ 2 Abs. 1 und § 18 Abs. 2 SG); )
+h) den vormundschaftlichen Behörden und den von diesen beauftragten
+Polizeiorganen, soweit sie Tatsachen von Amtes wegen feststellen
 5
+müssen; )
 6
-die Krankenversicherung vom 18. März 1994 ), Art. 65 ff.) );
+i) ... );
 k) den zuständigen Gemeindebehörden zur Festsetzung von Elternbeiträgen
 1. an die Kosten der schulzahnärztlichen Behandlung nach dem staatlich genehmigten Regulativ;
 2. an die Kosten von Einrichtungen und Veranstaltungen der Schule
@@ -208,17 +205,17 @@ ________________
 
 § 5 Absatz 1 Buchstabe e Fassung vom 26. September 2006.
 § 5 Absatz 1 Buchstabe f Fassung vom 26. September 2006.
-BGS 212.222.
-§ 5 Absatz 1 Buchstabe h Fassung vom 26. September 2006.
-BBI 1994 II 236.
-§ 5 Abs. 1 lit. i Fassung vom 28. März 1995.
+BGS 831.1.
+§ 5 Absatz 1 Buchstabe g Fassung vom 24. August 2009.
+§ 5 Absatz 1 Buchstabe h Fassung vom 24. August 2009.
+§ 5 Absatz 1 Buchstabe i aufgehoben am 24. August 2009.
 neue Departementsbezeichnung ab 1. August 2000.
 BGS 221.1.
-§ 5 Abs. 1 lit. l eingefügt am 28. März 1995.
+§ 5 Absatz 1 Buchstabe l eingefügt am 28. März 1995.
 SR 281.1.
-§ 5 Abs. 1 lit. m eingefügt am 3. September 1996.
-§ 5 Abs. 1 lit. n eingefügt am 3. September 1996.
-§ 5 Abs. 1 lit. o eingefügt am 3. September 1996.
+§ 5 Absatz 1 Buchstabe m eingefügt am 3. September 1996.
+§ 5 Absatz 1 Buchstabe n eingefügt am 3. September 1996.
+§ 5 Absatz 1 Buchstabe o eingefügt am 3. September 1996.
 § 5 Absatz 1 Buchstabe p angefügt am 26. September 2006.
 
 3
@@ -293,10 +290,10 @@ BGS 321.1.
 § 5 Absatz 1 Buchstabe r angefügt am 29. Oktober 2007.
 bis
 § 5 aufgehoben am 26. September 2006.
-§ 6 lit. b Fassung vom 28. März 1995; GS 93, 501.
-§ 6 lit. d eingefügt am 3. September 1996.
+§ 6 Buchstabe b Fassung vom 28. März 1995; GS 93, 501.
+§ 6 Buchstabe d eingefügt am 3. September 1996.
 neue Departementsbezeichnung ab 1. August 2000.
-Fassung vom 3. September 1996.
+§ 7 Fassung vom 3. September 1996.
 
 614.159.07
 IV. Verfahren
@@ -376,12 +373,14 @@ Amtes wegen feststellen müssen, insbesondere für
 f) das Amt für Landwirtschaft zur Abklärung der Personalien beim Vollzug der Landwirtschaftsgesetzgebung;
 g) die Kantonspolizei für die Feststellung der Personalien von Grundeigentümern in Ernstfalleinsätzen und für die Aufklärung von Straftaten;
 h) das Amt für Umwelt für die Feststellung der Eigentümeradressen von
-Grundstücken an Standorten, die durch Abfälle belastet sein können.
+Grundstücken an Standorten, die durch Abfälle belastet sein können;
 i) dem Departement für Bildung und Kultur für den Vollzug des Gesetzes
 1 2
 über Ausbildungsbeiträge vom 30. Juni 1985 ); )
 j) der Motorfahrzeugkontrolle zur Abklärung der Personalien und Adres3
-sen. )
+sen; )
+k) die Zentrale Gerichtskasse zur Abklärung der Personalien für den Voll4
+zug von Gerichtskosten, Geldstrafen und Bussen. )
 2
 Das Steueramt und die berechtigte Verwaltungsbehörde oder das berechtigte Gericht stellen sicher, dass die berechtigte Stelle nur auf jene
 Daten Zugriff erhält, die sie zur Erfüllung der in Absatz 1 genannten Aufgaben benötigt, und dass der Zugriff an nicht mehr Arbeitsplätzen als
@@ -390,12 +389,11 @@ erforderlich ermöglicht wird. Die Zugriffe sind zu protokollieren.
 Die abgerufenen Daten dürfen nicht für andere als die in Absatz 1 genannten Zwecke verwendet oder an Dritte weiter gegeben werden, die
 nicht an diesen Verfahren beteiligt sind.
 
-IVbis. Meldungen an Verwaltungsbehörden4)
-ter 5
+IVbis. Meldungen an Verwaltungsbehörden5)
+ter 6
 
 § 9 . ) Die Steuerbehörden sind berechtigt, den Organen der Arbeitslosenversicherung über vermutlich zu Unrecht bezogene Leistungen der
 Arbeitslosenversicherung von sich aus Meldung zu erstatten.
-
 ________________
 1
 
@@ -405,6 +403,8 @@ ________________
 4
 )
 5
+)
+6
 )
 2
 3
@@ -416,6 +416,8 @@ bis
 § 9 Absatz 1 Buchstabe i angefügt am 29. Oktober 2007.
 bis
 § 9 Absatz 1 Buchstabe j angefügt am 29. Oktober 2007.
+bis
+§ 9 Absatz 1 Buchstabe k angefügt am 24. August 2009.
 Titel eingefügt am 19. Oktober 1998.
 bis
 ter
@@ -459,7 +461,7 @@ ________________
 
 GS 82, 182.
 GS 82, 262.
-Nicht publiziert.
+nicht publiziert.
 GS 87, 351.
 Inkrafttreten der Änderungen vom:
 - 28. März 1995 am 1. Januar 1995;
@@ -468,6 +470,7 @@ Inkrafttreten der Änderungen vom:
 - 21. April 1998 am 1. Juli 1998;
 - 19. Oktober 1998 am 1. Januar 1999;
 - 26. September 2006 am 1. Januar 2007;
-- 29. Oktober 2007 am 1. Januar 2008.
+- 29. Oktober 2007 am 1. Januar 2008;
+- 24. August 2009 am 1. Januar 2010.
 
 7
