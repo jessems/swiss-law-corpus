@@ -4,8 +4,8 @@ sr: "812.121.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/180"
 title: "Ordonnance du 8 mars 1999 sur la prescription médicale d'héroïne"
 lang: "fr"
-version: "1999-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/180/19990401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-180-19990401-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/180/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-180-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ sur la prescription médicale d’héroïne
 
 812.121.6
 
-du 8 mars 1999 (Etat le 6 avril 1999)
+du 8 mars 1999 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 8, al. 6 à 8, 8a, 9 et 14, al. 1, de la loi du 3 octobre 1951 sur les stupéfiants
-(loi)1,
+vu les art. 3e, al. 2 et 3, 3f, al. 3, et 9, al. 3 de la loi du 3 octobre 1951
+sur les stupéfiants (loi)1,2
 arrête:
 
 Section 1
@@ -57,31 +57,31 @@ Art. 2
 
 Définitions
 
-1 Par traitement avec prescription d’héroïne on entend la prescription d’héroïne à des
+1 Par traitement avec prescription d’héroïne on entend la prescription d’héroïne à
 
-personnes gravement dépendantes, dans le cadre d’un traitement global et interdisciplinaire, dispensé dans une institution visée à l’art. 9.
+des personnes gravement dépendantes, dans le cadre d’un traitement global et interdisciplinaire, dispensé dans une institution visée à l’art. 9.
 2 L’état de santé englobe l’état somatique et psychique ainsi que la situation sociale
 
 du patient.
-3 Par personne gravement dépendante on entend toute personne qui remplit les critères
 
-mentionnés aux chiffres 4 (syndrome de sevrage physique) et 5 (développement d’une
-tolérance) de la Classification internationale des maladies de l’OMS de décembre
-19902 (International Classification of Diseases and Health-related Classifications,
-ICD-10) pour un diagnostic de dépendance, ainsi qu’au moins deux autres critères.
 RO 1999 1313
 1
 RS 812.121
 2
-On peut consulter ce document à l’Office fédéral de la santé publique, 3003 Berne ou en
-obtenir, contre paiement, le texte imprimé de l’Organisation mondiale de la santé, Division
-of Publishing, Language, and Library Services, Headquarters, 1211 Genève 27.
+Nouvelle teneur selon le ch. I de l'O du 20 mai 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 2641).
 
 1
 
 812.121.6
 
 Substances thérapeutiques
+
+3 Par personne gravement dépendante on entend toute personne qui remplit les critè-
+
+res mentionnés aux chiffres 4 (syndrome de sevrage physique) et 5 (développement
+d’une tolérance) de la Classification internationale des maladies de l’OMS de décembre 19903 (International Classification of Diseases and Health-related Classifications, ICD-10) pour un diagnostic de dépendance, ainsi qu’au moins deux autres
+critères.
 
 Section 2
 
@@ -94,14 +94,14 @@ Interdisciplinarité
 1 Le traitement avec prescription d’héroïne comprend une prise en charge somatique,
 
 psychiatrique et sociale.
-2 La direction de l’institution assure la coopération et la coordination avec et entre les
+2 La direction de l’institution assure la coopération et la coordination avec et entre
 
-personnes collaborant au traitement.
+les personnes collaborant au traitement.
 Art. 4
 
 Critères d’admission
 
-1 Pour être admis à suivre le traitement avec prescription d’héroïne, le patient doit :
+1 Pour être admis à suivre le traitement avec prescription d’héroïne, le patient doit:
 
 a.
 
@@ -118,28 +118,40 @@ autre thérapie ambulatoire ou résidentielle reconnue; et
 
 d.
 
-présenter des déficits de nature somatique, psychique ou sociale imputables à
-la consommation de drogue.
+présenter des déficits de nature somatique, psychique ou sociale imputables
+à la consommation de drogue.
 
-2 Exceptionnellement, lorsque cela est justifié, notamment en cas de maladie physique
+2 Exceptionnellement, lorsque cela est justifié, notamment en cas de maladie physique ou psychique grave ne permettant pas un traitement basé sur d’autres méthodes,
+une personne qui ne remplit pas les conditions visées à l’al. 1, let. c, peut être admise
+à suivre le traitement avec prescription d’héroïne.
 
-ou psychique grave ne permettant pas un traitement basé sur d’autres méthodes, une
-personne qui ne remplit pas les conditions visées à l’al. 1, let. c, peut être admise à
-suivre le traitement avec prescription d’héroïne.
 Art. 5
 
 Indication
 
-1 Après avoir examiné de manière approfondie l’état de santé du patient, les personnes
+1 Après avoir examiné de manière approfondie l’état de santé du patient, les person-
 
-responsables des secteurs de traitement posent l’indication médicale et sociale.
-2 Elles décident ensemble d’admettre ou non le patient. En cas de divergences, l'organe
+nes responsables des secteurs de traitement posent l’indication médicale et sociale.
+2 Elles décident ensemble d’admettre ou non le patient. En cas de divergences, l’or-
 
-indiqué dans le concept d’exploitation tranche.
-3 Le responsable médical présente la demande d’autorisation pour patient visée à l’art.
+gane indiqué dans le concept d’exploitation tranche.
+3 Le responsable médical présente la demande d’autorisation pour patient visée à
 
-20.
+l’art. 20.
+
+3
+
+2
+
+On peut consulter ce document à l’Office fédéral de la santé publique, 3003 Berne ou en
+obtenir, contre paiement, le texte imprimé de l’Organisation mondiale de la santé,
+Division of Publishing, Language, and Library Services, Headquarters, 1211 Genève 27.
+
+Prescription médicale d’héroïne
+
 Art. 6
+
+812.121.6
 
 Déclaration de consentement
 
@@ -153,16 +165,14 @@ Art. 7
 
 Plan thérapeutique
 
-1 Les objectifs individuels du patient dans les différents secteurs de la prise en charge
+1 Les objectifs individuels du patient dans les différents secteurs de la prise en char-
 
-sont définis à partir d’un plan thérapeutique élaboré de manière interdisciplinaire.
-2
+ge sont définis à partir d’un plan thérapeutique élaboré de manière interdisciplinaire.
+2 Le
 
-Prescription médicale d'héroïne
+personnel soignant vérifie trimestriellement les objectifs et au besoin les
+réajuste.
 
-812.121.6
-
-2 Le personnel soignant vérifie trimestriellement les objectifs et au besoin les réajuste.
 3 Lors de la vérification, il évalue notamment les chances de succès du passage à un
 
 autre traitement, tel qu’un programme avec prescription de méthadone ou un traitement axé sur l’abstinence.
@@ -170,32 +180,36 @@ Art. 8
 
 Administration de l’héroïne
 
-1 En règle générale, l’héroïne est administrée à l’intérieur de l’institution visée à l’art.
+1 En règle générale, l’héroïne est administrée à l’intérieur de l’institution visée à
 
-9, sous contrôle visuel du personnel soignant.
-2 Des doses d'héroïne non injectable à emporter peuvent être remises à un patient si
+l’art. 9, sous contrôle visuel du personnel soignant.
+2 Des doses d’héroïne non injectable à emporter peuvent être remises à un patient si
 
 son état de santé est stabilisé, si son intégration sociale est avancée (notamment sur
-les plans du logement et du travail), s'il se tient éloigné de la scène de la drogue et au
-cas où l'administration de la totalité des doses à l'intérieur de l'institution aurait une
-influence négative notable sur la suite de sa réhabilitation sociale.
+les plans du logement et du travail), s’il se tient éloigné de la scène de la drogue et
+au cas où l’administration de la totalité des doses à l’intérieur de l’institution aurait
+une influence négative notable sur la suite de sa réhabilitation sociale.
 3 La remise aux patients de substances non injectables à emporter est soumise à une
 
 autorisation de l’Office fédéral de la santé publique (OFSP).
 4 Les doses à emporter peuvent être remises uniquement aux patients qui suivent un
 
-traitement avec prescription d'héroïne, en règle générale pour une durée de six mois
-sans interruption. Dans des cas exceptionnels justifiés l'OFSP peut réduire cette durée,
-mais pas à moins de trois mois.
+traitement avec prescription d’héroïne, en règle générale pour une durée de six mois
+sans interruption. Dans des cas exceptionnels justifiés l’OFSP peut réduire cette
+durée, mais pas à moins de trois mois.
 5 La quantité à emporter de substances non injectables ne doit pas dépasser la dose
 
-journalière. Si d'autres règles en matière de remise de doses à emporter sont décidées,
-elles devront faire l'objet d'un suivi scientifique.
-6 L'OFSP établit des directives et des recommandations concernant la prescription et
-
+journalière. Si d’autres règles en matière de remise de doses à emporter sont décidées, elles devront faire l’objet d’un suivi scientifique.
+6 L’OFSP établit des directives et des recommandations concernant la prescription et
 la remise de l’héroïne. Les dispositions cantonales relatives à la prescription et à la
 remise de morphine et de méthadone et des autres stupéfiants sont réservées. Sauf
 disposition contraire, elles sont applicables par analogie à l’héroïne.
+
+3
+
+812.121.6
+
+Substances thérapeutiques
 
 Section 3
 
@@ -208,8 +222,8 @@ Institution
 Sont habilitées à dispenser le traitement avec prescription d’héroïne les institutions:
 a.
 
-qui assurent un traitement et une prise en charge interdisciplinaires au sens de
-l’art. 3;
+qui assurent un traitement et une prise en charge interdisciplinaires au sens
+de l’art. 3;
 
 b.
 
@@ -228,12 +242,8 @@ e.
 
 qui garantissent la sécurité des opérations liées à l’héroïne et un programme
 d’assurance qualité.
-3
 
-812.121.6
 Art. 10
-
-Substances thérapeutiques
 
 Autorité responsable et direction
 
@@ -243,9 +253,9 @@ organisations privées.
 2 L’autorité responsable assume la direction générale de l’institution, notamment
 
 l’organisation, l’engagement du personnel et l’infrastructure nécessaires au déroulement du traitement avec prescription d’héroïne, ainsi que son financement.
-3 La direction générale de l’institution n’est pas habilitée à donner des instructions au
+3 La direction générale de l’institution n’est pas habilitée à donner des instructions
 
-personnel s’agissant de décisions relevant du traitement.
+au personnel s’agissant de décisions relevant du traitement.
 Art. 11
 
 Personnel soignant
@@ -273,7 +283,14 @@ teurs du traitement et de la prise en charge.
 
 charge si elle possède la formation nécessaire et dispose des capacités de prise en
 charge suffisantes.
+
+4
+
+Prescription médicale d’héroïne
+
 Art. 12
+
+812.121.6
 
 Délégation
 
@@ -283,8 +300,9 @@ prise en charge peuvent être confiés à des personnes ou à des institutions e
 qualifiées, à condition qu’une prise en charge interdisciplinaire et coordonnée soit
 garantie.
 2 La délégation doit être soumise à l’approbation de l’OFSP.
-3 La remise et la prescription d’héroïne visées à l’art. 8 ne peuvent pas être déléguées.
+3 La remise et la prescription d’héroïne visées à l’art. 8 ne peuvent pas être délé-
 
+guées.
 Art. 13
 
 Formation et perfectionnement
@@ -293,30 +311,24 @@ Formation et perfectionnement
 
 suffisante dans le traitement et la prise en charge de personnes dépendantes de la
 drogue.
-2 Le personnel est tenu de se perfectionner régulièrement. L’OFSP l’informe des ré-
-
-sultats significatifs de la recherche et des recommandations correspondantes en matière thérapeutique.
-
-4
-
-Prescription médicale d'héroïne
+2 Le personnel est tenu de se perfectionner régulièrement. L’OFSP l’informe des
+résultats significatifs de la recherche et des recommandations correspondantes en
+matière thérapeutique.
 
 Art. 14
 
-812.121.6
-
 Sécurité
 
-1 Les stupéfiants doivent être conservés à l’écart de toute marchandise dans un coffre-
+1 Les stupéfiants doivent être conservés à l’écart de toute marchandise dans un cof-
 
-fort placé dans un local qui aura été dûment autorisé à cette fin. Si des problèmes de
-sécurité se posent, les cantons peuvent prescrire des mesures supplémentaires.
-2 L’institution élabore, avec le concours des autorités de la police locale, un dispositif
+fre-fort placé dans un local qui aura été dûment autorisé à cette fin. Si des problèmes
+de sécurité se posent, les cantons peuvent prescrire des mesures supplémentaires.
+2 L’institution élabore, avec le concours des autorités de la police locale, un disposi-
 
-de sécurité pour les patients et le personnel soignant.
+tif de sécurité pour les patients et le personnel soignant.
 3 Le responsable du contrôle des stupéfiants doit pouvoir en tout temps présenter à
 
-l’autorité ayant délivré l’autorisation les pièces justificatives concernant l'acquisition
+l’autorité ayant délivré l’autorisation les pièces justificatives concernant l’acquisition
 et l’utilisation des stupéfiants prescrits.
 Art. 15
 
@@ -325,19 +337,22 @@ Concept d’exploitation et de traitement
 1 L’institution établit un concept détaillé d’exploitation, comprenant notamment des
 
 indications sur l’autorité responsable, la direction de l’institution, les responsabilités,
-les ressources en personnel, les locaux, le nombre de places de traitement, la sécurité,
-la protection des données, le financement et la place de l’institution dans
+les ressources en personnel, les locaux, le nombre de places de traitement, la sécurité, la protection des données, le financement et la place de l’institution dans
 l’organisation du réseau régional des institutions d’aide aux toxicomanes.
 2 Un concept de traitement définit les principes de celui-ci, les responsabilités et le
 
-mode de collaboration des personnes participant au traitement et la formation continue
-qu’elles doivent suivre.
+mode de collaboration des personnes participant au traitement et la formation continue qu’elles doivent suivre.
 3 Toute modification essentielle apportée au concept d’exploitation et de traitement
-
 doit être annoncée sans délai à l’OFSP.
 4 Les personnes intéressées sont autorisées à consulter le concept d’exploitation et de
 
 traitement dans la mesure où elles sont concernées.
+
+5
+
+812.121.6
+
+Substances thérapeutiques
 
 Section 4
 
@@ -355,18 +370,17 @@ octroie les autorisations aux institutions, aux médecins et aux patients;
 
 b.
 
-octroie les autorisations d’acquisition, de préparation et de mise en circulation
-de l’héroïne nécessaire au traitement;
+octroie les autorisations d’acquisition, de préparation et de mise en circulation de l’héroïne nécessaire au traitement;
 
 c.
 
-exerce la surveillance sur les institutions par des contrôles réguliers, en étroite
-collaboration avec l’autorité cantonale compétente;
+exerce la surveillance sur les institutions par des contrôles réguliers, en étroite collaboration avec l’autorité cantonale compétente;
 
 d.
 
-adresse des recommandations aux institutions et établit des directives notamment aux fins de coordonner le traitement avec prescription d’héroïne et
-d'assurer sa qualité;
+adresse des recommandations aux institutions et établit des directives
+notamment aux fins de coordonner le traitement avec prescription d’héroïne
+et d’assurer sa qualité;
 
 e.
 
@@ -377,23 +391,13 @@ f.
 encourage et soutient la recherche sur d’autres questions se rapportant au
 traitement avec prescription d’héroïne;
 
-5
-
-812.121.6
 g.
 
-Substances thérapeutiques
-
-soumet chaque année un rapport au Département fédéral de l’intérieur à l'attention du Conseil fédéral.
+soumet chaque année un rapport au Département fédéral de l’intérieur à l’attention du Conseil fédéral.
 
 2 Il peut soutenir les institutions par des contributions à l’exploitation.
 
-Art. 17
-
-Dispositions générales
-
-Toute autorisation est réputée exceptionnelle au sens de l’art. 8, al. 6 et 7, de la loi.
-Nul ne peut prétendre à l’obtention ou ni renouvellement d’une autorisation.
+Art. 174
 Art. 18
 
 Autorisation donnée à l’institution
@@ -426,6 +430,16 @@ est hospitalisé ou qu’il purge une peine privative de liberté de 30 jours au
 l’hôpital ou le service médical de l’établissement pénitentiaire peut, dans des cas
 exceptionnels justifiés, se voir octroyer une autorisation valable pour la durée du
 séjour du patient, sans que les conditions visées par l’al. 1, let. b et d, soient remplies.
+4
+
+6
+
+Abrogé par le ch. I de l'O du 20 mai 2009, avec effet au 1er janv. 2010 (RO 2009 2641).
+
+Prescription médicale d’héroïne
+
+812.121.6
+
 3 L’autorisation destinée à l’institution est valable deux ans. Elle est renouvelée pour
 
 autant que les conditions de son octroi soient remplies.
@@ -454,9 +468,6 @@ Autorisation donnée au patient
 1 L’OFSP octroie à un patient l’autorisation de suivre un traitement avec prescription
 
 d’héroïne dans une institution agréée:
-
-6
-
 a.
 
 s’il remplit les critères d’admission visés à l’art. 4;
@@ -465,17 +476,14 @@ b.
 
 si la direction médicale a proposé son admission au traitement;
 
-Prescription médicale d'héroïne
-
 c.
 
-812.121.6
+si l’autorité cantonale compétente visée à l’art. 15a, al. 5, de la loi ou la
+direction de l’institution ne formule pas d’objections.
 
-si l’autorité cantonale compétente visée à l’art. 15a, al. 5, de la loi ou la direction de l’institution ne formule pas d’objections.
+2 L’autorisation donnée au patient est valable deux ans. Dans les cas justifiés, elle
 
-2 L’autorisation donnée au patient est valable deux ans. Dans les cas justifiés, elle peut
-
-être renouvelée, chaque fois pour une année.
+peut être renouvelée, chaque fois pour une année.
 3 Les
 
 demandes de renouvellement doivent être accompagnées d’un rapport sur
@@ -512,8 +520,14 @@ s’il remet à des tiers ou vend des stupéfiants qui lui ont été remis;
 
 c.
 
-s’il exerce des menaces ou commet des actes de violence envers des membres
-du personnel soignant ou d’autres personnes à l’intérieur de l’institution;
+s’il exerce des menaces ou commet des actes de violence envers des membres du personnel soignant ou d’autres personnes à l’intérieur de
+l’institution;
+
+7
+
+812.121.6
+
+Substances thérapeutiques
 
 d.
 
@@ -535,23 +549,15 @@ Art. 23
 communique à l’OFSP par l’intermédiaire de l’autorité cantonale
 compétente les données personnelles (nom, adresse, date de naissance, lieu d’origine
 et données relatives aux critères d’admission) nécessaires à l’octroi de l’autorisation.
+
 2 Aux fins de contrôler la qualité du traitement au sens de l’art. 16, al. 1, let. c et d,
 
 l’OFSP consulte les dossiers médicaux et les plans thérapeutiques des patients ou
 mandate des tiers à cet effet, qui ont alors l’obligation de garder le secret.
 3 Toute exploitation de données personnelles à des fins de recherche et d’évaluation
 
-est soumise à la loi fédérale du 19 juin 1992 sur la protection des données3 et doit être
-effectuée dans des conditions garantissant l’anonymat.
-3
-
-RS 235.1
-
-7
-
-812.121.6
-
-Substances thérapeutiques
+est soumise à la loi fédérale du 19 juin 1992 sur la protection des données5 et doit
+être effectuée dans des conditions garantissant l’anonymat.
 
 Section 6
 
@@ -562,12 +568,16 @@ Art. 24
 Disposition transitoire
 
 Les autorisations des essais avec prescription d’héroïne délivrées avant l’entrée en
-vigueur de la présente ordonnance restent valables jusqu’à leur échéance mais au plus
-tard jusqu’au 31 décembre 1999.
+vigueur de la présente ordonnance restent valables jusqu’à leur échéance mais au
+plus tard jusqu’au 31 décembre 1999.
 Art. 25
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1999.
 
+5
+
 8
+
+RS 235.1
