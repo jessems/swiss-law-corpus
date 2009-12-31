@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.414"
 title: "Verordnung über die regionale Kulturkonferenz Biel"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/117483/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21374"
 format: "pdf"
 ---
@@ -25,10 +25,12 @@ Regionale Kulturkonferenz Biel
 1 Die regionale Kulturkonferenz Biel (RKK Biel) besteht aus
 
 a
-b
 
 der Einwohnergemeinde Biel und den in dieser Verordnung bezeichneten beitragspflichtigen
 Gemeinden als Finanzierungsträgern,
+
+b
+
 den in dieser Verordnung bezeichneten Kulturinstituten.
 
 2 Der Kanton wirkt in der RKK Biel als Finanzierungsträger mit.
@@ -36,7 +38,7 @@ den in dieser Verordnung bezeichneten Kulturinstituten.
 Art. 2
 Zentrumsgemeinde
 Die Einwohnergemeinde Biel gilt als Zentrumsgemeinde im Sinne von Artikel 13 c Absatz 1 Buchstabe a
-des Kulturförderungsgesetzes [BSG 423.11] .
+des Kulturförderungsgesetzes [BSG 423.11].
 Art. 3
 Organisation und Mitgliedschaft
 1 Die RKK Biel beschliesst selbständig über die ihr zur Erfüllung ihrer Aufgaben zweckmässig scheinende
@@ -51,7 +53,7 @@ Aufgaben
 1 Die RKK Biel nimmt für die Region Biel die Aufgaben wahr, die ihr durch das Kulturförderungsgesetz
 
 zugewiesen sind, insbesondere die Ausarbeitung der Subventionsverträge gemäss Artikel 13 d des
-Kulturförderungsgesetzes [BSG 423.11] .
+Kulturförderungsgesetzes [BSG 423.11].
 2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Biel übernehmen.
 
 II. Kulturinstitute und ihre Finanzierungsträger
@@ -59,24 +61,33 @@ Art. 5
 Bedeutende Kulturinstitute
 In der Region Biel werden nach den Bestimmungen der Artikel 13 b bis 13 f des Kulturförderungsgesetzes
 [BSG 423.11] finanziert
+
 a
-b
-c
 
 die Stiftung Neues Städtebundtheater (Anteil Biel),
+
+b
+
 die Orchestergesellschaft Biel,
+
+c
+
 die Stiftung für das französischsprachige Sprechtheater,
 
 d
-e
 
 die Stiftung Stadtbibliothek Biel,
+
+e
+
 das Museum Schwab (Regiebetrieb der Stadt Biel),
 
 f
-g
 
 die Stiftung Museum Neuhaus,
+
+g
+
 die Stiftung Kunsthaus Centre Pasqu'ART Biel-Bienne.
 
 Art. 6
@@ -95,15 +106,15 @@ Agglomerationsgemeinden
 Statistik ermittelten bernischen Gemeinden der Agglomeration Biel.
 2 Agglomerationsgemeinden im Sinne von Absatz 1 sind Aegerten, Bellmund, Brügg, Busswil bei Büren,
 
-Evilard, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen,
-Tüscherz-Alfermée und Worben.
+Evilard, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen
+und Worben. [Fassung vom 11. 11. 2009]
 Art. 8
 Weitere Gemeinden
 1 Weitere beitragspflichtige umliegende Gemeinden sind Büetigen, Bühl, Büren an der Aare, Diessbach,
 
 Dotzigen, Epsach, Hagneck, Hermrigen, Jens, Kappelen, La Heutte, Ligerz, Lüscherz, Meinisberg,
-Merzligen, Orvin, Péry, Pieterlen, Plagne, Romont, Siselen, Täuffelen, Twann, Vauffelin und Walperswil. [
-Durch den Regierungsrat mit RRB Nr. 1138 vom 20. Mai 1998 berichtigt.]
+Merzligen, Orvin, Péry, Pieterlen, Plagne, Romont, Siselen, Täuffelen, Twann-Tüscherz, Vauffelin und
+Walperswil. [Fassung vom 11. 11. 2009]
 2 Die Gemeinden Aarberg, Grossaffoltern, Lengnau, Lyss und La Neuveville sind in der Region Biel zur
 
 Hälfte beitragspflichtige umliegende Gemeinden. [Durch den Regierungsrat mit RRB Nr. 1138 vom 20. Mai
@@ -128,4 +139,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang
-29. 4. 1998 V BAG 98-29, in Kraft am 1. 8. 1998
+29.4.1998 V
+
+BAG 98–29, in Kraft am 1. 8. 1998
+Änderungen
+11.11.2009 V
+über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
