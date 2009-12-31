@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "845"
 title: "Vollzugsverordnung zum Bundesgesetz über Tierseuchen"
 lang: "de"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/58586/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/58589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
@@ -33,16 +33,16 @@ G 1999 354
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (35KB)
 
 Rechtstext
 
 HTML
 
-PDF (140KB)
+PDF (141KB)
 
-Tabelle der Änderungen der Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale
-Tierseuchenverordnung) vom 14. Dezember 1999 (G 1999 354)
+Tabelle der Änderungen der Vollzugsverordnung zum Bundesgesetz über Tierseuchen
+(Kantonale Tierseuchenverordnung) vom 14. Dezember 1999 (G 1999 354)
 Nr. der
 Änderung
 
@@ -54,48 +54,6 @@ Kantonsblatt
 Jahrgang
 Seite
 
-1.
-
-Änderung
-
-19. 11. 02
-
-—
-
-2.
-
-Änderung
-
-3. 6. 03
-
-—
-
-3.
-
-Änderung
-
-23. 3. 04
-
-—
-
-4.
-
-Änderung
-
-29. 6. 04
-
-5.
-
-Änderung
-
-11. 12. 07
-
-6.
-
-Änderung
-
-15. 1. 08
-
 Gesetzessammlung
 Jahrgang
 Seite
@@ -105,11 +63,27 @@ Geänderte Stellen
 Art der
 Änderung
 
+1.
+
+Änderung
+
+19. 11. 02
+
+—
+
 G 2002 534
 
 §§ 3, 22, 25
 
 geändert
+
+2.
+
+Änderung
+
+3. 6. 03
+
+—
 
 G 2003 205
 
@@ -117,11 +91,25 @@ G 2003 205
 
 geändert
 
+3.
+
+Änderung
+
+23. 3. 04
+
+—
+
 G 2004 216
 
 § 18
 
 geändert
+
+4.
+
+Änderung
+
+29. 6. 04
 
 —
 
@@ -131,6 +119,12 @@ G 2004 361
 
 geändert
 
+5.
+
+Änderung
+
+11. 12. 07
+
 —
 
 G 2007 445
@@ -138,6 +132,12 @@ G 2007 445
 §6
 
 geändert
+
+6.
+
+Änderung
+
+15. 1. 08
 
 —
 
@@ -147,7 +147,19 @@ G 2008 22
 
 geändert
 
-1
+7.
+
+Änderung
+
+27. 11. 09
+
+—
+
+G 2009 451
+
+§§ 22, 25
+
+geändert
 
 SRL Nr. 845
 Vollzugsverordnung
@@ -551,8 +563,8 @@ Fr. 2.–
 je Einwohnerin und Einwohner
 c.
 Beitrag für Tiere der Rindergattung,
-Fr. 4.–
-je Tier, Bestand am Stichtag
+Fr. 7.–
+je Tier, Bestand am Stichtag15
 inkl. Büffel, Bisons usw.
 d.
 Beitrag für Schweine
@@ -572,8 +584,8 @@ Fr. 2.–
 je Tier, Bestand am Stichtag
 f.
 Beitrag für Schafe ab 12 Monaten
-Fr. 1.–
-je Tier, Bestand am Stichtag
+Fr. 4.–
+je Tier, Bestand am Stichtag16
 g.
 Beitrag für Hirsche in Gehegen
 Fr. 1.–
@@ -590,18 +602,25 @@ Fr. –.05
 je Tier, Durchschnittsbestand in
 den letzten 12 Monaten vor dem
 Stichtag
-j.
-Beitrag für Lamas und Alpakas
-Fr. 2.–
-je Tier, Bestand am Stichtag15
 14
+15
+16
 
 SRL Nr. 847
+Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
 
 Nr. 845
+j.
 2
 
 9
+
+Beitrag für Lamas und Alpakas
+
+Fr. 2.–
+
+je Tier, Bestand am Stichtag17
 
 Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig.
 
@@ -610,13 +629,13 @@ Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig.
 Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen
 Viehzählung festgesetzt. Beiträge unter Fr. 5.– werden nicht eingezogen.
 4
+
 Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen
-verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.16
+verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.18
 
 § 23
 
 Inkasso
-
 Der Veterinärdienst sorgt für den Einzug der Beiträge.
 
 § 24
@@ -628,7 +647,6 @@ Beiträge der Bienenhalterinnen und -halter
 Die Bienenhalterinnen und -halter leisten für jedes Volk einen jährlichen Beitrag von
 Fr. 1.–.
 2
-
 Die Beiträge der Bienenhalterinnen und -halter werden von den Sektionen des Kantonalverbandes Luzerner Imkervereine eingezogen und jeweils bis am 30. Juni des laufenden Jahres zusammen mit einem Verzeichnis der Bienenhalterinnen und -halter dem Veterinärdienst abgeliefert.
 
 V. Tierentschädigungen und Bekämpfungskosten
@@ -640,27 +658,27 @@ Höhe und Voraussetzungen der Tierentschädigungen
 
 Die Entschädigungen für Tierverluste infolge hoch ansteckender Seuchen werden gemäss der Tierseuchenverordnung vom Bund geleistet.
 2
-Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes17 gelten folgende Entschädigungen:
+
+Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes19 gelten folgende Entschädigungen:
 a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE),
 Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen,
-b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP) und Actinobacillose
-(APP),
-
-15
+b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP), Actinobacillose
+(APP) und Blauzungenkrankheit (BT),20
+17
 
 Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
 Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde
 Absatz 1 neu gefasst und Absatz 4 eingefügt.
-17
+19
 SR 916.40
-16
+18
 
 10
 
 Nr. 845
 
 c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist,
-d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.18
+d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.21
 3
 
 Entschädigungen werden nicht geleistet oder bei leichtem Verschulden herabgesetzt,
@@ -702,8 +720,10 @@ und Hilfskräfte werden von der Tierseuchenkasse übernommen.
 In besonderen Fällen wie Quarantänierung aus dem Ausland eingeführter Tiere, bei
 Behinderung der seuchenpolizeilichen Organe oder vorschriftswidrigem Verhalten können die Kosten der seuchenpolizeilichen Massnahmen der Tierhalterin oder dem Tierhalter überbunden werden.
 
-18
+20
+21
 
+Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008 (G 2008 22).
 
 Nr. 845
@@ -738,7 +758,7 @@ in Sachen Tierseuchenpolizei, Viehhandel und Fleischkontrolle.
 § 33
 
 Aufhebung eines Erlasses
-Die Verordnung über die Bekämpfung von Tierseuchen (Kantonale Tierseuchenverordnung) vom 23. November 197019 wird aufgehoben.
+Die Verordnung über die Bekämpfung von Tierseuchen (Kantonale Tierseuchenverordnung) vom 23. November 197022 wird aufgehoben.
 
 § 34
 
@@ -751,6 +771,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
 
-19
+22
 
 V XVII 958 (SRL Nr. 845)
