@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.727"
 title: "Regierungsratsbeschluss über den Tarifvertrag für die stationäre Pflege und Behandlung in anerkannten Pflegeheimen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66716/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/66718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12974"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Der Vertrag vom 30. November 2007 zwischen den regierungsrätlich
 anerkannten Pflegeheimen des Kantons Obwalden, vertreten durch
 CURAVIVA, Verband Heime und Institutionen Schweiz und santésuisse, die
 Schweizer Krankenversicherer, für die Vergütung an die stationäre Pflege
-und Behandlung, gültig ab 1. Januar 2008 bis 31. Dezember 2009, wird
-genehmigt.
+und Behandlung, gültig ab 1. Januar 2008 bis am 30. Juni 2010, wird
+genehmigt.3
 Art. 2
 
 Pflegeleistungen
@@ -42,7 +42,7 @@ Der Leistungsumfang der Krankenversicherer aus der obligatorischen
 Krankenpflegeversicherung gemäss Art. 3 Abs. 1 und Art. 3 Abs. 2.2 wird
 wie folgt festgelegt:
 Pauschalen für Pflegeleistungen inkl. MiGeL
-Pauschalen für Pflegeleistungen in den Jahren 2008 und 2009:
+Pauschalen für Pflegeleistungen in den Jahren 2008, 2009 und 2010:4
 BESA-Grad 0
 BESA-Grad 1
 BESA-Grad 2
@@ -56,7 +56,7 @@ Fr. 68.– pro Tag
 Fr. 84.– pro Tag
 
 Mit diesen Pflegepauschalen sind die Leistungen gemäss Art. 7 der
-Krankenpflege-Leistungsverordnung (KLV)3 sowie die Kosten der Gruppen
+Krankenpflege-Leistungsverordnung (KLV)5 sowie die Kosten der Gruppen
 3, 14, 15, 21, 34 und 99 der Mittel- und Gegenständeliste (MiGel, Art. 20,
 KLV) abgegolten, welche nach ein- oder mehrmaligem Gebrauch,
 ausschliesslich für einen Patienten, entsorgt werden müssen
@@ -77,8 +77,8 @@ Einsichtnahme
 
 Der Vertrag kann bei der Staatskanzlei eingesehen werden.
 
-RRB über den Tarifvertrag für die stationäre Pflege und
-Behandlung in anerkannten Pflegeheimen
+Regierungsratsbeschluss über den Tarifvertrag für die stationäre
+Pflege und Behandlung in anerkannten Pflegeheimen
 
 Art. 4
 
@@ -87,7 +87,7 @@ Art. 4
 Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss über den Tarifvertrag für die stationäre Pflege
-und Behandlung in anerkannten Pflegeheimen vom 28. November 20064
+und Behandlung in anerkannten Pflegeheimen vom 28. November 20066
 wird aufgehoben.
 Art. 5
 
@@ -100,16 +100,21 @@ Rechtsmittel
 
 Gegen diesen Beschluss kann gemäss Art. 34 des Bundesgesetzes über
 das Bundesverwaltungsgericht innert 30 Tagen ab Eröffnung beim
-Bundesverwaltungsgericht5 Beschwerde erhoben werden.
+Bundesverwaltungsgericht7 Beschwerde erhoben werden.
 
 1
 2
 3
 4
 5
+6
+7
 
-ABl 2008, 58
+ABl 2008, 58; geändert durch Nachtrag vom 21. Dezember 2009, in Kraft seit 1. Januar
+2010 (ABl 2009, 2213)
 SR 832.10
+Geändert durch Nachtrag vom 21. Dezember 2009
+Geändert durch Nachtrag vom 21. Dezember 2009
 SR 832.112.31
 ABl 2006, 1775
 SR 173.32
