@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/72079/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/72082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "pdf"
 ---
@@ -211,14 +211,13 @@ kannt, so gelten die entsprechenden Leistungen dieser Versiche- StG
 rungen, soweit sie nicht reine Kosten ersetzen, als steuerbares
 Einkommen.
 § 18
+1
 Vorbehältlich abweichender Regelungen in den nachstehenden Art. 28 StG
 Bestimmungen werden die Berufskosten nach der im Bemessungsjahr gültigen Verordnung des Bundes über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer festgesetzt. Die dort im Anhang festgesetzten Pauschalabzüge sind in der Wegleitung zur Steuererklärung abzudrucken.
 2
 Dieser Abzug ist gegebenenfalls für jeden Ehegatten zulässig.
 Der Lohnausweis, den ein Ehegatte im Betrieb, Geschäft oder Gewerbe des andern Ehegatten von diesem erhält, begründet keine
 Abzugsberechtigung im Sinne von Art. 28 StG.
-1
-
 § 19
 1
 Der Pauschalabzug für Weiterbildungs- und Umschulungskosten
@@ -279,7 +278,6 @@ des Gebäudes über 10 Jahre am Ende der Steuerperiode.
 4
 Für Liegenschaften, welche geschäftlich genutzt werden oder deren Bruttomietertrag 90'000 Fr. übersteigt, ist nur der Abzug der effektiven Unterhalts- und Verwaltungskosten möglich.
 § 23
-1
 Nicht abzugsfähig sind insbesondere:
 a) Zinsen mit Anlagekostencharakter wie Baukreditzinsen;
 b) die in Leasingraten enthaltene Zinsquote.
@@ -288,6 +286,8 @@ Für die Wertschriftenverwaltung können pauschal 2,5 %o vom
 Steuerwert der durch Dritte verwalteten Wertschriften, maximal
 3'000 Fr. in Abzug gebracht werden. Für höhere Abzüge sind die
 tatsächlich bezahlten Kosten nachzuweisen.
+1
+
 § 24 6)
 
 6
@@ -385,12 +385,9 @@ Schaffhauser Rechtsbuch 1997
 641.111
 
 V über die direkten Steuern
-
-§ 32
-
-6)
-
+§ 32 6)
 § 33 10)
+
 § 34
 1
 Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen Art. 50 StG
@@ -481,10 +478,7 @@ Schaffhauser Rechtsbuch 1997
 641.111
 
 V über die direkten Steuern
-
-§ 40
-
-3)
+§ 40 3)
 
 § 41
 Als Einrichtung der beruflichen Vorsorge im Sinne von Art. 80 BVG Art. 62 Abs. 1
@@ -827,13 +821,13 @@ oder richtig zu stellen; fehlende Belege sind einzufordern;
 d) die Festsetzung der Steuerfaktoren im Sinne eines Antrages an
 die Kantonale Steuerverwaltung.
 § 70
-1
 Die Steuer- und Liegenschaftskataster der Gemeinden bilden die
 Informationsbasis für die Tätigkeit der Steuerbehörden.
 2
 Für jede Einwohnergemeinde besteht ein Steuerkataster, in den
 sämtliche steuerpflichtigen Personen mit ihren Steuerfaktoren einzutragen sind. Die Grundstücke werden in den Steuerkataster der
 Gemeinde, in deren Gemarkung sie gelegen sind, sowie in denjenigen des Wohnortes jener Personen, welche Eigentum oder Nutzniessung daran haben, eingetragen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -853,15 +847,20 @@ c) die Kopien der vorläufigen Rechnung, Veranlagungsmitteilung
 und Schlussrechnung;
 d) den Liegenschaftenkataster;
 e) die Mitteilungen des Amtes für Grundstückschätzungen.
-§ 72
+§ 72 11)
 1
-Der Kanton liefert sämtliche für das Steuerwesen erforderlichen
-Drucksachen. Die Kosten tragen Kanton und Gemeinden je zur
-Hälfte.
+Die kantonale Steuerverwaltung liefert sämtliche für das Steuerwesen erforderlichen Drucksachen. Die Kosten tragen Kanton und
+Gemeinden je zur Hälfte.
 2
+Die Kosten für die Anwenderprogramme gemäss § 4 Abs. 2 des
+Dekretes betreffend die Organisation des Steuerwesens vom 27.
+November 2000 tragen Kanton und Gemeinden je zur Hälfte. Der
+Anteil der Gemeinden setzt sich zusammen aus einem Sockelbeitrag von 2'000 Franken pro Gemeindesteuerverwaltung zuzüglich
+22 Franken je steuerpflichtige natürliche Person (ohne an der Quelle besteuerte Personen). Massgebend für die Zahl der steuerpflichtigen Personen ist der Verwaltungsbericht des Regierungsrates für
+das Vorjahr.
+3
 Die Besoldung der Angehörigen der Gemeindesteuerverwaltung
-sowie die übrigen aus dem Steuerwesen entstehenden, in Absatz 1
-nicht erwähnten Kosten, fallen zu Lasten der Gemeinden.
+sowie die übrigen aus dem Steuerwesen entstehenden Kosten fallen zu Lasten der Gemeinden.
 § 73
 1
 Die Entschädigung der Gemeinden für die mit der Veranlagung
@@ -876,15 +875,6 @@ steuerpflichtige Person und 1 %o der rechtzeitig abgelieferten Gemeindesteuerbet
 3
 Bei der Bemessung der Entschädigungen gemäss Absatz 1 und 2
 fallen die der Quellensteuer unterliegenden Steuerpflichtigen ausser Betracht.
-§ 74
-1
-Die Mindestbesoldung der Leitung der Gemeindesteuerverwaltung beträgt für das Kantonssteuerwesen der natürlichen Personen
-pro steuerpflichtige Person und Jahr:
-a) für die Veranlagung
-- Grundbesoldung
-15.00 Fr.
-- Zulage für die ersten 200 Steuerpflichtigen
-5.00 Fr.
 18
 
 Schaffhauser Rechtsbuch 1997
@@ -892,13 +882,8 @@ Schaffhauser Rechtsbuch 1997
 641.111
 
 V über die direkten Steuern
+§ 74 12)
 
-- Zulage für die weiteren 300 Steuerpflichtigen
-2.50 Fr.
-b) für den Steuerbezug
-- Zuschlag von 50 % auf den Ansätzen gemäss lit. a.
-2
-Die zusätzliche Besoldung der Leitung der Gemeindesteuerverwaltung ist Sache der Gemeinde.
 § 75
 Die Kantonale Steuerverwaltung führt eine vom Finanzdepartement Art. 127 StG
 zu genehmigende Liste jener Institutionen, denen aufgrund des öffentlichen Interesses durch die Kantonale Steuerverwaltung Auskunft aus den Steuerakten erteilt werden kann. Die Auskunftsbegehren sind an die Kantonale Steuerverwaltung zu richten.
@@ -923,6 +908,9 @@ a) Handänderungen an Grundstücken und Nutzniessungsbestellungen an solchen;
 b) festgestellte oder vermutete Zahlungen für die Einräumung oder Übertragung von Kaufsrechten oder für Eintritte in Kaufverträge;
 c) Zahlungen für Haftgeld, Reuegeld, Konventionalstrafen usw.
 aus nicht zum Grundbucheintrag gelangten Verträgen;
+d) Errichtung und Ablösung privatrechtlicher Dienstbarkeiten oder
+öffentlich-rechtlicher Eigentumsbeschränkungen, soweit sie gegen Entgelt erfolgen.
+
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -933,11 +921,11 @@ Schaffhauser Rechtsbuch 1997
 
 V über die direkten Steuern
 
-d) Errichtung und Ablösung privatrechtlicher Dienstbarkeiten oder
-öffentlich-rechtlicher Eigentumsbeschränkungen, soweit sie gegen Entgelt erfolgen.
 § 79
 Die Stiftungsaufsicht meldet sämtliche Reglements- und Statutenänderungen von Einrichtungen der beruflichen Vorsorge der Kantonalen Steuerverwaltung.
-§ 80 8)
+8)
+
+§ 80
 Das Planungs- und Naturschutzamt meldet der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Zusatzverbilligungsbeiträge gemäss der Bundesgesetzgebung über die Wohnbauförderung ausgerichtet wurden.
 
 Art. 138 Abs. 3
@@ -967,7 +955,8 @@ Sie bestimmt und liefert die Steuererklärungsformulare.
 Aus wichtigen Gründen kann die Frist zur Einreichung der Steuererklärung erstreckt werden.
 § 83
 1
-Das Lohnausweisformular muss von der Arbeitgeberschaft vollständig ausgefüllt und rechtsgültig unterschrieben sein. 4)
+Das Lohnausweisformular muss von der Arbeitgeberschaft voll4)
+ständig ausgefüllt und rechtsgültig unterschrieben sein.
 2
 Werden Lohnausweise mittels EDV erstellt, so hat die Arbeitgeberschaft eine für deren Ausfertigung verantwortliche Person zu
 bezeichnen.
@@ -977,18 +966,17 @@ Eine vereinfachte Deklaration können Personen einreichen, die
 Landwirtschaftsbetriebe bis zu 8 ha landwirtschaftlicher Nutzfläche
 bewirtschaften und deren Spezialbetriebszweig sich beschränkt
 auf:
-
-Schaffhauser Rechtsbuch 1997
+a) 60 Schweinemastplätze oder 10 Mutterschweine und 500 Legehennen oder
+b) eine Hektar Pflanzenbau.
+2
+Sie erfüllen ihre Aufzeichnungspflicht, wenn sie Einnahmen und
+Ausgaben lückenlos nachführen und die entsprechenden HilfsblätSchaffhauser Rechtsbuch 1997
 
 641.111
 
 V über die direkten Steuern
 
-a) 60 Schweinemastplätze oder 10 Mutterschweine und 500 Legehennen oder
-b) eine Hektar Pflanzenbau.
-2
-Sie erfüllen ihre Aufzeichnungspflicht, wenn sie Einnahmen und
-Ausgaben lückenlos nachführen und die entsprechenden Hilfsblätter gemäss besonderer Wegleitung ausfüllen und diese der Steuererklärung beilegen.
+ter gemäss besonderer Wegleitung ausfüllen und diese der Steuererklärung beilegen.
 § 85
 Die Einsprache ist bei der Amtsstelle einzureichen, von der die Zu- Art. 150 StG
 stellung ausgegangen ist.
@@ -1017,11 +1005,14 @@ StG
 zulässig.
 § 90 3)
 § 91
+Art. 166 StG
 Das Revisionsbegehren muss enthalten:
+a) die genaue Bezeichnung der Revisionsgründe unter Anführung
+der Beweismittel;
+b) den Nachweis, dass seit der Entdeckung des Revisionsgrundes
+nicht mehr als 90 Tage verflossen sind;
 
 Schaffhauser Rechtsbuch 1997
-
-Art. 166 StG
 
 1/2010
 
@@ -1031,10 +1022,6 @@ Art. 166 StG
 
 V über die direkten Steuern
 
-a) die genaue Bezeichnung der Revisionsgründe unter Anführung
-der Beweismittel;
-b) den Nachweis, dass seit der Entdeckung des Revisionsgrundes
-nicht mehr als 90 Tage verflossen sind;
 c) einen Antrag, inwieweit der angefochtene Entscheid abzuändern oder aufzuheben sei.
 
 Art. 167 StG
@@ -1047,8 +1034,6 @@ Art. 171 StG
 
 Art. 172 Abs. 2
 StG
-
-22
 
 § 92
 Es dürfen nur Faktoren abgeändert werden, die in direktem Zusammenhang mit dem Revisionsgrund stehen.
@@ -1081,6 +1066,12 @@ Die Steuerbezugsstelle der Gemeindesteuerverwaltung erhebt die
 Kantonssteuern nach Massgabe der der Gemeinde zustehenden
 einfachen Gemeindesteuern. Die Personalsteuer wird von der
 Wohnortsgemeinde der steuerpflichtigen Person erhoben.
+§ 97
+Die Steuerbezugsstellen ziehen die Kantons- und Gemeindesteuern jeweils zusammen ein und teilen die Eingänge im Verhältnis
+der beiden Steuern zueinander auf.
+1
+
+22
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1088,10 +1079,6 @@ Schaffhauser Rechtsbuch 1997
 
 V über die direkten Steuern
 
-§ 97
-1
-Die Steuerbezugsstellen ziehen die Kantons- und Gemeindesteuern jeweils zusammen ein und teilen die Eingänge im Verhältnis
-der beiden Steuern zueinander auf.
 2
 Über die Steuereingänge wird Buch geführt. Die Kantonssteuereingänge der natürlichen Personen sind je auf Ende des darauf folgenden Kalendermonats an die Staatskasse abzuliefern. Die Gemeindesteuereingänge der juristischen Personen sind je auf Ende
 des darauf folgenden Kalendermonats an die Gemeindekassen abzuliefern.
@@ -1101,6 +1088,7 @@ Steuereinzug angemessen zu kürzen.
 4
 Die Kantonale Steuerverwaltung beaufsichtigt den Bezug der
 Kantonssteuern und erlässt die allgemeinen Weisungen.
+
 § 98
 1
 Als Verfalltag (mittlerer Verfall) für periodische Steuern gilt der Art. 175 Abs. 2
@@ -1124,7 +1112,14 @@ der Steuerperiode fällig. Bis Ende des fünften Monates der Steuerperiode ist j
 zuzustellen.
 2
 Die übrigen Steuerforderungen werden mit der Eröffnung der vorläufigen oder endgültigen Veranlagung fällig.
-
+§ 100
+1
+Solange in Rechnung gestellte Steuerbeträge auf vorläufig veran- Art. 178 StG
+lagten Steuern beruhen, finden auf sie die Vorschriften betreffend
+Ausgleichszinsen gemäss Art. 175 StG Anwendung.
+2
+Auf in Rechnung gestellte Steuerbeträge, welche auf einer endgültigen Veranlagung beruhen, wird nach unbenütztem Ablauf der
+Zahlungsfrist ein Verzugszins geschuldet.
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -1133,23 +1128,15 @@ Schaffhauser Rechtsbuch 1997
 
 641.111
 
-Art. 178 StG
-
 V über die direkten Steuern
 
-§ 100
-1
-Solange in Rechnung gestellte Steuerbeträge auf vorläufig veranlagten Steuern beruhen, finden auf sie die Vorschriften betreffend
-Ausgleichszinsen gemäss Art. 175 StG Anwendung.
-2
-Auf in Rechnung gestellte Steuerbeträge, welche auf einer endgültigen Veranlagung beruhen, wird nach unbenütztem Ablauf der
-Zahlungsfrist ein Verzugszins geschuldet.
 3
 Der Verrechnungssteuerrückerstattungsanspruch ist gutzuschreiben und von der ersten Rate der Kantons- und Gemeindesteuern,
 gegebenenfalls, wenn er diese übersteigt, auch von den folgenden
 Raten in Abzug zu bringen.
 4
 Wird der Antrag erst nach der für die Steuererklärung festgesetzten Frist oder nach dem 31. März eingereicht, so erfolgt die Gutschrift am Tag des Eingangs, frühestens per 30. Juni.
+
 § 101
 Für in Rechnung gestellte Bussen und Kosten wird nach Ablauf von
 30 Tagen ein Verzugszins erhoben.
@@ -1160,6 +1147,9 @@ Art. 180 Abs. 1
 StG
 
 Art. 181 StG
+
+Art. 186 Abs. 5
+StG
 
 24
 
@@ -1179,6 +1169,13 @@ Begehren um Stundung sind spätestens bis zur Fälligkeit des
 Steuerbetrages bei der Steuerbezugsstelle einzureichen.
 2
 Ein bewilligter Zahlungsaufschub befreit nicht von der Pflicht, Verzugszinsen zu bezahlen.
+§ 105
+1
+Das Erlassgesuch ist zu begründen, mit den notwendigen Beweismitteln zu ergänzen und bei der zuständigen Steuerbezugsstelle einzureichen.
+2
+Diese hat das Gesuch mit den Veranlagungsakten, den Daten
+über Teilzahlungen, Zahlungsaufforderungen, Stundungsbewilligungen, Betreibungshandlungen sowie mit einer Vernehmlassung
+an die Kantonale Steuerverwaltung weiterzuleiten.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1186,15 +1183,6 @@ Schaffhauser Rechtsbuch 1997
 
 V über die direkten Steuern
 
-§ 105
-1
-Das Erlassgesuch ist zu begründen, mit den notwendigen Be- Art. 186 Abs. 5
-weismitteln zu ergänzen und bei der zuständigen Steuerbezugs- StG
-stelle einzureichen.
-2
-Diese hat das Gesuch mit den Veranlagungsakten, den Daten
-über Teilzahlungen, Zahlungsaufforderungen, Stundungsbewilligungen, Betreibungshandlungen sowie mit einer Vernehmlassung
-an die Kantonale Steuerverwaltung weiterzuleiten.
 § 106
 1
 Der Gemeinderat oder die von ihm bezeichnete Instanz erlassen Art. 187 Abs. 2
@@ -1224,6 +1212,15 @@ Zweiter Teil: Gemeindesteuern
 Die Steuerausscheidung für Selbständigerwerbende und juristische Art. 195 StG
 Personen hat die Kantonale Steuerverwaltung, für Unselbständigerwerbende in der Regel die Gemeindesteuerverwaltung der
 Wohngemeinde vorzunehmen.
+§ 109 4)
+Für landwirtschaftliche Betriebe wird in der Regel keine Steueraus- Art. 195 StG
+scheidung vorgenommen.
+4)
+
+§ 110
+1
+Die beteiligten Gemeinden können im Einverständnis mit der Art. 195 StG
+steuerpflichtigen Person und unter Wahrung der öffentlichen Interessen Ausscheidungsvereinbarungen treffen. Die Ausscheidungs-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1235,28 +1232,20 @@ Schaffhauser Rechtsbuch 1997
 
 V über die direkten Steuern
 
-Art. 195 StG
-
-§ 109 4)
-Für landwirtschaftliche Betriebe wird in der Regel keine Steuerausscheidung vorgenommen.
-
-Art. 195 StG
-
-Art. 196 StG
-
-Art. 198 StG
-
-§ 110 4)
-1
-Die beteiligten Gemeinden können im Einverständnis mit der
-steuerpflichtigen Person und unter Wahrung der öffentlichen Interessen Ausscheidungsvereinbarungen treffen. Die Ausscheidungsvereinbarungen sind schriftlich vorzunehmen und bedürfen der Zustimmung der Kantonalen Steuerverwaltung.
+vereinbarungen sind schriftlich vorzunehmen und bedürfen der Zustimmung der Kantonalen Steuerverwaltung.
 2
 Bei Meinungsverschiedenheiten über Steuerausscheidungen bei
 Unselbständigerwerbenden entscheidet die Kantonale Steuerverwaltung.
 3
 Die Entscheidung der Kantonalen Steuerverwaltung über die
 Steuerausscheidung kann schriftlich und begründet innert 30 Tagen von der Eröffnung an gerechnet durch die Gemeindesteuerverwaltung beim Regierungsrat angefochten werden.
-§ 111 4)
+4)
+
+Art. 196 StG
+
+Art. 198 StG
+
+§ 111
 Bei Wohnortswechsel innerhalb des Kantons werden zuviel bezahlte Steuern an die neue Wohngemeinde weitergeleitet.
 § 112 4)
 Der Gemeindesteuerfuss oder die Gemeindesteuerfüsse finden,
@@ -1275,23 +1264,24 @@ Die Gemeindesteuerverwaltungen sind befugt, Bussen gemäss Art.
 Die nach Art. 199, 202 und 206 durch die Kantonale Steuerverwaltung ausgefällten Bussen verfallen dem Kanton und sind durch die
 Staatskasse einzuziehen.
 
+Art. 200 und
+201 StG
+
 26
+
+§ 115
+Die nach Art. 200 und 201 ausgefällten Bussen werden zwischen
+Gemeinde und Kanton im Verhältnis der Steuerfüsse aufgeteilt. Sie
+werden bei den natürlichen Personen von den Steuerbezugsstellen
+der Gemeinden, bei den juristischen Personen von der Kantonalen
+Steuerverwaltung eingezogen.
 
 Schaffhauser Rechtsbuch 1997
 
 641.111
 
 V über die direkten Steuern
-
-§ 115
-Die nach Art. 200 und 201 ausgefällten Bussen werden zwischen Art. 200 und
-Gemeinde und Kanton im Verhältnis der Steuerfüsse aufgeteilt. Sie 201 StG
-werden bei den natürlichen Personen von den Steuerbezugsstellen
-der Gemeinden, bei den juristischen Personen von der Kantonalen
-Steuerverwaltung eingezogen.
-§ 116
-
-10)
+§ 116 10)
 
 Vierter Teil: Schluss- und
 Übergangsbestimmungen
@@ -1322,6 +1312,14 @@ am 1. Januar 2004 (Amtsblatt 2003, S. 1831).
 am 1. Januar 2006 (Amtsblatt 2005, S. 1711).
 7) Aufgehoben durch RRB vom 8. Januar 2008, in Kraft getreten am 1.
 Januar 2008 (Amtsblatt 2008, S. 35).
+8) Fassung gemäss RRB vom 8. Januar 2008, in Kraft getreten am 1.
+Januar 2008 (Amtsblatt 2008, S. 35).
+9) Fassung gemäss RRB vom 17. Februar 2009, in Kraft getreten am 1.
+Januar 2009 (Amtsblatt 2009, S. 288).
+10) Aufgehoben gemäss RRB vom 17. Februar 2009, in Kraft getreten
+am 1. Januar 2009 (Amtsblatt 2009, S. 288).
+11) Fassung gemäss RRB vom 22. Dezember 2009, in Kraft getreten am
+1. Januar 2010 (Amtsblatt 2009, S. 1953).
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1333,12 +1331,8 @@ Schaffhauser Rechtsbuch 1997
 
 V über die direkten Steuern
 
-8) Fassung gemäss RRB vom 8. Januar 2008, in Kraft getreten am 1.
-Januar 2008 (Amtsblatt 2008, S. 35).
-9) Fassung gemäss RRB vom 17. Februar 2009, in Kraft getreten am 1.
-Januar 2009 (Amtsblatt 2009, S. 288).
-10) Aufgehoben gemäss RRB vom 17. Februar 2009, in Kraft getreten
-am 1. Januar 2009 (Amtsblatt 2009, S. 288).
+12) Aufgehoben durch RRB vom 22. Dezember 2009, in Kraft getreten
+am 1. Januar 2010 (Amtsblatt 2009, S. 1953).
 
 28
 
