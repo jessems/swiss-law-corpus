@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/180.1-063.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/180.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -290,7 +290,7 @@ Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen 
 
 Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenrat gewählten Pfarrerinnen beziehungsweise Pfarrer endet im Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Anhang
+## Anhang[^3]
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
@@ -304,7 +304,7 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 [^1]: OS 62, 482.
 [^2]: ABl 2006, 573.
-[^3]: Noch nicht in Kraft.
+[^3]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
 [^4]: LS 131.1.
 [^5]: LS 175.2.
 [^6]: LS 631.1.
