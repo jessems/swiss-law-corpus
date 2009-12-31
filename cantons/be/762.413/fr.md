@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131098/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/131112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -319,11 +319,11 @@ Schüpfen (au plus tard dès le 1.1.2010)
 
 50. Ligerz
 
-108. Tüscherz-Alfermée
+108. ... [Abrogé le 11. 11. 2009]
 
 51. Loveresse
 
-109. Twann
+109. Twann-Tüscherz [Teneur du 11. 11. 2009]
 
 52. Lüscherz
 
@@ -412,7 +412,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 16. Hermiswil
 
-43. Untersteckholz
+43. ... [Abrogé le 11. 11. 2009]
 
 17. Herzogenbuchsee
 
@@ -460,7 +460,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 3. Conférence régionale des transports de l’Emmental (CRT 3)/Conférence régionale de l’Emmental
 Communes de la CRT 3/ Conférence régionale de l’Emmental
-1. Aeschlen (au plus tard jusqu’au 31.12.2009)
+1. ... [Abrogé le 15. 10. 2008]
 
 33. Lützelflüh
 
@@ -601,8 +601,7 @@ jusqu’au 31.12.2009)
 4. Conférence régionale des transports de Berne-Mittelland (CRT 4)/Conférence régionale de
 Berne-Mittelland
 Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
-1. Aeschlen (au plus tard dès le 1.1.2010)
-[auparavant: CRT Emmental]
+1. ... [Abrogé le 15. 10. 2008]
 
 55. Linden (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
@@ -621,7 +620,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 
 58. Meikirch
 
-5. Ballmoos
+5. ... [Abrogé le 11. 11. 2009]
 
 59. Mirchel (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
@@ -1007,4 +1006,7 @@ ROB 07–118; en vigueur dès le 1. 1. 2008
 Modification
 15.10.2008 O
 ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
-cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
+2010
+11.11.2009 O
+ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
