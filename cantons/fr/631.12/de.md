@@ -1,41 +1,41 @@
 ---
 jurisdiction: "FR"
 number: "631.12"
-title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2009"
+title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/180719/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/180721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32091"
 format: "pdf"
 ---
 
 631.12
 Gesetz
-vom 5. November 2008
+vom 11. November 2009
 
 über den Steuerfuss der direkten Kantonssteuern für die
-Steuerperiode 2009
+Steuerperiode 2010
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 2 des Gesetzes vom 6. Juni 2000 über die direkten
 Kantonssteuern (DStG);
-nach Einsicht in die Botschaft des Staatsrates vom 14. Oktober 2008;
+nach Einsicht in die Botschaft des Staatsrates vom 13. Oktober 2009;
 auf Antrag dieser Behörde,
 
 beschliesst:
 Art. 1
 1 Der Steuerfuss der Kantonssteuern auf dem Einkommen und dem
-Vermögen der natürlichen Personen für die Steuerperiode 2009 beträgt
+Vermögen der natürlichen Personen für die Steuerperiode 2010 beträgt
 100 % der Steuersätze nach den Artikeln 37 Abs. 1 und 62 DStG.
-2 Der Steuerfuss der Quellensteuern für die Steuerperiode 2009 beträgt
+2 Der Steuerfuss der Quellensteuern für die Steuerperiode 2010 beträgt
 100 % der Steuersätze nach den Artikeln 81, 82, 83, 84 und 86 DStG.
 3 Der Steuerfuss der Gewinn- und Kapitalsteuern der juristischen Personen
-sowie der Minimalsteuer für die Steuerperiode 2009 beträgt 100 % der
+sowie der Minimalsteuer für die Steuerperiode 2010 beträgt 100 % der
 Steuersätze nach den Artikeln 110, 113, 114, 121, 122, 126 und 130 DStG.
 Art. 2
 1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
 2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
 dem Finanzreferendum.
-1) Datum des Inkrafttretens: 1. Januar 2009 (StRB 16.12.2008).
+1) Datum des Inkrafttretens: 1. Januar 2010 (StRB 12.1.2010).
 
 1
