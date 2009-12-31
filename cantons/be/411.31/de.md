@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/118342/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -134,9 +134,9 @@ a die Einwohnergemeinden Zollikofen und Kirchlindach (ausgenommen Herrenschwande
 Stuckishaus)
 b
 
-vom Amtsbezirk Fraubrunnen die Einwohnergemeinden Ballmoos, Bangerten, Deisswil bei
+vom Amtsbezirk Fraubrunnen die Einwohnergemeinden Bangerten, Deisswil bei
 Münchenbuchsee, Diemerswil, Jegenstorf, Iffwil, Mattstetten, Moosseedorf, Münchenbuchsee,
-Münchringen, Ruppoldsried, Scheunen, Urtenen, Wiggiswil und Zuzwil
+Münchringen, Ruppoldsried, Scheunen, Urtenen, Wiggiswil und Zuzwil. [Fassung vom 24. 2. 2009]
 
 c
 
@@ -209,7 +209,7 @@ vom Amtsbezirk Courtelary die Einwohnergemeinden La Heutte, Orvin, Péry, Plagne
 c
 
 vom Amtsbezirk Nidau die Einwohnergemeinden Bellmund, Brügg, Ipsach, Ligerz, Nidau,
-Orpund, Port, Safnern, Sutz-Lattrigen, Tüscherz-Alfermée und Twann.
+Orpund, Port, Safnern, Sutz-Lattrigen und Twann-Tüscherz. [Fassung vom 11. 8. 2009]
 
 5. Kirchgemeinde Pieterlen
 umfassend im Amtsbezirk Büren die Gebiete der Einwohnergemeinden Lengnau b. Biel, Meinisberg und
@@ -239,10 +239,10 @@ umfassend das Gebiet des Amtsbezirks Frutigen, ohne die Einwohnergemeinden Aesch
 umfassend das Gebiet des Amtsbezirks Interlaken, ohne die Einwohnergemeinden Brienz, Brienzwiler,
 Hofstetten, Oberried und Schwanden.
 10. Kirchgemeinde Konolfingen
-umfassend vom Amtsbezirk Konolfingen die Gebiete der Einwohnergemeinden Aeschlen, Arni, Biglen,
-Bleiken bei Oberdiessbach, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
-Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen, Oberhünigen, Oberdiessbach, Oberthal, Oppligen,
-Schlosswil, Walkringen und Zäziwil.
+umfassend vom Amtsbezirk Konolfingen die Gebiete der Einwohnergemeinden Arni, Biglen, Bleiken bei
+Oberdiessbach, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen,
+Landiswil, Linden, Mirchel, Niederhünigen, Oberhünigen, Oberdiessbach, Oberthal, Oppligen, Schlosswil,
+Walkringen und Zäziwil. [Fassung vom 5. 8. 2008]
 11. Kirchgemeinde Münsingen
 umfassend vom Amtsbezirk Konolfingen die Gebiete der Einwohnergemeinden Allmendingen, Kiesen,
 Münsingen, Rubigen, Tägertschi , Trimstein und Wichtrach. [Fassung vom 26. 11. 2003]
@@ -379,3 +379,9 @@ BAG 00–4, in Kraft am 1. 1. 2000
 BAG 03–116, in Kraft am 1. 1. 2004
 25.11.2004 GRB
 BAG 04–101, in Kraft am 1. 1. 2005
+5.8.2008 GRB
+BAG 08–104, in Kraft am 1. 1. 2010
+24.2.2009 GRB
+BAG 09–27, in Kraft am 1. 1. 2010
+11.8.2009 GRB
+BAG 09–79, in Kraft am 1. 1. 2010
