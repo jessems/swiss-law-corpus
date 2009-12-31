@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.11.1"
 title: "ARRÊTÉ d'application dans le Canton de Vaud de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct"
 lang: "fr"
-version: "2001-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/81a1d68c-9215-48e4-858a-1ebf0d69ce8e/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/38bf42bf-73e9-4f6c-85c9-d66859ce5b37/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19267"
 format: "portal-html"
 ---
@@ -39,7 +39,7 @@ arrête
 
 ###### Art. 3[^4]
 
-<sup>1</sup> L'autorité de recours, au sens de l'article 104, alinéa 3, LIFD[^1] , est le Tribunal administratif.
+<sup>1</sup> L'autorité de recours, au sens de l'article 104, alinéa 3, LIFD[^1] , est le Tribunal cantonal.
 
 ###### Art. 4
 
@@ -55,7 +55,7 @@ arrête
 
 ###### Art. 6[^5]
 
-<sup>1</sup> L'autorité cantonale compétente en matière de remise d'impôt, au sens de l'article 167, alinéa 3, LIFD[^1] , est l'Administration cantonale de l'impôt fédéral direct. Cette compétence peut être déléguée aux autorités de taxation.
+<sup>1</sup> L'autorité cantonale compétente en matière de remise d'impôt, au sens de l'article 102, alinéa 4, LIFD[^1] , est l'Administration cantonale de l'impôt fédéral direct. Cette compétence peut être déléguée aux autorités de taxation.
 
 ###### Art. 7
 
