@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Einbürgerungsverfahren"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/129516/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/129529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -41,8 +41,9 @@ Art. 3
 Bericht, Auskünfte und Meldepflichten
 1 Die Gemeinde erstellt einen detaillierten Bericht gestützt auf die eingereichten Unterlagen und die
 
-durchgeführten Erhebungen gemäss der Wegleitung des Amtes für Migration und Personenstand und
-beurteilt die Eignung für die Einbürgerung.
+durchgeführten Erhebungen gemäss der Wegleitung Einbürgerungsverfahren des Zivilstands- und
+Bürgerrechtsdiensts des Kantons Bern [Fassung vom 12. 8. 2009] und beurteilt die Eignung für die
+Einbürgerung.
 2 Die Gesuchstellerinnen und Gesuchsteller sind verpflichtet, den Behörden, die sich mit dem
 
 Einbürgerungsgesuch befassen, alle für die Beurteilung des Gesuches erforderlichen Auskünfte über den
@@ -51,8 +52,9 @@ erteilen.
 3 Treten vor dem Abschluss des Verfahrens folgende Gegebenheiten ein, ist die Gemeinde, bei der das
 
 Gesuch eingereicht worden ist, durch die Gesuchstellerin oder den Gesuchsteller unverzüglich darüber zu
-informieren und zu dokumentieren, damit die Gemeinde die Änderungen im Formular nachträgt oder den
-Kanton informiert, wenn das Gesuch bereits weitergeleitet worden ist:
+informieren und zu dokumentieren, damit die Gemeinde die Änderungen im Formular nachträgt oder das
+Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) [Fassung vom 12. 8. 2009]
+informiert, wenn das Gesuch bereits weitergeleitet worden ist:
 a
 
 Änderungen im Personenstand oder in den Familienverhältnissen,
@@ -67,17 +69,19 @@ der Wegzug aus der Gemeinde.
 
 4 Die persönliche Befragung erfolgt unter Wahrung der Privatsphäre in den Amtsräumen. Auf eine
 
-persönliche Befragung kann verzichtet werden, wenn die Gesuchstellerin oder der Gesuchsteller der
-Gemeinde seit längerer Zeit persönlich bekannt ist und der positiven Behandlung des Gesuches nichts im
-Wege steht.
-Art. 4
+persönliche Befragung kann verzichtet werden, wenn die Gesuchstellerin oder der Gesuchsteller den
+Gemeindebehörden [Fassung vom 12. 8. 2009] seit längerer Zeit persönlich bekannt ist und der positiven
+Behandlung des Gesuches nichts im Wege steht.
 
+Art. 4
 Gebühren
 1. Bemessung
 1 Für die Behandlung des Gesuchs werden kostendeckende Gebühren verlangt.
 2 Ausländische Jugendliche, die ihr Gesuch gestützt auf Artikel 8 Absatz 2 KBüG [BSG 121.1] stellen,
 
-entrichten der Gemeinde eine Gebühr gemäss Absatz 1 in reduzierter Höhe.
+sowie Kinder zwischen dem vollendeten 11. und dem vollendeten 15. Altersjahr, die sich selbstständig
+einbürgern lassen, entrichten der Gemeinde eine Gebühr gemäss Absatz 1 in reduzierter Höhe. [Fassung
+vom 12. 8. 2009]
 3 Erstreckt sich das Gesuch auf unmündige Kinder, entrichten diese keine Gebühren, auch wenn sie
 
 während des Verfahrens mündig werden.
@@ -123,8 +127,7 @@ die in den letzten fünf Jahren ausgestellt worden sind,
 
 e
 
-Bescheinigung über die Bezahlung der Steuern, inkl. Mehrwertsteuern und
-Sozialversicherungsabgaben von Selbständigerwerbenden.
+Bescheinigung über die Bezahlung der Steuern. [Fassung vom 12. 8. 2009]
 
 2 Für unmündige Kinder, die in das Gesuch eines Elternteils eingeschlossen werden, sind ein
 
@@ -146,11 +149,11 @@ Abklärungen und Antrag
 
 [BSG 121.1] erfüllt sind und stellt dem Gemeinderat bzw. dem zuständigen Organ der Burgergemeinde
 Antrag über die Erteilung oder Zusicherung des Gemeindebürgerrechts bzw. des Burgerrechts.
+
 2 Die Abklärungen erstrecken sich auf alle in die Einbürgerung eines Elternteils einzubeziehenden
 
 unmündigen Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder diese Altersgrenze
 voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht gemäss Artikel 3
-
 zu erstellen.
 3 Das Gesuch kann im Einvernehmen mit den betroffenen Personen für höchstens zwei Jahre eingestellt
 
@@ -218,7 +221,9 @@ e
 Erklärung über nicht streitige Angaben zum Personenstand, wenn die Angaben ausnahmsweise
 nicht mit Urkunden belegt werden können.
 
-2 Im Rahmen der Gesuchseinreichung bei der Gemeinde sind folgende Unterlagen einzureichen:
+2 Im Rahmen der Gesuchseinreichung bei der Gemeinde sind beizubringen: [Einleitungssatz Fassung vom
+
+12. 8. 2009]
 
 a
 
@@ -244,20 +249,127 @@ die in den letzten fünf Jahren ausgestellt worden sind,
 
 f
 
-Bescheinigung über die Bezahlung der Steuern, inkl. Mehrwertsteuern und
-Sozialversicherungsabgaben von Selbständigerwerbenden.
+Bescheinigung über die Bezahlung der Steuern, [Fassung vom 12. 8. 2009]
+
+g
+
+Bestätigung über den Besuch des Einbürgerungskurses gemäss Artikel 11a, [Eingefügt am 12. 8.
+2009]
+
+h
+
+Bestätigung der Verständigungsfähigkeit in der Amtssprache des jeweiligen Verwaltungskreises
+gemäss Artikel 11b. [Eingefügt am 12. 8. 2009]
 
 3 Unmündige Kinder, die in das Gesuch eines Elternteils einbezogen werden, haben gestützt auf Absatz 1
 
 nur ihre Geburtsurkunde mit Angaben der Abstammung, den Nachweis über den aktuellen Namen und die
 Staatsangehörigkeit einzureichen. Im Rahmen der Gesuchseinreichung bei der Gemeinde sind der
-Nachweis über den Wohnsitz sowie eine Aufstellung über alle bisherigen Wohnorte und Schulorte
-einzureichen.
+Nachweis über den Wohnsitz sowie eine Aufstellung über alle bisherigen Wohn- und Schulorte
+einzureichen. Vorbehalten bleiben Artikel 11a und 11b. [Fassung vom 12. 8. 2009]
+Art. 11a [Eingefügt am 12. 8. 2009]
+Einbürgerungskurs
+1 Ausländerinnen und Ausländer haben im Rahmen des Einbürgerungsverfahrens bei der Gemeinde
+
+einen von der Gemeinde organisierten Einbürgerungskurs zu besuchen. Die Kurse beinhalten folgende
+Themen:
+a
+
+Aufbau und Organisation des demokratischen Staatswesens,
+
+b
+
+Lebensbedingungen, Arbeiten und Bildung in der Schweiz,
+
+c
+
+Recht im Alltag.
+
+2 Die Kursdauer darf drei Monate nicht überschreiten und hat sich im Rahmen von 12 bis 18 Lektionen zu
+
+45 Minuten zu bewegen.
+3 Bereits besuchte gleichwertige Kurse sind durch die Gemeinden anzuerkennen.
+4 Die Gemeinden können die Kurse zusammen mit anderen Gemeinden durchführen oder die
+
+Durchführung an öffentliche oder private Anbieter delegieren.
+5 Über den Besuch wird eine Bestätigung ausgestellt.
+6 Die Kurskosten gehen vollumfänglich zulasten der Kursteilnehmerinnen und Kursteilnehmer.
+7 Vom Einbürgerungskurs befreit sind:
+
+a
+
+Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind,
+
+b
+
+Personen, die in der Schweiz während mindestens dreier Jahre ohne Unterbruch eine
+Volksschule besucht oder einen Bildungsgang der Sekundarstufe II oder der Tertiärstufe
+absolviert haben.
+
+8 Bei Personen, die geistig behindert sind oder nicht lesen oder schreiben können, ist das Vorgehen von
+
+Fall zu Fall festzulegen.
+9 Der Nachweis des Besuches eines Einbürgerungskurses befreit die Gemeinden nicht von der
+
+Überprüfung der Eignung gemäss Artikel 14 Buchstaben a und b des Bundesgesetzes vom 29. September
+1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG) [SR 141.0].
+Art. 11b [Eingefügt am 12. 8. 2009]
+Verständigungsfähigkeit
+1 Die Verständigungsfähigkeit in der Amtssprache des jeweiligen Verwaltungskreises wird angenommen,
+
+wenn die Gesuchstellerin oder der Gesuchsteller genügende Sprachkenntnisse zur Verständigung mit
+Behörden, Mitbürgerinnen und Mitbürgern besitzen.
+2 Die Verständigungsfähigkeit wird im Rahmen des Einbürgerungsverfahrens mit einer individuellen
+
+Sprachstandanalyse von einer bis zwei Lektionen zu 45 Minuten durch die Gemeinde überprüft. Die
+Sprachstandanalyse besteht aus einem mündlichen und schriftlichen Teil.
+
+3 Die Gemeinden können die Sprachstandanalyse zusammen mit anderen Gemeinden durchführen oder
+
+die Durchführung an öffentliche oder private Anbieter delegieren.
+4 Über die absolvierte Sprachstandanalyse wird eine Bestätigung ausgestellt, die über die
+
+Verständigungsfähigkeit der Gesuchstellerin oder des Gesuchstellers im mündlichen und schriftlichen
+Bereich Auskunft gibt.
+5 Wird das sprachliche Anforderungsprofil gemäss Absatz 1 nicht erreicht, wird der Gesuchstellerin oder
+
+dem Gesuchsteller der Besuch eines Sprachkurses empfohlen.
+6 Die Kosten der Sprachstandanalyse und der Sprachkurse gehen vollumfänglich zulasten der
+
+Gesuchstellerinnen und Gesuchsteller.
+7 Von der Sprachstandanalyse befreit sind:
+
+a
+
+Gesuchstellerinnen und Gesuchsteller, welche die Amtssprache des jeweiligen
+Verwaltungskreises als Muttersprache beherrschen,
+
+b
+
+Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind,
+
+c
+
+Personen, die in der Schweiz während mindestens dreier Jahre ohne Unterbruch eine
+Volksschule besucht oder einen Bildungsgang der Sekundarstufe II oder der Tertiärstufe
+absolviert haben,
+
+d
+
+Personen, die eine Sprachprüfung in der Amtssprache des jeweiligen Verwaltungskreises auf
+dem Sprachniveau A2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen
+des Europarates erfolgreich bestanden haben.
+
+8 Bei Personen, die geistig behindert sind, nicht lesen oder schreiben können oder das sprachliche
+
+Anforderungsprofil trotz absolviertem Sprachkurs nicht erreicht haben, ist das Vorgehen von Fall zu Fall
+festzulegen.
 Art. 12
 Eintreten
 1 Auf das Einbürgerungsgesuch wird eingetreten, wenn der Nachweis erbracht ist, dass sowohl die
 
-bundesrechtlichen als auch die kantonalen Wohnsitzerfordernisse erfüllt sind.
+örtliche Zuständigkeit als auch die bundesrechtlichen und kantonalen Wohnsitzerfordernisse erfüllt sind.
+[Fassung vom 12. 8. 2009]
 2 Sind die kantonalen Wohnsitzerfordernisse nicht erfüllt, kann das Einbürgerungsverfahren eingeleitet
 
 werden, wenn die Bewilligung gemäss Artikel 8 Absatz 3 KBüG [BSG 121.1] vorliegt. Das begründete
@@ -313,7 +425,6 @@ Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) 
 Einbürgerungsbewilligung des Bundesamtes für Migration ein (Art. 13 des Bundesgesetzes vom 29.
 September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts [Bürgerrechtsgesetz, BüG [SR
 141.0]].
-
 Art. 16
 Erteilung des Kantonsbürgerrechts
 1 Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) prüft die
@@ -362,6 +473,7 @@ innert eines Jahres zu vernichten. Vorbehalten bleiben besondere Aufbewahrungsvo
 Vorschriften über die öffentlichen Archive.
 5. Schlussbestimmungen
 Art. 20
+
 Änderung eines Erlasses
 Der Anhang VA der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
 (Gebührenverordnung, GebV [BSG 154.21]) wird wie folgt geändert:
@@ -373,11 +485,17 @@ Art. 22
 Inkrafttreten
 Diese Verordnung tritt am 1. Juni 2006 in Kraft.
 Bern, 1. März 2006
-
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-
 Anhang
 1.3.2006 V
 BAG 06–36, in Kraft am 1. 6. 2006
+Änderungen
+12.8.2009 V
+BAG 09–92, in Kraft am 1. 1. 2010
+Übergangsbestimmungen
+1. Gesuche, die bei der Gemeinde vor dem Inkrafttreten dieser Änderung eingereicht worden sind,
+werden nach bisherigem Recht beurteilt.
+2. Die durch Gesuche gemäss Ziffer 1 eingeleiteten Verfahren sind durch die Gemeindebehörde
+binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.
