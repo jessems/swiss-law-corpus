@@ -3,57 +3,79 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/103510/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
 
 841.311
-20. Juni 2007
+16. September 2009
 
 Einführungsverordnung
 zum Bundesgesetz über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung (EV ELG)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes vom 6. Oktober 2006 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG [SR 831.30]) und
-Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1],
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) [SR 831.30], Artikel 5
+und 6 Absatz 3 des Einführungsgesetzes vom 27. November 2008 zum Bundesgesetz über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG) [BSG 841.31],
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-1. Gegenstand
+1. Jährliche Ergänzungsleistung
 Art. 1
-Diese Verordnung regelt den kantonalen Vollzug der eidgenössischen Bestimmungen über die
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
-2. Jährliche Ergänzungsleistung
-Art. 2
-Aufenthalt in einem Heim im Kanton Bern
-1. Grundsatz
-1 Für Personen, die dauernd oder längere Zeit in einem Heim im Kanton Bern leben, wird der Pflege- und
+Heimdefinition
+1 Als Heim gelten Einrichtungen, die über eine kantonale Betriebsbewilligung gestützt auf die Verordnung
 
-Betreuungsaufwand auf Grund eines im Kanton Bern anerkannten Bewohnerbeurteilungssystems
-erhoben.
+vom 18. September 1996 über die Betreuung und Pflege von Personen in Heimen und privaten
+Haushalten (Heimverordnung, HEV) [BSG 862.51]oder die Pflegekinderverordnung vom 4. Juli 1979 [BSG
+213.223 ] verfügen.
+2 Wurde die Erteilung der Betriebsbewilligung an eine kommunale Stelle delegiert, ist die durch die
+
+kommunale Stelle erteilte Betriebsbewilligung der kantonalen gleichgestellt.
+Art. 2
+Aufenthalt in einem Heim oder Spital im Kanton Bern
+1. Grundsatz
+1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital im Kanton Bern leben, wird der
+
+Pflege- und Betreuungsaufwand aufgrund eines im Kanton Bern anerkannten
+Bewohnerbeurteilungssystems erhoben.
 2 Als Bewohnerbeurteilungssysteme sind im Kanton Bern BESA (Bewohnerinnen-Einstufungs- und
 
 Abrechnungssystem), RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) und ROES
-(Ressourcenorientiertes Einschätzungssystem für die Betreuungs- und Pflegebedürftigkeit von
+(Ressourcen-orientiertes Einschätzungssystem für die Betreuungs- und Pflegebedürftigkeit von
 erwachsenen Behinderten im Wohnbereich) anerkannt.
 3 Bei den Beurteilungssystemen BESA und RAI/RUG ist jeweils Release 2.0 zugelassen.
-4 Das Ergebnis des erhobenen Pflege- und Betreuungsaufwands wird anhand der Tabelle im Anhang der
+4 Das Ergebnis des erhobenen Pflege- und Betreuungsaufwands wird anhand der Tabelle in Anhang 1
 
-entsprechenden Pflegestufe des zentralen Systems zugeordnet. Sie ist für die Berechnung der
-Ergänzungsleistungen massgebend.
+der entsprechenden Pflegestufe des zentralen Systems zugeordnet. Sie ist für die Berechnung der
+Ergänzungsleitungen massgebend.
 5 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind auf einen Tarifausweis
 
 zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist. Diese Angaben sind
-durch eine Ärztin oder einen Arzt sowie durch die Heimleitung auf dem Tarifausweis zu bestätigen.
-Art. 3 [Fassung vom 10. 12. 2008]
-2. Höchstmögliche Heimkosten für Heime der Spital- und Pflegeheimliste
-Für Personen, die dauernd oder längere Zeit in einem Heim leben, das auf der Spital- und Pflegeheimliste
-aufgeführt ist (Art. 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [KVG [SR
-832.10]]) und Art. 8 des Gesetzes betreffend die Einführung der Bundesgesetze über die Kranken-, die
-Unfall- und die Militärversicherung [EG KUMV [BSG 842.11]]), werden als Ausgaben folgende tägliche
-Höchstbeträge anerkannt:
+durch eine Ärztin oder einen Arzt sowie durch die Heim- beziehungsweise Spitalleitung auf dem
+Tarifausweis zu bestätigen.
+Art. 3 [Fassung vom 11. 11. 2009]
+2. Höchstmöglich anrechenbare Kosten für Heime und Spitäler der Spital- und Pflegeheimliste
+Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, das auf der Spital- und
+Pflegeheimliste aufgeführt ist (Art. 39 des Bundesgesetzes vom 18. März 1994 über die
+Krankenversicherung [KVG] [SR 832.10] und Art. 8 des Gesetzes vom 6. Juni 2000 betreffend die
+Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung [EG KUMV])
+[BSG 842.11], werden als Ausgaben folgende tägliche Höchstbeträge anerkannt:
+
+In Heimen und
+Spitälern, die mit den
+Krankenversicherern
+einen TeilpauschalenVertrag abgeschlossen
+haben
+CHF
+
+In Heimen und
+Spitälern, die mit den
+Krankenversicherern
+einen VollpauschalenVertrag abgeschlossen
+haben
+CHF
 
 a
 
@@ -61,21 +83,11 @@ Pflegestufe
 
 0
 
-In Heimen, die mit den
-Krankenversicherern
-einen TeilpauschalenVertrag abgeschlossen
-haben
-CHF
+..........
 
-In Heimen, die mit den
-Krankenversicherern
-einen VollpauschalenVertrag abgeschlossen
-haben
-CHF
+118.75
 
-118.20
-
-118.20
+118.75
 
 b
 
@@ -83,9 +95,11 @@ Pflegestufe
 
 1
 
-149.65
+..........
 
-153.65
+150.50
+
+154.50
 
 c
 
@@ -93,9 +107,11 @@ Pflegestufe
 
 2
 
-181.10
+..........
 
-189.10
+182.25
+
+190.25
 
 d
 
@@ -103,9 +119,11 @@ Pflegestufe
 
 3
 
-212.55
+..........
 
-224.55
+214.00
+
+226.00
 
 e
 
@@ -113,9 +131,11 @@ Pflegestufe
 
 4
 
-244.00
+..........
 
-260.00
+245.75
+
+261.75
 
 f
 
@@ -123,9 +143,11 @@ Pflegestufe
 
 5
 
-275.45
+..........
 
-295.45
+277.50
+
+297.50
 
 g
 
@@ -133,9 +155,11 @@ Pflegestufe
 
 6
 
-306.90
+..........
 
-330.90
+309.25
+
+333.25
 
 h
 
@@ -143,9 +167,11 @@ Pflegestufe
 
 7
 
-338.35
+..........
 
-366.35
+341.00
+
+369.00
 
 i
 
@@ -153,9 +179,11 @@ Pflegestufe
 
 8
 
-369.80
+..........
 
-401.80
+372.75
+
+404.75
 
 k
 
@@ -163,9 +191,11 @@ Pflegestufe
 
 9
 
-401.25
+..........
 
-437.25
+404.50
+
+440.50
 
 l
 
@@ -173,12 +203,14 @@ Pflegestufe
 
 10
 
-432.70
+..........
 
-472.70
+436.25
+
+476.25
 
 Art. 4
-3. Höchst mögliche Heimkosten für übrige Heime
+3. Höchstmöglich anrechenbare Heimkosten für übrige Heime und Spitäler
 Für Personen, die dauernd oder längere Zeit in einem der übrigen Heime leben, werden als Ausgaben
 folgende täglichen Höchstbeträge anerkannt:
 CHF
@@ -188,7 +220,9 @@ Pflegestufe
 
 0
 
-115.–
+........
+
+115.-
 
 b
 
@@ -196,7 +230,9 @@ Pflegestufe
 
 1
 
-120.–
+........
+
+120.-
 
 c
 
@@ -204,7 +240,9 @@ Pflegestufe
 
 2
 
-125.–
+........
+
+125.-
 
 d
 
@@ -212,7 +250,9 @@ Pflegestufe
 
 3
 
-130.–
+........
+
+130.-
 
 e
 
@@ -220,7 +260,9 @@ Pflegestufe
 
 4
 
-135.–
+........
+
+135.-
 
 f
 
@@ -228,7 +270,9 @@ Pflegestufe
 
 5
 
-140.–
+........
+
+140.-
 
 g
 
@@ -236,7 +280,9 @@ Pflegestufe
 
 6
 
-145.–
+........
+
+145.-
 
 h
 
@@ -244,7 +290,9 @@ Pflegestufe
 
 7
 
-150.–
+........
+
+150.-
 
 i
 
@@ -252,7 +300,9 @@ Pflegestufe
 
 8
 
-155.–
+........
+
+155.-
 
 k
 
@@ -260,7 +310,9 @@ Pflegestufe
 
 9
 
-160.–
+........
+
+160.-
 
 l
 
@@ -268,108 +320,396 @@ Pflegestufe
 
 10
 
-165.–
+........
+
+165.-
 
 Art. 5
-Aufenthalt in einem Heim ausserhalb des Kantons Bern
-Für Personen, die dauernd oder längere Zeit in einem Heim ausserhalb des Kantons Bern leben, wird als
-täglicher Höchstbetrag 115 Franken anerkannt. Die Krankenkassenleistungen und eine allfällige
-Hilflosenentschädigung stehen vollumfänglich zur Deckung der Pflegekosten zur Verfügung.
-Art. 6 [Fassung vom 19. 11. 2008]
+Aufenthalt in einem Heim oder Spital ausserhalb des Kantons Bern
+Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital ausserhalb des Kantons Bern
+leben, wird als täglicher Höchstbetrag 115 Franken anerkannt. Die Leistungen der Krankenversicherung
+und eine allfällige Hilflosenentschädigung stehen vollumfänglich zur Deckung der Pflegekosten zur
+Verfügung.
+Art. 6
 Persönliche Auslagen
-Für Personen, die dauernd oder längere Zeit in einem Heim gemäss Artikel 3, 4 oder 5 leben, werden
-monatlich folgende Beträge für persönliche Auslagen anerkannt:
-CHF
+Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital gemäss Artikel 3, 4 oder 5 leben,
+werden monatlich 367 Franken für persönliche Auslagen anerkannt.
+
+2. Vergütung der Krankheits- und Behinderungskosten
+2.1 Allgemeine Bestimmungen
+Art. 7
+Verhältnis zu Leistungen anderer Versicherungen
+1 Ein Anspruch auf die Vergütung der Kosten nach Artikel 6 EG ELG [BSG 841.31] besteht nur, soweit
+
+nicht andere Versicherungen für die Kosten aufkommen.
+2 Der Bezug einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung gilt
+
+nicht als Kostenvergütung einer andern Versicherung.
+Art. 8
+Höhe der zu vergütenden Krankheits- und Behinderungskosten
+1. Grundsatz
+Für Krankheits- und Behinderungskosten werden pro Kalenderjahr höchstens die Beträge nach Artikel 14
+Absätze 3 bis 5 ELG und Artikel 19b der Verordnung des Bundesrates vom 15. Januar 1971 über die
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) [SR 831.301] vergütet.
+Art. 9
+2. Anspruch während eines Teils des Jahres
+Besteht nur während eines Teils des Jahres Anspruch auf jährliche Ergänzungsleistungen, kommt
+trotzdem der ganze Höchstbetrag nach Artikel 8 zur Anwendung.
+Art. 10
+3. Bezug einer Hilflosenentschädigung
+1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG oder Artikel 19b ELV, wird
+
+die Hilflosenentschädigung der IV und der Unfallversicherung von den ausgewiesenen Kosten nach Artikel
+15, 16 und 18 abgezogen. Der Betrag nach Artikel 14 Absatz 3 Buchstabe a ELG darf jedoch nicht
+unterschritten werden.
+2 Hat die Krankenversicherung die Hilflosenentschädigung der IV oder der Unfallversicherung bei der
+
+Berechnung ihrer Vergütung von Pflegekosten zu Hause angerechnet, so wird die Hilflosenentschädigung
+im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+3 Kommt Artikel 14 Absatz 5 ELG zur Anwendung, gelten Absatz 1 und 2 sinngemäss.
+
+Art. 11
+Ort der Kostenentstehung
+1 Es werden die in der Schweiz entstandenen Krankheits- und Behinderungskosten vergütet.
+2 Im Ausland entstandene Kosten werden nur vergütet, wenn
+
 a
 
-Pflegestufe
-
-0–4
-
-367.–
+die medizinischen Massnahmen während eines Auslandaufenthalts notwendig wurden oder
 
 b
 
-Pflegestufe
+medizinisch indizierte Massnahmen nur im Ausland durchgeführt werden konnten.
 
-5–10
+Art. 12
+Zeitlich massgebende Kosten
+Die Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die
+Rechnungsstellung erfolgt ist.
+Art. 13
+Abklärung der Wirtschaftlichkeit und Zweckmässigkeit
+Die AKB kann im Einzelfall die Wirtschaftlichkeit und Zweckmässigkeit von Leistungen durch Fachstellen
+abklären lassen.
+2.2 Die einzelnen Kostenarten
+Art. 14
 
-296.–
+Zahnärztliche Behandlung
+1 Es werden die Kosten von Zahnärztinnen und Zahnärzten vergütet, die über eine kantonale Bewilligung
 
-Art. 7
-Vermögensverzehr
-Altersrentnerinnen und Altersrentnern, die in einem Heim leben, wird ein Fünftel des Reinvermögens als
+zur selbstständigen Berufsausübung des Kantons verfügen, in dem sie ihre Tätigkeit ausüben.
+2 Für die Vergütung sind der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) [Zu
 
-Einnahme angerechnet.
+beziehen bei: Zentralstelle für Medizinaltarife UVG, Postfach 4358, 6002 Luzern] über die Honorierung
+
+zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
+3 Sind die Kosten der Zahnbehandlung (inklusive Labor) voraussichtlich höher als 3000 Franken, ist vor
+
+der Behandlung ein Kostenvoranschlag entsprechend den Tarifpositionen des UV/MV/IV-Tarifs
+einzureichen.
+Art. 15
+Hilfe, Pflege und Betreuung zu Hause
+1. Pflege zu Hause
+1 Als Pflege gelten alle Leistungen gemäss Artikel 7 Absatz 2 der Verordnung des EDI vom 29.
+
+September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) [SR 832.112.31].
+2 Es werden keine Kosten für Leistungen nach Absatz 1 vergütet, ausser für die von Familienangehörigen
+
+erbrachte notwendige Grundpflege im Sinne von Artikel 7 Absatz 2 Buchstabe c Ziffer 1 KLV.
+3 Ausgewiesene Kosten für die von Familienangehörigen erbrachte notwendige Grundpflege (Abs. 2)
+
+werden mit 25 Franken pro Stunde und höchstens 9600 Franken pro Jahr vergütet, wenn die oder der
+Familienangehörige nicht in die EL-Berechnung eingeschlossen ist.
+Art. 16
+2. Hilfe und Betreuung zu Hause
+1 Ausgewiesene Kosten für die Hilfe und Betreuung zu Hause, die infolge Alter, Invalidität, Unfall oder
+
+Krankheit notwendig ist, werden vergütet.
+2 Hat ein öffentlicher oder gemeinnütziger Träger einen nach Einkommens- und Vermögensverhältnissen
+
+abgestuften Tarif, wird der tiefste Tarif angewendet.
+3 Die Kosten für Leistungen von privaten Trägern werden vergütet, wenn die Kosten jenen von
+
+öffentlichen oder gemeinnützigen Trägern entsprechen.
+4 Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken pro Stunde und höchstens
+
+im Umfang der Erwerbseinbusse vergütet, wenn die oder der Familienangehörige
+a
+
+nicht in die EL-Berechnung eingeschlossen ist,
+
+b
+
+durch die Hilfe und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleidet und
+
+c
+
+das ordentliche AHV-Alter noch nicht erreicht hat.
+
+Art. 17
+3. Hilfe und Betreuung im Haushalt
+1 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden vergütet.
+2 Die Vergütung von Kosten für Leistungen von öffentlichen oder gemeinnützigen Trägern richtet sich
+
+nach Artikel 16 Absatz 2, jene für Leistungen von privaten Trägern nach Artikel 16 Absatz 3.
+3 Die Kosten für Leistungen von Familienangehörigen oder Drittpersonen, die nicht über eine anerkannte
+
+Spitex-Organisation eingesetzt sind, werden nur vergütet, wenn die oder der Familienangehörige oder die
+Drittperson nicht im gleichen Haushalt wie die versicherte Person lebt. Vergütet werden höchstens 25
+Franken pro Stunde und höchstens 4800 Franken pro Jahr.
+Art. 18
+4. Hilfe, Pflege und Betreuung von Personen mit schwerer oder mittelschwerer Hilflosigkeit durch direkt
+angestelltes Personal
+1 Kosten für arbeitsvertraglich direkt angestelltes Personal für Pflege und Betreuung werden zu Hause
+
+wohnenden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere
+Hilflosigkeit nur vergütet, wenn
+
+a
+
+diese Leistungen nicht durch einen nach Artikel 51 der Verordnung des Bundesrates vom 27.
+Juni 1995 über die Krankenversicherung (KVV) [SR 832.102] zugelassenen Leistungserbringer
+erbracht werden können und
+
+b
+
+vorgängig von einer von der AKB bestimmten Fachperson Art und Umfang der Leistungen, die im
+konkreten Fall nicht von einem nach Artikel 51 KVV zugelassenen Leistungserbringer erbracht
+werden können, und das Anforderungsprofil der anzustellenden Person festgelegt worden ist.
+
+2 Wird eine Person angestellt, die das festgelegte Anforderungsprofil nicht erfüllt, werden keine Kosten
+
+vergütet.
+Art. 19
+Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
+1 Die Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen, Beschäftigungsstätten und
+
+ähnlichen Tagesstrukturen werden vergütet, wenn
+a
+
+sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält und
+
+b
+
+die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
+
+2 Pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufhält, werden höchstens 45 Franken
+
+vergütet.
+3 Keine Kosten werden vergütet, wenn die behinderte Person
+
+a
+
+für ihre Tätigkeit in der Tagesstruktur mehr als 50 Franken pro Monat in Geld erhält oder
+
+b
+
+bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG.
+
+Art. 20
+Ärztlich angeordnete Bade- und Erholungskuren
+1 Die Kosten für ärztlich angeordnete Badekuren der versicherten Person werden nach Abzug eines
+
+angemessenen Betrags für den Lebensunterhalt vergütet, wenn die versicherte Person während des
+Kuraufenthalts unter ärztlicher Kontrolle stand.
+2 Die Kosten für Erholungskuren der versicherten Person in einem Heim oder Spital und Heim- oder
+
+Spitalaufenthalte der versicherten Person zur Entlastung der Angehörigen werden nach Abzug eines
+angemessenen Betrags für den Lebensunterhalt vergütet, wenn sie ärztlich angeordnet sind.
+3 Die Höchstbeträge der Artikel 3, 4 oder 5 sind sinngemäss anwendbar.
+4 Für im Ausland durchgeführte Bade- und Erholungskuren werden in Abweichung von Artikel 11 Absatz 2
+
+keine Kosten vergütet.
+Art. 21
+Diät
+Ausgewiesene Mehrkosten für eine von einer Ärztin oder einem Arzt verordneten, medizinisch
+erforderlichen Diät gelten als Krankheitskosten, sofern die versicherte Person nicht in einem Heim oder
+Spital lebt. Es wird dafür ein jährlicher Pauschalbetrag von 2100 Franken vergütet.
+Art. 22
+Transporte
+1 Es werden die ausgewiesenen Kosten für folgende Transporte vergütet:
+
+a
+
+Notfalltransporte in der Schweiz,
+
+b
+
+notwendige Verlegungen in der Schweiz,
+
+c
+
+Transporte zur nächstgelegenen medizinischen Behandlungsstelle,
+
+d
+
+Transporte zu Tagesstrukturen (Art. 19).
+
+2 Für die Transporte nach Absatz 1 Buchstaben c und d werden die Kosten für die Benützung der 2.
+
+Klasse eines öffentlichen Verkehrsmittels vergütet. Ist die versicherte Person wegen ihrer Krankheit oder
+Behinderung auf die Benützung eines anderen Transportmittels angewiesen, werden die dafür
+entstandenen Kosten vergütet.
+
+Art. 23
+Hilfsmittel und Pflegehilfsgeräte
+1. Grundsätze der Vergütung
+1 Für Hilfsmittel und Pflegehilfsgeräte nach Anhang 2 werden die Abgabegebühren oder Mietkosten
+
+vergütet.
+2 Anstelle der Abgabegebühren oder Mietkosten werden die Anschaffungskosten vergütet, wenn
+
+a
+
+es sich um einen in Anhang 2 besonders gekennzeichneten Gegenstand handelt oder
+
+b
+
+die voraussichtlichen Abgabegebühren oder Mietkosten höher sind als die Anschaffungskosten.
+
+3 Die Abgabegebühren, Miet- oder Anschaffungskosten von Pflegehilfsgeräten nach Ziffer 2 Anhang 2
+
+werden nur für die Hauspflege vergütet.
+Art. 24
+2. Bescheinigung
+1 Ist die Notwendigkeit, Wirtschaftlichkeit oder Zweckmässigkeit eines Hilfsmittels oder Pflegehilfsgeräts
+
+zweifelhaft, hat die versicherte Person eine Bescheinigung einer Ärztin oder eines Arztes, einer
+Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle vorzulegen.
+2 Bei Hörapparaten muss die Bescheinigung nach Absatz 1 von einer oder einem von der
+
+Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Expertin oder Experten
+ausgestellt sein.
+3 Die Kosten für die Abklärungen werden vergütet.
+
+Art. 25
+3. Vergütung bei Hilfsmitteln der AHV
+Bezügerinnen und Bezüger von Altersrenten der AHV haben Anspruch auf die Vergütung eines Drittels
+des von der AHV geleisteten Kostenbeitrags für Hilfsmittel, die im Anhang zur Verordnung des EDI vom
+28. August 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) [SR 831.135.1]
+aufgeführt sind.
+Art. 26
+4. Im Ausland gekaufte Hilfsmittel und Pflegehilfsgeräte
+Wird ein Hilfsmittel oder Pflegehilfsgerät, für das die Anschaffungskosten vergütet werden, im Ausland
+gekauft, so werden diese Kosten erstattet, wenn der dafür bezahlte Preis deutlich niedriger ist als in der
+Schweiz.
+Art. 27
+5. Abgabe aus IV-Depots und Rücknahme
+1 Ist ein Hilfsmittel oder Pflegehilfsgerät, das leihweise abgegeben wird, in einem IV-Depot vorhanden, so
+
+besteht kein Anspruch auf die Abgabe eines neuen Geräts.
+2 Für die Rücknahme, Einlagerung und Weiterverwendung von Hilfsmitteln und Pflegehilfsgeräten, die
+
+leihweise abgegeben werden, sind die Bestimmungen der Verordnung des EDI vom 29. November 1976
+über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) [SR 831.232.51] sinngemäss
+anwendbar.
+Art. 28
+6. Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten
+Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten sind die
+Bestimmungen der HVI sinngemäss anwendbar.
+Art. 29
+Kostenbeteiligung nach Artikel 64 KVG
+1 Vergütet wird die Kostenbeteiligung nach Artikel 64 KVG für Leistungen, die die obligatorische
+
+Krankenversicherung nach Artikel 24 KVG übernimmt.
+2 Hat eine versicherte Person eine Krankenversicherung mit höherer Franchise als nach Artikel 103
+
+Absatz 1 KVV gewählt, so wird ihr eine Kostenbeteiligung von höchstens 1000 Franken pro Jahr vergütet.
+3 Der tägliche Beitrag an die Kosten des Aufenthalts im Spital nach Artikel 64 Absatz 5 KVG wird nicht
+
+vergütet.
 3. Organisation und Verfahren
-Art. 8
+Art. 30
 Zuständigkeit und Anmeldung
-1 Zuständig für die Festsetzung und Auszahlung der Ergänzungsleistungen ist die Ausgleichskasse des
+1 Für die Festsetzung und Auszahlung der Ergänzungsleistungen ist die Ausgleichskasse des Kantons
 
-Kantons Bern (AKB).
+Bern (AKB) zuständig.
 2 Der Anspruch auf Ergänzungsleistungen ist schriftlich bei der AHV-Zweigstelle am Wohnsitz der
 
 Ansprecherin oder des Ansprechers geltend zu machen.
 3 Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre oder seine Interessen nicht
 
 selber vertreten kann.
-Art. 9
+Art. 31
 Prüfung der Angaben
-Die AHV-Zweigstelle prüft die Angaben auf ihre Vollständigkeit und Richtigkeit, nimmt in der Regel eine
-Vorberechnung des möglichen Anspruchs vor und leitet die Akten zusammen mit ihrem Antrag an die AKB
-weiter.
-Art. 10
+Die AHV-Zweigstelle prüft die Angaben auf ihre Vollständigkeit und Richtigkeit und klärt den Sachverhalt
+ab, nimmt in der Regel eine Vorberechnung des möglichen Anspruchs vor und leitet die Akten zusammen
+mit ihrem Antrag an die AKB weiter.
+Art. 32
 Entscheid und Auszahlung
 1 Die AKB prüft den Antrag der AHV-Zweigstelle und eröffnet der Ansprecherin oder dem Ansprecher den
 
 Entscheid mit Verfügung.
-2 Sie überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postkonto. In einzelnen Fällen
+2 Die AKB überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postkonto. In einzelnen
 
-kann sie die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
-Auszahlung mit Auflagen verbinden.
+Fällen kann sie
+a
+
+die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
+Auszahlung mit Auflagen verbinden,
+
+b
+
+in Rechnung gestellte, noch nicht bezahlte Krankheits- und Behinderungskosten direkt der
+Rechnungsstellerin oder dem Rechnungssteller vergüten.
+
 3 In begründeten Fällen können die Ergänzungsleistungen auf Antrag der Bezügerin oder des Bezügers
 
-auch bar ausbezahlt werden.
-Art. 11
+bar ausbezahlt werden
+Art. 33
 Verrechnung
 Rückforderungen von geleisteten Prämienverbilligungen aufgrund der Kantonalen
-Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [BSG 842.111.1]) können mit fälligen
+Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV) [BSG 842.111.1] können mit fälligen
 Ergänzungsleistungen verrechnet werden.
 4. Übergangs- und Schlussbestimmungen
-Art. 12
-Übergangsbestimmungen
-Für die Vergütung von Krankheits- und Behinderungskosten nach Artikel 14 Absatz 1 ELG gelten die
-Artikel 3 bis 18 der Bundesverordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen (ELKV [SR 831.301.1]) längstens bis zum 31.
-Dezember 2010.
-Art. 13
-Nicht mehr anwendbares Recht
-Die Artikel 1 Absatz 1, 3 Absatz 1 und Artikel 4 des Gesetzes vom 16. November 1989 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK [BSG 841.31]) sind
-nicht mehr anwendbar.
-Art. 14
-Aufhebung eines Erlasses
-Die Verordnung vom 20. Dezember 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELVK [BSG 841.311]) wird aufgehoben.
-Art. 15
+Art. 34
+An ein Heim angegliederte Wohnungen
+1 An ein Heim angegliederte Wohnungen gelten längstens bis zum 31. Dezember 2012 als Teil eines
 
+anerkannten Heims, wenn
+a
+
+das Heim über eine Betriebsbewilligung nach HEV verfügt,
+
+b
+
+ein Notrufsystem vorhanden ist und im Falle eines Notrufs innerhalb von 15 Minuten jemand, der
+die Situation einschätzen und entsprechende Hilfe anfordern kann, bei der Wohnungsbewohnerin
+oder dem -bewohner ist,
+
+c
+
+allen Wohnungsbewohnerinnen und -bewohnern ein Tarifausweis mit Pflegestufe 0 mit dem
+Vermerk «Wohnheimmodell» ausgestellt wird,
+
+d
+
+der Übertritt in die stationäre Pflege des Heims jederzeit möglich ist und
+
+e
+
+alle Mahlzeiten und die Wohnungsreinigung in der Taxe inbegriffen sind.
+
+2 Als anrechenbare Ausgabe wird höchstens der Betrag der Pflegestufe 0 nach Artikel 4 anerkannt.
+
+Art. 35
+Änderung von Erlassen
+1. Verordnung vom 10. September 1980 über Inkassohilfe und Bevorschussung von
+Unterhaltsbeiträgen für Kinder: [BSG 213.221]
+2. Verordnung vom 18. Dezember 2002 über das Grundstückdateninformationssystem (GRUDISVerordnung): [BSG 215.321.5]
+Art. 36
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2008 in Kraft und gilt längstens bis zum 31. Dezember 2012.
-Bern, 20. Juni 2007
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+Bern, 16. September 2009
 Im Namen des Regierungsrates
-Der Präsident: Gasche
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Departement des Innern genehmigt am ...
+Vom Eidgenössischen Departement des Innern genehmigt am 6. November 2009
 Anhang 1
 zu Artikel 2
 Pflegestufen
-des zentralen
-Systems
-(Art. 2)
-
 BESA-Punkte
+des zentralen
 (Teil- und
-Vollpauschalen)
+Systems (Art. 2) Vollpauschalen
 
 RAI/RUG-Gruppen RAI/RUG-Gruppen ROES-Punkte
 (Teilpauschalen)
@@ -425,10 +765,8 @@ CA1, PC1, RMA,
 RVA, RUB, RLA,
 RHA
 
-PB2, BB1, IB1,
-BB2, CA1, PC1
-
-13–16
+PB2, BB1, IB1, BB2, 13–16
+CA1, PC1
 
 5
 
@@ -504,12 +842,155 @@ RUC, SE3
 37–40
 
 Anhang 2
-20.6.2007 EV
-BAG 07–76, in Kraft am 1. 1. 2008
+
+zu Artikel 23
+1.
+
+Hilfsmittel
+
+1.1*
+
+Schuhwerk
+
+Kostspielige orthopädische
+Änderungen von
+Konfektionsschuhen.
+
+1.2*
+
+Starbrillen oder Kontaktlinsen
+nach Staroperation
+
+Für provisorische Starbrillen
+direkt nach der Operation werden
+nur die Mietkosten vergütet.
+
+1.3
+
+Hilfsmittel für Blinde und
+hochgradig Sehschwache
+
+a
+
+Blindenlangstöcke
+
+b
+
+Blindenführhunde
+
+c
+
+Punktschriftschreibmaschinen
+
+d
+
+Abspielgeräte für Tonträger
+
+1.4
+
+Hilfsmittel für den Kontakt mit der
+Umwelt
+
+a
+
+Automatische Schreibgeräte
+
+Sofern eine versicherte Person
+wegen Lähmung sprech- und
+schreibunfähig ist und nur mit
+Hilfe eines solchen Geräts mit
+der Umwelt in Kontakt treten
+kann.
+
+b
+
+Abspielgeräte für Tonträger
+
+Zum Abspielen von auf Tonträger
+gesprochener Literatur, falls eine
+gelähmte versicherte Person
+nicht in der Lage ist,
+selbstständig Bücher zu lesen.
+
+c
+
+Seitenwendegeräte
+
+Sofern eine versicherte Person
+die Voraussetzungen für ein
+Abspielgerät für Tonträger erfüllt
+und das Seitenwendegerät
+anstelle des Abspielgeräts
+benutzt.
+
+d
+
+Steuergeräte zur selbstständigen Sofern eine schwerstgelähmte
+Bedienung des Telefons
+versicherte Person, die nicht in
+einem Spital oder einer
+spezialisierten Institution für
+Chronischkranke untergebracht
+ist, nur durch diese Vorrichtung
+mit der Umwelt in Kontakt treten
+kann.
+
+2.
+
+Pflegehilfsgeräte
+
+a
+
+Automatische Zusätze zu
+Sanitäreinrichtungen
+
+Sofern die Eignung der
+versicherten Person als
+Führhundehalterin oder -halter
+erwiesen ist und sie sich dank
+dieser Hilfe ausserhalb des
+Hauses selbstständig
+fortbewegen kann.
+
+Zum Abspielen von auf
+Tonträgern gesprochener
+Literatur.
+
+Sofern die versicherte Person
+ohne diesen Behelf allein nicht
+zur betreffenden Körperhygiene
+fähig ist.
+
+b
+
+Krankenheber
+
+Sofern ärztlich bescheinigt ist,
+dass ein Krankenheber für die
+Hauspflege notwendig ist.
+
+c
+
+Elektrobetten
+
+Sofern ärztlich bescheinigt ist,
+dass ein Elektrobett für die
+Hauspflege eine absolute
+Notwendigkeit ist.
+
+d*
+
+Nachtstühle
+
+e
+
+Aufzugständer (Bettgalgen)
+
+Legende:
+*: Es werden die Anschaffungskosten vergütet.
+Anhang 3
+16.9.2009 EV
+BAG 09–108, in Kraft am 1. 1. 2010
 Änderungen
-5.11.2008 EV
-BAG 08–127, in Kraft am 1. 1. 2009
-19.11.2008 EV
-BAG 08–129, in Kraft am 1. 1. 2009
-10.12.2008 EV
-BAG 09–3, in Kraft am 1. 1. 2009
+11.11.2009 V
+BAG 09–141, in Kraft am 1. 1. 2010
