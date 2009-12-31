@@ -3,281 +3,261 @@ jurisdiction: "BS"
 number: "695.110"
 title: "Verordnung zum Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/19106/de"
+version: "2010-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.110/versions/3797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4432"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gebäudeversicherungsgesetz: V
 
 695.110
 
 Verordnung zum Gebäudeversicherungsgesetz
-Vom 14. August 1973
-Der Regierungsrat des Kantons Basel-Stadt erlässt, gestützt auf das
-Gebäudeversicherungsgesetz vom 22. März 19731), folgende Verordnung:
 
-i. organisation
-Regierungsrat
-§ 1.2) Der Regierungsrat setzt die Entschädigung der Verwaltungskommission fest, genehmigt das Geschäftsreglement, den Voranschlag,
-den Jahresbericht und die Jahresrechnung sowie die Anstellung und
-den Lohn des Direktors.
-2
-Das Finanzdepartement vermittelt den Verkehr zwischen dem Regierungsrat und der Gebäudeversicherung.
-Verwaltungskommission
-§ 2.3) Die Verwaltungskommission besteht aus dem Vorsteher des Finanzdepartements als Präsidenten und sechs weiteren Mitgliedern.
-2
-Die Leitung der Gebäudeversicherung steht der Verwaltungskommission zu. Ihr obliegt insbesondere
+Vom 14. August 1973 (Stand 1. Januar 2010)
+
+Der Regierungsrat des Kantons Basel-Stadt
+
+erlässt, gestützt auf das Gebäudeversicherungsgesetz vom 22. März 1973[^1], folgende Verordnung:
+
+# I. Organisation
+
+###### § 1 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat setzt die Entschädigung der Verwaltungskommission fest, genehmigt das Geschäftsreglement, den Voranschlag, den Jahresbericht und die Jahresrechnung sowie die Anstellung und den Lohn des Direktors. \*
+
+<sup>2</sup> Das Finanzdepartement vermittelt den Verkehr zwischen dem Regierungsrat und der Gebäudeversicherung. \*
+
+###### § 2 Verwaltungskommission
+
+<sup>1</sup> Die Verwaltungskommission besteht aus dem Vorsteher des Finanzdepartements als Präsidenten und sechs weiteren Mitgliedern. \*
+
+<sup>2</sup> Die Leitung der Gebäudeversicherung steht der Verwaltungskommission zu. Ihr obliegt insbesondere
+
 – die Ausarbeitung des Geschäftsreglements,
+
 – die Anstellung des Direktors,
+
 – die Genehmigung von Rückversicherungsverträgen,
+
 – die Aufstellung des Voranschlages, die Entgegennahme des Jahresberichtes und der Jahresrechnung,
-– die Anlage des Reservefonds.
-Direktion
-§ 3.4) Die Direktion führt die Geschäfte der Gebäudeversicherung,
-vertritt sie nach aussen und vollzieht die Beschlüsse der vorgesetzten
-Organe und Behörden.
-2
-Die übrigen Mitarbeiter der Gebäudeversicherung werden durch die
-Direktion angestellt, welche auch deren Anstellungsbedingungen im
-Rahmen des Personal- und Lohngesetzes des Kantons Basel-Stadt festlegt.
-3
-Die Direktion bestimmt die Mitglieder der Schatzungskommission.
 
-1)
+– die Anlage des Reservefonds. \*
 
-SG 695.100.
-§ 1: Abs. 1 geändert durch RRB vom 6. 11. 2001 (wirksam seit 1. 1. 2002); Abs. 2
-geändert durch V vom 10. 6. 1980.
-3)
-§ 2: Abs. 1 geändert durch V vom 10. 6. 1980; Abs. 2 geändert durch RRB vom
-6. 11. 2001 (wirksam seit 1. 1. 2002).
-4)
-§ 3 Abs. 2 und 3 beigefügt durch RRB vom 6. 11. 2001 (wirksam seit 1. 1. 2002).
-2)
+###### § 3 Direktion
 
-1
-1. 1. 2007 75
+<sup>1</sup> Die Direktion führt die Geschäfte der Gebäudeversicherung, vertritt sie nach aussen und vollzieht die Beschlüsse der vorgesetzten Organe und Behörden.
 
-695.110
+<sup>2</sup> Die übrigen Mitarbeiter der Gebäudeversicherung werden durch die Direktion angestellt, welche auch deren Anstellungsbedingungen im Rahmen des Personal- und Lohngesetzes des Kantons Basel-Stadt festlegt. \*
 
-Gebäudeversicherung
+<sup>3</sup> Die Direktion bestimmt die Mitglieder der Schatzungskommission. \*
 
-Kontrollstelle
-§ 4. Die Kontrollstelle prüft jährlich die Rechnung der Gebäudeversicherung und berichtet darüber der Verwaltungskommission.
+###### § 4 Kontrollstelle
 
-ii. versicherungspflicht
-Gebäudebegriff
-§ 5. Als Gebäude gilt jedes Erzeugnis der Bautätigkeit, das einen gedeckten und benützbaren Raum birgt und für einen dauernden Zweck
-erstellt ist.
-2
-Nicht als Gebäude gelten:
-a) provisorische, für kurze Zeit erstellte Bauten, wie Bau- und Verkaufsbaracken, Messebuden usw.;
-b) selbständige Silos und Lagertanks ohne Gebäudecharakter;
-c) Kunstbauten öffentlicher Verkehrswege, wie Brücken, Passerellen, Unterführungen usw. Versichert sind jedoch Teile von solchen, sofern sie Gebäudecharakter haben.
-Ausschluss von der Versicherung
-§ 6. Die Verfügung über den Ausschluss eines Gebäudes von der Versicherung ist dem Eigentümer, den Grundpfandgläubigern und dem
-Grundbuchamt schriftlich mitzuteilen.
-Bauversicherung
-§ 7.5) Als wesentliche Investitionen am Gebäude gelten Bauarbeiten,
-deren Kosten voraussichtliche Mehrwerte von mindestens Fr. 50 000.–
-ergeben.
-Anmeldung zur Versicherung
-§ 8.6) Die Bauversicherung ist schriftlich anzumelden. Die Gebäudeversicherung verlangt die nötigen Unterlagen.
-2
-Als Beginn der Bauarbeiten gilt der Zeitpunkt, an dem erstmals Bauteile mit dem Baugrund oder einem bestehenden Gebäude endgültig
-verbunden werden.
+<sup>1</sup> Die Kontrollstelle prüft jährlich die Rechnung der Gebäudeversicherung und berichtet darüber der Verwaltungskommission.
 
-5)
-6)
+# II. Versicherungspflicht
 
-2
+###### § 5 Gebäudebegriff
 
-§ 7 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
-§ 8 Abs. 3 aufgehoben durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+<sup>1</sup> Als Gebäude gilt jedes Erzeugnis der Bautätigkeit, das einen gedeckten und benützbaren Raum birgt und für einen dauernden Zweck erstellt ist.
 
-Gebäudeversicherungsgesetz: V
+<sup>2</sup> Nicht als Gebäude gelten:
 
-695.110
+- a) provisorische, für kurze Zeit erstellte Bauten, wie Bau- und Verkaufsbaracken, Messebuden usw.;
+- b) selbständige Silos und Lagertanks ohne Gebäudecharakter;
+- c) Kunstbauten öffentlicher Verkehrswege, wie Brücken, Passerellen, Unterführungen usw. Versichert sind jedoch Teile von solchen, sofern sie Gebäudecharakter haben.
 
-iii. versicherungswerte
-Neuwert
-§ 9.7) Der Neuwert entspricht dem Kostenaufwand, der für die Wiederherstellung eines Gebäudes gleicher Art, gleicher Grösse, gleichen
-Standards und gleichen Ausbaues unter Verwendung neuzeitlicher Materialien und Anwendung zeitgemässer Baumethoden erforderlich ist.
-Ausnahmen von der Neuwertversicherung
-§ 9a.8) Wichtige Gründe im Sinne von § 6 des Gesetzes liegen beispielsweise vor:
-a) wenn gegen bau- oder feuerpolizeiliche Vorschriften verstossen
-wird;
-b) wenn ein Gebäude nicht wieder aufgebaut werden kann;
-c) wenn Kunst-, Historische oder Liebhaberwerte bestehen.
-Zeitwert
-§ 10. Der Zeitwert entspricht dem Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes zufolge Alters, Abnützung oder anderer Gründe eingetreten ist.
-Kunst-, Historischer, Liebhaberwert9)
-§ 11.9) Kunst-, Historische und Liebhaberwerte können auf Antrag
-des Gebäudeeigentümers durch Abschluss einer freiwilligen Zusatzversicherung (Kunstwertversicherung) gegen Feuer- und Elementarschäden gemäss § 17 und § 18 des Gebäudeversicherungsgesetzes versichert werden. Diese Zusatzversicherung ist eine Erstrisikoversicherung und wird nicht der Teuerung angepasst.
-2
-Der zu versichernde Wert wird durch den Gebäudeeigentümer festgelegt und muss der Gebäudeversicherung mittels Plänen, Fotografien,
-Expertisen oder anderweitig dokumentiert werden.
-Ermittlung der Versicherungswerte
-§ 12.10) Die Versicherungswerte werden im Schatzungsverfahren
-durch zwei unabhängige Schatzungsexperten ermittelt.
+###### § 6 Ausschluss von der Versicherung
 
-7)
+<sup>1</sup> Die Verfügung über den Ausschluss eines Gebäudes von der Versicherung ist dem Eigentümer, den Grundpfandgläubigern und dem Grundbuchamt schriftlich mitzuteilen.
 
-§ 9 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
-§ 11 wird zu § 9a durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006); lit. c in
-der Fassung desselben RRB.
-9)
-§ 11 samt Titel in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1.
-2006).
-10)
-§ 12 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
-8)
+###### § 7 \* Bauversicherung
 
-3
-1. 1. 2007 75
+<sup>1</sup> Als wesentliche Investitionen am Gebäude gelten Bauarbeiten, deren Kosten voraussichtliche Mehrwerte von mindestens CHF 50'000 ergeben.
 
-695.110
+###### § 8 Anmeldung zur Versicherung
 
-Gebäudeversicherung
+<sup>1</sup> Die Bauversicherung ist schriftlich anzumelden. Die Gebäudeversicherung verlangt die nötigen Unterlagen.
 
-Überprüfung des Versicherungswertes
-§ 13. Der Gebäudeeigentümer und die Gebäudeversicherung können jederzeit die Überprüfung des Versicherungswertes eines Gebäudes verlangen.
-2
-Verlangt der Eigentümer eine Neuschatzung, ohne dass das Gebäude
-seit der letzten Schatzung wesentliche Ausbauten erfahren hat, hat der
-Eigentümer die Kosten zu übernehmen.
-3
-Diese Kosten betragen 0,25% des neuen Versicherungswertes, mindestens jedoch Fr. 100.– und höchstens Fr. 1000.– je Gebäude.
-Sonstige Gebühren
-§ 14. Für die Bekanntgabe der Adressen von Gebäudeeigentümern,
-für die Ausstellung eines Versicherungsauszuges und für sonstige
-schriftliche Bemühungen der Gebäudeversicherung wird eine Gebühr
-von Fr. 10.– bis 100.– erhoben.
-Anpassung der Versicherungswerte
-§ 15. Die Anpassung der Versicherungswerte erfolgt in Anlehnung
-an einen allgemein anerkannten Baukostenindex.
-2
-Jede Anpassung der Versicherungswerte ist im Kantonsblatt zu veröffentlichen und den Gebäudeeigentümern schriftlich bekannt zu
-geben.
+<sup>2</sup> Als Beginn der Bauarbeiten gilt der Zeitpunkt, an dem erstmals Bauteile mit dem Baugrund oder einem bestehenden Gebäude endgültig verbunden werden.
 
-iv. finanzierung
-Prämienbezug
-§ 16.11) Die Gebäudeversicherung erhebt die Prämien für das laufende Jahr zu Beginn eines Kalenderjahres.
-2
-Entsprechend § 13 des Gesetzes erfolgen bei Handänderungen keine
-Prämienaufteilungen durch die Gebäudeversicherung.
-Prämienzahlung
-§ 17.12) Die Prämienrechnungen sind innert 30 Tagen seit Rechnungsstellung zu bezahlen. Nach dieser Frist sind die säumigen Eigentümer
-zu mahnen. Nach der ersten, gebührenfreien Mahnung wird pro Mahnung eine Mahngebühr von CHF 40 erhoben; für weitere Inkassomassnahmen eine Umtriebsgebühr von CHF 50. Die Gebäudeversicherung
-verlangt einen Verzugszins von 5% ab Ablauf der Zahlungsfrist gemäss
-Rechnung.
+<sup>3</sup> ... \*
 
-11)
-12)
+# III. Versicherungswerte
 
-4
+###### § 9 \* Neuwert
 
-§ 16 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991).
-§ 17 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+<sup>1</sup> Der Neuwert entspricht dem Kostenaufwand, der für die Wiederherstellung eines Gebäudes gleicher Art, gleicher Grösse, gleichen Standards und gleichen Ausbaues unter Verwendung neuzeitlicher Materialien und Anwendung zeitgemässer Baumethoden erforderlich ist.
 
-Gebäudeversicherungsgesetz: V
+###### § 9a \* Ausnahmen von der Neuwertversicherung
 
-695.110
+<sup>1</sup> Wichtige Gründe im Sinne von § 6 des Gesetzes liegen beispielsweise vor:
 
-v. reservefonds
-Reservefonds
-§ 18.13) Der Reservefonds ist zu äufnen, bis er 5,5‰ des Versicherungskapitals erreicht.
+- a) wenn gegen bau- oder feuerpolizeiliche Vorschriften verstossen wird;
+- b) wenn ein Gebäude nicht wieder aufgebaut werden kann;
+- c) wenn Kunst-, Historische oder Liebhaberwerte bestehen.
 
-vi. versicherungsleistungen
-Begriff der Wiederherstellung
-§ 19. Ein Gebäude gilt als wiederhergestellt, wenn es am alten Ort im
-gleichen Umfang und Ausbau wieder errichtet oder instandgestellt
-worden ist. Die Wiederherstellung kann auch in unmittelbarer Nähe erfolgen.
-Entschädigungsgrundsätze
-§ 20. Mehrkosten für beschleunigte Wiederherstellung aus betrieblichen oder sonstigen Gründen werden nicht vergütet.
-2
-Nicht beschädigte Gebäudeteile sind nicht zu vergüten.
-3
-Stehen die Kosten für die Behebung eines Schadens zu diesem selbst
-in einem offensichtlichen Missverhältnis und erleidet das Gebäude
-oder der beschädigte Gebäudeteil durch Belassung des Schadens
-weder eine Beeinträchtigung in der Funktion noch eine Einbusse in seinem Gesamtaussehen, kann die Gebäudeversicherung die Übernahme
-der Behebungskosten teilweise oder ganz ablehnen.
-vii. verfahren im schadenfall
-Auszahlung der Entschädigung
-§ 21. Bei der Wiederherstellung wird die Entschädigung ausbezahlt,
-sobald der Schaden vollständig behoben ist.
-2
-Bei grösseren Schäden können Teilzahlungen geleistet werden.
-3
-Bei Nichtwiederherstellung wird die Entschädigung erst ausbezahlt,
-wenn der Schadenplatz ordnungsgemäss geräumt ist.
+###### § 10 Zeitwert
 
-13)
+<sup>1</sup> Der Zeitwert entspricht dem Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes zufolge Alters, Abnützung oder anderer Gründe eingetreten ist.
 
-§ 18: Promillesatz erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
+###### § 11 \* Kunst-, Historischer, Liebhaberwert
 
-5
-1. 1. 2007 75
+<sup>1</sup> Kunst-, Historische und Liebhaberwerte können auf Antrag des Gebäudeeigentümers durch Abschluss einer freiwilligen Zusatzversicherung (Kunstwertversicherung) gegen Feuer- und Elementarschäden gemäss § 17 und § 18 des Gebäudeversicherungsgesetzes versichert werden. Diese Zusatzversicherung ist eine Erstrisikoversicherung und wird nicht der Teuerung angepasst.
 
-695.110
+<sup>2</sup> Der zu versichernde Wert wird durch den Gebäudeeigentümer festgelegt und muss der Gebäudeversicherung mittels Plänen, Fotografien, Expertisen oder anderweitig dokumentiert werden.
 
-Gebäudeversicherung
+###### § 12 \* Ermittlung der Versicherungswerte
 
-viii. schadenverhütung und schadenbekämpfung
-Weitere Aufgaben der Gebäudeversicherung
-§ 22. Die Gebäudeversicherung sorgt für den Erfahrungsaustausch
-zwischen der Technischen Kommission der Vereinigung Kantonaler
-Feuerversicherungen, den Feuerpolizeiorganen der kantonalen Gebäudeversicherungen und den zuständigen baselstädtischen Behörden.
-2
-Die Gebäudeversicherung beteiligt sich im Rahmen der gesetzlichen
-Möglichkeiten an der Bearbeitung von Aufgaben der Schadenverhütung und -bekämpfung.
-3
-Die Gebäudeversicherung fördert auf geeignete Weise das Interesse
-der Öffentlichkeit an der Schadenverhütung.
-Aufwendungen – Feuerschutzfonds
-§ 23.14) Die jährlichen Aufwendungen an den Feuerschutzfonds betragen 35% der Prämieneinnahmen.
-2
-Davon wird die Hälfte der Finanzverwaltung als Beitrag an die Kosten des Löschwesens überwiesen.
-3
-Das Fondsvermögen wird auf 10 Mio. Franken begrenzt. Die Prämienrabatte können dem Feuerschutzfonds belastet werden.
+<sup>1</sup> Die Versicherungswerte werden im Schatzungsverfahren durch zwei unabhängige Schatzungsexperten ermittelt.
 
-ix. schluss- und übergangsbestimmungen
-Übertragung besonderer Aufgaben
-§ 24. Der Regierungsrat kann die Gebäudeversicherung mit der
-Durchführung von Aufgaben ausserhalb ihres Tätigkeitsgebietes betrauen, wenn dies im Interesse des Kantons liegt.
-2
-Die Gebäudeversicherung ist hiefür angemessen zu entschädigen.
-Verzicht auf rückwirkende Erhebung der Prämien
-§ 25.15)
+###### § 13 Überprüfung des Versicherungswertes
 
-14)
+<sup>1</sup> Der Gebäudeeigentümer und die Gebäudeversicherung können jederzeit die Überprüfung des Versicherungswertes eines Gebäudes verlangen.
 
-§ 23 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991); der Prozentsatz in Abs. 1 erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
-15)
-§ 25 (Übergangsbestimmung) ist als hinfällig zu betrachten.
+<sup>2</sup> Verlangt der Eigentümer eine Neuschatzung, ohne dass das Gebäude seit der letzten Schatzung wesentliche Ausbauten erfahren hat, hat der Eigentümer die Kosten zu übernehmen.
 
-6
+<sup>3</sup> Diese Kosten betragen 0,25% des neuen Versicherungswertes, mindestens jedoch CHF 100 und höchstens CHF 1'000 je Gebäude.
 
-Gebäudeversicherungsgesetz: V
+###### § 14 Sonstige Gebühren
 
-695.110
+<sup>1</sup> Für die Bekanntgabe der Adressen von Gebäudeeigentümern, für die Ausstellung eines Versicherungsauszuges und für sonstige schriftliche Bemühungen der Gebäudeversicherung wird eine Gebühr von CHF 10 bis 100 erhoben.
 
-Aufhebung des bisherigen Rechts
-§ 26. Durch diese Verordnung werden aufgehoben:
-a) die Verordnung zum Brandversicherungsgesetz vom 31. Oktober
-1908;
-b) die Verordnung betreffend die Elementarschadenversicherung
-vom 15. Juni 1936;
-c) der Regierungsratsbeschluss vom 18. Dezember 1948 betreffend
-die Einführung einer einheitlichen Bewertungsgrundlage für die
-Einschatzung der Gebäude;
-d) der Regierungsratsbeschluss vom 29. März 1949 über die fakultative Versicherung von Neubauten.
-Inkrafttreten
-§ 27. Diese Verordnung ist zu publizieren; sie tritt mit dem Gesetz auf
-den 1. Januar 1974 in Wirksamkeit.
+###### § 15 Anpassung der Versicherungswerte
 
-7
-1. 1. 2007 75
+<sup>1</sup> Die Anpassung der Versicherungswerte erfolgt in Anlehnung an einen allgemein anerkannten Baukostenindex.
+
+<sup>2</sup> Jede Anpassung der Versicherungswerte ist im Kantonsblatt zu veröffentlichen und den Gebäudeeigentümern schriftlich bekannt zu geben.
+
+# IV. Finanzierung
+
+###### § 16 \* Prämienbezug
+
+<sup>1</sup> Die Gebäudeversicherung erhebt die Prämien für das laufende Jahr zu Beginn eines Kalenderjahres.
+
+<sup>2</sup> Entsprechend § 13 des Gesetzes erfolgen bei Handänderungen keine Prämienaufteilungen durch die Gebäudeversicherung.
+
+###### § 17 \* Prämienzahlung
+
+<sup>1</sup> Die Prämienrechnungen sind innert 30 Tagen seit Rechnungsstellung zu bezahlen. Nach dieser Frist sind die säumigen Eigentümer zu mahnen. Nach der ersten, gebührenfreien Mahnung wird pro Mahnung eine Mahngebühr von CHF 40 erhoben; für weitere Inkassomassnahmen eine Umtriebsgebühr von CHF 50. Die Gebäudeversicherung verlangt einen Verzugszins von 5% ab Ablauf der Zahlungsfrist gemäss Rechnung.
+
+# V. Reservefonds
+
+###### § 18 Reservefonds
+
+<sup>1</sup> Der Reservefonds ist zu äufnen, bis er 5,5‰ des Versicherungskapitals erreicht. \*
+
+# VI. Versicherungsleistungen
+
+###### § 19 Begriff der Wiederherstellung
+
+<sup>1</sup> Ein Gebäude gilt als wiederhergestellt, wenn es am alten Ort im gleichen Umfang und Ausbau wieder errichtet oder instandgestellt worden ist. Die Wiederherstellung kann auch in unmittelbarer Nähe erfolgen.
+
+###### § 20 Entschädigungsgrundsätze
+
+<sup>1</sup> Mehrkosten für beschleunigte Wiederherstellung aus betrieblichen oder sonstigen Gründen werden nicht vergütet.
+
+<sup>2</sup> Nicht beschädigte Gebäudeteile sind nicht zu vergüten.
+
+<sup>3</sup> Stehen die Kosten für die Behebung eines Schadens zu diesem selbst in einem offensichtlichen Missverhältnis und erleidet das Gebäude oder der beschädigte Gebäudeteil durch Belassung des Schadens weder eine Beeinträchtigung in der Funktion noch eine Einbusse in seinem Gesamtaussehen, kann die Gebäudeversicherung die Übernahme der Behebungskosten teilweise oder ganz ablehnen.
+
+# VII. Verfahren im Schadenfall
+
+###### § 21 Auszahlung der Entschädigung
+
+<sup>1</sup> Bei der Wiederherstellung wird die Entschädigung ausbezahlt, sobald der Schaden vollständig behoben ist.
+
+<sup>2</sup> Bei grösseren Schäden können Teilzahlungen geleistet werden.
+
+<sup>3</sup> Bei Nichtwiederherstellung wird die Entschädigung erst ausbezahlt, wenn der Schadenplatz ordnungsgemäss geräumt ist.
+
+# VIII. Schadenverhütung und Schadenbekämpfung
+
+###### § 22 Weitere Aufgaben der Gebäudeversicherung
+
+<sup>1</sup> Die Gebäudeversicherung sorgt für den Erfahrungsaustausch zwischen der Technischen Kommission der Vereinigung Kantonaler Feuerversicherungen, den Feuerpolizeiorganen der kantonalen Gebäudeversicherungen und den zuständigen baselstädtischen Behörden.
+
+<sup>2</sup> Die Gebäudeversicherung beteiligt sich im Rahmen der gesetzlichen Möglichkeiten an der Bearbeitung von Aufgaben der Schadenverhütung und -bekämpfung.
+
+<sup>3</sup> Die Gebäudeversicherung fördert auf geeignete Weise das Interesse der Öffentlichkeit an der Schadenverhütung.
+
+###### § 23 \* Aufwendungen – Feuerschutzfonds
+
+<sup>1</sup> Die jährlichen Aufwendungen an den Feuerschutzfonds betragen 31% der Prämieneinnahmen. \*
+
+<sup>2</sup> Davon wird die Hälfte der Finanzverwaltung als Beitrag an die Kosten des Löschwesens überwiesen.
+
+<sup>3</sup> Das Fondsvermögen wird auf 10 Mio. Franken begrenzt. Die Prämienrabatte können dem Feuerschutzfonds belastet werden.
+
+# IX. Schluss- und Übergangsbestimmungen
+
+###### § 24 Übertragung besonderer Aufgaben
+
+<sup>1</sup> Der Regierungsrat kann die Gebäudeversicherung mit der Durchführung von Aufgaben ausserhalb ihres Tätigkeitsgebietes betrauen, wenn dies im Interesse des Kantons liegt.
+
+<sup>2</sup> Die Gebäudeversicherung ist hiefür angemessen zu entschädigen.
+
+###### § 25 …
+
+###### § 26 Aufhebung des bisherigen Rechts
+
+<sup>1</sup> Durch diese Verordnung werden aufgehoben:
+
+- a) die Verordnung zum Brandversicherungsgesetz vom 31. Oktober 1908;
+- b) die Verordnung betreffend die Elementarschadenversicherung vom 15. Juni 1936;
+- c) der Regierungsratsbeschluss vom 18. Dezember 1948 betreffend die Einführung einer einheitlichen Bewertungsgrundlage für die Einschatzung der Gebäude;
+- d) der Regierungsratsbeschluss vom 29. März 1949 über die fakultative Versicherung von Neubauten.
+
+###### § 27 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie tritt mit dem Gesetz auf den 1. Januar 1974 in Wirksamkeit.
+
+KB 22.08.1973
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.08.1973 | 01.01.1974 | Erlass | Erstfassung | KB 22.08.1973 |
+| 10.06.1980 | *keine Angabe* | § 1 Abs. 2 | geändert | - |
+| 10.06.1980 | *keine Angabe* | § 2 Abs. 1 | geändert | - |
+| 11.12.1990 | 01.01.1991 | § 16 | totalrevidiert | - |
+| 11.12.1990 | 01.01.1991 | § 23 | totalrevidiert | - |
+| 25.11.1997 | 01.01.1998 | § 18 Abs. 1 | geändert | - |
+| 06.11.2001 | 01.01.2002 | § 1 Abs. 1 | geändert | - |
+| 06.11.2001 | 01.01.2002 | § 2 Abs. 2 | geändert | - |
+| 06.11.2001 | 01.01.2002 | § 3 Abs. 2 | geändert | - |
+| 06.11.2001 | 01.01.2002 | § 3 Abs. 3 | geändert | - |
+| 13.09.2005 | 01.01.2006 | § 7 | totalrevidiert | - |
+| 13.09.2005 | 01.01.2006 | § 8 Abs. 3 | geändert | - |
+| 13.09.2005 | 01.01.2006 | § 9 | totalrevidiert | - |
+| 13.09.2005 | 01.01.2006 | § 9a | totalrevidiert | - |
+| 13.09.2005 | 01.01.2006 | § 11 | totalrevidiert | - |
+| 13.09.2005 | 01.01.2006 | § 12 | totalrevidiert | - |
+| 05.12.2006 | 14.12.2006 | § 17 | totalrevidiert | - |
+| 18.08.2009 | 01.01.2010 | § 23 Abs. 1 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.08.1973 | 01.01.1974 | Erstfassung | KB 22.08.1973 |
+| § 1 Abs. 1 | 06.11.2001 | 01.01.2002 | geändert | - |
+| § 1 Abs. 2 | 10.06.1980 | *keine Angabe* | geändert | - |
+| § 2 Abs. 1 | 10.06.1980 | *keine Angabe* | geändert | - |
+| § 2 Abs. 2 | 06.11.2001 | 01.01.2002 | geändert | - |
+| § 3 Abs. 2 | 06.11.2001 | 01.01.2002 | geändert | - |
+| § 3 Abs. 3 | 06.11.2001 | 01.01.2002 | geändert | - |
+| § 7 | 13.09.2005 | 01.01.2006 | totalrevidiert | - |
+| § 8 Abs. 3 | 13.09.2005 | 01.01.2006 | geändert | - |
+| § 9 | 13.09.2005 | 01.01.2006 | totalrevidiert | - |
+| § 9a | 13.09.2005 | 01.01.2006 | totalrevidiert | - |
+| § 11 | 13.09.2005 | 01.01.2006 | totalrevidiert | - |
+| § 12 | 13.09.2005 | 01.01.2006 | totalrevidiert | - |
+| § 16 | 11.12.1990 | 01.01.1991 | totalrevidiert | - |
+| § 17 | 05.12.2006 | 14.12.2006 | totalrevidiert | - |
+| § 18 Abs. 1 | 25.11.1997 | 01.01.1998 | geändert | - |
+| § 23 | 11.12.1990 | 01.01.1991 | totalrevidiert | - |
+| § 23 Abs. 1 | 18.08.2009 | 01.01.2010 | geändert | - |
+
+[^1]: SG 695.100.
