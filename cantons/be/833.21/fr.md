@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "833.21"
 title: "Gesetz über die Einigungsämter"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103949/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/103960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19988"
 format: "pdf"
 ---
@@ -48,23 +48,23 @@ conflits collectifs. En cas d'échec des négociations devant cet office de conc
 
 II. Organisation et composition des chambres de conciliation
 Art. 4
-Arrondissements et composition [Teneur du 23. 6. 2003]
-1 Le canton est divisé en cinq arrondissements qui comprennent chacun une chambre de conciliation.
+Chambres de conciliation et composition [Teneur du 28. 3. 2006]
+1 Une chambre de conciliation est constituée dans chacune des cinq régions administratives du canton.
 
-[Teneur du 23. 6. 2003]
+[Teneur du 28. 3. 2006]
 2 Chaque chambre de conciliation est formée d'un président et de quatre membres. Il est nommé en outre
 
 deux suppléants pour remplacer le président et deux suppléants pour chaque membre. [Teneur du 23. 6.
 2003]
-3 Le Conseil-exécutif assigne par voie d'ordonnance les communes aux arrondissements. [Introduit le 23.
-
-6. 2003]
+3 ... [Abrogé le 28. 3. 2006]
 
 Art. 5
 Eligibilité
-1 Le président, ses suppléants, les membres et leurs suppléants doivent avoir leur domicile dans
+1 Le président, ses suppléants, les membres et leurs suppléants doivent avoir leur domicile dans la région
 
-l'arrondissement respectif et avoir le droit de vote en matière cantonale. [Teneur du 23. 6. 2003]
+administrative concernée [Teneur du 28. 3. 2006] et avoir le droit de vote en matière cantonale. [Teneur du
+
+23. 6. 2003]
 2 Le président et ses suppléants doivent être titulaires du brevet [Teneur du 23. 6. 2003] bernois d'avocat
 
 ou de notaire.
@@ -97,15 +97,14 @@ Secrétaire
 
 d'une chambre de conciliation.
 Art. 9
-Assermentation
-Le président, ses suppléants, les membres et leurs suppléants, ainsi que le secrétaire et son suppléant
-sont assermentés par le préfet de leur district.
+... [Abrogé le 28. 3. 2006]
 III. Procédure de médiation
 Art. 10
 Compétence à raison du lieu
-1 Est compétente à raison du lieu pour régler un conflit collectif la chambre de conciliation dans
+1 Est compétente à raison du lieu pour régler un conflit collectif la chambre de conciliation dans la région
 
-l'arrondissement de laquelle se trouve la majorité des places de travail concernées. [Teneur du 23. 6. 2003]
+administrative [Teneur du 28. 3. 2006] de laquelle se trouve la majorité des places de travail concernées.
+[Teneur du 23. 6. 2003]
 2 Si le président de la chambre décline la compétence de la chambre à raison du lieu, la Direction de
 
 l'économie publique désigne alors la chambre de conciliation compétente.
@@ -119,19 +118,19 @@ Procédure préalable
 Le président doit, seul, dans un premier stade, tenter d'obtenir un accord à l'amiable entre les parties. A
 cet effet, il les convoque à un entretien informel.
 Art. 13
-
 Convocation
+
 1 Si les parties ne tombent pas d'accord, le président convoque sans délai la chambre de conciliation.
 2 Il désigne les membres appelés à siéger. Dans la mesure du possible, doivent être désignés les
 
 membres familiarisés avec la branche à laquelle appartiennent les parties. Dans le choix des membres,
 les membres issus des milieux d'employeurs et de travailleurs doivent, en outre, siéger dans une égale
 proportion.
-3 Les articles 10 à 14 du code de procédure civile du canton de Berne sont applicables par analogie à
+3 Les dispositions [Teneur du 28. 3. 2006] du code de procédure civile du canton de Berne sont applicables
 
-l'incapacité et à la récusation des membres de la chambre de conciliation. En cas de nécessité, la
-Direction de l'économie publique complète la composition de la chambre de conciliation en faisant appel à
-des membres de chambres d'arrondissements voisins.
+par analogie à l'incapacité et à la récusation des membres de la chambre de conciliation. En cas de
+nécessité, la Direction de l'économie publique complète la composition de la chambre de conciliation en
+faisant appel à des membres de chambres d'arrondissements voisins.
 Art. 14
 Défaut ou retard des membres
 1 Les membres et suppléants qui, sans motif valable et sans s'être fait excuser suffisamment tôt, ne
@@ -238,8 +237,8 @@ l'économie publique.
 2 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
 
 Art. 25
-
 Droit antérieur
+
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 a
 
@@ -260,6 +259,9 @@ Approuvé par le Conseil fédéral le 5 septembre 1978
 Appendice
 7.2.1978 L
 BL 1978/32; en vigueur dès le 1. 11. 1978
-Modification
+Modifications
 23.6.2003 L
 ROB 03–117 (art. 38); L sur le marché du travail (LMT); en vigueur dès le 1. 1. 2004
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
