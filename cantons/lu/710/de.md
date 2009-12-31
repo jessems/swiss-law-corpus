@@ -3,134 +3,22 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60954/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-710
-
-Titel
-
+Nr. 710
 Natur- und Landschaftsschutzverordnung
-
-Abkürzung
-
-NLV
-
-Datum
-
-4. Juni 1991
-
-Inkrafttreten
-
-1. Juli 1991
-
-Fundstelle
-
-K 1991 1409 und G 1991 137
-
-Änderungen
-
-Tabelle (20KB)
-
-Rechtstext
-
-HTML
-
-PDF (142KB)
-
-Tabelle der Änderungen der Natur- und Landschaftsschutzverordnung vom 4. Juni 1991 (G 1991
-137)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-16. 12. 97
-23. 3. 04
-
-—
-—
-
-G 1997 453
-G 2004 176
-
-geändert
-geändert
-
-3.
-
-Änderung
-
-30. 11. 07
-
-—
-
-G 2007 412
-
-§§ 7, 11–13, 19, 20
-Titel vor § 1; §§ 1, 3, 7,
-9, 17–21
-Titel nach § 1; § 1a
-§§ 4, 6, 9, Titel
-vor den §§ 10, 13, § 14,
-Titel vor § 18, §§ 18–21
-Erlasstitel, Titel vor § 3,
-§§ 3, 11, 13
-§3
-
-4.
-
-Änderung
-
-11. 12. 07
-
-—
-
-G 2007 445
-
-1
-
-eingefügt
-aufgehoben
-geändert
-geändert
-
-SRL Nr. 710
-Natur- und Landschaftsschutzverordnung
-vom 4. Juni 1991*
+vom 4. Juni 1991* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 19901,
 auf Antrag des Justizdepartementes,
 beschliesst:
 
-I. Zuständigkeit2
+I. Zuständigkeit 2
 § 13
 1
 
@@ -139,10 +27,11 @@ a. ist das zuständige Departement nach dem Gesetz über den Natur- und Landscha
 b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
 2
 
-Die Dienststelle Umwelt und Energie nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
+Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und
+Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse
+wahr. 5
 
-* K 1991 1409 und G 1991 137. Fassung des Titels gemäss Änderung vom 30. November 2007, in
-Kraft seit dem 1. Januar 2008 (G 2007 412).
+* K 1991 1409 und G 1991 137; Abkürzung NLV. Fassung des Titels gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 1
 SRL Nr. 709a
 2
@@ -151,23 +40,23 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 4
 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5
+Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 
 2
 
 Nr. 710
 
-II. Ersatzabgaben5
-§ 1a6
+II. Ersatzabgaben6
+§ 1a7
 
 Festlegung
-
 Die Höhe der Ersatzabgabe im Sinn von § 30 des Gesetzes über den Natur- und Landschaftsschutz und ihre Berechnung sind im Ausnahmebewilligungsentscheid festzulegen.
 
 §2
 1
 
 Berechnung
-
 Für die Berechnung des Wertes von Ersatzland ist dessen Verkehrswert massgeblich.
 
 2
@@ -179,92 +68,86 @@ Kostenvoranschlag zu erstellen.
 Massgeblich sind die Kosten im Zeitpunkt der Erteilung der Ausnahmebewilligung.
 
 III. Beiträge
-1. Pflegebeiträge und Abgeltungen7
+1. Pflegebeiträge und Abgeltungen 8
 §3
 
 Ausrichtung der Beiträge
+Pflegebeiträge und Abgeltungen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet. 9
 
 1
-
-Pflegebeiträge und Abgeltungen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet.8
 
 2
 
 Gesuche sind mit den erforderlichen Unterlagen an die Gemeinde oder die Dienststelle
-Umwelt und Energie zu richten.9
+Landwirtschaft und Wald zu richten. 10
+
 3
 
-Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Umwelt und Energie,
-bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung.10
+Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Landwirtschaft und
+Wald, bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung. 11
 
-5
+6
 
 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-8
 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 9
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 10
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-6
+Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
+11
+Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 7
+8
 
 Nr. 710
 
 3
 
-§ 411
+§ 412
 §5
 
 Auflagen und Bedingungen
-
 Pflegebeiträge und Abgeltungen können mit Auflagen und Bedingungen verbunden
 werden.
 
-§ 612
-§ 713
+§ 613
+§ 714
 
 Meldung und Auszahlung
+Die beitragsberechtigten Vertragspartner haben der Dienststelle Landwirtschaft und
+Wald die Erfüllung der vertraglichen Bestimmungen zu melden. 15
 
 1
 
-Die beitragsberechtigten Vertragspartner haben der Dienststelle Umwelt und Energie
-die Erfüllung der vertraglichen Bestimmungen zu melden.14
 2
 
 Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
 
 §8
-
 Bewirtschafter
-
 Als Bewirtschafter gilt diejenige natürliche oder juristische Person, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
+§ 916
 
-§ 915
-
-…16
+… 17
 § 10
 
 Begriff der Pflege
-
 Als Pflege gilt die Bewirtschaftung einer schutzwürdigen Fläche, wenn der Aufwand
 den Ertrag erheblich übersteigt.
 
-11
-
+12
 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 412).
-12
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 13
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-14
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-15
 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
+14
+Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
+15
+Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 16
+Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
+17
 Der Zwischentitel «2. Pflegebeiträge» wurde gemäss Änderung vom 30. November 2007, in Kraft seit
 dem 1. Januar 2008 (G 2007 412), aufgehoben.
 
@@ -274,31 +157,24 @@ Nr. 710
 
 § 11
 
-Höhe der Pflegebeiträge17
-
-1
-
+Höhe der Pflegebeiträge 18
 Der Pflegebeitrag beträgt je nach Bewirtschaftungsmöglichkeit (maschinell oder Handarbeit) pro Jahr und Are:
-–
-–
+1
 
 Arbeitsgang
 
-maschinelle Bewirtschaftung
-
-Handarbeit
+–
+–
 
 Mähen
 Wegführen
 
+maschinelle Bewirtschaftung
+
 Fr. 2.–
 Fr. 4.–
 
-Fr. 5.–
-Fr. 7.–
-
 2
-
 Es können folgende Zuschläge pro Are ausgerichtet werden:
 a. für Kleinparzellen
 von 5 bis 15 Aren
@@ -319,6 +195,11 @@ erschwert
 nicht möglich
 3
 
+Handarbeit
+
+Fr. 5.–
+Fr. 7.–
+
 Fr. 4.–
 Fr. 2.–
 Fr. 1.–
@@ -331,16 +212,16 @@ Fr. 2.–
 Fr. 1.–
 Fr. 2.–
 
-…18
+… 19
 
 4
+
 Wenn dem Bewirtschafter durch die besondere Art der Bewirtschaftung (Schnittzeitpunkt, Beweidung usw.) ein erheblicher Nutzen verbleibt, können Abzüge bis Fr. 4.–
 pro Are gemacht werden.
 
-§ 1219
+§ 1220
 
 Einzäunung
-
 Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet sich
 die Entschädigung nach folgenden Ansätzen pro Laufmeter:
 a. Erstellen eines neuen Zauns inklusive Material
@@ -348,28 +229,28 @@ Fr. 2.–
 bis Fr. 3.–,
 b. Ablegen und Aufstellen des bestehenden Zauns zusammen Fr. –.20 bis Fr. –.50.
 
-…20
+… 21
 
-17
+18
 
 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 Aufgehoben durch Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997
 453).
-19
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
 20
+Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
+21
 Der Zwischentitel «3. Abgeltung von Mindererträgen» wurde gemäss Änderung vom 30. November 2007,
 in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben.
-18
+19
 
 Nr. 710
+
+5
 
 § 13
 1
 
-5
-Höhe der Abgeltungen21
-
+Höhe der Abgeltungen 22
 Für die Höhe der Abgeltung gelten im Regelfall die folgenden Ansätze pro Are:
 
 Bisherige Nutzung
@@ -381,13 +262,10 @@ Ackerbau
 in Fruchtfolge
 Dauerwiese
 intensiv
-
 Dauerwiese
 wenig intensiv
-
 (Stand)weide
 gedüngt
-
 (Stand)weide
 ungedüngt
 
@@ -431,10 +309,6 @@ Weideverbot
 
 Fr.
 
-Fr.
-
-Fr.
-
 17.–
 16.–
 15.–
@@ -443,6 +317,8 @@ Fr.
 11.–
 10.–
 10.–
+
+Fr.
 
 21.–
 20.–
@@ -460,6 +336,8 @@ Fr.
 8.–
 5.–
 5.–
+
+Fr.
 
 24.–
 23.–
@@ -480,7 +358,7 @@ Fr.
 3.–
 3.–
 2.–
-2.–22
+2.–23
 
 2
 
@@ -490,14 +368,14 @@ Bei Flächen in schattigen, mageren, trockenen oder nassen Lagen kann der Abgelt
 4
 
 Ist ein erheblicher Teil (in der Regel mehr als 10%) der landwirtschaftlich bewirtschafteten Nutzfläche (Eigen- und Pachtland) eines Landwirtschaftsbetriebes von Schutzmassnahmen mit Bewirtschaftungseinschränkungen betroffen, ist die Abgeltung gestützt
-auf eine betriebswirtschaftliche Überprüfung festzulegen.23
+auf eine betriebswirtschaftliche Überprüfung festzulegen. 24
 
-21
+22
 Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde
 die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
-22
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
 23
+Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
+24
 Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde
 die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
 
@@ -505,11 +383,10 @@ die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
 
 Nr. 710
 
-§ 1424
+§ 1425
 § 15
 
 Randbereiche
-
 Düngebeschränkungen im Randbereich von Gewässern werden bis auf einen Abstand
 von drei Metern nicht entschädigt.
 
@@ -519,48 +396,44 @@ von drei Metern nicht entschädigt.
 Grundsatz
 Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind.
 
-§ 1725
+§ 1726
 
 Gesuch
+Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Landwirtschaft
+und Wald einzureichen.
 
-Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Umwelt und
-Energie einzureichen.
-
-…26
-§§ 18–2127
+… 27
+§§ 18–2128
 
 V. Schlussbestimmungen
 § 22
 
 Aufhebung eines Erlasses
+Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965 29 wird aufgehoben.
 
-Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 196528 wird aufgehoben.
-
-24
-
+25
 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 412).
-25
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 26
-Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden
-der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben.
+Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 27
 Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden
 der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben.
 28
+Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden
+der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben.
+29
 V XVI 1032 (SRL Nr. 710)
 
 Nr. 710
 
 § 23
-
-7
 Inkrafttreten
-
 Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 4. Juni 1991
 Im Namen des Regierungsrates
 Statthalter: Brigitte Mürner
 Staatsschreiber: Viktor Baumeler
+
+7
