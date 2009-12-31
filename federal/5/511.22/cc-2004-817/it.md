@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Ordinanza del 10 dicembre 2004 sui controlli militari (OCoM)"
 short: "OCoM"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20081205-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli militari
 511.22
 
 (OCoM)
-del 10 dicembre 2004 (Stato 5 dicembre 2008)
+del 10 dicembre 2004 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 5, 27 capoverso 2, 146 capoverso 4, 147 capoverso 4,
@@ -385,26 +385,28 @@ termine di due mesi per la segnalazione nel RIPOL.8
 notificazione sono di nuovo annunciate militarmente nella dovuta forma.
 
 Capitolo 5: Congedo per l’estero
-Art. 16
+Art. 169
 
-Obbligo d’autorizzazione
+Statuto
 
-Devono chiedere un’autorizzazione di congedo per l’estero le persone soggette
-all’obbligo di notificazione che intendono recarsi all’estero per più di 12 mesi consecutivi e che annunciano la loro partenza, conformemente alle disposizioni di diritto
-civile, anche al loro Comune. È escluso dall’obbligo d’autorizzazione il personale
-militare in invio comandato all’estero.
+1 Devono chiedere un’autorizzazione di congedo per l’estero le persone soggette
+
+all’obbligo di notificazione che intendono vedersi riconosciuto lo statuto di Svizzeri
+all’estero che soggiornano all’estero con un’autorizzazione di congedo per l’estero
+valida.
+2 Per il personale in invio comandato all’estero, l’invio comandato ha valore di
+
+autorizzazione rilasciata d’ufficio.
 Art. 17
 
 Domanda
 
-1 La domanda di congedo per l’estero è presentata al comandante di circondario, per
+1 La domanda di congedo per l’estero è presentata al comandante di circondario per
 
-scritto e allegando il libretto di servizio, due mesi prima della data prevista per la
-partenza.
+scritto due mesi prima della data prevista per la partenza.10
 2 Le persone soggette all’obbligo di notificazione che soltanto dopo l’inizio del
 
-soggiorno all’estero decidono di rimanere all’estero per più di 12 mesi consecutivi,
-presentano una domanda di congedo per l’estero a posteriori per il tramite della
+soggiorno all’estero decidono di rimanere all’estero per più di dodici mesi consecutivi, presentano una domanda di congedo per l’estero a posteriori per il tramite della
 rappresentanza svizzera competente.
 Art. 18
 
@@ -422,30 +424,40 @@ prestato detto servizio.
 3 Non ottengono un congedo per l’estero le persone soggette all’obbligo di notifica-
 
 zione:
-a.
-
 8
+9
+10
 
 6
 
-contro le quali è ordinata un’inchiesta penale militare in rapporto con il
-mancato adempimento dell’obbligo di prestare servizio militare o che non
-
 Nuovo testo giusta il n. I 15 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
 d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Nuovo testo giusta il n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
 
 511.22
 
 Controlli militari
 
+a.
+
+contro le quali è ordinata un’inchiesta penale militare in rapporto con il
+mancato adempimento dell’obbligo di prestare servizio militare o che non
 hanno ancora espiato una pena senza la sospensione condizionale pronunciata
 in virtù del Codice penale militare;
+
 b.
 
+che, in quanto frontalieri, hanno il luogo di dimora abituale all’estero e il
+luogo di lavoro in Svizzera; esse si annunciano presso l’autorità militare
+cantonale competente per il luogo di lavoro;
+
+c.11 che intendono recarsi all’estero per meno di dodici mesi consecutivi;
+d.12 che non intendono annunciare la loro partenza al loro Comune conformemente alle disposizioni di diritto civile.
 Art. 19
 
-che, in quanto frontalieri, hanno il luogo di dimora abituale all’estero e il
-luogo di lavoro in Svizzera; esse si annunciano presso l’autorità militare cantonale competente per il luogo di lavoro.
 Competenza e procedura
 
 Il comandante di circondario decide sull’autorizzazione di congedo per l’estero e
@@ -468,329 +480,44 @@ Obbligo di notificazione in caso di soggiorno in Svizzera
 
 Chi ha regolarmente soggiornato all’estero per più di dodici mesi e intende soggiornare in Svizzera per meno di tre mesi non deve notificare quest’ultimo soggiorno al
 comandante di circondario.
+Art. 21bis13
 
-Capitolo 6: Trattamento dei dati
-Sezione 1: Principi
-Art. 22
+Luogo di lavoro all’estero
 
-Dati e acquisizione dei dati
+1 Possono ottenere un congedo per l’estero anche le persone soggette all’obbligo di
 
-1 I dati utilizzati per i controlli militari sono indicati nell’allegato.
-2 I dati che servono ai controlli militari provengono:
+notificazione che, pur essendo notificate in Svizzera conformemente alle disposizioni
+di diritto civile, hanno il luogo di lavoro effettivo all’estero presso un datore di lavoro
+senza sede in Svizzera e al cui contratto di lavoro non è applicabile alcuna regolamentazione perlomeno equivalente a quanto disposto agli articoli 324a e 324b del
 
-a.
+11
+12
+13
 
-dalle autorità e dalle persone soggette all’obbligo di notificazione;
-
-b.
-
-dai controlli degli abitanti dei Comuni.
-
-3 I dati di cui ai numeri 85–90 dell’allegato sono rilevati unicamente con il consenso
-
-delle persone soggette all’obbligo di prestare servizio militare.
-4 Il rilevamento dei dati e le notifiche secondo la presente ordinanza sono gratuiti.
+Introdotta dal n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Introdotta dal n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Introdotto dal n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
 
 7
 
 511.22
-Art. 23
 
 Obbligo militare
 
-Diritto all’informazione
+Codice delle obbligazioni14 in materia di continuazione del pagamento dello stipendio
+in caso di adempimento di obblighi legali.
+2 Gli articoli 17–21, eccettuato l’articolo 18 capoverso 3 lettera d, sono applicabili per
 
-Se è richiesta un’informazione su tutti i dati di una persona contenuti nei controlli
-militari, la competenza d’informare spetta allo Stato maggiore di condotta dell’esercito.
-Art. 24
+analogia.
 
-Comunicazione di dati ad associazioni militari, a società di tiro e ai
-mezzi di comunicazione di massa
+Capitolo 6: Gestione degli effettivi15
+...16
+Art. 22 a 3317
 
-1 Su richiesta scritta, i dati dei militari di cui ai numeri 2–4, 6, 30, 33 e 34 dell’allegato
-
-possono essere comunicati ad associazioni militari e a società di tiro.
-2 Lo Stato maggiore di condotta dell’esercito è competente per la comunicazione dei
-
-dati e tiene un elenco dei destinatari.
-3 Ai mezzi di comunicazione di massa possono essere comunicati i dati concernenti
-
-gli ufficiali e i sottufficiali di nuova promozione di cui ai numeri 2–4, 7, 30, 33 e 34
-dell’allegato; nel caso dei comandanti di corpi di truppa e degli alti ufficiali superiori
-possono essere comunicati ai mezzi di comunicazione di massa anche i dati di cui ai
-numeri 31 e 35. Il DDPS designa gli organi autorizzati a fare le comunicazioni.
-4 Chi non acconsente che i suoi dati siano comunicati può esigere in ogni momento,
-
-mediante domanda scritta allo Stato maggiore di condotta dell’esercito, ch’essi
-vengano bloccati. I comandanti dei corpi di truppa e gli alti ufficiali superiori possono
-chiedere il blocco della comunicazione dei loro dati ai mezzi di comunicazione di
-massa soltanto se possono rendere plausibile un interesse degno di protezione.
-Art. 25
-
-Durata della tenuta dei dati
-
-1 I dati dei controlli sono conservati fino al proscioglimento dall’obbligo militare,
-
-dall’obbligo di prestare servizio militare o dal Servizio della Croce Rossa.
-2 I dati concernenti il tiro obbligatorio fuori del servizio sono conservati per cinque
-
-anni dall’iscrizione.
-3 I dati concernenti lo svincolo dalla cittadinanza svizzera e il decesso sono conservati
-
-fino all’anno in cui, per ragioni di età, la persona interessata sarebbe stata in ogni caso
-prosciolta dall’obbligo militare, dall’obbligo di prestare servizio militare o dal
-Servizio della Croce Rossa.
-4 I dati di cui all’articolo 22 capoverso 3 sono conservati fintanto che sono necessari o
-
-che le persone soggette all’obbligo di notificazione ne chiedono la cancellazione.
-5 I dati dei controlli ausiliari e degli archivi sono conservati al massimo per cinque
-
-anni dalla loro iscrizione o dalla loro nullità.
-Art. 26
-
-Durata della tenuta dei dati concernenti pene e misure
-
-1 Fatto salvo l’articolo 25 capoverso 1, i dati concernenti le pene detentive, le pene
-
-pecuniarie, i lavori di pubblica utilità o le misure privative della libertà sono conservati come segue:
-
-8
-
-511.22
-
-Controlli militari
-
-a.
-
-se la pena è stata pronunciata con la sospensione condizionale o la sospensione condizionale parziale, fino alla scadenza del periodo di prova;
-
-b.
-
-se la sospensione condizionale o la sospensione condizionale parziale è stata
-revocata nonché in tutti gli altri casi, fino alla scadenza dei termini di cui
-all’articolo 369 del Codice penale svizzero (CP)9.10
-
-2 I dati concernenti le pene disciplinari pronunciate dalle autorità militari o dalle
-
-autorità civili incaricate di compiti militari conformemente al diritto penale militare o
-alla presente ordinanza sono conservati nel sistema di gestione del personale
-dell’esercito (PISA) durante cinque anni da quando la decisione è passata in giudicato.
-
-Sezione 2: Autorità soggette all’obbligo di notificazione
-Art. 27
-
-In generale
-
-Sono soggette all’obbligo di notificazione le unità amministrative della Confederazione, dei Cantoni e dei Comuni, i comandanti militari e gli organi di comando
-militari nonché i terzi che trattano dati secondo il diritto militare, il diritto in materia
-di tassa d’esenzione dall’obbligo militare, il diritto in materia di assicurazione militare, il diritto penale militare e il diritto in materia di servizio civile.
-Art. 28
-
-Controlli degli abitanti
-
-1 Relativamente alle persone soggette all’obbligo di leva e alle persone soggette
-
-all’obbligo di notificazione secondo l’articolo 12, i controlli degli abitanti notificano
-al comandante di circondario competente:
-
-9
-10
-
-a.
-
-alla fine dell’anno civile, i cittadini svizzeri uomini che durante l’anno in
-questione hanno compiuto i 17 anni;
-
-b.
-
-il deposito e il ritiro dei documenti di legittimazione;
-
-c.
-
-il cambiamento dell’indirizzo di residenza all’interno del Comune;
-
-d.
-
-l’acquisizione della nazionalità svizzera da parte di uomini in età di essere
-assoggettati all’obbligo militare;
-
-e.
-
-i cambiamenti di cognome;
-
-f.
-
-i cambiamenti di cittadinanza;
-
-g.
-
-il decesso;
-
-h.
-
-i sottufficiali, gli ufficiali e gli ufficiali specialisti posti sotto tutela.
-
-RS 311.0
-Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 6751).
-
-9
-
-511.22
-
-Obbligo militare
-
-2 Il comandante di circondario trasmette allo Stato maggiore di condotta dell’esercito
-
-le notificazioni di cui al capoverso 1 lettera h.
-Art. 29
-
-Rappresentanze svizzere
-
-Le rappresentanze svizzere all’estero notificano allo Stato maggiore di condotta
-dell’esercito:
-a.
-
-le persone all’estero soggette all’obbligo di leva;
-
-b.
-
-il decesso all’estero di Svizzeri in età di essere assoggettati all’obbligo
-militare.
-
-Art. 30
-
-Uffici di esecuzione e fallimento
-
-1 Gli uffici di esecuzione e fallimento notificano senza indugio allo Stato maggiore di
-
-condotta dell’esercito i sottufficiali, gli ufficiali e gli ufficiali specialisti che, per
-leggerezza o contegno fraudolento, sono in stato di fallimento o nei confronti dei quali
-è stato effettuato un pignoramento infruttuoso.
-2 Essi comunicano allo Stato maggiore di condotta dell’esercito, su richiesta, infor-
-
-mazioni sulle procedure di esecuzione e fallimento anteriori e in corso avviate contro
-persone soggette all’obbligo di prestare servizio militare.
-Art. 31
-
-Autorità con compiti penali
-
-1 Ai fini della valutazione di un’esclusione dal servizio militare, di una mutazione o di
-
-una chiamata a servizi d’istruzione per un grado superiore, le autorità istruttorie e i
-tribunali comunicano allo Stato maggiore di condotta dell’esercito, su richiesta,
-informazioni sui procedimenti penali in corso o conclusi avviati o condotti contro
-militari.
-2 Relativamente alle persone soggette all’obbligo militare e alle persone soggette
-
-all’obbligo di prestare servizio militare, l’Ufficio dell’uditore in capo notifica allo
-Stato maggiore di condotta dell’esercito:
-a.
-
-le istruzioni preparatorie della giustizia militare e le assunzioni preliminari
-delle prove;
-
-b.
-
-le decisioni di desistenza passate in giudicato;
-
-c.
-
-le sentenze della giustizia militare passate in giudicato;
-
-d.
-
-le revoche di sentenze contumaciali;
-
-e.
-
-le pene disciplinari inflitte dalla giustizia militare.
-
-3 Relativamente ai cittadini svizzeri uomini di età tra i 18 e i 50 anni e alle donne
-
-soggette all’obbligo di prestare servizio militare, l’Ufficio federale di giustizia
-notifica senza indugio allo Stato maggiore di condotta dell’esercito:
-
-10
-
-511.22
-
-Controlli militari
-
-a.11 le pene detentive, le pene pecuniarie e i lavori di pubblica utilità passati in
-giudicato per un crimine o un delitto e le misure privative della libertà;
-b.12 la revoca della sospensione condizionale o della sospensione condizionale
-parziale di una pena
-c.
-
-la revoca di una misura privativa della libertà, la sostituzione di una misura
-privativa della libertà con un’altra misura analoga e l’esecuzione di una pena
-residua.
-
-4 Le istituzioni incaricate dell’esecuzione di pene e misure privative della libertà
-notificano senza indugio allo Stato maggiore di condotta dell’esercito l’entrata e
-l’uscita di una persona soggetta all’obbligo militare o all’obbligo di prestare servizio
-militare.
-
-Sezione 3: Sistema di gestione del personale dell’esercito (PISA)
-Art. 32
-
-Gestione
-
-1 Il sistema PISA è gestito dal DDPS ed è messo a disposizione degli utenti mediante
-
-una procedura di richiamo.
-2 Lo Stato maggiore di condotta dell’esercito è il detentore della collezione di dati
-
-PISA.
-3 Lo Stato maggiore di condotta dell’esercito emana un regolamento per il trattamento
-
-dei dati.
-4 La Confederazione assume i costi:
-
-a.
-
-per la gestione e la manutenzione del sistema PISA nonché i costi degli organi
-interessati della Confederazione;
-
-b.
-
-della trasmissione sicura dei dati tra i Cantoni e la Confederazione.
-
-5 I Cantoni assumono i costi rimanenti risultanti dall’utilizzazione e dall’ampliamento
-
-del PISA.
-Art. 33
-
-Comunicazione di dati ai gestori di simulatori e sistemi d’istruzione
-
-1 Mediante una procedura di richiamo, i dati del PISA assolutamente necessari per
-
-l’istruzione relativi alle generalità delle persone soggette all’obbligo di prestare
-servizio militare, alla loro istruzione militare e ai servizi da esse prestati possono
-essere messi a disposizione delle unità amministrative dell’Istruzione superiore dei
-quadri e dei comandanti delle formazioni d’addestramento per i simulatori e i sistemi
-tecnici d’istruzione da essi gestiti.
-11
-12
-
-Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 6751).
-Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 6751).
-
-11
-
-511.22
-
-Obbligo militare
-
-2 I consulenti per la protezione dei dati del sistema PISA hanno per detti sistemi gli
-
-stessi diritti di controllo che hanno per il PISA.
-
-Sezione 4:
-Pianificazione e gestione dell’effettivo del personale dell’esercito
+... 18
 Art. 34
 
 Scopo
@@ -817,18 +544,41 @@ c.
 rendere utilizzabili in modo ottimale le conoscenze acquisite dai militari nella
 vita civile e nell’esercito.
 
-Art. 35
+Art. 3519
 
-Banca centrale di dati per la condotta dell’esercito
+Dati fondamentali e di riferimento dell’esercito
 
 1 Per la pianificazione e la gestione dell’effettivo del personale dell’esercito, lo Stato
 
-maggiore di condotta dell’esercito gestisce la Banca centrale di dati per la condotta
-dell’esercito (ZDA); lo Stato maggiore di condotta dell’esercito è il detentore della
-collezione di dati ZDA.
-2 Nella ZDA sono tenuti e trattati i dati di base anonimi seguenti:
+maggiore di condotta dell’esercito gestisce la collezione di dati Dati fondamentali e di
+riferimento dell’esercito (KERDA); lo Stato maggiore di condotta dell’esercito è il
+detentore della collezione di dati KERDA.
+14
+15
+16
+17
+18
+19
 
-12
+8
+
+RS 220
+Nuovo testo giusta il n. 5 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RS 510.911).
+Abrogata dal n. 5 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.911).
+Abrogati dal n. 5 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.911).
+Abrogata dal n. 5 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
+effetto dal 1° gen. 2010 (RS 510.911).
+Nuovo testo giusta il n. 4 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+
+511.22
+
+Controlli militari
+
+2 Nella collezione di dati KERDA sono tenuti e trattati i dati di base anonimi seguenti:
 
 a.
 
@@ -836,30 +586,26 @@ dati concernenti le Armi e i servizi ausiliari;
 
 b.
 
-dati concernenti i corpi di truppa e le formazioni, segnatamente:
-1. dati sui tipi di formazione con le designazioni dei tipi, le articolazioni, i
-testi e i numeri, le funzioni, i gradi, gli effettivi regolamentari,
+dati concernenti i corpi di truppa e le formazioni, in particolare:
+1. dati sulle formazioni con le articolazioni, i testi e i numeri, le funzioni, i
+gradi, gli effettivi regolamentari,
 2. dati sulle unità con i codici linguistici e l’indicazione degli organi incaricati dell’amministrazione e della tenuta dei controlli nonché dei Cantoni competenti per i compiti speciali,
 3. dati che si riferiscono alle unità con l’indicazione dei codici concernenti i
 servizi e dei codici linguistici nonché le strutture;
 
 c.
 
-collegamenti tra i dati sulle Armi, sui servizi ausiliari, sui tipi di formazione e
-sulle unità;
+collegamenti tra i dati sulle Armi, sui servizi ausiliari, sulle formazioni e sulle
+unità;
 
 d.
 
 altri dati concernenti organi incaricati dell’amministrazione, organi di
 comando, installazioni e materiale.
 
-511.22
+3 I dati di base anonimi della collezione di dati KERDA costituiscono la base della
 
-Controlli militari
-
-3 I dati di base anonimi della ZDA costituiscono la base della tenuta dei controlli nel
-
-PISA.
+tenuta dei controlli nel PISA.
 Art. 36
 
 Competenze
@@ -876,7 +622,7 @@ Art. 37
 
 Rapporto con il Codice penale militare (CPM) e il Codice penale (CP)
 
-Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP13, la persona colpevole è punita esclusivamente secondo queste leggi.
+Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP20, la persona colpevole è punita esclusivamente secondo queste leggi.
 Art. 38
 
 Reati
@@ -889,6 +635,17 @@ punite disciplinarmente per inosservanza di prescrizioni di servizio.
 
 vante dall’applicazione della presente ordinanza o delle sue disposizioni esecutive,
 proveniente da un’autorità competente e con comminatoria della pena prevista nel
+
+20
+
+RS 311.0
+
+9
+
+511.22
+
+Obbligo militare
+
 presente articolo, o si comporta in modo scorretto nei confronti di tale autorità, è
 punito con una multa disciplinare o con gli arresti fino a dieci giorni.
 Art. 39
@@ -896,9 +653,6 @@ Art. 39
 Competenza
 
 Il potere disciplinare per i reati di cui all’articolo 38 spetta:
-
-13
-
 a.
 
 alle unità amministrative delle autorità militari cantonali designate dai
@@ -918,20 +672,13 @@ d.
 
 alla Direzione della posta da campo per i militari della posta da campo.
 
-RS 311.0
-
-13
-
-511.22
 Art. 40
-
-Obbligo militare
 
 Tasse e spese
 
 Le decisioni penali, le decisioni che commutano una multa disciplinare in arresti e le
 decisioni su ricorso sono esenti da tasse e da spese. Sono fatte salve le disposizioni
-della procedura penale militare del 23 marzo 197914 concernenti i ricorsi disciplinari.
+della procedura penale militare del 23 marzo 197921 concernenti i ricorsi disciplinari.
 Art. 41
 
 Esecuzione di arresti
@@ -962,12 +709,24 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199815 sui controlli militari è abrogata.
+L’ordinanza del 7 dicembre 199822 sui controlli militari è abrogata.
+21
+22
+
+10
+
+RS 322.1
+[RU 1999 941 2903 art. 121 n. 1, 2001 190 n. I art. 121 n. 1]
+
+511.22
+
+Controlli militari
+
 Art. 44
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 aprile 200216 sul reclutamento (OREC) è modificata
+L’ordinanza del 10 aprile 200223 sul reclutamento (OREC) è modificata
 come segue:
 Art. 6 cpv. 2 frase introduttiva
 Concerne soltanto il testo francese.
@@ -975,21 +734,6 @@ Art. 9 cpv. 1bis e 3
 ...
 Art. 10 cpv. 4 e 5
 ...
-
-14
-15
-16
-
-14
-
-RS 322.1
-[RU 1999 941 2903 art. 121 n. 1, 2001 190 n. I art. 121 n. 1]
-RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-511.22
-
-Controlli militari
-
 Art. 16 cpv. 4
 ...
 Art. 22 cpv. 2 e 4
@@ -1002,13 +746,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-15
+23
+
+RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+11
 
 511.22
 
 Obbligo militare
 
-Allegato17
+Allegato24
 (art. 22 cpv. 1)
 
 Dati dei controlli militari
@@ -1066,9 +814,9 @@ Dati del reclutamento
 19. Dati per la stesura dell’ordine di marcia per la giornata informativa e per il
 reclutamento
 20. Data del reclutamento e centro di reclutamento
-17
+24
 
-16
+12
 
 Aggiornato dal n. 2 dell’appendice 2 all’O del 21 nov. 2007 (RU 2007 6751) e dal n. I 15
 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia
@@ -1089,7 +837,7 @@ di quadro
 28. Idoneità al servizio di protezione civile, con data e indicazione della funzione
 di base nella protezione civile
 29. Ammissione al servizio civile conformemente all’articolo 10 della legge del
-6 ottobre 199518 sul servizio civile (LSC), con data
+6 ottobre 199525 sul servizio civile (LSC), con data
 Incorporazione, grado, funzione e istruzione
 30. Appartenenza a un’Arma, a un servizio o a un servizio ausiliario nonché allo
 stato maggiore generale, con la data
@@ -1112,11 +860,11 @@ funzione di quadro
 dell’esame/del controllo
 42. Dati destinati all’allestimento della licenza di condurre militare nonché
 esclusione dall’ottenimento o dal possesso di una licenza di condurre militare
-18
+25
 
 RS 824.0
 
-17
+13
 
 511.22
 
@@ -1158,7 +906,7 @@ funzione e incorporazione nel grado superiore
 60. Nota complessiva delle qualificazioni di militari con gradi di truppa nonché di
 sottufficiali e di ufficiali
 
-18
+14
 
 Controlli militari
 
@@ -1199,7 +947,7 @@ Pene, pene accessorie e misure penali
 l’indicazione del genere della pena disciplinare e della misura della pena
 79. Azioni della giustizia militare (assunzioni delle prove, istruzioni preparatorie)
 
-19
+15
 
 511.22
 
@@ -1224,4 +972,4 @@ particolare)
 Controllo degli affari
 91. Controllo degli affari, con l’indicazione della data delle singole operazioni
 
-20
+16
