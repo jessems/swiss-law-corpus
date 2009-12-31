@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.9.5"
 title: "RÈGLEMENT sur l'imposition complémentaire des immeubles appartenant aux sociétés et fondations"
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fddf480f-ff1d-428d-a802-a10ebecd986a/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.11.9.5?id=b0b3a7dd-2488-4cdd-afeb-4c75cedd5e48"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19099"
 format: "portal-html"
 ---
@@ -27,7 +27,7 @@ arrête
 
 ###### Art. 1[^2]
 
-<sup>1</sup> L'impôt complémentaire s'applique aux immeubles appartenant, au 1er janvier de l'année fiscale, aux sociétés anonymes, aux sociétés en commandite par actions, aux sociétés à responsabilité limitée, aux sociétés coopératives, aux associations, aux fondations ainsi qu'à toute personne morale de droit étranger assimilable à l'une des sociétés ou fondations précitées, dans les conditions prévues par l'article 128 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^1] .
+<sup>1</sup> L'impôt complémentaire s'applique aux immeubles appartenant, au 1er janvier de l'année fiscale, aux sociétés anonymes, aux sociétés en commandite par actions, aux sociétés à responsabilité limitée, aux sociétés coopératives, aux associations, aux fondations, aux placements collectifs de capitaux ainsi qu'à toute personne morale de droit étranger assimilable à l'une des sociétés ou fondations précitées, dans les conditions prévues par l'article 128 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^1] .
 
 <sup>2</sup> L'impôt se calcule pour toute l'année d'après l'estimation fiscale déterminante au 1er janvier.
 
@@ -47,7 +47,7 @@ arrête
 
 ###### Art. 5[^4]
 
-<sup>1</sup> La détermination initiale de la base d'imposition et toute modification ultérieure font l'objet d'un avis à la société ou fondation intéressée, avec indication du droit et du délai de réclamation et de recours.
+<sup>1</sup> La décision de taxation de l'impôt complémentaire des immeubles est notifiée au contribuable, avec indication du droit et du délai de réclamation et de recours.
 
 ###### Art. 6
 
