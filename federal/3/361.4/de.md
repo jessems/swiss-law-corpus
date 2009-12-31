@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.4
 
 (Polizeiindex-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2009)
+vom 15. Oktober 2008 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 17 Absatz 8 Buchstabe a und 19 des Bundesgesetzes
@@ -133,9 +133,6 @@ Zugriffsberechtigungen
 1 Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten Ab-
 
 rufverfahrens haben die folgenden Organisationseinheiten des Bundes:
-
-2
-
 a.
 
 die Bundeskriminalpolizei;
@@ -144,9 +141,11 @@ b.
 
 die Bundesanwaltschaft;
 
-c.
+c.3 der Nachrichtendienst des Bundes;
 
-der Dienst für Analyse und Prävention;
+3
+
+2
 
 d.
 
@@ -155,18 +154,21 @@ der Bundessicherheitsdienst;
 e.
 
 die Meldestelle für Geldwäscherei;
-
-f.
-
-der mit der Führung des RIPOL betraute Dienst;
+Fassung gemäss Anhang 4 Ziff. II 17 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010
+(SR 121.1).
 
 Polizeiindex-Verordnung
 
 361.4
 
+f.
+
+der mit der Führung des RIPOL betraute Dienst;
+
 g.
 
-das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 19813;
+das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 19814;
 
 h.
 
@@ -184,7 +186,7 @@ sicherheitspolizeilichen Aufgaben im Armeebereich;
 k.
 
 die Behörde, die nach Artikel 21 Absatz 1 des Bundesgesetzes vom
-21. März 19974 über Massnahmen zur Wahrung der inneren Sicherheit
+21. März 19975 über Massnahmen zur Wahrung der inneren Sicherheit
 (BWIS) mit der Durchführung von Personensicherheitsprüfungen betraut ist;
 
 l.
@@ -215,30 +217,30 @@ Aufbewahrungsdauer
 
 Die Aufbewahrungsdauer der Daten richtet sich:
 
-3
 4
 5
 6
 7
 8
+9
 
 a.
 
 für Daten aus dem Quellsystem IPAS nach Artikel 9 der IPAS-Verordnung
-vom 15. Oktober 20085;
+vom 15. Oktober 20086;
 
 b.
 
-für Daten aus dem Quellsystem JANUS nach Artikel 22 der JANUS-Verordnung vom 15. Oktober 20086;
+für Daten aus dem Quellsystem JANUS nach Artikel 22 der JANUS-Verordnung vom 15. Oktober 20087;
 
 c.
 
-für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 20087;
+für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 20088;
 
 d.
 
 für Daten aus dem Quellsystem N-SIS nach Artikel der 43–45 der N-SIS
-Verordnung vom 7. Mai 20088;
+Verordnung vom 7. Mai 20089;
 
 e.
 
@@ -264,12 +266,12 @@ Archivierung
 
 1 Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2
 
-Buchstabe a–c an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 19929 über den Datenschutz nach dem Archivierungsgesetz
-vom 26. Juni 199810.
+Buchstabe a–c an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199210 über den Datenschutz nach dem Archivierungsgesetz
+vom 26. Juni 199811.
 2 Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2
 
 Buchstabe d an das Bundesarchiv richtet sich nach Artikel 47 der N-SIS Verordnung
-vom 7. Mai 200811.
+vom 7. Mai 200812.
 3 Die Ablieferung von Daten zur Archivierung aus den polizeilichen Informations-
 
 systemen der mitwirkenden Kantone richtet sich nach dem anwendbaren kantonalen
@@ -285,20 +287,20 @@ Rechte der betroffenen Personen
 Löschung von Daten richtet sich:
 a.
 
-bei Einträgen aus dem Quellsystem JANUS nach Artikel 25 der JANUSVerordnung vom 15. Oktober 200812;
+bei Einträgen aus dem Quellsystem JANUS nach Artikel 25 der JANUSVerordnung vom 15. Oktober 200813;
 
 b.
 
-bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 200813;
+bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 200814;
 
 c.
 
-bei Einträgen aus dem Quellsystem RIPOL nach Artikel 17 der RIPOL-Verordnung 15. Oktober 200814;
+bei Einträgen aus dem Quellsystem RIPOL nach Artikel 17 der RIPOL-Verordnung 15. Oktober 200815;
 
 d.
 
 bei Einträgen aus dem Quellsystem N-SIS nach den Artikeln 49–50 der
-N-SIS Verordnung vom 7. Mai 200815;
+N-SIS Verordnung vom 7. Mai 200816;
 
 e.
 
@@ -315,13 +317,13 @@ Verantwortlichkeit für den Betrieb
 Fedpol trägt die Verantwortung für den Betrieb des Indexes. Es trifft insbesondere
 die Massnahmen, die zur Gewährleistung des Datenschutzes und der Datensicherheit
 notwendig sind.
-9
 10
 11
 12
 13
 14
 15
+16
 
 4
 
@@ -368,8 +370,8 @@ Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199316 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 26. September 200317 sowie die Weisungen des Informatikrates Bund vom
+199317 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 26. September 200318 sowie die Weisungen des Informatikrates Bund vom
 27. September 2004 über die Informatiksicherheit in der Bundesverwaltung.
 2 Die angeschlossenen Stellen treffen die nach den datenschutzrechtlichen Bestim-
 
@@ -389,8 +391,8 @@ Mitteln des Bundes gedeckt. Der Bund finanziert die Erschliessung und den Betrie
 der Datenleitungen zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
 2 Die Kantone übernehmen:
 
-16
 17
+18
 
 a.
 
@@ -415,7 +417,7 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. November 200618 über den Pilotbetrieb des Nationalen
+Die Verordnung vom 22. November 200619 über den Pilotbetrieb des Nationalen
 Polizeiindexes wird aufgehoben.
 Art. 16
 
@@ -423,7 +425,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
-18
+19
 
 6
 
@@ -433,7 +435,7 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 Polizeiindex-Verordnung
 
-Anhang19
+Anhang20
 (Art. 5 Abs. 3)
 
 Zugriffsrechte auf den Nationalen Polizeiindex
@@ -449,18 +451,8 @@ kein Zugriff
 Stab fedpol
 Personenidentifizierung
 
-Datenschutzberater/-in
-Rechtsdienst
-Meldestelle für Geldwäscherei
-
-X
-X
-X
-
 Eintragungsdatum
 
-Eintragungsgrund
-
 X
 X
 X
@@ -469,30 +461,9 @@ X
 X
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-X
-X
-X
-
-X
-X
-X
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-Bundeskriminalpolizei
 Personenidentifizierung
+
+Eintragungsdatum
 
 Einsatzzentrale Kom I
 
@@ -544,17 +515,9 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-Bundesanwaltschaft
 Personenidentifizierung
+
+Eintragungsdatum
 
 Bern, Staatsschutz
 
@@ -616,10 +579,44 @@ X
 
 X
 
-19
+Datenschutzberater/-in
+Rechtsdienst
+Meldestelle für Geldwäscherei
 
-Fassung gemäss Anhang Ziff. 24 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+EintraZuständige
+gungsgrund Behörde
+
+X
+X
+X
+
+X
+X
+X
+
+Informationsquelle
+
+X
+X
+X
+
+Bundeskriminalpolizei
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
+
+Bundesanwaltschaft
+
+20
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
+
+Fassung gemäss Anhang 4 Ziff. II 17 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 
 7
 
@@ -631,10 +628,8 @@ Personenidentifizierung
 
 Eintragungsdatum
 
-Eintragungsgrund
-
-Zuständige
-Behörde
+EintraZuständige
+gungsgrund Behörde
 
 Informationsquelle
 
@@ -686,17 +681,15 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
 Internationale Polizeikooperation
 Personenidentifizierung
+
+Eintragungsdatum
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
 
 Abteilung Einsatz und Fahndung
 
@@ -722,17 +715,9 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-Bundessicherheitsdienst
 Personenidentifizierung
+
+Eintragungsdatum
 
 Fachbereich Gefährdungslage
 
@@ -807,42 +792,42 @@ X
 
 X
 
+Personenidentifizierung
+
 Eintragungsdatum
 
-Eintragungsgrund
+X
+X
 
-Zuständige
-Behörde
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Bundessicherheitsdienst
+EintraZuständige
+gungsgrund Behörde
 
 Informationsquelle
 
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Dienste
-Personenidentifizierung
 
 Abteilung Nationale Polizeisysteme
 Zentralstellen Waffen/Sprengstoff
@@ -850,6 +835,11 @@ und Pyrotechnik
 Fachbereich Hooliganismus
 
 8
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
 
 361.4
 
@@ -860,10 +850,8 @@ Personenidentifizierung
 
 Eintragungsdatum
 
-Eintragungsgrund
-
-Zuständige
-Behörde
+EintraZuständige
+gungsgrund Behörde
 
 Informationsquelle
 
@@ -893,17 +881,15 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
 Grenzwachtkorps und die Zollfahndung
 Personenidentifizierung
+
+Eintragungsdatum
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
 
 Sektion Operationen, Kdo GWK
 
@@ -990,17 +976,9 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-Militärjustizbehörden
 Personenidentifizierung
+
+Eintragungsdatum
 
 Kanzleien Militärgerichte
 
@@ -1050,6 +1028,12 @@ X
 
 X
 
+Militärjustizbehörden
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
+
 9
 
 361.4
@@ -1061,10 +1045,8 @@ Personenidentifizierung
 
 Eintragungsdatum
 
-Eintragungsgrund
-
-Zuständige
-Behörde
+EintraZuständige
+gungsgrund Behörde
 
 Informationsquelle
 
@@ -1144,53 +1126,17 @@ X
 
 X
 
-Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-X
-
-X
-
-X
-
-X
+Personenidentifizierung
 
 Eintragungsdatum
 
-Eintragungsgrund
+X
 
-Zuständige
-Behörde
+X
 
-Informationsquelle
-
-Stab Chef der Armee
 Personenidentifizierung
 
-IOS, Fachstelle PSP
-
-X
-
-Dienst für Analyse und Prävention
-Personenidentifizierung
-
-Stab
-
-X
-
-X
-
-X
-
-X
-
-X
+Eintragungsdatum
 
 Terrorismusabwehr
 
@@ -1204,7 +1150,7 @@ X
 
 X
 
-Extremismus
+Extremismusabwehr
 
 X
 
@@ -1216,7 +1162,7 @@ X
 
 X
 
-Nachrichtendienst
+ND / Spionageabwehr
 
 X
 
@@ -1228,7 +1174,7 @@ X
 
 X
 
-Nonproliferation
+Non-Proliferation
 
 X
 
@@ -1240,7 +1186,7 @@ X
 
 X
 
-Abteilung Operationen
+Bundeslagezentrum
 
 X
 
@@ -1252,7 +1198,7 @@ X
 
 X
 
-Kommissariat OST
+Beschaffung Inland
 
 X
 
@@ -1264,7 +1210,7 @@ X
 
 X
 
-Kommissariat MITTE
+OPSEC und Sicherheit
 
 X
 
@@ -1276,7 +1222,7 @@ X
 
 X
 
-Kommissariat WEST
+Querschnittssensoren
 
 X
 
@@ -1288,7 +1234,7 @@ X
 
 X
 
-Infomanagement und Cybercrime
+Datenerfassung / Triage
 
 X
 
@@ -1299,8 +1245,42 @@ X
 X
 
 X
+
+OSINT
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Stab Chef der Armee
+
+IOS, Fachstelle PSP
+
+EintraZuständige
+gungsgrund Behörde
+
+X
+
+X
+
+Informationsquelle
+
+X
+
+Nachrichtendienst des Bundes
 
 10
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
 
 361.4
 
@@ -1310,62 +1290,10 @@ Personenidentifizierung
 
 Eintragungsdatum
 
-Eintragungsgrund
-
-Zuständige
-Behörde
+EintraZuständige
+gungsgrund Behörde
 
 Informationsquelle
-
-Sektion Voranalyse
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sektion Open Source Intelligence
-(OSINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Kommissariat Signal Intelligence
-(SIGINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Abteilung Analyse
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Ausländerdienst
 
@@ -1379,7 +1307,7 @@ X
 
 X
 
-Sektion Zentralstellen
+Auswertung / Analyse
 
 X
 
@@ -1390,29 +1318,40 @@ X
 X
 
 X
+
+ComCenter
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personenidentifizierung
 
 Eintragungsdatum
-
-Eintragungsgrund
-
-Zuständige
-Behörde
-
-Informationsquelle
-
-X
-
-X
 
 X
 
 X
 
 Informatik-Leistungserbringer
-Personenidentifizierung
 
 Projektleiter und
 Systemadministratoren
+
+EintraZuständige
+gungsgrund Behörde
+
+X
+
+X
+
+Informationsquelle
 
 X
 
