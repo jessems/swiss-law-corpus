@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/59031/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/59035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -19,10 +19,12 @@ de la loi sur les constructions (RELConstr.)
 
 Etat au
 er
-1 septembre 2006
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les constructions, du 25 mars 19961);
+1)
+
+vu la loi sur les constructions, du 25 mars 1996 ;
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -62,6 +64,7 @@ Il est consulté sur les questions relevant de l'architecture ou de l'urbanisme.
 
 Il collabore avec les associations professionnelles, encourage et organise des
 concours d'architecture.
+
 Architecte-conseil
 
 Art. 4
@@ -81,7 +84,9 @@ Vue
 Art. 5 1La vue directe est la distance mesurée horizontalement dans l'axe de
 chaque ouverture et comprise entre le nu extérieur du mur de la pièce
 habitable et le nu du mur opposé.
-FO 1996 No 79
+o
+
+FO 1996 N 79
 1)
 RSN 720.0
 2)
@@ -94,6 +99,7 @@ Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 
 En limite de propriété, la vue directe se calcule à raison de 1,50 m sur
 chacune des parcelles.
+
 Hauteur des
 locaux dans les
 combles
@@ -142,6 +148,7 @@ tenant compte des mesures prévues aux articles 13 à 23 du règlement.
 
 Les autres constructions nouvelles destinées à l'activité professionnelle
 doivent être adaptables aux personnes handicapées physiques et sensorielles.
+
 Adaptabilité
 
 Art. 11 Est considéré comme adaptable au sens des articles 10, alinéa 2, 18,
@@ -181,6 +188,7 @@ reconnaissance tactile pour les personnes handicapées de la vue.
 Les obstacles suspendus en saillie, tels qu'enseignes, signalisations sont
 fixés au minimum à une hauteur de 2,10 m du sol ou signalés de façon tactile
 à même le sol.
+
 Places de parc
 
 Art. 14 1A proximité des entrées des constructions et installations
@@ -190,6 +198,7 @@ comme telles, sont créées.
 
 Dans la mesure du possible, lesdites places sont situées sur une surface
 plane.
+
 Informations
 visuelles
 
@@ -212,6 +221,7 @@ Dans les autres constructions et installations ouvertes au public ainsi que
 dans les constructions destinées à l'habitation collective et à l'activité
 professionnelle, de telles mesures sont également prévues, pour autant
 qu'elles n'engendrent pas de coûts disproportionnés.
+
 Circulation
 verticale et
 horizontale
@@ -261,6 +271,7 @@ sont prévus.
 S'il est impossible de prévoir les WC pour handicapés au même endroit que
 les autres toilettes, un local particulier est aménagé et signalé de façon
 appropriée.
+
 3
 
 Les bâtiments affectés à l'accueil temporaire, tels qu'hôtels, pensions, centres
@@ -269,6 +280,7 @@ homes, appartements de vacances, campings, ainsi que les installations
 sportives comprennent au moins un local sanitaire complet (douche ou
 baignoire, WC, lavabo) permettant de couvrir les besoins des personnes
 handicapées physiques et sensorielles.
+
 b) constructions
 destinées à
 l'habitation
@@ -282,17 +294,22 @@ personnes handicapées physiques et sensorielles.
 Salles destinées
 au public
 
-Art. 21 1Les salles ouvertes au public telles que lieux de conférence, de
+Art. 21 Les salles ouvertes au public telles que lieux de conférence, de
 spectacle, de réunion ainsi que les cinémas doivent être à même d'accueillir
 un public de personnes handicapées physiques et sensorielles.
+
+1
+
 2
 
 Des installations d'écoute à l'intention des personnes malentendantes sont
 prévues.
+
 3
 
 Les issues de secours sont aménagées de manière à permettre l'évacuation
 rapide des personnes handicapées physiques et sensorielles.
+
 Autres mesures
 
 Art. 22 1D'autres mesures peuvent être ordonnées en fonction de la
@@ -302,17 +319,19 @@ destination du bâtiment.
 Les dispositifs de commande des installations électriques, des automates
 (bancomat, distributeurs automatiques de billets, etc.) sont placés de manière
 à être utilisables par des personnes handicapées physiques ou sensorielles.
+
 3
 
 Au minimum une installation de téléphone publique bien éclairée et équipée
 d'un écouteur avec amplificateur réglable doit être praticable en fauteuil
 roulant.
+
 Exigences
 techniques
 
 Art. 23 Les mesures prévues aux articles 13 à 22 sont réalisées
-conformément à la norme SN 521.500 éditée par le Centre suisse d'étude pour
-la rationalisation de la construction.
+conformément à la norme SN 521.500 éditée par le Centre suisse d'étude
+pour la rationalisation de la construction.
 
 Procédure
 a) principe
@@ -324,6 +343,7 @@ sensorielles.
 
 Le préavis de synthèse du service comprend une rubrique relative aux
 mesures à prendre pour les personnes handicapées physiques et sensorielles.
+
 b) constructions
 existantes
 
@@ -331,14 +351,15 @@ existantes
 
 Art. 25 1Si le requérant entend être dispensé de l'obligation de prendre tout
 ou partie des mesures en faveur des personnes handicapées physiques et
-sensorielles, il joint à la demande de sanction définitive une demande écrite et
-motivée.
 
 720.1
+sensorielles, il joint à la demande de sanction définitive une demande écrite et
+motivée.
 2
 
 Les dispositions du présent règlement relatives à la coordination sont
 applicables.
+
 3
 
 Le département statue sur sa demande.
@@ -347,7 +368,9 @@ c) loi sur l'égalité
 pour les
 handicapés
 
-Art. 25a3) Le département statue en cas d'opposition fondée sur la loi sur
+3)
+
+Art. 25a Le département statue en cas d'opposition fondée sur la loi sur
 l'égalité pour les handicapés.
 
 CHAPITRE 4
@@ -366,19 +389,24 @@ stationnement
 pour les véhicules
 automobiles
 
-Art. 27 1Sont considérés comme besoins limites les besoins en places de
+Art. 27 Sont considérés comme besoins limites les besoins en places de
 stationnement d'une construction ou d'une installation desservie exclusivement
 par la voiture particulière.
+
+1
+
 2
 
 Les besoins limites sont fixés selon l'annexe 1 en fonction de l'affectation des
 constructions ou des installations; les communes peuvent fixer les besoins
 limites, dans leurs règlements communaux, pour autant que ceux-ci restent
 dans les limites de l'annexe 1.
+
 3
 
 Pour les centres commerciaux, les besoins limites sont définis dans le cadre
 des plans spéciaux.
+
 4
 
 Les cas non prévus dans l'annexe 1 sont résolus sur la base des normes de
@@ -395,19 +423,15 @@ des sites.
 
 Procédure
 
-Art. 29 1Le Conseil communal
+Art. 29 1Le Conseil communal détermine le nombre de places de
 stationnement à réaliser.
-
-détermine
-
-le nombre de places de
-
 2
 
 Le nombre de places de stationnement à réaliser est fixé dans le cadre de la
 procédure de permis de construire, le cas échéant de la sanction préalable,
 pour autant qu'il ne l'ait pas déjà été dans le cadre de la procédure d'adoption
 d'un plan spécial ou d'un plan de quartier.
+
 Facteurs de
 réduction
 a) transfert modal
@@ -461,6 +485,7 @@ marchandises ou le stationnement de véhicules de service.
 
 Des places de parc pour les personnes handicapées physiques et
 sensorielles sont créées conformément à l'article 14 du règlement.
+
 Places pour les
 deux-roues
 
@@ -470,6 +495,7 @@ aménagées en nombre suffisant.
 
 Le Conseil communal en fixe le nombre en tenant compte de l'affectation des
 bâtiments.
+
 Taxe de
 remplacement
 a) principe
@@ -480,6 +506,7 @@ communal peut exiger le paiement d'une taxe de remplacement.
 2
 
 La taxe de remplacement n'est pas due s'agissant des places pour les deuxroues.
+
 b) montant
 
 Art. 37
@@ -512,10 +539,10 @@ d'application
 
 Art. 39 Pour tout projet important, présentant des problèmes particuliers ou
 nécessitant une ou plusieurs autorisations spéciales, le Conseil communal
-peut ordonner le dépôt d'une demande de sanction préalable avant la
-demande de sanction définitive.
 
 720.1
+peut ordonner le dépôt d'une demande de sanction préalable avant la
+demande de sanction définitive.
 Sanction définitive
 
 Art. 40 Par sanction définitive, on entend le permis de construire.
@@ -532,27 +559,34 @@ Présentation de la
 demande de
 sanction préalable
 
-Art. 424) 1La demande de sanction préalable est adressée au Conseil
+4)
+
+1
+
+Art. 42
+La demande de sanction préalable est adressée au Conseil
 communal.
 2
 
 Le requérant utilise le formulaire officiel, qui doit être signé par le maître de
 l'ouvrage, par l'auteur du projet et par le propriétaire du fonds, s'il s'agit d'un
 tiers.
+
 3
 
 La demande doit être accompagnée d'un plan de situation (art. 43, al. 1 et 2),
 d'un extrait du registre foncier et des plans du projet (art. 43a).
+
 4
 
 Toutes les pièces du dossier doivent être remises en sept exemplaires.
 
 Plan de situation
 
-Art. 435) 1Un ingénieur géomètre breveté établit le plan de situation sur un
-extrait du plan du registre foncier récent, délivré par le service cantonal
-compétent à qui il remet ensuite gratuitement les données numériques
-collectées.
+Art. 435) 1Un ingénieur géomètre inscrit au registre des géomètres établit le
+plan de situation sur un extrait du plan du registre foncier récent, délivré par le
+service cantonal compétent à qui il remet ensuite gratuitement les données
+numériques collectées.
 2
 
 Le plan de situation indique notamment:
@@ -573,27 +607,30 @@ i) les distances par rapport aux limites cadastrales;
 j) les zones et les secteurs de protection des eaux;
 k) l’accès des véhicules et les places de stationnement;
 l) le report des servitudes et mentions de droit public;
-m) la note du bâtiment selon le recensement architectural (RACN);
-n) les plantations existantes et à abattre d'un diamètre supérieur à 0.17 mètre
-à 1.30 de hauteur;
 4)
 5)
 
 Teneur selon A du 5 juillet 2006 (FO 2006 N° 51)
-Teneur selon A du 5 juillet 2006 (FO 2006 N° 51)
+Teneur selon A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N°
+51)
 
 7
 
 720.1
+m) la note du bâtiment selon le recensement architectural (RACN);
+n) les plantations existantes et à abattre d'un diamètre supérieur à 0.17 mètre
+à 1.30 de hauteur;
 o) un schéma de principe du raccordement des canalisations d'épuration et
 d'évacuation des eaux usées et des eaux claires, tel que prévu dans le plan
 général d'évacuation et d'épuration des eaux (PGEE).
 3
 
-L'ingénieur géomètre breveté authentifie la conformité du plan de situation au
-plan du registre foncier mis à jour et les indications qui y figurent, sauf en ce
-qui concerne les traces au sol des gabarits qu'il n'est chargé de valider qu'en
-cas de contestation ou de doutes quant à leur respect.
+L'ingénieur géomètre inscrit au registre des géomètres authentifie la
+conformité du plan de situation au plan du registre foncier mis à jour et les
+indications qui y figurent, sauf en ce qui concerne les traces au sol des
+gabarits qu'il n'est chargé de valider qu'en cas de contestation ou de doutes
+quant à leur respect.
+
 Plans de sanction
 préalable
 
@@ -609,8 +646,9 @@ rez-de-chaussée.
 Le Conseil communal peut exiger, d'office ou à la demande du requérant,
 après consultation du service:
 a) une échelle plus grande dans des cas particuliers;
-b) une échelle plus petite pour tout ou partie des bâtiments dépassant 40 m de
-longueur et extrêmement simples de construction.
+
+b) une échelle plus petite pour tout ou partie des bâtiments dépassant 40 m
+de longueur et extrêmement simples de construction.
 Exigences
 spéciales
 
@@ -630,6 +668,7 @@ communal.
 Le requérant utilise le formulaire officiel, qui doit être signé par le maître de
 l'ouvrage, par l'auteur du projet et par le propriétaire du fonds, s'il s'agit d'un
 tiers.
+
 3
 
 La demande doit être accompagnée du plan de situation (art. 43, al. 1), d'un
@@ -647,18 +686,18 @@ Art. 46 1A la demande de sanction définitive, seront joints les plans suivants,
 a) les plans de tous les niveaux, sur lesquels seront mentionnés l'affectation
 des locaux, avec l'indication cotée de leurs dimensions, l'épaisseur des
 murs extérieurs et intérieurs, la nature des matériaux, les foyers et canaux
-d'évacuation de la fumée ainsi que la surface des planchers et les surfaces
-de jour;
-b) les coupes nécessaires à la compréhension du projet, avec indication des
-dimensions principales, du vide d'étage et de l'épaisseur des planchers.
-Sera en outre indiqué le niveau des planchers finis du rez-de-chaussée au6)
+6)
 
 8
 
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
 
 720.1
-dessus d'un point fixe porté sur le plan de situation. La position des coupes
+d'évacuation de la fumée ainsi que la surface des planchers et les surfaces
+de jour;
+b) les coupes nécessaires à la compréhension du projet, avec indication des
+dimensions principales, du vide d'étage et de l'épaisseur des planchers.
+Sera en outre indiqué le niveau des planchers finis du rez-de-chaussée audessus d'un point fixe porté sur le plan de situation. La position des coupes
 sera indiquée sur le plan de situation et sur le plan du rez-de-chaussée;
 c) les plans de toutes les façades avec indication de la cote du plancher fini au
 rez-de-chaussée, de la hauteur de construction selon le règlement
@@ -676,12 +715,14 @@ e) un plan des canalisations.
 Le Conseil communal peut exiger, d'office ou à la demande du requérant,
 après consultation du service:
 a) une échelle plus grande, dans des cas particuliers;
-b) une échelle plus petite pour tout ou partie des bâtiments dépassant 40 m de
-longueur et extrêmement simples de construction.
+
+b) une échelle plus petite pour tout ou partie des bâtiments dépassant 40 m
+de longueur et extrêmement simples de construction.
 3
 
 Sur les plans des coupes et des façades, on indiquera, en traitillé, le terrain
 naturel et, par une ligne continue, le terrain futur.
+
 4
 
 Les modifications et transformations se notent de la manière suivante:
@@ -705,15 +746,27 @@ procédure
 simplifiée
 
 Art. 47a8) 1Pour les projets soumis à la procédure simplifiée, le plan de
-situation n'a pas besoin d'être élaboré par un ingénieur géomètre breveté.
+situation n'a pas besoin d'être élaboré par un ingénieur géomètre inscrit au
+registre des géomètres.
 2
 
 Le propriétaire s’assure que la mise à jour du cadastre est effective.
 
+7)
+8)
+
+Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
+Introduit par A du 5 juillet 2006 (FO 2006 N° 51) e t A du 22 décembre 2009 (FO 2009 N° 51)
+
+9
+
+720.1
 Section 4: Information et opposition
 Principe
 
-Art. 48 1L'information des tiers est en principe assurée par la pose de
+1
+
+Art. 48 L'information des tiers est en principe assurée par la pose de
 perches-gabarits et par la mise à l'enquête publique du projet.
 2
 
@@ -721,18 +774,12 @@ Lorsque cette information a été effectuée dans le cadre de la procédure de
 sanction préalable, il n'y a en principe plus lieu d'y procéder dans la procédure
 de sanction définitive, à moins qu'apparaissent des éléments nouveaux qui
 peuvent avoir une incidence sur les intérêts de tiers.
-7)
-8)
 
-Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
-Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
-
-9
-
-720.1
 Perches-gabarits
 
-Art. 49 1Pendant la durée de l'enquête publique, les limites extérieures des
+1
+
+Art. 49 Pendant la durée de l'enquête publique, les limites extérieures des
 constructions et installations projetées sont en principe marquées par la pose
 de perches-gabarits, ou de tout autre moyen adéquat (ballons d'hélium,
 piquetage...).
@@ -747,6 +794,7 @@ c) la cote du plancher fini du rez-de-chaussée.
 
 Le Conseil communal peut renoncer à exiger le marquage dans le terrain
 lorsqu'il est manifestement inutile, notamment en cas d'accord des voisins.
+
 Enquête publique
 
 Art. 50
@@ -770,8 +818,8 @@ f) l'indication des éventuelles autorisations spéciales demandées.
 Procédure
 simplifiée
 
-Art. 51 Si l'autorité communale soumet le projet à la procédure simplifiée et le
-dispense de l'enquête publique, le requérant doit joindre à sa demande
+Art. 51 Si l'autorité communale soumet le projet à la procédure simplifiée et
+le dispense de l'enquête publique, le requérant doit joindre à sa demande
 l'accord écrit des voisins concernés.
 
 Opposition
@@ -791,6 +839,13 @@ Dépôt du dossier
 Art. 53 La demande, les plans et les autres pièces du dossier sont mis à
 disposition des intéressés auprès de l'administration communale et du service
 jusqu'à l'expiration du délai d'opposition.
+9)
+
+10
+
+Teneur selon A du 17 décembre 2003 (FO 2003 N° 98)
+
+720.1
 
 Section 5: Examen du dossier
 Renvoi
@@ -805,32 +860,28 @@ communal
 
 Dans un délai de vingt jours dès réception du dossier complet, le
 Conseil communal procède à l'envoi du dossier au service.
-
-9)
-
-10
-
-Teneur selon A du 17 décembre 2003 (FO 2003 N° 98)
-
-720.1
 2
 
 Dans le même délai, il informe le service de son intention de renoncer à
 l'exigence de la pose des perches-gabarits.
+
 3
 
 Le Conseil communal consulte ensuite ses commissions d'urbanisme, de
 salubrité publique et du feu, dans les cas qui les concernent et son architecteconseil pour les communes qui en ont mandaté un.
+
 4
 
 Dans un délai de trente jours dès la première publication dans la Feuille
 officielle, la commune fait parvenir au service son préavis et celui de son
 architecte-conseil pour les communes qui en ont mandaté un; si des
 oppositions sont formées, elle les transmet dans le même délai au service.
+
 5
 
 Sont réservés les projets dispensés du préavis des services de l'Etat dans le
 cadre d'une procédure simplifiée.
+
 Tâches du service
 
 Art. 56 1Le service peut demander au requérant de compléter son dossier ou
@@ -875,6 +926,9 @@ la procédure simplifiée mais qui ne sont pas dispensés de ce préavis.
 
 Le préavis de synthèse comprend les préavis des différents services
 concernés.
+11
+
+720.1
 
 Section 6: Décisions
 Délai
@@ -884,9 +938,6 @@ préalable ou définitive dans un délai de nonante jours dès réception du dos
 complet, dans les cas simples, et de cent dix jours dans les autres cas, sauf
 justification particulière.
 
-11
-
-720.1
 Sanction préalable Art. 60
 
 1
@@ -903,29 +954,27 @@ Elle peut être assortie de conditions et de charges.
 Le Conseil communal se prononce sur les oppositions et/ou sur la demande
 de sanction préalable dans un délai de vingt jours dès réception du préavis de
 synthèse.
+
 Sanction définitive
 ou permis de
 construire
 a) objet
 
-Art. 61 Le permis de construire est octroyé lorsque le projet est conforme aux
-dispositions de la législation sur l'aménagement du territoire et sur les
+Art. 61 Le permis de construire est octroyé lorsque le projet est conforme
+aux dispositions de la législation sur l'aménagement du territoire et sur les
 constructions, ainsi qu'aux prescriptions des autres lois applicables dans le
 cadre de la procédure d'octroi du permis de construire.
 
 b) contenu
 
-Art. 62
-
-1
-
-Le permis de construire peut être assorti de conditions et de charges.
-
+Art. 62 1Le permis de construire peut être assorti de conditions et de
+charges.
 2
 
 Le Conseil communal se prononce sur les oppositions et/ou sur la demande
 de permis de construire dans un délai de vingt jours dès réception du préavis
 de synthèse.
+
 Notification
 
 Art. 63 1Le Conseil communal notifie la sanction préalable ou le permis de
@@ -947,6 +996,7 @@ Pour les projets dispensés du préavis des services de l'Etat et de la mise à
 l'enquête publique dans le cadre d'une procédure simplifiée, le Conseil
 communal statue dans un délai de trente jours dès réception du dossier
 complet.
+
 3
 
 Pour les projets qui ne sont pas dispensés du préavis des services de l'Etat
@@ -957,10 +1007,15 @@ réception du dossier complet.
 
 Il adresse une copie du permis de construire au service.
 
+12
+
+720.1
 Section 7: Coordination
 Principe
 
-Art. 65 1Lorsque l'implantation ou la transformation d'une construction ou
+1
+
+Art. 65 Lorsque l'implantation ou la transformation d'une construction ou
 d'une installation nécessite des décisions de plusieurs autorités, le service
 assure une coordination suffisante.
 2
@@ -972,18 +1027,16 @@ Les dérogations sont des autorisations spéciales.
 Dans la mesure du possible, l'autorité compétente liquidera dans la procédure
 de sanction préalable les autorisations spéciales pouvant être octroyées à ce
 stade.
+
 Exigences
 formelles
 
-12
-
 Art. 66 1Toute demande d'autorisation spéciale doit faire l'objet d'une requête
 motivée, qui sera jointe à la demande de sanction préalable ou définitive.
-
-720.1
 2
 
-Le service peut exiger le dépôt d'un rapport explicatif ou d'une notice d'impact.
+Le service peut exiger le dépôt d'un rapport explicatif ou d'une notice
+d'impact.
 
 Oppositions
 
@@ -1027,6 +1080,10 @@ contrôle suffisants.
 Ne peuvent être considérées comme telles que les communes qui disposent
 d'un service communal chargé de l'urbanisme (ci-après: le service communal),
 dirigé par une personne inscrite au registre.
+
+13
+
+720.1
 Sanction préalable Art. 72 Les articles 38 à 53 du présent règlement s'appliquent dans les
 et définitive
 communes dispensées de l'obligation de solliciter le préavis des services de
@@ -1044,6 +1101,7 @@ prévues aux articles 43, alinéa 4, et 46, alinéas 2 et 4, du présent règlem
 Les formulaires officiels de demandes de sanction préalable et définitive ainsi
 que d'autorisation de démolition sont ceux prévus à l'article 41 du présent
 règlement; ils sont tenus à disposition des intéressés par le service communal.
+
 Examen du
 dossier
 a) renvoi
@@ -1058,9 +1116,6 @@ communal
 Art. 75 1Dans un délai de trente jours dès réception du dossier complet, le
 Conseil communal invite le service communal à mettre le dossier à l'enquête
 publique.
-13
-
-720.1
 2
 
 Dans le même délai, il consulte ses commissions d'urbanisme, de salubrité
@@ -1078,8 +1133,8 @@ perches-gabarits, sous réserve des cas où le Conseil communal a renoncé
 d) mettre les dossiers en circulation dans les services concernés, communaux
 et cantonaux, de façon à recueillir leurs préavis;
 e) formuler un préavis s'agissant des mesures à prendre pour les personnes
-handicapées physiques et sensorielles conformément à l'article 24, alinéa 2,
-du présent règlement;
+handicapées physiques et sensorielles conformément à l'article 24, alinéa
+2, du présent règlement;
 f) faire parvenir au Conseil communal les préavis des différents services
 concernés afin qu'il puisse statuer sur la demande de sanction préalable ou
 définitive.
@@ -1087,8 +1142,9 @@ définitive.
 Décisions
 a) principe
 
-Art. 77 Les articles 59 à 63 du présent règlement s'appliquent aux communes
-dispensées du préavis des services de l'Etat, sous réserve des articles ciaprès.
+Art. 77 Les articles 59 à 63 du présent règlement s'appliquent aux
+communes dispensées du préavis des services de l'Etat, sous réserve des
+articles ci-après.
 
 b) délai
 
@@ -1103,11 +1159,15 @@ simplifiée
 Art. 79 1Pour les projets qui ne sont pas dispensés de la mise à l'enquête
 publique dans le cadre d'une procédure simplifiée, le Conseil communal statue
 dans un délai de soixante jours dès réception du dossier complet.
+
+14
+
+720.1
 2
 
 Pour les projets dispensés de la mise à l'enquête publique dans le cadre
-d'une procédure simplifiée, le Conseil communal statue dans un délai de trente
-jours dès réception du dossier complet.
+d'une procédure simplifiée, le Conseil communal statue dans un délai de
+trente jours dès réception du dossier complet.
 3
 
 Pour les projets qui ne sont pas dispensés du préavis des services de l'Etat
@@ -1117,8 +1177,9 @@ préavis et dans un délai de nonante jours dès réception du dossier complet.
 Coordination
 a) principe
 
-Art. 80 Les articles 65 à 70 du présent règlement s'appliquent aux communes
-dispensées du préavis des services de l'Etat sous réserve des dispositions ciaprès.
+Art. 80 Les articles 65 à 70 du présent règlement s'appliquent aux
+communes dispensées du préavis des services de l'Etat sous réserve des
+dispositions ci-après.
 
 b) coordination
 hors de la zone
@@ -1128,15 +1189,12 @@ Art. 81 1Hors de la zone d'urbanisation, le service assure une coordination
 suffisante; les dossiers de sanction préalable ou définitive doivent lui être
 transmis avant l'échéance d'un délai de trente jours dès réception par le
 Conseil communal du dossier complet.
-
-14
-
-720.1
 2
 
 Le service exerce les tâches prévues à l'article 69 du présent règlement; le
 service communal procède toutefois à la mise à l'enquête publique après avoir
 obtenu l'accord du service.
+
 3
 
 Le service envoie au Conseil communal un préavis de synthèse.
@@ -1180,16 +1238,22 @@ autoriser l'ajustement du projet sans nouvelle demande de permis de
 construire, pour autant que des intérêts publics ou des intérêts prépondérants
 de voisins ne soient pas touchés.
 
+15
+
+720.1
 CHAPITRE 6
 Permis de démolir
 Principe
 
-Art. 87 1La démolition totale ou partielle d'une construction ou d'une
+1
+
+Art. 87 La démolition totale ou partielle d'une construction ou d'une
 installation doit faire l'objet de la même procédure que le permis de construire.
 2
 
 Le décret concernant la démolition et la transformation de maisons
 d'habitation, du 18 juin 196310), est réservé.
+
 Conditions
 
 Art. 88 L'octroi du permis de démolir peut être notamment subordonné aux
@@ -1200,13 +1264,6 @@ dignes d'être archivés;
 b) la remise en état des lieux, si la construction ou l'installation démolie n'est
 pas destinée à être remplacée à court terme.
 
-10)
-
-RSN 844.10
-
-15
-
-720.1
 CHAPITRE 7
 Exécution des travaux
 Avis obligatoire
@@ -1229,10 +1286,12 @@ Le service transmet l'avis de terminaison des travaux au service chargé de la
 mensuration officielle ainsi qu'aux services concernés de l'administration
 cantonale, lorsque le projet a fait l'objet d'autorisations spéciales de droit
 cantonal.
+
 4
 
 S'agissant des communes dispensées du préavis des services de l'Etat, le
 service communal agit en lieu et place du service.
+
 Implantation
 
 Art. 89a12) Sauf pour les projets soumis à la procédure simplifiée,
@@ -1246,14 +1305,27 @@ Département
 Art. 9013) Les décisions du département font l'objet d'une taxe
 d'administration d'un montant de 100 à 3000 francs à charge du requérant.
 
+10)
+
+RSN 844.10
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+12)
+Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
+13)
+Teneur selon A du 8 février 2006 (FO 2006 N° 12) et A du 24 mai 2006 (FO 2006 N° 39)
+11)
+
+16
+
+720.1
 Service
 a) préavis de
 synthèse
 
 Art. 9114) 1Le préavis de synthèse du service fait l'objet d'une taxe
-d'administration à charge de la commune d'un montant maximum de 6000
-francs calculée à raison d'une taxe de base de 80 francs par dossier plus 2%o
-du prix de la construction.
+d'administration à charge de la commune d'un montant maximum de 10.000
+francs calculée à raison d'une taxe de base de 80 francs par dossier plus
+2,5‰ du prix de la construction.
 2
 
 La commune peut reporter la taxe d'administration sur le maître de l'ouvrage.
@@ -1263,8 +1335,8 @@ b) préavis
 Art. 91a15) 1Le préavis du service, sollicité par un requérant, avant une
 demande de sanction préalable ou définitive, fait l'objet d'une taxe
 d'administration, calculée selon le temps consacré, aux 80% du tarif
-"honoraires des bureaux d'études" prévu par le service des ponts et chaussées
-pour l'année en cours.
+"honoraires des bureaux d'études" prévu par le service des ponts et
+chaussées pour l'année en cours.
 2
 
 La taxe d'administration est à charge du requérant.
@@ -1275,22 +1347,6 @@ Toute décision prise en application de cet article est susceptible d'un recours
 auprès du Conseil d'Etat, puis au Tribunal administratif par analogie avec
 l'article 52 de la loi sur les constructions (LConstr.), du 25 mars 1996.
 
-11)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
-13)
-Teneur selon A du 8 février 2006 (FO 2006 N° 12) et A du 24 mai 2006 (FO 2006 N° 39)
-14)
-Teneur selon A du 5 juillet 1999 (FO 1999 N° 52) et A du 8 février 2006 (FO 2006 N° 12)
-15)
-Introduit par A du 8 février 2006 (FO 2006 N° 12) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-12)
-
-16
-
-720.1
 CHAPITRE 9
 Dispositions transitoires et finales
 Disposition
@@ -1300,8 +1356,10 @@ Art. 92 Les demandes de permis de construire pendantes au moment de
 l'entrée en vigueur du présent règlement seront traitées selon le nouveau droit,
 si elles n'ont pas encore été mises à l'enquête publique.
 
-Abrogation du droit Art. 93
-antérieur
+Abrogation du
+droit antérieur
+
+Art. 93
 
 1
 
@@ -1309,11 +1367,11 @@ Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) le règlement d'application de la loi sur les constructions, du 12 novembre
 195716);
-
 b) l'arrêté concernant les mesures à prendre en faveur des handicapés
 physiques dans le domaine de la construction, du 5 décembre 198317);
 c) l'arrêté concernant l'interdiction des cultures de champignons dans les
-caves des immeubles habités, du 19 juillet 195018).
+18)
+caves des immeubles habités, du 19 juillet 1950 .
 2
 
 L'article 8, alinéa 2, du règlement d'exécution de la loi sur la protection de la
@@ -1326,6 +1384,7 @@ décembre 199420), est complété par la disposition suivante:
 Art. 8a 21)
 
 d) coordination
+
 Entrée en vigueur
 
 Art. 95
@@ -1334,14 +1393,16 @@ Art. 95
 
 Le présent règlement entre en vigueur le 1er janvier 1997.
 
-2
+14)
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
+Teneur selon A du 5 juillet 1999 (FO 1999 N° 52), A du 8 février 2006 (FO 2006 N° 12) et A
+du 16 décembre 2009 (FO 2009 N° 50)
+15)
+Introduit par A du 8 février 2006 (FO 2006 N° 12) e t modifié par A du 24 mai 2006 (FO 2006
+N° 39)
 16)
-
 RLN II 672
+17)
 RLN X 33
 18)
 RLN II 238
@@ -1351,9 +1412,16 @@ RSN 461.100
 RSN 461.100
 21)
 Texte inséré dans ledit R
-17)
 
 17
+
+720.1
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+18
 
 720.1
 ANNEXE 1
@@ -1419,15 +1487,15 @@ surface de vente
 
 – personnel
 – visiteurs de magasins
+25)
+
+– 8 cases/100 m2 de surface de vente
 
 du groupe 1
-
-25)
 
 – visiteurs de magasins
 du groupe 226)
 
-– 8 cases/100 m2 de surface de vente
 – 3 cases/100 m2 de surface de vente
 
 La surface brute de plancher est calculée conformément à l'article 16 RELCAT
@@ -1448,7 +1516,7 @@ kiosque, etc.
 Autres magasins tels que bijouterie, librairie, articles de ménage.
 23)
 
-18
+19
 
 720.1
 ANNEXE 2
@@ -1464,8 +1532,9 @@ Cadence
 
 Groupe A
 Noeud
-Ligne
 ferroviaire
+
+Ligne
 ferroviaire
 
 I
@@ -1561,6 +1630,8 @@ Niveau C
 Niveau D
 Non classé
 
+20
+
 Visiteurs clients
 min
 max
@@ -1597,27 +1668,25 @@ max
 100
 100
 
-19
-
 720.1
 TABLE DES MATIERES
 CHAPITRE PREMIER
 Article
 Autorités compétentes
-Département .......................................................................................
+Département .....................................................................................
 1
-Service ................................................................................................
+Service ..............................................................................................
 2
-Architecte cantonal .............................................................................
+Architecte cantonal ...........................................................................
 3
-Architecte-conseil ...............................................................................
+Architecte-conseil ..............................................................................
 4
 CHAPITRE 2
 Salubrité des constructions
-Vue .....................................................................................................
-Hauteur des locaux dans les combles ................................................
-Surface minimale ................................................................................
-Surface d'éclairage .............................................................................
+Vue ...................................................................................................
+Hauteur des locaux dans les combles ...............................................
+Surface minimale ..............................................................................
+Surface d'éclairage ...........................................................................
 
 5
 6
@@ -1627,11 +1696,11 @@ Surface d'éclairage ...........................................................
 CHAPITRE 3
 Accessibilité des constructions
 Section 1: Notions
-Constructions nouvelles .....................................................................
-a) principe ..........................................................................................
+Constructions nouvelles ....................................................................
+a) principe .........................................................................................
 b) constructions destinées à l'activité professionnelle .......................
-Adaptabilité .........................................................................................
-Constructions existantes ....................................................................
+Adaptabilité .......................................................................................
+Constructions existantes ...................................................................
 
 9
 9
@@ -1640,23 +1709,23 @@ Constructions existantes .......................................................
 12
 
 Section 2: Mesures et procédure
-Accès ..................................................................................................
-Places de parc ....................................................................................
-Informations visuelles .........................................................................
-Informations tactiles et acoustiques ...................................................
+Accès ................................................................................................
+Places de parc ..................................................................................
+Informations visuelles .......................................................................
+Informations tactiles et acoustiques ..................................................
 Circulation verticale et horizontale .....................................................
-a) principe ..........................................................................................
-b) ascenseur ......................................................................................
-Locaux et installations sanitaires ........................................................
-a) principe ..........................................................................................
+a) principe .........................................................................................
+b) ascenseur .....................................................................................
+Locaux et installations sanitaires .......................................................
+a) principe .........................................................................................
 b) constructions destinées à l'habitation collective ............................
-Salles destinées au public ..................................................................
-Autres mesures ..................................................................................
-Exigences techniques ........................................................................
-Procédure ...........................................................................................
-a) principe ..........................................................................................
-b) constructions existantes ................................................................
-c) loi sur l'égalité pour les handicapés ...............................................
+Salles destinées au public .................................................................
+Autres mesures .................................................................................
+Exigences techniques .......................................................................
+Procédure .........................................................................................
+a) principe .........................................................................................
+b) constructions existantes ...............................................................
+c) loi sur l'égalité pour les handicapés ..............................................
 
 13
 14
@@ -1678,15 +1747,14 @@ c) loi sur l'égalité pour les handicapés ....................................
 
 CHAPITRE 4
 Places de stationnement sur fonds privés
-Principe ..............................................................................................
+Principe .............................................................................................
 Besoins limites en places de stationnement pour les véhicules
-automobiles ........................................................................................
-Nombre de places de stationnement à réaliser ..................................
-Procédure ...........................................................................................
-Facteurs de réduction .........................................................................
-a) transfert modal ...............................................................................
-b) utilisation multiple ..........................................................................
-20
+automobiles ......................................................................................
+Nombre de places de stationnement à réaliser .................................
+Procédure .........................................................................................
+Facteurs de réduction .......................................................................
+a) transfert modal .............................................................................
+b) utilisation multiple .........................................................................
 
 26
 27
@@ -1695,16 +1763,20 @@ b) utilisation multiple ........................................................
 30
 30
 31
+21
 
 720.1
-c) protection de l'environnement ou des sites ....................................
-Exigences techniques ........................................................................
-Besoins particuliers ............................................................................
-Places pour les deux-roues ................................................................
-Taxe de remplacement .......................................................................
-a) principe ..........................................................................................
-b) montant ..........................................................................................
-c) exigibilité ........................................................................................
+
+22
+
+c) protection de l'environnement ou des sites ...................................
+Exigences techniques .......................................................................
+Besoins particuliers ...........................................................................
+Places pour les deux-roues ...............................................................
+Taxe de remplacement .....................................................................
+a) principe .........................................................................................
+b) montant ........................................................................................
+c) exigibilité ......................................................................................
 
 32
 33
@@ -1718,11 +1790,11 @@ c) exigibilité ................................................................
 CHAPITRE 5
 Permis de construire
 Section 1: Notions
-Sanction préalable ..............................................................................
-a) définition ........................................................................................
-b) cas d'application ............................................................................
-Sanction définitive ..............................................................................
-Formulaires officiels ...........................................................................
+Sanction préalable ............................................................................
+a) définition .......................................................................................
+b) cas d'application ...........................................................................
+Sanction définitive .............................................................................
+Formulaires officiels ..........................................................................
 
 38
 38
@@ -1732,9 +1804,9 @@ Formulaires officiels ..........................................................
 
 Section 2: Dossier de sanction préalable
 Présentation de la demande de sanction préalable ...........................
-Plan de situation .................................................................................
-Plans de sanction préalable ...............................................................
-Exigences spéciales ...........................................................................
+Plan de situation ...............................................................................
+Plans de sanction préalable ..............................................................
+Exigences spéciales ..........................................................................
 
 42
 43
@@ -1742,9 +1814,9 @@ Exigences spéciales ...........................................................
 44
 
 Section 3: Dossier de sanction définitive
-Présentation de la demande de sanction définitive ............................
-Plans de sanction définitive ................................................................
-Exigences spéciales ...........................................................................
+Présentation de la demande de sanction définitive ...........................
+Plans de sanction définitive ...............................................................
+Exigences spéciales ..........................................................................
 
 45
 46
@@ -1752,17 +1824,17 @@ Exigences spéciales ...........................................................
 
 Section 3a: Dossier pour les projets soumis à la procédure
 simplifiée
-Plan de situation en cas de procédure simplifiée ...............................
+Plan de situation en cas de procédure simplifiée ..............................
 
 47a
 
 Section 4: Information et opposition
-Principe ..............................................................................................
-Perches-gabarits ................................................................................
-Enquête publique ...............................................................................
-Procédure simplifiée ...........................................................................
-Opposition ..........................................................................................
-Dépôt du dossier ................................................................................
+Principe .............................................................................................
+Perches-gabarits ...............................................................................
+Enquête publique ..............................................................................
+Procédure simplifiée .........................................................................
+Opposition .........................................................................................
+Dépôt du dossier ...............................................................................
 
 48
 49
@@ -1772,11 +1844,11 @@ Dépôt du dossier .............................................................
 53
 
 Section 5: Examen du dossier
-Renvoi ................................................................................................
-Tâches du Conseil communal ............................................................
-Tâches du service ..............................................................................
-Procédure simplifiée ...........................................................................
-Préavis des services de l'Etat .............................................................
+Renvoi ...............................................................................................
+Tâches du Conseil communal ...........................................................
+Tâches du service .............................................................................
+Procédure simplifiée .........................................................................
+Préavis des services de l'Etat ...........................................................
 
 54
 55
@@ -1785,13 +1857,13 @@ Préavis des services de l'Etat ................................................
 58
 
 Section 6: Décisions
-Délai ...................................................................................................
-Sanction préalable ..............................................................................
-Sanction définitive ou permis de construire ........................................
-a) objet ...............................................................................................
-b) contenu ..........................................................................................
-Notification ..........................................................................................
-Procédure simplifiée ...........................................................................
+Délai .................................................................................................
+Sanction préalable ............................................................................
+Sanction définitive ou permis de construire .......................................
+a) objet .............................................................................................
+b) contenu ........................................................................................
+Notification ........................................................................................
+Procédure simplifiée .........................................................................
 
 59
 60
@@ -1801,19 +1873,14 @@ Procédure simplifiée .........................................................
 63
 64
 
-21
-
 720.1
-
-22
-
 Section 7: Coordination
-Principe ..............................................................................................
-Exigences formelles ...........................................................................
-Oppositions ........................................................................................
-Décisions spéciales négatives ...........................................................
-Tâches du service ..............................................................................
-Permis de construire ...........................................................................
+Principe .............................................................................................
+Exigences formelles ..........................................................................
+Oppositions .......................................................................................
+Décisions spéciales négatives ..........................................................
+Tâches du service .............................................................................
+Permis de construire .........................................................................
 
 65
 66
@@ -1823,22 +1890,22 @@ Permis de construire ...........................................................
 70
 
 Section 8: Communes dispensées du préavis des services de l'Etat
-Principe ..............................................................................................
-Sanction préalable et définitive ..........................................................
-a) principe ..........................................................................................
-b) service communal ..........................................................................
-Examen du dossier .............................................................................
-a) renvoi .............................................................................................
-b) tâches du Conseil communal .........................................................
-c) tâches du service communal .........................................................
-Décisions ............................................................................................
-a) principe ..........................................................................................
-b) délai ...............................................................................................
-c) procédure simplifiée .......................................................................
-Coordination .......................................................................................
-a) principe ..........................................................................................
+Principe .............................................................................................
+Sanction préalable et définitive .........................................................
+a) principe .........................................................................................
+b) service communal ........................................................................
+Examen du dossier ...........................................................................
+a) renvoi ...........................................................................................
+b) tâches du Conseil communal ........................................................
+c) tâches du service communal ........................................................
+Décisions ..........................................................................................
+a) principe .........................................................................................
+b) délai ..............................................................................................
+c) procédure simplifiée .....................................................................
+Coordination .....................................................................................
+a) principe .........................................................................................
 b) coordination hors de la zone d'urbanisation ..................................
-c) coordination dans la zone d'urbanisation .......................................
+c) coordination dans la zone d'urbanisation ......................................
 
 71
 72
@@ -1858,48 +1925,48 @@ c) coordination dans la zone d'urbanisation ....................................
 82
 
 Section 9: Portée du permis de construire
-Principe ..............................................................................................
-Début anticipé des travaux .................................................................
+Principe .............................................................................................
+Début anticipé des travaux ................................................................
 
 83
 84
 
 Section 10: Modification et ajustement du projet
-Interdiction de modifier .......................................................................
-Ajustement ..........................................................................................
+Interdiction de modifier ......................................................................
+Ajustement ........................................................................................
 
 85
 86
 
 CHAPITRE 6
 Permis de démolir
-Principe ..............................................................................................
-Conditions ..........................................................................................
+Principe .............................................................................................
+Conditions .........................................................................................
 
 87
 88
 
 CHAPITRE 7
 Exécution des travaux
-Avis obligatoire ...................................................................................
+Avis obligatoire ..................................................................................
 
 89
 
 CHAPITRE 8
 Taxes d'administration
-Département .......................................................................................
+Département .....................................................................................
 Service
-a) préavis de synthèse .......................................................................
-b) préavis ...........................................................................................
+a) préavis de synthèse ......................................................................
+b) préavis ..........................................................................................
 
 91
 91a
 
 CHAPITRE 9
 Dispositions transitoires et finales
-Disposition transitoire .........................................................................
-Abrogation du droit antérieur ..............................................................
-Disposition nouvelle ...........................................................................
+Disposition transitoire ........................................................................
+Abrogation du droit antérieur .............................................................
+Disposition nouvelle ..........................................................................
 
 92
 93
@@ -1907,11 +1974,10 @@ Disposition nouvelle ...........................................................
 
 90
 
+23
+
 720.1
-Entrée en vigueur ...............................................................................
-
-95
-
+Entrée en vigueur ..............................................................................
 ANNEXE 1
 Tableau 1: Besoins limites en cases de stationnement
 ANNEXE 2
@@ -1921,4 +1987,6 @@ collectifs
 Tableau 4: Nombre de places de stationnement à réaliser en % des
 besoins limites
 
-23
+24
+
+95
