@@ -3,213 +3,573 @@ jurisdiction: "BE"
 number: "711.1"
 title: "Verordnung über die Enteignung"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/108562/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
 
-711.1
-2. September 1966
+1
 
-Verordnung über die Enteignung (EntV) [Titel Fassung vom 28. 3. 2007]
+711.1
+
+Verordnung
+über die Enteignung * (EntV)
+vom 02.09.1966 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 59 des Gesetzes vom 3. Oktober 1965 über die Enteignung [BSG 711.0],
+gestützt auf Artikel 59 des Gesetzes vom 3. Oktober 1965 über die Enteig nung1),
 beschliesst:
 Art. 1
-Die Schätzungskommission bezieht für ihre gesamte Tätigkeit und die Arbeit des Sekretariates eine
-einheitliche Gebühr. In dieser Gebühr sind die Auslagen wie Reiseentschädigung, Zeugengelder,
-Expertenhonorare, Porti, Telephonspesen usw. nicht inbegriffen.
-Art. 2 [Fassung vom 23. 3. 1983]
+1
+Die Schätzungskommission bezieht für ihre gesamte Tätigkeit und die Arbeit
+des Sekretariates eine einheitliche Gebühr. In dieser Gebühr sind die Auslagen
+wie Reiseentschädigung, Zeugengelder, Expertenhonorare, Porti, Telephonspesen usw. nicht inbegriffen.
+Art. 2 *
+1
 Die Pauschalgebühr beträgt:
+1. * Für Entscheide über Art und Höhe der Entschädigung, über nachträgliche
+Entschädigungsforderungen, über die Höhe der Entschädigung bei Verzicht auf die Enteignung, über das Rückforderungsrecht und damit zusammenhängende Begehren, über Entschädigung aus dem Enteignungsbann sowie über Streitigkeiten im Sinne von Artikel 47 Absatz 3 Enteignungsgesetz bei einem Schätzungswert
+a
+von 50 bis 5'000:
+CHF 10 bis 200
+b
+von 5'000 bis 20'000:
+CHF 100 bis 1000
+c
+von 20'000 bis 500'000:
+CHF 500 bis 3000
+d
+von 500'000 bis 1'000'000:
+CHF 2000 bis 10'000
+e
+von 1'000'000 und mehr:
+CHF 7000 bis 20'000
+2. Für Entscheide über Ausdehnungsbegehren des Enteigners und Enteigneten:
+CHF 100 bis 400
+3. Für Entscheide über Voraussetzungen und Bedingungen des Realersatzes:
+CHF 100 bis 400
+4. Für Entscheide über Anpassungsarbeiten:
+CHF 100 bis 400
 
-1. Für Entscheide über Art und Höhe der
-Entschädigung, über nachträgliche
-Entschädigungsforderungen, über die
-Höhe der Entschädigung bei Verzicht auf
-die Enteignung, über das
-Rückforderungsrecht und damit
-zusammenhängende Begehren, über
-Entschädigung aus dem Enteignungsbann
-bei einem Schätzungswert
-von 50.– bis 5 000.–
-von 5 000.– bis 20 000.–
-von 20 000.– bis 500 000.–
-von 500 000.– bis 1 000 000
-von 1 000 000.– und mehr
+1)
 
-Fr.
-10.– bis 200.–
-100.– bis 1000.–
-500.– bis 3000.–
-2000.– bis 10 000.–
-7000.– bis 20 000.–
+BSG 711.0
+* Änderungstabellen am Schluss des Erlasses
+1966 d 181 | f 197
 
-2. Für Entscheide über
-Ausdehnungsbegehren des Enteigners
-und Enteigneten
+711.1
+5.
+6.
+7.
+8.
 
-100.– bis 400.–
+2
 
-3. Für Entscheide über Voraussetzungen und
-Bedingungen des Realersatzes
+Für Entscheide über Gegenstände, die der Schätzungskommission durch
+Vereinbarung übertragen werden:
+CHF 200 bis 600
+Für Entscheide des Präsidenten als Einzelrichter:
+CHF 100 bis 200
+Für die Einigungsverhandlung des Präsidenten:
+CHF 100 bis 200
+Für andere Entscheide, die hievor nicht näher bezeichnet sind: CHF 100
+bis 600
 
-100.– bis 400.–
+Art. 3 *
+1
+Für Entscheide des Verwaltungsgerichtes beträgt die Gebühr 200 bis 10'000
+Franken.
+2
 
-4. Für Entscheide über Anpassungsarbeiten
-
-100.– bis 400.–
-
-5. Für Entscheide über Gegenstände, die der
-Schätzungskommission durch
-Vereinbarung übertragen werden
-
-200.– bis 600.–
-
-6. Für Entscheide des Präsidenten als
-Einzelrichter
-
-100.– bis 200.–
-
-7. Für die Einigungsverhandlung des
-Präsidenten
-
-100.– bis 200.–
-
-8. Für andere Entscheide, die hievor nicht
-näher bezeichnet sind
-
-100.– bis 600.–
-
-Art. 3 [Fassung vom 23. 3. 1983]
-
-Für Entscheide des Verwaltungsgerichtes beträgt Fr. 200.– bis 10 000.–
-die Gebühr
-Für Entscheide der Mitglieder des
-Verwaltungsgerichtes als Einzelrichter [Fassung
-
-40.– bis 400.–
-
-vom 2. 12. 1992]
-
+Für Entscheide der Mitglieder des Verwaltungsgerichtes als Einzelrichter 40
+bis 400 Franken. *
 Art. 4
-In besonders umfangreichen und zeitraubenden Fällen mit hohem Streitwert sind die Gerichtsbehörden
-befugt, die hievor festgesetzten Höchstgebühren entsprechend dem Prozessaufwand bis um das Doppelte
-zu überschreiten.
-Art. 5
-1 Die Gebühren für die Tätigkeit des Grundbuchamtes richten sich nach der Verordnung vom 22. Februar
+1
+In besonders umfangreichen und zeitraubenden Fällen mit hohem Streitwert
+sind die Gerichtsbehörden befugt, die hievor festgesetzten Höchstgebühren
+entsprechend dem Prozessaufwand bis um das Doppelte zu überschreiten.
+Art. 5 *
+1
+Die Gebühren für die Tätigkeit des Grundbuchamtes richten sich nach der
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
+(Gebührenverordnung; GebV1)). *
+2
 
-1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV [ BSG 154.21] ). [Fassung
-vom 27. 11. 2004]
-2 ... [Aufgehoben am 27. 11. 2004]
+…*
 
-Art. 6
-... [Aufgehoben am 28. 3. 2007]
-Art. 7 [Fassung vom 28. 3. 2007]
-Präsident und Vizepräsident haben die Justiz-, Gemeinde- und Kirchendirektion halbjährlich über Arbeitsund Zeitaufwand schriftlich zu orientieren.
-Art. 8 [Fassung vom 28. 3. 2007]
+Art. 6 *
+
+…
+
+Art. 7 *
+1
+Präsident und Vizepräsident haben die Justiz-, Gemeinde- und Kirchendirektion halbjährlich über Arbeits- und Zeitaufwand schriftlich zu orientieren. *
+Art. 8 *
+1
 Der Sekretär ist der Rechnungsführer der Kommission.
 Art. 9
-1 ... [Aufgehoben am 28. 3. 2007]
-2 Für die Teilnahme an Instruktionsverhandlungen (Augenscheine usw.) wird eine
+1
+…*
 
-Kilometerentschädigung ausgerichtet, die dem jeweils gültigen Höchstansatz gemäss den vom
-Regierungsrat festgelegten Bestimmungen über die dienstliche Benützung privater Motorfahrzeuge
-entspricht. [Fassung vom 23. 9. 1987]
-3 Die gleiche Regelung gilt, wenn mit dem Urteilstermin eine Instruktionsverhandlung verbunden ist.
+1)
 
+BSG 154.21
+
+3
+
+711.1
+
+2
+
+Für die Teilnahme an Instruktionsverhandlungen (Augenscheine usw.) wird
+eine Kilometerentschädigung ausgerichtet, die dem jeweils gültigen Höchstansatz gemäss den vom Regierungsrat festgelegten Bestimmungen über die
+dienstliche Benützung privater Motorfahrzeuge entspricht. *
+3
+
+Die gleiche Regelung gilt, wenn mit dem Urteilstermin eine Instruktionsverhandlung verbunden ist.
 Art. 10
-Der Sekretär hat die einlangenden Geschäfte in eine Kontrolle einzutragen, aus der ersichtlich sind:
-–
+1
+Der Sekretär hat die einlangenden Geschäfte in eine Kontrolle einzutragen,
+aus der ersichtlich sind:
+a
+b
+c
+d
+e
 
 die Parteien und ihre Vertreter;
-
-–
-
 Art und Datum der Erledigung;
-
-–
-
 ergriffene Rechtsmittel;
-
-–
-
 Datum der oberinstanzlichen Erledigung;
-
-–
-
 Datum und Ort der Archivierung der Akten.
 
 Art. 11
-1 Der Sekretär ist Archivar des Gerichts.
-2 Spätestens ein Jahr nach Erledigung des Streitfalles sind die Akten durch den Sekretär im zentralen
+1
+Der Sekretär ist Archivar des Gerichts.
+2
 
-Archiv für Enteignungsschätzungskommissionen zu archivieren. Die Justiz-, Gemeinde- und
-Kirchendirektion bestimmt den Standort des zentralen Archives. [Fassung vom 27. 11. 2004]
-Art. 12
-Die Präsidenten haben der Justiz-, Gemeinde- und Kirchendirektion zuhanden des Grossen Rates jeweils
-bis Ende Januar einen Bericht über das abgelaufene Geschäftsjahr zuzustellen.
+Spätestens ein Jahr nach Erledigung des Streitfalles sind die Akten durch den
+Sekretär im zentralen Archiv für Enteignungsschätzungskommissionen zu archivieren. Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Standort
+des zentralen Archives. *
+Art. 12 *
+1
+Die Präsidenten haben der Justiz-, Gemeinde- und Kirchendirektion zuhanden des Grossen Rates jeweils bis Ende Januar einen Bericht über das abge laufene Geschäftsjahr zuzustellen.
+Art. 13 *
+1
+Vom Tage der Bekanntmachung der Einleitung des Verfahrens an kann der
+Enteigner gegen Ausweis über die Benachrichtigung der zu Enteignenden den
+Bann im Sinne von Artikel 31 Enteignungsgesetz 1) im Grundbuch auf den
+betroffenen Grundstücken anmerken lassen.
 
-Art. 13 [Eingefügt am 25. 4. 1967]
-Vom Tage der Bekanntmachung der Einleitung des Verfahrens an kann der Enteigner gegen Ausweis
-über die Benachrichtigung der zu Enteignenden den Bann im Sinne von Artikel 31 Enteignungsgesetz
-[BSG 711.0] im Grundbuch auf den betroffenen Grundstücken anmerken lassen.
+1)
+
+BSG 711.0
+
+711.1
 Bern, 2. September 1966
+
+4
 Im Namen des Regierungsrates
 Der Präsident: Blaser
 Der Staatsschreiber: Hof
-Anhang
-2.9.1966 V
-1966/181, in Kraft am 24. 9. 1966
-Änderungen
-25.4.1967 V
-GS 1967/71, in Kraft 30. 5. 1967
-19.1.1968 V
-GS 1968/7, in Kraft 1. 1. 1968
-9.1.1970 V
-GS 1970/1, in Kraft 1. 1. 1970
-29.12.1971 V
-GS 1971/442, in Kraft 1. 1. 1972
-1.12.1972 B
-GS 1972/462, in Kraft 1. 1. 1973
-15.1.1974 B
-[Beschluss der Justizdirektion im Einvernehmen mit der Finanzdirektion] GS 1974/16, in Kraft 1. 1. 1974
 
-30.12.1974 B
-GS 1974/391, in Kraft 1. 1. 1975
-3.7.1975 B
-GS 1975/135, in Kraft 1. 7. 1975
-19.1.1976 B
-GS 1976/11, in Kraft 1. 1. 1976
-30.12.1977 B
-GS 1977/293, in Kraft am 1. 1. 1978
-29.6.1979 B
-GS 1979/106, in Kraft am 1. 7. 1979
-8.1.1980 B
-GS 1980/4, in Kraft am 1. 1. 1980
-30.12.1980 B
-GS 1980/365, in Kraft am 1. 1. 1981
-10.7.1981 B
-GS 1981/152, in Kraft am 1. 7. 1981
-23.3.1983 V
-GS 1983/152, in Kraft am 1. 7. 1983
-23.9.1987 V
-GS 1987/276, in Kraft am 1. 1. 1988 und gilt für Geschäfte, die nach diesem Zeitpunkt anhängig gemacht
-werden.
-2.12.1992 V
-GS 1992/440, in Kraft am 31. 12. 1992
-10.11.1993 V
+5
 
-GS 1993/682, in Kraft am 1. 1. 1994
-25.1.1994 V
-BAG 94–25, in Kraft am 1. 1. 1994
-14.12.2000 V
-BAG 01–6, in Kraft am 1. 1. 2001
-4.2.2003 V
-BAG 03–35, in Kraft am 1. 1. 2003
-27.11.2004 V
-BAG 05–5, in Kraft am 1. 3. 2005
-13.1.2007 V
-BAG 07–31, in Kraft am 1. 1. 2007
-28.3.2007 V
-BAG 07–41, in Kraft am 1. 5. 2007
+711.1
+
+Änderungstabelle - nach Beschluss
+Beschluss
+02.09.1966
+25.04.1967
+19.01.1968
+09.01.1970
+29.12.1971
+01.12.1972
+15.01.1974
+30.12.1974
+03.07.1975
+19.01.1976
+30.12.1977
+29.06.1979
+08.01.1980
+30.12.1980
+10.07.1981
+23.03.1983
+23.03.1983
+23.03.1983
+23.03.1983
+23.03.1983
+23.09.1987
+02.12.1992
+10.11.1993
+10.11.1993
+25.01.1994
+20.12.2000
+04.02.2003
+27.11.2004
+27.11.2004
+27.11.2004
+13.01.2007
+28.03.2007
+28.03.2007
+28.03.2007
+28.03.2007
+28.03.2007
+14.10.2009
+
+Inkrafttreten
+24.09.1966
+30.05.1967
+01.01.1968
+01.01.1970
+01.01.1972
+01.01.1973
+01.01.1974
+01.01.1975
+01.07.1975
+01.01.1976
+01.01.1978
+01.07.1979
+01.01.1980
+01.01.1981
+01.07.1981
+01.07.1983
+01.07.1983
+01.07.1983
+01.07.1983
+01.07.1983
+01.01.1988
+31.12.1992
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.2001
+01.01.2003
+01.03.2005
+01.03.2005
+01.03.2005
+01.01.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.01.2010
+
+Element
+Erlass
+Art. 13
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 2
+Art. 3
+Art. 5
+Art. 6
+Art. 8
+Art. 9 Abs. 2
+Art. 3 Abs. 2
+Art. 7 Abs. 1
+Art. 12
+Art. 6
+Art. 6
+Art. 6
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 11 Abs. 2
+Art. 6
+Erlasstitel
+Art. 6
+Art. 7
+Art. 8
+Art. 9 Abs. 1
+Art. 2 Abs. 1, 1.
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+1966 d 181 | f 197
+1967 d 71 | f 77
+1968 d 7 | f 7
+1970 d 1 | f 1
+1971 d 442 | f 429
+1968 d 462 | f 471
+1974 d 16 | f 17
+1974 d 391 | f 404
+1975 d 135 | f 140
+1976 d 11 | f 9
+1977 d 293 | f 294
+1979 d 106 | f 107
+1980 d 4 | f 4
+1980 d 365 | f 370
+1981 d 152 | f 152
+1983 d 152 | f 158
+1983 d 152 | f 158
+1983 d 152 | f 158
+1983 d 152 | f 158
+1983 d 152 | f 158
+1987 d 276 | 284
+1992 d 440 | 461
+1993 d 682 | f 725
+1993 d 682 | f 725
+94-25
+01-6
+03-35
+05-5
+05-5
+05-5
+07-31
+07-41
+07-41
+07-41
+07-41
+07-41
+09-119
+
+711.1
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 2
+Art. 2 Abs. 1, 1.
+Art. 3
+Art. 3 Abs. 2
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 7 Abs. 1
+Art. 8
+Art. 8
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 11 Abs. 2
+Art. 12
+Art. 13
+
+Beschluss
+02.09.1966
+28.03.2007
+23.03.1983
+14.10.2009
+23.03.1983
+02.12.1992
+23.03.1983
+27.11.2004
+27.11.2004
+19.01.1968
+09.01.1970
+29.12.1971
+01.12.1972
+15.01.1974
+30.12.1974
+03.07.1975
+19.01.1976
+30.12.1977
+29.06.1979
+08.01.1980
+30.12.1980
+10.07.1981
+23.03.1983
+25.01.1994
+20.12.2000
+04.02.2003
+13.01.2007
+28.03.2007
+28.03.2007
+10.11.1993
+23.03.1983
+28.03.2007
+28.03.2007
+23.09.1987
+27.11.2004
+10.11.1993
+25.04.1967
+
+Inkrafttreten
+24.09.1966
+01.05.2007
+01.07.1983
+01.01.2010
+01.07.1983
+31.12.1992
+01.07.1983
+01.03.2005
+01.03.2005
+01.01.1968
+01.01.1970
+01.01.1972
+01.01.1973
+01.01.1974
+01.01.1975
+01.07.1975
+01.01.1976
+01.01.1978
+01.07.1979
+01.01.1980
+01.01.1981
+01.07.1981
+01.07.1983
+01.01.1994
+01.01.2001
+01.01.2003
+01.01.2007
+01.05.2007
+01.05.2007
+01.01.1994
+01.07.1983
+01.05.2007
+01.05.2007
+01.01.1988
+01.03.2005
+01.01.1994
+30.05.1967
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+1966 d 181 | f 197
+07-41
+1983 d 152 | f 158
+09-119
+1983 d 152 | f 158
+1992 d 440 | 461
+1983 d 152 | f 158
+05-5
+05-5
+1968 d 7 | f 7
+1970 d 1 | f 1
+1971 d 442 | f 429
+1968 d 462 | f 471
+1974 d 16 | f 17
+1974 d 391 | f 404
+1975 d 135 | f 140
+1976 d 11 | f 9
+1977 d 293 | f 294
+1979 d 106 | f 107
+1980 d 4 | f 4
+1980 d 365 | f 370
+1981 d 152 | f 152
+1983 d 152 | f 158
+94-25
+01-6
+03-35
+07-31
+07-41
+07-41
+1993 d 682 | f 725
+1983 d 152 | f 158
+07-41
+07-41
+1987 d 276 | 284
+05-5
+1993 d 682 | f 725
+1967 d 71 | f 77
