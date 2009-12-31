@@ -1,0 +1,34 @@
+---
+jurisdiction: "CH"
+sr: "412.101.221.11"
+eli: "https://fedlex.data.admin.ch/eli/cc/2009/605"
+title: "Verordnung des SBFI vom 13. August 2009 über die berufliche Grundbildung Polydesignerin 3D/Polydesigner 3D mit eidgenössischem Fähigkeitszeugnis (EFZ)"
+lang: "de"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/605/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-605-20100101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+412.101.221.11
+Verordnung
+über die berufliche Grundbildung
+Polydesignerin 3D/Polydesigner 3D
+mit eidgenössischem Fähigkeitszeugnis (EFZ)1
+vom 13. August 2009 (Stand am 1. Januar 2010)
+
+Inkrafttreten: 1. Januar 2010
+
+AS 2009 5173
+1
+Diese Verordnung wird weder in der AS noch in der SR veröffentlicht. Sie kann beim
+Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern
+bezogen werden (www.bundespublikationen.ch). Der Text ist auch über folgenden Link
+zu finden: http://www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=de
+
+1
+
+412.101.221.11
+
+2
+
+Berufsbildung
