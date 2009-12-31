@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Juli 2009)
+vom 25. Juni 1997 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -212,10 +212,9 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 Aussenhandel
 
 f.11 für die Ausfuhr von Feuerwaffen12, deren Zubehör und Bestandteilen sowie
-von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des
-Bestimmungslandes, sofern der Empfänger nicht eine ausländische Regierung beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle
-der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine
-Einfuhrbewilligung nicht erforderlich ist.
+von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine ausländische Regierung
+beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der
+Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
 Art. 6
 
 Verweigerung der Einzelbewilligung
@@ -500,10 +499,10 @@ Gesuche von grundsätzlicher Tragweite
 
 1 Über Ausfuhrgesuche von grundsätzlicher, insbesondere politischer Tragweite und
 
-Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das SECO
-im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements
-für auswärtige Angelegenheiten, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für
-Umwelt, Verkehr, Energie und Kommunikation sowie nach Anhörung der Dienststellen des zivilen Nachrichtendienstes.32
+über Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das
+SECO im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten, des Eidgenössischen Departements für
+Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation sowie nach Anhörung des
+Nachrichtendienstes des Bundes (NDB).32
 2 Kommt
 
 keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
@@ -532,8 +531,8 @@ Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
 (AS 1999 2471).
 Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang Ziff. 21 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
+Fassung gemäss Anhang 4 Ziff. 22 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 SR 311.0
@@ -726,7 +725,7 @@ Kontrolle
 
 1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze ist Sache der Zollorgane.
-3 Der Dienst für Analyse und Prävention führt den Informationsdienst.48
+3 Der NDB führt den Informationsdienst.48
 
 Art. 27
 
@@ -750,6 +749,7 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 
 48
+
 49
 50
 51
@@ -780,8 +780,8 @@ e.
 
 die Verordnung des EMD vom 28. Juni 199353 über die bewilligungspflichtigen biologischen Agenzien.
 
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349). Fassung gemäss
-Anhang Ziff. 21 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349). Fassung gemäss Anhang 4 Ziff. 22 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft
+seit 1. Jan. 2010 (SR 121.1).
 [AS 1992 409, 1994 1328 Art. 13 Ziff. 2, 1995 5654, 1997 506]
 [AS 1983 358, 1991 32]
 [AS 1983 361, 1994 1328 Art. 13 Ziff. 1, 1995 5650]
@@ -824,30 +824,23 @@ AS 2005 601 Art. 80 Ziff. 3].
 
 Aussenhandel
 
-Anhänge 1 und 256
-(Art. 3 Abs. 1)
-Anhang 357
+Anhänge 1–356
 (Art. 3 Abs. 1)
 
 56
 
-57
-
 14
 
-Der Text der Anhänge 1 und 2 wird in der AS nicht veröffentlicht. Die Anhänge sind im
+Der Text der Anhänge 1–3 wird in der AS nicht veröffentlicht. Die Anhänge sind im
 Internet (www.seco.admin.ch [Aussenwirtschaft/Exportkontrollen/Industrieprodukte])
 abrufbar. Ein Separatdruck der Anhänge ist beim SECO, Ressort Exportkontrollen/
 Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet
-(siehe AS 2009 2647).
-Der Text des Anhangs 2 wird in der AS nicht veröffentlicht. Die Anhänge sind im Internet (www.seco.admin.ch [Aussenwirtschaft/Exportkontrollen/Industrieprodukte])
-abrufbar. Ein Separatdruck der Anhänge ist beim SECO, Ressort Exportkontrollen/
-Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet (siehe AS 2008 569).
+(siehe AS 2009 6371).
 
 Güterkontrollverordnung
 
 946.202.1
-Anhang 458
+Anhang 457
 (Art. 8 und 13)
 
 Liste der Länder nach den Artikeln 8 und 13
@@ -881,7 +874,7 @@ Ukraine
 Ungarn
 Vereinigte Staaten von Amerika
 
-58
+57
 
 Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3537).
@@ -892,16 +885,16 @@ Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 20
 
 Aussenhandel
 
-Anhang 559
+Anhang 558
 (Art. 3 Abs. 1)
 
 Güter, die nicht international abgestimmten Ausfuhrkontrollen
 unterliegen
 
+58
 59
-60
 
-61
+60
 
 16
 
@@ -912,12 +905,12 @@ Munitionsbestandteile nach dem Waffengesetz vom 20. Juni 1997, die nicht
 der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst
 werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Dolche und
 Messer nach Artikel 7 Absatz 2 der Waffenverordnung vom 21. September
-199860.
+199859.
 
 2.
 
 Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197761, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+197760, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
 den Anhängen 2 und 3 erfasst werden.
 
 3.
@@ -935,54 +928,54 @@ SR 941.41
 Güterkontrollverordnung
 
 946.202.1
-Anhang 662
+Anhang 661
 (Art. 13 Abs. 4)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
+61
 62
 63
 64
 65
 66
-67
 
 a.
 
-Abkommen vom 26. Oktober 200463 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200462 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200464 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200463 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200465 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200464 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200566 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200565 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200867 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 200866 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Eingefügt durch Anhang 4 Ziff. II 3 der Waffenverordnung vom 2. Juli 2008, in Kraft seit
 12. Dez. 2008 (SR 514.541).
-SR 0.360.268.1
-SR 0.360.268.10
-SR 0.360.598.1
-SR 0.360.314.1
-SR 0.360.514.1; noch nicht publiziert.
+SR 0.362.31
+SR 0.362.1
+SR 0.362.32
+SR 0.362.33
+SR 0.362.311; noch nicht publiziert.
 
 17
 
