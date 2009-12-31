@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.221"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121760/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
@@ -174,18 +174,16 @@ peuvent dépasser le montant maximum de la rente d'orphelin simple selon la loi 
 2 Lorsque le père ou la mère qui a la garde de l'enfant dispose de moyens financiers suffisants, en
 
 comptant les moyens financiers de l'enfant, aucune avance n'est versée.
-3 Les moyens financiers du père ou de la mère qui a la garde de l'enfant doivent être considérés comme
+3 Les moyens financiers du père ou de la mère qui a la garde de l’enfant doivent être considérés comme
 
-suffisants lorsque le revenu imposable en vertu de l'article 46, 2e alinéa, de la loi du 29 octobre 1944 sur
-les impôts directs de l'Etat et des communes [Abrogée par L du 21. 5. 2000 sur les impôts; RSB 661.11]
-atteint le double de la limite supérieure prévue par l'article 2 de la loi fédérale sur les prestations
-complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité [RS 831.30]. Pour chaque
-autre enfant, le revenu calculé ci-dessus sera majoré du montant maximum prévu pour un orphelin par ce
-même article 2 de la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse et survivants
-et à l'assurance-invalidité [RS 831.30].
+suffisants lorsque le revenu imposable en vertu de la législation sur les impôts atteint le double de la limite
+supérieure prévue par l’article 10, alinéa 1, lettre a, chiffre 1 de la loi fédérale du 6 octobre 2006 sur les
+prestations complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité (LPC) [RS
+831.30]. Pour chaque autre enfant, le revenu calculé ci-dessus sera majoré du montant maximum prévu
+pour un orphelin par l’article 10, alinéa 1, lettre a, chiffre 3 LPC. [Teneur du 16. 9. 2009]
 Art. 15
-
 Allocations familiales [Teneur du 17. 9. 2008]
+
 Les allocations familiales [Teneur du 17. 9. 2008] ne peuvent faire l'objet d'avances.
 Art. 16
 Remboursement
@@ -225,3 +223,6 @@ Modifications
 BL 1993/725; en vigueur dès le 1. 1. 1994
 17.9.2008 O
 ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+16.9.2009 Oi
+ROB 09–108 (art. 35); O portant introduction de la loi fédérale sur les prestations complémentaires à l’AVS
+et à l’AI (Oi LPC); en vigueur dès le 1. 1. 2010
