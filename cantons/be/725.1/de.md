@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107701/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -246,8 +246,8 @@ Art. 8
 Grundsatz
 1 Zuständig für die Erteilung der Baubewilligung sind die Regierungsstatthalterin oder der
 
-Regierungsstatthalter des Amtsbezirks, in welchem das Bauvorhaben zur Ausführung kommen soll, oder
-die Gemeinden nach Artikel 33 des Baugesetzes [BSG 721.0].
+Regierungsstatthalter des Verwaltungskreises [Fassung vom 28. 3. 2006] , in welchem das Bauvorhaben zur
+Ausführung kommen soll, oder die Gemeinden nach Artikel 33 des Baugesetzes [BSG 721.0].
 2 Die Regierungsstatthalterin oder der Regierungsstatthalter ist in jedem Fall zuständig für
 
 Gastgewerbebetriebe und für Bauvorhaben, die für Zwecke der Gemeinde bestimmt sind. [Fassung vom
@@ -1314,6 +1314,8 @@ November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen
 November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
 Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
 (Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2010
 4.6.2008 D
 BAG 08–132, in Kraft am 1. 1. 2009
 28.1.2009 D
