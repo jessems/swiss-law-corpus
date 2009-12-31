@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.320"
 title: "DÉCRET relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8e1af21c-26d6-4e0f-a821-3ea25d8e9c12/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9ac4276a-4bdf-4760-a306-958e5ee8afd7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24215"
 format: "portal-html"
 ---
@@ -51,11 +51,13 @@ décrète
 
 <sup>1</sup> Une commission de recours (ci-après : la commission) chargée de traiter les contestations individuelles liées au niveau du poste est instituée.
 
-<sup>2</sup> La commission est composée :
+<sup>2</sup> Sont membres de la Commission :
 
-- de deux représentants du personnel désignés conjointement par les 3 syndicats et associations faîtières du personnel reconnus au sens de l'article 13 LPers[^3] ;
-- d'un nombre identique de représentants de l'employeur ;
-- d'un président externe à l'administration cantonale désigné par les membres désignés. En cas de désaccord sur le choix du président, l'Organe de conciliation et d'arbitrage désigne le président.
+- trois représentants du personnel désignés par les 3 syndicats et associations faîtières du personnel reconnus au sens de l'article 13 LPers[^3]
+- un nombre identique de représentants de l'employeur
+- un président externe à l'administration cantonale désigné par les autres membres. En cas de désaccord sur le choix du président, l'Organe de conciliation et d'arbitrage désigne le président.
+
+<sup>2bis</sup> La commission siège à trois magistrats, soit le président, un représentant du personnel et un représentant de l'employeur. Le président choisit parmi les membres le représentant du personnel et de l'employeur, si possible en fonction de la nature de l'affaire.
 
 <sup>3</sup> La commission bénéficie de l'appui technique et administratif du Service du personnel.
 
