@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/101637/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/101655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -215,20 +215,18 @@ arrondissements.
 3. Nomination des titulaires d'arrondissement
 Art. 17
 Nomination
-1 Afin de repourvoir le poste de titulaire d'arrondissement, le préfet ou la préfète procède à la mise au
+1 L'AIB procède à la mise au concours publique du poste de titulaire d'arrondissement. [Teneur du 14. 10.
 
-concours publique d'entente avec l'AIB. [Teneur du 18. 9. 2002]
-2 Suite à la mise au concours et après consultation des communes concernées, il ou elle nomme pour
+2009]
+2 Suite à la mise au concours et après consultation des communes concernées, elle nomme pour chaque
 
-chaque arrondissement de ramonage de son district un maître ramoneur patenté ou une maître
-ramoneuse patentée comme titulaire d'arrondissement. [Teneur du 18. 9. 2002]
-3 Si l'arrondissement de ramonage s'étend sur plusieurs districts, l'autorité de nomination est le préfet ou
-
-la préfète de l'arrondissement qui comprend le plus grand nombre de foyers. [Anciens alinéas 2 et 3]
+arrondissement de ramonage un maître ramoneur patenté ou une maître ramoneuse patentée comme
+titulaire d'arrondissement. [Teneur du 14. 10. 2009]
+3 ... [Abrogé le 14. 10. 2009]
 4 La nomination intervient pour une période de quatre ans. Une reconduction de la nomination est
 
 possible, après consultation des communes concernées, toutefois jusqu'à la fin du mois au cours duquel le
-ou la titulaire a atteint l'âge de 65 ans. [Anciens alinéas 2 et 3]
+ou la titulaire a atteint l'âge de 65 ans. [Ancien alinéa 3]
 Art. 18
 Domicile
 1 Le ou la titulaire d'arrondissement est en principe tenu(e) d'élire domicile sur le territoire de
@@ -236,10 +234,10 @@ Domicile
 l'arrondissement.
 2 L'autorité de nomination peut, dans des cas dûment motivés, admettre des exceptions.
 
-Art. 19
+Art. 19 [Teneur du 14. 10. 2009]
 Démission
-Le ou la titulaire d'arrondissement qui veut démissionner avant la fin de sa période de fonction doit le
-communiquer par écrit à la préfecture compétente au plus tard six mois auparavant.
+Le ou la titulaire d’arrondissement qui veut démissionner avant la fin de sa période de fonction doit le
+communiquer par écrit à l’AIB au plus tard neuf mois auparavant.
 Art. 20
 Collaborateurs et collaboratrices
 1 Le maître ramoneur ou la maître ramoneuse ne peut engager que des collaborateurs ou collaboratrices
@@ -278,12 +276,15 @@ Procédure en cas de contestation
 
 d'entente avec le maître ramoneur ou la maître ramoneuse titulaire de l'arrondissement, confier les travaux
 au ou à la titulaire d'un autre arrondissement.
-2 En cas de litige, il appartient au préfet ou à la préfète d'autoriser le changement.
+2 En cas de litige, il appartient au préfet ou à la préfète, après consultation de l’AIB, d’autoriser le
+
+changement. [Teneur du 14. 10. 2009]
 3 Le nouveau maître ramoneur ou la nouvelle maître ramoneuse est tenue
 
 a
 
-de remplir le mandat en en informant simultanément la préfecture compétente,
+de remplir le mandat en en informant simultanément la préfecture compétente et l’AIB, [Teneur
+du 14. 10. 2009]
 
 b
 
@@ -310,9 +311,16 @@ b
 
 un registre, dans chaque commune, des défauts constatés.
 
-2 L'AIB édicte des instructions relatives à l'assurance de la qualité. [Teneur du 18. 9. 2002]
-3 Le préfet ou la préfète contrôle l'application des instructions selon l'alinéa 2. [Introduit le 18. 9. 2002]
+2 L'AIB édicte des instructions relatives à l'assurance de la qualité et contrôle leur mise en œuvre. [Teneur
 
+du 14. 10. 2009]
+3 ... [Abrogé le 14. 10. 2009]
+
+5. Convention de prestations [Introduit le 14. 10 2009]
+Art. 25a [Introduit le 14. 10. 2009]
+Conclusion, contenu
+La Direction de l’économie publique conclut avec l’AIB une convention de prestations sur l’exécution des
+tâches au sens de l’article 41 LPFSP et sur son indemnisation.
 IV. Corps de sapeurs-pompiers [Teneur du 18. 9. 2002]
 Art. 26 [Teneur du 18. 9. 2002]
 Arrondissement de sapeurs-pompiers [Teneur du 18. 9. 2002]
@@ -329,7 +337,6 @@ des membres de ce corps.
 Art. 28 [Teneur du 18. 9. 2002]
 Organes de surveillance [Teneur du 18. 9. 2002]
 1 Les communes nomment les organes nécessaires à la surveillance du corps des sapeurs-pompiers.
-
 2 D'autres tâches peuvent aussi être confiées à ces organes.
 
 Art. 29
@@ -430,7 +437,6 @@ Assurance
 Les communes doivent assurer toutes les personnes qui accomplissent du service actif dans le corps de
 sapeurs-pompiers contre la maladie et les accidents ainsi que les cadres et leurs suppléants et
 suppléantes en responsabilité civile.
-
 Art. 33
 Commandant ou commandante du corps de sapeurs-pompiers [Teneur du 18. 9. 2002]
 1 La commune ou les organes compétents du corps de sapeurs-pompiers intercommunal nomment pour
@@ -484,6 +490,7 @@ le matériel d'usage utilisé.
 
 IVa. Intervention des sapeurs-pompiers sur les voies de communication [Introduit le 18. 9. 2002]
 Art. 38a [Introduit le 18. 9. 2002]
+
 1 L'AIB dirige et coordonne la formation des organisations d'intervention des corps de sapeurs-pompiers
 
 en cas d'accident sur les routes, les installations ferroviaires, les bateaux et dans les tunnels; elle en
@@ -553,13 +560,13 @@ l'AIB. [Teneur du 18. 9. 2002]
 3 L'inspecteur cantonal ou l'inspectrice cantonale des corps de sapeurs-pompiers s'occupe de la
 
 surveillance indirecte exercée par l'AIB sur les corps de sapeurs-pompiers [Teneur du 18. 9. 2002] .
+
 Art. 43
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
 1. Ordonnance du 16 août 1987 concernant la police du feu,
 2. Ordonnance du 2 juin 1976 concernant le ramonage et
 3. Ordonnance du 2 mars 1977 concernant les centres d'intervention.
-
 Art. 44
 Entrée en vigueur
 La présente ordonnance entre en vigueur en même temps que la loi sur la protection contre le feu et les
@@ -600,6 +607,7 @@ avril 2003)
 1.17 Directive de protection incendie «Installations aérauliques» (version 26 mars/8 avril 2003)
 1.18 Directive de protection incendie «Matières dangereuses» (version 26 mars/8 avril 2003)
 1.19 Directive de protection incendie «Liquides inflammables» (version 26 mars/8 avril 2003)
+
 2. Notes explicatives de protection incendie de l’Association des établissements cantonaux d’assurance
 incendie (AEAI)
 101– Cours intérieures couvertes – Edition 2002
@@ -608,7 +616,6 @@ incendie (AEAI)
 03
 103– Cheminées de salon – Edition 2003
 03
-
 104– Chauffages à copeaux – Edition 2003
 03
 105– Chauffages à plaquettes de bois – Edition 2003
@@ -789,6 +796,7 @@ d’accidents, Lucerne
 Appendice
 11.5.1994 O
 ROB 94–49; en vigueur dès le 1. 1. 1995
+
 Modifications
 18.10.1995 O
 ROB 95–88 (art. 15); O sur l'organisation et les tâches de la Direction de la police et des affaires militaires;
@@ -796,7 +804,6 @@ en vigueur dès le 1. 1. 1996
 20.12.2000 O
 ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans le domaine de compétence
 de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
-
 18.9.2002 O
 ROB 02–64; en vigueur dès le 1. 1. 2003
 17.9.2003 O
@@ -810,3 +817,6 @@ OEmo); en vigueur dès le 1. 1. 2004
 ROB 04–78; en vigueur dès le 1. 1. 2005
 8.8.2007 O
 ROB 07–81; en vigueur dès le 1. 11. 2007
+14.10.2009 O
+ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+en vigueur dès le 1. 1. 2010
