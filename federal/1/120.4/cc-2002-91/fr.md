@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 19 décembre 2001 (Etat le 1er janvier 2009)
+du 19 décembre 2001 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 19, 21 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures
@@ -59,7 +59,7 @@ rité sont recensées dans l’annexe 1.
 dans l’annexe 2.
 3 Les accords internationaux approuvés par l’Assemblée fédérale et le Conseil fédéral demeurent réservés.
 
-RO 2002 377 477
+RU 2002 377
 1
 RS 120
 2
@@ -500,7 +500,7 @@ des décisions du service spécialisé. Les autorités requérantes ont accès e
 
 voir RS 331
 voir RS 361.0
-voir RS 120.3
+voir RS 121.2
 Nouvelle teneur selon le ch. I 3 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
@@ -844,11 +844,12 @@ Procureur général de la Confédération et procureur général suppléant
 Huissiers du Conseil fédéral et chauffeurs du Conseil fédéral
 Membres d’états-majors pour des situations extraordinaires
 Directeurs de groupements et d’offices et leurs suppléants avec les exceptions suivantes:
-–
 
 20
 
 21
+
+–
 
 Bureau fédéral de l’égalité entre femmes et hommes
 
@@ -871,14 +872,12 @@ Office fédéral de la statistique
 –
 
 Office fédéral des assurances sociales
-
-–
-
-Secrétariat d’Etat à l’éducation et à la recherche
 Nouvelle teneur selon le ch. II de l’O du 7 sept. 2005 (RO 2005 4571). Mise à jour selon
 le ch. 2 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la sécurité
-nucléaire (RS 732.21) et le ch. 4 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+nucléaire (RS 732.21), le ch. 4 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305) et le ch. II 2 de l'annexe 4 à l'O du 4 déc. 2009 sur le
+Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
+(RS 121.1).
 Selon l’art. 2, al. 5, OCSP, la Chancellerie fédérale et les départements fournissent des
 listes de fonctions détaillées pour leurs domaines respectifs. Ces listes font l’inventaire
 des fonctions devant subir un contrôle et précisent également le genre de contrôle et la
@@ -895,6 +894,10 @@ périodicité du contrôle de la fonction considérée.
 14
 
 Sécurité de la Confédération
+
+–
+
+Secrétariat d’Etat à l’éducation et à la recherche
 
 –
 
@@ -1056,72 +1059,24 @@ Chefs de section et suppl.
 Collaborateurs techniques de toutes les sections
 de l’état-major du personnel
 Office fédéral de la police
-Toutes les unités
-organisationnelles
-
-Collaborateurs pour des projets classifiés de
-fedpol
-Apprentis commerciaux
-
 Etat-major de direction
 
-Chef de l’Etat-major
-Assistants
-Conférenciers
-Chef et collaborateurs de l’Office Management
-Chef Politique de l’office et conduite
-Collaborateurs, contrôleur, coordinateur
-Planification de l’office
-Chef et suppl. du Service de coordination traite
-d’êtres humains et trafic de migrants
-Chefs et suppl. des Services linguistiques
-Traducteurs
-Chef et suppl. du Service de presse/
-communication
-Rédacteurs web
-Chef du Service juridique
-Conseiller à la protection des données
-Chef du Service psychologique
-Collaborateurs scientifiques et juridiques
-Chef et suppl. et collaborateurs du Bureau
-de communication en matière de blanchiment
-d’argent
-Chef et collaborateurs de l’archivage et
-de la documentation (POLDOK)
+Chef, suppl. et collaborateurs du Bureau de communication en matière de blanchiment d’argent
+Chef et collaborateurs de l’archivage et de la
+documentation (POLDOK)
 
 Coopération policière
-internationale
+Internationale
 
 Chef de division principale et suppl.
 Assistants de secrétariat
 Chefs de division
 Collaborateurs pour les engagements à l’étranger
 et la coopération policière internationale, de la
-Centrale d’engagement, du bureau SIRENE, des
-Centres de coopération CCPD, attachés de police:
-étranger, Interpol, Europol
+Centrale d’engagement, des Centres de coopération CCPD,
+Attachés de police à l’étranger, Interpol, Europol
 
-Etat-major pour le
-développement international et
-la gestion des crises
-
-Chef SINDEC et suppl.
-Assistant de secrétariat
-Collaborateurs pour les situations de crise,
-
-16
-
-Contrôles de sécurité relatifs aux personnes
-
-Unités organisationnelles
-
-120.4
-
-Fonctions
-
-les engagements à l’étranger et la coopération
-policière internationale
-Police judiciaire fédérale
+Police fédérale judiciaire
 
 Chef de division principale PJF et suppl.
 Chef de l’Etat-major
@@ -1133,66 +1088,63 @@ Greffiers
 Chefs de division
 Chefs de commissariat et suppl.
 Officiers d’enquêtes
-Enquêteurs préliminaires et enquêteurs
+Enquêteurs préliminaires
+Enquêteurs
 Policiers, collaborateurs techniques, scientifiques
 et juridiques
-Coordinateurs desk-officer
+Coordinateurs ayant des fonctions de desk-officer
 Coordinateurs à l’étranger
-Chefs d’engagement
-Commissaires
-Responsables des applications des systèmes
-de police
+Chefs d’engagement, commissaires
+Responsables des applications des systèmes de
+police
 Chef du Service de contrôle et suppl.
 Collaborateurs du SCOCI et de l’Analyse
 
 Service fédéral de sécurité
 
 Chef de division principale SFS et suppl.
-Chefs de commissariat et suppl.
+Chefs de commissariats et suppl.
 Chefs de division
 Chefs de section et suppl.
-Commissaires et inspecteurs
-Chef du système d’alarme et suppl.
-Chef d’équipe
-Collaborateurs spécialisés
-Conseillers spécialisés
-Chefs d’engagement Service de jour et de nuit
-Personnel des loges
-Rédacteurs
-Assistants
-Secrétaires
-Collaborateurs des affaires juridiques
-Collaborateurs du service de nuit
-Collaborateurs pour les situations de crise
 
-Services
+16
 
-Chef de division principale Services et suppl.
-Assistants
-Chefs de division
-Chefs de section et suppl.
-17
-
-120.4
+Contrôles de sécurité relatifs aux personnes
 
 Unités organisationnelles
 
-Sécurité de la Confédération
+120.4
 
 Fonctions
 
+Commissaires
+Chef de la centrale d’alarme de la Confédération
+et suppl.
+Chefs d’équipe
+Collaborateurs spécialisés
+Conseillers spécialisés
+Assistants
+Secrétaires
+Collaborateurs pour les situations de crise
+Services
+
+Chef de division principale Services et suppl.
+Assistants et assistantes
+Chefs de division
+Chefs de section et suppl.
 Chefs de service et suppl.
 Chefs de domaine et suppl.
 Chef et collaborateurs de la section Informatique
 Policiers, collaborateurs techniques, scientifiques
 et juridiques
-Collaborateurs des offices centraux
+Personnel des offices centraux
+
 Ressources
 
 Chef de division Ressources et suppl.
 Assistants de division
-Chef et collaborateurs des sections Personnel,
-Finances, Services centraux
+Chef et collaborateurs des sections
+Personnel, finances, services centraux
 
 Office fédéral de la justice
 Division de l’entraide judiciaire
@@ -1223,15 +1175,26 @@ Juristes
 Entraide judiciaire et coopération Chef et suppl.
 internationale et intercantonale Actuaire/greffier du chef de l’entraide judiciaire
 Juristes
+17
+
+120.4
+
+Sécurité de la Confédération
+
+Unités organisationnelles
+
+Fonctions
+
 Service d’Etat-major
-Centre de compétence
-des experts financiers
 
 Chef et suppl.
 Collaborateurs spécialistes
 Traducteurs
 Chef
 Experts financiers
+
+Centre de compétence
+des experts financiers
 
 Département fédéral de la défense, de la protection de la population
 et des sports
@@ -1241,15 +1204,8 @@ Fonctions
 
 SG DDPS
 Support chef DDPS et SG
-18
 
 Secrétaires DD et SG
-
-Contrôles de sécurité relatifs aux personnes
-
-Unités organisationnelles
-
-Fonctions
 
 Office de l’auditeur en chef
 
@@ -1272,9 +1228,6 @@ Collaborateurs
 Collaborateurs
 Collaborateurs
 Collaborateurs
-
-120.4
-
 Collaborateurs
 
 Communication
@@ -1320,42 +1273,25 @@ Chef et suppl.
 Chef et suppl.
 Chef et suppl.
 
-Service d’analyse et
-de prévention (SAP)
+Service de renseignement
+de la Confédération (SRC)
 
-Directeur du SAP et suppl.
-Assistants de secrétariat
-Traducteurs
-Conférenciers
-Chefs de division et suppl.
-Chefs de section et suppl.
-Chefs de commissariat et suppl.
-Commissaires
-Chef et collaborateurs de la section des étrangers,
-du contrôle des photos d’identité, du centre
-fédéral de situation, des offices centraux, des
-contrôles de sécurité relatifs aux personnes,
-collaborateurs techniques, scientifiques et
-juridiques
+Personnel
+
+18
+
+Contrôles de sécurité relatifs aux personnes
+
+Unités organisationnelles
+
+Fonctions
 
 Direction de la politique de
 sécurité
 
 Collaborateurs
 
-19
-
 120.4
-
-Sécurité de la Confédération
-
-Unités organisationnelles
-
-Fonctions
-
-Renseignement stratégique
-
-Collaborateurs
 
 Défense
 Protection des informations
@@ -1424,10 +1360,11 @@ Chef, suppl. et collaborateurs
 Communication FT
 
 Chef, suppl. et collaborateurs
+19
 
-20
+120.4
 
-Contrôles de sécurité relatifs aux personnes
+Sécurité de la Confédération
 
 Unités organisationnelles
 
@@ -1454,8 +1391,6 @@ Chef de l’instruction FT (CIFT), suppl. et
 collaborateurs cdmt/EM
 
 Régions territoriales
-
-120.4
 
 Cdt FOAP inf, suppl. et collaborateurs cdmt/EM
 Cdt FOAP chars, suppl. et collaborateurs
@@ -1511,13 +1446,14 @@ Chef de la Section des finances
 Chef de la Comptabilité financière et suppl.
 Chef des Finances
 Chef de la Comptabilité/controlling
-21
 
-120.4
+20
+
+Contrôles de sécurité relatifs aux personnes
 
 Unités organisationnelles
 
-Sécurité de la Confédération
+120.4
 
 Fonctions
 
@@ -1605,10 +1541,11 @@ Chef, suppl. et collaborateurs
 Centre de prestations
 
 Chef, suppl. et collaborateurs
+21
 
-22
+120.4
 
-Contrôles de sécurité relatifs aux personnes
+Sécurité de la Confédération
 
 Unités organisationnelles
 
@@ -1622,8 +1559,6 @@ Formation supérieure
 des cadres de l’armée
 
 Collaborateurs cdmt/EM
-
-120.4
 
 Ecole centrale
 
@@ -1676,8 +1611,8 @@ des systèmes de conduite, des systèmes de
 télématique, des systèmes d’instruction
 
 Office fédéral pour les systèmes Chef et collaborateurs du soutien de la direction,
-des systèmes de navigation aérienne, des
 d’armes, les véhicules
+des systèmes de navigation aérienne, des
 et le matériel
 systèmes terrestres et des munitions, vhc trsp,
 mat génie et sauv, équipement, mat protection
@@ -1698,13 +1633,13 @@ Chef de l’unité opérationnelle et suppl.
 des sciences et de la technologie Chef et collaborateurs du soutien du domaine,
 de la navigation aérienne et électronique,
 de l’analyse et des systèmes, de la gestion de la
-23
+22
 
-120.4
+Contrôles de sécurité relatifs aux personnes
 
 Unités organisationnelles
 
-Sécurité de la Confédération
+120.4
 
 Fonctions
 
@@ -1778,11 +1713,11 @@ Préposé à la sécurité du département
 Préposé à la sécurité informatique du département
 Responsable SAP du département
 
-24
-
-Contrôles de sécurité relatifs aux personnes
+23
 
 120.4
+
+Sécurité de la Confédération
 
 Unités organisationnelles
 
@@ -1825,6 +1760,8 @@ Division Gestion des ouvrages
 et des surfaces
 – Immeubles
 
+24
+
 Chef de division
 Assistants Gestion du portefeuille, Etudes
 immobilières et Expertises
@@ -1859,11 +1796,9 @@ Chef de secteur
 Trésoriers
 Gestionnaires d’immeubles
 
-25
+Contrôles de sécurité relatifs aux personnes
 
 120.4
-
-Sécurité de la Confédération
 
 Unités organisationnelles
 
@@ -1937,9 +1872,9 @@ Collaborateurs spécialistes en achats
 – Achats Equipement de bureau Chef de secteur
 Acheteurs stratégiques
 Acheteurs opératifs
-26
+25
 
-Contrôles de sécurité relatifs aux personnes
+120.4
 
 Unités organisationnelles
 
@@ -1948,8 +1883,12 @@ Unités organisationnelles
 – Centre de compétence
 des marchés publics
 de la Confédération
+Division Diffusion
+– Responsables des processus
+Diffusion
+– Service clientèle
 
-120.4
+Sécurité de la Confédération
 
 Fonctions
 
@@ -1962,22 +1901,8 @@ Chef de secteur
 Juristes
 Collaborateurs spécialisé
 Secrétaires
-
-Division Diffusion
-– Responsables des processus
-Diffusion
-– Service clientèle
-
 Chef de division
 Responsables de processus
-
-Autorité fédérale de surveillance des marchés financiers
-
-Président du conseil d’administration25
-
-Contrôle fédéral des finances
-
-Collaborateurs
 
 Chef de secteur
 Collaborateurs spécialistes du triage
@@ -2006,17 +1931,22 @@ Conducteurs
 Division Centre média
 Chef de division et collaborateurs
 de la Confédération
+Autorité fédérale de surveillan- Président du conseil d’administration25
+ce des marchés financiers
+Contrôle fédéral des finances
 
 25
+
+26
+
+Collaborateurs
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-27
+Contrôles de sécurité relatifs aux personnes
 
 120.4
-
-Sécurité de la Confédération
 
 Département fédéral de l’économie
 Unités organisationnelles
@@ -2079,11 +2009,11 @@ de sécurité
 Secrétaire général suppléant et suppléant en fonction du secrétaire du Conseil des
 Etats
 
-28
-
-Contrôles de sécurité relatifs aux personnes
+27
 
 120.4
+
+Sécurité de la Confédération
 
 Collaborateurs du Secrétariat des Commissions de gestion et de la Délégation des
 Commissions de gestion
@@ -2100,11 +2030,11 @@ d’un contrôle lorsque des accords internationaux concernant la protection des
 exemple lorsque la personne concernée doit pouvoir avoir accès à des informations
 étrangères classifiées ou à des zones d’exclusion militaires.
 
-29
+28
 
 120.4
 
-Sécurité de la Confédération
+Contrôles de sécurité relatifs aux personnes
 
 Annexe 226
 (art. 2, al. 2)
@@ -2165,13 +2095,13 @@ Toutes
 
 26
 
-30
-
 Nouvelle teneur selon le ch. II de l’O du 7 sept. 2005 (RO 2005 4571)
+
+29
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes
+Sécurité de la Confédération
 
 4. Troupes d’aviation (trp av)
 Formations
@@ -2238,11 +2168,11 @@ Bat infra
 
 Toutes
 
-31
+30
 
 120.4
 
-Sécurité de la Confédération
+Contrôles de sécurité relatifs aux personnes
 
 9. Troupes sanitaires (trp san)
 Formations
@@ -2301,11 +2231,11 @@ Conscrits qui entrent en considération pour une incorporation/instruction dans 
 formation ou fonction figurant sur la présente liste (selon la let. concernée)
 OCSP: art. 10 let. b et d
 
-32
-
-Contrôles de sécurité relatifs aux personnes
+31
 
 120.4
+
+Sécurité de la Confédération
 
 Fonctions supplémentaires
 
@@ -2322,10 +2252,4 @@ Détenteurs de fonctions ne figurant pas sur cette liste, mais qui doivent être
 examinés sur la base des art. 10 ou 11 OCSP (selon l’art. concerné)
 OCSP: art. 10 let. b et d, 11 let. b à h
 
-33
-
-120.4
-
-34
-
-Sécurité de la Confédération
+32
