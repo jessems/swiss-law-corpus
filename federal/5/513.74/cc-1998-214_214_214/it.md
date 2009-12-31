@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Ordinanza dell' 8 dicembre 1997 concernente l'impiego di mezzi militari a favore di attività civili e attività fuori del servizio (OIMC)"
 short: "OIMC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a favore di attività civili e attività fuori del servizio
 513.74
 
 (OIMC)
-dell’8 dicembre 1997 (Stato 28 novembre 2006)
+dell’8 dicembre 1997 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951 (LM),
@@ -139,7 +139,7 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5093).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
-RS 510.213
+RS 513.75
 
 Impiego di mezzi militari a favore di attività civili e fuori del servizio
 
@@ -314,23 +314,22 @@ d’impiego dei trasporti aerei, la quale pianifica ed esegue gli impieghi.
 
 maggiore di condotta dell’esercito. I crediti sono autorizzati dal comandante delle
 Forze aeree su proposta del capo dello Stato maggiore di condotta dell’esercito.
-Art. 16
+Art. 1618
 
-Aiuto in occasione di interventi della polizia civile
+Appoggio alle autorità civili
 
-1 Il comandante delle Forze aeree può mettere a disposizione elicotteri dell’esercito
+1 Il Comando delle Forze aeree può mettere a disposizione aeromobili ed equipaggi
 
-nonché piloti militari per gli interventi della polizia civile limitati nel tempo e per la
-relativa istruzione. I piloti militari non esercitano alcun potere di polizia.
-2 Gli organi di polizia indirizzano la loro domanda al Servizio federale di sicurezza,
-
-che la trasmette, con la sua proposta, al comando delle Forze aeree.18
+militari per impieghi ai sensi dell’articolo 181 capoverso 2 della legge federale del
+3 ottobre 200819 sui sistemi d’informazione militari (LSIM) nonché per la pertinente
+istruzione. Detti equipaggi non esercitano alcun potere di polizia.
 
 14
 15
 16
 17
 18
+19
 
 Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
 dal 1° gen. 2007 (RS 172.045.103).
@@ -340,8 +339,9 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 (RU 2003 5093).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
+Nuovo testo giusta il n. 1 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RS 510.911).
+RS 510.91
 
 5
 
@@ -349,6 +349,17 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 
 Organizzazione e amministrazione
 
+2 Lo Stato maggiore di condotta dell’esercito, d’intesa con il Comando delle Forze
+
+aeree, decide in merito alle domande ai sensi dell’articolo 181 capoverso 2 LSIM.
+Gli organi di polizia indirizzano la loro domanda al Servizio federale di sicurezza,
+che la trasmette, con la sua proposta, allo Stato maggiore di condotta dell’esercito.
+Le altre autorità civili indirizzano la loro domanda direttamente allo Stato maggiore
+di condotta dell’esercito.
+3 Del rimanente, per l’impiego di mezzi di sorveglianza aerotrasportati sono applica-
+
+bili le disposizioni dell’ordinanza del 16 dicembre 200920 sui sistemi d’informazione
+militari.
 Art. 17
 
 Competenze, emolumenti e oneri
@@ -367,13 +378,13 @@ registra i trasporti di persone e di materiale, nonché gli altri impieghi di ae
 3 Il richiedente deve pagare un emolumento per i trasporti aerei e gli altri impieghi di
 
 aeromobili che implicano la presenza di piloti militari di professione o di milizia.
-L’emolumento è riscosso dalle Forze aeree conformemente all’ordinanza dell’8 novembre 200619 sugli emolumenti del DDPS. Per la consegna di materiale dell’esercito supplementare è applicabile l’articolo 10.20
+L’emolumento è riscosso dalle Forze aeree conformemente all’ordinanza dell’8 novembre 200621 sugli emolumenti del DDPS. Per la consegna di materiale dell’esercito supplementare è applicabile l’articolo 10.22
 4 Il comando delle Forze aeree decide se il richiedente è tenuto a stipulare una coper-
 
 tura assicurativa speciale.
 
 Sezione 5: Disposizioni finali
-Art. 1821
+Art. 1823
 
 Esecuzione
 
@@ -382,24 +393,39 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 novembre 199522 concernente l’impiego di mezzi militari a
+L’ordinanza del 29 novembre 199524 concernente l’impiego di mezzi militari a
 favore di attività civili e attività fuori del servizio è abrogata.
-Art. 20
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-
-19
 20
 21
 22
+23
+24
 
 6
 
+RS 510.911
 RS 172.045.103
 Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
 dal 1° gen. 2007 (RS 172.045.103).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
 [RU 1996 152]
+
+Impiego di mezzi militari a favore di attività civili e fuori del servizio
+
+Art. 20
+
+513.74
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+7
+
+513.74
+
+8
+
+Organizzazione e amministrazione

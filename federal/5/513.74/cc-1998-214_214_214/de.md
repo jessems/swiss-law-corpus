@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Verordnung vom 8. Dezember 1997 über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten (VEMZ)"
 short: "VEMZ"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und ausserdienstliche Tätigkeiten
 513.74
 
 (VEMZ)
-vom 8. Dezember 1997 (Stand am 28. November 2006)
+vom 8. Dezember 1997 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -143,7 +143,7 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5093).
-SR 510.213
+SR 513.75
 
 Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten
 
@@ -230,7 +230,7 @@ Organisation und Verwaltung
 3 Kommt der Gesuchsteller für die Verpflegung auf, wird seine Kostenbeteiligung
 
 im entsprechenden Ausmass des der Truppe zustehenden Verpflegungskredits gekürzt.
-4 ...12
+4 …12
 5 Das Generalsekretariat VBS entscheidet über Ausnahmen von der Kostenbeteili-
 
 gung.
@@ -315,27 +315,53 @@ porte, welche die Einsätze plant und durchführt.
 
 Armee. Die Kredite werden auf Antrag des Chefs Führungsstab der Armee vom
 Kommandanten der Luftwaffe bewilligt.
-Art. 16
+Art. 1617
 
-Unterstützung ziviler Polizeieinsätze
+Unterstützung ziviler Behörden
 
-1 Der Kommandant Luftwaffe kann für zeitlich beschränkte zivile Polizeieinsätze
+1 Das Kommando Luftwaffe kann für Einsätze nach Artikel 181 Absatz 2 des Bun-
 
-sowie für die entsprechende Ausbildung Armeehelikopter mit Militärpiloten zur
-Verfügung stellen. Die Militärpiloten üben keine Polizeigewalt aus.
-2 Polizeiorgane richten ihr Gesuch an den Bundessicherheitsdienst, der es mit sei-
+desgesetzes vom 3. Oktober 200818 über die militärischen Informationssysteme
+(MIG) sowie für die entsprechende Ausbildung militärische Luftfahrzeuge und
+Besatzungen zur Verfügung stellen. Diese Besatzungen üben keine Polizeigewalt
+aus.
+2 Über die Gesuche nach Artikel 181 Absatz 2 MIG entscheidet der Führungsstab
 
-nem Antrag an das Kommando Luftwaffe weiterleitet.17
-Art. 17
-
-Zuständigkeiten, Gebühren und Auflagen
-
-1 Das Kommando Luftwaffe:
+der Armee nach Rücksprache mit dem Kommando der Luftwaffe. Polizeiorgane
+richten ihr Gesuch an den Bundessicherheitsdienst; dieser leitet es mit seinem Antrag an den Führungsstab der Armee weiter. Die übrigen zivilen Behörden richten
+ihr Gesuch direkt an den Führungsstab der Armee.
 
 14
 15
 16
 17
+18
+
+Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
+1. Jan. 2007 (SR 172.045.103).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5093).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5093).
+Fassung gemäss Anhang 36 Ziff. 1 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.911).
+SR 510.91
+
+5
+
+513.74
+
+Organisation und Verwaltung
+
+3 Im Übrigen gelten für den Einsatz von luftgestützten Überwachungsmitteln die
+
+Bestimmungen der Verordnung vom 16. Dezember 200919 über die militärischen
+Informationssysteme.
+Art. 17
+
+Zuständigkeiten, Gebühren und Auflagen
+
+1 Das Kommando Luftwaffe:
 
 a.
 
@@ -346,32 +372,17 @@ b.
 erfasst die Personen- und Materialtransporte sowie weitere Lufteinsätze für
 die statistische Auswertung.
 
-Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
-1. Jan. 2007 (SR 172.045.103).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5093).
-
-5
-
-513.74
-
-Organisation und Verwaltung
-
 2 Das VBS genehmigt die budgetierten Flugkredite.
 3 Der Gesuchsteller hat für Lufttransporte und weitere Lufteinsätze, bei denen Be-
 
 rufs- oder Milizmilitärpiloten eingesetzt werden, eine Gebühr zu bezahlen. Sie wird
-von der Luftwaffe nach der Gebührenverordnung VBS vom 8. November 200618
-erhoben. Für die Abgabe von zusätzlichem Armeematerial gilt Artikel 10.19
+von der Luftwaffe nach der Gebührenverordnung VBS vom 8. November 200620
+erhoben. Für die Abgabe von zusätzlichem Armeematerial gilt Artikel 10.21
 4 Das Kommando Luftwaffe entscheidet, ob der Gesuchsteller zum Abschluss eines
 speziellen Versicherungsschutzes zu verpflichten ist.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 1820
+Art. 1822
 
 Vollzug
 
@@ -380,7 +391,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. November 199521 über den Einsatz militärischer Mittel für
+Die Verordnung vom 29. November 199523 über den Einsatz militärischer Mittel für
 zivile und ausserdienstliche Tätigkeiten wird aufgehoben.
 Art. 20
 
@@ -388,13 +399,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-18
 19
 20
 21
+22
+23
 
 6
 
+SR 510.911
 SR 172.045.103
 Fassung gemäss Art. 9 der Gebührenverordnung VBS vom 8. Nov. 2006, in Kraft seit
 1. Jan. 2007 (SR 172.045.103).
