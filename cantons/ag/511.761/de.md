@@ -3,123 +3,105 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3488/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/732/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
-format: "pdf"
+format: "lexwork"
 ---
 
 511.761
 
-Kantonale Verordnung über die
-Wehrpflichtersatzabgabe (WPEV-AG)
-Vom 5. Mai 2004
+Kantonale Verordnung über die Wehrpflichtersatzabgabe
+
+(WPEV-AG)
+
+Vom 05.05.2004 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
-Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 1959 2), Art. 47 Abs. 2 der Verordnung
-über die Wehrpflichtersatzabgabe (WPEV) vom 30. August 1995 3) und
-§ 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren
-vom 23. November 1977 4), 5)
+
+gestützt auf die Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 1959[^1] sowie Art. 47 Abs. 2 der Verordnung über die Wehrpflichtersatzabgabe (WPEV) vom 30. August 1995[^2], \*
+
 beschliesst:
-§ 1
-Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzab- Wehrpflichtersatzverwaltung
-gabe ist die Wehrpflichtersatzverwaltung.
-§ 2
-Die Sektionschefinnen und die Sektionschefs melden der Wehrpflichter- Sektionschefinne
-und
-satzverwaltung neu in den Kanton zugezogene Ersatzpflichtige. Weitere nSektionschefs
-Aufgaben können durch die Wehrpflichtersatzverwaltung einzelfallweise
-zugewiesen werden.
-§ 3
-1
-Das Kantonale Steueramt meldet der Wehrpflichtersatzverwaltung von Kantonales
-Steueramt
-jedem im Kanton wohnhaften Ersatzpflichtigen insbesondere:
-1) SAR 271.200
-2) SR 661
-3) SR 661.1
-4) SAR 661.110
-5) Fassung gemäss Ziff. 27. der Verordnung über die Anpassung der kantonalen
 
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 465).
+###### § 1 Wehrpflichtersatzverwaltung
 
-1
+<sup>1</sup> Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist die Wehrpflichtersatzverwaltung.
 
-511.761
+###### § 2 \* …
 
-Wehrpflichtersatzabgabe
+###### § 3 Kantonales Steueramt
 
-a)
+<sup>1</sup> Das Kantonale Steueramt meldet der Wehrpflichtersatzverwaltung von jedem im Kanton wohnhaften Ersatzpflichtigen insbesondere:
 
-die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile auf Grund der Einschätzung der direkten Bundessteuer oder, wenn keine solche vorliegt, zur Kantonssteuer;
-b) das Ergebnis von Revisionen für die direkte Bundessteuer oder Kantonssteuer;
-c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die
-direkte Bundessteuer oder Kantonssteuer;
-d) die für den Bezug der Ersatzabgabe notwendigen Adressdaten.
-2
-Das Kantonale Steueramt gewährt der Wehrpflichtersatzverwaltung
-Einsicht in die Akten der direkten Bundessteuer und der Kantonssteuer
-von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzgabe erforderlichen Daten.
+- a) die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile auf Grund der Einschätzung der direkten Bundessteuer oder, wenn keine solche vorliegt, zur Kantonssteuer;
+- b) das Ergebnis von Revisionen für die direkte Bundessteuer oder Kantonssteuer;
+- c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer oder Kantonssteuer;
+- d) die für den Bezug der Ersatzabgabe notwendigen Adressdaten.
 
-Gemeindesteuerämter
+<sup>2</sup> Das Kantonale Steueramt gewährt der Wehrpflichtersatzverwaltung Einsicht in die Akten der direkten Bundessteuer und der Kantonssteuer von Ersatzpflichtigen und stellt ihr im Rahmen der geltenden Datenschutzbestimmungen alle für die Veranlagung notwendigen Steuerdaten elektronisch zur Verfügung. \*
 
-Steuerrekursgericht
+###### § 4 Gemeindesteuerämter
 
-Gebühr für die
-zweite Mahnung
+<sup>1</sup> Die Gemeindesteuerämter stellen der Wehrpflichtersatzverwaltung auf Anfrage von jedem im Kanton wohnhaften Ersatzpflichtigen die für die Veranlagung notwendigen Daten zur Verfügung.
 
-§ 4
-Die Gemeindesteuerämter stellen der Wehrpflichtersatzverwaltung auf
-Anfrage von jedem im Kanton wohnhaften Ersatzpflichtigen die für die
-Veranlagung notwendigen Daten zur Verfügung.
-§ 5
-Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das
-Steuerrekursgericht.
-§ 6
-Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
+###### § 5 Steuerrekursgericht
 
-Stundung
-und Erlass
+<sup>1</sup> Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das Steuerrekursgericht.
 
-§ 7 1)
-Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten
-ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Steuerrekursgericht weitergezogen werden.
+###### § 6 \* …
 
-Strafverfolgung
+###### § 7 \* Erlass
 
-1
+<sup>1</sup> Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Steuerrekursgericht weitergezogen werden.
 
-§ 8
-Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2
-WPEG ist das Bezirksamt.
-2
-Die gerichtliche Beurteilung einer Strafverfügung im Sinne von Art. 44
-Abs. 4 WPEG erfolgt erstinstanzlich durch das Bezirksgericht.
+###### § 8 Strafverfolgung
 
-1) Fassung gemäss Ziff. 27. der Verordnung über die Anpassung der kantonalen
+<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist das Bezirksamt.
 
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 465).
+<sup>2</sup> Die gerichtliche Beurteilung einer Strafverfügung im Sinne von Art. 44 Abs. 4 WPEG erfolgt erstinstanzlich durch das Bezirksgericht.
 
-2
+###### § 9 Aufhebung bisherigen Rechts, Inkrafttreten
 
-Wehrpflichtersatzabgabe
+<sup>1</sup> Die Aargauische Verordnung über den Wehrpflichtersatz vom 11. Februar 1998[^3] wird aufgehoben.
 
-511.761
+<sup>2</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 2004 in Kraft.
 
-§ 9
-1
-Die Aargauische Verordnung über den Wehrpflichtersatz vom Aufhebung
-bisherigen
-11. Februar 1998 1) wird aufgehoben.
-Rechts,
-2
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
-am 1. Juli 2004 in Kraft.
+Aarau, 5. Mai 2004
 
-1) AGS 1998 S. 100, 103 (SAR 511.751)
+Regierungsrat Aargau
 
-3
+Landammann
+
+Brogli
+
+Staatsschreiber
+
+i.V. Meier
+
+2004 S. 54
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 05.05.2004 | 01.07.2004 | Erlass | Erstfassung | 2004 S. 54 |
+| 21.10.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 347 |
+| 21.10.2009 | 01.01.2010 | § 2 | aufgehoben | 2009 S. 347 |
+| 21.10.2009 | 01.01.2010 | § 3 Abs. 2 | geändert | 2009 S. 347 |
+| 21.10.2009 | 01.01.2010 | § 6 | aufgehoben | 2009 S. 347 |
+| 21.10.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 347 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.05.2004 | 01.07.2004 | Erstfassung | 2004 S. 54 |
+| Ingress | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
+| § 2 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
+| § 3 Abs. 2 | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
+| § 6 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
+| § 7 | 21.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 347 |
+
+[^1]: SR 661
+[^2]: SR 661.1
+[^3]: AGS 1998 S. 100, 103
