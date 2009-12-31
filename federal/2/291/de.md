@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20090701-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 291
 
 (IPRG)
-vom 18. Dezember 1987 (Stand am 1. Juli 2009)
+vom 18. Dezember 1987 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -457,10 +457,6 @@ sich durch eine nach diesem Gesetz gültige Vereinbarung der
 Zuständigkeit der Behörde unterworfen haben, welche die
 Entscheidung getroffen hat;
 
-c.
-
-wenn sich der Beklagte in einer vermögensrechtlichen Streitigkeit vorbehaltlos auf den Rechtsstreit eingelassen hat;
-
 SR 0.142.40
 [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1,
 1994 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582.
@@ -471,6 +467,10 @@ AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31).
 291
 
 Internationales Privatrecht
+
+c.
+
+wenn sich der Beklagte in einer vermögensrechtlichen Streitigkeit vorbehaltlos auf den Rechtsstreit eingelassen hat;
 
 d.
 
@@ -522,24 +522,23 @@ III. Verfahren
 1 Das
 
 Art. 29
-
-8
-
 Begehren auf Anerkennung oder Vollstreckung ist an die
 zuständige Behörde des Kantons zu richten, in dem die ausländische
 Entscheidung geltend gemacht wird. Dem Begehren sind beizulegen:
 a.
 
+8
+
 eine vollständige und beglaubigte Ausfertigung der Entscheidung;
+
+291
+
+Bundesgesetz
 
 b.
 
 eine Bestätigung, dass gegen die Entscheidung kein ordentliches Rechtsmittel mehr geltend gemacht werden kann oder
 dass sie endgültig ist, und
-
-291
-
-Bundesgesetz
 
 c.
 
@@ -594,7 +593,6 @@ Wohnsitz zuständig; sie wenden das Recht am Wohnsitz an.
 2 Für Ansprüche aus Persönlichkeitsverletzung gelten die Bestim-
 
 mungen dieses Gesetzes über unerlaubte Handlungen (Art. 129 ff.).
-
 9
 
 291
@@ -762,23 +760,16 @@ Art. 46
 I. Zuständigkeit
 1. Grundsatz
 
-Für Klagen oder Massnahmen betreffend die ehelichen Rechte und
-Pflichten sind die schweizerischen Gerichte oder Behörden am
-Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen
-Aufenthalt eines der Ehegatten zuständig.
-Art. 47
-
-2. Heimatzuständigkeit
-
 9
 10
 11
 
 12
 
-Haben die Ehegatten weder Wohnsitz noch gewöhnlichen Aufenthalt
-in der Schweiz und ist einer von ihnen Schweizer Bürger, so sind für
-Klagen oder Massnahmen betreffend die ehelichen Rechte und
+Für Klagen oder Massnahmen betreffend die ehelichen Rechte und
+Pflichten sind die schweizerischen Gerichte oder Behörden am
+Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen
+Aufenthalt eines der Ehegatten zuständig.
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
@@ -791,11 +782,18 @@ Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 
 Bundesgesetz
 
+Art. 47
+2. Heimatzuständigkeit
+
+Haben die Ehegatten weder Wohnsitz noch gewöhnlichen Aufenthalt
+in der Schweiz und ist einer von ihnen Schweizer Bürger, so sind für
+Klagen oder Massnahmen betreffend die ehelichen Rechte und
 Pflichten die Gerichte oder Behörden am Heimatort zuständig, wenn
 es unmöglich oder unzumutbar ist, die Klage oder das Begehren am
 Wohnsitz oder am gewöhnlichen Aufenthalt eines der Ehegatten zu
 erheben.
 Art. 48
+
 II. Anwendbares
 Recht
 1. Grundsatz
@@ -829,18 +827,12 @@ Ehegatten ergangen sind.
 Art. 51
 I. Zuständigkeit
 
-12
-
 Für Klagen oder Massnahmen betreffend die güterrechtlichen Verhältnisse sind zuständig:
 a.
 
+12
+
 für die güterrechtliche Auseinandersetzung im Falle des Todes eines Ehegatten die schweizerischen Gerichte oder Behörden, die für die erbrechtliche Auseinandersetzung zuständig sind (Art. 86–89);
-
-b.
-
-für die güterrechtliche Auseinandersetzung im Falle einer
-gerichtlichen Auflösung oder Trennung der Ehe die schweizerischen Gerichte, die hierfür zuständig sind (Art. 59, 60,
-63, 64);
 
 SR 0.211.213.01
 
@@ -849,6 +841,12 @@ SR 0.211.213.01
 291
 
 Internationales Privatrecht
+
+b.
+
+für die güterrechtliche Auseinandersetzung im Falle einer
+gerichtlichen Auflösung oder Trennung der Ehe die schweizerischen Gerichte, die hierfür zuständig sind (Art. 59, 60,
+63, 64);
 
 c.
 
@@ -908,6 +906,13 @@ so ist ihr gemeinsames Heimatrecht anwendbar.
 
 und haben sie auch keine gemeinsame Staatsangehörigkeit, so gilt
 die Gütertrennung des schweizerischen Rechts.
+
+14
+
+291
+
+Bundesgesetz
+
 Art. 55
 b. Wandelbarkeit 1 Verlegen die Ehegatten ihren Wohnsitz von einem Staat in einen
 und Rückanderen, so ist das Recht des neuen Wohnsitzstaates rückwirkend auf
@@ -915,12 +920,6 @@ wirkung bei
 Wohnsitzden Zeitpunkt der Eheschliessung anzuwenden. Die Ehegatten könwechsel
 
 nen durch schriftliche Vereinbarung die Rückwirkung ausschliessen.
-
-14
-
-291
-
-Bundesgesetz
 
 2 Der Wohnsitzwechsel hat keine Wirkung auf das anzuwendende
 
@@ -976,7 +975,6 @@ Zusammenhang mit Massnahmen zum Schutz der ehelichen Gemeinschaft oder infolge T
 Trennung ergangen sind, richtet sich die Anerkennung nach den
 Bestimmungen dieses Gesetzes über das Ehe-, Ehescheidungs- oder
 Erbrecht (Art. 50, 65 und 96).
-
 15
 
 291
@@ -1825,33 +1823,33 @@ Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schwei
 a.
 
 wenn sie im Staat ergangen sind, in dem der Beklagte seinen
-Wohnsitz hat;
+Wohnsitz hat; oder
 
 b.
 
-wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte,
-oder
+wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
 
 c.
 
-wenn sie im Staat ergangen sind, in dem sich der vereinbarte
-Gerichtsstand befindet.
+…21
 
-8. Kapitel: Immaterialgüterrecht
-Art. 10921
-I. Zuständigkeit
+7a. Kapitel:22 Intermediärverwahrte Wertpapiere
+Art. 108a
+I. Begriff
 
 21
 
-1 Für
+22
 
-Klagen betreffend die Gültigkeit oder die Eintragung von
-Immaterialgüterrechten in der Schweiz sind die schweizerischen
-Gerichte am Wohnsitz des Beklagten zuständig. Hat der Beklagte
-keinen Wohnsitz in der Schweiz, so sind die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters
+Unter intermediärverwahrten Wertpapieren sind Wertpapiere zu
+verstehen, die bei einem Intermediär im Sinne des Haager Überein-
 
-Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die
+Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6579 6581; BBl 2006 9315).
+Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die
+Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010
+(AS 2009 6579 6581; BBl 2006 9315).
 
 29
 
@@ -1859,8 +1857,68 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2
 
 Internationales Privatrecht
 
+kommens vom 5. Juli 200623 über die auf bestimmte Rechte an
+intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung
+verwahrt werden.
+Art. 108b
+II. Zuständigkeit
+
+1 Für Klagen betreffend intermediärverwahrte Wertpapiere sind die
+
+schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn
+ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthalt
+zuständig.
+2 Für Klagen betreffend intermediärverwahrte Wertpapiere aufgrund
+
+der Tätigkeit einer Niederlassung in der Schweiz sind überdies die
+Gerichte am Ort der Niederlassung zuständig.
+Art. 108c
+III. Anwendbares Recht
+
+Für intermediärverwahrte Wertpapiere gilt das Haager Übereinkommen vom 5. Juli 200624 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung.
+Art. 108d
+
+IV. Ausländische
+Entscheidungen
+
+Ausländische Entscheidungen über intermediärverwahrte Wertpapiere werden in der Schweiz anerkannt, wenn sie:
+a.
+
+im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz
+oder seinen gewöhnlichen Aufenthalt hatte; oder
+
+b.
+
+im Staat ergangen sind, in dem der Beklagte seine Niederlassung hatte, und sie Ansprüche aus dem Betrieb dieser Niederlassung betreffen.
+
+8. Kapitel: Immaterialgüterrecht
+Art. 10925
+I. Zuständigkeit
+
+23
+24
+25
+
+30
+
+1 Für
+
+Klagen betreffend die Gültigkeit oder die Eintragung von
+Immaterialgüterrechten in der Schweiz sind die schweizerischen
+Gerichte am Wohnsitz des Beklagten zuständig. Hat der Beklagte
+keinen Wohnsitz in der Schweiz, so sind die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters
 oder, wenn ein solcher fehlt, diejenigen am Sitz der schweizerischen
 Registerbehörde zuständig.
+
+SR 0.957.1; BBl 2006 9441
+SR 0.957.1; BBl 2006 9441
+Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
+
+291
+
+Bundesgesetz
+
 2 Für Klagen betreffend Verletzung von Immaterialgüterrechten sind
 
 die schweizerischen Gerichte am Wohnsitz des Beklagten oder,
@@ -1900,7 +1958,7 @@ hatte; oder
 
 b.
 
-am Handlungs- oder Erfolgsort ergangen sind und der Beklagte keinen Wohnsitz in der Schweiz hatte.22
+am Handlungs- oder Erfolgsort ergangen sind und der Beklagte keinen Wohnsitz in der Schweiz hatte.26
 
 2 Ausländische
 
@@ -1908,16 +1966,16 @@ Entscheidungen betreffend Gültigkeit oder Eintragung von Immaterialgüterrechte
 Staat ergangen sind, für den der Schutz beansprucht wird, oder wenn
 sie dort anerkannt werden.
 
-22
-
-30
+26
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2008 2551 2567; BBl 2006 1).
 
+31
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 9. Kapitel: Obligationenrecht
 1. Abschnitt: Verträge
@@ -1978,14 +2036,14 @@ Gerichte an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt zuständig.
 Arbeits- und Lohnbedingungen sind zudem die Schweizer Gerichte
 am Ort zuständig, an den der Arbeitnehmer für einen begrenzten
 
-31
+32
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Zeitraum und zur Verrichtung auch nur eines Teils seiner Arbeit aus
-dem Ausland entsandt worden ist.23
+dem Ausland entsandt worden ist.27
 Art. 116
 II. Anwendbares
 Recht
@@ -2053,23 +2111,23 @@ Sachen
 1 Für
 
 den Kauf beweglicher körperlicher Sachen gilt das Haager
-Übereinkommen vom 15. Juni 195524 betreffend das auf internationale Kaufverträge über bewegliche körperliche Sachen anzuwendende Recht.
+Übereinkommen vom 15. Juni 195528 betreffend das auf internationale Kaufverträge über bewegliche körperliche Sachen anzuwendende Recht.
 2 Artikel 120 ist vorbehalten.
 
-23
+27
 
-24
-
-32
+28
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
 (SR 823.20).
 SR 0.221.211.4
 
+33
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 119
 b. Grundstücke
@@ -2126,11 +2184,11 @@ Parteien können den Arbeitsvertrag dem Recht des Staates
 unterstellen, in dem der Arbeitnehmer seinen gewöhnlichen Aufenthalt hat oder in dem der Arbeitgeber seine Niederlassung, seinen
 Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.
 
-33
+34
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 122
 e. Verträge
@@ -2188,11 +2246,11 @@ den Vertretenen gegenüber dem Dritten verpflichtet, unterstehen
 dem Recht des Staates, in dem der Vertreter seine Niederlassung hat
 oder, wenn eine solche fehlt oder für den Dritten nicht erkennbar ist,
 
-34
+35
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 dem Recht des Staates, in dem der Vertreter im Einzelfall hauptsächlich handelt.
 3 Steht der Vertreter in einem Arbeitsverhältnis zum Vertretenen und
@@ -2204,7 +2262,7 @@ Ort seiner Niederlassung am Sitz des Vertretenen.
 zwischen dem nicht ermächtigten Vertreter und dem Dritten.
 
 2. Abschnitt: Ungerechtfertigte Bereicherung
-Art. 12725
+Art. 12729
 I. Zuständigkeit
 
 Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher
@@ -2229,12 +2287,14 @@ Bereicherung eingetreten ist; die Parteien können vereinbaren, dass
 das Recht am Gerichtsort anzuwenden ist.
 
 3. Abschnitt: Unerlaubte Handlungen
-Art. 12926
+Art. 12930
 I. Zuständigkeit
 1. Grundsatz
 
-25
-26
+29
+30
+
+36
 
 1 Für
 
@@ -2248,11 +2308,9 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2
 Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2008 2551 2567; BBl 2006 1).
 
-35
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 2 Können
 
@@ -2286,7 +2344,7 @@ Gerichtsdomizil hat.
 
 einer Datensammlung können bei den in Artikel 129 genannten
 Gerichten oder bei den schweizerischen Gerichten am Ort, wo die
-Datensammlung geführt oder verwendet wird, eingereicht werden.27
+Datensammlung geführt oder verwendet wird, eingereicht werden.31
 Art. 131
 3. Unmittelbares
 Forderungsrecht
@@ -2312,18 +2370,18 @@ Rechtswahl
 
 Art. 133
 
-27
-
-36
+31
 
 im gleichen Staat, so unterstehen Ansprüche aus unerlaubter Handlung dem Recht dieses Staates.
 
 Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (SR 235.1).
 
+37
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 2 Haben Schädiger und Geschädigter ihren gewöhnlichen Aufenthalt
 
@@ -2342,7 +2400,7 @@ Art. 134
 2. Im Besonderen
 a. Strassenverkehrsunfälle
 
-Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197128 über das auf Strassenverkehrsunfälle
+Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197132 über das auf Strassenverkehrsunfälle
 anwendbare Recht.
 
 b. Produktemängel
@@ -2381,15 +2439,15 @@ sich die Rechtsverletzung ausschliesslich gegen betriebliche Interessen des Gesc
 
 3 Artikel 133 Absatz 3 ist vorbehalten.
 
-28
+32
+
+38
 
 SR 0.741.31
 
-37
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 137
 d. Wettbewerbsbehinderung
@@ -2443,18 +2501,18 @@ dem das Druckerzeugnis erschienen ist oder von dem aus die Radiooder Fernsehsend
 3 Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der
 
 Persönlichkeit durch das Bearbeiten von Personendaten sowie aus
-Beeinträchtigung des Rechts auf Auskunft über Personendaten.29
+Beeinträchtigung des Rechts auf Auskunft über Personendaten.33
 
-29
-
-38
+33
 
 Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (SR 235.1).
 
+39
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 140
 3. Besondere
@@ -2514,11 +2572,11 @@ Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betreffen, untersteh
 Rückgriffsrecht zusteht, bestimmt sich nach dem auf diese Einrichtung anwendbaren Recht. Für die Zulässigkeit und die Durchführung
 des Rückgriffes gelten die Absätze 1 und 2.
 
-39
+40
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 145
 II. Übergang
@@ -2583,11 +2641,11 @@ derung, deren Tilgung mit der Verrechnung bezweckt ist.
 sich nach den Bestimmungen dieses Gesetzes über das auf Verträge
 anwendbare Recht (Art. 116 ff.).
 
-40
+41
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 5. Abschnitt: Ausländische Entscheidungen
 Art. 149
@@ -2640,16 +2698,18 @@ f.
 wenn sie Ansprüche aus unerlaubter Handlung betrifft, am
 Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-9a. Kapitel:30 Trusts
+9a. Kapitel:34 Trusts
 Art. 149a
 I. Begriff
 
-30
+34
 
-31
+35
+
+42
 
 Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des
-Haager Übereinkommens vom 1. Juli 198531 über das auf Trusts
+Haager Übereinkommens vom 1. Juli 198535 über das auf Trusts
 anzuwendende Recht und über ihre Anerkennung, unabhängig
 
 Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und
@@ -2657,11 +2717,9 @@ Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und übe
 ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551).
 SR 0.221.371
 
-41
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 davon, ob sie im Sinne von Artikel 3 des Übereinkommens schriftlich nachgewiesen sind.
 Art. 149b
@@ -2718,22 +2776,22 @@ III. Anwendbares Recht
 
 1 Für das auf Trusts anwendbare Recht gilt das Haager Überein-
 
-kommen vom 1. Juli 198532 über das auf Trusts anzuwendende
+kommen vom 1. Juli 198536 über das auf Trusts anzuwendende
 Recht und über ihre Anerkennung.
 2 Das vom Übereinkommen bezeichnete anwendbare Recht ist auch
 
 dort massgebend, wo nach Artikel 5 des Übereinkommens dieses
 nicht anzuwenden ist oder wo nach Artikel 13 des Übereinkommens
 keine Verpflichtung zur Anerkennung eines Trusts besteht.
-32
-
-42
+36
 
 SR 0.221.371
 
+43
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 149d
 IV. Besondere
@@ -2799,11 +2857,11 @@ Personenzusammenschlüsse und organisierte Vermögenseinheiten.
 
 haben, gilt das auf Verträge anwendbare Recht (Art. 116 ff.).
 
-43
+44
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 151
 II. Zuständigkeit
@@ -2860,11 +2918,11 @@ dem Recht dieses Staates organisiert haben.
 
 sie dem Recht des Staates, in dem sie tatsächlich verwaltet wird.
 
-44
+45
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Art. 155
 2. Umfang
@@ -2937,15 +2995,15 @@ Art. 158
 3. Beschränkung
 der Vertretungsbefugnis
 
+46
+
 Eine Gesellschaft kann sich nicht auf die Beschränkung der Vertretungsbefugnis eines Organs oder eines Vertreters berufen, die dem
 Recht des Staates des gewöhnlichen Aufenthalts oder der Niederlassung der anderen Partei unbekannt ist, es sei denn, die andere Partei
 habe diese Beschränkung gekannt oder hätte sie kennen müssen.
 
-45
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 Art. 159
 4. Haftung für
@@ -2985,13 +3043,13 @@ schweizerische Rechtsform möglich ist.
 Schweiz
 2
 Der Bundesrat kann die Unterstellung unter das schweizerische
-a. Grundsatz33
+a. Grundsatz37
 
 Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es
 erfordern.
 Art. 162
 b. Massgeblicher
-Zeitpunkt34
+Zeitpunkt38
 
 1 Eine Gesellschaft, die nach schweizerischem Recht eintragungs-
 
@@ -3003,25 +3061,25 @@ gungspflichtig ist, untersteht dem schweizerischen Recht, sobald der
 Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar ist, eine genügende Beziehung zur Schweiz besteht und die
 Anpassung an das schweizerische Recht erfolgt ist.
 
-33
-34
-
-46
+37
+38
 
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
+
+47
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 3 Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht
 
-eines zugelassenen Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 200535 nachzuweisen, dass ihr
-Grundkapital nach schweizerischem Recht gedeckt ist.36
-Art. 16337
+eines zugelassenen Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 200539 nachzuweisen, dass ihr
+Grundkapital nach schweizerischem Recht gedeckt ist.40
+Art. 16341
 2. Verlegung
 der Gesellschaft
 von der Schweiz
@@ -3035,12 +3093,12 @@ nach dem ausländischen Recht fortbesteht.
 2 Die Gläubiger sind unter Hinweis auf die bevorstehende Änderung
 
 des Gesellschaftsstatuts öffentlich zur Anmeldung ihrer Forderungen
-aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200338
+aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200342
 findet sinngemäss Anwendung.
 3 Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle
 
-internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 198239 sind vorbehalten.
-Art. 163a40
+internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 198243 sind vorbehalten.
+Art. 163a44
 3. Fusion
 a. Fusion vom
 Ausland in die
@@ -3054,19 +3112,21 @@ einer neuen schweizerischen Gesellschaft zusammenschliessen
 erfüllt sind.
 2 Im Übrigen untersteht die Fusion dem schweizerischen Recht.
 
-Art. 163b41
+Art. 163b45
 b. Fusion von
 der Schweiz
 ins Ausland
 
-35
-36
-
-37
-38
 39
 40
+
 41
+42
+43
+44
+45
+
+48
 
 1 Eine ausländische Gesellschaft kann eine schweizerische Gesell-
 
@@ -3086,11 +3146,9 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
-47
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 a.
 
@@ -3107,12 +3165,12 @@ zerischen Rechts zu erfüllen, die für die übertragende Gesellschaft
 gelten.
 3 Die Gläubiger sind unter Hinweis auf die bevorstehende Fusion in
 
-der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200342 findet
+der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 200346 findet
 sinngemäss Anwendung.
 4 Im Übrigen untersteht die Fusion dem Recht der übernehmenden
 
 ausländischen Gesellschaft.
-Art. 163c43
+Art. 163c47
 c. Fusionsvertrag 1 Der
 
 Fusionsvertrag hat den zwingenden gesellschaftsrechtlichen
@@ -3124,7 +3182,7 @@ Rechte mit Einschluss der Formvorschriften zu entsprechen.
 gewählten Recht. Bei Fehlen einer Rechtswahl untersteht der Fusionsvertrag dem Recht des Staates, mit dem er am engsten zusammenhängt. Es wird vermutet, der engste Zusammenhang bestehe mit
 dem Staat, dessen Rechtsordnung die übernehmende Gesellschaft
 untersteht.
-Art. 163d44
+Art. 163d48
 4. Spaltung und
 Vermögensübertragung
 
@@ -3142,10 +3200,8 @@ einen anderen Rechtsträger übertragenden Gesellschaft.
 
 Artikel 163c Absatz 2 vermutungsweise das Recht der sich spaltenden Gesellschaft Anwendung. Das gilt sinngemäss auch für den
 Übertragungsvertrag.
-42
-43
-44
-
+46
+47
 48
 
 SR 221.301
@@ -3154,11 +3210,13 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
+49
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
-Art. 16445
+Art. 16449
 5. Gemeinsame
 Bestimmungen
 a. Löschung im
@@ -3168,8 +3226,8 @@ Handelsregister
 
 kann nur gelöscht werden, wenn durch einen Bericht eines zugelassenen Revisionsexperten bestätigt wird, dass die Forderungen der
 Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom
-3. Oktober 200346 sichergestellt oder erfüllt worden sind oder dass
-die Gläubiger mit der Löschung einverstanden sind.47
+3. Oktober 200350 sichergestellt oder erfüllt worden sind oder dass
+die Gläubiger mit der Löschung einverstanden sind.51
 2 Übernimmt
 
 eine ausländische Gesellschaft eine schweizerische,
@@ -3182,9 +3240,9 @@ nachgewiesen werden, dass die Fusion oder die Spaltung
 gemäss dem auf die ausländische Gesellschaft anwendbaren
 Recht rechtsgültig geworden ist; und
 
-b.48 ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder
+b.52 ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder
 Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
-Art. 164a49
+Art. 164a53
 b. Betreibungsort 1 Übernimmt eine ausländische Gesellschaft eine schweizerische,
 und Gerichtsschliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft
 stand
@@ -3192,7 +3250,7 @@ stand
 zusammen oder spaltet sich eine schweizerische Gesellschaft in
 ausländische Gesellschaften auf, so kann die Klage auf Überprüfung
 der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des
-Fusionsgesetzes vom 3. Oktober 200350 auch am schweizerischen
+Fusionsgesetzes vom 3. Oktober 200354 auch am schweizerischen
 Sitz des übertragenden Rechtsträgers erhoben werden.
 
 2 Der
@@ -3200,13 +3258,15 @@ Sitz des übertragenden Rechtsträgers erhoben werden.
 bisherige Betreibungsort und Gerichtsstand in der Schweiz
 bleibt bestehen, bis die Forderungen der Gläubiger oder Anteilsinhaber sichergestellt oder befriedigt sind.
 
-45
-46
-47
-
-48
-
 49
+50
+51
+
+52
+
+53
+54
+
 50
 
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
@@ -3222,13 +3282,11 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 1. Juli 2004 (SR 221.301).
 SR 221.301
 
-49
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
-Art. 164b51
+Art. 164b55
 c. Verlegung,
 Fusion, Spaltung
 und Vermögensübertragung im
@@ -3240,7 +3298,7 @@ der Schweiz als gültig anerkannt, wenn sie nach den beteiligten
 Rechtsordnungen gültig sind.
 Art. 165
 
-VII. Ausländische Entscheidungen52
+VII. Ausländische Entscheidungen56
 
 1 Ausländische Entscheidungen über gesellschaftsrechtliche Ansprü-
 
@@ -3271,6 +3329,10 @@ I. Anerkennung
 
 ergangen ist, wird auf Antrag der ausländischen Konkursverwaltung
 oder eines Konkursgläubigers anerkannt:
+
+55
+56
+
 a.
 
 wenn das Dekret im Staat, in dem es ergangen ist, vollstreckbar ist;
@@ -3285,24 +3347,21 @@ c.
 wenn der Staat, in dem das Dekret ergangen ist, Gegenrecht
 hält.
 
-2 Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist
-
-ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom
-51
-52
-
-50
-
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
+51
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
-11. April 188953 über Schuldbetreibung- und Konkurs bis zur
+2 Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist
+
+ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom
+11. April 188957 über Schuldbetreibung- und Konkurs bis zur
 Rechtskraft des Kollokationsplanes nach Artikel 172 dieses Gesetzes
 zulässig.
 Art. 167
@@ -3324,7 +3383,7 @@ Art. 168
 Massnahmen
 
 Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des
-Bundesgesetzes vom 11. April 188954 über Schuldbetreibung- und
+Bundesgesetzes vom 11. April 188958 über Schuldbetreibung- und
 Konkurs anordnen.
 Art. 169
 
@@ -3337,41 +3396,42 @@ kursdekrets wird veröffentlicht.
 
 dem Grundbuchamt und dem Handelsregister am Ort des Vermögens
 sowie gegebenenfalls dem eidgenössischen Institut für geistiges
-Eigentum55 mitgeteilt. Das Gleiche gilt für den Abschluss und die
+Eigentum59 mitgeteilt. Das Gleiche gilt für den Abschluss und die
 Einstellung des Konkursverfahrens sowie für den Widerruf des Konkurses.
 Art. 170
 III. Rechtsfolgen
 1. Im
 Allgemeinen
 
+57
+58
+59
+
+52
+
 1 Die Anerkennung des ausländischen Konkursdekrets zieht, soweit
 
 dieses Gesetz nichts anderes vorsieht, für das in der Schweiz gelegene Vermögen des Schuldners die konkursrechtlichen Folgen des
 schweizerischen Rechts nach sich.
+
+SR 281.1
+SR 281.1
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+
+291
+
+Bundesgesetz
+
 2 Die Fristen nach schweizerischem Recht beginnen mit der Ver-
 
 öffentlichung der Entscheidung über die Anerkennung.
 3 Es wird weder eine Gläubigerversammlung noch ein Gläubigeraus-
 
 schuss gebildet.
-53
-54
-55
-
-SR 281.1
-SR 281.1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-51
-
-291
-
-Internationales Privatrecht
-
 Art. 171
 2. Anfechtungsklage
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 188956 über Schuldbetreibung- und Konkurs.
+Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 188960 über Schuldbetreibung- und Konkurs.
 Sie kann auch durch die ausländische Konkursverwaltung oder durch
 einen dazu berechtigten Konkursgläubiger erhoben werden.
 
@@ -3383,9 +3443,9 @@ Art. 172
 a.
 
 die pfandversicherten Forderungen nach Artikel 219 des
-Bundesgesetzes vom 11. April 188957 über Schuldbetreibung- und Konkurs, und
+Bundesgesetzes vom 11. April 188961 über Schuldbetreibung- und Konkurs, und
 
-b.58 die nicht pfandgesicherten, aber privilegierten Forderungen
+b.62 die nicht pfandgesicherten, aber privilegierten Forderungen
 von Gläubigern mit Wohnsitz in der Schweiz.
 2 Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes vom
 
@@ -3407,33 +3467,33 @@ zur Verfügung gestellt.
 2 Der Überschuss darf erst zur Verfügung gestellt werden, wenn der
 
 ausländische Kollokationsplan anerkannt worden ist.
-3 Für die Anerkennung des ausländischen Kollokationsplanes ist das
 
-schweizerische Gericht zuständig, welches das ausländische Konkursdekret anerkannt hat. Es überprüft insbesondere, ob die Forderungen von Gläubigern mit Wohnsitz in der Schweiz im ausländischen Kollokationsplan angemessen berücksichtigt worden sind.
-Diese Gläubiger werden angehört.
-
-56
-57
-58
-
-52
+60
+61
+62
 
 SR 281.1
 SR 281.1
 Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
+53
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
+3 Für die Anerkennung des ausländischen Kollokationsplanes ist das
+
+schweizerische Gericht zuständig, welches das ausländische Konkursdekret anerkannt hat. Es überprüft insbesondere, ob die Forderungen von Gläubigern mit Wohnsitz in der Schweiz im ausländischen Kollokationsplan angemessen berücksichtigt worden sind.
+Diese Gläubiger werden angehört.
 Art. 174
 1 Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein
 b. Nichtanerkennung des ausÜberschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der
 ländischen
 KollokationsSchweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes vom
 planes
-11. April 188959 über Schuldbetreibung und Konkurs zu verteilen.60
+11. April 188963 über Schuldbetreibung und Konkurs zu verteilen.64
 2 Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom
 
 Richter angesetzten Frist zur Anerkennung vorgelegt wird.
@@ -3466,6 +3526,20 @@ Schiedsgerichtsbarkeit vereinbart haben.
 
 ihnen benannten Schiedsgerichtsinstitution, andernfalls von den
 Schiedsrichtern bezeichnet.
+
+63
+64
+
+54
+
+SR 281.1
+Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+291
+
+Bundesgesetz
+
 Art. 177
 II. Schiedsfähigkeit
 
@@ -3477,19 +3551,6 @@ liche Anspruch sein.
 oder eine staatlich kontrollierte Organisation, so kann sie nicht unter
 Berufung auf ihr eigenes Recht ihre Parteifähigkeit im Schiedsverfahren oder die Schiedsfähigkeit einer Streitsache in Frage stellen,
 die Gegenstand der Schiedsvereinbarung ist.
-59
-60
-
-SR 281.1
-Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-53
-
-291
-
-Internationales Privatrecht
-
 Art. 178
 III. Schiedsvereinbarung
 
@@ -3540,6 +3601,12 @@ c.
 
 wenn Umstände vorliegen, die Anlass zu berechtigten Zweifeln an seiner Unabhängigkeit geben.
 
+55
+
+291
+
+Internationales Privatrecht
+
 2 Eine Partei kann einen Schiedsrichter, den sie ernannt hat oder an
 
 dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen,
@@ -3549,26 +3616,19 @@ Partei unverzüglich Mitteilung zu machen.
 3 Soweit die Parteien das Ablehnungsverfahren nicht geregelt haben,
 
 entscheidet im Bestreitungsfalle der Richter am Sitz des Schiedsgerichts endgültig.
-
-54
-
-291
-
-Bundesgesetz
-
 Art. 181
 V. Rechtshängigkeit
 
 Das Schiedsverfahren ist hängig, sobald eine Partei mit einem
 Rechtsbegehren den oder die in der Schiedsvereinbarung bezeichneten Schiedsrichter anruft oder, wenn die Vereinbarung keinen
 Schiedsrichter bezeichnet, sobald eine Partei das Verfahren zur Bildung des Schiedsgerichts einleitet.
-Art. 182
 
 VI. Verfahren
 1. Grundsatz
 
 1 Die Parteien können das schiedsrichterliche Verfahren selber oder
 
+Art. 182
 durch Verweis auf eine schiedsgerichtliche Verfahrensordnung
 regeln; sie können es auch einem Verfahrensrecht ihrer Wahl unterstellen.
 2 Haben die Parteien das Verfahren nicht selber geregelt, so wird dieses, soweit nötig, vom Schiedsgericht festgelegt, sei es direkt, sei es
@@ -3593,6 +3653,13 @@ Mitwirkung ersuchen; dieser wendet sein eigenes Recht an.
 
 nung vorsorglicher oder sichernder Massnahmen von der Leistung
 angemessener Sicherheiten abhängig machen.
+
+56
+
+291
+
+Bundesgesetz
+
 Art. 184
 3. Beweisaufnahme
 
@@ -3603,13 +3670,6 @@ hilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit
 Zustimmung des Schiedsgerichtes den staatlichen Richter am Sitz
 des Schiedsgerichtes um Mitwirkung ersuchen; dieser wendet sein
 eigenes Recht an.
-
-55
-
-291
-
-Internationales Privatrecht
-
 Art. 185
 4. Weitere
 Mitwirkung
@@ -3618,16 +3678,17 @@ Richters
 
 Ist eine weitere Mitwirkung des staatlichen Richters erforderlich, so
 ist der Richter am Sitz des Schiedsgerichts zuständig.
-Art. 186
 
 VII. Zuständigkeit
 
 1 Das Schiedsgericht entscheidet selbst über seine Zuständigkeit.
+
+Art. 186
 1bis Es entscheidet über seine Zuständigkeit ungeachtet einer bereits
 vor einem staatlichen Gericht oder einem anderen Schiedsgericht
 hängigen Klage über denselben Gegenstand zwischen denselben
 Parteien, es sei denn, dass beachtenswerte Gründe ein Aussetzen des
-Verfahrens erfordern.61
+Verfahrens erfordern.65
 2 Die Einrede der Unzuständigkeit ist vor der Einlassung auf die
 
 Hauptsache zu erheben.
@@ -3651,30 +3712,29 @@ keit zu entscheiden.
 Art. 188
 2. Teilentscheid
 
+65
+
 Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilentscheide treffen.
 
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit.
+Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387 388; BBl 2006 4677 4691).
+
+57
+
+291
+
+Internationales Privatrecht
+
+Art. 189
 3. Schiedsentscheid
 
 1 Der Entscheid ergeht nach dem Verfahren und in der Form, welche
 
-Art. 189
 die Parteien vereinbart haben.
 2 Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit
 
 gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch den Präsidenten des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen, zu begründen, zu datieren und zu unterzeichnen. Es genügt die
 Unterschrift des Präsidenten.
-
-61
-
-56
-
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit.
-Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387 388; BBl 2006 4677 4691).
-
-291
-
-Bundesgesetz
-
 Art. 190
 IX. Endgültigkeit, Anfechtung
 1. Grundsatz
@@ -3709,11 +3769,11 @@ wenn der Entscheid mit dem Ordre public unvereinbar ist.
 3 Vorentscheide können nur aus den in Absatz 2, Buchstaben a und b
 
 genannten Gründen angefochten werden; die Beschwerdefrist beginnt mit der Zustellung des Vorentscheides.
-Art. 19162
+Art. 19166
 2. Beschwerdeinstanz
 
 Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht.
-Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 200563.
+Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 200567.
 
 X. Verzicht auf
 Rechtsmittel
@@ -3721,31 +3781,32 @@ Rechtsmittel
 1 Hat keine der Parteien Wohnsitz, gewöhnlichen Aufenthalt oder
 
 Art. 192
-eine Niederlassung in der Schweiz, so können sie durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren schriftlichen Übereinkunft die Anfechtung der Schiedsentscheide vollständig ausschliessen; sie können auch nur einzelne
+
+66
+67
+
+58
+
+eine Niederlassung in der Schweiz, so können sie durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer
+späteren schriftlichen Übereinkunft die Anfechtung der Schieds-
+
+Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.110).
+SR 173.110
+
+291
+
+Bundesgesetz
+
+entscheide vollständig ausschliessen; sie können auch nur einzelne
 Anfechtungsgründe gemäss Artikel 190 Absatz 2 ausschliessen.
 2 Haben
 
 die Parteien eine Anfechtung der Entscheide vollständig
 ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt
 werden, so gilt das New Yorker Übereinkommen vom 10. Juni
-195864 über die Anerkennung und Vollstreckung ausländischer
+195868 über die Anerkennung und Vollstreckung ausländischer
 Schiedssprüche sinngemäss.
-
-62
-63
-64
-
-Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.110).
-SR 173.110
-SR 0.277.12
-
-57
-
-291
-
-Internationales Privatrecht
-
 Art. 193
 XI. Vollstreckbarkeitsbescheinigung
 
@@ -3764,7 +3825,7 @@ Art. 194
 XII. Ausländische
 Schiedssprüche
 
-Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195865 über
+Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195869 über
 die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 
 13. Kapitel: Schlussbestimmungen
@@ -3773,6 +3834,18 @@ Aufhebung und Änderung des geltenden Bundesrechts
 Art. 195
 Die Aufhebung und Änderung des geltenden Bundesrechts stehen im
 Anhang; dieser ist Bestandteil des Gesetzes.
+
+68
+69
+
+SR 0.277.12
+SR 0.277.12
+
+59
+
+291
+
+Internationales Privatrecht
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 196
@@ -3787,17 +3860,6 @@ gen, die vor Inkrafttreten dieses Gesetzes entstanden, aber auf Dauer
 angelegt sind, beurteilen sich nach bisherigem Recht. Mit dem
 Inkrafttreten dieses Gesetzes richtet sich die Wirkung nach neuem
 Recht.
-
-65
-
-58
-
-SR 0.277.12
-
-291
-
-Bundesgesetz
-
 Art. 197
 II. Übergangsrecht
 1. Zuständigkeit
@@ -3826,22 +3888,28 @@ und Vollstreckung
 ausländischer
 Entscheidungen
 
+60
+
 Für Begehren auf Anerkennung oder Vollstreckung ausländischer
 Entscheide, die beim Inkrafttreten dieses Gesetzes hängig sind, richten sich die Voraussetzungen der Anerkennung oder Vollstreckung
 nach diesem Gesetz.
+
+291
+
+Bundesgesetz
 
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 200
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198966
+Datum des Inkrafttretens: 1. Januar 198970
 
-66
+70
 
 BRB vom 27. Okt. 1988 (AS 1988 1831)
 
-59
+61
 
 291
 
@@ -3853,22 +3921,22 @@ Aufhebung und Änderung des geltenden Bundesrechts
 I. Aufhebung des geltenden Bundesrechts
 Es werden aufgehoben:
 
-67
-68
-69
-70
 71
 72
+73
+74
+75
+76
 
-60
+62
 
 a.
 
-das Bundesgesetz vom 25. Juni 189167 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
+das Bundesgesetz vom 25. Juni 189171 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 
 b.
 
-Artikel 418b Absatz 2 des Obligationenrechts68;
+Artikel 418b Absatz 2 des Obligationenrechts72;
 
 c.
 
@@ -3876,21 +3944,21 @@ Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
 
 d.
 
-Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195869;
+Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195873;
 
 e.
 
-Artikel 30 des Bundesgesetzes vom 26. September 189070 betreffend den
+Artikel 30 des Bundesgesetzes vom 26. September 189074 betreffend den
 Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 
 f.
 
-Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190071 betreffend die
+Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190075 betreffend die
 gewerblichen Muster und Modelle;
 
 g.
 
-Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197572 über den
+Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197576 über den
 Schutz von Pflanzenzüchtungen.
 
 [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1]
@@ -3907,7 +3975,7 @@ Bundesgesetz
 291
 
 II. Änderung des geltenden Bundesrechts
-1. Bundesrechtspflegegesetz vom 16. Dezember 194373
+1. Bundesrechtspflegegesetz vom 16. Dezember 194377
 Art. 43 Randtitel und Abs. 1
 …
 Art. 43a
@@ -3925,7 +3993,7 @@ Art. 60 Abs. 1 Bst. c
 Art. 61 Abs. 1
 …
 
-73
+77
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -3941,7 +4009,7 @@ Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 8
 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 
-61
+63
 
 291
 
@@ -3952,18 +4020,18 @@ Art. 68 Abs. 1 und 1bis
 Art. 85 Bst. c
 …
 
-2. Bundesgesetz vom 25. Juni 195474 betreffend die Erfindungspatente
+2. Bundesgesetz vom 25. Juni 195478 betreffend die Erfindungspatente
 Art. 75 Abs. 1 Bst. b
 …
 
-3. Bundeszivilprozess vom 4. Dezember 194775
+3. Bundeszivilprozess vom 4. Dezember 194779
 Art. 2 Abs. 2
 …
 
-74
-75
+78
+79
 
-62
+64
 
 SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
