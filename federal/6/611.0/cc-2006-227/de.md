@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 7. Oktober 2005 (Stand am 1. Januar 2009)
+vom 7. Oktober 2005 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 126 und 173 Absatz 2 der Bundesverfassung1 (BV),
@@ -111,9 +111,11 @@ als Entgelt für die Veräusserung von Verwaltungsvermögen geleistet werden
 
 3 Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
 4 Als Ertrag gilt der gesamte Wertzuwachs innerhalb einer bestimmten Periode.
-5 Das Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der Er-
+5 Das
 
-füllung öffentlicher Aufgaben dienen.
+Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der
+Erfüllung öffentlicher Aufgaben dienen.
+
 6 Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
 
 2. Kapitel: Staatsrechnung
@@ -365,10 +367,10 @@ Art. 16
 
 Ausgleichskonto
 
-1 Nach Genehmigung der Staatsrechnung wird der nach Artikel 13 oder 15 festge-
+1 Nach Genehmigung der Staatsrechnung wird der Höchstbetrag für die Gesamtaus-
 
-legte Höchstbetrag für die Gesamtausgaben des Vorjahres auf Grund der tatsächlich
-erzielten ordentlichen Einnahmen berichtigt.
+gaben des Vorjahres aufgrund der tatsächlich erzielten ordentlichen Einnahmen
+berichtigt.3
 2 Sind die in der Staatsrechnung ausgewiesenen Gesamtausgaben höher oder tiefer
 
 als der berichtigte Höchstbetrag, so wird die Abweichung einem ausserhalb der
@@ -385,18 +387,105 @@ zung der nach Artikel 13 oder 15 festzulegenden Höchstbeträge ausgeglichen.
 ten Gesamtausgaben, so wird diese Überschreitung innerhalb der drei folgenden
 Rechnungsjahre beseitigt.
 
+3
+
+Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
+
 5
 
 611.0
 
 Finanzhaushalt
 
+Art. 17a4
+
+Amortisationskonto
+
+1 In der Staatsrechnung ausgewiesene ausserordentliche Einnahmen oder Ausgaben
+
+werden einem ausserhalb der Staatsrechnung geführten Amortisationskonto gutgeschrieben oder belastet.
+2 Nicht auf das Amortisationskonto gebucht werden jedoch:
+
+a.
+
+ausserordentliche Einnahmen mit gesetzlicher Zweckbindung;
+
+b.
+
+ausserordentliche Ausgaben, die durch Einnahmen nach Buchstabe a gedeckt sind.
+
+Art. 17b5
+
+Fehlbeträge des Amortisationskontos
+
+1 Ein
+
+Fehlbetrag des Amortisationskontos im vergangenen Rechnungsjahr wird
+innerhalb der folgenden 6 Rechnungsjahre durch Kürzung der nach Artikel 13 oder
+15 festzulegenden Höchstbeträge ausgeglichen.
+
+2 Erhöht sich der Fehlbetrag des Amortisationskontos um mehr als 0,5 Prozent des
+
+Höchstbetrags nach Artikel 126 Absatz 2 der Bundesverfassung, so beginnt die Frist
+nach Absatz 1 neu zu laufen.
+3 In besonderen Fällen kann die Bundesversammlung die Fristen nach den Absät-
+
+zen 1 und 2 erstrecken.
+4 Die
+
+Pflicht zum Ausgleich des Amortisationskontos ist aufgeschoben, bis ein
+Fehlbetrag des Ausgleichskontos nach Artikel 17 beseitigt ist.
+
+5 Über das Ausmass der Kürzungen beschliesst die Bundesversammlung jährlich bei
+
+der Verabschiedung des Voranschlags.
+Art. 17c6
+
+Vorsorgliche Einsparungen
+
+1 Zum
+
+Ausgleich voraussehbarer Fehlbeträge des Amortisationskontos kann die
+Bundesversammlung bei der Verabschiedung des Voranschlags die nach Artikel 13
+oder 15 festzulegenden Höchstbeträge kürzen.
+
+2 Die Kürzung setzt voraus, dass das Ausgleichskonto nach Artikel 16 mindestens
+
+ausgeglichen ist.
+Art. 17d7
+
+Gutschriften auf das Amortisationskonto
+
+Kürzungen nach den Artikeln 17b Absatz 1 oder 17c werden dem Amortisationskonto gutgeschrieben, soweit die Gutschrift das Ausgleichskonto nicht belastet.
+
+4
+5
+6
+7
+
+6
+
+Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
+Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
+Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
+Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
+
+611.0
+
+Bundesgesetz
+
 Art. 18
 
 Sparmassnahmen
 
-1 Kürzungen nach Artikel 17 setzt der Bundesrat wie folgt um:
+1 Kürzungen nach den Artikeln 17, 17b Absatz 1 oder 17c setzt der Bundesrat wie
 
+folgt um:8
 a.
 
 Er beschliesst zusätzliche Einsparungen in seiner Zuständigkeit.
@@ -444,7 +533,7 @@ Finanzplanung nicht vorgesehen sind, so legt er gleichzeitig dar, wie die Zusatz
 derjenigen der Kantone.
 4 Inhalt und Gliederung der Finanzplanung richten sich nach den Artikeln 143 Ab-
 
-satz 2 und 146 Absatz 5 des Parlamentsgesetzes vom 13. Dezember 20023.
+satz 2 und 146 Absatz 5 des Parlamentsgesetzes vom 13. Dezember 20029.
 Art. 20
 
 Zahlungsrahmen
@@ -452,16 +541,18 @@ Zahlungsrahmen
 1 Der Zahlungsrahmen ist ein von der Bundesversammlung für mehrere Jahre fest-
 
 gesetzter Höchstbetrag der Voranschlagskredite für bestimmte Ausgaben.
+8
+9
 
-3
-
-6
-
+Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
 SR 171.10
+
+7
 
 611.0
 
-Bundesgesetz
+Finanzhaushalt
 
 2 Zahlungsrahmen können insbesondere dann festgesetzt werden, wenn Zusiche-
 
@@ -525,12 +616,13 @@ nötigenfalls hat sie angemessene Reserven vorzusehen, die offen auszuweisen sin
 
 Vorhaben muss die Verwaltungseinheit nötigenfalls Projektierungskredite verlangen.
 
-7
+8
 
 611.0
-Art. 23
 
-Finanzhaushalt
+Bundesgesetz
+
+Art. 23
 
 Bewilligung
 
@@ -592,11 +684,11 @@ Bewilligung des erforderlichen Verpflichtungskredites erteilen. Wo dies möglich
 holt er vorgängig die Zustimmung der Finanzdelegation der eidgenössischen Räte
 (Finanzdelegation) ein.
 
-8
+9
 
 611.0
 
-Bundesgesetz
+Finanzhaushalt
 
 2 Der Bundesrat unterbreitet die von ihm allein oder mit Zustimmung der Finanz-
 
@@ -668,11 +760,11 @@ darfs festgesetzt.
 
 des Voranschlags die Rechtsgrundlage noch fehlt, werden die entsprechenden Kredite aufgenommen; diese bleiben gesperrt, bis die Rechtsgrundlage in Kraft tritt.
 
-9
+10
 
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
 3 Für Massnahmen, die sich über mehr als ein Jahr erstrecken, ist in der Begründung
 
@@ -720,9 +812,6 @@ Art. 35
 Kreditüberschreitungen
 
 Der Bundesversammlung sind nachträglich mit der Staatsrechnung zur Genehmigung zu unterbreiten:
-
-10
-
 a.
 
 folgende Aufwände, soweit sie nicht budgetiert wurden:
@@ -735,9 +824,11 @@ b.
 
 dringliche Nachträge, die nicht mit dem nächsten Nachtrag zum Voranschlag unterbreitet werden können (Art. 34 Abs. 2).
 
+11
+
 611.0
 
-Bundesgesetz
+Finanzhaushalt
 
 Art. 36
 
@@ -760,7 +851,7 @@ Begrenzung der Nachträge
 Der Gesamtbetrag der Nachträge zum Voranschlag soll den Gesamtbetrag der voraussichtlich nicht beanspruchten Teile von Voranschlagskrediten nach Möglichkeit
 nicht überschreiten.
 
-6. Abschnitt:4 Sperrung und Freigabe von Krediten
+6. Abschnitt:10 Sperrung und Freigabe von Krediten
 Art. 37a
 
 Sperrung
@@ -799,16 +890,16 @@ Zahlungen geleistet werden müssen, auf die ein gesetzlicher Anspruch besteht od
 Bundesversammlung. Über andere Freigaben erstattet der Bundesrat der Bundesversammlung in den Botschaften über die Nachtragskreditbegehren oder mit der
 Staatsrechnung Bericht.
 
-4
+10
+
+12
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2008 321; BBl 2007 301).
 
-11
-
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
 4. Kapitel: Finanzielle Führung auf Verwaltungsebene
 1. Abschnitt: Allgemeine Bestimmungen
@@ -867,11 +958,11 @@ Gewerbliche Tätigkeiten
 Verwaltungseinheiten dürfen Dritten gewerbliche Leistungen nur erbringen, soweit
 ein Gesetz sie hierzu ermächtigt.
 
-12
+13
 
 611.0
 
-Bundesgesetz
+Finanzhaushalt
 
 2. Abschnitt: Führen mit Leistungsauftrag und Globalbudget (FLAG)
 Art. 42
@@ -881,7 +972,7 @@ Zuständigkeit
 1 Die Bundesversammlung bewilligt mit dem jährlichen Voranschlag die Global-
 
 budgets der FLAG-Verwaltungseinheiten nach Artikel 44 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19975.
+Verwaltungsorganisationsgesetzes vom 21. März 199711.
 2 Sie kann im Sinne einer Leistungssteuerung Planungsgrössen für die Kosten und
 
 Erlöse einzelner Produktgruppen festlegen.
@@ -935,18 +1026,18 @@ Reserven
 
 a.
 
-5
+11
+
+14
 
 Kredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig
 beanspruchen (zweckgebundene Reserven);
 
 SR 172.010
 
-13
-
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
 b.
 
@@ -1010,11 +1101,11 @@ ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird.
 
 Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
 
-14
+15
 
 611.0
 
-Bundesgesetz
+Finanzhaushalt
 
 Art. 50
 
@@ -1046,7 +1137,7 @@ planmässig: um Wertverminderungen zu berücksichtigen, die durch die ordentlich
 
 b.
 
-ausserplanmässig: um anderen Wertverminderungen Rechung zu tragen.
+ausserplanmässig: um anderen Wertverminderungen Rechnung zu tragen.
 
 2 Vermindert sich der Wert von Guthaben und Beteiligungen, so werden die Bilanz-
 
@@ -1084,11 +1175,11 @@ der gesetzlichen Grundlage.
 dann als Aktiven in der Bilanz aufgeführt werden, wenn sie durch zweckgebundene
 Einnahmen gedeckt werden müssen.
 
-15
+16
 
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
 Art. 54
 
@@ -1147,17 +1238,18 @@ Departemente und Bundeskanzlei
 
 und der Bundesversammlung die übergeordneten finanz- und haushaltpolitischen
 Ziele.
+
+17
+
+611.0
+
+Finanzhaushalt
+
 2 Sie nehmen insbesondere folgende Aufgaben wahr:
 
 a.
 
-16
-
 Sie planen, steuern und koordinieren das Finanzwesen in ihrem Bereich.
-
-611.0
-
-Bundesgesetz
 
 b.
 
@@ -1211,26 +1303,24 @@ auf ihre Wirtschaftlichkeit und Wirksamkeit sowie auf ihre finanzielle Tragbarke
 untersucht periodisch die Notwendigkeit und Zweckmässigkeit der wiederkehrenden Aufwände und der Investitionsausgaben.
 Art. 59
 
-Eidgenössische Finanzverwaltung
-
 1 Die
+
+Eidgenössische Finanzverwaltung
 
 EFV ist, vorbehältlich besonderer Bestimmungen, verantwortlich für die
 einheitliche Organisation des Rechnungswesens und des Zahlungsverkehrs sowie
 der Verwaltung der Bilanzbestände in der Bundesverwaltung.
 
-2 Sie ist befugt, die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr
-
-unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann
-auf die Eintreibung verzichten, wenn sie aussichtslos erscheint oder wenn Verwal-
-
-17
+18
 
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
-tungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrags
+2 Sie ist befugt, die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr
+
+unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann
+auf die Eintreibung verzichten, wenn sie aussichtslos erscheint oder wenn Verwaltungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrags
 stehen.
 Art. 60
 
@@ -1238,8 +1328,7 @@ Zentrale Tresorerie und Geldaufnahme
 
 1 Die EFV führt die zentrale Tresorerie der diesem Gesetz unterstehenden Institutio-
 
-nen und Verwaltungseinheiten sowie der Schweizerischen Bundesbahnen und sorgt
-für die ständige Zahlungsbereitschaft.
+nen und Verwaltungseinheiten und sorgt für die ständige Zahlungsbereitschaft.12
 2 Zur Sicherstellung der Zahlungsbereitschaft kann die EFV Gelder am Geld- und
 
 Kapitalmarkt aufnehmen.
@@ -1275,6 +1364,17 @@ Anlagezwecken erworben werden.
 
 können nach den Bestimmungen über die berufliche Vorsorge angelegt werden.
 
+12
+
+Fassung gemäss Ziff. II 8 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+
+19
+
+611.0
+
+Finanzhaushalt
+
 7. Kapitel: Schlussbestimmungen
 Art. 63
 
@@ -1282,8 +1382,6 @@ Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
 2 Er bestimmt insbesondere:
-
-18
 
 a.
 
@@ -1301,52 +1399,35 @@ d.
 
 die Unterarten der Voranschlags- und Verpflichtungskredite.
 
-611.0
-
-Bundesgesetz
-
 Art. 64
 
 Aufhebung bisherigen Rechts
 
-Das Finanzhaushaltgesetz vom 6. Oktober 19896 wird aufgehoben.
+Das Finanzhaushaltgesetz vom 6. Oktober 198913 wird aufgehoben.
 Art. 65
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Parlamentsgesetz vom 13. Dezember 20027
+1. Parlamentsgesetz vom 13. Dezember 200214
 Art. 25 Abs. 1 erster Satz und 3
 …
 Art. 142 Abs. 1 Bst. a und 4
 …
 Art. 143 Abs. 2 und 3bis
 …
-2. Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 19978
+2. Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 199715
 Art. 44
 …
 Art. 65
 Aufgehoben
-Art. 66
 
-Übergangsbestimmungen
+13
 
-1. Übergangsbestimmung zu den Artikeln 13 und 15 (Schuldenbremse)
-1 Die nach den Artikeln 13 und 15 festgelegten Höchstbeträge der Gesamtausgaben
+14
+15
 
-erhöhen sich im Rechnungsjahr 2003 um das tatsächliche strukturelle Defizit gemäss
-Staatsrechnung, im Rechnungsjahr 2004 um 3 Milliarden, im Rechnungsjahr 2005
-um 2 Milliarden und im Rechnungsjahr 2006 um 1 Milliarde Franken.
-2 Das strukturelle Defizit des Bundeshaushalts ist bis Ende 2007 zu beseitigen.
-3 Überschreiten die dem Ausgleichskonto nach Artikel 16 Absatz 2 für die Jahre
-
-2004–2006 gutzuschreibenden Beträge die im gleichen Zeitraum vorzunehmenden
-Belastungen, so wird der Kontostand per Ende 2006 auf null zurückgesetzt.
-
-6
-
-7
-8
+20
 
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
@@ -1355,24 +1436,20 @@ Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4
 SR 171.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 172.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-19
-
 611.0
 
-Finanzhaushalt
+Bundesgesetz
 
-2. Übergangsbestimmung zu Art. 64 (Aufhebung bisherigen Rechts)
-Das Finanzhaushaltgesetz vom 6. Oktober 19899 bleibt anwendbar auf:
-a.
+Art. 6616
 
-den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen
-Voranschlages einschliesslich seiner Nachträge;
+Übergangsbestimmungen zur Änderung vom 20. März 2009
 
-b.
+1 Beim Inkrafttreten dieser Änderung reduziert sich der Stand des Ausgleichskontos
 
-das Entwerfen, die Unterbreitung und die Abnahme der dazugehörenden
-Staatsrechnung.
+nach Artikel 16 Absatz 2 um eine Milliarde Franken.
+2 Artikel 17a ist auf alle ausserordentlichen Einnahmen und Ausgaben des beim
 
+Inkrafttreten dieser Änderung laufenden Rechnungsjahres anwendbar.
 Art. 67
 
 Referendum und Inkrafttreten
@@ -1380,20 +1457,23 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200610
-Art. 55: 1. Januar 200911
+Datum des Inkrafttretens: 1. Mai 200617
+Art. 55: 1. Januar 200918
 Das Inkrafttreten des Art. 41 wird zu einem späteren Zeitpunkt festgelegt.
 
-9
+16
+17
+18
 
-10
-11
-
-20
-
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
+Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5941 5943; BBl 2008 8491).
 BRB vom 5. April 2006 (AS 2006 1294).
 V vom 5. Dez. 2008 (AS 2008 6453).
+
+21
+
+611.0
+
+22
+
+Finanzhaushalt
