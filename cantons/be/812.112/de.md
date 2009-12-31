@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105389/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/105407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -167,7 +167,7 @@ insbesondere betreffend gesamtschweizerische und internationale Entwicklungen, V
 Investitionsplanung sowie Modellversuche.
 Art. 16
 4. Organisation und Entschädigung
-1 Das Kantonsarztamt führt das Sekretariat.
+1 Das Spitalamt [Fassung vom 20. 1. 2010] führt das Sekretariat.
 2 Die Artikel 7 Absätze 2 und 3 sowie Artikel 8 gelten sinngemäss.
 
 Art. 17
@@ -205,16 +205,17 @@ Die zuständige Stelle der Gesundheits- und Fürsorgedirektion für Vollzugsaufg
 Spitalversorgungsgesetzgebung ist
 a
 
-das Spitalamt betreffend die Versorgung mit somatischen Leistungen,
+das Spitalamt betreffend die Versorgung mit somatischen, psychiatrischen und
+Rettungsleistungen, [Fassung vom 20. 1. 2010]
 
 b
 
-das Generalsekretariat betreffend die Versorgung mit psychiatrischen Leistungen sowie
-betreffend die Vorbereitung und Umsetzung der Eigentümerstrategie gemäss Artikel 94 und 95,
+das Generalsekretariat betreffend die Vorbereitung und Umsetzung der Eigentümerstrategie
+gemäss Artikel 94 und 95. [Fassung vom 20. 1. 2010]
 
 c
 
-das Kantonsarztamt betreffend die Versorgung mit Rettungsleistungen.
+... [Aufgehoben am 20. 1. 2010]
 
 2. Spitalversorgung
 2.1 Leistungsverträge
@@ -495,14 +496,29 @@ Grundsatz
 der Form einer zweckgebundenen Investitionspauschale.
 2 Die Gesundheits- und Fürsorgedirektion legt die Höhe der Investitionspauschale als prozentualen Anteil
 
-der jährlichen Leistungsabgeltung fest.
-3 Mit der Investitionspauschale finanzieren die Leistungserbringer Investitionen mit Kosten von weniger
+des jährlichen Nettobetriebsaufwandes fest. [Fassung vom 28. 10. 2009]
+3 Der Nettobetriebsaufwand wird gemäss Artikel 44a berechnet. [Fassung vom 28. 10. 2009]
+4 Mit der Investitionspauschale finanzieren die Leistungserbringer Investitionen mit Kosten von weniger
 
 als 500 000 Franken. Für das Inselspital beträgt der massgebliche Höchstbetrag weniger als 2 Millionen
-Franken.
+Franken. [Entspricht dem bisherigen Absatz 3]
+Art. 44a [Eingefügt am 28. 10. 2009]
+Berechnung des Nettobetriebsaufwandes
+1 Sofern der Kanton dem Leistungserbringer die Abgeltung für die Behandlung und den Aufenthalt von
+
+Patientinnen und Patienten auf der Basis eines Fallgruppierungssystems entrichtet, gilt als
+Nettobetriebsaufwand die Summe der gewichteten Austritte multipliziert mit dem Basispreis.
+2 Sofern der Kanton dem Leistungserbringer die Abgeltung für die Behandlung und den Aufenthalt von
+
+Patientinnen und Patienten auf der Basis eines Abgeltungssystems nach Artikel 35 entrichtet, gilt als
+Nettobetriebsaufwand die Summe der Pflegetage multipliziert mit der Tagespauschale.
+3 Die Tagespauschale wird sinngemäss nach Artikel 34 Absätze 1 bis 3 berechnet.
+
 Art. 45
 Verwendungszweck
-1 Die leistungsbezogene Investitionsabgeltung dient der Finanzierung
+1 Die leistungsbezogene Investitionsabgeltung dient der Finanzierung von Anlagenutzungskosten
+
+[Fassung vom 28. 10. 2009]
 
 a
 
@@ -529,6 +545,7 @@ Investitionsanteile von Erträgen, die der Leistungserbringer für die von ihm e
 hat, sind für die Finanzierung der Investitionen zu verwenden.
 2.2.4 Projektbezogene Investitionsabgeltung
 Art. 47
+
 Grundsatz
 Für Investitionsvorhaben mit voraussichtlichen Gesamtkosten von mindestens 500 000 Franken bzw. für
 das Inselspital von mindestens 2 Millionen Franken können den Leistungserbringern separate,
@@ -539,7 +556,6 @@ Die projektbezogene Investitionsabgeltung durch den Kanton erfolgt aus dem Fonds
 Spitalinvestitionen.
 Art. 49
 Investitionsplanung des Leistungserbringers
-
 1 Die Leistungserbringer führen eine Investitionsplanung für die von ihnen beabsichtigten
 
 Investitionsvorhaben mit voraussichtlichen Gesamtkosten von mindestens 500 000 Franken bzw. für das
@@ -607,7 +623,6 @@ Bemessung der Investitionsabgeltung
 
 Bestimmungen der Gesetzgebung über die Steuerung von Finanzen und Leistungen betreffend die Arten
 von Ausgaben.
-
 2 Für die Bemessung der projektbezogenen Investitionsabgeltung werden Landerwerbs-, Bau- und
 
 Einrichtungskosten gemäss den nachfolgenden Bestimmungen berücksichtigt.
@@ -688,7 +703,6 @@ Investitionsabgeltung mit Verfügung definitiv fest.
 
 Fürsorgedirektion die Investitionsabgeltung unter Abzug der geleisteten Vorschüsse.
 Art. 60
-
 Rückerstattungspflicht
 Der Leistungserbringer hat die Investitionsabgeltung zurückzuerstatten, wenn
 a
@@ -770,7 +784,6 @@ Art. 65
 2. Ambulanter und teilstationärer Bereich
 Der Infrastruktur-, Sach- und Personalaufwand, der durch die privatärztliche Tätigkeit im ambulanten und
 teilstationären Bereich des Leistungserbringers verursacht wird, wird dem Spital durch die technische
-
 Leistung gemäss dem gesamtschweizerisch gültigen Tarifsystem TARMED abgegolten.
 Art. 66
 3. Sprechstunde der Privatpraxis
@@ -822,6 +835,7 @@ zeitlichen oder finanziellen Ausgleich der Arbeitszeit, die über die Arbeitszei
 Personalrecht hinausgeht.
 Art. 70
 Berufliche Vorsorge
+
 Der Leistungserbringer darf zu Lasten der Betriebsrechnung keine Arbeitgeberbeiträge an die berufliche
 Vorsorge von Ärztinnen und Ärzten für die Honorare und Zulagen aus privatärztlicher Tätigkeit entrichten,
 soweit diese zusammen mit dem Grundlohn den koordinierten Lohn gemäss dem Bundesgesetz vom 25.
@@ -834,7 +848,6 @@ betreffend die privatärztliche Tätigkeit, die Bruttohonorarerträge mit Ausnah
 Sprechstunde der Privatpraxis, die Aufwandsentschädigungen und die Zulagen betreffend die
 privatärztliche Tätigkeit offen.
 Art. 72
-
 Kürzung der Abgeltung
 Wenn der Leistungserbringer von den Bestimmungen des SpVG und dieser Verordnung über die
 privatärztliche Tätigkeit abweicht, wird die Abgeltung für die Leistungserbringung nach Massgabe der
@@ -970,12 +983,13 @@ ihnen der Regierungsrat zuteilt.
 
 a
 
-halten nach Vorgaben des Kantonsarztamts das für die rettungsdienstlichen Einsätze
-erforderliche Personal und Sanitätsmaterial einschliesslich Medikamenten bereit,
+halten nach Vorgaben des Spitalamts [Fassung vom 20. 1. 2010] das für die rettungsdienstlichen
+Einsätze erforderliche Personal und Sanitätsmaterial einschliesslich Medikamenten bereit,
 
 b
 
-organisieren nach Vorgaben des Kantonsarztamts die sie unterstützende Laienhilfe.
+organisieren nach Vorgaben des Spitalamts [Fassung vom 20. 1. 2010] die sie unterstützende
+Laienhilfe.
 
 Art. 80
 Dienstärztinnen und Dienstärzte
@@ -988,7 +1002,6 @@ Bevölkerung mit Rettungsleistungen erforderlich ist.
 oder Dienstarzt erforderlich ist.
 Art. 81
 Leistungsverträge
-
 Die Artikel 25 bis 29 gelten sinngemäss.
 3.2 Finanzierung
 3.2.1 Abgeltung der Leistungen
@@ -1012,11 +1025,11 @@ werden mit besonderen pauschalen Beiträgen abgegolten.
 Grundlage der ungedeckten Kosten der Ausbildungsleistungen fest.
 Art. 85
 Bereitschaftsdienst der Dienstärztinnen und Dienstärzte
-1 Das Kantonsarztamt entrichtet den Dienstärztinnen und Dienstärzten unabhängig vom Entgelt, das
+1 Das Spitalamt [Fassung vom 20. 1. 2010] entrichtet den Dienstärztinnen und Dienstärzten unabhängig
 
-ihnen nach durchgeführten Rettungseinsätzen gegenüber Dritten zusteht, eine vom Regierungsrat
-periodisch festzulegende Pauschalentschädigung für die Zeit, während der sie für Rettungseinsätze
-abrufbar sind (Bereitschaftsdienst).
+vom Entgelt, das ihnen nach durchgeführten Rettungseinsätzen gegenüber Dritten zusteht, eine vom
+Regierungsrat periodisch festzulegende Pauschalentschädigung für die Zeit, während der sie für
+Rettungseinsätze abrufbar sind (Bereitschaftsdienst).
 2 Für die Teilnahme an den Fortbildungskursen entrichtet die Gesundheits- und Fürsorgedirektion den
 
 Dienstärztinnen und Dienstärzten eine Spesenentschädigung.
@@ -1041,7 +1054,6 @@ Die Abgeltung der Investitionsvorhaben durch den Kanton erfolgt aus dem Fonds f�
 Art. 89
 Investitionsanteile von Erträgen
 Investitionsanteile von Erträgen, die der Leistungserbringer für die von ihm erbrachten Rettungsleistungen
-
 erzielt hat, sind für die Finanzierung der Investitionen von unter 50 000 Franken zu verwenden.
 Art. 90
 Anwendbare Bestimmungen
@@ -1052,7 +1064,7 @@ Gemeinsame Beschaffung
 1 Mit der Bewilligung der Investitionsabgeltung kann den Leistungserbringern auferlegt werden, dass sie
 
 Investitionsgüter gemeinsam beschaffen.
-2 Das Kantonsarztamt legt den Zeitpunkt der gemeinsamen Beschaffung fest.
+2 Das Spitalamt [Fassung vom 20. 1. 2010] legt den Zeitpunkt der gemeinsamen Beschaffung fest.
 
 4. Koordinierter Sanitätsdienst
 Art. 92
@@ -1082,6 +1094,7 @@ Art. 95
 
 Bevölkerung mit Spital- und Rettungsleistungen vorrangig durch Leistungsverträge mit den Erbringern von
 Spital- und Rettungsleistungen gewährleistet.
+
 2 In der Eigentümerstrategie legt der Regierungsrat insbesondere fest, welche Anforderungen er als
 
 Aktionär stellt an
@@ -1105,7 +1118,6 @@ Revisionsstelle.
 
 Art. 96
 Finanzkontrolle
-
 1 Die Finanzkontrolle ist befugt, Einsicht in die Geschäftsunterlagen der Gesellschaften zu nehmen,
 
 soweit es zur Ausübung der Aufsicht nach Artikel 14 Buchstabe d des Gesetzes vom 1. Dezember 1999
@@ -1179,7 +1191,6 @@ Art. 102
 1 Die pharmazeutische Versorgung in einem Spital wird durch eine betriebsinterne Spitalapotheke und in
 
 einem Leistungserbringer der übrigen institutionellen akutmedizinischen Versorgung durch eine
-
 betriebsinterne Privatapotheke nach den Bestimmungen des Gesundheitsgesetzes vom 2. Dezember
 1984 (GesG [BSG 811.01]) und der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im
 Gesundheitswesen (Gesundheitsverordnung, GesV [BSG 811.111]) gewährleistet.
@@ -1236,15 +1247,14 @@ die Anzahl Transportmittel sowie deren Ausrüstung.
 
 Art. 107
 Meldepflicht
-Inhaberinnen und Inhaber von Betriebsbewilligungen haben dem Kantonsarztamt vor der Realisierung
-wesentliche Änderungen des Betriebskonzepts zu melden.
+Inhaberinnen und Inhaber von Betriebsbewilligungen haben dem Spitalamt [Fassung vom 20. 1. 2010] vor
+der Realisierung wesentliche Änderungen des Betriebskonzepts zu melden.
 6.3 Datenbekanntgabe, Datenschutz und Führung von Statistiken
 Art. 108
 Datenbekanntgabe und Führung von Statistiken
 1 Wer Daten für den Vollzug der obligatorischen Bundesstatistiken im Bereich Spitalversorgung zuhanden
 
 des Bundes zur Verfügung stellen muss, hat diese Daten auch den zuständigen Stellen der Gesundheitsund Fürsorgedirektion zur Verfügung zu stellen, insbesondere die Daten für die Krankenhausstatistik, die
-
 medizinische Statistik und die Statistik der sozialmedizinischen Institutionen.
 2 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann weitere Daten erheben, die für die
 
@@ -1277,7 +1287,9 @@ beide Parteien zu unterzeichnen.
 Art. 116
 Inselvertrag
 Der Inselvertrag nach Artikel 73 wird bis spätestens nach Ablauf von zwei Jahren seit Inkrafttreten des
-SpVG abgeschlossen. Der Vertrag vom 21. Mai 1984 zwischen dem Kanton Bern und der InselspitalStiftung bleibt bis zum Inkrafttreten des neuen Vertrags in Kraft.
+SpVG abgeschlossen. Der Vertrag vom 21. Mai 1984 zwischen dem Kanton Bern und der Inselspital-
+
+Stiftung bleibt bis zum Inkrafttreten des neuen Vertrags in Kraft.
 Art. 117
 Investitionsgesuche
 Auf Investitionsgesuche im Bereich der Spitalversorgung und des Rettungswesens ist das Recht
@@ -1290,7 +1302,6 @@ Fonds für Spitalinvestitionen
 und Schulen für Spitalberufe (Spitalgesetz, SpG) [Aufgehoben durch Spitalversorgungsgesetz vom 5. 6. 2005,
 BSG 812.11; BAG 05–141] wird bei Inkrafttreten des SpVG als Fonds für Spitalinvestitionen nach Artikel 34
 SpVG weitergeführt.
-
 2 Soweit bei Inkrafttreten des SpVG der Spitalsteuerzehntelfonds gemäss den Übergangsbestimmungen
 
 vom 11. Juni 2001 betreffend die Änderung von Artikel 44 SpG geäufnete Mittel enthält, werden diese dem
@@ -1335,6 +1346,7 @@ behalten ihre Gültigkeit nach Inkrafttreten dieser Verordnung für die in der B
 Art. 123
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
+
 1. Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheitsund Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF [BSG 152.221.121]):
 2. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV [BSG
 436.111.1]):
@@ -1345,7 +1357,6 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 30. Juni 1999 über den Sanitätsdienst in ausserordentlichen Lagen
 (Sanitätsverordnung; BSG 521.15)
-
 2. Verordnung vom 18. Dezember 1996 betreffend die Aufwandsentschädigung für die
 privatärztliche Tätigkeit an öffentlichen Spitälern (SPITAZ-Verordnung, BSG 812.113)
 3. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines Privatspitals oder einer
@@ -1424,3 +1435,7 @@ Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 21.1.2009 V
 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion, BAG 09–18 (II.), in Kraft
 am 1. 1. 2009
+28.10.2009 V
+BAG 09–129, in Kraft am 1. 1. 2010
+20.1.2010 V
+BAG 10–21, in Kraft am 1. 1. 2010
