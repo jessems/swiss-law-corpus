@@ -1,39 +1,50 @@
 ---
 jurisdiction: "FR"
 number: "420.11"
-title: "Ausführungsreglement zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
+title: "Reglement über die Berufsbildung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/22801/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "pdf"
 ---
 
 420.11
-Ausführungsreglement
-vom 23. August 1988
+Reglement
+vom 23. März 2010
 
-zum Einführungsgesetz zum Bundesgesetz über die
-Berufsbildung
+über die Berufsbildung (BBiR)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Einführungsgesetz vom 19. September 1985 zum
-Bundesgesetz über die Berufsbildung;
-auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+gestützt auf das Gesetz vom 13. Dezember 2007 über die Berufsbildung
+(BBiG);
+auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
-KAPITEL I
-Allgemeine Bestimmungen
-I. Bezeichnungen
+1. KAPITEL
+Organisation
 Art. 1
-In diesem Reglement bedeuten:
-– EGBB: das Einführungsgesetz vom 19. September 1985 zum
-Bundesgesetz über die Berufsbildung;
-– die Direktion: die Volkswirtschaftsdirektion;
-– das Amt: das Amt für Berufsbildung;
-– die Kantonale Kommission: die Kantonale Kommission für
-Berufsbildung;
-– die Berufsverbände: die Arbeitgeber- und Arbeitnehmerverbände.
+Befugnisse des Amts (Art. 2 Abs. 2 Bst. e, 4, 5 und 6 BBiG)
+1 Das Amt für Berufsbildung (das Amt) kann Weisungen und
+Empfehlungen über die Anwendung der Gesetzesbestimmungen oder über
+die interne Organisation der für die Berufsbildung zuständigen
+Verwaltungseinheiten und Institutionen erlassen.
+2 Das Amt bereitet zuhanden der Volkswirtschaftsdirektion (die Direktion)
+die Aufträge vor, die mit den Anbietern der Berufsbildung abgeschlossen
+werden. Diese müssen über ein Qualitätssicherungssystem verfügen.
+3 Das Amt kann alle Massnahmen zur Betreuung und Begleitung treffen,
+um den Lernenden den Abschluss ihrer Ausbildung zu ermöglichen. Es
+kann insbesondere Betreuungs- oder Begleitungsvereinbarungen aufstellen.
+Es kann diese Befugnis insbesondere an die Berufsfachschulen, die
+Lehrwerkstätten und die Schulen mit Praktikum übertragen.
+Art. 2
+
+Berufsbildungskommission
+a) Zusammensetzung (Art. 7 BBiG)
+1 Die Personen, die in der kantonalen Berufsbildungskommission (die
+Berufsbildungskommission) die Organisationen der Arbeitswelt vertreten,
+werden der Direktion von diesen Organisationen zur Ernennung durch den
+Staatsrat vorgeschlagen.
 
 1
 
@@ -41,134 +52,159 @@ Berufsbildung – R
 
 420.11
 
-II. Die Kantonale Kommission für Berufsbildung
-(Art. 3 und 4 EGBB)
-Art. 2
-Zusammensetzung
-Die Berufsverbände schlagen der Direktion ihre Vertreter in der
-Kantonalen Kommission vor.
+2
+
+Die Berufsbildungskommission überträgt einem ihrer Mitglieder das
+Vizepräsidium.
+3 Die Vorsteherin oder der Vorsteher des Amts ist Mitglied der
+Berufsbildungskommission.
 Art. 3
-Organisation
-1 Die Kantonale Kommission tritt mindestens zweimal im Jahr zusammen.
-2 Sie kann zudem auf Verlangen des Amtes einberufen werden.
+
+b) Organisation und Einberufung (Art. 8 BBiG)
+
+1
+
+Die Berufsbildungskommission tritt mindestens zweimal im Jahr
+zusammen.
+2 Sie kann zudem auf Verlangen des Amts oder der Mehrheit der Mitglieder
+einberufen werden.
 Art. 4
 
-Überwachung der Lehraufsichtskommissionen (Art. 4 Bst. b
-EGBB)
-1 Das Amt legt der Kantonalen Kommission bei jeder Zusammenkunft
-einen Bericht über die Tätigkeit der Lehraufsichtskommissionen vor.
-2 Wenn nötig, kann die Kantonale Kommission Richtlinien zuhanden der
-Lehraufsichtskommissionen herausgeben.
+c) Empfehlungen über die Entlöhnung der Lernenden (Art. 9
+Abs. 2 Bst. e BBiG)
+1 Die Empfehlungen über die Entlöhnung der Lernenden werden
+mindestens alle fünf Jahre revidiert, oder wenn sich der Landesindex der
+Konsumentenpreise seit der letzten Lohnfestlegung um mindestens 2 %
+verändert hat.
+2 Bevor die Berufsbildungskommission Lohnempfehlungen erlässt, holt sie
+über die Lehraufsichtskommissionen die Stellungnahme der Organisationen
+der Arbeitswelt ein. Die Lehraufsichtskommissionen können weitere
+betroffene Kreise konsultieren und eine eigene Stellungnahme abgeben.
 Art. 5
-Entschädigung der Lehrlinge (Art. 4 Bst. f EGBB)
-Bevor die Kantonale Kommission Empfehlungen bezüglich der
-Entschädigung der Lehrlinge erlässt, holt sie über das Amt die Meinung
-der Lehraufsichtskommissionen ein, die ihrerseits die Berufsverbände
-anhören.
-KAPITEL II
-Berufliche Grundausbildung
-(Art. 6–24 EGBB)
-1. ABSCHNITT
-Lehre
-I. Lehrvertrag
-(Art. 6–9 EGBB)
+
+Berufsbildungszentren
+a) Organisation (Art. 12 BBiG)
+Die Berufsbildung wird von den folgenden Berufsbildungszentren erteilt:
+a) Gewerbliche und Kaufmännische Berufsfachschule Bulle (EPAC);
+b) Gewerbliche und Industrielle Berufsfachschule Freiburg (GIBS);
+c) Kaufmännische Berufsfachschule Freiburg (KBS);
+d) Berufsfachschule Soziales – Gesundheit Posieux (ESSG);
+e) Lehrwerkstätten Freiburg (LWF);
+f) Interprofessionelles Weiterbildungszentrum Granges-Paccot (IWZ).
 Art. 6
-Lehrvertrag
-1 Der Lehrvertrag muss auf den offiziellen Formularen, die das Amt abgibt,
-abgeschlossen werden.
+b) Qualitätssicherung
+Das Amt sorgt dafür, dass die Berufsbildungszentren ein anerkanntes
+Qualitätssicherungssystem einführen und anwenden.
+
 2
 
 Berufsbildung – R
 
+Art. 7
+
 420.11
 
-2 Unter Vorbehalt gegenteiliger Bestimmungen muss der Lehrvertrag in
+c) Kursangebot (Art. 13 BBiG)
 
-drei Exemplaren ausgestellt werden; ein Exemplar wird beim Amt
-hinterlegt.
-3 Bei Streitigkeiten über die Auslegung des Lehrvertrags ist das beim Amt
-hinterlegte Exemplar verbindlich.
-Art. 7
-Genehmigung
-1 Sind die gesetzlichen Vorschriften erfüllt, so genehmigt die
-Lehraufsichtskommission den Vertrag.
-2 Kann der Vertrag nicht genehmigt werden, so wird er dem Amt
-übergeben, das ihn dem Lehrmeister zurückschickt, damit die notwendigen
-Änderungen oder Ergänzungen vorgenommen werden können.
-3 Ist der Lehrvertrag genehmigt, so stellt die Lehraufsichtskommission dem
-Lehrmeister ein Exemplar zu; die anderen Exemplare werden dem Amt
-übergeben.
-4 Das Amt stellt dem Lehrling oder seinem gesetzlichen Vertreter ein
-Vertragsexemplar zu.
+1 Das Amt ergreift alle Massnahmen, um im Kanton den obligatorischen
+
+Unterricht der anerkannten Ausbildungen sowie der eidgenössischen
+Berufsmatur nach Lehrabschluss anbieten zu können.
+2 In der Regel ist für die 3- und 4-jährige berufliche Grundbildung sowie
+für die eidgenössische Berufsmaturität nach Lehrabschluss ein minimaler
+Klassenbestand von 10 Personen erforderlich, um eine Klasse bilden zu
+können; für die 2-jährige berufliche Grundbildung und für die Vorbereitung
+auf die berufliche Grundbildung ist ein Klassenbestand von 8 Personen
+erforderlich.
+3 Eine Klasse kann in der Regel erst aufgeteilt werden, wenn alle Plätze im
+Schulzimmer besetzt sind.
+4 Von den Absätzen 2 und 3 kann abgewichen werden, um neben den
+Amtssprachen des Kantons auch folgenden Kriterien Rechnung tragen zu
+können:
+a) die Unterrichtskosten und die Möglichkeit, von einem interkantonalen
+Kursangebot zu profitieren;
+b) die Art, die Dauer und die Anforderungen der Ausbildung sowie die
+Empfehlungen des Bundes;
+c) der innovative Charakter der Ausbildung;
+d) die Synergien mit den übrigen Verantwortlichen und Partnern der
+Berufsbildung.
 Art. 8
-Entschädigung
-Das Amt zahlt den Lehraufsichtskommissionen eine Entschädigung von
-100 Franken für jeden neuen Lehrvertrag, den sie genehmigen.
-Art. 9
-Vertragsänderung
-1 Der Lehrmeister, der Lehrling oder dessen gesetzlicher Vertreter sind
-gehalten, das Amt unverzüglich über jede wesentliche vertragliche
-Änderung zu informieren.
-2 Als wesentliche Änderungen gelten namentlich Änderungen, die die
-Bezeichnung des Unternehmens, die Adresse des Lehrmeisters, des
-Lehrlings oder seines gesetzlichen Vertreters betreffen.
-II. Aufsicht über die Berufslehre
-(Art. 10–12 EGBB)
-Art. 10
 
-Lehraufsichtskommissionen
-a) Zusammensetzung
-1 Die Berufsverbände und die Berufsschulen schlagen dem Amt ihre
-Vertreter in den Lehraufsichtskommissionen vor.
+d) Anstellung (Art. 36 und 37 BBiG)
+
+1 Die Direktorinnen und Direktoren der Berufsbildungszentren werden auf
+
+Stellungnahme des Amts angestellt.
+2 Das Lehrpersonal wird auf Vorschlag der Direktorin oder des Direktors
+
+des betreffenden Berufsbildungszentrums und auf Stellungnahme des Amts
+angestellt.
+3 Befristet angestelltes Lehrpersonal wird von der Direktorin oder vom
+Direktor des betreffenden Berufsbildungszentrums im Einvernehmen mit
+dem Amt angestellt.
+Art. 9
+
+e) Weiterbildungskurse
+
+Die Direktorinnen und Direktoren der Berufsbildungszentren können
+Weiterbildungskurse, die für das Lehrpersonal organisiert werden, für
+obligatorisch erklären.
 
 3
 
 Berufsbildung – R
 
+Art. 10
+
 420.11
+
+f) Ausbildungsgänge – Bedingungen (Art. 14 BBiG)
+
+1
+
+Der Besuch einer vom Staat angebotenen Grundbildung kann an
+Bedingungen geknüpft werden, die nach der Zulassung der lernenden
+Person aufgestellt werden, um den reibungslosen Verlauf des
+Ausbildungsgangs zu gewährleisten.
+2 Das Amt legt diese Bedingungen von Fall zu Fall und je nach der
+Situation und den Bedürfnissen der lernenden Person in einer Weisung fest.
+Art. 11
+
+g) Betreuung der Lernenden (Art. 14 Bst. c BBiG)
+
+1 Die Berufsbildungszentren sorgen für eine ausreichende Betreuung der
+
+Personen, die bei ihrer Ausbildung auf Schwierigkeiten stossen.
+Eine ausreichende Betreuung beinhaltet alle nötigen und geeigneten
+Massnahmen, die es gemäss Artikel 1 Abs. 3 einer grösstmöglichen Zahl
+von Personen erlauben, ihre Ausbildung abzuschliessen.
 
 2
 
-Das Amt leitet diese Vorschläge mit seiner Stellungnahme an die
-Kantonale Kommission weiter.
-Art. 11
-b) Konstituierung
-1
-Die Kantonale Kommission ernennt die Mitglieder der
-Lehraufsichtskommissionen. Sie berücksichtigt dabei die Anzahl Lehrlinge
-im betreffenden Beruf.
-2 Sie achtet darauf, dass die Arbeitgeber- und Arbeitnehmerverbände
-paritätisch vertreten sind.
-3 Die Lehraufsichtskommissionen konstituieren sich selber, indem sie ihren
-Präsidenten, Vizepräsidenten, Sekretär und Kassier bezeichnen.
 Art. 12
-c) Änderung
-Jeder Wechsel in einer Lehraufsichtskommission muss sogleich dem Amt
-gemeldet werden, das die Kantonale Kommission informiert.
+
+Konferenz der Direktorinnen und Direktoren (Art. 15 und 16
+BBiG)
+a) Organisation
+1 Das Präsidium und das Vizepräsidium der Konferenz der Direktorinnen
+und Direktoren der Berufsbildungszentren (die Konferenz) werden von
+ihren Mitgliedern bezeichnet.
+2 Die Präsidentin oder der Präsident der Konferenz übermittelt dem Amt
+das Protokoll jeder Sitzung zur Information.
+3 Die Konferenz verfügt über ein Sekretariat.
 Art. 13
 
-d) Rücktritt
+b) Harmonisierung
 
-1 Das Mitglied einer Lehraufsichtskommission, das den betreffenden Beruf
+1 Die Berufsbildungszentren treffen Massnahmen, um die in Artikel 1 Abs.
 
-seit einem Jahr nicht mehr ausübt, muss seinen Rücktritt einreichen.
-2 Die Kantonale Kommission kann in Ausnahmefällen von dieser Regel
-abweichen.
-Art. 14
-e) Administrative Zuordnung
-Die Lehraufsichtskommissionen sind administrativ dem Amt angegliedert.
-Art. 15
-Lehrlingsbesuche
-1 Die Lehraufsichtskommissionen besuchen die Lehrlinge und erstellen
-zuhanden des Amtes auf den dafür vorgesehenen Formularen ein Protokoll.
-2 Die Lehrlingsbesuche können sowohl am Arbeitsplatz als auch während
-der Einführungskurse stattfinden. Für Besuche während der
-Einführungskurse ist jedoch die Gegenwart des Lehrmeisters notwendig.
-Art. 16
-Rechnung
-Am Ende jedes Jahres, spätestens jedoch am 31. März des folgenden
-Jahres, werden die Rechnungen der Lehraufsichtskommissionen dem Amt
-zur Genehmigung vorgelegt.
+1 vorgesehenen Weisungen anzuwenden. Die Massnahmen werden vom
+Amt genehmigt.
+2 Die Konferenz sorgt dafür, dass diese Massnahmen harmonisiert und von
+allen Berufsbildungszentren angewendet werden.
+3
+Die Berufsbildungszentren verfügen über einen gemeinsamen
+Informatikdienst.
 
 4
 
@@ -176,42 +212,52 @@ Berufsbildung – R
 
 420.11
 
-Art. 17
-Schwierigkeiten im Verlauf der Lehre
-1 Treten im Verlaufe der Lehre Schwierigkeiten auf, so fordert das Amt die
-Vertragsparteien auf, die Schwierigkeiten gemeinsam zu beheben.
-2 Kommt keine Einigung zustande, so ruft das Amt die Vertragsparteien
-zur Behebung in Gegenwart eines Vertreters der Lehraufsichtskommission
-des betreffenden Berufes, wenn nötig der Berufsschullehrer und des
-Instruktors des Einführungskurses, zusammen.
-III. Bewilligung zur Lehrlingsausbildung
-(Art. 12 Bst. a EGBB)
-Art. 18
-Bewilligungsgesuch
-1 Das Bewilligungsgesuch für die Lehrlingsausbildung muss dem Amt auf
-dem dafür vorgesehenen Formular eingereicht werden.
-2 Der Gesuchsteller muss ihm die Dokumente beilegen, die seine
-beruflichen Fähigkeiten bezeugen.
-Art. 19
-Stellungnahme der Lehraufsichtskommission
-1 Das Bewilligungsgesuch wird der Lehraufsichtskommission des
-betreffenden Berufs zur Stellungnahme unterbreitet.
-2 Diese prüft, ob der Gesuchsteller über das Personal und die
-Einrichtungen verfügt, die für die Lehrlingsausbildung notwendig sind.
-3 Ihre Stellungnahme wird auf dem Gesuchsformular aufgeführt.
-4 Ist die Stellungnahme negativ, muss sie begründet sein.
-Art. 20
-Entscheid
-Das Amt entscheidet über die Erteilung der Ausbildungsbewilligung.
-2. ABSCHNITT
-Einführungskurse
-(Art. 13 und 14 EGBB)
-Art. 21
-Räumlichkeiten und Einrichtungen
+2. KAPITEL
+Bildung im Allgemeinen
+Art. 14
+Pflichten der Lernenden (Art. 19 BBiG)
+1 Im Umgang mit anderen Lernenden wie auch mit allen Verantwortlichen
+und Partnern der Berufsbildung müssen sich die Lernenden respektvoll,
+höflich und solidarisch verhalten.
+2 Die Lernenden sind verpflichtet, die im Rahmen der Ausbildung
+aufgestellten Reglemente, Weisungen und anderen Richtlinien zu beachten.
+3 Stossen die Lernenden im Verlauf der Ausbildung auf Schwierigkeiten,
+müssen sie die zuständigen Instanzen unverzüglich informieren.
+Art. 15
+
+Finanzierung der Kosten und des Unterrichtsmaterials
+
 1
-Soweit möglich stellt die Vereinigung des Kantonalen
-Berufsbildungszentrums die Räumlichkeiten für die Einführungskurse
-unentgeltlich zur Verfügung.
+
+Die Kursgebühren nach Artikel 65 müssen die effektiven
+Ausbildungskosten wie etwa für Fotokopien, Schulagenden, die Beiträge an
+die Kosten des Schulmaterials und die Sporttage decken.
+2 Grundsätzlich liefern die Berufsbildungszentren das benötigte Material
+und die Kursunterlagen über einen Materialdienst.
+3 Die Kosten für diese Unterlagen, das didaktische Material und die
+Lehrmittel gehen zu Lasten der Lernenden. Die Bestimmungen des
+Lehrvertrags bleiben vorbehalten.
+3. KAPITEL
+Berufliche Grundbildung
+Art. 16
+Vorbereitung (Art. 22 BBiG)
+Das Amt sorgt dafür, dass die Entscheidungen des Staatsrats über
+Massnahmen zur Vorbereitung auf die berufliche Grundbildung ausgeführt
+werden.
+2 Es ist dafür zuständig, den Aufbau des Kursangebots sowie die
+Festlegung des Inhalts und der Anforderungen der Vorbereitungskurse mit
+den übrigen Akteuren zu koordinieren.
+1
+
+Art. 17
+
+Finanzhilfe (Art. 23 Abs. 3 BBiG)
+
+1 Anbietern der Bildung in beruflicher Praxis, die einen Lehrvertrag mit
+
+einer Person abschliessen, die mit grösseren Schwierigkeiten konfrontiert
+oder behindert ist, kann eine direkte Finanzhilfe von 2000 Franken je
+vollständigen Bildungszyklus gewährt werden.
 
 5
 
@@ -219,189 +265,231 @@ Berufsbildung – R
 
 420.11
 
-2
+2 Der Betrag wird den Anbietern der Bildung in beruflicher Praxis am Ende
 
-Die Berufsverbände sind gehalten, die notwendigen festen und
-beweglichen Einrichtungen anzuschaffen.
-3 Entstehen grosse Ausgaben daraus, so verlangen die Berufsverbände den
-Beitrag der Stiftung zur Förderung der Berufsbildung (Art. 32 Abs. 3
-EGBB).
-3. ABSCHNITT
-Beruflicher Unterricht
-(Art. 15–20 EGBB)
-Art. 22
-Organisation
-1 Der berufliche Unterricht wird an folgenden Berufsschulen erteilt:
-a) Gewerbliche und Industrielle Berufsschule Freiburg;
-b) Kaufmännische Berufsschule Freiburg;
-c) Gewerbliche und Kaufmännische Berufsschule Bulle;
-d) Berufsschule Murten.
-2 Die Lehrwerkstätten sind Gegenstand eines besonderen Reglements.
-Art. 23
-Anstellung
-Die Direktoren der Berufsschulen werden auf Antrag des Amtes
-angestellt.
-2 Die hauptamtlichen Berufsschullehrer werden auf Vorschlag des
-Berufsschuldirektors und Stellungnahme des Amtes angestellt.
-3 Die nebenamtlichen Berufsschullehrer werden vom Direktor der
-Berufsschule im Einverständnis mit dem Amt angestellt.
+des Bildungszyklus ausgezahlt.
+3 Wird der Bildungszyklus nicht abgeschlossen so erhält der Anbieter der
+
+Bildung in beruflicher Praxis den Anteil des Betrags, der der absolvierten
+Ausbildungsdauer entspricht.
+4 Das Amt kann die Finanzhilfe entziehen, wenn der Anbieter der Bildung
+in beruflicher Praxis die Vereinbarung, die er mit der lernenden Person und
+dem Amt abgeschlossen hat, nicht einhält.
+5 Die Finanzhilfe kann auch in Form einer psychologisch-pädagogischen
+Unterstützung im Unternehmen gewährt werden.
+Art. 18
+
+Informationsaustausch (Art. 24 BBiG)
+
+1 Die lernende Person, der Anbieter der Bildung in beruflicher Praxis und
+
+die übrigen in der Ausbildung und Betreuung aktiven Personen tauschen
+alle nötigen Informationen über den Verlauf der Ausbildung aus.
+2 Diese Informationen beziehen sich insbesondere auf ungenügende
+schulische Leistungen, unpassendes Verhalten oder häufige Abwesenheit
+der lernenden Person.
+3 Vor einem Informationsaustausch wird die lernende Person angehört. Ihre
+Meinung zu diesem Informationsaustausch gilt als Stellungnahme.
+Art. 19
+
+Bildungsbewilligung (Art. 25 BBiG)
+a) Gesuch
+1 Das Gesuch für eine Bildungsbewilligung muss dem Amt auf dem dafür
+vorgesehenen Formular eingereicht werden.
+2 Die Gesuchstellerinnen und -steller legen dem Formular alle vom Amt
+verlangten Unterlagen bei.
+Art. 20
+
+b) Stellungnahme der Lehraufsichtskommission (Art. 25 Abs. 1
+BBiG)
 1
+Die
+Bewilligungsgesuche
+werden
+der
+betreffenden
+Lehraufsichtskommission zur Stellungnahme unterbreitet.
+2 Diese prüft das Dossier und kontrolliert, ob die Gesuchstellerin oder der
+Gesuchsteller über die Einrichtungen und das Personal verfügt, die gemäss
+den Bildungsverordnungen notwendig sind.
+3 Sie gibt ihre Stellungnahme umgehend ab und trägt sie auf dem
+Gesuchsformular ein.
+4 Negative Stellungnahmen müssen begründet werden.
 
-Art. 24
-Konferenz der Berufsschuldirektoren
-1 Die Direktoren der Berufsschulen bilden eine Konferenz.
-2
-Die Konferenz dient der gegenseitigen Information der
-Berufsschuldirektoren und der Koordination ihrer Tätigkeit.
-3 Der Präsident lässt dem Amt jeweils ein Protokoll der Sitzungen zur
-Information zukommen.
-Art. 25
-Richtlinien
-Die Direktoren der Berufsschulen informieren das Amt über die
-Richtlinien, die sie für die Lehrer und Lehrlinge erlassen.
 6
 
 Berufsbildung – R
 
+Art. 21
+
 420.11
 
-Art. 26
-Fortbildungskurse
-Das Amt kann die Fortbildungskurse, die für die Lehrer organisiert
-werden, auf Vorschlag der Konferenz der Berufsschuldirektoren für
-obligatorisch erklären.
-Art. 27
-Schuljahr
-Das Amt setzt den Beginn und das Ende des Schuljahres sowie die Zahl
-der
-Unterrichtswochen
-auf
-Vorschlag
-der
-Konferenz
-der
-Berufsschuldirektoren fest.
-Art. 28
-Interkantonale Kurse
-1 Muss ein Lehrling interkantonale Berufsklassen besuchen, erstattet ihm
-das Amt die zusätzlich daraus entstehenden Reisekosten zurück.
-2 Handelt es sich um Blockkurse, so werden die tatsächlichen zusätzlichen
-Kosten nach Abzug der Verpflegungskosten, die nach den Normen der
-AHV- und Steuerbehörden berechnet werden, zurückbezahlt.
-3 Das Amt ist ermächtigt, den zurückerstattenden Betrag der Reisekosten,
-einschliesslich derjenigen für Blockkurse, je nach dem im Voranschlag des
-Kantons für das entsprechende Schuljahr vorgesehenen Betrag, der Zahl
-der betroffenen Lehrtöchter und Lehrlinge und der Distanz zum Ort, an
-dem der interkantonale Kurs stattfindet, zu reduzieren.
-Art. 29
-Dispens vom beruflichen Unterricht
-1 Das Amt ist für die teilweise oder vollständige Dispensierung eines
-Lehrlings vom beruflichen Unterricht zuständig.
-2 Das Amt berücksichtigt insbesondere die bisherige Ausbildung des
-Lehrlings.
-3 Das Amt kann zuvor die betreffende Lehraufsichtskommission und die
-entsprechende Berufsschule konsultieren.
-Art. 30
+c) Erteilung (Art. 25 BBiG)
 
-Disziplinarmassnahmen
-a) Kompetenzen
-1. Lehrer
-Der Lehrer kann folgende Disziplinarmassnahmen verhängen:
-a) Verwarnung;
-b) Bemerkung im Aufgabenheft;
-c) Meldung an die Schuldirektion.
+1 Wird eine provisorische Bewilligung erteilt, so legt das Amt die Frist und
 
+die Mindestvoraussetzungen fest, die das Unternehmen erfüllen muss, um
+eine definitive Bewilligung zu erhalten.
+2 Rechtfertigen es die Umstände, so kann das Amt die Geltungsdauer einer
+provisorischen Bewilligung verlängern.
+3 Das Amt kann eine ausserordentliche, namentliche, bedingte und
+befristete Bewilligung erteilen, insbesondere um einer Person zu
+ermöglichen, ihre Ausbildung zu beenden.
+Art. 22
+
+d) Entzug (Art. 26 BBiG)
+
+1 Erfährt das Amt, dass eine oder mehrere Bewilligungsvoraussetzungen
+
+nicht erfüllt sind, kann es:
+a) die Lage zusammen mit der betreffenden Lehraufsichtskommission
+einschätzen;
+b) das Unternehmen mit der Bildungsbewilligung über die festgestellten
+Verstösse informieren und ihm eine Frist setzen, diese zu beheben;
+c) das Unternehmen verwarnen, wenn es die Anweisungen nicht innerhalb
+der gesetzten Frist befolgt;
+d) je nach Art der festgestellten Verstösse geeignete Massnahmen treffen,
+namentlich die Anstellung einer neuen lernenden Person verbieten und
+die Bildungsbewilligung vorübergehend aufheben;
+e) nach Anhören der Parteien und auf Stellungnahme der
+Berufsbildungskommission die Bildungsbewilligung entziehen.
+2 Liegt nachweislich ein schwerwiegender Verstoss vor, so kann das Amt
+die Bildungsbewilligung entziehen, ohne zuvor eine der in Absatz 1
+erwähnten Massnahmen zu treffen.
+3 Wird ein Strafverfahren infolge eines Tatbestands eröffnet, der auf einem
+schwerwiegenden Verstoss beruhen könnte, so kann das Amt die
+Bildungsbewilligung bis zum Ende des Strafverfahrens aufheben.
+4 Hat das Amt eine Bildungsbewilligung entzogen, so prüft es zusammen
+mit der zuständigen Lehraufsichtskommission die zu treffenden
+Massnahmen, damit die lernende Person ihre Ausbildung zu Ende führen
+kann, insbesondere indem nach einer neuen Lehrstelle gesucht wird.
+Art. 23
+
+Lehrvertrag (Art. 28 BBiG)
+a) Form
+1 Der Lehrvertrag muss auf den offiziellen Formularen des Bundes, die das
+Amt abgibt, abgeschlossen werden.
 7
 
 Berufsbildung – R
 
 420.11
 
-Art. 31
-2. Schuldirektion
-1 Die betreffende Schuldirektion ist zuständig für die Verhängung
-folgender Strafen:
-a) Busse von fünf bis hundert Franken im Fall von unentschuldigter
-Verspätung oder unentschuldigtem Fernbleiben von den Kursen;
-b) Verweis;
-c) schriftliche Mitteilung an die Vertragsparteien;
-d) Ausschluss vom Unterricht bis zu drei Wochen mit schriftlicher
-Mitteilung nach Buchstabe c.
-2 Sie setzt das Amt davon in Kenntnis.
-Art. 32
-3. Amt
-1 Das Amt kann folgende Disziplinarmassnahmen verhängen:
-a) Ausschlussdrohung;
-b) Ausschluss durch Widerruf der Genehmigung des Lehrvertrages.
-2 Ausser in schwerwiegenden Fällen kann der Ausschluss nicht verhängt
-werden, wenn zuvor keine Ausschlussdrohung ausgesprochen worden war.
-Art. 33
-b) Festlegung der Massnahme
-Die Massnahme wird unter Berücksichtigung der durch den Lehrling
-begangenen Fehler, der Umstände und der Auswirkungen auf die
-Schulordnung festgelegt.
-2 Die Höhe der in Artikel 31 Abs. 1 Bst. a vorgesehenen Busse wird
-namentlich unter Berücksichtigung der Dauer des Fernbleibens und
-eventueller Rückfälle festgesetzt.
+2 Unter Vorbehalt anderslautender Bestimmungen wird der Lehrvertrag in
+
+drei Exemplaren ausgestellt; ein Exemplar wird beim Amt hinterlegt.
+Bei Streitigkeiten über den Inhalt des Lehrvertrags ist das beim Amt
+hinterlegte Exemplar verbindlich.
+
+3
+
+Art. 24
+
+b) Genehmigung
+
+1 Sind die gesetzlichen Bedingungen erfüllt, so genehmigt das Amt den
+
+Vertrag gestützt auf die innert kurzer Frist erteilte Stellungnahme der
+betreffenden Lehraufsichtskommission.
+2 Negative Stellungnahmen müssen begründet werden.
+3 Kann der Vertrag nicht genehmigt werden, so sendet ihn das Amt an den
+Anbieter der Bildung in beruflicher Praxis zurück, damit er die nötigen
+Änderungen und Ergänzungen vornimmt.
+4
+Vom genehmigten Lehrvertrag wird jeder Vertragspartei und
+gegebenenfalls der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter
+ein Exemplar zugestellt.
+Art. 25
+
+c) Vertragsänderung
+
+1 Der Anbieter der Bildung in beruflicher Praxis und die lernende Person
+
+oder ihre gesetzliche Vertreterin oder ihr gesetzlicher Vertreter sind
+verpflichtet, das Amt unverzüglich über jede wesentliche Vertragsänderung
+zu informieren.
+2 Als wesentliche Änderungen gelten namentlich Änderungen, die die
+Bezeichnung des Unternehmens oder die Adresse des Anbieters der
+Bildung in beruflicher Praxis, der lernenden Person oder ihrer gesetzlichen
+Vertreterin oder ihres gesetzlichen Vertreters betreffen.
+Art. 26
+Lehrvertrag in Vollzeitschulen
+Die Bestimmungen des Bundesrechts gelten sinngemäss für die
+Lehrverträge im Rahmen einer Ausbildung in einer Lehrwerkstätte oder
+Schule mit Praktikum.
+2 Die Probezeit kann vor ihrem Ablauf um bis sechs Monate,
+beziehungsweise bis zur Erlangung der Semesternoten verlängert werden.
 1
 
-Art. 34
-c) Verfahren
-1 Die Disziplinarbehörde nimmt die Fakten auf und führt das
-Beweisverfahren durch; sie gibt dem Lehrling die Möglichkeit, dazu
-Stellung zu nehmen, und hört gegebenenfalls den gesetzlichen Vertreter
-und den Lehrmeister an.
-2 Die Disziplinarmassnahme wird begründet und schriftlich mitgeteilt.
-Art. 35
-Massnahmen bei ungenügenden Leistungen
-1 Sind die Leistungen des Lehrlings in der Berufsschule ungenügend, so
-teilt die Schule dies dem Amt mit.
-2 Das Gleiche gilt, wenn die Leistungen des Lehrlings nicht besser werden.
+Art. 27
+
+Ausbildung der Berufsbildnerinnen und Berufsbildner (Art. 30
+BBiG)
+1 Die Berufsbildnerinnen und Berufsbildner müssen mindestens 90 % der
+Ausbildungskurse besuchen, damit ihnen der entsprechende Ausweis
+ausgestellt werden kann.
+
 8
 
 Berufsbildung – R
 
 420.11
 
-3 In diesem Fall ergreift das Amt die notwendigen Massnahmen.
+2 Das Amt kann auf Antrag gestützt auf das Bundesrecht eine Kursdispens
 
-Art. 36
+erteilen.
+Die Kosten für das didaktische Material gehen zu Lasten der
+Berufsbildnerinnen und Berufsbildner oder gegebenenfalls ihrer
+Arbeitgeber.
 
-Schulärztlicher Dienst
-a) Organisation
-1 Die kostenlose ärztliche Untersuchung, die in Artikel 23 der Verordnung
-über die Berufsbildung vorgesehen ist, wird von den im Kanton
-praktizierenden Ärzten oder den bestehenden paramedizinischen Diensten
-durchgeführt.
-2 Das Amt übergibt dem Lehrling, der diese Untersuchung wünscht, ein
-Formular.
-Art. 37
-b) Aufgaben
-1 Bei der in Artikel 36 erwähnten ärztlichen Untersuchung prüft der Arzt,
-ob die körperliche Verfassung des Lehrlings die Ausübung des gewählten
-Berufs erlaubt.
-2 Die Fälle von Kontraindikationen werden dem Kantonsarzt mitgeteilt, der
-das Amt im Rahmen des Arztgeheimnisses davon in Kenntnis setzt.
-Art. 38
-c) Kosten
-Die Kosten für die in Artikel 36 vorgesehenen ärztlichen Untersuchungen
-gehen zu Lasten des Amtes.
-4. ABSCHNITT
-Prüfungen
-(Art. 21–24 EGBB)
-Art. 39
+3
 
-Zwischenprüfungen
-a) Gegenstand
-1 Die für alle Lehrlinge obligatorischen Zwischenprüfungen betreffen die
-allgemeinbildenden Fächer.
-2 Das Amt kann beschliessen, dass in gewissen Berufen die
-Zwischenprüfung sich auch auf die Berufskenntnisse und die praktischen
-Arbeiten bezieht.
-3 Für die Berufe, die Einführungskurse organisieren, kann das Amt
-beschliessen, den Teil der Zwischenprüfung, der sich auf die praktische
-Arbeit bezieht, durch eine Kontrolle des Lehrlings zu ersetzen. Diese
-Kontrolle findet im Rahmen dieser Kurse statt.
+Art. 28
+
+Dispens vom Unterricht
+
+1 Das Amt kann eine lernende Person vom beruflichen Unterricht und/oder
+
+vom Qualifikationsverfahren teilweise oder vollständig dispensieren.
+2 Das Amt berücksichtigt insbesondere die erbrachten Bildungsleistungen
+
+im Sinne des Bundesrechts.
+Es kann vorab die betroffene Berufsfachschule oder die betroffenen
+Kommissionen anhören.
+
+3
+
+Art. 29
+
+Disziplinarmassnahmen gegenüber Lernenden (Art. 33 BBiG)
+a) Befugnisse der Lehrpersonen
+Die Lehrpersonen können folgende Disziplinarmassnahmen verhängen:
+a) Verwarnung;
+b) schriftlicher Verweis;
+c) Meldung an die Schuldirektion.
+Art. 30
+
+b) Befugnisse der Schuldirektion
+
+1 Zu Beginn der Ausbildung sorgt die Direktion der Berufsfachschule dafür,
+
+dass die Lernenden über die Disziplinarmassnahmen, die verhängt werden
+können, informiert werden.
+2 Die betreffende Schuldirektion kann folgende Disziplinarmassnahmen
+verhängen:
+a) Busse von 20 bis 200 Franken im Fall von unentschuldigter Verspätung
+der lernenden Person oder unentschuldigtem Fernbleiben vom
+Unterricht;
+b) schriftliche Mitteilung an die Vertragsparteien und gegebenenfalls an
+die gesetzliche Vertreterin oder den gesetzlichen Vertreter;
+c) Ausschluss vom Unterricht bis zu drei Wochen mit schriftlicher
+Mitteilung nach Buchstabe b.
+3 Sie setzt das Amt in jedem Fall davon in Kenntnis.
+Art. 31
+
+c) Befugnisse des Amts
+
+1 Das Amt kann folgende Disziplinarmassnahmen verhängen:
 
 9
 
@@ -409,125 +497,163 @@ Berufsbildung – R
 
 420.11
 
-Art. 40
-b) Massnahmen bei ungenügenden Leistungen
-1 Zeigen die Zwischenprüfungen, dass der Ausbildungsstand des Lehrlings
-ungenügend ist, schlägt das Amt den Vertragsparteien folgende
-Massnahmen vor:
-a) Wiederholung des Schuljahres durch den Lehrling mit entsprechender
-Verlängerung des Lehrvertrages;
-b) Auflösung des Lehrvertrages;
-c) berufliche Neuorientierung des Lehrlings.
-2 Weisen die Vertragsparteien die vorgeschlagenen Massnahmen zurück
-oder nehmen sie nicht in der festgesetzten Frist dazu Stellung, so wird der
-Lehrvertrag durch Widerruf der Genehmigung aufgelöst.
-Art. 41
+a) Ausschlussdrohung;
+b) Ausschluss durch Widerruf der Genehmigung des Lehrvertrags.
+2 Ausser in schwerwiegenden Fällen kann der Ausschluss nur verhängt
+werden, wenn zuvor eine Ausschlussdrohung ausgesprochen worden ist.
+Art. 32
 
-Lehrabschlussprüfungen
-a) Anmeldung der Lehrlinge
-1 Die Lehrmeister müssen ihre Lehrlinge auf den vom Amt abgegebenen
-offiziellen Formularen für die Lehrabschlussprüfungen einschreiben.
-2 Das Einschreibeformular muss vom Lehrmeister und vom Lehrling
-unterzeichnet sein.
+d) Festlegung der Massnahme
 
-Art. 42
-b) Anmeldung anderer Kandidaten
-1 Personen ohne Berufsbildung im Sinne des Bundesgesetzes und die
-Absolventen privater Berufsschulen müssen ein Gesuch um Zulassung zu
-den Lehrabschlussprüfungen auf den offiziellen vom Amt abgegebenen
-Formularen einreichen.
-2 Das Zulassungsgesuch muss dem Amt bis zum 1. September des
-vorangehenden Jahres der Prüfungssession eingereicht werden.
-3 Dem Gesuch müssen ein Identitätsnachweis und die Arbeitszeugnisse
-beigelegt werden, die die Tätigkeit des Kandidaten im betreffenden Beruf
-belegen.
-4
-Das Amt prüft, ob das Gesuch den Anforderungen der
-Bundesgesetzgebung entspricht.
-Art. 43
-c) Prüfungssession
-Das Amt organisiert eine einzige Lehrabschlussprüfungssession im Jahr.
+1
+
+Die Massnahme wird unter Berücksichtigung der durch die lernende
+Person begangenen Fehler, der Umstände, namentlich eines
+Wiederholungsfalls, und der Auswirkungen auf die Schulordnung
+festgelegt.
+2 Die Höhe der Busse nach Artikel 30 Abs. 2 Bst. a wird namentlich unter
+Berücksichtigung der Dauer des Fernbleibens und allfälliger
+Wiederholungsfälle festgesetzt.
+Art. 33
+
+e) Verfahren
+
+1
+
+Bei Disziplinarmassnahmen nach den Artikeln 30 und 31 nimmt die
+Disziplinarbehörde die Fakten auf und führt das Beweisverfahren durch; sie
+gibt der lernenden Person die Möglichkeit, dazu Stellung zu nehmen, und
+hört gegebenenfalls die gesetzliche Vertreterin oder den gesetzlichen
+Vertreter und den Anbieter der Bildung in beruflicher Praxis an.
+2 Die Disziplinarmassnahmen der Schuldirektion und des Amts werden
+unter Angabe der Gründe und der Rechtsmittel schriftlich mitgeteilt.
+3 Die Disziplinarmassnahmen der Schuldirektion können innerhalb von
+zehn Tagen ab Eröffnung mit Einsprache an die Schuldirektion angefochten
+werden.
+4 Die übrigen Disziplinarmassnahmen können nach dem üblichen
+Verfahren angefochten werden.
+Art. 34
+f) Kantonaler Fonds für die berufliche Grundbildung
+Das Amt verwaltet einen kantonalen Fonds für die berufliche
+Grundbildung, der hauptsächlich durch die Einnahmen aus Bussen gespeist
+wird, die von den Lernenden bezahlt werden.
+2 Grundsätzlich werden die Mittel dieses Fonds gemäss den Weisungen des
+Amts für die Lernenden eingesetzt, insbesondere für kulturelle Ausflüge,
+Studienreisen und zur Unterstützung von wenig bemittelten Lernenden.
+3 Die Finanzverwaltung übt die Aufsicht über den Fonds aus.
+1
 
 10
 
 Berufsbildung – R
 
+Art. 35
+
 420.11
 
-Art. 44
-Prüfungsexperten
-1 Das Amt bezeichnet die Experten für die Zwischenprüfungen und
-Lehrabschlussprüfungen auf Vorschlag der Lehraufsichtskommissionen
-und der Berufsschulen.
-2 Die Entschädigung der Experten wird durch die Direktion festgelegt.
-Art. 45
-Gebühr
-Die Direktion ist ermächtigt, die Prüfungsgebühr festzusetzen, die dem
-Amt von denjenigen Kandidaten entrichtet werden muss, die die
-Lehrabschlussprüfung wiederholen und nicht mehr im Genuss eines
-Lehrvertrages sind, sowie von den Personen nach Artikel 42 dieses
-Reglements.
-ABSCHNITT 5
-Berufsmaturität
-(Art. 24a–24g EGBB)
-Art. 45a
+Schulmediation (Art. 34 BBiG)
 
-Zulassung der Kandidaten
+1
+
+Die Konferenz führt für jede Berufsfachschule, Lehrwerkstätte und
+Schule mit Praktikum einen Mediationsdienst ein, koordiniert und verwaltet
+ihn und ist für ihn verantwortlich.
+2 Das Reglement der Mediationsdienste wird vom Amt auf Antrag der
+Konferenz genehmigt.
+Art. 36
+
+Prävention (Art. 35 BBiG)
+
+1 Jede Berufsfachschule, Lehrwerkstätte und Schule mit Praktikum trifft in
+
+Übereinstimmung mit der Gesetzgebung Massnahmen zur Verhütung von
+Berufsunfällen.
+2 Die Schulen, die über Labors, Werkstätten oder andere Räumlichkeiten
+für die praktische Ausbildung verfügen, führen ein System zur
+Unfallverhütung ein und stellen sicher, dass die Vorschriften über die
+Sicherheit am Arbeitsplatz eingehalten werden.
+3 Die Berufsfachschulen können obligatorische Kurse zur Verhütung von
+Berufsunfällen organisieren.
+4 Diese Kurse werden in der Regel während dem obligatorischen Unterricht
+erteilt, können aber aus organisatorischen Gründen ausnahmsweise auch
+ausserhalb dieser Zeiten stattfinden.
+Art. 37
+
+Reisekostenentschädigung (Art. 39 BBiG)
 a) Grundsatz
-1 Nach den Bestimmungen des Bundesrechts wird in eine BerufsmaturitätsKlasse nur aufgenommen, wer eine Prüfung über den Unterrichtsstoff der
-allgemeinen Abteilungen der Orientierungsschulen besteht.
-2 Wer zur Handelsmittelschule zugelassen werden möchte, muss ausserdem
-an der Orientierungsschule mindestens ein Jahr Englisch besucht haben
-oder entsprechende Englischkenntnisse nachweisen können.
-Art. 45b b) Befreiung von der Prüfung
-1 Wer die Anforderungen für die Aufnahme in ein Freiburger Gymnasium
-erfüllt, kann aufgrund des Schuldossiers von der Prüfung befreit werden.
-2 Die Inhaber eines eidgenössischen Fähigkeitszeugnisses können
-prüfungsfrei zum Vollzeitunterricht zugelassen werden. Die Schulen legen
-mit Genehmigung des Amtes die geeigneten Auswahl- und
-Beförderungskriterien fest, um den Ausbildungserfolg zu gewährleisten.
-3 In Absprache mit den Schulen kann das Amt Kandidaten mit
-entsprechender Vorbildung von der Prüfung oder von einem Teil der
-Ausbildung befreien.
+1 Anspruch auf Reisekostenentschädigung haben Lernende, die über einen
+Lehrvertrag verfügen und unabhängig von ihrem Willen den
+obligatorischen Unterricht ausserhalb des Kantons besuchen müssen.
+Davon ausgenommen sind Lernende, die unter besonderen Bedingungen zu
+einem Qualifikationsverfahren zugelassen werden.
+2 Die Entschädigung wird in Form von Jahrespauschalen ausgezahlt, deren
+Betrag vom Amt abhängig vom Unterrichtsort festgelegt wird.
+3 Das Amt stellt eine geografische Karte mit mehreren Zonen auf, für die
+entsprechend der Entfernung des Unterrichtsorts vom Kanton Freiburg
+unterschiedliche Pauschalbeträge festgelegt werden.
+4
+Lernende ohne Lehrvertrag haben keinen Anspruch auf
+Reisekostenentschädigung, ausser sie besuchen:
+a) eine Ausbildung in einer Schule mit Praktikum;
+b) eine Vollzeitausbildung in einer Lehrwerkstätte;
+c) eine Ausbildung zur Erlangung der eidgenössischen Berufsmaturität.
 
 11
 
 Berufsbildung – R
 
+Art. 38
+
 420.11
 
-Art. 45c Schlussprüfung
-1 Die Schlussprüfung wird in den betreffenden Schulen durchgeführt.
-2 Die Prüfungsthemen werden durch die vom Amt eingesetzten
-Fachkommissionen vorbereitet.
-Art. 45d Aufsichtskommission
-1 Die Aufsichtskommission der Berufsmaturität tritt auf Einberufung des
-Präsidenten zusammen.
-2 Sie ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
-3 Sie entscheidet mit absolutem Mehr der Stimmen; Stimmenthaltungen
-werden nicht gezählt. Der Präsident stimmt mit. Bei Stimmengleichheit
-entscheidet seine Stimme.
-4 Die Beratungen werden in einem Protokoll festgehalten.
-5 Im Bedarfsfall kann die Kommission einen oder mehrere Experten
-beiziehen.
-Art. 45e Arbeitsgruppe
-1 Die Mitglieder der in Artikel 24f Abs. 4 des Gesetzes erwähnten
-Arbeitsgruppe werden durch die Aufsichtskommission ernannt. Die
-Arbeitsgruppe übernimmt auf dem Gebiet der Berufsmaturität
-Informations-, Koordinations- und Organisationsaufgaben.
-2 Der Arbeitsgruppe gehören namentlich an ein Vertreter des Amtes, die
-Direktoren der Schulen, die auf die Berufsmaturität vorbereiten, sowie die
-von den entsprechenden Direktionen vorgeschlagenen Vertreter der
-Orientierungsschulen, der übrigen betroffenen Schulen und der
-Berufsberatung.
-3 Sie legt ihre Organisation und ihre Arbeitsweise selber fest.
-KAPITEL III
-Anlehre
-(Art. 25–27 EGBB)
-Art. 46
-Anwendbare Bestimmungen
-Die Artikel 22–38 des vorliegenden Reglements sind auf die Anlehre
-anwendbar.
+b) Entschädigungsantrag
+
+1
+
+Die Entschädigung wird auf Vorlegen des vollständig ausgefüllten
+offiziellen Antragsformulars ausgezahlt.
+2 Das Formular muss dem Amt jedes Jahr vor dem 15. November oder am
+ersten Arbeitstag nach diesem Datum vorgelegt werden.
+3 Wird die Frist nicht eingehalten, so fällt der Entschädigungsanspruch
+dahin.
+Art. 39
+
+Überbetriebliche Kurse
+a) Organisation (Art. 4 und 41 BBiG)
+Das Amt stellt zuhanden der Direktion die Leistungsverträge auf, die mit
+Dritten abgeschlossen werden sollen.
+Art. 40
+
+b) Kursbesuch (Art. 42 BBiG)
+
+1
+
+Die Lernenden, die gestützt auf interkantonale Vereinbarungen den
+obligatorischen Unterricht ausserhalb des Kantons besuchen, müssen die
+überbetrieblichen Kurse besuchen, die im Kanton Freiburg angeboten
+werden.
+2 Die Berufsfachschulen und Organisationen der Arbeitswelt sorgen dafür,
+dass die überbetrieblichen Kurse und ihre Planung mit den Kursen im
+Rahmen des obligatorischen Unterrichts koordiniert werden.
+Art. 41
+
+Schwierigkeiten im Verlaufe eines Bildungszyklus (Art. 44
+BBiG)
+1 Treten im Verlaufe eines Bildungszyklus Schwierigkeiten auf, so werden
+die Vertragsparteien aufgefordert, die Schwierigkeiten gemeinsam zu
+beheben und das Amt sofort zu informieren, falls die Fortsetzung der
+Ausbildung gefährdet ist.
+2 Abhängig von der Art der Schwierigkeiten ziehen die Vertragsparteien die
+betroffenen Partner oder Verantwortlichen der Berufsbildung bei.
+3 Kommt keine Einigung zustande, so wird ein Treffen zwischen den
+Vertragsparteien organisiert, an dem eine Vertreterin oder ein Vertreter der
+Lehraufsichtskommission des betreffenden Berufsfelds und wenn nötig
+weitere Partner oder Verantwortliche der Berufsbildung teilnehmen.
+Art. 42
+
+Lehraufsichtskommissionen (Art. 32 und 45 ff BBiG)
+a) Grundsatz
+1 Die Lehraufsichtskommissionen sind dem Amt administrativ zugewiesen.
 
 12
 
@@ -535,86 +661,126 @@ Berufsbildung – R
 
 420.11
 
-Art. 47
-Einschreibung
-1 Personen, die eine Anlehre machen wollen, müssen beim Amt auf den
-dafür vorgesehenen Formularen darum nachsuchen.
-2 Das Gesuch muss vom Kandidaten, seinem gesetzlichen Vertreter und
-vom Unternehmen, das ihn ausbildet, unterzeichnet sein.
-3 Es muss bis spätestens 31. Mai für das darauffolgende Schuljahr
-eingereicht werden.
-Art. 48
-Vertrag
-1 Die Vertragsparteien schliessen den Anlehrvertrag auf den vom Amt
-abgegebenen Formularen ab.
-2 Unter Vorbehalt gegenteiliger Bestimmungen muss der Anlehrvertrag in
-drei Exemplaren ausgestellt werden; ein Exemplar wird beim Amt
-hinterlegt.
-3 Bei Streitigkeiten über die Auslegung des Anlehrvertrags ist das beim
-Amt hinterlegte Exemplar verbindlich.
-Art. 49
-Ausbildungsprogramm
-Das ausbildende Unternehmen erstellt ein Ausbildungsprogramm, das die
-persönliche Eignung des Kandidaten und seine Kenntnisse berücksichtigt.
-Art. 50
-Genehmigung
-1 Der Anlehrvertrag und das Ausbildungsprogramm werden dem Amt zur
-Genehmigung eingereicht.
-2 Die Direktion setzt den Gebührentarif für die Genehmigung der
-Anlehrverträge fest.
-Art. 51
-Aufsicht
-1 Das Amt achtet auf eine gute Abwicklung der Ausbildung.
 2
-Es
-kontrolliert
-unter
-anderem
-die
-Einhaltung
-Ausbildungsprogrammes.
 
-des
+Das Amt legt die Befugnisse der Lehraufsichtskommissionen in
+Weisungen fest, die namentlich die Beaufsichtigung der überbetrieblichen
+Kurse, jedoch nicht die finanziellen Aspekte regeln.
+3
+Analog zu den Lehraufsichtskommissionen können für die
+Berufsbildungszentren Schulkommissionen errichtet werden, die durch ein
+Schulreglement geregelt werden.
+Art. 43
 
-Art. 52
-Ausweis
-Der offizielle Anlehr-Ausweis wird vom Amt ausgestellt.
+b) Einsetzung
 
+1
+
+Die Berufsbildungskommission ernennt die Mitglieder der
+Lehraufsichtskommissionen. Sie berücksichtigt dabei die Anzahl Lernende
+im betreffenden Berufsfeld.
+2 Die Mitglieder der Lehraufsichtskommissionen werden für ein Jahr
+ernannt. Ihr Mandat wird stillschweigend je um ein weiteres Jahr erneuert,
+sofern die Auflösung nicht vorher angekündigt wird.
+3 Die Lehraufsichtskommissionen konstituieren sich selber, indem sie ihre
+Präsidentin oder ihren Präsidenten, ihre Vizepräsidentin oder ihren
+Vizepräsidenten, ihre Sekretärin oder ihren Sekretär und ihre Kassierin
+oder ihren Kassier bezeichnen.
+Art. 44
+
+c) Änderung
+
+Jeder Funktionswechsel in einer Lehraufsichtskommission muss sogleich
+dem Amt gemeldet werden, das die Berufsbildungskommission informiert.
+Art. 45
+
+d) Zeitliche Begrenzung der Mitgliedschaft
+
+1
+
+Mitglieder einer Lehraufsichtskommission, die seit zwei Jahren nicht
+mehr im betreffenden Berufsfeld arbeiten, scheiden aus der Kommission
+aus.
+2 Die Berufsbildungskommission kann in Ausnahmefällen Abweichungen
+von dieser Regel bewilligen.
+Art. 46
+
+e) Sorgfalt
+
+1 Die Lehraufsichtskommissionen behandeln die Dossiers objektiv und mit
+
+Sorgfalt und berücksichtigen gleichermassen die Interessen der lernenden
+Person und des Lehrbetriebs.
+2 Sie geben ihre Stellungnahme innert kurzer Frist an die Organe ab, die sie
+darum gebeten haben.
+Art. 47
+
+f) Entschädigung
+
+1 Die Lehraufsichtskommissionen erheben für ihre Mitglieder und für ihren
+
+Betrieb eine Pauschalentschädigung aufgrund der Anzahl abgegebener
+Stellungnahmen über Bildungsbewilligungen und Lehrverträge.
 13
 
 Berufsbildung – R
 
 420.11
 
-KAPITEL IV
-Berufliche Weiterbildung
-(Art. 28 und 29 EGBB)
-Art. 53
-Organisation
-Mit dem Einverständnis des Amtes können Weiterbildungskurse auch von
-privaten Organisatoren durchgeführt werden, die in Artikel 28 EGBB nicht
-erwähnt sind.
-KAPITEL V
-Finanzierung
-1. ABSCHNITT
-Berufsschulen
-(Art. 30–33 EGBB)
-Art. 54
-Umfang der Ausgaben
-Ausgaben der Vereinigung des Kantonalen Berufsbildungszentrums im
-Sinne von Artikel 30 Abs. 1 EGBB sind ebenfalls:
-a) die vom Staat nicht übernommenen Betriebskosten, unter anderem
-diejenigen, die mit den für die Berufsbildung bestimmten Gebäuden
-und Einrichtungen in Zusammenhang stehen;
-b) die Entlöhnung des von der Vereinigung des Kantonalen
-Berufsbildungszentrums angestellten Personals;
-c) die Zinsen und Abschreibungen der Darlehen;
-d) die Amortisation der Räumlichkeiten und Installationen, die für die
-Berufsbildung bestimmt sind;
-e) die wichtigen vorhersehbaren Investitionen.
-Art. 55
-Einzug der Beiträge der Gemeinden und Arbeitgeber
-Das Amt zieht die Beiträge der Gemeinden und Arbeitgeber ein.
+2 Die Entschädigung wird auf die Mitglieder anhand der Leistung und der
+
+Spesen aufgeteilt.
+Art. 48
+
+g) Rechnung
+
+Am Ende jedes Jahres, spätestens jedoch am 31. März des folgenden
+Jahres, legen die Lehraufsichtskommissionen dem Amt die genehmigten
+Rechnungen zur Kontrolle vor.
+4. KAPITEL
+Qualifikationsverfahren, Ausweise und Titel
+Art. 49
+
+Organisation (Art. 51 BBiG)
+
+1 Das Amt ist für die Organisation der Qualifikationsverfahren zuständig.
+
+Zu diesem Zweck:
+a) legt es den Zeitpunkt der Qualifikationsverfahren fest, sofern dieser
+nicht auf nationaler Ebene festgelegt wird;
+b) entscheidet es über Massnahmen zur Erleichterung oder Begleitung;
+c) entscheidet es über die Resultate der Qualifikationsverfahren und teilt
+sie den betroffenen Personen mit.
+2 Das Amt organisiert einmal im Jahr ein Qualifikationsverfahren und ist
+befugt zu entscheiden, ob Qualifikationsverfahren zusätzlich organisiert
+oder nachgeholt werden müssen.
+Art. 50
+Teilprüfungen (Art. 51 BBiG)
+Gilt
+die
+Note
+einer
+Teilprüfung
+im
+Rahmen
+eines
+Qualifikationsverfahrens als Fallnote und ist sie ungenügend, so muss sie
+der lernenden Person bekanntgegeben werden; die oder der Lernende kann
+die Note mit einer Einsprache anfechten.
+2 Handelt es sich nicht um eine Fallnote, so wird sie zur Information
+mitgeteilt und kann erst mit einer Einsprache angefochten werden, wenn
+das Gesamtresultat des Qualifikationsverfahrens bekanntgegeben wird.
+3 Falls die Teilprüfung keine Fallnote beinhaltet, kann sie nicht vor
+Bekanntgabe des Gesamtresultats des Qualifikationsverfahrens wiederholt
+werden.
+1
+
+Art. 51
+
+Anmeldung (Art. 51 BBiG)
+a) Lernende mit einem Lehrvertrag
+1 Die Anbieter der Bildung in beruflicher Praxis müssen die Lernenden, mit
+denen sie einen Lehrvertrag abgeschlossen haben, auf den vom Amt
 
 14
 
@@ -622,40 +788,168 @@ Berufsbildung – R
 
 420.11
 
-2. ABSCHNITT
-Subventionen
-(Art. 36 EGBB)
-Art. 56
-1 Die Subventionsgesuche müssen zusammen mit einem Voranschlag bis
-spätestens 31. März für das darauffolgende Schuljahr beim Amt
-eingereicht werden.
-2 Sie müssen den Weisungen des Bundesamtes für Berufsbildung und
-Technologie entsprechen.
-KAPITEL VI
-Einsprachen
-(Art. 39 Abs. 1 EGBB)
-Art. 57
-Fälle
-1 Durch Einsprache beim Amt sind anfechtbar:
-a) innert zehn Tagen: die Entscheide der Direktion einer Schule, welche
-die Stellung eines Lehrlings beeinträchtigen oder beeinträchtigen
-können;
-b) innert zehn Tagen: die Entscheide über die Ergebnisse der Zwischenund der Lehrabschlussprüfungen sowie der Berufsmaturität;
-c) innert dreissig Tagen: die Jahresabrechnung der Kosten, die jede
-Gemeinde und die Arbeitgeber zu tragen haben;
-d) innert dreissig Tagen: die Entscheide der Lehraufsichtskommissionen.
-2 Ist ein Entscheid, der die Stellung eines Lehrlings beeinträchtigt oder
-beeinträchtigen kann, von einem Lehrer getroffen worden, so ist er durch
-eine vorgängige Einsprache bei der Schuldirektion anfechtbar; die Frist
-beträgt zehn Tage.
-Art. 58
-Verfahren
-1 Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine
-kurze Begründung und die Begehren.
-2 Die Behörde fordert die Betroffenen auf, unverzüglich zur Einsprache
-Stellung zu nehmen.
+abgegebenen offiziellen Formularen zu den Qualifikationsverfahren
+anmelden.
+2 Das Anmeldeformular muss vom Anbieter der Bildung in beruflicher
+Praxis und von der lernenden Person unterzeichnet werden.
+3 Das Amt legt die Anmeldefrist fest.
+Art. 52
+
+b) Andere Kandidatinnen und Kandidaten
+
+1
+
+Die Lernenden ohne Lehrvertrag, einschliesslich derjenigen, die das
+Qualifikationsverfahren wiederholen, und die Personen ohne Berufsbildung
+im Sinne des Bundesrechts müssen auf den vom Amt abgegebenen
+offiziellen Formularen ein Gesuch um Zulassung zu den
+Qualifikationsverfahren einreichen.
+2 Das Zulassungsgesuch muss dem Amt bis zum 1. September, der der
+Prüfungssession vorangeht, eingereicht werden. Vom Amt gewährte
+Ausnahmen bleiben vorbehalten.
+3 Dem Gesuch müssen ein Identitätsausweis und gegebenenfalls die
+Arbeitszeugnisse, die die Tätigkeit der Kandidatin oder des Kandidaten im
+betreffenden Berufsfeld belegen, und die Bilanz der Kompetenzen gestützt
+auf die entsprechenden Bildungsverordnungen beigelegt werden.
+4 Das Amt prüft, ob das Gesuch den Anforderungen des Bundesrechts
+entspricht, und wenn die lernende Person zugelassen wird, erteilt es ihr eine
+Frist für die Anmeldung zum Qualifikationsverfahren und für die
+Bezahlung der Gebühr.
+Art. 53
+
+Zwischenprüfungen (Art. 55 BBiG)
+a) Gegenstand
+1 Obligatorische Zwischenprüfungen werden im Verlauf des zweiten
+Semesters im ersten Jahr des Bildungszyklus von den Berufsfachschulen,
+Lehrwerkstätten und Schulen mit Praktikum organisiert.
+2 Die Zwischenprüfungen werden grundsätzlich in den allgemeinbildenden
+und berufskundlichen Fächern durchgeführt.
+3 Das Amt kann in gewissen Berufen auch für die praktische Arbeit eine
+Zwischenprüfung vorschreiben.
+4 Bei Berufen, in denen überbetriebliche Kurse organisiert werden, kann die
+betreffende Schule beschliessen, den Teil der Zwischenprüfungen, der sich
+auf die praktische Arbeit bezieht, durch eine Evaluation im Rahmen dieser
+Kurse zu ersetzen.
 
 15
+
+Berufsbildung – R
+
+Art. 54
+
+420.11
+
+b) Massnahmen bei ungenügenden Resultaten
+
+1 Zeigen die Zwischenprüfungen, dass der Ausbildungsstand der lernenden
+
+Person ungenügend ist oder sie zu wenig Fortschritte macht, so schlägt die
+betreffende Schule nach Anhören der Vertragsparteien diesen und
+insbesondere der lernenden Person folgende Massnahmen vor:
+a) provisorische und bedingte Promotion;
+b) Wiederholung des Schuljahrs mit Verlängerung des Lehrvertrags;
+c) Änderung des Ausbildungstyps;
+d) berufliche Neuorientierung;
+e) Auflösung des Lehrvertrags.
+2 Die Vertragsparteien entscheiden über die vorgeschlagenen Massnahmen
+und informieren das Amt umgehend.
+3 Weisen die Vertragsparteien die vorgeschlagenen Massnahmen zurück
+oder nehmen sie nicht innerhalb der gesetzten Frist dazu Stellung, so kann
+das Amt den Lehrvertrag durch Widerruf der Genehmigung auflösen.
+Art. 55
+Expertinnen und Experten (Art. 51 BBiG)
+Das Amt bezeichnet die Expertinnen und Experten für die
+Qualifikationsverfahren auf Vorschlag der Berufsverbände, der
+Qualifikationskommissionen, der Lehraufsichtskommissionen und der
+Berufsfachschulen.
+2 Die Expertinnen und Experten erhalten eine Entschädigung.
+1
+
+Art. 56
+
+Qualifikationskommissionen (Art. 52 BBiG)
+
+1
+
+Die Mitglieder der Kommissionen werden unter den Expertinnen und
+Experten bezeichnet.
+2 Jede Kommission bezeichnet ihr Präsidium und ihr Vizepräsidium.
+3 Die Präsidentin oder der Präsident ist Chefexpertin oder Chefexperte im
+betreffenden Berufsfeld, die Vizepräsidentin oder der Vizepräsident
+übernimmt die Stellvertretung.
+4
+Das Amt erlässt Weisungen über die Organisation der
+Qualifikationskommissionen.
+Art. 57
+
+Anerkennung von Bildungsleistungen (Art. 57 BBiG)
+
+1
+
+Die Anerkennung von Bildungsleistungen und insbesondere das
+Verfahren richten sich nach den Empfehlungen des Bundes.
+2 Das Amt sorgt dafür, dass im Einvernehmen mit den Organisationen der
+Arbeitswelt und den Kantonen ein ergänzendes Bildungsangebot mit
+16
+
+Berufsbildung – R
+
+420.11
+
+Qualifikationsverfahren aufgestellt wird, das sich auf die Bilanzen der
+Kompetenzen
+abstützt,
+die
+anhand
+der
+Anforderungen
+der
+Bundesverordnungen aufgestellt werden.
+3 Gegebenenfalls koordiniert es das ergänzende Bildungsangebot und die
+Qualifikationsverfahren mit den Kantonen.
+Art. 58
+Betrug (Art. 51 BBiG)
+Wird im Rahmen eines Qualifikationsverfahrens ein Betrug oder ein
+Plagiat festgestellt, so verfasst die Aufsichtsperson oder die mit der
+Prüfungskorrektur beauftragte Person über den Vorfall zuhanden der
+betreffenden Qualifikationskommission einen schriftlichen Bericht.
+2 Auf Antrag dieser Kommission kann das Amt die Prüfungsarbeit der
+Person als ungültig erklären und ihr die Note 1 erteilen.
+1
+
+Art. 59
+Angaben auf den Abschlussurkunden (Art. 61 BBiG)
+Die Elemente und Rubriken, die in den nationalen Standardunterlagen
+erwähnt sind, werden auf den ausgestellten Abschlussurkunden aufgeführt.
+2 Mit Ausnahme der Daten des Lehrbetriebs werden diese Elemente und
+Rubriken auch auf den Notenausweisen angegeben.
+1
+
+5. KAPITEL
+Finanzierung
+Art. 60
+
+Pauschalbeiträge (Art. 71 BBiG)
+a) Anbieter von überbetrieblichen Kursen
+1 Die Finanzierung der überbetrieblichen Kurse kann die Höchstbeträge
+gemäss den interkantonalen Vereinbarungen nicht überschreiten.
+2 Die Zahl der subventionierten überbetrieblichen Kurstage kann die Zahl
+der in den Bildungsverordnungen des Bundes festgelegten Kurstage nicht
+überschreiten.
+Art. 61
+
+b) Andere Leistungsanbieter
+
+1 Die zur Finanzierung der Berufsbildung ausgezahlten Pauschalen können
+
+die Höchstbeträge gemäss den interkantonalen Vereinbarungen nicht
+überschreiten.
+2 Liegen keine interkantonalen Vereinbarungen oder Vorgaben des Bundes
+vor, werden die Pauschalen so festgelegt, dass sie höchstens 60 % der Kosten
+decken. In begründeten Fällen können die Pauschalen ausnahmsweise bis zu
+80 % der Kosten decken.
+
+17
 
 Berufsbildung – R
 
@@ -663,34 +957,81 @@ Berufsbildung – R
 
 3
 
-Der Einspracheentscheid wird schriftlich mitgeteilt. Er wird kurz
-begründet.
-Art. 59–61
-...
-KAPITEL VII
-Übergangs- und Schlussbestimmungen
+Die Projekte können grundsätzlich während höchstens vier Jahren
+unterstützt werden. In begründeten Fällen ist jedoch eine Verlängerung
+möglich.
 Art. 62
-Aufhebung
-Es werden aufgehoben:
-a) der Beschluss vom 21. September 1965 betreffend die Verteilung der
-Kosten der Berufsschulen;
-b) das Ausführungsreglement vom 19. Dezember 1972 zum kantonalen
-Gesetz vom 4. Februar 1969 zur Ausführung des Bundesgesetzes über
-die Berufsbildung;
-c) der Beschluss vom 31. Oktober 1978 betreffend den Beitrag der
-Gemeinden und der Arbeitgeberschaft an den beruflichen Unterricht;
-d) der Beschluss vom 16. Februar 1987 betreffend die Übertragung der
-Kompetenz zur Festsetzung der Gebühren für Lehrverträge.
-Art. 62a
-...
 
-Übergangsmassnahmen
-
+Kostenanteil zu Lasten der Gemeinden (Art. 66 Abs. 1 Bst. b
+und c BBiG)
+1 Die Berechnung des von der Gemeinde geschuldeten Betrags erfolgt
+proportional zur Dauer:
+a) des Wohnsitzes der lernenden Person und
+b) der Bildung im Lehrbetrieb auf dem Gemeindegebiet.
+2 Als Lehrortsgemeinde gilt die Gemeinde, in der sich der Lehrbetrieb oder
+im Falle eines Lehrbetriebsverbunds der Leitbetrieb befindet.
 Art. 63
-Inkrafttreten
-1 Dieses Reglement tritt am 1. September 1988 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-16
+Arbeitgeberbeitrag (Art. 68 BBiG)
+
+Der Arbeitgeberbeitrag beläuft sich auf 0,4 ‰ der für die Familienzulagen
+verbindlichen Lohnsummen.
+Art. 64
+
+Inkasso (Art. 70 Bst. c BBiG)
+
+Das Amt zieht die Beiträge der Gemeinden und Arbeitgeber jährlich ein.
+Art. 65
+Gebühren, Schulgelder, Bussen und Entschädigungen
+Die Höhe der Gebühren, Schulgelder und Bussen sowie der gewährten
+Entschädigungen wird in einer Verordnung des Staatsrats festgelegt.
+6. KAPITEL
+Schlussbestimmungen
+Art. 66
+Disziplinarverfahren
+Das bisherige Recht bleibt für Disziplinarverfahren gültig, die bei
+Inkrafttreten dieses Reglements hängig sind, es sei denn, die neuen
+Bestimmungen fallen für die direkt betroffenen Personen günstiger aus.
+Art. 67
+
+Aufhebung bisherigen Rechts
+
+Aufgehoben werden:
+a) das
+Ausführungsreglement
+vom
+23.
+August
+1988
+zum
+Einführungsgesetz zum Bundesgesetz über die Berufsbildung (SGF
+420.11);
+b) das Reglement vom 10. Dezember 1996 über die Abschlussprüfungen
+für die Berufsmaturität an Berufsschulen und Lehrwerkstätten (SGF
+420.13);
+18
+
+Berufsbildung – R
+
+420.11
+
+c) der Beschluss vom 11. November 1992 über die Gebühren für die
+offiziellen Formulare des Amtes für Berufsbildung (SGF 420.16);
+d) der Beschluss vom 23. August 1988 über den Beitrag der Arbeitgeber
+an die Berufsbildung (SGF 420.17).
+Art. 68
+
+Änderung bisherigen Rechts
+
+Das Reglement vom 6. Juli 2004 des WeiterbildungsInformatikzentrums (WIZR) (SGF 423.31) wird wie folgt geändert:
+…
+Art. 69
+
+und
+
+Inkrafttreten
+
+Dieses Reglement wird rückwirkend auf den 1. Januar 2010 in Kraft
+gesetzt.
+
+19
