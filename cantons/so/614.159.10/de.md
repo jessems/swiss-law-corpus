@@ -3,340 +3,217 @@ jurisdiction: "SO"
 number: "614.159.10"
 title: "Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/77509/de"
+version: "2010-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/3517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15551"
-format: "pdf"
+format: "lexwork"
 ---
 
 614.159.10
-Steuerverordnung Nr. 10 über Bezug,
-Fälligkeit und Verzinsung der Hauptund Nebensteuern
-RRB vom 5. Juli 1994 (Stand 1. Januar 2008)
+
+Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern
+
+Vom 05.07.1994 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 118 Absatz 2, 177 bis 179, 183 und 264 Absatz 2 des Geset1 2
-zes über die Staats- und Gemeindesteuern vom 1. Dezember 1985 ) )
+
+gestützt auf §§ 118 Absatz 2, 177 bis 179, 183 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]\*
+
 beschliesst:
 
-I. Bezug
-3
+# 1. Bezug
 
-§ 1. ... )
-4
+###### § 1\* …
 
-§ 2. ) 2. Bezugs- und Rückerstattungsminima
-Steuern und Zinsen einer Steuerperiode, Verrechnungssteuern eingeschlossen, die insgesamt weniger als 20 Franken betragen, werden nicht
-erhoben, Beträge unter 20 Franken nicht zurückerstattet.
-bis 5
+###### § 2\* 2. Bezugs- und Rückerstattungsminima
 
-§ 2 . ) 3. Mahngebühr
-Nicht fristgerecht bezahlte Steuern und Bussen werden gemahnt. Für jede
-Mahnung mit Zustellnachweis wird eine Mahngebühr von 50 Franken
-erhoben.
+<sup>1</sup> Steuern und Zinsen einer Steuerperiode, Verrechnungssteuern eingeschlossen, die insgesamt weniger als 20 Franken betragen, werden nicht erhoben, Beträge unter 20 Franken nicht zurückerstattet.
 
-II. Fälligkeit
-§ 3.
+###### § 2<sup>bis</sup>\* 3. Mahngebühr
 
-1. Direkte Staatssteuern
-6
-a) Verfalltag und Fälligkeitstermine )
-1
-Die direkten Staatssteuern der natürlichen Personen verfallen am 31. Juli
-der Steuerperiode, jene der juristischen Personen sieben Monate nach
-7
-Beginn der Steuerperiode (Verfalltag). )
-2
-Vorbehalten sind die besonderen Fälligkeitstermine nach § 177 Absätze
-3–5 des Gesetzes.
-________________
-1
+<sup>1</sup> Nicht fristgerecht bezahlte Steuern und Bussen werden gemahnt. Für jede Mahnung mit Zustellnachweis wird eine Mahngebühr von 50 Franken erhoben.
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
+# 2. Fälligkeit
 
-BGS 614.11.
-Ingress Fassung vom 29. Oktober 2007.
-§ 1 aufgehoben am 29. Oktober 2007.
-§ 2 Fassung vom 4. Juli 2000.
-bis
-§ 2 Fassung vom 29. Oktober 2007.
-Marginalie Fassung vom 4. Jui 2000.
-§ 3 Absatz 1 Fassung vom 4. Juli 2000.
+###### § 3 1. Direkte Staatssteuern a) Verfalltag und Fälligkeitstermine\*
 
-1
+<sup>1</sup> Die direkten Staatssteuern der natürlichen Personen verfallen am 31. Juli der Steuerperiode, jene der juristischen Personen sieben Monate nach Beginn der Steuerperiode (Verfalltag).\*
 
-614.159.10
-3
+<sup>2</sup> Vorbehalten sind die besonderen Fälligkeitstermine nach § 177 Absätze 3-5 des Gesetzes.
 
-Steuerbeträge, die nach dem Verfalltag in Rechnung gestellt werden,
-werden mit der Zustellung der provisorischen oder definitiven Rechnung
-1
-zur Zahlung fällig. )
-2
+<sup>3</sup> Steuerbeträge, die nach dem Verfalltag in Rechnung gestellt werden, werden mit der Zustellung der provisorischen oder definitiven Rechnung zur Zahlung fällig.\*
 
-§ 4. ) b) Vorbezug und Abrechnung
-1
-Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung
-oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche
-Personen erhalten die Vorbezugsrechnung bis Ende April der Steuerperiode, bei Zuzug im Verlaufe der Steuerperiode innert vier Monaten seit
-Zuzug. Juristischen Personen wird die Vorbezugsrechnung zwei Monate
-vor dem Verfalltag zugestellt. Vorbezüge unter 300 Franken werden nicht
-in Rechnung gestellt.
-2
-Die Steuerpflichtigen erhalten Gelegenheit, den Vorbezug auf einmal
-oder in drei Raten zu bezahlen.
-3
-Die Abrechnung erfolgt nach der Veranlagung.
-4
-Bezahlte Vorbezüge von Personen, die im Verlaufe der Steuerperiode
-geheiratet haben, werden an die vom Ehepaar geschuldete Steuer angerechnet.
-3
+###### § 4\* b) Vorbezug und Abrechnung
 
-§ 5. ) c) Verrechnungssteuer
-Die Verrechnungssteuer wird bei der Abrechnung angerechnet oder zurückerstattet.
-§ 6.
-2. Nebensteuern
-1
-Die Handänderungssteuer, die Nachlasstaxe, die Erbschafts- und Schenkungssteuer werden mit der Zustellung der Veranlagungsverfügung oder
-der provisorischen Rechnung fällig.
-2
-Vorbehalten sind die besonderen Fälligkeitstermine nach §§ 215 Absatz 2
-und 243 Absätze 1, 2 und 4 des Gesetzes.
+<sup>1</sup> Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche Personen erhalten die Vorbezugsrechnung bis Ende April der Steuerperiode, bei Zuzug im Verlaufe der Steuerperiode innert vier Monaten seit Zuzug. Juristischen Personen wird die Vorbezugsrechnung zwei Monate vor dem Verfalltag zugestellt. Vorbezüge unter 300 Franken werden nicht in Rechnung gestellt.
 
-III. Verzinsung
-§ 7.
+<sup>2</sup> Die Steuerpflichtigen erhalten Gelegenheit, den Vorbezug auf einmal oder in drei Raten zu bezahlen.
 
-1. Vergütungszins
-a) Grundsatz
-1
-Ein Vergütungszins wird gewährt
-a) auf Steuerbeträgen, die aufgrund einer Vorbezugsrechnung vor dem
-4
-Verfalltag entrichtet werden; )
-b) auf Guthaben der Steuerpflichtigen, wenn diese Forderungen auf freiwillige Vorauszahlungen zurückzuführen sind.
-2
-5
-... )
-3
-Der Vergütungszins ist steuerfrei.
+<sup>3</sup> Die Abrechnung erfolgt nach der Veranlagung.
 
-________________
-1
+<sup>4</sup> Bezahlte Vorbezüge von Personen, die im Verlaufe der Steuerperiode geheiratet haben, werden an die vom Ehepaar geschuldete Steuer angerechnet.
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+###### § 5\* c) Verrechnungssteuer
 
-2
+<sup>1</sup> Die Verrechnungssteuer wird bei der Abrechnung angerechnet oder zurückerstattet.
 
-§ 3 Absatz 3 Fassung vom 4. Juli 2000.
-§ 4 Fassung vom 4. Juli 2000.
-§ 5 Fassung vom 4. Juli 2000.
-§ 7 Absatz 1 lit. a) Fassung vom 4. Juli 2000.
-§ 7 Absatz 2 aufgehoben am 4. Juli 2000.
+###### § 6 2. Nebensteuern
 
-614.159.10
-§ 8.
-b) Berechnung
-Der Vergütungszins wird vom Tage des Zahlungseinganges bis zum Ver1
-falltag berechnet. )
-2
-Bei Rückerstattungen aufgrund freiwilliger Zahlungen (§ 7 Absatz 1 lit. b)
-wird der Vergütungszins vom Tage des Zahlungseingangs bis zum Tage der
-Auszahlung berechnet. Als Auszahlungstag gilt das Valutadatum, an dem
-die Rückerstattung dem Staat belastet wird.
-3
-Werden freiwillig bezahlte Beträge innert 30 Tagen nach dem Zahlungseingang zurückerstattet, wird kein Zins vergütet.
-1
+<sup>1</sup> Die Handänderungssteuer, die Nachlasstaxe, die Erbschafts- und Schenkungssteuer werden mit der Zustellung der Veranlagungsverfügung oder der provisorischen Rechnung fällig.
 
-§ 9.
-c) Zinssatz
-1
-Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für gewöhnliche Spareinlagen im Oktober des Vorjahres ab, den die Schweizerische Nationalbank im Statistischen Monats2
-heft publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung. )
-2
-Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im
-betreffenden Jahr zu verzinsenden Steuern.
-§ 10. d) Fälligkeit und Verjährung
-1
-Der Vergütungszins wird mit der Abrechnung, im Falle von Rückerstattungen mit der Auszahlung fällig.
-2
-Er ist in erster Linie mit allfälligen Verzugszinsen und offenen Steuerbeträgen zu verrechnen, in zweiter Linie auszuzahlen.
-3
-Der Anspruch auf Vergütungszins erlischt 2 Jahre nach der Abrechnung
-beziehungsweise nach der Rückerstattung der zuviel bezahlten Steuer.
-3
+<sup>2</sup> Vorbehalten sind die besonderen Fälligkeitstermine nach §§ 215 Absatz 2 und 243 Absätze 1, 2 und 4 des Gesetzes.
 
-§ 11. ) 2. Verzugszins
-a) Grundsatz
-Wird der Steuerbetrag nicht bis zum Verfalltag oder innert 30 Tagen seit
-der Zustellung der Rechnung entrichtet (§ 179 Absätze 2 und 3 des Gesetzes), wird ein Verzugszins erhoben.
-4
+# 3. Verzinsung
 
-§ 12. ) b) Berechnung
-Der Verzugszins wird vom Tage nach dem Verfalltag oder nach dem
-Ablauf der Zahlungsfrist bis zum Tage des Zahlungseinganges berechnet.
-2
-Für Nachsteuern beginnt die Zinspflicht am Tage nach dem Verfalltag der
-betreffenden Steuerperiode.
-1
+###### § 7 1. Vergütungszins a) Grundsatz
 
-§ 13. c) Zinssatz
-1
-Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für 1. Hypotheken (Althypotheken) im Oktober des
-Vorjahres ab, den die Schweizerische Nationalbank im Statistischen Monatsheft publiziert, und berücksichtigt die voraussichtliche Zins5
-entwicklung. )
-________________
-1
+<sup>1</sup> Ein Vergütungszins wird gewährt
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+- a)\* auf Steuerbeträgen, die aufgrund einer Vorbezugsrechnung vor dem Verfalltag entrichtet werden;
+- b) auf Guthaben der Steuerpflichtigen, wenn diese Forderungen auf freiwillige Vorauszahlungen zurückzuführen sind.
 
-§ 8 Absatz 1 Fassung vom 4. Juli 2000.
-§ 9 Absatz 1 Fassung vom 29. November 2005.
-§ 11 Fassung vom 4. Juli 2000.
-§ 12 Fassung vom 4. Juli 2000.
-§ 13 Absatz 1 Fassung vom 29. November 2005.
+<sup>2</sup> …\*
 
-3
+<sup>3</sup> Der Vergütungszins ist steuerfrei.
 
-614.159.10
-2
+###### § 8 b) Berechnung
 
-Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im
-betreffenden Jahr zu verzinsenden direkten Staatssteuern. Der zu Beginn
-eines Betreibungsverfahrens geltende Zinssatz bleibt jedoch bis zu dessen
-Abschluss anwendbar.
-3
-Für die Nebensteuern ist der im Zeitpunkt der Fälligkeit geltende Zinssatz
-bis zur vollständigen Tilgung der Steuerschuld anwendbar.
-§ 14. d) Fälligkeit und Verjährung
-1
-Der Verzugszins wird mit der Abrechnung, spätestens jedoch nach der
-vollständigen Bezahlung der Steuer, oder bei Anhebung der Betreibung
-erhoben.
-2
-Er wird mit der Rechnungsstellung oder mit der Anhebung der Betreibung fällig.
-3
-Das Recht, den Verzugszins zu erheben, erlischt 2 Jahre nach Eingang der
-Schlusszahlung.
-§ 15.
+<sup>1</sup> Der Vergütungszins wird vom Tage des Zahlungseinganges bis zum Verfalltag berechnet.\*
 
-3. Rückerstattungszins
-a) Grundsatz
-1
-Auf zuviel bezahlten Steuerbeträgen, die aufgrund einer provisorischen
-oder definitiven Rechnung entrichtet wurden, wird ein Rückerstattungszins gewährt.
-2
-1
-... )
-2
+<sup>2</sup> Bei Rückerstattungen aufgrund freiwilliger Zahlungen (§ 7 Absatz 1 lit. b) wird der Vergütungszins vom Tage des Zahlungseingangs bis zum Tage der Auszahlung berechnet. Als Auszahlungstag gilt das Valutadatum, an dem die Rückerstattung dem Staat belastet wird.
 
-§ 16. ) b) Berechnung
-Der Rückerstattungszins wird vom Tage des Zahlungseinganges, frühestens
-jedoch vom Tag nach dem Verfalltag, bis zum Tage der Auszahlung berechnet. Als Auszahlungstag gilt das Valutadatum, an dem die Rückerstattung dem Staat belastet wird.
-§ 17. c) Zinssatz
-Der Zinssatz für Rückerstattungen entspricht dem Verzugszinssatz (§ 13
-3
-Abs. 1). )
-2
-Dieser Zinssatz gilt während eines Kalenderjahres für alle im betreffenden Jahr zu verzinsenden Staatssteuer-Guthaben.
-3
-Bei der Rückerstattung von Nebensteuern ist der im Zeitpunkt der Fälligkeit geltende Zinssatz für die ganze Zinsperiode anwendbar.
-1
+<sup>3</sup> Werden freiwillig bezahlte Beträge innert 30 Tagen nach dem Zahlungseingang zurückerstattet, wird kein Zins vergütet.
 
-§ 18. d) Fälligkeit und Verjährung
-1
-Der Rückerstattungszins wird mit der Rückzahlung der zuviel bezahlten
-Steuer fällig.
-2
-Der Anspruch auf den Rückerstattungszins erlischt 2 Jahre nach der Rückerstattung der zuviel bezahlten Steuer.
-4
+###### § 9 c) Zinssatz
 
-§ 19. ... )
-________________
-1
+<sup>1</sup> Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für gewöhnliche Spareinlagen ab, den die Schweizerische Nationalbank im Statistischen Monatsheft vom Oktober des Vorjahres publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung.\*
 
-)
-)
-)
-4
-)
-2
-3
+<sup>2</sup> Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im betreffenden Jahr zu verzinsenden Steuern.
 
-4
+###### § 10 d) Fälligkeit und Verjährung
 
-§ 15 Absatz 2 aufgehoben am 4. Juli 2000.
-§ 16 Fassung vom 4. Juli 2000.
-§ 17 Abs. 1 Fassung vom 26. September 1995; GS 93, 663.
-§ 19 aufgehoben am 29. Oktober 2007.
+<sup>1</sup> Der Vergütungszins wird mit der Abrechnung, im Falle von Rückerstattungen mit der Auszahlung fällig.
 
-614.159.10
-IV. Schlussbestimmungen
-§ 20. Inkrafttreten und Übergangsrecht
-1
-Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung; das
-Einspruchsrecht des Kantonsrates bleibt vorbehalten. Sie ist erstmals auf
-die Steuern desjenigen Steuerjahres anwendbar, auf dessen Beginn sie in
-1
-Kraft gesetzt wird. )
-2
-Tritt diese Verordnung auf den 1. Januar 1995 in Kraft, gilt für das Steuerjahr 1995 für den Bezug der Grundstückgewinnsteuer, der Sondersteuern gemäss §§ 47 und 81 des Gesetzes sowie der Staatssteuern der juristi2
-schen Personen die Steuerverordnung Nr. 10 vom 21. April 1986 ) weiter.
-Hingegen sind die Zinssätze gemäss §§ 13 Absatz 1 und 17 Absatz 1 der
-vorliegenden Verordnung anwendbar.
-3
-Mit dem Inkrafttreten dieser Verordnung wird die Steuerverordnung
-3
-Nr. 10 vom 21. April 1986 ) aufgehoben.
+<sup>2</sup> Er ist in erster Linie mit allfälligen Verzugszinsen und offenen Steuerbeträgen zu verrechnen, in zweiter Linie auszuzahlen.
 
-________________
-1
+<sup>3</sup> Der Anspruch auf Vergütungszins erlischt 2 Jahre nach der Abrechnung beziehungsweise nach der Rückerstattung der zuviel bezahlten Steuer.
 
-)
+###### § 11\* 2. Verzugszins a) Grundsatz
 
-2
+<sup>1</sup> Wird der Steuerbetrag nicht bis zum Verfalltag oder innert 30 Tagen seit der Zustellung der Rechnung entrichtet (§ 179 Absätze 2 und 3 des Gesetzes), wird ein Verzugszins erhoben.
 
-)
-)
+###### § 12\* b) Berechnung
 
-3
+<sup>1</sup> Der Verzugszins wird vom Tage nach dem Verfalltag oder nach dem Ablauf der Zahlungsfrist bis zum Tage des Zahlungseinganges berechnet.
 
-Inkrafttreten der Änderungen vom:
-- 26. September 1995 am 1. Januar 1996;
-- 21. April 1998 am 1. August 1998;
-bis
-- 4. Juli 2000 am 1. Januar 2001, § 2 am 1. Januar 2002;
-- 23. September 2003 am 1. Januar 2004;
-- 29. November 2005 am 1. Januar 2006;
-- 29. Oktober 2007 am 1. Januar 2008.
-GS 90, 427.
-GS 90, 427 (BGS 614.159.10 ).
+<sup>2</sup> Für Nachsteuern beginnt die Zinspflicht am Tage nach dem Verfalltag der betreffenden Steuerperiode.
 
-5
+###### § 13 c) Zinssatz
+
+<sup>1</sup> Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für Hypotheken mit variabler Verzinsung ab, den die Schweizerische Nationalbank im Statistischen Monatsheft vom Oktober des Vorjahres publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung.\*
+
+<sup>2</sup> Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im betreffenden Jahr zu verzinsenden direkten Staatssteuern. Der zu Beginn eines Betreibungsverfahrens geltende Zinssatz bleibt jedoch bis zu dessen Abschluss anwendbar.
+
+<sup>3</sup> Für die Nebensteuern ist der im Zeitpunkt der Fälligkeit geltende Zinssatz bis zur vollständigen Tilgung der Steuerschuld anwendbar.
+
+###### § 14 d) Fälligkeit und Verjährung
+
+<sup>1</sup> Der Verzugszins wird mit der Abrechnung, spätestens jedoch nach der vollständigen Bezahlung der Steuer, oder bei Anhebung der Betreibung erhoben.
+
+<sup>2</sup> Er wird mit der Rechnungsstellung oder mit der Anhebung der Betreibung fällig.
+
+<sup>3</sup> Das Recht, den Verzugszins zu erheben, erlischt 2 Jahre nach Eingang der Schlusszahlung.
+
+###### § 15 3. Rückerstattungszins a) Grundsatz
+
+<sup>1</sup> Auf zuviel bezahlten Steuerbeträgen, die aufgrund einer provisorischen oder definitiven Rechnung entrichtet wurden, wird ein Rückerstattungszins gewährt.
+
+<sup>2</sup> …\*
+
+###### § 16\* b) Berechnung
+
+<sup>1</sup> Der Rückerstattungszins wird vom Tage des Zahlungseinganges, frühestens jedoch vom Tag nach dem Verfalltag, bis zum Tage der Auszahlung berechnet. Als Auszahlungstag gilt das Valutadatum, an dem die Rückerstattung dem Staat belastet wird.
+
+###### § 17 c) Zinssatz
+
+<sup>1</sup> Der Zinssatz für Rückerstattungen entspricht dem Verzugszinssatz (§ 13 Abs. 1).\*
+
+<sup>2</sup> Dieser Zinssatz gilt während eines Kalenderjahres für alle im betreffenden Jahr zu verzinsenden Staatssteuer-Guthaben.
+
+<sup>3</sup> Bei der Rückerstattung von Nebensteuern ist der im Zeitpunkt der Fälligkeit geltende Zinssatz für die ganze Zinsperiode anwendbar.
+
+###### § 18 d) Fälligkeit und Verjährung
+
+<sup>1</sup> Der Rückerstattungszins wird mit der Rückzahlung der zuviel bezahlten Steuer fällig.
+
+<sup>2</sup> Der Anspruch auf den Rückerstattungszins erlischt 2 Jahre nach der Rückerstattung der zuviel bezahlten Steuer.
+
+###### § 19\* …
+
+# 4. Schlussbestimmungen
+
+###### § 20 Inkrafttreten und Übergangsrecht
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung; das Einspruchsrecht des Kantonsrates bleibt vorbehalten. Sie ist erstmals auf die Steuern desjenigen Steuerjahres anwendbar, auf dessen Beginn sie in Kraft gesetzt wird.
+
+<sup>2</sup> Tritt diese Verordnung auf den 1. Januar 1995 in Kraft, gilt für das Steuerjahr 1995 für den Bezug der Grundstückgewinnsteuer, der Sondersteuern gemäss §§ 47 und 81 des Gesetzes sowie der Staatssteuern der juristischen Personen die Steuerverordnung Nr. 10 vom 21. April 1986[^2] weiter. Hingegen sind die Zinssätze gemäss §§ 13 Absatz 1 und 17 Absatz 1 der vorliegenden Verordnung anwendbar.
+
+<sup>3</sup> Mit dem Inkrafttreten dieser Verordnung wird die Steuerverordnung Nr. 10 vom 21. April 1986[^3] aufgehoben.
+
+GS 94, 203
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 05.07.1994 | 01.01.1995 | Erlass | Erstfassung | GS 94, 203 |
+| 26.09.1995 | 01.01.1996 | § 17 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 2 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 3 | Sachüberschrift geändert | - |
+| 04.07.2000 | 01.01.2001 | § 3 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 3 Abs. 3 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 4 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 5 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 7 Abs. 1, a) | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 7 Abs. 2 | aufgehoben | - |
+| 04.07.2000 | 01.01.2001 | § 8 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 11 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 12 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 15 Abs. 2 | aufgehoben | - |
+| 04.07.2000 | 01.01.2001 | § 16 | totalrevidiert | - |
+| 29.10.2007 | 01.01.2008 | Ingress | geändert | - |
+| 29.10.2007 | 01.01.2008 | § 1 | aufgehoben | - |
+| 29.10.2007 | 01.01.2008 | § 2<sup>bis</sup> | eingefügt | - |
+| 29.10.2007 | 01.01.2008 | § 19 | aufgehoben | - |
+| 24.08.2009 | 01.01.2010 | § 9 Abs. 1 | geändert | - |
+| 24.08.2009 | 01.01.2010 | § 13 Abs. 1 | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.07.1994 | 01.01.1995 | Erstfassung | GS 94, 203 |
+| Ingress | 29.10.2007 | 01.01.2008 | geändert | - |
+| § 1 | 29.10.2007 | 01.01.2008 | aufgehoben | - |
+| § 2 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 2<sup>bis</sup> | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 3 | 04.07.2000 | 01.01.2001 | Sachüberschrift geändert | - |
+| § 3 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 3 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 4 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 5 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 7 Abs. 1, a) | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 7 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
+| § 8 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 9 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 11 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 12 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 13 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 15 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
+| § 16 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 17 Abs. 1 | 26.09.1995 | 01.01.1996 | geändert | - |
+| § 19 | 29.10.2007 | 01.01.2008 | aufgehoben | - |
+
+[^1]: BGS 614.11.
+[^2]: GS 90, 427.
+[^3]: GS 90, 427 (BGS 614.159.10).
