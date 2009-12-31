@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20090301-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 16 juin 2006 (Etat le 1er mars 2009)
+du 16 juin 2006 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -181,9 +181,6 @@ de remplacement dans un délai de 24 heures
 6. Emolument de traitement selon l’art. 3, al. 2, lors:
 a.
 
-b.
-
-c.
 8
 
 d’indications manquantes ou insuffisantes quant
@@ -193,37 +190,48 @@ par carte de notification
 
 2.–
 
-d’annonce manquante ou d’indication manquante ou
-insuffisante quant au numéro de l’unité d’élevage,
-au numéro d’identification de l’animal, au numéro
-d’identification de la mère ou du père, à la date de
-naissance, d’arrivée ou de sortie, à la date où l’animal
-a péri ou à celle de l’abattage, par carte de notification
-
-5.–
-
-d’avertissements en raison de factures non payées
-
-20.–
-
 Mise à jour selon le ch. II des O du 14 nov. 2007 (RO 2007 6437), du 25 juin 2008,
-(RO 2008 3579) et du 14 janv. 2009, en vigueur depuis le 1er mars 2009 (RO 2009 581).
+(RO 2008 3579), du 14 janv. 2009 (RO 2009 581) et le ch. 2 de l'annexe à l’O du
+19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4255).
 
 3
 
 916.404.2
 
+Agriculture
+
+fr.
+
+b.
+
+animaux de l’espèce bovine: d’annonce manquante ou
+d’indication manquante ou insuffisante quant au numéro
+de l’unité d’élevage, au numéro d’identification de
+l’animal, au numéro d’identification de la mère ou du
+père, à la date de naissance, d’entrée ou de sortie, de mort
+ou d’abattage de l’animal ou quant au nombre d’animaux,
+5.–
+par carte de notification
+
+c.
+
+d’avertissements en raison de factures non payées
+
 7. Forfait pour la facturation, frais de port en sus selon
 le tarif postal
 
-Agriculture
-
+20.–
 1.50
 
 8. Emoluments pour les consultations non gratuites visées à l’art. 6,
 al. 2, de l’ordonnance du 23 novembre 2005 sur la BTDA9 et pour
 l’acquisition et l’utilisation des données selon l’art. 8 de
 l’ordonnance du 23 novembre 2005 sur la BDTA:
+
+9
+
+4
+
 a.
 
 pour les données de base visées à l’art. 4, al. 1, let. a, de
@@ -252,21 +260,24 @@ let. b à d, de l’ordonnance du 23 novembre 2005 sur la
 BDTA ainsi que le numéro d’identification, le sexe, la
 race et la couleur des animaux d’une exploitation ou qui y
 étaient depuis le début de l’année civile; l’émolument
-s’entend par année civile, par unité d’élevage et par destinataire des données;
+s’entend par année civile, par unité d’élevage et par
+destinataire des données;
 les demandes répétitives du même destinataire des
 données concernant la même unité d’élevage ne sont
 soumises à l’émolument que si elles sont faites durant
 2.–
 une nouvelle année civile.
 
+RS 916.404
+
+916.404.2
+
+Emoluments liés au trafic des animaux
+
+fr.
+
 9. Pour les extraits non disponibles sur Internet ou
 leur évaluation à l’attention des services officiels autorisés
-
-9
-
-4
-
-RS 916.404
 
 selon le temps
 consacré, à un
@@ -274,3 +285,11 @@ tarif horaire de
 75.–; les premiers
 500.– sont
 gratuits
+
+5
+
+916.404.2
+
+6
+
+Agriculture

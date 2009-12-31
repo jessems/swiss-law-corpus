@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20090301-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 16 giugno 2006 (Stato 1° marzo 2009)
+del 16 giugno 2006 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15b della legge del 1° luglio 19661 sulle epizoozie,
@@ -34,7 +34,8 @@ sensi del numero 9 dell’allegato;
 
 c.
 
-riscossi presso terzi per la consultazione di dati ai sensi del numero 8 dell’allegato;
+riscossi presso terzi per la consultazione di dati ai sensi del numero 8
+dell’allegato;
 
 d.4 le organizzazioni di allevamento, di produttori e di produzione con label,
 nonché i servizi d’igiene veterinaria secondo il numero 8 dell’allegato.
@@ -173,48 +174,53 @@ auricolari sostitutivi
 
 7.50
 
-5. Emolumento per ogni bovino macellato
+5. Emolumento per ogni animale macellato:
+della specie bovina
 
-5.––
+5.—
 
 6. Tassa amministrativa secondo l’articolo 3 capoverso 2 per:
+
+8
+
 a.
 
 l’indicazione mancante o lacunosa della razza, del colore,
 del sesso, del numero dell’azienda detentrice dell’animale
-2.––
 o del tipo di uscita per cartella di notifica
+2.––
 
 b.
 
-la notifica mancante o l’indicazione mancante o lacunosa
+animali della specie bovina: la notifica mancante o
+l’indicazione mancante o lacunosa
 del numero dell’azienda detentrice dell’animale,
-del numero di identificazione dell’animale,
-del numero di identificazione della madre o del padre,
+del numero d’identificazione dell’animale,
+del numero d’identificazione della madre o del padre,
 della data di nascita, d’entrata o d’uscita,
-della data del decesso o della macellazione dell’animale
-per cartella di notifica
-
-5.––
-
-i solleciti per fatture non saldate
-
-20.––
-
-c.
-8
+della data del decesso, della macellazione o
 
 Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437), del 25 giu. 2008
-(RU 2008 3579) e del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+(RU 2008 3579), del 14 gen. 2009 (RU 2009 581) e dal n. 2 dell'all. all’O del
+19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
 
 3
 
 916.404.2
+del numero totale di animali
+per cartella di notifica
+c.
+
+i solleciti per fatture non saldate
+
+Agricoltura
+
+5.—
+20.—
+fr.
 
 7. Costi forfettari per la fatturazione più le spese di spedizione
 secondo la tariffa postale
-
-Agricoltura
 
 1.50
 
