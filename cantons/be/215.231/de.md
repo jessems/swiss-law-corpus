@@ -3,36 +3,58 @@ jurisdiction: "BE"
 number: "215.231"
 title: "Verordnung betreffend die Viehverpfändung"
 lang: "de"
-version: "1912-01-01"
-source: "https://www.lexfind.ch/tolv/121213/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/242350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21924"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-215.231
-23. Dezember 1911
+Verordnung betreffend die Viehverpfändung
 
-Verordnung
-betreffend die Viehverpfändung
+vom 23.12.1911 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 885, Absatz 3 des Zivilgesetzbuches [SR 210] Artikel 114 des Einführungsgesetzes
-[BSG 211.1] zum ZGB und die Verordnung des Bundesrates vom 25. April 1911 [Aufgehoben durch V vom
-30. 10. 1917 betreffend die Viehverpfändung; SR 211.423.1] ,
-auf Antrag der Justizdirektion,
+
+gestützt auf Artikel 885, Absatz 3 des Zivilgesetzbuches[^1] Artikel 114 des Einführungsgesetzes[^2] zum ZGB und die Verordnung des Bundesrates vom 25. April 1911[^3], auf Antrag der Justizdirektion,
+
 beschliesst:
-Art. 1
-Für jeden Amtsbezirk wird durch den Betreibungsbeamten ein Verschreibungsprotokoll für die
-Viehverpfändung geführt.
-Art. 2
-Kantonale Aufsichtsbehörde über die Viehverschreibungsämter ist die kantonale Aufsichtsbehörde in
-Schuldbetreibungs- und Konkurssachen.
-Art. 3
-Die in Artikel 13 der bundesrätlichen Verordnung vom 25. April 1911 [Aufgehoben durch V vom 30. 10. 1917
-betreffend die Viehverpfändung; SR 211.423.1] vorgesehenen Gebühren fallen dem Staate zu. Sie sind am
-Schlusse der Eintragung im Verschreibungsprotokoll mittels Gebührenmarken zu verrechnen.
-Art. 4
-Diese Verordnung tritt mit dem 1. Januar 1912 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-Bern, 23. Dezember 1911
-Im Namen des Regierungsrates
-Der Präsident: Burren
-Der Staatsschreiber: Kistler
+
+###### Art. 1 \*
+
+<sup>1</sup> In jeder Verwaltungsregion führen das Betreibungsamt beziehungsweise dessen Dienststellen das Verschreibungsprotokoll für die Viehverpfändungen.
+
+###### Art. 2
+
+<sup>1</sup> Kantonale Aufsichtsbehörde über die Viehverschreibungsämter ist die kantonale Aufsichtsbehörde in Schuldbetreibungs- und Konkurssachen.
+
+###### Art. 3 \*
+
+<sup>1</sup> Die Gebühr für eine Viehverpfändung bemisst sich nach Artikel 14 der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV[^4]), wobei sinngemäss Artikel 30 Absatz 5 der Gebührenverordnung vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG[^5]) anwendbar ist.
+
+###### Art. 4
+
+<sup>1</sup> Diese Verordnung tritt mit dem 1. Januar 1912 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+
+Bern, 23. Dezember 1911 Im Namen des Regierungsrates Der Präsident: Burren Der Staatsschreiber: Kistler
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 23.12.1911 | 01.01.1912 | Erlass | Erstfassung | II d 586 \| f 507 |
+| 14.10.2009 | 01.01.2010 | Art. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 3 | geändert | 09-119 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.12.1911 | 01.01.1912 | Erstfassung | II d 586 \| f 507 |
+| Art. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 3 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+
+[^1]: SR 210
+[^2]: BSG 211.1
+[^3]: Aufgehoben durch V vom 30. 10. 1917 betreffend die Viehverpfändung; SR 211.423.1
+[^4]: BSG 154.21
+[^5]: SR 281.35
