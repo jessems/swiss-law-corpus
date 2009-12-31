@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher mit Grundversorgung (Netzanschluss, Netznutzung und Lieferung elektrischer Energie)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131417/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/131419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "pdf"
 ---
@@ -24,24 +24,21 @@ beschliesst:
 Teil 1: Allgemeine Bestimmungen
 Art. 1 Grundlagen und Geltungsbereich
 1.1 Die allgemeinen Bedingungen gelten für den Netzanschluss und
-die Lieferung elektrischer Energie inklusive Netznutzung (nachfolgend Elektrizitätslieferung genannt) aus dem Verteilnetz der
-Elektrizitätswerke des Kantons Zürich, nachstehend EKZ
+die Lieferung elektrischer Energie inklusive Netznutzung (nachfolgend Elektrizitätslieferung genannt) aus dem Verteilnetz
+der Elektrizitätswerke des Kantons Zürich, nachstehend EKZ
 genannt, an die Endverbraucher mit Grundversorgung sowie für
 Eigentümer von elektrischen Installationen, welche direkt an
 das Verteilnetz der EKZ angeschlossen sind, nachstehend Kunden genannt. Sie bilden zusammen mit den gestützt darauf erlassenen Vorschriften und den jeweils gültigen Preisstrukturen die
-Grundlage des Rechtsverhältnisses zwischen den EKZ und
-ihren Kunden.
+Grundlage des Rechtsverhältnisses zwischen den EKZ und ihren
+Kunden.
 1.2 Für marktberechtigte Endverbraucher, die den Netzzugang
 gemäss StromVG (Stromversorgungsgesetz)7 Art. 13 beanspruchen, gelten die allgemeinen Bedingungen für freie Endverbraucher.
 1.3 In besonderen Fällen, wie zum Beispiel bei Lieferungen an
-Grosskunden, bei vorübergehender Energielieferung (Baustellen, Ausstellungen, Festanlässe usw.), bei Energielieferungen
-an Kunden mit Eigenerzeugungsanlagen usw. können fallweise
-besondere Lieferbedingungen vereinbart werden. In diesen
-abweichenden Fällen gelten die vorliegenden allgemeinen
-Bedingungen und Preisstrukturen nur insoweit, als nichts
-Abweichendes festgesetzt oder vereinbart worden ist.
+Grosskunden, bei vorübergehender Energielieferung (Baustellen, Ausstellungen, Festanlässe usw.), bei Energielieferungen an
+Kunden mit Eigenerzeugungsanlagen usw. können fallweise
+besondere Lieferbedingungen vereinbart werden. In diesen abweichenden Fällen gelten die vorliegenden allgemeinen Bedingungen und Preisstrukturen nur insoweit, als nichts Abweichendes festgesetzt oder vereinbart worden ist.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 1
 
@@ -88,8 +85,9 @@ Wechsel pro Jahr und Messeinrichtung) besteht das Rechtsverhältnis mit den Lieg
 
 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ 732.15
 
-c. In Liegenschaften mit mehreren Nutzern besteht das Vertragsverhältnis für den Allgemeinverbrauch (z. B. Treppenhausbeleuchtung, Lift, Waschküche, Tiefgarage usw.) mit
-dem Liegenschaftseigentümer oder dem von ihm bezeichneten Vertreter (Verwaltung oder Treuhänder).
+c. In Liegenschaften mit mehreren Nutzern besteht das Vertragsverhältnis für den Allgemeinverbrauch (z. B. Treppenhausbeleuchtung, Lift, Waschküche, Tiefgarage usw.) mit dem
+Liegenschaftseigentümer oder dem von ihm bezeichneten
+Vertreter (Verwaltung oder Treuhänder).
 Art. 3 Entstehung des Rechtsverhältnisses
 3.1 Das Rechtsverhältnis mit dem Kunden entsteht in der Regel mit
 dem Anschluss der Installation an das Verteilnetz und/oder der
@@ -102,11 +100,11 @@ sobald die von den EKZ bezeichneten Vorleistungen des Kunden, wie Bezahlung des 
 erfüllt sind.
 Art. 4 Beendigung des Rechtsverhältnisses
 4.1 Das Rechtsverhältnis kann vom Kunden, sofern nichts anderes
-vereinbart ist (z. B. in Tarifbestimmungen, Verträgen usw.), jederzeit mit einer Kündigungsfrist von mindestens drei Arbeitstagen
+vereinbart ist (z.B. in Tarifbestimmungen, Verträgen usw.), jederzeit mit einer Kündigungsfrist von mindestens drei Arbeitstagen
 durch schriftliche, elektronische oder mündliche Abmeldung
-beendet werden. Der Kunde hat den Energieverbrauch zu
+beendet werden. Der Kunde hat die Elektrizitätslieferung zu
 bezahlen sowie allfällige weitere Kosten, die bis zur Ablesung
-am Ende des Rechtsverhältnisses entstehen.
+am Ende des Rechtsverhältnisses entstehen.9
 4.2 Die Nichtbenützung von elektrischen Geräten oder Anlageteilen wird nicht als Abmeldung verstanden und bewirkt keine
 Beendigung des Rechtsverhältnisses.
 4.3 Den EKZ ist unter Angabe des genauen Zeitpunktes schriftlich,
@@ -120,7 +118,7 @@ des Mietvertrages.
 c. Vom Vermieter (Privatperson, Treuhandbüro oder Liegenschaftsverwaltung): der Mieterwechsel einer Wohnung, eines
 Gewerbes oder einer Liegenschaft.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 3
 
@@ -142,12 +140,13 @@ Lasten.
 
 Art. 5 Haftung
 5.1 Die EKZ haften, sofern die Voraussetzungen erfüllt sind, nach
-den einschlägigen Bestimmungen des Elektrizitätsgesetzes6
-sowie den übrigen zwingenden haftpflichtrechtlichen Bestimmungen. Jede weiter gehende Haftung ist ausgeschlossen. Der
-Kunde hat insbesondere keinen Anspruch auf Ersatz von mittelbarem oder unmittelbarem Schaden, der ihm aus Spannungsund Frequenzschwankungen, störenden Oberschwingungen im
-Netz sowie aus Unterbrechungen oder Einschränkungen der
-Stromabgabe erwächst, sofern nicht grob fahrlässiges oder
-absichtlich fehlerhaftes Verhalten des Netzbetreibers als Ursache vorliegt.
+den einschlägigen Bestimmungen des Elektrizitätsgesetzes6 sowie
+den übrigen zwingenden haftpflichtrechtlichen Bestimmungen.
+Jede weiter gehende Haftung ist ausgeschlossen. Der Kunde hat
+insbesondere keinen Anspruch auf Ersatz von mittelbarem oder
+unmittelbarem Schaden, der ihm aus Spannungs- und Frequenzschwankungen, störenden Oberschwingungen im Netz sowie aus
+Unterbrechungen oder Einschränkungen der Stromabgabe
+erwächst, sofern nicht grob fahrlässiges oder absichtlich fehlerhaftes Verhalten des Netzbetreibers als Ursache vorliegt.
 
 Teil 2: Netzanschluss und Netznutzung
 Art. 6 Bewilligungen und Zulassungsanforderungen
@@ -205,10 +204,11 @@ Fällen:
 a. Für die Dimensionierung und Steuerung von elektrischen
 Raumheizungen und anderen speziellen Wärmeanwendungen.
 b. Wenn der auf den entsprechenden Preisblättern vorgeschriebene Leistungsfaktor cos ϕ nicht eingehalten wird.
-c. Für elektrische Verbraucher oder Rücklieferer, die Netzrückwirkungen verursachen (entgegen den allgemein gültigen Normen) und damit den Betrieb der Anlagen der EKZ
-oder von deren Kunden stören.
+c. Für elektrische Verbraucher oder Rücklieferer, die Netzrückwirkungen verursachen (entgegen den allgemein gültigen
+Normen) und damit den Betrieb der Anlagen der EKZ oder
+von deren Kunden stören.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 5
 
@@ -255,8 +255,8 @@ d. Mit einer Leistung über 10 kW, mehrphasig: Installationsanzeige, Anschlussge
 
 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ 732.15
 
-Die vorlagepflichtigen Gesuche sind an das Eidgenössische
-Starkstrominspektorat ESTI, Luppmenstrasse 1, 8320 Fehraltorf, zu senden.
+Die vorlagepflichtigen Gesuche sind an das Eidgenössische Starkstrominspektorat ESTI, Luppmenstrasse 1, 8320 Fehraltorf, zu
+senden.
 Im Weiteren sind einzuhalten:
 a. Die Bedingungen der Elektrizitätswerke des Kantons Zürich
 für den Anschluss an Verteilanlagen – Teil 1: Anschluss an
@@ -283,11 +283,10 @@ EKZ oder deren Beauftragte.
 7.3 Als Grenzstelle zwischen Netz und Hausinstallation gilt:
 a. Bei unterirdischer Zuleitung die Eingangsklemmen des
 Anschluss-Überstromunterbrechers.
-b. Bei oberirdischer Zuleitung die Abspannisolatoren des
-Hausanschlusses.
+b. Bei oberirdischer Zuleitung die Abspannisolatoren des Hausanschlusses.
 Die Grenzstelle bildet die Eigentumsgrenze zwischen den Verteilanlagen der EKZ und den Anlagen des Kunden. Die Eigentumsgrenze ist auch massgebend für die Zuordnung von Kontrollen, Instandhaltung und Haftung.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 7
 
@@ -295,8 +294,7 @@ Die Grenzstelle bildet die Eigentumsgrenze zwischen den Verteilanlagen der EKZ u
 7.4
 
 Die EKZ erstellen für eine Liegenschaft und für zusammenhängende Bauten in der Regel nur einen Anschluss. Für den
-Anschluss an das Verteilnetz erheben die EKZ einen Anschlussbeitrag. Er setzt sich aus dem Netzkostenbeitrag und den
-Anschlusskosten zusammen. Weitere Anschlüsse sowie Verbindungsleitungen zwischen verschiedenen zu einer Liegenschaft
+Anschluss an das Verteilnetz erheben die EKZ einen Anschlussbeitrag. Er setzt sich aus dem Netzkostenbeitrag und den Anschlusskosten zusammen. Weitere Anschlüsse sowie Verbindungsleitungen zwischen verschiedenen zu einer Liegenschaft
 gehörenden Gebäuden nach der Grenzstelle gehen zulasten des
 Kunden.
 7.5 Die EKZ sind berechtigt, mehrere Liegenschaften über eine
@@ -343,8 +341,7 @@ Werden durch den Kunden oder durch Dritte in der Nähe von
 elektrischen Anlagen Arbeiten irgendwelcher Art vorgenommen oder veranlasst, welche die Anlagen schädigen oder gefährden könnten (z. B. Baumfällen, Bauarbeiten, Sprengen usw.), ist
 dies den EKZ rechtzeitig vor Beginn der Arbeiten mitzuteilen.
 Die EKZ legen in Absprache mit dem Kunden oder den Dritten
-die erforderlichen Sicherheitsmassnahmen fest. Ohne Absprachen haften Kunden/Dritte für die Schäden an elektrischen
-Anlagen, die sich aus diesen Arbeiten ergeben könnten.
+die erforderlichen Sicherheitsmassnahmen fest. Ohne Absprachen haften Kunden/Dritte für die Schäden an elektrischen Anlagen, die sich aus diesen Arbeiten ergeben könnten.
 Beabsichtigt der Kunde oder ein Dritter, auf privatem oder
 öffentlichem Boden irgendwelche Grabarbeiten ausführen zu
 lassen, so hat er sich vorgängig bei den EKZ über die Lage allfälliger im Erdboden verlegter Kabelleitungen zu erkundigen.
@@ -370,7 +367,7 @@ Störungen an elektrischen Anlagen und Netzen und Überlastungen in den Energiev
 c. Bei betriebsbedingten Unterbrechungen wie z. B. für Kontrollen, Instandhaltungs-, Instandsetzungs- und Erweiterungsarbeiten an den Verteilanlagen oder bei einer Unterbrechung
 der Zufuhr vom Vorlieferanten.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 9
 
@@ -448,7 +445,7 @@ melden.
 entsprechender Aufforderung durch die EKZ periodisch den
 Sicherheitsnachweis, dass ihre Installationen den gültigen technischen und sicherheitstechnischen Anforderungen und Normen genügen.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 11
 
@@ -512,17 +509,16 @@ bestimmen, so wird der Bezug unter angemessener Berücksichtigung der Angaben de
 Dabei ist vom Verbrauch in vorausgegangenen, vergleichbaren
 Perioden auszugehen. Die inzwischen eingetretenen Veränderungen der Anschlusswerte und Betriebsverhältnisse sind angemessen zu berücksichtigen.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 13
 
 732.15 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ
-13.3 Kann die Fehlanzeige einer Messapparatur nach Grösse und
+13.3 Kann die Fehlmessung einer Messapparatur nach Grösse und
 Dauer einwandfrei ermittelt werden, so müssen die EKZ die
 Abrechnungen für diese Dauer, jedoch höchstens für die Dauer
-von fünf Jahren, entsprechend anpassen. Kann der Zeitpunkt
-des Eintretens der Störung nicht festgestellt werden, so wird die
-Abrechnung für die beanstandete Ableseperiode angepasst.
+von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung
+für die beanstandete Ableseperiode angepasst.9
 13.4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde keinen
 Anspruch auf Reduktion des registrierten Energieverbrauches
 und Ersatz von defekten Geräten oder Installationen.
@@ -539,26 +535,31 @@ Lieferbestimmungen verwenden.
 14.4 Die Abgabe von Energie an Dritte muss von den EKZ bewilligt
 werden. Davon ausgenommen ist die Abgabe von Energie an
 Mieter und Untermieter innerhalb von Wohnräumen. In jedem
-Fall dürfen auf die Strompreise der EKZ keine Zuschläge
-gemacht werden.
+Fall dürfen auf die Strompreise der EKZ keine Zuschläge gemacht werden.
 14.5 Die Verantwortung für die Einhaltung gesetzlicher Vorschriften
 über die Energieverwendung obliegt dem Kunden.
 Teil 4: Preise und Rechnungsstellung
-Art. 15 Preise
-15.1 Die anwendbaren Preise für den Anschlussbeitrag, die Netznutzung und für die Lieferung elektrischer Energie werden vom
-Verwaltungsrat der Elektrizitätswerke des Kantons Zürich
-festgesetzt und können jederzeit mit einer Vorankündigung von
-drei Monaten geändert werden, erstmals neu auf den 1. Januar
-2010, sofern vertraglich keine anderslautende Regelung festgelegt wurde.
+Art. 159 Preise
+15.1 Die anwendbaren Preise für den Anschlussbeitrag werden vom
+Verwaltungsrat der Elektrizitätswerke des Kantons Zürich festgesetzt und können jederzeit mit einer Vorankündigung von drei
+Monaten geändert werden, erstmals auf den 1. Januar 2011, sofern
+vertraglich keine anderslautende Regelung festgelegt wurde.
+
 14
 
 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ 732.15
 
+15.2 Die anwendbaren Preise für die Netznutzung und für die Lieferung elektrischer Energie werden vom Verwaltungsrat der Elektrizitätswerke des Kantons Zürich unter Berücksichtigung der
+gesetzlichen Vorgaben festgesetzt und können jeweils auf den
+1. Januar geändert werden, sofern keine anderslautende Regelung festgelegt wurde.
+Die Publikation der Preise erfolgt jeweils bis spätestens am
+31. August des Vorjahres auf der EKZ-Homepage (www.ekz.ch)
+sowie durch Bekanntgabe im kantonalen Amtsblatt der Kantone Zürich, Schwyz und Zug.
 Art. 16 Rechnungsstellung und Zahlung
 16.1 Die Rechnungsstellung an die Kunden erfolgt in regelmässigen,
 von den EKZ festgelegten Zeitabständen. Die EKZ können
-zwischen den Zählerablesungen Teilrechnungen in der Höhe des
-voraussichtlichen Energiebezugs stellen. Bei wiederholtem
+zwischen den Zählerablesungen Teilrechnungen in der Höhe
+des voraussichtlichen Energiebezugs stellen. Bei wiederholtem
 Zahlungsverzug oder wenn berechtigte Zweifel an der Zahlungsfähigkeit des Kunden bestehen, können die EKZ vom Kunden angemessene Vorauszahlung oder Sicherstellung verlangen
 oder Prepaidzähler einbauen.
 16.2 Die Kosten für den Ein- und Ausbau der Prepaidzähler sowie für
@@ -576,6 +577,12 @@ Art. 14.4 gegenüber den EKZ für ausstehende Rechnungsbeträge haftbar.
 fünf Jahren berichtigt werden.
 16.6 Bei Beanstandungen der Energiemessung darf der Kunde die
 Zahlung der Rechnungsbeträge und die Leistung von Akontozahlungen nicht verweigern.
+
+1. 1. 10 - 67
+
+15
+
+732.15 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ
 16.7 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den
 Kunden oder seine Beauftragten sowie bei widerrechtlichem
 Energiebezug hat der Kunde die zu wenig verrechneten Beträge
@@ -584,11 +591,6 @@ verursachten Umtriebe zu bezahlen.
 16.8 Die Rechnungsstellung der Elektrizitätstarife (Netznutzung und
 Lieferung elektrischer Energie) erfolgt pro Messstelle der EKZ.
 
-1. 1. 09 - 63
-
-15
-
-732.15 Allg. Bedingungen für Endverbraucher mit Grundversorgung – EKZ
 Teil 5: Schlussbestimmungen
 Art. 17 Inkrafttreten
 17.1 Diese vom Verwaltungsrat der Elektrizitätswerke des Kantons
@@ -605,6 +607,8 @@ LS 732.11.
 6 SR 734.0.
 7 SR 734.7.
 8 SR 734.71.
+9 Fassung gemäss B vom 28. September 2009 (OS 64, 689). In Kraft seit 1. Januar
+2010.
 2
 
 16
