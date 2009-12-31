@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/91405/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/91406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "pdf"
 ---
 
-Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.05.2006 (en vigueur)
+Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2010 (en vigueur)
 
 RÈGLEMENT
 850.11.1
@@ -186,22 +186,19 @@ Les prestations d'auxiliaire de vie au sens de l'article 10, alinéa 2, lettre d
 projet pilote "budget d'assistance" défini dans l'ordonnance fédérale du 10 juin 2005 en matière d'assurance-invalidité B, et
 après décision des instances fédérales compétentes sur la base des résultats.
 Art. 14
-Aide individuelle pour cas de rigueur (Art. 11 loi)
+Aide individuelle pour cas de rigueur (Art. 11 loi) 1
 1
 L'aide individuelle est subsidiaire aux assurances sociales et aux aides fédérales et cantonales en vigueur.
 2
 
-Elle peut être octroyée, à la personne domiciliée dans le canton de Vaud, dont les moyens financiers sont insuffisants pour
-financer des prestations d'aide au maintien à domicile. L'opportunité de l'octroi de l'aide et le montant alloué sont examinés
-au cas par cas.
+Elle peut être octroyée, à la personne domiciliée dans le Canton de Vaud, dont les moyens financiers sont insuffisants
+pour financer des prestations d'aide au maintien à domicile.
 3
 
-Cette aide peut être fournie aux conditions cumulatives suivantes :
-a. remplir les conditions de limite de revenu et de fortune des PC AVS/AI;
-b. fournir une attestation d'un centre médico-social ou d'un organisme reconnu. Cette attestation fixe les
-prestations avec le volume d'heures nécessaires ainsi que les frais effectifs du projet de maintien à domicile à la
-charge du bénéficiaire, sur la base d'une évaluation de ses besoins et de ses ressources.
-
+L'opportunité de l'octroi de l'aide et le montant alloué sont examinés au cas par cas, sur la base d'une attestation d'un
+centre-médico-social ou d'un organisme reconnu. Cette attestation fixe les prestations avec le volume d'heures nécessaires
+ainsi que les frais effectifs du projet de maintien à domicile à la charge du bénéficiaire, sur la base d'une évaluation de ses
+besoins et de ses ressources.
 4
 
 La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
@@ -275,11 +272,6 @@ Champ d'application (Art. 16 loi)
 Le logement protégé est en principe réservé aux personnes dépendantes, qui le nécessitent, sur la base d'une évaluation de
 leur situation par une structure d'orientation agréée (Bureau régional d'information et d'orientation (BRIO) ou centre
 médico-social).
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 Art. 19
 Prestations (Art. 16 loi)
 1
@@ -289,6 +281,10 @@ domicile (aide au ménage, repas).
 2
 
 L'aide et les soins fournis aux locataires sont dispensés par une OSAD.
+
+850.11.1
+
+R. d'applic. LAPRAMS
 
 3
 
@@ -373,17 +369,16 @@ de court séjour par rapport au total des journées.
 
 L'Etat verse un montant supplémentaire de Fr. 20.- par jour aux établissements qui mettent à disposition un nombre
 significatif de lits strictement dédiés au court séjour et gérés par un BRIO. Une convention tri-partite en fixe les modalités.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 5
 
 L'établissement informe la personne en court séjour ou son répondant, des modalités de facturation du court séjour, en
 particulier sur la disposition de l'article 25, alinéa 2.
 
+Aide à l'hébergement médico-sociale
+
 Chapitre II
+
+850.11.1
 
 Subvention aux organismes favorisant l'aide et le maintien à domicile
 
@@ -458,11 +453,6 @@ cuisine, au service et à l'intendance, aux services techniques ainsi qu'à l'an
 Le standard socio-hôtelier des EMS est distinct de celui des homes non médicalisés; il constitue la base du tarif journalier.
 A cet effet, le SASH édicte une directive qui distingue les prestations comprises dans le standard socio-hôtelier et celles qui
 en sont exclues.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 Art. 30
 Appui social (Art. 27 loi)
 1
@@ -477,6 +467,10 @@ d. apporter conseil et aide, le cas échéant intervenir, dans les situations de
 répondants ou à leur établissement, et qui nuisent à la qualité de l'hébergement;
 e. procurer, dans les situations complexes, un appui individualisé au résident ou à son entourage, par un suivi
 spécifique tenant compte de la globalité des besoins.
+
+850.11.1
+
+R. d'applic. LAPRAMS
 
 Chapitre III
 
@@ -551,10 +545,6 @@ assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi A.
 
 Le montant de l'aide individuelle est égal au revenu déterminant lorsque les charges sont supérieures aux ressources.
 
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 3
 
 N'ont pas droit à l'aide individuelle les requérants dont la fortune nette mobilière et immobilière, pour cette dernière selon
@@ -567,6 +557,11 @@ Affectation conforme
 1
 Les résidents ou leur représentant doivent affecter les prestations des assurances sociales et, en particulier des PC
 AVS/AI, au paiement de leurs frais d'hébergement.
+
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 Art. 39
 Aide individuelle sous forme de garantie particulière
 1
@@ -637,10 +632,6 @@ Caisse cantonale de compensation et l'Agence communale AVS de Lausanne).
 
 La demande de garantie particulière au sens de l'article 39 est remise au SASH.
 
-850.11.1
-
-R. d'applic. LAPRAMS
-
 Art. 45
 Dépôt de la demande
 1
@@ -656,6 +647,11 @@ Traitement de la demande
 1
 L'organe d'exécution PC examine les pièces justificatives et vérifie l'exactitude des renseignements avant de les
 transmettre au SASH.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 2
 
 Les bénéficiaires de l'aide individuelle doivent annoncer tout changement de nature à modifier le droit à l'aide (notamment
@@ -711,15 +707,18 @@ Entrée en vigueur
 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
 mai 2006.
 
-850.11.1
-
 Tableau des modifications ( RLAPRAMS )
 
+850.11.1
+
 en vigueur
-Etat au 01.05.2006
+Etat au 01.01.2010
 
 Règlement d'application de la loi du 24 janvier 2006 d'aide aux
 personnes recourant à l'action médico-sociale (RLAPRAMS)
+
+850.11.1-01
+
 du 28.06.2006
 
 (RA/FAO 04.07.2006)
@@ -727,6 +726,29 @@ du 28.06.2006
 ev le 01.05.2006
 
 (RA/FAO 04.07.2006)
+
+modif. en
+
+(RA/FAO 25/29.12.2009)
+
+ev le 01.01.2010
+
+(RA/FAO 25/29.12.2009)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+14
+
+Alinéa(s)
+2-3
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 850.11.1
 
