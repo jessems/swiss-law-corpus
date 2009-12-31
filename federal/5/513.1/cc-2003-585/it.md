@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.1
 
 (Organizzazione dell’esercito, OEs)
-del 4 ottobre 2002 (Stato 1° luglio 2009)
+del 4 ottobre 2002 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 93 e 149 della legge militare del 3 febbraio 19951 (LM);
@@ -60,9 +60,11 @@ Effettivo dell’esercito
 1 Per adempiere i suoi compiti, l’esercito dispone di un effettivo massimo di 220 000
 
 persone soggette all’obbligo di prestare servizio militare.
+
 2 L’esercito attivo dispone di un effettivo massimo di 140 000 persone soggette
 
 all’obbligo di prestare servizio militare.
+
 RU 2003 4027
 1
 RS 510.10
@@ -81,7 +83,6 @@ RS 101
 Organizzazione dell’esercito
 
 3 La riserva dispone di un effettivo massimo di 80 000 persone. Essa è articolata in
-
 formazioni (stati maggiori o unità di truppa).
 4 L’effettivo dell’esercito non comprende le persone soggette all’obbligo di prestare
 
@@ -111,7 +112,9 @@ g.
 
 quattro stati maggiori delle regioni territoriali;
 
-h.10 brigate:
+h.10
+
+brigate:
 1. due brigate blindate,
 2. due brigate di fanteria,
 3. due brigate di fanteria di montagna,
@@ -119,6 +122,7 @@ h.10 brigate:
 5. una brigata di fanteria di montagna della riserva,
 6. una brigata logistica,
 7. una brigata d’aiuto alla condotta.
+
 hbis.11 la Sicurezza militare;
 i.
 
@@ -160,7 +164,6 @@ le unità di truppa: compagnie, batterie, squadriglie, colonne.
 truppa alle brigate o alle formazioni d’addestramento. Esso tiene conto delle affinità
 regionali.
 3 Le brigate delle Forze terrestri sono istruite in collaborazione con il comando
-
 dell’istruzione superiore dei quadri dell’esercito. Nel servizio d’istruzione i corpi di
 truppa possono essere assegnati agli stati maggiori delle regioni territoriali.12
 4 Ai fini della prontezza d’impiego e nell’impiego medesimo, i corpi di truppa e le
@@ -180,6 +183,7 @@ reclute. Per i servizi ausiliari non sono organizzate scuole reclute.
 
 12
 13
+14
 
 a.
 
@@ -196,7 +200,7 @@ le Armi:
 10. le truppe della logistica,
 11. le truppe sanitarie,
 12. le truppe della sicurezza militare,
-13. le truppe di difesa ABC;
+13. le truppe di difesa ABC14;
 
 b.
 
@@ -209,6 +213,7 @@ Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore da
 (RU 2007 2971; FF 2006 5899).
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
+Ora: le truppe di difesa NBC.
 
 3
 
@@ -223,10 +228,10 @@ parti delle compagnie di pronto intervento per l’aiuto in caso di catastrofe;
 
 i servizi ausiliari:
 1. il servizio di stato maggiore generale,
-2. il servizio informazioni militare,
+2.15 il servizio informazioni dell’esercito,
 3. la giustizia militare,
 4. l’assistenza spirituale dell’esercito,
-5. ...14
+5. ...16
 6. il servizio territoriale,
 7. il servizio di prontezza.
 
@@ -238,9 +243,11 @@ Stati maggiori del Consiglio federale
 
 dei suoi compiti. Questi stati maggiori non sottostanno all’autorità di comando
 dell’esercito.
+
 2 Il Consiglio federale disciplina i compiti, l’organizzazione, l’istruzione e la chia-
 
 mata in servizio dei suoi stati maggiori.
+
 3 I membri degli stati maggiori del Consiglio federale hanno i medesimi diritti e
 
 obblighi di tutti gli altri militari.
@@ -267,18 +274,24 @@ Costituzione dei corpi di truppa e delle formazioni
 1 Il Dipartimento presta attenzione affinché i corpi di truppa e le formazioni siano
 
 costituiti, se possibile, di militari provenienti dalla medesima regione.
+
 2 Esso provvede affinché per le persone soggette all’obbligo di leva vi siano ade-
 
 guate possibilità di scelta tra le Armi e i servizi ausiliari.
+
 3 Esso provvede affinché le funzioni superiori di comando siano occupate da un
 
 numero adeguato di ufficiali di milizia e da rappresentanti di tutte le lingue nazionali. La maggioranza dei comandanti dei corpi di truppa e delle unità di truppa come
-pure degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di
-milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
-14
+
+15
+
+16
 
 4
 
+Nuovo testo giusta il n. I 6 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali
+in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RU 2009 6921).
 Abrogato dal n. I dell’O dell’AF del del 22 giu. 2007, con effetto dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
 
@@ -286,6 +299,8 @@ Abrogato dal n. I dell’O dell’AF del del 22 giu. 2007, con effetto dal 1° g
 
 O dell’AF
 
+pure degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di
+milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
 maggiori di milizia, fatti salvi singoli titolari di funzioni con particolari obblighi di
 presenza o di conoscenze specifiche.
 Art. 11
@@ -296,6 +311,7 @@ Scuola reclute
 
 incide sul numero totale dei giorni di servizio d’istruzione. Il Consiglio federale fissa
 la durata per le singole Armi e per l’istruzione degli specialisti.
+
 2 La scuola reclute può essere assolta in due parti se le esigenze del servizio lo con-
 
 sentono e se la formazione civile o ragioni professionali rendono l’interruzione
@@ -305,16 +321,15 @@ Art. 12
 Numero, periodicità e durata dei corsi di ripetizione
 
 1 I militari di truppa assolvono sei o sette corsi di ripetizione.
-2 I corsi di ripetizione si svolgono ogni anno e durano 19 giorni. Il Consiglio fede-
+2 I corsi di ripetizione si svolgono ogni anno e durano 19 giorni. Il Consiglio federale stabilisce le eccezioni.
 
-rale stabilisce le eccezioni.
-Art. 1315
+Art. 1317
 
 Disposizioni di attuazione
 
 Il Consiglio federale emana le disposizioni di attuazione della presente ordinanza ed
 è incaricato dell’esecuzione.
-Art. 13a16
+Art. 13a18
 
 Disposizioni transitorie della modifica del 22 giugno 2007
 
@@ -334,11 +349,11 @@ Art. 14
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 3 febbraio 199517 sull’organizzazione dell’esercito è abrogato.
+Il decreto federale del 3 febbraio 199519 sull’organizzazione dell’esercito è abrogato.
 
-15
-16
 17
+18
+19
 
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
@@ -356,9 +371,9 @@ Organizzazione dell’esercito
 Entrata in vigore
 
 Il Consiglio federale determina l’entrata in vigore.
-Data dell’entrata in vigore: 1° gennaio 200418
+Data dell’entrata in vigore: 1° gennaio 200420
 
-18
+20
 
 6
 
