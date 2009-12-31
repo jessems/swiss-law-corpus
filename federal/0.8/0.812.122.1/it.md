@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° marzo 2009)
+(Stato 1° gennaio 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -558,15 +558,15 @@ Convenzione contro il doping
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2009/Codice mondiale contro il doping:
+Elenco dei divieti 2010/Codice mondiale contro il doping:
 agenti dopanti e metodi di doping vietati in permanenza
-(in e fuori competizione
+(in e fuori competizione)
 
 5
 
 L'all. non è pubblicato nella RU e non figura nella presente Raccolta.
 L’elenco è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
-(vedi RU 2009 1133).
+(vedi RU 2010 1447).
 
 11
 
@@ -620,8 +620,8 @@ Finlandia
 26 aprile
 Francia*
 21 gennaio
-Dipartimenti europei e d'oltrema21 gennaio
-re e territori d'oltremare*
+Dipartimenti europei e d'oltremare e territori d'oltremare*
+21 gennaio
 Georgia
 22 maggio
 Germania

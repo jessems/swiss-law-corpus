@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er mars 2009)
+(Etat le 1er janvier 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -557,7 +557,7 @@ Dopage - conv.
 
 Annexe4
 
-La liste des interdictions 2009/Code mondial antidopage:
+La liste des interdictions 2010/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
 Champ d’application le 1er mars 20095
@@ -661,14 +661,14 @@ Entrée en vigueur
 2004
 1er mai
 2006
-2002
 1er janvier
+2002
 1er février
 1995
 1er août
 1992
-1996
 1er mai
+1996
 1er avril
 1994
 1er mars
@@ -707,7 +707,7 @@ Entrée en vigueur
 
 Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
 obtenue auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2009 1133).
+(voir RO 2010 1447).
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/traites).
 
@@ -829,8 +829,8 @@ Entrée en vigueur
 1997
 1er juillet
 2000
-1996
 1er juillet
+1996
 1er août
 1996
 1er mai
@@ -852,13 +852,13 @@ Entrée en vigueur
 1994
 1er juin
 1995
-1999
 1er février
+1999
 1er mars
 1990
 1er décembre 1993
-1991
 1er avril
+1991
 1er mars
 1990
 1er avril
