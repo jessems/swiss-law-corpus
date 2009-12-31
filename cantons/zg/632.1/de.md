@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107042/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/107046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20298"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ GS 26, 755
 BGS 111.1
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -131,7 +131,7 @@ Steuerpflicht im Kanton besteht.
 Die Steuerausscheidung für Geschäftsbetriebe, Betriebsstätten und
 Grundstücke erfolgt im Verhältnis zu den andern zugerischen Gemeinden, zu
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 andern Kantonen und zum Ausland nach den Grundsätzen des Bundesrechts
@@ -216,7 +216,7 @@ Einkommen und Vermögen besteuert.
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 10
@@ -298,7 +298,7 @@ c) die Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton auflöse
 Fassung gemäss Ziff. XII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 4
@@ -377,7 +377,7 @@ zum Geschäftsvermögen erklärt.
 Für steuerpflichtige Personen, die eine ordnungsgemässe Buchhaltung
 führen, gilt § 59 sinngemäss.
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 4
@@ -453,7 +453,7 @@ werden.
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 20
@@ -517,7 +517,7 @@ k) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zu
 l) die Beiträge der Hilflosenentschädigungen der IV/AHV/UV;
 m) die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken erzielten Gewinne.
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 III. Ermittlung des Reineinkommens
@@ -605,7 +605,7 @@ der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren au
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 15
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -679,7 +679,7 @@ b) die Ausbildungskosten;
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 17
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 c) die Aufwendungen für Schuldentilgung;
@@ -762,79 +762,83 @@ den Beginn der folgenden Steuerperiode vor, wenn sich der Landesindex der
 Konsumentenpreise seit der letzten Anpassung bis Ende Juni des vorangehenden Kalenderjahres um 3 Prozent erhöht hat.1)
 
 IV. Steuerberechnung
-§ 35
+§ 352)
 Steuertarife
 1
 Die Einkommenssteuer beträgt (Grundtarif):
 0,5 % für die ersten
-Fr. 1 000.–
+Fr. 1 100.–
 1,0 % für die weiteren
-Fr. 2 000.–
+Fr. 2 200.–
 2,0 % für die weiteren
-Fr. 2 500.–
-3,0 % für die weiteren
-Fr. 3 500.–
+Fr. 2 700.–
 1)
+2)
 
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 307); in Kraft am 1. Jan. 2010.
 
 19
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
+3,0 % für die weiteren
+Fr. 3 700.–
+3,25 % für die weiteren
+Fr. 4 800.–
+3,5 % für die weiteren
+Fr. 5 400.–
 4,0 % für die weiteren
-Fr. 4 500.–
-5,0 % für die weiteren
-Fr. 5 000.–
-6,0 % für die weiteren
-Fr. 5 000.–
-7,0 % für die weiteren
-Fr. 7 000.–
-7,5 % für die weiteren
-Fr. 10 000.–
+Fr. 5 400.–
+4,5 % für die weiteren
+Fr. 7 500.–
+5,5 % für die weiteren
+Fr. 10 800.–
+5,5 % für die weiteren
+Fr. 12 400.–
 8,0 % für die weiteren
-Fr. 11 500.–
-8,5 % für die weiteren
-Fr. 13 000.–
-9,0 % für die weiteren
-Fr. 17 500.–
-9,5 % für die weiteren
-Fr. 22 000.–
+Fr. 14 000.–
+11,5 % für die weiteren
+Fr. 18 900.–
+11,75 % für die weiteren
+Fr. 23 700.–
 10,0 % für die weiteren
-Fr. 26 000.–
-8,0 % für Einkommen über Fr. 130 500.–
+Fr. 28 000.–
+8,0 % für Einkommen über
+Fr. 140 600.–
 2
 Für Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie bei verwitweten, gerichtlich oder tatsächlich getrennt lebenden, geschiedenen und ledigen steuerpflichtigen Personen, die allein mit eigenen Kindern
 oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, beträgt die Einkommenssteuer:
 0,5 % für die ersten
-Fr. 2 000.–
+Fr. 2 200.–
 1,0 % für die weiteren
-Fr. 4 000.–
+Fr. 4 400.–
 2,0 % für die weiteren
-Fr. 5 000.–
+Fr. 5 400.–
 3,0 % für die weiteren
-Fr. 7 000.–
+Fr. 7 400.–
+3,25 % für die weiteren
+Fr. 9 600.–
+3,5 % für die weiteren
+Fr. 10 800.–
 4,0 % für die weiteren
-Fr. 9 000.–
-5,0 % für die weiteren
-Fr. 10 000.–
-6,0 % für die weiteren
-Fr. 10 000.–
-7,0 % für die weiteren
-Fr. 14 000.–
-7,5 % für die weiteren
-Fr. 20 000.–
+Fr. 10 800.–
+4,5 % für die weiteren
+Fr. 15 000.–
+5,5 % für die weiteren
+Fr. 21 600.–
+5,5 % für die weiteren
+Fr. 24 800.–
 8,0 % für die weiteren
-Fr. 23 000.–
-8,5 % für die weiteren
-Fr. 26 000.–
-9,0 % für die weiteren
-Fr. 35 000.–
-9,5 % für die weiteren
-Fr. 44 000.–
+Fr. 28 000.–
+11,5 % für die weiteren
+Fr. 37 800.–
+11,75 % für die weiteren
+Fr. 47 400.–
 10,0 % für die weiteren
-Fr. 52 000.–
-8,0 % für Einkommen über Fr. 261 000.–
+Fr. 56 000.–
+8,0 % für Einkommen über
+Fr. 281 200.–
 3
 Diese Steuertarife können in besonderen Fällen im Zusammenhang mit
 ausländischen Beziehungen erhöht werden.1)
@@ -842,7 +846,6 @@ ausländischen Beziehungen erhöht werden.1)
 Ausgeschüttete Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften werden zu 50 Prozent2)
 besteuert, wenn die Beteiligung mindestens fünf Prozent am Aktien-, Grundoder Stammkapital beträgt oder einen Verkehrswert von mindestens fünf
 Millionen Franken aufweist.1)
-
 1)
 2)
 
@@ -865,32 +868,33 @@ b) Kapitalleistungen aus Vorsorge
 Kapitalleistungen gemäss § 21 sowie Zahlungen bei Tod und für bleibende körperliche oder gesundheitliche Nachteile werden gesondert besteuert.
 Sie unterliegen stets einer vollen Jahressteuer.
 2
-Die Steuer beträgt für die ersten 200 000 Franken 30 Prozent und für den
-200 000 Franken übersteigenden Betrag 40 Prozent des massgebenden Tarifs.
-Die einfache Kantonssteuer beträgt jedoch mindestens 1 Prozent. Die Sozialabzüge gemäss § 33 werden nicht gewährt.
+Die Steuer beträgt für die ersten 216 000 Franken 30 Prozent und für den
+216 000 Franken übersteigenden Betrag 40 Prozent des massgebenden Tarifs.
+Die einfache Kantonssteuer beträgt jedoch mindestens 1 Prozent. Die Sozialabzüge gemäss § 33 werden nicht gewährt.1)
 3
 Mehrere in einem Kalenderjahr ausbezahlte Kapitalzahlungen oder Entschädigungen werden zusammengerechnet und gesamthaft besteuert.
-§ 37bis 1)
+§ 37bis 2)
 c) Vereinfachtes Abrechnungsverfahren
 1
 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die
 Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten
 und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung
 ist, dass die Arbeitgebenden die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über
-Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 20052) entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden
+Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 20053) entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden
 abgegolten. Die Finanzdirektion regelt die Verteilung.
 2
 Die Arbeitgebenden sind verpflichtet, bei Fälligkeit von Geldleistungen
 die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von den
 Arbeitnehmenden einzufordern; sie liefern die Steuern periodisch der zuständigen AHV-Ausgleichskasse ab. Die Arbeitgebenden haften für die Entrichtung der Steuer.
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 307); in Kraft am 1. Jan. 2010.
+Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
+3)
+SR 822.41
 1)
 2)
 
-Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
-SR 822.41
-
 21
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 3
@@ -974,7 +978,7 @@ haftet, werden voll abgezogen, andere Schulden wie Solidar- und Bürgschaftsschu
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 23
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 44
@@ -990,19 +994,19 @@ Fr. 100 000.–
 § 33 Abs. 1 Ziff. 2 geltend gemacht werden kann
 Fr. 50 000.–
 2
-Die Vermögenssteuer beträgt:1)
+Die Vermögenssteuer beträgt:2)
 0,5 ‰
 für die ersten
-Fr. 150 000.–
+Fr. 162000.–
 1,0 ‰
 für die weiteren
-Fr. 150 000.–
+Fr. 162 000.–
 1,5 ‰
 für die weiteren
-Fr. 150 000.–
+Fr. 162 000.–
 2,0 ‰
 für Vermögensteile über
-Fr. 450 000.–
+Fr. 486 000.–
 2bis Beteiligungen an in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften werden zu 50 Prozent besteuert,
 wenn die Beteiligung mindestens fünf Prozent am Aktien-, Grund- oder
 Stammkapital beträgt oder einen Verkehrswert von mindestens fünf Millionen Franken aufweist.1)
@@ -1017,14 +1021,14 @@ Ausgleich der Folgen der kalten Progression
 Bei der Steuer vom Einkommen und Vermögen werden die Folgen der
 kalten Progression durch gleichmässige Anpassung der Tarifstufen unter Vorbehalt von Abs. 2 ausgeglichen. Die Beträge sind auf 100 Franken (Einkommenssteuer) bzw. auf 1000 Franken (Vermögenssteuer) auf- oder abzurunden.
 2
-Der Regierungsrat beschliesst die Anpassung unter Berücksichtigung
-der Wirtschaftslage und der Finanzlage der Gemeinwesen, wenn sich der
-Landesindex der Konsumentenpreise seit Dezember 2000 oder seit der letzten Anpassung um sieben Prozent erhöht hat. Massgebend ist der Indexstand
-ein Jahr vor Beginn der Steuerperiode, ausgehend vom Indexstand Dezember
-2000.
+Der Regierungsrat beschliesst die Anpassung unter Berücksichtigung der
+Wirtschaftslage und der Finanzlage der Gemeinwesen, wenn sich der Landesindex der Konsumentenpreise seit Dezember 2000 oder seit der letzten Anpassung um sieben Prozent erhöht hat. Massgebend ist der Indexstand ein Jahr
+vor Beginn der Steuerperiode, ausgehend vom Indexstand Dezember 2000.
 1)
+2)
 
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 307); in Kraft am 1. Jan. 2010.
 
 24
 
@@ -1071,7 +1075,7 @@ wird die diesem Zeitraum entsprechende Steuer erhoben.
 Erbt die steuerpflichtige Person während der Steuerperiode Vermögen
 oder entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton während der Steuerperiode, gilt Abs. 3 sinngemäss.
 25
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 49
@@ -1150,7 +1154,7 @@ Grundstücke erfolgt
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 27
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 a) im Verhältnis zu andern Kantonen nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung; die gemäss Schlechterstellungsverbot vorläufig übernommenen, aus einer
@@ -1227,7 +1231,7 @@ a) der Bund und seine Anstalten nach Massgabe des Bundesrechts;
 b) der Kanton und seine Anstalten;
 c) die zugerischen Einwohner-, Bürger- und Kirchgemeinden sowie ihre Anstalten;
 29
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 d) konzessionierte Verkehrsunternehmen, die von verkehrspolitischer
@@ -1289,7 +1293,7 @@ gestellt;
 2
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
 31
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 60
@@ -1356,7 +1360,7 @@ der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländis
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der über2
 
 33
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 nehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden;
@@ -1447,7 +1451,7 @@ Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 200
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 35
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 des Reingewinnes. Die Gewinnsteuer von juristischen Personen, die gemäss
@@ -1525,7 +1529,7 @@ die Gewinnsteuer gemäss Abs. 1. Die übrigen Einkünfte aus dem Ausland gemäss
 Von der Ermässigung ausgeschlossen sind Einkünfte, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die der
 Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
 37
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 70
@@ -1595,7 +1599,7 @@ Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 200
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 39
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 3
@@ -1672,7 +1676,7 @@ Abzüge für Familienlasten (§ 33) berücksichtigt.
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 41
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -1750,7 +1754,7 @@ aus Nebenerwerb besteuert wird.1)
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 43
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -1843,7 +1847,7 @@ Kapitalleistungen 5 Prozent der Leistung.
 Abgegoltene Steuer
 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons- und Gemeindesteuern; er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer.
 45
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 95
@@ -1921,7 +1925,7 @@ Arbeitgebende haben die Beschäftigung von Staatsangehörigen der Mitgliedstaate
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 47
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 101
@@ -2002,7 +2006,7 @@ werden.
 Fassung gemäss Ziff. XII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 
 49
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 3
@@ -2096,7 +2100,7 @@ Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2
 BGS 157.1
 
 51
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 111
@@ -2176,7 +2180,7 @@ a) Allgemein
 1
 In diesem Gesetz vorgesehene Fristen beginnen mit dem auf die Eröffnung der Verfügung oder des Entscheides folgenden Tage. Sie gilt als eingehalten, wenn die Eingabe am letzten Tag der Frist bei der Veranlagungsbehörde eingegangen ist oder der schweizerischen Post übergeben wurde.
 53
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -2255,7 +2259,7 @@ Abs. 2 und 3.
 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in
 dem die Steuern rechtskräftig festgesetzt worden sind.
 55
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 3. Abschnitt
@@ -2331,7 +2335,7 @@ oder andere Organe;
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 57
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 c) Gläubigerinnen und Gläubiger sowie Schuldnerinnen und Schuldner über
@@ -2409,7 +2413,7 @@ notwendigen Beweisunterlagen sind beizulegen oder zu bezeichnen.
 Genügt eine Einsprache diesen Anforderungen nicht, ist eine angemessene Frist zur Verbesserung anzusetzen unter Androhung des Nichteintretens
 bei Unterlassung.
 59
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 134
@@ -2496,7 +2500,7 @@ beeinflusst hat.
 Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 
 61
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -2584,7 +2588,7 @@ Veranlagungs- und das Beschwerdeverfahren sinngemäss anwendbar.
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 63
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 6. Abschnitt
@@ -2663,7 +2667,7 @@ ergänzen.
 Für die Ermittlung des Nachlassvermögens hat die Inventarbehörde die
 gleichen Befugnisse wie die kantonale Steuerverwaltung im Veranlagungsverfahren.
 65
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 7. Abschnitt
@@ -2737,7 +2741,7 @@ Rechtskraft und Vollstreckung
 1
 Rechtskräftige Verfügungen und Entscheide der Steuerbehörden sowie
 des Verwaltungsgerichtes über Steuerveranlagungen, provisorische Rechnun67
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 gen, Bussen und Kosten sind vollstreckbaren gerichtlichen Urteilen im Sinne
@@ -2817,7 +2821,7 @@ Wirkungen wie ein vollstreckbares Gerichtsurteil.
 Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 
 69
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -2902,7 +2906,7 @@ Auch bei den Kirchen- und den Bürgersteuern bestimmt sich die Steuerpflicht nac
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 71
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2. Kapitel
@@ -2984,7 +2988,7 @@ ist die oder der Nutzniessende bzw. die Leistungsempfängerin oder der Leistungs
 3
 Bei einer Nacherbeneinsetzung sind sowohl die Vor- als auch die Nacherbenden steuerpflichtig.
 73
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 177
@@ -3083,7 +3087,7 @@ dem Nachlass überbunden bzw. von der Schenkerin oder dem Schenker selbst
 übernommen, erhöhen sich die für die Berechnung massgebenden Anfälle
 und Zuwendungen um die entsprechenden Steuerbeträge.
 75
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 3. Abschnitt
@@ -3169,7 +3173,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 77
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 Der Grundstückgewinnsteuer unterliegen ausserdem:
@@ -3253,7 +3257,7 @@ Als Erlös gilt der Kaufpreis mit allen weiteren Leistungen der erwerbenden Pers
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 79
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 oder liegt ein Tausch vor, so gilt der Verkehrswert im Zeitpunkt der Veräusserung als Erlös.
@@ -3339,7 +3343,7 @@ Verhältnis des Grundstückgewinnes zu den Anlagekosten.
 Fassung gemäss Änderung vom 30. März 2006 (GS 28, 859); in Kraft am 1. Jan. 2007.
 
 81
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 Die Berechnung des Steuersatzes erfolgt bei einer Besitzesdauer
@@ -3410,7 +3414,7 @@ Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
 Zeigt die steuerpflichtige Person die Steuerhinterziehung an, bevor sie
 der Steuerbehörde bekannt ist, so wird die Busse auf einen Fünftel der hinterzogenen Steuer ermässigt.
 83
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 § 205
@@ -3495,7 +3499,7 @@ der steuerpflichtigen Person oder gegenüber einer der in § 206 genannten Perso
 nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben
 werden.
 85
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 V. Strafverfahren
@@ -3584,7 +3588,7 @@ Verschulden, die Strafe sowie die Verfahrenskosten.
 Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 989); in Kraft am 1. Jan. 2009.
 
 87
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2
@@ -3670,7 +3674,7 @@ werden nach Massgabe der für die hinterzogenen Steuern geltenden Steuerfüsse a
 3
 Die Übrigen Bussen fallen je zur Hälfte an den Kanton und die entsprechende Einwohnergemeinde.
 89
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 2. Kapitel
@@ -3747,7 +3751,7 @@ begannen oder fällig wurden oder die vor dem 1. Januar 2002 zu laufen beginnen 
 dem 1. Januar 1987 begründet wurde, sind wie folgt steuerbar:
 a) zu 60 Prozent der Einkünfte, wenn die Leistungen (wie Einlagen, Beiträge, Prämienzahlungen), auf denen der Anspruch der steuerpflichtigen Person beruht, ausschliesslich von der steuerpflichtigen Person erbracht worden sind;
 91
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 b) zu 80 Prozent der Einkünfte, wenn die Leistungen, auf denen der Anspruch der steuerpflichtigen Person beruht, nur zum Teil, mindestens aber
@@ -3822,7 +3826,7 @@ werden.
 Überträgt eine Kapitalgesellschaft oder Genossenschaft, die nicht unter
 § 68 und § 69 fällt, eine Beteiligung von mindestens 20 Prozent am Grundoder Stammkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, so wird für die
 Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Die betreffenden Beteiligungen gehören weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteili93
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 632.1
 gungen. In der Höhe der Differenz kann die Kapitalgesellschaft oder Genossenschaft eine unbesteuerte Reserve bilden. Am 31. Dezember 2006 wird die
@@ -3889,4 +3893,4 @@ GS 9, 345
 2)
 
 95
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
