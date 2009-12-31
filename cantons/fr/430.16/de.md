@@ -1,126 +1,103 @@
 ---
 jurisdiction: "FR"
 number: "430.16"
-title: "Beschluss über die Einschreibegebühr der immatrikulierten Studierenden, der regelmässigen und der freien Hörer der Universität Freiburg"
+title: "Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg --> 431.0.16"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/21060/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4808"
 format: "pdf"
 ---
 
 430.16
-Beschluss
-vom 22. Dezember 1992
+Verordnung
+vom 12. Januar 2010
 
-über die Einschreibegebühr der immatrikulierten
-Studierenden, der regelmässigen und der freien Hörer der
-Universität Freiburg
+über die Einschreibegebühr der Studierenden und der
+Hörerinnen und Hörer der Universität Freiburg
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 1. Dezember 1899 betreffend die Organisation
-der Universität;
-gestützt auf das Gesetz vom 27. November 1970 zur Ergänzung und
-Abänderung des Gesetzes vom 1. Dezember 1899 über die Organisation
-der Universität;
+gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
-Bei der Erstellung des Staatsvoranschlags für das Jahr 1993 mussten in
-allen Sektoren der kantonalen Verwaltung grössere Anstrengungen
-unternommen werden, um die Ausgaben zu vermindern und die
-Einnahmen zu erhöhen. Bei der Suche nach Lösungen mit der
-Staatswirtschaftskommission musste der Staatsrat eine Erhöhung der
-Einschreibegebühr für die immatrikulierten Studierenden und die Hörer
-der Universität Freiburg ins Auge fassen. Diese Gebühren wurden für die
-ausländischen Studierenden seit 1977 und für die Studierenden aus
-Freiburg und der übrigen Schweiz seit 1986 nicht mehr geändert.
-Ausserdem sind mit dem Inkrafttreten des Reglements vom 15. Januar
-1992 über die Zulassung und die Einschreibung an der Universität
-Freiburg mehrere Artikel des Beschlusses vom 1. März 1918 betreffend die
-Entrichtung der Kollegiengelder durch die Studierenden und Hörer der
-Hochschule überholt.
-Auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
+Letztmals wurde im Dezember 2001 eine Erhöhung der
+Einschreibegebühren der Universität Freiburg beschlossen. Eine Erhöhung
+um 40 Franken pro Semester rechtfertigt sich durch die seither aufgelaufene
+Teuerung. Der neue Betrag bewegt sich im Mittelfeld der Beträge, die von
+einer Mehrheit der Schweizer Universitäten verlangt werden, und liegt weit
+unter den Ansätzen der Universität St. Gallen und der Universität des
+Tessins.
+Die Einschreibegebühr für die Hörerinnen und Hörer wurde ebenfalls
+entsprechend angepasst.
+Da am Beschluss vom 22. Dezember 1992, mit dem die
+Universitätsgebühren bisher festgelegt wurden, mehrere formelle
+Anpassungen nötig sind, auch was den Titel betrifft, soll er durch diese
+Verordnung ersetzt werden.
+Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
+Art. 1
+Die an der Universität Freiburg zugelassenen Studierenden und Hörerinnen
+und Hörer entrichten innert der vom Rektorat festgelegten Frist
+Semestergebühren, die sich aus einer Grund- und einer Einschreibegebühr
+zusammensetzen.
+Art. 2
+Die Grundgebühr wird vom Rektorat festgelegt.
 
 1
 
-Universität, Einschreibegebühr – B
+Universität, Einschreibegebühr – V
 
 430.16
 
-Art. 1
-Die immatrikulierten Studierenden, die regelmässigen und die freien Hörer
-entrichten der Universität in jedem Semester eine Gebühr, die sich aus der
-Grund- und der Einschreibegebühr zusammensetzt.
-Art. 2
-Die Grundgebühr für die immatrikulierten Studierenden, die regelmässigen
-und die freien Hörer wird gemäss Artikel 18 Abs. 1 des Reglements vom
-15. Januar 1992 über die Zulassung und die Einschreibung an der
-Universität Freiburg festgelegt.
 Art. 3
-Für die immatrikulierten Studierenden beträgt die Einschreibegebühr:
-a) 500 Franken pro Semester für Schweizer und Liechtensteiner, für
-Ausländer, deren Eltern ihren Wohnsitz in der Schweiz oder in
-Liechtenstein
+Für die Studierenden beträgt die Einschreibegebühr:
+a) 540 Franken pro Semester für Studierende, die schweizerische oder
+liechtensteinische Staatsangehörige sind, für ausländische Studierende,
+deren Eltern ihren Wohnsitz in der Schweiz oder in Liechtenstein
 haben,
-sowie
+und
 für
-Ausländer
+ausländische
+Studierende
 mit
+einer
 Niederlassungsbewilligung;
-b) 650 Franken pro Semester für die übrigen Studierenden.
+b) 690 Franken pro Semester für die übrigen Studierenden.
 Art. 4
-Die regelmässigen Hörer entrichten die gleiche Einschreibegebühr wie die
-immatrikulierten Hörer.
+Doktorandinnen
+und
+Doktoranden,
+Postdoktorandinnen
+und
+Postdoktoranden sowie beurlaubte Studierende sind von der Bezahlung der
+Einschreibegebühr befreit.
 Art. 5
-1 Die freien Hörer entrichten jedes Semester für Vorlesungen oder
-Seminare eine Einschreibegebühr von 20 Franken pro Wochenstunde.
-2 Die über 62jährigen freien Hörer entrichten eine Einschreibepauschale
-von 20 Franken pro Semester.
+Ausnahmsweise kann das Rektorat den Studierenden die Einschreibegebühr
+aus sozialen Gründen ganz oder teilweise erlassen.
 Art. 6
-1 Ausnahmsweise kann die Einschreibegebühr aus sozialen Gründen ganz
-oder teilweise erlassen werden.
-2 Entsprechende Gesuche sind an das Rektorat zu richten, das sie prüft und
-entscheidet. Das Rektorat teilt seinen Entscheid dem Betroffenen
-schriftlich mit.
+1 Für die Hörerinnen und Hörer beträgt die Einschreibegebühr 22 Franken
+
+pro gewählte Semesterwochenstunde.
+Ab dem Jahr, in welchem sie 65 Jahre alt werden, entrichten die
+Hörerinnen und Hörer eine pauschale Einschreibegebühr von 22 Franken.
 
 2
-
-430.16
-
-Universität, Einschreibegebühr – B
 
 Art. 7
-Beurlaubte Studierende und Personen, die ein Lizentiat oder einen
-akademischen Titel besitzen und sich auf ein Doktorat vorbereiten, sind
-von der Entrichtung der Einschreibegebühr entbunden.
+Die Semestergebühren werden von der Universität erhoben.
 Art. 8
-Die Gebühren
-Staatsrechnung.
+Der Beschluss vom 22. Dezember 1992 über die Einschreibegebühr der
+immatrikulierten Studierenden, der regelmässigen und der freien Hörer der
+Universität Freiburg (SGF 430.16) wird aufgehoben.
 
-bilden
+2
 
-Bestandteile
+Universität, Einschreibegebühr – V
 
-des
-
-Voranschlags
-
-und
-
-der
+430.16
 
 Art. 9
-Die Gebühren werden von der zentralen Verwaltung der Universität
-Freiburg erhoben.
-Art. 10
-Der Beschluss vom 1. März 1918 betreffend die Entrichtung der
-Kollegiengelder durch die Studenten und Hörer der Hochschule wird
-aufgehoben.
-Art. 11
-1 Dieser Beschluss tritt am 1. März 1993 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Diese Verordnung wird rückwirkend auf den 1. Januar 2010 im Hinblick
+auf das akademische Jahr 2010/11 in Kraft gesetzt.
 
 3
