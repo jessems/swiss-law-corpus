@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/172.11-062.html"
+version: "2010-01-01"
+source: "https://zh.odat.ch/cc/172.11-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -904,19 +904,18 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 4.2 Administrativ angegliederte Einheiten
   - a. Zürcher Verkehrsverbund ZVV
 
-### 5. Gesundheitsdirektion
+### 5. Gesundheitsdirektion[^6]
 
 - 5.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Psychiatrische Universitätsklinik Zürich
   - b. Psychiatriezentrum Rheinau
-  - c. Psychiatrie-Zentrum Hard
-  - d. Integrierte Psychiatrie Winterthur
-  - e. Kinder- und Jugendpsychiatrischer Dienst
-  - f. Zentralwäscherei Zürich
-  - g. Kantonsapotheke
-  - h. Kantonale Heilmittelkontrolle
-  - i. Kantonales Laboratorium
-  - j. Veterinäramt
+  - c. Integrierte Psychiatrie Winterthur
+  - d. Kinder- und Jugendpsychiatrischer Dienst
+  - e. Zentralwäscherei Zürich
+  - f. Kantonsapotheke
+  - g. Kantonale Heilmittelkontrolle
+  - h. Kantonales Laboratorium
+  - i. Veterinäramt
 
 ### 6. Bildungsdirektion
 
@@ -958,7 +957,7 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 |---|---|
 | 4.2 Amt für Verkehr | Gesamter Aufgabenbereich. |
 
-### 5. Gesundheitsdirektion
+### 5. Gesundheitsdirektion[^6]
 
 | 5.1 Veterinäramt | Gesamter Aufgabenbereich, ausgenommen Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Tierärztin oder Tierarzt. |
 |---|---|
@@ -970,18 +969,20 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 | 5.4 Heilmittelkontrolle | Gesamter Aufgabenbereich, ausgenommen Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Apothekerin, Apotheker, Drogistin, Drogist, Augenoptikerin oder Augenoptiker. |
 | 5.5 Psychiatrische Universitätsklinik Gesamter Zürich | Aufgabenbereich. |
 | 5.6 Psychiatriezentrum Rheinau | Gesamter Aufgabenbereich. |
-| 5.7 Psychiatrie-Zentrum Hard | Gesamter Aufgabenbereich. |
-| 5.8 Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
-| 5.9 Kinder- und Jugendpsychiatrischer Dienst | Gesamter Aufgabenbereich. |
-| 5.10 Zentralwäscherei Zürich | Gesamter Aufgabenbereich. |
+| 5.7 Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
+| 5.8 Kinder- und Jugendpsychiatrischer Dienst | Gesamter Aufgabenbereich. |
+| 5.9 Zentralwäscherei Zürich | Gesamter Aufgabenbereich. |
 
-### 6. Bildungsdirektion
+### 6. Bildungsdirektion[^7]
 
 | 6.1 Hochschulamt | Anordnungen im Vollzug des Fachhochschulgesetzes. |
 |---|---|
-| 6.2 Mittelschul- und Berufsbildungsamt | Anordnungen betreffend Lohneinstufung, Urlaub, Entlassung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen. |
-| 6.3 Volksschulamt | Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1 und 4, 10, 14 Abs. 2 und 20. |
+| 6.2 Mittelschul- und Berufsbildungsamt | Anordnungen betreffend Lohneinstufung, Urlaub, Entlastung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen. |
+| 6.3 Volksschulamt | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG. |
 | 6.4 Amt für Jugend und Berufsberatung | a. Ausrichtung und Rückforderung von Ausbildungsbeiträgen, b. Aufsicht über die Adoptionsvermittlung. |
+
+| Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
+|---|---|
 
 ### 7. Baudirektion
 
@@ -993,3 +994,5 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 [^3]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 [^4]: LS 170.4.
 [^5]: LS 170.7.
+[^6]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
+[^7]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
