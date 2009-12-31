@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.110"
 title: "Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17190/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/17192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3958"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ SG 329.100.
 2005 (wirksam seit 1. 7. 2005.
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 329.110
 
@@ -145,7 +145,7 @@ Gesundheitsdepartement9) die Bewilligung einschränken oder entziehen.
 7)
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 329.110
 
@@ -209,8 +209,8 @@ werden, wenn für die angemessene Betreuung der Patientin oder des
 Patienten ein bedeutender täglicher Pflegeaufwand erforderlich ist und
 erbracht wird.
 2
-Der minimale erforderliche Pflegeaufwand muss mindestens 1½
-Stunden betragen und eine Voraussetzung für die Erhaltung der Selbständigkeit bzw. die Verhinderung einer Heim- oder Spitaleinweisung
+Der minimale erforderliche Pflegeaufwand muss mindestens
+1 Stunde betragen und eine Voraussetzung für die Erhaltung der Selbständigkeit bzw. die Verhinderung einer Heim- oder Spitaleinweisung
 der zu pflegenden Person sein. Die intensiven Hilfeleistungen müssen
 mehrere der nachstehenden Lebensaktivitäten umfassen:
 – An- und Auskleiden,
@@ -225,32 +225,32 @@ zur Erhaltung der Mobilität und anderer lebensnotwendiger Techniken.
 3
 An die Kosten für die Pflege zu Hause von behinderten oder chronischkranken Minderjährigen kann ein Beitrag geleistet werden, wenn
 ein die altersgemäss übliche Betreuung und Pflege übersteigender
-Pflegeaufwand von mehr als 1½ Stunden pro Tag nachgewiesen wird
-und dadurch ein Aufenthalt in einem Spital, in einem Schulheim, in
-einer spezialisierten Betreuungsinstitution oder in einem Pflegeheim
-vermieden werden kann.
+Pflegeaufwand von mehr als 1 Stunde pro Tag nachgewiesen wird und
+dadurch ein Aufenthalt in einem Spital, in einem Schulheim, in einer
+spezialisierten Betreuungsinstitution oder in einem Pflegeheim vermieden werden kann.
 4
 Bedarf eine Patientin oder ein Patient aus medizinischen Gründen
 der ständigen Überwachung, so können Pflegebeiträge auch dann zugesprochen werden, wenn die direkten Hilfeleistungen einen Aufwand
-von weniger als 1½ Stunden benötigen.
+von weniger als 1 Stunde benötigen.
 5
 Die pflegebedürftige Person muss seit mindestens einem Jahr zivilrechtlichen Wohnsitz im Kanton Basel-Stadt haben.
 Einschränkungen
 § 9.15) Es werden keine Beiträge entrichtet:
 a) wenn die Pflege gemäss § 8 Abs. 2 oder Abs. 3 ganz oder überwiegend von subventionierten Institutionen erbracht wird, so dass die
-zusätzlich zu erbringende Pflegeleistung keinen täglichen Aufwand von minimal 1½ Stunden erfordert;
+zusätzlich zu erbringende Pflegeleistung keinen täglichen Aufwand von minimal 1 Stunde erfordert;
 
 14)
 
-§ 8: Abs. 1 und 3 (Abs. 3 ursprünglich eingefügt durch RRB vom 18. 10. 1994,
-wodurch die bisherigen Abs. 3 und 4 zu Abs. 4 und 5 wurden) in der Fassung
-des RRB vom 20. 4. 2004 (wirksam seit 1. 5. 2004); Liste in Abs. 2 ergänzt durch
-RRB vom 18. 10. 1994 (wirksam seit 1. 1. 1995).
+§ 8: Abs. 1 in der Fassung des RRB vom 20. 4. 2004 (wirksam seit 1. 5. 2004);
+Abs. 2, 3 (Abs. 3 ursprünglich eingefügt durch RRB vom 18. 10. 1994, wodurch
+die bisherigen Abs. 3 und 4 zu Abs. 4 und 5 wurden) und 4 in der Fassung des
+RRB vom 27. 10. 2009 (wirksam seit 1. 1. 2010).
 15)
-§ 9 in der Fassung des RRB vom 20. 4. 2004 (wirksam seit 1. 5. 2004).
+§ 9: lit. a in der Fassung des RRB vom 27. 10. 2009 (wirksam seit 1. 1. 2010);
+lit. b und c in der Fassung des RRB vom 20. 4. 2004 (wirksam seit 1. 5. 2004).
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 329.110
 
@@ -340,7 +340,7 @@ viel entrichtete Beiträge sind zurückzuerstatten.21)
 20)
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 329.110
 
