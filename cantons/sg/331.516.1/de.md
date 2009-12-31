@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.516.1"
 title: "Regierungsbeschluss über die Genehmigung des Tarifvertrags über den Taxpunktwert zu TARMED zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer Krankenversicherer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/74370/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/74372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14725"
 format: "pdf"
 ---
@@ -25,9 +25,9 @@ Art. 1.
 1 Der zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer
 Krankenversicherer abgeschlossene Tarifvertrag3 über den Taxpunktwert zu
 TARMED vom 12. Dezember 2006 wird genehmigt.
-Art. 1a. 4
+Art. 1a.4
 1 Der zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer
-Krankenversicherer am 22. Dezember 2008 vereinbarte Anhang A zum
+Krankenversicherer am 7. Januar 2010 vereinbarte Anhang A zum
 Tarifvertrag wird genehmigt.
 Art. 2.
 1 Der Regierungsbeschluss zum Tarifvertrag über den TARMEDTaxpunktwert für Vergütungen der Krankenversicherer für ambulante
@@ -40,12 +40,12 @@ Art. 4.
 die Krankenversicherung vom 18. März 19946 Beschwerde an den Bundesrat
 erhoben werden.
 
-1 nGS 42-45. Im Amtsblatt veröffentlicht am 22. Januar 2007, ABl 2007,
-299; in Vollzug ab 1. Januar2006. Geändert durch Nachtrag vom 24. Februar
-2009, nGS 44-64.
+1 nGS 42-45; nGS 44-65. Im Amtsblatt veröffentlicht am 22. Januar 2007,
+ABl 2007, 299; in Vollzug ab 1. Januar 2006. Geändert durch Nachtrag vom
+24. Februar 2009, nGS 44-64; II. Nachtrag vom 9. Februar 2010, nGS 45-53.
 2 SR 832.10.
 3 Zu beziehen beim Amt für Gesundheitsversorgung des Kantons St.Gallen,
 Gesundheitsdepartement, Davidstrasse 27, 9001 St.Gallen.
-4 Fassung gemäss Nachtrag.
+4 Fassung gemäss II. Nachtrag.
 5 nGS 39-85 (sGS 331.516.1.).
 6 SR 832.10.
