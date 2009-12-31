@@ -4,8 +4,8 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le projet pilote «Budget d’assistance»
 
 831.203
 
-du 10 juin 2005 (Etat le 1er janvier 2009)
+du 10 juin 2005 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu la let. b des dispositions finales de la modification du 21 mars 2003
@@ -411,9 +411,11 @@ les personnes atteintes d’un handicap psychique ou mental
 1 Un supplément peut être accordé aux personnes atteintes d’un handicap psychique
 
 ou mental durant les phases aiguës.
-2 Le montant maximal du budget d’assistance, additionné des suppléments, ne dé-
+2 Le
 
-passera pas dix fois le montant du forfait d’assistance.
+montant maximal du budget d’assistance, additionné des suppléments, ne
+dépassera pas dix fois le montant du forfait d’assistance.
+
 3 Si la phase aiguë dure au moins trois mois sans interruption notable, l’art. 17, al. 3,
 
 est applicable.
@@ -535,10 +537,14 @@ Entrée en vigueur et durée de validité
 
 31 décembre 2008.
 2 La présente ordonnance est prorogée jusqu’au 31 décembre 2009.14
+3 La présente ordonnance est prorogée jusqu’au 31 décembre 2011.15
 
 14
+15
 
 8
 
 Introduit par le ch. I de l’O du 21 déc. 2007, en vigueur depuis le 1er janv. 2009
 (RO 2008 129).
+Introduit par le ch. I de l’O du 17 juin 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 3171).

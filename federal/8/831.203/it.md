@@ -4,15 +4,15 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza»"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 831.203
 Ordinanza
 concernente il progetto pilota «Budget di assistenza»
-del 10 giugno 2005 (Stato 1° gennaio 2009)
+del 10 giugno 2005 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 vista la lettera b delle disposizioni finali della modifica del 21 marzo 2003 della legge
@@ -527,13 +527,18 @@ presente ordinanza entra in vigore il 1° agosto 2005 con effetto sino al
 2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
 2009.14
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2011.15
 
 12
 13
 14
+15
 
 8
 
 RS 831.201
 RS 831.232.51
 Introdotto dal n. I dell’O del 21 dic. 2007, in vigore dal 1° gen. 2009 (RU 2008 129).
+Introdotto dal n. I dell'O del 17 giu. 2009, in vigore dal 1° gen. 2009 (RU 2009 3171).
