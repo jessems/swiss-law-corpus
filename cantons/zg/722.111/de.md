@@ -3,15 +3,15 @@ jurisdiction: "ZG"
 number: "722.111"
 title: "Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110272/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/110275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20626"
 format: "pdf"
 ---
 
 722.111
 
-Vollziehungsverordnung
+Verordnung
 zum Gesetz über die Gebäudeversicherung
 vom 29. Januar 19801)
 
@@ -44,7 +44,7 @@ GS 21, 393
 BGS 722.11
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 722.111
 §2
@@ -132,7 +132,7 @@ Siehe R vom 16. Sept. 1980 betr. Ermittlung der Versicherungswerte und Schadenab
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 722.111
 III. Finanzierung
@@ -142,44 +142,48 @@ Massgebende Werte für die Prämienberechnung
 Bemessungsgrundlage für die Prämien bildet jeweils der auf tausend
 Franken aufgerundete Versicherungswert.
 2
-Für die Berechnung der Bauversicherungsprämie wird auf den bei Bauvollendung ermittelten Versicherungswert abgestellt. Liegt jedoch die vom
-Gebäudeeigentümer beantragte Deckungssumme unter diesem Wert, so wird
-für die Berechnung der Prämie auf die beantragte Deckungssumme abgestellt.
+Für die Berechnung der Bauversicherungsprämie wird auf den bei
+Bauvollendung ermittelten Versicherungswert abgestellt. Liegt jedoch die
+vom Gebäudeeigentümer beantragte Deckungssumme unter diesem Wert, so
+wird für die Berechnung der Prämie auf die beantragte Deckungssumme
+abgestellt.
 3
 Die eidgenössische Stempelabgabe auf Versicherungsprämien ist in der
 Grundprämie, der Bauversicherungsprämie und in der Prämie für die Zusatzversicherung nicht enthalten und wird separat ausgewiesen und in Rechnung
 gestellt.1)
 § 81)
-Grundprämie
+Grundprämie mit Feuerschutzabgabe
 1
 Die einheitliche Grundprämie beträgt 0,55 Promille des jeweiligen auf
 tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10
 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
 2
-11 Rappen der Grundprämie der Gebäudeversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt.
+Acht Rappen der Grundprämie der Gebäudeversicherung sind für die
+Schadensverhütung und -bekämpfung bestimmt.2)
 § 91)
-Bauversicherungsprämie
+Bauversicherungsprämie mit Feuerschutzabgabe
 1
 Die Prämie für die Bauversicherung beträgt 50 Prozent der Grundprämie, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen
 auf- oder abgerundet.
 2
-Fünfeinhalb Rappen der Prämie für die Bauversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt.
+Vier Rappen der Prämie für die Bauversicherung sind für die Schadensverhütung und -bekämpfung bestimmt.2)
 § 101)
-Prämie für die Zusatzversicherung
+Prämie für die Zusatzversicherung mit Feuerschutzabgabe
 1
 Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten
-Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
-2
-11 Rappen für die Prämie der Zusatzversicherung sind für die Schadensverhütung und -bekämpfung bestimmt.
 1)
+2)
 
 4
 
 Fassung gemäss Änderung vom 19. Sept. 2007 (GS 29, 339); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 23. Juni 2009 (GS 30, 157); in Kraft am 1. Jan. 2010.
 
 722.111
+Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
+2
+Acht Rappen für die Prämie der Zusatzversicherung sind für die
+Schadensverhütung und -bekämpfung bestimmt.1)
 § 11
 Prämienbezug
 1
@@ -191,13 +195,12 @@ Tagen zu bezahlen.
 Bei der Bauversicherung erfolgt der Prämienbezug nach der Einschätzung bei Bauvollendung. Die Prämie wird erhoben für den Zeitraum zwischen der Deckungszusage und der Einschätzung. Angebrochene Monate
 werden voll berechnet. Die Gebäudeversicherung kann in besonderen Fällen
 angemessene Vorauszahlungen verlangen.
+
 IV. Leistungen
 § 12
 Wiederherstellung
 1
-Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten
-Eigentümer oder dessen Rechtsnachfolgern am Schadenort mit der gleichen
-Zweckbestimmung und mindestens zum gleichen Wert wiederaufgebaut worden ist.
+Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten Eigentümer oder dessen Rechtsnachfolgern am Schadenort mit der gleichen Zweckbestimmung und mindestens zum gleichen Wert wiederaufgebaut worden ist.
 2
 Ist die vollständige Erfüllung dieser Voraussetzungen dem Eigentümer
 nicht möglich oder zumutbar, so wird das Gebäude dennoch als wiederhergestellt betrachtet. In diesem Falle setzt sie die Entschädigung unter billiger Berücksichtigung der gesamten Umstände fest.
@@ -206,20 +209,22 @@ Wird ein beschädigtes Gebäude veräussert, so gehen die Entschädigungsansprü
 Forderungsabtretung der schriftlichen Anzeige des Veräusserers.
 § 13
 Bagatellschäden
-Ein Feuerschaden im Sinne von § 21 des Gesetzes, der gesamthaft den Betrag von Fr. 200.– nicht übersteigt, wird nicht vergütet.1)
+Ein Feuerschaden im Sinne von § 21 des Gesetzes, der gesamthaft den Betrag von Fr. 200.– nicht übersteigt, wird nicht vergütet.2)
+1)
+2)
+
+Fassung gemäss Änderung vom 23. Juni 2009 (GS 30, 157); in Kraft am 1. Jan. 2010.
+Fassung gemäss Änderung vom 22. Juni 2004 (GS 28, 117); in Kraft am 1. Jan. 2005.
+
+5
+2. A. – 1. 1. 2010 – 9
+
+722.111
 § 14
 Selbstbehalt
 Bei Elementarschäden hat der Eigentümer zehn Prozent des Schadens,
 mindestens aber Fr. 400.– und höchstens Fr. 4000.– je Gebäude und Ereignis
 selbst zu tragen.1)
-1)
-
-Fassung gemäss Änderung vom 22. Juni 2004 (GS 28, 117); in Kraft am 1. Jan. 2005.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-722.111
 § 15
 Verzinsung
 1
@@ -249,12 +254,13 @@ einzuladen.
 Das Ergebnis ist dem Eigentümer schriftlich mitzuteilen.
 4
 Das Vorgehen bei der Schadenaufnahme und -abschätzung wird in
-einem Reglement festgehalten1).
-
+einem Reglement festgehalten2).
 1)
+2)
 
 6
 
+Fassung gemäss Änderung vom 22. Juni 2004 (GS 28, 117); in Kraft am 1. Jan. 2005.
 Siehe R vom 16. Sept. 1980 betr. Ermittlung der Versicherungswerte und die Schadenabschätzung von
 Gebäuden (BGS 722.112).
 
@@ -268,4 +274,4 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
