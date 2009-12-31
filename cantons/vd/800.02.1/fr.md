@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.02.1"
 title: "RÈGLEMENT d'application de la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2009-09-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a2e6515e-9287-4cd7-977a-c4385987fafe/html"
+version: "2010-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/785ee4dc-c605-4ad2-add2-8e0c4c9c581d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24221"
 format: "portal-html"
 ---
@@ -53,13 +53,7 @@ arrête
 
 <sup>3</sup> Les clients sont autorisés à prendre leur consommation dans le fumoir.
 
-###### Art. 5[^3] – b) Petits établissements
-
-<sup>1</sup> Les établissements dont la masse salariale annuelle soumise à l'AVS est inférieure à CHF 100'000.– peuvent demander au département en charge de l'application de la loi sur les auberges et les débits de boissons (LADB) la création d'un fumoir dans une pièce existante, dans la mesure où celle-ci ne représente pas plus de la moitié de la surface dévolue au service.
-
-<sup>2</sup> Sur la base d'une demande écrite et justifiée, notamment au regard de la faible fréquentation du fumoir, ces établissements peuvent demander au département en charge de l'application de la LADB une dérogation à l'article 7, alinéa 1 du présent règlement dans la mesure où le fumoir qu'ils prévoient dispose d'une ventilation suffisante.
-
-<sup>3</sup> Pour le surplus, le fumoir doit répondre aux exigences de la loi et du présent règlement.
+###### Art. 5 …[^3]
 
 ###### Art. 6 c) Interventions exceptionnelles de nettoyage
 
@@ -71,7 +65,7 @@ arrête
 
 ###### Art. 7 d) Ventilation[^4]
 
-<sup>1</sup> Le fumoir doit être équipé d'une ventilation mécanique permettant un renouvellement d'air conforme à la norme SIA 382/1, avec diffusion d'air par flux laminaire.
+<sup>1</sup> Lorsqu'il dispose d'une fenêtre ou d'une ouverture sur l'extérieur permettant une aération régulière, le fumoir doit être équipé d'une ventilation mécanique répondant au minimum aux normes fixées par l'annexe III du règlement d'application de la loi sur l'aménagement du territoire et les constructions pour les locaux de fumeurs. A défaut, le fumoir doit être équipé d'une ventilation mécanique permettant un renouvellement d'air conforme à la norme SIA 382/1, avec diffusion d'air par flux laminaire.
 
 <sup>2</sup> Aucun transfert d'air chargé de fumée et d'odeur du local fumeur vers d'autres parties du système de ventilation ne doit être possible. Un dispositif de commande indépendant doit permettre l'enclenchement de la ventilation du fumoir en fonction des horaires d'utilisation de ce dernier et l'adaptation correspondante des débits des ventilateurs qui utilisent les mêmes conduits.
 
