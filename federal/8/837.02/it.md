@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20091201-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° dicembre 2009)
+del 31 agosto 1983 (Stato 1° gennaio 2010)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -50,7 +50,7 @@ persone disoccupate o minacciate dalla disoccupazione.
 RU 1983 1205
 1
 Nuova abbreviazione giusta il n. I dell’O del 28 ago. 1991 in vigore dal 1° gen. 1992
-(RU 1991 2132). Di questa modificazione è tenuto conto in tutto il presente testo.
+(RU 1991 2132). Di questa modifica è tenuto conto in tutto il presente testo.
 2
 RS 830.1
 3
@@ -5076,14 +5076,13 @@ Cantone Giura
 30 aprile 2010
 
 Cantone di
-Neuchâtel, regioni
-MS 103 e MS 104
+Neuchâtel
 
 30 anni e oltre
 
 120
 
-1° settembre 2009–
+1° gennaio 2010–
 28 febbraio 2010
 
 Cantone di Vaud
@@ -5099,7 +5098,8 @@ Cantone di Vaud
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
 dell’O del 19 ago. 2009 (RU 2009 4237). Aggiornato dal n. I delle O del 14 ott. 2009
-(RU 2009 5267) e dell'11 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 5859).
+(RU 2009 5267), dell'11 nov. 2009 (RU 2009 5859) e del 27 nov. 2009, in vigore dal
+1° gen. 2010 (RU 2009 6561).
 
 75
 
