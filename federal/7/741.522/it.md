@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordinanza del 28 settembre 2007 che disciplina l'esercizio della professione di maestro conducente (Ordinanza sui maestri conducenti, OMaeC)"
 short: "OMaeC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di maestro conducente
 741.522
 
 (Ordinanza sui maestri conducenti, OMaeC)
-del 28 settembre 2007 (Stato 1° gennaio 2008)
+del 28 settembre 2007 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3, 25 capoverso 2 lettera c, 103 capoverso 1 e
@@ -973,266 +973,16 @@ cosciente dell’impatto sull’ambiente.
 O sui maestri conducenti
 
 741.522
-Allegato 2
-(art. 31 cpv. 3)
+Allegato 211
 
-Formazione secondo il diritto transitorio
-I. Formazione
-1.
+11
 
-Requisiti
+In vigore fino al 31 dic. 2009 (vedi l’art. 32 cpv. 2 qui avanti).
 
-1.1
-
-Chi intende conseguire l’abilitazione a maestro conducente, deve presentare
-all’autorità competente del Cantone di domicilio una domanda corredata di
-curriculum vitae, indicante la categoria di abilitazione ambita nonché i corsi
-di formazione svolti in precedenza. Alla domanda devono essere allegati i
-certificati professionali.
-
-1.2
-
-È ammesso alla formazione chi:
-a. ha compiuto il 22° anno d’età;
-b. prova di aver superato l’esame finale di un tirocinio o di un’altra formazione professionale equivalente;
-c. possiede, da almeno due anni, la licenza di condurre svizzera e durante
-questo periodo di tempo ha guidato veicoli a motore senza commettere
-infrazioni alle norme della circolazione pericolose per la sicurezza del
-traffico;
-d. ha avuto una condotta tale da garantire l’esercizio irreprensibile della
-professione;
-e. presenta una perizia attestante la sua idoneità in materia di psicologia
-del traffico;
-f. ha superato l’esame preliminare secondo l’articolo 31 capoverso 3.
-
-1.3
-
-Gli esperti della circolazione che desiderano ottenere l’abilitazione a maestro
-conducente devono completare la loro formazione e superare l’esame nelle
-materie su cui non verteva l’esame di esperto della circolazione.
-
-2.
-
-Formazione
-
-2.1
-
-I candidati devono frequentare una scuola professionale riconosciuta
-dall’USTRA. La commissione d’esame di cui al numero 6.1, consultato il
-Cantone di domicilio, può esonerare da questo obbligo i candidati che provano di avere acquisito in altro modo le conoscenze richieste.
-
-2.2
-
-La formazione deve fornire ai candidati all’abilitazione a maestro conducente per le categorie B, C e A le conoscenze delle materie d’esame secondo il
-numero II necessarie per un insegnamento adeguato e renderli idonei a
-impartire lezioni teoriche e pratiche di guida nonché a giudicare le prestazioni degli allievi conducenti.
-
-2.3
-
-Nell’ambito del programma di insegnamento e per esercitarsi secondo le
-istruzioni ricevute, i candidati all’abilitazione a maestro conducente per le
-categorie B, C e A impartiscono lezioni di guida, sotto sorveglianza, nella
 15
 
 741.522
 
-Circolazione stradale
-
-scuola professionale o presso un maestro conducente che funge da istruttore
-nella scuola professionale. Essi non possono impartire altre lezioni di guida
-a titolo professionale (art. 3) prima di aver conseguito l’abilitazione a maestro conducente.
-3.
-
-Scuole professionali
-
-3.1
-
-Le scuole professionali per maestri conducenti devono essere riconosciute
-dall’USTRA. L’atto di riconoscimento è rilasciato se:
-a. la direzione si fa garante di un’amministrazione irreprensibile della
-scuola e di una sorveglianza qualificata dell’insegnamento;
-b. la scuola professionale dispone di docenti idonei per i singoli gruppi di
-materie;
-c. la scuola dispone di un locale adatto e di materiale confacente;
-d. il programma e le materie di insegnamento offrono ogni garanzia per il
-raggiungimento della formazione prescritta.
-
-3.2
-
-Le scuole professionali devono far sì che la formazione impartita trasmetta
-ai maestri conducenti le conoscenze e le attitudini pedagogiche necessarie.
-Sulla base di esami scritti o di prove di insegnamento, esse devono assegnare
-a ogni candidato, per ogni gruppo di materie, una nota che comunicheranno
-alla commissione d’esame con la documentazione. Esse devono iscrivere i
-candidati all’esame presso la commissione d’esame competente del luogo in
-cui ha sede la scuola.
-
-3.3
-
-Se durante la formazione sorgono dubbi sulle capacità richieste al candidato,
-la scuola professionale organizza un esame intermedio e invita ad assistervi
-un rappresentante della commissione d’esame del Cantone di domicilio del
-candidato. Se il candidato non supera questo esame, la scuola professionale
-propone al Cantone di domicilio il rifiuto della licenza di maestro conducente.
-
-3.4
-
-L’USTRA può annullare l’atto di riconoscimento rilasciato alla scuola
-professionale se le condizioni per il rilascio non sono più adempiute o se la
-scuola professionale non ha più tenuto corsi di formazione da oltre due anni.
-
-4.
-
-Esami di maestro conducente
-
-4.1
-
-Al termine della formazione, i candidati all’abilitazione a maestro conducente delle categorie B, C e A devono sostenere un esame teorico, orale e scritto, nei gruppi di materie elencati al numero II. Devono sostenere inoltre un
-esame pratico, consistente nell’impartire una lezione teorica e una lezione
-pratica di guida al termine delle quali devono esprimere un giudizio
-sull’allievo.
-
-4.2
-
-Chi, dopo aver conseguito l’abilitazione a maestro conducente della categoria B, intende conseguire la licenza delle categorie C o A, deve sostenere un
-esame teorico nelle materie elencate ai numeri II.2 o II.3 e un esame pratico
-di maestro conducente. Il titolare della categoria III che intende conseguire
-l’abilitazione per le categorie B, C o A deve completare la formazione e
-
 16
-
-O sui maestri conducenti
-
-741.522
-
-sostenere un esame nei gruppi di materie che non gli sono stati necessari per
-l’attività svolta in precedenza.
-4.3
-
-Nel giudicare il risultato dell’esame di maestro conducente è tenuto conto
-delle note assegnate dalle scuole professionali.
-
-4.4
-
-La commissione d’esame deve notificare per scritto al candidato il risultato
-dell’esame e indicare le note finali per gruppo di materie, la nota di valutazione complessiva e, in caso di insuccesso, i rimedi giuridici. Essa deve
-comunicare il risultato dell’esame anche al Cantone di domicilio del candidato.
-
-5.
-
-Ripetizione degli esami
-
-5.1
-
-Il candidato che non ha superato l’esame di maestro conducente può presentarsi nuovamente all’esame al più presto dopo sei mesi. Se il candidato non
-supera nemmeno questo secondo esame, può ripresentarsi per un terzo e
-ultimo esame, non prima di sei mesi e dopo aver seguito corsi suppletivi.
-
-5.2
-
-Il secondo esame comprende solo i gruppi di materie in cui i risultati sono
-stati insufficienti in occasione del primo esame; il terzo esame comprende
-gli stessi gruppi di materie del secondo.
-
-6.
-
-Commissioni d’esame
-
-6.1
-
-I Cantoni istituiscono le commissioni d’esame cantonali o intercantonali.
-Queste devono essere composte in maggioranza di rappresentanti dei Cantoni, nonché di altri specialisti, segnatamente psicologi, pedagoghi e maestri
-conducenti.
-
-6.2
-
-Le commissioni d’esame svolgono gli esami di maestro conducente.
-
-6.3
-
-La competenza delle commissioni d’esame si estende ai candidati, ai maestri
-conducenti e alle scuole professionali dei Cantoni rappresentati nelle commissioni. I candidati che frequentano una scuola professionale esterna
-devono sempre sostenere l’esame di maestro conducente davanti alla commissione competente per il luogo in cui ha sede la scuola professionale; in
-questo caso, la commissione in cui è rappresentato il Cantone di domicilio
-del candidato può delegare un suo membro all’esame.
-
-6.4
-
-Le commissioni d’esame sorvegliano le scuole professionali.
-
-7.
-
-Procedura
-Le decisioni delle commissioni d’esame concernenti il risultato dell’esame
-di maestro conducente e degli esami di controllo possono essere impugnate
-mediante ricorso all’autorità cantonale competente per il rilascio dell’abilitazione a maestro conducente.
-
-17
-
-741.522
-
-Circolazione stradale
-
-II. Gruppi di materie per gli esami teorici di maestro conducente
-(n. I.2 e I.4)
-1.
-
-Per l’abilitazione a maestro conducente delle categorie B, C e A
-1° gruppo di materie: psicologia
-Psicologia del traffico, sviluppo della personalità, comunicazione.
-2° gruppo di materie: diritto in materia di circolazione stradale
-Norme della circolazione e segnaletica; responsabilità civile e assicurazioni;
-licenze; provvedimenti di diritto amministrativo; principi fondamentali del
-diritto penale in materia di circolazione e conoscenze delle infrazioni previste in quest’ambito; prescrizioni riguardanti lo sdoganamento di veicoli a
-motore e parti importati; prescrizioni riguardanti i maestri conducenti; prescrizioni sulla durata del lavoro e del riposo dei conducenti professionali di
-veicoli a motore; prescrizioni sul traffico internazionale.
-3° gruppo di materie: teoria della circolazione
-Modo di osservare la circolazione; ambiente rispetto alla circolazione;
-dinamica e tattica della circolazione; statistica del traffico; comportamento
-in caso di incidenti; pronto soccorso; pericoli e conseguenze derivanti
-dall’assunzione di bevande alcoliche e medicinali.
-4° gruppo di materie: matematica e tecnica dei veicoli a motore
-Operazioni fondamentali della matematica; statica, dinamica, cinematica;
-conoscenze dell’equipaggiamento, della costruzione e del funzionamento dei
-freni, dei fari, dei motori a combustione interna, dell’equipaggiamento elettrico e della trasmissione per quanto siano necessarie alla valutazione della
-sicurezza del funzionamento e il buono stato di marcia; conoscenze pratiche
-dei veicoli a motore per quanto siano necessarie al mantenimento del veicolo
-in buono stato.
-5° gruppo di materie: gestione aziendale
-Contabilità e calcolo dei costi.
-
-2.
-
-Nozioni supplementari per l’abilitazione a maestro conducente della
-categoria C
-Diritto in materia di circolazione stradale
-Norme e prescrizioni concernenti il traffico pesante: prescrizioni per la
-circolazione, l’uso dei veicoli , veicoli e trasporti speciali, il divieto di circolare la domenica e la notte, il trasporto di merci pericolose.
-Tecnica dei veicoli a motore e fisica
-Costruzione e funzionamento dei dispositivi di frenatura di autoveicoli
-pesanti e dei loro rimorchi, della trasmissione e dei congegni per il ribaltamento; generi e modo di funzionamento dei motori di autoveicoli pesanti;
-uso dei rimorchi; pneumatici e cerchioni; odocronografo; fisica applicata alla
-guida.
-
-18
-
-O sui maestri conducenti
-
-3.
-
-741.522
-
-Nozioni supplementari per l’abilitazione a maestro conducente della
-categoria A
-Tecnica del motoveicolo e fisica
-Nozioni pratiche sui motoveicoli e conoscenze della costruzione e dell’equipaggiamento dei diversi motoveicoli, segnatamente per quanto concerne
-pneumatici, freni, propulsione e trasmissione, impianto elettrico, per quanto
-siano necessarie alla valutazione della sicurezza d’esercizio e del buono stato di marcia; fisica applicata alla guida di motoveicoli a due e tre ruote.
-
-19
-
-741.522
-
-20
 
 Circolazione stradale
