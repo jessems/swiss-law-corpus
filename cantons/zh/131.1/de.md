@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gesetz über das Gemeindewesen"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/126183/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/126187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -18,13 +18,12 @@ Gesetz
 (Gemeindegesetz)
 (vom 6. Juni 1926)1
 Erster Titel: Gemeindeeinteilung und Gemeindeaufgaben
-§ 1. 1 Die Gemeinden werden eingeteilt in politische Gemeinden, A. Gemeindeevangelisch-reformierte Kirchgemeinden, römisch-katholische Kirch- einteilung
-gemeinden, Primarschulgemeinden und Schulgemeinden der Oberstufe.
+§ 1.70 1 Die Gemeinden werden eingeteilt in politische Gemein- A. Gemeindeeinteilung
+den, Primarschulgemeinden und Schulgemeinden der Oberstufe.
 2 Als Gemeinden im Sinne dieses Gesetzes gelten ferner die noch
-bestehenden Zivilgemeinden und die christkatholische Kirchgemeinde
-Zürich.
-§ 2. 1 Die Gemeinden können im gegenseitigen Einverständnis B. Verändeihre Grenzen bereinigen oder abändern. Grenzveränderungen be- rungen in
-der Gemeindedürfen der Genehmigung des Regierungsrates.
+bestehenden Zivilgemeinden.
+§ 2. 1 Die Gemeinden können im gegenseitigen Einverständnis B. Verändeihre Grenzen bereinigen oder abändern. Grenzveränderungen be- rungen in der
+Gemeindedürfen der Genehmigung des Regierungsrates.
 einteilung
 2 Gegen den Willen der Gemeinden darf eine Grenzveränderung
 I. Grenznur aus Gründen administrativer Zweckmässigkeit vorgenommen veränderungen
@@ -32,9 +31,7 @@ werden. Der Entscheid steht, wenn es sich um grössere, mit Wohnhäusern besetzt
 anderen Fällen dem Regierungsrat.
 3 Grenzveränderungen zwischen politischen Gemeinden haben,
 soweit nichts anderes bestimmt wird, eine entsprechende Änderung
-der Grenzen der übrigen Gemeindearten zur Folge. Handelt es sich um
-grössere, mit Wohnhäusern besetzte Gemeindeteile, so hört der
-Regierungsrat oder der Kantonsrat über die Änderung der Kirchgemeindegrenzen den Kirchenrat an.
+der Grenzen der übrigen Gemeindearten zur Folge.70
 4 Die Wirkung der Grenzveränderungen richtet sich nach den Bestimmungen der §§ 9−13.
 § 3. 1 Vereinigungen von politischen Gemeinden erfolgen durch II. Änderungen
 Beschluss des Kantonsrates, sofern alle beteiligten politischen Ge- im Bestand
@@ -47,8 +44,10 @@ zugeteilt werden soll.
 3 Widersetzt sich eine der beteiligten Gemeinden der Änderung
 der Gemeindeeinteilung oder wird durch sie die Zahl der Gemeinden
 vermehrt, so erfolgt sie durch Gesetz.
+§ 4. 1 Die Schulgemeinden können sich mit der politischen 2. SchulGemeinde oder mit anderen Schulgemeinden vereinigen. Solche gemeinden
+Beschlüsse unterliegen der Genehmigung des Regierungsrates.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 1
 
@@ -56,9 +55,6 @@ vermehrt, so erfolgt sie durch Gesetz.
 
 Gemeindegesetz
 
-2. Schulgemeinden
-
-§ 4. 1 Die Schulgemeinden können sich mit der politischen Gemeinde oder mit anderen Schulgemeinden vereinigen. Solche Beschlüsse unterliegen der Genehmigung des Regierungsrates.
 2 Der Kantonsrat kann von sich aus die Vereinigung von Schulgemeinden mit der politischen Gemeinde oder mit anderen Schulgemeinden anordnen, wenn die besonderen Verhältnisse der Gemeinden die Vereinigung als zweckmässig erscheinen lassen.
 3 Die Neubildung von Schulgemeinden, die eine Vermehrung der
 Zahl der bestehenden Gemeinden zur Folge hat, erfolgt durch Beschluss des Kantonsrates. Sie ist nur zulässig, wenn ein dringendes
@@ -66,12 +62,7 @@ Bedürfnis vorhanden ist und die neue Gemeinde ohne übermässige
 Beanspruchung des Staates und der Steuerpflichtigen die Mittel zur
 Deckung ihrer Ausgaben aufzubringen vermag.
 
-3. Kirchgemeinden
-
-§ 5. 1 Die Neubildung, Auflösung und Vereinigung von Kirchgemeinden erfolgt nach Anhören des Kirchenrates durch Beschluss
-des Kantonsrates.
-2 Neubildungen dürfen nur unter den in § 4 Abs. 3 genannten Voraussetzungen beschlossen werden.
-
+§ 5.71
 4. Zivilgemeinden
 
 § 6. 1 Die Auflösung und die Vereinigung von Zivilgemeinden mit
@@ -92,19 +83,18 @@ hiefür besondere Organe schaffen. Die Vorschriften über Zweck und
 Organisation solcher Zweckverbände bedürfen der Genehmigung des
 Regierungsrates.
 2 Zweckverbände können, wenn es für die Lösung von Gemeindeaufgaben notwendig ist, auch gegen den Willen einzelner Gemeinden
-geschaffen werden, und zwar Verbände von politischen und Kirchgemeinden durch Beschluss des Kantonsrates, Verbände von Schulund Zivilgemeinden durch Beschluss des Regierungsrates. Vor der
-Beschlussfassung über die Bildung eines Zweckverbandes von Kirchgemeinden ist der Kirchenrat anzuhören.
+geschaffen werden, und zwar Verbände von politischen Gemeinden
+durch Beschluss des Kantonsrates und Verbände von Schul- und Zivilgemeinden durch Beschluss des Regierungsrates.70
+3 Richtet sich die Kostenverteilung bei Gemeindeverbindungen
+ganz oder teilweise nach der Steuerkraft, wird die um einen allfälligen
+Steuerkraftausgleich berichtigte Steuerkraft der Verbandsgemeinden
+berücksichtigt.31
 
 2
 
 Gemeindegesetz
 
 131.1
-
-3 Richtet sich die Kostenverteilung bei Gemeindeverbindungen
-ganz oder teilweise nach der Steuerkraft, wird die um einen allfälligen
-Steuerkraftausgleich berichtigte Steuerkraft der Verbandsgemeinden
-berücksichtigt.31
 
 § 8.32 Der Staat kann an Veränderungen der Gemeindeeinteilung IV. StaatsSubventionen nach der finanziellen Leistungsfähigkeit bis zur vollen beiträge
 Höhe der anrechenbaren Ausgaben gewähren, insbesondere wenn
@@ -137,7 +127,10 @@ dahin zurückkehren und dieses Entscheidungsrecht innerhalb Jahresfrist vom Tage
 2 Auswärts wohnende Bürger, deren Bürgergemeinde gänzlich unter andere Gemeinden aufgeteilt wird, haben das Recht, zu erklären,
 welcher dieser Gemeinden sie angehören wollen. Machen sie von
 diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
-1. 1. 09 - 63
+§ 13. Die zur Neubildung, Auflösung oder Vereinigung zustän- 3. Behördendigen Organe entscheiden, ob während der Amtsdauer eine Neuwahl organisation
+der Behörden stattzufinden habe.
+
+1. 1. 10 - 67
 
 3
 
@@ -145,18 +138,12 @@ diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
 
 Gemeindegesetz
 
-3. Behördenorganisation
-
-§ 13. Die zur Neubildung, Auflösung oder Vereinigung zuständigen Organe entscheiden, ob während der Amtsdauer eine Neuwahl
-der Behörden stattzufinden habe.
-
 4. Änderung
 von Gemeindenamen
 
-§ 13 a.27 Über die Änderung von Gemeindenamen entscheidet
+§ 13 a.70 Über die Änderung von Gemeindenamen entscheidet
 der Kantonsrat auf Antrag des Regierungsrates und auf Ersuchen der
-Gemeinde. Für die Kirchgemeinden sind die kirchlichen Behörden
-zuständig.
+Gemeinde.
 
 C. Gemeindeaufgaben
 I. Im
@@ -196,6 +183,7 @@ beschlossener Erlass regelt das Nähere.
 Anstalten
 
 § 15 b.59 1 Politische Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben Anstalten errichten.
+2 Die Trägergemeinden beschliessen den Gründungsvertrag im selben Verfahren, in dem sie sich die Gemeindeordnung geben. Er enthält insbesondere die Regelungen gemäss § 15 a Abs. 2 und 3.
 
 4
 
@@ -203,7 +191,6 @@ Gemeindegesetz
 
 131.1
 
-2 Die Trägergemeinden beschliessen den Gründungsvertrag im selben Verfahren, in dem sie sich die Gemeindeordnung geben. Er enthält insbesondere die Regelungen gemäss § 15 a Abs. 2 und 3.
 3 Der Gründungsvertrag kann vorsehen, dass untergeordnete Vertragsänderungen von der Gemeindeversammlung oder vom Grossen
 Gemeinderat beschlossen werden können.
 4 Der Vertrag und seine Änderung unterliegen der Genehmigung
@@ -234,7 +221,7 @@ aufheben. Ebenso sind die Oberbehörden befugt, ihre Genehmigung
 zu widerrufen, sofern sich Übelstände zeigen, insbesondere wenn die
 Zivilgemeinden die ihnen übertragenen Aufgaben nicht in angemessener Weise erfüllen oder wenn sie ungebührlich belastet werden.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 5
 
@@ -305,7 +292,7 @@ Erwerbsverhältnissen des Eingebürgerten. Der Regierungsrat erlässt
 Bestimmungen über die Höhe der Gebühren für den Erwerb des
 Kantonsbürgerrechts und die Höchstbeträge der Einkaufsgebühren
 derjenigen Bürgerrechtsbewerber, zu deren Aufnahme die Gemeinde
-verpflichtet ist.2 Er kann die Gebühren nach der Dauer der Niederlassung oder aus andern Gründen abstufen oder erlassen.
+verpflichtet ist. Er kann die Gebühren nach der Dauer der Niederlassung oder aus andern Gründen abstufen oder erlassen.
 3 Die Höhe der Einkaufsgebühren aller übrigen Bürgerrechtsbewerber wird von der Gemeinde festgesetzt.
 § 25. Kantonsbürger und Bürger anderer Kantone, die als solche 2. Erlass der
 ununterbrochen während mindestens zehn Jahren in der Gemeinde Einkaufsgebühr
@@ -330,7 +317,7 @@ dem Gemeinderat zurückgegeben werden.
 wenn die Zurückhaltung der Ausweisschriften bundesrechtlich zulässig
 oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 7
 
@@ -376,7 +363,7 @@ F. Verfahren
 
 § 31. Das Verfahren bei der Erteilung des Gemeinde- und
 Kantonsbürgerrechtes und bei der Entlassung daraus wird durch eine
-Verordnung des Regierungsrates2 geregelt.
+Verordnung des Regierungsrates geregelt.
 
 8
 
@@ -415,7 +402,7 @@ anderen schweizerischen Gemeinde niederlassen, einen Heimatschein der Schriften
 aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
 erhält von dieser einen Heimatausweis.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 9
 
@@ -461,8 +448,8 @@ Rechte
 der religiösen
 Gemeinschaften
 
-§ 39 a. 1 Das Recht der von der Verfassung anerkannten kirchlichen Körperschaften beziehungsweise der von der Verfassung anerkannten jüdischen Gemeinden auf Angaben aus dem Einwohnerregister richtet sich nach § 15 des Kirchengesetzes6 beziehungsweise § 7 des
-Gesetzes über die anerkannten jüdischen Gemeinden7.65
+§ 39 a. 1 Das Recht der von der Verfassung2 anerkannten kirchlichen Körperschaften beziehungsweise der von der Verfassung2 anerkannten jüdischen Gemeinden auf Angaben aus dem Einwohnerregister richtet sich nach § 15 des Kirchengesetzes6 beziehungsweise § 7 des
+Gesetzes über die anerkannten jüdischen Gemeinden7.70
 
 10
 
@@ -470,8 +457,8 @@ Gemeindegesetz
 
 131.1
 
-2 Der Regierungsrat kann andern religiösen Gemeinschaften
-christlicher oder jüdischer Zugehörigkeit das gleiche Recht einräumen, wenn sie
+2 Der Regierungsrat kann andern religiösen Gemeinschaften christlicher oder jüdischer Zugehörigkeit das gleiche Recht einräumen,
+wenn sie
 1. entweder im Kanton mehr als 3000 Mitglieder zählen und in der
 Schweiz während mehr als 30 Jahren im Einklang mit der Rechtsordnung gewirkt haben oder ein traditionelles europäisches Bekenntnis verkörpern;
 2. die Rechtsordnung beachten;
@@ -497,7 +484,7 @@ Zuständigkeit der Behörden fallen:
 4.26 finanzielle Beteiligungen, die der Erfüllung öffentlicher Aufgaben
 dienen;
 5.26 Erwerb und Veräusserung von Grundstücken;
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 11
 
@@ -540,9 +527,9 @@ D. Vorsteherschaft
 
 § 45.55 1 Die Gemeindeversammlung wird vom Präsidenten der
 Gemeindevorsteherschaft geleitet.
-2 Kirch-, Schul- und Zivilgemeinden sowie die Bürgerschaft können durch Gemeindebeschluss die Leitung ihrer Versammlung dem
-Präsidenten der politischen Gemeinde übertragen, sofern er dem
-betreffenden Gemeindeverband angehört.
+2 Schul- und Zivilgemeinden sowie die Bürgerschaft können durch
+Gemeindebeschluss die Leitung ihrer Versammlung dem Präsidenten
+der politischen Gemeinde übertragen, sofern er dem betreffenden Gemeindeverband angehört.70
 
 2. Stimmenzähler
 
@@ -586,7 +573,7 @@ handlungsgegenstandes zu stellen.
 über einen ihr vorgelegten Antrag, so kann sie ihn der Gemeindevorsteherschaft oder einer besonderen Kommission zur weiteren Prüfung überweisen.
 2 Die Kommission stellt ihren Antrag der Gemeindevorsteherschaft zur Begutachtung zu.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 13
 
@@ -614,7 +601,8 @@ behandelt.
 2 Liegen Änderungsanträge vor, werden sie zuerst durch Abstimmungen bereinigt. Hierauf erfolgt die Abstimmung über die Hauptanträge.
 3 Gleichgeordnete Änderungs- und Hauptanträge werden nebeneinander zur Abstimmung gebracht. Der Antrag mit den wenigsten
 Stimmen scheidet aus. Das Verfahren wird wiederholt, bis nur noch ein
-Antrag verbleibt. Über diesen wird gemäss Absatz 4 abgestimmt.
+Antrag verbleibt. Über einen verbleibenden Hauptantrag wird gemäss
+Abs. 4 abgestimmt.72
 4 Ein Antrag gilt als angenommen, wenn er mehr zustimmende als
 ablehnende Stimmen auf sich vereinigt.
 
@@ -635,7 +623,8 @@ H. Wahlen
 1. Verfahrensart
 
 § 47.55 1 Ist in einer Gemeindeversammlung weniger als die
-Hälfte der Stimmberechtigten anwesend, kann ein Drittel der Anwesenden zu Beginn einer Wahl verlangen, dass diese statt in der Versammlung an der Urne erfolgen soll.
+Hälfte der Stimmberechtigten anwesend, kann ein Drittel der Anwesenden zu Beginn einer Wahl verlangen, dass diese statt in der
+Versammlung an der Urne erfolgen soll.
 2 In der Gemeindeversammlung wird geheim gewählt, wenn das
 Gesetz oder die Gemeindeordnung es so vorschreibt oder wenn ein
 Viertel der Anwesenden es verlangt.
@@ -688,7 +677,7 @@ der Mitglieder des Initiativkomitees.
 3. Name und Adresse des Initianten oder der Mitglieder des Initiativkomitees.
 4 Initiativen werden der Gemeindevorsteherschaft eingereicht.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 15
 
@@ -710,10 +699,13 @@ der Gemeindeversammlung
 
 § 50 b.54 1 Ist die Gemeindeversammlung zuständig und die Initiative gültig, legt die Vorsteherschaft die Initiative mit ihrem Antrag der
 nächsten Gemeindeversammlung vor.
-2 Wird die Initiative weniger als einen Monat vor einer Gemeindeversammlung eingereicht, wird die Initiative an der übernächsten Versammlung behandelt.
+2 Wird die Initiative weniger als drei Monate vor einer Gemeindeversammlung eingereicht, kann sie an der übernächsten Versammlung
+behandelt werden.72
 3 Der Initiant oder ein Mitglied des Initiativkomitees begründen
 den Antrag mündlich in der Versammlung.
-4 Die Gemeindevorsteherschaft kann der Versammlung einen Gegenvorschlag in der Form des ausgearbeiteten Entwurfes unterbreiten.
+4 Die Gemeindevorsteherschaft kann der Versammlung einen
+Gegenvorschlag unterbreiten. Dieser muss die gleiche Form aufweisen
+wie die Initiative.72
 5 Der Initiant oder die Mehrheit der Mitglieder des Initiativkomitees können die Initiative bis zum Beschluss der Gemeindeversammlung über das Initiativbegehren zurückziehen.
 
 4. Verweis
@@ -773,13 +765,12 @@ Grundsatzfrage zum Entscheid vor.
 der Mitteilung einer Anordnung dieser Mitglieder deren Überprüfung
 durch die Gesamtbehörde verlangt werden kann. Gegen deren Entscheid ist der Rekurs zulässig.
 § 58. 1 Jede Gemeindebehörde wählt einen Schreiber. Der Präsi- 4. Schreiber
-dent einer Behörde kann nicht ihr Schreiber sein. Schul- und Kirchenpflegen, Fürsorgebehörden und Zivilvorsteherschaften können mit
-Einwilligung des Gemeinderates dieses Amt dem Gemeindeschreiber
-übertragen.26
+dent einer Behörde kann nicht ihr Schreiber sein. Schulpflegen, Fürsorgebehörden und Zivilvorsteherschaften können mit Einwilligung
+des Gemeinderates dieses Amt dem Gemeindeschreiber übertragen.70
 2 Der Schreiber, der nicht Mitglied der Behörde ist, hat beratende
 Stimme.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 17
 
@@ -880,7 +871,7 @@ stimmt mit.
 3 Bei gleichgeteilten Stimmen gibt die Stimme des Präsidenten den
 Ausschlag.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 19
 
@@ -957,7 +948,9 @@ unterliegen der gleichen Schweigepflicht.
 § 72.60 1 Das Arbeitsverhältnis des Personals von Gemeinden, VI. ArbeitsZweckverbänden und selbstständigen Anstalten ist öffentlichrechtlich. verhältnis
 2 Soweit die Gemeinden keine eigenen Vorschriften erlassen, sind
 die Bestimmungen des Personalgesetzes und seiner Ausführungserlasse sinngemäss anwendbar.
-3 Bei der Übertragung von Gemeindeaufgaben an einen Zweckverband oder eine selbstständige Anstalt gehen damit verbundene Arbeitsverhältnisse mit allen Rechten und Pflichten auf den neuen Aufgabenträger über, sofern der Arbeitnehmer den Übergang nicht
+3 Bei der Übertragung von Gemeindeaufgaben an einen Zweckverband oder eine selbstständige Anstalt gehen damit verbundene
+Arbeitsverhältnisse mit allen Rechten und Pflichten auf den neuen
+Aufgabenträger über, sofern der Arbeitnehmer den Übergang nicht
 ablehnt. Ist für das neue Arbeitsverhältnis kein Gesamtarbeitsvertrag
 anwendbar, darf das Arbeitsverhältnis während eines Jahres nicht zu
 Ungunsten des Arbeitnehmers verschlechtert werden.
@@ -979,7 +972,7 @@ allen Verwaltungsgebieten.
 meinderates bilden die bürgerliche Abteilung, der die Besorgung der Angelegenheiten19
 bürgerlichen Angelegenheiten obliegt.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 21
 
@@ -1001,14 +994,7 @@ IIa. Fürsorgebehörde
 gemäss Sozialhilfegesetz, welches ihre besonderen Aufgaben bestimmt.
 2 Die Anträge der Fürsorgebehörde, welche die Gemeindeversammlung zu behandeln hat, gehen an den Gemeinderat, der sie mit
 seinem Antrag weiterleitet.
-
-III. Kirchenpflege
-
-§ 80. 1 Jede Kirchgemeinde bestellt eine Kirchenpflege von
-mindestens fünf Mitgliedern, den Präsidenten inbegriffen. Die Geistlichen der Kirchgemeinde wohnen den Sitzungen mit beratender
-Stimme bei. Sie können auch zu Mitgliedern, nicht aber zum Präsidenten der Behörde gewählt werden.
-2 Die besonderen Aufgaben der Kirchenpflege werden durch die
-Gesetzgebung über das Kirchenwesen bestimmt.
+§ 80.71
 
 IV. Schulpflege
 1. Organisation
@@ -1032,6 +1018,7 @@ Beratungsgegenstände ausgeschlossen werden.61
 
 § 82. 1 Die besonderen Aufgaben der Schulpflege werden durch
 die Gesetzgebung über das Schulwesen bestimmt.
+2 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, gehen die Anträge der Schulpflege, welche die Gemeindeversammlung zu behandeln hat, an den Gemeinderat, der sie mit seinem Gutachten weiterleitet.
 
 22
 
@@ -1039,19 +1026,16 @@ Gemeindegesetz
 
 131.1
 
-2 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, gehen die Anträge der Schulpflege, welche die Gemeindeversammlung zu behandeln hat, an den Gemeinderat, der sie mit seinem Gutachten weiterleitet.
-
 § 83. Die Zivilgemeinden wählen zur Besorgung ihrer Ange- V. Zivillegenheiten eine Vorsteherschaft von drei bis fünf Mitgliedern, den vorsteherschaft
 Präsidenten inbegriffen.
-§ 83 a.25 1 Jede politische Gemeinde bestellt eine Rechnungs- VI. Rechnungsprüfungskommission von mindestens fünf Mitgliedern für die Über- prüfungswachung des Finanzhaushalts. Die Kommission ist auch für alle kommission
-übrigen im Gebiet der politischen Gemeinde bestehenden Gemeinden
-zuständig.
-2 Für die Behandlung der Rechnungen der Bürgerschaft sind die Mitglieder mit Bürgerrecht der Gemeinde, für die Kirchgemeinden die der
-betreffenden Konfession angehörenden Kommissionsmitglieder zuständig. Sind in der Kommission weniger als fünf solche Mitglieder, nimmt
-die Bürgerschaft oder die Kirchgemeinde eine Ergänzungswahl vor.
-3 Umfasst eine Kirch- oder Schulgemeinde Gebietsteile mehrerer
-politischer Gemeinden, bestimmt die Gemeindeversammlung zu Beginn
-jeder Amtsdauer, welche Rechnungsprüfungskommission zuständig ist.
+§ 83 a.70 1 Jede politische Gemeinde bestellt eine Rechnungs- VI. Rechnungsprüfungskommission von mindestens fünf Mitgliedern für die Über- prüfungswachung des Finanzhaushalts. Die Kommission ist mit Ausnahme der kommission
+Kirchgemeinden auch für alle übrigen im Gebiet der politischen Gemeinde bestehenden Gemeinden zuständig.
+2 Für die Behandlung der Rechnungen der Bürgerschaft sind die
+Mitglieder mit Bürgerrecht der Gemeinde zuständig. Sind in der Kommission weniger als fünf solche Mitglieder, nimmt die Bürgerschaft
+eine Ergänzungswahl vor.
+3 Umfasst eine Schulgemeinde Gebietsteile mehrerer politischer
+Gemeinden, bestimmt die Gemeindeversammlung zu Beginn jeder
+Amtsdauer, welche Rechnungsprüfungskommission zuständig ist.
 4 Bei Zweckverbänden überträgt die Verbandsordnung die Überwachung des Finanzhaushalts entweder der Rechnungsprüfungskommission einer Verbandsgemeinde oder einer eigenen Rechnungsprüfungskommission.
 
 III. Gemeindeammann
@@ -1064,7 +1048,12 @@ bestimmt.
 § 87. Der Gemeindeammann untersteht der gerichtlichen Auf- D. Aufsicht
 sicht nach Massgabe des Gerichtsverfassungsgesetzes8.
 
-1. 1. 09 - 63
+IV. Kinder- und Jugendparlamente58
+§ 87 a.58 1 Um die Beteiligung von Kindern und Jugendlichen am Anfrage- und
+politischen Leben zu fördern, können die Gemeinden Kinder- und Anhörungsrecht
+Jugendparlamente schaffen.
+
+1. 1. 10 - 67
 
 23
 
@@ -1072,13 +1061,6 @@ sicht nach Massgabe des Gerichtsverfassungsgesetzes8.
 
 Gemeindegesetz
 
-IV. Kinder- und Jugendparlamente58
-Anfrage- und
-Anhörungsrecht
-
-§ 87 a.58 1 Um die Beteiligung von Kindern und Jugendlichen am
-politischen Leben zu fördern, können die Gemeinden Kinder- und
-Jugendparlamente schaffen.
 2 Die Gemeindeversammlung legt in den Grundzügen die Grösse,
 die Zusammensetzung und die Beschlussfähigkeit des Kinder- und
 Jugendparlaments fest. Sie kann ihm das Recht einräumen:
@@ -1111,15 +1093,15 @@ in der Regel nur zulässig, wenn die auf dem Gebiet der politischen
 Gemeinde bestehenden Schul- und Zivilgemeinden gänzlich mit der
 politischen Gemeinde verschmolzen werden. Vermag die politische
 Gemeinde diese Voraussetzungen nicht zu erfüllen, so kann der Regierungsrat eine Ausnahme bewilligen.
+4 Gehört die politische Gemeinde zu einer Schulgemeinde, die
+gleichzeitig noch Gebietsteile anderer politischer Gemeinden umfasst,
+so unterbleibt die Verschmelzung dieser Schulgemeinde mit der politischen Gemeinde.
+
 24
 
 Gemeindegesetz
 
 131.1
-
-4 Gehört die politische Gemeinde zu einer Schulgemeinde, die
-gleichzeitig noch Gebietsteile anderer politischer Gemeinden umfasst,
-so unterbleibt die Verschmelzung dieser Schulgemeinde mit der politischen Gemeinde.
 
 § 88 b. Gemeinden mit Grossem Gemeinderat sind berechtigt, in C. Benennung
 der Gemeindeordnung für ihre Organe von diesem Gesetz abweichende der Organe
@@ -1145,27 +1127,25 @@ keine Folge leistet oder denen er einen Gegenvorschlag gegenüberstellt.
 Referendum
 des Grossen Gemeinderates:
 1. wenn die Mehrheit der bei der Fassung des Beschlusses anwesenden Mitglieder des Grossen Gemeinderates die Gemeindeabstimmung in der gleichen Sitzung beschliesst;
-2.52 wenn binnen 30 Tagen von der Bekanntmachung des Beschlusses
+52
+2. wenn binnen 30 Tagen von der Bekanntmachung des Beschlusses
 an eine durch die Gemeindeordnung zu bestimmende Zahl von
 Stimmberechtigten beim Gemeinderat das schriftliche Begehren
 um Anordnung der Gemeindeabstimmung einreicht;
 3. wenn binnen der nämlichen Frist ein Drittel der Mitglieder des
 Grossen Gemeinderates ein solches Begehren stellt.
-
-1. 1. 09 - 63
+2 Die Gemeindeordnung kann bestimmen, dass die Stimmberechtigten in Fällen von Abs. 1 Ziff. 2 das Referendum durch Einreichung
+eines ausformulierten Gegenvorschlags ergreifen können. Die Bestimmungen des Gemeindegesetzes und der Gemeindeordnung über das
+einfache Volksreferendum gelten entsprechend. Ergänzend gelten
+Art. 35 KV2 und die Regelungen des GPR3 über das Referendum mit
+Gegenvorschlag.72
+1. 1. 10 - 67
 
 25
 
 131.1
 
 Gemeindegesetz
-
-2 Betrifft der Beschluss des Grossen Gemeinderates ein Geschäft
-der bürgerlichen Abteilung, so genügen für das Verlangen nach einer
-Abstimmung der Bürgerschaft die Unterschriften einer von der
-Gemeindeordnung zu bestimmenden Zahl von stimmberechtigten
-Bürgern oder eines Drittels der Mitglieder der bürgerlichen Abteilung
-des Grossen Gemeinderates.
 
 3. Ausschluss
 des
@@ -1182,7 +1162,8 @@ der Gemeindeabstimmung26 nicht unterstellt werden:
 5.26 die Genehmigung gebundener Ausgaben;
 6.25 andere, durch die Gemeindeordnung bezeichnete Geschäfte;
 7.54 Ablehnende Beschlüsse des Grossen Gemeinderates;
-8.54 der Beschluss des Grossen Gemeinderates, eine Vorlage ausarbeiten zu lassen, die einer Initiative in der Form der allgemeinen Anregung entspricht.
+8.54 der Beschluss des Grossen Gemeinderates, eine Vorlage ausarbeiten zu lassen, die einer Initiative in der Form der allgemeinen
+Anregung entspricht.
 
 b. Wegen
 Dringlichkeit
@@ -1209,8 +1190,16 @@ b. die zusätzliche Abstimmung über einzelne Punkte einer Vorlage,
 c. die zusätzliche Abstimmung über eine Variante zu einzelnen Punkten der Vorlage,
 d. die Abstimmung über zwei verschiedene Vorschläge zur gleichen
 Sache.
-2 Bei Varianten- und Alternativabstimmungen gemäss Abs. 1 lit. c
-und d richtet sich das Verfahren nach den für eine gleichzeitige Abstimmung über Initiative und Gegenvorschlag geltenden Vorschriften.
+2 Bei Abstimmungen nach Abs. 1 lit. b–d richtet sich das Verfahren
+nach den Vorschriften des GPR3 über die gleichzeitige Abstimmung
+über zwei einander ausschliessende Vorlagen.72
+
+6. Doppelantrag
+
+§ 95.72 1 Beschliesst der Grosse Gemeinderat eine vom Antrag
+des Gemeinderates abweichende Vorlage und kommt es über diese
+Vorlage zur Volksabstimmung, kann der Gemeinderat den Stimmberechtigten neben der Vorlage des Grossen Gemeinderates auch seinen
+eigenen, ursprünglichen Antrag unterbreiten.
 
 26
 
@@ -1218,11 +1207,9 @@ Gemeindegesetz
 
 131.1
 
-§ 95. 1 Dem Gemeinderat steht bei jeder Gemeindeabstimmung 6. Doppelantrag
-das Recht zu, seine vom Grossen Gemeinderat abgelehnten Anträge
-neben den Anträgen und Beschlüssen des letzteren zur Abstimmung
-zu bringen.
-2 Das Verfahren richtet sich nach den für eine gleichzeitige Abstimmung über Initiative und Gegenvorschlag geltenden Vorschriften.
+2 Das Verfahren richtet sich nach den Vorschriften des GPR3 über
+die gleichzeitige Abstimmung über zwei einander ausschliessende Vorlagen.
+
 § 96.55 Für kommunale Initiativen gelten die Bestimmungen über 7. Initiativen
 kantonale Volksinitiativen und Einzelinitiativen mit nachfolgenden
 Abweichungen:
@@ -1230,21 +1217,26 @@ Abweichungen:
 dem obligatorischen oder dem fakultativen Referendum unterstehen.
 2. Bei Volksinitiativen wird das Begehren von der in der Gemeindeordnung genannten Zahl von Stimmberechtigten gestellt.
 3. Publikationen erfolgen im amtlichen Publikationsorgan der Gemeinde.
-4. An die Stelle des Kantonsrates tritt der Grosse Gemeinderat, an
-die Stelle der Direktion oder des Regierungsrates der Gemeinderat.
+4. An die Stelle des Kantonsrates tritt der Grosse Gemeinderat, an die
+Stelle der Direktion oder des Regierungsrates der Gemeinderat.
 5. Die Gemeinden können in der Gemeindeordnung kürzere Behandlungsfristen festlegen.
 6. Für die vorläufige Unterstützung von Einzelinitiativen ist die Zustimmung einer in der Gemeindeordnung festzulegenden Mindestzahl von Mitgliedern des Grossen Gemeinderates erforderlich.
 §§ 97–99.56
-§ 100.22 Alle Anträge und Beschlüsse, die der Gemeindeabstim- 8. Weisung
-mung unterliegen, sind mindestens am dritten Dienstag (19. Tag) vor
-dem Abstimmungstag den Stimmberechtigten mit einer Weisung der
-Behörde zuzustellen, deren Vorlage zur Abstimmung gelangt.
+§ 100.72 Alle Anträge und Beschlüsse, die der Gemeindeabstim- 8. Weisung
+mung unterstehen, sind mindestens drei und frühestens vier Wochen
+vor dem Abstimmungstag den Stimmberechtigten mit einer Weisung
+der Behörde zuzustellen, deren Vorlage zur Abstimmung gelangt.
 § 100 a. 1 Durch die Gemeindeordnung kann das Gemeindegebiet C. Verwaltungsin Verwaltungskreise aufgeteilt werden, die in der Regel zugleich kreise
 Betreibungs- und Friedensrichterkreise bilden. Auf Antrag des Gemeinderates kann der Regierungsrat nach Anhören des Obergerichtes
 mehrere Betreibungs- oder Friedensrichterkreise vereinigen.
 2 Die Abgrenzung solcher Verwaltungskreise kann durch die Gemeindeordnung dem Grossen Gemeinderat übertragen werden.
 
-1. 1. 09 - 63
+III. Der Grosse Gemeinderat
+§ 101. 1 Die Zahl der Mitglieder des Grossen Gemeinderates A. Organisation
+wird durch die Gemeindeordnung bestimmt.
+2 Die Wahl erfolgt nach dem Verhältniswahlverfahren gemäss den
+Vorschriften über die Wahl der Mitglieder des Kantonsrates.55
+1. 1. 10 - 67
 
 27
 
@@ -1252,13 +1244,6 @@ mehrere Betreibungs- oder Friedensrichterkreise vereinigen.
 
 Gemeindegesetz
 
-III. Der Grosse Gemeinderat
-A. Organisation
-
-§ 101. 1 Die Zahl der Mitglieder des Grossen Gemeinderates
-wird durch die Gemeindeordnung bestimmt.
-2 Die Wahl erfolgt nach dem Verhältniswahlverfahren gemäss den
-Vorschriften über die Wahl der Mitglieder des Kantonsrates.55
 3 Bildet das Gemeindegebiet einen einzigen Wahlkreis, kommt
 § 104 des Gesetzes über die politischen Rechte3 nicht zur Anwendung.57
 4 Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann
@@ -1310,19 +1295,23 @@ Allgemeinen
 Grossen Gemeinderates nichts anderes bestimmt ist, gelten für die
 Wahlen und Abstimmungen die entsprechenden Vorschriften für die
 Gemeindeversammlung.
+
+II. Wahlen
+
+§ 107.55 1 Im ersten und im zweiten Wahlgang gilt das absolute, im
+dritten Wahlgang das relative Mehr.
+2 Die Präsidentin oder der Präsident und die Vizepräsidentin oder
+der Vizepräsident werden im geheimen Verfahren gewählt.
+
 28
 
 Gemeindegesetz
 
 131.1
 
-§ 107.55 1 Im ersten und im zweiten Wahlgang gilt das absolute, im II. Wahlen
-dritten Wahlgang das relative Mehr.
-2 Die Präsidentin oder der Präsident und die Vizepräsidentin oder
-der Vizepräsident werden im geheimen Verfahren gewählt.
 § 108. Dem Grossen Gemeinderat steht zu:
 III. Beschlüsse55
-1. die Festsetzung des Voranschlags und des Gemeindesteuerfusses
+1.26 die Festsetzung des Voranschlags und des Gemeindesteuerfusses
 sowie Ausgabenbewilligungen nach den Bestimmungen der Gemeindeordnung gemäss § 119;
 2. die Aufsicht über die gesamte Gemeindeverwaltung, insbesondere
 die Abnahme der Jahresrechnungen und des Geschäftsberichtes;
@@ -1334,8 +1323,6 @@ das Gesetz oder die Gemeindeordnung nicht der Gemeinde vorbehält oder dem Gemei
 Gemeindeordnung dies vorsieht;
 6. die Festsetzung der Zahl der Mitglieder der Kommission für die
 Grundsteuern.
-26
-
 § 109.26 Voranschläge, Rechnungen, dazugehörige Berichte und IV. Auflage55
 Geschäftsberichte sind zehn Tage vor der Sitzung des Grossen Gemeinderates den Stimmberechtigten zur Einsichtnahme aufzulegen.
 
@@ -1349,8 +1336,12 @@ den Gemeinderat, der sie mit einem Antrag an den Grossen Gemeinderat weiterleite
 § 112. 1 Der Schulpflege gehört von Amtes wegen ein Mitglied C. Schulpflege
 des Gemeinderates an, das dieser selbst bezeichnet.
 I. Organisation
+2 Die Gemeindeordnung kann bestimmen, dass der Vertreter des
+Gemeinderates Präsident der Schulpflege ist oder dass der von den
+Stimmberechtigten gewählte Präsident der Schulpflege von Amtes
+wegen dem Gemeinderat angehört.26
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 29
 
@@ -1358,10 +1349,6 @@ I. Organisation
 
 Gemeindegesetz
 
-2 Die Gemeindeordnung kann bestimmen, dass der Vertreter des
-Gemeinderates Präsident der Schulpflege ist oder dass der von den
-Stimmberechtigten gewählte Präsident der Schulpflege von Amtes
-wegen dem Gemeinderat angehört.26
 3 Wo Schulkreise bestehen, bestimmt die Gemeindeordnung, ob
 die Mitglieder der Schulpflege von den Stimmberechtigten der ganzen
 Gemeinde gewählt werden oder ob sich die Schulpflege aus Mitgliedern der Kreisschulpflegen zusammensetzt.
@@ -1409,17 +1396,13 @@ Oberbehörden und bei den Gerichten verleihen.
 der Mitteilung einer Anordnung dieser Beamten deren Überprüfung
 durch die Gemeindebehörden verlangt werden kann. Gegen deren
 Entscheid ist der Rekurs zulässig.46
+§ 115 b.71
 
 30
 
 Gemeindegesetz
 
 131.1
-
-§ 115 b.25 Die Kirchgemeinde kann die Rechnungsprüfungskom- F. Haushaltmission des Grossen Gemeinderates mit der Überwachung des Finanz- prüfung
-Kirchhaushalts beauftragen oder eine eigene Rechnungsprüfungskommis- der
-gemeinden
-sion wählen.
 
 V. Kinder- und Jugendparlamente58
 § 115 c.58 Der Grosse Gemeinderat kann mit referendumsfähi- Antrags- und
@@ -1430,9 +1413,8 @@ fen. Er kann ihm das Recht einräumen:
 Grossen Gemeinderat in geeigneter Form angehört zu werden.
 
 B. Organisation mit Urnenabstimmung
-§ 116. 1 In politischen Gemeinden und Schulgemeinden kann die A. VorausGemeindeordnung bestimmen, dass der Erlass und die Änderung der setzungen
-Gemeindeordnung sowie folgende Geschäfte der Urnenabstimmung
-unterstehen:52
+§ 116.70 1 In politischen Gemeinden und Schulgemeinden kann A. Vorausdie Gemeindeordnung bestimmen, dass der Erlass und die Änderung setzungen
+der Gemeindeordnung sowie folgende Geschäfte der Urnenabstimmung unterstehen:52
 1.26 Ausgabenbewilligungen nach den Bestimmungen der Gemeindeordnung gemäss § 119;
 2. Beschlüsse von Gemeindeversammlungen, an denen nicht mehr als
 die Hälfte der Stimmberechtigten teilgenommen hat, wenn ein Drittel der bei der Beschlussfassung anwesenden Stimmberechtigten in
@@ -1441,29 +1423,24 @@ der Gemeindeversammlung eine Urnenabstimmung verlangt.
 2000 Einwohner zählen, unterstehen die Gemeindeordnung und ihre
 Änderung der Urnenabstimmung.51
 3 § 100 findet auch auf diese Urnenabstimmungen Anwendung.
-4 Kirchgemeinden, die mehr als 2000 Einwohner zählen oder die
-sich ganz oder teilweise im Gebiet einer politischen Gemeinde mit ausserordentlicher Gemeindeorganisation befinden, können sowohl die
-Gemeindeordnung und ihre Änderungen als auch die weiteren in
-Abs. 1 genannten Geschäfte der Urnenabstimmung unterstellen.
-5 Die Gemeindeordnung kann bestimmen, dass die der Urnenabstimmung unterstehenden Geschäfte einer Vorberatung in der Gemeindeversammlung bedürfen, so dass nur die Schlussabstimmung
+4 Die Gemeindeordnung kann bestimmen, dass die der Urnenabstimmung unterstehenden Geschäfte einer Vorberatung in der Gemeindeversammlung bedürfen, so dass nur die Schlussabstimmung
 über die so bereinigten Vorlagen durch die Urne erfolgt.
-1. 1. 09 - 63
-
-31
-
-131.1
-B. Ausschluss
-der Urnenabstimmung
-
-Gemeindegesetz
-
-§ 117.26 Folgende Geschäfte der Gemeindeversammlung können
-der Abstimmung durch die Urne nicht unterstellt werden:
+§ 117.26 Folgende Geschäfte der Gemeindeversammlung können B. Ausschluss
+der Urnender Abstimmung durch die Urne nicht unterstellt werden:
+abstimmung
 1. die Festsetzung des Voranschlags;
 2. die Festsetzung des Gemeindesteuerfusses;
 3. die Genehmigung gebundener Ausgaben;
 4. die Abnahme der Jahresrechnung;
 5. in der Gemeindeordnung besonders bezeichnete Geschäfte.
+
+1. 1. 10 - 67
+
+31
+
+131.1
+
+Gemeindegesetz
 
 Sechster Titel: Gemeindehaushalt
 A. Allgemeine Bestimmungen25
@@ -1505,17 +1482,24 @@ E. Steuerfussfestsetzung
 
 § 122.26 Der Gemeindesteuerfuss wird zusammen mit dem Voranschlag festgesetzt.
 
+F. Rechnungsablage
+
+§ 123.26 1 Die Gemeindevorsteherschaft unterbreitet nach Schluss
+des Kalenderjahrs die Jahresrechnung der Gemeindeversammlung
+oder dem Grossen Gemeinderat zur Genehmigung.
+2 Für Bauten auf Grund von Spezialbeschlüssen wird nach der Vollendung eine besondere Bauabrechnung vorgelegt.
+
+G. Erläuterungen
+
+§ 124.26 Die Gemeindevorsteherschaft gibt Erläuterungen zur
+wirtschaftlichen Beurteilung von Voranschlag, Spezialbeschlüssen und
+Jahresrechnung.
+
 32
 
 Gemeindegesetz
 
 131.1
-
-§ 123.26 1 Die Gemeindevorsteherschaft unterbreitet nach Schluss F. Rechnungsdes Kalenderjahrs die Jahresrechnung der Gemeindeversammlung ablage
-oder dem Grossen Gemeinderat zur Genehmigung.
-2 Für Bauten auf Grund von Spezialbeschlüssen wird nach der Vollendung eine besondere Bauabrechnung vorgelegt.
-§ 124.26 Die Gemeindevorsteherschaft gibt Erläuterungen zur G. Erläuterunwirtschaftlichen Beurteilung von Voranschlag, Spezialbeschlüssen und gen
-Jahresrechnung.
 
 B. Haupt- und Sonderrechnungen25
 § 125.26 Die Rechnung wird über den gesamten Haushalt der A. Grundsatz
@@ -1538,7 +1522,15 @@ kann sie dafür eine Einrichtung mit selbständiger Sonderrechnung Sonderbilden.
 § 129.52 Die Gemeinde verwaltet Schenkungen und letztwillige E. ZweckZuwendungen mit bestimmter Zweckbindung gesondert. Die Ge- gebundene
 meindevorsteherschaft hebt die Zweckbindung auf oder ändert sie, Zuwendungen
 wenn sie unzeitgemäss oder unwirksam geworden ist.
-1. 1. 09 - 63
+§ 130.26 Für Bürgergüter werden selbständige Gemeinderech- F. Bürgergüter
+nungen geführt. Die Bürgergüter dienen der Entlastung der politischen Gemeinden und der Schulgemeinden.
+§ 131. 1 Erfüllt die Gemeinde öffentliche Aufgaben zusammen G. Gemeindemit andern Gemeinden, stellt sie ihren Anteil jährlich in die Rechnung verbindungen
+ein.26
+2 Zweckverbände teilen die Betriebsverluste oder Betriebsgewinne
+sowie die Investitionskosten jährlich auf die Gemeinden auf. Die
+Bildung von Rückstellungen für gesetzliche Verpflichtungen bleibt
+vorbehalten.41
+1. 1. 10 - 67
 
 33
 
@@ -1546,25 +1538,11 @@ wenn sie unzeitgemäss oder unwirksam geworden ist.
 
 Gemeindegesetz
 
-F. Bürgergüter
-
-§ 130.26 Für Bürgergüter werden selbständige Gemeinderechnungen geführt. Die Bürgergüter dienen der Entlastung der politischen Gemeinden und der Schulgemeinden.
-
-G. Gemeindeverbindungen
-
-§ 131. 1 Erfüllt die Gemeinde öffentliche Aufgaben zusammen
-mit andern Gemeinden, stellt sie ihren Anteil jährlich in die Rechnung
-ein.26
-2 Zweckverbände teilen die Betriebsverluste oder Betriebsgewinne
-sowie die Investitionskosten jährlich auf die Gemeinden auf. Die
-Bildung von Rückstellungen für gesetzliche Verpflichtungen bleibt
-vorbehalten.41
 3 Zweckverbände, welche ihre Leistungen gegen kostendeckende
 Entgelte Dritten anbieten oder den Gemeinden ausschliesslich nach
 dem Verursacherprinzip belasten, können die Investitionen direkt
 durch Fremdmittel finanzieren.40
-4 Die Regelung für die kirchlichen Finanzausgleichsverbände
-bleibt vorbehalten.41
+4 . . .71
 
 C. Haushaltführung25
 A. Voranschlag
@@ -1593,32 +1571,36 @@ D. Jahresrechnung
 2 Die Erläuterungen zur Jahresrechnung der politischen Gemeinde
 geben auch einen Überblick über die Besorgung wesentlicher Gemeindeaufgaben durch andere Gemeinden und Zweckverbände.
 
+E. Finanzvermögen
+
+§ 136.26 1 Das Finanzvermögen wird nach kaufmännischen
+Grundsätzen bilanziert.
+2 Abschreibungen sind vorzunehmen, wenn Verluste oder wesentliche Wertminderungen eingetreten sind.
+
+F. Verwaltungsvermögen
+
+§ 137.26 1 Das Verwaltungsvermögen wird zum jeweiligen Restbuchwert bilanziert.
+
 34
 
 Gemeindegesetz
 
 131.1
 
-§ 136.26 1 Das Finanzvermögen wird nach kaufmännischen E. Finanzvermögen
-Grundsätzen bilanziert.
-2 Abschreibungen sind vorzunehmen, wenn Verluste oder wesentliche Wertminderungen eingetreten sind.
-§ 137.26 1 Das Verwaltungsvermögen wird zum jeweiligen Rest- F. Verwaltungsvermögen
-buchwert bilanziert.
 2 Die ordentlichen Abschreibungen werden vom Bilanzwert zu Beginn des Rechnungsjahrs, zuzüglich der Nettoinvestitionen des Rechnungsjahrs, berechnet. Sie betragen bei Sachgütern, Investitionsbeiträgen und übrigem Verwaltungsvermögen 10%, bei Mobilien 20%. Die
 für das Gemeindewesen zuständige Direktion48 kann abweichende Regelungen nach betriebswirtschaftlichen Gesichtspunkten bewilligen.
 3 Darlehen und Beteiligungen des Verwaltungsvermögens werden
 nach kaufmännischen Grundsätzen bewertet und abgeschrieben.
 4 Zusätzliche Abschreibungen können vorgenommen werden,
 wenn sie im Voranschlag eingestellt sind.
+
 § 138.26 Ein Bilanzfehlbetrag ist innert längstens fünf Jahren ab- G. Bilanzfehlbetrag
 zuschreiben.
 § 139.67
 
 D. Haushaltkontrolle25
-§ 140.26 1 Die Rechnungsprüfungskommission prüft alle Anträge A. Rechnungsvon finanzieller Tragweite an die Gemeindeversammlung oder den prüfungsGrossen Gemeinderat, insbesondere Voranschlag, Jahresrechnung kommission
-und Spezialbeschlüsse. Sie klärt die finanzrechtliche Zulässigkeit, die
-finanzielle Angemessenheit und die rechnerische Richtigkeit ab. Sie
-erstattet dazu Bericht und Antrag.
+§ 140.26 1 Die Rechnungsprüfungskommission prüft alle Anträge A. Rechnungsvon finanzieller Tragweite an die Gemeindeversammlung oder den prüfungsGrossen Gemeinderat, insbesondere Voranschlag, Jahresrechnung und kommission
+Spezialbeschlüsse. Sie klärt die finanzrechtliche Zulässigkeit, die finanzielle Angemessenheit und die rechnerische Richtigkeit ab. Sie erstattet dazu Bericht und Antrag.
 2 Die Rechnungsprüfungskommission kontrolliert das Kassen- und
 Rechnungswesen der Gemeinde.
 § 140 a. 1 Die Gemeinde kann eine interne Finanzkontrolle be- B. Andere
@@ -1628,16 +1610,15 @@ führung getrennt ist.52
 anerkannten Fachausweis verfügen, oder die zuständigen Direktionen
 zur Überwachung und Kontrolle des Kassen- und Rechnungswesens
 beiziehen.51
+3 Soweit die Prüfungsorgane ihre Feststellungen der Rechnungsprüfungskommission zur Kenntnis bringen, kann sie auf eigene Prüfung verzichten.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 35
 
 131.1
 
 Gemeindegesetz
-
-3 Soweit die Prüfungsorgane ihre Feststellungen der Rechnungsprüfungskommission zur Kenntnis bringen, kann sie auf eigene Prüfung verzichten.
 
 Siebenter Titel: Aufsicht und Rechtsschutz22
 A. Aufsichtsrecht
@@ -1647,8 +1628,8 @@ I. Bezirksrat
 § 141. 1 Die Gemeinden, ihre Betriebe, Anstalten und ihre Verbindungen stehen unter der Aufsicht des Bezirksrates.28
 2 Der Bezirksrat wacht darüber, dass die Gemeindebehörden
 und -beamten ihre Pflichten gewissenhaft und den gesetzlichen Vorschriften gemäss erfüllen.
-3 Vorbehalten bleiben abweichende spezialgesetzliche Bestimmungen sowie die den Kirchenbehörden des Bezirkes und des Kantons
-zugewiesenen besonderen Aufgaben.62
+3 Vorbehalten bleiben die den Schulbehörden des Bezirkes und des
+Kantons zugewiesenen besonderen Aufsichtsbefugnisse.70
 
 2. Massnahmen
 
@@ -1671,17 +1652,20 @@ wird.
 Mängel erforderlichen Verfügungen zu treffen.
 2 . . .24
 
+4. Haushaltprüfung
+
+§ 144.26 Der Bezirksrat überwacht die Haushaltführung der Gemeinden und nimmt jährlich Stichproben vor.
+
+5. Gemeinderechnungen
+
+§ 145.26 Die Gemeinde reicht dem Bezirksrat die von der Vorsteherschaft erstellten Rechnungen, die Anträge der Rechnungsprüfungskommission und die Beschlüsse der Gemeindeversammlung
+oder des Grossen Gemeinderates jeweils bis Ende Juni ein.
 36
 
 Gemeindegesetz
 
 131.1
 
-§ 144.26 Der Bezirksrat überwacht die Haushaltführung der Ge- 4. Haushaltprüfung
-meinden und nimmt jährlich Stichproben vor.
-§ 145.26 Die Gemeinde reicht dem Bezirksrat die von der Vor- 5. Gemeindesteherschaft erstellten Rechnungen, die Anträge der Rechnungs- rechnungen
-prüfungskommission und die Beschlüsse der Gemeindeversammlung
-oder des Grossen Gemeinderates jeweils bis Ende Juni ein.
 § 146.24
 § 147.26 Der Bezirksrat erstattet der für das Gemeindewesen 6. Berichtzuständigen Direktion48 jeweils nach Jahresende Bericht über die Aus- erstattung
 übung der Gemeindeaufsicht, das Ergebnis seiner Prüfungen, insbesondere über den Bestand und die Tilgung von Bilanzfehlbeträgen
@@ -1707,20 +1691,19 @@ Gemeinde die zur Sicherung des Staates oder der Geldgeber notwendigen Auflagen z
 gen der Aufsichtsbehörden nachzukommen, kann das Recht der selbständigen Gemeindeverwaltung durch Beschluss des Kantonsrates so
 weit und auf so lange entzogen werden, als dies für das öffentliche
 Wohl und das Interesse der Gemeinde selbst geboten ist.
-1. 1. 09 - 63
-
-37
-
-131.1
-
-Gemeindegesetz
-
 2 Der Regierungsrat hat in diesem Fall einen Regierungskommissär
 zu ernennen, der nach seinen Instruktionen und unter seiner Oberleitung die Verwaltung der Gemeinde auf deren Kosten besorgt.
 3 In dringenden Fällen ist der Regierungsrat berechtigt, die
 Gemeindebehörden sofort in ihren Verrichtungen einzustellen. Eine
 solche Massnahme ist innerhalb Monatsfrist dem Kantonsrat zur
 Genehmigung vorzulegen.
+1. 1. 10 - 67
+
+37
+
+131.1
+
+Gemeindegesetz
 
 B. Rechtsmittel
 I. Gemeindebeschwerde
@@ -1762,17 +1745,17 @@ Gemeinde
 
 § 155.55 1 Ist ein Beschluss der Gemeinde oder des Grossen Gemeinderates im Rechtsmittelverfahren aufgehoben oder geändert
 worden, entscheidet folgendes Organ darüber, ob die Gemeinde ihrerseits den Rechtsmittelweg beschreiten soll:
+a. in Gemeinden mit Grossem Gemeinderat der Grosse Gemeinderat,
+b. in Gemeinden ohne Grossen Gemeinderat die Gemeindevorsteherschaft in gemeinsamer Sitzung mit der Rechnungsprüfungskommission. Der Stichentscheid liegt bei der Präsidentin oder dem Präsidenten der Gemeindevorsteherschaft.
+
 38
 
 Gemeindegesetz
 
 131.1
 
-a. in Gemeinden mit Grossem Gemeinderat der Grosse Gemeinderat,
-b. in Gemeinden ohne Grossen Gemeinderat die Gemeindevorsteherschaft in gemeinsamer Sitzung mit der Rechnungsprüfungskommission. Der Stichentscheid liegt bei der Präsidentin oder dem Präsidenten der Gemeindevorsteherschaft.
-2 Der Beschluss des Grossen Gemeinderates kann nachgebracht
-werden, wenn die Gemeindevorsteherschaft das Rechtsmittel bereits
-ergriffen hat.
+2 Der Entscheid des nach Abs. 1 zuständigen Organs kann nachgebracht werden, wenn die Gemeindevorsteherschaft das Rechtsmittel bereits ergriffen hat.72
+
 § 156.20
 
 Achter Titel: Übergangs- und Schlussbestimmungen
@@ -1803,8 +1786,11 @@ Allgemeinen
 Gemeinde, die nach § 162 einer Schulgemeinde ausserhalb ihres bisherigen Schulkreises zugeteilt werden musste, bei der Schulgemeinde
 des bisherigen Schulkreises belassen.
 2 Wo nach der bisherigen Gesetzgebung mehrere politische Gemeinden einen Primarschulkreis bildeten, kann die bestehende Organisation mit Zustimmung des Regierungsrates beibehalten werden.
+3 Wo nach der bisherigen Gesetzgebung mehrere politische Gemeinden eine Primarschulgemeinde bildeten, bleibt die bisherige
+Organisation bestehen. Durch Beschluss des Kantonsrates kann jeder
+politischen Gemeinde gestattet werden, eine eigene Primarschulgemeinde zu bilden.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 39
 
@@ -1812,9 +1798,6 @@ des bisherigen Schulkreises belassen.
 
 Gemeindegesetz
 
-3 Wo nach der bisherigen Gesetzgebung mehrere politische Gemeinden eine Primarschulgemeinde bildeten, bleibt die bisherige
-Organisation bestehen. Durch Beschluss des Kantonsrates kann jeder
-politischen Gemeinde gestattet werden, eine eigene Primarschulgemeinde zu bilden.
 4 Ausnahmsweise kann der Regierungsrat nach Anhören der beteiligten Gemeinden für einzelne Gemeinden oder deren Gebietsteile
 eine Schülerzuteilung an Schulen einer anderen Gemeinde anordnen,
 wenn die örtlichen Verhältnisse dies erfordern. Die Entschädigung für
@@ -1858,21 +1841,27 @@ festen Anteile der Einkommens- und Vermögenssteuern der natürlichen Personen, 
 Personen sowie der Erbschafts- und Schenkungssteuern verwendet
 werden.
 
+Tragbarkeit
+
+§ 6. Ausgabenbedürfnisse sind auf ihre Notwendigkeit und
+Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer
+Dringlichkeit vorzunehmen.
+
+Wirtschaftlichkeit
+
+§ 7. Für jedes Vorhaben ist jene Variante zu wählen, welche
+bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung
+gewährleistet.
 40
 
 Gemeindegesetz
 
 131.1
 
-§ 6. Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit
-Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer
-Dringlichkeit vorzunehmen.
-§ 7. Für jedes Vorhaben ist jene Variante zu wählen, welche Wirtschaftlichbei gegebener Zielsetzung die wirtschaftlich günstigste Lösung keit
-gewährleistet.
 § 8. Die Nutzniesser besonderer Leistungen haben in der VerursacherRegel die zumutbaren Kosten zu tragen, wobei insbesondere auf finanzierung
 die sozialen und wirtschaftlichen Verhältnisse Rücksicht zu nehmen ist.
-§ 9. 1 Die Rechnungsführung vermittelt eine klare, vollstän- Grundsätze
-dige und wahrheitsgetreue Übersicht über den Haushalt, das Vermögen und die Schulden.
+§ 9. 1 Die Rechnungsführung vermittelt eine klare, vollständi- Grundsätze
+ge und wahrheitsgetreue Übersicht über den Haushalt, das Vermögen und die Schulden.
 2 Für die Rechnungsführung gelten folgende Grundsätze: Jährlichkeit, Klarheit, Vollständigkeit, Brutto- und Sollverbuchung
 sowie qualitative, quantitative und zeitliche Bindung der im Voranschlag eingestellten Beträge und Vorherigkeit des Voranschlags.
 § 10. Die Bestandesrechnung enthält die Vermögenswerte Bestandesund die Verpflichtungen sowie das Eigenkapital oder den Bilanz- rechnung
@@ -1894,18 +1883,16 @@ Eigenkapital.
 und die transitorischen Passiven.
 3 Das Eigenkapital besteht aus jenem Vermögen, das die
 Summe der Verpflichtungen übersteigt.
-1. 1. 09 - 63
+§ 14. Bürgschaften und sonstige Garantien sowie Pfandbe- Eventualstellungen zu Gunsten Dritter werden in einem Zusatz zur Bilanz verpflichtungen
+aufgeführt.
+
+1. 1. 10 - 67
 
 41
 
 131.1
 
 Gemeindegesetz
-
-Eventualverpflichtungen
-
-§ 14. Bürgschaften und sonstige Garantien sowie Pfandbestellungen zu Gunsten Dritter werden in einem Zusatz zur Bilanz
-aufgeführt.
 
 Bewertungsgrundsätze
 
@@ -1946,14 +1933,18 @@ genauere Rechnungsstellung gegenüber Dritten und Spezialfonds,
 für die Sicherstellung der wirtschaftlicheren Aufgabenerfüllung
 oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
 
+Investitionsrechnung
+
+§ 23. Die Investitionsrechnung enthält jene Finanzvorfälle,
+die bedeutende eigene oder subventionierte Vermögenswerte mit
+mehrjähriger Nutzungsdauer schaffen.
+
 42
 
 Gemeindegesetz
 
 131.1
 
-§ 23. Die Investitionsrechnung enthält jene Finanzvorfälle, Investitionsdie bedeutende eigene oder subventionierte Vermögenswerte mit rechnung
-mehrjähriger Nutzungsdauer schaffen.
 § 24. 1 Der Verpflichtungskredit gibt die Ermächtigung, bis zu Verpflichtungseiner bestimmten Summe für einen bestimmten Zweck finanzielle kredit
 Verpflichtungen einzugehen. Er ist insbesondere anzufordern für
 Ausgaben, deren Abwicklung sich über mehrere Jahre erstreckt.
@@ -1986,8 +1977,10 @@ Programm.
 2 Der Kantonsrat oder der Regierungsrat entscheidet über die
 Aufteilung in einzelne Objektkredite. Diese dürfen nur beschlossen werden, wenn die Projekte ausführungsreif und allfällige
 Folgekosten ermittelt sind.
+§ 28. 1 Mit dem Voranschlagskredit ermächtigt der Kantons- Voranschlagsrat den Regierungsrat, die Verwaltungsrechnung für den bezeich- kredit
+neten Zweck bis zum festgelegten Betrag zu belasten.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 43
 
@@ -1995,16 +1988,10 @@ Folgekosten ermittelt sind.
 
 Gemeindegesetz
 
-Voranschlagskredit
-
-§ 28. 1 Mit dem Voranschlagskredit ermächtigt der Kantonsrat den Regierungsrat, die Verwaltungsrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten.
 2 Für voraussehbare Ausgaben, für die bei der Beschlussfassung
 über den Voranschlag die rechtskräftige Bewilligung des Volkes
 oder des Kantonsrates noch aussteht, sind die Kredite mit einem
 Sperrvermerk aufzunehmen. Sie bleiben gesperrt, bis die Rechtsgrundlage in Kraft ist.
-
-Globalbudget
-und -rechnung
 
 § 33 a. 1 Der Regierungsrat kann für bestimmte Amtsstellen,
 Anstalten und Betriebe Globalbudgets in den Antrag zum Voranschlag aufnehmen. Die zu bewilligenden Aufwendungen und Erträge oder deren Saldos sind gesamthaft oder für einzelne Bereiche
@@ -2014,9 +2001,13 @@ Rechenschaftsbericht über die erbrachten Leistungen.
 3 Die Differenz zwischen dem Voranschlag und der Rechnung
 kann ganz oder teilweise zurückgestellt oder mit Rückstellungen
 gedeckt werden.
-4 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Sie unterliegt der Genehmigung durch den Kantonsrat, soweit die Vorschriften den externen Voranschlag betreffen.
-§§ 166 und 167.
+4 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Sie unterliegt der Genehmigung durch den Kantonsrat,
+soweit die Vorschriften den externen Voranschlag betreffen.
 
+Globalbudget
+und -rechnung
+
+§§ 166 und 167.
 IV. Inkrafttreten des
 Gesetzes
 
@@ -2030,7 +2021,7 @@ Gemeindegesetz
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2009
+Stand 1. Januar 2010
 
 Die politischen Gemeinden14
 
@@ -2098,7 +2089,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
 45
 
@@ -2259,350 +2250,13 @@ Birmensdorf
 Dietikon
 Geroldswil
 
-Die evangelisch-reformierten Kirchgemeinden
-Bezirk Zürich links der Limmat
-Albisrieden
-Altstetten
-Aussersihl
-Enge
-Fraumünster
+Verzeichnis der Kirchgemeinden des Kantons Zürich
+Die Aufzählung der evangelisch-reformierten Kirchgemeinden, der
+französischen Kirchgemeinschaften, der römisch-katholischen Kirchgemeinden und der christkatholischen Kirchgemeinde wird aufgehoben71.
 
-1. 1. 09 - 63
-
-Friesenberg
-Hard
-Im Gut
-Industriequartier
-Leimbach
-
-St. Peter
-Sihlfeld
-Wiedikon
-Wollishofen
+1. 1. 10 - 67
 
 47
-
-131.1
-
-Gemeindegesetz
-
-Bezirk Zürich rechts der Limmat
-Affoltern
-Balgrist
-Fluntern
-Grossmünster
-Hirzenbach
-Höngg
-Hottingen
-
-Matthäus
-Neumünster
-Oberstrass
-Oerlikon
-Paulus
-Predigern
-Saatlen
-
-Schwamendingen
-Seebach
-Unterstrass
-Wipkingen
-Witikon
-
-Kappel a. A.
-Knonau
-Maschwanden
-Mettmenstetten
-Obfelden
-
-Ottenbach
-Rifferswil
-Stallikon
-
-Kilchberg
-Langnau a. A.
-Oberrieden
-Richterswil
-
-Rüschlikon
-Schönenberg
-Thalwil
-Wädenswil
-
-Männedorf
-Meilen
-Oetwil a. S.
-Stäfa
-
-Uetikon a. S.
-Zollikon
-Zumikon
-
-Gossau
-Grüningen
-Hinwil
-Rüti
-
-Seegräben
-Wald
-Wetzikon
-
-Bezirk Affoltern
-Aeugst a. A.
-Affoltern a. A.
-Bonstetten
-Hausen a. A.
-Hedingen
-Bezirk Horgen
-Adliswil
-Hirzel
-Horgen
-Hütten
-Bezirk Meilen
-Erlenbach
-Herrliberg
-Hombrechtikon
-Küsnacht
-Bezirk Hinwil
-Bäretswil
-Bubikon
-Dürnten
-Fischenthal
-
-48
-
-131.1
-
-Gemeindegesetz
-
-Bezirk Uster
-Dübendorf
-Egg
-Fällanden
-Greifensee
-
-Maur
-Mönchaltorf
-Schwerzenbach
-Uster
-
-Volketswil
-WangenBrüttisellen
-
-Kyburg
-Lindau
-Pfäffikon
-Russikon
-
-Sternenberg
-Weisslingen
-Wila
-Wildberg
-
-Neftenbach
-Pfungen
-Rickenbach
-Schlatt
-Seuzach
-Sitzberg
-Turbenthal
-Wiesendangen
-Winterthur-Stadt
-
-WinterthurMattenbach
-Oberwinterthur
-Seen
-Töss
-Veltheim
-Wülflingen
-Zell
-
-Flaach-Volken38
-Henggart
-Laufen
-Marthalen
-Ossingen
-Rheinau-Ellikon
-
-Stammheim
-Thalheim a. d. Th.
-TrüllikonTruttikon
-
-Bezirk Pfäffikon
-Bauma
-Fehraltorf
-Hittnau
-Illnau-Effretikon
-Bezirk Winterthur
-Altikon
-Brütten
-Dägerlen
-Dättlikon
-Dinhard
-Elgg
-Ellikon a. d. Th.
-Elsau
-Hettlingen
-Bezirk Andelfingen
-Andelfingen
-Benken
-Berg a. I.
-Buch a. I.
-Dorf
-Feuerthalen
-
-1. 1. 09 - 63
-
-49
-
-131.1
-
-Gemeindegesetz
-
-Bezirk Bülach
-Bassersdorf-Nürensdorf
-Bülach
-Dietlikon
-Eglisau
-Embrach
-
-Glattfelden
-Kloten
-Lufingen
-Opfikon
-Rafz
-
-Rorbas
-Wallisellen
-Wil
-
-Niederweningen
-Oberglatt
-Otelfingen
-Regensberg
-Regensdorf
-
-Rümlang
-Schöfflisdorf
-Stadel
-Steinmaur
-Weiach
-
-Schlieren
-Uitikon
-Urdorf
-
-Weiningen
-
-Bezirk Dielsdorf
-Bachs
-Buchs
-Dällikon
-Dielsdorf
-Niederhasli-Niederglatt
-Bezirk Dietikon
-Birmensdorf-Aesch
-Dietikon
-Oberengstringen
-
-Die französischen Kirchgemeinschaften
-Zürich
-
-umfassend die französisch sprechenden Glieder der
-evangelisch-reformierten Landeskirche in den staatlichen Bezirken Zürich, Affoltern, Horgen, Meilen,
-Uster, Dielsdorf und Dietikon.
-
-Winterthur
-
-umfassend die französisch sprechenden Glieder der
-evangelisch-reformierten Landeskirche in den staatlichen Bezirken Hinwil, Pfäffikon, Winterthur, Andelfingen und Bülach.
-
-50
-
-Gemeindegesetz
-
-131.1
-
-Die römisch-katholischen Kirchgemeinden
-Adliswil
-Langnau a. A.
-Zürich-Allerheiligen
-Affoltern a. A.
-Männedorf-Uetikon a. S. – Bruder Klaus
-Andelfingen
-Meilen
-– Dreikönigen
-Bauma
-Oberengstringen
-– Erlöser
-Birmensdorf
-Oberrieden35
-– Guthirt
-Bonstetten
-Opfikon
-– Heilig Geist
-Bülach
-Pfäffikon
-– Heilig Kreuz
-Dielsdorf
-Pfungen
-– Liebfrauen
-Dietikon
-Regensdorf
-– Maria-Hilf
-Dübendorf
-Rheinau
-– Maria Lourdes
-Egg
-Richterswil
-– Oerlikon
-Elgg
-Rickenbach-Seuzach
-– St. Anton
-Embrach
-Rümlang
-– St. Felix und
-Geroldswil
-Rüti
-Regula
-Glattfelden-Eglisau Schlieren
-– St. Franziskus
-HausenStäfa
-– St. Gallus
-Mettmenstetten
-Thalwil-Rüschlikon42
-– St. Josef
-Herrliberg
-Turbenthal
-– St. Katharina
-Hinwil
-Urdorf
-– St. Konrad
-Hirzel-Schönenberg Uster
-– St. Martin
-Hombrechtikon
-Wädenswil
-– St. Peter und Paul
-Horgen
-Wald
-– St. Theresia
-Illnau/
-Wallisellen
-– Wiedikon
-Effretikon-Lindau Wetzikon
-– Witikon
-Kilchberg
-Winterthur
-Kloten
-Zell
-Küsnacht-Erlenbach42 Zollikon
-
-Die christkatholische Kirchgemeinde Zürich
-umfassend den ganzen Kanton
-
-1. 1. 09 - 63
-
-51
 
 131.1
 
@@ -2660,7 +2314,7 @@ Wädenswil
 Bezirk Horgen
 Hütten
 
-52
+48
 
 Hirzel
 Oberrieden
@@ -2747,9 +2401,9 @@ WangenBrüttisellen
 
 Bezirk Uster
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
-53
+49
 
 131.1
 Primarschulgemeinden
@@ -2800,7 +2454,7 @@ Rickenbach
 Schlatt
 Turbenthal
 
-54
+50
 
 Elgg
 Elsau-Schlatt
@@ -2870,9 +2524,9 @@ Trüllikon
 Truttikon
 Volken
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
-55
+51
 
 Mit der politischen
 Gemeinde verbundene vereinigte
@@ -2951,7 +2605,7 @@ Stadel
 Steinmaur
 Weiach
 
-56
+52
 
 Dällikon
 Niederweningen
@@ -2995,33 +2649,22 @@ OetwilWeiningen
 Geroldswil
 Unterengstringen
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
-57
+53
 
 131.1
 
 Gemeindegesetz
 
 Die Zivilgemeinden
-Bezirke Zürich, Affoltern, Horgen, Meilen, Pfäffikon, Winterthur,
-Dietikon
-keine
-Bezirk Hinwil
-Gossau, Unter-Dürnten
-Bezirk Uster
-Brüttisellen
-Bezirk Andelfingen
-Trüllikon, Wildensbuch
-Bezirk Bülach
-Oberwil
-Bezirk Dielsdorf
-Adlikon, Niederhasli, Oberhasli, Stadel, Watt, Windlach
+Die Zivilgemeinden wurden gemäss Art. 143 Abs. 1 der Kantonsverfassung vom 27. Februar 20052 bis 1. Januar 2010 mit ihrer politischen
+Gemeinde vereinigt.
 
 1
 
 OS 33, 339 und GS I, 40. In Kraft seit 22. Juni 1926.
-LS 141.11.
+LS 101.
 3 LS 161.
 4 LS 170.4.
 5 LS 175.2.
@@ -3036,17 +2679,7 @@ LS 141.11.
 14 Siehe auch 173.1 (OS 49, 363) und 173.4 (OS 49, 406).
 15 Text siehe OS 33, 339.
 16 Text siehe ZG 1, 512.
-2
-
-58
-
-Gemeindegesetz
-
-131.1
-
-17
-
-Vom Bundesrat am 3. Dezember 1926 genehmigt, mit Vorbehalt zu § 35
+17 Vom Bundesrat am 3. Dezember 1926 genehmigt, mit Vorbehalt zu § 35
 Abs. 3 (OS 33, 394).
 18 Aufgehoben durch Sozialhilfegesetz vom 14. Juni 1981 (OS 48, 197). In Kraft
 seit 1. Januar 1982 (OS 48, 264).
@@ -3054,7 +2687,17 @@ seit 1. Januar 1982 (OS 48, 264).
 1. Januar 1982 (OS 48, 264).
 20 Aufgehoben durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft
 seit 1. Januar 1985 (OS 49, 140).
-21 Eingefügt durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
+2
+
+54
+
+Gemeindegesetz
+
+131.1
+
+21
+
+Eingefügt durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
 1. Januar 1985 (OS 49, 140).
 22 Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
 1. Januar 1985 (OS 49, 140).
@@ -3086,24 +2729,24 @@ seit 1. Oktober 1994 (OS 52, 621).
 38 Fassung gemäss G vom 22. November 1994 (OS 52, 968).
 39 Fassung gemäss G vom 12. März 1995 (OS 53, 171). In Kraft seit 16. August
 1995 (OS 53, 179).
-
-1. 1. 09 - 63
-
-59
-
-131.1
-40
-
-Gemeindegesetz
-
-Eingefügt durch Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft
+40 Eingefügt durch Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft
 seit 1. Januar 1996 (OS 53, 46).
 41 Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft
 seit 1. Januar 1996 (OS 53, 46).
 42 Fassung gemäss B vom 23. Mai 1996 (OS 53, 406). In Kraft seit 23. Mai 1996.
 43 Fassung gemäss Verwaltungsreformrahmengesetz vom 1. Dezember 1996 (OS
 54, 29). In Kraft seit 1. Januar 1997 (OS 54, 32).
-44 Fassung gemäss Gastgewerbegesetz vom 1. Dezember 1996 (OS 54, 18). In
+
+1. 1. 10 - 67
+
+55
+
+131.1
+44
+
+Gemeindegesetz
+
+Fassung gemäss Gastgewerbegesetz vom 1. Dezember 1996 (OS 54, 18). In
 Kraft seit 1. Januar 1998 (OS 54, 156).
 45 Fassung gemäss G vom 8. Juni 1997 (OS 54, 266). In Kraft seit 1. Dezember
 1997 (OS 54, 267).
@@ -3141,22 +2784,22 @@ seit 1. April 2005 (OS 60, 67).
 412). In Kraft seit 21. August 2006 (OS 61, 219).
 62 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 20. August 2007 (OS 61, 219).
-
-60
-
-Gemeindegesetz
-
-131.1
-
-63
-
-Eingefügt durch G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
+63 Eingefügt durch G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
 1. Januar 2008.
 64 Fassung gemäss G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
 1. Januar 2008.
 65 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
-66 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
+
+56
+
+Gemeindegesetz
+
+131.1
+
+66
+
+Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 67 Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
@@ -3164,7 +2807,13 @@ Eingefügt durch G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
 317).
 69 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+70 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
+In Kraft seit 1. Januar 2010 (OS 63, 152).
+71 Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006,
+573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+72 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
-61
+57
