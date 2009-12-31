@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/118342/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ les communes du district d'Aarberg (sans Meikirch et Rapperswil);
 
 b
 
-les communes d'Ach, de Büetigen, de Büren an der Aare, de Busswil bei Büren, de Diessbach
+les communes d'Arch, de Büetigen, de Büren an der Aare, de Busswil bei Büren, de Diessbach
 bei Büren, de Dotzigen, de Leuzigen, de Meienried, d'Oberwil bei Büren, de Rüti bei Büren et de
 Wengi, du district de Büren;
 
@@ -131,14 +131,14 @@ b
 
 la commune de Worb, du district de Konolfingen.
 
-3.8 Kirchgemeinde St. Franziskus, Zollikofen (paroisse St-François)
+3.8 Kirchgemeinde St. Franziskus, Zollikofen (paroisse St-François) [Teneur du 24. 2. 2009]
 Elle comprend
 a les communes de Zollikofen et Kirchlindach (à l'exception de Herrenschwanden et Stuckishaus);
 b
 
-les communes de Ballmoos, Bangerten, Deisswil bei München- buchsee, Diemerswil, Jegenstorf,
-Iffwil, Mattstetten, Moosseedorf, Münchenbuchsee, Münchringen, Ruppoldsried, Scheunen,
-Urtenen, Wiggiswil et Zuzwil, du district de Fraubrunnen;
+les communes de Bangerten, Deisswil bei Münchenbuchsee, Diemerswil, Jegenstorf, Iffwil,
+Mattstetten, Moosseedorf, Münchenbuchsee, Münchringen, Ruppoldsried, Scheunen, Urtenen,
+Wiggiswil et Zuzwil, du district de Fraubrunnen;
 
 c
 
@@ -194,7 +194,7 @@ Niedermuhlern, Rümligen, Toffen et Wald, du district de Seftigen. [Teneur du 26
 Elle englobe les territoires des paroisses qui composent la paroisse générale de Berne et environs. Elle
 comprend toutes les personnes de confession catholique romaine de langue française. Les membres de la
 paroisse catholique romaine de langue française peuvent passer dans la paroisse de leur lieu de domicile.
-4. Paroisse de Bienne et environs [Teneur du 25. 11. 2004]
+4. Paroisse de Bienne et environs [Teneur du 11. 8. 2009]
 Elle comprend
 a les communes municipales de Bienne et de Leubringen, du district de Bienne;
 b
@@ -205,7 +205,7 @@ district de Courtelary;
 c
 
 les communes municipales de Bellmund, Brügg, Ipsach, Ligerz, Nidau, Orpund, Port, Safnern,
-Sutz-Lattrigen, Tüscherz-Alfermée et Twann, du district de Nidau.
+Sutz-Lattrigen et Twann-Tüscherz, du district de Nidau.
 
 5. Kirchgemeinde Pieterlen
 Elle comprend les communes de Lengnau bei Biel, Meinisberg et Pieterlen, du district de Büren.
@@ -234,11 +234,11 @@ Elle comprend les communes du district de Frutigen, sans Äschi et Krattigen.
 9. Kirchgemeinde Interlaken
 Elle comprend les communes du district d'Interlaken, sans Brienz, Brienzwiler, Hofstetten, Oberried et
 Schwanden.
-10. Kirchgemeinde Konolfingen
-Elle comprend les communes d'Äschlen, d'Arni, de Biglen, de Bleiken bei Oberdiessbach, de Bowil, de
-Brenzikofen, de Freimettigen, de Grosshöchstetten, de Häutligen, de Herbligen, de Konolfingen, de
-Landiswil, de Linden, de Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal,
-d'Oppligen, de Schlosswil, de Walkringen et de Zäziwil, du district de Konolfingen.
+10. Kirchgemeinde Konolfingen [Teneur du 5. 8. 2008]
+Elle comprend les communes d'Arni, de Biglen, de Bleiken bei Oberdiessbach, de Bowil, de Brenzikofen,
+de Freimettigen, de Grosshöchstetten, de Häutligen, de Herbligen, de Konolfingen, de Landiswil, de
+Linden, de Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal, d'Oppligen, de
+Schlosswil, de Walkringen et de Zäziwil, du district de Konolfingen.
 11. Kirchgemeinde Münsingen
 Elle comprend les communes d'Allmendingen, de Kiesen, de Münsingen, de Rubigen, de Tägertschi, de
 Trimstein et de Wichtrach, du district de Konolfingen. [Teneur du 26. 11. 2003]
@@ -369,7 +369,6 @@ le chancelier: Nuspliger
 Appendice
 2.12.1999 AGC
 ROB 00–4; en vigueur dès le 1. 1. 2000
-
 Modifications
 26.11.2003 AGC
 ROB 03–116 (ch. 9); AGC concernant la fusion des communes municipales d'Englisberg et de
@@ -383,3 +382,13 @@ de Kehrsatz et de la corporation d’alpage d’Oey, la transformation de la par
 romaine de Bienne en une paroisse catholique romaine de Bienne et environs ainsi que la suppression
 des paroisses catholiques romaines de Sainte-Marie, de Saint-Nicolas et de Christ-Roi à Bienne; en
 vigueur dès le 1. 1. 2005
+5.8.2008 AGC
+ROB 08–104 (ch. 4); AGC concernant la fusion des communes municipales de Aeschlen et de
+Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
+
+24.2.2009 AGC
+ROB 09–27 (ch. 5); AGC concernant la fusion des communes municipales de Ballmoos et de Jegenstorf
+en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
+11.8.2009 AGC
+ROB 09–79 (ch. 3); AGC concernant la fusion des communes municipales de Tüscherz-Alfermée et de
+Twann en une commune municipale du nom de Twann-Tüscherz; en vigueur dès le 1. 1. 2010
