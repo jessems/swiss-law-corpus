@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/102034/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -243,56 +243,12 @@ Règlement de dettes
 2 Si le règlement de dettes permet de pallier ou d'éviter une situation de dénuement existante ou
 
 imminente, il peut, exceptionnellement, être pris en compte dans le calcul de l'aide matérielle.
-Art. 11 [Teneur du 4. 6. 2008]
-Personnes relevant du domaine de l’asile [Teneur du 20. 10. 2004]
-1 L’aide matérielle allouée aux requérants d’asile, aux personnes à protéger sans autorisation de séjour et
-
-aux personnes admises à titre provisoire séjournant depuis moins de sept ans en Suisse est calculée
-selon les prescriptions édictées par la Direction de la police et des affaires militaires.
-2 Pour les personnes admises à titre provisoire qui ne sont pas arrivées en Suisse en même temps, mais
-
-qui touchent collectivement l’aide matérielle en tant qu’unité d’assistance, le délai de sept ans au sens de
-l’alinéa 1 est calculé sur la base de la durée de séjour de la personne qui est en Suisse depuis le plus
-longtemps.
-3 Les prescriptions mentionnées à l’alinéa 1 sont également applicables pour l’aide matérielle allouée aux
-
-personnes admises à titre provisoire qui, après sept ans de séjour en Suisse, ne sont manifestement pas
-intégrées. Sont considérées comme telles celles qui
-a
-
-n’acceptent pas de participer à des mesures d’insertion appropriées;
-
-b
-
-refusent un travail réputé convenable;
-
-c
-
-ne collaborent pas avec les autorités et les responsables des centres chargés de leur
-encadrement;
-
-d
-
-ont, durant leur séjour en Suisse, commis une infraction pénale grave pour laquelle elles ont été
-condamnées à une peine privative de liberté ferme;
-
-e
-
-ont, durant leur séjour en Suisse, porté atteinte de manière grave ou répétée à la sécurité et à
-l’ordre publics ou les menacent.
-
-4 L’organe compétent de la collectivité publique tenue de verser l’aide sociale rend une décision
-
-d’exclusion du calcul de l’aide matérielle au sens des articles 8 ss à l’encontre des personnes concernées
-en se fondant sur les indications du centre chargé de leur encadrement et la réexamine si leur situation se
-modifie ou si elles en font la demande.
-5 Si l’organe responsable d’un service social délègue l’exécution de l’aide sociale pour les personnes
-
-admises à titre provisoire séjournant depuis plus de sept ans en Suisse à un autre organisme public ou
-privé, les articles 34 ss concernant l’admission à la compensation des charges des frais de traitement et
-de perfectionnement sont applicables. Cette réglementation vaut également pour l’exécution de l’aide
-
-sociale concernant les personnes visées à l’alinéa 3.
+Art. 11 [Teneur du 14. 10. 2009]
+Personnes relevant du domaine de l’asile
+Si l’organisme responsable d’un service social délègue l’exécution de l’aide sociale en faveur de
+personnes admises provisoirement qui séjournent depuis plus de sept ans en Suisse à un autre organisme
+privé ou public, les articles 34 et suivants concernant l’admission à la compensation des charges des frais
+de traitement et de perfectionnement sont applicables.
 Art. 11a [Introduit le 20. 10. 2004]
 Calcul du remboursement
 1 Pour les personnes avec enfants auxquelles l'aide matérielle a été accordée en tant qu'unité
@@ -318,6 +274,7 @@ dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu
 comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les personnes qui y sont placées.
 Art. 13
 Exécution de la LAS
+
 1. Assistance
 L'aide matérielle au sens des articles 30ss LASoc [RSB 860.1] est considérée comme assistance au sens
 de la LAS.
@@ -349,7 +306,6 @@ Art. 17
 1 La collectivité créancière fait valoir le remboursement de l'aide sociale qu'elle a accordée au sens de
 
 l'article 47, alinéa 2 LASoc [RSB 860.1] auprès de la commune ou corporation bourgeoise compétente.
-
 2 Les collectivités concernées ont l'obligation de se renseigner mutuellement si cela s'avère nécessaire
 
 pour faire valoir le remboursement et en fixer le montant.
@@ -376,6 +332,7 @@ Contributions des biens de bourgeoisie
 
 précédant le début de la période de contribution.
 Art. 21 [Teneur du 21. 9. 2005]
+
 2. Montant des contributions [Teneur du 21. 9. 2005]
 1 Sont déterminants pour la fixation des contributions le revenu et la fortune imposables des communes et
 
@@ -407,7 +364,6 @@ obligation de contribuer pour une année.
 3. Aide sociale institutionnelle (art. 58 à 77 LASoc)
 3.1 Fournisseurs de prestations
 Art. 24
-
 L'autorisation d'exploiter délivrée aux fournisseurs de prestations et la surveillance dont ils font l'objet au
 sens des articles 65s. LASoc sont régies par les dispositions de l'ordonnance du 18 septembre 1996 sur
 les foyers et les ménages privés prenant en charge des personnes tributaires de soins (ordonnance sur
@@ -435,6 +391,7 @@ l’article 152 de l’ordonnance du 3 décembre 2003 sur le pilotage des financ
 
 d’autorisation de dépenses.
 Art. 27
+
 Montant des contributions
 1 Les contributions allouées aux fournisseurs de prestations sont essentiellement orientées sur les
 
@@ -474,7 +431,6 @@ Tarifs
 2 La SAP est habilitée à édicter des prescriptions tarifaires.
 
 Art. 30
-
 Comptabilité
 1 Les fournisseurs de prestations tiennent une comptabilité selon des prescriptions uniformes.
 2 La SAP est habilitée à édicter des prescriptions en conséquence.
@@ -500,6 +456,7 @@ spéciale les dépenses engagées dans le cadre de la compétence cantonale en m
 sens de l'article 46, alinéa 4 LASoc, à l'exception des éventuels remboursements de tiers.
 4.2 Charges des communes
 Art. 33
+
 Aide matérielle
 1 Les prestations de l'aide sociale matérielle allouées aux personnes dans le besoin sont admises à la
 
@@ -554,7 +511,6 @@ exclues de la compensation des charges.
 
 matérielle octroyées au titre de remboursement de frais découlant de prestations de l'aide sociale
 institutionnelle (art. 32, al. 1, lit. d LASoc).
-
 Art. 33a [Introduit le 20. 10. 2004]
 Frais d'enterrement
 Les frais d'enterrement n'entrent pas dans les prestations d'aide matérielle et ne sont pas admis à la
@@ -565,10 +521,11 @@ Frais de traitement et de perfectionnement
 
 personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
 services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 177 000 francs. Il est réduit de 22 000
+2 Le forfait par poste de personnel spécialisé approuvé est de 178 300 francs [Teneur du 27. 4. 2010] . Il est
 
-francs pour le personnel spécialisé suivant une formation en cours d’emploi. [Teneur du 4. 3. 2009]
-3 La SAP adapte les forfaits le 1er janvier en fonction de l’évolution des salaires du personnel cantonal
+réduit de 22 200 francs [Teneur du 18. 1. 2010] pour le personnel spécialisé suivant une formation en cours
+d'emploi. [Teneur du 4. 3. 2009]
+3 La SAP adapte les forfaits le 1er janvier en fonction de l'évolution des salaires du personnel cantonal
 
 arrêtée annuellement par le Conseil-exécutif. [Teneur du 21. 9. 2005]
 4 Le forfait couvre les frais de traitement et de perfectionnement du personnel spécialisé ainsi que les
@@ -582,6 +539,7 @@ Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
 dans un service social dans le cadre d'une formation sociale spécialisée sont admis à la compensation des
 charges.
+
 Art. 36
 Personnel spécialisé
 1 Sont considérées comme personnel spécialisé les personnes qui, dans un service social, conseillent ou
@@ -619,7 +577,6 @@ Fixation du nombre de postes
 1 L'OAS fixe au début de chaque année civile le nombre de postes de personnel spécialisé pour lesquels
 
 un forfait peut être porté à la compensation des charges.
-
 2 Les organes responsables des services sociaux soumettent le plan des postes à l'OAS pour approbation
 
 à fin septembre au plus tard pour l'année suivante et fournissent les indications nécessaires à l'évaluation
@@ -689,7 +646,6 @@ Décompte avec l'Office des affaires sociales [Teneur du 20. 10. 2004]
 2 Les communes ayant un service social conjoint peuvent charger la commune-siège ou l'organe
 
 responsable du service social de procéder avec l'OAS au décompte des dépenses d'aide sociale
-
 individuelle ainsi que des frais de traitement admis à la compensation des charges et des dépenses
 découlant de la législation spéciale pour toutes les communes affiliées.
 3 Si les communes sont affiliées à un service social dont l'organe responsable est une association, elles
@@ -718,6 +674,7 @@ Données à fournir
 
 données statistiques des cas relevant de l'aide sociale et les dépenses d'aide sociale de l'exercice écoulé
 qui sont nécessaires pour procéder au décompte de compensation des charges et rédiger les rapports à
+
 remettre aux services fédéraux sur l'utilisation des subventions fédérales.
 2 L'OAS peut exiger que les communes lui soumettent le budget de leurs dépenses d'aide sociale ainsi
 
@@ -754,9 +711,7 @@ par l'OAS pour 2001.
 
 jeunesse qui étaient portées à la compensation des charges en vertu de l'ordonnance du 27 octobre 1999
 sur l'admission des frais de traitement à la répartition des charges [Abrogée par O du 24. 10. 2001 sur l'aide
-
 sociale (OASoc); RSB 860.111] continuent d'y être admises dans la même proportion pour un besoin
-
 équivalent jusqu'à la mise sur pied des prestations de l'aide sociale institutionnelle relevant de l'animation
 de jeunesse conformément aux dispositions de la LASoc.
 Art. 47
@@ -776,6 +731,7 @@ Les actes législatifs suivants sont abrogés:
 sociales (tarif médical social; RSB 811.923),
 2. ordonnance du 28 juin 1978 portant exécution de la loi fédérale sur la compétence en matière
 d'assistance des personnes dans le besoin (ordonnance LAS, OLAS; RSB 860.121),
+
 3. ordonnance du 20 septembre 2000 sur le calcul de l'aide sociale matérielle (ordonnance sur
 l'aide matérielle, OAM; RSB 860.131),
 4. ordonnance du 27 octobre 1999 sur l'admission des frais de traitement à la répartition des
@@ -803,17 +759,16 @@ publiques dans les domaines de compétence de la Direction de la police et des a
 vigueur dès le 1. 1. 2004
 20.10.2004 O
 ROB 04–82; en vigueur dès le 1. 1. 2005
-
 21.9.2005 O
 ROB 05–110; en vigueur dès le 1. 1. 2006
 Dispositions transitoires
 1. Les services sociaux examinent le droit aux prestations des personnes qui touchaient une aide
 matérielle avant le 1er janvier 2006 et redéfinissent les prestations dues sur la base des
-nouvelles dispositions jusqu’au 30 juin 2006 au plus tard.
+nouvelles dispositions jusqu'au 30 juin 2006 au plus tard.
 2. Les contributions des biens de bourgeoisie seront calculées la première fois selon le nouveau
 droit pour la période 2007 à 2010, sur la base des données de la période de calcul 2001 à 2004.
 3. En 2006, les contributions des biens de bourgeoisie seront encore facturées conformément aux
-dispositions actuelles de l’article 22, sur la base des montants fixés pour la période 2002 à 2005.
+dispositions actuelles de l'article 22, sur la base des montants fixés pour la période 2002 à 2005.
 15.1.2007 O
 ROB 07–25; en vigueur dès le 1. 1. 2007
 17.1.2007 O
@@ -826,25 +781,33 @@ ROB 08–16; en vigueur dès le 1. 1. 2008
 ROB 08–68; en vigueur dès le 1. 7. 2008
 Disposition transitoire
 Pour les personnes admises à titre provisoire séjournant depuis plus de sept ans en Suisse, le passage du
-calcul de l’aide matérielle allouée selon les directives mentionnées à l’article 11, alinéa 1 au calcul
-ordinaire au sens des articles 8 ss de l’ordonnance sur l’aide sociale est introduit de manière échelonnée
+calcul de l'aide matérielle allouée selon les directives mentionnées à l'article 11, alinéa 1 au calcul
+
+ordinaire au sens des articles 8 ss de l'ordonnance sur l'aide sociale est introduit de manière échelonnée
 comme suit:
 a
 
-au 31 décembre 2008 au plus tard pour les personnes entrées en Suisse jusqu’au 31 décembre
+au 31 décembre 2008 au plus tard pour les personnes entrées en Suisse jusqu'au 31 décembre
 1997,
 
 b
 
-au 31 décembre 2009 au plus tard pour les personnes entrées en Suisse jusqu’au 31 décembre
+au 31 décembre 2009 au plus tard pour les personnes entrées en Suisse jusqu'au 31 décembre
 2000,
 
 c
 
-au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu’au 31 décembre
+au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu'au 31 décembre
 2003.
 
 4.3.2009 O
 ROB 09–31; en vigueur dès le 1. 1. 2009
 1.7.2009 O
 ROB 09–73; en vigueur dès le 1. 8. 2009
+14.10.2009 Oi
+ROB 09–123 (art. 16); O portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur les
+étrangers (OiLFAE); en vigueur dès le 1. 1. 2010
+18.1.2010 O
+ROB 10–18; en vigueur dès le 1. 1. 2010
+27.4.2010 O
+ROB 10–37; en vigueur dès le 1. 1. 2010
