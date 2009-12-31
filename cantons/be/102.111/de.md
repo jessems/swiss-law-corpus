@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130112/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -180,7 +180,7 @@ EDK/SR+TI.
 
 8. Politische Mitwirkung
 Art. 19
-Gegenstände gemäss Artikel 31 Buchstabenf und g SStG
+Gegenstände gemäss Artikel 31 Buchstaben f und g SStG
 1 Die in Artikel 31 Buchstabe f SStG [BSG 102.1] vorgesehene politische Mitwirkung betrifft folgende
 
 Geschäfte aus den Direktionen und der Staatskanzlei:
@@ -214,18 +214,17 @@ stellvertretender Generalsekretär der Erziehungsdirektion,
 
 c
 
-Grundbuchverwalterin bzw. Grundbuchverwalter des Grundbuchkreises I,
+Grundbuchverwalterin bzw. Grundbuchverwalter der Verwaltungsregion Berner Jura, [Fassung
+vom 14. 10. 2009]
 
 d
 
-Handelsregisterführerin bzw. Handelsregisterführer oder stellvertretende Handelsregisterführerin
-bzw. stellvertretender Handelsregisterführer der Region Seeland-Berner Jura,
+... [Aufgehoben am 14. 10. 2009]
 
 e
 
 Vorsteherin bzw. Vorsteher oder stellvertretende Vorsteherin bzw. stellvertretender Vorsteher des
-regionalen Betreibungs- und Konkursamts Berner Jura-Seeland sowie dessen
-Zweigstellenleiterinnen und Zweigstellenleiter im Berner Jura,
+regionalen Betreibungs- und Konkursamts Berner Jura, [Fassung vom 14. 10. 2009]
 
 f
 
@@ -331,7 +330,8 @@ Folgende Erlasse werden geändert:
 3. Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der
 Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ) [BSG 152.221.181]:
 4. Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen (VKK) [BSG 423.411.1]:
-5. Sportfondsverordnung vom 29. Oktober 2003 [BSG 437.63]:
+5. Sportfondsverordnung vom 29. Oktober 2003 [Aufgehoben durch Sportfondsverordnung vom 24. 3.
+2010; BSG 437.63]:
 6. Lotterieverordnung (LV) ) vom 20. Oktober 2004 [BSG 935.520]:
 Art. 24
 Aufhebung eines Erlasses
@@ -342,10 +342,13 @@ Art. 25
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 Bern, 2. November 2005
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-
 Anhang
 2.11.2005 V
 BAG 05–130, in Kraft am 1. 1. 2006
+Änderungen
+14.10.2009 V
+BAG 09–119, in Kraft am 1. 1. 2010
