@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/100040/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/100048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -306,11 +306,12 @@ Verkauf von Tabak
 2 Das Verkaufspersonal überprüft das Alter der Kundinnen und Kunden. Es kann dazu einen Ausweis
 
 verlangen.
-Art. 17 [Überholt; siehe Anhang BAG 06–131]
-Vermittlungsgebühr
-1 Die Kosten für die Vermittlung eines Konsumkredits betragen höchstens fünf Prozent.
-2 Sie dürfen nicht bei den Kreditnehmenden erhoben werden.
+Art. 17 [Fassung vom 12. 6. 2006; in Kraft am 1. 1. 2010]
+Automaten
+1 Die Abgabe und der Verkauf von Tabak mittels Automaten sind verboten.
+2 Vom Verbot ausgenommen sind Automaten, bei denen geeignete Massnahmen den Verkauf an Kinder
 
+und Jugendliche unter 18 Jahren verunmöglichen.
 Art. 18 [Fassung vom 12. 6. 2006]
 Überwachung
 Die Gemeinden überwachen die Einhaltung der Beschränkungen des Handels mit Tabak sowie mit
@@ -468,16 +469,8 @@ Art. 34
 Die bisherige Bewilligungspflicht für Coiffeurbetriebe und die Verordnung über die Coiffeurbetriebe bleiben
 während zwei Jahren nach Inkrafttreten dieses Gesetzes in Kraft.
 
-Art. 34a [Eingefügt am 6. 4. 2000]
-3. Abgaben für Jetons- und Warengewinnautomaten
-1 Für Jetonsapparate und Warengewinnautomaten, die gemäss der Spielbankengesetzgebung des
-
-Bundes nicht mehr als Geschicklichkeits-, sondern als Glücksspielautomaten gelten, wird bis zum Ablauf
-der bundesrechtlichen Übergangsfrist eine jährliche kantonale Abgabe von 250 Franken erhoben.
-2 Abgabepflichtig ist die Betreiberin oder der Betreiber des Spielapparates.
-3 Veranlagung und Bezug der Abgabe erfolgen durch die Regierungsstatthalterin bzw. den
-
-Regierungsstatthalter des Standortbezirkes.
+Art. 34a
+... [Aufgehoben am 28. 3. 2006]
 Art. 35
 Aufhebung eines Erlasses
 Das Gesetz vom 4. Mai 1969 über Handel, Gewerbe und Industrie wird aufgehoben.
@@ -513,16 +506,19 @@ Die Artikel 3 Absatz 1, 4 Absatz 4, 11a, 28 Absatz 3 sowie 34a der Änderung vom
 Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG) treten am 1. Dezember 2000 in Kraft.
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 12.6.2006 G
 BAG 06–131, in Kraft am 1. 1. 2007
 IV.
-
 1. Artikel 17: Automaten
 1Die Abgabe und der Verkauf von Tabak mittels Automaten sind verboten.
 2Vom Verbot ausgenommen sind Automaten, bei denen geeignete Massnahmen den Verkauf an
 Kinder und Jugendliche unter 18 Jahren verunmöglichen.
 Artikel 17 dieses Gesetzes tritt drei Jahre nach dem Inkrafttreten dieser Änderung in Kraft [1. 1.
 2010].
+
 2. Die Änderungen der Artikel 9 bis 14b treten zusammen mit dem Normalarbeitsvertrag für den
 Detailhandel/Verkauf in Kraft [1. 1. 2007].
 11.3.2007 G

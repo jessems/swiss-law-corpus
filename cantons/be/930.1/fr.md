@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/100040/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/100048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -308,11 +308,12 @@ Vente de tabac [Teneur du 12. 6. 2006]
 2 Le personnel de vente contrôle l’âge des clients et clientes. Il peut à cette fin exiger la présentation
 
 d’une pièce d’identité.
-Art. 17 [Dépassé; voir appendice ROB 06–131]
-Emolument d'entremise
-1 Les frais d'entremise d'un crédit à la consommation peuvent se monter à cinq pour cent au plus.
-2 Ils ne peuvent pas être prélevés auprès des preneurs ou preneuses de crédit.
+Art. 17 [Teneur du 12. 6. 2006]
+Distributeurs automatiques [Teneur du 12. 6. 2006]
+1 La remise et la vente de tabac au moyen de distributeurs automatiques sont interdites.
+2 Les distributeurs automatiques que des mesures adéquates empêchent de vendre leurs produits aux
 
+enfants et aux jeunes de moins de 18 ans ne sont pas soumis à l’interdiction.
 Art. 18 [Teneur du 12. 6. 2006]
 Surveillance [Teneur du 12. 6. 2006]
 Les communes surveillent l’observation des restrictions au commerce du tabac et des boissons
@@ -323,6 +324,7 @@ Le service compétent peut interdire le commerce du tabac ou toute publicité po
 trois mois lorsque les prescriptions des articles 15 à 17 ont été transgressées de manière répétée.
 IVa. Guides de montagne [Introduit le 12. 6. 2006]
 Art. 19 [Teneur du 12. 6. 2006]
+
 1 L’activité professionnelle de guide de montagne est réservée aux personnes qui
 
 a
@@ -393,8 +395,8 @@ d'autre part au Fonds de lutte contre les toxicomanies de la Direction de la san
 prévoyance sociale.
 VII. Exécution et voies de droit
 Art. 25
-Dispositions générales
 
+Dispositions générales
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 Art. 26
 ... [Abrogé le 12. 6. 2006]
@@ -474,16 +476,8 @@ Art. 34
 2. Coiffeurs et coiffeuses
 L'autorisation obligatoire pour les coiffeurs et coiffeuses et l'ordonnance sur les salons de coiffure restent
 en vigueur deux ans après l'entrée en vigueur de la présente loi.
-Art. 34a [Introduit le 6. 4. 2000]
-3. Impôt sur les appareils offrant des chances d'obtenir un gain en nature (marchandise) ou des jetons
-1 Les appareils offrant des chances d'obtenir un gain en nature (marchandise) ou des jetons, que la
-
-nouvelle législation fédérale sur les maisons de jeux ne considère plus comme appareil à sous servant aux
-jeux d'adresse mais servant aux jeux de hasard, font l'objet d'un impôt cantonal de 250 francs par an
-jusqu'à l'expiration du délai transitoire prévu par le droit fédéral.
-2 L'impôt est dû par les personnes exploitant les appareils.
-3 Le préfet ou la préfète du district d'implantation procède à la taxation et à la perception de l'impôt.
-
+Art. 34a
+... [Abrogé le 28. 3. 2006]
 Art. 35
 Abrogation d'un texte législatif
 La loi du 4 mai 1969 sur le commerce, l'artisanat et l'industrie est abrogée.
@@ -517,16 +511,11 @@ les articles 3, alinéa 1, 4, alinéa 4, 11a, 28, alinéa 3, ainsi que 34a de la
 loi du 4 novembre 1992 sur le commerce et l'industrie (LCI) entrent en vigueur le 1er décembre 2000.
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
-12.6.2006 L
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
 
-ROB 06–131; en vigueur dès le 1. 1. 2007
-1. Article 17: Distributeurs automatiques
-1La remise et la vente de tabac au moyen de distributeurs automatiques sont interdites.
-2Les distributeurs automatiques que des mesures adéquates empêchent de vendre leurs
-produits aux enfants et aux jeunes de moins de 18 ans ne sont pas soumis à l’interdiction.
-L’article 17 de la présente loi entre en vigueur trois ans après l’entrée en vigueur de cette
-modification [1. 1. 2010].
-2. Les modifications des articles 9 à 14b entrent en vigueur avec le contrat-type de travail pour le
-commerce de détail et la vente [1. 1. 2007].
+12.6.2006 L
+ROB 06–131; en vigueur dès le 1. 1. 2007 et le 1. 1. 2010 (art. 17)
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
