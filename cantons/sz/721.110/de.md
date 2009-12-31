@@ -1,33 +1,33 @@
 ---
 jurisdiction: "SZ"
 number: "721.110"
-title: "Verordnung über den Biotopschutz und den ökologischen Ausgleich"
+title: "Verordnung über den Biotop- und Artenschutz sowie den ökologischen Ausgleich"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/83461/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/83462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16900"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Biotopschutz und den ökologischen Ausgleich[^1]
+# Verordnung über den Biotop- und Artenschutz sowie den ökologischen Ausgleich[^1][^2]
 
 (Vom 24. September 1992)
 
-Der Kantonsrat des Kantons Schwyz,[^2]
+Der Kantonsrat des Kantons Schwyz,[^3]
 
-gestützt auf § 67 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 14. September 1978, in Ausführung der Art. 18, 18a Abs. 2, 18b, 22 und 25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf § 67 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch vom 14. September 1978,[^4] in Ausführung des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966,[^5] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 1. Zweck
+###### § 1[^6] 1. Zweck
 
-<sup>1</sup> Die Verordnung bezweckt den Schutz der einheimischen Tier- und Pflanzenwelt durch Massnahmen, die dem Erhalt, der Förderung und Wiederherstellung ihrer Lebensräume (Biotope) dienen.
+<sup>1</sup> Die Verordnung bezweckt den Schutz der einheimischen Tier- und Pflanzenwelt durch Massnahmen, die dem Erhalt, der Förderung und Wiederherstellung ihrer Lebensräume (Biotope) dienen, sowie durch Artenschutzmassnahmen.
 
 <sup>2</sup> Der ökologische Ausgleich ergänzt inner- und ausserhalb von Siedlungen den Biotopschutz. Er bezweckt insbesondere die Vernetzung der einzelnen Biotope.
 
-###### § 2[^3] 2. Schutzwürdige Biotope
+###### § 2[^7] 2. Schutzwürdige Biotope
 
 Schutzwürdig sind Biotope, die eine ausgleichende Funktion im Naturhaushalt erfüllen oder besonders günstige Voraussetzungen für seltene und bedrohte Lebensgemeinschaften aufweisen, wie insbesondere Uferbereiche, Riedgebiete und Moore, seltene Waldgesellschaften, Hecken, Feldgehölze, Trockensteinmauern sowie Trockenwiesen und -weiden.
 
@@ -35,9 +35,9 @@ Schutzwürdig sind Biotope, die eine ausgleichende Funktion im Naturhaushalt erf
 
 Als ökologische Ausgleichsflächen gelten Landschaftselemente und Lebensräume mit naturnaher und standortgemässer Vegetation wie beispielsweise Bachläufe, Kleingewässer, Uferbestockungen, Waldränder, Hecken, Feldgehölze, Feldobstbäume, extensiv und wenig intensiv genutzte Wiesen und Weiden sowie andere seltene oder bedrohte Lebensgemeinschaften.
 
-# II. Schutzmassnahmen und Zuständigkeiten[^4]
+# II. Schutzmassnahmen und Zuständigkeiten[^8]
 
-###### § 4[^5] 1. Kommunale Inventare
+###### § 4[^9] 1. Kommunale Inventare
 
 <sup>1</sup> Die Gemeinden erstellen Inventare der schutzwürdigen Biotope. Diese enthalten eine Umschreibung, Bewertung und Einstufung der Biotope sowie Aussagen über die erforderlichen Schutz- und Unterhaltsmassnahmen.
 
@@ -45,7 +45,7 @@ Als ökologische Ausgleichsflächen gelten Landschaftselemente und Lebensräume 
 
 <sup>3</sup> Die Mitwirkung der betroffenen Grundeigentümerinnen und Grundeigentümer sowie Bewirtschafterinnen und Bewirtschafter bei der Inventarisation ist zu gewährleisten.
 
-###### § 5[^6] 2. Schutzmassnahmen – a) Instrumente
+###### § 5[^10] 2. Schutzmassnahmen – a) Instrumente
 
 Als Schutzmassnahmen fallen in Betracht:
 
@@ -85,6 +85,30 @@ Als Schutzmassnahmen fallen in Betracht:
 
 <sup>2</sup> Der Kanton sorgt für den ökologischen Ausgleich auf seinen eigenen Grundstücken sowie bei eigenen oder von ihm massgebend subventionierten Bautätigkeiten.
 
+###### § 9a[^11] 4. Artenschutz
+
+<sup>1</sup> Das zuständige Departement kann Schutzmassnahmen ergreifen, um seltene und schützenswerte Pflanzen- und Pilzarten sowie frei lebende Tierarten zu fördern.
+
+<sup>2</sup> Die im Anhang aufgeführten wild wachsenden Pflanzen- und Pilzarten sowie frei lebenden Tierarten sind umfassend geschützt. Der Regierungsrat ist ermächtigt, dieses Verzeichnis bei Bedarf anzupassen.
+
+<sup>3</sup> In den im Anhang aufgeführten Pflanzenschutzreservaten dürfen mit Ausnahme von Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden. Der Regierungsrat ist ermächtigt, die Pflanzenschutzreservate bei Bedarf anzupassen.
+
+###### § 9b[^12] 5. Pilzsammeln
+
+<sup>1</sup> Organisierte Veranstaltungen zum Sammeln von Pilzen sind untersagt. Für wissenschaftliche oder schulische Zwecke kann das zuständige Departement Ausnahmen vom Veranstaltungsverbot bewilligen.
+
+<sup>2</sup> Eine Person darf pro Tag nicht mehr als 2 kg Pilze sammeln, Morcheln nicht mehr als 1 kg.
+
+<sup>3</sup> Der Regierungsrat kann für bestimmte Gebiete temporäre Schonzeiten festlegen, in denen das Pflücken und Sammeln von Pilzen untersagt ist.
+
+###### § 9c[^13] 6. Aufsicht
+
+<sup>1</sup> Polizei-, Forst-, Jagd- und Fischereiorgane sowie vom zuständigen Departement beauftragte oder ernannte Aufsichtspersonen überwachen die Einhaltung der Schutzbestimmungen in den kantonalen Naturschutzgebieten sowie der Artenschutzbestimmungen gemäss § 9a und § 9b.
+
+<sup>2</sup> Sie informieren die Besucherinnen und Besucher über die Besonderheiten der Naturschutzgebiete, die Bedeutung der Artenschutzbestimmungen sowie über die Verhaltensregeln.
+
+<sup>3</sup> Sie zeigen Übertretungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+
 # III. Abgeltungen und Bewirtschaftungsbeiträge
 
 ###### § 10 1. Kantonale Abgeltungen – a) Grundsatz
@@ -93,13 +117,13 @@ Als Schutzmassnahmen fallen in Betracht:
 
 <sup>2</sup> Als massgebende Ertragseinbusse gelten der Ertragsrückgang sowie durch die Schutzmassnahmen begründete Kürzungen des Milchkontingentes oder von flächenabhängigen Beiträgen.
 
-###### § 11[^7] b) Berechtigung
+###### § 11[^14] b) Berechtigung
 
 <sup>1</sup> Die Abgeltung der Ertragseinbusse wird vom zuständigen Departement berechnet. Sie wird an die Bewirtschafterin oder den Bewirtschafter, in der Regel jährlich oder gemäss verwaltungsrechtlichem Vertrag, längstens aber für eine Dauer von 25 Jahren ausgerichtet. Für nicht landwirtschaftlich genutzte Flächen kann die Abgeltung ausnahmsweise der Grundeigentümerin oder dem Grundeigentümer ausgerichtet werden.
 
 <sup>2</sup> Die Grundsätze über die Entschädigung von Eigentumsbeschränkungen, die einer Enteignung gleichkommen, bleiben vorbehalten.
 
-###### § 12[^8] c) Abschluss von verwaltungsrechtlichen Verträgen
+###### § 12[^15] c) Abschluss von verwaltungsrechtlichen Verträgen
 
 Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einerseits sowie der Grundeigentümerin oder dem Grundeigentümer und der Bewirtschafterin oder dem Bewirtschafter anderseits.
 
@@ -111,7 +135,7 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>3</sup> Beitragsberechtigt ist diejenige natürliche oder juristische Person oder Personengesamtheit, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
 
-###### § 14[^9] b) Beiträge für Streue- und Trockenstandorte
+###### § 14[^16] b) Beiträge für Streue- und Trockenstandorte
 
 <sup>1</sup> Der maximale Bewirtschaftungsbeitrag für Streue- und Trockenstandorte wird vom Regierungsrat festgelegt und ist periodisch der Teuerung anzupassen.
 
@@ -119,43 +143,43 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>3</sup> Der Bewirtschaftungsbeitrag bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einerseits sowie der Grundeigentümerin oder dem Grundeigentümer und der beitragsberechtigten Bewirtschafterin oder dem beitragsberechtigten Bewirtschafter anderseits.
 
-###### § 15[^10] c) Beiträge für die übrigen Objekte
+###### § 15[^17] c) Beiträge für die übrigen Objekte
 
 <sup>1</sup> Die Bewirtschaftungsbeiträge für die übrigen Objekte des Biotopschutzes und des ökologischen Ausgleichs werden in der Vollzugsverordnung des Regierungsrates festgesetzt.
 
 <sup>2</sup> Im Übrigen gilt § 14 sinngemäss.
 
-###### § 16[^11] d) Fälligkeit, Kürzung
+###### § 16[^18] d) Fälligkeit, Kürzung
 
 <sup>1</sup> Die Beiträge werden den beitragsberechtigten Bewirtschaftern jährlich Ende Dezember ausbezahlt.
 
 <sup>2</sup> Wurden im Beitragsjahr die massgebenden Nutzungsvorschriften missachtet, wird der Beitrag gestrichen oder gekürzt.
 
-###### § 17 3. Einmalige kantonale Beiträge
+###### § 17[^19] 3. Einmalige kantonale Beiträge
 
-<sup>1</sup> Für ausserordentliche Pflegemassnahmen in kantonalen Schutzgebieten können einmalige Beiträge ausgerichtet werden.
+<sup>1</sup> Für ausserordentliche Pflege-, Aufwertungs- und Vollzugsmassnahmen in kantonalen Schutzgebieten sowie für Artenschutzmassnahmen können einmalige Beiträge ausgerichtet werden.
 
-<sup>2</sup> Umfang der Pflegemassnahmen sowie Beitragshöhe bilden Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für die Durchführung der Pflegemassnahmen Verantwortlichen.
+<sup>2</sup> Umfang der Massnahmen sowie Beitragshöhe bilden Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für die Durchführung der Massnahmen Verantwortlichen.
 
-###### § 18[^12] 4. Abgrenzung zu den Landwirtschaftsbeiträgen
+###### § 18[^20] 4. Abgrenzung zu den Landwirtschaftsbeiträgen
 
 Bewirtschaftungsbeiträge und Abgeltungen werden für Leistungen ausgerichtet, welche zusätzlich zu den Mindestanforderungen nach der Landwirtschaftsgesetzgebung erbracht werden.
 
-###### § 19[^13] 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
+###### § 19[^21] 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 
-Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung für kommunal geschützte Biotope und Planungszonen gemäss § 14 des Planungs- und Baugesetzes Abgeltungen und Bewirtschaftungsbeiträge aus. Vorhandene Ansätze und Richtlinien des Kantons sind für die Festsetzung der Höhe verbindlich.
+Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung für kommunal geschützte Biotope und Planungszonen gemäss § 14 des Planungs- und Baugesetzes sowie für Artenschutzmassnahmen Abgeltungen und Bewirtschaftungsbeiträge aus. Vorhandene Ansätze und Richtlinien des Kantons sind für die Festsetzung der Höhe verbindlich.
 
 # IV. Finanzierung
 
-###### § 20 Kostentragung
+###### § 20[^22] Kostentragung
 
-<sup>1</sup> Der Kanton trägt die Kosten der kantonalen Schutz- und Unterhaltsmassnahmen sowie des auf seinen eigenen Grundstücken und bei eigenen Bauvorhaben veranlassten ökologischen Ausgleichs.
+<sup>1</sup> Der Kanton trägt die Kosten der kantonalen Schutz- und Unterhaltsmassnahmen, des auf seinen eigenen Grundstücken und bei eigenen Bauvorhaben veranlassten ökologischen Ausgleichs sowie der von ihm veranlassten Artenschutzmassnahmen.
 
-<sup>2</sup> Die Gemeinde trägt die Kosten für die kommunalen Schutz- und Unterhaltsmassnahmen.
+<sup>2</sup> Die Gemeinde trägt die Kosten für die kommunalen Schutz- und Unterhaltsmassnahmen sowie der von ihr veranlassten Artenschutzmassnahmen.
 
 <sup>3</sup> Die Gemeinde trägt die Kosten des ökologischen Ausgleichs und kann sie Dritten übertragen.
 
-###### § 20a[^14] Programmvereinbarungen
+###### § 20a[^23] Programmvereinbarungen
 
 <sup>1</sup> Für die Massnahmen im Natur- und Landschaftsschutz kann der Regierungsrat Programmvereinbarungen mit dem Bund abschliessen.
 
@@ -194,15 +218,15 @@ Die zuständigen Behörden von Kanton und Gemeinden können öffentlichrechtlich
 
 <sup>2</sup> Die Zuständigkeit zur Anordnung der Wiederherstellung richtet sich nach § 7.
 
-###### § 26 6. Rückwirkende Ausrichtung von kantonalen Bewirtschaftungsbeiträgen
+###### § 26[^24] 6. Strafbestimmungen
 
-Die kantonalen Bewirtschaftungsbeiträge für 1991 werden rückwirkend im Jahre 1992 nach den Bestimmungen dieser Verordnung ausgerichtet.
+Widerhandlungen gegen § 9a und § 9b dieser Verordnung werden mit Busse bestraft.
 
 ###### § 27 7. Änderung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird nachstehender Erlass wie folgt geändert:
 
-Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 29. November 1927:[^15]
+Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 29. November 1927:[^25]
 
 § 3<sup>ter</sup> wird aufgehoben
 
@@ -216,21 +240,83 @@ Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertü
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^16]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^26]
 
-[^1]: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i) und vom 18. Februar 2009 (GS 22-59).
-[^2]: Ingress in der Fassung vom 28. März 2007.
-[^3]: Fassung vom 18. Februar 2009.
-[^4]: Fassung vom 18. Februar 2009.
-[^5]: Abs. 3 in der Fassung vom 18. Februar 2009.
-[^6]: Überschrift in der Fassung vom 18. Februar 2009.
-[^7]: Überschrift und Abs. 1 in der Fassung vom 18. Februar 2009.
+# Anhang[^27]
+
+I. Liste der kantonal geschützten Pflanzenarten
+
+Folgende wild wachsenden Pflanzenarten dürfen nicht gepflückt, ausgegraben, ausgerissen, versandt, verkauft oder gekauft werden:
+
+| Flacher Bärlapp | Lycopodium complanatum |
+|---|---|
+
+Edelweiss Leontopodium alpinum Siebenstern Trientalis europaea Zwergbirke Betula nana
+
+| alle Seerosen-Arten, die nicht | Nymphaeaceae-Arten |
+|---|---|
+
+bundesrechtlich geschützt sind.
+
+Alpen-Aster Aster alpinus Alpen-Veilchen Cyclamen purpurascens Aurikel Primula auricula
+
+| alle Enzian-Arten (ausgenommen | Gentiana-Arten |
+|---|---|
+
+Frühlingsenzian und Feldenzian), die nicht bundesrechtlich geschützt sind.
+
+Moorenzian Swertia perennis Maiglöckchen Convallaria majalis
+
+| alle Rohrkolben-Arten, die nicht bundesrechtlich geschützt sind. | Typhaceae-Arten |
+|---|---|
+| alle Seidelbast-Arten | Daphne-Arten |
+| alle Steinbrech-Arten | Saxifraga-Arten |
+
+Steinnelke Dianthus silvester
+
+| alle Schwertlilien-Arten, die nicht | Iridaceae-Arten |
+|---|---|
+
+bundesrechtlich geschützt sind
+
+II. Liste der kantonal geschützten Pilzarten
+
+Folgende wild wachsenden Pilzarten dürfen nicht gepflückt, ausgegraben, ausgerissen, versandt, verkauft oder gekauft werden: --- ---
+
+III. Liste der kantonal geschützten Tierarten
+
+Folgende frei lebende Tierart darf nicht gefangen, gesammelt, in Gewahrsam genommen, getötet, mitgeführt oder verkauft werden:
+
+Weinbergschnecke Helix pomatia IV. Liste der kantonalen Pflanzenschutzreservate
+
+In den folgenden Pflanzenschutzreservaten dürfen mit Ausnahme von Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden:
+
+Pflanzenschutzreservat Rossberg (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 3014/1965), Pflanzenschutzreservate im Rigigebiet (Perimeter gemäss Planbeilagen zu den Regierungsratsbeschlüssen Nr. 3014/1965, 273/1966 und 1519/1971), Pflanzenschutzreservat Zindlenspitz (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 3089/1965), Pflanzenschutzreservat Mythengebiet (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 521/1970), Pflanzenschutzreservat Hoch-Ybrig (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 1303/1971), Pflanzenschutzreservat Köpfengebiet (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 408/1972).
+
+[^1]: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i), vom 18. Februar 2009 (GS 22-59) und vom 18. November 2009 (GS 22-81).
+[^2]: Titel in der Fassung vom 18. November 2009.
+[^3]: Ingress in der Fassung vom 18. November 2009.
+[^4]: SRSZ 210.100.
+[^5]: SR 451.
+[^6]: Abs. 1 in der Fassung vom 18. November 2009.
+[^7]: Fassung vom 18. Februar 2009.
 [^8]: Fassung vom 18. Februar 2009.
-[^9]: Abs. 1 in der Fassung vom 17. April 2002; Überschrift und Abs. 2 und 3 in der Fassung vom 18. Februar 2009.
+[^9]: Abs. 3 in der Fassung vom 18. Februar 2009.
 [^10]: Überschrift in der Fassung vom 18. Februar 2009.
-[^11]: Abs. 1 in der Fassung vom 17. April 2002.
-[^12]: Fassung vom 18. Februar 2009.
-[^13]: Abs. 2 am 28. März 2007 aufgehoben.
-[^14]: Neu eingefügt am 28. März 2007.
-[^15]: GS 10-372; SRSZ 720.110.
-[^16]: 15. Dezember 1992 (Abl 1992 1527). Inkrafttreten der Änderungen: vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 18. Februar 2009 am 1. Juli 2009 (Abl 2009 1466).
+[^11]: Neu eingefügt am 18. November 2009.
+[^12]: Neu eingefügt am 18. November 2009.
+[^13]: Neu eingefügt am 18. November 2009.
+[^14]: Überschrift und Abs. 1 in der Fassung vom 18. Februar 2009.
+[^15]: Fassung vom 18. Februar 2009.
+[^16]: Abs. 1 in der Fassung vom 17. April 2002; Überschrift und Abs. 2 und 3 in der Fassung vom 18. Februar 2009.
+[^17]: Überschrift in der Fassung vom 18. Februar 2009.
+[^18]: Abs. 1 in der Fassung vom 17. April 2002.
+[^19]: Fassung vom 18. November 2009.
+[^20]: Fassung vom 18. Februar 2009.
+[^21]: Fassung vom 18. Februar 2009.
+[^22]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
+[^23]: Neu eingefügt am 28. März 2007.
+[^24]: Fassung vom 18. November 2009.
+[^25]: GS 10-372; SRSZ 720.110.
+[^26]: 15. Dezember 1992 (Abl 1992 1527). Inkrafttreten der Änderungen: vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. Februar 2009 am 1. Juli 2009 (Abl 2009 1466) und vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66).
+[^27]: Neu eingefügt am 18. November 2009.
