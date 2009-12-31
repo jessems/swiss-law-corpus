@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.3"
 title: "Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/62166/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/62168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11751"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de filière de la formation d'aide soignant et aide soignante
 en cours d'emploi
 
 Etat au
-1er mars 2008
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -64,7 +65,9 @@ préalables
 
 Art. 46) 1Les candidats possèdent des aptitudes à l'observation, l'écoute et la
 communication. Ils ont le sens de l'organisation, des responsabilités et du
-FO 2003 No 82
+o
+
+FO 2003 N 82
 1)
 RS 412.10
 2)
@@ -291,8 +294,7 @@ b) d'autoriser sa poursuite avec ou sans prolongation, selon des modalités et
 conditions établies avec l'apprenant-e et l'employeur.
 Secret
 Art. 2128) Durant et après sa formation, l'apprenant-e est tenu-e d'observer
-professionnel et de
-strictement le secret professionnel et de fonction.
+professionnel et de strictement le secret professionnel et de fonction.
 fonction
 Mesures
 disciplinaires
@@ -375,7 +377,7 @@ combler ou les surmonter.
 
 L'évaluation sommative, dont les modalités d'application sont précisées dans
 un document spécifique transmis à l'apprenant-e au début de sa formation,
-vérifie, par le biais d'examens, l'atteinte des objectifs de formation de la 2e
+vérifie, par le biais d'examens, l'atteinte des objectifs de formation de la 2 e
 période de formation et en fin de formation.
 Système
 d'évaluation
@@ -408,7 +410,8 @@ Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 
 414.250.3
 Examen de fin de
-la 2e période
+e
+la 2 période
 
 Art. 2734) L'évaluation de l'examen de fin de 2e période comprend les
 éléments suivants:
@@ -594,11 +597,11 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 4349) Les décisions du service de la formation professionnelle et des
-lycées et celles des directions d'école peuvent faire l'objet d'un recours au
-Département de l'éducation, de la culture et des sports, puis auprès du
-Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197950).
+Art. 4349) Les décisions du service des formations postobligatoires et celles
+des directions d'école peuvent faire l'objet d'un recours au Département de
+l'éducation, de la culture et des sports, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197950).
 
 Entrée en vigueur
 
@@ -616,7 +619,9 @@ Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 48)
 Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 49)
-Teneur selon A du 16 août 2006 (FO 2006 N° 62) et A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 16 août 2006 (FO 2006 N° 62), A du 18 février 2008 (FO 2008 N° 14) et A
+er
+du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
 50)
 RSN 152.130
 47)
