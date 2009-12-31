@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23893/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -82,13 +82,16 @@ Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken oder
 deren Bruttovermögenswerte 1 Million Franken übersteigen (Code 3.91),
 haben keinen Anspruch auf Prämienverbilligung.
 Art. 4
-1 Die Ansätze der Prämienverbilligung für das Jahr 2009 werden wie folgt
+1 Die Ansätze der Prämienverbilligung werden wie folgt festgesetzt:
 
-festgesetzt:
-– 23 % der regionalen Durchschnittsprämie bei Versicherten und
+–
+
+–
+
+23 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
 gesetzlichen Einkommensgrenze liegt;
-– 40 % der regionalen Durchschnittsprämie bei Versicherten und
+40 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen zwischen 15 und 29,99 %
 unter der gesetzlichen Einkommensgrenze liegt;
 
@@ -112,24 +115,12 @@ Sozialhilfe materiell unterstützt werden.
 beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
 3 Der massgebende Betrag der Durchschnittsprämie entspricht demjenigen,
-der vom Eidgenössischen Departement des Innern in der Verordnung vom
-31. Oktober 2008 für die Berechnung der Ergänzungsleistungen zur AHV
-und IV festgelegt wurde.
+der vom Eidgenössischen Departement des Innern für die Berechnung der
+Ergänzungsleistungen zur AHV und IV festgelegt wurde.
 4 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie
 für die obligatorische Krankenpflegeversicherung des Versicherten.
 Art. 5
-In Anwendung der eidgenössischen Bestimmungen über die
-Ergänzungsleistungen zur AHV und IV erhalten Bezüger von
-Ergänzungsleistungen die Prämienverbilligung ausschliesslich auf dem
-Weg über die Ergänzungsleistungen, indem der Betrag der massgebenden
-Durchschnittsprämie nach der genannten Verordnung des Eidgenössischen
-Departements des Innern für die obligatorische Krankenpflegeversicherung
-zu den Ausgaben gezählt wird, die bei der Berechnung der
-Ergänzungsleistungen berücksichtigt werden.
-2 Die ausgerichtete Ergänzungsleistung entspricht mindestens dem Betrag
-dieser Durchschnittsprämie.
-1
-
+…
 Art. 6
 Die Verordnung vom 15. Januar 2008 über die Versicherten mit Anspruch
 auf Verbilligung der Krankenkassenprämien (SGF 842.1.13) wird

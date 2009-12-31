@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/23893/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/23894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -72,16 +72,21 @@ Les assurés ou les familles dont le revenu brut ou les actifs bruts (code
 3.91) excèdent 150 000 francs de revenu ou 1 million de francs de fortune
 n’ont pas droit à la réduction des primes.
 Art. 4
-1 Les taux de la réduction des primes pour l’année 2009 sont fixés comme
+1 Les taux de la réduction des primes sont fixés comme il suit :
 
-il suit :
-– 23 % de la prime moyenne régionale pour les assurés ou les familles
+–
+
+–
+
+–
+
+23 % de la prime moyenne régionale pour les assurés ou les familles
 qui ont un revenu déterminant de moins de 15 % inférieur à la limite
 légale applicable ;
-– 40 % de la prime moyenne régionale pour les assurés ou les familles
+40 % de la prime moyenne régionale pour les assurés ou les familles
 qui ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
 légale applicable ;
-– 63 % de la prime moyenne régionale pour les assurés ou les familles
+63 % de la prime moyenne régionale pour les assurés ou les familles
 qui ont un revenu déterminant entre 30 et 59,99 % inférieur à la limite
 légale applicable ;
 
@@ -102,21 +107,12 @@ sociale matérielle.
 de la réduction s’élève au minimum à 50 % de la prime moyenne
 régionale.
 3 Le montant de la prime moyenne pris en compte est celui qui a été fixé
-par le Département fédéral de l’intérieur, dans son ordonnance du 31
-octobre 2008, pour le calcul des prestations complémentaires à l’AVS et à
-l’AI.
+par le Département fédéral de l’intérieur pour le calcul des prestations
+complémentaires à l’AVS et à l’AI.
 4 La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré pour l’assurance obligatoire des soins.
 Art. 5
-1 En vertu des dispositions fédérales sur les prestations complémentaires à
-l’AVS et à l’AI, les bénéficiaires de ces prestations perçoivent une
-réduction des primes exclusivement par le biais desdites prestations, en ce
-sens que les dépenses reconnues pour le calcul du droit aux prestations
-complémentaires comprennent le montant de la prime moyenne pour
-l’assurance obligatoire des soins, fixé dans l’ordonnance précitée du
-Département fédéral de l’intérieur.
-2 La prestation complémentaire versée s’élève au moins au montant de
-cette prime moyenne.
+…
 Art. 6
 L’ordonnance du 15 janvier 2008 fixant le cercle des ayants droit à la
 réduction des primes d’assurance-maladie (RSF 842.1.13) est abrogée.
