@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2008-03-14"
-source: "https://www.lexfind.ch/tolv/90905/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/90909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ berufsbezogenen Fragen;
 5. Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
 6. Beratung bei der Umsetzung integrativer Massnahmen;
 
-2/2008
+1/2010
 
 Dienstleistungen
 
@@ -107,7 +107,7 @@ der Schutz vor Missbrauch gewährleistet ist.
 
 2
 
-2/2008
+1/2010
 
 Volksschule - RRV
 
@@ -145,15 +145,9 @@ Stellen und Elternräten.
 Die für die Personalführung zuständige Person
 1. führt jährliche Mitarbeitergespräche durch;
 2. führt hierzu Unterrichtsbesuche durch;
-3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung
-durch,
-für
-Teilzeitangestellte
-mit
-einem
-Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
+3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
 
-2/2008
+1/2010
 
 Aufgabe der
 Schulgemeinden
@@ -221,7 +215,7 @@ und die Beurteilung mittels anerkannter Methoden.
 3
 Das Departement kann die Durchführung von standardisierten Beurteilungstests obligatorisch erklären.
 
-2/2008
+1/2010
 
 Volksschule - RRV
 
@@ -259,14 +253,8 @@ spätestens einen Monat im Voraus zu informieren.
 4
 Entstehen Lücken aufgrund von Kursen zur Schulentwicklung, kann der
 Unterricht pro Semester höchstens einen Tag ausfallen. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
-§ 17
-Das Schuljahr beginnt am 1. August und endet am 31. Juli.
-2
-Die Ferien umfassen 12 Wochen und verteilen sich wie folgt auf das
-Schuljahr:
-1
 
-2/2008
+1/2010
 
 411.111
 
@@ -279,15 +267,25 @@ Laufbahnblätter
 Pflicht zur
 Beschulung
 
-Schuljahr und
-Ferien
-
 5
 
 411.111
 
+Schuljahr und
+Ferien
+
+Vorzeitige
+Entlassung und
+Beendigung der
+Schule
+
 Volksschule - RRV
 
+§ 17
+Das Schuljahr beginnt am 1. August und endet am 31. Juli.
+2
+Die Ferien umfassen 12 Wochen und verteilen sich wie folgt auf das
+Schuljahr:
 1. im Frühling
 2 Wochen
 2. im Sommer
@@ -301,11 +299,7 @@ Die Schulgemeinde kann die 12. Woche an Pfingsten oder im Herbst einräumen.
 4
 Das Departement legt die Ferientermine fest und erlässt ergänzende
 Regelungen.
-
-Vorzeitige
-Entlassung und
-Beendigung der
-Schule
+1
 
 § 18
 1
@@ -334,73 +328,56 @@ Massgeblich ist die durchschnittliche Kinderzahl der letzten drei Jahre.
 Bei einer Abweichung von über 10 % während mindestens dreier Jahre ist
 eine Anpassung vorzunehmen.
 
-Anstellungsvoraussetzungen
-
 6
 
-§ 20
-1
-Als Schulleiter oder Schulleiterin darf angestellt werden, wer
-1. über eine pädagogische Ausbildung verfügt, welche im Kanton
-Thurgau zum Unterricht an der Stufe berechtigt, auf welcher die
-Leitung erfolgt,
-2. einen anerkannten Nachdiplomkurs zur Ausbildung als Schulleiter
-oder Schulleiterin oder eine gleichwertige Ausbildung absolviert hat
-oder sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung verpflichtet und
-
-2/2008
+1/2010
 
 Volksschule - RRV
 
-411.111
-
-3.
-
-mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
-2
-Überdies darf als Schulleiter oder Schulleiterin angestellt werden, wer
-1. über eine anerkannte Ausbildung in Betriebs- oder Personalführung
-verfügt,
-2. pädagogische Kurse auf Fachhochschulniveau oder eine
-gleichwertige Ausbildung absolviert hat oder sich spätestens bei
-Anstellungsbeginn zu einer solchen Ausbildung verpflichtet und
-mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich
-verpflichtet, diese nachzuholen.
-3
-Die Anstellungen sind dem Amt zu unterbreiten. Dieses kann bei
-fehlenden Ausbildungsteilen individuelle Nachqualifikationen anordnen.
-Die Betroffenen wirken bei der Ermittlung der Massnahmen mit.
-4
-Bei Anstellung noch nicht absolvierte Kurse oder Nachqualifikationen
-sind innert dreier Jahre nachzuholen. Andernfalls ist nach erfolgter
-Mahnung und angemessener Nachfrist die Entlassung in die Wege zu
-leiten.
-§ 21
+§ 20 1)
 1
+Als Schulleiter oder Schulleiterin darf angestellt werden, wer
+1. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Volksschule sowie mindestens über fünf Jahre Unterrichtserfahrung verfügt
+oder über einen Hochschul- oder einen gleichwertigen Abschluss,
+mehrjährige Erfahrung mit Bezug zum schweizerischen Bildungswesen sowie Führungserfahrung verfügt,
+2. eine von der EDK anerkannte Schulleitungsausbildung absolviert hat
+oder sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung innert dreier Jahre verpflichtet und
+3. mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
+2
+Die Anstellungen sind dem Amt zu unterbreiten. Es entscheidet über die
+Gleichwertigkeit anderer Voraussetzungen oder Ausbildungen.
+§ 21
 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der
 Volksschule oder einem Kindergarten im Teilpensum unterrichten, werden
 einheitlich in der Rechtsstellung als Schulleiter oder Schulleiterin angestellt.
 2
 Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der
 Berufsauftrag wie für eine Teilzeitlehrperson.
-§ 22
 1
-Für die Schulleitungsaufgabe erfolgt an Primarschulen und Kindergärten
-eine Einreihung in die Lohnklasse 21 des Staatspersonals, an Sekundarschulen in die Lohnklasse 23.
+
+§ 22 1)
+1
+Schulleiterinnen und Schulleiter werden je nach Vorbildung und
+Funktion in die Lohnklassen 21 bis 23 des Staatspersonals eingereiht.
 2
-Schulleiter und Schulleiterinnen, die in einer Gemeinde gleichzeitig eine
-Primar- und eine Sekundarschule leiten, werden in die Lohnklasse 23 eingereiht.
-3
-Für einen Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse,
+Für den Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse,
 welche dem für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband
 zugrunde liegt.
 
-2/2008
+411.111
+
+Anstellungsvoraussetzungen
 
 Schulleitungen
 mit Unterrichtspensen
 
 Besoldung
+
+1) Fassung gemäss RRV vom 15. Dezember 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+1/2010
 
 7
 
@@ -464,7 +441,7 @@ Wechsel können auf den Beginn jedes Semesters vorgenommen werden.
 Im Einverständnis mit den Erziehungsberechtigten können sie auch zu
 anderen Zeitpunkten erfolgen.
 
-2/2008
+1/2010
 
 Volksschule - RRV
 
@@ -509,7 +486,7 @@ Die Erziehungsberechtigten haben die Kosten der Aufgabenhilfe zu
 Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit,
 Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrperson unentgeltlichen Nachhilfeunterricht.
 
-2/2008
+1/2010
 
 Förderung
 
@@ -523,16 +500,12 @@ Nachhilfeunterricht
 
 Förderkurse
 
-Heilpädagogische
+Sonderpädagogische
 Massnahmen
 
 Einschulungsklassen
 
 Sonderklassen
-
-Timeout-Klassen
-
-10
 
 Volksschule - RRV
 
@@ -547,15 +520,17 @@ Besoldung.
 In besonderen Fällen können die Erziehungsberechtigten zu einem Beitrag verpflichtet werden.
 1
 
-§ 32
+§ 32 1)
 1
-Heilpädagogische Massnahmen unterstützen Lern- und Entwicklungsprozesse bei besonders förderungsbedürftigen Kindern. Sie dienen auch
-der Behandlung von Teilleistungsschwächen, wie beispielsweise Sprachgebrechen, Lese- und Rechtschreibeschwächen, Rechenschwächen, Bewegungsstörungen sowie Verhaltensauffälligkeiten.
+Sonderpädagogische Massnahmen dienen der Behandlung von Teilleistungsschwächen wie Sprachgebrechen, Lese- und Rechtschreibeschwächen, Rechenschwächen, Bewegungsstörungen oder Verhaltensauffälligkeiten. Sie werden von der Schulbehörde oder der Schulleitung
+angeordnet. Sie sind unentgeltlich.
 2
-Mit der Durchführung sind ausgebildete Personen zu betrauen.
+Mit der Durchführung von sonderpädagogischen Massnahmen dürfen
+nur Fachpersonen mit einer von der EDK oder vom Amt anerkannten
+Ausbildung beauftragt werden.
 3
-Heilpädagogische Massnahmen sind für die Erziehungsberechtigten
-unentgeltlich.
+Soll eine Massnahme länger als ein Jahr dauern, bedarf es dazu eines
+Antrages des Amtes.
 § 33
 1
 Schulpflichtige, in ihrer Entwicklung verzögerte Kinder können der Einschulungsklasse zugewiesen werden.
@@ -572,16 +547,23 @@ mit allgemeiner Lernbehinderung oder Verhaltensauffälligkeiten.
 2
 Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der
 Regelklasse verbunden werden.
-§ 35
-1
-Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
 
-2/2008
+1) Fassung
+
+gemäss RRV über die Rechtsstellung der sonderpädagogischen
+Fachpersonen an der Volksschule vom 15. Dezember 2009, in Kraft gesetzt auf
+den 1. Januar 2010.
+
+10
+
+1/2010
 
 Volksschule - RRV
 
-411.111
-
+§ 35
+1
+Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
+2
 Die Platzierung darf nur in begründeten Ausnahmefällen drei Monate
 übersteigen.
 3
@@ -589,8 +571,6 @@ Es ist nach Möglichkeit der Lernstoff der Regelklasse zu vermitteln. Die
 Reintegration in die Regelklasse ist anzustreben.
 4
 Das Departement erlässt ein verbindliches Konzept.
-2
-
 § 36
 1
 Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und Schüler und kommen in der Regel an der Sekundarschule in
@@ -624,7 +604,11 @@ Kind wohnt oder sich tatsächlich aufhält;
 Das Departement kann auf Ersuchen von Schulgemeinden mit solchen
 Angeboten die Stundentafel anpassen.
 
-2/2008
+1/2010
+
+411.111
+
+Timeout-Klassen
 
 Arbeitseinsätze
 
@@ -672,20 +656,24 @@ gefährdet wäre.
 VI. Religionsunterricht
 Religionsunterricht
 
+§ 43 1)
+1
+Der Religionsunterricht als konfessionelle Glaubenslehre wird von den
+Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
+2
+Maximal zwei Lektionen pro Woche können in die ordentliche
+Unterrichtszeit integriert werden. Findet der Religionsunterricht während
+der Blockzeit statt, muss die Betreuung von Kindern, die den Religionsunterricht nicht besuchen, sichergestellt sein.
+3
+Die Kosten des Religionsunterrichts gehen zu Lasten der Landeskirchen.
+
+1) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
 12
 
-§ 43
-1
-Der Religionsunterricht ist die konfessionelle Glaubenslehre.
-2
-Er wird von den Landeskirchen erteilt und in Zusammenarbeit mit den
-Schulträgern organisiert. Maximal zwei Lektionen pro Woche können in
-die ordentliche Unterrichtszeit integriert werden.
-3
-Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten
-werden. Die übrigen Kosten gehen zu Lasten der Landeskirchen.
-
-2/2008
+1/2010
 
 Volksschule - RRV
 
@@ -732,7 +720,7 @@ Das Departement erlässt eine ergänzende Richtlinie.
 Nicht öffentlicher
 Unterricht
 
-2/2008
+1/2010
 
 13
 
@@ -774,4 +762,4 @@ Das Gesetz über die Volksschule sowie diese Verordnung treten am 1. Januar 2008
 
 14
 
-2/2008
+1/2010
