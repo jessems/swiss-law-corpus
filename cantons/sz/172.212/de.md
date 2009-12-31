@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/85495/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/85496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -310,11 +310,17 @@ Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 
 Die Bezugsorgane teilen bis 1. Juli jeden Jahres den Gemeinwesen, für welche der Steuerbezug besorgt wird, die Gesamtsumme der in Rechnung gestellten Steuern auf Formularen des Finanzdepartements mit.
 
-###### § 38 b) Ablieferung und Abrechnung
+###### § 38[^10] b) Ablieferung und Abrechnung
 
-<sup>1</sup> Die eingegangenen Steuern sind ab 100 000 Franken monatlich anteilmässig an die berechtigten Gemeinwesen abzuliefern.
+<sup>1</sup> Die Bezugsorgane stellen monatlich spätestens bis am 25. des Folgemonats den Gemeinwesen, für welche der Steuereinzug besorgt wird, auf dem Formular des Finanzdepartements oder einem EDV-Ausdruck, welcher die gleichen Informationen enthält, die Steuerabrechnung zu.
 
-<sup>2</sup> Die Bezugsorgane rechnen auf Formularen des Finanzdepartements bis spätestens 31. Januar mit den berechtigten Gemeinwesen über die im Vorjahr eingegangenen Zahlungen ab. Die Abrechnung enthält den Ausweis über den ganzen Bezug, den Zuwachs, den Abgang und die Rückstände. Die berechtigten Skonti werden in Abzug gebracht. Die Verzugs- und Vergütungszinsen werden anteilmässig auf die Gemeinwesen verteilt.
+<sup>2</sup> Die Abrechnung enthält den Ausweis über den ganzen Bezug, den Zuwachs, den Abgang und die Rückstände. Die berechtigten Skonti werden in Abzug gebracht. Die Verzugs- und Vergütungszinsen werden anteilmässig auf die Gemeinwesen verteilt.
+
+<sup>3</sup> Die eingegangenen Steuern sind monatlich anteilmässig bis spätestens am letzten Tag des Folgemonats an die berechtigten Gemeinwesen abzuliefern.
+
+<sup>4</sup> Beträgt das Jahressteueraufkommen gesamthaft weniger als Fr. 100 000.--, kann das Finanzdepartement abweichende Regelungen anordnen.
+
+<sup>5</sup> Für verspätete Ablieferungen ist ein Verzugszins geschuldet. Es gilt der Zinssatz für verspätet bezahlte Steuerrechnungen (§ 23 Abs. 4).
 
 ###### § 39 2. Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
 
@@ -340,7 +346,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 ###### § 42 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^10] Alle ihr widersprechenden Verordnungen[^11] und Weisungen werden damit aufgehoben.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^11] Alle ihr widersprechenden Verordnungen[^12] und Weisungen werden damit aufgehoben.
 
 <sup>2</sup> Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 
@@ -352,7 +358,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602) und vom 21. November 2006 (GS 21-96).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96) und vom 22. Dezember 2009 (GS 22-87).
 [^2]: SRSZ 172.200.
 [^3]: Fassung vom 21. November 2006; Abs. 2 neu.
 [^4]: SR 211.231.
@@ -361,5 +367,6 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 [^7]: Neu eingefügt am 21. November 2006.
 [^8]: Neu eingefügt am 21. November 2006.
 [^9]: Neu eingefügt am 21. November 2006.
-[^10]: Inkrafttreten der Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883) und vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049).
-[^11]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
+[^10]: Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
+[^11]: Inkrafttreten der Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049) und vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934).
+[^12]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
