@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122407/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ Thunstetten
 
 35.
 
-Untersteckholz
+... [Aufgehoben am 11. 11. 2009]
 
 36.
 
@@ -466,7 +466,7 @@ Amtsbezirk Erlach
 119. Tschugg
 120. Vinelz
 Amtsbezirk Fraubrunnen
-121. Ballmoos
+121. ... [Aufgehoben am 11. 11. 2009]
 122. Bangerten
 [Bangerten bei Dieterswil]
 123. Bätterkinden
@@ -530,7 +530,7 @@ Amtsbezirk Interlaken
 176. Unterseen
 177. Wilderswil
 Amtsbezirk Konolfingen
-178. Aeschlen
+178. ... [Aufgehoben am 15. 10. 2008]
 178a Allmendingen [Fassung vom 19. 5. 1993]
 179. Arni (BE)
 [Arni bei Biglen] [Fassung vom 1. 11. 2006]
@@ -640,8 +640,8 @@ Amtsbezirk Nidau
 281. Studen (BE) [Fassung vom 30. 3. 1988]
 282. Sutz-Lattrigen
 283. Täuffelen
-284. Tüscherz-Alfermée
-285. Twann
+284. ... [Aufgehoben am 11. 11. 2009]
+285. Twann-Tüscherz [Fassung vom 11. 11. 2009]
 286. Walperswil
 287. Worben
 Amtsbezirk Niedersimmental
@@ -693,8 +693,8 @@ Amtsbezirk Seftigen
 324. Kienersrüti
 325. Kirchdorf (BE)
 326. Kirchenthurnen
-
 327. Lohnstorf
+
 328. Mühledorf (BE)
 [Mühledorf bei Kirchdorf]
 329. Mühlethurnen
@@ -738,8 +738,8 @@ Amtsbezirk Thun
 [Homberg bei Thun]
 361. Horrenbach-Buchen
 362. ... [Aufgehoben am 1. 11. 2006]
-
 363. Oberhofen am Thunersee
+
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
@@ -781,8 +781,8 @@ Amtsbezirk Wangen
 399. Oberbipp
 400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
-
 402. ... [Aufgehoben am 15. 10. 2008]
+
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -827,6 +827,8 @@ BAG 05–26, in Kraft am 1. 1. 2005
 BAG 06–126, in Kraft am 1. 1. 2007
 24.10.2007 RRB
 BAG 07–132, in Kraft am 1. 1. 2008
-
 15.10.2008 RRB
-BAG 08–116, in Kraft am 1. 1. 2009
+BAG 08–116, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+
+11.11.2009 RRB
+BAG 09–143, in Kraft am 1. 1. 2010
