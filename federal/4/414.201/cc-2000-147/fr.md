@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Ordonnance du 13 mars 2000 relative à la loi fédérale sur l'aide aux universités (OAU)"
 short: "OAU"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20080101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’aide aux universités
 414.201
 
 (OAU)
-du 13 mars 2000 (Etat le 1er janvier 2008)
+du 13 mars 2000 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 1, 19, al. 1 et 2, 21, al. 3 et 23 de la loi fédérale du 8 octobre 1999
@@ -58,10 +58,9 @@ c.
 
 dispose de son propre personnel scientifique permanent.
 
-2 Une
+2 Une université nouvelle est considérée comme une institution jusqu’à l’achève-
 
-université nouvelle est considérée comme une institution jusqu’à
-l’achèvement d’un premier cycle d’études complet.
+ment d’un premier cycle d’études complet.
 
 RO 2000 958
 1
@@ -138,7 +137,7 @@ l’institution le droit à une subvention.
 
 2
 
-Aide aux universités - O
+Aide aux universités. O
 
 Titre 2
 Chapitre 1
@@ -286,7 +285,7 @@ subventions qu’elle a subie.
 
 4
 
-Aide aux universités - O
+Aide aux universités. O
 
 Art. 10
 
@@ -423,7 +422,7 @@ l’art. 14 ceux afférents aux tâches administratives autonomes de l’univers
 
 6
 
-Aide aux universités - O
+Aide aux universités. O
 
 Art. 16
 
@@ -538,12 +537,6 @@ besoins universitaires donnent droit à une contribution.
 
 à la contribution en tant que partie intégrante de la construction si elles répondent à
 un besoin universitaire essentiel.
-Art. 21
-
-Dépenses ne donnant pas droit à la contribution
-(art. 18, al. 5, LAU)
-
-Ne donnent pas droit à la contribution:
 
 5
 
@@ -553,10 +546,16 @@ Nouvelle teneur selon le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la p
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
 
-Aide aux universités - O
+Aide aux universités. O
+
+Art. 21
 
 414.201
 
+Dépenses ne donnant pas droit à la contribution
+(art. 18, al. 5, LAU)
+
+Ne donnent pas droit à la contribution:
 a.
 
 le raccordement d’un bâtiment par des voies d’accès et par des conduites
@@ -609,17 +608,17 @@ contribution.
 4 En présence de circonstances particulières, ou lorsque des écarts sensibles se pré-
 
 sentent par rapport à des situations habituelles, des corrections peuvent être apportées au calcul forfaitaire dans des cas justifiés.
-Art. 24
-
-Calcul des forfaits
-
-1 Le département, en dernier ressort:
 
 9
 
 414.201
+Art. 24
 
 Haute école
+
+Calcul des forfaits
+
+1 Le département, en dernier ressort:
 
 a.
 
@@ -688,7 +687,7 @@ les coûts supplémentaires non prévisibles, qui ne sont pas imputables au renc
 
 10
 
-Aide aux universités - O
+Aide aux universités. O
 
 Chapitre 3
 
@@ -752,15 +751,16 @@ l’informatique ne sont pas considérées comme des investissements.
 3 Lorsque l’achat n’est pas acquitté par un versement unique, la contribution est cal-
 
 culée selon le prix d’achat le plus favorable au moment de l’installation.
-4 Dans le cas d’équipements informatiques polyvalents, seule la part des dépenses
 
-affectée à des fins universitaires donne droit à la contribution. Les dépenses consa11
+11
 
 414.201
 
 Haute école
 
-crées à des fins commerciales non universitaires ne sont pas déduites si elles représentent moins de 5 % de la dépense totale.
+4 Dans le cas d’équipements informatiques polyvalents, seule la part des dépenses
+affectée à des fins universitaires donne droit à la contribution. Les dépenses consacrées à des fins commerciales non universitaires ne sont pas déduites si elles représentent moins de 5 % de la dépense totale.
+
 Art. 30
 
 Dépenses ne donnant pas droit à la contribution
@@ -808,12 +808,16 @@ irremplaçables ou soient indispensables à l’utilisation à des fins universi
 sont pas considérées comme des investissements. C’est notamment le cas du remplacement d’ouvrages, de l’enrichissement de collections, de la prolongation de séries,
 de l’acquisition de matériel pédagogique destiné à l’enseignement et des abonnements de journaux et de périodiques.
 
+12
+
+Aide aux universités. O
+
 Chapitre 4
-
-Procédure
-
 Art. 32
 
+414.201
+
+Procédure
 Dépôt de la demande
 (art. 19, al. 3, LAU)
 
@@ -821,10 +825,6 @@ Dépôt de la demande
 
 droit aux contributions introduit la procédure d’allocation en soumettant une
 demande au Secrétariat d’Etat. Celle-ci doit renseigner sur:
-12
-
-Aide aux universités - O
-
 a.
 
 le but et la nature du projet d’investissement;
@@ -832,8 +832,6 @@ le but et la nature du projet d’investissement;
 b.
 
 les utilisateurs;
-
-414.201
 
 c.
 
@@ -880,7 +878,13 @@ Compétences pour allouer les contributions
 2 Le Secrétariat d’Etat décide de l’allocation des contributions d’un montant infé-
 
 rieur.
+
+13
+
+414.201
 Art. 35
+
+Haute école
 
 Consultation de la Conférence universitaire suisse
 (art. 6, al. 2, LAU)
@@ -896,12 +900,7 @@ b.
 les projets qui soulèvent des problèmes de coordination universitaire à
 l’échelle nationale ou régionale.
 
-13
-
-414.201
 Art. 36
-
-Haute école
 
 Modifications de projets
 
@@ -957,6 +956,13 @@ Décisions d’allocation des contributions
 1 Les contributions aux investissements sont allouées par voie de décision (décision
 
 d’allocation).
+
+14
+
+Aide aux universités. O
+
+414.201
+
 2 La décision fixe dans chaque cas:
 
 a.
@@ -981,12 +987,6 @@ e.
 les conditions applicables au versement de la contribution.
 
 3 Si nécessaire la décision mentionne en outre:
-
-14
-
-Aide aux universités - O
-
-414.201
 
 a.
 
@@ -1033,10 +1033,16 @@ autorisé.
 
 sieurs étapes ou composé de plusieurs objets distincts, la contribution partielle peut
 être définitivement versée pour chaque étape ou objet après l’exécution des contrôles.
+
+15
+
+414.201
 Art. 41
 
-Paiement final pour les constructions au bénéfice d’une allocation de
-contribution définitive
+Haute école
+
+Paiement final pour les constructions au bénéfice d’une allocation
+de contribution définitive
 (art. 19, al. 2, LAU)
 
 1 L’ayant droit introduit la procédure de paiement (demande de paiement final) en
@@ -1048,13 +1054,6 @@ fins universitaires est effective.
 
 éventuelles modifications de projet approuvées et s’il est utilisé aux fins mentionnées dans la requête. Si le résultat de l’examen est positif, la contribution est versée
 selon les art. 26 et 43.
-
-15
-
-414.201
-
-Haute école
-
 Art. 42
 
 Paiement final pour les projets de construction au bénéfice d’une
@@ -1089,6 +1088,9 @@ Durée d’affectation
 A moins que la décision n’en dispose autrement, la durée d’affectation des biens
 pour lesquels la contribution est versée au titre de l’aide aux universités est fixée
 comme suit:
+
+16
+
 a.
 
 investissements non immobiliers: jusqu’au moment où ils sont de toute évidence techniquement ou scientifiquement dépassés, dix ans au plus;
@@ -1098,6 +1100,8 @@ b.
 constructions provisoires pour le maintien de l’exploitation universitaire en
 situation spéciale: dix ans;
 
+Aide aux universités. O
+
 c.
 
 autres constructions: trente ans. Le département peut exceptionnellement
@@ -1105,11 +1109,11 @@ réduire la durée d’affectation à vingt ans à la condition que les construc
 soient encore utilisées à des tâches universitaires.
 
 Titre 4
-
-Contributions liées à des projets
-
 Art. 45
 
+414.201
+
+Contributions liées à des projets
 Participation aux coûts des projets
 (art. 21, al. 2 et 3, LAU)
 
@@ -1119,12 +1123,6 @@ assument en principe la moitié de son coût.
 2 Lorsqu’un des partenaires au projet assume une part essentielle de l’effort de coor-
 
 dination ou de développement au profit des autres universités ou institutions, la
-16
-
-Aide aux universités - O
-
-414.201
-
 Confédération peut prendre à sa charge jusqu’à 70 % des coûts du projet assumés
 par ce partenaire.
 3 A titre exceptionnel, les ayants droit peuvent être dispensés d’une participation aux
@@ -1190,7 +1188,12 @@ g.
 
 les éventuelles conditions et obligations;
 
+17
+
+414.201
 h.
+
+Haute école
 
 la durée du projet et la durée du subventionnement (période pendant laquelle
 la contribution est versée).
@@ -1209,13 +1212,7 @@ Compétences
 
 Le département peut régler par voie d’ordonnance les modalités de l’exécution.
 
-17
-
-414.201
-
 Titre 5
-
-Haute école
 
 Contributions versées à des institutions communes
 des hautes écoles universitaires
@@ -1260,6 +1257,13 @@ Plan pluriannuel
 
 nuel se fonde sur les plans stratégiques des universités, des écoles polytechniques
 fédérales et des institutions reconnues.
+
+18
+
+Aide aux universités. O
+
+414.201
+
 2 Le plan pluriannuel tient compte des objectifs de la politique suisse en matière de
 
 recherche conformément à l’art. 20 de la loi du 7 octobre 1983 sur la recherche6.
@@ -1275,18 +1279,7 @@ Le département détermine d’entente avec la CUS les domaines universitaires d
 lesquels les projets d’investissements supérieurs à 10 millions de francs prévus pour
 la période de subventionnement suivante doivent être coordonnés en prévision d’une
 répartition des tâches.
-
-6
-
-18
-
-RS 420.1
-
-Aide aux universités - O
-
 Art. 52
-
-414.201
 
 Données et informations
 
@@ -1314,9 +1307,14 @@ Institutions universitaires ayant droit aux subventions
 
 ayants droit aux subventions selon l’art. 11 LAU jusqu’au premier examen effectué
 par le département conformément à l’art. 4:
+
+6
+7
+8
+
 a.
 
-l’Institut Universitaire de Hautes Etudes Internationales (IUHEI), Genève;
+…7
 
 b.
 
@@ -1325,15 +1323,25 @@ secondaire (CPS), Lucerne;
 
 c.
 
-...7
+…8
+
+RS 420.1
+Abrogée par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
+Abrogée par le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
+
+19
+
+414.201
+
+Haute école
 
 d.
 
-...8
+…9
 
 e.
 
-la Haute école pédagogique de Saint-Gall;
+…10
 
 f.
 
@@ -1343,8 +1351,7 @@ g.
 
 l’Institut de Hautes Etudes en Administration Publique (IDHEAP), Lausanne.
 
-2 La Haute école pédagogique de Saint-Gall est subventionnée conformément à
-l’art. 15, al. 1 à 5 LAU.9
+2 …11
 
 Art. 54
 
@@ -1355,22 +1362,7 @@ sous l’ancien droit
 1 Les demandes déposées avant le 31 décembre 1999 pour lesquelles la décision
 
 d’allocation n’interviendra qu’après l’entrée en vigueur de la nouvelle LAU sont
-
-7
-8
-9
-
-Abrogée par le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
-Abrogée par le ch. I de l’O du 1er nov. 2000 (RO 2000 2730).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
-
-19
-
-414.201
-
-Haute école
-
-traitées selon les dispositions de la loi fédérale du 22 mars 1991 sur l’aide aux universités10 et l’ordonnance d’exécution du 29 avril 199211.
+traitées selon les dispositions de la loi fédérale du 22 mars 1991 sur l’aide aux universités12 et l’ordonnance d’exécution du 29 avril 199213.
 2 Pour les investissements immobiliers qui ne se fondent pas sur un décret d’un par-
 
 lement cantonal, l’al. 1 s’applique uniquement si l’avancement des travaux est tel
@@ -1379,7 +1371,8 @@ Si ce pourcentage n’est pas atteint, la décision est prise en vertu de la pr�
 ordonnance.
 Art. 55
 
-Contributions aux investissements: échéance applicable aux allocations antérieures
+Contributions aux investissements: échéance applicable
+aux allocations antérieures
 
 1 Les échéances applicables aux contributions aux investissements allouées avant le
 
@@ -1395,6 +1388,26 @@ Relevé des fonds de tiers pour le calcul des subventions de base
 Aussi longtemps qu’une comptabilité analytique n’est pas disponible, l’Office fédéral de la statistique édicte, d’entente avec le Secrétariat d’Etat, des instructions
 concernant le relevé des fonds de tiers. Celles-ci se basent sur les travaux préparatoires en prévision de l’introduction du calcul des coûts (comptabilité analytique). Sont
 notamment considérés comme fonds de recherche de tiers privés ou publics:
+
+9
+10
+11
+12
+13
+
+20
+
+Abrogée par le ch. I de l’O du 1er nov. 2000 (RO 2000 2730).
+Abrogée par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
+Abrogé par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565.
+RO 2000 948 art. 24]
+[RO 1992 1035, 1993 2911, 1996 569 1647]
+
+Aide aux universités. O
+
+414.201
+
 a.
 
 les fonds destinés aux mandats de recherche et de développement (recherche
@@ -1415,44 +1428,24 @@ Conférence universitaire suisse
 1 Aussi longtemps que la CUS n’est pas en mesure d’accomplir ses tâches, la Confé-
 
 rence universitaire suisse au sens de l’art. 13 de la loi fédérale du 22 mars 1991 sur
-l’aide aux universités12 et l’ordonnance d’exécution y relative du 29 avril 199213
+l’aide aux universités14 et l’ordonnance d’exécution y relative du 29 avril 199215
 continue d’exercer ses fonctions.
 2 Le Conseil de la CUS, élargi d’un membre du Conseil des EPF et de deux mem-
 
 bres des cantons non universitaires nommés par la Conférence suisse des directeurs
 cantonaux de l’instruction publique (Conseil élargi) assume toutes les tâches de
-nature consultative que la loi confère à la nouvelle CUS, jusqu’à ce que cette der10
-11
-12
-13
-
-20
-
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565.
-RO 2000 948 art. 24]
-[RO 1992 1035, 1993 2911, 1996 569 1647]
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565. RO 2000 948
-art. 24]
-[RO 1992 1035, 1993 2911, 1996 569 1647]
-
-Aide aux universités - O
-
-414.201
-
-nière soit instituée. Le président de la Conférence des recteurs et présidents participe
+nature consultative que la loi confère à la nouvelle CUS, jusqu’à ce que cette dernière soit instituée. Le président de la Conférence des recteurs et présidents participe
 aux séances avec voix consultative.
 3 L’organisation
 
 et l’exécution des programmes visés par l’arrêté fédéral du
-27 septembre 1999 relatif aux contributions liées à des projets en faveur des universités et des institutions universitaires pendant les années 2000 à 200314 incombent au
+27 septembre 1999 relatif aux contributions liées à des projets en faveur des universités et des institutions universitaires pendant les années 2000 à 200316 incombent au
 Conseil élargi de la CUS.
 
 4 Le département décide de l’octroi des contributions liées à des projets. Il consulte
 
-le Conseil élargi de la CUS. Il peut déléguer cette décision au Secrétariat d’Etat15.
-5 Les frais d’exploitation du secrétariat de la CUS sont subventionnés par la Confé-
-
-dération jusqu’à concurrence de 50 % et selon la répartition des tâches avec le
+le Conseil élargi de la CUS. Il peut déléguer cette décision au Secrétariat d’Etat17.
+5 Les frais d’exploitation du secrétariat de la CUS sont subventionnés par la Confédération jusqu’à concurrence de 50 % et selon la répartition des tâches avec le
 secrétariat de la Conférence suisse des recteurs et présidents.
 
 Chapitre 2
@@ -1462,17 +1455,17 @@ Abrogation du droit en vigueur et entrée en vigueur
 Abrogation du droit en vigueur
 (art. 24 et 29, LAU)
 
-L’ordonnance du 29 avril 1992 relative à la loi sur l’aide aux universités16 est abrogée.
-Art. 59
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 2000.
+L’ordonnance du 29 avril 1992 relative à la loi sur l’aide aux universités18 est abrogée.
 
 14
 15
 16
+17
+18
 
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565. RO 2000 948
+art. 24]
+[RO 1992 1035, 1993 2911, 1996 569 1647]
 FF 2000 992
 La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -1481,7 +1474,12 @@ La désignation de l’unité administrative a été adaptée selon l’art. 16 
 21
 
 414.201
-
-22
+Art. 59
 
 Haute école
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er avril 2000.
+
+22
