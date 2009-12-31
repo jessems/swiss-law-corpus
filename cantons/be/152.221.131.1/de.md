@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/127161/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22724"
 format: "pdf"
 ---
@@ -23,10 +23,10 @@ gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (P
 621.1]),
 beschliesst:
 1. Gegenstand
-Art. 1
+Art. 1 [Fassung vom 6. 10. 2009]
 Diese Verordnung regelt die Delegation von Befugnissen im Personalbereich und von
-Ausgabenbefugnissen innerhalb der zentralen Verwaltung und der dezentralen Gerichts- und
-Justizverwaltung der Justiz-, Gemeinde- und Kirchendirektion.
+Ausgabenbefugnissen innerhalb der zentralen Verwaltung und der dezentralen Gerichtsverwaltung der
+Justiz-, Gemeinde- und Kirchendirektion.
 2. Befugnisse im Personalbereich
 Art. 2
 Begründung, Beendigung der Arbeitsverhältnisse in der Zentralverwaltung
@@ -67,27 +67,23 @@ die kantonale Kindesschutzbeauftragte oder der kantonale Kindesschutzbeauftragte
 Amt für Betriebswirtschaft und Aufsicht. Bei Meinungsverschiedenheiten entscheidet die Direktorin oder
 der Direktor endgültig.
 Art. 3
-Begründung, Beendigung von Arbeitsverhältnissen der dezentralen Justiz- und Gerichtsverwaltung
-1 Für die Begründung und die Beendigung von Arbeitsverhältnissen der Mitarbeiterinnen und Mitarbeiter
-
-der dezentralen Justizverwaltung ist unter Vorbehalt von Absatz 3 die Vorsteherin oder der Vorsteher des
-Amtes für Betriebswirtschaft und Aufsicht zuständig.
+Begründung, Beendigung von Arbeitsverhältnissen der dezentralen Gerichtsverwaltung [Fassung vom 6.
+10. 2009]
+1 ... [Aufgehoben am 6. 10. 2009]
 2 Für die Begründung und die Beendigung von Arbeitsverhältnissen der Mitarbeiterinnen und Mitarbeiter
 
 der erstinstanzlichen Gerichte, der Untersuchungsrichterämter sowie der Jugendgerichte ist die
 Präsidentin oder der Präsident des Obergerichts zuständig.
-3 Für die Begründung und die Beendigung von Arbeitsverhältnissen der Vorsteherinnen oder Vorsteher
+3 ... [Aufgehoben am 6. 10. 2009]
 
-der regionalen Betreibungs- und Konkursämter ist vorgängig die Zustimmung der Direktorin bzw. des
-
-Direktors einzuholen.
 Art. 4
+
 Personalrechtliche Bewilligungen
 1 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen folgt der Zuständigkeit für
 
-die Begründung und die Beendigung von Arbeitsverhältnissen gemäss den Artikeln 2 und 3, jedoch bei
-den in Artikel 2 Absatz 2 genannten Personen ohne vorgängige Zustimmung der Direktorin oder des
-Direktors:
+die Begründung und die Beendigung von Arbeitsverhältnissen gemäss den Artikeln 2 und 3 Absatz 2,
+jedoch bei den in Artikel 2 Absatz 2 genannten Personen ohne vorgängige Zustimmung der Direktorin oder
+des Direktors: [Einleitungssatz Fassung vom 6. 10. 2009]
 a
 
 Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung (Art. 8 Abs. 2 PV),
@@ -112,21 +108,18 @@ Jahresarbeitszeitmodell (Art. 128 Abs. 1 und 2 PV),
 
 f
 
-die Bewilligung von Urlaub bis zu 20 Arbeitstagen pro Anlass für den Besuch von externen
-Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. b PV).
+die Bewilligung von Urlaub bis zu zehn Arbeitstagen pro Anlass für den Besuch von externen
+Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. a PV). [Fassung vom 6. 10. 2009]
 
-2 Zuständig für die Bewilligung von Urlaub von mehr als 20 Arbeitstagen pro Anlass zum Besuch von
+2 Zuständig für die Bewilligung von Urlaub von mehr als zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2
 
-externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. c PV) ist die Vorsteherin bzw. der Vorsteher
-des Amtes für Betriebswirtschaft und Aufsicht im Einvernehmen mit dem Personalamt.
+Bst. b PV) für die Zentralverwaltung sowie die dezentrale Gerichtsverwaltung ist die Vorsteherin bzw. der
+Vorsteher des Amtes für Betriebswirtschaft und Aufsicht im Einvernehmen mit dem Personalamt. [Fassung
+vom 6. 10. 2009]
 3 Für die Anordnung von Überzeit (Art. 132 PV) in der Zentralverwaltung sind die
 
 Abteilungsvorsteherinnen und -vorsteher zuständig.
-4 Für die Anordnung von Überzeit (Art. 132 PV) in der dezentralen Justizverwaltung sind die
-
-Regierungsstatthalterinnen oder Regierungsstatthalter, die geschäftsleitenden Grundbuchverwalterinnen
-oder Grundbuchverwalter, die Vorsteherinnen oder Vorsteher der regionalen Betreibungs- und
-Konkursämter sowie die Handelsregisterführerinnen oder Handelsregisterführer zuständig.
+4 ... [Aufgehoben am 6. 10. 2009]
 5 Für die Anordnung von Überzeit (Art. 132 PV) in der dezentralen Gerichtsverwaltung sind die
 
 Geschäftsleitungen der erstinstanzlichen Gerichte, der Untersuchungsrichterämter sowie der
@@ -171,15 +164,15 @@ gebundene einmalige Ausgaben bis 25 000 Franken.
 3 Die Leiterin oder der Leiter des zentralen Busseninkassos des Amtes für Betriebswirtschaft und Aufsicht
 
 ist befugt, auf das Inkasso von Bussen und Verfahrenskosten im Höchstbetrag von 1000 Franken im
-
 Einzelfall zu verzichten.
 4 Im Übrigen gelten die Bestimmungen von Artikel 140 Absatz 1 FLV.
 
-Art. 7
-Ausgabenbefugnisse der dezentralen Justiz- und Gerichtsverwaltung
+Art. 7 [Fassung vom 6. 10. 2009]
+Ausgabenbefugnis der dezentralen Gerichtsverwaltung
+
 Die Ausgabenbefugnisse der Geschäftsleitungen der erstinstanzlichen Gerichte, der
-Untersuchungsrichterämter, der Jugendgerichte sowie der Organisationseinheiten der dezentralen
-Justizverwaltung richten sich nach den Bestimmungen von Artikel 140 Absatz 1 FLV.
+Untersuchungsrichterämter und der Jugendgerichte richten sich nach den Bestimmungen von Artikel 140
+Absatz 1 FLV.
 Art. 8
 Ausgabenbefugnisse in der kantonalen Beobachtungsstation Bolligen
 1 Die Direktorin bzw. der Direktor der kantonalen Beobachtungsstation Bolligen hat folgende
@@ -212,3 +205,6 @@ Luginbühl
 Anhang
 31.3.2006 DV
 BAG 06–43, in Kraft am 1. 7. 2006
+Änderungen
+6.10.2009 V
+BAG 09–114, in Kraft am 1. 1. 2010

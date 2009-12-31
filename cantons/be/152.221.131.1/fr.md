@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/127161/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/127167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22724"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ vu l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LP
 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations (OFP) [RSB 621.1] ,
 arrête:
 1. Objet
-Art. 1
+Art. 1 [Teneur du 6. 10. 2009]
 La présente ordonnance règle la délégation de compétences de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques en matière de personnel et d’autorisation de dépenses au sein
-de l’administration centrale et de l’administration décentralisée de la justice et des tribunaux.
+de l’administration centrale et de l’administration décentralisée des tribunaux.
 2. Compétences en matière de personnel
 Art. 2
 Création et résiliation des rapports de travail au sein de l’administration centrale
@@ -64,27 +64,22 @@ délégué cantonal ou déléguée cantonale à la protection de l’enfant.
 
 avec l’Office de gestion et de surveillance. En cas de divergence, le directeur ou la directrice tranche.
 Art. 3
-Création et résiliation des rapports de travail au sein de l’administration décentralisée de la justice et des
-tribunaux
-1 La création et la résiliation des rapports de travail des collaborateurs et collaboratrices de
-
-l’administration décentralisée de la justice relèvent, sous réserve de l’alinéa 3, de la compétence du chef
-ou de la cheffe de l’Office de gestion et de surveillance.
+Création et résiliation des rapports de travail au sein de l’administration décentralisée des tribunaux
+[Teneur du 6. 10. 2009]
+1 ... [Abrogé le 6. 10. 2009]
 2 La création et la résiliation des rapports de travail des collaborateurs et collaboratrices des tribunaux de
 
 première instance, des services de juges d’instruction et des tribunaux des mineurs relèvent de la
 compétence du président ou de la présidente de la Cour suprême.
-3 La création et la résiliation des rapports de travail des chefs et cheffes des offices régionaux des
+3 ... [Abrogé le 6. 10. 2009]
 
-poursuites et des faillites requièrent l’approbation préalable du directeur ou de la directrice.
 Art. 4
-
 Autorisations relevant du droit du personnel
 1 La compétence d’accorder les autorisations relevant du droit du personnel ci-dessous est analogue à
 
-celle de créer et de résilier des rapports de travail en vertu des articles 2 et 3, mais ne requiert pas
-l’approbation préalable du directeur ou de la directrice pour les personnes mentionnées à l’article 2, alinéa
-2:
+celle de créer et de résilier des rapports de travail en vertu des articles 2 et 3, alinéa 2, mais l’approbation
+préalable du directeur ou de la directrice n’est pas requise pour les personnes mentionnées à l’article 2,
+alinéa 2. [Teneur du 6. 10. 2009]
 a
 
 définition du lieu de travail effectif (art. 8, al. 2 OPers);
@@ -109,21 +104,18 @@ travail annualisé (art. 128, al. 1 et 2 OPers),
 
 f
 
-octroi d’un congé pour la participation à un cours de perfectionnement externe allant jusqu’à 20
-jours ouvrés (art. 175, al. 2, lit. b OPers).
+octroi d’un congé pour la participation à un cours de perfectionnement externe allant jusqu’à 10
+jours ouvrés (art. 175, al. 2, lit. a OPers). [Teneur du 6. 10. 2009]
 
 2 Il appartient au chef ou à la cheffe de l’Office de gestion et de surveillance, d’entente avec l’Office du
 
-personnel, d’octroyer les congés pour la participation à des cours de perfectionnement externes de plus de
-20 jours ouvrés (art. 175, al. 2, lit. c OPers).
+personnel, d’octroyer aux collaborateurs et collaboratrices de l’administration centrale et de l’administration
+décentralisée des tribunaux les congés pour la participation à des cours de plus de 10 jours ouvrés (art.
+175, al. 2, lit. b OPers). [Teneur du 6. 10. 2009]
 3 Dans l’administration centrale, les chefs et les cheffes de services sont compétents pour ordonner des
 
 heures supplémentaires (art. 132 OPers).
-4 Dans l’administration décentralisée de la justice, les préfets ou les préfètes, les conservateurs ou les
-
-conservatrices du registre foncier responsables de la direction des affaires, les chefs ou les cheffes des
-offices régionaux des poursuites et des faillites ainsi que les préposés ou les préposées au registre du
-commerce sont compétents pour ordonner des heures supplémentaires (art. 132 OPers).
+4 ... [Abrogé le 6. 10. 2009]
 5 Dans l’administration décentralisée des tribunaux, les responsables de la direction des affaires des
 
 tribunaux de première instance, des services de juges d’instruction et des tribunaux des mineurs sont
@@ -171,14 +163,14 @@ surveillance est autorisé à renoncer au recouvrement d’amendes et de frais d
 maximum de 1000 francs par cas.
 4 Pour le surplus, les dispositions de l’article 140, alinéa 1 OFP sont applicables.
 
-Art. 7
+Art. 7 [Teneur du 6. 10. 2009]
+Compétences en matière d’autorisation de dépenses dans l’administration décentralisée des tribunaux
+[Teneur du 6. 10. 2009]
 
-Compétences en matière d’autorisation de dépenses dans l’administration décentralisée de la justice et
-des tribunaux
 Les dispositions de l’article 140, alinéa 1 OFP s’appliquent aux compétences en matière d’autorisation de
+
 dépenses des responsables de la direction des affaires des tribunaux de première instance, des services
-de juges d’instruction et des tribunaux des mineurs ainsi que des unités organisationnelles de
-l’administration décentralisée de la justice.
+de juges d’instruction et des tribunaux des mineurs.
 Art. 8
 Compétences en matière d’autorisation de dépenses à la Station d’observation de Bolligen
 1 Le directeur ou la directrice de la Station d’observation de Bolligen autorise les dépenses suivantes:
@@ -212,3 +204,7 @@ affaires ecclésiastiques: Luginbühl
 Appendice
 31.3.2006 OD
 ROB 06–43, en vigueur dès le 1. 7. 2006
+Modification
+6.10.2009 OD
+ROB 09–114; O de Direction sur l’adaptation d’ordonnances de Direction à la réforme de l’administration
+cantonale décentralisée; en vigueur dès le 1. 1. 2010
