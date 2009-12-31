@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2009-11-21"
-source: "https://www.lexfind.ch/tolv/90305/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/90308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -51,6 +51,8 @@ Lehrbefähigung
 
 vember 2009.
 
+1/2010
+
 1
 
 411.114
@@ -94,6 +96,8 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 2006.
 
 2
+
+1/2010
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
@@ -160,6 +164,8 @@ vember 2009.
 
 Besoldungsverordnung.
 
+1/2010
+
 3
 
 411.114
@@ -215,6 +221,8 @@ vember 2009.
 3) 177.22
 
 4
+
+1/2010
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
@@ -279,6 +287,8 @@ vember 2009.
 2006.
 3) 177.42
 
+1/2010
+
 5
 
 411.114
@@ -337,6 +347,8 @@ Besoldungsverordnung.
 
 6
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 411.114
@@ -385,6 +397,8 @@ Kündigung
 
 1) SR 220
 2) SR 151.1
+
+1/2010
 
 7
 
@@ -435,6 +449,8 @@ vember 2009.
 
 8
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 § 22
@@ -475,6 +491,8 @@ vember 2009.
 
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2008.
+
+1/2010
 
 9
 
@@ -533,6 +551,8 @@ vember 2009.
 
 10
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 411.114
@@ -590,6 +610,8 @@ vember 2009.
 3) 170.71
 4) 177.42
 5) SR 832.20
+
+1/2010
 
 11
 
@@ -657,6 +679,8 @@ vember 2009.
 
 12
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 411.114
@@ -706,6 +730,8 @@ vember 2009.
 2) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
 2006.
+
+1/2010
 
 13
 
@@ -778,6 +804,8 @@ vember 2009.
 
 14
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 411.114
@@ -831,6 +859,8 @@ Besoldungsverordnung.
 2) 177.22
 3) 177.223
 
+1/2010
+
 15
 
 411.114
@@ -882,6 +912,8 @@ Veränderungen, Entscheide und Massnahmen im Bereich des Personalrechts, die sic
 vember 2009.
 
 16
+
+1/2010
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
@@ -938,6 +970,8 @@ vember 2009.
 3) 177.250
 4) 177.252
 
+1/2010
+
 17
 
 411.114
@@ -950,7 +984,8 @@ Auftrag erteilt wurde, welcher eine erhebliche Mehrbelastung mit sich
 bringt.
 
 Entschädigung
-der Zusatzlektionen
+für
+Zusatzlektionen
 
 Beginn und Ende
 des Besoldungsanspruchs
@@ -959,47 +994,58 @@ Grundlagen
 flexibles
 Besoldungssystem
 
-§ 45
+§ 45 1)
 Die Entschädigung für eine Zusatzlektion beträgt 85 % des individuellen
-Besoldungsansatzes für eine Lektion des Pflichtpensums.
+Besoldungsansatzes für eine Lektion des Pflichtpensums. Zusatzlektionen
+der Kindergartenlehrpersonen, die infolge Einführung der Blockzeiten anfallen, werden zu 100 % entschädigt.
 § 46
 1
 Bei Antritt der Stelle zu Beginn des Herbstsemesters entsteht der
 Besoldungsanspruch ab 1. August, bei Antritt zu Beginn des Frühlingssemesters ab 1. Februar.
 2
-Der Besoldungsanspruch einer Lehrperson 1) endet am 31. Januar, wenn
+Der Besoldungsanspruch einer Lehrperson 2) endet am 31. Januar, wenn
 sie die Stelle auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie
 die Stelle auf Ende des Frühlingssemesters verlässt.
-2)3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters
+3)3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters
 bemisst sich der Besoldungsanspruch nach den bis zum Beginn oder Ende
 tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog.
-§ 46a 1)
-1
+§ 46a 2)
 Die Lohnbänder werden in vier Abschnitte geteilt:
 1. Erster Abschnitt: Lohnposition 00 bis 02;
 2. Zweiter Abschnitt: Lohnposition 03 bis 08;
 3. Dritter Abschnitt: Lohnposition 09 bis 18;
 4. Vierter Abschnitt: Lohnposition 19 und höher.
 2
-Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Verordnung des Regierungsrates über die Volksschule 3). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten Lohnposition eines Abschnitts durchzuführen.
-3
+Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Verordnung des Regierungsrates über die Volksschule 4). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten Lohnposition eines Abschnitts durchzuführen.
+1
+
+1) Fassung gemäss RRV vom 15. Dezember 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+2) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
+
+vember 2009.
+
+3) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+4) 411.111
+
+18
+
+1/2010
+
+Rechtsstellung der Lehrpersonen an Volksschulen - RRV
+
+411.114
+
 Es gibt zwei Beurteilungsstufen:
 1. Prädikat „gut“: Wesentliche Leistungs- und Verhaltensanforderungen
 wurden erfüllt;
 2. Prädikat „ungenügend“: Wesentliche Leistungs- und Verhaltensanforderungen wurden nicht oder ungenügend erfüllt.
-1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
-
-vember 2009.
-
-2) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-3) 411.111
-
-18
-
-Rechtsstellung der Lehrpersonen an Volksschulen - RRV
+3
 
 § 46b 1)
 1
@@ -1016,7 +1062,6 @@ automatisch.
 4
 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und des Verhaltens kann auch innerhalb eines Abschnittes der Anstieg in die nächste Lohnposition ausgesetzt werden.
 § 46c 1)
-1
 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn
 Tagen das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei
 Vertretern des Verbandes Bildung Thurgau (BTG) und des Verbandes
@@ -1027,12 +1072,7 @@ die für die Personalführung zuständige Person oder ausnahmsweise
 aussenstehende Fachpersonen anhören.
 3
 Er erlässt eine schriftliche Empfehlung zu Handen der für die Personalführung zuständigen Person, die auch der Lehrperson mitgeteilt wird.
-§ 47
-Die Lehrpersonen 1) haben Anspruch auf Ersatz der notwendigen
-Auslagen, die ihnen in Ausübung ihrer beruflichen Tätigkeit erwachsen.
-Es können Pauschalansätze festgelegt werden.
-
-411.114
+1
 
 Anstieg auf
 nächste
@@ -1040,15 +1080,17 @@ Lohnposition
 
 Anhörungsverfahren
 
-Spesen
-
 1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
 
 vember 2009.
 
+1/2010
+
 19
 
 411.114
+
+Spesen
 
 Weiterbildungskosten
 
@@ -1060,6 +1102,10 @@ Beiträge
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
+§ 47
+Die Lehrpersonen 1) haben Anspruch auf Ersatz der notwendigen
+Auslagen, die ihnen in Ausübung ihrer beruflichen Tätigkeit erwachsen.
+Es können Pauschalansätze festgelegt werden.
 § 48
 1
 Unter Vorbehalt der Bereitstellung unentgeltlicher Angebote oder von
@@ -1089,9 +1135,6 @@ angebrochene Semester vollständig zu leisten ist.
 1
 Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen
 Beiträge zurückzuzahlen.
-3)2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung
-sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer
-Pflichtzeit anteilsmässig für die nicht geleistete Zeit.
 1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
 
 vember 2009.
@@ -1100,27 +1143,28 @@ vember 2009.
 
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2008.
-3) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
 
 20
+
+1/2010
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 411.114
 
+1)2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung
+sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer
+Pflichtzeit anteilsmässig für die nicht geleistete Zeit.
+3
 Das Departement befindet über die Verteilung zwischen Kanton und
 Gemeinde und kann aus wichtigen Gründen, namentlich wenn das
 Arbeitsverhältnis aufgrund betrieblicher Gründe aufgelöst wurde, den
 Rückzahlungsbetrag kürzen oder erlassen.
 
-3
-
-VI. Pflichten der Lehrpersonen 1)
+VI. Pflichten der Lehrpersonen 2)
 § 51
 1
-Die Pflichten der Lehrpersonen 1) richten sich nach den gesetzlichen
+Die Pflichten der Lehrpersonen 2) richten sich nach den gesetzlichen
 Zielen und werden konkretisiert durch diese Verordnung, Lehrpläne,
 Berufsaufträge, Leitbilder und Pflichtenhefte in den Schulgemeinden
 sowie Weisungen der zuständigen Organe.
@@ -1135,44 +1179,28 @@ Fachstellen sowie Behörden und Diensten;
 Planung;
 6. Beiträge an die eigene Schule oder den eigenen Kindergarten;
 7. eine angemessene Präsenzzeit vor und nach dem Unterricht;
-8. für Klassenlehrpersonen 1) die Planung und Organisation des Klassenlebens, die Leitung von Klassenverlegungen und die Koordination
+8. für Klassenlehrpersonen 2) die Planung und Organisation des Klassenlebens, die Leitung von Klassenverlegungen und die Koordination
 von Beurteilungen.
 3
 Im Rahmen individueller Leistungsvorgaben durch die vorgesetzte Stelle
 kann von den Pflichten abgewichen werden. Die Abweichungen sind im
 Einzelnen schriftlich festzuhalten.
-§ 52
-Es gelten folgende Pflichtpensen:
-1. für Lehrpersonen 1) an der Sekundarstufe I 2), der Sonderklasse der
-Sekundarstufe I 2) sowie für Lehrpersonen 1) für Textilarbeit/Werken
-und Hauswirtschaft: 29 Lektionen zu 45 Minuten;
-1
 
 Grundsatz
 
-Pflichtlektionenzahl
+1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
 
-1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
+über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
+2006.
+2) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. November 2009.
 
-vember 2009.
-
-2) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
-
-RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+1/2010
 
 21
 
 411.114
 
-Rechtsstellung der Lehrpersonen an Volksschulen - RRV
-
-für Lehrpersonen 1) der Primarschule und der Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
-3. für Kindergartenlehrpersonen 1): 27 Lektionen zu 45 Minuten;
-4. 2) für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen
-zu 45 Minuten.
-2
-Lehrpersonen 1) mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet.
-2.
+Pflichtlektionenzahl
 
 Festlegung
 Unterrichtszeiten
@@ -1180,8 +1208,20 @@ und Pensen
 
 Zusatzlektionen
 
-Freistellung
+Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
+§ 52
+1
+Es gelten folgende Pflichtpensen:
+1. für Lehrpersonen 1) an der Sekundarstufe I 2), der Sonderklasse der
+Sekundarstufe I 2) sowie für Lehrpersonen 1) für Textilarbeit/Werken
+und Hauswirtschaft: 29 Lektionen zu 45 Minuten;
+2. für Lehrpersonen 1) der Primarschule und der Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
+3. für Kindergartenlehrpersonen 1): 27 Lektionen zu 45 Minuten;
+4. 3) für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen
+zu 45 Minuten.
+2
+Lehrpersonen 1) mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet.
 § 53
 1
 Die Festlegung der Unterrichtszeiten und des Beschäftigungsgrades bei
@@ -1205,24 +1245,26 @@ Genehmigung durch das Amt.
 4
 Die Schulgemeinden können statt der generellen Auszahlung von Zusatzlektionen die Einführung von Pensenbuchhaltungen mit der Pflicht zur
 Kompensation von Plus und Minuslektionen vorsehen.
+1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
+
+vember 2009.
+
+2) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
+
+RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+3) Fassung gemäss RRV vom 29. Mai 2007.
+
+22
+
+1/2010
+
+Rechtsstellung der Lehrpersonen an Volksschulen - RRV
+
 § 55
 1
 In begründeten Fällen können Lehrpersonen 1) ohne Einfluss auf die
 Lohnfortzahlung vorübergehend von der Arbeitsleistung freigestellt
 werden.
-
-1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
-
-vember 2009.
-
-2) Fassung gemäss RRV vom 29. Mai 2007.
-
-22
-
-Rechtsstellung der Lehrpersonen an Volksschulen - RRV
-
-411.114
-
 2
 Unter Vorbehalt abweichender Weisung darf die Lehrperson 1) im Falle
 der Freistellung nach erfolgter Kündigung eine Ersatztätigkeit annehmen,
@@ -1235,7 +1277,6 @@ anderen Erwerbstätigkeit während der Freistellung an den Lohn angerechnet.
 Bei Antritt einer neuen Stelle während laufender Kündigungsfrist ist die
 Auflösung des Arbeitsverhältnisses nachträglich so festzusetzen, dass
 nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
-
 § 56
 Die Lehrperson 1) ist verpflichtet, sich entsprechend den Bedürfnissen
 des Unterrichts und den Anforderungen des Berufsauftrages weiterzubilden.
@@ -1258,10 +1299,11 @@ angestrebt beziehungsweise erzielt wird oder die Arbeitsleistung im
 Schuldienst beeinträchtigt werden kann.
 3
 Bei vollzeitlich Beschäftigten wird von einem wesentlichen Nebenerwerb ausgegangen, wenn mehr als ein Zehntel der bei der Schulgemeinde bezogenen Jahresbesoldung angestrebt oder erzielt wird.
-4
-Wird Arbeitszeit beansprucht, ist in der Regel eine Kürzung des Beschäftigungsgrades vorzunehmen, ersatzweise kann Urlaub gewährt
-werden.
 1
+
+411.114
+
+Freistellung
 
 Weiterbildung
 
@@ -1272,9 +1314,17 @@ Nebenbeschäftigung, öffentliche
 
 vember 2009.
 
+1/2010
+
 23
 
 411.114
+
+Rechtsstellung der Lehrpersonen an Volksschulen - RRV
+
+Wird Arbeitszeit beansprucht, ist in der Regel eine Kürzung des Beschäftigungsgrades vorzunehmen, ersatzweise kann Urlaub gewährt
+werden.
+4
 
 Treuepflicht
 
@@ -1283,10 +1333,6 @@ Berufsgeheimnis
 Geschenkannahmeverbot
 
 Meldepflicht
-
-Urheberrecht
-
-Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
 § 58
 1
@@ -1316,30 +1362,33 @@ Von diesem Verbot ausgenommen ist die Annahme von Höflichkeitsgeschenken von ge
 § 61
 Die Lehrpersonen 1) haben Veränderungen in den persönlichen Verhältnissen, die für das Arbeitsverhältnis von Bedeutung sind, umgehend der
 zuständigen Personalstelle mitzuteilen.
-§ 62
-1
-Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden,
-steht der Schulgemeinde das alleinige Recht auf entgeltliche Verwertung
-sowie ein Gebrauchsrecht für ihre Schulen zu.
+
 1) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. No-
 
 vember 2009.
 
 24
 
+1/2010
+
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
-411.114
-
+§ 62
+1
+Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden,
+steht der Schulgemeinde das alleinige Recht auf entgeltliche Verwertung
+sowie ein Gebrauchsrecht für ihre Schulen zu.
+2
 Das Eigentum an Werkexemplaren steht der Schulgemeinde zu, wenn sie
 überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann
 sie auf ihre Kosten Kopien erstellen.
-
-2
-
 § 63
 Die vermögens- und strafrechtliche Verantwortlichkeit richtet sich nach
 dem Gesetz über die Verantwortlichkeit 1).
+
+411.114
+
+Urheberrecht
 
 Verantwortlichkeit
 
@@ -1362,23 +1411,20 @@ nicht als Neuanstellung.
 4
 § 12 Ziffer 3 findet keine Anwendung, wenn die Lehrperson 4) zum Zeitpunkt des Inkrafttretens dieser Verordnung das 64. Altersjahr vollendet
 hat.
-5
-Sind Kündigungsfristen oder Pflichtzeiten bei einer Kostenbeteiligung
-der Schulgemeinde an der Weiterbildung zum Zeitpunkt des Inkrafttretens
-dieser Verordnung noch nicht abgelaufen, richten sie sich nach bisherigem
-Recht.
 1
 
 Übergangsrecht
 
 1) 170.3
-2) Fassung gemäss Verordnung vom 27. November 2007 betreffend die Änderung
+2) Fassung gemäss V vom 27. November 2007 betreffend die Änderung der RRV
 
-der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1.
-Januar 2008.
+über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
+2008.
 3) Aufhebung und Änderung bisherigen Rechtes, ABl. 2005, Seite 234 und ABl.
 2006, Seite 1199 f.
 4) Fassung gemäss RRV vom 17. November 2009, in Kraft getreten am 21. November 2009.
+
+1/2010
 
 25
 
@@ -1386,6 +1432,10 @@ Januar 2008.
 
 Rechtsstellung der Lehrpersonen an Volksschulen - RRV
 
+Sind Kündigungsfristen oder Pflichtzeiten bei einer Kostenbeteiligung
+der Schulgemeinde an der Weiterbildung zum Zeitpunkt des Inkrafttretens
+dieser Verordnung noch nicht abgelaufen, richten sie sich nach bisherigem
+Recht.
 6
 Für Arbeitsverhältnisse, die nach Inkrafttreten dieser Verordnung ohne
 Unterbruch weitergeführt werden, gilt § 16 Absatz 2 nicht.
@@ -1396,6 +1446,7 @@ Lehrperson 1) gelten als Vereinbarungen im Sinne von § 18.
 8
 Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Verordnung bereits
 gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
+5
 
 Übergang
 Besoldung und
@@ -1414,6 +1465,8 @@ Diese Verordnung tritt auf den 1. August 2005 in Kraft.
 vember 2009.
 
 26
+
+1/2010
 
 411.114
 
@@ -1482,6 +1535,8 @@ vember 2009.
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
+1/2010
+
 27
 
 411.114
@@ -1506,3 +1561,5 @@ vom Verband der Heilpädagogischen Ausbildungsstätten der Schweiz (VHpA) anerka
 Primarlehrdiplom
 
 4
+
+1/2010
