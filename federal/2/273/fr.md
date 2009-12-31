@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de procédure civile fédérale
 
 273
 
-du 4 décembre 1947 (Etat le 18 avril 2006)
+du 4 décembre 1947 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 106 à 114 de la constitution1,2
@@ -33,9 +33,9 @@ d’application
 Tribunal fédéral connaît comme juridiction unique par voie d’action et
 qui sont visées à l’art. 120 de la loi du 17 juin 2005 sur le Tribunal
 fédéral (LTF)5.
-2 Elle est complétée par les chap. 1, 2 et 6 LTF, sauf disposition cont-
+2 Elle est complétée par les chap. 1, 2 et 6 LTF, sauf disposition
 
-raire de la présente loi.
+contraire de la présente loi.
 Art. 2
 Compétence
 
@@ -93,9 +93,9 @@ Art. 4
 Langue du
 procès
 
-1 Le juge et les parties doivent se servir de l’une des langues nationales
+1 Le juge et les parties doivent employer une des langues officielles de
 
-de la Confédération.
+la Confédération. 8
 2 Au besoin, le juge ordonne la traduction.
 
 Art. 5
@@ -107,23 +107,25 @@ Juge délégué
 vue des débats principaux.
 2 Il fixe les sûretés que doivent fournir les parties en garantie des frais
 
-judiciaires et des dépens conformément aux art. 62 et 63 LTF8.9 Il statue sur les frais judiciaires lorsque le litige prend fin avant les débats
+judiciaires et des dépens conformément aux art. 62 et 63 LTF9.10 Il statue sur les frais judiciaires lorsque le litige prend fin avant les débats
 par transaction judiciaire ou désistement et arrête le montant des
 dépens en cas de désistement.
 3 Un second juge participe à l’audition des témoins, à l’inspection ocu-
 
 laire et à l’interrogatoire des parties.
-
 6
 7
 8
 9
+10
 
 2
 
 RS 291
 Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 18 déc. 1987 sur le droit
 international privé, en vigueur depuis le 1er janv. 1989 (RS 291).
+Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 5 oct. 2007 sur les langues, en
+vigueur depuis le 1er janv. 2010 (RS 441.1).
 RS 173.110
 Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
 en vigueur depuis le 1er janv. 2007 (RS 173.110).
@@ -347,20 +349,20 @@ Art. 18
 Représentation
 des parties
 
-1 Sous réserve de l’art. 41 LTF10, les parties peuvent procéder elles-
+1 Sous réserve de l’art. 41 LTF11, les parties peuvent procéder elles-
 
 mêmes ou se faire représenter par un mandataire conformément à
-l’art. 40 LTF.11
-2 Les dispositions du code des obligations12 sur l’étendue et l’extinction des pouvoirs régissent aussi les effets de la procuration à l’égard
+l’art. 40 LTF.12
+2 Les dispositions du code des obligations13 sur l’étendue et l’extinction des pouvoirs régissent aussi les effets de la procuration à l’égard
 du tribunal.
 3 Le juge annule d’office les actes de procédure faits pas un mandataire
 
 sans pouvoirs et qui n’ont pas été ratifiés par le représenté. Les frais de
 l’instance sont mis à la charge du mandataire.
 
-10
 11
 12
+13
 
 6
 
@@ -393,7 +395,7 @@ fixé.
 3 Les frais occasionnés par le retard sont à la charge de la partie qui
 
 aurait été en mesure de produire les nouveaux moyens en temps utile.
-Art. 2013
+Art. 2014
 Art. 21
 Litispendance
 
@@ -417,7 +419,7 @@ Art. 23
 
 Demande
 
-13
+14
 
 La demande doit contenir:
 a.
@@ -540,15 +542,15 @@ de la demande
 répondre.
 2 Si le défendeur requiert des sûretés en garantie des dépens confor-
 
-mément à l’art. 62, al. 2, LTF14, le cours du délai pour la réponse est
-suspendu.15 Le juge fixe un nouveau délai pour la réponse dès qu’il a
+mément à l’art. 62, al. 2, LTF15, le cours du délai pour la réponse est
+suspendu.16 Le juge fixe un nouveau délai pour la réponse dès qu’il a
 rejeté la requête ou que les sûretés ont été fournies.
 Art. 29
 Réponse
 à la demande
 
-14
 15
+16
 
 La réponse à la demande doit contenir:
 a.
@@ -613,7 +615,7 @@ Demande reconventionnelle
 
 1 Le défendeur peut former une demande reconventionnelle pour des
 
-prétentions dont le Tribunal fédéral connaît par voie d’action.16 Sa prétention doit avoir une connexité juridique avec la demande principale
+prétentions dont le Tribunal fédéral connaît par voie d’action.17 Sa prétention doit avoir une connexité juridique avec la demande principale
 ou les deux prétentions doivent être compensables.
 2 La demande reconventionnelle demeure pendante même lorsque la
 
@@ -649,7 +651,7 @@ qu’elles invoquent.
 se servir, elle indique les nom et adresse du détenteur. Les témoins
 invoqués sont désignés de la même manière.
 
-16
+17
 
 10
 
@@ -770,13 +772,13 @@ Art. 42
 Droit de refuser
 de témoigner
 
-17
+18
 
 12
 
 1 Peuvent refuser de déposer:
 
-a.17 les personnes interrogées sur des faits dont la révélation les
+a.18 les personnes interrogées sur des faits dont la révélation les
 exposerait à des poursuites pénales, à un grave déshonneur ou
 à un dommage pécuniaire certain, ou y exposerait:
 
@@ -795,10 +797,9 @@ avec laquelle elles mènent de fait une vie de couple,
 leurs parents ou alliés, en ligne directe et au deuxième
 degré en ligne collatérale;
 
-abis.18 les personnes qui, en vertu de l’art. 27bis du code pénal
-suisse19, n’encourront aucune peine et ne feront l’objet
-d’aucune mesure de coercition fondée sur le droit de procédure
-si elles refusent de témoigner;
+abis.19 les personnes qui, en vertu de l’art. 27bis du code pénal suisse20, n’encourront aucune peine et ne feront l’objet d’aucune
+mesure de coercition fondée sur le droit de procédure si elles
+refusent de témoigner;
 b.
 
 les personnes visées par l’art. 321, ch. 1, du code pénal suisse,
@@ -836,16 +837,19 @@ l’audience.
 3 Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde
 
 citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou
-d’une amende de 300 francs au plus.
-
-18
-
+d’une amende de 300 francs au plus.21
 19
+
+20
+21
 
 Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale
 à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118 120;
 FF 1999 7145).
-RS 311.0. Actuellement "l'art. 28a".
+RS 311.0. Actuellement "l’art. 28a".
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
+LF du 13 déc. 2002 (RO 2006 3459).
 
 13
 
@@ -866,7 +870,7 @@ d’autres témoins, il peut être confronté avec eux.
 2 Le témoin est avisé, le cas échéant, de son droit de refuser de dépo-
 
 ser; il est invité à dire la vérité et rendu attentif aux sanctions pénales
-que l’art. 307 du code pénal suisse20 attache au faux témoignage.
+que l’art. 307 du code pénal suisse22 attache au faux témoignage.
 Art. 46
 Droit
 d’interroger
@@ -895,7 +899,7 @@ Art. 49
 Renseignements
 écrits
 
-20
+22
 
 14
 
@@ -956,13 +960,13 @@ procéder
 1 Le titre est produit en original, en copie vidimée, en copie photogra-
 
 phique ou en copie électronique. Le juge peut ordonner la production
-de l’original.21
+de l’original.23
 2 Avec l’autorisation du juge, les passages qui ne servent pas à la
 
 preuve peuvent être, par l’apposition de scellés ou d’une autre
 manière, soustraits à la vue du juge et des parties.
 
-21
+23
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
 en vigueur depuis le 1er janv. 2007 (RS 173.110).
@@ -1045,9 +1049,9 @@ adjonctions.
 Art. 58
 Nomination
 
-1 Les cas de récusation prévus à l’art. 34 LTF22 s’appliquent par analo-
+1 Les cas de récusation prévus à l’art. 34 LTF24 s’appliquent par analo-
 
-gie à la récusation des experts.23
+gie à la récusation des experts.25
 2 Le juge donne aux parties l’occasion de faire leurs objections contre
 
 les personnes qu’il se propose de désigner comme experts.
@@ -1061,7 +1065,7 @@ nomination.
 2 L’expert
 
 qui s’acquitte négligemment de sa mission est passible
-d’une amende d’ordre conformément à l’art. 33, al. 1, LTF24.25
+d’une amende d’ordre conformément à l’art. 33, al. 1, LTF26.27
 
 Art. 60
 Rapport
@@ -1079,10 +1083,10 @@ applicable.
 Art. 61
 Indemnité
 
-22
-23
 24
 25
+26
+27
 
 L’expert a droit au remboursement de ses débours, ainsi qu’à des
 honoraires arbitrés par le juge.
@@ -1139,7 +1143,7 @@ toire des parties, il peut inviter l’une d’elles, sous les peines de droit, 
 renouveler ses déclarations sur des faits déterminés.
 2 Avant de l’entendre, le juge l’exhorte derechef à dire la vérité et l’in-
 
-forme des sanctions pénales que l’art. 306 du code pénal suisse26 attache à la fausse déclaration d’une partie en justice.
+forme des sanctions pénales que l’art. 306 du code pénal suisse28 attache à la fausse déclaration d’une partie en justice.
 Art. 65
 Appréciation
 
@@ -1151,7 +1155,7 @@ parties.
 personnellement citée, ou si elle refuse de répondre, le juge apprécie
 cette attitude, conformément à l’art. 40.
 
-26
+28
 
 18
 
@@ -1210,13 +1214,13 @@ Frais du procès
 
 1 Le tribunal statue d’office sur les frais du procès conformément aux
 
-art. 65, 66 et 68 LTF27.28
+art. 65, 66 et 68 LTF29.30
 2 Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribu-
 
 nal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur
-participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de
-27
-28
+
+29
+30
 
 RS 173.110
 Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
@@ -1228,6 +1232,7 @@ en vigueur depuis le 1er janv. 2007 (RS 173.110).
 
 Procédure civile
 
+participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de
 la partie qu’il soutient, ou peut se faire rembourser par lui ses propres
 frais.
 3 Les parties produisent avant le jugement l’état détaillé de leurs frais.
@@ -1280,15 +1285,15 @@ d’une partie, mettent fin au procès.
 2 La transaction judiciaire peut aussi porter sur des points qui, bien
 
 qu’étrangers au procès, sont litigieux entre les parties ou entre une partie et un tiers, en tant que cela favorise la fin du procès.
-3 Lorsque le défendeur allègue par voie d’exception que la prétention
-
-est inexigible ou subordonnée à une condition ou oppose un vice de
 20
 
 Procédure civile fédérale – LF
 
 273
 
+3 Lorsque le défendeur allègue par voie d’exception que la prétention
+
+est inexigible ou subordonnée à une condition ou oppose un vice de
 forme, le demandeur peut retirer son action en se réservant de l’introduire à nouveau dès que la prétention sera exigible, la condition
 accomplie ou le vice de forme réparé.
 4 La transaction judiciaire et le désistement ont la force exécutoire
@@ -1313,7 +1318,7 @@ pécuniaire
 
 Le jugement qui condamne une partie au paiement d’une somme d’argent ou à la prestation d’une sûreté pécuniaire est exécuté d’après les
 règles de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite29.
+la faillite31.
 Art. 76
 
 Condamnation
@@ -1322,18 +1327,18 @@ Condamnation
 
 1 Le jugement qui condamne des personnes relevant du droit privé à
 
-accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’art. 292 du code pénal suisse30. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes peines pour chaque contravention à la défense.
+accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’art. 292 du code pénal suisse32. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes peines pour chaque contravention à la défense.
 2 La poursuite pénale a lieu sur plainte de l’ayant droit conformément
 
-aux art. 28 à 31 du code pénal suisse31. Elle laisse intact le droit
+aux art. 28 à 31 du code pénal suisse33. Elle laisse intact le droit
 d’obtenir l’exécution du jugement.
 3 Au lieu de poursuivre de force l’exécution ou après y avoir échoué,
 
 l’ayant droit peut réclamer des dommages-intérêts pour inexécution.
 
-29
-30
 31
+32
+33
 
 RS 281.1
 RS 311.0
@@ -1375,7 +1380,7 @@ le tribunal a fait la constatation prévue par l’art. 74, al. 2.
 
 crit au registre foncier, le juge délivre dans le jugement l’autorisation
 d’opérer l’inscription, conformément aux art. 18 et 19 de l’ordonnance
-du 22 février 1910 sur le registre foncier32.
+du 22 février 1910 sur le registre foncier34.
 
 Titre onzième: Mesures provisionnelles
 Art. 79
@@ -1397,10 +1402,10 @@ de choses existant.
 2 Il ne peut être pris de mesures provisionnelles pour la sûreté de
 
 créances soumises à la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite33.
+pour dettes et la faillite35.
 
-32
-33
+34
+35
 
 22
 
@@ -1500,7 +1505,7 @@ Art. 86
 Revision
 
 L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre
-194334 est abrogé dans la mesure où il concerne la revision des arrêts
+194336 est abrogé dans la mesure où il concerne la revision des arrêts
 du Tribunal fédéral statuant comme juridiction unique en matière
 civile.
 Art. 87
@@ -1514,11 +1519,11 @@ loi.
 2 Est abrogée dès cette date la loi fédérale provisoire du 22 novembre
 
 1850 sur la procédure à suivre par-devant le Tribunal fédéral en
-matière civile35.
+matière civile37.
 
-34
+36
 
-35
+37
 
 24
 
@@ -1546,9 +1551,9 @@ procès en cours seront terminés dans les formes de la loi
 ancienne. Les art. 3, 19 et 26 de la nouvelle loi s’appliquent toutefois
 par analogie.
 
-Date de l’entrée en vigueur: 1er juillet 194836
+Date de l’entrée en vigueur: 1er juillet 194838
 
-36
+38
 
 ACF du 1er mai 1948 (RO 1948 494)
 
