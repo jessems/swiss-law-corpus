@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/128173/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/128188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -289,10 +289,11 @@ Schutz gewährleisten.
 
 Garantien nach Absatz 2 Buchstabe a informiert werden.
 Art. 15
-Bearbeiten für Forschung, Statistik oder Planung
+Bearbeiten für Forschung, Praxisbildung, Statistik oder Planung [Fassung vom 31. 3. 2009]
 1 Eine verantwortliche Behörde kann Personendaten zu einem nicht personenbezogenen Zweck,
 
-namentlich für Forschung, Statistik oder Planung, bearbeiten, wenn sie
+namentlich für Forschung, Praxisbildung, Statistik oder Planung [Fassung vom 31. 3. 2009] , bearbeiten,
+wenn sie
 a
 
 die Personendaten, sobald es der Bearbeitungszweck erlaubt, anonymisiert oder zumindest ohne
@@ -324,8 +325,8 @@ Wer Personendaten im Auftrag einer Behörde bearbeitet, untersteht dem Gesetz wi
 Zur Bekanntgabe von Personendaten an Dritte bedarf er der ausdrücklichen Zustimmung des
 Auftraggebers.
 Art. 17
-Datensicherung
 
+Datensicherung
 Wer Personendaten bearbeitet, sorgt für ihre Sicherung.
 Art. 17a [Eingefügt am 31. 3. 2008]
 Vorabkontrolle
@@ -485,15 +486,18 @@ kann, so besteht Anspruch auf Genugtuung.
 3 Wurde der Schaden vorsätzlich oder grobfahrlässig verursacht, steht dem Ersatzpflichtigen der Rückgriff
 
 zu.
-
 V. Verfahren und Rechtsschutz
 Art. 26 [Fassung vom 31. 3. 2008]
 Anwendbare Bestimmungen
 Soweit dieses Gesetz nicht anderes bestimmt, gelten für das Verfahren und den Rechtsschutz die
 Bestimmungen der für das betreffende Rechtsgebiet anwendbaren Verfahrensordnung nach dem Gesetz
 vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]), dem Gemeindegesetz vom 16.
-März 1998 (GG [BSG 170.11]), dem Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG
-271.1]) oder dem Gesetz vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]).
+März 1998 (GG [BSG 170.11]), dem Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO
+[Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung; BSG 271.1]) oder dem Gesetz vom 15. März 1995 über das Strafverfahren (StrV
+[Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung; BSG 271.1]).
+
 Art. 27
 ... [Aufgehoben am 31. 3. 2008]
 Art. 28
@@ -531,6 +535,7 @@ Unabhängigkeit
 1 Die Aufsichtsstelle erfüllt die Aufgaben nach diesem Gesetz selbständig und unabhängig. Sie ist nur der
 
 Verfassung und dem Gesetz verpflichtet.
+
 2 Für die Haushaltführung, die Ausgaben und Ausgabenbewilligungen sowie die Steuerung von Finanzen
 
 und Leistungen der kantonalen Aufsichtsstelle gilt die Gesetzgebung über die Steuerung von Finanzen
@@ -538,7 +543,6 @@ und Leistungen, soweit dieses Gesetz keine besonderen Vorschriften enthält.
 3 Die kantonale Aufsichtsstelle legt jährlich ihre Leistungsziele fest und leitet daraus ihren Bedarf an
 
 Ressourcen ab. Sie erstellt den Aufgaben- und Finanzplan und den Voranschlag für ihren Bereich und legt
-
 die Produkte und Produktgruppen fest. Der Regierungsrat übernimmt diese unverändert in den Aufgabenund Finanzplan und Voranschlag des Kantons. Er kann sie zuhanden des Grossen Rates kommentieren.
 4 Die kantonale Aufsichtsstelle entscheidet im Rahmen der mit dem Voranschlag bewilligten Mittel über
 
@@ -627,6 +631,7 @@ und Mängeln. [Fassung vom 31. 3. 2008]
 4 Wenn die verantwortliche Behörde dem Antrag der Aufsichtsstelle gemäss Absatz 3 nicht oder nur zum
 
 Teil stattgeben will, erlässt sie innert 30 Tagen eine entsprechende Verfügung oder einen entsprechenden
+
 Beschluss. [Fassung vom 31. 3. 2008]
 5 Die Aufsichtsstelle kann die Verfügung oder den Beschluss nach Absatz 4 anfechten. Verfahren und
 
@@ -689,12 +694,12 @@ Inkrafttreten
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft [1. 1. 1988] tritt. Er kann einzelne
 Bestimmungen, insbesondere die Vorschriften über die Aufsicht, vorzeitig in Kraft setzen.
 Bern, 19. Februar 1986
+
 Im Namen des Grossen Rates
 Der Präsident: Rentsch
 Der Staatsschreiber: Nuspliger
 Anhang
 19.2.1986 G
-
 GS 1986/108, in Kraft am 1. 1. 1988
 Änderungen
 8.11.1988 G
@@ -716,3 +721,5 @@ GS 1992/332, in Kraft am 15. 12. 1992
 BAG 08–102, in Kraft am 1. 12. 2008
 12.6.2009 G
 BAG 09–61, in Kraft am 1. 8. 2009
+31.3.2009 G
+über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
