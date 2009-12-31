@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.71"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/76304/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/76305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15269"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den direkten
 Finanzausgleich
 (Finanzausgleichsgesetz)
-Vom 2. Dezember 1984 (Stand 1. August 2005)
+Vom 2. Dezember 1984 (Stand 1. Januar 2010)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 62 der Kantonsverfassung vom 23. Oktober 1887
@@ -397,6 +397,16 @@ b) zum Ausgleich einer Schlechterstellung im ordentlichen Finanzausgleich aufgru
 Der Regierungsrat erlässt Ausführungsbestimmungen über die Ausrichtung von besonderen Beiträgen.
 3
 Es besteht kein Rechtsanspruch auf Ausrichtung von besonderen Beiträgen.
+2
+
+§ 30b. ) Strukturell schwache Gemeinden
+1
+An strukturell schwache Einwohnergemeinden können besondere Beiträge ausgerichtet werden:
+a) für Projektkosten oder Vorbereitungsarbeiten, welche zu einem Zusammenschluss mit einer Einwohnergemeinde führen;
+b) zum Ausgleich einer Schlechterstellung im ordentlichen Finanzausgleich aufgrund von Zusammenschlüssen mit Einwohnergemeinden.
+Diese Ausgleichsbeiträge sind auf maximal sechs Jahre beschränkt.
+2
+§ 30a Absätze 2 und 3 gelten auch für die besonderen Beiträge an strukturell schwache Gemeinden.
 
 VI. Die Finanzierung
 § 31.
@@ -405,20 +415,11 @@ VI. Die Finanzierung
 a) Grundsatz
 1
 Die Finanzierung der Ausgleichsbeiträge, der Investitionsbeiträge und
-der besonderen Beiträge erfolgt über den Finanzausgleichsfonds der Ein2
+der besonderen Beiträge erfolgt über den Finanzausgleichsfonds der Ein3
 wohnergemeinden. )
 2
 Der Finanzausgleichsfonds wird gespiesen durch Abgaben des Staates
 sowie der nach § 11 Absatz 3 pflichtigen Einwohnergemeinden.
-§ 32. b) Limitierung
-Der Finanzausgleichsfonds der Einwohnergemeinden soll per Ende Jahr
-einen Stand aufweisen, der in der Regel die Hälfte der durchschnittlichen
-Jahresauszahlungen nicht überschreitet.
-3
-
-§ 33. ) 2. Abgabe des Staates
-Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden
-beträgt jährlich gleichviel wie die Summe der Abgaben der nach § 11 Absatz 3 pflichtigen Einwohnergemeinden.
 
 ________________
 1
@@ -432,12 +433,21 @@ ________________
 bis
 
 Abschnitt V mit § 30a eingefügt am 27. August 2002.
+§ 30b eingefügt am 9. März 2010.
 § 31 Absatz 1 Fassung vom 27. August 2002.
-§ 33 Fassung vom 29. Januar 1995; GS 93, 477.
 
 7
 
 131.71
+§ 32. b) Limitierung
+Der Finanzausgleichsfonds der Einwohnergemeinden soll per Ende Jahr
+einen Stand aufweisen, der in der Regel die Hälfte der durchschnittlichen
+Jahresauszahlungen nicht überschreitet.
+1
+
+§ 33. ) 2. Abgabe des Staates
+Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden
+beträgt jährlich gleichviel wie die Summe der Abgaben der nach § 11 Absatz 3 pflichtigen Einwohnergemeinden.
 § 34.
 
 3. Abgaben der pflichtigen Gemeinden
@@ -455,27 +465,16 @@ Formel 5 des Anhangs und eröffnet sie den Gemeinden.
 VII. Datengrundlage
 § 37. Umfang, Erfassung und Termine
 1
-Die Grundlagen für die Berechnung des Finanzausgleichs bilden die Steuerdaten, die Gemeinderechnungen und die Einwohnerzahlen im Durch1
+Die Grundlagen für die Berechnung des Finanzausgleichs bilden die Steuerdaten, die Gemeinderechnungen und die Einwohnerzahlen im Durch2
 schnitt zweier Basisjahre. )
 2
 Der Regierungsrat bestimmt die Art und Weise der Datenerfassung, die
-2
+3
 Beschaffenheit der Daten, die Termine sowie die Basisjahre. )
 3
 Die Einwohnergemeinden sind verpflichtet, alle notwendigen Daten zur
 Verfügung zu stellen.
 
-C. Der Finanzausgleich der Bürgergemeinden
-3
-
-§§ 38–61. ... )
-
-D. Der Finanzausgleich der Kirchgemeinden
-I. Zielsetzung
-§ 62. Grundsatz
-Der Finanzausgleich der Kirchgemeinden
-a) unterstützt alle Kirchgemeinden nach Massgabe der Anzahl ihrer Konfessionsangehörigen;
-b) entlastet finanzschwache Kirchgemeinden;
 ________________
 1
 
@@ -488,11 +487,22 @@ ________________
 
 8
 
+§ 33 Fassung vom 29. Januar 1995; GS 93, 477.
 § 37 Absatz 1 Fassung vom 27. August 2002.
 § 37 Absatz 2 Fassung vom 27. August 2002.
-§§ 38-61 aufgehoben am 29. Januar 1995.
 
 131.71
+C. Der Finanzausgleich der Bürgergemeinden
+1
+
+§§ 38–61. ... )
+
+D. Der Finanzausgleich der Kirchgemeinden
+I. Zielsetzung
+§ 62. Grundsatz
+Der Finanzausgleich der Kirchgemeinden
+a) unterstützt alle Kirchgemeinden nach Massgabe der Anzahl ihrer Konfessionsangehörigen;
+b) entlastet finanzschwache Kirchgemeinden;
 c) stellt den Kantonalorganisationen Mittel zur weiteren Unterstützung
 ihrer Kirchgemeinden sowie zur Erfüllung regionaler und kantonaler
 Aufgaben zur Verfügung.
@@ -500,7 +510,7 @@ Aufgaben zur Verfügung.
 II. Finanzierung
 § 63. 1. Gesamtbetrag
 Dem Finanzausgleich der Kirchgemeinden steht jährlich der Ertrag der
-1
+2
 Finanzausgleichssteuer nach § 109 ) des Steuergesetzes zur Verfügung.
 § 64. 2. Anspruch jeder Konfession
 Die Aufteilung des Ertrages der Finanzausgleichssteuer auf die einzelnen
@@ -517,6 +527,20 @@ Der Gesamtanspruch einer Konfession wird wie folgt aufgeteilt:
 a) 1/5 an alle Kirchgemeinden dieser Konfession;
 b) 2/5 an die finanzschwachen Kirchgemeinden dieser Konfession;
 c) 2/5 an die Kantonalorganisation der betreffenden Konfession.
+________________
+1
+
+)
+)
+
+2
+
+§§ 38-61 aufgehoben am 29. Januar 1995.
+Fassung nach § 260 Absatz 6 StG vom 1. Dezember 1985; GS 90, 185.
+
+9
+
+131.71
 § 66. 2. Anteil aller Kirchgemeinden
 Die Verteilung auf alle Kirchgemeinden einer Konfession erfolgt nach
 Massgabe der Anzahl der Konfessionsangehörigen.
@@ -535,16 +559,6 @@ Aufgaben;
 b) zur Erfüllung regionaler und kantonaler Aufgaben.
 2
 Die Verwendung dieses Anteils untersteht der Aufsicht des Regierungsrates.
-________________
-1
-
-)
-
-Fassung nach § 260 Absatz 6 StG vom 1. Dezember 1985; GS 90, 185.
-
-9
-
-131.71
 § 69. 5. Berechnung
 Das zuständige Departement berechnet jährlich die Beiträge, die auf die
 einzelnen Kirchgemeinden und auf die Kantonalorganisationen entfallen
@@ -563,6 +577,9 @@ Termine sowie das Basisjahr.
 3
 Die Kirchgemeinden sind verpflichtet, alle notwendigen Daten zur Verfügung zu stellen.
 
+10
+
+131.71
 E. Verfahren
 I. Finanzausgleichskommission
 1
@@ -590,20 +607,6 @@ Das zuständige Departement ist befugt, den von ihm errechneten Beitrag
 an eine Gemeinde - mit Ausnahme der Kirchgemeinden - zu kürzen oder
 die von ihm errechnete Abgabe einer Gemeinde zu erhöhen, falls die
 Gemeinde:
-________________
-1
-
-)
-)
-
-2
-
-10
-
-§ 71 Fassung vom 29. Januar 1995; GS 93, 477.
-§ 71 Absatz 2 Fassung vom 27. August 2002.
-
-131.71
 a) sich nicht leitbildgerecht verhält;
 b) ihre Aufgaben nicht wirtschaftlich erfüllt oder
 c) die gesetzlichen Vorschriften über den Gemeindehaushalt und das
@@ -621,6 +624,20 @@ unter Vorbehalt von § 77 von den Gemeinden einzufordern beziehungsweise an die 
 3
 Liegt die Eröffnung eines Beitrages oder einer Abgabe mehr als drei
 Jahre zurück, so werden keine Berichtigungen mehr vorgenommen.
+________________
+1
+
+)
+)
+
+2
+
+§ 71 Fassung vom 29. Januar 1995; GS 93, 477.
+§ 71 Absatz 2 Fassung vom 27. August 2002.
+
+11
+
+131.71
 § 75. 3. Sicherung der Zweckverwendung von Investitionsbeiträgen
 1
 Investitionsbeiträge sind bei Zweckentfremdung innert 25 Jahren nach
@@ -646,24 +663,6 @@ Massgabe des tatsächlichen Aufwandes belastet.
 Beträge unter einem vom Kantonsrat festgesetzten Betrag werden im
 Finanzausgleich weder ausbezahlt noch eingefordert.
 
-________________
-1
-
-)
-)
-3
-)
-2
-
-bis
-
-§ 75 Absatz 2 eingefügt am 27. August 2002.
-§ 75 Absatz 3 Fassung vom 27. August 2002.
-§ 76 Fassung vom 29. Januar 1995; GS 93, 477.
-
-11
-
-131.71
 III. Rechtsmittel
 § 78.
 
@@ -672,7 +671,7 @@ a) Einspracherecht: Frist, Form, Inhalt
 1
 Die Einwohner- und Kirchgemeinden sowie die Kantonalorganisationen
 der Konfessionen können gegen Entscheide des zuständigen Departementes und der Finanzausgleichskommission Einsprache erheben, ebenso das
-zuständige Departement gegen Entscheide der Finanzausgleichskommissi1
+zuständige Departement gegen Entscheide der Finanzausgleichskommissi4
 on. )
 2
 Die Einsprachefrist beträgt 30 Tage seit Zustellung des Entscheides.
@@ -686,6 +685,28 @@ nachweist, dass ihm die rechtzeitige Einreichung ohne sein Verschulden
 nicht möglich war.
 2
 Unvollständige Einsprachen werden unter Ansetzung einer angemessenen Nachfrist zur Vervollständigung zurückgewiesen.
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+12
+
+bis
+
+§ 75 Absatz 2 eingefügt am 27. August 2002.
+§ 75 Absatz 3 Fassung vom 27. August 2002.
+§ 76 Fassung vom 29. Januar 1995; GS 93, 477.
+§ 78 Absatz 1 Fassung vom 29. Januar 1995; GS 93, 477.
+
+131.71
 § 80. c) Zuständigkeit
 Zur Behandlung der Einsprache zuständig ist die Behörde, die den angefochtenen Entscheid erlassen hat.
 § 81. d) Einspracheentscheid
@@ -702,15 +723,23 @@ a) Beschwerderecht; Frist, Inhalt
 Die Einwohner- und Kirchgemeinden sowie die Kantonalorganisationen
 der Konfessionen können gegen alle Einspracheentscheide, das zuständige
 Departement gegen jene der Finanzausgleichskommission Beschwerde
-2
+1
 einreichen. )
 2
-3
+2
 Die Beschwerdefrist beträgt 30 Tage seit Zustellung des Entscheides. )
-4
+3
 
 § 83. ) b. Zuständigkeit
 Über Beschwerden entscheidet das Verwaltungsgericht.
+§ 84. c) Verfahren
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Verwal4
+tungsrechtspflegegesetzes vom 15. November 1970 ).
+
+F. Übergangs- und Schlussbestimmungen
+I. Vollzug
+§ 85. Verordnung
+Der Regierungsrat erlässt die erforderliche Vollzugsverordnung.
 
 ________________
 1
@@ -723,39 +752,30 @@ ________________
 2
 3
 
-12
-
-§ 78 Absatz 1 Fassung vom 29. Januar 1995; GS 93, 477.
 § 82 Absatz 1 Fassung vom 29. Januar 1995; GS 93, 477.
 § 82 Absatz 2 Fassung vom 27. August 2002.
 § 83 Fassung vom 24. Juni 2004.
+BGS 124.11.
+
+13
 
 131.71
-§ 84. c) Verfahren
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Verwal1
-tungsrechtspflegegesetzes vom 15. November 1970 ).
-
-F. Übergangs- und Schlussbestimmungen
-I. Vollzug
-§ 85. Verordnung
-Der Regierungsrat erlässt die erforderliche Vollzugsverordnung.
-
 II. Änderung bisherigen Rechts
 § 86. 1. Änderung des Steuergesetzes
 Das Gesetz über die direkte Staats- und Gemeindesteuer vom 29. Januar
-2
+1
 1961 ) wird wie folgt geändert:
 bis
-3
+2
 a) § 5 wird eingefügt: ... )
 bis
 bis
-b) §§ 6-13 werden aufgehoben, § 6 Absatz 1 erst 3 Jahre nach Inkraft4
+b) §§ 6-13 werden aufgehoben, § 6 Absatz 1 erst 3 Jahre nach Inkraft3
 treten dieses Gesetzes. )
-5
+4
 c) § 26 Absatz 4 lautet neu: ... )
 § 87. 2. Änderung des Gesetzes über das Forstwesen
-6
+5
 Das Gesetz über das Forstwesen vom 6. Dezember 1931 ) wird wie folgt
 geändert:
 a) § 35 lautet neu:
@@ -774,7 +794,13 @@ Forstbetrieb und die Forstverwaltung zu verwenden.
 Die Verwendung der Überschüsse und die Deckung von Defiziten
 richten sich nach den Vorschriften des Finanzausgleichsgesetzes.
 3
-Nach dem Vollzug des Finanzausgleichs noch verbleibende Überschüsse können den Berechtigten als Bürgergabe oder der Forstreserve zu________________
+Nach dem Vollzug des Finanzausgleichs noch verbleibende Überschüsse können den Berechtigten als Bürgergabe oder der Forstreserve zugewiesen werden. Eine andere Verwendung erfordert eine Bewilligung
+des Regierungsrates. Die bezogene Bürgergabe darf veräussert werden; die Gemeinden sind indessen befugt, im Forstreglement den Verkauf zu verbieten.
+6
+
+§ 88. ... )
+
+________________
 1
 
 )
@@ -782,32 +808,29 @@ Nach dem Vollzug des Finanzausgleichs noch verbleibende Überschüsse können de
 )
 4
 )
-5
-)
 2
 3
 
-6
+5
 
 )
+)
 
-BGS 124.11.
+6
+
+14
+
 GS 82, 9. Durch das StG vom 1. Dezember 1985 vollständig aufgehoben.
 Die Finanzausgleichssteuer ist in § 109 StG festgelegt.
 Vgl. BGS 131.711.
 Die Regelung der Besteuerung von Finanzausgleichsbeiträgen an Bürgergemeinden ist in § 247 Absatz 5 StG enthalten.
 GS 72,151.
-
-13
+§ 88 aufgehoben durch § 74 Buchstabe g Sozialhilfegesetz vom 2. Juli 1989; GS
+91, 388.
 
 131.71
-gewiesen werden. Eine andere Verwendung erfordert eine Bewilligung
-des Regierungsrates. Die bezogene Bürgergabe darf veräussert werden; die Gemeinden sind indessen befugt, im Forstreglement den Verkauf zu verbieten.
-1
-
-§ 88. ... )
 § 89. 4. Änderung des Verwaltungsrechtspflegegesetzes
-Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. Novem2
+Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. Novem1
 ber 1970 ) wird wie folgt geändert:
 a) § 3 Absatz 1 litera b lautet neu:
 b) die kantonalen Schätzungskommissionen, das Verwaltungsgericht,
@@ -824,7 +847,7 @@ d) § 40 Absatz 1
 Als litera e wird eingefügt: die Finanzausgleichsrekurskommission.
 Litera e a.F. wird zu litera f.
 § 90. 5. Änderung des Gerichtsorganisationsgesetzes
-3
+2
 Das Gesetz über die Gerichtsorganisation vom 13. März 1977 ) wird wie
 folgt geändert:
 a) § 48 Absatz 1 litera a endet neu:
@@ -849,30 +872,10 @@ d) § 59 wird eingefügt:
 Die Finanzausgleichsrekurskommission beurteilt Beschwerden gegen
 alle Entscheide im Rahmen des Einspracheverfahrens nach den §§ 82–
 84 Finanzausgleichsgesetz.
-________________
-1
-
-)
-
-2
-
-)
-)
-
-3
-
-14
-
-§ 88 aufgehoben durch § 74 Buchstabe g Sozialhilfegesetz vom 2. Juli 1989; GS
-91, 388.
-GS 85, 244.
-GS 87,195.
-
-131.71
 Marginale: 2.Kompetenzen
 quater
-wird eingefügt:
 e) § 59
+wird eingefügt:
 Die Finanzausgleichsrekurskommission ordnet die Geschäftsführung in
 einem Reglement, das durch den Kantonsrat zu genehmigen ist.
 Marginale: 3.Geschäftsreglement
@@ -881,6 +884,20 @@ quater
 erhalten folgende Überschrift:
 f) Die §§ 59 -59
 «Finanzausgleichsrekurskommission»
+________________
+1
+
+)
+)
+
+2
+
+GS 85, 244.
+GS 87,195.
+
+15
+
+131.71
 g) Der § 60 erhält folgende Überschrift:
 Andere verwaltungsgerichtliche Behörden
 bis
@@ -919,9 +936,9 @@ ________________
 
 )
 
-§ 91 aufgehoben durch § 216 GG vom 16. Februar 1992; GS 92, 325.
+16
 
-15
+§ 91 aufgehoben durch § 216 GG vom 16. Februar 1992; GS 92, 325.
 
 131.71
 bis.
@@ -987,7 +1004,7 @@ GS 91, 388 (BGS 835.221).
 
 2
 
-16
+17
 
 131.71
 1
@@ -1038,6 +1055,8 @@ ________________
 2
 3
 
+18
+
 Abschnitt III. aufgehoben am 27. August 2002.
 §§ 92 - 98 aufgehoben am 27. August 2002.
 bis
@@ -1046,9 +1065,8 @@ Inkrafttreten der Änderungen vom:
 - 29. Januar 1995 am 1. Januar 1996;
 - 22. September 1996 am 1. April 1997;
 - 27. August 2002 am 1. Januar 2004;
-- 24. Juni 2004 am 1. August 2005.
-
-17
+- 24. Juni 2004 am 1. August 2005;
+- 9. März 2010 am 1. Januar 2010.
 
 131.71
 Anhang
@@ -1140,9 +1158,9 @@ ________________
 
 )
 
-18
-
 Formel 1 Fassung vom 27. August 2002.
+
+19
 
 131.71
 Gewicht des Steuerkraftindexes
@@ -1195,7 +1213,7 @@ neu die Daten zweier Rechnungsjahre (bisher 1 Rechnungsjahr). Die
 Gewichte g1E und g2E bzw. g1S und g2S ergänzen sich jeweils auf 1 (100
 %).
 
-19
+20
 
 131.71
 1
@@ -1230,9 +1248,9 @@ ________________
 
 )
 
-20
-
 Formel 2 Fassung vom 27. August 2002.
+
+21
 
 131.71
 1
@@ -1306,9 +1324,9 @@ ________________
 
 )
 
-Formel 3 Fassung vom 27. August 2002.
+22
 
-21
+Formel 3 Fassung vom 27. August 2002.
 
 131.71
 g2
@@ -1345,9 +1363,9 @@ k
 einen Finanzausgleichsindex von FIOmax entlastet.
 v
 
-22
-
 Vom Kantonsrat festgelegter Verstärkungsfaktor
+
+23
 
 131.71
 1
@@ -1394,10 +1412,10 @@ ________________
 
 2
 
+24
+
 Formel 4 aufgehoben am 27. August 2002.
 Formel 4a eingefügt am 27. August 2002.
-
-23
 
 131.71
 1
@@ -1430,9 +1448,9 @@ ________________
 
 )
 
-24
-
 Formel 4b eingefügt am 27. August 2002.
+
+25
 
 131.71
 1
@@ -1508,9 +1526,9 @@ ________________
 
 )
 
-Formel 5 Fassung vom 27. August 2002.
+26
 
-25
+Formel 5 Fassung vom 27. August 2002.
 
 131.71
 Gewicht des Steuerkraftindexes
@@ -1549,4 +1567,4 @@ wird im Geltungsjahr k auf einen Finanzausgleichsindex von
 k
 FIUmin belastet.
 
-26
+27
