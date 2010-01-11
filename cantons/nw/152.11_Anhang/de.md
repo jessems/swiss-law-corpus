@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2008-12-16"
-source: "https://www.lexfind.ch/tolv/68036/de"
+version: "2010-01-12"
+source: "https://www.lexfind.ch/tolv/68037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und gliederung der Direktionen 1
+152.11_Anhang Aufgaben und Gliederung der Direktionen 1
 I.
 
 Staatskanzlei
@@ -1173,8 +1173,6 @@ Controlling
 Amt für Wirtschaft und Standortentwicklung
 1.
 
-2.
-
 Industrie, Gewerbe und Arbeit
 –
 
@@ -1236,12 +1234,17 @@ transnationale Ehe- und Partnerschaftsvermittlung
 
 Konsumkredit
 
-Standortentwicklung
+–
+
+Schutz vor Passivrauchen 2
+
+2.
 
 c.
 
 d.
 
+Standortentwicklung
 –
 
 Wirtschaftsförderung
@@ -1298,3 +1301,7 @@ Endnoten
 1
 
 Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2563
+
+2
+
+Fassung gemäss Regierungsratsbeschluss vom 12. Januar 2010, A 2010, 72
