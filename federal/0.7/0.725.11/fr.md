@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20090527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20090527-fr-pdf-a.pdf"
+version: "2010-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20100114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20100114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 1er mars 19881
 Instrument de ratification déposé par la Suisse le 5 août 1988
 Entré en vigueur pour la Suisse le 3 novembre 1988
 
-(Etat le 27 mai 2009)
+(Etat le 14 janvier 2010)
 
 Les Parties contractantes,
 conscientes de la nécessité de faciliter et de développer en Europe le trafic routier
@@ -35,30 +35,28 @@ Définition et adoption du réseau international «E»
 Art. 1
 Les Parties contractantes adoptent le projet de réseau routier dénommé ci-après «Réseau international ‹E›» et décrit à l’annexe I2 au présent Accord, à titre de plan coordonné de construction et d’aménagement de routes d’intérêt international qu’elles se
 proposent d’entreprendre dans le cadre de leurs programmes nationaux.
+Art. 2
+Le réseau international «E» est constitué d’un système quadrillé de routes repères
+d’orientation générale nord-sud et ouest-est; il comprend également des routes intermédiaires situées entre les routes repères et des routes d’embranchement, de rocade ou de liaison.
 
 RO 1988 1834; FF 1987 III 173
 1
 RO 1988 1833
 2
 Les annexes ainsi que les amendements des annexes ne sont pas publiés au Recueil
-officiel des lois fédérales.
+officiel du droit fédéral.
 Les textes en français et en anglais des annexes ainsi que des amendements des annexes
-pourront être consultés à l’adresse du site Internet du Conseil économique et social des
-Nations Unies, Commission économique pour l’Europe:
-www.unece.org/trans/conventn/legalinst.f.html
-www.unece.org/trans/main/sc1/sc1rep.html (amendements),
+pourront être consultés à l’adresse du site Internet de la Commission économique pour
+l’Europe des Nations Unies:
+www.unece.org/trans/main/sc1/sc1rep.html,
 ou obtenus à l’Office fédéral des routes, 3003 Berne. Il n’existe pas de traduction
-allemande et italienne (voir RO 1992 811, 1996 881, 2004 3983, 2008 3969).
+allemande et italienne (voir RO 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591).
 
 1
 
 0.725.11
 
 Travaux publics
-
-Art. 2
-Le réseau international «E» est constitué d’un système quadrillé de routes repères
-d’orientation générale nord-sud et ouest-est; il comprend également des routes intermédiaires situées entre les routes repères et des routes d’embranchement, de rocade ou de liaison.
 
 Construction et aménagement des routes du réseau international «E»
 Art. 3
@@ -87,13 +85,6 @@ Art. 5
 qui sont soit membres de la Commission économique pour l’Europe des Nations
 Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8
 du Mandat de cette Commission.
-
-2
-
-Grandes routes de trafic international – Ac. européen
-
-0.725.11
-
 2. Ces Etats pourront devenir parties au présent Accord par
 a)
 
@@ -111,6 +102,12 @@ adhésion.
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectueront par le
 dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de
 l’Organisation des Nations Unies.
+
+2
+
+Grandes routes de trafic international – Ac. européen
+
+0.725.11
 
 Entrée en vigueur du présent Accord
 Art. 6
@@ -138,12 +135,6 @@ cette Partie au texte principal du présent Accord sera examiné par le Groupe
 de travail des transports routiers de la Commission économique pour
 l’Europe (CEE).
 
-3
-
-0.725.11
-
-Travaux publics
-
 b)
 
 S’il est adopté par une majorité des deux tiers des membres présents et votants, et si cette majorité comprend une majorité des deux tiers des Parties
@@ -157,6 +148,12 @@ Secrétaire général le notifiera à toutes les Parties contractantes et
 l’amendement entrera en vigueur douze mois après la date de cette notification. L’amendement entrera en vigueur pour toutes les Parties contractantes à
 l’exception de celles qui, avant son entrée en vigueur, auront déclaré ne pas
 l’accepter.
+
+3
+
+0.725.11
+
+Travaux publics
 
 3. Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à
 laquelle seront invités les Etats visés à l’article 5, sera convoquée par le Secrétaire
@@ -193,12 +190,6 @@ ci-dessus.
 
 4. Toute proposition d’amendement qui aura été communiquée conformément aux
 dispositions du paragraphe 3 du présent article sera acceptée si, dans le délai de six
-4
-
-Grandes routes de trafic international – Ac. européen
-
-0.725.11
-
 mois suivant la date de cette communication, aucune des administrations compétentes des Parties contractantes directement intéressées ne notifie au Secrétaire général
 son objection à l’amendement. Si l’administration d’une Partie contractante déclare
 que son droit national l’oblige à subordonner son accord à l’obtention d’une autorisation spéciale ou à l’approbation d’un organe législatif, le consentement de cette
@@ -207,6 +198,13 @@ comme donné, et la proposition d’amendement ne sera acceptée qu’au moment 
 ladite administration aura notifié au Secrétaire général que l’autorisation ou
 l’approbation requises ont été obtenues. Si cette notification n’est pas faite dans le
 délai de dix-huit mois suivant la date à laquelle la proposition d’amendement a été
+
+4
+
+Grandes routes de trafic international – Ac. européen
+
+0.725.11
+
 communiquée à ladite administration, ou si, dans le délai de six mois spécifié ci-dessus, l’administration compétente d’une Partie contractante directement intéressée
 formule une objection contre l’amendement proposé, cet amendement ne sera pas
 accepté.
@@ -232,6 +230,14 @@ Parties contractantes et entrera en vigueur trois mois après la date de cette c
 de six mois mentionné à l’art. 9.4, auront déclaré qu’elles n’acceptent pas tout ou
 partie de cet amendement.3
 
+Notification de l’adresse de l’administration à laquelle
+doivent être communiquées les propositions d’amendement
+aux annexes au présent Accord
+Art. 10
+Chaque Etat, au moment où il signera, ratifiera, acceptera ou approuvera le présent
+Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions
+des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à
+cet Accord.
 3
 
 Nouvelle teneur selon l’Amendement entré en vigueur le 15 janv. 2008 (RO 2008 3969).
@@ -241,15 +247,6 @@ Nouvelle teneur selon l’Amendement entré en vigueur le 15 janv. 2008 (RO 2008
 0.725.11
 
 Travaux publics
-
-Notification de l’adresse de l’administration à laquelle
-doivent être communiquées les propositions d’amendement
-aux annexes au présent Accord
-Art. 10
-Chaque Etat, au moment où il signera, ratifiera, acceptera ou approuvera le présent
-Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions
-des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à
-cet Accord.
 
 Dénonciation de l’Accord et cessation de sa validité
 Art. 11
@@ -271,18 +268,22 @@ pour décision.
 2. La sentence de l’arbitre ou des arbitres désignés conformément au paragraphe 1
 du présent article sera obligatoire pour les Parties contractantes en litige.
 
-6
-
-Grandes routes de trafic international – Ac. européen
-
-0.725.11
-
 Limites à l’application du présent Accord
 Art. 14
 Aucune disposition du présent Accord ne sera interprétée comme interdisant à une
 Partie contractante de prendre les mesures compatibles avec les dispositions de la
 Charte des Nations Unies4 et limitées aux exigences de la situation qu’elle estime
 nécessaires pour sa sécurité extérieure ou intérieure.
+
+4
+
+6
+
+RS 0.120
+
+Grandes routes de trafic international – Ac. européen
+
+0.725.11
 
 Déclaration relative à l’article 13 du présent Accord
 Art. 15
@@ -295,9 +296,6 @@ Art. 16
 Outre les déclarations, notifications et communications prévues aux articles 7, 8, 9 et
 15 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux
 autres Etats visés à l’article 5:
-
-4
-
 a)
 
 les signatures, ratifications, acceptations, approbations et adhésions au titre
@@ -320,14 +318,6 @@ e)
 
 l’abrogation du présent Accord au titre de l’article 12.
 
-RS 0.120
-
-7
-
-0.725.11
-
-Travaux publics
-
 Dépôt du texte du présent Accord auprès du Secrétaire général
 Art. 17
 Après le 31 décembre 1976, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies
@@ -336,11 +326,11 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 Fait à Genève, le quinze novembre mil neuf cent soixante-quinze en un seul exemplaire, en langues anglaise, française et russe, les trois textes faisant également foi.
 (Suivent les signatures)
 
-8
-
-Grandes routes de trafic international – Ac. européen
+7
 
 0.725.11
+
+Travaux publics
 
 Champ d’application le 27 mai 20095
 Etats parties
@@ -484,6 +474,8 @@ Suisse
 
 5
 
+8
+
 2006
 1983
 2006
@@ -523,11 +515,9 @@ Suisse
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-9
-
 0.725.11
 
-Travaux publics
+Grandes routes de trafic international – Ac. européen
 
 Etats parties
 
@@ -552,6 +542,9 @@ Entrée en vigueur
 14 janvier
 29 mars
 
+1993
+1983
+
 Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
@@ -570,7 +563,10 @@ Même réserve que le Bélarus.
 Ukraine
 Même réserve que le Bélarus.
 
+9
+
+0.725.11
+
 10
 
-1993
-1983
+Travaux publics

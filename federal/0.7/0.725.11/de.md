@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Europäisches Übereinkommen vom 15. November 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (mit Anlagen)"
 short: "AGR"
 lang: "de"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20090527/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20090527-de-pdf-a.pdf"
+version: "2010-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20100114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20100114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 1. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 3. November 1988
 
-(Stand am 27. Mai 2009)
+(Stand am 14. Januar 2010)
 
 Die Vertragsparteien,
 in dem Bewusstsein der Notwendigkeit, den internationalen Strassenverkehr in
@@ -48,7 +48,7 @@ Die französischen und englischen Texte der Anlagen sowie die Änderungen der An
 findet man auf der Internetseite der United Nations Economic Commission for Europe:
 http://www.unece.org/trans/welcome.html Sie können auch beim Bundesamt für Strassen,
 3003 Bern bezogen werden. Es existiert keine deutsche und italienische Übersetzung.
-Siehe AS 1992 811, 1996 881, 2004 3983, 2008 3969.
+Siehe AS 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591.
 
 1
 
@@ -89,7 +89,7 @@ Nationen für Europa oder die nach Absatz 8 der Satzung der Kommission in berate
 
 2
 
-Hauptstrassen des internationalen Verkehrs – Europäisches Übereink.
+Hauptstrassen des internationalen Verkehrs. Europäisches Übereink.
 
 0.725.11
 
@@ -167,6 +167,9 @@ Europa (ECE) geprüft.
 abstimmenden Vertragsparteien, so teilt der Generalsekretär die Änderung den
 zuständigen Verwaltungen der unmittelbar betroffenen Vertragsparteien mit. Als
 unmittelbar betroffene Vertragsparteien gelten
+
+4
+
 a)
 
 bei Einfügung einer neuen oder bei Änderung einer vorhandenen internationalen A-Strasse jede Vertragspartei, durch deren Hoheitsgebiet die Strasse
@@ -180,20 +183,18 @@ B-Strasse verbunden wird. Als angrenzend im Sinne dieses Absatzes gelten
 zwei Vertragsparteien auch dann, wenn die Endpunkte einer Schifffahrtsverbindung, die durch den Verlauf dieser internationalen A-Strasse (A-Strassen)
 vorgegeben ist, in ihrem Hoheitsgebiet liegen.
 
-4. Jeder nach Absatz 3 übermittelte Änderungsvorschlag ist angenommen, wenn
-binnen sechs Monaten nach dem Zeitpunkt seiner Übermittlung keine der zuständigen Verwaltungen der unmittelbar betroffenen Vertragsparteien beim Generalsekretär Einspruch gegen die Änderung erhebt. Erklärt die Verwaltung einer Vertrags4
-
-Hauptstrassen des internationalen Verkehrs – Europäisches Übereink.
+Hauptstrassen des internationalen Verkehrs. Europäisches Übereink.
 
 0.725.11
 
-partei, dass nach ihrem innerstaatlichen Recht ihre Zustimmung von einer Sonderermächtigung oder der Genehmigung durch eine gesetzgebende Körperschaft abhängt, so gilt ihre Zustimmung zur Änderung der Anlage I so lange als nicht erteilt
-und der Änderungsvorschlag als nicht angenommen, bis diese Verwaltung dem
-Generalsekretär notifiziert, dass die erforderliche Ermächtigung oder Genehmigung
-erteilt worden ist. Erfolgt diese Notifikation nicht binnen 18 Monaten nach dem
-Zeitpunkt, zu dem der Änderungsvorschlag der Verwaltung mitgeteilt worden ist,
-oder erhebt die zuständige Verwaltung der unmittelbar betroffenen Vertragspartei
-innerhalb der vorerwähnten Frist von sechs Monaten Einspruch gegen die vorgeschlagene Änderung, so ist diese nicht angenommen.
+4. Jeder nach Absatz 3 übermittelte Änderungsvorschlag ist angenommen, wenn
+binnen sechs Monaten nach dem Zeitpunkt seiner Übermittlung keine der zuständigen Verwaltungen der unmittelbar betroffenen Vertragsparteien beim Generalsekretär Einspruch gegen die Änderung erhebt. Erklärt die Verwaltung einer Vertragspartei, dass nach ihrem innerstaatlichen Recht ihre Zustimmung von einer
+Sonderermächtigung oder der Genehmigung durch eine gesetzgebende Körperschaft
+abhängt, so gilt ihre Zustimmung zur Änderung der Anlage I so lange als nicht
+erteilt und der Änderungsvorschlag als nicht angenommen, bis diese Verwaltung
+dem Generalsekretär notifiziert, dass die erforderliche Ermächtigung oder Genehmigung erteilt worden ist. Erfolgt diese Notifikation nicht binnen 18 Monaten nach
+dem Zeitpunkt, zu dem der Änderungsvorschlag der Verwaltung mitgeteilt worden
+ist, oder erhebt die zuständige Verwaltung der unmittelbar betroffenen Vertragspartei innerhalb der vorerwähnten Frist von sechs Monaten Einspruch gegen die vorgeschlagene Änderung, so ist diese nicht angenommen.
 5. Jede angenommene Änderung wird vom Generalsekretär allen Vertragsparteien
 mitgeteilt und tritt drei Monate nach dem Zeitpunkt ihrer Mitteilung für diese Vertragsparteien in Kraft.
 
@@ -215,7 +216,7 @@ oder teilweise ablehnen.4
 
 4
 
-Fasung gemäss der am 15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 3969).
+Fassung gemäss der am 15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 3969).
 
 5
 
@@ -256,7 +257,7 @@ an der Streitigkeit beteiligten Vertragsparteien bindend.
 
 6
 
-Hauptstrassen des internationalen Verkehrs – Europäisches Übereink.
+Hauptstrassen des internationalen Verkehrs. Europäisches Übereink.
 
 0.725.11
 
@@ -318,9 +319,9 @@ Geschehen zu Genf am 15. November 1975 in einer Urschrift in englischer, franzö
 
 0.725.11
 
-Hauptstrassen des internationalen Verkehrs – Europäisches Übereink.
+Hauptstrassen des internationalen Verkehrs. Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 27. Mai 20095
+Geltungsbereich am 27. Mai 20095
 Vertragsstaaten
 
 Ratifikation
@@ -524,8 +525,8 @@ Inkrafttreten
 1983
 
 Vorbehalte und Erklärungen siehe hiernach.
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
