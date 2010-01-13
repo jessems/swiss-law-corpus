@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accordo europeo del 15 novembre 1975 sulle grandi strade a traffico internazionale (AGR) (con All.)"
 short: "AGR"
 lang: "it"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20090527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20090527-it-pdf-a.pdf"
+version: "2010-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20100114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20100114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 1° marzo 19882
 Istrumento di ratificazione depositato dalla Svizzera il 5 agosto 1988
 Entrato in vigore per la Svizzera il 3 novembre 1988
 
-(Stato 27 maggio 2009)
+(Stato 14 gennaio 2010)
 
 Le Parti contraenti,
 conscie della necessità di facilitare e sviluppare in Europa il traffico stradale internazionale,
@@ -45,14 +45,13 @@ presente Raccolta.
 2
 RU 1988 1833
 3
-Gli allegati e gli emendamenti concernenti gli allegati non vengono pubblicati nella
-Raccolta ufficiale delle leggi federali.
-I testi francese ed inglese degli allegati e degli emendamenti concernenti gli allegati possono essere consultati sul sito Internet del Consiglio economico e sociale delle Nazioni
-Unite, Commissione economica per l’Europa:
-www.unece.org/trans/welcome.html
-oppure possono essere ottenuti presso l’Ufficio federale delle strade, 3003 Berna.
-Non vi sono traduzioni italiana e tedesca .Vedi RU 1992 811, 1996 881, 2004 3983,
-2008 3969.
+Gli all. e gli emendamenti concernenti gli allegati non vengono pubblicati nella Raccolta
+ufficiale delle leggi federali.
+I testi francese ed inglese degli all. e degli emendamenti concernenti gli all. possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni
+Unite: www.unece.org/trans/main/sc1/sc1rep.html
+oppure possono essere ottenuti presso l’Ufficio federale delle strade, 3003 Berna. Non vi
+sono traduzioni italiana e tedesca. Vedi RU 1992 811, 1996 881, 2004 3983, 2008 3969 e
+2010 3591.
 
 1
 
