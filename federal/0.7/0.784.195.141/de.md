@@ -4,8 +4,8 @@ sr: "0.784.195.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/137"
 title: "Vereinbarung vom 4. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit in regulatorischen Fragen des Fernmeldebereiches (mit Prot.)"
 lang: "de"
-version: "1999-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/19990401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-137-19990401-de-pdf-a.pdf"
+version: "2010-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/20100118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-137-20100118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Fragen des Fernmeldebereiches
 Abgeschlossen am 4. März 1999
 In Kraft getreten am 1. April 1999
 
-(Stand am 8. April 2003)
+(Stand am 18. Januar 2010)
 
 Der Schweizerische Bundesrat
 und
@@ -52,7 +52,6 @@ AS 2003 687
 1
 
 0.784.195.141
-
 Art. 1
 
 Fernmeldeverkehr
@@ -174,14 +173,15 @@ die Einzelheiten dieser Vertretung.
 2. Vorbehalten bleiben Fälle, in denen eine unterschiedliche Interessenlage zwischen den Parteien besteht, sowie Anlässe, an denen die Schweizerische Eidgenossenschaft nicht vertreten ist.
 3. Im Rahmen der Vertretung gemäss Absatz 1 informiert und konsultiert das
 BAKOM die zuständigen liechtensteinischen Behörden rechtzeitig schriftlich oder
-mündlich und erstattet diesen über die Vertretung Bericht, sofern nichts anderes vereinbart worden ist.
+mündlich und erstattet diesen über die Vertretung Bericht, sofern nichts anderes
+vereinbart worden ist.
 Art. 7
 
 Datenschutz
 
-1. Die zur Durchführung dieser Vereinbarung notwendigen, von den Vollzugsbehörden übermittelten Daten sind unter Berücksichtigung der in der Schweiz und im
-Fürstentum Liechtenstein geltenden Datenschutzbestimmungen zu bearbeiten und zu
-sichern. Dabei
+1. Die zur Durchführung dieser Vereinbarung notwendigen, von den Vollzugsbehörden übermittelten Daten sind unter Berücksichtigung der in der Schweiz und
+im Fürstentum Liechtenstein geltenden Datenschutzbestimmungen zu bearbeiten
+und zu sichern. Dabei
 a)
 
 kann die ersuchende Vollzugsbehörde die Daten nur dem Zwecke dieser
@@ -197,7 +197,8 @@ c)
 dürfen die übermittelten Daten nur durch die Vollzugsbehörden bearbeitet
 werden.
 
-2. Die übermittelten Daten sind nur so lange aufzubewahren, wie es der Zweck erfordert, für den sie übermittelt worden sind.
+2. Die übermittelten Daten sind nur so lange aufzubewahren, wie es der Zweck
+erfordert, für den sie übermittelt worden sind.
 
 3
 
@@ -231,12 +232,14 @@ Art. 10
 
 Streitbeilegung
 
-1. Streitfragen, die sich bei der Auslegung dieser Vereinbarung ergeben, sind, sofern sie nicht anlässlich der halbjährlichen Treffen der Vollzugsbehörden oder auf
+1. Streitfragen, die sich bei der Auslegung dieser Vereinbarung ergeben, sind,
+sofern sie nicht anlässlich der halbjährlichen Treffen der Vollzugsbehörden oder auf
 diplomatischem Wege erledigt werden können, einem Schiedsgericht zur Entscheidung zu unterbreiten.
 2. Das Schiedsgericht wird auf Verlangen einer der beiden Parteien von Fall zu Fall
 gebildet, indem jede Partei ein Mitglied bestellt und beide Mitglieder sich auf den
-Angehörigen eines dritten Staates als Obmann einigen, der von den Parteien zu bestellen ist. Die Mitglieder sind innerhalb von zwei Monaten, der Obmann ist innerhalb von drei Monaten zu bestellen, nachdem die eine Partei der anderen mitgeteilt
-hat, dass sie die Streitfrage einem Schiedsgericht unterbreiten will.
+Angehörigen eines dritten Staates als Obmann einigen, der von den Parteien zu
+bestellen ist. Die Mitglieder sind innerhalb von zwei Monaten, der Obmann ist
+innerhalb von drei Monaten zu bestellen, nachdem die eine Partei der anderen mitgeteilt hat, dass sie die Streitfrage einem Schiedsgericht unterbreiten will.
 3. Werden die in Absatz 2 genannten Fristen nicht eingehalten, so kann, sofern
 nichts anderes vereinbart worden ist, jede Partei den Präsidenten des Internationalen
 Gerichtshofes ersuchen, die erforderlichen Ernennungen vorzunehmen. Besitzt der
@@ -250,7 +253,8 @@ Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
 aus einem anderen Grund verhindert, so soll der Vizepräsident die Ernennungen
 vornehmen. Besitzt auch der Vizepräsident die schweizerische oder liechtensteinische Staatsangehörigkeit oder ist auch er verhindert, so soll das im Rang nächstfolgende Mitglied des Gerichtshofes, das weder die schweizerische noch die liechtensteinische Staatsangehörigkeit besitzt, die Ernennungen vornehmen.
 4. Das Schiedsgericht entscheidet aufgrund der zwischen den Parteien bestehenden
-Verträge und des allgemeinen Völkerrechts mit Stimmenmehrheit. Seine Entscheidungen sind bindend. Jede Partei trägt die Kosten des von ihr bestellten Schiedsrichters; die Kosten des Obmanns sowie die sonstigen Kosten werden von den Parteien zu gleichen Teilen getragen. Im Übrigen regelt das Schiedsgericht sein
+Verträge und des allgemeinen Völkerrechts mit Stimmenmehrheit. Seine Entscheidungen sind bindend. Jede Partei trägt die Kosten des von ihr bestellten Schiedsrichters; die Kosten des Obmanns sowie die sonstigen Kosten werden von den
+Parteien zu gleichen Teilen getragen. Im Übrigen regelt das Schiedsgericht sein
 Verfahren selbst.
 Art. 11
 
@@ -286,169 +290,80 @@ Prinz Wolfgang von Liechtenstein
 
 Fernmeldeverkehr
 
-Protokoll I
-über die Zusammenarbeit im Bereich der Nummerierung
+Protokoll I2
+über die Zusammenarbeit im Bereich der Nummerierung,
+der Adressierung und der Namen
 1
 
 Ziel der Zusammenarbeit
 
-Das Ziel der Zusammenarbeit gemäss diesem Protokoll besteht darin, einen fliessenden Übergang bei der Einführung des Liechtensteinischen Nummerierungsplanes
-sicherzustellen und die Zusammenarbeit in Form einer Beratung und einer administrativen und prozeduralen Unterstützung der zuständigen liechtensteinischen Behörden durch das BAKOM fortzuführen.
+Das Ziel der Zusammenarbeit gemäss diesem Protokoll besteht darin, nach erfolgtem Austritt Liechtensteins aus dem schweizerischen Nummerierungsraum und der
+Einführung der liechtensteinischen Landeskennzahl 423 und des Nummerierungsplanes gemäss ITU-T E.164 zum 5. April 1999 die Konsultation über die Entwicklung der Nummerierungspläne in beiden Ländern zum Wohle der Benützer aufrecht
+zu erhalten und die Zusammenarbeit in Form einer Beratung und – in Fällen gesonderter Absprache – einer administrativen und prozeduralen Unterstützung des Amtes
+für Kommunikation (AK) durch das BAKOM fortzuführen.
+
+2
+
+Beratung des AK durch das BAKOM
+
+Das BAKOM stellt dem AK auf spezifische Anfrage seine regulatorische und technische Expertise im Bereich der Nummerierung, der Adressierung und der Namen
+zur Verfügung und berät dieses.
+Die Beratung findet durch direkte Kontaktaufnahme zwischen den mit Nummerierungs-, Adressierungs- und Namenfragen betrauten Fachpersonen im BAKOM und
+AK statt. Die fortdauernde administrative und prozedurale Unterstützung in
+bestimmten Fällen erfolgt nur auf Grund gesonderter Vereinbarungen. Diese bedürfen keiner besonderen Form.
+
+2
+
+6
+
+Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am
+18. Jan. 2010 (AS 2010 4077).
+
+Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
+
+0.784.195.141
+
+Protokoll II3
+über die Zusammenarbeit im Bereich der Frequenzverwaltung
+1
+
+Grundsätze für die Zusammenarbeit
+
+Liechtenstein verwaltet hoheitlich das gesamte Frequenzspektrum sowie die Nutzungsrechte und Orbitalpositionen von Satelliten in Übereinstimmung mit den
+liechtensteinischen Gesetzen und Verordnungen sowie internationalen Vereinbarungen. Nach Massgabe dieses Protokolls leistet das BAKOM dem Amt für Kommunikation (AK) administrative und technische Unterstützung sowie Beratung beim
+Vollzug der liechtensteinischen Frequenzverwaltung.
 
 2
 2.1
 
-Form und Inhalt der Zusammenarbeit
-Nummerierungskapazitäten, die in den Geltungsbereich
-der Nummerierungspläne nach Massgabe
-der ITU-T Empfehlung E.164 fallen
+Frequenzverwaltung
+Frequenzzuweisungsplan (Frequency Allocations Plan)
 
-Die Zusammenarbeit im Geltungsbereich der Nummerierungspläne nach Massgabe
-der Empfehlung E 164 der Internationalen Fernmeldeunion (ITU-T) erstreckt sich
-auf die Erstellung und Verwaltung des Liechtensteinischen Nummerierungsplanes
-durch die zuständigen liechtensteinischen Behörden sowie auf die Unterstützung bei
-der Behandlung von Anträgen auf Zuweisung von Nummerierungskapazität unter
-diesem Plan. Die Zusammenarbeit erstreckt sich ebenfalls auf die Unterstützung in
-Bezug auf die Behandlung von Anträgen auf Zuweisung von Nummerierungskapazität unter dem schweizerischen Nummerierungsplan, solange der Liechtensteinische
-Nummerierungsplan noch nicht in Kraft getreten ist.
-
-2.1.1
-
-Erstellung und Verwaltung eines Liechtensteinischen
-Nummerierungsplanes
-
-Am 5. April 1999 wird das Fürstentum Liechtenstein die Kennzahl 423 im Sinne der
-ITU-T Empfehlung E.164 als Landeskennzahl einführen. Liechtenstein wird zu diesem Zeitpunkt in Bezug auf alle Dienste unter der Empfehlung E.164 aus dem
-schweizerischen Nummerierungsraum ausscheiden. Von diesem Zeitpunkt an wird
-Liechtenstein, in Übereinstimmung mit einem Liechtensteinischen Nummerierungsplan, der im Rahmen der liechtensteinischen Telekommunikationsgesetzgebung und
--politik erstellt und verwaltet werden wird, für seinen Nummerierungsraum selbst
-verantwortlich sein. Der vor diesem Zeitpunkt benutzte schweizerische Nummerierungsraum fällt nach einer angemessenen Übergangsfrist an das BAKOM zurück,
-sofern zwischen den Parteien dieser Vereinbarung nichts Abweichendes vereinbart
-wird.
-Die liechtensteinische Regulierungsbehörde erstellt den Liechtensteinischen Nummerierungsplan und ist für dessen Verwaltung verantwortlich, wobei diese Aufgabe
-vom liechtensteinischen Nummerierungsmanager wahrgenommen wird. Die Verwaltung umfasst insbesondere Entgegennahme, Prüfung und Entscheidungen über
-6
-
-Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
-
-0.784.195.141
-
-Anträge auf Zuweisung von Nummerierungskapazität unter dem Liechtensteinischen
-Nummerierungsplan. Zur Durchführung dieses Protokolls werden unter dem Begriff
-«Liechtensteinischer Nummerierungsplan» auch die damit im Zusammenhang stehenden Nummerierungskonventionen verstanden.
-Das BAKOM wird die zuständigen liechtensteinischen Behörden nach Massgabe
-dieses Protokolls bei der Erstellung und der Verwaltung des Liechtensteinischen
-Nummerierungsplanes beraten und unterstützen. Das Verfahren und andere Modalitäten der Beratung und Unterstützung durch das BAKOM werden im Managementplan gemäss Abschnitt 2.3 festgelegt.
-
-2.1.2
-
-Unterstützung vor dem Inkrafttreten
-des Liechtensteinischen Nummerierungsplanes
-gemäss ITU-T Empfehlung E.164
-
-Liechtenstein wird bis zum 5. April 1999 Teil des schweizerischen Nummerierungsraumes bleiben. Bis zu diesem Zeitpunkt und solange der Liechtensteinische Nummerierungsplan noch nicht in Kraft getreten ist, können Antragsteller für die Erteilung oder Inhaber einer liechtensteinischen Konzession, die eine Zuweisung von
-Nutzungsrechten auf Nummerierungskapazität des liechtensteinischen Nummerierungsraumes beantragen, beim liechtensteinischen Nummerierungsmanager einen
-entsprechenden Antrag stellen. Das Verfahren und die Zuständigkeiten gemäss Abschnitt 2.1.1 dieses Protokolls finden sinngemäss Anwendung.
-Antragsteller für die Erteilung oder Inhaber einer liechtensteinischen Konzession,
-die eine Zuweisung von Nutzungsrechten auf Nummerierungskapazitäten des
-schweizerischen Nummerierungsraumes beantragen, können beim liechtensteinischen Nummerierungsmanager einen entsprechenden Antrag stellen. Der liechtensteinische Nummerierungsmanager nimmt den Antrag entgegen, tritt mit dem
-BAKOM in Verbindung, um sicherzustellen, dass die beantragte Kapazität, sofern
-sie verfügbar ist und die Voraussetzungen für eine Zuweisung erfüllt sind, dem Antragsteller zugewiesen wird, und fertigt den Entscheid zuhanden des Antragstellers
-aus. Der liechtensteinische Nummerierungsmanager berücksichtigt in angemessener
-Weise die Natur des Antrages, die geplante Einführung des liechtensteinischen
-Nummerierungsplanes sowie die anstehenden Veränderungen des Schweizerischen
-Nummerierungsplanes. Das BAKOM sichert seinerseits zu, Anträge aus dem Fürstentum Liechtenstein nicht weniger begünstigend zu behandeln als vergleichbare
-Anträge, die in der Schweiz gestellt werden. Das BAKOM begründet die gänzliche
-oder teilweise Abweisung eines Antrages auf die selbe Art und Weise, wie wenn der
-Antrag in der Schweiz gestellt worden wäre.
-Die Gebühren für die Zuweisung von Nummerierungskapazität des schweizerischen
-Nummerierungsraumes durch den liechtensteinischen Nummerierungsmanager bestimmen sich nach den geltenden liechtensteinischen Vorschriften. Die dem
-BAKOM durch die Beratung und Unterstützung entstehenden Kosten werden von
-Liechtenstein nach Massgabe von Artikel 8 dieser Vereinbarung abgegolten.
-
-7
-
-0.784.195.141
+Das BAKOM stellt dem AK auf der Basis des im BAKOM geführten schweizerischen nationalen Frequenzzuweisungsplans (NaFZ) eine Liechtenstein-spezifische
+Fassung eines Frequenzzuweisungsplanes (FAP) inklusive der dazugehörenden
+Anlagen wie insbesondere die Schnittstellenanforderungen zur Verfügung.
+Das BAKOM führt die Liechtenstein-spezifischen Abweichungen im FAP periodisch auf Anweisung und in Konsultation mit dem AK nach.
+Die Einzelheiten der Zusammenarbeit im Sinne des ersten Absatzes werden zwischen den Verwaltungen, bei Bedarf mittels einer gesonderten Verwaltungsvereinbarung geregelt. Sie enthält insbesondere Einzelheiten über die Art und den Umfang
+der Unterstützung des BAKOM bei der Entwicklung des FAP sowie die Prozesse für
+den Unterhalt des FAP durch das BAKOM.
 
 2.2
 
-Fernmeldeverkehr
+Frequenzregister – Zuteilung und Verteilung von
+Frequenzen (Frequency Assignment resp. Allotment)
 
-Nummerierungs- oder Adressierungskapazitäten
-ausserhalb der Nummerierungspläne nach Massgabe der
-ITU-T Empfehlung E.164
+Die individuelle Frequenzzuteilung und Frequenzverteilung erfolgen durch das AK,
+bei Bedarf nach Vorprüfung der Anträge durch das BAKOM. Sie erfolgen in Übereinstimmung mit dem liechtensteinischen Frequenzzuweisungsplan, den liechtensteinischen Gesetzen und Verordnungen sowie internationalen Vereinbarungen.
+Das AK erstellt mit der Unterstützung des BAKOM ein liechtensteinisches
+Frequenzregister, das alle Liechtenstein-spezifischen Angaben in Bezug auf die
+individuelle Zuteilung von Frequenzen sowie von einzelnen oder mehreren Frequenzbändern in Liechtenstein enthält.
 
-Telekommunikationsdienste, die Nummerierungs- oder Adressierungskapazitäten
-ausserhalb des Geltungsbereiches der ITU-T Empfehlung E.164 beanspruchen, werden nach Massgabe von Artikel 41 des Telekommunikationsgesetzes vom 20. Juni
-1996, LGBl. 1996 Nr. 132, in den Liechtensteinischen Nummerierungsplan eingeschlossen oder von seinem Geltungsbereich ausgeschlossen. Werden die betreffenden Nummerierungs- oder Adressierungskapazitäten vom Geltungsbereich des
-Liechtensteinischen Nummerierungsplanes ausgeschlossen, bleiben sie ein Bestandteil des schweizerischen Nummerierungsraumes bis zu dem Zeitpunkt, an dem
-sie in den Liechtensteinischen Nummerierungsplan eingeschlossen werden. Wird
-schweizerischer Nummerierungsraum durch liechtensteinischen ersetzt, so fällt jener
-nach einer angemessenen Übergangsfrist an das BAKOM zurück, sofern zwischen
-den Parteien dieser Vereinbarung nichts Abweichendes vereinbart wird.
-Nummerierungs- oder Adressierungskapazitäten, die auf diese Weise einen Bestandteil des schweizerischen Nummerierungsraumes bilden, werden bei der Zuweisung
-an einen Antragsteller in Liechtenstein als liechtensteinbezogen gekennzeichnet.
-Eine solche Zuweisung von Kapazitäten im schweizerischen Nummerierungsplan
-erfolgt nach den im Managementplan gemäss Abschnitt 2.3 festgelegten Verfahren
-und Modalitäten. Bestimmte Nummerierungs- oder Adressierungskapazitäten im
-schweizerischen Nummerierungsraum können zur ausschliesslichen Verwendung in
-Liechtenstein vorbehalten werden. Vorbehalten bleiben Liechtenstein durch internationale Organisationen zugeteilte Ressourcen, die durch das BAKOM im Auftrag
-und im Namen des Fürstentums Liechtenstein verwaltet werden. Zu Planungs-,
-Evolutions- und internen Verwaltungszwecken verbleiben alle vorstehenden Kategorien von Nummerierungs- und Adressierungskapazitäten in der Verantwortung
-des BAKOM.
-Eine Liste der Dienste, die zum Zeitpunkt des Inkrafttretens dieser Vereinbarung
-vom Liechtensteinischen Nummerierungsplan ausgeschlossen sind, wird Bestandteil
-des Managementplans sein. Der Anhang bildet einen Bestandteil des Managementplanes gemäss Abschnitt 2.3 dieses Protokolls. Der liechtensteinische Nummerierungsmanager teilt dem BAKOM jede Anpassung dieser Liste spätestens sechs Monate vor dem Zeitpunkt der Durchführung der Anpassung mit. Der liechtensteinische
-Nummerierungsmanager und das BAKOM konsultieren sich in einem solchen Fall
-über Massnahmen zur Erleichterung der Umstellung und nehmen die erforderlichen
-Anpassungen an dem in Abschnitt 2.3 beschriebenen Managementplan vor.
-Werden Nummerierungs- oder Adressierungskapazitäten gemäss dem vorstehenden
-Absatz in den Liechtensteinischen Nummerierungsplan eingeschlossen, findet das
-Verfahren gemäss Abschnitt 2.1 dieses Protokolls auf eine Zuweisung dieser Kapazitäten sinngemäss Anwendung.
-In den Fällen, in denen Nummerierungs- oder Adressierungskapazitäten vom Geltungsbereich des Liechtensteinischen Nummerierungsplanes ausgeschlossen werden,
-insbesondere in den Fällen von Telex- und Datendiensten, können Antragsteller für
-die Erteilung oder Inhaber einer liechtensteinischen Konzession, die eine Zuweisung
-8
-
-Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
-
-0.784.195.141
-
-der betreffenden Kapazität beantragen, beim liechtensteinischen Nummerierungsmanager einen entsprechenden Antrag stellen. Beide Parteien dieser Vereinbarung
-nehmen in diesem Zusammenhang zur Kenntnis, dass die Verwaltung des schweizerischen Telex-Nummerierungsplanes, gestützt auf Artikel 28 Absatz 2 des Fernmeldegesetzes (FMG) vom 30. April 19972 und Artikel 13, 14 und 15 der Verordnung
-über die Adressierungselemente im Fernmeldebereich (AEFV) vom 6. Oktober
-19973, vom BAKOM an die Swisscom AG delegiert worden ist.
-Der liechtensteinische Nummerierungsmanager nimmt den Antrag entgegen, tritt mit
-dem BAKOM in Verbindung, um sicherzustellen, dass die beantragte Kapazität,
-sofern sie verfügbar ist und die Voraussetzungen für eine Zuweisung erfüllt
-sind, dem Antragsteller zugewiesen wird, und fertigt den Entscheid zuhanden des
-Antragstellers aus. Der liechtensteinische Nummerierungsmanager berücksichtigt
-dabei gegebenenfalls die geplante Aufnahme des in Frage stehenden Dienstes in
-den Liechtensteinischen Nummerierungsplan sowie anstehende Änderungen des
-Schweizerischen Nummerierungsplanes. Das BAKOM sichert seinerseits zu, Anträge aus dem Fürstentum Liechtenstein nicht weniger begünstigend zu behandeln
-als vergleichbare Anträge, die in der Schweiz gestellt werden. Das BAKOM begründet die gänzliche oder teilweise Abweisung eines Antrages auf die selbe Art
-und Weise, wie wenn der Antrag in der Schweiz gestellt worden wäre.
-Die Gebühren für die Zuweisung von Nummerierungs- oder Adressierungskapazität
-durch den liechtensteinischen Nummerierungsmanager, die aufgrund des Ausschlusses vom liechtensteinischen Nummerierungsplan Bestandteil des schweizerischen
-Nummerierungsraumes geblieben sind, bestimmen sich nach den geltenden liechtensteinischen Vorschriften. Die dem BAKOM durch die Beratung und Mitwirkung
-entstehenden Kosten werden von Liechtenstein nach Massgabe von Artikel 8 dieser
-Vereinbarung abgegolten.
-In Fällen, in denen das BAKOM feststellt, dass die Berücksichtigung von Anträgen
-liechtensteinischer Konzessionsinhaber eine signifikante Knappheit an Ressourcen
-für schweizerische Benützer von Kapazitäten unter ihrem Nummerierungsplan zur
-Folge hat, konsultiert das BAKOM den liechtensteinischen Nummerierungsmanager
-in Bezug auf die zu treffenden Massnahmen. Solche Massnahmen können insbesondere in einem Gesuch der zuständigen liechtensteinischen Behörden um Zuweisung
-neuer Nummerierungsressourcen durch eine internationale Organisation bestehen,
-sofern solche Ressourcen auf diesem Wege zugewiesen werden. Diese neuen Ressourcen werden in Übereinstimmung mit den Bestimmungen dieses Abschnitts und
-mit anderen, zu diesem Zwecke vereinbarten und in den Managementplan aufgenommenen Verfahren durch das BAKOM verwaltet.
-
-2
 3
 
-SR 784.10
-SR 784.104
+Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am
+18. Jan. 2010 (AS 2010 4077).
 
-9
+7
 
 0.784.195.141
 
@@ -456,68 +371,162 @@ SR 784.104
 
 Fernmeldeverkehr
 
-Organisation der Zusammenarbeit
+Frequenzkoordinations- und Notifikationsverfahren
 
-Das BAKOM handelt in Angelegenheiten im Geltungsbereich dieses Protokolls
-durch seine für Nummerierungsangelegenheiten zuständigen Personen. Das Fürstentum Liechtenstein handelt durch den liechtensteinischen Nummerierungsmanager. Abweichende Bestimmungen des gemeinsam beschlossenen Managementplans
-bleiben vorbehalten.
-Das BAKOM und der liechtensteinische Nummerierungsmanager beschliessen gemeinsam einen Managementplan, der das Verfahren und andere Modalitäten regelt,
-die bei der Durchführung dieses Protokolls zu berücksichtigen sind. Die erste Fassung dieses Managementplanes enthält die Einzelheiten der Vorkehrungen zur
-Überführung der Verantwortlichkeiten vom BAKOM auf den liechtensteinischen
-Nummerierungsmanager, unter Einschluss der Bereitstellung der liechtensteinbezogenen Daten aus der Adressierungsdatenbank des BAKOM, die als Grundlage für
-die liechtensteinische Nummerierungsdatenbank dienen.
-Die im Managementplan geregelten Verfahren geben insbesondere Auskunft über
-die prozeduralen Schritte der Zusammenarbeit auf jeder Seite, auf beiden Seiten gemeinsam oder parallel zueinander bei der Prüfung von Anträgen, die sich auf die
-Benützung liechtensteinbezogener Nummerierungs- und Adressierungskapazitäten,
-die Verarbeitung, die Aktualisierung sowie den Zugriff auf Daten und Einträge, die
-den Liechtensteinischen Nummerierungsplan betreffen, und, im Einklang mit den
-Datenschutz- und Sicherheitsbestimmungen des BAKOM, auf die Bereitstellung
-von Daten aus der Adressierungsdatenbank des BAKOM in Bezug auf die Durchführung von Abschnitt 2.2 dieses Protokolls beziehen. Die Verfahren sind mit zeitlichen Vorgaben für den Abschluss der betreffenden Verfahrensschritte zu versehen.
-Das BAKOM und die zuständigen liechtensteinischen Behörden sichern sich beim
-Zugriff auf und bei der Verarbeitung von Daten der jeweils anderen Partei, die zur
-Durchführung dieses Protokolls erforderlich sind, im Einklang mit den anwendbaren
-Datenschutz- und Sicherheitsbestimmungen, Gegenseitigkeit zu.
+Das AK kann das BAKOM gemäss vorhergehender Absprache und Instruktion
+(Bestimmung von Art und Umfang der Kompetenzen) bei Koordinations- und
+Notifikationsverfahren mit der Vertretung der liechtensteinischen Interessen beauftragen. Über die abgeschlossenen Verfahren ist Bericht zu erstatten.
+In Fällen von Interessenskonflikten zwischen dem Fürstentum Liechtenstein und der
+Schweiz oder ausserordentlich hohem Aufwand erfolgt eine rechtzeitige Konsultation zwischen dem BAKOM und dem AK, um im gegenseitigen Einvernehmen eine
+Lösung zu erzielen.
 
 2.4
 
-Unterstützung in streitigen Angelegenheiten
+Register über bestehende Anlagen
 
-Das BAKOM leistet den zuständigen liechtensteinischen Behörden Beratung und
-Unterstützung in Fällen, in denen ein Antrag auf Zuweisung von Nummerierungskapazität durch einen Antragsteller für die Erteilung oder Inhaber einer liechtensteinischen Konzession ganz oder teilweise abgewiesen worden ist. Diese Unterstützung
-kann insbesondere betreffen:
+Das AK führt ein Register über die liechtensteinischen Funkanlagen insbesondere für
+die Bereiche Mobilfunkdienste (GSM/UMTS) sowie den Rundfunk (UKW, DAB, TV,
+DVB). Die Veröffentlichung erfolgt gemäss den liechtensteinischen Rechtsgrundlagen.
 
-10
+2.5
 
-–
+Radio Monitoring
 
-die Begutachtung zusätzlicher Informationen, die vom Antragsteller beigebracht werden;
+Auf Antrag des AK führt das BAKOM im liechtensteinischen Frequenzraum zu
+Planungszwecken sowie der störungsfreien Frequenznutzung (Qualitätsanalysen und
+Störungslokalisierung) Messungen durch.
+Die Parteien können in einer Vereinbarung, die keiner besonderen Form bedarf,
+insbesondere den Umfang und den Zeitpunkt der Messungen sowie die Modalitäten
+der Berichterstattung regeln.
+Sind Messungen im Fürstentum Liechtenstein vor Ort notwendig, werden die
+BAKOM-Mitarbeitenden gemäss Absprache mit dem AK von Behördenvertretern
+des Fürstentums Liechtenstein begleitet.
 
-–
+2.6
 
-die Behandlung von Anträgen in Bezug auf eine Übermittlung zusätzlicher
-Informationen;
+Vertretung in internationalen Funkgremien
 
-–
+Nach Absprache mit dem AK vertritt und unterstützt das BAKOM das Fürstentum
+Liechtenstein in internationalen Gremien, die der Funkplanung dienen (Artikel 6 der
+Vereinbarung). Dies sind insbesondere Gruppen der ITU (Sektor Radiocom), frequenzspezifische Subcommittees der CEPT (Electronic Communications Committee
+– ECC) sowie das unabhängige Büro der CEPT in Kopenhagen (ECO).
+Die Einzelheiten der Zusammenarbeit im Sinne des ersten Absatzes werden zwischen den Verwaltungen in einer gesonderten Vereinbarung geregelt, die keiner
+besonderen Form bedarf. Sie enthält insbesondere eine Liste der Gremien, in welchen das BAKOM das Fürstentum Liechtenstein dauernd vertritt.
+Wo Vollmachten notwendig sind, werden diese durch das AK besorgt bzw. ausgestellt.
 
-Fälle von Beschwerden gegen eine Entscheidung oder Verfügung der zuständigen liechtensteinischen Behörden;
+8
 
 Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
 
-–
+0.784.195.141
+
+Protokoll III4
+über die Zusammenarbeit im Bereich von bestimmten
+Nutzungsrechten an Frequenzen für Funkanlagen
+1
+
+Grundsatz
+
+Im Rahmen der geltenden liechtensteinischen Gesetze und Verordnungen regelt das
+Fürstentum Liechtenstein die Einräumung und Verwaltung der diesem Protokoll
+gemäss Punkt 2 unterstehenden Nutzungsrechte an Frequenzen für Funkanlagen
+selbständig. Die Regelung dieser Nutzungsrechte an Frequenzen für Funkanlagen
+kann im Fürstentum Liechtenstein unter Berücksichtigung der geltenden schweizerischen Gesetze und Verordnungen erfolgen.
+
+2
+
+Geltungsbereich dieses Protokolls
+
+Die Zusammenarbeit bezieht sich auf bestimmte Nutzungsrechte an Frequenzen für
+Funkanlagen, die nicht dem Erbringen von Diensten der elektronischen Kommunikation an Dritte dienen (Nutzungsrechte an Frequenzen für Funkanlagen ohne
+Erbringen von Diensten der elektronischen Kommunikation). Im Zeitpunkt seines
+Inkrafttretens gilt dieses Protokoll für diejenigen Nutzungsrechte an Frequenzen für
+Funkanlagen, welche eine individuelle Frequenzzuteilung verlangen.
 
 3
 
+Inhalt und Form der Zusammenarbeit
+
+Zur Durchführung dieses Protokolls erfolgt eine Zusammenarbeit zwischen dem
+Amt für Kommunikation (AK) und dem BAKOM, insbesondere unter Verwendung
+der für die Behandlung von Frequenzzuteilungsanträgen im BAKOM eingesetzten
+betrieblichen Einrichtungen.
+Das BAKOM übernimmt die technische und administrative Behandlung liechtensteinischer Anträge auf Einräumung von Nutzungsrechten an Frequenzen für Funkanlagen im Rahmen dieses Protokolls nach Massgabe der in Punkt 1 bezeichneten
+Bestimmungen in gleicher Weise wie bei schweizerischen Frequenzzuteilungsanträgen. Allfällige Vorgaben der zuständigen liechtensteinischen Behörden werden in
+gegenseitigem Einvernehmen berücksichtigt.
+Die Einräumung und Verwaltung der Nutzungsrechte an Frequenzen für Funkanlagen im Rahmen dieses Protokolls sowie die Erhebung von Gebühren erfolgen durch
+das AK nach Massgabe der geltenden liechtensteinischen Gesetze und Verordnungen.
+
+4
+
+Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am
+18. Jan. 2010 (AS 2010 4077).
+
+9
+
 0.784.195.141
 
-Schlichtungsverfahren nach Massgabe des Telekommunikationsgesetzes
-vom 20. Juni 1996, LGBl. 1996 Nr. 132.
+4
 
-Koordination der Nummerierungspläne
+Fernmeldeverkehr
 
-Das BAKOM und die zuständigen liechtensteinischen Behörden sind bestrebt, nach
-bestem Wissen und Gewissen sowie unter Beachtung ihrer jeweiligen Zuständigkeiten nach Möglichkeiten für die Erleichterung des grenzüberschreitenden Verkehrs zwischen beiden Staaten und in beiden Richtungen zu suchen.
-Die beiden Parteien sichern sich darüber hinaus zu, bei der Ergreifung koordinierter
-Massnahmen zur Vereinfachung des Wahlvorganges für die Benützer von Telekommunikation und bei der Erleichterung des Zugangs zu Nummerierungskapazitäten durch Erbringer von Telekommunikationsdiensten zusammenzuarbeiten.
+Kontrolle der Ausübung von Nutzungsrechten
+an Frequenzen für Funkanlagen (Marktaufsicht)
+
+Die Voraussetzungen und das Verfahren der Kontrolle der Ausübung der diesem
+Protokoll unterstehenden Nutzungsrechte an Frequenzen für Funkanlagen richten
+sich nach Protokoll V über die Marktaufsicht.
+
+10
+
+Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
+
+0.784.195.141
+
+Protokoll IV5
+über die Zusammenarbeit im Bereich
+der Kommunikationsanlagen
+1
+
+Grundsätze der Zusammenarbeit
+
+Dieses Protokoll regelt die Zusammenarbeit zwischen dem Fürstentum Liechtenstein
+und der Schweiz in Bezug auf das Inverkehrbringen sowie das Erstellen und den
+Betrieb von Kommunikationsanlagen im Fürstentum Liechtenstein.
+Die Zusammenarbeit in diesem Bereich erfolgt unter Berücksichtigung der Tatsache,
+dass das Fürstentum Liechtenstein gleichzeitig Teil des schweizerischen Zollgebietes und des Europäischen Wirtschaftsraumes (EWR) ist und Zollvertragsrecht und
+EWR-Recht nebeneinander Anwendung finden («parallele Verkehrsfähigkeit der
+Waren»).
+Weichen Zollvertragsrecht und EWR-Recht voneinander ab, gilt die Kollisionsnorm
+von Artikel 3 der Vereinbarung vom 2. November 19946 zum Zollvertrag. In solchen Fällen streben die Vollzugsbehörden möglichst einfache Verfahren an.
+Die Zusammenarbeit bezieht sich auf Kommunikationsanlagen im Sinne von Artikel 3 Absatz 1 Ziffer 35 des Kommunikationsgesetzes (KomG) vom 17. März 2006,
+LGBl. 2006 Nr. 91.
+
+2
+2.1
+
+Inhalt und Bereiche der Zusammenarbeit
+Inverkehrbringen von Kommunikationsanlagen
+
+Die Parteien stellen fest, dass das Zollvertragsrecht betreffend das Inverkehrbringen
+von Kommunikationsanlagen im Zeitpunkt des Inkrafttretens dieser Vereinbarung
+mit dem EWR-Recht, insbesondere mit der Richtlinie 99/5/EG, im Wesentlichen
+übereinstimmt.
+In Übereinstimmung mit dem EWR-Recht und dem Kommunikationsgesetz
+(KomG) sowie dem Zollvertragsrecht ist die Liechtensteinische Regierung für die
+Regelung des Inverkehrbringens von Kommunikationsanlagen im Fürstentum Liechtenstein zuständig. Um seinen Rechten und Pflichten unter dem EWR-Recht Rechnung
+zu tragen, hat das Fürstentum Liechtenstein eine Regelung in Kraft gesetzt, auf deren
+Grundlage alle Kommunikationsanlagen verkehrsfähig sind, die in einem anderen
+EWR-Mitgliedstaat oder in einem Drittstaat in Übereinstimmung mit dem EWR-Recht
+– insbesondere auf der Grundlage eines Mutual Recognition Agreement (MRA) – in
+Verkehr gebracht worden sind. Ebenso sind im Fürstentum Liechtenstein alle Kommunikationsanlagen verkehrsfähig, die in Übereinstimmung mit dem Zollvertragsrecht
+in Verkehr gebracht worden sind.
+5
+6
+
+Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am
+18. Jan. 2010 (AS 2010 4077).
+SR 0.631.112.514.6
 
 11
 
@@ -525,218 +534,17 @@ Massnahmen zur Vereinfachung des Wahlvorganges für die Benützer von Telekommun
 
 Fernmeldeverkehr
 
-Protokoll II
-über die Zusammenarbeit im Bereich der Frequenzverwaltung
-1
-
-Grundsatz für die Zusammenarbeit
-
-Liechtenstein verwaltet hoheitlich die Nutzung des Frequenzspektrums (unter Einschluss von Radio und Fernsehen sowie der Nutzungsrechte an und der Orbitalpositionen von Satelliten) in Übereinstimmung mit den liechtensteinischen Gesetzen und
-Verordnungen und internationalen Vereinbarungen. Nach Massgabe dieses Protokolls leistet das BAKOM administrative und technische Unterstützung sowie Beratung beim Aufbau und Vollzug der liechtensteinischen Frequenzverwaltung.
-
-2
-
-Organisationseinheit «Frequenzmanagement
-Liechtenstein»
-
-Zur Durchführung dieses Protokolls und der Zusammenarbeit zwischen den zuständigen liechtensteinischen Behörden und dem BAKOM wird die liechtensteinische
-Regierung die Organisationseinheit «Frequenzmanagement Liechtenstein» (FML)
-errichten. Die FML wird ihre Tätigkeit im BAKOM in Übereinstimmung mit den
-Bestimmungen dieses Protokolls ausüben. Die FML ist organisatorisch und fachlich
-in der Abteilung Frequenzmanagement des BAKOM integriert.
-Die FML untersteht der ausschliesslichen Weisungsbefugnis der zuständigen liechtensteinischen Behörden. Die FML ist alleine gegenüber der liechtensteinischen
-Regierung verantwortlich. Gegenüber dem BAKOM ist alleine die liechtensteinische
-Regierung für die FML verantwortlich. Das BAKOM macht die zuständigen liechtensteinischen Behörden und die FML auf die Folgen von Weisungen aufmerksam.
-Neben ihrer Hauptaufgabe im Frequenzmanagement bildet die FML die Schnittstelle
-zwischen den zuständigen liechtensteinischen Behörden und den zuständigen Stellen im BAKOM in den von diesem Protokoll erfassten Tätigkeitsgebieten.
-Die liechtensteinische Regierung und das BAKOM vereinbaren die Anstellungsmodalitäten sowie das Anstellungsverhältnis der FML. Die Anstellungsmodalitäten
-beinhalten insbesondere Art und Umfang der Beratung und Unterstützung des
-BAKOM im Zuge der Anstellung. Die organisatorische Eingliederung und die
-Tätigkeiten der FML werden von der liechtensteinischen Regierung nach Konsultation des BAKOM in einem Pflichtenheft über die Organisationseinheit «Frequenzmanagement Liechtenstein» geregelt.
-
-12
-
-Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
-
-3
-3.1
-
-0.784.195.141
-
-Frequenzverwaltung
-Frequenzzuweisungsplan (Frequency Allocations Plan)
-
-Die FML erstellt mit Unterstützung durch das BAKOM und in Übereinstimmung
-mit den Bestimmungen der Artikel 38–40 TelG sowie den Vorgaben der zuständigen liechtensteinischen Behörden einen liechtensteinischen Frequenzzuweisungsplan, der die politischen Vorgaben der zuständigen liechtensteinischen Behörden
-widerspiegeln und liechtensteinspezifische Angaben enthalten wird.
-
-3.2
-
-Frequenzregister
-
-Die FML erstellt mit Unterstützung des BAKOM ein liechtensteinisches Frequenzregister, das alle liechtensteinspezifischen Angaben in Bezug auf die individuelle
-Zuteilung von Frequenzen, von einzelnen oder mehreren Frequenzbändern in
-Liechtenstein enthalten wird.
-
-3.3
-
-Individuelle Zuteilung von Frequenzen
-(Frequency Assignment)
-
-Die Frequenzzuteilung erfolgt durch die zuständigen liechtensteinischen Behörden
-nach allfälliger Prüfung der Frequenzgesuche durch die FML, mit Unterstützung des
-BAKOM und in Übereinstimmung mit dem Frequenzzuweisungsplan und den politischen Vorgaben der zuständigen liechtensteinischen Behörden.
-
-3.4
-
-Frequenzkoordinations- und Notifikationsverfahren
-
-Im Rahmen der Frequenzkoordination vertritt die FML die Interessen Liechtensteins.
-Bei Koordinations- und Notifikationsverfahren kann die FML das BAKOM gemäss
-vorhergehender Absprache und Instruktion (Bestimmung von Art und Umfang der
-Kompetenzen) mit der Vertretung der liechtensteinischen Interessen beauftragen.
-Über die abgeschlossenen Verfahren ist Bericht zu erstatten.
-In Fällen von Interessenskonflikten oder ausserordentlichem Aufwand erfolgt eine
-gegenseitige Konsultation zwischen dem BAKOM und den zuständigen liechtensteinischen Behörden, um im gegenseitigen Einvernehmen eine Lösung zu erreichen.
-
-13
-
-0.784.195.141
-
-3.5
-
-Fernmeldeverkehr
-
-Frequenzmonitoring
-
-Auf Antrag der zuständigen liechtensteinischen Behörden überwacht und kontrolliert das BAKOM das Frequenzspektrum zu Planungszwecken und im Rahmen der
-Aufsicht über die Frequenznutzung in Bezug auf erteilte Konzessionen, Qualitätsmängel und Störungen.
-Die Parteien regeln in einer Vereinbarung insbesondere den Umfang und Zeitpunkt
-der Kontrollen sowie die Modalitäten der Berichterstattung.
-
-14
-
-Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
-
-0.784.195.141
-
-Protokoll III
-über die Zusammenarbeit im Bereich bestimmter
-Funkkonzessionen
-1
-
-Grundsatz
-
-Im Rahmen der geltenden liechtensteinischen Gesetze und Verordnungen regelt das
-Fürstentum Liechtenstein die Erteilung und Verwaltung der diesem Protokoll gemäss Punkt 2 unterstehenden Funkkonzessionen selbständig. Die Regelung dieser
-Funkkonzessionen erfolgt im Fürstentum Liechtenstein unter Berücksichtigung der
-geltenden schweizerischen Gesetze und Verordnungen.
-
-2
-
-Geltungsbereich dieses Protokolls
-
-Die Zusammenarbeit bezieht sich auf bestimmte Funkkonzessionen, die nicht dem
-Erbringen von Telekommunikationsdiensten an Dritte dienen (Funkkonzessionen
-ohne Erbringen von Fernmeldediensten). Im Zeitpunkt seines Inkrafttretens gilt dieses Protokoll insbesondere in den Bereichen Betriebsfunkkonzessionen, Amateurfunkkonzessionen, Funkversuchskonzessionen, Funkkonzessionen für Vorführungen
-sowie Jedermannsfunkkonzessionen.
-
-3
-
-Inhalt und Form der Zusammenarbeit
-
-Zur Durchführung dieses Protokolls erfolgt eine Zusammenarbeit zwischen den zuständigen liechtensteinischen Behörden und dem BAKOM, insbesondere unter
-Verwendung der für die Behandlung von Konzessionsanträgen im BAKOM eingesetzten betrieblichen Einrichtungen.
-Das BAKOM übernimmt die technische und administrative Behandlung liechtensteinischer Konzessionsanträge im Rahmen dieses Protokolls nach Massgabe der in
-Punkt 1 bezeichneten Bestimmungen in gleicher Weise wie bei schweizerischen
-Konzessionsanträgen. Allfällige Vorgaben der zuständigen liechtensteinischen Behörden werden in gegenseitigem Einvernehmen berücksichtigt. Die Behandlung von
-Konzessionsanträgen beinhaltet die Beteiligung am Konzessionsverfahren in Form
-einer Vorbereitung der Bestimmungen der betreffenden Funkkonzessionen im Auftrag und im Namen der zuständigen liechtensteinischen Behörden.
-Die Erteilung und Verwaltung der Funkkonzessionen im Rahmen dieses Protokolls
-sowie die Erhebung von Kosten und Gebühren erfolgen durch die zuständigen
-liechtensteinischen Behörden nach Massgabe der geltenden liechtensteinischen Gesetze und Verordnungen.
-
-15
-
-0.784.195.141
-
-4
-
-Fernmeldeverkehr
-
-Nachträgliche Kontrolle der Ausübung von
-Funkkonzessionen (Marktaufsicht)
-
-Die Voraussetzungen und das Verfahren der nachträglichen Kontrolle der Ausübung
-der diesem Protokoll gemäss Punkt 2 unterstehenden Funkkonzessionen richten sich
-nach Protokoll V über die Marktaufsicht.
-
-16
-
-Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
-
-0.784.195.141
-
-Protokoll IV
-über die Zusammenarbeit
-im Bereich der Telekommunikationsanlagen
-1
-
-Grundsätze der Zusammenarbeit
-
-Dieses Protokoll regelt die Zusammenarbeit zwischen dem Fürstentum Liechtenstein
-und der Schweiz in Bezug auf das Inverkehrbringen sowie das Erstellen und den
-Betrieb von Telekommunikationsanlagen im Fürstentum Liechtenstein.
-Die Zusammenarbeit in diesem Bereich erfolgt unter Berücksichtigung der Tatsache,
-dass das Fürstentum Liechtenstein gleichzeitig Teil des schweizerischen Zollgebietes und des Europäischen Wirtschaftsraumes (EWR) ist und Zollvertragsrecht und
-EWR-Recht nebeneinander Anwendung finden («parallele Verkehrsfähigkeit der
-Waren»).
-Weichen Zollvertragsrecht und EWR-Recht voneinander ab, gilt die Kollisionsnorm
-von Artikel 3 der Vereinbarung vom 2. November 19944 zum Zollvertrag5. In solchen Fällen streben die Vollzugsbehörden möglichst einfache Verfahren an.
-Die Zusammenarbeit bezieht sich auf Telekommunikationsanlagen im Sinne von
-Artikel 5 Absatz 1 Buchstabe f des Telekommunikationsgesetzes (TelG) vom
-20. Juni 1996, LGBl. 1996 Nr. 132.
-
-2
-2.1
-
-Inhalt und Bereiche der Zusammenarbeit
-Inverkehrbringen von Telekommunikationsanlagen
-
-Die Parteien stellen fest, dass das Zollvertragsrecht betreffend das Inverkehrbringen
-von Telekommunikationsanlagen im Zeitpunkt des Inkrafttretens dieser Vereinbarung mit dem EWR-Recht, insbesondere mit der Richtlinie 98/13/EG, im Wesentlichen übereinstimmt.
-In Übereinstimmung mit dem EWR-Recht und dem Telekommunikationsgesetz
-(TelG) sowie dem Zollvertragsrecht ist die liechtensteinische Regierung für die Regelung des Inverkehrbringens von Telekommunikationsanlagen im Fürstentum
-Liechtenstein zuständig. Im Rahmen dieser Zuständigkeit strebt die liechtensteinische Regierung die Errichtung eines administrativen Systems für die Konformitätsbewertung von Telekommunikationsanlagen an. Um seinen Rechten und Pflichten
-unter dem EWR-Recht Rechnung zu tragen, wird im Fürstentum Liechtenstein eine
-Regelung in Kraft gesetzt, auf deren Grundlage alle Telekommunikationsanlagen
-verkehrsfähig sind, die in einem anderen EWR-Mitgliedstaat oder in einem
-Drittstaat in Übereinstimmung mit dem EWR-Recht – insbesondere auf der Grundlage eines Mutual Recognition Agreement (MRA) – in Verkehr gebracht worden
-sind. Ebenso sind im Fürstentum Liechtenstein alle Telekommunikationsanlagen
-4
-5
-
-SR 0.631.112.514.6
-SR 0.631.112.514
-
-17
-
-0.784.195.141
-
-Fernmeldeverkehr
-
-verkehrsfähig, die in Übereinstimmung mit dem Zollvertragsrecht in Verkehr gebracht worden sind.
-Zur Durchführung dieses Protokolls berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden bei der Errichtung des Systems für die Konformitätsbewertung von Telekommunikationsanlagen sowie in Fragen betreffend das
-Inverkehrbringen von Telekommunikationsanlagen im Fürstentum Liechtenstein.
-Diese Beratung und Unterstützung erstreckt sich auf die Behandlung von Anfragen
-aller Art, insbesondere auf Fragen in Bezug auf:
+Zur Durchführung dieses Protokolls berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden bei der Errichtung des Systems für die Konformitätsbewertung von Kommunikationsanlagen sowie in Fragen betreffend das Inverkehrbringen von Kommunikationsanlagen im Fürstentum Liechtenstein. Diese
+Beratung und Unterstützung erstreckt sich auf die Behandlung von Anfragen aller
+Art, insbesondere auf Fragen in Bezug auf:
 a)
 
-die Konformität von Telekommunikationsanlagen;
+die Konformität von Kommunikationsanlagen;
 
 b)
 
-die Voraussetzungen und das Verfahren im Rahmen der Bewertung und Bestätigung der Konformität;
+die Voraussetzungen und das Verfahren im Rahmen der Bewertung und
+Bestätigung der Konformität;
 
 c)
 
@@ -748,43 +556,103 @@ die technischen Normen und Vorschriften;
 
 e)
 
-die Anerkennung ausländischer Fachorganisationen als Benannte Stelle.
+die Anerkennung ausländischer Fachorganisationen als benannte Stelle.
 
-Die Beratung und Unterstützung des BAKOM erfolgt auf harmonisierten europäischen Normen, sofern diese zur Verfügung stehen, in allen anderen Fällen auf der
-Grundlage der schweizerischen technischen Vorschriften und, gegebenenfalls, Normen.
+Die Beratung und Unterstützung des BAKOM erfolgt auf der Grundlage von harmonisierten europäischen Normen, sofern diese zur Verfügung stehen, in allen
+anderen Fällen auf der Grundlage der schweizerischen technischen Vorschriften
+und, gegebenenfalls, Normen.
 
 2.2
 
-Erstellen und Betrieb von Telekommunikationsanlagen
+Inverkehrbringen von Kommunikationsanlagen
+in nicht harmonisierten Frequenzbändern – Meldung
+gemäss Artikel 6 Absatz 4 der R&TTE-Richtlinie
 
-Die Zusammenarbeit gemäss diesem Protokoll erstreckt sich auf die Beratung und
-Unterstützung der zuständigen liechtensteinischen Behörden durch das BAKOM in
-Bezug auf das Erstellen und den Betrieb von Telekommunikationsanlagen im Fürstentum Liechtenstein.
-
-2.3
-
-Nachträgliche Kontrolle von Telekommunikationsanlagen
-(Marktaufsicht)
-
-Die Voraussetzungen und das Verfahren der nachträglichen Kontrolle von im Fürstentum Liechtenstein in Verkehr gebrachten, erstellten und betriebenen Telekommunikationsanlagen richten sich nach Protokoll V über die Marktaufsicht.
-
-18
+Die im Fürstentum Liechtenstein als Teil des Acquis Communautaire in Geltung
+stehende Richtlinie 99/5/EG über Funkanlagen und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer Konformität (R&TTE) wurde in
+der Schweiz ebenfalls materiell nachvollzogen. Die entsprechenden schweizerischen
+Verordnungen sind Teil des Zollvertragsrechts und stehen in Liechtenstein auf
+Grund von Artikel 4 des Zollvertrages in Kraft.
+Zur Sicherstellung einer effizienten Nutzung des Frequenzspektrums und zur Vermeidung von Störungen sind gemäss Artikel 6 Absatz 4 der R&TTE-Richtlinie
+Funkanlagen, die die grundlegenden Anforderungen einhalten, aber in nicht harmonisierten Frequenzbändern betrieben werden, vor Inverkehrbringen der Anlage der
+zuständigen Frequenzverwaltungsbehörde zu melden.
+Unbeschadet der Bestimmungen des Abschnittes 2.1 dieses Protokolls nimmt das
+BAKOM Meldungen gemäss Artikel 6 Absatz 4 der R&TTE-Richtlinie auch für
+Liechtenstein entgegen und beurteilt, ob sie den schweizerischen Anforderungen –
+die qua Zollvertrag ebenfalls in Liechtenstein in Geltung stehen – entsprechen. Die
+Beantwortung einer Meldung durch das BAKOM schliesst diesfalls den expliziten
+Vermerk ein, dass diese ebenfalls für das Territorium des Fürstentums Liechtenstein
+gelte.
+Das AK weist Personen, die eine Anlage gemäss den Bestimmungen der R&TTERichtlinie in Liechtenstein in Verkehr bringen wollen, auf die vorstehenden Regelungen hin und veröffentlicht entsprechende Informationen hierzu. Zur Wahrung der
+Konsistenz und zur Vereinfachung der administrativen Abläufe kann das AK –
+12
 
 Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
 
 0.784.195.141
 
-Protokoll V
+gestützt auf die Bestimmungen des Zollvertrages – direkte Verweise auf die
+anwendbaren schweizerischen Anforderungen, wie insbesondere anwendbare
+gesetzliche Grundlagen und Schnittstellenspezifikationen, vornehmen.
+In Fällen, in denen eine Person eine Funkanlage nur auf dem Gebiet des Fürstentums
+Liechtenstein und nicht in der Schweiz in Verkehr bringen will, nimmt das Amt für
+Kommunikation entsprechende schriftliche Meldungen selbst entgegen. Das
+BAKOM prüft in diesen Fällen auf Antrag des AK die eingereichte Meldung und
+bereitet ein Antwortschreiben vor. Das BAKOM ist mit der Behandlung von Meldungen beauftragt, die über das europäische Portal OSN (One Stop Notification)
+erfolgen.
+Das BAKOM unterstützt das AK bei der Mitteilung von Schnittstellenspezifikationen gemäss Artikel 4 der R&TTE-Richtlinie an die EFTA-Überwachungsbehörde.
+Das AK prüft die Möglichkeiten, durch einen direkten Verweis auf die anwendbaren
+schweizerischen Spezifikationen der Meldepflicht zu genügen. Das BAKOM setzt
+das AK jedenfalls über die aktuellen Änderungen der Schnittstellenspezifikationen
+in Kenntnis.
+
+2.3
+
+Erstellen und Betrieb von Kommunikationsanlagen
+
+Die Zusammenarbeit gemäss diesem Protokoll erstreckt sich auf die Beratung und
+Unterstützung der zuständigen liechtensteinischen Behörden durch das BAKOM in
+Bezug auf das Erstellen und den Betrieb von Kommunikationsanlagen im Fürstentum Liechtenstein.
+
+2.4
+
+Nachträgliche Kontrolle von Kommunikationsanlagen
+(Marktaufsicht)
+
+Die Voraussetzungen und das Verfahren der nachträglichen Kontrolle von im Fürstentum Liechtenstein in Verkehr gebrachten, erstellten und betriebenen Kommunikationsanlagen richten sich nach Protokoll V über die Marktaufsicht.
+
+2.5
+
+Vertretung in internationalen Funkgremien
+
+Das BAKOM vertritt das Fürstentum Liechtenstein in internationalen Gremien im
+Bereich der Kommunikationsanlagen gemäss Artikel 6 der Vereinbarung und erstattet dem AK regelmässig Bericht. Dies betrifft insbesondere die TCAM.
+Die Einzelheiten der Zusammenarbeit im Sinne des ersten Absatzes werden zwischen den Verwaltungen in einer Vereinbarung geregelt, die keiner besonderen
+Form bedarf. Sie enthält insbesondere eine Liste der Gremien, in welchen das
+BAKOM das Fürstentum Liechtenstein dauernd vertritt. Wo Vollmachten notwendig
+sind, werden diese vom AK ausgestellt bzw. besorgt.
+
+13
+
+0.784.195.141
+
+Fernmeldeverkehr
+
+Protokoll V7
 über die Zusammenarbeit im Rahmen der Marktaufsicht
 1
 
 Grundsätze der Zusammenarbeit
 
-In den von den Protokollen II (Frequenzverwaltung), III (Bestimmte Funkkonzessionen) und IV (Telekommunikationsanlagen) geregelten Bereichen ist eine Zusammenarbeit im Rahmen der Marktaufsicht im Fürstentum Liechtenstein erforderlich. Diese Zusammenarbeit erfolgt in den von Protokoll III und IV erfassten Bereichen nach Massgabe der Bestimmungen dieses Protokolls. Die Einzelheiten der
-Zusammenarbeit im Bereich der Frequenzverwaltung richten sich nach Protokoll II.
+In den von den Protokollen II (Frequenzverwaltung), III (für bestimmte Nutzungsrechte an Frequenzen für Funkanlagen) und IV (Kommunikationsanlagen) geregelten Bereichen ist eine Zusammenarbeit im Rahmen der Marktaufsicht im Fürstentum
+Liechtenstein erforderlich. Diese Zusammenarbeit erfolgt in den von Protokoll III
+und IV erfassten Bereichen nach Massgabe der Bestimmungen dieses Protokolls.
+Die Einzelheiten der Zusammenarbeit im Bereich der Frequenzverwaltung richten
+sich nach Protokoll II.
 Unter «Marktaufsicht» im Sinne dieses Protokolls sind alle Massnahmen hoheitlicher oder nicht-hoheitlicher Natur zu verstehen, die getroffen werden, um zu überprüfen, ob die Bestimmungen des liechtensteinischen Rechts in den von den Protokollen II, III und IV geregelten Bereichen eingehalten werden. Die Verfolgung und
 Beurteilung von Widerhandlungen obliegen den zuständigen liechtensteinischen
-Behörden. Die Massnahmen im Rahmen der Marktaufsicht im Fürstentum Liechtenstein richten sich nach den Bestimmungen der liechtensteinischen Gesetze und Verordnungen, und gegebenenfalls nach den Bestimmungen von in Liechtenstein erteilten Einzel- und Allgemeinkonzessionen.
+Behörden. Die Massnahmen im Rahmen der Marktaufsicht im Fürstentum Liechtenstein richten sich nach den Bestimmungen der liechtensteinischen Gesetze und
+Verordnungen.
 Im Rahmen der Zusammenarbeit unter diesem Protokoll informieren sich die Vollzugsbehörden gegenseitig über Widerhandlungen und weitere Vorkommnisse, die in
 den von den Protokollen II, III und IV geregelten Bereichen Auswirkungen im
 Hoheitsgebiet der anderen Partei haben können.
@@ -794,41 +662,49 @@ Hoheitsgebiet der anderen Partei haben können.
 Inhalt und Bereiche der Zusammenarbeit
 
 Die Zusammenarbeit unter diesem Protokoll erstreckt sich auf eine Beteiligung des
-BAKOM an nichthoheitlichen Massnahmen, die von den zuständigen liechtensteinischen Behörden im Rahmen der Marktaufsicht getroffen werden. Sie erfolgt in
+BAKOM an nicht-hoheitlichen Massnahmen, die von den zuständigen liechtensteinischen Behörden im Rahmen der Marktaufsicht getroffen werden. Sie erfolgt in
 gegenseitigem Einvernehmen und auf Antrag der zuständigen liechtensteinischen
 Behörden und besteht in einer Beratung und Unterstützung der zuständigen liechtensteinischen Behörden im Einzelfall, gegebenenfalls vor Ort.
 
 2.1
 
-Bestimmte Funkkonzessionen
+Bestimmte Nutzungsrechte an Frequenzen
+für Funkanlagen
 
-Die nachträgliche Kontrolle der Ausübung der von Protokoll III erfassten Funkkonzessionen obliegt den zuständigen liechtensteinischen Behörden. Bei Störungen
-oder nicht ordnungsgemässer Ausübung dieser Konzessionen treffen die
-zuständigen liechtensteinischen Behörden die erforderlichen Massnahmen der
-Marktaufsicht. Auf Antrag berät und unterstützt das BAKOM die zuständigen
-liechtensteinischen Behörden insbesondere bei der Kontrolle von Prüfberichten,
-Konformitätsbescheinigungen und anderen zweckdienlichen Nachweisen sowie bei
+Die Kontrolle der Ausübung der von Protokoll III erfassten Nutzungsrechte an
+Frequenzen für Funkanlagen obliegt den zuständigen liechtensteinischen Behörden.
+Bei Störungen oder nicht ordnungsgemässer Ausübung dieser Nutzungsrechte an
+Frequenzen für Funkanlagen treffen die zuständigen liechtensteinischen Behörden
+7
 
-19
+14
+
+Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am
+18. Jan. 2010 (AS 2010 4077).
+
+Zusammenarbeit in regulatorischen Fragen. Vereinb. mit Liechtenstein
 
 0.784.195.141
 
-Fernmeldeverkehr
-
-der Durchführung und Auswertung von Messungen. Ist nichts anderes vereinbart
-worden, erstattet das BAKOM den zuständigen liechtensteinischen Behörden einen
-entsprechenden Bericht.
+die erforderlichen Massnahmen der Marktaufsicht. Auf Antrag berät und unterstützt
+das BAKOM die zuständigen liechtensteinischen Behörden.
 
 2.2
 
-Telekommunikationsanlagen
+Kommunikationsanlagen
 
 Die nachträgliche Kontrolle der in Liechtenstein in Verkehr gebrachten, erstellten
-und betriebenen Telekommunikationsanlagen obliegt den zuständigen liechtensteinischen Behörden. Diese treffen die erforderlichen Massnahmen der Marktaufsicht.
+und betriebenen Kommunikationsanlagen obliegt den zuständigen liechtensteinischen Behörden. Diese treffen die erforderlichen Massnahmen der Marktaufsicht.
 Auf Antrag berät und unterstützt das BAKOM die zuständigen liechtensteinischen
-Behörden insbesondere bei der Kontrolle von Prüfberichten, Konformitätsbescheinigungen und anderen zweckdienlichen Nachweisen sowie bei der Durchführung
-und Auswertung von Messungen. Ist nichts anderes vereinbart worden, erstattet das
-BAKOM den zuständigen liechtensteinischen Behörden einen entsprechenden
-Bericht.
+Behörden insbesondere bei der Kontrolle von Prüfberichten, Konformitätsbescheinigungen und anderen zweckdienlichen Nachweisen sowie bei der Durchführung und
+Auswertung von Messungen. Ausserdem unterstützt das BAKOM die liechtensteinischen Behörden durch die Weitergabe von Informationen betreffend die Marktaufsicht, welche auf Grund von Zollmeldungen oder von weiteren Quellen erhoben
+werden. Der Mehraufwand für das BAKOM im Zusammenhang mit der Datenbeschaffung, Weiterleitung und entsprechender Ausbildung der Mitarbeiter wird
+pauschal entschädigt.
 
-20
+15
+
+0.784.195.141
+
+16
+
+Fernmeldeverkehr
